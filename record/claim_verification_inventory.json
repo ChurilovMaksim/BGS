@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "5e699697988956696bc345f33fb2cff5c2ed7e14",
+  "source_blob_sha": "d5e86414b785df51482c3c292b2dc0552611ba5a",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -48406,7 +48406,7 @@
       "title": "Quantitative full-period bare spectral-charge dephasing of actual small-time kick tensors",
       "state": "proved",
       "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For fixed nonzero physical kick times |k_j tau|<=10^-20 and any fixed active signed/conjugate tensor, the normalized-HS projection onto EVERY exact bare-adjoint spectral charge is uniformly O(N^-c_r) for some c_r>0. The entire full-period averaged two-block squared correlation with an arbitrary unit HS test is O(N^-2c_r) by finite Plancherel. The proof constructs an exact finite-Weyl center WKB approximation, conditions on invariant low digits in a long arithmetic subperiod, and uses shortest orbit steps, uniform analytic directional small-ball and quantified derivative differencing. One independently varied bare date can be isolated even inside arbitrarily long words with other factors independent of that date. No claim for repeated same dates, arbitrary large physical times, growing tensor order, or the literal long product.",
+      "boundary": "For fixed nonzero physical kick times |k_j tau|<=10^-20 and any fixed active signed/conjugate tensor, the normalized-HS projection onto EVERY exact bare-adjoint spectral charge is uniformly O(N^-c_r) for some c_r>0. The entire full-period averaged two-block squared correlation with an arbitrary unit HS test is O(N^-2c_r) by finite Plancherel. The proof constructs an exact finite-Weyl center WKB approximation, conditions on invariant low digits in a long arithmetic subperiod, and uses shortest orbit steps, uniform analytic directional small-ball and quantified derivative differencing. One independently varied bare date can be isolated even inside arbitrarily long words with other factors independent of that date. No claim for repeated same dates, arbitrary large physical times, growing tensor order, or the literal long product. The exact rank-O(N) bare static exterior and fixed-memory polar comparison transmits the fixed physical kick multiplier dephasing to every bare-static adjoint arc of radius N^(-1+gamma), with HS norm O(N^(-gamma/2)) for positive fixed gamma. It does not replace the actual product static adjoint.",
       "evidence": [
         "evidence/research/native_quantitative_full_bare_charge_kick_dephasing/README.md"
       ],
@@ -48437,6 +48437,62 @@
       "boundary": "For arbitrary fixed nonzero integers a,b,c,d, the complete signed four-block actual-kick Weyl expansion restricted to any coset of a total-chord subgroup of cardinality o(N) tends to zero uniformly in the bare date, coset center and subgroup under a prescribed o(N) size cap. In particular the whole total-chord additive-order sector <=N^delta for fixed delta<1/2 is removed uniformly without time averaging, including the balanced zero class. This does not sum across the diverging number of high-order cosets or estimate the complete alternating word.",
       "evidence": [
         "evidence/research/native_uniform_small_total_chord_coset_cancellation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1465",
+      "title": "Uniform polynomial-harmonic charge dephasing for the actual static exterior",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every fixed A_*>0 and every shrinking angular scale delta_N, the actual static exterior S0 and actual fixed-memory polar unitary satisfy uniform o(1) normalized HS spectral-charge projection of the actual K_R^h over 1<=|h|<=N^A_* and every arc center of radius delta_N. The core is uniform mixed charge correlation for each fixed nonzero physical U^d, obtained from exact regular action cluster phase replacement, transverse actual fixed-iterate WKB and nonpolynomial-action differencing, then fixed-block tensor mean ergodic and exact rank static transfer. This is a genuinely actual product adjoint statement with no kick phase-localization assumption, but has no global quantitative rate, no growing-d estimate and no full microscopic rank or V_N conclusion.",
+      "evidence": [
+        "evidence/research/native_actual_static_polynomial_harmonic_charge_dephasing/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1466",
+      "title": "Actual all-clock adaptive column incompressibility and positive second-order Abel observation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For literal U and actual static exterior and fixed-memory polar unitaries W of dimension d_N, every growing consecutive time interval has vanishing average normalized mass on arbitrary independently selected per-time per-column sparse supports of at most k_N rows for some k_N tending to infinity, uniformly in interval start and initial contraction. In particular each actual transition matrix's normalized squared HS participation averages to o(1), not merely participation of its mean. The positive second-order Abel detector involving the exact diagonal aperture is o(N d_N) at r=exp(-s/N), so the normalized aperture vector's further-adjoint microscopic arc mass vanishes. Actual averaged observation frame has trace d_N and squared HS trace o(d_N), effective participation rank superlinear in d_N. No polynomial rate or full Q count, unmarked V_N, or rank lower frame assertion. The multiplicative retained-support Bessel estimate gives arbitrary-vector sparse observation, and for any shrinking spectral arc of the actual physical or static unitary the operator norm of projection to any retained coordinate set of size at most k_N tends uniformly to zero. One varying retained basis subset has relative codimension o(1); no global dense-direction or microscopic rank bound.",
+      "evidence": [
+        "evidence/research/native_actual_all_clock_adaptive_sparse_incompressibility/README.md"
       ],
       "verifiers": [],
       "formalization": [],

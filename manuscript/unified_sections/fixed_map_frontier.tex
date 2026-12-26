@@ -56864,6 +56864,66 @@ This proves \eqref{eq:full-two-block-square} and the corresponding tensor statem
 
 
 The test matrix in the period estimate may depend on \(N\) arbitrarily, subject to the stated normalized HS bound. In particular, in any coherent trace with one independently varied bare-conjugated fixed kick and arbitrary other unitary factors not depending on that date, cyclically combine those factors into the single test matrix. Its normalized HS norm is one, irrespective of the number of the other factors. The full-period mean square of that trace is therefore power-small uniformly in them. Conditioning on the other independent date variables gives the same density-one conclusion for freely varied date tuples. This does not apply when the same varied date occurs in several kick factors, or to the fixed consecutive dates of a physical long Floquet word.
+\paragraph{Near-Heisenberg transfer to the exact static bare exterior.}
+\label{par:static-bare-adjoint-dephasing-transfer}
+The actual fixed-tensor character bound has a direct static bare application. Work on the original matrix HS space of dimension \(D=N^2\), with \(Q_b=\operatorname{Ad}M_N\) as a unitary on that space. As in the kick-diagonal scattering construction, let \(D_A\) be the rank-\(N\) diagonal projection in the chosen generator eigenbasis, \(P=D_A-P_{\rm sc}\), and \(R=I-D_A\). On \(I^\perp=P\oplus R\) write the bare blocks \(A_b,B_b,C_b,D_b\). Its exact static bare unitary is
+\[
+ S_{0,b}=D_b+C_b(I-A_b)^{-1}B_b ,
+ \qquad \|A_b\|\le\rho<1.
+\]
+Extend it to the full matrix HS space by the identity on \(D_A\), and denote this full unitary by \(\widetilde S_b=I_{D_A}\oplus S_{0,b}\). Both \(\widetilde S_b\) and \(Q_b\) fix the scalar line. Their difference on \(I^\perp\) has top block row with image in \(P\) and bottom block row with image in \(\operatorname{ran} C_b\): indeed the bottom difference is \((C_b,-C_b(I-A_b)^{-1}B_b)\), up to an overall sign. Hence
+\[
+     \operatorname{rank}(\widetilde S_b-Q_b)\le2(N-1),
+        \qquad \|\widetilde S_b-Q_b\|\le2 .
+\]
+The same construction applies to the stated fixed-memory bare polar unitary of the preceding static section. Its difference from \(S_{0,b}\) is supported between \(\operatorname{ran}B_b^*\) and \(\operatorname{ran}C_b\) by the exact polar correction identity proved in the finite-memory unistochastic comparison. Its extension differs from \(Q_b\) by rank at most \(3(N-1)\), and has norm difference at most two. These rank bounds do not require the finite-memory norm error to tend to zero for fixed memory.
+
+Let \(h\) be any fixed nonzero integer with \(0<|h\tau|\le t_0\). The full kick multiplier \(Z_h=\operatorname{Ad}K_N^h=K_N^h\otimes\overline{K_N^h}\) on the matrix HS space has norm one and equals \(I_{D_A}\oplus K_R^h\). Write \(\|X\|_{2,D}=D^{-1/2}\|X\|_{\rm HS}\) for normalized HS norm of matrices on this \(D\)-dimensional space. By the tensor character result just established, for the spectral projections \(\Pi_\zeta^{\operatorname{Ad} Q_b}\), \(\zeta^T=1\), \(T=5N/41\), there is \(c_2>0\) with
+\[
+           \sup_{\zeta^T=1}
+              \|\Pi_\zeta^{\operatorname{Ad} Q_b}Z_h\|_{2,D}
+                     \le C N^{-c_2}.
+\]
+Set \(\gamma=\min(c_2,1/4)>0\) and \(H=\lfloor N^{1-\gamma}\rfloor\). Eventually \(H\le T\). Orthogonality of the bare character projections and discrete Fourier orthogonality give, for every real \(\theta\),
+\[
+ \left\|\frac1H\sum_{\ell=0}^{H-1}e^{-i\ell\theta}
+                    Q_b^\ell Z_h Q_b^{-\ell}\right\|_{2,D}^{\,2}
+ \le C N^{-2\gamma}
+       \sum_{\zeta^T=1}
+       \left|\frac1H\sum_{\ell=0}^{H-1}
+                           (\zeta e^{-i\theta})^\ell\right|^2
+ = C N^{-2\gamma}\frac{T}{H}.
+\]
+For the equality, expand the square and sum over the full \(T\)-th roots: only equal indices contribute since \(H\le T\). Missing actual eigencharacters merely decrease the preceding sum.
+
+For \(\ell\ge0\), telescoping the powers gives
+\(\operatorname{rank}(\widetilde S_b^\ell-Q_b^\ell)\le2\ell(N-1)\) and their norm difference is at most two by unitarity. Thus
+\[
+ \|\widetilde S_b^\ell Z_h\widetilde S_b^{-\ell}
+                     -Q_b^\ell Z_h Q_b^{-\ell}\|_{2,D}
+        \le 2\|\widetilde S_b^\ell-Q_b^\ell\|_{2,D}
+        \le C\sqrt{\ell/N}.
+\]
+Here multiplication on either side by a unitary preserves normalized HS norm. The finite-memory extension has the same estimate with its rank constant three. Averaging this error over the first \(H\) powers, the preceding character estimate therefore implies
+\begin{equation}
+ \sup_{\theta\in\mathbb R}
+ \left\|\frac1H\sum_{\ell=0}^{H-1}e^{-i\ell\theta}
+      \widetilde S_b^\ell Z_h\widetilde S_b^{-\ell}\right\|_{2,D}
+                  \le C N^{-\gamma/2}.
+ \label{eq:static-bare-weighted-adjoint-dephasing}
+\end{equation}
+This bound also holds for the finite-memory bare polar extension. By spectral calculus on the Hilbert--Schmidt space, the averaging multiplier on an \(\operatorname{Ad}\widetilde S_b\) eigenangle \(\phi\) is \(H^{-1}\sum_{\ell=0}^{H-1}e^{i\ell(\phi-\theta)}\). Its modulus is at least \(\cos 1>0\) when the circular angular distance of \(\phi\) from \(\theta\) is at most \(1/H\). Thus the normalized HS projection of \(Z_h\) onto any such near-Heisenberg arc has norm \(O(N^{-\gamma/2})\), uniformly in its center.
+
+The \(R\)-to-\(R\) matrix block is a reducing space for \(\operatorname{Ad}\widetilde S_b\) because \(\widetilde S_b\) is block diagonal, and the restriction of \(Z_h\) there is exactly \(K_R^h\). Compression of the preceding spectral projection onto this reducing block, and adjustment of the normalized HS dimension by \((D/\dim R)^{1/2}=1+o(1)\), prove
+\[
+ \sup_{\theta}
+ \big\|{\bf1}_{\{d_{\mathbb S^1}(\phi,\theta)\le1/H\}}
+                  (\operatorname{Ad} S_{0,b})\,K_R^h
+        \big\|_{2,\dim R}
+               \le C N^{-\gamma/2}.
+\]
+The same assertion applies to the fixed-memory bare polar matrix. In particular all fixed Planck arcs of radius \(C/N\) are covered for large \(N\). The assertion is uniform over the arc center and concerns the actual bare static exterior with its diagonal-memory resummation, not merely the unreduced cat. It does not concern the adjoint of \(S_0=K_R S_{0,b}\) itself: that additional diagonal unitary multiplication is not a low-rank perturbation, and the actual central spectral count remains open.
+
 \noindent\mbox{BGS-TRACE-1463}.
 \BgsSource{mathematics/fixed-map/native_quantitative_full_bare_charge_kick_dephasing.md}{Proof and scope}.
 
@@ -56935,3 +56995,277 @@ The matrix \(N^{-1}e_N(\Omega(u,C^\ell v))\) is unitary as a transform on the \(
 
 \noindent\mbox{BGS-TRACE-1464}.
 \BgsSource{mathematics/fixed-map/native_uniform_small_total_chord_coset_cancellation.md}{Proof and scope}.
+
+
+\paragraph{Uniform polynomial-harmonic charge dephasing for the actual static exterior.}
+\label{par:actual-static-polynomial-charge-dephasing}
+There is also a qualitative actual-product counterpart of the bare-static transfer. Fix any \(A_*>0\) and any positive sequence \(\delta_N\to0\). For the actual kick-diagonal exterior unitary \(S_0=K_R S_{0,b}\) at the literal fixed coupling, and also for its fixed-memory polar unitary from the preceding construction, one has
+\begin{equation}
+ \sup_{\substack{1\le|h|\le N^{A_*}\\ \theta\in\mathbb R}}
+ \left\|{\bf1}_{\{d_{\mathbb S^1}(\phi,\theta)\le\delta_N\}}
+     (\operatorname{Ad} S_0)K_R^h\right\|_{2,\dim R}
+                      \longrightarrow0.
+ \label{eq:actual-static-all-poly-charge-dephasing}
+\end{equation}
+In this display the spectral-projection argument is replaced by the actual polar unitary's adjoint when that unitary is used. The observable \(K_R^h\) is always the literal exterior phase multiplier at integer harmonic \(h\), not a freely chosen vector. The conclusion is uniform over all polynomially growing harmonic ranges and all shrinking angular arcs, without imposing any energy-phase localization on an \(S_0\) spectral subspace. The convergence has no asserted power rate. In particular the result alone does not bound the rank of such a subspace at the Planck scale.
+
+\emph{Actual fixed-iterate mixed charge correlations.}
+For every fixed integer \(d\ne0\), we first prove the actual one-body estimate
+\begin{equation}
+ \sup_{1\le|h|\le N^{A_*}}
+ \left|\operatorname{tr}_N(K_N^{-h} U_N^d K_N^h U_N^{-d})\right|
+                                  \longrightarrow0.
+ \label{eq:actual-fixed-iterate-poly-kick-correlation}
+\end{equation}
+In an exact generator eigenbasis this trace is
+\[
+ \frac1N\sum_{i,j}
+        e^{ihN\tau(E_j-E_i)} |(U_N^d)_{ij}|^2 .
+\]
+The established fixed-iterate extension of the regular-energy transition theorem (the one for the actual \(U_N^d\), including negative fixed \(d\)) applies. We detail how the oscillatory test is combined with its cutoff and WKB analysis, rather than merely applying abstract collective compactness, which would not justify the claimed uniformity.
+
+Fix a positive error tolerance. Retain a finite union of compact regular energy intervals separated from the finite exceptional energy lists for this \(d\), and with omitted classical energy measure arbitrarily small. By atomlessness of the generator energy law and the Weyl energy limit, the omitted fraction of quantum labels is arbitrarily small in the dimension limit. Any terms of the displayed trace meeting omitted rows or columns have absolute total at most the sum of these two fractions, by unitarity and the entrywise row and column sums of \(|(U_N^d)_{ij}|^2\). On the retained compact slabs, the fixed-iterate joint-energy transition theorem allows deletion of thin neighborhoods of the finite-dimensional critical image at arbitrarily small operator-norm cost for the positive transition matrix, and supplies finitely many transverse WKB branch rectangles with compact regular enlargements. This small operator-norm error also bounds its contribution to the normalized trace test, since both phase vectors have Euclidean norm at most \(\sqrt N\). The same deletions can be made with hard energy bins and smooth subpartitions inside their regular phase charts; all parameters here are fixed before taking the dimension limit. The input is the actual fixed-iterate WKB construction, obtained by composing the native kick and metaplectic graph parametrices a fixed number \(|d|\) of times, not a bare transition approximation.
+
+Use the full regular action-mode normal forms and reverse completeness on slightly enlarged energy intervals. Choose the arbitrarily high normal form order \(J>A_*+3\). Every exact eigenvalue in a retained regular cluster and its corrected action-mode energies differ by \(O(N^{-J})\); clusters have bounded multiplicity and the exact orthonormal polar modes span the full corresponding exact spectral cluster. On such a cluster the diagonal phase multiplier \(K_N^h\) differs in operator norm from multiplication by the assigned corrected mode phase by \(O(N^{1+A_*-J})\), uniformly in the chosen harmonic range. One can therefore work in the polar-mode basis \emph{before} squaring the transition entries and pairing with the phase weights: the blockwise unitary change of basis leaves a scalar cluster weight invariant, and the stated operator-norm error changes the normalized trace by \(o(1)\). Energy-bin endpoints can first be placed with fixed regular margins; partially cut clusters at finitely many bin endpoints have bounded total rank, because the component action lattices are monotone in energy with nonzero derivatives on these compact regular intervals. Their contribution tends to zero. Equivalently, within each full cluster the sum over exact basis mixing coefficients is the unit matrix, so off-partner cross terms disappear when contracted with an approximately constant cluster phase weight. No oscillatory cancellation is asserted for arbitrary cluster mixing masks.
+
+In this basis the retained transition entry has the fixed-iterate transverse expansion in its action lattices
+\[
+     N^{-1/2}\sum_\nu b_\nu(I,J;N^{-1})e^{iN S_\nu(I,J)}
+                 +O(N^{-M})
+\]
+to arbitrarily high fixed order, with finitely many branch indices on each compact patch. The phases \(S_\nu\) are real analytic, and the amplitudes have uniformly bounded fixed smooth derivatives on the chosen margins; smooth corrected action substitutions contribute only bounded smooth amplitude corrections. Square the transition entries. Same-branch terms have smooth amplitude kernels times \(N^{-1}\). For any distinct branch pair with non-identically-zero mixed derivative of its phase difference, the same fixed-iterate transition theorem bounds the corresponding cross matrix by \(o(1)\) in \(\ell^2\) operator norm after first discarding an arbitrarily thin fixed neighborhood of its mixed-derivative zero set. The discarded contribution can be bounded by the small ordinary HS norm of that fixed-cutoff matrix, because its entries are \(O(N^{-1})\) and the neighborhood has small action area. Row and column unit phase multipliers do not affect these estimates. This handles all nonseparable cross terms without an oscillatory estimate on the energy phases.
+
+The remaining distinct-branch terms, if any, have identically zero mixed derivative on their connected analytic patch, and hence their phase difference is \(f(I)+g(J)\) for fixed analytic one-variable functions. The same-branch term is the special case \(f=g=0\). The normalized trace test on each such retained patch has terms of the form
+\[
+ \frac1{N^2}\sum_{I,J}
+      B(I,J;N^{-1})\,
+      e^{\,iN(-h\tau e_1(I;N^{-1})+f(I))}
+      e^{\,iN(h\tau e_2(J;N^{-1})+g(J))},
+\]
+where the action lattices have spacing \(N^{-1}\) (fixed normalization factors can be absorbed into the phase), the amplitude is fixed smooth with uniformly bounded derivatives, and the corrected inverse-action energies converge in every fixed smooth seminorm on their brackets. There are only finitely many such terms at the fixed cutoff precision. The earlier analytic nonpolynomial-action theorem gives, for each regular component and every positive derivative order, that the corresponding derivative of the principal inverse-action energy is not identically zero. Fix an integer \(r>A_*+2\). On a compact regular bracket the zeros of \(e_1^{(r)}\) are finite after using the analytic margin; delete arbitrarily small fixed neighborhoods of them, at arbitrarily small normalized lattice-density cost in this smooth bounded-amplitude double sum. The remaining \(I\)-intervals have a uniform fixed lower bound on \(|e_1^{(r)}|\) and fixed sign. The arbitrary-order normal form gives the same bound for the corrected energy for large dimension.
+
+Along any sequence with \(|h|\to\infty\), \(|h|\le N^{A_*}\), the \(r\)-th derivative of the line-index phase in the \(I\)-sum is consequently bounded above and below in magnitude by constants times \(|h|N^{1-r}\), with fixed sign, since the term from the fixed analytic \(f\) is negligible relative to the dominant \(h\tau e_1^{(r)}\). Notice that \(\tau\ne0\) is fixed. These derivative sizes tend to zero while their product with \(N^r\) tends to infinity. The high-order derivative test proved in the polynomial kick harmonic analysis therefore gives \(o(N)\) for the unweighted sum on these fixed intervals, uniformly along the specified sequences. It applies also to partial sums after trivially discarding intervals of vanishing relative length. Ordinary summation by parts gives the same bound with the smooth amplitude, uniformly in the \(J\)-parameter. The resulting double sum is \(o(1)\). For clarity, on these fixed retained nondegenerate patches one can obtain a power bound for every fixed range \(N^\eta\le|h|\le N^{A_*}\), \(\eta>0\): put \(s=r-2>A_*\), \(H_0=\lfloor N|h|^{-1/s}\rfloor\), and in \(s\) differencing steps discard shifts smaller than \(H_0N^{-\vartheta}\) with \(0<\vartheta<\min((1-A_*/s)/2,1/(2s))\). The resulting second derivative has fixed sign and magnitude between \(cN^{-1-s\vartheta}\) and \(CN^{-1}\); the second-derivative bound and the differencing errors are power-small because \(H_0/N\le N^{-\eta/s}\) and \(H_0\ge cN^{1-A_*/s}\). Fixed endpoints and amplitudes preserve this power bound. This does not give a global power rate after shrinking the exceptional energy and branch cutoffs.
+
+For bounded nonzero integer \(h\), the established fixed-word free Haar theorem gives the trace limit zero: \((K_N,U_N)\) is the Nielsen transformed free-generator pair of \((M_N,U_N)\), and \(K^{-h}U^dK^hU^{-d}\) is a nontrivial reduced free word for \(h,d\ne0\). In particular each bounded harmonic subsequence is covered by finitely many such words. Every sequence of harmonics violating the uniform assertion in \eqref{eq:actual-fixed-iterate-poly-kick-correlation} would have a bounded integer subsequence, or an absolute-value-diverging subsequence; these two arguments exclude both, after taking the ordered cutoff precision limit. This proves \eqref{eq:actual-fixed-iterate-poly-kick-correlation}. No bound is inferred here for \(d\) growing with dimension.
+
+\emph{Actual tensor and static transfer.}
+On the full \(D=N^2\)-dimensional matrix HS space put \(Q=\operatorname{Ad}U_N\), \(Z_h=\operatorname{Ad}K_N^h\) (viewed as matrices on that space). Exact tensor trace factorization gives
+\[
+ \langle Z_h,\operatorname{Ad}(Q)^d Z_h\rangle_{2,D}
+      =|\operatorname{tr}_N(K_N^{-h}U_N^dK_N^hU_N^{-d})|^2,
+\]
+uniformly tending to zero for every fixed \(d\ne0\) and the entire polynomial harmonic range just established. For \(d=0\) the value is one. Embed the actual \(S_0\) as \(\widetilde S=I_{D_A}\oplus S_0\). As in the preceding bare static comparison, \(Q\) and \(\widetilde S\) agree on the scalar, and the top and bottom block rows of their difference on \(P\oplus R\) have images in \(P\) and in \(\operatorname{ran}C\), respectively, since \(S_0=D+C(I-A)^{-1}B\) in the actual block notation. The rank is at most \(2(N-1)\), and both matrices are unitary. For the polar variant the extra rank is at most \(N-1\) by its exact supported polar correction. The fixed-power normalized Hilbert--Schmidt conjugation estimate in the preceding bare transfer now costs \(O(\sqrt{|d|/N})\), uniformly in \(h\), because \(Z_h\) is unitary. Hence the same fixed-date correlation convergence holds with \(\operatorname{Ad}(\widetilde S)\) in place of \(\operatorname{Ad}(Q)\).
+
+For each fixed positive integer \(L\), orthogonality expansion of the weighted short average yields
+\[
+ \sup_{\theta,\ 1\le |h|\le N^{A_*}}
+ \left\|\frac1L\sum_{j=0}^{L-1}e^{-ij\theta}
+       \widetilde S^{\,j}Z_h\widetilde S^{-j}\right\|_{2,D}^{\,2}
+             \le \frac1L+o(1)
+\]
+as \(N\to\infty\), by the finite list of fixed correlations just proved. The spectral averaging multiplier on any eigenangle within circular distance \(\delta_N\) of \(\theta\) has modulus at least \(\cos1\) for all large \(N\) at fixed \(L\), since \(L\delta_N\to0\). The corresponding spectral projection of \(Z_h\) is thus bounded by a fixed constant times the weighted average norm. Take the dimension limit and then \(L\to\infty\). The \(R\)-to-\(R\) operator block is reducing for this adjoint action, and \(Z_h\) restricts there to \(K_R^h\); adjustment of the normalized HS dimension is \(1+o(1)\). This proves \eqref{eq:actual-static-all-poly-charge-dephasing} for the actual exterior and its fixed-memory polar variant, without comparison to a phase-localized spectral subspace. The use of fixed \(d\) and an ordered \(L\)-limit is essential: this is not a quantitative long-clock diffusion or the full positive Abel upper bound.
+
+\noindent\mbox{BGS-TRACE-1465}.
+\BgsSource{mathematics/fixed-map/native_actual_static_polynomial_harmonic_charge_dephasing.md}{Proof and scope}.
+
+
+\paragraph{All-clock actual time-varying column maxima and a positive second-order Abel detector.}
+\label{par:actual-time-varying-column-maxima}
+Use the literal \(U_N=e^{iN\tau A_N}M_N\) at the fixed physical coupling and any exact orthonormal generator eigenbasis. Write \(\|X\|_{2,N}=N^{-1/2}\|X\|_{\rm HS}\). Then for every fixed positive integer \(L\), uniformly over all contractions \(V_N\) on the physical dimension-\(N\) space,
+\begin{equation}
+ \sum_{m=0}^{L-1}\frac1N\sum_{j=1}^N
+                   \max_{1\le i\le N}|(U_N^m V_N)_{ij}|^2
+             \le \|V_N\|_{2,N}^2+o_L(1).
+ \label{eq:actual-time-varying-maxima-fixed-block}
+\end{equation}
+In contrast to the preceding arbitrary-column energy-center bound, the maximizing row can be chosen separately at \emph{each} time for each column. Consequently for every integer sequence \(T_N\to\infty\),
+\begin{equation}
+ \sup_{m_0\in\mathbb Z,\ \|V_N\|\le1}
+ \frac1{T_N}\sum_{m=m_0}^{m_0+T_N-1}
+ \frac1N\sum_j\max_i|(U_N^m V_N)_{ij}|^2
+                         \longrightarrow0 .
+ \label{eq:actual-time-varying-maxima-all-clock}
+\end{equation}
+Thus for the actual stochastic transition matrices \(P_N(m)_{ij}=|(U_N^m)_{ij}|^2\) we obtain the unconditioned individual-matrix participation bound
+\begin{equation}
+ \sup_{m_0\in\mathbb Z}
+ \frac1{T_N}\sum_{m=m_0}^{m_0+T_N-1}
+                        \frac1N\|P_N(m)\|_{\rm HS}^2
+                              \longrightarrow0.        \label{eq:actual-individual-participation}
+\end{equation}
+This is a mean of individual squared norms, not the squared norm of the mean transition matrix. The conclusion is qualitative and has no asserted clock-uniform quantitative rate.
+
+\emph{Fixed-time regular matrix-entry input.}
+For each finite list of nonzero actual times \(d\) and each prescribed \(\epsilon>0\), one can retain a common compact regular energy set \(\mathcal K\), a finite union of compact intervals with the fraction of omitted exact generator eigenlabels eventually at most \(\epsilon\), such that
+\begin{equation}
+ \sup_{\substack{i,j:\ E_i,E_j\in\mathcal K\\
+                      d\ {\rm in\ the\ fixed\ list}}}
+                  |(U_N^d)_{ij}|\longrightarrow0.       \label{eq:actual-regular-fixed-time-entry-cap}
+\end{equation}
+For completeness this is a consequence of the actual fixed-iterate extension of the regular-energy transition theorem, rather than of abstract collective compactness alone. Take \(\mathcal K\) separated from the critical generator energies and from the finitely many exceptional energies (including vertical and horizontal critical-image slices and collapsed joint-energy fibers) for the finite list of actual iterates. Its omitted energy-law mass can be made arbitrarily small by atomlessness; choose its finite boundary off any atoms and apply the Weyl energy law for the stated quantum-label fraction. The fixed-iterate proof shows that inside \(\mathcal K\times\mathcal K\) sufficiently thin neighborhoods of the joint critical-image curve can be deleted at arbitrarily small \emph{uniform row and column mass} cost. In those deleted pairs every individual matrix-entry modulus is therefore arbitrarily small, by its squared-modulus row bound. On the complementary retained compact transverse pair patches, the same actual fixed-iterate Hamiltonian-kick/metaplectic WKB parametrices give entries \(O(N^{-1/2})\) in the complete regular action-mode bases. Exact generator eigenvectors are bounded-size orthonormal cluster combinations of these modes; work with the fixed enlarged chart margins and the full exact clusters, so the bounded number of partner terms preserves the \(O(N^{-1/2})\) entry bound uniformly over all cluster basis choices. First take the dimension limit at the fixed critical-neighborhood precision, then decrease that precision. This proves \eqref{eq:actual-regular-fixed-time-entry-cap}. It uses the actual \(U_N^d\) for fixed positive or negative \(d\), not just the bare metaplectic or a putative growing-time WKB estimate.
+
+\emph{Bessel argument with independently selected time-varying rows.}
+Fix \(L\) and use \eqref{eq:actual-regular-fixed-time-entry-cap} for the nonzero differences \(|d|\le L-1\). Let \(\mathcal J_N\) be the retained set of row labels; put \(X_m=U_N^m V_N\), \(0\le m<L\). For each time \(m\) and each column \(j\) separately, select a maximizing \emph{retained} row \(i_m(j)\in\mathcal J_N\); ties can be broken arbitrarily. If the retained set is empty let the following matrix be zero (it is nonempty for sufficiently large dimension at the fixed omission tolerance). Form \(Y_m\) by retaining exactly the selected entry of \(X_m\) in each column and setting every other entry to zero. This is a coordinate HS orthogonal projection of the individual \(X_m\), with no requirement that the projections for different times coincide. The matrix \(Y_mY_m^*\) is diagonal, and its row-\(i\) diagonal entry is
+\[
+    \sum_{j:\,i_m(j)=i}|(X_m)_{ij}|^2
+        \le \sum_j|(X_m)_{ij}|^2
+        =(X_mX_m^*)_{ii}\le1.
+\]
+Thus \(\|Y_m\|\le1\) and \(\|Y_m\|_{2,N}\le1\). Also \(\langle X_m,Y_m\rangle_{2,N}=\|Y_m\|_{2,N}^2\) exactly.
+
+For \(0\le i<j<L\) the cross inner product of \(U_N^{-i}Y_i\) and \(U_N^{-j}Y_j\) is \(\operatorname{tr}_N(Y_i^*U_N^{i-j}Y_j)\). In its expansion over the common column \(k\), only the selected row pair \((i_i(k),i_j(k))\) contributes. Both rows belong to \(\mathcal J_N\), so by Cauchy--Schwarz over columns its absolute value is at most
+\[
+ \mu_N\|Y_i\|_{2,N}\|Y_j\|_{2,N},
+ \qquad
+ \mu_N=\max_{\substack{p,q\in\mathcal J_N\\0<|d|\le L-1}}
+                            |(U_N^d)_{pq}|=o(1).
+\]
+For \(L=1\) there are no cross terms and we set \(\mu_N=0\).
+Let
+\[
+ Z=\sum_{m=0}^{L-1}U_N^{-m}Y_m,\qquad
+ s_L=\sum_{m=0}^{L-1}\|Y_m\|_{2,N}^2 .
+\]
+Then \(\langle V_N,Z\rangle_{2,N}=s_L\) and
+\(\|Z\|_{2,N}^2\le s_L+L(L-1)\mu_N\). Hence
+\(s_L^2\le\|V_N\|_{2,N}^2s_L+L(L-1)\mu_N\), which implies
+\(s_L\le\|V_N\|_{2,N}^2+\sqrt{L(L-1)\mu_N}\)
+uniformly over the contraction and over all maximizing index choices.
+
+For a column of \(X_m\), its squared maximum over all rows is at most its squared maximum over retained rows plus the sum of squares over omitted rows. Summing columns, dividing by \(N\), and using \(X_mX_m^*\le I\) bounds this additional term by \((N-|\mathcal J_N|)/N\le\epsilon\) eventually. Therefore the limit superior of the difference in \eqref{eq:actual-time-varying-maxima-fixed-block}, uniformly over \(V_N\), is at most \(L\epsilon\). Letting \(\epsilon\downarrow0\) proves the displayed fixed-block inequality, with a genuine uniform \(o_L(1)\).
+
+For the arbitrary interval apply this fixed-block estimate with starting contraction \(U_N^{m_0+rL}V_N\) for each complete block, retaining the same normalized HS norm. Bound the last incomplete block by the whole length-\(L\) block since its terms are nonnegative. After division by \(T_N\), the upper bound is
+\[
+       (1/L+1/T_N)(\|V_N\|_{2,N}^2+o_L(1)).
+\]
+Take the dimension limit and then \(L\to\infty\). This proves \eqref{eq:actual-time-varying-maxima-all-clock}, including arbitrary negative starting dates. Finally for \(V_N=I\), by the column sums one of \(P_N(m)\),
+\[
+      \sum_{ij}P_N(m)_{ij}^2
+                \le \sum_j\max_i P_N(m)_{ij},
+\]
+which proves \eqref{eq:actual-individual-participation}. In particular permutation-like transition matrices cannot occur on a positive density of dates in growing blocks, in this exact generator eigenbasis.
+
+\emph{Positive second-order Abel consequence.}
+On the physical matrix HS space of dimension \(D=N^2\) let \(Q=\operatorname{Ad}U_N\), let \(D_A\) denote the rank-\(N\) orthogonal projector onto generator-basis diagonals, and put \(\mathscr Q=\operatorname{Ad}Q\) on the HS space of matrices acting on this \(D\)-dimensional space. Use the ordinary unnormalized HS product on this last space. Since \(D_A\) is an orthogonal projection and \(Q\) is unitary,
+\[
+ \left\langle D_A,\mathscr Q^m D_A\right\rangle_{\rm HS}
+   =\operatorname{Tr}_{D}(D_AQ^mD_AQ^{-m})
+   =\|D_A Q^m D_A\|_{\rm HS}^2
+   =\sum_{i,j}|(U_N^m)_{ij}|^4.
+\]
+For the final equality, the entries of the compression on the orthonormal diagonal matrix units are exactly \(P_N(m)_{ij}\). All these scalar coefficients are real nonnegative and their \(m=0\) value is \(N\). Set \(r_N=e^{-s/N}\) for fixed \(s>0\) and use the positive Poisson functional calculus
+ \(\mathcal K_{\mathscr Q}(r e^{-i\theta})
+  =\sum_{m\in\mathbb Z}r^{|m|}e^{-im\theta}\mathscr Q^m\).
+Consecutive blocks of \(N\) positive dates give from
+\eqref{eq:actual-individual-participation} an \(o(N^2)\) bound on the sum of the displayed nonnegative coefficients in each such block, uniformly over its start. Weighting the \(k\)-th block by at most \(e^{-sk}\) and summing the geometric series gives \(o(N^2)\); negative dates have identical coefficients because the individual transition matrices transpose. It follows that
+\begin{equation}
+ 0\le\sup_{\theta}
+ \big\langle D_A,\mathcal K_{\mathscr Q}(r_Ne^{-i\theta})D_A
+                      \big\rangle_{\rm HS}=o(N^2).
+ \label{eq:actual-positive-second-order-abel}
+\end{equation}
+The bound is uniform in the Poisson center by the triangle inequality on the nonnegative Fourier coefficients. Equivalently, the positive Poisson kernel is bounded below by \(c_{s,C}N\) on every angular arc of radius \(C/N\) about its center, so uniformly over the center the corresponding \(\mathscr Q\)-spectral projection of the vector \(D_A\) has unnormalized HS squared norm \(o(N)\). In the normalization \(D_A/\sqrt N\) this is vanishing microscopic spectral mass. The estimate is a positive second-order detector involving the actual doubled adjoint and the exact generator-diagonal projection. It does not estimate \(\operatorname{Tr}\mathcal K_Q\), the full pair count, or the signed canonical statistic \(V_N\).
+
+
+\emph{Adaptive sparse-set incompressibility, including the actual static exterior.}
+The same Bessel proof has a useful uniform extension, which we spell out to distinguish it from a statement about only maximizing coordinates. Suppose a unitary family \(W_N\) on dimension \(d_N\) has the following fixed-date entry property: for every finite list of nonzero differences and every \(\epsilon>0\), there is a common coordinate set of eventual relative density at least \(1-\epsilon\) such that the supremum of all listed powers' entries between its retained row and column indices tends to zero. We have just verified this property for the actual \(U_N\). Below we verify it for the actual static exterior and its finite-memory polar approximation as well.
+
+For each time \(m\) and column \(j\), now select an arbitrary set \(I_m(j)\) of at most \(k\) row indices; the sets may depend on the matrices, on \(m,j,N\), and on the whole time window. First intersect them with the retained coordinate set. For \(X_m=W_N^m V_N\) let \(Y_m\) retain all the specified entries and set the others to zero. It is still an orthogonal coordinate projection of \(X_m\) in HS space, so \(\|Y_m\|_{2,d_N}\le\|V_N\|_{2,d_N}\le1\) and \(\langle X_m,Y_m\rangle=\|Y_m\|_{2,d_N}^2\). There is no operator-norm contraction assertion for this more general mask, and none is needed. If the fixed-date retained entry cap is \(\mu_N\), then the contribution of a common column \(j\) to a cross inner product is bounded by
+\[
+ |\langle (Y_i)_{\cdot j},W_N^{i-l}(Y_l)_{\cdot j}\rangle|
+     \le \mu_N\|(Y_i)_{\cdot j}\|_1\|(Y_l)_{\cdot j}\|_1
+     \le k\mu_N\|(Y_i)_{\cdot j}\|_2\|(Y_l)_{\cdot j}\|_2
+        \quad (i\ne l).
+\]
+Cauchy--Schwarz over columns gives the same normalized cross estimate as before with \(\mu_N\) replaced by \(k\mu_N\). Removing the row-set intersection at the end adds at most the omitted-row fraction per time, again because \(X_mX_m^*\le I\); this uses no norm estimate for \(Y_m\).
+
+In particular, for fixed \(k\) and fixed \(L\), the same exact Bessel argument and ordered cutoff limit bound the sum over the first \(L\) dates of the normalized masses of all such adaptively selected sets by \(\|V_N\|_{2,d_N}^2+o_L(1)\), uniformly in the sets and in all contractions. One may moreover choose a sufficiently slowly growing integer sequence \(k_N\to\infty\) for which this assertion holds for \emph{all} fixed \(L\) simultaneously, still uniformly in the adaptive sets of at most \(k_N\) indices per column and time. To see this, for precision \(j=1,2,\ldots\) choose its retained sets for the differences \(0<|d|\le j\) with eventually omitted fraction at most \(1/j\) (start at \(j\ge2\)). Increase the dimension threshold so that their entry caps are at most \(j^{-3}\) at every larger dimension. Taking an increasing threshold sequence and \(j=j(N)\to\infty\) no faster than these thresholds, and setting \(k_N=j(N)\), gives \(k_N\mu_N\le j(N)^{-2}\) on the chosen sets and omission fraction \(1/j(N)\). For any fixed \(L\), eventually \(j(N)\ge L\), and all cross and omission errors tend to zero. The same diagonal choice works for a fixed finite list of unitary families enjoying this property. It claims no polynomial lower rate for \(k_N\). Partitioning any growing time interval into fixed \(L\)-blocks as above proves
+\begin{equation}
+ \sup_{m_0,\ \|V_N\|\le1,\ |I_m(j)|\le k_N}
+ \frac1{T_Nd_N}\sum_{m=m_0}^{m_0+T_N-1}
+              \sum_j\sum_{i\in I_m(j)}|(W_N^m V_N)_{ij}|^2
+                         \longrightarrow0
+                 \qquad(T_N\to\infty).                  \label{eq:adaptive-sparse-incompressibility}
+\end{equation}
+Thus this is incompressibility in time against arbitrary adaptive column supports, not merely a prescribed energy bin.
+
+For the actual static application let \(R=I-D_A\) denote the exterior ordered-pair coordinate basis \((i,j)\), \(i\ne j\), of dimension \(d_N=N(N-1)\). The actual static matrix \(S_0=D+C(I-A)^{-1}B\) and its fixed-memory polar unitary have already been embedded as the identity on \(D_A\) with rank difference \(O(N)\) from \(Q=\operatorname{Ad}U_N\) on the full dimension \(N^2\); the exact block-row image argument includes the scalar line and the supported polar correction. For any fixed integer \(d\ne0\) their embedded powers and \(Q^d\) have rank difference \(O(|d|N)\) by telescoping, also for negative powers, and norm difference at most two. The ordinary squared HS norm of this difference is \(O_d(N)\). Delete rows of the full ordered-pair basis on which its row \(\ell^2\) norm exceeds \(N^{-1/4}\). The deleted fraction is \(O_d(N^{-1/2})\) by the sum of squared row norms divided by \(N^2\); on every other row every matrix-entry correction has modulus at most \(N^{-1/4}\).
+
+For the fixed finite list of dates, also retain only pair labels whose \emph{both} one-copy indices belong to the common regular set used in \eqref{eq:actual-regular-fixed-time-entry-cap}. Their omitted fraction in \(R\) is at most twice the one-copy omitted fraction times \(1+o(1)\). Between two such pair labels, \(Q^d\) has matrix entry
+\((U_N^d)_{ik}\overline{(U_N^d)_{jl}}\), so its modulus is bounded by the square of the retained one-copy cap and tends to zero. Combine this pair-label deletion with the finitely many row deletions for the difference-of-powers matrices (for both static unitaries if desired); one can use the resulting index set for both retained rows and retained columns. This proves the required fixed-date entry property in the \(R\) basis for the actual \(S_0\) and the actual fixed-memory polar matrix, at any fixed omission tolerance. The restriction to \(R\) is exact because each embedded static matrix is block diagonal.
+
+Consequently \eqref{eq:adaptive-sparse-incompressibility} holds for each of these actual exterior unitaries, as well as for \(U_N\), with a common suitably slow \(k_N\) if desired. In particular their individual exterior unistochastic matrices have time-average normalized squared HS norm tending to zero on \emph{every} growing consecutive clock interval, including all intervals of length proportional to \(N\). This is about the actual powers of the actual static unitary, not powers of its one-step unistochastic matrix.
+
+For completeness, the positive second-order detector statement has the identical form on the exterior. For an actual exterior unitary \(W_N\) put \(Q_W=\operatorname{Ad} W_N\) and let \(P_W\) be the rank-\(d_N\) orthogonal projection onto the diagonal matrix units in its ordered-pair coordinate basis. The nonnegative return coefficients
+\(\operatorname{Tr}(P_W Q_W^m P_W Q_W^{-m})\)
+are precisely the sums of fourth powers of the entries of \(W_N^m\). On every length-\(N\) consecutive interval their sum is \(o(Nd_N)\) uniformly in the start. With \(r_N=e^{-s/N}\), the same geometric block summation as above yields
+\[
+    \sup_\theta\langle P_W,
+          \mathcal K_{\operatorname{Ad}Q_W}(r_N e^{-i\theta})P_W
+                 \rangle_{\rm HS}=o(Nd_N),
+\]
+and hence vanishing microscopic arc mass of \(P_W/\sqrt{d_N}\) under this further adjoint on fixed arcs of radius \(C/N\). The ambient dimension for this detector differs from that of the original scalar statistic; no estimate of \(\operatorname{Tr}\mathcal K_Q\) or of the central static product count is inferred.
+
+\emph{Actual positive time-averaged observation participation.}
+In the original physical case put
+\[
+       F_{\mathcal I}=\frac1T\sum_{m\in\mathcal I}Q^mD_AQ^{-m}
+\]
+for any consecutive interval \(\mathcal I\) of length \(T=T_N\to\infty\). This is a positive contraction with \(\operatorname{Tr}F_{\mathcal I}=N\). By cyclicity its squared HS trace is
+\[
+ \operatorname{Tr}F_{\mathcal I}^2
+   =\frac1{T^2}\sum_{m,n\in\mathcal I}
+        \operatorname{Tr}(D_AQ^{m-n}D_AQ^{n-m})
+   =\frac{N}{T}+
+     \frac2{T^2}\sum_{d=1}^{T-1}(T-d)\|P_N(d)\|_{\rm HS}^2
+   =o(N).
+\]
+The last step uses \eqref{eq:actual-individual-participation} and \(T\to\infty\). Thus its participation rank defined by
+\((\operatorname{Tr}F_{\mathcal I})^2/\operatorname{Tr}F_{\mathcal I}^2\)
+is \(\gg N\) in the precise sense that its ratio to \(N\) diverges. For any orthogonal projection \(E_N\) of rank \(O(N)\), even chosen after the interval is known,
+\(\operatorname{Tr}(E_N F_{\mathcal I})
+ \le\sqrt{\operatorname{rank} E_N}\sqrt{\operatorname{Tr}F_{\mathcal I}^2}
+ =o(N)\)
+by HS Cauchy--Schwarz. The corresponding assertion for either actual static unitary uses \(Q_W,P_W,d_N\) and gives \(\operatorname{Tr}F^2=o(d_N)\) at fixed trace \(d_N\). These are positive observation-frame participation statements, not uniform lower frame bounds or eigenphase cluster counts.
+
+\emph{Multiplicative retained observation and uniform shrinking-arc sparse projection norms.}
+There is a rank-sensitive version of the Bessel step before reinstating omitted rows. With \(s_m=\|Y_m\|_{2,d_N}^2\), \(s_L=\sum_{m<L}s_m\), and \(v^2=\|V_N\|_{2,d_N}^2\), the above cross estimate gives
+\[
+ \left\|\sum_{m<L}W_N^{-m}Y_m\right\|_{2,d_N}^2
+ \le s_L+k\mu_N\sum_{i\ne j}\sqrt{s_i s_j}
+ \le(1+(L-1)k\mu_N)s_L .
+\]
+The last inequality is Cauchy--Schwarz applied to \(\sum_m\sqrt{s_m}\). Since pairing the sum with \(V_N\) gives exactly \(s_L\), for \(s_L>0\) division of the squared Cauchy--Schwarz bound by \(s_L\) yields
+\begin{equation}
+           s_L\le(1+(L-1)k\mu_N)v^2.                    \label{eq:retained-multiplicative-bessel}
+\end{equation}
+It is trivial for \(s_L=0\). Unlike an additive \(o(1)\) bound this retains information for low-rank initial tests with \(v^2\) tending to zero.
+
+Use the slow diagonal selection already described, choosing one increasing \(j(N)\to\infty\) and \(k_N=j(N)\) and a varying retained coordinate set for each of the three unitary families \(U_N,S_0,\widehat S_N\). Each such retained set has relative codimension at most \(1/j(N)\), after absorbing the finite extra pair-row losses in the precision threshold. It satisfies entry cap at most \(j(N)^{-3}\) for all fixed differences up to \(j(N)\). These choices depend only on the dimension and the unitary family, not on any time-window center, the vectors, the projection arcs, or the selected coordinates. In particular \((L-1)k_N\mu_N\to0\) for every fixed \(L\).
+
+Take the rank-one initial contraction \(V_N=|\psi\rangle\langle e_{j_0}|\) for any physical unit vector \(\psi\) in the dimension \(d_N\) of the unitary under consideration, with a fixed coordinate column \(j_0\). Its normalized squared HS norm is \(1/d_N\). Choose arbitrary retained supports \(I_m\) of cardinality at most \(k_N\) in this column at each time. Equation \eqref{eq:retained-multiplicative-bessel}, multiplied by \(d_N\), gives
+\begin{equation}
+ \sup_{\|\psi\|=1,\ I_0,\ldots,I_{L-1}}
+           \sum_{m=0}^{L-1}\|P_{I_m}W_N^m\psi\|^2
+                         \le1+(L-1)k_N\mu_N
+                         =1+o_L(1).                   \label{eq:retained-unit-vector-sparse-observation}
+\end{equation}
+Here \(P_I\) is the orthogonal coordinate projection, and all the \(I_m\) are subsets of the one varying retained set. In particular this is an arbitrary-vector observation bound, not a mean over initial states.
+
+Let \(\delta_N\to0\) be any positive sequence, and write \(E_\theta\) for the spectral projection of the same actual unitary \(W_N\) onto the circular angular arc of radius \(\delta_N\) centered at \(\theta\). For a unit vector \(\psi\in\operatorname{ran}E_\theta\), the unitary spectral theorem and \(|e^{imx}-1|\le m|x|\) give
+\(\|W_N^m\psi-e^{im\theta}\psi\|\le m\delta_N\).
+Choose the same sparse retained set \(I\) at every date in \eqref{eq:retained-unit-vector-sparse-observation}. The squared projected norm at time \(m\) differs from \(\|P_I\psi\|^2\) by at most \(2m\delta_N\), since both projected vectors have norm at most one. Thus
+\[
+ L\|P_I\psi\|^2
+      \le1+o_L(1)+L(L-1)\delta_N .
+\]
+For each fixed \(L\) the limit superior of the squared norm is at most \(1/L\), uniformly in the spectral center, the unit vector and the retained sparse support. Take \(L\to\infty\) after the dimension limit. Therefore for each of the actual \(U_N,S_0\) and fixed-memory polar families,
+\begin{equation}
+ \sup_{\theta,\ I\subset\text{retained set},\ |I|\le k_N}
+              \|P_I E_\theta\|\longrightarrow0 .
+                                                        \label{eq:retained-sparse-shrinking-arc-diffusion}
+\end{equation}
+An empty spectral projection is interpreted as norm zero. In particular the assertion covers every fixed microscopic angular radius \(C/N\), with one retained set of relative codimension tending to zero and one slowly diverging sparse-size threshold. It constrains all such spectral subspaces in sparse retained coordinate directions, without any assumption on their rank or phase localization. It does not provide a rate, an estimate on arbitrary dense coordinate combinations, or a bound on the total microscopic spectral rank.
+
+\noindent\mbox{BGS-TRACE-1466}.
+\BgsSource{mathematics/fixed-map/native_actual_all_clock_adaptive_sparse_incompressibility.md}{Proof and scope}.
