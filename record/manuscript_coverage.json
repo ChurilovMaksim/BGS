@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "27ffbc3994feb718d8b521dd67432ac163588982d66c13579f5fd5eff7a74e0d",
+  "registry_sha256": "64bdf796050fc21f8c91b632792fef32db53af566d5b923a2dc0c9aac97a39b7",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1526,
-    "claim_sources": 1293,
-    "claims_with_prose_locator": 1381,
-    "claims_with_primary_source_breadcrumb": 620,
+    "claims": 1528,
+    "claim_sources": 1295,
+    "claims_with_prose_locator": 1383,
+    "claims_with_primary_source_breadcrumb": 622,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1526,
+    "claims_with_either_locator": 1528,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1797,
+    "maintained_topic_paths": 1799,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -55232,6 +55232,79 @@
       "formalization": [],
       "registered_boundary": "For four fixed nonzero literal physical kick powers, the complete signed balanced Weyl sector of the alternating four-block word, averaged over the full bare period, tends to zero. The proof controls actual kick coefficient mass on high-divisibility split arithmetic subgroups via exact translation twirling, compact analytic centralizer trace localization and weak Haar grids; on the remaining labels elementary prime-power Kloosterman phases decay O(N^-1/4). A separate elementary consequence of existing fixed-word Haar orthogonality gives vanishing complete two-block averages and mean squares uniformly on arbitrary growing translated date intervals. Unbalanced four-block aliases and the full signed physical Heisenberg statistic remain open.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1463",
+      "state": "proved",
+      "title": "Quantitative full-period bare spectral-charge dephasing of actual small-time kick tensors",
+      "source": "mathematics/fixed-map/native_quantitative_full_bare_charge_kick_dephasing.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 56867
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 56868
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-993",
+        "BGS-TRACE-1157",
+        "BGS-TRACE-1457",
+        "BGS-TRACE-1460",
+        "BGS-TRACE-1462"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_quantitative_full_bare_charge_kick_dephasing/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For fixed nonzero physical kick times |k_j tau|<=10^-20 and any fixed active signed/conjugate tensor, the normalized-HS projection onto EVERY exact bare-adjoint spectral charge is uniformly O(N^-c_r) for some c_r>0. The entire full-period averaged two-block squared correlation with an arbitrary unit HS test is O(N^-2c_r) by finite Plancherel. The proof constructs an exact finite-Weyl center WKB approximation, conditions on invariant low digits in a long arithmetic subperiod, and uses shortest orbit steps, uniform analytic directional small-ball and quantified derivative differencing. One independently varied bare date can be isolated even inside arbitrarily long words with other factors independent of that date. No claim for repeated same dates, arbitrary large physical times, growing tensor order, or the literal long product.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1464",
+      "state": "proved",
+      "title": "Uniform coherent cancellation on small total-chord cosets for actual fixed physical kicks",
+      "source": "mathematics/fixed-map/native_uniform_small_total_chord_coset_cancellation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 56936
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 56937
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-1447",
+        "BGS-TRACE-1462"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_uniform_small_total_chord_coset_cancellation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For arbitrary fixed nonzero integers a,b,c,d, the complete signed four-block actual-kick Weyl expansion restricted to any coset of a total-chord subgroup of cardinality o(N) tends to zero uniformly in the bare date, coset center and subgroup under a prescribed o(N) size cap. In particular the whole total-chord additive-order sector <=N^delta for fixed delta<1/2 is removed uniformly without time averaging, including the balanced zero class. This does not sum across the diverging number of high-order cosets or estimate the complete alternating word.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -60831,6 +60904,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_quantitative_full_bare_charge_kick_dephasing.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1463"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_quantitative_kick_arc_escape_growing_dephasing_corridor.md",
       "topics": [
         "fixed-map"
@@ -61629,6 +61711,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1366"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_uniform_small_total_chord_coset_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1464"
       ]
     },
     {

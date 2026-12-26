@@ -56637,3 +56637,301 @@ These are complete coherent two-block statements, with no relative translation a
 
 \noindent\mbox{BGS-TRACE-1462}.
 \BgsSource{mathematics/fixed-map/native_balanced_actual_kick_alternating_cancellation.md}{Proof and scope}.
+
+
+\paragraph{Full actual-kick dephasing along the bare arithmetic period.}
+\label{par:full-actual-kick-bare-dephasing}
+Let \(A_N=\operatorname{Op}_N(a)\) be the literal real finite-Fourier generator, \(K_N=e^{i\tau N A_N}\) its actual kick, and \(M_N\) the bare zero-twist cat on \(N=41^n\). There is a fixed small physical time \(t_0>0\), with \(t_0>\tau=10^{-80}\), such that the following holds. Fix an integer \(r\ge1\), and fixed nonzero integers \(k_1,\ldots,k_r\) with \(0<|k_j\tau|\le t_0\). In each factor independently choose the ordinary or complex-conjugate realization of both the kick and bare matrices. Write
+\[
+\begin{aligned}
+ V_N&=\bigotimes_{j=1}^r K_N^{k_j}\quad\text{(conjugating indicated factors)},\\
+ Q_b&=\bigotimes_{j=1}^r M_N\quad\text{(same choices)},\qquad D_r=N^r.
+\end{aligned}
+\]
+For normalized HS norm in dimension \(D_r\), there exist fixed constants \(c_r,C_r>0\) (depending on the fixed physical exponents) such that, uniformly over every bare-adjoint character \(\zeta^T=1\), the full-period spectral projection satisfies
+\begin{equation}
+ \sup_{\zeta^T=1}\left\|\frac1T\sum_{\ell=0}^{T-1}
+             \zeta^{-\ell}Q_b^\ell V_N Q_b^{-\ell}\right\|_{2,D_r}
+                   \le C_rN^{-c_r},\qquad T=5N/41 .
+                                                        \label{eq:full-kick-bare-dephasing}
+\end{equation}
+The displayed averages are the exact HS orthogonal spectral projections of \(\operatorname{Ad}Q_b\), since \(Q_b^T\) is scalar. For \(\zeta=1\) this is the entire bare commutant projection. In particular each microscopic bare-adjoint arc of radius \(C/N\) contains only \(O_C(1)\) possible characters and carries power-small squared projection mass of \(V_N\). There is no restriction to scalar traces or low-degree polynomials in the generator.
+
+In particular, for every fixed nonzero \(b\) with \(|b\tau|\le t_0\), uniformly over one-body matrices \(Y_N\) with \(\|Y_N\|_{2,N}\le1\),
+\begin{equation}
+ \frac1T\sum_{\ell=0}^{T-1}
+        \operatorname{tr}_N(Y_N^* M_N^\ell K_N^bM_N^{-\ell})
+                  =O(N^{-c_1})\quad\text{in modulus}. \label{eq:full-two-block-mixed}
+\end{equation}
+Orthogonality of the full bare-adjoint character projections gives directly the stronger second-moment conclusion
+\begin{equation}
+ \sup_{\|Y_N\|_{2,N}\le1}\
+ \frac1T\sum_{\ell=0}^{T-1}
+       |\operatorname{tr}_N(Y_N^* M_N^\ell K_N^bM_N^{-\ell})|^2
+                    =O(N^{-2c_1}).                    \label{eq:full-two-block-square}
+\end{equation}
+Thus the complete two-block actual-kick correlation is polynomially small on a density-one set of bare dates (by the second-moment estimate and Markov's inequality), not just a balanced Weyl subtotal. The qualitative mean and second-moment convergence would already follow from fixed-word free Haar limits and fixed-length mean ergodic averaging; the new content here is the polynomial decay for the actual full-period projection. The result does not control a long product of alternating kick and bare matrices.
+
+\emph{Actual finite-torus small-time center symbol.}
+We first give the small-time construction so that the amplitude regularity used below is justified for the actual discrete exponential. Use ordinary integer Weyls \(W_s\) with fixed symplectic convention, and choose the fixed integer rotation \(J_0\) such that \(J_0s\cdot u=\Omega(s,u)\). The exact left product by \(A_N=\sum_s a_s W_s\) acts on a smooth periodic ordinary symbol \(f\) by
+\[
+ A_N\operatorname{Op}_N(f)
+ =\operatorname{Op}_N\left(\sum_s a_s e^{2\pi i s\cdot z}
+                          f(z+J_0s/(2N))\right).
+\]
+This is termwise the exact Weyl multiplication phase. Seek an ordinary symbol for \(e^{itN A_N}\) in the form \(e^{iN S_t(z)}B_t(z)\). The principal Hamilton--Jacobi equation is
+\[
+ \partial_t S_t(z)=H(z,\nabla S_t(z)),\qquad S_0=0,\qquad
+ H(z,\xi)=\sum_s a_s e^{2\pi i s\cdot z+iJ_0s\cdot\xi/2}
+        =a(z+J_0^{\mathsf T}\xi/(4\pi)).
+\]
+The Hamiltonian \(H\) is real analytic and real valued on its real domain. The characteristic equations for this sign convention are
+\(\dot z=-H_\xi,\ \dot\xi=H_z\), with initial \(\xi=0\).
+They have smooth global periodic characteristics over a sufficiently small fixed time, and the projection of the initial graph to \(z(t)\) is a real analytic diffeomorphism of the torus. Indeed the finite Fourier support gives bounded first and second derivatives of \(H\), so the lifted characteristic map and its derivative differ from identity by \(O(|t|)\), with the \(z\)-projection a periodic small Lipschitz perturbation of the identity. The inverse follows by contraction on the lift, and the analytic inverse function theorem. The action
+\[
+ S_t(z(t))=\int_0^t
+           (\xi(s)\cdot\dot z(s)+H(z(s),\xi(s)))\,ds
+\]
+is then real analytic and periodic. Variation along the characteristic family cancels the interior terms by the characteristic equations, leaving the endpoint gradient \(\nabla S_t(z(t))=\xi(t)\) (the initial gradient is zero). Differentiating in \(t\) gives exactly the Hamilton--Jacobi equation.
+
+The small time can be chosen to contain the literal kick. In the native symbol \(\sum_s|a_s|<2\) and \(|s|_2<10\) on its finite support; these also follow directly by multiplying the displayed trigonometric factors of the generator. The combined real frequency vector of \(H\) in \((z,\xi)\) has norm \(<64\), giving first and second derivative bounds \(128\) and \(8192\) in Euclidean operator norms. Thus for \(|t|\le10^{-20}\) the characteristic projection derivative differs from identity by less than \(10^{-12}\), by the elementary flow variational bound \(e^{8192|t|}-1\). The action formula, with \(|\xi(s)|\le128|s|\), \(|z(s)-z(t)|\le128|s-t|\), and the global derivative bound on \(H\), gives the deliberately loose bound
+\[
+              \|S_t/t-a\|_\infty\le 10^8|t|
+                  \qquad (0<|t|\le10^{-20}).
+\]
+The term \(r(q)\sin(2\pi q)/100\) contributes the degree-nine \(q\)-only coefficient of magnitude \(1/800\). The zero-\(q\), first-\(p\) coefficient has magnitude \(1/200\). In particular \(S_t\) retains nonzero coefficients at these two linearly independent frequencies for all these nonzero small times. Hence one may use \(t_0=10^{-20}\), or a smaller fixed time still containing \(\tau\).
+
+Taylor-expand the above exact left product through first order after extracting the phase. For \(h_s=J_0s/(2N)\),
+\[
+ e^{iN(S_t(z+h_s)-S_t(z))}
+ =e^{iJ_0s\cdot\nabla S_t/2}
+   \left(1+\frac{i}{8N}D^2S_t[J_0s,J_0s]+O(N^{-2})\right).
+\]
+Expand \(B_t(z+h_s)\) in the same way. The leading \(iN\) term cancels the Hamilton--Jacobi phase derivative. The remaining order-one equation for \(B_t\), with \(B_0=1\), is the smooth linear transport
+\[
+ \partial_t B_t=H_\xi(z,\nabla S_t)\cdot\nabla B_t
+  -\frac18\sum_s a_s e^{2\pi i s\cdot z+iJ_0s\cdot\nabla S_t/2}
+                  D^2S_t[J_0s,J_0s]\,B_t .
+\]
+It has a smooth periodic solution with all fixed-order symbol derivatives bounded on the chosen compact time interval, by the same characteristic construction. Taylor remainder bounds are uniform in \(z,t\) at this fixed time, since the support of \(a\) is finite. Substituting the resulting ordinary symbol into the exact left product equation leaves a residual symbol of sup norm \(O(N^{-1})\), including its unit-modulus factor \(e^{iN S_t}\).
+
+To pass to the actual finite matrices with no uniform high-frequency Sobolev assumption on the residual, use the periodic residue basis \(D_u\). The gauge \(W_u=(-1)^{u_1u_2}D_{u\bmod N}\) and discrete Fourier orthogonality give for any smooth ordinary symbol \(f\) its periodic residue symbol on \(\{0,\ldots,N-1\}^2/N\) exactly as
+\[
+ f_D(z)=\frac12\bigl(f(z)+f(z+(1/2,0))
+                    +f(z+(0,1/2))-f(z+(1/2,1/2))\bigr).
+\]
+Indeed the Fourier multiplier of the expression is \((-1)^{u_1u_2}\); evaluating on the grid groups the full ordinary Fourier series into the exact residue classes. The normalized HS norm of \(\operatorname{Op}_N(f)\) is exactly the normalized discrete \(L^2\) norm of \(f_D\), by periodic Weyl orthonormality. In particular it is at most \(2\|f\|_\infty\). The residual symbol just obtained therefore gives normalized HS matrix error \(O(N^{-1})\) under Duhamel's formula with the exact unitary left propagator. We have proved that the actual \(e^{itN A_N}\), at each fixed \(|t|\le t_0\), is normalized-HS \(O(N^{-1})\)-close to the matrix with ordinary symbol \(e^{iN S_t}B_t\). Its periodic grid symbol is the above four translated terms, not an unsupported replacement by a classical multiplier.
+
+For the fixed tensor \(V_N\) the same assertion follows by a finite tensor telescoping estimate, since normalized HS norms multiply on tensor products, exact factors have norm one, and approximating factors have bounded norm. For a conjugate factor use the conjugate periodic Weyl basis, in which the grid symbol is the complex conjugate of the ordinary factor's periodic grid symbol at the reflected argument \(-z\). Thus, up to a normalized discrete \(L^2\) error \(O_r(N^{-1})\), the grid symbol of \(V_N\) in dimension \(m=2r\) is a finite sum of terms
+\begin{equation}
+                     F_N(z)=e^{iN S(z)}B(z),            \label{eq:tensor-kick-grid-wkb}
+\end{equation}
+where \(B\) is a fixed smooth bounded amplitude and \(S\) a fixed real analytic periodic sum of the translated (or reflected and negated) one-factor phases on their separate coordinates. Its nonzero Fourier support spans \(\mathbb R^m\), because every active one-factor phase retains the two independent coefficients just established and all factors are active here. For every unit vector \(e\in\mathbb R^m\) and every positive integer \(d\), \(D_e^d S\) is consequently not the zero function: at least one nonzero Fourier label has nonzero dot product with \(e\).
+
+\emph{Elementary quantitative derivative differencing.}
+We record the estimates used in the quantitative orbit argument. For a real phase \(f\) on an interval of length \(L\), suppose \(0<\lambda_-\le |f''|\le\lambda_+\le1\) throughout. The derivative has fixed sign, so the consecutive phase increments \(f(j+1)-f(j)\) are monotone, change at each step by a quantity of magnitude between \(\lambda_-\) and \(\lambda_+\), and have total variation \(O(L\lambda_+)\). Delete the increments within distance \(\sqrt{\lambda_-}\) of \(2\pi\mathbb Z\); there are at most \(O((L\lambda_++1)(1+\lambda_-^{-1/2}))\) such increments. On each remaining consecutive block the increments stay between two consecutive multiples of \(2\pi\) at distance at least \(\sqrt{\lambda_-}\). The elementary summation by parts using
+\[
+ e^{if(j)}=\frac{e^{if(j)}-e^{if(j+1)}}{1-e^{i(f(j+1)-f(j))}}
+\]
+bounds each block by \(O(\lambda_-^{-1/2})\): the reciprocal denominator has that supremum and that total variation along its monotone increment interval (integrate its derivative). There are \(O(L\lambda_++1)\) blocks, including their boundary points. Thus
+\begin{equation}
+   \frac{1}{L}\left|\sum_j e^{if(j)}\right|
+              \le C\,\frac{\lambda_++1/L}{\sqrt{\lambda_-}} .
+                                                        \label{eq:subgroup-second-derivative}
+\end{equation}
+The sums here and below are over the consecutive integer indices of the interval, with integer endpoint changes harmless at this scale.
+
+For a higher derivative, apply the elementary van der Corput differencing inequality (average the sum shifted by \(1,\ldots,H_0\), pad by zero, and expand the Cauchy--Schwarz square):
+\[
+ \left|\frac1L\sum_j e^{if(j)}\right|^2
+ \le C\left(H_0^{-1}+\frac{H_0}{L}
+       +\frac1{H_0}\sum_{h=1}^{H_0}
+          \left|\frac1L\sum_j e^{i(f(j+h)-f(j))}\right|\right).
+\]
+The inner sums run over indices for which both terms lie in the interval. Fix an order \(d\ge3\) and repeat the inequality \(s=d-2\) times, with a common parameter \(H_0=o(L)\). Discard shifts \(h<H_0N^{-\theta}\) at a cost \(O(N^{-\theta}+H_0^{-1})\) per normalized shifted sum, where \(\theta>0\) is fixed. If the original \(d\)-th derivative has fixed sign and magnitude between \(\lambda_{\rm lo},\lambda_{\rm hi}\), the second derivative after the \(s\) differences is an iterated integral of the \(d\)-th derivative over the \(s\) shift intervals. It therefore has fixed sign and magnitude between
+\[
+       \lambda_-=\lambda_{\rm lo}(H_0 N^{-\theta})^s,
+       \qquad \lambda_+=\lambda_{\rm hi} H_0^s
+\]
+(up to fixed rounding constants). Their summation intervals have length asymptotic to \(L\), since \(s\) is fixed. If \(H_0^{-1},H_0/L,N^{-\theta}\) and the bound in \eqref{eq:subgroup-second-derivative} are power-small in \(N\) uniformly for the retained shifts, the original normalized sum is power-small too: applying the \(s\) square root inequalities loses at most a fixed factor \(2^s\) in the positive exponent. This follows directly by backward induction through the displayed differencing inequality.
+
+\emph{Arithmetic subperiod and local orbit averaging.}
+Put \(p=41\), \(h=\lceil n/2\rceil\), \(q=p^{n-h-1}\), and \(s_0=5p^h\). We work for sufficiently large \(n\), so \(q\to\infty\) and \(q\asymp N^{1/2}\). In the periodic Weyl residue symbol the bare adjoint acts by the dual integer cat on grid positions: the coefficient permutation \(u\mapsto Cu\) induces \(z\mapsto C^{\mathsf T}z\) in the Fourier symbol (or its inverse if using the opposite adjoint convention). In the conjugate Weyl factors the same label permutation holds. Thus in dimension \(m=2r\) write \(\mathfrak C\) for the block diagonal dual cat. Its exact analogous period expansion gives
+\[
+ \mathfrak C^{s_0}=I+p^{h+1}\mathfrak B\bmod N,
+ \qquad \mathfrak B\bmod p\ \text{invertible},
+\]
+by transposition or inversion of the previously proved native period formula. Since \(2(h+1)\ge n\), its subgroup powers are exactly linear modulo \(N\):
+\[
+ \mathfrak C^{s_0 t}x=x+p^{h+1}t\mathfrak Bx\bmod N,
+ \qquad t\in\mathbb Z/q\mathbb Z.
+\]
+The associated subgroup orbit of the physical grid point \(z=x/N\) is therefore the translation line
+\[
+          z+t\mathfrak Bx/q\bmod\mathbb Z^m .
+\]
+It depends only on \(x\bmod q\), and this residue is constant throughout that orbit because \(q\mid p^{h+1}\). This use of the dual grid, rather than of unreduced long real cat matrices, is important.
+
+Fix \(\epsilon_0=1/20\). Discard the base residues all of whose coordinates are divisible by \(p^{\lfloor\epsilon_0 n\rfloor}\); their fraction in the full grid tends to zero, since \(q\ge p^{n/2-2}\). For any other residue its common valuation \(j<\epsilon_0 n\) is also the valuation of \(\mathfrak Bx\bmod q\), because \(\mathfrak B\) is invertible modulo \(p\). The translation line has exact order \(q'=q/p^j\), in particular \(q'\ge cN^{1/2-\epsilon_0}\). Its lifted lattice \(\mathbb Z^m+\mathbb Z(\mathfrak Bx/q)\) has covolume \(1/q'\), by the index of the cyclic subgroup modulo \(\mathbb Z^m\). Minkowski's elementary convex body bound gives a nonzero lattice vector \(v_x\) with
+\[
+ \frac1q\le |v_x|\le C_m(q')^{-1/m}
+                   \le C_m N^{-1/(2m)+\epsilon_0/m}.
+\]
+The lower bound uses that the lattice lies in \(q^{-1}\mathbb Z^m\). For large \(N\) the upper bound is less than one, so the vector is not an integer shift. Its translation modulo the torus belongs to the line subgroup. Choose it, and hence its unit direction \(e_x=v_x/|v_x|\), deterministically from the base residue \(x\bmod q\), for example by a shortest-vector rule with fixed tie breaking.
+
+For a positive physical block length \(\delta_N\) to be selected below, on the retained base residues put \(L_x=\lfloor\delta_N/|v_x|\rfloor\). Choose a representative \(t_x\bmod q\) for which the shift \(v_x\bmod\mathbb Z^m\) is realized by the subgroup element of date \(s_0t_x\); such a representative exists by construction of the lattice and can be selected depending only on \(x\bmod q\). For any \(\zeta^T=1\), its restricted character on this subgroup is \(t\mapsto\zeta^{s_0t}\), and define the weighted local average on the physical grid by
+\[
+   (\mathcal A_{N,\zeta} F)(x/N)
+   =\frac1{L_x}\sum_{j=0}^{L_x-1}
+            \zeta^{-s_0t_xj}F(x/N+jv_x).
+\]
+On discarded residues let \(\mathcal A_{N,\zeta} F=F\). Eventually every retained \(L_x\) tends to infinity uniformly. The step, length and representative are constant throughout each subgroup orbit. The subgroup character projection
+\(\Pi_{{\rm sub},\zeta}=q^{-1}\sum_{t=0}^{q-1}
+               \zeta^{-s_0t} U_t\),
+where \(U_tF(x/N)=F(\mathfrak C^{s_0t}x/N)\), obeys the exact identity
+\[
+      \Pi_{{\rm sub},\zeta}\mathcal A_{N,\zeta}F
+                         =\Pi_{{\rm sub},\zeta}F.
+\]
+Indeed for each fixed term of the local average, change the index of the subgroup sum to \(t+jt_x\bmod q\); its extra phase exactly cancels the phase of this shift. On an orbit with a stabilizer the chosen representative still implements the shift, and the incompatible characters give zero projection automatically by the subgroup sum. Discarded residues are invariant under the subgroup. The projection is orthogonal on normalized discrete \(L^2\) and hence contractive. The full-period \(\zeta\)-projection has range contained in that of the restricted subgroup character projection, so projecting further can only decrease the norm.
+
+\emph{Uniform polynomial sublevel and local cancellation in mean square.}
+Consider a term \eqref{eq:tensor-kick-grid-wkb}. Put
+\[
+ d=3m,\quad s=d-2,\quad
+ a_*=\frac{1/2-\epsilon_0}{m}=\frac{0.45}{m}.
+\]
+The step bound is \(|v_x|\le C_mN^{-a_*}\). For each unit direction \(e\), \(G_e(z)=D_e^d S(z)\) is real analytic and not identically zero by the spanning Fourier support. We need a uniform polynomial, not merely qualitative, sublevel estimate for this family. At every \((z,e)\) some derivative of \(G_e\) in \(z\), of finite order, is nonzero by analyticity and connectedness of the torus. Compactness of \(\mathbb T^m\times\mathbb S^{m-1}\) implies that there are a fixed \(J\ge1\) and \(c_*>0\) such that
+\(\max_{|\alpha|\le J}|\partial_z^\alpha G_e(z)|\ge c_*\)
+everywhere. For each derivative order \(1\le j\le J\), the order-\(j\) directional derivative as a homogeneous polynomial in the direction has its mixed derivative coefficients bounded by a fixed multiple of its values on a finite spanning directional test set. For instance evaluation on \(\{0,\ldots,j\}^m\) is injective on the space of degree-\(j\) homogeneous polynomials (by repeated elementary polynomial interpolation); normalize the finitely many nonzero vectors to unit directions. Thus if \(|G_e(z)|\) is below a sufficiently small fixed threshold, some derivative of order \(1\le j\le J\) of \(G_e\) in one of these fixed directions has magnitude at least a fixed constant. All these derivatives have uniformly bounded next spatial derivatives. Partition the torus into a fixed collection of sufficiently small coordinate cubes; in each cube meeting the sublevel set select such a derivative at one of its sublevel points. It stays bounded below in magnitude throughout the cube by the Lipschitz estimate. Slice the cube into line intervals along that direction. On each interval with the selected derivative bounded below by \(\lambda_0>0\), the measure of \(|G_e|\le u\) is at most \(C_j(u/\lambda_0)^{1/j}\): if this sublevel measure is \(v>0\), choose \(j+1\) points in it with consecutive separation at least a fixed multiple of \(v/(j+1)\) by cumulative measure, and use the order-\(j\) divided-difference mean-value formula to bound that derivative by \(C_j u/v^j\) at an intermediate point. Integrating over the slices and summing the fixed cubes proves uniformly
+\[
+              \sup_e\operatorname{area}\{|G_e|\le u\}
+                         \le C u^{1/J}\quad(0<u\le1).
+\]
+
+Choose the following fixed positive exponents (depending only on \(m\)):
+\[
+       \eta=\frac{1-a_*}{s},\qquad
+       \beta=\frac{a_*}{8(d+1)},\qquad
+       \theta=\frac{a_*}{8s}.
+\]
+The difference \(a_*-\eta=(0.35-0.45/m)/(3m-2)\) is positive for \(m\ge2\), and exceeds \(\beta+\theta\), as is seen from
+\((\beta+\theta)s\le a_*/4\le0.05625<0.125\).
+Take the physical block length \(\delta_N=c_0N^{-\beta}\), with fixed \(c_0>0\) sufficiently small compared with the uniform spatial Lipschitz bound for \(G_e\). At grid points with \(|G_{e_x}(z)|>2N^{-\beta}\), its magnitude stays at least \(N^{-\beta}\) throughout the segment of length \(\delta_N\) in direction \(e_x\).
+
+On each retained residue class \(x\bmod q\) the physical grid of possible \(x/N\) has mesh \((N/q)^{-1}=O(N^{-1/2})\), with fixed direction \(e_x\). Since \(\beta<1/2\), the fraction of conditional grid points with \(|G_{e_x}(z)|\le2N^{-\beta}\) is at most the area of \(\{|G_{e_x}|\le3N^{-\beta}\}\) for large \(N\): surround each grid point by its mesh cube and use the uniform Lipschitz bound. The preceding sublevel estimate yields \(O(N^{-\beta/J})\) uniformly. Adding the discarded residue fraction \(O(N^{-m\epsilon_0})\) gives a polynomial global bad fraction. No statement about every individual arithmetic orbit is required.
+
+At a retained good point put \(h_x=|v_x|\), \(L=L_x\asymp N^{-\beta}/h_x\), and use the real line-index phase
+\[
+       f(y)=NS(z+yv_x)-s_0t_xy\arg\zeta,\qquad 0\le y\le L,
+\]
+where any real argument of \(\zeta\) suffices. The added character phase is linear and does not change the derivatives of order at least two. The \(d\)-th derivative has fixed sign and magnitude between
+\[
+        N^{1-\beta}h_x^d \quad\text{and}\quad C N h_x^d .
+\]
+Choose \(H_0=\lfloor L N^{-\eta}\rfloor\) in the repeated differencing inequality, discarding shifts below \(H_0 N^{-\theta}\). Uniformly \(H_0 N^{-\theta}\to\infty\) polynomially, because \(L\ge cN^{a_*-\beta}\) and \(a_*-\beta-\eta-\theta>0\). Write \(\lambda_+,\lambda_-\) for the resulting second-derivative bounds after \(s\) retained differences. They satisfy
+\[
+\begin{aligned}
+ \lambda_+&\le C N h_x^d H_0^s
+       \le C N h_x^2 N^{-s(\beta+\eta)}
+       \le C N^{-a_*-s\beta},\\
+ \lambda_- L^2&\ge c N^{1-(d+1)\beta-s(\eta+\theta)}
+       =c N^{3a_*/4},\\
+ \lambda_+/\lambda_-&\le C N^{\beta+s\theta}.
+\end{aligned}
+\]
+The last ratio uses the same \(h_x\) in both derivative bounds and the two thresholds of the retained shifts. In particular the second derivative is bounded above by one eventually, and both terms of \eqref{eq:subgroup-second-derivative} are power-small:
+\(\lambda_+/\sqrt{\lambda_-}\le C N^{(-a_*-s\beta+\beta+s\theta)/2}\) and
+\(1/(L\sqrt{\lambda_-})\le C N^{-3a_*/8}\).
+All the other errors in the fixed-depth differencing inequality are power-small as well, by the choices of the exponents. Thus for some fixed \(c_1>0\) the weighted local exponential average is \(O(N^{-c_1})\), uniformly over the retained good points and all characters \(\zeta\). The fixed smooth amplitude changes by at most \(O(\delta_N)=O(N^{-\beta})\) over this shrinking physical segment, so replacement by its initial value adds only that error.
+
+On the polynomial bad fraction the average still has magnitude at most \(\|B\|_\infty\). We have proved for some fixed \(c_3>0\)
+\[
+ \sup_{\zeta^T=1}\|\Pi_{{\rm sub},\zeta}F_N\|_{2,\mathrm{grid}}
+       \le\sup_{\zeta^T=1}\|\mathcal A_{N,\zeta}F_N\|_{2,\mathrm{grid}}
+       \le C N^{-c_3}.
+\]
+This applies to each of the finitely many translated/reflected WKB symbol terms, with possibly a smaller positive exponent for their sum. The conditional mesh cube estimate and derivative test were uniform in all chart and grid-origin shifts.
+
+Finally the periodic Weyl discrete Fourier identification is an exact isometry from normalized HS matrix norm to normalized grid \(L^2\). Transfer the just-proved uniform estimate through this isometry, use the \(O_r(N^{-1})\) WKB approximation error and project further onto the full-period character. This proves \eqref{eq:full-kick-bare-dephasing} for the actual tensor kick. Write \(\Pi_\zeta\) for the full bare-adjoint character projections. The one-copy pairing with any unit HS test yields \eqref{eq:full-two-block-mixed}, and exact finite Fourier orthogonality gives, even in the fixed tensor dimension,
+\[
+ \frac1T\sum_{\ell=0}^{T-1}
+     |\langle Y,\operatorname{Ad}(Q_b)^\ell V_N\rangle_{2,D_r}|^2
+ =\sum_{\zeta^T=1}|\langle\Pi_\zeta Y,\Pi_\zeta V_N\rangle_{2,D_r}|^2
+ \le \max_\zeta\|\Pi_\zeta V_N\|_{2,D_r}^2\,\|Y\|_{2,D_r}^2 .
+\]
+This proves \eqref{eq:full-two-block-square} and the corresponding tensor statement with power \(2c_r\), without dimensional trace losses or a further tensor argument. These quantitative full-period dephasing estimates concern actual fixed small-physical-time kicks and arbitrary bare-adjoint characters. They do not bound a general alternating four-block word or the canonical Heisenberg spectrum of the product.
+
+
+The test matrix in the period estimate may depend on \(N\) arbitrarily, subject to the stated normalized HS bound. In particular, in any coherent trace with one independently varied bare-conjugated fixed kick and arbitrary other unitary factors not depending on that date, cyclically combine those factors into the single test matrix. Its normalized HS norm is one, irrespective of the number of the other factors. The full-period mean square of that trace is therefore power-small uniformly in them. Conditioning on the other independent date variables gives the same density-one conclusion for freely varied date tuples. This does not apply when the same varied date occurs in several kick factors, or to the fixed consecutive dates of a physical long Floquet word.
+\noindent\mbox{BGS-TRACE-1463}.
+\BgsSource{mathematics/fixed-map/native_quantitative_full_bare_charge_kick_dephasing.md}{Proof and scope}.
+
+
+\paragraph{Uniform coherent cancellation on small total-chord cosets.}
+Keep the literal \(K_N\), periodic residue Weyl basis \(D_u\), bare covariance, and fixed nonzero integers \(a,b,c,d\) from the four-block alternating-word setup. For a subset \(E_N\subset(\mathbb Z/N\mathbb Z)^2\), let \(J_N(\ell,E_N)\) denote the complete Weyl expansion of
+\[
+ \operatorname{tr}_N(K_N^a M_N^\ell K_N^b M_N^{-\ell}
+                       K_N^c M_N^\ell K_N^d M_N^{-\ell})
+\]
+restricted by \(u+w\in E_N\), where \(u,w\) are the first and third kick chords, respectively. Suppose \(E_N\) is any coset of a subgroup \(H_N\) of the residue chord group with \(|H_N|=o(N)\). Then
+\begin{equation}
+ \sup_{\ell\in\mathbb Z}|J_N(\ell,E_N)|\longrightarrow0 .
+ \label{eq:native-alternating-small-total-chord-coset}
+\end{equation}
+Uniformity holds over all such cosets and subgroups of cardinality at most any prescribed \(L_N=o(N)\). In particular it includes the entire sector in which the total chord has additive order at most \(N^\delta\), for any fixed \(\delta<1/2\), without averaging over the bare date. This does not control total chords of general full additive order.
+
+\emph{Displacement regularity of every fixed nonzero physical kick.}
+In the literal symbol write \(\theta=2\pi q\), \(r=(1-\cos7\theta)(1+\cos\theta)\), \(r_s=(1+\cos7\theta)(1-\cos\theta)\), and
+\[
+ A=\cos7\theta+\tfrac1{10}r+\tfrac1{100}r\sin\theta-\tfrac1{10},
+ \qquad B=\tfrac1{100}r_s,\qquad
+ a(q,p)=A(q)+B(q)\cos(2\pi p-\alpha_0).
+\]
+The fixed phase \(\alpha_0\) is immaterial here. On the interval
+\([2\pi/7-\pi/21,2\pi/7+\pi/21]\), one has \(\cos7\theta\ge1/2\) and \(B>0\). For \(F=A-B\), the leading derivative of \(\cos7\theta\) at the two ends has opposite signs and magnitude \(7\sin(\pi/3)\); the remaining terms have derivative magnitude at most \(16/10+20/100+16/100=1.96\). These inequalities use \(|r|,|r_s|\le4\), \(|r'|,|r_s'|\le16\). Further, \(|r''|,|r_s''|\le114\) and \(|(r\sin\theta)''|\le150\), so
+\[
+ F''\le-49/2+114/10+150/100+114/100<0 .
+\]
+There is therefore a unique interior maximum of \(F\) in this interval. At that position and any momentum with \(\cos(2\pi p-\alpha_0)=-1\), the symbol has a critical point with zero mixed derivative, strictly negative position curvature and strictly positive momentum curvature. This is a nondegenerate hyperbolic saddle. The derivative of its Hamiltonian flow \(\Phi_t\) there has eigenvalues \(e^{\kappa t},e^{-\kappa t}\) for a real \(\kappa\ne0\) (changing the Hamiltonian convention only rescales \(\kappa\)). Thus \(\det(D\Phi_t-I)\) is not identically zero for any fixed \(t\ne0\). Since this determinant is real analytic on the connected torus, its zero set has area zero.
+
+For each fixed nonzero \(j\in\{a,b,c,d\}\) and any \(\varepsilon>0\), choose a smooth real cutoff \(0\le\chi_j\le1\), supported in the regular displacement set \(\{\det(D\Phi_{j\tau}-I)\ne0\}\), with \(\int|1-\chi_j|^2<\varepsilon^2\). The fixed-time kick and Weyl calculus give an approximation
+\[
+ L_{j,N}=K_N^j\operatorname{Op}_N(\chi_j),\qquad
+ \|L_{j,N}\|\le1+o(1),\qquad
+ \|K_N^j-L_{j,N}\|_{2,N}\le\varepsilon+o(1).
+\]
+The operator-norm estimate follows from the fixed smooth-symbol norm bound; the normalized HS estimate is the Weyl trace of the square of \(1-\chi_j\). The associated chord coefficients obey the uniform regular displacement estimate
+\begin{equation}
+ \sup_{u\in(\mathbb Z/N\mathbb Z)^2}
+       |\operatorname{tr}_N(D_u^*L_{j,N})|\le C_{\chi_j,j}/N .
+ \label{eq:native-regular-displacement-chord-charge}
+\end{equation}
+
+Here the trace estimate is the transverse fixed-point stationary phase bound for a fixed-time semiclassical Fourier integral operator. To spell out the uniformity required, the classical canonical graph of a fixed physical kick is \(\Phi_{j\tau}\) (or its inverse in the opposite convention), and left Weyl multiplication translates this graph by the physical torus translation indexed by \(u/N\). A fixed point on the support of the right cutoff solves the displacement equation \(\Phi_{j\tau}(z)-z=\eta\bmod\mathbb Z^2\), with \(\eta\) that translation and with a nonsingular derivative, uniformly bounded away from degeneracy on the compact cutoff support. The parameter \(\eta\) ranges in a compact torus. Cover the graph on the cutoff support by finitely many generating-function charts and subdivide the cutoff so that the local displacement map is one-to-one. On each chart use the fixed-time propagator parametrix, obtained by solving the Hamilton--Jacobi equation and transport equations for the smooth literal symbol; composition of finitely many short-time parametrices covers the fixed time \(j\tau\). The trace after translation is its restriction to the diagonal. In a local phase with \(k\) auxiliary variables, the order-zero FIO kernel has the factor \(h^{-(1+k)/2}\), where \(h=1/N\) up to a fixed convention constant. In the exact torus chart comb used for fixed graph FIO composition, the discrete matrix kernel entries carry the factor \(h\) times the sampled continuum kernel; thus the unnormalized trace sum, with \(h\sum_q\), converts by Poisson summation to the corresponding diagonal-position integral, with no extra factor \(N\). Trace stationarity is in the \(1+k\) variables of diagonal position and phase variables. Its critical points are precisely the displaced fixed points, and transversality of the canonical graph to the displaced diagonal is equivalent to an invertible trace Hessian after the nondegenerate phase parametrization. Compact support and the uniform displacement derivative bound ensure uniform stationary-phase constants. The torus sampling gives the same local oscillatory trace integrals by the Poisson formula; only finitely many integer aliases can meet the stationary support, since phase-space coordinates are confined to fixed compact chart lifts, while the other terms are nonstationary and summable by integration by parts. Stationary phase cancels the displayed prefactor, giving \(O(1)\) unnormalized trace. The parametrix can be taken to arbitrary order, so the normalized trace error is \(O(N^{-2})\), for example. This proves \eqref{eq:native-regular-displacement-chord-charge} uniformly over the full translation grid; no arithmetic assumption on \(u\) or on \(\ell\) is involved.
+
+\emph{An exact norm-safe total-chord filter.}
+For a coset \(E_N=x_0+H_N\) let \(H_N^\perp\) denote the symplectic character annihilator. The exact finite character identity is
+\[
+ 1_{E_N}(u+w)=\frac1{|H_N^\perp|}\sum_{\eta\in H_N^\perp}
+             e_N\bigl(\Omega(\eta,u+w-x_0)\bigr).
+\]
+Consequently the selected trace is the weighted average of ordinary four-block traces in which both the first and third factors are conjugated by \(D_\eta\), with a unit-modulus exterior weight \(e_N(-\Omega(\eta,x_0))\). This follows directly from the Weyl commutator identity. Each trace is bounded in absolute value by the product of the four operator norms, and is stable under changing any one factor by its normalized HS error multiplied by the other three operator norms. Therefore replacing all four kicks by the corresponding \(L_{j,N}\) changes \(J_N(\ell,E_N)\) by at most \(C\varepsilon+o(1)\), uniformly in the coset, subgroup and bare date. This exact character step prevents the factor \(N\) in the crossed Fourier representation from amplifying the cutoff error.
+
+For the regular approximating kicks put \(l_j(u)=\operatorname{tr}_N(D_u^*L_{j,N})\) and \(x=u+w,\ y=v+s\). The trace condition is \(x=-C^\ell y\). The exact four-block cocycle, in the periodic basis, is
+\[
+ e_N\left(\Omega(u,C^\ell v)+\tfrac12\Omega(u,x)-\tfrac12\Omega(v,y)\right)
+\]
+with the modular inverse of \(2\) for the half factors. Define
+\(A_x(u)=l_a(u)l_c(x-u)e_N(\Omega(u,x)/2)\) and
+\(B_y(v)=l_b(v)l_d(y-v)e_N(-\Omega(v,y)/2)\).
+By normalized HS orthogonality and \eqref{eq:native-regular-displacement-chord-charge}, uniformly in \(x,y\),
+\[
+ \|A_x\|_{\ell^2}\le (C/N)\|l_c\|_{\ell^2}\le C'/N,
+ \qquad
+ \|B_y\|_{\ell^2}\le C'/N.
+\]
+The matrix \(N^{-1}e_N(\Omega(u,C^\ell v))\) is unitary as a transform on the \(N^2\) chord labels. Thus for each \(x\), with its uniquely constrained \(y\), the absolute value of the summed crossing over \(u,v\) is at most \(N\|A_x\|_2\|B_y\|_2\le C''/N\). The whole selected regular trace is bounded by \(C''|H_N|/N=o(1)\), uniformly in \(\ell,x_0,H_N\). First take \(N\to\infty\) for the fixed cutoffs and then \(\varepsilon\downarrow0\). This proves \eqref{eq:native-alternating-small-total-chord-coset}. For the stated low-order application, the set of labels of additive order at most \(N^\delta\) is the subgroup of labels killed by \(41^{\lfloor\delta n\rfloor}\), and has cardinality \(41^{2\lfloor\delta n\rfloor}=o(N)\). The result controls a growing family of actual coherent alias classes, including but not restricted to the zero-total-chord class. It does not allow summing the uniform \(o(1)\) error over all cosets, whose number diverges.
+
+\noindent\mbox{BGS-TRACE-1464}.
+\BgsSource{mathematics/fixed-map/native_uniform_small_total_chord_coset_cancellation.md}{Proof and scope}.
