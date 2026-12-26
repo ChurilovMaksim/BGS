@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1781 maintained proof notes; 10 topic views; 1510 core claim IDs.**
+**1783 maintained proof notes; 10 topic views; 1512 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1418 |
+| proved | 1420 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1579 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1581 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -379,6 +379,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual logarithmic invariant distribution and sharp low-band Weyl coboundary barrier](../mathematics/fixed-map/native_classical_invariant_distribution_sharp_low_band_coboundary_barrier.md) | `BGS-TRACE-1333` (proved) |
 | [Classical cotangent spectral uncertainty and native subcritical Weyl projection exclusion](../mathematics/fixed-map/native_classical_microlocal_subcritical_quantum_commutator_spectral_uncertainty.md) | `BGS-TRACE-1398` (proved) |
 | [Actual coherent near-gap compression and weak-mark rank saving](../mathematics/fixed-map/native_coherent_near_gap_aperture_compression_weak_mark_rank.md) | `BGS-TRACE-1336` (proved) |
+| [Collective compactness of native kick-energy transitions and regular-slab spectral diffusion](../mathematics/fixed-map/native_collective_compactness_regular_energy_transitions.md) | `BGS-TRACE-1447` (proved) |
 | [Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing](../mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | `BGS-TRACE-1293` (proved) |
 | [Complete critical modular innovation mark removal by kick caustics and invariant joining geometry](../mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) | `BGS-TRACE-1344` (proved) |
 | [Complete matched and cyclic-near itinerary sectors in the squared canonical statistic](../mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md) | `BGS-TRACE-1321` (proved) |
@@ -720,6 +721,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Quantitative actual holonomy criteria and obstructions at small winding](../mathematics/fixed-map/native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md) | `BGS-TRACE-1290` (proved) |
 | [Uniform polynomial actual generator-basis overlap and positive-density near-rotation cancellation](../mathematics/fixed-map/native_uniform_polynomial_kick_eigenbasis_overlap_critical_rails.md) | `BGS-TRACE-1366` (proved) |
 | [Uniform native short harmonics and all-clock Planck energy occupancy](../mathematics/fixed-map/native_uniform_third_harmonic_planck_energy_band.md) | `BGS-TRACE-1439` (proved) |
+| [Uniform weak exterior damping and rank-sensitive positive resolvent comparison](../mathematics/fixed-map/native_uniform_weak_exterior_damping_rank_resolvent_stability.md) | `BGS-TRACE-1448` (proved) |
 | [Actual unitary cyclic-path factorization global gauge rigidity](../mathematics/fixed-map/native_unitary_path_amplitude_factorization_global_gauge_rigidity.md) | `BGS-TRACE-1379` (proved) |
 | [Exact unmatched secular-prefix Gram invariant and completion-excess slice representation](../mathematics/fixed-map/native_unmatched_prefix_gram_completion_excess_observable.md) | `BGS-TRACE-1220` (proved) |
 | [Variance-scaled Gaussian phase metric and actual logarithmic Fourier correspondence](../mathematics/fixed-map/native_variance_scaled_spectral_tangent_logarithmic_fourier_metric.md) | `BGS-TRACE-1386` (proved) |

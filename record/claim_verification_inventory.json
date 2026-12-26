@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "e475ecf4f22320f51d5427940f40cb7fb467c95d",
+  "source_blob_sha": "b05dfbcb41c8bee2adcd842f6c9cfa40d24f48b3",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -47931,6 +47931,62 @@
       "boundary": "In the actual broad Green split off the scalar, contraction by time T=O(log N) gives exterior leakage at least (||v||-2T d)_+^2/(4T+1) for residual d and corresponding exact spectral trace comparison. More strongly, the centered microscopic Gaussian Abel detector is equivalent at scale O(N) to an explicit outgoing density L_z=C H G H* C* on the actual exterior; its trace is N+O(log^2 N), norm O(log N), and the detector square-root error is O(log N) with a logarithmic-squared memory truncation. A single static injection L_1 with trace N-1+O(tau)+o(1) suffices in the full fixed microscopic angular window, with square-root detector difference O(log^(3/2) N); checking zero angle suffices by Poisson comparison. The same static transfer for a fixed physical hole gives an exact equivalence between entire positive Planck trace O(N^2) and the exterior static nonstationary injection response O(N^2); the scalar and centered stationary sector contribute O(N^2) automatically by an exact stationary identity. No upper on the actual nonstationary static injection or full signed canonical V_N follows.",
       "evidence": [
         "evidence/research/native_broad_controllability_and_micro_injection_abel_reduction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1447",
+      "title": "Collective compactness of native kick-energy transitions and regular-slab spectral diffusion",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "The actual one-step energy transition matrices P_N are uniformly approximable in operator norm by fixed finite ranks at every fixed accuracy, for arbitrary exact generator eigenbasis; combined with the prior centered singular gap, Tr P_N^ell tends to 1 uniformly ell≥c log N for every fixed c>0. For every fixed nonzero actual iterate on compact regular energy slabs excluding a finite frequency-dependent exceptional set, collective compactness also holds. Slow finite exclusions give a varying kick-diagonal subspace of codimension o(N) with microscopic Q spectral projection compressions tending to zero in norm uniformly over centers. This is a diagonal-subspace statement, not a full Q arc count, Markov representation of U^ell, or V_N estimate.",
+      "evidence": [
+        "evidence/research/native_collective_compactness_regular_energy_transitions/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1448",
+      "title": "Uniform weak exterior damping and rank-sensitive positive resolvent comparison",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "In the actual centered broad split with T=O(log N), W=(P+wR)Q for any complex |w|≤1 satisfies norm-squared contraction after T+1 steps by at least (1−|w|²)/64. The positive Herglotz trace of arbitrary unitary/contraction rank-d modification differs by at most 4d/(1−r); rank O(N) perturbation at Planck r therefore costs O(N²). Conversely, a rank-d damped hole cannot force uniform operator-norm decay before time at least (N²−1)/d by exact dimension intersection. For the shrinking chord aperture R=N^alpha, including alpha=1/2, a logarithmic no-return horizon and fixed marking disk give exponentially small signed subtotal of histories with at most a fixed positive fraction of exterior visits. At rank-O(N) small hole the ordinary static exterior colligation unitary S_0 is rank-O(N) close to Q after identity extension, so the full positive Planck Abel O(N^2) bound is equivalent to its ordinary local spectral count, without angular-delay correction. The S_0 count itself remains unproved; no marked Poisson upper or complete signed canonical BGS result follows.",
+      "evidence": [
+        "evidence/research/native_uniform_weak_exterior_damping_rank_resolvent_stability/README.md"
       ],
       "verifiers": [],
       "formalization": [],

@@ -38377,6 +38377,56 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1447",
+      "title": "Collective compactness of native kick-energy transitions and regular-slab spectral diffusion",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_collective_compactness_regular_energy_transitions.md",
+      "dependencies": [
+        "BGS-TRACE-1351",
+        "BGS-TRACE-1361",
+        "BGS-TRACE-1428",
+        "BGS-TRACE-1439",
+        "BGS-TRACE-1443"
+      ],
+      "dependency_scope": "Independent audit PASS: complete regular action spectral clusters by reverse exact Fourier lift and rail ellipticity, fixed-order circle FIO, full exceptional op-norm removal for one step, square WKB same-branch smooth kernel with finite cluster stochastic mixing, separated cross branch TT* and finite-rank separable approximation; fixed-d analytic homology nondegeneracy, subanalytic joint fiber excision, zero-or-nonzero mixed phase split; finite-frequency slow varying high-rank projections and portable rank damping. All scopes checked.",
+      "evidence": [
+        "evidence/research/native_collective_compactness_regular_energy_transitions/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The actual one-step energy transition matrices P_N are uniformly approximable in operator norm by fixed finite ranks at every fixed accuracy, for arbitrary exact generator eigenbasis; combined with the prior centered singular gap, Tr P_N^ell tends to 1 uniformly ell≥c log N for every fixed c>0. For every fixed nonzero actual iterate on compact regular energy slabs excluding a finite frequency-dependent exceptional set, collective compactness also holds. Slow finite exclusions give a varying kick-diagonal subspace of codimension o(N) with microscopic Q spectral projection compressions tending to zero in norm uniformly over centers. This is a diagonal-subspace statement, not a full Q arc count, Markov representation of U^ell, or V_N estimate.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1448",
+      "title": "Uniform weak exterior damping and rank-sensitive positive resolvent comparison",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_uniform_weak_exterior_damping_rank_resolvent_stability.md",
+      "dependencies": [
+        "BGS-TRACE-1183",
+        "BGS-TRACE-1319",
+        "BGS-TRACE-1322",
+        "BGS-TRACE-1443",
+        "BGS-TRACE-1446"
+      ],
+      "dependency_scope": "Independent audit PASS: exact energy loss and controllability row Gram, unit-norm contradiction on finite block, full complex disk strength, ordinary Herglotz positive contraction identity, rank resolvent trace and dimension intersection. Independent shrinking-aperture audit checks exact relative Dyson tails, lifted cone and no-wrap horizon, fixed disk determinant coefficient relation and Cauchy suppression. Static S_0 unitary factor, exact rank-d difference and arc-count layer cake independently verified. The large-rank exterior damping gap and small-rank hole perturbation are distinct mechanisms; neither is a full unmarked estimate.",
+      "evidence": [
+        "evidence/research/native_uniform_weak_exterior_damping_rank_resolvent_stability/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "In the actual centered broad split with T=O(log N), W=(P+wR)Q for any complex |w|≤1 satisfies norm-squared contraction after T+1 steps by at least (1−|w|²)/64. The positive Herglotz trace of arbitrary unitary/contraction rank-d modification differs by at most 4d/(1−r); rank O(N) perturbation at Planck r therefore costs O(N²). Conversely, a rank-d damped hole cannot force uniform operator-norm decay before time at least (N²−1)/d by exact dimension intersection. For the shrinking chord aperture R=N^alpha, including alpha=1/2, a logarithmic no-return horizon and fixed marking disk give exponentially small signed subtotal of histories with at most a fixed positive fraction of exterior visits. At rank-O(N) small hole the ordinary static exterior colligation unitary S_0 is rank-O(N) close to Q after identity extension, so the full positive Planck Abel O(N^2) bound is equivalent to its ordinary local spectral count, without angular-delay correction. The S_0 count itself remains unproved; no marked Poisson upper or complete signed canonical BGS result follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

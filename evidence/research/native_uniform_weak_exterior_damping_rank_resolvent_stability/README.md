@@ -1,0 +1,9 @@
+# Independent analytic review: Uniform weak exterior damping and rank-sensitive positive resolvent comparison
+
+**Claim:** BGS-TRACE-1448.
+
+Independent audit PASS: exact energy loss and controllability row Gram, unit-norm contradiction on finite block, full complex disk strength, ordinary Herglotz positive contraction identity, rank resolvent trace and dimension intersection. Independent shrinking-aperture audit checks exact relative Dyson tails, lifted cone and no-wrap horizon, fixed disk determinant coefficient relation and Cauchy suppression. Static S_0 unitary factor, exact rank-d difference and arc-count layer cake independently verified. The large-rank exterior damping gap and small-rank hole perturbation are distinct mechanisms; neither is a full unmarked estimate.
+
+In the actual centered broad split with T=O(log N), W=(P+wR)Q for any complex |w|≤1 satisfies norm-squared contraction after T+1 steps by at least (1−|w|²)/64. The positive Herglotz trace of arbitrary unitary/contraction rank-d modification differs by at most 4d/(1−r); rank O(N) perturbation at Planck r therefore costs O(N²). Conversely, a rank-d damped hole cannot force uniform operator-norm decay before time at least (N²−1)/d by exact dimension intersection. For the shrinking chord aperture R=N^alpha, including alpha=1/2, a logarithmic no-return horizon and fixed marking disk give exponentially small signed subtotal of histories with at most a fixed positive fraction of exterior visits. At rank-O(N) small hole the ordinary static exterior colligation unitary S_0 is rank-O(N) close to Q after identity extension, so the full positive Planck Abel O(N^2) bound is equivalent to its ordinary local spectral count, without angular-delay correction. The S_0 count itself remains unproved; no marked Poisson upper or complete signed canonical BGS result follows.
+
+Analytic internal proof checks, not external refereeing, not a proof of BGS.
