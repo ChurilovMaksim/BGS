@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "e347fb3b3b8f62abbbf6e7d4bda9443dfda608318e08fdc8d0f57ac06ddfb52c",
+  "registry_sha256": "3af2d0c71fb2dda4946fe765497e97a49488f215cf34d9bc8d1470917e5067a1",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1546,
-    "claim_sources": 1313,
-    "claims_with_prose_locator": 1402,
-    "claims_with_primary_source_breadcrumb": 640,
+    "claims": 1549,
+    "claim_sources": 1316,
+    "claims_with_prose_locator": 1405,
+    "claims_with_primary_source_breadcrumb": 643,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1546,
+    "claims_with_either_locator": 1549,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1817,
+    "maintained_topic_paths": 1820,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -23578,6 +23578,18 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 5808
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60664
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60671
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60742
         }
       ],
       "primary_source_locators": [
@@ -29607,6 +29619,18 @@
           "line": 60341
         },
         {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60647
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60734
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60738
+        },
+        {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
           "line": 544
         }
@@ -29718,6 +29742,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 5790
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60677
         },
         {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
@@ -29878,6 +29906,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 5851
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60742
         },
         {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
@@ -43633,6 +43665,18 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 60356
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60664
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60677
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60742
         }
       ],
       "primary_source_locators": [
@@ -43891,6 +43935,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 60356
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60692
         }
       ],
       "primary_source_locators": [
@@ -56579,6 +56627,136 @@
       ],
       "registered_boundary": "For the literal actual corrected primitive roots, the union of every nonzero-offset cyclic self-track of length L has relative unsigned half-density mass bounded by C m^2 exp(2 sqrt(2) delta m)(lambda^{-L}+lambda^{-m/2}), where delta<10^-8 is the native derivative bound. In particular every track of length at least m/10^6 occupies exponentially small relative unsigned mass, uniformly over all offsets and positions. The proof uses exact structural conjugacy and S-invariant finite subgroup lattice packing; this describes why even exponential-size repeated-source libraries cannot cover the full unsigned primitive family. No lower bound on the signed complement or conclusion for V_N.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1483",
+      "state": "proved",
+      "title": "Conjugacy-digit near-sharp pressure-zero dephasing and joint marks on near-complete source windows",
+      "source": "mathematics/fixed-map/native_conjugacy_digit_near_sharp_pressure_dephasing.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60643
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60644
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1133",
+        "BGS-TRACE-1137",
+        "BGS-TRACE-1141",
+        "BGS-TRACE-1148",
+        "BGS-TRACE-1478",
+        "BGS-TRACE-1482"
+      ],
+      "external_dependencies": [
+        "EXT-ERDOS-TURAN-1948-DISCREPANCY"
+      ],
+      "evidence": [
+        "evidence/research/native_conjugacy_digit_near_sharp_pressure_dephasing/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativePeriodicConvolutionL1.lean",
+        "formalization/Bgs/NativeCatLatticeIndependence.lean",
+        "formalization/Bgs/AnalyticLabelPartition.lean"
+      ],
+      "registered_boundary": "For the literal source map with periods comparable to N, real packet renormalization and bounded hyperbolic conjugacy digits give near-sharp pressure-zero charged action decay rate gamma=(log lambda)/2-0.01; common conjugacy Holder exponent beta=0.98. Corrected charges 1<=|q|<=N and principal charges in the stated exponential prefactor corridor are controlled. Explicit corrected primitive library extends to all odd auxiliary periods r<=m/15 with full signed deletion costing o(1) from physical canonical energy and exponential unsigned mass. Exponentially fine structural rectangles have relative charged phase decay; arbitrary joint bounded hard marks of fixed source windows, including one contiguous 98% window, have exponentially small signed pressure-zero average under strict stated exponent margins. This is not a full chronology, zero-charge or unmarked half-density trace estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1484",
+      "state": "proved",
+      "title": "Local seam factorization and cancellation of growing unbalanced partner families",
+      "source": "mathematics/fixed-map/native_growing_multiblock_unbalanced_pair_factorization.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60728
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60729
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-765",
+        "BGS-TRACE-599",
+        "BGS-TRACE-768",
+        "BGS-TRACE-1141",
+        "BGS-TRACE-1148",
+        "BGS-TRACE-1478",
+        "BGS-TRACE-1479"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_growing_multiblock_unbalanced_pair_factorization/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeConditionalProductSums.lean",
+        "formalization/Bgs/NativeMatchedLoopFactorization.lean"
+      ],
+      "registered_boundary": "For genuine corrected primitive ordered pairs built from k distinct doubled source blocks on each shore and one macroscopic-in-block shared loop, k<=N^(1/3), d approximately N/k, exact local seam phase, amplitude and feedback factorization permits independent charged-block integration conditional on neighboring roots. The entire once-counted selected signed contribution is O(exp(-c N^(2/3))), with factorized main term exp(-cN) and subexponential geometric/bad-source error. Growing k proportional to log N yields unsigned selected subtotal at least c N^(3/2)/log²N. This is an actual corrected selected ordered-pair sector, not deletion of arbitrary target interactions or the full unmarked sum.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1485",
+      "state": "proved",
+      "title": "Balanced primitive permutation pairs with no long self-tracks and full seam telescope for variable lengths",
+      "source": "mathematics/fixed-map/native_balanced_noselftrack_permutations_full_seam_telescope.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60922
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 60923
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-599",
+        "BGS-TRACE-765",
+        "BGS-TRACE-772",
+        "BGS-TRACE-1141",
+        "BGS-TRACE-1482",
+        "BGS-TRACE-1484"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_balanced_noselftrack_permutations_full_seam_telescope/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/BalancedSeamTelescope.lean",
+        "formalization/Bgs/NativeConditionalProductSums.lean"
+      ],
+      "registered_boundary": "For growing balanced partner cycles of distinct primitive source blocks used once on each shore with different successor/predecessor geometry, exact maximal threshold runs recover cuts and exclude long within-target self-tracks. The full corrected seam endpoint potential telescopes for every Holder defect, giving conditional stable-coordinate factorization of amplitude and exact feedback as well as action phase. Variable source lengths in windows |d_i-floor(m/k)|<=N^eta, eta<beta/2, k proportional to log N, retain primitive targets including even clocks, exact once counting, and yield signed selected canonical contribution O(exp(-c log²N)) despite unsigned lower exp(c′ log²N). This addresses a genuinely no-repeat partner sector; free length compositions, shared adjacency, near-stationary seam geometry and arbitrary generic pairs remain open.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -59746,6 +59924,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_balanced_noselftrack_permutations_full_seam_telescope.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1485"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_band_flat_character_sharpness.md",
       "topics": [
         "fixed-map"
@@ -60013,6 +60200,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1339"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_conjugacy_digit_near_sharp_pressure_dephasing.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1483"
       ]
     },
     {
@@ -61100,6 +61296,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-973"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_growing_multiblock_unbalanced_pair_factorization.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1484"
       ]
     },
     {

@@ -485,3 +485,7 @@ truth of every mathematical dependency.
 ### Uniform annular functional calculus (26 December 2026)
 
 - C. Badea, B. Beckermann and M. Crouzeix, *Intersections of several disks of the Riemann sphere as K-spectral sets*, Commun. Pure Appl. Anal. 8 (2009), 37–54, DOI:10.3934/cpaa.2009.8.37; arXiv:0807.3136v2. Theorem 1.2 supplies the uniform symmetric-annulus bound for invertible one-mode weighted-packet multiplication operators in TRACE-1478. It does not supply a quantum spectral-statistics theorem.
+
+### Finite phase discrepancy (26 December 2026)
+
+- P. Erdős and P. Turán, *On a problem in the theory of uniform distribution. I*, Proc. Koninkl. Nederl. Akad. Wetensch. 51 (1948), 1146–1154; [primary PDF](https://users.renyi.hu/~p_erdos/1948-02.pdf). Theorem III gives the finite additive interval discrepancy used for the conditional periodic-root phase law in TRACE-1483; finite positive weights are treated by rational replication.

@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1546 registered claims: 1454 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1549 registered claims: 1457 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1436 claims)
+### TRACE family (1439 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2672,5 +2672,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1480` | **PROVED** | Collective actual marked-word dephasing and local-edit obstruction |
 | `BGS-TRACE-1481` | **PROVED** | Smooth coboundary normal forms and enlarged physical spectral matching corridors |
 | `BGS-TRACE-1482` | **PROVED** | Global unsigned coverage obstruction for macroscopic repeated-source primitive libraries |
+| `BGS-TRACE-1483` | **PROVED** | Conjugacy-digit near-sharp pressure-zero dephasing and joint marks on near-complete source windows |
+| `BGS-TRACE-1484` | **PROVED** | Local seam factorization and cancellation of growing unbalanced partner families |
+| `BGS-TRACE-1485` | **PROVED** | Balanced primitive permutation pairs with no long self-tracks and full seam telescope for variable lengths |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

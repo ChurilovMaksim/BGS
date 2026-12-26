@@ -39334,6 +39334,100 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1483",
+      "title": "Conjugacy-digit near-sharp pressure-zero dephasing and joint marks on near-complete source windows",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_conjugacy_digit_near_sharp_pressure_dephasing.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1133",
+        "BGS-TRACE-1137",
+        "BGS-TRACE-1141",
+        "BGS-TRACE-1148",
+        "BGS-TRACE-1478",
+        "BGS-TRACE-1482"
+      ],
+      "dependency_scope": "Independent audit PASS of real auxiliary exact renorm compactness, small Weyl displacement near-isometry, bounded integer digit rounding and cyclic Green periodization, global Holder conjugacy, Fourier/Jackson shell estimate, all-mode analytic multiplier and actual charge bound c/ell, explicit lattice packing and geometric r<=m/15 extension, uniform relative phase and additive Erdős–Turán discrepancy, arbitrary joint cell-mask smoothing/Parseval with strict margins. Primary finite discrepancy theorem reviewed; finite cyclic convolution, rational-vector and weighted probability steps only are linked to Lean.",
+      "evidence": [
+        "evidence/research/native_conjugacy_digit_near_sharp_pressure_dephasing/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the literal source map with periods comparable to N, real packet renormalization and bounded hyperbolic conjugacy digits give near-sharp pressure-zero charged action decay rate gamma=(log lambda)/2-0.01; common conjugacy Holder exponent beta=0.98. Corrected charges 1<=|q|<=N and principal charges in the stated exponential prefactor corridor are controlled. Explicit corrected primitive library extends to all odd auxiliary periods r<=m/15 with full signed deletion costing o(1) from physical canonical energy and exponential unsigned mass. Exponentially fine structural rectangles have relative charged phase decay; arbitrary joint bounded hard marks of fixed source windows, including one contiguous 98% window, have exponentially small signed pressure-zero average under strict stated exponent margins. This is not a full chronology, zero-charge or unmarked half-density trace estimate.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-ERDOS-TURAN-1948-DISCREPANCY"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePeriodicConvolutionL1.lean",
+        "formalization/Bgs/NativeCatLatticeIndependence.lean",
+        "formalization/Bgs/AnalyticLabelPartition.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1484",
+      "title": "Local seam factorization and cancellation of growing unbalanced partner families",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_growing_multiblock_unbalanced_pair_factorization.md",
+      "dependencies": [
+        "BGS-TRACE-765",
+        "BGS-TRACE-599",
+        "BGS-TRACE-768",
+        "BGS-TRACE-1141",
+        "BGS-TRACE-1148",
+        "BGS-TRACE-1478",
+        "BGS-TRACE-1479"
+      ],
+      "dependency_scope": "Independent audit PASS exact isolated bracket and seam phase reference, uniform joint Holder defects of log unstable/feedback and straight physical connector comparison, residual relative O(Nm exp(-c d_min)) with positive C^k cost, unique C primitive and cross-duration/cut no-slide proof, conditional independent set, exact root and schedule counts, unsigned lower. Partial Lean finite product summation and matched common phase factorization only.",
+      "evidence": [
+        "evidence/research/native_growing_multiblock_unbalanced_pair_factorization/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For genuine corrected primitive ordered pairs built from k distinct doubled source blocks on each shore and one macroscopic-in-block shared loop, k<=N^(1/3), d approximately N/k, exact local seam phase, amplitude and feedback factorization permits independent charged-block integration conditional on neighboring roots. The entire once-counted selected signed contribution is O(exp(-c N^(2/3))), with factorized main term exp(-cN) and subexponential geometric/bad-source error. Growing k proportional to log N yields unsigned selected subtotal at least c N^(3/2)/log²N. This is an actual corrected selected ordered-pair sector, not deletion of arbitrary target interactions or the full unmarked sum.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeConditionalProductSums.lean",
+        "formalization/Bgs/NativeMatchedLoopFactorization.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1485",
+      "title": "Balanced primitive permutation pairs with no long self-tracks and full seam telescope for variable lengths",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_balanced_noselftrack_permutations_full_seam_telescope.md",
+      "dependencies": [
+        "BGS-TRACE-599",
+        "BGS-TRACE-765",
+        "BGS-TRACE-772",
+        "BGS-TRACE-1141",
+        "BGS-TRACE-1482",
+        "BGS-TRACE-1484"
+      ],
+      "dependency_scope": "Independent PASS of two-axis fixed color boxes and exact .90 delta threshold run recovery, primitive even-clock geometry, label/cyclic multiplicities, connector sign and nonzero conditional derivative, uniform weighted periodic law and entropy. Independent PASS of exact U_f/S_f endpoint-tail telescope for arbitrary Holder f, bounded joint-mark regularity and exact imaginary feedback, all stable coordinates factor, variable lengths and recovered cuts, signed entropy/unsigned lower. Partial Lean permutation reindexing seam telescope and finite product sums. No assertion global balance of all pairs.",
+      "evidence": [
+        "evidence/research/native_balanced_noselftrack_permutations_full_seam_telescope/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For growing balanced partner cycles of distinct primitive source blocks used once on each shore with different successor/predecessor geometry, exact maximal threshold runs recover cuts and exclude long within-target self-tracks. The full corrected seam endpoint potential telescopes for every Holder defect, giving conditional stable-coordinate factorization of amplitude and exact feedback as well as action phase. Variable source lengths in windows |d_i-floor(m/k)|<=N^eta, eta<beta/2, k proportional to log N, retain primitive targets including even clocks, exact once counting, and yield signed selected canonical contribution O(exp(-c log²N)) despite unsigned lower exp(c′ log²N). This addresses a genuinely no-repeat partner sector; free length compositions, shared adjacency, near-stationary seam geometry and arbitrary generic pairs remain open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/BalancedSeamTelescope.lean",
+        "formalization/Bgs/NativeConditionalProductSums.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
