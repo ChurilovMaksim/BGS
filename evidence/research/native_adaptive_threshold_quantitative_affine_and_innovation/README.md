@@ -1,0 +1,11 @@
+# Independent analytic review: Adaptive high-chord quantitative affine mixing and signed fixed-lag moving-bin deletion
+
+**Claim:** BGS-TRACE-1467.
+
+Independent regular proof and two fresh analytic PASS audits: TRACE1188/1195 quantitative stationary parameter and cutoffs d=R^-delta,c0=R^-alpha, macro Gram threshold, dyadic aliases and small-input uniform bounds; low single-column high-output packing with arbitrarily slow R; exact TRACE1195/1202 character expansion, disjoint interval selection, adaptive date-dependent disjoint high-bin assignments, threshold coefficient entropy, truncated inclusion-exclusion and scalar exclusion. Root independently inspected cutoff exponents and checked scope against the earlier stronger qualitative TRACE1181; the quantitative adaptive R estimate is new, not duplicate one-step mixing.
+
+For every fixed translated lag r and beta<1/2, every affine high-input or high-output block above arbitrary cutoff 2≤R≤N^beta has norm O(R^-kappa) with a fixed nonexplicit positive exponent, uniformly in translations and affine cosets. This makes the high-only innovation and moving disjoint high-bin signed union small at threshold m R_N^-eta for any R_N tending arbitrarily slowly to infinity, bin cardinal ≤ceil(R_N^delta), with exact complete once-counted subtotal O(exp(-c m R_N^-eta log R_N)). The exceptional low-color set is O(R_N²).  The joint once-counted union with any fixed-density vertex, affine-lag, and connected affine-pattern partitions also has the same decay after its exact scalar membership is removed, with each mixed intersection controlled through disjoint memory-flushing buffers and bounded fixed-density marks. No shrinking-threshold low-color, growing-lag, or full canonical coherent limit follows.
+
+ Independent PASS mixed fixed-density/high-adaptive extension: buffered selected high intervals with R0+1 padding, exact partial expansion of only O(S) low marks, bounded character l1 budget, ordinary augmented block norm and common memory intertwining, one dimension cost, low-count Cauchy and signed inclusion-exclusion; no low-threshold Boolean expansion or shrinking low-color result.
+
+Analytic internal proof checks, not external refereeing, not a proof of BGS.
