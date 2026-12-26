@@ -38478,6 +38478,57 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1451",
+      "title": "Actual fixed finite-memory polar unitary preserving full canonical and Abel statistics",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_fixed_memory_static_polar_transfer.md",
+      "dependencies": [
+        "BGS-TRACE-1351",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1447",
+        "BGS-TRACE-1450"
+      ],
+      "dependency_scope": "Independent audit PASS: uniform TRACE1366 polynomial overlap every exact generator basis, SVD rank O(N^(1-c/2)) plus small remainder, fixed k with rho^k/(1-rho)<1/4 and N^-3 error, exact telescoping rank and polar rank comparison, signed perturbation and normalized positive trace estimates. No fixed one-step exterior simplification or unmarked count claimed.",
+      "evidence": [
+        "evidence/research/native_fixed_memory_static_polar_transfer/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the actual centered kick-diagonal static scattering, a fixed number of interior Green steps suffices: prior uniform polynomial Pmax and the centered singular gap imply SVD small-rank plus tiny-norm decomposition of a fixed power, and a fixed-memory polar unitary preserves the signed canonical and normalized Planck positive Abel quantities up to o(1). The physical left pair-energy phase factorization remains exact. The memory degree is fixed but not explicit numerical, and this is not a fixed-length exterior trajectory approximation or an actual spectral count.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1452",
+      "title": "Actual static exterior unistochastic uniform mixing and collective compactness",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_static_exterior_unistochastic_mixing.md",
+      "dependencies": [
+        "BGS-TRACE-1351",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1447",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1451",
+        "BGS-TRACE-993",
+        "BGS-TRACE-106"
+      ],
+      "dependency_scope": "Independent audit PASS: both B and C row/column ℓ² norms controlled by Pmax, Green inverse bounded, squared-entry row/column error via Cauchy and Schur, exterior centered zero extension to full pair, tensor product compact approximants and exact stochastic invariance, earlier finite-rank/Schatten logarithmic trace argument. Physical phase factorization preserves modulus; independent twist audit verifies fixed-harmonic single-kick Haar law, exact normalized pair-phase mean, two-step centered contraction and compact trace decay. Extensive partial histogram audit checks uniform marked mean/gap, exact Fourier coefficient extraction and entropy bound for all histogram classes. No Heisenberg-time coherent conclusion.",
+      "evidence": [
+        "evidence/research/native_static_exterior_unistochastic_mixing/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "The exact native static exterior unitary and the fixed-memory polar model have squared-entry transition matrices within O(sqrt(Pmax)) in operator norm of the exterior compression of P tensor P, uniformly in physical phase parameter. The polar correction is controlled by the exact finite-dimensional defect supports. The actual centered singular gap and collective compactness follow, with the trace of classical transition powers tending to 1 at any logarithmic time with positive coefficient. At the literal fixed tau every fixed nonzero occupation-phase harmonic of the squared-amplitude exterior closed-path measure tends to zero uniformly for m at least a log N, for every fixed a>0. At Heisenberg times exponential cancellation remains after conditioning on partial left and right occupation histograms of a sufficiently small fixed positive fraction of generator labels, in total variation summed over those classes. These are incoherent probabilities only, not the signed static trace or coherent |S0^m|^2.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

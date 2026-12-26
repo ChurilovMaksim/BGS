@@ -54473,3 +54473,267 @@ The exact stationary graph correspondence identifies \(\ker(Q-I)\) and \(\ker(S_
 
 \noindent\mbox{BGS-TRACE-1450}.
 \BgsSource{mathematics/fixed-map/native_unconditional_static_scattering_signed_positive_transfer.md}{Proof and scope}.
+
+
+\section{Fixed finite-memory static scattering transfer}
+
+\paragraph{Fixed finite memory and a unitary static approximation.}
+\label{par:kick-diagonal-fixed-static-memory}
+The centered one-step kick-diagonal transition \(A\) has \(\|A\|\le\rho<1\). For the actual block splitting, write
+\[
+ S_0(\tau)=D+C(I-A)^{-1}B .
+\]
+The diagonal kick acts trivially on the kick-diagonal space, so \(A,B\) are independent of \(\tau\), and \(C=K_R(\tau)C_b,\ D=K_R(\tau)D_b\), where \(K_R(\tau)\) is the exterior adjoint-kick unitary and \(C_b,D_b\) are the bare blocks. We use the already established uniform polynomial maximum-entry bound of the native one-step stochastic transition \(P_N\):
+\[
+ \max_{i,j}(P_N)_{ij}\le C N^{-c},\qquad c>0,
+\]
+valid in every exact generator eigenbasis (the exponent need not be explicit).
+
+There exists one fixed integer \(k\), independent of \(N\) and \(\tau\), such that the truncated scattering operator and its polar factor,
+\[
+ T_N(\tau)=D+C\sum_{j=0}^{k-1}A^jB,\qquad
+ \widehat S_N(\tau)=T_N(\tau)\bigl(T_N(\tau)^*T_N(\tau)\bigr)^{-1/2},
+\]
+are well-defined for large \(N\). More precisely, \(S_0(\tau)-\widehat S_N(\tau)\) is a sum of a rank-\(O(N^{1-c/2})\) operator and an operator of norm \(O(N^{-3})\), through a unitary intermediate comparison. The exact phase factorization is preserved:
+\[
+ \widehat S_N(\tau)=K_R(\tau)\widehat S_N(0).
+\]
+Consequently both the signed fixed-clock comparison in
+\eqref{eq:kick-diag-unconditional-static-signed} and the positive Poisson comparison in
+\eqref{eq:kick-diag-unconditional-static-positive} remain valid with \(\widehat S_N\) in place of \(S_0\).
+
+Indeed, since \(A\) is the centered restriction of the doubly stochastic \(P_N\), its unnormalized matrix Hilbert--Schmidt norm satisfies
+\[
+ \|A\|_{\mathrm{HS}}^2\le\|P_N\|_{\mathrm{HS}}^2
+   =\sum_{i,j}(P_N)_{ij}^2
+   \le N\max_{i,j}(P_N)_{ij}\le C N^{1-c}.
+\]
+Truncating the singular-value decomposition of \(A\) at \(N^{-c/4}\) gives \(A=F_N+E_N\), with
+\[
+ r_N:=\operatorname{rank}F_N\le C N^{1-c/2},
+ \qquad \|E_N\|\le N^{-c/4}.
+\]
+Choose \(k\ge \lceil12/c\rceil\) large enough that \(\rho^k/(1-\rho)<1/4\). This is a fixed integer, and \(\|E_N^k\|\le N^{-3}\). The noncommutative telescoping identity
+\[
+ A^k-E_N^k=\sum_{j=0}^{k-1}A^jF_NE_N^{k-1-j}
+\]
+has rank at most \(k r_N=O(N^{1-c/2})\). Therefore
+\[
+ S_0-T_N=CA^k(I-A)^{-1}B=L_N+Z_N,
+ \qquad \operatorname{rank}L_N=O(N^{1-c/2}),\qquad
+ \|Z_N\|=O(N^{-3}).
+\]
+Because \(\|B\|,\|C\|\le1\), the full tail has norm at most \(\rho^k/(1-\rho)<1/4\). Thus \(T_N\) and \(T_N^0=S_0-L_N\) are invertible with singular values in \([1/2,2]\) eventually. Define the unitary \(V_N^0=\operatorname{polar}(T_N^0)\). Since the range of
+\[
+ (T_N^0)^*T_N^0-I=-S_0^*L_N-L_N^*S_0+L_N^*L_N
+\]
+lies in \(\operatorname{ran}(S_0^*L_N)+\operatorname{ran}(L_N^*)\), its rank is at most \(2\operatorname{rank}L_N\). Exact spectral calculus gives the same rank bound for \(((T_N^0)^*T_N^0)^{-1/2}-I\), hence
+\[
+ \operatorname{rank}(V_N^0-S_0)\le3\operatorname{rank}L_N
+        =O(N^{1-c/2}).
+\]
+The polar map is uniformly operator-Lipschitz on the present bounded-invertible matrices: compare \(T^*T\) on \([1/4,4]\) and apply the inverse-square-root integral
+\[
+ B^{-1/2}=\frac1\pi\int_0^\infty t^{-1/2}(B+tI)^{-1}\,dt
+\]
+with the resolvent identity. Thus \(\|\widehat S_N-V_N^0\|\le C\|Z_N\|=O(N^{-3})\). A unitary left factor passes through the polar map, giving the stated exact phase factorization.
+
+For \(S_0\) and \(V_N^0\), the signed spectral rank comparison bounds the normalized weighted trace difference by \(O(\operatorname{rank}(S_0-V_N^0)/N)=O(N^{-c/2})=o(1)\). The positive Poisson rank comparison gives \(O(N^{2-c/2})=o(N^2)\) uniformly in angle at radius \(r=e^{-a/N}\) with \(a\) in a compact subinterval of \((0,\infty)\). For \(V_N^0\) and \(\widehat S_N\), telescoping unitary powers gives an unnormalized trace difference of size at most \(\dim(R)\,m\,O(N^{-3})=O(1)\) for \(m=O(N)\); after summing the fixed weighted clock band and normalizing by \(N^2\), this is \(O(N^{-1})\). The resolvent identity likewise bounds their Poisson trace difference by
+\[
+ C\dim(R)(1-r)^{-2}O(N^{-3})=O(N),
+\]
+uniformly in angle and the same radial parameters. The preceding unconditional static transfer now yields the asserted comparisons for the literal adjoint \(Q\).
+
+The finite memory length depends on the constants of the previous native maximum-entry bound and singular gap, but not on the matrix dimension. No one-pass claim is made. The approximation preserves the full weighted and positive statistics, rather than evaluating their unknown nonstationary values.
+
+\noindent\mbox{BGS-TRACE-1451}.
+\BgsSource{mathematics/fixed-map/native_fixed_memory_static_polar_transfer.md}{Proof and scope}.
+
+
+\section{Uniform incoherent mixing of the static exterior transition}
+
+\paragraph{Uniform stochastic mixing of the native static exterior.}
+\label{par:kick-diagonal-static-exterior-markov-mixing}
+In any exact generator eigenbasis write \(M=(M_{ik})\) for the bare quantum map and \(P_N=(|M_{ik}|^2)\) for its doubly stochastic transition matrix. The previous native results give
+\[
+ p_N:=\max_{i,k}(P_N)_{ik}\le C N^{-c},\qquad
+ \|P_N|_{\mathbf 1^\perp}\|\le\rho<1
+\]
+for fixed \(c>0\) and \(\rho\), and collective operator-norm compactness of \(P_N\). Use the same centered kick-diagonal splitting as above, with exterior ordered-pair labels
+\[
+ \mathcal R_N=\{(i,j):i\ne j\},\qquad L=|\mathcal R_N|=N(N-1).
+\]
+Let \(V\) denote either the exact static exterior \(S_0\) or the fixed finite-memory polar unitary \(\widehat S_N\) of the preceding construction. Define
+\[
+ \mathcal P_V=(|V_{pq}|^2)_{p,q\in\mathcal R_N},\qquad
+ P_{\otimes,R}=(P_N\otimes P_N)|_{\mathcal R_N\times\mathcal R_N}.
+\]
+We prove, uniformly in all diagonal kick phases,
+\begin{equation}
+ \max_{p,q}|V_{pq}|\le C p_N,\qquad
+ \|\mathcal P_V-P_{\otimes,R}\|\le C\sqrt{p_N}.
+ \label{eq:static-exterior-markov-comparison}
+\end{equation}
+In particular \(\mathcal P_V\) is collectively compact in operator norm, and there is \(\rho_1<1\) for all sufficiently large \(N\) such that
+\begin{equation}
+ \|\mathcal P_V^m-L^{-1}\mathbf 1\mathbf 1^*\|\le\rho_1^m
+ \qquad (m\ge1).
+ \label{eq:static-exterior-markov-gap}
+\end{equation}
+For every fixed \(a>0\) the incoherent closed-word subtotal satisfies
+\begin{equation}
+ \sup_{m\ge a\log N}\bigl|\operatorname{Tr}\mathcal P_V^m-1\bigr|
+       \longrightarrow0.
+ \label{eq:static-exterior-markov-logtrace}
+\end{equation}
+Thus its normalization is controlled throughout the Heisenberg scale by a fixed stochastic mixing mechanism on the actual exterior. The signed trace of \(V^m\) is a different quantity.
+
+For the exact static operator first work with the bare blocks. For \(p=(i,j)\), \(q=(k,l)\), the off-diagonal block satisfies
+\[
+ (D_b)_{pq}=M_{ik}\overline{M_{jl}} .
+\]
+Hence its entry modulus is at most \(p_N\) and \(|D_b|^2=P_{\otimes,R}\) entrywise. Every row of \(C_b\) has Euclidean norm at most \(\sqrt{p_N}\), because on the entire diagonal input space the squared row norm is
+\(\sum_a (P_N)_{ia}(P_N)_{ja}\le p_N\). Restricting to centered diagonal inputs can only decrease this norm. Every column of \(B_b\) has similarly squared norm at most
+\(\sum_a(P_N)_{ak}(P_N)_{al}\le p_N\). Both block operator norms are at most one. Since \(\|(I-A)^{-1}\|\le (1-\rho)^{-1}\), the correction \(C_b(I-A)^{-1}B_b\) has entries bounded by \(C p_N\), and all its row and column Euclidean norms bounded by \(C\sqrt{p_N}\). The exterior kick is diagonal unitary, so left multiplication by \(K_R\) preserves these estimates for the actual correction \(C(I-A)^{-1}B\).
+
+It follows that the static unitary \(S_0=D+C(I-A)^{-1}B\) has all entry moduli at most \(C p_N\). The sum over any row of the absolute probability differences \(\bigl||S_{0,pq}|^2-|D_{pq}|^2\bigr|\) is bounded, by Cauchy--Schwarz, by the row norm of \(S_0-D\) times the sum of the corresponding row norms of \(S_0\) and \(D\). The latter sum is at most two by unitarity and block compression. The same holds for columns. The Schur bound therefore gives \eqref{eq:static-exterior-markov-comparison} for \(S_0\), noting that \(|D|^2=|D_b|^2\).
+
+For the finite-memory polar approximation, use the exact unitary block identities
+\[
+ BB^*=I_P-AA^*,\qquad C^*C=I_P-A^*A .
+\]
+These are bounded below by \((1-\rho^2)I_P\). Let \(E_B,E_C\) be the exterior orthogonal projections onto \(\operatorname{ran}B^*,\operatorname{ran}C\), respectively. Thus
+\[
+ E_B=B^*(BB^*)^{-1}B,\qquad E_C=C(C^*C)^{-1}C^*,
+ \qquad (E_B)_{qq},(E_C)_{pp}\le\frac{p_N}{1-\rho^2},
+\]
+by the same column and row estimates. The exact static identity
+\(C(I-A)^{-1}=S_0X^*\), where \(X=(I-A)^{-1}B\), proves that \(S_0\) maps \(\operatorname{ran}B^*\) onto \(\operatorname{ran}C\). The memory truncation \(T_N=D+C\sum_{j=0}^{k-1}A^jB\) differs from \(S_0\) by an operator supported between these two ranges. Therefore
+\(Z=S_0^*T_N=I+E_B(Z-I)E_B\). The fixed-memory construction ensures invertibility, so its polar factor is the identity on \((\operatorname{ran}B^*)^\perp\). Consequently
+\[
+ \widehat S_N-S_0=E_C(\widehat S_N-S_0)E_B,\qquad
+ \|\widehat S_N-S_0\|\le2 .
+\]
+Each entry of this difference is bounded by
+\(2\sqrt{(E_C)_{pp}(E_B)_{qq}}\le C p_N\), while its row and column Euclidean norms are at most \(C\sqrt{p_N}\). The estimates already proved for \(S_0-D\) now also hold for \(\widehat S_N-D\), proving \eqref{eq:static-exterior-markov-comparison} for both choices of \(V\).
+
+Since \(V\) is unitary, \(\mathcal P_V\) is doubly stochastic on the exterior labels. The full tensor \(P_N\otimes P_N\) has singular norm at most \(\rho\) on the complement of the full constant vector: its decomposition into the scalar and centered spaces of each leg yields bounds \(\rho,\rho,\rho^2\) on the three nonconstant blocks. Zero extension of a centered exterior vector to the full ordered-pair space is still centered, and restriction of the resulting output to the exterior does not increase its norm. Thus \(P_{\otimes,R}\) has norm at most \(\rho\) on centered exterior inputs; by \eqref{eq:static-exterior-markov-comparison} the corresponding restriction of \(\mathcal P_V\) has norm at most \(\rho+C\sqrt{p_N}\le\rho_1<1\) eventually. Double stochasticity ensures that the centered subspace reduces \(\mathcal P_V\). Iteration proves \eqref{eq:static-exterior-markov-gap}. In particular the pointwise transition probabilities tend uniformly to \(1/L\) with relative error \(o(1)\) once \(m\ge C_0\log N\) for a suitably large fixed \(C_0\).
+
+For the stronger trace mixing window, collective compactness of \(P_N\) implies the same for its full tensor: approximate \(P_N\) at any fixed accuracy by a uniformly finite-rank matrix and tensor the approximation, using the uniform operator bound on \(P_N\). Compression does not increase rank or error, and the difference in \eqref{eq:static-exterior-markov-comparison} tends to zero uniformly. Thus for each fixed \(\varepsilon>0\) the centered part \(W_N=\mathcal P_V|_{\mathbf1^\perp}\) has all singular values beyond some fixed index \(J_\varepsilon\) at most \(\varepsilon\), while every singular value is at most \(\rho_1\). The Schatten H\"older inequality gives, for integer \(m\ge1\),
+\[
+ |\operatorname{Tr}W_N^m|\le\|W_N\|_m^m
+   =\sum_j s_j(W_N)^m
+   \le J_\varepsilon\rho_1^m + L\varepsilon^m.
+\]
+For any fixed \(a>0\) choose \(0<\varepsilon<e^{-3/a}\). Both terms then tend to zero uniformly for \(m\ge a\log N\), since \(L\le N^2\). Adding back the exact constant-line eigenvalue gives \eqref{eq:static-exterior-markov-logtrace}.
+
+Finally the exact word expansion
+\[
+ \operatorname{Tr}\mathcal P_V^m
+ =\sum_{p_1,\ldots,p_m\in\mathcal R_N}
+          \prod_{j=1}^m |V_{p_jp_{j+1}}|^2,\qquad p_{m+1}=p_1,
+\]
+is the total squared absolute amplitude of individual closed exterior words. It is not the trace of \(|V^m|^2\) entrywise, nor the signed trace of \(V^m\). The above mixing theorem involves neither cancellation between distinct words nor a statistical independence assumption on the physical kick phases. Those coherent contributions remain precisely the unresolved part of the signed static trace.
+
+\paragraph{Literal occupation-phase equidistribution of incoherent exterior words.}
+The native single-kick Haar limit gives, for every fixed nonzero integer \(h\),
+\[
+ \operatorname{tr}_N e^{ihN\tau A_N}\longrightarrow0.
+\]
+In particular, if
+\(K_h=K_R(h\tau)=\operatorname{diag}_{(i,j)\in\mathcal R_N}
+ e^{ihN\tau(a_i-a_j)}\)
+and \(e=L^{-1/2}\mathbf1\), then
+\[
+ |\langle e,K_he\rangle|
+ =\left|\frac{|\operatorname{Tr}e^{ihN\tau A_N}|^2-N}{N(N-1)}\right|
+ \longrightarrow0 .
+\]
+This uses the literal fixed coupling and its fixed integer harmonics, without altering the coupling or averaging the phases.
+
+For either actual exterior \(V=S_0(\tau)\) or \(\widehat S_N(\tau)\), set
+\(T_h=K_h\mathcal P_V\). We show a uniform two-step operator contraction for each fixed \(h\ne0\). Put \(J=ee^*\) and write \(P=\mathcal P_V\), so \(Pe=e\), \(P\) reduces \(e^\perp\), and \(\|P|_{e^\perp}\|\le\rho_1<1\) by \eqref{eq:static-exterior-markov-gap}. For all sufficiently large \(N\), \(|\langle e,K_he\rangle|\le1/2\). If a unit vector \(x=ae+y\), \(y\perp e\), satisfies \(\|y\|\ge1/4\), then
+\[
+ \|T_h x\|^2=\|Px\|^2\le1-(1-\rho_1^2)/16.
+\]
+Otherwise \(|a|\ge\sqrt{15}/4\), and
+\[
+ \|(I-J)T_hx\|
+ \ge |a|\sqrt{1-|\langle e,K_he\rangle|^2}-\rho_1\|y\|
+ >1/2 .
+\]
+The second application of \(P\) contracts this centered component, giving
+\(\|T_h^2x\|^2\le1-(1-\rho_1^2)/4\).
+In both cases, using \(\|T_h\|\le1\), there is a constant \(\rho_2<1\) independent of dimension such that
+\[
+ \|T_h^2\|\le \rho_2,\qquad
+ |\operatorname{Tr}T_h^m|\le L\rho_2^{\lfloor m/2\rfloor}.
+\]
+The large-dimension threshold may depend on the fixed harmonic \(h\).
+
+There is a stronger logarithmic-time trace conclusion. The collective compactness of \(\mathcal P_V\) proved above passes to \(T_h\) by unitary left multiplication, and to \(T_h^2\) by the uniform contraction norm. Therefore for each \(\varepsilon>0\) all singular values of \(T_h^2\) beyond a fixed index \(J_\varepsilon\) are at most \(\varepsilon\), and every singular value is at most \(\rho_2\). For \(m=2r\) or \(m=2r+1\), Schatten H\"older gives, in both cases,
+\[
+ |\operatorname{Tr}T_h^m|
+ \le\|(T_h^2)^r\|_1
+ \le \sum_j s_j(T_h^2)^r
+ \le J_\varepsilon\rho_2^r+L\varepsilon^r .
+\]
+For any fixed \(a>0\), choose \(\varepsilon<e^{-6/a}\); then the right side tends to zero uniformly for \(m\ge a\log N\). This is an actual fixed-phase cancellation at all positive logarithmic windows and in particular throughout Heisenberg times.
+
+Writing each exterior label \(p_j=(i_j,l_j)\), the exact trace expansion is
+\[
+ \operatorname{Tr}T_h^m
+ =\sum_{p_1,\ldots,p_m\in\mathcal R_N}
+   e^{ihN\tau\sum_j(a_{i_j}-a_{l_j})}
+   \prod_{j=1}^m |V_{p_jp_{j+1}}|^2,\qquad p_{m+1}=p_1.
+\]
+The denominator \(\operatorname{Tr}\mathcal P_V^m\) tends uniformly to one over the same windows by \eqref{eq:static-exterior-markov-logtrace}. Under the probability law on closed exterior words proportional to their squared absolute amplitudes, the phase
+\[
+ \exp\!\left(iN\tau\sum_{j=1}^m(a_{i_j}-a_{l_j})\right)
+\]
+therefore converges weakly to Haar measure on the circle, uniformly for \(m\ge a\log N\). Indeed every fixed nonzero Fourier coefficient tends to zero and the conclusion follows by trigonometric polynomial approximation of continuous tests. Thus all fixed harmonics of the actual energy-occupation phase cancel in the incoherent exterior law, with a constant two-step gap rather than a logarithmic-time block gap. The measure still weights individual words by squared absolute amplitudes; it is not the coherent complex amplitude sum \(\operatorname{Tr}V^m\), whose nonstationary contribution remains open.
+
+
+\paragraph{Cancellation conditional on extensive partial occupations.}
+For the same actual exterior word law, a positive fraction of generator labels may be marked simultaneously. More precisely, fix a Heisenberg band \(0<a\le m/N\le b<\infty\) and a nonzero integer harmonic \(h\). There exist constants \(\delta>0\) and \(\kappa>0\) such that the following estimate holds for all sufficiently large \(N\), uniformly over every set \(J_N\) of at most \(\delta N\) generator labels. For a closed word \(\mathbf p\), write
+\[
+ \mu(\mathbf p)=\prod_{j=1}^m|V_{p_jp_{j+1}}|^2,\qquad
+ \Theta(\mathbf p)=N\tau\sum_{j=1}^m(a_{i_j}-a_{l_j}),
+ \qquad p_j=(i_j,l_j).
+\]
+Let \(\mathbf c_J(\mathbf p)\) consist of the two complete left and right occupation histograms restricted to \(J_N\). Then
+\begin{equation}
+ \sum_{\mathbf c}
+ \left|\sum_{\mathbf p:\mathbf c_J(\mathbf p)=\mathbf c}
+                 \mu(\mathbf p)e^{ih\Theta(\mathbf p)}\right|
+ \le e^{-\kappa N}.
+ \label{eq:static-extensive-mark-conditioned-phase}
+\end{equation}
+This is an absolute total variation estimate for the complex marked measure, not merely cancellation after summing its different occupation classes.
+
+To prove it attach arbitrary unit mark phases \(v_i,w_i\) for \(i\in J_N\), setting them equal to one outside \(J_N\). The twist on an exterior label \((i,j)\) is now
+\(e^{ihN\tau(a_i-a_j)}v_iw_j\).
+The fraction of exterior labels affected by these marks is at most \(2|J_N|/N\), since each fixed original label occurs in \(N-1\) exterior pairs on either side. The constant-vector matrix element of the new diagonal twist therefore differs from the unmarked one by at most \(4\delta\). Choose \(\delta\le1/16\). For the fixed nonzero \(h\), the unmarked matrix element tends to zero, so for all sufficiently large \(N\) the new mean has modulus at most \(1/2\) for every choice of marks. The preceding two-step contraction then gives
+\[
+ \bigl|\operatorname{Tr}(\operatorname{diag}
+    (e^{ihN\tau(a_i-a_j)}v_iw_j)\mathcal P_V)^m\bigr|
+ \le L\rho_2^{\lfloor m/2\rfloor}.
+\]
+This trace is a polynomial in the mark phases, with coefficient of each mark occupation monomial exactly the inner sum in
+\eqref{eq:static-extensive-mark-conditioned-phase}. Fourier inversion in the independent mark variables shows that each such coefficient has absolute value at most \(L\rho_2^{\lfloor m/2\rfloor}\). The marks here are integration variables for coefficient extraction only; the physical energy phases remain fixed.
+
+For \(k=|J_N|\), each partial histogram has nonnegative integer entries with sum at most \(m\). The number of pairs of such histograms is at most \(\binom{m+k}{k}^{2}\), including the single class if \(k=0\). For \(k\le\delta N\) and \(m\le bN\), the elementary binomial bound gives
+\[
+ \binom{m+k}{k}^{2}
+ \le \exp\!\left(2\delta N
+                  \log\frac{e(b+\delta)}{\delta}\right).
+\]
+Decrease the fixed \(\delta>0\), if necessary, so that
+\(2\delta\log(e(b+\delta)/\delta)<\frac a4|\log\rho_2|\).
+Multiplying this class count by the coefficient bound proves
+\eqref{eq:static-extensive-mark-conditioned-phase}, since \(L\le N^2\) and \(m\ge aN\).
+
+Normalization by \(\operatorname{Tr}\mathcal P_V^m=1+o(1)\) preserves an exponential bound (with a possibly smaller fixed \(\kappa\)). Equivalently, the nonzero phase harmonic has exponentially small expectation after multiplication by any bounded function of these partial left and right histograms, uniformly in the function after dividing by its supremum norm. Finite harmonic approximation also gives joint weak Haar decoupling from the marked histograms for every fixed continuous phase test. This extends the literal occupation-phase cancellation to extensive partial occupation information, but cannot be applied to the whole histogram, which determines the phase itself. As throughout this paragraph, the underlying word weights are squared absolute amplitudes, not the unresolved coherent static trace amplitudes.
+
+\noindent\mbox{BGS-TRACE-1452}.
+\BgsSource{mathematics/fixed-map/native_static_exterior_unistochastic_mixing.md}{Proof and scope}.
