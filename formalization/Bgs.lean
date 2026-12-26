@@ -524,3 +524,7 @@ import Bgs.FiniteTwoDirectionLossBudget
 import Bgs.NativeTowerValuationSeparation
 import Bgs.SlidingWeightStability
 import Bgs.NativeRecurrenceUnionCombinatorics
+
+import Bgs.NativeCouplingTracePerturbation
+import Bgs.AnalyticLabelPartition
+import Bgs.NativeFinitePackingPower

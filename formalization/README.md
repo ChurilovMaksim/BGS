@@ -628,3 +628,12 @@ The [complete 9178-job Lean build](https://github.com/ChurilovMaksim/BGS/actions
 [SlidingWeightStability.lean](Bgs/SlidingWeightStability.lean) checks the finite weighted-difference inequality used after the positive window estimate in TRACE-1474, not the actual spectral large-sieve inputs. Both modules must compile in the mandatory CI before merge.
 
 [NativeRecurrenceUnionCombinatorics.lean](Bgs/NativeRecurrenceUnionCombinatorics.lean) supplies the heavy-label fiber counting and exact signed truncated inclusion–exclusion for TRACE-1469, 1470, 1472 and 1473. The affine/FIO estimates, weighted propagation, threshold extraction and full asymptotics are outside this finite Lean module. The exact-head CI must compile all of these modules before the PR is merged.
+
+
+### New coupling, observation and spectral-flow proof kernels (TRACE-1475–1477)
+
+[NativeCouplingTracePerturbation.lean](Bgs/NativeCouplingTracePerturbation.lean) applies existing compiled generic power and trace bounds from [FlatPerturb.lean](Bgs/Mathlib/FlatPerturb.lean) to arbitrary finite unitary matrices. The algebraic valuation module from TRACE-1474 is also referenced. The native kick estimate, wall calculation, uniform trace estimate, and coupling-dependent asymptotics are outside those formalizations.
+
+[AnalyticLabelPartition.lean](Bgs/AnalyticLabelPartition.lean) supplies the finite product partition and expected-cost inequality; [NativeSignedSoftBinGuard.lean](Bgs/NativeSignedSoftBinGuard.lean) already contains the exact binomial partition and signed summation. The complex strip and pressure-zero transfer estimates, hyperbolic geometry, and corrected-to-physical bridge remain analytic.
+
+[NativeFinitePackingPower.lean](Bgs/NativeFinitePackingPower.lean) supplies the finite nonnegative displacement-power sum bound, not the Gibbs cumulant estimates, anti-Wick comparison, or conditional canonical transfer. All new modules must compile in exact-head mandatory CI. A linked sublemma is not a full formalization of the associated claim.

@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1538 registered claims: 1446 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1541 registered claims: 1449 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1428 claims)
+### TRACE family (1431 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2664,5 +2664,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1472` | **PROVED** | Computable shrinking threshold for native signed vertex recurrence by effective fixed-lag certification |
 | `BGS-TRACE-1473` | **PROVED** | Explicit iterated-logarithmic growing-lag signed recurrence for native affine and vertex families |
 | `BGS-TRACE-1474` | **PROVED** | Joint projective phase independence and almost-sure common late-clock plateau across the whole arithmetic tower |
+| `BGS-TRACE-1475` | **PROVED** | Coupling-robust joint projective independence and quantitative nonuniformity of the late plateau |
+| `BGS-TRACE-1476` | **PROVED** | Compressed analytic observations and a near-extensive primitive insertion library at pressure zero |
+| `BGS-TRACE-1477` | **PROVED** | High-moment native spectral-flow rigidity and finite-q pointwise removal of narrow parameter averaging |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
