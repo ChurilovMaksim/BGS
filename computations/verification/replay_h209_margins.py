@@ -6,15 +6,15 @@ and bound the trace from the recorded diagonal sums. This program does not
 power the matrices or prove the half-lattice identity. The separate guarded
 integer replay checks the powers. Only k=209 at the literal coupling.
 """
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 import hashlib
 import json
 import sys
 from fractions import Fraction as F
 from math import ceil, factorial
 from pathlib import Path
-
-if not __debug__:
-    raise RuntimeError("Run without Python optimization")
 
 K, Q = 209, 2**61
 DATA = Path(__file__).parent / "bgs_f_november" / "research" / "data"

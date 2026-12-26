@@ -1,6 +1,9 @@
 """TRACE-147. Exact signed coefficient comparison and small-prime field scan.
 Build the adjacent engine first. replay_inrepo.py checks raw provenance.
 """
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from collections import defaultdict
 from fractions import Fraction as F
 from pathlib import Path
@@ -8,8 +11,6 @@ import pickle
 import re
 from sym import evaluate, run_engine, legendre
 
-if not __debug__:
-    raise RuntimeError("Run without -O")
 HERE = Path(__file__).resolve().parent
 
 

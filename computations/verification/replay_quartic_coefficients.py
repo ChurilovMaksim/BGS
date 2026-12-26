@@ -4,12 +4,12 @@ Compare all limiting five-index terms with a single inverse-function residue.
 Polynomial integration is exact. Assumes the supplied channel polynomials.
 No finite field enumeration or proof of the five-index identity is attempted.
 """
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
 from math import factorial as fac
 from fractions import Fraction as F
 import sympy as sp
-
-if not __debug__:
-    raise RuntimeError("Run without Python optimization")
 
 x = sp.Symbol("x")
 v = (7 + 20*x)/12

@@ -4,10 +4,10 @@ Verify the Weyl mass, orbit length on the whole primitive support, centered
 averaging bounds at n=31..35, and implications of the old trace floors.
 The trace floors and angle cage are inputs. No spectral simulation.
 """
-from fractions import Fraction as F
-
 if not __debug__:
-    raise RuntimeError("Run without Python optimization")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+
+from fractions import Fraction as F
 
 
 def power(k, n):
