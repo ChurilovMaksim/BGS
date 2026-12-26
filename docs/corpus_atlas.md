@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1785 maintained proof notes; 10 topic views; 1514 core claim IDs.**
+**1787 maintained proof notes; 10 topic views; 1516 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1422 |
+| proved | 1424 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1583 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1585 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -458,6 +458,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-five native paired returns and the first-mark renewal](../mathematics/fixed-map/native_five_first_paired_return.md) | `BGS-TRACE-986` (proved) |
 | [Fixed-aperture primitive insertion: linearly large unsigned mass, vanishing actual signed band](../mathematics/fixed-map/native_fixed_aperture_primitive_insertion_shore_removal.md) | `BGS-TRACE-1139` (proved) |
 | [Fixed-block relative deck uniformity and rare-noise trace stability](../mathematics/fixed-map/native_fixed_block_relative_deck_uniformity.md) | `BGS-TRACE-1043` (proved) |
+| [Actual fixed finite-memory polar unitary preserving full canonical and Abel statistics](../mathematics/fixed-map/native_fixed_memory_static_polar_transfer.md) | `BGS-TRACE-1451` (proved) |
 | [Fixed-order endpoint-contact topology and canonical global-occupation suppression](../mathematics/fixed-map/native_fixed_order_contact_topology_global_occupation_canonical_suppression.md) | `BGS-TRACE-1392` (proved) |
 | [Actual logarithmic two-end monitored escape at a nonpair fixed quadruple](../mathematics/fixed-map/native_fixed_quadruple_local_monitored_logarithmic_escape.md) | `BGS-TRACE-1265` (proved) |
 | [Macroscopic loss of fixed-depth Weyl color return](../mathematics/fixed-map/native_fixed_torsion_weyl_echo.md) | `BGS-TRACE-1020` (proved) |
@@ -682,6 +683,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform native split-basis entries and complete sparse state-path deletion](../mathematics/fixed-map/native_split_uniform_entry_sparse_path_removal.md) | `BGS-TRACE-1168` (proved) |
 | [Actual squeezed stopped packet localization and global positive near-vector support](../mathematics/fixed-map/native_squeezed_actual_stopped_packet_and_global_neareigenvector_support.md) | `BGS-TRACE-1430` (proved) |
 | [Stable near-diagonal detector frame and exact unweighted Poisson reconstruction](../mathematics/fixed-map/native_stable_near_diagonal_detector_frame_unweighted_poisson_reconstruction.md) | `BGS-TRACE-1381` (proved) |
+| [Actual static exterior unistochastic uniform mixing and collective compactness](../mathematics/fixed-map/native_static_exterior_unistochastic_mixing.md) | `BGS-TRACE-1452` (proved) |
 | [Strictly subcubic true broad Green rank by square-root marginal uniformization](../mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md) | `BGS-TRACE-1318` (proved) |
 | [Sparse-mask norm control and a near-actual eigenphase cluster obstruction](../mathematics/fixed-map/native_structural_gap_near_actual_simple_cluster_obstruction.md) | `BGS-TRACE-1416` (proved) |
 | [Literal subcoherent Weyl annular escape by a deterministic symbol–Koopman bridge](../mathematics/fixed-map/native_subcoherent_symbol_koopman_annular_bridge.md) | `BGS-TRACE-1105` (proved) |

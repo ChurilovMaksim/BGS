@@ -1,0 +1,24 @@
+# Actual fixed finite-memory polar unitary preserving full canonical and Abel statistics
+
+**Registry:** BGS-TRACE-1451.
+
+# Fixed finite-memory static scattering transfer
+
+#### Fixed finite memory and a unitary static approximation. {#par:kick-diagonal-fixed-static-memory}
+
+The centered one-step kick-diagonal transition $A$ has $\|A\|\le\rho<1$. For the actual block splitting, write $$S_0(\tau)=D+C(I-A)^{-1}B .$$ The diagonal kick acts trivially on the kick-diagonal space, so $A,B$ are independent of $\tau$, and $C=K_R(\tau)C_b,\ D=K_R(\tau)D_b$, where $K_R(\tau)$ is the exterior adjoint-kick unitary and $C_b,D_b$ are the bare blocks. We use the already established uniform polynomial maximum-entry bound of the native one-step stochastic transition $P_N$: $$\max_{i,j}(P_N)_{ij}\le C N^{-c},\qquad c>0,$$ valid in every exact generator eigenbasis (the exponent need not be explicit).
+
+There exists one fixed integer $k$, independent of $N$ and $\tau$, such that the truncated scattering operator and its polar factor, $$T_N(\tau)=D+C\sum_{j=0}^{k-1}A^jB,\qquad
+ \widehat S_N(\tau)=T_N(\tau)\bigl(T_N(\tau)^*T_N(\tau)\bigr)^{-1/2},$$ are well-defined for large $N$. More precisely, $S_0(\tau)-\widehat S_N(\tau)$ is a sum of a rank-$O(N^{1-c/2})$ operator and an operator of norm $O(N^{-3})$, through a unitary intermediate comparison. The exact phase factorization is preserved: $$\widehat S_N(\tau)=K_R(\tau)\widehat S_N(0).$$ Consequently both the signed fixed-clock comparison in [\[eq:kick-diag-unconditional-static-signed\]](#eq:kick-diag-unconditional-static-signed){reference-type="eqref" reference="eq:kick-diag-unconditional-static-signed"} and the positive Poisson comparison in [\[eq:kick-diag-unconditional-static-positive\]](#eq:kick-diag-unconditional-static-positive){reference-type="eqref" reference="eq:kick-diag-unconditional-static-positive"} remain valid with $\widehat S_N$ in place of $S_0$.
+
+Indeed, since $A$ is the centered restriction of the doubly stochastic $P_N$, its unnormalized matrix Hilbert--Schmidt norm satisfies $$\|A\|_{\mathrm{HS}}^2\le\|P_N\|_{\mathrm{HS}}^2
+   =\sum_{i,j}(P_N)_{ij}^2
+   \le N\max_{i,j}(P_N)_{ij}\le C N^{1-c}.$$ Truncating the singular-value decomposition of $A$ at $N^{-c/4}$ gives $A=F_N+E_N$, with $$r_N:=\operatorname{rank}F_N\le C N^{1-c/2},
+ \qquad \|E_N\|\le N^{-c/4}.$$ Choose $k\ge \lceil12/c\rceil$ large enough that $\rho^k/(1-\rho)<1/4$. This is a fixed integer, and $\|E_N^k\|\le N^{-3}$. The noncommutative telescoping identity $$A^k-E_N^k=\sum_{j=0}^{k-1}A^jF_NE_N^{k-1-j}$$ has rank at most $k r_N=O(N^{1-c/2})$. Therefore $$S_0-T_N=CA^k(I-A)^{-1}B=L_N+Z_N,
+ \qquad \operatorname{rank}L_N=O(N^{1-c/2}),\qquad
+ \|Z_N\|=O(N^{-3}).$$ Because $\|B\|,\|C\|\le1$, the full tail has norm at most $\rho^k/(1-\rho)<1/4$. Thus $T_N$ and $T_N^0=S_0-L_N$ are invertible with singular values in $[1/2,2]$ eventually. Define the unitary $V_N^0=\operatorname{polar}(T_N^0)$. Since the range of $$(T_N^0)^*T_N^0-I=-S_0^*L_N-L_N^*S_0+L_N^*L_N$$ lies in $\operatorname{ran}(S_0^*L_N)+\operatorname{ran}(L_N^*)$, its rank is at most $2\operatorname{rank}L_N$. Exact spectral calculus gives the same rank bound for $((T_N^0)^*T_N^0)^{-1/2}-I$, hence $$\operatorname{rank}(V_N^0-S_0)\le3\operatorname{rank}L_N
+        =O(N^{1-c/2}).$$ The polar map is uniformly operator-Lipschitz on the present bounded-invertible matrices: compare $T^*T$ on $[1/4,4]$ and apply the inverse-square-root integral $$B^{-1/2}=\frac1\pi\int_0^\infty t^{-1/2}(B+tI)^{-1}\,dt$$ with the resolvent identity. Thus $\|\widehat S_N-V_N^0\|\le C\|Z_N\|=O(N^{-3})$. A unitary left factor passes through the polar map, giving the stated exact phase factorization.
+
+For $S_0$ and $V_N^0$, the signed spectral rank comparison bounds the normalized weighted trace difference by $O(\operatorname{rank}(S_0-V_N^0)/N)=O(N^{-c/2})=o(1)$. The positive Poisson rank comparison gives $O(N^{2-c/2})=o(N^2)$ uniformly in angle at radius $r=e^{-a/N}$ with $a$ in a compact subinterval of $(0,\infty)$. For $V_N^0$ and $\widehat S_N$, telescoping unitary powers gives an unnormalized trace difference of size at most $\dim(R)\,m\,O(N^{-3})=O(1)$ for $m=O(N)$; after summing the fixed weighted clock band and normalizing by $N^2$, this is $O(N^{-1})$. The resolvent identity likewise bounds their Poisson trace difference by $$C\dim(R)(1-r)^{-2}O(N^{-3})=O(N),$$ uniformly in angle and the same radial parameters. The preceding unconditional static transfer now yields the asserted comparisons for the literal adjoint $Q$.
+
+The finite memory length depends on the constants of the previous native maximum-entry bound and singular gap, but not on the matrix dimension. No one-pass claim is made. The approximation preserves the full weighted and positive statistics, rather than evaluating their unknown nonstationary values.

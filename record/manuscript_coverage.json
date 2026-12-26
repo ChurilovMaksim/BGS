@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "798ff2fb7cc4a228d53d0e7e3b04b9f5bd706be4e45f2fcd6f36132a4b7c6885",
+  "registry_sha256": "2a9fad07863ab300672bc71e508894ffe4a7d1e2fd82c426c9c831013bf47431",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1514,
-    "claim_sources": 1281,
-    "claims_with_prose_locator": 1369,
-    "claims_with_primary_source_breadcrumb": 608,
+    "claims": 1516,
+    "claim_sources": 1283,
+    "claims_with_prose_locator": 1371,
+    "claims_with_primary_source_breadcrumb": 610,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1514,
+    "claims_with_either_locator": 1516,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1785,
+    "maintained_topic_paths": 1787,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -54710,6 +54710,81 @@
       "formalization": [],
       "registered_boundary": "For the actual centered kick-diagonal split, static exterior scattering has the same microscopic counts as Q up to o(N) additive count and o(1/N) endpoint slack; normalized test agreement under the local O(N) cap is explicit. Exact left physical pair-phase factorization removes kick dependence from the bare static scattering. More strongly the rank-N kick-diagonal static exterior preserves the full smooth signed weighted canonical trace with additive o(1) and the Planck positive Abel trace normalized by N^2 with additive o(1), without any local count cap. Independently, strictly subcritical shrinking chord rank o(N) permits an exact signed canonical static unitary comparison by rank/Cayley; stationarity is preserved, and the known pedestal tends to 8/3. These are equivalences to new static problems; no actual nonstationary trace evaluation, O(N) count, or solution of BGS.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1451",
+      "state": "proved",
+      "title": "Actual fixed finite-memory polar unitary preserving full canonical and Abel statistics",
+      "source": "mathematics/fixed-map/native_fixed_memory_static_polar_transfer.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54549
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54550
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1351",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1447",
+        "BGS-TRACE-1450"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_fixed_memory_static_polar_transfer/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the actual centered kick-diagonal static scattering, a fixed number of interior Green steps suffices: prior uniform polynomial Pmax and the centered singular gap imply SVD small-rank plus tiny-norm decomposition of a fixed power, and a fixed-memory polar unitary preserves the signed canonical and normalized Planck positive Abel quantities up to o(1). The physical left pair-energy phase factorization remains exact. The memory degree is fixed but not explicit numerical, and this is not a fixed-length exterior trajectory approximation or an actual spectral count.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1452",
+      "state": "proved",
+      "title": "Actual static exterior unistochastic uniform mixing and collective compactness",
+      "source": "mathematics/fixed-map/native_static_exterior_unistochastic_mixing.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54738
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 54739
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1351",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1447",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1451",
+        "BGS-TRACE-993",
+        "BGS-TRACE-106"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_static_exterior_unistochastic_mixing/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "The exact native static exterior unitary and the fixed-memory polar model have squared-entry transition matrices within O(sqrt(Pmax)) in operator norm of the exterior compression of P tensor P, uniformly in physical phase parameter. The polar correction is controlled by the exact finite-dimensional defect supports. The actual centered singular gap and collective compactness follow, with the trace of classical transition powers tending to 1 at any logarithmic time with positive coefficient. At the literal fixed tau every fixed nonzero occupation-phase harmonic of the squared-amplitude exterior closed-path measure tends to zero uniformly for m at least a log N, for every fixed a>0. At Heisenberg times exponential cancellation remains after conditioning on partial left and right occupation histograms of a sufficiently small fixed positive fraction of generator labels, in total variation summed over those classes. These are incoherent probabilities only, not the signed static trace or coherent |S0^m|^2.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -58640,6 +58715,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_fixed_memory_static_polar_transfer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1451"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_fixed_order_contact_topology_global_occupation_canonical_suppression.md",
       "topics": [
         "fixed-map"
@@ -60639,6 +60723,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1381"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_static_exterior_unistochastic_mixing.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1452"
       ]
     },
     {

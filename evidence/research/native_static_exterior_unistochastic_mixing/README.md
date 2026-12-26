@@ -1,0 +1,9 @@
+# Independent analytic review: Actual static exterior unistochastic uniform mixing and collective compactness
+
+**Claim:** BGS-TRACE-1452.
+
+Independent audit PASS: both B and C row/column ℓ² norms controlled by Pmax, Green inverse bounded, squared-entry row/column error via Cauchy and Schur, exterior centered zero extension to full pair, tensor product compact approximants and exact stochastic invariance, earlier finite-rank/Schatten logarithmic trace argument. Physical phase factorization preserves modulus; independent twist audit verifies fixed-harmonic single-kick Haar law, exact normalized pair-phase mean, two-step centered contraction and compact trace decay. Extensive partial histogram audit checks uniform marked mean/gap, exact Fourier coefficient extraction and entropy bound for all histogram classes. No Heisenberg-time coherent conclusion.
+
+The exact native static exterior unitary and the fixed-memory polar model have squared-entry transition matrices within O(sqrt(Pmax)) in operator norm of the exterior compression of P tensor P, uniformly in physical phase parameter. The polar correction is controlled by the exact finite-dimensional defect supports. The actual centered singular gap and collective compactness follow, with the trace of classical transition powers tending to 1 at any logarithmic time with positive coefficient. At the literal fixed tau every fixed nonzero occupation-phase harmonic of the squared-amplitude exterior closed-path measure tends to zero uniformly for m at least a log N, for every fixed a>0. At Heisenberg times exponential cancellation remains after conditioning on partial left and right occupation histograms of a sufficiently small fixed positive fraction of generator labels, in total variation summed over those classes. These are incoherent probabilities only, not the signed static trace or coherent |S0^m|^2.
+
+Analytic internal proof checks, not external refereeing, not a proof of BGS.
