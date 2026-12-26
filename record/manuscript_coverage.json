@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "56e78e480527924f8597e94cab0e9e3528939527b77f6cb17b0100eb966ad79e",
+  "registry_sha256": "27ffbc3994feb718d8b521dd67432ac163588982d66c13579f5fd5eff7a74e0d",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1525,
-    "claim_sources": 1292,
-    "claims_with_prose_locator": 1380,
-    "claims_with_primary_source_breadcrumb": 619,
+    "claims": 1526,
+    "claim_sources": 1293,
+    "claims_with_prose_locator": 1381,
+    "claims_with_primary_source_breadcrumb": 620,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1525,
+    "claims_with_either_locator": 1526,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1796,
+    "maintained_topic_paths": 1797,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -55195,6 +55195,43 @@
       "formalization": [],
       "registered_boundary": "For any fixed number r of distinct actual bare dates of diameter at most N^(2/3) and bounded real signed coefficients separated from zero, the actual self-adjoint sum H_N of conjugated generators has normalized eigenvalue mass in any interval of radius eps bounded by C_r N^(-1/(12r))+C/|log eps|, uniformly in center. Exact multiplicity is O(N^(1-1/(12r))). The proof retains all noncommutative Weyl phases via a finite-character causal triangular compression; it is not a classical symbol law or a replacement of a physical product of exponential kicks by an exponential of the sum. A uniform minimum-order formula replaces the fixed-date cutoff: for Q=floor((L_min/(C r^2))^(1/(2r)))>40 the exact multiplicity fraction is O(1/Q), and polynomial-width mass tends to zero for r=o(log N) with arithmetic separation, including density-one full Heisenberg date tuples. Local logarithmic date spans also permit r=O(log N). This still concerns generator sums, not the physical product.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1462",
+      "state": "proved",
+      "title": "Full-period arithmetic cancellation of a balanced alternating actual-kick sector",
+      "source": "mathematics/fixed-map/native_balanced_actual_kick_alternating_cancellation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 56638
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 56639
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-993",
+        "BGS-TRACE-1157",
+        "BGS-TRACE-1457",
+        "BGS-TRACE-1460"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_balanced_actual_kick_alternating_cancellation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For four fixed nonzero literal physical kick powers, the complete signed balanced Weyl sector of the alternating four-block word, averaged over the full bare period, tends to zero. The proof controls actual kick coefficient mass on high-divisibility split arithmetic subgroups via exact translation twirling, compact analytic centralizer trace localization and weak Haar grids; on the remaining labels elementary prime-power Kloosterman phases decay O(N^-1/4). A separate elementary consequence of existing fixed-word Haar orthogonality gives vanishing complete two-block averages and mean squares uniformly on arbitrary growing translated date intervals. Unbalanced four-block aliases and the full signed physical Heisenberg statistic remain open.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -58305,6 +58342,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1240"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_balanced_actual_kick_alternating_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1462"
       ]
     },
     {

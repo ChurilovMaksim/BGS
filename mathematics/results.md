@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1525 registered claims: 1433 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1526 registered claims: 1434 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1415 claims)
+### TRACE family (1416 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2651,5 +2651,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1459` | **PROVED** | Polynomial-date arithmetic energy mixing and relative kick-bare phase uncertainty |
 | `BGS-TRACE-1460` | **PROVED** | Uniform all-date arithmetic mixed harmonics, exact spectral participation and fixed tensor uncertainty |
 | `BGS-TRACE-1461` | **PROVED** | Quantitative anti-concentration of actual noncommuting moving-date quantum generator sums |
+| `BGS-TRACE-1462` | **PROVED** | Full-period arithmetic cancellation of a balanced alternating actual-kick sector |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

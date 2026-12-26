@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "0616c395a3b9dee6498f6f9e04eb14e3c80ea19a",
+  "source_blob_sha": "183fa9b38c98c8737ccedfd10e9c9e3f7cb7ead8",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -48353,6 +48353,34 @@
       "boundary": "For any fixed number r of distinct actual bare dates of diameter at most N^(2/3) and bounded real signed coefficients separated from zero, the actual self-adjoint sum H_N of conjugated generators has normalized eigenvalue mass in any interval of radius eps bounded by C_r N^(-1/(12r))+C/|log eps|, uniformly in center. Exact multiplicity is O(N^(1-1/(12r))). The proof retains all noncommutative Weyl phases via a finite-character causal triangular compression; it is not a classical symbol law or a replacement of a physical product of exponential kicks by an exponential of the sum. A uniform minimum-order formula replaces the fixed-date cutoff: for Q=floor((L_min/(C r^2))^(1/(2r)))>40 the exact multiplicity fraction is O(1/Q), and polynomial-width mass tends to zero for r=o(log N) with arithmetic separation, including density-one full Heisenberg date tuples. Local logarithmic date spans also permit r=O(log N). This still concerns generator sums, not the physical product.",
       "evidence": [
         "evidence/research/native_quantitative_moving_date_quantum_generator_sum_anticoncentration/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1462",
+      "title": "Full-period arithmetic cancellation of a balanced alternating actual-kick sector",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For four fixed nonzero literal physical kick powers, the complete signed balanced Weyl sector of the alternating four-block word, averaged over the full bare period, tends to zero. The proof controls actual kick coefficient mass on high-divisibility split arithmetic subgroups via exact translation twirling, compact analytic centralizer trace localization and weak Haar grids; on the remaining labels elementary prime-power Kloosterman phases decay O(N^-1/4). A separate elementary consequence of existing fixed-word Haar orthogonality gives vanishing complete two-block averages and mean squares uniformly on arbitrary growing translated date intervals. Unbalanced four-block aliases and the full signed physical Heisenberg statistic remain open.",
+      "evidence": [
+        "evidence/research/native_balanced_actual_kick_alternating_cancellation/README.md"
       ],
       "verifiers": [],
       "formalization": [],
