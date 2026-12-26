@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**1533 registered nodes; 4684 direct prerequisite edges.**
+**1534 registered nodes; 4687 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -1282,7 +1282,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-1202](../mathematics/fixed-map/native_polynomial_high_bin_sliding_recurrence_deletion.md) | proved | `BGS-TRACE-1195` | None registered | 2 |
 | [BGS-TRACE-1203](../mathematics/fixed-map/native_growing_clock_displacement_l2_flatness.md) | proved | `BGS-TRACE-1076`, `BGS-TRACE-1198` | None registered | 1 |
 | [BGS-TRACE-1204](../mathematics/fixed-map/native_all_fixed_lag_joint_arithmetic_subset_marginal_growth.md) | proved | `BGS-TRACE-1178`, `BGS-TRACE-1195`, `BGS-TRACE-1199`, `BGS-TRACE-1200` | None registered | 7 |
-| [BGS-TRACE-1205](../mathematics/fixed-map/native_tensor_higher_moment_all_fixed_lag_signed_deletion.md) | proved | `BGS-TRACE-1195`, `BGS-TRACE-1204` | None registered | 2 |
+| [BGS-TRACE-1205](../mathematics/fixed-map/native_tensor_higher_moment_all_fixed_lag_signed_deletion.md) | proved | `BGS-TRACE-1195`, `BGS-TRACE-1204` | None registered | 3 |
 | [BGS-TRACE-1206](../mathematics/fixed-map/native_zero_contact_observability_singular_profile_depth_count.md) | proved | `BGS-TRACE-1183`, `BGS-TRACE-1189`, `BGS-TRACE-1195` | None registered | 0 |
 | [BGS-TRACE-1207](../mathematics/fixed-map/microscopic_rounding_fixed_block_deletion_obstruction.md) | proved | `BGS-TRACE-1204`, `BGS-TRACE-1205` | None registered | 2 |
 | [BGS-TRACE-1208](../mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md) | proved | `BGS-TRACE-1128`, `BGS-TRACE-1148`, `BGS-TRACE-625`, `BGS-TRACE-765`, `BGS-TRACE-827` | None registered | 25 |
@@ -1545,5 +1545,6 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-1465](../mathematics/fixed-map/native_actual_static_polynomial_harmonic_charge_dephasing.md) | proved | `BGS-TRACE-1447`, `BGS-TRACE-1450`, `BGS-TRACE-1451`, `BGS-TRACE-1453`, `BGS-TRACE-1463`, `BGS-TRACE-993` | None registered | 1 |
 | [BGS-TRACE-1466](../mathematics/fixed-map/native_actual_all_clock_adaptive_sparse_incompressibility.md) | proved | `BGS-TRACE-1443`, `BGS-TRACE-1447`, `BGS-TRACE-1450`, `BGS-TRACE-1451`, `BGS-TRACE-1465` | None registered | 0 |
 | [BGS-TRACE-1467](../mathematics/fixed-map/native_adaptive_threshold_quantitative_affine_and_innovation.md) | proved | `BGS-TRACE-1188`, `BGS-TRACE-1195`, `BGS-TRACE-1202`, `BGS-TRACE-1204` | None registered | 2 |
-| [BGS-TRACE-1468](../mathematics/fixed-map/native_flattened_escape_weight_all_innovation_loglog_density.md) | proved | `BGS-TRACE-1188`, `BGS-TRACE-1199`, `BGS-TRACE-1204`, `BGS-TRACE-1463`, `BGS-TRACE-1467` | None registered | 1 |
-| [BGS-TRACE-1469](../mathematics/fixed-map/native_flattened_escape_weight_all_fixed_lag_inverse_log.md) | proved | `BGS-TRACE-1195`, `BGS-TRACE-1204`, `BGS-TRACE-1467`, `BGS-TRACE-1468` | None registered | 0 |
+| [BGS-TRACE-1468](../mathematics/fixed-map/native_flattened_escape_weight_all_innovation_loglog_density.md) | proved | `BGS-TRACE-1188`, `BGS-TRACE-1199`, `BGS-TRACE-1204`, `BGS-TRACE-1463`, `BGS-TRACE-1467` | None registered | 2 |
+| [BGS-TRACE-1469](../mathematics/fixed-map/native_flattened_escape_weight_all_fixed_lag_inverse_log.md) | proved | `BGS-TRACE-1195`, `BGS-TRACE-1204`, `BGS-TRACE-1467`, `BGS-TRACE-1468` | None registered | 1 |
+| [BGS-TRACE-1470](../mathematics/fixed-map/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence.md) | proved | `BGS-TRACE-1205`, `BGS-TRACE-1468`, `BGS-TRACE-1469` | None registered | 0 |
