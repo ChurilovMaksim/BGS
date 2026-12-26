@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1568 registered claims: 1476 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1571 registered claims: 1479 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1458 claims)
+### TRACE family (1461 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2694,5 +2694,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1502` | **PROVED** | Exact common-source to single-orbit relinking and localized critical signed compensation |
 | `BGS-TRACE-1503` | **PROVED** | Uniform pointwise Planck-area signed periodic-root field from rectangular packet trace-class factorization |
 | `BGS-TRACE-1504` | **PROVED** | Relative positive translated root law for arbitrary marked interior products with endpoint logarithmic gaps |
+| `BGS-TRACE-1505` | **PROVED** | Ratio-free unit raw coverage for all long-track relative cycle lengths |
+| `BGS-TRACE-1506` | **PROVED** | Static spectral pair Gram and uniform logarithmic atom exclusion for every nonzero native Weyl row |
+| `BGS-TRACE-1507` | **PROVED** | Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -63569,3 +63569,555 @@ In particular, for a normalized positive translated-root fibre measure (whose no
 This is conditional positive geometry on translated closing fibres, not a bound for their complex half-density orbit sums. It can supply relative interior-pattern probabilities for seam-preserving orbit relinkings or translated-root exclusion estimates. The signed fourth-distinct-root residual and the corresponding unmonitored quantum excursion are still open; a positive conditional law alone does not control their signed phases.
 \noindent\mbox{BGS-TRACE-1504}.
 \BgsSource{mathematics/fixed-map/native_relative_translated_root_interior_positive_law.md}{Proof and scope}.
+
+
+\subsection{Ratio-free unit raw coverage using a conjugacy-invariant omitted edge}\label{bgs-native-ratio-free-allq-ratio-free-unit-raw-coverage-using-a-conjugacy-invariant-omitted-edge}
+
+This extends the audited integer-area-row raw quantum-close coverage theorem on one true long-track source orbit. Its small positive exponent \(\epsilon\), polynomial mesoscopic exit \(\delta^2=M/N,\ M=\lfloor N^{2\epsilon}\rfloor\), and all relative cycle lengths \(2\le q\le Q_N=\lfloor N^{\epsilon/2}\rfloor\) are unchanged. The new result removes the raw unstable edge-ratio lower bound altogether. The selected envelope covers every buffered raw quantum-close relinking presentation of these reduced relative cycle types with weight one, irrespective of how skew its successive unstable gaps are.
+
+\paragraph{1. Pure-unstable, dynamically invariant choice of omitted edge}\label{bgs-native-ratio-free-allq-pure-unstable-dynamically-invariant-choice-of-omitted-edge}
+
+Use the actual structural conjugacy \(\chi\) with the bare hyperbolic linear torus map \(L\), \(\chi L=F\chi\). Both \(\chi\) and its inverse are uniformly Hölder, as follows from the uniform Anosov conjugacy estimates for the actual near-linear map. No quantitative Hölder exponent close to one is required here. In any sufficiently small true product chart, local lifted bare unstable coordinate \[
+           \widetilde u(x)=\operatorname{pr}_{u}(\chi^{-1}(x))
+\] depends only on the true unstable label \(u\), since a true local stable leaf is mapped into a bare local stable leaf. Its restriction to the horizontal label is strictly monotone and has a uniformly Hölder inverse in that local chart; this follows by evaluating \(\chi^{-1}\) and \(\chi\) on their respective unstable leaf arcs and using the product chart's uniform coordinate bounds. Differences are independent of the normalized chart anchor (use consistent local lifts), and synchronized advance of all the marks multiplies every bare unstable difference by the same positive bare eigenvalue. Local lifts can be kept consistent at successive steps by taking the chart radius sufficiently small, using uniform continuity of the conjugacy and its inverse.
+
+For a relative cycle \(C\) of length \(q\ge3\), consider all its \emph{closed} directed edges \(j\to\gamma(j)\). Omit the edge with smallest absolute bare unstable difference \[
+                          |\widetilde u(p_j)-\widetilde u(p_{\gamma(j)})|,
+\] breaking exact ties by the least current cyclic label of its tail \(j\). Choose its tail as the anchor \(p_0\) in the reverse-cycle parametrization of the \(r=q-1\) non-anchor rows. Thus the anchor row \(s_0=0\) is the omitted closing edge. This choice is invariant under synchronized slides at fixed cyclic labels. Crucially, for each candidate anchor \(p_0\) and its true normalized chart, the condition that it is the chosen anchor depends only on the raw unstable coordinates of the other marks, not on their stable variables. This will preserve exact conditional row integration. For transpositions retain the earlier canonical least-label anchor.
+
+At each candidate anchor use the same raw coordinates of the previous coverage theorem: \[
+ u_0=s_0=0,\qquad v_i=|u_i-u_{i-1}|>0,\quad
+ P=\sum_{i=1}^{r}v_i,\quad y_i=v_i/P,\quad
+ A_i=\int_{u_{i-1}}^{u_i}\int_0^{s_i}q_{p_0}(v,s)\,ds\,dv .
+\] Distinct marks on a primitive orbit cannot have equal unstable labels in the local chart; otherwise they lie on the same true stable leaf and their forward separation tends to zero despite periodicity. The omitted edge has length \(|u_r-u_0|\le P\), and the closed perimeter \(R_C\) satisfies \(P\le R_C\le2P\).
+
+Choose a sufficiently small fixed \(\vartheta>0\), specified in the entropy estimate below. At each short-gap row call it tiny when \(M y_i<\vartheta\), large otherwise. For every \(q\ge3\) the exact new aperture is \[
+ \delta/\lambda_{p_0}<P\le\delta,\qquad
+ |A_i|\le
+ \begin{cases}
+     \delta^2 y_i,&My_i<\vartheta,\\[2pt]
+     \lceil My_i\rceil/N,&My_i\ge\vartheta .
+ \end{cases}                                                    \tag{1}
+\] There are no lower ratio bounds. The stable inverse in every row exists throughout its cap: its magnitude is \(O(\delta)\) in a tiny row and \(O_\vartheta(\delta)\) in a large row, because \(|\partial_{s_i}A_i|\ge v_i/2\), \(P\ge\delta/6\), and \(\lceil My_i\rceil\le(1+1/\vartheta)My_i\) for large rows. All unstable labels lie within span \(P\le\delta\). Thus the cap specifies the full intended true stable-coordinate intervals, inside the fixed normalized chart; there is no extra geometry clipping. The total relative quantum area cap of each large row is an integer; tiny rows are not artificially expanded to one integer period, which would violate their true skew geometry.
+
+\paragraph{2. At least two large retained rows}\label{bgs-native-ratio-free-allq-at-least-two-large-retained-rows}
+
+A uniform geometric fact is needed to pay the independent free-center entropy. Extend the large/tiny test \(M v/P\gtreqless\vartheta\) to the omitted closed edge as well, keeping the same raw \(P\). There must be at least two large closed edges. Indeed their signed differences sum to zero. If there were at most one large closed edge, its magnitude would be at most the sum of all the tiny ones, so the entire perimeter would be \(\le2q\vartheta P/M=o(P)\), contradicting \(R_C\ge P\), since \(q\le Q_N\ll M\).
+
+If there are at least three, omitting any one leaves at least two large retained rows. If there are precisely two, they have opposite signs and each has magnitude at least \(cP\) (the sum of the others is \(o(P)\), and \(R_C\ge P\)); there is also a tiny edge since \(q\ge3\). We show the minimum-\emph{bare}-gap choice in Section 1 cannot omit either of these two dominant edges for large \(N\).
+
+The unstable maximal span \(U=\max_i|u_i|\) about the candidate anchor satisfies \(c'P\le U\le P\) in this two-dominant-edge situation. Synchronously advance all true marks until this span lies in a fixed small comparison interval \([b/6,b]\), where \(b>0\) is chosen sufficiently small independently of \(N\). During this advance the true normalized reciprocal chart covariance applies: unstable labels grow by the same positive cocycle and stable labels shrink. Hence all transported port marks and horizontal comparison points remain within the true chart up to that first crossing. The relative true edge magnitudes are invariant along the advance, and the ordering of bare conjugacy edge magnitudes is also invariant by bare linear covariance. At the amplified span, each dominant true edge has physical leaf length bounded below by \(c''b>0\), whereas a tiny edge has length \(O(b/M)\). Uniform continuity of the conjugacy in both directions, on the comparison leaf at common stable coordinate zero, implies the latter bare unstable gap tends to zero, while both dominant bare unstable gaps are uniformly bounded below. Thus the minimum-bare-gap edge is not a dominant one. Importantly this comparison uses amplification to a fixed radius; it does not compare the absolute Hölder errors of different shrinking scales.
+
+This proves that every admitted aperture has at least two large retained (non-anchor) rows, uniformly in \(q,N\). The proof is a deterministic statement about the true local leaf geometry and bare-conjugacy edge ordering; it uses neither a derivative of the conjugacy nor an assumed separation between tiny gaps.
+
+\paragraph{3. Exact cycle cancellation with tiny rows}\label{bgs-native-ratio-free-allq-exact-cycle-cancellation-with-tiny-rows}
+
+The isolated true phase, amplitude transfer and corrected feedback identity are as in the previous integer-row theorem. After independent physical area transfer, each signed cycle factor is integrated with base \(dp_0\) and product of actual row half-density measures \[
+ \prod_{i=1}^{r}\sqrt{q_{p_0}(u_i,s_i)q_{p_0}(u_{i-1},s_i)}
+                 \,dv_i\,ds_i\,
+            e^{2\pi i\varepsilon_0 N\sum_i A_i}
+\] on its sign branches. Here \(dv_i\) denotes the positive gap measure, and \(\varepsilon_0\) is the common action convention. The exact corrected feedback factor is the product of the one-stable-variable row factors from the leaf-tail telescope, each with exponent \(O(\delta^\beta/N)\), plus a unit-modulus factor depending only on the unstable variables from the anchor row. No pure-unstable selection condition couples the stable integrations.
+
+For a large row, use the exact monotone area coordinate. The true mixed-corner log-density estimate and uniform actual chart bounds yield \[
+ \frac{\sqrt{q_{p_0}(u_i,s_i)q_{p_0}(u_{i-1},s_i)}}
+      {\left|\int_{u_{i-1}}^{u_i}q_{p_0}(v,s_i)\,dv\right|}
+        =\frac{1+O_\vartheta(\delta^{1+\alpha})}{v_i},
+             \qquad \alpha=1/2 .
+\] The row feedback \(1+O(\delta^\beta/N)\) is a smaller error at this radius by \(1/2-\epsilon\ge0.49\). The flat row integrates to zero over the exact integer cap in (1). Thus its conditional stable integral has absolute value at most \(C_\vartheta\delta^{2+\alpha}\). Its remaining raw unstable gap interval is at most \(\delta\), so the combined bound is \(C_\vartheta\delta^{3+\alpha}\).
+
+For a tiny row no cancellation is claimed: its true stable width is \(O(\delta)\) with a fixed constant independent of \(\vartheta\), and the raw gap interval is \(v_i=P y_i\le\vartheta\delta/M\). Its combined absolute \(u,s\) integration cost is therefore at most \(C_0\vartheta\delta^2/M=C_0\vartheta/N\), with a fixed \(C_0\) independent of \(\vartheta\).
+
+For complete cycle integration, sum over its at most \(q\) candidate anchors, its \(2^{q-1}\) sign patterns, and the at most \(2^{q-1}\) classifications of tiny versus large retained rows. Each classification with \(l\) large rows has \(l\ge2\) by Section 2; let \(t=q-1-l\) be its number of tiny rows. The pure-unstable anchor selection, ratio/classification and raw radial condition restrict only the unstable integrations, so dropping those restrictions \textbf{after} the exact signed conditional stable bounds is legitimate. Keep the tiny row interval \(v_i\le\vartheta\delta/M\). For any such branch its original signed integral has modulus at most \[
+                    (C_0\vartheta/N)^t
+                         (C_\vartheta\delta^{3+\alpha})^l .
+\] The base has total area one. There is no assumption of independence of the actual primitive trajectory dates before area transfer.
+
+To account for full temporal entropy, multiply the cycle estimate by \(N^q(7/4)^q\), as dictated by the composition/permutation count and the maximum canonical clock. Since \(\delta\le C N^{-1/2+\epsilon}\) and \(\epsilon<0.01\), \[
+                  N\delta^{3+\alpha}\le C N^{-0.715}.
+\] Choose the fixed \(\vartheta>0\) sufficiently small that the tiny row constant, including the factor \(4(7/4)\) for the sign/classification count and duration entropy, is at most \(1/16\). The large row constant may depend on this fixed \(\vartheta\), but for sufficiently large \(N\) its corresponding factor is at most \(N^{-3/5}/16\). Summing the classes and candidate anchors, with \(l\ge2\), gives \[
+  N^q(7/4)^q\,|\mathcal I_{N,q}|
+       \le Cq\,N^{\,1-2(3/5)}\,16^{-(q-1)}
+       \le N^{-\eta_0}2^{-q}                                  \tag{2}
+\] for some fixed \(\eta_0>0\). The first inequality includes the at most \(2^{q-1}\) class choices and \(2^{q-1}\) signs in their per-row constants; the extra \(q\) is for anchors. Thus two genuinely oscillatory rows pay the free center, while arbitrarily many tiny rows are paid by their small individual raw-unstable volumes. This holds uniformly up to the polynomial cycle rank \(Q_N\); no factorial amplification of a single lost row remains.
+
+For \(q=2\) retain the previous anchor-swap invariant-area estimate at this integer scale. Its signed integral is bounded by \(C\delta^2(\delta^{2+2\alpha}+\delta^\beta/N)\) and thus obeys (2), after reducing \(\eta_0\) if necessary, by the already chosen \(\epsilon\). All original corrected feedback factors are retained in these bounds.
+
+\paragraph{4. Unit raw coverage without a ratio restriction}\label{bgs-native-ratio-free-allq-unit-raw-coverage-without-a-ratio-restriction}
+
+Use the same actual primitive-source, long consecutive arcs, relinked primitive target, all reduced relative permutations without fixed points, full duration compositions and canonical clock as the earlier raw envelope. The geometry of possible duplicate descriptions forces the same matched cuts and offsets with one common slide \(\Delta_j\) on each relative cycle, \(|\Delta_j|<J\). Neighboring source comparisons remain \(O_\vartheta(\delta)\)-close along this slide. Chaining at most \(Q_N\) makes the whole cycle's transported port cluster \(o(1)\), so the true local product chart and bare stable/unstable lifts remain consistent. All bare unstable gaps scale by the same positive bare eigenvalue, so the minimum-bare-gap anchor, with the fixed cyclic tie labeling, remains the same throughout. The raw \(P\) then scales by the true unstable cocycle, all ratios and rectangle areas are invariant, and the half-open last exit is unique. Hence there is at most one valid presentation per cyclic slot. The \(1/k\) slot weight and \(m^2\) independently rooted pair factor again give an exact mask \(W_N^{\rm all\,ratios}\in[0,1]\).
+
+Take now any actual raw quantum-close relinking presentation satisfying only the following geometric conditions: all relative cycles have \(2\le q\le Q_N\), their marks lie within \(K/\sqrt N\) for a fixed \(K\), and every duration has the buffer \(d_i\ge d_*+2J\). There is \textbf{no} condition on any unstable gap ratio. In each cyclic slot, choose its minimum-bare-gap anchor at the raw marks. The reanchored normalized chart has all coordinates \(O(K/\sqrt N)\), uniformly, and all consecutive unstable gaps are nonzero by source primitivity. Thus \[
+   P\le CqK/\sqrt N=o(\delta),\qquad
+   |A_i|\le C v_iK/\sqrt N
+       \le CqK^2y_i/N\le M y_i/N
+\] for sufficiently large \(N\), since \(q\le Q_N\ll M\). In other words every raw area fits its later tiny natural cap or its larger integer-ceiling cap, for \textbf{every} ratio down to arbitrary small positive values. The transposition raw areas fit their integer cap too.
+
+Advance each cycle synchronously to its last radial exit at scale \(\delta\), before \(J\) dates by the same self-goodness argument: otherwise while all spans are small at two different source cut offsets they would track for \(J\) dates. Their actual geometric area, gap ratios and conjugacy anchor rule are preserved throughout. The cut shifts preserve the same true relinked target by exact forecast overlap and expansivity; buffered durations remain admitted. This gives one crossing representation in each cyclic slot, and shows every such raw pair has weight exactly one in the envelope. Neither a small total span nor an ultra-small edge fraction is an exception. This is coverage of the raw inner set by a signed envelope; cancellation of the inner set alone does not follow.
+
+\paragraph{5. Exponentially precise marking despite arbitrarily small gaps}\label{bgs-native-ratio-free-allq-exponentially-precise-marking-despite-arbitrarily-small-gaps}
+
+The cylinder radius \(\lceil\sqrt N\rceil\) used in the previous growing-track law gives exponentially precise physical cutoff marks. The coordinate charts, true feedback, and conjugacy unstable labels are uniformly Hölder. The raw perimeter lower bound \(P\ge\delta/6\) gives only polynomial inverse-scale cost for evaluating all ratios and the radial wall. Large-row ceiling discontinuities and the tiny/large test involve \(O(M)\) walls in each \(y_i\), with polynomial \(M\), and their exponentially small collars are bounded in the positive raw simplex. In a large row the inverse area slope \(|\partial_{s_i}A_i|\ge v_i/2\gtrsim\vartheta\delta/M\) has polynomial reciprocal, so its area-wall collars have the same exponential measure scale.
+
+There is no inverse ultra-tiny gap loss in the marking of a tiny cap. Indeed its defining condition can be written exactly as \[
+ \left|\int_0^1\int_0^{s_i}
+        q_{p_0}(u_{i-1}+t(u_i-u_{i-1}),s)\,ds\,dt\right|
+                                          \le \delta^2/P .
+\] This is the continuous extension of \(|A_i|/v_i\), including at zero gap, and its signed derivative in \(s_i\) is bounded between fixed positive constants. Hence both its forward precision and its stable boundary collar require no reciprocal of \(v_i\). Excluding zero raw gaps itself only has ordinary unstable-coordinate strip collars; such zero gaps are impossible on the actual distinct primitive marks.
+
+The minimum-bare-gap anchor condition also has exponentially small positive boundary collars. In any chosen normalized anchor its local bare unstable coordinate is a monotone function of the single true \(u\) label with a uniformly Hölder inverse, independent of \(s\). Distinct closed edges of a cycle of length \(q\ge3\) are not the same unordered pair. To estimate a near tie between their absolute bare gaps, hold all other unstable variables fixed and vary an endpoint variable belonging to just one of these edges. There is at least one such variable not fixed by the anchor. The inequality that the two absolute gaps differ by at most \(\xi\) restricts that endpoint's bare label to at most two intervals of length \(O(\xi)\), so its true raw coordinate lies in intervals of length \(O(\xi^{\kappa})\) for fixed \(\kappa>0\), by the uniform inverse Hölder bound. This gives the required strip measure even when the compared gaps themselves are tiny. A union over the polynomial number of edge comparisons, anchor candidates, small/large test and integer walls loses only polynomial factors. All these estimates use the bounded true physical chart densities in the relative word comparison and the independent area mark law. Thus all collar and marking errors have the same \(O(e^{-c\sqrt N+C' k})\) bound before schedule entropy as in the earlier raw theorem. The same holds for bad-source and exact finite shadow-to-isolated coefficient errors. In particular removing the lower ratio floor does not require resolving an arbitrarily fine inverse stable area derivative.
+
+\paragraph{6. Complete signed envelope}\label{bgs-native-ratio-free-allq-complete-signed-envelope}
+
+For every fixed duration/permutation schedule the signed integral factors over its disjoint relative cycles. Multiply (2) over the cycles after the uniform relative periodic word transfer on this one actual source. The error remains exponentially small at scale \(\sqrt N\) after summing all schedules, since the total composition/permutation count has logarithm \(O(N^{1/3}\log N)\). The counting inequality is again \(\binom{m-1}{k-1}(k-1)!\le m^{k-1}\); the rooted coefficient \(m^2w/(kN^2)\) and \(O(N)\) clocks cancel the residual \(N^{-1}\). If \(c\ge1\) is the number of cycles, their product bound after temporal entropy is \(N^{-\eta_0 c}2^{-k}\le N^{-\eta_0}2^{-k}\). Therefore \[
+                |S_N(W_N^{\rm all\,ratios})|
+           \le C N^{-\eta_0}\sum_{k\ge3}2^{-k}/k
+                +O(e^{-c'\sqrt N})=O(N^{-c_0})
+\] with fixed \(c_0>0\). The true larger signed envelope is negligible while giving unit weight to every buffered raw quantum-close relinking pair of the admitted reduced relative cycle lengths, including arbitrarily extreme unstable skew. The original complete corrected-to-native comparison transfers deleting the weighted family to literal \(V_N+o(1)\), not its unweighted inner class alone.
+
+This extends raw geometric coverage without a polynomial ratio exclusion and does not rely on an affine approximation to the leaf density or a near-isometric conjugacy. Remaining unrestricted physical pairs may have other scales, shorter tracks, larger relative cycles or no common long-track representation. No full canonical limit or sign of the unrestricted complement is asserted.
+
+\paragraph{7. Maximum-radial extension to every relative cycle length}\label{bgs-native-ratio-free-allq-maximum-radial-extension-to-every-relative-cycle-length}
+
+The restriction \(q\le Q_N\) in the preceding theorem can be removed completely. Keep \(k\le\lfloor N^{1/3}\rfloor\), all the minimum long durations, the same \(M=\lfloor N^{2\epsilon}\rfloor\), \(\delta=\sqrt{M/N}\), and the same conjugacy-minimum omitted-edge rule for \(q\ge3\). Replace the raw sum span in the aperture by the \textbf{maximum retained unstable gap} \[
+                         P=\max_{1\le i\le r}v_i,\qquad
+                         y_i=v_i/P,\quad r=q-1 .
+\] Thus \(0<y_i\le1\), with at least one ratio equal to one. Use the same half-open radial exit \(\delta/\lambda_{p_0}<P\le\delta\), tiny test \(M y_i<\vartheta\), natural tiny cap and integer-ceiling large cap in (1). Transpositions are unchanged, since they have one retained gap. All scale variables remain true covariant local coordinates: their raw maximum scales by that same true unstable multiplier. There is no lower ratio floor. This extension covers all possible reduced relative permutation cycles up to \(q=k\), not just the preceding polynomial \(Q_N\).
+
+\subsubsection{Uniform physical chart and exact mixed-anchor geometry}\label{bgs-native-ratio-free-allq-uniform-physical-chart-and-exact-mixed-anchor-geometry}
+
+The stable inverse bounds for both caps remain \(O_\vartheta(\delta)\), exactly as before. The unstable span of any retained path is at most \(rP\le q\delta\). Uniformly for \(q\le N^{1/3}\), \[
+                       q\delta=O(N^{-1/6+\epsilon})=o(1).
+\] In particular every inverse point of the prescribed caps lies in the true small chart. Retained neighboring marks have both stable and unstable separations \(O_\vartheta(\delta)\); the omitted closing edge may have unstable length as large as \(q\delta\), which still tends to zero. Hence the finite target shadow exists with global error \(O_\vartheta(k\delta)=o(1)\), and comparison to the isolated local seam on its adjacent half-tracks is still exponentially accurate because \(d_*\gg J\).
+
+In the duplicate-presentation argument, one must not simply chain up to \(q\) such global shadow errors. Instead, first use the proven matching geometry to synchronize each relative cycle's actual source cut slide. Throughout that slide each adjacent pair of marks in that cycle stays within \(O_\vartheta(k\delta)=o(1)\) of one another, by comparing the two old/new target forecasts across the corresponding shifted join. Thus its own nearby two-point chart is valid at every intervening date, and its bare conjugacy unstable difference scales by the exact positive bare multiplier. This proves the conjugacy-minimum omitted-edge choice is invariant throughout the slide, even before a common chart for all \(q\) marks is asserted; ties keep the same fixed cyclic labels.
+
+Now for each of the \textbf{retained} \(q-1\) edges, both endpoint presentations have true stable and unstable separations \(O_\vartheta(\delta)\), by the retained-gap cap and the uniform chart transitions. In its own normalized two-point chart throughout the slide, these coordinates evolve by exact reciprocal positive scaling. Over a forward comparison the unstable magnitude increases monotonically and the stable magnitude decreases monotonically. Hence at every intermediate date both magnitudes are bounded by the maximum of their endpoint magnitudes, \(O_\vartheta(\delta)\). A backward comparison reverses the endpoints. Chaining only these retained edges, which form a connected path through all \(q\) marks, therefore gives diameter \(O_\vartheta(q\delta)=o(1)\) uniformly throughout the slide. The entire cycle lies in a genuine common normalized chart about its chosen anchor. Its raw maximum \(P\) scales exactly by the actual cocycle, so the half-open radial last exit is unique. This recovers the exact per-slot uniqueness and mask in \([0,1]\) for unbounded relative cycle lengths, without a \(q^2\delta\) error.
+
+\subsubsection{Mixed entropy for small and large cycles}\label{bgs-native-ratio-free-allq-mixed-entropy-for-small-and-large-cycles}
+
+For a fixed unstable path in such a cycle, all \(|u_i|\le q\delta\) and \(|s_i|\le C_\vartheta\delta\). The same true mixed-corner log-density estimate at \(\alpha=1/2\) now gives a row density error \(O_\vartheta(q\delta^{1+\alpha})\); this tends to zero uniformly in the new range. The exact leaf-tail corrected feedback factor for each row has exponent \(O(\delta^\beta/N)\), since the two retained unstable labels differ by at most \(\delta\). It is no larger than the indicated density error. Conditional integer-cap integration on a large row, followed by its remaining unstable gap interval of length at most \(\delta\), therefore costs \[
+                            C_\vartheta q\delta^{3+\alpha}.
+\] A tiny row still costs \(C_0\vartheta/N\): its stable width is \(O(\delta)\) with constant independent of \(\vartheta\), and its raw gap interval has length at most \(\vartheta\delta/M\). The pure-unstable omitted-edge choice and all radial/ratio conditions do not couple different conditional stable integrations.
+
+Split cycle lengths at \(L_N=\lceil4\log N\rceil\). For \(q<L_N\), at least two retained large rows are guaranteed by the argument of Section 2, also with this maximum-radial normalization. The total tiny closed length is \(O(q\vartheta P/M)=o(P)\), so if exactly two closed edges are large they both have magnitude comparable to \(P\), and the full closed perimeter is then comparable to \(P\). The amplified chart span is likewise comparable to \(P\), and the same fixed-radius comparison shows the omitted bare-minimum edge cannot be either dominant edge. If at least three closed edges are large any omission retains at least two. In this small-\(q\) range \[
+          qN\delta^{3+\alpha}=O(\log N\,N^{-0.715}).
+\] Hence after paying the free center exactly as in (2), there is a uniform negative power and geometric decay in \(q\).
+
+For every large \(q\ge L_N\), no lower bound on the number of large rows is needed. Uniformly for all \(q\le N^{1/3}\), \[
+          qN\delta^{3+\alpha}=O(N^{-0.715+1/3})=o(1).
+\] After paying the per-mark \(7/4\) duration factor, the \(2^{q-1}\) sign and tiny/large class choices, choose the fixed small \(\vartheta\) as in Section 3 so each tiny-row factor after removing \(N^{-1}\) is at most \(1/16\). For large \(N\) the same bound holds for every large row even with the \(q\) loss. Summing the at most \(q\) candidate anchors and the free-center factor \(N\) consequently costs at most \[
+ C qN\,16^{-(q-1)}\le N^{-c}2^{-q},
+                         \qquad q\ge\lceil4\log N\rceil .
+\] For \(q<L_N\) the two retained large-row gains can still be taken at least \(N^{-3/5}\) each after fixed constants and the logarithmic \(q\) factor, giving the same negative-power times \(2^{-q}\) estimate. Transpositions retain their unchanged independently established estimate. Thus (2), with a possibly smaller exponent, holds uniformly for \emph{every} \(2\le q\le k\le N^{1/3}\).
+
+\subsubsection{Unit raw coverage and uniform precision for all cycle lengths}\label{bgs-native-ratio-free-allq-unit-raw-coverage-and-uniform-precision-for-all-cycle-lengths}
+
+In any raw quantum-close presentation with all relative-cycle marks within a fixed \(K/\sqrt N\), the maximum retained gap satisfies \(P\le CK/\sqrt N=o(\delta)\), \textbf{independently of \(q\)}. In each anchor chart the stable labels are also \(O(K/\sqrt N)\), and the raw row area obeys \[
+          |A_i|\le C v_iK/\sqrt N
+                  \le CK^2 y_i/N\le M y_i/N .
+\] Thus every area fits its eventual natural tiny cap or integer-ceiling large cap, however skew the gaps. Advance each relative cycle synchronously to its first radial last exit at the actual maximum-gap scale. Throughout this advance all unstable labels have span at most \(q\delta\), and stable coordinates only contract. The whole cluster stays in the uniform true chart, even with \(q=N^{1/3}\). If the exit had not occurred before \(J\) dates, two distinct source marks would have tracked one another at the fixed goodness tolerance for a whole \(J\)-window, contrary to self-goodness, because \(q\delta=o(1)\). Exact ratios, rectangle areas and chosen omitted edge are preserved during this advance. As before the independent cycle cut shifts keep the same true target orbit, all buffered durations remain admitted, and selection in every cyclic slot gives weight one. Thus every buffered raw quantum-close relinking presentation of \textbf{any} reduced relative permutation, with no cycle-length or unstable ratio restriction except \(k\le N^{1/3}\), is fully covered.
+
+Precision again uses true normalized tiny areas \(A_i/v_i\) in their continuous integral form, not a division by an arbitrarily small computed gap. The large-expansion coordinates are still only \(O(q\delta)\) bounded and at large rows \(v_i\gtrsim\vartheta\delta/M\). The maximum \(P\) is Lipschitz in the raw gap variables with no factor worsening as a power of \(q\). In the ratio wall collar estimates partition the raw unstable domain by an index attaining the maximum; everything in its piece has \(P=v_j\). For the nonmaximal coordinates the ratio wall is an ordinary interval wall in \(v_i/P\); at a maximal coordinate \(y_i=1\) the ceiling is \(M\), which does not jump under a one-sided small decrease of \(y_i\). Maximal-coordinate switch ties are therefore harmless; one may also bound their ordinary gap-comparison collars. Thus the same polynomial costs times exponential word precision control every normalized row wall. The conjugacy minimum-edge comparison collars are treated exactly as in Section 5 with polynomially many pairs; their inverse Hölder exponent is fixed. The total additional collar counting and sup product costs at \(q,k\le N^{1/3}\) are at most \(e^{C k}\) times polynomial factors. All geometric, marking and finite-shadow errors therefore remain \(O(e^{-c\sqrt N+C' k})\) before entropy, and exponentially small after summing all schedules.
+
+Combining the uniform (2) over every component with the same exact \(m^{k-1}\) duration/permutation bound and canonical rooted normalization gives \[
+                    |S_N(W_N^{\rm unrestricted\,cycles})|
+                                 =O(N^{-c_0})
+\] with fixed \(c_0>0\). The weighted mask is in \([0,1]\) and its full signed deletion changes the literal \(V_N\) by \(o(1)\). It provides unit weight to all buffered raw quantum-close long-track relinkings in this entire reduced permutation range, without an unstable-gap ratio floor or relative cycle-length restriction. Other physical scales, shorter track durations and pairs not admitting the common long-track representation remain outside this result; no sign or bound for the complete unrestricted canonical residual is inferred.
+\noindent\mbox{BGS-TRACE-1505}.
+\BgsSource{mathematics/fixed-map/native_ratio_free_all_cycle_raw_coverage.md}{Proof and scope}.
+
+
+\subsection{Spectral pair Gram and the late unmonitored excursion floor}
+\label{subsec:spectral-pair-gram}
+
+On the unchanged literal odd tower fix \(N\) and its Floquet eigenbasis \(\phi_i\), with \(U_N\phi_i=e^{i\theta_i}\phi_i\). Use ordinary Hilbert--Schmidt normalization for the guiding Weyl Parseval identities and normalized Hilbert--Schmidt normalization for spectral row measures, as indicated.
+
+\subsubsection{Exact stochastic Gram on additive pair phases}
+
+Write \(a_i(k)=\langle\phi_i,W_k\phi_i\rangle\) for the guiding Weyl diagonal coefficients and define the ordered pair matrix
+\[
+ {\cal W}_{ij,ln}
+   =N^{-2}\sum_{k\bmod N}a_i(k)a_j(k)
+                 \overline{a_l(k)a_n(k)} .
+\]
+This is a positive semidefinite Hermitian Gram. Its entries are also real nonnegative: each is the diagonal weight of the orthogonal total-zero projector
+\(P_0=N^{-2}\sum_k(\operatorname{Ad}W_k)^{\otimes2}\)
+on the matrix-unit basis vector \(E_{il}\otimes E_{jn}\). Indeed the adjoint matrix-unit expectation on the first factor is \(a_i(k)\overline{a_l(k)}\), and similarly on the second. Its exact row sum is
+\[
+ \sum_{l,n}{\cal W}_{ij,ln}
+    =N^{-2}\sum_k a_i(k)a_j(k)\overline{(\operatorname{Tr}W_k)^2}=1
+\]
+since \(\operatorname{Tr}W_k=N{\bf1}_{k=0}\). Thus \({\cal W}\) is real symmetric, doubly stochastic and positive semidefinite, with \(0\leq{\cal W}\leq I\). Rows and columns are unchanged by swapping the two indices within either pair. The \(k=0\) term is the exact uniform rank-one matrix with entries \(N^{-2}\); subtracting it leaves a positive semidefinite centered block.
+
+There is an alternative physical density description. Use the exact finite center-relative coordinate unitary on \(\mathbb C^N\otimes\mathbb C^N\),
+\(c=(x_1+x_2)/2,\ u=x_1-x_2\bmod N\).
+This is invertible for odd \(N\). The simultaneous guiding Weyl acts on the center factor alone, with an invertible doubled momentum-label change and possible common scalar, as is verified directly from the two ordinary-half Weyl kernels. Denote by \(\rho^c_{ij}\) the positive trace-one center reduced density of the center-relative image of \(\phi_i\otimes\phi_j\). Then \(a_i(k)a_j(k)\) is its complete doubled-label Weyl coefficient up to the common phase. Parseval gives
+\[
+                {\cal W}_{ij,ln}=\frac1N
+                      \operatorname{Tr}(\rho^c_{ij}\rho^c_{ln}).
+\]
+The reduced density is that of the \emph{center}; the common Weyl twirl traces over center on an operator, but the squared norm of the cross partial trace equals the overlap of the two center reduced densities. In particular \({\cal W}_{ij,ij}\geq N^{-2}\) by center purity.
+
+For pair phases \(\xi_{ij}=\theta_i+\theta_j\), put \(v_m(ij)=e^{im\xi_{ij}}\). The exact unmonitored return \eqref{eq:full-unmonitored-weyl-fourth} satisfies
+\[
+ {\cal Q}_{N,m}^{\,0}
+     =\langle v_m,{\cal W}v_m\rangle
+     =N^{-2}\sum_k|\operatorname{Tr}(W_k U_N^m)|^4 .
+\]
+This is a static exact formula with nonnegative pair weights. The uniform rank-one term accounts precisely for \(|\operatorname{Tr}U_N^m|^4/N^2\); the positive semidefinite centered block accounts for the nonzero Weyl labels.
+
+\subsubsection{Static commutant projector and row spectral masses}
+
+Let \(C\) be the matrix, in normalized Weyl coordinates, of the orthogonal projector onto the actual Floquet commutant. Its rank is \(N\) by the established exact simple spectrum, and
+\[
+ C_{kl}=N^{-1}\sum_i\overline{a_i(k)}a_i(l),\qquad
+ C_{kk}=p_k:=N^{-1}b_k,\qquad
+ b_k=\sum_i|a_i(k)|^2 .
+\]
+Here \(C_{00}=1\), \(C_{k0}=0\) for \(k\ne0\), \(C\) is a projection, and \(\sum_k p_k=N\) by exact orthogonality. For the rectangular matrix \(R_{ij,k}=a_i(k)a_j(k)/N\), \({\cal W}=RR^*\), \(R^*R=C^{\circ2}\), with \(\circ\) denoting entrywise product. The nonzero spectra of these Gram matrices agree. The Schur product inequality gives
+\[
+       0\leq C^{\circ2}\leq I\circ C=\operatorname{diag}(C).
+\]
+In particular the centered pair Gram has operator norm at most \(\max_{k\ne0}p_k\).
+
+For completeness the actual uniform row exclusion from the preceding adaptive affine coset and growing-clock estimates gives a very slow effective bound on this maximum. Let \(H_N=\lfloor\log^{(200)}N\rfloor\) and \(L=(\log N)^{1/2}/10\), for \(N\) sufficiently large that the iterates are defined. For \(Q_N=\operatorname{Ad}U_N\), denote the positive spectral row measure of the normalized-Hilbert--Schmidt unit \(W_a\) by \(\mu_a(I)=\langle W_a,E_{Q_N}(I)W_a\rangle\). Then
+\[
+ \sup_{a\ne0,\ |I|\leq c/\log N}\mu_a(I)\leq C/H_N .
+\]
+Here and below arc scales are angular up to fixed convention factors. For the high-label part, the established growing-clock affine coset bound gives \(\|P Q_N^r P\|\leq Ce^{-H_N^3}\), \(1\leq r\leq H_N\), for a single prescribed affine coset projection \(P\) supported on labels of centered magnitude at least \(L\). Negative lags use adjointness. The normalized positive Fej\'er test for a unit vector in \(P\) bounds its squared averaged clock norm by
+\(H_N^{-1}+(2/H_N)\sum_{r<H_N}\|P Q_N^r P\|\leq C/H_N\);
+the kernel is bounded below on an arc of radius \(c/H_N\) centered at any desired angle. In particular this holds on each high singleton. For the low nonzero ball use the already established centered low-Weyl commutant spectral projection bound at arbitrary arc center, \(C(1+\log(1+L))/\log N\). Combining gives the claimed rate. Qualitatively, any shrinking arcs have uniform nonzero-label mass \(o(1)\): for a sequence of unbounded ordinary labels use the adaptive fixed-lag high affine estimate and then arbitrarily long fixed-length Fej\'er tests; for bounded labels use a fixed nonzero character, fixed-time Egorov and classical mixing. Thus there are no limiting spectral atoms in any nonzero Weyl row.
+
+By exact simple spectrum \(p_a=\mu_a(\{1\})\); hence \(\max_{a\ne0}p_a\leq C/H_N\). The centered Gram norm has the same bound, and its nonzero-Weyl quadratic contribution at any actual clock is bounded by \(CN^2/H_N\). This is not a uniform \(O(1)\) bound and does not control the scalar rank-one contribution.
+
+\subsubsection{Exact fixed-dimension late mean and explicit finite-\(N\) floor}
+
+At the literal nonzero algebraic coupling the established projective Floquet phase obstruction implies that the relation
+\(\theta_i+\theta_j-\theta_l-\theta_n\in2\pi\mathbb Z\)
+holds only for matched unordered pairs \(\{i,j\}=\{l,n\}\). This is an exact algebraic relation theorem, not a phase-gap estimate. Consequently the \emph{fixed-\(N\)} late Ces\`aro mean of the unmonitored return is exactly
+\begin{equation}
+ \label{eq:static-pair-gram-late-mean}
+ \begin{split}
+ S_N&=\lim_{T\to\infty}\frac1T\sum_{m=0}^{T-1}{\cal Q}_{N,m}^{\,0}\\
+    &=2\sum_{ij}{\cal W}_{ij,ij}-\sum_i{\cal W}_{ii,ii}\\
+    &=\frac1{N^2}\sum_k
+            \left[2 b_k^2-\sum_i|a_i(k)|^4\right]\\
+    &=\frac1{N^2}\sum_k
+            \left[b_k^2+\sum_{i\ne j}|\langle\phi_i,W_k\phi_j\rangle|^4\right].
+ \end{split}
+\end{equation}
+The first two pairings have been counted twice only at the repeated pair \(i=j\), and the displayed subtraction removes that overlap. The last equality also follows by the unitary finite symplectic Fourier transform, normalization \(1/N\) on \(N^2\) labels, of
+\(k\mapsto|\langle\phi_i,W_k\phi_j\rangle|^2\).
+Expanding the rank-one projector of \(\phi_j\) in Weyls and conjugating by \(W_k\) shows that its transform is \(a_i(l)\overline{a_j(l)}\) up to the consistent index reflection; Parseval and summation over \(i\ne j\) give the identity. All these are exact finite algebraic identities followed by fixed-\(N\) time averaging.
+
+Weyl Parseval and completeness give \(\sum_k b_k=N^2,\ b_0=N\). Cauchy over all nonzero labels yields
+\[
+ \sum_k b_k^2\geq N^2+\frac{(N^2-N)^2}{N^2-1}
+                           =N^2+\frac{N^2(N-1)}{N+1}.
+\]
+The total offdiagonal squared-entry intensity
+\(\sum_{k,i\ne j}|\langle\phi_i,W_k\phi_j\rangle|^2=N^3-N^2\)
+follows from unitary matrix columns and the exact diagonal mass. At \(k=0\) it vanishes; its remaining number of slots is \((N^2-1)N(N-1)\). A second Cauchy inequality thus bounds the offdiagonal fourth sum below by \(N^3/(N+1)\). Consequently
+\begin{equation}
+ \label{eq:static-pair-late-floor}
+                     \frac{3N}{N+1}\leq S_N\leq2N-1 .
+\end{equation}
+The universal upper follows from \(b_k\leq N\) and each squared-entry intensity at most one; it is attained in the position basis, not asserted for the actual Floquet basis. The lower is not asserted sharp over all bases. For the actual eigenbasis the proved nonzero row bound above gives the stronger upper
+\[
+ S_N\leq2\sum_k p_k^2
+       \leq2+2(N-1)\max_{k\ne0}p_k=O(N/H_N).
+\]
+An additional property \(N^{-2}\sum_{k,i}|a_i(k)|^4=o(1)\), if proved, would strengthen the finite-floor argument to \(S_N\geq4-o(1)\); this property is not assumed.
+
+The exact monitored trace tends to two at fixed sufficiently large \(N\) by the actual finite-block norm mixing, iterated in that fixed dimension. Therefore the true unmonitored late excursion mean satisfies \(S_N-2\geq(N-2)/(N+1)>0\) for \(N>2\). The fixed-\(N\) late mean cannot in general be replaced by the monitored trace, even on the literal map. This assertion has no uniform Heisenberg-time onset: the zero-time peak \({\cal Q}_{N,0}^{\,0}=N^2\) obstructs a direct positive Fej\'er transfer to windows of length \(O(N)\). Nor has the corrected translated-root formula been extrapolated from \(m=O(N)\) to all arbitrarily late fixed-\(N\) clocks.
+
+In the microscopic spectral measure of the four-charge total-zero trace, the exact Weyl basis decomposition is \(\sum_a\mu_a*\widetilde\mu_a\), where the tilde reflects angles (\(W_{-a}=W_a^*\)). Its mass on any arc of size \(O(N^{-1})\) is at most \(1+C(N^2-1)/H_N=o(N^2)\) by the uniform row bound, with scalar contribution at most one. This is still much larger than the natural order-\(N\) scale. Neither the late lower nor the nonzero-row atom exclusion evaluates the literal unmarked Heisenberg statistic or its far-excursion residual.
+
+\subsubsection{Uniform logarithmic cap in the subcritical physical Fourier band}
+\label{subsec:subcritical-uniform-log-row}
+
+The exact translated positive density \eqref{eq:translated-root-positive-density} gives a stronger frequency-uniform classical diagonal correlation:
+\[
+ \left|\int_{\mathbb T^2}e(a\cdot(F^j x-x))\,dx\right|
+       =|\widehat D_j(-a)|\leq Ce^{-c j}
+             \qquad(a\in\mathbb Z^2\setminus\{0\},\ j\geq1).
+\]
+This simply integrates any nonzero character against \(D_j=1+O(e^{-cj})\), uniformly in displacement. The opposite classical orientation follows by area invariance and conjugation.
+
+Fix \(0<\delta<1/2\). For all nonzero ordinary centered labels \(|a|\leq N^{1/2-\delta}\), we have the actual quantum diagonal estimate
+\begin{equation}
+ \label{eq:subcritical-log-diagonal-row}
+ |\langle W_a,Q_N^jW_a\rangle_{2,{\rm norm}}|
+    \leq C e^{-c|j|}+C_\delta N^{-c_\delta},
+        \qquad 1\leq |j|\leq T_N=\lfloor c'_\delta\log N\rfloor .
+\end{equation}
+Indeed the exact finite Weyl commutator with the literal finite Fourier generator has sine coefficient \(N\sin(\pi\Omega(s,u)/N)\), with the fixed physical sign and normalization. Subtract the first-order Poisson coefficient. The remainder is bounded by \(C|s|^3|u|^3/N^2\) by the global inequality \(|\sin t-t|\leq|t|^3/6\). Expanding the fixed finite generator and the smooth observed symbol, and using the unit norm of each ordinary integer Weyl including its exact aliases, gives
+\[
+ \|iN[A_N,\operatorname{Op}_N(f)]-
+            \operatorname{Op}_N(\{g,f\}_{\rm actual})\|
+     \leq C N^{-2}\sum_u(1+|u|)^3|\widehat f(u)|
+     \leq C_\epsilon N^{-2}\|f\|_{H^{4+\epsilon}}
+\]
+for each fixed \(\epsilon>0\). The last inequality is Cauchy--Schwarz in two dimensions; the full integer Fourier expansion is used without a support restriction. Duhamel for the exact unitary kick, exact bare covariance and telescoping give \(j\)-step operator Egorov error at most
+\(C N^{-2}(1+|j|)e^{C_\epsilon |j|}\|f\|_{H^{4+\epsilon}}\).
+Here composition by the short fixed smooth flow and the classical iterates costs at most an exponential in \(|j|\) on this Sobolev space, by the integer derivative chain rule and interpolation. For \(f=e(a\cdot x)\) its norm is \(O((1+|a|)^{4+\epsilon})\). Choose \(\epsilon\) so \((1/2-\delta)(4+\epsilon)<2\), and then \(c'_\delta\) sufficiently small.
+
+To identify the trace against \(W_a^*\), let \(f_j=e(a\cdot F^j x)\) with the appropriate Egorov orientation. The normalized torus trace of \(W_a^*\operatorname{Op}_N(f_j)\) is the sum of Fourier coefficients at \(u\equiv a\bmod N\) with their ordinary Weyl alias scalars. At \(u=a\) the coefficient is the exact classical correlation. Other labels \(a+N l\) have size at least \(cN|l|\), for large \(N\) in the stated band. For instance at Sobolev order four their absolute sum is bounded by
+\[
+ \sum_{l\ne0}|\widehat f_j(a+Nl)|
+      \leq C N^{-4}\|f_j\|_{H^4}
+      \leq C N^{-4}e^{C|j|}(1+|a|)^4 .
+\]
+This too is power-small in the same sufficiently short logarithmic corridor; the exact alias phases cannot worsen it. Combining the actual operator Egorov estimate, the leading trace coefficient, and frequency-uniform classical correlation proves \eqref{eq:subcritical-log-diagonal-row}. Negative clocks also follow by adjointness.
+
+The normalized positive Fej\'er filter at an arbitrary arc center now has quadratic row test at most
+\[
+ T_N^{-1}+\frac2{T_N}\sum_{r=1}^{T_N-1}
+        (Ce^{-cr}+C_\delta N^{-c_\delta})\leq C_\delta/T_N .
+\]
+Since its squared geometric-series multiplier has a fixed positive lower bound on an arc of radius \(c/T_N\), the actual spectral row measures satisfy
+\[
+ \sup_{\substack{0<|a|\leq N^{1/2-\delta}\\ |I|\leq c/T_N}}
+                  \mu_a(I)\leq C_\delta/\log N .
+\]
+In particular \(p_a=\mu_a(\{1\})\) has this cap, and pairing the exact \(U_N\)-commutant projection of \(W_a\) with the normalized-Hilbert--Schmidt unit \(U_N^m\) bounds every individual nonzero Weyl trace in this label range by
+\(|\operatorname{Tr}(W_a U_N^m)|\leq C_\delta N/\sqrt{\log N}\),
+uniformly over all signed physical clocks \(m\). This removes the frequency-dependent mixing loss and gives the logarithmic row rate on the entire indicated subcritical Fourier band. It is not a bound for the scalar label or the larger mesoscopic and macroscopic labels.
+
+\subsection{Uniform logarithmic diagonal Weyl-row exclusion}
+\label{subsec:all-label-log-diagonal-row}
+
+We strengthen the logarithmic row bound of Subsection~\ref{subsec:subcritical-uniform-log-row} to the entire nonzero Weyl lattice. The key is a finite-type contact estimate uniform after division by the small physical displacement, and a separate Weyl WKB construction for the near-identity echo, where the effective large parameter is the size of the Weyl label rather than \(N\) itself. All constants are for the literal fixed map.
+
+\subsubsection{Differentiable base dependence of analytic leaf graphs}
+
+Use the adapted eigenframe and the uniform holomorphic graph construction of the analytic leaf-contact theorem. A recentered map on a fixed complex tube about each real \(x\) has form
+\[
+ (u,s)\longmapsto(\lambda u,\lambda^{-1}s)+E_x(u,s),
+ \qquad E_x(0)=0,
+\]
+with all needed fixed residual derivatives on a smaller tube \(O(\tau)\), uniformly in \(x\). The inverse map has the same properties with exchanged axes. For centered graphs \(s=\varphi(u)\), holomorphic on \(|u|<R\) with real-axis values real and slope supremum at most \(0.01\), the longitudinal forward coordinate has its exact holomorphic inverse \(p(u')\) in \(|u|<R/2\) for \(|u'|<R\). For two graph inputs \(\varphi,\widetilde\varphi\), their inverse coordinates differ by at most \(C\tau R\|\varphi'-\widetilde\varphi'\|_\infty\), from the inverse equations and \(\|\varphi-\widetilde\varphi\|_\infty\leq R\|\varphi'-\widetilde\varphi'\|_\infty\). The transformed slope is the exact fractional derivative
+\[
+ \frac{\lambda^{-1}\varphi'(p)+\partial_u E_s+
+                                  \partial_s E_s\,\varphi'(p)}
+      {\lambda+\partial_u E_u+\partial_s E_u\,\varphi'(p)}.
+\]
+At the same inverse coordinate its slope dependence contracts by \(\lambda^{-2}+O(\tau)\). The different inverse evaluation costs \(C\tau\|\varphi'-\widetilde\varphi'\|_\infty\) by the interior Cauchy bound for the second graph derivative, and the difference of the \(E\) derivatives has the same small perturbation cost. Hence the graph transform contracts the holomorphic slope supremum norm by \(<0.05\), uniformly at the base centers.
+
+The transform images lie in a strictly smaller slope ball, leaving a fixed Banach neighborhood. On it the transform is \(C^1\) in the real base and holomorphic in the graph slope, with uniformly bounded first and second derivatives on smaller neighborhoods: analytic inverse differentiation is valid since the longitudinal denominator is bounded away from zero, all graph evaluations are in \(R/2\), and Cauchy bounds control the interior derivatives. In particular its first derivatives are uniformly Lipschitz. Iterate from the flat centered graph along the past centers. The base derivative recursion for the finite graph families has factor at most \(0.05\operatorname{Lip}(F^{-1})<0.35\) on the previous derivative, plus a bounded base derivative term. Their base derivatives are therefore uniformly bounded. Successive graphs converge at rate \(0.05^t\); the difference recursion for their base derivatives has factor \(<0.35\) and forcing \(O(0.05^t)\), by the Lipschitz first derivative bounds. This proves convergence also in the \(C^1\) base norm with values in holomorphic slope functions, not merely a bounded seminorm. Thus the true local graphs \(\varphi_x\), and their base derivatives, have uniform fixed-order leaf derivatives on smaller discs and depend continuously on \(x\).
+
+Let \(\ell\) be the actual unstable slope field, or the stable slope field for the inverse map. In a local foliation box \(y=x_0(s_0)+(u,\varphi_{x_0(s_0)}(u))\) with transverse initial point \(x_0(s_0)\), its transverse coordinate derivative is nonvanishing by the bi-Lipschitz leaf ODE and the established \(C^1\) graph dependence. This derivative and the base derivatives of \(\ell(y)=\varphi_{x_0(s_0)}'(u)\) are analytic in \(u\). The chain rule and the analytic reciprocal of the nonvanishing transverse derivative therefore show that \(D\ell(y)\cdot b\), for each fixed physical vector \(b\), is real analytic along each true leaf. This extends along the entire real leaf through overlapping boxes.
+
+The literal slope field has two nonzero Fourier witnesses forming an integral basis, by the explicit unstable and stable slope expansions in the analytic leaf-contact theorem. Every true unstable or stable leaf is dense by conjugacy to the linear cat. If \(D\ell(y)\cdot b=0\) on any open leaf arc, analyticity along the dense leaf and continuity give \(D\ell(x)\cdot b=0\) globally. Taking the two generating Fourier derivatives forces \(b=0\). This infinitesimal no-translation statement complements the already established fact that no nonzero finite translation identifies any two true leaf arcs.
+
+\subsubsection{Scaled diagonal echo contact all physical shifts}
+
+We claim that there are constants \(C,\alpha>0\) such that for every ordinary centered nonzero physical torus shift \(v\), all integers \(r\ne0\) and \(0<\epsilon_0\leq1\),
+\begin{equation}
+ \label{eq:scaled-diagonal-leaf-contact}
+ {\rm area}\{x:\operatorname{dist}_{\mathbb T^2}
+       (F^r(x+v),F^r(x)+v)\leq\epsilon_0|v|\}
+                  \leq C e^{C|r|}\epsilon_0^\alpha .
+\end{equation}
+The statement is diagonal in the two displacement labels.
+
+First compare a translated true local leaf centered at \(x+v\) with a native graph through \(z=x+v+s e_s\), having the same longitudinal center. On common central subdiscs their height difference is
+\(D(u)=\varphi_x(u)-\varphi_{x+v+s e_s}(u)-s\).
+Normalize by \(|v|+|s|\). Away from \((v,s)=0\), the normalized analytic family is compact in all fixed smaller-disc derivatives and no function is identically zero: a nonzero \(v\) would identify translated and native leaf arcs, while \(v=0,s\ne0\) is excluded already at \(u=0\). As \((v,s)\to0\), extract subsequences of \(x\) and normalized directions \((\widehat v,\widehat s)\); by the \(C^1\) holomorphic base dependence the normalized functions converge in all fixed leaf derivatives to
+\(-D_x\varphi_x(u)[\widehat v+\widehat s e_s]-\widehat s\).
+If this were identically zero, evaluation at \(u=0\) gives \(\widehat s=0\). Differentiating the leaf slope identity then gives \(D\ell(y)\cdot\widehat v=0\) along the leaf arc, forbidden for nonzero \(\widehat v\), whereas \(|\widehat v|+|\widehat s|=1\). Hence the normalized compact family has no flat jet at any interior point. There exist fixed finite \(K\) and \(c_*>0\) such that
+\[
+       \max_{0\leq k\leq K}
+          |\partial_u^k D(u)|/(|v|+|s|)\geq c_*,
+\]
+with uniform next derivative bounds. By subdividing the comparison interval into fixed small pieces with a specified derivative bounded below, the divided-difference sublevel estimate gives length \(O(\epsilon_0^{1/K})\) for \(|D|\leq C\epsilon_0|v|\). The same holds for perturbations with normalized \(C^K\) norm \(<c_*/2\).
+
+For positive \(r\) sufficiently large take unstable input flow boxes, with a true leaf arc \(y(u)\). The first output curve \(F^r(y(u))+v\) follows a translated true leaf. The second \(F^r(y(u)+v)\) is the transformed translated graph, initially differing from the native graph through the translated center by \(O(|v|)\) in holomorphic slope norm, by the uniform \(C^1\) base dependence (the uniform trivial estimate suffices away from zero). After recentering along its own orbit this discrepancy contracts to \(O_K(|v|(0.05)^r)\) in \(C^K\) on central output discs, by the slope transform and Cauchy. Subdivide input arcs into \(O(e^{Cr})\) pieces, so both output arcs stay in fixed central discs, using global first derivative growth. A piece with a hit has a unique local lattice alignment; center at a hit and recenter the native comparison graph at the longitudinal center of the translated graph. The vertical separation is \(s=O(\epsilon_0|v|)\) and shifting these local graph centers retains the stated fixed-order perturbation bound. After division by \(|v|+|s|\) the perturbation is below \(c_*/2\) for a fixed sufficiently large \(r_0\), independent of \(v\). Bounded slopes reduce every hit to the same-coordinate height comparison, with error \(O(\epsilon_0|v|)\). The normalized finite-type estimate applies to the longitudinal output parameter. Expansion in the unstable cone has derivative at least one with respect to the input parameter, hence the same length upper bound holds on the input piece. Sum the pieces and use bounded foliation area constants. For negative clocks the same proof uses the stable leaves and inverse map.
+
+For the finitely many remaining nonzero \(r\), as \(v\to0\) the normalized displacement converges uniformly to \((DF^r(x)-I)v/|v|\). Its norm has a positive uniform lower bound by the exact cone product and determinant-one eigenvalue argument of the translated covering theorem, so for sufficiently small \(v,\epsilon_0\) this sublevel is empty. Else enlarge the constant. On the compact shift range bounded away from zero apply the established finite-clock mixed nonconjugacy analytic sublevel bound. This proves \eqref{eq:scaled-diagonal-leaf-contact}. No long-clock complex propagation on an expanding physical tube was used.
+
+\subsubsection{Quantum row estimate above a small physical displacement power}
+
+Let \(v\) be the physical displacement corresponding to ordinary Weyl label \(a\), in the consistent exact convention. Fix \(\delta_0=1/100\). The proven quantum trace partition for the Weyl echo \(T_{-v}F^rT_vF^{-r}\), with mesh \(\delta_N=N^{-1/40}\), bounds its normalized trace by
+\(CN^{-1}\delta_N^{-20}e^{C|r|}\)
+plus the near-fixed-set area at displacement \(O(e^{C|r|}\delta_N)\). For \(|v|\geq N^{-\delta_0}\), apply \eqref{eq:scaled-diagonal-leaf-contact} to bound the latter by
+\(Ce^{C'|r|}N^{-(1/40-\delta_0)\alpha}\).
+Thus for sufficiently small fixed \(c>0\) the actual diagonal correlation is \(O(N^{-\gamma})\) uniformly on these labels and \(1\leq|r|\leq c\log N\). The remaining mesoscopic shifts below \(N^{-\delta_0}\) require the scaled echo argument below.
+
+\subsubsection{Exact plane relative interaction at small displacements}
+
+Take \(N^\kappa\leq|a|\leq C N^{1-\delta_0}\), with \(\kappa=1/3\), and put \(\varepsilon=|v|\asymp |a|/N\). Smaller labels are covered by Subsection~\ref{subsec:subcritical-uniform-log-row}. Work in the exact plane Weyl/metaplectic realization of the literal torus quantization, whose periodic operators decompose into the standard finite Bloch fibres. We write the formulas in the positive Weyl cocycle convention \(W_sW_u=e^{i\pi\Omega(s,u)/N}W_{s+u}\), so the plane real translation \(T_{tv}=\exp(iNt\ell_v(X))\) with real affine function \(\ell_v(x)=2\pi(a/N)\cdot x\) translates canonically by \(tv=tJa/N\), and \(T_v=W_a\) at the integer endpoint. Exact bare covariance gives \(M^rT_{tv}M^{-r}=T_{tv_r}\), \(v_r=L^rv\) in this chosen physical orientation. The opposite ordinary cocycle reverses the corresponding symplectic signs (as noted below) without changing the absolute estimates.
+
+Let \(A=\operatorname{Ad}M^r\ell_v(X)\), \(B=\operatorname{Ad}U^r\ell_v(X)\) be the self-adjoint affine generators. Their difference is a \emph{bounded periodic Weyl operator}: the affine commutator with one finite Fourier Hamiltonian is exactly its first Poisson bracket, periodic of size \(O(\varepsilon/N)\), and integrating the actual one-kick differential equation gives a bounded periodic difference. The identity
+\[
+ B-A=\sum_{j=0}^{r-1}\operatorname{Ad}U^j
+       (\operatorname{Ad}U-\operatorname{Ad}M)
+                  \operatorname{Ad}M^{r-1-j}\ell_v(X)
+\]
+holds on the common plane affine core and extends boundedly; the finite Fourier generator and its exponential preserve the affine graph domains by the bounded commutator identity. Each transformed affine coefficient is \(O(\varepsilon\lambda^{r-1-j})\). The exact one-kick affine Duhamel formula and the smooth finite Fourier Moyal operator error from the subcritical proof, iterated on these smooth periodic terms, give
+\begin{equation}
+ \label{eq:affine-echo-periodic-generator}
+ \|B-A-\operatorname{Op}_N(d_r)\|
+            \leq C\varepsilon N^{-2} e^{Cr},
+ \qquad d_r(x)=\ell_v(F^{-r}x)-\ell_v(L^{-r}x).
+\end{equation}
+The affine difference \(d_r\) is exactly periodic and has \(C^s\) norm at most \(C_s\varepsilon e^{C_s r}\) for each fixed order, by the lift periodicity and derivative iteration. The one-kick classical term is precisely the integrated affine Poisson bracket. These estimates apply on the plane periodic Weyl algebra and on each finite fibre; the \(r\)-factor in telescoping is absorbed in the exponential.
+
+Consider the exact plane interaction
+\[
+ V(t)=T_{-tv_r}U^rT_{tv}U^{-r}=e^{-iNtA}e^{iNtB}.
+\]
+It satisfies \(V'=iNe^{-iNtA}(B-A)e^{iNtA}V\), \(V(0)=I\), by the bounded-difference interaction identity. Although intermediate real translations may change Bloch fibres, its generator is periodic at every \(t\), since affine conjugation merely translates periodic symbols. The bounded ODE solution therefore preserves every fibre. At \(t=1\) both endpoint translations are integer Weyls, giving exactly the physical zero-character operator \(W_{a_r}^*U_N^rW_aU_N^{-r}\), with \(a_r\) the bare relabeled guiding index.
+
+Equation \eqref{eq:affine-echo-periodic-generator} and unitary Duhamel compare \(V(t)\) on \(0\leq t\leq1\) to
+\[
+ V_{\rm cl}'(t)=iN\operatorname{Op}_N(H_t)V_{\rm cl}(t),
+  \qquad V_{\rm cl}(0)=I ,
+\]
+with error \(C\varepsilon N^{-1}e^{Cr}\), where \(H_t\) is the translated real \(d_r\). Its fixed spatial and time derivatives have bounds \(C_s\varepsilon e^{C_s r}\). Its classical interaction is exactly \(\Psi'=T_{-v_r}F^rT_vF^{-r}\) at \(t=1\), by the corresponding affine Hamiltonian interaction formula. The desired echo trace is, up to a unit Weyl scalar, \(\operatorname{tr}_N(W_{a_r-a}V(1))\), quantizing \(\Psi=T_{v_r-v}\Psi'\). Choose \(|r|\leq c\log N\) so \(\varepsilon e^{C_s|r|}\ll1\) for the finitely many required derivative orders; this is possible since \(\varepsilon\leq C N^{-\delta_0}\). The interaction is globally near identity. Negative \(r\) can be treated by adjointness of the diagonal correlation.
+
+\subsubsection{Direct scaled Weyl WKB for the near-identity echo}
+
+The exact ordinary Weyl product with a smooth periodic symbol \(H\) is
+\[
+       (H\# b)(x)=\sum_s\widehat H(s)e(s\cdot x)
+                            b(x+Ks/(2N)),\qquad K=-J ,
+\]
+by termwise Weyl multiplication, retaining ordinary integer aliases upon quantization. No asymptotic high-frequency product formula is used.
+
+Construct periodic real \(S_t\) and amplitude \(A_t\) with \(S_0=0,A_0=1\) and \(b_t=A_t e^{iN S_t}\). The exact shift Taylor expansion is
+\[
+ N\big(S(x+Ks/(2N))-S(x)\big)
+ =\tfrac12\nabla S\cdot Ks+(8N)^{-1}D^2S[Ks,Ks]
+                       +O(N^{-2}|s|^3\|S\|_{C^3}),
+\]
+and the first-order amplitude term is \((2N)^{-1}\nabla A\cdot Ks\). The leading Fourier sum evaluates \(H_t\) at \(y=x+J\nabla S/(4\pi)\); choose
+\[
+                \partial_t S=H_t(x+J\nabla S/(4\pi)).
+\]
+The next term yields the linear amplitude transport: its coefficients before multiplication by \(i\) are the Fourier sum at \(y\) of
+\(\widehat H_t(s)[\nabla A\cdot Ks/2+iA D^2S[Ks,Ks]/8]\).
+Differentiating the Fourier sums in \(y\) identifies a smooth real first-order vector field and zeroth-order coefficient, from first and second derivatives of \(H_t\) and \(D^2 S\). The characteristic Hamiltonian is \(-H_t(x+Jp/(4\pi))\), \(p=\nabla S\). By the small fixed-order derivative bounds the characteristic flow from \(p=0\) has its \(x\)-projection diffeomorphic and close to identity throughout \(0\leq t\leq1\), by integrating the ODE and its derivative. It gives the global periodic \(S_t\) and linear transport amplitude, with
+\[
+ \|S_t\|_{C^s}\leq C_s\varepsilon e^{C_s|r|},
+       \qquad \|A_t\|_{C^s}\leq C_s e^{C_s|r|}
+\]
+for each needed fixed order, by differentiation of the characteristic and transport ODEs. Its midpoint endpoints \(y_\pm=x\pm Jp/(4\pi)\) obey \(\dot y_+=J\nabla H_t(y_+)/(2\pi)\), \(\dot y_-=0\), so the phase represents exactly the graph of \(\Psi'\) at \(t=1\).
+
+We detail residual control, without any growing-clock FIO invocation. After factoring out \(e^{iNS(x)}\), let \(u_s=(8N)^{-1}D^2S[Ks,Ks]\) and let \(R_s\) be the phase Taylor remainder. Their fixed \(C^M\) norms are bounded respectively by
+\(C\varepsilon e^{Cr}|s|^2/N\) and
+\(C\varepsilon e^{Cr}|s|^3/N^2\), from integral Taylor. The real-phase identities
+\[
+ e^{iu}-1-iu=-u^2\int_0^1(1-t)e^{itu}\,dt,\qquad
+ e^{i(u+R)}-e^{iu}=iR\int_0^1e^{i(u+tR)}\,dt
+\]
+give differentiated \(N^{-2}\) bounds with fixed polynomial dependence on \(|s|\). Amplitude Taylor has the same remainder order. Derivatives of the extracted leading phase \(e^{i\nabla S\cdot Ks/2}\) cost only fixed polynomial powers of \(|s|\) and \(e^{Cr}\), without an additional \(N\). Sum against the required polynomial Fourier moments of the smooth \(H_t\), bounded by \(C\varepsilon e^{Cr}\). Using the chosen Hamilton--Jacobi and transport equations yields
+\[
+ \partial_t b_t-iN H_t\# b_t=e^{iNS_t}R_t,\qquad
+                    \|R_t\|_{C^M}\leq C\varepsilon N^{-1}e^{Cr}
+\]
+for each needed fixed derivative order \(M\).
+
+The normalized Hilbert--Schmidt norm of the quantized residual has this same order. For centered residue representatives, its principal Fourier sum is bounded by the \(L^2\) norm of \(R_t\). All aliases outside the centered box have \(|k|\geq cN\); they are nonstationary in \(NS_t-2\pi k\cdot x\), since \(\|\nabla S_t\|\) is uniformly tiny. Integrating by parts \(M\) times bounds their coefficients by
+\[
+ C_M e^{C_Mr}(1+|k|)^{-M}\|R_t\|_{C^M}.
+\]
+The normalized gradient and its fixed derivatives cost at most \(e^{Cr}\), since \(|k|\geq cN\). Summing aliases in squared norm costs at most \(C N^{1-M}e^{Cr}\|R_t\|_{C^M}\) in norm, negligible for a fixed \(M\geq4\) and short enough log corridor; the ordinary alias scalars have unit modulus. Unitary left Duhamel consequently gives
+\[
+ \|V_{\rm cl}(1)-\operatorname{Op}_N(b_1)\|_{2,{\rm norm}}
+                       \leq C\varepsilon N^{-1}e^{Cr}.
+\]
+Together with \eqref{eq:affine-echo-periodic-generator}, this is a power-small normalized trace error after multiplying the target unitary Weyl.
+
+Finally \(l=a_r-a\) has \(|l|\leq C|a|e^{Cr}\ll N\) here. The exact trace of \(W_l\operatorname{Op}_N(b_1)\) is its Fourier coefficient at \(-l\) plus ordinary alias tails; the same nonstationary estimate for \(b_1\) makes the tails negligible. The main integral is
+\[
+          \int_{\mathbb T^2} A_1(x)
+                    e^{iN[S_1(x)+2\pi l\cdot x/N]}\,dx .
+\]
+This phase describes precisely the translated echo \(\Psi=T_{v_r-v}\Psi'\) in shifted midpoint coordinates: exact left multiplication by \(W_l\) shifts the symbol argument by \(Kl/(2N)\) and adds the linear phase. Setting \(x'=x+Kl/(2N)\) in the integral introduces no scalar since \(l\cdot Kl=0\); the outgoing midpoint endpoint is shifted by \(-Kl/N\) while the incoming endpoint is unchanged. For the opposite Weyl cocycle one has \(K=+J\), the outgoing endpoint is \(x+K^T\nabla S/(4\pi)\), the incoming is \(x-K^T\nabla S/(4\pi)\), and the same calculation with physical \(v=-Ja/N\) gives the correct opposite canonical Hamiltonian sign. This verifies the displacement relation in either exact orientation.
+
+Consequently the gradient of \(S_1+2\pi l\cdot x/N\) is the fixed symplectic rotation times the actual echo displacement in shifted midpoint coordinates, whose midpoint-to-incoming-point Jacobian has bounded upper and lower bounds by near identity. Changing the incoming point by the area-preserving \(F^r\) identifies its displacement sublevel with \eqref{eq:scaled-diagonal-leaf-contact}. Thus for the scaled phase \(P=(S_1+2\pi l\cdot x/N)/\varepsilon\), its derivatives of positive order have bounds \(C e^{Cr}\) and
+\[
+        {\rm area}\{|\nabla P|\leq\eta\}\leq C e^{Cr}\eta^\alpha .
+\]
+Although \(P\) has an affine part, its gradient is periodic and the exponential is periodic since \(l\) is integer. Put \(\eta=|a|^{-1/10}\) and cut smoothly at gradient size \(\eta\). The inner integral is bounded by \(Ce^{Cr}\eta^\alpha\); outside, a single integration by parts on the torus with \(\nabla P/|\nabla P|^2\) costs at most
+\(Ce^{Cr}(N\varepsilon)^{-1}\eta^{-4}\), using the derivative bounds and cutoff. As \(N\varepsilon\asymp |a|\geq N^{1/3}\), both are power-small for a sufficiently short fixed logarithmic corridor. All residual and alias errors above are power-small as well. This proves the actual diagonal row trace bound \(O(N^{-\gamma})\) uniformly on the full indicated mesoscopic regime, without extrapolating the long original propagator.
+
+\subsubsection{All nonzero rows}
+
+Combine the quantum macro estimate, the mesoscopic interaction estimate and the subcritical theorem of Subsection~\ref{subsec:subcritical-uniform-log-row}, choosing their common smallest fixed \(c>0\). For \(T=\lfloor c\log N\rfloor\) we obtain
+\[
+ |\langle W_a,Q_N^r W_a\rangle_{2,{\rm norm}}|
+           \leq C e^{-c'|r|}+C N^{-\gamma},
+       \qquad a\ne0,\quad 1\leq |r|\leq T ,
+\]
+uniformly over all ordinary centered nonzero labels (the exponential term is needed only in the subcritical part). Positive Fej\'er testing therefore gives
+\begin{equation}
+ \label{eq:all-label-log-spectral-row}
+       \sup_{\substack{a\ne0\\ |I|\leq c/T}}\mu_a(I)
+                              \leq C/\log N
+\end{equation}
+uniformly over the center of the arc. In particular the maximum nonzero Weyl commutant projection mass is \(O(1/\log N)\), every nonzero Weyl trace is \(O(N/\sqrt{\log N})\) uniformly over all signed physical clocks, and the centered static pair Gram norm is \(O(1/\log N)\). The exact fixed-\(N\) late upper in Subsection~\ref{subsec:spectral-pair-gram} improves to \(O(N/\log N)\). Also the complete microscopic four-charge nonzero-row convolution has local mass bound \(O(N^2/\log N)\). These are actual all-label logarithmic row bounds, rather than the previous extremely slow growing-clock rate; the exact scalar rank-one contribution to the fourth trace still survives. No bound on the unmarked canonical energy is inferred.
+\noindent\mbox{BGS-TRACE-1506}.
+\BgsSource{mathematics/fixed-map/native_static_spectral_pair_gram_all_label_log_atom_exclusion.md}{Proof and scope}.
+
+
+\subsection{Core-word marker goodness for exact short-track matching and signed symbolic transfer}\label{bgs-native-core-good-core-word-marker-goodness-for-exact-short-track-matching-and-signed-symbolic-transfer}
+
+This is a geometry and symbolic factorization result for relinking consecutive tracks of one genuine primitive source orbit when their minimum duration is only a sufficiently large multiple of \(\log N\). It replaces the global forbidden-self-track mask by a conservative predicate on interior core words that are separated from all cut words. Consequently the good-source predicate is one arbitrary \textbf{positive core observable} in the local signed cyclic Gibbs residual expansion: it no longer has to be removed by an absolute exponentially large pair bound. The remaining exact physical finite-shadow coefficient and local-observable resolution issues at short durations are stated separately.
+
+\paragraph{1. Separated cut and core words; an exact conservative predicate}\label{bgs-native-core-good-separated-cut-and-core-words-an-exact-conservative-predicate}
+
+Fix positive integer scales \(J,R_{\mathrm c},G,R_{\mathrm p}\), all sufficiently large constant multiples of \(\log N\). \(J\) is the comparison length; \(R_{\mathrm c}\) controls the centered cut word; \(G\) is the free mixing gap; \(R_{\mathrm p}\) pads the interior physical core. Put \(B=R_{\mathrm c}+G+R_{\mathrm p}+2\). Choose an integer marker length \(L\ge16(B+J)\) and require all source track durations \(d_i\ge D_*\), with \(D_*\ge 10L\). Thus \(D_*=C_*\log N\) is allowed, and \(k\), the number of cuts in a period \(m\asymp N\), can be as large as \(O(N/\log N)\).
+
+The cyclic source cut times are \(a_i\), and source arc \(i\) is \([a_i,a_{\sigma(i)})\) in canonical cyclic direction, where \(\sigma\) is the source cyclic order. Mark the centered symbolic cut word on \([a_i-R_{\mathrm c},a_i+R_{\mathrm c}]\). Mark the symbolic core word of this source arc on \([a_i+R_{\mathrm c}+G+1,a_{\sigma(i)}-R_{\mathrm c}-G-1]\). The separated cut and core words alternate around the cyclic source orbit, with at least \(G\) free symbols between each consecutive pair. The physical core dates for the \(i\)-th arc are \[
+                        C_i=[a_i+B,a_{\sigma(i)}-B)
+\] (in cyclic integer notation). These dates lie at least \(R_{\mathrm p}\) inside its core word. Choose a centered interval \(I_i\subset C_i\) of length \(L\) in each source arc; this is its marker interval. The corresponding interval of the forecast in a relinked target arc will also be called its marker, with the original source dates understood.
+
+For each admissible core word choose one arbitrary two-sided symbolic extension and its physical trajectory in the genuine Markov coding. Representation error of its physical core dates relative to any actual trajectory realizing the word is \(O(e^{-c R_{\mathrm p}})\), uniformly from the two-sided coding contraction. Fix a sufficiently small comparison tolerance \(\eta_0>0\), below the uniform local shadowing tolerance, and increase \(R_{\mathrm p}\) if necessary so that these physical representation errors are \(<\eta_0/4\).
+
+Define a deterministic binary predicate \(G_{\rm core}\) of the \(k\) core words only. It has value one if, for every length-\(J\) interval \([a,a+J)\subset I_i\) of any marker and every length-\(J\) interval \([b,b+J)\subset C_j\) of any physical core with \(b\not\equiv a\pmod m\), at least one of the \(J\) compared representative trajectory dates has distance \(>4\eta_0\). Otherwise it is zero. This finite predicate uses neither cut words nor actual seam coordinates. Its constants and representative functions can be fixed independently for each admissible core word. For an actual coded source admitted by \(G_{\rm core}=1\), no such marker-core pair of source windows at distinct cyclic offsets can track within \(3\eta_0\) on all \(J\) dates, because the two representative errors sum to less than \(\eta_0/2\). Conversely an actual source with the stronger global no-self-track property at length \(J\) and tolerance \(5\eta_0\) necessarily satisfies \(G_{\rm core}=1\), for every admitted cut schedule with these core parameters. The latter observation is useful when recovering raw buffered presentations: global goodness implies the conservative predicate for their eventual shifted schedules too.
+
+This is an exact symbolic restriction on admissible physical codings, not a discontinuous test of cut-mark variables. If coding multiplicity or a geometric coding-boundary correction is needed, it is retained as a separate transfer issue; nothing here changes the coding.
+
+\paragraph{2. Marker matching gives actual once-count geometry}\label{bgs-native-core-good-marker-matching-gives-actual-once-count-geometry}
+
+Take a true source orbit admitted by the core predicate, and a cyclically relinked target forecast whose arcs use the same actual source segments, each once, with the same individual durations, reduced relative permutation having no fixed points. Suppose the seams are sufficiently small that the true target shadow stays within a fixed small error \(<\eta_0/4\) of its forecast. All statements in this section use only core-goodness, not global self-goodness.
+
+Compare any two descriptions A and B of the same true geometric source and target orbits, each with its own admitted core predicate and the above minimum track duration. Use fixed reference time origins on the two physical cyclic orbits. Each target arc has a constant source-time minus target-time offset. Consider the length-\(L\) target marker interval of an A arc. It crosses at most one B target cut, because \(L<D_*\). There is a piece of it of length at least \(L/2\) inside a single B arc. Along this piece the B forecast's source dates form one consecutive interval, of length at most \(L\). The A source's excluded cut neighborhoods each have length \(2B\) and are separated by \(D_*-2B\gg L\), so this interval intersects at most one such neighborhood (allowing integer endpoints by the margin in the scale inequalities). After removing it, a remaining piece wholly in one A physical core has length at least \(L/4-B\ge J\). At the corresponding \(J\)-window of A marker source dates, both forecast offsets are constant, and both forecasts track the same true target. If the two offsets were distinct, A's core-good predicate would be contradicted. Hence there exists a B arc overlapping the given A arc with precisely the same source-time minus target-time offset modulo \(m\). Interchanging A and B gives the converse existence for every B arc.
+
+The counterpart is unique. If an A arc overlapped two B arcs with its same offset and those B arcs were adjacent, this would violate the reduced picture, because adjacent target arcs have differing source offsets. If they were nonadjacent, at least one complete intervening B arc has a different offset and is wholly contained in the given A arc. Its own B marker can be compared to the A forecast, removing a B source cut neighborhood as above, and forces its offset equal to A. This is a contradiction. It suffices to take the neighboring arc immediately after the first matched overlap; the same proof works cyclically. The identical argument gives uniqueness starting from B. A matched pair of circular intervals cannot have two distinct overlap pieces separated by wraparound: then their union is the entire circle and one of them contains every other interval of the opposite partition, contrary to uniqueness. Thus each matched overlap gives consistent local time lifts. This identifies the same \(k\) occurrences, preserving their target chronology. Since each matched intersection has equal offset, its overlap translates directly to a source intersection, identifying the same source arcs and source chronology. For explicit ordering in either timeline, pick one point in each matched overlap. These points lie in disjoint arcs of each partition, so their cyclic order is the order of the arcs in both partitions. Positive source intersection together with the one-to-one correspondence also precludes a double-component overlap on the source circle: if two matched source arcs covered the entire circle by overlapping twice, the complement of either arc would lie in the other, leaving another matched arc with no intersection in its own counterpart. Thus both source and target matching have connected overlaps and consistent orders.
+
+The signed shifts \(\Delta_i\) of their matched starts can now be chosen with consistent cyclic lifts: for a matching pair with a nonempty connected overlap, align their actual overlapping portions. Its equal source offset gives the same shift of that arc's starting date on the source and on the target: the corresponding intervals of identical track duration translate by those offsets, and their connected overlap fixes the lift uniquely. In each timeline unwrap the common cyclic order starting at a point in one matched overlap, using the selected ordered overlap points to choose each subsequent pair of interval lifts. The end of a chosen lifted interval is the start of the next one in that partition, in both descriptions; going once around adds the same period \(m\) to both lifts. Hence their signed differences at a shared boundary agree exactly, not only modulo \(m\). Thus equality of corresponding arc durations gives the exact same endpoint relation as in long-track matching: \[
+                            \Delta_{\sigma(i)}=\Delta_{\pi(i)} .
+\] In particular the shifts are constant on every relative cycle of \(\gamma=\pi\sigma^{-1}\). If two matched arcs' starts differ by a positive shift, on the whole interval between their old and new target join times the older outgoing and newer incoming forecasts are precisely the two corresponding source arcs. There cannot be a third complete unmatched arc inside that intervening overlap, by the already proved uniqueness; the reversed case is the same. Their separation is uniformly small because they both track the true target. This identifies a genuine common slide of the corresponding source marks throughout the displacement, not just at its endpoints.
+
+For bounded-size or otherwise separately controlled local relative cycles, chaining the corresponding neighboring port comparisons keeps the entire cycle within the uniform normalized product chart during the slide. A true invariant-area radial-exit selection (with its anchor invariant under the synchronized advance) then permits only one hard crossing per cyclic label slot, by the exact monotone expanding coordinate covariance. A positive smooth last-exit pulse whose sum over crossings is at most one also gives the corresponding bounded mask per slot; restricting the durations can only reduce that sum. This conclusion requires the stated local cycle chart control, not a new claim for unbounded cycles of arbitrarily wide relative port clusters.
+
+The marker predicate also ensures primitivity of the source and target and distinctness. If the source had a proper period \(e<m\), compare any marker to its \(e\)-shifted source interval, removing at most one source cut neighborhood as above to find the required core subwindow. Then source core-goodness is contradicted. If a target shadow had a proper period, consider its forecast shifted by that nonzero period. The same marker comparison forces equal source-time offsets on an overlapping subwindow, so two distinct target dates would forecast the same source date. This is impossible because the pseudo-word is a permutation of all source dates, one-to-one modulo \(m\). If the target were a true source rotation, use that single constant-offset forecast and the marker comparison on each relinked track. It forces every track offset to equal that same rotation, inconsistent with the reduced relative permutation. These arguments do not require any goodness of source intervals outside the specified cores.
+
+\paragraph{3. Exact signed symbolic factorization with core goodness}\label{bgs-native-core-good-exact-signed-symbolic-factorization-with-core-goodness}
+
+Now fix the duration/permutation schedule and all the cut/core word lengths. Let \(H_C\) be any complex-valued cycle observable depending only on the cut words in relative cycle \(C\). In the symbolic weighted period sum use normalized pressure-zero positive source word law, and form \[
+                 G_{\rm core}(\text{all core words})
+                                  \prod_C H_C(\text{cut words of }C).
+\] The word groups are disjoint: take one group consisting of \textbf{all} core-word indices, and one group of cut-word indices for each relative cycle. Cut and core words alternate around the period with free gaps at least \(G\). For the core group its independent positive mass is \(a_{\rm core}=\mathbb E_{\rm ind}G_{\rm core}\le1\), and its signed average has the same value \(b_{\rm core}=a_{\rm core}\). It may be arbitrarily correlated among its core words; no factorization of \(G_{\rm core}\) is assumed or needed.
+
+Use the local signed cyclic Gibbs expansion, which expresses each joint periodic atom as a sum of residual-run terms touching at most two block indices per residual plus a relative \(O(e^{-c kG})\) global error. Its signed grouped-observable estimate gives, for any comparison ratios \(N^{-D}\le\rho_C\le1\) majorizing the relative independent signed average \(b_C/a_C\) of each cut-cycle observable, and taking \(\rho_{\rm core}=1\), \[
+ \left| \sum_{\text{periodic code}}
+    e^{S_m f}\,G_{\rm core}\prod_C H_C \right|
+ \le
+ a_{\rm core}\prod_C(a_C\rho_C)
+                 \prod_{j=1}^{2k}(1+Cq_0^{G}N^{2D})
+       + C e^{-c kG} a_{\rm core}\prod_C a_C .
+\] Choosing \(G\ge C_D\log N\) sufficiently large makes the product loss \(1+o(1)\) even for \(k=O(N/\log N)\), and makes the last error negligible compared with the signed product bound. If a group has zero positive mass, its symbolic contribution is identically zero. This is an exact symbolic periodic estimate for the stated cylindrical cycle observables and the entire core-good predicate.
+
+The core mask has caused no loss of local signed cycle factors. In particular it need not be subtracted as a globally bad-source unsigned mass, and no inclusion-exclusion over its many correlated forbidden comparisons is required. The estimate preserves the independent local signed gains whenever those gains are established for the actual chosen cut-word observables.
+
+\paragraph{4. Explicit remaining physical steps}\label{bgs-native-core-good-explicit-remaining-physical-steps}
+
+At logarithmic minimum track length the ordinary whole-word isolated seam approximation error \(O(Nm e^{-c D_*})\), although polynomially small, can still be spent at the wrong absolute scale if multiplied by an exponentially large unsigned family. Similarly a one-shot polynomial cylinder approximation error for the full growing product of continuous actual cut-mark factors is not sufficient. The guarantee in Section 3 is for exact cylindrical cut observables and a conservative core-word predicate. To pass to the true corrected physical orbit coefficients at these short durations one still needs either an exact local finite-shadow correction factorization or a summable local expansion of those corrections, and a local (rather than one-shot) resolution of continuous cut observables, with appropriate geometric coding-boundary controls. The local residual-run estimate can retain unaffected cycle cancellations in such a correction expansion, but does not supply that expansion by itself.
+
+Thus the result solves the nonlocal \textbf{good-source predicate} separation at the symbolic level and establishes marker-based actual track matching geometry for short tracks. It does not assert a signed physical \(o(1)\) theorem at logarithmic track lengths before those additional finite-shadow and continuous-observable estimates, nor a bound for the complete canonical residual.
+\noindent\mbox{BGS-TRACE-1507}.
+\BgsSource{mathematics/fixed-map/native_core_good_logarithmic_track_matching.md}{Proof and scope}.
