@@ -11,3 +11,5 @@ Analytic internal proof checks, not external refereeing, not a proof of BGS.
 **Formalization scope.** `formalization/Bgs/NativeTowerValuationSeparation.lean` addresses the abstract noncancellation and rational conductor arithmetic; the full actual theorem is not formalized. The exact Lean build is pending GitHub CI because Lean is not installed on the local executor.
 
 Two independent analytic reviews agreed on the actual short-shift large-sieve bound. The finite weighted-difference step is separately included in formalization/Bgs/SlidingWeightStability.lean; its native spectral inputs are not formalized. Both modules require exact-head CI.
+
+Exact-head Lean CI for PR #494, commit 4de943fffbb369a12fea85954e0734a41ece07ae, job https://github.com/ChurilovMaksim/BGS/actions/runs/51913727276/job/160504904709, completed successfully. The three modules NativeTowerValuationSeparation, SlidingWeightStability, and NativeRecurrenceUnionCombinatorics built and printed eleven theorem axiom declarations; no sorryAx was reported for these lemmas. They remain partial finite proof kernels, not full formalizations.

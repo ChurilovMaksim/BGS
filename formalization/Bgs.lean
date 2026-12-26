@@ -528,3 +528,10 @@ import Bgs.NativeRecurrenceUnionCombinatorics
 import Bgs.NativeCouplingTracePerturbation
 import Bgs.AnalyticLabelPartition
 import Bgs.NativeFinitePackingPower
+
+import Bgs.NativeCoarseBinPartition
+import Bgs.NativeMarkedWordGramGuard
+
+import Bgs.NativeNormalFormFiniteKernels
+import Bgs.NativeMatchedLoopFactorization
+import Bgs.NativeCatLatticeIndependence

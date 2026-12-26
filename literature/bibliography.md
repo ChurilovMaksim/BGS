@@ -481,3 +481,7 @@ truth of every mathematical dependency.
 ### Finite primitive permutation groups
 
 - G. A. Jones, *Primitive permutation groups containing a cycle*, Bull. Aust. Math. Soc. 89 (2014), 159–165; DOI:10.1017/S000497271300049X; arXiv:1209.5169. Theorem 1.1 records the classical prime-cycle criterion for a primitive group to contain the alternating group. It is used only after the actual finite modular factor-degree witnesses establish primality, primitivity and cycle isolation at dimension 1681; no tower-level assertion follows.
+
+### Uniform annular functional calculus (26 December 2026)
+
+- C. Badea, B. Beckermann and M. Crouzeix, *Intersections of several disks of the Riemann sphere as K-spectral sets*, Commun. Pure Appl. Anal. 8 (2009), 37–54, DOI:10.3934/cpaa.2009.8.37; arXiv:0807.3136v2. Theorem 1.2 supplies the uniform symmetric-annulus bound for invertible one-mode weighted-packet multiplication operators in TRACE-1478. It does not supply a quantum spectral-statistics theorem.

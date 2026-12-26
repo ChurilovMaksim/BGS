@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c32b20cce3afd06bab06c11fbfe2629df4f399ee",
+  "source_blob_sha": "8a9685b1ef7c6fe5735eae2686a44569738788df",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -48842,6 +48842,170 @@
         "evidence": 1,
         "verifiers": 0,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1478",
+      "title": "Uniform annular functional calculus yields exponential pressure-zero dephasing and a linear primitive library",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal corrected orbit transfer, the Badea–Beckermann–Crouzeix uniform annulus spectral-set bound combined with exact weighted packet displacement gives fixed-cost coarse analytic labels per date, hence exp(-c N) signed pressure-zero dephasing for arbitrary Hölder marks at d comparable to N. Separate small fixed fractional geometry permits auxiliary primitive period r<=epsilon N and good-source track J=bN. Full signed deletion of the resulting corrected target library, including all cross terms, changes physical canonical energy by o(1), although unsigned different-target pair mass is at least N exp(cN). This is a linear-scale actual corrected primitive-library theorem, not a termwise literal W6 identity or closure of the complete unmarked statistic.",
+      "evidence": [
+        "evidence/research/native_annular_calculus_linear_primitive_library/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeCoarseBinPartition.lean",
+        "formalization/Bgs/AnalyticLabelPartition.lean",
+        "formalization/Bgs/NativeSignedSoftBinGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "external_theorem"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1479",
+      "title": "Exponential cancellation of macroscopic shared-loop primitive pairs",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For odd canonical clocks m, source periods d/m in [7/20,2/5], shared loop r=m-2d in [m/5,3m/10], the genuine once-counted distinct corrected ordered pair sector formed by shadowed targets xxz and yyz with the same macroscopic geometric primitive z (including independent rooted choices on that loop) has exponentially small signed contribution after full physical energy normalization; its unsigned contribution is of order N^3 when independent loop-root choices are included (N^2 for the same-root subfamily). The exact shared phase cancels, positive weights are pressure-zero on all three sources, and the good-source exclusions and charts preserve the pair factorization. This removes a selected ordered pair sector additively, not either target shore against unrelated partners or the remaining full canonical sum.",
+      "evidence": [
+        "evidence/research/native_matched_macroscopic_loop_unbalanced_pair_deletion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeMatchedLoopFactorization.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1480",
+      "title": "Collective actual marked-word dephasing and local-edit obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal actual one-copy map, adjoint, true static unitary and fixed-memory polar version, a growing bank of anchored short mixed words has collective normalized HS projection squared O(1/log log log N) on the complete commutant and every small spectral arc of width inverse triple logarithm; summation of squared marked traces is uniform over all clocks. Fixed local chronology edits have Haar relative unitary spectral law (ordinary fixed-word chord inherited), including static/polar rank stability; a controlled growing short nonidentity bank cannot synthesize the unmarked identity. A genuine independent bare-date RMS is separate from the physical slot. No bound on unmarked trace or full canonical limit.",
+      "evidence": [
+        "evidence/research/native_collective_marked_word_dephasing_local_edit_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeMarkedWordGramGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1481",
+      "title": "Smooth coboundary normal forms and enlarged physical spectral matching corridors",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal map, a specially designed appended smooth coboundary kick admits all fixed unfolded p-matching costs tending to zero for t=o(log(N)^{1/4}); its second-order smooth fixed-symbol corrected appended kick has maximum unfolded displacement o(1) even for t=o(N^{1/3}). Under bounded averaged second count moment, the corrected window transfers canonical values pointwise. These are designed extra kicks, not arbitrary original coupling changes, and no averaged value or literal canonical limit is proved.",
+      "evidence": [
+        "evidence/research/native_smooth_coboundary_normal_form_parameter_corridors/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeNormalFormFiniteKernels.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1482",
+      "title": "Global unsigned coverage obstruction for macroscopic repeated-source primitive libraries",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal actual corrected primitive roots, the union of every nonzero-offset cyclic self-track of length L has relative unsigned half-density mass bounded by C m^2 exp(2 sqrt(2) delta m)(lambda^{-L}+lambda^{-m/2}), where delta<10^-8 is the native derivative bound. In particular every track of length at least m/10^6 occupies exponentially small relative unsigned mass, uniformly over all offsets and positions. The proof uses exact structural conjugacy and S-invariant finite subgroup lattice packing; this describes why even exponential-size repeated-source libraries cannot cover the full unsigned primitive family. No lower bound on the signed complement or conclusion for V_N.",
+      "evidence": [
+        "evidence/research/native_global_primitive_selftrack_coverage_obstruction/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeCatLatticeIndependence.lean",
+        "formalization/Bgs/LineL3Quadrature.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",

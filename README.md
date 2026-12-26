@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1541 registered claims; latest TRACE: BGS-TRACE-1477.**
-Proved at stated scope: 1449; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1546 registered claims; latest TRACE: BGS-TRACE-1482.**
+Proved at stated scope: 1454; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1482](mathematics/fixed-map/native_global_primitive_selftrack_coverage_obstruction.md) | Global unsigned coverage obstruction for macroscopic repeated-source primitive libraries | proved |
+| [BGS-TRACE-1481](mathematics/fixed-map/native_smooth_coboundary_normal_form_parameter_corridors.md) | Smooth coboundary normal forms and enlarged physical spectral matching corridors | proved |
+| [BGS-TRACE-1480](mathematics/fixed-map/native_collective_marked_word_dephasing_local_edit_obstruction.md) | Collective actual marked-word dephasing and local-edit obstruction | proved |
+| [BGS-TRACE-1479](mathematics/fixed-map/native_matched_macroscopic_loop_unbalanced_pair_deletion.md) | Exponential cancellation of macroscopic shared-loop primitive pairs | proved |
+| [BGS-TRACE-1478](mathematics/fixed-map/native_annular_calculus_linear_primitive_library.md) | Uniform annular functional calculus yields exponential pressure-zero dephasing and a linear primitive library | proved |
 | [BGS-TRACE-1477](mathematics/fixed-map/native_higher_moment_parameter_flow_pointwise_transfer.md) | High-moment native spectral-flow rigidity and finite-q pointwise removal of narrow parameter averaging | proved |
 | [BGS-TRACE-1476](mathematics/fixed-map/native_binomial_observation_pressure_zero_near_extensive_primitive_library.md) | Compressed analytic observations and a near-extensive primitive insertion library at pressure zero | proved |
 | [BGS-TRACE-1475](mathematics/fixed-map/native_joint_phase_independence_coupling_robustness_and_nonuniformity.md) | Coupling-robust joint projective independence and quantitative nonuniformity of the late plateau | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1469](mathematics/fixed-map/native_flattened_escape_weight_all_fixed_lag_inverse_log.md) | Flattened anisotropic memory transfer and inverse-logarithmic signed recurrence at all fixed positive lags | proved |
 | [BGS-TRACE-1468](mathematics/fixed-map/native_flattened_escape_weight_all_innovation_loglog_density.md) | Flattened anisotropic escape weights and inverse-logarithmic signed recurrence for all one-step innovation colors | proved |
 | [BGS-TRACE-1467](mathematics/fixed-map/native_adaptive_threshold_quantitative_affine_and_innovation.md) | Adaptive high-chord quantitative affine mixing and signed fixed-lag moving-bin deletion | proved |
-| [BGS-TRACE-1466](mathematics/fixed-map/native_actual_all_clock_adaptive_sparse_incompressibility.md) | Actual all-clock adaptive column incompressibility and positive second-order Abel observation | proved |
-| [BGS-TRACE-1465](mathematics/fixed-map/native_actual_static_polynomial_harmonic_charge_dephasing.md) | Uniform polynomial-harmonic charge dephasing for the actual static exterior | proved |
-| [BGS-TRACE-1464](mathematics/fixed-map/native_uniform_small_total_chord_coset_cancellation.md) | Uniform coherent cancellation on small total-chord cosets for actual fixed physical kicks | proved |
-| [BGS-TRACE-1463](mathematics/fixed-map/native_quantitative_full_bare_charge_kick_dephasing.md) | Quantitative full-period bare spectral-charge dephasing of actual small-time kick tensors | proved |
-| [BGS-TRACE-1462](mathematics/fixed-map/native_balanced_actual_kick_alternating_cancellation.md) | Full-period arithmetic cancellation of a balanced alternating actual-kick sector | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
