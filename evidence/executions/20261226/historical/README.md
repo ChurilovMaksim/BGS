@@ -52,3 +52,16 @@ directory T outside the checkout for generated outputs.
   unequal images imply unequal elements. Equal sums have a separate
   antipodal pairing proof. The code checks reduced polynomials and
   multiplicities for all units modulo the exponent, m from 3 to 7.
+
+For TRACE-147 compile the adjacent C++ engine in
+`computations/verification/lineC/independent_replay` using
+`g++ -O3 -std=c++17 -pthread -o engine engine.cpp`. Run
+`python -B replay_inrepo.py` and `python -B historical_replay.py`
+for linec.log and characters.log. The former compares fresh and archived
+raw tables. The latter checks signed coefficient maps using the archived
+tables and independently calls the field engine through 257 for m=3 to 8.
+A mismatch in the latter finite scan must belong to the exact expected
+exception set. The m=11 and m=12 cutoff is through exponent -5/2.
+
+Run the inventory again for after.tsv. [Decisions and limits](../../../../record/audits/historical_20261226.md)
+apply to the dated rows only.

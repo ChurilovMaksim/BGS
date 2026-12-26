@@ -33,6 +33,38 @@ Suppose g has finite Fourier support. For sufficiently large positive k,k', the 
 
 Here is the algebraic gap argument. Identify real eigen-coordinates with conjugate embeddings of a quadratic-field coordinate beta(v), in a fixed fractional lattice preserved by the algebraic unit mu. For the finite representative set bound both embeddings by M, and bound the absolute norm of a nonzero lattice element below by delta>0. In a vanishing four-atom relation, a gap B with lambda^B>16 M^2/delta splits the relation into independently vanishing pieces: the high piece has conjugate embedding at most 4M, so its real embedding is at least delta/(4M), and cannot be cancelled across that gap. Singleton pieces are impossible. If both k,k'>3B, a relation between two pairs splits into two cross-cancellations. Ordering the exponents forces the low atoms to match and the high atoms to match. Uniqueness of oriented representatives forces a,b,k to agree. This excludes all integer translates, not just a finite orbit window.
 
+### Full separation audit (26 December)
+
+Choose the representatives in opposite pairs. Take an integral nonzero w.
+In the basis w, Aw send xw+yAw to x+y mu. The absence of rational
+eigenlines gives a basis, and Cayley–Hamilton intertwines A with
+multiplication by mu. The image of the lattice lies in D^(-1) Z[mu],
+D the absolute determinant of this basis, so delta=D^(-2) works by
+the integral norm, including negative trace. If s is the smallest high
+exponent, divide both sums by mu^s. For the high piece H the conjugate
+has magnitude at most 4M. The low piece has magnitude at most
+4M lambda^(-B) in the expanding embedding. The norm bound forces both
+pieces to vanish, including for negative s. No whole internal pair can
+vanish, since v_a=A^k(-v_b) identifies chosen representatives and
+would make a nonzero vector periodic at positive lag. The span exceeds
+3B, so some consecutive gap exceeds B. Singletons are impossible.
+Thus the two lower endpoints cancel across the two sides. Orbit uniqueness
+forces equal first labels and translation zero, then equal second labels
+and equal internal gaps.
+
+An independent proof uses the endpoints. If separation failed for
+arbitrarily large minimum gap, pass to a subsequence with the four
+labels fixed and both gaps diverging. In
+v_a+A^k v_b = A^t(v_c+A^l v_d), the stable coordinate has left side
+tending to eta(v_a) and right side mu^(-t) times a factor tending to
+eta(v_c). Both limits of the unscaled factors are nonzero. Thus t is
+bounded. Pass to a constant t. Taking the stable limit gives
+eta(v_a)=eta(A^t v_c), hence v_a=A^t v_c since the kernel is irrational.
+Representatives force t=0 and a=c. Subtraction gives k=l and b=d.
+This proves eventual separation before the M1 limit.
+
+### Exact output filter
+
 Set R_(a,b)(z)=P_a(lambda^(-1)z^(-1)) P_b(lambda z). For x supported at sufficiently large lags, the coordinate of S_g x at the orbit (a,b,k) is exactly
 
     pi * sign(tr A)^k

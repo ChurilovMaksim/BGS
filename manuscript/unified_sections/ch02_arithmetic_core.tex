@@ -116,19 +116,14 @@ nonconstant linear polynomial. Its bidegree is $(1,1)$ in either case.
 For $t\ne0,-2$ the constant term is nonzero and $\deg P(x,0)=1$, exactly
 the hypotheses needed for the subgroup-curve input.
 
-The constant in the next estimate is recorded as verification pending
-(BGS-CAYLEY-003). The separate uniform bound in
-Theorem~\ref{thm:czu-cayley} (BGS-CAYLEY-004) is proved and does not
-require certification of the displayed coefficient~$34$.
-
-\begin{theorem}[Direct pointwise Cayley estimate; verification pending]\label{thm:direct}
+\begin{theorem}[Direct pointwise Cayley estimate, BGS-CAYLEY-003]\label{thm:direct}
 If
 \[
 100<K<\frac13p^{3/4},
 \]
 then
 \begin{equation}\label{eq:direct}
-E_+(A)<34K^{8/3}.
+E_+(A)<32K^{8/3}.
 \end{equation}
 \end{theorem}
 
@@ -146,13 +141,13 @@ polynomial, $P_t(0,0)=-(2+t)$ and $P_t(x,0)=tx-(2+t)$, so the two degree
 hypotheses fail only at $t=-2$ and at $t=0$ respectively.  The fibre $t=2$
 is not exceptional: $P_2(x,y)=2(x+y-2)$ is still absolutely irreducible of
 bidegree $(1,1)$, with $P_2(0,0)=-4$ and $\deg P_2(x,0)=1$, so the same
-bound $r_A(2)\le32K^{2/3}$ holds there.  The exceptional fibres satisfy
-$r_A(0)=K-1$ and $r_A(-2)\le K-1$.  Since
-$\sum_tr_A(t)=(K-1)^2$,
+bound $r_A(2)\le32K^{2/3}$ holds there.  Negation gives $r_A(-2)=r_A(2)$.
+On the enlarged square a coordinate equal to one forces the other
+to equal one as well. Removing this single extra point gives
+$r_A(t)\le32K^{2/3}-1$ for every nonzero $t$. With $n=K-1=r_A(0)$,
+the other fibers have total mass $n^2-n$. Thus
 \[
-E_+(A)
-\le2(K-1)^2+32K^{2/3}\sum_{t\ne0,-2}r_A(t)
-<34K^{8/3}.
+ E_+(A)\le n^2+(32K^{2/3}-1)(n^2-n)<32K^{8/3}.
 \]
 \end{proof}
 

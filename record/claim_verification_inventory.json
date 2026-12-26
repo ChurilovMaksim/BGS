@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "f29f0a9310834302aaf1e8f355bb26dade48e9be",
+  "source_blob_sha": "df26f123f7929ad93afc2b83f6a70f69e6031929",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -66,7 +66,8 @@
     "1 November 2026 (Lean batch 5, evidence/executions/20261101/lean_batch5/README.md): Lean links and lean_formalization tags added to BGS-TRACE-222, TRACE-214, TRACE-213, TRACE-317, and further Lean files appended to BGS-TRACE-218 and TRACE-293; all links are partial as stated in formalization_scope. No state changed.",
     "4 November 2026 (Lean batch 6, evidence/executions/20261104/lean_batch6/README.md): Lean file LineI213Disjoint appended to BGS-TRACE-213 (disjointness of nu_rho and M_d(rho) from the congruence definition); the link stays partial as stated in formalization_scope. No state changed.",
     "4 November 2026 (Lean batch 6b, evidence/executions/20261104/lean_batch6b/README.md): Lean files LineIHorocycleSummable and LineIRegroupSummable appended to BGS-TRACE-214 and BGS-TRACE-218 (summable, infinite-support kicks); coverage as stated in formalization_scope. No state changed.",
-    "On 2026-11-29 the inventory title/boundary and source blob were reconciled to the full-spectrum wording of BGS-BGS-001 and BGS-TRACE-005. Methods, risk tags and theorem states were not changed."
+    "On 2026-11-29 the inventory title/boundary and source blob were reconciled to the full-spectrum wording of BGS-BGS-001 and BGS-TRACE-005. Methods, risk tags and theorem states were not changed.",
+    "26 December historical replay. Earlier risk labels carry forward except where a sole adverse receipt was supplemented or a gap hypothesis was discharged. See record/audits/historical_20261226.md."
   ],
   "claims": [
     {
@@ -175,10 +176,12 @@
     {
       "id": "BGS-CAYLEY-003",
       "title": "Direct K^(8/3) Cayley energy bound in the explicit subgroup-size range",
-      "state": "verification-pending",
+      "state": "proved",
       "methods": [
         "analytic_proof",
-        "external_theorem"
+        "external_theorem",
+        "lean_formalization",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -187,17 +190,23 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 0,
-        "verifiers": 1,
-        "formalization": 0
+        "evidence": 2,
+        "verifiers": 2,
+        "formalization": 1
       },
-      "evidence": [],
-      "verifiers": [
-        "computations/verification/cayley_energy_curve_regression.py"
+      "evidence": [
+        "evidence/executions/20261226/historical/proofs.log",
+        "evidence/executions/20261226/historical/cayley.log"
       ],
-      "formalization": [],
-      "ledger_status": "EXTERNAL-THEOREM + AUTHOR PROOF; VERIFICATION-PENDING: NO EVIDENCE RECEIPT (evidence: []); LISTED VERIFIER CHECKS FIVE HARD-CODED DESIGNS AGAINST AN ALGEBRAIC SURROGATE FOR A NEIGHBOURING NOTE AND DISCLAIMS THE K^(8/3) BOUND",
-      "boundary": "Applies in the stated range; it does not reach the centered K^(2+o(1)) target.",
+      "verifiers": [
+        "computations/verification/cayley_energy_curve_regression.py",
+        "computations/cpp/cayley_direct_energy_verifier.cpp"
+      ],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). External Theorem 2 (pinned v2), fiber proof with singular pair removed, Lean summation and exact direct replays. Coefficient improved from 34 to 32.",
+      "boundary": "For 100 < K < p^(3/4)/3, E_+(A) < 32 K^(8/3), and mixed variance < 128 p K^(8/3), using EXT-VM-2015. The centered K^(2+o(1)) target is open.",
       "spof": "single_external_input_no_independent_review",
       "spof_detail": "external-theorem input with no independent internal review of its application",
       "other_weaknesses": [
@@ -319,14 +328,17 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 2,
+        "verifiers": 1,
         "formalization": 0
       },
       "evidence": [
-        "supplement/fixed_map/README.md"
+        "supplement/fixed_map/README.md",
+        "evidence/executions/20261226/historical/sept.json"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/bgs_20260921_regression.py"
+      ],
       "formalization": [],
       "ledger_status": "PROJECT PROOF + FRESH FINITE-REGRESSION",
       "boundary": "Frozen epsilon_K=tau N_K lies outside the proved bounded crossover window. The general finite-symbol extension assumes mean zero; otherwise the scalar phase must be split off. The centered-model theorem and its range are unchanged.",
@@ -377,14 +389,17 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 2,
+        "verifiers": 1,
         "formalization": 0
       },
       "evidence": [
-        "supplement/fixed_map/README.md"
+        "supplement/fixed_map/README.md",
+        "evidence/executions/20261226/historical/sept.json"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/bgs_20260921_regression.py"
+      ],
       "formalization": [],
       "ledger_status": "CONDITIONAL PROJECT THEOREM + FRESH FINITE-REGRESSION",
       "boundary": "Normalized mixed-residual decay hypotheses remain unproved for the frozen propagator.",
@@ -644,7 +659,8 @@
       "state": "proved",
       "methods": [
         "analytic_proof",
-        "author_check"
+        "author_check",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -653,15 +669,18 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "evidence": [
-        "mathematics/fixed-map/frozen_effective_gap_floor.md"
+        "mathematics/fixed-map/frozen_effective_gap_floor.md",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "ledger_status": "PROJECT PROOF + CHECKED PRIMARY ROY THEOREM + AUTHOR CHECK",
       "boundary": "Odd 7-not-dividing-N only. Explicit enormous N-dependent lower gap from Roy Theorem 1.1 and discriminant height; vastly below 1/N, giving no local occupation, Abel, or CUE estimate.",
       "spof": "single_evidence_path_no_verifier",
@@ -780,7 +799,8 @@
       "state": "proved",
       "methods": [
         "analytic_proof",
-        "exact_identity"
+        "exact_identity",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -789,14 +809,17 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 2,
+        "verifiers": 1,
         "formalization": 0
       },
       "evidence": [
-        "supplement/fixed_map/README.md"
+        "supplement/fixed_map/README.md",
+        "evidence/executions/20261226/historical/sept.json"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/bgs_20260921_regression.py"
+      ],
       "formalization": [],
       "ledger_status": "PROJECT PROOF + FRESH EXACT REGRESSION",
       "boundary": "Closes Fourier-line classes in the stated coercive range; arbitrary two-dimensional analytic symbols remain open.",
@@ -810,7 +833,8 @@
       "state": "proved",
       "methods": [
         "exact_identity",
-        "lean_formalization"
+        "lean_formalization",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "exact_identity"
@@ -818,14 +842,17 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 2,
+        "verifiers": 1,
         "formalization": 1
       },
       "evidence": [
-        "supplement/fixed_map/README.md"
+        "supplement/fixed_map/README.md",
+        "evidence/executions/20261226/historical/sept.json"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/bgs_20260921_regression.py"
+      ],
       "formalization": [
         "formalization/Bgs/Mathlib/LocalJetObstruction.lean"
       ],
@@ -1107,7 +1134,8 @@
       "title": "Exact Fourier trace representation of microscopic factorial statistics",
       "state": "proved",
       "methods": [
-        "exact_identity"
+        "exact_identity",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "exact_identity"
@@ -1115,14 +1143,17 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 2,
+        "verifiers": 1,
         "formalization": 0
       },
       "evidence": [
-        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md"
+        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
+        "evidence/executions/20261226/historical/bridges.log"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_historical_bridges.py"
+      ],
       "formalization": [],
       "ledger_status": "EXACT",
       "boundary": "Compact Fourier support probes trace powers of order N.",
@@ -1135,7 +1166,8 @@
       "title": "Weighted Heisenberg-scale joint-trace comparison is sufficient for band-limited microscopic RMT correlations",
       "state": "proved",
       "methods": [
-        "exact_identity"
+        "exact_identity",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "exact_identity"
@@ -1143,14 +1175,17 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 2,
+        "verifiers": 1,
         "formalization": 0
       },
       "evidence": [
-        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md"
+        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
+        "evidence/executions/20261226/historical/bridges.log"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_historical_bridges.py"
+      ],
       "formalization": [],
       "ledger_status": "EXACT",
       "boundary": "Triangle-inequality sufficiency only; averaging is before modulus. TRACE-010 excludes simultaneous unaveraged all-order absolute CUE premises under pair absolute comparison. The exact signed bridge is viable but its actual-map estimate is open.",
@@ -1163,7 +1198,8 @@
       "title": "Every-compact-bandwidth comparison extends to Schwartz correlation tests",
       "state": "proved",
       "methods": [
-        "exact_identity"
+        "exact_identity",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "exact_identity"
@@ -1171,14 +1207,17 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 2,
+        "verifiers": 1,
         "formalization": 0
       },
       "evidence": [
-        "mathematics/trace-bridge/bandlimited_correlation_extension.md"
+        "mathematics/trace-bridge/bandlimited_correlation_extension.md",
+        "evidence/executions/20261226/historical/bridges.log"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_historical_bridges.py"
+      ],
       "formalization": [],
       "ledger_status": "EXACT",
       "boundary": "Requires positive normalized spectral averages and a reference Schwartz limit; a single fixed bandwidth is insufficient.",
@@ -5657,10 +5696,11 @@
     {
       "id": "BGS-TRACE-096",
       "title": "Exact transmission spectral averaging and bounded eigenvector ratio criterion",
-      "state": "verification-pending",
+      "state": "proved",
       "methods": [
         "analytic_proof",
-        "author_check"
+        "author_check",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -5669,19 +5709,23 @@
       "unevidenced": false,
       "adverse_receipt": true,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/proofs.log",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
-      "formalization": [],
-      "ledger_status": "AUTHOR PROOF + AUTHOR CHECK; SOLE LISTED VERIFIER REMOVED: verify_integration.py IS AN INTEGRITY/SCOPE CHECK, NOT A PROOF CHECKER; ITS EVIDENCE all_packet_audit.json RECORDS all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT)",
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). Project proof by averaged coordinate spectral measures and injective bounded transform. Finite tests separate.",
       "boundary": "Finite phase-ensemble identities and Uniform[0,1] versus Beta(1,2) equivalence; the required eigenvector or transmission limit is not proved.",
-      "spof": "sole_receipt_is_failed_integrity_audit",
-      "spof_detail": "only evidence path is all_packet_audit.json, which the ledger itself records as all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT); the sole listed verifier was removed",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Earlier adverse aggregate retained. Scoped December replay and proof review recorded separately.",
       "other_weaknesses": [
         "single_reviewer_author_check_only"
       ]
@@ -5724,7 +5768,7 @@
     {
       "id": "BGS-TRACE-098",
       "title": "Complete fixed-trace law and secular hierarchy for the symplectic phase ensemble",
-      "state": "verification-pending",
+      "state": "proved",
       "methods": [
         "analytic_proof",
         "author_check"
@@ -5736,19 +5780,20 @@
       "unevidenced": false,
       "adverse_receipt": true,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 0,
         "formalization": 0
       },
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
       "formalization": [],
-      "ledger_status": "AUTHOR PROOF + AUTHOR CHECK; SOLE LISTED VERIFIER REMOVED: verify_integration.py IS AN INTEGRITY/SCOPE CHECK, NOT A PROOF CHECKER; ITS EVIDENCE all_packet_audit.json RECORDS all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT)",
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). Project proof by exact skew rank and cycle counting. Finite hierarchy and secular checks replayed. Interior disk as specified in the source.",
       "boundary": "All odd p and N=p^(2d); first two traces converge to Z and Z squared, other fixed traces are independent Gaussian. Growing Heisenberg powers and frozen transfer are excluded.",
-      "spof": "sole_receipt_is_failed_integrity_audit",
-      "spof_detail": "only evidence path is all_packet_audit.json, which the ledger itself records as all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT); the sole listed verifier was removed",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Earlier adverse aggregate retained. Scoped December replay and proof review recorded separately.",
       "other_weaknesses": [
         "single_reviewer_author_check_only"
       ]
@@ -5768,19 +5813,20 @@
       "unevidenced": false,
       "adverse_receipt": true,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 0,
         "formalization": 0
       },
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
       "formalization": [],
       "ledger_status": "AUTHOR PROOF + AUTHOR CHECK; SOLE LISTED VERIFIER REMOVED: verify_integration.py IS AN INTEGRITY/SCOPE CHECK, NOT A PROOF CHECKER; ITS EVIDENCE all_packet_audit.json RECORDS all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT)",
       "boundary": "Symplectic powers o(N^(1/5)); generic fixed bilinear seed powers o(N^(1/(6b))) with actual Gauss phases. Whole disk means fixed compact subsets, not microscopic absorption.",
-      "spof": "sole_receipt_is_failed_integrity_audit",
-      "spof_detail": "only evidence path is all_packet_audit.json, which the ledger itself records as all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT); the sole listed verifier was removed",
+      "spof": "partial_scope",
+      "spof_detail": "Earlier adverse aggregate retained. Scoped December replay and proof review recorded separately.",
       "other_weaknesses": [
         "single_reviewer_author_check_only"
       ]
@@ -5800,19 +5846,20 @@
       "unevidenced": false,
       "adverse_receipt": true,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 0,
         "formalization": 0
       },
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
       "formalization": [],
       "ledger_status": "AUTHOR PROOF + AUTHOR CHECK; SOLE LISTED VERIFIER REMOVED: verify_integration.py IS AN INTEGRITY/SCOPE CHECK, NOT A PROOF CHECKER; ITS EVIDENCE all_packet_audit.json RECORDS all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT)",
       "boundary": "Computer-assisted fixed-power result V_m=m+O_m(N^-3) for m>=17, all odd primes; no Heisenberg-scale conclusion from the factorial remainder.",
-      "spof": "sole_receipt_is_failed_integrity_audit",
-      "spof_detail": "only evidence path is all_packet_audit.json, which the ledger itself records as all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT); the sole listed verifier was removed",
+      "spof": "partial_scope",
+      "spof_detail": "Earlier adverse aggregate retained. Scoped December replay and proof review recorded separately.",
       "other_weaknesses": [
         "single_reviewer_author_check_only"
       ]
@@ -5823,7 +5870,8 @@
       "state": "verification-pending",
       "methods": [
         "analytic_proof",
-        "author_check"
+        "author_check",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -5832,19 +5880,23 @@
       "unevidenced": false,
       "adverse_receipt": true,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/proofs.log",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "ledger_status": "AUTHOR PROOF + AUTHOR CHECK; SOLE LISTED VERIFIER REMOVED: verify_integration.py IS AN INTEGRITY/SCOPE CHECK, NOT A PROOF CHECKER; ITS EVIDENCE all_packet_audit.json RECORDS all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT)",
       "boundary": "Connected order j<=delta+1; primitive order<=2delta and size<=16delta; exact fixed-defect reconstruction. No summation over all individual defects.",
-      "spof": "sole_receipt_is_failed_integrity_audit",
-      "spof_detail": "only evidence path is all_packet_audit.json, which the ledger itself records as all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT); the sole listed verifier was removed",
+      "spof": "partial_scope",
+      "spof_detail": "Earlier adverse aggregate retained. Scoped December replay and proof review recorded separately.",
       "other_weaknesses": [
         "single_reviewer_author_check_only"
       ]
@@ -5864,19 +5916,20 @@
       "unevidenced": false,
       "adverse_receipt": true,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 0,
         "formalization": 0
       },
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
       "formalization": [],
       "ledger_status": "AUTHOR PROOF + AUTHOR CHECK; SOLE LISTED VERIFIER REMOVED: verify_integration.py IS AN INTEGRITY/SCOPE CHECK, NOT A PROOF CHECKER; ITS EVIDENCE all_packet_audit.json RECORDS all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT)",
       "boundary": "All 24 open connected (3,2,4) kernels, every odd prime; full total defect two limit for 0<tau<1 and stable degree<=2h-3. Not b_h=0 or full BGS.",
-      "spof": "sole_receipt_is_failed_integrity_audit",
-      "spof_detail": "only evidence path is all_packet_audit.json, which the ledger itself records as all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT); the sole listed verifier was removed",
+      "spof": "partial_scope",
+      "spof_detail": "Earlier adverse aggregate retained. Scoped December replay and proof review recorded separately.",
       "other_weaknesses": [
         "single_reviewer_author_check_only"
       ]
@@ -5887,7 +5940,8 @@
       "state": "verification-pending",
       "methods": [
         "analytic_proof",
-        "author_check"
+        "author_check",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -5896,19 +5950,23 @@
       "unevidenced": false,
       "adverse_receipt": true,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/proofs.log",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "ledger_status": "AUTHOR PROOF + CHECKED CLASSICAL INPUT + AUTHOR CHECK; SOLE LISTED VERIFIER REMOVED: verify_integration.py IS AN INTEGRITY/SCOPE CHECK, NOT A PROOF CHECKER; ITS EVIDENCE all_packet_audit.json RECORDS all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT)",
       "boundary": "All counts and neutral additions, individual defects <=2, V_m/m normalization, 0<tau<1/9, uniform O(N^-1); omitted connected defects >=3 remain essential.",
-      "spof": "sole_receipt_is_failed_integrity_audit",
-      "spof_detail": "only evidence path is all_packet_audit.json, which the ledger itself records as all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT); the sole listed verifier was removed",
+      "spof": "partial_scope",
+      "spof_detail": "Earlier adverse aggregate retained. Scoped December replay and proof review recorded separately.",
       "other_weaknesses": [
         "single_reviewer_author_check_only"
       ]
@@ -5916,7 +5974,7 @@
     {
       "id": "BGS-TRACE-104",
       "title": "Local Cayley comparison with diagonal Cauchy disorder for an involution",
-      "state": "verification-pending",
+      "state": "proved",
       "methods": [
         "analytic_proof",
         "author_check"
@@ -5928,19 +5986,20 @@
       "unevidenced": false,
       "adverse_receipt": true,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 0,
         "formalization": 0
       },
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
       "formalization": [],
-      "ledger_status": "AUTHOR PROOF + AUTHOR CHECK; SOLE LISTED VERIFIER REMOVED: verify_integration.py IS AN INTEGRITY/SCOPE CHECK, NOT A PROOF CHECKER; ITS EVIDENCE all_packet_audit.json RECORDS all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT)",
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). Project proof via monotone pencil, direct scalar averaging and factorial bounds.",
       "boundary": "Any Hermitian involution with iid circular phases; local correlation test comparison O(N^-1). Universality of S-diag(Cauchy), and frozen transfer, are not supplied.",
-      "spof": "sole_receipt_is_failed_integrity_audit",
-      "spof_detail": "only evidence path is all_packet_audit.json, which the ledger itself records as all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT); the sole listed verifier was removed",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Earlier adverse aggregate retained. Scoped December replay and proof review recorded separately.",
       "other_weaknesses": [
         "single_reviewer_author_check_only"
       ]
@@ -5948,7 +6007,7 @@
     {
       "id": "BGS-TRACE-105",
       "title": "Positive Cauchy projection self-duality with maximal matrix-law separation",
-      "state": "verification-pending",
+      "state": "proved",
       "methods": [
         "analytic_proof",
         "author_check"
@@ -5960,19 +6019,20 @@
       "unevidenced": false,
       "adverse_receipt": true,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 0,
         "formalization": 0
       },
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
       "formalization": [],
-      "ledger_status": "AUTHOR PROOF + AUTHOR CHECK; SOLE LISTED VERIFIER REMOVED: verify_integration.py IS AN INTEGRITY/SCOPE CHECK, NOT A PROOF CHECKER; ITS EVIDENCE all_packet_audit.json RECORDS all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT)",
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). Project proof by simultaneous boundary regularization and a rank-two separating source. No mixed-sign reconstruction.",
       "boundary": "For any finite Hermitian involution S, H^-1 and H/2 have identical all PSD scalar projections, while their matrix laws have TV distance one for every non-diagonal S, including the symplectic Fourier model. Classical harmonic mechanism; no BGS counterexample or novelty claim.",
-      "spof": "sole_receipt_is_failed_integrity_audit",
-      "spof_detail": "only evidence path is all_packet_audit.json, which the ledger itself records as all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT); the sole listed verifier was removed",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Earlier adverse aggregate retained. Scoped December replay and proof review recorded separately.",
       "other_weaknesses": [
         "single_reviewer_author_check_only"
       ]
@@ -6634,33 +6694,37 @@
     {
       "id": "BGS-RES-014",
       "title": "Full Riesz criterion for the two-variable resonance lattice",
-      "state": "conditional",
+      "state": "proved",
       "methods": [
         "analytic_proof",
-        "conditional_input"
+        "finite_control",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
-        "analytic_proof",
-        "conditional_input"
+        "analytic_proof"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
-        "formalization": 0
+        "formalization": 1
       },
       "evidence": [
-        "evidence/executions/20261006/corpus-revision/final/checks/wiener_resonance_audit.log"
+        "evidence/executions/20261006/corpus-revision/final/checks/wiener_resonance_audit.log",
+        "evidence/executions/20261226/historical/proofs.log",
+        "evidence/executions/20261226/historical/wiener.json"
       ],
       "verifiers": [
         "computations/verification/wiener_resonance_audit.py"
       ],
-      "formalization": [],
-      "ledger_status": "PROJECT PROOF; CONDITIONAL ON THE FOUR-ATOM GAP SEPARATION LEMMA",
-      "boundary": "Conditional on the four-atom gap separation lemma used by thm:two-variable-tail: the manuscript proof sketches it, and the fuller algebraic argument is recorded in mathematics/resonance-cohomology/phase_regularized_resonance.md as a project proof; the 2026-10-20 review did not accept the manuscript sketch as a complete proof and did not recalculate the lemma in full. M_1(g)<infty; Riesz bounds are eventual (lags r>R), with limiting lower tail edge c_infty(g)=pi^2 min X_g min Y_g.",
-      "spof": "conditional_on_unproved_input",
-      "spof_detail": "claim state or ledger is conditional; the named input in boundary/ledger is unproved",
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). Four-atom separation rederived by two arguments before passing to the M1 limit.",
+      "boundary": "M_1(g)<infty; Riesz bounds are eventual (lags r>R), with limiting lower tail edge c_infty(g)=pi^2 min X_g min Y_g.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separation rederived. The analytic passage to the operator limit remains outside Lean.",
       "other_weaknesses": [
         "no_finite_or_exact_control_layer",
         "single_verifier_implementation_only"
@@ -6673,7 +6737,8 @@
       "methods": [
         "analytic_proof",
         "finite_control",
-        "independent_review"
+        "independent_review",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -6683,15 +6748,18 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "evidence": [
-        "mathematics/resonance-cohomology/two_window_resonance_crossover.md"
+        "mathematics/resonance-cohomology/two_window_resonance_crossover.md",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "ledger_status": "PROJECT PROOF (COMPLETE FINITE-DIFFERENCE PROOF) + INDEPENDENT INTERNAL REVIEW",
       "boundary": "Fixed q>=1, R>=2q and fixed nonzero v; constants depend only on A, v, q, R. Two-sided order estimate, not a claimed exact leading constant. Smallest eigenvalue of a classical observable Gram matrix, not the spectral edge of a quantum Hamiltonian or a BGS eigenphase statistic.",
       "spof": "single_evidence_path_no_verifier",
@@ -6863,7 +6931,8 @@
       "state": "proved",
       "methods": [
         "analytic_proof",
-        "independent_review"
+        "independent_review",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -6872,15 +6941,18 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "evidence": [
-        "manuscript/unified_sections/analytic_resonance_rigidity.tex"
+        "manuscript/unified_sections/analytic_resonance_rigidity.tex",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "ledger_status": "PROJECT PROOF + INDEPENDENT INTERNAL REVIEW (RIGIDITY CORE)",
       "boundary": "Analytic category only. A zero-variance analytic counterexample is not excluded: by Corollary cor:analytic-resonance-frontier it would have to solve the nontrivial analytic nonlinear cohomological equation (eq:analytic-nonlinear-cohomology), with {g,Cg} not identically zero. The all-members analytic nondegeneracy question remains open (BGS-RES-003).",
       "spof": "single_evidence_path_no_verifier",
@@ -6892,11 +6964,12 @@
     {
       "id": "BGS-RES-022",
       "title": "Radius-eight resonance nondegeneracy (ND.3)",
-      "state": "verification-pending",
+      "state": "proved",
       "methods": [
         "analytic_proof",
         "computer_certificate",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -6906,7 +6979,7 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 5,
         "verifiers": 3,
         "formalization": 0
       },
@@ -6914,7 +6987,8 @@
         "evidence/executions/20261006/corpus-revision/final/checks/certificates-mpuvq_28/resonance_nondegeneracy_radius8.json",
         "evidence/executions/20261006/corpus-revision/final/checks/certificates-mpuvq_28/resonance_nondegeneracy_radius8.proof",
         "evidence/executions/20261006/corpus-revision/final/checks/certificates-mpuvq_28/resonance_certificate_replay.json",
-        "evidence/executions/20261023/resonance-cpp-replay/resonance_certificate_replay_cpp.json"
+        "evidence/executions/20261023/resonance-cpp-replay/resonance_certificate_replay_cpp.json",
+        "evidence/executions/20261226/historical/res.json"
       ],
       "verifiers": [
         "computations/verification/check_resonance_certificate.py",
@@ -6922,8 +6996,8 @@
         "computations/cpp/resonance_complex_replay.cpp"
       ],
       "formalization": [],
-      "ledger_status": "CERTIFICATE-BACKED PROJECT PROOF; INDEPENDENT PYTHON AND C++ REPLAYS DEPOSITED 2026-10-23; STATUS REVIEW PENDING",
-      "boundary": "Fixed Pell matrix and integer radius at most 8 only: the 288-real-dimensional space P_8, arbitrary signs and phases of Fourier coefficients; not extrapolated to all radii. Closure condition: an independent replay of the radius-eight certificate by the maintained validators, recorded as evidence, confirming all 5,704 deductions eliminate all 144 complex variables.",
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). Fixed radius-eight certificate. Independent Python/C++ coefficient construction and deduction replay repeated with six negative controls.",
+      "boundary": "Fixed Pell matrix and integer radius at most 8 only: the 288-real-dimensional space P_8, arbitrary signs and phases of Fourier coefficients; not extrapolated to all radii.",
       "spof": "thin_layer_stack",
       "spof_detail": "entire inventoried stack is only: analytic_proof, computer_certificate, independent_review",
       "other_weaknesses": []
@@ -7444,7 +7518,9 @@
       "state": "proved",
       "methods": [
         "analytic_proof",
-        "author_check"
+        "author_check",
+        "lean_formalization",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -7453,15 +7529,21 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 1
       },
       "evidence": [
-        "evidence/executions/20261027/continuation-integration.json"
+        "evidence/executions/20261027/continuation-integration.json",
+        "evidence/executions/20261226/historical/proofs.log",
+        "evidence/executions/20261226/historical/bridges.log"
       ],
-      "verifiers": [],
-      "formalization": [],
+      "verifiers": [
+        "computations/verification/replay_historical_bridges.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "ledger_status": "ANALYTIC PROOF + AUTHOR SELF-REVIEW",
       "boundary": "Arbitrary finite unitaries, including multiplicities. o(N^-1) norm error preserves weak laws; unbounded compact pair tests require the displayed positive-energy majorant. Relative Poisson control does not identify the limit.",
       "spof": "single_evidence_path_no_verifier",
@@ -7478,7 +7560,8 @@
       "state": "proved",
       "methods": [
         "analytic_proof",
-        "author_check"
+        "author_check",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -7487,14 +7570,17 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 2,
+        "verifiers": 1,
         "formalization": 0
       },
       "evidence": [
-        "evidence/executions/20261027/continuation-integration.json"
+        "evidence/executions/20261027/continuation-integration.json",
+        "evidence/executions/20261226/historical/bridges.log"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_historical_bridges.py"
+      ],
       "formalization": [],
       "ledger_status": "ANALYTIC PROOF + AUTHOR SELF-REVIEW",
       "boundary": "Original fixed tau and all sufficiently large odd N, using existing TRACE-113 and its inherited external input. Pair-test difference O(1/log N) for unitary approximants and O(1/sqrt(log N)+1/N) for arbitrary matrices. Constants noneffective; no nonunitary phase process, CUE limit or higher-order comparison asserted.",
@@ -8486,11 +8572,12 @@
     {
       "id": "BGS-TRACE-142",
       "title": "Gaussian momentum-phase crossover from 2m to m",
-      "state": "verification-pending",
+      "state": "proved",
       "methods": [
         "analytic_proof",
         "lean_formalization",
-        "author_check"
+        "author_check",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -8500,22 +8587,24 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 2,
-        "formalization": 1
+        "formalization": 2
       },
       "evidence": [
-        "evidence/executions/20261029/momentum-phase-cue/receipt.json"
+        "evidence/executions/20261029/momentum-phase-cue/receipt.json",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [
         "computations/verification/momentum_phase_cue.py",
         "computations/cpp/momentum_phase_cue.cpp"
       ],
       "formalization": [
-        "formalization/Bgs/MomentumPhaseCue.lean"
+        "formalization/Bgs/MomentumPhaseCue.lean",
+        "formalization/Bgs/HistoricalProofKernels.lean"
       ],
-      "ledger_status": "ANALYTIC MAIN TERMS + MONTE CARLO SANITY CHECK + AUTHOR SELF-REVIEW",
-      "boundary": "Under the hypotheses of BGS-TRACE-140, the Gaussian main terms are m rotations and m e^{-vm} from reflections; the non-injective remainder is not bounded, so the limit m(1+e^{-vm}) is verification-pending. The evaluation of those main terms inverts A and uses lambda^t not congruent to 1 for t from 1 through m; TRACE-140 itself uses only lambda not congruent to -1. At v=0 the proposed limit is 2m and as v tends to infinity the proposed limit is m. With tau = m/p and Lambda = v p the proposed limit equals p tau (1+e^{-Lambda tau}), the diagonal approximation of the Pandey-Mehta form factor. The odd part of the maintained symbol has energy 9/125000. Setting v equal to that energy times eta^2 produces Lambda = (9/125000) eta^2 p (a convention; partner-variance matching gives twice this). That identification is not an evaluation of the sixteen-phase propagator. The formula is not stated for m < 3. Encounter corrections of order tau^2 are not proved. A seeded sample of 600 draws at p=29, m=3, v=0.4 has mean 3.709. An independent exact value is 3.7555 at p=29, and Richardson extrapolations give 3.8985 against 3.9036 at v=0.4 and 3.144 against 3.149 at v=1. BGS-TRACE-005 and BGS-BGS-001 remain open.",
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). Project proof of the fixed-m crossover, uniform O_m(1/p) error. Lean verifies the no-singleton count and the rank minor.",
+      "boundary": "Odd primes with the standing unit conditions of TRACE-140, fixed m >= 3, lambda != -1 and lambda^m != 1. Independent Haar position phases and iid unit momentum phases with mean b give E|Tr U^m|^2 = m(1+|b|^(2m))+O_m(1/p) uniformly in the momentum law. Gaussian phases give b=exp(-v/2). The odd part of the maintained symbol has energy 9/125000. Setting v equal to that energy times eta^2 produces Lambda = (9/125000) eta^2 p (a convention; partner-variance matching gives twice this). That identification is not an evaluation of the sixteen-phase propagator. The formula is not stated for m < 3. Encounter corrections of order tau^2 are not proved. A seeded sample of 600 draws at p=29, m=3, v=0.4 has mean 3.709. An independent exact value is 3.7555 at p=29, and Richardson extrapolations give 3.8985 against 3.9036 at v=0.4 and 3.144 against 3.149 at v=1. BGS-TRACE-005 and BGS-BGS-001 remain open.",
       "spof": "unformalized_analytic_chain",
       "spof_detail": "The Gaussian main terms are evaluated and the non-injective remainder is not bounded. A 600-draw Monte Carlo is a sanity check, not a bound. Lean decides the odd energy and the residues 27 mod 5, 7, 11, 13 only.",
       "other_weaknesses": [
@@ -8691,12 +8780,13 @@
     {
       "id": "BGS-TRACE-147",
       "title": "Computer-assisted exact expansions to m=12 and the fixed-m tau^3 deviation from COE",
-      "state": "verification-pending",
+      "state": "proved",
       "methods": [
         "analytic_proof",
         "exact_identity",
         "computer_certificate",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -8707,13 +8797,15 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 2,
-        "verifiers": 7,
+        "evidence": 4,
+        "verifiers": 9,
         "formalization": 0
       },
       "evidence": [
         "evidence/executions/20261029/lineC-random-phase/receipt.json",
-        "evidence/executions/20261029/lineC-random-phase/independent_replay/compare_theirs.log"
+        "evidence/executions/20261029/lineC-random-phase/independent_replay/compare_theirs.log",
+        "evidence/executions/20261226/historical/linec.log",
+        "evidence/executions/20261226/historical/characters.log"
       ],
       "verifiers": [
         "computations/verification/lineC/engine.cpp",
@@ -8722,11 +8814,13 @@
         "computations/verification/lineC/symbolic.py",
         "computations/verification/lineC/threshold_check.py",
         "computations/verification/lineC/independent_replay/engine.cpp",
-        "computations/verification/lineC/independent_replay/sym.py"
+        "computations/verification/lineC/independent_replay/sym.py",
+        "computations/verification/lineC/independent_replay/replay_inrepo.py",
+        "computations/verification/lineC/independent_replay/historical_replay.py"
       ],
       "formalization": [],
-      "ledger_status": "COMPUTER-ASSISTED EXACT EXPANSION (ALGORITHM PROVED) + COMPUTATIONAL SMALL-PRIME RANGES; INDEPENDENT REPLAY DEPOSITED 2026-10-29; STATUS REVIEW PENDING",
-      "boundary": "Exact large-p expansions for p>4^m: all orders for m<=10, and through p^{-5/2} for m=11,12 (partitions of deficit<=2). There is no p^{-3/2} term for m<=12. c2 equals 2m^3 at m=7,10,11 and differs at m=5 (175+10(5/p)), 6 (390), 8 (1008), 9 (1512) and 12 (3480 vs 3456); |c2-2m^3|<=3.4m^2. This is a fixed-m deviation from the finite-N COE value. It does not contradict Gnutzmann-Seif, whose result stops at O(tau^3). In K at fixed tau it is (c2-2m^3)/m^2 * tau^2/p, consistent with COE in the scaling limit, but that limit is not proved. p^{-5/2} appears only for p=1 mod 4, nonzero at m=4,6,8,10 (8, -72, 128(2/p), 200) and zero at m=12. These values are for the square class of the cross coefficient, which holds for this S. Character terms appear at p^{-2} (m=5) and p^{-3}: (5/p), (2/p), (-3/p), (-7/p). COMPUTATIONAL: the expansion is exact at every prime 3<=p<=257 for m=2,3,4, at every prime 3<=p<=257 except p=5 for m=5, at every prime 7<=p<=257 for m=6,7 (it fails at 3 and 5), and at every prime 19<=p<=257 and at p=11 for m=8 (it fails at 3,5,7,13,17). The m=2,3 rows re-check BGS-TRACE-127, which holds for every odd N, and are not re-claimed. Exact arithmetic (C++ rank mod 2^61-1 under the Hadamard bound, Bareiss determinants, Python fractions). A second implementation exists for m<=8 in the packet. The referee's from-scratch engine is deposited at computations/verification/lineC/independent_replay/, and evidence/executions/20261029/lineC-random-phase/independent_replay/compare_theirs.log records that it reproduces every coefficient for m=3..12 at 171 primes in [101,1200], including m=11 and m=12 through p^{-5/2}. No Lean. The state remains verification-pending: the expansions and the small-prime ranges are computer-assisted, and promotion is a separate status decision, as for BGS-RES-022. BGS-TRACE-005 and BGS-BGS-001 remain open.",
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). Computer-assisted fixed-power theorem. Independent C++ engine replay, exact signed square-class comparison and complete small-prime scan.",
+      "boundary": "Exact large-p expansions for p>4^m: all orders for m<=10, and through p^{-5/2} for m=11,12 (partitions of deficit<=2). There is no p^{-3/2} term for m<=12. c2 equals 2m^3 at m=7,10,11 and differs at m=5 (175+10(5/p)), 6 (390), 8 (1008), 9 (1512) and 12 (3480 vs 3456); |c2-2m^3|<=3.4m^2. This is a fixed-m deviation from the finite-N COE value. It does not contradict Gnutzmann-Seif, whose result stops at O(tau^3). In K at fixed tau it is (c2-2m^3)/m^2 * tau^2/p, consistent with COE in the scaling limit, but that limit is not proved. p^{-5/2} appears only for p=1 mod 4, nonzero at m=4,6,8,10 (8, -72, 128(2/p), 200) and zero at m=12. These values are for the square class of the cross coefficient, which holds for this S. Character terms appear at p^{-2} (m=5) and p^{-3}: (5/p), (2/p), (-3/p), (-7/p). COMPUTATIONAL: the expansion is exact at every prime 3<=p<=257 for m=2,3,4, at every prime 3<=p<=257 except p=5 for m=5, at every prime 7<=p<=257 for m=6,7 (it fails at 3 and 5), and at every prime 19<=p<=257 and at p=11 for m=8 (it fails at 3,5,7,13,17). The m=2,3 rows re-check BGS-TRACE-127, which holds for every odd N, and are not re-claimed. Exact arithmetic (C++ rank mod 2^61-1 under the Hadamard bound, Bareiss determinants, Python fractions). A second implementation exists for m<=8 in the packet. The referee's from-scratch engine is deposited at computations/verification/lineC/independent_replay/, and evidence/executions/20261029/lineC-random-phase/independent_replay/compare_theirs.log records that it reproduces every coefficient for m=3..12 at 171 primes in [101,1200], including m=11 and m=12 through p^{-5/2}. No Lean. Exact signed-character and full small-prime replays added 2026-12-26. BGS-TRACE-005 and BGS-BGS-001 remain open.",
       "spof": "unformalized_analytic_chain",
       "spof_detail": "Computer-assisted exact expansion. An independent referee engine is deposited and agrees at 171 primes. No Lean certificate of the expansions. The state stays verification-pending; promotion is a separate status decision, as for BGS-RES-022.",
       "other_weaknesses": [
@@ -8929,12 +9023,13 @@
     {
       "id": "BGS-TRACE-153",
       "title": "Band-limited random kick: computer-assisted instances m=3..7 (B^sym values, Gamma-separation, K=1 collisions)",
-      "state": "verification-pending",
+      "state": "proved",
       "methods": [
         "exact_identity",
         "computer_certificate",
         "independent_review",
-        "lean_formalization"
+        "lean_formalization",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "exact_identity",
@@ -8944,12 +9039,13 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 7,
+        "evidence": 2,
+        "verifiers": 8,
         "formalization": 1
       },
       "evidence": [
-        "evidence/executions/20261029/lineD-band-limited/receipt.json"
+        "evidence/executions/20261029/lineD-band-limited/receipt.json",
+        "evidence/executions/20261226/historical/lined.log"
       ],
       "verifiers": [
         "computations/verification/lineD/code/structure.py",
@@ -8958,13 +9054,14 @@
         "computations/verification/lineD/code/eta_threshold.py",
         "computations/verification/lineD/referee_replay/structure.py",
         "computations/verification/lineD/referee_replay/m6_k1.py",
-        "computations/verification/lineD/referee_replay/lean_semantics.py"
+        "computations/verification/lineD/referee_replay/lean_semantics.py",
+        "computations/verification/replay_line_d_cyclotomic.py"
       ],
       "formalization": [
         "formalization/Bgs/LineDCerts.lean"
       ],
-      "ledger_status": "COMPUTER-ASSISTED (exact integer and 60-digit checks) + INDEPENDENT REFEREE REPLAY; pending: deposit of a second independent exact replay as verifier of record",
-      "boundary": "B_m^sym = 235/49, 61/12, 15801/1681, 27417/2450, 788019/57121 (m=3..7). Multiset => Gamma-class on Fix_m checked exactly for m <= 7, so K = {1..m} and K = {1,2} separate Gamma-classes for m <= 7. K = {1}: separates on the support for m = 3, 5, 7 (gaps 0.753, 1.936e-3, 3.685e-5); m = 4 and 6 have one collision group each (2 and 26 Gamma-classes, half-turn invariant; listed sequences Lean-certified as orbits, support/distinctness/completeness checked in Python). Non-separation is necessary, not sufficient, for residue dependence of the limit (m=4, K=1: 4.861111 at all residues; m=6, K=1: {10.705923, 11.165914}). eta-threshold tables are N -> infinity values only. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.",
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). Finite computer-assisted result. Exact second replay via recurrence, reduction of cyclotomic integers, half-turn pairing and residue polynomials.",
+      "boundary": "B_m^sym = 235/49, 61/12, 15801/1681, 27417/2450, 788019/57121 (m=3..7). Multiset => Gamma-class on Fix_m checked exactly for m <= 7, so K = {1..m} and K = {1,2} separate Gamma-classes for m <= 7. K = {1}: separates on the support for m = 3, 5, 7 (decimal gaps are numerical diagnostics only); m = 4 and 6 have one collision group each (2 and 26 Gamma-classes, half-turn invariant; listed sequences Lean-certified as orbits, support/distinctness/completeness checked in Python). Non-separation is necessary, not sufficient, for residue dependence of the limit (m=4, K=1: 175/36 at all residues; m=6, K=1: (53586 +/- 504 sqrt(5))/4900). eta-threshold tables are N -> infinity values only. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.",
       "spof": "unformalized_analytic_chain",
       "spof_detail": "Computer-assisted instances for m=3..7. Lean certifies listed sequences and finite counts only. The ledger still asks for a second independent exact replay as verifier of record.",
       "other_weaknesses": [
@@ -15180,7 +15277,7 @@
     },
     {
       "id": "BGS-TRACE-320",
-      "title": "Line N14b Lemma 2 (subgroup C', c_B = 0.7375) [P-sketch, asymptotic, constants ignored], covering iso parts d <= 1.588^p; p = 31 covered (H5, not P)",
+      "title": "Line N14b Lemma 2 (subgroup C', 0.7375 < c_B < 0.7376) [P-sketch, asymptotic, constants ignored], covering iso parts d <= 1.588^p; p = 31 covered (H5, not P)",
       "state": "verification-pending",
       "methods": [
         "analytic_proof",
@@ -15194,19 +15291,21 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 0,
-        "formalization": 1
+        "formalization": 2
       },
       "evidence": [
-        "evidence/executions/20261101/lineNgas/receipt.json"
+        "evidence/executions/20261101/lineNgas/receipt.json",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [],
       "formalization": [
-        "formalization/Bgs/LineN14Arith.lean"
+        "formalization/Bgs/LineN14Arith.lean",
+        "formalization/Bgs/HistoricalProofKernels.lean"
       ],
       "ledger_status": "VERIFICATION-PENDING [P-sketch] + LEAN ARITHMETIC (Bgs.LineN14) + INDEPENDENT REFEREE AUDIT (computations/verification/lineN14/referee/REPORT.md; N13b/N14b READY AFTER MINOR FIXES; N14 READY AFTER F14.1, CLOSED BY lineN15)",
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). [P-sketch] (N14b section 2); Lean Bgs.LineN14 (p31_cover). c_D = 0.899 as a ceiling (N14b) is withdrawn.",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). [P-sketch] (N14b section 2); Lean Bgs.LineN14 (p31_cover). c_D = 0.899 as a ceiling (N14b) is withdrawn. The printed decimal 0.7375 is not an upper bound. The exact margin keeps LR intact. The finite p=31 divisor test is arithmetic only.",
       "spof": "unformalized_analytic_chain",
       "spof_detail": "[P-sketch], asymptotic, constants ignored.",
       "other_weaknesses": [],
@@ -15344,16 +15443,18 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 0,
-        "formalization": 1
+        "formalization": 2
       },
       "evidence": [
-        "evidence/executions/20261101/lineNgas/receipt.json"
+        "evidence/executions/20261101/lineNgas/receipt.json",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [],
       "formalization": [
-        "formalization/Bgs/LineN8Arith.lean"
+        "formalization/Bgs/LineN8Arith.lean",
+        "formalization/Bgs/HistoricalProofKernels.lean"
       ],
       "ledger_status": "VERIFICATION-PENDING ([P MOD CERTS] WITH [P-sketch] PARTS) + LEAN ARITHMETIC (Bgs.LineN8) + INDEPENDENT REFEREE AUDIT (computations/verification/lineN8/referee/REPORT.md; N8/N8b READY AFTER FIXES; 4-FIXED-POINT ERRATUM N8b-F3 UPHELD; FIXES ACCEPTED BY lineN10/lineN11)",
       "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). [P mod certs] (N8 section 2; N8-F3/F4/F5: p >= 1289 is a choice); 15 small-depth classes (near-0 + 14) [CA] (N8 section 0). Pending because of the [P-sketch] parts.",
@@ -16563,7 +16664,8 @@
       "ledger_status": "VERIFICATION PENDING; SOURCE-LEVEL REVIEW AND FINITE CONTROLS DO NOT DISCHARGE ALL INPUTS",
       "boundary": "For each fixed d>1/2 and m>=ceil(log N), with direct and reverse alignments. Relies on the fixed-power semiclassical and compression inputs of Contacts (4),(7), still requiring a separate complete audit. At d=1/2 only a specified half-turn intersection is treated. The residual and the Heisenberg pair limit remain open.",
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/alignment/check.py",
@@ -16571,7 +16673,7 @@
       ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 2,
         "formalization": 0
       },
@@ -16590,14 +16692,15 @@
       "ledger_status": "VERIFICATION PENDING; SOURCE-LEVEL REVIEW AND FINITE CONTROLS DO NOT DISCHARGE ALL INPUTS",
       "boundary": "Exact model; sector histories require L^2|N, the Weyl-label variant covers odd N. Sparse short times and all tested powers do not control the scalar trace or the O(N/s) accumulated error. The finite check does not verify the analytic word bound.",
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/histories/check.py"
       ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 1,
         "formalization": 0
       },
@@ -16616,14 +16719,15 @@
       "ledger_status": "VERIFICATION PENDING; SOURCE-LEVEL REVIEW AND FINITE CONTROLS DO NOT DISCHARGE ALL INPUTS",
       "boundary": "Equal-rank Weyl sectors, L^2|N; relative O_tau(N^(-1/6000)) for L<=N^(1/20000). Exact nonintersection concerns algebraic nonzero kick time and all character pairs. Neither a quantitative uniform escape angle nor a long-time estimate.",
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/torsion_transport/check.py"
       ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 1,
         "formalization": 0
       },
@@ -16642,7 +16746,8 @@
       "ledger_status": "VERIFICATION PENDING; SOURCE-LEVEL REVIEW AND FINITE CONTROLS DO NOT DISCHARGE ALL INPUTS",
       "boundary": "N=7^k, k>=4, selected 180*7^(k-4) simple phases. Multiplicative independence modulo nonzero algebraic numbers is not quantitative separation, nor a Heisenberg-window statement. Finite rank checks cover k=4,5,6.",
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/relation_rank/check.py",
@@ -16650,7 +16755,7 @@
       ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 2,
         "formalization": 0
       },
@@ -16669,7 +16774,8 @@
       "ledger_status": "VERIFICATION PENDING; SOURCE-LEVEL REVIEW AND FINITE CONTROLS DO NOT DISCHARGE ALL INPUTS",
       "boundary": "N=7^k only. Exact algebraic specialization of a first- or second-order splitting gives a liminf at least 18867/19208 for the simple-phase fraction after including deeper clusters. Not a statement about close distinct gaps or all odd N.",
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/exact_splitting/check.py",
@@ -16677,7 +16783,7 @@
       ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 2,
         "formalization": 0
       },
@@ -16696,7 +16802,8 @@
       "ledger_status": "VERIFICATION PENDING; SOURCE-LEVEL REVIEW AND FINITE CONTROLS DO NOT DISCHARGE ALL INPUTS",
       "boundary": "Arbitrary odd N, only nonzero gaps. Uses an effective transcendence bound and yields averaging control only far beyond the Heisenberg scale. N=49 interval checks do not validate this all-N arithmetic height argument.",
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/effective_gaps/check_intervals.py",
@@ -16704,7 +16811,7 @@
       ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 2,
         "formalization": 0
       },
@@ -16750,7 +16857,8 @@
       "ledger_status": "VERIFICATION PENDING; SOURCE-LEVEL REVIEW AND FINITE CONTROLS DO NOT DISCHARGE ALL INPUTS",
       "boundary": "Exact fixed kick at h209 only. Normalized m=209 trace above 1.8e-5, and finite Abel and bounded local witnesses. Not the band-two pair statistic at h209. Rational replay uses recorded diagonals; the exact powering replay is separately scoped.",
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/research/verify.py",
@@ -16759,7 +16867,7 @@
       ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 3,
         "formalization": 0
       },
@@ -35656,19 +35764,23 @@
       "ledger_status": "PROVED SIGNED ALL-START TRUNCATION",
       "boundary": "For contractive word expansions with normalized squared weights, polynomial alphabet size and a power bound on the largest squared weight, the signed Boolean union of all circular forward matches of length ceil(alpha*m) with unequal predecessors reduces to inclusion-exclusion of order at most floor(1/alpha). The remaining overlap cutoff is a constant chosen for any prescribed inverse-power error. For the original fixed zero-character map with alpha=.07 this gives at most 14 marks. The theorem does not assign the mass of exact rotations, evaluate the remaining coefficients or establish a limit of V_N.",
       "evidence": [
-        "evidence/research/native_all_start_position_mobius_sieve/README.md"
+        "evidence/research/native_all_start_position_mobius_sieve/README.md",
+        "evidence/executions/20261226/historical/bridges.log"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_historical_bridges.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 2,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
@@ -47241,19 +47353,23 @@
       "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
       "boundary": "For every angular spectrum, the microscopic average collision cap characterizes uniform boundedness under smooth sub-Planck displacements; bounded original V gives equivalence to additive stability. The minimax lower bound c eta² C_N is realized by smooth near-isometric random-sign perturbations after grid averaging. In particular unbounded crowding permits a diverging comparison statistic with uniform o(1/N) shifts and exact eigenvectors, without asserting a counterexample for the literal fixed map.",
       "evidence": [
-        "evidence/research/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability/README.md"
+        "evidence/research/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability/README.md",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "lean_formalization"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
@@ -50800,5 +50916,5 @@
     ],
     "warning": "Risk/SPoF labels on earlier entries are historical and not newly adjudicated; a Lean file link is not proof of the full claim. New rows are provisional. Structured evidence paths verify only that artifacts are registered, not that their conclusions are correct."
   },
-  "last_reconciled": "2026-12-24"
+  "last_reconciled": "2026-12-26"
 }

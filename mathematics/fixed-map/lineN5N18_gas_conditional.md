@@ -108,7 +108,7 @@ Frozen R′ (BGS-TRACE-206) is **not** refuted.
   * 319: Lemma 1 (sublattice separation) [P], refereed in lineN16 §2b with L1-a/L1-b.
   * 321: A_bad j ≤ 12 [CA-fp], checked in lineN14, lineN15 §1a and lineN16 §1e.
 * **Verification-pending.**
-  * 320: Lemma 2, c_B = 0.7375, and p = 31 [P-sketch].
+  * 320: Lemma 2, 0.7375 < c_B < 0.7376, and p = 31 [P-sketch].
   * 322: δ_true(G ≤ 15) ≤ 2.470e-6. The numerics are reproduced (lineN16); the conversion lemma is [P-sketch]. *(Since v5: proved
     a fortiori via BGS-TRACE-335; see the v5 update.)*
   * 323: the step-norm table for |t| > 1/256. The method is refereed, but the values were not recomputed. *(Since v5: proved,
@@ -179,7 +179,7 @@ Frozen R′ (BGS-TRACE-206) is **not** refuted.
 | BGS-TRACE-317 | proved | Line N17b level bookkeeping [P]: W'_m = NR part + phi^-1 sum Dev_d(rho) (BGS-TRACE-213), NR >= -RMT >= -4m, level floor -(h_p/d) S_rho, inclusion m0 = 15 |
 | BGS-TRACE-318 | proved | Line N18b/N19b gas vs Robin crossover [P-arith], an arithmetic implication: under the idealisation tails = Y = X_cross = eps = 0 and n/h_p := 1, the gas lower bound exceeds the Robin bound on inherited levels for all p >= 1386 at the core value delta = 5.14476e-7 (BGS-TRACE-307) and, for the INPUT value delta = 2.470e-6, for all p >= 1390; first prime 1399 |
 | BGS-TRACE-319 | proved | Line N14b/N18b Lemma 1 (sublattice separation) [P]: for squarefree d with split prime factors, delta-close pairs of the conductor-d components H_d separate after n_* steps, with delta0 = 1/(4 sqrt2 (lambda+1)) = 0.025888 and constant C = 16 lambda^2 delta^2 h^2 lambda^{-p} |
-| BGS-TRACE-320 | verification-pending | Line N14b Lemma 2 (subgroup C', c_B = 0.7375) [P-sketch, asymptotic, constants ignored], covering iso parts d <= 1.588^p; p = 31 covered (H5, not P) |
+| BGS-TRACE-320 | verification-pending | Line N14b Lemma 2 (subgroup C', 0.7375 < c_B < 0.7376) [P-sketch, asymptotic, constants ignored], covering iso parts d <= 1.588^p; p = 31 covered (H5, not P) |
 | BGS-TRACE-321 | proved | Line N15 [CA-fp]: A_bad finite part j <= 12 = 2.031569e-6 at g0 = 4 (c3 radii) and short types sum \|w\| = 9.970e-7 (173 rows incl. alpha = 4) |
 | BGS-TRACE-322 | proved | Line N16 [CA-fp]+[P-sketch]: delta_true(G <= 15) <= 2.470e-6 (vector-chain conversion per window, E/\|r\| ~ 1.7e-3) |
 | BGS-TRACE-323 | proved | Line N15 [CA-fp]: SVD-free step-norm table for \|t\| > 1/256, max 2.91656 |
@@ -195,3 +195,21 @@ Frozen R′ (BGS-TRACE-206) is **not** refuted.
 | BGS-TRACE-333 | conditional | Line N v5 gas vs Robin crossover with all rate budgets (delta_true + A_bad^KP), additive terms idealised [P-arith], conditional on H1 via A_bad^KP: C <= 0.082 -> all p >= 3305, first prime 3307; C <= 0.04 -> 1726/1733; C <= 8.8e-4 -> 1402/1409; C <= 4.4e-4 -> 1402/1409 |
 | BGS-TRACE-335 | proved | Line N21 Lemma C [P] + [CA-fp]: two-sided core -> true vector conversion including the second-order dPi^2 term; delta_true(G <= 15) <= 2.2102e-6 |
 | BGS-TRACE-336 | open | Line N hypothesis H1, re-scoped by N20 (open [H]): (H1-bad) bad-cluster (polymer-restricted) joint (A,B) second moment on the eps-chain, sum_{bad, shell j} \|r_A r_B\|^2 <= C 2^{j(1 - beta(0.28))} for j > J0 = 12 with C <= 0.082, plus (H1-ali) the near-collision/box constants |
+
+## TRACE-320 rate audit (26 December)
+
+Write \(L=1.9656353,\ R=1.0529012,\ \epsilon=1+\sqrt2,\)
+\(\lambda=\epsilon^2,\ \mu_0=1.9154712\). The exponent for these
+upper budgets is \(c_B=\log_\lambda(L^2/R)\). The
+[Lean integer comparisons](../../formalization/Bgs/HistoricalProofKernels.lean)
+in the declaration named leftover, with \(5.8284271<\lambda<5.8284272\)
+and \(\epsilon<2.41421357\) by squaring, imply
+\[
+ 59/80<c_B<461/625,\qquad
+ (\epsilon LR/\mu_0^3)^{625}(1.588)^{461}<1.
+\]
+Thus 0.7375 rounds down. For \(\ell=\lceil\log_\lambda d\rceil+O(1)\),
+\((LR)^{p-\ell}L^{3\ell}\ll(LR)^p d^{0.7376}\).
+The second strict inequality absorbs this loss for \(d\le1.588^p\)
+while keeping LR intact. This is a rate calculation. The required
+uniform window estimate and its constants remain pending.

@@ -32,7 +32,44 @@ Under the same hypotheses, for each fixed integer \(k\ge 1\) and every \(m\ge 3\
 The fixed-time limit is \(k!\,m^k\). For fixed \(k\) the logarithmic window has \(c<1/(2k)\).
 \end{theorem}
 
-\begin{theorem}[Gaussian crossover, BGS-TRACE-142, verification-pending]
+\begin{theorem}[Momentum crossover, BGS-TRACE-142]
 \label{thm:momentum-phase-crossover}
-Replace the Haar momentum eigenvalues by \(\exp(i\sqrt{v}\,g_j)\) with independent standard Gaussians \(g_j\) and variance \(v\ge 0\). The rotation and reflection main terms are \(m\) and \(m e^{-vm}\), evaluated where \(A=I-\lambda C\) is invertible, so \(\lambda^t\not\equiv 1\) for \(1\le t\le m\). Theorems 1 and 2 do not use that inverse. The contribution of non-injective position words is not bounded: the occupation count uses the Haar momentum constraint and does not apply to Gaussian weights. The limit \(m(1+e^{-vm})\) is verification-pending. Exact finite-\(p\) values approach it with a gap of about \(4/p\) at \(m=3\), \(v=0.4\). The odd part of the maintained symbol has energy \(9/125000\). The choice \(v=\sigma_{\mathrm{odd}}\eta^2\) is a convention; partner-variance matching gives twice this. Neither identification evaluates the sixteen-phase propagator.
+Replace the Haar momentum eigenvalues by \(\exp(i\sqrt{v}\,g_j)\) with independent standard Gaussians \(g_j\) and variance \(v\ge 0\). For fixed \(m\ge3\), \(\lambda^m\ne1\), \(\lambda\ne-1\), the mean squared trace
+is \(m(1+e^{-vm})+O_m(1/p)\) uniformly in \(v\). For general iid unit
+phases of mean \(b\), replace \(e^{-vm}\) by \(|b|^{2m}\). Exact finite-\(p\) values approach it with a gap of about \(4/p\) at \(m=3\), \(v=0.4\). The odd part of the maintained symbol has energy \(9/125000\). The choice \(v=\sigma_{\mathrm{odd}}\eta^2\) is a convention; partner-variance matching gives twice this. Neither identification evaluates the sixteen-phase propagator.
 \end{theorem}
+
+\begin{proof}
+In the unrestricted permutation calculation of the canonical note,
+rotations contribute one. On reflections the momentum linear forms
+are pairwise distinct, with weight \(|b|^{2m}\) off the collision
+hyperplanes. For a changed cycle the quadratic difference is congruent
+up to similarity to a symmetric zero-diagonal matrix with a changed
+edge, giving rank at least two. Thus the pure normalized sum is bounded
+by \(1/p\). Grouping identical linear forms first makes the weight
+constant off at most \(\binom{2m}{2}\) proper hyperplanes. The replacement
+error is at most twice their relative size.
+
+Write \(B=RM\), \(a(x)=\prod_t B_{x_t,x_{t+1}}\). After position
+averaging, sum over all rearrangements \(x\circ\rho\) with weight
+\(1/|\mathrm{Stab}(x)|\). Replacing this weight by one gives precisely
+the unrestricted permutation sum by character orthogonality in \(x\).
+Estimate its cost before expanding the momentum sums.
+Each entry has mean \(bM_{uv}\) of modulus at most \(p^{-1/2}\)
+and centered part \(p^{-1}\sum_j z_j(\xi_j-b)\) for deterministic
+unit coefficients. In the absolute moment of order \(2m\), any
+singleton label kills its term by independence, including a conjugated
+singleton. At most \(p^m m^{2m}\) words remain by choosing an ordered
+list of \(m\) labels with repetitions and one slot per position.
+Every summand before normalization has modulus at most \(2^{2m}\).
+Minkowski gives \(\|B_{uv}\|_{2m}\le(1+2m)p^{-1/2}\).
+Hölder for all \(2m\) factors bounds each expected product by
+\((1+2m)^{2m}p^{-m}\), without independence between entries.
+At most \(\binom m2 p^{m-1}\) position words have a collision.
+Combining with the three permutation estimates gives
+\[
+\left|\mathbb E|\mathrm{Tr}\,U^m|^2-m(1+|b|^{2m})\right|
+\le\frac{m!}{p}\left[\binom m2(1+2m)^{2m}+1+2\binom{2m}2\right].
+\]
+This estimate concerns fixed powers only.
+\end{proof}

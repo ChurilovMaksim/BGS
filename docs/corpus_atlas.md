@@ -31,11 +31,11 @@ at their recorded paths; identical bytes can have different provenance.
 
 | Core registry state | IDs |
 |---|---:|
-| conditional | 25 |
+| conditional | 24 |
 | open | 42 |
-| proved | 1497 |
+| proved | 1507 |
 | refuted | 1 |
-| verification-pending | 24 |
+| verification-pending | 15 |
 
 “Proved” reports the project registry at its stated scope, not external refereeing.
 No state is inferred for an unregistered note. Read its proof and the full ledger.
@@ -91,7 +91,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Balanced spectral rounding and short-trace information](../mathematics/fixed-map/balanced_rounding_research_20261027.md) | `BGS-TRACE-114` (proved) |
 | [Balanced scalar renewal and the first negative spectral lobe](../mathematics/fixed-map/balanced_scalar_dynamic_negative_lobe.md) | `BGS-TRACE-1016` (proved) |
 | [Complete balanced first-return bounds at three finite levels of the fixed map](../mathematics/fixed-map/balanced_scalar_finite_complete_first_return.md) | `BGS-TRACE-1017` (proved) |
-| [Line D — band-limited random kicks on the quantized cat map (v2, after independent referee audit)](../mathematics/fixed-map/band_limited_kick_bridge.md) | `BGS-TRACE-149` (proved); `BGS-TRACE-150` (proved); `BGS-TRACE-151` (proved); `BGS-TRACE-152` (proved); `BGS-TRACE-153` (verification-pending); `BGS-TRACE-154` (proved); `BGS-TRACE-155` (open); `BGS-TRACE-156` (proved); `BGS-TRACE-157` (proved); `BGS-TRACE-158` (conditional); `BGS-TRACE-159` (open); `BGS-TRACE-160` (proved); `BGS-TRACE-161` (open); `BGS-TRACE-162` (open) |
+| [Line D — band-limited random kicks on the quantized cat map (v2, after independent referee audit)](../mathematics/fixed-map/band_limited_kick_bridge.md) | `BGS-TRACE-149` (proved); `BGS-TRACE-150` (proved); `BGS-TRACE-151` (proved); `BGS-TRACE-152` (proved); `BGS-TRACE-153` (proved); `BGS-TRACE-154` (proved); `BGS-TRACE-155` (open); `BGS-TRACE-156` (proved); `BGS-TRACE-157` (proved); `BGS-TRACE-158` (conditional); `BGS-TRACE-159` (open); `BGS-TRACE-160` (proved); `BGS-TRACE-161` (open); `BGS-TRACE-162` (open) |
 | [A common one-spacing void separation in both parities](../mathematics/fixed-map/both_parities_one_spacing_void_20261130.md) | Consult proof and full ledger |
 | [Conditional boundary-prefix estimates at fixed nonzero coupling](../mathematics/fixed-map/boundary_prefix_audit_20261127.md) | Consult proof and full ledger |
 | [Full canonical spectral packet lower criterion and low-Pell information obstruction](../mathematics/fixed-map/canonical_band_spectral_packet_lower_and_fixed_clock_obstruction.md) | `BGS-TRACE-1440` (proved) |
@@ -328,7 +328,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Microscopic stability obstruction: fixed-block mixing and every-lag deletion do not bound the full unmarked Heisenberg moments](../mathematics/fixed-map/microscopic_rounding_fixed_block_deletion_obstruction.md) | `BGS-TRACE-1207` (proved) |
 | [Mixed trace frequencies: reduce joinings to static transport](../mathematics/fixed-map/mixed_frequency_static_transport.md) | `BGS-TRACE-397` (proved) |
 | [Ordered-diagonal interfaces for several and mismatched cycles](../mathematics/fixed-map/mixed_ordered_diagonal.md) | Consult proof and full ledger |
-| [Unitary short-time form factor for a momentum-phase cat map](../mathematics/fixed-map/momentum_phase_cue.md) | `BGS-TRACE-140` (proved); `BGS-TRACE-141` (proved); `BGS-TRACE-142` (verification-pending) |
+| [Unitary short-time form factor for a momentum-phase cat map](../mathematics/fixed-map/momentum_phase_cue.md) | `BGS-TRACE-140` (proved); `BGS-TRACE-141` (proved); `BGS-TRACE-142` (proved) |
 | [Signed cancellation across all majority alignments with multiple common runs](../mathematics/fixed-map/multiarc_majority_alignment_union.md) | Consult proof and full ledger |
 | [Explicit finite signed and undressed two-hop deficits at the actual first Pell return](../mathematics/fixed-map/n33_early_signed_and_undressed_deficit.md) | `BGS-TRACE-1107` (proved) |
 | [Two finite signed spectral-kernel certificates at the literal Cartan return](../mathematics/fixed-map/native_41_marked_spectral_kernel.md) | `BGS-TRACE-978` (proved) |
@@ -1635,7 +1635,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [R1 dictionary: external §16 phase model ↔ repo fixed-map model](../mathematics/fixed-map/r1_dictionary.md) | Consult proof and full ledger |
 | [Chain-trace closure at the first seven-primary level, including ramification at 5](../mathematics/fixed-map/ramified_first_seven_commutant.md) | Consult proof and full ledger |
 | [A q-divided-power lattice reduction for the remaining ramified higher-seven family](../mathematics/fixed-map/ramified_higher_seven_commutant.md) | Consult proof and full ledger |
-| [Random-phase cat map: exact encounter classification and the τ² coefficient (Line C)](../mathematics/fixed-map/random_phase_encounter_pairs.md) | `BGS-TRACE-143` (proved); `BGS-TRACE-144` (proved); `BGS-TRACE-145` (proved); `BGS-TRACE-146` (proved); `BGS-TRACE-147` (verification-pending); `BGS-TRACE-148` (open) |
+| [Random-phase cat map: exact encounter classification and the τ² coefficient (Line C)](../mathematics/fixed-map/random_phase_encounter_pairs.md) | `BGS-TRACE-143` (proved); `BGS-TRACE-144` (proved); `BGS-TRACE-145` (proved); `BGS-TRACE-146` (proved); `BGS-TRACE-147` (proved); `BGS-TRACE-148` (open) |
 | [Finite-cover rigidity removes every fixed rational normalizer correspondence](../mathematics/fixed-map/rational_correspondence_rigidity_20261202.md) | Consult proof and full ledger |
 | [Low-order raw reconnection coverage and the size of signed cancellations](../mathematics/fixed-map/raw_reconnection_coverage_and_signed_compensation.md) | Consult proof and full ledger |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
@@ -1770,7 +1770,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [From band-limited to Schwartz factorial correlations](../mathematics/trace-bridge/bandlimited_correlation_extension.md) | `BGS-TRACE-004` (proved) |
 | [Exact radial translation and a deliberately limited tail consequence](../mathematics/trace-bridge/bosonic_body_radial_translation.md) | Consult proof and full ledger |
 | [Contractive radial secular ratios and the full microscopic process](../mathematics/trace-bridge/bounded_radial_ratios.md) | `BGS-TRACE-090` (proved) |
-| [Точный закон всех положительных резольвентных источников и предел такого усреднения](../mathematics/trace-bridge/cauchy_positive_source_boundary.md) | `BGS-TRACE-105` (verification-pending) |
+| [Точный закон всех положительных резольвентных источников и предел такого усреднения](../mathematics/trace-bridge/cauchy_positive_source_boundary.md) | `BGS-TRACE-105` (proved) |
 | [Conditional disjoint synthesis with all low-switch off-charge fibers removed](../mathematics/trace-bridge/checksum_free_residual.md) | Consult proof and full ledger |
 | [Точная нормированная изотропия не закрывает связь часов с собственным базисом](../mathematics/trace-bridge/clock_basis_obstruction.md) | Consult proof and full ledger |
 | [Abel concentration and a Heisenberg-window boundary for clustered spectra](../mathematics/trace-bridge/clustered_abel_window_boundary.md) | `BGS-TRACE-006` (proved) |
@@ -1819,10 +1819,10 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Как occupation-стабилизатор переносит диагональ в линейные ранги](../mathematics/trace-bridge/occupation_rank_law.md) | Consult proof and full ledger |
 | [Какая диагональ сохраняется при больших временах](../mathematics/trace-bridge/orbit_reorganization.md) | Consult proof and full ledger |
 | [A quantitative route from parameter averages to the fixed-coupling BGS problem](../mathematics/trace-bridge/parameter_deaveraging.md) | `BGS-TRACE-087` (proved) |
-| [Точное соответствие с диагональным беспорядком Коши при S²=I](../mathematics/trace-bridge/phase_cayley_cauchy_transfer.md) | `BGS-TRACE-104` (verification-pending) |
+| [Точное соответствие с диагональным беспорядком Коши при S²=I](../mathematics/trace-bridge/phase_cayley_cauchy_transfer.md) | `BGS-TRACE-104` (proved) |
 | [Direct real-flow transport of absorbed scalar sources](../mathematics/trace-bridge/phase_channel_real_flow.md) | `BGS-TRACE-056` (proved) |
 | [Sharp variance contraction under diagonal phases](../mathematics/trace-bridge/phase_contraction.md) | `BGS-TRACE-068` (proved) |
-| [Circular-phase ensembles: feedback, trace laws and signed clusters](../mathematics/trace-bridge/phase_ensemble_continuation.md) | `BGS-TRACE-095` (conditional); `BGS-TRACE-096` (verification-pending); `BGS-TRACE-097` (conditional); `BGS-TRACE-098` (verification-pending); `BGS-TRACE-099` (verification-pending); `BGS-TRACE-100` (verification-pending) |
+| [Circular-phase ensembles: feedback, trace laws and signed clusters](../mathematics/trace-bridge/phase_ensemble_continuation.md) | `BGS-TRACE-095` (conditional); `BGS-TRACE-096` (proved); `BGS-TRACE-097` (conditional); `BGS-TRACE-098` (proved); `BGS-TRACE-099` (verification-pending); `BGS-TRACE-100` (verification-pending) |
 | [Полная классификация графов четырёхпортового связного кластера](../mathematics/trace-bridge/phase_extremal_graphs.md) | Consult proof and full ledger |
 | [Конечное множество примитивов при любом фиксированном дефекте](../mathematics/trace-bridge/phase_neutral_primitives.md) | `BGS-TRACE-101` (verification-pending) |
 | [Совместная сумма всех кластеров дефекта не выше двух](../mathematics/trace-bridge/phase_quartic_cluster_sum.md) | `BGS-TRACE-103` (verification-pending) |
@@ -1864,7 +1864,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Centered additive energy of the Cayley image](../mathematics/cayley-arithmetic/cayley_centered_energy.md) | Consult proof and full ledger |
 | [Global Cayley energy from the Corvaja--Zannier curve bound](../mathematics/cayley-arithmetic/cayley_curve_uniform.md) | `BGS-CAYLEY-004` (proved) |
 | [The Cayley difference discriminant: one canonical obstruction for all split-prime collisions](../mathematics/cayley-arithmetic/cayley_difference_discriminant.md) | Consult proof and full ledger |
-| [Direct additive-energy bound for the Cayley image of a subgroup](../mathematics/cayley-arithmetic/cayley_direct_energy.md) | `BGS-CAYLEY-003` (verification-pending) |
+| [Direct additive-energy bound for the Cayley image of a subgroup](../mathematics/cayley-arithmetic/cayley_direct_energy.md) | `BGS-CAYLEY-003` (proved) |
 | [Polynomial-scale Cayley energy via subgroup curves](../mathematics/cayley-arithmetic/cayley_energy_curve_bound.md) | Consult proof and full ledger |
 | [Almost-all exact Cayley baseline below the `theta=1/5` density threshold](../mathematics/cayley-arithmetic/cayley_exact_baseline_density.md) | Consult proof and full ledger |
 | [Dense-regime Cayley centered energy from mixed Weil cancellation](../mathematics/cayley-arithmetic/cayley_fourier_hybrid.md) | Consult proof and full ledger |
@@ -1958,8 +1958,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An exact tail symbol and phase regularization of smooth resonances](../mathematics/resonance-cohomology/phase_regularized_resonance.md) | Consult proof and full ledger |
 | [Quantitative one-mode transversality for the second resonance](../mathematics/resonance-cohomology/quantitative_resonance_transversality.md) | Consult proof and full ledger |
 | [Short recurrence traces force a microscopic second-correlation obstruction](../mathematics/resonance-cohomology/resonance_microscopic_obstruction.md) | Consult proof and full ledger |
-| [Abstract and status](../mathematics/resonance-cohomology/resonance_nondegeneracy_and_hessian.md) | `BGS-RES-022` (verification-pending); `BGS-RES-023` (proved) |
-| [One-mode regularization of the full hyperbolic resonance lattice](../mathematics/resonance-cohomology/resonance_riesz_regularization.md) | `BGS-RES-014` (conditional) |
+| [Abstract and status](../mathematics/resonance-cohomology/resonance_nondegeneracy_and_hessian.md) | `BGS-RES-022` (proved); `BGS-RES-023` (proved) |
+| [One-mode regularization of the full hyperbolic resonance lattice](../mathematics/resonance-cohomology/resonance_riesz_regularization.md) | `BGS-RES-014` (proved) |
 | [Weighted-Wiener stability of finite-Fourier resonance nondegeneracy](../mathematics/resonance-cohomology/resonance_wiener_stability.md) | `BGS-RES-019` (proved) |
 | [Temporal resonance hierarchy and spectral modules](../mathematics/resonance-cohomology/temporal_resonance_hierarchy.md) | Consult proof and full ledger |
 | [Two-window resonance crossover](../mathematics/resonance-cohomology/two_window_resonance_crossover.md) | `BGS-RES-015` (proved) |

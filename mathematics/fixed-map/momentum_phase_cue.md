@@ -1,7 +1,7 @@
 # Unitary short-time form factor for a momentum-phase cat map
 
 **Claim IDs:** `BGS-TRACE-140`, `BGS-TRACE-141`, `BGS-TRACE-142`.
-**Status:** project proof of `BGS-TRACE-140` and `BGS-TRACE-141`. `BGS-TRACE-142` is verification-pending: the rotation and reflection main terms are evaluated, and the non-injective Gaussian remainder is not bounded. Python and C++ recompute the exact Haar bucket sums on the odd primes \(5,7,11\) at times two and three. A Lean module decides the odd-symbol energy, the constants \(468\) and \(20\), and the residues \(27\bmod 5,7,11,13\). It does not sum the form factor. No external referee.
+**Status:** Project proofs for TRACE-140 through 142. Section 6a accounts for repeated positions. Python and C++ recompute the exact Haar bucket sums on the odd primes \(5,7,11\) at times two and three. A Lean module decides the odd-symbol energy, the constants \(468\) and \(20\), and the residues \(27\bmod 5,7,11,13\). It does not sum the form factor. No external referee.
 
 The comparison values \(2m\) and \(m\) are the short-time orthogonal and unitary counts of `BGS-TRACE-128`. The present note does not quote that error term: the expansion is rederived for a momentum-diagonal factor. `BGS-TRACE-005` and `BGS-BGS-001` remain **open**. This is not a theorem about the fixed kick at \(\tau=10^{-80}\).
 
@@ -47,7 +47,16 @@ Position conjugation reverses the momentum factor \(R\) if and only if \(\xi_j=\
 \]
 For each fixed \(k\) and \(m\ge 3\), the expectation tends to \(k!\,m^k\). The same row-wise argument applied blockwise leaves exactly the centraliser \(\mathbb Z_m\wr S_k\). If \(k\) is fixed and \(m\le c\log p/\log\log p\) with \(c<1/(2k)\), the ratio to \(k!\,m^k\) tends to \(1\).
 
-**Theorem 3 (Gaussian crossover, verification-pending).** Let \(v\ge 0\) and let \(g_j\), \(j\in\mathbb F_p\), be independent standard real Gaussians, independent of \(D\). Set \(\xi_j=\exp(i\sqrt{v}\,g_j)\), let \(E=\mathrm{diag}(\xi)\), and keep \(U=DRM\). The rotation, reflection and non-dihedral main terms are evaluated in Sections 3–5, where the inverse of \(A=I-\lambda C\) is used and therefore \(\lambda^t\not\equiv 1\) for \(1\le t\le m\). Theorems 1 and 2 do not use that inverse: their hypothesis is only \(\lambda\not\equiv -1\). The contribution of non-injective position words is not bounded here: the occupation count of Section 6 uses the Haar momentum constraint and does not apply to Gaussian weights. The limit \(m(1+e^{-vm})\) is therefore stated as verification-pending. Exact finite-\(p\) values approach it with a gap of about \(4/p\) at \(m=3\), \(v=0.4\). With \(\tau=m/p\) and \(\Lambda=vp\), the proposed limit is
+**Theorem 3 (momentum crossover).** Under the standing unit conditions
+take \(m\ge3\) fixed, \(\lambda\ne-1\), \(\lambda^m\ne1\) and iid
+unit momentum phases independent of the Haar position phases. With
+\(b=\mathbb E\xi_j\), uniformly in their law,
+\[
+\mathbb E|\mathrm{Tr}\,U^m|^2=m(1+|b|^{2m})+O_m(p^{-1}).
+\]
+For \(\xi_j=\exp(i\sqrt v g_j)\) with independent standard real
+Gaussians and \(v\ge0\), \(b=e^{-v/2}\).
+Exact finite-\(p\) values approach it with a gap of about \(4/p\) at \(m=3\), \(v=0.4\). With \(\tau=m/p\) and \(\Lambda=vp\), the proposed limit is
 \[
 m\bigl(1+e^{-vm}\bigr)=p\cdot\tau\bigl(1+e^{-\Lambda\tau}\bigr).
 \]
@@ -80,9 +89,9 @@ with \(\lvert\mu\rvert=1\) and \(\nu\in\mathbb F_p\). The identity \(\lvert G(a)
 A column phase \(e_p(\nu y^2)\) and the quadratic \(-\gamma j^2\) depend on a word only through \(\sum y_t^2\) and \(\sum j_t^2\). Inside a fixed occupation they are constant. For the Haar case they cancel in \(A(x)\overline{A(y)}\) whenever the occupations of the two words agree. For the Gaussian case they cancel on the stationary families of Section 4, where the square sums are proved equal. The global factor \(\mu\) has modulus one. Therefore, writing \(\Phi(x,s)=\sum_{t=0}^{m-1}s_t(x_t-\lambda x_{t+1})\),
 
 \[
-\mathbb E_D\lvert\operatorname{Tr}(DRM)^m\rvert^2
+\mathbb E_{D,\xi}\lvert\operatorname{Tr}(DRM)^m\rvert^2
 =p^{-2m}\sum_{x,y,\,s,r}
-W(s,r)\,e_p\bigl(\Phi(x,s)-\Phi(y,r)\bigr),
+W(s,r)\,e_p\bigl(\Phi(x,s)-\Phi(y,r)-\gamma(Q(s)-Q(r))\bigr),
 \]
 the sum being restricted to pairs of position words with the same occupation, and \(W\) the momentum weight. For Haar momentum phases, \(W=1\) when \(s\) and \(r\) have the same occupation and \(W=0\) otherwise. For the Gaussian weight,
 \[
@@ -126,11 +135,13 @@ For the Haar weight only occupation-matched momenta survive. A reflection does n
 
 On rotations, \(s\) is a coordinate permutation of \(r\), so \(Q(s)=Q(r)\) and every charge \(c_j\) vanishes. The Gaussian weight is \(1\). Summing over all position words and all momentum parameters gives \(p^{2m}\) pairs, and the quotient by \(p^{2m}\) is \(1\). The \(m\) rotations contribute \(m\), up to the symmetry overcount of Section 6.
 
-On a reflection, \(Q(s)=Q(r)\) as well, so the quadratic phase is identically \(1\). The parameter \(r\) runs through \(\mathbb F_p^m\). The coordinate functions of \(s=Lr\) are the rows of \(L\). Invertibility of \(L\) forces the rows to be pairwise distinct, so \(s_i-s_j\) is a nonzero linear form. No row is a standard basis vector. Indeed, under the hypothesis \(\lambda^t\not\equiv 1\) for \(1\le t\le m-1\), the entry
-\[
-(Le_j)_a=\frac{\lambda^{a-\alpha(j)}}{1-\lambda^m}\bigl(1-\lambda^{1-(\alpha(j+1)-\alpha(j))}\bigr)
-\]
-vanishes if and only if \(\alpha(j+1)=\alpha(j)+1\). If a row vanished at all but one column, the step \(\alpha(j+1)-\alpha(j)\) would equal \(1\) at all but one index. Summing the steps around the cycle forces the remaining step to be \(1\) as well, so \(\alpha\) would be a rotation. Reflections and non-dihedral permutations are not rotations, so every row has at least two nonzero entries. Consequently \(s_i-r_j\) is a nonzero linear form for every \(i,j\).
+On reflections the square sums agree. Invertibility makes the rows
+distinct. Moreover \(L=P_\alpha(A^T)^{-1}A\), so its rows up to
+permutation are cyclic shifts of one another. A basis row would make
+\(L=P_\sigma\). But \(AP_\sigma=P_\alpha A\) matches the two distinct
+nonzero coefficients \(1,-\lambda\) row by row. Hence
+\(\sigma(i)=\alpha(i)\) and \(\sigma(i-1)=\alpha(i)-1\), forcing a
+rotation. Thus each \(s_i-r_j\) is nonzero as a linear form.
 
 A nonzero linear form on \(\mathbb F_p^m\) vanishes on exactly \(p^{m-1}\) points. There are \(\binom{2m}{2}\) pairs among the \(2m\) coordinate forms. Off that union, all \(2m\) values are distinct, every charge is \(\pm 1\), and
 \[
@@ -149,11 +160,18 @@ for \(a\neq 0\). Hence
 \Bigl\lvert\sum_{q\in\mathbb F_p^m}e_p\bigl(Q(Lq)-Q(q)\bigr)\Bigr\rvert=p^{m-r/2}\le p^{m-1/2}.
 \]
 
-The Gaussian weight equals \(e^{-vm}\) off the collision union of Section 4, and the same row argument shows that no coordinate is forced into collision: otherwise a row of \(L\) would be a basis vector, which Section 4 excludes for non-rotations, or two rows would coincide, which invertibility excludes. The symmetric difference between the weighted sum and \(e^{-vm}\) times the pure quadratic sum is supported on at most \(\binom{2m}{2}p^{m-1}\) points. Dividing by \(p^m\), the contribution of one non-dihedral \(\alpha\) is at most
-\[
-p^{-1/2}+\frac{m(2m-1)}{p}.
-\]
-At most \(m!\) permutations \(\alpha\) exist. Only \(\lambda\not\equiv-1\) is used for Theorems 1 and 2. The condition \(\lambda^t\not\equiv 1\) for \(1\le t\le m\) is used in Sections 3–5, for the Gaussian main terms of Theorem 3, because those sections invert \(A\).
+In fact the rank is at least two. Conjugating \(LL^T-I\) by
+congruence with \(A\) gives \(P_\alpha AA^TP_\alpha^T-AA^T\),
+symmetric with zero diagonal and a changed edge, hence a nonsingular
+two-by-two principal minor. Also \(L^TL-I\) is similar to \(LL^T-I\).
+The normalized pure sum with coefficient \(-\gamma\ne0\) is bounded by
+\(1/p\). Group identical linear forms first. Off at most
+\(\binom{2m}{2}\) proper coincidence hyperplanes their equality pattern
+is constant. Independence makes the weight constant there, of modulus
+at most one. Replacing it by that constant costs at most
+\(2\binom{2m}{2}/p\). This handles forced coincidences as well.
+On reflections the constant is \(|b|^{2m}\) by Section 4. On rotations
+the weight is one.
 
 ## 6. The Haar count
 
@@ -182,7 +200,30 @@ Since \(m-mP/p^m\le m^2(m-1)/(2p)\), this implies the bound of Theorem 1 for eve
 
 For Theorem 2 the same argument applies to \(k\) blocks, with \(A\) block diagonal. The centraliser of \(k\) disjoint \(m\)-cycles is the wreath product \(\mathbb Z_m\wr S_k\), of order \(k!\,m^k\). The constant \(\bigl((km)!\bigr)^2\bigl(1+2km(km-1)\bigr)/p\) follows in the same way. Stirling’s bound \(m!\le m^m\) gives the windows \(c<1/2\) and \(c<1/(2k)\).
 
-For the Gaussian weight the momentum sum is not restricted to occupation-matched pairs, so the count of this section does not bound non-injective position words. That is the gap recorded in Theorem 3. The rotation and reflection main terms of Sections 3 and 4, and the non-dihedral quadratic sums of Section 5, are not that missing estimate.
+## 6a. Position stabilizers for arbitrary iid momentum phases
+
+Write \(B=RM\), \(a(x)=\prod_t B_{x_t,x_{t+1}}\). After position
+averaging, sum over all rearrangements \(x\circ\rho\) with weight
+\(1/|\mathrm{Stab}(x)|\). Replacing this weight by one gives precisely
+the unrestricted permutation sum by character orthogonality in \(x\).
+Estimate its cost before expanding the momentum sums.
+Each entry has mean \(bM_{uv}\) of modulus at most \(p^{-1/2}\)
+and centered part \(p^{-1}\sum_j z_j(\xi_j-b)\) for deterministic
+unit coefficients. In the absolute moment of order \(2m\), any
+singleton label kills its term by independence, including a conjugated
+singleton. At most \(p^m m^{2m}\) words remain by choosing an ordered
+list of \(m\) labels with repetitions and one slot per position.
+Every summand before normalization has modulus at most \(2^{2m}\).
+Minkowski gives \(\|B_{uv}\|_{2m}\le(1+2m)p^{-1/2}\).
+Hölder for all \(2m\) factors bounds each expected product by
+\((1+2m)^{2m}p^{-m}\), without independence between entries.
+At most \(\binom m2 p^{m-1}\) position words have a collision.
+Combining with the three permutation estimates gives
+\[
+\left|\mathbb E|\mathrm{Tr}\,U^m|^2-m(1+|b|^{2m})\right|
+\le\frac{m!}{p}\left[\binom m2(1+2m)^{2m}+1+2\binom{2m}2\right].
+\]
+This estimate concerns fixed powers only.
 
 ## 7. Where the diagonal antiunitary fails
 

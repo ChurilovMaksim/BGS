@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1589 registered claims: 1497 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1589 registered claims: 1507 proved, 15 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1079,7 +1079,7 @@ boundaries and closure conditions, is the generated
 |---|---|---|
 | `BGS-CAYLEY-001` | **PROVED** | Pair-key and fourth-moment reduction |
 | `BGS-CAYLEY-002` | **PROVED** | Cayley additive-energy reduction |
-| `BGS-CAYLEY-003` | **VERIFICATION-PENDING** | Direct K^(8/3) Cayley energy bound in the explicit subgroup-size range |
+| `BGS-CAYLEY-003` | **PROVED** | Direct K^(8/3) Cayley energy bound in the explicit subgroup-size range |
 | `BGS-CAYLEY-004` | **PROVED** | Uniform subgroup-curve Cayley energy bound |
 | `BGS-CAYLEY-005` | **OPEN** | Sharp centered pointwise Cayley energy target |
 | `BGS-CAYLEY-006` | **PROVED** | Pointwise sparse and density Gaussian limits of the full Cayley-Jacobi trace |
@@ -1212,7 +1212,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RES-011` | **PROVED** | Complete finite-symbol high-lag criterion |
 | `BGS-RES-012` | **PROVED** | Cyclic module and variance at every time in the finite quantum module |
 | `BGS-RES-013` | **PROVED** | Balanced-phase completion and even-order phase-rank transition |
-| `BGS-RES-014` | **CONDITIONAL** | Full Riesz criterion for the two-variable resonance lattice |
+| `BGS-RES-014` | **PROVED** | Full Riesz criterion for the two-variable resonance lattice |
 | `BGS-RES-015` | **PROVED** | Two-window phase crossover: rectangular Gram lower edge |
 | `BGS-RES-016` | **PROVED** | Sharp multiradius and concentric-sphere polynomial rigidity |
 | `BGS-RES-017` | **PROVED** | Balanced phase and quantum controllability for odd N |
@@ -1220,7 +1220,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RES-019` | **PROVED** | Explicit weighted-Wiener stability of the isolated resonance mode |
 | `BGS-RES-020` | **PROVED** | Generic weighted-Wiener nondegeneracy |
 | `BGS-RES-021` | **PROVED** | Analytic rigidity of zero resonance mechanisms |
-| `BGS-RES-022` | **VERIFICATION-PENDING** | Radius-eight resonance nondegeneracy (ND.3) |
+| `BGS-RES-022` | **PROVED** | Radius-eight resonance nondegeneracy (ND.3) |
 | `BGS-RES-023` | **PROVED** | Constructive margin for the radius-eight certificate (ND.10): explicit constant pi^2/41472 * 2^(-2^715) |
 
 ### RET family (4 claims)
@@ -1308,16 +1308,16 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-093` | **PROVED** | Flat equal-edge Gaussian comparison, exact Heisenberg exponential rate and Wick collision mean |
 | `BGS-TRACE-094` | **PROVED** | Heisenberg Wick collision Poisson law, exact flat ratio and geometric vertex occupations |
 | `BGS-TRACE-095` | **CONDITIONAL** | Dimension-uniform deep feedback Gaussian limit |
-| `BGS-TRACE-096` | **VERIFICATION-PENDING** | Exact transmission spectral averaging and bounded eigenvector ratio criterion |
+| `BGS-TRACE-096` | **PROVED** | Exact transmission spectral averaging and bounded eigenvector ratio criterion |
 | `BGS-TRACE-097` | **CONDITIONAL** | Conditional full positive Heisenberg path-current limit |
-| `BGS-TRACE-098` | **VERIFICATION-PENDING** | Complete fixed-trace law and secular hierarchy for the symplectic phase ensemble |
+| `BGS-TRACE-098` | **PROVED** | Complete fixed-trace law and secular hierarchy for the symplectic phase ensemble |
 | `BGS-TRACE-099` | **VERIFICATION-PENDING** | Polynomial trace windows in the auxiliary bilinear phase ensembles |
 | `BGS-TRACE-100` | **VERIFICATION-PENDING** | Exact signed phase expansion and first two stable coefficient cancellations |
 | `BGS-TRACE-101` | **VERIFICATION-PENDING** | Neutral peeling and finite primitive schemes at every fixed defect |
 | `BGS-TRACE-102` | **VERIFICATION-PENDING** | Complete second-defect sector and full four-port open zero |
 | `BGS-TRACE-103` | **VERIFICATION-PENDING** | All local-defect-one-or-two clusters: quartic exponential resummation |
-| `BGS-TRACE-104` | **VERIFICATION-PENDING** | Local Cayley comparison with diagonal Cauchy disorder for an involution |
-| `BGS-TRACE-105` | **VERIFICATION-PENDING** | Positive Cauchy projection self-duality with maximal matrix-law separation |
+| `BGS-TRACE-104` | **PROVED** | Local Cayley comparison with diagonal Cauchy disorder for an involution |
+| `BGS-TRACE-105` | **PROVED** | Positive Cauchy projection self-duality with maximal matrix-law separation |
 | `BGS-TRACE-106` | **PROVED** | Uniform physical-kick trace decay, positive-square exponent 1/9 and scalar-distance limit |
 | `BGS-TRACE-107` | **PROVED** | Physical polynomial approximation at every fixed factorial order and exact Pell alias threshold |
 | `BGS-TRACE-108` | **PROVED** | Quartic diagonal coordinate return with explicit fixed-coupling remainder |
@@ -1352,18 +1352,18 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-137` | **OPEN** | Exponential revival law at odd order for generic dimensions (conjecture) |
 | `BGS-TRACE-140` | **PROVED** | Unitary short-time form factor for Haar momentum phases |
 | `BGS-TRACE-141` | **PROVED** | Unitary moment hierarchy for Haar momentum phases |
-| `BGS-TRACE-142` | **VERIFICATION-PENDING** | Gaussian momentum-phase crossover from 2m to m |
+| `BGS-TRACE-142` | **PROVED** | Gaussian momentum-phase crossover from 2m to m |
 | `BGS-TRACE-143` | **PROVED** | Haar diagonal-phase cat map equals the random-phase DFT star graph |
 | `BGS-TRACE-144` | **PROVED** | Exact Gauss-sum and partition-lattice formula for the Haar diagonal-phase form factor |
 | `BGS-TRACE-145` | **PROVED** | Complete classification of the first off-diagonal pairs: 2-opt, swap and figure-eight |
 | `BGS-TRACE-146` | **PROVED** | Exact tau^2 coefficient of the Haar diagonal-phase cat-map form factor at fixed time |
-| `BGS-TRACE-147` | **VERIFICATION-PENDING** | Computer-assisted exact expansions to m=12 and the fixed-m tau^3 deviation from COE |
+| `BGS-TRACE-147` | **PROVED** | Computer-assisted exact expansions to m=12 and the fixed-m tau^3 deviation from COE |
 | `BGS-TRACE-148` | **OPEN** | Scaling-limit conjecture for the Haar diagonal-phase cat-map form factor |
 | `BGS-TRACE-149` | **PROVED** | Band-limited random kick: exact trace bridge E\|Tr U^m\|^2 = Psi_m(t_N) |
 | `BGS-TRACE-150` | **PROVED** | Band-limited random kick: 1/N expansion and residue period g'_m |
 | `BGS-TRACE-151` | **PROVED** | Band-limited random kick: orbit-pair formula and Gauss-weight support |
 | `BGS-TRACE-152` | **PROVED** | Band-limited random kick: strong-kick limit B_m^sym at every residue under P_K-separation |
-| `BGS-TRACE-153` | **VERIFICATION-PENDING** | Band-limited random kick: computer-assisted instances m=3..7 (B^sym values, Gamma-separation, K=1 collisions) |
+| `BGS-TRACE-153` | **PROVED** | Band-limited random kick: computer-assisted instances m=3..7 (B^sym values, Gamma-separation, K=1 collisions) |
 | `BGS-TRACE-154` | **PROVED** | B_m^sym < 2m for every odd m |
 | `BGS-TRACE-155` | **OPEN** | B_m^sym < 2m for even m beyond the computed range |
 | `BGS-TRACE-156` | **PROVED** | P_K separates point multisets for K containing {1..m}; half-turn collisions for odd K at even m |
@@ -1530,7 +1530,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-317` | **PROVED** | Line N17b level bookkeeping [P]: W'_m = NR part + phi^-1 sum Dev_d(rho) (BGS-TRACE-213), NR >= -RMT >= -4m, level floor -(h_p/d) S_rho, inclusion m0 = 15 |
 | `BGS-TRACE-318` | **PROVED** | Line N18b/N19b gas vs Robin crossover [P-arith], an arithmetic implication: under the idealisation tails = Y = X_cross = eps = 0 and n/h_p := 1, the gas lower bound exceeds the Robin bound on inherited levels for all p >= 1386 at the core value delta = 5.14476e-7 (BGS-TRACE-307) and, for the INPUT value delta = 2.470e-6, for all p >= 1390; first prime 1399 |
 | `BGS-TRACE-319` | **PROVED** | Line N14b/N18b Lemma 1 (sublattice separation) [P]: for squarefree d with split prime factors, delta-close pairs of the conductor-d components H_d separate after n_* steps, with delta0 = 1/(4 sqrt2 (lambda+1)) = 0.025888 and constant C = 16 lambda^2 delta^2 h^2 lambda^{-p} |
-| `BGS-TRACE-320` | **VERIFICATION-PENDING** | Line N14b Lemma 2 (subgroup C', c_B = 0.7375) [P-sketch, asymptotic, constants ignored], covering iso parts d <= 1.588^p; p = 31 covered (H5, not P) |
+| `BGS-TRACE-320` | **VERIFICATION-PENDING** | Line N14b Lemma 2 (subgroup C', 0.7375 < c_B < 0.7376) [P-sketch, asymptotic, constants ignored], covering iso parts d <= 1.588^p; p = 31 covered (H5, not P) |
 | `BGS-TRACE-321` | **PROVED** | Line N15 [CA-fp]: A_bad finite part j <= 12 = 2.031569e-6 at g0 = 4 (c3 radii) and short types sum \|w\| = 9.970e-7 (173 rows incl. alpha = 4) |
 | `BGS-TRACE-322` | **PROVED** | Line N16 [CA-fp]+[P-sketch]: delta_true(G <= 15) <= 2.470e-6 (vector-chain conversion per window, E/\|r\| ~ 1.7e-3) |
 | `BGS-TRACE-323` | **PROVED** | Line N15 [CA-fp]: SVD-free step-norm table for \|t\| > 1/256, max 2.91656 |

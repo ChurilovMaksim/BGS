@@ -75,12 +75,10 @@ Both functions are continuous, nonnegative and even. For example,
 $\sum_{a,j}|\xi(v_a)|\lambda^j|\widehat g(A^jv_a)|
 \le\|\xi\|M_1(g)$; the stable estimate is analogous.
 
-The following tail-symbol and full-lattice Riesz conclusions (BGS-RES-014)
-are conditional on the four-atom gap argument below, which has not been
-independently verified. The norm bound for the synthesis operator above
-does not rely on that argument.
+For a fixed finite Fourier truncation we first separate the output
+labels. No threshold uniform over truncations is needed.
 
-\begin{theorem}[Two-variable tail symbol under gap splitting]\label{thm:two-variable-tail}
+\begin{theorem}[Two-variable tail symbol]\label{thm:two-variable-tail}
 With $T$ denoting the Toeplitz operator on positive lag indices,
 \[
  G_g(\omega)=T(F_g(\omega,\cdot))+K_g(\omega),\qquad
@@ -92,8 +90,15 @@ $\omega$. It is trace class for finite Fourier polynomials.
 \begin{proof}
 For finite support, sufficiently large pair gaps have unique ordered orbit
 labels $(a,b,k)$ for $v_a+A^kv_b$. This rests on the following gap lemma.
-Identify integer vectors with a fixed fractional lattice $\mathcal L$ in
-the real quadratic field of $\mu$, preserved by the unit $\mu$; write
+Choose the representatives in opposite pairs. Fix any nonzero integral
+vector $w$. The columns $w,Aw$ are independent since $A$ has no rational
+eigenline. Write $v=xw+yAw$ and set $\beta(v)=x+y\mu$. This is injective
+over $\mathbb Q$, and Cayley--Hamilton gives
+$\beta(Av)=\mu\beta(v)$. For $D=|\det(w,Aw)|$ the image
+$\mathcal L$ of the integral lattice lies in
+$D^{-1}\mathbb Z[\mu]$ and is preserved in both directions. Its nonzero
+elements have absolute field norm at least $D^{-2}$, since $D\beta(v)$
+is an algebraic integer. Write
 $\sigma,\sigma'$ for the two embeddings, so $|\sigma(\mu)|=\lambda$ and
 $|\sigma'(\mu)|=\lambda^{-1}$. Bound both embeddings of the finite
 representative set by $M$ and the absolute norm of a nonzero element of
@@ -128,9 +133,10 @@ Splitting at such a gap, an end gap would isolate a singleton, which
 cannot vanish; hence the pieces have two atoms each. (Within a pair the
 lower atom precedes the upper one, so a mixed low piece consists of the
 two lower atoms.) If one piece were a whole pair, its vanishing would
-identify two distinct oriented orbits, or one orbit at a positive
-self-shift; both are excluded, since each orbit has a unique
-representative and the hyperbolic $A$ has no periodic nonzero vector.
+give $v_a=A^k(-v_b)$ or the analogous primed relation. As $-v_b$
+is itself the chosen representative of its oriented orbit, uniqueness
+would give $v_a=-v_b$ and then a nonzero periodic vector at positive
+lag, which is impossible.
 Thus the low piece gives $\beta_a=\mu^t\beta_{a'}$, forcing $a=a'$ and
 $t=0$, and the high piece gives $\mu^k\beta_b=\mu^{k'}\beta_{b'}$,
 forcing $b=b'$ and $k=k'$ by the same argument.
@@ -160,7 +166,7 @@ convergence of the symbols on the two-torus. Compact operators are
 norm-closed, proving the assertion and continuity of the remainder.
 \end{proof}
 
-\begin{theorem}[Full Riesz criterion under gap splitting]\label{thm:full-riesz}
+\begin{theorem}[Full Riesz criterion]\label{thm:full-riesz}
 There are $R$ and $c>0$ such that every finite array supported on $r>R$ obeys
 \begin{align*}
  c\sum_{r,l}|x_{r,l}|^2
@@ -182,8 +188,7 @@ If the edge is zero, localization near the minimizing $\omega$ by a long
 trigonometric polynomial rules out a positive uniform lower bound.
 \end{proof}
 
-The following consequences for the full lattice remain conditional on
-the same argument. They do not follow from the separately proved
+The following consequences use the full criterion. They do not follow from the separately proved
 open-dense positivity of $\Gamma_A$ (BGS-RES-020), which concerns a less
 restrictive spectral criterion.
 

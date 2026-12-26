@@ -32,8 +32,8 @@ X_m = D_m H_m^{-1} ∈ Z^{m×m}. Γ = dihedral group of order 2m acting on index
 | D1 | For every odd N with gcd(N, D_m) = 1 and every θ: Tr U^m = Tr M_N^m·Σ_n Ĝ_θ(n) e(t_N·2nᵀX_m n), t_N = (D_m^{-1} mod N)/N, \|Tr M_N^m\| = 1; hence E_θ\|Tr U^m\|² = Ψ_m(t_N) with Ψ_m C^∞, even, 1-periodic and independent of N. This is Line B Thm 1 applied for each θ (Boasman–Keating mechanism). | [P] | proved |
 | D2 | t_N = t* + 1/(ND_m), t* = −N̄/D_m; E = Ψ_m(t*) + c₁/N + O_{m,𝒦,a,η}(N^{-2}), c₁ = Ψ'_m(t*)/D_m. Ψ_m(t*) depends only on ±N mod g'_m, g'_m = D_m/gcd(D_m, 2X_ii, 4X_ij) (an upper bound on the period). The O(N^{-2}) constant is **not uniform in η or K**. | [P] | proved |
 | D3 | Orbit-pair formula over Fix_m = {ξ ∈ (R/Z)^m : H_mξ ∈ Z^m} (period-m solutions of q_{j+1}+q_{j−1} = 6q_j mod 1): Ψ_m(s/D) = Σ_{ξ,ξ'} φ̂_s(ξ) conj φ̂_s(ξ') Π_k ω_k(η(S_k(ξ)−S_k(ξ'))). \|φ̂_s\|² ∈ {0, \|V[4]\|/D_m} with s-independent support. | [P] | proved |
-| D4 | If P_𝒦 separates Γ-classes on the support, lim_{η→∞}Ψ_m(t*) = B_m^sym for every residue. B_m^sym < 2m for every odd m [P]; for even m only by enumeration (m ≤ 9). Values m = 3..7 exact rationals. | implication [P]; instances [CA] | proved / verification-pending; even m open |
-| D5 | (a) 𝒦 ⊇ {1..m} separates point multisets [P]; multiset ⇒ Γ-class checked exactly for m ≤ 7 [CA]. (b) half-turn invariant orbits collide for odd 𝒦 at even m [P]. (c) K = 1 separates on the support for m = 3, 5, 7 (gaps 0.753, 1.936e-3, 3.685e-5); collisions at m = 4, 6; {1,2} separates for m ≤ 7 [CA]. | [P]/[CA] | proved / verification-pending |
+| D4 | If P_𝒦 separates Γ-classes on the support, lim_{η→∞}Ψ_m(t*) = B_m^sym for every residue. B_m^sym < 2m for every odd m [P]; for even m only by enumeration (m ≤ 9). Values m = 3..7 exact rationals. | implication [P]; instances [CA] | proved / computer-assisted within scope; even m open |
+| D5 | (a) 𝒦 ⊇ {1..m} separates point multisets [P]; multiset ⇒ Γ-class checked exactly for m ≤ 7 [CA]. (b) half-turn invariant orbits collide for odd 𝒦 at even m [P]. (c) K = 1 separates on the support for m = 3, 5, 7 (gaps 0.753, 1.936e-3, 3.685e-5); collisions at m = 4, 6; {1,2} separates for m ≤ 7 [CA]. | [P]/[CA] | proved / computer-assisted within scope |
 | D6 | (a) The Γ-diagonal part of c₁ vanishes [P]. (b) G ensemble, Γ-separating 𝒦: \|c₁\| ≤ C_m η⁴ e^{−a_min²η²δ²/4} → 0 [P, conditional on separation]. J0 ensemble: c₁ grows numerically (≈ η^{1.5} at m = 3, K = 1) [N]. c₁ is odd under N ↦ −N (mod g'_m), so it is not −2m² uniformly in N [P]. | [P]/[N] | (a) proved; (b) conditional; J0 open |
 | D7 | Full band K = (N−1)/2, a_k ≡ a, prime p > 4^m: \|E − E_LineC(p,m)\| ≤ p^m e^{−η²a²p/4} (G), ≤ p^m e^{−βη²a²p} (J0); with BGS-TRACE-146: E = 2m − 2m²/p + O_m(p^{-3/2}) for m ≥ 5. | [P] | proved (transfer from TRACE-146) |
 | D7' | K = κN, 0 < κ < ½ | [P-sketch] | open |
@@ -209,7 +209,7 @@ of Fix_m, by the referee, and in floating point by us (`logs/structure.log`) [CA
 each (2 and 26 Γ-classes, all half-turn-invariant with S₁ = 0, exactly the Lean lists; 60-digit check,
 `logs/collisions.log`). 𝒦 = {1,2} separates for m ≤ 7.
 **Residue dependence of the limit.** Non-separation is **necessary, not sufficient**, for residue dependence of
-lim_{η→∞}Ψ_m: m = 6, K = 1 gives Ψ_∞ ∈ {10.705923, 11.165914} (residue dependent), while m = 4, K = 1 is
+lim_{η→∞}Ψ_m: m = 6, K = 1 gives Ψ_∞ ∈ (53586 ± 504 sqrt(5))/4900 (residue dependent), while m = 4, K = 1 is
 non-separating yet Ψ_∞ = 4.861111 at all 16 residues (< B_4^sym). (v1's "exactly when 𝒦 fails to separate" is withdrawn.)
 
 **Approach to the limit [N]** (`logs/regime1_tables_m{3..7}.log`, `logs/eta_threshold.log`; a_k = 1, grid
@@ -416,7 +416,7 @@ art; they are not registered dependency ids.
 | TRACE-150 | D2 expansion and period bound g'_m (fixed (m,𝒦,a,η); non-uniform in η, K) | proved |
 | TRACE-151 | D3 orbit-pair formula and support structure | proved |
 | TRACE-152 | D4 implication: Γ-separation ⇒ lim_{η→∞}Ψ_m = B_m^sym at every residue | proved |
-| TRACE-153 | D4 instances m = 3..7 (exact B^sym values; separation for {1,2}, {1..m}); D5(a) Γ-part for m ≤ 7; D5(c) | verification-pending (computer-assisted) |
+| TRACE-153 | D4 instances m = 3..7 (exact B^sym values; separation for {1,2}, {1..m}); D5(a) Γ-part for m ≤ 7; D5(c) | proved (computer-assisted) |
 | TRACE-154 | B_m^sym < 2m for every odd m | proved |
 | TRACE-155 | B_m^sym < 2m for even m beyond the computed range (m ≤ 9 enumerated) | open |
 | TRACE-156 | D5(a) multiset separation (Newton); D5(b) half-turn collisions | proved |
@@ -484,7 +484,7 @@ Referee replay (copied unchanged into the packet under `referee_replay/`): `core
 **BGS-TRACE-152 — Band-limited random kick: strong-kick limit B_m^sym at every residue under P_K-separation** (state: `proved`; ANALYTIC PROOF + INDEPENDENT REFEREE AUDIT). If a_k != 0 for k in K and P_K(xi) = (S_k(xi))_{k in K} separates dihedral (Gamma) classes on the support, then lim_{eta->inf} Psi_m(t*) = B_m^sym = D_eff^{-1} sum_{supp}|Gamma xi| for every residue. Iterated limit (N -> infinity first). Quenched-ensemble analogue of Line B Theorem 4. At finite eta Psi_m(t*) is residue dependent and takes values in a range containing 2m; the COE value 2m is not obtained at any fixed m. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
 
 <a id="claim-153"></a>
-**BGS-TRACE-153 — Band-limited random kick: computer-assisted instances m=3..7 (B^sym values, Gamma-separation, K=1 collisions)** (state: `verification-pending`; COMPUTER-ASSISTED (exact integer and 60-digit checks) + INDEPENDENT REFEREE REPLAY; pending: deposit of a second independent exact replay as verifier of record). B_m^sym = 235/49, 61/12, 15801/1681, 27417/2450, 788019/57121 (m=3..7). Multiset => Gamma-class on Fix_m checked exactly for m <= 7, so K = {1..m} and K = {1,2} separate Gamma-classes for m <= 7. K = {1}: separates on the support for m = 3, 5, 7 (gaps 0.753, 1.936e-3, 3.685e-5); m = 4 and 6 have one collision group each (2 and 26 Gamma-classes, half-turn invariant; listed sequences Lean-certified as orbits, support/distinctness/completeness checked in Python). Non-separation is necessary, not sufficient, for residue dependence of the limit (m=4, K=1: 4.861111 at all residues; m=6, K=1: {10.705923, 11.165914}). eta-threshold tables are N -> infinity values only. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
+**BGS-TRACE-153 — Band-limited random kick: computer-assisted instances m=3..7 (B^sym values, Gamma-separation, K=1 collisions)** (state: `proved`; COMPUTER-ASSISTED (exact integer and 60-digit checks) + INDEPENDENT REFEREE REPLAY; second exact replay completed on 26 December). B_m^sym = 235/49, 61/12, 15801/1681, 27417/2450, 788019/57121 (m=3..7). Multiset => Gamma-class on Fix_m checked exactly for m <= 7, so K = {1..m} and K = {1,2} separate Gamma-classes for m <= 7. K = {1}: separates on the support for m = 3, 5, 7 (gaps 0.753, 1.936e-3, 3.685e-5); m = 4 and 6 have one collision group each (2 and 26 Gamma-classes, half-turn invariant; listed sequences Lean-certified as orbits, support/distinctness/completeness checked in Python). Non-separation is necessary, not sufficient, for residue dependence of the limit (m=4, K=1: 175/36 at all residues; m=6, K=1: (53586 ± 504 sqrt(5))/4900). eta-threshold tables are N -> infinity values only. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
 
 <a id="claim-154"></a>
 **BGS-TRACE-154 — B_m^sym < 2m for every odd m** (state: `proved`; ANALYTIC PROOF (referee argument) + EXACT VALUES m <= 9). For odd m, D_eff = a_m^2 with a_m odd, so the Gamma-invariant support has odd size; the reversal involution has a fixed point xi_0 with |Gamma xi_0| <= m, hence 2m - B_m^sym >= m/D_eff > 0. Same argument whenever 2m does not divide D_eff (e.g. m = 6). Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
@@ -512,3 +512,25 @@ Referee replay (copied unchanged into the packet under `referee_replay/`): `core
 
 <a id="claim-162"></a>
 **BGS-TRACE-162 — Crossover conjecture: R-scaling of the band-limited deviation and the mode threshold** (state: `open`; OPEN / CONJECTURE (NUMERICAL DIAGNOSTICS ONLY)). Conjecture: with R = pi eta (sum k^2 a_k^2)^{1/2}/p fixed, lim_p E = 2m + F_m(R), F_m(R) -> 0 as R -> infinity; Line C's -2m^2/p needs R -> infinity. Numerics (J0, eta a = 2, Monte Carlo, p = 101, 211, 401): collapse at p = 211 and 401 only; deviations below MC error for R >~ 1.6 (K ~ 12, 20, 31). Caveats: two primes; R derived from the G weight but tested on J0 data; K_* ~ p^{2/3} only restates fixed R; R_* depends on the MC precision. Line C's chi^2/dof ~ 967 for its 7-mode kick is consistent with an effectively single-mode regime (K_eff = 1.04, R = 0.39); numerical record, not derived from fixed-m results. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
+
+## Exact collision check (26 December)
+
+[The recurrence replay](../../computations/verification/replay_line_d_cyclotomic.py)
+enumerates a point from two initial residues modulo the exponent d.
+The count equals the determinant. Reduction of a primitive d-th root
+to a root of exact order d in a prime field certifies inequality of
+cyclotomic integers whenever their images differ. The only repeated
+first-frequency buckets on the support have sizes 2 and 26. Each sum
+there vanishes exactly by antipodal pairing.
+
+For two numerator vectors \(w=w_0+4y\bmod d\) in such a bucket, put
+\(h=Hy/d\). In D3 translate the summation variable by \(u h\), with
+\(us=1\bmod d\). The linear term cancels the change of character and
+the relative phase exponent modulo d is \(u h\cdot(2y-w)\).
+The replay checks independence of the lift and reduces every
+off-diagonal polynomial modulo the cyclotomic polynomial. At m=4
+the correction is \(-16/72\) for all 32 units. At m=6, use
+\(2\cos(2\pi/5)=(\sqrt5-1)/2\) and
+\(\zeta^{112}-\zeta^{168}=2\cos(2\pi/5)\) for
+\(\zeta=\exp(2\pi i/560)\). The two limits are
+\((53586\pm504\sqrt5)/4900\), each attained 96 times.

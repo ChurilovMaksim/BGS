@@ -116,39 +116,29 @@ At `t=0`, central symmetry gives exactly
 r(0)=|A|=K-1.
 ```
 
-At `t=-2` we only need the trivial bound
+At \(t=-2\), simultaneous negation gives \(r(-2)=r(2)\).
+The polynomial at \(2\) is linear, of bidegree \((1,1)\), with
+nonzero constant term and nonconstant restriction to the first axis.
+Setting either input to 1 forces the other input to be 1. Thus the
+enlarged square contains exactly one additional point on each fiber.
+For every nonzero t we have \(r(t)\le32K^{2/3}-1\).
 
-```text
-r(-2)<=|A|=K-1,
-```
+## Uniform direct Cayley-energy bound
 
-because for each first coordinate the sum determines the second coordinate
-uniquely.  No unproved subgroup-intersection estimate is used here.
-
-## Theorem: uniform direct Cayley-energy bound
-
-Assume (2).  Then
-
-```text
-E_+(A)
- = r(0)^2+r(-2)^2+sum_{t notin {0,-2}} r(t)^2
- <= 2(K-1)^2
-    + (max_{t notin {0,-2}} r(t))
-      sum_{t notin {0,-2}} r(t).
-```
-
-Since `sum_t r(t)=|A|^2=(K-1)^2`, (3) gives
-
-```text
-E_+(A) <= 2(K-1)^2 + 32 K^(2/3)(K-1)^2
-        < 34 K^(8/3).                            (4)
-```
+Set \(n=K-1\). Nonzero fibers have mass \(n^2-n\). Hence
+\[
+E_+(A)\le n^2+(32K^{2/3}-1)(n^2-n)
+=32K^{2/3}(n^2-n)+n<32K^{8/3}. \tag{4}
+\]
+The summation inequality is formalized in
+[Lean](../../formalization/Bgs/HistoricalProofKernels.lean) as
+`cayley_energy`.
 
 Consequently the mixed collision distribution from
 `cayley_additive_energy.md` satisfies
 
 ```text
-sum_t C_H(t)^2 = E_+(A)-|A|^2 < 34 K^(8/3).     (5)
+sum_t C_H(t)^2 = E_+(A)-|A|^2 < 32 K^(8/3).     (5)
 ```
 
 This holds for **every** prime `p` and subgroup `H` satisfying (2), including
@@ -171,7 +161,7 @@ the mean,
 ```text
 Var_{t!=0} M(t)
  <= 4(p-2)^2/(p-1) * sum_{t!=0} C_H(t)^2
- < 136 p K^(8/3)                               (6)
+ < 128 p K^(8/3)                               (6)
 ```
 
 for odd `p`.  Thus the direct theorem gives a genuine polynomial-scale mixed

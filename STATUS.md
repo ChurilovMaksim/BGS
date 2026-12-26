@@ -18,9 +18,9 @@ Registry schema `bgs-claims-v1`; registry updated
 
 | Registered state | Claims |
 |---|---:|
-| proved | 1497 |
-| verification-pending | 24 |
-| conditional | 25 |
+| proved | 1507 |
+| verification-pending | 15 |
+| conditional | 24 |
 | open | 42 |
 | refuted | 1 |
 | **Total** | **1589** |
@@ -34,7 +34,7 @@ external refereeing. The complete per-claim surface is the generated
 | Family | proved | verification-pending | conditional | open | refuted | Total |
 |---|---:|---:|---:|---:|---:|---:|
 | BGS | 0 | 0 | 0 | 1 | 0 | 1 |
-| CAYLEY | 9 | 1 | 0 | 1 | 0 | 11 |
+| CAYLEY | 10 | 0 | 0 | 1 | 0 | 11 |
 | CUE | 2 | 0 | 0 | 0 | 0 | 2 |
 | FLOW | 25 | 0 | 0 | 0 | 0 | 25 |
 | FM | 36 | 0 | 2 | 0 | 0 | 38 |
@@ -42,10 +42,10 @@ external refereeing. The complete per-claim surface is the generated
 | FUP | 1 | 0 | 0 | 0 | 0 | 1 |
 | INFO | 0 | 0 | 0 | 1 | 0 | 1 |
 | LOOP | 0 | 0 | 1 | 0 | 0 | 1 |
-| RES | 20 | 1 | 1 | 1 | 0 | 23 |
+| RES | 22 | 0 | 0 | 1 | 0 | 23 |
 | RET | 3 | 0 | 1 | 0 | 0 | 4 |
-| TRACE | 1398 | 22 | 20 | 38 | 1 | 1479 |
-| **Total** | 1497 | 24 | 25 | 42 | 1 | **1589** |
+| TRACE | 1405 | 15 | 20 | 38 | 1 | 1479 |
+| **Total** | 1507 | 15 | 24 | 42 | 1 | **1589** |
 
 ## Open programme obligations
 
@@ -109,7 +109,7 @@ is [`ERRATA.md`](ERRATA.md).
 ## Registry integration record
 
 Epoch record schema `bgs-follow-on-claim-epoch-v1`, base epoch
-`2026-10-07-wave3`, reviewed **2026-12-23**.
+`2026-10-07-wave3`, reviewed **2026-12-26**.
 It records 1486 follow-on claims adopted after
 wave 3 and 93 historical claim
 amendments admitted through the epoch amendment channel, and an

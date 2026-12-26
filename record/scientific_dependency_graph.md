@@ -17,7 +17,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-BGS-001](../mathematics/fixed-map/fixed_map_resolvent_frontier.md) | open | `BGS-FM-001`, `BGS-FM-002`, `BGS-FM-003`, `BGS-FM-004`, `BGS-LOOP-001`, `BGS-TRACE-004`, `BGS-TRACE-005` | `EXT-BH-2026` | 0 |
 | [BGS-CAYLEY-001](../mathematics/cayley-arithmetic/fourth_moment_reduction.md) | proved | None registered | None registered | 1 |
 | [BGS-CAYLEY-002](../mathematics/cayley-arithmetic/cayley_additive_energy.md) | proved | `BGS-CAYLEY-001` | None registered | 3 |
-| [BGS-CAYLEY-003](../mathematics/cayley-arithmetic/cayley_direct_energy.md) | verification-pending | `BGS-CAYLEY-002` | `EXT-VM-2015` | 1 |
+| [BGS-CAYLEY-003](../mathematics/cayley-arithmetic/cayley_direct_energy.md) | proved | `BGS-CAYLEY-002` | `EXT-VM-2015` | 1 |
 | [BGS-CAYLEY-004](../mathematics/cayley-arithmetic/cayley_curve_uniform.md) | proved | `BGS-CAYLEY-002` | `EXT-CZ-2013` | 1 |
 | [BGS-CAYLEY-005](../mathematics/open_questions.md) | open | `BGS-CAYLEY-002`, `BGS-CAYLEY-003`, `BGS-CAYLEY-004` | None registered | 0 |
 | [BGS-CAYLEY-006](../mathematics/cayley-arithmetic/cayley_trace_gaussian_limit.md) | proved | None registered | `EXT-BORDA-2020`, `EXT-FI-1980`, `EXT-WANG-1982`, `EXT-ZAGIER-1997` | 0 |
@@ -110,7 +110,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-RES-011](../manuscript/unified_sections/spectral_modules.tex) | proved | None registered | None registered | 0 |
 | [BGS-RES-012](../manuscript/unified_sections/spectral_modules.tex) | proved | None registered | None registered | 0 |
 | [BGS-RES-013](../manuscript/unified_sections/spectral_modules.tex) | proved | None registered | None registered | 0 |
-| [BGS-RES-014](../mathematics/resonance-cohomology/resonance_riesz_regularization.md) | conditional | None registered | None registered | 1 |
+| [BGS-RES-014](../mathematics/resonance-cohomology/resonance_riesz_regularization.md) | proved | None registered | None registered | 1 |
 | [BGS-RES-015](../mathematics/resonance-cohomology/two_window_resonance_crossover.md) | proved | `BGS-RES-014` | None registered | 0 |
 | [BGS-RES-016](../mathematics/information-theory/multiradius_polynomial_rigidity.md) | proved | None registered | None registered | 0 |
 | [BGS-RES-017](../mathematics/fixed-map/balanced_phase_controllability.md) | proved | None registered | None registered | 0 |
@@ -118,7 +118,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-RES-019](../mathematics/resonance-cohomology/resonance_wiener_stability.md) | proved | None registered | None registered | 0 |
 | [BGS-RES-020](../mathematics/resonance-cohomology/generic_wiener_resonance.md) | proved | None registered | None registered | 0 |
 | [BGS-RES-021](../manuscript/unified_sections/analytic_resonance_rigidity.tex) | proved | None registered | None registered | 0 |
-| [BGS-RES-022](../mathematics/resonance-cohomology/resonance_nondegeneracy_and_hessian.md) | verification-pending | None registered | None registered | 1 |
+| [BGS-RES-022](../mathematics/resonance-cohomology/resonance_nondegeneracy_and_hessian.md) | proved | None registered | None registered | 1 |
 | [BGS-RES-023](../mathematics/resonance-cohomology/resonance_nondegeneracy_and_hessian.md) | proved | `BGS-RES-022` | None registered | 0 |
 | [BGS-RET-001](../mathematics/pell/pell_harmonic_returns.md) | proved | `BGS-RET-002` | `EXT-DEMNI-2016` | 0 |
 | [BGS-RET-002](../mathematics/pell/pell_harmonic_transition.md) | proved | None registered | None registered | 1 |
@@ -196,16 +196,16 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-093](../mathematics/trace-bridge/gaussian_equal_edge.md) | proved | None registered | `EXT-BF-2023`, `EXT-KPSS-2002` | 1 |
 | [BGS-TRACE-094](../mathematics/trace-bridge/wick_collision_poisson.md) | proved | `BGS-TRACE-093` | `EXT-CS-2006` | 0 |
 | [BGS-TRACE-095](../mathematics/trace-bridge/phase_ensemble_continuation.md) | conditional | `BGS-TRACE-073`, `BGS-TRACE-077`, `BGS-TRACE-080` | None registered | 0 |
-| [BGS-TRACE-096](../mathematics/trace-bridge/phase_ensemble_continuation.md) | verification-pending | None registered | None registered | 0 |
+| [BGS-TRACE-096](../mathematics/trace-bridge/phase_ensemble_continuation.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-097](../mathematics/trace-bridge/phase_ensemble_continuation.md) | conditional | None registered | None registered | 0 |
-| [BGS-TRACE-098](../mathematics/trace-bridge/phase_ensemble_continuation.md) | verification-pending | None registered | None registered | 1 |
+| [BGS-TRACE-098](../mathematics/trace-bridge/phase_ensemble_continuation.md) | proved | None registered | None registered | 1 |
 | [BGS-TRACE-099](../mathematics/trace-bridge/phase_ensemble_continuation.md) | verification-pending | `BGS-TRACE-098` | None registered | 0 |
 | [BGS-TRACE-100](../mathematics/trace-bridge/phase_ensemble_continuation.md) | verification-pending | None registered | None registered | 1 |
 | [BGS-TRACE-101](../mathematics/trace-bridge/phase_neutral_primitives.md) | verification-pending | `BGS-TRACE-100` | None registered | 2 |
 | [BGS-TRACE-102](../mathematics/trace-bridge/phase_second_defect.md) | verification-pending | `BGS-TRACE-101` | None registered | 1 |
 | [BGS-TRACE-103](../mathematics/trace-bridge/phase_quartic_cluster_sum.md) | verification-pending | `BGS-TRACE-101`, `BGS-TRACE-102` | `EXT-STANLEY-1981` | 0 |
-| [BGS-TRACE-104](../mathematics/trace-bridge/phase_cayley_cauchy_transfer.md) | verification-pending | None registered | None registered | 0 |
-| [BGS-TRACE-105](../mathematics/trace-bridge/cauchy_positive_source_boundary.md) | verification-pending | None registered | None registered | 0 |
+| [BGS-TRACE-104](../mathematics/trace-bridge/phase_cayley_cauchy_transfer.md) | proved | None registered | None registered | 0 |
+| [BGS-TRACE-105](../mathematics/trace-bridge/cauchy_positive_source_boundary.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-106](../mathematics/fixed-map/physical_kick_trace_decay.md) | proved | None registered | None registered | 28 |
 | [BGS-TRACE-107](../mathematics/fixed-map/physical_trace_polynomial_approximation.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-108](../mathematics/fixed-map/coordinate_return_quartic.md) | proved | None registered | None registered | 2 |
@@ -240,18 +240,18 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-137](../mathematics/fixed-map/revival_closure_law.md) | open | `BGS-TRACE-133`, `BGS-TRACE-134` | None registered | 0 |
 | [BGS-TRACE-140](../mathematics/fixed-map/momentum_phase_cue.md) | proved | `BGS-TRACE-128`, `BGS-TRACE-131` | None registered | 2 |
 | [BGS-TRACE-141](../mathematics/fixed-map/momentum_phase_cue.md) | proved | `BGS-TRACE-140` | None registered | 0 |
-| [BGS-TRACE-142](../mathematics/fixed-map/momentum_phase_cue.md) | verification-pending | `BGS-TRACE-130`, `BGS-TRACE-140` | None registered | 0 |
+| [BGS-TRACE-142](../mathematics/fixed-map/momentum_phase_cue.md) | proved | `BGS-TRACE-130`, `BGS-TRACE-140` | None registered | 0 |
 | [BGS-TRACE-143](../mathematics/fixed-map/random_phase_encounter_pairs.md) | proved | `BGS-TRACE-127`, `BGS-TRACE-131` | None registered | 1 |
 | [BGS-TRACE-144](../mathematics/fixed-map/random_phase_encounter_pairs.md) | proved | `BGS-TRACE-143` | None registered | 3 |
 | [BGS-TRACE-145](../mathematics/fixed-map/random_phase_encounter_pairs.md) | proved | `BGS-TRACE-144` | None registered | 1 |
 | [BGS-TRACE-146](../mathematics/fixed-map/random_phase_encounter_pairs.md) | proved | `BGS-TRACE-128`, `BGS-TRACE-144`, `BGS-TRACE-145` | None registered | 2 |
-| [BGS-TRACE-147](../mathematics/fixed-map/random_phase_encounter_pairs.md) | verification-pending | `BGS-TRACE-144`, `BGS-TRACE-146` | None registered | 1 |
+| [BGS-TRACE-147](../mathematics/fixed-map/random_phase_encounter_pairs.md) | proved | `BGS-TRACE-144`, `BGS-TRACE-146` | None registered | 1 |
 | [BGS-TRACE-148](../mathematics/fixed-map/random_phase_encounter_pairs.md) | open | `BGS-TRACE-147` | None registered | 1 |
 | [BGS-TRACE-149](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-131`, `BGS-TRACE-133` | None registered | 2 |
 | [BGS-TRACE-150](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-149` | None registered | 1 |
 | [BGS-TRACE-151](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-133`, `BGS-TRACE-149` | None registered | 4 |
 | [BGS-TRACE-152](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-151` | None registered | 1 |
-| [BGS-TRACE-153](../mathematics/fixed-map/band_limited_kick_bridge.md) | verification-pending | `BGS-TRACE-152`, `BGS-TRACE-156` | None registered | 1 |
+| [BGS-TRACE-153](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-152`, `BGS-TRACE-156` | None registered | 1 |
 | [BGS-TRACE-154](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-151` | None registered | 1 |
 | [BGS-TRACE-155](../mathematics/fixed-map/band_limited_kick_bridge.md) | open | `BGS-TRACE-154` | None registered | 0 |
 | [BGS-TRACE-156](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-151` | None registered | 1 |

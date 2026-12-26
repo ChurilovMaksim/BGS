@@ -35,3 +35,16 @@ More quantitatively, for divergent $C_N$ the critical displacement amplitude $\e
 For a simple original spectrum, exact integer nonresonance of the comparison may be enforced by an arbitrarily tiny secondary smooth correction. Its distinct output angles admit disjoint smooth bump neighborhoods. Choose individual additional angle changes sufficiently smaller than these widths times $\eta_N$ and than $N^{-10}$, avoiding the countable union of integer-relation hyperplanes. The secondary map and its composition with g retain the vanishing derivative discrepancy and the sub-Planck displacement. The canonical change is $o(1)$ by the trivial trace telescope. Every original eigenvector may be retained in these spectral changes.
 
 In particular, for the actual literal simple-spectrum unitary these comparison phase deformations yield nonnative bare matrices by multiplication on the left with the inverse original kick phase. They preserve all original eigenvectors, the structural stochastic and positive Cooperon gaps, polynomial entry cap, annealed minor bound, and qualitative all-energy angular projector escape as in the lattice-rounding argument. They do not preserve the exact original bare quantization or its full holonomy and arithmetic. Conditional on the original canonical values being bounded, the sharp characterization says that stability against all arbitrarily sub-Planck phase errors is exactly the boundedness of the positive microscopic collision cap. Equivalently, by the previous positive Poisson-kernel comparison, it is the boundedness of full normalized positive noisy Abel mass at the Planck width. The requisite original bound or its failure remains open; no comparison here decides the fixed-map BGS law.
+
+#### Deterministic sign choice (26 December)
+
+After choosing the offset, collect the mode contributions in vectors
+\(C\) and \(S_B\), with the fixed imaginary factor absorbed into the
+latter. Let \(Q\) be the weighted squared norm defining the statistic.
+Starting at \(C\), choose at each cell the sign maximizing
+\(Q(x\pm S_B)\). By the parallelogram identity this maximum is at
+least \(Q(x)+Q(S_B)\). Induction gives the random-sign lower bound
+for a single deterministic choice, simultaneously across the weighted
+sum of modes. This is the [Lean sign lemma](../../formalization/Bgs/HistoricalProofKernels.lean)
+applied to the negative energy. The offset argument and the smoothness
+estimates are unchanged.

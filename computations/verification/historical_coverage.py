@@ -41,7 +41,7 @@ def inventory(root):
                    evidence_links=len(r['evidence']), transitive_dependents=dependents[cid],
                    pending_ancestors=refs('verification-pending'),
                    conditional_ancestors=refs('conditional'), open_ancestors=refs('open'),
-                   refuted_ancestors=refs('refuted'))
+                   refuted_ancestors=refs('refuted'), ancestor_count=len(reach))
 
 
 if __name__ == '__main__':

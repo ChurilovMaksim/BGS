@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "be715c0e3779c46854a1e7d186471706b02000cd528e837534a69437260b4105",
+  "registry_sha256": "f08861eed6beac993a13234e1d8426c1cdfbd840702548668251656785961609",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -132,11 +132,11 @@
   "counts": {
     "claims": 1589,
     "claim_sources": 1356,
-    "claims_with_prose_locator": 1445,
+    "claims_with_prose_locator": 1442,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1589,
-    "claims_without_either_locator": 0,
+    "claims_with_either_locator": 1586,
+    "claims_without_either_locator": 3,
     "maintained_topic_paths": 1860,
     "topic_paths_without_direct_registered_claim": 515
   },
@@ -396,7 +396,7 @@
     },
     {
       "id": "BGS-CAYLEY-003",
-      "state": "verification-pending",
+      "state": "proved",
       "title": "Direct K^(8/3) Cayley energy bound in the explicit subgroup-size range",
       "source": "mathematics/cayley-arithmetic/cayley_direct_energy.md",
       "declared_manuscript_targets": [
@@ -405,7 +405,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/ch02_arithmetic_core.tex",
-          "line": 120
+          "line": 119
         }
       ],
       "primary_source_locators": [],
@@ -416,12 +416,18 @@
       "external_dependencies": [
         "EXT-VM-2015"
       ],
-      "evidence": [],
-      "verifiers": [
-        "computations/verification/cayley_energy_curve_regression.py"
+      "evidence": [
+        "evidence/executions/20261226/historical/proofs.log",
+        "evidence/executions/20261226/historical/cayley.log"
       ],
-      "formalization": [],
-      "registered_boundary": "Applies in the stated range; it does not reach the centered K^(2+o(1)) target.",
+      "verifiers": [
+        "computations/verification/cayley_energy_curve_regression.py",
+        "computations/cpp/cayley_direct_energy_verifier.cpp"
+      ],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
+      "registered_boundary": "For 100 < K < p^(3/4)/3, E_+(A) < 32 K^(8/3), and mixed variance < 128 p K^(8/3), using EXT-VM-2015. The centered K^(2+o(1)) target is open.",
       "closure_condition": null
     },
     {
@@ -432,12 +438,7 @@
       "declared_manuscript_targets": [
         "manuscript/unified_sections/ch02_arithmetic_core.tex"
       ],
-      "prose_locators": [
-        {
-          "tex": "unified_sections/ch02_arithmetic_core.tex",
-          "line": 121
-        }
-      ],
+      "prose_locators": [],
       "primary_source_locators": [],
       "editorial_locator": null,
       "dependencies": [
@@ -1778,9 +1779,12 @@
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "supplement/fixed_map/README.md"
+        "supplement/fixed_map/README.md",
+        "evidence/executions/20261226/historical/sept.json"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/bgs_20260921_regression.py"
+      ],
       "formalization": [],
       "registered_boundary": "Frozen epsilon_K=tau N_K lies outside the proved bounded crossover window. The general finite-symbol extension assumes mean zero; otherwise the scalar phase must be split off. The centered-model theorem and its range are unchanged.",
       "closure_condition": null
@@ -1832,9 +1836,12 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "supplement/fixed_map/README.md"
+        "supplement/fixed_map/README.md",
+        "evidence/executions/20261226/historical/sept.json"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/bgs_20260921_regression.py"
+      ],
       "formalization": [],
       "registered_boundary": "Normalized mixed-residual decay hypotheses remain unproved for the frozen propagator.",
       "closure_condition": "The normalized mixed-residual decay hypotheses (H3) hold for the frozen propagator: for every fixed s > 0, with w = is/2 and v = −is/2, |E_{2,N}(w,v)|/(1+M_3) → 0, |E_{3,N}(w,v,v)|/(1+M_4) → 0, and |E_{3,N}(w,w,v)|/(1+M_4) → 0, for U_N = exp(i 10^(−80) N A_N) M_N. Finite regression is supporting evidence, not part of the condition."
@@ -2138,10 +2145,13 @@
         "EXT-ROY-2016"
       ],
       "evidence": [
-        "mathematics/fixed-map/frozen_effective_gap_floor.md"
+        "mathematics/fixed-map/frozen_effective_gap_floor.md",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "registered_boundary": "Odd 7-not-dividing-N only. Explicit enormous N-dependent lower gap from Roy Theorem 1.1 and discriminant height; vastly below 1/N, giving no local occupation, Abel, or CUE estimate.",
       "closure_condition": null
     },
@@ -3445,9 +3455,12 @@
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "supplement/fixed_map/README.md"
+        "supplement/fixed_map/README.md",
+        "evidence/executions/20261226/historical/sept.json"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/bgs_20260921_regression.py"
+      ],
       "formalization": [],
       "registered_boundary": "Closes Fourier-line classes in the stated coercive range; arbitrary two-dimensional analytic symbols remain open.",
       "closure_condition": null
@@ -3471,9 +3484,12 @@
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "supplement/fixed_map/README.md"
+        "supplement/fixed_map/README.md",
+        "evidence/executions/20261226/historical/sept.json"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/bgs_20260921_regression.py"
+      ],
       "formalization": [
         "formalization/Bgs/Mathlib/LocalJetObstruction.lean"
       ],
@@ -3490,7 +3506,7 @@
       "primary_source_locators": [],
       "editorial_locator": {
         "tex": "unified_sections/analytic_resonance_rigidity.tex",
-        "line": 156,
+        "line": 171,
         "scope": "remaining nonlinear analytic case"
       },
       "dependencies": [
@@ -3805,31 +3821,30 @@
     },
     {
       "id": "BGS-RES-014",
-      "state": "conditional",
+      "state": "proved",
       "title": "Full Riesz criterion for the two-variable resonance lattice",
       "source": "mathematics/resonance-cohomology/resonance_riesz_regularization.md",
       "declared_manuscript_targets": [
         "manuscript/unified_sections/wiener_riesz.tex"
       ],
-      "prose_locators": [
-        {
-          "tex": "unified_sections/wiener_riesz.tex",
-          "line": 78
-        }
-      ],
+      "prose_locators": [],
       "primary_source_locators": [],
       "editorial_locator": null,
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261006/corpus-revision/final/checks/wiener_resonance_audit.log"
+        "evidence/executions/20261006/corpus-revision/final/checks/wiener_resonance_audit.log",
+        "evidence/executions/20261226/historical/proofs.log",
+        "evidence/executions/20261226/historical/wiener.json"
       ],
       "verifiers": [
         "computations/verification/wiener_resonance_audit.py"
       ],
-      "formalization": [],
-      "registered_boundary": "Conditional on the four-atom gap separation lemma used by thm:two-variable-tail: the manuscript proof sketches it, and the fuller algebraic argument is recorded in mathematics/resonance-cohomology/phase_regularized_resonance.md as a project proof; the 2026-10-20 review did not accept the manuscript sketch as a complete proof and did not recalculate the lemma in full. M_1(g)<infty; Riesz bounds are eventual (lags r>R), with limiting lower tail edge c_infty(g)=pi^2 min X_g min Y_g.",
-      "closure_condition": "The four-atom gap separation lemma used by thm:two-variable-tail is proved in full: a complete proof (recalculated in full) replaces the manuscript sketch that the 2026-10-20 review did not accept as a complete proof. The fuller algebraic argument recorded in mathematics/resonance-cohomology/phase_regularized_resonance.md is then the proof of record for the lemma."
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
+      "registered_boundary": "M_1(g)<infty; Riesz bounds are eventual (lags r>R), with limiting lower tail edge c_infty(g)=pi^2 min X_g min Y_g.",
+      "closure_condition": "Discharged 26 December 2026. The integral basis and norm lower bound, all translates, both trace signs and both possible pairings are covered in the manuscript and proof of record. A second proof uses the stable endpoint."
     },
     {
       "id": "BGS-RES-015",
@@ -3851,10 +3866,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "mathematics/resonance-cohomology/two_window_resonance_crossover.md"
+        "mathematics/resonance-cohomology/two_window_resonance_crossover.md",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "registered_boundary": "Fixed q>=1, R>=2q and fixed nonzero v; constants depend only on A, v, q, R. Two-sided order estimate, not a claimed exact leading constant. Smallest eigenvalue of a classical observable Gram matrix, not the spectral edge of a quantum Hamiltonian or a BGS eigenphase statistic.",
       "closure_condition": null
     },
@@ -3978,7 +3996,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/wiener_riesz.tex",
-          "line": 187
+          "line": 192
         }
       ],
       "primary_source_locators": [],
@@ -4011,27 +4029,25 @@
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "manuscript/unified_sections/analytic_resonance_rigidity.tex"
+        "manuscript/unified_sections/analytic_resonance_rigidity.tex",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "registered_boundary": "Analytic category only. A zero-variance analytic counterexample is not excluded: by Corollary cor:analytic-resonance-frontier it would have to solve the nontrivial analytic nonlinear cohomological equation (eq:analytic-nonlinear-cohomology), with {g,Cg} not identically zero. The all-members analytic nondegeneracy question remains open (BGS-RES-003).",
       "closure_condition": null
     },
     {
       "id": "BGS-RES-022",
-      "state": "verification-pending",
+      "state": "proved",
       "title": "Radius-eight resonance nondegeneracy (ND.3)",
       "source": "mathematics/resonance-cohomology/resonance_nondegeneracy_and_hessian.md",
       "declared_manuscript_targets": [
         "manuscript/unified_sections/ch10_resonance_rigidity.tex"
       ],
-      "prose_locators": [
-        {
-          "tex": "unified_sections/random_phase_encounter_pairs.tex",
-          "line": 40
-        }
-      ],
+      "prose_locators": [],
       "primary_source_locators": [],
       "editorial_locator": null,
       "dependencies": [],
@@ -4040,7 +4056,8 @@
         "evidence/executions/20261006/corpus-revision/final/checks/certificates-mpuvq_28/resonance_nondegeneracy_radius8.json",
         "evidence/executions/20261006/corpus-revision/final/checks/certificates-mpuvq_28/resonance_nondegeneracy_radius8.proof",
         "evidence/executions/20261006/corpus-revision/final/checks/certificates-mpuvq_28/resonance_certificate_replay.json",
-        "evidence/executions/20261023/resonance-cpp-replay/resonance_certificate_replay_cpp.json"
+        "evidence/executions/20261023/resonance-cpp-replay/resonance_certificate_replay_cpp.json",
+        "evidence/executions/20261226/historical/res.json"
       ],
       "verifiers": [
         "computations/verification/check_resonance_certificate.py",
@@ -4048,7 +4065,7 @@
         "computations/cpp/resonance_complex_replay.cpp"
       ],
       "formalization": [],
-      "registered_boundary": "Fixed Pell matrix and integer radius at most 8 only: the 288-real-dimensional space P_8, arbitrary signs and phases of Fourier coefficients; not extrapolated to all radii. Closure condition: an independent replay of the radius-eight certificate by the maintained validators, recorded as evidence, confirming all 5,704 deductions eliminate all 144 complex variables.",
+      "registered_boundary": "Fixed Pell matrix and integer radius at most 8 only: the 288-real-dimensional space P_8, arbitrary signs and phases of Fourier coefficients; not extrapolated to all radii.",
       "closure_condition": null
     },
     {
@@ -4215,7 +4232,7 @@
       "primary_source_locators": [],
       "editorial_locator": {
         "tex": "unified_sections/ch02_arithmetic_core.tex",
-        "line": 995,
+        "line": 990,
         "scope": "closed factorial trace identity"
       },
       "dependencies": [],
@@ -4244,7 +4261,7 @@
       "primary_source_locators": [],
       "editorial_locator": {
         "tex": "unified_sections/ch02_arithmetic_core.tex",
-        "line": 1007,
+        "line": 1002,
         "scope": "anchored trace-to-statistics normalization"
       },
       "dependencies": [
@@ -4252,9 +4269,12 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md"
+        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
+        "evidence/executions/20261226/historical/bridges.log"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_historical_bridges.py"
+      ],
       "formalization": [],
       "registered_boundary": "Compact Fourier support probes trace powers of order N.",
       "closure_condition": null
@@ -4280,9 +4300,12 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md"
+        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
+        "evidence/executions/20261226/historical/bridges.log"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_historical_bridges.py"
+      ],
       "formalization": [],
       "registered_boundary": "Triangle-inequality sufficiency only; averaging is before modulus. TRACE-010 excludes simultaneous unaveraged all-order absolute CUE premises under pair absolute comparison. The exact signed bridge is viable but its actual-map estimate is open.",
       "closure_condition": null
@@ -4299,7 +4322,7 @@
       "primary_source_locators": [],
       "editorial_locator": {
         "tex": "unified_sections/ch02_arithmetic_core.tex",
-        "line": 1076,
+        "line": 1071,
         "scope": "compact bandwidth exhaustion"
       },
       "dependencies": [
@@ -4307,9 +4330,12 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "mathematics/trace-bridge/bandlimited_correlation_extension.md"
+        "mathematics/trace-bridge/bandlimited_correlation_extension.md",
+        "evidence/executions/20261226/historical/bridges.log"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_historical_bridges.py"
+      ],
       "formalization": [],
       "registered_boundary": "Requires positive normalized spectral averages and a reference Schwartz limit; a single fixed bandwidth is insufficient.",
       "closure_condition": null
@@ -6986,7 +7012,7 @@
     },
     {
       "id": "BGS-TRACE-096",
-      "state": "verification-pending",
+      "state": "proved",
       "title": "Exact transmission spectral averaging and bounded eigenvector ratio criterion",
       "source": "mathematics/trace-bridge/phase_ensemble_continuation.md",
       "declared_manuscript_targets": [
@@ -7016,10 +7042,14 @@
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/proofs.log",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "registered_boundary": "Finite phase-ensemble identities and Uniform[0,1] versus Beta(1,2) equivalence; the required eigenvector or transmission limit is not proved.",
       "closure_condition": null
     },
@@ -7064,7 +7094,7 @@
     },
     {
       "id": "BGS-TRACE-098",
-      "state": "verification-pending",
+      "state": "proved",
       "title": "Complete fixed-trace law and secular hierarchy for the symplectic phase ensemble",
       "source": "mathematics/trace-bridge/phase_ensemble_continuation.md",
       "declared_manuscript_targets": [
@@ -7090,7 +7120,8 @@
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
       "formalization": [],
@@ -7131,7 +7162,8 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
       "formalization": [],
@@ -7166,7 +7198,8 @@
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
       "formalization": [],
@@ -7199,10 +7232,14 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/proofs.log",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "registered_boundary": "Connected order j<=delta+1; primitive order<=2delta and size<=16delta; exact fixed-defect reconstruction. No summation over all individual defects.",
       "closure_condition": null
     },
@@ -7232,7 +7269,8 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
       "formalization": [],
@@ -7262,16 +7300,20 @@
         "EXT-STANLEY-1981"
       ],
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/proofs.log",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "registered_boundary": "All counts and neutral additions, individual defects <=2, V_m/m normalization, 0<tau<1/9, uniform O(N^-1); omitted connected defects >=3 remain essential.",
       "closure_condition": null
     },
     {
       "id": "BGS-TRACE-104",
-      "state": "verification-pending",
+      "state": "proved",
       "title": "Local Cayley comparison with diagonal Cauchy disorder for an involution",
       "source": "mathematics/trace-bridge/phase_cayley_cauchy_transfer.md",
       "declared_manuscript_targets": [
@@ -7293,7 +7335,8 @@
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
       "formalization": [],
@@ -7302,7 +7345,7 @@
     },
     {
       "id": "BGS-TRACE-105",
-      "state": "verification-pending",
+      "state": "proved",
       "title": "Positive Cauchy projection self-duality with maximal matrix-law separation",
       "source": "mathematics/trace-bridge/cauchy_positive_source_boundary.md",
       "declared_manuscript_targets": [
@@ -7318,7 +7361,8 @@
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json"
+        "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
+        "evidence/executions/20261226/historical/october.json"
       ],
       "verifiers": [],
       "formalization": [],
@@ -7719,10 +7763,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261027/continuation-integration.json"
+        "evidence/executions/20261027/continuation-integration.json",
+        "evidence/executions/20261226/historical/proofs.log",
+        "evidence/executions/20261226/historical/bridges.log"
       ],
-      "verifiers": [],
-      "formalization": [],
+      "verifiers": [
+        "computations/verification/replay_historical_bridges.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "registered_boundary": "Arbitrary finite unitaries, including multiplicities. o(N^-1) norm error preserves weak laws; unbounded compact pair tests require the displayed positive-energy majorant. Relative Poisson control does not identify the limit.",
       "closure_condition": null
     },
@@ -7748,9 +7798,12 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261027/continuation-integration.json"
+        "evidence/executions/20261027/continuation-integration.json",
+        "evidence/executions/20261226/historical/bridges.log"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_historical_bridges.py"
+      ],
       "formalization": [],
       "registered_boundary": "Original fixed tau and all sufficiently large odd N, using existing TRACE-113 and its inherited external input. Pair-test difference O(1/log N) for unitary approximants and O(1/sqrt(log N)+1/N) for arbitrary matrices. Constants noneffective; no nonunitary phase process, CUE limit or higher-order comparison asserted.",
       "closure_condition": null
@@ -8600,7 +8653,7 @@
     },
     {
       "id": "BGS-TRACE-142",
-      "state": "verification-pending",
+      "state": "proved",
       "title": "Gaussian momentum-phase crossover from 2m to m",
       "source": "mathematics/fixed-map/momentum_phase_cue.md",
       "declared_manuscript_targets": [
@@ -8620,16 +8673,18 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261029/momentum-phase-cue/receipt.json"
+        "evidence/executions/20261029/momentum-phase-cue/receipt.json",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [
         "computations/verification/momentum_phase_cue.py",
         "computations/cpp/momentum_phase_cue.cpp"
       ],
       "formalization": [
-        "formalization/Bgs/MomentumPhaseCue.lean"
+        "formalization/Bgs/MomentumPhaseCue.lean",
+        "formalization/Bgs/HistoricalProofKernels.lean"
       ],
-      "registered_boundary": "Under the hypotheses of BGS-TRACE-140, the Gaussian main terms are m rotations and m e^{-vm} from reflections; the non-injective remainder is not bounded, so the limit m(1+e^{-vm}) is verification-pending. The evaluation of those main terms inverts A and uses lambda^t not congruent to 1 for t from 1 through m; TRACE-140 itself uses only lambda not congruent to -1. At v=0 the proposed limit is 2m and as v tends to infinity the proposed limit is m. With tau = m/p and Lambda = v p the proposed limit equals p tau (1+e^{-Lambda tau}), the diagonal approximation of the Pandey-Mehta form factor. The odd part of the maintained symbol has energy 9/125000. Setting v equal to that energy times eta^2 produces Lambda = (9/125000) eta^2 p (a convention; partner-variance matching gives twice this). That identification is not an evaluation of the sixteen-phase propagator. The formula is not stated for m < 3. Encounter corrections of order tau^2 are not proved. A seeded sample of 600 draws at p=29, m=3, v=0.4 has mean 3.709. An independent exact value is 3.7555 at p=29, and Richardson extrapolations give 3.8985 against 3.9036 at v=0.4 and 3.144 against 3.149 at v=1. BGS-TRACE-005 and BGS-BGS-001 remain open.",
+      "registered_boundary": "Odd primes with the standing unit conditions of TRACE-140, fixed m >= 3, lambda != -1 and lambda^m != 1. Independent Haar position phases and iid unit momentum phases with mean b give E|Tr U^m|^2 = m(1+|b|^(2m))+O_m(1/p) uniformly in the momentum law. Gaussian phases give b=exp(-v/2). The odd part of the maintained symbol has energy 9/125000. Setting v equal to that energy times eta^2 produces Lambda = (9/125000) eta^2 p (a convention; partner-variance matching gives twice this). That identification is not an evaluation of the sixteen-phase propagator. The formula is not stated for m < 3. Encounter corrections of order tau^2 are not proved. A seeded sample of 600 draws at p=29, m=3, v=0.4 has mean 3.709. An independent exact value is 3.7555 at p=29, and Richardson extrapolations give 3.8985 against 3.9036 at v=0.4 and 3.144 against 3.149 at v=1. BGS-TRACE-005 and BGS-BGS-001 remain open.",
       "closure_condition": null
     },
     {
@@ -8779,7 +8834,7 @@
     },
     {
       "id": "BGS-TRACE-147",
-      "state": "verification-pending",
+      "state": "proved",
       "title": "Computer-assisted exact expansions to m=12 and the fixed-m tau^3 deviation from COE",
       "source": "mathematics/fixed-map/random_phase_encounter_pairs.md",
       "declared_manuscript_targets": [
@@ -8800,7 +8855,9 @@
       "external_dependencies": [],
       "evidence": [
         "evidence/executions/20261029/lineC-random-phase/receipt.json",
-        "evidence/executions/20261029/lineC-random-phase/independent_replay/compare_theirs.log"
+        "evidence/executions/20261029/lineC-random-phase/independent_replay/compare_theirs.log",
+        "evidence/executions/20261226/historical/linec.log",
+        "evidence/executions/20261226/historical/characters.log"
       ],
       "verifiers": [
         "computations/verification/lineC/engine.cpp",
@@ -8809,10 +8866,12 @@
         "computations/verification/lineC/symbolic.py",
         "computations/verification/lineC/threshold_check.py",
         "computations/verification/lineC/independent_replay/engine.cpp",
-        "computations/verification/lineC/independent_replay/sym.py"
+        "computations/verification/lineC/independent_replay/sym.py",
+        "computations/verification/lineC/independent_replay/replay_inrepo.py",
+        "computations/verification/lineC/independent_replay/historical_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Exact large-p expansions for p>4^m: all orders for m<=10, and through p^{-5/2} for m=11,12 (partitions of deficit<=2). There is no p^{-3/2} term for m<=12. c2 equals 2m^3 at m=7,10,11 and differs at m=5 (175+10(5/p)), 6 (390), 8 (1008), 9 (1512) and 12 (3480 vs 3456); |c2-2m^3|<=3.4m^2. This is a fixed-m deviation from the finite-N COE value. It does not contradict Gnutzmann-Seif, whose result stops at O(tau^3). In K at fixed tau it is (c2-2m^3)/m^2 * tau^2/p, consistent with COE in the scaling limit, but that limit is not proved. p^{-5/2} appears only for p=1 mod 4, nonzero at m=4,6,8,10 (8, -72, 128(2/p), 200) and zero at m=12. These values are for the square class of the cross coefficient, which holds for this S. Character terms appear at p^{-2} (m=5) and p^{-3}: (5/p), (2/p), (-3/p), (-7/p). COMPUTATIONAL: the expansion is exact at every prime 3<=p<=257 for m=2,3,4, at every prime 3<=p<=257 except p=5 for m=5, at every prime 7<=p<=257 for m=6,7 (it fails at 3 and 5), and at every prime 19<=p<=257 and at p=11 for m=8 (it fails at 3,5,7,13,17). The m=2,3 rows re-check BGS-TRACE-127, which holds for every odd N, and are not re-claimed. Exact arithmetic (C++ rank mod 2^61-1 under the Hadamard bound, Bareiss determinants, Python fractions). A second implementation exists for m<=8 in the packet. The referee's from-scratch engine is deposited at computations/verification/lineC/independent_replay/, and evidence/executions/20261029/lineC-random-phase/independent_replay/compare_theirs.log records that it reproduces every coefficient for m=3..12 at 171 primes in [101,1200], including m=11 and m=12 through p^{-5/2}. No Lean. The state remains verification-pending: the expansions and the small-prime ranges are computer-assisted, and promotion is a separate status decision, as for BGS-RES-022. BGS-TRACE-005 and BGS-BGS-001 remain open.",
+      "registered_boundary": "Exact large-p expansions for p>4^m: all orders for m<=10, and through p^{-5/2} for m=11,12 (partitions of deficit<=2). There is no p^{-3/2} term for m<=12. c2 equals 2m^3 at m=7,10,11 and differs at m=5 (175+10(5/p)), 6 (390), 8 (1008), 9 (1512) and 12 (3480 vs 3456); |c2-2m^3|<=3.4m^2. This is a fixed-m deviation from the finite-N COE value. It does not contradict Gnutzmann-Seif, whose result stops at O(tau^3). In K at fixed tau it is (c2-2m^3)/m^2 * tau^2/p, consistent with COE in the scaling limit, but that limit is not proved. p^{-5/2} appears only for p=1 mod 4, nonzero at m=4,6,8,10 (8, -72, 128(2/p), 200) and zero at m=12. These values are for the square class of the cross coefficient, which holds for this S. Character terms appear at p^{-2} (m=5) and p^{-3}: (5/p), (2/p), (-3/p), (-7/p). COMPUTATIONAL: the expansion is exact at every prime 3<=p<=257 for m=2,3,4, at every prime 3<=p<=257 except p=5 for m=5, at every prime 7<=p<=257 for m=6,7 (it fails at 3 and 5), and at every prime 19<=p<=257 and at p=11 for m=8 (it fails at 3,5,7,13,17). The m=2,3 rows re-check BGS-TRACE-127, which holds for every odd N, and are not re-claimed. Exact arithmetic (C++ rank mod 2^61-1 under the Hadamard bound, Bareiss determinants, Python fractions). A second implementation exists for m<=8 in the packet. The referee's from-scratch engine is deposited at computations/verification/lineC/independent_replay/, and evidence/executions/20261029/lineC-random-phase/independent_replay/compare_theirs.log records that it reproduces every coefficient for m=3..12 at 171 primes in [101,1200], including m=11 and m=12 through p^{-5/2}. No Lean. Exact signed-character and full small-prime replays added 2026-12-26. BGS-TRACE-005 and BGS-BGS-001 remain open.",
       "closure_condition": null
     },
     {
@@ -8998,7 +9057,7 @@
     },
     {
       "id": "BGS-TRACE-153",
-      "state": "verification-pending",
+      "state": "proved",
       "title": "Band-limited random kick: computer-assisted instances m=3..7 (B^sym values, Gamma-separation, K=1 collisions)",
       "source": "mathematics/fixed-map/band_limited_kick_bridge.md",
       "declared_manuscript_targets": [
@@ -9018,7 +9077,8 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261029/lineD-band-limited/receipt.json"
+        "evidence/executions/20261029/lineD-band-limited/receipt.json",
+        "evidence/executions/20261226/historical/lined.log"
       ],
       "verifiers": [
         "computations/verification/lineD/code/structure.py",
@@ -9027,12 +9087,13 @@
         "computations/verification/lineD/code/eta_threshold.py",
         "computations/verification/lineD/referee_replay/structure.py",
         "computations/verification/lineD/referee_replay/m6_k1.py",
-        "computations/verification/lineD/referee_replay/lean_semantics.py"
+        "computations/verification/lineD/referee_replay/lean_semantics.py",
+        "computations/verification/replay_line_d_cyclotomic.py"
       ],
       "formalization": [
         "formalization/Bgs/LineDCerts.lean"
       ],
-      "registered_boundary": "B_m^sym = 235/49, 61/12, 15801/1681, 27417/2450, 788019/57121 (m=3..7). Multiset => Gamma-class on Fix_m checked exactly for m <= 7, so K = {1..m} and K = {1,2} separate Gamma-classes for m <= 7. K = {1}: separates on the support for m = 3, 5, 7 (gaps 0.753, 1.936e-3, 3.685e-5); m = 4 and 6 have one collision group each (2 and 26 Gamma-classes, half-turn invariant; listed sequences Lean-certified as orbits, support/distinctness/completeness checked in Python). Non-separation is necessary, not sufficient, for residue dependence of the limit (m=4, K=1: 4.861111 at all residues; m=6, K=1: {10.705923, 11.165914}). eta-threshold tables are N -> infinity values only. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.",
+      "registered_boundary": "B_m^sym = 235/49, 61/12, 15801/1681, 27417/2450, 788019/57121 (m=3..7). Multiset => Gamma-class on Fix_m checked exactly for m <= 7, so K = {1..m} and K = {1,2} separate Gamma-classes for m <= 7. K = {1}: separates on the support for m = 3, 5, 7 (decimal gaps are numerical diagnostics only); m = 4 and 6 have one collision group each (2 and 26 Gamma-classes, half-turn invariant; listed sequences Lean-certified as orbits, support/distinctness/completeness checked in Python). Non-separation is necessary, not sufficient, for residue dependence of the limit (m=4, K=1: 175/36 at all residues; m=6, K=1: (53586 +/- 504 sqrt(5))/4900). eta-threshold tables are N -> infinity values only. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.",
       "closure_condition": null
     },
     {
@@ -14847,7 +14908,7 @@
     {
       "id": "BGS-TRACE-320",
       "state": "verification-pending",
-      "title": "Line N14b Lemma 2 (subgroup C', c_B = 0.7375) [P-sketch, asymptotic, constants ignored], covering iso parts d <= 1.588^p; p = 31 covered (H5, not P)",
+      "title": "Line N14b Lemma 2 (subgroup C', 0.7375 < c_B < 0.7376) [P-sketch, asymptotic, constants ignored], covering iso parts d <= 1.588^p; p = 31 covered (H5, not P)",
       "source": "mathematics/fixed-map/lineN5N18_gas_conditional.md",
       "declared_manuscript_targets": [],
       "prose_locators": [
@@ -14864,13 +14925,15 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261101/lineNgas/receipt.json"
+        "evidence/executions/20261101/lineNgas/receipt.json",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [],
       "formalization": [
-        "formalization/Bgs/LineN14Arith.lean"
+        "formalization/Bgs/LineN14Arith.lean",
+        "formalization/Bgs/HistoricalProofKernels.lean"
       ],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). [P-sketch] (N14b section 2); Lean Bgs.LineN14 (p31_cover). c_D = 0.899 as a ceiling (N14b) is withdrawn.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). [P-sketch] (N14b section 2); Lean Bgs.LineN14 (p31_cover). c_D = 0.899 as a ceiling (N14b) is withdrawn. The printed decimal 0.7375 is not an upper bound. The exact margin keeps LR intact. The finite p=31 divisor test is arithmetic only.",
       "closure_condition": "A full proof with explicit constants (upgrade of the [P-sketch] to [P])."
     },
     {
@@ -14996,11 +15059,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261101/lineNgas/receipt.json"
+        "evidence/executions/20261101/lineNgas/receipt.json",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [],
       "formalization": [
-        "formalization/Bgs/LineN8Arith.lean"
+        "formalization/Bgs/LineN8Arith.lean",
+        "formalization/Bgs/HistoricalProofKernels.lean"
       ],
       "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). [P mod certs] (N8 section 2; N8-F3/F4/F5: p >= 1289 is a choice); 15 small-depth classes (near-0 + 14) [CA] (N8 section 0). Pending because of the [P-sketch] parts.",
       "closure_condition": "Written proofs of the k-parity mechanism and the E-family absorption (the [P-sketch] parts)."
@@ -16109,7 +16174,8 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/alignment/check.py",
@@ -16140,7 +16206,8 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/histories/check.py"
@@ -16170,7 +16237,8 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/torsion_transport/check.py"
@@ -16200,7 +16268,8 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/relation_rank/check.py",
@@ -16231,7 +16300,8 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/exact_splitting/check.py",
@@ -16264,7 +16334,8 @@
         "EXT-HUANG-SERT-2022"
       ],
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/effective_gaps/check_intervals.py",
@@ -16326,7 +16397,8 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261124/bgs_f_november/README.md"
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/research/verify.py",
@@ -39093,9 +39165,12 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_all_start_position_mobius_sieve/README.md"
+        "evidence/research/native_all_start_position_mobius_sieve/README.md",
+        "evidence/executions/20261226/historical/bridges.log"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_historical_bridges.py"
+      ],
       "formalization": [],
       "registered_boundary": "For contractive word expansions with normalized squared weights, polynomial alphabet size and a power bound on the largest squared weight, the signed Boolean union of all circular forward matches of length ceil(alpha*m) with unequal predecessors reduces to inclusion-exclusion of order at most floor(1/alpha). The remaining overlap cutoff is a constant chosen for any prescribed inverse-power error. For the original fixed zero-character map with alpha=.07 this gives at most 14 marks. The theorem does not assign the mass of exact rotations, evaluate the remaining coefficients or establish a limit of V_N.",
       "closure_condition": null
@@ -54276,10 +54351,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/research/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability/README.md"
+        "evidence/research/native_sharp_crowding_criterion_for_uniform_sub_planck_smooth_phase_stability/README.md",
+        "evidence/executions/20261226/historical/proofs.log"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
       "registered_boundary": "For every angular spectrum, the microscopic average collision cap characterizes uniform boundedness under smooth sub-Planck displacements; bounded original V gives equivalence to additive stability. The minimax lower bound c eta² C_N is realized by smooth near-isometric random-sign perturbations after grid averaging. In particular unbounded crowding permits a diverging comparison statistic with uniform o(1/N) shifts and exact eigenvectors, without asserting a counterexample for the literal fixed map.",
       "closure_condition": null
     },

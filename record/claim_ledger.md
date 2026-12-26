@@ -1,5 +1,25 @@
 # Claim ledger
 
+## 26 December 2026 — historical proof review
+
+[Proof obligations, corrections and replay boundaries](audits/historical_20261226.md)
+and [new evidence](../evidence/executions/20261226/historical/README.md).
+
+- BGS-RES-014 is accepted after two proofs of four-atom separation.
+  BGS-RES-015 now has an explicit all-positive-gap argument.
+- BGS-CAYLEY-003 and BGS-RES-022 are accepted as scoped project proofs.
+  The former uses the pinned external theorem and improves 34 to 32.
+  The latter is the finite radius-eight certificate only.
+- BGS-TRACE-096, BGS-TRACE-098, BGS-TRACE-104 and BGS-TRACE-105 are accepted
+  following mathematical review of their respective spectral, moment and
+  Cauchy arguments. The old failed aggregate receipt remains historical.
+- BGS-TRACE-142 now has an entry-moment bound for repeated positions and
+  a rank-two bound for changed cycles. BGS-TRACE-147 and BGS-TRACE-153
+  are accepted in their finite ranges after exact replays.
+- BGS-TRACE-320 retains a pending analytic step. Its decimal rate was
+  rounded downward. BGS-TRACE-1422 admits a deterministic sign selection.
+  Neither BGS-TRACE-005 nor BGS-BGS-001 changes status.
+
 ## 10 December 2026: quantitative local witnesses from genuine trace peaks
 
 - **BGS-TRACE-389 (proved within the stated scope)**: [optimal compact witness and true Sine₂ variance](../mathematics/fixed-map/optimal_bounded_trace_revival_witness.md) proves the fixed-support homogeneous optimum, the exact sine variance resolvent with sharp width asymptotics, and an explicit bounded continuous finite-origin test, valid without a prelimit squared-moment assumption. Applied to existing varying-coupling Pell revivals, not an actual new fixed-strength revival.

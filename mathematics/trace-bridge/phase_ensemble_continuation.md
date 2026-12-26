@@ -50,6 +50,35 @@ The resulting probability kernel is weakly continuous and injective. Consequentl
 
 Adopted full proof, endpoint conventions and prior scalar-delay attribution: [spectral averaging](../../archive/evidence/executions/20261019/chat-research/bgs_focus_20261017/transmission_spectral_averaging.md). Only the successful v2 finite run has valid preserved input provenance. The original failed run has the explicit [ERR-031 disposition](../../archive/record/chat_integration_20261019.md).
 
+### Coordinate spectral measure and injectivity
+
+Fix the other phases, and average the coordinate spectral measure
+of port i over its own phase. Every positive Fourier coefficient vanishes
+because each return to i has a positive power of that phase. Negative
+coefficients follow by conjugation. Trigonometric approximation gives
+normalized angular measure. In particular it charges no pole of
+\((I-zD_E S_{EE})^{-1}\), since the determinant is one at zero.
+Away from these poles, for \(z=e^{-i\theta}\), the internal ratios
+are \((I-zD_E S_{EE})^{-1}zD_E S_{Ei}\). There is no nonzero vector
+in that eigenspace with zero port coordinate, by invertibility. Integrate
+a bounded Borel function of the ratios against the averaged measure and
+translate all internal phases by \(-\theta\). This proves the weighted
+law. Applying the same argument at every port rules out multiplicity
+almost surely, without assuming simplicity at the outset.
+
+The transform above is observable as \(Y/(\lambda+(1-\lambda)Y)\).
+For \(0<\lambda<1\), multiplying by \(1-\lambda\) supplies all kernels
+\(\sqrt{t/(t+u)}\) since \(u=4\lambda/(1-\lambda)^2\) ranges over
+the positive axis. Expansion for \(u>1\) recovers all moments of
+\(\sqrt t\,d\mu\), hence that measure by polynomial density.
+Normalization recovers the zero atom. Changing variables in the
+arcsine law of \(\cos\phi\) gives density
+\(\sqrt t/(\pi y\sqrt{4y(1-y)-t})\) when \(0<t<4y(1-y)\).
+Integrating over uniform t gives \(2(1-y)\). At zero and one the
+conditional laws are point masses at zero and one half respectively.
+Dominated convergence on continuous tests and compactness of the
+space of probability laws on the interval prove the two-way implication.
+
 ## BGS-TRACE-097: conditional positive Heisenberg path current
 
 **Conditional on the stated fixed-level TV compactness TC.** The complete normalized positive path-clock current is controlled at arbitrary cutoffs $K_N\to\infty$. The adopted proof covers the noncommuting fixed-colligation tensor kernel and its infinite positive tail; it does not evaluate the finite-channel transmission law or the complete signed trace sum.
@@ -76,6 +105,41 @@ $$
 Unequal total lengths give zero exactly. The zero-rank permutation classes distinguish fixed points and transpositions from oriented cycles of length at least three. The same adopted source evaluates the secular hierarchy and states its whole-disk boundary.
 
 Full proof, exact formulas and limitations: [secular and trace hierarchy](../../archive/evidence/executions/20261019/chat-research/bgs_attempt_20261018/secular_hierarchy_ru.md). The [bilinear seed classification](../../archive/evidence/executions/20261019/chat-research/bgs_attempt_20261018/bilinear_seed_classification_ru.md) is also preserved, with its complex Gauss factors retained. These results neither identify local spacings nor contradict a possible local Sine2 law.
+
+### Independent count with a finite remainder
+
+For multiplicities \(r_m,s_m\) of equal total length \(L\) put
+\(a=r_1+2r_2\). Let \(D_0=0\) if any multiplicity for \(m\ge3\)
+differs, and otherwise \(D_0=a!\prod_{m\ge3}m^{r_m}r_m!\).
+For a uniform retarded word I write \(d(I)=\prod_v n_v(I)!\).
+Counting all bijections multiplies each matched advanced word by
+\(d(I)\). Removing the reciprocal costs at most
+\(L!\,\mathbb E[1-1/d(I)]\). In the unrestricted sum every bijection
+contributes exactly \(N^{-\mathrm{rank}(K)/2}\) by summing the first
+coordinate of each symplectic pair. A changed skew entry forces a
+nonsingular principal two-by-two minor. Otherwise odd characteristic
+distinguishes directed long edges, and the unconstrained short slots
+admit every bijection. This gives exactly \(D_0\) zero matrices.
+Consequently the absolute moment error is at most
+\[
+  (L!-D_0)/N+L!\left(1-(N)_L/N^L\right),
+\]
+with falling factorial zero if \(L>N\). A union bound recovers the
+registered inequality. Linear combinations of the limiting coordinates
+have exponential moments near zero by at most quadratic Gaussian
+growth, so the moments determine the joint law.
+
+In the determinant expansion repeated labels give equal rows. Thus
+division by \(k!\) of the signed double permutation sum is exact.
+The signed short-slot sum is the involution polynomial
+\(h_{r+1}=h_r-rh_{r-1}\), \(h_0=h_1=1\), by deciding whether the last
+slot is fixed or paired. The two short-slot choices give the factor
+\(\sum h_r^2t^r/r!\). Completing the real and imaginary Gaussian
+squares gives \(\exp(t/(1+t))/\sqrt{1-t^2}\), multiplied by
+\(\exp(-t-t^2/2)/(1-t)\) for long cycles. Hadamard gives
+\(\mathbb E|e_k|^2\le k^k/k!\), so summing expected absolute
+coefficient tails proves local uniform tightness on \(|z|<e^{-1/2}\).
+No growing-power conclusion follows from this estimate.
 
 ## BGS-TRACE-099: polynomial trace windows
 

@@ -10,7 +10,7 @@
 | BGS-TRACE-144 | Proposition 2 + Corollary 2′: exact Gauss-sum / partition-lattice formula; rationality | proved |
 | BGS-TRACE-145 | Lemmas 3–5: complete classification of the order-1/p pairs (dihedral, 2-opt, swap, figure-eight) | proved (Lean: finite instances m = 6) |
 | BGS-TRACE-146 | Theorem 6 + Corollary 6′: exact coefficient identity, a₂ = −2m² for m ≥ 5, p > 4^m | proved (Lean: integer coefficient identity only) |
-| BGS-TRACE-147 | Theorem 7: exact expansions for m ≤ 12; c₂ ≠ 2m³ at m = 5, 6, 8, 9, 12; p^{−5/2} and character terms; small-p exactness ranges | verification-pending (computer-assisted; independent replay deposited 2026-10-29; status review pending, as for BGS-RES-022) |
+| BGS-TRACE-147 | Theorem 7: exact expansions for m ≤ 12; c₂ ≠ 2m³ at m = 5, 6, 8, 9, 12; p^{−5/2} and character terms; small-p exactness ranges | proved within the finite scope (computer-assisted, signed coefficients and field replay checked on 26 December) |
 | BGS-TRACE-148 | Conjecture 8: arithmetic terms vanish in the τ-scaling limit; c₂ = 2m³ + O(m²) | open |
 
 **File references.** In this note, `code/X` means `computations/verification/lineC/X`. `logs/X` means `evidence/executions/20261029/lineC-random-phase/X` when that file is deposited there, and `computations/verification/lineC/data/X` for the engine and symbolic logs read by the verifiers. The independent referee engine is `computations/verification/lineC/independent_replay/`; its logs are `evidence/executions/20261029/lineC-random-phase/independent_replay/`.
