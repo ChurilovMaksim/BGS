@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1585 registered claims; latest TRACE: BGS-TRACE-1521.**
-Proved at stated scope: 1493; verification pending: 24; conditional: 25; open: 42; refuted: 1.
+**1589 registered claims; latest TRACE: BGS-TRACE-1525.**
+Proved at stated scope: 1497; verification pending: 24; conditional: 25; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1525](mathematics/fixed-map/native_bloch_polynomial_nuclear_norm_spectral_gap_transfer.md) | Sharp polynomial nuclear norm and exact compatible Bloch gap readout | proved |
+| [BGS-TRACE-1524](mathematics/fixed-map/native_full_macro_translated_terminal_mark_field.md) | Native infinite terminal mark density and entire translated field on ordinary periodic support | proved |
+| [BGS-TRACE-1523](mathematics/fixed-map/native_full_grid_two_source_logarithmic_track_relinking.md) | All legal logarithmic-track translated two-source relinkings including exchanged endpoints | proved |
+| [BGS-TRACE-1522](mathematics/fixed-map/native_full_bloch_holonomy_group_prime_power_monodromy.md) | Full native Bloch holonomy group and fixed-dimension all-moment mixing | proved |
 | [BGS-TRACE-1521](mathematics/fixed-map/native_all_deck_character_polynomial_marked_word_transfer.md) | Polynomial native deck-character bound through arbitrary Heisenberg marked words | proved |
 | [BGS-TRACE-1520](mathematics/fixed-map/native_different_clock_scalar_far_residual_contour_deletion.md) | Actual different-clock scalar sewing and exponential far-residual deletion | proved |
 | [BGS-TRACE-1519](mathematics/fixed-map/native_galois_diameter_all_clock_exact_intensity.md) | Uniform generator diameter separation and exact all-clock cyclotomic intensity distinction | proved |
@@ -140,10 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1512](mathematics/fixed-map/native_log_track_all_relative_cycle_row_local_physical_cancellation.md) | Actual physical logarithmic track cancellation for arbitrary relative cycle lengths | proved |
 | [BGS-TRACE-1511](mathematics/fixed-map/nonnative_log_row_sharp_weighted_micro_charge_comparison.md) | Nonnative sharp logarithmic weighted-charge cap despite constant monitored gap | proved |
 | [BGS-TRACE-1510](mathematics/fixed-map/native_log_track_bounded_relative_cycles.md) | Actual logarithmic primitive track cancellation for all bounded relative cycle types | proved |
-| [BGS-TRACE-1509](mathematics/fixed-map/native_mixed_log_weyl_unmonitored_p0_overlap.md) | Mixed logarithmic Weyl estimates and high-dimensional unmonitored spectral overlap exclusion | proved |
-| [BGS-TRACE-1508](mathematics/fixed-map/native_log_track_transposition_local_analytic_gibbs_cancellation.md) | Signed physical cancellation for logarithmic primitive transposition tracks | proved |
-| [BGS-TRACE-1507](mathematics/fixed-map/native_core_good_logarithmic_track_matching.md) | Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking | proved |
-| [BGS-TRACE-1506](mathematics/fixed-map/native_static_spectral_pair_gram_all_label_log_atom_exclusion.md) | Static spectral pair Gram and uniform logarithmic atom exclusion for every nonzero native Weyl row | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

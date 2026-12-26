@@ -558,3 +558,7 @@ import Bgs.FarContourFinite
 import Bgs.LogTrackBareFinite
 
 import Bgs.NativeContourDiameterFinite
+
+import Bgs.PrimePowerMonodromyFinite
+
+import Bgs.NativeTerminalFinite

@@ -697,3 +697,10 @@ TRACE-1516 uses the same module only for exact rational cubic variance and posit
 ### Complex deck contour, native scalar sewing and marked-word return (TRACE-1517–1521)
 
 [NativeContourDiameterFinite.lean](Bgs/NativeContourDiameterFinite.lean) contains rational character mass and contour margins, scalar smooth-near area bound, Galois block and diameter guards, and finite two-/three-step noncommutative connected-return identities. Exact-head compilation pending. It does not formalize complex lifted dynamics, the semiclassical transfer Taylor bounds, long-word estimates or the BGS limit.
+
+
+### Prime-power monodromy and full translated terminal geometry (TRACE-1522–1524)
+
+[PrimePowerMonodromyFinite.lean](Bgs/PrimePowerMonodromyFinite.lean) contains the additive lattice monodromy identity, determinant and coprime sheet count. [NativeTerminalFinite.lean](Bgs/NativeTerminalFinite.lean) contains exact terminal exponent, rooted shift and finite absolute gain arithmetic. Exact compilation pending. The compact Lie/covering/Hopf classification, holomorphic and Gibbs transfer, and full scalar limit are not in Lean.
+
+TRACE-1525 uses the exact finite sign-cone weight exponent identity in NativeTerminalFinite. The operator multiplier and nuclear norm estimates and gap-transfer argument are not formalized.
