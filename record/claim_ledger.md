@@ -1,5 +1,13 @@
 # Claim ledger
 
+## 26 December 2026 — carrier-uniform static transfer, minimal-port averaging, exact phase conditioning
+
+- **BGS-TRACE-1548 (proved within the stated scope)**: [Quantitative static exterior transfer at every carrier and clock scale](../mathematics/fixed-map/native_quantitative_static_exterior_all_scales.md). For the literal 41-adic map, exact carrier-uniform exterior Cayley compression implies two-sided nonnegative count deficits bounded by rank N-1; radial Poisson difference normalized h/N is O(1/log N+h), compact Lipschitz local transfer O(1/log N+1/T), full signed transfer at clock T O(1/log N+log(2+T)/T), and exact nonstationary endpoint determinant factor with normalized discrepancy O(1/log N). No actual microscopic count cap, fixed sharp-endpoint o(N), discriminant value or signed limit is proved.
+- **BGS-TRACE-1549 (proved within the stated scope)**: [Minimal-port angular averaging and a coherent all-pair obstruction](../mathematics/fixed-map/minimal_port_angular_averaging_paley_obstruction.md). For arbitrary finite unitary and k coordinate ports, refresh k-1 phases independently and average the true spectral angle: the local Green determinant average is <=1 and microscopic projector determinant <=sin(x)^k; the number of refreshes is sharp universally. The independent two-port Haar formula is prior art (Graf-Vaghi); the correlated formula and a nonnative Paley simple-spectrum 41-adic family show all-pair Haar conditional means tending to zero, one-step transition gap and simplicity cannot bound the simultaneous deterministic pin. No literal tightness or spectral limit is asserted.
+- **BGS-TRACE-1550 (proved within the stated scope)**: [Deterministic phase-lattice conditioning and nonlinear marked spectral aliases](../mathematics/fixed-map/weak_sine_phase_lattice_palm_aliases.md). For arbitrary periodically unfolded spectra, weak Sine2 forces the exact bounded-pitch phase-lattice origins uniformly to Sine2; a quantitative bounded Laplace test and absolute summation of resonant nonlinear aliases, Palm environment product law, and exact Fourier-to-local-mark representation distinguish the issue from ordinary trace peaks. At literal N=41^33 existing return proves >.70603 of specified length-4.1 opposite teeth empty; an independent nonnative comparator has small ordinary traces throughout a superpolynomial time band while a marked trace exceeds .29. No actual asymptotic defect or solution of BGS is claimed.
+
+Neither BGS-TRACE-005 nor BGS-BGS-001 changes status.
+
 ## 26 December 2026 — historical proof review
 
 [Proof obligations, corrections and replay boundaries](audits/historical_20261226.md)

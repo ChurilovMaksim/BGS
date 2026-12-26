@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "eaf6de5fcae176ccaa94b70a224b598a8c899253",
+  "source_blob_sha": "c694e099726c40de31ee8ead37df7458641b30a6",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -50579,6 +50579,110 @@
       "verifiers": [],
       "formalization": [
         "formalization/Bgs/NativeTerminalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1548",
+      "title": "Quantitative static exterior transfer at every carrier and clock scale",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the literal 41-adic map, exact carrier-uniform exterior Cayley compression implies two-sided nonnegative count deficits bounded by rank N-1; radial Poisson difference normalized h/N is O(1/log N+h), compact Lipschitz local transfer O(1/log N+1/T), full signed transfer at clock T O(1/log N+log(2+T)/T), and exact nonstationary endpoint determinant factor with normalized discrepancy O(1/log N). No actual microscopic count cap, fixed sharp-endpoint o(N), discriminant value or signed limit is proved.",
+      "evidence": [
+        "evidence/research/quantitative_static_exterior_transfer/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_static_phase_averaging_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticPhaseAveragingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1549",
+      "title": "Minimal-port angular averaging and a coherent all-pair obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For arbitrary finite unitary and k coordinate ports, refresh k-1 phases independently and average the true spectral angle: the local Green determinant average is <=1 and microscopic projector determinant <=sin(x)^k; the number of refreshes is sharp universally. The independent two-port Haar formula is prior art (Graf-Vaghi); the correlated formula and a nonnative Paley simple-spectrum 41-adic family show all-pair Haar conditional means tending to zero, one-step transition gap and simplicity cannot bound the simultaneous deterministic pin. No literal tightness or spectral limit is asserted.",
+      "evidence": [
+        "evidence/research/quantitative_static_exterior_transfer/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_static_phase_averaging_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticPhaseAveragingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1550",
+      "title": "Deterministic phase-lattice conditioning and nonlinear marked spectral aliases",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For arbitrary periodically unfolded spectra, weak Sine2 forces the exact bounded-pitch phase-lattice origins uniformly to Sine2; a quantitative bounded Laplace test and absolute summation of resonant nonlinear aliases, Palm environment product law, and exact Fourier-to-local-mark representation distinguish the issue from ordinary trace peaks. At literal N=41^33 existing return proves >.70603 of specified length-4.1 opposite teeth empty; an independent nonnative comparator has small ordinary traces throughout a superpolynomial time band while a marked trace exceeds .29. No actual asymptotic defect or solution of BGS is claimed.",
+      "evidence": [
+        "evidence/research/quantitative_static_exterior_transfer/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativeStaticPhaseAveragingFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 1,

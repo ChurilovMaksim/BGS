@@ -40673,6 +40673,90 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1548",
+      "title": "Quantitative static exterior transfer at every carrier and clock scale",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_quantitative_static_exterior_all_scales.md",
+      "dependencies": [
+        "BGS-TRACE-1351",
+        "BGS-TRACE-1380",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-795",
+        "BGS-FM-008"
+      ],
+      "dependency_scope": "Independent internal proof audit; quantitative statements and countermodels are stated with exact boundaries. Finite Lean kernels and separate exact/numerical diagnostics do not formalize the analytic chain.",
+      "evidence": [
+        "evidence/research/quantitative_static_exterior_transfer/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_static_phase_averaging_finite.py"
+      ],
+      "boundary": "For the literal 41-adic map, exact carrier-uniform exterior Cayley compression implies two-sided nonnegative count deficits bounded by rank N-1; radial Poisson difference normalized h/N is O(1/log N+h), compact Lipschitz local transfer O(1/log N+1/T), full signed transfer at clock T O(1/log N+log(2+T)/T), and exact nonstationary endpoint determinant factor with normalized discrepancy O(1/log N). No actual microscopic count cap, fixed sharp-endpoint o(N), discriminant value or signed limit is proved.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeStaticPhaseAveragingFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1549",
+      "title": "Minimal-port angular averaging and a coherent all-pair obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/minimal_port_angular_averaging_paley_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-1349"
+      ],
+      "dependency_scope": "Independent internal proof audit; quantitative statements and countermodels are stated with exact boundaries. Finite Lean kernels and separate exact/numerical diagnostics do not formalize the analytic chain.",
+      "evidence": [
+        "evidence/research/quantitative_static_exterior_transfer/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_static_phase_averaging_finite.py"
+      ],
+      "boundary": "For arbitrary finite unitary and k coordinate ports, refresh k-1 phases independently and average the true spectral angle: the local Green determinant average is <=1 and microscopic projector determinant <=sin(x)^k; the number of refreshes is sharp universally. The independent two-port Haar formula is prior art (Graf-Vaghi); the correlated formula and a nonnative Paley simple-spectrum 41-adic family show all-pair Haar conditional means tending to zero, one-step transition gap and simplicity cannot bound the simultaneous deterministic pin. No literal tightness or spectral limit is asserted.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-GRAF-VAGHI-2006"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticPhaseAveragingFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1550",
+      "title": "Deterministic phase-lattice conditioning and nonlinear marked spectral aliases",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/weak_sine_phase_lattice_palm_aliases.md",
+      "dependencies": [
+        "BGS-TRACE-396",
+        "BGS-TRACE-1004",
+        "BGS-TRACE-832"
+      ],
+      "dependency_scope": "Independent internal proof audit; quantitative statements and countermodels are stated with exact boundaries. Finite Lean kernels and separate exact/numerical diagnostics do not formalize the analytic chain.",
+      "evidence": [
+        "evidence/research/quantitative_static_exterior_transfer/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For arbitrary periodically unfolded spectra, weak Sine2 forces the exact bounded-pitch phase-lattice origins uniformly to Sine2; a quantitative bounded Laplace test and absolute summation of resonant nonlinear aliases, Palm environment product law, and exact Fourier-to-local-mark representation distinguish the issue from ordinary trace peaks. At literal N=41^33 existing return proves >.70603 of specified length-4.1 opposite teeth empty; an independent nonnative comparator has small ordinary traces throughout a superpolynomial time band while a marked trace exceeds .29. No actual asymptotic defect or solution of BGS is claimed.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-SOSH-2000"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticPhaseAveragingFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

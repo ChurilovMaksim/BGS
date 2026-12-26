@@ -66902,3 +66902,653 @@ Combining this sharper bound with the unchanged exact bare nuclear estimate (1) 
 \] All spectral and trace arguments are unchanged. In particular the conditional exact compatible-grid trace bound (6) improves its polynomial prefactor to \(C_rN^{2r}\). This sharpens the supporting quantitative infrastructure, still with no uniform \(\delta_N\) claimed.
 \noindent\mbox{BGS-TRACE-1525}.
 \BgsSource{mathematics/fixed-map/native_bloch_polynomial_nuclear_norm_spectral_gap_transfer.md}{Proof and scope}.
+
+\paragraph{New scoped frontier result: \texttt{BGS-TRACE-1548}.}
+% Appended proof source SHA256: 65659fb1b44cd3d911e8fab36ec77c24ae33537c00497814be9001f6af59c3d8
+\section{Quantitative static exterior transfer at every carrier and
+clock
+scale}\label{quantitative-static-exterior-transfer-at-every-carrier-and-clock-scale}
+
+\textbf{Registry:} BGS-TRACE-1548.
+
+\subsection{Statement and boundary}\label{statement-and-boundary}
+
+Retain the literal fixed-coupling tower \(N=41^n\),
+\(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), with zero boundary
+character. Let \(Q=\operatorname{Ad} U_N|_{I^\perp}\). In the exact kick
+eigenbasis let \(P\) be the centered diagonal projection of rank
+\(d=N-1\), and use the complementary projection \(R\). In this splitting
+write \(Q=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)\),
+with the established uniform \(\|A\|\le\rho<1\) of TRACE-1351. For any
+\(\eta\in\mathbb T\) write \(V=\bar\eta Q\) and \(A',B',C',D'\) for its
+blocks. Set \[
+ X=(I-A')^{-1}B',\qquad W=D'+C'X=\bar\eta\bigl(D+C(\eta-A)^{-1}B\bigr).
+\] All conclusions below are uniform in the carrier \(\eta\); the
+exterior matrix changes with the carrier. They compare the
+\textbf{entire} signed or positive trace, not a sector and not a noisy
+or phase-averaged replacement.
+
+For \(T\ge2\) and fixed continuous real or complex weight \(w\)
+compactly supported in \((0,\infty)\), with \((tw(t))''\) a finite
+measure, one has \[
+ \frac{1}{NT}\left|\sum_{m\ge1}w(m/T)(\operatorname{Tr}V^m-\operatorname{Tr}W^m)\right|
+ \le C_w\left(\frac1{\log N}+\frac{\log(2+T)}{T}\right). \tag{1}
+\] In particular the canonical signed transfer at \(T=N,\eta=1\) has an
+explicit \(O(1/\log N)\) error. Further, for fixed \(K\ge1\),
+\(h=1-|z|\in(0,1/2]\), and \(|1-z|\le Kh\), define the unitary Poisson
+operator \(K_Y(z)=(1-|z|^2)(I-\bar z Y^*)^{-1}(I-zY)^{-1}\). Then \[
+ \frac hN|\operatorname{Tr}K_V(z)-\operatorname{Tr}K_W(z)|
+ \le C_K\left(\frac1{\log N}+h\log(2/h)\right). \tag{2}
+\] For every fixed compactly supported Lipschitz \(g\) and \(T\ge2\),
+put \(G_T(\theta)=\sum_{k\in\mathbb Z}g(T(\theta+2\pi k))\). The full
+smooth angle statistics satisfy \[
+ \frac1N\left|\sum_{\lambda=e^{i\theta}\in\operatorname{spec}V}G_T(\theta)-\sum_{\lambda=e^{i\theta}\in\operatorname{spec}W}G_T(\theta)\right|
+ \le C_g\left(\frac1{\log N}+\frac1T\right). \tag{3}
+\] Multiplicities are included. In particular (3) at scale \(1/N\) needs
+no a priori bound on the number of near-angle eigenvalues. It does not
+assert a similar hard-count discrepancy for discontinuous tests.
+
+The stationary multiplicities at each carrier coincide. With
+\(\det'(I-Y)=\prod_{\lambda\ne1}(1-\lambda)\) counted with multiplicity,
+the exact endpoint relation is \[
+ \frac{\det(I-A')\det'(I-W)}{\det'(I-V)}=\det_P(I-P E_1(V)P). \tag{4}
+\] Here \(E_1(V)\) is the orthogonal spectral projection, not an
+assumption of simplicity. Its logarithmic modulus implies
+\(N^{-1}|\log|\det'(I-W)|-\log|\det'(I-V)||=O(1/\log N)\). For
+\(\eta=1\) where the literal spectrum is simple (the registered FM-008
+on this tower), write \(H_{ia}=|\langle \psi_i,\varphi_a\rangle|^2\)
+from the exact kick and Floquet eigenbases, and \(H_c\) for the
+restriction between centered coordinate spaces. Then \[
+ \det'(I-W)=|\operatorname{Disc}U_N|\frac{\det(I-H_c^*H_c)}{\det(I-A)}. \tag{5}
+\] This transfers the logarithmic discriminant deficit test of TRACE-795
+to the static exterior to additive \(O(1/\log N)\) after division by
+\(N\). Neither the actual deficit, tightness, nor the sign or limit of
+the original Heisenberg band is determined.
+
+\subsection{Determinant identity and uniform lower
+bound}\label{determinant-identity-and-uniform-lower-bound}
+
+The only quantitative model inputs needed before the final discriminant
+step are the centered contraction and the aggregate spectral-arc
+estimate in TRACE-1380. The stationary graph identity
+\(V(Xy,y)=(Xy,Wy)\) proves unitarity of \(W\), and identifies the two
+stationary spaces bijectively.
+
+For \(|z|<1\) put \(f_z(\lambda)=(1-\lambda)/(1-z\lambda)\),
+\(L_z=P f_z(V)P|_P\). Schur elimination of the top block gives \[
+ \det[I-(P+zR)V]=\det(I-A')\det(I-zW).
+\] Dividing by \(\det(I-zV)\), the determinant of
+\(I-(1-z)PV(I-zV)^{-1}\) reduces to its \(P\)-block. Hence for complex
+\(z\) exactly \[
+ F(z):=\det L_z=\frac{\det(I-A')\det(I-zW)}{\det(I-zV)}. \tag{6}
+\] This identity is holomorphic and nonzero throughout the disk. Let
+\(\mu_\eta(J)=\operatorname{Tr}(P E_V(J)P)\) for circular angular arcs.
+Before scalar removal this diagonal measure is the sum of the
+convolutions \(\sigma_i*\widetilde\sigma_i\), rotated by \(\bar\eta\),
+where \(\sigma_i\) is the actual Floquet spectral probability of the
+kick basis vector \(\psi_i\) and \(\widetilde\sigma_i\) is reflection.
+Convolution mass is bounded by the supremum of the first factor on a
+translate of the arc, and scalar removal subtracts a positive measure.
+By TRACE-1380, Eq. quantitative-all-start-temporal-arc, and covering
+longer arcs by arcs of width comparable to \(1/\log N\), \[
+ \mu_\eta(J)\le C N(|J|+1/\log N). \tag{7}
+\] No dimension bound on the full spectral projection is required.
+
+For \(|\lambda|=1\), direct expansion gives \[
+ 2\operatorname{Re}((1-z)f_z(\lambda))=(1-|z|^2)|f_z(\lambda)|^2.
+\] Put \(\kappa=|1-z|/h\ge1\). Since
+\(P|I-V|^2P=2(I-\operatorname{Re} A')\ge 2(1-\rho)I\), the spectral
+theorem gives \[
+ s_{\min}(L_z)\ge (1-\rho)/[(1+|z|)\kappa],\qquad
+ \|I-L_z\|_1\le |1-z|\int |1-ze^{i\phi}|^{-1}\,d\mu_\eta(\phi). \tag{8}
+\] Indeed, pair the real-part identity with a unit vector in \(P\), and
+bound the denominator \(|1-z\lambda|\le1+|z|\); the second bound follows
+by decomposing \(P E_V(d\phi)P\) into positive summands. Singular-value
+perturbation in trace norm gives \(\sum_j|s_j(L_z)-1|\le\|L_z-I\|_1\).
+One may prove this standard finite matrix inequality by applying the
+Hermitian eigenvalue trace-norm inequality to the self-adjoint dilations
+(whose eigenvalues are the positive and negative singular values). On
+\(s\ge (1-\rho)/[2\kappa]\), \(|\log s|\le C_\rho\log(2+\kappa)|s-1|\),
+by separating \(s<1/2\) and \(s\ge1/2\). Thus \[
+ |\log|F(z)||\le C_\rho\log(2+\kappa)\,|1-z|\int |1-ze^{i\phi}|^{-1}\,d\mu_\eta(\phi). \tag{9}
+\] For \(\kappa\le K\), partition into an angular arc of width \(h\)
+around \(-\arg z\) and dyadic shells of width \(2^j h\). Equation (7)
+bounds (9) by \(C_K N((\log N)^{-1}+h\log(2/h))\). The same estimate
+holds in a disk of fixed fractional radius \(h\) about \(z\), with a
+larger fixed aperture. Harmonic interior gradient estimates for
+\(\log|F|\) and the unitary identity
+\(\operatorname{Tr}K_Y(re^{it})=\dim Y-2r\partial_r\log|\det(I-re^{it}Y)|\)
+yield (2), including the dimensional term \(hd/N\le h\).
+
+For the real radial ray there is a stronger estimate, needed below. Let
+\(r=1-h\ge1/2\) and \(J_h=\int h^2|1-r\lambda|^{-2}d\mu_\eta(\lambda)\).
+By (7) and dyadic shells with square decay, \(J_h\le CN(h+1/\log N)\).
+The identity above at real \(z=r\) gives \(\|L_r^{-1}\|\le C_\rho\).
+Compressing the scalar functional calculus and using
+\(\|P g(V)P\|_{\rm HS}^2\le\operatorname{Tr}(P|g(V)|^2P)\),
+\(\|I-L_r\|_{\rm HS}\le\sqrt{J_h}\) and
+\(\|h L'_r\|_{\rm HS}\le2\sqrt{J_h}\), since
+\(|1-\lambda|\le2|1-r\lambda|\). Furthermore \[
+ f'_r(\lambda)=r^{-1}\left[\frac{\lambda}{1-r\lambda}-\frac{h\lambda}{(1-r\lambda)^2}\right],\qquad
+ |h\operatorname{Re} f'_r(\lambda)|\le C(h+h^2|1-r\lambda|^{-2}).
+\] The second inequality uses
+\(\operatorname{Re}(1-r\lambda)^{-1}=(1+p_r(\arg\lambda))/2\). Separate
+the logarithmic derivative into the linear part and the remainder: \[
+ h\partial_r\log|F(r)|=\operatorname{Re}\operatorname{Tr}(hL'_r)+\operatorname{Re}\operatorname{Tr}[(L_r^{-1}-I)hL'_r].
+\] The linear part is bounded by \(C(Nh+J_h)\), the second by
+\(C_\rho J_h\) by Hilbert--Schmidt Cauchy--Schwarz. This shows the
+improved radial bound
+\(h|\operatorname{Tr}K_V(r)-\operatorname{Tr}K_W(r)|/N\le C(h+1/\log N)\).
+It is uniform in the carrier.
+
+\subsection{Exact boundary}\label{exact-boundary}
+
+At fixed \(N\) let \(z\uparrow1\) along the real axis. The stationary
+multiplicities agree by the graph map and \(f_z(V)\to I-E_1(V)\) in
+norm, so (6) gives (4). Since \(\operatorname{Re}V\ge2E_1(V)-I\),
+compressing gives \(PE_1(V)P\le(1+\rho)I/2\). Its trace is at most
+\(CN/\log N\) by (7). Thus the logarithm of the right side is between
+\(-C_\rho N/\log N\) and zero. By TRACE-1366 the one-step actual
+stochastic transition in the kick basis has maximum entry \(O(N^{-c})\)
+for some \(c>0\). Its centered matrix is \(A\):
+\(|\operatorname{Tr} A|+\|A\|_{\rm HS}^2=O(N^{1-c})\) (the
+Hilbert--Schmidt bound uses the stochastic row sums), and
+\(|\operatorname{Tr}(A')^k|\le\rho^{k-2}\|A\|_{\rm HS}^2\) for
+\(k\ge2\). The convergent determinant logarithm series bounds
+\(|\log|\det(I-A')||\) by \(O(N^{1-c})\), proving the endpoint rate. For
+\(\eta=1\), simplicity of the original spectrum identifies the centered
+stationary projector compression as \(H_c H_c^*\); the whole
+complementary product of adjoint eigenvalues gives
+\(\det'(I-Q)=\prod_{a<b}|\lambda_a-\lambda_b|^2=|\operatorname{Disc}U_N|\).
+Sylvester and (4) yield (5).
+
+For the explicit TRACE-795 comparison put
+\(D_N=N\log N-\log|\operatorname{Disc}U_N|\) and
+\(D_N^{\rm ext}=N\log N-\log|\det'(I-W)|\) at \(\eta=1\). Their
+normalized difference tends to zero, so \(V_N\le1152 D_N/N\) transfers
+with additive \(O(1/\log N)\); \(D_N^{\rm ext}/N=o(1)\) would force a
+vanishing band and a strict limsup below \(1/432\) would force a strict
+deficit from \(8/3\). No such estimate of the actual exterior deficit is
+asserted. The scalar excluded in \(Q\) costs \(O(1/N)\) at canonical
+normalization.
+
+\subsection{Exact sharp-count interlacing and quantitative local and
+signed
+transfer}\label{exact-sharp-count-interlacing-and-quantitative-local-and-signed-transfer}
+
+Write \(E=\ker(I-V)\), \(E'=\ker(I-W)\) and let \(J:y\mapsto(0,y)\) on
+\((E')^\perp\). This is an isometry into \(E^\perp\), by the stationary
+graph correspondence; its codimension there is exactly \(d\). On these
+nonstationary spaces put \[
+ H_Y=-i\left[2((I-Y)|_{\ker(I-Y)^\perp})^{-1}-I\right].
+\] For \(v\in(E')^\perp\), let \(u=((I-W)|_{(E')^\perp})^{-1}v\). The
+exact block identity \((I-V)(Xu,u)=(0,v)\), followed by projection onto
+\(E^\perp\), proves \(H_W=J^*H_VJ\); testing against \(J y\) removes the
+stationary projection. The Hermitian spectral parameter is
+\(\cot(\theta/2)\) for eigenvalue \(e^{i\theta}\), \(0<\theta<2\pi\). By
+finite-dimensional min-max interlacing, for \(0<t<\pi\) the two sharp
+count deficits \[
+ D_+(t)=n_V((0,t])-n_W((0,t]),\qquad
+ D_-(t)=n_V([-t,0))-n_W([-t,0))
+\] both lie between zero and \(d\) (including boundary eigenvalues via
+the closed half-line min-max rule). The central atom is identical.
+Choose a branch of angles with the antipodal point counted just once,
+and integrate the even scalar radial Poisson kernel
+\(p_r(t)=(1-r^2)/|1-re^{it}|^2\), decreasing on \([0,\pi]\). Stieltjes
+integration by parts gives exactly \[
+ h\bigl(\operatorname{Tr}K_V(r)-\operatorname{Tr}K_W(r)\bigr)
+ =dh p_r(\pi)+\int_0^\pi h(-p_r'(t))(D_+(t)+D_-(t))\,dt\ge0. \tag{10}
+\] The central multiplicities cancel and the total remaining dimensional
+difference is \(d\), regardless of the antipodal endpoint convention.
+With \(r=1-1/T\), \(h=1/T\), the factor \(-h p_r'(u/T)/T\) has a
+positive lower bound depending on fixed \(b>0\) on \(b/2\le u\le b\) for
+sufficiently large \(T\); directly it converges uniformly there to
+\(4u/(1+u^2)^2\). Combine the improved radial estimate and (10) to
+obtain \[
+ \frac1N\int_{b/2}^b [D_+(u/T)+D_-(u/T)]\,du
+ \le C_b\left(\frac1{\log N}+\frac1T\right).
+\] Rescaling \(u=2^{-j}v\), applying this to \(2^j T\), and summing the
+geometric factors yields the same bound on \([0,b]\). Hence (3) holds
+for every compactly supported Lipschitz \(g\), uniformly for bounded
+support and Lipschitz constant, by integration of its almost-everywhere
+derivative against the two deficits; the atom term cancels. Sharp
+central counts differ by \(o(N)\) on each fixed bounded interval of
+scaled radii off a set of vanishing Lebesgue measure (which may depend
+on the carrier) whenever \(T\to\infty\) with \(N\). For bounded \(T\)
+where the support wraps, the periodized test has total variation at most
+that of \(g\) over the line; interlacing and integration by parts give
+\(O_g(d/N)\), absorbed by the displayed estimate because \(T\) is then
+bounded in terms of the support. Nothing asserts pointwise \(o(N)\) at a
+prescribed discontinuous boundary or an actual \(O(N)\) count.
+
+For the full signed band let
+\(\psi_T(x)=T^{-1}\sum_{m\ge1}w(m/T)e^{imx/T}\). Two discrete summations
+by parts give \(|\psi_T'(x)|\le C_w/(1+x^2)\) for \(|x|\le\pi T\): the
+sampled values of \(tw(t)\) have absolute second-difference sum
+\(O(1/T)\), because its distributional second derivative is a finite
+measure. The same estimate for \(\psi_T\) holds by applying the result
+to \(w\), whose second derivative is also a finite measure since its
+support is a positive distance from zero. The normalized signed
+difference in (1) is the Stieltjes integral of \(\psi_T(T\theta)\)
+against the spectral-count difference divided by \(N\), with equal
+central atoms. Integrate the positive and negative halves by parts. The
+outer endpoints contribute \(O(T^{-2})\) since both deficits are at most
+\(d\). On \(0\le u\le2\) the integrated deficit bound above applies
+directly. On \(2^j\le u\le2^{j+1}\) use \(T_j=T/2^j\) and the
+corresponding bound on \(1\le v\le2\). This gives normalized integral of
+the deficit at most \(C 2^j((\log N)^{-1}+1/T_j)\) as long as \(T_j\) is
+larger than a fixed constant. Multiply by \(C2^{-2j}\) from the
+derivative, sum over \(j\le O(\log T)\), and bound the remaining far
+tail by \(d\) and the integrable derivative. The sum is
+\(O(1/\log N+\log(2+T)/T)\), proving (1). This derivation uses the
+positivity of the exact count interlacing, not a local count cap, and
+not a bound for the actual unweighted spectral law.
+
+
+\paragraph{New scoped frontier result: \texttt{BGS-TRACE-1549}.}
+% Appended proof source SHA256: 15e8deb2223baf4efa989ddfd724ff60497b09a106cc6148bc14d842890d4b76
+\section{Minimal-port angular averaging and a coherent all-pair
+obstruction}\label{minimal-port-angular-averaging-and-a-coherent-all-pair-obstruction}
+
+\textbf{Registry:} BGS-TRACE-1549.
+
+The general determinant-averaging principle is not new: the full
+independent Haar formula below is the unitary Cayley form of Graf--Vaghi
+(2006), Lemma 1, Eq. (4), arXiv:math-ph/0604033, and their
+higher-dimensional bound. TRACE-1349 already gives factorial bounds for
+an auxiliary independently refreshed phase ensemble on the actual kick
+basis. The additional statements here use one fewer randomized port by
+integrating the true spectral angle, isolate the correlated two-phase
+threshold, and give an explicit nonnative coherent obstruction
+simultaneously at every port pair. The literal zero-twist pair count
+remains open.
+
+\subsection{Minimal number of randomized
+ports}\label{minimal-number-of-randomized-ports}
+
+Let \(U\) be any finite unitary, \(J\) a set of \(k\ge1\) coordinates,
+and \(D\) a diagonal phase multiplier on \(J\), identity elsewhere; all
+outside phases may be absorbed into the fixed background. Write
+\(H_V(z)=(I-zV)^{-1}+(I-zV)^{-*}-I\). Independently refresh any \(k-1\)
+phases in \(J\) with normalized Haar law, fixing the last phase. For
+each \(0\le r<1\), \[
+ \mathbb E_{k-1}\int_0^{2\pi}\det[H_{DU}(re^{i\theta})]_{JJ}\,\frac{d\theta}{2\pi}\le1. \tag{1}
+\] All determinants here are of compressions. If \(I_\theta\) is the arc
+of half-width \(0<x\le\pi/2\) centered at \(-\theta\), the same average
+of \(\det[\mathbf1_{I_\theta}(DU)]_{JJ}\) is at most \((\sin x)^k\). In
+particular it is \(O(N^{-k})\) at Planck angular scale \(x=c/N\). The
+universal number of refreshed ports is sharp for \(k\ge2\).
+
+For the proof put \(E=J^c\) and
+\(T(z)=zU_{JJ}+z^2U_{JE}(I-zU_{EE})^{-1}U_{EJ}\). This is analytic,
+\(T(0)=0\), and \(\|T(z)\|\le |z|\) by unitarity: for
+\(y=z(I-zU_{EE})^{-1}U_{EJ}x\), \(U(x,y)=(T(z)x/z,y/z)\), with the case
+zero immediate. Schur elimination gives the compressed resolvent
+\((I-D_JT)^{-1}\), hence \[
+ F_T(D_J):=\det[H_{DU}(z)]_{JJ}=\frac{\det(I-TT^*)}{|\det(I-D_JT)|^2}. \tag{2}
+\] Write
+\(T=\left(\begin{smallmatrix}a&b\\ c&d\end{smallmatrix}\right)\),
+\(D_J=\operatorname{diag}(u,V)\), and \(f=a+b(I-Vd)^{-1}Vc\). Then
+\(\det(I-D_JT)=\det(I-Vd)(1-uf)\). Let \(x=(1,b(I-Vd)^{-1}V)\),
+\(M=I-TT^*>0\). Since \(xT=(f,x_EV^*)\), \[
+ 1-|f|^2=xMx^*\ge\det M/\det M_{EE},\qquad M_{EE}=I-dd^*-cc^*\preceq I-dd^*.
+\] The lower bound is the positive Schur complement, obtained by
+minimizing over rows with first coordinate one. Integrating \(u\) using
+\(\int|1-uf|^{-2}du=(1-|f|^2)^{-1}\) and determinant monotonicity gives
+\(\int F_T(\operatorname{diag}(u,V))du\le F_d(V)\). After \(k-1\) such
+pivots the remaining scalar entry \(s(z)\) of \(T(z)\) is analytic and
+contractive, vanishing at zero. Its remaining factor with fixed phase
+\(v\) is \(\operatorname{Re}(1+vs(z))/(1-vs(z))\), harmonic with value
+one at zero. Its angular mean is exactly one, proving (1). For the
+projector claim choose \(r=\cos x/(1+\sin x)\); the scalar Poisson
+kernel is at least \(1/\sin x\) throughout the arc. Compare positive
+operators and their compressed determinants. For sharpness take a
+diagonal background with two coincident unsampled eigenvalues: \(k-2\)
+refreshed phases leave the angular factor
+\(\int P_r^2=(1+r^2)/(1-r^2)\), unbounded. Simple diagonal examples with
+two unsampled eigenangles separated by \(o(1-r)\) have the same
+divergence by continuity and the exact Poisson convolution. For
+projector arcs, coincidence costs only one factor of arc length for the
+unsampled pair, giving order \(x^{k-1}\) instead of \(x^k\); separations
+\(o(x)\) also suffice. The angular average is not an independent
+physical kick phase; (1) does not concern the unrefreshed full pin for
+\(k\ge2\).
+
+\subsection{Exact two-port profiles}\label{exact-two-port-profiles}
+
+For strict \(2\times2\) contraction
+\(T=(\begin{smallmatrix}a&b\\c&d\end{smallmatrix})\), put
+\(p=ad-bc,\ \Delta=\det(I-TT^*)\), \(A=1+|d|^2-|a|^2-|p|^2\),
+\(B=d-\bar a p\). In (2), integrate the first phase \(u\) holding \(v\)
+fixed, obtaining \(\Delta/(A-2\operatorname{Re} Bv)\), where the
+denominator is strictly positive. Direct expansion gives
+\(A^2-4|B|^2=(\Delta+|b|^2+|c|^2)^2-4|bc|^2\). Integration thus gives
+the exact independent Haar mean \[
+ L(T)=\frac{\Delta}{\sqrt{[\Delta+(|b|-|c|)^2][\Delta+(|b|+|c|)^2]}}. \tag{3}
+\] In fact the pinned integrand is \(L(T)P_h(v)P_{(a-pv)/(1-dv)}(u)\),
+with \(h=2B/(A+\sqrt{A^2-4|B|^2})\), \(P_w(t)=(1-|w|^2)/|1-tw|^2\). To
+identify the prior result, set \(C=i(I+T)(I-T)^{-1}\),
+\(u_j=(x_j-i)/(x_j+i)\). Then
+\(\det(I-DT)=\det(X+iI)^{-1}\det(X+C)\det(I-T)\),
+\(\det\operatorname{Im}C=\Delta/|\det(I-T)|^2\). The Haar Jacobians
+cancel, yielding exactly the Graf--Vaghi integral (up to
+\(x\mapsto-x\)).
+
+For a correlated common phase \(u=e^{it},v=e^{i\varphi}e^{it}\), set
+\(S=\operatorname{diag}(1,e^{i\varphi})T\), eigenvalues
+\(\lambda_1,\lambda_2\), losses \(d_j=1-|\lambda_j|^2\). Poisson
+convolution gives instead \[
+ \int_\mathbb T F_T(e^{it},e^{i\varphi}e^{it})\,dt
+ =\frac{\Delta}{d_1d_2}\frac{1-|\det T|^2}{|\lambda_1-\lambda_2|^2+d_1d_2}. \tag{4}
+\] The measure in (4) is normalized. Schur triangular form with
+off-diagonal \(\nu\) gives \(\Delta=d_1d_2-|\nu|^2\), and
+\(|1-\lambda_1\bar\lambda_2|^2=|\lambda_1-\lambda_2|^2+d_1d_2\). This
+proves (4), including repeated eigenvalues. A sufficient uniform
+condition is \(|\lambda_1-\lambda_2|^2\gtrsim 1-|\det T|^2\), sharp in
+order for comparable near-unit normal spectra. In the example
+\(T=r(\begin{smallmatrix}\cos\epsilon&i\sin\epsilon\\i\sin\epsilon&\cos\epsilon\end{smallmatrix})\),
+\(\varphi=0\), the average (4) is exactly \((1+r^2)L(T)^2/(1-r^2)\). At
+\(r=e^{-1/N},\epsilon=\log N/N\), this is of order \(N/\log^2N\) while
+\(L(T)\asymp1/\log N\). This comparison holds at fixed \(T\), not by
+replacing a varying \(T(re^{i\theta})\) with a constant.
+
+\subsection{A coherent obstruction at every pair, with the true spectral
+angle}\label{a-coherent-obstruction-at-every-pair-with-the-true-spectral-angle}
+
+There is a family of simple-spectrum nonnative unitary matrices on the
+very tower \(q=41^n\) with one-step classical transition gap at least
+\(1-3/q\), all entries of the classical transition of size at most
+\(C/q\), and for \textbf{each} distinct coordinate pair \(J\), \[
+ \int L(T_J(re^{i\theta}))\,\frac{d\theta}{2\pi}\asymp_a \frac{\log q}{\sqrt q},\qquad
+ \int\det[H_U(re^{i\theta})]_{JJ}\,\frac{d\theta}{2\pi}\sim \frac q{2a},\qquad r=e^{-a/q},\ a>0. \tag{5}
+\] Thus excellent conditional two-port Haar means, even vanishing for
+all pairs simultaneously, together with simplicity and one-step mixing,
+cannot imply the pinned positive trace bound \(O(q^2)\). The full pinned
+adjoint Poisson trace at radius \(r^2\) (also at radius \(r\) by
+changing \(a\)) is \(\Theta_a(q^3)\) instead.
+
+To prove this, use the standard quadratic-character (Paley) matrix
+\(K_{xy}=\chi(x-y)\) of \(\mathbb F_q\), \(\chi(0)=0\), with all-ones
+matrix \(J_0\). Since \(q\equiv1\pmod4\), \(K^*=K\), \(KJ_0=0\), and
+\(K^2=qI-J_0\). The off-diagonal character sum follows from the count of
+\(s^2=t(t-1)\), which has \(q-1\) solutions by \((2t-1-2s)(2t-1+2s)=1\).
+Hence \(W=K/\sqrt q+J_0/q\) is a real symmetric unitary involution. Its
+eigenvalue multiplicities are \((q\pm1)/2\) by its trace one. The
+stochastic matrix \(P_{xy}=|W_{xy}|^2\) on the centered space is
+\(-I/q+2K/q^{3/2}\), with eigenvalues \(1/q,-3/q\).
+
+For every pair write \(H=W_{JJ}\). Its eigenvalues
+\(\mu_\pm=q^{-1}\pm|q^{-1}+\chi(i-j)/\sqrt q|=O(q^{-1/2})\) give the
+exact port return \(T_J(z)=I-(1-z^2)(I+zH)^{-1}\), with eigenvalues
+\(t_\mu=z(z+\mu)/(1+\mu z)\) and \[
+ 1-|t_\mu|^2=(1-r^2)\left[1+\frac{r^2(1-\mu^2)}{|1+\mu z|^2}\right]\asymp_a q^{-1}.
+\] Thus \(\Delta\asymp_a q^{-2}\) and
+\(|b|=|c|=|z(1-z^2)W_{ij}|/|(1+\mu_+z)(1+\mu_-z)|\asymp_a |1-z^2|/\sqrt q\).
+Formula (3) and integration of \((1+q\sin^2\theta)^{-1/2}\) give the
+first part of (5). For the pin, \(H_W(z)_{JJ}\) has eigenvalues
+\((1+\mu)P_r(e^{i\theta})/2+(1-\mu)P_r(-e^{i\theta})/2\). Integrating
+the determinant and using Poisson convolution gives exactly \[
+ \frac{1+\det H}{2}\frac{1+r^2}{1-r^2}+\frac{1-\det H}{2}\frac{1-r^2}{1+r^2}\sim q/(2a).
+\] The total pin at adjoint radius \(r^2\) is \(\Theta_a(q^3)\) since it
+has two clusters of multiplicity comparable to \(q\), or by summing the
+principal minors in the identity
+\(\int(\operatorname{Tr}H_W)^2=\operatorname{Tr}K_{\operatorname{Ad}W}(r^2)\)
+and adding \(\int\operatorname{Tr}H_W^2=q(1+r^2)/(1-r^2)=O(q^2)\).
+
+To remove degeneracy choose a diagonal unitary \(D_0\) with
+\(\|D_0-I\|\le q^{-5}\) and \(D_0 W\) simple. Such points exist in every
+phase box: TRACE-1349's fully independent second-factorial bound,
+applied to this fixed middle matrix and a partition into \(M\) arcs,
+bounds the probability of repeated eigenvalues by \(q^2/(2M)\) for all
+\(M\). The transition matrix remains exactly the same. On radius \(r\)
+the full resolvent changes in norm by \(O_a(q^{-3})\); compressed
+resolvents have real part at least \(I/2\), hence inverse norm at most
+two, and each \(T_J\) changes by \(O_a(q^{-3})\), uniform in pair and
+angle. The losses remain \(\asymp_a q^{-1}\), therefore
+\(\Delta\asymp_a q^{-2}\). Each off-diagonal magnitude differs by
+\(O_a(q^{-3})\), so \(|b|+|c|\asymp_a |1-z^2|/\sqrt q\) (the original
+minimum is order \(q^{-3/2}\)); \(||b|-|c||=O_a(q^{-3})\). This proves
+the first asymptotic in (5) for the perturbed family via (3). The
+positive compressed kernels have norm \(O_a(q)\), hence their
+determinants change by \(O_a(q^{-2})\) uniformly, retaining the second
+asymptotic. The clusters of original eigenangles stay within
+\(O(q^{-5})\) by unitary spectral perturbation (or use the integrated
+principal minors), so the full adjoint Poisson lower bound persists.
+
+These are not literal quantized cat maps and do not reproduce the
+higher-time native estimates. The example says exactly which information
+is insufficient: conditional phase averaging, simplicity and one-step
+mixing. It does not refute BGS or give a counterexample to a proof using
+additional physical chronology. The required deterministic simultaneous
+pin control remains open.
+
+
+\paragraph{New scoped frontier result: \texttt{BGS-TRACE-1550}.}
+% Appended proof source SHA256: f01e05c0b816f871ce0d7348162f92cac337b700b8131a627dcc032b8cb5e69f
+\section{Deterministic phase-lattice conditioning and nonlinear marked
+spectral
+aliases}\label{deterministic-phase-lattice-conditioning-and-nonlinear-marked-spectral-aliases}
+
+\textbf{Registry:} BGS-TRACE-1550.
+
+This extends the joint-origin disintegration of TRACE-396 and the
+phase-uniform truncated grid-energy argument of TRACE-1004. The new
+conclusions concern actual exact (Haar-null) lattice offsets, a finite
+quantitative test, a nonlinear alias identity and marked Palm traces. No
+literal asymptotic spectral law is assumed proved. Let \(X_N\) be the
+periodic extension of \(N\) eigenangle labels, unfolded on the circle of
+length \(N\), with multiplicities. Write \(\tau_s\) for translation by
+\(-s\), and let \(T\) be a positive integer and \(D=N/T\). Define
+probability laws on locally finite counting measures on \(\mathbb R\)
+with the vague topology: \[
+ \mu_N=N^{-1}\int_0^N\delta_{\tau_s X_N}\,ds,\qquad
+ \nu_N^u=T^{-1}\sum_{j=0}^{T-1}\delta_{\tau_{u+jD}X_N}.
+\] Exactly \(\nu_N^{u+D}=\nu_N^u=(\tau_u)_*\nu_N^0\) and
+\(\mu_N=D^{-1}\int_0^D\nu_N^u du\).
+
+\subsection{Uniform conditioning on all exact
+phases}\label{uniform-conditioning-on-all-exact-phases}
+
+If \(D=D_N\to D_*>0\) finite and \(\mu\) is stationary and ergodic under
+\(\tau_{D_*}\), then \(\mu_N\Rightarrow\mu\) is equivalent to
+\(\nu_N^0\Rightarrow\mu\), and also to \[
+ \sup_{0\le u\le D_N} d_{\mathrm{BL}}(\nu_N^u,\mu)\longrightarrow0. \tag{1}
+\] Here the bounded Lipschitz metric is taken using a compatible
+complete separable metric for the vague topology; the conclusion is weak
+convergence, not total variation. If \(D_N\to0\), stationarity suffices.
+Consequently for the Sine\(_2\) target (mixing under every nonzero
+translation) any bounded sequence of pitches works by subsequences. In
+particular every exact or moving phase in the actual Pell comb of pitch
+\(41/5\) must have that same limit. The result remains true after mixing
+the conditional laws against any sequence of probability distributions
+on offsets, including point masses and laws supported on sets of
+arbitrarily small phase measure.
+
+Proof: if \(\mu_N\Rightarrow\mu\), let compact \(K\) contain at least
+\(1-\epsilon\) of all \(\mu_N\) and set
+\(K'=\{\tau_v\xi: |v|\le\sup_N D_N,\xi\in K\}\), compact by joint
+continuity. For every \(u,s\in[0,D_N]\), \(\nu_N^u(K')\ge\nu_N^s(K)\);
+average in \(s\) to get uniform tightness. A subsequential limit
+\(\nu_N^0\Rightarrow\nu\) is invariant under \(\tau_{D_*}\) by joint
+continuity and compact approximation. Its averaged translates over
+\([0,D_*]\) have barycenter \(\mu\). Each is invariant, so extremality
+of the ergodic law \(\mu\) forces equality almost everywhere, and
+continuity forces equality everywhere, including zero. For moving
+\(u_N\) take a converging subsequence and translate; a sequential
+contradiction proves (1). When \(D_N\to0\) the same compact coupling
+gives weak distance tending to zero directly, without ergodicity. The
+converse follows by averaging (or by translating the limit \(\nu_N^0\)).
+For Sine\(_2\) the discrete mixing assertion also follows directly by
+factorization of local Laplace determinants in the limit of separated
+windows, since cross sine-kernel entries tend to zero and the
+determinantal series is dominated by the Hadamard bound, as in
+TRACE-1004.
+
+The bounded pitch condition cannot be dropped: when \(D_N\to\infty\),
+take a deterministic Sine-generic approximating array (TRACE-396) and
+move at most \(T=o(N)\) points to the exact teeth \(jD_N\). A uniform
+origin sees a changed point in any fixed compact interval with
+probability at most its length times \(2T/N\); the weak limit is
+unchanged. Every tooth origin now sees an atom at zero, an event closed
+for vague convergence and of zero Sine probability. Thus (1) fails. The
+nonergodic stationary uniform translate of the unit lattice versus its
+exact pinned lattice at pitch one is the analogous finite-pitch
+obstruction. Neither construction is native.
+
+\subsection{Quantitative finite local test and resonant
+aliases}\label{quantitative-finite-local-test-and-resonant-aliases}
+
+For \(\phi\in C_c^1(\mathbb R)\), \(\phi\ge0\), with support span at
+most \(L\), let \(F(\xi)=\exp(-\int\phi\,d\xi)\), \(c_N(u)=\nu_N^u F\)
+and \(p=\mathbb E_{\rm Sine_2}F\). The derivative of \(c_N\) is bounded
+by
+\(K=\|\phi'\|_\infty D(\lfloor L/D\rfloor+1)\le\|\phi'\|_\infty(L+D)\).
+Indeed each original label, including all its wrapped copies on the
+line, can enter the support at most \(\lfloor L/D\rfloor+1\) times in
+the full \(T\)-origin sum. This bound uses only total label count, not a
+local count moment. For integer \(s\ge1\) with \(sD>L\), define the
+bounded continuous observable \[
+ A_M(\xi)=\frac1M\sum_{j=0}^{M-1}F(\tau_{jsD}\xi),\qquad E_N=\mu_N[(A_M-p)^2].
+\] Cyclic invariance and Jensen give
+\(E_N\ge D^{-1}\int_0^D|c_N(u)-p|^2du\). If \(H=\|c_N-p\|_\infty\), the
+circle Lipschitz cone based at a maximizing offset gives the sharp
+profile bound \[
+ E_N\ge\frac{2}{D}\int_0^{D/2}(H-Kx)_+^2dx
+ =\frac{2[H^3-(H-KD/2)_+^3]}{3KD}, \tag{2}
+\] with \(H^2\) at \(K=0\). For Sine\(_2\),
+\(\mathbb E[(A_M-p)^2]\le1/(4M)\): for two such distinct windows the
+Laplace mixed expectation is the determinant of
+\(I-\sqrt h\,\mathcal K\sqrt h\), where \(h=1-\exp(-\sum\phi_j)\) and
+\(\mathcal K\) is the Sine projection kernel. The support blocks are
+disjoint, and the positive block determinant is at most the product of
+its principal determinants by Hadamard--Fischer, first on finite-rank
+compressions, then in trace norm. Thus covariances are nonpositive and
+each variance is at most \(1/4\). Any persistent fixed-phase deviation
+\(H\ge\delta>0\) for fixed \(D>0\) yields a single bounded local
+weak-limit witness \((A_M-p)^2\): choose fixed \(M\) so its Sine
+expectation is below the positive lower bound (2). For \(D_N\to D_*>0\)
+choose \(sD_*>L\) with strict margin; joint continuity and tightness
+permit replacing the moving finite test by the fixed one in the limit.
+No prelimit count moment is needed here.
+
+Put \(g_N(x)=F(\tau_xX_N)\) and
+\(a_m=N^{-1}\int_0^N g_N(x)e^{-2\pi imx/N}dx\). The Fourier coefficients
+of \(c_N\), with phase \(u/D\), are precisely \(a_{kT}\). Splitting at
+any integer \(J\ge1\), Plancherel and the uniform derivative bound give
+\[
+ \sum_{k\ne0}|a_{kT}|\le\sqrt{2J}\left(D^{-1}\int_0^D|c_N-p|^2du\right)^{1/2}
+       +\sqrt{2/J}\, DK/(2\pi). \tag{3}
+\] The sum tends to zero under weak Sine\(_2\) convergence for bounded
+pitches, by (1), first fixing the cutoff then increasing it. All nonzero
+nonlinear aliases along the comb vanish jointly in absolute sum, unlike
+an individual unweighted trace. The entire statement includes times
+arbitrarily higher than the Heisenberg scale, with no second moment
+assumption on the finite spectra.
+
+\subsection{Marked eigenvalue environments and the exact local Fourier
+bridge}\label{marked-eigenvalue-environments-and-the-exact-local-fourier-bridge}
+
+Assume now \(D_N\to D_*>0\) and weak Sine\(_2\), and let \(G\) be any
+bounded continuous local function of a configuration rooted at a label.
+Then the actual empirical joint law of eigenphase modulo \(D_N\) and
+rooted configuration tends weakly to Haar on the phase circle times Sine
+Palm law. In particular for every fixed nonzero integer \(k\), \[
+ N^{-1}\sum_{x\in X_N\cap[0,N)}e^{2\pi ikx/D_N}G(\tau_xX_N)\longrightarrow0. \tag{4}
+\] To justify the needed linear count integrability, for a bounded
+interval \(I\) let \(I^+=I+[-C,C]\) with \(C\ge\sup D_N\). By
+translating between phases and averaging, uniformly in \(u\) one has
+\(\nu_N^u[n_I\mathbf1_{n_I>K_0}]\le\mu_N[n_{I^+}\mathbf1_{n_{I^+}>K_0}]\).
+The right side tends uniformly to zero as \(K_0\to\infty\) because the
+measures have unit mean intensity and their local counts converge to the
+Sine counts at null-boundary intervals. This extends (1) to continuous
+local Campbell cylinders with linear count growth: match the finitely
+many labels, including multiplicities, on a larger compact interval with
+no endpoint atoms, translate each, and apply rooted local continuity.
+The same count tightness and local test class determine the joint weak
+law. Choose a continuous compact partition of unity \(w\) with
+\(\sum_{j\in\mathbb Z}w(t-j)=1\), and take
+\(\phi_N(y)=D_N^{-1}w(y/D_N)h(y/D_N)\) for continuous one-periodic
+\(h\). The cylinder \(\sum_{y\in\xi}\phi_N(y)G(\tau_y\xi)\) averaged at
+\(\nu_N^0\) equals the marked empirical mean exactly by the partition of
+unity. The limit, by the Campbell identity, is
+\((\int_0^1 h)\mathbb E_{\rm Palm}G\). This proves (4) and the weak
+product law; the conclusion is absolute phase-bin discrepancy, not
+relative convergence for bins with vanishing Haar measure.
+
+Conversely for every bounded continuous local cylinder \(F\) of radius
+\(R\), with \(F_0=F(\varnothing)\), let \(\beta\in C_c\) be nonnegative
+and equal to one on \([-R,R]\). For any \(\kappa=m/N\ne0\) define \[
+ M_{F,\kappa}(\xi)=\int\beta(-s)e^{-2\pi i\kappa s}\frac{F(\tau_s\xi)-F_0}{\max(1,\sum_{z\in\xi}\beta(z-s))}\,ds.
+\] This is bounded, continuous and local (uniformly bounded by
+\(2\|F\|_\infty\int\beta\)). The exact finite identity, including
+multiplicities and periodic wrapping, is \[
+ a_m=N^{-1}\sum_{x\in X_N\cap[0,N)}e^{-2\pi imx/N}M_{F,\kappa}(\tau_xX_N). \tag{5}
+\] Indeed on the support of \(F(\tau_sX_N)-F_0\) the local count
+weighted by \(\beta\) is at least one, so the sum of the weights divided
+by this count is exactly one. Insert this partition into the defining
+Fourier coefficient, and change the origin variable relative to each
+label, using periodicity. The constant term cancels at every nonzero
+integer frequency. This explains why convergence of ordinary traces is
+insufficient for the nonlinear phase problem; conversely disappearance
+of all fixed nonzero resonant marked traces removes each alias by (5),
+and the Lipschitz estimate/compactness gives uniform tooth--continuum
+agreement on smooth Laplace tests. For moving pitches tending to a
+positive limit, the marks in (5) converge uniformly when \(\kappa\)
+converges, by their bounded compact integral, so no moving-mark
+hypothesis is needed.
+
+\subsection{One exact finite physical
+calibration}\label{one-exact-finite-physical-calibration}
+
+TRACE-832 proves the literal normalized demodulated return
+\(\operatorname{Re}(\bar\omega\operatorname{tr}_N U^T)>.96415\) at
+\(N=41^{33}\), \(T=5N/41\). At tooth centers
+\(c_j=N\arg\omega/(2\pi T)+jD\), choose the disjoint opposite half-tooth
+intervals \([c_j+D/4,c_j+3D/4]\), length 4.1. Every label in their union
+has demodulated cosine at most zero, hence costs at least one towards
+the deficit \(.03585N\). At least the fraction \(1-.03585(41/5)=.70603\)
+of these intervals is empty (strictly greater by the strict return
+bound). A compact smooth nonnegative Laplace test supported on this
+opposite interval, with value ten on its concentric subinterval of
+length four, has pinned conditional mean greater than .70603. In Sine or
+finite Haar CUE the same bounded mean is at most
+\(e^{-4}+e^{-10}<.0184\): use the determinantal void bound
+\(\det(I-\mathcal K_I)\le e^{-\operatorname{Tr}\mathcal K_I}\) and
+intensity one in unfolded coordinates (the stronger void comparison from
+TRACE-1131 also applies). This is a fixed-dimensional native phase-slice
+diagnostic, not an infinite-tower recurrence and not a proof of
+inequality (4) failing in the limit.
+
+\subsection{An abstract comparator with no ordinary trace
+peaks}\label{an-abstract-comparator-with-no-ordinary-trace-peaks}
+
+For \(N=41R,T=5R,D=41/5\), build exactly 41 labels in each length-41
+block as follows, independently across blocks. Take \(t\) uniform in
+\([0,1]\), choose uniformly which of the five teeth has five single
+labels and which four have four. In every tooth put doublets at offsets
+\(2t,2+2t\) and singles at \(4+4.2(j+t)/s\), \(0\le j<s\), \(s=4\) or 5.
+There are exactly 20 doublet labels and 21 singles per block. Expected
+label density is identically one because doublet expectations cover
+length four and the expected \(4.2\) singles cover length 4.2 in each
+tooth. Every nonzero integer ordinary normalized Fourier trace has mean
+zero. Independence across blocks and a real/imaginary bounded-summand
+Hoeffding estimate with union bound gives deterministic choices with
+\(\sup_{1\le m\le\exp(R^{1/3})}|\operatorname{tr}_N U^m|=O(R^{-1/4})\)
+(probability bound \(\exp[-c\sqrt R+R^{1/3}]\)). Yet for
+\(G(\xi)=\min(1,(\int(1-10|y|)_+d\xi-1)_+)\), the mark is one at each
+doublet and zero at singles except possibly boundary ones. Within each
+tooth nonzero spacings are at least .84; across a tooth/block boundary
+at most the adjacent single can acquire a positive mark, so at most one
+single per block (the last) has this issue, since the \emph{same} \(t\)
+is used for the entire block. The independent bounded block averages of
+doublet contributions to frequency \(T\) converge by the law of large
+numbers to \(\int_0^{20/41}e^{2\pi iu}du\), of magnitude
+\(\sin(20\pi/41)/\pi>.318\). Arbitrary boundary singleton contributions
+cost at most \(1/41\), leaving a positive marked amplitude exceeding
+.29. Independent perturbations of all unfolded labels by at most
+\(\exp(-2R^{1/3})\) guarantee simple spectra almost surely while
+preserving all these amplitude estimates, by uniform Lipschitz
+perturbation for the bounded local mark on this array and the ordinary
+time band. This is a nonnative obstruction: even absence of ordinary
+trace peaks on a superpolynomial time band does not establish (4). It
+does not characterize the literal map.

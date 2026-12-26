@@ -566,3 +566,5 @@ import Bgs.NativeTerminalFinite
 import Bgs.HistoricalProofKernels
 import Bgs.HistoricalWitnessBounds
 import Bgs.HistoricalQuartic
+
+import Bgs.NativeStaticPhaseAveragingFinite

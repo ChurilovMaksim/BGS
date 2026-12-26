@@ -541,6 +541,14 @@
           ],
           "mapping": "Sine projection kernel is translation invariant and a locally trace-class Hermitian positive contraction. Theorem 7 supplies ergodicity/mixing, not convergence for the deterministic map.",
           "checked_on": "2026-10-06"
+        },
+        {
+          "role": "discrete translation mixing of Sine process for exact phase conditioning",
+          "project_sources": [
+            "mathematics/fixed-map/weak_sine_phase_lattice_palm_aliases.md"
+          ],
+          "mapping": "Sine Fourier projection is translation invariant and falls in the Hermitian locally trace-class convolution class; Theorem 7 gives mixing. The conditioned exact offset theorem and finite Palm alias tests are internal proofs, not a literal fixed-map limit.",
+          "checked_on": "2026-12-26"
         }
       ]
     },
@@ -2288,6 +2296,25 @@
       "checked_on": "2026-12-26",
       "source_url": "https://users.renyi.hu/~p_erdos/1948-02.pdf",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261226_trace1485.json#EXT-ERDOS-TURAN-1948-DISCREPANCY"
+    },
+    {
+      "id": "EXT-GRAF-VAGHI-2006",
+      "title": "A remark on an estimate by Minami",
+      "authors": [
+        "Gian Michele Graf",
+        "Alessio Vaghi"
+      ],
+      "identifier": "arXiv:math-ph/0604033v1",
+      "pinned_version": "v1, 14 April 2006",
+      "locator": "PDF p. 2, Lemma 1, Eq. (4), and Lemma 2",
+      "checked_on": "2026-12-26",
+      "source_url": "https://arxiv.org/abs/math-ph/0604033",
+      "dependency_role": "Prior exact determinant averaging and higher-order bound, identified by Cayley transform",
+      "mapping": "The strict contraction two-port full Haar formula is the Cayley transform of their self-adjoint integral, using C=i(I+T)(I-T)^(-1) and the circle-to-line Haar Jacobians. The new one-fewer-port result uses the true angular harmonic mean in the remaining scalar and is proved internally. No claim of priority for the general determinant averaging method and no deterministic fixed-map transfer is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/minimal_port_angular_averaging_paley_obstruction.md",
+        "literature/graf_vaghi_2006_minimal_port_20261226.md"
+      ]
     }
   ]
 }

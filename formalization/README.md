@@ -714,3 +714,8 @@ the changed-edge rank minor, the Cayley summation, the quadratic
 hyperbolic recurrence and the greedy sign construction. Each declaration
 states its own hypotheses. Analytic reductions and external results
 remain outside these formal proofs.
+
+
+### Static carrier determinant, finite two-port and phase-lattice algebra (TRACE-1548–1550)
+
+[NativeStaticPhaseAveragingFinite.lean](Bgs/NativeStaticPhaseAveragingFinite.lean) checks only the scalar Schur numerator and unit-circle positivity identity, two-port discriminant and correlated distance identities, and rational void-fraction/cubic arithmetic. It does not formalize the analytic spectral transfers, angular integral inequalities, Paley asymptotic family, point-process compactness/mixing, or BGS.
