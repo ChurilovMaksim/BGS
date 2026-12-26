@@ -10116,6 +10116,202 @@
       "source": "mathematics/fixed-map/native_bloch_polynomial_nuclear_norm_spectral_gap_transfer.md",
       "disposition": "2026-12-26: On the exact equivariant analytic Fourier cover of the literal balanced Bloch tensor transfer, a shrinking anisotropic weight a=1/N bounds the bare dilation nuclear norm by C_r N^(2r). An exact 16 sign-cone factorization writes each weighted multiplier block as two diagonal contractions and one complex-shift multiplication of uniformly bounded norm on an O(1/N) strip, so the complete exact transfer nuclear norm is C_r N^(2r). A conditional symbolic spectral gap delta_N then transfers by exact trace power sums to the analytic spectrum and yields compatible-grid moment error <=C_r N^(2r) exp(-c_r delta_N(m-1)), eliminating unknown dimension-dependent resolvent prefactors; delta_N N/log N to infinity would suffice at Heisenberg scale. No dimension-uniform gap or pinned zero-twist conclusion.",
       "review": "evidence/research/native_bloch_polynomial_nuclear_norm_spectral_gap_transfer/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1548",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_quantitative_static_exterior_all_scales.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: For the literal 41-adic map, exact carrier-uniform exterior Cayley compression implies two-sided nonnegative count deficits bounded by rank N-1; radial Poisson difference normalized h/N is O(1/log N+h), compact Lipschitz local transfer O(1/log N+1/T), full signed transfer at clock T O(1/log N+log(2+T)/T), and exact nonstationary endpoint determinant factor with normalized discrepancy O(1/log N). No actual microscopic count cap, fixed sharp-endpoint o(N), discriminant value or signed limit is proved. Dependency scope: Independent internal proof audit; quantitative statements and countermodels are stated with exact boundaries. Finite Lean kernels and separate exact/numerical diagnostics do not formalize the analytic chain. Active claim row SHA-256 at admission: ed4112c99cf9f46bfa87b7739780ccb299824dc49fecd9b18e2c658485e19260. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/quantitative_static_exterior_transfer/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1549",
+      "state": "proved",
+      "source": "mathematics/fixed-map/minimal_port_angular_averaging_paley_obstruction.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: For arbitrary finite unitary and k coordinate ports, refresh k-1 phases independently and average the true spectral angle: the local Green determinant average is <=1 and microscopic projector determinant <=sin(x)^k; the number of refreshes is sharp universally. The independent two-port Haar formula is prior art (Graf-Vaghi); the correlated formula and a nonnative Paley simple-spectrum 41-adic family show all-pair Haar conditional means tending to zero, one-step transition gap and simplicity cannot bound the simultaneous deterministic pin. No literal tightness or spectral limit is asserted. Dependency scope: Independent internal proof audit; quantitative statements and countermodels are stated with exact boundaries. Finite Lean kernels and separate exact/numerical diagnostics do not formalize the analytic chain. Active claim row SHA-256 at admission: 31224263f1d9c0d507cb861a85fe6833153332f2361b71ac728bfac18becc483. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/quantitative_static_exterior_transfer/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1550",
+      "state": "proved",
+      "source": "mathematics/fixed-map/weak_sine_phase_lattice_palm_aliases.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: For arbitrary periodically unfolded spectra, weak Sine2 forces the exact bounded-pitch phase-lattice origins uniformly to Sine2; a quantitative bounded Laplace test and absolute summation of resonant nonlinear aliases, Palm environment product law, and exact Fourier-to-local-mark representation distinguish the issue from ordinary trace peaks. At literal N=41^33 existing return proves >.70603 of specified length-4.1 opposite teeth empty; an independent nonnative comparator has small ordinary traces throughout a superpolynomial time band while a marked trace exceeds .29. No actual asymptotic defect or solution of BGS is claimed. Dependency scope: Independent internal proof audit; quantitative statements and countermodels are stated with exact boundaries. Finite Lean kernels and separate exact/numerical diagnostics do not formalize the analytic chain. Active claim row SHA-256 at admission: 5f46bd7f08171b3abc3e2f2e64cd7a8f8e23c1b7dccb007711186bc2cce7b021. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/quantitative_static_exterior_transfer/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1551",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: At literal N=41^n, phase-uniform one-copy joint gap with the two anchors and all unwrapped windings up to any N^alpha, alpha<b_tau, is Theta(1/log N), including at phase +1. Positive Fejer and sine-taper family gives at least c N^kappa/log N modes below C/log²N in weighted traceless positive pencil; if anchors have fixed positive weights all modes are above c/log²N. Not the transfer spectral radius and no higher-degree or pinned law. Dependency scope: Independent internal proof audit of exact statement and cited model input. The conditional native inequality remains open where stated; finite diagnostics/Lean algebra do not certify its analytical limit. Active claim row SHA-256 at admission: 16a066ae9deabeba179fddffe1b08cf93c415a6d5fe631539f0fecdaaa9b306a. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_bridge_dpp_rigidity/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1552",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: For any finite stationary Markov chain with unitary edge maps on complementary fibers, equal-endpoint equal-length conditional unitary bridge means define positive H_s; backward minorization gives squared nonnormal transfer norm <=1−c times mean minimum bridge eigenvalue. Exact monotone amplification and operator approximation stability; on the preselected native finite-word representative transfer, N hbar/( (t+v) log N )→∞ suffices for compatible all-Bloch Heisenberg moments. The native quantitative hypothesis, higher tensor spectral gap and distinguished twist transfer remain open. Dependency scope: Independent internal proof audit of exact statement and cited model input. The conditional native inequality remains open where stated; finite diagnostics/Lean algebra do not certify its analytical limit. Active claim row SHA-256 at admission: 5f4152a59f0bcac1f04b07debd9842a0fddd4e4ac76315bf1e4e86a63a85b72f. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_bridge_dpp_rigidity/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1553",
+      "state": "proved",
+      "source": "mathematics/fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: For translation-invariant matrix Fourier-multiplier DPP of intensity one, bounded two-hit coefficient <=pi²/36 forces Sine2 via rank-one purification and sharp variance. Scalar entire post-Heisenberg plateau forces Sine2 with sharp L1<=sqrt(8J); marked pure projection without microscopic repulsion can match all plateau bands but have non-Sine weak law, also realized by deterministic finite arrays. No native multiplier-DPP structure or literal limit established; scalar curvature and displacement precedents explicitly credited. Dependency scope: Independent internal proof audit of exact statement and cited model input. The conditional native inequality remains open where stated; finite diagnostics/Lean algebra do not certify its analytical limit. Active claim row SHA-256 at admission: 7df8139f43c7cfefe0e6e37b4875791276d3c250ecee623ebc036bc7ffcd9439. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_bridge_dpp_rigidity/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1554",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_homoclinic_bridge_coupling_without_rare_path_loss.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: True native same-endpoint bridge coupling eliminates rare path loss and yields a positive degree-one and degree-two adjoint-isotypic bridge gap at logarithmic clocks; small whole complement gap requires nonstationary leakage on central-date near-zero patches. Complementary higher irreducible bridge gap and pinned return remain open. General converse from long singular contraction to all-start bridge loss. Dependency scope: Independent internal proof audit of exact statement and cited model input; conditional native inequalities remain open where stated, and finite diagnostics/Lean algebra do not certify analytical limits. Active claim row SHA-256 at admission: ad43a79911a1f9df9d5760ea890a76233972e1e7f67e29b24df760f59761d3cb. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_bridge_dlr_void/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1555",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_conditional_discriminant_dlr_resampling.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Conditional on native D_N=O(N) and vanishing bounded circular determinant-resampling residual, finite electric energy and canonical beta=2 DLR uniqueness yield weak Sine-2 convergence. Discriminant cap controls local squared-count logarithmic moment, hence conditional weak Sine convergence implies full V_N→8/3. Neither discriminant cap nor residual proved for the native spectrum; uniqueness uses identified preprint theorem. Dependency scope: Independent internal proof audit of exact statement and cited model input; conditional native inequalities remain open where stated, and finite diagnostics/Lean algebra do not certify analytical limits. Active claim row SHA-256 at admission: 67f89546e2c28e88566b96a7414771a47c330d95e0d02e9342ba38123c20d281. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_bridge_dlr_void/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1556",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_deterministic_coupling_angle_pin_criterion.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Positive microscopic pin bounded if a two-port weighted dyadic coupling-angle rectangle budget, including relaxed exponent, is bounded. Exact common physical coupling corridor preserves the positive upper bound; does not show native level-set bound or signed limit. Dependency scope: Independent internal proof audit of exact statement and cited model input; conditional native inequalities remain open where stated, and finite diagnostics/Lean algebra do not certify analytical limits. Active claim row SHA-256 at admission: 80ee8bd3de8054dbaeb2d53744493f1b152a4776d78b263e3dc50e19561942c3. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_bridge_dlr_void/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1557",
+      "state": "proved",
+      "source": "mathematics/fixed-map/static_exterior_flat_polynomial_clock_obstruction.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Nonnative simple norm-close clock/cluster pair with identical flat eigenbasis and polynomial-clock stochastic mixing nevertheless has divergent versus vanishing canonical energy, with static determinant deficit; chirp comparator has distinct weaker high-clock scope. Does not preserve all-label Weyl decay or exact native pressure prefix. Dependency scope: Independent internal proof audit of exact statement and cited model input; conditional native inequalities remain open where stated, and finite diagnostics/Lean algebra do not certify analytical limits. Active claim row SHA-256 at admission: 235bd41d6f16f307815cba57c3acf5bed18031af42e823c73003cf27d8ed19f0. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_bridge_dlr_void/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1558",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_pell_hard_void_marked_clock_aliases.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Actual native short-clock Bessel bound for arbitrary spectral marks, algebraic linear independence of every nonzero power, nonzero hard-void Pell harmonics and separated folded jumps with exact variation and Cesaro energy. No lower bound at fixed harmonic or persistence; does not evaluate native canonical energy. Dependency scope: Independent internal proof audit of exact statement and cited model input; conditional native inequalities remain open where stated, and finite diagnostics/Lean algebra do not certify analytical limits. Active claim row SHA-256 at admission: c20ece011454b3b45eaf4e0d09b4d289994de0df259bf5fadd3747ee32d88b98. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_bridge_dlr_void/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1559",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_two_color_winding_panel_high_frame.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: True native same-endpoint whole bridge relative panel is uniformly approximated by actual integer holonomies at a common reference fibre. Positive high representation frame excess uses fourth-minus-second character; sufficient native bound remains unproved. Necessary panel size for strong trace criterion, and nonnative parity-Weyl rare gates prove one-design, one-color flatness and exact SU(N) generation are insufficient. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: 68fbe03ccf2bb23fd8139edc7442a30434018caa37e00ef8f097775d65eafce4. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_two_color_log_budget/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1560",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: For native short kick-diagonal return input TRACE-1380, actual two-port weighted joint level-set budget O(N/log N), improved over O(N); same loss floor for both ports and deepest joint cell exclusion. Order-one bound, tightness, and signed evaluation remain open. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: a424285f07cea0085557932556516f4bc930f9fc480d3823b19ba07af574f481. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_two_color_log_budget/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1561",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Nonnative logarithmic-clock clustered construction matches coarse spectral escape, one-copy stochastic mixing, exact bounded common native kick generator and empirical sub-Gaussian flow upper bounds in every prescribed fixed finite family of physical directions; joint budget sharp O(N/log N). No actual metaplectic middle or quantitative native bound. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: fc94a0dae61ba833e9189a91c9b0d98891b1bab945ab13cf698a5a31d7b66ea5. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_two_color_log_budget/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1562",
+      "state": "proved",
+      "source": "mathematics/fixed-map/nonnative_fixed_generator_dlr_resampling_obstruction.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Nonnative family retains actual generator and exact determinant, all nonzero minors, full qualitative projective arithmetic and all-power linear independence, strong short mixing, vanishing normalized discriminant and near-clock flow throughout actual critical corridor. Explicit bounded circular determinant resampling residual stays positive. Not a literal BGS counterexample or an Egorov/pin trace theorem. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: 0692226bf353354341a5bce1747862df1ae375eaf972083792ffb51bd8a0274c. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_two_color_log_budget/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1563",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Exact cyclic rank-one resultant, coordinate and flat Floquet seed all-clock logarithmic energy transfer after logarithmic Krylov deletion; absolute negative Gram residual normalization plus o(1), no presumed bounded energy. Entropy-free flat spectral seed has critical-point opening, not coordinate geometry. Exact finite native n=33 lower deficit D/N>10.1 from TRACE832; no assertion of asymptotic upper bound. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: dd1cabb75f92cc593a608c6f73b9332ffd687fcaff9756d415022e066711031d. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1564",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Exact rank-one phase mean identity, cross/mutual-information cancellation and deep companion entropy removal. Nonnative Clark comparator with exact zero short moments and negligible mean but arbitrarily large pin; no transfer of mean to actual pin. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: 8ef2ac365eb689456987ec6ac04e08c10aa6b2e823d94b8b3fac8e7600f34e84. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1565",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_high_tensor_short_bridge_obstruction.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: True native bounded real-leaf base variation and rectangle curvature estimates, common reference across all terminal words, polynomially many high-sector bridge modes o(N^-1) on sufficiently short free logarithmic segments. Not a larger-clock gap obstruction or Heisenberg spectral asymptotic. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: 8f00f7999f00c445d37fc346be98728a81afbd6c071768e33adee008012b555d. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1566",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_bridge_polylog_nuclear_burnin.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Exact necessary strong-frame clock and quantitative conditional extension of TRACE1309 singular-rank proof to polylogarithmic blocks, Schatten nuclear bound and bridge/frame/trace converse. Rank cannot force an actual high gap and original positive-power alternative retained. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: 9b40852f334b5b2c3939763e744efb5e0df7d0e11b736be49c0a743302a0f9ef. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1567",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_two_port_transversality_and_slow_flow.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Exact native joint phase Jacobian nonvanishing at algebraic carrier and positive algebraic radial scale, finite vertical angular degree and weighted slow-flow moment inequalities; bad joint determinant-weighted velocity mass o(N/logN). No dimension-free Jacobian lower bound, no full two-dimensional multiplicity estimate, and no order-one actual budget. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: 7c0c0c690d1b4dfb9c5477ac89ee6b3cde617266bc2b1d3d78b1141a92e67476. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1568",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_two_port_transversality_and_slow_flow.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Nonnative extension of sharp logarithmic clustered comparator matches all-label Weyl diagonal short-clock escape, ordinary trace-prefix suppression, full Fejer time-average matrix moments and actual generator with prescribed finite directions while relaxed budget diverges. Does not preserve exact metaplectic geometry, chronology, or native Egorov. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: 231ede0bf54450bb31b7f98c5496f3d7043455b6422f5ec5298580d7d03bd8bc. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1569",
+      "state": "proved",
+      "source": "mathematics/fixed-map/robust_single_width_abel_dlr_universality.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: General deterministic periodic spectra: a single fixed log-weighted Abel cap plus bounded canonical line or circular resampling invariance forces finite divergence-compatible process energy, stationary Sine-2 and whole canonical V_N→8/3 through local squared-count logarithmic uniform integrability. This is strictly weaker than full discriminant control; neither actual Abel cap nor residual proved. External Assiotis uniqueness as scoped in TRACE1555. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: 36162b6b079d6091e0d37f95f68d4ef664367dc4c37662654cf8dc1c5ad95c2a. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1570",
+      "state": "proved",
+      "source": "mathematics/fixed-map/robust_single_width_abel_dlr_universality.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Exact circle-smear Fourier multiplier and mass-one Gamma domination yield equivalence of the stronger iterated Abel cutoff quota with smeared energy bound; one fixed width gives linear discrepancy and positive radial Bregman rank cost, hence local k² log(2+k) uniform integrability independent of near gaps. Simple rare-gap clock comparator separates full raw deficit. No native cap established. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: 01963a6572cd374ddecd6edd775e3268bf6c60ff80d1a2da2a22c1f1ccb10624. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1571",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_circular_dlr_residual_transport_and_primitive_purification.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: General finite beta=2 circular determinant-resampling residual Hölder 1/2 under mean unfolded spectral displacement, via uniform count-independent projection DPP commutator variance; elementary 1/3 fallback, separate harmonic weak-tail bound. Actual critical coupling and original corrected determinant residual transfer; higher order #508 results explicitly conditional on unmerged inputs. Does not evaluate residual. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: 74acf00f5f5d311626a7ae23324c545b8f32798194bc4cf6b1437b99ae1c84de. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1572",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_circular_dlr_residual_transport_and_primitive_purification.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Original first-corrected native primitive-orbit determinant reference: all repetitions, stable-denominator tails and pressure prefix removed from bounded reference Gibbs kernel with controlled error; same-orbit factorial covariance product exact and explicit. Remaining conditioned fully distinct product ratio unevaluated. Higher B4 version conditional on open #508, no unproved inherited claim promoted. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: adba9278bdfa79c2a679e5393354a87a80a0c44e0a3f30529c87d555d84e2980. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1573",
+      "state": "proved",
+      "source": "mathematics/fixed-map/native_unitary_virial_rank_pressure.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: For literal dimensionless wide common-coupling interval, exact eigenphase acceleration and positive collision cusp yield averaged generator-weighted microscopic cyclic-rank-excess pressure o(N) with explicit logarithmic rate. No unweighted microscopic count, pin transport, or O(1) bound. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: e384822c87b6097e54b3395ec5d1013a9850628a544e254f642c554806640e38. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1574",
+      "state": "proved",
+      "source": "mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: Exact rank-one unitary full phase-loop monodromy and void lower bound, including inactive eigenspaces; independent static row phases give all order factorial count upper bounds, partial aperture conditional extension. Full-phase common-shift pathwise rigidity cannot create nonclock Sine law. No native random ensemble substituted. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: 29525012379fd538bf8820912bb459620bc8241d21b94dda66093ea0c060b544. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+    },
+    {
+      "id": "BGS-TRACE-1575",
+      "state": "proved",
+      "source": "mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md",
+      "disposition": "2026-12-26: explicitly reviewed follow-on claim; registry ledger status: PROVED SCOPED ANALYTIC RESULT. Exact scope/boundary: For a bounded-degree expander scattering Cayley matrix and independent uniform diagonal phases, uniform unistochastic singular gap does not enforce sine-2: Cauchy Hermitian pencil and depleted resolvent/trial-pair argument give a fixed small-window double-hit lower bound of order length² versus sine length⁴. Nonnative, not a counterexample to extra quantum-graph geometric assumptions. Dependency scope: Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Active claim row SHA-256 at admission: 82d41df8c8f673f102a9a606244690355be0eed7df3881820a8075d42108d908. Scoped acceptance only; mandatory exact-head checks remain separate.",
+      "review": "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
     }
   ],
   "invariants": [
