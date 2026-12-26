@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1867 maintained proof notes; 10 topic views; 1596 core claim IDs.**
+**1873 maintained proof notes; 10 topic views; 1602 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1504 |
+| proved | 1510 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1665 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1671 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -339,6 +339,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact pair and triple eigenphase nonresonance at the actual algebraic Floquet pin](../mathematics/fixed-map/native_actual_floquet_pair_triple_product_nonresonance.md) | `BGS-TRACE-1387` (proved) |
 | [Polynomial transition delocalization in the literal kick-generator eigenbasis](../mathematics/fixed-map/native_actual_kick_eigenbasis_transition_delocalization_and_common_parameter_barrier.md) | `BGS-TRACE-1348` (proved) |
 | [Actual local dual fractal uncertainty exclusion for rate-separated near-vectors](../mathematics/fixed-map/native_actual_local_dual_fup_rate_separated_nearvector_exclusion.md) | `BGS-TRACE-1431` (proved) |
+| [Actual physical Planck opposite-pair Gaussian test of the near-quartet residual](../mathematics/fixed-map/native_actual_planck_opposite_pair_mask_near_total_bound.md) | `BGS-TRACE-1538` (proved) |
 | [Uniform polynomial-harmonic charge dephasing for the actual static exterior](../mathematics/fixed-map/native_actual_static_polynomial_harmonic_charge_dephasing.md) | `BGS-TRACE-1465` (proved) |
 | [Universal fixed-twist linear readout obstructions for actual Weyl aliases and finite periodic words](../mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md) | `BGS-TRACE-1310` (proved) |
 | [Adaptive physical Green near-unit count and arbitrary-accuracy long-power rank](../mathematics/fixed-map/native_adaptive_physical_green_multiplicity_and_singular_rank.md) | `BGS-TRACE-1315` (proved) |
@@ -346,6 +347,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Affine-compatible real translated deck-character bounds on the full displacement torus](../mathematics/fixed-map/native_affine_bloch_translated_deck_polynomial_character.md) | `BGS-TRACE-1527` (proved) |
 | [Actual affine displacement spectral-projector escape, rank-one split eigenbasis mixing and uniform two-time collision factorization](../mathematics/fixed-map/native_affine_spectral_projector_and_eigenbasis_mixing.md) | `BGS-TRACE-1189` (proved) |
 | [Exact parametric transversality at the algebraic physical pin](../mathematics/fixed-map/native_algebraic_pin_parametric_transversality.md) | `BGS-TRACE-1056` (proved) |
+| [Uniform all-class physical small-ball, weighted prescribed charge pairs and Weyl lag correlation](../mathematics/fixed-map/native_all_bare_class_near_physical_increment_small_ball.md) | `BGS-TRACE-1535` (proved) |
+| [Chronological all-Bloch collective Weyl trace comparison](../mathematics/fixed-map/native_all_bloch_chronological_collective_weyl_comparison.md) | `BGS-TRACE-1536` (proved) |
 | [All-clock arbitrary growing-order staggered dense column rearrangement cancellation and boundary feedback](../mathematics/fixed-map/native_all_clock_growing_order_staggered_dense_column_union.md) | `BGS-TRACE-1372` (proved) |
 | [Uniform all-date arithmetic mixed harmonics, exact spectral participation and fixed tensor uncertainty](../mathematics/fixed-map/native_all_date_commutant_mixed_harmonics.md) | `BGS-TRACE-1460` (proved) |
 | [Polynomial native deck-character bound through arbitrary Heisenberg marked words](../mathematics/fixed-map/native_all_deck_character_polynomial_marked_word_transfer.md) | `BGS-TRACE-1521` (proved) |
@@ -521,11 +524,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native full-period relative-propagator dephasing and all-clock bare spectral readout](../mathematics/fixed-map/native_full_period_relative_propagator_dephasing_bare_readout.md) | `BGS-TRACE-1513` (proved) |
 | [Global phase-torus multiscale volume and inverse determinant boundary power](../mathematics/fixed-map/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power.md) | `BGS-TRACE-1423` (proved) |
 | [Full physical near-Planck localization of the translated four-distinct residual](../mathematics/fixed-map/native_full_physical_parallelogram_near_planck_contour.md) | `BGS-TRACE-1531` (proved) |
+| [Exact translated winding-blank contraction and central charge-library deletion](../mathematics/fixed-map/native_full_physical_translated_winding_blank_and_central_charge_library.md) | `BGS-TRACE-1537` (proved) |
 | [Full-aperture nonstationary hard and soft Planck energy-difference monitors](../mathematics/fixed-map/native_full_planck_energy_difference_hard_soft_monitor_near_alignment.md) | `BGS-TRACE-1402` (proved) |
 | [Full quantum-corrected homoclinic phase representation: exponential-window physical bridge and exact Haar law](../mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md) | `BGS-TRACE-1250` (proved) |
 | [Full radial and sharp pair stability under primitive loop deletion](../mathematics/fixed-map/native_full_radial_primitive_shore_pair_stability.md) | `BGS-TRACE-1148` (proved) |
 | [Exact interaction-clock symmetry rigidity and nonreal full rare returns](../mathematics/fixed-map/native_full_rare_trace_phase_rigidity.md) | `BGS-TRACE-979` (proved) |
 | [Complete native signed zero-equality deletion of every positive-density repeated displacement](../mathematics/fixed-map/native_full_repeated_relative_displacement_deletion.md) | `BGS-TRACE-1181` (proved) |
+| [Full actual unequal-clock scalar near-Planck physical matching](../mathematics/fixed-map/native_full_scalar_near_planck_physical_matching_contour.md) | `BGS-TRACE-1533` (proved) |
 | [Exact signed renewal of the full native Heisenberg trace, with polylogarithmic micro-excursion memory](../mathematics/fixed-map/native_full_trace_micro_excursion_memory_truncation.md) | `BGS-TRACE-1284` (proved) |
 | [Full translated-root Weyl sewing and equivalent noiseless canonical opposite-shift correlation](../mathematics/fixed-map/native_full_translated_root_weyl_sewing.md) | `BGS-TRACE-1496` (proved) |
 | [An all-label conductor bound for the final two-factor clock slice](../mathematics/fixed-map/native_full_twofactor_cosine_through32.md) | `BGS-TRACE-999` (proved) |
@@ -739,6 +744,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual once-counted near-affine-rotation union across every time alignment and every spatial offset](../mathematics/fixed-map/native_sharper_affine_rotation_overlap_threshold.md) | `BGS-TRACE-1190` (proved) |
 | [Exact signed additive collision pressure and scarcity of coherent near-charge states](../mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) | `BGS-TRACE-1307` (proved) |
 | [Signed color-collision diagrams and completely positive monitored form factors](../mathematics/fixed-map/native_signed_and_monitored_color_collision_diagrams.md) | `BGS-TRACE-1122` (proved) |
+| [Signed bounded nonzero-time relative cycles and near-physical mask compatibility](../mathematics/fixed-map/native_signed_bounded_time_syndrome_relative_cycles.md) | `BGS-TRACE-1534` (proved) |
 | [Entire signed color hit sector through the Schur logarithm](../mathematics/fixed-map/native_signed_color_hit_schur_log_bound.md) | `BGS-TRACE-1123` (proved) |
 | [Short signed dephasing and the connected Hamiltonian rectangle](../mathematics/fixed-map/native_signed_short_dephasing_limit.md) | `BGS-TRACE-1054` (proved) |
 | [Smooth coboundary normal forms and enlarged physical spectral matching corridors](../mathematics/fixed-map/native_smooth_coboundary_normal_form_parameter_corridors.md) | `BGS-TRACE-1481` (proved) |

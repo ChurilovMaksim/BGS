@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1596 registered claims: 1504 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1602 registered claims: 1510 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1486 claims)
+### TRACE family (1492 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2722,5 +2722,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1530` | **PROVED** | General topological nonpair obstruction for simultaneous structural and physical parallelograms |
 | `BGS-TRACE-1531` | **PROVED** | Full physical near-Planck localization of the translated four-distinct residual |
 | `BGS-TRACE-1532` | **PROVED** | Uniform unweighted small-ball count for actual double parallelograms |
+| `BGS-TRACE-1533` | **PROVED** | Full actual unequal-clock scalar near-Planck physical matching |
+| `BGS-TRACE-1534` | **PROVED** | Signed bounded nonzero-time relative cycles and near-physical mask compatibility |
+| `BGS-TRACE-1535` | **PROVED** | Uniform all-class physical small-ball, weighted prescribed charge pairs and Weyl lag correlation |
+| `BGS-TRACE-1536` | **PROVED** | Chronological all-Bloch collective Weyl trace comparison |
+| `BGS-TRACE-1537` | **PROVED** | Exact translated winding-blank contraction and central charge-library deletion |
+| `BGS-TRACE-1538` | **PROVED** | Actual physical Planck opposite-pair Gaussian test of the near-quartet residual |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

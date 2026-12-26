@@ -711,3 +711,10 @@ TRACE-1525 uses the exact finite sign-cone weight exponent identity in NativeTer
 [NativeCentralTemporalFinite.lean](Bgs/NativeCentralTemporalFinite.lean) contains the exact signed duration balance, finite weighted-window return accumulation, bounded connector entropy and shrinking exponent inequalities. Exact compilation pending. Earlier finite guards supply only their named constituent identities; no genuine geometric or operator holonomy estimate, invariance-of-domain result or full canonical limit is formalized here.
 
 TRACE-1531 uses the same module only for the finite character pair norm and oriented exponent inequalities. The exact all-residual aliasing, holomorphic Gaussian contours and near-Planck localization are analytic arguments. TRACE-1532 is a geometric small-ball proof not formalized.
+
+
+### Full scalar near-Planck matching, signed temporal cycles and all-Bloch comparison (TRACE-1533–1536)
+
+[NativeUnequalChronologicalFinite.lean](Bgs/NativeUnequalChronologicalFinite.lean) checks finite alias margins, conditional positive weighted pair sum, prescribed-library square error bound and fourth-order accumulation arithmetic. Other linked modules contain their previously named finite identities. Exact-head compilation pending. The scalar/magnetic contour, analytic relative rectangles, positive density and chronological transfer estimates are not fully formalized.
+
+TRACE-1537–1538 use the same module only for finite winding closure and positive pair smoothing sum bounds. No actual winding contraction, partial trace, collision estimate or signed near-residual theorem is formalized.
