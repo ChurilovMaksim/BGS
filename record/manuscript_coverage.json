@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "bfca9c06c639b28a6d9145ca2806585ae018a0c32a61677e2154159971fd86d7",
+  "registry_sha256": "9cd7410d29b85fd4e152844eb19e674e1b9d617bc21e03637c4af4ea895c71ba",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1518,
-    "claim_sources": 1285,
-    "claims_with_prose_locator": 1373,
-    "claims_with_primary_source_breadcrumb": 612,
+    "claims": 1521,
+    "claim_sources": 1288,
+    "claims_with_prose_locator": 1376,
+    "claims_with_primary_source_breadcrumb": 615,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1518,
+    "claims_with_either_locator": 1521,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1789,
+    "maintained_topic_paths": 1792,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -7313,6 +7313,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 54793
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 55779
         },
         {
           "tex": "unified_sections/physical_kick_decay.tex",
@@ -54934,6 +54938,118 @@
       "formalization": [],
       "registered_boundary": "The actual cyclic Gaussian ground amplitude admits a relative holomorphic local interpolation with all fixed derivatives uniformly bounded in long winding charts, including m of order N, via exact cyclic Green and normalized graph contraction in time-summed norm. On the stipulated fixed-density regular winding-square family the complete stationary Poisson alias expansion has total per-displacement error O(N^-D) for arbitrary fixed D; a polynomial number of displacements is permissible by increasing order. This does not control hard masks, transverse W6 contribution, degenerate alias loci or the exponential full displacement sum; no global signed trace cancellation follows.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1455",
+      "state": "proved",
+      "title": "Coherent polynomial kick harmonic sandwiches and all-length phase-conditioned boundary budget",
+      "source": "mathematics/fixed-map/native_coherent_polynomial_kick_harmonic_sandwich_and_boundary_budget.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 55447
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 55448
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1361",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1439",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1453"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_coherent_polynomial_kick_harmonic_sandwich_and_boundary_budget/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For fixed positive exponents eta,A, all four actual coherent sandwiches M^(±1) K^k M^(±1) have uniform o(1) matrix entries on arbitrarily high-density regular endpoint energy slabs for N^eta≤|k|≤N^A. The diagonal return probability traces/normalized HS summaries vanish; exact boundary spectral measures of K_R have mass o(N) on polynomial angular arcs. Phase-conditioned B f(K_R) C has trace norm o(N), and the all-length coherent B f(K_R) D^m C energy budget sums HS squares o(N), by exact colligation. These are polynomial kick phases and conditioned boundary channels, not spectral arcs of S0 or U^m and not the full signed first-return determinant sum.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1456",
+      "state": "proved",
+      "title": "Coherent finite high-harmonic word cancellation in the subcritical product regime",
+      "source": "mathematics/fixed-map/native_coherent_fixed_word_subcritical_harmonics.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 55724
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 55725
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1361",
+        "BGS-TRACE-1439",
+        "BGS-TRACE-1453",
+        "BGS-TRACE-1455"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_coherent_fixed_word_subcritical_harmonics/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For every fixed number r of intermediate actual kick factors, bare orientations M^(±1), min |k_s|→∞ and product product over s of |k_s|=o(N), the genuinely coherent word has vanishing normalized transition trace and normalized squared transition HS in the exact generator basis. Regular WKB blocks have stretched action phase variables and uniform anisotropic Poisson alias bounds; global normalized HS deletion is sequential. No growing r uniformity, no unmasked max-entry statement and no physical U^m at Heisenberg time.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1457",
+      "state": "proved",
+      "title": "Quantitative polynomial harmonic rate for the actual literal kick",
+      "source": "mathematics/fixed-map/native_quantitative_literal_kick_harmonic_rate_regular_flow.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 55826
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 55827
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-993",
+        "BGS-TRACE-1435",
+        "BGS-TRACE-1453"
+      ],
+      "external_dependencies": [
+        "EXT-KATZ-1970-MONODROMY",
+        "EXT-BIERSTONE-MILMAN-1988-STRATIFICATION"
+      ],
+      "evidence": [
+        "evidence/research/native_quantitative_literal_kick_harmonic_rate_regular_flow/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the actual fixed nonzero kick, there are fixed positive exponents b,c such that normalized Tr K_N^k is O(N^-c) uniformly for 1≤|k|≤N^b. This quantitative refinement uses polynomial regular-energy flow derivatives, finite-type period derivatives with regular-singular algebraic period expansion, an invariant regular-energy cutoff and exact positive-square quantum trace localization. It gives polynomial shrinking-angle mass and eigenvalue-count caps for the kick and its pair-phase difference operator K_R, not the physical Floquet operator U or the static scattering spectrum.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -58155,12 +58271,30 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_coherent_fixed_word_subcritical_harmonics.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1456"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_coherent_near_gap_aperture_compression_weak_mark_rank.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1336"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_coherent_polynomial_kick_harmonic_sandwich_and_boundary_budget.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1455"
       ]
     },
     {
@@ -60485,6 +60619,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1360"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_quantitative_literal_kick_harmonic_rate_regular_flow.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1457"
       ]
     },
     {

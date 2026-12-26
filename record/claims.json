@@ -38582,6 +38582,82 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1455",
+      "title": "Coherent polynomial kick harmonic sandwiches and all-length phase-conditioned boundary budget",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_coherent_polynomial_kick_harmonic_sandwich_and_boundary_budget.md",
+      "dependencies": [
+        "BGS-TRACE-1361",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1439",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1453"
+      ],
+      "dependency_scope": "Independent audit PASS: actual row/column deletion, full intermediate cluster cancellation with high-harmonic scalar approximation, reciprocal bare orientation WKB and finite endpoint polar mixing, uniform high-order derivative weighted vdc, exact bare/actual boundary block identities, positive Fejer arc estimates and Schatten trace norm factorization. All-length budget from exact row controllability telescope, positive K_R phase arc and arbitrary bounded supported f. No unconditioned coherent long trace assertion.",
+      "evidence": [
+        "evidence/research/native_coherent_polynomial_kick_harmonic_sandwich_and_boundary_budget/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For fixed positive exponents eta,A, all four actual coherent sandwiches M^(±1) K^k M^(±1) have uniform o(1) matrix entries on arbitrarily high-density regular endpoint energy slabs for N^eta≤|k|≤N^A. The diagonal return probability traces/normalized HS summaries vanish; exact boundary spectral measures of K_R have mass o(N) on polynomial angular arcs. Phase-conditioned B f(K_R) C has trace norm o(N), and the all-length coherent B f(K_R) D^m C energy budget sums HS squares o(N), by exact colligation. These are polynomial kick phases and conditioned boundary channels, not spectral arcs of S0 or U^m and not the full signed first-return determinant sum.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1456",
+      "title": "Coherent finite high-harmonic word cancellation in the subcritical product regime",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_coherent_fixed_word_subcritical_harmonics.md",
+      "dependencies": [
+        "BGS-TRACE-1361",
+        "BGS-TRACE-1439",
+        "BGS-TRACE-1453",
+        "BGS-TRACE-1455"
+      ],
+      "dependency_scope": "Independent audit PASS: fixed-r reciprocal WKB, exact intermediate cluster scalar replacement, diagonal dominant signed stretched Hessian and dyadic IBP all-alias estimate, O(product |k_s|) alias weight, regular entry O(sqrt(product/N)), sequential normalized HS/finite Schur mask cutoff and normalized diagonal/fourth-power consequences. No claim for coherent physical word length m~N.",
+      "evidence": [
+        "evidence/research/native_coherent_fixed_word_subcritical_harmonics/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For every fixed number r of intermediate actual kick factors, bare orientations M^(±1), min |k_s|→∞ and product product over s of |k_s|=o(N), the genuinely coherent word has vanishing normalized transition trace and normalized squared transition HS in the exact generator basis. Regular WKB blocks have stretched action phase variables and uniform anisotropic Poisson alias bounds; global normalized HS deletion is sequential. No growing r uniformity, no unmasked max-entry statement and no physical U^m at Heisenberg time.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1457",
+      "title": "Quantitative polynomial harmonic rate for the actual literal kick",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_quantitative_literal_kick_harmonic_rate_regular_flow.md",
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-993",
+        "BGS-TRACE-1435",
+        "BGS-TRACE-1453"
+      ],
+      "dependency_scope": "Independent audit PASS: compact algebraic hyperelliptic family and Katz regular singular quasi-unipotent monodromy, ramified convergent finite-log expansions and lower period derivative away from finite zeros, real analytic critical-energy finite type; X=Hamilton field and Y=gradient normalized by squared norm give linear derivative transport, higher variation polynomial, local near-return coarea, cutoff conserved Egorov and exact TRACE106 positive-square normalization and exponents. Fejer converts quantitative harmonic rate to polynomial kick arc counts only.",
+      "evidence": [
+        "evidence/research/native_quantitative_literal_kick_harmonic_rate_regular_flow/README.md"
+      ],
+      "verifiers": [],
+      "boundary": "For the actual fixed nonzero kick, there are fixed positive exponents b,c such that normalized Tr K_N^k is O(N^-c) uniformly for 1≤|k|≤N^b. This quantitative refinement uses polynomial regular-energy flow derivatives, finite-type period derivatives with regular-singular algebraic period expansion, an invariant regular-energy cutoff and exact positive-square quantum trace localization. It gives polynomial shrinking-angle mass and eigenvalue-count caps for the kick and its pair-phase difference operator K_R, not the physical Floquet operator U or the static scattering spectrum.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-KATZ-1970-MONODROMY",
+        "EXT-BIERSTONE-MILMAN-1988-STRATIFICATION"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

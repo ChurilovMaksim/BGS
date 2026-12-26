@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1518 registered claims: 1426 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1521 registered claims: 1429 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1408 claims)
+### TRACE family (1411 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2644,5 +2644,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1452` | **PROVED** | Actual static exterior unistochastic uniform mixing and collective compactness |
 | `BGS-TRACE-1453` | **PROVED** | Native nonpolynomial action branches and uniform polynomial kick-phase harmonics |
 | `BGS-TRACE-1454` | **PROVED** | Uniform cyclic ground amplitude regularity and long-clock stationary alias expansion |
+| `BGS-TRACE-1455` | **PROVED** | Coherent polynomial kick harmonic sandwiches and all-length phase-conditioned boundary budget |
+| `BGS-TRACE-1456` | **PROVED** | Coherent finite high-harmonic word cancellation in the subcritical product regime |
+| `BGS-TRACE-1457` | **PROVED** | Quantitative polynomial harmonic rate for the actual literal kick |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
