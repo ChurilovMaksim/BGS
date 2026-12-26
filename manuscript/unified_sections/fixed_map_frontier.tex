@@ -58424,3 +58424,102 @@ theorems. This proves the statement.
 
 \noindent\mbox{BGS-TRACE-1471}.
 \BgsSource{mathematics/fixed-map/open_bandlimited_analytic_hamiltonian_class_flattened_recurrence.md}{Proof and scope}.
+
+
+\paragraph{A computable shrinking threshold for vertex recurrence by effective fixed-lag certification.}
+\label{par:computable-vertex-recurrence}
+The following is a computability statement; it does not assert an iterated-logarithmic closed-form rate, polynomial growing-time Egorov, or a universal tower height bound. All numerical parameters of the literal map, including the finite Fourier coefficients and physical time, are computable. The same reasoning may use a computable member of the preceding open coefficient class, supplied with a certificate of its strict coefficient bounds.
+
+\emph{Effective fixed-lag tolerances.} For each integer \(r\ge1\) and positive rational tolerance \(\epsilon\), there are computably obtainable integers \(R_0,N_0\) such that for every allowed \(N\ge N_0\), every pair of affine split cosets and every translated length-\(r\) native product,
+\[
+ \|P_{\rm out}Q^{(r)}_{\boldsymbol a}P_{{\rm in},\ge R_0}\|
+    +\|P_{{\rm out},\ge R_0}Q^{(r)}_{\boldsymbol a}P_{\rm in}\|
+ \le\epsilon.
+\]
+Here and below one may increase either threshold. We explain why this is an effective form of the fixed-lag proof, not an attempted algorithm checking infinitely many dimensions. The determinant and phase nonquadraticity witnesses in the established proofs are strict on compact finite-dimensional sets. With cutoffs chosen \emph{fixed for this tolerance}, their existence can be converted to a finite certificate by rational-box interval subdivision; no effective exponent in the variable cutoff is needed.
+
+The basic analytic functions in the proof are uniformly computable on their compact real parameter boxes and have effectively bounded derivatives of any finitely specified order. For the one-step Hamiltonian and its translates this follows directly from finite Fourier support and computable coefficients. For the complex characteristic flows, choose rational strips with a strict buffer using the short-time uniform bound on velocity and its derivative; Picard iteration with the derivative bound gives a geometric (or factorial) error majorant on a sufficiently short step. Subdivide the finite time interval if needed. The inverse mixed graph is obtained by the contraction inverse theorem from the same bounds. Differentiating the finite ODEs and the contraction inverse, or applying Cauchy on smaller rational strips, gives explicit derivative majorants. Linear transport amplitudes are obtained recursively from the exact finite-delay symbol equation: at any chosen finite order their sources use only earlier amplitudes and finitely many phase derivatives. The characteristic integral, Gronwall, and nested smaller strips give computable amplitude and derivative bounds. Taylor's integral remainder of the finite delays, followed by the exact normalized-HS alias bound and unitary Duhamel, gives a computable \(C_{r,K}N^{-K}\) remainder at every chosen fixed order. Finite composition, including all bounded lifted boxes needed for a fixed \(r\), costs a finite telescoping sum of these bounds. The complex analytic torus map and inverse used in the global period proof are finite compositions of the same computable Hamiltonian flow and bare linear map; all real integer lifts and fixed translations have explicit derivatives and compact domains modulo their lattice identifications.
+
+For completeness the finite-cover step is effective in the following elementary sense. If a computable continuous family \((f_j)_{j\ge1}\), with effectively evaluable interval bounds on rational boxes, has no common zero on a specified compact parameter set, the strict open cover by inequalities \(|f_j|>2^{-b}\) has a finite subcover. For the compact sets here, one can enumerate rational meshes, a finite maximal index and a rational margin, and certify every mesh box by one of these inequalities or by a strict inequality excluding it from the domain. When the domain is described by equalities, include the absolute equation residual as an additional possible exclusion test. Strict inequalities are eventually certified on sufficiently small boxes by continuity and the effective derivative bounds. Compactness makes this search terminate. This is a finite computability argument, not a claim that one knows the length of the search in advance. Unit directions and the compact displacement polar parametrization are handled by their elementary algebraic constraints. One may also use the explicit analytic cylinder and effective period-jet bounds, but they are not needed to establish computability at fixed tolerance.
+
+Apply this step first to the analytic normalized chord determinant and its spatial derivatives of all orders on the compact incoming center, radius, direction and translation boxes. At every parameter and center some derivative is nonzero, by the proved every-shift and every-direction nontrivial determinant. Finite derivative polarization gives a computable family of directional lower bounds on smaller real boxes. The elementary one-dimensional divided-difference sublevel bound on each such box, integrating in the transverse coordinate, therefore yields a computable sublevel constant and exponent; choose a positive rational \(d\) small enough that the bad incoming cutoff has norm at most \(\epsilon/10\) by the sparse-column argument. Fix a computable smooth cutoff with effective finite derivatives at this determinant threshold (e.g. the usual exponential bump composing fixed rational intervals).
+
+Next choose the small/macro chord split \(c_0>0\). At zero chord the final-center map is the actual translated diffeomorphism; effective derivative bounds of the map and inverse on the compact translation family give a rational neighborhood in which the center inverse and internal stationary Hessian bounds are uniform. Good small-input stationary constants are computed by the invertible fixed-dimensional center stationary-phase argument, with the now fixed \(d\), independently of decreasing \(c_0\). Thus choose \(c_0\) and then \(R_0\) so that the small-input lattice Schur bound
+\(C_d(R_0^{-1}+c_0)+C_{d,A}R_0^{-A}\)
+is less than \(\epsilon/10\). The finite-order residual and alias terms are made smaller by increasing \(N_0\).
+
+On the retained macro input, all good stationary points have a computably positive full Hessian determinant margin \(\Delta\) from the explicit linearized-trajectory comparison of TRACE-1195, with \(d,c_0\) fixed. Phase variables, translation parameters and the finitely many stationary lift and Poisson choices lie in fixed computable compact boxes: discard larger lifts by the explicit derivative bounds and nonstationary integration by parts, including their summable tails. The local inverse charts can be built effectively without exact stationary-point coordinates. Enumerate rational approximate centers and product parameter boxes; use the linearized Hessian inverse bound and the derivative Lipschitz majorant to verify a contraction inverse chart with an interior margin. A sufficiently close rational center to any regular stationary point certifies such a chart. Cover the amplitude support by those chart boxes and boxes with a certified positive stationary residual. The near-critical trajectory correction argument of TRACE-1195 ensures coverage of the full compact good support by these alternatives, so interval subdivision terminates. Choose rational inner and outer boxes with a strict buffer, cover the good stationary support by the inner boxes and the nonstationary complement by strict residual boxes, and use computable smooth bumps supported on the outer boxes. Their sum has a positive lower bound on the compact support certified by the same finite-cover search; dividing by it yields a computable partition of unity with computable derivative bounds. The finite partition cutoffs, their derivative bounds and number of pieces are thus computable. Stationary branch values and derivatives are computable by the contraction inverse and implicit differentiation.
+
+On each larger convex product chart the normalized phase-difference family is parametrized by \((v,e,t)\), \(v'=v+te\), \(t\ge0\), including its integral directional extension at \(t=0\). It has computable derivatives at all specified finite orders. The exact cohomological theorem excludes a quadratic spatial phase at every admissible parameter, so at every point some spatial derivative of order at least three is nonzero. Apply the same finite-cover search, including the compact reduced-lattice frames and the finite polarization directions for each candidate order, to obtain computable maximal derivative order and positive sign margins. Boundary constraints and the directional extension are explicit; admissible common-chart parameter boxes can be taken compactly inside the larger charts. The inner/outer stationary estimate in TRACE-1195 uses only these effective chart radii, determinant inverse and derivative bounds, a Gaussian integral, and repeated finite integration by parts. The lattice Gram proof uses a fixed finite number of differencing steps, the elementary second-derivative summation estimate, and the known reduced-lattice separation and shape constants; its constants can be computed from the certified derivative orders and margins. For the effective use of the asymptotic estimates, one can avoid unspecified stationary-phase constants: repeated nonstationary integrations by parts use the formal adjoint of \(\nabla\Phi\cdot\nabla/(iN|\nabla\Phi|^2)\). Its coefficients and derivatives at every chosen order are bounded by finitely many arithmetic operations on the phase/amplitude derivative bounds and the certified lower gradient bound. Lift/Poisson alias tails are bounded by sums of inverse powers outside the effectively chosen finite box, and these sums by elementary shell counts and integrals. In a regular critical ball, the inner quadratic approximation uses the explicit Taylor remainder \(N\sup|D^3\Phi|h^3\), amplitude remainder and ball volume, and the quadratic Gaussian coefficient is bounded by the computed inverse determinant; the outer annuli use the foregoing integration-by-parts recursion with the linear derivative lower bound. Fixed-order differencing uses Cauchy--Schwarz with shifts and the elementary monotone increment second-derivative bound, so its constants are finite arithmetic expressions in the chosen order and derivative margins. The fixed finite derivative-order choices in the preceding proof may therefore be made by enumerating integers until the displayed exponent inequalities are strict. In particular choose \(N_0\) explicitly large enough that the stationary inner radii fit the inverse chart margins, the polynomial derivative losses in the fixed-cutoff remainder are absorbed, and the resulting fixed positive power saving is less than the remaining tolerance. These are finite numerical inequalities in \(N\) with explicit power/exponential majorants. The high-output split at \(\sqrt{R_0}\), followed by the single-short-column nonstationary estimate, is equally effective. This proves the stated computability assertion.
+
+\emph{Computable stage schedule for vertex deletion.} Fix a finite number \(F\) of vertex families with uniformly bounded vertex-set cardinality, as in the fixed-density vertex addendum. Work on the traceless physical space with the established flattened weight, \(R=(\log N)^{1/2}\), \(L=R/10\). Its hard-cross norm, strict low absolute contraction and full weighted norm are effective uniform bounds as in TRACE-1468 (these follow from the same explicit analytic strip/transport bounds above). Fix a rational mark radius \(r_0>1\) small enough that \(r_0^F q<1\).
+
+At stage \(j\ge2\), target recurrence density \(\epsilon_j=1/j\). In any selected intersection at most \(Fj\) labels occur. The vertex mark expansion per date has a computable absolute coefficient cost \(C_j\), polynomial in \(1+Fj\) since the selected budget and bounded vertex cardinality are given. Put \(b_j=r_0^{1/(4j)}\). Choose a computable integer \(H_j\) so large that \(C(1+H_j C_j)<b_j^{H_j}/4\), increasing constants harmlessly. On a high-restricted block of that fixed length, words with zero or one marked date are bounded by the left-hand quantity, up to the weighted unmarked \(1+o(1)\) factor per date. Every word with at least two marked dates has consecutive marked dates separated by one of the fixed lags \(1,\ldots,H_j-1\). Between them, the high-restricted translated propagation with bounded-size affine endpoint sets has arbitrarily small weighted norm for sufficiently large dimension. This assertion is effective: apply the fixed-lag tolerance theorem with \(L\ge R_0\), use the fixed-length near-cone Cauchy multiplier at exponent \(r a_N\), and insert internal high projections with a finite telescoping sum of the hard cross errors. The known constants of these latter operations are explicit functions of the fixed \(H_j\), the tolerance and the known flattened weight. Choose the tolerance so small that the total over all finitely many multi-mark words (at most a computable exponential in \(H_j \log C_j\)) is below \(b_j^{H_j}/4\). Thus a computable threshold makes the norm of every such high block at most \(b_j^{H_j}\), uniformly in date and label prescriptions. Group blocks and absorb the fixed-length remainder into one computable \(C'_j\). An arbitrary high segment of length \(\ell\) then costs \(\le C'_j b_j^\ell\).
+
+The weighted strictly contractive low absolute block is unchanged by the marks, and the two cross-block norms are at most \(r_0^F\) times the unmarked effective hard-cross error, since vertex matrices are diagonal color selectors. Expanding the full product into low/high sector paths gives
+\[
+  \|W_m\cdots W_1\|\le
+   2 C'_j b_j^m(1+C'_j \Delta_N)^m,
+\]
+where \(\Delta_N\) is the stated effective cross bound including the mark factors. Increase the stage threshold to guarantee \(\log(1+C'_j\Delta_N)\le (\log r_0)/(4j)\). The full growth is then no larger than \(2C'_j r_0^{m/(2j)}\). Exact coefficient extraction for every selected recurrence count at least \(\lceil m/j\rceil\) gives at least \(r_0^{-m/j}\). Trace dimension, coefficient count and exact inclusion--exclusion over the admissible at most \(Fj\) labels have total cost \(\exp(O_F(j\log N+\log C'_j))\), with effective constants. Further increase the threshold so that this is bounded by \(r_0^{m/(4j)}\) whenever \(N/j\le m\le jN\), and arrange a strictly increasing unbounded sequence \(N_j\). These requirements are effective elementary inequalities, eventually true and monotone after a computable lower threshold.
+
+For \(N\) beyond the first threshold define \(j(N)=\max\{j:N\ge N_j\}\). This is a terminating computable integer function tending to infinity. On every fixed compact positive Heisenberg clock band the exact once-counted signed union of pure vertex-color recurrences at density \(1/j(N)\) is the scalar zero-word membership indicator plus
+\[
+                    O(\exp[-c\,m/j(N)]),
+ \qquad c=(\log r_0)/4>0 .
+\]
+The same construction tensorizes for a fixed number of copies by the existing tensor block proof. This is a slow \emph{computable} shrinking threshold, not a rate expressed by a stipulated iterated logarithm. It uses no growing-step semiclassical approximation: for each stage the largest fixed-block length is finite, and the dimension threshold is chosen before that stage becomes active. The construction is a terminating mathematical algorithm for thresholds; no numerical table of those thresholds is asserted. No full canonical statistic is inferred.
+
+
+\emph{Mixing these computable vertex events with inverse-logarithmic positive-lag events.}
+One may retain at the same time the inverse-logarithmic graph-bin
+threshold \(\epsilon_{\rm lag}(N)=(\log N)^{-\eta}\) of the
+fixed-positive-lag theorem, with \(\eta,\delta>0\) sufficiently
+small and fixed. For the mixed version fix a rational positive lower bound for the previously proved fixed-lag high-mask exponent and a rational upper bound for its constant (these may be hardcoded for the fixed map and lag family; no extraction of those polynomial-rate constants from arbitrary coefficient data is asserted). The following enlargement of the computable
+stage thresholds then gives the exact mixed union, with threshold
+\(1/j(N)\) for vertices and \(\epsilon_{\rm lag}(N)\) for positive
+lags, and error \(O(e^{-c m\epsilon_{\rm lag}(N)})\) after restoring
+the scalar membership.
+
+Indeed at stage \(j\) the selected vertex budget is at most \(F_vj\),
+where \(F_v\) is the fixed number of vertex families. Use the high
+vertex-only bound \(C'_j b_j^\ell\) just proved, with
+\(b_j=r_0^{1/(4j)}\); choose the common radius \(r_0\) at the
+start for the combined fixed family count. In the high segment
+expansion of the positive-lag proof retain the vertex marks
+except at the endpoints and interior dates of the selected
+disjoint high intervals. Expand the vertex factors there into
+their normalized character indicators, at cost at most
+\(C_j^{O(S)}\) for \(S\) designated interior lag terms, and use
+the vertex-only high product bound between selected intervals.
+The constant \(C'_j\) is paid only \(O(S+1)\) times, exactly as
+in the fixed-density mixed addendum. Both constants are
+computable for the fixed stage. Enlarge \(N_j\) so that these
+per-term factors are absorbed by losing, for example, half the
+fixed positive high-mask exponent \(L^{-\gamma}\). The
+positive-lag binomial sum then has growth
+\(\exp(o(\epsilon_{\rm lag}(N))\ell)\). The boundary factors cost
+only a fixed stage constant times a polynomial in the
+positive-lag mark budget. Enlarging \(N_j\) absorbs all such
+costs in the small sector-cross term and the final Cauchy
+overhead, just as above. In particular require for all
+\(N\ge N_j\) that the extra per-step growth from the high
+lag sum and cross recombination is at most
+\((\log r_0)/(8j)\), that \(1/j\ge\epsilon_{\rm lag}(N)\),
+and that the polynomial and subset-count costs are negligible
+relative to \(m/j\) and to \(m\epsilon_{\rm lag}(N)\) for
+\(m\in[N/j,jN]\). Such thresholds are effective elementary
+inequalities, using the fixed positive exponents and the
+previously chosen finite-stage constants. With at least one
+selected vertex event Cauchy contributes \(r_0^{-m/j}\);
+the \(b_j^m\) factor and the added growth are strictly smaller,
+yielding exponential decay at \(m/j\). Pure positive-lag
+intersections have the preceding inverse-logarithmic bound.
+The union's exact truncated inclusion--exclusion and scalar
+restoration are unchanged. No numerical or elementary
+closed-form rate for \(j(N)\), no uniformly growing-lag
+semiclassical approximation, and no full moment limit are
+claimed.
+
+\noindent\mbox{BGS-TRACE-1472}.
+\BgsSource{mathematics/fixed-map/native_computable_vertex_recurrence_effective_fixed_lag.md}{Proof and scope}.

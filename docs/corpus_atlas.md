@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1806 maintained proof notes; 10 topic views; 1535 core claim IDs.**
+**1807 maintained proof notes; 10 topic views; 1536 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 25 |
 | open | 42 |
-| proved | 1443 |
+| proved | 1444 |
 | refuted | 1 |
 | verification-pending | 24 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1604 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1605 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -397,6 +397,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact nonlinear hard Green separation, complete one-copy monitored mixing and broad canonical second-trace renewal](../mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md) | `BGS-TRACE-1317` (proved) |
 | [Complete signed high-inside occupancy deletion for the original canonical second trace](../mathematics/fixed-map/native_complete_signed_broad_high_inside_occupancy_removal.md) | `BGS-TRACE-1319` (proved) |
 | [Complete translated trace-window concentration at every diverging scale](../mathematics/fixed-map/native_complete_translated_all_scale_exponential_concentration.md) | `BGS-TRACE-1238` (proved) |
+| [Computable shrinking threshold for native signed vertex recurrence by effective fixed-lag certification](../mathematics/fixed-map/native_computable_vertex_recurrence_effective_fixed_lag.md) | `BGS-TRACE-1472` (proved) |
 | [Actual local angular and radial transfer for a weakly marked spectrum under two precise hypotheses](../mathematics/fixed-map/native_conditional_local_single_coupling_weak_mark_trace_transfer.md) | `BGS-TRACE-1339` (proved) |
 | [Coordinate-erasure depth doubling and the native unequal-support defect](../mathematics/fixed-map/native_coordinate_erasure_doubling.md) | `BGS-TRACE-981` (proved) |
 | [Corrected analytic orbit determinant captures every native microscopic spacing](../mathematics/fixed-map/native_corrected_orbit_determinant_micro_matching.md) | `BGS-TRACE-1128` (proved) |

@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "5eae2aa88e31a1bd73a155a302f9c02c263430c8209db5f6faa892a892a545d9",
+  "registry_sha256": "686d6b619903963d62864186fcc243f6c5048911b7913a54c7cdec46001d5cd8",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1535,
-    "claim_sources": 1302,
-    "claims_with_prose_locator": 1390,
-    "claims_with_primary_source_breadcrumb": 629,
+    "claims": 1536,
+    "claim_sources": 1303,
+    "claims_with_prose_locator": 1391,
+    "claims_with_primary_source_breadcrumb": 630,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1535,
+    "claims_with_either_locator": 1536,
     "claims_without_either_locator": 0,
-    "maintained_topic_paths": 1806,
+    "maintained_topic_paths": 1807,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -45342,6 +45342,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 58367
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58451
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58453
         }
       ],
       "primary_source_locators": [
@@ -55575,6 +55583,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 58409
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58455
         }
       ],
       "primary_source_locators": [
@@ -55723,6 +55735,47 @@
       "verifiers": [],
       "formalization": [],
       "registered_boundary": "On the same native cat and N=41^n, fixed tau=10^-80, the open finite-dimensional real Fourier coefficient class with bandwidth |j|_1<=10, total absolute sum<2, three witness coefficients (1,0),(0,1),(1,1)>1/500 in modulus, and sum of all vertical degree>=2 coefficients<10^-35 contains the native generator and independently varying nonlinear Hamiltonians. Uniform adaptive high-affine translated fixed-lag rates and signed inverse-logarithmic recurrence deletion (including low/high polylog bins, fixed tensor degrees and mixed fixed-density vertices) hold across this class for each prechosen finite lag and pattern family. No growing lag/copy exponent, full canonical V_N or full BGS result.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1472",
+      "state": "proved",
+      "title": "Computable shrinking threshold for native signed vertex recurrence by effective fixed-lag certification",
+      "source": "mathematics/fixed-map/native_computable_vertex_recurrence_effective_fixed_lag.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58524
+        }
+      ],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 58525
+        }
+      ],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1177",
+        "BGS-TRACE-1178",
+        "BGS-TRACE-1195",
+        "BGS-TRACE-1204",
+        "BGS-TRACE-1467",
+        "BGS-TRACE-1468",
+        "BGS-TRACE-1469",
+        "BGS-TRACE-1470",
+        "BGS-TRACE-1471"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/native_computable_vertex_recurrence_effective_fixed_lag/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [],
+      "registered_boundary": "For the literal computable map, fixed-lag affine high-input/output tolerance thresholds are computably obtainable using finite strict rational interval certificates, computable analytic characteristic and stationary phase bounds, without relying on an effective variable-cutoff Noetherian exponent. This constructs a terminating computable sequence j(N) tending to infinity so the complete signed pure vertex recurrence union at density 1/j(N) equals exact scalar membership plus O(exp(-c m/j(N))), also for fixed tensor copies. Mixed fixed-lag inverse-log positive-lag events can retain their rate using a computable vertex stage schedule with fixed prior rate constants hardcoded. No numerical schedule implemented, elementary explicit asymptotic rate, uniform growing-lag FIO, or full canonical BGS result.",
       "closure_condition": null
     }
   ],
@@ -59104,6 +59157,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1238"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_computable_vertex_recurrence_effective_fixed_lag.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1472"
       ]
     },
     {
