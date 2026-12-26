@@ -60,22 +60,22 @@ theorem sparse_top_tail_squared_cap {ι : Type*}
     squared Hilbert-Schmidt budget. No eigenvalue comparison theorem
     itself is formalized here. -/
 theorem fejer_eigenvalue_tail_count {ι : Type*}
-    (s : Finset ι) (λ : ι → ℝ) (a t B : ℝ) (ht : 0 < t)
-    (hB : (∑ i ∈ s, (λ i-a)^2) ≤ B) :
-    ((s.filter fun i => a+t ≤ λ i).card : ℝ)*t^2 ≤ B := by
+    (s : Finset ι) (val : ι → ℝ) (a t B : ℝ) (ht : 0 < t)
+    (hB : (∑ i ∈ s, (val i-a)^2) ≤ B) :
+    ((s.filter fun i => a+t ≤ val i).card : ℝ)*t^2 ≤ B := by
   calc
-    ((s.filter fun i => a+t ≤ λ i).card : ℝ)*t^2 =
-        ∑ i ∈ s.filter (fun i => a+t ≤ λ i), t^2 := by
+    ((s.filter fun i => a+t ≤ val i).card : ℝ)*t^2 =
+        ∑ i ∈ s.filter (fun i => a+t ≤ val i), t^2 := by
       rw [Finset.sum_const, nsmul_eq_mul]
-    _ ≤ ∑ i ∈ s.filter (fun i => a+t ≤ λ i), (λ i-a)^2 := by
+    _ ≤ ∑ i ∈ s.filter (fun i => a+t ≤ val i), (val i-a)^2 := by
       apply Finset.sum_le_sum
       intro i hi
       have hh := (Finset.mem_filter.mp hi).2
-      have hgap : t ≤ λ i-a := by linarith
-      have hpos : 0 ≤ λ i-a := by linarith
+      have hgap : t ≤ val i-a := by linarith
+      have hpos : 0 ≤ val i-a := by linarith
       nlinarith [mul_le_mul_of_nonneg_right hgap (le_of_lt ht),
         mul_le_mul_of_nonneg_left hgap hpos]
-    _ ≤ ∑ i ∈ s, (λ i-a)^2 := by
+    _ ≤ ∑ i ∈ s, (val i-a)^2 := by
       exact Finset.sum_le_sum_of_subset_of_nonneg
         (Finset.filter_subset _ _) (fun _ _ _ => sq_nonneg _)
     _ ≤ B := hB
@@ -86,7 +86,7 @@ theorem finite_duration_count {ι : Type*} (s : Finset ι)
     (hD : ∀ i ∈ s, D ≤ d i) (hm : (∑ i ∈ s, d i) = m) :
     s.card*D ≤ m := by
   calc
-    s.card*D = ∑ i ∈ s, D := by rw [Finset.sum_const, nsmul_eq_mul]
+    s.card*D = ∑ i ∈ s, D := by simp [Finset.sum_const, nsmul_eq_mul]
     _ ≤ ∑ i ∈ s, d i := Finset.sum_le_sum hD
     _ = m := hm
 
