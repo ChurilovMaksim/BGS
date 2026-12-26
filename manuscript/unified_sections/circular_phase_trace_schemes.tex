@@ -166,10 +166,33 @@ For $0<\tau<1/9$ the exact five-index sum has limit
 One positive majorant controls all five indices, with tail
 $11(9\tau_0)^{H+1}$ on $m/N\le\tau_0<1/9$ and a uniform
 $O_{\tau_0}(N^{-1})$ finite-size error for $9\le m\le\tau_0N$.
+One can strengthen this step conditional on the five-index gluing
+identity, the channel norms and the numerator degree bounds.
+Put \(P_+(w)=w^2+53w^3/18+1349w^4/96\), \(R=7/40\), \(T=3/26\).
+Then \(T+P_+(R)<R\) and \(1-P_+'(R)=120173/1536000\).
+The positive inverse \(W=t+P_+(W)\) is a contraction iteration
+on this disk for \(|t|\le T\). Substituting \(t=wP_x(w)\) with
+\(P_x(w)=1+w+q_3(x)w^2/2+q_4(x)w^3/6\) in the coefficient residue
+cancels the derivative \(D_x\). For \(h\ge1\) the integrand coefficient
+is \([w^h]\exp(w+v(x)w^2)P_x(w)^{-h}\).
+Replacing \(P_x(w)\) by \(1-P_+(w)/w\) and \(v(x)\) by \(121/12\)
+gives the positive majorant. At \(T\) its sum is at most
+\[
+ ((1-R-121R^2/12)(1-P_+'(R)))^{-1}-1<24.
+\]
+Write \(u=m/(NT)<1\). The tail after order \(H\) is at most
+\(24u^{H+1}\). For a numerator monomial of degree \(h-1\le d\le5h\)
+the shifted binomial factor relative to its leading term is
+\(\prod_{j=1}^{h-1}\max(0,1-(d-j)/m)\) for \(h\ge2\).
+Its loss is at most \(5h(h-1)/m\), including \(d>m\).
+Order one is exact for \(m>8\). Since
+\(\binom h2 u^{h-2}\le\sum_{j=0}^{h-2}(j+1)u^j\le(1-u)^{-2}\),
+the error is at most \(240u^2/(m(1-u)^2)\), uniformly of order
+\(N^{-1}\) even at \(m/N=1/9\).
 The result includes the earlier overlapping cluster families and must not
 be added to them again.  Its expansion begins
 \[
- L_{\le2}(\tau)=-3\tau^3+\frac{20893}{864}\tau^4+O(\tau^5).
+ L_{\le2}(\tau)=-3\tau^3+\frac{20893}{864}\tau^4-\frac{164887}{2160}\tau^5+O(\tau^6).
 \]
 The omitted individual defects remain essential.  The connected
 $(j,\delta,e)=(3,3,3)$ source is known only through a finite size-nine

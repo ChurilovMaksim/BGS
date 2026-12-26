@@ -108,3 +108,33 @@ where \(a_k\) are the corresponding previously certified trace floors. The earli
 There is an actual folded microscopic **weighted comb** consequence. Normalize the positive two-hop gap measure \(\nu^{A,2}\) (total mass \(P_0\)) and push it forward by \(x\mapsto m x\bmod2\pi\). Its cosine mean is \(P_m/P_0\). Hence its mass in \(|x|\le\pi/3\) is at least \(2P_m/P_0-1\), since the cosine is at most \(1/2\) outside that arc. At the early \(m=T\) at \(n=33\) this mass is \(>.71124\). For each of the four canonical early \(m=kT\) at \(n=31\), the mass exceeds \(.98666\). These are genuine weighted gap-comb bounds with tooth halfwidth \(\pi/(3m)=O(1/N)\) at the original spectrum. They do not say that the mass belongs to the single tooth at zero.
 
 This is a finite obstruction to treating every early two-hop signal as negligible and proves a strict positive actual Hamiltonian echo on two whole early canonical rare-clock lists. It is not a new unweighted trace floor, not an upper bound on the unweighted microscopic gap count, and not an inference about the unresolved infinite fixed-strength regime. No operator, spectrum, or phase ensemble is replaced in these claims.
+
+## 4. Centered averaging through exponent 35 (26 December)
+
+The mark estimate extends further than the trace inputs. Take
+\(L=1.186\), the sum of absolute real and imaginary parts of the
+coefficients above. The nonconstant mass of \(A^2\) is at most
+\(L^2-c_0<1\) by the twisted convolution triangle inequality and
+subtraction of the constant coefficient. Moreover
+\[
+  \|B\|_{2,N}^2=\operatorname{tr}_N A^4-c_0^2\le c_0(L^2-c_0),
+  \qquad L\sqrt{c_0(L^2-c_0)}<77/100.
+\]
+Use the consecutive times \(-J/2,\ldots,J/2-1\) for even \(J\le T\).
+Orthogonality on each orbit is unchanged. For either sign of \(j\),
+telescoping the two unitary powers bounds the normalized HS difference
+of the conjugates of \(B\) by \(2|j|\beta L\|B\|_{2,N}\).
+The mean of \(|j|\) on this interval is \(J/4\). Since the pairing with
+a commuting \(X\) is invariant under actual conjugation, (1) holds with
+\[
+  \epsilon_J=1/\sqrt J+(77/200)\beta J .
+\]
+For \(n=31,32,33,34,35\), respectively choose
+\(\sqrt J=10^6(11000,3200,920,266,77)_n\), in the indicated order.
+All five errors are below \(2\cdot10^{-8}\). The
+[exact replay](../../computations/verification/replay_early_marked_pell.py)
+checks each period by testing \(S^T=I\) and excluding returns at \(T/5\)
+and \(T/41\) for every nonzero label in the support box.
+This proves the stronger diagonal RMS estimate at all five dimensions
+and (2)–(3) with the smaller error. The numerical rare-clock conclusions
+still use the previous trace inputs for exponents 31 through 33 only.

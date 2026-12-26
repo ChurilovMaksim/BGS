@@ -1,0 +1,17 @@
+command	exit
+python -B computations/verification/scientific_registry_audit.py	0
+python -B computations/verification/bibliographic_metadata_audit.py --self-test	0
+python -B computations/maintenance/render_bibliography.py --check	0
+python -B computations/maintenance/render_claim_registry.py --check	0
+python -B computations/maintenance/render_errata.py --check	0
+python -B computations/maintenance/render_research_views.py --check	0
+python -B computations/maintenance/render_status.py --check	0
+python -B computations/maintenance/render_results.py --check	0
+python -B computations/maintenance/render_appendix_a.py --check	0
+python -B computations/maintenance/render_manuscript_scope.py --check	0
+python -B computations/maintenance/frozen_packets.py --check	0
+python -B computations/verification/wave2_integration_audit.py	0
+python -B computations/verification/wave3_integration_audit.py	0
+python -B computations/verification/repository_audit.py	0
+python -B computations/verification/text_control_audit.py	0
+python -B computations/maintenance/audit_manuscript_references.py --check --strict-labels	0

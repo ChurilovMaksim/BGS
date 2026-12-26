@@ -19,6 +19,13 @@ and [new evidence](../evidence/executions/20261226/historical/README.md).
 - BGS-TRACE-320 retains a pending analytic step. Its decimal rate was
   rounded downward. BGS-TRACE-1422 admits a deterministic sign selection.
   Neither BGS-TRACE-005 nor BGS-BGS-001 changes status.
+- BGS-TRACE-103 has a stronger uniform series estimate conditional on
+  the channel and gluing formulas. BGS-TRACE-363 is accepted within
+  scope after reverse edge enumeration and four exact power replays.
+- BGS-TRACE-1066 extends the diagonal bound to exponents 34 and 35
+  by centering the power interval. The old clock inputs are unchanged.
+- BGS-TRACE-1471 has new Lean witness bounds. BGS-TRACE-1500 now uses
+  kernel computation for both finite color counts.
 
 ## 10 December 2026: quantitative local witnesses from genuine trace peaks
 

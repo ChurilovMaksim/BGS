@@ -33,9 +33,9 @@ at their recorded paths; identical bytes can have different provenance.
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1507 |
+| proved | 1508 |
 | refuted | 1 |
-| verification-pending | 15 |
+| verification-pending | 14 |
 
 “Proved” reports the project registry at its stated scope, not external refereeing.
 No state is inferred for an unregistered note. Read its proof and the full ledger.
@@ -79,7 +79,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact splitting on powers of seven](../mathematics/fixed-map/archive_continuation/exact_splitting/README.md) | `BGS-TRACE-360` (verification-pending) |
 | [Coherent histories on a separated torsion grid](../mathematics/fixed-map/archive_continuation/histories/README.md) | `BGS-TRACE-357` (verification-pending) |
 | [What weak Sine₂ convergence would force](../mathematics/fixed-map/archive_continuation/pair_implications/README.md) | `BGS-TRACE-365` (proved) |
-| [Finite Pell witnesses and necessary spectral tests](../mathematics/fixed-map/archive_continuation/pell/README.md) | `BGS-TRACE-362` (proved); `BGS-TRACE-363` (verification-pending) |
+| [Finite Pell witnesses and necessary spectral tests](../mathematics/fixed-map/archive_continuation/pell/README.md) | `BGS-TRACE-362` (proved); `BGS-TRACE-363` (proved) |
 | [BGS-F: полная независимая математическая задача](../mathematics/fixed-map/archive_continuation/pell/problem.md) | Consult proof and full ledger |
 | [Multiplicative rank of a selected spectrum at powers of seven](../mathematics/fixed-map/archive_continuation/relation_rank/README.md) | `BGS-TRACE-359` (verification-pending) |
 | [Microscopic precision and exact pair-test stability](../mathematics/fixed-map/archive_continuation/resolution_precision/README.md) | `BGS-TRACE-364` (proved) |

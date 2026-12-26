@@ -1,0 +1,26 @@
+--- trace.cpp
++++ guarded.cpp
+@@ -20,0 +21,23 @@
++    // Before the dot products, check every row and column in squared l2.
++    // Components <= 2 Q and previous accumulator <= 4 Q^2 imply
++    // any individual guard sum <= 12 Q^2 < 2^127.
++    std::vector<Wide> cols(n), rows(n);
++    auto check = [](Wide &acc, const Entry &x) {
++        assert(-2*scale <= x.re && x.re <= 2*scale);
++        assert(-2*scale <= x.im && x.im <= 2*scale);
++        acc += Wide(x.re)*x.re + Wide(x.im)*x.im;
++        assert(acc <= Wide(4)*scale*scale);
++    };
++    unsigned long long ops = 0;
++    for(int r=0; r<n; ++r){
++        for(const auto &x : a[r]) {
++            assert(0 <= x.col && x.col < n);
++            check(rows[r], x);
++            ops+=b[x.col].size();
++        }
++        for(const auto &x : b[r]) {
++            assert(0 <= x.col && x.col < n);
++            check(cols[x.col],x);
++        }
++    }
++    std::cerr << "dot terms " << ops << std::endl;

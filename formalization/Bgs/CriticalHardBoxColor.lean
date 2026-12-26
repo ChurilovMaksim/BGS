@@ -1,9 +1,11 @@
-import Mathlib
+import Mathlib.Data.Fintype.Prod
+import Mathlib.Tactic.NormNum
+set_option maxRecDepth 100000
+set_option maxHeartbeats 15000000
 
 /-!
-Finite hard-box arithmetic guard. Native enumeration is deliberately
+Finite hard-box arithmetic guard. Kernel enumeration is deliberately
 narrow (5^6 tuples); the analytic and physical arguments are external.
-This draft has not been compiled here.
 -/
 
 namespace Bgs
@@ -26,13 +28,13 @@ def hardBoxResidueCount (r : ℤ) : ℕ :=
   (hardBoxColors.filter fun p => hardBoxPhase p.1 p.2 % 3 = r).card
 
 theorem hardBox_proper_color_count : hardBoxColors.card = 3600 := by
-  native_decide
+  decide +kernel
 
 theorem hardBox_mod_three_histogram :
     hardBoxResidueCount 0 = 1008 ∧
     hardBoxResidueCount 1 = 1296 ∧
     hardBoxResidueCount 2 = 1296 := by
-  native_decide
+  decide +kernel
 
 theorem hardBox_mod_three_center_real_sum :
     (1008 : ℚ) - (3600 - 1008) / 2 = -288 := by

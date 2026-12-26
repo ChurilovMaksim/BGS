@@ -116,3 +116,44 @@ requiring a separate second-moment hypothesis at the outset. See also
 The general Heisenberg-scale signed hierarchy and the full weak fixed-map
 law remain open. See the [central checker](../../../../computations/verification/bgs_f_november/)
 and the [original problem statement](problem.md).
+
+## Sharper margins at the finite return (26 December)
+
+Use the transfer and degree-sixteen approximation of §§2–4 of the
+original proof. The [margin replay](../../../../computations/verification/replay_h209_margins.py)
+checks every edge by subtracting the transformed source from the
+target and counts the allowed edges independently by applying the
+inverse map at each target. Since $\omega(d,2Sc)=\omega(d,2c')$,
+the target and the recovered digit suffice for each phase.
+Injectivity and equality of counts prove exhaustion.
+
+For $Q=2^{61}$ the discarded mass, rational parameter error, Taylor
+tail, small Weyl phase and rounding cost give
+$\epsilon<5.546\cdot10^{-10}$. In the carry phase,
+$|aB'-bA'|\le(16\cdot5+144\cdot7)118$. Thus
+$\rho=4(16\cdot5+144\cdot7)118/N$ bounds the Schur error by
+$\pi<4$ and the coefficient sum below two. Put $D=\max d$ over the
+four block sizes. The common growth bound is
+$G=(1-418(\epsilon+10D/Q))^{-1}<1.000001$ by Bernoulli's inequality.
+Before the transfer, telescoping costs $209G\epsilon$. Including the
+phase and rounding costs on the four compressed powers gives
+$$
+ E=209G\left(\epsilon+\sum_d d(\rho+10d/Q)\right)
+ <1.368\cdot10^{-7}.
+$$
+The sum includes both blocks of size 2396. At a multiplication of
+subtrees with $a+1,b+1$ leaves, the parent has $a+b+2$ leaves.
+[The Lean inequality](../../../../formalization/Bgs/HistoricalWitnessBounds.lean)
+join_error establishes the simultaneous norm and error induction
+after submultiplicativity and the per-product rounding estimate.
+The leaf norm bound $1+\epsilon+\rho$ is below $1+\epsilon+10D/Q$.
+
+With the recorded center $z_0$, the rational comparison
+$|z_0|^2>(1.8173\cdot10^{-5}+E)^2$ uses both components.
+It yields $|p_{209,N}|/N>1.8173\cdot10^{-5}$.
+Substitution in the inequalities of §5 gives strict lower bounds
+$8.83\cdot10^{-6}$ for the triangular test, $3.29\cdot10^{-10}$
+for the Abel excess, and $3.30\cdot10^{-10}$ for normalized signed
+interference. These margins still concern just one dimension and use
+the same analytic transfer and diagonal data. The margin program
+alone cannot verify the powering step.

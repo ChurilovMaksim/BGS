@@ -16,16 +16,16 @@ checking does not imply a counterexample. No external refereeing is claimed.
 
 | State | Starting checkout | After review |
 |---|---:|---:|
-| proved within project scope | 1497 | 1507 |
-| verification-pending | 24 | 15 |
+| proved within project scope | 1497 | 1508 |
+| verification-pending | 24 | 14 |
 | conditional | 25 | 24 |
 | open | 42 | 42 |
 | refuted | 1 | 1 |
 
-Nine pending entries and one conditional entry were resolved in this review.
+Ten pending entries and one conditional entry were resolved in this review.
 The following tables use TRACE numbers unless a family is given.
 
-## Nine scoped resolutions of pending entries
+## Ten scoped resolutions of pending entries
 
 | ID | Reason for the decision | Limit |
 |---|---|---|
@@ -38,6 +38,7 @@ The following tables use TRACE numbers unless a family is given.
 | [142](../../mathematics/fixed-map/momentum_phase_cue.md) | The omitted contribution of repeated positions is bounded using centered entry moments and Hölder before expanding the momentum sums. A changed edge gives rank at least two. The error is uniform in the iid unit momentum law. | Fixed m at least 3, standing units, lambda different from -1 and lambda^m different from 1. No uniformity in m. |
 | [147](../../mathematics/fixed-map/random_phase_encounter_pairs.md) | Fresh independent symbolic tables match the raw deposit. Exact signed square-class comparison and complete odd-prime field scan through 257 for m=3 to 8 supplement the 171-prime comparison. | Full orders through m=10, only through p^(-5/2) for 11 and 12. The large-prime range and small exceptions are distinct. |
 | [153](../../mathematics/fixed-map/band_limited_kick_bridge.md) | Periodic recurrence, determinant count, exact support, prime reduction for separation, antipodal pairs for zeros and reduction modulo the cyclotomic polynomial for every unit residue. | m=3 to 7, strong-kick limits. Decimal separations remain diagnostics. |
+| [363](../../mathematics/fixed-map/archive_continuation/pell/README.md) | Reviewed the half-lattice identity, compression, phase loss and transfer of the kick error. Rebuilt all inputs, checked each edge in reverse and reproduced all four diagonals byte for byte with guarded integer products. | Only h209 and the stated finite local and Abel tests. No band-two claim there. |
 
 ## Conditional dependency discharged
 
@@ -53,7 +54,7 @@ of representatives occurs. Comparing the largest exponent already
 separates every positive gap because 2/lambda+1/lambda^2 < 1.
 The Wiener replay checks only finite consequences.
 
-## Fifteen obligations retained
+## Fourteen obligations retained
 
 Each row names what still has to be justified to certify the whole entry.
 A pending audit is compatible with a correct argument in the packet.
@@ -65,7 +66,7 @@ A pending audit is compatible with a correct argument in the packet.
 | 100 | Signed-rank, rank-two core and second-order replays | Certify completeness of the rank-four and collapsed configurations and stabilization for every m at least 17, including the small characteristics. |
 | 101 | Lean size implication and finite reconstruction tests | Prove that the actual peeling, incidence counts and inverse decoration map obey the hypotheses with the stated multiplicities at every defect. |
 | 102 | Gluing and finite polynomial checks | Audit exhaustion of four-port channels and cancellations in every odd characteristic and the subsequent all-count limit. |
-| 103 | Quartic checks and Lean monotonicity of the scalar quartic map | Bound the full resummation tails and justify uniform finite-N remainders with unrestricted neutral additions in the specified window. |
+| 103 | Positive majorant and uniform error for the five-index series through 1/9, with convergence up to any fixed cutoff below 3/26. Two expansions agree through degree 12. | Verify the actual channel norms, exhaustion and gluing identity including arbitrary neutral additions. The series estimate assumes these inputs. |
 | 320 | Strict rate interval and exact margin for the 1.588 budget | Supply a uniform subgroup-window argument with the omitted constants and thresholds. The divisor calculation for 31 only checks arithmetic. |
 | 324 | Abstract parity-swap lemma | Derive the evenness hypothesis for actual excursions, verify the class certificates and justify absorption of the E family with the stated error. |
 | 356 | November alignment controls | Audit the fixed-power semiclassical and compression inputs of Contacts (4) and (7). No extrapolation across the half-overlap boundary. |
@@ -74,7 +75,6 @@ A pending audit is compatible with a correct argument in the packet.
 | 359 | Finite ranks at k=4,5,6 | Complete the all-k rank transfer and multiplicative independence modulo algebraic numbers. |
 | 360 | Finite first- and second-order splitting checks | Verify specialization and the count through deeper clusters for arbitrary k, including the claimed lower density. |
 | 361 | Interval tests at N=49 | Check the height, denominator and effective transcendence constants for all odd N with multiplicity. The simple-spectrum FM-011 argument alone does not apply. |
-| 363 | Rational witnesses from recorded diagonals | Reconstruct the full powering-to-diagonal chain for h209 separately. The default November suite does not recompute the expensive power. |
 
 ## Other results exposed by the inventory
 
@@ -106,7 +106,7 @@ A pending audit is compatible with a correct argument in the packet.
 ## Reading the dependency flags
 
 Initially 412 proved entries lacked both a verifier and a formalization
-link. The after table leaves 403. Entries with only narrative review
+link. The after table leaves 401. Entries with only narrative review
 still need separate proof-level assessment. In particular a passing
 script does not verify each claim that cites it. The table is a work
 list for that review, ordered by ID and sortable by transitive dependents.
@@ -120,3 +120,31 @@ conditional 196. Reachability is a flag for inspecting the actual
 implication, never permission to use a refuted premise. Six proved
 entries also reach conditional material. No blanket certification of
 these chains or of all prose in the monograph is made.
+
+## Supplementary checks
+
+- [103](../../mathematics/trace-bridge/phase_quartic_cluster_sum.md) now
+  has a separate coefficient extraction by residues. The uniform error
+  bound at the former endpoint follows from shifted binomial factors,
+  including the missing-coefficient case. The new Lean module covers
+  the full scalar quartic with arbitrary nonnegative higher coefficients,
+  the contraction constants and the product loss. The earlier helper
+  in HistoricalProofKernels treats only a two-term special case.
+- [363](../../mathematics/fixed-map/archive_continuation/pell/README.md)
+  uses the actual kick error and both components of the center.
+  The trace modulus floor becomes 1.8173e-5 under the same transfer.
+  An independent reverse traversal checks 1,140,038 carry edges.
+- [1066](../../mathematics/fixed-map/early_pell_native_twohop_and_echo_bounds.md)
+  now uses centered consecutive powers and the nonconstant convolution
+  mass. The diagonal RMS is below 2e-8 through exponent 35, with no
+  extension of the rare-clock trace inputs beyond exponent 33.
+- [1471](../../formalization/Bgs/HistoricalWitnessBounds.lean) now has
+  a proof for every positive preimage time, the nonvanishing multiplier
+  count in an arbitrary additive group, the eigenprojection determinant
+  identity and the complex perturbation estimate. The surviving
+  determinant exceeds 1e-5 minus 2.42e-16. The Koopman, analytic and
+  semiclassical inputs remain external to these lemmas.
+- [1500](../../formalization/Bgs/CriticalHardBoxColor.lean) now checks
+  both the count of proper colorings and the three residue counts
+  by kernel reduction. The former native decision axioms no longer
+  occur in either theorem.

@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1589 registered claims: 1507 proved, 15 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1589 registered claims: 1508 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1572,7 +1572,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-360` | **VERIFICATION-PENDING** | Second-order primitive splitting and simple-phase fraction on seven powers |
 | `BGS-TRACE-361` | **VERIFICATION-PENDING** | Explicit nonzero-gap floor for the exact kicked family |
 | `BGS-TRACE-362` | **PROVED** | Strengthened finite band-two witness at the Pell dimension h207 |
-| `BGS-TRACE-363` | **VERIFICATION-PENDING** | Finite Pell h209 transfer and bounded-local and Abel witnesses |
+| `BGS-TRACE-363` | **PROVED** | Finite Pell h209 transfer and bounded-local and Abel witnesses |
 | `BGS-TRACE-364` | **PROVED** | Microscopic norm transfer for the designated weight and sharp abstract examples |
 | `BGS-TRACE-365` | **PROVED** | One-sided weak-law constraints and recovery of all second-order tests |
 | `BGS-TRACE-366` | **PROVED** | Sparse-label transfer of repulsive factorial laws at any fixed order |

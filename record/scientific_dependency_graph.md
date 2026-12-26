@@ -460,7 +460,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-360](../mathematics/fixed-map/archive_continuation/exact_splitting/README.md) | verification-pending | `BGS-FM-001` | None registered | 0 |
 | [BGS-TRACE-361](../mathematics/fixed-map/archive_continuation/effective_gaps/README.md) | verification-pending | `BGS-FM-001` | `EXT-HUANG-SERT-2022` | 0 |
 | [BGS-TRACE-362](../mathematics/fixed-map/archive_continuation/pell/README.md) | proved | `BGS-FM-001` | None registered | 0 |
-| [BGS-TRACE-363](../mathematics/fixed-map/archive_continuation/pell/README.md) | verification-pending | `BGS-FM-001`, `BGS-TRACE-113` | None registered | 0 |
+| [BGS-TRACE-363](../mathematics/fixed-map/archive_continuation/pell/README.md) | proved | `BGS-FM-001`, `BGS-TRACE-113` | None registered | 0 |
 | [BGS-TRACE-364](../mathematics/fixed-map/archive_continuation/resolution_precision/README.md) | proved | `BGS-TRACE-115` | None registered | 0 |
 | [BGS-TRACE-365](../mathematics/fixed-map/archive_continuation/pair_implications/README.md) | proved | `BGS-RES-006`, `BGS-TRACE-003` | None registered | 0 |
 | [BGS-TRACE-366](../mathematics/trace-bridge/sparse_factorial_weight_transfer.md) | proved | None registered | None registered | 1 |

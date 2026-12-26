@@ -4272,16 +4272,21 @@
       "evidence": [
         "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
         "evidence/executions/20261226/historical/proofs.log",
-        "evidence/executions/20261226/historical/october.json"
+        "evidence/executions/20261226/historical/october.json",
+        "evidence/executions/20261226/historical/supplement.log",
+        "evidence/executions/20261226/historical/quartic.log"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_quartic_coefficients.py"
+      ],
       "formalization": [
-        "formalization/Bgs/HistoricalProofKernels.lean"
+        "formalization/Bgs/HistoricalProofKernels.lean",
+        "formalization/Bgs/HistoricalQuartic.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/circular_phase_trace_schemes.tex"
       ],
-      "boundary": "All counts and neutral additions, individual defects <=2, V_m/m normalization, 0<tau<1/9, uniform O(N^-1); omitted connected defects >=3 remain essential.",
+      "boundary": "All counts and neutral additions, individual defects <=2, V_m/m normalization, 0<tau<1/9, uniform O(N^-1); omitted connected defects >=3 remain essential. Given the five-index gluing and channel bounds, the series limit now holds for 0 < tau < 3/26 with O(1/N) error up to every smaller fixed cutoff. This does not certify the combinatorial inputs.",
       "review_provenance": "Author check; preserved earlier controls, no independent certification",
       "proof_dependencies": [
         "archive/evidence/executions/20261019/chat-research/bgs_frontier_20261019/defect_two_cluster_gas_ru.md"
@@ -11683,8 +11688,8 @@
     {
       "id": "BGS-TRACE-363",
       "title": "Finite Pell h209 transfer and bounded-local and Abel witnesses",
-      "state": "verification-pending",
-      "ledger_status": "VERIFICATION PENDING; SOURCE-LEVEL REVIEW AND FINITE CONTROLS DO NOT DISCHARGE ALL INPUTS",
+      "state": "proved",
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). Finite Pell transfer, exact regenerated inputs, guarded integer powers and four matching diagonals.",
       "source": "mathematics/fixed-map/archive_continuation/pell/README.md",
       "dependencies": [
         "BGS-FM-001",
@@ -11693,18 +11698,25 @@
       "external_dependencies": [],
       "evidence": [
         "evidence/executions/20261124/bgs_f_november/README.md",
-        "evidence/executions/20261226/historical/november.log"
+        "evidence/executions/20261226/historical/november.log",
+        "evidence/executions/20261226/historical/supplement.log",
+        "evidence/executions/20261226/historical/pell-margins.json",
+        "evidence/executions/20261226/historical/power.log",
+        "evidence/executions/20261226/historical/power-guard.patch"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/research/verify.py",
         "computations/verification/bgs_f_november/research/reproduce.py",
-        "computations/verification/bgs_f_november/research/comparison_float.py"
+        "computations/verification/bgs_f_november/research/comparison_float.py",
+        "computations/verification/replay_h209_margins.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalWitnessBounds.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/november_fixed_map_continuation.tex"
       ],
-      "boundary": "Exact fixed kick at h209 only. Normalized m=209 trace above 1.8e-5, and finite Abel and bounded local witnesses. Not the band-two pair statistic at h209. Rational replay uses recorded diagonals; the exact powering replay is separately scoped."
+      "boundary": "Literal coupling at h209 only. The normalized modulus at m=209 exceeds 1.8173e-5. The Abel excess exceeds 3.29e-10, the triangular local excess 8.83e-6 and normalized signed interference 3.30e-10. No band-two assertion at this dimension or infinite subsequence follows."
     },
     {
       "id": "BGS-TRACE-364",
@@ -29148,12 +29160,15 @@
         "BGS-TRACE-1044",
         "BGS-TRACE-1045"
       ],
-      "dependency_scope": "Independent replay of exact early guards, Weyl shadow J=10^18, signed echo and bad-involvement bounds. Corrected copied denominator of the n33 k14 guard to 15600000; maintained TRACE-834 exact proof and replay already have correct denominator. Ordinary finite guards only.",
+      "dependency_scope": "Independent replay of exact early guards, Weyl shadow J=10^18, signed echo and bad-involvement bounds. Corrected copied denominator of the n33 k14 guard to 15600000; maintained TRACE-834 exact proof and replay already have correct denominator. Ordinary finite guards only. Centered averaging extends the diagonal estimate alone to n=34 and n=35. The new checker tests the exact period of each support label and the old numerical implications.",
       "evidence": [
-        "evidence/research/early_pell_native_twohop_and_echo_bounds/README.md"
+        "evidence/research/early_pell_native_twohop_and_echo_bounds/README.md",
+        "evidence/executions/20261226/historical/early.log"
       ],
-      "verifiers": [],
-      "boundary": "At the actual finite N=41^31,41^32,41^33 and literal tau, a finite Weyl bare-shadow frame bounds the Floquet-diagonal A^2 fluctuation rms <3e-8, uniformly across all clocks. At the early n33 T the positive two-hop moment >.14573, signed Hamiltonian echo >.29353 and >.71124 of folded weighted mass is in the stated comb teeth. Selected four-clock canonical marked energy lower bounds >3.5879,1.5695,.48874 for n31,32,33. These are native finite selected marked results using audited early trace/cage inputs, not an infinite fixed-strength sequence or an unmarked full energy.",
+      "verifiers": [
+        "computations/verification/replay_early_marked_pell.py"
+      ],
+      "boundary": "At the actual finite N=41^n, 31 <= n <= 35 and literal tau, a finite Weyl bare-shadow frame bounds the Floquet-diagonal A^2 fluctuation rms <2e-8, uniformly across all clocks. At the early n33 T the positive two-hop moment >.14573, signed Hamiltonian echo >.29353 and >.71124 of folded weighted mass is in the stated comb teeth. Selected four-clock canonical marked energy lower bounds >3.5879,1.5695,.48874 for n31,32,33. These are native finite selected marked results using audited early trace/cage inputs, not an infinite fixed-strength sequence or an unmarked full energy.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [],
@@ -39096,13 +39111,16 @@
       ],
       "dependency_scope": "Independent PASS analytic open-class audit: native Fourier support and explicit strict witness floors, tail norm <=20e-35 and uniform translated weighted geometric sums, later bare witness preimages vertical coordinate >=3, determinant margin >1e-5, exact analytic cylinder and doubled cohomology arguments; compact real semialgebraic coefficient parameters in finite Frisch numerator and Łojasiewicz proof, common analytic FIO transport and sparse-lattice rates, flattened one-step low/high weights and fixed-lag tensor memory. Root checked parameter compactness, explicit constants, full scope and corrected numbered equations. The class is open in full real finite bandwidth coefficient space, not merely changed tau; no full spectral law.",
       "evidence": [
-        "evidence/research/open_bandlimited_analytic_hamiltonian_class_flattened_recurrence/README.md"
+        "evidence/research/open_bandlimited_analytic_hamiltonian_class_flattened_recurrence/README.md",
+        "evidence/executions/20261226/historical/supplement.log"
       ],
       "verifiers": [],
       "boundary": "On the same native cat and N=41^n, fixed tau=10^-80, the open finite-dimensional real Fourier coefficient class with bandwidth |j|_1<=10, total absolute sum<2, three witness coefficients (1,0),(0,1),(1,1)>1/500 in modulus, and sum of all vertical degree>=2 coefficients<10^-35 contains the native generator and independently varying nonlinear Hamiltonians. Uniform adaptive high-affine translated fixed-lag rates and signed inverse-logarithmic recurrence deletion (including low/high polylog bins, fixed tensor degrees and mixed fixed-density vertices) hold across this class for each prechosen finite lag and pattern family. No growing lag/copy exponent, full canonical V_N or full BGS result.",
       "state": "proved",
       "external_dependencies": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalWitnessBounds.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
@@ -39949,7 +39967,8 @@
       ],
       "dependency_scope": "Independent PASS modulo3 color count, independent centered box deviations and Taylor variance, exact density perturbation and tail ratio below .55, fixed-k Riemann and geometric domination, all proper color cyclic label normalization. Exact finite rational replay and narrow Lean finite enumeration only.",
       "evidence": [
-        "evidence/research/native_critical_unmasked_hard_box_negative_all_orders/README.md"
+        "evidence/research/native_critical_unmasked_hard_box_negative_all_orders/README.md",
+        "evidence/executions/20261226/historical/supplement.log"
       ],
       "verifiers": [
         "computations/verification/replay_native_critical_hard_box_colors.py"

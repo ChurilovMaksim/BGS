@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "df26f123f7929ad93afc2b83f6a70f69e6031929",
+  "source_blob_sha": "eaf6de5fcae176ccaa94b70a224b598a8c899253",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -5941,7 +5941,8 @@
       "methods": [
         "analytic_proof",
         "author_check",
-        "lean_formalization"
+        "lean_formalization",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -5950,21 +5951,26 @@
       "unevidenced": false,
       "adverse_receipt": true,
       "receipt_counts": {
-        "evidence": 3,
-        "verifiers": 0,
-        "formalization": 1
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 2
       },
       "evidence": [
         "archive/evidence/executions/20261019/chat-research/bgs_integration_20261019/all_packet_audit.json",
         "evidence/executions/20261226/historical/proofs.log",
-        "evidence/executions/20261226/historical/october.json"
+        "evidence/executions/20261226/historical/october.json",
+        "evidence/executions/20261226/historical/supplement.log",
+        "evidence/executions/20261226/historical/quartic.log"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_quartic_coefficients.py"
+      ],
       "formalization": [
-        "formalization/Bgs/HistoricalProofKernels.lean"
+        "formalization/Bgs/HistoricalProofKernels.lean",
+        "formalization/Bgs/HistoricalQuartic.lean"
       ],
       "ledger_status": "AUTHOR PROOF + CHECKED CLASSICAL INPUT + AUTHOR CHECK; SOLE LISTED VERIFIER REMOVED: verify_integration.py IS AN INTEGRITY/SCOPE CHECK, NOT A PROOF CHECKER; ITS EVIDENCE all_packet_audit.json RECORDS all_valid: false (58 COMPLETED / 5 FAILED / 1 TIMEOUT)",
-      "boundary": "All counts and neutral additions, individual defects <=2, V_m/m normalization, 0<tau<1/9, uniform O(N^-1); omitted connected defects >=3 remain essential.",
+      "boundary": "All counts and neutral additions, individual defects <=2, V_m/m normalization, 0<tau<1/9, uniform O(N^-1); omitted connected defects >=3 remain essential. Given the five-index gluing and channel bounds, the series limit now holds for 0 < tau < 3/26 with O(1/N) error up to every smaller fixed cutoff. This does not certify the combinatorial inputs.",
       "spof": "partial_scope",
       "spof_detail": "Earlier adverse aggregate retained. Scoped December replay and proof review recorded separately.",
       "other_weaknesses": [
@@ -16853,31 +16859,42 @@
     {
       "id": "BGS-TRACE-363",
       "title": "Finite Pell h209 transfer and bounded-local and Abel witnesses",
-      "state": "verification-pending",
-      "ledger_status": "VERIFICATION PENDING; SOURCE-LEVEL REVIEW AND FINITE CONTROLS DO NOT DISCHARGE ALL INPUTS",
-      "boundary": "Exact fixed kick at h209 only. Normalized m=209 trace above 1.8e-5, and finite Abel and bounded local witnesses. Not the band-two pair statistic at h209. Rational replay uses recorded diagonals; the exact powering replay is separately scoped.",
+      "state": "proved",
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). Finite Pell transfer, exact regenerated inputs, guarded integer powers and four matching diagonals.",
+      "boundary": "Literal coupling at h209 only. The normalized modulus at m=209 exceeds 1.8173e-5. The Abel excess exceeds 3.29e-10, the triangular local excess 8.83e-6 and normalized signed interference 3.30e-10. No band-two assertion at this dimension or infinite subsequence follows.",
       "evidence": [
         "evidence/executions/20261124/bgs_f_november/README.md",
-        "evidence/executions/20261226/historical/november.log"
+        "evidence/executions/20261226/historical/november.log",
+        "evidence/executions/20261226/historical/supplement.log",
+        "evidence/executions/20261226/historical/pell-margins.json",
+        "evidence/executions/20261226/historical/power.log",
+        "evidence/executions/20261226/historical/power-guard.patch"
       ],
       "verifiers": [
         "computations/verification/bgs_f_november/research/verify.py",
         "computations/verification/bgs_f_november/research/reproduce.py",
-        "computations/verification/bgs_f_november/research/comparison_float.py"
+        "computations/verification/bgs_f_november/research/comparison_float.py",
+        "computations/verification/replay_h209_margins.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalWitnessBounds.lean"
+      ],
       "receipt_counts": {
-        "evidence": 2,
-        "verifiers": 3,
-        "formalization": 0
+        "evidence": 6,
+        "verifiers": 4,
+        "formalization": 1
       },
       "methods": [
-        "finite_control"
+        "analytic_proof",
+        "finite_control",
+        "exact_finite_arithmetic_replay",
+        "lean_formalization"
       ],
       "unevidenced": false,
-      "spof": "partial_scope",
+      "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_NOVEMBER_PACKET_REVIEW"
+      "risk_reassessment": "SCOPED_NOVEMBER_PACKET_REVIEW",
+      "spof_detail": "Transfer checked on paper. Matrix and power certificates replayed. Lean covers the norm and error recursion only."
     },
     {
       "id": "BGS-TRACE-364",
@@ -37252,21 +37269,25 @@
       "title": "Actual early Pell two-hop and signed Hamiltonian echo certificates",
       "state": "proved",
       "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "At the actual finite N=41^31,41^32,41^33 and literal tau, a finite Weyl bare-shadow frame bounds the Floquet-diagonal A^2 fluctuation rms <3e-8, uniformly across all clocks. At the early n33 T the positive two-hop moment >.14573, signed Hamiltonian echo >.29353 and >.71124 of folded weighted mass is in the stated comb teeth. Selected four-clock canonical marked energy lower bounds >3.5879,1.5695,.48874 for n31,32,33. These are native finite selected marked results using audited early trace/cage inputs, not an infinite fixed-strength sequence or an unmarked full energy.",
+      "boundary": "At the actual finite N=41^n, 31 <= n <= 35 and literal tau, a finite Weyl bare-shadow frame bounds the Floquet-diagonal A^2 fluctuation rms <2e-8, uniformly across all clocks. At the early n33 T the positive two-hop moment >.14573, signed Hamiltonian echo >.29353 and >.71124 of folded weighted mass is in the stated comb teeth. Selected four-clock canonical marked energy lower bounds >3.5879,1.5695,.48874 for n31,32,33. These are native finite selected marked results using audited early trace/cage inputs, not an infinite fixed-strength sequence or an unmarked full energy.",
       "evidence": [
-        "evidence/research/early_pell_native_twohop_and_echo_bounds/README.md"
+        "evidence/research/early_pell_native_twohop_and_echo_bounds/README.md",
+        "evidence/executions/20261226/historical/early.log"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_early_marked_pell.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 2,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
@@ -48756,19 +48777,23 @@
       "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
       "boundary": "On the same native cat and N=41^n, fixed tau=10^-80, the open finite-dimensional real Fourier coefficient class with bandwidth |j|_1<=10, total absolute sum<2, three witness coefficients (1,0),(0,1),(1,1)>1/500 in modulus, and sum of all vertical degree>=2 coefficients<10^-35 contains the native generator and independently varying nonlinear Hamiltonians. Uniform adaptive high-affine translated fixed-lag rates and signed inverse-logarithmic recurrence deletion (including low/high polylog bins, fixed tensor degrees and mixed fixed-density vertices) hold across this class for each prechosen finite lag and pattern family. No growing lag/copy exponent, full canonical V_N or full BGS result.",
       "evidence": [
-        "evidence/research/open_bandlimited_analytic_hamiltonian_class_flattened_recurrence/README.md"
+        "evidence/research/open_bandlimited_analytic_hamiltonian_class_flattened_recurrence/README.md",
+        "evidence/executions/20261226/historical/supplement.log"
       ],
       "verifiers": [],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/HistoricalWitnessBounds.lean"
+      ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 0,
-        "formalization": 0
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "lean_formalization"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
@@ -49716,7 +49741,8 @@
       "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
       "boundary": "At critical cell area M=1/3, all proper color assignments, all admissible lower cycles and all free durations, with Theta(N) disjoint common centers and no phase-sign mask or adjusted endpoints, the actual once-counted corrected balanced family has strictly negative signed subtotal of order N. The leading all-k limit is negative: exact three-cycle modular color histogram (1008,1296,1296), flat center cosine sum -288 and rigorously bounded variance, density and higher k tail. This is a genuine natural negative physical selected sector, not complete compensator or full V sign.",
       "evidence": [
-        "evidence/research/native_critical_unmasked_hard_box_negative_all_orders/README.md"
+        "evidence/research/native_critical_unmasked_hard_box_negative_all_orders/README.md",
+        "evidence/executions/20261226/historical/supplement.log"
       ],
       "verifiers": [
         "computations/verification/replay_native_critical_hard_box_colors.py"
@@ -49726,7 +49752,7 @@
         "formalization/Bgs/FreeDurationEntropy.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 2,
         "verifiers": 1,
         "formalization": 2
       },
@@ -49735,7 +49761,8 @@
         "exact_identity",
         "independent_review",
         "exact_finite_arithmetic_replay",
-        "lean_formalization"
+        "lean_formalization",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
