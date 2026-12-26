@@ -542,3 +542,6 @@ import Bgs.NativeConditionalProductSums
 
 import Bgs.FreeDurationEntropy
 import Bgs.WeightedConvolutionGuard
+
+import Bgs.UnitaryNbScalarCoeff
+import Bgs.MixedCycleEntropy

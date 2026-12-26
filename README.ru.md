@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1553 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1489.**
-Доказано в заявленном объёме: 1461; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
+**1560 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1496.**
+Доказано в заявленном объёме: 1468; на проверке: 24; условных: 25; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1496](mathematics/fixed-map/native_full_translated_root_weyl_sewing.md) | Full translated-root Weyl sewing, exact fourth-moment collision baseline and quantum excursion equivalence | proved |
+| [BGS-TRACE-1495](mathematics/fixed-map/native_chart_pinched_gram_cycle_laws.md) | Pinched Gram chart-cycle laws and fixed perfect-matching sign dominance for the literal connector | proved |
+| [BGS-TRACE-1494](mathematics/fixed-map/native_growing_transposition_long_track_invariant_area_deletion.md) | Single-source invariant-area deletion for growing long tracks of every relative cycle type | proved |
+| [BGS-TRACE-1493](mathematics/fixed-map/native_planck_area_root_frame_independent_cycle_sewing.md) | Planck-area marked primitive root frame, nonlinear independent-cycle sewing and coarse spatial correspondence | proved |
+| [BGS-TRACE-1492](mathematics/fixed-map/native_balanced_independent_encounter_centers_long_cycles.md) | Independent mesoscopic encounter centers for long balanced permutation cycles | proved |
+| [BGS-TRACE-1491](mathematics/fixed-map/native_critical_primitive_partner_linear_compensation.md) | Positive linear critical primitive partners and compulsory negative compensation in the complete corrected statistic | proved |
+| [BGS-TRACE-1490](mathematics/fixed-map/native_unitary_weighted_nonbacktracking_cell_coefficients.md) | Dimension-free weighted nonbacktracking cell coefficients for arbitrary unitary block matrices | proved |
 | [BGS-TRACE-1489](mathematics/fixed-map/native_analytic_joint_track_gaussian_sewing.md) | Analytic joint-track sewing and full hard-aperture cancellation of macroscopic primitive insertion loops | proved |
 | [BGS-TRACE-1488](mathematics/fixed-map/native_marked_half_density_pressure_interpolation.md) | Exact local pressure interpolation for marked half-density traces and smooth auxiliary root integration | proved |
 | [BGS-TRACE-1487](mathematics/fixed-map/native_balanced_mesoscopic_symplectic_area_deletion.md) | Intrinsic anisotropic balanced cancellation at every polynomial symplectic area | proved |
@@ -137,13 +144,6 @@ $$
 | [BGS-TRACE-1483](mathematics/fixed-map/native_conjugacy_digit_near_sharp_pressure_dephasing.md) | Conjugacy-digit near-sharp pressure-zero dephasing and joint marks on near-complete source windows | proved |
 | [BGS-TRACE-1482](mathematics/fixed-map/native_global_primitive_selftrack_coverage_obstruction.md) | Global unsigned coverage obstruction for macroscopic repeated-source primitive libraries | proved |
 | [BGS-TRACE-1481](mathematics/fixed-map/native_smooth_coboundary_normal_form_parameter_corridors.md) | Smooth coboundary normal forms and enlarged physical spectral matching corridors | proved |
-| [BGS-TRACE-1480](mathematics/fixed-map/native_collective_marked_word_dephasing_local_edit_obstruction.md) | Collective actual marked-word dephasing and local-edit obstruction | proved |
-| [BGS-TRACE-1479](mathematics/fixed-map/native_matched_macroscopic_loop_unbalanced_pair_deletion.md) | Exponential cancellation of macroscopic shared-loop primitive pairs | proved |
-| [BGS-TRACE-1478](mathematics/fixed-map/native_annular_calculus_linear_primitive_library.md) | Uniform annular functional calculus yields exponential pressure-zero dephasing and a linear primitive library | proved |
-| [BGS-TRACE-1477](mathematics/fixed-map/native_higher_moment_parameter_flow_pointwise_transfer.md) | High-moment native spectral-flow rigidity and finite-q pointwise removal of narrow parameter averaging | proved |
-| [BGS-TRACE-1476](mathematics/fixed-map/native_binomial_observation_pressure_zero_near_extensive_primitive_library.md) | Compressed analytic observations and a near-extensive primitive insertion library at pressure zero | proved |
-| [BGS-TRACE-1475](mathematics/fixed-map/native_joint_phase_independence_coupling_robustness_and_nonuniformity.md) | Coupling-robust joint projective independence and quantitative nonuniformity of the late plateau | proved |
-| [BGS-TRACE-1474](mathematics/fixed-map/native_all_level_projective_independence_late_haar_plateau.md) | Joint projective phase independence and almost-sure common late-clock plateau across the whole arithmetic tower | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

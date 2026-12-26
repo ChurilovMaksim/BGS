@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1553 registered claims: 1461 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
+**1560 registered claims: 1468 proved, 24 verification-pending, 25 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1443 claims)
+### TRACE family (1450 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2679,5 +2679,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1487` | **PROVED** | Intrinsic anisotropic balanced cancellation at every polynomial symplectic area |
 | `BGS-TRACE-1488` | **PROVED** | Exact local pressure interpolation for marked half-density traces and smooth auxiliary root integration |
 | `BGS-TRACE-1489` | **PROVED** | Analytic joint-track sewing and full hard-aperture cancellation of macroscopic primitive insertion loops |
+| `BGS-TRACE-1490` | **PROVED** | Dimension-free weighted nonbacktracking cell coefficients for arbitrary unitary block matrices |
+| `BGS-TRACE-1491` | **PROVED** | Positive linear critical primitive partners and compulsory negative compensation in the complete corrected statistic |
+| `BGS-TRACE-1492` | **PROVED** | Independent mesoscopic encounter centers for long balanced permutation cycles |
+| `BGS-TRACE-1493` | **PROVED** | Planck-area marked primitive root frame, nonlinear independent-cycle sewing and coarse spatial correspondence |
+| `BGS-TRACE-1494` | **PROVED** | Single-source invariant-area deletion for growing long tracks of every relative cycle type |
+| `BGS-TRACE-1495` | **PROVED** | Pinched Gram chart-cycle laws and fixed perfect-matching sign dominance for the literal connector |
+| `BGS-TRACE-1496` | **PROVED** | Full translated-root Weyl sewing, exact fourth-moment collision baseline and quantum excursion equivalence |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

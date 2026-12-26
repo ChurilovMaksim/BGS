@@ -489,3 +489,8 @@ truth of every mathematical dependency.
 ### Finite phase discrepancy (26 December 2026)
 
 - P. Erdős and P. Turán, *On a problem in the theory of uniform distribution. I*, Proc. Koninkl. Nederl. Akad. Wetensch. 51 (1948), 1146–1154; [primary PDF](https://users.renyi.hu/~p_erdos/1948-02.pdf). Theorem III gives the finite additive interval discrepancy used for the conditional periodic-root phase law in TRACE-1483; finite positive weights are treated by rational replication.
+
+### Weighted nonbacktracking context (26 December 2026)
+
+- C. Bordenave and B. Collins, *Eigenvalues of random lifts and polynomials of random permutation matrices*, Annals of Mathematics 190 (2019), 811–875. DOI:10.4007/annals.2019.190.3.3; [primary PDF](https://annals.math.princeton.edu/wp-content/uploads/annals-v190-n3-p03-s.pdf), printed p. 823, Proposition 9. Matrix-valued weighted nonbacktracking context; no use of random-lift conclusions in the deterministic unitary cell coefficient theorem.
+- T. d'Orsi and L. Trevisan, *A Ihara-Bass Formula for Non-Boolean Matrices and Strong Refutations of Random CSPs*, arXiv:2204.10881v2, 14 May 2023, [primary text](https://arxiv.org/html/2204.10881v2), Section 3, Theorem 3.1. Different real-symmetric weighted matrix version, cited for established context. The project proves its own block edge factorization and dimension-free trace log estimates without importing this theorem.

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "43590c1172758be55f2eb45f5a85098ef84aaee5",
+  "source_blob_sha": "f0dc97f91f1e9689cd9e5ef5f1ec06852c52a48b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -49245,6 +49245,240 @@
         "evidence": 1,
         "verifiers": 0,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1490",
+      "title": "Dimension-free weighted nonbacktracking cell coefficients for arbitrary unitary block matrices",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For any finite-dimensional unitary F and arbitrary orthogonal partitions, exact weighted edge/vertex Ihara-Bass factorization and dimension-free error estimates in rho=max block norm give Z_ell/D -> 3*1_{3 divides ell}-1 for each fixed ell>=2 as rho->0; ell=1 exactly zero. The result is a general exact unitary cell-sum theorem, not an assertion that the native local chart connector is globally unitary or that these cycles are once-counted physical partners.",
+      "evidence": [
+        "evidence/research/native_unitary_weighted_nonbacktracking_cell_coefficients/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_unitary_nb_flat.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/UnitaryNbScalarCoeff.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1491",
+      "title": "Positive linear critical primitive partners and compulsory negative compensation in the complete corrected statistic",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For true fixed k=3 balanced critical source blocks, all durations and exact once-counted ordered primitive target pairs in a sufficiently small chi/sqrt(N) common box have a strictly positive bounded corrected canonical subtotal. Taking Theta(N) disjoint translated common-chart clusters preserves phase positivity by exact separated-coordinate gauge cancellation and gives selected signed W_N=Theta(N). Since the full literal corrected canonical energy is O(N/log N), the complete complementary corrected ordered-pair subtotal is at most -cN. This proves necessary negative compensation, not its location or a lower/sign bound on the full physical V_N. Separately the unrestricted common-cell kernel has exact cycle-index/hook resummation and common-edge inclusion-exclusion, not a physical partner classification. An explicit natural one-area-period strong-sign split constructs disjoint true critical three-source families W_N^+/N -> L_*>0, W_N^-/N -> -L_* with paired error O(N^(5/8)). This supplies actual negative as well as positive linear sectors, not exhaustive compensation to O(1).",
+      "evidence": [
+        "evidence/research/native_critical_primitive_partner_linear_compensation/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/FreeDurationEntropy.lean",
+        "formalization/Bgs/WeightedConvolutionGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1492",
+      "title": "Independent mesoscopic encounter centers for long balanced permutation cycles",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For true corrected common-source ordered balanced partners where every relative alternating cycle half-length is at least 2 log N, independent mesoscopic U/S rectangle centers per cycle are allowed inside a common macro chart. Exact intrinsic seam decoding retains unique root labels, and per-cycle center entropy is absorbed on all polynomial local area scales to give signed O(N^-1.3). The diverging-area family has genuine large unsigned mass including relative (r,r) cycle types with sufficiently separated distinct coordinate groups, hence need not lie in a single common mesoscopic box. Different scales and short-cycle components remain separate.",
+      "evidence": [
+        "evidence/research/native_balanced_independent_encounter_centers_long_cycles/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/FreeDurationEntropy.lean",
+        "formalization/Bgs/MixedCycleEntropy.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1493",
+      "title": "Planck-area marked primitive root frame, nonlinear independent-cycle sewing and coarse spatial correspondence",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For literal corrected half-density primitive roots, arbitrary-history marked Weyl Hilbert-Schmidt frame gives weighted l2 squared O(N²); the Planck-area smoothed actual signed root field has bounded L² and peak O(sqrt N). Exact independent two-cycle nonlinear Green/connection sewing with optimized analytic Gaussian Taylor compensation gives O(N) signed rooted aggregate despite exponentially large unsigned mass. Polarized vacuum cancellation with pure guiding insertions and rectangular transverse difference estimates give normalized centered coarse root Fourier mass O(log(1+R)/log N+R²/N+o(1)) for subpower R, uniformly canonical clocks. No once-counted target primitivity, constant-mode bound, or complete V transfer from the local sewn aggregate.",
+      "evidence": [
+        "evidence/research/native_planck_area_root_frame_independent_cycle_sewing/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/WeightedConvolutionGuard.lean",
+        "formalization/Bgs/NativePeriodicConvolutionL1.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1494",
+      "title": "Single-source invariant-area deletion for growing long tracks of every relative cycle type",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For a single actual primitive source with k consecutive long arcs, k divisible by 4 and k<=N^(1/3), all free duration compositions and relative transpositions in an exact invariant-area aperture, the corrected actual source-target ordered pair mask is at most one with exact slot uniqueness and unit buffered coverage. Integer area phase and anchor-swap flux cancel the leading local classical integral, leaving N^-2-eta per transposition. Exact schedule entropy and relative matching count give signed O(N^-2eta), superpolynomial for k>=log N, and unsigned exp(c N^(1/3) log N). This is a genuine single-source geometry, distinct from independent periodic sources. No arbitrary non-transposition apertures or general complementary orbit claim. The all-cycle extension allows every reduced relative type, k<=N^(1/3) and all free durations: short cycles q<2log N use exact integer area triangular caps with polynomial skew gaps, long cycles independent critical hard-box centers. Exact mixed seam/exit uniqueness and factorial cap volume beat compositional entropy; full selected weighted union is signed O(N^-c0), while large unsigned grows already in the transposition subfamily. Arbitrary apertures and non-long-track partners remain open.",
+      "evidence": [
+        "evidence/research/native_growing_transposition_long_track_invariant_area_deletion/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/FreeDurationEntropy.lean",
+        "formalization/Bgs/MixedCycleEntropy.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1495",
+      "title": "Pinched Gram chart-cycle laws and fixed perfect-matching sign dominance for the literal connector",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For the exact nonlinear local chart connector, use row/column pinched Gram operators, not a false global unitary assumption. Actual TT* and Plancherel show leading Gram moments through three; quantitative cell pinching and Schatten estimates give strict negative two-cycle proper-cell signed aggregate of order N in compact critical areas, positive three-cycle 2D_eff+o(N) for both meshes N^-a with .5<a<1, and controlled higher fixed cycles. For every fixed k divisible by 4 the unrestricted global proper-cell cyclic sum is dominated by positive perfect matching terms. These are exact chart-level signed integrals, not once-counted actual primitive orbital pairs or the complete canonical statistic.",
+      "evidence": [
+        "evidence/research/native_chart_pinched_gram_cycle_laws/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/UnitaryNbScalarCoeff.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1496",
+      "title": "Full translated-root Weyl sewing, exact fourth-moment collision baseline and quantum excursion equivalence",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every residue k on the full N² displacement grid, pure guiding Weyl insertion has exact magnetic translated closing root representation F^m(x)=x+Jk/N, regular covering and unchanged vertical cyclic fibre. Uniform marked outer-band comparison yields full-grid squared discrepancy O(1) from true Weyl traces, normalized grid energy and cross-clock covariance, and reconstructed approximately twisted-convolution product. The complete bilinear scalar representation p_{d+r}=N^-1 sum_k Z_d(k) Z_r(-k)+O(1) transfers the entire literal noiseless canonical squared-tent energy with additive o(1), without local aperture or multiplicity selection. Opposite-shift global correlation remains unestimated; no BGS limit inferred. On the entire translated root grid, exact pushforward Haar density converges exponentially uniformly; charged inverse-weight phase harmonics give uniform translated fibre discrepancy. The repeated-root collision term of the full fourth moment is exactly 2N²+O(N); all-four-distinct signed remainder is the central remaining obstruction. A bound O(N²) of that remainder would imply bounded V_N, not the value 8/3. The exact full-grid normalized fourth moment is the quantum unmonitored total-zero Weyl return; the complete signed four-distinct-root subtotal equals its excursion excess above the fully monitored trace two, with controlled relative error O(N^-1/2 Q^(3/4))+o(1). A bounded weighted average of that excess is equivalent to bounded average fourth return and suffices for bounded canonical energy. Converse divergent canonical energy forces positive divergent average distinct-root/excursion excess.",
+      "evidence": [
+        "evidence/research/native_full_translated_root_weyl_sewing/README.md"
+      ],
+      "verifiers": [],
+      "formalization": [
+        "formalization/Bgs/NativePeriodicConvolutionL1.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 0,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
