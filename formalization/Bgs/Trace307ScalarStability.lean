@@ -47,7 +47,7 @@ theorem quotient_disk (n₀ n₁ d₀ d₁ p : ℂ) (a b R L : ℝ)
       _ = ‖p + (n₀ / d₀ - p)‖ := by
         congr 1 <;> ring
       _ ≤ ‖p‖ + ‖n₀ / d₀ - p‖ := norm_add_le _ _
-      _ ≤ _ := add_le_add_left hmid _
+      _ ≤ _ := add_le_add le_rfl hmid
   have hq := quotient_error n₀ n₁ d₀ d₁ a b (‖p‖+R) L hd₀ hL hden ha hb hc
   calc
     _ = ‖(n₁/d₁ - n₀/d₀) + (n₀/d₀ - p)‖  := by
@@ -63,7 +63,7 @@ theorem product_disk (p q x y : ℂ) (R S : ℝ)
   calc
     _ ≤ ‖p*(y-q)+(x-p)*q‖ + ‖(x-p)*(y-q)‖ := norm_add_le _ _
     _ ≤ ‖p*(y-q)‖ + ‖(x-p)*q‖ + ‖(x-p)*(y-q)‖ :=
-      add_le_add_right (norm_add_le _ _) _
+      add_le_add (norm_add_le _ _) le_rfl
     _ ≤ _ := by
       simp only [norm_mul]
       have hR : 0 ≤ R := (norm_nonneg _).trans hx
@@ -79,7 +79,7 @@ theorem cube_disk (p x : ℂ) (R : ℝ) (hx : ‖x-p‖ ≤ R) :
   calc
     _ ≤ ‖3*p^2*(x-p)+3*p*(x-p)^2‖ + ‖(x-p)^3‖ := norm_add_le _ _
     _ ≤ ‖3*p^2*(x-p)‖ + ‖3*p*(x-p)^2‖ + ‖(x-p)^3‖ :=
-      add_le_add_right (norm_add_le _ _) _
+      add_le_add (norm_add_le _ _) le_rfl
     _ ≤ _ := by
       have hR : 0 ≤ R := (norm_nonneg _).trans hx
       norm_num [norm_mul, norm_pow, Complex.norm_natCast] <;> gcongr
@@ -94,7 +94,7 @@ theorem pair_minus_product_disk (p q s x y z : ℂ) (A B C : ℝ)
   calc
     _ ≤ ‖p-q*s‖ + ‖(x-p)-(y*z-q*s)‖ := norm_add_le _ _
     _ ≤ ‖p-q*s‖ + (‖x-p‖+‖y*z-q*s‖) :=
-      add_le_add_left (norm_sub_le _ _) _
+      add_le_add le_rfl (norm_sub_le _ _)
     _ ≤ _ := by linarith
 
 /-- Conservative old coordinate projection residual cap in the standing
