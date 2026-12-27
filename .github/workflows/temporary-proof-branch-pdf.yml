@@ -1,0 +1,292 @@
+# One-use canonical PDF for the independently reviewed 1848 source.
+# Requires this precise one-file fast-forward child, then only three artifacts.
+# Never install on main. Stop if ordinary repository authorization denies it.
+name: Canonical TRACE1848 review-branch manuscript publication
+on:
+  push:
+    branches:
+      - 'proof/grothendieck-canonical-pdf-20261227'
+    paths:
+      - '.github/workflows/temporary-proof-branch-pdf.yml'
+permissions: {}
+env:
+  TARGET_BRANCH: 'proof/grothendieck-canonical-pdf-20261227'
+  EXPECTED_SOURCE_TREE: 'd8be770472b513707c69e64c489fb713a8e8cd56'
+  EXPECTED_SOURCE: 'f4987bb7127acadf0bb0cc942c21be32fc1f3191'
+  EXPECTED_TEX_SOURCE_MANIFEST_SHA256: '3f9d563d37d0ac93a8f50ee903d97fb61e097ac19340f8fe51496776dbb492e5'
+  HELPER_PATH: '.github/workflows/temporary-proof-branch-pdf.yml'
+  PYTHONOPTIMIZE: '0'
+  PYTHONDONTWRITEBYTECODE: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+concurrency:
+  group: one-shot-proof-branch-pdf-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.repository == 'ChurilovMaksim/BGS' && github.event_name == 'push' && github.ref == 'refs/heads/proof/grothendieck-canonical-pdf-20261227' && github.event.before == 'f4987bb7127acadf0bb0cc942c21be32fc1f3191' && github.event.forced == false && github.event.created == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # official v5
+        with:
+          ref: "${{ github.sha }}"
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Require exact one-helper child of reviewed source
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$TARGET_BRANCH" != main
+          case "$TARGET_BRANCH" in proof/*) ;; *) exit 61 ;; esac
+          [[ "$EXPECTED_SOURCE" =~ ^[0-9a-f]{40}$ ]]
+          test "$GITHUB_REF" = "refs/heads/$TARGET_BRANCH"
+          test "$(git rev-parse "$EXPECTED_SOURCE^{tree}")" = "$EXPECTED_SOURCE_TREE"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-list --parents -n1 HEAD)" = "$GITHUB_SHA $EXPECTED_SOURCE"
+          test "$(git diff --name-only "$EXPECTED_SOURCE" HEAD)" = "$HELPER_PATH"
+          test -z "$(git status --porcelain --untracked-files=all)"
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # official v5
+        with:
+          python-version: '3.13'
+      - name: Validate scientific metadata and canonical manuscript inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          python computations/verification/scientific_registry_audit.py
+          python computations/verification/bibliographic_metadata_audit.py --self-test
+          python computations/maintenance/render_claim_registry.py --check
+          python computations/maintenance/render_errata.py --check
+          python computations/maintenance/render_research_views.py --check
+          python -B computations/maintenance/render_status.py --check
+          python -B computations/maintenance/render_results.py --check
+      - name: Install same pinned manuscript tools as maintained CI
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y texlive-latex-base texlive-latex-recommended texlive-fonts-recommended texlive-latex-extra lmodern
+          curl --proto '=https' --fail --silent --show-error --location \
+            -o "$RUNNER_TEMP/pandoc-3.12.1-linux-amd64.tar.gz" \
+            https://github.com/jgm/pandoc/releases/download/3.12.1/pandoc-3.12.1-linux-amd64.tar.gz
+          printf '%s  %s\n' d0c90410e90204c9ca83b8539fac5c7aed01fd537207e4585849f8abc5df20b8 "$RUNNER_TEMP/pandoc-3.12.1-linux-amd64.tar.gz" | sha256sum --check --strict
+          tar -xzf "$RUNNER_TEMP/pandoc-3.12.1-linux-amd64.tar.gz" -C "$RUNNER_TEMP" pandoc-3.12.1/bin/pandoc
+          printf '%s  %s\n' 10a980df73e7fea52904375d4de731c4ed61fd1c45fa0900facd2a5972ff0ee1 "$RUNNER_TEMP/pandoc-3.12.1/bin/pandoc" | sha256sum --check --strict
+          test "$("$RUNNER_TEMP/pandoc-3.12.1/bin/pandoc" --version | head -1)" = 'pandoc 3.12.1'
+          echo "$RUNNER_TEMP/pandoc-3.12.1/bin" >> "$GITHUB_PATH"
+      - name: Build and verify exactly the canonical three output files
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -I -S - <<'PY'
+          import os, hashlib, json, re
+          from pathlib import Path
+          root=Path.cwd().resolve(); todo=['manuscript/BGS_unified.tex']; out={}
+          while todo:
+              rel=todo.pop()
+              if rel in out: continue
+              p=root/rel
+              if not rel.startswith('manuscript/') or '..' in Path(rel).parts or p.suffix!='.tex' or p.resolve()!=p or not p.is_file(): raise ValueError('bad reachable TeX path')
+              data=p.read_bytes(); out[rel]=hashlib.sha256(data).hexdigest()
+              for name in re.findall(r'\\input\{([^}]+)\}', data.decode('utf-8')): todo.append('manuscript/'+(name if name.endswith('.tex') else name+'.tex'))
+          pack=json.dumps(out,sort_keys=True,separators=(',',':'),ensure_ascii=True).encode('ascii')
+          if len(out)!=126 or hashlib.sha256(pack).hexdigest()!=os.environ['EXPECTED_TEX_SOURCE_MANIFEST_SHA256']: raise ValueError('unexpected TeX source graph')
+          PY
+          python computations/maintenance/sync_return_sections.py --check
+          python computations/maintenance/sync_finite_orbit_section.py --check
+          python computations/maintenance/sync_fixed_map_section.py --check
+          python computations/maintenance/audit_manuscript_references.py --check --strict-labels
+          python computations/maintenance/build_unified_manuscript.py \
+            --engine pdflatex --output-dir "$RUNNER_TEMP/unified" --publish
+          python computations/maintenance/render_status.py
+          python computations/maintenance/render_status.py --check
+          python -B computations/maintenance/render_results.py --check
+          python3 -I -S - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          f=Path(os.environ['RUNNER_TEMP'])/'unified/build_manifest.json'; j=json.loads(f.read_text()); p=json.loads(Path('manuscript/current_snapshot.json').read_text())
+          passes=j.get('passes',[])
+          if len(passes)!=3 or any(v.get('returncode')!=0 for v in passes) or j.get('status')!='PASS' or j.get('engine_kind')!='pdflatex' or j.get('sources_unchanged') is not True or j.get('forbidden_warnings')!=[]: raise ValueError('noncanonical build')
+          if any(j.get(k)!=v for k,v in p.items()) or j.get('published_pdf')!='manuscript/BGS_unified.pdf': raise ValueError('receipt mismatch')
+          sources=j['source_sha256']; dig=hashlib.sha256(json.dumps(sources,sort_keys=True,separators=(',',':'),ensure_ascii=True).encode('ascii')).hexdigest()
+          if len(sources)!=126 or dig!=os.environ['EXPECTED_TEX_SOURCE_MANIFEST_SHA256']: raise ValueError('post-build input mismatch')
+          PY
+          test -s manuscript/BGS_unified.pdf
+          test -s manuscript/current_snapshot.json
+          test -s manuscript/README.md
+          changes="$(git diff --name-only | LC_ALL=C sort)"
+          expected="$(printf '%s\n' manuscript/BGS_unified.pdf manuscript/current_snapshot.json manuscript/README.md | LC_ALL=C sort)"
+          test "$changes" = "$expected"
+          test -z "$(git diff --cached --name-only)"
+          test -z "$(git ls-files --others --exclude-standard)"
+          mkdir -p "$RUNNER_TEMP/proof-pdf-payload"
+          cp manuscript/BGS_unified.pdf manuscript/current_snapshot.json manuscript/README.md "$RUNNER_TEMP/proof-pdf-payload/"
+          printf '%s\n' "$GITHUB_SHA" > "$RUNNER_TEMP/proof-pdf-payload/SOURCE_HEAD"
+          (
+            cd "$RUNNER_TEMP/proof-pdf-payload"
+            sha256sum BGS_unified.pdf current_snapshot.json README.md SOURCE_HEAD > SHA256SUMS
+          )
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # official v4
+        with:
+          name: proof-pdf-payload-${{ github.sha }}
+          path: "${{ runner.temp }}/proof-pdf-payload/"
+          if-no-files-found: error
+          retention-days: 3
+  publish:
+    needs: build
+    if: needs.build.result == 'success' && github.repository == 'ChurilovMaksim/BGS' && github.event_name == 'push' && github.ref == 'refs/heads/proof/grothendieck-canonical-pdf-20261227' && github.event.before == 'f4987bb7127acadf0bb0cc942c21be32fc1f3191' && github.event.forced == false && github.event.created == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # official v5
+        with:
+          ref: "${{ github.sha }}"
+          fetch-depth: 2
+          # Only the official checkout built-in credential; no manual token or secret.
+          persist-credentials: true
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # official v4
+        with:
+          name: proof-pdf-payload-${{ github.sha }}
+          path: "${{ runner.temp }}/proof-pdf-payload"
+      - name: Validate same-event bytes, source receipt, and exact branch lease
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$TARGET_BRANCH" != main
+          case "$TARGET_BRANCH" in proof/*) ;; *) exit 62 ;; esac
+          [[ "$EXPECTED_SOURCE" =~ ^[0-9a-f]{40}$ ]]
+          test "$GITHUB_REF" = "refs/heads/$TARGET_BRANCH"
+          test "$(git rev-parse "$EXPECTED_SOURCE^{tree}")" = "$EXPECTED_SOURCE_TREE"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-list --parents -n1 HEAD)" = "$GITHUB_SHA $EXPECTED_SOURCE"
+          test "$(git diff --name-only "$EXPECTED_SOURCE" HEAD)" = "$HELPER_PATH"
+          test -z "$(git status --porcelain --untracked-files=all)"
+          export PAYLOAD="$RUNNER_TEMP/proof-pdf-payload"
+
+          # This job does NOT execute any source-tree program with its write token.
+          python3 -I -S - <<'PY'
+          from pathlib import Path
+          import hashlib, json, os
+
+          def require(condition, message):
+              if not condition:
+                  raise RuntimeError(message)
+
+          root = Path.cwd().resolve()
+          payload = Path(os.environ["PAYLOAD"]).resolve()
+          names = {"SOURCE_HEAD", "SHA256SUMS", "BGS_unified.pdf", "current_snapshot.json", "README.md"}
+          require({p.name for p in payload.iterdir()} == names, "Unexpected artifact files")
+          require(all(p.is_file() and not p.is_symlink() for p in payload.iterdir()),
+                  "Artifact contains a non-regular file")
+          src = (payload / "SOURCE_HEAD").read_text().strip()
+          require(src == os.environ["GITHUB_SHA"], "Artifact source SHA differs from triggering event")
+
+          def sha(p):
+              return hashlib.sha256(p.read_bytes()).hexdigest()
+
+          manifest = (payload / "SHA256SUMS").read_text().splitlines()
+          expected = {name: sha(payload/name) for name in names - {"SHA256SUMS"}}
+          got = {}
+          for line in manifest:
+              pair = line.split()
+              require(len(pair) == 2 and pair[1] not in got, "Invalid manifest")
+              got[pair[1]] = pair[0]
+          require(got == expected, "Artifact digest mismatch")
+
+          pdf = payload/"BGS_unified.pdf"
+          receipt = json.loads((payload/"current_snapshot.json").read_text())
+          require(set(receipt) == {"status","started_utc","engine","engine_kind","source_sha256","page_count","pdf_sha256","pdf_bytes","sources_unchanged","forbidden_warnings","latex_log_sha256"}, "Unexpected snapshot schema")
+          require(receipt.get("status") == "PASS", "Build status is not PASS")
+          require(receipt.get("engine_kind") == "pdflatex", "Wrong manuscript engine")
+          require(receipt.get("sources_unchanged") is True, "Build changed TeX inputs")
+          require(receipt.get("forbidden_warnings") == [], "Forbidden warnings")
+          require(receipt.get("pdf_sha256") == sha(pdf), "Receipt PDF hash differs")
+          require(receipt.get("pdf_bytes") == pdf.stat().st_size, "Receipt PDF length differs")
+          require(pdf.read_bytes()[:5] == b"%PDF-", "Not a PDF")
+          require(type(receipt.get("page_count")) is int and receipt["page_count"] > 0,
+                  "Invalid page count")
+          sources = receipt.get("source_sha256")
+          require(isinstance(sources, dict) and len(sources)==126 and "manuscript/BGS_unified.tex" in sources,
+                  "Missing canonical source receipt")
+          source_manifest_digest = hashlib.sha256(
+              json.dumps(sources, sort_keys=True, separators=(",", ":"), ensure_ascii=True).encode("ascii")
+          ).hexdigest()
+          require(source_manifest_digest == os.environ["EXPECTED_TEX_SOURCE_MANIFEST_SHA256"],
+                  "Receipt TeX manifest differs from independently reviewed exact source graph")
+          for rel, digest in sources.items():
+              p = (root/rel).resolve()
+              require((root/rel)==p and p.is_relative_to(root/"manuscript") and p.suffix==".tex" and p.is_file(),
+                      "Receipt source path outside manuscript")
+              require(sha(p) == digest, f"Source bytes changed: {rel}")
+          # Reconstruct only the tiny generated README block from the verified
+          # same-event receipt, with source graph and PDF hash already checked.
+          # Do not import/execute the checked-out renderer with a write token.
+          begin = "<!-- BEGIN GENERATED: manuscript snapshot (render_status.py). Do not edit by hand. -->"
+          end = "<!-- END GENERATED: manuscript snapshot (render_status.py) -->"
+          original = (root/"manuscript/README.md").read_text(encoding="utf-8")
+          require(original.count(begin) == original.count(end) == 1, "README marker multiplicity")
+          left, right = original.index(begin), original.index(end)
+          require(left < right, "README marker order")
+          started = receipt.get("started_utc")
+          engine = receipt.get("engine")
+          require(isinstance(started, str) and len(started) >= 10, "Invalid build date")
+          require(isinstance(engine, str) and engine.startswith("pdfTeX") and "\n" not in engine and "\r" not in engine,
+                  "Invalid pdfTeX receipt engine")
+          lines = [
+              begin, "", "## Checked-in PDF", "",
+              f"**{receipt['page_count']} pages**; verified typesetting build on {started[:10]} with {engine}.",
+              "", f"SHA-256: `{sha(pdf)}`.", "",
+              "The recorded TeX input hashes match the checked-in source.",
+              "", "[Build receipt](current_snapshot.json). Typesetting verification does not certify mathematical truth.",
+              "", "To publish a new verified snapshot, run the manuscript builder with `--publish`, then rerun `render_status.py`.",
+              "", end,
+          ]
+          expected_readme = original[:left] + "\n".join(lines) + original[right + len(end):]
+          require((payload/"README.md").read_text(encoding="utf-8") == expected_readme,
+                  "README is not exact generated snapshot text or altered historical narrative")
+          PY
+
+          cp "$PAYLOAD/BGS_unified.pdf" manuscript/BGS_unified.pdf
+          cp "$PAYLOAD/current_snapshot.json" manuscript/current_snapshot.json
+          cp "$PAYLOAD/README.md" manuscript/README.md
+          test -z "$(git ls-files --others --exclude-standard)"
+          expected="$(printf '%s\n' manuscript/BGS_unified.pdf manuscript/current_snapshot.json manuscript/README.md | LC_ALL=C sort)"
+          test "$(git diff --name-only | LC_ALL=C sort)" = "$expected"
+          git -c core.hooksPath=/dev/null add -- manuscript/BGS_unified.pdf manuscript/current_snapshot.json manuscript/README.md
+          test "$(git diff --cached --name-only | LC_ALL=C sort)" = "$expected"
+          test -z "$(git diff --name-only)"
+          git -c core.hooksPath=/dev/null -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Publish verified canonical manuscript snapshot on review branch'
+          export RESULT_HEAD="$(git rev-parse HEAD)"
+          test "$(git rev-list --parents -n1 HEAD)" = "$RESULT_HEAD $GITHUB_SHA"
+          test "$(git diff --name-only "$GITHUB_SHA" HEAD | LC_ALL=C sort)" = "$expected"
+          test -z "$(git status --porcelain --untracked-files=all)"
+
+          # No force option. A pre-push hook checks Git's advertised old SHA
+          # immediately before send-pack; the server checks the old ref atomically.
+          # This rejects a racing advance or rewind, not just non-fast-forward.
+          remote="$(git ls-remote --heads origin "refs/heads/$TARGET_BRANCH")"
+          test "$remote" = "$(printf '%s\trefs/heads/%s' "$GITHUB_SHA" "$TARGET_BRANCH")"
+          mkdir -p "$RUNNER_TEMP/exact-lease-hooks"
+          cat > "$RUNNER_TEMP/exact-lease-hooks/pre-push" <<'HOOK'
+          #!/bin/sh
+          set -eu
+          read -r local_ref local_sha remote_ref remote_sha
+          test "$local_sha" = "$RESULT_HEAD"
+          test "$remote_ref" = "refs/heads/$TARGET_BRANCH"
+          test "$remote_sha" = "$GITHUB_SHA"
+          if read -r unexpected; then exit 65; fi
+          HOOK
+          chmod 700 "$RUNNER_TEMP/exact-lease-hooks/pre-push"
+          git -c core.hooksPath="$RUNNER_TEMP/exact-lease-hooks" \
+              push --porcelain origin "HEAD:refs/heads/$TARGET_BRANCH"
+          remote="$(git ls-remote --heads origin "refs/heads/$TARGET_BRANCH")"
+          test "$remote" = "$(printf '%s\trefs/heads/%s' "$RESULT_HEAD" "$TARGET_BRANCH")"
+          printf 'Published branch-only commit %s from validated helper head %s\n' \
+            "$RESULT_HEAD" "$GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
