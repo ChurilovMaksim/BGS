@@ -1,0 +1,53 @@
+
+=== python3 computations/verification/scientific_registry_audit.py ===
+scientific-registry-audit: OK (1707 claims, 126 external dependencies)
+status=0
+
+=== python3 computations/verification/bibliographic_metadata_audit.py --self-test ===
+bibliographic-metadata-audit: 1136 mutation tests passed
+bibliographic-metadata-audit: OK: 126 cached identities match; application coverage={'scoped-reviewed-input-or-prior-formula': 7, 'scoped_application_checked': 32, 'unverified_application': 17, 'scoped-review-carried-forward': 5, 'partial_theorem_review': 5, 'verified_imported_generalized_emi_body_application': 1, 'verified_application_scoped': 20, 'primary-source-hypotheses-checked': 6, 'author_and_referee_checked_application': 4, 'verified_source_application_scoped': 7, 'verified_application': 3, 'verified_attribution_or_law_identification': 4, 'verified_degree_hypothesis_only': 1, 'verified_qualitative_translation': 1, 'verified_conditional_translation': 1, 'verification_pending_in_project': 1, 'unverified_exact_theorem': 2, 'verified_finite_kernel_translation': 1, 'verified_application_scoped_local_box': 1, 'verified_algebraic_time_application': 1, 'verified_reference_translation': 1, 'verified_repaired_effective_gap_application': 1, 'verified_application_reviewed_in_note': 2, 'verified_spatial_ergodicity_application': 1, 'verified_imported_coherent_projector_and_boundary_application': 1}
+NON-CLAIM: metadata agreement and locator hits do not establish theorem applicability.
+status=0
+
+=== python3 computations/verification/repository_audit.py ===
+PASS check_canonical_identity
+PASS check_required
+PASS check_retired_julia
+PASS check_archive_contract
+PASS check_manuscript_surface
+PASS check_workflows
+PASS check_maintenance_surface
+PASS check_cpp_coverage
+PASS check_lean_coverage
+PASS check_bilingual_readmes
+PASS check_active_markdown_links
+PASS repository_audit
+status=0
+
+=== python3 computations/maintenance/audit_manuscript_references.py --check --strict-labels ===
+{
+  "root": "manuscript/BGS_unified.tex",
+  "input_files": 125,
+  "visited_files": 126,
+  "cited_keys": 81,
+  "bibliography_keys": 109,
+  "labels": 2990,
+  "references": 1748,
+  "unresolved_labels": [],
+  "duplicate_labels": [],
+  "errors": []
+}
+status=0
+
+=== python3 computations/maintenance/render_status.py --check ===
+status-render: OK
+status=0
+
+=== python3 computations/maintenance/render_manuscript_scope.py --check ===
+manuscript-scope: OK (1707 claims)
+status=0
+
+=== python3 computations/maintenance/render_appendix_a.py --check ===
+appendix-a: OK
+status=0
+FINAL_GATE_FAILURE=0

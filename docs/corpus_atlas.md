@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1976 maintained proof notes; 10 topic views; 1699 core claim IDs.**
+**1989 maintained proof notes; 10 topic views; 1707 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1626 |
+| proved | 1634 |
 | refuted | 1 |
 | verification-pending | 6 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1774 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1787 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -219,6 +219,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS finite spectral-pivot certificates](../mathematics/fixed-map/finite_seven_spectral_pivots.md) | Consult proof and full ledger |
 | [Signed logarithmic common arcs across a window of alignments](../mathematics/fixed-map/finite_shift_log_arc_cancellation.md) | Consult proof and full ledger |
 | [Exact classification of even first-old-layer two-mode blocks](../mathematics/fixed-map/first_old_layer_classification.md) | Consult proof and full ledger |
+| [No universal convergence rate even for a single fixed continuous Laplace test of deterministic spectra](../mathematics/fixed-map/fixed-laplace-generic-rate-obstruction.md) | `BGS-TRACE-1786` (proved) |
+| [Weak diffuse reference and fixed smooth-test rate extensions](../mathematics/fixed-map/fixed-laplace-rate-obstruction-extensions.md) | Consult proof and full ledger |
 | [Fixed-alignment contacts do not determine the strict rotationally far sign](../mathematics/fixed-map/fixed_alignment_contact_sign_obstruction.md) | `BGS-TRACE-984` (proved) |
 | [A fixed signed annular test of the Heisenberg cusp](../mathematics/fixed-map/fixed_cusp_annulus_20261127.md) | Consult proof and full ledger |
 | [Every fixed neutral trace degree contributes a vanishing heat defect](../mathematics/fixed-map/fixed_degree_heat_projection.md) | `BGS-FLOW-019` (proved) |
@@ -287,6 +289,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Signed original window through 3^108 and its infinite shrinking-coupling arithmetic law](../mathematics/fixed-map/heis_physical_fractional_transport_ternary_20261203.md) | Consult proof and full ledger |
 | [Second literal adjacent-dimension sign reversal: a ten-band folded spectral witness](../mathematics/fixed-map/heis_physical_sibling_109_20261203.md) | Consult proof and full ledger |
 | [Adaptive kinetic block improvement of the actual strong Heisenberg growing-degree/genus corridor](../mathematics/fixed-map/heisenberg-adaptive-kinetic-block.md) | `BGS-TRACE-1753` (proved) |
+| [Collective-commutator improvement of the actual Heisenberg growing-degree/genus corridor](../mathematics/fixed-map/heisenberg-commutator-adaptive-corridor.md) | `BGS-TRACE-1782` (proved) |
+| [Cumulative gauge strengthens relative trace and moderate-deviation degree to any exponent below 1/6](../mathematics/fixed-map/heisenberg-gauge-relative-trace-one-sixth-companion.md) | Consult proof and full ledger |
+| [Cumulative collective gauge and harmonic degree: an actual compatible Heisenberg corridor below exponent 1/8](../mathematics/fixed-map/heisenberg-harmonic-commutator-gauge-corridor.md) | `BGS-TRACE-1787` (proved) |
+| [Harmonic mixed-tensor kinetics: power-growing Haar degree and relative genus below exponent 1/10](../mathematics/fixed-map/heisenberg-harmonic-kinetic-degree-corridor.md) | `BGS-TRACE-1783` (proved) |
+| [Harmonic multiplicity counting gives relative factorial trace moments and polynomial-scale moderate deviations](../mathematics/fixed-map/heisenberg-harmonic-relative-trace-moderate-deviations.md) | `BGS-TRACE-1788` (proved) |
 | [Exponentially accurate growing-degree Haar and relative growing-genus transfer at the native Heisenberg clock](../mathematics/fixed-map/heisenberg-strong-growing-genus.md) | `BGS-TRACE-1751` (proved) |
 | [Heisenberg observation frame criterion and exact bare prime-power realization](../mathematics/fixed-map/heisenberg_observation_frame_microscopic_counting_criterion.md) | `BGS-TRACE-1449` (proved) |
 | [Exact heat compensation of a Heisenberg pair test](../mathematics/fixed-map/heisenberg_pair_heat_formula.md) | `BGS-FLOW-021` (proved) |
@@ -369,8 +376,12 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Arbitrary differing-profile effective relative certificate](../mathematics/fixed-map/native-effective-arbitrary-cross-profile-extension.md) | Consult proof and full ledger |
 | [Effective finite-clock nonresonance for arbitrary native signed charges and cross-boundary profiles](../mathematics/fixed-map/native-effective-profile-clock-floor.md) | `BGS-TRACE-1764` (proved) |
 | [Finite scalar-feature calibrated one-step inverse at the literal physical coupling](../mathematics/fixed-map/native-finite-feature-calibrated-inverse.md) | Consult proof and full ledger |
+| [Actual first-clock arithmetic sign and unfolded projective spectral separation on the 41-adic tower](../mathematics/fixed-map/native-first-clock-half-character-microscopic-separation.md) | `BGS-TRACE-1784` (proved) |
 | [Fixed-physical-coupling calibrated score inversion by two Weyl probes, uniform in dimension](../mathematics/fixed-map/native-fixed-physical-coupling-calibrated-inverse.md) | Consult proof and full ledger |
 | [Full symmetric secular monodromy of the literal 41-primary tower via an isolated actual wall](../mathematics/fixed-map/native-full-symmetric-wall.md) | `BGS-TRACE-1743` (proved) |
+| [Cumulative gauge strengthens the shallow-permutation entry and individual-genus corridor](../mathematics/fixed-map/native-gauge-shallow-entry-genus-companion.md) | Consult proof and full ledger |
+| [Equivalent simple harmonic cumulative-gauge corridor and its distinct relative consequences](../mathematics/fixed-map/native-harmonic-gauge-simple-corridor-equivalence.md) | Consult proof and full ledger |
+| [Bell-insertion filtration and dimension-sharp shallow-permutation relative native moments](../mathematics/fixed-map/native-harmonic-shallow-entry-genus-corridor.md) | `BGS-TRACE-1789` (proved) |
 | [A fixed-strip, deck-equivariant nearby-cocycle obstruction to recovering the pinned microscopic law from absolute tensor channels](../mathematics/fixed-map/native-nearby-analytic-pinned-surgery.md) | `BGS-TRACE-1761` (proved) |
 | [Strengthening: force the canonical squared-tent plateau to fail (or diverge) under the analytic nearby surgery](../mathematics/fixed-map/native-nearby-surgery-canonical-spike.md) | Consult proof and full ledger |
 | [Fixed-support inverse rigidity from four complete one-step conditional moments, at the literal native coupling](../mathematics/fixed-map/native-one-step-calibrated-inverse.md) | `BGS-TRACE-1770` (proved) |
@@ -378,6 +389,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual native projective phase-character finite-clock rank and packing obstruction](../mathematics/fixed-map/native-projective-character-heisenberg-rank-obstruction.md) | `BGS-TRACE-1765` (proved) |
 | [Arbitrary signed-profile one-product inverse rigidity via native symmetric monodromy and permutahedra](../mathematics/fixed-map/native-same-profile-rigidity.md) | `BGS-TRACE-1744` (proved) |
 | [Linear-accuracy refinement of calibrated fixed-time inversion at separated native atoms](../mathematics/fixed-map/native-separated-one-step-linear-inverse.md) | Consult proof and full ledger |
+| [Actual all-half-pin coarse gap cap and localized signed determinant-phase primitive](../mathematics/fixed-map/native-signed-gap-poisson-localization.md) | `BGS-TRACE-1785` (proved) |
 | [Single complete one-step adjoint moment exact native inverse at algebraic coupling](../mathematics/fixed-map/native-single-moment-exact-inverse.md) | Consult proof and full ledger |
 | [Single complete one-step adjoint moment: a linear metric inverse at fixed literal physical coupling on the native tower](../mathematics/fixed-map/native-single-moment-metric-inverse.md) | `BGS-TRACE-1780` (proved) |
 | [Arbitrarily precise near-native spectral powers with incompatible canonical energies and exactly the same spectral field](../mathematics/fixed-map/native-spectral-power-comparator.md) | Consult proof and full ledger |
@@ -1812,6 +1824,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-grid energy defect and the filtered-field form-factor bound](../mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md) | `BGS-TRACE-1004` (proved) |
 | [Weak Sine₂ implies uniform vanishing of individual linear-time traces](../mathematics/fixed-map/weak_sine2_linear_trace_necessary_20261129.md) | Consult proof and full ledger |
 | [Deterministic phase-lattice conditioning and nonlinear marked spectral aliases](../mathematics/fixed-map/weak_sine_phase_lattice_palm_aliases.md) | `BGS-TRACE-1550` (proved) |
+| [Exact weighted scalar parity reduction to relative microscopic pair counts](../mathematics/fixed-map/weighted-scalar-parity-relative-gap-phase.md) | Consult proof and full ledger |
 | [Stability-weighted periodic equidistribution for the actual frozen map](../mathematics/fixed-map/weighted_periodic_equidistribution.md) | Consult proof and full ledger |
 | [BGS-TRACE-027: weighted phase coherence and slow-window Ward covariance](../mathematics/fixed-map/weighted_phase_coherence_covariance.md) | `BGS-TRACE-027` (proved) |
 | [Sharp pair-scale accuracy of the signed Weyl carrier array](../mathematics/fixed-map/weyl_carrier_pair_precision.md) | `BGS-TRACE-679` (proved) |

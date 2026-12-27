@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open actual pin:** stronger compatible conditional weak-strength results, fixed first-clock spectral differences, signed relative-gap criteria and generic fixed continuous observation rate obstructions do not evaluate native fixed-strength microscopic law or canonical energy. No transfer from conditional to pinned scalar.
+
+
 **Actual pin inputs remain open:** The stronger native one-step exact and metric inverse conditions in TRACE-1778 and TRACE-1780 are not inferred from Heisenberg-time conditional moments. TRACE-1779 gives only an exact fixed-N, fixed-return finite symbolic uniqueness budget, not numerical prime reconstruction or Heisenberg-band feasibility.
 
 

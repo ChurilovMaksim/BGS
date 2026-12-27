@@ -1,0 +1,26 @@
+--- fixed-laplace-generic-rate-obstruction.original.md
++++ fixed-laplace-generic-rate-obstruction.revised.md
+@@ -24,7 +24,7 @@
+ \]
+ is Baire-residual, hence dense and nonempty in \(\mathcal U\). In particular there is one fixed \(\phi\ge0\), continuous and compactly supported in \(K\), such that for **every** \(c>0\),
+ \[
+- \limsup_N N^c,|L_{P_N}(\phi)-L_{Q_N}(\phi)|=+\infty.                      \tag{3}
++ \limsup_N N^c|L_{P_N}(\phi)-L_{Q_N}(\phi)|=+\infty.                      \tag{3}
+ \]
+ Here the notation \(L_P(\phi)\) in (3) directly uses the stated test rather than its parameter \(f\). Use \(r_N^{(j)}=N^{-1/j}\) in (2). The same statement holds if the array has repeated positions, if only a specified infinite subsequence of \(N\)'s is considered, or if both fixed Sine and one or more local-TV comparison families are imposed at once (countable intersection).
+ 
+@@ -45,12 +45,12 @@
+ \(A(s)=\langle\psi f_0,\xi_s\rangle\) and \(B(s)=\langle\psi,\xi_s\rangle\).
+ They are continuous periodic functions of \(s\) because the envelopes vanish at the endpoints. Every included label has phase \(2\pi k(x_{j,N}-s)/N\) modulo \(2\pi\); lifts by multiples of \(N\) make no difference. Along (4), uniformly in \(s\), its cosine differs from \(\cos(2\pi k_\ell s/N)\) by at most the quantity in (4). The error in the summed exponent is bounded by \(tN\|\psi\|_\infty\) times this quantity, which tends to zero at this **fixed** dimension. Both ideal and actual exponents have nonpositive real value since \(A\ge tB\). Thus
+ \[
+- L_{P_N}(f_{N,k_\ell})-rac1N\int_0^N e^{-A(s)-t B(s)\cos(2\pi k_\ell s/N)}ds\to0.
++ L_{P_N}(f_{N,k_\ell})-\frac1N\int_0^N e^{-A(s)-t B(s)\cos(2\pi k_\ell s/N)}ds\to0.
+ \]
+ For a continuous function of \((s,v)\) on this compact product of circles, averaging along \(v=2\pi k s/N\) converges as integer \(k\to\infty\) to the independent product average. This follows by uniform approximation by two-variable trigonometric polynomials: for each fixed mode \((u,v')\), the integral is zero unless \(u+kv'=0\), eventually only the constant mode. Applying it to the last integrand yields the exact coherent-mark limit
+ \[
+  \lim_{\ell\to\infty}L_{P_N}(f_{N,k_\ell})
+-   = H_t(P_N):=\mathbb E_{P_N}left[e^{-\langle \psi f_0,\xi\rangle}
++   = H_t(P_N):=\mathbb E_{P_N}\left[e^{-\langle \psi f_0,\xi\rangle}
+                                       I_0(t\langle\psi,\xi\rangle)\right].     \tag{6}
+ \]
+ No iterate of the native dynamics has been altered: this is a Fourier test on the one actual deterministic spectrum, with its one common origin. The limits in (4) and (6) are taken at fixed \(N\) first.

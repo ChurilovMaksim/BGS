@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "ca0693c63373b195a51f8bcc6e23b5ab576c4e47",
+  "source_blob_sha": "04b1082e15255535c5a33e8bee2490daddb2097a",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -58862,6 +58862,327 @@
       "receipt_counts": {
         "evidence": 4,
         "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1782",
+      "title": "Collective-commutator real block splitting enlarges actual compatible Heisenberg degree and genus corridor",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual balanced degree r, N=41^n, weak triangular beta real, X=N beta²→∞, X r^7=o(sqrt N), X r^5(1+n)^2=o(sqrt N). Collective Weyl Lie differential commutator O(r), positive generator commutator O(r³), exact contractive chronological splitting, arithmetic adaptive length and true weighted kinetic tiling imply prior exponential compatible moment, dimension-weighted trace norm and relative individual genus bounds with (r+G)log N=o(X). Simultaneous r=G=N^gamma for gamma<1/16. No fixed physical tau or unaveraged pin, no sharpness.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-commutator-adaptive-corridor-deck.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-commutator-adaptive-gibbs.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_heisenberg_collective_commutator.py",
+        "computations/verification/verify_neumann_heisenberg_collective_commutator_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HeisenbergCollectiveCommutatorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1783",
+      "title": "Exact harmonic Bell reduction and degree-proportional native kinetic gap give stronger compatible moment/genus corridor",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual full compatible deck weighted Fourier cover of weak triangular real beta, X=N beta²→∞, Xr^4=o(sqrt N), Xr³(1+n)^2=o(sqrt N). Isometric polar reduction of overlapping Bell insertions to lower degrees, harmonic kernel gap ≥c d and degree-dependent time j_d=ceil(C*/(beta²d)), true full-cover tiling and exact deck-first all-column trace give C exp[-c beta² d(m−1)] on harmonic d and C exp[-c beta²(m−1)] full degree r. Relative individual genus with (r+G)log N=o(X) admits simultaneous gamma<1/10. No classification or orthogonality of overlaps assumed; no fixed-strength pin conclusion.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-kinetic-degree-corridor-deck.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_heisenberg_harmonic_kinetic.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HeisenbergHarmonicKineticFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1784",
+      "title": "Actual fixed first-clock arithmetic energy separation and projective unfolded Wasserstein gap among half-character pins",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal tau=10^-80, v=pi tau/125. Four protected stationary sectors share exact signed character amplitudes; for sufficiently large odd N group energy difference >21000v, actual cross-color subtotal >10900v, rotation-optimized unfolded W1 >28tau despite identical complete deck data. On N=41^n first-clock pin and cross-color energy oscillation width >v/20000 via Chebyshev repelling fixed points; no digit normality. First clock only, not differing limiting local laws or Heisenberg scalar parity result.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-gibbs.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-exterior.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_first_clock_half_character.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FirstClockHalfCharacterFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1785",
+      "title": "Exact signed relative determinant-phase boundary primitive and localized weighted scalar parity target for actual half pins",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal fixed physical tau at N=41^n. Alternative Weyl-Fejer/Hölder proof of previously available simultaneous all-half-pin short prefix (TRACE918 already implies coarse arc cap B_N=N/log N). Signed gap difference primitive includes zero/antipodal atoms exactly, radial relative determinant phase is positive Poisson smoothing of odd primitive. Signed localized pairing tail O_A(R^-1+B_N/R²), radius R≫sqrt(N/log N); one-direction local count-to-radial absolute transfer via odd-tail derivative, and almost-boundary BV L1 transfer at a_N=N^-2. Full companion exact squared-tent Fourier kernel and alias O(N^-1), Stieltjes and determinant identities, generic radius R≫sqrt N; selected-before-smoothing variant only probability/uniform TV weights. No bound making actual relative counts or localized phase vanish, no individual microscopic tightness, weighted parity cancellation or 8/3 limit.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-signed-gap-poisson-localization-deck.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-weighted-scalar-parity-relative-gap-exterior.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-weighted-scalar-parity-revised-dense.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_signed_gap_poisson_localization.py",
+        "computations/verification/verify_neumann_weighted_relative_gap_phase.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SignedGapPoissonFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1786",
+      "title": "Baire-generic fixed Laplace rate obstruction, weak diffuse reference and regularity-sensitive smooth extension",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Any deterministic N-point arrays uniformly rooted on circumference N, fixed compact nonnegative positive-interior envelope, comparison Sine or local-TV-to-Sine. For countably specified rates→0, residual positive continuous fixed parameters fail each by unbounded limsup normalized discrepancy, including every power N^-c; synchronization of arbitrarily high Fourier marks vs diffuse independent marks, strict two-label gap, Baire. Applies actual native deterministic spectrum and established growing circular Gibbs comparison. Companion weak-diffuse finite comparison with accessible two-label weak limit; separate fixed C^m/C∞ result only rates faster than exp(-cN) for every c, via bounded exponential frequency and normalized second difference. No failure of weak Sine itself, no ordinary exponential/polynomial obstruction for smooth tests, no named observable or native orbit cancellation.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-generic-rate-neumann.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-rate-obstruction-exterior.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-transcription-neumann.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_fixed_laplace_rate_obstruction.py",
+        "computations/verification/verify_neumann_fixed_laplace_smooth_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FixedLaplaceCoherentMarksFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1787",
+      "title": "Cumulative arithmetic pair-discrepancy collective gauge improves actual harmonic Heisenberg corridor",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual compatible weak triangular beta, X=N beta²→∞, deterministic H_N=sqrt N max(r²,r(1+n)²), M_N(L)=L^(4/5)+(1+n)²sqrt N+N^(1/4)L^(1/2)+(1+n)^(1/4)L^(3/4), (X/N)r² M_N(H_N)→0. Individual two-leg cumulative discrepancy, support-local commutator and bounded positive nonunitary chronological gauge replace crude block splitting. True harmonic exponential rate C exp[-c beta² d(m−1)] and full max, ordinary full trace norm and individual genus under stronger (r+G)log N=o(X); simultaneous polynomial gamma<1/8; raw compatible degree gamma<1/6 at X=log²N. No sharpness, fixed physical tau, arbitrary signed cancellations or pinned scalar law. Equivalent simple gate Xr³=o(sqrt N), Xr²(1+n)²=o(sqrt N) by explicit envelope comparison. Polynomial X=N^u and r=N^gamma satisfy u+3gamma<1/2; all-permutation joint degree/genus still u>gamma.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-neumann.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-gibbs.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-gauge-simple-equivalence-exterior.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_heisenberg_harmonic_gauge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HarmonicGaugeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1788",
+      "title": "Harmonic partial Bell multiplicity trace-norm refinement, relative factorial trace moments and moderate deviations",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Under reviewed harmonic weak triangular hypotheses, exact partial matching multiplicities binom(r,d)^2(r-d)! bound harmonic rank and trace norm by sum over d≥1 with N^(2d)e^{-c beta² d(m−1)}. For Z=|Tr V|² actual compatible same-return endpoint, uniformly k≤r relative factorial moment error ≤C(expm1(k N² e^-c_aX)) with sharper Bessel alternative. X/log N→∞ suffices, not r log N=oX, for relative factorial moments across degree gamma<1/8 at X=log²N. Uniform logarithmic moderate deviations (log P[Z≥x])/x→−1 for x→∞, x≤(1−eta)r from positive tilt, no prefactor, complex argument distribution, individual entry norm or fixed-strength pin. Separate cumulative gauge companion strengthens raw and relative trace degree and logarithmic moderate-deviation thresholds to every exponent below 1/6 at X=log²N, and relative full Schatten-1 error normalized by Haar projector rank r!, not absolute or cancelled contraction-relative error.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-relative-trace-neumann.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-shallow-dense.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-moderate-deviations-deck.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_heisenberg_relative_trace.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HeisenbergRelativeTraceFinite.lean",
+        "formalization/Bgs/GaugeTraceOneSixthFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1789",
+      "title": "Bell insertion degree filtration gives dimension-sharp relative native shallow permutation entries and genus recovery",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Under harmonic weak triangular compatible law, all four index tuples separately distinct, overlaps M_a,M_b. Actual entry error ≤C sum_d sqrt[binom(M_a,r−d)binom(M_b,r−d)]N^{-(r−d)}e^{-c_aXd}, disjoint case e^{-c_aXr}; matched entry absolute N^-r controlled binomial expression gives shallow permutation |pi|≤K_N and genus G≤G_N relative recovery when (K_N+G_N+1)log N=o(X), not r log N=o(X). For degree gamma<1/8, X=N^u with u<1/2−4gamma and shallow depths N^delta, delta<u. All-permutation simultaneous corridor not improved by this theorem alone; full trace norm separate. No signed contractions, fixed physical tau or pinned limit. Separate cumulative gauge corollary gives degree gamma<1/6, X=N^u with 0<u<1/2−3gamma and shallow depths N^delta, delta<u; at X=log²N K_N+G_N=o(log N) suffices. All-permutation simultaneous relative genus gamma<1/8 remains separate.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-harmonic-shallow-entry-neumann.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-shallow-dense.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-harmonic-shallow-entry-gibbs.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-gauge-simple-equivalence-exterior.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_shallow_entry_genus.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HarmonicShallowEntryFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
         "formalization": 1
       },
       "methods": [
