@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December sixteenth wave: complete displacement joint phase and adaptive signed response, static bare comb witness, native weighted Dyson, mixed-sign collective logarithmic gap, asynchronous signed incidence atom monitor gap. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December fifteenth wave: native equal-clock approximate piecewise affine pair deletion and half-density coverage, arithmetic radical retained W6 signed nonvanishing, sign-distinct fuzzy calendars, coarse short-window obstruction, overlapping subset collective atom gap. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1188,7 +1191,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1875 registered claims: 1804 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1881 registered claims: 1810 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1355,7 +1358,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1765 claims)
+### TRACE family (1771 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3124,5 +3127,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1958` | **PROVED** | Actual W6 radical coherent autocorrelation and retained distinct-geometric signed cross nonvanishing |
 | `BGS-TRACE-1959` | **PROVED** | Quantitative limits of native diffuse phase dephasing from microscopic diffusion and covariance budgets |
 | `BGS-TRACE-1960` | **PROVED** | Uniform simultaneous overlapping-subset collective affine monitor gap via exact membership atom invariant angle |
+| `BGS-TRACE-1961` | **PROVED** | Actual static exterior stationary multiplicity comb and canonical finite nonvanishing |
+| `BGS-TRACE-1962` | **PROVED** | Actual equal-clock full displacement joint phase law and adaptive signed phase response |
+| `BGS-TRACE-1963` | **PROVED** | Exact native generator-phase Brownian weighted Dyson residual and local overlap criterion |
+| `BGS-TRACE-1964` | **PROVED** | Uniform native mixed-sign collective affine logarithmic gap |
+| `BGS-TRACE-1965` | **PROVED** | Native asynchronous overlapping subset monitor windows and fuzzy signed calendar gap |
+| `BGS-TRACE-1966` | **PROVED** | Native signed incidence atom overlap and staggered collective monitor gap |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
