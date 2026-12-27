@@ -13,7 +13,7 @@ The canonical original Heisenberg-scale BGS target remains open. The complete sc
 ## Partial cases still requiring stronger evidence
 
 - **BGS-TRACE-173**: 46/93 complete fresh hardened intervals; no whole-chain promotion. [Progress evidence](../../../evidence/executions/20261227/legacy_batch99/trace173-progress/snapshot.json).
-- **BGS-TRACE-208**: all four E sectors and V2 freshly rebuilt and certified; V0, V4, V6 still outstanding.
+- **BGS-TRACE-208**: all four E sectors plus V2 and V4 freshly rebuilt and certified; V0 and V6 still outstanding.
 - **BGS-TRACE-307**: complete fresh equivalent Galerkin/core and robust old-witness bound under historical scalar premises, but missing original raw arrays and historical scalar measurements still partial. [Report](../legacy_batch99_20261227/trace307-robust.md).
 
 TRACE223 now has all 134 actual fresh spectral certificates; all 56 TRACE225 printed threshold inequalities remain intact. [Report](../legacy_batch99_20261227/trace223225-complete.md).

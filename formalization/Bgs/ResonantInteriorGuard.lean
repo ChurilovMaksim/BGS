@@ -1,4 +1,4 @@
-import Std
+import Mathlib
 namespace Bgs.ResonantInteriorGuard
 
 def bareSeries (z : Rat) : Rat :=
@@ -8,15 +8,15 @@ def bareSeries (z : Rat) : Rat :=
 theorem growing_one_date_canonical :
     ((48 : Rat)/49)^2 *
       ((343/48)*bareSeries (1/49) - (14/3)*bareSeries (1/343)) =
-    (80600387828744 : Rat)/10071566693925 := by native_decide
+    (80600387828744 : Rat)/10071566693925 := by norm_num [bareSeries]
 
 theorem diagonal_two_date_canonical :
     (1-(1 : Rat)/7^4)*bareSeries (1/7^4)/2 =
-    (48755638960 : Rat)/145385420427 := by native_decide
+    (48755638960 : Rat)/145385420427 := by norm_num [bareSeries]
 
 theorem scalar_return_star_weight :
     16*(1-4*((12:Rat)/7-3/2))^2*((12:Rat)/7) =
-      (192:Rat)/343 := by native_decide
+      (192:Rat)/343 := by norm_num
 
 theorem clock_pair (m k L t : Int) (hk : k=m+1)
     (ht : t=L*(m/(2*L))) (hL : 0 < L) :
@@ -30,3 +30,7 @@ theorem clock_pair (m k L t : Int) (hk : k=m+1)
   omega
 
 end Bgs.ResonantInteriorGuard
+
+#print axioms Bgs.ResonantInteriorGuard.growing_one_date_canonical
+#print axioms Bgs.ResonantInteriorGuard.diagonal_two_date_canonical
+#print axioms Bgs.ResonantInteriorGuard.scalar_return_star_weight

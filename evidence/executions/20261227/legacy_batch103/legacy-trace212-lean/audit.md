@@ -1,0 +1,14 @@
+# TRACE212/254 exact finite quadratic phase identities
+
+Source mapping: mathematics/fixed-map/lineI_rprime_reduction.md §1 and §3 Congruence [P]; mathematics/fixed-map/lineL_op_open_range.md §3 U1/Theorem U. Existing LineI.lean expressly leaves phase congruence unformalized. This module covers that gap and the actual per-site collision phase input. No new BGS result.
+
+Represent x+2y√2 by integer pair (x,y). Multiplication by lambda=3+2√2 is (x,y)→(3x+8y,x+3y). The symmetric pairing x_i x_j−8y_i y_j is invariant when both times advance by one, so double induction reduces to one index zero and establishes x_|i−j|. Consequently its diagonal is one. For arbitrary finite s of Nat labels (not just contiguous words), alpha has coordinates A=Σn_i X_i and ordinary second coordinate 2B=2Σn_i Y_i. Its norm A²−8B² expands exactly as the double sum of x_|i−j|. The frozen phase kernel psi(d)=c X_d−2h Y_d is linear in the two lag forms, proving phase−c norm =−2h lagY. Hence 2h divides the difference for every integer h,c, including h=0 degenerate divisibility. No unnecessary Pell h relation assumed. This contains the actual TRACE212 h_m,y'_m specialization.
+
+Norm polarization is Q(n)−Q(n−v)+Q(v)=2(A_n A_v−8B_n B_v). If alpha_v∈h Z[√2], precisely h|A_v and h|2B_v in our integer coordinates, then the cross pairing is h(A_n a−4B_n b) for witnesses A_v=h a,2B_v=h b. The full polarized phase is therefore divisible by 2h. Importantly the per-site coefficient also holds: Tr(lambda^{-j}alpha_v)=2(X_j A_v−8Y_j B_v), and the half-trace equals Σ_i v_i x_|i−j| by the same pairing identity. Multiplication by ν0 y' preserves divisibility by 2h, so theta_j in TRACE254 is an integer for h≠0, including exact collision alpha_v=0. This is the needed phase input before applying κ(d,0)=δ_d0. The Bessel/Graf identity, absolute convergence, complex autocorrelation factorization and Parseval conclusions are *not* in this Lean module.
+
+Independent exact arithmetic script uses ordinary x+y√2 coordinate multiplication, not the same pair recurrence representation, across 3126 cases including 1250 forced collisions, arbitrary signed coefficients/sparse finite labels, h=0 and negative h, and noncomponentwise Pell polynomial collisions modulo h. It additionally checks every site coefficient and polarized phase. Exit0; optimized mode fails; tests do not replace general proof.
+
+Uncompiled: no local Lean/Lake; no claim of Lean compilation or merge. No repo writes or dense jobs.
+
+## Proof-read revision
+Explicit local hX/hY finite power-square expansions isolate Finset.sum_mul_sum applications (avoid ambiguous repeated rewriting), and lag_linear/word_norm_lag are instantiated explicitly. Reviewed Nat.succ_sub_succ_eq_sub, Finset.sum_mul_sum, backward sum_sub_distrib and divisible-witness patterns against repository usage. No deprecated add_le_add_left/right argument ambiguity. No missing mathematical premise; Lean elaboration remains untested.

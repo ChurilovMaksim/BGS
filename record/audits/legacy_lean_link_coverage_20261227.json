@@ -1,15 +1,15 @@
 {
   "schema": "bgs-legacy-lean-link-coverage-v1",
   "scope": "All registered Lean source links for current historical audit IDs, checked against actual local import closure of exact-head default Bgs build. Compilation of a linked module does not establish equivalence to or proof of whole registry claim. Pending/open or finite guards are not promoted by compilation.",
-  "tested_head": "8561e09137fc5021a2e8b57e95daf2eb669b8652",
-  "workflow_run": 52091972857,
-  "job_id": 161072887779,
+  "tested_head": "9381024db81a772677e80248fa611476d3549054",
+  "workflow_run": 52093369926,
+  "job_id": 161077328453,
   "build_status": "success",
   "reviewed_claims": 1611,
   "linked_claims": 597,
-  "compiled_linked_claims": 595,
-  "compiled_links": 741,
-  "all_links": 744,
+  "compiled_linked_claims": 591,
+  "compiled_links": 737,
+  "all_links": 748,
   "rows": [
     {
       "id": "BGS-CAYLEY-001",
@@ -1985,6 +1985,11 @@
       "tested_source_sha256": "450e59e7de24805881ff5478fff30e0b92e11a4d403b23e96fdb4f73b3082ed3"
     },
     {
+      "id": "BGS-TRACE-204",
+      "file": "formalization/Bgs/Trace212CompositeGauss.lean",
+      "status": "REVALIDATION_NEEDED"
+    },
+    {
       "id": "BGS-TRACE-205",
       "file": "formalization/Bgs/LineG.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
@@ -2025,6 +2030,16 @@
       "file": "formalization/Bgs/LineIArith.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
       "tested_source_sha256": "ba88a153bd1d4657fd005ec937959827a8293eb5aedaa05f91a5770ee75a8a3c"
+    },
+    {
+      "id": "BGS-TRACE-212",
+      "file": "formalization/Bgs/Trace212QuadraticPhase.lean",
+      "status": "REVALIDATION_NEEDED"
+    },
+    {
+      "id": "BGS-TRACE-212",
+      "file": "formalization/Bgs/Trace212CompositeGauss.lean",
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-213",
@@ -2119,7 +2134,8 @@
     {
       "id": "BGS-TRACE-223",
       "file": "formalization/Bgs/Trace223NeumannDyadic.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c84ebc08ee449bf6020c323f002cf9574dd3ffa572bcae3b64667ee4681b5067"
     },
     {
       "id": "BGS-TRACE-224",
@@ -2130,7 +2146,8 @@
     {
       "id": "BGS-TRACE-225",
       "file": "formalization/Bgs/Trace223NeumannDyadic.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c84ebc08ee449bf6020c323f002cf9574dd3ffa572bcae3b64667ee4681b5067"
     },
     {
       "id": "BGS-TRACE-228",
@@ -2191,6 +2208,11 @@
       "file": "formalization/Bgs/LineLCollisionForm.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
       "tested_source_sha256": "6789487958fc19212f96ed979c209916d1c5132c90cccbbb557cd7ae7f0eae8d"
+    },
+    {
+      "id": "BGS-TRACE-254",
+      "file": "formalization/Bgs/Trace212QuadraticPhase.lean",
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-255",
@@ -3857,8 +3879,7 @@
     {
       "id": "BGS-TRACE-700",
       "file": "formalization/Bgs/DegreeZeroGuard.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "39f647b2c01c72f55423219a9aaeea29bb5514bc499e4f8deb82f188bc38097d"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-701",
@@ -3875,8 +3896,7 @@
     {
       "id": "BGS-TRACE-703",
       "file": "formalization/Bgs/DegreeZeroGuard.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "39f647b2c01c72f55423219a9aaeea29bb5514bc499e4f8deb82f188bc38097d"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-703",
@@ -3887,14 +3907,12 @@
     {
       "id": "BGS-TRACE-704",
       "file": "formalization/Bgs/ResonantInteriorGuard.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "17777aae8d5fd94502b0f5d31778823408ea6a77c79e28da1313bf4fcdf58a92"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-705",
       "file": "formalization/Bgs/ResonantInteriorGuard.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "17777aae8d5fd94502b0f5d31778823408ea6a77c79e28da1313bf4fcdf58a92"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-706",
@@ -3905,14 +3923,12 @@
     {
       "id": "BGS-TRACE-707",
       "file": "formalization/Bgs/ActivationLawGuard.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "f2b9c28140a643a900594d5ba4e1d7a2afec0b3b7c4c6908f30bf77958e14f4b"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-708",
       "file": "formalization/Bgs/ActivationLawGuard.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "f2b9c28140a643a900594d5ba4e1d7a2afec0b3b7c4c6908f30bf77958e14f4b"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-709",
