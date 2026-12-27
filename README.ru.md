@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1744 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1826.**
-Доказано в заявленном объёме: 1671; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
+**1749 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1831.**
+Доказано в заявленном объёме: 1676; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1831](mathematics/fixed-map/recentered-native-marked-return-interpolation.md) | Actual stable logarithmic nonzero-twist interpolation of native Heisenberg marked returns | proved |
+| [BGS-TRACE-1830](mathematics/fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md) | Actual complete fixed-word tracial law, Jordan run mixture and collision-pressure shifted singular tails | proved |
+| [BGS-TRACE-1829](mathematics/fixed-map/pinned-compatible-surgery.md) | Exact compatible-grid analytic comparison with prescribed pin levels and stable regularity-controlled one-step reconstruction | proved |
+| [BGS-TRACE-1828](mathematics/fixed-map/optional-dual-port-transport-speeds.md) | Exact local Lipschitz transport cost and pinned inverse-speed overlap sum rule | proved |
+| [BGS-TRACE-1827](mathematics/fixed-map/dual-port-carrier-hard-counts.md) | Exact dual-port hard-count reciprocity, Haar-carrier transfer and sharp adjoint pinned obstruction | proved |
 | [BGS-TRACE-1826](mathematics/fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md) | Complete positive polynomial singular plateau and Renyi pressure slope for the hard monitored map | proved |
 | [BGS-TRACE-1825](mathematics/fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md) | Simultaneous all-order rank approximation and a stopped fractal Weyl upper bound for the actual hard monitor | proved |
 | [BGS-TRACE-1824](mathematics/fixed-map/hard-monitor-radial-bulk.md) | Algebraic radial bulk collapse, fixed-time Bernoulli singular law and nonnormality of the literal hard Green monitor | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-1818](mathematics/fixed-map/native-haar-sum-graph-near-cubic-monitor-singular-rank.md) | Actual near-cubic and exact cubic logarithmic complementary monitored singular-rank bounds from invariant SUM-graph packet covariance | proved |
 | [BGS-TRACE-1817](mathematics/fixed-map/native-logarithmic-nonpair-packet-filter-high-rank-quasimodes-final.md) | Actual logarithmic nonpair broad quasimodes and high-dimensional near-lossless singular sector with polynomial winding and Schmidt spread | proved |
 | [BGS-TRACE-1816](mathematics/fixed-map/native-nonpair-leaf-line-porosity-obstruction.md) | Actual nonpair equal-holonomy relation fails local stable and unstable line porosity, including specified paired-shift quotients | proved |
-| [BGS-TRACE-1815](mathematics/fixed-map/native-compatible-exact-scalar-deck-symmetry-revised.md) | Exact scalar-compatible deck covariance, actual generic-clock trace-phase equidistribution, angular twirl and charged representation HS comparison at fixed physical strength | proved |
-| [BGS-TRACE-1814](mathematics/fixed-map/native-quantitative-schmidt-delocalization-inverse-power.md) | Actual inverse-power near-mode operator-Schmidt delocalization with explicit growing-rank stability | proved |
-| [BGS-TRACE-1813](mathematics/fixed-map/native-bounded-schmidt-collective-joint-gap.md) | Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stabilization | proved |
-| [BGS-TRACE-1812](mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md) | Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law | proved |
-| [BGS-TRACE-1811](mathematics/fixed-map/native-projective-anchor-and-product-tensor-gap.md) | Actual phase-uniform projective one-copy anchor gap and product-tensor exclusion | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

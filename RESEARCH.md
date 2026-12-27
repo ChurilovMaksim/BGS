@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Complementary dual-port and marked-readout laws:** TRACE1827–1831 give exact static-port hard-count reciprocity, carrier averages and delay overlap, a carefully delimited analytic pin comparator, a fixed-word monitored law and an actual sparse nonzero-twist Weyl-marked interpolation. They do not determine the unmonitored pinned trace.
+
+
 **Complementary monitored laws:** TRACE1822–1826 distinguish assigned-cycle Pell separation, a strict capped-clock near-unit rank law, fixed-time Bernoulli bulk, a stopped positive-rank upper bound, and the polynomial singular plateau/entropy slope. They do not determine the unmonitored pinned trace.
 
 
