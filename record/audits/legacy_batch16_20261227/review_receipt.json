@@ -1,0 +1,41 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "3 scoped historical audit records; no new whole-claim Lean proof or literal BGS resolution.",
+  "claims": [
+    {
+      "id": "BGS-CAYLEY-011",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch16_20261227/cayley011_fm037038.md",
+      "finite_replay": "computations/verification/replay_legacy_cayley011_fm037038_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact Fibonacci/Lucas identities, signed residue checks and Yabuta primitive divisor theorem; native_decide distinguished from kernel proof."
+    },
+    {
+      "id": "BGS-FM-037",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch16_20261227/cayley011_fm037038.md",
+      "finite_replay": "computations/verification/replay_legacy_cayley011_fm037038_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact p199 level and orbit enumeration and signed trace calculation; finite scoped result."
+    },
+    {
+      "id": "BGS-FM-038",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch16_20261227/cayley011_fm037038.md",
+      "finite_replay": "computations/verification/replay_legacy_cayley011_fm037038_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent native seven-block edge/rank and p-adic/exterior visibility proof; no conditioning or spectral density claim."
+    }
+  ]
+}

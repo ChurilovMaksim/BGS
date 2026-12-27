@@ -98,9 +98,19 @@ inert branch of (b) is vacuous here. 7 | h_m ⟺ m ≡ 3 (mod 6) (Lean `seven_dv
   (cross part) and r_tw < λ^{1/4} (square part); μ₀ is the growth rate of |Z_ρ| (§8).
 
 ## 4. Theorem I4 (exact reduction of R′) — BGS-TRACE-213 [P, elementary; N]
-For m ≥ 5 the sets {ν_ρ} (ρ ∈ 𝓟*) and M_d(ρ) (ρ ∈ 𝓟*, any set of included levels) are pairwise disjoint (a common member of two
-levels d ≠ d′ of one ρ satisfies the congruence modulo 2h/gcd(d,d′) and is excluded from the larger level; two different ρ would force
-M ≤ 6 for the modulus M = 2h/max(d,d′) ≥ 2√h; ν_ρ is the d′ = 1 case). Let 𝓡_m be their union. Then, exactly,
+For m ≥ 5 the sets {ν_ρ} (ρ ∈ 𝓟*) and M_d(ρ) (ρ ∈ 𝓟*, any set
+of included levels) are pairwise disjoint. A common member of two levels
+d≠d′ of a fixed primary satisfies the congruence modulo
+lcm(2h/d,2h/d′)=2h/gcd(d,d′), contrary to the minimal-level definition.
+For distinct primaries, reduce bν=a modulo h/d. Since ν is a unit and
+a=±2, the primary condition gives ν⁻¹≡b/a∈{±4,±8} mod h/d. If two
+different primaries overlap at levels d,d′, then h/lcm(d,d′) divides
+a nonzero difference in {±4,±8,±12,±16}. The Pell relation gives h odd
+and 3∤h, so this difference is coprime to h. Hence h=lcm(d,d′).
+But d,d′≤√h; equality of lcm to h forces dd′=h and d=d′=√h, when
+their lcm is √h<h, a contradiction. The case ν_ρ is d=1.
+This is valid for nonnested divisors as well. Let 𝓡_m be their union.
+Then, exactly,
   W′_m = φ⁻¹ Σ_{ν unit, ν ∉ 𝓡_m} (|Z_ν|² − RMT_m) + φ⁻¹ Σ_{ρ, d included} Dev_d(ρ).
 Split the first sum by the height y(Λ_ν) of the reduced representative of z_ν = (ν + i)/2h in SL₂(ℤ)\ℍ: fix ONE function Y(m) → ∞ and
 let (E″) be the part with y ≤ Y(m) (the growing compacta K_m = {y ≤ Y(m)}, uniformly — not merely each fixed compact) and (T″) the part

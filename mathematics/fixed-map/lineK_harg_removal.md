@@ -74,8 +74,7 @@ gap < A·b′.
 * **(a) 447 ≤ b′ ≤ 6000 [CA, exact integers].** Only b′ ∈ {504, 560, 616, 840} fail (`code/k3_harg.py`; the referee re-verified in
   exact rationals, `referee/ref/ref_k3.py`). Every other b′ has gap ≤ b′/6. The smallest margin is A − 1/6 = 0.01334, at b′ = 672.
 * **(b) Sieve for all b′ [P].**
-  * Write v = r + g′t, with n′ the part of b′ coprime to g′, R = rad n′ and k = ω(R). The primes 2 and 7 divide g′, so v is
-    admissible iff gcd(r + g′t, R) = 1. This is periodic in t mod R, and R | b′/g′.
+  * Write v = r + g′t, with n′ the part of b′ coprime to g′, R = rad n′ and k = ω(R). Every prime among 2 and 7 that divides b′ also divides g′; absent primes impose no condition. Thus R is the product of primes dividing b′ other than 2 and 7, and v is admissible iff gcd(r+g′t,R)=1. This is periodic in t mod R, and R | b′/g′.
   * By inclusion–exclusion, X consecutive t contain ≥ Xφ(R)/R − (2^k − 1) admissible t. So consecutive admissible values satisfy
     t₂ − t₁ ≤ ⌊2^kR/φ(R)⌋ + 1 ≤ F + 1, with F = Π_{ℓ|R} 2ℓ/(ℓ−1).
   * A failure needs Π_{ℓ|R} 2/(ℓ−1) ≥ A − 1/R. Any prime ℓ ≥ 23 rules this out (2/22 < A − 1/23).
@@ -94,10 +93,10 @@ on arg ξ is needed.**
     (mod 1).
   * The congruences p ≡ p₀ (56) and p ≡ v (b′) are compatible iff v ≡ p₀ (mod g′). The joint class is a unit mod lcm(56, b′) iff
     gcd(v, b′) = 1. So by Dirichlet (EXT-DIRICHLET-1837) every v ∈ V(b′, p₀ mod g′) is hit by infinitely many primes p ≡ p₀ (56).
-  * As sets, a′·V(b′, r) = V(b′, a′r). Lemma K3 holds for every unit class, so the phase set {a′v/b′} has all cyclic gaps < A·b′. It
+  * As sets, a′·V(b′, r) = V(b′, a′r). Lemma K3 holds for every unit class, so the normalized phase set {a′v/b′} has all cyclic gaps < A. It
     therefore meets the closed arc {x : cos(arg B_j + 2πx) ≥ 0.84431}, which has length A.
   * **Exceptional b′.** For b′ ∈ {504, 560, 616, 840}, the candidate b ∈ {1512, 560, 1680, 616, 1848, 2520} have no fraction in the
-    outward-rounded enclosure [0.88797591, 0.88797627]. This is an exact test, rechecked by the referee and in Lean (§8).
+    outward-rounded enclosure [0.88797590, 0.88797627]. This is an exact test, rechecked by the referee and in Lean (§8).
   * B_j is constant on the class (j = 3p mod 168), and m ≥ M0(j) holds for p large. ∎
 
 No density is claimed in the rational case.
@@ -134,7 +133,7 @@ It gives Ẑ_β = Σ_x A(x)e(Tr(βx)/q), with A_tot = Ẑ_0.
 * Control: for q = 11 and 13 (2 a non-square) every case fails.
 
 **Reformulation [P].** D_iso and E_b depend on A only through its push-forward A_N(u) = Σ_{N(x)≡u}A(x). So the level-q cross
-part vanishes iff D_iso = E_b/q.
+complex weighted amplitude Σ_{β≠0} WβẐβ vanishes iff D_iso = E_b/q. The physical real cross term 2Re(conj Zρ times this amplitude) can vanish even for nonzero complex amplitude; the converse equivalence for the real cross term is not asserted.
 
 **Interpretation [H] (not registered as P).** These statements are not proved:
 * that "trivial zeros are exactly ∩𝔮";
@@ -156,7 +155,7 @@ Hence Σ_{ρ, d≥L} Dev_d ≥ −0.01(K_min/2)ξ_lo^m whenever log L ≥ L*(m) 
 * E(s) = −log(1−7^{−s}) − w·log(1−(2p+1)^{−s});
 * T_m = log(0.01K_min/(2S_Z)) − mΛ, where Λ = log(μ²/ξ_lo) = 0.40030.
 
-With s = 1/log(2p+1) this gives L_m = (μ²/ξ)^{m(1+η_m)}, where η_m ≤ (2.010 + o(1))/log(2p+1) [P].
+With s = 1/log(2p+1) this gives L_m = (μ²/ξ_lo)^{m(1+η_m)}, where η_m ≤ (2.010 + o(1))/log(2p+1) [P].
 
 **Notes.**
 * 2.010 is the bound for s = 1/ℓ. The optimised asymptotic constant is ≈ 1.988 (c ≈ 1.164).
@@ -169,7 +168,8 @@ With s = 1/log(2p+1) this gives L_m = (μ²/ξ)^{m(1+η_m)}, where η_m ≤ (2.0
 ## 5. Theorem K and H♮_mid — BGS-TRACE-239 (open), BGS-TRACE-240 [conditional]
 **Theorem K (BGS-TRACE-240).** For m ∈ S⁺ with m ≥ 495 and m ≥ M0(j) [CA]:
 
-W′_m ≥ −4m + 0.99K_j·1.0184^m + φ⁻¹(O♮_m^{<L} − 0.01(K_min/2)ξ_lo^m).
+W′_m ≥ −4m + φ⁻¹[(K_j^+/2)ξ_lo^m − 0.01(K_min/2)ξ_lo^m + O♮_m^{<L} − 0.01(K_min/2)ξ_lo^m],
+where K_j^+ denotes the raw certified positive-cross lower coefficient from the monotone bracket; K_min here is the conservative upper-rounded constant for the losses.
 
 The loss term is absent when no included level is ≥ L_m. At each prime level q ∥ h in O♮^{<L} the contribution is
 Σ_ρ 2Re(conj Z_ρ (D_iso(q) − E_b(q)/q)) (Theorem K1). Two hypotheses are each sufficient:
@@ -177,7 +177,7 @@ The loss term is absent when no included level is ≥ L_m. At each prime level q
 * **H♮_mid** (BGS-TRACE-239): for some δ > 0 and infinitely many m ∈ S⁺, O♮_m^{<L} ≥ −(1−δ)·0.98(K_j/2)ξ_lo^m.
 
 Either one implies that frozen R′ is false. For H♮ this is Corollary K3. For H♮_mid:
-0.99K_j/2 − 0.01K_min/2 − (1−δ)0.98K_j/2 ≥ 0.98δK_j/2, and φ⁻¹ ≥ 2λ^{−m/2}, so W′_m ≥ 0.98δK_j·1.0184^m − 4m → ∞.
+Use the exact numerator before replacing φ⁻¹. For all j, the raw table supports K_j^+−0.02K_min≥0.98K_j. In the exceptional minimum row j=9 use K_j^+≥0.0099847, K_min≤0.0099848 and K_j=0.009975; other rows have K_j≥K_min and K_j^+≥K_j. Hence after the H♮_mid assumption the numerator is at least 0.98δK_j ξ_lo^m/2. Now φ⁻¹ ≥ 2λ^{−m/2}, so W′_m ≥ 0.98δK_j·1.0184^m − 4m → ∞.
 
 **H♮_mid is not a weakening of H♮.**
 * For m ≲ 1.68·10⁹ it is slightly stronger, with constant 0.98 against 0.99.

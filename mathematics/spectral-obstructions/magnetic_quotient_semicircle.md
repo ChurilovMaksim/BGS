@@ -305,7 +305,7 @@ The averaged empirical measures converge weakly as well.
 **Proof.** For every fixed $m$, eventually $m<K$ and (10) holds, while every
 fixed power of $K$ divided by $p$ tends to zero. Equations (18)--(19) give
 the moment limits. From any subsequence, select a further subsequence on
-which all integer moments converge almost surely, by diagonal extraction.
+which all integer moments converge almost surely on a common product probability space, by diagonal extraction and the first Borel--Cantelli lemma. The coupling does not affect the marginal statements.
 Bounded second moments give tightness; bounded higher even moments give
 uniform integrability for each lower moment. Every weak subsequential limit
 therefore has the semicircle moments. Since $C_r\leq4^r$, any measure with

@@ -394,7 +394,7 @@ $$
 The remainder is superpolynomially small. This formula is not asserted
 with this rate for an arbitrary continuous test.
 
-Choose an origin uniformly on the circle. A window of unfolded length $L$
+Choose an origin uniformly in the unfolded circle coordinate (equivalently, before the stated linear unfolding). A window of unfolded length $L$
 can meet a cluster only if its origin belongs to one of $K$ arcs of length
 at most $L/D+2a_N$. Hence
 $$
