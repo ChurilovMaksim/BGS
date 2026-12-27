@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December third wave: native shadow/phase and transport constraints, Gibbs recurrence and canonical equal-sum relative entropy rigidity with exact dimensions. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December second wave: actual rooted near-full calendar cancellation, native diffuse joining rigidity, sharp W6 information barrier, literal rank-budget transport and necessary bare divergence, conditional Jacobi and Palm halo, growing projection-phase extraction. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1146,7 +1149,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1801 registered claims: 1730 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1807 registered claims: 1736 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1313,7 +1316,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1691 claims)
+### TRACE family (1697 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3008,5 +3011,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1884` | **PROVED** | Literal rank-budget obstruction and necessary divergent bare transport for Sine limit |
 | `BGS-TRACE-1885` | **PROVED** | Universal overcrowded bandlimited determinantal Jacobi law and expanding Palm void halo |
 | `BGS-TRACE-1886` | **PROVED** | Quantitative pin de-annealing for growing weighted projection-phase dimension |
+| `BGS-TRACE-1887` | **PROVED** | Sharp near-native information obstruction on the dense carry complement |
+| `BGS-TRACE-1888` | **PROVED** | Actual conditional relative-action dephasing and sharp primitive shadow front |
+| `BGS-TRACE-1889` | **PROVED** | Native relative K, unique entropy-maximal joining and strict dimension/collision gap |
+| `BGS-TRACE-1890` | **PROVED** | Exact native short-match profile, flux escape and protected first harmonic |
+| `BGS-TRACE-1891` | **PROVED** | Sharp conditional native valuation-digit matching cost and crowded-source evacuation |
+| `BGS-TRACE-1892` | **PROVED** | Weighted local Gibbs shadow packing for every normalized mixing Hölder potential |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -502,3 +502,11 @@ Domokos (2017), [arXiv:1602.06597v1](https://arxiv.org/abs/1602.06597v1), doi:10
 ## Finite longest decreasing subsequence counting for linear-degree Haar moments
 
 C. Schensted (1961), *Longest Increasing and Decreasing Subsequences*, Canadian Journal of Mathematics 13, 179–191, doi:10.4153/CJM-1961-015-3; [primary publisher PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0008414X00013146). Part I Lemma 3 (p.182) and Theorems 2–3 (pp.188–189) directly supply the finite distinct-permutation/tableau shape and LDS count for the reviewed TRACE1796 linear-degree Haar factorial comparison. No asymptotic longest-subsequence result is imported; see [scoped primary-source review](schensted-linear-haar-moment-source-attribution.md).
+
+## Native relative entropy, exact dimensions, Gibbs coding and protected arithmetic transport (28 December 2026)
+
+- F. Ledrappier and L.-S. Young (1985), *The metric entropy of diffeomorphisms. Part II*, doi:10.2307/1971329, Theorem C′ and Corollary E′; L. Barreira, Y. Pesin, J. Schmeling (1999), *Dimension and product structure of hyperbolic measures*, doi:10.2307/121072, Main Theorem §3 part 2. These supply the exact two-sign exponent dimension formula in TRACE1889.
+- D. Zeilberger and W. Zudilin (2020), doi:10.2140/moscow.2020.9.407, arXiv:1912.06345v2. The strict irrationality exponent upper bound yields proportional exponent-block visits for the actual protected action in TRACE1890, not normality or digit equidistribution.
+- R. Bowen (1975), *Equilibrium States and the Ergodic Theory of Anosov Diffeomorphisms*, LNM 470, doi:10.1007/BFb0081279. Publisher identity/chapter range verified, original full theorem text not independently reached; the mathematical Gibbs/coding input in TRACE1888 and TRACE1892 is inherited from reviewed EXT-PP-1990, EXT-BOWEN-1970, and the internal source chain.
+
+See the exact scoped external dependency registry and archived independent third-wave audits.

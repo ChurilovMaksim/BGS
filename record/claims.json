@@ -53714,6 +53714,259 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1887",
+      "title": "Sharp near-native information obstruction on the dense carry complement",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/near_native_dense_mode_information_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1774",
+        "BGS-TRACE-1876",
+        "BGS-TRACE-1881",
+        "BGS-TRACE-1883",
+        "BGS-TRACE-1870",
+        "BGS-TRACE-1863"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_third_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_near_native_dense_mode_information_obstruction.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/carry/lean_stdout.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/carry/replay_stdout.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_third_wave_companions_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_near_native_dense_mode_information_obstruction.py"
+      ],
+      "boundary": "Nonnative scalar-array comparators starting from actual coefficients, preserving off-pin traces exactly with exponentially small modulus errors or preserving actual moduli exactly with approximate off-pin traces; distinct constructions. Both stable on all specified sub-full-entropy selected masks, and shift canonical comparator energy by a macroscopic amount. No construction of alternate physical dynamics or native dense signed estimate.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NearNativeDenseModeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1888",
+      "title": "Actual conditional relative-action dephasing and sharp primitive shadow front",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_conditional_phase_and_sharp_shadow_front.md",
+      "dependencies": [
+        "BGS-TRACE-802",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1876",
+        "BGS-TRACE-1881",
+        "BGS-TRACE-1296"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_third_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_conditional_phase_and_sharp_shadow_front.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/coherent/lean_receipt.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/coherent/numerical_receipt.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/coherent/final_verification_receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_conditional_phase_shadow.py"
+      ],
+      "boundary": "True distinct geometric primitive half-density longest mutual shadow logarithmic front, conditional principal and physical action harmonic bounds up to m−C log m with exact rare-event conditioning, and dense residual angular bin coherent masses. Neither normalized angular discrepancy nor absolute bin estimates yield the raw canonical signed cancellation.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-BOWEN-1970",
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeConditionalPhaseShadowFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1889",
+      "title": "Native relative K, unique entropy-maximal joining and strict dimension/collision gap",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md",
+      "dependencies": [
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1812",
+        "BGS-TRACE-1817",
+        "BGS-TRACE-1819",
+        "BGS-TRACE-1882",
+        "BGS-TRACE-1247"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_third_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_relative_K_and_entropy_maximal_joining.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_diffuse_joining_exact_dimensions.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_relative_K_audit.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/holonomy/verified_receipt.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_third_wave_companions_audit.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_flux_pressure_replay.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_strict_Shannon_collision_gap.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_relative_K.py",
+        "computations/verification/verify_native_strict_Shannon_collision.py"
+      ],
+      "boundary": "Canonical native classical equal-sum relative product is relatively K and uniquely maximizes entropy among admissible invariant joinings, including singular competitors; quantitative weak-test gap. Exact pointwise dimensions and positive literal deficit, strict Shannon–collision dimension gap and improved typical coherent aperture family rank conditional on full product marginal and corridor. No proof quantum near-modes maximize classical entropy or all-mode tensor gap.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-LEDRAPPIER-YOUNG-1985-DIMENSION",
+        "EXT-BARREIRA-PESIN-SCHMELING-1999"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRelativeKFinite.lean",
+        "formalization/Bgs/NativeStrictShannonCollisionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_diffuse_joining_exact_dimensions.md",
+        "mathematics/fixed-map/native_literal_entropy_dimension_deficit.md",
+        "mathematics/fixed-map/native_strict_Shannon_collision_gap_and_typical_aperture_rank.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1890",
+      "title": "Exact native short-match profile, flux escape and protected first harmonic",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_transport_profile_flux.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-434",
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1550",
+        "BGS-TRACE-1600",
+        "BGS-TRACE-1867",
+        "BGS-TRACE-1884",
+        "BGS-TRACE-510",
+        "BGS-TRACE-1877"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_third_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/spectral/replay.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_third_wave_companions_audit.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_flux_pressure_replay.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_transport_profile_flux.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_transport_flux.py"
+      ],
+      "boundary": "Under literal weak Sine limit, sharp finite-radius matching cost and full flux anti-concentration over arbitrary centers/matchings, plus diverging long-arc crossings in probability. Unconditional protected native first harmonic gives transport W1 lower limsup and proportional tower exponent blocks, stable for specified physical openings/edits. Not unconditional flux escape, local level law or canonical target.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-LYONS-2014-DPP-NA",
+        "EXT-ZEILBERGER-ZUDILIN-2020-PI-IRRATIONALITY"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTransportFluxFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/protected_trace_transport.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1891",
+      "title": "Sharp conditional native valuation-digit matching cost and crowded-source evacuation",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/digit_matching_evacuation.md",
+      "dependencies": [
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1550",
+        "BGS-TRACE-1600",
+        "BGS-TRACE-1867",
+        "BGS-TRACE-1884",
+        "BGS-TRACE-1885",
+        "BGS-TRACE-1890"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_third_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_digit_matching_evacuation.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/spectral/independent_digit_audit.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/replay.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_digit_matching_evacuation.py"
+      ],
+      "boundary": "Exact optimal high-digit label transport under hypothetical weak Sine limit, literal finite N=41^33 fixed rank≤5 physical mixture separation, and forced evacuation from a crowded core under conditional expanding Palm halo. No simultaneous native N,k limit or unconditional BGS failure.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-LYONS-2014-DPP-NA"
+      ],
+      "formalization": [
+        "formalization/Bgs/DigitMatchingEvacuationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1892",
+      "title": "Weighted local Gibbs shadow packing for every normalized mixing Hölder potential",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/local_gibbs_shadow_packing.md",
+      "dependencies": [
+        "BGS-TRACE-1876",
+        "BGS-TRACE-1881",
+        "BGS-TRACE-1307"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_third_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_local_gibbs_shadow_packing.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/coherent/audit_local_gibbs_shadow_packing.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/root/audit_normalized_gibbs_uniform_block_cost_by_carry.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/root/audit_positive_cohomology_and_shadow_weights_by_carry.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/second-wave/carry/local_gibbs_lean_stdout.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/second-wave/carry/local_gibbs_replay_stdout.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/root/positive_cohomology_lean_stdout.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/root/positive_cohomology_presentation_receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_local_gibbs_shadow_packing.py"
+      ],
+      "boundary": "General multiorbit weighted recurrence shadow packing, all pressure-normalized Hölder potentials on mixing positive-entropy hyperbolic toral automorphisms by exact positive cohomology representative preserving periodic weights. Actual distinct primitive signed tail for large total clean observed tenure; no result for densely distributed short returns or full fixed pin.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-BOWEN-1970",
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "formalization": [
+        "formalization/Bgs/LocalGibbsShadowPackingFinite.lean",
+        "formalization/Bgs/PositiveCohomologyShadowFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/normalized_gibbs_uniform_block_cost.md",
+        "mathematics/fixed-map/positive_cohomology_and_shadow_weights.md"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

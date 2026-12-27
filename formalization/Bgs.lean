@@ -811,3 +811,12 @@ import Bgs.NativeRelativeJoiningFinite
 import Bgs.OvercrowdingHaloFinite
 import Bgs.W6ClusterExtremalFinite
 import Bgs.ResonantBareCountFinite
+
+import Bgs.DigitMatchingEvacuationFinite
+import Bgs.LocalGibbsShadowPackingFinite
+import Bgs.NativeConditionalPhaseShadowFinite
+import Bgs.NativeRelativeKFinite
+import Bgs.NativeStrictShannonCollisionFinite
+import Bgs.NativeTransportFluxFinite
+import Bgs.NearNativeDenseModeFinite
+import Bgs.PositiveCohomologyShadowFinite
