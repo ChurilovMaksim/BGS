@@ -5348,3 +5348,125 @@ The [geometric verification](../mathematics/fixed-map/native_n33_independent_geo
 - **BGS-TRACE-855** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch59_20261227/trace851857.md); Linear defect Schur-logarithm and replica/intensity companion, all-port cN/logN and macro rates with scopes; general marks equal occupation only.
 - **BGS-TRACE-856** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch59_20261227/trace851857.md); Balanced strict half-turn loops and collision dressing; general balanced multiset only, not unbalanced.
 - **BGS-TRACE-857** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch59_20261227/trace851857.md); Fixed-time native sharp port seam half-weight, typo A1≠A3 corrected; not full long-time law.
+
+## 27 December 2026: sixtieth independent proof re-audit
+
+- **BGS-TRACE-872** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace872878.md); Functional native two-lag sector at large gcd h>C0R, excludes nearest 868 chart.
+- **BGS-TRACE-873** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace872878.md); Averaged coarea gap transport only, not universal local eigenangle law.
+- **BGS-TRACE-874** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace872878.md); Short nonresonance j=1 directly excludes nearest/next-nearest as needed; guarded functional cancellation.
+- **BGS-TRACE-875** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace872878.md); Separated nonfunctional nil/double gas inherits guarded 872 and translated exterior conditions.
+- **BGS-TRACE-876** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace872878.md); Third-clock early tag uniform fixed phase, no unmarked moment.
+- **BGS-TRACE-877** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace872878.md); Guarded null runs require full interval self-translate exclusion, not core-only.
+- **BGS-TRACE-878** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace872878.md); All-branch coordinate tag Ward threshold corrected absolute phase; superpolynomial WKB in stated analytic regimes.
+- **BGS-TRACE-879** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace879885.md); All-dates corrected literal localization, weighted low support not a consistent branch partition.
+- **BGS-TRACE-880** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace879885.md); Exact fourfold periodic cover and true tubes, correct momentum seam and one branch.
+- **BGS-TRACE-881** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace879885.md); Internally mixed guarded packets only full disjoint translates and compatible old functional backgrounds.
+- **BGS-TRACE-882** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace879885.md); Existence-of-lift positive orbit diagnostic and rotation paucity, not signed partition.
+- **BGS-TRACE-883** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace879885.md); Exponential clustering of periodic contact Green values, no weight inference.
+- **BGS-TRACE-884** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace879885.md); Adaptive four-corner anti-alignment, unweighted 1−c/logN only.
+- **BGS-TRACE-885** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace879885.md); Exact unrestricted W6 twist coefficients and Green-degenerate mass, not cut-off tube coefficients.
+- **BGS-TRACE-886** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace886892.md); Exact low-rank exterior Green difference outside changed aliases.
+- **BGS-TRACE-887** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace886892.md); Protected nearest translated hard-quota stacks; refers to guarded exterior contour with high gcd, not missing nearest chronological 868 chart.
+- **BGS-TRACE-888** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace886892.md); Reversible signed regrouping inside relative fixed-map clusters only.
+- **BGS-TRACE-889** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace886892.md); Engineered Gibbs pair cancellation with smooth mark, not unmarked total.
+- **BGS-TRACE-890** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace886892.md); Exact seam and cutoff obstruction, centered physical rail gap companion.
+- **BGS-TRACE-891** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace886892.md); Open alias splice entropy of natural long-block contact, positive mass not signed total.
+- **BGS-TRACE-892** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace886892.md); Positive all-dates Planck Gaussian test saturates diagonal, not canonical signed statistic.
+- **BGS-TRACE-893** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace893899.md); Natural Planck contact entropy ceiling and subthreshold diagonal within stated positive scope.
+- **BGS-TRACE-894** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace893899.md); Signed single physical winding impulse at free gap, not full residual.
+- **BGS-TRACE-895** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace893899.md); Quiet guarded connected at least two doubles, specified translated overlap geometry.
+- **BGS-TRACE-896** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace893899.md); Full selected natural critical Planck observation diagonal limit; exact winding half-sign and actual full-sheet phase change.
+- **BGS-TRACE-897** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace893899.md); Natural long-encounter union in canonical signed sum, selected origin and gcd control.
+- **BGS-TRACE-898** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace893899.md); Natural position-only critical marked union; exact q-only zero-mode deck and weighted finite-menu hole avoidance.
+- **BGS-TRACE-899** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace893899.md); Bare zero-strength complementary contrast on 41 tower, not actual native fixed-coupling counterexample.
+- **BGS-TRACE-900** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace900906.md); Literal raw Gaussian channel dissipation; optional nonautonomous strength requires saturated η lower bound when γR²/N may grow.
+- **BGS-TRACE-901** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace900906.md); Full specified literal raw Gaussian encounter union, not unrestricted trace.
+- **BGS-TRACE-902** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace900906.md); Signed sparse carrying and smaller absolute torsion are distinct in orbital complement.
+- **BGS-TRACE-903** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace900906.md); Retained large native relink compensations, orbital W6 scope only.
+- **BGS-TRACE-904** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace900906.md); Almost-Planck tube localization of exact near-full raw Boolean complement, not equality to unrestricted amplitude.
+- **BGS-TRACE-905** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace900906.md); Wider exact raw encounter union removes a selected complementary slice.
+- **BGS-TRACE-906** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace900906.md); Short high-order coherent gap collapse on sublinear interval, not arbitrary tags or extension of 904.
+- **BGS-TRACE-907** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace907913.md); Exact determinant barrier to rare-kick zero-atom extraction, specified observable.
+- **BGS-TRACE-908** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace907913.md); Large opposite selected relinks in surviving dense nonradical region, actual weighted periodic/Gibbs proof.
+- **BGS-TRACE-909** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace907913.md); Sublinear exact raw Boolean complement localized in true cover tubes, not sign.
+- **BGS-TRACE-910** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace907913.md); Four winding colours of selected natural long-encounter complement.
+- **BGS-TRACE-911** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace907913.md); Exact four-fibre contrasts at canonical physical clock window; finite arithmetic scope.
+- **BGS-TRACE-912** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace907913.md); Signed o(1) only for retained separated stable-section charts; omitted fraction positive relative to chart, no full remainder.
+- **BGS-TRACE-913** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace907913.md); Exposed coupling-edge strip absolute mass negligible; derivative nonzero on bulk, no bulk sign.
+- **BGS-TRACE-914** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace914920.md); Typical complete short-clock cover and exact quotient matching, not spectral law.
+- **BGS-TRACE-915** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace914920.md); Signed far-gap Hessian on four literal fibres, conditional UI and exact cotangent signs, no literal-t full sign.
+- **BGS-TRACE-916** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace914920.md); Actual dense distinct itineraries with equal Hall histograms, not signed total.
+- **BGS-TRACE-917** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace914920.md); Extensive selected diagonal winding block exchange, all-bit remainder within product expansion.
+- **BGS-TRACE-918** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace914920.md); Complex trace frame and interior frequency saving in stated coupling/clock window.
+- **BGS-TRACE-919** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace914920.md); Extensive selected dense Hall exchanges over all winding colours, exact pilot/16 extension only.
+- **BGS-TRACE-920** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace914920.md); Positive-typical dense symbolic exchange geometry without tags, not phase.
+- **BGS-TRACE-928** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace928934.md); Primitive exact forward mixed-basis chain cannot cycle in registered geometry.
+- **BGS-TRACE-929** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace928934.md); Exact unstable-phase fibre selector for dense Euler routes, chart critical density input.
+- **BGS-TRACE-930** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace928934.md); Literal W6 on full protected symbolic classes with actual boundary correction; typical boundary-free class only under quantified saturation against class entropy.
+- **BGS-TRACE-931** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace928934.md); Centered relative Markov gap for actual clock bases, exact direct one-site defect calculation.
+- **BGS-TRACE-932** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace928934.md); Fixed rooted alignment linear Hamming mask exponential cancellation, not full survivor.
+- **BGS-TRACE-933** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace928934.md); Finite-power actual mixing, long common log run arbitrary inverse-polynomial not e^-cN; 88% mismatch theorem exponential.
+- **BGS-TRACE-934** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch60_20261227/trace928934.md); Exact signed contiguous shell O(1) and native singular rank defect, not Heisenberg trace sign; delay comparator nonnative.
+
+- **BGS-TRACE-505**: [exact Lean CI receipt](audits/legacy_batch61_20261227/trace505-lean-ci.md); new finite integer guard compiled on verified head, whole theorem still mathematical audit.
+
+## 27 December 2026: sixty-second independent proof re-audit
+
+- **BGS-TRACE-921** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace921927.md); Conditional phase law on repeated boundary types, relative subexponential not absolute.
+- **BGS-TRACE-922** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace921927.md); Common microscopic generator for true low-coupling pocket, specified relative clocks.
+- **BGS-TRACE-923** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace921927.md); Exact common generator deck insertion and native zero-charge loss.
+- **BGS-TRACE-924** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace921927.md); Relative exponentially large multi-way exchanges on typical protected Hall classes, entropy and actual connector retained.
+- **BGS-TRACE-925** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace921927.md); Exact deck winding and relative one-step clock spectra, not original V spectrum.
+- **BGS-TRACE-926** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace921927.md); Exact rooted protected-word Euler and local signed selector, not true full W6 factorization or Hall histograms.
+- **BGS-TRACE-927** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace921927.md); Actual relative-clock block-flat transition moduli, not full spectral law.
+- **BGS-TRACE-935** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace935941.md); Exact ground-channel reduction of two selected natural canonical complements.
+- **BGS-TRACE-936** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace935941.md); Literal finite-time relative mixing, fixed k before limit; effective return sum bound scoped.
+- **BGS-TRACE-937** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace935941.md); Exact any-lag majority-match union includes rooted rotation term, not whole overlap.
+- **BGS-TRACE-938** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace935941.md); Exact real winding Poisson and phase-space stationary bulk aliases, no full stationary sign.
+- **BGS-TRACE-939** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace935941.md); Strict negative bare coupling curvature on whole canonical 41-power band at τ=0, not fixed nonzero τ.
+- **BGS-TRACE-940** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace935941.md); Actual phase-space echo saddle pairing, real winding and precise midpoint pulse/reroot pad.
+- **BGS-TRACE-941** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch62_20261227/trace935941.md); Uniform growing quadratic response in changing τ=x/N² window, not literal fixed coupling.
+
+## 27 December 2026: sixty-third independent proof re-audit
+
+- **BGS-TRACE-942** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace942948.md); Macroscopic kicked Gram limit and fixed torsion shifts, small polynomial frame dimension.
+- **BGS-TRACE-943** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace942948.md); Relative pure pulse only, not full original propagation.
+- **BGS-TRACE-944** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace942948.md); Representational l1 estimate, not scalar cancellation.
+- **BGS-TRACE-945** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace942948.md); Fixed-strength selected leading boxes, not arbitrary full statistic.
+- **BGS-TRACE-946** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace942948.md); Separate independent reroot longer-threshold variants, do not conflate.
+- **BGS-TRACE-947** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace942948.md); Nonnative comparison model, no actual-map disproof.
+- **BGS-TRACE-948** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace942948.md); Negative Fourier mass bound, stronger appended c~1/N gives Ω(N) within specific construction, not arbitrary weights or physical spectral law.
+- **BGS-TRACE-949** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace949955.md); Flat cyclic chirp ambiguity of complete blank and colour observations, comparison scope.
+- **BGS-TRACE-950** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace949955.md); Native coherent joining and position-coordinate rigidity only; diagonal atom open; torus Hamiltonian fixed-point theorem used for existence not sign.
+- **BGS-TRACE-951** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace949955.md); Pointwise suppression of low-defect native Weyl echo histories, selected family.
+- **BGS-TRACE-952** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace949955.md); Top-clock bulk suppression and endpoint identity with self-contained one-kick estimate and tracked packet inputs.
+- **BGS-TRACE-953** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace949955.md); Blockwise large-wrap diversity of native Weyl transfer, signed long-blank estimates use actual source.
+- **BGS-TRACE-954** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace949955.md); Exact discrete existential wrap graph mask, not continuous-orbit subset; signed suppression in trackable geometry.
+- **BGS-TRACE-955** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch63_20261227/trace949955.md); Fixed smooth nonstationary two-step Weyl center phase, shrinking requires Nδ²→∞.
+
+## 27 December 2026: sixty-fourth independent proof re-audit
+
+- **BGS-TRACE-963** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace963969.md); Native signed one-shore overlap of two long frame arcs within stated topology.
+- **BGS-TRACE-964** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace963969.md); Invariant orthogonal projection of the linearized replica complement only, −4/3 not total.
+- **BGS-TRACE-965** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace963969.md); Native Gaussian eigenpair localization; surviving actual eigenpairs unestimated; no historical verifier.
+- **BGS-TRACE-966** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace963969.md); Local negative same-cube compensation and unmarked cube square o(1) are distinct; no historical verifier.
+- **BGS-TRACE-967** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace963969.md); Rotation-saturated actual soft Gaussian sector −4, cannot simply add to invariant projection −4/3.
+- **BGS-TRACE-968** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace963969.md); Frozen-sector stability on specific power window, unrotated B^M distinct from saturated M; no historical verifier.
+- **BGS-TRACE-969** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace963969.md); Finite algebraic nonstationarity differential corollary using collected exponentials, no quantitative BGS sign.
+- **BGS-TRACE-970** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace970976.md); Exact fixed-pin tangent of outer frozen W6 sector, finite numerical diagnostic and exact tangent scope.
+- **BGS-TRACE-971** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace970976.md); Conditional spectral crowding/UI sufficiency, not physical bound; no historical verifier.
+- **BGS-TRACE-972** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace970976.md); Exponential wide-packet comparison on literal map, squared mass and exact Wiener sector sources; no historical verifier.
+- **BGS-TRACE-973** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace970976.md); Growing Haar aperture for widened native linear projection only; not full Boolean intersections.
+- **BGS-TRACE-974** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace970976.md); Exterior transfer through enlarged sparse protected cubes, conditional buffered Gibbs/mask controls; no historical verifier.
+- **BGS-TRACE-975** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace970976.md); Late-clock covariance/pinned Fourier energies, late Cesaro order first; no historical verifier.
+- **BGS-TRACE-976** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch64_20261227/trace970976.md); Wide eigenword isolation and physical raw orthogonal complement −4/3, not additive to Haar invariant sector; no historical verifier.
+
+## 27 December 2026: sixty-fifth independent proof re-audit
+
+- **BGS-TRACE-956** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch65_20261227/trace956962.md); Native tracked two-wrap Weyl saddle and nonzero Planck annulus in stated local charts.
+- **BGS-TRACE-957** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch65_20261227/trace956962.md); Longer chord Jacobian factorization and classical angular law, no quantum full statistic.
+- **BGS-TRACE-958** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch65_20261227/trace956962.md); Exact signed frame gluing at polynomial times using smooth native tags; Hardy obstruction and sparse checkpoints, not unrestricted.
+- **BGS-TRACE-959** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch65_20261227/trace956962.md); Native Gaussian-frame periodic encounter Boolean union canonical value four, adapted absolute pressure and selected signed scalar.
+- **BGS-TRACE-960** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch65_20261227/trace956962.md); Compatible-fibre Fourier sup-to-l2 bridge only, not exact rootwise W6 equality.
+- **BGS-TRACE-961** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch65_20261227/trace956962.md); Disjoint frame-arc cycle signed contraction and growing-q maximality error with failed endpoints/vacuum paths.
+- **BGS-TRACE-962** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch65_20261227/trace956962.md); Short-log high marker moments and complete selected sparse single endpoint block normalized signed trace deletion, not complete complement.

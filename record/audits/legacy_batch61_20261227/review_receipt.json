@@ -1,0 +1,23 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "05fc3a42c6793373d7b7d1d3089d85f5f402bb38",
+  "date": "2026-12-27",
+  "scope": "Verified source-identical exact CI Lean compilation.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-505",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch61_20261227/trace505-lean-ci.md",
+      "supplemental_audits": [
+        "record/audits/legacy_batch37_20261227/trace505-precursor.md",
+        "record/audits/legacy_batch29_20261227/trace501507.md"
+      ],
+      "finite_replay": "computations/verification/replay_legacy_trace505_precursor.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/LegacyAuditDyadicGuard.lean",
+      "lean_status": "compiled_exact_head_05fc3a42_ci_52063997403",
+      "scope": "Independent scoped analytic proof plus compiled finite arithmetic constituent; not complete Lean proof."
+    }
+  ]
+}
