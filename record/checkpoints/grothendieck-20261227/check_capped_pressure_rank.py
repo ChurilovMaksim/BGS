@@ -10,7 +10,7 @@ from itertools import combinations, product
 from math import prod
 
 if not __debug__:
-    raise RuntimeError("Verification requires assertions; do not use -O, -OO or PYTHONOPTIMIZE.")
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
 
 def eye(n):
     return tuple(tuple(F(i == j) for j in range(n)) for i in range(n))
