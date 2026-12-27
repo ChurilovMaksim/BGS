@@ -1,0 +1,100 @@
+{
+  "scaled": [
+    {
+      "dimension": 2,
+      "exact_triangular_regular_scaled_equations": 4,
+      "negative_nonzero_profile_coordinates": 2,
+      "no_infinity_supports": 3,
+      "nontrivial_first_jet_profiles": 0,
+      "permutation_seeds": 2,
+      "tied_subleading_exponents": 0
+    },
+    {
+      "dimension": 3,
+      "exact_triangular_regular_scaled_equations": 18,
+      "negative_nonzero_profile_coordinates": 8,
+      "no_infinity_supports": 7,
+      "nontrivial_first_jet_profiles": 5,
+      "permutation_seeds": 6,
+      "tied_subleading_exponents": 0
+    },
+    {
+      "dimension": 4,
+      "exact_triangular_regular_scaled_equations": 96,
+      "negative_nonzero_profile_coordinates": 36,
+      "no_infinity_supports": 15,
+      "nontrivial_first_jet_profiles": 23,
+      "permutation_seeds": 24,
+      "tied_subleading_exponents": 1
+    },
+    {
+      "dimension": 5,
+      "exact_triangular_regular_scaled_equations": 600,
+      "negative_nonzero_profile_coordinates": 192,
+      "no_infinity_supports": 31,
+      "nontrivial_first_jet_profiles": 119,
+      "permutation_seeds": 120,
+      "tied_subleading_exponents": 6
+    },
+    {
+      "dimension": 6,
+      "exact_triangular_regular_scaled_equations": 4320,
+      "negative_nonzero_profile_coordinates": 1200,
+      "no_infinity_supports": 63,
+      "nontrivial_first_jet_profiles": 719,
+      "permutation_seeds": 720,
+      "tied_subleading_exponents": 22
+    }
+  ],
+  "scope": "exact synthetic inverse map, scale/Jacobian, elimination, and parity; not native minor or analytic-continuation proof",
+  "status": "pass",
+  "three_dimension": {
+    "conjugate_unit_witness": "u=(1+i*sqrt(143))/12; (u,u,u^-2) and its conjugate",
+    "eliminated_fourth_degree": [
+      216,
+      -6,
+      455,
+      -6,
+      216
+    ],
+    "eliminated_second_degree": [
+      36,
+      71,
+      36
+    ],
+    "off_torus_involution_orbits": 2,
+    "principal_minors": {
+      "()": "1",
+      "(0, 1)": "-6/7",
+      "(0, 1, 2)": "-1",
+      "(0, 2)": "2/7",
+      "(0,)": "3/7",
+      "(1, 2)": "-3/7",
+      "(1,)": "-2/7",
+      "(2,)": "6/7"
+    },
+    "simple_complex_profiles": 6,
+    "target_coefficients": [
+      "-5/6",
+      "5/6",
+      "-1"
+    ],
+    "unitary_fixed_profiles": 2,
+    "v": [
+      2,
+      3,
+      1
+    ]
+  },
+  "two_dimension": {
+    "distinct_unitary_profiles": 2,
+    "exact_closed_form_discriminant_branch": true,
+    "nonfinite_zero_minor_counterexample": true,
+    "nonunitary_base_counterexample": true,
+    "rejected_real_target_coefficients": [
+      "9/10",
+      "-1"
+    ]
+  },
+  "verifier_sha256": "9270471a45ea423066d5842b1fb8e4539efc25e8388a6af7ce98c92d34a54c66"
+}

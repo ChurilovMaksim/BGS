@@ -1,0 +1,278 @@
+{
+  "actual_kick_modes": 32,
+  "exact_native_witnesses": [
+    {
+      "N": 3,
+      "rebased_winding": [
+        -2,
+        2
+      ],
+      "root_order": 12,
+      "taylor_coefficient_denominator": 32000000,
+      "taylor_coefficient_numerator": {
+        "0": -3024,
+        "3": 10368
+      },
+      "unique_lift_correction": [
+        -2,
+        3
+      ]
+    },
+    {
+      "N": 5,
+      "rebased_winding": [
+        -2,
+        2
+      ],
+      "root_order": 20,
+      "taylor_coefficient_denominator": 32000000,
+      "taylor_coefficient_numerator": {
+        "0": -5600,
+        "3": -9600,
+        "4": 2800,
+        "5": 28800,
+        "6": -2800,
+        "7": -9600
+      },
+      "unique_lift_correction": [
+        -2,
+        3
+      ]
+    },
+    {
+      "N": 7,
+      "rebased_winding": [
+        -2,
+        2
+      ],
+      "root_order": 28,
+      "taylor_coefficient_denominator": 32000000,
+      "taylor_coefficient_numerator": {
+        "0": -10976,
+        "3": -18816,
+        "4": 5488,
+        "7": 37632,
+        "10": -5488,
+        "11": -18816
+      },
+      "unique_lift_correction": [
+        -2,
+        3
+      ]
+    },
+    {
+      "N": 9,
+      "rebased_winding": [
+        -2,
+        2
+      ],
+      "root_order": 36,
+      "taylor_coefficient_denominator": 32000000,
+      "taylor_coefficient_numerator": {
+        "0": -18144,
+        "1": 31104,
+        "2": 9072,
+        "4": 9072,
+        "5": -31104,
+        "7": -31104,
+        "8": -9072,
+        "9": 62208
+      },
+      "unique_lift_correction": [
+        -2,
+        3
+      ]
+    },
+    {
+      "N": 15,
+      "rebased_winding": [
+        -2,
+        2
+      ],
+      "root_order": 60,
+      "taylor_coefficient_denominator": 32000000,
+      "taylor_coefficient_numerator": {
+        "0": -25200,
+        "1": -86400,
+        "2": 25200,
+        "4": 25200,
+        "5": 86400,
+        "7": 86400,
+        "8": -25200,
+        "10": -25200,
+        "11": -86400,
+        "13": -86400,
+        "14": 25200,
+        "15": 86400
+      },
+      "unique_lift_correction": [
+        -2,
+        3
+      ]
+    },
+    {
+      "N": 21,
+      "rebased_winding": [
+        -2,
+        2
+      ],
+      "root_order": 84,
+      "taylor_coefficient_denominator": 32000000,
+      "taylor_coefficient_numerator": {
+        "0": -49392,
+        "1": 169344,
+        "2": 49392,
+        "3": 169344,
+        "4": 49392,
+        "6": -49392,
+        "7": -169344,
+        "8": -49392,
+        "9": -169344,
+        "10": 49392,
+        "12": 49392,
+        "13": 169344,
+        "16": -49392,
+        "17": -338688,
+        "18": -49392,
+        "19": -169344,
+        "21": 338688,
+        "22": 49392,
+        "23": 169344
+      },
+      "unique_lift_correction": [
+        -2,
+        3
+      ]
+    }
+  ],
+  "finite_cases": [
+    {
+      "N": 3,
+      "matrix": {
+        "adjoint_insertion_pairs": 288,
+        "native_commutator_entries": 864,
+        "native_metaplectic_entries": 405,
+        "native_rebase_entries": 135,
+        "zero_commutators_at_identity": 60
+      },
+      "max_exhaustive_clock": 3,
+      "paths": {
+        "candidate_identity_landings_killed": 1672,
+        "closed_nonnull_deck_class": 1861,
+        "closed_nonzero_exact_polynomial_rebase_and_adjoint": 871,
+        "closed_null_deck_class_unique_integer_lift": 23,
+        "closed_paths": 1884,
+        "indexed_paths": 16956,
+        "lifted_insertion_checks": 57582,
+        "nonzero_nonidentity_never_end_identity": 6837
+      }
+    },
+    {
+      "N": 5,
+      "matrix": {
+        "adjoint_insertion_pairs": 800,
+        "native_commutator_entries": 2400,
+        "native_metaplectic_entries": 3125,
+        "native_rebase_entries": 625,
+        "zero_commutators_at_identity": 62
+      },
+      "max_exhaustive_clock": 3,
+      "paths": {
+        "candidate_identity_landings_killed": 1814,
+        "closed_nonnull_deck_class": 1861,
+        "closed_nonzero_exact_polynomial_rebase_and_adjoint": 1089,
+        "closed_null_deck_class_unique_integer_lift": 23,
+        "closed_paths": 1884,
+        "indexed_paths": 47100,
+        "lifted_insertion_checks": 159950,
+        "nonzero_nonidentity_never_end_identity": 25781
+      }
+    },
+    {
+      "N": 7,
+      "matrix": {
+        "adjoint_insertion_pairs": 1568,
+        "native_commutator_entries": 4704,
+        "native_metaplectic_entries": 12005,
+        "native_rebase_entries": 1715,
+        "zero_commutators_at_identity": 62
+      },
+      "max_exhaustive_clock": 3,
+      "paths": {
+        "candidate_identity_landings_killed": 1815,
+        "closed_nonnull_deck_class": 2926,
+        "closed_nonzero_exact_polynomial_rebase_and_adjoint": 751,
+        "closed_null_deck_class_unique_integer_lift": 23,
+        "closed_paths": 2949,
+        "indexed_paths": 92316,
+        "lifted_insertion_checks": 313502,
+        "nonzero_nonidentity_never_end_identity": 27632
+      }
+    },
+    {
+      "N": 9,
+      "matrix": {
+        "adjoint_insertion_pairs": 2592,
+        "native_commutator_entries": 7776,
+        "native_metaplectic_entries": 32805,
+        "native_rebase_entries": 3645,
+        "zero_commutators_at_identity": 62
+      },
+      "max_exhaustive_clock": 2,
+      "paths": {
+        "candidate_identity_landings_killed": 154,
+        "closed_nonnull_deck_class": 148,
+        "closed_nonzero_exact_polynomial_rebase_and_adjoint": 154,
+        "closed_null_deck_class_unique_integer_lift": 8,
+        "closed_paths": 156,
+        "indexed_paths": 12636,
+        "lifted_insertion_checks": 28350,
+        "nonzero_nonidentity_never_end_identity": 10177
+      }
+    },
+    {
+      "N": 15,
+      "matrix": {
+        "adjoint_insertion_pairs": 7200,
+        "native_commutator_entries": 21600,
+        "native_metaplectic_entries": 253125,
+        "native_rebase_entries": 16875,
+        "zero_commutators_at_identity": 64
+      },
+      "max_exhaustive_clock": 2,
+      "paths": {
+        "candidate_identity_landings_killed": 154,
+        "closed_nonnull_deck_class": 148,
+        "closed_nonzero_exact_polynomial_rebase_and_adjoint": 152,
+        "closed_null_deck_class_unique_integer_lift": 8,
+        "closed_paths": 156,
+        "indexed_paths": 35100,
+        "lifted_insertion_checks": 78750,
+        "nonzero_nonidentity_never_end_identity": 30873
+      }
+    }
+  ],
+  "finite_totals": {
+    "adjoint_insertion_pairs": 12448,
+    "candidate_identity_landings_killed": 5609,
+    "closed_nonnull_deck_class": 6944,
+    "closed_nonzero_exact_polynomial_rebase_and_adjoint": 3017,
+    "closed_null_deck_class_unique_integer_lift": 85,
+    "closed_paths": 7029,
+    "indexed_paths": 204108,
+    "lifted_insertion_checks": 638134,
+    "native_commutator_entries": 37344,
+    "native_metaplectic_entries": 301465,
+    "native_rebase_entries": 22995,
+    "nonzero_nonidentity_never_end_identity": 101300,
+    "zero_commutators_at_identity": 310
+  },
+  "long_powers": {
+    "long_nonnull_bare_windings": 60,
+    "long_null_windings": 60,
+    "maximum_clock": 6144
+  },
+  "scope": "exact finite indexed insertion/deck identities only",
+  "status": "pass",
+  "verifier_sha256": "fd1caee48b4cc74188493d87562f443b52ff38fca920065863f56ac4d2323932"
+}

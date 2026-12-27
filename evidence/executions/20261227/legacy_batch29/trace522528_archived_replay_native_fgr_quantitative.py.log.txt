@@ -1,0 +1,170 @@
+{
+  "common_phase_orders": [
+    {
+      "N": 3,
+      "actual_common_period": 4,
+      "pair_sign_checks": 9
+    },
+    {
+      "N": 5,
+      "actual_common_period": 6,
+      "pair_sign_checks": 25
+    },
+    {
+      "N": 7,
+      "actual_common_period": 3,
+      "pair_sign_checks": 49
+    },
+    {
+      "N": 9,
+      "actual_common_period": 12,
+      "pair_sign_checks": 81
+    },
+    {
+      "N": 15,
+      "actual_common_period": 12,
+      "pair_sign_checks": 121
+    },
+    {
+      "N": 21,
+      "actual_common_period": 12,
+      "pair_sign_checks": 121
+    },
+    {
+      "N": 25,
+      "actual_common_period": 30,
+      "pair_sign_checks": 121
+    },
+    {
+      "N": 27,
+      "actual_common_period": 36,
+      "pair_sign_checks": 121
+    },
+    {
+      "N": 81,
+      "actual_common_period": 108,
+      "pair_sign_checks": 121
+    },
+    {
+      "N": 99,
+      "actual_common_period": 12,
+      "pair_sign_checks": 121
+    },
+    {
+      "N": 999,
+      "actual_common_period": 684,
+      "pair_sign_checks": 121
+    },
+    {
+      "N": 1001,
+      "actual_common_period": 84,
+      "pair_sign_checks": 121
+    },
+    {
+      "N": 3125,
+      "actual_common_period": 3750,
+      "pair_sign_checks": 121
+    },
+    {
+      "N": 99999,
+      "actual_common_period": 540,
+      "pair_sign_checks": 121
+    }
+  ],
+  "constants": {
+    "bare_nonzero_norm_upper": "20/21",
+    "delta": "1/(100 N^3)",
+    "exact_cubic_constant": 1040000000,
+    "exact_effective_norm_constant": 60000,
+    "fgr_margin": "1/(5000 N^3)",
+    "generator_bound": "20N",
+    "kick": "1/100000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "maximum_N": 100000,
+    "minimum_phase_spacing_from_common_order": "4/N^2",
+    "spectral_radius_squared_upper": "1 - (1/(5000N^3))*t^2",
+    "sum_exp_9_8_upper": "87/28",
+    "worst_modulus_square_term_relative_upper": "1/10^81",
+    "worst_remainder_relative_to_gamma_t_squared": "13/250000000"
+  },
+  "graph_checks": [
+    {
+      "N": 3,
+      "connected_nonidentity_vertices": 8,
+      "radius_from_1_1": 2,
+      "sufficient_uniform_diameter_bound": 4
+    },
+    {
+      "N": 5,
+      "connected_nonidentity_vertices": 24,
+      "radius_from_1_1": 4,
+      "sufficient_uniform_diameter_bound": 8
+    },
+    {
+      "N": 7,
+      "connected_nonidentity_vertices": 48,
+      "radius_from_1_1": 6,
+      "sufficient_uniform_diameter_bound": 12
+    },
+    {
+      "N": 9,
+      "connected_nonidentity_vertices": 80,
+      "radius_from_1_1": 8,
+      "sufficient_uniform_diameter_bound": 16
+    },
+    {
+      "N": 15,
+      "connected_nonidentity_vertices": 224,
+      "radius_from_1_1": 14,
+      "sufficient_uniform_diameter_bound": 28
+    },
+    {
+      "N": 21,
+      "connected_nonidentity_vertices": 440,
+      "radius_from_1_1": 20,
+      "sufficient_uniform_diameter_bound": 40
+    },
+    {
+      "N": 51,
+      "connected_nonidentity_vertices": 2600,
+      "radius_from_1_1": 50,
+      "sufficient_uniform_diameter_bound": 100
+    },
+    {
+      "N": 99,
+      "connected_nonidentity_vertices": 9800,
+      "radius_from_1_1": 98,
+      "sufficient_uniform_diameter_bound": 196
+    }
+  ],
+  "literal_support": {
+    "graph_energy_coefficient": "1/5000",
+    "isolated_mark_magnitude_sq": "1/40000",
+    "kick_modes": 32,
+    "sum_re_im_Wiener": "593/500",
+    "surviving_first_lag": [
+      [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ]
+  },
+  "scope": "rational constants and finite support, rank, phase and graph controls",
+  "status": "pass",
+  "verifier_sha256": "a46f7c6c901b734d1fd7db58125ff7b23f0e268d18f68bed0d02eb764c5b9852"
+}

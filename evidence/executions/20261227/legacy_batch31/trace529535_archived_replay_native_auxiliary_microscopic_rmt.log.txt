@@ -1,0 +1,131 @@
+{
+  "deterministic_Bonferroni": {
+    "deterministic_rational_Bonferroni_checks": 9102,
+    "exact_complete_truncations": 2730,
+    "integer_partial_binomial_checks": 5050
+  },
+  "discrete_fourier_projection_DPP": [
+    {
+      "exact_inclusion_moments": 16,
+      "exact_positive_full_subsets": 10,
+      "exact_weighted_product_expansion": true,
+      "grid_size": 5,
+      "projector_entry_checks": 25,
+      "rank": 2,
+      "vanishing_rank_plus_one_minors": 10
+    },
+    {
+      "exact_inclusion_moments": 42,
+      "exact_positive_full_subsets": 20,
+      "exact_weighted_product_expansion": true,
+      "grid_size": 6,
+      "projector_entry_checks": 36,
+      "rank": 3,
+      "vanishing_rank_plus_one_minors": 15
+    },
+    {
+      "exact_inclusion_moments": 93,
+      "exact_positive_full_subsets": 56,
+      "exact_weighted_product_expansion": true,
+      "grid_size": 8,
+      "projector_entry_checks": 64,
+      "rank": 3,
+      "vanishing_rank_plus_one_minors": 70
+    },
+    {
+      "exact_inclusion_moments": 256,
+      "exact_positive_full_subsets": 126,
+      "exact_weighted_product_expansion": true,
+      "grid_size": 9,
+      "projector_entry_checks": 81,
+      "rank": 4,
+      "vanishing_rank_plus_one_minors": 126
+    },
+    {
+      "exact_inclusion_moments": 794,
+      "exact_positive_full_subsets": 495,
+      "exact_weighted_product_expansion": true,
+      "grid_size": 12,
+      "projector_entry_checks": 144,
+      "rank": 4,
+      "vanishing_rank_plus_one_minors": 792
+    }
+  ],
+  "distinct_labels": {
+    "balanced_expansions": 30,
+    "distinct_labels_can_share_same_phase": 36,
+    "exact_distinct_label_expansions": 36,
+    "partition_poset_Mobius_checks": 278,
+    "repeated_exponent_expansions": 24,
+    "zero_block_exponents_handled": 2355
+  },
+  "origin_orthogonality": {
+    "detected_discrete_root_aliases": 28,
+    "exact_balanced_or_unbalanced_tuples": 35,
+    "exact_character_averages": 539,
+    "scope": "A finite root average is used only below alias; continuous Haar keeps exactly total frequency zero."
+  },
+  "polynomial_clock_arithmetic": {
+    "c_is_not_an_asserted_theorem_constant": true,
+    "clock_power": 20,
+    "fixed_B": [
+      {
+        "B": 1,
+        "fixed_fourier_tuple_exponent": 1,
+        "illustrative_threshold_N": "4096000000000128000000000001"
+      },
+      {
+        "B": 2,
+        "fixed_fourier_tuple_exponent": 2,
+        "illustrative_threshold_N": "92416000000000608000000000001"
+      },
+      {
+        "B": 8,
+        "fixed_fourier_tuple_exponent": 4,
+        "illustrative_threshold_N": "71368704000000016896000000000001"
+      },
+      {
+        "B": 32,
+        "fixed_fourier_tuple_exponent": 8,
+        "illustrative_threshold_N": "121215385600000000696320000000000001"
+      }
+    ],
+    "gap_input": "c beta^2/(s^2 N^12)",
+    "growing_cutoff": [
+      {
+        "cutoff_exponent": "11/10",
+        "exponential_damping_exponent": "9/5",
+        "fixed_k": 1,
+        "illustrative_threshold_N": "1073744508357579900893266800804104241207050247864320737280040960001024",
+        "trace_log_exponent_with_logN_le_sqrtN": "8/5"
+      },
+      {
+        "cutoff_exponent": "11/10",
+        "exponential_damping_exponent": "9/5",
+        "fixed_k": 2,
+        "illustrative_threshold_N": "2596379810449435502965394426833862752073120781366197067566664180414111049",
+        "trace_log_exponent_with_logN_le_sqrtN": "8/5"
+      },
+      {
+        "cutoff_exponent": "11/10",
+        "exponential_damping_exponent": "9/5",
+        "fixed_k": 4,
+        "illustrative_threshold_N": "10485765242881179648157286413762560825753634406400983040018432000204800001024",
+        "trace_log_exponent_with_logN_le_sqrtN": "8/5"
+      },
+      {
+        "cutoff_exponent": "11/10",
+        "exponential_damping_exponent": "9/5",
+        "fixed_k": 8,
+        "illustrative_threshold_N": "76244498907910019030102798799583043914509945225410735315409527781732090952705024",
+        "trace_log_exponent_with_logN_le_sqrtN": "8/5"
+      }
+    ],
+    "illustrative_c": "1/1000000000000",
+    "kick_power": -3,
+    "trace_prefactor": "7100 N^(2s-2)"
+  },
+  "scope": "auxiliary microscopic interface controls; no toy is pinned U",
+  "status": "pass",
+  "verifier_sha256": "1cd2358b212e4e7afd9c309b05d3ea06559e2926ec7e156379e8d25398509c18"
+}

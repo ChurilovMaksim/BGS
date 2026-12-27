@@ -4894,3 +4894,74 @@ The [geometric verification](../mathematics/fixed-map/native_n33_independent_geo
 - **BGS-TRACE-484** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch28_20261227/trace480486.md); Exact covering deck sign and raw Weyl gauge, fixed indexing convention.
 - **BGS-TRACE-485** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch28_20261227/trace480486.md); Wrap-local inclusion-exclusion and character estimates, exponential nonliftable shadow suppression.
 - **BGS-TRACE-486** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch28_20261227/trace480486.md); Exact physical winding endpoint character and original Fourier pushforward, uses independent winding suppression input; no broader asymptotic.
+
+## 27 December 2026: twenty-ninth independent proof re-audit
+
+- **BGS-TRACE-487** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace487493.md); Fixed two-clock native trace moment only; exact independent second jets and modular forces.
+- **BGS-TRACE-488** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace487493.md); Exact mixed compression cubic coefficient and signed force identities.
+- **BGS-TRACE-489** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace487493.md); Unbalanced fixed logarithmic clocks, exact seams and sign controls.
+- **BGS-TRACE-490** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace487493.md); Optimal outgoing seam count and signed factorial cleaning, not retained subtotal bound.
+- **BGS-TRACE-491** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace487493.md); Altered explicit probe finite law, not literal fixed map.
+- **BGS-TRACE-492** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace487493.md); Altered-probe torus/sequential Gaussian law with direct plane-sector Faure input and stationary derivation.
+- **BGS-TRACE-493** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace487493.md); Near-native comparator preserving finite protected data; no actual Heisenberg limit.
+- **BGS-TRACE-494** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace494500.md); Gaussian log-field for probe family only, inherited 492/493 scoped.
+- **BGS-TRACE-495** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace494500.md); Growing-H actual uniform finite-type kernel, absolute weighted transfer, not arbitrary growing-frequency Egorov.
+- **BGS-TRACE-496** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace494500.md); Exact null-lift absolute sum outside identity, no arbitrary occupation mask.
+- **BGS-TRACE-497** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace494500.md); Exact four-state winding register and activity code entropy; direct affinity and blank suppression source dependencies.
+- **BGS-TRACE-498** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace494500.md); Dirichlet unwrapped echo tensor, exact sewing and seam phase; mixed clocks scoped.
+- **BGS-TRACE-499** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace494500.md); Principal arc linear Taylor flatness and finite Heisenberg depolarization, Green reset cut.
+- **BGS-TRACE-500** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace494500.md); Exact lifted unitary cap compression and representative count, coherent sum only.
+- **BGS-TRACE-501** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace501507.md); Native signed deck screening at compatible Bloch-grid scale, exact rank paths.
+- **BGS-TRACE-502** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace501507.md); Mean energy one in exponentially narrow compatible windows, averaging not literal pin.
+- **BGS-TRACE-503** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace501507.md); Optimized Pell action arithmetic before individual insertion cancellation.
+- **BGS-TRACE-504** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace501507.md); Compatible Bloch low-mode information cannot determine pinned return; comparison only.
+- **BGS-TRACE-505** (PARTIAL_PROOF_AUDIT): [independent review](audits/legacy_batch29_20261227/trace501507.md); Actual long-arc four-sheet Choi dominance, application of signed dyadic 1/8 contraction checked; full precursor source still needs independent audit.
+- **BGS-TRACE-506** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace501507.md); General analytic log-clock sheet dominance, scoped fixed assumptions.
+- **BGS-TRACE-507** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace501507.md); Finite action filtration and short-clock torus law with varying coupling, not literal fixed tau torus closure.
+- **BGS-TRACE-508** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace508514.md); Literal fixed-parameter finite short-clock moments; not growing-clock distribution.
+- **BGS-TRACE-509** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace508514.md); Quantitative dimension-averaged second-clock law, finite character/CDF/W1 scope.
+- **BGS-TRACE-510** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace508514.md); Protected mixed Laurent hierarchy with relative guard, one-clock protected-action input explicit.
+- **BGS-TRACE-511** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace508514.md); Signed HS centered beam and positive squared marginals on every carrier.
+- **BGS-TRACE-512** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace508514.md); Abstract exact nonidentifiability, not native counterexample.
+- **BGS-TRACE-513** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace508514.md); Native cubic orbit-action splitting and finite cycle Gram.
+- **BGS-TRACE-514** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace508514.md); Connected quartets and degree<=3 crossover, explicit Haar comparator source.
+- **BGS-TRACE-515** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace515521.md); Finite-resolution dimension dephasing and algebraic jets, no unrestricted phase law.
+- **BGS-TRACE-516** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace515521.md); Exact varying-coupling action torus exhaustion ranks.
+- **BGS-TRACE-517** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace515521.md); Named-parameter finite-band joint law and exact action-lattice nonresonance; independent 27-prime CRT reproduction byte-identical.
+- **BGS-TRACE-518** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace515521.md); Rare finite fixed-clock recurrence/support; not all-clock distribution.
+- **BGS-TRACE-519** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace515521.md); Relative boundary Dirichlet echo calculus, not Floquet U itself.
+- **BGS-TRACE-520** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace515521.md); Relative non-Haar angular law and lacunary boundary response.
+- **BGS-TRACE-521** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace515521.md); Non-Haar single-copy relative echo fixed-phase law, not unmarked native statistic.
+- **BGS-TRACE-522** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace522528.md); Compatible higher-return moment floor and Cesaro integer, actual compatible boundary grids only.
+- **BGS-TRACE-523** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace522528.md); Local compatible rectangles with gamma<epsilon/2, no unrestricted pointwise pin conclusion.
+- **BGS-TRACE-524** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace522528.md); Finite neighboring prime-clock contrast, genuine compatible model.
+- **BGS-TRACE-525** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace522528.md); Physical compact-cocycle FGR and exact fixed-N small kick gap, not full Heisenberg law.
+- **BGS-TRACE-526** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace522528.md); Generic common-scalar projective class law at fixed dimension, ordinary rank-one eigensection proof.
+- **BGS-TRACE-527** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace522528.md); Strict quantitative beta<=1e-32 inverse-dimension fourth-moment gap, compatible return.
+- **BGS-TRACE-528** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch29_20261227/trace522528.md); Polynomial finite Lie coercivity; FGR consequences conditional, no automatic dimension-uniform native mixing.
+
+- **BGS-TRACE-478**: the earlier partial fresh review of two analytic inputs is superseded by the [explicit independent precursor audit](audits/legacy_batch30_20261227/trace478-precursors.md). The uniform two-offset contraction and bounded-offset Koopman compression input are justified. No new conclusion about the intermediate annulus or full BGS is inferred.
+
+## 27 December 2026: thirty-first independent proof re-audit
+
+- **BGS-TRACE-529** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace529535.md); Growing balanced degree compatible tensor damping, exact equivariant flat trace from 522.
+- **BGS-TRACE-530** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace529535.md); Auxiliary microscopic Sine2 at shrinking native kick and polynomially late clocks; not literal fixed pin.
+- **BGS-TRACE-531** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace529535.md); Actual shifted-window two-end Dirichlet mixing; non-Haar only at nonzero kick, Haar at tau=0, exact area/Gibbs inputs.
+- **BGS-TRACE-532** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace529535.md); True marked eigenphase-gap law of original spectrum, state-wise initial-minus-final orientation.
+- **BGS-TRACE-533** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace529535.md); Explicit marked gap nonuniformity for analytic general hyperbolic cats, not unmarked gap law.
+- **BGS-TRACE-534** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace529535.md); Shrinking-family pinned contrast under specific compatible clustering, exact direct inputs.
+- **BGS-TRACE-535** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace529535.md); Auxiliary Sine2 in shrinking compatible-center neighborhoods, forced resolvent insertion, not distinguished pin.
+- **BGS-TRACE-536** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace536542.md); Fixed-dimension projective Haar equidistribution of compatible native returns; exact stabilizer/cover and rank.
+- **BGS-TRACE-537** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace536542.md); Computable delayed compatible clocks and actual same-clock exception, not arbitrary fixed clock.
+- **BGS-TRACE-538** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace536542.md); Optimal binary-shift witness for marked gaps only.
+- **BGS-TRACE-539** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace536542.md); Exact half-circle transition probability certification with physical binary mark.
+- **BGS-TRACE-540** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace536542.md); Native coordinate and cyclotomic FGR controls, dense tests rounded and exact probes separately scoped.
+- **BGS-TRACE-541** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace536542.md); Sharp arbitrary-vector N^-2 scale for axis damping graph.
+- **BGS-TRACE-542** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace536542.md); Improved approximate-transport uncertainty in inverse-dimension kick window, not all vectors or literal fixed tau.
+- **BGS-TRACE-543** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace543549.md); Signed weak native bond shells vanish as coherent absolute sum in stated sector, no complete return.
+- **BGS-TRACE-544** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace543549.md); Exact inverse N! fibre via algebraic rank and LW; admissible dimensions only.
+- **BGS-TRACE-545** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace543549.md); Dressed short-power flatness with exact source strip loss and localized weak-kick stability.
+- **BGS-TRACE-546** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace543549.md); Uniform finite Weyl routing for fixed hyperbolic integral automorphisms.
+- **BGS-TRACE-547** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace543549.md); Compatible fourth-moment seed dominance for analytic coefficient class.
+- **BGS-TRACE-548** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace543549.md); Open dense compatible modular Weyl orbit-sum damping, not literal fixed-pin solution.
+- **BGS-TRACE-549** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch31_20261227/trace543549.md); Sub-Heisenberg full compatible fourth moment for fixed small beta=Nt, not original fixed tau as N grows.

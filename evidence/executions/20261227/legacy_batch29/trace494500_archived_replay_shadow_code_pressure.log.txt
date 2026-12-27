@@ -1,0 +1,148 @@
+{
+  "scope": "exact integer digit transducer on entire winding groups; rational paired-word lifts/rounding; stress on multi-template splices. Analytic affinities are not approximated numerically",
+  "winding_digit_identities": 274084,
+  "whole_groups": [
+    {
+      "m": 1,
+      "planar_points": 4,
+      "distinct_liftable_centers": 2,
+      "digit_identities": 4,
+      "zero_register_blank_edges": 1,
+      "nonzero_register_wrap_edges": 1,
+      "centered_half_boundary_coordinates": 4
+    },
+    {
+      "m": 2,
+      "planar_points": 32,
+      "distinct_liftable_centers": 8,
+      "digit_identities": 64,
+      "zero_register_blank_edges": 2,
+      "nonzero_register_wrap_edges": 6,
+      "centered_half_boundary_coordinates": 24
+    },
+    {
+      "m": 3,
+      "planar_points": 196,
+      "distinct_liftable_centers": 98,
+      "digit_identities": 588,
+      "zero_register_blank_edges": 27,
+      "nonzero_register_wrap_edges": 75,
+      "centered_half_boundary_coordinates": 84
+    },
+    {
+      "m": 4,
+      "planar_points": 1152,
+      "distinct_liftable_centers": 288,
+      "digit_identities": 4608,
+      "zero_register_blank_edges": 192,
+      "nonzero_register_wrap_edges": 576,
+      "centered_half_boundary_coordinates": 288
+    },
+    {
+      "m": 5,
+      "planar_points": 6724,
+      "distinct_liftable_centers": 3362,
+      "digit_identities": 33620,
+      "zero_register_blank_edges": 1405,
+      "nonzero_register_wrap_edges": 4205,
+      "centered_half_boundary_coordinates": 820
+    },
+    {
+      "m": 6,
+      "planar_points": 39200,
+      "distinct_liftable_centers": 9800,
+      "digit_identities": 235200,
+      "zero_register_blank_edges": 9798,
+      "nonzero_register_wrap_edges": 29394,
+      "centered_half_boundary_coordinates": 2520
+    }
+  ],
+  "independent_paired_words": 876,
+  "paired_pp": [
+    {
+      "m": 2,
+      "binary_pair_words": 2,
+      "planar_lifts": 8,
+      "finite_grid": 17
+    },
+    {
+      "m": 3,
+      "binary_pair_words": 2,
+      "planar_lifts": 4,
+      "finite_grid": 17
+    },
+    {
+      "m": 7,
+      "binary_pair_words": 8,
+      "planar_lifts": 16,
+      "finite_grid": 17
+    },
+    {
+      "m": 10,
+      "binary_pair_words": 32,
+      "planar_lifts": 128,
+      "finite_grid": 17
+    },
+    {
+      "m": 13,
+      "binary_pair_words": 64,
+      "planar_lifts": 128,
+      "finite_grid": 17
+    },
+    {
+      "m": 16,
+      "binary_pair_words": 256,
+      "planar_lifts": 1024,
+      "finite_grid": 17
+    },
+    {
+      "m": 19,
+      "binary_pair_words": 512,
+      "planar_lifts": 1024,
+      "finite_grid": 17
+    }
+  ],
+  "template_words": 260,
+  "template_controls": [
+    {
+      "clock": 23,
+      "input_words": 65,
+      "decks": 74,
+      "zero_template_blank_pieces": 72,
+      "zero_template_nonzero_deck_pieces": 100,
+      "nonzero_template_pieces": 82,
+      "positive_coverage_bound": 34,
+      "maxP": 7
+    },
+    {
+      "clock": 54,
+      "input_words": 65,
+      "decks": 120,
+      "zero_template_blank_pieces": 56,
+      "zero_template_nonzero_deck_pieces": 168,
+      "nonzero_template_pieces": 120,
+      "positive_coverage_bound": 48,
+      "maxP": 7
+    },
+    {
+      "clock": 93,
+      "input_words": 65,
+      "decks": 84,
+      "zero_template_blank_pieces": 48,
+      "zero_template_nonzero_deck_pieces": 116,
+      "nonzero_template_pieces": 134,
+      "positive_coverage_bound": 50,
+      "maxP": 7
+    },
+    {
+      "clock": 207,
+      "input_words": 65,
+      "decks": 70,
+      "zero_template_blank_pieces": 43,
+      "zero_template_nonzero_deck_pieces": 101,
+      "nonzero_template_pieces": 98,
+      "positive_coverage_bound": 34,
+      "maxP": 7
+    }
+  ]
+}
