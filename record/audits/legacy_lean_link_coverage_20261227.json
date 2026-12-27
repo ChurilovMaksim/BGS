@@ -1,14 +1,14 @@
 {
   "schema": "bgs-legacy-lean-link-coverage-v1",
   "scope": "All registered Lean source links for current historical audit IDs, checked against actual local import closure of exact-head default Bgs build. Compilation of a linked module does not establish equivalence to or proof of whole registry claim. Pending/open or finite guards are not promoted by compilation.",
-  "tested_head": "a3d88d0f922d3db387233d90f424f97c266fb0ab",
-  "workflow_run": 52074420941,
-  "job_id": 161016507404,
+  "tested_head": "3e2416de29dc6d033de3932df2ea072b3ad62bd9",
+  "workflow_run": 52081135578,
+  "job_id": 161038403676,
   "build_status": "success",
   "reviewed_claims": 1611,
   "linked_claims": 596,
-  "compiled_linked_claims": 572,
-  "compiled_links": 705,
+  "compiled_linked_claims": 586,
+  "compiled_links": 722,
   "all_links": 741,
   "rows": [
     {
@@ -877,7 +877,8 @@
     {
       "id": "BGS-TRACE-1377",
       "file": "formalization/Bgs/LegacyHammingDomain.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "caa2fedd5dfcc0d155de8a91dbcfae332629aebb7c63deca1ad8aaaf7b60fb5d"
     },
     {
       "id": "BGS-TRACE-140",
@@ -888,7 +889,8 @@
     {
       "id": "BGS-TRACE-1406",
       "file": "formalization/Bgs/LegacyCriticalSquarefree.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "bd3b8923ac44c5c9c66a73cd8e73904cd20d39a86eb3c0e095144ec85f7de440"
     },
     {
       "id": "BGS-TRACE-141",
@@ -1600,7 +1602,8 @@
     {
       "id": "BGS-TRACE-1526",
       "file": "formalization/Bgs/NativeContourDiameterFinite.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "597df124302e4491bf89f13d1321e8a8dd7c9588b798f8c2b7abb7903601aa1c"
     },
     {
       "id": "BGS-TRACE-1527",
@@ -1615,22 +1618,26 @@
     {
       "id": "BGS-TRACE-1528",
       "file": "formalization/Bgs/NativeTerminalFinite.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "40797375b92c663385cc51049f939c11307952bf241e78733c662092a3051037"
     },
     {
       "id": "BGS-TRACE-1528",
       "file": "formalization/Bgs/LogTrackBareFinite.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "773d94158572c2d48a921c41ce8b71ccac6c3cb77b3813daaf431c6dcbd7baca"
     },
     {
       "id": "BGS-TRACE-1529",
       "file": "formalization/Bgs/NativeContourDiameterFinite.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "597df124302e4491bf89f13d1321e8a8dd7c9588b798f8c2b7abb7903601aa1c"
     },
     {
       "id": "BGS-TRACE-1529",
       "file": "formalization/Bgs/PrimePowerMonodromyFinite.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "3f5a1f9c7a2330da980306cba6b8a60622ab295aca1a8a432e870111c03b1e48"
     },
     {
       "id": "BGS-TRACE-153",
@@ -1646,7 +1653,8 @@
     {
       "id": "BGS-TRACE-1531",
       "file": "formalization/Bgs/FarContourFinite.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "cc93446597433873ce595990de8ecfc3075ebef47f3bf499def7e5591fa97e58"
     },
     {
       "id": "BGS-TRACE-1533",
@@ -1661,7 +1669,8 @@
     {
       "id": "BGS-TRACE-1533",
       "file": "formalization/Bgs/FarContourFinite.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "cc93446597433873ce595990de8ecfc3075ebef47f3bf499def7e5591fa97e58"
     },
     {
       "id": "BGS-TRACE-1534",
@@ -1671,7 +1680,8 @@
     {
       "id": "BGS-TRACE-1534",
       "file": "formalization/Bgs/NativeTerminalFinite.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "40797375b92c663385cc51049f939c11307952bf241e78733c662092a3051037"
     },
     {
       "id": "BGS-TRACE-1535",
@@ -1681,7 +1691,8 @@
     {
       "id": "BGS-TRACE-1535",
       "file": "formalization/Bgs/MixedFejerStochasticFinite.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "9116e6d2a04fa706c8ac8851e4d96b810805646d4e3e264c488742c9509c5986"
     },
     {
       "id": "BGS-TRACE-1536",
@@ -1691,7 +1702,8 @@
     {
       "id": "BGS-TRACE-1536",
       "file": "formalization/Bgs/NativeContourDiameterFinite.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "597df124302e4491bf89f13d1321e8a8dd7c9588b798f8c2b7abb7903601aa1c"
     },
     {
       "id": "BGS-TRACE-1537",
@@ -1706,7 +1718,8 @@
     {
       "id": "BGS-TRACE-1538",
       "file": "formalization/Bgs/MixedFejerStochasticFinite.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "9116e6d2a04fa706c8ac8851e4d96b810805646d4e3e264c488742c9509c5986"
     },
     {
       "id": "BGS-TRACE-1539",
@@ -2082,7 +2095,8 @@
     {
       "id": "BGS-TRACE-223",
       "file": "formalization/Bgs/LegacyCertificateArithmetic.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "416c8260e0d126ce574faa2d69bbca5796a11ac77d7257d5c8d7029ade5055a2"
     },
     {
       "id": "BGS-TRACE-224",
@@ -2609,7 +2623,8 @@
     {
       "id": "BGS-TRACE-340",
       "file": "formalization/Bgs/LegacyCertificateArithmetic.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "416c8260e0d126ce574faa2d69bbca5796a11ac77d7257d5c8d7029ade5055a2"
     },
     {
       "id": "BGS-TRACE-342",
@@ -3628,7 +3643,8 @@
     {
       "id": "BGS-TRACE-641",
       "file": "formalization/Bgs/LegacyPhysicalMaskArithmetic.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "22e01e4fb5cb8b3bc5ab938cbe56bf28836eb7792c4ec82164b5feffbc324ad9"
     },
     {
       "id": "BGS-TRACE-651",
@@ -3651,7 +3667,8 @@
     {
       "id": "BGS-TRACE-658",
       "file": "formalization/Bgs/LegacyPhysicalMaskArithmetic.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "22e01e4fb5cb8b3bc5ab938cbe56bf28836eb7792c4ec82164b5feffbc324ad9"
     },
     {
       "id": "BGS-TRACE-661",
