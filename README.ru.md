@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1907 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1992.**
-Доказано в заявленном объёме: 1836; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1912 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1997.**
+Доказано в заявленном объёме: 1841; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1997](mathematics/fixed-map/native_arithmetic_signed_incidence_staggered_raw_congruence_calendar_deletion.md) | Actual arithmetic signed incidence staggered raw congruence calendar deletion | proved |
+| [BGS-TRACE-1996](mathematics/fixed-map/native_full_polynomial_arithmetic_subgroup_signed_mixed_affine_gap.md) | Actual full polynomial arithmetic subgroup signed mixed affine gap for independent sign classes | proved |
+| [BGS-TRACE-1995](mathematics/fixed-map/native_independent_generator_phase_optimal_linear_factorial_rate.md) | Actual independent generator-phase optimal linear factorial and canonical conditional transport rate | proved |
+| [BGS-TRACE-1994](mathematics/fixed-map/native_bare_summed_cayley_cut_weak_cluster_stability.md) | Actual summed Cayley cut bare weak cluster stability at enlarged vanishing-coupling corridor | proved |
+| [BGS-TRACE-1993](mathematics/fixed-map/general_paired_common_flow_egorov_and_subpolynomial_native_alphabet.md) | General paired common-flow Egorov improved relative-scale error and native subpolynomial phase alphabet | proved |
 | [BGS-TRACE-1992](mathematics/fixed-map/native_bare_all_fixed_local_factorial_window.md) | Actual bare vanishing-coupling all-fixed factorial window and explicit 41-adic cluster process | proved |
 | [BGS-TRACE-1991](mathematics/fixed-map/native_general_cyclotomic_displacement_total_seam_and_exact_nonvanishing.md) | General fixed-order cyclotomic structural displacement total seam and exact retained nonvanishing | proved |
 | [BGS-TRACE-1990](mathematics/fixed-map/native_paired_sine_residual_and_all_polynomial_balanced_subgroup_gap.md) | Actual full balanced and unbalanced affine subgroup gap at every fixed polynomial spacing | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-1984](mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md) | Optimal sharp linear deterministic L^s transport rates for local factorial and global canonical pair statistics | proved |
 | [BGS-TRACE-1983](mathematics/fixed-map/native_broad_difference_plateau_wiener_cost_barrier.md) | Exact broad difference plateau Wiener norm barrier including nonfactorized calendar tensor dual witness | proved |
 | [BGS-TRACE-1982](mathematics/fixed-map/native_stable_polynomial_subgroup_spectator_and_coset_gauge_phase_conditioning.md) | Stable polynomial-index and subsquare-root spectator decoupling with exact compatible gauge phase conditioning | proved |
-| [BGS-TRACE-1981](mathematics/fixed-map/native_subsquare_root_arithmetic_subgroup_endpoint_corollary.md) | Actual arithmetic subgroup affine design up to arbitrary subsquare-root envelope and conditioned gauge bridge | proved |
-| [BGS-TRACE-1980](mathematics/fixed-map/sharp_local_factorial_moment_transport_hierarchy.md) | Sharp deterministic L^s spectral transport hierarchy of common-origin microscopic factorial moments | proved |
-| [BGS-TRACE-1979](mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md) | Actual polynomial-index arithmetic subgroup affine monitor design in prescribed digit cosets | proved |
-| [BGS-TRACE-1978](mathematics/fixed-map/native_quantitative_logarithmic_generator_phase_weak_transfer.md) | Explicit logarithmic generator-phase weak transfer from native energy diagonal arc escape | proved |
-| [BGS-TRACE-1977](mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md) | Sharp cubic microscopic crowding moment criterion for canonical stability under RMS eigenphase transport | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

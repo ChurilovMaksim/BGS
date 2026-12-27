@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "47da8ba9be8633ba01bb314994f4a509f6d1198fbb295d1e2fa848854d298eb5",
+  "registry_sha256": "cc48f9eac1ba49ceffdba5db94c923d219e5860a19f7649e632f88fc4fa5d536",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1907,
-    "claim_sources": 1666,
-    "claims_with_prose_locator": 1763,
+    "claims": 1912,
+    "claim_sources": 1671,
+    "claims_with_prose_locator": 1768,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1902,
+    "claims_with_either_locator": 1907,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2281,
+    "maintained_topic_paths": 2286,
     "topic_paths_without_direct_registered_claim": 626
   },
   "claims": [
@@ -81365,6 +81365,211 @@
       ],
       "registered_boundary": "Actual 41-adic bare common-origin limiting cluster process exact Haar 41-adic multiplicity valuation and independent uniform shift, all fixed factorial moments by dominated convergence, explicit void and coincident/separated pair coefficients; actual varying physical coupling with u=N²|t|=N^{o(1)} preserves every fixed local factorial moment (k≥3 also u≤N^η, η<1/k; pair/canonical u=o(N^1/3)). No fixed literal tau or growing-order claim.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1993",
+      "state": "proved",
+      "title": "General paired common-flow Egorov improved relative-scale error and native subpolynomial phase alphabet",
+      "source": "mathematics/fixed-map/general_paired_common_flow_egorov_and_subpolynomial_native_alphabet.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110739
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1989",
+        "BGS-TRACE-1990"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twentysecond_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/carry/general-pair-lean-replay.txt",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/carry/general-pair-replay.txt",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/holonomy/audit_general_paired_common_flow_egorov_and_subpolynomial_native_alphabet.md",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/general/independent_general_paired_common_flow_egorov_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_general_paired_common_flow_egorov.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GeneralPairedCommonFlowFinite.lean"
+      ],
+      "registered_boundary": "General fixed-dimensional paired ordinary Weyl Egorov for arbitrary smooth time-dependent torus Hamiltonian common flows: exact incoming transpose sign, carrier coefficient commutes with arbitrary directional relative translations, Fourier l1 isometry after localized derivative gain, error O(N^-2σ^-2) for common-flow relative cutoffs, no finite-mode or |k|≤Nσ restriction. Native diagonal argument gives existential K=N^{o(1)}→∞ on N=41^n with full fixed-order conditioned actual gauge trace moments, no rate or fixed alphabet.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1994",
+      "state": "proved",
+      "title": "Actual summed Cayley cut bare weak cluster stability at enlarged vanishing-coupling corridor",
+      "source": "mathematics/fixed-map/native_bare_summed_cayley_cut_weak_cluster_stability.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110804
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1973",
+        "BGS-TRACE-1977",
+        "BGS-TRACE-1980",
+        "BGS-TRACE-1992"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twentysecond_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/spectral/native_bare_summed_cayley_cut_weak_cluster_lean_replay.txt",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/spectral/native_bare_summed_cayley_cut_weak_cluster_replay.txt",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/holonomy/audit_native_bare_summed_cayley_cut_weak_cluster_stability.md",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/general/independent_native_bare_summed_cayley_cut_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_bare_summed_cayley_cut_weak_cluster_stability.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBareSummedCayleyCutWeakClusterFinite.lean"
+      ],
+      "registered_boundary": "Actual 41-adic bare gap-binned generator HS mass from exact finite Weyl orbit lag support, true Cayley pencil monotone half-open spectral crossing counts including cut nullities, summed cut inertia bound and uniform origin weak coupling. Actual bare cluster process stable weakly for u=N²|t|=o(sqrt N/log N); no canonical or factorial moment transfer in enlarged range and no fixed literal coupling claim.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1995",
+      "state": "proved",
+      "title": "Actual independent generator-phase optimal linear factorial and canonical conditional transport rate",
+      "source": "mathematics/fixed-map/native_independent_generator_phase_optimal_linear_factorial_rate.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110848
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1977",
+        "BGS-TRACE-1978",
+        "BGS-TRACE-1980",
+        "BGS-TRACE-1984",
+        "BGS-TRACE-1987"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twentysecond_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/holonomy/native_independent_generator_phase_optimal_linear_factorial_rate_lean.txt",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/holonomy/native_independent_generator_phase_optimal_linear_factorial_rate_python.txt",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/general/independent_phase_optimal_linear_dedicated_controls_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_independent_generator_phase_optimal_linear_factorial_rate.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeIndependentGeneratorPhaseOptimalLinearFactorialRateFinite.lean"
+      ],
+      "registered_boundary": "Actual native iid bounded generator-diagonal phase all-fixed L^s displacement bound combined with sharp optimal linear product-measure transport gives expected absolute local order-k factorial and global canonical pair difference O(b/sqrt L+b² L/N), conditional on averaged source p>k or p>2 respectively; arbitrary correlations of source spectrum with noise permitted. No actual occupancy upper or universal limit proved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1996",
+      "state": "proved",
+      "title": "Actual full polynomial arithmetic subgroup signed mixed affine gap for independent sign classes",
+      "source": "mathematics/fixed-map/native_full_polynomial_arithmetic_subgroup_signed_mixed_affine_gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110866
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1964",
+        "BGS-TRACE-1975",
+        "BGS-TRACE-1988",
+        "BGS-TRACE-1989",
+        "BGS-TRACE-1990"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twentysecond_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/handoff/polynomial-signed-replay.txt",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/handoff/polynomial-signed-lean-replay.txt",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/root/independent_signed_mixed_and_raw_congruence_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_polynomial_arithmetic_subgroup_signed_mixed_affine_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PolynomialSpacingSignedMixedAffineFinite.lean"
+      ],
+      "registered_boundary": "Actual arithmetic h≤N^β every fixed β<1, mixed ± signs with independently balanced classes, exact signed iterated right-generator echo and pair Haar covariance, stable signed low Weyl grid and same-sign squeezed paired Egorov, independent-shore shear words. Uniform strict gap for sign-imbalanced class; log² gap off sign-preserving permutations and exact traceless derangement invariants, arbitrary projective spectator. No unrestricted mask or deterministic pin.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1997",
+      "state": "proved",
+      "title": "Actual arithmetic signed incidence staggered raw congruence calendar deletion",
+      "source": "mathematics/fixed-map/native_arithmetic_signed_incidence_staggered_raw_congruence_calendar_deletion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110916
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1911",
+        "BGS-TRACE-1923",
+        "BGS-TRACE-1948",
+        "BGS-TRACE-1955",
+        "BGS-TRACE-1960",
+        "BGS-TRACE-1964",
+        "BGS-TRACE-1965",
+        "BGS-TRACE-1966",
+        "BGS-TRACE-1971",
+        "BGS-TRACE-1979",
+        "BGS-TRACE-1990",
+        "BGS-TRACE-1996"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twentysecond_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/handoff/raw-congruence-replay.txt",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/handoff/raw-congruence-lean-replay.txt",
+        "evidence/research/hilbert_twentysecond_wave_20261228/originals/twentysecond-packet/root/independent_signed_mixed_and_raw_congruence_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_arithmetic_signed_incidence_staggered_raw_congruence_calendar_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ArithmeticSignedIncidenceRawCongruenceFinite.lean"
+      ],
+      "registered_boundary": "Actual deterministic original sign-distinct nonzero macroscopic raw trace, arbitrary signed 0±1 congruence rows with per-witness varying K=N/h, h≤N^β fixed β<1, staggered direct soft window gap and exact invariant atom rotations. Full-mod-N whole-record zero or ± equality inclusion-exclusion via h=1 rows; conflicting coarser residues exact. Broad arithmetic congruence Hamming-ball deletion of total signed coherent mass O(1/N) canonical (or stronger if no rotation), one row covers h^d original exact calendars without termwise summation. No arbitrary contiguous broad union or full signed unmarked pin.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -83756,6 +83961,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/general_paired_common_flow_egorov_and_subpolynomial_native_alphabet.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1993"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/general_prime_tower_full_pair_comb.md",
       "topics": [
         "fixed-map"
@@ -86141,6 +86355,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_arithmetic_signed_incidence_staggered_raw_congruence_calendar_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1997"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_asynchronous_subset_monitor_window_gap.md",
       "topics": [
         "fixed-map"
@@ -86273,6 +86496,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1330"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_bare_summed_cayley_cut_weak_cluster_stability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1994"
       ]
     },
     {
@@ -87961,6 +88193,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_full_polynomial_arithmetic_subgroup_signed_mixed_affine_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1996"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_full_prefix_sparse_and_dense_sphere_cancellation.md",
       "topics": [
         "fixed-map"
@@ -88612,6 +88853,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1987"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_independent_generator_phase_optimal_linear_factorial_rate.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1995"
       ]
     },
     {
