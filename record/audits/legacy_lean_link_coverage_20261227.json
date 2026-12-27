@@ -5,11 +5,11 @@
   "workflow_run": 52066833698,
   "job_id": 160997969549,
   "build_status": "success",
-  "reviewed_claims": 1208,
-  "linked_claims": 509,
-  "compiled_linked_claims": 509,
-  "compiled_links": 596,
-  "all_links": 596,
+  "reviewed_claims": 1313,
+  "linked_claims": 515,
+  "compiled_linked_claims": 513,
+  "compiled_links": 601,
+  "all_links": 603,
   "rows": [
     {
       "id": "BGS-CAYLEY-001",
@@ -350,8 +350,7 @@
     {
       "id": "BGS-FORMAL-001",
       "file": "formalization/Bgs.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "9f23be2feff392d074e9cf1a9f6d6f1cc0e385e02c85fec128e6bd353073ae5f"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-FORMAL-002",
@@ -702,6 +701,11 @@
       "tested_source_sha256": "c67ea8d7cd2a9c648efb363bc77c39e5137278d49c8ed1b4e0f01adebadbc4d3"
     },
     {
+      "id": "BGS-TRACE-1165",
+      "file": "formalization/Bgs/LegacyBispectrumWeightedCharacter.lean",
+      "status": "REVALIDATION_NEEDED"
+    },
+    {
       "id": "BGS-TRACE-117",
       "file": "formalization/Bgs/KickBlindRational.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
@@ -744,10 +748,46 @@
       "tested_source_sha256": "c4d113b4c0c4dae3fa5713501cdc016b8dba045a4324c56e2d7bff97d618b126"
     },
     {
+      "id": "BGS-TRACE-1234",
+      "file": "formalization/Bgs/NativeTowerChargeCarry.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "f85995396b0740122dbf112c7a4409771a67b62475086fdab3373e66e9085ede"
+    },
+    {
       "id": "BGS-TRACE-124",
       "file": "formalization/Bgs/OddModulusRational.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
       "tested_source_sha256": "541e253a9738bf1a874a1ea726763a2c19392383658d9a9717ff3dc5203ff60c"
+    },
+    {
+      "id": "BGS-TRACE-1240",
+      "file": "formalization/Bgs/NativePellAuxiliaryLifting.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "259c6e14466be4e85538063e7ca3071ce46ac5a85af09b023e3080f67778edba"
+    },
+    {
+      "id": "BGS-TRACE-1241",
+      "file": "formalization/Bgs/NativeTrianglePrimaryRigidity.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "3f370851752e24fd6398e40073479cc7d59d872ecfd0cc88484f6e351ac73c70"
+    },
+    {
+      "id": "BGS-TRACE-1241",
+      "file": "formalization/Bgs/NativeSevenReflectionReduction.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "30260c02f3ace986c8d9d588efd2cf78626deb612d5475026b54720e80e68a85"
+    },
+    {
+      "id": "BGS-TRACE-1248",
+      "file": "formalization/Bgs/NativeSevenReflectionReduction.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "30260c02f3ace986c8d9d588efd2cf78626deb612d5475026b54720e80e68a85"
+    },
+    {
+      "id": "BGS-TRACE-1249",
+      "file": "formalization/Bgs/NativeUniqueDeckRelift.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "ff39c2edc43ff4c354d6f92b86b5e6a9496643d792112d1db319cc93513c24f1"
     },
     {
       "id": "BGS-TRACE-125",

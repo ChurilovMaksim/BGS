@@ -187,7 +187,7 @@ The dilation weight ratio obeys
  \sum_u |G_N(l+u,l)|\,\frac{Q(l+u)}{Q(l)}
                  \le 600|l|_*.
 \]
-Indeed \(2N|\sin(\pi\omega/N)|\le2\pi|\omega|\) and \(|\omega(u,l)|\le14|l|_*\). Along r jumps the intermediate norms are ≤\(|l|_*+9j\) at step j. Hence the sum of absolute weighted full Dyson coefficients in the kick column l is at most
+Indeed \(2N|\sin(\pi\omega/N)|\le2\pi|\omega|\) and \(|\omega(u,l)|\le14|l|_*\), using the actual anisotropic kick support \(|u_q|\le9, |u_p|\le1\). Along r jumps the intermediate norms are ≤\(|l|_*+9j\) at step j. Hence the sum of absolute weighted full Dyson coefficients in the kick column l is at most
 \[
  \sum_{r\ge0}\frac{(600|\tau|)^r}{r!}
                       \prod_{j=0}^{r-1}(|l|_*+9j)

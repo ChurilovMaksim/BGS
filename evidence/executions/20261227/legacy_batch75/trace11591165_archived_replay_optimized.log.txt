@@ -1,0 +1,22 @@
+=== replay_optimal_canonical_mass_threshold ===
+PASS: exact quadratic-field factorization, SOS, 12 nonnegative Fourier coefficients; beta* = (2+sqrt(3))/8
+exit=0
+=== replay_fixed_nonlinear_odd_skew ===
+q=7; cycles={1: 1, 8: 6}; T=8; V=96274816/5764801
+q=49; cycles={1: 1, 8: 6, 56: 42}; T=56; V=3804324611321600/33232930569601
+q=343; cycles={1: 1, 8: 6, 56: 42, 392: 294}; T=392; V=153714297935857937241216/191581231380566414401
+PASS: exact inversion of all finite cycles and full clock traces; V_N/q -> 400/171
+exit=0
+=== replay_native_half_pell_root ===
+PASS: 16 exact Hensel half-root levels, compatible digits and primitive offdiagonal residues
+exit=0
+=== replay_native_dense_free_kicks ===
+PASS: 15 lower-rung levels, Frobenius progression, consecutive-cost and sparse double-bracket identities
+exit=0
+=== replay_noncommuting_parity_orbits ===
+q=7; T=8; single signed pair (0, 1, 1, 1, 4)
+q=49; T=56; single signed pair (0, 1, 1, 1, 4)
+q=343; T=392; single signed pair (0, 1, 1, 1, 4)
+q=2401; T=2744; single signed pair (0, 1, 1, 1, 4)
+PASS: unique nonzero commutator coefficient on four full odd-prime orbit towers
+exit=0

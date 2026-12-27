@@ -206,3 +206,21 @@ Recorded here so that future receipts are not misread:
   at the runner's 360 s budget; their receipts must carry the
   declared budget and the observed seconds, and a timeout is a
   `timeout`, never a pass.
+
+### Replaying historical independent audits
+
+The audit receipt identifies the reviewed claim, analytic disposition,
+scope, source audit and executable finite control separately. Run
+`python computations/verification/legacy_audit_coverage.py` to inspect
+coverage, changed direct-source hashes and claim-contract differences.
+Run `python computations/verification/legacy_lean_link_coverage.py` to
+inspect byte-identical compiled constituent links, not whole-proof status.
+
+To reproduce a finite check by claim, use e.g.
+`python computations/verification/legacy_receipt_replay.py --claim BGS-TRACE-1165`.
+Use `--batch 75 --list` to inspect the scripts in a batch, or remove
+`--list` to execute them. The runner deduplicates script paths, records
+source and output SHA-256 hashes, exit code and elapsed time; it does
+not modify proof receipts automatically. Running every script requires
+the explicit `--all` selector. A successful finite run must not be
+confused with proof verification or a compiled Lean result.
