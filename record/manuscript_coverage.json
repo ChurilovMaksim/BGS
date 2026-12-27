@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "23a875b4fe74f7e3b7430b987b2993f7e4cb861a5c1bdf1ddb2907f474e6810b",
+  "registry_sha256": "348c329611392c2e4e04792a2cab3281ec91d470ca8d2e74706336e38372c7a0",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1839,
-    "claim_sources": 1598,
-    "claims_with_prose_locator": 1695,
+    "claims": 1846,
+    "claim_sources": 1605,
+    "claims_with_prose_locator": 1702,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1834,
+    "claims_with_either_locator": 1841,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2199,
-    "topic_paths_without_direct_registered_claim": 612
+    "maintained_topic_paths": 2209,
+    "topic_paths_without_direct_registered_claim": 615
   },
   "claims": [
     {
@@ -78508,6 +78508,307 @@
       ],
       "registered_boundary": "Uniform families of generator permutations with tight empirical N-scale energy displacement (including bounded cyclic rank shifts in sorted energy labels). Independently varying successive same-orientation actual graph pair two-step norm gap under the uniform tightness condition via area marginals and approximate opposite invariance; static exterior transfer and marked microscopic relabeling with free seams. No arbitrary permutation or full unmarked trace conclusion.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1925",
+      "state": "proved",
+      "title": "Native static singleton-containing endpoint transfers, hard relinks and soft-switch obstructions",
+      "source": "mathematics/fixed-map/native_static_singleton_partition_transfer_and_soft_switch_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106044
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1363",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1452",
+        "BGS-TRACE-1918",
+        "BGS-TRACE-1923",
+        "BGS-TRACE-1924"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eleventh_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/root/audit_native_static_singleton_partition_transfer_and_soft_switch_obstruction.md",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/carry/replay.txt",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/carry/lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_static_singleton_endpoint_transfer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticSingletonTransferFinite.lean"
+      ],
+      "registered_boundary": "Actual static scattering endpoint slice correction O(sqrt(p_N)), mixed free-S/touched-D transfer for arbitrary singleton-containing partition pairs. Hard overlapping unequal collision classes suppressed and persistent higher/same-sign classes contract; exact signed selected unions. Native soft births/deaths from disjoint singleton sectors have near-unit norm, so not an unmarked trace bound.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1926",
+      "state": "proved",
+      "title": "Entropy-free exact static relink-bit deletion and all-distinct monitored rank obstruction",
+      "source": "mathematics/fixed-map/native_static_entropy_free_relink_bit_union.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106121
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106183
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1452",
+        "BGS-TRACE-1911",
+        "BGS-TRACE-1923",
+        "BGS-TRACE-1925"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eleventh_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/spectral/static_entropy_free_rank_replay.txt",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/root/independent_entropy_free_rank_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_static_entropy_free_and_rank.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticEntropyFreeRankFinite.lean"
+      ],
+      "registered_boundary": "Exact complete partition resolution groups hard relink bit operator, sums hidden benign singleton changes without Bell-count cost; high relink union and disjoint log-window same-sign persistence deletion. Actual all-distinct birth/death near-unit bulk singular ranks and exact Heisenberg-fraction all-distinct intersection dimension, no uniform norm decay. Signed scalar trace still open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1927",
+      "state": "proved",
+      "title": "Actual protected transpose Wick sector and Poisson collision calendars",
+      "source": "mathematics/fixed-map/native_static_transpose_wick_poisson_calendar.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106224
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1452",
+        "BGS-TRACE-1918",
+        "BGS-TRACE-1923"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eleventh_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/general/independent_static_transpose_wick_poisson_audit.md",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/coherent/static_transpose_wick_poisson_replay.txt",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/coherent/static_transpose_wick_poisson_lean_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_static_transpose_wick_poisson.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StaticTransposeWickPoissonFinite.lean"
+      ],
+      "registered_boundary": "Actual positive complete-transpose paired static replicas: weak score tends 1, exact distinct collision-free factor exp(−2q(q−1)m/N), independent Poisson endpoint collision counts in total variation and isolated switches, weak pairing union Wick constant. Not general balanced cycles, signed all-singleton or full BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1928",
+      "state": "proved",
+      "title": "Every fixed balanced static permutation calendar survives with real near-unit pole and signed Poisson counts",
+      "source": "mathematics/fixed-map/native_every_balanced_static_calendar_survival.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106298
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1363",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1452",
+        "BGS-TRACE-1918",
+        "BGS-TRACE-1923",
+        "BGS-TRACE-1927"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eleventh_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/general/every_balanced_static_calendar_replay.txt",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/general/every_balanced_static_calendar_lean_replay.txt",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/spectral/independent_balanced_survival_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_every_balanced_static_calendar.py",
+        "computations/verification/check_balanced_survival_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EveryBalancedStaticCalendarFinite.lean"
+      ],
+      "registered_boundary": "All fixed derangement balanced permutation cycles of actual S0 have a unique simple real pole λ≥1−C/N, positive Heisenberg constant-calendar signed survival, finite Green-Kubo loss formula and uniform complex PGF yielding coefficientwise signed rare collision counts, exact-distinct/weak factor. No signed TV for this core, no true scalar fixed-pin mean.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1929",
+      "state": "proved",
+      "title": "Actual collective exact total-hop near-loss semiclassical multiset pairing support at every fixed order",
+      "source": "mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106368
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106405
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106464
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1907",
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1917",
+        "BGS-TRACE-1922"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eleventh_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/holonomy/audit_native_collective_all_fixed_order_pair_support.md",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/root/audit_native_collective_total_hop_semiclassical_pair_support.md",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/handoff/all-fixed-order-pair-support-replay.txt",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/handoff/all-fixed-order-pair-support-lean-replay.txt",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/holonomy/pair_support_replay_stdout.json",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/holonomy/pair_support_lean_stdout.txt",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/handoff/invariant-pair-decomposition-replay.txt",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/handoff/invariant-pair-decomposition-lean-replay.txt",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/root/independent_invariant_charge_variance_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_collective_all_fixed_order_pair_support.py",
+        "computations/verification/verify_native_collective_total_hop_semiclassical_pair_support.py",
+        "computations/verification/verify_native_invariant_pair_decomposition.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCollectiveAllFixedOrderPairSupportFinite.lean",
+        "formalization/Bgs/NativeCollectiveTotalHopPairSupportFinite.lean",
+        "formalization/Bgs/NativeInvariantPairDecompositionFinite.lean"
+      ],
+      "registered_boundary": "Actual arbitrary fixed-r collective exact-hop near-loss (including Schur mixtures) physical semiclassical measures supported on equal outgoing/incoming multisets by diagonal pair law and charge variance; explicit four-endpoint Lie interpolation alternative, exact classical invariant pair decomposition and variance identity. No quantitative shrinking tube or uniform quantum larger-monitor gap, broad aperture or unmarked BGS conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1930",
+      "state": "proved",
+      "title": "Actual one-copy chronological transpose folds, antipodal surviving seam law and long half-turn union",
+      "source": "mathematics/fixed-map/native_static_chronological_transpose_fold.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106488
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1452",
+        "BGS-TRACE-1911",
+        "BGS-TRACE-1923",
+        "BGS-TRACE-1927"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eleventh_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/root/independent_chronological_transpose_fold_review.md",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/coherent/static_chronological_transpose_fold_replay.txt",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/coherent/static_chronological_transpose_fold_lean_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_static_chronological_transpose_fold.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StaticChronologicalTransposeFoldFinite.lean"
+      ],
+      "registered_boundary": "Actual one-copy static chronological complete-transpose matching with arbitrary deterministic seams: non-antipodal suppressed, unique antipodal surviving factor exact normalized seam-difference traces. Marked PGF and long half-turn qualifying run union with exact overlaps, O(1) per clock and O(1/N) after canonical normalization. No unmarked trace or full pedestal conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1931",
+      "state": "proved",
+      "title": "Actual collective total-hop complementary logarithmic norm gap and positive same-record trace",
+      "source": "mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106552
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1812",
+        "BGS-TRACE-1907",
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1917",
+        "BGS-TRACE-1922",
+        "BGS-TRACE-1929"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eleventh_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/root/independent_collective_log_drift_review.md",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/holonomy/logarithmic_drift_replay_stdout.json",
+        "evidence/research/hilbert_eleventh_wave_20261228/originals/eleventh-wave/holonomy/logarithmic_drift_lean_stdout.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_collective_total_hop_logarithmic_distance_drift.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCollectiveTotalHopLogarithmicDriftFinite.lean"
+      ],
+      "registered_boundary": "Actual exact collective total-hop two-copy monitor on reducing complement of I and Swap has uniform two-step norm ≤1−c/log²N at all sufficiently large odd N. Finite native shear-log drift, scaled Fourier/Egorov and Gaussian Husimi lower-cap control plus independently proved pairing support. Positive same-record trace tends to 2 at Heisenberg scale. No broad total aperture, unmarked signed trace or BGS result.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -83562,6 +83863,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1929"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_collective_compactness_regular_energy_transitions.md",
       "topics": [
         "fixed-map"
@@ -83596,6 +83906,22 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1922"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1931"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_collective_total_hop_semiclassical_pair_support.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md",
@@ -84251,6 +84577,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1411"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_every_balanced_static_calendar_survival.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1928"
       ]
     },
     {
@@ -85534,6 +85869,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1034"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_invariant_pair_decomposition_charge_variance.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_joining_echo_spectral_disk.md",
@@ -87288,6 +87630,31 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_static_all_distinct_birth_death_rank_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_static_chronological_transpose_fold.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1930"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_static_entropy_free_relink_bit_union.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1926"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_static_exterior_same_label_pair_gap.md",
       "topics": [
         "fixed-map"
@@ -87324,12 +87691,30 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_static_singleton_partition_transfer_and_soft_switch_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1925"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_static_spectral_pair_gram_all_label_log_atom_exclusion.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1506"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_static_transpose_wick_poisson_calendar.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1927"
       ]
     },
     {

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2199 maintained proof notes; 10 topic views; 1839 core claim IDs.**
+**2209 maintained proof notes; 10 topic views; 1846 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1768 |
+| proved | 1775 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1997 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2007 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -595,10 +595,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A coherent magnetic deck factor for the physical compatible returns](../mathematics/fixed-map/native_coherent_magnetic_deck_factor_finite_floor.md) | `BGS-TRACE-1609` (proved) |
 | [Actual coherent near-gap compression and weak-mark rank saving](../mathematics/fixed-map/native_coherent_near_gap_aperture_compression_weak_mark_rank.md) | `BGS-TRACE-1336` (proved) |
 | [Coherent polynomial kick harmonic sandwiches and all-length phase-conditioned boundary budget](../mathematics/fixed-map/native_coherent_polynomial_kick_harmonic_sandwich_and_boundary_budget.md) | `BGS-TRACE-1455` (proved) |
+| [Actual collective exact-hop near-loss: all fixed-order physical multiset pairing support by pairwise invariant law](../mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md) | `BGS-TRACE-1929` (proved) |
 | [Collective compactness of native kick-energy transitions and regular-slab spectral diffusion](../mathematics/fixed-map/native_collective_compactness_regular_energy_transitions.md) | `BGS-TRACE-1447` (proved) |
 | [Collective actual marked-word dephasing and local-edit obstruction](../mathematics/fixed-map/native_collective_marked_word_dephasing_local_edit_obstruction.md) | `BGS-TRACE-1480` (proved) |
 | [Collective total-hop monitor: a classical two-point gap and quantitative quantum near-survivor delocalization in both swap charts](../mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md) | `BGS-TRACE-1917` (proved) |
 | [Quadratic near-peripheral rank and two-chart spectral-mass exclusion for the collective total-hop transfer](../mathematics/fixed-map/native_collective_total_hop_high_high_trace_rank.md) | `BGS-TRACE-1922` (proved) |
+| [Full collective total-hop norm gap by logarithmic pairing-distance drift](../mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md) | `BGS-TRACE-1931` (proved) |
+| [Actual total-hop near-survivors: four-endpoint semiclassical measures are supported on the two permutation diagonals](../mathematics/fixed-map/native_collective_total_hop_semiclassical_pair_support.md) | Consult proof and full ledger |
 | [Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing](../mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | `BGS-TRACE-1293` (proved) |
 | [Complete critical modular innovation mark removal by kick caustics and invariant joining geometry](../mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) | `BGS-TRACE-1344` (proved) |
 | [Complete matched and cyclic-near itinerary sectors in the squared canonical statistic](../mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md) | `BGS-TRACE-1321` (proved) |
@@ -674,6 +677,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A three-step \(N^{-4}\) native equal-offset norm gap from the backward clock and position odd modes](../mathematics/fixed-map/native_equal_offset_three_clock_position_gap.md) | Consult proof and full ledger |
 | [Exponential equal-edge Eulerian rewirings and forced internal coherent compensation](../mathematics/fixed-map/native_eulerian_equal_edge_exponential_forced_coherent_compensation.md) | `BGS-TRACE-1391` (proved) |
 | [Eulerian graph contractions and common-mask free principal compressions](../mathematics/fixed-map/native_eulerian_graph_contraction_same_mask_free_projection_principal_minors.md) | `BGS-TRACE-1411` (proved) |
+| [Native survival poles for every balanced static permutation: longer cycles and signed rare-collision correction](../mathematics/fixed-map/native_every_balanced_static_calendar_survival.md) | `BGS-TRACE-1928` (proved) |
 | [Relative L² flatness of the actual complete split displacement marginal at every fixed nonzero clock](../mathematics/fixed-map/native_every_fixed_clock_displacement_l2_flatness.md) | `BGS-TRACE-1198` (proved) |
 | [Exactly balanced adaptive area-period masks for actual native three-source partners](../mathematics/fixed-map/native_exact_adaptive_area_mask_cancellation.md) | `BGS-TRACE-1583` (proved) |
 | [Exact averaged chord determinant and sharpened near-extensive native compensation rate](../mathematics/fixed-map/native_exact_averaged_chord_determinant_compensation_rate.md) | `BGS-TRACE-1397` (proved) |
@@ -818,6 +822,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Integral chord determinant and dense once-counted fixed-system signed cancellation](../mathematics/fixed-map/native_integer_chord_determinant_dense_fixed_system_compensation.md) | `BGS-TRACE-1396` (proved) |
 | [Integer multiclock separation and absence of central reflection](../mathematics/fixed-map/native_integer_multiclock_profile_and_no_reflection.md) | `BGS-TRACE-1300` (proved) |
 | [Internally unique Weyl dictionaries and exact signed Gram structure of the original no-common-word complement](../mathematics/fixed-map/native_internal_unique_dictionary_complement_gram.md) | `BGS-TRACE-1034` (proved) |
+| [Actual collective invariant law: exact collision-charge variance identity](../mathematics/fixed-map/native_invariant_pair_decomposition_charge_variance.md) | Consult proof and full ledger |
 | [Phase-profile spectral disk and a finite echo witness](../mathematics/fixed-map/native_joining_echo_spectral_disk.md) | `BGS-TRACE-1074` (proved) |
 | [Generic joint-energy Poisson bracket separation and quantum exceptional operator-norm excision](../mathematics/fixed-map/native_joint_energy_poisson_bracket_separation_and_quantum_norm_excision.md) | `BGS-TRACE-1361` (proved) |
 | [Native relative-field Floquet phase obstruction and exact joint late-time Haar law](../mathematics/fixed-map/native_joint_floquet_kick_phase_independence.md) | `BGS-TRACE-1163` (proved) |
@@ -1014,11 +1019,16 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform native split-basis entries and complete sparse state-path deletion](../mathematics/fixed-map/native_split_uniform_entry_sparse_path_removal.md) | `BGS-TRACE-1168` (proved) |
 | [Actual squeezed stopped packet localization and global positive near-vector support](../mathematics/fixed-map/native_squeezed_actual_stopped_packet_and_global_neareigenvector_support.md) | `BGS-TRACE-1430` (proved) |
 | [Stable near-diagonal detector frame and exact unweighted Poisson reconstruction](../mathematics/fixed-map/native_stable_near_diagonal_detector_frame_unweighted_poisson_reconstruction.md) | `BGS-TRACE-1381` (proved) |
+| [Actual native all-distinct birth/death rank obstruction and exact macroscopic survivor subspace](../mathematics/fixed-map/native_static_all_distinct_birth_death_rank_obstruction.md) | Consult proof and full ledger |
+| [Actual chronological transpose folds with free seams: unique antipodal survivor and long-run union](../mathematics/fixed-map/native_static_chronological_transpose_fold.md) | `BGS-TRACE-1930` (proved) |
+| [Entropy-free coherent union of actual static histories with many true relinks, allowing arbitrary singletons](../mathematics/fixed-map/native_static_entropy_free_relink_bit_union.md) | `BGS-TRACE-1926` (proved) |
 | [Uniform native same-energy-label pair norm gap and repeated static-exterior signed deletion](../mathematics/fixed-map/native_static_exterior_same_label_pair_gap.md) | `BGS-TRACE-1918` (proved) |
 | [Actual static exterior unistochastic uniform mixing and collective compactness](../mathematics/fixed-map/native_static_exterior_unistochastic_mixing.md) | `BGS-TRACE-1452` (proved) |
 | [Actual static signed pair deletion under microscopically energy-tight label permutations](../mathematics/fixed-map/native_static_microscopic_energy_permutation_pair_gap.md) | `BGS-TRACE-1924` (proved) |
 | [Native static-exterior switching gap for every fully collided generator partition and a large signed calendar union](../mathematics/fixed-map/native_static_nonsingleton_partition_calendar_gap.md) | `BGS-TRACE-1923` (proved) |
+| [Endpoint-local static scattering and signed calendar cancellation with arbitrary singleton classes](../mathematics/fixed-map/native_static_singleton_partition_transfer_and_soft_switch_obstruction.md) | `BGS-TRACE-1925` (proved) |
 | [Static spectral pair Gram and uniform logarithmic atom exclusion for every nonzero native Weyl row](../mathematics/fixed-map/native_static_spectral_pair_gram_all_label_log_atom_exclusion.md) | `BGS-TRACE-1506` (proved) |
+| [Actual protected static transpose Wick sector: Poisson collision calendars at Heisenberg clocks](../mathematics/fixed-map/native_static_transpose_wick_poisson_calendar.md) | `BGS-TRACE-1927` (proved) |
 | [Uniform native static gap for time-varying microscopic generator permutation graphs](../mathematics/fixed-map/native_static_varying_microscopic_permutation_gap.md) | Consult proof and full ledger |
 | [Strict Shannon–collision dimension gap and product-marginal typical aperture rank](../mathematics/fixed-map/native_strict_Shannon_collision_gap_and_typical_aperture_rank.md) | Consult proof and full ledger |
 | [Strictly subcubic true broad Green rank by square-root marginal uniformization](../mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md) | `BGS-TRACE-1318` (proved) |
