@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1898 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1983.**
-Доказано в заявленном объёме: 1827; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1902 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1987.**
+Доказано в заявленном объёме: 1831; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1987](mathematics/fixed-map/native_independent_generator_phase_all_order_log_transport.md) | Actual independent generator-phase all-fixed Schatten displacement log transport | proved |
+| [BGS-TRACE-1986](mathematics/fixed-map/native_critical_arithmetic_subgroup_unbalanced_gap_quantum_echo.md) | Critical arithmetic subgroup unbalanced gap from exact translated-kick high-frequency quantum echo | proved |
+| [BGS-TRACE-1985](mathematics/fixed-map/native_antiperiodic_displacement_total_seam_and_exact_nonvanishing.md) | Actual anti-periodic structural displacement subgroup broad total swap seam and retained algebraic nonvanishing | proved |
+| [BGS-TRACE-1984](mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md) | Optimal sharp linear deterministic L^s transport rates for local factorial and global canonical pair statistics | proved |
 | [BGS-TRACE-1983](mathematics/fixed-map/native_broad_difference_plateau_wiener_cost_barrier.md) | Exact broad difference plateau Wiener norm barrier including nonfactorized calendar tensor dual witness | proved |
 | [BGS-TRACE-1982](mathematics/fixed-map/native_stable_polynomial_subgroup_spectator_and_coset_gauge_phase_conditioning.md) | Stable polynomial-index and subsquare-root spectator decoupling with exact compatible gauge phase conditioning | proved |
 | [BGS-TRACE-1981](mathematics/fixed-map/native_subsquare_root_arithmetic_subgroup_endpoint_corollary.md) | Actual arithmetic subgroup affine design up to arbitrary subsquare-root envelope and conditioned gauge bridge | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-1974](mathematics/fixed-map/native_prime_power_unique_center_and_signed_static_difference_seam.md) | Exact 41-adic proper-period unique-center static signed Sym/Alt difference seam | proved |
 | [BGS-TRACE-1973](mathematics/fixed-map/native_bare_super_planck_canonical_stability.md) | Actual 41-adic bare super-Planck canonical stability at polynomially enlarged vanishing coupling | proved |
 | [BGS-TRACE-1972](mathematics/fixed-map/native_proper_period_displacement_exact_cyclic_difference_fold.md) | Actual proper-period W6 displacement subgroup exact cyclic difference fold | proved |
-| [BGS-TRACE-1971](mathematics/fixed-map/native_arbitrary_weighted_soft_marker_nuclear_deletion.md) | Actual arbitrary weighted soft marker nuclear bound and low-defect canonical deletion | proved |
-| [BGS-TRACE-1970](mathematics/fixed-map/native_eigenvector_intensity_overlap_positive_abel_bridge.md) | Exact native eigenvector intensity Gram positive Abel bridge and robust rare-cluster obstruction | proved |
-| [BGS-TRACE-1969](mathematics/fixed-map/native_uniform_complete_displacement_affinity_entropy_and_phase_exceptional_support.md) | Actual uniform complete-displacement affinity entropy floor and exceptional phase support | proved |
-| [BGS-TRACE-1968](mathematics/fixed-map/native_mixed_actual_bare_affine_gap_and_closed_gauge_complex_gaussian.md) | Actual mixed native-bare affine strict gap and full complex Gaussian closed gauge bridge | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

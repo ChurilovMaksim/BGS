@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2271 maintained proof notes; 10 topic views; 1898 core claim IDs.**
+**2275 maintained proof notes; 10 topic views; 1902 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1827 |
+| proved | 1831 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2069 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2073 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -557,6 +557,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Annealed principal minors and a zero-free Eulerian cluster bound](../mathematics/fixed-map/native_annealed_principal_minor_subexponential_via_eulerian_clusters_zero_free.md) | `BGS-TRACE-1412` (proved) |
 | [Uniform annular functional calculus yields exponential pressure-zero dephasing and a linear primitive library](../mathematics/fixed-map/native_annular_calculus_linear_primitive_library.md) | `BGS-TRACE-1478` (proved) |
 | [Quantitative native one-coordinate-phase preparation: annular determinant and full common-Clark-phase Laplace readout](../mathematics/fixed-map/native_annular_clark_probe.md) | `BGS-TRACE-1896` (proved) |
+| [Actual half-clock anti-periodic displacement sector: broad total-monitor seam, primitive reduction, and exact signed nonvanishing](../mathematics/fixed-map/native_antiperiodic_displacement_total_seam_and_exact_nonvanishing.md) | `BGS-TRACE-1985` (proved) |
 | [Actual unweighted half-orbit amplitude deletion under approximate affine symmetry and unknown sparse failures](../mathematics/fixed-map/native_approximate_affine_half_symmetry_sparse_failure_deletion.md) | Consult proof and full ledger |
 | [Arbitrarily low-entropy nonpair native quantum near-modes with exact unitary Choi marginals](../mathematics/fixed-map/native_arbitrarily_low_entropy_exact_Choi_nonpair_obstruction.md) | `BGS-TRACE-1895` (proved) |
 | [Operator-Schmidt delocalization for arbitrary common-charge near invariance](../mathematics/fixed-map/native_arbitrary_common_charge_operator_schmidt_delocalization.md) | `BGS-TRACE-1302` (proved) |
@@ -637,6 +638,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking](../mathematics/fixed-map/native_core_good_logarithmic_track_matching.md) | `BGS-TRACE-1507` (proved) |
 | [Corrected analytic orbit determinant captures every native microscopic spacing](../mathematics/fixed-map/native_corrected_orbit_determinant_micro_matching.md) | `BGS-TRACE-1128` (proved) |
 | [Complete natural critical phase-period partner library with matched order-N signs and paired o(1) cancellation](../mathematics/fixed-map/native_critical_all_coordinate_periods_paired_cancellation.md) | `BGS-TRACE-1497` (proved) |
+| [Critical square-root arithmetic subgroup: native unbalanced affine gap from an exact translated-kick quantum echo](../mathematics/fixed-map/native_critical_arithmetic_subgroup_unbalanced_gap_quantum_echo.md) | `BGS-TRACE-1986` (proved) |
 | [Actual native critical Jackson count-covariance defect recovers near-gap profile, including Pell-resolved signed increments and an explicit canonical divergence test](../mathematics/fixed-map/native_critical_jackson_defect_recovery_bridge.md) | `BGS-TRACE-1182` (proved) |
 | [Critical modular weak-mark spectral geometry and exact occupancy or Abel transfer estimates](../mathematics/fixed-map/native_critical_modular_mark_spectral_geometry_and_occupancy_abel_transfer.md) | `BGS-TRACE-1342` (proved) |
 | [Exact hard pairing cross transitions are microlocalized at the actual full diagonal](../mathematics/fixed-map/native_critical_pairing_cross_full_diagonal_localization.md) | `BGS-TRACE-1275` (proved) |
@@ -839,6 +841,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Hyperelliptic monodromy and exclusion of integral contact-degeneracy surfaces](../mathematics/fixed-map/native_hyperelliptic_monodromy_contact_surface_exclusion.md) | `BGS-TRACE-1435` (proved) |
 | [Uniform actual incoherent energy characteristic and microscopic Gaussian local limit](../mathematics/fixed-map/native_incoherent_closed_path_gaussian_and_microscopic_energy_local_limit.md) | `BGS-TRACE-1364` (proved) |
 | [Actual incoherent uniform occupation Poisson law and exponential occupation mismatch](../mathematics/fixed-map/native_incoherent_closed_path_uniform_Poisson_occupation_and_exponential_mismatch.md) | `BGS-TRACE-1370` (proved) |
+| [All fixed transport moments in the actual independent generator-phase logarithmic window](../mathematics/fixed-map/native_independent_generator_phase_all_order_log_transport.md) | `BGS-TRACE-1987` (proved) |
 | [Exact rational-inner coherent return law for the independent-phase comparison](../mathematics/fixed-map/native_independent_phase_coherent_rational_inner_first_return.md) | `BGS-TRACE-1355` (proved) |
 | [Independent phase equal-occupation factorial estimate in the actual kick basis](../mathematics/fixed-map/native_independent_phase_equal_occupation_factorial_spectral_bound.md) | `BGS-TRACE-1349` (proved) |
 | [Integral chord determinant and dense once-counted fixed-system signed cancellation](../mathematics/fixed-map/native_integer_chord_determinant_dense_fixed_system_compensation.md) | `BGS-TRACE-1396` (proved) |
@@ -2050,6 +2053,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Shared return orders and time ordering at the literal kick](../mathematics/fixed-map/shared_return_orders_20261130.md) | Consult proof and full ledger |
 | [Sharp uniform Heisenberg threshold, coherent critical law, and a separation of two matrix norms](../mathematics/fixed-map/sharp-weak-haar-threshold.md) | `BGS-TRACE-1722` (proved) |
 | [A sharp universal finite-fiber threshold for consecutive equal-weight spectral intensities](../mathematics/fixed-map/sharp_finite_form_factor_recovery.md) | `BGS-TRACE-381` (proved) |
+| [Optimal linear microscopic transport stability: local factorial hierarchy and the global canonical pair test](../mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md) | `BGS-TRACE-1984` (proved) |
 | [Sharp microscopic factorial-moment transport hierarchy under finite-order displacement and source count moments](../mathematics/fixed-map/sharp_local_factorial_moment_transport_hierarchy.md) | `BGS-TRACE-1980` (proved) |
 | [Sharp product-sector rate and certified disjoint physical cells in every fixed degree](../mathematics/fixed-map/sharp_product_sector_orthogonal_physical_cells.md) | Consult proof and full ledger |
 | [A period-sensitive Fejér obstruction to the one-spacing void law](../mathematics/fixed-map/short_return_fejer_envelope_20261129.md) | Consult proof and full ledger |

@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December twentieth wave: optimal linear local/global transport, actual anti-periodic retained seam, critical subgroup echo, all-order generator-phase log transport. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December nineteenth wave: sharp general L^s microscopic factorial transport hierarchy, arithmetic subgroup endpoint and stable phase coset bridge, tensor dual Wiener cost barrier. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1200,7 +1203,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1898 registered claims: 1827 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1902 registered claims: 1831 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1367,7 +1370,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1788 claims)
+### TRACE family (1792 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3159,5 +3162,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1981` | **PROVED** | Actual arithmetic subgroup affine design up to arbitrary subsquare-root envelope and conditioned gauge bridge |
 | `BGS-TRACE-1982` | **PROVED** | Stable polynomial-index and subsquare-root spectator decoupling with exact compatible gauge phase conditioning |
 | `BGS-TRACE-1983` | **PROVED** | Exact broad difference plateau Wiener norm barrier including nonfactorized calendar tensor dual witness |
+| `BGS-TRACE-1984` | **PROVED** | Optimal sharp linear deterministic L^s transport rates for local factorial and global canonical pair statistics |
+| `BGS-TRACE-1985` | **PROVED** | Actual anti-periodic structural displacement subgroup broad total swap seam and retained algebraic nonvanishing |
+| `BGS-TRACE-1986` | **PROVED** | Critical arithmetic subgroup unbalanced gap from exact translated-kick high-frequency quantum echo |
+| `BGS-TRACE-1987` | **PROVED** | Actual independent generator-phase all-fixed Schatten displacement log transport |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
