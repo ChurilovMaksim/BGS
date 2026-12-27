@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Pin-transfer boundary:** fixed literal pinned BGS remains open. Complete conditional Haar channels, narrow history singular spectra and uniform bounded-character dephasing cannot substitute for pointwise phase-sensitive signed spectral cancellation; TRACE-1760–1765 give scoped obstructions and actual operator consequences.
+
+
 **Growing genus recovery:** strong complete conditional moment and individual growing genus coefficient convergence now hold at actual Heisenberg clocks for a specified triangular weak-kick growth window, even r,G of simultaneous polynomial order below exponent 1/18 in the adaptive corridor. Pinned fixed physical BGS remains open.
 
 

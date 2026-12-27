@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1760](fixed-map/native-compatible-pin-locking-and-frame-obstruction.md), [TRACE-1761](fixed-map/native-nearby-analytic-pinned-surgery.md), [TRACE-1762](fixed-map/native-unmeasured-marginal-escape-and-surgery-bandwidth.md), [TRACE-1763](fixed-map/native-arbitrary-mask-twist-gauge.md), [TRACE-1764](fixed-map/native-effective-profile-clock-floor.md), [TRACE-1765](fixed-map/native-projective-character-heisenberg-rank-obstruction.md) document exact local pin locking, nonnative comparative surgery, actual native marginal/phase-gauge constraints, effective signed-charge nonresonance, and the actual projective finite-clock rank obstruction. Scope and countermodels are distinguished; no literal BGS conclusion.
+
+
 [TRACE-1750](fixed-map/growing-degree-sharp-haar-gap.md), [TRACE-1751](fixed-map/heisenberg-strong-growing-genus.md), [TRACE-1752](fixed-map/adjacent-genus-individual-recovery.md), [TRACE-1753](fixed-map/heisenberg-adaptive-kinetic-block.md) recover genuine relative growing genus at Heisenberg clocks in the triangular weak-kick corridor, not at fixed physical τ.
 
 
@@ -1086,7 +1089,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1681 registered claims: 1600 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1687 registered claims: 1606 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1253,7 +1256,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1571 claims)
+### TRACE family (1577 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2828,5 +2831,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1751` | **PROVED** | Exponentially accurate complete raw growing-degree Haar and relative growing-genus at native Heisenberg clock |
 | `BGS-TRACE-1752` | **PROVED** | Positive adjacent-genus Haar recurrence and individual growing genus relative recovery |
 | `BGS-TRACE-1753` | **PROVED** | Adaptive kinetic block enlarges actual strong Heisenberg Haar and growing-genus window |
+| `BGS-TRACE-1760` | **PROVED** | Actual two-ended compatible pin locking, central-word reduction and complete-channel sample-count obstruction |
+| `BGS-TRACE-1761` | **PROVED** | Deck-covariant nearby analytic surgery defeats pinned Sine2 and canonical plateau inference from absolute conditional channels |
+| `BGS-TRACE-1762` | **PROVED** | Actual unmeasured marginal escape and macroscopic Weyl bandwidth of commuting pin surgery |
+| `BGS-TRACE-1763` | **PROVED** | Exact arbitrary narrow-mask residual gauges and missing coherent winding signs in native all-twist singular data |
+| `BGS-TRACE-1764` | **PROVED** | Effective literal native signed-charge phase separation and arbitrary relative-profile finite-clock Cesaro floor |
+| `BGS-TRACE-1765` | **PROVED** | Actual native projective bounded-charge Heisenberg time Gram and uniform dephasing obstruction |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
