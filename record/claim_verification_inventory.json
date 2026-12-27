@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "75f41dd325177c1f16b2937cfd66e27d362e3737",
+  "source_blob_sha": "d86bd6313a7a8b4b5d0565181c74d2470bc6dd77",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -29985,1249 +29985,1585 @@
       "id": "BGS-TRACE-676",
       "title": "Full-symbol averaged phase law in the protected seven-power residue",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "On the c=4 mod 7 primitive residue sector, the full-symbol averaged return at fixed nonzero coupling contributes phase measure (39/392) times the unit atom plus (9/392) times Haar as a subprobability of all states. A finite abelian Weyl readout is exact for each truncated protected projection at the actual return; cancellation of the unweighted physical traces is not asserted.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "On the c=4 mod 7 primitive residue sector, the full-symbol averaged return at fixed nonzero coupling contributes phase measure (39/392) times the unit atom plus (9/392) times Haar as a subprobability of all states. A finite abelian Weyl readout is exact for each truncated protected projection at the actual return; cancellation of the unweighted physical traces is not asserted. Independent 2026-12-27 review: Full symbol averaged protected 7-power residue only; exact finite coercivity.",
       "evidence": [
-        "evidence/research/20261214_seven_protected_fold/README.md"
+        "evidence/research/20261214_seven_protected_fold/README.md",
+        "record/audits/legacy_batch39_20261227/trace676682.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace676682_independent_guards.txt"
       ],
       "verifiers": [
         "computations/verification/replay_7power_protected_fold_density.py",
         "computations/verification/replay_7power_protected_fold_saddles.py",
-        "computations/verification/replay_7power_protected_fold_grid.py"
+        "computations/verification/replay_7power_protected_fold_grid.py",
+        "computations/verification/replay_legacy_trace676682_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeProtectedLiftDensityGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 3,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-677",
-      "title": "Fixed-strength ordered-versus-averaged unitary norm separation",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "At the literal fixed coupling on the 7-power tower, the full turn-averaged exponential stays at normalized Hilbert--Schmidt distance >0.20799 and operator norm distance >0.92838 from every physical commuting unitary, including the actual turn, up to arbitrary phase. This extends to all nonzero powers in any prescribed polynomial range. It does not settle the ordered physical spectral law or spacing.",
-      "evidence": [
-        "evidence/research/20261214_seven_ordered_average_gap/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_7power_ordered_average_gap.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/NativeOrderedAverageGapGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-678",
-      "title": "Sparse deterministic split-orbit readout of physical return peaks",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the actual fixed map on the 7-power tower, mean squared discrepancy between Weyl echoes on every sufficiently long single split unit-pair orbit segment and the squared normalized unmarked trace tends to zero, uniformly in the clock. The elementary segment bound is subpolynomial; the explicit Vinogradov estimate allows log length divided by n^(2/3) tending to infinity. An explicit thinner equal-weight multiset uses O(n^76) carriers. This is macroscopic readout, not echo decay or CUE-scale precision.",
-      "evidence": [
-        "evidence/research/20261214_sparse_ordered_readout/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_sparse_split_orbit_echo.py",
-        "computations/verification/replay_native_split_orbit_kloosterman.py",
-        "computations/verification/replay_native_split_orbit_meanvalue_coefficients.py",
-        "computations/verification/replay_native_split_orbit_rational_carriers.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/NativeSplitOrbitEchoGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 4,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Full symbol averaged protected 7-power residue only; exact finite coercivity."
+    },
+    {
+      "id": "BGS-TRACE-677",
+      "title": "Fixed-strength ordered-versus-averaged unitary norm separation",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "At the literal fixed coupling on the 7-power tower, the full turn-averaged exponential stays at normalized Hilbert--Schmidt distance >0.20799 and operator norm distance >0.92838 from every physical commuting unitary, including the actual turn, up to arbitrary phase. This extends to all nonzero powers in any prescribed polynomial range. It does not settle the ordered physical spectral law or spacing. Independent 2026-12-27 review: Ordered versus averaged norm separation, not full scalar law.",
+      "evidence": [
+        "evidence/research/20261214_seven_ordered_average_gap/README.md",
+        "record/audits/legacy_batch39_20261227/trace676682.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace676682_independent_guards.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_7power_ordered_average_gap.py",
+        "computations/verification/replay_legacy_trace676682_independent_guards.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOrderedAverageGapGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Ordered versus averaged norm separation, not full scalar law."
+    },
+    {
+      "id": "BGS-TRACE-678",
+      "title": "Sparse deterministic split-orbit readout of physical return peaks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the actual fixed map on the 7-power tower, mean squared discrepancy between Weyl echoes on every sufficiently long single split unit-pair orbit segment and the squared normalized unmarked trace tends to zero, uniformly in the clock. The elementary segment bound is subpolynomial; the explicit Vinogradov estimate allows log length divided by n^(2/3) tending to infinity. An explicit thinner equal-weight multiset uses O(n^76) carriers. This is macroscopic readout, not echo decay or CUE-scale precision. Independent 2026-12-27 review: Deterministic sparse split-orbit readout; exact carrier/filter controls.",
+      "evidence": [
+        "evidence/research/20261214_sparse_ordered_readout/README.md",
+        "record/audits/legacy_batch39_20261227/trace676682.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace676682_independent_guards.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_sparse_split_orbit_echo.py",
+        "computations/verification/replay_native_split_orbit_kloosterman.py",
+        "computations/verification/replay_native_split_orbit_meanvalue_coefficients.py",
+        "computations/verification/replay_native_split_orbit_rational_carriers.py",
+        "computations/verification/replay_legacy_trace676682_independent_guards.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSplitOrbitEchoGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 5,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Deterministic sparse split-orbit readout; exact carrier/filter controls."
     },
     {
       "id": "BGS-TRACE-679",
       "title": "Uniform order-one-over-N Weyl echo error loses the leading plateau",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "Comparison families only, not the physical map or 7-power tower. Deterministic unitary models can have simple spectra, bounded fixed-power unnormalized traces and qualitative Clifford separation, while every signed Weyl echo differs by O(1/N) and their leading form factors differ by order one throughout any compact interior Heisenberg band. Mean absolute o(1/N) error is sufficient; signed cancellation may allow other methods.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Comparison families only, not the physical map or 7-power tower. Deterministic unitary models can have simple spectra, bounded fixed-power unnormalized traces and qualitative Clifford separation, while every signed Weyl echo differs by O(1/N) and their leading form factors differ by order one throughout any compact interior Heisenberg band. Mean absolute o(1/N) error is sufficient; signed cancellation may allow other methods. Independent 2026-12-27 review: Leading plateau precision obstruction, not actual limit.",
       "evidence": [
-        "evidence/research/20261214_weyl_carrier_pair_precision/README.md"
+        "evidence/research/20261214_weyl_carrier_pair_precision/README.md",
+        "record/audits/legacy_batch39_20261227/trace676682.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace676682_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_weyl_carrier_pair_precision.py"
+        "computations/verification/replay_weyl_carrier_pair_precision.py",
+        "computations/verification/replay_legacy_trace676682_independent_guards.py"
       ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
-        "finite_control"
+        "finite_control",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Leading plateau precision obstruction, not actual limit."
     },
     {
       "id": "BGS-TRACE-680",
       "title": "Exponential physical removal for long relinked grid tracks",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "At fixed literal strength, exact nonzero finite-prime-support grid shifts, and soft long signed block exchanges tracking piecewise offsets of that support, carry exponentially small absolute rooted-pair mass. The soft result allows sparse arbitrary defects and even offsets chosen separately for each pair; block lengths are at least exp(A (log N)^(2/3)). This is a true physical selected-sector estimate, not the full trace.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "At fixed literal strength, exact nonzero finite-prime-support grid shifts, and soft long signed block exchanges tracking piecewise offsets of that support, carry exponentially small absolute rooted-pair mass. The soft result allows sparse arbitrary defects and even offsets chosen separately for each pair; block lengths are at least exp(A (log N)^(2/3)). This is a true physical selected-sector estimate, not the full trace. Independent 2026-12-27 review: Physical relinked grid removal with verified Ford primary mean-value hypotheses.",
       "evidence": [
-        "evidence/research/20261214_relinked_grid_partner/README.md"
+        "evidence/research/20261214_relinked_grid_partner/README.md",
+        "record/audits/legacy_batch39_20261227/trace676682.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace676682_independent_guards.txt"
       ],
       "verifiers": [
         "computations/verification/replay_relinked_grid_partner_prime_masks.py",
-        "computations/verification/replay_relinked_grid_partner_7power_orbits.py"
+        "computations/verification/replay_relinked_grid_partner_7power_orbits.py",
+        "computations/verification/replay_legacy_trace676682_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeGridPartnerMargins.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 2,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-681",
-      "title": "Physical signed packet decorrelation at fixed nonzero translations",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For any fixed finite vector of physical clocks and a compact set of nonzero macroscopic spatial translations, the actual diagonal coherent fields decorrelate into the product of their scalar means, uniformly over clocks. The original signed two-root translated graph law follows at linear clocks, including after removal of all long relinked nonzero grid tracks. This extends to fixed full-rank affine integer covers with the correct coincident inverse-branch covariance; it does not evaluate the scalar trace or the raw individual Weyl echo.",
-      "evidence": [
-        "evidence/research/20261214_translated_packet_independence/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_translated_packet_independence.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-682",
-      "title": "Explicit adjoint gap with sharp logarithmic weak-kick crossover",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "At the literal kick one explicit split-orbit Weyl detector and the actual map have a dimension-uniform joint adjoint gap on all traceless Hilbert--Schmidt unit matrices, uniformly in both eigenphases. At small real coupling the explicit lower bound is proportional to tau squared. Jointly as a=|tau|+1/N tends to zero, including zero kick, the optimized gap is comparable to log(1/a)^(-2) for this detector. The generic finite-band criterion separates the intervention channel from the unweighted physical spectral problem.",
-      "evidence": [
-        "evidence/research/20261214_two_generator_gap/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_two_generator_gap.py",
-        "computations/verification/replay_native_two_generator_gap_sharp_crossover.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/NativeTwoGeneratorGapGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 2,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-683",
-      "title": "Sharp sign-blind comparison barrier at the canonical Heisenberg plateau",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the canonical nonnegative window and every odd-dimensional spectrum, the clipped positive real pair mass is at least half the signed mass plus 4(1-2/N)^2. The CUE scalar limit requires cancellation of at least half the positive part, sharp among general spectra. Weak Sine2 separately gives an explicit larger negative-mass lower bound. These are comparison barriers, not an actual fixed-map CUE obstruction.",
-      "evidence": [
-        "evidence/research/20261214_plateau_unsigned_barrier/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_plateau_unsigned_barrier.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/PlateauSignedBarrierGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-684",
-      "title": "Deterministic split-line Fejer representation of the signed Heisenberg band",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "At literal fixed coupling on the seven-power tower, a common deterministic spatial center and a split-line short-lag Fejer test on distinct untracked primitive pairs recover the original weighted trace-band comparison up to o(1) total error. The same-orbit term is m/N^2; the CUE plateau correction is +(m-N)_+/N^2, so the canonical weighted remaining signed target is -4/3. No estimate attaining this target or microscopic law is claimed.",
-      "evidence": [
-        "evidence/research/20261214_split_line_fejer_bridge/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_split_line_fejer_bridge.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/SplitLineFejerGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-685",
-      "title": "Sharp physical-root phase-precision obstruction for centered packet tests",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "An exponentially small cyclic phase-only change of the actual primitive root coefficients can retune the centered-blind scalar plateau while preserving exact moduli and centered physical Fourier responses to exponential accuracy even through a growing exponential bandwidth. The weighted chordal optimizer and counting RMS threshold are sharp. Retaining the pre-plateau clocks makes the nontrivial modified arrays inconsistent with a single matrix by Newton identities. This is an information obstruction for centered local packet data, not a second quantization or a contradiction to physical CUE.",
-      "evidence": [
-        "evidence/research/20261214_local_phase_precision/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_local_phase_precision_barrier.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/LocalPhasePrecisionGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-686",
-      "title": "Short-rotation packet energy and a local signed diagnostic",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "The periodic Gibbs weight has uniform shifted-return small-ball bounds and sharp short-rotation two-target packet upper bounds. The known positive same-orbit local energy is ||K||_2^2/N+m/N^2 up to O(log N/N^2); an upper bound on the total remaining signed co-local packet energy would permit arbitrarily slowly diverging lags in the fixed-map plateau transfer. This signed input is not proved.",
-      "evidence": [
-        "evidence/research/20261214_local_packet_energy/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_local_packet_energy_diagnostic.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-687",
-      "title": "One unconditional real quadrature of the original signed physical plateau",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the actual root phases the same-orbit matrix of two real quadratures is asymptotically isotropic. The smaller per-clock quadrature eigenvalue has weighted sum -2+o(1) on the canonical plateau, independently of the scalar trace. The larger one has value V_N-2+o(1) under the same center transfer and must reach +2/3 for CUE. This is not a fixed phase projection over all clocks and does not prove the larger component.",
-      "evidence": [
-        "evidence/research/20261214_split_quadrature/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_split_line_quadrature_signed.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/LocalPhasePrecisionGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-688",
-      "title": "Uniform signed adjacent Weyl tube removal on the original clock band",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "In the adjacent signed Weyl-pair expansion of the actual band, all square-root-scale tubes around any bounded-fibre graph, including clock-dependent permutations, have absolute total row contribution o(1) after the inner signed summation. The smooth bound is O(sqrt(D/log N)); fixed hard domains have a uniform boundary estimate. This removes actual Weyl-label pairs, not all primitive orbit pairs or the remaining larger quadrature.",
-      "evidence": [
-        "evidence/research/20261214_adjacent_tube_removal/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_adjacent_tube_removal.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-689",
-      "title": "Full centered unitary clock consistency obstructs independent plateau retuning",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For one unitary comparator on the same Heisenberg band, small total centered Hilbert-Schmidt error S controls scalar error by O((kappa_N+S/N)S), where kappa_N=O(1/log N) for the actual reference. The full inserted Weyl frame has exponential Gram error by the signed deck bound, so a shared rooted phase modification at each clock with mean counting-norm squared o(N log N) cannot move between distinct finite plateaux if it represents full centered moments of one comparator unitary. This does not evaluate the original scalar or imply that local centered packets determine full matrices.",
-      "evidence": [
-        "evidence/research/20261214_centered_clock_consistency/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_clock_consistency.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/FullClockConsistencyGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-690",
-      "title": "Sharp cyclic insertion frame and removal of the adjacent same-orbit band",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the actual physical cyclic Weyl-insertion frame, exact rotated fibre transport gives the compressed integer-cover Dirichlet Gram and sharp operator norm of order log(N)/N. Centered data with cyclic marks need mean squared counting cost at least order N^2 to change finite plateaux of one comparator unitary. In the actual adjacent signed representation the full same-primitive-orbit subtotal costs only O(log(N)/N) over the canonical band; the remaining distinct primitive pairs are not evaluated.",
-      "evidence": [
-        "evidence/research/20261214_cyclic_insertion_frame/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_cyclic_insertion_frame.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/CyclicInsertionFrameGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-691",
-      "title": "Arbitrarily oriented signed Weyl tubes from short physical block dispersion",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "In the adjacent signed Weyl-pair expansion of the literal physical map, arbitrary oriented full-sheet apertures of area N with shorter width R tending to infinity have removable bounded-fibre graph subtotals O(sqrt(D/log R)) for smooth masks, or o(1) for the stated hard domains. The proof uses the short physical modified-forward-edge Gram rather than an approximation of the Heisenberg return. The remaining signed distinct-orbit contribution is not evaluated.",
-      "evidence": [
-        "evidence/research/20261214_adjacent_block_dispersion/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_adjacent_block_dispersion.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-692",
-      "title": "Summable physical adjacent rotations by double endpoint escape",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the actual adjacent insertion Pi U*, the absolute sum of rotation correlations over the full clock is O(1), from the exact lifted double-endpoint map and polynomially early escape. The same-orbit weighted subtotal costs O(1/N) over the band, and even source-dependent collections of o(N) disjoint lag intervals are removable under the stated coefficient condition. This does not estimate pairs from distinct primitive orbits.",
-      "evidence": [
-        "evidence/research/20261214_adjacent_rotation_summability/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_adjacent_rotation_summability.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/AdjacentEndpointGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-693",
-      "title": "Leading constant of the actual adjacent same-primitive-orbit subtotal",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "The unmasked same-primitive-orbit subtotal of the actual adjacent band equals (8/3)c/N+o(N^-1), with c enclosed within 10^-28 of 1.60057764229914422383586211494. The exact fixed-lag limit uses localized tests of the invariant amplitude field, with no illicit infinite-vector norm. This is a lower-order subtotal, not a subleading expansion of the complete raw form factor.",
-      "evidence": [
-        "evidence/research/20261214_adjacent_rotation_constant/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_adjacent_rotation_constant.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-694",
-      "title": "Logarithmic clock-polynomial span and the actual same-orbit covariance diagonal",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "A logarithmically growing entire span of neighboring physical clock insertions has uniform rotation summability; three root lengths recover the actual neighboring-clock covariance with O(1/N) total operator-norm error from distinct primitive pairs. At each clock the same-orbit matrix is asymptotically diagonal with constants within 10^-29 of the stated physical reference. All but one eigenvalue of the remaining normalized matrix after multiplying by N^2 are near the negative constant, not an estimate of the top scalar band or of any off-diagonal covariance limit.",
-      "evidence": [
-        "evidence/research/20261214_log_clock_insertion_span/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_log_clock_span.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-695",
-      "title": "A once-counted nearly full signed ramp on distinct primitive physical labels",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "An exact translated-lag family in the adjacent physical expansion, after retaining only distinct primitive bare orbits and counting every ordered pair once, gives canonical signed band limit 8 gamma, for fixed gamma at most 1/2-10^-50. In particular it takes a positive value nearly 4 even though CUE would require total 8/3. The other signed distinct-orbit contribution would have to be negative, and is not evaluated.",
-      "evidence": [
-        "evidence/research/20261214_adjacent_translated_ramp/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_adjacent_translated_ramp.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/TranslatedRampGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-696",
-      "title": "Exact full Dirichlet operator and directed common-root spectral clocks",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "With the original fixed physical map, the selected translated and same-primitive-orbit pairs carry the full traceless Dirichlet operator up to exponential error, and the complement is exactly its negative plus one rank-one direction to that accuracy. At the single root length 4N, disjoint directed strip families recover the physical clock supertraces and the stated neighboring covariances. This represents but does not estimate the uncontrolled spectral direction.",
-      "evidence": [
-        "evidence/research/20261214_adjacent_dirichlet_operator/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_adjacent_dirichlet_operator.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/DirichletOperatorGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-697",
-      "title": "The positive translated-family operator for a class of small analytic kicks",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For every fixed positive-trace hyperbolic unimodular integer L congruent to the identity mod 2, either sign of the nonzero twist entry, and each fixed finite real Fourier kick at sufficiently small strength, the selected translated family plus primitive rotations carries the traceless Dirichlet operator to exponential accuracy. The proof includes the exact centered transverse amplitude bound. It controls the selected family, not the general full signed band or mixed imprimitive shores.",
-      "evidence": [
-        "evidence/research/20261214_general_translated_ramp/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_general_translated_ramp.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-698",
-      "title": "Balanced complementary decks obstruct absolute degree-zero estimates",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the literal original map, polynomially many canonical balanced deck classes represent complementary lag-zero subtotals to exponential signed accuracy, while their degree-zero ordered Lie terms alone have canonical-band absolute mass of order at least N. This is a method obstruction to taking absolute values, not a lower bound for the signed residual.",
-      "evidence": [
-        "evidence/research/20261214_balanced_deck_obstruction/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_balanced_deck_obstruction.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-699",
-      "title": "Signed degree-zero band cancellation at the literal kick on seven powers",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "At the literal fixed nonzero kick along seven-power dimensions the full folded lag-zero degree-zero adjacent subtotal tends to zero, with O(1/log N) total signed band energy. The proof uses the exact short-time Weyl symbol, fixed stable-line finite type, ordinary alias Parseval and the bare valuation-shell spectrum. It gives no bound for a separately masked balanced subtotal, higher-order words, or the full physical plateau.",
-      "evidence": [
-        "evidence/research/20261214_degree_zero_signed/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_degree_zero_signed_cancellation.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-700",
-      "title": "Uniform physical-insertion degree-zero kick crossover on fixed odd prime sets",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For every fixed parity-compatible hyperbolic linear part and finite real nonconstant Fourier kick, uniformly at sufficiently small couplings and along dimensions supported on any fixed finite set of odd primes, the complete folded degree-zero trace vector equals the bare one times the classical characteristic function at N times the kick, with O(1/log N) squared band error. The original signed canonical bare calibration is 187432/114095. Split, inert, and ramified odd primes are included. Lean checks the integer valuation, adjugate divisibility and rational coefficient, not the analytic estimate. Neither separately masked nor higher-order or full physical plateaux are inferred.",
-      "evidence": [
-        "evidence/research/20261214_degree_zero_crossover/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_degree_zero_shell_characters_general.py",
-        "computations/verification/replay_native_physical_degree_zero_crossover.py",
-        "computations/verification/replay_native_physical_kick_classical_multiplier.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/DegreeZeroGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 3,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Physical relinked grid removal with verified Ford primary mean-value hypotheses."
+    },
+    {
+      "id": "BGS-TRACE-681",
+      "title": "Physical signed packet decorrelation at fixed nonzero translations",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For any fixed finite vector of physical clocks and a compact set of nonzero macroscopic spatial translations, the actual diagonal coherent fields decorrelate into the product of their scalar means, uniformly over clocks. The original signed two-root translated graph law follows at linear clocks, including after removal of all long relinked nonzero grid tracks. This extends to fixed full-rank affine integer covers with the correct coincident inverse-branch covariance; it does not evaluate the scalar trace or the raw individual Weyl echo. Independent 2026-12-27 review: Fixed nonzero translated physical packet decorrelation; affine cover and true saddle sources.",
+      "evidence": [
+        "evidence/research/20261214_translated_packet_independence/README.md",
+        "record/audits/legacy_batch39_20261227/trace676682.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace676682_independent_guards.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_translated_packet_independence.py",
+        "computations/verification/replay_legacy_trace676682_independent_guards.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Fixed nonzero translated physical packet decorrelation; affine cover and true saddle sources."
+    },
+    {
+      "id": "BGS-TRACE-682",
+      "title": "Explicit adjoint gap with sharp logarithmic weak-kick crossover",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "At the literal kick one explicit split-orbit Weyl detector and the actual map have a dimension-uniform joint adjoint gap on all traceless Hilbert--Schmidt unit matrices, uniformly in both eigenphases. At small real coupling the explicit lower bound is proportional to tau squared. Jointly as a=|tau|+1/N tends to zero, including zero kick, the optimized gap is comparable to log(1/a)^(-2) for this detector. The generic finite-band criterion separates the intervention channel from the unweighted physical spectral problem. Independent 2026-12-27 review: Adjoint gap and logarithmic weak kick crossover, prescribed parameter regime.",
+      "evidence": [
+        "evidence/research/20261214_two_generator_gap/README.md",
+        "record/audits/legacy_batch39_20261227/trace676682.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace676682_independent_guards.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_two_generator_gap.py",
+        "computations/verification/replay_native_two_generator_gap_sharp_crossover.py",
+        "computations/verification/replay_legacy_trace676682_independent_guards.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoGeneratorGapGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Adjoint gap and logarithmic weak kick crossover, prescribed parameter regime."
+    },
+    {
+      "id": "BGS-TRACE-683",
+      "title": "Sharp sign-blind comparison barrier at the canonical Heisenberg plateau",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the canonical nonnegative window and every odd-dimensional spectrum, the clipped positive real pair mass is at least half the signed mass plus 4(1-2/N)^2. The CUE scalar limit requires cancellation of at least half the positive part, sharp among general spectra. Weak Sine2 separately gives an explicit larger negative-mass lower bound. These are comparison barriers, not an actual fixed-map CUE obstruction. Independent 2026-12-27 review: Sign-blind plateau comparison barrier, not actual canonical conclusion.",
+      "evidence": [
+        "evidence/research/20261214_plateau_unsigned_barrier/README.md",
+        "record/audits/legacy_batch39_20261227/trace683689.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace683689_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_plateau_unsigned_barrier.py",
+        "computations/verification/replay_legacy_trace683689_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PlateauSignedBarrierGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Sign-blind plateau comparison barrier, not actual canonical conclusion."
+    },
+    {
+      "id": "BGS-TRACE-684",
+      "title": "Deterministic split-line Fejer representation of the signed Heisenberg band",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "At literal fixed coupling on the seven-power tower, a common deterministic spatial center and a split-line short-lag Fejer test on distinct untracked primitive pairs recover the original weighted trace-band comparison up to o(1) total error. The same-orbit term is m/N^2; the CUE plateau correction is +(m-N)_+/N^2, so the canonical weighted remaining signed target is -4/3. No estimate attaining this target or microscopic law is claimed. Independent 2026-12-27 review: Deterministic split-line Fejer representation, exact positive matrix identities.",
+      "evidence": [
+        "evidence/research/20261214_split_line_fejer_bridge/README.md",
+        "record/audits/legacy_batch39_20261227/trace683689.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace683689_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_split_line_fejer_bridge.py",
+        "computations/verification/replay_legacy_trace683689_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SplitLineFejerGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Deterministic split-line Fejer representation, exact positive matrix identities."
+    },
+    {
+      "id": "BGS-TRACE-685",
+      "title": "Sharp physical-root phase-precision obstruction for centered packet tests",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "An exponentially small cyclic phase-only change of the actual primitive root coefficients can retune the centered-blind scalar plateau while preserving exact moduli and centered physical Fourier responses to exponential accuracy even through a growing exponential bandwidth. The weighted chordal optimizer and counting RMS threshold are sharp. Retaining the pre-plateau clocks makes the nontrivial modified arrays inconsistent with a single matrix by Newton identities. This is an information obstruction for centered local packet data, not a second quantization or a contradiction to physical CUE. Independent 2026-12-27 review: Physical-root phase precision on centered packet tests.",
+      "evidence": [
+        "evidence/research/20261214_local_phase_precision/README.md",
+        "record/audits/legacy_batch39_20261227/trace683689.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace683689_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_local_phase_precision_barrier.py",
+        "computations/verification/replay_legacy_trace683689_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LocalPhasePrecisionGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Physical-root phase precision on centered packet tests."
+    },
+    {
+      "id": "BGS-TRACE-686",
+      "title": "Short-rotation packet energy and a local signed diagnostic",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "The periodic Gibbs weight has uniform shifted-return small-ball bounds and sharp short-rotation two-target packet upper bounds. The known positive same-orbit local energy is ||K||_2^2/N+m/N^2 up to O(log N/N^2); an upper bound on the total remaining signed co-local packet energy would permit arbitrarily slowly diverging lags in the fixed-map plateau transfer. This signed input is not proved. Independent 2026-12-27 review: Short-rotation energy; improved short-lag diagnostic conditional on signed co-local S upper.",
+      "evidence": [
+        "evidence/research/20261214_local_packet_energy/README.md",
+        "record/audits/legacy_batch39_20261227/trace683689.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace683689_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_local_packet_energy_diagnostic.py",
+        "computations/verification/replay_legacy_trace683689_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Short-rotation energy; improved short-lag diagnostic conditional on signed co-local S upper."
+    },
+    {
+      "id": "BGS-TRACE-687",
+      "title": "One unconditional real quadrature of the original signed physical plateau",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the actual root phases the same-orbit matrix of two real quadratures is asymptotically isotropic. The smaller per-clock quadrature eigenvalue has weighted sum -2+o(1) on the canonical plateau, independently of the scalar trace. The larger one has value V_N-2+o(1) under the same center transfer and must reach +2/3 for CUE. This is not a fixed phase projection over all clocks and does not prove the larger component. Independent 2026-12-27 review: One unconditional real quadrature of actual signed plateau, not full complex/statistical law.",
+      "evidence": [
+        "evidence/research/20261214_split_quadrature/README.md",
+        "record/audits/legacy_batch39_20261227/trace683689.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace683689_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_split_line_quadrature_signed.py",
+        "computations/verification/replay_legacy_trace683689_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LocalPhasePrecisionGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "One unconditional real quadrature of actual signed plateau, not full complex/statistical law."
+    },
+    {
+      "id": "BGS-TRACE-688",
+      "title": "Uniform signed adjacent Weyl tube removal on the original clock band",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "In the adjacent signed Weyl-pair expansion of the actual band, all square-root-scale tubes around any bounded-fibre graph, including clock-dependent permutations, have absolute total row contribution o(1) after the inner signed summation. The smooth bound is O(sqrt(D/log N)); fixed hard domains have a uniform boundary estimate. This removes actual Weyl-label pairs, not all primitive orbit pairs or the remaining larger quadrature. Independent 2026-12-27 review: Uniform adjacent Weyl tube removal in original strict clock band.",
+      "evidence": [
+        "evidence/research/20261214_adjacent_tube_removal/README.md",
+        "record/audits/legacy_batch39_20261227/trace683689.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace683689_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_adjacent_tube_removal.py",
+        "computations/verification/replay_legacy_trace683689_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Uniform adjacent Weyl tube removal in original strict clock band."
+    },
+    {
+      "id": "BGS-TRACE-689",
+      "title": "Full centered unitary clock consistency obstructs independent plateau retuning",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For one unitary comparator on the same Heisenberg band, small total centered Hilbert-Schmidt error S controls scalar error by O((kappa_N+S/N)S), where kappa_N=O(1/log N) for the actual reference. The full inserted Weyl frame has exponential Gram error by the signed deck bound, so a shared rooted phase modification at each clock with mean counting-norm squared o(N log N) cannot move between distinct finite plateaux if it represents full centered moments of one comparator unitary. This does not evaluate the original scalar or imply that local centered packets determine full matrices. Independent 2026-12-27 review: Consistent one-unitary centered clock threshold; not full BGS.",
+      "evidence": [
+        "evidence/research/20261214_centered_clock_consistency/README.md",
+        "record/audits/legacy_batch39_20261227/trace683689.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace683689_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_clock_consistency.py",
+        "computations/verification/replay_legacy_trace683689_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FullClockConsistencyGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Consistent one-unitary centered clock threshold; not full BGS."
+    },
+    {
+      "id": "BGS-TRACE-690",
+      "title": "Sharp cyclic insertion frame and removal of the adjacent same-orbit band",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the actual physical cyclic Weyl-insertion frame, exact rotated fibre transport gives the compressed integer-cover Dirichlet Gram and sharp operator norm of order log(N)/N. Centered data with cyclic marks need mean squared counting cost at least order N^2 to change finite plateaux of one comparator unitary. In the actual adjacent signed representation the full same-primitive-orbit subtotal costs only O(log(N)/N) over the canonical band; the remaining distinct primitive pairs are not evaluated. Independent 2026-12-27 review: Cyclic insertion frame and adjacent same-orbit band removal with explicit lift and modulus input.",
+      "evidence": [
+        "evidence/research/20261214_cyclic_insertion_frame/README.md",
+        "record/audits/legacy_batch39_20261227/trace690696.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace690696_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_cyclic_insertion_frame.py",
+        "computations/verification/replay_legacy_trace690696_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CyclicInsertionFrameGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Cyclic insertion frame and adjacent same-orbit band removal with explicit lift and modulus input."
+    },
+    {
+      "id": "BGS-TRACE-691",
+      "title": "Arbitrarily oriented signed Weyl tubes from short physical block dispersion",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "In the adjacent signed Weyl-pair expansion of the literal physical map, arbitrary oriented full-sheet apertures of area N with shorter width R tending to infinity have removable bounded-fibre graph subtotals O(sqrt(D/log R)) for smooth masks, or o(1) for the stated hard domains. The proof uses the short physical modified-forward-edge Gram rather than an approximation of the Heisenberg return. The remaining signed distinct-orbit contribution is not evaluated. Independent 2026-12-27 review: Arbitrarily oriented selected Weyl tubes, genuine short block dispersion.",
+      "evidence": [
+        "evidence/research/20261214_adjacent_block_dispersion/README.md",
+        "record/audits/legacy_batch39_20261227/trace690696.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace690696_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_adjacent_block_dispersion.py",
+        "computations/verification/replay_legacy_trace690696_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Arbitrarily oriented selected Weyl tubes, genuine short block dispersion."
+    },
+    {
+      "id": "BGS-TRACE-692",
+      "title": "Summable physical adjacent rotations by double endpoint escape",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the actual adjacent insertion Pi U*, the absolute sum of rotation correlations over the full clock is O(1), from the exact lifted double-endpoint map and polynomially early escape. The same-orbit weighted subtotal costs O(1/N) over the band, and even source-dependent collections of o(N) disjoint lag intervals are removable under the stated coefficient condition. This does not estimate pairs from distinct primitive orbits. Independent 2026-12-27 review: Summable adjacent physical rotations with two endpoint escapes.",
+      "evidence": [
+        "evidence/research/20261214_adjacent_rotation_summability/README.md",
+        "record/audits/legacy_batch39_20261227/trace690696.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace690696_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_adjacent_rotation_summability.py",
+        "computations/verification/replay_legacy_trace690696_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AdjacentEndpointGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Summable adjacent physical rotations with two endpoint escapes."
+    },
+    {
+      "id": "BGS-TRACE-693",
+      "title": "Leading constant of the actual adjacent same-primitive-orbit subtotal",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "The unmasked same-primitive-orbit subtotal of the actual adjacent band equals (8/3)c/N+o(N^-1), with c enclosed within 10^-28 of 1.60057764229914422383586211494. The exact fixed-lag limit uses localized tests of the invariant amplitude field, with no illicit infinite-vector norm. This is a lower-order subtotal, not a subleading expansion of the complete raw form factor. Independent 2026-12-27 review: Leading constant for same primitive orbit subtotal only.",
+      "evidence": [
+        "evidence/research/20261214_adjacent_rotation_constant/README.md",
+        "record/audits/legacy_batch39_20261227/trace690696.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace690696_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_adjacent_rotation_constant.py",
+        "computations/verification/replay_legacy_trace690696_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Leading constant for same primitive orbit subtotal only."
+    },
+    {
+      "id": "BGS-TRACE-694",
+      "title": "Logarithmic clock-polynomial span and the actual same-orbit covariance diagonal",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "A logarithmically growing entire span of neighboring physical clock insertions has uniform rotation summability; three root lengths recover the actual neighboring-clock covariance with O(1/N) total operator-norm error from distinct primitive pairs. At each clock the same-orbit matrix is asymptotically diagonal with constants within 10^-29 of the stated physical reference. All but one eigenvalue of the remaining normalized matrix after multiplying by N^2 are near the negative constant, not an estimate of the top scalar band or of any off-diagonal covariance limit. Independent 2026-12-27 review: Log clock-polynomial span and covariance diagonal using separate 695 ramp input.",
+      "evidence": [
+        "evidence/research/20261214_log_clock_insertion_span/README.md",
+        "record/audits/legacy_batch39_20261227/trace690696.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace690696_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_log_clock_span.py",
+        "computations/verification/replay_legacy_trace690696_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Log clock-polynomial span and covariance diagonal using separate 695 ramp input."
+    },
+    {
+      "id": "BGS-TRACE-695",
+      "title": "A once-counted nearly full signed ramp on distinct primitive physical labels",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "An exact translated-lag family in the adjacent physical expansion, after retaining only distinct primitive bare orbits and counting every ordered pair once, gives canonical signed band limit 8 gamma, for fixed gamma at most 1/2-10^-50. In particular it takes a positive value nearly 4 even though CUE would require total 8/3. The other signed distinct-orbit contribution would have to be negative, and is not evaluated. Independent 2026-12-27 review: Once-counted nearly full selected ramp of distinct primitive labels.",
+      "evidence": [
+        "evidence/research/20261214_adjacent_translated_ramp/README.md",
+        "record/audits/legacy_batch39_20261227/trace690696.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace690696_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_adjacent_translated_ramp.py",
+        "computations/verification/replay_legacy_trace690696_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TranslatedRampGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Once-counted nearly full selected ramp of distinct primitive labels."
+    },
+    {
+      "id": "BGS-TRACE-696",
+      "title": "Exact full Dirichlet operator and directed common-root spectral clocks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "With the original fixed physical map, the selected translated and same-primitive-orbit pairs carry the full traceless Dirichlet operator up to exponential error, and the complement is exactly its negative plus one rank-one direction to that accuracy. At the single root length 4N, disjoint directed strip families recover the physical clock supertraces and the stated neighboring covariances. This represents but does not estimate the uncontrolled spectral direction. Independent 2026-12-27 review: Full Dirichlet operator and directed common-root spectral clocks; not complete canonical scalar.",
+      "evidence": [
+        "evidence/research/20261214_adjacent_dirichlet_operator/README.md",
+        "record/audits/legacy_batch39_20261227/trace690696.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace690696_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_adjacent_dirichlet_operator.py",
+        "computations/verification/replay_legacy_trace690696_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DirichletOperatorGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Full Dirichlet operator and directed common-root spectral clocks; not complete canonical scalar."
+    },
+    {
+      "id": "BGS-TRACE-697",
+      "title": "The positive translated-family operator for a class of small analytic kicks",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For every fixed positive-trace hyperbolic unimodular integer L congruent to the identity mod 2, either sign of the nonzero twist entry, and each fixed finite real Fourier kick at sufficiently small strength, the selected translated family plus primitive rotations carries the traceless Dirichlet operator to exponential accuracy. The proof includes the exact centered transverse amplitude bound. It controls the selected family, not the general full signed band or mixed imprimitive shores. Independent 2026-12-27 review: Positive translated-family operator for stated small analytic kicks; no generic unmarked canonical estimate.",
+      "evidence": [
+        "evidence/research/20261214_general_translated_ramp/README.md",
+        "record/audits/legacy_batch41_20261227/trace697703.md",
+        "evidence/executions/20261227/legacy_batch41/replay_legacy_trace697703_independent_guards.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_general_translated_ramp.py",
+        "computations/verification/replay_legacy_trace697703_independent_guards.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Positive translated-family operator for stated small analytic kicks; no generic unmarked canonical estimate."
+    },
+    {
+      "id": "BGS-TRACE-698",
+      "title": "Balanced complementary decks obstruct absolute degree-zero estimates",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the literal original map, polynomially many canonical balanced deck classes represent complementary lag-zero subtotals to exponential signed accuracy, while their degree-zero ordered Lie terms alone have canonical-band absolute mass of order at least N. This is a method obstruction to taking absolute values, not a lower bound for the signed residual. Independent 2026-12-27 review: Balanced complementary deck obstruction for absolute degree-zero estimates, exact odd shell formulas.",
+      "evidence": [
+        "evidence/research/20261214_balanced_deck_obstruction/README.md",
+        "record/audits/legacy_batch41_20261227/trace697703.md",
+        "evidence/executions/20261227/legacy_batch41/replay_legacy_trace697703_independent_guards.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_balanced_deck_obstruction.py",
+        "computations/verification/replay_legacy_trace697703_independent_guards.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Balanced complementary deck obstruction for absolute degree-zero estimates, exact odd shell formulas."
+    },
+    {
+      "id": "BGS-TRACE-699",
+      "title": "Signed degree-zero band cancellation at the literal kick on seven powers",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "At the literal fixed nonzero kick along seven-power dimensions the full folded lag-zero degree-zero adjacent subtotal tends to zero, with O(1/log N) total signed band energy. The proof uses the exact short-time Weyl symbol, fixed stable-line finite type, ordinary alias Parseval and the bare valuation-shell spectrum. It gives no bound for a separately masked balanced subtotal, higher-order words, or the full physical plateau. Independent 2026-12-27 review: Signed literal 7-power degree-zero band cancellation in stated sector.",
+      "evidence": [
+        "evidence/research/20261214_degree_zero_signed/README.md",
+        "record/audits/legacy_batch41_20261227/trace697703.md",
+        "evidence/executions/20261227/legacy_batch41/replay_legacy_trace697703_independent_guards.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_degree_zero_signed_cancellation.py",
+        "computations/verification/replay_legacy_trace697703_independent_guards.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Signed literal 7-power degree-zero band cancellation in stated sector."
+    },
+    {
+      "id": "BGS-TRACE-700",
+      "title": "Uniform physical-insertion degree-zero kick crossover on fixed odd prime sets",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For every fixed parity-compatible hyperbolic linear part and finite real nonconstant Fourier kick, uniformly at sufficiently small couplings and along dimensions supported on any fixed finite set of odd primes, the complete folded degree-zero trace vector equals the bare one times the classical characteristic function at N times the kick, with O(1/log N) squared band error. The original signed canonical bare calibration is 187432/114095. Split, inert, and ramified odd primes are included. Lean checks the integer valuation, adjugate divisibility and rational coefficient, not the analytic estimate. Neither separately masked nor higher-order or full physical plateaux are inferred. Independent 2026-12-27 review: Uniform physical insertion crossover on fixed odd prime sets; finite tower distinctions.",
+      "evidence": [
+        "evidence/research/20261214_degree_zero_crossover/README.md",
+        "record/audits/legacy_batch41_20261227/trace697703.md",
+        "evidence/executions/20261227/legacy_batch41/replay_legacy_trace697703_independent_guards.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_degree_zero_shell_characters_general.py",
+        "computations/verification/replay_native_physical_degree_zero_crossover.py",
+        "computations/verification/replay_native_physical_kick_classical_multiplier.py",
+        "computations/verification/replay_legacy_trace697703_independent_guards.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DegreeZeroGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 4,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Uniform physical insertion crossover on fixed odd prime sets; finite tower distinctions."
     },
     {
       "id": "BGS-TRACE-701",
       "title": "Power saving for every signed midpoint Fourier mode at the literal kick",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "With the original nonzero kick and actual adjacent insertion, every fixed-in-clock Fourier mode of the midpoint deck label has power-small fully folded degree-zero signed band, uniformly in the mode, even at singular clocks, on dimensions supported on any fixed finite set of odd primes. The proof uses commuting coarse Weyl projectors and a translated action finite-type estimate. No higher-Lie-order conclusion. Lean covers the coarse annihilator, isotropy and midpoint parity only.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "With the original nonzero kick and actual adjacent insertion, every fixed-in-clock Fourier mode of the midpoint deck label has power-small fully folded degree-zero signed band, uniformly in the mode, even at singular clocks, on dimensions supported on any fixed finite set of odd primes. The proof uses commuting coarse Weyl projectors and a translated action finite-type estimate. No higher-Lie-order conclusion. Lean covers the coarse annihilator, isotropy and midpoint parity only. Independent 2026-12-27 review: Every signed midpoint Fourier mode has stated power saving, no unjustified total mode summation.",
       "evidence": [
-        "evidence/research/20261214_degree_zero_midpoint/README.md"
+        "evidence/research/20261214_degree_zero_midpoint/README.md",
+        "record/audits/legacy_batch41_20261227/trace697703.md",
+        "evidence/executions/20261227/legacy_batch41/replay_legacy_trace697703_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_physical_degree_zero_midpoint_modes.py"
+        "computations/verification/replay_native_physical_degree_zero_midpoint_modes.py",
+        "computations/verification/replay_legacy_trace697703_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/WeylCoarseGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Every signed midpoint Fourier mode has stated power saving, no unjustified total mode summation."
     },
     {
       "id": "BGS-TRACE-702",
       "title": "Power-small signed degree-zero band in the actual translated complement",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the literal original map on dimensions supported on any fixed finite set of odd primes, the actual complement after deleting translated pairs and same-orbit and imprimitive shores has power-small signed degree-zero band. The explicitly balanced sharp subset from the absolute obstruction also has signed power saving. Long-return coarse Weyl support bounds the spectral groups entering the deleted translated lags. This does not bound higher Lie orders, arbitrary deck masks, or the full fixed-kick spectral law.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the literal original map on dimensions supported on any fixed finite set of odd primes, the actual complement after deleting translated pairs and same-orbit and imprimitive shores has power-small signed degree-zero band. The explicitly balanced sharp subset from the absolute obstruction also has signed power saving. Long-return coarse Weyl support bounds the spectral groups entering the deleted translated lags. This does not bound higher Lie orders, arbitrary deck masks, or the full fixed-kick spectral law. Independent 2026-12-27 review: Power-small actual complementary signed degree-zero band; canceled decks handled by separation and Fourier polygon tails.",
       "evidence": [
-        "evidence/research/20261214_degree_zero_midpoint/README.md"
+        "evidence/research/20261214_degree_zero_midpoint/README.md",
+        "record/audits/legacy_batch41_20261227/trace697703.md",
+        "evidence/executions/20261227/legacy_batch41/replay_legacy_trace697703_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_physical_degree_zero_midpoint_modes.py"
+        "computations/verification/replay_native_physical_degree_zero_midpoint_modes.py",
+        "computations/verification/replay_legacy_trace697703_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/WeylCoarseGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Power-small actual complementary signed degree-zero band; canceled decks handled by separation and Fourier polygon tails."
     },
     {
       "id": "BGS-TRACE-703",
       "title": "Exact active endpoint supports in the actual translated and complementary sets",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "On the actual primitive distinct-orbit complement, every fixed finite system of allowed dates at bounded distance from the ends has the exact support crossover from signed Möbius multipliers at sufficiently small couplings. For the literal two endpoints the singleton supports give the bare complementary limit, and the support requiring both endpoints gives minus twice that limit, so these nonzero terms cancel to leading order. The degree-zero true complement has the uniform classical multiplier. No arbitrary lengthening active packet, higher-order sum, or full form-factor law is inferred.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "On the actual primitive distinct-orbit complement, every fixed finite system of allowed dates at bounded distance from the ends has the exact support crossover from signed Möbius multipliers at sufficiently small couplings. For the literal two endpoints the singleton supports give the bare complementary limit, and the support requiring both endpoints gives minus twice that limit, so these nonzero terms cancel to leading order. The degree-zero true complement has the uniform classical multiplier. No arbitrary lengthening active packet, higher-order sum, or full form-factor law is inferred. Independent 2026-12-27 review: Exact active endpoint supports in actual translated/complementary sets with finite packet-power companions.",
       "evidence": [
-        "evidence/research/20261214_degree_zero_endpoint_support/README.md"
+        "evidence/research/20261214_degree_zero_endpoint_support/README.md",
+        "record/audits/legacy_batch41_20261227/trace697703.md",
+        "evidence/executions/20261227/legacy_batch41/replay_legacy_trace697703_independent_guards.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_physical_degree_zero_crossover.py",
         "computations/verification/replay_native_physical_degree_zero_all_midpoint_masks.py",
         "computations/verification/replay_native_physical_degree_zero_endpoint_support.py",
-        "computations/verification/replay_native_degree_zero_finite_packets.py"
+        "computations/verification/replay_native_degree_zero_finite_packets.py",
+        "computations/verification/replay_legacy_trace697703_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/DegreeZeroGuard.lean",
         "formalization/Bgs/WeylCoarseGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 4,
+        "evidence": 3,
+        "verifiers": 5,
         "formalization": 2
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exact active endpoint supports in actual translated/complementary sets with finite packet-power companions."
     },
     {
       "id": "BGS-TRACE-704",
       "title": "Matched signed growing interior resonances on the actual geometric complement",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "On the literal fixed-coupling seven-power family, a growing list of exact one-date active interior supports with both gaps at coarse bare returns has positive canonical signed true-complement limit 80600387828744/10071566693925. Adjacent matching within each half selects true two-date supports with the negative of that limit; both selected translated bands vanish. The diagonal matching slice is separately calibrated. This pairs concrete nonzero interior supports, not all higher orders, and does not determine the full residual.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "On the literal fixed-coupling seven-power family, a growing list of exact one-date active interior supports with both gaps at coarse bare returns has positive canonical signed true-complement limit 80600387828744/10071566693925. Adjacent matching within each half selects true two-date supports with the negative of that limit; both selected translated bands vanish. The diagonal matching slice is separately calibrated. This pairs concrete nonzero interior supports, not all higher orders, and does not determine the full residual. Independent 2026-12-27 review: Matched signed growing interior resonances in actual complementary geometry.",
       "evidence": [
-        "evidence/research/20261214_resonant_interior/README.md"
+        "evidence/research/20261214_resonant_interior/README.md",
+        "record/audits/legacy_batch39_20261227/trace704710.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace704710_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_physical_resonant_interior_profiles.py"
+        "computations/verification/replay_native_physical_resonant_interior_profiles.py",
+        "computations/verification/replay_legacy_trace704710_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/ResonantInteriorGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Matched signed growing interior resonances in actual complementary geometry."
     },
     {
       "id": "BGS-TRACE-705",
       "title": "Extensive negative two-date family at an actual interior scalar return",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "At the literal seven-power clock m=12N/7 and central date b=6N/7, the exact supports with only b and one other date active give total signed −12N/7+o(N) on the true complementary pair set, while the actual translated subtotal of this family is o(N). The canonical weighted contribution is −192N/343+o(N). All remaining true-complement supports together compensate it to leading order. Localization to size at least three containing b holds only before geometric restriction. No full plateau or alternate law is inferred.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "At the literal seven-power clock m=12N/7 and central date b=6N/7, the exact supports with only b and one other date active give total signed −12N/7+o(N) on the true complementary pair set, while the actual translated subtotal of this family is o(N). The canonical weighted contribution is −192N/343+o(N). All remaining true-complement supports together compensate it to leading order. Localization to size at least three containing b holds only before geometric restriction. No full plateau or alternate law is inferred. Independent 2026-12-27 review: Negative selected two-date family at interior scalar return.",
       "evidence": [
-        "evidence/research/20261214_resonant_interior/README.md"
+        "evidence/research/20261214_resonant_interior/README.md",
+        "record/audits/legacy_batch39_20261227/trace704710.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace704710_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_physical_resonant_interior_profiles.py"
+        "computations/verification/replay_native_physical_resonant_interior_profiles.py",
+        "computations/verification/replay_legacy_trace704710_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/ResonantInteriorGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Negative selected two-date family at interior scalar return."
     },
     {
       "id": "BGS-TRACE-706",
       "title": "Central-mark operator and localized extensive higher-order compensation",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "The translated-pair operator on tracer and central mark is a Dirichlet operator tensored with the single integer zero central mode, up to bounded logarithmic error, at the literal kick and a central position with fixed margin. Consequently a single missing kick erases the translated limit, with a uniform classical crossover. At the exact odd scalar-return star clock the true complementary supports containing the central date and at least three active dates contribute +12N/7+o(N), compensating the extensive negative star. This is a fixed-clock higher-support identity and comparison-word operator, not an evaluation of the full physical plateau.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "The translated-pair operator on tracer and central mark is a Dirichlet operator tensored with the single integer zero central mode, up to bounded logarithmic error, at the literal kick and a central position with fixed margin. Consequently a single missing kick erases the translated limit, with a uniform classical crossover. At the exact odd scalar-return star clock the true complementary supports containing the central date and at least three active dates contribute +12N/7+o(N), compensating the extensive negative star. This is a fixed-clock higher-support identity and comparison-word operator, not an evaluation of the full physical plateau. Independent 2026-12-27 review: Central marked operator and localized extensive compensation only fixed star clock.",
       "evidence": [
-        "evidence/research/20261214_central_mark_operator/README.md"
+        "evidence/research/20261214_central_mark_operator/README.md",
+        "record/audits/legacy_batch39_20261227/trace704710.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace704710_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_physical_interior_one_hole_operator.py"
+        "computations/verification/replay_native_physical_interior_one_hole_operator.py",
+        "computations/verification/replay_legacy_trace704710_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/CentralMarkGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Central marked operator and localized extensive compensation only fixed star clock."
     },
     {
       "id": "BGS-TRACE-707",
       "title": "Joint signed activation law on a growing grid of physical dates",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "The true once-counted translated family at fixed literal kick has a power-close signed joint activation marginal on a growing separated central date grid, in the sum of absolute errors over all subsets. The comparison weights are independent Bernoulli factors with inactivity probability equal to the squared integer zero-mode of the kick. Requiring all O(N/log²N) prescribed dates active retains the canonical translated limit when only o(N) lags are omitted. No positivity of original terms, breakpoint ensemble, result for arbitrary date meshes, or full signed complement is claimed.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "The true once-counted translated family at fixed literal kick has a power-close signed joint activation marginal on a growing separated central date grid, in the sum of absolute errors over all subsets. The comparison weights are independent Bernoulli factors with inactivity probability equal to the squared integer zero-mode of the kick. Requiring all O(N/log²N) prescribed dates active retains the canonical translated limit when only o(N) lags are omitted. No positivity of original terms, breakpoint ensemble, result for arbitrary date meshes, or full signed complement is claimed. Independent 2026-12-27 review: Joint signed activation on growing separated physical grid, not whole raw total.",
       "evidence": [
-        "evidence/research/20261214_interior_activation_law/README.md"
+        "evidence/research/20261214_interior_activation_law/README.md",
+        "record/audits/legacy_batch39_20261227/trace704710.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace704710_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_physical_interior_activation_law.py"
+        "computations/verification/replay_native_physical_interior_activation_law.py",
+        "computations/verification/replay_legacy_trace704710_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/ActivationLawGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Joint signed activation on growing separated physical grid, not whole raw total."
     },
     {
       "id": "BGS-TRACE-708",
       "title": "Sharp activation deficit from two persistent critical circles",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "At the literal fixed nonzero kick the inactivity parameter in the growing signed activation law is of exact order 1/N, with leading coefficient an explicit two-circle interference term oscillating in 2Nτ. It gives the sharp h/N deficit for the selected all-active profile. The coefficient has the arcsine limit under empirical odd-dimension sampling and infinitely many accumulation values on the seven-power tower; tower equidistribution and the full physical spectral law are not asserted.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "At the literal fixed nonzero kick the inactivity parameter in the growing signed activation law is of exact order 1/N, with leading coefficient an explicit two-circle interference term oscillating in 2Nτ. It gives the sharp h/N deficit for the selected all-active profile. The coefficient has the arcsine limit under empirical odd-dimension sampling and infinitely many accumulation values on the seven-power tower; tower equidistribution and the full physical spectral law are not asserted. Independent 2026-12-27 review: Arcsine odd N and infinite accumulation on seven tower, not equidistribution.",
       "evidence": [
-        "evidence/research/20261214_interior_activation_law/README.md"
+        "evidence/research/20261214_interior_activation_law/README.md",
+        "record/audits/legacy_batch39_20261227/trace704710.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace704710_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_physical_activation_two_circles.py",
-        "computations/verification/replay_native_physical_interior_activation_law.py"
+        "computations/verification/replay_native_physical_interior_activation_law.py",
+        "computations/verification/replay_legacy_trace704710_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/ActivationLawGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 2,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-709",
-      "title": "Full physical midpoint characters are exact clock-independent insertions",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "Every fixed physical geometric midpoint Fourier mode on the full unfiltered exact pair expansion equals a zero-boundary physical trace square with a clock-independent unitary insertion, up to exponential error. This uses a single exact compatible lift, no boundary average and no degree-zero substitution. The insertion exactly transforms under Ad_U by the integral toral action and has N^-3/5 normalized Hilbert--Schmidt error from the center-projected symbol given by the inverse structural conjugacy. Square-root band comparison is unconditional; squared-energy convergence requires boundedness of at least one band. No full plateau is asserted.",
-      "evidence": [
-        "evidence/research/20261214_midpoint_holonomy/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_midpoint_holonomy.py",
-        "computations/verification/replay_native_physical_midpoint_path.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/MidpointHolonomyGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 2,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-710",
-      "title": "True complementary midpoint matrix is a physical Gram minus one explicit direction",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For every fixed finite list of bare endpoint midpoint characters, the actual true-complementary signed matrix equals the positive Gram of clock-independent marked traces of the fixed physical map minus one explicit 8γ rank-one direction from the means of inverse-conjugacy characters, with power-small error. This uses all physical flight orders, actual pair exclusions without an ensemble and an exact all-fibre scalar. The translated profile is nonuniform for the literal symbol, as the first harmonic mean is nonzero. No bound or limit for the unmarked Gram direction and no full plateau are claimed.",
-      "evidence": [
-        "evidence/research/20261214_midpoint_holonomy/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_midpoint_holonomy.py",
-        "computations/verification/replay_native_physical_midpoint_path.py",
-        "computations/verification/replay_native_physical_midpoint_mixed.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/MidpointHolonomyGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 3,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Arcsine odd N and infinite accumulation on seven tower, not equidistribution."
+    },
+    {
+      "id": "BGS-TRACE-709",
+      "title": "Full physical midpoint characters are exact clock-independent insertions",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Every fixed physical geometric midpoint Fourier mode on the full unfiltered exact pair expansion equals a zero-boundary physical trace square with a clock-independent unitary insertion, up to exponential error. This uses a single exact compatible lift, no boundary average and no degree-zero substitution. The insertion exactly transforms under Ad_U by the integral toral action and has N^-3/5 normalized Hilbert--Schmidt error from the center-projected symbol given by the inverse structural conjugacy. Square-root band comparison is unconditional; squared-energy convergence requires boundedness of at least one band. No full plateau is asserted. Independent 2026-12-27 review: Full midpoint characters exact insertion, quantitative error from companion symbol.",
+      "evidence": [
+        "evidence/research/20261214_midpoint_holonomy/README.md",
+        "record/audits/legacy_batch39_20261227/trace704710.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace704710_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_midpoint_holonomy.py",
+        "computations/verification/replay_native_physical_midpoint_path.py",
+        "computations/verification/replay_legacy_trace704710_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MidpointHolonomyGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Full midpoint characters exact insertion, quantitative error from companion symbol."
+    },
+    {
+      "id": "BGS-TRACE-710",
+      "title": "True complementary midpoint matrix is a physical Gram minus one explicit direction",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For every fixed finite list of bare endpoint midpoint characters, the actual true-complementary signed matrix equals the positive Gram of clock-independent marked traces of the fixed physical map minus one explicit 8γ rank-one direction from the means of inverse-conjugacy characters, with power-small error. This uses all physical flight orders, actual pair exclusions without an ensemble and an exact all-fibre scalar. The translated profile is nonuniform for the literal symbol, as the first harmonic mean is nonzero. No bound or limit for the unmarked Gram direction and no full plateau are claimed. Independent 2026-12-27 review: Complementary midpoint Gram minus one explicit direction, marked rank-one negative not unmarked sum.",
+      "evidence": [
+        "evidence/research/20261214_midpoint_holonomy/README.md",
+        "record/audits/legacy_batch39_20261227/trace704710.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace704710_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_midpoint_holonomy.py",
+        "computations/verification/replay_native_physical_midpoint_path.py",
+        "computations/verification/replay_native_physical_midpoint_mixed.py",
+        "computations/verification/replay_legacy_trace704710_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MidpointHolonomyGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 4,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Complementary midpoint Gram minus one explicit direction, marked rank-one negative not unmarked sum."
     },
     {
       "id": "BGS-TRACE-711",
       "title": "Unconditional physical smooth endpoint Gram and constant-only subtraction",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For fixed physical smooth endpoint observables on the original kicked map, the actual true-complementary signed matrix is the Gram of ordinary physical trace vectors with those Weyl insertions minus 8γ times their area means, with unconditional O(1/log N) squared-band error. The separated integer pulses give O(1/N) all-fibre normalized Hilbert--Schmidt insertion accuracy and preserve the centered sum before any character bound. On a fixed finite set of nonconstant physical Weyl tests the explicit negative subtraction vanishes. No conclusion for the unmarked spectral energy, arbitrary N-dependent masks, or the full spectral law is inferred.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For fixed physical smooth endpoint observables on the original kicked map, the actual true-complementary signed matrix is the Gram of ordinary physical trace vectors with those Weyl insertions minus 8γ times their area means, with unconditional O(1/log N) squared-band error. The separated integer pulses give O(1/N) all-fibre normalized Hilbert--Schmidt insertion accuracy and preserve the centered sum before any character bound. On a fixed finite set of nonconstant physical Weyl tests the explicit negative subtraction vanishes. No conclusion for the unmarked spectral energy, arbitrary N-dependent masks, or the full spectral law is inferred. Independent 2026-12-27 review: Unconditional smooth endpoint Gram and constant-only removal, selected physical coefficient.",
       "evidence": [
-        "evidence/research/20261214_physical_endpoint_tests/README.md"
+        "evidence/research/20261214_physical_endpoint_tests/README.md",
+        "record/audits/legacy_batch39_20261227/trace711717.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace711717_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_physical_midpoint_physical_tests.py",
-        "computations/verification/replay_native_physical_endpoint_pulse_mesh.py"
+        "computations/verification/replay_native_physical_endpoint_pulse_mesh.py",
+        "computations/verification/replay_legacy_trace711717_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/PulseMeshGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Unconditional smooth endpoint Gram and constant-only removal, selected physical coefficient."
+    },
+    {
+      "id": "BGS-TRACE-712",
+      "title": "Exact signed spectral-overlap transport on the full physical plateau",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "The unmodified zero-boundary physical map at fixed tau=10^-80 has canonical strict-plateau second moment below 2 for all 59 finite seven-power dimensions 3<=n<=61. Bistochastic overlap transport and the exact signed periodic kernel give a two-sided limit 187432/114095 when the coupling instead varies with |tau_N| N^(3/2) sqrt(log N)->0. No fixed nonzero coupling subsequence or limiting Sine2 claim is made. Independent 2026-12-27 review: Signed spectral-overlap transport across full plateau; tower inputs with stated scope.",
+      "evidence": [
+        "evidence/research/20261214_plateau_signed_transport/README.md",
+        "record/audits/legacy_batch39_20261227/trace711717.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace711717_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_physical_plateau_signed_transport.py",
+        "computations/verification/replay_legacy_trace711717_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePlateauTransportGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
         "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-712",
-      "title": "Exact signed spectral-overlap transport on the full physical plateau",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "The unmodified zero-boundary physical map at fixed tau=10^-80 has canonical strict-plateau second moment below 2 for all 59 finite seven-power dimensions 3<=n<=61. Bistochastic overlap transport and the exact signed periodic kernel give a two-sided limit 187432/114095 when the coupling instead varies with |tau_N| N^(3/2) sqrt(log N)->0. No fixed nonzero coupling subsequence or limiting Sine2 claim is made.",
-      "evidence": [
-        "evidence/research/20261214_plateau_signed_transport/README.md"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
       ],
-      "verifiers": [
-        "computations/verification/replay_native_physical_plateau_signed_transport.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/NativePlateauTransportGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "spof_detail": "Signed spectral-overlap transport across full plateau; tower inputs with stated scope."
     },
     {
       "id": "BGS-TRACE-713",
       "title": "A necessary nonlocal signed contribution for the actual strict plateau",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "At literal fixed strength and zero boundary, for each fixed lag range the true complementary pair functional on a nonnegative near-unit-area smooth mask separated from all of its encounter graphs equals its mean times V_N minus 8 gamma and a nonnegative physical marked energy, up to O(1/log N). A finite nonnegative product decomposition provides separated windows. Negative liminf for one fixed pair and near-full negative mask aggregate follow if V_N tends to 8/3; the inequality alone does not determine V_N or control lags growing with N.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "At literal fixed strength and zero boundary, for each fixed lag range the true complementary pair functional on a nonnegative near-unit-area smooth mask separated from all of its encounter graphs equals its mean times V_N minus 8 gamma and a nonnegative physical marked energy, up to O(1/log N). A finite nonnegative product decomposition provides separated windows. Negative liminf for one fixed pair and near-full negative mask aggregate follow if V_N tends to 8/3; the inequality alone does not determine V_N or control lags growing with N. Independent 2026-12-27 review: Necessary nonlocal signed contribution for strict plateau, no sign of complete statistic.",
       "evidence": [
-        "evidence/research/20261214_plateau_far_windows/README.md"
+        "evidence/research/20261214_plateau_far_windows/README.md",
+        "record/audits/legacy_batch39_20261227/trace711717.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace711717_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_physical_plateau_far_sign.py"
+        "computations/verification/replay_native_physical_plateau_far_sign.py",
+        "computations/verification/replay_legacy_trace711717_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFarPlateauGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Necessary nonlocal signed contribution for strict plateau, no sign of complete statistic."
     },
     {
       "id": "BGS-TRACE-714",
       "title": "Exact holonomy covariance and logarithmically separated signed plateau tests",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the unmodified fixed-strength physical map, exact holonomy covariance in the integer Weyl algebra gives positive smooth midpoint masks separated by at least N^(-1/8)/4 from all prescribed lags up to a constant times log N, at any fixed area loss. Joint lag growth of order sqrt(log N) and area tending to one requires the entire signed gap under the CUE band hypothesis. No scalar limit or claim for all Heisenberg lags is made.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the unmodified fixed-strength physical map, exact holonomy covariance in the integer Weyl algebra gives positive smooth midpoint masks separated by at least N^(-1/8)/4 from all prescribed lags up to a constant times log N, at any fixed area loss. Joint lag growth of order sqrt(log N) and area tending to one requires the entire signed gap under the CUE band hypothesis. No scalar limit or claim for all Heisenberg lags is made. Independent 2026-12-27 review: Exact holonomy covariance and logarithmically separated tests.",
       "evidence": [
-        "evidence/research/20261214_logarithmic_far_windows/README.md"
+        "evidence/research/20261214_logarithmic_far_windows/README.md",
+        "record/audits/legacy_batch39_20261227/trace711717.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace711717_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_physical_far_log_clocks.py"
+        "computations/verification/replay_native_physical_far_log_clocks.py",
+        "computations/verification/replay_legacy_trace711717_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFarClockScaleGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exact holonomy covariance and logarithmically separated tests."
     },
     {
       "id": "BGS-TRACE-715",
       "title": "A fixed pair of separated physical windows with an all-dimension signed identity",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "A measurable marker tower with smooth compactly separated levels constructs one fixed nonnegative product window in any fixed lag range. Its normalized real signed complement equals the physical V_N minus 8 gamma and a nonnegative marked energy up to O(1/log N), hence under CUE has the negative limsup along the complete odd dimension sequence, not merely a subsequential choice of windows. The scalar fixed-coupling plateau is unresolved.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "A measurable marker tower with smooth compactly separated levels constructs one fixed nonnegative product window in any fixed lag range. Its normalized real signed complement equals the physical V_N minus 8 gamma and a nonnegative marked energy up to O(1/log N), hence under CUE has the negative limsup along the complete odd dimension sequence, not merely a subsequential choice of windows. The scalar fixed-coupling plateau is unresolved. Independent 2026-12-27 review: Two fixed separated physical windows all-dimension signed identity.",
       "evidence": [
-        "evidence/research/20261214_logarithmic_far_windows/README.md"
+        "evidence/research/20261214_logarithmic_far_windows/README.md",
+        "record/audits/legacy_batch39_20261227/trace711717.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace711717_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_physical_two_windows.py"
+        "computations/verification/replay_native_physical_two_windows.py",
+        "computations/verification/replay_legacy_trace711717_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFarClockScaleGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Two fixed separated physical windows all-dimension signed identity."
     },
     {
       "id": "BGS-TRACE-716",
       "title": "Two-sided scalar transfer to an almost-full separated physical mask",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the literal original map, a shrinking exceptional periodic bump has negligible exact marked clock energy. With the stated logarithmic geometry budget the true far smooth mask divided by its area equals V_N minus 8 gamma up to O((log N)^(-1/4)), without assuming bounded band energy, a sign, or a limiting law. The mask is separated on the indicated scales; no unweighted hard-cut or evaluation of the scalar is asserted.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the literal original map, a shrinking exceptional periodic bump has negligible exact marked clock energy. With the stated logarithmic geometry budget the true far smooth mask divided by its area equals V_N minus 8 gamma up to O((log N)^(-1/4)), without assuming bounded band energy, a sign, or a limiting law. The mask is separated on the indicated scales; no unweighted hard-cut or evaluation of the scalar is asserted. Independent 2026-12-27 review: Two-sided scalar transfer to almost-full separated mask, no unrestricted remainder conclusion.",
       "evidence": [
-        "evidence/research/20261214_logarithmic_far_windows/README.md"
+        "evidence/research/20261214_logarithmic_far_windows/README.md",
+        "record/audits/legacy_batch39_20261227/trace711717.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace711717_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_physical_plateau_far_transfer.py"
+        "computations/verification/replay_native_physical_plateau_far_transfer.py",
+        "computations/verification/replay_legacy_trace711717_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFarClockScaleGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Two-sided scalar transfer to almost-full separated mask, no unrestricted remainder conclusion."
     },
     {
       "id": "BGS-TRACE-717",
       "title": "Direct signed cancellation for adaptive physical Planck graph tubes",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "In the true complementary actual geometric pair sum at the original fixed strength and zero boundary, the sum over clocks of the absolute signed physical Planck-tube subtotal is O(1/log N), uniformly in a choice of center and any logarithmically bounded lag at each clock. This is separate from finite Weyl-label tubes, does not remove a hard union, and does not determine the unmarked spectral limit.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "In the true complementary actual geometric pair sum at the original fixed strength and zero boundary, the sum over clocks of the absolute signed physical Planck-tube subtotal is O(1/log N), uniformly in a choice of center and any logarithmically bounded lag at each clock. This is separate from finite Weyl-label tubes, does not remove a hard union, and does not determine the unmarked spectral limit. Independent 2026-12-27 review: Adaptive physical Planck-graph tube cancellation in stated selected families.",
       "evidence": [
-        "evidence/research/20261214_planck_graph_cancellation/README.md"
+        "evidence/research/20261214_planck_graph_cancellation/README.md",
+        "record/audits/legacy_batch39_20261227/trace711717.md",
+        "evidence/executions/20261227/legacy_batch39/replay_legacy_trace711717_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_physical_planck_graphs.py"
+        "computations/verification/replay_native_physical_planck_graphs.py",
+        "computations/verification/replay_legacy_trace711717_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeGeoPlanckTubeGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Adaptive physical Planck-graph tube cancellation in stated selected families."
     },
     {
       "id": "BGS-TRACE-718",
@@ -31444,432 +31780,544 @@
       "id": "BGS-TRACE-725",
       "title": "Inverse peaks and intensity loss at the logarithmic ceiling of the literal plateau",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the literal original family an unmarked plateau of positive order N/log N forces many large traces at differences in every specified polynomial-size sub-Heisenberg clock set. Along a local weak point-process limit the same normalized energy requires a quantitative loss of intensity, without any moment uniform integrability hypothesis. The exact smooth far-mask sum shares this ceiling implication, but no estimate of the order-one residual or its limit is proved.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the literal original family an unmarked plateau of positive order N/log N forces many large traces at differences in every specified polynomial-size sub-Heisenberg clock set. Along a local weak point-process limit the same normalized energy requires a quantitative loss of intensity, without any moment uniform integrability hypothesis. The exact smooth far-mask sum shares this ceiling implication, but no estimate of the order-one residual or its limit is proved. Independent 2026-12-27 review: Inverse logarithmic ceiling peak and intensity loss only, not actual limiting value.",
       "evidence": [
-        "evidence/research/20261214_plateau_log_inverse/README.md"
+        "evidence/research/20261214_plateau_log_inverse/README.md",
+        "record/audits/legacy_batch42_20261227/trace725731.md",
+        "evidence/executions/20261227/legacy_batch42/replay_legacy_trace725731_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_plateau_inverse_packets.py"
+        "computations/verification/replay_native_plateau_inverse_packets.py",
+        "computations/verification/replay_legacy_trace725731_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativePlateauLogInverseGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Inverse logarithmic ceiling peak and intensity loss only, not actual limiting value."
     },
     {
       "id": "BGS-TRACE-726",
       "title": "Critical short-gap matching and a thin-shell restriction at the literal logarithmic ceiling",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "Every short positive eigenangle gap has a unique shallow critical direction of depth bounded quadratically by the gap. The radial critical and physical smooth bands differ by O(1). On the literal family, positive normalized N/log N energy forces a quantitative fraction of critical roots in a layer of radial thickness proportional to (log N)^2/N^3. There is no order-one BGS limit or plateau estimate.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Every short positive eigenangle gap has a unique shallow critical direction of depth bounded quadratically by the gap. The radial critical and physical smooth bands differ by O(1). On the literal family, positive normalized N/log N energy forces a quantitative fraction of critical roots in a layer of radial thickness proportional to (log N)^2/N^3. There is no order-one BGS limit or plateau estimate. Independent 2026-12-27 review: Critical short-gap matching and necessary thin-shell restriction, not sufficient canonical criterion.",
       "evidence": [
-        "evidence/research/20261214_critical_short_gap/README.md"
+        "evidence/research/20261214_critical_short_gap/README.md",
+        "record/audits/legacy_batch42_20261227/trace725731.md",
+        "evidence/executions/20261227/legacy_batch42/replay_legacy_trace725731_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_critical_short_gap.py"
+        "computations/verification/replay_native_critical_short_gap.py",
+        "computations/verification/replay_legacy_trace725731_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeCriticalShortGapGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Critical short-gap matching and necessary thin-shell restriction, not sufficient canonical criterion."
     },
     {
       "id": "BGS-TRACE-727",
       "title": "First-return moments force robust signed alternation for macroscopic literal peaks",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For every fixed r at its specified polynomial short-clock range, all but logarithmically many macroscopic literal peaks force large compensating signs within the mixed unit-and-nonunit family alone. Strong positive and negative masses after grouping by total nonunit discrepancy and r-1 stable sign changes follow from the first-return moment identity. This is a necessary restriction at logarithmic plateau scale, not a bound for the signed total or a CUE law. A triangular detector preserves these implications with a polynomial individual gain cutoff and O(h log N) exceptional clocks for cutoff h.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For every fixed r at its specified polynomial short-clock range, all but logarithmically many macroscopic literal peaks force large compensating signs within the mixed unit-and-nonunit family alone. Strong positive and negative masses after grouping by total nonunit discrepancy and r-1 stable sign changes follow from the first-return moment identity. This is a necessary restriction at logarithmic plateau scale, not a bound for the signed total or a CUE law. A triangular detector preserves these implications with a polynomial individual gain cutoff and O(h log N) exceptional clocks for cutoff h. Independent 2026-12-27 review: Conditional signed alternation from stated first-return moment bounds.",
       "evidence": [
-        "evidence/research/20261214_first_return_ward/README.md"
+        "evidence/research/20261214_first_return_ward/README.md",
+        "record/audits/legacy_batch42_20261227/trace725731.md",
+        "evidence/executions/20261227/legacy_batch42/replay_legacy_trace725731_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_first_return_ward.py"
+        "computations/verification/replay_native_first_return_ward.py",
+        "computations/verification/replay_legacy_trace725731_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFirstReturnWardGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Conditional signed alternation from stated first-return moment bounds."
     },
     {
       "id": "BGS-TRACE-728",
       "title": "Sharp Weyl-column spreading for the original one-step kick residual",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the literal one-step residual, the maximum first Weyl-column squared mass is comparable to log(2+N tau)/(1+N tau); the sorted mass profile shows that constant captured mass requires order N tau columns at large N. This is a fixed-time symbol and Morse statement, not a result on traces or spectral statistics of long unitary powers.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the literal one-step residual, the maximum first Weyl-column squared mass is comparable to log(2+N tau)/(1+N tau); the sorted mass profile shows that constant captured mass requires order N tau columns at large N. This is a fixed-time symbol and Morse statement, not a result on traces or spectral statistics of long unitary powers. Independent 2026-12-27 review: Sharp one-step original Weyl-column spreading, not long-time mixing.",
       "evidence": [
-        "evidence/research/20261214_weyl_column_morse/README.md"
+        "evidence/research/20261214_weyl_column_morse/README.md",
+        "record/audits/legacy_batch42_20261227/trace725731.md",
+        "evidence/executions/20261227/legacy_batch42/replay_legacy_trace725731_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_weyl_column_morse.py"
+        "computations/verification/replay_native_weyl_column_morse.py",
+        "computations/verification/replay_legacy_trace725731_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeWeylColumnMorseGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Sharp one-step original Weyl-column spreading, not long-time mixing."
     },
     {
       "id": "BGS-TRACE-729",
       "title": "Periodic comparison with a strict trace base and both coordinate gaps",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "A conjugated bare Pell comparison has both coordinate gaps, a strict exponential trace base, and the two nonlinear cuts of TRACE-727, yet a canonical band of order N/log N. The translated comparison can put its residual inside the stated annulus. Both fail the literal sharp Weyl-column test. Neither is a counterexample to the original fixed-strength map.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "A conjugated bare Pell comparison has both coordinate gaps, a strict exponential trace base, and the two nonlinear cuts of TRACE-727, yet a canonical band of order N/log N. The translated comparison can put its residual inside the stated annulus. Both fail the literal sharp Weyl-column test. Neither is a counterexample to the original fixed-strength map. Independent 2026-12-27 review: Abstract periodic comparator with strict base and gaps; not original physical map.",
       "evidence": [
-        "evidence/research/20261214_periodic_coordinate_comparison/README.md"
+        "evidence/research/20261214_periodic_coordinate_comparison/README.md",
+        "record/audits/legacy_batch42_20261227/trace725731.md",
+        "evidence/executions/20261227/legacy_batch42/replay_legacy_trace725731_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_periodic_coordinate_comparison.py"
+        "computations/verification/replay_native_periodic_coordinate_comparison.py",
+        "computations/verification/replay_legacy_trace725731_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeWeylColumnMorseGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Abstract periodic comparator with strict base and gaps; not original physical map."
     },
     {
       "id": "BGS-TRACE-730",
       "title": "Sharp actual joint Weyl arrival Gram by physical mixed-phase estimates",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "The joint row Gram of all literal vertical Weyl-column arrivals has operator norm comparable to N^(-1/2), including its reverse bound from an actual critical zero on the invariant coordinate line. The proof yields uniform suppression on an arbitrary incoming vector. It does not bound the full ordered scalar trace.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "The joint row Gram of all literal vertical Weyl-column arrivals has operator norm comparable to N^(-1/2), including its reverse bound from an actual critical zero on the invariant coordinate line. The proof yields uniform suppression on an arbitrary incoming vector. It does not bound the full ordered scalar trace. Independent 2026-12-27 review: Sharp one-step joint Weyl arrival Gram, physical mixed-phase estimates in stated scope.",
       "evidence": [
-        "evidence/research/20261214_ordered_arrival_gram/README.md"
+        "evidence/research/20261214_ordered_arrival_gram/README.md",
+        "record/audits/legacy_batch42_20261227/trace725731.md",
+        "evidence/executions/20261227/legacy_batch42/replay_legacy_trace725731_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_ordered_arrival.py"
+        "computations/verification/replay_native_ordered_arrival.py",
+        "computations/verification/replay_legacy_trace725731_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeOrderedArrivalGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Sharp one-step joint Weyl arrival Gram, physical mixed-phase estimates in stated scope."
     },
     {
       "id": "BGS-TRACE-731",
       "title": "Suppression of bounded two-return column couplings in the literal mixed marked subtotal",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the specified polynomial short clocks, two consecutive high-count arrivals on one shore with bounded-norm column coupling have negligible first triangular-weighted mixed subtotal. The two discarded histogram cuts are rechecked with all marked-site occurrences pinned. The original all-ones coupling, absolute mixed mass, higher weights, and the Heisenberg band are not controlled.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the specified polynomial short clocks, two consecutive high-count arrivals on one shore with bounded-norm column coupling have negligible first triangular-weighted mixed subtotal. The two discarded histogram cuts are rechecked with all marked-site occurrences pinned. The original all-ones coupling, absolute mixed mass, higher weights, and the Heisenberg band are not controlled. Independent 2026-12-27 review: Bounded-norm coupled mark and pinned two-return cuts, not unrestricted scalar.",
       "evidence": [
-        "evidence/research/20261214_ordered_arrival_marks/README.md"
+        "evidence/research/20261214_ordered_arrival_marks/README.md",
+        "record/audits/legacy_batch42_20261227/trace725731.md",
+        "evidence/executions/20261227/legacy_batch42/replay_legacy_trace725731_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_ordered_arrival.py"
+        "computations/verification/replay_native_ordered_arrival.py",
+        "computations/verification/replay_legacy_trace725731_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeOrderedArrivalGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Bounded-norm coupled mark and pinned two-return cuts, not unrestricted scalar."
     },
     {
       "id": "BGS-TRACE-732",
       "title": "Ordered first returns at prescribed roots inside the literal Heisenberg band",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "At actual Heisenberg clocks, fixed rooted first and last short-return gaps factor exactly as a small fixed insertion and an unrestricted physical flight. The combined two-return bins have vanishing total band cost at double logarithmic length and three-return bins have a power saving at sufficiently short logarithmic length. The result is rooted, not arbitrary history deletion.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "At actual Heisenberg clocks, fixed rooted first and last short-return gaps factor exactly as a small fixed insertion and an unrestricted physical flight. The combined two-return bins have vanishing total band cost at double logarithmic length and three-return bins have a power saving at sufficiently short logarithmic length. The result is rooted, not arbitrary history deletion. Independent 2026-12-27 review: Ordered first return at prescribed roots in strict literal Heisenberg band, not whole unmarked energy.",
       "evidence": [
-        "evidence/research/20261214_cyclic_heisenberg_returns/README.md"
+        "evidence/research/20261214_cyclic_heisenberg_returns/README.md",
+        "record/audits/legacy_batch40_20261227/trace732738.md",
+        "evidence/executions/20261227/legacy_batch40/replay_legacy_trace732738_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_cyclic_heisenberg.py",
-        "computations/verification/replay_native_cyclic_heisenberg_physical.py"
+        "computations/verification/replay_native_cyclic_heisenberg_physical.py",
+        "computations/verification/replay_legacy_trace732738_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeCyclicLocalRepeatGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 2,
+        "evidence": 3,
+        "verifiers": 3,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Ordered first return at prescribed roots in strict literal Heisenberg band, not whole unmarked energy."
     },
     {
       "id": "BGS-TRACE-733",
       "title": "Cyclic low-rank path replacement for the original unmarked Heisenberg energy",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For exact repeats, all cyclic windows of rank at least four at double-logarithmic length or rank at least five at short logarithmic length are removed from the original band at additive o(1) energy cost. Rank three gives square-root energy and finite-target equivalence only. Prescribed relative affine gains with list sizes O(N^delta) obey the corresponding rank exponent. The replacement is spectral-side scalar, not a geometric pair identification or a proof of the plateau.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For exact repeats, all cyclic windows of rank at least four at double-logarithmic length or rank at least five at short logarithmic length are removed from the original band at additive o(1) energy cost. Rank three gives square-root energy and finite-target equivalence only. Prescribed relative affine gains with list sizes O(N^delta) obey the corresponding rank exponent. The replacement is spectral-side scalar, not a geometric pair identification or a proof of the plateau. Independent 2026-12-27 review: Cyclic low-rank path replacement, exact compatible clock clumps and selective replacement.",
       "evidence": [
-        "evidence/research/20261214_cyclic_heisenberg_returns/README.md"
+        "evidence/research/20261214_cyclic_heisenberg_returns/README.md",
+        "record/audits/legacy_batch40_20261227/trace732738.md",
+        "evidence/executions/20261227/legacy_batch40/replay_legacy_trace732738_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_cyclic_heisenberg.py",
         "computations/verification/replay_native_cyclic_direct_windows.py",
-        "computations/verification/replay_native_cyclic_heisenberg_physical.py"
+        "computations/verification/replay_native_cyclic_heisenberg_physical.py",
+        "computations/verification/replay_legacy_trace732738_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeCyclicLocalRepeatGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 3,
+        "evidence": 3,
+        "verifiers": 4,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Cyclic low-rank path replacement, exact compatible clock clumps and selective replacement."
     },
     {
       "id": "BGS-TRACE-734",
       "title": "Sharp uniform operator norm of identified physical open kernels",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For all physical open lengths and prescribed rank-j affine identifications, the operator norm is at most C^r N^(-j/2). The bound is sharp as a uniform exponent over admissible shifts and extends to exact-pattern inversion. The signed kernels and their original grid aliases are retained.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For all physical open lengths and prescribed rank-j affine identifications, the operator norm is at most C^r N^(-j/2). The bound is sharp as a uniform exponent over admissible shifts and extends to exact-pattern inversion. The signed kernels and their original grid aliases are retained. Independent 2026-12-27 review: Uniform identified open kernel norm in stated aperture and sector.",
       "evidence": [
-        "evidence/research/20261214_identified_operator_rank_three/README.md"
+        "evidence/research/20261214_identified_operator_rank_three/README.md",
+        "record/audits/legacy_batch40_20261227/trace732738.md",
+        "evidence/executions/20261227/legacy_batch40/replay_legacy_trace732738_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_identified_path_twist.py",
-        "computations/verification/replay_native_identified_path_operator_physical.py"
+        "computations/verification/replay_native_identified_path_operator_physical.py",
+        "computations/verification/replay_legacy_trace732738_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeIdentifiedPathSchurGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 2,
+        "evidence": 3,
+        "verifiers": 3,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Uniform identified open kernel norm in stated aperture and sector."
     },
     {
       "id": "BGS-TRACE-735",
       "title": "Exact single rank-three clock insertion after logarithmic cyclic pruning",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For pure equality tests at sufficiently short logarithmic windows, the physical rank-three discarded trace is one explicit cyclic rank-three insertion up to power-small weighted l2 error. Its anchored shapes contain at most six active dates. The rank-three insertion itself is not estimated, and no additive squared-energy bound or form-factor limit is asserted.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For pure equality tests at sufficiently short logarithmic windows, the physical rank-three discarded trace is one explicit cyclic rank-three insertion up to power-small weighted l2 error. Its anchored shapes contain at most six active dates. The rank-three insertion itself is not estimated, and no additive squared-energy bound or form-factor limit is asserted. Independent 2026-12-27 review: Exact single rank-three insertion after logarithmic cyclic pruning, not unrestricted high rank.",
       "evidence": [
-        "evidence/research/20261214_identified_operator_rank_three/README.md"
+        "evidence/research/20261214_identified_operator_rank_three/README.md",
+        "record/audits/legacy_batch40_20261227/trace732738.md",
+        "evidence/executions/20261227/legacy_batch40/replay_legacy_trace732738_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_rank_three_single_clump.py",
         "computations/verification/replay_native_rank_three_single_clump_physical.py",
-        "computations/verification/replay_native_rank_three_single_clump_independent.py"
+        "computations/verification/replay_native_rank_three_single_clump_independent.py",
+        "computations/verification/replay_legacy_trace732738_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeIdentifiedPathSchurGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 3,
+        "evidence": 3,
+        "verifiers": 4,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exact single rank-three insertion after logarithmic cyclic pruning, not unrestricted high rank."
     },
     {
       "id": "BGS-TRACE-736",
       "title": "Signed short-clock overlaps of anchored physical path kernels",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "An anchored rank-j affine open kernel has normalized overlap with a signed closing power bounded by C^(s+|k|+1) N^(-(j+1)/2), with a further square-root gain for distinct terminal classes. The rank-three insertion has a small signed Fejer projection at short logarithmic bandwidth, not a bound at Heisenberg clocks.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "An anchored rank-j affine open kernel has normalized overlap with a signed closing power bounded by C^(s+|k|+1) N^(-(j+1)/2), with a further square-root gain for distinct terminal classes. The rank-three insertion has a small signed Fejer projection at short logarithmic bandwidth, not a bound at Heisenberg clocks. Independent 2026-12-27 review: Signed short-clock overlaps of anchored physical kernels, prescribed profile restrictions.",
       "evidence": [
-        "evidence/research/20261214_anchored_contact/README.md"
+        "evidence/research/20261214_anchored_contact/README.md",
+        "record/audits/legacy_batch40_20261227/trace732738.md",
+        "evidence/executions/20261227/legacy_batch40/replay_legacy_trace732738_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_anchored_profiles.py",
-        "computations/verification/replay_native_anchored_short_overlap_physical.py"
+        "computations/verification/replay_native_anchored_short_overlap_physical.py",
+        "computations/verification/replay_legacy_trace732738_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeAnchoredContactGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 2,
+        "evidence": 3,
+        "verifiers": 3,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Signed short-clock overlaps of anchored physical kernels, prescribed profile restrictions."
     },
     {
       "id": "BGS-TRACE-737",
       "title": "Quadratic and quartic contacts of common zero-position lifts",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the physical common-lift comparison stationary at zero position with tied ends and an additional equality, the convex action gap has order two or four. The five-step mirror motif has a strictly positive quartic coefficient. This does not classify different lifts, sum their amplitudes or estimate the plateau.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the physical common-lift comparison stationary at zero position with tied ends and an additional equality, the convex action gap has order two or four. The five-step mirror motif has a strictly positive quartic coefficient. This does not classify different lifts, sum their amplitudes or estimate the plateau. Independent 2026-12-27 review: Exact common zero-position lift quadratic/quartic contact, certified finite jet over 248 words only.",
       "evidence": [
-        "evidence/research/20261214_anchored_contact/README.md"
+        "evidence/research/20261214_anchored_contact/README.md",
+        "record/audits/legacy_batch40_20261227/trace732738.md",
+        "evidence/executions/20261227/legacy_batch40/replay_legacy_trace732738_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_mirror_pair_quartic_alias.py",
         "computations/verification/replay_native_quartic_alias_rational.py",
-        "computations/verification/replay_native_zero_lift_contact_order_exact.py"
+        "computations/verification/replay_native_zero_lift_contact_order_exact.py",
+        "computations/verification/replay_legacy_trace732738_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeAnchoredContactGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 3,
+        "evidence": 3,
+        "verifiers": 4,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exact common zero-position lift quadratic/quartic contact, certified finite jet over 248 words only."
     },
     {
       "id": "BGS-TRACE-738",
       "title": "Hard terminal and interior charge screens at Heisenberg times",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the actual rank-three insertion, exclude simultaneously arbitrary terminal and active interior net-charge lists of sizes O(N^(1-delta)) and O(N^(1/2-delta)), respectively, at power-small weighted amplitude cost for sufficiently short logarithmic spans and fixed 0<delta<1/2. This does not evaluate the retained signed sum or the unmarked variance.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the actual rank-three insertion, exclude simultaneously arbitrary terminal and active interior net-charge lists of sizes O(N^(1-delta)) and O(N^(1/2-delta)), respectively, at power-small weighted amplitude cost for sufficiently short logarithmic spans and fixed 0<delta<1/2. This does not evaluate the retained signed sum or the unmarked variance. Independent 2026-12-27 review: Hard terminal and interior charge screens with specified rank-three and balanced release controls.",
       "evidence": [
-        "evidence/research/20261214_terminal_defect/README.md"
+        "evidence/research/20261214_terminal_defect/README.md",
+        "record/audits/legacy_batch40_20261227/trace732738.md",
+        "evidence/executions/20261227/legacy_batch40/replay_legacy_trace732738_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_rank3_high_charge_screen_exact.py",
         "computations/verification/replay_native_rank3_terminal_ttstar_exact.py",
-        "computations/verification/replay_native_rank3_tied_terminal_screen_physical.py"
+        "computations/verification/replay_native_rank3_tied_terminal_screen_physical.py",
+        "computations/verification/replay_legacy_trace732738_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeTerminalDefectGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 3,
+        "evidence": 3,
+        "verifiers": 4,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Hard terminal and interior charge screens with specified rank-three and balanced release controls."
     },
     {
       "id": "BGS-TRACE-739",
@@ -32303,106 +32751,133 @@
       "id": "BGS-TRACE-753",
       "title": "Pinned two-particle Cayley probe: microscopic transversality and additive transfer",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "On the unchanged zero-character, fixed-strength physical map through all odd dimensions, weighted physical and bare adjoint shells have vanishing overlap at a logarithmic rate. A second-order pole-safe Cayley correction additively recovers the complete canonical form-factor band from a signed singular-value statistic at the fixed pair center, even without bounded band energy. No evaluation of the statistic, of the full signed primitive complement, or of CUE/Sine2.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "On the unchanged zero-character, fixed-strength physical map through all odd dimensions, weighted physical and bare adjoint shells have vanishing overlap at a logarithmic rate. A second-order pole-safe Cayley correction additively recovers the complete canonical form-factor band from a signed singular-value statistic at the fixed pair center, even without bounded band energy. No evaluation of the statistic, of the full signed primitive complement, or of CUE/Sine2. Independent 2026-12-27 review: Pinned two-particle Cayley matrix probe and scalar additive transfers, stated microscopic transversality only.",
       "evidence": [
-        "evidence/research/20261215_pinned_cayley_pair/README.md"
+        "evidence/research/20261215_pinned_cayley_pair/README.md",
+        "record/audits/legacy_batch44_20261227/trace753759.md",
+        "evidence/executions/20261227/legacy_batch44/replay_legacy_trace753759_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_pinned_cayley_pair_probe.py",
-        "computations/verification/replay_native_pinned_cayley_scalar_count.py"
+        "computations/verification/replay_native_pinned_cayley_scalar_count.py",
+        "computations/verification/replay_legacy_trace753759_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativePinnedCayleyPairGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Pinned two-particle Cayley matrix probe and scalar additive transfers, stated microscopic transversality only."
+    },
+    {
+      "id": "BGS-TRACE-754",
+      "title": "Two physical occupation profiles in the post-Heisenberg minor expansion",
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "On the unchanged zero-character fixed-strength map through all odd dimensions, quantitative two-shore position occupancy concentration holds after signed Cauchy–Binet summation in the fermionic determinant numerator, including principal position marks. Discarding discrepancy above C N sqrt(loglog N/log N) changes the actual canonical form factor negligibly with the entire bosonic reciprocal retained. No evaluation of the balanced contribution, of the full signed primitive complement, or of CUE/Sine2. Independent 2026-12-27 review: Two physical occupation profiles in minor expansion, physical area Gibbs coding input.",
+      "evidence": [
+        "evidence/research/20261215_pinned_fermionic_profile/README.md",
+        "record/audits/legacy_batch44_20261227/trace753759.md",
+        "evidence/executions/20261227/legacy_batch44/replay_legacy_trace753759_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_pinned_fermionic_profile.py",
+        "computations/verification/replay_legacy_trace753759_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePinnedFermionicProfileGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
         "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-754",
-      "title": "Two physical occupation profiles in the post-Heisenberg minor expansion",
-      "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "On the unchanged zero-character fixed-strength map through all odd dimensions, quantitative two-shore position occupancy concentration holds after signed Cauchy–Binet summation in the fermionic determinant numerator, including principal position marks. Discarding discrepancy above C N sqrt(loglog N/log N) changes the actual canonical form factor negligibly with the entire bosonic reciprocal retained. No evaluation of the balanced contribution, of the full signed primitive complement, or of CUE/Sine2.",
-      "evidence": [
-        "evidence/research/20261215_pinned_fermionic_profile/README.md"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
       ],
-      "verifiers": [
-        "computations/verification/replay_native_pinned_fermionic_profile.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/NativePinnedFermionicProfileGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "spof_detail": "Two physical occupation profiles in minor expansion, physical area Gibbs coding input."
     },
     {
       "id": "BGS-TRACE-755",
       "title": "Weak Jacobi layers and short return channels of the actual map",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "On the original pinned zero-character map, power-sized weak Jacobi layers preserve square roots of full canonical energy, root-free high-visit and short-gap exclusions transfer finite limits, and coherent short first-return ports of consecutive intervals can be reduced to sublinear dimension with additive arbitrary-power band error. Long returns and the actual CUE or Sine2 comparison remain unevaluated.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "On the original pinned zero-character map, power-sized weak Jacobi layers preserve square roots of full canonical energy, root-free high-visit and short-gap exclusions transfer finite limits, and coherent short first-return ports of consecutive intervals can be reduced to sublinear dimension with additive arbitrary-power band error. Long returns and the actual CUE or Sine2 comparison remain unevaluated. Independent 2026-12-27 review: Weak Jacobi layers and short return channels of actual map with exact plane comb.",
       "evidence": [
-        "evidence/research/20261215_pinned_return_channels/README.md"
+        "evidence/research/20261215_pinned_return_channels/README.md",
+        "record/audits/legacy_batch44_20261227/trace753759.md",
+        "evidence/executions/20261227/legacy_batch44/replay_legacy_trace753759_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_pinned_return_channels.py"
+        "computations/verification/replay_native_pinned_return_channels.py",
+        "computations/verification/replay_legacy_trace753759_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativePinnedReturnChannelGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Weak Jacobi layers and short return channels of actual map with exact plane comb."
     },
     {
       "id": "BGS-TRACE-756",
       "title": "Escape from prescribed macroscopic slab sequences in the pinned signed sum",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "On the original unmodified fixed-strength map through all odd dimensions, prescribed narrow slab schedules have operator-norm escape. On sharp seven-slab words there is fixed exponential entrywise decay and additive arbitrary-power exclusion of all starts of sufficiently small logarithmic dictionaries. Threefold matching of any word across prescribed disjoint blocks on both trace shores is also negligible without a dictionary-size cutoff. All arbitrary overlapping cyclic triple encounters at a longer logarithmic-cubed word length can also be excluded from the signed full band. These are signed coherent exclusions; the unrestricted many-switch residual and the full CUE or Sine2 comparison remain open.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "On the original unmodified fixed-strength map through all odd dimensions, prescribed narrow slab schedules have operator-norm escape. On sharp seven-slab words there is fixed exponential entrywise decay and additive arbitrary-power exclusion of all starts of sufficiently small logarithmic dictionaries. Threefold matching of any word across prescribed disjoint blocks on both trace shores is also negligible without a dictionary-size cutoff. All arbitrary overlapping cyclic triple encounters at a longer logarithmic-cubed word length can also be excluded from the signed full band. These are signed coherent exclusions; the unrestricted many-switch residual and the full CUE or Sine2 comparison remain open. Independent 2026-12-27 review: Escape from prescribed slab itineraries within selected pinned signed sum.",
       "evidence": [
-        "evidence/research/20261215_pinned_open_slab_escape/README.md"
+        "evidence/research/20261215_pinned_open_slab_escape/README.md",
+        "record/audits/legacy_batch44_20261227/trace753759.md",
+        "evidence/executions/20261227/legacy_batch44/replay_legacy_trace753759_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_pinned_open_slab_escape.py",
         "computations/verification/replay_native_pinned_sharp_slab_dictionary.py",
-        "computations/verification/replay_native_pinned_arbitrary_triples.py"
+        "computations/verification/replay_native_pinned_arbitrary_triples.py",
+        "computations/verification/replay_legacy_trace753759_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativePinnedOpenSlabGuard.lean",
@@ -32410,109 +32885,138 @@
         "formalization/Bgs/NativePinnedArbitraryTripleGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 3,
+        "evidence": 3,
+        "verifiers": 4,
         "formalization": 3
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Escape from prescribed slab itineraries within selected pinned signed sum."
     },
     {
       "id": "BGS-TRACE-757",
       "title": "Coherent fine-bin matching and a negative one-match sector for the pinned map",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "On the original unmodified fixed-strength zero-character map through all sufficiently large odd dimensions, hard matching of fine position words of log-cubed length induces a rank-one conjugate transfer. Overlap-safe signed once-counting identifies the sector where exactly one of two adjacent anchored words is present on the other history. Its weighted contribution has limit superior at most -14/5. Neither the unmarked form factor, the distinct-primitive complement nor the full CUE or Sine2 comparison is evaluated.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "On the original unmodified fixed-strength zero-character map through all sufficiently large odd dimensions, hard matching of fine position words of log-cubed length induces a rank-one conjugate transfer. Overlap-safe signed once-counting identifies the sector where exactly one of two adjacent anchored words is present on the other history. Its weighted contribution has limit superior at most -14/5. Neither the unmarked form factor, the distinct-primitive complement nor the full CUE or Sine2 comparison is evaluated. Independent 2026-12-27 review: Coherent fine-bin matching and selected negative one-match sector −14/5, not full statistic.",
       "evidence": [
-        "evidence/research/20261215_pinned_fine_matching/README.md"
+        "evidence/research/20261215_pinned_fine_matching/README.md",
+        "record/audits/legacy_batch44_20261227/trace753759.md",
+        "evidence/executions/20261227/legacy_batch44/replay_legacy_trace753759_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_pinned_fine_anchored.py"
+        "computations/verification/replay_native_pinned_fine_anchored.py",
+        "computations/verification/replay_legacy_trace753759_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativePinnedFineAnchoredGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Coherent fine-bin matching and selected negative one-match sector −14/5, not full statistic."
     },
     {
       "id": "BGS-TRACE-758",
       "title": "Critical-scale position anti-sparsity at the pinned kick",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the unchanged zero-character fixed-strength map through odd dimensions, any critical position submass on O(square root of N) sites is singular in the limit and absolutely continuous relative to the limiting normalized counts of those sites. Every position residue class of modulus comparable to the square root of N therefore has vanishing mass for all quasimode sequences; typical eigenstates lose all such sparse mass. Singular-limit exceptions remain possible on irregular sets. This does not bound microscopic gaps or evaluate the form factor.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the unchanged zero-character fixed-strength map through odd dimensions, any critical position submass on O(square root of N) sites is singular in the limit and absolutely continuous relative to the limiting normalized counts of those sites. Every position residue class of modulus comparable to the square root of N therefore has vanishing mass for all quasimode sequences; typical eigenstates lose all such sparse mass. Singular-limit exceptions remain possible on irregular sets. This does not bound microscopic gaps or evaluate the form factor. Independent 2026-12-27 review: Critical-scale position anti-sparsity at actual kick and shifted symbol, no complete pair law.",
       "evidence": [
-        "evidence/research/20261215_pinned_critical_sparsity/README.md"
+        "evidence/research/20261215_pinned_critical_sparsity/README.md",
+        "record/audits/legacy_batch44_20261227/trace753759.md",
+        "evidence/executions/20261227/legacy_batch44/replay_legacy_trace753759_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_pinned_critical_sparsity.py"
+        "computations/verification/replay_native_pinned_critical_sparsity.py",
+        "computations/verification/replay_legacy_trace753759_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativePinnedCriticalSparsityGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Critical-scale position anti-sparsity at actual kick and shifted symbol, no complete pair law."
     },
     {
       "id": "BGS-TRACE-759",
       "title": "Exact word-hole determinant and the three-site threshold",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS",
-      "boundary": "For the unchanged zero-character fixed-strength map through odd dimensions, an exact formal hole logarithm and the physical position-frame estimates show that the full signed band changes negligibly when one replaces any anchored site-word match of length at least three by a full aligned match. The longest partial matches of lengths three through m-1 carry vanishing weighted signed mass; the remaining lengths zero, one and two carry V_N-4 plus a vanishing error. No value or sign of that unmarked remainder is asserted.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the unchanged zero-character fixed-strength map through odd dimensions, an exact formal hole logarithm and the physical position-frame estimates show that the full signed band changes negligibly when one replaces any anchored site-word match of length at least three by a full aligned match. The longest partial matches of lengths three through m-1 carry vanishing weighted signed mass; the remaining lengths zero, one and two carry V_N-4 plus a vanishing error. No value or sign of that unmarked remainder is asserted. Independent 2026-12-27 review: Exact word-hole determinant and three-site threshold, selected hole and literal site-word constraints.",
       "evidence": [
-        "evidence/research/20261215_pinned_singleton_word_hole/README.md"
+        "evidence/research/20261215_pinned_singleton_word_hole/README.md",
+        "record/audits/legacy_batch44_20261227/trace753759.md",
+        "evidence/executions/20261227/legacy_batch44/replay_legacy_trace753759_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_pinned_singleton_word_hole.py"
+        "computations/verification/replay_native_pinned_singleton_word_hole.py",
+        "computations/verification/replay_legacy_trace753759_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativePinnedSingletonWordHoleGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
+        "evidence": 3,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exact word-hole determinant and three-site threshold, selected hole and literal site-word constraints."
     },
     {
       "id": "BGS-TRACE-760",
