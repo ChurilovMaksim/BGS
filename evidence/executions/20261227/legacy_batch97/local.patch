@@ -1,0 +1,24 @@
+--- a/formalization/Bgs/NativeShortClockSupertraceFinite.lean
++++ b/formalization/Bgs/NativeShortClockSupertraceFinite.lean
+@@ -111,7 +111,9 @@
+   have hp : 0 < L*s := mul_pos hL hs
+   have h' : (L*s)*(L*s) ≤ (L*s)*(1+(L-1)*mu) := by
+     simpa only [pow_two] using h
+-  have hh : L*s ≤ 1+(L-1)*mu := (mul_le_mul_left₀ hp).mp h'
++  have hh : L*s ≤ 1+(L-1)*mu := by
++    by_contra! hbad
++    exact (not_lt_of_ge h') (mul_lt_mul_of_pos_left hbad hp)
+   apply (le_div_iff₀ hL).2
+   simpa only [mul_comm] using hh
+ 
+--- a/computations/verification/verify_native_short_clock_stationary.py
++++ b/computations/verification/verify_native_short_clock_stationary.py
+@@ -1,7 +1,7 @@
+ #!/usr/bin/env python3
+ """Exact finite algebra replay for stationary matching, not a dynamical bound."""
+ if not __debug__:
+-    raise RuntimeError("Verification requires assertions; do not use -O.")
++    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+ from fractions import Fraction as Q
+ from math import comb
+ from random import Random

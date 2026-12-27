@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1589 registered claims; latest TRACE: BGS-TRACE-1525.**
-Proved at stated scope: 1519; verification pending: 3; conditional: 24; open: 42; refuted: 1.
+**1611 registered claims; latest TRACE: BGS-TRACE-1547.**
+Proved at stated scope: 1541; verification pending: 3; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-1525](mathematics/fixed-map/native_bloch_polynomial_nuclear_norm_spectral_gap_transfer.md) | Sharp polynomial nuclear norm and exact compatible Bloch gap readout | proved |
-| [BGS-TRACE-1524](mathematics/fixed-map/native_full_macro_translated_terminal_mark_field.md) | Native infinite terminal mark density and entire translated field on ordinary periodic support | proved |
-| [BGS-TRACE-1523](mathematics/fixed-map/native_full_grid_two_source_logarithmic_track_relinking.md) | All legal logarithmic-track translated two-source relinkings including exchanged endpoints | proved |
-| [BGS-TRACE-1522](mathematics/fixed-map/native_full_bloch_holonomy_group_prime_power_monodromy.md) | Full native Bloch holonomy group and fixed-dimension all-moment mixing | proved |
-| [BGS-TRACE-1521](mathematics/fixed-map/native_all_deck_character_polynomial_marked_word_transfer.md) | Polynomial native deck-character bound through arbitrary Heisenberg marked words | proved |
-| [BGS-TRACE-1520](mathematics/fixed-map/native_different_clock_scalar_far_residual_contour_deletion.md) | Actual different-clock scalar sewing and exponential far-residual deletion | proved |
-| [BGS-TRACE-1519](mathematics/fixed-map/native_galois_diameter_all_clock_exact_intensity.md) | Uniform generator diameter separation and exact all-clock cyclotomic intensity distinction | proved |
-| [BGS-TRACE-1518](mathematics/fixed-map/native_full_grid_translated_cross_source_four_distinct_swap_cancellation.md) | Actual translated four-distinct cross-source swapping cancellation | proved |
-| [BGS-TRACE-1517](mathematics/fixed-map/native_complex_deck_character_fourier_algebra_contour.md) | Complex deck-character Fourier algebra and exponentially small translated far residual | proved |
-| [BGS-TRACE-1516](mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md) | Exact cyclotomic generator and Floquet-power nonisospectrality | proved |
-| [BGS-TRACE-1515](mathematics/fixed-map/native_log_track_unit_raw_all_skew_all_cycle_coverage.md) | Unit raw arbitrary-skew coverage at logarithmic track lengths for every relative cycle length | proved |
-| [BGS-TRACE-1514](mathematics/fixed-map/native_far_bare_parallelogram_four_root_contour_deletion.md) | Exponential deletion of far translated four-distinct roots by a native analytic contour | proved |
-| [BGS-TRACE-1513](mathematics/fixed-map/native_full_period_relative_propagator_dephasing_bare_readout.md) | Native full-period relative-propagator dephasing and all-clock bare spectral readout | proved |
-| [BGS-TRACE-1512](mathematics/fixed-map/native_log_track_all_relative_cycle_row_local_physical_cancellation.md) | Actual physical logarithmic track cancellation for arbitrary relative cycle lengths | proved |
-| [BGS-TRACE-1511](mathematics/fixed-map/nonnative_log_row_sharp_weighted_micro_charge_comparison.md) | Nonnative sharp logarithmic weighted-charge cap despite constant monitored gap | proved |
-| [BGS-TRACE-1510](mathematics/fixed-map/native_log_track_bounded_relative_cycles.md) | Actual logarithmic primitive track cancellation for all bounded relative cycle types | proved |
+| [BGS-TRACE-1547](mathematics/fixed-map/native_actual_full_bloch_fourth_moment_incompressibility.md) | Actual full-Bloch fourth moment by chronological fibre incompressibility | proved |
+| [BGS-TRACE-1546](mathematics/fixed-map/native_all_long_blank_central_charge_energy_positive_wiener_mask.md) | Entire logarithmic winding-blank central charge energy by a positive Wiener union | proved |
+| [BGS-TRACE-1545](mathematics/fixed-map/native_all_nonzero_time_cycles_independent_edge_pulse_signed_bands.md) | Arbitrary nonzero-time relative cycles by independent edge pulses and signed stable-area bands | proved |
+| [BGS-TRACE-1544](mathematics/fixed-map/native_zero_syndrome_neutral_connector_exact_reduction.md) | Exact neutral bounded time-cycle normalization to zero-gap relinking | proved |
+| [BGS-TRACE-1543](mathematics/fixed-map/native_higher_corrected_full_low_support_near_physical_mask_cancellation.md) | Higher-corrected physical near mask: all translated low-support and small-entropy high-support charge libraries | proved |
+| [BGS-TRACE-1542](mathematics/fixed-map/native_short_clock_scalar_exact_matching_stationary_reproduction.md) | Exact stationary matching phase reproduction and exponential separately coherent saddle mass | proved |
+| [BGS-TRACE-1541](mathematics/fixed-map/native_full_scalar_near_planck_arbitrary_short_clock_contour.md) | Full physical scalar near-Planck localization at arbitrarily short diverging clocks | proved |
+| [BGS-TRACE-1540](mathematics/fixed-map/native_exact_corrected_short_clock_supertrace.md) | Exact corrected short-clock determinant-cancelled supertrace | proved |
+| [BGS-TRACE-1539](mathematics/fixed-map/native_higher_corrected_full_jet_affine_lift_and_low_support_deletion.md) | Finite full-marginal jet with sixth-order corrected literal trace representation | proved |
+| [BGS-TRACE-1538](mathematics/fixed-map/native_actual_planck_opposite_pair_mask_near_total_bound.md) | Actual physical Planck opposite-pair Gaussian test of the near-quartet residual | proved |
+| [BGS-TRACE-1537](mathematics/fixed-map/native_full_physical_translated_winding_blank_and_central_charge_library.md) | Exact translated winding-blank contraction and central charge-library deletion | proved |
+| [BGS-TRACE-1536](mathematics/fixed-map/native_all_bloch_chronological_collective_weyl_comparison.md) | Chronological all-Bloch collective Weyl trace comparison | proved |
+| [BGS-TRACE-1535](mathematics/fixed-map/native_all_bare_class_near_physical_increment_small_ball.md) | Uniform all-class physical small-ball, weighted prescribed charge pairs and Weyl lag correlation | proved |
+| [BGS-TRACE-1534](mathematics/fixed-map/native_signed_bounded_time_syndrome_relative_cycles.md) | Signed bounded nonzero-time relative cycles and near-physical mask compatibility | proved |
+| [BGS-TRACE-1533](mathematics/fixed-map/native_full_scalar_near_planck_physical_matching_contour.md) | Full actual unequal-clock scalar near-Planck physical matching | proved |
+| [BGS-TRACE-1532](mathematics/fixed-map/native_zero_bare_residual_physical_defect_small_ball_count.md) | Uniform unweighted small-ball count for actual double parallelograms | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
