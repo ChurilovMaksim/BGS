@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "fae0a2590d3b6906f875bf8a23c7eaf1cc05ac4e",
+  "source_blob_sha": "bebe4f24b085531e43d9d527bf93299b8ad8474b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -70879,6 +70879,169 @@
       ],
       "receipt_counts": {
         "evidence": 2,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1908",
+      "title": "Rank-free sparse native network cancellation modulo arbitrary low-exponent coarse subgroups",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Extends actual rank-free raw sparse polynomial network deletion to arbitrary clock-dependent low-exponent subgroup coset and optional hidden isolates leaving visible isolate; exact residual coset intersection and primitive distinct strata. Exponential accessibility only for suitable feasible hidden tuples without extra restriction. No arbitrary unmarked offset union or full BGS.",
+      "evidence": [
+        "evidence/research/hilbert_eighth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/eighth-wave/coherent/low_exponent_sparse_coarse_independent_audit.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/handoff/low-exponent-replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/handoff/low-exponent-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_low_exponent_sparse_coarse_coset.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LowExponentSparseCoarseCosetFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1909",
+      "title": "Heisenberg-relevant native equal-offset pair norm gap at critical 2/3 exponent",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual two-copy traceless same-coordinate-offset compression has ||A²||≤1−c0 N^-2/3 at all sufficiently large odd N; constant map-dependent. All-power actual Egorov on low Weyl frequencies and classical transported vector-field pointwise spanning gap. Heisenberg m~N stretched exponential deletion of exact repeated-half and fixed disjoint equal subrecords with free seams, scalar separately removed. Not full offset/tensor monitor or full BGS.",
+      "evidence": [
+        "evidence/research/hilbert_eighth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_equal_offset_all_power_semiclassical_gap.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_equal_offset_pair_periodic_heisenberg_deletion.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_equal_offset_repeated_subrecord_free_seams.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_equal_offset_all_power_semiclassical_gap.py",
+        "computations/verification/verify_native_equal_offset_pair_periodic_heisenberg_deletion.py",
+        "computations/verification/verify_native_equal_offset_repeated_subrecord_free_seams.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeEqualOffsetAllPowerSemiclassicalGapFinite.lean",
+        "formalization/Bgs/NativeEqualOffsetPairPeriodicHeisenbergFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 3,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1910",
+      "title": "Generic-clock native full winding intensity decoding and entropy",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual generic clock conditional first/second joint moments on common full dual, total variation winding-intensity pushforward of independent native root energy, nearly lossless fiber decoder, Shannon entropy and typical information spectrum. Low Fourier support cannot capture winding energy; no direct fixed pin inference or claim of unconditional spectral Haar law. Generic relative density on physical signed clock carrier is scoped to s≥3 with Θ(N^{s−1}) admissible clocks. Persistent nonzero covariance is for c_j=±1 and the fixed actual Fourier anchor e1. Actual winding intensity approaches the convolution of native equilibrium pushforwards on the torus in W1=O(1/N), with persistent nonzero common-dual shifted-character covariance across macroscopic hyperbolic character orbits. This is not a trace Gaussian or pin law.",
+      "evidence": [
+        "evidence/research/hilbert_eighth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_generic_clock_winding_information.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/generic_winding_replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/generic_winding_lean_replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/native_winding_intensity_torus_covariance.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/verify_torus_covariance.py",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/torus_covariance_replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/TorusCovarianceFinite.lean",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/torus_covariance_lean_replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_winding_intensity_torus_covariance.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_winding_intensity_torus_covariance.final.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/coherent/generic_winding_information_independent_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_generic_winding_information.py",
+        "computations/verification/verify_torus_covariance.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GenericWindingInformationFinite.lean",
+        "formalization/Bgs/TorusCovarianceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 12,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1911",
+      "title": "Heisenberg raw repeated macroblock equality patterns with arbitrary chronological crossings",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Exact tensor wire representation of arbitrary imposed block equality patterns; pair norm gap combined with ordered strict-middle wire bound and exact partition Möbius, hence every nontrivial fixed repeated full offset macroblock pattern and specified growing-block regimes have stretched-exponential native signed suppression at m~N, with free remainder and scalar/zero-record conventions explicit. All-distinct full-record remainder and full BGS unresolved. Arbitrary fixed unmarked seam lengths between deterministic equal-length marked blocks are allowed at the same exponential scale with the stated tensor prefactor.",
+      "evidence": [
+        "evidence/research/hilbert_eighth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_actual_macroblock_pair_wire_heisenberg_deletion.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/eighth-wave/root/macroblock_pair_wire_replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/eighth-wave/root/macroblock_pair_wire_lean_replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/eighth-wave/root/actual_macroblock_pair_wire_heisenberg_deletion.final.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_actual_macroblock_pair_wire_heisenberg_deletion.final.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_actual_macroblock_pair_wire.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MacroblockPairWireFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
         "verifiers": 1,
         "formalization": 1
       },

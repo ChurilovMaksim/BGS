@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "eb5b4a6d62796925e7c5cf95ed47b533a12f93ddbe9532d67a7981f2ed480b1b",
+  "registry_sha256": "99ac44a62d0723abaf124160c5f200e35922868a53e36e05413308a0eb7c4a7c",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1822,
-    "claim_sources": 1581,
-    "claims_with_prose_locator": 1678,
+    "claims": 1826,
+    "claim_sources": 1585,
+    "claims_with_prose_locator": 1682,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1817,
+    "claims_with_either_locator": 1821,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2176,
-    "topic_paths_without_direct_registered_claim": 606
+    "maintained_topic_paths": 2184,
+    "topic_paths_without_direct_registered_claim": 610
   },
   "claims": [
     {
@@ -2076,6 +2076,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 46206
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105075
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105097
         }
       ],
       "primary_source_locators": [],
@@ -77044,6 +77052,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 103294
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 104954
         }
       ],
       "primary_source_locators": [],
@@ -77752,6 +77764,202 @@
       ],
       "registered_boundary": "Exact actual native two-step same-coordinate-offset compression on two one-copy traceless factors, all sufficiently large odd N: norm≤1−10^-200 N^-2 by direct backward chronological stripes, rational coefficient separation, unimodular one-shore primitive reconstruction and weighted error absorption. No long Fourier extraction cost; sufficient decay at polynomially late N²logN scale, not Heisenberg-time gap or full spectral law.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1908",
+      "state": "proved",
+      "title": "Rank-free sparse native network cancellation modulo arbitrary low-exponent coarse subgroups",
+      "source": "mathematics/fixed-map/rankfree_sparse_large_coarse_coset_cancellation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 104805
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1862",
+        "BGS-TRACE-1898",
+        "BGS-TRACE-1901",
+        "BGS-TRACE-1904",
+        "BGS-TRACE-1905",
+        "BGS-TRACE-1906"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eighth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/eighth-wave/coherent/low_exponent_sparse_coarse_independent_audit.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/handoff/low-exponent-replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/handoff/low-exponent-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_low_exponent_sparse_coarse_coset.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LowExponentSparseCoarseCosetFinite.lean"
+      ],
+      "registered_boundary": "Extends actual rank-free raw sparse polynomial network deletion to arbitrary clock-dependent low-exponent subgroup coset and optional hidden isolates leaving visible isolate; exact residual coset intersection and primitive distinct strata. Exponential accessibility only for suitable feasible hidden tuples without extra restriction. No arbitrary unmarked offset union or full BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1909",
+      "state": "proved",
+      "title": "Heisenberg-relevant native equal-offset pair norm gap at critical 2/3 exponent",
+      "source": "mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 104838
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 104933
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 104952
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 104986
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-483",
+        "BGS-TRACE-1893",
+        "BGS-TRACE-1902",
+        "BGS-TRACE-1907"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eighth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_equal_offset_all_power_semiclassical_gap.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_equal_offset_pair_periodic_heisenberg_deletion.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_equal_offset_repeated_subrecord_free_seams.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_equal_offset_all_power_semiclassical_gap.py",
+        "computations/verification/verify_native_equal_offset_pair_periodic_heisenberg_deletion.py",
+        "computations/verification/verify_native_equal_offset_repeated_subrecord_free_seams.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeEqualOffsetAllPowerSemiclassicalGapFinite.lean",
+        "formalization/Bgs/NativeEqualOffsetPairPeriodicHeisenbergFinite.lean"
+      ],
+      "registered_boundary": "Actual two-copy traceless same-coordinate-offset compression has ||A²||≤1−c0 N^-2/3 at all sufficiently large odd N; constant map-dependent. All-power actual Egorov on low Weyl frequencies and classical transported vector-field pointwise spanning gap. Heisenberg m~N stretched exponential deletion of exact repeated-half and fixed disjoint equal subrecords with free seams, scalar separately removed. Not full offset/tensor monitor or full BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1910",
+      "state": "proved",
+      "title": "Generic-clock native full winding intensity decoding and entropy",
+      "source": "mathematics/fixed-map/native_generic_clock_winding_information.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105009
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105157
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1862",
+        "BGS-TRACE-1878",
+        "BGS-TRACE-1904",
+        "BGS-TRACE-1906",
+        "BGS-FM-006",
+        "BGS-TRACE-1901"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eighth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_generic_clock_winding_information.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/generic_winding_replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/generic_winding_lean_replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/native_winding_intensity_torus_covariance.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/verify_torus_covariance.py",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/torus_covariance_replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/TorusCovarianceFinite.lean",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/general/torus_covariance_lean_replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_winding_intensity_torus_covariance.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_native_winding_intensity_torus_covariance.final.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/seventh-wave/coherent/generic_winding_information_independent_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_generic_winding_information.py",
+        "computations/verification/verify_torus_covariance.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GenericWindingInformationFinite.lean",
+        "formalization/Bgs/TorusCovarianceFinite.lean"
+      ],
+      "registered_boundary": "Actual generic clock conditional first/second joint moments on common full dual, total variation winding-intensity pushforward of independent native root energy, nearly lossless fiber decoder, Shannon entropy and typical information spectrum. Low Fourier support cannot capture winding energy; no direct fixed pin inference or claim of unconditional spectral Haar law. Generic relative density on physical signed clock carrier is scoped to s≥3 with Θ(N^{s−1}) admissible clocks. Persistent nonzero covariance is for c_j=±1 and the fixed actual Fourier anchor e1. Actual winding intensity approaches the convolution of native equilibrium pushforwards on the torus in W1=O(1/N), with persistent nonzero common-dual shifted-character covariance across macroscopic hyperbolic character orbits. This is not a trace Gaussian or pin law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1911",
+      "state": "proved",
+      "title": "Heisenberg raw repeated macroblock equality patterns with arbitrary chronological crossings",
+      "source": "mathematics/fixed-map/actual_macroblock_pair_wire_heisenberg_deletion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105105
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-483",
+        "BGS-TRACE-1893",
+        "BGS-TRACE-1909"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eighth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_actual_macroblock_pair_wire_heisenberg_deletion.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/eighth-wave/root/macroblock_pair_wire_replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/eighth-wave/root/macroblock_pair_wire_lean_replay.txt",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/eighth-wave/root/actual_macroblock_pair_wire_heisenberg_deletion.final.md",
+        "evidence/research/hilbert_eighth_wave_20261228/originals/audits/audit_actual_macroblock_pair_wire_heisenberg_deletion.final.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_actual_macroblock_pair_wire.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MacroblockPairWireFinite.lean"
+      ],
+      "registered_boundary": "Exact tensor wire representation of arbitrary imposed block equality patterns; pair norm gap combined with ordered strict-middle wire bound and exact partition Möbius, hence every nontrivial fixed repeated full offset macroblock pattern and specified growing-block regimes have stretched-exponential native signed suppression at m~N, with free remainder and scalar/zero-record conventions explicit. All-distinct full-record remainder and full BGS unresolved. Arbitrary fixed unmarked seam lengths between deterministic equal-length marked blocks are allowed at the same exponential scale with the stated tensor prefactor.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -78112,6 +78320,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1095"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/actual_macroblock_pair_wire_heisenberg_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1911"
       ]
     },
     {
@@ -83384,6 +83601,22 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_equal_offset_all_power_critical_cutoff.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1909"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_equal_offset_backward_direct_stripe_gap.md",
       "topics": [
         "fixed-map"
@@ -83391,6 +83624,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1907"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_equal_offset_pair_periodic_heisenberg_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_equal_offset_pair_peripheral_exclusion.md",
@@ -83414,6 +83654,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1902"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_equal_offset_repeated_subrecord_free_seams.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_equal_offset_three_clock_position_gap.md",
@@ -84233,6 +84480,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1359"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_generic_clock_winding_information.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1910"
       ]
     },
     {
@@ -87100,6 +87356,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-972"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_winding_intensity_torus_covariance.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_zero_contact_joint_critical_resonance_profile.md",
@@ -94259,6 +94522,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1877"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/rankfree_sparse_large_coarse_coset_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1908"
       ]
     },
     {

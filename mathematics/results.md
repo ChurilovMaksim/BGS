@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December eighth wave: actual Heisenberg-relevant equal-offset norm gap at critical 2/3 exponent, raw repeated macroblock equality patterns, generic-clock native winding information, and low-exponent sparse coarse cosets. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December seventh wave: rank-free coarse offset and sparse Laurent-network raw distinct-primitive cancellation, and explicit N^-2 native equal-offset pair norm gap. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1164,7 +1167,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1822 registered claims: 1751 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1826 registered claims: 1755 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1331,7 +1334,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1712 claims)
+### TRACE family (1716 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3047,5 +3050,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1905` | **PROVED** | Rank-free native raw coarse-coset cancellation with exact primitive distinctness |
 | `BGS-TRACE-1906` | **PROVED** | Rank-free raw distinct-primitive cancellation for sparse Laurent-polynomial toral constraints |
 | `BGS-TRACE-1907` | **PROVED** | Direct backward-stripe N^-2 two-step norm gap of native equal-offset pair transfer |
+| `BGS-TRACE-1908` | **PROVED** | Rank-free sparse native network cancellation modulo arbitrary low-exponent coarse subgroups |
+| `BGS-TRACE-1909` | **PROVED** | Heisenberg-relevant native equal-offset pair norm gap at critical 2/3 exponent |
+| `BGS-TRACE-1910` | **PROVED** | Generic-clock native full winding intensity decoding and entropy |
+| `BGS-TRACE-1911` | **PROVED** | Heisenberg raw repeated macroblock equality patterns with arbitrary chronological crossings |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

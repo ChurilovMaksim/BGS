@@ -848,3 +848,10 @@ import Bgs.NativeEqualOffsetThreeClockPositionGapFinite
 import Bgs.NativeEqualOffsetBackwardDirectStripeGapFinite
 import Bgs.RankfreeCoarseCosetFinite
 import Bgs.RankfreeSparseNetworkFinite
+
+import Bgs.GenericWindingInformationFinite
+import Bgs.LowExponentSparseCoarseCosetFinite
+import Bgs.MacroblockPairWireFinite
+import Bgs.NativeEqualOffsetAllPowerSemiclassicalGapFinite
+import Bgs.NativeEqualOffsetPairPeriodicHeisenbergFinite
+import Bgs.TorusCovarianceFinite
