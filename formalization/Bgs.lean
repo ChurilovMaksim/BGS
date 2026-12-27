@@ -592,3 +592,8 @@ import Bgs.MovingApertureExcursionFinite
 import Bgs.ShadowTrack
 
 import Bgs.ArbitraryWeylTubeFiniteRoot
+
+import Bgs.F9HaarFiniteArithmetic
+import Bgs.WeightedDiscriminantArcFinite
+import Bgs.FinitePanelGibbsLaplace
+import Bgs.LiteralLongOrbitFinite

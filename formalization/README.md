@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+`F9HaarFiniteArithmetic`, `WeightedDiscriminantArcFinite`, `LiteralLongOrbitFinite`, and `FinitePanelGibbsLaplace` certify separate finite algebra and rational guards; the analytic full-cover moment estimates and Gibbs witness are not formalized end-to-end.
+
+
 `ArbitraryWeylTubeFiniteRoot` verifies cleared rational radius margins and an affine recurrence kernel in Lean 4.33.1. No theorem-level analytical norm or Sine₂ formalization is claimed.
 
 

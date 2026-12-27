@@ -1,5 +1,8 @@
 # BGS research brief
 
+**27 December recovery:** TRACE-1710–1712 independently establish same-return complete conditional Haar-2 on the actual common cover, including all compatible decks for literal n=34..41. TRACE-1713 gives one common original full-circle Gibbs Laplace witness >.8706 over n=1..33. Neither result implies fixed physical asymptotic mixing or the pinned spectral law.
+
+
 **Continued 27 December:** [TRACE-1702](mathematics/fixed-map/native_rational_conductor_shadow_signed_dense_sector.md) broadens the signed selector to rational conductors up to exp(cH/log²N), with a separately controlled no-zero-blank dense-sector subtraction. [TRACE-1703](mathematics/fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md) removes the prescribed-orbit requirement for narrow one-copy Weyl tubes. The complete coherently summed complement remains open.
 
 

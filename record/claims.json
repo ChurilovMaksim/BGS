@@ -42659,6 +42659,124 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1710",
+      "title": "Uniform complete same-return conditional Haar-2 at weak dimensionless kick and Heisenberg clocks",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/F6_conditional_haar2_weak_complete.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-525",
+        "BGS-TRACE-527",
+        "BGS-TRACE-540",
+        "BGS-TRACE-550",
+        "BGS-TRACE-1604",
+        "BGS-TRACE-1609",
+        "BGS-TRACE-1613"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_haar_finite_34_41.py"
+      ],
+      "boundary": "Each compatible deck in the actual common N-fold chart, full balanced degree-two operator trace norm; N=41^n, 0<|beta|≤b log^-12(2N), bound C N^4 log^12(2N)/beta² exp(-c beta²(m-1)/log^12(2N)); includes beta=N^-a for 0<a<1/2 and m comparable to N. No equivalence to the literal pinned spectrum or fixed physical t.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/F9HaarFiniteArithmetic.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1711",
+      "title": "Full-cover explicit relative Schur residual bounds for conditional Haar-2",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/F7_haar2_finite_schur_budget.md",
+      "dependencies": [
+        "BGS-TRACE-525",
+        "BGS-TRACE-527",
+        "BGS-TRACE-1710"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_haar_finite_34_41.py"
+      ],
+      "boundary": "Explicit approximate-kernel Schur residual on every sector, for 0<|beta|≤10^-12 and 0<c≤.046, epsilon=10^-6 c beta². Bounds b_g²≤2.79c, I≤2.00002c and phase delta≤4.2 beta² sqrt(c). Conditional on exclusion of the small residual by a long-orbit inequality; this lemma alone is not a finite Haar mixing claim.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/F9HaarFiniteArithmetic.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1712",
+      "title": "Complete literal conditional Haar-2 at every compatible deck for tower levels 34–41",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/F8_haar2_finite34_41.md",
+      "dependencies": [
+        "BGS-TRACE-1710",
+        "BGS-TRACE-1711"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_haar_finite_34_41.py",
+        "computations/verification/verify_neumann_haar_finite_34_41_independent.py"
+      ],
+      "boundary": "Literal beta=N·10^-80, N=41^n, n=34..41, all compatible h and integer m≥5N/4. Full same-return degree-two channel trace-norm error <10^-515 at n34 and <10^-531 at n35..41 via weighted completion, mixed charge energy, MUB and explicit Schur margin. Independent tighter gate at n34 gives <10^-516. Not a fixed physical-coupling asymptotic or pinned spectral limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/F9HaarFiniteArithmetic.lean",
+        "formalization/Bgs/WeightedDiscriminantArcFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1713",
+      "title": "One common full circular Gibbs Laplace witness on the first 33 native levels",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/recovery-gibbs-ready.md",
+      "dependencies": [
+        "BGS-TRACE-807",
+        "BGS-TRACE-997",
+        "BGS-TRACE-1013",
+        "BGS-TRACE-1555",
+        "BGS-TRACE-1584",
+        "BGS-TRACE-1600"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_gibbs_first33.py",
+        "computations/verification/verify_neumann_gibbs_first33_independent.py"
+      ],
+      "boundary": "Actual fixed physical coupling t=10^-80, N=41^j for 1≤j≤33, common continuous nonnegative compactly supported test phi, I=[-20,20], count-preserving original full circular beta-two kernel. Signed Laplace residual >.8706 on every level, strengthening .7344 existentially; explicit but astronomical frequency bound, no earlier unspecified test reconstructed and no asymptotic implication.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/FinitePanelGibbsLaplace.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

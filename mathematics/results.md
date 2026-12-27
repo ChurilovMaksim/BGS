@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1710](fixed-map/F6_conditional_haar2_weak_complete.md), [TRACE-1711](fixed-map/F7_haar2_finite_schur_budget.md), [TRACE-1712](fixed-map/F8_haar2_finite34_41.md) restore weak and genuine finite complete deck Haar-2. [TRACE-1713](fixed-map/recovery-gibbs-ready.md) establishes the signed Gibbs residual >.8706 on all first 33 native levels.
+
+
 [TRACE-1702](fixed-map/native_rational_conductor_shadow_signed_dense_sector.md) extends signed shadow deletion to a stretched-exponential rational conductor and the actual no-long-blank complement; [TRACE-1703](fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md) gives uniform all-center arbitrary narrow Weyl-mask traceless escape.
 
 
@@ -1071,7 +1074,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1659 registered claims: 1578 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1663 registered claims: 1582 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1238,7 +1241,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1549 claims)
+### TRACE family (1553 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2791,5 +2794,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1701` | **PROVED** | Full signed cyclic nonzero congruence-shadow-track deletion in the literal pinned winding return |
 | `BGS-TRACE-1702` | **PROVED** | Literal signed rational-conductor shadow union and dense-sector subtraction |
 | `BGS-TRACE-1703` | **PROVED** | Arbitrary narrow moving Weyl masks and uniform literal traceless escape |
+| `BGS-TRACE-1710` | **PROVED** | Uniform complete same-return conditional Haar-2 at weak dimensionless kick and Heisenberg clocks |
+| `BGS-TRACE-1711` | **PROVED** | Full-cover explicit relative Schur residual bounds for conditional Haar-2 |
+| `BGS-TRACE-1712` | **PROVED** | Complete literal conditional Haar-2 at every compatible deck for tower levels 34–41 |
+| `BGS-TRACE-1713` | **PROVED** | One common full circular Gibbs Laplace witness on the first 33 native levels |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

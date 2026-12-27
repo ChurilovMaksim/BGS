@@ -88362,3 +88362,467 @@ Finally scalar and traceless subspaces reduce \(\mathcal Q\) and the given proje
 For a normalized traceless Hilbert--Schmidt initial state, actually measure an orthogonal partition of ordinary Weyl labels into sets of sup diameter at most \(1/1000\) at each date (allow the next partition to depend on previous recorded outcomes). Each recorded history is one prescribed sequence of the actual orthogonal masks above, so its probability is the squared norm of that unnormalized branch: at most \(C^2e^{-2cm/(\log N)^2}\). Pythagoras sums conditional branch probabilities to one even with adaptive choices. Therefore the recorded outcome min-entropy is at least \(2cm/(\log N)^2-2\log C\) and at least \(C^{-2}e^{2cm/(\log N)^2}\) recorded histories are needed. This is about genuinely measured/orthogonal alternatives; it does not bound an unmeasured coherent sum, or establish randomness of the pinned spectrum.
 
 \endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Uniform complete conditional Haar-2 channel at Heisenberg clocks in a vanishing dimensionless kick corridor}\label{bgs-trace-1710-uniform-complete-conditional-haar-2-channel-at-heisenberg-clocks-in-a-vanishing-dimensionless-kick-corridor}
+
+\textbf{Registry:} BGS-TRACE-1710. Scoped analytic result; independent mathematical review and finite certificates; mandatory exact-head checks remain pending.
+
+\textbf{Research draft, 27 December 2026.} This is an independent reconstruction of the weak-strength continuation, not a reconstruction of any unavailable finite-n receipt. It establishes a full same-return degree-two moment operator at each compatible deck, not merely its trace. It does not evaluate the literal growing-\(\beta=N10^{-80}\) limit, and the constants established here do not certify the reported finite \(n=34,\ldots,36\) numerical thresholds. No identity of the complete chartwise conditional law and a pinned zero characteristic is claimed.
+
+\subsection{1. Statement}\label{bgs-trace-1710-statement}
+
+Take \(N=41^n\), \(\beta=Nt\), and the unchanged ordinary midpoint physical score and bare metaplectic \[
+ A(x)=\sum_{w\in\mathcal S}g_w e(w\cdot x)W_w,\quad
+ g_0=0,\quad B(x)=e^{i\beta A(x)}M_N,\quad
+ B_m(x)=B(x)B(Rx)\cdots B(R^{m-1}x),
+\] where \(T=\left(\begin{smallmatrix}3&2\\4&3\end{smallmatrix}\right)\), \(R=T^t\), and \(MW_wM^*=W_{Tw}\) in the ordinary unreduced convention. The scalar term of the score can be removed without changing balanced moments. Write \(J(x_1,x_2)=(-x_2,x_1)\), \(e(u)=e^{2\pi i u}\), and \(D_m=R^m-I\), \(\Delta_m=|\det D_m|\).
+
+Use the genuine all-compatible \(N\)-fold cover formula of TRACE522 and TRACE1613, with each \(h\in(\mathbb Z/N)^2\) represented by an integer pair; the true compatible return in this common cover chart is \(B_m(x)W_{Jh}\), with \(D_mx=h/N\). Scalars in the return chart and the choice of integer lift of the fixed h do not affect the balanced representation (changing representative as needed also translates the fibre). The relevant conditional operator on \(\mathcal K=\operatorname{End}((\mathbb C^N)^{\otimes2})\), with normalized HS norm, is \[
+ \mathfrak M^{(2)}_{h,m}
+  =\frac1{\Delta_m}\sum_{D_mx=h/N}
+       \mathscr R(B_m(x)W_{Jh}),\qquad
+ \mathscr R(V)X=V^{\otimes2}X(V^{\otimes2})^* .
+\] This is the conditional \emph{same-return} moment, with the two copies using the very same x, h and m. Let \(\Pi_{\rm H}\) be the orthogonal Haar projection onto \(\operatorname{span}(I,\mathrm{Swap})\) in \(\mathcal K\).
+
+\textbf{Theorem.} There are absolute fixed constants \(C,c,b>0\) (depending on the fixed native symbol and cat but not N, h, \ensuremath{\beta} or m), with possibly large onset in N, such that for every sufficiently large tower N and \[
+       0<|\beta|\le b\,(\log(2N))^{-12},\qquad m\ge1 ,
+\] uniformly on every h, \[
+ \boxed{
+ \|\mathfrak M^{(2)}_{h,m}-\Pi_{\rm H}\|_1
+ \ \le C N^4\,\frac{(\log(2N))^{12}}{\beta^2}
+       \exp\left[-\frac{c\beta^2 (m-1)}{(\log(2N))^{12}}\right].
+ }\tag{1}
+\] Here \(\|\cdot\|_1\) is the trace norm of the \textbf{superoperator} acting on the \(N^4\)-dimensional HS space, not the trace norm of an \(N\)-by-\(N\) physical unitary. Consequently the bound controls operator norm, every fixed linear contraction of the degree-two matrix entries with test superoperator norm \ensuremath{\le}1, and the full scalar fourth trace moment, since \(\operatorname{Tr}_{\mathcal K}\mathscr R(V)=|\operatorname{Tr}V|^4\), \(\operatorname{Tr}\Pi_{\rm H}=2\).
+
+In particular for \(\beta=N^{-a}\), \(0<a<1/2\), at every \(m\ge c_*N\) with any fixed \(c_*>0\) the error is \(O_{a,c_*,D}(N^{-D})\) for each fixed D. More generally (1) gives superpolynomial convergence for subpower vanishing \(\beta\) in its stated upper window at Heisenberg times (e.g.~\(\beta=e^{-\sqrt{\log N}}\)), or whenever \(\beta^2 m/\log^{12}(2N)\) dominates \(\log N+\log(1/|\beta|)\). It says nothing about arbitrary larger subpower strengths. It improves the previous neutral/equivariant scalar fourth-moment result of TRACE550 in both deck localization and complete channel output, conditional on that theorem's established finite uncertainty input. The rate exponent 12 is inherited, not asserted optimal.
+
+\subsection{2. Full-cover transfer and exact bounded partial trace}\label{bgs-trace-1710-full-cover-transfer-and-exact-bounded-partial-trace}
+
+Consider the full weighted Fourier Hilbert space \(\mathcal H_w=\ell^2_w(\mathbb Z^2;\mathcal K)\), \textbf{without} deck equivariance. Use the fixed exponential anisotropic weight from TRACE525, \[
+ w(k)=\exp[(|k_1-k_2/\sqrt2|-|k_1+k_2/\sqrt2|)/16].
+\] The norm uses \(\sum_k w(k)^2\|f(k)\|_2^2\). Set \[
+\begin{aligned}
+ \mathscr L_\beta f(x)&=\mathscr R(B(x))f(Rx),\\
+ \mathscr L_0 f(x)&=D_0f(Rx),\qquad D_0=\mathscr R(M_N),\\
+ K f(x)&=\sum_w g_w e(w\cdot x)[J_w,f(x)],\\
+ J_w&=W_w\otimes I+I\otimes W_w .
+\end{aligned}
+\] Then \(\mathscr L_\beta=e^{i\beta K}\mathscr L_0\) exactly. These are the operators of TRACE525 on the larger full cover, using the same actual ordinary Weyls. The weighted norm bounds are unchanged: \(\|K\|_w,\|K\|_{w^{-1}}\le15\), since the collective commutator norm \ensuremath{\le}4, the fixed coefficient \ensuremath{\sum}\textbar g\_w\textbar\ensuremath{\le}1.17 and a single shift costs at most 3.1. On ordinary base-\(L^2\) K is selfadjoint and \(\mathscr L_0\) unitary. The weighted \(\mathscr L_0\) is trace class: the shift sends each k into Tk and has singular value weight ratio \(w(Tk)/w(k)\le e^{-|k|_\infty/20}\). The absolutely summable scalar series times \(\dim\mathcal K=N^4\) gives \(\|\mathscr L_\beta\|_1\le CN^4\) for bounded \ensuremath{\beta}. Constants and matrix phases are unaffected by not imposing equivariance.
+
+Let \(\Pi_\star\) denote the projection onto the \textbf{constant Fourier modes} with internal vector in \(\operatorname{ran}\Pi_{\rm H}\). This projection reduces \(\mathscr L_\beta\) and its restriction there is the identity: constants fixed by every conjugation are pointwise unchanged, and the weighted base-zero functional agrees with the ordinary base-zero one, where ordinary unitarity proves the corresponding left invariance. The same projection is fixed on each side by \[
+ \mathscr D_hf(x)=\mathscr R(W_{Jh})f(x-h/N),
+\] a unitary on the weighted space. No other base-zero vectors have been removed from the full-cover transfer.
+
+\textbf{Exact partial trace.} \(\mathfrak M^{(2)}_{h,m}=\operatorname{Tr}_{\ell^2_w(\mathbb Z^2)}(\mathscr L_\beta^m\mathscr D_h)\). This can be seen directly: if \(F(x)=\mathscr R(B_m(x))\), the action on \(e(k\cdot x)v\) is \[
+ F(x)\mathscr R(W_{Jh})v\,e((T^m k)\cdot x-k\cdot h/N).
+\] Its base-diagonal block at k is \(\widehat F((I-T^m)k)\mathscr R(W_{Jh})e(-k\cdot h/N)\). Weight factors cancel on diagonal blocks. Summation over k is exactly the finite fibre average, by ordinary Fourier orthogonality on \(D_mx=h/N\): a Fourier frequency l survives only when \(l=(T^m-I)k\), and its mean is \(e(k\cdot h/N)\). Signs agree upon replacing k by \ensuremath{-}k. F is real analytic with absolutely summable Fourier series for every finite N,m, and the weighted operator is trace class, so the two diagonal sums are justified without analytic continuation past a divergent expansion. This identity is in the genuine common cover chart, not a collection of independently chosen eigenbases. Trace norm of the partial trace is at most that of its trace-class argument (duality with \(I\otimes C\), \(\|C\|\le1\)), and \(\operatorname{Tr}_{\rm base}\Pi_\star=\Pi_{\rm H}\). It therefore suffices to bound the actual powers on \(\Pi_\star^\perp\) in operator norm. A mere spectral-radius bound would not supply the desired complete channel.
+
+\subsection{3. Full-cover absolute Schur reduction for small residuals}\label{bgs-trace-1710-full-cover-absolute-schur-reduction-for-small-residuals}
+
+Let P be base-zero projection onto \textbf{all} \(\mathcal K\) and Q=I\ensuremath{-}P, not merely neutral total-zero. In the previous subsection's weight, \(\|Q\mathscr L_0Q\|\le20/21\); \(D=D_0|_P\) is unitary. \(PKP=0\) since every score Fourier mode is nonzero. Let \(Y=e^{i\beta K}-I\). By fixed small \(\beta\), uniformly whenever \(|z|\ge.99\), \(R_\beta(z)=(z-Q\mathscr L_\beta Q)^{-1}\) and \(R_0(z)\) are bounded by an absolute constant; their difference is \(O(|\beta|)\). The usual absolute weighted-norm Taylor bounds \(\|Y-i\beta K\|\le C\beta^2\), \(\|Y-i\beta K+\beta^2 K^2/2\|\le C|\beta|^3\) hold by the exponential series, as in TRACE525.
+
+For any HS-weighted unit input X in \(\Pi_\star^\perp\) with \(\|(z-\mathscr L_\beta)X\|\le\varepsilon\), the Q equation gives \[
+ \|QX\|\le C(|\beta|\|PX\|+\varepsilon)
+\] by invertibility of its Q block. For small \(\beta,\varepsilon\), \(\|PX\|\ge1/2\). Let \(f=PX/\|PX\|\) and \(g=Df\), unit vectors orthogonal to the two invariant lines. Insert the exact Q equation in P. Expanding direct and cross terms exactly as TRACE525 gives \[
+ zf=g+\beta^2 S(z)g+E,\qquad
+ S(z)=-\tfrac12 PK^2P-\sum_{j\ge1}PK(z^{-1}\mathscr L_0)^jKP,\quad
+ \|E\|\le C(|\beta|^3+\varepsilon).\tag{2}
+\] All generated modes in \(Kg\) have nonzero base frequencies, so the sum converges geometrically in the weighted norm for \(|z|\ge.99\). The normalization and resolvent-weighted residual cost at most an absolute multiple of \(\varepsilon\), including the cross factor \(O(\beta)\). In particular \(\|S(z)\|\le C,\ \|S(z)-S(\zeta)\|\le C|z-\zeta|\) for \(\zeta=z/|z|\) and this annulus, by the resolvent identity (or the weighted geometric series). Equation (2) implies directly \(||z|-1|\le C(\beta^2+\varepsilon)\) and \[
+ \|Dg-\zeta g\|=\|g-\zeta f\|\le C(\beta^2+\varepsilon).\tag{3}
+\] No eigenphase diagonalization or normality of the weighted transfer is assumed. The proof also covers \(|z|>1\), since (2) forces it into a small annulus near one if an approximate kernel existed.
+
+The absolute FGR expression applies to every g, not just exact bare eigenvectors. From ordinary Fourier unitary covariance and K selfadjoint, it is \[
+ \mathcal L_\zeta(g):=-\Re\langle g,S(\zeta)g\rangle
+   =\lim_{H\to\infty}\frac1{2H}\Big\|\sum_{j=0}^{H-1}
+                           (\zeta^{-1}\mathscr L_0)^j Kg\Big\|^2_{\mathrm{ordinary}}
+ \ \ge\ \tfrac12\sum_{v\in{\cal I}_1}|g_v|^2\|[J_v,g]\|^2.\tag{4}
+\] The correlations have finite support because the native 32 nonzero \textbf{integer base frequencies} meet a bare T-orbit finitely often. Different base orbits are orthogonal; each singleton native orbit contributes its own norm and other whole orbits contribute nonnegative squared sums. This is the exact TRACE525 orbit-square calculation, independent of equivariance. The set \({\cal I}_1\) consists of all singleton Fourier modes in the native support; only the four \((\pm1,\pm1)\) are omitted by the exact T-orbit check in TRACE527/540. In particular all \(\pm e_1,\pm e_2\) and the true routing directions used by TRACE550 are observed. Crucially \(\pm 2e_1\) are ALSO present as singletons: the exact Fourier-coordinate table in TRACE1609 gives \(g_{(2,0)}=-10i/4000\). Its sign is irrelevant but its nonvanishing matters, and these modes are alone in their full integer T-orbits. The mechanism below is therefore about exposed physical scores, not an arbitrary extra Lie generator.
+
+\subsection{4. Constant-fibre phase transport forces a uniform FGR loss}\label{bgs-trace-1710-constant-fibre-phase-transport-forces-a-uniform-fgr-loss}
+
+Use total ordinary Weyl residue \(d=a_1+a_2\bmod N\) on the two-copy basis \(W_{a_1}\otimes W_{a_2}\). D permutes these sectors by T, and for each v the Lie operator \([J_v,\cdot]\) sends sector d to d+v. Consequently squared costs over different d are orthogonal. Write \(g=g_0+g_\perp\) with total d=0 and d\ensuremath{\ne}0; these two projections commute with D. The two invariant vectors lie in d=0.
+
+\textbf{Neutral component.} If \(\|g_0\|\ge1/\sqrt2\), normalize it. Its coordinates on \(W_a\otimes W_a^*\) have zero coefficient at a=0 and zero mean on the punctured group (orthogonality to the two invariant vectors). The graph identity \(\|[J_v,g_0]\|^2=4\sum_a\sin^2(\pi[v,a]/N)|f(a+v)-f(a)|^2\) is exact (TRACE525). Apply the existing finite uncertainty alternative TRACE550 §1: either the unweighted sum of the eight routing graph energies is at least \(c l^{-12}\), or \(\|Dg_0-\zeta g_0\|/\|g_0\|>d l^{-4}\), where \(l=\log(2N)\). These constants depend only on the fixed native directions. For \(|\beta|\le b l^{-12}\) and \(\varepsilon\ll\beta^2 l^{-12}\), (3) rules out the second alternative eventually. Its first gives \(\mathcal L_\zeta(g)\ge c l^{-12}\) using (4) and the physical nonzero routing-mode weights (\ensuremath{\ge}1/800 as in TRACE527). This uses the genuine GRAPH alternative of TRACE550, not its scalar fourth-moment theorem or its old \(|\beta|\le10^{-32}\) assumption; the absolute Schur comparison here supplies its own sufficient weak-phase budget.
+
+\textbf{Nonzero component.} A new simple observation avoids an unproved high-sector holonomy extraction. There is an absolute \(\gamma>0\) and \(L=\lceil C_\lambda\log(2N)\rceil\) such that each nonzero \(d\bmod N\) is detected by some \(v=T^j e_1,\ |j|\le L\): \[
+      \|[v,d]/N\|_{\mathbb R/\mathbb Z}\ \ge\ \gamma .\tag{5}
+\] For explicit proof choose e.g.~\(\gamma=1/16\). If all centered scalars \(b_j=[T^je_1,d]/N\bmod1\) satisfy \(|b_j|<\gamma\), the trace-six characteristic recurrence \(b_{j+1}-6b_j+b_{j-1}=0\bmod1\) holds as an exact real identity on this interval because \(8\gamma<1\). Its two-ended homogeneous solution, roots \(\lambda^{\pm1}\), has \(b_0,b_1=O(\gamma\lambda^{-L+1})<1/N\) when the fixed \(C_\lambda\) is sufficiently large, forcing both zero. But the pair \(e_1,Te_1\) has determinant 4, a unit modulo \(41^n\), so symplectic nondegeneracy forces d=0, contradiction. No primitive-conductor hypothesis other than odd tower modulus coprime to 4 is used.
+
+For any v the elementary Newton identity \[
+     2W_v\otimes W_v=J_v^2-J_{2v}
+\] uses unreduced integer ordinary Weyls (\(W_v^2=W_{2v}\)); any normalized modular-half convention amounts to consistent phases. Therefore \[
+ \|[W_v\otimes W_v,X]\|
+    \le2\|[J_v,X]\|+\tfrac12\|[J_{2v},X]\| .
+\] On sector d the left-hand commutator norm is exactly \(|1-e([v,d]/N)|\,\|X_d\|\) by multiplying the two Weyl factors. Orthogonality of the shifted sectors and (5) imply \[
+ \sum_{|j|\le L}\big(\|[J_{T^je_1},X]\|^2+
+                        \|[J_{2T^je_1},X]\|^2\big)
+       \ge c\|X_\perp\|^2.\tag{6}
+\] No estimate on the mass of a particular d or its bare orbit is needed. This is the direct degree-two specialization of the Newton/phase mechanism of TRACE1604; it uses only the true singleton score \(2e_1\), not that paper's auxiliary polylogarithmic Lie frame.
+
+For X=g, (3) and unitary telescoping imply \(\|D^{-j}g-\zeta^{-j}g\|\le |j|\delta\) with \(\delta=C(\beta^2+\varepsilon)\). Ordinary metaplectic covariance exactly conjugates \(J_v\) to \(J_{T^jv}\), and \(\|[J_v,\cdot]\|\le4\). Thus each transported defect is \ensuremath{\le} corresponding original \(e_1\) or \(2e_1\) defect plus \(4|j|\delta\). Summing squares in (6) yields \[
+ c\|g_\perp\|^2\le C L
+   \big(\|[J_{e_1},g]\|^2+\|[J_{2e_1},g]\|^2\big)+C L^3\delta^2.\tag{7}
+\] The final term tends to zero uniformly in the stated corridor and residual. If \(\|g_\perp\|\ge1/\sqrt2\), it follows that these exposed seed defects sum to \ensuremath{\ge}\(c/l\). By (4), \(\mathcal L_\zeta(g)\ge c/l\), which is stronger than needed.
+
+Combining the two cases, there exists \(c_1>0\) independent of dimension and h such that every approximate kernel considered in §3 has \[
+                       \mathcal L_\zeta(g)\ge c_1 l^{-12}.\tag{8}
+\] The alternatives are on two orthogonal projections of the exact full-cover P-vector, without requiring the nonzero part to have a single total or a fixed deck orbit.
+
+\subsection{5. Residual lower bound, Cauchy power, and complete conditional Haar law}\label{bgs-trace-1710-residual-lower-bound-cauchy-power-and-complete-conditional-haar-law}
+
+On \(\Pi_\star^\perp\) choose radius \(r=1-c_2\beta^2 l^{-12}>.99\) and residual threshold \(\varepsilon=c_3\beta^2 l^{-12}\) (small fixed \(c_2,c_3>0\)). Suppose \(|z|\ge r\) and a unit vector has residual \ensuremath{\le}\ensuremath{\varepsilon}. Equations (2)--(4) and (8) give after squaring in the original P-norm, \[
+ |z|^2
+  \le 1-2c_1\beta^2 l^{-12}
+           + C\big(|\beta|^3+\varepsilon+\beta^4+
+                   \beta^2||z|-1|\big).
+\] All errors are genuine operator or residual estimates; no condition number of a bare eigenspace enters. By (3), the last term is \(O(\beta^4+\beta^2\varepsilon)\). Choose b in the upper phase window sufficiently small relative to \(c_1,C\) so \(C|\beta|^3\le c_1\beta^2 l^{-12}/4\); choose \(c_3\) small similarly, then \(c_2\) sufficiently small. For large N the squared inequality contradicts \(|z|\ge r\). This proves the uniform smallest-residual inequality, not only excluding eigenvalues. All nonzero z in this range therefore lie in the resolvent set: on the complement, \(\mathscr L_\beta\) is compact so \(z-\mathscr L_\beta\) is Fredholm index zero, and the positive lower bound gives injectivity and hence surjectivity. Its inverse norm is \ensuremath{\le}\(1/\varepsilon=C l^{12}/\beta^2\).
+
+Consequently for \(j\ge0\), on the complement, \[
+ \|\mathscr L_\beta^j(I-\Pi_\star)\|
+     \le r^{j+1}\sup_{|z|=r}\|(z-\mathscr L_\beta|_{\Pi_\star^\perp})^{-1}\|
+     \le C l^{12}\beta^{-2} e^{-c_2\beta^2j/l^{12}}.
+\] Use Cauchy's operator power formula on the contour enclosing its whole spectrum. The finite multiplicity Haar-reducing projector was removed before this formula. Multiplying by the first trace-class factor gives, for m\ensuremath{\ge}1, \[
+ \|\mathscr L_\beta^m(I-\Pi_\star)\mathscr D_h\|_1
+      \le CN^4 l^{12}\beta^{-2} e^{-c_2\beta^2(m-1)/l^{12}},
+\] since \(\mathscr D_h\) is unitary. The exact partial-trace identity from §2 and its norm contraction prove (1). This is uniform in every h; it is not obtained by multiplying a mean-error estimate by the number of decks. All timing claims follow by substituting the actual weak \ensuremath{\beta}. \ensuremath{\square}
+
+\subsection{6. Boundaries, predecessor comparisons and what has not been recovered}\label{bgs-trace-1710-boundaries-predecessor-comparisons-and-what-has-not-been-recovered}
+
+\begin{itemize}
+\tightlist
+\item
+  Main TRACE522 supplies the genuine finite cover, and \#519 TRACE1613 §5 gives its first-moment deck flat trace. We use its cover convention for the actual same-return channel and do not infer degree-two mixing from its first-moment result.
+\item
+  Main TRACE525 supplies the anisotropic absolute Schur/FGR formulas and singleton-score positivity; TRACE527/540 identify the fixed modes and exact orbit intersections. TRACE550 supplies the neutral finite uncertainty alternative. TRACE1609 supplies the Fourier coefficient table at \(2e_1\), and TRACE1604 supplies the earlier auxiliary Newton-identity framework. The new mechanism is (5)--(8) on the complete unaveraged-deck cover, replacing the missing nonzero-total coercivity by an actual observed-modes argument via the Schur transport residual; additionally it uses a genuine resolvent estimate and complete partial trace to obtain the operator-valued statistic. No claim is made that any of the ingredients independently has no prior mathematical precedent.
+\item
+  The weighted-space compact transfer is in the spirit of \href{https://arxiv.org/abs/nlin/0601010}{Faure--Roy, Ruelle--Pollicott resonances for real analytic hyperbolic maps} and the fixed matrix-fibre extension treated in TRACE525. No generic compact-extension mixing hypothesis is assumed in the proof.
+\item
+  The complete channel gives all balanced degree-two entry observables in the \emph{specified common cover chart}. It is not a Haar measure in total variation (the actual fibre distribution is finite), not mixing of multiple independent return times, and not pinning of one distinguished compatible characteristic. It does not assert r\ensuremath{\ge}3 or growing genus; Newton's two-variable identity and the neutral graph alternative have genuinely degree-two scopes.
+\item
+  At literal \(t=10^{-80}\), the values of \(\beta^2N\) on \(n=34,35,36\) are approximately \(10^{4.504},10^{9.342},10^{14.181}\). The inherited \(l^{-12}\) loss and unspecified constants in (1) do \textbf{not} give the alleged error \(<10^{-500}\) at n34, and the earlier TRACE550 relative theorem is also outside its stated \(|\beta|\le10^{-32}\) window there. At n34, even with no log loss, an estimate of the form \(N^4e^{-c\beta^2m}\) at m=5N/4 needs an exponent coefficient \(c\gtrsim.0415\) for that precision. The \(\operatorname{Tr}\) coherent magnetic factor from TRACE1609 gives lower bounds at n\ensuremath{\le}33 and may decay thereafter, but its decay alone cannot certify that complementary two-copy rates have such a large positive lower bound. The previous unpublished finite receipts were not recovered; no finite number is reconstructed by extrapolating them.
+\item
+  The general \(\beta=N^{-a},\,0<a<1/2\) corridor \textbf{is proved}, including precise uniform deck output and complete channel control as above. More aggressive subpower phases outside \(b l^{-12}\) and all fixed literal strengths growing as \(N10^{-80}\) remain separate problems. A major finite-onset improvement, e.g.~sharp order-one long-arithmetic orbit FGR coercivity with a controlled relative Schur remainder, would be required to certify n34. No such input is presumed.
+\end{itemize}
+
+\endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Explicit full-cover Schur residual bounds for the finite Haar-2 review}\label{bgs-trace-1711-explicit-full-cover-schur-residual-bounds-for-the-finite-haar-2-review}
+
+\textbf{Registry:} BGS-TRACE-1711. Scoped analytic result; independent mathematical review and finite certificates; mandatory exact-head checks remain pending.
+
+Companion to F6\_conditional\_haar2\_weak\_complete.md and the separate long-orbit finite-coercivity proof. This file proves the quantitative implications of an assumed approximate kernel \textbf{before} its exclusion by any long-orbit inequality. It is not by itself a proof of the advertised n34 finite accuracy. It concerns every total/offset sector simultaneously on the actual full \(N\)-fold cover.
+
+Use the notation of F6. For \(0<|\beta|\le10^{-12}\), \(0<c\le.046\), put \(r=1-c\beta^2,\ \varepsilon=10^{-6}c\beta^2\). Suppose a weighted unit vector \(X\perp\Pi_\star\) satisfies \(\|(z-\mathscr L_\beta)X\|\le\varepsilon\) at \(|z|\ge r\). Write \(f=PX/\|PX\|,\ g=Df,\ b_g=\|Kg\|_{\rm ordinary},\ \zeta=z/|z|\), and let \(I(g)=\sum_{v\in{\cal I}_1}|g_v|^2\|[J_v,g]\|^2\) be the singleton score. Here \({\cal I}_1\) excludes only the four paired modes \((\pm1,\pm1)\); the subscript \(g_v\) denotes the native scalar score coefficient, not X or g. There is no assumption of a neutral residue constraint in this estimate.
+
+\subsection{1. Direct explicit Schur bounds}\label{bgs-trace-1711-direct-explicit-schur-bounds}
+
+The constants of TRACE527 §2 hold on the full cover, before its comparison \(b_g^2\le D_* I\). In particular \(\|K\|_w,\|K\|_{w^{-1}}\le15,\ \|K\|_{\rm ordinary}\le4.68,\ \|Kg\|_w,\|Kg\|_{w^{-1}}\le4b_g\). For \(|z|\ge r>.99\), \(\|R_0(z)\|\le30,\|R_\beta(z)\|\le50,\|R_\beta-R_0\|\le45000|\beta|\) by the bare gap \(20/21\) and Neumann. With \(Y=e^{i\beta K}-I\), \(\|Y\|\le30|\beta|\), \(\|Yg\|_w\le8|\beta|b_g\), \(\|(Y-i\beta K)g\|_w\le60\beta^2b_g\), and \(\|Y-i\beta K\|\le113\beta^2\). These follow by summing the exponential series at \(15|\beta|\le1.5\cdot10^{-11}\).
+
+The Q equation yields \(\|QX\|\le1500|\beta|+50\varepsilon\), so \(\|PX\|\ge.999\). After normalization, the exact Schur equation is \(zf=g+\Delta\), with \[
+  \Delta=PYg+P Y\mathscr L_0 Q R_\beta(z)QYg+E_{\rm res},
+  \qquad \|E_{\rm res}\|\le2\varepsilon .
+\] Indeed the projected raw residual and its correction through \(R_\beta\) cost at most \((1+30|\beta|50)\varepsilon/\|PX\|<2\varepsilon\).
+
+The quadratic coefficient S(z) is exactly that of TRACE525. Because the only positive-lag pairs of score Fourier modes are \(\pm(1,-1)\to\pm(1,1)\) at lag one, it simplifies on \textbf{all} constants to \[
+ S(z)=-\tfrac12 PK^2P-z^{-1}PK\mathscr L_0KP .
+\] The direct term has norm acting on g at most \(2.34 b_g\). In the second term just two starting modes survive, their returning coefficient mods are \(1/400\), each collective commutator has norm \ensuremath{\le}4, and Cauchy over the two starting-mode norms gives \[
+ \|PK\mathscr L_0Kg\|\le(4/400)\sqrt2\,b_g.
+\] Thus \(\|S(z)g\|<2.355b_g\) because \(|z|>.99\).
+
+Expand the direct term to order two and cross factors to order one with the bare resolvent. Using the relative endpoint bounds above, direct norm remainder \ensuremath{\le}\(160|\beta|^3 b_g\), left replacement \ensuremath{\le}\(113\cdot50\cdot8|\beta|^3b_g\), resolvent replacement \ensuremath{\le}\(15\cdot45000\cdot8|\beta|^3b_g\), right replacement \ensuremath{\le}\(15\cdot30\cdot60|\beta|^3b_g\). Their sum is \textless{}\(10^7|\beta|^3b_g\). The scalar expectation error is much smaller: the reciprocal-weight adjoint estimates give exactly the TRACE527 bound \(10^6|\beta|^3 b_g^2\), since neither of its two endpoint score factors ever uses a neutral-graph comparison. Explicitly the cross constants there are \(60\cdot50\cdot8,\ 4\cdot50\cdot60,\ 4^2\cdot45000\), and the direct ordinary cubic spectral-calculus bound \ensuremath{\le}\((4.68/6)|\beta|^3 b_g^2\). The residual adds at most \(2\varepsilon\) to each bound. Therefore \[
+ \|\Delta\|\le 2.356\beta^2 b_g+2\varepsilon,\quad
+ |\langle g,\Delta-\beta^2S(z)g\rangle|\le10^6|\beta|^3 b_g^2+2\varepsilon .
+ \tag{A}
+\] The scalar difference replacing z by \ensuremath{\zeta} is bounded by \[
+ |\langle g,(S(z)-S(\zeta))g\rangle|
+ \le1.02\,||z|-1|\, b_g^2
+\] using just the first lag ordinary self-adjoint K and unitary bare \(\mathscr L_0\). Also \[
+  ||z|-1|\le\|\Delta\|,\qquad
+  \delta:=\|Dg-\zeta g\|\le\|\Delta\|+||z|-1| \le2\|\Delta\| .
+\] All these estimates are true on the actual full cover, without assuming that g lies in the neutral subspace or a single bare eigenspace. Since \(\|K\|_{\rm ordinary}\le4.68\), \(b_g\le4.68\).
+
+\subsection{2. Lower radial loss including the formerly omitted paired scores}\label{bgs-trace-1711-lower-radial-loss-including-the-formerly-omitted-paired-scores}
+
+An especially useful strengthening here is to avoid the very large relative graph comparison \(D_*=2\cdot10^{21}\). The exact native coefficient table in TRACE1609 gives \[
+ g_u=(6-8i)/4000,\quad g_v=(6+8i)/4000,\qquad
+      u=(1,-1),\quad v=Tu=(1,1);
+\] the negative pair is its complex conjugate. Write \(s=(1/400)^2\), so \(\Re(\bar g_vg_u)=-(.28)s\). Ordinary real FGR loss is \[
+ \mathcal L_\zeta(g)=-\Re\langle g,S(\zeta)g\rangle
+  =\tfrac12 b_g^2+
+     \Re\sum_{u=\pm(1,-1)}
+      \bar g_{Tu}g_u\langle[J_{Tu},g],
+                              [J_{Tu},\zeta^{-1}Dg]\rangle.
+\] This follows from the actual first-lag coefficient \(D[J_u,g]=[J_{Tu},Dg]\); no physical orbit-phase independence assumed. For each pair let \(A_u=\|[J_{Tu},g]\|,\ B_u=\|[J_u,g]\|\). They differ by at most \(4\delta\). It follows that \[
+ s\sum A_u^2
+ \le\tfrac12s\sum(A_u^2+B_u^2)+2s\delta\sum(A_u+B_u)
+ \le b_g^2/2+4\sqrt{s}\,b_g\delta .
+\] The extra inner product perturbation costs \ensuremath{\le}\(4\sqrt{2s}\,b_g\delta\). The complete paired-orbit loss therefore obeys \[
+  \mathcal L_\zeta(g)\ge .36\,b_g^2
+      -[1.12\sqrt s+4\sqrt{2s}]\,b_g\delta
+   \ge .36\,b_g^2-.017\,b_g\delta .\tag{B}
+\] This bound uses the actual signed coefficient products. It holds on \textbf{all} total sectors simultaneously for the approximate mode; it is not an all-vector loss without the \(\delta\) error.
+
+Squaring \(zf=g+\Delta\) in the ordinary P norm using (A), (B), \(b_g\le4.68\), \(\delta\le2\|\Delta\|\), \(|\beta|\le10^{-12}\) and \(\varepsilon=10^{-6}c\beta^2\) gives the explicit conservative bound \[
+ |z|^2\le1-.719\,\beta^2 b_g^2 +4.0001\varepsilon .\tag{C}
+\] For clarity, the complete positive-error list before rounding is \[
+ .034\beta^2 b_g\delta+
+ 2.04\beta^2||z|-1| b_g^2+
+ 2\cdot10^6|\beta|^3 b_g^2+
+ 4\varepsilon +\|\Delta\|^2 .
+\] Using \(\delta\le4.712\beta^2b_g+4\varepsilon\), \(||z|-1|\le 2.356\beta^2 b_g+2\varepsilon\), and \(\|\Delta\|^2\le2(2.356)^2\beta^4 b_g^2+8\varepsilon^2\), the \(\beta^2 b_g^2\) coefficient of the entire non-residual error is below \(2.1\cdot10^{-6}<.001\). The residual extras beyond \(4\varepsilon\) are smaller than \(10^{-4}\varepsilon\) (using \(b_g\le4.68,\ \varepsilon\le 10^{-6}(.046)10^{-24}\)). This proves (C) without dividing by the size of a possibly tiny initial defect.
+
+Since \(|z|\ge1-c\beta^2\), inequality (C) implies \[
+       b_g^2\le2.79 c .
+\] Moreover \(||z|-1|\le c\beta^2\) whether \textbar z\textbar\ensuremath{\le}1 directly or \textgreater1 by (C). The precise transport bound now becomes \[
+       \delta\le(2.356\sqrt{2.79c}+c+2\cdot10^{-6}c)\beta^2
+                  <4.2\,\beta^2\sqrt c,\qquad 0<c\le.046 .\tag{D}
+\] The singleton FGR lower bound \(\mathcal L_\zeta\ge I/2\) also holds regardless of (B), giving, with the same norm/expectation-error list, \[
+ I(g)\le 2.00002\,c
+\tag{E}
+\] in this corridor: here use \(b_g^2\le2.79c,\ ||z|-1|\le c\beta^2,\ \|\Delta\|^2/\beta^2\le 2(2.356)^2\beta^2(2.79c)+8\varepsilon^2/\beta^2\). The positive cubic normalized term \ensuremath{\le}\(2\cdot10^{-6}(2.79c)\) and residual \ensuremath{\le}\(4\cdot10^{-6}c\), leaving the displayed numerical slack. In particular at c=.046, I\ensuremath{\le}.092001 and, separately, \(b_g^2-I\le4\cdot16/400^2=.0004\). For much smaller c, (C) is sharper than this last absolute comparison.
+
+These formulas allow a separate quantitative long-conductor orbit estimate to rule out the approximate kernel. For example the dominant singleton \(g_{(7,0)}=.45\) and its negative have equal commutator norm (adjoint differential of this normal collective operator; \([J,J^*]=0\)), so \(I\ge .405\|[J_{(7,0)},g]\|^2\). At every integer j: \[
+  \|[J_{T^j(7,0)},g]\|\le\sqrt{2.00002c/.405}+4|j|\delta .
+\] This uses metaplectic covariance in the full matrix space; D moves total sectors by T but the norm identity and transport inequality hold on the whole space. No claim is made that an individual total sector is preserved by D. Lower bounds for the average of these squared Lie defects, derived separately on all d and added orthogonally, can now contradict this upper budget.
+
+\subsection{3. Complete-channel target once the near-kernel is excluded}\label{bgs-trace-1711-complete-channel-target-once-the-near-kernel-is-excluded}
+
+If the separate long-orbit lower bound excludes the above approximate kernel uniformly for \(|z|\ge1-c\beta^2\), the Fredholm resolvent is at most \(1/\varepsilon=10^6/(c\beta^2)\). The trace norm of the first factor \(\mathscr L_\beta\) is \ensuremath{\le}\(3400N^4\): sum \(1+8\sum_{j\ge1}je^{-j/20}\le3361\), times \(e^{15|\beta|}\). By Cauchy and exact conditional partial trace, \[
+ \|\mathfrak M^{(2)}_{h,m}-\Pi_{\rm H}\|_1
+   \le \frac{3.4\cdot10^9}{c\beta^2}N^4
+              \exp[-c\beta^2(m-1)] .
+\] This is the \textbf{complete superoperator trace-norm} prefactor, not a scalar fourth-moment spectral-radius estimate. At n34, \(N=41^{34}\), literal \(\beta=N10^{-80}\), m\ensuremath{\ge}5N/4, c=.046, its decimal-log upper bound is below \ensuremath{-}516 (the very small m\ensuremath{-}1 correction is immaterial and can be bounded by \(c\beta^2\)). A directed interval/rational verification can certify these decimal inequalities; they are not yet a substitute for the prior lower-coercivity proof. Smaller c per later n can use (C)--(E), with correspondingly longer permitted transport averaging. No finite onset is asserted until that missing lower bound is independently audited.
+
+\endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Finite uniform complete conditional Haar-2 through tower levels 34--41}\label{bgs-trace-1712-finite-uniform-complete-conditional-haar-2-through-tower-levels-3441}
+
+\textbf{Registry:} BGS-TRACE-1712. Scoped analytic result; independent mathematical review and finite certificates; mandatory exact-head checks remain pending.
+
+\textbf{Independent strengthening of the weak-strength continuation; independent mathematical audits passed for this exact scope.} Combine the exact full-cover partial-trace identity in F6\_conditional\_haar2\_weak\_complete.md and the explicit approximate Schur budget (A)--(E) in F7\_haar2\_finite\_schur\_budget.md with the elementary prime-power long-arc coercivity proved below. Credit the independent long-orbit four-leg/MUB and restricted additive-energy mechanism from the deck reviewer; the weighted completion-frequency layer improvement in §2 below avoids the weaker worst-complete-sum exponent for higher levels. All quantities concern the true same-return chartwise balanced degree-two conditional channel on each compatible deck, not a surrogate or a pinned boundary. No unavailable prior proof/receipt is claimed recovered.
+
+\textbf{Theorem (conditional on the independent audit of F7's proved quantitative bounds).} At literal \(t=\tau=10^{-80}\), every \(N=41^n\), \(34\le n\le41\), every compatible deck h, and every integer \(m\ge5N/4\), the actual conditional complete balanced moment from F6 satisfies \[
+             \|\mathfrak M^{(2)}_{h,m}-\Pi_{\rm H}\|_1<10^{-500}.
+\] It is the superoperator trace norm; consequently the fourth trace moment differs from 2 by less than the same error. This gives a finite range, not uniform literal \(n\to\infty\), not all moments, and not a pin.
+
+\subsection{1. Long split orbit and physical generator}\label{bgs-trace-1712-long-split-orbit-and-physical-generator}
+
+Put \(p=41\), \(N=p^n\), and \(L=10^{42}\) (this finite window length is an integer; use \(\mathscr L\) for the transfer, and \(T\) for the integer cat). On the finite label group \((\mathbb Z/N)^2\) take the L consecutive distinct labels \(v_j=T^j(7,0)\), \(0\le j<L\). Work throughout in a consistent symmetric \textbf{modular-half} Weyl convention for the labels, which differs from the original ordinary-midpoint phases by unit scalars and does not change \(\|[J_v,g]\|\). The physical coefficient \(g_{(7,0)}=.45\) follows from the actual score table (TRACE1609); both signs are singleton integer base Fourier orbits (TRACE527/540).
+
+The split eigenvalue of T is \(\mu=3+2\sqrt2\) in \(\mathbb Z_p^\times\). The root \(\sqrt2\equiv17\bmod p\) lifts uniquely since 34 is a unit. Modulo \(p^2=1681\) this lift is 58, so \(\mu\equiv37\bmod41,\ \mu\equiv119\bmod1681,\ \mu^5\equiv83=1+2p\bmod p^2\). The residue 37 has order 5. Binomial induction shows \(\mu^5\) has valuation-one logarithm and exact order \(p^{s-1}\) modulo every \(p^s\): \((1+p^k a)^p\equiv1+p^{k+1}a\bmod p^{k+2}\) with a unit. Hence the full orbit period is \(P_s=5p^{s-1}\) at conductor \(p^s\); the consecutive arc at N is injective because \(L<P_n\).
+
+The eigenvectors \((1,\pm\sqrt2)\) form an invertible basis over \(\mathbb Z_p\); the coordinates of \((7,0)\) are \((7/2,7/2)\), both units. Thus, by a fixed invertible linear change with unit factors, the label orbit is the arc \((u_j,u_j^{-1})\), \(u_j=\mu^j\). A nonzero dual label a of additive order \(q=p^s\) gives the phase \[
+  [v_j,a]/N=(A\mu^j+B\mu^{-j})/q\pmod1,
+\] with \(A,B\bmod p^s\) not both divisible by p; conversely primitiveness of at least one of A,B follows from the invertible change. We need a uniform upper bound for \[
+ R(a)=\Re\,\frac1L\sum_{j=0}^{L-1}e([v_j,a]/N).
+\] Clearly \(R(0)=1\).
+
+\subsection{2. Elementary completion-frequency layer estimate (all high conductors)}\label{bgs-trace-1712-elementary-completion-frequency-layer-estimate-all-high-conductors}
+
+For \(s\ge2,\ q=p^s,\ P=5p^{s-1},\ t=\lfloor s/2\rfloor,\ k=\lceil s/2\rceil\), define the twisted complete sums \[
+ C(h)=\sum_{j=0}^{P-1}e_q(A\mu^j+B\mu^{-j})e_P(hj),\quad h\bmod P,\qquad
+ e_q(v)=e(v/q).
+\] Write \(j=r+5a\), \(0\le r<5,\ 0\le a<p^{s-1}\), and substitute \(u=\mu^r(\mu^5)^a\), ranging exactly over the full coset \(u\equiv\mu^r\bmod p\). The extra Fourier twist after the fixed \(e_P(hr)\) is a multiplicative character \(\chi_h((\mu^5)^a)=e_{p^{s-1}}(ha)\) on \(1+p\mathbb Z/p^s\mathbb Z\). We need only its \textbf{finite} restriction to \(1+p^k\mathbb Z/p^s\mathbb Z\); no global p-adic logarithm is needed. Write \(\alpha=((\mu^5)^{p^{k-1}}-1)/p^k\bmod p^t\), a unit by the proved valuation. Since \(2k\ge s\), \[
+ (\mu^5)^{p^{k-1}b}=1+p^k\alpha b\bmod p^s,\qquad
+ \chi_h(1+p^k x)=e_{p^t}(h\alpha^{-1}x).
+\] Choose \(c_h=\alpha^{-1}h\bmod p^t\), a unit multiple of h (h need not itself be a unit). On splitting \(u=u_0+p^k x\), \(u_0\bmod p^k,\ x\bmod p^t\), expand the rational phase modulo \(p^s\), and factor the multiplicative twist as \(\chi_h(u/u_0)=e_{p^t}(c_h x/u_0)\). The fixed factor \(\chi_h(u_0/\mu^r)\) is constant on the inner sum. Its remaining x-dependence is exactly \[
+ e_{p^t}\big(x(A-B/u_0^2+c_h/u_0)\big).
+\] This follows from the one-step inverse expansion, whose second-order term vanishes modulo \(p^s\). The inner finite geometric sum is zero unless \(Au_0^2+c_hu_0-B=0\bmod p^t\), and otherwise has absolute value \(p^t\). Over the five disjoint cosets the number of admissible \(u_0\) is at most \(p^{k-t}R_t(h)\), with \(R_t(h)\) the number of unit roots of that quadratic modulo \(p^t\). Thus \[
+                    |C(h)|/P\le (p/5)p^{-t} R_t(h).
+\tag{1}
+\] If A is not a unit then B is: there are no roots mod p when \(c_h\equiv0\bmod p\), and otherwise at most one simple root lifting uniquely. If A is a unit, completing the square and counting roots of \(x^2\equiv c_h^2+4AB\bmod p^t\) gives \(R_t(h)\le2 p^{d_h/2}\), \(d_h=\min(t,\operatorname{val}_p(c_h^2+4AB))\). Indeed if valuation \textless t is odd there are no roots; valuation \(2v<t\) with square unit part gives two classes and \(p^v\) lifts per class; zero discriminant mod \(p^t\) gives \(p^{\lfloor t/2\rfloor}\) roots. In the nonunit-A case use \(d_h=0\). Since \(2p/5=16.4\), (1) gives \[
+                         |C(h)|/P\le17p^{-t}p^{d_h/2}.
+\tag{2}
+\]
+
+\textbf{Crucial averaging over completion frequencies.} The condition \(d_h\ge j\), \(1\le j\le t\), in the unit-A case is \(h^2\equiv-4AB\alpha^2\bmod p^j\). This defines at most two arithmetic progression classes modulo \(p^{\lceil j/2\rceil}\), or classes of a larger modulus. In the zero-right-hand-value case it is one class modulo \(p^{\lceil j/2\rceil}\); for valuation \(2v<j\) it is at most two classes modulo \(p^{j-v}\), \(j-v\ge\lceil j/2\rceil\); for odd valuation none. In the nonunit-A case all j\ensuremath{\ge}1 sets are empty. This count is valid on every interval of integer h, not just uniformly random h.
+
+Fourier completion of the length-L interval, with h represented in \([-(P-1)/2,(P-1)/2]\), bounds the incomplete mean by \(\sum_h |C(h)|/P\,W(h)\), where \[
+ W(0)=1,\qquad W(h)\le\min(1,P/(2L|h|))\quad(h\ne0)
+\] by the geometric sum and \(\sin(\pi|h|/P)\ge2|h|/P\). The sign of h in the completion is irrelevant because every discriminant condition is unchanged under h\ensuremath{\mapsto}\ensuremath{-}h. For any one arithmetic class of modulus d, the sum of W on that class is at most \(1+(P/(Ld))(2+\log(2P))\). To see this, one point closest to zero costs \ensuremath{\le}1; on each side other points can be bounded by distances \((u-1/2)d\), \(u=1,2,\ldots,\lceil P/d\rceil\). Sum the reciprocal harmonic bound \(2+\log(2P)\) on each side, including the factor \(1/2\) in W. This estimate also holds for \(L>P\).
+
+Use \(p^{d_h/2}\le\sum_{j=0}^t p^{j/2}1_{d_h\ge j}\) and write \(H_0=2+\log(2P)\). The j=0 contribution is \ensuremath{\le}\(1+(P/L)H_0\); each j\ensuremath{\ge}1 contributes at most \(2 p^{j/2}+2(P/L)H_0\) by the arithmetic class count. Sum \(\sum_{j=1}^t p^{j/2}\le p^{t/2}/(1-p^{-1/2})\). For \(p=41\), \(1+2/(1-p^{-1/2})<3.4\). Applying (2), we obtain \[
+ \boxed{
+ \left|\frac1L\sum_{j=0}^{L-1}e_q(A\mu^j+B\mu^{-j})\right|
+   \le 58p^{-t/2}
+    +17(1+2t)\frac{P}{L p^t}(2+\log(2P)).
+ }\tag{3}
+\] This differs from using the worst individual twisted complete coefficient: the rare degeneracies contribute the term \(58p^{-t/2}\), not a large maximal-complete-norm divided by L. No external estimate on incomplete multiplicative character sums is invoked.
+
+In our finite range and high conductors \(12\le s\le n\le41\), \(t\ge6\), \(t\le20\), \(P/p^t\le5p^{20}\), \(2+\log(2P)<160\). With \(L=10^{42}\), \[
+  58/p^3 +17\cdot41\cdot5p^{20}\cdot160/10^{42}
+       < 0.000943 =:\eta <0.001 .
+\] All inequalities here have rational guards (use \(\log41<15/4\), which gives \(2+\log(2P)\le2+\log(2)+41\cdot15/4<157\)). Thus every high conductor has \(|R(a)|<\eta\).
+
+\subsection{3. Low conductors, and restricted additive energy on the actual arc}\label{bgs-trace-1712-low-conductors-and-restricted-additive-energy-on-the-actual-arc}
+
+For \(2\le s\le11\), the untwisted complete sum h=0 in (1) has at most two simple stationary roots if A,B both units, since the discriminant \(4AB\) is a unit; if one is nonunit there are no unit roots. Consequently its absolute normalized mean \ensuremath{\le}\(17/p^t\le17/41<.415\). For \(s=1\), the exact five-element orbit \(\{1,37,16,18,10\}\) can be enumerated over the \(41^2-1\) primitive (A,B) pairs. The maximum \textbf{real part} is \(0.83780233389879\ldots\); the separate rational check certifies it below .839 by evaluating cosines from above (no reliance on floating rounding). Since a length-L average differs from the complete-period mean by at most \(2P/L\), and \(P\le5p^{10}\), all nonzero low conductor labels satisfy \(R(a)<.84\). Combining with (3), this upper bound holds for every a\ensuremath{\ne}0.
+
+For the mixed Weyl operator estimate, let \(U=\{\mu^j:0\le j<L\}\subset(\mathbb Z/N)^\times\); its additive arc is \(O=\{(u,u^{-1}):u\in U\}\). The integer label change above preserves additive energy. Since \ensuremath{-}1 is absent from the odd-order five-element group modulo p, every sum \(d=u_1+u_2\) is a unit. Equality of two additive pairs of O means equal sums \(d\) and equal inverse sums \(d/(u_1u_2)\); hence products are equal. For any given first pair, possible \(u_3\) are the roots of \(X^2-d X+u_1u_2\equiv0\bmod N\), with \(u_4=d-u_3\) determined. Let \(v=\operatorname{val}_p(u_1-u_2)\) (truncate at n for equality), \(r(v)=\min(v,\lfloor n/2\rfloor)\). If \(2v<n\), the congruence \((u_3-u_1)(u_3-u_2)=0\bmod p^n\) forces \(u_3\equiv u_1\) or \(u_2\bmod p^{n-v}\). Indeed otherwise neither factor can have large enough valuation: if one is \(>v\), the other is exactly v, and if neither is \(>v\) the sum is \ensuremath{\le}2v\textless n.~If \(2v\ge n\), the roots lie in one class modulo \(p^{\lceil n/2\rceil}\), since any valuation of \(u_3-u_1\) smaller than this is also the valuation of \(u_3-u_2\), giving product valuation \textless n.~Therefore at most two classes modulo \(p^{n-r(v)}\) occur, and U meets each class at most \(1+L/P_{n-r(v)}\) times because the exponent period at that modulus is known exactly.
+
+Let \(t_n=\lfloor n/2\rfloor\). For each \(1\le k\le t_n\), \(v\ge k\) requires exponent difference divisible by \(P_k=5p^{k-1}\); at most \(L(1+2L/P_k)\) ordered pairs satisfy this. Hence \[
+ \sum_{u_1,u_2\in U}p^{r(v)}
+ \le L^2+L\sum_{k=1}^{t_n}p^k+2L^2\sum_{k=1}^{t_n}p^k/P_k
+ \le 9n L^2
+\] using \(\sqrt N<L\), \(p/(p-1)=41/40\), \(p^k/P_k=p/5\). The identical pairs are included in this bound. Consequently the additive energy \[
+ E^+(O)\le 2L^2+\sum_{u_1,u_2}\frac{2L}{P_{n-r(v)}}
+ \le 2L^2+148 n L^3/N .\tag{4}
+\] The last constant is safe since \(2(p/5)9=147.6<148\).
+
+Every mixed same-side Weyl family of central parameter \(\pm2\) on odd N (see §4) decomposes into N-dimensional irreducible blocks with the usual trace-orthogonality: take the eigenbasis of the first fundamental Weyl generator, and its orbit under the other generator, which cycles N distinct eigenvalues since 2 is a unit modulo N; this generates invariant orthogonal N-dimensional blocks. Equivalently use the finite Weyl relations with a consistent mod-half rephasing; any remaining scalar character does not affect the following norm bound. On a single such block the fourth trace of the arc average \(A=L^{-1}\sum_{v\in O}U_v\) is \ensuremath{\le}\(N E^+(O)/L^4\), since a four-factor Weyl monomial has zero trace unless its signed labels sum to zero (and then absolute trace \ensuremath{\le}N). The spectral norm fourth power is bounded by that nonnegative trace. Taking the maximum over the invariant blocks proves a \textbf{full} operator bound \[
+              \|A\|\le\left(2N/L^2+148n/L\right)^{1/4}<.000041=:\mu .
+\tag{5}
+\] The last strict inequality follows by replacing N,n by \(41^{41},41\) and powering the desired comparison to four; it is an exact rational inequality. This controls the same-side arcs even on tensor vector spaces of large multiplicity, not using their whole dimension as a fourth-moment prefactor.
+
+\subsection{4. Four-leg sector coercivity, including zero total complement}\label{bgs-trace-1712-four-leg-sector-coercivity-including-zero-total-complement}
+
+Use normalized HS coordinates on \(\mathcal K\). For one fixed total residue d write the orthonormal basis \(F_a=T_a\otimes T_{d-a}\). Let \(L_i(v),R_i(v)\) denote unitary left and right multiplication by \(T_v\) in tensor slot i; these are all genuine integer Weyls. The Lie operator is \(L_1+L_2-R_1-R_2\). Its squared norm on X in sector d, expanded into four squared norms and six distinct pairings, gives after averaging over v the contribution \(4\|X\|^2\), two same-side positive-sign terms with absolute total error \ensuremath{\le}\(4\mu\|X\|^2\), and four negative-sign left-right terms. The two same-side unitary families \(L_1^*L_2\) and \(R_1^*R_2\) carry central parameter \(+2\) and \(-2\) respectively, since reversing one label does not reverse its symplectic product, and right multiplication reverses order. Thus (5) applies to both. The phases of rephasing ordinary Weyls drop out of all pairings.
+
+The two matched-slot pairs \(L_1^*R_1,L_2^*R_2\) contribute the multiplication operator \(V_d\) diagonal in \(F_a\) with real value \(R(a)+R(d-a)\). The other two pairs give \(S V_d S\), where S is right multiplication by swap; S is a selfadjoint unitary commuting with left multiplication and interchanging the right slot factors. To see the mutual unbiasedness exactly, use \[
+ \mathrm{Swap}=N^{-1}\sum_w T_w\otimes T_w^*,\qquad
+ S F_a= N^{-1}\sum_w c(a,w)c(d-a,-w)F_{a+w}
+\] with \(c(\cdot,\cdot)\) unit Weyl phases. Thus every entry has absolute value \(1/N\), no averaging over independent bases.
+
+Let P project onto the labels for which a or \(d-a\) has additive order \(\le p^{11}\) (including zero). Rank \ensuremath{\le}\(2p^{22}\). The norm of \(PSP\) is bounded by its HS norm \ensuremath{\le}\(\operatorname{rank}P/N\le2p^{22}/N\). For two orthogonal projections \(P,SPS\), their sum has norm \ensuremath{\le}\(1+\|PSP\|\): for the operator \([P,SPS]\) on the direct sum, the Gram matrix's diagonal blocks have norm \ensuremath{\le}1 and off-diagonal norms \ensuremath{\le}\(\|P(SPS)\|=\|PSP\|\), yielding this inequality directly. Therefore the sum of the two pairing potentials is bounded above in quadratic form by \[
+                  4\eta+(1+.84)(1+2p^{22}/N).
+\] Indeed \(V_d\le2\eta I+(1+.84)P\) because both labels outside P are high conductor and if d\ensuremath{\ne}0 at most one is zero. When d=0 and X is orthogonal to the two invariant lines, the first pairing coefficient at a=0 (identity) and the recoupled one at a=0 (swap) vanish: \(S F_0= \mathrm{Swap}\). Replace the value \(V_0(0)=2\) by zero in each expectation; on all remaining labels \(V_0(a)=2R(a)\le2(.84)\le1+.84\), giving the same bound. The d=0 case \textbf{must} use both invariant orthogonalities.
+
+It follows for every X orthogonal to Haar invariants in any fixed d sector that \[
+ \frac1L\sum_{j=0}^{L-1}\|[J_{v_j},X]\|^2
+  \ge \left[4-8\eta-2(1+.84)(1+2p^{22}/N)-4\mu\right]\|X\|^2>.312\|X\|^2 .
+\tag{6}
+\] In the last inequality use \(N\ge p^{34}\), \(\eta=.000943,\ \mu=.000041\). For any X in the full Haar complement, sum this inequality over d: for fixed v the shifted different d+v sectors remain orthogonal. This does not assume the bare transport preserves each individual d over time; the averaging acts on one fixed X and equation (6) is valid uniformly after orthogonal decomposition. In particular it applies to the actual approximate P-vector g of F7.
+
+\subsection{5. Exclude approximate kernels and deduce the actual finite result}\label{bgs-trace-1712-exclude-approximate-kernels-and-deduce-the-actual-finite-result}
+
+For n=34 set \(c=.046\). For \(35\le n\le41\) put \(m_0=5N/4\) (real lower bound on m) and \(c=2000/(\beta^2m_0)\), which lies in \((0,.046]\). All these literal values satisfy \(|\beta|\le10^{-12}\). F7 shows that a would-be approximate kernel at \(|z|\ge1-c\beta^2\), weighted residual \(\varepsilon=10^{-6}c\beta^2\), would obey \[
+ I(g)\le2.00002c,\qquad \delta=\|Dg-\zeta g\|<4.2\beta^2\sqrt c .
+\] The physical \(g_{\pm(7,0)}=.45\) imply \(I(g)\ge.405\|[J_{(7,0)},g]\|^2\): the positive and negative commutator norms coincide because the collective operator \(J_v\) is normal (\([J_v,J_v^*]=0\)), hence its adjoint differential is normal. Exact metaplectic transport and telescope using \(\|[J_v,\cdot]\|\le4\) give the contradictory upper \[
+ \frac1L\sum_{j=0}^{L-1}\|[J_{v_j},g]\|^2
+       \le \left(\sqrt{2.00002c/.405}+16.8L\beta^2\sqrt c\right)^2
+       < .228. \tag{7}
+\] The numerical guard checks this strictly using rationals at all eight n; one can bound the two summands separately, but the stated check evaluates their squared combination with a rational square inequality. For n34 c=.046 is the largest contribution and the second term is very small; for n41 c is tiny and the transport term remains \(<.008\). In particular (6) has substantial slack. Thus the F7 near-kernel is excluded with the exact residual tolerance. The genuine full-cover resolvent then yields its complete-channel bound \[
+       \frac{3.4\cdot10^9}{c\beta^2}N^4e^{-c\beta^2(m-1)} .
+\] For n34 and \(m\ge m_0\), its decimal logarithm is rigorously below \ensuremath{-}515 by the accompanying rational exponential comparison; for later n, \(c\beta^2m_0=2000\) and the prefactor is exactly \(2.125\cdot10^6 N^5\), so even at n41 its decimal-log upper is below \ensuremath{-}531. The difference between m and m\ensuremath{-}1 costs \(c\beta^2<10^{-20}\). The bound is uniform at every h and m in the stated corridor and indeed for all later times. This finishes the finite theorem subject to the separate quantitative-audit gate.
+
+\textbf{Scientific boundary.} No conclusion about larger n at fixed literal strength follows. The qualitative F6 theorem independently handles every \(\beta=N^{-a}\), \(0<a<1/2\), and a subpower weak corridor. Here the exact long-arc estimates and residual parameters specifically bridge the finite levels 34--41, including same-return full conditional operator, with all constants audited separately. No proof of the pinned BGS law, which would require new pin control, is being asserted.
+
+\endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{A common Laplace witness for the original full-circle Gibbs residual on the first 33 native levels}\label{bgs-trace-1713-a-common-laplace-witness-for-the-original-full-circle-gibbs-residual-on-the-first-33-native-levels}
+
+\textbf{Registry:} BGS-TRACE-1713. Scoped analytic result; independent mathematical review and finite certificates; mandatory exact-head checks remain pending.
+
+\textbf{Scope and status.} Proved finite analytic consequence of the registered native spectral inputs below. The literal model is the odd, zero-character \(U_N=e^{iN10^{-80}A_N}M_N\) of FM-001, at its original fixed coupling, not a surrogate or a coupling shrinking along the tower. This independently recovers and strengthens the stated numerical existence claim \(>0.7344\) on the first 33 levels; it does not identify an earlier unspecified test or simulate the extremely large matrices. The frequency is astronomically bounded and the test depends on the entire finite panel. No violation of an infinite-tower Gibbs condition, uniform-frequency result, or BGS asymptotic conclusion follows.
+
+\textbf{Theorem.} For \(N=41^j\), \(1\le j\le33\), let \(P_N\) be the process of actual unfolded eigenlabels viewed from one uniformly random common origin, extended periodically with period \(N\). Set \(I=[-20,20]\) and take the original full physical-circle canonical count-preserving beta-two resampler \(K_{I,N}^{\rm circ}\) defined below. There exists \textbf{one} nonnegative continuous compactly supported function \(\phi\), common to every one of these dimensions, with \(F_\phi(\xi)=e^{-\langle\phi,\xi\rangle}\), such that \[
+ P_N(F_\phi-K_{I,N}^{\rm circ}F_\phi)>0.8706>0.7344.
+\tag{1}
+\] The sign and observable are exactly those of TRACE-1555 equation (13) and TRACE-1584 condition (C), not conditional total variation, not a cutoff exterior, and not a test of a separate reference process.
+
+\subsection{1. Exact kernel and a uniform oscillatory estimate}\label{bgs-trace-1713-exact-kernel-and-a-uniform-oscillatory-estimate}
+
+Write \(e_N(y)=e^{2\pi i y/N}\). At a given origin \(s\), use the original representatives \(u=x_{N,i}-s\bmod N\) in \([-N/2,N/2)\), with multiplicity. For the realized interior count \(n=\xi_s(I)\), the unchanged exterior polynomial is exactly \[
+ P_{\rm out}(z)
+ =\frac{\det(zI-e_N(-s)U_N)}{\prod_{u\in \xi_s|_I}(z-e_N(u))}.
+\] It has degree \(N-n\). The resampler replaces exactly \(n\) labelled points in \(I\) with the normalized density \[
+ Z_n^{-1}\prod_{a<b}|e_N(y_a)-e_N(y_b)|^2
+                 \prod_{a=1}^n |P_{\rm out}(e_N(y_a))|^2\,d\mathbf y ,
+ \qquad \mathbf y\in I^n .
+\tag{2}
+\] For \(n=0\) the configuration is unchanged. The normalization is positive and finite by boundedness on \(I^n\) and positivity off the finitely many collision sets. This is precisely TRACE-1555 §6: the exterior and count stay fixed, and the original period is restored after replacement. For the test below, outside \(I\) the exterior Laplace factor is at most one; no moved noncentral copy can meet its support.
+
+Set \(\chi(y)=(1-4(|y|-20)_+)_+\). On the unit circle choose the continuous periodic function \(0\le g\le1\) equal to one for \(\|t\|\le49/1000\), zero for \(\|t\|\ge1/20\), and linear in between; \(\|t\|\) denotes distance to the nearest integer. Write \(f(t)=e^{-10g(t)}\) and \[
+ q=\int_0^1 f(t)\,dt\le1-(98/1000)(1-e^{-10})<903/1000 .
+\tag{3}
+\] For example, the exponential series through degree five shows \(e^{-10}<1/1000\). For any positive integer \(K\), let \(\phi_K(y)=10\chi(y)g(Ky)\). Its support is contained in \([-20.25,20.25]\), strictly inside the smallest original centered period of length 41; \(\chi=1\) throughout \(I\). Thus the interior product of the Laplace test is \(\prod_a f(K y_a)\).
+
+Condition (2) on every trial coordinate except a selected one. Its one-site density is \(h/Z\), where \[
+ h(y)=\prod_{\ell=1}^{N-1}|e_N(y)-e_N(z_\ell)|^2,\qquad
+ Z=\int_I h(y)\,dy .
+\] Here the \(z_\ell\) are \textbf{all} the other trial coordinates and unchanged original exterior labels. The product rule yields \(\|h\|_\infty\le4^{N-1}\), \(\|h'\|_\infty\le\pi4^{N-1}\), since each chord-squared derivative has modulus at most \(4\pi/N\). Delete the circle arcs of radius \(10/N\) around every \(z_\ell\) from \(I\); their total lengths are less than 20. The remainder has measure at least 20 and every chord there has modulus at least \(40/N^2\), by \(2\sin(\pi d/N)\ge4d/N\) for shortest-arc distance \(d\le N/2\). Hence \[
+ Z\ge20(40/N^2)^{2(N-1)} .
+\] The mean-zero periodic function \(f-q\) has a periodic antiderivative with sup norm at most one, obtained by integration on \([0,1]\). Integration by parts now gives the uniform bound \[
+ \left|\int_I (f(Ky)-q)\,\frac{h(y)}Z\,dy\right|
+ \le\frac{2\|h\|_\infty+40\|h'\|_\infty}{K Z}
+ \le\frac{7N^{4N}}K .
+\tag{4}
+\] Indeed \((2+40\pi)/20<7\) and \(4/(40/N^2)^2=N^4/400\). This estimate does not require distinct exterior labels or any conditional spacing. It holds for a.e. trial configuration, so by the tower property it holds when conditioning on just the coordinates preceding the selected one. Multiplying by the preceding product (bounded by one), taking conditional expectations, and iterating gives \[
+ \left| E_{(2)}\!\left[\prod_{a=1}^n f(K y_a)\right]-q^n\right|
+ \le7nN^{4N}/K.
+\] No independence or product-law substitution is made. Including the untouched exterior factor and then averaging over the original origin yields \[
+ P_N K_{I,N}^{\rm circ}F_{\phi_K}
+ \le E_s q^{n_s}+ 7N^{4N+1}/K.
+\tag{5}
+\]
+
+\subsection{2. A single frequency aligning all 33 actual spectra}\label{bgs-trace-1713-a-single-frequency-aligning-all-33-actual-spectra}
+
+Let \(N_*=41^{33}\), \(L=10^4 N_*^{4N_*+1}\) and \(M=\sum_{j=1}^{33}41^j\). Simultaneous box-pigeonhole approximation of all \(M\) real numbers \(Lx_{N,i}\) yields an integer \(1\le k\le2001^M\) with \[
+ \|kL x_{N,i}\|<1/2000
+ \quad\text{for all actual labels at all 33 levels}.
+\] Indeed there are \(2001^M\) boxes of side \(1/2001\) and \(2001^M+1\) successive multiples: subtract two in the same box. Fix any such \(k\), for instance the least, and take this single \(K=kL\), \(\phi=\phi_K\). This specifies an explicit finite upper bound on the required frequency, without claiming a practical computation of its value. Since \(K,N\) are integers, \(Ks\bmod1\) is uniform and periodization changes no \(K\)-phase. All native labels after translation have \(K\)-phase within \(1/2000\) of the common \(-Ks\). Except on an arc of phase-measure \(2(1/20+1/2000)=101/1000\), \(g\) vanishes simultaneously on every label. Hence \[
+ P_N F_\phi\ge899/1000,\qquad
+ P_N K_{I,N}^{\rm circ}F_\phi
+ \le E_s q^{n_s}+7/10^4< E_s q^{n_s}+1/1000.
+\tag{6}
+\] This construction is the same at all the finitely many levels and is independent of the sampled origin.
+
+\subsection{3. Native count control on these fixed-coupling levels}\label{bgs-trace-1713-native-count-control-on-these-fixed-coupling-levels}
+
+We establish the common estimate \[
+ E_s q^{n_s}\le \frac18q^{32}+\frac78q^{40}+\frac1{128}.
+\tag{7}
+\] Write \(T=5N/41\), \(D=N/T=41/5\). The bare spectrum has \(T\) equally spaced teeth, each of multiplicity at least eight: indeed in the split modular coordinate dilation, each valuation layer \(r=0,\ldots,j-1\) splits into eight cycles of length \(T/41^r\); the zero site adds one fixed eigenvector. The order of either split multiplier is \(T\); this rank profile is exactly TRACE-807 §2. An arc of length \(4D<\ell<5D\) contains four or five bare teeth at a uniformly random origin with probabilities \(5-\ell/D\) and \(\ell/D-4\), respectively. A shared phase of the bare spectrum does not affect these probabilities.
+
+\textbf{Levels \(1\le j\le29\).} Replay TRACE-807 §1's actual angle-barrier exclusion with its \(j=31\) parameters \(\epsilon=1/1600\), \(\gamma=.9\). The Weyl Fourier support of the given native generator (nonzero coefficients only) consists of primitive labels modulo 41; the split multiplier and its inverse both have order \(T\), so each such rail has \(T\) distinct slots. The source's HS projection bound and Wiener mass \(a<1.151\) apply unchanged, using these actual support labels, not arbitrary nonzero vectors. Its tangent-remainder bound \((a N10^{-80})^3T/(3\epsilon)<.001\) decreases at smaller levels. With \(\log T<116\) and thus \(W/T<(1600+2(1+116)/(1-\epsilon))/3<612\), each one-sided bad-barrier fraction is bounded by \[
+ b\le10^{-160}N^3 a^2(W/T)^2/(4\gamma^2)
+  <(9.75\cdot10^{-11})(1.325)612^2/(4\cdot.9^2)
+  <1.5\cdot10^{-5}.
+\] The good centers, a fraction \(1-\beta\), \(\beta<3/100000\), retain their full multiplicities within the disjoint unfolded cages of radius \(\epsilon D\) in the actual endpoint spectrum. Take the inner arc of length \(\ell=39.98\), leaving margin .01 at both endpoints of \(I\); \(\epsilon D<.01\). Its tooth count \(m=4,5\) has \(\Pr(m=4)<1/8\) because \(39.98>39D/8\). If it contains \(B_s\) bad centers, then \(n_s\ge8(m-B_s)\). The secant bound for the convex exponential gives \[
+ q^{n_s}\le q^{8m}+(B_s/m)(1-q^{8m})
+          \le q^{8m}+B_s/4.
+\] Uniform origin implies \(E_s B_s=\beta \ell/D<5\beta\), so the error is less than \(5\beta/4<1/128\). This proves (7) for these levels.
+
+\textbf{Levels \(30,31,32,33\).} The normalized average circular transport cost in unfolded shortest-arc distance between bare and actual labels is \textless{}\(1/4\). For \(j=30,31,32\), TRACE-997 and TRACE-1013 give permutation matching in \textbf{turns} with \(T W_1<c_j\), \(c_j=1345/10^{12},353/10^9,965/10^7\). The corresponding unfolded cost is \(<D c_j<1/4\); there is no \(2\pi\) multiplier. For \(j=33\), TRACE-1600 §3 gives the actual two-leg common-seam eigenangle matching with normalized costs \(<.233\) and \(<.01614\) in unfolded units; triangle inequality yields \(W_1<.24914<1/4\). These are finite actual matrix matching inputs, not an inference from a scalar revival.
+
+Match all labels, with multiplicity. Let \(M_s\) be the number of paired labels whose bare position lies in \(I\) after translation but actual position does not. For a pair of shortest-arc displacement \(d\), the two sets of origins placing the respective positions in \(I\) are equally long circular translates. Their symmetric difference has measure at most \(2d\), and their oriented differences have equal measures. Consequently the exit event has probability at most \(d/N\), including at the circular seam, and \(E_s M_s\le W_1<1/4\). The bare 40-arc has tooth count \(m=4,5\), with \(\Pr(m=4)=5/41<1/8\), and at least \(8m\) labels. Thus \(n_s\ge(8m-M_s)_+\). The convex secant bound (trivial when \(M_s>8m\)) gives \[
+ q^{n_s}\le q^{8m}+M_s/(8m)\le q^{8m}+M_s/32 .
+\] Averaging proves (7) on these four levels.
+
+Substitute (3), (6), and (7). The strict lower bound in (1) follows from the exact rational inequality \[
+ \frac{898}{1000}
+ -\frac18(903/1000)^{32}-\frac78(903/1000)^{40}-\frac1{128}
+ =0.8706384291647168\ldots > \frac{8706}{10000}.
+\tag{8}
+\] The finite dependence of \(K\) on the panel is essential. Even a very large finite value of this residual is compatible with (C), which fixes \(I,\phi\) and \emph{then} sends \(N\to\infty\). No statement about conditional TV or an asymptotic native failure is needed or proved.
+
+\subsection{4. Dependencies and reproducibility}\label{bgs-trace-1713-dependencies-and-reproducibility}
+
+The exact finite native source inputs are:
+
+\begin{itemize}
+\tightlist
+\item
+  \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/physical_native_41_cayley_spectral_barriers.md}{TRACE-807, §§1--2: actual Cayley spectral barriers and bare rank profile}.
+\item
+  \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md}{TRACE-997: native finite angular transport} and \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/native_finite_microscopic_count_and_selected_near_through32.md}{TRACE-1013: exact finite transport inputs}.
+\item
+  \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/native_n33_cartan_transport_upper_palm_tails.md}{TRACE-1600, §3: actual n33 Cartan transport}.
+\item
+  \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/native_conditional_discriminant_dlr_resampling.md}{TRACE-1555, §6, eqs. (11),(13): exact characteristic-polynomial circular kernel and residual}; \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md}{TRACE-1584, §1: the identical bounded circular condition (C)}. No DLR classification theorem is used.
+\end{itemize}
+
+Independent analytic audit passed the finite count/transport/synchronization implication, including exact kernel normalization, actual Weyl support, and smallest-circumference seam (see audit-gibbs-first33-dense.md); the effective bound (4) was separately checked using the conditional product-rule and normalization estimates above. Independent exact replay verified the 32 nonzero native Fourier coefficients, directed Wiener upper bound 1.15099751242272, split orders and multiplicity totals through all 33 levels, all source Cayley guards, 112 circular-exit fixtures, the actual four transport margins and final secants. The maintained source verifiers replay\_cayley\_spectral\_barriers.py, replay\_native\_punctured\_hard\_positional\_tube.py, replay\_native\_finite\_microscopic\_through32.py, verify\_native\_n33\_cartan\_upper\_palm.py passed at the cited snapshot.
+
+The accompanying gibbs-first33-replay.py reproduces the exact rational guards and (8); its optional numerical test preserves the full circular beta-two interaction in six \textbf{synthetic} conditional Andreief determinant fixtures and agrees with \(q^n\) to \(1.10\cdot10^{-11}\) absolute. It is not a direct numerical verification of the giant original eigenspectra. FinitePanelGibbsLaplace.lean compiles in Lean 4.33.1, with no sorry and only standard Lean axioms for the finite arithmetic inequalities and one-site recursion. It does not formalize the trigonometric analysis, conditional integration, Dirichlet step or inherited native matrix results. These narrowly stated verification boundaries are part of the theorem's record.
+
+\endgroup
