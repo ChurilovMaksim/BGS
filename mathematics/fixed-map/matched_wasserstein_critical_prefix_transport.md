@@ -39,7 +39,7 @@ For $S$ long arcs set $L=\sum_{\rm long}s_a>St/4$ (allow the empty set). Their s
 \[
  E_{\mathrm {long}}\le18(Q_0+Q_1)\le(288+216B/t)\sum_{\rm long}h_t(s_a).            \tag{6}
 \]
-Combining via $ (\sqrt{c_1 L_1}+\sqrt{c_2 L_2})^2\le(c_1+c_2)(L_1+L_2)$ and $\pi^2<10$ proves the stronger octave inequality
+Combining via $(\sqrt{c_1 L_1}+\sqrt{c_2 L_2})^2\le(c_1+c_2)(L_1+L_2)$ and $\pi^2<10$ proves the stronger octave inequality
 \[
    \sum_{K\le m<2K}{|p_m(x)-p_m(y)|^2\over m}
        \le(558+396 B/t)\sum_a h_t(s_a).                                                   \tag{7}
