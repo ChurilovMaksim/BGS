@@ -1,0 +1,53 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": false,
+  "scope": "Separate future proposed TRACE1815 with exact revised source and companion; no current main freeze edit. Root independent exact analytic PASS and author finite/Lean PASS. Awaiting additional independent review receipts before final freeze.",
+  "claims": [
+    {
+      "id": "1815",
+      "proof": "native-compatible-exact-scalar-deck-symmetry-revised.md",
+      "companions": [
+        "native-compatible-angular-twirl-uniform-companion.md"
+      ],
+      "title": "Exact scalar-compatible deck covariance, actual generic-clock trace-phase equidistribution and quantitative uniform angular twirl at fixed physical strength",
+      "dependencies": [
+        "502",
+        "522",
+        "1097",
+        "1613",
+        "1745",
+        "1808"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "boundary": "Actual chosen ordinary integer-Weyl matrix return B_m(x)W_Jh, all real beta including literal N*tau. Exact scalar translation covariance and canonical-even parity sign, R^m mod41 order5 plus lift. Individual stabilizer K_m gives cyclic scalar order 41^(s_m−v(h))_+; conditional phase of nonzero trace invariant/relative against scalar-conjugation invariant events. Same coset projective spectrum laws; generic 5∤m one coset, exact equal projective spectrum laws across all h, but no selected pin. Uniform deck marking charge-k test bound O(p^(2v_p(k)) log²N/N) canonical, without logs even, all m. Generic scalar independent of starting x_0 and even-gauge W1 O(n/N); canonical weak circle convergence; LW nonzero trace every generic fibre at nonzero algebraic beta. Actual one-copy tightness uses TRACE1613 fixed Heisenberg band/clock corridor; no uniform integrability/radial law. Companion every bounded conjugation-invariant angular-Lipschitz test with constant L: actual uniform deck law vs independent scalar Haar twirl O(L log2N/sqrtN) canonical and O(L/sqrtN) even via weighted p-adic harmonics and squared-Fejer positive kernel. No arbitrary x-dependent phase gauge, pinned law, Haar gaps, BGS, total variation against continuous matrix law, or radial/projective Haar conclusion.",
+      "evidence": [
+        "audit-native-scalar-deck-symmetry-angular-twirl-neumann.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-compatible-exact-scalar-deck-symmetry-replay.py",
+          "dest": "verify_neumann_native_compatible_scalar_deck_symmetry.py"
+        },
+        {
+          "file": "native-compatible-angular-twirl-replay.py",
+          "dest": "verify_neumann_native_compatible_angular_twirl.py"
+        }
+      ],
+      "lean": [
+        "NativeScalarDeckSymmetryFinite"
+      ],
+      "gate_scope": "Root independent exact primary+companion PASS. Author primary replay exact 4320 phase/alias,1800 stabilizer character,384 cyclotomic quadratic sums,1816 coset bounds,5 parity Fourier,150 numeric bare covariance,300 bare generic trace; -OO reject PASS. Author companion replay56 exact p-adic sums,12719 exact Fejer-square coefficients,11 numerical first moments; -OO reject PASS. Narrow primary finite Lean exact symplectic numerator and parity PASS, no sorryAx. Additional source audits pending. No full analytic Lean proof."
+    }
+  ],
+  "exact_source_sha256": {
+    "native-compatible-exact-scalar-deck-symmetry-revised.md": "90b994dee28a68f725b8284568022d591927a2ab650ca8bac6804b0d0affb867",
+    "native-compatible-angular-twirl-uniform-companion.md": "864a7828d708e2a4c7c0673da92fdc7f7037b49a71ae9f4781a35dae9f86f725",
+    "audit-native-scalar-deck-symmetry-angular-twirl-neumann.md": "a9388c0da5118f0c3d4a6e50074c19dfd027667ebb2a0699212271ad00188e66",
+    "native-compatible-exact-scalar-deck-symmetry-replay.py": "7b038354c6eca8840772e559c6bb7801e2281f93a317ab0da15be22a2ddead20",
+    "NativeScalarDeckSymmetryFinite.lean": "059367918d343e19ec74f85c5a5804d31ed188f1ed3afd0891bfd3b7ff8db5f7",
+    "native-compatible-angular-twirl-replay.py": "ec5cab5e7fb433d0d01d56637f07c16804a1fbb4f5fee132b605f7ab14bcf193"
+  }
+}
