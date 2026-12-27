@@ -14,16 +14,16 @@ and scope is [`record/claim_ledger.md`](record/claim_ledger.md).
 ## Registered claims
 
 Registry schema `bgs-claims-v1`; registry updated
-**2026-12-28**. **1826 registered claims.**
+**2026-12-28**. **1832 registered claims.**
 
 | Registered state | Claims |
 |---|---:|
-| proved | 1755 |
+| proved | 1761 |
 | verification-pending | 4 |
 | conditional | 24 |
 | open | 42 |
 | refuted | 1 |
-| **Total** | **1826** |
+| **Total** | **1832** |
 
 “Proved” reports the project registry at its stated scope, not
 external refereeing. The complete per-claim surface is the generated
@@ -44,8 +44,8 @@ external refereeing. The complete per-claim surface is the generated
 | LOOP | 0 | 0 | 1 | 0 | 0 | 1 |
 | RES | 22 | 0 | 0 | 1 | 0 | 23 |
 | RET | 3 | 0 | 1 | 0 | 0 | 4 |
-| TRACE | 1653 | 4 | 20 | 38 | 1 | 1716 |
-| **Total** | 1755 | 4 | 24 | 42 | 1 | **1826** |
+| TRACE | 1659 | 4 | 20 | 38 | 1 | 1722 |
+| **Total** | 1761 | 4 | 24 | 42 | 1 | **1832** |
 
 ## Open programme obligations
 
@@ -110,7 +110,7 @@ is [`ERRATA.md`](ERRATA.md).
 
 Epoch record schema `bgs-follow-on-claim-epoch-v1`, base epoch
 `2026-10-07-wave3`, reviewed **2026-12-27**.
-It records 1723 follow-on claims adopted after
+It records 1729 follow-on claims adopted after
 wave 3 and 93 historical claim
 amendments admitted through the epoch amendment channel, and an
 external-dependency extension of 98 external IDs.

@@ -13,9 +13,9 @@ class HilbertWorkspaceCoverage(unittest.TestCase):
     def test_all_new_first_wave_python_entries_discovered(self):
         registry=json.loads((ROOT/'record/claims.json').read_text())
         paths={rel for r in registry['claims']
-               if r['id'].startswith('BGS-TRACE-') and 1864<=int(r['id'].rsplit('-',1)[-1])<=1911
+               if r['id'].startswith('BGS-TRACE-') and 1864<=int(r['id'].rsplit('-',1)[-1])<=1917
                for rel in r['verifiers']}
-        self.assertEqual(len(paths),69)
+        self.assertEqual(len(paths),76)
         root_checks={p.stem for p in (ROOT/'computations/verification').glob('*.py')
                      if is_root_python_check(p)}
         self.assertTrue(HILBERT_STANDALONE_CHECKS<=root_checks)

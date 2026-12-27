@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1826 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1911.**
-Доказано в заявленном объёме: 1755; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1832 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1917.**
+Доказано в заявленном объёме: 1761; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1917](mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md) | Uniform collective total-hop classical gap and native quantum near-survivor delocalization in both swap charts | proved |
+| [BGS-TRACE-1916](mathematics/fixed-map/rankfree_balanced_centralizer_coarse_coset.md) | Rank-free native cancellation for unrestricted balanced integral centralizer coefficients | proved |
+| [BGS-TRACE-1915](mathematics/fixed-map/native_power_weighted_phase_and_complex_winding_decoder.md) | Actual power-weighted root phase equidistribution and complex winding phase decoding | proved |
+| [BGS-TRACE-1914](mathematics/fixed-map/native_two_probe_positive_variance.md) | Exact native two-probe positive Abel and canonical-band unbiased variance | proved |
+| [BGS-TRACE-1913](mathematics/fixed-map/native_growing_calendar_winding_information.md) | Native winding information and complex amplitude decoding for growing distinct nearby clock calendars | proved |
+| [BGS-TRACE-1912](mathematics/fixed-map/phase_robust_arbitrary_difference_calendar_gap.md) | Phase-robust native Heisenberg gap for arbitrary relative-offset calendars | proved |
 | [BGS-TRACE-1911](mathematics/fixed-map/actual_macroblock_pair_wire_heisenberg_deletion.md) | Heisenberg raw repeated macroblock equality patterns with arbitrary chronological crossings | proved |
 | [BGS-TRACE-1910](mathematics/fixed-map/native_generic_clock_winding_information.md) | Generic-clock native full winding intensity decoding and entropy | proved |
 | [BGS-TRACE-1909](mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md) | Heisenberg-relevant native equal-offset pair norm gap at critical 2/3 exponent | proved |
@@ -138,12 +144,6 @@ $$
 | [BGS-TRACE-1904](mathematics/fixed-map/fine_gcd_all_order_native_marked_network_cancellation.md) | Rank-free all fixed-order raw native cancellation for marked monomial networks | proved |
 | [BGS-TRACE-1903](mathematics/fixed-map/native_balanced_probe_cumulants.md) | Actual balanced physical phase-probe connected cumulants and signed local tightness | proved |
 | [BGS-TRACE-1902](mathematics/fixed-map/native_equal_offset_polynomial_norm_gap.md) | Explicit polynomial two-step native equal-offset pair-only norm gap | proved |
-| [BGS-TRACE-1901](mathematics/fixed-map/native_conditional_gcd_energy_and_four_slot_clock_cancellation.md) | Actual zero-sum four-slot distinct primitive raw cancellation via conditional gcd energy | proved |
-| [BGS-TRACE-1900](mathematics/fixed-map/native_quotient_offset_network_cancellation.md) | Actual all-clock signed cancellation for exponentially many affine offsets in a coarse coset | proved |
-| [BGS-TRACE-1899](mathematics/fixed-map/dated_native_network_and_distinct_orbit_cancellation.md) | Actual arbitrary-date toral network cancellation and twisted distinct primitive graphs | proved |
-| [BGS-TRACE-1898](mathematics/fixed-map/primitive_distinct_orbit_raw_network_cancellation.md) | Actual raw primitive distinct-orbit deletion in sparse polynomial toral networks | proved |
-| [BGS-TRACE-1897](mathematics/fixed-map/actual_equal_sum_all_clock_graph_cancellation.md) | Actual all-clock equal-sum W6 block cancellation and charged finite-abelian networks | proved |
-| [BGS-TRACE-1896](mathematics/fixed-map/native_annular_clark_probe.md) | Actual one-state annular determinant and common-Clark-phase readout | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

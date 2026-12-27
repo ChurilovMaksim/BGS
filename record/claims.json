@@ -54736,6 +54736,203 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1912",
+      "title": "Phase-robust native Heisenberg gap for arbitrary relative-offset calendars",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/phase_robust_arbitrary_difference_calendar_gap.md",
+      "dependencies": [
+        "BGS-TRACE-483",
+        "BGS-TRACE-1893",
+        "BGS-TRACE-1907",
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1911"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/spectral/independent_calendar_audit.md",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/spectral/independent_calendar_replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/carry/replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/carry/lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_phase_robust_difference_calendar.py",
+        "computations/verification/check_calendar_independent.py"
+      ],
+      "boundary": "Uniform actual two-copy traceless relative-offset observation triple over arbitrary exact phases has norm ≤1−cN^{-2/3}. Exact coherent marked macroscopic difference calendars include genuine all-distinct selected blocks with free seams and fixed equality partitions. Sublists of stretched-exponential size allowed, not unrestricted arbitrary calendar union or full unmarked signed trace.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/PhaseRobustDifferenceFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1913",
+      "title": "Native winding information and complex amplitude decoding for growing distinct nearby clock calendars",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_growing_calendar_winding_information.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1901",
+        "BGS-TRACE-1904",
+        "BGS-TRACE-1910"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/growing_calendar_replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/growing_calendar_lean_replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/general/independent_growing_calendar_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_growing_calendar_winding.py"
+      ],
+      "boundary": "Actual growing distinct clock family inside interval length N^{1−epsilon}; sublinear sum of gcd conditions, stretched-exponential Hellinger and conditional mixed-moment error with growing factors tracked. Entire common-dual winding intensity and complex array decoder, entropy/typical law and conditional Chernoff. No estimate for fixed pin or full unmarked trace.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/GrowingCalendarWindingFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1914",
+      "title": "Exact native two-probe positive Abel and canonical-band unbiased variance",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_two_probe_positive_variance.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-435",
+        "BGS-TRACE-651"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/carry/independent_two_probe_variance_audit.md",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/spectral/replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_two_probe_positive_variance.py"
+      ],
+      "boundary": "Two independent coordinate-phase probes of same native U give exact zero-bias estimates, relative Abel variance O(N^{-1/2}) without pair tightness, and actual canonical band Var≤C(1+V)/log N via native arc/row bound. Absolute mean-square if V=o(log N); no deterministic bound or limit of V derived.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeTwoProbeVarianceFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1915",
+      "title": "Actual power-weighted root phase equidistribution and complex winding phase decoding",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_power_weighted_phase_and_complex_winding_decoder.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1910"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/general/power_weighted_phase_replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/general/power_weighted_phase_lean_replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/power_weighted_phase_independent_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_power_weighted_phase_decoder.py"
+      ],
+      "boundary": "Actual real-power weights q∈[−1000,1000] for full/primitive roots, all structural characters at genuine nonzero phase harmonics |h|≤cN; exponential relative cancellation, q=2 absolute. Generic fixed-order complex winding decoder and energy-weighted phase law with controlled masks. No coefficient ℓ¹ or unweighted fixed-pin trace claim.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/PowerWeightedPhaseDecoderFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1916",
+      "title": "Rank-free native cancellation for unrestricted balanced integral centralizer coefficients",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/rankfree_balanced_centralizer_coarse_coset.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1901",
+        "BGS-TRACE-1906",
+        "BGS-TRACE-1908"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/handoff/balanced-centralizer-replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/handoff/balanced-centralizer-lean-replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/balanced_centralizer_independent_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_balanced_centralizer_coarse_coset.py"
+      ],
+      "boundary": "Arbitrary commuting integral matrix blocks with no a priori sparse support or coefficient height bound; one low-determinant row/column for unrestricted root cancellation and all nonzero low-determinant coefficients for exact distinct primitive strata. Balance with powers of L and preserve arbitrary low-exponent coarse quotient/hidden isolates. No bound for arbitrary unmarked offset union or full BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/BalancedCentralizerCoarseCosetFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1917",
+      "title": "Uniform collective total-hop classical gap and native quantum near-survivor delocalization in both swap charts",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md",
+      "dependencies": [
+        "BGS-TRACE-1893",
+        "BGS-TRACE-1907",
+        "BGS-TRACE-1909",
+        "BGS-TRACE-659"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/holonomy/collective_total_hop_replay_stdout.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/holonomy/collective_total_hop_lean_stdout.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/root/collective_total_hop_root_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_collective_total_hop_classical_gap_quantum_delocalization.py"
+      ],
+      "boundary": "Actual collective total-hop commutant monitor (contains neutral and swap). Weighted tangent span and dyadic annular classical uniform L² gap despite coincidence; for any alpha<2/3 near-survivor ordinary and swap-twisted low-Weyl mass ≤C(log N sqrt(loss)+N^{-gamma}). No quantum gap on high-high complement, no broad physical aperture or positive unmarked trace estimate.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeCollectiveTotalHopDelocalizationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
