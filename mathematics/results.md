@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December nineteenth wave: sharp general L^s microscopic factorial transport hierarchy, arithmetic subgroup endpoint and stable phase coset bridge, tensor dual Wiener cost barrier. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December eighteenth wave: strict 41-adic unique-center static signed seam; arbitrary projective spectator stable actual affine mixing, uniform exact gauge cocycle phase, sharp cubic RMS transfer, explicit logarithmic phase stability. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1197,7 +1200,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1894 registered claims: 1823 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1898 registered claims: 1827 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1364,7 +1367,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1784 claims)
+### TRACE family (1788 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3152,5 +3155,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1977` | **PROVED** | Sharp cubic microscopic crowding moment criterion for canonical stability under RMS eigenphase transport |
 | `BGS-TRACE-1978` | **PROVED** | Explicit logarithmic generator-phase weak transfer from native energy diagonal arc escape |
 | `BGS-TRACE-1979` | **PROVED** | Actual polynomial-index arithmetic subgroup affine monitor design in prescribed digit cosets |
+| `BGS-TRACE-1980` | **PROVED** | Sharp deterministic L^s spectral transport hierarchy of common-origin microscopic factorial moments |
+| `BGS-TRACE-1981` | **PROVED** | Actual arithmetic subgroup affine design up to arbitrary subsquare-root envelope and conditioned gauge bridge |
+| `BGS-TRACE-1982` | **PROVED** | Stable polynomial-index and subsquare-root spectator decoupling with exact compatible gauge phase conditioning |
+| `BGS-TRACE-1983` | **PROVED** | Exact broad difference plateau Wiener norm barrier including nonfactorized calendar tensor dual witness |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

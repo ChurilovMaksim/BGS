@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "c744fb4f479a2788e4286b99489aee54bd15f68b32a21bfaecb30edfdf699697",
+  "registry_sha256": "0ab1ac751b4b2edace10e47acef5e37f02a5dda379db98815f493e7893669a10",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1894,
-    "claim_sources": 1653,
-    "claims_with_prose_locator": 1750,
+    "claims": 1898,
+    "claim_sources": 1657,
+    "claims_with_prose_locator": 1754,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1889,
+    "claims_with_either_locator": 1893,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2265,
-    "topic_paths_without_direct_registered_claim": 623
+    "maintained_topic_paths": 2271,
+    "topic_paths_without_direct_registered_claim": 625
   },
   "claims": [
     {
@@ -80810,6 +80810,178 @@
       ],
       "registered_boundary": "Actual arithmetic mark subgroup h|N with h≤N^β, β<1/2, growing modulus K=N/h, arbitrary per-date low digit cosets and affine-conditioned high digits. High-carrier quantum commutator phase cancellation gives limiting multiset support, quantitative low Weyl grid estimates and actual logarithmic distance drift yield balanced uniform log² and unbalanced strict affine triple gaps. Genuine polynomial-index separated arithmetic coarse masks, not contiguous aperture or unrestricted pin.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1980",
+      "state": "proved",
+      "title": "Sharp deterministic L^s spectral transport hierarchy of common-origin microscopic factorial moments",
+      "source": "mathematics/fixed-map/sharp_local_factorial_moment_transport_hierarchy.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 109869
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1419",
+        "BGS-TRACE-1953",
+        "BGS-TRACE-1977",
+        "BGS-TRACE-1978"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_nineteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/spectral/sharp_local_factorial_moment_transport_lean_replay.txt",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/spectral/sharp_local_factorial_moment_transport_replay.txt",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/holonomy/audit_sharp_local_factorial_moment_transport_hierarchy.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_sharp_local_factorial_moment_transport_hierarchy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SharpLocalFactorialTransportHierarchyFinite.lean"
+      ],
+      "registered_boundary": "General sharp transport criterion for fixed-order k≥2 compact local factorial test, unfolded L^s matched displacement e_s→0, original unit-bin p count bound. Finite p threshold p(s+1−k)≥k(s−1)+1 (s>k−1); p=∞ iff k≤s+1. Origin-averaged hard interval and compact Lipschitz local tests, source-energy transport Hölder bound, exact sharp failure counterexamples including simple spectra. No native fixed-coupling crowding or full hierarchy inferred.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1981",
+      "state": "proved",
+      "title": "Actual arithmetic subgroup affine design up to arbitrary subsquare-root envelope and conditioned gauge bridge",
+      "source": "mathematics/fixed-map/native_subsquare_root_arithmetic_subgroup_endpoint_corollary.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 109943
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1940",
+        "BGS-TRACE-1967",
+        "BGS-TRACE-1968",
+        "BGS-TRACE-1975",
+        "BGS-TRACE-1979"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_nineteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/carry/endpoint-replay.txt",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/carry/endpoint-lean-replay.txt",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/carry/independent_subsquare_root_arithmetic_subgroup_endpoint_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_subsquare_root_arithmetic_subgroup_endpoint.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SubsquareRootSubgroupBridgeFinite.lean"
+      ],
+      "registered_boundary": "Sharp one-point high-carrier H^5 tail Fourier l1 cubic O(h^4) and adaptive low cube/slow iteration extend actual signed arithmetic affine gap from polynomial h≤N^β to arbitrary envelope h=o(sqrt N). Compatible prescribed low residue and closed anchor bridge high coordinates modulo K, exact two-step uniformity and phase-robust full complex Gaussian plus small translation tube anti-concentration; not zero gauge deterministic pin.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1982",
+      "state": "proved",
+      "title": "Stable polynomial-index and subsquare-root spectator decoupling with exact compatible gauge phase conditioning",
+      "source": "mathematics/fixed-map/native_stable_polynomial_subgroup_spectator_and_coset_gauge_phase_conditioning.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 109986
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110033
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1967",
+        "BGS-TRACE-1968",
+        "BGS-TRACE-1975",
+        "BGS-TRACE-1976",
+        "BGS-TRACE-1979",
+        "BGS-TRACE-1981"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_nineteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/handoff/stable-subgroup-coset-lean-replay.txt",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/handoff/stable-subgroup-coset-replay.txt",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/general/independent_compatible_low_residue_coset_gauge_phase_audit.md",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/root/independent_stable_subgroup_endpoint_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_stable_polynomial_subgroup_spectator_coset_gauge_conditioning.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StableSubgroupSpectatorCosetGaugeFinite.lean"
+      ],
+      "registered_boundary": "Actual affine arithmetic subgroup gap stable with arbitrary projective spectator: uniform spectral recentering, high-carrier scalar-modulus cancellation and actual conditional charge variance, growing spectator dimension independent. For compatible all-date fixed low digits, quadratic gauge scalar exact phase coset gcd support and uniform phase within support, true complex Gaussian conditional on any allowed exact scalar and low digits, even h=o(sqrt N). No unmarked full pin implication.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1983",
+      "state": "proved",
+      "title": "Exact broad difference plateau Wiener norm barrier including nonfactorized calendar tensor dual witness",
+      "source": "mathematics/fixed-map/native_broad_difference_plateau_wiener_cost_barrier.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110058
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110096
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1964",
+        "BGS-TRACE-1971",
+        "BGS-TRACE-1972",
+        "BGS-TRACE-1974",
+        "BGS-TRACE-1979"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_nineteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/general/broad_plateau_wiener_lean_replay.txt",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/general/broad_plateau_wiener_replay.txt",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/general/multitime_plateau_dual_lean_replay.txt",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/general/multitime_plateau_dual_replay.txt",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/holonomy/audit_native_broad_difference_plateau_wiener_cost_barrier.md",
+        "evidence/research/hilbert_nineteenth_wave_20261228/originals/nineteenth-packet/holonomy/audit_native_multitime_plateau_wiener_tensor_dual_barrier.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_broad_difference_plateau_wiener_cost_barrier.py",
+        "computations/verification/verify_native_multitime_plateau_wiener_tensor_dual_barrier.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBroadDifferencePlateauWienerFinite.lean",
+        "formalization/Bgs/NativeMultitimePlateauWienerTensorDualFinite.lean"
+      ],
+      "registered_boundary": "Exact Fourier Wiener norm lower bound for universal scalar broad Green plateau/small-support replacement in actual finite difference aperture, positive-definite approximate counterpart and tensor dual witness gives exponential cost even arbitrary correlated nonfactorized multitime Fourier masks with universal plateau/support. Method limitation of absolute Fourier budget only; does not rule out signed cancellations, trajectory-only masks or actual broad Sym/Alt trace estimate.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -85784,6 +85956,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_broad_difference_plateau_wiener_cost_barrier.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1983"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md",
       "topics": [
         "fixed-map"
@@ -88683,6 +88864,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_multitime_plateau_wiener_tensor_dual_barrier.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_n33_cartan_transport_upper_palm_tails.md",
       "topics": [
         "fixed-map"
@@ -90013,6 +90201,22 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_stable_polynomial_subgroup_spectator_and_coset_gauge_phase_conditioning.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1982"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_stable_subsquare_root_spectator_and_exact_cocycle_coset_endpoint.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_static_all_distinct_birth_death_rank_obstruction.md",
       "topics": [
         "fixed-map"
@@ -90166,6 +90370,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1105"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_subsquare_root_arithmetic_subgroup_endpoint_corollary.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1981"
       ]
     },
     {
@@ -98353,6 +98566,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-381"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/sharp_local_factorial_moment_transport_hierarchy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1980"
       ]
     },
     {

@@ -1,5 +1,8 @@
 # BGS research brief
 
+28 December nineteenth wave: sharp general L^s microscopic factorial transport hierarchy, arithmetic subgroup endpoint and stable phase coset bridge, tensor dual Wiener cost barrier. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December eighteenth wave: strict 41-adic unique-center static signed seam; arbitrary projective spectator stable actual affine mixing, uniform exact gauge cocycle phase, sharp cubic RMS transfer, explicit logarithmic phase stability. Native full signed target remains open; see exact scope in claims registry.
 
 
