@@ -7,7 +7,7 @@ Use the original zero-characteristic \(U_N=e^{iN\tau A_N}M_N\),
 Hilbert--Schmidt norm. Let \(T_N=\operatorname{Ad}(U_N)\) in the
 Weyl Hilbert--Schmidt space. Let \(\epsilon_R\) denote the
 expectation of \((1-p_R)\) for the smooth ball cutoff in the
-[two-sided polynomial escape theorem](native_two_sided_polynomial_chord_escape.md).
+[two-sided polynomial escape theorem](native_two_sided_polynomial_chord_escape.md). Choose the smooth profile coordinatewise nonincreasing in the absolute coordinates (so \(p_{r/2}\le p_r\le p_R\) for \(r<R\)). The soft tail is distinguished from the hard tail of that theorem.
 
 We prove for constants \(L_*,A_*,c>0\), independent of large
 native dimension, first an inverse-logarithmic primitive Weyl
@@ -56,7 +56,7 @@ one fixed exotic \(S_\rho\) class with \(\rho<1/2\) throughout
 these steps. The exact pair Weyl multiplier, finite-mode
 Moyal propagation and sharp Gårding estimate of the
 [mesoscopic annulus theorem](native_mesoscopic_chord_annular_escape.md)
-give uniform polynomial error:
+give uniform polynomial error. The pointwise soft-tail inequality \(1-p_r\le (1-p_{r/2})p_R+(1-p_R)=\psi_{r,R}+(1-p_R)\) uses the chosen monotonicity, so the transported-shell estimate applies to this soft tail without equating it to the hard tail:
 \[
       \epsilon_{Nd'}(Z)\le
       3\epsilon_{Nd}(Z)+C(N^{-\gamma}+H\varepsilon).            \tag{2}
@@ -67,7 +67,7 @@ Iterate until \(d_s\le N^{-2/5}\). This takes
 \]
 when the logarithm is positive, and zero otherwise. The last
 cutoff remains above the supercoherent threshold, and the
-fixed polynomial-margin theorem at exponent \(3/5\) gives
+fixed polynomial-margin theorem at exponent \(61/100\) gives positive hard mass outside \(N^{61/100}\), which lies outside \(2N^{3/5}\) for large \(N\). Since the latter set has \(p_{N^{3/5}}=0\), monotonicity yields the soft bound
 \(\epsilon_{Nd_s}(Z)\ge\epsilon_{N^{3/5}}(Z)\ge c_1>0\)
 for exact normalized centered commuters. The same lower
 constant with a fixed factor loss holds for approximate

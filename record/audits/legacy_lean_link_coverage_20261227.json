@@ -1,14 +1,14 @@
 {
   "schema": "bgs-legacy-lean-link-coverage-v1",
   "scope": "All registered Lean source links for current historical audit IDs, checked against actual local import closure of exact-head default Bgs build. Compilation of a linked module does not establish equivalence to or proof of whole registry claim. Pending/open or finite guards are not promoted by compilation.",
-  "tested_head": "05fc3a42c6793373d7b7d1d3089d85f5f402bb38",
-  "workflow_run": 52063997403,
-  "job_id": 160984397670,
+  "tested_head": "237619bf95b1b4c1d139bc3c988a16676de2a20d",
+  "workflow_run": 52066833698,
+  "job_id": 160997969549,
   "build_status": "success",
-  "reviewed_claims": 1075,
+  "reviewed_claims": 1208,
   "linked_claims": 509,
-  "compiled_linked_claims": 505,
-  "compiled_links": 591,
+  "compiled_linked_claims": 509,
+  "compiled_links": 596,
   "all_links": 596,
   "rows": [
     {
@@ -350,7 +350,8 @@
     {
       "id": "BGS-FORMAL-001",
       "file": "formalization/Bgs.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "9f23be2feff392d074e9cf1a9f6d6f1cc0e385e02c85fec128e6bd353073ae5f"
     },
     {
       "id": "BGS-FORMAL-002",
@@ -2797,7 +2798,8 @@
     {
       "id": "BGS-TRACE-639",
       "file": "formalization/Bgs/LegacyDifferenceCover.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c8c1a31d450f4e2d6e2788ae0a9c9caefc05344979307ef548af96268f980d70"
     },
     {
       "id": "BGS-TRACE-651",
@@ -2862,7 +2864,8 @@
     {
       "id": "BGS-TRACE-672",
       "file": "formalization/Bgs/LegacyAuditRareClockArithmetic.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c73a6908e7b05b224e99ee9b2618413b9f7055fb27d37f37b1f6dc9f92653bae"
     },
     {
       "id": "BGS-TRACE-673",
@@ -3575,12 +3578,14 @@
     {
       "id": "BGS-TRACE-806",
       "file": "formalization/Bgs/LegacyAuditRareClockArithmetic.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c73a6908e7b05b224e99ee9b2618413b9f7055fb27d37f37b1f6dc9f92653bae"
     },
     {
       "id": "BGS-TRACE-822",
       "file": "formalization/Bgs/LegacyAuditRareClockArithmetic.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c73a6908e7b05b224e99ee9b2618413b9f7055fb27d37f37b1f6dc9f92653bae"
     }
   ]
 }
