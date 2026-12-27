@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1846 registered claims; latest TRACE: BGS-TRACE-1931.**
-Proved at stated scope: 1775; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**1853 registered claims; latest TRACE: BGS-TRACE-1938.**
+Proved at stated scope: 1782; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1938](mathematics/fixed-map/native_raw_sign_distinct_macroblock_reduction.md) | Actual deterministic raw canonical reduction to sign-distinct nonzero macroscopic offset records | proved |
+| [BGS-TRACE-1937](mathematics/fixed-map/static_all_distinct_character_collision_resolvent_localization.md) | Exact character collision-resolvent log-determinant localization for static all-distinct signed trace | proved |
+| [BGS-TRACE-1936](mathematics/fixed-map/native_one_copy_balanced_block_calendar_boundary.md) | General one-copy balanced cyclic-shift static boundary and sublinear seam law | proved |
+| [BGS-TRACE-1935](mathematics/fixed-map/native_signed_balanced_collision_calendar_total_variation.md) | Full date-resolved signed balanced static rare-collision calendar ℓ1 law | proved |
+| [BGS-TRACE-1934](mathematics/fixed-map/native_raw_offset_record_positive_signed_mass_law.md) | Actual raw offset-record positive versus signed square mass at Heisenberg scale | proved |
+| [BGS-TRACE-1933](mathematics/fixed-map/native_unbalanced_collective_hop_gap_marked_gaussian.md) | Actual unbalanced collective exact-hop constant gap and marked complex Gaussian trace limit | proved |
+| [BGS-TRACE-1932](mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md) | Actual exact collective all-fixed-order logarithmic norm gap and balanced unitary-moment mixing | proved |
 | [BGS-TRACE-1931](mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md) | Actual collective total-hop complementary logarithmic norm gap and positive same-record trace | proved |
 | [BGS-TRACE-1930](mathematics/fixed-map/native_static_chronological_transpose_fold.md) | Actual one-copy chronological transpose folds, antipodal surviving seam law and long half-turn union | proved |
 | [BGS-TRACE-1929](mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md) | Actual collective exact total-hop near-loss semiclassical multiset pairing support at every fixed order | proved |
@@ -137,13 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1925](mathematics/fixed-map/native_static_singleton_partition_transfer_and_soft_switch_obstruction.md) | Native static singleton-containing endpoint transfers, hard relinks and soft-switch obstructions | proved |
 | [BGS-TRACE-1924](mathematics/fixed-map/native_static_microscopic_energy_permutation_pair_gap.md) | Uniform static microscopic energy-permutation graph gap and varying relabeled histories | proved |
 | [BGS-TRACE-1923](mathematics/fixed-map/native_static_nonsingleton_partition_calendar_gap.md) | Actual static no-singleton equality partition calendar contraction and union deletion | proved |
-| [BGS-TRACE-1922](mathematics/fixed-map/native_collective_total_hop_high_high_trace_rank.md) | Actual collective total-hop near-peripheral rank and right singular delocalization | proved |
-| [BGS-TRACE-1921](mathematics/fixed-map/native_half_density_winding_reciprocal_barrier.md) | Actual half-density winding absolute mass and reciprocal-energy Wiener barrier | proved |
-| [BGS-TRACE-1920](mathematics/fixed-map/native_growing_carrier_quotient_phase_law.md) | Native majority-good growing physical signed clock carrier and quotient phase law | proved |
-| [BGS-TRACE-1919](mathematics/fixed-map/separated_weight_multishore_monitor_and_coarse_obstruction.md) | Separated multishore native monitor gap, varying sparse exact calendars and coarse-width obstruction | proved |
-| [BGS-TRACE-1918](mathematics/fixed-map/native_static_exterior_same_label_pair_gap.md) | Uniform native same-energy-label pair gap and static exterior signed repeat deletion | proved |
-| [BGS-TRACE-1917](mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md) | Uniform collective total-hop classical gap and native quantum near-survivor delocalization in both swap charts | proved |
-| [BGS-TRACE-1916](mathematics/fixed-map/rankfree_balanced_centralizer_coarse_coset.md) | Rank-free native cancellation for unrestricted balanced integral centralizer coefficients | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+28 December twelfth wave: actual all-fixed-order collective logarithmic gap and phase-twirled balanced unitary design/complex Gaussian, signed date-resolved survival, one-copy boundary, character-resolvent localization and raw record energy law. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December eleventh wave: actual static singleton endpoint transfer, entropy-free relink deletion, protected balanced/Wick sectors, and every fixed-order collective multiset support. Native full signed target remains open; see exact scope in claims registry.
 
 
