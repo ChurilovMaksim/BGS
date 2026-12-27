@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Independent exact finite guards for the Cartan upper-tail corollary; no new native propagator evaluation."""
 if not __debug__:
-    raise RuntimeError("Verification requires assertions")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as F
 D=F(41,5)
 pi_lo=F(314159,100000); pi_hi=F(22,7)

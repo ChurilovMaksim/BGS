@@ -1,6 +1,6 @@
 """Finite exact arithmetic checks for the magnetic nonperipheral theorem. No native large-N gap is estimated."""
 if not __debug__:
-    raise RuntimeError("Verification requires assertions")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from decimal import Decimal as D,getcontext
 from itertools import product
 from fractions import Fraction as Q

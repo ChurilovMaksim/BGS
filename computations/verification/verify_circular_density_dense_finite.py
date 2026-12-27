@@ -1,6 +1,6 @@
 """Finite exact algebra and numerical sanity checks for TRACE-1584--1590."""
 if not __debug__:
-    raise RuntimeError("Verification requires assertions")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import argparse,json
 from itertools import product
 from pathlib import Path

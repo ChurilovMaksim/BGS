@@ -88004,3 +88004,361 @@ the conditional fourth moment by a constant: fluctuations
 No pinned boundary or full high-sector singular gap is concluded.
 
 \endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Geometrically weighted first exit and a logarithmic padded gate for every real moving one-copy Weyl aperture}\label{bgs-trace-1700-geometrically-weighted-first-exit-and-a-logarithmic-padded-gate-for-every-real-moving-one-copy-weyl-aperture}
+
+\textbf{Registry:} BGS-TRACE-1700.
+
+\textbf{Independent analytic research draft, 27 December 2026. Revised after a second-route first-exit improvement.} The input is the genuine literal one-copy hard aperture and coherent comparison in \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md}{TRACE-1613 at the reviewed unmerged head}, §§1--3, itself using TRACE-1317,1551,1426,522. The result is a chronological operator-norm estimate on the actual pinned quantum propagation. No finite-dimensional design assumption, randomized transfer or timeless commutant estimate on the two-copy high sector is made.
+
+\subsection{1. Operator, rates, and scope}\label{bgs-trace-1700-operator-rates-and-scope}
+
+Let \(N=41^n\to\infty\) and \(\tau=10^{-80}\), and write \(Q=\operatorname{Ad} U_N\) for the physical pinned adjoint on \(\operatorname{End}\mathbb C^N\) in normalized Hilbert--Schmidt norm. Set \[
+\begin{gathered} T=\begin{pmatrix}3&2\\4&3\end{pmatrix},\qquad \lambda=3+2\sqrt2,\\
+ J(x,y)=(-y,x),\qquad L=JTJ^{-1},\\
+ G=\{v: |v_1\pm v_2/\sqrt2|\le2048\tau N\}.\end{gathered}
+\] For \textbf{every real} center \(c\in\mathbb R^2/N\mathbb Z^2\), put \(P_c\) equal to the exact orthogonal projection onto ordinary integer Weyl labels \(d\in(\mathbb Z/N)^2\) admitting a representative in \(c+G\). This uses an ordinary discrete membership test, not a fictional fractional Weyl shift. With \(c_t=T^tc\), \(y_t=Jc_t/N\), define \[
+ \mathcal T_m(c)=P_{c_m}QP_{c_{m-1}}\cdots P_{c_1}QP_c .
+\] Choose a sufficiently small fixed \(\epsilon_0>0\) as below. Set \(M=2\lceil A\log N\rceil\) and let \(\mathcal P_m(y)\) be the largest number of pairwise edge-disjoint, fully contained length-\(M\) windows in \([0,m]\) whose midpoint is an informative date \(\|y_t\|\ge\epsilon_0\). Let \(V_m(y)=\#\{0\le t<m:\|L^t y\|\ge\epsilon_0\}\).
+
+\textbf{Theorem.} There exist fixed \(A,c,C>0\) (depending on the literal map and threshold, not on \(c_t,m,n\)) such that at sufficiently large \(N\) each single such window loses at least \(c/\log N\) in squared operator norm. In particular \[
+ \|\mathcal T_m(c_0)\|
+ \le\exp\!\left[-\frac{c\,\mathcal P_m(y_0)}{2\log N}\right]
+ \le C\exp\!\left[-\frac{c'V_m(y_0)}{(\log N)^2}\right].                   \tag{I}
+\] If \(y_0\ne0\) and \(Nq\,y_0=0\) on the torus for an integer \(q\ge1\), the uniform stronger-in-the-sparse-case clock bound is \[
+ \boxed{\quad\|\mathcal T_m(c_0)\|
+   \le C\exp\!\left[-\frac{c''m}{\log(2Nq)\log N}\right].\quad}              \tag{II}
+\] In particular every nonzero congruence center has a half-norm block of \(C(\log N)^2\) dates, rather than the \(C(\log N)^3(1+\log\log N)^3\) upper block of TRACE-1613 (8). When \(c_0=0\), the scalar line is always preserved; it is not included in the nonzero claim. For arbitrary real centers with \(V_m\ge\eta m\), (I) gives exponent \(-c'\eta m/(\log N)^2\) without any rationality.
+
+\subsection{2. Weighted first exit: no iterated-log cost in the defect budget}\label{bgs-trace-1700-weighted-first-exit-no-iterated-log-cost-in-the-defect-budget}
+
+Let \(r_4>0\) and \(b\) be the cutoff from TRACE-1317/1613: \(b\) is smooth real, vanishes on a fixed enlarged small ball, and is one outside the larger ball of radius \(r_4\). This radius ensures unique centered lifts at successive small dates. For fixed \(l\) and every torus point \(v\), every integer \(J_0\ge1\) satisfies \[
+ |e(l\cdot v)-1|^2
+ \le C_l\!\left[\lambda^{-2J_0}+
+       \sum_{|j|\le J_0}\lambda^{-2|j|} b(L^jv)^2\right].                   \tag{1}
+\] Indeed, if an exit outside the \(r_4\)-ball occurs in this symmetric interval, take the smallest absolute exit time \(s\). For \(s\ge2\) all centered lifts at dates \(|j|\le s-1\) are small and track \(L\) on the real cover without jumps. Stable propagation from the negative end and unstable propagation from the positive end give \(\|v\|\le C\lambda^{-(s-1)}\). At a first exit \(b^2=1\), so \(\lambda^{-2s}\) is present on the right, and \(s=0,1\) are absorbed by the same uniform constant. If there is no exit, the two endpoints give \(\|v\|\le C\lambda^{-J_0}\). Boundary ties can count as exits where the smooth cutoff equals one.
+
+Fix \(J_0=\lceil C_J\log\log(3N)\rceil\) with \(C_J\) sufficiently large. The actual translated coherent comparisons of TRACE-1613 §2 work for arbitrary real \(c_t\): on \(d\in c_t+G\) the \emph{ordinary} cutoff tested at \(Jd/N-y_t\) equals one exactly, while every Fourier term of the smooth translated cutoff acquires only a unit phase. The actual support separation and Hölder/Fourier bounds there are uniform under these translations, and the transported phase uses \(y_{t+j}=L^j y_t\). In the notation of that source let \(\mathcal A_N\) be positive coherent quantization, let \(u_h\) be the structural displacement, and let \(B_{t,j}=Q^{-j}B(y_{t+j})Q^j\) be the transported selfadjoint cutoff. Its §2 comparison, or the uniform mildly growing symbol and square comparison in TRACE-1317, gives \[
+ \|B_{t,j}^2-\mathcal A_N(b(L^j(u_h-y_t))^2)\|\le C N^{-\gamma},
+ \quad |j|\le J_0,\qquad \|B(y_t)P_{c_t}\|\le C N^{-\gamma}
+                                                                            \tag{2}
+\] after possibly reducing \(\gamma>0\). The fixed-parameter constants depend on \(C_J\), not on \(j,t,c_t\) or any torus denominator. This only uses propagation for \(O(\log\log N)\) dates in the symbol comparison; the trajectory window below may be longer.
+
+For a fixed actual unitary holonomy conjugation \(R_l=\operatorname{Ad} W_l(0)\) with its source estimate \(R_l=\mathcal A_N(e(l\cdot u_h))+O(N^{-\gamma})\), and \(\alpha=e(l\cdot y_t)\), \[
+ (R_l-\alpha I)^*(R_l-\alpha I)=2I-\bar\alpha R_l-\alpha R_l^* .
+\] Thus the squared defect differs in quadratic form from \(\mathcal A_N(|e(l\cdot(u_h-y_t))-1|^2)\) by \(O(N^{-\gamma})\) times squared norm; the quantization is unital in this normalized coherent frame. Positivity transfers (1) to operator order. In (2) the errors are multiplied by \(\lambda^{-2|j|}\) \textbf{before} summing; their total is \(O(N^{-\gamma})\), not multiplied by \(J_0\), since the weights are summable.
+
+Consider a window of \(M\) genuine steps centered at an informative \(t\). For normalized \(F_0\) in the starting aperture put \(F_{i+1}=P_{c_{i+1}}QF_i\), \(e_i=QF_i-F_{i+1}\) and \(\delta=\sum_i\|e_i\|_2^2=1-\|F_M\|_2^2\). Write \(D_i=\sum_{l\in\mathcal L}\|(R_l-e(l\cdot y_i))F_i\|_2^2\), \(\mathcal L=\{(7,0),(0,1),(1,0)\}\), and \(\eta=\lambda^{-2J_0}+N^{-\gamma}\). At any interior date (at least \(J_0\) dates from either end) (1),(2) imply \[
+ D_i\le C\eta+C\sum_{|s|\le J_0}\lambda^{-2|s|}|s|
+                      \sum_{\text{between }i,\,i+s}\|e_j\|_2^2 .
+\] Indeed \(\|Q^s F_i-F_{i+s}\|_2^2\le |s|\sum_{\rm between}\|e_j\|_2^2\) even for negative lags, while the actual cutoff on \(F_{i+s}\) costs \(O(N^{-\gamma})\). Summability of \(\sum_s\lambda^{-2|s|}|s|\) gives the first of \[
+ D_t\le C(\eta+\delta),\qquad
+ \sum_{J_0\le i\le M-J_0}D_i\le C(M\eta+\delta).                            \tag{3}
+\] For the second, each error is charged at most \(|s|\) times at fixed lag and \(\sum_s\lambda^{-2|s|}s^2<\infty\). This weighted summation, rather than a merely shorter smoothing time, removes the full \((1+\log\log N)^3\) loss.
+
+\subsection{3. Padded norm gate}\label{bgs-trace-1700-padded-norm-gate}
+
+Put \(Y_j=|F_j|-\operatorname{tr}_N|F_j|I\). The matrix absolute-value inequality in TRACE-1613 yields \(\|QY_j-Y_{j+1}\|_2^2\le 2\|e_j\|_2^2\); the unphased anchor defects are bounded by twice their phased counterparts on \(F_j\). Apply the phase-uniform joint gap \(c/\log N\) of TRACE-1551 to the time Fourier transform of \(f(j/M)Y_j\), with \(f\) smooth, supported in the middle half and one on the middle third. Parseval and (3) give \[
+ \frac1M\sum_{M/3\le j\le 2M/3}\|Y_j\|_2^2
+      \le C(\log N)^2\{\eta+\delta/M+M^{-2}\}.                              \tag{4}
+\] The transport residual contributes \(O(\delta)\) to the squared sum; the change of taper contributes \(\sum_j O(M^{-2})\|Y_j\|_2^2=O(1/M)\) \textbf{before} division by \(M\). Also \(|\|Y_j\|_2-\|Y_t\|_2|\le\sqrt{2M\delta}\), by summing norm transport differences.
+
+Whenever \(\|F_M\|_2>1/2\), the native trace/polar test in TRACE-1613 §3 at informative \(t\) gives \(\|Y_t\|_2^2+D_t\ge c_*>0\): if \(Y_t\) is small, \(F_t\) is close to a sufficiently large scalar multiple of its unitary polar extension; the unitary trace test at one of the basis holonomies with \(|\operatorname{tr}_N W_l|\ge b_*>0\) then forces its phased defect. These constants depend on the fixed threshold and the native system, not the fractional center or denominator. Choose \(C_J\) large enough that \((\log N)^2\eta=o(1)\), then \(A\) sufficiently large to bound the \(O(A^{-2})\) taper contribution, and then \(c_0\) sufficiently small. If \(\delta\le\delta_0=c_0/\log N\), (3),(4) and the norm variation make \(\|Y_t\|_2^2+D_t<c_*\), a contradiction: the terms \(\delta(\log N)^2/M\) and \(M\delta\) are \(O(c_0/A)\) and \(O(Ac_0)\) respectively. If \(\|F_M\|_2\le1/2\) loss is already at least \(3/4\). Thus every padded informative window has operator norm at most \(\sqrt{1-\delta_0}\).
+
+Disjoint padded windows give the first (I) by submultiplicativity; all intermediate products are contractions. For the second, discard at most \(O(M)\) informative dates near the trajectory endpoints, then greedily select disjoint length-\(M\) windows. Each chosen midpoint eliminates at most \(2M+1\) possible midpoints. The endpoint loss costs only a bounded factor. This is a gate on \emph{all} incoming vectors, not only vectors assumed to be unitary matrices.
+
+\subsection{4. Rational superwindows and applications}\label{bgs-trace-1700-rational-superwindows-and-applications}
+
+For any \(y\ne0\) of denominator dividing \(Nq\), every interval of \(2K+1\) dates contains an informative date when \(K=\lceil C_1\log(2Nq)\rceil\). Otherwise all centered lifts lie in the \(\epsilon_0\)-ball: successive lifts obey the linear \(L\) without an integer jump (choose the fixed threshold with \((\|L\|+1)\epsilon_0<1/2\) in compatible norm). The middle norm is then \(O(\lambda^{-K})<1/(Nq)\) for \(C_1\) sufficiently large, contradicting nonzero torsion spacing. Since \(L\in\mathrm{SL}_2(\mathbb Z)\) all iterates remain nonzero. Partition into disjoint superwindows of \(W=2K+2M+3=O(\log(2Nq))\) edges, discarding the last incomplete one. In the central \(2K+1\) dates of each there is an informative date with full \(M\)-step padding inside that superwindow. Hence \(\mathcal P_m\ge\lfloor m/W\rfloor\). Apply the first (I), with a uniform bounded factor to remove the floor, giving (II). Merely substituting the sparse density estimate into the second of (I) would lose an unnecessary factor \(\log N\).
+
+For every nonzero \(N\)-torsion template in the cyclic signed-shadow theorem, (II) replaces that theorem's upper block \(T_N\) by \(T'_N=\lceil C(\log N)^2\rceil\). Consequently its same signed removal holds with the shorter shadow length \(H=\lceil20(M_D+2)T'_N\log(2N)\rceil=O_D((\log N)^3)\): its disjoint trimmed subintervals are still much longer than their \(O(\log N)\) overlap allowance, \(q\log N/N=O_D(1/T'_N)\to0\) for the number of entrances, and the cutoff/alias and trace budgets are unchanged. This \textbf{enlarges the proved signed selector}. It does not assert absolute cancellation on arbitrary subfamilies. For nonuniform tracks, (I) permits charging each chosen interval by its actual count of disjoint padded informative dates. No contraction independent of that count or a comparison to a randomly chosen center is used.
+
+\textbf{Prior scalar result/nonduplication.} The December 4 \href{https://github.com/ChurilovMaksim/BGS/blob/91d25a6b39052faefd2650cfec09c28cf475b730/mathematics/fixed-map/physical_logarithmic_blank_winding_suppression_2026-12-04.md}{main-branch unmarked winding theorem} already gives \(|\widehat F(a)|\le C_\tau e^{-c_\tau m/\log(2N)}\) for every nonzero physical winding on \(N<m<2N\) and \(\widehat F(0)=1+O(e^{-c_\tau m})\). Even inside a fixed deck, TRACE-522's identity \(F_h(x)=F(Nx)\) shows the deck coefficient at \(k\) is a phased sum over \(Na=\pm k\) (under the output's character-group identifications), at most \(N^2\) terms. For \(k\ne0\) none is trivial. Thus the arithmetic sum of unmarked deck Fourier magnitudes below order \(Q\) is already \(\le C_\tau N^2(Q+1)^3 e^{-c_\tau m/\log(2N)}\), not an independently new scalar theorem. Conversely such signed scalar estimates do not imply norm loss for every incoming vector on a short true moving hard aperture. TRACE-1258 concerns open-plane dispersion, TRACE-1268 uses local two-copy trapped-center projectors on a positive-measure relation, TRACE-1426 estimates coherent two-point mass, TRACE-1317 treats zero-centered traceless survival and TRACE-1613's global nonzero moving-center upper block is \(O((\log N)^3(1+\log\log N)^3)\). None of these formulations is the pointwise padded real-center operator bound or the log-squared nonzero track block above. No high-tensor gap, conditional fourth law, unfiltered pinned form factor, or \(8/3\) canonical limit is inferred.
+
+\subsection{5. Stronger all-center traceless survival bound and the exact exceptional scalar}\label{bgs-trace-1700-stronger-all-center-traceless-survival-bound-and-the-exact-exceptional-scalar}
+
+There is a useful further improvement over (II). Let \(P_{\rm sc}\) be the exact normalized Hilbert--Schmidt projection onto \(\mathbb C I\). For \textbf{every} \(c_0\in\mathbb R^2/N\mathbb Z^2\) and every \(m\ge1\), \[
+ \boxed{\begin{gathered} \mathcal T_m(c_0)=s_m(c_0)P_{\rm sc}+E_m(c_0),\\
+ s_m(c_0)=\prod_{j=0}^m{\bf1}_{\,0\in c_j+G\bmod N},\\
+ E_m(c_0)=P_{\rm sc}^\perp E_m(c_0)P_{\rm sc}^\perp,\\
+ \|E_m(c_0)\|\le C e^{-c m/(\log N)^2}.\end{gathered}}                              \tag{III}
+\] In particular a single date whose aperture excludes the literal scalar suffices to obtain this denominator-independent rate for the \textbf{whole} product. Every \(P_{c_j}\) commutes exactly with \(P_{\rm sc}\) (the latter is the single ordinary zero Weyl coordinate); \(Q\) fixes the identity and preserves the traceless subspace. This proves the splitting and the scalar coefficient independently of the estimate.
+
+To prove the estimate, divide time into superwindows of \(3M\) edges. On one such window start with a normalized \textbf{traceless} input; all its compressed forward snapshots remain traceless. If the central interval of \(M\) dates contains an informative date, an entire required length-\(M\) padded window fits inside the \(3M\) superwindow. Section 3 gives its loss \(c/\log N\); if the full superwindow had even smaller loss, the norm before that subwindow would be at least \(1/2\), so an absolute lower bound of \(c/(4\log N)\) on total squared loss suffices. Equivalently use operator submultiplication directly. If there is no informative date on the central interval, its centered lifts track \(L\) without jumps there. Two-ended propagation bounds the centers in its middle half by \(C\lambda^{-M/4+O(1)}\). Unlike the informative case, one can use the actual snapshots \(F_i\) themselves, since they are traceless and their anchor defects there can be \textbf{unphased}: for fixed \(l\), \[
+  \|(R_l-I)F_i\|_2^2
+  \le 2\|(R_l-e(l\cdot y_i))F_i\|_2^2+C_l\lambda^{-M/2}.
+\] Apply the same time-Fourier joint gap now to a smooth taper of \(F_i\) supported in that middle half and identically one on the middle third. Formula (3) and \(\|QF_i-F_{i+1}\|^2=\|e_i\|^2\) give \[
+  \frac1M\sum_{\rm middle\ third}\|F_i\|_2^2
+     \le C(\log N)^2(\eta+\delta/M+M^{-2}+\lambda^{-M/2}),
+\] where \(\delta\) is the total loss of the full \(3M\) window; using \(3M\) instead of \(M\) in the first factor of the sum bound only changes \(C\). If the window ended with norm \(>1/2\), every snapshot has norm \(>1/2\) and the left side is bounded below by a uniform positive constant. The same choice of large \(A\) followed by small \(c_0\) contradicts \(\delta\le c_0/\log N\). If the endpoint is smaller, constant loss is immediate. Thus every \(3M\) window contracts on the traceless subspace in squared norm by at least \(c'/\log N\); iterating proves (III). In this argument the alternative ``no informative date'' is used only on the central \(M\) dates. The \(O(\log\log N)\)-comparison lags fit well inside the full window.
+
+We can and do choose \(\epsilon_0=1/100\) in standard sup norm (or an equivalent small fixed unit with the stated margins): it permits the no-wrap arguments, works for the trace test on basis frequencies, and is much larger than the fixed scalar-admitting radius \(O(2048\tau)\). Thus for nonzero \(Nq\)-torsion the proof of §4 kills \(s_m\) after \(C\log(2Nq)\) dates; thereafter (III) gives the full \(C e^{-c m/(\log N)^2}\) independently of \(q\). If \(T^m c_0=c_0\bmod N\) is a \textbf{nonzero returned real center}, then \(s_m=0\) at once for any \(m\), however large its conductor: otherwise repeating the \(m\)-period orbit would keep \(y_j\) in the tiny scalar-admitting neighborhood for all integer dates, contradicting hyperbolic expansivity (arbitrarily long small centered segments force the middle to be zero). There is no exceptional nonzero periodic center.
+
+\textbf{Explicit generalization of the signed shadow application.} Fix finite \(A>0\). In the primary signed-shadow theorem one may replace the nonzero quantum \(N\)-grid templates by the entire \(L\)-invariant library of nonzero rational templates of additive order at most \(N^A\), using \(H=C_{A,D}(\log N)^3\) for the same inverse-power signed error. Here the reference group does not need to be the quantum grid: its cardinality is at most \(\sum_{q\le N^A}q^2=O(N^{3A})\) and its minimal distinct spacing is at least \(N^{-2A}\). The start/reference entrance and exact-exception count are still polynomial, while an overlap of \(C_A\log N\) dates identifies two templates. Each individual error mask is restricted to the physical winding group using the ambient grid of denominator \(\Delta_m q_b\) for \emph{that template's own} order \(q_b\le N^A\). The resulting masks on the same \(D_m\) may be multiplied there, without taking a gigantic least common multiple of every possible denominator.
+
+At retained dates the common physical center \(r_t=NJb_t\) is now real modulo \(N\) and still obeys \(r_{t+1}=A_{\rm cat} r_t\bmod N\). Local offsets \(p=d-r_t\) in \(G\) can be fractional. Their successive difference \(p'-A_{\rm cat}p\) is nevertheless an \textbf{integer}, congruent modulo \(N\) to the true innovation \(v\); bounded by the same strict chart margin, it is exactly \(v\). The telescoping factors \(e(p'\cdot s_t)e(-p\cdot s_{t-1})\) make sense for any real offsets on the chosen chart and still multiply to the original \(e(v\cdot s_t)\). This uses the same fixed ordinary physical Weyl representatives, not fractional Weyls. The comparison with \(\mathcal T_h(r_t)\) is thus valid. Each retained block of length at least \(H/3\) contains a site outside the scalar aperture: a nonzero rational reference of order \(q_b\) cannot stay near zero for more than \(C\log(2q_b)\) consecutive dates, as in §4 applied directly to \(b_t\). Therefore (III) supplies the full norm bound in each block. Alternatively work from the outset on the invariant traceless End subspace; the scalar trace contributes only at the trivial Fourier mode, which is not in this selector by comparison to the zero reference over a long shadow. The raw cutoff error and all undoing-of-gauge operations are unchanged. In the signed inclusion--exclusion series choose \(M_D\) larger by a constant depending on \(A\) to absorb \(O((mN^{3A})^q)\) prescribed \(q\)-tuples; the rest of the original proof is identical. This application makes no estimate on the arbitrary unselected pinned complement or the two-copy high sector.
+
+\endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Signed removal of all cyclic finite-grid shadow tracks in the actual pinned winding return}\label{bgs-trace-1701-signed-removal-of-all-cyclic-finite-grid-shadow-tracks-in-the-actual-pinned-winding-return}
+
+\textbf{Registry:} BGS-TRACE-1701.
+
+\textbf{Scoped analytic result, 27 December 2026.} This is a new implication of the unchanged physical compression estimate (8) of \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md}{TRACE-1613 at the reviewed PR head}, together with the \href{https://github.com/ChurilovMaksim/BGS/blob/91d25a6b39052faefd2650cfec09c28cf475b730/mathematics/fixed-map/physical_logarithmic_blank_winding_suppression_2026-12-04.md}{existing exact winding and total-jump calculus on main}, §§1--2 and 5. It uses the moving-aperture norm bound, not just the conditional-energy conclusion of TRACE-1613. The physical conditional-energy trace there is not identified with a pinned winding coefficient. No assumption from PR 508 is used in the two primary theorems below.
+
+\subsection{1. Statement}\label{bgs-trace-1701-statement}
+
+Let \(N=41^n\to\infty\), \(\tau=10^{-80}\), \(5N/4\le m\le7N/4\), \(S=\left(\begin{smallmatrix}3&4\\2&3\end{smallmatrix}\right)\), \(L=S^{-1}\), \(A=S^t\), and \(J(q,p)=(p,-q)\), so \(AJ=JL\). Put \(D_m=\operatorname{Fix}_{\mathbb T^2} L^m\) and \(X_N=(N^{-1}\mathbb Z/\mathbb Z)^2\). Write \(e(t)=\exp(2\pi i t)\), use the torus maximum distance, and take \(\rho=1/100\). Denote by \(T_N=\lceil C_*(\log(2N))^3(1+\log\log(3N))^3\rceil\) any upper block length for which (8) of TRACE-1613 holds (enlarging the constant only improves the bound); finitely many initial dimensions are irrelevant. For each fixed \(D>0\), take \[
+  M_D=100(D+20),\qquad H=H_{N,D}=\lceil 20(M_D+2)T_N\log(2N)\rceil .
+\] Thus \(H=o(m)\). Select an actual winding direction whenever its bare orbit shadows a nonzero congruence orbit throughout \emph{some} cyclic interval of \(H\) edges: \[
+ {\cal S}_{N,m}=\{a\in D_m:\exists j\in\mathbb Z/m,\ b\in X_N\setminus\{0\}
+ \quad d_\infty(L^{j+s}a,L^s b)\le\rho\quad(0\le s\le H)\}.
+ \tag{1}
+\] A reference \(b\) need \textbf{not} close at \(m\).
+
+For every original compatible characteristic let \(T_{k,\chi}=\operatorname{Tr}(W_k^{(\xi)}U_{\xi,m})\) be its exact one-body return with the integer Weyl mark; at \(k=0,\chi=1\) this is the literal unmarked \(\operatorname{Tr}(U_N^m)\). Use exact finite Fourier coefficients \[
+ F_k(\chi)=|T_{k,\chi}|^2,\qquad
+ A_\beta(k,a)=\operatorname{mean}_{\chi\in\widehat D_m}F_k(\chi)\overline{\chi(a)} .
+\] The complete Weyl-coordinate fields and compatible convention are those of \href{https://github.com/ChurilovMaksim/BGS/blob/91d25a6b39052faefd2650cfec09c28cf475b730/mathematics/fixed-map/native_uniform_marked_weyl_cross_gram_all_bloch.md}{TRACE-1254}. At \(k=0\) the established full winding identity is \(A_\beta(0,a)=\sum_z\beta_{z+a}\overline{\beta_z}\), choosing the winding convention above. An overall inversion of \(a\) does not affect (1).
+
+\textbf{Theorem 1 (complete selected signed subtotal).} Uniformly in the stated corridor, \(k\pmod N\), and \(\chi_0\in\widehat D_m\), \[
+ \left|\sum_{a\in{\cal S}_{N,m}}A_\beta(k,a)\chi_0(a)\right|=O_D(N^{-D}).
+ \tag{2}
+\] This is the once-counted \emph{signed} union. In particular (2) at the pin removes this contribution from the actual full rooted squared trace, with all repetitions and genuine phases. No independence, average over the observed characteristic, or removal of only a primitive submatrix is involved. The earlier main winding note already bounds each individual unmarked nonzero coefficient more sharply, by \(Ce^{-c_\tau m/\log(2N)}\). That estimate cannot be multiplied by this exponential-size library; the new assertion is the once-counted signed sum. It does not bound \(\sum_{\cal S}|A_\beta|\), the whole complement, or the value of the canonical variance. The label zero cannot satisfy (1) at large \(N\), by the overlap estimate below.
+
+\subsection{2. Cylinder geometry and polynomial Fourier cost}\label{bgs-trace-1701-cylinder-geometry-and-polynomial-fourier-cost}
+
+Set \(x_s=\operatorname{center}(L^{j+s}a-L^s b)\). Within a successful cylinder, \(\|x_s\|_\infty\le\rho\), and \(x_{s+1}-Lx_s\) is an integer vector of norm at most \(8\rho<1\). Hence \(x_s=L^s x_0\) in \(\mathbb R^2\) throughout. Conversely, in the centered chart \[
+ \text{success} \iff \|x_0\|_\infty\le\rho,\quad\|L^H x_0\|_\infty\le\rho
+ \quad\text{(second test on the unwrapped real vector)}.
+\] Indeed \(L^s=\alpha_{s,H}I+\beta_{s,H}L^H\), with coefficients \(\sinh((H-s)\log\lambda)/\sinh(H\log\lambda)\) and \(\sinh(s\log\lambda)/\sinh(H\log\lambda)\), both nonnegative of sum at most one; \(\lambda=3+2\sqrt2\). Stable propagation from the left and unstable propagation from the right also give \(\|x_s\|_\infty\le C\rho(\lambda^{-s}+\lambda^{-(H-s)})\). After trimming a fixed \(d_\tau\) at each end the discrepancy is at most \(\tau\); at the midpoint it is \(O(\lambda^{-H/2})\).
+
+An entrance at \((j,b)\) is success as above \textbf{and} failure of closeness at \(j-1\) for the backwards extension \(L^{-1}b\). Its indicator has Wiener norm \(O(m^{10})\) uniformly. Here the Wiener norm of a finite group function is the sum of absolute values of its normalized Fourier coefficients. To verify the bound, take the auxiliary ambient finite grid of denominator \(M=N|\det(L^m-I)|\), containing both \(a\) and \(b\), with \(\log M=O(m)\). In the centered square the first two coordinate interval tests cost \(O(\log^2(2M))\). Each unwrapped final row \(r\) of \(L^H\) can be tested on a cycle of size \(P=1+\lceil4M(1+\|r\|_1)\rceil\), so \(\log P=O(m+H)=O(m)\); its physical interval has Fourier absolute sum \(O(\log(2P))\). Pulling each fractional character of the row back to the centered two-coordinate \(M\)-grid costs \(O(\log^2(2M))\) by the elementary geometric-series bound, as in §5 of the winding source. The two row tests thus cost \(O(m^6)\); the entire cylinder costs \(O(m^8)\). The preceding translated torus-square test costs \(O(m^2)\), since \(L^{-1}\) is an integral torus automorphism. Translation by \(b\) occurred on the ambient grid where it is lawful. Restricting to \(D_m\) only coalesces frequencies, and \(L^j\) permutes that group. Complements and all boundary ties in closed as well as half-open intervals obey the same bounds.
+
+If two nonzero templates shadow the same \(a\) on an overlap of \(u\) consecutive dates, their difference has size at most \(2\rho\) there. Because \(8(2\rho)<1\), the same no-wrap and two-ended estimates apply with \(2\rho\). For \(u\ge u_N=C_0\lceil\log(2N)\rceil\) with \(C_0\) sufficiently large, their midpoint distance is \(<1/N\), hence the two congruence points coincide there, and their full lifted-in-time template orbits are identical by invertibility. It follows that compatible \emph{distinct entrances} have start times cyclically spaced by at least \(H-u_N\): for a nearer later start the templates agree, contradicting its preceding failure. Coincident start dates with distinct references are impossible by the same test. Thus a nonempty \(q\)-fold intersection satisfies \(q\le m/(H-u_N)\) for \(q\ge2\), and the bound is harmless also at \(q=1\). Remove \(u_N+d_\tau+3\) sites at each end of every successful interval; the retained interiors are pairwise disjoint on the circle. From each choose a contiguous ordinary interval of at least \(H/3\) edges avoiding the physical terminal cut (discard its incident edge as well if necessary). Indeed there can be at most one split into two intervals at that cut, and \(u_N+d_\tau=o(H)\). The choices may be made from the prescribed starts alone, not from individual \(a\)'s.
+
+If a success is never preceded by a failed date upon extending its reference backwards, closeness holds on the entire negative orbit. The pair lies on a finite periodic orbit (the reference need not initially have period \(m\)), so closeness holds for all integer dates, and hyperbolic expansivity forces \(a\) to be the exact same congruence orbit at the original date. Thus the no-entrance exceptions are contained in \(D_m\cap (X_N\setminus0)\). Conversely a success on such an exact orbit cannot arise from another template, by the midpoint uniqueness test; its own template has no entrance. The exceptional set is disjoint from the entrance union. There are at most \(N^2\) such directions.
+
+\subsection{3. Correct finite Fourier coefficient and common hard apertures}\label{bgs-trace-1701-correct-finite-fourier-coefficient-and-common-hard-apertures}
+
+Fix a nonempty intersection of \(q\) entrances, with all references specified. Before projecting any Fourier coefficient cut the \textbf{total raw kick jump per date} in the real twisted End product at \[
+\begin{gathered} J_q=\left\lceil 240\tau N+10M_D(q+1)\log(2N)\right\rceil,\\
+ R_q=2(J_q+4),\\
+ \delta_q=\exp(12\tau N-J_q/10)
+ \le e^{-12\tau N}(2N)^{-M_D(q+1)}.\end{gathered}
+ \tag{3}
+\] The two-sided absolute exponential moment is the established midpoint bound (§2 of the winding source); all uncut steps have norm one and cut steps norm at most \(1+\delta_q\). The complete finite trace truncation error in sup norm on the \textbf{whole} character group is at most \(N^2m\delta_q(1+\delta_q)^m\), including the closing Weyls. From the intersection spacing and (1), \(q\log(2N)/N=O_D(1/T_N)\to0\), so uniformly \(J_q\le 241\tau N\) for sufficiently large \(N\). The necessary onset can be extraordinarily large. This is the reason for using a polylogarithmic shadow length of order \(T_N\log N\).
+
+Write the centered lift \(a_t\) of \(L^ta\), \(n_t=a_{t+1}-La_t\), \(d_t(a)=\operatorname{round}(NJa_t)\), and let \(a_0\) denote its chosen real initial lift. Each cut Fourier monomial contributing to \(A_\beta(k,a)\) lifts \textbf{uniquely} to \[
+ w_{t+1}=A w_t+v_t,\qquad w_m-w_0=N\kappa,\qquad
+ \kappa=J(L^m-I)a_0,\qquad |v_t|_*\le J_q ,
+\] where \(|x|_*=\max(|x_1|,|x_2|/\sqrt2)\). This is the full-character orthogonality calculation of §1 of the winding source: \(b_0=(\sum_t A^{m-1-t}v_t+(A^m-I)w_0)/N\) equals \(\kappa\) modulo \((A^m-I)\mathbb Z^2\); the lift is changed by the unique \(N\mathbb Z^2\) vector enforcing the equality, since \(A^m-I\) is nonsingular over \(\mathbb R\). More explicitly, with \(Y=Nz\in\operatorname{Fix}S^m\) and \(k_{\rm ret}=(S^m-I)Y\in\mathbb Z^2\), the twist-dependent closing Weyl contributes \(e(k_{\rm ret}\cdot w_0/N)\), while the internal jumps contribute \(e((\sum_t A^{m-1-t}v_t)\cdot z)\); together these are \(e(N b_0\cdot z)\). The supplementary observable index \(k_{\rm mark}=k\) is distinct from \(k_{\rm ret}\). For physical \(k\ne0\) transport its integer guiding Weyl to the translated characteristic chart. It changes by a scalar that cancels on End; its adjoint is an additional diagonal unimodular factor at the original terminal, independent of the twist in that chart. It changes no jump, Fourier constraint or finite representative sign.
+
+To avoid moving the original terminal, set \(c_t=NJ(a_t-L^ta_0)-d_t(a)\in\mathbb Z^2\) and \(\ell_t=w_t+c_t\). Then \(c_t\equiv-d_t(a)\pmod N\), \(c_m-c_0=-N\kappa\), and \[
+ \ell_m=\ell_0,\qquad
+ \ell_{t+1}=A\ell_t+v_t+E_{t+1}-AE_t,\qquad
+ E_t=NJa_t-d_t(a).
+\] Here \(|E_{t+1}-AE_t|_*<4\); the stable-forward/unstable-backward geometric series for this periodic linear recurrence gives \(|\ell_t|_*\le(\lambda+1)(J_q+4)/(\lambda-1)<R_q\). In particular the \emph{physical} finite Weyl label is congruent to \(d_t(a)+\ell_t\), not to \(\ell_t\) itself. The original modular endpoint sign is unchanged in the finite product.
+
+For one retained interval let \(b_t\) denote the given reference at actual date \(t\), and \(r_t=NJb_t\pmod N\); then \(r_{t+1}=Ar_t\). The selected \(a\)'s satisfy \(d_\infty(L^t a,b_t)\le\tau\) at every retained site. Their labels therefore all lie in the same genuine finite hard aperture \(r_t+G\) used by TRACE-1613, \[
+ G=\{h\in\mathbb Z^2:\max(|h_1-h_2/\sqrt2|,|h_1+h_2/\sqrt2|)\le2048\tau N\}.
+\] Indeed its norm is at most \(2|\cdot|_*\); hence a representative of the label minus \(r_t\) has this norm at most \(2R_q+2N\tau+2<2048\tau N\). Insert the actual finite coordinate projections \(P_{r_t}\) at all retained sites of all \(q\) intervals, identically in every twist. They remove \textbf{no} monomial belonging to any selected Fourier coefficient after the common cutoff, and add none. There is no multiplication of a per-direction error by \(|D_m|\). No assertion that the full cut trace is approximately its projected trace is used.
+
+\subsection{4. Why the actual pinned contraction, not a surrogate, controls the twist}\label{bgs-trace-1701-why-the-actual-pinned-contraction-not-a-surrogate-controls-the-twist}
+
+The finite untwisted-chart step at date \(t\), in the physical propagation order, multiplies a term of total raw innovation \(v_t\) by \(e(v_t\cdot s_t)\), with \(s_t=S^{m-1-t}z\) for the genuine full characteristic \(z\); thus \(s_{t-1}=Ss_t\). In one retained moving aperture use the same finite pinned Weyl basis, labeling its coordinates by \(r_t+p,\ p\in G\) modulo \(N\); fix integer representatives of \(r_t\). For endpoints \(r_t+p,r_{t+1}+p'\), the cut innovation must equal \[
+ v_t=p'-Ap \quad\text{as an integer, not just modulo } N .
+\] The congruence holds since the centers track exactly, and the difference has infinity norm \(<N\) by the fixed aperture \(2048\tau N\), the fixed norm of \(A\), and (3). Thus \emph{all} terms of this entry have the same twist multiplier. The finite alias signs of the ordinary Weyls are identical in the twisted and pinned chart, and were never deleted. Consequently the twisted cut matrix entry equals \[
+ e(p'\cdot s_t)\;K^{\rm cut,pin}_t(p',p)\; e(-p\cdot s_{t-1}).
+ \tag{4}
+\] The diagonal endpoint unitaries telescope throughout the compressed contiguous block. This is exact only on the indicated aperture and after net-jump truncation; it is not a global identification of a fractional-twist step with a pinned step. The remaining matrix is precisely a compression of the fixed \(Q=\operatorname{Ad} U_N\) from TRACE-1613, not an operator obtained by translating the physical potential, and its center stays nonzero at every date. No holonomy anchor has been independently translated, randomized or replaced.
+
+By TRACE-1613 (8), the corresponding length-\(h\) \textbf{uncut} pinned compression has norm at most \(2^{-\lfloor h/T_N\rfloor}\). The norm of its difference from its cut compression is at most \(h\delta_q(1+\delta_q)^h\). For the chosen disjoint blocks \(h\ge H/3\), (1),(3) imply that the norm per block is at most \(2(2N)^{-M_D}\) for all large \(N\), uniformly in \(q\). In the product for the projected scalar trace everything outside these blocks, including the original Weyl terminal, has norm at most \(1+\delta_q\) per step (the terminal has norm one). Taking the ordinary End trace gives \[
+ \|F_{\mathrm{proj},q}\|_\infty
+ \le N^2(1+\delta_q)^m [2(2N)^{-M_D}]^q .
+ \tag{5}
+\] There is no scalar subtraction hidden in (5): the moving-compression theorem is for the \emph{entire} one-copy space at nonzero congruence center, including when some of its individual apertures contain the identity coordinate.
+
+\subsection{5. Signed inclusion--exclusion with the growing cutoff cost}\label{bgs-trace-1701-signed-inclusionexclusion-with-the-growing-cutoff-cost}
+
+For any mask \(M\) on \(D_m\) and function \(G\) on its character group, the shifted Fourier pairing satisfies \[
+ \left|\sum_a M(a)\widehat G(a)\chi_0(a)\right|
+ \le \|M\|_{\mathcal A(D_m)}\|G\|_\infty
+\] by Fourier inversion and the triangle inequality \emph{after} convolution. For a prescribed \(q\)-intersection, take \(M\) to be the product of entrance indicators. Its norm is \(\le(Cm^{10})^q\le N^{11q}\) eventually. The cut and projected cut traces have identical Fourier coefficients on \(\operatorname{supp}M\), by §3; hence the intersection contribution is at most \[
+ N^{11q}\Big\{ N^2(1+\delta_q)^m[2(2N)^{-M_D}]^q+
+                         N^2m\delta_q(1+\delta_q)^m\Big\}.
+ \tag{6}
+\] There are at most \((mN^2)^q\le N^{4q}\) possible choices of starts and templates, overcounting harmlessly. Infeasible intersections are exactly empty. The geometric series of (6) after these factors is \(O_D(N^{-D})\); this includes the cutoff error, whose \(q\)-dependent decay in (3) is essential. Finite ordinary inclusion--exclusion therefore proves the uniform claim on the once-counted entrance union regardless of how many compatible events one direction has. The at most \(N^2\) remaining fully shadowed exact congruence directions are individually \(O(N^{-D-3})\) by the same single-block comparison with \(q=1\) (for just one Fourier coefficient, no mask norm is needed). This proves (2). In the canonically weighted sum the error from this chosen signed library is \(O_D(N^{-D-1})\) with bounded tent weights; if desired \(D\) may be increased.
+
+\subsection{6. Exponentially many actual dense directions lie in the selector}\label{bgs-trace-1701-exponentially-many-actual-dense-directions-lie-in-the-selector}
+
+\textbf{Theorem 2.} On canonical \(m\)'s divisible by 5, (1) contains \(\exp(c m)\) distinct \(a\)'s whose longest cyclic bare \emph{zero-digit} run is bounded by an absolute constant, uniformly as \(N\to\infty\). This is a count showing genuine scope; it is \textbf{not} a claim that the signed contribution of the constructed subfamily can be removed separately.
+
+Indeed \(b=(1/41,0)\in X_N\) has orbit period dividing 5 since \(L^5=I\bmod41\), and \(d_\infty(L^t b,0)\ge1/41\). Fix a sufficiently large integer \(R\) independent of \(N\). Choose \(R\)-separated dates in \([H+2R,m-2R]\) spaced by \(R\), keeping their cyclic translates \(R\)-separated. Assign independent bits \(f_s\in\{0,1\}\) there, zero elsewhere, extending \(m\)-periodically. With \(v=(1,0)\), and the real stable/unstable projections \(P_s,P_u\) of \(L\), put \[
+ y_t=\sum_{j<t} L^{t-1-j}P_s v\,f_j-
+          \sum_{j\ge t} L^{t-1-j}P_u v\,f_j .
+\] Both series converge; \(y_{t+1}=Ly_t+f_t v\) and \(y\) is \(m\)-periodic. Thus \(a=b+y_0\bmod\mathbb Z^2\) belongs to \(D_m\); \(L^t a=L^t b+y_t\) on the torus. By fixed geometric tails, at any site of circular distance \(d\) from all candidate pulse dates, \(\|y_t\|_\infty\le C\lambda^{-d+1}\). Thus every bit pattern shadows \(b\) through \(0,\ldots,H\) for \(R\) large. Every interval of \(2R\) sites contains a site at least \(R/3-O(1)\) from all candidate pulses (the candidate centers are \(R\)-separated); there \(d_\infty(L^t a,0)\ge1/82\). A zero digit run has centered bare lifts propagating by \(L\) without wraps, with both endpoints in the centered unit square. Two-ended hyperbolicity forces every site a fixed \(r_0\) from both ends of that run to have norm \(<1/100\). Hence no run can exceed \(2R+2r_0+O(1)\). Distinct bit patterns differ at a candidate \(s\); at \(s+1\) their state difference is \(\pm P_s v + O(\lambda^{-R+1})\), where \(P_s v=(1/2,1/(2\sqrt2))\) is a fixed distance from the lattice. (The contributions of periodic copies of the distinguished pulse are included in the tail.) Thus the patterns give distinct actual directions. Their number is \(2^{\lfloor(m-H-O(R))/R\rfloor}=\exp(\Omega(m))\).
+
+\subsection{7. Shorter actual shadow clock}\label{bgs-trace-1701-shorter-actual-shadow-clock}
+
+By TRACE-1700, the actual nonzero congruence-track block norm is already at most one half in \(T_N^*=\lceil C(\log N)^2\rceil\) steps. Replace \(T_N\) by \(T_N^*\) everywhere in (1)--(6). The overlap trim stays \(O(\log N)\), the retained block is \(\ge H/3\), and \(q\log N/N=O(1/T_N^*)\). Therefore the once-counted signed removal holds with \(H=O_D((\log N)^3)\). This is an enlarged selector, not deletion of its full complement.
+
+\subsection{8. Quantitative size of the full selector (all clocks, unweighted)}\label{bgs-trace-1701-quantitative-size-of-the-full-selector-all-clocks-unweighted}
+
+Uniformly in all canonical \(m\), including those not divisible by 5, \[
+ c |D_m|\lambda^{-H}\ \le\ |{\cal S}_{N,m}|\ \le\
+                 C m N^2 |D_m|\lambda^{-H}.
+\] In particular its relative density tends to zero, but its exponential-in-\(m\) growth rate is the full \(\log\lambda\). This is only a count, not the proof of (2) or a comparable bound on a signed subfamily.
+
+To prove the mesh statement explicitly, for \(m=2t\) write \(L^m-I=L^t(L^t-L^{-t})=c_tL^t(L-L^{-1})\), where \(c_t=(\lambda^t-\lambda^{-t})/(\lambda-\lambda^{-1})\) is an integer by the trace-six recurrence. For odd \(m=2t+1\), \(L^m-I=L^t(L-I)\sum_{j=-t}^t L^j=d_t L^t(L-I)\); \(d_t=1+\sum_{j=1}^t(\lambda^j+\lambda^{-j})\in\mathbb Z\) because \(L^j+L^{-j}=(\lambda^j+\lambda^{-j})I\). Both \(q=c_t,d_t\) in the applicable parity satisfy \(q\asymp\lambda^{m/2}\) (for canonical large \(m\)). Thus \(D_m\) contains the entire \(q^{-1}\mathbb Z^2/\mathbb Z^2\) mesh, of bounded index since \(|D_m|=\lambda^m+\lambda^{-m}-2\asymp q^2\). Coordinates centered at a template form the intersection of \([-\rho,\rho]^2\) with the inverse \(L^H\)-image of the same square. In the fixed stable/unstable eigenframe the stable extent is of order \(\rho\) and unstable extent is of order \(\rho\lambda^{-H}\): an inscribed rectangle of these sizes follows from norm equivalence, and containing bounds follow from the first/last coordinates in that frame. Its area is \(\asymp\lambda^{-H}\); it is convex with bounded perimeter and a bounded number of sides. On each mesh coset the count differs from \(q^2\) times area by \(O(q+1)\), uniformly after translation, by tiling and bounding the area of squares within \(O(q^{-1})\) of those sides. Since \(H=o(m)\), the error is negligible relative to \(q^2\lambda^{-H}\). For each start perform the permutation \(a\mapsto L^j a\) before the estimate; it is not necessary to bound the perimeter of a pulled-back long start mask. Use one fixed nonzero reference for the lower bound and at most \(mN^2\) certificates for the upper bound.
+
+\endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Arbitrary rational-conductor shadow templates: signed full and dense-sector deletion}\label{bgs-trace-1702-arbitrary-rational-conductor-shadow-templates-signed-full-and-dense-sector-deletion}
+
+\textbf{Registry:} BGS-TRACE-1702.
+
+\textbf{Scoped analytic result, 27 December 2026.} This is an extension of the direct winding shadow theorem in \href{native_signed_cyclic_torsion_shadow_track_union.md}{TRACE-1701}. In addition to main's winding Fourier calculus, it uses the separately proved real-center, all-traceless-moving-aperture norm bound (III), §5 of the \href{native_real_moving_aperture_excursion_loss.md}{TRACE-1700}. That result is derived for the literal pinned one-copy adjoint from the cited TRACE-1613,1317,1551,1426,522 inputs. It is an explicit additional proof dependency, not an assertion that the stated theorem (8) of TRACE-1613 itself covers arbitrary real centers or this stronger rate. No PR-508 higher-corrected input enters this result.
+
+\subsection{1. Statement}\label{bgs-trace-1702-statement}
+
+Adopt the exact finite pin, all-Bloch winding coefficients \(A_\beta(k,a)\), bare \(L\), and physical \(D_m=\operatorname{Fix}L^m\) of the direct theorem. Keep \(N=41^n\), \(\tau=10^{-80}\), \(5N/4\le m\le7N/4\), \(\rho=1/100\). Denote by \({\cal R}_Q\) all nonzero torus points of \emph{additive order} at most \(Q\), whether or not they are compatible with \(m\). For any prescribed \(D>0\), there is \(\sigma_D>0\) such that, if \(H=o(m)\) is integer and \(Q\ge2\) obeys \[
+             L_Q:=\log(2N(Q+1))\ \le\
+                     \sigma_D\,H/\log^2(2N),
+ \tag{1}
+\] then the once-counted signed total over \[
+ {\cal S}_{Q,H}=\{a\in D_m:\exists j\in\mathbb Z/m,\ b\in{\cal R}_Q:
+        d_\infty(L^{j+s}a,L^s b)\le\rho,\ 0\le s\le H\}
+\] satisfies \[
+ \sup_{k,\chi_0}\left|\sum_{a\in{\cal S}_{Q,H}}
+                               A_\beta(k,a)\chi_0(a)\right|=O_D(N^{-D}).
+ \tag{2}
+\] The bound holds also on \({\cal S}_{Q,H}\setminus{\cal B}_0\), with \({\cal B}_0\) the main exact zero-wrap-digit union of length \(B_0=\lceil C_D'\log(2N)\rceil\) for a sufficiently large chosen constant \(C_D'\). That conclusion requires the signed double-union argument of §5 below, \textbf{not} monotonicity of a signed sum. No informative-date predicate is imposed in either assertion. Every fixed polynomial conductor \(Q\le N^C\) is permitted at \(H=O_{C,D}(\log^3(2N))\) chosen large enough. At \(H=\lfloor N^\alpha\rfloor\), \(0<\alpha<1\), \(\log Q\) can be of order \(N^\alpha/\log^2(2N)\). At \(k=0,\chi_0=1\) this is an actual pinned winding-family deletion, including all rooted repeats, not a phase-averaged statistic.
+
+\subsection{2. Real-coordinate gauge and genuine scalar line}\label{bgs-trace-1702-real-coordinate-gauge-and-genuine-scalar-line}
+
+Here the offset polygon is the real set \(G=\{p\in\mathbb R^2:|p_1\pm p_2/\sqrt2|\le2048\tau N\}\), not merely its integer points. In the orientation of \href{native_signed_cyclic_torsion_shadow_track_union.md}{TRACE-1701}, let \(r_t\) be real representatives of \(NJ L^t b\bmod N\mathbb Z^2\); \(r_{t+1}-Ar_t\in N\mathbb Z^2\). At each retained ordinary Weyl residue choose the unique real offset \(p\in G\) for which \(r_t+p\) is an integer representative. Its fractional part may vary with \(t\), and \(p\) itself is NOT a finite Weyl label. Between two such sites \(p'-Ap\) is an integer because \(r_{t+1}-Ar_t\in N\mathbb Z^2\). It is congruent modulo \(N\) to the raw innovation; the strict aperture and raw-jump margins give exact equality. All finite midpoint alias signs are in the same integer-coordinate matrix on both sides. The actual twist multiplier equals \(e(p'\cdot s_t)e(-p\cdot s_{t-1})\), \(s_t=S^{m-1-t}z,\ s_{t-1}=Ss_t\); hence these diagonal gauges telescope on a retained interval. No fractional physical Weyl is inserted, and the original physical terminal mark is not moved. The affine carrier estimate \(d_t(a)+\ell_t\) from the primary proof puts all selected monomials inside the same finite moving apertures whether \(NJb_t\) is integral or not.
+
+The companion input, in this notation, is \[
+\begin{gathered}\mathcal T_h(r)
+    =s_h(r)P_{\rm sc}+E_h(r),\\
+ s_h(r)=\prod_{t=0}^h{\bf1}_{\,0\in r_t+G\bmod N},\\
+ \|E_h(r)\|\le C e^{-c h/\log^2(2N)},\\
+ E_h=P_{\rm sc}^\perp E_hP_{\rm sc}^\perp.\end{gathered}
+ \tag{3}
+\] Here \(P_{\rm sc}\) is the true scalar \(I\) Weyl coordinate, \(Q=\operatorname{Ad} U_N\) inside \(\mathcal T_h\) is pinned, and (3) is uniform for all real initial centers. The diagonal gauges preserve this splitting. In particular for the selected nonzero rational templates, the scalar in any retained block of \(h\ge H/3\) actually vanishes: if its apertures all contained zero, every center \(L^t b\) there would be within \(C_G\tau\) of zero. Since \(8C_G\tau<1\), real centered lifts would propagate without wraps, forcing midpoint distance \(O(\tau\lambda^{-h/2})<1/Q\) by (1). A nonzero point of order at most \(Q\) cannot be so close to zero. The same argument with \(\rho\) shows \(0\notin{\cal S}_{Q,H}\) for all large \(N\).
+
+There is also a robust traceless formulation. Every ordinary cut adjoint step preserves \(I\) and its traceless orthogonal complement \emph{exactly}: an elementary raw commutator jump starting at, or ending at, a zero residue has zero sine factor, and the restricted net-jump expansion retains the identity's constant path. The endpoint Weyl conjugations fix the scalar. All hard projections are diagonal. The projected cut trace's scalar contribution is therefore a number in \(\{0,1\}\) independent of twist; it can be subtracted before testing any mask supported away from \(a=0\). This removes any need to treat that number as a decaying amplitude. Consequently the theorem may also allow \(b=0\) among the references if the output sum explicitly excludes \(a=0\); indicator subtraction of the origin costs Wiener norm one, and the exact all-calendar origin is not added among the exceptions. No superpolynomial claim about the nonnegligible \(a=0\) coefficient is made.
+
+\subsection{3. Mask geometry and large-conductor exact selection}\label{bgs-trace-1702-mask-geometry-and-large-conductor-exact-selection}
+
+The set \({\cal R}_Q\) is \(L\)-invariant, has cardinality at most \((Q+1)^3\), and distinct points are separated by \(Q^{-2}\) in max torus norm (their common denominator is at most the product of their two orders). A fixed reference of order \(d\le Q\) can be handled on the ambient grid of denominator \(d|D_m|\). Its logarithm is \(O(m+\log Q)=O(m)\). There is \textbf{no} need to take the product or lcm of all template denominators: bound each indicator's Wiener norm separately then multiply on the common physical group \(D_m\). The unwrapped endpoint square tests and one previous date noncloseness give \(Cm^{10}\) per entrance as in the direct proof. A successful overlap of \(u_Q=C_2\lceil\log(2Q)\rceil\) dates forces two references equal, by two-ended contraction below their \(Q^{-2}\) separation. Distinct entrances are therefore cyclically spaced by at least \(H-u_Q\), and \((u_Q+\log N)/H=o(1)\). After deterministic trimming at both ends choose disjoint ordinary intervals of length \(h_i\ge H/3\) avoiding the physical terminal. Exactly as in the primary proof, all fully shadowed no-entrance exceptions are contained in and, for the nonzero library, equal to \(D_m\cap{\cal R}_Q\). A nonclosing reference cannot cause an additional exception: the pair of torus points is finite-periodic, so indefinite past closeness implies closeness at all dates and equality by expansivity.
+
+\subsection{4. Signed full union: simultaneous trace and all-q errors}\label{bgs-trace-1702-signed-full-union-simultaneous-trace-and-all-q-errors}
+
+For a nonempty \(q\)-entrance intersection use the common per-date net-jump cutoff \[
+ J_q=\left\lceil240\tau N+10K(q+1)L_Q\right\rceil,\quad
+ K=100(D+20),\quad
+ \delta_q\le e^{-12\tau N}e^{-K(q+1)L_Q}.
+\] The spacing \(q\le m/(H-u_Q)\) ensures \((q+1)L_Q/N=o(1)\) uniformly by (1) (including \(q=1\)), hence \(J_q\le241\tau N\) eventually irrespective of the severe \(\tau\)-dependent onset. Therefore every selected Fourier monomial survives the common hard projections, and the real-center gauge plus (3) gives a norm bound for each cut block \[
+            C e^{-c H/(3\log^2(2N))}
+                        + H\delta_q(1+\delta_q)^H
+                \ \le\ 2e^{-K L_Q}
+ \tag{4}
+\] after choosing \(\sigma_D\) sufficiently small; harmless fixed prefactors are absorbed by the available margin. The full projected sup norm is at most \(N^2(1+\delta_q)^m [2 e^{-K L_Q}]^q\), whereas the \emph{unprojected} truncation error is at most \(N^2m\delta_q(1+\delta_q)^m\). For each assigned intersection the unprojected cut and projected cut have identical Fourier coefficients on its support; convolution of the twist function with the Fourier mask at \(\chi_0\) costs at most \((Cm^{10})^q\). Summing over starts and all references costs additionally \([m(Q+1)^3]^q\). Together these losses are bounded by \(\exp(16q L_Q)\) eventually. Both terms are summable to \(O_D(N^{-D})\), before taking the exact alternating inclusion--exclusion. The \((Q+1)^3\) fully shadowed nonzero exceptions are each charged at a single fixed interval using the same \(q=1\) bound with no mask. This proves (2). The arithmetic sparse-word estimate or an average over all references is unnecessary because the complement-to-scalar rate (3) is uniform. In particular this is stronger than the earlier full-reference range with an extra logarithm and a \((1+\log\log N)^3\) loss.
+
+\subsection{5. Signed sector with no long bare zero run}\label{bgs-trace-1702-signed-sector-with-no-long-bare-zero-run}
+
+Use the exact zero-digit clean-block estimates in §§4--6 of the December 4 winding source and expand the intersection of the new entrance union with the old zero-digit-entrance union. For \(r\ge1\) old entrances the old windows are disjoint, \(r\le m/(B_0+1)\), and their joint Fourier mask and start-count losses are at most \(\exp(15r\log(2N))\). Cut at \[
+ J_{q,r}=\left\lceil240\tau N+
+     10K[(q+1)L_Q+r\log(2N)]\right\rceil,\quad
+ \delta_{q,r}\le e^{-12\tau N-K[(q+1)L_Q+r\log(2N)]}.
+\] If \(r\log(2N)<qL_Q\), then the added margin is \(o(\tau N)\) by the new spacing and (1). Insert only the \(q\) new moving blocks; (4) beats all costs, including the old masks, since their number of logarithmic units is smaller than the new budget \(qL_Q\). If \(r\log(2N)\ge qL_Q\), insert only the old \(r\) zero-deck clean blocks. Because \(r\le2N/B_0\), the added margin is now \(O(KN/C_D')\) and is less than \(N/100-240\tau N\) when the fixed \(C_D'\) is sufficiently large. Thus the original exact clean no-alias argument applies at \(R=2(J_{q,r}+4)\). Subtract its constant scalar term since the mask vanishes at zero. On the true traceless sector one gets \(N^2(1+\delta)^m[(8R)^8\,8^{-B_0/3}]^r\) by the original dyadic estimate, with the old length large enough to retain \(B_0/3\) ordinary edges after the log trimmings. Old-block decay beats all costs in this now dominant \(r\log(2N)\) budget. In both regimes the direct sup-norm cutoff error is paid with all start, template and mask costs using the indicated two-parameter exponent. More explicitly the two regimes give bounds \(O(N^3 e^{-cK(q L_Q+r\log(2N))})\) after all counting, by reducing \(c>0\) and increasing \(C_D'\) if necessary. The double geometric sum converges uniformly. Fully shadowed exceptions again have their single-block bounds, also after further intersection with the old set. Subtract the bounded signed intersection from (2) to get the claimed dense complement. No simultaneous norm product on overlapping \emph{unlike} blocks, and no unsigned subset inference, is used.
+
+\textbf{Coverage and scientific boundary.} The single-cylinder lattice estimate in §8 of TRACE-1701 gives \(|{\cal S}_{Q,H}|\le C m(Q+1)^3 |D_m|\lambda^{-H}\). Under (1), \(\log Q=o(H)\), \(H\gg\log N\), so this is a vanishing fraction despite its full-exponential-in-\(m\) cardinality. A positive unweighted fraction cannot be covered by subexponentially many such \(H\)-windows. This is a geometric limitation on this certificate scheme, not an obstruction to BGS; no full pin bound or proposed variance limit follows.
+
+\endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Arbitrarily moving narrow Weyl masks: uniform traceless escape under the actual pinned one-copy map}\label{bgs-trace-1703-arbitrarily-moving-narrow-weyl-masks-uniform-traceless-escape-under-the-actual-pinned-one-copy-map}
+
+\textbf{Registry:} BGS-TRACE-1703.
+
+\textbf{Scoped analytic result, 27 December 2026.} This is an operator theorem for the ordinary Weyl coefficients of the single literal closed map \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), \(N=41^n\to\infty\). It does not impose an orbit equation, approximate orbit condition, rationality, or smoothness on the chosen centers. It does not sum over alternative tubes. It depends on the genuine holonomy comparisons and all-phase traceless joint gap from the pinned stack; no scalar winding bound is being repackaged.
+
+\subsection{1. Statement}\label{bgs-trace-1703-statement}
+
+Let \(\mathcal Q=\operatorname{Ad} U_N\) on \(\operatorname{End}\mathbb C^N\) with normalized HS inner product, \(\Pi_{\rm sc}\) the orthogonal projection onto \(\mathbb C I\), \(\Pi_\perp=I-\Pi_{\rm sc}\). Write \[
+ T=\begin{pmatrix}3&2\\4&3\end{pmatrix},\quad J(d_1,d_2)=(-d_2,d_1),\quad
+ L=JTJ^{-1}=\begin{pmatrix}3&-4\\-2&3\end{pmatrix},\quad \lambda=3+2\sqrt2.
+\] Use the ordinary Weyl label \(d\in(\mathbb Z/N)^2\); its physical displacement coordinate is \(Jd/N\in\mathbb T^2\). All distances below are torus sup distances. Set \(\rho=1/1000\). For any length \(m\) and dates \(0\le j\le m\), choose \textbf{arbitrary} centers \(a_j\in\mathbb T^2\), and any subsets \(E_j\) of labels satisfying \[
+ d\in E_j\quad\Longrightarrow\quad \operatorname{dist}_\infty(Jd/N,a_j)\le\rho .
+\] They may be empty, irregular, and chosen differently at each step. Let \(P_j\) be the actual orthogonal projection onto the ordinary Weyl basis vectors with labels in \(E_j\). Write \(V_m=P_m\mathcal Q P_{m-1}\cdots P_1\mathcal Q P_0\).
+
+\textbf{Theorem.} There are native constants \(C,c>0\) independent of \(m,n,(a_j),(E_j)\) such that at sufficiently large \(N\), \[
+ \boxed{\begin{gathered} V_m=\sigma_m\Pi_{\rm sc}+D_m^{\rm tr},\\ D_m^{\rm tr}=\Pi_\perp V_m\Pi_\perp,\\
+ \quad \|D_m^{\rm tr}\|_{\rm HS\to HS}\le C e^{-c m/(\log N)^2},\\
+ \sigma_m=\prod_{j=0}^m\mathbf1_{\{0\in E_j\}}.\end{gathered}} \tag{T}
+\] The subspace need not fill any ball. In fact one can take any orthogonal \(P_j\) commuting with \(\Pi_{\rm sc}\) whose range lies in that Weyl-ball span; then replace each indicator by the eigenvalue (zero or one) of \(P_j\) on \(I\). Arbitrary projections mixing the scalar with traceless matrices are not covered.
+
+The native moving parallelogram of TRACE-1613 on an exact track is a proper special case of the aperture condition because its coordinate sup radius divided by \(N\) is at most \(2048\sqrt2\,\tau<\rho\). The theorem controls the norm on every initial traceless vector, not just a finite-energy, incoherent or trace-averaged history. The deterministic constants and onset may deteriorate arbitrarily at other physical kicks. No randomization is used. In particular a zero kick is NOT included.
+
+\subsection{2. Finite propagation versus shadowing: explicit uniform radii}\label{bgs-trace-1703-finite-propagation-versus-shadowing-explicit-uniform-radii}
+
+Use the single-step \textbf{adjoint} Taylor polynomial \(\mathcal Q^{\rm c}\) cut at \(s_N=\lceil64\tau N\rceil\) from TRACE-522, ``One finite aperture works simultaneously through the whole horizon,'' or TRACE-1613 §5. For all sufficiently large \(N\), \(\|\mathcal Q-\mathcal Q^{\rm c}\|\le\varepsilon_N=2^{-s_N}\), \(s_N\le65\tau N\), and a nonzero matrix element between \(d,d'\) requires \(d'-Td=u\bmod N\) for an integral innovation with \(\|u\|_\infty\le9s_N\). Indeed the degree-\(s_N\) convolution of the literal generator with coordinate support at most 9 gives precisely this \textbf{coordinate}, not eigenframe, bound. No assumed probabilistic one-step support is involved.
+
+Since \(\|L\|_{\infty\to\infty}=7\) and \(J\) preserves the sup norm, a nonzero projected cut step forces \[
+ \operatorname{dist}_\infty(a_{j+1},La_j)\le\eta_0:=8\rho+585\tau<0.00801. \tag{1}
+\] If (1) fails on any edge of a contemplated block then \(P_{j+1}\mathcal Q^{\rm c}P_j=0\) and \(\|P_{j+1}\mathcal Q P_j\|\le\varepsilon_N\). The other \emph{true} projected factors are contractions, so the entire true block has norm at most \(\varepsilon_N\). This only uses a one-step Taylor remainder: no factor growing with \(m\), no accumulation over long histories and no additional hypothesis on a nonautonomous center. For the subspace variant, insert the coordinate Weyl balls on either side of the zero cut edge. Neighboring blocks may share projection endpoints because \(P_j^2=P_j\).
+
+Consider a finite block all of whose centers instead satisfy (1). For its edges \(0\le j<b\), take the centered lift \(e_j\in\mathbb R^2\) of \(a_{j+1}-La_j\) with \(\|e_j\|_\infty\le\eta_0\) and extend \(e\) by zero to all integer times. Let \(\pi_s,\pi_u\) be the real stable/unstable projections of \(L\). The bounded solution of \(z_{j+1}=L z_j+e_j\) used here is the explicit finite Green sum \[
+ z_j=\sum_{\ell\ge0} L^\ell\pi_s e_{j-1-\ell}
+       -\sum_{\ell\ge1} L^{-\ell}\pi_u e_{j+\ell-1}. \tag{2}
+\] Cancellation of the shifted sums verifies the recursion, including at the endpoints. There is no requirement that the block close cyclically. Both projectors have sup operator norm \((1+\sqrt2)/2\); the stable norm decays by \(\lambda^{-\ell}\) forwards, the unstable one backwards. Thus the sum of the two kernel norms is at most \[
+ \tfrac{1+\sqrt2}{2}\frac{1+\lambda^{-1}}{1-\lambda^{-1}}
+ =\tfrac{2+\sqrt2}{2}<2.
+\] It follows that \(y_j=a_j-z_j\bmod1\) is an \textbf{exact} \(L\)-orbit on the block and \(\operatorname{dist}(a_j,y_j)\le 2\eta_0\). Every actually retained ordinary Weyl label now lies within sup distance \[
+ \rho+2\eta_0<0.01702<1/50 \tag{3}
+\] of \(y_j\). The exact orbit depends on the given finite block, which is harmless for uniform block contraction. This does \textbf{not} compare the norms of products of nested orthogonal projections; such monotonicity fails in general.
+
+\subsection{3. Fresh cutoff separation is valid for this enlarged real tube}\label{bgs-trace-1703-fresh-cutoff-separation-is-valid-for-this-enlarged-real-tube}
+
+Let \(u(x_1,x_2)=x_1-x_2,\ u_h=h(x_1)-h(x_2)\) in the consistent reflected coordinates of TRACE-1613. A numerical radius check matters because the tube in (3) is wider than that theorem's \(O(\tau)\) aperture. In the native structural convention the near-identity conjugacy \(H\) and its inverse satisfy \(\|H-\mathrm{id}\|_\infty,\|H^{-1}-\mathrm{id}\|_\infty\le100\tau\); see the explicit contraction and inverse argument of \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/archive_continuation/histories/BGS_Histories.tex\#L319}{BGS\_Histories, lines 94 and 319}. Thus either convention for \(h\) gives \(\operatorname{dist}(u,u_h)\le200\tau\). For an independent check of the underlying scale, the native phase-space orbit is a pseudo-orbit of \(S^{-1}=L\) with sup forcing \(<100\tau\) by the explicit step speed in \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/physical_native_sharp_chain_forbidden_itineraries_20261211.md}{sharp chain §1}, and (2) bounds the distance to the unique nearby true orbit.
+
+Choose a fixed smooth real cutoff \(c_{\rm ord}=1\) on the sup ball of radius \(1/50\) and supported inside the ball \(1/40\). Choose smooth real \(0\le b\le1\) vanishing on the sup ball of radius \(1/30\) and equal to one outside the ball \(r_4=1/20\); smooth functions between nested compact sets exist even though sup balls have corners. The cutoff separation is strict: \[
+ 1/40+200\tau<1/30,\qquad
+ 7r_4+r_4=2/5<1 .
+\] The latter ensures consecutive centered lifts in the \(r_4\)-ball have no integer jumps. The earlier coherent cutoff construction depends on smoothness, the explicit positive separation and the fixed no-wrap radius, not on \(1/40\) being \(O(\tau)\). Specifically, the ordinary multiplier at \(u-y_j\) equals identity on \(P_j\) by (3), whereas the product of its symbol with \(b(u_h-y_j)\) vanishes on a fixed neighborhood. The Fourier truncation, fixed Hölder mollification, anti-Wick/Weyl and product argument of \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/native_complete_one_copy_broad_green_mixing_and_canonical_second_trace_renewal.md}{TRACE-1317, cutoff separation, equations (4)--(6)} therefore give \(\|B(y_j)P_j\|=O(N^{-\gamma})\). The uniform direct and transported-square symbol comparisons of TRACE-1613 §2 for \(J_0=C_J\log\log(3N)\) remain valid with these fixed cutoffs: Fourier absolute moments are finite, real translations add phases only, and the extra \(O(\lambda^{J_0})\) frequency factor is still polylogarithmic. A smaller positive \(\gamma\) if needed is harmless. No fractional Weyl conjugation is being manufactured.
+
+\subsection{4. Every viable block, including windows that shadow the origin}\label{bgs-trace-1703-every-viable-block-including-windows-that-shadow-the-origin}
+
+Let \(M=2\lceil A\log N\rceil\), \(A\) fixed large, and partition time into disjoint superwindows of \(3M\) edges plus a remainder. A gap edge in (1) makes its containing block negligible by §2. On any remaining block take the exact orbit \(y_j\) from (2) and normalized traceless initial \(F_0\) in its actual first mask. With \(F_{j+1}=P_{j+1}\mathcal QF_j,\ g_j=\mathcal QF_j-F_{j+1}\), all \(F_j\) are traceless and \(\delta=\sum\|g_j\|_2^2=1-\|F_{3M}\|_2^2\). All norms called 2 here are the normalized HS norm. Applying the geometrically weighted first exit argument to the exact comparison \(y_j\), and measuring the loss \(g_j\) of the \textbf{original chosen masks}, gives for \(D_j=\sum_{\ell\in\{(7,0),(0,1),(1,0)\}}\|(R_\ell-e(\ell\cdot y_j))F_j\|_2^2,\ \eta=\lambda^{-2J_0}+N^{-\gamma}\), \[
+ D_t\le C(\eta+\delta),\qquad
+ \sum_{J_0\le t\le3M-J_0}D_t\le C(3M\eta+\delta). \tag{4}
+\] Briefly, for \(v=u_h-y_t\) the first exit of \(L^s v\) from the \(r_4\)-ball at absolute lag \(k\) forces \(|e(\ell v)-1|^2\le C\lambda^{-2k}\) by the small block \(|s|\le k-1\); no exit gives \(C\lambda^{-2J_0}\). This yields a positive-symbol bound with weights \(\lambda^{-2|s|}b(L^sv)^2\). True holonomy \(R_\ell=\operatorname{Ad}W_\ell(0)\) is unitary, so its squared phased defect is the quantization of \(2-2\mathrm{Re}\,e(\ell\cdot v)\) up to the source norm error. The telescoping error at signed lag \(s\) costs at most \(|s|\sum_{\rm between}\|g_j\|^2\). Both \(\sum_s|s|\lambda^{-2|s|}\) and \(\sum_s s^2\lambda^{-2|s|}\) are finite. This proves (4) without changes to the given masks; see moving-aperture-excursion.md for full details.
+
+If the middle \(M\) dates include an informative \(t\), \(\operatorname{dist}(y_t,0)\ge\epsilon_0\) with a fixed sufficiently small \(\epsilon_0\) (e.g.~\(1/100\)), a complete \(M\)-edge window centered there fits inside the superwindow. The padded-date norm proof applies to the actual masks: (4), absolute-value removal of scalar phases, polar trace test at \(e_1,e_2\), and the all-phase joint gap yield squared-norm loss at least \(c/\log N\). No equality between the real shadow aperture and the original mask was used. In particular this still works for the enlarged aperture in §3: an informative date need not exclude the scalar from that individual mask, but the \emph{padded-window} proof is what is invoked.
+
+Otherwise the middle \(M\) dates all lie in the \(\epsilon_0\)-ball. Exact linear evolution there has no wrap, and on its inner half \(\operatorname{dist}(y_j,0)\le C\lambda^{-\lfloor M/4\rfloor+2}\) (stable/unstable bounds from the ends, with harmless integer rounding). On this inner half the genuine unphased defects at \((7,0),(0,1)\) are bounded in squared norm by \(2D_j+C\lambda^{-M/2+O(1)}\). Choose a smooth temporal cutoff supported strictly inside that inner half, one on an interval of at least \(M/10\) dates, with adjacent differences \(O(1/M)\). Apply the native phase-uniform joint gap of \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md}{TRACE-1551, §1} directly to the time Fourier transform of the tapered \textbf{traceless \(F_j\)}. Transport costs \(O(\delta)\) in squared sum, and the taper variation \(O(1/M)\). Parseval and (4) give \[
+ M^{-1}\sum_{j\in{\rm plateau}}\|F_j\|_2^2
+  \le C(\log N)^2\big(\eta+\lambda^{-M/2+O(1)}+\delta/M+M^{-2}\big). \tag{5}
+\] If the terminal norm exceeds \(1/2\), the left side has a uniform positive lower bound. Choose \(J_0\) large enough for \((\log N)^2\eta=o(1)\), then \(A\) large to suppress \(M^{-2}(\log N)^2\), then \(c_0\) small. Equation (5) contradicts \(\delta<c_0/\log N\). If the terminal norm is \(\le1/2\), the loss is already at least \(3/4\). Thus every superwindow has traceless operator norm at most \(\sqrt{1-c_0/\log N}\), including the bad-edge case for all large \(N\). Multiplying over \(\lfloor m/(3M)\rfloor\) blocks and the remaining contractions proves the traceless part of (T), uniformly even if no complete block fits.
+
+Finally scalar and traceless subspaces reduce \(\mathcal Q\) and the given projections, \(\mathcal Q I=I\), and \(P_j I=\mathbf1_{0\in E_j}I\). Hence the scalar coefficient is exactly the product in (T). Arbitrary centers can follow the scalar indefinitely; unlike an \emph{exact} nonzero \(Nq\)-torsion orbit, there is no denominator-based extinction claim for arbitrary schedules. A kick-free map would preserve many single Weyls on exact moving tracks, so the native joint gap and nonzero holonomy traces are indispensable.
+
+\textbf{Consequences and non-consequences.} Arbitrary holes inside the chosen subspaces and postselection of a single schedule are covered uniformly, even though smaller intermediate projections can increase survival in general; it is the direct loss argument that permits them. The elapsed time until a definite constant contraction is \(O((\log N)^2)\) for traceless inputs. No operator estimate for the \emph{union} of many alternatives is asserted: coherent histories can interfere when their measurements are not performed. No bound on \(\operatorname{Tr}U_N^m\), closed Planck pair mass, circular DLR residual, or canonical \(8/3\) follows. This is not a two-copy/high-sector concentration statement. The enlargement to displacement radius \(1/1000\) refers to a sup ball, not a phase-space position ball.
+
+\textbf{Suggested formal kernels:} interval Green recursion by finite telescoping of positive and negative geometric series; \(8/1000+585\cdot10^{-80}<801/100000\), \(1/1000+2(801/100000)<1/50\), \(1/40+200\cdot10^{-80}<1/30\), \(8/20<1\), and \((2+\sqrt2)/2<2\). These guards do not constitute full verification of the native joint gap or coherent quantization.
+
+\subsection{Recorded trajectories: an adaptive finite outcome bound}\label{bgs-trace-1703-recorded-trajectories-an-adaptive-finite-outcome-bound}
+
+For a normalized traceless Hilbert--Schmidt initial state, actually measure an orthogonal partition of ordinary Weyl labels into sets of sup diameter at most \(1/1000\) at each date (allow the next partition to depend on previous recorded outcomes). Each recorded history is one prescribed sequence of the actual orthogonal masks above, so its probability is the squared norm of that unnormalized branch: at most \(C^2e^{-2cm/(\log N)^2}\). Pythagoras sums conditional branch probabilities to one even with adaptive choices. Therefore the recorded outcome min-entropy is at least \(2cm/(\log N)^2-2\log C\) and at least \(C^{-2}e^{2cm/(\log N)^2}\) recorded histories are needed. This is about genuinely measured/orthogonal alternatives; it does not bound an unmeasured coherent sum, or establish randomness of the pinned spectrum.
+
+\endgroup

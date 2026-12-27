@@ -1,6 +1,6 @@
 """Finite/recomputable controls for the purely neutral actual-matrix bound and four seed interpolation."""
 if not __debug__:
-    raise RuntimeError("Verification requires assertions")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as F
 from decimal import Decimal as D
 from itertools import product

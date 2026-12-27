@@ -586,3 +586,9 @@ import Bgs.CircularDensitySelectionFinite
 import Bgs.CircularGreenPhaseFinite
 import Bgs.GreenHankelCertificate
 import Bgs.NativeGreenSurvivalFinite
+
+import Bgs.MovingApertureExcursionFinite
+
+import Bgs.ShadowTrack
+
+import Bgs.ArbitraryWeylTubeFiniteRoot

@@ -1,6 +1,6 @@
 """Finite dense matrix controls for the simultaneous balanced-degree Lie frame (not proofs)."""
 if not __debug__:
-    raise RuntimeError("Verification requires assertions")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from itertools import product, permutations, combinations
 import numpy as np
 from math import factorial

@@ -1,5 +1,11 @@
 # Theorem families and their limits
 
+[TRACE-1702](fixed-map/native_rational_conductor_shadow_signed_dense_sector.md) extends signed shadow deletion to a stretched-exponential rational conductor and the actual no-long-blank complement; [TRACE-1703](fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md) gives uniform all-center arbitrary narrow Weyl-mask traceless escape.
+
+
+[TRACE-1700](fixed-map/native_real_moving_aperture_excursion_loss.md) and [TRACE-1701](fixed-map/native_signed_cyclic_torsion_shadow_track_union.md) give a logarithm-squared moving-cap block and exact selected signed nonzero shadow-track cancellation, with full scope boundaries. Neither is a full local-law proof.
+
+
 TRACE-546–550 give exact modular analytic-score fourth mixing and a polylogarithmic horizon by wrapped irrational strip transport, also for the genuine native compatible ensemble in its different kick regime.
 
 TRACE-545 proves uniform dressed short-power flatness and stability under arbitrary weak supported defects of the original kick.
@@ -1065,7 +1071,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1655 registered claims: 1574 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1659 registered claims: 1578 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1238,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1545 claims)
+### TRACE family (1549 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2781,5 +2787,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1611` | **PROVED** | Sharp finite native neutral one-step deficit and primary-axis observations |
 | `BGS-TRACE-1612` | **PROVED** | Positive physical dark-cluster monitored escape and short-Palm selection |
 | `BGS-TRACE-1613` | **PROVED** | Uniform true Heisenberg conditional energy at every individual native deck |
+| `BGS-TRACE-1700` | **PROVED** | Geometrically weighted first exit and uniform real-center traceless Weyl-aperture decay |
+| `BGS-TRACE-1701` | **PROVED** | Full signed cyclic nonzero congruence-shadow-track deletion in the literal pinned winding return |
+| `BGS-TRACE-1702` | **PROVED** | Literal signed rational-conductor shadow union and dense-sector subtraction |
+| `BGS-TRACE-1703` | **PROVED** | Arbitrary narrow moving Weyl masks and uniform literal traceless escape |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

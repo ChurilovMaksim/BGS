@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Finite normalized-matrix sanity checks; all clustered fixtures are NONNATIVE. Actual large-n statements are analytic and conditional."""
 if not __debug__:
-    raise RuntimeError("Verification requires assertions")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import numpy as np
 from scipy.linalg import null_space
 from numpy.linalg import eigvals,eigvalsh,norm,matrix_power

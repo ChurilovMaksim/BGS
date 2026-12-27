@@ -1,6 +1,6 @@
 """Finite exact-geometry + floating point controls. Scientific claims in the proof, not inferred from examples."""
 if not __debug__:
-    raise RuntimeError("Verification requires assertions")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from itertools import product
 from random import Random
 from math import sin,pi,log

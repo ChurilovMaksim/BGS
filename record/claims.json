@@ -1,6 +1,6 @@
 {
   "schema": "bgs-claims-v1",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "status_authority": "record/claims.json",
   "id_policy": {
     "format": "BGS-<AREA>-<serial>",
@@ -42540,6 +42540,121 @@
       "external_dependencies": [],
       "formalization": [
         "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1700",
+      "title": "Geometrically weighted first exit and uniform real-center traceless Weyl-aperture decay",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_real_moving_aperture_excursion_loss.md",
+      "dependencies": [
+        "BGS-TRACE-1317",
+        "BGS-TRACE-1426",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1613"
+      ],
+      "dependency_scope": "Independent internal analytical review and exact or numerical finite controls; imported native estimates at the precise predecessor head. Lean certifies finite algebra and combinatorics only; not the long-clock analytical result.",
+      "evidence": [
+        "evidence/research/neumann_moving_shadow_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_affine_reindex_exact.py",
+        "computations/verification/verify_neumann_moving_aperture_relift.py"
+      ],
+      "boundary": "Literal fixed-strength actual one-copy adjoint: geometrically weighted padded informative visit loses c/log N. For every real initial center and every true cat-track moving aperture, exact scalar-survival indicator and uniform traceless norm C exp(-cm/log²N), including periods of near-zero shadow. Nonzero Nq torsion loses the scalar after O(log(2Nq)) dates; every returned nonzero real center has no scalar contribution. Integer-track block O(log² N), no iterated-log penalty. No higher tensor gap or pinned scalar statistic inferred.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/MovingApertureExcursionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1701",
+      "title": "Full signed cyclic nonzero congruence-shadow-track deletion in the literal pinned winding return",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_signed_cyclic_torsion_shadow_track_union.md",
+      "dependencies": [
+        "BGS-TRACE-1254",
+        "BGS-TRACE-1317",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1700"
+      ],
+      "dependency_scope": "Independent internal analytical review and exact or numerical finite controls; imported native estimates at the precise predecessor head. Lean certifies finite algebra and combinatorics only; not the long-clock analytical result.",
+      "evidence": [
+        "evidence/research/neumann_moving_shadow_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_shadow_track_union.py"
+      ],
+      "boundary": "Exact signed once-counted union over cyclic starts and nonzero N-torsion bare references, including nonclosing templates, in physical Weyl-marked return fields and at the literal pin. The total-jump cut, exact affine lift and real gauge insert actual pinned moving projections; adaptive inclusion-exclusion pays every intersection without scalar coefficient summation over exponential labels. Shadow length O_D(log^3 N) using TRACE1700. Full exponential entropy log(lambda) at all canonical clocks but vanishing density; exponentially many selected directions have bounded zero-wrap runs. No separate cancellation of arbitrary subfamilies or of the complete remainder, full V or fourth moment.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/ShadowTrack.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1702",
+      "title": "Literal signed rational-conductor shadow union and dense-sector subtraction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_rational_conductor_shadow_signed_dense_sector.md",
+      "dependencies": [
+        "BGS-TRACE-1254",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1700",
+        "BGS-TRACE-1701"
+      ],
+      "dependency_scope": "Independent internal analytical audit of precise predecessor inputs and alternative exact or numerical finite controls. No theorem-level Lean claim; exact-head mandatory checks remain pending.",
+      "evidence": [
+        "evidence/research/neumann_moving_shadow_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_rational_shadow_extension.py",
+        "computations/verification/verify_neumann_shadow_track_union.py"
+      ],
+      "boundary": "Uniform literal marked and pinned signed removal for all rational reference orders Q with log(2N(Q+1))≤sigma_D H/log²(2N), H=o(m), no informative-density assumption and with individual masks on their own ambient grids. Also separately removes the selected sector with no long zero-wrap run by weighted two-family inclusion-exclusion and exact scalar subtraction. Permits log Q of order N^alpha/log²N with H=N^alpha. Vanishing unweighted fraction; no estimate on the complete unshadowed dense sector, pinned V or Haar-2.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/ShadowTrack.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1703",
+      "title": "Arbitrary narrow moving Weyl masks and uniform literal traceless escape",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-1317",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1700"
+      ],
+      "dependency_scope": "Independent internal analytical audit of precise predecessor inputs and alternative exact or numerical finite controls. No theorem-level Lean claim; exact-head mandatory checks remain pending.",
+      "evidence": [
+        "evidence/research/neumann_moving_shadow_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_arbitrary_weyl_tube.py"
+      ],
+      "boundary": "Actual one-copy pinned adjoint at literal tau: arbitrary ordinary Weyl submasks in arbitrary moving physical sup balls of radius .001, or reducing scalar orthogonal subspaces therein, have exact scalar survival and uniform traceless chronological norm C exp(-cm/log²N). Exact raw cutoff forbids large center jumps; explicit linear shadowing of pseudo-orbits enables the true positive-symbol weighted gate. Recorded adaptive narrow partitions have min-entropy lower bound; no sum over unmeasured coherent tubes, high tensor gap, or full BGS result.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/ArbitraryWeylTubeFiniteRoot.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"

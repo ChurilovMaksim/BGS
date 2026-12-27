@@ -2,7 +2,7 @@
 Run OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python BGS_growing_native_exterior_sine_replay.py
 """
 if not __debug__:
-    raise RuntimeError("Verification requires assertions")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from math import prod
 import numpy as np

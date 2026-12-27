@@ -1,5 +1,11 @@
 # Lean 4 formalization
 
+`ArbitraryWeylTubeFiniteRoot` verifies cleared rational radius margins and an affine recurrence kernel in Lean 4.33.1. No theorem-level analytical norm or Sine₂ formalization is claimed.
+
+
+`MovingApertureExcursionFinite` and `ShadowTrack` check the local loss-budget/seam and exact finite unwrapping, gauge and inclusion-exclusion kernels. Compiled individually with Lean 4.33.1. The moving-cap analytical loss and full signed large-clock deletion are not Lean-formalized.
+
+
 NativeGaborAbsolute and NativeReversalCoincidenceGuard check exact entropy, coarea benchmark and reversal arithmetic.
 
 The mesh guards check exact scale and packing arithmetic, not the all-dimensional analytic transfer.

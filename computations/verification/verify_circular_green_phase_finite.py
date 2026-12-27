@@ -2,7 +2,7 @@
 No network/repository writes. These fixtures do not evaluate the true fixed-coupling tower.
 """
 if not __debug__:
-    raise RuntimeError("Verification requires assertions")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 import itertools, math
 import numpy as np
