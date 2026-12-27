@@ -6,8 +6,8 @@
   "coverage": {
     "registry_count": 1589,
     "unique_reviewed_claims": 1589,
-    "complete_scoped_proof_reviews": 1540,
-    "partial_proof_reviews": 4,
+    "complete_scoped_proof_reviews": 1541,
+    "partial_proof_reviews": 3,
     "status_only_reviews": 45,
     "reviewed_registered_states": {
       "proved": 1519,
@@ -17,10 +17,10 @@
       "refuted": 1
     },
     "review_verdict_counts": {
-      "PASS_WITH_REGISTERED_SCOPE": 1539,
+      "PASS_WITH_REGISTERED_SCOPE": 1540,
       "STATUS_ONLY_OPEN_NOT_PROVED": 42,
       "STATUS_ONLY_VERIFICATION_PENDING": 3,
-      "PARTIAL_PROOF_AUDIT": 4,
+      "PARTIAL_PROOF_AUDIT": 3,
       "PASS_REFUTATION_SCOPE": 1
     },
     "changed_direct_source_or_contract_requires_review": {},
@@ -38,31 +38,24 @@
   "partial_claims": [
     {
       "id": "BGS-TRACE-173",
-      "scope": "Fresh directed-rounding Arb checks of both archived extreme intervals and hardened max-rho check; all strict padded bounds survive. Entire 93-interval fresh run remains outstanding; no full CA/Lean promotion.",
+      "scope": "Fresh directed-rounding Arb checks of both archived extreme intervals and hardened max-rho check; all strict padded bounds survive. Entire 93-interval fresh run remains outstanding; no full CA/Lean promotion. Current fresh hardened progress 46/93; no promotion.",
       "audit": "record/audits/legacy_batch96_20261227/trace173-fresh.md",
       "receipt": "record/audits/legacy_batch96_20261227/review_receipt.json",
       "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py"
     },
     {
       "id": "BGS-TRACE-208",
-      "scope": "Actual E0 and V0 matrix and radius SHA identical to archived; E0 full strict contour freshly certified. Remaining seven contour certificates not freshly replayed.",
-      "audit": "record/audits/legacy_batch96_20261227/trace208-fresh.md",
-      "receipt": "record/audits/legacy_batch96_20261227/review_receipt.json",
-      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py"
-    },
-    {
-      "id": "BGS-TRACE-223",
-      "scope": "Rebuilt eight raw matrices; dominant orbit count and radius-1e-7 disc, competing rest block strictly certified. Safe common upper 1.28359524, lower 1.28359503. Other certificates historically supported, not freshly replayed. No loss of growth conclusion.",
-      "audit": "record/audits/legacy_batch96_20261227/trace223-fresh.md",
-      "receipt": "record/audits/legacy_batch96_20261227/review_receipt.json",
-      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py"
+      "scope": "All four actual E0,E2,E4,E6 rest contours freshly rebuilt and certified |z|<1 at p=4; strict F <=.053566. V0,V2,V4,V6 remain partial pending resource-safe complete regeneration; no full fresh certification of TRACE208.",
+      "audit": "record/audits/legacy_batch99_20261227/trace223225-complete.md",
+      "receipt": "record/audits/legacy_batch99_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_batch99_receipts.py"
     },
     {
       "id": "BGS-TRACE-307",
-      "scope": "Fresh exact scalar postprocessing on 1560 archived rows and 1350 pairs and 20 raw consistency samples. Regenerated defining arrays differ in SHA, hence no complete fresh archive equivalence.",
-      "audit": "record/audits/legacy_batch96_20261227/trace307-fresh.md",
-      "receipt": "record/audits/legacy_batch96_20261227/review_receipt.json",
-      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py"
+      "scope": "Fresh complete 1560-row/1350-pair equivalent Galerkin quotient upper <5.144360242190855e-7 and exact invariant Galerkin pole/projector <5.144360243251696e-7. Independent robust upper <5.144585653938547e-7 for old unit witnesses with both projection residuals <=1e-9 and overlap >.153 at old s, under historical scalar residual receipts and standing CA-fp; proves the old cap <5.14476e-7 conditionally on those recorded premises. Old original raw arrays remain missing; historical output values not freshly independently recomputed, so old archive reproduction stays PARTIAL. Distinct from true H4. No dependent claim promoted.",
+      "audit": "record/audits/legacy_batch99_20261227/trace307-robust.md",
+      "receipt": "record/audits/legacy_batch99_20261227/review_receipt.json",
+      "finite_replay": null
     }
   ],
   "status_only_claims": [

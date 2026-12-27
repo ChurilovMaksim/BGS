@@ -35,12 +35,43 @@ It enters each within
 \(\lceil(2\pi-\theta_{\rm up})/\theta\rceil\) steps from any start.
 For the certified increment \(168\arg \xi_{2:1}\) modulo \(2\pi\),
 this gives six successive samples and a cosine margin at least
-\(0.8443062872\). The rest certificate is what transfers this margin
+\(0.8443062870\). The rest certificate is what transfers this margin
 to the level-seven coefficient.
 
 \begin{theorem}[Theorem J, BGS-TRACE-225, proved (computer-assisted)]
 The frozen \(d=7\), \((\pm2,8)\) contribution to \(W'_m/m\) oscillates with growth at least \(1.0184224^m\): for \(m\equiv3\pmod6\) it takes both signs, with modulus at least \(K_j\,1.0184224^m/m\), within every six consecutive members of each class \(j\bmod168\) beyond an explicit start \(M_0(j)\in[297,495]\). This is a subsequence statement.
 \end{theorem}
+\paragraph{Fresh full spectral certification.}
+All sixteen sector families were independently regenerated using the
+original operator definitions and truncations. The 122 non-top
+certificates were re-established using midpoint powers, with actual
+entry-radius bounds and a priori binary64 product errors. If $M_a$
+approximates $Y^a$ with norm error $e_a$, Frobenius bound $f_a$ and
+spectral bound $s_a$, the computed product has error at most
+\[
+ s_a e_b+s_b e_a+e_a e_b+
+ \sqrt{2}\,\gamma_{2D+2} f_a f_b+64D^2 2^{-1022},
+ \qquad \gamma_k=\frac{ku}{1-ku},\quad u=2^{-53}.
+\]
+This follows from the expanded exact product difference and the
+classical complex matrix product error bound. Submultiplicativity
+fills the intermediate power bounds, and a convergent geometric
+Neumann sum yields the contour resolvent. All 58 non-top V blocks
+are certified inside radius $1.247$ and all 64 E blocks inside
+$.45$. Each of the six outer counts is three and each of the
+six radius $10^{-7}$ discs has count one. The conservative phase
+interval $[1.130677114,1.131054119]$ preserves the six-step window.
+
+The common rest radii alone need not preserve the stronger original
+finite thresholds. Individually tightened positive contour margins
+were therefore rederived from the same actual power enclosures.
+With all sixteen freshly computed trace norms, exact rational
+reassembly gives the original 28 $M_0$ and 28 $M_1$ inequalities
+without weakening any printed threshold. This is still only the
+specified frozen level-seven statistic under the original CA-fp
+model and inherited operator bounds, not control of other levels
+or a refutation of the full frozen law.
+
 Line J3 adds the lifted trace formula for \(\rho=(\pm2,16)\) (BGS-TRACE-226), shows that its \(d=7\) part is at most \(1\%\) of the main term for \(m\ge243\) (BGS-TRACE-227), proves the inheritance identity \(W_{ce,e\beta'}=(n_e/e^2)W_{c,\beta'}\) for coprime odd \(c,e\) with \(ce\mid h_m\) (BGS-TRACE-228), the prime-level complete-sum bound (BGS-TRACE-229) and the criterion \(q\mid h_m\iff\operatorname{ord}_q(\lambda)\mid m\) (BGS-TRACE-230); all are proved. Theorem J3 (BGS-TRACE-231) is \emph{conditional}: frozen \(R'\) is false along \(m=3p\) under the open hypotheses \(H^\natural\) (BGS-TRACE-232) and \(H_{\arg}\) (BGS-TRACE-233).
 
 \subsection{Line K: removing \texorpdfstring{$H_{\arg}$}{H\_arg}}
@@ -331,6 +362,41 @@ the registered P plus CA-fp arithmetic model. The isolated stored-core
 functional has a separate coordinate dependence; this is not recovery
 of the missing historical binary witness and does not resolve that
 separate archival question or the canonical BGS statistic.
+
+\paragraph{Stability of the separate core quotient.}
+For a fixed core product $P$, unit right and left witnesses $v,w$
+give the quotient $r=wPv/(wv)$. Let the fresh unit directions be
+$v_f,w_f$, with respective errors in the old directions bounded by
+$a,b$ after independent phase alignment. If both pairs have nonzero
+overlaps and $|wv|>d>0$, then
+\[
+ |r-r_f|\le
+ \frac{b\|Pv_f\|+a\|w_fP\|+ab\|P\|
+       +|r_f|(a+b)}{d}.
+\]
+This follows by subtracting the two numerators, expanding in the
+two direction differences, and using
+$|wv-w_fv_f|\le a+b$. For a rank-one spectral projector $\Pi_A$,
+a unit vector of projection error $e<1$ lies within $2e$ of its
+normalised projected direction; the analogous bound holds for the
+dual row. Thus phase alignment is legitimate for both directions.
+For a window of length $n$, replacing the scalar $s_f$ by $s_o$
+multiplies the product by $(s_f/s_o)^n$ exactly.
+
+Applied to all 1560 original rows, including 1350 coded pairs,
+with fresh certified coordinate witnesses, the equivalent core
+quotient has the interaction upper bound
+$5.144360242190855\cdot10^{-7}$, and the invariant Galerkin projector
+at its exact pole has upper bound $5.144360243251696\cdot10^{-7}$.
+The old witness class with projection errors at most $10^{-9}$
+and overlap greater than $.153$ has the robust bound
+$5.144585653938547\cdot10^{-7}<5.14476\cdot10^{-7}$ at the old
+normalisation. The first two bounds are fresh under the standing
+CA-fp model and operator assumptions; the third retains the
+historical scalar residual receipts as premises. The original arrays
+are missing, so this is not a byte-identical fresh replay or an
+independent remeasurement of those historical scalars. None of the
+three numbers replaces the distinct full true-functional H4 bound.
 
 \paragraph{Conditional background--bad interaction.}
 For a finite ring with homogeneous type-by-type activity envelope, model

@@ -186,3 +186,7 @@ Recommendations:
 8. The margin is noted.
 9. V_4 was re-run.
 10. Times are given in UTC+5.
+
+### Fresh independent E-sector replay (27 December 2026)
+
+All four actual E0,E2,E4,E6 rest contours freshly rebuilt and certified |z|<1 at p=4; strict F <=.053566. V0,V2,V4,V6 remain partial pending resource-safe complete regeneration; no full fresh certification of TRACE208. [Report](../../record/audits/legacy_batch99_20261227/trace223225-complete.md).

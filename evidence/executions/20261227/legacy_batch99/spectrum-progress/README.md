@@ -1,0 +1,7 @@
+# Full fresh scoped Line J spectrum and table
+
+All 134 TRACE223 actual numerical certificate records completed: 122 rest, 6 count3, 6 isolated disc1. All 16 operator families were regenerated with pinned original builders; the 122 rest certificates use freshly derived dyadic power norm bounds and actual fresh radius matrices. Independent exact scalar redecision of both common and selected tighter radii passed. The direct exact rational TRACE225 table reassembly, with fresh trace-norm metadata, passes all 28+28 printed thresholds. The independently checked phase enclosure uses a slightly widened lower endpoint and still a six-step window. Under the original CA-fp model and inherited exact algebraic/operator hypotheses. The archived scalar receipt driver does not regenerate the raw matrices; raw regeneration instructions and source digests accompany the full manifest.
+
+The four fresh E-sector TRACE208 certificates are also included, but the four V-sector certificates remain outstanding. Not a complete fresh Line H replay. No statement about the canonical original BGS target.
+
+[Portable full regeneration](portable223/README.md) has a verified 16-family/134-record plan plus a successful verify-only smoke on the already regenerated actual raw arrays. It is not a second full raw run. [Independent phase replay](replay_phase.py) consumes the two exact published fresh disc receipts and the pinned inherited Line F disc (see its CLI); original replay and optimized refusal logs accompany it.

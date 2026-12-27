@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "cba113fd77f2bb7450273e320b082acea3c40298c8c6057e7c74d81fe3d120b4",
+  "registry_sha256": "3d59dcac83ce50998081371f10dcf4e9786765d7933e7912b81731a65a0af62e",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -11628,7 +11628,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 370
+          "line": 436
         }
       ],
       "primary_source_locators": [],
@@ -11987,7 +11987,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 309
+          "line": 340
         },
         {
           "tex": "unified_sections/ch15_conclusion.tex",
@@ -12086,7 +12086,12 @@
         "evidence/executions/20261227/legacy_batch13/replay_legacy_trace206212_redecide208.txt",
         "record/audits/legacy_batch96_20261227/trace208-fresh.md",
         "evidence/executions/20261227/legacy_batch96/trace208/README.md",
-        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt",
+        "record/audits/legacy_batch99_20261227/trace223225-complete.md",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/trace223_full_manifest.json",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/redecide_rational_final.log",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/count_disc_final.log",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/tightened_225_fresh_check.log"
       ],
       "verifiers": [
         "computations/verification/lineH/code/ghat_arb.py",
@@ -12097,10 +12102,11 @@
         "computations/verification/lineH/referee/code/ref_entries.py",
         "computations/verification/replay_legacy_trace206212.py",
         "computations/verification/replay_legacy_trace206212_redecide208.py",
-        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+        "computations/verification/replay_legacy_batch99_receipts.py"
       ],
       "formalization": [],
-      "registered_boundary": "Line B diagonal kick f_B (fCoeff(k,0)), eta = 2, s = -1 (nu* with N == +196 mod h_m), lifted 49-state operators of BGS-TRACE-207 (K0 = 2, rho = 0.85, beta = 3.5; Galerkin V: K = 30/24, D = 6762; E: K = 22/18, D = 3920): V_0 has exactly one eigenvalue mu* in |z| > 1.5, algebraically simple, |mu* - b11| < 0.05, |mu*| in [1.846834, 1.946835] (outward rounded) > lambda^(1/4) = 1.5537740; the rest of sigma(V_0) and sigma(V_2), sigma(V_4), sigma(V_6) lie in |z| < 1.5 resp. 1.45; sigma(E_b) in |z| < 1 (b = 0,2,4,6); ||V_b||_1 <= 10672.622, ||E_b||_1 <= 1106.332. Certificate values (F.R < 1, arb): V_0 (R, r1) = (1.5, 0.05): referee 0.8947/0.5916, author v4 0.9135/0.6235 (margin 8.6%; at r1 = 0.1: F.R1 = 0.5859). Relies on OpenBLAS zgemm without Strassen (verified build: scipy-openblas 0.3.34, SkylakeX). s = +1 not certified. Independent 2026-12-27 review: Independent exact scalar redecision of eight archived padded contour certificates and input hashes; actual large matrices not rebuilt, Arb absent; fresh full audit partial. Fresh audit supplement: Actual E0 and V0 matrix and radius SHA identical to archived; E0 full strict contour freshly certified. Remaining seven contour certificates not freshly replayed.",
+      "registered_boundary": "Line B diagonal kick f_B (fCoeff(k,0)), eta = 2, s = -1 (nu* with N == +196 mod h_m), lifted 49-state operators of BGS-TRACE-207 (K0 = 2, rho = 0.85, beta = 3.5; Galerkin V: K = 30/24, D = 6762; E: K = 22/18, D = 3920): V_0 has exactly one eigenvalue mu* in |z| > 1.5, algebraically simple, |mu* - b11| < 0.05, |mu*| in [1.846834, 1.946835] (outward rounded) > lambda^(1/4) = 1.5537740; the rest of sigma(V_0) and sigma(V_2), sigma(V_4), sigma(V_6) lie in |z| < 1.5 resp. 1.45; sigma(E_b) in |z| < 1 (b = 0,2,4,6); ||V_b||_1 <= 10672.622, ||E_b||_1 <= 1106.332. Certificate values (F.R < 1, arb): V_0 (R, r1) = (1.5, 0.05): referee 0.8947/0.5916, author v4 0.9135/0.6235 (margin 8.6%; at r1 = 0.1: F.R1 = 0.5859). Relies on OpenBLAS zgemm without Strassen (verified build: scipy-openblas 0.3.34, SkylakeX). s = +1 not certified. Independent 2026-12-27 review: Independent exact scalar redecision of eight archived padded contour certificates and input hashes; actual large matrices not rebuilt, Arb absent; fresh full audit partial. Fresh audit supplement: Actual E0 and V0 matrix and radius SHA identical to archived; E0 full strict contour freshly certified. Remaining seven contour certificates not freshly replayed. All four actual E0,E2,E4,E6 rest contours freshly rebuilt and certified |z|<1 at p=4; strict F <=.053566. V0,V2,V4,V6 remain partial pending resource-safe complete regeneration; no full fresh certification of TRACE208.",
       "closure_condition": null
     },
     {
@@ -12176,7 +12182,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 396
+          "line": 462
         }
       ],
       "primary_source_locators": [],
@@ -12682,7 +12688,12 @@
         "evidence/executions/20261227/legacy_batch14/replay_legacy_trace220226_cert223_redecision.txt",
         "record/audits/legacy_batch96_20261227/trace223-fresh.md",
         "evidence/executions/20261227/legacy_batch96/trace223/README.md",
-        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt",
+        "record/audits/legacy_batch99_20261227/trace223225-complete.md",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/trace223_full_manifest.json",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/redecide_rational_final.log",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/count_disc_final.log",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/tightened_225_fresh_check.log"
       ],
       "verifiers": [
         "computations/verification/lineJ/code/certG_build_sector.py",
@@ -12695,12 +12706,13 @@
         "computations/verification/lineJ/code/run_cert_rest2_1.sh",
         "computations/verification/replay_legacy_trace220226.py",
         "computations/verification/replay_legacy_trace220226_cert223_redecision.py",
-        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+        "computations/verification/replay_legacy_batch99_receipts.py"
       ],
       "formalization": [
         "formalization/Bgs/LegacyCertificateArithmetic.lean"
       ],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, m == 3 (mod 6) (so 7 | h_m), frozen definition of BGS-TRACE-206. Lifted twisted sector operators (builder certG_build_sector.py = Line I dom_v3 builder with the sector state factor; V: K0 = 5, rho = 1.2, K = 60, beta = 2.5, D = 1980; E: K0 = 4, rho = 0.8, K = 40; cases a = +2 (m == 9 mod 24) and a = -2 (m == 15 mod 24), the other cases by exact symmetry). Certificates (arb ball arithmetic, python-flint; float BLAS with a-priori bound; total perturbation pertT ~ 2.37e-10, deflation-dominated, included in F): count certificates (rig_dom3b.py, Line I v3 sha e4ff0f7f, unchanged): exactly 3 eigenvalues in |z| > 0.8 (2:1), > 0.9 (0:1), > 1.0 (1:3); disc certificates (rig_disc.py, new, audited line by line; r = 1e-7): |mu_2:1| in [1.2835950326, 1.28359524], |mu_0:1| <= 1.2624308, |mu_1:3| <= 1.2837144; orbits {mu, omega mu, omega^2 mu} by the exact Z/3 symmetry; rest certificates (rig_spec.py, Line H v4 sha f346e22c, mode rest): the other 58 V blocks with R <= 1.247 (Neumann order p = 64) and all 64 E blocks with R = 0.45 (122 rest certificates; 6 count + 6 disc certificates). With mu* in D(b11, 2e-6), |mu*| in [1.9154712, 1.9154753] (BGS-TRACE-198): |xi_2:1| >= 2.4586893 > sqrt(lambda) = 2.4142136 and |xi|/sqrt(lambda) >= 1.0184224. Relies on OpenBLAS zgemm without Strassen, IEEE binary64, python-flint/arb. Independent 2026-12-27 review: Partial fresh audit of 134 archived spectral certificates, exact rational redecisions and hashes pass; raw large matrices not rebuilt. Correct inward eigenvalue upper endpoint to 1.28359524 or weaker. Fresh audit supplement: Rebuilt eight raw matrices; dominant orbit count and radius-1e-7 disc, competing rest block strictly certified. Safe common upper 1.28359524, lower 1.28359503. Other certificates historically supported, not freshly replayed. No loss of growth conclusion.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, m == 3 (mod 6) (so 7 | h_m), frozen definition of BGS-TRACE-206. Lifted twisted sector operators (builder certG_build_sector.py = Line I dom_v3 builder with the sector state factor; V: K0 = 5, rho = 1.2, K = 60, beta = 2.5, D = 1980; E: K0 = 4, rho = 0.8, K = 40; cases a = +2 (m == 9 mod 24) and a = -2 (m == 15 mod 24), the other cases by exact symmetry). Certificates (arb ball arithmetic, python-flint; float BLAS with a-priori bound; total perturbation pertT ~ 2.37e-10, deflation-dominated, included in F): count certificates (rig_dom3b.py, Line I v3 sha e4ff0f7f, unchanged): exactly 3 eigenvalues in |z| > 0.8 (2:1), > 0.9 (0:1), > 1.0 (1:3); disc certificates (rig_disc.py, new, audited line by line; r = 1e-7): |mu_2:1| in [1.2835950326, 1.28359524], |mu_0:1| <= 1.2624308, |mu_1:3| <= 1.2837144; orbits {mu, omega mu, omega^2 mu} by the exact Z/3 symmetry; rest certificates (rig_spec.py, Line H v4 sha f346e22c, mode rest): the other 58 V blocks with R <= 1.247 (Neumann order p = 64) and all 64 E blocks with R = 0.45 (122 rest certificates; 6 count + 6 disc certificates). With mu* in D(b11, 2e-6), |mu*| in [1.9154712, 1.9154753] (BGS-TRACE-198): |xi_2:1| >= 2.4586893 > sqrt(lambda) = 2.4142136 and |xi|/sqrt(lambda) >= 1.0184224. Relies on OpenBLAS zgemm without Strassen, IEEE binary64, python-flint/arb. Independent 2026-12-27 review: Partial fresh audit of 134 archived spectral certificates, exact rational redecisions and hashes pass; raw large matrices not rebuilt. Correct inward eigenvalue upper endpoint to 1.28359524 or weaker. Fresh audit supplement: Rebuilt eight raw matrices; dominant orbit count and radius-1e-7 disc, competing rest block strictly certified. Safe common upper 1.28359524, lower 1.28359503. Other certificates historically supported, not freshly replayed. No loss of growth conclusion. Fresh full scoped CA-fp plus Arb certificate of all 134 original actual Line J spectral records: 122 rest (58 V radius <=1.247, 64 E radius .45), all six dominant counts exactly 3, all six 1e-7 discs exactly 1. Largest common rest F<3.446e-5; count F<1.164e-6; disc F<.198. Actual rebuilt 16 families, original exact parameters, fresh actual radii; no historical byte-identity claim. Both 2:1 lower >=1.2835950326 upper <=1.28359524, 0:1 upper <=1.2624308, 1:3 upper <=1.2837144. Inherited TRACE198, standing classical IEEE non-Strassen CA-fp and operator assumptions unchanged.",
       "closure_condition": null
     },
     {
@@ -12722,17 +12734,23 @@
       "evidence": [
         "evidence/executions/20261031/lineJ/receipt.json",
         "record/audits/legacy_batch14_20261227/trace220226.md",
-        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace220226.txt"
+        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace220226.txt",
+        "record/audits/legacy_batch99_20261227/trace223225-complete.md",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/trace223_full_manifest.json",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/redecide_rational_final.log",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/count_disc_final.log",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/tightened_225_fresh_check.log"
       ],
       "verifiers": [
         "computations/verification/lineJ/code/assemble_v2.py",
         "computations/verification/lineJ/integration_checks/lineJ_arith_checks.py",
-        "computations/verification/replay_legacy_trace220226.py"
+        "computations/verification/replay_legacy_trace220226.py",
+        "computations/verification/replay_legacy_batch99_receipts.py"
       ],
       "formalization": [
         "formalization/Bgs/LineJArith.lean"
       ],
-      "registered_boundary": "Elementary: for any real alpha and theta in [theta_lo, theta_up] subset (0, pi], among any N = ceil(2 pi/theta_lo) consecutive integers k there is one with cos(alpha + k theta) >= cos(theta_up/2) and one with cos(alpha + k theta) <= -cos(theta_up/2) (a closed arc of length theta_up >= theta cannot be jumped by steps theta; first entry after <= ceil((2 pi - theta_up)/theta) <= N - 1 steps). Applied with theta = 168 arg xi_2:1 mod 2 pi in [1.130677114, 1.13105411834] (from the certified discs of BGS-TRACE-223): N = 6, cos(theta_up/2) >= 0.8443062873, and ceil((2 pi - theta_up)/theta) <= 5. Lean (Bgs.LineJArith: window_step, window_N) checks the real-line stepping core (a <= x + ceil((a-x)/theta) theta <= a + L for 0 < theta <= L) and the constants N = 6 and (2 pi - 1.131054118)/theta <= 5 for theta >= 1.130677114; the reduction of the circle statement to the real-line core is a paper step. Independent 2026-12-27 review: Independent exact rational angular window, widen upper endpoint 1.13105411834 (or 1.1310541184 in source), cosine lower safe.",
+      "registered_boundary": "Elementary: for any real alpha and theta in [theta_lo, theta_up] subset (0, pi], among any N = ceil(2 pi/theta_lo) consecutive integers k there is one with cos(alpha + k theta) >= cos(theta_up/2) and one with cos(alpha + k theta) <= -cos(theta_up/2) (a closed arc of length theta_up >= theta cannot be jumped by steps theta; first entry after <= ceil((2 pi - theta_up)/theta) <= N - 1 steps). Applied with theta = 168 arg xi_2:1 mod 2 pi in [1.130677114, 1.13105411834] (from the certified discs of BGS-TRACE-223): N = 6, cos(theta_up/2) >= 0.8443062873, and ceil((2 pi - theta_up)/theta) <= 5. Lean (Bgs.LineJArith: window_step, window_N) checks the real-line stepping core (a <= x + ceil((a-x)/theta) theta <= a + L for 0 < theta <= L) and the constants N = 6 and (2 pi - 1.131054118)/theta <= 5 for theta >= 1.130677114; the reduction of the circle statement to the real-line core is a paper step. Independent 2026-12-27 review: Independent exact rational angular window, widen upper endpoint 1.13105411834 (or 1.1310541184 in source), cosine lower safe. Fresh actual 2:1 disc with inherited TRACE198 mu* disc yields conservative angle interval [1.130677114,1.131054119] and cosine lower .8443062870; six samples still suffice. Slight outward rounding of the old lower endpoint in the source; does not change window size or any certified TRACE225 table threshold.",
       "closure_condition": null
     },
     {
@@ -12767,7 +12785,12 @@
         "evidence/executions/20261031/lineJ/receipt.json",
         "record/audits/legacy_batch14_20261227/trace220226.md",
         "evidence/executions/20261227/legacy_batch14/replay_legacy_trace220226.txt",
-        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace220226_assemble_exact.txt"
+        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace220226_assemble_exact.txt",
+        "record/audits/legacy_batch99_20261227/trace223225-complete.md",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/trace223_full_manifest.json",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/redecide_rational_final.log",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/count_disc_final.log",
+        "evidence/executions/20261227/legacy_batch99/spectrum-progress/tightened_225_fresh_check.log"
       ],
       "verifiers": [
         "computations/verification/lineJ/code/assemble_v2.py",
@@ -12776,10 +12799,11 @@
         "computations/verification/lineJ/referee/rerun/code/ref_numerics.py",
         "computations/verification/lineJ/referee/delta2/code/assemble_v2_redirect.py",
         "computations/verification/replay_legacy_trace220226.py",
-        "computations/verification/replay_legacy_trace220226_assemble_exact.py"
+        "computations/verification/replay_legacy_trace220226_assemble_exact.py",
+        "computations/verification/replay_legacy_batch99_receipts.py"
       ],
       "formalization": [],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, m == 3 (mod 6) (so 7 | h_m), frozen definition of BGS-TRACE-206. D7(m) = sum_{rho = (+-2,8)} sum_{t in M_7(rho)} (|Z_t|^2 - |Z_rho|^2/49) (level 7 included under the frozen cut-off for m >= 13 by BGS-TRACE-199). Let j = m mod 168. For m >= M0(j) the expansion cross_+ + cross_- = 2 c_m^2 Re(B_2:1 xi^m) + 2 c_m^2 Re(B_0:1 xi_0:1^m) + Err(m) (1:3 term exactly 0, BGS-TRACE-221) satisfies c_win |B_2:1| |xi|^m > |B_0:1| |xi_0:1|^m + |Err|/(2 c_m^2), where Err rigorously bounds all non-top eigenvalues of the 64 V and 64 E blocks, the Line F subleading error of Z0 (H0 <= 1506.18) times every Zhat, including the class 1:3 whose leading part cancels (relative rate mu_1:3/xi <= 0.52212), and the Galerkin errors; the square term sq <= sum_rho 6((6/7) sum_C |Zhat_C|)^2 is absorbed on the m- side. Conclusion: in every 6 consecutive terms m0, m0+168, ..., m0+840 of the class j with m0 >= M0(j) there are m+ and m- with D7(m+-)/(m phi(2h_m)) >= +K_j 1.0184224^m/m resp. <= -K_j 1.0184224^m/m; M0(j) in [297, 495], K_j > 0 tabulated per residue (computations/verification/lineJ/REPORT_v2.md section 3; logs/assemble_v2.json; table K_j carries a 1e-3 safety margin below K_j+ = K_j-), and from m0 >= M1(j) in [417, 621] both values are >= 1 in absolute value. A subsequence statement, not a statement for every m. Corollary (conditional): with W'_m = W'_A,m + phi^-1 (D7(m) + O_m) (BGS-TRACE-213) and W'_A >= -4m, if O_m >= -C m phi(2h_m) for all large m then W'_m/m -> +infinity along the m+ and frozen R' fails; frozen R', R'_A (BGS-TRACE-220) and O_m = o(m phi) cannot all hold; R' and R'_A together force phi^-1 O_m/m unbounded in both directions. O_m (other levels, (+-2,16) members, other members of P*) is NOT controlled here; frozen R' (BGS-TRACE-206) is NOT refuted. Independent 2026-12-27 review: Independent exact rational reassembly of 28 rows with conservative rounded constants and archived spectral inputs; no fresh full Arb matrices.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, m == 3 (mod 6) (so 7 | h_m), frozen definition of BGS-TRACE-206. D7(m) = sum_{rho = (+-2,8)} sum_{t in M_7(rho)} (|Z_t|^2 - |Z_rho|^2/49) (level 7 included under the frozen cut-off for m >= 13 by BGS-TRACE-199). Let j = m mod 168. For m >= M0(j) the expansion cross_+ + cross_- = 2 c_m^2 Re(B_2:1 xi^m) + 2 c_m^2 Re(B_0:1 xi_0:1^m) + Err(m) (1:3 term exactly 0, BGS-TRACE-221) satisfies c_win |B_2:1| |xi|^m > |B_0:1| |xi_0:1|^m + |Err|/(2 c_m^2), where Err rigorously bounds all non-top eigenvalues of the 64 V and 64 E blocks, the Line F subleading error of Z0 (H0 <= 1506.18) times every Zhat, including the class 1:3 whose leading part cancels (relative rate mu_1:3/xi <= 0.52212), and the Galerkin errors; the square term sq <= sum_rho 6((6/7) sum_C |Zhat_C|)^2 is absorbed on the m- side. Conclusion: in every 6 consecutive terms m0, m0+168, ..., m0+840 of the class j with m0 >= M0(j) there are m+ and m- with D7(m+-)/(m phi(2h_m)) >= +K_j 1.0184224^m/m resp. <= -K_j 1.0184224^m/m; M0(j) in [297, 495], K_j > 0 tabulated per residue (computations/verification/lineJ/REPORT_v2.md section 3; logs/assemble_v2.json; table K_j carries a 1e-3 safety margin below K_j+ = K_j-), and from m0 >= M1(j) in [417, 621] both values are >= 1 in absolute value. A subsequence statement, not a statement for every m. Corollary (conditional): with W'_m = W'_A,m + phi^-1 (D7(m) + O_m) (BGS-TRACE-213) and W'_A >= -4m, if O_m >= -C m phi(2h_m) for all large m then W'_m/m -> +infinity along the m+ and frozen R' fails; frozen R', R'_A (BGS-TRACE-220) and O_m = o(m phi) cannot all hold; R' and R'_A together force phi^-1 O_m/m unbounded in both directions. O_m (other levels, (+-2,16) members, other members of P*) is NOT controlled here; frozen R' (BGS-TRACE-206) is NOT refuted. Independent 2026-12-27 review: Independent exact rational reassembly of 28 rows with conservative rounded constants and archived spectral inputs; no fresh full Arb matrices. All 122 individual rest radii independently freshly tightened/redecided from actual regenerated powers and radii, all 16 trace norms directly regenerated equal to historical displayed values, original six top count/disc certificates reproduced. Exact rational reassembly passes all 28 M0 and all 28 M1 printed threshold inequalities unchanged, with conservative phase margin .8443062870. Remains a frozen d7 subsequence statement under original inputs and CA-fp; other levels O_m and frozen R′ not controlled.",
       "closure_condition": null
     },
     {
@@ -12791,7 +12815,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 44
+          "line": 75
         }
       ],
       "primary_source_locators": [],
@@ -12830,11 +12854,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 44
+          "line": 75
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 390
+          "line": 456
         }
       ],
       "primary_source_locators": [],
@@ -12874,7 +12898,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 44
+          "line": 75
         }
       ],
       "primary_source_locators": [],
@@ -12910,7 +12934,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 44
+          "line": 75
         }
       ],
       "primary_source_locators": [],
@@ -12947,7 +12971,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 44
+          "line": 75
         }
       ],
       "primary_source_locators": [],
@@ -12979,7 +13003,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 44
+          "line": 75
         }
       ],
       "primary_source_locators": [],
@@ -13027,7 +13051,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 44
+          "line": 75
         }
       ],
       "primary_source_locators": [],
@@ -13059,7 +13083,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 44
+          "line": 75
         }
       ],
       "primary_source_locators": [],
@@ -13089,7 +13113,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 51
+          "line": 82
         }
       ],
       "primary_source_locators": [],
@@ -13125,7 +13149,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 48
+          "line": 79
         }
       ],
       "primary_source_locators": [],
@@ -13168,7 +13192,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 51
+          "line": 82
         }
       ],
       "primary_source_locators": [],
@@ -13204,7 +13228,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 51
+          "line": 82
         }
       ],
       "primary_source_locators": [],
@@ -13240,7 +13264,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 51
+          "line": 82
         }
       ],
       "primary_source_locators": [],
@@ -13283,7 +13307,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 51
+          "line": 82
         }
       ],
       "primary_source_locators": [],
@@ -13310,7 +13334,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 51
+          "line": 82
         }
       ],
       "primary_source_locators": [],
@@ -13349,7 +13373,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 51
+          "line": 82
         }
       ],
       "primary_source_locators": [],
@@ -13382,7 +13406,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 51
+          "line": 82
         }
       ],
       "primary_source_locators": [],
@@ -13414,7 +13438,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 51
+          "line": 82
         }
       ],
       "primary_source_locators": [],
@@ -13446,7 +13470,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 51
+          "line": 82
         }
       ],
       "primary_source_locators": [],
@@ -13490,7 +13514,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 55
+          "line": 86
         }
       ],
       "primary_source_locators": [],
@@ -13541,7 +13565,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 55
+          "line": 86
         }
       ],
       "primary_source_locators": [],
@@ -13588,7 +13612,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 51
+          "line": 82
         }
       ],
       "primary_source_locators": [],
@@ -13619,7 +13643,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 55
+          "line": 86
         }
       ],
       "primary_source_locators": [],
@@ -13651,7 +13675,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 55
+          "line": 86
         }
       ],
       "primary_source_locators": [],
@@ -13686,7 +13710,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 55
+          "line": 86
         }
       ],
       "primary_source_locators": [],
@@ -13719,7 +13743,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 55
+          "line": 86
         }
       ],
       "primary_source_locators": [],
@@ -13757,7 +13781,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 55
+          "line": 86
         }
       ],
       "primary_source_locators": [],
@@ -13794,7 +13818,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 58
+          "line": 89
         }
       ],
       "primary_source_locators": [],
@@ -13829,7 +13853,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 55
+          "line": 86
         }
       ],
       "primary_source_locators": [],
@@ -13865,7 +13889,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 67
+          "line": 98
         }
       ],
       "primary_source_locators": [],
@@ -13898,7 +13922,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 55
+          "line": 86
         }
       ],
       "primary_source_locators": [],
@@ -13928,7 +13952,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 55
+          "line": 86
         }
       ],
       "primary_source_locators": [],
@@ -13970,7 +13994,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 55
+          "line": 86
         }
       ],
       "primary_source_locators": [],
@@ -14008,7 +14032,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 75
+          "line": 106
         }
       ],
       "primary_source_locators": [],
@@ -14044,7 +14068,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 83
+          "line": 114
         }
       ],
       "primary_source_locators": [],
@@ -14080,7 +14104,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 85
+          "line": 116
         }
       ],
       "primary_source_locators": [],
@@ -14115,7 +14139,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 85
+          "line": 116
         }
       ],
       "primary_source_locators": [],
@@ -14149,7 +14173,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 55
+          "line": 86
         }
       ],
       "primary_source_locators": [],
@@ -14181,7 +14205,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 99
+          "line": 130
         }
       ],
       "primary_source_locators": [],
@@ -14218,7 +14242,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 101
+          "line": 132
         }
       ],
       "primary_source_locators": [],
@@ -14254,7 +14278,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 101
+          "line": 132
         }
       ],
       "primary_source_locators": [],
@@ -14292,7 +14316,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 109
+          "line": 140
         }
       ],
       "primary_source_locators": [],
@@ -14328,7 +14352,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 114
+          "line": 145
         }
       ],
       "primary_source_locators": [],
@@ -14361,7 +14385,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 128
+          "line": 159
         }
       ],
       "primary_source_locators": [],
@@ -14397,7 +14421,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 128
+          "line": 159
         }
       ],
       "primary_source_locators": [],
@@ -14429,11 +14453,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 128
+          "line": 159
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 390
+          "line": 456
         }
       ],
       "primary_source_locators": [],
@@ -14480,7 +14504,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 134
+          "line": 165
         }
       ],
       "primary_source_locators": [],
@@ -14516,7 +14540,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 134
+          "line": 165
         }
       ],
       "primary_source_locators": [],
@@ -14554,7 +14578,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 128
+          "line": 159
         }
       ],
       "primary_source_locators": [],
@@ -14586,7 +14610,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 143
+          "line": 174
         }
       ],
       "primary_source_locators": [],
@@ -14622,7 +14646,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 150
+          "line": 181
         }
       ],
       "primary_source_locators": [],
@@ -14656,7 +14680,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 130
+          "line": 161
         }
       ],
       "primary_source_locators": [],
@@ -14692,7 +14716,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 153
+          "line": 184
         }
       ],
       "primary_source_locators": [],
@@ -14731,7 +14755,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 162
+          "line": 193
         }
       ],
       "primary_source_locators": [],
@@ -14775,7 +14799,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 177
+          "line": 208
         }
       ],
       "primary_source_locators": [],
@@ -14821,7 +14845,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 180
+          "line": 211
         }
       ],
       "primary_source_locators": [],
@@ -14855,7 +14879,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 180
+          "line": 211
         }
       ],
       "primary_source_locators": [],
@@ -14881,7 +14905,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 180
+          "line": 211
         }
       ],
       "primary_source_locators": [],
@@ -14923,7 +14947,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 180
+          "line": 211
         }
       ],
       "primary_source_locators": [],
@@ -14956,7 +14980,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 182
+          "line": 213
         }
       ],
       "primary_source_locators": [],
@@ -14991,7 +15015,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 182
+          "line": 213
         }
       ],
       "primary_source_locators": [],
@@ -15041,7 +15065,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 182
+          "line": 213
         }
       ],
       "primary_source_locators": [],
@@ -15071,7 +15095,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 195
+          "line": 226
         }
       ],
       "primary_source_locators": [],
@@ -15111,7 +15135,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 182
+          "line": 213
         }
       ],
       "primary_source_locators": [],
@@ -15147,7 +15171,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 182
+          "line": 213
         }
       ],
       "primary_source_locators": [],
@@ -15191,7 +15215,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 216
+          "line": 247
         }
       ],
       "primary_source_locators": [],
@@ -15226,7 +15250,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 225
+          "line": 256
         }
       ],
       "primary_source_locators": [],
@@ -15258,7 +15282,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 232
+          "line": 263
         }
       ],
       "primary_source_locators": [],
@@ -15294,7 +15318,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 182
+          "line": 213
         }
       ],
       "primary_source_locators": [],
@@ -15331,7 +15355,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 182
+          "line": 213
         }
       ],
       "primary_source_locators": [],
@@ -15390,7 +15414,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 182
+          "line": 213
         }
       ],
       "primary_source_locators": [],
@@ -15432,7 +15456,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 254
+          "line": 285
         }
       ],
       "primary_source_locators": [],
@@ -15467,7 +15491,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 182
+          "line": 213
         }
       ],
       "primary_source_locators": [],
@@ -15499,7 +15523,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 309
+          "line": 340
         }
       ],
       "primary_source_locators": [],
@@ -15569,7 +15593,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 387
+          "line": 453
         }
       ],
       "primary_source_locators": [],
@@ -15596,7 +15620,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 373
+          "line": 439
         }
       ],
       "primary_source_locators": [],
@@ -15628,7 +15652,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 374
+          "line": 440
         }
       ],
       "primary_source_locators": [],
@@ -15669,7 +15693,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 375
+          "line": 441
         }
       ],
       "primary_source_locators": [],
@@ -15697,7 +15721,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 376
+          "line": 442
         }
       ],
       "primary_source_locators": [],
@@ -15724,7 +15748,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 377
+          "line": 443
         }
       ],
       "primary_source_locators": [],
@@ -15762,7 +15786,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 378
+          "line": 444
         }
       ],
       "primary_source_locators": [],
@@ -15790,11 +15814,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 275
+          "line": 306
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 372
+          "line": 438
         }
       ],
       "primary_source_locators": [],
@@ -15810,7 +15834,11 @@
         "evidence/executions/20261227/legacy_batch18/replay_legacy_trace304310_scalars.txt",
         "record/audits/legacy_batch96_20261227/trace307-fresh.md",
         "evidence/executions/20261227/legacy_batch96/trace307/README.md",
-        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt",
+        "record/audits/legacy_batch99_20261227/trace307-robust.md",
+        "evidence/executions/20261227/legacy_batch99/trace307/REPRODUCE.md",
+        "evidence/executions/20261227/legacy_batch99/trace307/MANIFEST.sha256",
+        "evidence/executions/20261227/legacy_batch99/trace307/replay.log"
       ],
       "verifiers": [
         "computations/verification/lineN15/code/c3_mid.py",
@@ -15818,9 +15846,10 @@
         "computations/verification/replay_legacy_fresh_certificate_receipts.py"
       ],
       "formalization": [
-        "formalization/Bgs/LineN15Arith.lean"
+        "formalization/Bgs/LineN15Arith.lean",
+        "formalization/Bgs/Trace307ScalarStability.lean"
       ],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] IEEE binary64 with derived a-priori rounding bounds (standard model + libm <= 1 ulp): kappa_der < 5.879e-14, KAP = 1e-13 + 2u (Lean Bgs.LineN15.epsc_bound, kapd_bound, kap_slack); coded upper 5.144750e-7 <= 5.14476e-7 (dint_round). Referee arb confirmation 5.1447502e-7 (lineN15 section 1b). Superseded: c2_mid radii and 5.14415e-7 / 5.14416e-7. The Lemma D core tail G > 15 <= 1.56e-8 is [P+N] and not part of this claim. This is the CORE functional; the true functional is H4 (BGS-TRACE-302). Independent 2026-12-27 review: Independent exact postprocess of 1350 boxes, raw chain input vectors absent; partial fresh full replay. Fresh audit supplement: Fresh exact scalar postprocessing on 1560 archived rows and 1350 pairs and 20 raw consistency samples. Regenerated defining arrays differ in SHA, hence no complete fresh archive equivalence.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] IEEE binary64 with derived a-priori rounding bounds (standard model + libm <= 1 ulp): kappa_der < 5.879e-14, KAP = 1e-13 + 2u (Lean Bgs.LineN15.epsc_bound, kapd_bound, kap_slack); coded upper 5.144750e-7 <= 5.14476e-7 (dint_round). Referee arb confirmation 5.1447502e-7 (lineN15 section 1b). Superseded: c2_mid radii and 5.14415e-7 / 5.14416e-7. The Lemma D core tail G > 15 <= 1.56e-8 is [P+N] and not part of this claim. This is the CORE functional; the true functional is H4 (BGS-TRACE-302). Independent 2026-12-27 review: Independent exact postprocess of 1350 boxes, raw chain input vectors absent; partial fresh full replay. Fresh audit supplement: Fresh exact scalar postprocessing on 1560 archived rows and 1350 pairs and 20 raw consistency samples. Regenerated defining arrays differ in SHA, hence no complete fresh archive equivalence. Fresh complete 1560-row/1350-pair equivalent Galerkin quotient upper <5.144360242190855e-7 and exact invariant Galerkin pole/projector <5.144360243251696e-7. Independent robust upper <5.144585653938547e-7 for old unit witnesses with both projection residuals <=1e-9 and overlap >.153 at old s, under historical scalar residual receipts and standing CA-fp; proves the old cap <5.14476e-7 conditionally on those recorded premises. Old original raw arrays remain missing; historical output values not freshly independently recomputed, so old archive reproduction stays PARTIAL. Distinct from true H4. No dependent claim promoted. New scalar constituent Lean source covers generic complex disk inequalities and rational slack; exact-head Lean compilation is pending, not represented as a compiled audit.",
       "closure_condition": null
     },
     {
@@ -15832,7 +15861,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 280
+          "line": 311
         }
       ],
       "primary_source_locators": [],
@@ -15864,7 +15893,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 262
+          "line": 293
         }
       ],
       "primary_source_locators": [],
@@ -15898,7 +15927,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 274
+          "line": 305
         }
       ],
       "primary_source_locators": [],
@@ -15934,7 +15963,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 281
+          "line": 312
         }
       ],
       "primary_source_locators": [],
@@ -15975,7 +16004,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 284
+          "line": 315
         }
       ],
       "primary_source_locators": [],
@@ -16007,7 +16036,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 290
+          "line": 321
         }
       ],
       "primary_source_locators": [],
@@ -16041,7 +16070,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 290
+          "line": 321
         }
       ],
       "primary_source_locators": [],
@@ -16112,7 +16141,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 290
+          "line": 321
         }
       ],
       "primary_source_locators": [],
@@ -16145,7 +16174,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 290
+          "line": 321
         }
       ],
       "primary_source_locators": [],
@@ -16181,7 +16210,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 394
+          "line": 460
         }
       ],
       "primary_source_locators": [],
@@ -16219,7 +16248,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 290
+          "line": 321
         }
       ],
       "primary_source_locators": [],
@@ -16251,7 +16280,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 290
+          "line": 321
         }
       ],
       "primary_source_locators": [],
@@ -16282,7 +16311,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 283
+          "line": 314
         }
       ],
       "primary_source_locators": [],
@@ -16315,7 +16344,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 384
+          "line": 450
         }
       ],
       "primary_source_locators": [],
@@ -16354,7 +16383,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 282
+          "line": 313
         }
       ],
       "primary_source_locators": [],
@@ -16395,11 +16424,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 290
+          "line": 321
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 370
+          "line": 436
         }
       ],
       "primary_source_locators": [],
@@ -16435,7 +16464,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 301
+          "line": 332
         },
         {
           "tex": "unified_sections/ch15_conclusion.tex",
@@ -16487,15 +16516,15 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 276
+          "line": 307
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 290
+          "line": 321
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 300
+          "line": 331
         }
       ],
       "primary_source_locators": [],
@@ -16547,7 +16576,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 278
+          "line": 309
         }
       ],
       "primary_source_locators": [],
@@ -16595,7 +16624,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 279
+          "line": 310
         }
       ],
       "primary_source_locators": [],
@@ -16631,7 +16660,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 292
+          "line": 323
         }
       ],
       "primary_source_locators": [],
@@ -16665,7 +16694,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 285
+          "line": 316
         }
       ],
       "primary_source_locators": [],
@@ -16703,7 +16732,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 286
+          "line": 317
         }
       ],
       "primary_source_locators": [],
@@ -16742,11 +16771,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 292
+          "line": 323
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 373
+          "line": 439
         }
       ],
       "primary_source_locators": [],
@@ -16784,7 +16813,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 391
+          "line": 457
         }
       ],
       "primary_source_locators": [],
@@ -16828,7 +16857,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 277
+          "line": 308
         }
       ],
       "primary_source_locators": [],
@@ -16882,11 +16911,11 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 371
+          "line": 437
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 388
+          "line": 454
         },
         {
           "tex": "unified_sections/ch15_conclusion.tex",
