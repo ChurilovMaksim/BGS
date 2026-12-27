@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "b5dd82b901c953631ca44d93350873b3f3d3296d8b29a59caef63c221a1a76a6",
+  "registry_sha256": "7061f5d5cf99f6706cac697c1fb4cb600d8b01dc5f65884d5d0c5471c5dd6795",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1869,
-    "claim_sources": 1628,
-    "claims_with_prose_locator": 1725,
+    "claims": 1875,
+    "claim_sources": 1634,
+    "claims_with_prose_locator": 1731,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1864,
+    "claims_with_either_locator": 1870,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2235,
-    "topic_paths_without_direct_registered_claim": 618
+    "maintained_topic_paths": 2242,
+    "topic_paths_without_direct_registered_claim": 619
   },
   "claims": [
     {
@@ -79756,6 +79756,254 @@
       ],
       "registered_boundary": "Exact auxiliary fresh isotropic random rank-port phase channel, scalar and traceless intensity retention factors; rank-one Heisenberg a^m→e^-2s and canonical boundedness equivalence. Actual fixed basis/rank coordinate-port variant rank error. Not an independent auxiliary intensity bound, original deterministic equal-time native mean not evaluated.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1955",
+      "state": "proved",
+      "title": "Exact native sign-distinct collective fuzzy Hamming-ball deletion with explicit invariant coefficient",
+      "source": "mathematics/fixed-map/native_sign_distinct_collective_total_hamming_ball_deletion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 108099
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1938",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1943",
+        "BGS-TRACE-1948"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_fifteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/coherent/sign_distinct_collective_total_hamming_ball_replay.txt",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/coherent/sign_distinct_collective_total_hamming_ball_lean_replay.txt",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/carry/independent_sign_distinct_hamming_ball_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sign_distinct_collective_total_hamming_ball_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SignDistinctCollectiveHammingBallFinite.lean"
+      ],
+      "registered_boundary": "Actual deterministic raw sign-distinct fixed aligned blocks, complex soft total-affine Hamming polynomial and exact signed IE: bad classes overlap invariant O(1/N), good opposite pairs factor, exact invariant coefficient (seam-free asymptotic r−1−1_even; finite-N Gram boundary). Entire Hamming ball d/log²N with exp(m/log N) calendars deleted up to O(1) protected contribution, canonical O(1/N). No arbitrary extra refinements or high-entropy residual evaluation.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1956",
+      "state": "proved",
+      "title": "Actual equal-clock approximate piecewise affine partner absolute deletion and half-density template coverage",
+      "source": "mathematics/fixed-map/native_equal_clock_approximate_piecewise_affine_partner_deletion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 108164
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 108195
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1921",
+        "BGS-TRACE-1950",
+        "BGS-TRACE-1951"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_fifteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/general/independent_equal_clock_approximate_affine_partner_audit.md",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/handoff/affine-partner-replay.txt",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/handoff/affine-partner-lean-replay.txt",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/handoff/template-coverage-replay.txt",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/handoff/template-coverage-lean-replay.txt",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/root/independent_half_density_coverage_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_equal_clock_approximate_piecewise_affine_partner_deletion.py",
+        "computations/verification/verify_native_half_density_pair_template_entropy_coverage.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeEqualClockApproximateAffinePartnerFinite.lean",
+        "formalization/Bgs/NativeHalfDensityPairTemplateEntropyCoverageFinite.lean"
+      ],
+      "registered_boundary": "True native equal-clock W6 absolute pair mass exp-small for arbitrary prescribed time-varying finite affine partner templates with uniform informative fraction/margin and unknown sparse bad dates, both true marginals controlled by expansivity cells+Gibbs, exp-small library cost. Genuine half-density positive pair law AEP coverage threshold entropy h1, arbitrary small displacement/template library fraction; no arbitrary adaptive template per pair or signed complement estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1957",
+      "state": "proved",
+      "title": "Native coarse affine Ehrenfest-window near-survival on full permutation complement",
+      "source": "mathematics/fixed-map/native_coarse_affine_ehrenfest_window_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 108227
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1919",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1939"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_fifteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/carry/coarse-replay.txt",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/carry/coarse-lean-replay.txt",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/holonomy/audit_native_coarse_affine_ehrenfest_window_obstruction.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_coarse_affine_ehrenfest.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CoarseAffineEhrenfestFinite.lean"
+      ],
+      "registered_boundary": "Actual exact finite Weyl Sobolev wrap energy bound, seed Z tensor fixed order orthogonal to all permutations, coarse zero-centered affine strips of width K_N growing preserve norm ≥1−O(K_N^-B) over short positive c_B log K_N sequential window. Actual polynomial-width short logN obstruction; no long macroscopic coarse gap impossibility or BGS inference.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1958",
+      "state": "proved",
+      "title": "Actual W6 radical coherent autocorrelation and retained distinct-geometric signed cross nonvanishing",
+      "source": "mathematics/fixed-map/native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 108260
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1242",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1910",
+        "BGS-TRACE-1950"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_fifteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/spectral/native_w6_arithmetic_radical_cross_replay.txt",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/spectral/native_w6_arithmetic_radical_cross_lean_replay.txt",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/root/independent_w6_nonvanishing_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_w6_arithmetic_radical_cross.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6RadicalRetainedCrossFinite.lean"
+      ],
+      "registered_boundary": "True literal N=41^n odd rational-twist inverse Fourier root amplitudes are exact finite algebraic-frequency exponential polynomials. Bare arithmetic radical coherent autocorrelation 1 and actual suppression; bare distinct-geometric outside-radical retained sum negative near −(m−1), Lindemann-Weierstrass yields exact finite nonvanishing/transcendence/nonattainment of incompatible algebraic constants for actual algebraic τ. Actual canonical V=4+retained signed cross+o(1), magnitude/sign/limit of retained cross not proved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1959",
+      "state": "proved",
+      "title": "Quantitative limits of native diffuse phase dephasing from microscopic diffusion and covariance budgets",
+      "source": "mathematics/fixed-map/native_diffuse_phase_dephasing_rate_limit.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 108324
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1946",
+        "BGS-TRACE-1952",
+        "BGS-TRACE-1953"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_fifteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/holonomy/diffuse_rate_limit_replay.json",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/holonomy/diffuse_rate_limit_lean_replay.txt",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/holonomy/independent_holonomy_dlr_charge_and_rate_limit_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_diffuse_phase_rate_limit.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDiffusePhaseRateLimitFinite.lean"
+      ],
+      "registered_boundary": "Maintained actual high-rank micro diffusion qualitative; quantitative necessary b_N budget of current single-cut weak-transfer proof, arc average lower bound yields ε=o(N^-3/4) for that method, ideal dyadic hypothetical rate, covariance conditions and synthetic isotropic-charge sensitivity. No universal actual noise impossibility or true generic charge classification; exact phase-family remains unresolved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1960",
+      "state": "proved",
+      "title": "Uniform simultaneous overlapping-subset collective affine monitor gap via exact membership atom invariant angle",
+      "source": "mathematics/fixed-map/native_overlapping_subset_collective_monitor_atom_gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 108376
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1943",
+        "BGS-TRACE-1948",
+        "BGS-TRACE-1955"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_fifteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/coherent/overlapping_subset_collective_monitor_atom_gap_replay.txt",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/coherent/overlapping_subset_collective_monitor_atom_gap_lean_replay.txt",
+        "evidence/research/hilbert_fifteenth_wave_20261228/originals/fifteenth-wave/root/independent_overlapping_atom_gap_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_overlapping_subset_collective_monitor_atom_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OverlappingSubsetCollectiveAtomGapFinite.lean"
+      ],
+      "registered_boundary": "Actual simultaneous overlapping fixed subset collective affine total-hop monitors covering r tapes, exact dimension-free bounded commutator word angle identifies membership atom permutation/derangement product invariant span. Uniform log² complementary triple gap, full gap if any nonzero residue or singleton atom; arbitrary finer projection nuclear rank budget. Fuzzy complete Hamming-ball exact sign-distinct IE with opposite pair atom augmentation, seam rotation invariant coefficient; actual deterministic canonical deletion of specified markers, not arbitrary asynchronous or full unmarked remainder.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -84808,6 +85056,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_coarse_affine_ehrenfest_window_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1957"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_coherent_fixed_word_subcritical_harmonics.md",
       "topics": [
         "fixed-map"
@@ -85392,6 +85649,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_diffuse_phase_dephasing_rate_limit.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1959"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_diffuse_phase_dlr_transfer_and_static_charge_filter.md",
       "topics": [
         "fixed-map"
@@ -85487,6 +85753,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1112"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_equal_clock_approximate_piecewise_affine_partner_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1956"
       ]
     },
     {
@@ -86584,6 +86859,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1494"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_half_density_pair_template_entropy_coverage.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_half_density_winding_reciprocal_barrier.md",
@@ -87694,6 +87976,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_overlapping_subset_collective_monitor_atom_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1960"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md",
       "topics": [
         "fixed-map"
@@ -88571,6 +88862,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_sign_distinct_collective_total_hamming_ball_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1955"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md",
       "topics": [
         "fixed-map"
@@ -89418,6 +89718,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1039"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1958"
       ]
     },
     {

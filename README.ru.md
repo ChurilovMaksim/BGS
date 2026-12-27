@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1869 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1954.**
-Доказано в заявленном объёме: 1798; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1875 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1960.**
+Доказано в заявленном объёме: 1804; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1960](mathematics/fixed-map/native_overlapping_subset_collective_monitor_atom_gap.md) | Uniform simultaneous overlapping-subset collective affine monitor gap via exact membership atom invariant angle | proved |
+| [BGS-TRACE-1959](mathematics/fixed-map/native_diffuse_phase_dephasing_rate_limit.md) | Quantitative limits of native diffuse phase dephasing from microscopic diffusion and covariance budgets | proved |
+| [BGS-TRACE-1958](mathematics/fixed-map/native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md) | Actual W6 radical coherent autocorrelation and retained distinct-geometric signed cross nonvanishing | proved |
+| [BGS-TRACE-1957](mathematics/fixed-map/native_coarse_affine_ehrenfest_window_obstruction.md) | Native coarse affine Ehrenfest-window near-survival on full permutation complement | proved |
+| [BGS-TRACE-1956](mathematics/fixed-map/native_equal_clock_approximate_piecewise_affine_partner_deletion.md) | Actual equal-clock approximate piecewise affine partner absolute deletion and half-density template coverage | proved |
+| [BGS-TRACE-1955](mathematics/fixed-map/native_sign_distinct_collective_total_hamming_ball_deletion.md) | Exact native sign-distinct collective fuzzy Hamming-ball deletion with explicit invariant coefficient | proved |
 | [BGS-TRACE-1954](mathematics/fixed-map/native_weak_rank_port_anneal_exact_retention.md) | Exact weak rank-port phase annealing retention of the native deterministic intensity | proved |
 | [BGS-TRACE-1953](mathematics/fixed-map/native_generator_phase_diffuse_super_planck_local_rigidity.md) | Actual diffuse super-Planck generator-diagonal local spectral rigidity | proved |
 | [BGS-TRACE-1952](mathematics/fixed-map/native_static_exterior_rounding_barrier_and_phase_family_rigidity.md) | Nearby simple unitary static-exterior Planck barrier and exact generator-phase family rigidity | proved |
@@ -138,12 +144,6 @@ $$
 | [BGS-TRACE-1947](mathematics/fixed-map/conditioned_mark_pin_obstruction_companion.md) | Conditioned marked scalar pin non-identifiability under affine and sparse phase laws | proved |
 | [BGS-TRACE-1946](mathematics/fixed-map/native_planck_spectral_rounding_robust_marked_design_barrier.md) | Planck spectral rounding robustness barrier for fixed-pin inference from marked designs | proved |
 | [BGS-TRACE-1945](mathematics/fixed-map/marked_gaussian_raw_mass_sign_distinct_pin_information_obstruction.md) | Information-theoretic obstruction to deterministic pin inference from marked Gaussian and raw mass data | proved |
-| [BGS-TRACE-1944](mathematics/fixed-map/native_sign_distinct_activity_dephasing_polynomial.md) | Actual deterministic sign-distinct activity dephasing polynomial and low-activity coefficient suppression | proved |
-| [BGS-TRACE-1943](mathematics/fixed-map/native_raw_collective_column_zero_reduction.md) | Actual raw collective total-offset calendar reduction with all fixed-order permutation rank bound | proved |
-| [BGS-TRACE-1942](mathematics/fixed-map/native_static_one_endpoint_macroblock_gap.md) | Actual static one-endpoint signed macroblock gap with varying microscopic relabeling | proved |
-| [BGS-TRACE-1941](mathematics/fixed-map/native_sparse_affine_conditioned_collective_design.md) | Sparse affine conditioned collective moment law with exact fiber probability penalty | proved |
-| [BGS-TRACE-1940](mathematics/fixed-map/native_sparse_minorized_collective_design.md) | Sparse variable minorized actual collective phase-marked design and deterministic windows | proved |
-| [BGS-TRACE-1939](mathematics/fixed-map/native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md) | Uniform arbitrary affine collective total-hop calendars and linearly conditioned marked Gaussian design | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
