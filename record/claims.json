@@ -293,29 +293,34 @@
       "id": "BGS-FM-005",
       "title": "Actual frozen-kick Jacobi decomposition and exact low-rank obstruction",
       "state": "proved",
-      "ledger_status": "PROJECT PROOF + EXTERNAL-THEOREM + AUTHOR CHECK + FINITE FLOAT DIAGNOSTICS (SVD AT t=0.4; NOT FROZEN-TAU NUMERICS)",
+      "ledger_status": "PROJECT PROOF + EXTERNAL-THEOREM + AUTHOR CHECK + FINITE FLOAT DIAGNOSTICS (SVD AT t=0.4; NOT FROZEN-TAU NUMERICS); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/frozen_kick_rank_boundary.md",
       "dependencies": [],
       "external_dependencies": [
         "EXT-EV-2015"
       ],
       "evidence": [
-        "archive/evidence/20260923/frozen_kick_rank.json"
+        "archive/evidence/20260923/frozen_kick_rank.json",
+        "record/audits/legacy_batch2_20261227/fm005007.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm005007.txt"
       ],
       "verifiers": [
-        "computations/verification/frozen_kick_rank.py"
+        "computations/verification/frozen_kick_rank.py",
+        "computations/verification/verify_legacy_fm005007.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/Fm005007Algebra.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Exact rank bound for every odd N and algebraic nonzero kick; approximate rank bound only before eigenphase wrapping. Does not imply mixed traces or local RMT. Finite diagnostics are floating-point SVD at kick parameter t=0.4 on dimensions [3, 5, 7, 9, 15, 19, 21, 23, 35, 49, 63, 77]; they are not numerics at the frozen model value tau=10^-80 and do not by themselves establish exact rank."
+      "boundary": "Exact rank bound for every odd N and algebraic nonzero kick; approximate rank bound only before eigenphase wrapping. Does not imply mixed traces or local RMT. Finite diagnostics are floating-point SVD at kick parameter t=0.4 on dimensions [3, 5, 7, 9, 15, 19, 21, 23, 35, 49, 63, 77]; they are not numerics at the frozen model value tau=10^-80 and do not by themselves establish exact rank. Independent 2026-12-27 review: Independent raw Jacobi and rank-bound proof review, 17325 exact raw Weyl row comparisons across 75 odd dimensions; Lean recurrence uniqueness and variance arithmetic only. No full spectral-rank or exponential theorem formalization."
     },
     {
       "id": "BGS-FM-006",
       "title": "Nonlinear bracket pressure growth and frozen-map linear-normalization boundary",
       "state": "proved",
-      "ledger_status": "PROJECT PROOF + CHECKED PRIMARY EXTERNAL INPUTS + EXACT RATIONAL REGRESSION + AUTHOR CHECK",
+      "ledger_status": "PROJECT PROOF + CHECKED PRIMARY EXTERNAL INPUTS + EXACT RATIONAL REGRESSION + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/nonlinear_bracket_pressure.md",
       "dependencies": [
         "BGS-FM-001"
@@ -326,22 +331,27 @@
         "EXT-PP-1990"
       ],
       "evidence": [
-        "archive/evidence/20260923/nonlinear_pressure_variance.json"
+        "archive/evidence/20260923/nonlinear_pressure_variance.json",
+        "record/audits/legacy_batch2_20261227/fm005007.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm005007.txt"
       ],
       "verifiers": [
-        "computations/verification/nonlinear_pressure_variance.py"
+        "computations/verification/nonlinear_pressure_variance.py",
+        "computations/verification/verify_legacy_fm005007.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/Fm005007Algebra.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Classical Anosov bracket norms for the exact nonlinear map and a perturbative coefficient; no effective remainder at fixed tau, nonlinear Riesz lower theorem, quantum joint traces, BGS law or external referee/priority determination."
+      "boundary": "Classical Anosov bracket norms for the exact nonlinear map and a perturbative coefficient; no effective remainder at fixed tau, nonlinear Riesz lower theorem, quantum joint traces, BGS law or external referee/priority determination. Independent 2026-12-27 review: Independent pressure/Gibbs estimate and dual form audit, Parry–Pollicott primary locator rechecked; proof uses disjoint symbolic coding and periodic lifts. Exact Hessian/variance and Lean cone/form arithmetic only, Evertse primary source not freshly recovered."
     },
     {
       "id": "BGS-FM-007",
       "title": "Exact seven-cut frozen-generator reduction and microscopic trace-norm stability",
       "state": "proved",
-      "ledger_status": "PROJECT PROOF + RAW-WEYL INDEPENDENT MATRIX CHECK + EXACT FINITE REGRESSION + AUTHOR CHECK",
+      "ledger_status": "PROJECT PROOF + RAW-WEYL INDEPENDENT MATRIX CHECK + EXACT FINITE REGRESSION + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/frozen_seven_cut_reduction.md",
       "dependencies": [
         "BGS-FM-001",
@@ -350,22 +360,27 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "archive/evidence/20260924/frozen_seven_cut.json"
+        "archive/evidence/20260924/frozen_seven_cut.json",
+        "record/audits/legacy_batch2_20261227/fm005007.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm005007.txt"
       ],
       "verifiers": [
-        "computations/verification/frozen_seven_cut.py"
+        "computations/verification/frozen_seven_cut.py",
+        "computations/verification/verify_legacy_fm005007.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/Fm005007Algebra.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Generator, not full propagator, splits into seven paths. Entire odd-sequence local-law equivalence; unconditional pair and Abel differences O(tau/log N). Does not establish any CUE limit or independent quantum sectors."
+      "boundary": "Generator, not full propagator, splits into seven paths. Entire odd-sequence local-law equivalence; unconditional pair and Abel differences O(tau/log N). Does not establish any CUE limit or independent quantum sectors. Independent 2026-12-27 review: Independent seven cut and trace/phase-coupling review, exact cut squares and row coefficients; cyclic trace operator order made explicit. Lean finite cut constants only, logarithmic time estimates do not extend to Heisenberg time."
     },
     {
       "id": "BGS-FM-008",
       "title": "Total nonvanishing of frozen metaplectic minors and qualitative fixed-time spectral simplicity",
       "state": "proved",
-      "ledger_status": "PROJECT PROOF + FRESH INDEPENDENT INTERNAL AUDIT + PRIMARY LW STATEMENT/APPLICATION CHECK + EXACT INDEPENDENT FINITE CONTROLS (FINITE RANGES ONLY; 7|N MODEL BRANCH NOT EXERCISED)",
+      "ledger_status": "PROJECT PROOF + FRESH INDEPENDENT INTERNAL AUDIT + PRIMARY LW STATEMENT/APPLICATION CHECK + EXACT INDEPENDENT FINITE CONTROLS (FINITE RANGES ONLY; 7|N MODEL BRANCH NOT EXERCISED); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md",
       "dependencies": [
         "BGS-FM-005"
@@ -377,24 +392,29 @@
         "archive/evidence/20260924/frozen_total_minors.json",
         "record/fm008_fresh_independent_review.md",
         "archive/record/fm008_fresh_audit_mapping.json",
-        "archive/evidence/fm008_fresh_audit_20261006/promotion_receipt.json"
+        "archive/evidence/fm008_fresh_audit_20261006/promotion_receipt.json",
+        "record/audits/legacy_batch2_20261227/fm008011.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm008011.txt"
       ],
       "verifiers": [
         "computations/verification/frozen_total_minors.py",
-        "computations/verification/fm008_independent.py"
+        "computations/verification/fm008_independent.py",
+        "computations/verification/verify_legacy_fm008011.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/Fm008011Elementary.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Odd N not divisible by 7 and nonzero real algebraic coupling only. Every eigenvalue ratio is transcendental but there is no quantitative gap, mixed trace estimate, or claim at 7-divisible dimensions. Independent finite-control coverage: estimates for odd N<502; balance checks only for (N, r) scopes (3, r<4), (5, r<6), (9, r<10), (15, r<16), (25, r<6), (75, r<4), (125, r<4); dimension-rank cases (3, 5, 9, 15, 25, 35, 45). The model cross-factorization branch of fm008_independent.py is guarded by if n % 7 and is silently skipped at N=49, the sole 7-divisible test dimension.",
+      "boundary": "Odd N not divisible by 7 and nonzero real algebraic coupling only. Every eigenvalue ratio is transcendental but there is no quantitative gap, mixed trace estimate, or claim at 7-divisible dimensions. Independent finite-control coverage: estimates for odd N<502; balance checks only for (N, r) scopes (3, r<4), (5, r<6), (9, r<10), (15, r<16), (25, r<6), (75, r<4), (125, r<4); dimension-rank cases (3, 5, 9, 15, 25, 35, 45). The model cross-factorization branch of fm008_independent.py is guarded by if n % 7 and is silently skipped at N=49, the sole 7-divisible test dimension. Independent 2026-12-27 review: Independent p-adic valuation, extremal minors and Lindemann–Weierstrass application; finite selected valuation checks and Lean balance/valuation arithmetic only, not full transcendence or minor theorem.",
       "review_scope": "Fresh independent full internal audit at existing odd N>=3,7∤N scope; primary LW statement/application checked. The simple-A/nonzero-entry r1 pair-commutant leaf uses no LW. Historical author review retained."
     },
     {
       "id": "BGS-FM-009",
       "title": "Exact commutator-cube obstruction to common antiunitary reversal",
       "state": "proved",
-      "ledger_status": "CERTIFICATE-BACKED PROJECT PROOF + EXACT INTEGER REPLAY + AUTHOR CHECK",
+      "ledger_status": "CERTIFICATE-BACKED PROJECT PROOF + EXACT INTEGER REPLAY + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/frozen_common_antireversor_certificate.md",
       "dependencies": [
         "BGS-FM-001"
@@ -406,10 +426,13 @@
         "archive/evidence/20260924/antireversor/certificate_result.json",
         "archive/evidence/20260924/antireversor/certificate_polynomial.csv",
         "archive/evidence/20260924/antireversor/certificate_polynomial_7.csv",
-        "evidence/executions/20261101/lean_batch1/README.md"
+        "evidence/executions/20261101/lean_batch1/README.md",
+        "record/audits/legacy_batch2_20261227/fm008011.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm008011.txt"
       ],
       "verifiers": [
-        "computations/verification/frozen_antireversor.py"
+        "computations/verification/frozen_antireversor.py",
+        "computations/verification/verify_legacy_fm008011.py"
       ],
       "formalization": [
         "formalization/Bgs/Fm009TraceObstruction.lean",
@@ -418,13 +441,13 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "For odd N>=3 except N=7, no arbitrary common antiunitary reversing the pair (A_N,M_N). For U_N alone excludes only algebraic-entry antiunitaries; arbitrary finite-dimensional antiunitary reversors always exist."
+      "boundary": "For odd N>=3 except N=7, no arbitrary common antiunitary reversing the pair (A_N,M_N). For U_N alone excludes only algebraic-entry antiunitaries; arbitrary finite-dimensional antiunitary reversors always exist. Independent 2026-12-27 review: Independent reconstruction of both complete polynomial tables and all 2415+57 cyclotomic candidates; exact survivor and finite phase congruence checks. Existing narrow Lean trace/cube algebra does not prove full cyclotomic certificate."
     },
     {
       "id": "BGS-FM-010",
       "title": "Nonvanishing of every fixed-model power trace and classification of scalar returns",
       "state": "proved",
-      "ledger_status": "PROJECT PROOF + CLASSICAL FIXED-POINT INTEGER REGRESSION (Tr(U_N^m) NOT EVALUATED) + PRIMARY LINDEMANN-WEIERSTRASS INPUT + AUTHOR CHECK",
+      "ledger_status": "PROJECT PROOF + CLASSICAL FIXED-POINT INTEGER REGRESSION (Tr(U_N^m) NOT EVALUATED) + PRIMARY LINDEMANN-WEIERSTRASS INPUT + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/frozen_arithmetic_trace_rigidity.md",
       "dependencies": [
         "BGS-FM-001",
@@ -437,18 +460,23 @@
         "archive/evidence/20260924/frozen_arithmetic_traces.json",
         "record/trace_variance_review.md",
         "archive/record/spectral_extension_promotion_mapping.json",
-        "archive/evidence/spectral_extension_20261006/promotion_receipt.json"
+        "archive/evidence/spectral_extension_20261006/promotion_receipt.json",
+        "record/audits/legacy_batch2_20261227/fm008011.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm008011.txt"
       ],
       "verifiers": [
         "computations/verification/frozen_arithmetic_traces.py",
-        "computations/verification/spectral_extensions.py"
+        "computations/verification/spectral_extensions.py",
+        "computations/verification/verify_legacy_fm008011.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/Fm008011Elementary.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex",
         "manuscript/unified_sections/spectral_extensions.tex"
       ],
-      "boundary": "For all odd N and all m>=1, Tr(U_N^m) is nonzero. Scalar power occurs only at N=7. Algebraic-entry commutant scalar for 7 not dividing N, unitary Weyl-normalizer commuter scalar at odd N>=19. No upper trace bound or microscopic universality. Separate independently reviewed one-step companion: |Tr U_N(t)|² is transcendental for every odd N>=3 except7 at nonzero real algebraic t; at7 it equals1. This does not extend squared-trace transcendence to higher powers on7|N or establish spectral simplicity. Prior all-power nonvanishing theorem and inherited source/review status remain intact. Finite regression scope: classical Weyl fixed points and one rational orbit margin for odd N<106 and m<25 only; the regression does not evaluate Tr(U_N^m). The second verifier spectral_extensions.py replays only finite cluster/pivot cases and the one-step trace-square companion.",
+      "boundary": "For all odd N and all m>=1, Tr(U_N^m) is nonzero. Scalar power occurs only at N=7. Algebraic-entry commutant scalar for 7 not dividing N, unitary Weyl-normalizer commuter scalar at odd N>=19. No upper trace bound or microscopic universality. Separate independently reviewed one-step companion: |Tr U_N(t)|² is transcendental for every odd N>=3 except7 at nonzero real algebraic t; at7 it equals1. This does not extend squared-trace transcendence to higher powers on7|N or establish spectral simplicity. Prior all-power nonvanishing theorem and inherited source/review status remain intact. Finite regression scope: classical Weyl fixed points and one rational orbit margin for odd N<106 and m<25 only; the regression does not evaluate Tr(U_N^m). The second verifier spectral_extensions.py replays only finite cluster/pivot cases and the one-step trace-square companion. Independent 2026-12-27 review: Independent Pell kernel, cyclotomic trace and algebraic-entry normalizer tests. Precise domain odd N>=3; N=1 is trivially scalar. Lean Pell/finite margin arithmetic only.",
       "proof_dependencies": [
         "mathematics/fixed-map/uniform_trace_square_transcendence.md"
       ],
@@ -458,7 +486,7 @@
       "id": "BGS-FM-011",
       "title": "Effective but submicroscopic eigenphase gap floor at the frozen algebraic coupling",
       "state": "proved",
-      "ledger_status": "PROJECT PROOF + CHECKED PRIMARY ROY THEOREM + AUTHOR CHECK",
+      "ledger_status": "PROJECT PROOF + CHECKED PRIMARY ROY THEOREM + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/frozen_effective_gap_floor.md",
       "dependencies": [
         "BGS-FM-008"
@@ -468,22 +496,27 @@
       ],
       "evidence": [
         "mathematics/fixed-map/frozen_effective_gap_floor.md",
-        "evidence/executions/20261226/historical/proofs.log"
+        "evidence/executions/20261226/historical/proofs.log",
+        "record/audits/legacy_batch2_20261227/fm008011.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm008011.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/verify_legacy_fm008011.py"
+      ],
       "formalization": [
-        "formalization/Bgs/HistoricalProofKernels.lean"
+        "formalization/Bgs/HistoricalProofKernels.lean",
+        "formalization/Bgs/Fm008011Elementary.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Odd 7-not-dividing-N only. Explicit enormous N-dependent lower gap from Roy Theorem 1.1 and discriminant height; vastly below 1/N, giving no local occupation, Abel, or CUE estimate."
+      "boundary": "Odd 7-not-dividing-N only. Explicit enormous N-dependent lower gap from Roy Theorem 1.1 and discriminant height; vastly below 1/N, giving no local occupation, Abel, or CUE estimate. Independent 2026-12-27 review: Independent primary Roy bound, heights, denominators, discriminant-gap proof; explicit finite parameter margins. Lean small arithmetic only. Gap floor remains submicroscopic."
     },
     {
       "id": "BGS-FORMAL-001",
       "title": "Active Lean graph: finite kernels and scoped Mathlib theorems",
       "state": "proved",
-      "ledger_status": "CURRENT PINNED BUILD VERIFIED; FINITE/ALGEBRAIC SCOPE",
+      "ledger_status": "CURRENT PINNED BUILD VERIFIED; FINITE/ALGEBRAIC SCOPE; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "formalization/README.md",
       "dependencies": [],
       "external_dependencies": [],
@@ -491,14 +524,15 @@
         "archive/evidence/executions/20261020/toolchain-followup/receipt.json",
         "evidence/executions/20261006/original-channel-gap/lean.log",
         "evidence/executions/20261006/original-channel-gap/integration.json",
-        "evidence/formalization/aristotle_20261027/receipt.json"
+        "evidence/formalization/aristotle_20261027/receipt.json",
+        "record/audits/legacy_batch2_20261227/formalization_scope.md"
       ],
       "verifiers": [],
       "formalization": [
         "formalization/Bgs.lean"
       ],
       "manuscript": [],
-      "boundary": "Lean 4.33.1 and the pinned Mathlib build the 29 existing and 39 added leaf modules (8776 Lake jobs, zero errors/warnings). All 589 public theorem/lemma declarations in the new Mathlib layer have only standard axioms propext, Classical.choice and Quot.sound, or none. Exact scopes are in formalization/MATHLIB_LAYER_RU.md; CUE is defined, not derived from Haar measure, and pure-loss coverage is scalar only. Legacy native_decide retains native-evaluation trust. BGS and the original signed Heisenberg hierarchy remain open."
+      "boundary": "Lean 4.33.1 and the pinned Mathlib build the 29 existing and 39 added leaf modules (8776 Lake jobs, zero errors/warnings). All 589 public theorem/lemma declarations in the new Mathlib layer have only standard axioms propext, Classical.choice and Quot.sound, or none. Exact scopes are in formalization/MATHLIB_LAYER_RU.md; CUE is defined, not derived from Haar measure, and pure-loss coverage is scalar only. Legacy native_decide retains native-evaluation trust. BGS and the original signed Heisenberg hierarchy remain open. Independent 2026-12-27 review: Historical 29+39 module and 589 declaration figures not current. On audited main 91d25a6b there are 455 direct imports and 502 Lean source files; exact formalization CI job 160697419577 passed. No new whole-graph axiom census or full analytic proof claim."
     },
     {
       "id": "BGS-INFO-001",
@@ -551,37 +585,45 @@
       "id": "BGS-RES-001",
       "title": "Sharp Fourier-line resonance coercivity",
       "state": "proved",
-      "ledger_status": "PROJECT PROOF + FRESH EXACT REGRESSION",
+      "ledger_status": "PROJECT PROOF + FRESH EXACT REGRESSION; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/resonance-cohomology/fourier_line_resonance_coercivity.md",
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
         "supplement/fixed_map/README.md",
-        "evidence/executions/20261226/historical/sept.json"
+        "evidence/executions/20261226/historical/sept.json",
+        "record/audits/legacy_batch2_20261227/res001005.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_resonance.txt"
       ],
       "verifiers": [
-        "computations/verification/bgs_20260921_regression.py"
+        "computations/verification/bgs_20260921_regression.py",
+        "computations/verification/replay_legacy_resonance.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/ResonanceFiniteAudit.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Closes Fourier-line classes in the stated coercive range; arbitrary two-dimensional analytic symbols remain open."
+      "boundary": "Closes Fourier-line classes in the stated coercive range; arbitrary two-dimensional analytic symbols remain open. Independent 2026-12-27 review: Independent Fourier-line coercivity, absolute Green–Kubo, Sobolev bridge and sharp multiplicative-box proof; 1728 exact signed orbit coefficients. Lean recurrence and reciprocal algebra only."
     },
     {
       "id": "BGS-RES-002",
       "title": "Local-jet resonance obstruction",
       "state": "proved",
-      "ledger_status": "EXACT LOCAL CONSTRUCTION + FRESH SYMBOLIC REGRESSION",
+      "ledger_status": "EXACT LOCAL CONSTRUCTION + FRESH SYMBOLIC REGRESSION; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/resonance-cohomology/local_jet_resonance_obstruction.md",
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
         "supplement/fixed_map/README.md",
-        "evidence/executions/20261226/historical/sept.json"
+        "evidence/executions/20261226/historical/sept.json",
+        "record/audits/legacy_batch2_20261227/res001005.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_resonance.txt"
       ],
       "verifiers": [
-        "computations/verification/bgs_20260921_regression.py"
+        "computations/verification/bgs_20260921_regression.py",
+        "computations/verification/replay_legacy_resonance.py"
       ],
       "formalization": [
         "formalization/Bgs/Mathlib/LocalJetObstruction.lean"
@@ -589,7 +631,7 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Local polynomial counterexample; not a periodic torus counterexample."
+      "boundary": "Local polynomial counterexample; not a periodic torus counterexample. Independent 2026-12-27 review: Independent finite local sextic bracket and monomial inversion replay plus substantial preexisting Lean local polynomial coverage. No torus-periodic counterexample or nonlinear global inference."
     },
     {
       "id": "BGS-RES-003",
@@ -613,13 +655,14 @@
       "id": "BGS-RES-004",
       "title": "Smooth finite-orbit Poisson-bracket lag independence",
       "state": "proved",
-      "ledger_status": "PROJECT PROOF + INTERNAL AUDIT + EXACT FINITE REGRESSION",
+      "ledger_status": "PROJECT PROOF + INTERNAL AUDIT + EXACT FINITE REGRESSION; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/resonance-cohomology/finite_orbit_resonance_rigidity.md",
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
         "archive/evidence/20260922/finite_orbit_exact.json",
-        "archive/evidence/20260922/finite_orbit_cpp.json"
+        "archive/evidence/20260922/finite_orbit_cpp.json",
+        "record/audits/legacy_batch2_20261227/res001005.md"
       ],
       "verifiers": [
         "computations/verification/finite_orbit_resonance.py",
@@ -629,27 +672,32 @@
       "manuscript": [
         "manuscript/unified_sections/finite_orbit_resonance.tex"
       ],
-      "boundary": "A fixed finite number of signed A-frequency orbits, smooth observables and finite lag combinations. The analytic infinite-orbit and quantum BGS targets remain open."
+      "boundary": "A fixed finite number of signed A-frequency orbits, smooth observables and finite lag combinations. The analytic infinite-orbit and quantum BGS targets remain open. Independent 2026-12-27 review: Independent large-gap, Laurent common-factor and finite signed-orbit rigidity proof; separately reran existing 8 matrices, 2976 channels and 28520 cross-pattern check. Scope only finite-orbit symbols."
     },
     {
       "id": "BGS-RES-005",
       "title": "Full-lag uniform classical Riesz gap for the frozen physical symbol under linear transport",
       "state": "proved",
-      "ledger_status": "PROJECT PROOF + SEPARATE INTERNAL REVIEW + EXACT SYMBOL CERTIFICATE",
+      "ledger_status": "PROJECT PROOF + SEPARATE INTERNAL REVIEW + EXACT SYMBOL CERTIFICATE; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/resonance-cohomology/frozen_full_lag_resonance.md",
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "archive/evidence/20260923/frozen_full_lag_gap.json"
+        "archive/evidence/20260923/frozen_full_lag_gap.json",
+        "record/audits/legacy_batch2_20261227/res001005.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_resonance.txt"
       ],
       "verifiers": [
-        "computations/verification/frozen_full_lag_gap.py"
+        "computations/verification/frozen_full_lag_gap.py",
+        "computations/verification/replay_legacy_resonance.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/ResonanceFiniteAudit.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "All positive lags and all linear-map translates; stable for arbitrary M1 perturbations of radius 1/100. Does not cover nonlinear transport, quantum Heisenberg traces, or BGS."
+      "boundary": "All positive lags and all linear-map translates; stable for arbitrary M1 perturbations of radius 1/100. Does not cover nonlinear transport, quantum Heisenberg traces, or BGS. Independent 2026-12-27 review: Independent all-lag classical frozen-symbol cone, normal form, Parseval and perturbation proof; exact numerical rational margins and recurrence. Existing finite symbol replay separately rerun; no nonlinear or quantum transport claim."
     },
     {
       "id": "BGS-RES-006",
@@ -702,7 +750,7 @@
       "id": "BGS-RET-001",
       "title": "Harmonic return law for the actual kicked Pell propagator",
       "state": "proved",
-      "ledger_status": "EXACT + EXTERNAL-THEOREM",
+      "ledger_status": "EXACT + EXTERNAL-THEOREM; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/pell/pell_harmonic_returns.md",
       "dependencies": [
         "BGS-RET-002"
@@ -712,37 +760,43 @@
       ],
       "evidence": [
         "evidence/certificates/pell_harmonic_returns_20260910/manifest.json",
-        "evidence/certificates/pell_harmonic_returns_20260910/result.json"
+        "evidence/certificates/pell_harmonic_returns_20260910/result.json",
+        "record/audits/legacy_batch2_20261227/returns.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_returns.txt"
       ],
       "verifiers": [
-        "computations/verification/pell_harmonic_returns.py"
+        "computations/verification/pell_harmonic_returns.py",
+        "computations/verification/replay_legacy_returns.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/pell_harmonic_returns.tex"
       ],
-      "boundary": "Fixed multiplicity m and logarithmic return times mK at the vanishing kick epsilon=tau/sqrt(2K); harmonics are sampled; not Heisenberg-scale microscopic BGS. The free unitary Brownian endpoint identification uses Demni (EXT-DEMNI-2016). Computational controls: exact diagram/lattice checks plus complex128 matrix controls at K=3, 5 with the single value epsilon=0.23 only."
+      "boundary": "Fixed multiplicity m and logarithmic return times mK at the vanishing kick epsilon=tau/sqrt(2K); harmonics are sampled; not Heisenberg-scale microscopic BGS. The free unitary Brownian endpoint identification uses Demni (EXT-DEMNI-2016). Computational controls: exact diagram/lattice checks plus complex128 matrix controls at K=3, 5 with the single value epsilon=0.23 only. Independent 2026-12-27 review: Independent Bessel expansion, cyclic lattice, uniform all-order truncation, endpoint enumeration, proof and primary Demni formula rechecked. Exact independent signs, traces, chord diagrams and geometry. Fixed multiplicity, vanishing kick and sampled harmonics only."
     },
     {
       "id": "BGS-RET-002",
       "title": "Harmonic-scale global transition in the fixed Pell cat map",
       "state": "proved",
-      "ledger_status": "EXACT",
+      "ledger_status": "EXACT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/pell/pell_harmonic_transition.md",
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
         "evidence/certificates/pell_harmonic_transition_20260909/manifest.json",
-        "evidence/certificates/pell_harmonic_transition_20260909/result.json"
+        "evidence/certificates/pell_harmonic_transition_20260909/result.json",
+        "record/audits/legacy_batch2_20261227/returns.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_returns.txt"
       ],
       "verifiers": [
-        "computations/verification/pell_harmonic_transition.py"
+        "computations/verification/pell_harmonic_transition.py",
+        "computations/verification/replay_legacy_returns.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/pell_harmonic_transition.tex"
       ],
-      "boundary": "Global compressed-observable law; not local eigenphase statistics of a fixed propagator."
+      "boundary": "Global compressed-observable law; not local eigenphase statistics of a fixed propagator. Independent 2026-12-27 review: Independent parity and unit restrictions, large-gap and pairings, phase-average L2 variance, graphon continuity and moment determinacy. Exact finite signs, geometric and combinatorial checks, no Lean for limit. Global compressed-law only."
     },
     {
       "id": "BGS-TRACE-001",
@@ -879,53 +933,65 @@
       "id": "BGS-TRACE-006",
       "title": "Clustered Abel lower bound and simple-spectrum Heisenberg-window falsifier",
       "state": "proved",
-      "ledger_status": "EXACT ELEMENTARY PROOF + INTERNAL AUTHOR CHECK",
+      "ledger_status": "EXACT ELEMENTARY PROOF + INTERNAL AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/trace-bridge/clustered_abel_window_boundary.md",
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "mathematics/trace-bridge/clustered_abel_window_boundary.md"
+        "mathematics/trace-bridge/clustered_abel_window_boundary.md",
+        "record/audits/legacy_batch2_20261227/trace006008cue.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_abel_cue.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_abel_cue.py"
+      ],
       "formalization": [
         "formalization/Bgs/Mathlib/AbelPoisson.lean"
       ],
       "manuscript": [],
-      "boundary": "Abstract unitary spectra. The Abel consequence for the compensated Pell family depends on its separate project pinning theorem; no frozen-map mixed cancellation is asserted."
+      "boundary": "Abstract unitary spectra. The Abel consequence for the compensated Pell family depends on its separate project pinning theorem; no frozen-map mixed cancellation is asserted. Independent 2026-12-27 review: Independent clustered Abel lower bound and finite simple-spectrum falsifier proof with exact rational grouped positivity and floor spectra. Existing Lean finite kernel, not a theorem for frozen V."
     },
     {
       "id": "BGS-TRACE-007",
       "title": "Universal sharp Abel lower bound attained by the clock spectrum",
       "state": "proved",
-      "ledger_status": "EXACT + CHECKED COHN–KUMAR THEOREM 1.2",
+      "ledger_status": "EXACT + CHECKED COHN–KUMAR THEOREM 1.2; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/fixed_map_resolvent_frontier.md",
       "dependencies": [],
       "external_dependencies": [
         "EXT-CK-2006"
       ],
       "evidence": [
-        "mathematics/fixed-map/fixed_map_resolvent_frontier.md"
+        "mathematics/fixed-map/fixed_map_resolvent_frontier.md",
+        "record/audits/legacy_batch2_20261227/trace006008cue.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_abel_cue.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_abel_cue.py"
+      ],
       "formalization": [
         "formalization/Bgs/Mathlib/ClockFloor.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Every finite unitary spectrum and s>0. The bound is attained by the regular N-gon and the CUE benchmark is strictly larger; no uniform excess over the clock floor or frozen-model limit is proved."
+      "boundary": "Every finite unitary spectrum and s>0. The bound is attained by the regular N-gon and the CUE benchmark is strictly larger; no uniform excess over the clock floor or frozen-model limit is proved. Independent 2026-12-27 review: Independent Cohn–Kumar Theorem 1.2 hypotheses and universal sharp Abel floor, exact rational clock controls; preexisting Lean proves universal finite clock floor, not microscopic universality."
     },
     {
       "id": "BGS-TRACE-008",
       "title": "Two-clock falsifier for sufficiency of the CUE Gram second moment",
       "state": "proved",
-      "ledger_status": "ELEMENTARY CONSTRUCTION + AUTHOR CHECK; SHARED COMPUTATIONAL CONTROL IS FLOAT64 DIAGONAL-ONLY (SEE BGS-RES-006)",
+      "ledger_status": "ELEMENTARY CONSTRUCTION + AUTHOR CHECK; SHARED COMPUTATIONAL CONTROL IS FLOAT64 DIAGONAL-ONLY (SEE BGS-RES-006); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/trace-bridge/two_clock_gram_falsifier.md",
       "dependencies": [],
       "external_dependencies": [],
-      "evidence": [],
+      "evidence": [
+        "record/audits/legacy_batch2_20261227/trace006008cue.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_abel_cue.txt"
+      ],
       "verifiers": [
-        "computations/verification/gram_resolvent_normalization.py"
+        "computations/verification/gram_resolvent_normalization.py",
+        "computations/verification/replay_legacy_abel_cue.py"
       ],
       "formalization": [
         "formalization/Bgs/Mathlib/TwoClock.lean"
@@ -933,63 +999,77 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Abstract simple odd unitary spectra, weakly Haar with unit-interval occupancy at most three, all power traces nonzero, and Gram second moment tending to 4/3, yet pair Abel limit differs from CUE. Not the maintained frozen propagator."
+      "boundary": "Abstract simple odd unitary spectra, weakly Haar with unit-interval occupancy at most three, all power traces nonzero, and Gram second moment tending to 4/3, yet pair Abel limit differs from CUE. Not the maintained frozen propagator. Independent 2026-12-27 review: Independent even/odd two-clock construction, Gram and Fourier residual checks; existing Lean covers even finite clock, not odd transcendence or limit. No actual map realization."
     },
     {
       "id": "BGS-CUE-001",
       "title": "Stable singular pair energy in Haar CUE and weak-local obstruction",
       "state": "proved",
-      "ledger_status": "PROJECT DEDUCTION + CHECKED BEN AROUS–BOURGADE THEOREM 1.1 + AUTHOR CHECK",
+      "ledger_status": "PROJECT DEDUCTION + CHECKED BEN AROUS–BOURGADE THEOREM 1.1 + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/spectral-obstructions/cue_singular_energy.md",
       "dependencies": [],
       "external_dependencies": [
         "EXT-BAB-2013"
       ],
-      "evidence": [],
-      "verifiers": [
-        "computations/verification/cue_singular_energy.py"
+      "evidence": [
+        "record/audits/legacy_batch2_20261227/trace006008cue.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_abel_cue.txt"
       ],
-      "formalization": [],
+      "verifiers": [
+        "computations/verification/cue_singular_energy.py",
+        "computations/verification/replay_legacy_abel_cue.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CueFiniteAudit.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Haar U(N) only: stable limit for inverse chord powers 3/2<p<3 and exact p=2 mean. Weak local limits do not control unregularized pair energy. No transfer to the maintained deterministic map, and novelty/priority is unestablished."
+      "boundary": "Haar U(N) only: stable limit for inverse chord powers 3/2<p<3 and exact p=2 mean. Weak local limits do not control unregularized pair energy. No transfer to the maintained deterministic map, and novelty/priority is unestablished. Independent 2026-12-27 review: Independent primary Ben Arous–Bourgade gap intensity normalization, signed phase stability, ordered-pair/tail/centering and Levy coefficient audit. Exact finite arithmetic; Lean normalization/counting constants only, not point process theorem."
     },
     {
       "id": "BGS-FLOW-001",
       "title": "Uniform finite coboundary eigenphase-flow bound and sharpness sequence",
       "state": "proved",
-      "ledger_status": "EXACT FINITE-N PROJECT PROOF + FINITE CONTROLS + AUTHOR CHECK",
+      "ledger_status": "EXACT FINITE-N PROJECT PROOF + FINITE CONTROLS + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/coboundary_spectral_flow_bound.md",
       "dependencies": [],
       "external_dependencies": [],
-      "evidence": [],
+      "evidence": [
+        "record/audits/legacy_batch2_20261227/flow001004.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_flow001004.txt"
+      ],
       "verifiers": [
-        "computations/verification/coboundary_flow.py"
+        "computations/verification/coboundary_flow.py",
+        "computations/verification/replay_legacy_flow001004.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Any finite unitary U and Hermitian G; optimal leading coefficient on an abstract clock sequence. Small-displacement limit requires unproved quantitative Birkhoff and nested-commutator hypotheses for the maintained map. Second-order normal form is earlier project work."
+      "boundary": "Any finite unitary U and Hermitian G; optimal leading coefficient on an abstract clock sequence. Small-displacement limit requires unproved quantitative Birkhoff and nested-commutator hypotheses for the maintained map. Second-order normal form is earlier project work. Independent 2026-12-27 review: Independent spectral flow normal form, sharp example and exact noncommuting BCH through second order. No actual fixed-map small perturbation beyond stated regime."
     },
     {
       "id": "BGS-FLOW-002",
       "title": "Coboundary kicks have sine curvature but no infinitesimal Dyson diffusion",
       "state": "proved",
-      "ledger_status": "EXACT FINITE-N PROJECT CALCULATION + FINITE GUE-BASIS CHECK + AUTHOR CHECK",
+      "ledger_status": "EXACT FINITE-N PROJECT CALCULATION + FINITE GUE-BASIS CHECK + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/coboundary_spectral_flow_bound.md",
       "dependencies": [],
       "external_dependencies": [],
-      "evidence": [],
+      "evidence": [
+        "record/audits/legacy_batch2_20261227/flow001004.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_flow001004.txt"
+      ],
       "verifiers": [
-        "computations/verification/coboundary_flow.py"
+        "computations/verification/coboundary_flow.py",
+        "computations/verification/replay_legacy_flow001004.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Simple-spectrum phase curvature and Gaussian expansion at second order in kick time only; fourth-order centered covariance is treated in BGS-FLOW-003. Neither calculation proves CUE for the fixed map."
+      "boundary": "Simple-spectrum phase curvature and Gaussian expansion at second order in kick time only; fourth-order centered covariance is treated in BGS-FLOW-003. Neither calculation proves CUE for the fixed map. Independent 2026-12-27 review: Independent exact sine curvature at 20 rational phase pairs and absence of infinitesimal Dyson diffusion through second order; finite control and analytic proof remain distinct."
     },
     {
       "id": "BGS-FM-012",
@@ -1020,28 +1100,33 @@
       "id": "BGS-FLOW-003",
       "title": "Quadratic coboundary covariance, ellipticity, corrected Dyson generator and transfer boundaries",
       "state": "proved",
-      "ledger_status": "EXACT FINITE-N PROJECT DERIVATION + BASIS CHECKS + EXACT HAAR U(4) INTEGRAL + AUTHOR CHECK",
+      "ledger_status": "EXACT FINITE-N PROJECT DERIVATION + BASIS CHECKS + EXACT HAAR U(4) INTEGRAL + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/quadratic_coboundary_noise.md",
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
         "archive/evidence/20260928/quadratic_coboundary_noise.json",
-        "archive/evidence/20260928/quadratic_noise_manifest.json"
+        "archive/evidence/20260928/quadratic_noise_manifest.json",
+        "record/audits/legacy_batch2_20261227/flow001004.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_flow001004.txt"
       ],
       "verifiers": [
-        "computations/verification/quadratic_coboundary_noise.py"
+        "computations/verification/quadratic_coboundary_noise.py",
+        "computations/verification/replay_legacy_flow001004.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/Flow001004Elementary.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "External Gaussian noise at a fixed unitary. Pair-generator comparison needs microscopic occupancy. No uniform diffusion limit, deterministic noise removal, all-order trace estimate, or novelty claim; original coboundary only has a fixed-N fourth-order covariance statement."
+      "boundary": "External Gaussian noise at a fixed unitary. Pair-generator comparison needs microscopic occupancy. No uniform diffusion limit, deterministic noise removal, all-order trace estimate, or novelty claim; original coboundary only has a fixed-N fourth-order covariance statement. Independent 2026-12-27 review: Independent Wick covariance of 1412 entries incl degenerate spectra, permutation-pair Haar U(4) integral exact defect 33/8, generator and corrected drifts. Lean finite harmonic and Haar arithmetic only."
     },
     {
       "id": "BGS-FLOW-004",
       "title": "Quantitative raw-noise/Dyson coupling and phase-averaged local transfer",
       "state": "proved",
-      "ledger_status": "PROJECT PROOF + AUTHOR CHECK + FINITE CONTROLS",
+      "ledger_status": "PROJECT PROOF + AUTHOR CHECK + FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/quadratic_noise_coupling.md",
       "dependencies": [
         "BGS-FLOW-003"
@@ -1049,16 +1134,21 @@
       "external_dependencies": [],
       "evidence": [
         "archive/evidence/20260929/quadratic_noise_dynamics.json",
-        "archive/evidence/20260929/quadratic_noise_manifest.json"
+        "archive/evidence/20260929/quadratic_noise_manifest.json",
+        "record/audits/legacy_batch2_20261227/flow001004.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_flow001004.txt"
       ],
       "verifiers": [
-        "computations/verification/quadratic_noise_dynamics.py"
+        "computations/verification/quadratic_noise_dynamics.py",
+        "computations/verification/replay_legacy_flow001004.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/Flow001004Elementary.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Same initial matrix; bounded first two traces for microscopic operator coupling at t log N -> 0; weak local comparison requires t(1+|p1|²+|p2|²) -> 0. No deterministic noise removal, arbitrary-start Dyson relaxation, or unbounded local moments."
+      "boundary": "Same initial matrix; bounded first two traces for microscopic operator coupling at t log N -> 0; weak local comparison requires t(1+|p1|²+|p2|²) -> 0. No deterministic noise removal, arbitrary-start Dyson relaxation, or unbounded local moments. Independent 2026-12-27 review: Independent stochastic coupling, Gronwall/stopping, dilation and averaged count transfer; Hermitian real/imaginary parts explicit. Exact residual/root/moment constants and Lean arithmetic only, no SDE path theorem formalization."
     },
     {
       "id": "BGS-FLOW-005",

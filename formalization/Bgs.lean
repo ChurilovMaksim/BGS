@@ -571,3 +571,9 @@ import Bgs.CayleyGeneralAlgebra
 import Bgs.Fm002004Elementary
 import Bgs.TraceBridgeFinite
 import Bgs.LegacyAdjointResolventFinite
+
+import Bgs.Fm005007Algebra
+import Bgs.Fm008011Elementary
+import Bgs.ResonanceFiniteAudit
+import Bgs.CueFiniteAudit
+import Bgs.Flow001004Elementary

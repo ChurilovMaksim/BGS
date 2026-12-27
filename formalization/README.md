@@ -727,3 +727,17 @@ and discrepancy bounds), and [LegacyAdjointResolventFinite](Bgs/LegacyAdjointRes
 Compilation is checked by exact-head CI; no full analytical CLT, imported
 point-count theorem, Poisson summation, Schwartz limit, or BGS conclusion
 is thereby formalized. See the [independent per-claim audit](../record/audits/legacy_batch1_20261227/review_receipt.json).
+
+### Second independent historical audit (27 December 2026)
+
+Five additional partial modules record only constituent algebra:
+[Fm005007Algebra](Bgs/Fm005007Algebra.lean),
+[Fm008011Elementary](Bgs/Fm008011Elementary.lean),
+[ResonanceFiniteAudit](Bgs/ResonanceFiniteAudit.lean),
+[CueFiniteAudit](Bgs/CueFiniteAudit.lean), and
+[Flow001004Elementary](Bgs/Flow001004Elementary.lean).
+These do not formalize the imported pressure, transcendence, point process,
+stochastic path, or microscopic-limit theorems. The existing FORMAL-001
+counts in its original receipt are historical; see the
+[current scoped review](../record/audits/legacy_batch2_20261227/formalization_scope.md).
+Exact-head CI compilation is required for the new finite declarations.

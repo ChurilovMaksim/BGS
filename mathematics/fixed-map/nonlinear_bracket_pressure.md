@@ -101,18 +101,13 @@ m(C)\asymp e^{-S_r\phi(x)},\qquad
 $$
 
 Thus $\int_C e^{2S_r\phi}\,dm\asymp
-e^{rP_F(\phi)}\mu_\phi(C)$. Markov boundary ambiguities have zero Gibbs
-measure; equivalently these comparisons can be made first on the two-sided
-coding and then projected. Summing over words yields
+e^{rP_F(\phi)}\mu_\phi(C)$. Make these comparisons on the two-sided symbolic coding itself, not on possibly overlapping projected cylinders. The finite-to-one factor preserves entropy and pressure for the pulled-back potentials and their equilibrium measures project to the stated base measures. Summing over the disjoint symbolic words yields
 
 $$
 \int e^{2S_r\phi}\,dm\asymp e^{rP_F(\phi)}.             \tag{6}
 $$
 
-For *any* nonempty open sets $V,W$, select two finite symbolic cylinders
-whose projected interiors lie in $V,W$. Enlarging the word length at either
-end changes the constants but not the exponent. The Gibbs comparison and
-mixing of $\mu_\phi$ then give, for all sufficiently large $r$,
+For *any* nonempty open sets $V,W$, choose finite cylinders contained in their nonempty open inverse images under the coding factor. The endpoint constraints on the symbolic words add only fixed lengths at either end. The mixing symbolic equilibrium measure gives a uniformly positive measure to the first cylinder intersected with the shifted second cylinder for large $r$. Gibbs comparison on this disjoint cylinder partition and projection give, for all sufficiently large $r$,
 
 $$
 \int_{V\cap F^{-r}W}e^{2S_r\phi}\,dm
@@ -171,7 +166,7 @@ $$
 in the order $(0,0),(0,1/2),(1/2,0),(1/2,1/2)$. For nonzero $\kappa$
 these give distinct positive unstable multipliers (the traces stay $>2$
 throughout the stated range). A potential cohomologous to a constant must
-take the same value at every fixed point, so $\phi_\kappa$ is not one.
+take the same value at every fixed point, so $\phi_\kappa$ is not one. The same obstruction holds for the pulled-back symbolic potential: the finite fibre of each base fixed point contains a periodic symbolic lift, and its per-step average equals the value at that fixed point.
 Strict convexity of $t\mapsto P_\kappa(t\phi_\kappa)$ then implies
 
 $$
@@ -298,7 +293,7 @@ global novelty determination is claimed.
 - [Ruelle (1978), *An inequality for the entropy of differentiable maps*,
   Theorem 2](https://www.ihes.fr/~ruelle/PUBLICATIONS/%5B51%5D.pdf): entropy upper bound for arbitrary invariant measures.
 - [Parry--Pollicott (1990), *Zeta functions and the periodic orbit structure
-  of hyperbolic dynamics*](https://smf.emath.fr/system/files/filepdf/AST_1990__187-188__1_0.pdf): Appendix III, Markov coding; Theorem 2.2 and Chapter 3, Gibbs estimates and variational principle; Propositions 4.7, 4.11, 4.12, analyticity, pressure variance and strict convexity. Passing from their mixing symbolic model to the Anosov diffeomorphism uses its Markov coding, with boundary sets of equilibrium measure zero.
+  of hyperbolic dynamics*](https://smf.emath.fr/system/files/filepdf/AST_1990__187-188__1_0.pdf): Appendix III, Markov coding; Theorem 2.2 and Chapter 3, Gibbs estimates and variational principle; Propositions 4.7, 4.11, 4.12, analyticity, pressure variance and strict convexity. Passing from their mixing symbolic model to the Anosov diffeomorphism uses its finite-to-one Markov coding and projection of the pulled-back equilibrium states.
 
 These are pre-existing thermodynamic-formalism results. The model-specific
 pressure computation and the precise failure of the linear normalization

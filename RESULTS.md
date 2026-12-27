@@ -17,7 +17,7 @@ This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one
 | refuted | 1 | Shown false as stated |
 | **total** | **1589** | |
 
-537 non-open claims link Lean 4 files, out of 506 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
+547 non-open claims link Lean 4 files, out of 511 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
 
 ## Headline results
 
@@ -248,7 +248,7 @@ The earliest corpus: arithmetic and dynamical side programmes that fix the vocab
 | `BGS-RET-001` | **proved** | Harmonic return law for the kicked Pell propagator | — | [pell_harmonic_returns.md](mathematics/pell/pell_harmonic_returns.md) |
 | `BGS-FLOW-022` | **proved** | Critical resonance law for the kicked Pell propagator | yes | [pell_floquet_normal_form.md](mathematics/pell/pell_floquet_normal_form.md) |
 | `BGS-RET-003` | **conditional** | All-orders quantum conjugacy for noncommuting return words | — | [noncommuting_return_words.md](mathematics/returns/noncommuting_return_words.md) |
-| `BGS-RES-005` | **proved** | Full-lag classical Riesz gap for the frozen symbol | — | [frozen_full_lag_resonance.md](mathematics/resonance-cohomology/frozen_full_lag_resonance.md) |
+| `BGS-RES-005` | **proved** | Full-lag classical Riesz gap for the frozen symbol | yes | [frozen_full_lag_resonance.md](mathematics/resonance-cohomology/frozen_full_lag_resonance.md) |
 | `BGS-RES-003` | **open** | All-members analytic resonance nondegeneracy | — | [open_questions.md](mathematics/open_questions.md) |
 | `BGS-FM-034` | **proved** | Fixed-strength all-orders comparison for a coboundary kick | yes | [fixed_strength_locality.md](mathematics/locality/fixed_strength_locality.md) |
 | `BGS-INFO-001` | **open** | Full vanishing-noise tomography transition | — | [open_questions.md](mathematics/open_questions.md) |
@@ -261,7 +261,7 @@ The earliest corpus: arithmetic and dynamical side programmes that fix the vocab
 | `BGS-TRACE-004` | **proved** | Every-compact-bandwidth comparison extends to Schwartz tests | — | [bandlimited_correlation_extension.md](mathematics/trace-bridge/bandlimited_correlation_extension.md) |
 | `BGS-LOOP-001` | **conditional** | Full mixed loop hierarchy implies the target compact correlations | yes | [fixed_map_resolvent_frontier.md](mathematics/fixed-map/fixed_map_resolvent_frontier.md) |
 | `BGS-FM-001` | **proved** | Classical symmetry exclusions for the frozen model | yes | [fixed_model_symmetry_theorem.md](mathematics/fixed-map/fixed_model_symmetry_theorem.md) |
-| `BGS-FM-010` | **proved** | Every power trace is nonzero; scalar returns classified | — | [frozen_arithmetic_trace_rigidity.md](mathematics/fixed-map/frozen_arithmetic_trace_rigidity.md) |
+| `BGS-FM-010` | **proved** | Every power trace is nonzero; scalar returns classified | yes | [frozen_arithmetic_trace_rigidity.md](mathematics/fixed-map/frozen_arithmetic_trace_rigidity.md) |
 | `BGS-FM-021` | **proved** | Position-chain mixing and cyclic ramp for the actual map | — | [position_chain_mixing.md](mathematics/fixed-map/position_chain_mixing.md) |
 | `BGS-TRACE-017` | **proved** | Fixed-order WKB reduction of the factorial trace hierarchy | — | [factorial_wkb_reduction.md](mathematics/fixed-map/factorial_wkb_reduction.md) |
 | `BGS-TRACE-010` | **proved** | Absolute all-order comparison against CUE is impossible (obstruction) | — | [signed_heisenberg_comparison.md](mathematics/trace-bridge/signed_heisenberg_comparison.md) |

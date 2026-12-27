@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c86d3bbce7dd3657a87d8ad5a44bfabc4c8f38c6",
+  "source_blob_sha": "876139c2d70058c596aa9e9058178528ba86fd7e",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -475,37 +475,46 @@
         "finite_control",
         "author_check",
         "external_theorem",
-        "float_numerics"
+        "float_numerics",
+        "independent_review",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
         "finite_control",
         "author_check",
         "external_theorem",
-        "float_numerics"
+        "float_numerics",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
       },
       "evidence": [
-        "archive/evidence/20260923/frozen_kick_rank.json"
+        "archive/evidence/20260923/frozen_kick_rank.json",
+        "record/audits/legacy_batch2_20261227/fm005007.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm005007.txt"
       ],
       "verifiers": [
-        "computations/verification/frozen_kick_rank.py"
+        "computations/verification/frozen_kick_rank.py",
+        "computations/verification/verify_legacy_fm005007.py"
       ],
-      "formalization": [],
-      "ledger_status": "PROJECT PROOF + EXTERNAL-THEOREM + AUTHOR CHECK + FINITE FLOAT DIAGNOSTICS (SVD AT t=0.4; NOT FROZEN-TAU NUMERICS)",
-      "boundary": "Exact rank bound for every odd N and algebraic nonzero kick; approximate rank bound only before eigenphase wrapping. Does not imply mixed traces or local RMT. Finite diagnostics are floating-point SVD at kick parameter t=0.4 on dimensions [3, 5, 7, 9, 15, 19, 21, 23, 35, 49, 63, 77]; they are not numerics at the frozen model value tau=10^-80 and do not by themselves establish exact rank.",
-      "spof": "float_only_finite_control",
-      "spof_detail": "finite control is float64/numerical only; no exact or certificate layer",
+      "formalization": [
+        "formalization/Bgs/Fm005007Algebra.lean"
+      ],
+      "ledger_status": "PROJECT PROOF + EXTERNAL-THEOREM + AUTHOR CHECK + FINITE FLOAT DIAGNOSTICS (SVD AT t=0.4; NOT FROZEN-TAU NUMERICS); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Exact rank bound for every odd N and algebraic nonzero kick; approximate rank bound only before eigenphase wrapping. Does not imply mixed traces or local RMT. Finite diagnostics are floating-point SVD at kick parameter t=0.4 on dimensions [3, 5, 7, 9, 15, 19, 21, 23, 35, 49, 63, 77]; they are not numerics at the frozen model value tau=10^-80 and do not by themselves establish exact rank. Independent 2026-12-27 review: Independent raw Jacobi and rank-bound proof review, 17325 exact raw Weyl row comparisons across 75 odd dimensions; Lean recurrence uniqueness and variance arithmetic only. No full spectral-rank or exponential theorem formalization.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
         "single_external_input_no_independent_review",
         "single_reviewer_author_check_only",
-        "single_verifier_implementation_only"
+        "single_verifier_implementation_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ]
     },
     {
@@ -516,35 +525,45 @@
         "analytic_proof",
         "exact_identity",
         "author_check",
-        "external_theorem"
+        "external_theorem",
+        "independent_review",
+        "finite_control",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
         "exact_identity",
         "author_check",
-        "external_theorem"
+        "external_theorem",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
       },
       "evidence": [
-        "archive/evidence/20260923/nonlinear_pressure_variance.json"
+        "archive/evidence/20260923/nonlinear_pressure_variance.json",
+        "record/audits/legacy_batch2_20261227/fm005007.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm005007.txt"
       ],
       "verifiers": [
-        "computations/verification/nonlinear_pressure_variance.py"
+        "computations/verification/nonlinear_pressure_variance.py",
+        "computations/verification/verify_legacy_fm005007.py"
       ],
-      "formalization": [],
-      "ledger_status": "PROJECT PROOF + CHECKED PRIMARY EXTERNAL INPUTS + EXACT RATIONAL REGRESSION + AUTHOR CHECK",
-      "boundary": "Classical Anosov bracket norms for the exact nonlinear map and a perturbative coefficient; no effective remainder at fixed tau, nonlinear Riesz lower theorem, quantum joint traces, BGS law or external referee/priority determination.",
-      "spof": "single_external_input_no_independent_review",
-      "spof_detail": "external-theorem input with no independent internal review of its application",
+      "formalization": [
+        "formalization/Bgs/Fm005007Algebra.lean"
+      ],
+      "ledger_status": "PROJECT PROOF + CHECKED PRIMARY EXTERNAL INPUTS + EXACT RATIONAL REGRESSION + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Classical Anosov bracket norms for the exact nonlinear map and a perturbative coefficient; no effective remainder at fixed tau, nonlinear Riesz lower theorem, quantum joint traces, BGS law or external referee/priority determination. Independent 2026-12-27 review: Independent pressure/Gibbs estimate and dual form audit, Parry–Pollicott primary locator rechecked; proof uses disjoint symbolic coding and periodic lifts. Exact Hessian/variance and Lean cone/form arithmetic only, Evertse primary source not freshly recovered.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
         "single_reviewer_author_check_only",
-        "single_verifier_implementation_only"
+        "single_verifier_implementation_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ]
     },
     {
@@ -556,7 +575,8 @@
         "exact_identity",
         "finite_control",
         "independent_review",
-        "author_check"
+        "author_check",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -568,23 +588,29 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
       },
       "evidence": [
-        "archive/evidence/20260924/frozen_seven_cut.json"
+        "archive/evidence/20260924/frozen_seven_cut.json",
+        "record/audits/legacy_batch2_20261227/fm005007.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm005007.txt"
       ],
       "verifiers": [
-        "computations/verification/frozen_seven_cut.py"
+        "computations/verification/frozen_seven_cut.py",
+        "computations/verification/verify_legacy_fm005007.py"
       ],
-      "formalization": [],
-      "ledger_status": "PROJECT PROOF + RAW-WEYL INDEPENDENT MATRIX CHECK + EXACT FINITE REGRESSION + AUTHOR CHECK",
-      "boundary": "Generator, not full propagator, splits into seven paths. Entire odd-sequence local-law equivalence; unconditional pair and Abel differences O(tau/log N). Does not establish any CUE limit or independent quantum sectors.",
-      "spof": "NONE",
-      "spof_detail": "no single point of failure among the inventoried layers (>=3 distinct non-analytic layers with a receipt path, and no specific ledger-admitted weakness above); this is NOT a claim of full verification, and absence of negative controls is not evidenced either way by claims.json",
+      "formalization": [
+        "formalization/Bgs/Fm005007Algebra.lean"
+      ],
+      "ledger_status": "PROJECT PROOF + RAW-WEYL INDEPENDENT MATRIX CHECK + EXACT FINITE REGRESSION + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Generator, not full propagator, splits into seven paths. Entire odd-sequence local-law equivalence; unconditional pair and Abel differences O(tau/log N). Does not establish any CUE limit or independent quantum sectors. Independent 2026-12-27 review: Independent seven cut and trace/phase-coupling review, exact cut squares and row coefficients; cyclic trace operator order made explicit. Lean finite cut constants only, logarithmic time estimates do not extend to Heisenberg time.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
-        "single_verifier_implementation_only"
+        "single_verifier_implementation_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ]
     },
     {
@@ -595,7 +621,8 @@
         "analytic_proof",
         "exact_identity",
         "finite_control",
-        "independent_review"
+        "independent_review",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -606,26 +633,33 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 4,
-        "verifiers": 2,
-        "formalization": 0
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 1
       },
       "evidence": [
         "archive/evidence/20260924/frozen_total_minors.json",
         "record/fm008_fresh_independent_review.md",
         "archive/record/fm008_fresh_audit_mapping.json",
-        "archive/evidence/fm008_fresh_audit_20261006/promotion_receipt.json"
+        "archive/evidence/fm008_fresh_audit_20261006/promotion_receipt.json",
+        "record/audits/legacy_batch2_20261227/fm008011.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm008011.txt"
       ],
       "verifiers": [
         "computations/verification/frozen_total_minors.py",
-        "computations/verification/fm008_independent.py"
+        "computations/verification/fm008_independent.py",
+        "computations/verification/verify_legacy_fm008011.py"
       ],
-      "formalization": [],
-      "ledger_status": "PROJECT PROOF + FRESH INDEPENDENT INTERNAL AUDIT + PRIMARY LW STATEMENT/APPLICATION CHECK + EXACT INDEPENDENT FINITE CONTROLS (FINITE RANGES ONLY; 7|N MODEL BRANCH NOT EXERCISED)",
-      "boundary": "Odd N not divisible by 7 and nonzero real algebraic coupling only. Every eigenvalue ratio is transcendental but there is no quantitative gap, mixed trace estimate, or claim at 7-divisible dimensions. Independent finite-control coverage: estimates for odd N<502; balance checks only for (N, r) scopes (3, r<4), (5, r<6), (9, r<10), (15, r<16), (25, r<6), (75, r<4), (125, r<4); dimension-rank cases (3, 5, 9, 15, 25, 35, 45). The model cross-factorization branch of fm008_independent.py is guarded by if n % 7 and is silently skipped at N=49, the sole 7-divisible test dimension.",
-      "spof": "NONE",
-      "spof_detail": "no single point of failure among the inventoried layers (>=3 distinct non-analytic layers with a receipt path, and no specific ledger-admitted weakness above); this is NOT a claim of full verification, and absence of negative controls is not evidenced either way by claims.json",
-      "other_weaknesses": []
+      "formalization": [
+        "formalization/Bgs/Fm008011Elementary.lean"
+      ],
+      "ledger_status": "PROJECT PROOF + FRESH INDEPENDENT INTERNAL AUDIT + PRIMARY LW STATEMENT/APPLICATION CHECK + EXACT INDEPENDENT FINITE CONTROLS (FINITE RANGES ONLY; 7|N MODEL BRANCH NOT EXERCISED); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Odd N not divisible by 7 and nonzero real algebraic coupling only. Every eigenvalue ratio is transcendental but there is no quantitative gap, mixed trace estimate, or claim at 7-divisible dimensions. Independent finite-control coverage: estimates for odd N<502; balance checks only for (N, r) scopes (3, r<4), (5, r<6), (9, r<10), (15, r<16), (25, r<6), (75, r<4), (125, r<4); dimension-rank cases (3, 5, 9, 15, 25, 35, 45). The model cross-factorization branch of fm008_independent.py is guarded by if n % 7 and is silently skipped at N=49, the sole 7-divisible test dimension. Independent 2026-12-27 review: Independent p-adic valuation, extremal minors and Lindemann–Weierstrass application; finite selected valuation checks and Lean balance/valuation arithmetic only, not full transcendence or minor theorem.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
+      "other_weaknesses": [
+        "legacy_full_analytic_formalization_not_claimed"
+      ]
     },
     {
       "id": "BGS-FM-009",
@@ -636,40 +670,47 @@
         "exact_identity",
         "computer_certificate",
         "author_check",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
         "exact_identity",
         "computer_certificate",
-        "author_check"
+        "author_check",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 4,
-        "verifiers": 1,
+        "evidence": 6,
+        "verifiers": 2,
         "formalization": 2
       },
       "evidence": [
         "archive/evidence/20260924/antireversor/certificate_result.json",
         "archive/evidence/20260924/antireversor/certificate_polynomial.csv",
         "archive/evidence/20260924/antireversor/certificate_polynomial_7.csv",
-        "evidence/executions/20261101/lean_batch1/README.md"
+        "evidence/executions/20261101/lean_batch1/README.md",
+        "record/audits/legacy_batch2_20261227/fm008011.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm008011.txt"
       ],
       "verifiers": [
-        "computations/verification/frozen_antireversor.py"
+        "computations/verification/frozen_antireversor.py",
+        "computations/verification/verify_legacy_fm008011.py"
       ],
       "formalization": [
         "formalization/Bgs/Fm009TraceObstruction.lean",
         "formalization/Bgs/Fm009CubeArith.lean"
       ],
-      "ledger_status": "CERTIFICATE-BACKED PROJECT PROOF + EXACT INTEGER REPLAY + AUTHOR CHECK",
-      "boundary": "For odd N>=3 except N=7, no arbitrary common antiunitary reversing the pair (A_N,M_N). For U_N alone excludes only algebraic-entry antiunitaries; arbitrary finite-dimensional antiunitary reversors always exist.",
-      "spof": "single_reviewer_author_check_only",
-      "spof_detail": "author check is the only review layer; no independent review",
+      "ledger_status": "CERTIFICATE-BACKED PROJECT PROOF + EXACT INTEGER REPLAY + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For odd N>=3 except N=7, no arbitrary common antiunitary reversing the pair (A_N,M_N). For U_N alone excludes only algebraic-entry antiunitaries; arbitrary finite-dimensional antiunitary reversors always exist. Independent 2026-12-27 review: Independent reconstruction of both complete polynomial tables and all 2415+57 cyclotomic candidates; exact survivor and finite phase congruence checks. Existing narrow Lean trace/cube algebra does not prove full cyclotomic certificate.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
-        "single_verifier_implementation_only"
+        "single_verifier_implementation_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ]
     },
     {
@@ -678,36 +719,46 @@
       "state": "proved",
       "methods": [
         "analytic_proof",
-        "author_check"
+        "author_check",
+        "independent_review",
+        "finite_control",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
-        "author_check"
+        "author_check",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 4,
-        "verifiers": 2,
-        "formalization": 0
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 1
       },
       "evidence": [
         "archive/evidence/20260924/frozen_arithmetic_traces.json",
         "record/trace_variance_review.md",
         "archive/record/spectral_extension_promotion_mapping.json",
-        "archive/evidence/spectral_extension_20261006/promotion_receipt.json"
+        "archive/evidence/spectral_extension_20261006/promotion_receipt.json",
+        "record/audits/legacy_batch2_20261227/fm008011.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm008011.txt"
       ],
       "verifiers": [
         "computations/verification/frozen_arithmetic_traces.py",
-        "computations/verification/spectral_extensions.py"
+        "computations/verification/spectral_extensions.py",
+        "computations/verification/verify_legacy_fm008011.py"
       ],
-      "formalization": [],
-      "ledger_status": "PROJECT PROOF + CLASSICAL FIXED-POINT INTEGER REGRESSION (Tr(U_N^m) NOT EVALUATED) + PRIMARY LINDEMANN-WEIERSTRASS INPUT + AUTHOR CHECK",
-      "boundary": "For all odd N and all m>=1, Tr(U_N^m) is nonzero. Scalar power occurs only at N=7. Algebraic-entry commutant scalar for 7 not dividing N, unitary Weyl-normalizer commuter scalar at odd N>=19. No upper trace bound or microscopic universality. Separate independently reviewed one-step companion: |Tr U_N(t)|² is transcendental for every odd N>=3 except7 at nonzero real algebraic t; at7 it equals1. This does not extend squared-trace transcendence to higher powers on7|N or establish spectral simplicity. Prior all-power nonvanishing theorem and inherited source/review status remain intact. Finite regression scope: classical Weyl fixed points and one rational orbit margin for odd N<106 and m<25 only; the regression does not evaluate Tr(U_N^m). The second verifier spectral_extensions.py replays only finite cluster/pivot cases and the one-step trace-square companion.",
-      "spof": "single_reviewer_author_check_only",
-      "spof_detail": "author check is the only review layer; no independent review",
+      "formalization": [
+        "formalization/Bgs/Fm008011Elementary.lean"
+      ],
+      "ledger_status": "PROJECT PROOF + CLASSICAL FIXED-POINT INTEGER REGRESSION (Tr(U_N^m) NOT EVALUATED) + PRIMARY LINDEMANN-WEIERSTRASS INPUT + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For all odd N and all m>=1, Tr(U_N^m) is nonzero. Scalar power occurs only at N=7. Algebraic-entry commutant scalar for 7 not dividing N, unitary Weyl-normalizer commuter scalar at odd N>=19. No upper trace bound or microscopic universality. Separate independently reviewed one-step companion: |Tr U_N(t)|² is transcendental for every odd N>=3 except7 at nonzero real algebraic t; at7 it equals1. This does not extend squared-trace transcendence to higher powers on7|N or establish spectral simplicity. Prior all-power nonvanishing theorem and inherited source/review status remain intact. Finite regression scope: classical Weyl fixed points and one rational orbit margin for odd N<106 and m<25 only; the regression does not evaluate Tr(U_N^m). The second verifier spectral_extensions.py replays only finite cluster/pivot cases and the one-step trace-square companion. Independent 2026-12-27 review: Independent Pell kernel, cyclotomic trace and algebraic-entry normalizer tests. Precise domain odd N>=3; N=1 is trivially scalar. Lean Pell/finite margin arithmetic only.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
-        "no_finite_or_exact_control_layer"
+        "no_finite_or_exact_control_layer",
+        "legacy_full_analytic_formalization_not_claimed"
       ]
     },
     {
@@ -717,34 +768,43 @@
       "methods": [
         "analytic_proof",
         "author_check",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
-        "author_check"
+        "author_check",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 2,
-        "verifiers": 0,
-        "formalization": 1
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 2
       },
       "evidence": [
         "mathematics/fixed-map/frozen_effective_gap_floor.md",
-        "evidence/executions/20261226/historical/proofs.log"
+        "evidence/executions/20261226/historical/proofs.log",
+        "record/audits/legacy_batch2_20261227/fm008011.md",
+        "evidence/executions/20261227/legacy_batch2/verify_legacy_fm008011.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/verify_legacy_fm008011.py"
+      ],
       "formalization": [
-        "formalization/Bgs/HistoricalProofKernels.lean"
+        "formalization/Bgs/HistoricalProofKernels.lean",
+        "formalization/Bgs/Fm008011Elementary.lean"
       ],
-      "ledger_status": "PROJECT PROOF + CHECKED PRIMARY ROY THEOREM + AUTHOR CHECK",
-      "boundary": "Odd 7-not-dividing-N only. Explicit enormous N-dependent lower gap from Roy Theorem 1.1 and discriminant height; vastly below 1/N, giving no local occupation, Abel, or CUE estimate.",
-      "spof": "single_evidence_path_no_verifier",
-      "spof_detail": "evidence path(s) exist but no verifier script path is listed",
+      "ledger_status": "PROJECT PROOF + CHECKED PRIMARY ROY THEOREM + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Odd 7-not-dividing-N only. Explicit enormous N-dependent lower gap from Roy Theorem 1.1 and discriminant height; vastly below 1/N, giving no local occupation, Abel, or CUE estimate. Independent 2026-12-27 review: Independent primary Roy bound, heights, denominators, discriminant-gap proof; explicit finite parameter margins. Lean small arithmetic only. Gap floor remains submicroscopic.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
         "no_finite_or_exact_control_layer",
-        "single_reviewer_author_check_only"
+        "single_reviewer_author_check_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ]
     },
     {
@@ -753,16 +813,18 @@
       "state": "proved",
       "methods": [
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "ledger_claimed_methods": [
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 5,
         "verifiers": 0,
         "formalization": 1
       },
@@ -770,17 +832,20 @@
         "archive/evidence/executions/20261020/toolchain-followup/receipt.json",
         "evidence/executions/20261006/original-channel-gap/lean.log",
         "evidence/executions/20261006/original-channel-gap/integration.json",
-        "evidence/formalization/aristotle_20261027/receipt.json"
+        "evidence/formalization/aristotle_20261027/receipt.json",
+        "record/audits/legacy_batch2_20261227/formalization_scope.md"
       ],
       "verifiers": [],
       "formalization": [
         "formalization/Bgs.lean"
       ],
-      "ledger_status": "CURRENT PINNED BUILD VERIFIED; FINITE/ALGEBRAIC SCOPE",
-      "boundary": "Lean 4.33.1 and the pinned Mathlib build the 29 existing and 39 added leaf modules (8776 Lake jobs, zero errors/warnings). All 589 public theorem/lemma declarations in the new Mathlib layer have only standard axioms propext, Classical.choice and Quot.sound, or none. Exact scopes are in formalization/MATHLIB_LAYER_RU.md; CUE is defined, not derived from Haar measure, and pure-loss coverage is scalar only. Legacy native_decide retains native-evaluation trust. BGS and the original signed Heisenberg hierarchy remain open.",
+      "ledger_status": "CURRENT PINNED BUILD VERIFIED; FINITE/ALGEBRAIC SCOPE; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Lean 4.33.1 and the pinned Mathlib build the 29 existing and 39 added leaf modules (8776 Lake jobs, zero errors/warnings). All 589 public theorem/lemma declarations in the new Mathlib layer have only standard axioms propext, Classical.choice and Quot.sound, or none. Exact scopes are in formalization/MATHLIB_LAYER_RU.md; CUE is defined, not derived from Haar measure, and pure-loss coverage is scalar only. Legacy native_decide retains native-evaluation trust. BGS and the original signed Heisenberg hierarchy remain open. Independent 2026-12-27 review: Historical 29+39 module and 589 declaration figures not current. On audited main 91d25a6b there are 455 direct imports and 502 Lean source files; exact formalization CI job 160697419577 passed. No new whole-graph axiom census or full analytic proof claim.",
       "spof": "single_evidence_path_no_verifier",
-      "spof_detail": "evidence path(s) exist but no verifier script path is listed",
-      "other_weaknesses": []
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
+      "other_weaknesses": [
+        "legacy_full_analytic_formalization_not_claimed"
+      ]
     },
     {
       "id": "BGS-INFO-001",
@@ -857,32 +922,42 @@
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "finite_control"
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
-        "exact_identity"
+        "exact_identity",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 2,
-        "verifiers": 1,
-        "formalization": 0
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 1
       },
       "evidence": [
         "supplement/fixed_map/README.md",
-        "evidence/executions/20261226/historical/sept.json"
+        "evidence/executions/20261226/historical/sept.json",
+        "record/audits/legacy_batch2_20261227/res001005.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_resonance.txt"
       ],
       "verifiers": [
-        "computations/verification/bgs_20260921_regression.py"
+        "computations/verification/bgs_20260921_regression.py",
+        "computations/verification/replay_legacy_resonance.py"
       ],
-      "formalization": [],
-      "ledger_status": "PROJECT PROOF + FRESH EXACT REGRESSION",
-      "boundary": "Closes Fourier-line classes in the stated coercive range; arbitrary two-dimensional analytic symbols remain open.",
-      "spof": "single_evidence_path_no_verifier",
-      "spof_detail": "evidence path(s) exist but no verifier script path is listed",
-      "other_weaknesses": []
+      "formalization": [
+        "formalization/Bgs/ResonanceFiniteAudit.lean"
+      ],
+      "ledger_status": "PROJECT PROOF + FRESH EXACT REGRESSION; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Closes Fourier-line classes in the stated coercive range; arbitrary two-dimensional analytic symbols remain open. Independent 2026-12-27 review: Independent Fourier-line coercivity, absolute Green–Kubo, Sobolev bridge and sharp multiplicative-box proof; 1728 exact signed orbit coefficients. Lean recurrence and reciprocal algebra only.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
+      "other_weaknesses": [
+        "legacy_full_analytic_formalization_not_claimed"
+      ]
     },
     {
       "id": "BGS-RES-002",
@@ -891,33 +966,40 @@
       "methods": [
         "exact_identity",
         "lean_formalization",
-        "finite_control"
+        "finite_control",
+        "independent_review"
       ],
       "ledger_claimed_methods": [
-        "exact_identity"
+        "exact_identity",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 2,
-        "verifiers": 1,
+        "evidence": 4,
+        "verifiers": 2,
         "formalization": 1
       },
       "evidence": [
         "supplement/fixed_map/README.md",
-        "evidence/executions/20261226/historical/sept.json"
+        "evidence/executions/20261226/historical/sept.json",
+        "record/audits/legacy_batch2_20261227/res001005.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_resonance.txt"
       ],
       "verifiers": [
-        "computations/verification/bgs_20260921_regression.py"
+        "computations/verification/bgs_20260921_regression.py",
+        "computations/verification/replay_legacy_resonance.py"
       ],
       "formalization": [
         "formalization/Bgs/Mathlib/LocalJetObstruction.lean"
       ],
-      "ledger_status": "EXACT LOCAL CONSTRUCTION + FRESH SYMBOLIC REGRESSION",
-      "boundary": "Local polynomial counterexample; not a periodic torus counterexample.",
-      "spof": "single_evidence_path_no_verifier",
-      "spof_detail": "evidence path(s) exist but no verifier script path is listed",
-      "other_weaknesses": [],
+      "ledger_status": "EXACT LOCAL CONSTRUCTION + FRESH SYMBOLIC REGRESSION; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Local polynomial counterexample; not a periodic torus counterexample. Independent 2026-12-27 review: Independent finite local sextic bracket and monomial inversion replay plus substantial preexisting Lean local polynomial coverage. No torus-periodic counterexample or nonlinear global inference.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
+      "other_weaknesses": [
+        "legacy_full_analytic_formalization_not_claimed"
+      ],
       "risk_reassessment": "PENDING_SCOPE_REVIEW_AFTER_LEAN_LINK_CHANGE"
     },
     {
@@ -951,34 +1033,39 @@
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "finite_control"
+        "finite_control",
+        "independent_review"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
         "exact_identity",
-        "finite_control"
+        "finite_control",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 2,
+        "evidence": 3,
         "verifiers": 2,
         "formalization": 0
       },
       "evidence": [
         "archive/evidence/20260922/finite_orbit_exact.json",
-        "archive/evidence/20260922/finite_orbit_cpp.json"
+        "archive/evidence/20260922/finite_orbit_cpp.json",
+        "record/audits/legacy_batch2_20261227/res001005.md"
       ],
       "verifiers": [
         "computations/verification/finite_orbit_resonance.py",
         "computations/verification/finite_orbit_degeneracy.cpp"
       ],
       "formalization": [],
-      "ledger_status": "PROJECT PROOF + INTERNAL AUDIT + EXACT FINITE REGRESSION",
-      "boundary": "A fixed finite number of signed A-frequency orbits, smooth observables and finite lag combinations. The analytic infinite-orbit and quantum BGS targets remain open.",
-      "spof": "review_not_shown_independent",
-      "spof_detail": "ledger names an internal review/audit but never calls it independent",
-      "other_weaknesses": []
+      "ledger_status": "PROJECT PROOF + INTERNAL AUDIT + EXACT FINITE REGRESSION; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "A fixed finite number of signed A-frequency orbits, smooth observables and finite lag combinations. The analytic infinite-orbit and quantum BGS targets remain open. Independent 2026-12-27 review: Independent large-gap, Laurent common-factor and finite signed-orbit rigidity proof; separately reran existing 8 matrices, 2976 channels and 28520 cross-pattern check. Scope only finite-orbit symbols.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
+      "other_weaknesses": [
+        "legacy_full_analytic_formalization_not_claimed"
+      ]
     },
     {
       "id": "BGS-RES-005",
@@ -987,33 +1074,43 @@
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "computer_certificate"
+        "computer_certificate",
+        "independent_review",
+        "finite_control",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
         "exact_identity",
-        "computer_certificate"
+        "computer_certificate",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
       },
       "evidence": [
-        "archive/evidence/20260923/frozen_full_lag_gap.json"
+        "archive/evidence/20260923/frozen_full_lag_gap.json",
+        "record/audits/legacy_batch2_20261227/res001005.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_resonance.txt"
       ],
       "verifiers": [
-        "computations/verification/frozen_full_lag_gap.py"
+        "computations/verification/frozen_full_lag_gap.py",
+        "computations/verification/replay_legacy_resonance.py"
       ],
-      "formalization": [],
-      "ledger_status": "PROJECT PROOF + SEPARATE INTERNAL REVIEW + EXACT SYMBOL CERTIFICATE",
-      "boundary": "All positive lags and all linear-map translates; stable for arbitrary M1 perturbations of radius 1/100. Does not cover nonlinear transport, quantum Heisenberg traces, or BGS.",
-      "spof": "review_not_shown_independent",
-      "spof_detail": "ledger names an internal review/audit but never calls it independent",
+      "formalization": [
+        "formalization/Bgs/ResonanceFiniteAudit.lean"
+      ],
+      "ledger_status": "PROJECT PROOF + SEPARATE INTERNAL REVIEW + EXACT SYMBOL CERTIFICATE; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "All positive lags and all linear-map translates; stable for arbitrary M1 perturbations of radius 1/100. Does not cover nonlinear transport, quantum Heisenberg traces, or BGS. Independent 2026-12-27 review: Independent all-lag classical frozen-symbol cone, normal form, Parseval and perturbation proof; exact numerical rational margins and recurrence. Existing finite symbol replay separately rerun; no nonlinear or quantum transport claim.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
-        "single_verifier_implementation_only"
+        "single_verifier_implementation_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ]
     },
     {
@@ -1106,33 +1203,40 @@
       "state": "proved",
       "methods": [
         "exact_identity",
-        "external_theorem"
+        "external_theorem",
+        "independent_review",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "exact_identity",
-        "external_theorem"
+        "external_theorem",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 2,
-        "verifiers": 1,
+        "evidence": 4,
+        "verifiers": 2,
         "formalization": 0
       },
       "evidence": [
         "evidence/certificates/pell_harmonic_returns_20260910/manifest.json",
-        "evidence/certificates/pell_harmonic_returns_20260910/result.json"
+        "evidence/certificates/pell_harmonic_returns_20260910/result.json",
+        "record/audits/legacy_batch2_20261227/returns.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_returns.txt"
       ],
       "verifiers": [
-        "computations/verification/pell_harmonic_returns.py"
+        "computations/verification/pell_harmonic_returns.py",
+        "computations/verification/replay_legacy_returns.py"
       ],
       "formalization": [],
-      "ledger_status": "EXACT + EXTERNAL-THEOREM",
-      "boundary": "Fixed multiplicity m and logarithmic return times mK at the vanishing kick epsilon=tau/sqrt(2K); harmonics are sampled; not Heisenberg-scale microscopic BGS. The free unitary Brownian endpoint identification uses Demni (EXT-DEMNI-2016). Computational controls: exact diagram/lattice checks plus complex128 matrix controls at K=3, 5 with the single value epsilon=0.23 only.",
-      "spof": "single_external_input_no_independent_review",
-      "spof_detail": "external-theorem input with no independent internal review of its application",
+      "ledger_status": "EXACT + EXTERNAL-THEOREM; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Fixed multiplicity m and logarithmic return times mK at the vanishing kick epsilon=tau/sqrt(2K); harmonics are sampled; not Heisenberg-scale microscopic BGS. The free unitary Brownian endpoint identification uses Demni (EXT-DEMNI-2016). Computational controls: exact diagram/lattice checks plus complex128 matrix controls at K=3, 5 with the single value epsilon=0.23 only. Independent 2026-12-27 review: Independent Bessel expansion, cyclic lattice, uniform all-order truncation, endpoint enumeration, proof and primary Demni formula rechecked. Exact independent signs, traces, chord diagrams and geometry. Fixed multiplicity, vanishing kick and sampled harmonics only.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
-        "single_verifier_implementation_only"
+        "single_verifier_implementation_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ]
     },
     {
@@ -1140,31 +1244,39 @@
       "title": "Harmonic-scale global transition in the fixed Pell cat map",
       "state": "proved",
       "methods": [
-        "exact_identity"
+        "exact_identity",
+        "independent_review",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
-        "exact_identity"
+        "exact_identity",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 2,
-        "verifiers": 1,
+        "evidence": 4,
+        "verifiers": 2,
         "formalization": 0
       },
       "evidence": [
         "evidence/certificates/pell_harmonic_transition_20260909/manifest.json",
-        "evidence/certificates/pell_harmonic_transition_20260909/result.json"
+        "evidence/certificates/pell_harmonic_transition_20260909/result.json",
+        "record/audits/legacy_batch2_20261227/returns.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_returns.txt"
       ],
       "verifiers": [
-        "computations/verification/pell_harmonic_transition.py"
+        "computations/verification/pell_harmonic_transition.py",
+        "computations/verification/replay_legacy_returns.py"
       ],
       "formalization": [],
-      "ledger_status": "EXACT",
-      "boundary": "Global compressed-observable law; not local eigenphase statistics of a fixed propagator.",
-      "spof": "single_verifier_implementation_only",
-      "spof_detail": "exactly one verifier path is listed",
-      "other_weaknesses": []
+      "ledger_status": "EXACT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Global compressed-observable law; not local eigenphase statistics of a fixed propagator. Independent 2026-12-27 review: Independent parity and unit restrictions, large-gap and pairings, phase-average L2 variance, graphon continuity and moment determinacy. Exact finite signs, geometric and combinatorial checks, no Lean for limit. Global compressed-law only.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
+      "other_weaknesses": [
+        "legacy_full_analytic_formalization_not_claimed"
+      ]
     },
     {
       "id": "BGS-TRACE-001",
@@ -1367,33 +1479,41 @@
         "analytic_proof",
         "exact_identity",
         "author_check",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
         "exact_identity",
-        "author_check"
+        "author_check",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 1
       },
       "evidence": [
-        "mathematics/trace-bridge/clustered_abel_window_boundary.md"
+        "mathematics/trace-bridge/clustered_abel_window_boundary.md",
+        "record/audits/legacy_batch2_20261227/trace006008cue.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_abel_cue.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_abel_cue.py"
+      ],
       "formalization": [
         "formalization/Bgs/Mathlib/AbelPoisson.lean"
       ],
-      "ledger_status": "EXACT ELEMENTARY PROOF + INTERNAL AUTHOR CHECK",
-      "boundary": "Abstract unitary spectra. The Abel consequence for the compensated Pell family depends on its separate project pinning theorem; no frozen-map mixed cancellation is asserted.",
-      "spof": "single_evidence_path_no_verifier",
-      "spof_detail": "evidence path(s) exist but no verifier script path is listed",
+      "ledger_status": "EXACT ELEMENTARY PROOF + INTERNAL AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Abstract unitary spectra. The Abel consequence for the compensated Pell family depends on its separate project pinning theorem; no frozen-map mixed cancellation is asserted. Independent 2026-12-27 review: Independent clustered Abel lower bound and finite simple-spectrum falsifier proof with exact rational grouped positivity and floor spectra. Existing Lean finite kernel, not a theorem for frozen V.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
-        "single_reviewer_author_check_only"
+        "single_reviewer_author_check_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ],
       "risk_reassessment": "PENDING_SCOPE_REVIEW_AFTER_LEAN_LINK_CHANGE"
     },
@@ -1403,30 +1523,39 @@
       "state": "proved",
       "methods": [
         "exact_identity",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
-        "exact_identity"
+        "exact_identity",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 1
       },
       "evidence": [
-        "mathematics/fixed-map/fixed_map_resolvent_frontier.md"
+        "mathematics/fixed-map/fixed_map_resolvent_frontier.md",
+        "record/audits/legacy_batch2_20261227/trace006008cue.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_abel_cue.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_abel_cue.py"
+      ],
       "formalization": [
         "formalization/Bgs/Mathlib/ClockFloor.lean"
       ],
-      "ledger_status": "EXACT + CHECKED COHN–KUMAR THEOREM 1.2",
-      "boundary": "Every finite unitary spectrum and s>0. The bound is attained by the regular N-gon and the CUE benchmark is strictly larger; no uniform excess over the clock floor or frozen-model limit is proved.",
-      "spof": "single_evidence_path_no_verifier",
-      "spof_detail": "evidence path(s) exist but no verifier script path is listed",
-      "other_weaknesses": [],
+      "ledger_status": "EXACT + CHECKED COHN–KUMAR THEOREM 1.2; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Every finite unitary spectrum and s>0. The bound is attained by the regular N-gon and the CUE benchmark is strictly larger; no uniform excess over the clock floor or frozen-model limit is proved. Independent 2026-12-27 review: Independent Cohn–Kumar Theorem 1.2 hypotheses and universal sharp Abel floor, exact rational clock controls; preexisting Lean proves universal finite clock floor, not microscopic universality.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
+      "other_weaknesses": [
+        "legacy_full_analytic_formalization_not_claimed"
+      ],
       "risk_reassessment": "PENDING_SCOPE_REVIEW_AFTER_LEAN_LINK_CHANGE"
     },
     {
@@ -1436,34 +1565,42 @@
       "methods": [
         "author_check",
         "lean_formalization",
-        "float_numerics"
+        "float_numerics",
+        "independent_review",
+        "finite_control"
       ],
       "ledger_claimed_methods": [
         "author_check",
-        "float_numerics"
+        "float_numerics",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 0,
-        "verifiers": 1,
+        "evidence": 2,
+        "verifiers": 2,
         "formalization": 1
       },
-      "evidence": [],
+      "evidence": [
+        "record/audits/legacy_batch2_20261227/trace006008cue.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_abel_cue.txt"
+      ],
       "verifiers": [
-        "computations/verification/gram_resolvent_normalization.py"
+        "computations/verification/gram_resolvent_normalization.py",
+        "computations/verification/replay_legacy_abel_cue.py"
       ],
       "formalization": [
         "formalization/Bgs/Mathlib/TwoClock.lean"
       ],
-      "ledger_status": "ELEMENTARY CONSTRUCTION + AUTHOR CHECK; SHARED COMPUTATIONAL CONTROL IS FLOAT64 DIAGONAL-ONLY (SEE BGS-RES-006)",
-      "boundary": "Abstract simple odd unitary spectra, weakly Haar with unit-interval occupancy at most three, all power traces nonzero, and Gram second moment tending to 4/3, yet pair Abel limit differs from CUE. Not the maintained frozen propagator.",
-      "spof": "float_only_finite_control",
-      "spof_detail": "finite control is float64/numerical only; no exact or certificate layer",
+      "ledger_status": "ELEMENTARY CONSTRUCTION + AUTHOR CHECK; SHARED COMPUTATIONAL CONTROL IS FLOAT64 DIAGONAL-ONLY (SEE BGS-RES-006); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Abstract simple odd unitary spectra, weakly Haar with unit-interval occupancy at most three, all power traces nonzero, and Gram second moment tending to 4/3, yet pair Abel limit differs from CUE. Not the maintained frozen propagator. Independent 2026-12-27 review: Independent even/odd two-clock construction, Gram and Fourier residual checks; existing Lean covers even finite clock, not odd transcendence or limit. No actual map realization.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
         "no_finite_or_exact_control_layer",
         "single_reviewer_author_check_only",
-        "single_verifier_implementation_only"
+        "single_verifier_implementation_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ],
       "risk_reassessment": "PENDING_SCOPE_REVIEW_AFTER_LEAN_LINK_CHANGE"
     },
@@ -1473,31 +1610,42 @@
       "state": "proved",
       "methods": [
         "analytic_proof",
-        "author_check"
+        "author_check",
+        "independent_review",
+        "finite_control",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
-        "author_check"
+        "author_check",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 0,
-        "verifiers": 1,
-        "formalization": 0
+        "evidence": 2,
+        "verifiers": 2,
+        "formalization": 1
       },
-      "evidence": [],
-      "verifiers": [
-        "computations/verification/cue_singular_energy.py"
+      "evidence": [
+        "record/audits/legacy_batch2_20261227/trace006008cue.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_abel_cue.txt"
       ],
-      "formalization": [],
-      "ledger_status": "PROJECT DEDUCTION + CHECKED BEN AROUS–BOURGADE THEOREM 1.1 + AUTHOR CHECK",
-      "boundary": "Haar U(N) only: stable limit for inverse chord powers 3/2<p<3 and exact p=2 mean. Weak local limits do not control unregularized pair energy. No transfer to the maintained deterministic map, and novelty/priority is unestablished.",
-      "spof": "single_reviewer_author_check_only",
-      "spof_detail": "author check is the only review layer; no independent review",
+      "verifiers": [
+        "computations/verification/cue_singular_energy.py",
+        "computations/verification/replay_legacy_abel_cue.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CueFiniteAudit.lean"
+      ],
+      "ledger_status": "PROJECT DEDUCTION + CHECKED BEN AROUS–BOURGADE THEOREM 1.1 + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Haar U(N) only: stable limit for inverse chord powers 3/2<p<3 and exact p=2 mean. Weak local limits do not control unregularized pair energy. No transfer to the maintained deterministic map, and novelty/priority is unestablished. Independent 2026-12-27 review: Independent primary Ben Arous–Bourgade gap intensity normalization, signed phase stability, ordered-pair/tail/centering and Levy coefficient audit. Exact finite arithmetic; Lean normalization/counting constants only, not point process theorem.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
         "no_finite_or_exact_control_layer",
-        "single_verifier_implementation_only"
+        "single_verifier_implementation_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ]
     },
     {
@@ -1508,32 +1656,39 @@
         "analytic_proof",
         "exact_identity",
         "finite_control",
-        "author_check"
+        "author_check",
+        "independent_review"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
         "exact_identity",
         "finite_control",
-        "author_check"
+        "author_check",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 0,
-        "verifiers": 1,
+        "evidence": 2,
+        "verifiers": 2,
         "formalization": 0
       },
-      "evidence": [],
+      "evidence": [
+        "record/audits/legacy_batch2_20261227/flow001004.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_flow001004.txt"
+      ],
       "verifiers": [
-        "computations/verification/coboundary_flow.py"
+        "computations/verification/coboundary_flow.py",
+        "computations/verification/replay_legacy_flow001004.py"
       ],
       "formalization": [],
-      "ledger_status": "EXACT FINITE-N PROJECT PROOF + FINITE CONTROLS + AUTHOR CHECK",
-      "boundary": "Any finite unitary U and Hermitian G; optimal leading coefficient on an abstract clock sequence. Small-displacement limit requires unproved quantitative Birkhoff and nested-commutator hypotheses for the maintained map. Second-order normal form is earlier project work.",
-      "spof": "single_reviewer_author_check_only",
-      "spof_detail": "author check is the only review layer; no independent review",
+      "ledger_status": "EXACT FINITE-N PROJECT PROOF + FINITE CONTROLS + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Any finite unitary U and Hermitian G; optimal leading coefficient on an abstract clock sequence. Small-displacement limit requires unproved quantitative Birkhoff and nested-commutator hypotheses for the maintained map. Second-order normal form is earlier project work. Independent 2026-12-27 review: Independent spectral flow normal form, sharp example and exact noncommuting BCH through second order. No actual fixed-map small perturbation beyond stated regime.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
-        "single_verifier_implementation_only"
+        "single_verifier_implementation_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ]
     },
     {
@@ -1543,31 +1698,38 @@
       "methods": [
         "exact_identity",
         "finite_control",
-        "author_check"
+        "author_check",
+        "independent_review"
       ],
       "ledger_claimed_methods": [
         "exact_identity",
         "finite_control",
-        "author_check"
+        "author_check",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 0,
-        "verifiers": 1,
+        "evidence": 2,
+        "verifiers": 2,
         "formalization": 0
       },
-      "evidence": [],
+      "evidence": [
+        "record/audits/legacy_batch2_20261227/flow001004.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_flow001004.txt"
+      ],
       "verifiers": [
-        "computations/verification/coboundary_flow.py"
+        "computations/verification/coboundary_flow.py",
+        "computations/verification/replay_legacy_flow001004.py"
       ],
       "formalization": [],
-      "ledger_status": "EXACT FINITE-N PROJECT CALCULATION + FINITE GUE-BASIS CHECK + AUTHOR CHECK",
-      "boundary": "Simple-spectrum phase curvature and Gaussian expansion at second order in kick time only; fourth-order centered covariance is treated in BGS-FLOW-003. Neither calculation proves CUE for the fixed map.",
-      "spof": "single_reviewer_author_check_only",
-      "spof_detail": "author check is the only review layer; no independent review",
+      "ledger_status": "EXACT FINITE-N PROJECT CALCULATION + FINITE GUE-BASIS CHECK + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Simple-spectrum phase curvature and Gaussian expansion at second order in kick time only; fourth-order centered covariance is treated in BGS-FLOW-003. Neither calculation proves CUE for the fixed map. Independent 2026-12-27 review: Independent exact sine curvature at 20 rational phase pairs and absence of infinitesimal Dyson diffusion through second order; finite control and analytic proof remain distinct.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
-        "single_verifier_implementation_only"
+        "single_verifier_implementation_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ]
     },
     {
@@ -1621,35 +1783,44 @@
         "analytic_proof",
         "exact_identity",
         "finite_control",
-        "author_check"
+        "author_check",
+        "independent_review",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
         "exact_identity",
         "finite_control",
-        "author_check"
+        "author_check",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 2,
-        "verifiers": 1,
-        "formalization": 0
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 1
       },
       "evidence": [
         "archive/evidence/20260928/quadratic_coboundary_noise.json",
-        "archive/evidence/20260928/quadratic_noise_manifest.json"
+        "archive/evidence/20260928/quadratic_noise_manifest.json",
+        "record/audits/legacy_batch2_20261227/flow001004.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_flow001004.txt"
       ],
       "verifiers": [
-        "computations/verification/quadratic_coboundary_noise.py"
+        "computations/verification/quadratic_coboundary_noise.py",
+        "computations/verification/replay_legacy_flow001004.py"
       ],
-      "formalization": [],
-      "ledger_status": "EXACT FINITE-N PROJECT DERIVATION + BASIS CHECKS + EXACT HAAR U(4) INTEGRAL + AUTHOR CHECK",
-      "boundary": "External Gaussian noise at a fixed unitary. Pair-generator comparison needs microscopic occupancy. No uniform diffusion limit, deterministic noise removal, all-order trace estimate, or novelty claim; original coboundary only has a fixed-N fourth-order covariance statement.",
-      "spof": "single_reviewer_author_check_only",
-      "spof_detail": "author check is the only review layer; no independent review",
+      "formalization": [
+        "formalization/Bgs/Flow001004Elementary.lean"
+      ],
+      "ledger_status": "EXACT FINITE-N PROJECT DERIVATION + BASIS CHECKS + EXACT HAAR U(4) INTEGRAL + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "External Gaussian noise at a fixed unitary. Pair-generator comparison needs microscopic occupancy. No uniform diffusion limit, deterministic noise removal, all-order trace estimate, or novelty claim; original coboundary only has a fixed-N fourth-order covariance statement. Independent 2026-12-27 review: Independent Wick covariance of 1412 entries incl degenerate spectra, permutation-pair Haar U(4) integral exact defect 33/8, generator and corrected drifts. Lean finite harmonic and Haar arithmetic only.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
-        "single_verifier_implementation_only"
+        "single_verifier_implementation_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ]
     },
     {
@@ -1659,34 +1830,43 @@
       "methods": [
         "analytic_proof",
         "finite_control",
-        "author_check"
+        "author_check",
+        "independent_review",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
         "finite_control",
-        "author_check"
+        "author_check",
+        "independent_review"
       ],
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 2,
-        "verifiers": 1,
-        "formalization": 0
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 1
       },
       "evidence": [
         "archive/evidence/20260929/quadratic_noise_dynamics.json",
-        "archive/evidence/20260929/quadratic_noise_manifest.json"
+        "archive/evidence/20260929/quadratic_noise_manifest.json",
+        "record/audits/legacy_batch2_20261227/flow001004.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_flow001004.txt"
       ],
       "verifiers": [
-        "computations/verification/quadratic_noise_dynamics.py"
+        "computations/verification/quadratic_noise_dynamics.py",
+        "computations/verification/replay_legacy_flow001004.py"
       ],
-      "formalization": [],
-      "ledger_status": "PROJECT PROOF + AUTHOR CHECK + FINITE CONTROLS",
-      "boundary": "Same initial matrix; bounded first two traces for microscopic operator coupling at t log N -> 0; weak local comparison requires t(1+|p1|²+|p2|²) -> 0. No deterministic noise removal, arbitrary-start Dyson relaxation, or unbounded local moments.",
-      "spof": "single_reviewer_author_check_only",
-      "spof_detail": "author check is the only review layer; no independent review",
+      "formalization": [
+        "formalization/Bgs/Flow001004Elementary.lean"
+      ],
+      "ledger_status": "PROJECT PROOF + AUTHOR CHECK + FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Same initial matrix; bounded first two traces for microscopic operator coupling at t log N -> 0; weak local comparison requires t(1+|p1|²+|p2|²) -> 0. No deterministic noise removal, arbitrary-start Dyson relaxation, or unbounded local moments. Independent 2026-12-27 review: Independent stochastic coupling, Gronwall/stopping, dilation and averaged count transfer; Hermitian real/imaginary parts explicit. Exact residual/root/moment constants and Lean arithmetic only, no SDE path theorem formalization.",
+      "spof": "unformalized_analytic_chain",
+      "spof_detail": "Separate internal proof audit added; exact finite and Lean links cover only the constituent assertions specified in the audit. Remaining analytic and external inputs are not formally certified.",
       "other_weaknesses": [
-        "single_verifier_implementation_only"
+        "single_verifier_implementation_only",
+        "legacy_full_analytic_formalization_not_claimed"
       ]
     },
     {
