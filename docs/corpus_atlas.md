@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2176 maintained proof notes; 10 topic views; 1822 core claim IDs.**
+**2184 maintained proof notes; 10 topic views; 1826 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1751 |
+| proved | 1755 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1974 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1982 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -57,6 +57,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual high-order equal-sum W6 graph cancellation at independently chosen Heisenberg clocks](../mathematics/fixed-map/actual_equal_sum_all_clock_graph_cancellation.md) | `BGS-TRACE-1897` (proved) |
 | [Actual scalar commutant at the first unramified seven-primary level](../mathematics/fixed-map/actual_first_seven_commutant.md) | Consult proof and full ledger |
 | [Actual Hamiltonian observations have finite critical and equal-record exceptions](../mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md) | `BGS-TRACE-1095` (proved) |
+| [Heisenberg cancellation of every fixed repeated macroblock equality pattern](../mathematics/fixed-map/actual_macroblock_pair_wire_heisenberg_deletion.md) | `BGS-TRACE-1911` (proved) |
 | [Actual coherent chords forbid a contracting mesoscopic low–low gate](../mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md) | `BGS-TRACE-1147` (proved) |
 | [Actual native length-6.5 voids and stronger radial separation at \(N=41^{33}\)](../mathematics/fixed-map/actual_n33_long_void_and_strong_green.md) | `BGS-TRACE-1131` (proved) |
 | [Actual unmasked q1 occupation-subtracted one-pinch disappearance](../mathematics/fixed-map/actual_one_pinch_disappearance.md) | `BGS-TRACE-024` (proved) |
@@ -660,10 +661,14 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual negative distinct-orbit cancellation for vanishing endpoint shifts](../mathematics/fixed-map/native_endpoint_increment_signed_distinct_orbit_cancellation.md) | `BGS-TRACE-1129` (proved) |
 | [Exact occupation endpoint derivatives and sharp dephasing information barrier](../mathematics/fixed-map/native_endpoint_occupation_derivatives_and_dephasing_information_barrier.md) | `BGS-TRACE-1377` (proved) |
 | [Energy-transfer bounds for the native kicked map](../mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md) | `BGS-TRACE-1112` (proved) |
+| [Endpoint \(N^{-2/3}\) gap by the critical semiclassical cutoff](../mathematics/fixed-map/native_equal_offset_all_power_critical_cutoff.md) | Consult proof and full ledger |
+| [A Heisenberg-relevant norm gap for the native equal-offset compression by all-power observations and classical controllability](../mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md) | `BGS-TRACE-1909` (proved) |
 | [A two-step \(N^{-2}\) native equal-offset norm gap from direct backward stripes](../mathematics/fixed-map/native_equal_offset_backward_direct_stripe_gap.md) | `BGS-TRACE-1907` (proved) |
+| [Signed deletion of all nonzero exactly repeated-half native offset histories at Heisenberg clocks](../mathematics/fixed-map/native_equal_offset_pair_periodic_heisenberg_deletion.md) | Consult proof and full ledger |
 | [Exact native peripheral exclusion for the equal-offset paired transfer](../mathematics/fixed-map/native_equal_offset_pair_peripheral_exclusion.md) | Consult proof and full ledger |
 | [Improved \(N^{-6}\) actual equal-offset norm gap by long polar Fourier extraction](../mathematics/fixed-map/native_equal_offset_polar_Fourier_gap.md) | Consult proof and full ledger |
 | [Explicit polynomial two-step norm gap of the native equal-offset pair-only compression](../mathematics/fixed-map/native_equal_offset_polynomial_norm_gap.md) | `BGS-TRACE-1902` (proved) |
+| [Signed deletion of two matching long disjoint native offset subrecords with free seams](../mathematics/fixed-map/native_equal_offset_repeated_subrecord_free_seams.md) | Consult proof and full ledger |
 | [A three-step \(N^{-4}\) native equal-offset norm gap from the backward clock and position odd modes](../mathematics/fixed-map/native_equal_offset_three_clock_position_gap.md) | Consult proof and full ledger |
 | [Exponential equal-edge Eulerian rewirings and forced internal coherent compensation](../mathematics/fixed-map/native_eulerian_equal_edge_exponential_forced_coherent_compensation.md) | `BGS-TRACE-1391` (proved) |
 | [Eulerian graph contractions and common-mask free principal compressions](../mathematics/fixed-map/native_eulerian_graph_contraction_same_mask_free_projection_principal_minors.md) | `BGS-TRACE-1411` (proved) |
@@ -756,6 +761,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Arbitrary permutation short-segment certificate cancellation by a Hamiltonian copy network](../mathematics/fixed-map/native_general_permutation_short_segment_hamiltonian_copy_network_decay.md) | `BGS-TRACE-1400` (proved) |
 | [Exact two- and three-occupation additive rigidity of the literal 41-power generator](../mathematics/fixed-map/native_generator_all_41_power_two_occupation_rigidity.md) | `BGS-TRACE-1354` (proved) |
 | [Arbitrary-degree generator relation congruences and discrete branch phase symmetry](../mathematics/fixed-map/native_generator_arbitrary_degree_base_histogram_congruences.md) | `BGS-TRACE-1359` (proved) |
+| [Native generic-clock conditional trace orthogonality and almost lossless winding information](../mathematics/fixed-map/native_generic_clock_winding_information.md) | `BGS-TRACE-1910` (proved) |
 | [Generic three-cycle energy contact and all-branch certificate](../mathematics/fixed-map/native_generic_three_cycle_energy_contact_all_branch_certificate.md) | `BGS-TRACE-1432` (proved) |
 | [Global chord-switch rank mechanism for near-extensive explicit coherent compensation](../mathematics/fixed-map/native_global_chord_switch_extensive_long_rewire_compensation.md) | `BGS-TRACE-1395` (proved) |
 | [Exact combinatorial coverage boundary of modular tests for global occupations](../mathematics/fixed-map/native_global_occupation_modular_coverage_combinatorial_barrier.md) | `BGS-TRACE-1374` (proved) |
@@ -1077,6 +1083,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All-or-nothing deletion of genuine geometric primitive pairs: multiple alignments, exact quotient fibers, and the half-clock threshold](../mathematics/fixed-map/native_whole_geometric_primitive_pair_cluster_excision.md) | `BGS-TRACE-1872` (proved) |
 | [Wide close marks do not see the native different-eigenvalue words](../mathematics/fixed-map/native_wide_eigenword_entropy.md) | `BGS-TRACE-976` (proved) |
 | [Exponential Gaussian packet bounds and an all-compatible wide tracking bridge](../mathematics/fixed-map/native_wide_packet_bridge.md) | `BGS-TRACE-972` (proved) |
+| [Actual generic-clock winding intensity on the torus and its persistent twist-shift covariance](../mathematics/fixed-map/native_winding_intensity_torus_covariance.md) | Consult proof and full ledger |
 | [Exact zero-contact resonance representation of the complete critical gap profile](../mathematics/fixed-map/native_zero_contact_joint_critical_resonance_profile.md) | `BGS-TRACE-1183` (proved) |
 | [Actual zero-contact powers: exact singular-value step and growing lower count of genuinely deep resonances](../mathematics/fixed-map/native_zero_contact_observability_singular_profile_depth_count.md) | `BGS-TRACE-1206` (proved) |
 | [Exact native zero-contact resonance boundary: no zero roots, unit roots only at 1](../mathematics/fixed-map/native_zero_contact_resonance_exact_boundary.md) | `BGS-TRACE-1191` (proved) |
@@ -1926,6 +1933,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Random-phase cat map: exact encounter classification and the τ² coefficient (Line C)](../mathematics/fixed-map/random_phase_encounter_pairs.md) | `BGS-TRACE-143` (proved); `BGS-TRACE-144` (proved); `BGS-TRACE-145` (proved); `BGS-TRACE-146` (proved); `BGS-TRACE-147` (proved); `BGS-TRACE-148` (open) |
 | [Random-port phase loops, universal factorial bounds, and a classically expanding non-sine comparator](../mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | `BGS-TRACE-1574` (proved); `BGS-TRACE-1575` (proved) |
 | [Rank-one de-averaging for the full microscopic law, and exact Clark trace covariance](../mathematics/fixed-map/rank_one_pin.md) | `BGS-TRACE-1877` (proved) |
+| [Sparse rank-free native deletion on arbitrary low-denominator and hidden-isolate coarse cosets](../mathematics/fixed-map/rankfree_sparse_large_coarse_coset_cancellation.md) | `BGS-TRACE-1908` (proved) |
 | [Rank-free raw marked cancellation for sparse Laurent-polynomial native constraints](../mathematics/fixed-map/rankfree_sparse_polynomial_native_network_cancellation.md) | `BGS-TRACE-1906` (proved) |
 | [Finite-cover rigidity removes every fixed rational normalizer correspondence](../mathematics/fixed-map/rational_correspondence_rigidity_20261202.md) | Consult proof and full ledger |
 | [Low-order raw reconnection coverage and the size of signed cancellations](../mathematics/fixed-map/raw_reconnection_coverage_and_signed_compensation.md) | Consult proof and full ledger |

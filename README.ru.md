@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1822 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1907.**
-Доказано в заявленном объёме: 1751; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1826 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1911.**
+Доказано в заявленном объёме: 1755; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1911](mathematics/fixed-map/actual_macroblock_pair_wire_heisenberg_deletion.md) | Heisenberg raw repeated macroblock equality patterns with arbitrary chronological crossings | proved |
+| [BGS-TRACE-1910](mathematics/fixed-map/native_generic_clock_winding_information.md) | Generic-clock native full winding intensity decoding and entropy | proved |
+| [BGS-TRACE-1909](mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md) | Heisenberg-relevant native equal-offset pair norm gap at critical 2/3 exponent | proved |
+| [BGS-TRACE-1908](mathematics/fixed-map/rankfree_sparse_large_coarse_coset_cancellation.md) | Rank-free sparse native network cancellation modulo arbitrary low-exponent coarse subgroups | proved |
 | [BGS-TRACE-1907](mathematics/fixed-map/native_equal_offset_backward_direct_stripe_gap.md) | Direct backward-stripe N^-2 two-step norm gap of native equal-offset pair transfer | proved |
 | [BGS-TRACE-1906](mathematics/fixed-map/rankfree_sparse_polynomial_native_network_cancellation.md) | Rank-free raw distinct-primitive cancellation for sparse Laurent-polynomial toral constraints | proved |
 | [BGS-TRACE-1905](mathematics/fixed-map/fine_gcd_rankfree_coarse_coset_cancellation.md) | Rank-free native raw coarse-coset cancellation with exact primitive distinctness | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-1898](mathematics/fixed-map/primitive_distinct_orbit_raw_network_cancellation.md) | Actual raw primitive distinct-orbit deletion in sparse polynomial toral networks | proved |
 | [BGS-TRACE-1897](mathematics/fixed-map/actual_equal_sum_all_clock_graph_cancellation.md) | Actual all-clock equal-sum W6 block cancellation and charged finite-abelian networks | proved |
 | [BGS-TRACE-1896](mathematics/fixed-map/native_annular_clark_probe.md) | Actual one-state annular determinant and common-Clark-phase readout | proved |
-| [BGS-TRACE-1895](mathematics/fixed-map/native_arbitrarily_low_entropy_exact_Choi_nonpair_obstruction.md) | Low-entropy exact Choi witnesses at native holonomy and quantitative log rate | proved |
-| [BGS-TRACE-1894](mathematics/fixed-map/native_bare_action_low_modes_and_fractional_charge_instability.md) | Actual bare-action low-mode annihilation and fractional charge instability | proved |
-| [BGS-TRACE-1893](mathematics/fixed-map/ordered_kraus_wire_dense_repetition_cancellation.md) | Ordered Kraus-wire cancellation with causal and factorized noncausal masks | proved |
-| [BGS-TRACE-1892](mathematics/fixed-map/local_gibbs_shadow_packing.md) | Weighted local Gibbs shadow packing for every normalized mixing Hölder potential | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
