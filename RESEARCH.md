@@ -1,5 +1,8 @@
 # BGS research brief
 
+28 December eleventh wave: actual static singleton endpoint transfer, entropy-free relink deletion, protected balanced/Wick sectors, and every fixed-order collective multiset support. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December tenth wave: actual static complex-square signed gap, separated multishore and sparse varying monitors, no-singleton static partition switches, growing balanced physical clock carrier, half-density reciprocal barrier, and collective rank/delocalization. Native full signed target remains open; see exact scope in claims registry.
 
 

@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December eleventh wave: actual static singleton endpoint transfer, entropy-free relink deletion, protected balanced/Wick sectors, and every fixed-order collective multiset support. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December tenth wave: actual static complex-square signed gap, separated multishore and sparse varying monitors, no-singleton static partition switches, growing balanced physical clock carrier, half-density reciprocal barrier, and collective rank/delocalization. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1173,7 +1176,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1839 registered claims: 1768 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1846 registered claims: 1775 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1340,7 +1343,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1729 claims)
+### TRACE family (1736 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3073,5 +3076,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1922` | **PROVED** | Actual collective total-hop near-peripheral rank and right singular delocalization |
 | `BGS-TRACE-1923` | **PROVED** | Actual static no-singleton equality partition calendar contraction and union deletion |
 | `BGS-TRACE-1924` | **PROVED** | Uniform static microscopic energy-permutation graph gap and varying relabeled histories |
+| `BGS-TRACE-1925` | **PROVED** | Native static singleton-containing endpoint transfers, hard relinks and soft-switch obstructions |
+| `BGS-TRACE-1926` | **PROVED** | Entropy-free exact static relink-bit deletion and all-distinct monitored rank obstruction |
+| `BGS-TRACE-1927` | **PROVED** | Actual protected transpose Wick sector and Poisson collision calendars |
+| `BGS-TRACE-1928` | **PROVED** | Every fixed balanced static permutation calendar survives with real near-unit pole and signed Poisson counts |
+| `BGS-TRACE-1929` | **PROVED** | Actual collective exact total-hop near-loss semiclassical multiset pairing support at every fixed order |
+| `BGS-TRACE-1930` | **PROVED** | Actual one-copy chronological transpose folds, antipodal surviving seam law and long half-turn union |
+| `BGS-TRACE-1931` | **PROVED** | Actual collective total-hop complementary logarithmic norm gap and positive same-record trace |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

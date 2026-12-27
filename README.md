@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1839 registered claims; latest TRACE: BGS-TRACE-1924.**
-Proved at stated scope: 1768; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**1846 registered claims; latest TRACE: BGS-TRACE-1931.**
+Proved at stated scope: 1775; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1931](mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md) | Actual collective total-hop complementary logarithmic norm gap and positive same-record trace | proved |
+| [BGS-TRACE-1930](mathematics/fixed-map/native_static_chronological_transpose_fold.md) | Actual one-copy chronological transpose folds, antipodal surviving seam law and long half-turn union | proved |
+| [BGS-TRACE-1929](mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md) | Actual collective exact total-hop near-loss semiclassical multiset pairing support at every fixed order | proved |
+| [BGS-TRACE-1928](mathematics/fixed-map/native_every_balanced_static_calendar_survival.md) | Every fixed balanced static permutation calendar survives with real near-unit pole and signed Poisson counts | proved |
+| [BGS-TRACE-1927](mathematics/fixed-map/native_static_transpose_wick_poisson_calendar.md) | Actual protected transpose Wick sector and Poisson collision calendars | proved |
+| [BGS-TRACE-1926](mathematics/fixed-map/native_static_entropy_free_relink_bit_union.md) | Entropy-free exact static relink-bit deletion and all-distinct monitored rank obstruction | proved |
+| [BGS-TRACE-1925](mathematics/fixed-map/native_static_singleton_partition_transfer_and_soft_switch_obstruction.md) | Native static singleton-containing endpoint transfers, hard relinks and soft-switch obstructions | proved |
 | [BGS-TRACE-1924](mathematics/fixed-map/native_static_microscopic_energy_permutation_pair_gap.md) | Uniform static microscopic energy-permutation graph gap and varying relabeled histories | proved |
 | [BGS-TRACE-1923](mathematics/fixed-map/native_static_nonsingleton_partition_calendar_gap.md) | Actual static no-singleton equality partition calendar contraction and union deletion | proved |
 | [BGS-TRACE-1922](mathematics/fixed-map/native_collective_total_hop_high_high_trace_rank.md) | Actual collective total-hop near-peripheral rank and right singular delocalization | proved |
@@ -137,13 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1918](mathematics/fixed-map/native_static_exterior_same_label_pair_gap.md) | Uniform native same-energy-label pair gap and static exterior signed repeat deletion | proved |
 | [BGS-TRACE-1917](mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md) | Uniform collective total-hop classical gap and native quantum near-survivor delocalization in both swap charts | proved |
 | [BGS-TRACE-1916](mathematics/fixed-map/rankfree_balanced_centralizer_coarse_coset.md) | Rank-free native cancellation for unrestricted balanced integral centralizer coefficients | proved |
-| [BGS-TRACE-1915](mathematics/fixed-map/native_power_weighted_phase_and_complex_winding_decoder.md) | Actual power-weighted root phase equidistribution and complex winding phase decoding | proved |
-| [BGS-TRACE-1914](mathematics/fixed-map/native_two_probe_positive_variance.md) | Exact native two-probe positive Abel and canonical-band unbiased variance | proved |
-| [BGS-TRACE-1913](mathematics/fixed-map/native_growing_calendar_winding_information.md) | Native winding information and complex amplitude decoding for growing distinct nearby clock calendars | proved |
-| [BGS-TRACE-1912](mathematics/fixed-map/phase_robust_arbitrary_difference_calendar_gap.md) | Phase-robust native Heisenberg gap for arbitrary relative-offset calendars | proved |
-| [BGS-TRACE-1911](mathematics/fixed-map/actual_macroblock_pair_wire_heisenberg_deletion.md) | Heisenberg raw repeated macroblock equality patterns with arbitrary chronological crossings | proved |
-| [BGS-TRACE-1910](mathematics/fixed-map/native_generic_clock_winding_information.md) | Generic-clock native full winding intensity decoding and entropy | proved |
-| [BGS-TRACE-1909](mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md) | Heisenberg-relevant native equal-offset pair norm gap at critical 2/3 exponent | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
