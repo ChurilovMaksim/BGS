@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "5f415d35fed1969b0e74554b07d7a2adb5080d28ef1b2ed6051d64a00ca9200f",
+  "registry_sha256": "2ea95af6310ea9e5bf66371c2946a3d585feceefe59b7d1870530734a7469220",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1777,
-    "claim_sources": 1536,
-    "claims_with_prose_locator": 1632,
+    "claims": 1781,
+    "claim_sources": 1540,
+    "claims_with_prose_locator": 1636,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1772,
+    "claims_with_either_locator": 1776,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2085,
-    "topic_paths_without_direct_registered_claim": 560
+    "maintained_topic_paths": 2092,
+    "topic_paths_without_direct_registered_claim": 563
   },
   "claims": [
     {
@@ -73556,6 +73556,178 @@
       ],
       "registered_boundary": "For t=log(N^4/k)/c in the strict short corridor t0<=t<=a-prime log N, at every finite h the full Toeplitz-body to native-range Hausdorff distance is bracketed, up to power-small native error, by finite scalar trigonometric extrema with degrees t+O(1) and t-O(1). Uniformly for t tending to infinity and h=o(t), its leading term is (pi^2/2)(h/t)^2, including fixed h=1 and moving multiplicity k. For h>=t+C the distance is 1 up to power-small error. No exact transition profile for fixed intermediate h/t, native nilpotence, eigenvalue law or unmonitored form factor.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1860",
+      "state": "proved",
+      "title": "Actual short sparse-lag arithmetic conditioning and growing-width primary carry removal",
+      "source": "mathematics/fixed-map/native_sparse_lag_arithmetic_conditioning.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100299
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100337
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-680",
+        "BGS-TRACE-1154",
+        "BGS-TRACE-1249"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/README.md",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_late_native_scalar_carry_and_primitive_log.md",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_arithmetic_conditioning_finite_and_lean_receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_arithmetic_conditioning.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeArithmeticConditioningFinite.lean"
+      ],
+      "registered_boundary": "For unchanged literal N=41^n, all positive m and full G_m[41^infinity], fixed coefficient mass B and span ≤eps_B m: nonzero polynomial primary preimage union has exponentially small true rooted product mass and exact conditional full-Bloch mean difference. Growing full-period lag budgets with finite kernel price, and short-span rank-two map count, give O(exp(-g m/(2B))) under explicit B≤kappa N² and logarithmic count budgets, near-linear short-span coefficient growth. Prior TRACE680 primary lifting and support cap TRACE1154 credited; extra high-order preimages, not only primary-grid. No general prime-to-41 or dense signed cancellation, native scalar upper or BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1861",
+      "state": "proved",
+      "title": "Mixed-conductor arithmetic removal through sparse polynomial pullback at arbitrary prime support",
+      "source": "mathematics/fixed-map/native_mixed_conductor_polynomial_preimages.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100357
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1860",
+        "BGS-TRACE-1154",
+        "BGS-TRACE-1249"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/README.md",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_late_native_scalar_carry_and_primitive_log.md",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_mixed_and_signed_carry_finite_and_lean_receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_mixed_and_signed_carry.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMixedCarryFinite.lean"
+      ],
+      "registered_boundary": "For actual G_m, finite lag list l1 budget B, test nonzero outputs of toral order ≤Q and total finite-kernel price K: true positive rooted mass ≤ C K exp(Cm/N²)[(1+80exp(-gτ floor(m/t)/B))^t−1], t=2J, 5^J>3Q². Explicit conductor/kernel tradeoffs include fixed-B log-width and Q≤exp(c m/log m), also arbitrary prime support and 5∤m. Old P=1 bounded-denominator block count credited; no subgroup conditioning of mixed order set, no high-order complement or actual native weak-prefix upper.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1862",
+      "state": "proved",
+      "title": "Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor",
+      "source": "mathematics/fixed-map/native_critical_sparse_carry_signed_entropy.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100379
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100406
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-1154",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1847",
+        "BGS-TRACE-1860",
+        "BGS-TRACE-1861"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/README.md",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_late_native_scalar_carry_and_primitive_log.md",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_full_prefix_sparse_dense_survival.md",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_mixed_and_signed_carry_finite_and_lean_receipt.txt",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_dense_sphere_finite_and_lean_receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_mixed_and_signed_carry.py",
+        "computations/verification/verify_native_dense_sphere_and_fejer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMixedCarryFinite.lean",
+        "formalization/Bgs/NativeDenseSphereFinite.lean"
+      ],
+      "registered_boundary": "Actual full rooted W6 ordinary carry σ up to γm/log(2N), γ≤.001, all m≤2N: after-inner-sign total O(N^(-1/γ)); same true termwise harmonic mass log ∼γD N loglogN/log N on m<DN, D≤2, also 5∤m. Every cyclic binary v=(1,-1) word realized, including boundary; support counts between binomial and 80^k binomial. Prior signed low-support kernel and earlier compact-band Hellinger lower credited. Full invariant-fibre Parseval gives typical relative exp[-(1/2-o(1)) k log(m/k)] in m/log N≪k≪m, not absolute dense deletion. After specified actual removals Abel floor forces extensive signed residual and Fejér gives some m<(1+ω)N+1 with residual ≥(ω/(1+ω)-o(1))N, not necessarily m<N/4. Unit-bounded masks only after x sum, not arbitrary base-root masks. Dense remainder, native weak prefix and BGS open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1863",
+      "state": "proved",
+      "title": "Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks",
+      "source": "mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100437
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100525
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-741",
+        "BGS-TRACE-1154",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1862"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/README.md",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_positive_density_clustered_carry_cancellation.md",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_positive_density_clustered_carries.md",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-carry-replay.txt",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-carry-lean.txt",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-full-prefix-replay.txt",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-full-prefix-lean.txt",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_clustered_carry_full_prefix_corollary.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_positive_density_clustered_carry.py",
+        "computations/verification/verify_native_clustered_full_prefix.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ClusteredCarryFinite.lean",
+        "formalization/Bgs/ClusteredCarryFullPrefixFinite.lean"
+      ],
+      "registered_boundary": "Literal fixed coupling and exact common original chronological cut J=floor(N/25), delta=e^(-.71N): strong total-jump Dyson weight, TRACE741 fixed 3+3 trim on verified bigger aperture, common-cut all-Bloch Parseval gives sqrt(s) cutoff error for clustered carry family size s≤(q+1)(m+1)^(2q) A0^K. Actual after-root l1 signed exp(-cm) on macroscopically many active slots: full alphabet 12% and binary 70% for m≤2N including distinct-primitive ground selected root masks; full 30% strict pre-Heisenberg rooted only, 19% primitive-ground yes; q≤.005m/log(2N). Polynomial clock capped active entropy gives exp(-c min(m,N)); all cases have genuine exponential positive W mass, fixed positive density on macroscopic bands including 5∤m. Prior signed long-blank union, low support and small-cut three-edge trim explicitly credited. Selected primitive contribution fractional root-mask /m², not whole geometric pair on one eligible root. No generic dense or unequal-period correlation, arbitrary root masks, native weak prefix or BGS. Whole selected strict prefix after reducing interval budget to rho_A has O_A(N^-A), or single rho(N)=1/(200 loglog(3N)) gives exp[-c log N loglog N]; nonempty only m≥log(2N)/rho, macro positive-density subclass persists. At 30% rooted only, 19% primitive as above.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -74414,6 +74586,13 @@
       "claims_with_this_primary_source": [
         "BGS-FLOW-018"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/clustered_carry_full_prefix_corollary.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/coboundary_all_order_limit.md",
@@ -78538,6 +78717,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_critical_sparse_carry_signed_entropy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1862"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_critical_sparse_full_switch.md",
       "topics": [
         "fixed-map"
@@ -79473,6 +79661,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_full_prefix_sparse_and_dense_sphere_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_full_quantum_corrected_joint_homoclinic_exact_haar_phase.md",
       "topics": [
         "fixed-map"
@@ -79759,6 +79954,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1120"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_growing_relation_width_and_carry_suppression.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_growing_short_primitive_insertion_library_shore.md",
@@ -80557,6 +80759,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_mixed_conductor_polynomial_preimages.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1861"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_mixed_fold_cusp_geometry.md",
       "topics": [
         "fixed-map"
@@ -81014,6 +81225,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1445"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1863"
       ]
     },
     {
@@ -81654,6 +81874,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1042"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_sparse_lag_arithmetic_conditioning.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1860"
       ]
     },
     {

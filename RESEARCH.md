@@ -1,5 +1,8 @@
 # BGS research brief
 
+TRACE1860–1863 establish genuine primary and mixed conductor removal, entire-prefix sparse signed deletion with sharp positive entropy, and exponential-cardinality clustered positive-density signed removal on literal fixed-coupling clocks, including explicitly bounded distinct-primitive ground masks. No generic dense signed cancellation, native weak harmonic upper, or BGS resolution.
+
+
 **Monitored operator moments:** TRACE1855–1859 treat actual positive powers and harmonic adjoint words, exact logarithmic power encodings with outgoing registers, and the full Toeplitz moment-body comparison with a sharp moving-rank horizon coefficient. These are not eigenvalue or unmonitored form-factor laws.
 
 

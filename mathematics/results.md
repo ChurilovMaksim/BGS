@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1860](fixed-map/native_sparse_lag_arithmetic_conditioning.md) Actual short sparse-lag arithmetic conditioning and growing-width primary carry removal; [TRACE-1861](fixed-map/native_mixed_conductor_polynomial_preimages.md) Mixed-conductor arithmetic removal through sparse polynomial pullback at arbitrary prime support; [TRACE-1862](fixed-map/native_critical_sparse_carry_signed_entropy.md) Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor; [TRACE-1863](fixed-map/native_positive_density_clustered_carry_cancellation.md) Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks. All within stated scopes.
+
+
 [TRACE-1855](fixed-map/hard-monitor-simultaneous-power-compressions.md) One spatial code for a native logarithmic window of positive powers; [TRACE-1856](fixed-map/hard-monitor-exact-logarithmic-power-dilations.md) Exact joint power compressions to the logarithmic radial margin and true native defect registers; [TRACE-1857](fixed-map/hard-monitor-harmonic-mixed-words.md) Harmonic collapse of all short adjoint words on one buffered native subspace; [TRACE-1858](fixed-map/hard-monitor-toeplitz-body-sharp-minimax.md) The full normalized block Toeplitz moment body and sharp horizon-dependent native minimax order; [TRACE-1859](fixed-map/hard-monitor-all-horizon-moment-resolution.md) All-horizon native moment bracket and the exact mesoscopic dimension-clock coefficient. All within their stated scopes.
 
 
@@ -1137,7 +1140,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1777 registered claims: 1704 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1781 registered claims: 1708 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1304,7 +1307,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1667 claims)
+### TRACE family (1671 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2975,5 +2978,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1857` | **PROVED** | Harmonic collapse of all short adjoint words on one buffered native subspace |
 | `BGS-TRACE-1858` | **PROVED** | The full normalized block Toeplitz moment body and sharp horizon-dependent native minimax order |
 | `BGS-TRACE-1859` | **PROVED** | All-horizon native moment bracket and the exact mesoscopic dimension-clock coefficient |
+| `BGS-TRACE-1860` | **PROVED** | Actual short sparse-lag arithmetic conditioning and growing-width primary carry removal |
+| `BGS-TRACE-1861` | **PROVED** | Mixed-conductor arithmetic removal through sparse polynomial pullback at arbitrary prime support |
+| `BGS-TRACE-1862` | **PROVED** | Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor |
+| `BGS-TRACE-1863` | **PROVED** | Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

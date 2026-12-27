@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[ClusteredCarryFinite](Bgs/ClusteredCarryFinite.lean), [ClusteredCarryFullPrefixFinite](Bgs/ClusteredCarryFullPrefixFinite.lean), [NativeArithmeticConditioningFinite](Bgs/NativeArithmeticConditioningFinite.lean), [NativeDenseSphereFinite](Bgs/NativeDenseSphereFinite.lean), [NativeMixedCarryFinite](Bgs/NativeMixedCarryFinite.lean) check finite constituents of TRACE1860–1863, not full native analytic or BGS proof.
+
+
 [HardMonitorAllHorizonFinite](Bgs/HardMonitorAllHorizonFinite.lean), [HardMonitorDefectRegistersFinite](Bgs/HardMonitorDefectRegistersFinite.lean), [HardMonitorExactPowerMomentsFinite](Bgs/HardMonitorExactPowerMomentsFinite.lean), [HardMonitorHarmonicMixedWordsFinite](Bgs/HardMonitorHarmonicMixedWordsFinite.lean), [HardMonitorPowerWindowFinite](Bgs/HardMonitorPowerWindowFinite.lean), [HardMonitorToeplitzMinimaxFinite](Bgs/HardMonitorToeplitzMinimaxFinite.lean) check finite constituents of TRACE1855–1859, not the native asymptotic propagation or the full analytical operator laws.
 
 
