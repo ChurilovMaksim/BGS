@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2015 maintained proof notes; 10 topic views; 1726 core claim IDs.**
+**2026 maintained proof notes; 10 topic views; 1732 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1653 |
+| proved | 1659 |
 | refuted | 1 |
 | verification-pending | 6 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1813 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1824 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -374,12 +374,16 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Arbitrary-calendar convex tube masks and signed winding deletion at fixed physical coupling](../mathematics/fixed-map/native-arbitrary-calendar-convex-tube-winding.md) | `BGS-TRACE-1774` (proved) |
 | [Arbitrary narrow-mask twist gauges and the exact missing coherent signs](../mathematics/fixed-map/native-arbitrary-mask-twist-gauge.md) | `BGS-TRACE-1763` (proved) |
 | [Actual signed winding removal for arbitrary narrow-word libraries at disjoint blocks](../mathematics/fixed-map/native-arbitrary-word-block-signed-union.md) | Consult proof and full ledger |
+| [Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stability](../mathematics/fixed-map/native-bounded-schmidt-collective-joint-gap.md) | `BGS-TRACE-1813` (proved) |
+| [Sharper bounded Schmidt-rank gap by exact stabilized character cycles](../mathematics/fixed-map/native-bounded-schmidt-periodic-cycle-companion.md) | Consult proof and full ledger |
+| [Sharp logarithmic native finite-dimensional subspace and bounded-Schmidt-rank gap by quadratic compression error](../mathematics/fixed-map/native-bounded-schmidt-sharp-logarithmic-companion.md) | Consult proof and full ledger |
 | [Exact logarithmic coherent escape from every moving broad total-label mask at algebraic physical coupling](../mathematics/fixed-map/native-broad-monitor-exact-logarithmic-leakage.md) | `BGS-TRACE-1801` (proved) |
 | [Actual broad monitored tensor survivor marginals and reduction of all moving two-copy gaps to the zero-centered gap](../mathematics/fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md) | `BGS-TRACE-1806` (proved) |
 | [Pin locking at a true compatible mesh, and a complete-channel non-identifiability obstruction](../mathematics/fixed-map/native-compatible-pin-locking-and-frame-obstruction.md) | `BGS-TRACE-1760` (proved) |
 | [Complete compatible Haar-channel norm bounds alone cannot improve the trivial absolute pinned trace bound](../mathematics/fixed-map/native-complete-channel-absolute-pin-information-barrier.md) | `BGS-TRACE-1797` (proved) |
 | [Complete relative algebraic nonrelation of the original projective phases to every individual combined Galois/boundary alternative](../mathematics/fixed-map/native-complete-relative-phase-independence.md) | `BGS-TRACE-1745` (proved) |
 | [Sharp entropy-scale envelope of absolute compatible-return moments for an individual physical pin](../mathematics/fixed-map/native-conditioned-moment-entropy-pin-envelope.md) | `BGS-TRACE-1796` (proved) |
+| [Fixed dyadic winding sublattices, spectator-uniform phase gap and stronger independent-clock intersection pairing](../mathematics/fixed-map/native-dyadic-sublattice-spectator-clock-intersection.md) | `BGS-TRACE-1809` (proved) |
 | [Arbitrary differing-profile effective relative certificate](../mathematics/fixed-map/native-effective-arbitrary-cross-profile-extension.md) | Consult proof and full ledger |
 | [Effective finite-clock nonresonance for arbitrary native signed charges and cross-boundary profiles](../mathematics/fixed-map/native-effective-profile-clock-floor.md) | `BGS-TRACE-1764` (proved) |
 | [Sharp actual even-winding one-copy gap and reversible overlap of Floquet eigenbasis transitions](../mathematics/fixed-map/native-even-winding-commutator-anchor-gap.md) | `BGS-TRACE-1804` (proved) |
@@ -406,9 +410,16 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A fixed-strip, deck-equivariant nearby-cocycle obstruction to recovering the pinned microscopic law from absolute tensor channels](../mathematics/fixed-map/native-nearby-analytic-pinned-surgery.md) | `BGS-TRACE-1761` (proved) |
 | [Strengthening: force the canonical squared-tent plateau to fail (or diverge) under the analytic nearby surgery](../mathematics/fixed-map/native-nearby-surgery-canonical-spike.md) | Consult proof and full ledger |
 | [Fixed-support inverse rigidity from four complete one-step conditional moments, at the literal native coupling](../mathematics/fixed-map/native-one-step-calibrated-inverse.md) | `BGS-TRACE-1770` (proved) |
+| [Exact finite-log pair-clock window commutator cost for actual two-copy near-common resonances](../mathematics/fixed-map/native-pair-clock-window-commutator-cost.md) | `BGS-TRACE-1810` (proved) |
 | [Exact reconstruction of the four native projective pin spectra from logarithmically many long prime-clock conditional spectral laws](../mathematics/fixed-map/native-prime-clock-projective-pin-extraction.md) | `BGS-TRACE-1771` (proved) |
+| [Actual phase-uniform projective one-copy anchor gap and product-tensor exclusion](../mathematics/fixed-map/native-projective-anchor-and-product-tensor-gap.md) | `BGS-TRACE-1811` (proved) |
 | [Actual native projective phase-character finite-clock rank and packing obstruction](../mathematics/fixed-map/native-projective-character-heisenberg-rank-obstruction.md) | `BGS-TRACE-1765` (proved) |
 | [The same two primitive holonomies coerce every actual nonzero pure Floquet charge](../mathematics/fixed-map/native-pure-charge-two-primitive-gap.md) | Consult proof and full ledger |
+| [Explicit growing effective Schmidt-rank gap by quadratic compression, uniform periodic shadowing, and cycle-averaged moduli](../mathematics/fixed-map/native-quadratic-shadowed-schmidt-delocalization.md) | Consult proof and full ledger |
+| [Quantitative operator-Schmidt delocalization of actual inverse-power common near-modes](../mathematics/fixed-map/native-quantitative-schmidt-delocalization-inverse-power.md) | `BGS-TRACE-1814` (proved) |
+| [Actual quantum realization of the atomless nonpair joining, with a full diffuse near-zero Floquet charge law](../mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md) | `BGS-TRACE-1812` (proved) |
+| [Actual quantum nonpair joining realization with polynomially large operator-Schmidt rank by signed compact routes](../mathematics/fixed-map/native-realized-nonpair-polynomial-schmidt-companion.md) | Consult proof and full ledger |
+| [Actual realized nonpair common near-modes retain positive pair-window coherence cost on every diverging clock horizon](../mathematics/fixed-map/native-realized-nonpair-uniform-window-cost-obstruction.md) | Consult proof and full ledger |
 | [Arbitrary signed-profile one-product inverse rigidity via native symmetric monodromy and permutahedra](../mathematics/fixed-map/native-same-profile-rigidity.md) | `BGS-TRACE-1744` (proved) |
 | [Actual protected two-clock parity projection and dimension-tower oscillation at fixed physical strength](../mathematics/fixed-map/native-second-clock-protected-parity-oscillation.md) | `BGS-TRACE-1799` (proved) |
 | [Linear-accuracy refinement of calibrated fixed-time inversion at separated native atoms](../mathematics/fixed-map/native-separated-one-step-linear-inverse.md) | Consult proof and full ledger |

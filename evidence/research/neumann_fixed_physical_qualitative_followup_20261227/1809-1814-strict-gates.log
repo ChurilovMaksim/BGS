@@ -1,0 +1,199 @@
+=== python3 computations/verification/scientific_registry_audit.py ===
+scientific-registry-audit: OK (1732 claims, 128 external dependencies)
+EXIT 0
+=== python3 computations/verification/bibliographic_metadata_audit.py --self-test ===
+bibliographic-metadata-audit: 1154 mutation tests passed
+bibliographic-metadata-audit: OK: 128 cached identities match; application coverage={'scoped-reviewed-input-or-prior-formula': 7, 'scoped_application_checked': 33, 'unverified_application': 17, 'scoped-review-carried-forward': 5, 'partial_theorem_review': 5, 'verified_imported_generalized_emi_body_application': 1, 'verified_application_scoped': 21, 'primary-source-hypotheses-checked': 6, 'author_and_referee_checked_application': 4, 'verified_source_application_scoped': 7, 'verified_application': 3, 'verified_attribution_or_law_identification': 4, 'verified_degree_hypothesis_only': 1, 'verified_qualitative_translation': 1, 'verified_conditional_translation': 1, 'verification_pending_in_project': 1, 'unverified_exact_theorem': 2, 'verified_finite_kernel_translation': 1, 'verified_application_scoped_local_box': 1, 'verified_algebraic_time_application': 1, 'verified_reference_translation': 1, 'verified_repaired_effective_gap_application': 1, 'verified_application_reviewed_in_note': 2, 'verified_spatial_ergodicity_application': 1, 'verified_imported_coherent_projector_and_boundary_application': 1}
+NON-CLAIM: metadata agreement and locator hits do not establish theorem applicability.
+EXIT 0
+=== python3 computations/verification/repository_audit.py ===
+PASS check_canonical_identity
+PASS check_required
+PASS check_retired_julia
+PASS check_archive_contract
+PASS check_manuscript_surface
+PASS check_workflows
+PASS check_maintenance_surface
+PASS check_cpp_coverage
+PASS check_lean_coverage
+PASS check_bilingual_readmes
+PASS check_active_markdown_links
+PASS repository_audit
+EXIT 0
+=== python3 computations/verification/text_control_audit.py ===
+Maintained-text C0/UTF-8 audit passed (binary/evidence/archive/papers excluded).
+EXIT 0
+=== python3 computations/maintenance/render_bibliography.py --check ===
+bibliography-render: OK
+EXIT 0
+=== python3 computations/maintenance/render_claim_registry.py --check ===
+claim-registry-render: OK
+EXIT 0
+=== python3 computations/maintenance/render_errata.py --check ===
+errata-render: OK
+EXIT 0
+=== python3 computations/maintenance/render_research_views.py --check ===
+Research navigation views synchronized
+EXIT 0
+=== python3 computations/maintenance/render_status.py --check ===
+status-render: OK
+EXIT 0
+=== python3 computations/maintenance/render_results.py --check ===
+results-render: OK
+EXIT 0
+=== python3 computations/maintenance/render_appendix_a.py --check ===
+appendix-a: OK
+EXIT 0
+=== python3 computations/maintenance/render_manuscript_scope.py --check ===
+manuscript-scope: OK (1732 claims)
+EXIT 0
+=== python3 computations/maintenance/frozen_packets.py --check ===
+frozen-packets: OK (39 packet directories, 368 registered files, all byte-identical and exempt)
+EXIT 0
+=== python3 computations/maintenance/sync_return_sections.py --check ===
+Traceback (most recent call last):
+  File "/workspace/scratch/cc682add259f/bgs-followup-1809-1814/computations/maintenance/sync_return_sections.py", line 124, in <module>
+    main()
+  File "/workspace/scratch/cc682add259f/bgs-followup-1809-1814/computations/maintenance/sync_return_sections.py", line 96, in main
+    require_pandoc()
+  File "/workspace/scratch/cc682add259f/bgs-followup-1809-1814/computations/maintenance/sync_return_sections.py", line 90, in require_pandoc
+    raise RuntimeError('sync requires %s, found %r; byte-exact output is pandoc-version-sensitive' % (PANDOC_VERSION, first))
+RuntimeError: sync requires pandoc 3.12.1, found 'pandoc 3.1.11.1'; byte-exact output is pandoc-version-sensitive
+EXIT 1
+=== python3 computations/maintenance/sync_finite_orbit_section.py --check ===
+SKIP finite-orbit source synchronization: TARGET hand-edited since Pass 1; TeX is source of truth
+EXIT 0
+=== python3 computations/maintenance/sync_fixed_map_section.py --check ===
+SKIP fixed-map source synchronization: TARGET hand-edited since Pass 1/2; TeX is source of truth
+EXIT 0
+=== python3 computations/maintenance/audit_manuscript_references.py --check --strict-labels ===
+{
+  "root": "manuscript/BGS_unified.tex",
+  "input_files": 125,
+  "visited_files": 126,
+  "cited_keys": 81,
+  "bibliography_keys": 110,
+  "labels": 3176,
+  "references": 1748,
+  "unresolved_labels": [],
+  "duplicate_labels": [],
+  "errors": []
+}
+EXIT 0
+=== python3 computations/verification/verify_neumann_dyadic_sublattice_intersection.py ===
+PASS exact dyadic torsion permutations 21844 points 976 cycles; cyclic DFT and spectator Parseval diagnostics
+EXIT 0
+=== python3 computations/verification/verify_neumann_native_bounded_schmidt_collective_gap.py ===
+PASS 3528 exact rational torsion cycle points
+PASS 20 perturbed finite character-cycle and off-block stability diagnostics
+EXIT 0
+=== python3 computations/verification/verify_neumann_native_bounded_schmidt_quadratic_compression.py ===
+PASS rational unitary/leakage, exact quadratic products, word sums, torsion cycles, cyclic DFT, rank bounds: [320, 1280, 320, 9676, 224, 1900] max finite error^2/t^4 21080.841003662426
+EXIT 0
+=== python3 computations/verification/verify_neumann_native_projective_anchor_product.py ===
+PASS exact lattice word and projective half-char congruences q=2..80
+PASS 120 finite product phase-optimization and scalar-projection diagnostics
+EXIT 0
+=== python3 computations/verification/verify_neumann_native_projective_anchor_product_independent.py ===
+PASS phase grids, covariance/trace, dilation/Hölder, product scalar overlap: [173879, 480, 480, 600] max identities residual 7.436806278142357e-16
+EXIT 0
+=== python3 computations/verification/verify_neumann_native_quadratic_shadowed_schmidt.py ===
+PASS rational compression/Gram controls 2100 Hall subsets 4920 exact periodic shadow controls 83200
+EXIT 0
+=== python3 computations/verification/verify_neumann_native_quantitative_schmidt_delocalization.py ===
+PASS exact Hall subset records 5060 periodic denominator pair records 225456
+EXIT 0
+=== python3 computations/verification/verify_neumann_native_quantum_nonpair_joining.py ===
+PASS actual L signed powers/determinant cases and shifted total formula: (1250, 24010, 168)
+PASS exact zero-hyperplane discrete character and pair marginals: (9668, 24)
+PASS exact product Weyl coherent density/normalization and chosen unitary marginals: (162, 6561, 162)
+PASS interval route coloring and overlap limits: (1160, 18560)
+Scope: exact arithmetic constituent checks; no semiclassical limit or quantitative gap.
+EXIT 0
+=== python3 computations/verification/verify_neumann_native_realized_nonpair_polynomial_schmidt_companion.py ===
+PASS exact signed flattenings, complete densities, Loewner variances: (840, 184)
+PASS exact signed route temporal matching: 19575
+PASS exact finite Gaussian moment scalar controls: 20360
+Scope: finite constituent algebra only; no native asymptotic or rate claim.
+EXIT 0
+=== python3 computations/verification/verify_neumann_native_realized_nonpair_uniform_window_cost.py ===
+PASS exact signed permutation pair-clock identities: 84000
+PASS exact taper/shift and scalar cost lower arithmetic: 49296
+Scope: finite constituent inequalities only, not the native semiclassical limit.
+EXIT 0
+=== python3 computations/verification/verify_neumann_pair_clock_window.py ===
+PASS exact 60 taper energy records, 8 complex double-clock commutator identities, actual half-torsion fixed grid; sine norm diagnostics
+EXIT 0
+=== /workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/NativeBoundedSchmidtFinite.lean ===
+'Bgs.NativeBoundedSchmidtFinite.inversePairFinite' does not depend on any axioms
+'Bgs.NativeBoundedSchmidtFinite.squareClockMarginFinite' does not depend on any axioms
+EXIT 0
+=== /workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/NativeDyadicClockIntersectionFinite.lean ===
+'Bgs.NativeDyadicClockIntersectionFinite.dyadicCases' does not depend on any axioms
+'Bgs.NativeDyadicClockIntersectionFinite.latticeGeneration' does not depend on any axioms
+'Bgs.NativeDyadicClockIntersectionFinite.noCollision' does not depend on any axioms
+'Bgs.NativeDyadicClockIntersectionFinite.margin' does not depend on any axioms
+EXIT 0
+=== /workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/NativePairClockWindowFinite.lean ===
+'Bgs.NativePairClockWindowFinite.dirichletRecords' does not depend on any axioms
+'Bgs.NativePairClockWindowFinite.halfKernelDet' does not depend on any axioms
+'Bgs.NativePairClockWindowFinite.fixedTorsionGrid' does not depend on any axioms
+EXIT 0
+=== /workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/NativeProjectiveAnchorFinite.lean ===
+'Bgs.NativeProjectiveAnchorFinite.latticeWord' does not depend on any axioms
+'Bgs.NativeProjectiveAnchorFinite.halfCharacterFinite' does not depend on any axioms
+EXIT 0
+=== /workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/NativeQuadraticCompressionFinite.lean ===
+'Bgs.NativeQuadraticCompressionFinite.quadraticLeakBudget' does not depend on any axioms
+'Bgs.NativeQuadraticCompressionFinite.quadraticWordStep' depends on axioms: [propext]
+'Bgs.NativeQuadraticCompressionFinite.rankGapBound' depends on axioms: [propext]
+'Bgs.NativeQuadraticCompressionFinite.inverseTorus' depends on axioms: [propext, Quot.sound]
+EXIT 0
+=== /workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/NativeQuadraticShadowSchmidtFinite.lean ===
+EXIT 0
+=== /workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/NativeQuantitativeSchmidtFinite.lean ===
+'Bgs.NativeQuantitativeSchmidtFinite.periodDetFinite' does not depend on any axioms
+'Bgs.NativeQuantitativeSchmidtFinite.hallMarginFinite' does not depend on any axioms
+EXIT 0
+=== /workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/NativeQuantumNonpairJoiningFinite.lean ===
+'NativeQuantumNonpairJoining.literalInverse' does not depend on any axioms
+'NativeQuantumNonpairJoining.signedPowerDetFinite' does not depend on any axioms
+'NativeQuantumNonpairJoining.distinctClockDifferenceFinite' does not depend on any axioms
+'NativeQuantumNonpairJoining.signedTotalIdentity' depends on axioms: [propext, Quot.sound]
+'NativeQuantumNonpairJoining.angleAnnihilator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeQuantumNonpairJoining.nonEqualDateWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT 0
+=== /workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/NativeUniformPairWindowFinite.lean ===
+'Bgs.NativeUniformPairWindowFinite.doubledSquare' does not depend on any axioms
+'Bgs.NativeUniformPairWindowFinite.variationFinite' does not depend on any axioms
+EXIT 0
+=== /workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/NonpairPolynomialSchmidtFinite.lean ===
+'NonpairPolynomialSchmidt.gaussianFiniteMomentBound' does not depend on any axioms
+'NonpairPolynomialSchmidt.routeVarianceScalar' does not depend on any axioms
+'NonpairPolynomialSchmidt.scalarCauchyTwoIdentity' depends on axioms: [propext, Quot.sound]
+'NonpairPolynomialSchmidt.scalarCauchyTwo' depends on axioms: [propext, Quot.sound]
+'NonpairPolynomialSchmidt.terminalCount' depends on axioms: [propext, Quot.sound]
+EXIT 0
+NEGATIVE -O verify_neumann_dyadic_sublattice_intersection.py PASS
+NEGATIVE -OO verify_neumann_dyadic_sublattice_intersection.py PASS
+NEGATIVE -O verify_neumann_native_bounded_schmidt_collective_gap.py PASS
+NEGATIVE -OO verify_neumann_native_bounded_schmidt_collective_gap.py PASS
+NEGATIVE -O verify_neumann_native_bounded_schmidt_quadratic_compression.py PASS
+NEGATIVE -OO verify_neumann_native_bounded_schmidt_quadratic_compression.py PASS
+NEGATIVE -O verify_neumann_native_projective_anchor_product.py PASS
+NEGATIVE -OO verify_neumann_native_projective_anchor_product.py PASS
+NEGATIVE -O verify_neumann_native_projective_anchor_product_independent.py PASS
+NEGATIVE -OO verify_neumann_native_projective_anchor_product_independent.py PASS
+NEGATIVE -O verify_neumann_native_quadratic_shadowed_schmidt.py PASS
+NEGATIVE -OO verify_neumann_native_quadratic_shadowed_schmidt.py PASS
+NEGATIVE -O verify_neumann_native_quantitative_schmidt_delocalization.py PASS
+NEGATIVE -OO verify_neumann_native_quantitative_schmidt_delocalization.py PASS
+NEGATIVE -O verify_neumann_native_quantum_nonpair_joining.py PASS
+NEGATIVE -OO verify_neumann_native_quantum_nonpair_joining.py PASS
+NEGATIVE -O verify_neumann_native_realized_nonpair_polynomial_schmidt_companion.py PASS
+NEGATIVE -OO verify_neumann_native_realized_nonpair_polynomial_schmidt_companion.py PASS
+NEGATIVE -O verify_neumann_native_realized_nonpair_uniform_window_cost.py PASS
+NEGATIVE -OO verify_neumann_native_realized_nonpair_uniform_window_cost.py PASS
+NEGATIVE -O verify_neumann_pair_clock_window.py PASS
+NEGATIVE -OO verify_neumann_pair_clock_window.py PASS
+RESULT 59 / 60 PASS; failed= [(['python3', 'computations/maintenance/sync_return_sections.py', '--check'], 1)]

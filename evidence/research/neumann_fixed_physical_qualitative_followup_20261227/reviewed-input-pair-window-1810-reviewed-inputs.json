@@ -1,0 +1,44 @@
+{
+  "freeze_approved": false,
+  "note": "Two independent analytic PASS on exact source, finite exact coefficient/torsion/complex covariance and Lean PASS. Arithmetic separate actual quantum positive cost companion 9eca92f7… not part of this row until reviewed/allocated. Main current merge freeze untouched.",
+  "claims": [
+    {
+      "id": "1810",
+      "proof": "native-pair-clock-window-commutator-cost.md",
+      "title": "Exact finite-log sine-window independent pair-clock coherence cost and leading classical nonpair obstruction",
+      "dependencies": [
+        "1293",
+        "1296",
+        "1297",
+        "1298",
+        "1551",
+        "1613",
+        "1804",
+        "1809"
+      ],
+      "boundary": "Actual fixed tau, degree two, any true opposite-sign pair A. Exact sine-taper Fourier phase windows J, integrated unit norm and μ_J=4sin²(π/2(J+1)) pair residual, homogeneous actual s=1 intersection pairing estimate. Integrated collective projection defect cost exact Σ_l,j a_j²||((R^A_{B^-jl})*R_l^A−I)X||² from covariance, no growing-l symbol approximation. Necessarily ≥c/log²N at J=C logN for complementary common near-modes with global defects o(1/log), using projected one-copy scalar/traceless gap; no upper proved. Actual leading classical TRACE1293 nonpaired joining κ has no fixed half-torsion pair difference by marginal ergodicity/translation Fourier exclusion, sine-square averaged independent pair character cost positive in classical ordered limit. Not arbitrary quantum near-charge gap, no quantum realization asserted by this source, no product-of-probabilities claim or pinned law.",
+      "evidence": [
+        "audit-native-pair-clock-window-dense.md",
+        "audit-native-pair-clock-window-commutator-cost-arithmetic.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-pair-clock-window-replay.py",
+          "dest": "verify_neumann_pair_clock_window.py"
+        }
+      ],
+      "lean": [
+        "NativePairClockWindowFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    }
+  ],
+  "sha256": {
+    "native-pair-clock-window-commutator-cost.md": "1988053b325fb3f1192c4b7720185f9c689b97714a8d81da0fe8538e0aab7687",
+    "audit-native-pair-clock-window-dense.md": "f3526f5a5f4d03b2fedb561f5af8fdeebef8779882220363eb1f65dde9567d4a",
+    "audit-native-pair-clock-window-commutator-cost-arithmetic.md": "6fb2371aa8e114d063381a18a0cdeb9776c943cef41a1067f237675c73ea91e5",
+    "native-pair-clock-window-replay.py": "1b0ba085c961e6ed8c20be0645d39cc4ca6d3227c0718bb9632d365b4fd2027c",
+    "NativePairClockWindowFinite.lean": "da62d2b44e4e8a8ebce1e4f0d7bd53273fe4814bc7c8a64b60fe3d28018953f3"
+  }
+}

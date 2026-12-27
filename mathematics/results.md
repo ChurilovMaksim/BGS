@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1809](fixed-map/native-dyadic-sublattice-spectator-clock-intersection.md) Actual dyadic torsion-cycle phase gaps, spectator uniformity and sharper independent subset-clock intersection pairing; [TRACE-1810](fixed-map/native-pair-clock-window-commutator-cost.md) Exact finite-log sine-window independent pair-clock coherence cost and leading classical nonpair obstruction; [TRACE-1811](fixed-map/native-projective-anchor-and-product-tensor-gap.md) Actual phase-uniform projective one-copy anchor gap and product-tensor exclusion; [TRACE-1812](fixed-map/native-quantum-nonpair-joining-near-charge-realization.md) Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law; [TRACE-1813](fixed-map/native-bounded-schmidt-collective-joint-gap.md) Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stabilization; [TRACE-1814](fixed-map/native-quantitative-schmidt-delocalization-inverse-power.md) Actual inverse-power near-mode operator-Schmidt delocalization with explicit growing-rank stability. All within stated scopes.
+
+
 [TRACE-1800](fixed-map/native-large-beta-layer-cake-escape.md) Actual fixed-physical large-strength layer-cake Fourier escape and direct complete conditioned Haar gap transfer; [TRACE-1801](fixed-map/native-broad-monitor-exact-logarithmic-leakage.md) Literal all-offset coherent broad total-label monitored strict logarithmic leakage at every nonzero algebraic strength; [TRACE-1802](fixed-map/native-harmonic-schur-all-permutation-genus.md) Harmonic Schur convolution gives actual all-permutation relative Heisenberg entries and individual genus recovery below degree exponent 1/6; [TRACE-1803](fixed-map/native-harmonic-schur-repeated-diagram-companion.md) Repeated-index Schur transfer, absolute signed diagram control, positive mixed coordinate factorial moments and joint logarithmic tails; [TRACE-1804](fixed-map/native-even-winding-commutator-anchor-gap.md) Sharp actual even-winding commutator-anchor gap and two-primitive coercivity on every exact native Floquet eigenspace; [TRACE-1805](fixed-map/native-harmonic-joint-matrix-entry-cdf.md) Quantitative joint native compatible matrix-entry rectangle law and fixed-cell projective complex Gaussian convergence; [TRACE-1806](fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md) Actual broad monitored tensor survivor marginal flatness and conditional reduction of all moving two-copy gaps to zero center; [TRACE-1807](fixed-map/native-holonomy-centered-eigenbasis-spreading.md) Centered actual fixed-winding eigenbasis spreading, sharp inverse participation and coherent distinct-pair exchange suppression; [TRACE-1808](fixed-map/native-unbalanced-harmonic-chosen-gauge-complex-law.md) Scalar-safe full-cover unequal-slot harmonic compatible channels and chosen matrix gauge raw complex Gaussian trace and fixed-entry laws. All within stated scopes.
 
 
@@ -1104,7 +1107,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1726 registered claims: 1653 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1732 registered claims: 1659 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1271,7 +1274,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1616 claims)
+### TRACE family (1622 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2891,5 +2894,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1806` | **PROVED** | Actual broad monitored tensor survivor marginal flatness and conditional reduction of all moving two-copy gaps to zero center |
 | `BGS-TRACE-1807` | **PROVED** | Centered actual fixed-winding eigenbasis spreading, sharp inverse participation and coherent distinct-pair exchange suppression |
 | `BGS-TRACE-1808` | **PROVED** | Scalar-safe full-cover unequal-slot harmonic compatible channels and chosen matrix gauge raw complex Gaussian trace and fixed-entry laws |
+| `BGS-TRACE-1809` | **PROVED** | Actual dyadic torsion-cycle phase gaps, spectator uniformity and sharper independent subset-clock intersection pairing |
+| `BGS-TRACE-1810` | **PROVED** | Exact finite-log sine-window independent pair-clock coherence cost and leading classical nonpair obstruction |
+| `BGS-TRACE-1811` | **PROVED** | Actual phase-uniform projective one-copy anchor gap and product-tensor exclusion |
+| `BGS-TRACE-1812` | **PROVED** | Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law |
+| `BGS-TRACE-1813` | **PROVED** | Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stabilization |
+| `BGS-TRACE-1814` | **PROVED** | Actual inverse-power near-mode operator-Schmidt delocalization with explicit growing-rank stability |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

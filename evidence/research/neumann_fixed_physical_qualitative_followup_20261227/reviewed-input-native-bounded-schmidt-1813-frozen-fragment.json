@@ -1,0 +1,47 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": true,
+  "claims": [
+    {
+      "id": "1813",
+      "proof": "native-bounded-schmidt-collective-joint-gap.md",
+      "title": "Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stabilization",
+      "dependencies": [
+        "1296",
+        "1297",
+        "1551",
+        "1613",
+        "1703",
+        "1806"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary two-copy balanced clock/anchor action. For fixed operator Schmidt bound K and true unit Haar-complementary vector, summed joint residual at arbitrary unit clock phase and fixed unphased anchors is at least c_K/log^4 N by reduced square-root spectral cut, finite-dimensional approximate commuting character stabilization, exact periodic torsion model and actual true moving Weyl aperture escape. Separate exact periodic-cycle companion strengthens to c_K/log^2 N by exactly periodic left/right positive moduli, phase-uniform native one-copy gap and primitive nonzero normalized trace test, without moving-tube telescope. Constants depend on fixed K. Does not imply rank restriction or a full gap for arbitrary entangled near-charge clusters. No all-deck or pinned BGS inference.",
+      "evidence": [
+        "audit-native-bounded-schmidt-collective-joint-gap-arithmetic.md",
+        "audit-native-bounded-schmidt-periodic-cycle-gibbs.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-bounded-schmidt-collective-gap-replay.py",
+          "dest": "verify_neumann_native_bounded_schmidt_collective_gap.py"
+        }
+      ],
+      "lean": [
+        "NativeBoundedSchmidtFinite"
+      ],
+      "companions": [
+        "native-bounded-schmidt-periodic-cycle-companion.md"
+      ],
+      "external_dependencies": []
+    }
+  ],
+  "sha256": {
+    "native-bounded-schmidt-collective-joint-gap.md": "a50e2a310ef3ca7af417a3e3743676887d4c5ee77efd6f9041c6a7b22e208cc6",
+    "native-bounded-schmidt-periodic-cycle-companion.md": "3fcea6cb6c43936e465b21cd687cc5e10e006938b5cfb8342009564a192b9aeb",
+    "native-bounded-schmidt-collective-gap-replay.py": "57f18a0ff62af2335794a9723887ef63245073c47516be1b8e0cbd5e54d90d1c",
+    "NativeBoundedSchmidtFinite.lean": "2dad7540760c21893b33ac264f3ba8e4184106fce989b8faf876cbeb9ab688bf",
+    "audit-native-bounded-schmidt-collective-joint-gap-arithmetic.md": "d64e38dd6125199ec11eac1f5173ea30486aaf4be8790b85762c1cd0a38fc3cb",
+    "audit-native-bounded-schmidt-periodic-cycle-gibbs.md": "1e3da2bf95799d2041e9f61f369e853351caaef581c9920f87e7b573430f8b65"
+  },
+  "note": "Root allocation1813; primary full independent analytic PASS arithmetic, independent Gibbs review of primary \u00a7\u00a71\u20132 and periodic companion, author finite replay/Lean arithmetic PASS no axioms. Separate quadratic sharp-log companion from Gibbs is independently audited and may be added by root-approved merged fragment; this fragment freezes the primary and periodic-cycle exact sources only. No new direct external premise."
+}

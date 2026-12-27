@@ -1,0 +1,7 @@
+# Independent strict-v3 exact receipt check for TRACE1809–1814
+
+**PASS** on exact local final source tree `c84b4e3a9ad7f0d6980565c1472a4953128ec2d7`. This supplements the full structural audit `audit-fixed-physical-qualitative-followup-1809-1814-tree-deck.md`, SHA-256 `a1cb6411f68993ac06f189bdfc0e6efe5fba1283f16d6f801f0481a34e2967b6`.
+
+Independently read actual strict Tectonic v3 manifest SHA-256 `fba7f958607040520426423ab8f6ff7f5156ef275e293fcd50df6f13f863f887`. Directly compared every one of its 126 TeX source SHA-256 inputs against immutable c84 Git blobs; all exact. Manifest status PASS, Tectonic 0.17.0, zero forbidden warnings, 2796 pages. Independently hashed actual produced PDF and inspected page count: 14,927,016 bytes, SHA-256 `7d6f48f4d2c8470a309d2049929b0af639501c022def061e79e4bf4a22ad7e84`, 2796 pages by pdfinfo. Actual final LaTeX log SHA `769cc0745344a76f0680345706ca21aeebfe84a77fcb5ad238fb97e8347724f0`, actual pass log SHA `d0932b9c5909d1bb416b9d5d0cf3f4d89291a9562a21e488887592863d0ab7c5`, both exact receipt match. The exact final 1814 appendix A locator corrections from c1 to c84 are included in these verified inputs; v2 receipt was historical only.
+
+This confirms the local source-specific strict typeset gate, without publishing PDF, remote CI or a new mathematical truth claim. An evidence-only append preserving all 126 TeX hashes leaves this receipt applicable; any new source change would require recompilation.
