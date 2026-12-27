@@ -1,0 +1,32 @@
+baac5cc16be98973f672a6da32196d462a5671cb344321706b70707ff6fe9f0c  native_rank_budget_transport.md
+8b3a60a9f86505cc59237ecc115b69bf610125ebc0cbf2ec18958e17a446c322  native_rank_budget.py
+f5669abea479a98d118fa3c4759604224deafb230e9ea23ae79779eb262d5e20  NativeRankBudgetFinite.lean
+c4f7c96871b1a112dfadb7d1106922f13ae9b24df8ec5d1c3e5f964f4cc09738  check_resonant_transport.py
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+NativeRankBudgetFinite.lean:8:48: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NativeRankBudgetFinite.lean:9:18: warning: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Bgs.NativeRankBudgetFinite.badCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeRankBudgetFinite.rank0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeRankBudgetFinite.rank1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeRankBudgetFinite.rank2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeRankBudgetFinite.rank3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeRankBudgetFinite.entropyLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+rank≤0, interval 3.667, count≥7: P>.1351, Sine₂<.00575, TV>.1293, KL/m>.28
+rank≤1, interval 3.051, count≥6: P>.0905, Sine₂<.00593, TV>.0845, KL/m>.16
+rank≤2, interval 2.412, count≥5: P>.0495, Sine₂<.00570, TV>.0437, KL/m>.06
+rank≤3, interval 2.356, count≥5: P>.01417, Sine₂<.00317, TV>.0109, KL/m>.01
+2 0 {8: Fraction(40, 41), 16: Fraction(4, 205), 17: Fraction(1, 205)}
+2 1 {336: Fraction(4, 5), 337: Fraction(1, 5)}
+3 0 {8: Fraction(40, 41), 16: Fraction(40, 1681), 24: Fraction(4, 8405), 25: Fraction(1, 8405)}
+3 1 {336: Fraction(40, 41), 344: Fraction(4, 205), 345: Fraction(1, 205)}
+3 2 {13784: Fraction(4, 5), 13785: Fraction(1, 5)}
