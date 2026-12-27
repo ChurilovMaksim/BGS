@@ -1,8 +1,9 @@
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from itertools import combinations,product
 from math import comb,factorial
 from random import Random
-if not __debug__:raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 # 1539 combinatorial degree bounds and exact coefficients of residual F/(i epsilon^2).
 assert sum(comb(31+j,j)*len(range(j%2,3*j+1,2)) for j in range(1,5))==398616
 assert 2*398616+31<10**6
