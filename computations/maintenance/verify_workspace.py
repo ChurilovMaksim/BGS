@@ -76,6 +76,7 @@ HILBERT_STANDALONE_CHECKS = frozenset({
     'replay_clean_high_power',
     'replay_counting_staircase',
     'replay_primitive_log_clark',
+    'check_sparse_polynomial_distinct',
     'check_causal_weighted_kraus_wire_contraction',
     'check_charged_finite_abelian_network_haar',
 

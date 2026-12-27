@@ -828,3 +828,9 @@ import Bgs.NativeExactUnitaryPositiveNonpairFinite
 import Bgs.NativeLowEntropyChoiFinite
 import Bgs.OrderedKrausWireFinite
 import Bgs.NativePairPeripheralFinite
+
+import Bgs.DatedNativeNetworkFinite
+import Bgs.NativeQuotientOffsetNetworkFinite
+import Bgs.PrimitiveDistinctCoarseCosetFinite
+import Bgs.PrimitiveDistinctOrbitNetworkFinite
+import Bgs.SparsePolynomialDistinctFinite

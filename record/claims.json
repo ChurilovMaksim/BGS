@@ -54171,6 +54171,129 @@
         "mathematics/fixed-map/charged_finite_abelian_network_haar.md",
         "mathematics/fixed-map/actual_raw_clock_network_gcd_cancellation.md"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1898",
+      "title": "Actual raw primitive distinct-orbit deletion in sparse polynomial toral networks",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/primitive_distinct_orbit_raw_network_cancellation.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1868",
+        "BGS-TRACE-1897"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_fifth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/audits/audit_primitive_distinct_orbit_raw_network_cancellation.md",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/lean-replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/root/sparse_polynomial_replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/root/sparse_polynomial_lean_replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/audits/audit_sparse_polynomial_distinct_orbit_cancellation.final.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_primitive_distinct_orbit_raw_network.py",
+        "computations/verification/check_sparse_polynomial_distinct.py"
+      ],
+      "boundary": "Raw signed estimates at exact geometric primitive equality patterns, including all-distinct, by unique reroot Möbius, exponentially small fused triple/nonzero pair norms, zero-pair clock reduction and partial original basis. Sparse Laurent-polynomial date-dependent coefficients via largest-gap support compression and quantified basis index; explicit fixed-complexity and determinant hypotheses. Actual marked sectors, not the full unmarked factorial trace sum.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/PrimitiveDistinctOrbitNetworkFinite.lean",
+        "formalization/Bgs/SparsePolynomialDistinctFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/sparse_polynomial_network_distinct_orbit_cancellation.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1899",
+      "title": "Actual arbitrary-date toral network cancellation and twisted distinct primitive graphs",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/dated_native_network_and_distinct_orbit_cancellation.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1897",
+        "BGS-TRACE-1898"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_fifth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/audits/audit_dated_native_network_and_index_barrier.md",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/general/dated_native_network_replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/general/dated_native_network_lean_receipt.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/general/basis_index_barrier_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dated_native_network.py",
+        "computations/verification/verify_basis_index_barrier.py"
+      ],
+      "boundary": "Actual raw W6 marked graph cancellation for arbitrary independent endpoint dates and heterogeneous toral block matrices with quantified dual image index, additional exact affine constraints and finite marked unions; distinct primitive twisted incidence graph via fused pair and residual forest count. No unweighted Haar phase assumption, no full spectral/canonical result. Nonnative finite-abelian comparison proves subexponential determinant bound alone does not force raw power cancellation under known input caps; not a native counterexample.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/DatedNativeNetworkFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/subexponential_basis_index_barrier.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1900",
+      "title": "Actual all-clock signed cancellation for exponentially many affine offsets in a coarse coset",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_quotient_offset_network_cancellation.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1897",
+        "BGS-TRACE-1899",
+        "BGS-TRACE-1898"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_fifth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/handoff/replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/handoff/lean-replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/independent_quotient_offset_audit.md",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/audits/audit_primitive_distinct_coarse_coset_synthesis.md",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/synthesis-replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/synthesis-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_quotient_offset_network.py",
+        "computations/verification/check_primitive_distinct_coarse_coset.py"
+      ],
+      "boundary": "Exact conditional dual quotient two-basis estimate with subgroup intersection cost; actual clock-adapted coarse cosets can contain exponentially many offsets while retaining raw signed deletion by visible/hidden gcd isolation. Explicit eligible hidden slots and no arbitrary all-offset union or full unmarked canonical estimate. The same raw bound retains exact distinct primitive geometric orbit exclusion via quotient pushforward, hidden-fibre intersection and singleton partial bases.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeQuotientOffsetNetworkFinite.lean",
+        "formalization/Bgs/PrimitiveDistinctCoarseCosetFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/primitive_distinct_coarse_coset_synthesis.md"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
