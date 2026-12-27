@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+28 December fourth wave: general ordered coherent instrument-wire cancellation, exact native fractional-charge interference, actual Choi entropy witnesses, unconditional one-port annular/Clark readout and actual signed arithmetic equal-sum graph deletion. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December third wave: native shadow/phase and transport constraints, Gibbs recurrence and canonical equal-sum relative entropy rigidity with exact dimensions. Native full signed target remains open; see exact scope in claims registry.
 
 

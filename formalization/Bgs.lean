@@ -820,3 +820,11 @@ import Bgs.NativeStrictShannonCollisionFinite
 import Bgs.NativeTransportFluxFinite
 import Bgs.NearNativeDenseModeFinite
 import Bgs.PositiveCohomologyShadowFinite
+
+import Bgs.ActualEqualSumGraphFinite
+import Bgs.NativeAnnularProbeKernel
+import Bgs.NativeBareActionResolutionFinite
+import Bgs.NativeExactUnitaryPositiveNonpairFinite
+import Bgs.NativeLowEntropyChoiFinite
+import Bgs.OrderedKrausWireFinite
+import Bgs.NativePairPeripheralFinite

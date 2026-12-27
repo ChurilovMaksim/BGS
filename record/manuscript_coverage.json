@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "96e4c7dc64e4d666d05d991dcae45085b0fdb45d4becee085d9b76c1fd76d7af",
+  "registry_sha256": "308268b1889df88b580e6e52fb648e0d65f31e4c384a23ebbc4709c897d27279",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1807,
-    "claim_sources": 1566,
-    "claims_with_prose_locator": 1662,
+    "claims": 1812,
+    "claim_sources": 1571,
+    "claims_with_prose_locator": 1668,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1802,
+    "claims_with_either_locator": 1807,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2147,
-    "topic_paths_without_direct_registered_claim": 592
+    "maintained_topic_paths": 2159,
+    "topic_paths_without_direct_registered_claim": 599
   },
   "claims": [
     {
@@ -2252,6 +2252,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 84833
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103367
         },
         {
           "tex": "unified_sections/actual_seven_primary_commutant.tex",
@@ -22434,7 +22438,16 @@
       "declared_manuscript_targets": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "prose_locators": [],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103195
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103228
+        }
+      ],
       "primary_source_locators": [
         {
           "tex": "unified_sections/editorial_fixed_map_early.tex",
@@ -67753,6 +67766,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 101466
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103712
         }
       ],
       "primary_source_locators": [],
@@ -76093,6 +76110,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 102951
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103692
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103712
         }
       ],
       "primary_source_locators": [],
@@ -76982,6 +77007,261 @@
       ],
       "registered_boundary": "General multiorbit weighted recurrence shadow packing, all pressure-normalized Hölder potentials on mixing positive-entropy hyperbolic toral automorphisms by exact positive cohomology representative preserving periodic weights. Actual distinct primitive signed tail for large total clean observed tenure; no result for densely distributed short returns or full fixed pin.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1893",
+      "state": "proved",
+      "title": "Ordered Kraus-wire cancellation with causal and factorized noncausal masks",
+      "source": "mathematics/fixed-map/ordered_kraus_wire_dense_repetition_cancellation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103164
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103236
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103264
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103294
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-483",
+        "BGS-TRACE-1881",
+        "BGS-TRACE-1887",
+        "BGS-TRACE-1163",
+        "BGS-FM-008"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_causal_weighted_kraus_wire_contraction.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/root/causal_wire_replay.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_factorized_noncausal_kraus_masks.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/carry/replay_stdout.json",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/carry/lean_stdout.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/carry/native_equal_offset_pair_peripheral_exclusion.final.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_equal_offset_pair_peripheral_exclusion.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_ordered_kraus_wire_dense_repetition_cancellation.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/carry/pair_lean_stdout.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_ordered_kraus_wire_dense_repetition.py",
+        "computations/verification/check_causal_weighted_kraus_wire_contraction.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OrderedKrausWireFinite.lean",
+        "formalization/Bgs/NativePairPeripheralFinite.lean"
+      ],
+      "registered_boundary": "General dimension-free coherent ordered instrument-wire contraction, arbitrary exact interlaced equality patterns, causal bounded interactions and noncausal Hilbert-factorized masks. Actual native exponential signed cancellation on repeated offset histories with strict-middle transition excess; sharp pair-only and noncausal abstract negative controls. No arbitrary all-distinct dense cancellation, no full spectral law. Exact literal fixed-N peripheral exclusion for paired same-offset transfer gives exponential decay as repeated word length tends to infinity at fixed N only, with no uniform Heisenberg-time gap.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1894",
+      "state": "proved",
+      "title": "Actual bare-action low-mode annihilation and fractional charge instability",
+      "source": "mathematics/fixed-map/native_bare_action_low_modes_and_fractional_charge_instability.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103375
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103377
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103450
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-802",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1881",
+        "BGS-TRACE-1888"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/coherent/final_verification_receipt.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_bare_action_and_dense_signed_resolution.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bare_action_resolution.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBareActionResolutionFinite.lean"
+      ],
+      "registered_boundary": "Actual frozen physical W6 corrections plus exact low bare principal Fourier compression; arithmetic annihilation at physical integer dimensions and exponentially large fractional-charge spikes, including conditioned dense residual. Quantitative obstruction to broad analytic interpolation; no physical noninteger finite quantization or improved pin bound. Exact smooth principal-phase signed response on dense fixed-alignment complement, Fejer bins with subexponential additive error and exponentially fine resolution; no all-reroot Wiener transfer.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1895",
+      "state": "proved",
+      "title": "Low-entropy exact Choi witnesses at native holonomy and quantitative log rate",
+      "source": "mathematics/fixed-map/native_arbitrarily_low_entropy_exact_Choi_nonpair_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103488
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103549
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1812",
+        "BGS-TRACE-1817",
+        "BGS-TRACE-1882",
+        "BGS-TRACE-1889",
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1878"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_arbitrarily_low_entropy_exact_Choi_nonpair_obstruction.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_exact_unitary_logarithmic_positive_nonpair_entropy.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/holonomy/verified_receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_low_entropy_Choi.py",
+        "computations/verification/verify_native_exact_unitary_logarithmic_hybrid.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLowEntropyChoiFinite.lean",
+        "formalization/Bgs/NativeExactUnitaryPositiveNonpairFinite.lean"
+      ],
+      "registered_boundary": "Native auxiliary exact unitary Choi families realize arbitrarily low entropy nonpair ergodic joins with qualitative holonomy and full product marginals. Quantitative logarithmic-rate exact unitary witness with positive nonpair mass and entropy below canonical (paired mass explicitly allowed). No full diffuse exact-plus-log witness, no conclusion about unmarked native spectral law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1896",
+      "state": "proved",
+      "title": "Actual one-state annular determinant and common-Clark-phase readout",
+      "source": "mathematics/fixed-map/native_annular_clark_probe.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103617
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-1563",
+        "BGS-TRACE-1564",
+        "BGS-TRACE-1599",
+        "BGS-TRACE-1877",
+        "BGS-TRACE-1884",
+        "BGS-TRACE-1886",
+        "BGS-TRACE-434"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/spectral/source_scope_receipt.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/spectral/replay.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/holonomy/audit_native_annular_clark_probe.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/holonomy/verified_receipt.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_annular_clark_probe.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_annular_clark_probe.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAnnularProbeKernel.lean"
+      ],
+      "registered_boundary": "Unconditional native log-clock coordinate smoothing and dimension-free Steinhaus/Gaussian Lindeberg comparison, one-state Laplace and signed complex annular readout, concentration and quantitative full common-phase annealed step-Laplace replacement retaining true base counts. No local UI needed for this readout, no evaluation of the actual unweighted/Haar limiting Laplace law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1897",
+      "state": "proved",
+      "title": "Actual all-clock equal-sum W6 block cancellation and charged finite-abelian networks",
+      "source": "mathematics/fixed-map/actual_equal_sum_all_clock_graph_cancellation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103720
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103795
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103830
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-001",
+        "BGS-TRACE-002",
+        "BGS-TRACE-003",
+        "BGS-TRACE-625",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1888"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_actual_equal_sum_all_clock_graph_cancellation.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_charged_finite_abelian_network_haar.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/root/charged_network_replay.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/general/replay.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/general/lean-replay.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_actual_raw_clock_network_gcd_cancellation.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_actual_equal_sum_graph.py",
+        "computations/verification/check_charged_finite_abelian_network_haar.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ActualEqualSumGraphFinite.lean"
+      ],
+      "registered_boundary": "Unconditional raw signed deletion N^{-2r} sum over actual independently clocked marked two-slot equal-sum or affine-offset star graph is O(N^{2-r}), r≥3, via exact Fourier and toral gcd isolation. Genuine high-N joint Haar of full W6 sector phases conditioned on equal sum and specified distinct-root scope; general finite-abelian paired incidence graph two-basis bounds. No full unmarked factorial trace sum, raw cross-slot distinctness, or canonical pair result. Extended raw normalized clock deletion to general nonzero-column integer networks with two disjoint unimodular bases and floor(s/2)<2r, including sparse paired Kirchhoff graphs; actual affine offsets.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -77320,6 +77600,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/actual_equal_sum_all_clock_graph_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1897"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/actual_first_seven_commutant.md",
       "topics": [
         "fixed-map"
@@ -77361,6 +77650,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-024"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/actual_raw_clock_network_gcd_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/actual_seven_primary_commutant.md",
@@ -77779,6 +78075,20 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1847"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/causal_weighted_kraus_wire_contraction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/charged_finite_abelian_network_haar.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/circular-gibbs-microscopic-transport-stability.md",
@@ -78640,6 +78950,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-017"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/factorized_noncausal_kraus_masks.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/far_confined_shift_all_root_interactions.md",
@@ -81574,6 +81891,24 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_annular_clark_probe.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1896"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_arbitrarily_low_entropy_exact_Choi_nonpair_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1895"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_arbitrary_common_charge_operator_schmidt_delocalization.md",
       "topics": [
         "fixed-map"
@@ -81688,6 +82023,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1866"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_bare_action_low_modes_and_fractional_charge_instability.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1894"
       ]
     },
     {
@@ -82325,6 +82669,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_dense_signed_phase_resolution.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_density_conditional_primitive_compact_clock_resampling.md",
       "topics": [
         "fixed-map"
@@ -82484,6 +82835,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_equal_offset_pair_peripheral_exclusion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_eulerian_equal_edge_exponential_forced_coherent_compensation.md",
       "topics": [
         "fixed-map"
@@ -82599,6 +82957,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1296"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_exact_unitary_logarithmic_positive_nonpair_entropy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md",
@@ -86489,6 +86854,15 @@
         "trace-bridge"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/ordered_kraus_wire_dense_repetition_cancellation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1893"
+      ]
     },
     {
       "source": "mathematics/fixed-map/ordinary_compact_stratum_centering.md",
