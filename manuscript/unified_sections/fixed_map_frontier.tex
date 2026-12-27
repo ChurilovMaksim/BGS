@@ -90407,3 +90407,429 @@ New inputs developed separately in this research are full \(S_N\) monodromy with
 This is an exact all-profile, all-support statement for two specified spectral families. It does not bound small but nonzero mixed charge products, fix the value at start \(M=0\), relate the ordered late limit to the Heisenberg limit, prove any averaged-to-pinned comparison, or establish BGS/Sine2 universality.
 
 \endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Elementary self-contained Casimir floor, replacing the optional highest-weight classification reference}\label{bgs-trace-1750-companion-elementary-self-contained-casimir-floor-replacing-the-optional-highest-weight-classification-reference}
+
+This is a short replacement/supplement to §3 of growing-degree-sharp-haar-gap.md (reviewed SHA abf19cfde3d2d56129e2c384de621c57abc709c1e267c6312218ae816a4fd210), supplied after the independent fundamental audit. It leaves equations (6)--(9), all constants and conclusions unchanged. It avoids any need to import the abstract highest-weight classification or a metric-specific quadratic Casimir formula; the cross-reference in the original draft may be retained only as optional background, or removed.
+
+On the finite-dimensional balanced unitary representation \(\mathcal K_r\), the Lie differential \(A\mapsto C_A\) is complex linear on matrices and satisfies \([C_A,C_B]=C_{[A,B]}\), \(C_A^*=C_{A^*}\). As already derived by trace-orthonormal change of basis, the normalized full Weyl Casimir is \[
+             \mathcal C_{\rm all}=N^{-1}\sum_{i,j}C_{E_{ij}}C_{E_{ji}} .
+\] This is nonnegative, selfadjoint, and commutes with every Lie differential (direct bracket cancellation as in §3), hence every group matrix because any unitary has a Hermitian logarithm and the representation is unitary. If \(X\) is in its zero eigenspace, the expression as the sum of squares in a Hermitian matrix basis shows every differential kills X; exponentiating shows it is group invariant. Conversely all invariants are zero vectors of the Casimir. Thus its zero eigenspace is precisely the Haar range.
+
+For any nonzero eigenvalue, its eigenspace is invariant under every diagonal torus unitary and every Lie differential. Decompose that finite-dimensional space under the commuting diagonal torus. This elementary simultaneous unitary decomposition has integer weights \(\lambda=(\lambda_1,\ldots,\lambda_N)\): each component acts by the corresponding character of the N circle factors, whose exponents must be integers by \(2\pi\)-periodicity. (In this specific tensor representation the integer weights can also be read directly from the \(r\) left and \(r\) conjugate-right tensor basis.) The scalar center acts trivially, so \(\sum_i\lambda_i=0\) for every occurring weight.
+
+Choose a lexicographically maximal occurring weight on this eigenspace, and a unit vector v in its weight subspace. By conjugating \(C_{E_{ij}}\) with diagonal unitaries, \(C_{E_{ij}}v\) has weight \(\lambda+e_i-e_j\). For \(i<j\) the latter is lexicographically larger and absent, so \(C_{E_{ij}}v=0\). Since \(C_{E_{ij}}^*=C_{E_{ji}}\), \[
+  \lambda_i-\lambda_j
+      =\langle v,[C_{E_{ij}},C_{E_{ji}}]v\rangle
+      =\|C_{E_{ji}}v\|^2\ge0\qquad(i<j).
+\] Thus \(\lambda_1\ge\cdots\ge\lambda_N\). If \(\lambda=0\), this equation forces every lowering differential to kill v as well; the diagonal differentials already kill it, so all Lie differentials kill v, making it invariant by exponentiation. That contradicts its nonzero-Casimir eigenspace. Hence \(\lambda\ne0\).
+
+On v the diagonal terms of \(N\mathcal C_{\rm all}\) give \(\sum_i\lambda_i^2\); the paired off-diagonal terms for \(i<j\) give \(\lambda_i-\lambda_j\) by the same raising commutator. It follows directly that the actual eigenvalue of this eigenspace equals \[
+ \frac1N\left(\sum_i\lambda_i^2+\sum_{i<j}(\lambda_i-\lambda_j)\right).
+\] Since a nonzero ordered integer weight of sum zero has both a positive and a negative entry, its square sum is at least two. Every proper prefix sum is a positive integer by the elementary zero-total/dominance proof in the original §3. Hence the linear sum is at least \(2(N-1)\) after writing it as twice the sum of proper prefixes. This yields the floor 2. It proves exactly equation (7) for every balanced degree, by spectral decomposition on the finite-dimensional internal space, without invoking irreducible highest-weight classification or counting irreps. The rest of the growing-degree gap proof applies unchanged.
+
+The optional primary Lemoine--Maïda v2 Table 1 citation has the same normalized formula, but is no longer an analytical dependency of this argument.
+
+\endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Sharp homogenized Haar gap at growing balanced degree and genuine weak Heisenberg Haar convergence}\label{bgs-trace-1750-sharp-homogenized-haar-gap-at-growing-balanced-degree-and-genuine-weak-heisenberg-haar-convergence}
+
+\textbf{Registry:} BGS-TRACE-1750. Scoped analytic result; independent mathematical review and finite certificates; mandatory exact-head checks remain pending.
+
+\textbf{New result, 27 December 2026.} This is a degree-growing extension of the \emph{native compatible conditional} critical effective-channel law. It proves an actual gap for the homogenized critical generator in the whole balanced Haar complement, and consequently a growing-degree Haar moment result on Heisenberg clocks in a vanishing dimensionless-kick range. The norm is Hilbert--Schmidt \textbf{operator} norm of the full conditional degree-\(r\) superoperator. This is not a relative/strong Weingarten or all-genus expansion at Heisenberg time, not unnormalized trace-norm convergence for growing dimension, not the fixed physical \(t=10^{-80}\) asymptotic, and not pinning. We use the \(41\)-power tower and the exact native score table; the representation-theoretic and Bell-overlap ingredients are more general but no arbitrary odd-modulus arithmetic orbit estimate is assumed.
+
+\subsection{1. Statement}\label{bgs-trace-1750-statement}
+
+Use the notation of critical-window-effective-channel.md and growing-degree-critical-effective-law.md. For \(p=41,N=p^n\) and each integer \(r\ge1\), let \(\rho_r(U)=\operatorname{Ad}(U^{\otimes r})\), \(\mathcal K_r=\operatorname{End}((\mathbb C^N)^{\otimes r})\) in normalized Hilbert--Schmidt norm, \(D=\rho_r(M_N)\), and let \(P_{N,r}\) be the Haar-orthogonal projection onto the invariant operators of \(\rho_r\). Denote \[
+  C_v X=[\sum_{i=1}^r W_v^{[i]},X],\qquad
+  G_{N,r}=\sum_v c_v C_v^*C_v,\qquad
+  \bar G_{N,r}=\frac1{P_n}\sum_{j=0}^{P_n-1}D^jG_{N,r}D^{-j}.
+\] Here \(P_n=5p^{n-1}\), \(c_v=\frac12|g_v|^2+\sum_{u:Tu=v}\operatorname{Re}(\overline{g_v}g_u)>0\) are the exact native dimension-independent weights from the critical Schur memory proof, with sum \(c_*=\sigma_g^2/2\), \(\sigma_g^2=1650797/4000000\). The complete average is over the actual bare period \(D^{P_n}=I\). The generator is positive self-adjoint and its Haar invariants are zero vectors.
+
+Let \(\lambda_*\) be the precise conductor-one rate from critical-window-effective-channel.md §5/critical-two-copy-norm-profile.md, with \[
+    \lambda_*=\sigma_g^2(1-\rho_*),\qquad
+    \rho_*=\max_{a\ne0} r_N(a),\qquad
+    .068170<\lambda_*<.068172,
+\] where the actual maximizing nonzero labels are of conductor 41 and the primitive reduction is in the orbit \(\{\pm T^j(19,0):0\le j<5\}\). The bound on \(\lambda_*\) and maximizer were checked by exact finite rational cosine intervals; this result uses that previously established one-body computation.
+
+\textbf{Theorem A (sharp general-degree gap).} With a fixed absolute constant C independent of r,N, \[
+ \boxed{
+ \lambda_*-Cr^2 N^{-1/6}\ \le\
+ \lambda_{N,r}:=\min_{\substack{\|X\|_2=1\\X\perp\operatorname{ran}P_{N,r}}}
+               \langle X,\bar G_{N,r}X\rangle
+ \ \le\ \lambda_* . }                                                   \tag{1}
+\] In particular \(\lambda_{N,r}\to\lambda_*\) uniformly along every \(r=o(N^{1/12})\). The lower bound is useful in this range; it need not be positive for very large r. The upper is an exact eigenvector comparison for each r. This theorem concerns the full Haar complement; it is not restricted to zero total Weyl label or to an individual irrep.
+
+\textbf{Theorem B (growing-degree critical norm profile and above-critical weak Haar).} For fixed \(0<a<A<\infty\), let \(aN\le m\le AN\), \(X_N=N\beta_N^2\), real \(\beta_N\), and regard the exact deckwise degree-r moment \(\mathcal M^{(r)}_{h,m}\) of the native separate compatible lift fibre. If \(X_N=O(1)\), \(r=o(N^{1/16})\), then uniformly every h and these times, \[
+               \|\mathcal M^{(r)}_{h,m}-P_{N,r}\|_{2\to2}
+                                  =e^{-m\beta_N^2\lambda_*}+o(1).
+                                                                         \tag{2}
+\] Moreover in the growing range \[
+                   X_N\to\infty,\qquad X_N r_N^2=o(N^{1/8}),              \tag{3}
+\] the same true compatible degree-\(r_N\) channels satisfy \[
+     \sup_{h,\ aN\le m\le AN}\|\mathcal M^{(r_N)}_{h,m}-P_{N,r_N}\|_{2\to2}
+                             \longrightarrow0 .
+\] This is a genuine weak-norm growing-degree Haar result at Heisenberg time, not an inference from a degree-two moment. For example \(\beta=N^{-a_0}\) with \(7/16<a_0<1/2\), \(r=\lfloor N^\gamma\rfloor\) and \(0<\gamma<a_0-7/16\) meet (3). These \(\gamma\)'s describe a sufficient power range, not an asserted optimal degree scaling. No relative individual Haar-entry accuracy is asserted.
+
+\subsection{2. Uniform Bell projections on shared legs}\label{bgs-trace-1750-uniform-bell-projections-on-shared-legs}
+
+Vectorize \(\mathcal K_r\) as \(\mathcal H^{\otimes r}\otimes\overline{\mathcal H}^{\otimes r}\), \(\mathcal H=\mathbb C^N\), using its normalized Hilbert--Schmidt identification. Label left slots by \(i=1,\ldots,r\) and right conjugate slots by \(j=1,\ldots,r\). Let \(\Omega=N^{-1/2}\sum_{a=1}^N e_a\otimes\overline{e_a}\), and \(\Omega_v=(W_v\otimes I)\Omega\). The \(N^2\) normalized vectors \(\Omega_v\) form an orthonormal basis of a left/right pair by normalized Weyl orthogonality. For a finite subset \(K\) of ordinary Weyl labels let \(P_{ij}^K\) be the projection to the span \(\{\Omega_v:v\in K\}\) on pair \((i,j)\), tensored with identity on every unused slot; write \(P^0_{ij}\) for \(K=\{0\}\).
+
+For a fixed left index i and distinct right indices j,k, \[
+                \|P_{ij}^K P_{ik}^K\|\le |K|/N .                        \tag{4}
+\] Here is the normalized rank check, including entanglement with all other slots. For each v introduce the isometry \(E_{ij,v}\) from the tensor product of the other \(2r-2\) slots which inserts \(\Omega_v\) in the pair \((i,j)\). Two such isometries on the same pair have orthogonal ranges when their Weyl labels differ. For different pairs sharing i, the operator \(E_{ij,v}^*E_{ik,u}\) contracts the common maximally entangled vector factor. Concretely, the unused input on \(\bar{\mathcal H}_j\) is mapped to the unused output on \(\bar{\mathcal H}_k\) by a matrix of the form \(N^{-1}\) times a unitary (the transpose/conjugate of a product of the indicated two Weyl matrices). To see this directly, expand \(\Omega_v=N^{-1/2}\sum_{a,b}(W_v)_{ab}\, e_a\otimes\overline{e_b}\): contraction over the shared left index gives the matrix \(N^{-1}\sum_a\overline{(W_v)_{ab}}(W_u)_{ac}\) up to transpose from the swapped input/output order. Its operator norm is exactly \(1/N\). All additional unused tensors are simply permuted/retained by identity, so the same bound holds in the presence of arbitrary entangled spectator inputs.
+
+Define the isometric row \(E_{ij}=\bigoplus_{v\in K}E_{ij,v}\), mapping the orthogonal direct sum of \(|K|\) copies of the unused-slot space onto the range of \(P_{ij}^K\). Thus \(P_{ij}^K=E_{ij}E_{ij}^*\). Each block of the cross map \(E_{ij}^*E_{ik}\) has operator norm \(1/N\). For any vector of \(|K|\) input components \((u_b)\), Cauchy--Schwarz bounds the norm of each output component by \(\sqrt{|K|}\|u\|/N\). Summing those \(|K|\) squared output bounds gives \(\|E_{ij}^*E_{ik}\|\le |K|/N\). Inserting the two isometries proves (4). In particular the bound is \(|K|/N\), not \(|K|^2/N\) and not a bound in dimension \(N^{2r}\).
+
+For fixed i, stack all \(r\) such isometries as a single row. The diagonal blocks of the row Gram have norm one and the off-diagonal blocks have norm at most \(|K|/N\). Cauchy--Schwarz on the component norms, or its elementary scalar row-sum bound, yields \[
+ \left\|\sum_{j=1}^r P_{ij}^K\right\|\le1+(r-1)|K|/N,\qquad
+ \sum_{i,j=1}^r P_{ij}^K\le [r+r(r-1)|K|/N]I .
+                                                                         \tag{5}
+\] No projection-pair commutation is assumed. The proof bounds sharing a left index; there is no need to estimate all \(\binom{r^2}{2}\) pairs, most of which can commute on disjoint factors.
+
+\subsection{3. Exact full Weyl Casimir floor}\label{bgs-trace-1750-exact-full-weyl-casimir-floor}
+
+Consider the \textbf{auxiliary} full finite Weyl average \[
+           \mathcal C_{\rm all}=\frac1{N^2}\sum_{v\in(\mathbb Z/N)^2}
+                                         C_v^* C_v .
+\] It is not the native orbit average; it is used only for the following reference inequality. On the vectorized space, each \(C_v\) is the sum of its r left and r negative right multiplication factors. Expanding its square and averaging over all modular Weyls gives the exact identity \[
+ \mathcal C_{\rm all}
+  =2r I+\frac2N\left(\sum_{i<i'}S^{LL}_{ii'}
+                       +\sum_{j<j'}S^{RR}_{jj'}\right)
+                                      -2\sum_{i,j=1}^r P^0_{ij}.         \tag{6}
+\] The two types of S are the ordinary slot swaps on the corresponding left or conjugate-right tensor group. To verify the coefficients: a same-side mixed average is \(N^{-2}\sum_v W_v^*\otimes W_v=\mathrm{Swap}/N\), by exact Weyl orthogonality; its conjugate/right version gives the same selfadjoint swap. Averaging the opposite pair yields \(P^0_{ij}\), because in the paired left/right Weyl chart conjugation character averaging is one on the zero label and zero on every other label. Squaring the signs gives all \(2r\) diagonal units and each pair contributes twice its real part. Weyl scalar rephasing in the standard modular-half convention cancels inside every squared/pair term. This is valid for any finite r, independently of whether a particular permutation basis of Haar invariants is linearly independent.
+
+On the Haar complement the full Casimir has the uniform rigorous spectral floor \[
+                       \mathcal C_{\rm all}\ge2 I .                     \tag{7}
+\] For completeness, use the standard compact \(U(N)\) highest-weight classification of finite-dimensional unitary irreducibles \(\lambda_1\ge\cdots\ge\lambda_N\in\mathbb Z\). The normalization can be verified directly instead of importing an unexplained metric factor. The Weyl matrices divided by \(\sqrt N\) are an orthonormal basis for ordinary matrix HS inner product (not normalized trace). Let \(C_A\) denote the complexified Lie differential on the internal representation. By a change of orthonormal matrix basis the full average is \[
+                      \mathcal C_{\rm all}
+                          =N^{-1}\sum_{i,j=1}^N C_{E_{ij}}C_{E_{ji}} .
+\] The order of the two factors can be interchanged in the sum by relabelling. The quadratic Lie-algebra element is central: one may verify its bracket with each \(E_{ab}\) by substituting \([E_{ab},E_{ij}]=\delta_{bi}E_{aj}-\delta_{ja}E_{ib}\), where the two sums cancel after relabelling. On an irreducible highest-weight vector, raising operators \(C_{E_{ij}}\) for \(i<j\) annihilate it, so the combined two off-diagonal products act by their bracket \(\lambda_i-\lambda_j\); diagonal products contribute \(\lambda_i^2\). Thus the scalar eigenvalue is exactly \[
+        \frac1N\left(\sum_i\lambda_i^2+\sum_{i<j}(\lambda_i-\lambda_j)\right)
+       =\frac1N\sum_{i=1}^N\lambda_i(\lambda_i+N+1-2i).                  \tag{8}
+\] This is also the conventional normalized quadratic Casimir formula for U(N); see \href{https://arxiv.org/pdf/2511.08288}{Lemoine--Maïda, \emph{The central heat trace on large compact classical groups}, arXiv:2511.08288v2, Table 1} with its stated metric normalization. The direct computation fixes the factor \(1/N\) here.
+
+Since the original balanced representation is trivial under scalar unitaries, every occurring highest weight has \(\sum_i\lambda_i=0\). A nontrivial such weight has at least one positive and one negative integer, so \(\sum_i\lambda_i^2\ge2\). Its ordered partial sums \(S_k=\sum_{i=1}^k\lambda_i\) satisfy \(S_k\ge1\) for \(1\le k<N\): a nonpositive prefix would force \(\lambda_k\le0\), hence all suffix entries nonpositive; the total zero would force both sums zero, then all suffix entries zero and all prefix entries nonnegative with zero sum, contradicting nontriviality. The linear part in (8) equals \(2\sum_{k=1}^{N-1} S_k\) since the total sum is zero. It is at least \(2(N-1)\). Hence (8) is at least 2 on every nontrivial balanced irrep. Complete reducibility of the unitary finite-dimensional representation identifies its trivial part with precisely the Haar invariant space; this proves (7) for \textbf{every} balanced degree. There is no estimate on the number, dimensions, or decomposition multiplicities of these irreps.
+
+In (6) each same-side swap has norm one, and their total count is \(r(r-1)\). Consequently, for every unit vector orthogonal to Haar invariants, \[
+            \left\langle X,\sum_{i,j}P^0_{ij}X\right\rangle
+                           \le r-1+\frac{r(r-1)}N .                     \tag{9}
+\] This is the sharp missing constraint on how many zero Bell pairings can occur in an arbitrary vector outside the collective Haar commutant. It cannot be obtained by counting the number of basis vectors individually invariant under two copies.
+
+\subsection{4. Apply to the actual weighted full-period bare orbits}\label{bgs-trace-1750-apply-to-the-actual-weighted-full-period-bare-orbits}
+
+Define the fixed scalar potential \[
+  R_N(a)=c_*^{-1}\sum_v c_v\,\frac1{P_n}\sum_{j=0}^{P_n-1}
+                           \Re e_N([T^jv,a]).
+\] By the native rank-one analysis, \(R_N(0)=1\), \(R_N(a)\le\rho_*\) for every nonzero a, and the maximum is attained by the exact low-conductor orbit above. Every native seed has both split coordinates units at p, so for additive order \(p^s\), \(s\ge2\), the actual untwisted complete stationary count gives an absolute bound \(|R_N(a)|\le 17/p^{\lfloor s/2\rfloor}\) (even \(2/P_{\lfloor s/2\rfloor}\) is available). All \(c_v>0\), so their weighted average preserves these pointwise bounds.
+
+Expand the actual \(c_*^{-1}\bar G_{N,r}\) as a \(2r\)-leg collective commutator square over full bare periods. Write \(V_{ij}\) for its opposite-side real potential in the paired \(i,j\) chart. In this chart, it is the diagonal operator with eigenvalues \(R_N(a)\) on \(\Omega_a\), tensored with identities on the other legs: left multiplication by \(W_v^*\) and right multiplication by \(W_v\) is a pure Weyl conjugation once those two legs are paired. On distinct slots the same interpretation is obtained by the fixed right slot permutation. Each one of these chart operators is exact, with no simultaneous diagonalization claim. The two same-side mixed Weyl families for every pair have full-period operator norm at most \[
+              \eta_N=O(((1+n)/N)^{1/4})
+\] by the already audited restricted additive-energy estimate on each primitive split seed and its \(N\)-dimensional mixed Weyl blocks. They act by identity on all unused slots, so their norms are independent of r. Hence in quadratic form \[
+                 c_*^{-1}\bar G_{N,r}
+                  \ge 2r I-2r(r-1)\eta_N I
+                                         -2\sum_{i,j} V_{ij}.            \tag{10}
+\]
+
+Set \(S_n=\lfloor n/3\rfloor\), \(K_n=(\mathbb Z/N)^2[p^{S_n}]\), the additive \(p^{S_n}\)-torsion including zero, and let \(P_{ij}^{K_n}\) be as in §2. Its cardinality is \(p^{2S_n}\). Write \[
+       b_n=17/p^{\lfloor(S_n+1)/2\rfloor}=O(N^{-1/6}),\quad
+       \delta_n=|K_n|/N\le N^{-1/3}.
+\] For every paired potential the scalar bounds on its own Bell chart imply the valid quadratic inequality \[
+       V_{ij}\le b_n I+\rho_*P_{ij}^{K_n}
+                                      +(1-\rho_*)P^0_{ij}.              \tag{11}
+\] Indeed on the complement of \(K_n\), \(R_N(a)\le b_n\); on its nonzero labels, \(R_N(a)\le\rho_*\); at zero, \(R_N(0)=1\). This estimate deliberately permits extra \(b_n\) on the low labels. It does not impose a uniform limit \(R_N(a)\to0\) for all nonzero a (which would contradict the exact positive conductor-one maximal mode).
+
+Summing (11) and applying (5),(9), for unit \(X\) orthogonal to Haar invariants, \[
+ \begin{split}
+ \left\langle X,\sum_{ij}V_{ij}X\right\rangle
+   &\le r^2 b_n+\rho_*[r+r(r-1)\delta_n]
+                    +(1-\rho_*)[r-1+r(r-1)/N]\\
+   &= r-(1-\rho_*)+ O\big(r^2(b_n+\delta_n+N^{-1})\big).
+ \end{split}
+\] Insert into (10) and multiply by \(c_*=\sigma_g^2/2\). Since \(\eta_N=O(n^{1/4}N^{-1/4})=O(N^{-1/6})\) for all sufficiently large n, this gives the lower inequality in (1), with an absolute constant independent of r. This uses neither number- or size-weighted counting of high irreducible representations nor treating the \(r^2\) paired charts as commuting.
+
+For the exact upper, choose the one-body maximizing conductor-one Weyl \(Y=W_a\) with \(a=(N/41)(19,0)\), and embed \(X=Y\otimes I^{\otimes(r-1)}\). Its normalized HS norm equals one. It is orthogonal to all Haar invariants because its Haar group average is the tensor embedding of the traceless one-copy Haar average, zero. This argument does not require the Haar commutant permutation basis even for r\textgreater N. Both \(C_v\) and \(C_v^*\) preserve the subspace \(Y\otimes I^{\otimes(r-1)}\) (where Y varies), so the averaged generator on that subspace is the one-body generator. Thus \(X\) is an exact eigenvector of \(\bar G_{N,r}\) with eigenvalue \(\lambda_*\) at every N. This proves the upper and completes Theorem A.
+
+\subsection{5. Genuine growing-degree Heisenberg Haar in weak operator norm}\label{bgs-trace-1750-genuine-growing-degree-heisenberg-haar-in-weak-operator-norm}
+
+The raw critical effective law of growing-degree-critical-effective-law.md, equation (1), has the following explicit error bound, with \(L=\lceil N^{3/4}\rceil\): \[
+ C\big[r^2\beta^2+mr^3|\beta|^3+q^{m-1}
+       +m r^4\beta^4 L+m\beta^2 r^2 N^{-1/8}+\beta^2r^2 L\big].            \tag{12}
+\] It compares the actual complete conditional operator \(\mathcal M^{(r)}_{h,m}\) to \(e^{-m\beta^2\bar G_{N,r}}D^m\rho_r(W_{Jh})\). Although its critical theorem was stated for \(N\beta^2\) bounded to describe one application, direct inspection of its proof shows (12) in fact only requires \(r|\beta|\le b_0\) (Taylor and fixed Q gap) and \(\beta^2r^2L\le1\) (one noncommuting block bound). The entire memory sum error is absolute step-by-step, chronological products and positive exponential comparisons are contractions, and the homogenization error is telescoped against contractions. \textbf{There is no exponential \(e^{Cm\beta^2}\) loss hidden in that proof}, so (12) is usable when the total kinetic time \(m\beta^2\) grows, subject to the same explicit error budget. The term \(m\beta^2r^2N^{-1/8}\) already records the block-average error at longer kinetic time.
+
+Both \(D^m\) and the true deck-closing \(\rho_r(W_{Jh})\) are unitary and fix Haar on both sides. The positive selfadjoint generator annihilates Haar, and its orthogonal complement is reducing. Therefore the distance of the comparison from Haar in operator norm is \textbf{exactly} \(e^{-m\beta^2\lambda_{N,r}}\) at every m,h. This is in contrast to an unsupported assertion that the full generator is a scalar on all copies.
+
+If \(X_N=N\beta^2=O(1)\), \(r=o(N^{1/16})\), (12) tends to zero by the earlier degree-dependent proof, and (1) gives \(\lambda_{N,r}\to\lambda_*\). Multiplying by the bounded \(m\beta^2\) justifies (2) uniformly. If (3) holds put \(Y_N=X_N r^2\). At \(aN\le m\le AN\) with positive fixed a, the six terms of (12) are respectively bounded by constants times \[
+      Y_N/N,\quad Y_N^{3/2}/\sqrt N,\quad q^{aN-1},
+      \quad Y_N^2 N^{-1/4},\quad Y_N N^{-1/8},
+      \quad Y_N N^{-1/4}.
+\] All tend to zero when \(Y_N=o(N^{1/8})\). This implies \(r|\beta|=\sqrt{Y_N/N}\to0\) and \(\beta^2r^2L=O(Y_NN^{-1/4})\to0\), so the prerequisites of the analytic estimate are met. Moreover \(r^2 N^{-1/6}=Y_N N^{-1/6}/X_N\to0\), as \(X_N\to\infty\), so (1) gives eventual uniform spectral gap at least \(\lambda_*/2>0\). The comparison's distance \(e^{-m\beta^2\lambda_{N,r}}\le e^{-a X_N\lambda_*/2}\) therefore tends to zero. This proves genuine growing-degree weak Haar in the specified Heisenberg range, as claimed. For the example \(\beta=N^{-a_0}\) and \(r=N^\gamma\), the condition in (3) is \(1-2a_0+2\gamma<1/8\), i.e.~\(\gamma<a_0-7/16\), and \(a_0<1/2\) ensures \(X_N\to\infty\).
+
+The dimension \(d_r=N^{2r}\) grows, so operator norm \(o(1)\) alone does not establish a small ordinary trace norm or a small relative error in a matching individual Haar matrix coefficient (which could be of order \(N^{-r-|\pi|}\)). These quantitative gaps are not removed by calling the degree-\(r\) moment a design in a different norm. The actual conjugacy/gauge/endpoint conventions are fixed throughout; the result does not determine the separately pinned compatible characteristic.
+
+\subsection{6. Source and verification boundary}\label{bgs-trace-1750-source-and-verification-boundary}
+
+Pinned native inputs: the complete effective-channel derivation critical-window-effective-channel.md and its degree-tracked extension growing-degree-critical-effective-law.md; exact conductor-one minimum and two-copy value critical-two-copy-norm-profile.md; \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/native_coherent_magnetic_deck_factor_finite_floor.md}{TRACE-1609} for the actual score table, bare period and variance; the audited F8 and long-orbit finite restricted-energy estimates for complete bare-orbit mixed Weyl norms. The general representation Casimir normalization is also cross-referenced to Lemoine--Maïda, arXiv:2511.08288v2 Table 1, but its formula and nontrivial balanced lower bound were directly derived here. There is no priority claim for the standard Lie classification or the elementary pair-projector overlap.
+
+Finite verification targets: exact/integer tests of the highest-weight prefix-sum lower bound and minimum value for small balanced weights, explicit small-N vectorized Bell projections on shared slots (including multiple unused spectator slots), comparison of the full finite Weyl Casimir with the exact two-side swap/zero-pair identity (6), and its finite nonzero spectrum. A narrowly scoped Lean kernel may formalize the arithmetic implication in (8), rather than claim that the full representation-theoretic theorem or native analytic gap is Lean-proved when only the arithmetic is checked. Independent complete proof audits and final-SHA merge checks remain necessary.
+
+\endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Exponentially accurate growing-degree Haar and relative growing-genus transfer at the native Heisenberg clock}\label{bgs-trace-1751-exponentially-accurate-growing-degree-haar-and-relative-growing-genus-transfer-at-the-native-heisenberg-clock}
+
+\textbf{Registry:} BGS-TRACE-1751. Scoped analytic result; independent mathematical review and finite certificates; mandatory exact-head checks remain pending.
+
+\textbf{Scope.} The actual compatible (same-return) deckwise law of the native centered Fourier score, in the specified ordinary Weyl cover gauge and on the \texttt{41}-power tower. The coupling is triangular, real and weak, \(\beta_N=Nt_N\); the result does not cover the infinite fixed physical \(t=10^{-80}\) asymptotic, nor does it transfer a conditional average to a prescribed pin. The new mechanism is \emph{blocking actual weighted transfer powers at a finite kinetic time}, not iterating additive approximations of the conditional return laws, which need not form a semigroup. As a result the comparison error is exponentially small in kinetic time, sufficient for strong growing-degree moments and genuinely relative growing unitary Weingarten genus at the Heisenberg clock. Ribbon genus here is precisely Weingarten graph half-excess length; no identification with arbitrary orbit-topological genera is asserted. No predecessor's unpublished proof or priority claim about Haar calculus is used.
+
+\subsection{1. Statements}\label{bgs-trace-1751-statements}
+
+Keep the definitions of \texttt{growing-degree-critical-effective-law.md} and \texttt{growing-degree-sharp-haar-gap.md}. In particular \(p=41,N=p^n,T=\left(\begin{smallmatrix}3&2\\4&3\end{smallmatrix}\right),R=T^t\), \(\rho_r(U)=\mathrm{Ad}(U^{\otimes r})\), \(\mathcal K_r=\mathrm{End}((\mathbb C^N)^{\otimes r})\) in normalized Hilbert--Schmidt norm, \(P_{N,r}=\int\rho_r(U)dU\) the orthogonal Haar projection and \(D=\rho_r(M_N)\). For each \(h\in(\mathbb Z/N)^2\) the actual matrix law is uniform over the finite compatible set \((R^m-I)x=h/N\pmod1\) and is realized by \(V_{m,h}(x)=B_m(x)W_{Jh}\), where \(B(x)=e^{i\beta A(x)}M_N\), \(B_m(x)=B(x)\cdots B(R^{m-1}x)\), with the exact native score. Thus \(\mathcal M_{h,m}^{(r)}=\mathbb E_{x\mid h}\rho_r(V_{m,h}(x))\).
+
+\textbf{Theorem A (degree-uniform exponential mixing).} Let integers \(r=r_N\ge1\), real \(\beta=\beta_N\ne0\), and write \(X=N\beta^2\). Suppose \[
+        X\longrightarrow\infty,\qquad Xr^4=o(N^{1/4}).                      \tag{1}
+\] There exist absolute \(c,C>0\), independent of N, r, h and m, such that for every sufficiently large tower level along any sequence (1), \textbf{for all integers} \(m\ge1\) and every h, \[
+ \boxed{\quad\|\mathcal M_{h,m}^{(r)}-P_{N,r}\|_{2\to2}
+                         \le C e^{-c\beta^2(m-1)}.\quad}                   \tag{2}
+\] For every fixed \(a>0\) this is at most \(C_a e^{-c_a X}\) for \(m\ge aN\), hence in every fixed Heisenberg band. In particular \[
+ \|\mathcal M_{h,m}^{(r)}-P_{N,r}\|_1\le N^{2r}C_a e^{-c_aX},              \tag{3}
+\] where the norm is the ordinary (not normalized) trace norm of the degree-r superoperator of dimension \(N^{2r}\). If \(r\log N=o(X)\), then (3) tends to zero faster than any fixed power \(N^{-K}\). This is an actual strong trace-norm result, not a rescaling of a weak \(o(1)\) approximation. The conclusion is also uniform for all lower degrees \(1\le s\le r\) along the same parameters.
+
+\textbf{Theorem B (relative growing-genus law at Heisenberg time).} Under (1), for large N we have \(1\le r\le N\). For any integer \(G=G_N\ge0\), permutation \(\pi\in S_r\), and matched distinct-index balanced monomial \(F_\pi\) whose unique Haar entry integral is \(\mathrm{Wg}_N(\pi)\), put \(p_g(\pi)=|\mathcal P(\pi,|\pi|+2g)|\), \(p_0(\pi)=|\mathrm{Moeb}(\pi)|\), and \(x_N=C_{\rm W}r^3/N^2\), with \(C_{\rm W}=6\sqrt8\,10^6\) admissible by Nissim Lemma 3.18. We use \(|\pi|=r-\#\mathrm{cycles}(\pi)\). Then \(x_N<1\) eventually and, uniformly across all these monomials, every deck h and \(m\ge aN\), \[
+ \boxed{\left|\frac{(-1)^{|\pi|}N^{r+|\pi|}}{p_0(\pi)}
+                 \mathbb E_{x\mid h}F_\pi(V_{m,h}(x))
+     -\sum_{g=0}^G\frac{p_g(\pi)}{p_0(\pi)N^{2g}}\right|
+ \le\frac{x_N^{G+1}}{1-x_N}+C_a e^{-c_a X}N^{2r-1}.}                     \tag{4}
+\] This is the actual relative all-genus expansion with a uniform geometric tail and an exponentially small non-Haar contribution. In particular, if \[
+                        (r+G)\log N=o(X),                               \tag{5}
+\] then the latter error is \(o(N^{-2G})\), and even \(o(N^{-2G-K})\) for each fixed K. The Haar truncation error is stated \textbf{separately}, at the true growing-order scale \(x_N^{G+1}\); it is not claimed to be \(o(N^{-2G})\) for arbitrary growing r,G. For instance \(r=\lfloor N^\gamma\rfloor,G=\lfloor N^\gamma\rfloor,X=N^u\) for \(0<\gamma<u\), \(u+4\gamma<1/4\) meet (1),(5), so any \(\gamma<1/20\) allows genuinely power-growing degree and genus at Heisenberg time. One concrete choice is \(\gamma=1/25,u=2/25\), \(\beta=N^{-23/50}\). Since the tail is \(O(x_N^{G+1})\), it is also \(o(x_N^G)\); this controls the expansion at its natural uniform growing-degree bound scale without assuming a lower bound on each individual higher-genus coefficient. If one specifically needs the total remainder \(o(N^{-2G})\), a sufficient \emph{additional} condition is \(x_N^{G+1}N^{2G}\to0\).
+
+Contractions with arbitrary (possibly signed, complex or noncommuting) insertion matrices have the precise absolute-diagram relative bound in §5. No relative error is asserted for a signed sum that may cancel.
+
+\subsection{2. Uniform finite kinetic-time estimate on the unaveraged cover}\label{bgs-trace-1751-uniform-finite-kinetic-time-estimate-on-the-unaveraged-cover}
+
+Use the weighted Fourier Hilbert space \(\mathcal H_w=\ell^2_w(\mathbb Z^2;\mathcal K_r)\) on the \textbf{full} integral cover. The amplitude weight is \(w(k)=\exp((|k_1-k_2/\sqrt2|-|k_1+k_2/\sqrt2|)/16)\). The ordinary Weyl covariance gives the bare shift \(\mathcal L_0f(x)=D f(Rx)\), with contraction ratio \(w(Tk)/w(k)\le e^{-|k|_\infty/20}\). The actual transfer is \(\mathcal T=e^{i\beta K}\mathcal L_0\) where the fixed finite Fourier polynomial \(K(x)=\sum_v g_v e(v\cdot x)C_v\) has \(C_v=[\sum_{j=1}^r W_v^{[j]},\cdot]\). The weights and finite support are fixed independent of N,r. Each \(\|C_v\|\le2r\), hence \(\|K\|_w\le C_0r\), so \(\|e^{i\beta K}-I\|_w\le C\zeta\) when \(\zeta=r|\beta|\le b_0\) for a fixed sufficiently small \(b_0\). The ordinary real-base operator is unitary for each real \(\beta\). None of these claims assert that \(\mathcal T\) or K is unitary/selfadjoint on the weighted space.
+
+Let P be the base Fourier zero projection onto the \textbf{entire} internal fibre, Q its complement. Let \(\Pi_*\) be the subprojection on constant Haar-invariant vectors. It reduces \(\mathcal T\) and \(\mathcal T\Pi_*=\Pi_*\mathcal T=\Pi_*\): the right invariance is pointwise, and every ordinary inner product with an invariant constant is unchanged under the ordinary unitary transfer (the weighted functional of this constant is the same). Initially prove on Fourier polynomials, then extend the identity by boundedness to the weighted completion. The deck translation \(\mathcal D_hf(x)=\rho_r(W_{Jh})f(x-h/N)\) is unitary on the weighted space and also fixes \(\Pi_*\) on both sides. No commutation of \(\mathcal D_h\) with \(\mathcal T\) is needed.
+
+Write \(A_0=P\mathcal TP,B_0=P\mathcal TQ,C_0'=Q\mathcal TP,F=Q\mathcal TQ\). For \(\zeta\le b_0\), \(\|B_0\|+\|C'_0\|\le C\zeta\) and \(\|F\|\le q<1\) uniformly because \(\|Q\mathcal L_0Q\|\le20/21\). Set \(x_j=P\mathcal T^jP\), understood on P so \(x_0=I\). Ordinary real-base unitarity for constant initial data gives \(\|x_j\|\le1\) for every nonnegative integer j in the weighted norm as well. This does not assume ordinary L2 membership for arbitrary weighted initial data.
+
+The native second-order lag computation, retained at growing degree in \texttt{growing-degree-critical-effective-law.md} §2, gives \[
+ \|x_j-(e^{-\beta^2G}D)^j\|\le C(\zeta^2+j\zeta^3),\quad
+ G=\sum_v c_v C_v^*C_v\ge0,\qquad \|G\|\le Cr^2.                       \tag{6}
+\] For clarity about the uniform time range, its derivation expands \(A_0=D-\beta^2PK^2PD/2+O(\zeta^3)\), \(B_0=i\beta PK\mathcal L_0Q+O(\zeta^2)\), \(C_0'=i\beta QKPD+O(\zeta^2)\), and uses the exact renewal relation \(x_{j+1}=A_0x_j+\sum_{l=0}^{j-1}B_0F^l C_0'x_{j-1-l}\). Replacing its lag blocks by bare blocks costs at most \(C\zeta^3(l+1)q^{\max(l-1,0)}\) per lag, summably. The only surviving second-order lag is l=0 because the native integer support has no any-later orbit overlap; the exact metaplectic order of this lag yields coefficient \(c_v=|g_v|^2/2+\sum_{u:Tu=v}\Re(\bar g_v g_u)>0\). The leading replacement \(Dx_{j-1}\mapsto x_j\) costs \(O(\zeta^4)\) since renewal itself gives \(\|x_j-Dx_{j-1}\|=O(\zeta^2)\). Positivity of G makes the exponential step a contraction; Taylor replacement costs \(O(\zeta^4)\). A first-step \(O(\zeta^2)\) error and subsequent per-step \(O(\zeta^3)\) errors telescope against contractions. All constants are independent of internal dimension and j, and no smallness of total kinetic time is assumed in (6). The only real-beta smallness used there is \(\zeta\le b_0\).
+
+Let \(L=\lceil N^{3/4}\rceil\). As in that proof §3, the actual arithmetic translated orbit blocks satisfy \[
+ \sup_t\Big\|L^{-1}\sum_{j=t}^{t+L-1}D^jGD^{-j}-\bar G\Big\|
+                       \le Cr^2N^{-1/8},\qquad
+ \bar G=P_n^{-1}\sum_{j=0}^{P_n-1}D^jGD^{-j},\quad P_n=5N/41.            \tag{7}
+\] Here every opposite-side Weyl pair is a pure-conjugation character comparison, either directly or after slot permutation, and each same-side pair is the restricted additive-energy mixed Weyl comparison on its two slots. There are \(O(r^2)\) such pairs, spectators are identities, so the bound is operator norm on the whole fibre, no commutation of different paired charts is used. A product of L positive exponential factors differs from the exponential of its sum by \(O((\beta^2r^2L)^2)\) when \(\beta^2r^2L\le1\), followed by Duhamel against contractions and (7). Telescoping complete L-blocks and bounding the last short block gives the following \textbf{P-block} estimate for every j\ensuremath{\ge}1 under those same prerequisites: \[
+ \big\|x_j-e^{-j\beta^2\bar G}D^j\big\|
+ \le C\left[r^2\beta^2+jr^3|\beta|^3+jr^4\beta^4L
+                   +j\beta^2r^2N^{-1/8}+\beta^2r^2 L\right].             \tag{8}
+\] This proof and its estimate apply also to j smaller than a Heisenberg clock, including j\textless L (then the last-short-block estimate alone suffices). No base-diagonal or scalar-character averaging is used to infer (8), and it has no hidden \(e^{Cj\beta^2}\) factor. Only the previously proved native frequency overlap and uniform arithmetic bound (7), not an arbitrary abstract random-unitary replacement, enter here.
+
+\subsection{3. Uniform full weighted power contraction and exponential rate}\label{bgs-trace-1751-uniform-full-weighted-power-contraction-and-exponential-rate}
+
+First establish all four P,Q block bounds for the actual powers, without any spectral-radius or eigenbasis assertion. For every j\ensuremath{\ge}0, \[
+ \|Q\mathcal T^jP\|\le C\zeta,
+ \qquad \|P\mathcal T^jQ\|\le C\zeta,
+ \qquad \|Q\mathcal T^jQ\|\le q^j+C\zeta^2 .                             \tag{9}
+\] The first follows from the Q recurrence \(Q\mathcal T^jP=\sum_{l=0}^{j-1}F^l C'_0 x_{j-1-l}\). For initial Q data expand paths at the \textbf{first} P-visit: the identity of bounded operator blocks is \(P\mathcal T^jQ=\sum_{l=0}^{j-1}x_{j-1-l}B_0F^l\); this follows by partitioning the expansion with P+Q inserted between factors, or telescoping \(\mathcal T^jQ-F^jQ\). Since \(\|x_j\|\le1\), this proves the second. The corresponding Q-ending formula is \[
+ Q\mathcal T^jQ=F^j+\sum_{l=0}^{j-1}(Q\mathcal T^{j-1-l}P)B_0F^l,
+\] whose sum is bounded by the first estimate times \(C\zeta\sum_lq^l\). This proves the third. The j=0 formulas have empty sums. Because P,Q are orthogonal weighted projections, \(\|x_j\|\le1\) together with (9) yields a dimension-independent \(\sup_{j\ge0}\|\mathcal T^j\|\le M\), for instance by the scalar two-by-two matrix of block norms. The uniform bound M requires only \(\zeta\le b_0\), not a total time cutoff.
+
+The sharply positive homogenized Haar-complement gap has already been proved in \texttt{growing-degree-sharp-haar-gap.md} Theorem A: \(\lambda_{N,r}\ge\lambda_*-Cr^2N^{-1/6}\), with \(\lambda_*>.068170\). (The stronger multiscale improvement is not needed here.) Haar is annihilated by \(\bar G\) and reduced by D. Now (1) implies \(r=o(N^{1/16})\), \(\beta^2=X/N\to0\), \(\zeta^2=Xr^2/N\to0\), \(\beta^2r^2L=O(Xr^2N^{-1/4})\to0\), and \(r^2N^{-1/6}\to0\), so both (8) and the eventual gap \(\lambda_{N,r}\ge\lambda_*/2\) hold.
+
+Choose a fixed \(C_*>0\) large enough that \(e^{-C_*\lambda_*/2}<1/4\), and let \(j_0=\lceil C_*/\beta^2\rceil\) be an \textbf{integer finite kinetic-time} block. Then \(j_0\to\infty\), \(C_*\le j_0\beta^2\le C_*+1\) eventually. At this time (8) is bounded by an absolute multiple (depending on the fixed C\_*) of \[
+ r^2\beta^2+r^3|\beta|+r^4\beta^2L+r^2N^{-1/8}+\beta^2r^2L.              \tag{10}
+\] Every term tends to zero under (1): \(r^4\beta^2L=O(Xr^4 N^{-1/4})=o(1)\); \(r^2N^{-1/8}\to0\); \(r^6\beta^2=(Xr^4)r^2/N=o(N^{-5/8})\), using \(r^2=o(N^{1/8})\); the other two were checked above. Thus \(\|P(\mathcal T^{j_0}-\Pi_*)P\|\le e^{-C_*\lambda_*/2}+o(1)<1/3\) for large N. The mixed blocks in (9) are o(1) and the Q-Q block is \(q^{j_0}+o(1)=o(1)\). Using the diagonal base-block operator norm (the maximum of the two norms) and the sum of mixed norms, the \textbf{full} complementary operator satisfies \[
+                         \|\mathcal T^{j_0}(I-\Pi_*)\|\le1/2             \tag{11}
+\] for large N, with fixed threshold. No normality is assumed in this argument.
+
+Write j=kj\_0+l, \(0\le l<j_0\). Because the invariant projection reduces \(\mathcal T\), the actual complementary powers multiply: \((\mathcal T^s(I-\Pi_*))(\mathcal T^t(I-\Pi_*))=\mathcal T^{s+t}(I-\Pi_*)\). Hence (9),(11) give \[
+ \|\mathcal T^j(I-\Pi_*)\|\le M 2^{-k}
+              \le 2M\exp[-c\beta^2j],\qquad
+ c=(\log2)/(C_*+1)>0.                                                     \tag{12}
+\] In the final step \(k=\lfloor j/j_0\rfloor\ge j/j_0-1\) and \(j_0\le(C_*+1)/\beta^2\). This holds for every j\ensuremath{\ge}0, including the end-block, with constants independent of r. At no point are separately conditioned return channels multiplied. In particular it replaces the all-time additive homogenization bound by a true exponential decay of actual powers and does not inherit the growing dimension factors of a generic nuclear nonnormal resolvent.
+
+\subsection{4. Return to the genuine all-deck matrix laws without a dimension factor}\label{bgs-trace-1751-return-to-the-genuine-all-deck-matrix-laws-without-a-dimension-factor}
+
+For each integer k let \(\iota_k:\mathcal K_r\to\mathcal H_w\) be its normalized Fourier embedding \(\iota_k u=w(k)^{-1}e(k\cdot x)u\). The trace-class argument of F6 and TRACE-1613 on the full cover is exact in every finite degree: \[
+ \mathcal M_{h,m}^{(r)}=\sum_{k\in\mathbb Z^2}\iota_k^*\mathcal T^m\mathcal D_h\iota_k.
+                                                                            \tag{13}
+\] Indeed the k-diagonal on the ordinary Fourier basis equals \(\widehat{\rho_r(B_m)}((I-T^m)k)\rho_r(W_{Jh})e(-k\cdot h/N)\); weighted diagonal factors cancel. The torus affine-fibre Fourier orthogonality leaves just these labels and phases (replace k by \ensuremath{-}k), giving the exact degree-\(|\det(R^m-I)|\) uniform average, with no modular determinant invertibility condition. The multiplier is real analytic for each finite N,m,r and the weighted transfer is trace class: the summable bare shrink factors times the finite fibre dimension give \(\|\mathcal L_0\|_1\le N^{2r}\sum_ke^{-|k|_\infty/20}\), and \(\|e^{i\beta K}\|_w\le e^{C\zeta}\). Hence no unjustified Fourier trace is taken.
+
+Subtract the contribution of \(\Pi_*\) to (13), which is precisely \(P_{N,r}\) since its only base index is zero and \(\Pi_*\mathcal D_h=\Pi_*\). By reduction, \[
+ \mathcal T^m\mathcal D_h-\Pi_*=
+       \mathcal T^{m-1}(I-\Pi_*)\mathcal T\mathcal D_h,\qquad m\ge1.      \tag{14}
+\] The one-step end factor has the \textbf{uniform column bound} \[
+ \|\mathcal T\mathcal D_h\iota_k\|\le e^{C\zeta}\,\frac{w(Tk)}{w(k)}
+                                \le e^{C\zeta}e^{-|k|_\infty/20}.         \tag{15}
+\] Here \(\mathcal D_h\) maps that column to itself by a unitary matrix and scalar phase; it is not moved past the transfer. Apply (12) to (14) and (15), and use \(\|\iota_k^*\|=1\). Summing operator norms of diagonal blocks, whose scalar majorant is the finite constant \(\sum_ke^{-|k|_\infty/20}\), proves (2). The bound is uniform in all decks, has no \(N^{2r}\) factor in operator norm, and uses the first-step weighted contraction even for k=0. Multiplying by the finite fibre dimension gives (3). For \(m\ge aN\) the bound (2) is at most \(C_a e^{-c_a X}\) since \(\beta\to0\). Under \(r\log N=o(X)\) its dimension cost is negligible and since r\ensuremath{\ge}1, \(\log N=o(X)\) as well, proving the claimed faster-than-polynomial strong norm. All estimates were uniform in degree under their upper purely monotone degree bounds; they apply simultaneously to lower degrees with the same constants and large-N threshold.
+
+\subsection{5. Exact entry and contracted relative growing-genus comparison}\label{bgs-trace-1751-exact-entry-and-contracted-relative-growing-genus-comparison}
+
+Use the standard Haar permutation Gram of the independent permutation operators \(S_\sigma\) on \((\mathbb C^N)^{\otimes r}\) at r\ensuremath{\le}N, with normalized HS scalar product. It is \(\mathsf G_{\sigma\tau}=N^{-|\sigma^{-1}\tau|}\), and \((\mathsf G^{-1})_{\sigma\tau}=N^r\mathrm{Wg}_N(\sigma^{-1}\tau)\). The Haar projection is \(P_{N,r}Y=\sum_{\sigma,\tau}S_\sigma(\mathsf G^{-1})_{\sigma\tau}\langle S_\tau,Y\rangle\). Equivalent entry formula for Haar is \[
+ \mathbb E_{\mathrm H}\prod_{a=1}^rU_{i_a k_a}\overline{U_{i'_a k'_a}}
+   =\sum_{\sigma,\tau}\mathbf1_{\sigma(i)=i'}\mathbf1_{\tau(k)=k'}
+                   \mathrm{Wg}_N(\sigma^{-1}\tau).                       \tag{16}
+\] Use a consistent permutation action on tuples in both indicators; since each tuple has distinct entries the specified pair is unique for any separately prescribed permutations. With \(r\le N\), every \(\pi\in S_r\) can be realized by such a pair, e.g.~choose \(\sigma=1,\tau=\pi\) in that convention. In the normalized HS representation, matrix units multiplied by \(N^{r/2}\) are unit vectors. Taking the matrix coefficient of \(\rho_r(U)\) between these normalized basis vectors indexed by \((k,k')\) and \((i,i')\) gives precisely the product in (16), with \textbf{no} N factor: the two unit-basis scalings cancel the normalization \(N^{-r}\). Therefore its actual average has error at most \(\epsilon=C_a e^{-c_aX}\) versus (16). This holds for the uncentralized native gauge itself, not only a distribution conjugated by an independent Haar unitary.
+
+The exact uniform unitary Weingarten path identity and coefficient bound, as registered for BGS-TRACE-1730 (\texttt{nissim\_2026\_growing\_weingarten\_sources\_20261227.md}), are \[
+\begin{gathered}
+ (-1)^{|\pi|}N^{r+|\pi|}\mathrm{Wg}_N(\pi)=\sum_{g=0}^\infty p_g(\pi)N^{-2g},\\
+ p_0(\pi)=\prod_{C\,\mathrm{cycle\ of}\,\pi}\mathrm{Cat}(|C|-1)\ge1,\\
+ 0\le p_g(\pi)\le p_0(\pi)(C_{\rm W}r^3)^g.
+\end{gathered}\tag{17}
+\] Here the paths go from level r to empty with r dashed deletions and \(|\pi|+2g\) solid arrows in the source's Weingarten graph. This is the precise genus counting convention, not a claim that the actual return dynamics has a canonical ribbon model with the same geometry. Equations (1.4),(2.1), Lemmas 2.3 and 3.18 in \href{https://arxiv.org/pdf/2502.15892v2}{Ron Nissim, Sharp estimates for large N Weingarten functions, arXiv:2502.15892v2} give (17) for r\ensuremath{\le}N (path count bound all r), with \(C_{\rm W}=6\sqrt8\,10^6\). The source is pinned to 6 January 2026 version 2; use the positive normalizing exponent in the exact identity, not typographic inconsistent exponents noted in the existing source audit. The same source Theorem 2.4 gives (16). Classical historical attributions are Collins--\'{S}niady, \href{https://arxiv.org/abs/math-ph/0402073}{arXiv:math-ph/0402073}, and Collins--Matsumoto, \href{https://arxiv.org/abs/1701.04493}{arXiv:1701.04493}. We do not re-prove or claim an improvement of Nissim's Haar estimate.
+
+Summing the positive geometric majorant in (17) shows that the normalized omitted tail after genus G is at most \(x_N^{G+1}/(1-x_N)\). The relative native entry error is at most \(\epsilon N^{r+|\pi|}/p_0(\pi)\le\epsilon N^{2r-1}\) since \(0\le|\pi|\le r-1\). This proves (4), and (5) makes \(\epsilon N^{2r-1+2G+K}\to0\) for every fixed K, as claimed. In particular the actual leading entry coefficient is captured uniformly relatively, including when its value is as small as order \(N^{-2r+1}\). The stronger any-G statement retains the exact sum through arbitrary growing G and the explicit geometric remainder. It does not assert relative accuracy to each individual coefficient of the expansion when its size is smaller than the omitted, potentially growing-order terms. For r=1, \(p_g=0\) for g\ensuremath{\ge}1 by the path definition, also consistent with the estimate.
+
+For any fibre insertion \(C_{\rm ins}\), set \(F(U)=\operatorname{Tr}_{\mathcal K_r}(C_{\rm ins}\rho_r(U))\), where the trace is ordinary. Define \(a_{\sigma,\tau}=\langle S_\tau,C_{\rm ins}S_\sigma\rangle\) and \(A_{\mathrm{abs}}=\sum_{\sigma,\tau}|a_{\sigma,\tau}|N^{-|\sigma^{-1}\tau|}p_0(\sigma^{-1}\tau)\). The contraction of the Haar Gram formula gives the explicit estimate \[
+ \left|\mathbb E_{x\mid h}F(V_{m,h})-
+  \sum_{\sigma,\tau}a_{\sigma,\tau}(-1)^{|\sigma^{-1}\tau|}
+          N^{-|\sigma^{-1}\tau|}\sum_{g=0}^G p_g(\sigma^{-1}\tau)N^{-2g}\right|
+ \le \epsilon\|C_{\rm ins}\|_1+\frac{x_N^{G+1}}{1-x_N}A_{\mathrm{abs}}.    \tag{18}
+\] Thus the ribbon/path truncation error is relative to the \textbf{absolute} sum of leading diagram weights, with an independent explicit actual-return error for arbitrary insertions. If the insertion is norm one rather than trace norm one, \(\|C_{\rm ins}\|_1\le N^{2r}\); condition (5) then makes its absolute native error \(o(N^{-2G-K})\). This controls unnormalized observations: for example \(C_{\rm ins}=I\) gives \(\mathbb E|\operatorname{Tr}V_{m,h}|^{2r}=r!+O(N^{2r}\epsilon)\) at r\ensuremath{\le}N, because Haar invariant dimension equals r! by the independent permutation basis and the trace identity \(\operatorname{Tr}_{\mathcal K_r}\rho_r(U)=|\operatorname{Tr}U|^{2r}\). No factorial bound or cancellation-dependent relative assertion was needed in (18).
+
+\subsection{6. Dependency, validation, and boundary}\label{bgs-trace-1751-dependency-validation-and-boundary}
+
+Native identities and estimates: F6 full-cover Fourier partial trace; TRACE-522/525/529/1613 for the weighted cover and deck conventions; TRACE-1609 exact score and lag overlap (derived directly in \texttt{critical-window-effective-channel.md}); F8 audited incomplete primitive character and restricted additive-energy estimates; degree-tracked whole-fibre noncommuting homogenization in \texttt{growing-degree-critical-effective-law.md} §§2--3; the separately proved sharp Haar gap in \texttt{growing-degree-sharp-haar-gap.md} Theorem A (its original weaker O(r²N\^{}-1/6) version suffices). The new core in this note is (9)--(15), converting the finite kinetic-time \textbf{P-block} comparison into genuine full-cover dimension-independent exponential contraction by controlling its Q endpoints. All constants are explicit in their dependence on r,m,N; an absolute kinetic block threshold is enough. TRACE-1730 registers the external Haar formulas, and the same exact path conventions are used here.
+
+Finite checks should separately test first-P-visit formula identities with arbitrary nonnormal P,Q blocks, the tiling/end-block rate for integer j\_0 and m, actual weighted Fourier diagonal versus fibre averaging including a nontrivial deck, and the independent normalized HS entry moment plus rational Haar Gram/path coefficients for small r. Narrow Lean kernels may certify integer arithmetic and geometric norm power consequences, without implying the noncommuting analytic memory/channels or arithmetic orbit estimates themselves are fully formally verified. This result is independent from the prior long-clock polynomial-resolvent stronger-genus theorem and removes that long-clock restriction in the explicit window (1),(5). It is not a proof of BGS, of the original pinned deterministic spectral law, or of fixed-physical-strength asymptotics. All new analytic and formal gates require independent review on the final unchanged source before integration.
+
+\endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Adjacent-genus Weingarten coefficient bound and individual coefficient recovery}\label{bgs-trace-1752-adjacent-genus-weingarten-coefficient-bound-and-individual-coefficient-recovery}
+
+\textbf{Registry:} BGS-TRACE-1752. Scoped analytic result; independent mathematical review and finite certificates; mandatory exact-head checks remain pending.
+
+\textbf{New short consequence of the registered Nissim input.} The positive first-upward-step factorization in Nissim's proof, not an additional external estimate, sharpens the previously used leading-relative tail to a relative bound at the last retained genus. In the actual exponentially accurate conditional moment window, this recovers individual positive path-count coefficients after removal of all lower genera, uniformly even for growing genus.
+
+\subsection{1. Fixed positive first-upward-step operator}\label{bgs-trace-1752-fixed-positive-first-upward-step-operator}
+
+Fix r and let \(\mathscr S_r=\bigsqcup_{n=0}^r S_n\). For any \(\sigma\in S_n\), write \(|\sigma|=n-\#\mathrm{cycles}(\sigma)\), and let \(p_g(\sigma)\) count the directed paths from \(\sigma\) to the empty permutation with \(n\) dashed deletions and \(|\sigma|+2g\) solid arrows in the unitary Weingarten graph. This is precisely \href{https://arxiv.org/pdf/2502.15892v2}{Nissim, \emph{Sharp estimates for large N Weingarten functions}, arXiv:2502.15892v2, §2.2 (printed p.4), eqs. (1.4),(2.1)}: a solid step is \(\sigma\mapsto(i\,n)\sigma\), \(1\le i<n\), and a dashed step deletes \(n\) only when \(n\) is fixed. Each solid step either decreases or increases \(|\sigma|\) by exactly one, each deletion leaves it unchanged.
+
+Define a matrix \(K\) of nonnegative integers on this finite disjoint-union state space: \(K_{\sigma,\eta}\) counts all partial paths starting at \(\sigma\) with only downward solid steps and dashed steps until their \textbf{last} step, a single upward solid step whose endpoint is \(\eta\). This count is finite: the length before the last step is at most \(|\sigma|+n\), since a downward solid step decreases the nonnegative norm by one and each dashed step decreases the nonnegative level by one. In particular K depends on the state space (maximum r), not on g.
+
+For every \(g\ge1\), every path counted by \(p_g(\sigma)\) has at least one upward step: the total solid count is \(|\sigma|+2g\) while the net decrease is \(|\sigma|\), so exactly g of its solid steps are upward. Split the path at the first upward step. If its prefix has a downward solid steps before the one upward, then the endpoint \(\eta\) has \(|\eta|=|\sigma|-a+1\), and the number of remaining solid steps is \[
+  |\sigma|+2g-a-1=|\eta|+2(g-1).
+\] The remaining dashed steps are exactly the level of \(\eta\). Therefore the remaining path is counted by \(p_{g-1}(\eta)\). Conversely, concatenating any such first-upward prefix with any such suffix yields one path counted by \(p_g(\sigma)\); its first upward step is uniquely the cut. This proves the exact finite-state recurrence \[
+   p_g=K p_{g-1},\qquad g\ge1 .
+\tag{A}
+\] It is the matrix form of the first-step factorization used in the source §3.4, eq. (3.4) (printed pp.9--10), and in the proof of Lemma 3.18 (printed p.12). Rows for levels 0 and 1 vanish, consistent with \(p_g=0\) there for g\ensuremath{\ge}1.
+
+By Nissim Corollary 3.17 (printed p.12), \(p_1(\sigma)\le C_{\rm W} n^3 p_0(\sigma)\), \(C_{\rm W}=6\sqrt8\cdot10^6\), valid over all levels n\ensuremath{\le}r. Thus on the full finite state space \(Kp_0\le C_{\rm W}r^3p_0\) componentwise. Since K is nonnegative, applying \(K^g\) to this inequality, with (A), proves the \textbf{adjacent-genus bound} \[
+        0\le p_{g+1}(\sigma)\le C_{\rm W}r^3 p_g(\sigma)
+                          \quad(g\ge0,\ \sigma\in\mathscr S_r).
+\tag{B}
+\] We do not attribute (B) as a literally separately stated theorem in Nissim; it is this immediate positive-operator consequence of his own exact first-upward decomposition and leading-to-first bound. It is stronger than using solely his displayed Lemma 3.18 estimate \(p_g\le (C_{\rm W}r^3)^g p_0\).
+
+For every level \(n\ge2\), \(p_g(\sigma)\ge p_0(\sigma)\ge1\): take any prescribed \(p_0\)-path and prepend g repetitions of the two solid arrows \(\sigma\mapsto(1\,n)\sigma\mapsto(1\,n)^2\sigma=\sigma\). Both arrows are always allowed at the same level n (irrespective of whether a dashed deletion is available there); this adds exactly 2g solid edges, then follows the original path. Distinct p0 paths give distinct extended paths. The source §2.3 Lemma 2.3 gives \(p_0(\sigma)=\prod_C\mathrm{Cat}(|C|-1)\ge1\). This also explicitly checks positivity for every growing G, except the admitted trivial level r=1 where all g\textgreater0 counts vanish.
+
+\subsection{2. Last-genus relative Haar tail and actual conditional coefficient}\label{bgs-trace-1752-last-genus-relative-haar-tail-and-actual-conditional-coefficient}
+
+Let \(x_N=C_{\rm W}r^3/N^2<1\). By (B), for every \(\pi\in S_r\), \(G\ge0\), \[
+ \sum_{g>G}p_g(\pi)N^{-2g}
+ \le p_G(\pi)N^{-2G}\,\frac{x_N}{1-x_N}.
+\tag{C}
+\] No lower bound beyond positivity of p\_G and no fixed-genus asymptotic is needed.
+
+Now assume the actual Heisenberg exponential operator estimate established in heisenberg-strong-growing-genus.md, under \(X=N\beta^2\to\infty\), \(Xr^4=o(N^{1/4})\): uniformly all h and m\ensuremath{\ge}aN, \[
+ \|\mathcal M_{h,m}^{(r)}-P_{N,r}\|_{2\to2}\le\epsilon_N=C_a e^{-c_aX}.
+\] It acts on normalized-HS superoperator, hence for a matched distinct-index balanced entry monomial \(F_\pi\) (for r\ensuremath{\le}N) its actual expectation \(w_{\pi,h,m}\) differs from \(\operatorname{Wg}_N(\pi)\) by at most \(\epsilon_N\). Indeed the entry is the matrix coefficient between the two normalized unit matrix elements \(N^{r/2}E_{i,i'}\) and \(N^{r/2}E_{k,k'}\), so no dimension factor enters the unnormalized scalar Wg. The chosen distinct row/column tuples isolate a unique Haar permutation pair, with the corresponding \(\pi\).
+
+For r\ensuremath{\ge}2, define the residual after removing the exact earlier terms, in coefficient units: \[
+ A_{G,\pi,h,m}
+ =\frac{N^{2G}}{p_G(\pi)}
+    \left[
+       (-1)^{|\pi|} N^{r+|\pi|}w_{\pi,h,m}
+         -\sum_{g=0}^{G-1}p_g(\pi)N^{-2g}
+    \right].
+\] The empty sum for G=0 is zero. The exact signed path expansion plus (C) yields the uniform relative \textbf{individual coefficient} recovery \[
+ \boxed{
+ |A_{G,\pi,h,m}-1|
+ \le \frac{x_N}{1-x_N}
+       +\frac{\epsilon_N N^{r+|\pi|+2G}}{p_G(\pi)}
+ \le \frac{x_N}{1-x_N}+\epsilon_N N^{2r-1+2G}.}
+\tag{D}
+\] Under the same condition \((r+G)\log N=o(X)\) as the prior leading-relative law, the right side is \(o(1)\), since (1) forces r=o(N\^{}\{1/16\}), in particular x\_N\ensuremath{\to}0. This now resolves the \textbf{G-th contribution itself} after subtraction of all earlier, exactly known path-count contributions, uniformly even for G growing polynomially with N in the stated sufficient corridor. It does not merely compare the native error to the bare power \(N^{-2G}\) while leaving the Haar tail uncontrolled at the true coefficient scale. It does not imply recovering unknown lower terms from noisy data without that subtraction, or topology of unrelated trace-formula diagrams.
+
+For arbitrary signed insertion contraction, the same argument controls the Haar tail relative to the absolute sum of actual genus-G weights rather than to leading weights: \[
+ {\rm tail}\le \frac{x_N}{1-x_N}\sum_{\sigma,\tau}
+       |a_{\sigma,\tau}|\,N^{-|\sigma^{-1}\tau|-2G}
+                            p_G(\sigma^{-1}\tau),
+\] with precisely the \(a_{\sigma,\tau}\) of the audited normalized-HS Gram formula; the raw error still \(\epsilon_N\|C_{\rm ins}\|_1\). A signed total may cancel, so no relative signed contraction claim is made.
+
+\subsection{3. Verification boundary}\label{bgs-trace-1752-verification-boundary}
+
+The independent exact small-degree replay audit-nissim-adjacent-genus-replay.py computes p\_g by a direct solid-step counting recursion, and K by a separate recursion stopping at the first upward step. At maximum r=2,\ldots,6, all states and g=1,\ldots,7 give 7,532 exact checks of (A), adjacent inequality with the actual finite first-ratio maximum, and positivity p\_g\ensuremath{\ge}p0 at level \ensuremath{\ge}2. Observed exact maxima of p1/p0 over all levels \ensuremath{\le}r are 1,5,20,42,85 respectively. They are small finite sanity checks, not a proof of the global source bound. The proof of (B) is the general positivity argument above.
+
+Nissim is already registered for BGS-TRACE-1730, and the precise §2.2, §3.4 eq.(3.4), Cor.3.17 and Lemma3.18 proof are used here; no new paper/source is needed. This is an elementary additional consequence of the registered external result, not an assertion of priority. The native exponential transfer, not the combinatorial genus counts themselves, is the load-bearing new model-specific input.
+
+\endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Adaptive kinetic block improvement of the actual strong Heisenberg growing-degree/genus corridor}\label{bgs-trace-1753-adaptive-kinetic-block-improvement-of-the-actual-strong-heisenberg-growing-degreegenus-corridor}
+
+\textbf{Registry:} BGS-TRACE-1753. Scoped analytic result; independent mathematical review and finite certificates; mandatory exact-head checks remain pending.
+
+This is a supplementary, purely quantitative improvement of \path{heisenberg-strong-growing-genus.md} (SHA-256 251890eba1ab5414\allowbreak{}5518fa630fdae672\allowbreak{}8845b0ac2eb022f6\allowbreak{}5af89dce5472f5f9), requiring no new dynamical assumption. The original fixed block L=ceil(N\^{}\{3/4\}) was chosen for convenience, not optimum across r and \ensuremath{\beta}. Keep all physical, cover, spectral and genus conventions of that theorem, including N=41\^{}n, real weak triangular \ensuremath{\beta}, X=N\ensuremath{\beta}², actual conditional compatible deck laws, and \textbf{not} pinned/fixed t asymptotics. This note leaves the already established proofs unchanged; it only widens the sufficient exponent range.
+
+\subsection{Theorem}\label{bgs-trace-1753-theorem}
+
+The exponential error, strong trace-norm conclusion, and individual relative growing-genus recovery of the original theorem and \texttt{adjacent-genus-individual-recovery.md} hold under the wider conditions \[
+        X\to\infty,\qquad Xr^8=o(\sqrt N),\qquad
+                       Xr^6(1+n)^2=o(\sqrt N).                 \tag{1}
+\] All conclusions remain uniform for each compatible deck and every m\ensuremath{\ge}1 as specified in the original theorem, with constants independent of r. At m\ensuremath{\ge}aN, the entry/genus condition remains \((r+G)\log N=o(X)\) and the raw error remains \(C_a e^{-c_aX}\). For power families \(r=\lfloor N^\gamma\rfloor, G=r, X=N^u\), any \(0<\gamma<u\), \(u+8\gamma<1/2\) suffice. Thus growing degree and individual genus can both be of order \(N^\gamma\) for any \(\gamma<1/18\), increasing the previous sufficient \(1/20\) exponent. For fixed positive r, (1) allows \(X=o(\sqrt N/(1+n)^2)\) with X\ensuremath{\to}\ensuremath{\infty}; for fixed power weak \ensuremath{\beta}=N\^{}-a this includes all 1/4\textless a\textless1/2, in contrast to the original sufficient range 3/8\textless a\textless1/2. These are sufficient ranges from the current estimates, not sharp necessary conditions. In particular the previously proved fixed degree two weak threshold on its larger corridor is not replaced by this supplemental estimate.
+
+\subsection{1. Uniform arithmetic comparison at a variable block length}\label{bgs-trace-1753-uniform-arithmetic-comparison-at-a-variable-block-length}
+
+For a consecutive integer interval of length L\ensuremath{\le}P\_n=5N/41, the actual split-unit pure characters admit the primitive conductor-q=p\^{}s completion bound from F8: \[
+ \left|L^{-1}\sum_{j=j_0}^{j_0+L-1}e_q(A\mu^j+B\mu^{-j})\right|
+ \le 58p^{-\lfloor s/2\rfloor/2}
+ +17(1+2\lfloor s/2\rfloor)\frac{P_s}{Lp^{\lfloor s/2\rfloor}}(2+\log(2P_s)).
+                                                               \tag{2}
+\] At conductor q, A,B are primitive as a pair because both physical seed split coordinates are units, and translation multiplies coefficients by units. The complete mean is O(p\^{}-floor(s/2)) by the previously audited stationary count; the zero conductor is identically one. For low s use the period-completion bound 2P\_s/L on the discrepancy between interval and complete mean. For high s use (2), where its first term is O(q\^{}-1/4) and its second term is O((1+n)\^{}2\ensuremath{\surd}N/L); the complete mean itself is O(q\^{}-1/2). Split at q\ensuremath{\le}L\^{}(4/5) versus q\textgreater L\^{}(4/5): the low discrepancy is O(L\^{}-1/5), while the high first term is also O(L\^{}-1/5). Consequently the uniform pure-pair comparison is \[
+             A_N(L)=O(L^{-1/5}+(1+n)^2\sqrt N/L).               \tag{3}
+\] All bounds hold on every translated interval, since the low-conductor periods divide P\_n exactly and the high-conductor estimate is uniform over primitive pairs. No assumption of cancellation between different physical seeds is made.
+
+The native same-side mixed Weyl operator bound from the restricted additive-energy packet holds on each consecutive interval of distinct orbit points of length L\ensuremath{\le}P\_n, with norm at most \((2N/L^2+(p/5)(1+16n)/L)^{1/4}\); the corresponding complete-period norm is O(((1+n)/N)\^{}1/4). Thus the interval-minus-complete mixed-pair discrepancy is bounded by \[
+        B_N(L)=O((N/L^2+(1+n)/L)^{1/4})                        \tag{4}
+\] since L\ensuremath{\le}P\_n\ensuremath{\le}N. The same proof applies to any left/left or right/right pair in vectorized degree r; all spectators are identities. Opposite pairs use (3) after a fixed slot permutation, not simultaneous diagonalization. Expanding the fixed weighted collective-square generator into O(r²) pairs as in the original proof therefore gives \[
+ \sup_t\Big\|\frac1L\sum_{j=t}^{t+L-1}D^jG D^{-j}-\bar G\Big\|
+                       \le C r^2(A_N(L)+B_N(L)).               \tag{5}
+\]
+
+\subsection{2. Adaptive length satisfying all error budgets}\label{bgs-trace-1753-adaptive-length-satisfying-all-error-budgets}
+
+With variables from (1), define \[
+        H=\sqrt N\max(r^4,r^2(1+n)^2),\qquad U=\frac{N}{Xr^4},
+                 \qquad L=\lceil\sqrt{HU}\rceil .             \tag{6}
+\] Indeed \(H/U=\max(Xr^8/\sqrt N,Xr^6(1+n)^2/\sqrt N)\to0\). Also \(H\ge\sqrt N\to\infty\), hence \(U\gg H\to\infty\). So \(H\ll L\ll U\); as \(U/N=1/(Xr^4)\to0\) this gives eventually \(L\le P_n\), not only \(L\le N\). The key nonlinear block product condition follows from \(\beta^2r^4L=L/U\to0\), and in particular \(\beta^2r^2L\to0\). At the shorter finite kinetic time, the error from (5) tends to zero: \[
+                             r^2(A_N(L)+B_N(L))\to0.           \tag{7}
+\] For (3), the completion term is \(r^2(1+n)^2\sqrt N/L\le H/L\to0\). Also (1) forces \(r=o(N^{1/16})\); using \(L\gg\sqrt N r^4\) gives \(r^2L^{-1/5}\le N^{-1/10}r^{6/5}\) eventually, hence tends to zero (even \(O(N^{-1/40})\)). For (4), use elementary fourth-root subadditivity. The first contribution raised to the fourth power is \(r^8N/L^2\le(H/L)^2\to0\); the second is \(r^8(1+n)/L\le r^4(1+n)/\sqrt N\to0\), since \(r=o(N^{1/16})\) and \(n=\log_{41}N\). This proves (7).
+
+The other finite-kinetic-time terms are unchanged. In fact (1) yields \(r^2\beta^2\le Xr^8/N\to0\), \(r^6\beta^2=Xr^6/N\le Xr^8/N\to0\), so r\textbar \ensuremath{\beta}\textbar\ensuremath{\to}0 and r³\textbar \ensuremath{\beta}\textbar\ensuremath{\to}0. The previously established uniform homogenized gap \(\lambda_{N,r}\ge\lambda_*-Cr^2N^{-1/6}\) gives eventually \(\lambda_{N,r}\ge\lambda_*/2\), as r=o(N\^{}1/16). Thus the actual P-block comparison at \(j_0=\lceil C_*/\beta^2\rceil\) has an error controlled by \[
+ C\left[r^2\beta^2+r^3|\beta|+\beta^2r^4L
+                   +r^2(A_N(L)+B_N(L))+\beta^2r^2L\right]\to0.           \tag{8}
+\] It uses the same renewal/Taylor expansion and positivity/Duhamel noncommuting block argument as the original source, with the variable estimate (5) substituted for N\^{}-1/8; no altered order of time products or total kinetic-time assumption appears.
+
+\subsection{3. Conclude by actual power tiling}\label{bgs-trace-1753-conclude-by-actual-power-tiling}
+
+Once (8) holds, the original finite kinetic-time proof applies verbatim: dimension-independent Q-crossing bounds O(r\textbar \ensuremath{\beta}\textbar), Q-Q O(q\^{}\{j\_0\}+r²\ensuremath{\beta}²), actual full complementary power contraction at j\_0 \ensuremath{\le}1/2 with fixed sufficiently large C\_*, and uniform end-block power norm. Tiling actual powers, then bounding each base-column in the exact full-cover partial trace with the first weighted one-step shrink factor e\^{}\{-\textbar k\textbar\ensuremath{\infty}/20\}, yields \[
+ \|\mathcal M^{(r)}_{h,m}-P_{N,r}\|_{2\to2}\le C e^{-c\beta²(m-1)}
+\] for every h,m\ensuremath{\ge}1, same dimension-free constants. Once this is available the entire strong and genus conclusions are unchanged, including the last-genus relative estimate using the positive first-upward Nissim operator. This refinement does not require the stronger, independently proved multiscale Bell improvement of the homogenized Haar gap. It is an alternative sufficient window, covering the original polynomial example families and giving a genuine larger exponent family, not a necessity statement.
+
+\textbf{Audit boundary.} Both primitive completion and restricted energy estimates are previously proved for arbitrary consecutive L\ensuremath{\le}P\_n, not just for L=N\^{}\{3/4\}. This note derives (3)--(8), then invokes the earlier actual-power result at exactly its single finite-kinetic-time premise. Evidence should verify exponent examples and the two separate inequalities H\ensuremath{\ll}L\ensuremath{\ll}U; no new native finite trajectory simulation is claimed.
+
+\endgroup

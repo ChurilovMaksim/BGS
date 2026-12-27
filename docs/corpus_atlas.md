@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1941 maintained proof notes; 10 topic views; 1677 core claim IDs.**
+**1946 maintained proof notes; 10 topic views; 1681 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1596 |
+| proved | 1600 |
 | refuted | 1 |
 | verification-pending | 14 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1739 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1744 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -62,6 +62,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual scalar joint commutant in every odd dimension except seven](../mathematics/fixed-map/actual_seven_primary_commutant.md) | `BGS-FM-024` (proved) |
 | [Two consecutive native macro kicks have an explicit forbidden common chord](../mathematics/fixed-map/actual_two_kick_forbidden_macro_chord_smooth_gate.md) | `BGS-TRACE-1150` (proved) |
 | [The adelic error is sharp over one fixed quadratic field](../mathematics/fixed-map/adelic_sharpness_addendum.md) | Consult proof and full ledger |
+| [Adjacent-genus Weingarten coefficient bound and individual coefficient recovery](../mathematics/fixed-map/adjacent-genus-individual-recovery.md) | `BGS-TRACE-1752` (proved) |
 | [Equality of the powered characteristic polynomial fixes the native one-step spectrum in the algebraic kick class](../mathematics/fixed-map/algebraic_power_characteristic_rigidity.md) | `BGS-TRACE-1097` (proved) |
 | [Algebraic-time transfer of simple-eigenvalue counts](../mathematics/fixed-map/algebraic_time_rank_transfer.md) | Consult proof and full ledger |
 | [Signed cancellation of logarithmic common arcs](../mathematics/fixed-map/aligned_logarithmic_arc_cancellation.md) | Consult proof and full ledger |
@@ -270,7 +271,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Portable exact repeated-character triangle rigidity for every prime p≥5](../mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md) | `BGS-TRACE-1248` (proved) |
 | [Time-dependent analytic Hamiltonian kicks and explicit nonzero literal resonance](../mathematics/fixed-map/general_time_dependent_analytic_hamiltonian_kicks_and_nonzero_literal_resonance.md) | `BGS-TRACE-1329` (proved) |
 | [Global rotated-box trace representation and conditional contour tails](../mathematics/fixed-map/global_rotated_box_trace.md) | Consult proof and full ledger |
+| [Elementary self-contained Casimir floor, replacing the optional highest-weight classification reference](../mathematics/fixed-map/growing-degree-casimir-lexical-selfcontained.md) | Consult proof and full ledger |
 | [Actual critical effective law at genuinely growing balanced degree](../mathematics/fixed-map/growing-degree-critical-effective-law.md) | `BGS-TRACE-1733` (proved) |
+| [Sharp homogenized Haar gap at growing balanced degree and genuine weak Heisenberg Haar convergence](../mathematics/fixed-map/growing-degree-sharp-haar-gap.md) | `BGS-TRACE-1750` (proved) |
 | [Supplement: polynomial-clock raw growing-degree transfer from the relative Schur resolvent](../mathematics/fixed-map/growing-genus-polynomial-resolvent.md) | `BGS-TRACE-1730` (proved) |
 | [Same-deck growing-degree weak-kick moments and a controlled growing-genus Weingarten transfer](../mathematics/fixed-map/growing-genus-reconstruction.md) | Consult proof and full ledger |
 | [Growing neutral degree: exact evaluation cost and the actual logarithmic window](../mathematics/fixed-map/growing_degree_trace_projection.md) | `BGS-FLOW-020` (proved) |
@@ -279,6 +282,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Negative full signed window at 3^109, with the original fixed physical kick](../mathematics/fixed-map/heis_physical_first_four_ternary_layers_109_20261203.md) | Consult proof and full ledger |
 | [Signed original window through 3^108 and its infinite shrinking-coupling arithmetic law](../mathematics/fixed-map/heis_physical_fractional_transport_ternary_20261203.md) | Consult proof and full ledger |
 | [Second literal adjacent-dimension sign reversal: a ten-band folded spectral witness](../mathematics/fixed-map/heis_physical_sibling_109_20261203.md) | Consult proof and full ledger |
+| [Adaptive kinetic block improvement of the actual strong Heisenberg growing-degree/genus corridor](../mathematics/fixed-map/heisenberg-adaptive-kinetic-block.md) | `BGS-TRACE-1753` (proved) |
+| [Exponentially accurate growing-degree Haar and relative growing-genus transfer at the native Heisenberg clock](../mathematics/fixed-map/heisenberg-strong-growing-genus.md) | `BGS-TRACE-1751` (proved) |
 | [Heisenberg observation frame criterion and exact bare prime-power realization](../mathematics/fixed-map/heisenberg_observation_frame_microscopic_counting_criterion.md) | `BGS-TRACE-1449` (proved) |
 | [Exact heat compensation of a Heisenberg pair test](../mathematics/fixed-map/heisenberg_pair_heat_formula.md) | `BGS-FLOW-021` (proved) |
 | [Fixed nonlinear Anosov families with prescribed finite-order factorial Poisson laws](../mathematics/fixed-map/highdim_fixed_nonlinear_prescribed_factorial_poisson.md) | `BGS-TRACE-1169` (proved) |

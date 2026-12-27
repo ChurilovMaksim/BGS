@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1677 registered claims; latest TRACE: BGS-TRACE-1745.**
-Proved at stated scope: 1596; verification pending: 14; conditional: 24; open: 42; refuted: 1.
+**1681 registered claims; latest TRACE: BGS-TRACE-1753.**
+Proved at stated scope: 1600; verification pending: 14; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1753](mathematics/fixed-map/heisenberg-adaptive-kinetic-block.md) | Adaptive kinetic block enlarges actual strong Heisenberg Haar and growing-genus window | proved |
+| [BGS-TRACE-1752](mathematics/fixed-map/adjacent-genus-individual-recovery.md) | Positive adjacent-genus Haar recurrence and individual growing genus relative recovery | proved |
+| [BGS-TRACE-1751](mathematics/fixed-map/heisenberg-strong-growing-genus.md) | Exponentially accurate complete raw growing-degree Haar and relative growing-genus at native Heisenberg clock | proved |
+| [BGS-TRACE-1750](mathematics/fixed-map/growing-degree-sharp-haar-gap.md) | Sharp growing balanced-degree homogenized gap via Bell monogamy and self-contained Casimir | proved |
 | [BGS-TRACE-1745](mathematics/fixed-map/native-complete-relative-phase-independence.md) | Complete relative projective phase nonrelation to each combined Galois/half-character alternative | proved |
 | [BGS-TRACE-1744](mathematics/fixed-map/native-same-profile-rigidity.md) | Arbitrary same signed charge-profile inverse spectral rigidity | proved |
 | [BGS-TRACE-1743](mathematics/fixed-map/native-full-symmetric-wall.md) | Full symmetric native secular monodromy from an isolated 41-adic actual wall | proved |
@@ -140,10 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1731](mathematics/fixed-map/critical-window-effective-channel.md) | Exact noncommuting homogenized critical effective full conditional channel | proved |
 | [BGS-TRACE-1730](mathematics/fixed-map/growing-genus-polynomial-resolvent.md) | Actual same-deck growing-degree weak-kick moments and polynomial-clock relative growing-genus Weingarten transfer | proved |
 | [BGS-TRACE-1722](mathematics/fixed-map/sharp-weak-haar-threshold.md) | Sharp necessary and sufficient conditional Haar-2 Heisenberg threshold and weak/strong norm separation | proved |
-| [BGS-TRACE-1721](mathematics/fixed-map/triangular-weak-haar-corridor.md) | Diffusive-length triangular four-leg observability and dimension-free whole-deck Haar-2 decay | proved |
-| [BGS-TRACE-1720](mathematics/fixed-map/F10_weak_uniform_and_finite42_44.md) | Uniform complete Haar-2 at fixed small dimensionless kick on all odd moduli; finite literal n42–44 | proved |
-| [BGS-TRACE-1713](mathematics/fixed-map/recovery-gibbs-ready.md) | One common full circular Gibbs Laplace witness on the first 33 native levels | proved |
-| [BGS-TRACE-1712](mathematics/fixed-map/F8_haar2_finite34_41.md) | Complete literal conditional Haar-2 at every compatible deck for tower levels 34–41 | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

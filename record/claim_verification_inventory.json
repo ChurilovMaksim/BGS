@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "07c480b469267a06187aab697bd893cb17886899",
+  "source_blob_sha": "5c48155447a9e862d5fe5bb152605d49c8427e18",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -53778,6 +53778,154 @@
         "evidence": 1,
         "verifiers": 1,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1750",
+      "title": "Sharp growing balanced-degree homogenized gap via Bell monogamy and self-contained Casimir",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "All native balanced degree r with specified range; weighted exact Bell projector overlaps and full Weyl Casimir floor, homogenized complement gap at least lambda_*−Cr²N^-1/6 and exact upper from traceless one-slot lane. Self-contained lexical-weight proof of Casimir floor in companion. Critical r=o(N^1/16) profile and weak Heisenberg Haar if X=N beta²→∞, Xr²=o(N^1/8); not relative entry/strong claim alone.",
+      "evidence": [
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_growing_degree_gap.py",
+        "computations/verification/verify_neumann_growing_degree_gap_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GrowingDegreeGapArithmetic.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1751",
+      "title": "Exponentially accurate complete raw growing-degree Haar and relative growing-genus at native Heisenberg clock",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual every-compatible-deck raw balanced moment at m comparable to N, X=N beta²→∞, Xr⁴=o(N^1/4), operator distance ≤C exp(-c beta²(m−1)), strong unnormalized trace ≤N^{2r} times rate. With (r+G)logN=o(X) relative growing genus Weingarten tail/entry transfer in triangular weak physical kick, including polynomial r,G; not fixed physical tau or pin.",
+      "evidence": [
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_heisenberg_strong_genus.py",
+        "computations/verification/verify_neumann_adaptive_genus_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HeisenbergStrongGrowingGenusFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1752",
+      "title": "Positive adjacent-genus Haar recurrence and individual growing genus relative recovery",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Nissim v2 first-excess positive transfer K gives adjacent p_{g+1}≤C r³ p_g; p_G>0 for r≥2. After subtracting exact lower orders, relative recovery of the individual growing genus-G coefficient with error x/(1−x)+epsilon N^{2r−1+2G}→0 in strong Heisenberg corridor. General positive-operator Lean kernel conditional on exact graph factorization.",
+      "evidence": [
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_adjacent_genus.py",
+        "computations/verification/verify_neumann_adaptive_genus_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AdjacentGenusPositiveOperator.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1753",
+      "title": "Adaptive kinetic block enlarges actual strong Heisenberg Haar and growing-genus window",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Adaptive arc length L between H=sqrt(N)max(r⁴,r²(1+n)²) and U=N/(Xr⁴) valid if X→∞, Xr⁸=o(sqrt N), Xr⁶(1+n)²=o(sqrt N). Same exponential raw strong Haar and individual growing genus when (r+G)logN=o(X); r,G polynomial N^gamma for gamma<1/18 admissible. Still no pin/fixed physical asymptotic.",
+      "evidence": [
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_adaptive_genus_independent.py",
+        "computations/verification/verify_neumann_heisenberg_strong_genus.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HeisenbergStrongGrowingGenusFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",

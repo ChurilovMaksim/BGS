@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Growing genus recovery:** strong complete conditional moment and individual growing genus coefficient convergence now hold at actual Heisenberg clocks for a specified triangular weak-kick growth window, even r,G of simultaneous polynomial order below exponent 1/18 in the adaptive corridor. Pinned fixed physical BGS remains open.
+
+
 **Algebraic update:** native secular monodromy is S_N over the joint kick torus in the registered certificate range, and exact projective independence is stronger than common-root rigidity. Effective microscopic spacing and pinned statistics at Heisenberg clocks remain open.
 
 
