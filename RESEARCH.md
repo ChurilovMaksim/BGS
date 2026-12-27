@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Native superlinear winding and same-vector tight-frame separation:** TRACE1854 gives a sharp all-phase logarithmic one-body and pure-product scale on a superlinear native loop library, via positive mesoscopic cells and exactly disjoint physical colors in all fixed degrees. The same vectors are strongly moved by a larger genuine near-one-design. The sharp matching lower is on individual products, not arbitrary superpositions.
+
+
 **Sharp all-phase orbit-packed native product quasimodes:** TRACE1853 constructs almost N^k-dimensional physically localized product-basis spaces at all prescribed phases for subcritical genuine winding libraries. A separate companion matches the logarithmic upper with the prior TRACE1811 lower on individual Haar-complementary products. No uniform lower on arbitrary entangled superpositions or hard eigenvalue count follows.
 
 

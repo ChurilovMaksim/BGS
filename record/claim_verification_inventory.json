@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "01f32590bb12edccc43889c27a9f1806a61904a3",
+  "source_blob_sha": "38aee963decf4f7bc8c5efaa7a490ee7f1065884",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -65373,6 +65373,45 @@
       ],
       "formalization": [
         "formalization/Bgs/OrbitPackedProductQuasimodesFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1854",
+      "title": "Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For any fixed winding exponent below 1+epsilon_0 from TRACE1313, each prescribed phase has polynomially many native mixed-cell directions with whole-space temporal residual O(1/log N), polynomial winding defect, and true degree-two broad hard transfer. Every fixed balanced degree has a product-basis space of mutually disjoint traceless physical colors, with the prior logarithmic lower only on individual products. The same spaces have mean squared winding defect at least 2-o(1) for the actual larger near-one-design library. No general two-copy or entangled lower, algebraic resonances, flat unitary factors or unmonitored form factor.",
+      "evidence": [
+        "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/README.md",
+        "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/superlinear_mesoscopic_verification.md",
+        "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/audit_superlinear_winding_mesoscopic_all_phase_sieve.md",
+        "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/audit_product_scale_and_disjoint_physical_colors.md",
+        "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/audit_superlinear_sieve_and_product_sector.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_superlinear_mesoscopic_sieve.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SuperlinearMesoscopicSieveFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 5,

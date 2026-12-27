@@ -1,5 +1,11 @@
 # Claim ledger
 
+## 27 December 2026: native superlinear winding and same-vector tight-frame separation
+
+- **BGS-TRACE-1854 (proved within scope):** [Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation](../mathematics/fixed-map/native_superlinear_winding_mesoscopic_all_phase_sieve.md). For any fixed winding exponent below 1+epsilon_0 from TRACE1313, each prescribed phase has polynomially many native mixed-cell directions with whole-space temporal residual O(1/log N), polynomial winding defect, and true degree-two broad hard transfer. Every fixed balanced degree has a product-basis space of mutually disjoint traceless physical colors, with the prior logarithmic lower only on individual products. The same spaces have mean squared winding defect at least 2-o(1) for the actual larger near-one-design library. No general two-copy or entangled lower, algebraic resonances, flat unitary factors or unmonitored form factor.
+
+[Scoped reviews and finite formal kernels](../evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/README.md). BGS-TRACE-005 and BGS-BGS-001 remain OPEN.
+
 ## 27 December 2026: sharp all-phase orbit-packed native product quasimodes
 
 - **BGS-TRACE-1853 (proved within scope):** [Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity](../mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md). For fixed k, every phase, epsilon>0 and winding exponent alpha below b_tau minus one half, an at least N^(k-epsilon)-dimensional Haar-complementary space has a basis of k traceless products, whole-space temporal residual O(1/log N), and polynomially small uniform winding defect. The sharp matching lower at each phase is known on individual products, not arbitrary superpositions. True broad-aperture transfer only for k=2, with no eigenvalue count, flat or unitary factors, unrestricted two-copy lower or unmonitored law.

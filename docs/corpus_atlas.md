@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2077 maintained proof notes; 10 topic views; 1771 core claim IDs.**
+**2079 maintained proof notes; 10 topic views; 1772 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1698 |
+| proved | 1699 |
 | refuted | 1 |
 | verification-pending | 6 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1875 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1877 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -937,6 +937,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Sparse-mask norm control and a near-actual eigenphase cluster obstruction](../mathematics/fixed-map/native_structural_gap_near_actual_simple_cluster_obstruction.md) | `BGS-TRACE-1416` (proved) |
 | [Literal subcoherent Weyl annular escape by a deterministic symbol–Koopman bridge](../mathematics/fixed-map/native_subcoherent_symbol_koopman_annular_bridge.md) | `BGS-TRACE-1105` (proved) |
 | [Superlinear native holonomy centrality and necessity of a supermacro one-design library](../mathematics/fixed-map/native_superlinear_holonomy_centrality_and_frame_scale.md) | `BGS-TRACE-1313` (proved) |
+| [Actual superlinear winding libraries: sharp all-phase logarithmic one-body gap and polynomial product capacity](../mathematics/fixed-map/native_superlinear_winding_mesoscopic_all_phase_sieve.md) | `BGS-TRACE-1854` (proved) |
 | [Native swapped-energy bracket separation and uniform two-step diagonal-phase trace cancellation](../mathematics/fixed-map/native_swapped_bracket_separation_uniform_two_step_phase_trace_and_inverse_radius.md) | `BGS-TRACE-1428` (proved) |
 | [Flattened anisotropic vector memory recurrence at inverse-log density for fixed even trace moments](../mathematics/fixed-map/native_tensor_flattened_inverse_log_all_fixed_lag_recurrence.md) | `BGS-TRACE-1470` (proved) |
 | [Tensor higher-moment extension of every-fixed-lag signed arithmetic recurrence deletion](../mathematics/fixed-map/native_tensor_higher_moment_all_fixed_lag_signed_deletion.md) | `BGS-TRACE-1205` (proved) |
@@ -1865,6 +1866,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Shared return orders and time ordering at the literal kick](../mathematics/fixed-map/shared_return_orders_20261130.md) | Consult proof and full ledger |
 | [Sharp uniform Heisenberg threshold, coherent critical law, and a separation of two matrix norms](../mathematics/fixed-map/sharp-weak-haar-threshold.md) | `BGS-TRACE-1722` (proved) |
 | [A sharp universal finite-fiber threshold for consecutive equal-weight spectral intensities](../mathematics/fixed-map/sharp_finite_form_factor_recovery.md) | `BGS-TRACE-381` (proved) |
+| [Sharp product-sector rate and certified disjoint physical cells in every fixed degree](../mathematics/fixed-map/sharp_product_sector_orthogonal_physical_cells.md) | Consult proof and full ledger |
 | [A period-sensitive Fejér obstruction to the one-spacing void law](../mathematics/fixed-map/short_return_fejer_envelope_20261129.md) | Consult proof and full ledger |
 | [Which number fields admit logarithmic worst-case loss?](../mathematics/fixed-map/signature_refinement.md) | Consult proof and full ledger |
 | [Signed block bounds and exact deck phase information](../mathematics/fixed-map/signed_deck_phase_information_20261129.md) | Consult proof and full ledger |

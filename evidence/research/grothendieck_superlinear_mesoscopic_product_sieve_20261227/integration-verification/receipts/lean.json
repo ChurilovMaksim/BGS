@@ -1,0 +1,27 @@
+{
+  "checked_commit": "9600d0c323a8890540f3c47a1acf5759392defc5",
+  "checked_tree": "ab8e2a27389628cda60104dd256bd3da8d0e70dd",
+  "engine": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Compiles the exact canonical bundled Lean/Std modules independently, ensures #print axioms for every declared theorem and no sorryAx; not a full Lake project build.",
+  "modules": [
+    {
+      "module": "SuperlinearMesoscopicSieveFinite",
+      "canonical_sha256": "3b596ee1d5a34ae752e49e017dd2fbbe67c2fa7616e6c657c7e39f2a858422a6",
+      "theorems": [
+        "disjoint_block_product",
+        "trace_correct_in_block",
+        "half_threshold_budget",
+        "choi_overlap_floor",
+        "tail_mass",
+        "two_anchors_max",
+        "library_exponent_saving",
+        "physical_exponent_saving"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "5881868cbef86b012b756fe5046f1ca822bac6931426689e5d914801cf634fbe",
+      "checked": true
+    }
+  ],
+  "passed_modules": 1,
+  "total_theorems": 8
+}
