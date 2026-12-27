@@ -741,3 +741,19 @@ stochastic path, or microscopic-limit theorems. The existing FORMAL-001
 counts in its original receipt are historical; see the
 [current scoped review](../record/audits/legacy_batch2_20261227/formalization_scope.md).
 Exact-head CI compilation is required for the new finite declarations.
+
+### Third independent historical audit (27 December 2026)
+
+Additional finite constituents:
+[Fm013Constants](Bgs/Fm013Constants.lean),
+[FlowFiniteAudit](Bgs/FlowFiniteAudit.lean),
+[Flow009012Elementary](Bgs/Flow009012Elementary.lean),
+[FlowTransportFiniteAudit](Bgs/FlowTransportFiniteAudit.lean),
+[Flow017021Elementary](Bgs/Flow017021Elementary.lean) and
+[TraceFiniteAudit](Bgs/TraceFiniteAudit.lean).
+They cover specific finite Gaussian, chart, variance, exponent, action
+and arithmetic inequalities, not the corresponding full asymptotic,
+probabilistic or analytic transfer theorem. See the
+[claim-specific audit record](../record/audits/legacy_batch3_20261227/review_receipt.json).
+Five foundational open statements were reviewed only for scope and
+remain open with no new certificate link.

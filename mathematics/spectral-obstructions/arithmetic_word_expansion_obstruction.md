@@ -1,7 +1,7 @@
 # Arithmetic word coherence despite uniform auxiliary quantum expansion
 
 **Claim ID: BGS-TRACE-013. Status: PROJECT PROOF + EXTERNAL-THEOREM + AUTHOR CHECK.**
-4 October 2026. The fixed map and its odd parity sectors below are counterexamples
+4 October 2026. The fixed map and its odd-dimensional even-parity sectors below are counterexamples
  to auxiliary mixing criteria, not the prescribed frozen map. The uniform gap
 uses Bourgain--Gamburd; frame potentials and Clifford designs are prior mathematics.
 No world-first priority, independent referee acceptance or BGS solution is asserted.

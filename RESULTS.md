@@ -17,7 +17,7 @@ This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one
 | refuted | 1 | Shown false as stated |
 | **total** | **1589** | |
 
-547 non-open claims link Lean 4 files, out of 511 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
+562 non-open claims link Lean 4 files, out of 517 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
 
 ## Headline results
 
@@ -264,7 +264,7 @@ The earliest corpus: arithmetic and dynamical side programmes that fix the vocab
 | `BGS-FM-010` | **proved** | Every power trace is nonzero; scalar returns classified | yes | [frozen_arithmetic_trace_rigidity.md](mathematics/fixed-map/frozen_arithmetic_trace_rigidity.md) |
 | `BGS-FM-021` | **proved** | Position-chain mixing and cyclic ramp for the actual map | — | [position_chain_mixing.md](mathematics/fixed-map/position_chain_mixing.md) |
 | `BGS-TRACE-017` | **proved** | Fixed-order WKB reduction of the factorial trace hierarchy | — | [factorial_wkb_reduction.md](mathematics/fixed-map/factorial_wkb_reduction.md) |
-| `BGS-TRACE-010` | **proved** | Absolute all-order comparison against CUE is impossible (obstruction) | — | [signed_heisenberg_comparison.md](mathematics/trace-bridge/signed_heisenberg_comparison.md) |
+| `BGS-TRACE-010` | **proved** | Absolute all-order comparison against CUE is impossible (obstruction) | yes | [signed_heisenberg_comparison.md](mathematics/trace-bridge/signed_heisenberg_comparison.md) |
 | `BGS-FLOW-014` | **proved** | Circular Dyson relaxation and original-chain Sine2 from the actual start | — | [circular_dyson_actual_start.md](mathematics/fixed-map/circular_dyson_actual_start.md) |
 
 ### Phase III (8–19 October 2026): phase channels, clocks, collisions, obstructions
