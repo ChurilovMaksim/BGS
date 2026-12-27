@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1732 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1814.**
-Доказано в заявленном объёме: 1659; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
+**1739 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1821.**
+Доказано в заявленном объёме: 1666; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1821](mathematics/fixed-map/gibbs-integral-affine-factor-conditional-regularity-revised.md) | Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances | proved |
+| [BGS-TRACE-1820](mathematics/fixed-map/native-hard-monitor-logarithmic-pressure-rank-law.md) | Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks | proved |
+| [BGS-TRACE-1819](mathematics/fixed-map/native-gibbs-homoclinic-conditional-frostman.md) | Uniform two-sided near-volume conditional ball bounds via homoclinic Gibbs translations and untrimmed native near-cubic coherent covariance | proved |
+| [BGS-TRACE-1818](mathematics/fixed-map/native-haar-sum-graph-near-cubic-monitor-singular-rank.md) | Actual near-cubic and exact cubic logarithmic complementary monitored singular-rank bounds from invariant SUM-graph packet covariance | proved |
+| [BGS-TRACE-1817](mathematics/fixed-map/native-logarithmic-nonpair-packet-filter-high-rank-quasimodes-final.md) | Actual logarithmic nonpair broad quasimodes and high-dimensional near-lossless singular sector with polynomial winding and Schmidt spread | proved |
+| [BGS-TRACE-1816](mathematics/fixed-map/native-nonpair-leaf-line-porosity-obstruction.md) | Actual nonpair equal-holonomy relation fails local stable and unstable line porosity, including specified paired-shift quotients | proved |
+| [BGS-TRACE-1815](mathematics/fixed-map/native-compatible-exact-scalar-deck-symmetry-revised.md) | Exact scalar-compatible deck covariance, actual generic-clock trace-phase equidistribution, angular twirl and charged representation HS comparison at fixed physical strength | proved |
 | [BGS-TRACE-1814](mathematics/fixed-map/native-quantitative-schmidt-delocalization-inverse-power.md) | Actual inverse-power near-mode operator-Schmidt delocalization with explicit growing-rank stability | proved |
 | [BGS-TRACE-1813](mathematics/fixed-map/native-bounded-schmidt-collective-joint-gap.md) | Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stabilization | proved |
 | [BGS-TRACE-1812](mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md) | Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law | proved |
@@ -137,13 +144,6 @@ $$
 | [BGS-TRACE-1808](mathematics/fixed-map/native-unbalanced-harmonic-chosen-gauge-complex-law.md) | Scalar-safe full-cover unequal-slot harmonic compatible channels and chosen matrix gauge raw complex Gaussian trace and fixed-entry laws | proved |
 | [BGS-TRACE-1807](mathematics/fixed-map/native-holonomy-centered-eigenbasis-spreading.md) | Centered actual fixed-winding eigenbasis spreading, sharp inverse participation and coherent distinct-pair exchange suppression | proved |
 | [BGS-TRACE-1806](mathematics/fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md) | Actual broad monitored tensor survivor marginal flatness and conditional reduction of all moving two-copy gaps to zero center | proved |
-| [BGS-TRACE-1805](mathematics/fixed-map/native-harmonic-joint-matrix-entry-cdf.md) | Quantitative joint native compatible matrix-entry rectangle law and fixed-cell projective complex Gaussian convergence | proved |
-| [BGS-TRACE-1804](mathematics/fixed-map/native-even-winding-commutator-anchor-gap.md) | Sharp actual even-winding commutator-anchor gap and two-primitive coercivity on every exact native Floquet eigenspace | proved |
-| [BGS-TRACE-1803](mathematics/fixed-map/native-harmonic-schur-repeated-diagram-companion.md) | Repeated-index Schur transfer, absolute signed diagram control, positive mixed coordinate factorial moments and joint logarithmic tails | proved |
-| [BGS-TRACE-1802](mathematics/fixed-map/native-harmonic-schur-all-permutation-genus.md) | Harmonic Schur convolution gives actual all-permutation relative Heisenberg entries and individual genus recovery below degree exponent 1/6 | proved |
-| [BGS-TRACE-1801](mathematics/fixed-map/native-broad-monitor-exact-logarithmic-leakage.md) | Literal all-offset coherent broad total-label monitored strict logarithmic leakage at every nonzero algebraic strength | proved |
-| [BGS-TRACE-1800](mathematics/fixed-map/native-large-beta-layer-cake-escape.md) | Actual fixed-physical large-strength layer-cake Fourier escape and direct complete conditioned Haar gap transfer | proved |
-| [BGS-TRACE-1799](mathematics/fixed-map/native-second-clock-protected-parity-oscillation.md) | Actual fixed physical second-clock coherent Walsh parity projection and dimension-tower oscillation | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

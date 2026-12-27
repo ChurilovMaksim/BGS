@@ -1,0 +1,67 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": false,
+  "note": "Exact root+Dense primary review and exact root+F independent supercritical lower companion PASS; author finite+Lean guards distinct. Future source freeze only. No high-threshold proposed extension included.",
+  "claims": [
+    {
+      "id": "1820",
+      "proof": "native-hard-monitor-logarithmic-pressure-rank-law.md",
+      "title": "Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks",
+      "dependencies": [
+        "1259",
+        "1286",
+        "1293",
+        "1296",
+        "1307",
+        "1312",
+        "1317",
+        "1603",
+        "1812",
+        "1817",
+        "1818"
+      ],
+      "boundary": "Literal physical tau=10^-80, true ordinary balanced degree-two hard P radius 2048 tau N, E complement fixed permutation Haar, actual A=PQP. D2 exact TRACE1307 pressure; for fixed α*<min(bτ−1/2,logλ/(2logΛ_u)), uniformly integer 0≤h≤α*log_λN, some fixed γ*>0 gives count σ(A^{2h})≥1−N^-γ* of order Θ(N⁴ λ^-hD2). Lower via all-four independent physical area conditioned middle nonlinear total radius fixed×λ^-h, exact covariance I/(p_h N⁴), actual TRACE1312 arbitrary-order moving capped signed localization, true P projection and covariance spectral loss. Upper for any fixed threshold exponent γ>0 and any α1<bτ−1/2 via exact cumulative monitor squared loss, shift by Q^h preserving orthogonality, true TRACE1317 fixed positive nonlinear marker hard cutoff and transported subcritical Fourier op estimate, signed no-wrap geometry and TRACE1307 aperture trace. No phase/holonomy or flat marginal assumption on counted unrestricted singular vectors; no cubic upper at short c logN, no supercritical upper or eigenvalue/longer-time/pinned BGS law. Separate simple TRACE1259 radial lower explained. Actual fixed margins only. Separate approved companion extends only lower bound to β=.5+1e−160 via actual collision-conditioned signed graph Lyapunov good prefixes, trim positive area mass and genuine rounded-packet propagation; no upper extrapolation.",
+      "evidence": [
+        "audit-native-hard-monitor-logarithmic-pressure-rank-law-neumann.md",
+        "audit-native-hard-monitor-logarithmic-pressure-rank-law-dense.md",
+        "audit-native-hard-monitor-supercritical-collision-pressure-lower-alt.md",
+        "audit-native-hard-monitor-supercritical-collision-pressure-lower-neumann.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-hard-monitor-logarithmic-pressure-rank-replay.py",
+          "dest": "verify_neumann_native_hard_monitor_logarithmic_pressure_rank.py"
+        },
+        {
+          "file": "native-hard-monitor-supercritical-collision-pressure-lower-replay.py",
+          "dest": "verify_neumann_native_hard_monitor_supercritical_collision_pressure_lower.py"
+        }
+      ],
+      "lean": [
+        "NativeHardMonitorPressureRankFinite",
+        "NativeSupercriticalMonitorLowerFinite"
+      ],
+      "companions": [
+        {
+          "file": "native-hard-monitor-supercritical-collision-pressure-lower.md",
+          "dest": "native-hard-monitor-supercritical-collision-pressure-lower.md",
+          "scope": "Separate exact supercritical **lower only** extension: literal β=.5+1e−160, all integer h≤βlog_λN, true near-unit complementary singular rank≥c N⁴ λ^-hD2. Relative graph Lyapunov mean signed gaps >5e−159, good prefixes within collision window n_h=h+n0, trim only physical area tuples mass≥p_h/2. Transfer signed cumulative bounds to rounded centers, actual TRACE1312 arbitrary-order packet, same exact positive covariance rank. No matching upper, phase/winding, longer clock or pin."
+        }
+      ],
+      "external_dependencies": []
+    }
+  ],
+  "sha256": {
+    "native-hard-monitor-logarithmic-pressure-rank-law.md": "ffd6793f908125a7142b16b673dfab8d58760f0b97acb11e266f64f455fe2faf",
+    "audit-native-hard-monitor-logarithmic-pressure-rank-law-neumann.md": "2d8ea21c25888f22f0aee29c754d0156cb6a96b6f738bf608b1e5ca61943e7b2",
+    "audit-native-hard-monitor-logarithmic-pressure-rank-law-dense.md": "410985f812af81431b3a3ee659473e74b6aa57b44b8c5b6899c02cb74c946baa",
+    "native-hard-monitor-logarithmic-pressure-rank-replay.py": "55a103656734efd29d41696e8499a492d26a9606ffc8f548cd5b9da80c635c29",
+    "NativeHardMonitorPressureRankFinite.lean": "f53362febc78baa488f142d8bb87a2dc83220504598ad268c2c7c5b81562b8d8",
+    "native-hard-monitor-supercritical-collision-pressure-lower.md": "50d9aa447674db4f74c10984d79eca43c036966f4250349f71aa58c05a67ebf7",
+    "audit-native-hard-monitor-supercritical-collision-pressure-lower-alt.md": "2c0f00ae8315c87b538b0400add53488ec9d1dd4fb147689b5c0fd65215c8581",
+    "audit-native-hard-monitor-supercritical-collision-pressure-lower-neumann.md": "05b43d28c473772fede1e9f9ea63ff0016048af39921f6bebc2374e091b1fa74",
+    "native-hard-monitor-supercritical-collision-pressure-lower-replay.py": "9bd80c11fe5b67f5bf41b645174ffc112056ef6c10064c3b8136402cd619fcd2",
+    "NativeSupercriticalMonitorLowerFinite.lean": "6445169feac5259ff4e37845d0413bd46c307c823ca38a45d453fb1ace333265"
+  }
+}

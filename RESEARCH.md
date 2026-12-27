@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Fixed-strength scalar symmetries, logarithmic monitor rank and conditional Gibbs regularity:** TRACE-1815, TRACE-1816, TRACE-1817, TRACE-1818, TRACE-1819, TRACE-1820, TRACE-1821 establish compatible scalar symmetries, actual logarithmic diffuse quasimodes and near-unit singular-rank law, and uniform conditional Gibbs regularity. No unconditional higher-copy Heisenberg Haar or pinned scalar asymptotic.
+
+
 **Fixed-strength quantum constraints and realizations:** TRACE-1809, TRACE-1810, TRACE-1811, TRACE-1812, TRACE-1813, TRACE-1814 strengthen exact and conditional tensor constraints, construct actual qualitative nonpair near-charge realizations, and quantify selected Schmidt/pair-clock obstructions. No unconditional higher-copy Heisenberg Haar or pinned scalar asymptotic.
 
 
