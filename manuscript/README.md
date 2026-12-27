@@ -11,7 +11,7 @@ Two editions serve different purposes:
 
 **2050 pages**; verified typesetting build on 2026-12-27 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
 
-SHA-256: `4d971be23f9df6c25ac33541147ed64714c3281b0744dd19cef9e844ca0c55a7`.
+SHA-256: `858b06c2736ef2ded364ba27e070480f63232177adcc5622fa481fb2f9252350`.
 
 The recorded TeX input hashes match the checked-in source.
 
