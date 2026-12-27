@@ -1,0 +1,31 @@
+=== python3 computations/maintenance/sync_return_sections.py --check ===
+SKIP hand-edited chapters (TeX is source of truth): manuscript/unified_sections/return_gas.tex, manuscript/unified_sections/return_position.tex, manuscript/unified_sections/return_periodic.tex, manuscript/unified_sections/return_phase.tex, manuscript/unified_sections/return_general.tex, manuscript/unified_sections/return_obstruction.tex
+=== python3 computations/maintenance/sync_finite_orbit_section.py --check ===
+SKIP finite-orbit source synchronization: TARGET hand-edited since Pass 1; TeX is source of truth
+=== python3 computations/maintenance/sync_fixed_map_section.py --check ===
+SKIP fixed-map source synchronization: TARGET hand-edited since Pass 1/2; TeX is source of truth
+=== python3 computations/maintenance/render_manuscript_scope.py --check ===
+manuscript-scope: OK (1726 claims)
+=== python3 computations/maintenance/render_appendix_a.py --check ===
+appendix-a: OK
+=== python3 computations/maintenance/audit_manuscript_references.py --check --strict-labels ===
+{
+  "root": "manuscript/BGS_unified.tex",
+  "input_files": 125,
+  "visited_files": 126,
+  "cited_keys": 81,
+  "bibliography_keys": 110,
+  "labels": 3120,
+  "references": 1748,
+  "unresolved_labels": [],
+  "duplicate_labels": [],
+  "errors": []
+}
+=== python3 -m unittest discover -s computations/maintenance/tests -p test_manuscript_scope_date.py -v ===
+test_snapshot_date_is_explicit_and_deterministic (test_manuscript_scope_date.ManuscriptScopeDate.test_snapshot_date_is_explicit_and_deterministic) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+RESULT 7 / 7 PASS

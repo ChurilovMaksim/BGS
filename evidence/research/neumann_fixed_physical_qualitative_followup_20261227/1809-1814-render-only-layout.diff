@@ -1,0 +1,186 @@
+diff --git a/manuscript/appendix_a_claim_index.tex b/manuscript/appendix_a_claim_index.tex
+index 8bd9c0c3..c8a9b2b5 100644
+--- a/manuscript/appendix_a_claim_index.tex
++++ b/manuscript/appendix_a_claim_index.tex
+@@ -1779,6 +1779,6 @@ Claim ID & State & Manuscript locators (TeX stem and line) \\
+ \hyperlink{bgs-scope-BGS-TRACE-1811}{\texttt{BGS-TRACE-1811}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L95764}{\nolinkurl{fixed_map_frontier}:95764} \\
+ \hyperlink{bgs-scope-BGS-TRACE-1812}{\texttt{BGS-TRACE-1812}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L95865}{\nolinkurl{fixed_map_frontier}:95865}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L96053}{\nolinkurl{fixed_map_frontier}:96053}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L96183}{\nolinkurl{fixed_map_frontier}:96183} \\
+ \hyperlink{bgs-scope-BGS-TRACE-1813}{\texttt{BGS-TRACE-1813}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L96280}{\nolinkurl{fixed_map_frontier}:96280}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L96395}{\nolinkurl{fixed_map_frontier}:96395}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L96449}{\nolinkurl{fixed_map_frontier}:96449} \\
+-\hyperlink{bgs-scope-BGS-TRACE-1814}{\texttt{BGS-TRACE-1814}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L96550}{\nolinkurl{fixed_map_frontier}:96550}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L96617}{\nolinkurl{fixed_map_frontier}:96617} \\
++\hyperlink{bgs-scope-BGS-TRACE-1814}{\texttt{BGS-TRACE-1814}} & proved & \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L96552}{\nolinkurl{fixed_map_frontier}:96552}; \href{https://github.com/ChurilovMaksim/BGS/blob/main/manuscript/unified_sections/fixed_map_frontier.tex\#L96619}{\nolinkurl{fixed_map_frontier}:96619} \\
+ \end{longtable}
+ \end{center}
+diff --git a/manuscript/unified_sections/fixed_map_frontier.tex b/manuscript/unified_sections/fixed_map_frontier.tex
+index 65b38beb..56897927 100644
+--- a/manuscript/unified_sections/fixed_map_frontier.tex
++++ b/manuscript/unified_sections/fixed_map_frontier.tex
+@@ -95796,7 +95796,7 @@ Covariance also gives B e1=(3,4) phase approximately a and B e2=(2,3) phase appr
+ 
+ All phases unit modulus, so \textbar b\ensuremath{{}^2}\ensuremath{-}1\textbar\ensuremath{\le}C(d+N\^{}-\ensuremath{\kappa}) by their difference, then \textbar a\ensuremath{{}^2}\ensuremath{-}1\textbar{} likewise. Since for any unit phase z, min(\textbar z\ensuremath{-}1\textbar,\textbar z+1\textbar)\ensuremath{\le}\textbar z\ensuremath{{}^2}\ensuremath{-}1\textbar/\ensuremath{\surd}2 (the larger factor is at least sqrt2), choose \ensuremath{\sigma}\_a,\ensuremath{\sigma}\_b\ensuremath{\in}\{\ensuremath{-}1,1\} so a,b are within C(d+N\^{}-\ensuremath{\kappa}) of these signs. Original \ensuremath{\alpha}\_1=a b\^{}-6 is likewise close to \ensuremath{\sigma}\_a, \ensuremath{\alpha}\_2=b close to \ensuremath{\sigma}\_b. This exact finite arithmetic is the reason arbitrary anchor phases do not produce a continuum of near-invariants. If d exceeds a fixed small constant the desired estimate already holds. Otherwise proceed with signs well separated; inverse-power errors eventually negligible.
+ 
+-If both signs +1, the unphased anchor defects on A are at most C(d+N\^{}-\ensuremath{\kappa}), and TRACE1551 directly yields d\ensuremath{\ge}c/log N eventually. If at least one sign is \ensuremath{-}1, use both moduli B\_+=\textbar A\textbar{} and B\_\ensuremath{-}=\textbar A\emph{\textbar. The finite dilation argument (TRACE1613) gives \ensuremath{\sum}\ensuremath{\pm}\textbar\textbar{} \textbar X\^{}\{(\ensuremath{\pm})\}\textbar\ensuremath{-}\textbar Y\^{}\{(\ensuremath{\pm})\}\textbar{} \textbar\textbar\_HS\ensuremath{{}^2}\ensuremath{\le}2\textbar\textbar X\ensuremath{-}Y\textbar\textbar\_HS\ensuremath{{}^2}, where X\^{}\{(+)\}=X, X\^{}\{(\ensuremath{-})\}=X}. Absolute value commutes with unitary conjugation and ignores scalar unit phase. Hence B\_\ensuremath{\pm} have unphased defects for Q,R\_l bounded by \ensuremath{\surd}2 d (independent of original phases). Project off scalar line (commutes all tests) and apply TRACE1551 at phase1:
++If both signs +1, the unphased anchor defects on A are at most C(d+N\^{}-\ensuremath{\kappa}), and TRACE1551 directly yields d\ensuremath{\ge}c/log N eventually. If at least one sign is \ensuremath{-}1, use both moduli B\_+=\textbar A\textbar{} and B\_\ensuremath{-}=\textbar A*\textbar. The finite dilation argument (TRACE1613) gives \ensuremath{\sum}\ensuremath{\pm}\textbar\textbar{} \textbar X\^{}\{(\ensuremath{\pm})\}\textbar\ensuremath{-}\textbar Y\^{}\{(\ensuremath{\pm})\}\textbar{} \textbar\textbar\_HS\ensuremath{{}^2}\ensuremath{\le}2\textbar\textbar X\ensuremath{-}Y\textbar\textbar\_HS\ensuremath{{}^2}, where X\^{}\{(+)\}=X, X\^{}\{(\ensuremath{-})\}=X*. Absolute value commutes with unitary conjugation and ignores scalar unit phase. Hence B\_\ensuremath{\pm} have unphased defects for Q,R\_l bounded by \ensuremath{\surd}2 d (independent of original phases). Project off scalar line (commutes all tests) and apply TRACE1551 at phase1:
+ 
+ \begin{verbatim}
+ ||(I-P_sc)B_+/-||<=C log N * d.
+@@ -95964,7 +95964,7 @@ Conversely, an asymptotically commuting exact unitary sequence on K\_N has every
+ 
+ \subsection{4. Fixed holonomies and exact same-sign marginals}\label{bgs-1812-fixed-holonomies-and-exact-same-sign-marginals}
+ 
+-Apply §3 to the actual nonpair J=nu from (1), with physical coordinates on M. The vector X\_N of d\_N\^{}-1/2 vec V\_N is unit. Its two same-sign reduced densities are exactly V\_N V\_N\emph{/d\_N=I/d\_N and conjugate V\_N} V\_N/d\_N=I/d\_N in respective coordinate bases, so further single-leg reductions are I/N. The first equation (2) is precisely normalized commutator (8).
++Apply §3 to the actual nonpair J=nu from (1), with physical coordinates on M. The vector X\_N of d\_N\^{}-1/2 vec V\_N is unit. Its two same-sign reduced densities are exactly V\_N V\_N*/d\_N=I/d\_N and conjugate V\_N* V\_N/d\_N=I/d\_N in respective coordinate bases, so further single-leg reductions are I/N. The first equation (2) is precisely normalized commutator (8).
+ 
+ For fixed l, TRACE1293 proves W\_l(0) has continuous character principal symbol a\_l(z)=e(l\ensuremath{\cdot}h(z)), in the explicit fixed-l norm comparison to smooth truncations (or actual fixed-l anti-Wick comparison). Therefore the vector expectation of R\_l equals, up to o(1), the Husimi integral of
+ 
+@@ -96089,7 +96089,7 @@ Coherent joining tests of TRACE1812 similarly retain their approximation uniform
+ 
+ \subsection{3. Flattening variance in the two operator-Schmidt groupings}\label{bgs-1812-companion-native-realized-nonpair-polynomial-schmidt-companion-flattening-variance-in-the-two-operator-schmidt-groupings}
+ 
+-Fix either opposite-sign pairing A\textbar C: a selected outgoing physical factor and one selected incoming physical factor on A, with the other outgoing and incoming factor on C. For a normalized vector X=N\^{}-1 vec(V)\ensuremath{\in}(H\_N\ensuremath{\otimes}bar H\_N)\_A\ensuremath{\otimes}(H\_N\ensuremath{\otimes}bar H\_N)\_C, reshape it into its d\ensuremath{\times}d coefficient matrix M (rows A, columns C, using any orthonormal physical coordinate basis). Then \ensuremath{\rho}\_A=MM\emph{, while \ensuremath{\rho}\_C is transpose of M}M in the chosen basis, and \ensuremath{\lambda}\_max of either is \textbar\textbar M\textbar\textbar\_op\ensuremath{{}^2}. For each rank-one summand \textbar v\_t\textgreater\textless w\_t\textbar, let M\_t denote its similarly reshaped normalized vector N\^{}-1 v\_t\ensuremath{\otimes}bar w\_t. Here v\_t and w\_t are unit vectors in H\_N\ensuremath{\otimes}H\_N; relative to the A outgoing and A incoming slots write their N\ensuremath{\times}N flattenings as A\_t and B\_t, respectively, with possible swap of physical factor order for the crossed pairing. Then exactly
++Fix either opposite-sign pairing A\textbar C: a selected outgoing physical factor and one selected incoming physical factor on A, with the other outgoing and incoming factor on C. For a normalized vector X=N\^{}-1 vec(V)\ensuremath{\in}(H\_N\ensuremath{\otimes}bar H\_N)\_A\ensuremath{\otimes}(H\_N\ensuremath{\otimes}bar H\_N)\_C, reshape it into its d\ensuremath{\times}d coefficient matrix M (rows A, columns C, using any orthonormal physical coordinate basis). Then \ensuremath{\rho}\_A=MM*, while \ensuremath{\rho}\_C is transpose of M*M in the chosen basis, and \ensuremath{\lambda}\_max of either is \textbar\textbar M\textbar\textbar\_op\ensuremath{{}^2}. For each rank-one summand \textbar v\_t\textgreater\textless w\_t\textbar, let M\_t denote its similarly reshaped normalized vector N\^{}-1 v\_t\ensuremath{\otimes}bar w\_t. Here v\_t and w\_t are unit vectors in H\_N\ensuremath{\otimes}H\_N; relative to the A outgoing and A incoming slots write their N\ensuremath{\times}N flattenings as A\_t and B\_t, respectively, with possible swap of physical factor order for the crossed pairing. Then exactly
+ 
+ \begin{verbatim}
+ M_t=N^-1 A_ttensoroverline{B_t},
+@@ -96112,7 +96112,7 @@ sum_t M_t* M_t <= N^-2 (sum_t (rho_{v_t}^{C,out})^T)tensorI = N^-1 I_d.  (5)
+ 
+ They require no independence of v\_t,w\_t and no internal product assumption on these basis vectors. Both same-sign marginals and actual route counts matter only through the basis completeness. The argument works identically in the crossed grouping since the one-leg density sum holds on each physical factor.
+ 
+-Let M\_g=\ensuremath{\sum}\_\{t\ensuremath{\in}g\} M\_t. For arbitrary matrices A\_i of a common shape and any vector x, \textbar\textbar\ensuremath{\sum}A\_i* x\textbar\textbar\ensuremath{{}^2} \ensuremath{\le}m \ensuremath{\sum}\textbar\textbar A\_i* x\textbar\textbar\ensuremath{{}^2} by vector Cauchy--Schwarz. Thus in Loewner order M\_g M\_g\emph{\ensuremath{\le}\textbar g\textbar{} \ensuremath{\sum}\_\{t\ensuremath{\in}g\} M\_t M\_t}, and also M\_g* M\_g\ensuremath{\le}\textbar g\textbar{} \ensuremath{\sum} M\_t* M\_t. With \textbar g\textbar\ensuremath{\le}H and (5), both exact matrix-series variances satisfy
++Let M\_g=\ensuremath{\sum}\_\{t\ensuremath{\in}g\} M\_t. For arbitrary matrices A\_i of a common shape and any vector x, \textbar\textbar\ensuremath{\sum}A\_i* x\textbar\textbar\ensuremath{{}^2} \ensuremath{\le}m \ensuremath{\sum}\textbar\textbar A\_i* x\textbar\textbar\ensuremath{{}^2} by vector Cauchy--Schwarz. Thus in Loewner order M\_g M\_g*\ensuremath{\le}\textbar g\textbar{} \ensuremath{\sum}\_\{t\ensuremath{\in}g\} M\_t M\_t*, and also M\_g* M\_g\ensuremath{\le}\textbar g\textbar{} \ensuremath{\sum} M\_t* M\_t. With \textbar g\textbar\ensuremath{\le}H and (5), both exact matrix-series variances satisfy
+ 
+ \begin{verbatim}
+ ||sum_g M_g M_g*|| , ||sum_g M_g* M_g|| <= H/N.            (6)
+@@ -96122,7 +96122,7 @@ The full flattening of the signed V(\ensuremath{\varepsilon}) is exactly M(\ensu
+ 
+ \subsection{4. Direct finite matrix sign selection bound; no new external black box}\label{bgs-1812-companion-native-realized-nonpair-polynomial-schmidt-companion-direct-finite-matrix-sign-selection-bound-no-new-external-black-box}
+ 
+-For completeness prove the standard elementary estimate needed here, using Gaussian integration by parts and Hermitian dilation. Let fixed matrices B\_g be arbitrary complex rectangular with two variance norms \textbar\textbar\ensuremath{\sum} B\_g B\_g\emph{\textbar\textbar,\textbar\textbar\ensuremath{\sum} B\_g}B\_g\textbar\textbar\ensuremath{\le}s\ensuremath{{}^2}. Form Hermitian dilation A\_g={[}{[}0,B\_g{]},{[}B\_g*,0{]}{]}, of dimension D equal sum of row/column dimensions. Then \textbar\textbar\ensuremath{\sum} A\_g\ensuremath{{}^2}\textbar\textbar\ensuremath{\le}s\ensuremath{{}^2} and \textbar\textbar\ensuremath{\sum}\ensuremath{\varepsilon}\_g A\_g\textbar\textbar=\textbar\textbar\ensuremath{\sum}\ensuremath{\varepsilon}\_g B\_g\textbar\textbar. With independent real standard Gaussians \ensuremath{\gamma}\_g, let Z=\ensuremath{\sum} \ensuremath{\gamma}\_g A\_g. For any integer p\ensuremath{\ge}1, Gaussian integration by parts gives
++For completeness prove the standard elementary estimate needed here, using Gaussian integration by parts and Hermitian dilation. Let fixed matrices B\_g be arbitrary complex rectangular with two variance norms \textbar\textbar\ensuremath{\sum} B\_g B\_g*\textbar\textbar,\textbar\textbar\ensuremath{\sum} B\_g*B\_g\textbar\textbar\ensuremath{\le}s\ensuremath{{}^2}. Form Hermitian dilation A\_g={[}{[}0,B\_g{]},{[}B\_g*,0{]}{]}, of dimension D equal sum of row/column dimensions. Then \textbar\textbar\ensuremath{\sum} A\_g\ensuremath{{}^2}\textbar\textbar\ensuremath{\le}s\ensuremath{{}^2} and \textbar\textbar\ensuremath{\sum}\ensuremath{\varepsilon}\_g A\_g\textbar\textbar=\textbar\textbar\ensuremath{\sum}\ensuremath{\varepsilon}\_g B\_g\textbar\textbar. With independent real standard Gaussians \ensuremath{\gamma}\_g, let Z=\ensuremath{\sum} \ensuremath{\gamma}\_g A\_g. For any integer p\ensuremath{\ge}1, Gaussian integration by parts gives
+ 
+ \begin{verbatim}
+ E Tr Z^{2p}=sum_g E gamma_g Tr(A_g Z^{2p-1})
+@@ -96303,7 +96303,7 @@ where \ensuremath{\xi}=\ensuremath{\zeta} for Q and 1 for the anchors, because a
+ ||(I-P)VJ||_op, ||P V(I-P)||_op <= C_K D.                 (3)
+ \end{verbatim}
+ 
+-Indeed their squared HS sums each bounded by g\^{}-2\textbar\textbar{[}B,V{]}\textbar\textbar\_HS\ensuremath{{}^2}. Compression J\emph{VJ is an almost isometry on finite S: for any unit x, \textbar\textbar J}VJ x\textbar\textbar\ensuremath{{}^2}=1\ensuremath{-}\textbar\textbar(I\ensuremath{-}P)VJx\textbar\textbar\ensuremath{{}^2}. Thus singular values in {[}sqrt(1\ensuremath{-}C\_K\ensuremath{{}^2}D\ensuremath{{}^2}),1{]}, and for D sufficiently small polar gives a true unitary V\_S on S within C\_K D\ensuremath{{}^2} of the compression. Together with (3),
++Indeed their squared HS sums each bounded by g\^{}-2\textbar\textbar{[}B,V{]}\textbar\textbar\_HS\ensuremath{{}^2}. Compression J*VJ is an almost isometry on finite S: for any unit x, \textbar\textbar J*VJ x\textbar\textbar\ensuremath{{}^2}=1\ensuremath{-}\textbar\textbar(I\ensuremath{-}P)VJx\textbar\textbar\ensuremath{{}^2}. Thus singular values in {[}sqrt(1\ensuremath{-}C\_K\ensuremath{{}^2}D\ensuremath{{}^2}),1{]}, and for D sufficiently small polar gives a true unitary V\_S on S within C\_K D\ensuremath{{}^2} of the compression. Together with (3),
+ 
+ \begin{verbatim}
+ ||V J-J V_S||_op<= C_K D,                                 (4)
+@@ -96431,7 +96431,7 @@ and fixed anchor defects likewise transform exactly. Parseval for cyclic DFT, TR
+ sum_{t=0}^{p-1}(||Y_t||^2+||Z_t||^2) <= C_K p (log N)^2 eps.       (4)
+ \end{verbatim}
+ 
+-In particular at the initial informative nonzero y, both traceless moduli are at most C\_K log N\ensuremath{\surd}\ensuremath{\varepsilon} (since p\ensuremath{\le}K). By positive scalar Pythagoras and Schatten Hölder as in the actual one-copy even-winding nonzero-torsion proof, both ordinary positive densities F\_0F\_0* and F\_0\emph{F\_0 are within trace norm C\_K log N\ensuremath{\surd}\ensuremath{\varepsilon} of I/N. Choose primitive l=e1 or e2 with \ensuremath{\alpha}=e(l\ensuremath{\cdot}y) and \textbar1\ensuremath{-}\ensuremath{\alpha}\textbar\ensuremath{\ge}c\_K. The exact actual normalized trace bound \textbar Tr W\_l\textbar/N\ensuremath{\ge}b\_*\textgreater0 for both basis loops is TRACE1613(2). From (2) the original phased defect \textbar\textbar W\_l F\_0 W\_l}\ensuremath{-}\ensuremath{\alpha}F\_0\textbar\textbar\ensuremath{\le}C\_K\ensuremath{\surd}\ensuremath{\varepsilon}. Since \textbar\textbar F\_0\textbar\textbar\_HS=1, exact cyclic trace identity
++In particular at the initial informative nonzero y, both traceless moduli are at most C\_K log N\ensuremath{\surd}\ensuremath{\varepsilon} (since p\ensuremath{\le}K). By positive scalar Pythagoras and Schatten Hölder as in the actual one-copy even-winding nonzero-torsion proof, both ordinary positive densities F\_0F\_0* and F\_0*F\_0 are within trace norm C\_K log N\ensuremath{\surd}\ensuremath{\varepsilon} of I/N. Choose primitive l=e1 or e2 with \ensuremath{\alpha}=e(l\ensuremath{\cdot}y) and \textbar1\ensuremath{-}\ensuremath{\alpha}\textbar\ensuremath{\ge}c\_K. The exact actual normalized trace bound \textbar Tr W\_l\textbar/N\ensuremath{\ge}b\_*\textgreater0 for both basis loops is TRACE1613(2). From (2) the original phased defect \textbar\textbar W\_l F\_0 W\_l*\ensuremath{-}\ensuremath{\alpha}F\_0\textbar\textbar\ensuremath{\le}C\_K\ensuremath{\surd}\ensuremath{\varepsilon}. Since \textbar\textbar F\_0\textbar\textbar\_HS=1, exact cyclic trace identity
+ 
+ \begin{verbatim}
+ |Tr(W_l F_0F_0*)-alpha Tr(W_l F_0*F_0)|<=C_Ksqrteps.
+@@ -96466,7 +96466,7 @@ In fact it suffices to have a single factor with reduced density rank\ensuremath
+ 
+ \subsection{2. Quadratic compressed homomorphism errors}\label{bgs-1813-companion-native-bounded-schmidt-sharp-logarithmic-companion-quadratic-compressed-homomorphism-errors}
+ 
+-Let dimension d\ensuremath{\in}{[}1,D{]}, isometric inclusion J:S\ensuremath{\to}K\^{}0, P=JJ\emph{, and \ensuremath{\eta} the left side in (1). For a unitary U, define forward leakage a\_U=\textbar\textbar(I\ensuremath{-}P)UJ\textbar\textbar{} and backward leakage b\_U=\textbar\textbar(I\ensuremath{-}P)U}J\textbar\textbar. Since T\_U=J\emph{UJ is a square d\ensuremath{\times}d compression, singular values of T\_U}T\_U and T\_U T\_U* coincide, so a\_U=b\_U exactly (squared norms are norms of I\ensuremath{-}T\_U\emph{T\_U and I\ensuremath{-}T\_U T\_U} respectively). For any two physical unitaries U,V,
++Let dimension d\ensuremath{\in}{[}1,D{]}, isometric inclusion J:S\ensuremath{\to}K\^{}0, P=JJ*, and \ensuremath{\eta} the left side in (1). For a unitary U, define forward leakage a\_U=\textbar\textbar(I\ensuremath{-}P)UJ\textbar\textbar{} and backward leakage b\_U=\textbar\textbar(I\ensuremath{-}P)U*J\textbar\textbar. Since T\_U=J*UJ is a square d\ensuremath{\times}d compression, singular values of T\_U*T\_U and T\_U T\_U* coincide, so a\_U=b\_U exactly (squared norms are norms of I\ensuremath{-}T\_U*T\_U and I\ensuremath{-}T\_U T\_U* respectively). For any two physical unitaries U,V,
+ 
+ T\_\{UV\}\ensuremath{-}T\_U T\_V=J*U(I\ensuremath{-}P)VJ, \textbar\textbar T\_\{UV\}\ensuremath{-}T\_U T\_V\textbar\textbar\ensuremath{\le}b\_U a\_V=a\_U a\_V. (3)
+ 
+@@ -96478,13 +96478,13 @@ To see (4), induct on m and apply (3) for U\_1\ldots U\_\{m\ensuremath{-}1\} aga
+ 
+ The square compression T\_U has singular values in {[}sqrt(1\ensuremath{-}a\_U\ensuremath{{}^2}),1{]}, so its unitary polar \(\widetilde U\) (when a\_U\textless1) satisfies
+ 
+-\textbar\textbar T\_U\ensuremath{-}\widetilde U\textbar\textbar\ensuremath{\le}1\ensuremath{-}sqrt(1\ensuremath{-}a\_U\ensuremath{{}^2})\ensuremath{\le}a\_U\ensuremath{{}^2}, \textbar\textbar UJ\ensuremath{-}J\widetilde U\textbar\textbar\ensuremath{\le}a\_U+a\_U\ensuremath{{}^2}. (5)
++\textbar\textbar T\_U\ensuremath{-}\(\widetilde U\)\textbar\textbar\ensuremath{\le}1\ensuremath{-}sqrt(1\ensuremath{-}a\_U\ensuremath{{}^2})\ensuremath{\le}a\_U\ensuremath{{}^2}, \textbar\textbar UJ\ensuremath{-}J\(\widetilde U\)\textbar\textbar\ensuremath{\le}a\_U+a\_U\ensuremath{{}^2}. (5)
+ 
+ The polar of T\_U* is \(\widetilde U^*\); this follows from uniqueness of the polar unitary for invertible square matrices. Thus for any fixed word, replacing factor compressions by their unitary polars changes the product by \ensuremath{\le}m\ensuremath{\eta}\_0\ensuremath{{}^2}, in addition to the compression error (4). No equality of physical subspace and approximate invariance is assumed.
+ 
+ Use the exact indexed covariance Q R\_l Q\^{}-1=R\_\{Bl\}, B=((3,2),(4,3)), and fixed-loop multiplication/inverse comparisons of TRACE1296/1297. Since e1=l1\ensuremath{-}3Bl2+9l2, e2=l2, the basis physical R\_\{e1\},R\_\{e2\} approximate fixed words in Q\^{}\{\ensuremath{\pm}1\},R\_l1\^{}\{\ensuremath{\pm}1\},R\_l2\^{}\{\ensuremath{\pm}1\} up to C N\^{}-\ensuremath{\kappa}. Accordingly their forward/backward leakages are \ensuremath{\le}C(\ensuremath{\eta}+N\^{}-\ensuremath{\kappa}). Choose a common \ensuremath{\kappa}\textgreater0 for all finitely many words and windings required here, including powers under \textbar j\textbar\ensuremath{\le}D. Define q,u,v as the unitary polars of the \emph{actual} compressions of Q,R\_e1,R\_e2. By (5) their physical intertwining errors are O(\ensuremath{\eta}+N\^{}-\ensuremath{\kappa}). But by (3)--(5) the following compressed \textbf{internal} relations have errors O(\ensuremath{\eta}\ensuremath{{}^2}+N\^{}-\ensuremath{\kappa}):
+ 
+-\textbar\textbar uv\ensuremath{-}vu\textbar\textbar\ensuremath{\le}\ensuremath{\varepsilon}, \textbar\textbar q u q\emph{\ensuremath{-}u\ensuremath{{}^3}v\ensuremath{{}^4}\textbar\textbar\ensuremath{\le}\ensuremath{\varepsilon}, \textbar\textbar q v q}\ensuremath{-}u\ensuremath{{}^2}v\ensuremath{{}^3}\textbar\textbar\ensuremath{\le}\ensuremath{\varepsilon}, \ensuremath{\varepsilon}=C\_D(\ensuremath{\eta}\ensuremath{{}^2}+N\^{}-\ensuremath{\kappa}). (6)
++\textbar\textbar uv\ensuremath{-}vu\textbar\textbar\ensuremath{\le}\ensuremath{\varepsilon}, \textbar\textbar q u q*\ensuremath{-}u\ensuremath{{}^3}v\ensuremath{{}^4}\textbar\textbar\ensuremath{\le}\ensuremath{\varepsilon}, \textbar\textbar q v q*\ensuremath{-}u\ensuremath{{}^2}v\ensuremath{{}^3}\textbar\textbar\ensuremath{\le}\ensuremath{\varepsilon}, \ensuremath{\varepsilon}=C\_D(\ensuremath{\eta}\ensuremath{{}^2}+N\^{}-\ensuremath{\kappa}). (6)
+ 
+ Indeed compare the true fixed products of R\_e1,R\_e2, which commute up to O(N\^{}-\ensuremath{\kappa}), and Q R\_ei Q*=R\_\{Be\_i\}\ensuremath{\approx}R\_e1\^{}\{(Be\_i)\_1\}R\_e2\^{}\{(Be\_i)\_2\} in full op norm up to O(N\^{}-\ensuremath{\kappa}). Compressing these native operator errors costs no increase. Each side is a fixed product of physical unitaries of leakage O(\ensuremath{\eta}+N\^{}-\ensuremath{\kappa}), so (4) and all polar corrections cost O((\ensuremath{\eta}+N\^{}-\ensuremath{\kappa})\^{}2), contained in \ensuremath{\varepsilon}. Importantly, do \textbf{not} substitute the merely linear physical intertwining error when comparing internal relations. The improved argument uses exact actual product covariance before compression.
+ 
+@@ -96514,7 +96514,9 @@ If y=0, q' preserves S\_0, k=1, so F\_0 has Floquet unit-phase error and both or
+ 
+ If y\ensuremath{\ne}0, both sequences of positive moduli M\_j=\textbar F\_j\textbar, M'\_j=\textbar F\_j*\textbar{} are \textbf{exactly k-periodic} (scalar \ensuremath{\zeta} disappears) and HS norm one. The TRACE1613 selfadjoint dilation inequality and unitary covariance imply
+ 
+-\textbar\textbar Q M\_j\ensuremath{-}M\_\{j+1\}\textbar\textbar+\textbar\textbar Q M'\_j\ensuremath{-}M'\_\{j+1\}\textbar\textbar\ensuremath{\le}C\_D \ensuremath{\delta}, \textbar\textbar(R\_l\ensuremath{-}I)M\_j\textbar\textbar+\textbar\textbar(R\_l\ensuremath{-}I)M'\_j\textbar\textbar\ensuremath{\le}C\_D(\ensuremath{\delta}+N\^{}-\ensuremath{\kappa}), l=l1,l2. (10)
++\textbar\textbar Q M\_j\ensuremath{-}M\_\{j+1\}\textbar\textbar+\textbar\textbar Q M'\_j\ensuremath{-}M'\_\{j+1\}\textbar\textbar\ensuremath{\le}C\_D \ensuremath{\delta},
++
++\textbar\textbar(R\_l\ensuremath{-}I)M\_j\textbar\textbar+\textbar\textbar(R\_l\ensuremath{-}I)M'\_j\textbar\textbar\ensuremath{\le}C\_D(\ensuremath{\delta}+N\^{}-\ensuremath{\kappa}), l=l1,l2. (10)
+ 
+ Project off the scalar line, preserving every inequality. For each kth root \ensuremath{\lambda} of one, use the periodic Fourier vector \(Y_\lambda=k^{-1}\sum_{j=0}^{k-1}\lambda^{-j}Y_j\) of the traceless first modulus, and analogously for the second. Exact cyclic index shift gives (Q\ensuremath{-}\ensuremath{\lambda})Y\_\ensuremath{\lambda}=k\^{}-1 \ensuremath{\sum}\_j \ensuremath{\lambda}\^{}-j (QY\_j\ensuremath{-}Y\_\{j+1\}), and original unphased anchor residuals are averaged similarly. Apply TRACE1551 to each traceless Fourier vector and invert the finite transform at j=0, obtaining
+ 
+@@ -96522,11 +96524,11 @@ Project off the scalar line, preserving every inequality. For each kth root \ens
+ 
+ By positive scalar Pythagoras and Schatten Hölder (the exact inequalities in §4 of the earlier fdb15 source), this gives
+ 
+-\textbar\textbar F\_0\emph{F\_0\ensuremath{-}I/N\textbar\textbar\_1+\textbar\textbar F\_0F\_0}\ensuremath{-}I/N\textbar\textbar\_1\ensuremath{\le}C\_D logN (\ensuremath{\delta}+N\^{}-\ensuremath{\kappa}). (12)
++\textbar\textbar F\_0*F\_0\ensuremath{-}I/N\textbar\textbar\_1+\textbar\textbar F\_0F\_0*\ensuremath{-}I/N\textbar\textbar\_1\ensuremath{\le}C\_D logN (\ensuremath{\delta}+N\^{}-\ensuremath{\kappa}). (12)
+ 
+ The finite nonzero y in E\_D has a primitive coordinate phase \ensuremath{\alpha}=e(e\_i\ensuremath{\cdot}y) with \textbar \ensuremath{\alpha}\ensuremath{-}1\textbar\ensuremath{\ge}b\_D\textgreater0. The native actual basis normalized trace bound TRACE1613(2) gives \textbar Tr W\_ei\textbar/N\ensuremath{\ge}b\_*\textgreater0. Exact cyclic identity of the two density products and phased residual, as in the earlier audited anchor proof, yields
+ 
+-\textbar Tr(W\_ei F\_0 F\_0\emph{)\ensuremath{-}\ensuremath{\alpha} Tr(W\_ei F\_0} F\_0)\textbar\ensuremath{\le}\ensuremath{\delta}.
++\textbar Tr(W\_ei F\_0 F\_0*)\ensuremath{-}\ensuremath{\alpha} Tr(W\_ei F\_0* F\_0)\textbar\ensuremath{\le}\ensuremath{\delta}.
+ 
+ Insert (12), then \textbar1\ensuremath{-}\ensuremath{\alpha}\textbar{} \textbar Tr W\_ei\textbar/N\ensuremath{\le}\ensuremath{\delta}+C\_D logN (\ensuremath{\delta}+N\^{}-\ensuremath{\kappa}). Thus \ensuremath{\delta}+N\^{}-\ensuremath{\kappa}\ensuremath{\ge}c\_D/logN also for nonzero cycles. From definition (9), \ensuremath{\eta}+N\^{}-\ensuremath{\kappa}/2\ensuremath{\ge}c'\_D/logN, and absorption of inverse powers proves (1). The previously shown TRACE1551 matching upper bound over one-dimensional competitors gives the asserted sharp scale (not a sharp constant).
+ 
+@@ -96549,7 +96551,7 @@ If X is Haar-complementary, its scalar tensor-line projection is zero. For the c
+ 
+ \textbf{Registry:} BGS-TRACE-1814. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
+ 
+-\textbf{Actual fixed physical literal \(\tau\); not a full higher-copy gap.} Strengthen the qualitative divergence of the operator-Schmidt rank of TRACE1302 and the fixed-rank finite-character stability in native-bounded-schmidt-collective-joint-gap.md (SHA \nolinkurl{a50e2a310ef3ca7af417a3e3743676887d4c5ee77efd6f9041c6a7b22e208cc6}) and its periodic-cycle companion. We keep all finite-subspace-size constants explicit up to fixed powers and an exponential in that size. The key sharper cycle modulus trace test is the same true one-copy mechanism as the audited dyadic sublattice theorem, but here the character centers may have any bounded or slowly growing finite periods. No generated full polynomial one-design, dimension-dependent Floquet phase separation, or rate of quantum realization is assumed.
++**Actual fixed physical literal \(\tau\); not a full higher-copy gap.** Strengthen the qualitative divergence of the operator-Schmidt rank of TRACE1302 and the fixed-rank finite-character stability in native-bounded-schmidt-collective-joint-gap.md (SHA \nolinkurl{a50e2a310ef3ca7af417a3e3743676887d4c5ee77efd6f9041c6a7b22e208cc6}) and its periodic-cycle companion. We keep all finite-subspace-size constants explicit up to fixed powers and an exponential in that size. The key sharper cycle modulus trace test is the same true one-copy mechanism as the audited dyadic sublattice theorem, but here the character centers may have any bounded or slowly growing finite periods. No generated full polynomial one-design, dimension-dependent Floquet phase separation, or rate of quantum realization is assumed.
+ 
+ Let \(Q=\operatorname{Ad} U_0\), \(R_l=\operatorname{Ad} W_l(0)\), and let \(K_0\) be the actual traceless one-copy HS Hilbert space. On \(K_0\otimes\mathcal E_N\), where the spectator may have arbitrary finite dimension and arbitrary unitary operators \(V_Q,V_{l_1},V_{l_2}\), consider a unit vector X. Its product joint defect is \[D=\|(Q\otimes V_Q-z)X\|
+        +\sum_{l=l_1,l_2}\|(R_l\otimes V_l-I)X\|,\quad
+@@ -96636,13 +96638,13 @@ This applies without any actual rank cap on \ensuremath{\rho}. For Schmidt rank\
+ 
+ Let J:S\ensuremath{\to}K\^{}0 be inclusion, d=dim S\ensuremath{\le}K. For every physical unitary T, forward/backward leakages coincide by singular values of the square compression. If a\_U,a\_V are forward leakages, then exact compression error
+ 
+-J\emph{UVJ\ensuremath{-}(J}UJ)(J\emph{VJ)=J}U(I\ensuremath{-}P)VJ
++J*UVJ\ensuremath{-}(J*UJ)(J*VJ)=J*U(I\ensuremath{-}P)VJ
+ 
+ has norm\ensuremath{\le}a\_U a\_V. Product leakage \ensuremath{\le}sum of individual leakages, hence a fixed-word compression difference \ensuremath{\le}sum pairwise leakage products. Polar of invertible square compression changes by \ensuremath{\le}a\_U\ensuremath{{}^2} and actual physical intertwiner error \ensuremath{\le}a\_U+a\_U\ensuremath{{}^2}. These are precisely the already proved quadratic formulas (3)--(5) of the sharp-log companion; constants depend only on word lengths, not d.
+ 
+ Use the fixed-word expression for primitive e1 from l1\ensuremath{-}3Bl2+9l2, e2=l2, and fixed native holonomy multiplication/inverse and exact covariances. All words used here and below are fixed: obtain basis R\_ei, compare their commutator and Q-conjugations with the corresponding fixed words for Be\_i, and generate l1=7e1, l2=e2. No B\^{}j growing-period actual holonomy comparison required. Thus choose one absolute \ensuremath{\kappa}\textgreater0 and C such that the unitary polars q,u,v of actual compressions Q,R\_e1,R\_e2 have physical intertwining error \ensuremath{\le}C(\ensuremath{\eta}+N\^{}-\ensuremath{\kappa}), and \textbf{internal} commutator/covariance errors
+ 
+-\textbar\textbar uv\ensuremath{-}vu\textbar\textbar, \textbar\textbar q u q\emph{\ensuremath{-}u\ensuremath{{}^3}v\ensuremath{{}^4}\textbar\textbar, \textbar\textbar q v q}\ensuremath{-}u\ensuremath{{}^2}v\ensuremath{{}^3}\textbar\textbar{} \ensuremath{\le} \ensuremath{\varepsilon}=C(\ensuremath{\eta}\ensuremath{{}^2}+N\^{}-\ensuremath{\kappa}). (3)
++\textbar\textbar uv\ensuremath{-}vu\textbar\textbar, \textbar\textbar q u q*\ensuremath{-}u\ensuremath{{}^3}v\ensuremath{{}^4}\textbar\textbar, \textbar\textbar q v q*\ensuremath{-}u\ensuremath{{}^2}v\ensuremath{{}^3}\textbar\textbar{} \ensuremath{\le} \ensuremath{\varepsilon}=C(\ensuremath{\eta}\ensuremath{{}^2}+N\^{}-\ensuremath{\kappa}). (3)
+ 
+ When \ensuremath{\eta} is not small enough for polar or fixed-word leakage normalization, inequality (1) with inverse-power term already trivial for sufficiently small absolute c.~In (3), native full operator errors compress with no increase, and fixed-product compression and polar errors are quadratic, not linear. This step is uniform in d, with the exact source proof as above.
+ 
+@@ -96672,11 +96674,11 @@ If any smallness condition used above fails, \ensuremath{\delta} exceeds a fixed
+ 
+ Pick an occupied S\_y and a unit eigenvector v for q'\^{}p on S\_y, p the exact period\ensuremath{\le}K, eigenphase \ensuremath{\xi}; F\_j=J q'\^{}j v unit traceless, F\_\{j+p\}=\ensuremath{\xi}F\_j. Exact one-step intertwining gives QF\_j\ensuremath{\approx}F\_\{j+1\} with error \ensuremath{\delta} and primitive phased anchors at y\_j=L\^{}j y, uniformly all j. Generate original anchors by only fixed words, errors O(\ensuremath{\delta}+N\^{}-\ensuremath{\kappa}), absorb in \ensuremath{\delta}. If y=0, p=1 and actual phase-uniform one-copy gap TRACE1551 gives \ensuremath{\delta}\ensuremath{\ge}c/logN (stronger than needed).
+ 
+-For y\ensuremath{\ne}0, both physical matrix moduli sequences M\_j=\textbar F\_j\textbar, M'\_j=\textbar F\_j*\textbar{} are exactly periodic, HS norm one. The actual modulus Lipschitz bound and phase-independence of modulus give one-step temporal residuals Q M\_j\ensuremath{-}M\_\{j+1\} and unphased original-anchor residuals \ensuremath{\le}C \ensuremath{\delta}, similarly for M'. Project off the scalar line (commutes all tests), giving traceless Y\_j,Y'\_j. Normalize periodic DFT Ŷ\_\ensuremath{\omega}=p\^{}-1 \ensuremath{\sum}\_j\ensuremath{\omega}\^{}-j Y\_j, and similarly for Y'. Then (Q\ensuremath{-}\ensuremath{\omega})Ŷ\_\ensuremath{\omega} equals DFT of temporal residual, anchor residuals are DFTs of anchor residuals. Apply squared TRACE1551 to each frequency and sum, cyclic Parseval giving
++For y\ensuremath{\ne}0, both physical matrix moduli sequences M\_j=\textbar F\_j\textbar, M'\_j=\textbar F\_j*\textbar{} are exactly periodic, HS norm one. The actual modulus Lipschitz bound and phase-independence of modulus give one-step temporal residuals Q M\_j\ensuremath{-}M\_\{j+1\} and unphased original-anchor residuals \ensuremath{\le}C \ensuremath{\delta}, similarly for M'. Project off the scalar line (commutes all tests), giving traceless Y\_j,Y'\_j. Normalize periodic DFT \(\widehat Y\)\_\ensuremath{\omega}=p\^{}-1 \ensuremath{\sum}\_j\ensuremath{\omega}\^{}-j Y\_j, and similarly for Y'. Then (Q\ensuremath{-}\ensuremath{\omega})\(\widehat Y\)\_\ensuremath{\omega} equals DFT of temporal residual, anchor residuals are DFTs of anchor residuals. Apply squared TRACE1551 to each frequency and sum, cyclic Parseval giving
+ 
+ p\^{}-1 \ensuremath{\sum}\_j (\textbar\textbar Y\_j\textbar\textbar\ensuremath{{}^2}+\textbar\textbar Y'\_j\textbar\textbar\ensuremath{{}^2}) \ensuremath{\le} C (log N)\ensuremath{{}^2} \ensuremath{\delta}\ensuremath{{}^2} . (6)
+ 
+-This is the crucial average, \textbf{not} a bound at a prescribed j=0 with \ensuremath{\surd}p factor. Choose any date j where the summed squared moduli defect is no greater than this average. Every y\_j on the nonzero orbit is nonzero, denominator\ensuremath{\le}\ensuremath{\lambda}\^{}K, so the chosen date still has some primitive phase \ensuremath{\alpha} with \textbar1\ensuremath{-}\ensuremath{\alpha}\textbar\ensuremath{\ge}c \ensuremath{\lambda}\^{}-K. Positive Pythagoras replaces its two moduli by I/\ensuremath{\surd}N with error O(logN \ensuremath{\delta}); Schatten Hölder then \textbar\textbar F\_j F\_j\emph{\ensuremath{-}I/N\textbar\textbar\_1+\textbar\textbar F\_j}F\_j\ensuremath{-}I/N\textbar\textbar\_1\ensuremath{\le}C logN \ensuremath{\delta}. For W\_ei corresponding to \ensuremath{\alpha}, true primitive phased defect \ensuremath{\le}\ensuremath{\delta}; exact cyclic trace identity as in the two prior sources and actual normalized nonzero primitive trace bound b\_*\textgreater0 yield
++This is the crucial average, \textbf{not} a bound at a prescribed j=0 with \ensuremath{\surd}p factor. Choose any date j where the summed squared moduli defect is no greater than this average. Every y\_j on the nonzero orbit is nonzero, denominator\ensuremath{\le}\ensuremath{\lambda}\^{}K, so the chosen date still has some primitive phase \ensuremath{\alpha} with \textbar1\ensuremath{-}\ensuremath{\alpha}\textbar\ensuremath{\ge}c \ensuremath{\lambda}\^{}-K. Positive Pythagoras replaces its two moduli by I/\ensuremath{\surd}N with error O(logN \ensuremath{\delta}); Schatten Hölder then \textbar\textbar F\_j F\_j*\ensuremath{-}I/N\textbar\textbar\_1+\textbar\textbar F\_j*F\_j\ensuremath{-}I/N\textbar\textbar\_1\ensuremath{\le}C logN \ensuremath{\delta}. For W\_ei corresponding to \ensuremath{\alpha}, true primitive phased defect \ensuremath{\le}\ensuremath{\delta}; exact cyclic trace identity as in the two prior sources and actual normalized nonzero primitive trace bound b\_*\textgreater0 yield
+ 
+ c \ensuremath{\lambda}\^{}-K \ensuremath{\le} \textbar1\ensuremath{-}\ensuremath{\alpha}\textbar{} \textbar Tr W\_ei\textbar/N \ensuremath{\le} C log N \ensuremath{\delta} . (7)
+ 
+diff --git a/record/manuscript_coverage.json b/record/manuscript_coverage.json
+index 84f7dfbb..51d7cdfb 100644
+--- a/record/manuscript_coverage.json
++++ b/record/manuscript_coverage.json
+@@ -70671,11 +70671,11 @@
+       "prose_locators": [
+         {
+           "tex": "unified_sections/fixed_map_frontier.tex",
+-          "line": 96550
++          "line": 96552
+         },
+         {
+           "tex": "unified_sections/fixed_map_frontier.tex",
+-          "line": 96617
++          "line": 96619
+         }
+       ],
+       "primary_source_locators": [],

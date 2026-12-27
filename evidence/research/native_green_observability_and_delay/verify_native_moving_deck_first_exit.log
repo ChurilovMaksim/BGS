@@ -1,0 +1,15 @@
+native isolated rows n,H 1 1
+native isolated rows n,H 32 1
+native isolated rows n,H 47 1
+full first exits n, aperture, maxclock 48 81 3
+native isolated rows n,H 48 3
+full first exits n, aperture, maxclock 49 133973 7
+native isolated rows n,H 49 5
+native isolated rows n,H 50 7
+native isolated rows n,H 53 13
+native isolated rows n,H 60 28
+actual native N=41 derivative (1, 0) norm 0.09297979891330543 error 1.9049983194996463e-11
+actual native N=41 derivative (-1, 0) norm 0.09297979891330543 error 1.854030834122588e-11
+actual native N=41 derivative (0, 1) norm 0.007504675214884562 error 1.2691275255081392e-12
+actual native N=41 derivative (0, -1) norm 0.007504675214884562 error 1.2691278202498744e-12
+toy polynomial moving trace all 49 decks (including dark/nontrivial) 1.4210868755077872e-14

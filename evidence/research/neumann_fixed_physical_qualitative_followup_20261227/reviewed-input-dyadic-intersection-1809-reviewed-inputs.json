@@ -1,0 +1,45 @@
+{
+  "freeze_approved": false,
+  "note": "Exact analytic PASS by arithmetic and deck; finite exact torsion cycles and kernel-only Lean checks PASS; DFT/spectator numerical identities supplementary. Separate future batch only; root selects exact base and freeze.",
+  "claims": [
+    {
+      "id": "1809",
+      "proof": "native-dyadic-sublattice-spectator-clock-intersection.md",
+      "title": "Actual dyadic torsion-cycle phase gaps, spectator uniformity and sharper independent subset-clock intersection pairing",
+      "dependencies": [
+        "1293",
+        "1296",
+        "1297",
+        "1298",
+        "1551",
+        "1613",
+        "1700",
+        "1703",
+        "1804"
+      ],
+      "boundary": "Literal tau, N=41^n, any fixed M=2^s with M tau≤10^-8. Positive sublattice Fejér norm localization to S_M, exact cut images in disjoint destination torsion balls, true Q piece cycle, weighted first exit phased markers, finite cyclic DFT of both positive moduli, primitive nonzero-trace elimination of nonzero dyadic phases. Phase-uniform c_M/log N extends to arbitrary finite spectator unitary by spectral decomposition. Given supplied s fixed local subset-clock approximate eigenconditions with intersection exactly one opposite-sign pair, TRACE1298 extraction + spectator yields scalar distance O(log N*(primitive collective defects + supplied clock defects + N^-β)), no common frame or independent Q_A condition. Degree2 selected pair clock and total clock excludes complementary candidate at c/log. Does not infer a subset clock from arbitrary near-total cluster, no arbitrary growing M or near-total gap/pin law.",
+      "evidence": [
+        "audit-native-dyadic-sublattice-spectator-clock-intersection-arithmetic.md",
+        "audit-native-dyadic-sublattice-spectator-clock-intersection-deck.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-dyadic-sublattice-intersection-replay.py",
+          "dest": "verify_neumann_dyadic_sublattice_intersection.py"
+        }
+      ],
+      "lean": [
+        "NativeDyadicClockIntersectionFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    }
+  ],
+  "sha256": {
+    "native-dyadic-sublattice-spectator-clock-intersection.md": "be61c4c4fd96350af9012b1f6f735e99f046b10092fa83ff6fe4cb9b1218117f",
+    "audit-native-dyadic-sublattice-spectator-clock-intersection-arithmetic.md": "874f8470572e0048bfdb1007a38bc2a457e856e22e030fdf84c9d642bb31b25e",
+    "native-dyadic-sublattice-intersection-replay.py": "ee8f69c84681e0cd8aec7602ad36b62255bc27954c35d1da2c35b2d7dab93e83",
+    "NativeDyadicClockIntersectionFinite.lean": "59cda28d67e0135dc19b1f786d8224931879801571372a82749e73167ada6515",
+    "audit-native-dyadic-sublattice-spectator-clock-intersection-deck.md": "384f71472274eea4573209d0db574f3755a879e08e9872b3e6a063884b747743"
+  }
+}

@@ -595,12 +595,142 @@ import Bgs.LegacyAuditPositivePart
 
 import Bgs.LegacyAuditDyadicGuard
 
+import Bgs.NativeStaticPhaseAveragingFinite
+
+import Bgs.NativeBridgeDppFinite
+
+import Bgs.NativeBridgeDlrVoidFinite
+
+import Bgs.NativeTwoColorLogBudgetFinite
+
+import Bgs.NativeLogEnergyShortBridgePortFinite
+
+import Bgs.RobustAbelDlrPhaseFinite
+
+import Bgs.DlrDensityMixtureFinite
+import Bgs.NativeBridgeAndClockFinite
+import Bgs.CompleteDenseSpinGuard
+import Bgs.CircularDensitySelectionFinite
+import Bgs.CircularGreenPhaseFinite
+import Bgs.GreenHankelCertificate
+import Bgs.NativeGreenSurvivalFinite
+
+import Bgs.MovingApertureExcursionFinite
+
+import Bgs.ShadowTrack
+
+import Bgs.ArbitraryWeylTubeFiniteRoot
+
+import Bgs.F9HaarFiniteArithmetic
+import Bgs.WeightedDiscriminantArcFinite
+import Bgs.FinitePanelGibbsLaplace
+import Bgs.LiteralLongOrbitFinite
+
+import Bgs.TriangularWeakCorridorFinite
+import Bgs.SharpWeakHaarFinite
+
+import Bgs.F10WiderSchurFinite
+
+import Bgs.GrowingGenusFiniteExterior
+import Bgs.CriticalTwoCopyProfileFiniteCore
+
+import Bgs.GrowingCriticalDegreeFinite
+
+import Bgs.HalfCharacterDeckFinite
+import Bgs.OrderedGapWallFinite
+import Bgs.NativeFullSymmetricWallFinite
+
+import Bgs.GrowingDegreeGapArithmetic
+import Bgs.HeisenbergStrongGrowingGenusFinite
+import Bgs.AdjacentGenusPositiveOperator
+
+import Bgs.ArbitraryMaskTwistGaugeFinite
+import Bgs.MarginalEscapeFinite
+import Bgs.NativeEffectiveProfileArithmetic
+import Bgs.NearbySurgeryFinite
+import Bgs.NearbySurgerySpikeFinite
+import Bgs.PinLockingFinite
+import Bgs.ProjectiveCharacterClockFinite
+
+import Bgs.ArbitraryCalendarTubeArithmetic
+import Bgs.ArbitraryWordOptimalWindingFinite
+import Bgs.NativeFixedPhysicalCouplingInverseFinite
+import Bgs.NativeSeparatedOneStepLinearFinite
+import Bgs.PrimeOrbitGibbsTransportFinite
+import Bgs.SpectralPowerComparatorFinite
+import Bgs.ThreeMomentLinearInverseArithmetic
+import Bgs.UnshadowedOddWindingFinite
+
+import Bgs.NativeTwoMomentCubicFinite
+import Bgs.SymbolicPrimeFiniteBudgetArithmetic
+import Bgs.NativeSingletonMetricArithmetic
+import Bgs.ElementaryAbelianDeckCircuitFinite
+
+import Bgs.FirstClockHalfCharacterFinite
+import Bgs.FixedLaplaceCoherentMarksFinite
+import Bgs.GaugeTraceOneSixthFinite
+import Bgs.HarmonicGaugeFinite
+import Bgs.HarmonicShallowEntryFinite
+import Bgs.HeisenbergCollectiveCommutatorFinite
+import Bgs.HeisenbergHarmonicKineticFinite
+import Bgs.HeisenbergRelativeTraceFinite
+import Bgs.SignedGapPoissonFinite
+
+import Bgs.ConditionedCompletePinFinite
+import Bgs.ConditionedMomentEntropyFinite
+import Bgs.FixedPhysicalArithmeticCoverFinite
+import Bgs.HarmonicLaguerreFinite
+import Bgs.HarmonicRelativeCDFFinite
+import Bgs.NativeAllClockWeylEscapeFinite
+import Bgs.NativeJointLateMomentFinite
+import Bgs.NativeJointPFieldFinite
+import Bgs.NativeQHalfResidueFinite
+import Bgs.SecondClockProtectedParityFinite
+
 import Bgs.LegacyDifferenceCover
 
 import Bgs.LegacyAuditRareClockArithmetic
+
+import Bgs.BroadMonitorExactLeakageFinite
+import Bgs.BroadSurvivorMovingFinite
+import Bgs.HarmonicJointEntryCDFFinite
+import Bgs.HarmonicSchurGenusFinite
+import Bgs.HarmonicSchurRepeatedFinite
+import Bgs.NativeEvenWindingGapFinite
+import Bgs.NativeLargeBetaEscapeFinite
+import Bgs.NativePrimitiveCollectiveChargeFinite
+import Bgs.UnbalancedHarmonicFinite
+
+import Bgs.NativeBoundedSchmidtFinite
+import Bgs.NativeDyadicClockIntersectionFinite
+import Bgs.NativePairClockWindowFinite
+import Bgs.NativeProjectiveAnchorFinite
+import Bgs.NativeQuadraticCompressionFinite
+import Bgs.NativeQuadraticShadowSchmidtFinite
+import Bgs.NativeQuantitativeSchmidtFinite
+import Bgs.NativeQuantumNonpairJoiningFinite
+import Bgs.NativeUniformPairWindowFinite
+import Bgs.NonpairPolynomialSchmidtFinite
+
+import Bgs.GibbsIntegralAffineFactorFinite
+import Bgs.NativeChargedCosetFinite
+import Bgs.NativeHardMonitorPressureRankFinite
+import Bgs.NativeHomoclinicConditionalFinite
+import Bgs.NativeHomoclinicNetFinite
+import Bgs.NativeLogarithmicNonpairPacketFilterFinite
+import Bgs.NativeLogarithmicPacketFilterCompanionsFinite
+import Bgs.NativeNonpairLeafPorosityFinite
+import Bgs.NativeScalarDeckSymmetryFinite
+import Bgs.NativeSumGraphMonitorRankFinite
+import Bgs.NativeSupercriticalMonitorLowerFinite
+
 import Bgs.LegacyBispectrumWeightedCharacter
+
 import Bgs.LegacyMarkovFibreCardinality
+
 import Bgs.LegacyHammingDomain
+
 import Bgs.LegacyCriticalSquarefree
 
 import Bgs.LegacyPhysicalMaskArithmetic
+

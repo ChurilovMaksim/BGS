@@ -44,12 +44,28 @@
           ],
           "mapping": "Sine projection kernel is translation invariant and a locally trace-class Hermitian positive contraction. Theorem 7 supplies ergodicity/mixing, not convergence for the deterministic map.",
           "checked_on": "2026-10-06"
+        },
+        {
+          "role": "discrete translation mixing of Sine process for exact phase conditioning",
+          "project_sources": [
+            "mathematics/fixed-map/weak_sine_phase_lattice_palm_aliases.md"
+          ],
+          "mapping": "Sine Fourier projection is translation invariant and falls in the Hermitian locally trace-class convolution class; Theorem 7 gives mixing. The conditioned exact offset theorem and finite Palm alias tests are internal proofs, not a literal fixed-map limit.",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "role": "existence and uniqueness for the positive-contraction locally trace-class kernel",
+          "project_sources": [
+            "mathematics/fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md"
+          ],
+          "mapping": "The finite-mark translation-invariant Fourier multiplier has exactly the positive-contraction and local trace-class hypotheses of Theorem 3. All conditional rigidity and countermodel steps are derived internally; native multiplier-DPP structure is unproved.",
+          "checked_on": "2026-12-26"
         }
       ],
       "historical_contract_sha256": "b64623c64b7731feda6aed90041a57c07e1d0e2f7bc17e16e9e8a420ae3f2f44",
-      "wave": "P2-MATH wave 4",
-      "disposition": "Preserve the sealed contract; admit only the phase-2 topical relocation of the returns note path(s) in this field to mathematics/returns/ (P2-MATH wave 4); no other field, status, or content change.",
-      "review": "archive/MANIFEST-P2MATH4.md"
+      "wave": "P2-MATH wave 4; reviewed 2026-12-26; reviewed 2026-12-26",
+      "disposition": "Preserve the sealed contract; admit only the phase-2 topical relocation of the returns note path(s) in this field to mathematics/returns/ (P2-MATH wave 4); no other field, status, or content change. Reviewed append-only additional use(s) on 2026-12-26, as recorded in record/audits/metadata_cache_refresh_20261226_trace1550/report.md; exact old sealed value and historical hash preserved. Reviewed append-only additional use(s) on 2026-12-26, as recorded in record/audits/metadata_cache_refresh_20261226_trace1553/report.md; exact old sealed value and historical hash preserved.",
+      "review": "archive/MANIFEST-P2MATH4.md; record/audits/metadata_cache_refresh_20261226_trace1550/report.md; record/audits/metadata_cache_refresh_20261226_trace1553/report.md"
     },
     {
       "id": "EXT-CC-2013",
@@ -635,12 +651,17 @@
           "claim": "BGS-FM-029",
           "source": "mathematics/fixed-map/literal_growing_word_window.md",
           "scope": "One-exponent degree/height/conjugate/integrality dictionary in the independently accepted triple-log word-window proof; theorem 1.1 freshly checked from exact v1 primary text by extension reviewer."
+        },
+        {
+          "claim": "BGS-TRACE-1764",
+          "source": "mathematics/fixed-map/native-effective-profile-clock-floor.md",
+          "scope": "Roy v1 Theorem 1.1, printed p.2, applies to the integral Q-independent exponent basis and explicit integer norm of the symmetric native signed-charge/relative-profile certificate; yields only an astronomically small fixed-dimension phase separation and effective extremely late Cesaro cutoff, not microscopic separation, physical Heisenberg transfer or BGS. Independent source/application audit is recorded."
         }
       ],
       "historical_contract_sha256": "872f6cc3e3f1f4af25b586a73d2499f9eedd6f91c4fbdac4d65405758a9f49fa",
-      "wave": "P2-MATH wave 9B",
-      "disposition": "Preserve the sealed contract; admit only the phase-2 topical relocation of the fixed-map note path(s) in this field to mathematics/fixed-map/ (P2-MATH wave 9); no other field, status, or content change.",
-      "review": "archive/MANIFEST-P2MATH9B.md"
+      "wave": "P2-MATH wave 9B; TRACE-1764 follow-on reviewed application",
+      "disposition": "Preserve the sealed contract; admit only the phase-2 topical relocation of the fixed-map note path(s) in this field to mathematics/fixed-map/ (P2-MATH wave 9); no other field, status, or content change. 2026-12-27: append only the exact reviewed TRACE-1764 additional_uses for the already pinned v1 Theorem 1.1; no other field, historical hash, original application, or sealed contract change.",
+      "review": "archive/MANIFEST-P2MATH9B.md; evidence/research/neumann_actual_pin_barriers_20261227/audit-native-effective-profile-arithmetic.md"
     },
     {
       "id": "EXT-FAURE-2007",

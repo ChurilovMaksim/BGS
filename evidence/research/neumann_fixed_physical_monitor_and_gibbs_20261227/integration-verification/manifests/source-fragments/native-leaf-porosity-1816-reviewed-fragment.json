@@ -1,0 +1,45 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": false,
+  "note": "Two exact independent analytic PASS on 29acd0a1; exact finite replay and Lean finite/elementary integer kernels pass. Context only: existing registry EXT-COHEN-2025-HIGHER-FUP (2025 Annals DOI10.4007/annals.2025.202.1.4, primary arXiv:2305.05022v2 §1.2 pp1–2 and Thm1.1) and EXT-JIN-ZHANG-ZHANG-2026-ANISOTROPIC-FUP (arXiv:2606.23160v1 Thms1.2,1.5,1.6); no new load-bearing external theorem or direct dependency use. Dyatlov–Jézéquel DOI10.1007/s00023-023-01309-x primary abstract & Thm1.1 only contextual failed hypotheses. Future batch root chooses exact base and freeze.",
+  "claims": [
+    {
+      "id": "1816",
+      "proof": "native-nonpair-leaf-line-porosity-obstruction.md",
+      "title": "Actual nonpair equal-holonomy relation fails local stable and unstable line porosity, including specified paired-shift quotients",
+      "dependencies": [
+        "1259",
+        "1286",
+        "1293",
+        "1296",
+        "1317",
+        "1603",
+        "1812"
+      ],
+      "boundary": "Literal physical native Anosov F, hF=Lh, actual equal signed conjugacy sum S, four-distinct point. Actual smooth local stable or unstable arcs mapped by h^-1 of two opposite signed same-shore displacements; monotone arclength-sum reparam gives nonconstant Lipschitz rectifiable curve within arbitrarily small nonpair neighborhoods. Tangent segment uniformly o(r) distance at every small r defeats every fixed all-lines porosity constant. Specified linear paired-shift quotient kernel meets moving outgoing plane trivially, so survives either quotient. Entire S slices/projections containing curve and finite relaxed holonomy/broad-aperture classical survivor supersets only; no claim about state-dependent supports, all nonlinear/directional reductions, any actual Fourier gap failure or quantum mode. Cohen 2025 Theorem1.1 and §1.2, Dyatlov–Jézéquel and Jin–Zhang–Zhang primary sources comparison only, not invoked to prove obstruction.",
+      "evidence": [
+        "audit-native-nonpair-leaf-line-porosity-neumann.md",
+        "audit-native-nonpair-leaf-line-porosity-exterior.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-nonpair-leaf-line-porosity-replay.py",
+          "dest": "verify_neumann_native_nonpair_leaf_line_porosity.py"
+        }
+      ],
+      "lean": [
+        "NativeNonpairLeafPorosityFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    }
+  ],
+  "sha256": {
+    "native-nonpair-leaf-line-porosity-obstruction.md": "29acd0a1a6e5d67bb9b823227bec4a25dd87220f6e1564c25cdfb75617f9f102",
+    "audit-native-nonpair-leaf-line-porosity-neumann.md": "464be33db86dc8694aeea1f39d4b70dfc6de5565bd8e11da28e298da31dbef72",
+    "audit-native-nonpair-leaf-line-porosity-exterior.md": "3876090da3c47e0fedbd01c148cea4a786f75264071530aea09ee5072d8048d6",
+    "native-nonpair-leaf-line-porosity-replay.py": "d66981652dbe7e31f33031786ea908d4ae97206c6c27460a891c2d4e286d1aea",
+    "NativeNonpairLeafPorosityFinite.lean": "d3bebc1928dde879e301cafdb03ebe5437d13b3a3320c419e7f725ece8e748dd"
+  }
+}

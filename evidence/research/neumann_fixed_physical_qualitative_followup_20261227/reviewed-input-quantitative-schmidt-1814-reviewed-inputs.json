@@ -1,0 +1,44 @@
+{
+  "freeze_approved": false,
+  "note": "Exact two independent analytic PASS on immutable 268ade60 source; author finite replay and Lean finite kernels PASS. Separate future follow-up; no permission to edit main.",
+  "claims": [
+    {
+      "id": "1814",
+      "proof": "native-quantitative-schmidt-delocalization-inverse-power.md",
+      "title": "Actual inverse-power near-mode operator-Schmidt delocalization with explicit growing-rank stability",
+      "dependencies": [
+        "1296",
+        "1297",
+        "1302",
+        "1551",
+        "1613",
+        "1806",
+        "1809",
+        "1813"
+      ],
+      "boundary": "Literal physical tau, N=41^n, actual traceless one-copy Q and primitive holonomies tensored by arbitrary finite spectator unitaries; summed joint defect D, sigma=op norm of reduced square root, K=ceil(4/sigma^2). Uniform explicit K^{3/2}D+N^{-gamma} >= c K^{-7} lambda^{-10K}/log^2 N by finite character polar/Hall stabilization, exact periodic-cycle rounding, and both moduli trace test. For D=O(N^{-a}) largest reduced eigenvalue <=C_a/log N. On true complementary balanced two-copy vectors remove scalar factor sectors using one-copy gap, then for either opposite-sign pairing or side Schmidt operator density entropy >=loglog N-O_a(1), exact rank at least c_a log N. No arbitrary entangled near-cluster monitored gap, no rate of qualitative nonpair realization, no pin BGS.",
+      "evidence": [
+        "audit-native-quantitative-schmidt-delocalization-deck.md",
+        "audit-native-quantitative-schmidt-delocalization-inverse-power-arithmetic.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-quantitative-schmidt-delocalization-replay.py",
+          "dest": "verify_neumann_native_quantitative_schmidt_delocalization.py"
+        }
+      ],
+      "lean": [
+        "NativeQuantitativeSchmidtFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    }
+  ],
+  "sha256": {
+    "native-quantitative-schmidt-delocalization-inverse-power.md": "268ade603180823a259c20f9fa6c441254a3d508ef0bc7eb6c8fd93a1775783d",
+    "audit-native-quantitative-schmidt-delocalization-deck.md": "a6cc46535eb8ca1bc482221fdac2c12ecd0ad32e2bf30aec2467a63d023ea085",
+    "audit-native-quantitative-schmidt-delocalization-inverse-power-arithmetic.md": "37c555ec420a7d1c2e01a016fa79c33fda31fd34ec8d679fdedef33dafda4d4b",
+    "native-quantitative-schmidt-delocalization-replay.py": "71bcc5114310acb36b199e6eee8d706c2fc53794b020d3fea94de5509b2030eb",
+    "NativeQuantitativeSchmidtFinite.lean": "faa7afe14e4df5b40451509f6f4167b837d4b4a2bfb1b6badb4c246c4678223c"
+  }
+}

@@ -1,0 +1,28 @@
+PASS 1699 prior registry and inventory rows exact, 8 scoped new rows, no deleted base paths or pin closure
+PASS prior coverage contract (only additional 651,1587 prose locators) {'BGS-TRACE-651': [{'tex': 'unified_sections/fixed_map_frontier.tex', 'line': 93210}], 'BGS-TRACE-1587': [{'tex': 'unified_sections/fixed_map_frontier.tex', 'line': 93164}, {'tex': 'unified_sections/fixed_map_frontier.tex', 'line': 93183}, {'tex': 'unified_sections/fixed_map_frontier.tex', 'line': 93210}]}
+PASS 126 external identity contracts, exact independent transitive closure 47 deltas, epoch history and prior PDF/errata/snapshot
+PASS graph retains all prior edges and terminal-open claims; 38 new edges, 13 new topic proof paths
+PASS all 59 frozen input hashes, 13 source payloads modulo exact registry header, 26 audit/archive bytes, 9 Lean bytes, 11 non-guard ASTs and failclosed guards
+PASS every 13 full source render in provisional manuscript byte-exact via independent renderer replay; final manuscript preserves entire previous prefix; 3 layout-only paths
+Layout diffs SHA: {'harmonic-signed-1782-1789-layout-v1.diff': '4d46f98472074e150f00a29f68e3242d350ec1f5be9f2b0d16d3c6676f7ff04a', 'harmonic-signed-1782-1789-layout-v2.diff': '583be7971f11e28924963161cb77bedda0bb76e1969b37cd6f3f6bf9b1d448b5', 'harmonic-signed-1782-1789-layout-v3.diff': 'd44a6b794eecf398920eb6aac6074144f16d75c267a53468c503b2cbf6846a76'}
+VERIFY PASS computations/verification/verify_neumann_heisenberg_collective_commutator.py PASS: collective exact finite identities, positive noncommutative block splitting, rational exponents
+VERIFY PASS computations/verification/verify_neumann_heisenberg_collective_commutator_independent.py PASS: independent collective commutator identity residual 3.8560438449491983e-13 ordered splitting trials 48 max err/bound 0.9841180064039664 rational adaptive exponents checked.
+VERIFY PASS computations/verification/verify_neumann_heisenberg_harmonic_kinetic.py PASS: harmonic reduction, dimension-free recursive moment norm, auxiliary Weyl gap, rational kinetic margins.
+VERIFY PASS computations/verification/verify_neumann_first_clock_half_character.py PASS: exact lower gap, signed subtotal, transport constant, and Chebyshev oscillation margins. 3528928/161 8016/53 2337269512/213325 941360
+VERIFY PASS computations/verification/verify_neumann_signed_gap_poisson_localization.py PASS independent finite tests {'exact_BV_atoms': 1152, 'primitive_fourier': 156, 'exact_phase_normalization': 1184, 'weighted_signed': 12, 'clustered_tail': 24, 'odd_far_derivative': 6000, 'fejer_positive': 1185} max numerical errors {'fourier': 5.3365221256089736e-15, 'phase': 5.5067062021407764e-14, 'weighted': 1.4956924587750109e-12, 'tail_parts': 2.87174908852883e-10}
+VERIFY PASS computations/verification/verify_neumann_weighted_relative_gap_phase.py All trace-sensitive parity finite identity controls passed.
+VERIFY PASS computations/verification/verify_neumann_fixed_laplace_rate_obstruction.py PASS: finite recurrence, coherent marks, continuous-pair dephasing. No analytic/native asymptotic conclusion.
+VERIFY PASS computations/verification/verify_neumann_fixed_laplace_smooth_independent.py PASS: 4 diffuse-jitter smooth-Lipschitz comparison tests; limits and Baire theorem not numerically proved
+VERIFY PASS computations/verification/verify_neumann_heisenberg_harmonic_gauge.py PASS independent commutator/gauge finite controls {'exact_commutator': 160, 'contractive_split': 640, 'collective_commutator': 1176, 'pair_prefix': 2016, 'support_local_commutator': 528, 'gauge_ODE': 162, 'block_partial': 162, 'rational_corridor': 124} max ODE residual 1.6759904634788397e-15
+VERIFY PASS computations/verification/verify_neumann_heisenberg_relative_trace.py PASS: all matchings, polar trace norm, factorial weights, finite-law moment tilt.
+VERIFY PASS computations/verification/verify_neumann_native_shallow_entry_genus.py PASS: shared/nonorthogonal insertions, exact commutation cases 54 Casimir/range residual 2.305009956470357e-14 distinct basis cases 1197 and rational shallow exponents.
+LEAN PASS formalization/Bgs/HeisenbergCollectiveCommutatorFinite.lean
+LEAN PASS formalization/Bgs/HeisenbergHarmonicKineticFinite.lean
+LEAN PASS formalization/Bgs/FirstClockHalfCharacterFinite.lean
+LEAN PASS formalization/Bgs/SignedGapPoissonFinite.lean
+LEAN PASS formalization/Bgs/FixedLaplaceCoherentMarksFinite.lean
+LEAN PASS formalization/Bgs/HarmonicGaugeFinite.lean
+LEAN PASS formalization/Bgs/HeisenbergRelativeTraceFinite.lean
+LEAN PASS formalization/Bgs/GaugeTraceOneSixthFinite.lean
+LEAN PASS formalization/Bgs/HarmonicShallowEntryFinite.lean
+FINAL PASS immutable exact tree 814a318db319a5ff62e031d397986e8c7ad72f67

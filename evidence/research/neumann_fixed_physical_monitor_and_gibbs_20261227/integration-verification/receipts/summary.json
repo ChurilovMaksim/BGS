@@ -1,0 +1,42 @@
+{
+  "status": "PARTIAL VERIFICATION OF A SCOPED PACKET; NO MAIN MERGE OR BGS RESOLUTION",
+  "science_tree": "7cf67fd98cfc3b78d02366ebf4caf331cbf8e557",
+  "presentation_tree_verified": "e99b906d7fada1cc960c02d911fe60f3acda1a7e",
+  "first_full_typeset": {
+    "status": "FAIL",
+    "raw_build_manifest_sha256": "8c5d397a16f551ca303253858d278728a04d746be4f727c5169da224722f7c15",
+    "reason": "two missing text-font glyphs in the TRACE1820 Appendix C excerpt: Λ, Θ; no waiver"
+  },
+  "standalone_typeset": {
+    "pages": 60,
+    "forbidden_warnings": [],
+    "pdf_sha256": "442b41357e868fd3c9f6b220ffb4c95ea5854028c4597ffc25b098d79b67a536"
+  },
+  "successful_full_typeset": {
+    "source_input_count": 126,
+    "pages": 2859,
+    "forbidden_warnings": [],
+    "pdf_sha256": "45851edc46806cb258dc81350c37f82c2f9fa241a213cb4406785a1b104c70e5",
+    "published": false
+  },
+  "underlying_pandoc_release": {
+    "archive_sha256": "d0c90410e90204c9ca83b8539fac5c7aed01fd537207e4585849f8abc5df20b8",
+    "linux_amd64_binary_sha256": "10a980df73e7fea52904375d4de731c4ed61fd1c45fa0900facd2a5972ff0ee1",
+    "source": "https://github.com/jgm/pandoc/releases/tag/3.12.1"
+  },
+  "finite_positive": 13,
+  "finite_rejects_optimized_execution": 26,
+  "lean_std_modules": 11,
+  "lean_theorems": 50,
+  "lean_without_axioms": 21,
+  "lean_with_only_standard_axioms": 29,
+  "asserted_axiom_allowlist": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "registry_structure_sync_tests": 19,
+  "historical_script_not_run_with_changed_pin": true,
+  "original_checkpoint_source_files_unchanged": true,
+  "remote_ci_or_full_project_lean_claimed": false
+}

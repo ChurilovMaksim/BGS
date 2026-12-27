@@ -1,0 +1,192 @@
+
+=== python3 computations/verification/scientific_registry_audit.py ===
+scientific-registry-audit: OK (1695 claims, 126 external dependencies)
+status=0
+
+=== python3 computations/verification/bibliographic_metadata_audit.py --self-test ===
+bibliographic-metadata-audit: 1136 mutation tests passed
+bibliographic-metadata-audit: OK: 126 cached identities match; application coverage={'scoped-reviewed-input-or-prior-formula': 7, 'scoped_application_checked': 32, 'unverified_application': 17, 'scoped-review-carried-forward': 5, 'partial_theorem_review': 5, 'verified_imported_generalized_emi_body_application': 1, 'verified_application_scoped': 20, 'primary-source-hypotheses-checked': 6, 'author_and_referee_checked_application': 4, 'verified_source_application_scoped': 7, 'verified_application': 3, 'verified_attribution_or_law_identification': 4, 'verified_degree_hypothesis_only': 1, 'verified_qualitative_translation': 1, 'verified_conditional_translation': 1, 'verification_pending_in_project': 1, 'unverified_exact_theorem': 2, 'verified_finite_kernel_translation': 1, 'verified_application_scoped_local_box': 1, 'verified_algebraic_time_application': 1, 'verified_reference_translation': 1, 'verified_repaired_effective_gap_application': 1, 'verified_application_reviewed_in_note': 2, 'verified_spatial_ergodicity_application': 1, 'verified_imported_coherent_projector_and_boundary_application': 1}
+NON-CLAIM: metadata agreement and locator hits do not establish theorem applicability.
+status=0
+
+=== python3 computations/maintenance/render_bibliography.py --check ===
+bibliography-render: OK
+status=0
+
+=== python3 computations/maintenance/render_claim_registry.py --check ===
+claim-registry-render: OK
+status=0
+
+=== python3 computations/maintenance/render_errata.py --check ===
+errata-render: OK
+status=0
+
+=== python3 computations/maintenance/render_research_views.py --check ===
+Research navigation views synchronized
+status=0
+
+=== python3 computations/maintenance/render_status.py --check ===
+status-render: OK
+status=0
+
+=== python3 computations/maintenance/render_results.py --check ===
+results-render: OK
+status=0
+
+=== python3 computations/maintenance/render_appendix_a.py --check ===
+appendix-a: OK
+status=0
+
+=== python3 computations/maintenance/render_manuscript_scope.py --check ===
+manuscript-scope: OK (1695 claims)
+status=0
+
+=== python3 computations/maintenance/frozen_packets.py --check ===
+frozen-packets: OK (39 packet directories, 368 registered files, all byte-identical and exempt)
+status=0
+
+=== python3 computations/verification/repository_audit.py ===
+PASS check_canonical_identity
+PASS check_required
+PASS check_retired_julia
+PASS check_archive_contract
+PASS check_manuscript_surface
+PASS check_workflows
+PASS check_maintenance_surface
+PASS check_cpp_coverage
+PASS check_lean_coverage
+PASS check_bilingual_readmes
+PASS check_active_markdown_links
+PASS repository_audit
+status=0
+
+=== python3 computations/verification/text_control_audit.py ===
+Maintained-text C0/UTF-8 audit passed (binary/evidence/archive/papers excluded).
+status=0
+
+=== python3 computations/verification/wave2_integration_audit.py ===
+{
+  "status": "passed",
+  "immutable_copies": 92,
+  "prepared_copies": 85,
+  "ward_sealed_files": 7,
+  "reviewed_input_pins": 50,
+  "scoped_cards": 6,
+  "new_theorem_ids": 5,
+  "historical_prior_claims": 96,
+  "unchanged_prior_claims": 3,
+  "explicitly_amended_prior_claims": 93,
+  "wrapper_links": 36,
+  "replay_tasks": 8,
+  "bounded_domains": 6,
+  "private_XML_extracts": 0,
+  "unavailable_Ward_archive_replayed": false,
+  "scope": "Mapping, bytes, status and links; not proof audit or aggregate suite."
+}
+status=0
+
+=== python3 computations/verification/wave3_integration_audit.py ===
+{
+  "status": "passed",
+  "new_theorem_ids": 2,
+  "immutable_Wave3_rows": 42,
+  "right_receipt_files": 31,
+  "convex_receipt_files": 9,
+  "earlier_claims_preserved": 101,
+  "wrapper_links": 6,
+  "right_frame_controls": 72,
+  "separated_controls": 227,
+  "exact_convex_controls": 1486,
+  "independent_floating_controls": 8708,
+  "Wave2_section_unchanged": true,
+  "unavailable_author222_replayed": false,
+  "scope": "Byte/lineage/scope/link checks; no additional proof audit or aggregate build."
+}
+status=0
+
+=== python3 -m unittest discover -s computations/maintenance/tests -p test_external_epoch_preservation.py -v ===
+test_amendment_old_value_and_provenance_mismatch_rejected (test_external_epoch_preservation.ExternalEpochPreservation.test_amendment_old_value_and_provenance_mismatch_rejected) ... ok
+test_automatic_extension_rejected (test_external_epoch_preservation.ExternalEpochPreservation.test_automatic_extension_rejected) ... ok
+test_changed_historical_bytes_rejected (test_external_epoch_preservation.ExternalEpochPreservation.test_changed_historical_bytes_rejected) ... ok
+test_current_epoch_preserves_39_contracts (test_external_epoch_preservation.ExternalEpochPreservation.test_current_epoch_preserves_39_contracts) ... ok
+test_historical_claim_amendments_are_exact_and_explicit (test_external_epoch_preservation.ExternalEpochPreservation.test_historical_claim_amendments_are_exact_and_explicit) ... ok
+test_malformed_amendments_rejected (test_external_epoch_preservation.ExternalEpochPreservation.test_malformed_amendments_rejected) ... ok
+test_modified_old_locator_rejected (test_external_epoch_preservation.ExternalEpochPreservation.test_modified_old_locator_rejected) ... ok
+test_reviewed_amendment_admitted_at_exact_value (test_external_epoch_preservation.ExternalEpochPreservation.test_reviewed_amendment_admitted_at_exact_value) ... ok
+test_tamper_outside_amended_field_rejected (test_external_epoch_preservation.ExternalEpochPreservation.test_tamper_outside_amended_field_rejected) ... ok
+test_tampered_amended_value_rejected (test_external_epoch_preservation.ExternalEpochPreservation.test_tampered_amended_value_rejected) ... ok
+test_undeclared_new_dependency_rejected (test_external_epoch_preservation.ExternalEpochPreservation.test_undeclared_new_dependency_rejected) ... ok
+test_unknown_and_admitted_later_amendment_ids_rejected (test_external_epoch_preservation.ExternalEpochPreservation.test_unknown_and_admitted_later_amendment_ids_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.800s
+
+OK
+status=0
+
+=== python3 -m unittest discover -s computations/maintenance/tests -p test_registry_nodes.py -v ===
+test_claim_serial_rollover_and_ledger_range (test_registry_nodes.RegistryNodesTests.test_claim_serial_rollover_and_ledger_range) ... ok
+test_exact_node_set (test_registry_nodes.RegistryNodesTests.test_exact_node_set) ... ok
+test_external_inputs_remain_structured_and_resolved (test_registry_nodes.RegistryNodesTests.test_external_inputs_remain_structured_and_resolved) ... ok
+test_hand_edited_tex_is_not_generated (test_registry_nodes.RegistryNodesTests.test_hand_edited_tex_is_not_generated) ... ok
+test_inventory_metadata_drift_rejected (test_registry_nodes.RegistryNodesTests.test_inventory_metadata_drift_rejected) ... ok
+test_inventory_snapshot_and_statement_only_open_claim (test_registry_nodes.RegistryNodesTests.test_inventory_snapshot_and_statement_only_open_claim) ... ok
+test_inventory_stale_source_sha_rejected (test_registry_nodes.RegistryNodesTests.test_inventory_stale_source_sha_rejected) ... ok
+test_nested_lean_import_closure (test_registry_nodes.RegistryNodesTests.test_nested_lean_import_closure) ... ok
+test_no_external_refereeing_is_not_an_external_theorem (test_registry_nodes.RegistryNodesTests.test_no_external_refereeing_is_not_an_external_theorem) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.991s
+
+OK
+status=0
+
+=== python3 -m unittest discover -s computations/maintenance/tests -p test_legacy_audit_snapshots.py -v ===
+test_unreviewed_source_and_contract_changes_are_detected (test_legacy_audit_snapshots.LegacyAuditSnapshotTests.test_unreviewed_source_and_contract_changes_are_detected) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+OK
+status=0
+
+=== python3 -m unittest discover -s computations/maintenance/tests -p test_manuscript_scope_date.py -v ===
+test_snapshot_date_is_explicit_and_deterministic (test_manuscript_scope_date.ManuscriptScopeDate.test_snapshot_date_is_explicit_and_deterministic) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+status=0
+
+=== python3 computations/maintenance/audit_manuscript_references.py --check --strict-labels ===
+{
+  "root": "manuscript/BGS_unified.tex",
+  "input_files": 125,
+  "visited_files": 126,
+  "cited_keys": 81,
+  "bibliography_keys": 105,
+  "labels": 2897,
+  "references": 1748,
+  "unresolved_labels": [],
+  "duplicate_labels": [],
+  "errors": []
+}
+status=0
+
+=== python3 computations/maintenance/sync_return_sections.py --check ===
+SKIP hand-edited chapters (TeX is source of truth): manuscript/unified_sections/return_gas.tex, manuscript/unified_sections/return_position.tex, manuscript/unified_sections/return_periodic.tex, manuscript/unified_sections/return_phase.tex, manuscript/unified_sections/return_general.tex, manuscript/unified_sections/return_obstruction.tex
+status=0
+
+=== python3 computations/maintenance/sync_finite_orbit_section.py --check ===
+SKIP finite-orbit source synchronization: TARGET hand-edited since Pass 1; TeX is source of truth
+status=0
+
+=== python3 computations/maintenance/sync_fixed_map_section.py --check ===
+SKIP fixed-map source synchronization: TARGET hand-edited since Pass 1/2; TeX is source of truth
+status=0
+
+=== python3 computations/verification/legacy_lean_link_coverage.py ===
+Compiled source links still identical: 475 across 393 claims; no whole-claim inference.
+status=0
+FINAL_GATE_FAILURE=0
