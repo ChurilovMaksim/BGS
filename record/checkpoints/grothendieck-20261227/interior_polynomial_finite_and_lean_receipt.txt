@@ -1,0 +1,31 @@
+$ lean --version
+exit = 0
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+$ lean HardMonitorInteriorResolutionFinite.lean
+exit = 0
+'HardMonitorInteriorResolution.geometricTelescoping' depends on axioms: [propext, Quot.sound]
+'HardMonitorInteriorResolution.covarianceCount' depends on axioms: [propext, Quot.sound]
+'HardMonitorInteriorResolution.bufferedSupply' depends on axioms: [propext, Quot.sound]
+
+$ python3 check_hard_monitor_interior_polynomial.py
+exit = 0
+{"arithmetic": "exact integer/Fraction", "coherent_cancellation_negative_controls": 150, "native_tower_simulated": false, "rank_threshold_test_groups": 750, "status": "pass", "telescopes": 1500, "weighted_run_tail_tests": 39}
+
+$ python3 -O check_hard_monitor_interior_polynomial.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_interior_polynomial.py", line 8, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ python3 -OO check_hard_monitor_interior_polynomial.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_interior_polynomial.py", line 8, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+74585520a433d2911ab613e36d5e6016e5323b74bcfe28a3c48fe459b04535bc  HardMonitorInteriorResolutionFinite.lean
+
+cbc85fa3119dd36be1620f7cdccc2adbcccccc28e42d254e0a399fe092569b2f  check_hard_monitor_interior_polynomial.py
