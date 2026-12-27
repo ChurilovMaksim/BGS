@@ -90783,7 +90783,7 @@ Nissim is already registered for BGS-TRACE-1730, and the precise §2.2, §3.4 eq
 
 \textbf{Registry:} BGS-TRACE-1753. Scoped analytic result; independent mathematical review and finite certificates; mandatory exact-head checks remain pending.
 
-This is a supplementary, purely quantitative improvement of \texttt{heisenberg-strong-growing-genus.md} (SHA-256 251890eba1ab5414\allowbreak{}5518fa630fdae672\allowbreak{}8845b0ac2eb022f6\allowbreak{}5af89dce5472f5f9), requiring no new dynamical assumption. The original fixed block L=ceil(N\^{}\{3/4\}) was chosen for convenience, not optimum across r and \ensuremath{\beta}. Keep all physical, cover, spectral and genus conventions of that theorem, including N=41\^{}n, real weak triangular \ensuremath{\beta}, X=N\ensuremath{\beta}², actual conditional compatible deck laws, and \textbf{not} pinned/fixed t asymptotics. This note leaves the already established proofs unchanged; it only widens the sufficient exponent range.
+This is a supplementary, purely quantitative improvement of \path{heisenberg-strong-growing-genus.md} (SHA-256 251890eba1ab5414\allowbreak{}5518fa630fdae672\allowbreak{}8845b0ac2eb022f6\allowbreak{}5af89dce5472f5f9), requiring no new dynamical assumption. The original fixed block L=ceil(N\^{}\{3/4\}) was chosen for convenience, not optimum across r and \ensuremath{\beta}. Keep all physical, cover, spectral and genus conventions of that theorem, including N=41\^{}n, real weak triangular \ensuremath{\beta}, X=N\ensuremath{\beta}², actual conditional compatible deck laws, and \textbf{not} pinned/fixed t asymptotics. This note leaves the already established proofs unchanged; it only widens the sufficient exponent range.
 
 \subsection{Theorem}\label{bgs-trace-1753-theorem}
 
@@ -90881,11 +90881,13 @@ These are standard finite frame-potential principles applied to the precise genu
 \subsection{3. Analytic deck-covariant finite-band comparator (not the literal symbol)}\label{bgs-1760-analytic-deck-covariant-finite-band-comparator-not-the-literal-symbol}
 
 This section proves a stronger non-identifiability statement for any inference relying solely on conditional moment estimates, even exact cover covariance and analyticity at each finite N. It is \textbf{not} asserted to be in the fixed trigonometric native score class. Fix N, any finite nonempty positive clock set \(\mathcal I_N\) (e.g.~the complete canonical Heisenberg band), one actual analytic unitary-valued cocycle \(B(x)\) with the native deck covariance, and an arbitrary unitary \(V_*\) to be its desired new pin. For every fixed r there exists another real-analytic unitary-valued cocycle \(B'(x)\), preserving the same deck covariance, for which \(B'(0)=V_*\) and \[\sup_h
+\begin{gathered}
  \|\mathfrak M^{(r)}_{h,m}(B')-\mathfrak M^{(r)}_{h,m}(B)\|_{2\to2}
-       \le\frac{2N^2}{\Delta_m},\qquad
- \sup_h
- \|\mathfrak M^{(r)}_{h,m}(B')-\mathfrak M^{(r)}_{h,m}(B)\|_1
-       \le\frac{2N^{2r+2}}{\Delta_m},\qquad m\in\mathcal I_N .
+       \le\frac{2N^2}{\Delta_m},\\
+ \sup_h\|\mathfrak M^{(r)}_{h,m}(B')-\mathfrak M^{(r)}_{h,m}(B)\|_1
+       \le\frac{2N^{2r+2}}{\Delta_m},\\
+ m\in\mathcal I_N .
+\end{gathered}
 \tag{5}\] The original and altered cocycles may have arbitrarily different pin spectra and all pinned trace statistics on this band. Yet all their conditional complete moments of every fixed degree differ exponentially little when m\ensuremath{\sim}N, since \(\Delta_m=|\det(R^m-I)|\asymp\lambda^m\). The same one construction works simultaneously for every r.
 
 \emph{Proof.} Let \(G_N=N^{-1}\mathbb Z^2/\mathbb Z^2\) be the deck translation group inside the base torus. The native covariance says, up to fixed scalar conventions subsequently irrelevant to balanced representations, \(B(x+a/N)=W_{Ja}B(x)W_{JRa}^*\). A multiplicative left perturbation \(C(x)\) satisfying \(C(x+a/N)=W_{Ja}C(x)W_{Ja}^*\) therefore preserves this covariance in exactly the same convention. Choose Hermitian \(H_0\) of norm at most \(\pi\) with \(e^{iH_0}=V_*B(0)^*\). Let \(\mathcal S=\bigcup_{m\in\mathcal I_N}\bigcup_{h\bmod N}\{x:(R^m-I)x=h/N\}\). It is a finite set, invariant under R and all deck translations, and contains \(G_N\). Prescribe \(H_{a/N}=W_{Ja}H_0W_{Ja}^*\) on \(G_N\) and \(H_y=0\) at all other y in \(\mathcal S\). These values are Hermitian, consistent modulo deck translations, and bounded by \(\pi\).
@@ -90975,7 +90977,7 @@ Native source locators: \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da
 
 \textbf{Registry:} BGS-TRACE-1762. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
 
-\textbf{Dependent corollary of the independently audited arbitrary Weyl tube theorem} \texttt{arbitrary-weyl-tubes.md}, SHA256 9602931b2d780354c04621d90246b8512d499c15300b6f0d2838c369e57ea17a (the source theorem remains conditional on its cited native holonomy/structural inputs). Same unchanged literal \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), zero character, \(N=41^n\). This is an actual operator statement, not an inference from conditional channels. It complements the NONNATIVE nearby analytic surgery candidate; it is not a bound for the full pinned form factor.
+\textbf{Dependent corollary of the independently audited arbitrary Weyl tube theorem} \path{arbitrary-weyl-tubes.md}, SHA256 9602931b2d780354\allowbreak{}c04621d90246b851\allowbreak{}2d499c15300b6f0d\allowbreak{}2838c369e57ea17a (the source theorem remains conditional on its cited native holonomy/structural inputs). Same unchanged literal \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), zero character, \(N=41^n\). This is an actual operator statement, not an inference from conditional channels. It complements the NONNATIVE nearby analytic surgery candidate; it is not a bound for the full pinned form factor.
 
 Let \(Q=\operatorname{Ad} U_N\) on normalized HS, and consider arbitrary orthogonal mask projections \(P_0,\dots,P_m\) commuting with the scalar projector, each supported in any ordinary Weyl ball of physical displacement radius \(\rho=1/1000\) (subspaces and individually arbitrary centers allowed). The arbitrary-tube theorem gives \[\|P_m Q \cdots P_1 Q P_0\|_{\mathrm{traceless}}
                          \le C e^{-c m/(\log N)^2}.                         \tag{1}\] Choose \(m=m_N=\lceil A(\log N)^2\rceil\) with \(A\) fixed large enough to make this bound at most \(1/2\).
@@ -91190,7 +91192,7 @@ The rank/packing claim is a general elementary observation applied to the \textb
 
 \textbf{Companion to BGS-TRACE-1761.} Canonical resonance strengthening; nonnative comparison, not another claim.
 
-This is a supplement to the exact reviewed candidate \texttt{native-nearby-analytic-pinned-surgery.md} SHA256 6175f89aa018d580e5ddf7e7e0eb6726964cc50a28b85e4d7b582140d4d2df85. It uses precisely its interpolation, analyticity, affine character bounds and conditional occupation (1)--(8). No change to the original literal physical map is asserted: both comparisons are NONNATIVE, with an additional \(N\)-dependent pulse, and retain the same scope of absolute moment-channel data, not relative or unnormalized trace tests.
+This is a supplement to the exact reviewed candidate \path{native-nearby-analytic-pinned-surgery.md} SHA256 6175f89aa018d580\allowbreak{}e5ddf7e7e0eb6726\allowbreak{}964cc50a28b85e4d\allowbreak{}7b582140d4d2df85. It uses precisely its interpolation, analyticity, affine character bounds and conditional occupation (1)--(8). No change to the original literal physical map is asserted: both comparisons are NONNATIVE, with an additional \(N\)-dependent pulse, and retain the same scope of absolute moment-channel data, not relative or unnormalized trace tests.
 
 \subsection{A. Same uniform hypothesis, canonical energy \ensuremath{\ge}16}\label{bgs-1761-companion-native-nearby-surgery-canonical-spike-a.-same-uniform-hypothesis-canonical-energy-16}
 
