@@ -16,7 +16,7 @@ theorem linearFormula (n : Nat) :
   induction n with
   | zero => simp [sumLinear]
   | succ n ih =>
-    simp only [sumLinear, Int.ofNat_succ]
+    simp only [sumLinear]
     grind
 
 theorem squareFormula (n : Nat) :
@@ -24,7 +24,7 @@ theorem squareFormula (n : Nat) :
   induction n with
   | zero => simp [sumSquares]
   | succ n ih =>
-    simp only [sumSquares, Int.ofNat_succ]
+    simp only [sumSquares]
     grind
 
 /-- Three times sum (2j-(B-1))^2 = B(B^2-1), from the two

@@ -1,0 +1,17 @@
+With the correct calibrated pin, we retain the **full physical adjoint** comparison from the moment theorem, \(\|\operatorname{Ad}B'-\operatorname{Ad}B\|\le\delta\). Consequently its projective physical norm comparison (native-one-step-calibrated-inverse.md §4) already supplies a scalar \(c\), \(|c|=1\), with
+\[
+                       \|B'(0)-c B(0)\|_{\rm op}\le\delta .
+\tag{9}
+\]
+No dimension-dependent Hamiltonian Duhamel factor is necessary for the phase-invariant canonical statistic. For the original nonnegative squared tent \(w\), unitary telescoping and weighted Hilbert-norm triangle give
+\[
+ \left|\sqrt{{\cal V}_N(B')}-\sqrt{{\cal V}_N(B)}\right|
+ \le \|B'-cB\|_{\rm op}
+         \left(\sum_m m^2 w(m/N)\right)^{1/2}
+ \le C_w N^{3/2}\varepsilon^{1/4},
+\tag{10}
+\]
+where \({\cal V}_N=N^{-2}\sum_m w(m/N)|\operatorname{Tr}B^m|^2\), and the sum of \(m^2w(m/N)\) is \(O_w(N^3)\) by the compact fixed-ratio support. The trivial bound \({\cal V}_N\le\sum w=O(N)\) gives absolute energy difference \(O_w(N^2\varepsilon^{1/4})\). Thus the sufficient precision scales are \(o(N^{-6})\) for the square-root transfer and \(o(N^{-8})\) for unconditional additive transfer. The direct full-adjoint estimate, identified in independent review, is genuinely sharper than first converting the score error to a matrix exponential error. In the separate finite projected-probe version only coefficient control is available, so the latter loses an additional factor N.
+
+There is also weak random-origin local point-process transfer if \(\varepsilon=o(N^{-4})\). In (9), \(cB\) differs from \(B'\) by \(o(1/N)\) in op norm. The unitary relative logarithm has norm \(O(\delta)\); interpolating by its unitary path and ordering eigenangles continuously gives a circular matching with each shortest angular displacement \(O(\delta)\) (eigenangle speeds bounded by the generator norm). In unfolded units all matched displacements are then \(o(1)\). A common uniform origin absorbs the global phase c, and unit intensity bounds the expected number of labels in every fixed enlarged test support. Therefore for compact nonnegative Lipschitz \(\phi\), the difference of the two averaged Laplace tests is at most the Lipschitz constant times the maximal unfolded displacement times a fixed expected count, hence tends to zero; approximation by Lipschitz functions extends this to continuous compact tests. This is a deterministic transfer, not proof of any limit for the original spectrum.
+

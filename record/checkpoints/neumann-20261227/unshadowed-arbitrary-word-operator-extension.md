@@ -1,0 +1,19 @@
+# Arbitrary-word version of the anchored odd-winding operator obstruction
+
+**Conditional extension of the operator proof, not another scalar union construction.** In unshadowed-odd-winding-operator-obstruction.md (current SHA256 ffc122f082141efe77855f30cdd54c42413420dc1013403572699c6f73940921), the signed rational-reference deletion (2a) can be replaced by the arbitrary-word disjoint-block library deletion of arbitrary-word-block-signed-union.md (SHA to be checked at integration). This uses that paper's exact finite convex arrangement/Wiener mask construction and its stated count assumptions. No new bound on a signed subset from set inclusion is used, and one must retain its independent audit as a dependency.
+
+Let U be that actual selected union of arbitrary viable words in ordinary disjoint H-edge blocks, with zero explicitly removed, radius \(\rho_a=1/10000\), library count and complexity \(\Lambda=\log(2N)+\log(2L_{\max})\) satisfying its smallness bound. Define the same anchored operator coefficients \(\mathscr L_a\) as in the main operator obstruction, using the unwrapped endpoint-closing ordinary single Weyl mark k=d-d′ and rank-one \(P_d\). For any q nominated blocks and one of the assigned strata in each, the total jump cutoff \(J_q\le241\tau N\) is the same. The marked affine relift adds the single seam k of sup adapted norm \(\le N-1\). Trim the fixed number \(r_\tau\) of ordinary dates near the global physical cut, chosen so its periodic Green displacement is \(\le\tau N\) outside that guard; all other parts of each retained block unchanged. This costs \(O_\tau(1)\) edges only at global ends, so each of H-edge blocks in the original disjointness construction still contains H−\(O_\tau(1)\) ordinary retained edges. The updated per-date physical coordinate aperture inequality is
+\[
+  \operatorname{dist}_\infty(d/N,Jc_s)
+       \le \rho_a+(\sqrt2[2(J_q+4)+\tau N]+2)/N<.001
+\]
+for large N at literal tau. Thus the original arbitrary-center coordinate masks still contain every selected anchored Fourier term. The same integer residual/diagonal phase gauge is valid, because no mask radius has been enlarged beyond .001. The starting \(P_d\) only decreases the full trace norm bound; no new cyclic invariance is invoked. All projected traceless block contractions and the same \(q\)-adaptive cutoff bounds therefore remain valid. The scalar starting label can only contribute the constant zero-winding coefficient and is omitted.
+
+The exact finite arrangement/disjointification, Wiener cell masks, sum of cell norms and block inclusion-exclusion of the cited word-library proof then give a bound \(O_D(N^{-D-2})\) per anchored entry after adjusting its precision parameter by 2. A single final matrix row/column cost at most N² gives
+\[
+    \left\|\sum_{a\in U}\chi(a)\mathscr L_a\right\|_{2\to2}
+                          =O_D(N^{-D})
+\]
+uniformly every chi. This is the arbitrary-word analogue of (2a), now with no denominator restriction on centers, but with all the stated restrictions on time blocks and subexponential library complexity. Applying the Parseval identity and odd-character difference to this already bounded whole sum gives exactly the normalized Schatten-2 / operator / ordinary trace-norm lower of (5) for the residual odd sector outside U, not just outside rational shadows. If also deleting the old short-register blank selector or intersecting two distinct libraries, one must reprove the corresponding signed intersection estimate at the anchored level; we make no such additional claim here.
+
+**Boundary:** this shows that even these wider actual coherent word-family deletions do not permit uniform small-operator-norm cancellation of the natural remaining signed odd-parity operator. Its trace is the desired actual scalar subtotal, on which the lower norms say nothing. No new representation of scalar windings or general asymptotic BGS solution is inferred.

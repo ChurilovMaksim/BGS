@@ -25,6 +25,23 @@ Define a matrix \(\mathscr L_a\) on the actual one-copy HS space by the finite F
 \]
 Finite inversion at the pin gives \(\sum_{a\in D_m}\mathscr L_a=Q^m\) exactly. Diagonal endpoints have k=0 and the \(\mu\) phase one, so ordinary trace of \(\mathscr L_a\) is **exactly** \(A_\beta(0,a)\), the native unmarked winding coefficient in TRACE1702; the sum of \(P_d\) is the identity. Scalar and traceless subspaces reduce each \(\mathscr L_a\) since all true adjoint entries touching scalar and traceless off-diagonally vanish identically, and the scalar entry is constant one. Thus \(\mathscr L_0\) acts identically on scalar, and all other a vanish there.
 
+In fact all entries in (1) come from one unitary-valued function, not an arbitrary independent endpoint convention. Put \(\mathfrak D_z e_d=e(d\cdot z)e_d\) in the centered label basis; then \(K(\chi)=\mathfrak D_z^*Q_z\mathfrak D_z\) has exactly the entries \(f_{d',d}\) and is unitary. Its deck-lift invariance was just proved. Consequently the entire operator Fourier resolution satisfies the exact **unitary convolution Ward identities** on the finite winding group:
+\[
+ \sum_{a\in D_m}\mathscr L_a^*\mathscr L_{a+b}
+    ={\bf1}_{b=0}I,\qquad
+ \sum_{a\in D_m}\mathscr L_{a+b}\mathscr L_a^*
+    ={\bf1}_{b=0}I
+\]
+in a consistent sign convention for b. They follow by coefficient comparison in \(K(\chi)^*K(\chi)=K(\chi)K(\chi)^*=I\), not by pairwise decorrelation. Thus \(\sum_a\mathscr L_a^*\mathscr L_a=I\) exactly on the scalar and traceless lanes. The uniform signed shadow deletion in §2 below implies also
+\[
+  \sum_{a\in{\cal S}_{Q_*,H}}\mathscr L_a^*\mathscr L_a
+     = |\widehat D_m|^{-1}\sum_\chi
+       \Big(\sum_{a\in{\cal S}}\chi(a)\mathscr L_a\Big)^*
+       \Big(\sum_{a\in{\cal S}}\chi(a)\mathscr L_a\Big)
+      \ \le O_D(N^{-2D})I
+\]
+by finite Parseval. In particular the unshadowed complement retains essentially the **entire positive operator Fourier-square mass**, in addition to its coherent norm obstruction. The scalar projection of these operator-valued identities is not the scalar winding coefficient \(\operatorname{Tr}\mathscr L_a\); they are exact norm-type Ward identities, not an arbitrary scalar phase-cancellation principle.
+
 ## 2. Uniform actual rational-shadow deletion on this operator resolution
 
 Let \({\cal S}_{Q_*,H}\) be precisely the rational-conductor shadow selector of TRACE1702, with additive-order cap \(Q_*\), \(H=o(m)\) and \(\log(2N(Q_*+1))\le\sigma_D H/\log^2(2N)\). Increasing the original precision parameter from D to D+2 merely decreases its admissible \(\sigma\) (or increases the chosen \(H\)). For every prescribed \(D>0\), uniformly every canonical clock and every \(\chi_0\),
@@ -90,6 +107,29 @@ Indeed, for either of these unitarily invariant norms, exact unitarity gives at 
  \|H_y-Q\|\le\|H_y^{m+1}-Q^{m+1}\|+\|H_y^m-Q^m\|,
 \]
 by subtracting \(H_y^{m+1}(H_y^m)^* - Q^{m+1}(Q^m)^*\) and using the product of true unitary factors. Thus at least one member of **every** consecutive pair of clocks has \(\|H_y^j-Q^j\|_{S_2,\mathrm{avg}}\ge c_0/2\), and hence also operator norm ≥c_0/2. This does not require \(H_y\) and Q to commute, estimate either scalar spectral trace, or control isolated recurrence times.
+
+## 3a. Single finite parity-tag transfer and its unavoidable unitary blocks
+
+In fact the complete parity sums do have an exact single-transfer recurrence. On the fixed centered ordinary label representatives, for any feasible cut entry \(d\to d'\) the total raw innovation v is unique and the integer \(q=(Ad+v-d')/N\) is uniquely defined. Let \(Q_\eta^{\rm cut}\), \(\eta\in(\mathbb Z/2)^2\), be the matrix \(Q^{\rm cut}(0)\) restricted to entries with \(q\bmod2=\eta\); zero/infeasible entries are set to zero. On the enlarged space \(\mathcal K\otimes\ell^2((\mathbb Z/2)^2)\) put
+\[
+  \mathbb L^{\rm cut}=\sum_\eta Q_\eta^{\rm cut}\otimes R_\eta,
+   \qquad R_\eta e_\alpha=e_{\alpha+\eta}.
+\]
+It propagates the true cut history amplitude and its accumulating winding parity, without measuring any alternative. Indeed unrolling the raw centered recurrence
+\(d_{j+1}=A d_j+v_j-Nq_j\) gives
+\[
+   \frac{\nu+(d_0-d_m)+(A^m-I)d_0}{N}
+                 =\sum_{j=0}^{m-1}A^{m-1-j}q_j.
+\]
+Since \(A\equiv I\bmod2\), this is exactly \(\sum_j q_j\bmod2\), the parity of the physical Fourier class selected in (2). Thus the block from input parity zero to output parity \(\alpha\) of \((\mathbb L^{\rm cut})^m\) is the corresponding complete anchored operator sum in (1), with the true Taylor-cut transfer and without any individual branch approximation.
+
+The finite Walsh transform on the memory factor diagonalizes \(\mathbb L^{\rm cut}\) into its four character blocks, indexed by \(y\in\{0,1/2\}^2\):
+\[
+  \sum_\eta e(\eta\cdot y) Q_\eta^{\rm cut}
+            =\mathfrak D_y^*Q^{\rm cut}(y)\mathfrak D_y
+            =H_y^{\rm cut}.
+\]
+Here \(e(Nq\cdot y)=e(q\cdot y)\) since N is odd, and \(S y=y\bmod1\) for each half-character, so the exact one-step entry proof preceding (4) applies with no boundary correction. In particular every block is within \(\epsilon_N\) of its genuine true unitary \(H_y\). The lifted operator is unitarily equivalent up to \(\epsilon_N\) in norm to their direct sum; its **all** singular values lie in \([1-\epsilon_N,1+\epsilon_N]\), and at polynomial clocks its powers differ from the corresponding direct sum of unitary powers by at most \(m\epsilon_N(1+\epsilon_N)^m\). Tracking parity by a finite phase-tag transfer therefore cannot create a uniform contracting operator: its exact Fourier block structure consists of the translated native unitary dynamics. The robust one-step and consecutive-clock lower in §3 further excludes trying to extract only the signed odd output as a genuinely small coherent operator after the signed rational-shadow subtraction. This neither asserts nor uses that the half-character output scalar traces do not cancel.
 
 ## 4. Signed odd complement cannot decay as an operator
 
