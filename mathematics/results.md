@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1589 registered claims: 1516 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1589 registered claims: 1519 proved, 3 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1830,9 +1830,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-636` | **PROVED** | Exact weak-pressure crossover from the inverse phase support |
 | `BGS-TRACE-637` | **PROVED** | Sharp joint orbit decoding from binary incidence on perfectly matchable pairs |
 | `BGS-TRACE-638` | **PROVED** | Sharp unrestricted joint reconstruction and signed observation exponent |
-| `BGS-TRACE-639` | **VERIFICATION-PENDING** | Arbitrarily prescribed actual phase pairs on the sharp perfectly matchable decoding class |
+| `BGS-TRACE-639` | **PROVED** | Arbitrarily prescribed actual phase pairs on the sharp perfectly matchable decoding class |
 | `BGS-TRACE-640` | **PROVED** | Relative actual phase cancellation on natural support and small or complementary Hall tests |
-| `BGS-TRACE-641` | **VERIFICATION-PENDING** | Explicit disjoint incidence-only signed palettes with near-linear raw growth |
+| `BGS-TRACE-641` | **PROVED** | Explicit disjoint incidence-only signed palettes with near-linear raw growth |
 | `BGS-TRACE-642` | **PROVED** | Sharp parabolic lower functional for the finite canonical pair transport |
 | `BGS-TRACE-643` | **PROVED** | Certified physical half-lattice carry turns through period 209 |
 | `BGS-TRACE-644` | **PROVED** | Signed asymptotics on all natural minimum broken-run levels and thresholds |
@@ -1849,7 +1849,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-655` | **PROVED** | Weak, sparse and algebraic proximity marks retain the raw physical diagonal law |
 | `BGS-TRACE-656` | **PROVED** | Dimension-adaptive cone escape and critical proximity residue in the true pinned trace |
 | `BGS-TRACE-657` | **PROVED** | Spatially flat raw trace peaks and the critical two-component area law |
-| `BGS-TRACE-658` | **VERIFICATION-PENDING** | Poisson onset of triple cycles in the uncut positive natural-break ensemble |
+| `BGS-TRACE-658` | **PROVED** | Poisson onset of triple cycles in the uncut positive natural-break ensemble |
 | `BGS-TRACE-659` | **PROVED** | Uniform singular gap for the physical fixed-kick Weyl transition squares |
 | `BGS-TRACE-660` | **PROVED** | Pointwise local fields for the pinned propagator at the coherent scale |
 | `BGS-TRACE-661` | **PROVED** | Full arithmetic rank of unmarked intensities in every strict Heisenberg band |

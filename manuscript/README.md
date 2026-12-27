@@ -9,9 +9,9 @@ Two editions serve different purposes:
 
 ## Checked-in PDF
 
-**2052 pages**; verified typesetting build on 2026-12-27 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
+**2053 pages**; verified typesetting build on 2026-12-27 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
 
-SHA-256: `c3f6c7b0b104a63b70f1cc165dbef9ced2c0e2284f4475dae13e08478448e38f`.
+SHA-256: `b51694a22c0740a938c24dae27c7c91ad2c5354308bfc50eb405c52f7627cdb4`.
 
 The recorded TeX input hashes match the checked-in source.
 

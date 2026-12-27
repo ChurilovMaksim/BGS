@@ -1,0 +1,57 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "Independent analytic reconstruction and hostile re-audit of three previously missing historical proof modules.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-639",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch95_20261227/trace639-second-review.md",
+      "supplemental_audits": [
+        "mathematics/fixed-map/physical_native_dense_phase_arbitrary_angle_reconstruction.md"
+      ],
+      "finite_replay": "computations/verification/replay_legacy_trace06390639_repair.py",
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace06390639_second.py"
+      ],
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/LegacyDifferenceCover.lean",
+      "lean_status": "existing_finite_constituent_only",
+      "scope": "Actual real-h arbitrary-angle calibration and full tagged relay reconstructed; arbitrary simultaneous sectors and harmonic preimages on the rare, uniquely decoded perfectly matchable class. Not eigenangle statistics or the full signed trace."
+    },
+    {
+      "id": "BGS-TRACE-641",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch95_20261227/trace641-second-review.md",
+      "supplemental_audits": [
+        "mathematics/fixed-map/physical_native_dense_phase_palette_reconstruction.md"
+      ],
+      "finite_replay": "computations/verification/replay_legacy_trace06410641_repair.py",
+      "supplemental_replays": [],
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/LegacyPhysicalMaskArithmetic.lean",
+      "lean_status": "new_source_compilation_pending_finite_only",
+      "scope": "Fixed literal N~m, R_* and near-linear s~c_0 m/log m: reserved Gibbs blocks prove the first-schedule bad-mark bound, explicit disjoint yes/no masks give opposite signs and raw growth at least exp(c m loglog m/log m). No unmasked conclusion."
+    },
+    {
+      "id": "BGS-TRACE-658",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch95_20261227/trace658-second-review.md",
+      "supplemental_audits": [
+        "mathematics/fixed-map/physical_native_positive_compound_run_reconstruction.md"
+      ],
+      "finite_replay": "computations/verification/replay_legacy_trace06580658_repair.py",
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace06580658_second.py"
+      ],
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/LegacyPhysicalMaskArithmetic.lean",
+      "lean_status": "new_source_compilation_pending_finite_only",
+      "scope": "Positive uncut minimum-break partition P1–P3 at fixed R, m~N, growing t≤N^(1/6+σ), including rare residues and O(N^-1/6) critical-band error; actual dimer/triple masses, relative wall control and true excess budgets. Not unit fugacity, not the signed smaller-scale main term or canonical BGS."
+    }
+  ]
+}
