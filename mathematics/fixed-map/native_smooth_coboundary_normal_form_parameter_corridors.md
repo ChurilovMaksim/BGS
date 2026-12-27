@@ -23,7 +23,7 @@ The two respective matching conclusions imply uniform comparison of bounded cont
 :::
 
 ::: proof
-*Proof.* *Actual fixed-symbol Weyl estimates.* In the ordinary convention of the model, the Fourier label $u=(k,l)$ has action $$(W_u f)(x)=e^{2\pi i k(x+l/(2N))}f(x+l/N).$$ For $v=(k',l')$, direct multiplication gives the exact identity $W_uW_v=e^{\pi i(k'l-kl')/N}W_{u+v}$, including the exact phases under any aliases. The Fourier coefficient of the Poisson bracket from this pair has factor $4\pi^2(k'l-kl')$. Therefore the sine expansion of the commutator gives, for fixed smooth $a,b$, $$=\frac{i}{2\pi N}\operatorname{Op}_N(\{a,b\})
+*Proof.* *Actual fixed-symbol Weyl estimates.* In the ordinary convention of the model, the Fourier label $u=(k,l)$ has action $$(W_u f)(x)=e^{2\pi i k(x+l/(2N))}f(x+l/N).$$ For $v=(k',l')$, direct multiplication gives the exact identity $W_uW_v=e^{\pi i(k'l-kl')/N}W_{u+v}$, including the exact phases under any aliases. The Fourier coefficient of the Poisson bracket from this pair has factor $4\pi^2(k'l-kl')$. Therefore the sine expansion of the commutator gives, for fixed smooth $a,b$, $$[\operatorname{Op}_N(a),\operatorname{Op}_N(b)]=\frac{i}{2\pi N}\operatorname{Op}_N(\{a,b\})
      +O_{\mathrm{op}}(N^{-3}).
  \label{eq:native-smooth-coboundary-weyl-commutator}$$ Indeed, every $W_{u+v}$ is unitary, so the error is bounded by the absolute Fourier sum $$C N^{-3}\sum_{u,v}|\widehat a(u)|\,|\widehat b(v)|\,|u|^3|v|^3 ,$$ which is finite for fixed smooth symbols. This argument uses ordinary Weyl labels directly and does not replace them by a truncated classical product.
 

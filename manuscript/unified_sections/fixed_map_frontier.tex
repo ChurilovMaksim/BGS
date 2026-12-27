@@ -21557,7 +21557,7 @@ Integrality follows because \(B^{-j}\) preserves the finite periodic group. The 
 \[
  |l|\le C\lambda^j|\Delta|\le C_D N^{K+P}.
 \]
-These labels and weights are independent of both the periodic starting twist and the choice of the larger fixed reference exponent \(M\).
+For a chosen larger fixed reference exponent \(M\), the labels and weights are common across all periodic starting twists; the displayed polynomial label bound is independent of \(M\).
 
 Fix an arbitrary periodic start \(\xi_0\in\Gamma_{m_0}\) and use the covariance center \(\zeta=B^j\xi_0\). The reference return and the shifted return start at \(\xi_0\), \(\xi_0+u\); their middle-date twists are \(\zeta\), \(\zeta+\Delta\). Let \(P_0,P_0'\) be the respective first \(j\) propagators and \(Q_0,Q_0'\) the remaining propagators. The exact real-lift identity
 \[
@@ -44100,7 +44100,7 @@ Only the dimension at the selected trace cut matters. The total lifetime of the 
 \(\sum_v(v-g(v))\leq m+\sum_r|d_r|\),
 by bounding each earliest incoming distance by the sum of its temporal incoming distances. Count all possible comparison memories, before selecting an equality-expansion term. Each lives for at most the distance between \(r+1\) and \(\pi(r)\), hence their total lifetime is at most \(m+\sum|d_r|\) as well. There is consequently one cyclic cut at which the number of pending labels and all potential memories is at most \(2(1+h_{\rm abs})\). Choose this cut for every term; the cyclic trace can start there and intermediate dimensions do not enter its trace-norm bound. Taking the trace costs at most \(N^{2(1+h_{\rm abs})}\). Summing the at most \(2^m\) equality terms proves \eqref{eq:mixed-queue-individual}.
 
-Finally the number of signed displacement lists with sum of absolute displacements at most \(m\lfloor\overline H\rfloor\) is at most
+Finally the number of signed displacement lists with sum of absolute displacements at most \(\lfloor m\overline H\rfloor\) is at most
 \(2^m{m\lfloor\overline H\rfloor\choose m}\leq(2e\overline H)^m\).
 This overcounts the single-cycle permutations and respects the chosen tie convention. The logarithm of the resulting all-certificate bound is at most
 \[
@@ -44229,7 +44229,30 @@ The qualitative corollary alone does not imply a noiseless or noisy trace limit 
 
 \section{Microscopic regular-energy counts and the once-counted energy-near rotation relation}
 
-Let $a_i$ be the actual generator eigenvalues in an arbitrary orthonormal eigenbasis, and let $\mathcal C$ be the finite set of physical critical values of its symbol $g$. The critical-set analysis gives two vertical quadratic rails, with nonvanishing transverse coefficients, and finitely many isolated nondegenerate critical points. The actual transition probabilities $P_{ij}=|U_{ij}|^2$ in this basis obey the uniform bound $P_{ij}\le C_0N^{-c_0}$, including critical energies and degeneracies.
+Let $a_i$ be the actual generator eigenvalues in an arbitrary orthonormal eigenbasis, and let $\mathcal C$ be the finite set of physical critical values of its symbol $g$. The critical-set analysis gives two vertical quadratic rails, with nonvanishing transverse coefficients, and finitely many isolated nondegenerate critical points. Here the isolated-point nondegeneracy can be checked exactly.
+Put \(x=e^{2\pi i q}\), \(c_j=(x^j+x^{-j})/2\),
+\(r=(1-c_7)(1+c_1)\). The literal symbol has the form
+\(A+B\cos(2\pi p-\alpha)\), with
+\[
+ A=c_7+r/10+r(x-x^{-1})/(200i)-1/10,\qquad
+ B=(1+c_7)(1-c_1)/100.
+\]
+Away from the rails, \(B\ne0\); critical points satisfy
+\(\cos(2\pi p-\alpha)=\pm1\) and the angular derivative of
+\(A\pm B\) vanishes. The monic gcd of
+\(x^{10}(A\pm B)'\) and \(x^8B\) is \(x^2-1\). Removing this
+factor and normalizing produces monic polynomials \(C_\pm\) of
+degree 16. Reduction modulo 101 with \(i\mapsto10\) has
+\(\gcd(C_\pm,C_\pm')=1\), and their evaluations at
+\(1,-1\) are \(26,30\) for plus and \(98,37\) for minus.
+These identities are certified by the exact modular B\'ezout
+coefficients (and their reproducible derivation in
+\BgsSource{mathematics/fixed-map/native_regular_planck_energy_count_hybrid_near_rotation_union.md}{the full critical-set calculation}).
+No denominator used in reduction vanishes modulo 101. Thus the
+characteristic-zero residual derivative roots are simple. At
+each isolated real critical point the mixed Hessian entry is zero
+and the \(p\)-curvature is nonzero; the Hessian is nonsingular.
+ The actual transition probabilities $P_{ij}=|U_{ij}|^2$ in this basis obey the uniform bound $P_{ij}\le C_0N^{-c_0}$, including critical energies and degeneracies.
 
 \begin{lemma}[Regular Planck counts]\label{lem:regular-planck-energy-count}
 For fixed $D<\infty$ and sufficiently small fixed $\kappa>0$, uniformly over $\operatorname{dist}(E,\mathcal C)\ge\eta=N^{-\kappa}$,
@@ -44539,7 +44562,7 @@ Apply \eqref{eq:inverse-occupation-factorial-decay}. For \(k\) missing unordered
 For \(k\leq\kappa N/\log N\), its combined exponential growth can be made smaller than the decay in \eqref{eq:inverse-occupation-factorial-decay}. Zero missing edges require only the source or its reversal. This proves the corollary.
 \end{proof}
 
-These fractional positional estimates do not remove the ordinary physical rooted rotation pair subtotal \(m\operatorname{Tr}P^m\). When a label occurs repeatedly, such a pair has many positional representatives other than the positional source cycle; its weight is spread over that larger family in \eqref{eq:weighted-exact-occ-partition}. The exact weighted partition supplies a mathematically unambiguous way to localize signed topological contributions without assuming uniqueness of short-word alignments. It does not yet bound the factorial family of all positional permutations, or their unequal-occupation counterparts, or evaluate their compensated full canonical statistic.
+These fractional positional estimates do not remove the ordinary once-counted physical cyclic-pair subtotal \(\sum_{\mathbf i}d(\mathbf i)|A(\mathbf i)|^2\), where \(d\) is the least cyclic period. The expression \(m\operatorname{Tr}P^m\) counts formal shift multiplicities instead; their difference is \(o(1)\) on Heisenberg bands. When a label occurs repeatedly, such a pair has many positional representatives other than the positional source cycle; its weight is spread over that larger family in \eqref{eq:weighted-exact-occ-partition}. The exact weighted partition supplies a mathematically unambiguous way to localize signed topological contributions without assuming uniqueness of short-word alignments. It does not yet bound the factorial family of all positional permutations, or their unequal-occupation counterparts, or evaluate their compensated full canonical statistic.
 
 
 \noindent\mbox{BGS-TRACE-1408}.
@@ -44719,7 +44742,19 @@ Let \(M_N\) be a deterministic sequence of unitary matrices with \(p_N=\max_{x,y
 \]
 The two projections use the \emph{same} mask. Their joint normalized trace moments converge to those of two free projections of trace \(\alpha\); every fixed polynomial has expectation error \(O_q(p_N)\), and deviations larger than a fixed tolerance have probability \(O_{q,\epsilon}(e^{-c_{q,\epsilon}N})\) for all sufficiently large \(N\). Conditioning on \(|\{x:\xi_x=1\}|=\lfloor\alpha N\rfloor\) preserves the conclusions.
 
-Indeed, for \(D_c=D_N-\alpha I\), each centered even alternating moment is a cyclic trace of \((D_cM_N^*D_cM_N)^q\). Expanding its iid centered factors into ordinary scalar cumulants gives a sum over partitions of the \(2q\) positions with no singleton blocks. Each equality partition identifies vertices of a \(2q\)-edge circle into a connected Eulerian multigraph with at most \(q\) vertices, retaining loops and parallel edges. No distinct-label inequalities between separate blocks are needed in the cumulant expansion. By \eqref{eq:eulerian-graph-bound}, its normalized graph sum is bounded by \(p_N^{q-v+1}\leq p_N\). The finitely many cumulants at fixed order are bounded, so the expected centered alternating trace is \(O_q(p_N)\). For an odd word, cyclically combine the first and last factor and use the centered projection identity \(D_c^2=(1-2\alpha)D_c+\alpha(1-\alpha)I\), or its conjugate, then induct on length. Centering the factors of arbitrary fixed polynomials gives the free joint moments with the same error. Changing one mask bit changes both projections by rank-one operators of norm at most one; telescoping a fixed trace polynomial changes its normalized trace by \(O_q(1/N)\). The bounded-differences estimate therefore gives the claimed exponential probabilities after the expectation error tends to zero. Conditioning on the binomial cardinality costs at most \(O_\alpha(\sqrt N)\) in probability.
+Indeed, for \(D_c=D_N-\alpha I\), each centered even alternating moment is a cyclic trace of \((D_cM_N^*D_cM_N)^q\). Expanding its iid centered factors into ordinary scalar cumulants gives a sum over partitions of the \(2q\) positions with no singleton blocks. Each equality partition identifies vertices of a \(2q\)-edge circle into a connected Eulerian multigraph with at most \(q\) vertices, retaining loops and parallel edges. No distinct-label inequalities between separate blocks are needed in the cumulant expansion. By \eqref{eq:eulerian-graph-bound}, its normalized graph sum is bounded by \(p_N^{q-v+1}\leq p_N\). The finitely many cumulants at fixed order are bounded, so the expected centered alternating trace is \(O_q(p_N)\). For an odd word, cyclically combine the first and last factor and use the centered projection identity \(D_c^2=(1-2\alpha)D_c+\alpha(1-\alpha)I\), or its conjugate, then induct on length. Centering the factors of arbitrary fixed polynomials gives the free joint moments with the same error. Changing one mask bit changes both projections by rank-one operators of norm at most one; telescoping a fixed trace polynomial changes its normalized trace by \(O_q(1/N)\). The bounded-differences estimate therefore gives the claimed exponential probabilities after the expectation error tends to zero. Conditioning on the binomial cardinality costs at most \(O_\alpha(\sqrt N)\) in probability. The expectation error is retained without this probability
+loss. For a trace polynomial of fixed degree \(d\), its conditional
+expectation at cardinality \(K\) is a polynomial \(F_N(K/N)\)
+of degree at most \(d\), by the hypergeometric factor
+\((K)_v/(N)_v\) for a product of \(v\) distinct mask bits.
+The fixed uniform operator-norm bound at every grid point and
+interpolation at \(d+1\) separated grid points bound the first two
+derivatives of \(F_N\) uniformly. Taylor expansion under
+\(K\sim\mathrm{Bin}(N,\alpha)\) gives
+\(\mathbb E F_N(K/N)=F_N(\alpha)+O_d(N^{-1})\); rounding
+the cardinality costs another \(O_d(N^{-1})\).
+As \(p_N\ge1/N\), the stated \(O_d(p_N)\) expectation rate
+is preserved.
 
 \paragraph{Principal-minor entropy upper bound.}
 For a uniform subset \(S\) of cardinality \(\lfloor\alpha N\rfloor\), every fixed \(\epsilon>0\) satisfies, for some \(c_{\alpha,\epsilon}>0\) and all sufficiently large \(N\),
@@ -46717,7 +46752,7 @@ Every point there enters the diagonal hole at a date $n+j$, $0\le j\le J_0$, so 
 
 For the finite stopped stratum there is an additional issue because the points of the ellipse have their own stopping dates. At date $n$ they are within fixed local physical unstable arclength of the recentering center on each leaf. At every earlier date $j<n$ that arclength distance is at most $C\Lambda_{\min}^{-(n-j)}$ by backward contraction along the unstable leaf. Summing the Hölder log-expansion differences gives a uniform distortion factor $D_*>1$ for their fast products $\widetilde b_n\le D_*b_n$. Choose at the outset $K>D_*C_*$. Then $\widetilde b_n<K h^{-\sigma}$, and since forward products strictly increase, the point's own stopping date is greater than $n$. Membership in the finite stratum would require it to survive through at least $n+J_0$, contradicting its entry into the hole. Thus the ellipse misses the entire varying-stop stratum.
 
-In either case inscribe a closed rectangle of fixed smaller half-width fractions of $l,l^\alpha$ strictly inside the open ellipse. Parts outside the compact chart are outside its coordinate set by definition. For larger segment lengths up to 1 use a fixed short central subsegment; its fixed positive hole widths still give the required fractions after reducing the constant. The same proof for the inverse map establishes the stable assertion.
+In either case inscribe a closed rectangle of fixed smaller half-width fractions of $l,l^\alpha$ strictly inside the open ellipse. Parts outside the compact chart are outside its coordinate set by definition. For larger segment lengths up to 1 use a fixed short central subsegment of length \(l_*>0\). Its stopping product is bounded by a fixed \(C/l_*\), independently of \(h\). Enlarge \(K>D_*\max(C_*,C/l_*)\) at the outset, using \(h^{-\sigma}\ge1\), so the varying-stop argument remains valid even when \(l_*<h^\sigma\). Its fixed positive hole widths give the required fractions after reducing the constant. The same proof for the inverse map establishes the stable assertion.
 \end{proof}
 
 \begin{corollary}[Flat Fourier uncertainty for same-fast separated charts]
@@ -57868,7 +57903,7 @@ For every integer \(k\), shift the periodic Fourier integral for the ordinary sy
 \[
            C_M e^{-.006|k|+10^6\tau |w|}.
 \]
-This follows from ordinary contour translation on the torus and the holomorphic phase bound; there is no nonstationary integration-by-parts constant. Group ordinary lifts \(k+\ell N\) into the periodic Weyl coefficients with their exact parity signs of unit magnitude. Summing their absolute tails gives the bound \(C_M e^{-.005 |k|_{\rm cent}+10^5\tau|w|}\) uniformly in the residue \(k\), by splitting the centered box and its integer translates.
+This follows from ordinary contour translation on the torus and the holomorphic phase bound; there is no nonstationary integration-by-parts constant. Group ordinary lifts \(k+\ell N\) into the periodic Weyl coefficients with their exact parity signs of unit magnitude. Summing their absolute tails gives the bound \(C_M e^{-.005 |k|_{\rm cent}+10^6\tau|w|}\) uniformly in the residue \(k\), by splitting the centered box and its integer translates.
 
 For \(T_N=Q_N^*\), in the exact write \(M^*K^*D_u K M\) the kick echo shift is that of \(u\) and the final bare covariance permutes its output labels. Thus \(w=u\), and the echo coefficient index is the centered residue of \(C^{-1}v-u\) with our choice of \(C\). The centered norm of \(C^{-1}(v-Cu)\) is at least \(|v-Cu|_{\rm cent}/8\); conversely \(|v|\le8(|u|+|k|_{\rm cent})\). Off cone \(|k|_{\rm cent}\ge .01|u|/8\). Direct insertion gives
 \[

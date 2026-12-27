@@ -601,3 +601,4 @@ import Bgs.LegacyAuditRareClockArithmetic
 import Bgs.LegacyBispectrumWeightedCharacter
 import Bgs.LegacyMarkovFibreCardinality
 import Bgs.LegacyHammingDomain
+import Bgs.LegacyCriticalSquarefree

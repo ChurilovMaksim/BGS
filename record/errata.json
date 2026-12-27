@@ -931,6 +931,41 @@
       "disposition": "Restrict 0<w<=1 and second derivative to m>=2. For w>1, two words ab and ba with vector (1,-1) give 2-2w^2<0, with zero coherent sum. This is an exact counterexample outside the physical domain.",
       "downstream": "Actual uses w in [0,1] and Heisenberg clocks m>=2, so no native result fails.",
       "authority": "record/audits/legacy_batch86_20261227/trace13761382.md"
+    },
+    {
+      "id": "ERR-131",
+      "title": "TRACE1403 noninteger average displacement and TRACE1408 physical rotation multiplicity",
+      "disposition": "Count signed lists with total absolute displacement at most floor(m Hbar), not m floor(Hbar); the same exponential upper bound applies. Physical cyclic pairs are once counted by least period, not formal shift multiplicities mTrP^m; difference o(1) on the stated band.",
+      "downstream": "Queue decay and fractional positional partition theorem unchanged.",
+      "authority": "record/audits/legacy_batch87_20261227/trace13971403.md"
+    },
+    {
+      "id": "ERR-132",
+      "title": "TRACE1406 exact isolated critical-point nondegeneracy",
+      "disposition": "Added explicit degree-16 residual polynomial modular squarefree certificate at i→10 mod101 and endpoint exclusions, with exact Bezout arrays and replay. This supplies the Morse input for the regular microscopic count without assuming it.",
+      "downstream": "Regular Planck-bin count and selected hybrid near-rotation union supported; no unequal critical or unmarked estimate.",
+      "authority": "record/audits/legacy_batch87_20261227/trace14041410.md"
+    },
+    {
+      "id": "ERR-133",
+      "title": "TRACE1411 fixed-cardinality rate and TRACE1416 eigenphase-only comparison scope",
+      "disposition": "Bounded-degree hypergeometric trace-polynomial interpolation and binomial Taylor error O(1/N) retain the conditional O(p_N) expectation rate. Arbitrarily slow r/N→0 yields qualitative entry flatness in the sharper eigenphase-only comparison; polynomial cap requires polynomial closeness.",
+      "downstream": "Free-projection concentration and nonnative comparison remain scoped.",
+      "authority": "record/audits/legacy_batch87_20261227/trace14111417.md"
+    },
+    {
+      "id": "ERR-134",
+      "title": "TRACE1424 finite stopping margin and TRACE1468 alias coefficient",
+      "disposition": "Large segment case uses a fixed short subsegment and K>D_*max(C_*,C/l_*), so the varying-stop hole proof remains uniform. Alias summation retains coefficient 10^6 tau, not the unjustified smaller 10^5; the final off-cone bound already used 10^6.",
+      "downstream": "Finite stopped FUP strata and inverse-log signed recurrence unchanged.",
+      "authority": "record/audits/legacy_batch87_20261227/trace14181424.md"
+    },
+    {
+      "id": "ERR-135",
+      "title": "TRACE1481 Weyl commutator display and thermodynamic input links",
+      "disposition": "The omitted left-hand side of the Weyl commutator display is restored. The mathematical signs agree with the literal Weyl product; the Parry–Pollicott input for the later balanced/sewing claims is explicitly indexed.",
+      "downstream": "Fixed smooth-symbol normal forms and selected balanced cancellation scopes remain unchanged.",
+      "authority": "record/audits/legacy_batch90_20261227/trace14811487.md"
     }
   ]
 }

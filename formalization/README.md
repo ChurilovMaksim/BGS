@@ -796,8 +796,10 @@ Exact-head compilation is required.
 
 `Bgs/LegacyAuditRareClockArithmetic.lean`: source for the exact rare-clock sign orientation (TRACE822), positive denominator margin (TRACE672), four rational one-Abel guards and final weighted floor (TRACE806). Exact-head compilation passed on 237619bf, [workflow 52066833698](https://github.com/ChurilovMaksim/BGS/actions/runs/52066833698) (formalization job). The physical decomposition, unitary operator estimate, and complete BGS limit are not claimed formalized.
 
-`Bgs/LegacyBispectrumWeightedCharacter.lean`: TRACE-1165 finite convex-average character selection and quantitative real denominator/modulus inequalities. Pending exact-head compilation; the complex Fourier identities and full spectral inversion theorem are not claimed formalized.
+`Bgs/LegacyBispectrumWeightedCharacter.lean`: TRACE-1165 finite convex-average character selection and quantitative real denominator/modulus inequalities. Exact-head compilation passed at 146bc07b, [workflow 52072682757](https://github.com/ChurilovMaksim/BGS/actions/runs/52072682757), formalization job 161013724793. The complex Fourier identities and full spectral inversion theorem are not claimed formalized.
 
-`Bgs/LegacyMarkovFibreCardinality.lean`: finite injective-endpoint cardinal bound used in the TRACE-406 Markov coding audit; pending exact-head compilation. The hyperbolic construction, expansivity, splicing and Livšic theorem are separate analytic inputs.
+`Bgs/LegacyMarkovFibreCardinality.lean`: finite injective-endpoint cardinal bound used in the TRACE-406 Markov coding audit; compilation passed at a3d88d0f, [workflow 52074420941](https://github.com/ChurilovMaksim/BGS/actions/runs/52074420941), formalization job 161016507404. The hyperbolic construction, expansivity, splicing and Livšic theorem are separate analytic inputs.
 
 `Bgs/LegacyHammingDomain.lean`: TRACE-1377 exact two-word quadratic sign on and beyond the physical dephasing domain; pending exact-head compilation. It is a finite constituent and counterexample, not the full occupation theorem.
+
+`Bgs/LegacyCriticalSquarefree.lean`: TRACE-1406 exact coefficient Bezout identities modulo 101 and endpoint exclusions for the two critical polynomials, pending exact-head compilation. The symbolic reduction from the native generator and analytic Morse implication are separate proof steps.

@@ -1,0 +1,448 @@
+{
+  "schema": "bgs-historical-baseline-audit-v1",
+  "date": "2026-12-27",
+  "reviewed_base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "scope": "Complete disposition coverage of the original historical registry (TRACE through 1525); not proof of all registered claims, not current new-claim coverage, not a solution of BGS.",
+  "coverage": {
+    "registry_count": 1589,
+    "unique_reviewed_claims": 1589,
+    "complete_scoped_proof_reviews": 1531,
+    "partial_proof_reviews": 13,
+    "status_only_reviews": 45,
+    "reviewed_registered_states": {
+      "proved": 1516,
+      "conditional": 24,
+      "open": 42,
+      "verification-pending": 6,
+      "refuted": 1
+    },
+    "review_verdict_counts": {
+      "PASS_WITH_REGISTERED_SCOPE": 1530,
+      "STATUS_ONLY_OPEN_NOT_PROVED": 42,
+      "STATUS_ONLY_VERIFICATION_PENDING": 3,
+      "PARTIAL_PROOF_AUDIT": 13,
+      "PASS_REFUTATION_SCOPE": 1
+    },
+    "changed_direct_source_or_contract_requires_review": {},
+    "missing_current_source_snapshot": [],
+    "unreviewed_count": 0
+  },
+  "lean_links": {
+    "tested_head": "a3d88d0f922d3db387233d90f424f97c266fb0ab",
+    "workflow_run": 52074420941,
+    "job_id": 161016507404,
+    "compiled_links": 705,
+    "compiled_linked_claims": 572,
+    "scope": "individual identical constituent source links; no whole-claim inference"
+  },
+  "partial_claims": [
+    {
+      "id": "BGS-TRACE-173",
+      "scope": "Partial fresh archival certification audit: 372 stored subcases and exact 2232 ball envelopes, safe padded global maxima; no fresh complete Arb run, raw serialized numbers not literal outward bounds; explicit arithmetic assumptions and distinct threshold for 2mχ.",
+      "audit": "record/audits/legacy_batch12_20261227/trace170176.md",
+      "receipt": "record/audits/legacy_batch12_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_trace170176.py"
+    },
+    {
+      "id": "BGS-TRACE-208",
+      "scope": "Independent exact scalar redecision of eight archived padded contour certificates and input hashes; actual large matrices not rebuilt, Arb absent; fresh full audit partial.",
+      "audit": "record/audits/legacy_batch13_20261227/trace206212.md",
+      "receipt": "record/audits/legacy_batch13_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_trace206212.py"
+    },
+    {
+      "id": "BGS-TRACE-223",
+      "scope": "Partial fresh audit of 134 archived spectral certificates, exact rational redecisions and hashes pass; raw large matrices not rebuilt. Correct inward eigenvalue upper endpoint to 1.2835952327 or weaker.",
+      "audit": "record/audits/legacy_batch14_20261227/trace220226.md",
+      "receipt": "record/audits/legacy_batch14_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_trace220226.py"
+    },
+    {
+      "id": "BGS-TRACE-290",
+      "scope": "Green kernel sign/index corrected; max principle exact and archived CA rates not new Arb replay.",
+      "audit": "record/audits/legacy_batch17_20261227/trace290296.md",
+      "receipt": "record/audits/legacy_batch17_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_trace290296_replay.py"
+    },
+    {
+      "id": "BGS-TRACE-295",
+      "scope": "Archived finite cell coverage and outward scalar margins only; original full Arb matrices not rebuilt.",
+      "audit": "record/audits/legacy_batch17_20261227/trace290296.md",
+      "receipt": "record/audits/legacy_batch17_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_trace290296_replay.py"
+    },
+    {
+      "id": "BGS-TRACE-307",
+      "scope": "Independent exact postprocess of 1350 boxes, raw chain input vectors absent; partial fresh full replay.",
+      "audit": "record/audits/legacy_batch18_20261227/trace304310.md",
+      "receipt": "record/audits/legacy_batch18_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_trace304310_scalars.py"
+    },
+    {
+      "id": "BGS-TRACE-326",
+      "scope": "Exact outward disk redecision including all-G tail summation; original chain arrays unavailable, partial full replay.",
+      "audit": "record/audits/legacy_batch19_20261227/trace326332.md",
+      "receipt": "record/audits/legacy_batch19_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_trace326332_boxsum.py"
+    },
+    {
+      "id": "BGS-TRACE-327",
+      "scope": "Analytic telescoping/Gronwall and tail proof reviewed; required original spectral/anchor arrays unavailable.",
+      "audit": "record/audits/legacy_batch19_20261227/trace326332.md",
+      "receipt": "record/audits/legacy_batch19_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_trace326332_boxsum.py"
+    },
+    {
+      "id": "BGS-TRACE-335",
+      "scope": "Two-sided projection conversion algebra and archived 1350 coded/1560 jobs scalar bounds; no fresh raw Arb chain.",
+      "audit": "record/audits/legacy_batch19_20261227/trace333339.md",
+      "receipt": "record/audits/legacy_batch19_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_trace333339_replay.py"
+    },
+    {
+      "id": "BGS-TRACE-340",
+      "scope": "Partial original P2 source missing; exact factorization conditional on M, inherited KP constants.",
+      "audit": "record/audits/legacy_batch19_20261227/trace340346.md",
+      "receipt": "record/audits/legacy_batch19_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_trace340346_replay.py"
+    },
+    {
+      "id": "BGS-TRACE-639",
+      "scope": "Exact general finite cardinal injection for the conditional additive menu; missing physical phase module and relay remain pending.",
+      "audit": "record/audits/legacy_batch47_20261227/trace639-finite-lemma.md",
+      "receipt": "record/audits/legacy_batch47_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_trace634640_independent_guards.py"
+    },
+    {
+      "id": "BGS-TRACE-641",
+      "scope": "Same-radius local opposite signs verified. Near-linear explicit disjoint combinatorial masks need absent first-schedule bad-mark estimate Y; conditional repair only. 644 independently derives its natural minimum-break signs without this palette.",
+      "audit": "record/audits/legacy_batch36_20261227/trace641647.md",
+      "receipt": "record/audits/legacy_batch36_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_trace641647_replay.py"
+    },
+    {
+      "id": "BGS-TRACE-658",
+      "scope": "Positive uncut natural triple crossover: essential compound-run source Q unavailable, actual V_z mass, uniqueness and growing profile not established by fixed/log results; pending complete proof.",
+      "audit": "record/audits/legacy_batch38_20261227/trace655661.md",
+      "receipt": "record/audits/legacy_batch38_20261227/review_receipt.json",
+      "finite_replay": "computations/verification/replay_legacy_trace655661_independent_guards.py"
+    }
+  ],
+  "status_only_claims": [
+    {
+      "id": "BGS-BGS-001",
+      "scope": "Reviewed existing statement and closure boundary only; no proof or state change.",
+      "audit": "record/audits/legacy_batch3_20261227/open_scope.md",
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-CAYLEY-005",
+      "scope": "Still open pointwise sparse/intermediate centered Cayley energy target; exact finite controls are not proof.",
+      "audit": "record/audits/legacy_batch15_20261227/cayley005_info001.md",
+      "receipt": "record/audits/legacy_batch15_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-INFO-001",
+      "scope": "Still open varying-channel full minimax transition; exact binary-pair controls are not proof.",
+      "audit": "record/audits/legacy_batch15_20261227/cayley005_info001.md",
+      "receipt": "record/audits/legacy_batch15_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-RES-003",
+      "scope": "Reviewed existing statement and closure boundary only; no proof or state change.",
+      "audit": "record/audits/legacy_batch3_20261227/open_scope.md",
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-005",
+      "scope": "Reviewed existing statement and closure boundary only; no proof or state change.",
+      "audit": "record/audits/legacy_batch3_20261227/open_scope.md",
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-055",
+      "scope": "Historical submission remains verification-pending; no theorem certified or promotion.",
+      "audit": "record/audits/legacy_batch5_20261227/trace028029053055.md",
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "registered_state": "verification-pending"
+    },
+    {
+      "id": "BGS-TRACE-136",
+      "scope": "Reviewed conjectural/diagnostic scope only; no identification of actual evolution or full proof.",
+      "audit": "record/audits/legacy_batch8_20261227/trace099-136140.md",
+      "receipt": "record/audits/legacy_batch8_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-137",
+      "scope": "Reviewed conjectural/diagnostic scope only; no identification of actual evolution or full proof.",
+      "audit": "record/audits/legacy_batch8_20261227/trace099-136140.md",
+      "receipt": "record/audits/legacy_batch8_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-148",
+      "scope": "Uniform fixed-pin signed summation remains open; fixed-order coefficient arithmetic cannot complete it.",
+      "audit": "record/audits/legacy_batch10_20261227/trace146150.md",
+      "receipt": "record/audits/legacy_batch10_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-155",
+      "scope": "General even Bsym strict deficit beyond checked examples remains open.",
+      "audit": "record/audits/legacy_batch10_20261227/trace151156.md",
+      "receipt": "record/audits/legacy_batch10_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-159",
+      "scope": "J0 large-eta coefficient limit remains open; finite numerical growth not proof.",
+      "audit": "record/audits/legacy_batch10_20261227/trace157162.md",
+      "receipt": "record/audits/legacy_batch10_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-161",
+      "scope": "Partial-band uniform smallest singular bound remains open.",
+      "audit": "record/audits/legacy_batch10_20261227/trace157162.md",
+      "receipt": "record/audits/legacy_batch10_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-162",
+      "scope": "Crossover conjecture retained; fixed-R law does not control joint R(p) or second-order coefficient; R→∞ neither proved necessary nor sufficient, no finite-R zero exclusion.",
+      "audit": "record/audits/legacy_batch10_20261227/trace157162.md",
+      "receipt": "record/audits/legacy_batch10_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-177",
+      "scope": "Historical numerical samples reviewed, exact scope m13 only η=10,25,50; no uniform eta or theorem.",
+      "audit": "record/audits/legacy_batch12_20261227/trace177183.md",
+      "receipt": "record/audits/legacy_batch12_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-180",
+      "scope": "Fixed-eta CLT open; not logically refuted by residual conjecture failure or finite moments.",
+      "audit": "record/audits/legacy_batch12_20261227/trace177183.md",
+      "receipt": "record/audits/legacy_batch12_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-181",
+      "scope": "Remaining ND composite/even classification open, m6 counterexample already known; no universal ND.",
+      "audit": "record/audits/legacy_batch12_20261227/trace177183.md",
+      "receipt": "record/audits/legacy_batch12_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-182",
+      "scope": "Partial certified finite spike from TRACE194/195, residual still open; add explicit evidence relation without asserting closure.",
+      "audit": "record/audits/legacy_batch12_20261227/trace177183.md",
+      "receipt": "record/audits/legacy_batch12_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-189",
+      "scope": "Numerical spectral investigation open, no theorem promotion.",
+      "audit": "record/audits/legacy_batch12_20261227/trace184190.md",
+      "receipt": "record/audits/legacy_batch12_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-190",
+      "scope": "Numerical formula evaluation open, not exact transcendental arithmetic.",
+      "audit": "record/audits/legacy_batch12_20261227/trace184190.md",
+      "receipt": "record/audits/legacy_batch12_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-191",
+      "scope": "Open finite spectral observations; nine certificates/eight distinct eta, no general result.",
+      "audit": "record/audits/legacy_batch13_20261227/trace191197.md",
+      "receipt": "record/audits/legacy_batch13_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-192",
+      "scope": "Numerical residual attribution open; later finite positive shares do not certify remaining residual.",
+      "audit": "record/audits/legacy_batch13_20261227/trace191197.md",
+      "receipt": "record/audits/legacy_batch13_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-202",
+      "scope": "Open finite numerical observation; no theorem promotion.",
+      "audit": "record/audits/legacy_batch13_20261227/trace198205.md",
+      "receipt": "record/audits/legacy_batch13_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-205",
+      "scope": "Open resonance taxonomy/mean heuristic, φ(h)=h^{1−o(1)}, divisor harmonic factor not uniform O(1) at k1, strict rate thresholds only.",
+      "audit": "record/audits/legacy_batch13_20261227/trace198205.md",
+      "receipt": "record/audits/legacy_batch13_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-206",
+      "scope": "Frozen R′ open; original global R refuted in different diagonal scope.",
+      "audit": "record/audits/legacy_batch13_20261227/trace206212.md",
+      "receipt": "record/audits/legacy_batch13_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-210",
+      "scope": "R_NSW remains open; logical equivalence with finiteness of NSW primes via 209, not a resolution.",
+      "audit": "record/audits/legacy_batch13_20261227/trace206212.md",
+      "receipt": "record/audits/legacy_batch13_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-220",
+      "scope": "Frozen variant R′_A remains open; scope and numerical diagnostics only.",
+      "audit": "record/audits/legacy_batch14_20261227/trace220226.md",
+      "receipt": "record/audits/legacy_batch14_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-232",
+      "scope": "Frozen negative remainder hypothesis remains open.",
+      "audit": "record/audits/legacy_batch14_20261227/trace227233.md",
+      "receipt": "record/audits/legacy_batch14_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-233",
+      "scope": "Rational angle irrationality remains open; outward interval [0.88797590,0.88797627] excludes denominator<1339 exactly, not irrationality.",
+      "audit": "record/audits/legacy_batch14_20261227/trace227233.md",
+      "receipt": "record/audits/legacy_batch14_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-239",
+      "scope": "Intermediate open-level remainder hypothesis remains open; numerical cutoff feasibility not existence.",
+      "audit": "record/audits/legacy_batch14_20261227/trace234240.md",
+      "receipt": "record/audits/legacy_batch14_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-247",
+      "scope": "C1 remains open, fixed k OP not growing-k proof.",
+      "audit": "record/audits/legacy_batch17_20261227/trace241247.md",
+      "receipt": "record/audits/legacy_batch17_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-256",
+      "scope": "H_mean remains open. Composite premise covers every included level and actual weighted amplitude.",
+      "audit": "record/audits/legacy_batch17_20261227/trace255261.md",
+      "receipt": "record/audits/legacy_batch17_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-274",
+      "scope": "16-family all-level inclusion remains open.",
+      "audit": "record/audits/legacy_batch17_20261227/trace269275.md",
+      "receipt": "record/audits/legacy_batch17_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-276",
+      "scope": "Conditional pairing hypotheses C1-C4 not established.",
+      "audit": "record/audits/legacy_batch17_20261227/trace276282.md",
+      "receipt": "record/audits/legacy_batch17_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-282",
+      "scope": "Composite finite-ring extension remains open.",
+      "audit": "record/audits/legacy_batch17_20261227/trace276282.md",
+      "receipt": "record/audits/legacy_batch17_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-287",
+      "scope": "Omega open, sum over each actual included open level and all nonzero beta, not primitive only.",
+      "audit": "record/audits/legacy_batch17_20261227/trace283289.md",
+      "receipt": "record/audits/legacy_batch17_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-298",
+      "scope": "Open normalized/twisted mean, actual cross has extra trace factor, q exactly divides h for stated weight.",
+      "audit": "record/audits/legacy_batch18_20261227/trace297303.md",
+      "receipt": "record/audits/legacy_batch18_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-300",
+      "scope": "H1 open; finite lambda carry reduction not general epsilon-adic joint gas estimate.",
+      "audit": "record/audits/legacy_batch18_20261227/trace297303.md",
+      "receipt": "record/audits/legacy_batch18_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-301",
+      "scope": "KP theorem hypotheses correct but unproved for actual renormalized activities.",
+      "audit": "record/audits/legacy_batch18_20261227/trace297303.md",
+      "receipt": "record/audits/legacy_batch18_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-303",
+      "scope": "Open composite isotropic/mixed classes, squarefree/primitive axis scope; p31 proper divisor arithmetic not H5 closure.",
+      "audit": "record/audits/legacy_batch18_20261227/trace297303.md",
+      "receipt": "record/audits/legacy_batch18_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-304",
+      "scope": "H6 remains open; no completed all-level input.",
+      "audit": "record/audits/legacy_batch18_20261227/trace304310.md",
+      "receipt": "record/audits/legacy_batch18_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-305",
+      "scope": "H7* aggregate other levels remains open, finite local floors not proof.",
+      "audit": "record/audits/legacy_batch18_20261227/trace304310.md",
+      "receipt": "record/audits/legacy_batch18_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-306",
+      "scope": "H8 open; strict downward log thresholds and explicit fixed slack.",
+      "audit": "record/audits/legacy_batch18_20261227/trace304310.md",
+      "receipt": "record/audits/legacy_batch18_20261227/review_receipt.json",
+      "registered_state": "open"
+    },
+    {
+      "id": "BGS-TRACE-320",
+      "scope": "Verification pending; finite arithmetic eligibility not sufficient exponent proof.",
+      "audit": "record/audits/legacy_batch18_20261227/trace318325.md",
+      "receipt": "record/audits/legacy_batch18_20261227/review_receipt.json",
+      "registered_state": "verification-pending"
+    },
+    {
+      "id": "BGS-TRACE-324",
+      "scope": "Verification pending; no certified finite coverage or actual family positivity.",
+      "audit": "record/audits/legacy_batch18_20261227/trace318325.md",
+      "receipt": "record/audits/legacy_batch18_20261227/review_receipt.json",
+      "registered_state": "verification-pending"
+    },
+    {
+      "id": "BGS-TRACE-336",
+      "scope": "H1 remains open in the stated joint gas and alias sense.",
+      "audit": "record/audits/legacy_batch19_20261227/trace333339.md",
+      "receipt": "record/audits/legacy_batch19_20261227/review_receipt.json",
+      "registered_state": "open"
+    }
+  ]
+}
