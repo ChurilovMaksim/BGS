@@ -33,9 +33,9 @@ at their recorded paths; identical bytes can have different provenance.
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1519 |
+| proved | 1516 |
 | refuted | 1 |
-| verification-pending | 3 |
+| verification-pending | 6 |
 
 “Proved” reports the project registry at its stated scope, not external refereeing.
 No state is inferred for an unregistered note. Read its proof and the full ledger.
@@ -1125,9 +1125,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact bipartite matching through a sublinear interface](../mathematics/fixed-map/physical_native_dense_phase_portal_protocol.md) | Consult proof and full ledger |
 | [Integer certificate of the physical four- and five-cycle signs](../mathematics/fixed-map/physical_native_dense_phase_run_kernel.md) | Consult proof and full ledger |
 | [Sharp exponent of what the labelled encounter array and the other root reveal](../mathematics/fixed-map/physical_native_dense_phase_sharp_information_exponent.md) | `BGS-TRACE-629` (proved) |
-| [Two signs at the same physical radius in near-linear incidence masks](../mathematics/fixed-map/physical_native_dense_phase_signed_palette.md) | `BGS-TRACE-641` (proved) |
+| [Two signs at the same physical radius in near-linear incidence masks](../mathematics/fixed-map/physical_native_dense_phase_signed_palette.md) | `BGS-TRACE-641` (verification-pending) |
 | [Stretched-exponential conditional angular resolution for the quantum encounter array](../mathematics/fixed-map/physical_native_dense_phase_stretched_angular_resolution.md) | Consult proof and full ledger |
-| [Two freely prescribed individual phases at the full support exponent](../mathematics/fixed-map/physical_native_dense_phase_two_angles_full.md) | `BGS-TRACE-639` (proved) |
+| [Two freely prescribed individual phases at the full support exponent](../mathematics/fixed-map/physical_native_dense_phase_two_angles_full.md) | `BGS-TRACE-639` (verification-pending) |
 | [Optional extensive exchange version: exact interaction expansion and occupation-class pairing](../mathematics/fixed-map/physical_native_dense_polymer.md) | `BGS-TRACE-917` (proved) |
 | [Spatial testing of the actual signed distinct-primitive complement](../mathematics/fixed-map/physical_native_dense_position_primitive_complement.md) | `BGS-TRACE-751` (proved) |
 | [True exponential relink compensation survives the W6 dense nonradical exclusions](../mathematics/fixed-map/physical_native_dense_survivor_relink.md) | `BGS-TRACE-908` (proved) |
@@ -1524,7 +1524,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Positive-typical different-ordered-itinerary cubes by exact protected-word swaps](../mathematics/fixed-map/physical_native_typical_symbolic_geometry.md) | `BGS-TRACE-920` (proved) |
 | [Conditional physical phase law on a repeated four-word type, and typical Hall-cube signed cancellation](../mathematics/fixed-map/physical_native_typical_symbolic_phase.md) | `BGS-TRACE-921` (proved) |
 | [Uncorrected physical orbit sum: a unitary realization and its spectral response](../mathematics/fixed-map/physical_native_uncorrected_orbit_spectral_response.md) | `BGS-TRACE-847` (proved) |
-| [The uncut triple crossover for the physical minimum](../mathematics/fixed-map/physical_native_uncut_natural_triple_crossover.md) | `BGS-TRACE-658` (proved) |
+| [The uncut triple crossover for the physical minimum](../mathematics/fixed-map/physical_native_uncut_natural_triple_crossover.md) | `BGS-TRACE-658` (verification-pending) |
 | [A lower bound for the unmarked no-meeting subtotal with a positive clock](../mathematics/fixed-map/physical_native_uncut_positive_no_meet_lower.md) | `BGS-TRACE-870` (proved) |
 | [All-time microscopic force screening and shadowing of bare periodic differences](../mathematics/fixed-map/physical_native_uniform_force_shadowing.md) | `BGS-TRACE-472` (proved) |
 | [Uniform mixed trace cancellation and coherent return deletion](../mathematics/fixed-map/physical_native_uniform_mixed_trace_and_return_deletion.md) | `BGS-TRACE-787` (proved) |

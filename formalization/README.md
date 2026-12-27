@@ -789,3 +789,5 @@ Exact-head compilation is required.
 ### Historical scalar guard (2026-12-27)
 
 `Bgs/LegacyAuditPositivePart.lean`: positive-part square bound, explicit negative-lower-bound falsifier, and real quadratic completion/offset counterexample (TRACE-275). It does not certify the complex transfer families or full conditional assembly. Exact-head Lean compilation passed for this constituent, with the [verified source-bound receipt](../record/audits/legacy_lean_ci_receipts_20261227.json).
+
+`Bgs/LegacyAuditDyadicGuard.lean`: exact integer margins for the clean dyadic Hilbert-block Schur estimate (TRACE-505), including the far-block prefactor and weight exponents. The real-variable Dyson/Schur proof is separate in the [supplemental independent review](../record/audits/legacy_batch37_20261227/trace505-precursor.md). New module awaiting exact-head compilation; no whole-claim Lean proof is asserted.
