@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December relay: source recovery and new scoped folded-rank, Clark pin, native product factors, W6 lattice and information-rigidity results. Full signed native BGS remains open; see the registry and evidence for exact pending/verified boundaries.
+
+
 [TRACE-1860](fixed-map/native_sparse_lag_arithmetic_conditioning.md) Actual short sparse-lag arithmetic conditioning and growing-width primary carry removal; [TRACE-1861](fixed-map/native_mixed_conductor_polynomial_preimages.md) Mixed-conductor arithmetic removal through sparse polynomial pullback at arbitrary prime support; [TRACE-1862](fixed-map/native_critical_sparse_carry_signed_entropy.md) Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor; [TRACE-1863](fixed-map/native_positive_density_clustered_carry_cancellation.md) Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks. All within stated scopes.
 
 
@@ -1140,7 +1143,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1781 registered claims: 1711 proved, 3 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1795 registered claims: 1724 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1307,7 +1310,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1671 claims)
+### TRACE family (1685 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2982,5 +2985,19 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1861` | **PROVED** | Mixed-conductor arithmetic removal through sparse polynomial pullback at arbitrary prime support |
 | `BGS-TRACE-1862` | **PROVED** | Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor |
 | `BGS-TRACE-1863` | **PROVED** | Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks |
+| `BGS-TRACE-1864` | **PROVED** | Sharp critical harmonic matched transport and finite native n=33 cap |
+| `BGS-TRACE-1865` | **PROVED** | Exact centered spectral winding variance and sharp critical harmonic interpolation |
+| `BGS-TRACE-1866` | **VERIFICATION-PENDING** | Bandlimited winding highpass across a positive density clock |
+| `BGS-TRACE-1867` | **PROVED** | Counting-staircase equivalence for native bare-hierarchy growing matching and Planck log |
+| `BGS-TRACE-1868` | **PROVED** | Literal primitive-ground one-copy Planck logarithm and matched L²/L⁴ sectors |
+| `BGS-TRACE-1869` | **PROVED** | Dimension-free regularized Clark mean and exact physical Krylov transfer |
+| `BGS-TRACE-1870` | **PROVED** | Sharp topological entropy of centered carry intervals and signed physical cancellation |
+| `BGS-TRACE-1871` | **PROVED** | Actual native p23 clean Weyl contraction via exact symbol moments |
+| `BGS-TRACE-1872` | **PROVED** | Whole geometric primitive pair excision via alignment quotient entropy |
+| `BGS-TRACE-1876` | **PROVED** | Folded hyperbolic support–rank entropy and actual geometric incidence |
+| `BGS-TRACE-1877` | **PROVED** | Rank-one phase de-annealing, exact exterior floor count and pin transfer |
+| `BGS-TRACE-1878` | **PROVED** | Native continuous product factors, nonlinear graph exclusion and entropy smoothing |
+| `BGS-TRACE-1879` | **PROVED** | Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover |
+| `BGS-TRACE-1880` | **PROVED** | Random-origin information rigidity and sharp finite-spectrum coding horizon |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

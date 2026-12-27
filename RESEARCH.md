@@ -1,5 +1,8 @@
 # BGS research brief
 
+28 December relay: source recovery and new scoped folded-rank, Clark pin, native product factors, W6 lattice and information-rigidity results. Full signed native BGS remains open; see the registry and evidence for exact pending/verified boundaries.
+
+
 TRACE1860–1863 establish genuine primary and mixed conductor removal, entire-prefix sparse signed deletion with sharp positive entropy, and exponential-cardinality clustered positive-density signed removal on literal fixed-coupling clocks, including explicitly bounded distinct-primitive ground masks. No generic dense signed cancellation, native weak harmonic upper, or BGS resolution.
 
 

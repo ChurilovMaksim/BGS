@@ -1,0 +1,655 @@
+{
+  "scope": "Fresh isolated exact checkpoint source replays; not full integrated-head CI or full analytic proof. Optimized failures expected. Mathlib modules compile only in pinned dependency environment; no false pass.",
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "replays": [
+    {
+      "path": "fourth-wave/check_native_clean_high_power.py",
+      "mode": "normal",
+      "command": [
+        "python3",
+        "-B",
+        "fourth-wave/check_native_clean_high_power.py"
+      ],
+      "source_sha256": "ee23e8765eb23b0226d68f6e20c9cf2a9093324d8b540ad01e2aac7969368362",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 4.551,
+      "receipt": "fresh-replays/fourth-wave--check_native_clean_high_power.py--normal.txt",
+      "receipt_sha256": "3ffe9c4d65c126ac6422ad356c60e4991087bddc129bd08aa20d0686b3a794a2"
+    },
+    {
+      "path": "fourth-wave/check_native_clean_high_power.py",
+      "mode": "-O",
+      "command": [
+        "python3",
+        "-B",
+        "-O",
+        "fourth-wave/check_native_clean_high_power.py"
+      ],
+      "source_sha256": "ee23e8765eb23b0226d68f6e20c9cf2a9093324d8b540ad01e2aac7969368362",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.137,
+      "receipt": "fresh-replays/fourth-wave--check_native_clean_high_power.py--O.txt",
+      "receipt_sha256": "497c63b084e56d60fcf7a04e28c7e2f9afaac6807edbe92aaa84ed097d84940f"
+    },
+    {
+      "path": "fourth-wave/check_native_clean_high_power.py",
+      "mode": "-OO",
+      "command": [
+        "python3",
+        "-B",
+        "-OO",
+        "fourth-wave/check_native_clean_high_power.py"
+      ],
+      "source_sha256": "ee23e8765eb23b0226d68f6e20c9cf2a9093324d8b540ad01e2aac7969368362",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.118,
+      "receipt": "fresh-replays/fourth-wave--check_native_clean_high_power.py--OO.txt",
+      "receipt_sha256": "497c63b084e56d60fcf7a04e28c7e2f9afaac6807edbe92aaa84ed097d84940f"
+    },
+    {
+      "path": "fourth-wave/check_native_topological_cluster_entropy.py",
+      "mode": "normal",
+      "command": [
+        "python3",
+        "-B",
+        "fourth-wave/check_native_topological_cluster_entropy.py"
+      ],
+      "source_sha256": "a0a47057323f60eeb12e157ab656be269bee192b579bd45d403ee4b103365363",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 1.607,
+      "receipt": "fresh-replays/fourth-wave--check_native_topological_cluster_entropy.py--normal.txt",
+      "receipt_sha256": "fbaffc1aea172ebeb1ee03c8b0d504b464900a51532d5de806d1058c6e46db98"
+    },
+    {
+      "path": "fourth-wave/check_native_topological_cluster_entropy.py",
+      "mode": "-O",
+      "command": [
+        "python3",
+        "-B",
+        "-O",
+        "fourth-wave/check_native_topological_cluster_entropy.py"
+      ],
+      "source_sha256": "a0a47057323f60eeb12e157ab656be269bee192b579bd45d403ee4b103365363",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.052,
+      "receipt": "fresh-replays/fourth-wave--check_native_topological_cluster_entropy.py--O.txt",
+      "receipt_sha256": "db1bbcff77ac5023632cb9d1109b46fa467dbb689f2b9b929384480fbd81d017"
+    },
+    {
+      "path": "fourth-wave/check_native_topological_cluster_entropy.py",
+      "mode": "-OO",
+      "command": [
+        "python3",
+        "-B",
+        "-OO",
+        "fourth-wave/check_native_topological_cluster_entropy.py"
+      ],
+      "source_sha256": "a0a47057323f60eeb12e157ab656be269bee192b579bd45d403ee4b103365363",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.022,
+      "receipt": "fresh-replays/fourth-wave--check_native_topological_cluster_entropy.py--OO.txt",
+      "receipt_sha256": "db1bbcff77ac5023632cb9d1109b46fa467dbb689f2b9b929384480fbd81d017"
+    },
+    {
+      "path": "fourth-wave/follow-up/audit/check_native_clean_twenty_one.py",
+      "mode": "normal",
+      "command": [
+        "python3",
+        "-B",
+        "fourth-wave/follow-up/audit/check_native_clean_twenty_one.py"
+      ],
+      "source_sha256": "727c7fdcf52a0c563d7f2fda312cd495cedee46ac27a4f5301e2a5b7ec18f820",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 2.643,
+      "receipt": "fresh-replays/fourth-wave--follow-up--audit--check_native_clean_twenty_one.py--normal.txt",
+      "receipt_sha256": "1258564113a0f2e1b20a1b00fa00a47af0e3eb43ef4147538e8bfc072130202a"
+    },
+    {
+      "path": "fourth-wave/follow-up/audit/check_native_clean_twenty_one.py",
+      "mode": "-O",
+      "command": [
+        "python3",
+        "-B",
+        "-O",
+        "fourth-wave/follow-up/audit/check_native_clean_twenty_one.py"
+      ],
+      "source_sha256": "727c7fdcf52a0c563d7f2fda312cd495cedee46ac27a4f5301e2a5b7ec18f820",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.022,
+      "receipt": "fresh-replays/fourth-wave--follow-up--audit--check_native_clean_twenty_one.py--O.txt",
+      "receipt_sha256": "658ff55af2b8851df0f8fde7043be9ccc6b5e6157ae1260beff012b5815e091a"
+    },
+    {
+      "path": "fourth-wave/follow-up/audit/check_native_clean_twenty_one.py",
+      "mode": "-OO",
+      "command": [
+        "python3",
+        "-B",
+        "-OO",
+        "fourth-wave/follow-up/audit/check_native_clean_twenty_one.py"
+      ],
+      "source_sha256": "727c7fdcf52a0c563d7f2fda312cd495cedee46ac27a4f5301e2a5b7ec18f820",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.023,
+      "receipt": "fresh-replays/fourth-wave--follow-up--audit--check_native_clean_twenty_one.py--OO.txt",
+      "receipt_sha256": "658ff55af2b8851df0f8fde7043be9ccc6b5e6157ae1260beff012b5815e091a"
+    },
+    {
+      "path": "fourth-wave/follow-up/coherence/check_multi_arc_quotient_entropy.py",
+      "mode": "normal",
+      "command": [
+        "python3",
+        "-B",
+        "fourth-wave/follow-up/coherence/check_multi_arc_quotient_entropy.py"
+      ],
+      "source_sha256": "ca90a3e0cc640080e75b845f3c219620fdbd853a0f7fa9d745e1b3625e66518f",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 1.312,
+      "receipt": "fresh-replays/fourth-wave--follow-up--coherence--check_multi_arc_quotient_entropy.py--normal.txt",
+      "receipt_sha256": "387cb937ff6f273c29933c7aec6851f2bb2e8cfcbcf31eab5da839e846e1a8f7"
+    },
+    {
+      "path": "fourth-wave/follow-up/coherence/check_multi_arc_quotient_entropy.py",
+      "mode": "-O",
+      "command": [
+        "python3",
+        "-B",
+        "-O",
+        "fourth-wave/follow-up/coherence/check_multi_arc_quotient_entropy.py"
+      ],
+      "source_sha256": "ca90a3e0cc640080e75b845f3c219620fdbd853a0f7fa9d745e1b3625e66518f",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.021,
+      "receipt": "fresh-replays/fourth-wave--follow-up--coherence--check_multi_arc_quotient_entropy.py--O.txt",
+      "receipt_sha256": "d4d1ead8f11f89960e70e21cc386b41b5db4b071ccbecaa132c72659a0e16526"
+    },
+    {
+      "path": "fourth-wave/follow-up/coherence/check_multi_arc_quotient_entropy.py",
+      "mode": "-OO",
+      "command": [
+        "python3",
+        "-B",
+        "-OO",
+        "fourth-wave/follow-up/coherence/check_multi_arc_quotient_entropy.py"
+      ],
+      "source_sha256": "ca90a3e0cc640080e75b845f3c219620fdbd853a0f7fa9d745e1b3625e66518f",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.036,
+      "receipt": "fresh-replays/fourth-wave--follow-up--coherence--check_multi_arc_quotient_entropy.py--OO.txt",
+      "receipt_sha256": "d4d1ead8f11f89960e70e21cc386b41b5db4b071ccbecaa132c72659a0e16526"
+    },
+    {
+      "path": "fourth-wave/follow-up/coherence/check_whole_geometric_cluster_pairs.py",
+      "mode": "normal",
+      "command": [
+        "python3",
+        "-B",
+        "fourth-wave/follow-up/coherence/check_whole_geometric_cluster_pairs.py"
+      ],
+      "source_sha256": "e92ccd102acb98d5180d42be4c6389593109c160542a5289fd389019649117b7",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 9.739,
+      "receipt": "fresh-replays/fourth-wave--follow-up--coherence--check_whole_geometric_cluster_pairs.py--normal.txt",
+      "receipt_sha256": "ce7b9563c3b181e22dae49c2e06e42f6f2c34bf2f473a2742d20843fecf676ba"
+    },
+    {
+      "path": "fourth-wave/follow-up/coherence/check_whole_geometric_cluster_pairs.py",
+      "mode": "-O",
+      "command": [
+        "python3",
+        "-B",
+        "-O",
+        "fourth-wave/follow-up/coherence/check_whole_geometric_cluster_pairs.py"
+      ],
+      "source_sha256": "e92ccd102acb98d5180d42be4c6389593109c160542a5289fd389019649117b7",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.043,
+      "receipt": "fresh-replays/fourth-wave--follow-up--coherence--check_whole_geometric_cluster_pairs.py--O.txt",
+      "receipt_sha256": "685387966777daf036956ad4c0cd4cbc47752973bf23bc60f7bf9760f09a3048"
+    },
+    {
+      "path": "fourth-wave/follow-up/coherence/check_whole_geometric_cluster_pairs.py",
+      "mode": "-OO",
+      "command": [
+        "python3",
+        "-B",
+        "-OO",
+        "fourth-wave/follow-up/coherence/check_whole_geometric_cluster_pairs.py"
+      ],
+      "source_sha256": "e92ccd102acb98d5180d42be4c6389593109c160542a5289fd389019649117b7",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.026,
+      "receipt": "fresh-replays/fourth-wave--follow-up--coherence--check_whole_geometric_cluster_pairs.py--OO.txt",
+      "receipt_sha256": "685387966777daf036956ad4c0cd4cbc47752973bf23bc60f7bf9760f09a3048"
+    },
+    {
+      "path": "fourth-wave/follow-up/pinned/replay_clean_high_power.py",
+      "mode": "normal",
+      "command": [
+        "python3",
+        "-B",
+        "fourth-wave/follow-up/pinned/replay_clean_high_power.py"
+      ],
+      "source_sha256": "4a08357408950dafcc04f430da03c72de9b08045e2f825cf8aa3126a9b67927e",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 7.293,
+      "receipt": "fresh-replays/fourth-wave--follow-up--pinned--replay_clean_high_power.py--normal.txt",
+      "receipt_sha256": "9b48940891dc8daed171110a880a9c59922eafb76c647bc3513f97489930de15"
+    },
+    {
+      "path": "fourth-wave/follow-up/pinned/replay_clean_high_power.py",
+      "mode": "-O",
+      "command": [
+        "python3",
+        "-B",
+        "-O",
+        "fourth-wave/follow-up/pinned/replay_clean_high_power.py"
+      ],
+      "source_sha256": "4a08357408950dafcc04f430da03c72de9b08045e2f825cf8aa3126a9b67927e",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.027,
+      "receipt": "fresh-replays/fourth-wave--follow-up--pinned--replay_clean_high_power.py--O.txt",
+      "receipt_sha256": "67f6fea123cd3eac8437500b1a2fda0d7ee2f2a525d7d292950e377dad4152ef"
+    },
+    {
+      "path": "fourth-wave/follow-up/pinned/replay_clean_high_power.py",
+      "mode": "-OO",
+      "command": [
+        "python3",
+        "-B",
+        "-OO",
+        "fourth-wave/follow-up/pinned/replay_clean_high_power.py"
+      ],
+      "source_sha256": "4a08357408950dafcc04f430da03c72de9b08045e2f825cf8aa3126a9b67927e",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.025,
+      "receipt": "fresh-replays/fourth-wave--follow-up--pinned--replay_clean_high_power.py--OO.txt",
+      "receipt_sha256": "67f6fea123cd3eac8437500b1a2fda0d7ee2f2a525d7d292950e377dad4152ef"
+    },
+    {
+      "path": "third-wave/coherence/check_critical_prefix_transport.py",
+      "mode": "normal",
+      "command": [
+        "python3",
+        "-B",
+        "third-wave/coherence/check_critical_prefix_transport.py"
+      ],
+      "source_sha256": "36f4d0b0aee48a525cc1fd71c4cc81530d304de2894a33877d1a9592f86874aa",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 1.926,
+      "receipt": "fresh-replays/third-wave--coherence--check_critical_prefix_transport.py--normal.txt",
+      "receipt_sha256": "2b213393a7999ae0d12d780d2d96365a81936d26e46567da18da74ddd9fe9e15"
+    },
+    {
+      "path": "third-wave/coherence/check_critical_prefix_transport.py",
+      "mode": "-O",
+      "command": [
+        "python3",
+        "-B",
+        "-O",
+        "third-wave/coherence/check_critical_prefix_transport.py"
+      ],
+      "source_sha256": "36f4d0b0aee48a525cc1fd71c4cc81530d304de2894a33877d1a9592f86874aa",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.02,
+      "receipt": "fresh-replays/third-wave--coherence--check_critical_prefix_transport.py--O.txt",
+      "receipt_sha256": "534b54e90b807d022eb12c7d33d8dddf87e1f696b7314981ad9297a5330d79d6"
+    },
+    {
+      "path": "third-wave/coherence/check_critical_prefix_transport.py",
+      "mode": "-OO",
+      "command": [
+        "python3",
+        "-B",
+        "-OO",
+        "third-wave/coherence/check_critical_prefix_transport.py"
+      ],
+      "source_sha256": "36f4d0b0aee48a525cc1fd71c4cc81530d304de2894a33877d1a9592f86874aa",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.016,
+      "receipt": "fresh-replays/third-wave--coherence--check_critical_prefix_transport.py--OO.txt",
+      "receipt_sha256": "534b54e90b807d022eb12c7d33d8dddf87e1f696b7314981ad9297a5330d79d6"
+    },
+    {
+      "path": "third-wave/follow-up/coherence/check_winding_variance_interpolation.py",
+      "mode": "normal",
+      "command": [
+        "python3",
+        "-B",
+        "third-wave/follow-up/coherence/check_winding_variance_interpolation.py"
+      ],
+      "source_sha256": "c2ddda0ccfe47eb3b7ad02c0cd63bb47c4dbe4f33eac49b3b1108b2d5b38b5fc",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 1.253,
+      "receipt": "fresh-replays/third-wave--follow-up--coherence--check_winding_variance_interpolation.py--normal.txt",
+      "receipt_sha256": "105bb4eb430087bf3875925314727ee04ada8b2ff19144da59cebd2c62d79ba1"
+    },
+    {
+      "path": "third-wave/follow-up/coherence/check_winding_variance_interpolation.py",
+      "mode": "-O",
+      "command": [
+        "python3",
+        "-B",
+        "-O",
+        "third-wave/follow-up/coherence/check_winding_variance_interpolation.py"
+      ],
+      "source_sha256": "c2ddda0ccfe47eb3b7ad02c0cd63bb47c4dbe4f33eac49b3b1108b2d5b38b5fc",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.019,
+      "receipt": "fresh-replays/third-wave--follow-up--coherence--check_winding_variance_interpolation.py--O.txt",
+      "receipt_sha256": "638dcbfb29c5a8baaa994ebdc373fe74c2a461d1acdb312ae7b1db3578bea1e4"
+    },
+    {
+      "path": "third-wave/follow-up/coherence/check_winding_variance_interpolation.py",
+      "mode": "-OO",
+      "command": [
+        "python3",
+        "-B",
+        "-OO",
+        "third-wave/follow-up/coherence/check_winding_variance_interpolation.py"
+      ],
+      "source_sha256": "c2ddda0ccfe47eb3b7ad02c0cd63bb47c4dbe4f33eac49b3b1108b2d5b38b5fc",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.018,
+      "receipt": "fresh-replays/third-wave--follow-up--coherence--check_winding_variance_interpolation.py--OO.txt",
+      "receipt_sha256": "638dcbfb29c5a8baaa994ebdc373fe74c2a461d1acdb312ae7b1db3578bea1e4"
+    },
+    {
+      "path": "third-wave/follow-up/pinned/replay_counting_staircase.py",
+      "mode": "normal",
+      "command": [
+        "python3",
+        "-B",
+        "third-wave/follow-up/pinned/replay_counting_staircase.py"
+      ],
+      "source_sha256": "a2969a65435c09aa26cc8db384cf35c3c8f43f0198eaa2ea24aa5254f5c844e6",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.809,
+      "receipt": "fresh-replays/third-wave--follow-up--pinned--replay_counting_staircase.py--normal.txt",
+      "receipt_sha256": "224924ca20b25da42601ff8ad31d4c1a6423d94dd2e4e188187f2dd3b019b256"
+    },
+    {
+      "path": "third-wave/follow-up/pinned/replay_counting_staircase.py",
+      "mode": "-O",
+      "command": [
+        "python3",
+        "-B",
+        "-O",
+        "third-wave/follow-up/pinned/replay_counting_staircase.py"
+      ],
+      "source_sha256": "a2969a65435c09aa26cc8db384cf35c3c8f43f0198eaa2ea24aa5254f5c844e6",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.021,
+      "receipt": "fresh-replays/third-wave--follow-up--pinned--replay_counting_staircase.py--O.txt",
+      "receipt_sha256": "690f5a567fdda09058093255836be14e3ecc41dffb856de0e8fc6d227cacc68f"
+    },
+    {
+      "path": "third-wave/follow-up/pinned/replay_counting_staircase.py",
+      "mode": "-OO",
+      "command": [
+        "python3",
+        "-B",
+        "-OO",
+        "third-wave/follow-up/pinned/replay_counting_staircase.py"
+      ],
+      "source_sha256": "a2969a65435c09aa26cc8db384cf35c3c8f43f0198eaa2ea24aa5254f5c844e6",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.02,
+      "receipt": "fresh-replays/third-wave--follow-up--pinned--replay_counting_staircase.py--OO.txt",
+      "receipt_sha256": "690f5a567fdda09058093255836be14e3ecc41dffb856de0e8fc6d227cacc68f"
+    },
+    {
+      "path": "third-wave/follow-up/pinned/replay_primitive_log_clark.py",
+      "mode": "normal",
+      "command": [
+        "python3",
+        "-B",
+        "third-wave/follow-up/pinned/replay_primitive_log_clark.py"
+      ],
+      "source_sha256": "8c6cad3494376c8b5647043babf7f6366498533e9d9f25d590ec255908cf973f",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.257,
+      "receipt": "fresh-replays/third-wave--follow-up--pinned--replay_primitive_log_clark.py--normal.txt",
+      "receipt_sha256": "98611b310c6a859c597df58e8771528e76cfefc7b7935517f198682d5dff7f68"
+    },
+    {
+      "path": "third-wave/follow-up/pinned/replay_primitive_log_clark.py",
+      "mode": "-O",
+      "command": [
+        "python3",
+        "-B",
+        "-O",
+        "third-wave/follow-up/pinned/replay_primitive_log_clark.py"
+      ],
+      "source_sha256": "8c6cad3494376c8b5647043babf7f6366498533e9d9f25d590ec255908cf973f",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.021,
+      "receipt": "fresh-replays/third-wave--follow-up--pinned--replay_primitive_log_clark.py--O.txt",
+      "receipt_sha256": "d624fd0cdde75820b475248ffd99bf87e5315778ea834e2a20104d5dd3b784e0"
+    },
+    {
+      "path": "third-wave/follow-up/pinned/replay_primitive_log_clark.py",
+      "mode": "-OO",
+      "command": [
+        "python3",
+        "-B",
+        "-OO",
+        "third-wave/follow-up/pinned/replay_primitive_log_clark.py"
+      ],
+      "source_sha256": "8c6cad3494376c8b5647043babf7f6366498533e9d9f25d590ec255908cf973f",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.018,
+      "receipt": "fresh-replays/third-wave--follow-up--pinned--replay_primitive_log_clark.py--OO.txt",
+      "receipt_sha256": "d624fd0cdde75820b475248ffd99bf87e5315778ea834e2a20104d5dd3b784e0"
+    },
+    {
+      "path": "third-wave/follow-up/root/check_bandlimited_winding_highpass.py",
+      "mode": "normal",
+      "command": [
+        "python3",
+        "-B",
+        "third-wave/follow-up/root/check_bandlimited_winding_highpass.py"
+      ],
+      "source_sha256": "25e74547b9ed12947be47be0a86677142c46f6c0d7c9e4c1541bf7d5e9bf60e2",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 1.839,
+      "receipt": "fresh-replays/third-wave--follow-up--root--check_bandlimited_winding_highpass.py--normal.txt",
+      "receipt_sha256": "0d0de265a10cafec6fabead36f7d2ee671249a7b57e1ac365880b9ee3998daa1"
+    },
+    {
+      "path": "third-wave/follow-up/root/check_bandlimited_winding_highpass.py",
+      "mode": "-O",
+      "command": [
+        "python3",
+        "-B",
+        "-O",
+        "third-wave/follow-up/root/check_bandlimited_winding_highpass.py"
+      ],
+      "source_sha256": "25e74547b9ed12947be47be0a86677142c46f6c0d7c9e4c1541bf7d5e9bf60e2",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.112,
+      "receipt": "fresh-replays/third-wave--follow-up--root--check_bandlimited_winding_highpass.py--O.txt",
+      "receipt_sha256": "07ec36316f33474d6ea5cae6f94497e5373a64293db39dab28d45c75f8b55085",
+      "classification_note": "Initial receipt classifier matched words \"assertions\"/\"optimized\", not this script\u2019s exact valid fail-closed \"optimization\" diagnostic. Independent inspection corrected classification; raw receipt untouched."
+    },
+    {
+      "path": "third-wave/follow-up/root/check_bandlimited_winding_highpass.py",
+      "mode": "-OO",
+      "command": [
+        "python3",
+        "-B",
+        "-OO",
+        "third-wave/follow-up/root/check_bandlimited_winding_highpass.py"
+      ],
+      "source_sha256": "25e74547b9ed12947be47be0a86677142c46f6c0d7c9e4c1541bf7d5e9bf60e2",
+      "status": "PASS",
+      "returncode": 1,
+      "seconds": 0.098,
+      "receipt": "fresh-replays/third-wave--follow-up--root--check_bandlimited_winding_highpass.py--OO.txt",
+      "receipt_sha256": "07ec36316f33474d6ea5cae6f94497e5373a64293db39dab28d45c75f8b55085",
+      "classification_note": "Initial receipt classifier matched words \"assertions\"/\"optimized\", not this script\u2019s exact valid fail-closed \"optimization\" diagnostic. Independent inspection corrected classification; raw receipt untouched."
+    },
+    {
+      "path": "fourth-wave/NativeCleanHighPowerFinite.lean",
+      "mode": "lean-mathlib",
+      "source_sha256": "0f371633e205c5ed175b8d1e0d68276bd0cd09e2a7465c379e609c35017089a1",
+      "status": "NOT_RUN: pinned Mathlib .olean dependencies not available locally yet"
+    },
+    {
+      "path": "fourth-wave/NativeTopologicalClusterFinite.lean",
+      "mode": "lean-std",
+      "command": [
+        "lean",
+        "fourth-wave/NativeTopologicalClusterFinite.lean"
+      ],
+      "source_sha256": "7a6ff8572f02e563c8e71b1e53dd3df4c1a4d5cb0a85908fc9bdd9a6cda6f265",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.579,
+      "receipt": "fresh-replays/fourth-wave--NativeTopologicalClusterFinite.lean--leanstd.txt",
+      "receipt_sha256": "4acfa7f1e8b08b06c23f95d5d3c8a3aac7ccbb7f767f1d20af097c1b5dbcf7b6"
+    },
+    {
+      "path": "fourth-wave/follow-up/audit/NativeCleanTwentyOneFinite.lean",
+      "mode": "lean-mathlib",
+      "source_sha256": "acbc10138433e6305b9a66664e73d487a40fa386b32505ab73036109e3b8b6c1",
+      "status": "NOT_RUN: pinned Mathlib .olean dependencies not available locally yet"
+    },
+    {
+      "path": "fourth-wave/follow-up/coherence/MultiArcQuotientFinite.lean",
+      "mode": "lean-std",
+      "command": [
+        "lean",
+        "fourth-wave/follow-up/coherence/MultiArcQuotientFinite.lean"
+      ],
+      "source_sha256": "22af4f239cbda6c34c2ed7a7268bcee063c724c4e1d7221479d8429a01e772a0",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.546,
+      "receipt": "fresh-replays/fourth-wave--follow-up--coherence--MultiArcQuotientFinite.lean--leanstd.txt",
+      "receipt_sha256": "4f68cfa731341ad79e8168767466a961c623a0cccac073eb27cb017a0ffdb593"
+    },
+    {
+      "path": "fourth-wave/follow-up/coherence/WholeGeometricPairsFinite.lean",
+      "mode": "lean-std",
+      "command": [
+        "lean",
+        "fourth-wave/follow-up/coherence/WholeGeometricPairsFinite.lean"
+      ],
+      "source_sha256": "484502efc3ccfc9607b3258d925cf47564ddecb052f640480b770d2cc7ab01cc",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.468,
+      "receipt": "fresh-replays/fourth-wave--follow-up--coherence--WholeGeometricPairsFinite.lean--leanstd.txt",
+      "receipt_sha256": "1997a492eed5fbc71a3d4ea99debc9a10ebc8cf96094b4329f8dadfd8815a7c5"
+    },
+    {
+      "path": "fourth-wave/follow-up/pinned/CleanTwentyThreeFinite.lean",
+      "mode": "lean-std",
+      "command": [
+        "lean",
+        "fourth-wave/follow-up/pinned/CleanTwentyThreeFinite.lean"
+      ],
+      "source_sha256": "78d2cbe68e13bd7124edfb3c811e6049d0e81d4ceb86e29364d5dc1c17cc0f32",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.884,
+      "receipt": "fresh-replays/fourth-wave--follow-up--pinned--CleanTwentyThreeFinite.lean--leanstd.txt",
+      "receipt_sha256": "c3c6c7bef53cee893b1183f8a21baabbe531dd983aa743555afef47e1ce542ab"
+    },
+    {
+      "path": "third-wave/coherence/CriticalPrefixTransportFinite.lean",
+      "mode": "lean-std",
+      "command": [
+        "lean",
+        "third-wave/coherence/CriticalPrefixTransportFinite.lean"
+      ],
+      "source_sha256": "1de7c39f2725f791013068d0dca140c30a3ab3c45f14df02ac3ac812f6acbd26",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.461,
+      "receipt": "fresh-replays/third-wave--coherence--CriticalPrefixTransportFinite.lean--leanstd.txt",
+      "receipt_sha256": "170fb94aa9652618c001ba88cab78f29a702f488997000f02555c8400838abd2"
+    },
+    {
+      "path": "third-wave/follow-up/coherence/WindingVarianceFinite.lean",
+      "mode": "lean-std",
+      "command": [
+        "lean",
+        "third-wave/follow-up/coherence/WindingVarianceFinite.lean"
+      ],
+      "source_sha256": "e9c15f03d0a9d3113988187e9d7cae9d3c654ed4a09b2a3ec7bd8a7421e381ec",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.424,
+      "receipt": "fresh-replays/third-wave--follow-up--coherence--WindingVarianceFinite.lean--leanstd.txt",
+      "receipt_sha256": "9e621f1542ad50b0ce9b58fd401f5ea50944b8ffffadacf22e63cd05848c2b7d"
+    },
+    {
+      "path": "third-wave/follow-up/pinned/CountingStaircaseGuard.lean",
+      "mode": "lean-std",
+      "command": [
+        "lean",
+        "third-wave/follow-up/pinned/CountingStaircaseGuard.lean"
+      ],
+      "source_sha256": "37dd06e7dc57dd142c964ae948881ff4a490647973213e75f27c1986aa309f85",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.425,
+      "receipt": "fresh-replays/third-wave--follow-up--pinned--CountingStaircaseGuard.lean--leanstd.txt",
+      "receipt_sha256": "739d2db808c5592544f473c10a032257c9e290f2bc419380e2c276e52936b25e"
+    },
+    {
+      "path": "third-wave/follow-up/pinned/PrimitiveLogMatchedGuard.lean",
+      "mode": "lean-std",
+      "command": [
+        "lean",
+        "third-wave/follow-up/pinned/PrimitiveLogMatchedGuard.lean"
+      ],
+      "source_sha256": "53628f2b960fc0f194e77f6133a674561b38a48b5b598d97a7831809ddca5a6c",
+      "status": "PASS",
+      "returncode": 0,
+      "seconds": 0.475,
+      "receipt": "fresh-replays/third-wave--follow-up--pinned--PrimitiveLogMatchedGuard.lean--leanstd.txt",
+      "receipt_sha256": "a0d3956b4ba122717b8422e4452cf2fd4b103272dd1e7d10306d063872a79701"
+    },
+    {
+      "path": "third-wave/follow-up/root/BandlimitedWindingFinite.lean",
+      "mode": "lean-mathlib",
+      "source_sha256": "c3a80faa1b7167beba653435f74c419de8fd6ff690eb695e7e912b34243c7968",
+      "status": "NOT_RUN: pinned Mathlib .olean dependencies not available locally yet"
+    }
+  ]
+}

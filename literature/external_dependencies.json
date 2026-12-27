@@ -562,6 +562,18 @@
           ],
           "mapping": "The finite-mark translation-invariant Fourier multiplier has exactly the positive-contraction and local trace-class hypotheses of Theorem 3. All conditional rigidity and countermodel steps are derived internally; native multiplier-DPP structure is unproved.",
           "checked_on": "2026-12-26"
+        },
+        {
+          "role": "Sine₂ count generating function, Janossy finite-volume density and discrete-translation mixing in common-origin information criteria",
+          "project_sources": [
+            "mathematics/fixed-map/information_rigidity.md",
+            "mathematics/fixed-map/information_rigidity_count_profile.md",
+            "mathematics/fixed-map/rank_one_pin.md",
+            "mathematics/fixed-map/positive_canonical_pin.md"
+          ],
+          "mapping": "Pinned arXiv:math/0002099v4, §1 Theorem 2 and (1.28), printed p.10 (zero-based PDF index 9), for joint count Fredholm PGF and Bernoulli decomposition; §1 (1.36), p.13 (index 12), with Janossy interpretation p.14 (index 13). For bounded I the sine Fourier projection compression is trace class; ||K_I||<1 by compact support vs bandlimitation, allowing J=K_I(I-K_I)^{-1}; pointwise positive Gram comparison and strict positivity are internal. §3 Theorem 7 p.40 (index 39) proves translation mixing, hence ergodicity for the time-a map. No native convergence, concentration or UI is inferred.",
+          "locator": "arXiv:math/0002099v4 §1 Theorem 2/(1.28), p.10; (1.36), p.13, interpretation p.14; §3 Theorem 7, p.40.",
+          "checked_on": "2026-12-27"
         }
       ]
     },
@@ -2583,6 +2595,61 @@
       "checked_on": "2026-12-27",
       "source_url": "https://doi.org/10.4153/CJM-1961-015-3",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_trace1799.json#EXT-SCHENSTED-1961-LDS"
+    },
+    {
+      "id": "EXT-LYONS-2014-DPP-NA",
+      "title": "Determinantal Probability: Basic Properties and Conjectures",
+      "authors": [
+        "Russell Lyons"
+      ],
+      "identifier": "arXiv:1406.2707v1; arXiv DOI:10.48550/arXiv.1406.2707",
+      "pinned_version": "Author's arXiv version 1 (10 June 2014); published in Proceedings of the International Congress of Mathematicians, Seoul 2014, vol. IV, 137–161. Page locators below refer to the 26-page arXiv PDF.",
+      "locator": "§3.7, bounded increasing functions on complementary Borel regions and (3.10); Theorem 3.7, printed p.15 (zero-based PDF index 14), proof pp.15–16.",
+      "dependency_role": "Continuum determinantal negative association on disjoint supports for bounded increasing observables.",
+      "mapping": "The sine Fourier projection is a locally trace-class Hermitian positive contraction on L²(R,dx) and Lebesgue measure is Radon on a locally compact Polish space. For positive-tilt void functions, use Cov(f,g)=Cov(-f,-g) for decreasing factors. Negative-tilt void factors and positive count tilts are increasing. Nonnegative products and induction on disjoint supports give the multi-factor MGF; unbounded count factors are truncated and monotone convergence applied. Nothing about negative association, independence or convergence of native windows is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/information_rigidity.md"
+      ],
+      "checked_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1406.2707v1",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_hilbert_first_wave.json#EXT-LYONS-2014-DPP-NA"
+    },
+    {
+      "id": "EXT-ALGOET-COVER-1988-BREIMAN-AEP",
+      "title": "A Sandwich Proof of the Shannon-McMillan-Breiman Theorem",
+      "authors": [
+        "Paul H. Algoet",
+        "Thomas M. Cover"
+      ],
+      "identifier": "DOI:10.1214/aop/1176991794",
+      "pinned_version": "Annals of Probability 16(2), April 1988, 899–909; author's institutional copy of the 11-page published paper.",
+      "locator": "§2, Theorem 1 (Breiman's AEP), printed p.901 (zero-based PDF index 2); definition of entropy rate (5) on the same page; proof extends through p.903. Original: L. Breiman, Ann. Math. Statist. 28 (1957), 809–811, DOI:10.1214/aoms/1177706899; correction 31 (1960), 809–810, DOI:10.1214/aoms/1177705812.",
+      "dependency_role": "Primary independent proof of Breiman's finite-alphabet stationary-ergodic asymptotic equipartition theorem, without any error-rate input.",
+      "mapping": "At each fixed 0<a<1 the Sine₂ occupancy coding takes values in {0,1}, is stationary, and is ergodic under the single translation by a by continuous translation mixing. Theorem 1 yields vanishing atypical mass for each fixed entropy tolerance; the physical proof requires only convergence in probability and no rate, so contains no uniformity over a moving mesh. The entropy/coding estimates, deterministic obstruction, spatial-block construction, exact-population correction and use of one common origin are internal.",
+      "project_sources": [
+        "mathematics/fixed-map/information_rigidity.md"
+      ],
+      "checked_on": "2026-12-27",
+      "source_url": "https://isl.stanford.edu/~cover/papers/paper83.pdf",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_hilbert_first_wave.json#EXT-ALGOET-COVER-1988-BREIMAN-AEP"
+    },
+    {
+      "id": "EXT-MCSWIGGEN-2021-UNITARY-HCIZ",
+      "title": "The Harish-Chandra integral: An introduction with examples",
+      "authors": [
+        "Colin McSwiggen"
+      ],
+      "identifier": "arXiv:1806.11155v2; DOI:10.4171/LEM/1017",
+      "pinned_version": "Version 2, 2 May 2021; 62-page author arXiv PDF. Published in L'Enseignement Mathématique, DOI:10.4171/LEM/1017.",
+      "locator": "§1.1 formula (1.3), printed p.2 (zero-based PDF index 1), including normalized U(k) Haar measure, Vandermonde orientation and product of factorials; §3.8 supplies proofs of the unitary formula and §4.1 specializes to U(N).",
+      "dependency_role": "Normalized unitary Harish-Chandra–Itzykson–Zuber determinant identity for the reference sine-process Fourier Gram matrix.",
+      "mapping": "For real bounded sorted x,y take X,Y diagonal; (1.3) at tX extends to imaginary t=2πi by analyticity after clearing Vandermondes, giving |det exp(2πix_i y_j)|=(2π)^(k(k−1)/2)|Δ(x)Δ(y)|·|E_U exp(2πi Tr XUYU*)|/∏_{r=1}^{k−1}r!. The two-sided profile probability asymptotic, cutoff ensuring nonzero Haar factor, combinatorial spacing, Janossy no-other-points bound, proof of trace variance from Dirichlet second moments, and KL equivalence are internal. No randomization of the physical map, temporal equidistribution or native overcrowding is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/information_rigidity_count_profile.md"
+      ],
+      "checked_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1806.11155v2",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_hilbert_first_wave.json#EXT-MCSWIGGEN-2021-UNITARY-HCIZ"
     }
   ]
 }

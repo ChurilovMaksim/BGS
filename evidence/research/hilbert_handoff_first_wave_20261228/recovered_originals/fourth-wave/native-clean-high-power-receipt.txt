@@ -1,0 +1,14 @@
+Python exact rational-Q(sqrt2) type geometry: normal exit 0; -O, -OO, PYTHONOPTIMIZE=1 refusal confirmed
+PASS exact near=3120 (nonzero=2854), far=3662, reverse-cross types=674, max base ratio=33554432; p7 and p20 exact rational margins
+p20 near=1.81899113827e-12, far=1.0861916944e-12, total upper with 1% delta=2.92337274406e-12
+
+Lean 4.33.1 pinned Mathlib lake env lean exit 0
+'NativeCleanHighPowerFinite.relative_generator_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeCleanHighPowerFinite.column_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeCleanHighPowerFinite.row_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeCleanHighPowerFinite.equal_schur_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeCleanHighPowerFinite.exact_far_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeCleanHighPowerFinite.exact_near_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeCleanHighPowerFinite.exact_contraction_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Scope: exact finite interfaces and rational constants, not full native phase/analytic theorem.

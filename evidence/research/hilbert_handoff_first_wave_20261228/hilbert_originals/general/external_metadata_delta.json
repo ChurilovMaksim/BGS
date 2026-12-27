@@ -1,0 +1,262 @@
+{
+  "schema": "bgs-scoped-source-delta-for-integration-v1",
+  "checked_on": "2026-12-27",
+  "integration": "Prospective claim id and project_sources are being assigned by integrator. Append new_dependencies to literature/external_dependencies.json, append existing_sosh_additional_use to EXT-SOSH-2000 without replacing prior provenance; place audit_records in the active metadata cache according to repository conventions. Link/proof-use ids listed below; combined historical attribution for Breiman & correction uses an independently verified primary proof as actual load-bearing record.",
+  "new_dependencies": [
+    {
+      "id": "EXT-LYONS-2014-DPP-NA",
+      "title": "Determinantal Probability: Basic Properties and Conjectures",
+      "authors": [
+        "Russell Lyons"
+      ],
+      "identifier": "arXiv:1406.2707v1; arXiv DOI:10.48550/arXiv.1406.2707",
+      "pinned_version": "Author's arXiv version 1 (10 June 2014); published in Proceedings of the International Congress of Mathematicians, Seoul 2014, vol. IV, 137–161. Page locators below refer to the 26-page arXiv PDF.",
+      "locator": "§3.7, bounded increasing functions on complementary Borel regions and (3.10); Theorem 3.7, printed p.15 (zero-based PDF index 14), proof pp.15–16.",
+      "dependency_role": "Continuum determinantal negative association on disjoint supports for bounded increasing observables.",
+      "mapping": "The sine Fourier projection is a locally trace-class Hermitian positive contraction on L²(R,dx) and Lebesgue measure is Radon on a locally compact Polish space. For positive-tilt void functions, use Cov(f,g)=Cov(-f,-g) for decreasing factors. Negative-tilt void factors and positive count tilts are increasing. Nonnegative products and induction on disjoint supports give the multi-factor MGF; unbounded count factors are truncated and monotone convergence applied. Nothing about negative association, independence or convergence of native windows is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native_count_word_information_rigidity.md"
+      ],
+      "checked_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1406.2707v1",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_trace1880.json#EXT-LYONS-2014-DPP-NA"
+    },
+    {
+      "id": "EXT-ALGOET-COVER-1988-BREIMAN-AEP",
+      "title": "A Sandwich Proof of the Shannon-McMillan-Breiman Theorem",
+      "authors": [
+        "Paul H. Algoet",
+        "Thomas M. Cover"
+      ],
+      "identifier": "DOI:10.1214/aop/1176991794",
+      "pinned_version": "Annals of Probability 16(2), April 1988, 899–909; author's institutional copy of the 11-page published paper.",
+      "locator": "§2, Theorem 1 (Breiman's AEP), printed p.901 (zero-based PDF index 2); definition of entropy rate (5) on the same page; proof extends through p.903. Original: L. Breiman, Ann. Math. Statist. 28 (1957), 809–811, DOI:10.1214/aoms/1177706899; correction 31 (1960), 809–810, DOI:10.1214/aoms/1177705812.",
+      "dependency_role": "Primary independent proof of Breiman's finite-alphabet stationary-ergodic asymptotic equipartition theorem, without any error-rate input.",
+      "mapping": "At each fixed 0<a<1 the Sine₂ occupancy coding takes values in {0,1}, is stationary, and is ergodic under the single translation by a by continuous translation mixing. Theorem 1 yields vanishing atypical mass for each fixed entropy tolerance; the physical proof requires only convergence in probability and no rate, so contains no uniformity over a moving mesh. The entropy/coding estimates, deterministic obstruction, spatial-block construction, exact-population correction and use of one common origin are internal.",
+      "project_sources": [
+        "mathematics/fixed-map/native_count_word_information_rigidity.md"
+      ],
+      "checked_on": "2026-12-27",
+      "source_url": "https://isl.stanford.edu/~cover/papers/paper83.pdf",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_trace1880.json#EXT-ALGOET-COVER-1988-BREIMAN-AEP"
+    },
+    {
+      "id": "EXT-MCSWIGGEN-2021-UNITARY-HCIZ",
+      "title": "The Harish-Chandra integral: An introduction with examples",
+      "authors": [
+        "Colin McSwiggen"
+      ],
+      "identifier": "arXiv:1806.11155v2; DOI:10.4171/LEM/1017",
+      "pinned_version": "Version 2, 2 May 2021; 62-page author arXiv PDF. Published in L'Enseignement Mathématique, DOI:10.4171/LEM/1017.",
+      "locator": "§1.1 formula (1.3), printed p.2 (zero-based PDF index 1), including normalized U(k) Haar measure, Vandermonde orientation and product of factorials; §3.8 supplies proofs of the unitary formula and §4.1 specializes to U(N).",
+      "dependency_role": "Normalized unitary Harish-Chandra–Itzykson–Zuber determinant identity for the reference sine-process Fourier Gram matrix.",
+      "mapping": "For real bounded sorted x,y take X,Y diagonal; (1.3) at tX extends to imaginary t=2πi by analyticity after clearing Vandermondes, giving |det exp(2πix_i y_j)|=(2π)^(k(k−1)/2)|Δ(x)Δ(y)|·|E_U exp(2πi Tr XUYU*)|/∏_{r=1}^{k−1}r!. The two-sided profile probability asymptotic, cutoff ensuring nonzero Haar factor, combinatorial spacing, Janossy no-other-points bound, proof of trace variance from Dirichlet second moments, and KL equivalence are internal. No randomization of the physical map, temporal equidistribution or native overcrowding is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/sine_uniform_count_profile.md"
+      ],
+      "checked_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/1806.11155v2",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_trace1880.json#EXT-MCSWIGGEN-2021-UNITARY-HCIZ"
+    }
+  ],
+  "existing_sosh_additional_use": {
+    "role": "Sine₂ count generating function, Janossy finite-volume density and discrete-translation mixing in common-origin information criteria",
+    "project_sources": [
+      "mathematics/fixed-map/native_count_word_information_rigidity.md",
+      "mathematics/fixed-map/sine_uniform_count_profile.md"
+    ],
+    "mapping": "Pinned arXiv:math/0002099v4, §1 Theorem 2 and (1.28), printed p.10 (zero-based PDF index 9), for joint count Fredholm PGF and Bernoulli decomposition; §1 (1.36), p.13 (index 12), with Janossy interpretation p.14 (index 13). For bounded I the sine Fourier projection compression is trace class; ||K_I||<1 by compact support vs bandlimitation, allowing J=K_I(I-K_I)^{-1}; pointwise positive Gram comparison and strict positivity are internal. §3 Theorem 7 p.40 (index 39) proves translation mixing, hence ergodicity for the time-a map. No native convergence, concentration or UI is inferred.",
+    "locator": "arXiv:math/0002099v4 §1 Theorem 2/(1.28), p.10; (1.36), p.13, interpretation p.14; §3 Theorem 7, p.40.",
+    "checked_on": "2026-12-27"
+  },
+  "audit_records": [
+    {
+      "id": "EXT-LYONS-2014-DPP-NA",
+      "checked_on": "2026-12-27",
+      "accepted_registry_fields": {
+        "title": "Determinantal Probability: Basic Properties and Conjectures",
+        "authors": [
+          "Russell Lyons"
+        ],
+        "identifier": "arXiv:1406.2707v1; arXiv DOI:10.48550/arXiv.1406.2707",
+        "pinned_version": "Author's arXiv version 1 (10 June 2014); published in Proceedings of the International Congress of Mathematicians, Seoul 2014, vol. IV, 137–161. Page locators below refer to the 26-page arXiv PDF.",
+        "locator": "§3.7, bounded increasing functions on complementary Borel regions and (3.10); Theorem 3.7, printed p.15 (zero-based PDF index 14), proof pp.15–16.",
+        "dependency_role": "Continuum determinantal negative association on disjoint supports for bounded increasing observables.",
+        "mapping": "The sine Fourier projection is a locally trace-class Hermitian positive contraction on L²(R,dx) and Lebesgue measure is Radon on a locally compact Polish space. For positive-tilt void functions, use Cov(f,g)=Cov(-f,-g) for decreasing factors. Negative-tilt void factors and positive count tilts are increasing. Nonnegative products and induction on disjoint supports give the multi-factor MGF; unbounded count factors are truncated and monotone convergence applied. Nothing about negative association, independence or convergence of native windows is imported.",
+        "project_sources": [
+          "mathematics/fixed-map/native_count_word_information_rigidity.md"
+        ],
+        "additional_uses": null
+      },
+      "identity_status": "verified",
+      "field_coverage": {
+        "title": "verified primary version",
+        "authors": "verified primary version",
+        "identifier": "verified primary record / DOI metadata where listed",
+        "version_date": "verified pinned edition",
+        "theorem_locator": "verified cited page and formula in primary PDF"
+      },
+      "source_observations": {
+        "primary_pdf": "https://arxiv.org/pdf/1406.2707v1",
+        "byte_count": 390464,
+        "page_count": 26,
+        "sha256": "476170f885edfe9b067101125299cee80b22a9e739d082d5d7e871bb6728dea7",
+        "observation_method": "Fetched stated PDF, checked PDF document header, computed SHA-256 on exact bytes; located primary theorem text and pagination.",
+        "observation": "Read assumptions and (3.10); Theorem 3.7 on pp.15–16 is the continuum, not just discrete, form."
+      },
+      "application_status": "scoped_application_checked",
+      "application_review": "The sine Fourier projection is a locally trace-class Hermitian positive contraction on L²(R,dx) and Lebesgue measure is Radon on a locally compact Polish space. For positive-tilt void functions, use Cov(f,g)=Cov(-f,-g) for decreasing factors. Negative-tilt void factors and positive count tilts are increasing. Nonnegative products and induction on disjoint supports give the multi-factor MGF; unbounded count factors are truncated and monotone convergence applied. Nothing about negative association, independence or convergence of native windows is imported.",
+      "direct_claim_dependencies": [
+        "BGS-TRACE-1880"
+      ],
+      "transitive_claim_dependencies": []
+    },
+    {
+      "id": "EXT-ALGOET-COVER-1988-BREIMAN-AEP",
+      "checked_on": "2026-12-27",
+      "accepted_registry_fields": {
+        "title": "A Sandwich Proof of the Shannon-McMillan-Breiman Theorem",
+        "authors": [
+          "Paul H. Algoet",
+          "Thomas M. Cover"
+        ],
+        "identifier": "DOI:10.1214/aop/1176991794",
+        "pinned_version": "Annals of Probability 16(2), April 1988, 899–909; author's institutional copy of the 11-page published paper.",
+        "locator": "§2, Theorem 1 (Breiman's AEP), printed p.901 (zero-based PDF index 2); definition of entropy rate (5) on the same page; proof extends through p.903. Original: L. Breiman, Ann. Math. Statist. 28 (1957), 809–811, DOI:10.1214/aoms/1177706899; correction 31 (1960), 809–810, DOI:10.1214/aoms/1177705812.",
+        "dependency_role": "Primary independent proof of Breiman's finite-alphabet stationary-ergodic asymptotic equipartition theorem, without any error-rate input.",
+        "mapping": "At each fixed 0<a<1 the Sine₂ occupancy coding takes values in {0,1}, is stationary, and is ergodic under the single translation by a by continuous translation mixing. Theorem 1 yields vanishing atypical mass for each fixed entropy tolerance; the physical proof requires only convergence in probability and no rate, so contains no uniformity over a moving mesh. The entropy/coding estimates, deterministic obstruction, spatial-block construction, exact-population correction and use of one common origin are internal.",
+        "project_sources": [
+          "mathematics/fixed-map/native_count_word_information_rigidity.md"
+        ],
+        "additional_uses": null
+      },
+      "identity_status": "verified",
+      "field_coverage": {
+        "title": "verified primary version",
+        "authors": "verified primary version",
+        "identifier": "verified primary record / DOI metadata where listed",
+        "version_date": "verified pinned edition",
+        "theorem_locator": "verified cited page and formula in primary PDF"
+      },
+      "source_observations": {
+        "primary_pdf": "https://isl.stanford.edu/~cover/papers/paper83.pdf",
+        "byte_count": 2449472,
+        "page_count": 11,
+        "sha256": "8b58e99105f31214df1f2e59963d44fa4f983f7c2fc38464e8cd141be9211a6b",
+        "observation_method": "Fetched stated PDF, checked PDF document header, computed SHA-256 on exact bytes; located primary theorem text and pagination.",
+        "observation": "Author-hosted printed theorem p.901 explicitly concerns finite-valued stationary ergodic processes, entropy rate and almost-sure per-symbol self-information convergence. DOI metadata for Breiman original, his published 1960 correction and this independent proof were separately verified via the Crossref works endpoints; publisher landing pages for Breiman's original and correction did not return verifiable PDF bytes in this execution, so no digest for either is claimed."
+      },
+      "application_status": "scoped_application_checked",
+      "application_review": "At each fixed 0<a<1 the Sine₂ occupancy coding takes values in {0,1}, is stationary, and is ergodic under the single translation by a by continuous translation mixing. Theorem 1 yields vanishing atypical mass for each fixed entropy tolerance; the physical proof requires only convergence in probability and no rate, so contains no uniformity over a moving mesh. The entropy/coding estimates, deterministic obstruction, spatial-block construction, exact-population correction and use of one common origin are internal.",
+      "direct_claim_dependencies": [
+        "BGS-TRACE-1880"
+      ],
+      "transitive_claim_dependencies": []
+    },
+    {
+      "id": "EXT-MCSWIGGEN-2021-UNITARY-HCIZ",
+      "checked_on": "2026-12-27",
+      "accepted_registry_fields": {
+        "title": "The Harish-Chandra integral: An introduction with examples",
+        "authors": [
+          "Colin McSwiggen"
+        ],
+        "identifier": "arXiv:1806.11155v2; DOI:10.4171/LEM/1017",
+        "pinned_version": "Version 2, 2 May 2021; 62-page author arXiv PDF. Published in L'Enseignement Mathématique, DOI:10.4171/LEM/1017.",
+        "locator": "§1.1 formula (1.3), printed p.2 (zero-based PDF index 1), including normalized U(k) Haar measure, Vandermonde orientation and product of factorials; §3.8 supplies proofs of the unitary formula and §4.1 specializes to U(N).",
+        "dependency_role": "Normalized unitary Harish-Chandra–Itzykson–Zuber determinant identity for the reference sine-process Fourier Gram matrix.",
+        "mapping": "For real bounded sorted x,y take X,Y diagonal; (1.3) at tX extends to imaginary t=2πi by analyticity after clearing Vandermondes, giving |det exp(2πix_i y_j)|=(2π)^(k(k−1)/2)|Δ(x)Δ(y)|·|E_U exp(2πi Tr XUYU*)|/∏_{r=1}^{k−1}r!. The two-sided profile probability asymptotic, cutoff ensuring nonzero Haar factor, combinatorial spacing, Janossy no-other-points bound, proof of trace variance from Dirichlet second moments, and KL equivalence are internal. No randomization of the physical map, temporal equidistribution or native overcrowding is imported.",
+        "project_sources": [
+          "mathematics/fixed-map/sine_uniform_count_profile.md"
+        ],
+        "additional_uses": null
+      },
+      "identity_status": "verified",
+      "field_coverage": {
+        "title": "verified primary version",
+        "authors": "verified primary version",
+        "identifier": "verified primary record / DOI metadata where listed",
+        "version_date": "verified pinned edition",
+        "theorem_locator": "verified cited page and formula in primary PDF"
+      },
+      "source_observations": {
+        "primary_pdf": "https://arxiv.org/pdf/1806.11155v2",
+        "byte_count": 705912,
+        "page_count": 62,
+        "sha256": "2985539418f399112a3e7ffa236d4bffac4b6e8feebe1fe5fd5f9c99856a5bb3",
+        "observation_method": "Fetched stated PDF, checked PDF document header, computed SHA-256 on exact bytes; located primary theorem text and pagination.",
+        "observation": "Formula (1.3), p.2 normalizes by ∏p!; the proof section for the unitary case is present. Uniform real-phase attenuation, exact profile inference and mapping are not taken from the paper."
+      },
+      "application_status": "scoped_application_checked",
+      "application_review": "For real bounded sorted x,y take X,Y diagonal; (1.3) at tX extends to imaginary t=2πi by analyticity after clearing Vandermondes, giving |det exp(2πix_i y_j)|=(2π)^(k(k−1)/2)|Δ(x)Δ(y)|·|E_U exp(2πi Tr XUYU*)|/∏_{r=1}^{k−1}r!. The two-sided profile probability asymptotic, cutoff ensuring nonzero Haar factor, combinatorial spacing, Janossy no-other-points bound, proof of trace variance from Dirichlet second moments, and KL equivalence are internal. No randomization of the physical map, temporal equidistribution or native overcrowding is imported.",
+      "direct_claim_dependencies": [
+        "BGS-TRACE-1880"
+      ],
+      "transitive_claim_dependencies": []
+    },
+    {
+      "id": "EXT-SOSH-2000",
+      "checked_on": "2026-12-27",
+      "accepted_registry_fields": {
+        "title": "Determinantal random point fields",
+        "authors": [
+          "Alexander Soshnikov"
+        ],
+        "identifier": "arXiv:math/0002099v4",
+        "pinned_version": "v4, 28 November 2000",
+        "locator": "arXiv:math/0002099v4 §1 Theorem 2/(1.28), p.10; (1.36), p.13, interpretation p.14; §3 Theorem 7, p.40.",
+        "dependency_role": "Sine₂ count generating function, Janossy finite-volume density and discrete-translation mixing in common-origin information criteria",
+        "mapping": "Pinned arXiv:math/0002099v4, §1 Theorem 2 and (1.28), printed p.10 (zero-based PDF index 9), for joint count Fredholm PGF and Bernoulli decomposition; §1 (1.36), p.13 (index 12), with Janossy interpretation p.14 (index 13). For bounded I the sine Fourier projection compression is trace class; ||K_I||<1 by compact support vs bandlimitation, allowing J=K_I(I-K_I)^{-1}; pointwise positive Gram comparison and strict positivity are internal. §3 Theorem 7 p.40 (index 39) proves translation mixing, hence ergodicity for the time-a map. No native convergence, concentration or UI is inferred.",
+        "project_sources": [
+          "mathematics/fixed-map/native_count_word_information_rigidity.md",
+          "mathematics/fixed-map/sine_uniform_count_profile.md"
+        ],
+        "additional_uses": [
+          {
+            "role": "Sine₂ count generating function, Janossy finite-volume density and discrete-translation mixing in common-origin information criteria",
+            "project_sources": [
+              "mathematics/fixed-map/native_count_word_information_rigidity.md",
+              "mathematics/fixed-map/sine_uniform_count_profile.md"
+            ],
+            "mapping": "Pinned arXiv:math/0002099v4, §1 Theorem 2 and (1.28), printed p.10 (zero-based PDF index 9), for joint count Fredholm PGF and Bernoulli decomposition; §1 (1.36), p.13 (index 12), with Janossy interpretation p.14 (index 13). For bounded I the sine Fourier projection compression is trace class; ||K_I||<1 by compact support vs bandlimitation, allowing J=K_I(I-K_I)^{-1}; pointwise positive Gram comparison and strict positivity are internal. §3 Theorem 7 p.40 (index 39) proves translation mixing, hence ergodicity for the time-a map. No native convergence, concentration or UI is inferred.",
+            "locator": "arXiv:math/0002099v4 §1 Theorem 2/(1.28), p.10; (1.36), p.13, interpretation p.14; §3 Theorem 7, p.40.",
+            "checked_on": "2026-12-27"
+          }
+        ]
+      },
+      "identity_status": "verified",
+      "field_coverage": {
+        "title": "verified primary version",
+        "authors": "verified primary version",
+        "identifier": "verified primary record / DOI metadata where listed",
+        "version_date": "verified pinned edition",
+        "theorem_locator": "verified cited page and formula in primary PDF"
+      },
+      "source_observations": {
+        "primary_pdf": "https://arxiv.org/pdf/math/0002099v4",
+        "byte_count": 455439,
+        "page_count": 66,
+        "sha256": "73fea6b802f7ec00dcb281438904ae89108412ce469be7e5ca651903b4806d0b",
+        "observation_method": "Fetched stated PDF, checked PDF document header, computed SHA-256 on exact bytes; located primary theorem text and pagination.",
+        "observation": "Checked directly the version history, printed p.10 determinant PGF, printed p.13 (1.36), p.14 Janossy explanation, §3 Theorem 7 p.40. Existing EXT-SOSH-2000 is extended in role, not duplicated."
+      },
+      "application_status": "scoped_application_checked",
+      "application_review": "Pinned arXiv:math/0002099v4, §1 Theorem 2 and (1.28), printed p.10 (zero-based PDF index 9), for joint count Fredholm PGF and Bernoulli decomposition; §1 (1.36), p.13 (index 12), with Janossy interpretation p.14 (index 13). For bounded I the sine Fourier projection compression is trace class; ||K_I||<1 by compact support vs bandlimitation, allowing J=K_I(I-K_I)^{-1}; pointwise positive Gram comparison and strict positivity are internal. §3 Theorem 7 p.40 (index 39) proves translation mixing, hence ergodicity for the time-a map. No native convergence, concentration or UI is inferred.",
+      "direct_claim_dependencies": [
+        "BGS-TRACE-1880"
+      ],
+      "transitive_claim_dependencies": []
+    }
+  ],
+  "nonload_bearing_precedent": {
+    "authors": [
+      "Diane Holcomb",
+      "Benedek Valkó"
+    ],
+    "title": "Overcrowding asymptotics for the Sine_beta process",
+    "identifier": "arXiv:1506.07117",
+    "source_url": "https://arxiv.org/abs/1506.07117",
+    "scope": "Background: sharp known TOTAL count tail in one fixed interval, not used to deduce the lower bound for every prescribed multinomial count profile. Fixed-profile result is proved in the note; no global originality claim."
+  },
+  "other_proof_inputs": "Ordinary elementary probability/analysis: stationarity, entropy variational inequality via tilting + KL nonnegativity (proof), elementary Bernoulli KL via second derivative, tightness from local mean counts and compact exhaustion, simple-support reconstruction by dyadic coding, Dirichlet moments from beta integral, continuous Gram identity by determinant expansion, singular-value bound by Taylor, Stirling. Internal TRACE-1004 supplies the exact existing Fourier energy normalization; canonical limit is also proved in the note. For information rigidity itself no waiting-time/entropy-rate quantitative result, Gibbs/DLR theorem, or native trace input is used."
+}
