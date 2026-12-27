@@ -332,7 +332,7 @@ Everything in §10 was added in step 2. It was self-checked with code independen
 
 ### 10.2 E12, the a²-resonance law — BGS-TRACE-194 [P] [Lean finite]
 
-Let a be odd with gcd(a, 2h) = 1, and s ∈ {±1}. Let ν = ν_{a,s} be the odd lift of −s(4a²)⁻¹ (mod h), so that N ≡ −s·4a² (mod h). Write 4a²ν + s = k·h.
+Let a be positive and odd with gcd(a, 2h) = 1, and s ∈ {±1}. Let ν = ν_{a,s} be the odd lift of −s(4a²)⁻¹ (mod h), so that N ≡ −s·4a² (mod h). Write 4a²ν + s = k·h.
 
 **Theorem E12.** Assume:
 - (i) 2 is a square mod p for every prime p | a. Fix r with r² ≡ 2 (mod a²) (Hensel). Let ι: Z[√2, ½] → Z/a² be the ring map with √2 ↦ r, and ℓ = ι(λ) = 3+2r.

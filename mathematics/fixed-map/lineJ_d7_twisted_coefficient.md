@@ -99,7 +99,7 @@ Exact values:
   since it follows from the operator identity of BGS-TRACE-222. That the tops of 1:2 and 1:5 also lie in s6 is float-only [N] and is not
   used.
 * **Sectors 0 and 4:** c⁺_a = −conj c⁻_{a+4}, so B_C = 2c₀ᶠc_a⁽⁺⁾W_C and |B_C| = |W_C|/2. The classes 2:1 and 0:1 **survive** (they double).
-* **|W_C|.** |W_C| = (12/49)|cos(kπ/7)|, k ∈ {1, 2, 3}, or 6/49 when 7 | m, computed in arb from exact ℤ[ζ₇] histograms. W₂:₁ and W₀:₁
+* **|W_C|.** For the nonzero-norm classes (including surviving 2:1 and 0:1), |W_C| = (12/49)|cos(kπ/7)|, k ∈ {1, 2, 3}, or 6/49 when 7 | m. For isotropic classes 1:2 and 1:5 the phase is constant and |W_C|=6·#M7/49 (30/49 or 36/49). The computation uses exact ℤ[ζ₇] histograms; the general assembly uses the actual histogram or crude 36/49 bound. W₂:₁ and W₀:₁
   are non-zero for all 28 residues j = m mod 168.
 * **Period 168** [P + P-check]. (h_m, y′_m) are the coordinates of (1+√2)^m, and the order of 1+√2 mod 49 is 42 ([L]
   `pell49_period`). ν₀ ≡ ±2 (mod 7) is constant, and the sector constants have period 24. So B_C has period dividing lcm(24, 42) = 168.
@@ -121,7 +121,7 @@ The total perturbation in the count/disc certificates is pertT ≈ 2.37e−10, d
 
 | class (sector, +2 / −2) | count certificate | disc certificate (r = 1e−7) |
 |---|---|---|
-| 2:1 (s4 / s0) | exactly 3 eigenvalues in \|z\| > 0.8 | \|μ₂:₁\| ∈ [1.2835950326, 1.2835952326] |
+| 2:1 (s4 / s0) | exactly 3 eigenvalues in \|z\| > 0.8 | \|μ₂:₁\| ∈ [1.2835950326, 1.2835952327] |
 | 0:1 (s0 / s4) | 3 in \|z\| > 0.9 | \|μ₀:₁\| ≤ 1.2624308 |
 | 1:3 (s6 / s2) | 3 in \|z\| > 1.0 | \|μ₁:₃\| ≤ 1.2837144 |
 
@@ -142,7 +142,7 @@ Proof: the closed arc of length θ_up ≥ θ around 0 (respectively π) cannot b
 * [L] `window_step` is the real-line core.
 * [L] `window_N` gives N = 6 and ⌈(2π − θ_up)/θ⌉ ≤ 5 for the constants below.
 
-**Theorem J (BGS-TRACE-225) [CA].** Let m ≡ 3 (mod 6) and j = m mod 168. Let θ = 168·arg ξ₂:₁ mod 2π ∈ [1.1306771143, 1.1310541184] (from
+**Theorem J (BGS-TRACE-225) [CA].** Let m ≡ 3 (mod 6) and j = m mod 168. Let θ = 168·arg ξ₂:₁ mod 2π ∈ [1.1306771143, 1.13105411834] (from
 both discs), so N = 6 and cos(θ_up/2) ≥ 0.8443062873.
 
 For m ≥ M0(j), with cross₊ + cross₋ = 2c_m²Re(B₂:₁ξ^m) + 2c_m²Re(B₀:₁ξ₀:₁^m) + Err(m) (the 1:3 term vanishes exactly), we have
@@ -255,15 +255,14 @@ principles on the author's JSON (to 5e−16), and its coordinate norm is ≤ 0.5
 **(±2,16) negligibility (BGS-TRACE-227) [CA].** There are 576 rest certificates: 32 factors × {V, E} × {untwisted, 8 d = 7 classes},
 all certified.
 * The certified rates are R_untw ≤ 1.6677 and R_tw ≤ 1.2587.
-* The cross rate R_untwR_tw ≤ 2.0991 is 0.8538·ξ_lo, and the square rate R_tw² ≤ 1.5843 is 0.6444·ξ_lo.
+* The cross rate R_untwR_tw ≤ 2.0992 is 0.8538·ξ_lo, and the square rate R_tw² ≤ 1.5844 is 0.6444·ξ_lo.
 
 Via L16, Cauchy and the certified resolvent, ‖T^{m−1}‖ ≤ R^m·fullR/(1 − F). With the crude weights |W_C| ≤ 36/49 and the square part
 included, the full d = 7 contribution X16 of ρ = (±2,16) satisfies:
 * |X16(m)| ≤ 0.01·(K_min/2)·ξ_lo^m for every m ≥ 213;
-* the same bound, including all composite-level inherited copies (factor ≤ σ(h)/h ≤ 1 + (m/2)ln λ, §6), for every m ≥ 243.
+* the same bound, including all composite-level inherited copies (coprime-inheritance factor ≤ σ(h)/h ≤ 1 + (m/2)ln λ, §6), for every m ≥ 243.
 
-Here K_min = 0.0099848 is the minimum of K_j⁺, K_j⁻ over the 28 residues. It is ≥ the margin-reduced table value min K_j = 0.009975, so
-the bound is ≤ 0.01·X7 wherever Theorem J's growth step holds.
+The independently recombined certificate also proves both displayed bounds with the smaller constant K₀=0.009975 (the minimum margin-reduced table K_j). At the base thresholds m=213 and m=243 the normalized absolute bounds are at most 2.1744661e−5 and 4.0788644e−5, respectively, both below .01·K₀/2=4.9875e−5; all ratios subsequently decrease by the certified rate comparison. Hence |X16|≤.01 X7 on the stated growth set using K₀≤K_j. The raw minimum K_min≈0.0099848 is not a lower bound on every margin-reduced K_j.
 
 The referee rebuilt 90 of the 576 certificates from scratch and re-certified them bit-identically, and independently recomputed the
 assembly. The (±2,16) builds use the block basis `J3/logs/blocks16_exact.json`, sha256
@@ -296,7 +295,7 @@ Consequences:
 t = jy′ cover F_q* except exactly one value t_b. Hence:
 * W_{q,β} = q⁻²(−1 − e(N(β)t̄_b/q)), so |W_{q,β}| ≤ 2/q², for non-isotropic β;
 * W_{q,β} = (q − 2)/q² for the 2(q − 1) isotropic β ≠ 0 (2 is a square mod q, since 2y′² ≡ 1).
-* If q² | h, there is no missing label, and the values are 1/q² and (q − 1)/q².
+* If q² | h, there is no missing label, and the values are −1/q² (non-isotropic) and (q − 1)/q² (isotropic). The negative sign is the complete nontrivial Ramanujan sum −1.
 
 The values reproduce numerically [N]: at q = 41, max q²|W| = 1.994 over the non-isotropic β and 39 over the isotropic β.
 
@@ -324,10 +323,10 @@ On m = 3p (p prime, p ≠ 7), every prime q ≠ 7 dividing h_m has rank p or 3p,
 
 **Theorem J3 (BGS-TRACE-231).**
 1. [P] Identity (BGS-TRACE-212, 213, 228): W′_m = W′_A + φ⁻¹[A_m·X7_m + X16_m + Q_m + O♮_m]. Here X7 is the d = 7 cross part of (±2,8),
-   X16 is the d = 7 part of (±2,16) including its inherited copies, Q_m ≥ 0 collects the square parts, and A_m ≥ 1.
+   X16 is the d = 7 part of (±2,16) including its inherited copies, Q_m ≥ 0 collects the remaining square parts, excluding any square terms already included in X16, and A_m ≥ 1. The common multiplier for the two signs is used only when the same levels are included (in particular the stated large-m range with the single-residue lower bound).
 2. [CA] On S⁺, X7_m ≥ (K_j/2)ξ_lo^m (Theorem J). Also |X16_m| ≤ 0.01·(K_min/2)ξ_lo^m (BGS-TRACE-227), and W′_A ≥ −4m.
 
-Hence on S⁺: **W′_m ≥ −4m + 0.99·K_j·1.0184224^m + φ⁻¹O♮_m**.
+Hence on S⁺ the stronger form retaining the common numerator is **W′_m ≥ −4m + φ⁻¹[0.99·(K_j/2)ξ_lo^m + O♮_m]**. A separated positive lower bound may be useful, but cancellations with the possibly negative O♮_m must be done before replacing φ⁻¹ by its lower bound.
 
 **S⁺ is infinite under H_arg.** Let α = 3·arg ξ/2π, and fix p₀ mod 56 with gcd(p₀, 56) = 1.
 * For every integer H ≠ 0, insert 1_{p≡p₀(56)} = (1/56)Σ_k e(k(p − p₀)/56). Vinogradov's theorem (EXT-VINOGRADOV-1937: Σ_{p≤x}e(pγ) = o(π(x)) for
@@ -337,7 +336,7 @@ Hence on S⁺: **W′_m ≥ −4m + 0.99·K_j·1.0184224^m + φ⁻¹O♮_m**.
 
 On this class B_j is fixed, so S⁺ has relative density arccos(0.84431)/π = 0.18001 among primes p ≡ p₀ (mod 56), p ≥ 167.
 
-[CA] `J3/code/rat_excl.py` (outward rounding) shows arg ξ/2π ∈ [0.88797591, 0.88797627]. It is not a rational with denominator < 1339; the
+[CA] `J3/code/rat_excl.py` (outward rounding) shows arg ξ/2π ∈ [0.88797590, 0.88797627]. It is not a rational with denominator < 1339; the
 least denominator in the interval is 1339 (1189/1339).
 
 **Corollary (dichotomy), in the referee's wording.** *Frozen R′ (BGS-TRACE-206) is false along m = 3p under H♮ and H_arg.

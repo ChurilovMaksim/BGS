@@ -125,7 +125,7 @@ The certificate logs for sectors 2 and 6 are identical at every η, as the lemma
 
 By F1, Lidskii and Weyl (Σ_{k≠*}|μ_k|^m ≤ r₂^{m−1}‖L‖₁ for the eigenvalues |μ_k| ≤ r₂, applied to V₄ without μ*, V_{0,2,6} and the four E operators, each with the sector-independent trace-norm bound):
 
-  |Z_m(ν*)| ≥ ½(1 − λ^{−m})(μ_lo^m − r₂^{m−1}·4(T_V + T_E)),  μ_lo = 1.9154712, r₂ = 1, 4(T_V + T_E) ≤ 3012.30.
+  |Z_m(ν*)| ≥ ½(1 − λ^{−m})(μ_lo^m − r₂^{m−1}·4(T_V + T_E)),  μ_lo = 1.9154712, r₂ = 1, 4(T_V + T_E) ≤ 3012.30, using the archived raw upper constants T_V=730.1420776839859 and T_E=22.93130091379684 (not the decimal display rounding).
 
 This is positive for every odd m ≥ 13. Then F_m ≥ |Z_m(ν*)|²/φ(2h_m) with φ(2h_m) = φ(h_m) ≤ h_m − 1 (h_m odd), and W̃rest_m ≥ F_m − 4m (TRACE-165: B^sym ≤ 2m; TRACE-170: |χ_m| ≤ 1).
 

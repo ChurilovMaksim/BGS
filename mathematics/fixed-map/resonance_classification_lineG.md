@@ -38,7 +38,7 @@ S = [[3,4],[2,3]], λ = 3 + 2√2, odd m, h = h_m (the NSW numbers 1, 7, 41, 239
    * Galois scaling G4 (= TRACE-193): for f_B, the families N ≡ ±196, ±392, ±98 sit at the 49× images of ±4, ±8, ±2.
 2. **Sparsity (G6)** and the **moment heuristic (G7, [H])**: a family with |Z| ≍ r^m matters for the k-th moment of |Z|² roughly iff r > λ^{1/(4k)} (for the mean: λ^{1/4} = 1.5538). Numerically only N ≡ ±4 (r = 1.9154732) and N ≡ ±8 (r ≈ 1.615) exceed λ^{1/4} among the families tested.
 3. **Conjecture R′ [C] [RG3]** (k1, η = 2), with a single frozen definition (§3): F_m = 4m + Res_m + o(m), where Res_m is an explicit sum over the primaries N ≡ ±4, ±8 and their dilution levels. Evidence is four points m = 9…15 with an upward drift; o(m) is **not** established by the data.
-4. **What this says about Conjecture R (TRACE-179) [RG1].** Nothing new. R is the statement max_η |W̃rest_m(η)| = o(m), not F/2m → 2. For **k1**, asymptotic failure of the k1-kick analogue of R is established only by Line F (BGS-TRACE-199, computer-assisted); Line E had it conditionally (TRACE-188) or on a finite range (TRACE-187). For the **Line B kick f_B** it is only conditional on H∞,7 (TRACE-196), with |W̃rest_m| > m certified at m = 11 and 13 only (TRACE-195). **R is not disproved.** R′ is a proposed corrected statement for k1; it is not a statement about R.
+4. **What this says about Conjecture R (TRACE-179) [RG1].** Nothing new. R is the statement max_η |W̃rest_m(η)| = o(m), not F/2m → 2. For **k1**, asymptotic failure of the k1-kick analogue of R is established only by Line F (BGS-TRACE-199, computer-assisted); Line E had it conditionally (TRACE-188) or on a finite range (TRACE-187). For the **Line B kick f_B** it is only conditional on H∞,7 (TRACE-196), with |W̃rest_m| > m certified at m = 11 and 13 only (TRACE-195). **At the date of this historical paragraph R had not been disproved; superseded by the later explicit TRACE209 refutation within its diagonal-kick scope.** R′ is a proposed corrected statement for k1; it is not a statement about R.
 
 ## 1. Theorems
 
@@ -56,7 +56,29 @@ Fix (a, b), coef := −4ac/b with c = 1/(4√2), supp ĝ ⊂ [−L, L], ρ > L/(
 
 *Proof.* Expand 𝓛^m over words. The C^{b²} factor gives ⟨𝟙|A_w|δ₀⟩ = e(−kP(n)/b) by G1′. R_w is a single weighted composition operator with symbol of derivative λ^{−m} and unique fixed point s*(w) (the periodic orbit), so Tr R_w = e(−(2a/b)q(n))/(1 − λ^{−m}) by the Ruelle / Bandtlow–Jenkinson formula, using q = 2c[Σ n_j s_j + ½Σ n_j²]. The composition order reverses the word; P and q are reversal-invariant. Summing with Π ĝ(n_j) and using G1 gives the claim. ∎
 
-*m-dependence* **[RG4]**. 𝓛 depends on m only through (k, y′, h) mod b, which are periodic in m. On each residue class of m mod that period, Z_m(ν_{a,b}) = (1 − λ^{−m}) Σ_μ c_μ μ^m is an exponential **sum** over the (in general infinitely many) eigenvalues μ of a fixed trace-class operator; its leading |μ| is the growth rate r of the family. For k1 the alphabet is infinite: a rigorous infinite-alphabet version needs a Line-F-type lift (BGS-TRACE-197) of the C^{b²}-extended operator, which is **not done**; Galerkin truncations below are numerical.
+*m-dependence* **[RG4] (corrected spectral interpretation).** Fix the
+admissible unit residue ν and its branch k=(bν−a)/(2h) mod b. The
+congruence bν≡a need not determine a unique ν; each admissible branch
+uses its own k. On a residue class where (k,y′,h) mod b is fixed,
+the transfer operator L is fixed. The exact formula is the **marked**
+trace (1−λ^{−m}) Tr(Q L^m) for the bounded finite-state mark Q, not an
+unweighted Lidskii trace. In general it does not equal a pure sum of
+c_μ μ^m: a Jordan block can contribute terms polynomial in m. For
+example L=[[μ,0],[1,μ]], with the mark selecting the matrix coefficient
+(1,1)L^m e₁, gives μ^m+mμ^{m−1}.
+
+For a rigorous spectral cutoff choose r>0 away from the spectrum.
+The finite-dimensional Riesz projections for eigenvalues |μ|>r give
+finite sums of terms binom(m,j) μ^{m−j} Tr(QP_μ J_μ^j), where J_μ
+is the nilpotent part on the generalized eigenspace. On the remaining
+invariant subspace, the spectral radius is at most r, so for each
+ε>0 the trace-class tail is O((r+ε)^m) by bounding one factor in trace
+norm and the remaining powers in operator norm. A leading spectral
+radius produces an actual marked growth rate only with appropriate
+nonvanishing and cancellation control. This is not implied by
+quasi-compactness alone. For k1 the infinite-alphabet form requires
+the separately developed lift; finite Galerkin is an approximation,
+not an exact full-operator identity.
 
 *Checks [N].* Author: 34/34 well-conditioned cases agree with brute-force word sums to 1e-14 … 1e-9 (`computations/verification/lineG/logs/check_law.log`); large-coupling representatives overflow in the Galerkin step (numerical conditioning, not a failure of the identity). Referee, own code (`computations/verification/lineFG/referee/code/g_law.py`, `logs/g_law.log`): random complex weights, |n| ≤ 2, m = 5 and 7, brute force over all units: agreement ≤ 1.3e-14 for every tested (a, b) with |a|/b ≤ 1.
 
@@ -64,13 +86,21 @@ Fix (a, b), coef := −4ac/b with c = 1/(4√2), supp ĝ ⊂ [−L, L], ρ > L/(
 Let d | h be odd, t = j·y′ (mod d) with gcd(t, d) = 1, and G_d(t) the quadratic Gauss sum, |G_d(t)| = d **[RGn]** (odd d is needed because the discriminant of x² − 2y² is 8). Writing n ↦ α_n ∈ O = Z[√2] (P(n) ≡ y′·Nm(α_n) mod h on the relevant lattice) and splitting α_n mod d,
   Z(ν₀ + 2hj/d) = (G_d(t)/d²) Σ_{β∈O/d} e(t̄·Nm(β)/d) Z^{(β)}_{ν₀},
 where Z^{(β)} is the same sum with the kick at site i translated by Tr(βλ^i)/d.
-*Proof sketch.* Finite Fourier analysis on O/d: insert the indicator of α_n ≡ β (mod d) as an average of additive characters and complete the square in e(jP/d) = e(t·Nm(α_n)/d); the β = 0 term gives the main term (G_d/d²) Z_{ν₀}. A full written proof is **not** given.
-*Checks [N].* `code/check_dilution.py` is a genuine brute-force-versus-formula test: 49 cases, maximal relative error 2.8e-14 (`logs/check_dilution.log`), but only for **prime** d (7 at m = 9, 41 at m = 5) and alphabets |n| ≤ 1, 2. Composite d (e.g. 217 at m = 15, used in §2) is untested. The main term |Z|² ≈ |Z_ρ|²/d² is good to 0.1–2 % for d = 7, 31 at m = 15, 1–4 % for d = 23, 79, 15 % for d = 41 and 37 % for d = 287 (`logs/dil_stats.log`); the size of the β ≠ 0 terms is not bounded rigorously.
-**State (31 October 2026): proved.** The written proof is Prop I2′ (BGS-TRACE-212), together with the completing-the-square step
-G_t(β) = e(t̄·Nm β/d)·G_d(t) ([lineI_rprime_reduction.md](lineI_rprime_reduction.md) §3). Brute-force checks of the displayed formula cover
-prime and composite d: 217, 287, 961 and 1271 at m = 15, 49 and 1673 at m = 21, and others, with error ≤ 8.4e−15. This is an owner
-decision from the audit of PR #60. Before that date the state was open, pending a full proof. The main-term approximation is still
-unbounded and is not claimed.
+*Proof.* On O/d, the trace pairing Tr(βγ)=2(bx+2cy) in coefficient
+coordinates is nondegenerate for odd d. By Fourier inversion of the
+quadratic exponential, the coefficient of the character indexed by
+β is d⁻² Σ_γ e((−t Nmγ−Tr(βγ))/d), for the inverse transform with positive trace-pairing characters. Complete the square by
+translating γ by the product of t⁻¹ and the conjugate of β. The
+remaining norm phase is e(t̄ Nmβ/d), and the constant Gauss sum
+factors into one-dimensional sums with unit coefficients −t and +2t. In one dimension its squared
+modulus is Σ_{x,y}e(a(x²−y²)/d)=Σ_{u,v}e(auv/d)=d, since 2 is a
+unit and additive-character orthogonality holds also for composite d.
+Thus the two-dimensional Gauss modulus is d. The inverse additive
+character shifts the site argument by Tr(βλ^i)/d; replacing β by −β
+does not alter the quadratic norm phase. This proves the stated
+dilution identity, not any estimate on the nonzero twisted terms.
+The later independently reviewed TRACE212 uses the same exact
+identity.
 
 ### G4 (Galois scaling) — no new claim
 If ĝ(n) = 0 unless a | n, then Z_g(ν) = Z_{g_a}(a²ν). This is BGS-TRACE-193. For f_B (dominated by its frequency-7 harmonic, but not exactly 7-periodic) the families N ≡ ±196, ±392, ±98 are located at the predicted 49× images of ±4, ±8, ±2 at m = 11, 13 (`logs/tier2full.log`); their sizes are not exact images. When 7 | h (3 | m) the image is not a unit residue and the mass appears as a level-7 dilution family, which is why the f_B value of F/2m is small at m = 9, 15 (1.82, 3.91) and large at m = 11, 13.
@@ -82,7 +112,7 @@ For odd m and d | m, h_d | h_m (Re-divisibility in Z[√2], `re_dvd_pow`). This 
 Each pair (ρ, d) contributes at most d residues (one coset of 2h/d, two signs), so |𝓡| ≤ 2|𝓟|·Σ_{d|h, d≤D} d ≤ 2|𝓟| τ(h) D. For a fixed finite primary list 𝓟 this is a counting statement (the referee calls it tautological); with D = √h and τ(h) = h^{o(1)}, |𝓡|/φ(2h) ≤ h^{−1/2+o(1)}.
 
 ### G7 (moment hierarchy) [H] — inside BGS-TRACE-205 **[RG4]**
-*Heuristic.* If a single family has |Z_ρ| ≍ r^m and O(h^{o(1)}) members at level d = 1, its contribution to the k-th moment of |Z|², (1/φ) Σ_ν |Z|^{2k} **[RGn]**, is ≍ r^{2km}/h, with h ≍ λ^{m/2}; so it is asymptotically relevant iff r > λ^{1/(4k)} (k = 1: λ^{1/4} = 1.5538); dilution levels add a factor Σ_d d·d^{−2k} = O(1). The "iff" is not a theorem: "irrelevant" would also need control of all other families, and the growth rates, member counts and the bulk baseline are inputs, not proved.
+*Heuristic.* If a single family has |Z_ρ| ≍ r^m and O(h^{o(1)}) members at level d = 1, its contribution to the k-th moment of |Z|², (1/φ) Σ_ν |Z|^{2k} **[RGn]**, has exponential rate r^{2km}λ^{−m/2+o(m)}, since φ(h)=h^{1−o(1)}. A strict rate r>λ^{1/(4k)} makes the contribution exponentially large under the assumed family lower bound; a strict smaller rate makes that bounded family exponentially negligible, and equality is undecided. Dilution sums Σ_{d|h}d^{1−2k} are O(1) for k≥2, but k=1 requires the divisor harmonic bound h^{o(1)} or an additional uniform estimate; no such O(1) claim is made. The "iff" is not a theorem: "irrelevant" would also need control of all other families, and the growth rates, member counts and the bulk baseline are inputs, not proved.
 
 ## 2. Step 1: numerical map of the residue distribution (BGS-TRACE-205) [N]
 

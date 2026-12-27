@@ -1,0 +1,248 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "21 records; explicit proof, conditional, partial matrix and open statuses. No downstream proof collapse; actual literal BGS remains open.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-220",
+      "registered_state": "open",
+      "independent_analytic_review": "STATUS_ONLY_OPEN_NOT_PROVED",
+      "audit": "record/audits/legacy_batch14_20261227/trace220226.md",
+      "finite_replay": null,
+      "finite_replay_status": "not_applicable_open",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Frozen variant R′_A remains open; scope and numerical diagnostics only."
+    },
+    {
+      "id": "BGS-TRACE-221",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace220226.md",
+      "finite_replay": "computations/verification/replay_legacy_trace220226.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact sector cancellation and W_C magnitude: nonzero norms only small cosine formula; isotropic weights 30/49 or36/49. Exact histograms and crude bound unaffected; per-sector isolation required."
+    },
+    {
+      "id": "BGS-TRACE-222",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace220226.md",
+      "finite_replay": "computations/verification/replay_legacy_trace220226.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent antiunitary block conjugacy and signed sector cancellation; exact basis controls, not all unweighted family assumptions."
+    },
+    {
+      "id": "BGS-TRACE-223",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch14_20261227/trace220226.md",
+      "finite_replay": "computations/verification/replay_legacy_trace220226.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Partial fresh audit of 134 archived spectral certificates, exact rational redecisions and hashes pass; raw large matrices not rebuilt. Correct inward eigenvalue upper endpoint to 1.2835952327 or weaker.",
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace220226_cert223_redecision.py"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-224",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace220226.md",
+      "finite_replay": "computations/verification/replay_legacy_trace220226.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact rational angular window, widen upper endpoint 1.13105411834 (or 1.1310541184 in source), cosine lower safe."
+    },
+    {
+      "id": "BGS-TRACE-225",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace220226.md",
+      "finite_replay": "computations/verification/replay_legacy_trace220226.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact rational reassembly of 28 rows with conservative rounded constants and archived spectral inputs; no fresh full Arb matrices.",
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace220226_assemble_exact.py"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-226",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace220226.md",
+      "finite_replay": "computations/verification/replay_legacy_trace220226.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent all 128 block basis and 4096 exact action checks, J reconstruction, Frobenius norm squared 1/4; full exact block mark not a finite truncation claim.",
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace220226_exact_basis.py"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-227",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace227233.md",
+      "finite_replay": "computations/verification/replay_legacy_trace227233.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent corrected upward cross/square rate bounds 2.0992/1.5844; smaller K0=.009975 sufficient at same cutoffs m213/243 by exact 576 archived scalar reconstructions."
+    },
+    {
+      "id": "BGS-TRACE-228",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace227233.md",
+      "finite_replay": "computations/verification/replay_legacy_trace227233.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact coprime-level CRT inheritance, common included-level multiplier requires same inclusion; at stated large m both signs via valid TRACE199 lower. No noncoprime prime-power inheritance asserted."
+    },
+    {
+      "id": "BGS-TRACE-229",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace227233.md",
+      "finite_replay": "computations/verification/replay_legacy_trace227233.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Corrected complete unit character sum at q²|h, non-isotropic W=−1/q² (not positive), isotropic unchanged. Exact 2244 prime-label histograms. Direct dependents checked, none rely on the erroneous sign."
+    },
+    {
+      "id": "BGS-TRACE-230",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace227233.md",
+      "finite_replay": "computations/verification/replay_legacy_trace227233.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact rank/split norm and Pell residue algebra, no spectral conjecture conclusion."
+    },
+    {
+      "id": "BGS-TRACE-231",
+      "registered_state": "conditional",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace227233.md",
+      "finite_replay": "computations/verification/replay_legacy_trace227233.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent conditional reduction keeping pre-φ numerator and no square double count, raw positive coefficient margin used; H_arg/H_rest separate."
+    },
+    {
+      "id": "BGS-TRACE-232",
+      "registered_state": "open",
+      "independent_analytic_review": "STATUS_ONLY_OPEN_NOT_PROVED",
+      "audit": "record/audits/legacy_batch14_20261227/trace227233.md",
+      "finite_replay": null,
+      "finite_replay_status": "not_applicable_open",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Frozen negative remainder hypothesis remains open."
+    },
+    {
+      "id": "BGS-TRACE-233",
+      "registered_state": "open",
+      "independent_analytic_review": "STATUS_ONLY_OPEN_NOT_PROVED",
+      "audit": "record/audits/legacy_batch14_20261227/trace227233.md",
+      "finite_replay": null,
+      "finite_replay_status": "not_applicable_open",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Rational angle irrationality remains open; outward interval [0.88797590,0.88797627] excludes denominator<1339 exactly, not irrationality."
+    },
+    {
+      "id": "BGS-TRACE-234",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace234240.md",
+      "finite_replay": "computations/verification/replay_legacy_trace234240.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact cyclic-gap finite sieve 447..6000 and general counting, primes 2/7 only if present in b′."
+    },
+    {
+      "id": "BGS-TRACE-235",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace234240.md",
+      "finite_replay": "computations/verification/replay_legacy_trace234240.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent rational/irrational phase argument, CRT unit classes, normalized gaps <A and widened denominator exclusion; exact scope."
+    },
+    {
+      "id": "BGS-TRACE-236",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace234240.md",
+      "finite_replay": "computations/verification/replay_legacy_trace234240.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent raw positive-cross coefficient margin, Kplus≥.0099847 in minimum row vs table .009975; correct handling preserves cutoff."
+    },
+    {
+      "id": "BGS-TRACE-237",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace234240.md",
+      "finite_replay": "computations/verification/replay_legacy_trace234240.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact complex cone weighted amplitude identity, vanishes iff D_iso=E_b/q only for complex amplitude; real cross may vanish with nonzero amplitude (explicit counterexample)."
+    },
+    {
+      "id": "BGS-TRACE-238",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace234240.md",
+      "finite_replay": "computations/verification/replay_legacy_trace234240.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact scalar Rankin threshold and actual level positivity, ξ_lo base and asymptotic factor <2.009896 with explicit square/error scope."
+    },
+    {
+      "id": "BGS-TRACE-239",
+      "registered_state": "open",
+      "independent_analytic_review": "STATUS_ONLY_OPEN_NOT_PROVED",
+      "audit": "record/audits/legacy_batch14_20261227/trace234240.md",
+      "finite_replay": null,
+      "finite_replay_status": "not_applicable_open",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Intermediate open-level remainder hypothesis remains open; numerical cutoff feasibility not existence."
+    },
+    {
+      "id": "BGS-TRACE-240",
+      "registered_state": "conditional",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch14_20261227/trace234240.md",
+      "finite_replay": "computations/verification/replay_legacy_trace234240.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent conditional reduction with pre-φ numerator, raw positive-cross coefficient and both losses; exact margin inequality preserves claimed implication, no unconditional R′ refutation."
+    }
+  ]
+}
