@@ -728,3 +728,9 @@ import Bgs.CappedPressureRankFinite
 import Bgs.HardMonitorRadialBulkFinite
 import Bgs.NativeShadowedSchmidtPellFinite
 import Bgs.PolynomialSingularPlateauFinite
+
+import Bgs.DualPortCarrier
+import Bgs.DualPortLocalTransport
+import Bgs.HardMonitorJordanMixtureFinite
+import Bgs.PinnedCompatibleInterpolation
+import Bgs.RecenteredMarkedInterpolation

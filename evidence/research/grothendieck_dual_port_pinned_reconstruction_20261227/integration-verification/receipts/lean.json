@@ -1,0 +1,74 @@
+{
+  "checked_commit": "405f436e09c37d5c926416b20ae62ae861ba6ba8",
+  "checked_tree": "1c70806870a652d2f9ff1037125f784e387a09fd",
+  "engine": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Compiles the five exact canonical Std-only modules independently, ensures #print axioms for every declared theorem and no sorryAx; not a full Lake project build.",
+  "modules": [
+    {
+      "module": "DualPortCarrier",
+      "canonical_sha256": "3ae73cddcf9e65dec1fed01464175e73071bf4d35ddbd571d17028820ac58c43",
+      "theorems": [
+        "classifiedDeficit",
+        "exceptionalCellLength",
+        "halfTouched"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "bf3e763ad3e93945e7b46a1b079f9f5d689650d7f83358370239330269c28daa",
+      "checked": true
+    },
+    {
+      "module": "DualPortLocalTransport",
+      "canonical_sha256": "a19f03257abae7b6ed0a59272a7eaad6e37a29be11d2586bc29def1247969243",
+      "theorems": [
+        "signedBounds",
+        "tentAttains",
+        "signedTentDominates"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "3c56fd650bfbbae317dc2f8f8f350459387d199f84dacd8bde43ec60b649ab0b",
+      "checked": true
+    },
+    {
+      "module": "HardMonitorJordanMixtureFinite",
+      "canonical_sha256": "1973e12bbed29430fe3a9bf63129e7780290a8998b8e51b0aa7055695a6a5853",
+      "theorems": [
+        "pathFormula",
+        "diagonalIff",
+        "triDetAtZero"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "39ab1d9e6398d5a313a7e6aa2ce55fb3cf35011f08fa72f83a28644674fafdae",
+      "checked": true
+    },
+    {
+      "module": "PinnedCompatibleInterpolation",
+      "canonical_sha256": "6fde01696c24893d92b5fce1b36794465ec16ae3b19d7a50d36d5d1d9cfb9aa5",
+      "theorems": [
+        "raw_contrast",
+        "highpass_support",
+        "fejer_budget",
+        "even_mesh",
+        "odd_mesh"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "1a454d55a1746853a769f0614a2bbc135b3b6ebd670bcf6ab7b84743449efa41",
+      "checked": true
+    },
+    {
+      "module": "RecenteredMarkedInterpolation",
+      "canonical_sha256": "d8f8ed87799f659417e449c27eccd7e24c1582770822c29b5bcdf01da7eb854f",
+      "theorems": [
+        "word_band",
+        "squared_band",
+        "highpass_plus_observable",
+        "nonzero_small_not_multiple",
+        "local_tail"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "c54181244ed0df9f63cd6af378e6e1578f4f03a357ba86519d60e9f58c042c0a",
+      "checked": true
+    }
+  ],
+  "passed_modules": 5,
+  "total_theorems": 19
+}

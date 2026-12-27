@@ -1,0 +1,244 @@
+{
+  "protocol": "preflight-source-overlay-1827-1831-v1",
+  "base_commit": "00922e342dcb7950888ed020053091b10dd9e978",
+  "base_tree": "bf0d330289823431cbde3902b55a572ec269f8ed",
+  "base_count": 1744,
+  "base_claim_count": 1744,
+  "previous_last": "BGS-TRACE-1826",
+  "base_last_claim": "BGS-TRACE-1826",
+  "base_external": 128,
+  "base_external_count": 128,
+  "old_cache": "evidence/source_metadata/registry_metadata_20261227_trace1826.json",
+  "freeze_approved": false,
+  "note": "Exact independently reviewed source candidates on locally pinned 1826 base; parent freeze, target-head source gates, full Lean build, registry integration and publication separate. Do not apply to a different base without complete review and checks.",
+  "source_fragment_sha256": {},
+  "sha256": {
+    "dual-port-carrier-hard-counts.md": "34ab23ce37c982167909d7663a982dc1190baea2222d25a542f8ec236aff6947",
+    "dual_port_carrier_replay.py": "0b8e1ed2b31c14db05a60b25844b3ba9352e8ecd1ec2ecc288fed1b35263a7ae",
+    "dual-port-carrier-replay.json": "0438083596a2dea00b59ef24925ec41ee89178d2b739e05e295a222000227bc0",
+    "DualPortCarrier.lean": "3ae73cddcf9e65dec1fed01464175e73071bf4d35ddbd571d17028820ac58c43",
+    "optional-dual-port-transport-speeds.md": "499833f670590877127df3a4cbee21b7dadc3ccaa8fe8776f08404455544e23d",
+    "optional_dual_port_transport_speeds_replay.py": "1e2f8d81418f0ca9a1b6343a0bb575bf7b61a0cbcdcdc8f326c92ae5e660e2cd",
+    "optional-dual-port-transport-speeds-replay.json": "805b39589e91cb465420aa14ea3af601ed35f27ebd413e5c06a8b4b4520fd969",
+    "DualPortLocalTransport.lean": "a19f03257abae7b6ed0a59272a7eaad6e37a29be11d2586bc29def1247969243",
+    "audit-three-frozen-candidates.md": "9cdfea74a8f00a0196d5816be8d16e983735f0fc2dd2791c372362ebe48ab457",
+    "pinned-compatible-surgery.md": "a1f21d94edcd4ce1b56b8a77bc5041164eba796e5a21158222947f29a9803363",
+    "replay_pinned_compatible.py": "13f4b721241809d3c2d8ad8b7cd873dbea23d5d87f3af91c82a900952ee8c60c",
+    "pinned-compatible-finite-replay.txt": "006d4fdbb04e3b6244e0df947797696bbf31d94b875b8718887ba0c6da18240b",
+    "pinned-compatible-lean-replay.txt": "1a454d55a1746853a769f0614a2bbc135b3b6ebd670bcf6ab7b84743449efa41",
+    "PinnedCompatibleInterpolation.lean": "6fde01696c24893d92b5fce1b36794465ec16ae3b19d7a50d36d5d1d9cfb9aa5",
+    "recentered-native-marked-return-interpolation.md": "cdfea5799cdc19945b2c22873313c180024d8898455f294af6ba74d8632de226",
+    "recentered-native-corollaries.md": "a2597e8b536803ffcb797695172561d4d19e428c65a5660826e7a5be6df5340b",
+    "replay_recentered_marked.py": "50c3685876d11e73dd5a6814c69bce015ed9c0d99863ec3a9403c14585334a5b",
+    "recentered-finite-replay.txt": "9fbedeebab54920d8669367b6b09dd9612ef624d59328de8e7de9263af0bba30",
+    "recentered-lean-replay.txt": "c54181244ed0df9f63cd6af378e6e1578f4f03a357ba86519d60e9f58c042c0a",
+    "RecenteredMarkedInterpolation.lean": "d8f8ed87799f659417e449c27eccd7e24c1582770822c29b5bcdf01da7eb854f",
+    "hard_monitor_jordan_mixture_shifted_singular_law.md": "13764dc411950b7603ae3a7eab94980eaccb0b08b464e1c33623d487e152dabe",
+    "HardMonitorJordanMixtureFinite.lean": "1973e12bbed29430fe3a9bf63129e7780290a8998b8e51b0aa7055695a6a5853",
+    "check_hard_monitor_jordan_mixture.py": "065685f5ac3ef751f1497ef98ded630d3330fbdf47eb823bd17658418fed0223",
+    "jordan_finite_and_lean_receipt.txt": "6fc6f73b3035f0dedbb5d500efa05703af9452989864aaadeb980272bb92fd90",
+    "audit-pinned-analytic-comparator.md": "72020a975e86628dc1f03a488dd75d5c460e50047ec967ac3f259d4b8827fc8c",
+    "audit-dual-port-peer.md": "b009574c0827aee4cd193d9ebf0d4ecf3f04725a0eefb57746dbfaaaa869fe47",
+    "audit-recentered-clock-independent-corollary.md": "46f9dfeafc0c146917b303db583ee6ba16a552966ee321ab9a6e86ac13075634"
+  },
+  "origins": {
+    "dual-port-carrier-hard-counts.md": "spectral/dual-port-carrier-hard-counts.md",
+    "dual_port_carrier_replay.py": "spectral/dual_port_carrier_replay.py",
+    "dual-port-carrier-replay.json": "spectral/dual-port-carrier-replay.json",
+    "DualPortCarrier.lean": "spectral/DualPortCarrier.lean",
+    "optional-dual-port-transport-speeds.md": "spectral/optional-dual-port-transport-speeds.md",
+    "optional_dual_port_transport_speeds_replay.py": "spectral/optional_dual_port_transport_speeds_replay.py",
+    "optional-dual-port-transport-speeds-replay.json": "spectral/optional-dual-port-transport-speeds-replay.json",
+    "DualPortLocalTransport.lean": "spectral/DualPortLocalTransport.lean",
+    "audit-three-frozen-candidates.md": "spectral/audit-three-frozen-candidates.md",
+    "pinned-compatible-surgery.md": "pinned/pinned-compatible-surgery.md",
+    "replay_pinned_compatible.py": "pinned/replay_pinned_compatible.py",
+    "pinned-compatible-finite-replay.txt": "pinned/finite-replay.txt",
+    "pinned-compatible-lean-replay.txt": "pinned/lean-replay.txt",
+    "PinnedCompatibleInterpolation.lean": "pinned/PinnedCompatibleInterpolation.lean",
+    "recentered-native-marked-return-interpolation.md": "pinned/recentered-native-marked-return-interpolation.md",
+    "recentered-native-corollaries.md": "pinned/recentered-native-corollaries.md",
+    "replay_recentered_marked.py": "pinned/replay_recentered_marked.py",
+    "recentered-finite-replay.txt": "pinned/recentered-finite-replay.txt",
+    "recentered-lean-replay.txt": "pinned/recentered-lean-replay.txt",
+    "RecenteredMarkedInterpolation.lean": "pinned/RecenteredMarkedInterpolation.lean",
+    "hard_monitor_jordan_mixture_shifted_singular_law.md": "coherence/hard_monitor_jordan_mixture_shifted_singular_law.md",
+    "HardMonitorJordanMixtureFinite.lean": "coherence/HardMonitorJordanMixtureFinite.lean",
+    "check_hard_monitor_jordan_mixture.py": "coherence/check_hard_monitor_jordan_mixture.py",
+    "jordan_finite_and_lean_receipt.txt": "coherence/jordan_finite_and_lean_receipt.txt",
+    "audit-pinned-analytic-comparator.md": "independent spectral agent review prepared for this batch",
+    "audit-dual-port-peer.md": "independent spectral agent review prepared for this batch",
+    "audit-recentered-clock-independent-corollary.md": "independent spectral agent review prepared for this batch"
+  },
+  "claims": [
+    {
+      "id": "1827",
+      "proof": "dual-port-carrier-hard-counts.md",
+      "title": "Exact dual-port hard-count reciprocity, Haar-carrier transfer and sharp adjoint pinned obstruction",
+      "dependencies": [
+        "1351",
+        "1548"
+      ],
+      "external_dependencies": [],
+      "boundary": "Actual static exterior in the literal kick-diagonal compression, exact finite complementary-port endpoint identities for every carrier including atoms; Haar average d t/(2π) and coupled local counts at adjoint spacing require common uniform carrier; carrier-dependent W, not fixed W(1), and not a one-body Sine2 law. Sharp Weyl finite-field comparator with perfectly flat linear-clock transitions and simple N-dimensional one-body spectrum shares dimensions only, not the native map, position group, Fourier kick or projective nonresonance; no native pinned o(N) bound or signed band limit.",
+      "evidence": [
+        "audit-dual-port-peer.md",
+        "dual-port-carrier-replay.json"
+      ],
+      "verifiers": [
+        {
+          "file": "dual_port_carrier_replay.py",
+          "dest": "dual_port_carrier_replay.py",
+          "args": [
+            "--dense"
+          ]
+        }
+      ],
+      "lean": [
+        "DualPortCarrier"
+      ],
+      "companions": [],
+      "gate_scope": "Peer reviewed exact signs, endpoints, Haar law, true adjoint example; exact prime finite-fields and dense 1,224 signed dual identities; finite Lean cell classification. Dense replay is explicit --dense."
+    },
+    {
+      "id": "1828",
+      "proof": "optional-dual-port-transport-speeds.md",
+      "title": "Exact local Lipschitz transport cost and pinned inverse-speed overlap sum rule",
+      "dependencies": [
+        "1827",
+        "1548",
+        "1351",
+        "1380",
+        "BGS-FM-008"
+      ],
+      "external_dependencies": [],
+      "boundary": "Pathwise supremum over local 1-Lipschitz compact tests is attained by common tent; exact expected value dR²/(2πM), shared almost-sure subsequential vague limits at adjoint scale under common uniform carrier. Reciprocal positive visible phase speeds equal positive spectrum of P E_eta P, hence at literal simple-spectrum pin squared singular values of H_c; at most O(sN/log N) visible branches with speed <=s. Dark modes omitted; no lower visible rank, tracking interval, fixed-carrier law, native signed cancellation, or one-body BGS.",
+      "evidence": [
+        "audit-dual-port-peer.md",
+        "optional-dual-port-transport-speeds-replay.json"
+      ],
+      "verifiers": [
+        {
+          "file": "optional_dual_port_transport_speeds_replay.py",
+          "dest": "optional_dual_port_transport_speeds_replay.py"
+        },
+        {
+          "file": "dual_port_carrier_replay.py",
+          "dest": "dual_port_carrier_replay.py",
+          "args": [
+            "--dense"
+          ]
+        }
+      ],
+      "lean": [
+        "DualPortLocalTransport"
+      ],
+      "companions": [],
+      "gate_scope": "Independent peer PASS; 144 exact rational tent evaluations plus dense 26 crossings, including Gram spectrum and derivative checks. Lean finite signed-cell extremizer only. Sibling verifier destination is required for import."
+    },
+    {
+      "id": "1829",
+      "proof": "pinned-compatible-surgery.md",
+      "title": "Exact compatible-grid analytic comparison with prescribed pin levels and stable regularity-controlled one-step reconstruction",
+      "dependencies": [
+        "113",
+        "522",
+        "1613",
+        "1760",
+        "1761",
+        "1796"
+      ],
+      "external_dependencies": [
+        "EXT-ERDOS-TURAN-1948-DISCREPANCY"
+      ],
+      "boundary": "Nonnative real-analytic unitary comparator on actual ordinary cover, exact determinant, exact short trace prefix, real-uniform O(1/log N) closeness and tunable canonical level b with clock local process. Off-physical-zero canonical sampled entire words unchanged; pairwise all-degree relative Haar-normalized scalar moment comparison exponent max(b,b-prime)-5H/4, NOT claim both arrays Haar. Separate exact positive mesh gives stable one-step matrix HS² reconstruction using same-phase common lift and strip bound, and doubly-exponential strip cost / enormous Lipschitz cost of exact localization. No unchanged Fourier Hamiltonian, uniform strip for comparison, return-moment-only recovery, native BGS or simplicity of modified comparator.",
+      "evidence": [
+        "audit-pinned-analytic-comparator.md",
+        "pinned-compatible-finite-replay.txt",
+        "pinned-compatible-lean-replay.txt"
+      ],
+      "verifiers": [
+        {
+          "file": "replay_pinned_compatible.py",
+          "dest": "verify_native_pinned_compatible_surgery.py"
+        }
+      ],
+      "lean": [
+        "PinnedCompatibleInterpolation"
+      ],
+      "companions": [],
+      "gate_scope": "Independent review exact prefix, covariance, all-r Haar visibility, parity mesh, Fejér tail and regularity cost. Existing external discrepancy source directly reapplied; finite matrix/numerical and narrow Lean guards separate."
+    },
+    {
+      "id": "1830",
+      "proof": "hard_monitor_jordan_mixture_shifted_singular_law.md",
+      "title": "Actual complete fixed-word tracial law, Jordan run mixture and collision-pressure shifted singular tails",
+      "dependencies": [
+        "1259",
+        "1307",
+        "1312",
+        "1315",
+        "1603"
+      ],
+      "external_dependencies": [],
+      "boundary": "Actual padded hard two-copy monitor; exact limiting fixed *-word moments from stationary survival and finite Jordan run mixture, weak singular probability law of D-zI, power tail for fixed 0<|z|<1 and exp[-πc/(2x)] boundary tail including limiting atoms, Bernoulli r=0, gap r>1, limiting commutator three-point law. Limits are N→∞ first at fixed resolution, then small x; not finite support of exact commutator, growing word estimates, individual resonances, smallest singular value/polynomial resolutions, unmonitored phase law or BGS.",
+      "evidence": [
+        "audit-three-frozen-candidates.md",
+        "jordan_finite_and_lean_receipt.txt"
+      ],
+      "verifiers": [
+        {
+          "file": "check_hard_monitor_jordan_mixture.py",
+          "dest": "verify_native_hard_monitor_jordan_mixture.py"
+        }
+      ],
+      "lean": [
+        "HardMonitorJordanMixtureFinite"
+      ],
+      "companions": [],
+      "gate_scope": "Independent fixed-word/pressure/atom review; 15,252 literal finite word traces, 246 proper masks, 108 dense rational characteristic and 120 Laurent checks, mutation controls; Lean exact walk/path and tridiagonal seed only."
+    },
+    {
+      "id": "1831",
+      "proof": "recentered-native-marked-return-interpolation.md",
+      "title": "Actual stable logarithmic nonzero-twist interpolation of native Heisenberg marked returns",
+      "dependencies": [
+        "522",
+        "1516",
+        "1525",
+        "1613",
+        "1792"
+      ],
+      "external_dependencies": [],
+      "boundary": "Actual literal τ=10^-80, original ordinary coherent cover and fixed Fourier bandwidth. Recentered exact compatible grid of m-dependent decks; O(log N) genuinely nonzero physical nodes suffice for arbitrary fixed polynomial error in matrix return and independent positive scalar intensity via bounded-l1 signed filter; O(N) nodes exponential error. Coherent matrix representatives and Weyl-marked single point intensities, not unmarked aggregate or conditional moment data; canonical signed statistic equivalence only. Clock-independent sinc weights give conditional dominated-convergence reduction with unproved envelope δ<1. Bare marker obstruction plus literal n<=21 finite preasymptotic guard do not prove an asymptotic; no random-twist replacement, position-stability claim, signed cancellation, native form-factor limit or Sine2.",
+      "evidence": [
+        "audit-three-frozen-candidates.md",
+        "audit-recentered-clock-independent-corollary.md",
+        "recentered-finite-replay.txt",
+        "recentered-lean-replay.txt"
+      ],
+      "verifiers": [
+        {
+          "file": "replay_recentered_marked.py",
+          "dest": "verify_native_recentered_marked_interpolation.py"
+        }
+      ],
+      "lean": [
+        "RecenteredMarkedInterpolation"
+      ],
+      "companions": [
+        {
+          "file": "recentered-native-corollaries.md",
+          "dest": "recentered-native-corollaries.md",
+          "scope": "Clock-independent sinc-weight approximation, conditional fixed-row convergence, exact nonpositive-readout obstruction; bare and finite preasymptotic necessity of Weyl marking."
+        }
+      ],
+      "gate_scope": "Independent full geometry/sign/under-Nyquist/filter proof and weight/marker companion audit; finite cat mesh and FFT alias controls, 21 literal finite-level guards, six N=41 and one N=41² actual Taylor-frequency replays; narrow Lean arithmetic and exact finite orthogonality bookkeeping. No full analytic formalization."
+    }
+  ],
+  "direct_application_reviews": {
+    "EXT-ERDOS-TURAN-1948-DISCREPANCY": "BGS-TRACE-1829: Theorem III, Part I, finite equally weighted native eigenangle list with frequencies 1..K controlled by actual TRACE113. Normalized Fourier coefficient is Tr U^j/N, so bound C[(K+1)^-1+Σ|Tr U^j|/(Nj)] = O(1/log N). This is only discrepancy, then sorted phase matching for a nonnative traceless logarithm; no native microscopic law. The preexisting identity, locator, accepted bibliographic/contract fields and old uses remain unchanged."
+  },
+  "reserved_from": "BGS-TRACE-1832",
+  "archival_evidence": {}
+}

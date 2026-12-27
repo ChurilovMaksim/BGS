@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1827](fixed-map/dual-port-carrier-hard-counts.md) Exact dual-port hard-count reciprocity, Haar-carrier transfer and sharp adjoint pinned obstruction; [TRACE-1828](fixed-map/optional-dual-port-transport-speeds.md) Exact local Lipschitz transport cost and pinned inverse-speed overlap sum rule; [TRACE-1829](fixed-map/pinned-compatible-surgery.md) Exact compatible-grid analytic comparison with prescribed pin levels and stable regularity-controlled one-step reconstruction; [TRACE-1830](fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md) Actual complete fixed-word tracial law, Jordan run mixture and collision-pressure shifted singular tails; [TRACE-1831](fixed-map/recentered-native-marked-return-interpolation.md) Actual stable logarithmic nonzero-twist interpolation of native Heisenberg marked returns. All within their stated scopes.
+
+
 [TRACE-1822](fixed-map/native-shadowed-schmidt-Pell-separation-refinement.md) Actual effective operator-Schmidt delocalization with sharp exponential assigned Pell-cycle spacing; [TRACE-1823](fixed-map/hard-monitor-capped-pressure-rank.md) Capped expansion clocks and a super-half-Ehrenfest pressure law for near-unit singular ranks of the actual hard monitor; [TRACE-1824](fixed-map/hard-monitor-radial-bulk.md) Algebraic radial bulk collapse, fixed-time Bernoulli singular law and nonnormality of the literal hard Green monitor; [TRACE-1825](fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md) Simultaneous all-order rank approximation and a stopped fractal Weyl upper bound for the actual hard monitor; [TRACE-1826](fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md) Complete positive polynomial singular plateau and Renyi pressure slope for the hard monitored map. All within their stated scopes.
 
 
@@ -1113,7 +1116,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1744 registered claims: 1671 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1749 registered claims: 1676 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1280,7 +1283,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1634 claims)
+### TRACE family (1639 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2918,5 +2921,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1824` | **PROVED** | Algebraic radial bulk collapse, fixed-time Bernoulli singular law and nonnormality of the literal hard Green monitor |
 | `BGS-TRACE-1825` | **PROVED** | Simultaneous all-order rank approximation and a stopped fractal Weyl upper bound for the actual hard monitor |
 | `BGS-TRACE-1826` | **PROVED** | Complete positive polynomial singular plateau and Renyi pressure slope for the hard monitored map |
+| `BGS-TRACE-1827` | **PROVED** | Exact dual-port hard-count reciprocity, Haar-carrier transfer and sharp adjoint pinned obstruction |
+| `BGS-TRACE-1828` | **PROVED** | Exact local Lipschitz transport cost and pinned inverse-speed overlap sum rule |
+| `BGS-TRACE-1829` | **PROVED** | Exact compatible-grid analytic comparison with prescribed pin levels and stable regularity-controlled one-step reconstruction |
+| `BGS-TRACE-1830` | **PROVED** | Actual complete fixed-word tracial law, Jordan run mixture and collision-pressure shifted singular tails |
+| `BGS-TRACE-1831` | **PROVED** | Actual stable logarithmic nonzero-twist interpolation of native Heisenberg marked returns |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -1,0 +1,475 @@
+{
+  "base": "eb9a03aad67443cbe0f9406a2665fabbe0f98135",
+  "tree": "66e25665c7bb1bfc92b75b8abdd796966870b626",
+  "destinations": {
+    "RESEARCH.md": "80f8f1d915b7f9baaa8ce12e496458dfdeb03c2cf59c3eeccc40db1da2bb3dd0",
+    "computations/verification/dual_port_carrier_replay.py": "a508409790c49c8dc25757baca89fb5b837cef83279b307a7e3b653b6292bf9e",
+    "computations/verification/optional_dual_port_transport_speeds_replay.py": "4af0c3f5cce4ebaa08c344e8cd1cb215bdf0145f44a966684db85c708d5b546e",
+    "computations/verification/verify_native_hard_monitor_jordan_mixture.py": "e167f9d74c5502c64d563ed60a74a310ac98057cfc7e22304d09fae15503ae8c",
+    "computations/verification/verify_native_pinned_compatible_surgery.py": "b36dc6d9edabb03b7e8e3869e87ae1a49004b68ed406c60feb3cd64c638ead8b",
+    "computations/verification/verify_native_recentered_marked_interpolation.py": "5c13a2e56ec246be5190c5a002e6e93ca4298793602a74ebfe8769b7ee19d91f",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md": "ed294818f3dc661e466f5ad029d6a44835a9a76a45284971c6308cd8b9142ee7",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-dual-port-peer.md": "b009574c0827aee4cd193d9ebf0d4ecf3f04725a0eefb57746dbfaaaa869fe47",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-jordan-independent-arithmetic-reader.md": "43acbe232cffe24d34ac9f096588606df952de56ce0de2d010d51d9d36e13b05",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-pinned-analytic-comparator.md": "72020a975e86628dc1f03a488dd75d5c460e50047ec967ac3f259d4b8827fc8c",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-recentered-clock-independent-corollary.md": "46f9dfeafc0c146917b303db583ee6ba16a552966ee321ab9a6e86ac13075634",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-three-frozen-candidates.md": "9cdfea74a8f00a0196d5816be8d16e983735f0fc2dd2791c372362ebe48ab457",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/dual-port-carrier-replay.json": "0438083596a2dea00b59ef24925ec41ee89178d2b739e05e295a222000227bc0",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/exact-render-only-repairs.py": "01df0d6faa809d8a5e92507383e3f11f374a5e4c7850047443c9fa7b45f0bc14",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/frozen-1827-1831.json": "ba508a340f51f9ac5a45695d1960f6699f511579135be2effcfcc2e7311cb308",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/jordan_finite_and_lean_receipt.txt": "6fc6f73b3035f0dedbb5d500efa05703af9452989864aaadeb980272bb92fd90",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/optional-dual-port-transport-speeds-replay.json": "805b39589e91cb465420aa14ea3af601ed35f27ebd413e5c06a8b4b4520fd969",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-finite-replay.txt": "006d4fdbb04e3b6244e0df947797696bbf31d94b875b8718887ba0c6da18240b",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-lean-replay.txt": "1a454d55a1746853a769f0614a2bbc135b3b6ebd670bcf6ab7b84743449efa41",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/recentered-finite-replay.txt": "9fbedeebab54920d8669367b6b09dd9612ef624d59328de8e7de9263af0bba30",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/recentered-lean-replay.txt": "c54181244ed0df9f63cd6af378e6e1578f4f03a357ba86519d60e9f58c042c0a",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/source-canonical-preflight-replay.json": "a56b33dc428e5e88379c866729f6e87669bbdfa14afbaa490dd56cc220ef2c6d",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/source-render-preflight-formulas.json": "5ff5f1fd67a0a27c2a424cb5e606e8e1d6c7f3f2cedf2a0e968477ca552a5e7d",
+    "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/unbound-source-candidate-1827-1831.json": "1f898ca2a908a88b129370a8c8c4b777661b3d047da22031abc3eeae15eed016",
+    "evidence/source_metadata/registry_metadata_20261227_trace1831.json": "851c5d261a09cd7ca4388ae2bd3cfb2ab89df7106f60263bbac74f5579dbb4b7",
+    "evidence/source_metadata/registry_metadata_20261227_trace1831.sha256": "fd3d466ef00053294d99e47a12ea2f853f5c6ad2e32674641eb15fef8158fa77",
+    "formalization/Bgs.lean": "bbb45c6ab2928ea9518c9a49a522abf23a97b3311a1b931d6dbc8156ab969449",
+    "formalization/Bgs/DualPortCarrier.lean": "3ae73cddcf9e65dec1fed01464175e73071bf4d35ddbd571d17028820ac58c43",
+    "formalization/Bgs/DualPortLocalTransport.lean": "a19f03257abae7b6ed0a59272a7eaad6e37a29be11d2586bc29def1247969243",
+    "formalization/Bgs/HardMonitorJordanMixtureFinite.lean": "1973e12bbed29430fe3a9bf63129e7780290a8998b8e51b0aa7055695a6a5853",
+    "formalization/Bgs/PinnedCompatibleInterpolation.lean": "6fde01696c24893d92b5fce1b36794465ec16ae3b19d7a50d36d5d1d9cfb9aa5",
+    "formalization/Bgs/RecenteredMarkedInterpolation.lean": "d8f8ed87799f659417e449c27eccd7e24c1582770822c29b5bcdf01da7eb854f",
+    "formalization/README.md": "4c29a9034f4c25ccfe24589237f5449c00422969f70e3e1aabc68e63726ae1b7",
+    "literature/metadata_audit.json": "924bdd7a5789d989e27b95774d0a998a6ab8e10b247c628320331936a643dc4e",
+    "manuscript/unified_sections/fixed_map_frontier.tex": "396b98c182169fa1c5055bfb4db50f9fa06c2b644cde25597fb433d1eaabfb8c",
+    "mathematics/fixed-map/dual-port-carrier-hard-counts.md": "28ebf3936c460827a89aaa87dceb87da51e6327f8cfe5d5191109898ef63d511",
+    "mathematics/fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md": "4e926f4616b04530ba296a7c72c8e565cd6343cd9cbcc7153cdb0e55540ac7ed",
+    "mathematics/fixed-map/optional-dual-port-transport-speeds.md": "e7be7f1ebea66fa739895a97d1397ae4bab6f1ea24b00a7e3a6179b9b522f572",
+    "mathematics/fixed-map/pinned-compatible-surgery.md": "21fbb4b2e54df32214efea55db6721ffb0e59f8e6cdc84684ba588e7a4a0e477",
+    "mathematics/fixed-map/recentered-native-corollaries.md": "b6ec8b34ecd9187b31c2f9760e7e689a2cb93bab6091f8df42ce719ff569f354",
+    "mathematics/fixed-map/recentered-native-marked-return-interpolation.md": "d66703c5978dd1b96ea9bf5c59c0238b2a34984ce521438742dfdb4401b3297d",
+    "mathematics/open_questions.md": "ed8837768337cd09480e175308070407a687f6c7d1cf16eb583e2afc9e161208",
+    "mathematics/results.md": "627f7f3a7ad92541798d23d12420e0342d238412d1e073f702d7847a9fda4858",
+    "record/audits/metadata_cache_refresh_20261227_trace1831/report.md": "a1076ed9c4a9d9e17b58645a40bbbdeb02aa0bd1d8e37075fc82b184ce39a0dd",
+    "record/claim_integration_epochs.json": "5f562304c32d9bf1d62695e6b5821f33c4b61ac292b4698da799848ca82d5ebf",
+    "record/claim_ledger.md": "f56017192379a0a585e6d3336e0c32117cafd9ec26f1e8e26eb02467d225e27f",
+    "record/claim_verification_inventory.json": "930b5557c570647f7215428b74f17ceaec58223882e2fdc3f8a527fb26395c4c",
+    "record/claims.json": "af545d3c199bc427396a067b7532ce06364ddd49796022e27c994ab544041ee5",
+    "record/mathematics_topics.json": "48475fb7a69af5e5d14e9698bf3fee2acfc9dad5340ab260fa171c80d83039e1"
+  },
+  "external_impact": {
+    "EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-BAK-OBERLIN-SEEGER-2002-RADON": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828"
+      ]
+    },
+    "EXT-BIERSTONE-MILMAN-1988-STRATIFICATION": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-BJORKLUND-BYLEHN-2026": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-BONA-FLYNN-2009-HULTMAN": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-BOWEN-1970": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-BR-1975": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-BRESSAUD-LIVERANI-2002-MIXING": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-BRIN-STUCK-2002-AC": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828"
+      ]
+    },
+    "EXT-BROOKS-1941-COLORING": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-CHOI-2000-SELBERG-WINDOW": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-CK-2006": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829"
+      ]
+    },
+    "EXT-COELHO-PARRY-1990": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-CS-2006": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828"
+      ]
+    },
+    "EXT-DE-2001": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-DLMF-BESSEL-TAIL": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-DYATLOV-2019-REAL-FUP": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-DYDA-2012": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-ERDOS-TURAN-1948-DISCREPANCY": {
+      "direct": [
+        "BGS-TRACE-1829"
+      ],
+      "transitive": []
+    },
+    "EXT-EV-2015": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-FORD-2002-EXPLICIT-VMVT": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-KACHKOVSKIY-SAFAROV-2015": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-KALININ-2011": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-LECLERC-2026-FOURIER": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-MANE-1981": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-MELBOURNE-NICOL-2006": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-MELBOURNE-NICOL-2009-VECTOR-ASIP": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-MILNOR-1964-BETTI": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828"
+      ]
+    },
+    "EXT-NISSIM-2026-WEINGARTEN": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1829"
+      ]
+    },
+    "EXT-NONNENMACHER-2010": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-PESIN-1977": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-PITTEL-2016": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-POPESCU-2023": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-PP-1990": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-RUELLE-1976-AXIOM-A-MIXING": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-RUELLE-1978": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-SCHENSTED-1961-LDS": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1829"
+      ]
+    },
+    "EXT-SIEGEL-MOSER-1971-HYPERBOLIC-NORMAL-FORM": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-SIEMASZKO-WOJTKOWSKI-2011": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-SIU-1969-FRISCH-NOETHERIAN": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-STANLEY-1981": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    },
+    "EXT-ZEHNDER-2019-TORUS-FP": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1828",
+        "BGS-TRACE-1829",
+        "BGS-TRACE-1830",
+        "BGS-TRACE-1831"
+      ]
+    }
+  },
+  "formula_count": 941,
+  "dependencies": {
+    "BGS-TRACE-1827": 607,
+    "BGS-TRACE-1828": 608,
+    "BGS-TRACE-1829": 569,
+    "BGS-TRACE-1830": 513,
+    "BGS-TRACE-1831": 525
+  }
+}

@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[DualPortCarrier](Bgs/DualPortCarrier.lean), [DualPortLocalTransport](Bgs/DualPortLocalTransport.lean), [HardMonitorJordanMixtureFinite](Bgs/HardMonitorJordanMixtureFinite.lean), [PinnedCompatibleInterpolation](Bgs/PinnedCompatibleInterpolation.lean), [RecenteredMarkedInterpolation](Bgs/RecenteredMarkedInterpolation.lean) check finite constituents of TRACE1827–1831, not full analytic operator proofs or the unmonitored BGS target.
+
+
 [CappedPressureRankFinite](Bgs/CappedPressureRankFinite.lean), [HardMonitorRadialBulkFinite](Bgs/HardMonitorRadialBulkFinite.lean), [NativeShadowedSchmidtPellFinite](Bgs/NativeShadowedSchmidtPellFinite.lean), [PolynomialSingularPlateauFinite](Bgs/PolynomialSingularPlateauFinite.lean) check finite constituents of TRACE1822–1826. The analytic claims and unmonitored BGS target are not fully formalized.
 
 

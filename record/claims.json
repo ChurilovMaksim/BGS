@@ -50014,6 +50014,166 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1827",
+      "title": "Exact dual-port hard-count reciprocity, Haar-carrier transfer and sharp adjoint pinned obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/dual-port-carrier-hard-counts.md",
+      "dependencies": [
+        "BGS-TRACE-1351",
+        "BGS-TRACE-1548"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-dual-port-peer.md",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/dual-port-carrier-replay.json"
+      ],
+      "verifiers": [
+        "computations/verification/dual_port_carrier_replay.py"
+      ],
+      "boundary": "Actual static exterior in the literal kick-diagonal compression, exact finite complementary-port endpoint identities for every carrier including atoms; Haar average d t/(2π) and coupled local counts at adjoint spacing require common uniform carrier; carrier-dependent W, not fixed W(1), and not a one-body Sine2 law. Sharp Weyl finite-field comparator with perfectly flat linear-clock transitions and simple N-dimensional one-body spectrum shares dimensions only, not the native map, position group, Fourier kick or projective nonresonance; no native pinned o(N) bound or signed band limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/DualPortCarrier.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1828",
+      "title": "Exact local Lipschitz transport cost and pinned inverse-speed overlap sum rule",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/optional-dual-port-transport-speeds.md",
+      "dependencies": [
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1548",
+        "BGS-TRACE-1351",
+        "BGS-TRACE-1380",
+        "BGS-FM-008"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-dual-port-peer.md",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/optional-dual-port-transport-speeds-replay.json"
+      ],
+      "verifiers": [
+        "computations/verification/optional_dual_port_transport_speeds_replay.py",
+        "computations/verification/dual_port_carrier_replay.py"
+      ],
+      "boundary": "Pathwise supremum over local 1-Lipschitz compact tests is attained by common tent; exact expected value dR²/(2πM), shared almost-sure subsequential vague limits at adjoint scale under common uniform carrier. Reciprocal positive visible phase speeds equal positive spectrum of P E_eta P, hence at literal simple-spectrum pin squared singular values of H_c; at most O(sN/log N) visible branches with speed <=s. Dark modes omitted; no lower visible rank, tracking interval, fixed-carrier law, native signed cancellation, or one-body BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/DualPortLocalTransport.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1829",
+      "title": "Exact compatible-grid analytic comparison with prescribed pin levels and stable regularity-controlled one-step reconstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/pinned-compatible-surgery.md",
+      "dependencies": [
+        "BGS-TRACE-113",
+        "BGS-TRACE-522",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1760",
+        "BGS-TRACE-1761",
+        "BGS-TRACE-1796"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-pinned-analytic-comparator.md",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-finite-replay.txt",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_pinned_compatible_surgery.py"
+      ],
+      "boundary": "Nonnative real-analytic unitary comparator on actual ordinary cover, exact determinant, exact short trace prefix, real-uniform O(1/log N) closeness and tunable canonical level b with clock local process. Off-physical-zero canonical sampled entire words unchanged; pairwise all-degree relative Haar-normalized scalar moment comparison exponent max(b,b-prime)-5H/4, NOT claim both arrays Haar. Separate exact positive mesh gives stable one-step matrix HS² reconstruction using same-phase common lift and strip bound, and doubly-exponential strip cost / enormous Lipschitz cost of exact localization. No unchanged Fourier Hamiltonian, uniform strip for comparison, return-moment-only recovery, native BGS or simplicity of modified comparator.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-ERDOS-TURAN-1948-DISCREPANCY"
+      ],
+      "formalization": [
+        "formalization/Bgs/PinnedCompatibleInterpolation.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1830",
+      "title": "Actual complete fixed-word tracial law, Jordan run mixture and collision-pressure shifted singular tails",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md",
+      "dependencies": [
+        "BGS-TRACE-1259",
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1315",
+        "BGS-TRACE-1603"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-three-frozen-candidates.md",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/jordan_finite_and_lean_receipt.txt",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-jordan-independent-arithmetic-reader.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_hard_monitor_jordan_mixture.py"
+      ],
+      "boundary": "Actual padded hard two-copy monitor; exact limiting fixed *-word moments from stationary survival and finite Jordan run mixture, weak singular probability law of D-zI, power tail for fixed 0<|z|<1 and exp[-πc/(2x)] boundary tail including limiting atoms, Bernoulli r=0, gap r>1, limiting commutator three-point law. Limits are N→∞ first at fixed resolution, then small x; not finite support of exact commutator, growing word estimates, individual resonances, smallest singular value/polynomial resolutions, unmonitored phase law or BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/HardMonitorJordanMixtureFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1831",
+      "title": "Actual stable logarithmic nonzero-twist interpolation of native Heisenberg marked returns",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/recentered-native-marked-return-interpolation.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-1516",
+        "BGS-TRACE-1525",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1792"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/README.md",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-three-frozen-candidates.md",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-recentered-clock-independent-corollary.md",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/recentered-finite-replay.txt",
+        "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/recentered-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_recentered_marked_interpolation.py"
+      ],
+      "boundary": "Actual literal τ=10^-80, original ordinary coherent cover and fixed Fourier bandwidth. Recentered exact compatible grid of m-dependent decks; O(log N) genuinely nonzero physical nodes suffice for arbitrary fixed polynomial error in matrix return and independent positive scalar intensity via bounded-l1 signed filter; O(N) nodes exponential error. Coherent matrix representatives and Weyl-marked single point intensities, not unmarked aggregate or conditional moment data; canonical signed statistic equivalence only. Clock-independent sinc weights give conditional dominated-convergence reduction with unproved envelope δ<1. Bare marker obstruction plus literal n<=21 finite preasymptotic guard do not prove an asymptotic; no random-twist replacement, position-stability claim, signed cancellation, native form-factor limit or Sine2.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/RecenteredMarkedInterpolation.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

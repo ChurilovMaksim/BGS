@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open:** the signed canonical marked-row stencil, the arbitrary fixed-carrier count distribution, the smallest singular scales of the actual hard monitor and one-body BGS law are not supplied by these scoped results.
+
+
 **Still open:** the sparse exceptional component and its signed unmonitored pinned contribution are not controlled by the sharp pressure rank, fixed-time radial law, stopped upper bound, or entropy slope; no matching exterior eigenvalue lower bound follows.
 
 
