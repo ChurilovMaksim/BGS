@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2173 maintained proof notes; 10 topic views; 1819 core claim IDs.**
+**2176 maintained proof notes; 10 topic views; 1822 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1748 |
+| proved | 1751 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1971 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1974 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -228,6 +228,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fejér averaging gives a one-spacing witness at all large odd sizes](../mathematics/fixed-map/fejer_all_odd_void_20261129.md) | Consult proof and full ledger |
 | [A rare dense interval separates the canonical window from full pair convergence](../mathematics/fixed-map/filtered_vs_count_ui.md) | Consult proof and full ledger |
 | [All fixed-order native marked affine network cancellation without a rank condition](../mathematics/fixed-map/fine_gcd_all_order_native_marked_network_cancellation.md) | `BGS-TRACE-1904` (proved) |
+| [Rank-free all fixed-order coarse-coset cancellation with exact primitive distinctness](../mathematics/fixed-map/fine_gcd_rankfree_coarse_coset_cancellation.md) | `BGS-TRACE-1905` (proved) |
 | [Finite-block dimension-compatible primitive rephasing with exact unitary polynomials, all individual pressure prefixes, and zero canonical energy](../mathematics/fixed-map/finite_block_coherent_rephase_exact_polynomial_full_prefix_obstruction.md) | `BGS-TRACE-1233` (proved) |
 | [Numerical marked repeat and mixed-charge caps in coherent finite-block comparison](../mathematics/fixed-map/finite_block_coherent_rephase_preserving_marked_and_charge_caps.md) | `BGS-TRACE-1235` (proved) |
 | [First-order splitting in actual cat eigenspaces](../mathematics/fixed-map/finite_cat_first_jet.md) | Consult proof and full ledger |
@@ -659,6 +660,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual negative distinct-orbit cancellation for vanishing endpoint shifts](../mathematics/fixed-map/native_endpoint_increment_signed_distinct_orbit_cancellation.md) | `BGS-TRACE-1129` (proved) |
 | [Exact occupation endpoint derivatives and sharp dephasing information barrier](../mathematics/fixed-map/native_endpoint_occupation_derivatives_and_dephasing_information_barrier.md) | `BGS-TRACE-1377` (proved) |
 | [Energy-transfer bounds for the native kicked map](../mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md) | `BGS-TRACE-1112` (proved) |
+| [A two-step \(N^{-2}\) native equal-offset norm gap from direct backward stripes](../mathematics/fixed-map/native_equal_offset_backward_direct_stripe_gap.md) | `BGS-TRACE-1907` (proved) |
 | [Exact native peripheral exclusion for the equal-offset paired transfer](../mathematics/fixed-map/native_equal_offset_pair_peripheral_exclusion.md) | Consult proof and full ledger |
 | [Improved \(N^{-6}\) actual equal-offset norm gap by long polar Fourier extraction](../mathematics/fixed-map/native_equal_offset_polar_Fourier_gap.md) | Consult proof and full ledger |
 | [Explicit polynomial two-step norm gap of the native equal-offset pair-only compression](../mathematics/fixed-map/native_equal_offset_polynomial_norm_gap.md) | `BGS-TRACE-1902` (proved) |
@@ -1924,6 +1926,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Random-phase cat map: exact encounter classification and the τ² coefficient (Line C)](../mathematics/fixed-map/random_phase_encounter_pairs.md) | `BGS-TRACE-143` (proved); `BGS-TRACE-144` (proved); `BGS-TRACE-145` (proved); `BGS-TRACE-146` (proved); `BGS-TRACE-147` (proved); `BGS-TRACE-148` (open) |
 | [Random-port phase loops, universal factorial bounds, and a classically expanding non-sine comparator](../mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | `BGS-TRACE-1574` (proved); `BGS-TRACE-1575` (proved) |
 | [Rank-one de-averaging for the full microscopic law, and exact Clark trace covariance](../mathematics/fixed-map/rank_one_pin.md) | `BGS-TRACE-1877` (proved) |
+| [Rank-free raw marked cancellation for sparse Laurent-polynomial native constraints](../mathematics/fixed-map/rankfree_sparse_polynomial_native_network_cancellation.md) | `BGS-TRACE-1906` (proved) |
 | [Finite-cover rigidity removes every fixed rational normalizer correspondence](../mathematics/fixed-map/rational_correspondence_rigidity_20261202.md) | Consult proof and full ledger |
 | [Low-order raw reconnection coverage and the size of signed cancellations](../mathematics/fixed-map/raw_reconnection_coverage_and_signed_compensation.md) | Consult proof and full ledger |
 | [A native exponential diagonal bound and a disjoint weak-prefix criterion for the actual marked bands](../mathematics/fixed-map/recentered-endpoint-subgaussian-prefix-transfer.md) | `BGS-TRACE-1845` (proved) |

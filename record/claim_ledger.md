@@ -1,5 +1,13 @@
 # Claim ledger
 
+## 28 December 2026: Hilbert seventh wave
+
+- **BGS-TRACE-1905 (proved):** [Rank-free native raw coarse-coset cancellation with exact primitive distinctness](../mathematics/fixed-map/fine_gcd_rankfree_coarse_coset_cancellation.md). Extends rank-free all-order raw selected monomial networks to coarse affine cosets with exponentially many actual accessible offsets on admissible generic clock tuples with a nonempty hidden set, a feasible visible assignment, and no extra constraints restricting hidden slots. Visible isolated root exact exponential L1 under quotient Fourier; exact primitive distinct partitions preserve the bound. No arbitrary all-offset union or unmarked BGS.
+- **BGS-TRACE-1906 (proved):** [Rank-free raw distinct-primitive cancellation for sparse Laurent-polynomial toral constraints](../mathematics/fixed-map/rankfree_sparse_polynomial_native_network_cancellation.md). Rank-free arbitrary fixed-complexity integer Laurent block coefficients, one sub-N/logN log-determinant row per column, no block bases. Exact bounded-order conditional character energy, fine gcd counting and largest-gap fused pair determinant with unique collapsed lag imply O(log^{2s−2}N/N) raw marked cancellation including all genuine primitive equality strata. Fixed sparsity, nonzero column, determinant conditions essential; no unmarked BGS.
+- **BGS-TRACE-1907 (proved):** [Direct backward-stripe N^-2 two-step norm gap of native equal-offset pair transfer](../mathematics/fixed-map/native_equal_offset_backward_direct_stripe_gap.md). Exact actual native two-step same-coordinate-offset compression on two one-copy traceless factors, all sufficiently large odd N: norm≤1−10^-200 N^-2 by direct backward chronological stripes, rational coefficient separation, unimodular one-shore primitive reconstruction and weighted error absorption. No long Fourier extraction cost; sufficient decay at polynomially late N²logN scale, not Heisenberg-time gap or full spectral law.
+
+Original BGS and TRACE005 remain OPEN.
+
 ## 28 December 2026: Hilbert sixth-wave all-order addendum
 
 - **BGS-TRACE-1904 (proved):** [Rank-free all fixed-order raw native cancellation for marked monomial networks](../mathematics/fixed-map/fine_gcd_all_order_native_marked_network_cancellation.md). Unconditional actual raw signed selected affine monomial network O(log^{2s−2}(2N)/N) at every fixed order s with nonzero columns and bounded integer monomial coefficients, arbitrary row rank/dates/offsets and extra affine constraints; no disjoint basis or physical carrier equation required. Fine N/logN gcd clock components, conditional subgroup energy, and exact primitive orbit partition fusion. No zero-column/unmarked sector, arbitrary offset unions, or full BGS result.
