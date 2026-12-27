@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+28 December fourteenth wave: native equal-clock primitive reroot entropy, true symmetric half-orbit absolute deletion, exact generator-phase local rigidity, repeated-mark trace-power calendar mass and affine fuzzy calendars. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December thirteenth wave: actual uniform affine collective calendars and linearly conditioned designs, sparse minorized and sparse-affine marks, one-endpoint static and raw total-calendar reduction, deterministic dephasing. Native full signed target remains open; see exact scope in claims registry.
 
 
