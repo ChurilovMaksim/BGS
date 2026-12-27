@@ -2913,6 +2913,32 @@ Floquet phase window, not a local law for the phases themselves.
 The imaginary-edge third cumulant is strictly positive by the
 exact native Fourier coefficient and physical pressure margin.
 
+For the nonlattice descent at partition boundaries one needs a uniform,
+not merely pointwise finite, coding-fibre bound. Adler's
+\href{https://arxiv.org/pdf/math/9607214}{Markov-generator construction}
+(Theorems 6.5 and 8.4 and Lemmas 6.7--6.9) supplies it for the bare
+hyperbolic torus automorphism. The matrix
+\(S=\left(\begin{smallmatrix}3&4\\2&3\end{smallmatrix}\right)\)
+is positive; its inverse is conjugate to a positive matrix by a
+coordinate sign change. Hence the directed edge shift is primitive.
+Higher-block refinement makes the coding rectangles smaller than
+half the expansivity radius. If a fibre contained more than the
+square of the refined alphabet size, two distinct finite words
+could be chosen with equal endpoint symbols. Splice their interiors
+into one admissible orbit with the first word realized in rectangle
+interiors. The two resulting points remain within the expansivity
+radius at every integer time, contrary to different interior
+labels. This proves the required uniform bound, including
+partition-boundary points. Structural conjugacy transports the
+coding and fibre bound to the physical map. For a physical
+periodic point with return \(F^n\), the invertible shift
+\(\sigma^n\) permutes the fibre of at most \(M\) elements.
+A lift has return period \(kn\), \(1\le k\le M\), so the fixed
+integer \(\operatorname{lcm}(1,\ldots,M)\) clears every cycle
+factor. The circle-Liv\v{s}ic descent thus uses a uniform
+periodic-orbit identity rather than a measure-almost-everywhere
+coding assumption.
+
 
 \paragraph{Fractional forms of the physical phase commutator.}
 TRACE-407 gives a uniform relative Fourier quadratic form for
@@ -16492,6 +16518,67 @@ It holds for normalized single states in the prescribed incoming shell and low t
 
 For the literal Fourier symbol \(g\) the combined actual generator divided by \(\mathcal L\) is the corresponding mixed divided difference of its two sine/chord contributions. Specifically, in a fixed Fourier term, the first sine multiplies the rescaled center character difference \((e(\beta k\cdot B)-1)/\beta\), while the sum of the two opposite sine coefficients is an ordinary divided difference of the total displacement. Both extend uniformly to the small-scale limits on compact sets. In the exact midpoint commutator, align the two output shift indices before taking Taylor remainders: their difference quotient differentiates the cubic remainder in the rescaled center-frequency shift of size \(\beta k\), eliminating a spurious factor \(\beta^{-1}\). The same paired difference controls a common Fourier cutoff mismatch. Hence the actual rescaled product kick has uniform fixed-time effective Egorov error \(O(\mathcal L^{-2})\) on compact test symbols, with the original no-seam bounds on the retained shifts. This exact paired calculus is essential; treating the two terms by an absolute bound independently would fail at small \(\beta\).
 
+The direct no-alias version does not require a polynomial lower
+bound on \(\beta N\). Set \(X=(W,a)\) and use ordinary effective
+Fourier shifts \(q=(l,\zeta)\), \(\zeta=\beta j\). Before the
+\(\beta^2\) normalization, a compactly supported smooth symbol
+has coefficients \(s_q(X)\) whose fixed \(X\)-derivatives and first
+continuous \(\zeta\)-derivative decay faster than every power of
+\(1+|q|\), uniformly in small \(\beta\). Choose a smooth compact
+cutoff \(\chi\), equal to one on a fixed open enlargement of the
+symbol supports along the finite-time flow, with a fixed positive
+margin from all centered physical seams. Replace each midpoint
+coefficient at \(Y\) by
+\[
+ t_q(Y)=\chi(Y-q/(2\mathcal L))
+        \chi(Y+q/(2\mathcal L))s_q(Y).
+\]
+The difference is supported on \(|q|\ge c\mathcal L\), and its
+operator norm is \(O_K(\mathcal L^{-K})\) for every fixed \(K\):
+sum the coefficient suprema against the normalized Fourier lattice
+measure \(\beta^2\sum_{l,j}\). Both endpoints of a retained shift
+are central; a neighboring generator shift is bounded and also
+central. Thus every term in the exact commutator with the full
+generator has the ordinary midpoint formula, with no modular
+seam term.
+
+For one generator amplitude \(D\) and effective shift \(p\), the
+ordinary commutator coefficient is
+\[
+ i\mathcal L\bigl[
+ D(Y+q/(2\mathcal L))t_q(Y-p/(2\mathcal L))
+ -D(Y-q/(2\mathcal L))t_q(Y+p/(2\mathcal L))\bigr].
+\]
+Its leading term is the rescaled Poisson bracket. Its cubic Taylor
+remainder \(R_D\), and the first derivatives of that remainder
+with respect to \(p,\zeta\), are bounded by
+\(C_M\mathcal L^{-2}(1+|q|)^{-M}\). This follows directly
+from the integral Taylor formula: derivatives of the endpoint
+cutoffs cost fixed powers of \(1/\mathcal L\); the sine divided
+differences have at most fixed polynomial growth outside the
+compact midpoint support. The decay of the other coefficient
+absorbs those powers. For the actual divided pair group at the
+same output shift and midpoint:
+\[
+ \frac{\beta^2}{\beta}
+ \left[R_D((k,\beta k),l,\zeta,Y)
+       -R_D((k,0),l,\zeta+\beta k,Y)\right].
+\]
+The mean-value bound cancels \(\beta^{-1}\) before summation.
+The leading-bracket difference between \(t_q\) and \(s_q\) has
+the same paired cancellation, and is supported in the rapidly
+decaying distant Fourier region. Consequently the operator
+error remains \(O(\mathcal L^{-2})\) independently of the speed
+of divergence of \(\mathcal L\). Duhamel integration uses the
+centralized quantization throughout, then compares the original
+symbols at the initial and final times; omitted Fourier tails are
+never multiplied by the global generator norm. The Gaussian
+anti-Wick comparison below independently costs
+\(O(\mathcal L^{-1/2})\). Finite derivative seminorm losses for
+growing symbol families are polynomial, so the same procedure
+applies to the local-density construction after reducing its fixed
+bandwidth exponent.
+
 The double-squeezed finite Gaussian frame has label widths \(\sqrt{\mathcal L}\) in \(w\) and \(r/\sqrt{\mathcal L}\) in \(u\), with reciprocal center widths. Its positive anti-Wick comparison costs \(O(\mathcal L^{-1/2})\) for the fixed rescaled symbols. The signed physical mixed chord difference, divided by \(\eta\beta\), retains a separated three-mode Fourier coefficient on the compact joint shells of \(a,B\); hence a positive fraction of common translates exits an output total-label aperture of radius \(c\tau\mathcal L\). The exact common translation polynomial has degree \(2R\) for input total bandwidth \(R\); the improved finite-grid Remez estimate and positivity give, with \(\mathcal B\) the positive joint shell test,
 \[
  \langle T_K\psi,(I-Q_{\rm out})T_K\psi\rangle\ge
@@ -18690,12 +18777,53 @@ remainder is still unevaluated.
 \(1/\log N\) radial and angular
 rates}{7. Zero-free classical Schur limit gives 1/\textbackslash log N radial and angular rates}}\label{native-stage486-1289-zero-free-classical-schur-limit-gives-1log-n-radial-and-angular-rates}
 
-The independently audited companion
-explicit classical Schur limit and density calculation
-proves for this exact detector \(f_\infty(z)=c_1+O(10^{58}\tau^2)\)
-uniformly \(|z|\le1.5\), \(|c_1|>.03\tau\), by the actual all-clock
-weighted second-order classical expansion and explicit first-order
-frequency exclusion. Thus \(f_\infty\) is zero-free there, and the
+We first establish the required classical Schur estimate explicitly.
+Write \(F=\Phi_\tau L\), \(G=L\Phi_\tau=LFL^{-1}\), \(A=L^{\mathsf T}\),
+and let \(T\) be the pullback by \(G\). For the chosen detector
+\(u=(1,-2)\) put \(v=A^{-1}u=(-1,-2)\).
+By the measure-preserving change of variables \(y=Lx\), \(c_m\)
+is the conjugate of the \(v\)-th Fourier coefficient of
+\(T^m e(v\cdot y)\). The weighted all-clock expansion of the actual
+classical transfer (see its detailed proof in
+\BgsSource{mathematics/fixed-map/native_translated_outer_total_band_uniform_escape.md}{the translated outer-band analysis},
+Part II, Section 1) has remainder
+\[
+ R_m=T^m-T_0^m-\tau\sum_{j=0}^{m-1}T_0^jT_1T_0^{m-1-j},
+ \qquad \sum_{m\ge0}\lambda^m\|R_m\|<10^{55}\tau^2.
+\]
+Here \(T_0\) is pullback by \(L\); the first variation has its
+Fourier addition supported on \(|l_q|\le9,\ |l_p|\le1\). Extracting
+the coefficient with input and output both \(v\) cancels their
+anisotropic Fourier weights. No bare positive clock contributes
+because \(A^mv\ne v\). The \(j\)-th first-order term can return to
+\(v\) only if \(l=A^{-j}v-A^{m-j}v\). Setting \(k=m-j\ge1\), the
+two sequences begin
+\[
+ A^{-j}v=(-1,-2),(-7,-10),(-41,-58),\ldots,
+ \quad A^kv=(1,-2),(7,-10),(41,-58),\ldots .
+\]
+After the corresponding coordinate reflections they both advance
+under the positive matrix \(A^{-1}\); the first absolute
+coordinate grows strictly. Thus \(|l_q|>9\) whenever \(j\ge2\)
+or \(k\ge3\). For \(m\ge2\) the only remaining pairs of indices
+give additions \((-8,8),(-8,-8),(-14,0)\), all excluded by the
+literal support. The first variation therefore vanishes at every
+\(m\ge2\), and
+\[
+ \sum_{m\ge2}\lambda^m |c_m|<10^{55}\tau^2.
+\]
+The finite first-clock estimate and fixed-clock convergence give
+\(.03\tau\le|c_1|\le .1\tau\). Write
+\(g_\infty(z)=1+c_1z+E(z)\). On \(|z|\le1.5<\lambda\),
+both \(|E(z)|\) and \(|E(z)/z|\) are at most \(10^{55}\tau^2\),
+where the quotient extends at zero. In particular
+\(|g_\infty|>1/2\), and the Schur formula yields
+\[
+ f_\infty(z)=\frac{c_1+E(z)/z}{g_\infty(z)},\qquad
+ |f_\infty(z)-c_1|<3\cdot10^{55}\tau^2.
+\]
+Since \(\tau=10^{-80}\), the relative error is at most
+\(10^{57}\tau=10^{-23}\). Thus \(f_\infty\) is zero-free there, and the
 limiting measure (A) is entirely on the unit circle, with real-analytic
 density uniformly within \(10^{-20}\) of the constant \(-\log|c_1|\). In
 addition, local uniform convergence now means no actual poles in any
@@ -35145,7 +35273,7 @@ For any fixed \(d_*>0\), on the macroscopic centered input region
   \sup_{q'}|\operatorname{tr}_N(V_{q'}^*K_N V_q K_N^*)|
        \le CN^{-\gamma_0}
 \]
-with some fixed \(\gamma_0>0\). To see the uniformity in \(q'\), write \(q'=q+v\) modulo \(N\). The ordinary Weyl product law represents the unitary inside this trace, up to a scalar of modulus one, as the relative kick commutator with physical shift \(\delta=-Jq/N\) composed with an arbitrary translation of shift \(\eta=-Jv/N\). Its corresponding classical map cannot be the identity for any output translation. Indeed the relative kick displacement has first variation the difference of the Hamiltonian vector field at arguments separated by \(\delta\); the nonzero literal Fourier coefficients at \((1,0)\) and \((0,1)\) give at least one nonconstant displacement mode uniformly separated from zero for these macroscopic shifts. The actual short-flow remainder is \(O(\tau^2)\), and at the fixed literal \(\tau=10^{-80}\) is smaller than the first-order lower bound. The relative displacement has a global small lift; for a translation to make the composition the identity modulo one, this displacement would have to be constant by continuity.
+with some fixed \(\gamma_0>0\). To see the uniformity in \(q'\), write \(q'=q+v\) modulo \(N\). The ordinary Weyl product law represents the unitary inside this trace, up to a scalar of modulus one, as the relative kick commutator with physical shift \(\delta=-Jq/N\) composed with an arbitrary translation of shift \(\eta=-Jv/N\). Its corresponding classical map cannot be the identity for any output translation. Indeed the relative kick displacement has first variation the difference of the Hamiltonian vector field at arguments separated by \(\delta\); the nonzero literal Fourier coefficients at \((1,0)\) and \((0,1)\) give at least one nonconstant displacement mode uniformly separated from zero for these macroscopic shifts. For an arbitrarily small fixed separation use the genuine periodic displacement \(D=\Phi-I\): the two individual coordinate Fourier coefficients remain nonzero after their \(O(\tau^2)\) corrections. The difference of translated displacements has exact coefficients \((e^{2\pi i k\cdot\delta}-1)\widehat D(k)\), so no absolute remainder is compared to a vanishing separation. A constant difference would force both coordinate factors to vanish. The relative displacement has a global small lift; for a translation to make the composition the identity modulo one, this displacement would have to be constant by continuity.
 
 Uniform analytic finite type now applies jointly to \(\delta,\eta\). For example, use the real and imaginary parts of the two analytic circle-character differences \(e^{2\pi i(G(x)-x)_j}-1\), where \(G\) is the translated relative map. They avoid any lift across the output chart seam. At every parameter and spatial point some finite directional derivative, possibly order zero, of a component is nonzero; otherwise analyticity on the connected torus would imply \(G=\mathrm{id}\). Compactness supplies finitely many lower derivative bounds, hence the one-dimensional sublevel estimate on the corresponding patches gives a uniform area bound \(C r^\alpha\), \(\alpha>0\), for displacements at most \(r\). The actual fixed-time Weyl Egorov estimate, Gaussian coherent packet defects and exact coherent trace frame bound the coherent overlap at separated points by \(CN^{-1/2}/r\). On the sublevel set use one; coupling the coherent mesh cells to area changes the displacement threshold by \(O(N^{-1})\). Taking \(r=N^{-1/4}\) proves the stated transition estimate.
 

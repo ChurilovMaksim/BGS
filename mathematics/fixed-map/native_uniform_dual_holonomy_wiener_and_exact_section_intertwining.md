@@ -286,7 +286,7 @@ The exact quantum-corrected Haar theorem gives orthonormal vectors {u_{N,n}} in 
 
 ## Part IV: Uniform marked zero-deck trace for actual dual Bloch Weyl insertions
 
-** theorem (independent audit requested).** This is a direct quantitative marked extension of the independently audited untruncated lifted zero-deck contraction, valid for all odd N and positive periods m of the literal fixed kick. It also establishes the exact identification of that weighted integer Fourier operator with the global adjoint Bloch-bundle section dynamics. For every pair of integer Weyl labels u,v∈Z², write D_u(ξ),D_v(ξ) for the actual global Weyl endomorphism sections of the twist fibre and V_(ξ,m) for the exact periodic-fibre return. Then
+**Theorem (independently reviewed at its stated scope).** This is a direct quantitative marked extension of the independently audited untruncated lifted zero-deck contraction, valid for all odd N and positive periods m of the literal fixed kick. It also establishes the exact identification of that weighted integer Fourier operator with the global adjoint Bloch-bundle section dynamics. For every pair of integer Weyl labels u,v∈Z², write D_u(ξ),D_v(ξ) for the actual global Weyl endomorphism sections of the twist fibre and V_(ξ,m) for the exact periodic-fibre return. Then
 \[
  \left|D_m^{-1}\sum_{B^m\xi=\xi}
       \operatorname{Tr}(D_u(\xi)V_{\xi,m})\,
@@ -393,7 +393,7 @@ For \(|l|,|k|\le C N^A\) and \(R\) greater than four times their possible intege
  \sum_{|n|>R}\|\widehat c_l(n)\|_2\le P_l R^{-1/2},
  \qquad P_l=C(1+\tau|l|)^2.
 \]
-These follow from the independently reviewed Wiener tail theorem §5 of native_uniform_dual_holonomy_wiener_marked_trace_control. Since \(g_{lk}=\langle c_l,c_k\rangle\), its scalar Fourier series is absolutely convergent by convolution/Cauchy-Schwarz, with tail bounded by
+These follow from the independently reviewed Wiener tail theorem §5 of this consolidated theorem. Since \(g_{lk}=\langle c_l,c_k\rangle\), its scalar Fourier series is absolutely convergent by convolution/Cauchy-Schwarz, with tail bounded by
 \[
  \sum_{|n|>R}|a_{lk}(n)|\le C P_l P_k R^{-1/2}.
 \]
@@ -401,7 +401,7 @@ Indeed a convolution frequency exceeding R requires one of the two constituent f
 
 ### 2. Quantitatively stable frame on the actual fixed matrix fibre
 
-Take the positive finite weights \(p_l\), \(\sum_{l\in\Lambda}p_l=1\), on an explicit polynomial box \(|l|\le C N^A\), as in the independently audited polynomial tight holonomy frame at zero (native_uniform_marked_weyl_cross_gram_all_bloch, §6). For any fixed prescribed error exponent D, its construction ensures
+Take the positive finite weights \(p_l\), \(\sum_{l\in\Lambda}p_l=1\), on an explicit polynomial box \(|l|\le C N^A\), as in the independently audited polynomial tight holonomy frame at zero ([the polynomial holonomy frame](native_near_balanced_local_weyl_covariance_and_polynomial_holonomy_frame.md), §6). For any fixed prescribed error exponent D, its construction ensures
 \[
  \left\|\sum_{l\in\Lambda}p_l\,|w_l\rangle\langle w_l|-I\right\|_{\rm op}
                   \le C_D N^{-D},\qquad w_l=N W_l(0),

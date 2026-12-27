@@ -78,7 +78,7 @@ Its value at zero is C_N. In particular all \(a_{Nj}\ne0\), each \(|a_{Nj}|\ge .
 \]
 This is a true radial bound for exterior poles, not an inference from nonnormal singular values.
 
-For every fixed m, fixed smooth-symbol exact finite Weyl Egorov (FM001; explicit H³ comparison in prior native_critical_cross_free_escape_classical_bandlimited_alternate §1, with fixed-step telescoping) gives
+For every fixed m, fixed smooth-symbol exact finite Weyl Egorov (FM001; explicit H³ comparison in prior [TRACE1285, Part II](native_micro_elimination_exact_wide_scattering_dwell_budget.md), with fixed-step telescoping) gives
 \[
  \langle w,Q_1^m w\rangle\longrightarrow
    c_m=\langle e(u\cdot x),e(u\cdot F^{-m}x)\rangle.
@@ -175,7 +175,7 @@ for each fixed c>0. The error o(1) in (C) is
 \]
 These rates concern **radial loss and incoming interior poles**, not all the unweighted exterior angular poles.
 
-To see this, take \(L_N=\lfloor c_0\log N\rfloor\) with sufficiently small fixed \(c_0>0\), and use the true single-copy version of the centered H³ comparison used in §2. In normalized HS norm the difference of propagating the centered quantization of f through one actual adjoint step and quantizing its classical pullback is at most \(C N^{-2}\|f\|_{H^3}\). This follows from the finite Weyl sine-limit and exact bare relabel, with centered truncation tails, as in native_critical_cross_free_escape_classical_bandlimited_alternate §1. The single-copy comparison is the identical proof without the second coordinate. For the fixed smooth Fourier harmonic \(f=e(u\cdot x)\), the first three derivatives of \(f\circ F^{-m}\) are \(O(\Lambda^{3m})\) for a fixed \(\Lambda>\max(\|DF\|,\|DF^{-1}\|,1)\); higher composition derivative recursion gives this usual bound (also explicitly used in TRACE709 J11). Telescoping with unitary finite propagation, ordinary Fourier truncation contraction, and the geometric sum proves for \(0\le m\le L_N\)
+To see this, take \(L_N=\lfloor c_0\log N\rfloor\) with sufficiently small fixed \(c_0>0\), and use the true single-copy version of the centered H³ comparison used in §2. In normalized HS norm the difference of propagating the centered quantization of f through one actual adjoint step and quantizing its classical pullback is at most \(C N^{-2}\|f\|_{H^3}\). This follows from the finite Weyl sine-limit and exact bare relabel, with centered truncation tails, as in [TRACE1285, Part II](native_micro_elimination_exact_wide_scattering_dwell_budget.md). The single-copy comparison is the identical proof without the second coordinate. For the fixed smooth Fourier harmonic \(f=e(u\cdot x)\), the first three derivatives of \(f\circ F^{-m}\) are \(O(\Lambda^{3m})\) for a fixed \(\Lambda>\max(\|DF\|,\|DF^{-1}\|,1)\); higher composition derivative recursion gives this usual bound (also explicitly used in TRACE709 J11). Telescoping with unitary finite propagation, ordinary Fourier truncation contraction, and the geometric sum proves for \(0\le m\le L_N\)
 \[
                      |\langle w,Q_1^m w\rangle-c_m|
                       \le C N^{-2}\sum_{j<m}\Lambda^{3j}
@@ -262,7 +262,7 @@ These are genuine positive microscopic count comparisons between the actual cycl
 
 ## 7. Zero-free classical Schur limit gives \(1/\log N\) radial and angular rates
 
-The independently audited companion native_rank_one_classical_schur_limit_zero_free_explicit_density proves for this exact detector \(f_\infty(z)=c_1+O(10^{58}\tau^2)\) uniformly \(|z|\le1.5\), \(|c_1|>.03\tau\), by the actual all-clock weighted second-order classical expansion and explicit first-order frequency exclusion. Thus \(f_\infty\) is zero-free there, and the limiting measure (A) is entirely on the unit circle, with real-analytic density uniformly within \(10^{-20}\) of the constant \(-\log|c_1|\). In addition, local uniform convergence now means no actual poles in any fixed compact subdisk for all sufficiently large N. The following elementary Schur-function estimate sharpens the shrinking radius to
+The direct classical argument in the following appendix proves for this exact detector \(f_\infty(z)=c_1+O(10^{58}\tau^2)\) uniformly \(|z|\le1.5\), \(|c_1|\ge .03\tau\), by the actual all-clock weighted second-order classical expansion and explicit first-order frequency exclusion. Thus \(f_\infty\) is zero-free there, and the limiting measure (A) is entirely on the unit circle, with real-analytic density uniformly within \(10^{-20}\) of the constant \(-\log|c_1|\). In addition, local uniform convergence now means no actual poles in any fixed compact subdisk for all sufficiently large N. The following elementary Schur-function estimate sharpens the shrinking radius to
 \[
                      \epsilon_N=\frac{A_1}{\log N}
 \]
@@ -332,3 +332,44 @@ For \(\ell>2\pi\), taking the finitely many k with \(2\pi k<\ell\), then letting
        \ge 2\sum_{k\ge1}(1-2\pi k/\ell)_+.                           \tag{18}
 \]
 This equals \(\ell/(2\pi)-1\) when \(\ell/(2\pi)\) is an integer and is strictly larger between consecutive integers (expand the finite arithmetic sum). It still begins only at a mean spacing, not inside the canonical kernel's positive central lobe. Therefore neither (17) nor (18) by itself supplies the missing signed canonical excess, and no unproved small-gap population is substituted into (17).
+
+
+## Appendix: explicit zero-free classical Schur limit for this detector
+
+The weighted first-order exclusion below proves the classical estimate used in the logarithmic collar and angular-pole bounds.
+
+Use the literal map \(F=\Phi_\tau L\), \(G=L\Phi_\tau=LFL^{-1}\), \(A=L^{\mathsf T}\), and let \(T f=f\circ G\). Write \(u=(1,-2)\), \(v=A^{-1}u=(-1,-2)\). The measure-preserving substitution \(y=Lx\) shows that \(c_m=\langle e(u\cdot x),e(u\cdot F^{-m}x)\rangle\) equals the complex conjugate of the \(v\)-th coefficient of \(T^m e(v\cdot y)\). The anisotropic weighted Fourier expansion in [TRACE1287, Part II §1](native_translated_outer_total_band_uniform_escape.md) gives
+\[
+ R_m=T^m-T_0^m-\tau\sum_{j=0}^{m-1}T_0^jT_1T_0^{m-1-j},
+ \qquad \sum_{m\ge0}\lambda^m\|R_m\|<10^{55}\tau^2 .
+\]
+Here \(T_0 f=f\circ L\) and
+\[
+ T_1 e(n\cdot y)=e(An\cdot y)\,2\pi i\,n\cdot L B_0(y),
+ \qquad B_0=-J\nabla g/(2\pi).
+\]
+The actual Fourier support of \(B_0\) is contained in \(|l_q|\le9,\ |l_p|\le1\). Extracting the coefficient with input and output both \(v\) cancels their anisotropic weights, costing at most \(\|R_m\|\).
+
+No bare positive clock contributes, because \(A^mv\ne v\) for \(m\ge1\). The first-order term at position \(j\) has Fourier frequencies \(A^mv+A^jl\). It could return to \(v\) only if \(l=A^{-j}v-A^{m-j}v\). With \(k=m-j\ge1\), the sequences begin
+\[
+ A^{-j}v=(-1,-2),(-7,-10),(-41,-58),\ldots;
+ \qquad A^kv=(1,-2),(7,-10),(41,-58),\ldots.
+\]
+After the indicated coordinate sign reflections, both sequences advance under the same strictly positive matrix
+\(A^{-1}=\left(\begin{smallmatrix}3&2\\4&3\end{smallmatrix}\right)\).
+Their first absolute coordinates strictly increase. Thus if \(j\ge2\) or \(k\ge3\), \(|l_q|>9\). At \(m\ge2\) the remaining pairs \((j,k)=(0,2),(1,1),(1,2)\) yield additions \((-8,8),(-8,-8),(-14,0)\), outside the actual support. Every first-order contribution therefore vanishes at every \(m\ge2\), establishing the all-clock estimate
+\[
+ \sum_{m\ge2}\lambda^m|c_m|<10^{55}\tau^2 .
+\]
+The first coefficient satisfies \(.03\tau\le|c_1|\le .1\tau\): use the strict finite bound (1) and fixed-clock convergence (a non-strict limit bound suffices). Alternatively, the first-order term at \(l=(-2,0)\) has magnitude \(8\pi|g_{(2,0)}|=\pi/50>.06\), and the above remainder is negligible at \(\tau=10^{-80}\).
+
+Set \(g_\infty=1+c_1z+E(z)\). On \(|z|\le1.5<\lambda\), both \(|E(z)|\) and \(|E(z)/z|\) are bounded by \(10^{55}\tau^2\), extending the quotient at zero. In particular \(|g_\infty|>1/2\). Hence
+\[
+ f_\infty(z)=\frac{c_1+E(z)/z}{g_\infty(z)},
+ \qquad |f_\infty(z)-c_1|
+ \le 2\left(10^{55}\tau^2+.1\tau(.15\tau+10^{55}\tau^2)\right)
+ <3\cdot10^{55}\tau^2.
+\]
+Thus \(f_\infty\) is nonzero throughout this disk and \(|f_\infty/c_1-1|\le10^{57}\tau=10^{-23}\). Its boundary negative-log modulus differs from \(-\log|c_1|\) by at most \(2\cdot10^{-23}<10^{-20}\); it is real analytic by nonvanishing on a neighborhood of the circle. The limiting radial measure is supported on the boundary. The logarithmic collar proof in §7 now follows directly from this estimate, the fixed-clock \(H^3\) Egorov bound and the Schur boundedness. No unweighted angular law or full BGS limit follows.
+
+This all-clock estimate directly supplies the classical premise of TRACE1292 and the uniform disk bound in TRACE1316. TRACE1322 uses the general deterministic-delay/angular interface, independent of the stronger rank-one collar.

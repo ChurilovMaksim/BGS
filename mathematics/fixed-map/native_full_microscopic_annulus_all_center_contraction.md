@@ -9,7 +9,7 @@
 \]
 This controls the **entire** microscopic total and mesoscopic relative annular transfer, without any restriction on the physical center difference, including the bounded-product intersection where neither one-step high-product estimate alone applies. Conjugating all factors gives the corresponding literal ordinary-strobe statement with its exact bare-conjugated annular and total masks. For m∼N, the complete repeated selected monitor contracts exponentially in m/log r. An exact signed expansion permits deletion also of histories with a sufficiently small O(1/(log r loglog r)) proportion of complementary marks. This is a fixed annulus and microscopic R; it is not the broad Green aperture or arbitrary radial movement. The actual near-pair tangent pseudospace survives by traversing many rescaled radii and is not a contradiction.
 
-We combine three independently audited inputs: the relative rescaled (macro center-separation) shell estimate native_relative_tensor_rescaled_chord_shell_escape, the both-near effective scale theorem native_relative_tensor_both_near_effective_scale_escape, and the bounded-product uniform radial exit native_bounded_product_radial_annulus_uniform_exit.
+We combine three independently audited inputs: the relative rescaled (macro center-separation) shell estimate native_relative_tensor_rescaled_chord_shell_escape, the both-near effective scale theorem [localized paired effective-scale appendix](native_relative_tensor_double_near_pair_rescaled_escape.md#appendix-localized-paired-effective-scale-calculus-without-polynomial-alias-assumption), and the bounded-product uniform radial exit native_bounded_product_radial_annulus_uniform_exit.
 
 ## 1. Dyadic shell escape for every center difference outside a fixed bounded-product band
 

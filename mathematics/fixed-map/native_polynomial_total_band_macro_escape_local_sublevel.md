@@ -69,7 +69,7 @@ The total bandwidth R is now polynomial, and the output scale \(N\mathfrak r^{-D
 
 ## 4. The same polynomial bandwidth and constant loss at the true both-near product scale
 
-The local-density method also applies to the independently reviewed paired effective-scale calculus native_relative_tensor_both_near_effective_scale_escape (§§1–5). This gives the simultaneous near-pair/near-swap extension of (1), including arbitrarily slow growth of the effective scale and the no-alias regime of that calculus.
+The local-density method also applies to the independently reviewed paired effective-scale calculus [localized paired effective-scale appendix](native_relative_tensor_double_near_pair_rescaled_escape.md#appendix-localized-paired-effective-scale-calculus-without-polynomial-alias-assumption) and the preceding rescaled-flow estimates. This gives the simultaneous near-pair/near-swap extension of (1), including arbitrarily slow growth of the effective scale and the no-alias regime of that calculus.
 
 Use exactly the integral variables and rescalings there: \(a=u/r\), \(c=w/L_*\), \(b'=b/\beta\), common center x, \(\eta=r/N\le c_0\) small, \(\beta\le\beta_0\) small, and \(L_*=r\beta\to\infty\). The effective relative chart is valid with no additional lower bound on \(\beta N\) beyond the one already following from \(L_*\to\infty\). Let \(b_*(a,b')\) be a fixed smooth positive test \(0\le b_*\le1\) compactly supported in fixed annuli \(1/2\le|a|_\infty,|b'|_\infty\le3\), and take its exact squeezed positive anti-Wick operator \(B_{*,N}\). Then there are fixed \(D_*,\gamma_*,c_*>0\) such that for every \(R\le L_*^{\gamma_*}\), putting \(\mathfrak r=\max(R,R_0)\), every normalized exact low-total input \(\psi\in P_R\) satisfies
 \[
