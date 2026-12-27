@@ -55687,6 +55687,270 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1939",
+      "title": "Uniform arbitrary affine collective total-hop calendars and linearly conditioned marked Gaussian design",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md",
+      "dependencies": [
+        "BGS-TRACE-1929",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/independent_uniform_affine_collective_calendar_audit.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/holonomy/audit_native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/handoff/affine-calendar-replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/handoff/affine-calendar-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_uniform_affine_collective_calendar_and_linearly_conditioned_design.py"
+      ],
+      "boundary": "Actual arbitrary centered affine total-hop observation triples at fixed r: if any nonzero residue, full two-step log gap; allzero complementary gap, uniform temporal Fourier alias and twisted stable tensor gap. Arbitrary pure affine calendar exponential operator contraction; exact linearly conditioned phase-marked products on surjective finite-module fibers with k=o(d/log^3N) yield full fixed mixed Gaussian moments. Unbalanced constant affine gap. No conditioning k=d or fixed deterministic pin.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeUniformAffineCollectiveCalendarFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1940",
+      "title": "Sparse variable minorized actual collective phase-marked design and deterministic windows",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_sparse_minorized_collective_design.md",
+      "dependencies": [
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1939"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/holonomy/audit_native_sparse_minorized_collective_design.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/sparse_minorized_collective_design_replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/sparse_minorized_collective_design_lean_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sparse_minorized_collective_design.py"
+      ],
+      "boundary": "Actual independent variable laws with arbitrary background and ε_t uniform-phase minorization; soft three-step loss linear in minimum minorization on disjoint triples. Full mixed Gaussian limits when triple budget grows faster than log^3 N, a deterministic consecutive randomized window or polylog sparse marks suffices; optional high-probability selector-count conditioning. No extrapolation to zero marks or analogous deterministic U^d.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/SparseMinorizedCollectiveDesignFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1941",
+      "title": "Sparse affine conditioned collective moment law with exact fiber probability penalty",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_sparse_affine_conditioned_collective_design.md",
+      "dependencies": [
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1940"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/sparse_affine_conditioned_collective_design_replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/sparse_affine_conditioned_collective_design_lean_replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/root/independent_sparse_affine_conditioned_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sparse_affine_conditioned_collective_design.py"
+      ],
+      "boundary": "Actual Fourier-weighted soft affine moment gap and exact conditioning normalization by true fiber probability, weighted dual-distance near-uniform criterion and deterministic-background target p≥N^-k even non-surjective, threshold budget vs negative log probability, count-budget conditioning. Fixed mixed marks Gaussian under explicit bounds; no deterministic no-mark conclusion.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/SparseAffineConditionedCollectiveDesignFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1942",
+      "title": "Actual static one-endpoint signed macroblock gap with varying microscopic relabeling",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_static_one_endpoint_macroblock_gap.md",
+      "dependencies": [
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1893",
+        "BGS-TRACE-1918",
+        "BGS-TRACE-1924",
+        "BGS-TRACE-1925"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/root/audit_native_static_one_endpoint_macroblock_gap.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/spectral/static_one_endpoint_macroblock_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_static_one_endpoint_macroblock.py"
+      ],
+      "boundary": "Actual static one generator endpoint record with the other free: varying microscopic relabel pair gap and exact ordered-wire, fixed mixed orientation class budgets and all-distinct selected microscopic relation. No arbitrary singleton sign-unmarked trace or fixed BGS conclusion.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeStaticOneEndpointMacroblockFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1943",
+      "title": "Actual raw collective total-offset calendar reduction with all fixed-order permutation rank bound",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_raw_collective_column_zero_reduction.md",
+      "dependencies": [
+        "BGS-TRACE-483",
+        "BGS-TRACE-1911",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1938",
+        "BGS-TRACE-1939"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/root/independent_raw_collective_affine_reduction_review.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/coherent/raw_collective_column_zero_replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/coherent/raw_collective_column_zero_lean_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_raw_collective_column_zero.py"
+      ],
+      "boundary": "Actual one-copy aligned fixed number of native raw offset blocks, collective total-zero projections and arbitrary deterministic narrower coordinate masks: projected derangement rank and Schatten norm bound O(1), finite sign-equivalence intersections. Pure arbitrary nonzero affine calendars and the specific exact signed-refinement family exponentially small, disjoint stretched-exponential library removal with O(1/N) canonical error including zero. No arbitrary refined sparse nonzero calendar gap or remaining high-entropy pin evaluation.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/RawCollectiveColumnZeroFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1944",
+      "title": "Actual deterministic sign-distinct activity dephasing polynomial and low-activity coefficient suppression",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_sign_distinct_activity_dephasing_polynomial.md",
+      "dependencies": [
+        "BGS-TRACE-483",
+        "BGS-TRACE-1911",
+        "BGS-TRACE-1938",
+        "BGS-TRACE-1939"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/carry/activity-replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/carry/activity-lean-replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/root/independent_activity_dephasing_review.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/independent_activity_dephasing_and_planck_rounding_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_activity_dephasing_polynomial.py"
+      ],
+      "boundary": "Actual weighted sign-distinct raw block record polynomial for complex |z|≤1, exact soft zero-offset projector comparison yields exponential bound in (1−|z|)d and low-active-count coefficient suppression; selected mark union and fixed canonical scope. Boundary z=1 remains uncontrolled.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeActivityDephasingFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1945",
+      "title": "Information-theoretic obstruction to deterministic pin inference from marked Gaussian and raw mass data",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/marked_gaussian_raw_mass_sign_distinct_pin_information_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1934",
+        "BGS-TRACE-1938",
+        "BGS-TRACE-1944"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/carry/obstruction-replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/carry/obstruction-lean-replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/spectral/independent_marked_pin_obstruction_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_marked_pin_information_obstruction.py"
+      ],
+      "boundary": "Explicit synthetic Fourier comparator (not asserted realizable by actual U) changes only the all-zero phase mark, preserving asymptotic fixed marked mixed moments, square-energy/max atom/primitive/reduction and dephasing bounds, while changing unmarked canonical limit. Non-identifiability from these data alone, not refutation of literal BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/MarkedPinInformationObstructionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1946",
+      "title": "Planck spectral rounding robustness barrier for fixed-pin inference from marked designs",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_planck_spectral_rounding_robust_marked_design_barrier.md",
+      "dependencies": [
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1940"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/holonomy/planck_rounding_lean_replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/holonomy/planck_rounding_replay.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/independent_activity_dephasing_and_planck_rounding_audit.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/carry/independent_planck_rounding_robust_design_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_planck_spectral_rounding_barrier.py"
+      ],
+      "boundary": "Genuine nearby unitary spectral rounding comparator within O(1/N) of literal U, preserving fixed-order robust affine/sparse marked gaps and Gaussian moment theorems while canonical V liminf≥16 and weak common-origin Sine2 fails by lattice support. Not literal structural kick/cat U, no claim of actual BGS counterexample. Demonstrates insufficient robustness data for deterministic pin.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativePlanckSpectralRoundingBarrierFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

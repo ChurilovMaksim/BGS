@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1853 registered claims; latest TRACE: BGS-TRACE-1938.**
-Proved at stated scope: 1782; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**1861 registered claims; latest TRACE: BGS-TRACE-1946.**
+Proved at stated scope: 1790; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1946](mathematics/fixed-map/native_planck_spectral_rounding_robust_marked_design_barrier.md) | Planck spectral rounding robustness barrier for fixed-pin inference from marked designs | proved |
+| [BGS-TRACE-1945](mathematics/fixed-map/marked_gaussian_raw_mass_sign_distinct_pin_information_obstruction.md) | Information-theoretic obstruction to deterministic pin inference from marked Gaussian and raw mass data | proved |
+| [BGS-TRACE-1944](mathematics/fixed-map/native_sign_distinct_activity_dephasing_polynomial.md) | Actual deterministic sign-distinct activity dephasing polynomial and low-activity coefficient suppression | proved |
+| [BGS-TRACE-1943](mathematics/fixed-map/native_raw_collective_column_zero_reduction.md) | Actual raw collective total-offset calendar reduction with all fixed-order permutation rank bound | proved |
+| [BGS-TRACE-1942](mathematics/fixed-map/native_static_one_endpoint_macroblock_gap.md) | Actual static one-endpoint signed macroblock gap with varying microscopic relabeling | proved |
+| [BGS-TRACE-1941](mathematics/fixed-map/native_sparse_affine_conditioned_collective_design.md) | Sparse affine conditioned collective moment law with exact fiber probability penalty | proved |
+| [BGS-TRACE-1940](mathematics/fixed-map/native_sparse_minorized_collective_design.md) | Sparse variable minorized actual collective phase-marked design and deterministic windows | proved |
+| [BGS-TRACE-1939](mathematics/fixed-map/native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md) | Uniform arbitrary affine collective total-hop calendars and linearly conditioned marked Gaussian design | proved |
 | [BGS-TRACE-1938](mathematics/fixed-map/native_raw_sign_distinct_macroblock_reduction.md) | Actual deterministic raw canonical reduction to sign-distinct nonzero macroscopic offset records | proved |
 | [BGS-TRACE-1937](mathematics/fixed-map/static_all_distinct_character_collision_resolvent_localization.md) | Exact character collision-resolvent log-determinant localization for static all-distinct signed trace | proved |
 | [BGS-TRACE-1936](mathematics/fixed-map/native_one_copy_balanced_block_calendar_boundary.md) | General one-copy balanced cyclic-shift static boundary and sublinear seam law | proved |
@@ -136,14 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1933](mathematics/fixed-map/native_unbalanced_collective_hop_gap_marked_gaussian.md) | Actual unbalanced collective exact-hop constant gap and marked complex Gaussian trace limit | proved |
 | [BGS-TRACE-1932](mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md) | Actual exact collective all-fixed-order logarithmic norm gap and balanced unitary-moment mixing | proved |
 | [BGS-TRACE-1931](mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md) | Actual collective total-hop complementary logarithmic norm gap and positive same-record trace | proved |
-| [BGS-TRACE-1930](mathematics/fixed-map/native_static_chronological_transpose_fold.md) | Actual one-copy chronological transpose folds, antipodal surviving seam law and long half-turn union | proved |
-| [BGS-TRACE-1929](mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md) | Actual collective exact total-hop near-loss semiclassical multiset pairing support at every fixed order | proved |
-| [BGS-TRACE-1928](mathematics/fixed-map/native_every_balanced_static_calendar_survival.md) | Every fixed balanced static permutation calendar survives with real near-unit pole and signed Poisson counts | proved |
-| [BGS-TRACE-1927](mathematics/fixed-map/native_static_transpose_wick_poisson_calendar.md) | Actual protected transpose Wick sector and Poisson collision calendars | proved |
-| [BGS-TRACE-1926](mathematics/fixed-map/native_static_entropy_free_relink_bit_union.md) | Entropy-free exact static relink-bit deletion and all-distinct monitored rank obstruction | proved |
-| [BGS-TRACE-1925](mathematics/fixed-map/native_static_singleton_partition_transfer_and_soft_switch_obstruction.md) | Native static singleton-containing endpoint transfers, hard relinks and soft-switch obstructions | proved |
-| [BGS-TRACE-1924](mathematics/fixed-map/native_static_microscopic_energy_permutation_pair_gap.md) | Uniform static microscopic energy-permutation graph gap and varying relabeled histories | proved |
-| [BGS-TRACE-1923](mathematics/fixed-map/native_static_nonsingleton_partition_calendar_gap.md) | Actual static no-singleton equality partition calendar contraction and union deletion | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

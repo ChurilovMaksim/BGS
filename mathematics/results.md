@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December thirteenth wave: actual uniform affine collective calendars and linearly conditioned designs, sparse minorized and sparse-affine marks, one-endpoint static and raw total-calendar reduction, deterministic dephasing. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December twelfth wave: actual all-fixed-order collective logarithmic gap and phase-twirled balanced unitary design/complex Gaussian, signed date-resolved survival, one-copy boundary, character-resolvent localization and raw record energy law. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1179,7 +1182,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1853 registered claims: 1782 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1861 registered claims: 1790 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1346,7 +1349,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1743 claims)
+### TRACE family (1751 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3093,5 +3096,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1936` | **PROVED** | General one-copy balanced cyclic-shift static boundary and sublinear seam law |
 | `BGS-TRACE-1937` | **PROVED** | Exact character collision-resolvent log-determinant localization for static all-distinct signed trace |
 | `BGS-TRACE-1938` | **PROVED** | Actual deterministic raw canonical reduction to sign-distinct nonzero macroscopic offset records |
+| `BGS-TRACE-1939` | **PROVED** | Uniform arbitrary affine collective total-hop calendars and linearly conditioned marked Gaussian design |
+| `BGS-TRACE-1940` | **PROVED** | Sparse variable minorized actual collective phase-marked design and deterministic windows |
+| `BGS-TRACE-1941` | **PROVED** | Sparse affine conditioned collective moment law with exact fiber probability penalty |
+| `BGS-TRACE-1942` | **PROVED** | Actual static one-endpoint signed macroblock gap with varying microscopic relabeling |
+| `BGS-TRACE-1943` | **PROVED** | Actual raw collective total-offset calendar reduction with all fixed-order permutation rank bound |
+| `BGS-TRACE-1944` | **PROVED** | Actual deterministic sign-distinct activity dephasing polynomial and low-activity coefficient suppression |
+| `BGS-TRACE-1945` | **PROVED** | Information-theoretic obstruction to deterministic pin inference from marked Gaussian and raw mass data |
+| `BGS-TRACE-1946` | **PROVED** | Planck spectral rounding robustness barrier for fixed-pin inference from marked designs |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

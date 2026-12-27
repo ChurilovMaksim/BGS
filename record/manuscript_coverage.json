@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "6c43727c362dfa577821b49dc48e500af87c4498940def8447b03a0d54fdbaed",
+  "registry_sha256": "744ab03c1af9814d8fb08b812c45f85d1a050142cd7557285f206cdc4ec4acb1",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1853,
-    "claim_sources": 1612,
-    "claims_with_prose_locator": 1709,
+    "claims": 1861,
+    "claim_sources": 1620,
+    "claims_with_prose_locator": 1717,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1848,
+    "claims_with_either_locator": 1856,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2216,
+    "maintained_topic_paths": 2224,
     "topic_paths_without_direct_registered_claim": 615
   },
   "claims": [
@@ -79096,6 +79096,318 @@
       ],
       "registered_boundary": "Actual single native deterministic canonical raw trace, fixed prescribed disjoint equal-length macroscopic offset blocks with free seams. Same-sign pair or class ≥3 stretched exp via nested projection gap, opposite pairs Bell closure O(1) per clock; signed partition IE with inconsistent negative cycle forces zero, scalar/zero sectors controlled. Removing all sign-equal pairs and zero marked block records changes normalized canonical V by O(1/N). No evaluation of sign-distinct remainder, no arbitrary block count or full BGS result.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1939",
+      "state": "proved",
+      "title": "Uniform arbitrary affine collective total-hop calendars and linearly conditioned marked Gaussian design",
+      "source": "mathematics/fixed-map/native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 107088
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1929",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/independent_uniform_affine_collective_calendar_audit.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/holonomy/audit_native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/handoff/affine-calendar-replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/handoff/affine-calendar-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_uniform_affine_collective_calendar_and_linearly_conditioned_design.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUniformAffineCollectiveCalendarFinite.lean"
+      ],
+      "registered_boundary": "Actual arbitrary centered affine total-hop observation triples at fixed r: if any nonzero residue, full two-step log gap; allzero complementary gap, uniform temporal Fourier alias and twisted stable tensor gap. Arbitrary pure affine calendar exponential operator contraction; exact linearly conditioned phase-marked products on surjective finite-module fibers with k=o(d/log^3N) yield full fixed mixed Gaussian moments. Unbalanced constant affine gap. No conditioning k=d or fixed deterministic pin.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1940",
+      "state": "proved",
+      "title": "Sparse variable minorized actual collective phase-marked design and deterministic windows",
+      "source": "mathematics/fixed-map/native_sparse_minorized_collective_design.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 107149
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1939"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/holonomy/audit_native_sparse_minorized_collective_design.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/sparse_minorized_collective_design_replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/sparse_minorized_collective_design_lean_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sparse_minorized_collective_design.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SparseMinorizedCollectiveDesignFinite.lean"
+      ],
+      "registered_boundary": "Actual independent variable laws with arbitrary background and ε_t uniform-phase minorization; soft three-step loss linear in minimum minorization on disjoint triples. Full mixed Gaussian limits when triple budget grows faster than log^3 N, a deterministic consecutive randomized window or polylog sparse marks suffices; optional high-probability selector-count conditioning. No extrapolation to zero marks or analogous deterministic U^d.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1941",
+      "state": "proved",
+      "title": "Sparse affine conditioned collective moment law with exact fiber probability penalty",
+      "source": "mathematics/fixed-map/native_sparse_affine_conditioned_collective_design.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 107194
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1940"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/sparse_affine_conditioned_collective_design_replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/sparse_affine_conditioned_collective_design_lean_replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/root/independent_sparse_affine_conditioned_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sparse_affine_conditioned_collective_design.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SparseAffineConditionedCollectiveDesignFinite.lean"
+      ],
+      "registered_boundary": "Actual Fourier-weighted soft affine moment gap and exact conditioning normalization by true fiber probability, weighted dual-distance near-uniform criterion and deterministic-background target p≥N^-k even non-surjective, threshold budget vs negative log probability, count-budget conditioning. Fixed mixed marks Gaussian under explicit bounds; no deterministic no-mark conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1942",
+      "state": "proved",
+      "title": "Actual static one-endpoint signed macroblock gap with varying microscopic relabeling",
+      "source": "mathematics/fixed-map/native_static_one_endpoint_macroblock_gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 107245
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1893",
+        "BGS-TRACE-1918",
+        "BGS-TRACE-1924",
+        "BGS-TRACE-1925"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/root/audit_native_static_one_endpoint_macroblock_gap.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/spectral/static_one_endpoint_macroblock_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_static_one_endpoint_macroblock.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticOneEndpointMacroblockFinite.lean"
+      ],
+      "registered_boundary": "Actual static one generator endpoint record with the other free: varying microscopic relabel pair gap and exact ordered-wire, fixed mixed orientation class budgets and all-distinct selected microscopic relation. No arbitrary singleton sign-unmarked trace or fixed BGS conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1943",
+      "state": "proved",
+      "title": "Actual raw collective total-offset calendar reduction with all fixed-order permutation rank bound",
+      "source": "mathematics/fixed-map/native_raw_collective_column_zero_reduction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 107311
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-483",
+        "BGS-TRACE-1911",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1938",
+        "BGS-TRACE-1939"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/root/independent_raw_collective_affine_reduction_review.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/coherent/raw_collective_column_zero_replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/coherent/raw_collective_column_zero_lean_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_raw_collective_column_zero.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/RawCollectiveColumnZeroFinite.lean"
+      ],
+      "registered_boundary": "Actual one-copy aligned fixed number of native raw offset blocks, collective total-zero projections and arbitrary deterministic narrower coordinate masks: projected derangement rank and Schatten norm bound O(1), finite sign-equivalence intersections. Pure arbitrary nonzero affine calendars and the specific exact signed-refinement family exponentially small, disjoint stretched-exponential library removal with O(1/N) canonical error including zero. No arbitrary refined sparse nonzero calendar gap or remaining high-entropy pin evaluation.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1944",
+      "state": "proved",
+      "title": "Actual deterministic sign-distinct activity dephasing polynomial and low-activity coefficient suppression",
+      "source": "mathematics/fixed-map/native_sign_distinct_activity_dephasing_polynomial.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 107398
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-483",
+        "BGS-TRACE-1911",
+        "BGS-TRACE-1938",
+        "BGS-TRACE-1939"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/carry/activity-replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/carry/activity-lean-replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/root/independent_activity_dephasing_review.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/independent_activity_dephasing_and_planck_rounding_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_activity_dephasing_polynomial.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeActivityDephasingFinite.lean"
+      ],
+      "registered_boundary": "Actual weighted sign-distinct raw block record polynomial for complex |z|≤1, exact soft zero-offset projector comparison yields exponential bound in (1−|z|)d and low-active-count coefficient suppression; selected mark union and fixed canonical scope. Boundary z=1 remains uncontrolled.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1945",
+      "state": "proved",
+      "title": "Information-theoretic obstruction to deterministic pin inference from marked Gaussian and raw mass data",
+      "source": "mathematics/fixed-map/marked_gaussian_raw_mass_sign_distinct_pin_information_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 107438
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1934",
+        "BGS-TRACE-1938",
+        "BGS-TRACE-1944"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/carry/obstruction-replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/carry/obstruction-lean-replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/spectral/independent_marked_pin_obstruction_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_marked_pin_information_obstruction.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MarkedPinInformationObstructionFinite.lean"
+      ],
+      "registered_boundary": "Explicit synthetic Fourier comparator (not asserted realizable by actual U) changes only the all-zero phase mark, preserving asymptotic fixed marked mixed moments, square-energy/max atom/primitive/reduction and dephasing bounds, while changing unmarked canonical limit. Non-identifiability from these data alone, not refutation of literal BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1946",
+      "state": "proved",
+      "title": "Planck spectral rounding robustness barrier for fixed-pin inference from marked designs",
+      "source": "mathematics/fixed-map/native_planck_spectral_rounding_robust_marked_design_barrier.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 107487
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1940"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_thirteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/holonomy/planck_rounding_lean_replay.txt",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/holonomy/planck_rounding_replay.json",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/general/independent_activity_dephasing_and_planck_rounding_audit.md",
+        "evidence/research/hilbert_thirteenth_wave_20261228/originals/thirteenth-wave/carry/independent_planck_rounding_robust_design_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_planck_spectral_rounding_barrier.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePlanckSpectralRoundingBarrierFinite.lean"
+      ],
+      "registered_boundary": "Genuine nearby unitary spectral rounding comparator within O(1/N) of literal U, preserving fixed-order robust affine/sparse marked gaps and Gaussian moment theorems while canonical V liminf≥16 and weak common-origin Sine2 fails by lattice support. Not literal structural kick/cat U, no claim of actual BGS counterexample. Demonstrates insufficient robustness data for deterministic pin.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -82505,6 +82817,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/marked_gaussian_raw_mass_sign_distinct_pin_information_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1945"
+      ]
     },
     {
       "source": "mathematics/fixed-map/marked_long_window_logfree.md",
@@ -87029,6 +87350,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_planck_spectral_rounding_robust_marked_design_barrier.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1946"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_pointwise_planck_root_field.md",
       "topics": [
         "fixed-map"
@@ -87504,6 +87834,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_raw_collective_column_zero_reduction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1943"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_raw_offset_record_positive_signed_mass_law.md",
       "topics": [
         "fixed-map"
@@ -87800,6 +88139,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_sign_distinct_activity_dephasing_polynomial.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1944"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md",
       "topics": [
         "fixed-map"
@@ -87899,12 +88247,30 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_sparse_affine_conditioned_collective_design.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1941"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_sparse_lag_arithmetic_conditioning.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1860"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_sparse_minorized_collective_design.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1940"
       ]
     },
     {
@@ -88020,6 +88386,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1923"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_static_one_endpoint_macroblock_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1942"
       ]
     },
     {
@@ -88431,6 +88806,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1367"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1939"
       ]
     },
     {
