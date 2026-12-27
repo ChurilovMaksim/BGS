@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1663 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1713.**
-Доказано в заявленном объёме: 1582; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
+**1666 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1722.**
+Доказано в заявленном объёме: 1585; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1722](mathematics/fixed-map/sharp-weak-haar-threshold.md) | Sharp necessary and sufficient conditional Haar-2 Heisenberg threshold and weak/strong norm separation | proved |
+| [BGS-TRACE-1721](mathematics/fixed-map/triangular-weak-haar-corridor.md) | Diffusive-length triangular four-leg observability and dimension-free whole-deck Haar-2 decay | proved |
+| [BGS-TRACE-1720](mathematics/fixed-map/F10_weak_uniform_and_finite42_44.md) | Uniform complete Haar-2 at fixed small dimensionless kick on all odd moduli; finite literal n42–44 | proved |
 | [BGS-TRACE-1713](mathematics/fixed-map/recovery-gibbs-ready.md) | One common full circular Gibbs Laplace witness on the first 33 native levels | proved |
 | [BGS-TRACE-1712](mathematics/fixed-map/F8_haar2_finite34_41.md) | Complete literal conditional Haar-2 at every compatible deck for tower levels 34–41 | proved |
 | [BGS-TRACE-1711](mathematics/fixed-map/F7_haar2_finite_schur_budget.md) | Full-cover explicit relative Schur residual bounds for conditional Haar-2 | proved |
@@ -141,9 +144,6 @@ $$
 | [BGS-TRACE-1611](mathematics/fixed-map/native_actual_neutral_one_step_sharp_literal_band.md) | Sharp finite native neutral one-step deficit and primary-axis observations | proved |
 | [BGS-TRACE-1610](mathematics/fixed-map/native_magnetic_scalar_strict_mesoscopic_decay.md) | Strict literal scalar magnetic decay and uniform compact mesoscopic escape | proved |
 | [BGS-TRACE-1609](mathematics/fixed-map/native_coherent_magnetic_deck_factor_finite_floor.md) | Actual coherent magnetic deck factor and finite resonant floor | proved |
-| [BGS-TRACE-1608](mathematics/fixed-map/native_actual_double_ehrenfest_high_singular_rank.md) | Actual near-double-Ehrenfest stretched-exponential high singular rank | proved |
-| [BGS-TRACE-1607](mathematics/fixed-map/native_actual_one_step_lossless_high_multiplicity.md) | Actual exact one-step lossless high multiplicity for broad apertures | proved |
-| [BGS-TRACE-1606](mathematics/fixed-map/native_actual_log_clock_no_lossless_high_survivor.md) | Actual logarithmic-clock exclusion of every exact lossless high survivor | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

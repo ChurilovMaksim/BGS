@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1720](fixed-map/F10_weak_uniform_and_finite42_44.md), [TRACE-1721](fixed-map/triangular-weak-haar-corridor.md), [TRACE-1722](fixed-map/sharp-weak-haar-threshold.md) give the sharp conditional threshold and a strict weak/strong norm separation; finite literal n42–44 extend the earlier verified corridor.
+
+
 [TRACE-1710](fixed-map/F6_conditional_haar2_weak_complete.md), [TRACE-1711](fixed-map/F7_haar2_finite_schur_budget.md), [TRACE-1712](fixed-map/F8_haar2_finite34_41.md) restore weak and genuine finite complete deck Haar-2. [TRACE-1713](fixed-map/recovery-gibbs-ready.md) establishes the signed Gibbs residual >.8706 on all first 33 native levels.
 
 
@@ -1074,7 +1077,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1663 registered claims: 1582 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1666 registered claims: 1585 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1241,7 +1244,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1553 claims)
+### TRACE family (1556 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2798,5 +2801,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1711` | **PROVED** | Full-cover explicit relative Schur residual bounds for conditional Haar-2 |
 | `BGS-TRACE-1712` | **PROVED** | Complete literal conditional Haar-2 at every compatible deck for tower levels 34–41 |
 | `BGS-TRACE-1713` | **PROVED** | One common full circular Gibbs Laplace witness on the first 33 native levels |
+| `BGS-TRACE-1720` | **PROVED** | Uniform complete Haar-2 at fixed small dimensionless kick on all odd moduli; finite literal n42–44 |
+| `BGS-TRACE-1721` | **PROVED** | Diffusive-length triangular four-leg observability and dimension-free whole-deck Haar-2 decay |
+| `BGS-TRACE-1722` | **PROVED** | Sharp necessary and sufficient conditional Haar-2 Heisenberg threshold and weak/strong norm separation |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Sharp threshold update:** on the native 41 tower in the small fixed dimensionless kick corridor, uniform complete same-return Haar-2 HS operator convergence holds iff N beta² tends to infinity. Strong trace-norm threshold constant and actual pinned law remain open.
+
+
 **27 December recovery:** full same-return degree-two conditional channel is controlled in the weak-kick corridor and literal levels 34..41; transfer from conditional deck averaging to the pinned spectrum and fixed physical-coupling asymptotics remains open.
 
 

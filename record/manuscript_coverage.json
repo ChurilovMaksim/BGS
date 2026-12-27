@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "c6398600dd6b51bfad4e217dcc50e07b9c4e489d4d4207c6f685f7c8044ec13a",
+  "registry_sha256": "2d214df471ebf79e64bdca16a1df5e5f3f7fec73f66c27548eac61a9c89e4f43",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1663,
-    "claim_sources": 1422,
-    "claims_with_prose_locator": 1517,
+    "claims": 1666,
+    "claim_sources": 1425,
+    "claims_with_prose_locator": 1520,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1660,
+    "claims_with_either_locator": 1663,
     "claims_without_either_locator": 3,
-    "maintained_topic_paths": 1926,
+    "maintained_topic_paths": 1929,
     "topic_paths_without_direct_registered_claim": 515
   },
   "claims": [
@@ -63245,6 +63245,116 @@
       ],
       "registered_boundary": "Actual fixed physical coupling t=10^-80, N=41^j for 1≤j≤33, common continuous nonnegative compactly supported test phi, I=[-20,20], count-preserving original full circular beta-two kernel. Signed Laplace residual >.8706 on every level, strengthening .7344 existentially; explicit but astronomical frequency bound, no earlier unspecified test reconstructed and no asymptotic implication.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1720",
+      "state": "proved",
+      "title": "Uniform complete Haar-2 at fixed small dimensionless kick on all odd moduli; finite literal n42–44",
+      "source": "mathematics/fixed-map/F10_weak_uniform_and_finite42_44.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 88834
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-525",
+        "BGS-TRACE-527",
+        "BGS-TRACE-550",
+        "BGS-TRACE-1710",
+        "BGS-TRACE-1711",
+        "BGS-TRACE-1712"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_sharp_haar_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_haar_finite_42_44.py",
+        "computations/verification/verify_neumann_haar_finite_42_44_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/F9HaarFiniteArithmetic.lean",
+        "formalization/Bgs/F10WiderSchurFinite.lean"
+      ],
+      "registered_boundary": "All sufficiently large odd N, fixed 0<|beta|≤10^-12, same full-channel F6 trace-norm rate via relative Schur; all small subpower strengths. Separately literal N=41^n, 42≤n≤44, m≥5N/4, all compatible decks, complete trace-norm <10^-506. No fixed physical t asymptotic.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1721",
+      "state": "proved",
+      "title": "Diffusive-length triangular four-leg observability and dimension-free whole-deck Haar-2 decay",
+      "source": "mathematics/fixed-map/triangular-weak-haar-corridor.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 88891
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1710",
+        "BGS-TRACE-1711",
+        "BGS-TRACE-1712"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_sharp_haar_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_triangular_haar.py",
+        "computations/verification/verify_neumann_triangular_haar_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TriangularWeakCorridorFinite.lean"
+      ],
+      "registered_boundary": "Tower N=41^n, 0<|beta|≤10^-12, all m≥1 and compatible h, full HS operator norm ≤C exp(-c g_N(m−1)), g_N=beta²/(1+sqrt(N) beta²)^2. Strong trace norm retains N^4. All vanishing beta with N beta²→∞ at Heisenberg clocks in operator norm. No pinned assertion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1722",
+      "state": "proved",
+      "title": "Sharp necessary and sufficient conditional Haar-2 Heisenberg threshold and weak/strong norm separation",
+      "source": "mathematics/fixed-map/sharp-weak-haar-threshold.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 89020
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1609",
+        "BGS-TRACE-1710",
+        "BGS-TRACE-1720",
+        "BGS-TRACE-1721"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_sharp_haar_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_sharp_haar_threshold.py",
+        "computations/verification/verify_neumann_triangular_haar_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SharpWeakHaarFinite.lean"
+      ],
+      "registered_boundary": "For every real |beta_N|≤10^-12 on 41 tower, uniform actual common-chart complete HS operator distance over h and 5N/4≤m≤7N/4 tends to zero iff X=N beta²→∞. Coherent resonance critical lower ≥exp(-18158767 b/32800000) at X→b via traceless A⊗I subspace; b=0 distance→1. Strong trace norm tends to zero superpolynomial if X/logN→∞ yet diverges polynomially when limsup X/logN<65600000/18158767, including 1≪X≪logN. No sharp strong constant match or pinned law.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -63515,6 +63625,15 @@
         "cayley-arithmetic"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/F10_weak_uniform_and_finite42_44.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1720"
+      ]
     },
     {
       "source": "mathematics/fixed-map/F6_conditional_haar2_weak_complete.md",
@@ -78070,6 +78189,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/sharp-weak-haar-threshold.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1722"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/sharp_finite_form_factor_recovery.md",
       "topics": [
         "fixed-map"
@@ -78315,6 +78443,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1155"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/triangular-weak-haar-corridor.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1721"
       ]
     },
     {
