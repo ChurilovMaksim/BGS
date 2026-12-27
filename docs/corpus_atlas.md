@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2184 maintained proof notes; 10 topic views; 1826 core claim IDs.**
+**2190 maintained proof notes; 10 topic views; 1832 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1755 |
+| proved | 1761 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1982 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1988 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -597,6 +597,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Coherent polynomial kick harmonic sandwiches and all-length phase-conditioned boundary budget](../mathematics/fixed-map/native_coherent_polynomial_kick_harmonic_sandwich_and_boundary_budget.md) | `BGS-TRACE-1455` (proved) |
 | [Collective compactness of native kick-energy transitions and regular-slab spectral diffusion](../mathematics/fixed-map/native_collective_compactness_regular_energy_transitions.md) | `BGS-TRACE-1447` (proved) |
 | [Collective actual marked-word dephasing and local-edit obstruction](../mathematics/fixed-map/native_collective_marked_word_dephasing_local_edit_obstruction.md) | `BGS-TRACE-1480` (proved) |
+| [Collective total-hop monitor: a classical two-point gap and quantitative quantum near-survivor delocalization in both swap charts](../mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md) | `BGS-TRACE-1917` (proved) |
 | [Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing](../mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | `BGS-TRACE-1293` (proved) |
 | [Complete critical modular innovation mark removal by kick caustics and invariant joining geometry](../mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) | `BGS-TRACE-1344` (proved) |
 | [Complete matched and cyclic-near itinerary sectors in the squared canonical statistic](../mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md) | `BGS-TRACE-1321` (proved) |
@@ -770,6 +771,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Collision-conditioned graph Lyapunov gap and high-order localized physical packets](../mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md) | `BGS-TRACE-1312` (proved) |
 | [Quantitative native kinetic-row exclusion on a growing number of moving arcs](../mathematics/fixed-map/native_growing_arc_row_exclusion.md) | `BGS-TRACE-1110` (proved) |
 | [Growing block-occupation localized Eulerian exponential compensation with fixed endpoints](../mathematics/fixed-map/native_growing_block_occupation_localized_eulerian_cancellation.md) | `BGS-TRACE-1393` (proved) |
+| [Growing native calendar blocks: complex winding decoding and conditional trace concentration](../mathematics/fixed-map/native_growing_calendar_winding_information.md) | `BGS-TRACE-1913` (proved) |
 | [Growing short-shift scalar graph-charge block controlled by the physical hard aperture](../mathematics/fixed-map/native_growing_charge_block_hard_aperture.md) | `BGS-TRACE-1444` (proved) |
 | [Explicit growing corridor for relative L² split displacement flatness](../mathematics/fixed-map/native_growing_clock_displacement_l2_flatness.md) | `BGS-TRACE-1203` (proved) |
 | [Sine bulk law for mesoscopic circular Gibbs resampling against the exact exterior of the pinned quantum map](../mathematics/fixed-map/native_growing_exterior_sine_resampling.md) | `BGS-TRACE-1586` (proved) |
@@ -925,6 +927,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Positive first half-clock seam coefficient in the literal two-single feedback and raw prefix Gram](../mathematics/fixed-map/native_positive_first_half_clock_seam_prefix_gram.md) | `BGS-TRACE-1222` (proved) |
 | [Actual stationary soft aperture selection and optimal short-clock filtering obstruction](../mathematics/fixed-map/native_positive_soft_aperture_stationary_excess_and_filter_barriers.md) | `BGS-TRACE-1327` (proved) |
 | [A positive-measure family of actual moving trapped-center logarithmic contraction gates](../mathematics/fixed-map/native_positive_trapped_measure_moving_monitored_gate_fclt.md) | `BGS-TRACE-1268` (proved) |
+| [Actual power-weighted root phase equidistribution and complex winding decoding](../mathematics/fixed-map/native_power_weighted_phase_and_complex_winding_decoder.md) | `BGS-TRACE-1915` (proved) |
 | [Forced compensation of positive two-single prefix sectors and exact distinct-eigenlabel seam identity](../mathematics/fixed-map/native_prefix_forced_compensation_and_spectral_seam.md) | `BGS-TRACE-1225` (proved) |
 | [Pressure-normalized half-clock seam and uniform prefix operator convergence](../mathematics/fixed-map/native_pressure_normalized_half_seam_and_prefix_operator_convergence.md) | `BGS-TRACE-1226` (proved) |
 | [Native pressure-zero action dephasing and exponentially small signed half-period repeats](../mathematics/fixed-map/native_pressure_zero_action_dephasing_and_primitive_determinant.md) | `BGS-TRACE-1132` (proved) |
@@ -1040,6 +1043,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual two-kick word: all 784 fold/cusp charts and nuclear charge gain](../mathematics/fixed-map/native_two_kick_cusp_and_nuclear.md) | `BGS-TRACE-1035` (proved) |
 | [Exact cutoff comparison for the signed Weyl-word complement](../mathematics/fixed-map/native_two_mark_true_complement_cutoff_comparison.md) | `BGS-TRACE-1028` (proved) |
 | [Actual two-port transversality, weighted slow coupling flow, and a strengthened obstruction](../mathematics/fixed-map/native_two_port_transversality_and_slow_flow.md) | `BGS-TRACE-1567` (proved); `BGS-TRACE-1568` (proved) |
+| [Exact unbiased two-coordinate-probe variance bounds for the native positive Abel and canonical pin](../mathematics/fixed-map/native_two_probe_positive_variance.md) | `BGS-TRACE-1914` (proved) |
 | [Actual two-sided free logarithmic uncertainty gate at a growing-rank nonpair quadruple](../mathematics/fixed-map/native_two_sided_free_uncertainty_gate_fixed_quadruple.md) | `BGS-TRACE-1269` (proved) |
 | [Two-sided escape of the actual commutant from every polynomial-margin Weyl ball](../mathematics/fixed-map/native_two_sided_polynomial_chord_escape.md) | `BGS-TRACE-1106` (proved) |
 | [Full cyclicity at two adjacent native coordinates](../mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md) | `BGS-TRACE-1115` (proved) |
@@ -1154,6 +1158,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Periodic winding transfer with a retained quantum angle](../mathematics/fixed-map/periodic_winding_transfer_20261203.md) | Consult proof and full ledger |
 | [Actual phase-map monotonicity, Frostman bound and averaged Fourier squares](../mathematics/fixed-map/phase_map_frostman.md) | Consult proof and full ledger |
 | [Transfer of the Laplace functional and fixed Δ_k to the phase model](../mathematics/fixed-map/phase_model_transfer.md) | Consult proof and full ledger |
+| [Phase-robust Heisenberg gap on arbitrary relative-offset calendars and signed all-distinct marked histories](../mathematics/fixed-map/phase_robust_arbitrary_difference_calendar_gap.md) | `BGS-TRACE-1912` (proved) |
 | [Physical elimination of adaptive sparse coordinate-pair masks](../mathematics/fixed-map/physical_adaptive_coordinate_pairs_2026-12-04.md) | Consult proof and full ledger |
 | [Physical elimination of all nonidentity affine normalizer classes, including the bare parity/time-reversal ramps](../mathematics/fixed-map/physical_affine_normalizer_partner_suppression_20261202.md) | Consult proof and full ledger |
 | [The fixed kick suppresses the bare arithmetic radical](../mathematics/fixed-map/physical_arithmetic_radical_suppression_20261204.md) | Consult proof and full ledger |
@@ -1933,6 +1938,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Random-phase cat map: exact encounter classification and the τ² coefficient (Line C)](../mathematics/fixed-map/random_phase_encounter_pairs.md) | `BGS-TRACE-143` (proved); `BGS-TRACE-144` (proved); `BGS-TRACE-145` (proved); `BGS-TRACE-146` (proved); `BGS-TRACE-147` (proved); `BGS-TRACE-148` (open) |
 | [Random-port phase loops, universal factorial bounds, and a classically expanding non-sine comparator](../mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | `BGS-TRACE-1574` (proved); `BGS-TRACE-1575` (proved) |
 | [Rank-one de-averaging for the full microscopic law, and exact Clark trace covariance](../mathematics/fixed-map/rank_one_pin.md) | `BGS-TRACE-1877` (proved) |
+| [Rank-free native marked cancellation for arbitrary low-determinant toral centralizer blocks](../mathematics/fixed-map/rankfree_balanced_centralizer_coarse_coset.md) | `BGS-TRACE-1916` (proved) |
 | [Sparse rank-free native deletion on arbitrary low-denominator and hidden-isolate coarse cosets](../mathematics/fixed-map/rankfree_sparse_large_coarse_coset_cancellation.md) | `BGS-TRACE-1908` (proved) |
 | [Rank-free raw marked cancellation for sparse Laurent-polynomial native constraints](../mathematics/fixed-map/rankfree_sparse_polynomial_native_network_cancellation.md) | `BGS-TRACE-1906` (proved) |
 | [Finite-cover rigidity removes every fixed rational normalizer correspondence](../mathematics/fixed-map/rational_correspondence_rigidity_20261202.md) | Consult proof and full ledger |

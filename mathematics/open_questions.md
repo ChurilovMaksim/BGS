@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+28 December ninth wave: phase-robust arbitrary difference calendars, growing-clock winding decoder, independent two-probe variance of the actual native canonical band, power-weighted phase laws and balanced centralizer coarse cosets. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December eighth wave: actual Heisenberg-relevant equal-offset norm gap at critical 2/3 exponent, raw repeated macroblock equality patterns, generic-clock native winding information, and low-exponent sparse coarse cosets. Native full signed target remains open; see exact scope in claims registry.
 
 

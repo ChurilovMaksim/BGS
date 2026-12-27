@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "bebe4f24b085531e43d9d527bf93299b8ad8474b",
+  "source_blob_sha": "d9f48bdcd8d463e122bf6c645db565e23df36269",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -71042,6 +71042,229 @@
       ],
       "receipt_counts": {
         "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1912",
+      "title": "Phase-robust native Heisenberg gap for arbitrary relative-offset calendars",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Uniform actual two-copy traceless relative-offset observation triple over arbitrary exact phases has norm ≤1−cN^{-2/3}. Exact coherent marked macroscopic difference calendars include genuine all-distinct selected blocks with free seams and fixed equality partitions. Sublists of stretched-exponential size allowed, not unrestricted arbitrary calendar union or full unmarked signed trace.",
+      "evidence": [
+        "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/spectral/independent_calendar_audit.md",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/spectral/independent_calendar_replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/carry/replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/carry/lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_phase_robust_difference_calendar.py",
+        "computations/verification/check_calendar_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PhaseRobustDifferenceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1913",
+      "title": "Native winding information and complex amplitude decoding for growing distinct nearby clock calendars",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual growing distinct clock family inside interval length N^{1−epsilon}; sublinear sum of gcd conditions, stretched-exponential Hellinger and conditional mixed-moment error with growing factors tracked. Entire common-dual winding intensity and complex array decoder, entropy/typical law and conditional Chernoff. No estimate for fixed pin or full unmarked trace.",
+      "evidence": [
+        "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/growing_calendar_replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/growing_calendar_lean_replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/general/independent_growing_calendar_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_growing_calendar_winding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GrowingCalendarWindingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1914",
+      "title": "Exact native two-probe positive Abel and canonical-band unbiased variance",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Two independent coordinate-phase probes of same native U give exact zero-bias estimates, relative Abel variance O(N^{-1/2}) without pair tightness, and actual canonical band Var≤C(1+V)/log N via native arc/row bound. Absolute mean-square if V=o(log N); no deterministic bound or limit of V derived.",
+      "evidence": [
+        "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/carry/independent_two_probe_variance_audit.md",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/spectral/replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_two_probe_positive_variance.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoProbeVarianceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1915",
+      "title": "Actual power-weighted root phase equidistribution and complex winding phase decoding",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual real-power weights q∈[−1000,1000] for full/primitive roots, all structural characters at genuine nonzero phase harmonics |h|≤cN; exponential relative cancellation, q=2 absolute. Generic fixed-order complex winding decoder and energy-weighted phase law with controlled masks. No coefficient ℓ¹ or unweighted fixed-pin trace claim.",
+      "evidence": [
+        "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/general/power_weighted_phase_replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/general/power_weighted_phase_lean_replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/power_weighted_phase_independent_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_power_weighted_phase_decoder.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PowerWeightedPhaseDecoderFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1916",
+      "title": "Rank-free native cancellation for unrestricted balanced integral centralizer coefficients",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Arbitrary commuting integral matrix blocks with no a priori sparse support or coefficient height bound; one low-determinant row/column for unrestricted root cancellation and all nonzero low-determinant coefficients for exact distinct primitive strata. Balance with powers of L and preserve arbitrary low-exponent coarse quotient/hidden isolates. No bound for arbitrary unmarked offset union or full BGS.",
+      "evidence": [
+        "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/handoff/balanced-centralizer-replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/handoff/balanced-centralizer-lean-replay.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/coherent/balanced_centralizer_independent_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_balanced_centralizer_coarse_coset.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BalancedCentralizerCoarseCosetFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1917",
+      "title": "Uniform collective total-hop classical gap and native quantum near-survivor delocalization in both swap charts",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual collective total-hop commutant monitor (contains neutral and swap). Weighted tangent span and dyadic annular classical uniform L² gap despite coincidence; for any alpha<2/3 near-survivor ordinary and swap-twisted low-Weyl mass ≤C(log N sqrt(loss)+N^{-gamma}). No quantum gap on high-high complement, no broad physical aperture or positive unmarked trace estimate.",
+      "evidence": [
+        "evidence/research/hilbert_ninth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/holonomy/collective_total_hop_replay_stdout.json",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/holonomy/collective_total_hop_lean_stdout.txt",
+        "evidence/research/hilbert_ninth_wave_20261228/originals/ninth-wave/root/collective_total_hop_root_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_collective_total_hop_classical_gap_quantum_delocalization.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCollectiveTotalHopDelocalizationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
         "verifiers": 1,
         "formalization": 1
       },

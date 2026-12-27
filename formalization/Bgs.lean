@@ -855,3 +855,10 @@ import Bgs.MacroblockPairWireFinite
 import Bgs.NativeEqualOffsetAllPowerSemiclassicalGapFinite
 import Bgs.NativeEqualOffsetPairPeriodicHeisenbergFinite
 import Bgs.TorusCovarianceFinite
+
+import Bgs.BalancedCentralizerCoarseCosetFinite
+import Bgs.GrowingCalendarWindingFinite
+import Bgs.NativeCollectiveTotalHopDelocalizationFinite
+import Bgs.NativeTwoProbeVarianceFinite
+import Bgs.PhaseRobustDifferenceFinite
+import Bgs.PowerWeightedPhaseDecoderFinite

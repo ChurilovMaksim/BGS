@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December ninth wave: phase-robust arbitrary difference calendars, growing-clock winding decoder, independent two-probe variance of the actual native canonical band, power-weighted phase laws and balanced centralizer coarse cosets. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December eighth wave: actual Heisenberg-relevant equal-offset norm gap at critical 2/3 exponent, raw repeated macroblock equality patterns, generic-clock native winding information, and low-exponent sparse coarse cosets. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1167,7 +1170,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1826 registered claims: 1755 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1832 registered claims: 1761 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1334,7 +1337,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1716 claims)
+### TRACE family (1722 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3054,5 +3057,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1909` | **PROVED** | Heisenberg-relevant native equal-offset pair norm gap at critical 2/3 exponent |
 | `BGS-TRACE-1910` | **PROVED** | Generic-clock native full winding intensity decoding and entropy |
 | `BGS-TRACE-1911` | **PROVED** | Heisenberg raw repeated macroblock equality patterns with arbitrary chronological crossings |
+| `BGS-TRACE-1912` | **PROVED** | Phase-robust native Heisenberg gap for arbitrary relative-offset calendars |
+| `BGS-TRACE-1913` | **PROVED** | Native winding information and complex amplitude decoding for growing distinct nearby clock calendars |
+| `BGS-TRACE-1914` | **PROVED** | Exact native two-probe positive Abel and canonical-band unbiased variance |
+| `BGS-TRACE-1915` | **PROVED** | Actual power-weighted root phase equidistribution and complex winding phase decoding |
+| `BGS-TRACE-1916` | **PROVED** | Rank-free native cancellation for unrestricted balanced integral centralizer coefficients |
+| `BGS-TRACE-1917` | **PROVED** | Uniform collective total-hop classical gap and native quantum near-survivor delocalization in both swap charts |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
