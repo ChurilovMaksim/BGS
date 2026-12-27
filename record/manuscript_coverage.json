@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "3901ba9bf8b65ec14ed4b1f1c58c80df55939a4603bf97c555635265229a7d63",
+  "registry_sha256": "270f1550a3181b047cec1d39bb4f6d25f40165423f4bc72d59a249bafa3f9916",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -13215,7 +13215,8 @@
       "evidence": [
         "evidence/executions/20261031/lineK/receipt.json",
         "record/audits/legacy_batch14_20261227/trace234240.md",
-        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace234240.txt"
+        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace234240.txt",
+        "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
       ],
       "verifiers": [
         "computations/verification/lineJ/code/assemble_v2.py",
@@ -13224,7 +13225,7 @@
         "computations/verification/replay_legacy_trace234240.py"
       ],
       "formalization": [],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231 (S+, O-natural_m, K_j, xi, xi_lo = 2.4586893). By Theorem J3 (BGS-TRACE-231 (1), (2): W'_m >= -4m + 0.99 K_j 1.0184224^m + phi^-1 O-natural_m on S+, with Theorem J BGS-TRACE-225 and BGS-TRACE-227; Lemma L16 accepted in the Line J audit) and Theorem K3 (BGS-TRACE-235: S+ infinite in every unit class p0 mod 56): if frozen R' holds then phi^-1 O-natural_m <= -0.99 K_j 1.0184224^m + 4m + o(m) for infinitely many m = 3p in each class. Referee wording: S+ subset {3p} is infinite unconditionally (H_arg removed); hence frozen R' is false under H-natural alone; unconditionally, frozen R' forces exponential cancellation of D7 by the conductor-not-in-{1,7} parts on an infinite set of m = 3p. The dichotomy is proved; the refutation is conditional on H-natural (BGS-TRACE-232, open). BGS-TRACE-206 (frozen R') is NOT refuted. Independent 2026-12-27 review: Independent raw positive-cross coefficient margin, Kplus≥.0099847 in minimum row vs table .009975; correct handling preserves cutoff.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231 (S+, O-natural_m, K_j, xi, xi_lo = 2.4586893). By Theorem J3 (BGS-TRACE-231 (1), (2): W'_m >= -4m + 0.99 K_j 1.0184224^m + phi^-1 O-natural_m on S+, with Theorem J BGS-TRACE-225 and BGS-TRACE-227; Lemma L16 accepted in the Line J audit) and Theorem K3 (BGS-TRACE-235: S+ infinite in every unit class p0 mod 56): if frozen R' holds then phi^-1 O-natural_m <= -0.99 K_j 1.0184224^m + 4m + o(m) for infinitely many m = 3p in each class. Referee wording: S+ subset {3p} is infinite unconditionally (H_arg removed); hence frozen R' is false under H-natural alone; unconditionally, frozen R' forces exponential cancellation of D7 by the conductor-not-in-{1,7} parts on an infinite set of m = 3p. The dichotomy is proved; the refutation is conditional on H-natural (BGS-TRACE-232, open). BGS-TRACE-206 (frozen R') is NOT refuted. Independent 2026-12-27 review: Independent raw positive-cross coefficient margin, Kplus≥.0099847 in minimum row vs table .009975; correct handling preserves cutoff. Dependency scope clarified: only proved J3 inequalities (1),(2) are used; TRACE235 supplies infinitude without H_arg; H-natural remains open. The dichotomy is proved, not the conditional refutation.",
       "closure_condition": null
     },
     {
@@ -13868,14 +13869,16 @@
       "editorial_locator": null,
       "dependencies": [
         "BGS-TRACE-206",
-        "BGS-TRACE-248"
+        "BGS-TRACE-248",
+        "BGS-TRACE-212"
       ],
       "external_dependencies": [],
       "evidence": [
         "evidence/executions/20261031/lineL/receipt.json",
         "evidence/executions/20261101/lean_batch4/README.md",
         "record/audits/legacy_batch17_20261227/trace248254.md",
-        "evidence/executions/20261227/legacy_batch17/replay_legacy_trace248254_replay.txt"
+        "evidence/executions/20261227/legacy_batch17/replay_legacy_trace248254_replay.txt",
+        "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
       ],
       "verifiers": [
         "computations/verification/lineL/code/l1_unitarity_check.py",
@@ -13885,7 +13888,7 @@
       "formalization": [
         "formalization/Bgs/LineLCollisionForm.lean"
       ],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231 and BGS-TRACE-243 (S+, O-natural_m, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q); targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). w(n) = Phihat(n) e(-nu0 P(n)/2h), Phihat(n) = prod_j ghat(n_j), alpha_n = sum_j n_j lambda^j, A(x) = sum_{alpha_n = x} w(n), Zhat(beta) = sum_n w(n) e(Tr(beta alpha_n)/q). Lemma U1 [P]: R(v) := sum_n w(n) conj w(n - v) = e(nu0 P(v)/2h) prod_j kappa(v_j, theta_j), kappa(d, theta) = sum_a ghat(a) conj ghat(a - d) e(-a theta), theta_j = nu0 y' Tr(lambda^-j alpha_v)/(2h) (P quadratic, cross term linear, psi(d) = y' x_d - 2h y_d, x_d = Tr(lambda^d)/2). Theorem U [P]: if alpha_v = 0 or alpha_v in hO then all theta_j in Z and kappa(d, 0) = i^d J_d(0) = delta_{d,0} (Neumann/Graf addition theorem), so R(v) = delta_{v,0} sum |w|^2; hence sum_{x in O} |A(x)|^2 = 1 and sum_{beta mod h} |Zhat(beta/h)|^2 = h^2. At a level q | h, (1/q^2) sum_beta |Zhat_beta|^2 = sum_{alpha_v in qO} R(v) is NOT 1 in general (twist at level h/q). Link to Conjecture C1 (BGS-TRACE-247): Theorem U is the exact L^2 version behind C1 and does NOT imply C1; it controls no individual level. Referee caveat: the congruence form of the TRACE-206 phase P(n) (the psi_d coefficients) is taken as given, not re-derived (supported numerically only). [N] level-h Parseval at m = 5 (h = 41, |n_j| <= 4) to 3e-11 (l1_unit_m5_L4.log); referee extended to m = 7, 9. Independent 2026-12-27 review: Exact frozen phase congruence and level-h Parseval, not per-level unitarity.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231 and BGS-TRACE-243 (S+, O-natural_m, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q); targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). w(n) = Phihat(n) e(-nu0 P(n)/2h), Phihat(n) = prod_j ghat(n_j), alpha_n = sum_j n_j lambda^j, A(x) = sum_{alpha_n = x} w(n), Zhat(beta) = sum_n w(n) e(Tr(beta alpha_n)/q). Lemma U1 [P]: R(v) := sum_n w(n) conj w(n - v) = e(nu0 P(v)/2h) prod_j kappa(v_j, theta_j), kappa(d, theta) = sum_a ghat(a) conj ghat(a - d) e(-a theta), theta_j = nu0 y' Tr(lambda^-j alpha_v)/(2h) (P quadratic, cross term linear, psi(d) = y' x_d - 2h y_d, x_d = Tr(lambda^d)/2). Theorem U [P]: if alpha_v = 0 or alpha_v in hO then all theta_j in Z and kappa(d, 0) = i^d J_d(0) = delta_{d,0} (Neumann/Graf addition theorem), so R(v) = delta_{v,0} sum |w|^2; hence sum_{x in O} |A(x)|^2 = 1 and sum_{beta mod h} |Zhat(beta/h)|^2 = h^2. At a level q | h, (1/q^2) sum_beta |Zhat_beta|^2 = sum_{alpha_v in qO} R(v) is NOT 1 in general (twist at level h/q). Link to Conjecture C1 (BGS-TRACE-247): Theorem U is the exact L^2 version behind C1 and does NOT imply C1; it controls no individual level. Original referee did not rederive the phase congruence; the exact proved input is TRACE212, P(n)=y′ Nm(alpha_n) mod 2h, from the exact psi_d identity. TRACE206 is only the frozen definition, not an assumed asymptotic law. [N] level-h Parseval at m = 5 (h = 41, |n_j| <= 4) to 3e-11 (l1_unit_m5_L4.log); referee extended to m = 7, 9. Independent 2026-12-27 review: Exact frozen phase congruence and level-h Parseval, not per-level unitarity.",
       "closure_condition": null
     },
     {

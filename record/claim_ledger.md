@@ -6175,3 +6175,7 @@ The [geometric verification](../mathematics/fixed-map/native_n33_independent_geo
 ## 27 December 2026: strict fresh V2 contour
 
 - **BGS-TRACE-208** (partial fresh audit): Full fresh actual V2 (D=6762) reconstruction using resource-bounded streamed storage, exact original CA-fp Arb entry and operator premises; actual midpoint and radius both byte-identical to archive. Fresh 17 anchors (1–16 and 24), nonnormal product rounding and actual radii, strict p=24 contour R=1.45, F<0.871416<1; independent Fraction redecision and exact input/code/log SHA checks. All four E plus V2 now 5/8 freshly certified. V0,V4,V6 still pending; no full fresh TRACE208 promotion or new Line H theorem. [Report](audits/legacy_batch101_20261227/trace208-v2-fresh.md).
+
+## 27 December 2026: complete declared status-edge audit
+
+- 18 proved recipients, 20 direct references to open/conditional/pending claims: all explained by locally discharged hypotheses, proved subparts, frozen definitions or target context. No declared cycle or proved claim citing a refuted result. [Full per-edge audit](audits/legacy_batch102_20261227/dependency-status-audit.md). TRACE236 uses only proved J3 inequalities and TRACE235; TRACE254 adds exact congruence input TRACE212. No open status promoted.
