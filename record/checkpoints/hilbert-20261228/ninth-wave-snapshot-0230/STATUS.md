@@ -1,0 +1,1 @@
+Checkpoint 2026-12-28 02:30 EKB. #584 draft exact reviewed head 86eac48a tree6418cf29; ninth-wave sources and independent receipt drafts saved; promotion pending final integrated exact-head audit. Collective monitor is a prospective candidate until independent audit. Full BGS OPEN.
