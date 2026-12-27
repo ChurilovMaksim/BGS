@@ -6,8 +6,8 @@
   "coverage": {
     "registry_count": 1589,
     "unique_reviewed_claims": 1589,
-    "complete_scoped_proof_reviews": 1537,
-    "partial_proof_reviews": 7,
+    "complete_scoped_proof_reviews": 1540,
+    "partial_proof_reviews": 4,
     "status_only_reviews": 45,
     "reviewed_registered_states": {
       "proved": 1519,
@@ -17,10 +17,10 @@
       "refuted": 1
     },
     "review_verdict_counts": {
-      "PASS_WITH_REGISTERED_SCOPE": 1536,
+      "PASS_WITH_REGISTERED_SCOPE": 1539,
       "STATUS_ONLY_OPEN_NOT_PROVED": 42,
       "STATUS_ONLY_VERIFICATION_PENDING": 3,
-      "PARTIAL_PROOF_AUDIT": 7,
+      "PARTIAL_PROOF_AUDIT": 4,
       "PASS_REFUTATION_SCOPE": 1
     },
     "changed_direct_source_or_contract_requires_review": {},
@@ -28,11 +28,11 @@
     "unreviewed_count": 0
   },
   "lean_links": {
-    "tested_head": "a3d88d0f922d3db387233d90f424f97c266fb0ab",
-    "workflow_run": 52074420941,
-    "job_id": 161016507404,
-    "compiled_links": 705,
-    "compiled_linked_claims": 572,
+    "tested_head": "3e2416de29dc6d033de3932df2ea072b3ad62bd9",
+    "workflow_run": 52081135578,
+    "job_id": 161038403676,
+    "compiled_links": 722,
+    "compiled_linked_claims": 586,
     "scope": "individual identical constituent source links; no whole-claim inference"
   },
   "partial_claims": [
@@ -61,27 +61,6 @@
       "id": "BGS-TRACE-307",
       "scope": "Fresh exact scalar postprocessing on 1560 archived rows and 1350 pairs and 20 raw consistency samples. Regenerated defining arrays differ in SHA, hence no complete fresh archive equivalence.",
       "audit": "record/audits/legacy_batch96_20261227/trace307-fresh.md",
-      "receipt": "record/audits/legacy_batch96_20261227/review_receipt.json",
-      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py"
-    },
-    {
-      "id": "BGS-TRACE-326",
-      "scope": "Independent fresh tail and representative windows; exact aggregate upper retained with archived low/box entries. Full low/mid chain and exact equivalence to archived binary input pending.",
-      "audit": "record/audits/legacy_batch96_20261227/trace326-fresh.md",
-      "receipt": "record/audits/legacy_batch96_20261227/review_receipt.json",
-      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py"
-    },
-    {
-      "id": "BGS-TRACE-327",
-      "scope": "Full corrected D^T numerical tail freshly evaluated under historical CA-fp, regenerated input arrays and standing scalar assumptions; exact outward bound preserved. No new proof of archival binary-array equivalence.",
-      "audit": "record/audits/legacy_batch96_20261227/trace327-fresh.md",
-      "receipt": "record/audits/legacy_batch96_20261227/review_receipt.json",
-      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py"
-    },
-    {
-      "id": "BGS-TRACE-335",
-      "scope": "Fresh representative two-sided conversion and single windows; second-order projection term retained, archive chain coverage not fully replayed. Historical CA-fp not changed into all-Arb or Lean.",
-      "audit": "record/audits/legacy_batch96_20261227/trace335-fresh.md",
       "receipt": "record/audits/legacy_batch96_20261227/review_receipt.json",
       "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py"
     }

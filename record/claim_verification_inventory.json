@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "da7ed906ba9963082dff482851044cb033aa2d4c",
+  "source_blob_sha": "f243769b88602a46a39cc9e3c2923f8fc3d76ddb",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -16903,28 +16903,34 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 3,
-        "verifiers": 3,
+        "evidence": 8,
+        "verifiers": 4,
         "formalization": 2
       },
       "evidence": [
         "evidence/executions/20261101/lineNgas/receipt.json",
         "record/audits/legacy_batch18_20261227/trace311317.md",
-        "evidence/executions/20261227/legacy_batch18/replay_legacy_trace311317_replay.txt"
+        "evidence/executions/20261227/legacy_batch18/replay_legacy_trace311317_replay.txt",
+        "record/audits/legacy_batch98_20261227/trace03110335-complete.md",
+        "evidence/executions/20261227/legacy_batch98/trace326/README.md",
+        "evidence/executions/20261227/legacy_batch98/trace326/complete_artifacts.sha256",
+        "mathematics/fixed-map/lineN21_fresh_coordinate_invariance_certificate.md",
+        "evidence/executions/20261227/legacy_batch98/receipt_replay.txt"
       ],
       "verifiers": [
         "computations/verification/lineN13/code/b_arb.py",
         "computations/verification/lineN13/code/b2_quad.py",
-        "computations/verification/replay_legacy_trace311317_replay.py"
+        "computations/verification/replay_legacy_trace311317_replay.py",
+        "computations/verification/replay_legacy_full_chain_receipts.py"
       ],
       "formalization": [
         "formalization/Bgs/LineN12Arith.lean",
         "formalization/Bgs/LineN13Arith.lean"
       ],
-      "ledger_status": "COMPUTER-ASSISTED [CA] (ARB, b_arb.py; REFEREE ARB REPLAY OF V1-V3, lineN12) + PAPER PROOF [P] + LEAN ARITHMETIC (Bgs.LineN13) + INDEPENDENT REFEREE AUDIT (computations/verification/lineN13/referee/REPORT.md; N13 READY AFTER FIXES F1-F3; ACCEPTED BY lineN14 (N13_v2)); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. Scope of the quadratic bound: |t| <= 1/256 only (lineN13 partition); the |t| > 1/256 table is BGS-TRACE-323. Independent 2026-12-27 review: Exact outward scalar review of 30364 cells; finite core only and rounded caps.",
+      "ledger_status": "COMPUTER-ASSISTED [CA] (ARB, b_arb.py; REFEREE ARB REPLAY OF V1-V3, lineN12) + PAPER PROOF [P] + LEAN ARITHMETIC (Bgs.LineN13) + INDEPENDENT REFEREE AUDIT (computations/verification/lineN13/referee/REPORT.md; N13 READY AFTER FIXES F1-F3; ACCEPTED BY lineN14 (N13_v2)); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27); FRESH COMPLETE SCOPED CERTIFICATE ON REGENERATED ADMISSIBLE WITNESSES",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. Scope of the quadratic bound: |t| <= 1/256 only (lineN13 partition); the |t| > 1/256 table is BGS-TRACE-323. Independent 2026-12-27 review: Exact outward scalar review of 30364 cells; finite core only and rounded caps. Fresh Arb V1–V3 and small-t quadratic bound on entire interval, 30364 monotone partition cells, fresh adapted norm admissible; same exact core operator, no archived witness identity claimed.",
       "spof": "single_verifier_implementation_only",
-      "spof_detail": "Exact outward scalar review of 30364 cells; finite core only and rounded caps.",
+      "spof_detail": "Fresh Arb V1–V3 and small-t quadratic bound on entire interval, 30364 monotone partition cells, fresh adapted norm admissible; same exact core operator, no archived witness identity claimed.",
       "other_weaknesses": [],
       "risk_reassessment": "PENDING_INDEPENDENT_PROOF_REVIEW"
     },
@@ -17393,28 +17399,34 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 4,
-        "verifiers": 5,
+        "evidence": 9,
+        "verifiers": 6,
         "formalization": 0
       },
       "evidence": [
         "evidence/executions/20261101/lineNgas/receipt.json",
         "evidence/executions/20261101/lineNgas/v5_integration/receipt.json",
         "record/audits/legacy_batch18_20261227/trace318325.md",
-        "evidence/executions/20261227/legacy_batch18/replay_legacy_trace318325_replay.txt"
+        "evidence/executions/20261227/legacy_batch18/replay_legacy_trace318325_replay.txt",
+        "record/audits/legacy_batch98_20261227/trace323-complete.md",
+        "evidence/executions/20261227/legacy_batch98/trace326/README.md",
+        "evidence/executions/20261227/legacy_batch98/trace326/complete_artifacts.sha256",
+        "mathematics/fixed-map/lineN21_fresh_coordinate_invariance_certificate.md",
+        "evidence/executions/20261227/legacy_batch98/receipt_replay.txt"
       ],
       "verifiers": [
         "computations/verification/lineN15/code/nh_table_rig.py",
         "evidence/executions/20261101/lineNgas/referee/lineN21b/code/nh_fp.py",
         "evidence/executions/20261101/lineNgas/referee/lineN21b/code/nh_arb.py",
         "evidence/executions/20261101/lineNgas/referee/lineN21b/logs/post.json",
-        "computations/verification/replay_legacy_trace318325_replay.py"
+        "computations/verification/replay_legacy_trace318325_replay.py",
+        "computations/verification/replay_legacy_full_chain_receipts.py"
       ],
       "formalization": [],
-      "ledger_status": "PROVED [CA-fp] (VALUES INDEPENDENTLY RECOMPUTED BY lineN21b; 20 CELLS [CA]); STATE verification-pending -> proved ON 2026-11-01 + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN21b/REPORT.md; N_H TABLE INDEPENDENTLY RECOMPUTED; BUDGETS; CROSSOVER 1401/1409 REPRODUCED) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN22/REPORT.md; FINAL PASS ON THEOREM_DRAFT_v5: GO AFTER EDITS E1-E12; E1-E8 APPLIED IN THE REPO COPY, E9-E12 APPLIED IN THE REGISTRY) + PREVIOUSLY: VERIFICATION-PENDING [CA-fp] (METHOD REFEREED lineN15 SECTION 1a; VALUES NOT INDEPENDENTLY RECOMPUTED); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] (N15 nh_table_rig.py). Method refereed (lineN15 section 1a); values not independently recomputed. Values independently recomputed (lineN21b, 1 November 2026): different method (SVD + residual certificate); max 2.916448 <= 2.91656, every one of the 2048 cells <= N15's value, minimum margin 3.92e-5; 20 cells including the max cell [CA] (arb). The former closure condition (\"Independent recomputation of the nh_table_rig.py values\") is met. Independent 2026-12-27 review: All 2048 archived center+Lipschitz bounds positive, restricted strict lower 3.92e-5; finite checks only.",
+      "ledger_status": "PROVED [CA-fp] (VALUES INDEPENDENTLY RECOMPUTED BY lineN21b; 20 CELLS [CA]); STATE verification-pending -> proved ON 2026-11-01 + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN21b/REPORT.md; N_H TABLE INDEPENDENTLY RECOMPUTED; BUDGETS; CROSSOVER 1401/1409 REPRODUCED) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN22/REPORT.md; FINAL PASS ON THEOREM_DRAFT_v5: GO AFTER EDITS E1-E12; E1-E8 APPLIED IN THE REPO COPY, E9-E12 APPLIED IN THE REGISTRY) + PREVIOUSLY: VERIFICATION-PENDING [CA-fp] (METHOD REFEREED lineN15 SECTION 1a; VALUES NOT INDEPENDENTLY RECOMPUTED); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27); FRESH COMPLETE SCOPED CERTIFICATE ON REGENERATED ADMISSIBLE WITNESSES",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] (N15 nh_table_rig.py). Method refereed (lineN15 section 1a); values not independently recomputed. Values independently recomputed (lineN21b, 1 November 2026): different method (SVD + residual certificate); max 2.916448 <= 2.91656, every one of the 2048 cells <= N15's value, minimum margin 3.92e-5; 20 cells including the max cell [CA] (arb). The former closure condition (\"Independent recomputation of the nh_table_rig.py values\") is met. Independent 2026-12-27 review: All 2048 archived center+Lipschitz bounds positive, restricted strict lower 3.92e-5; finite checks only. Fresh full 2048-cell N_H table independent verified CA-fp for regenerated adapted norm, strict margins against all old cell bounds; full small-t and V1–3 separately verified.",
       "spof": "finite_controls_separate_from_proof",
-      "spof_detail": "All 2048 archived center+Lipschitz bounds positive, restricted strict lower 3.92e-5; finite checks only.",
+      "spof_detail": "Fresh full 2048-cell N_H table independent verified CA-fp for regenerated adapted norm, strict margins against all old cell bounds; full small-t and V1–3 separately verified.",
       "other_weaknesses": [],
       "risk_reassessment": "PENDING_INDEPENDENT_PROOF_REVIEW"
     },
@@ -17520,8 +17532,8 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 6,
-        "verifiers": 5,
+        "evidence": 11,
+        "verifiers": 6,
         "formalization": 1
       },
       "evidence": [
@@ -17530,22 +17542,28 @@
         "evidence/executions/20261227/legacy_batch19/replay_legacy_trace326332_boxsum.txt",
         "record/audits/legacy_batch96_20261227/trace326-fresh.md",
         "evidence/executions/20261227/legacy_batch96/trace326/README.md",
-        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt",
+        "record/audits/legacy_batch98_20261227/trace03110335-complete.md",
+        "evidence/executions/20261227/legacy_batch98/trace326/README.md",
+        "evidence/executions/20261227/legacy_batch98/trace326/complete_artifacts.sha256",
+        "mathematics/fixed-map/lineN21_fresh_coordinate_invariance_certificate.md",
+        "evidence/executions/20261227/legacy_batch98/receipt_replay.txt"
       ],
       "verifiers": [
         "evidence/executions/20261101/lineNgas/N21/REPORT_N21_v2.md",
         "evidence/executions/20261101/lineNgas/N21/code/final_delta.py",
         "evidence/executions/20261101/lineNgas/N21/logs/final_delta_v2.json",
         "computations/verification/replay_legacy_trace326332_boxsum.py",
-        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+        "computations/verification/replay_legacy_full_chain_receipts.py"
       ],
       "formalization": [
         "formalization/Bgs/LineN21Arith.lean"
       ],
-      "ledger_status": "PROVED [P] + [CA-fp] (NOT [CA]; STANDING-PACKAGE CONSTANTS TAKEN AS CERTIFIED) + LEAN ARITHMETIC (Bgs.LineN21) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN21/REPORT.md; N21 READY AFTER FIXES F1-F9, APPLIED IN REPORT_N21_v2) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN21b/REPORT.md; N_H TABLE INDEPENDENTLY RECOMPUTED; BUDGETS; CROSSOVER 1401/1409 REPRODUCED) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN22/REPORT.md; FINAL PASS ON THEOREM_DRAFT_v5: GO AFTER EDITS E1-E12; E1-E8 APPLIED IN THE REPO COPY, E9-E12 APPLIED IN THE REGISTRY); PARTIAL FRESH PROOF REVIEW; FRESH TARGETED CERTIFICATE SUPPLEMENT (2026-12-27)",
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] + [CA-fp] (N21 v2 section 5; parts sum to 5.031288e-6 <= 5.0313e-6, Lean Bgs.LineN21.delta_true_sum). Not [CA]: the window chains are [CA-fp] (IEEE binary64, standard model + libm <= 1 ulp). Standing-package inputs taken as certified and not registered as dependencies (as for BGS-TRACE-307): the N8 n_cert constants (Pert/Xn/dPi/...), N13 V1-V3b, Line F F2 (BGS-TRACE-198) and the N6 symmetry. For comparison the core functional gives delta_int^core <= 5.14476e-7 (BGS-TRACE-307). Refereed lineN21 (bit-identical spot reruns, own aggregation), lineN21b (N_H table, budgets) and lineN22. Independent 2026-12-27 review: Exact outward disk redecision including all-G tail summation; original chain arrays unavailable, partial full replay. Fresh audit supplement: Independent fresh tail and representative windows; exact aggregate upper retained with archived low/box entries. Full low/mid chain and exact equivalence to archived binary input pending.",
+      "ledger_status": "PROVED [P] + [CA-fp] (NOT [CA]; STANDING-PACKAGE CONSTANTS TAKEN AS CERTIFIED) + LEAN ARITHMETIC (Bgs.LineN21) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN21/REPORT.md; N21 READY AFTER FIXES F1-F9, APPLIED IN REPORT_N21_v2) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN21b/REPORT.md; N_H TABLE INDEPENDENTLY RECOMPUTED; BUDGETS; CROSSOVER 1401/1409 REPRODUCED) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN22/REPORT.md; FINAL PASS ON THEOREM_DRAFT_v5: GO AFTER EDITS E1-E12; E1-E8 APPLIED IN THE REPO COPY, E9-E12 APPLIED IN THE REGISTRY); PARTIAL FRESH PROOF REVIEW; FRESH TARGETED CERTIFICATE SUPPLEMENT (2026-12-27); FRESH COMPLETE SCOPED CERTIFICATE ON REGENERATED ADMISSIBLE WITNESSES",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] + [CA-fp] (N21 v2 section 5; parts sum to 5.031288e-6 <= 5.0313e-6, Lean Bgs.LineN21.delta_true_sum). Not [CA]: the window chains are [CA-fp] (IEEE binary64, standard model + libm <= 1 ulp). Standing-package inputs taken as certified and not registered as dependencies (as for BGS-TRACE-307): the N8 n_cert constants (Pert/Xn/dPi/...), N13 V1-V3b, Line F F2 (BGS-TRACE-198) and the N6 symmetry. For comparison the core functional gives delta_int^core <= 5.14476e-7 (BGS-TRACE-307). Refereed lineN21 (bit-identical spot reruns, own aggregation), lineN21b (N_H table, budgets) and lineN22. Independent 2026-12-27 review: Exact outward disk redecision including all-G tail summation; original chain arrays unavailable, partial full replay. Fresh audit supplement: Independent fresh tail and representative windows; exact aggregate upper retained with archived low/box entries. Full low/mid chain and exact equivalence to archived binary input pending. Full fresh invariant true-functional evaluation with equivalent certified coordinate witnesses, all 3660 jobs/7320 A/B windows and corrected full tail, exact input and digit model redecision, total <5.031246479136e-6 <5.0313e-6. Standing exact N8/N6/Line F bounds and P + CA-fp remain necessary; no historical byte identity or native result.",
       "spof": "single_verifier_implementation_only",
-      "spof_detail": "Independent fresh tail and representative windows; exact aggregate upper retained with archived low/box entries. Full low/mid chain and exact equivalence to archived binary input pending.",
+      "spof_detail": "Full fresh invariant true-functional evaluation with equivalent certified coordinate witnesses, all 3660 jobs/7320 A/B windows and corrected full tail, exact input and digit model redecision, total <5.031246479136e-6 <5.0313e-6. Standing exact N8/N6/Line F bounds and P + CA-fp remain necessary; no historical byte identity or native result.",
       "other_weaknesses": [],
       "risk_reassessment": "PENDING_INDEPENDENT_PROOF_REVIEW"
     },
@@ -17568,8 +17586,8 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 6,
-        "verifiers": 6,
+        "evidence": 11,
+        "verifiers": 7,
         "formalization": 1
       },
       "evidence": [
@@ -17578,7 +17596,12 @@
         "evidence/executions/20261227/legacy_batch19/replay_legacy_trace326332_boxsum.txt",
         "record/audits/legacy_batch96_20261227/trace327-fresh.md",
         "evidence/executions/20261227/legacy_batch96/trace326/README.md",
-        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt",
+        "record/audits/legacy_batch98_20261227/trace03110335-complete.md",
+        "evidence/executions/20261227/legacy_batch98/trace326/README.md",
+        "evidence/executions/20261227/legacy_batch98/trace326/complete_artifacts.sha256",
+        "mathematics/fixed-map/lineN21_fresh_coordinate_invariance_certificate.md",
+        "evidence/executions/20261227/legacy_batch98/receipt_replay.txt"
       ],
       "verifiers": [
         "evidence/executions/20261101/lineNgas/N21/code/tail_DT.py",
@@ -17586,15 +17609,16 @@
         "evidence/executions/20261101/lineNgas/referee/lineN21/code/ref_DT.py",
         "evidence/executions/20261101/lineNgas/referee/lineN21/code/rerun_tail_DT.py",
         "computations/verification/replay_legacy_trace326332_boxsum.py",
-        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+        "computations/verification/replay_legacy_full_chain_receipts.py"
       ],
       "formalization": [
         "formalization/Bgs/LineN21Arith.lean"
       ],
-      "ledger_status": "PROVED [P] + [CA-fp] ANCHORS + ARB SUMS + LEAN ARITHMETIC (Bgs.LineN21) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN21/REPORT.md; N21 READY AFTER FIXES F1-F9, APPLIED IN REPORT_N21_v2) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN22/REPORT.md; FINAL PASS ON THEOREM_DRAFT_v5: GO AFTER EDITS E1-E12; E1-E8 APPLIED IN THE REPO COPY, E9-E12 APPLIED IN THE REGISTRY); PARTIAL FRESH PROOF REVIEW; FRESH TARGETED CERTIFICATE SUPPLEMENT (2026-12-27)",
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] (after referee fixes F1/F2; step 4 written out, N21 v2 section 4) + [CA-fp] anchors + arb sums (tail_DT.py v2). Refereed lineN21 (independent rerun of tail_DT, ref_DT.py). Independent 2026-12-27 review: Analytic telescoping/Gronwall and tail proof reviewed; required original spectral/anchor arrays unavailable. Fresh audit supplement: Full corrected D^T numerical tail freshly evaluated under historical CA-fp, regenerated input arrays and standing scalar assumptions; exact outward bound preserved. No new proof of archival binary-array equivalence.",
+      "ledger_status": "PROVED [P] + [CA-fp] ANCHORS + ARB SUMS + LEAN ARITHMETIC (Bgs.LineN21) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN21/REPORT.md; N21 READY AFTER FIXES F1-F9, APPLIED IN REPORT_N21_v2) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN22/REPORT.md; FINAL PASS ON THEOREM_DRAFT_v5: GO AFTER EDITS E1-E12; E1-E8 APPLIED IN THE REPO COPY, E9-E12 APPLIED IN THE REGISTRY); PARTIAL FRESH PROOF REVIEW; FRESH TARGETED CERTIFICATE SUPPLEMENT (2026-12-27); FRESH COMPLETE SCOPED CERTIFICATE ON REGENERATED ADMISSIBLE WITNESSES",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] (after referee fixes F1/F2; step 4 written out, N21 v2 section 4) + [CA-fp] anchors + arb sums (tail_DT.py v2). Refereed lineN21 (independent rerun of tail_DT, ref_DT.py). Independent 2026-12-27 review: Analytic telescoping/Gronwall and tail proof reviewed; required original spectral/anchor arrays unavailable. Fresh audit supplement: Full corrected D^T numerical tail freshly evaluated under historical CA-fp, regenerated input arrays and standing scalar assumptions; exact outward bound preserved. No new proof of archival binary-array equivalence. Full fresh corrected actual-pole D^T analytic tail, all 50 A/B anchors and 2500 pair bounds, same invariant true normalized product; G37..60 <1.0843e-7, >60 <3.1e-13, fresh pole and coordinates certified under standing P + CA-fp assumptions.",
       "spof": "single_verifier_implementation_only",
-      "spof_detail": "Full corrected D^T numerical tail freshly evaluated under historical CA-fp, regenerated input arrays and standing scalar assumptions; exact outward bound preserved. No new proof of archival binary-array equivalence.",
+      "spof_detail": "Full fresh corrected actual-pole D^T analytic tail, all 50 A/B anchors and 2500 pair bounds, same invariant true normalized product; G37..60 <1.0843e-7, >60 <3.1e-13, fresh pole and coordinates certified under standing P + CA-fp assumptions.",
       "other_weaknesses": [],
       "risk_reassessment": "PENDING_INDEPENDENT_PROOF_REVIEW"
     },
@@ -17887,8 +17911,8 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 6,
-        "verifiers": 7,
+        "evidence": 11,
+        "verifiers": 8,
         "formalization": 1
       },
       "evidence": [
@@ -17897,7 +17921,12 @@
         "evidence/executions/20261227/legacy_batch19/replay_legacy_trace333339_replay.txt",
         "record/audits/legacy_batch96_20261227/trace335-fresh.md",
         "evidence/executions/20261227/legacy_batch96/trace326/README.md",
-        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt",
+        "record/audits/legacy_batch98_20261227/trace03110335-complete.md",
+        "evidence/executions/20261227/legacy_batch98/trace326/README.md",
+        "evidence/executions/20261227/legacy_batch98/trace326/complete_artifacts.sha256",
+        "mathematics/fixed-map/lineN21_fresh_coordinate_invariance_certificate.md",
+        "evidence/executions/20261227/legacy_batch98/receipt_replay.txt"
       ],
       "verifiers": [
         "evidence/executions/20261101/lineNgas/N21/code/conv_c.py",
@@ -17906,15 +17935,16 @@
         "evidence/executions/20261101/lineNgas/referee/lineN21/code/rerun_convC_spot.py",
         "evidence/executions/20261101/lineNgas/referee/lineN21/logs/rerun_convC_spot.json",
         "computations/verification/replay_legacy_trace333339_replay.py",
-        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+        "computations/verification/replay_legacy_full_chain_receipts.py"
       ],
       "formalization": [
         "formalization/Bgs/LineN21Arith.lean"
       ],
-      "ledger_status": "PROVED [P] + [CA-fp] + LEAN ARITHMETIC (Bgs.LineN21) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN21/REPORT.md; N21 READY AFTER FIXES F1-F9, APPLIED IN REPORT_N21_v2) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN22/REPORT.md; FINAL PASS ON THEOREM_DRAFT_v5: GO AFTER EDITS E1-E12; E1-E8 APPLIED IN THE REPO COPY, E9-E12 APPLIED IN THE REGISTRY); PARTIAL FRESH PROOF REVIEW; FRESH TARGETED CERTIFICATE SUPPLEMENT (2026-12-27)",
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] (N21 v2 section 2, verified line by line by referee lineN21) + [CA-fp] window numerics (conv_c.py, f_postC.py v2; IEEE standard model + libm <= 1 ulp), conditional on the certified inputs of N21 v2 section 7 (N8 n_cert constants, N13 V1-V3b, Line F F2, N6 symmetry), taken as certified as for BGS-TRACE-307. tau = dPi ||psi_T|| ||Phi_T|| < 6.1374e-4 (Lean Bgs.LineN21.tau_lt, den_tau_pos). Proves BGS-TRACE-322 a fortiori; does not use the N16 vector-chain code (defects F21-1/F21-3). Independent 2026-12-27 review: Two-sided projection conversion algebra and archived 1350 coded/1560 jobs scalar bounds; no fresh raw Arb chain. Fresh audit supplement: Fresh representative two-sided conversion and single windows; second-order projection term retained, archive chain coverage not fully replayed. Historical CA-fp not changed into all-Arb or Lean.",
+      "ledger_status": "PROVED [P] + [CA-fp] + LEAN ARITHMETIC (Bgs.LineN21) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN21/REPORT.md; N21 READY AFTER FIXES F1-F9, APPLIED IN REPORT_N21_v2) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN22/REPORT.md; FINAL PASS ON THEOREM_DRAFT_v5: GO AFTER EDITS E1-E12; E1-E8 APPLIED IN THE REPO COPY, E9-E12 APPLIED IN THE REGISTRY); PARTIAL FRESH PROOF REVIEW; FRESH TARGETED CERTIFICATE SUPPLEMENT (2026-12-27); FRESH COMPLETE SCOPED CERTIFICATE ON REGENERATED ADMISSIBLE WITNESSES",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] (N21 v2 section 2, verified line by line by referee lineN21) + [CA-fp] window numerics (conv_c.py, f_postC.py v2; IEEE standard model + libm <= 1 ulp), conditional on the certified inputs of N21 v2 section 7 (N8 n_cert constants, N13 V1-V3b, Line F F2, N6 symmetry), taken as certified as for BGS-TRACE-307. tau = dPi ||psi_T|| ||Phi_T|| < 6.1374e-4 (Lean Bgs.LineN21.tau_lt, den_tau_pos). Proves BGS-TRACE-322 a fortiori; does not use the N16 vector-chain code (defects F21-1/F21-3). Independent 2026-12-27 review: Two-sided projection conversion algebra and archived 1350 coded/1560 jobs scalar bounds; no fresh raw Arb chain. Fresh audit supplement: Fresh representative two-sided conversion and single windows; second-order projection term retained, archive chain coverage not fully replayed. Historical CA-fp not changed into all-Arb or Lean. Full fresh two-sided true-functional conversion, projection errors and second-order term; all 1560 original + 2100 generated jobs with equivalent verified coordinate witnesses. Low <2.2102e-6 and mid <2.712658e-6, under standing precise CA-fp and operator premises, not original stored-coordinate H2.",
       "spof": "single_verifier_implementation_only",
-      "spof_detail": "Fresh representative two-sided conversion and single windows; second-order projection term retained, archive chain coverage not fully replayed. Historical CA-fp not changed into all-Arb or Lean.",
+      "spof_detail": "Full fresh two-sided true-functional conversion, projection errors and second-order term; all 1560 original + 2100 generated jobs with equivalent verified coordinate witnesses. Low <2.2102e-6 and mid <2.712658e-6, under standing precise CA-fp and operator premises, not original stored-coordinate H2.",
       "other_weaknesses": [],
       "risk_reassessment": "PENDING_INDEPENDENT_PROOF_REVIEW"
     },
