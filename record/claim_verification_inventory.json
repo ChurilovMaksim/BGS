@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "2177deed763b65e20f199bb7f43e8737768d1d5c",
+  "source_blob_sha": "2f6a80831865dbf6896664ae7f771369ed0cc073",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -70266,6 +70266,206 @@
         "evidence": 9,
         "verifiers": 1,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1893",
+      "title": "Ordered Kraus-wire cancellation with causal and factorized noncausal masks",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "General dimension-free coherent ordered instrument-wire contraction, arbitrary exact interlaced equality patterns, causal bounded interactions and noncausal Hilbert-factorized masks. Actual native exponential signed cancellation on repeated offset histories with strict-middle transition excess; sharp pair-only and noncausal abstract negative controls. No arbitrary all-distinct dense cancellation, no full spectral law. Exact literal fixed-N peripheral exclusion for paired same-offset transfer gives exponential decay as repeated word length tends to infinity at fixed N only, with no uniform Heisenberg-time gap.",
+      "evidence": [
+        "evidence/research/hilbert_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_causal_weighted_kraus_wire_contraction.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/root/causal_wire_replay.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_factorized_noncausal_kraus_masks.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/carry/replay_stdout.json",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/carry/lean_stdout.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/carry/native_equal_offset_pair_peripheral_exclusion.final.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_equal_offset_pair_peripheral_exclusion.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_ordered_kraus_wire_dense_repetition_cancellation.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/carry/pair_lean_stdout.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_ordered_kraus_wire_dense_repetition.py",
+        "computations/verification/check_causal_weighted_kraus_wire_contraction.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OrderedKrausWireFinite.lean",
+        "formalization/Bgs/NativePairPeripheralFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1894",
+      "title": "Actual bare-action low-mode annihilation and fractional charge instability",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual frozen physical W6 corrections plus exact low bare principal Fourier compression; arithmetic annihilation at physical integer dimensions and exponentially large fractional-charge spikes, including conditioned dense residual. Quantitative obstruction to broad analytic interpolation; no physical noninteger finite quantization or improved pin bound. Exact smooth principal-phase signed response on dense fixed-alignment complement, Fejer bins with subexponential additive error and exponentially fine resolution; no all-reroot Wiener transfer.",
+      "evidence": [
+        "evidence/research/hilbert_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/coherent/final_verification_receipt.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_bare_action_and_dense_signed_resolution.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_bare_action_resolution.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBareActionResolutionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1895",
+      "title": "Low-entropy exact Choi witnesses at native holonomy and quantitative log rate",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Native auxiliary exact unitary Choi families realize arbitrarily low entropy nonpair ergodic joins with qualitative holonomy and full product marginals. Quantitative logarithmic-rate exact unitary witness with positive nonpair mass and entropy below canonical (paired mass explicitly allowed). No full diffuse exact-plus-log witness, no conclusion about unmarked native spectral law.",
+      "evidence": [
+        "evidence/research/hilbert_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_arbitrarily_low_entropy_exact_Choi_nonpair_obstruction.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_exact_unitary_logarithmic_positive_nonpair_entropy.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/holonomy/verified_receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_low_entropy_Choi.py",
+        "computations/verification/verify_native_exact_unitary_logarithmic_hybrid.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLowEntropyChoiFinite.lean",
+        "formalization/Bgs/NativeExactUnitaryPositiveNonpairFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1896",
+      "title": "Actual one-state annular determinant and common-Clark-phase readout",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Unconditional native log-clock coordinate smoothing and dimension-free Steinhaus/Gaussian Lindeberg comparison, one-state Laplace and signed complex annular readout, concentration and quantitative full common-phase annealed step-Laplace replacement retaining true base counts. No local UI needed for this readout, no evaluation of the actual unweighted/Haar limiting Laplace law.",
+      "evidence": [
+        "evidence/research/hilbert_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/spectral/source_scope_receipt.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/spectral/replay.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/holonomy/audit_native_annular_clark_probe.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/holonomy/verified_receipt.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_native_annular_clark_probe.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_annular_clark_probe.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAnnularProbeKernel.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1897",
+      "title": "Actual all-clock equal-sum W6 block cancellation and charged finite-abelian networks",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Unconditional raw signed deletion N^{-2r} sum over actual independently clocked marked two-slot equal-sum or affine-offset star graph is O(N^{2-r}), r≥3, via exact Fourier and toral gcd isolation. Genuine high-N joint Haar of full W6 sector phases conditioned on equal sum and specified distinct-root scope; general finite-abelian paired incidence graph two-basis bounds. No full unmarked factorial trace sum, raw cross-slot distinctness, or canonical pair result. Extended raw normalized clock deletion to general nonzero-column integer networks with two disjoint unimodular bases and floor(s/2)<2r, including sparse paired Kirchhoff graphs; actual affine offsets.",
+      "evidence": [
+        "evidence/research/hilbert_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_actual_equal_sum_all_clock_graph_cancellation.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_charged_finite_abelian_network_haar.md",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/root/charged_network_replay.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/general/replay.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/fourth-wave/general/lean-replay.txt",
+        "evidence/research/hilbert_fourth_wave_20261228/originals/audits/audit_actual_raw_clock_network_gcd_cancellation.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_actual_equal_sum_graph.py",
+        "computations/verification/check_charged_finite_abelian_network_haar.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ActualEqualSumGraphFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 2,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",

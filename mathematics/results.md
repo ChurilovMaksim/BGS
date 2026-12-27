@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December fourth wave: general ordered coherent instrument-wire cancellation, exact native fractional-charge interference, actual Choi entropy witnesses, unconditional one-port annular/Clark readout and actual signed arithmetic equal-sum graph deletion. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December third wave: native shadow/phase and transport constraints, Gibbs recurrence and canonical equal-sum relative entropy rigidity with exact dimensions. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1149,7 +1152,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1807 registered claims: 1736 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1812 registered claims: 1741 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1316,7 +1319,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1697 claims)
+### TRACE family (1702 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3017,5 +3020,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1890` | **PROVED** | Exact native short-match profile, flux escape and protected first harmonic |
 | `BGS-TRACE-1891` | **PROVED** | Sharp conditional native valuation-digit matching cost and crowded-source evacuation |
 | `BGS-TRACE-1892` | **PROVED** | Weighted local Gibbs shadow packing for every normalized mixing Hölder potential |
+| `BGS-TRACE-1893` | **PROVED** | Ordered Kraus-wire cancellation with causal and factorized noncausal masks |
+| `BGS-TRACE-1894` | **PROVED** | Actual bare-action low-mode annihilation and fractional charge instability |
+| `BGS-TRACE-1895` | **PROVED** | Low-entropy exact Choi witnesses at native holonomy and quantitative log rate |
+| `BGS-TRACE-1896` | **PROVED** | Actual one-state annular determinant and common-Clark-phase readout |
+| `BGS-TRACE-1897` | **PROVED** | Actual all-clock equal-sum W6 block cancellation and charged finite-abelian networks |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
