@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1841](fixed-map/native-static-exterior-occupancy-trace-norm.md) Actual native static-exterior radial resolvent and Gram trace-norm transfer and equivalent Palm occupancy test; [TRACE-1842](fixed-map/static-stationary-one-body-incidence.md) Actual stationary partial-match incidence and centered stationary nuclear distance for all carriers; [TRACE-1843](fixed-map/sparse-eigenweights-ui-minimax.md) Sparse spectral-amplitude minimax UI and conditional positive recentered single-ray transfer, with explicit parity endpoint holonomy; [TRACE-1844](fixed-map/sub-heisenberg-overcrowding-and-regularized-logdet.md) Deterministic logarithmic overcrowding bound from disjoint pre-Heisenberg prefix and native positive regularized logarithmic determinant; [TRACE-1845](fixed-map/recentered-endpoint-subgaussian-prefix-transfer.md) Actual fixed-ray exponential diagonal tail and weak pre-Heisenberg harmonic-prefix criterion for positive marked transfer; [TRACE-1846](fixed-map/subheisenberg_prefix_radial_energy_equivalence.md) Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant; [TRACE-1847](fixed-map/cauchy_schur_exact_radial_extremizers.md) Sharp all-radius Abel extremizers by a Cauchy determinant and Schwarz prefixes; [TRACE-1848](fixed-map/literal-finite-prefix-and-sharp-comparator-defect.md) Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction. All within their stated scopes.
+
+
 [TRACE-1836](fixed-map/hard-monitor-unit-edge-colored-sharp-rank.md) Sharp unit-circle shifted singular count without logarithmic prefactor loss by coloring native histories; [TRACE-1837](fixed-map/hard-monitor-uniform-jordan-clock-robin-crossover.md) Phase-uniform interior Jordan-clock count and oscillatory, critical and evanescent Robin crossover; [TRACE-1838](fixed-map/hard-monitor-two-sided-clock-exterior-floor.md) Full compact annular Jordan clock and exterior resolvent-floor counting transition; [TRACE-1839](fixed-map/hard-monitor-numerical-range-scalar-compressions.md) Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions; [TRACE-1840](fixed-map/hard-monitor-exact-matricial-ball-universality.md) Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression. All within their stated scopes.
 
 
@@ -1122,7 +1125,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1758 registered claims: 1685 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1766 registered claims: 1693 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1289,7 +1292,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1648 claims)
+### TRACE family (1656 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2941,5 +2944,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1838` | **PROVED** | Full compact annular Jordan clock and exterior resolvent-floor counting transition |
 | `BGS-TRACE-1839` | **PROVED** | Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions |
 | `BGS-TRACE-1840` | **PROVED** | Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression |
+| `BGS-TRACE-1841` | **PROVED** | Actual native static-exterior radial resolvent and Gram trace-norm transfer and equivalent Palm occupancy test |
+| `BGS-TRACE-1842` | **PROVED** | Actual stationary partial-match incidence and centered stationary nuclear distance for all carriers |
+| `BGS-TRACE-1843` | **PROVED** | Sparse spectral-amplitude minimax UI and conditional positive recentered single-ray transfer, with explicit parity endpoint holonomy |
+| `BGS-TRACE-1844` | **PROVED** | Deterministic logarithmic overcrowding bound from disjoint pre-Heisenberg prefix and native positive regularized logarithmic determinant |
+| `BGS-TRACE-1845` | **PROVED** | Actual fixed-ray exponential diagonal tail and weak pre-Heisenberg harmonic-prefix criterion for positive marked transfer |
+| `BGS-TRACE-1846` | **PROVED** | Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant |
+| `BGS-TRACE-1847` | **PROVED** | Sharp all-radius Abel extremizers by a Cauchy determinant and Schwarz prefixes |
+| `BGS-TRACE-1848` | **PROVED** | Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

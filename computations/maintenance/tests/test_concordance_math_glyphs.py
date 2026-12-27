@@ -11,6 +11,9 @@ class ConcordanceMathGlyphs(unittest.TestCase):
     def test_exact_finite_rank_subscript(self):
         self.assertEqual(tex("K₀"), r"K\ensuremath{{}_0}")
 
+    def test_positive_part_superscript(self):
+        self.assertEqual(tex("log₂⁺"), r"log\ensuremath{{}_2}\ensuremath{{}^{+}}")
+
     def test_expansion_rate_and_order_bounds_remain_distinct(self):
         self.assertEqual(tex("λΛθΘ"),
                          r"\ensuremath{\lambda}\ensuremath{\Lambda}"

@@ -1,0 +1,68 @@
+{
+  "checked_commit": "00acdd5cb139dd4e8f6e4030702c4bfa9c15c61c",
+  "checked_tree": "281f33bf30a1f2d0e9118f806271ddd0ae6371c9",
+  "engine": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Compiles the four exact canonical Std-only modules independently, ensures #print axioms for every declared theorem and no sorryAx; not a full Lake project build.",
+  "modules": [
+    {
+      "module": "ActualEndpointPrefixGuard",
+      "canonical_sha256": "fc3da8f58a989e49a617afd647b58675510c403b43923930f3bcff35671a528c",
+      "theorems": [
+        "weighted_pair",
+        "weighted_count",
+        "finite_transport_24",
+        "finite_transport_25",
+        "square_bounds",
+        "literal_prefix_inequalities"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "7252f613172655630396e4ad274d84be47a252510e764edc1faeab9f9f30b176",
+      "checked": true
+    },
+    {
+      "module": "NativeHolonomyParityGuard",
+      "canonical_sha256": "1f4f72923e570d4bb76044ae1d4a1164f0814b135aca55c00042962d49fc7510",
+      "theorems": [
+        "lag_one",
+        "lag_two",
+        "even_variance",
+        "odd_variance",
+        "perturbation_budget"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "3b5fb1371aab57e90a936402717ba77bf1c2755ef480676564f89ead7bbe5061",
+      "checked": true
+    },
+    {
+      "module": "PrefixAbelEnergyFinite",
+      "canonical_sha256": "a78ae46dfee5f6e63146d931110f64b83d747ce5a5013840e436084115c0cc57",
+      "theorems": [
+        "fejerFloor",
+        "mainClockWeight",
+        "triangleWindow",
+        "detRankOneTwo",
+        "equalMassDivides"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "f379f0cf5bcd39d6fb87472fd07df9263df620bcb9e34fc59de42d9cb8b613da",
+      "checked": true
+    },
+    {
+      "module": "StaticExteriorOccupancyGuard",
+      "canonical_sha256": "8b3360a88ba0fe830be2532a1f7d4a165a27a51c2c2663c03d3ebda78b748a55",
+      "theorems": [
+        "carrier_incidence",
+        "heavy_cell",
+        "centered_surplus",
+        "cell_squares",
+        "small_cells",
+        "dyadic_budget"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "e2194083fb92ded282f9e432bb44b618b07c244fd0610b03275d2c551738134f",
+      "checked": true
+    }
+  ],
+  "passed_modules": 4,
+  "total_theorems": 22
+}
