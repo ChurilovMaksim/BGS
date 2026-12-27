@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "a1b064f90ce3f94af06d691eaa6d999c525295a0b7f2c5dea21db4cb1abfdd55",
+  "registry_sha256": "22a48e87dbb7e853476f6ddb294b3c8f75f027c558dff86fa662f185dda5c483",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -24671,19 +24671,23 @@
       "dependencies": [
         "BGS-TRACE-542",
         "BGS-TRACE-548",
-        "BGS-TRACE-549"
+        "BGS-TRACE-549",
+        "BGS-TRACE-546"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-polylog-fgr/README.md"
+        "evidence/executions/20261211/native-polylog-fgr/README.md",
+        "record/audits/legacy_batch32_20261227/trace550556.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace550556_replay_cover.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_weyl_wrapped_strip_polylog_escape.py"
+        "computations/verification/replay_weyl_wrapped_strip_polylog_escape.py",
+        "computations/verification/replay_legacy_trace550556_replay_cover.py"
       ],
       "formalization": [
         "formalization/Bgs/HyperbolicWeylWrappedStripGuard.lean"
       ],
-      "registered_boundary": "A single fourth trace moment for each genuine clock-dependent compatible ensemble, with weak inverse-dimension physical kicks, not the fixed literal pinned problem. Logarithmic powers are sufficient, not claimed sharp.",
+      "registered_boundary": "A single fourth trace moment for each genuine clock-dependent compatible ensemble, with weak inverse-dimension physical kicks, not the fixed literal pinned problem. Logarithmic powers are sufficient, not claimed sharp. Independent 2026-12-27 review: Wrapped irrational-strip modular covering; compatible fourth mixing scoped, direct finite routing TRACE546.",
       "closure_condition": null
     },
     {
@@ -24709,16 +24713,19 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-forbidden-itineraries/README.md"
+        "evidence/executions/20261211/native-forbidden-itineraries/README.md",
+        "record/audits/legacy_batch32_20261227/trace550556.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace550556_replay.txt"
       ],
       "verifiers": [
         "computations/verification/physical_native_sharp_itinerary_replay.py",
-        "computations/verification/physical_native_sharp_itinerary_numeric.py"
+        "computations/verification/physical_native_sharp_itinerary_numeric.py",
+        "computations/verification/replay_legacy_trace550556_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeSharpItineraryGuard.lean"
       ],
-      "registered_boundary": "Original fixed physical map and original seven-cut map on pinned Heisenberg clocks. Coherent addition within each sharp-reading count sector, not absolute fine paths or the remaining coherent sum.",
+      "registered_boundary": "Original fixed physical map and original seven-cut map on pinned Heisenberg clocks. Coherent addition within each sharp-reading count sector, not absolute fine paths or the remaining coherent sum. Independent 2026-12-27 review: Superexponential deletion of forbidden sharp itineraries; direct plane-comb flatness input.",
       "closure_condition": null
     },
     {
@@ -24742,13 +24749,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-forbidden-itineraries/README.md"
+        "evidence/executions/20261211/native-forbidden-itineraries/README.md",
+        "record/audits/legacy_batch32_20261227/trace550556.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace550556_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/physical_native_sharp_itinerary_replay.py"
+        "computations/verification/physical_native_sharp_itinerary_replay.py",
+        "computations/verification/replay_legacy_trace550556_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Original unmodified U and fixed smooth partition of unity; overlaps and cyclic trace included on stated horizons. Does not extend that stronger conclusion to sharp readings or to the cut-map Egorov series.",
+      "registered_boundary": "Original unmodified U and fixed smooth partition of unity; overlaps and cyclic trace included on stated horizons. Does not extend that stronger conclusion to sharp readings or to the cut-map Egorov series. Independent 2026-12-27 review: All-order smooth native forbidden-read removal, bounded marks as stated.",
       "closure_condition": null
     },
     {
@@ -24773,15 +24783,18 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-symbolic-entropy/README.md"
+        "evidence/executions/20261211/native-symbolic-entropy/README.md",
+        "record/audits/legacy_batch32_20261227/trace550556.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace550556_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_entropy_position_codes.py"
+        "computations/verification/replay_native_entropy_position_codes.py",
+        "computations/verification/replay_legacy_trace550556_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativePositionEntropyGuard.lean"
       ],
-      "registered_boundary": "Original literal fixed coupling, time-dependent near-seven soft partitions for a fixed block, exact signed surviving words at polynomial horizons. Upper complexity log lambda plus any slack, not old identical sharp cuts, weight formula or interference cancellation.",
+      "registered_boundary": "Original literal fixed coupling, time-dependent near-seven soft partitions for a fixed block, exact signed surviving words at polynomial horizons. Upper complexity log lambda plus any slack, not old identical sharp cuts, weight formula or interference cancellation. Independent 2026-12-27 review: Entropy-scale coherent position itinerary complexity, not full retained signed value.",
       "closure_condition": null
     },
     {
@@ -24805,17 +24818,20 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-offset-grading/README.md"
+        "evidence/executions/20261211/native-offset-grading/README.md",
+        "record/audits/legacy_batch32_20261227/trace550556.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace550556_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_offset_leading_rows.py",
         "computations/verification/certify_offset_graded_singulars.py",
-        "computations/verification/replay_native_offset_kernel.py"
+        "computations/verification/replay_native_offset_kernel.py",
+        "computations/verification/replay_legacy_trace550556_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeOffsetGrading.lean"
       ],
-      "registered_boundary": "Original one-step fixed offset after the dimension limit. Eleven effective positive singular channels at literal tau; classical nearby parameter grades and generic infinite rank, not uniform finite quantum scaling or a Heisenberg spectral law.",
+      "registered_boundary": "Original one-step fixed offset after the dimension limit. Eleven effective positive singular channels at literal tau; classical nearby parameter grades and generic infinite rank, not uniform finite quantum scaling or a Heisenberg spectral law. Independent 2026-12-27 review: Graded singular hierarchy and literal nonzero offset channels, finite rates.",
       "closure_condition": null
     },
     {
@@ -24841,13 +24857,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-offset-grading/README.md"
+        "evidence/executions/20261211/native-offset-grading/README.md",
+        "record/audits/legacy_batch32_20261227/trace550556.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace550556_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_rough_mask_cusp.py"
+        "computations/verification/replay_native_rough_mask_cusp.py",
+        "computations/verification/replay_legacy_trace550556_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "All rough masks in the one-step fixed-offset marked transition law. Dispersion of the weighted marked gaps, not unweighted eigenphase statistics or exact optimality of one translated binary mask at nonzero parameter.",
+      "registered_boundary": "All rough masks in the one-step fixed-offset marked transition law. Dispersion of the weighted marked gaps, not unweighted eigenphase statistics or exact optimality of one translated binary mask at nonzero parameter. Independent 2026-12-27 review: Native marked-gap optimum and small-coupling cusp, not unmarked gap law.",
       "closure_condition": null
     },
     {
@@ -24873,16 +24892,19 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-gabor-shadow/README.md"
+        "evidence/executions/20261211/native-gabor-shadow/README.md",
+        "record/audits/legacy_batch32_20261227/trace550556.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace550556_replay.txt"
       ],
       "verifiers": [
         "computations/verification/physical_native_gabor_shadow_exact.py",
-        "computations/verification/physical_native_gabor_shadow_numeric.py"
+        "computations/verification/physical_native_gabor_shadow_numeric.py",
+        "computations/verification/replay_legacy_trace550556_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeGaborShadowGuard.lean"
       ],
-      "registered_boundary": "Original literal fixed coupling, pinned trace at m comparable to N. Positive rank-one frame, polynomially accurate coherent tail deletion, per-true-orbit absolute variation envelope and aggregate old packet check. Existing signed double-repeat suppression is prior. No equality to individual semiclassical weights or full primitive interference.",
+      "registered_boundary": "Original literal fixed coupling, pinned trace at m comparable to N. Positive rank-one frame, polynomially accurate coherent tail deletion, per-true-orbit absolute variation envelope and aggregate old packet check. Existing signed double-repeat suppression is prior. No equality to individual semiclassical weights or full primitive interference. Independent 2026-12-27 review: Original periodic Gabor shadows; absolute fine-path variation only repetition>=3, completed double signed bound separate; explicit primitive shadow sources.",
       "closure_condition": null
     },
     {
@@ -24908,16 +24930,19 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-four-sheet/README.md"
+        "evidence/executions/20261211/native-four-sheet/README.md",
+        "record/audits/legacy_batch32_20261227/trace557563.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace557563_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_four_sheet_coordinate_exact.py",
-        "computations/verification/replay_true_coordinate_field.py"
+        "computations/verification/replay_true_coordinate_field.py",
+        "computations/verification/replay_legacy_trace557563_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFourSheetLaw.lean"
       ],
-      "registered_boundary": "Actual fixed literal coupling, random coordinate cell conditional on macroscopic position, not random eigenphases. One-step coordinate intensities and signed local field only.",
+      "registered_boundary": "Actual fixed literal coupling, random coordinate cell conditional on macroscopic position, not random eigenphases. One-step coordinate intensities and signed local field only. Independent 2026-12-27 review: Conditional four-phase coordinate law, unmodified one-step, exact deck character checks.",
       "closure_condition": null
     },
     {
@@ -24941,13 +24966,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-four-sheet/README.md"
+        "evidence/executions/20261211/native-four-sheet/README.md",
+        "record/audits/legacy_batch32_20261227/trace557563.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace557563_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_four_sheet_coordinate_exact.py"
+        "computations/verification/replay_four_sheet_coordinate_exact.py",
+        "computations/verification/replay_legacy_trace557563_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "A criterion for the stated analytic shifted-action charts and rational quadratic base phases, not arbitrary quantizers or local Floquet spectra.",
+      "registered_boundary": "A criterion for the stated analytic shifted-action charts and rational quadratic base phases, not arbitrary quantizers or local Floquet spectra. Independent 2026-12-27 review: Cyclotomic finite-deck coordinate equidistribution criterion.",
       "closure_condition": null
     },
     {
@@ -24973,13 +25001,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-four-sheet/README.md"
+        "evidence/executions/20261211/native-four-sheet/README.md",
+        "record/audits/legacy_batch32_20261227/trace557563.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace557563_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_true_coordinate_field.py"
+        "computations/verification/replay_true_coordinate_field.py",
+        "computations/verification/replay_legacy_trace557563_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Fixed native offset block and its classical compact limit. Positive escaped Hilbert–Schmidt mass and finite Schatten scales, not the unweighted Floquet form factor.",
+      "registered_boundary": "Fixed native offset block and its classical compact limit. Positive escaped Hilbert–Schmidt mass and finite Schatten scales, not the unweighted Floquet form factor. Independent 2026-12-27 review: One-step Schatten/entropy bifurcation full Planck rank; not microscopic spectrum.",
       "closure_condition": null
     },
     {
@@ -25004,13 +25035,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-four-sheet/README.md"
+        "evidence/executions/20261211/native-four-sheet/README.md",
+        "record/audits/legacy_batch32_20261227/trace557563.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace557563_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_literal_sheet_scales.py"
+        "computations/verification/replay_literal_sheet_scales.py",
+        "computations/verification/replay_legacy_trace557563_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Separately varying physical couplings and the stated residue grids. Giant finite-grid checks evaluate classical HJ phases, not giant dense quantum matrices; not the literal fixed-coupling spectrum.",
+      "registered_boundary": "Separately varying physical couplings and the stated residue grids. Giant finite-grid checks evaluate classical HJ phases, not giant dense quantum matrices; not the literal fixed-coupling spectrum. Independent 2026-12-27 review: Two-scale changing-coupling intensity crossover only.",
       "closure_condition": null
     },
     {
@@ -25036,13 +25070,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-four-sheet/README.md"
+        "evidence/executions/20261211/native-four-sheet/README.md",
+        "record/audits/legacy_batch32_20261227/trace557563.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace557563_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_diagonal_quartic_sheet_split.py"
+        "computations/verification/replay_diagonal_quartic_sheet_split.py",
+        "computations/verification/replay_legacy_trace557563_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Actual diagonal/transpose coordinate observables and independent oriented phase fields conditioned on macroscopic base variables. Signed fourth-power split, not eigenphase spacing or matrix Haar.",
+      "registered_boundary": "Actual diagonal/transpose coordinate observables and independent oriented phase fields conditioned on macroscopic base variables. Signed fourth-power split, not eigenphase spacing or matrix Haar. Independent 2026-12-27 review: Diagonal sheet laws and distinct transposed phases, exact HJ coefficients.",
       "closure_condition": null
     },
     {
@@ -25067,13 +25104,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-dihedral-corrections/README.md"
+        "evidence/executions/20261211/native-dihedral-corrections/README.md",
+        "record/audits/legacy_batch32_20261227/trace557563.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace557563_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_dihedral_matrix_controls.py"
+        "computations/verification/replay_native_dihedral_matrix_controls.py",
+        "computations/verification/replay_legacy_trace557563_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Finitely many independently sampled position labels and both orientations, with a specific loop law. Native coordinate field, not spectral universality or control of a growing Heisenberg family.",
+      "registered_boundary": "Finitely many independently sampled position labels and both orientations, with a specific loop law. Native coordinate field, not spectral universality or control of a growing Heisenberg family. Independent 2026-12-27 review: Joint directed coordinate-array law of native matrix, not Floquet eigenphases.",
       "closure_condition": null
     },
     {
@@ -25100,13 +25140,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-dihedral-corrections/README.md"
+        "evidence/executions/20261211/native-dihedral-corrections/README.md",
+        "record/audits/legacy_batch32_20261227/trace557563.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace557563_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_dihedral_matrix_controls.py"
+        "computations/verification/replay_native_dihedral_matrix_controls.py",
+        "computations/verification/replay_legacy_trace557563_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Original one-step unnormalized determinant in the forward and reversed coordinate matrices, with a stated independent site-probe law. Does not extend to multistep renewal or Floquet eigenphases.",
+      "registered_boundary": "Only the independent sign sublemma (4) based on D4 coefficients and TRACE561 is used from the later source, not its determinant-dependent conclusion. Original one-step unnormalized determinant in the forward and reversed coordinate matrices, with a stated independent site-probe law. Does not extend to multistep renewal or Floquet eigenphases. Independent 2026-12-27 review: One-link oriented determinant; sign sublemma of 564 derived independently from D4 coefficients and 561, not from determinant; no claim-dependency cycle.",
       "closure_condition": null
     },
     {
@@ -25134,16 +25177,19 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-dihedral-corrections/README.md"
+        "evidence/executions/20261211/native-dihedral-corrections/README.md",
+        "record/audits/legacy_batch32_20261227/trace564570.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace564570_independent_guards.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_dihedral_resonance.py",
-        "computations/verification/replay_native_dihedral_matrix_controls.py"
+        "computations/verification/replay_native_dihedral_matrix_controls.py",
+        "computations/verification/replay_legacy_trace564570_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeDihedralResonance.lean"
       ],
-      "registered_boundary": "Original fixed map and complete distinct cyclic/reversed sector, at every m_N growing including Heisenberg. Finite-N resonance must be retained inside the powers. Non-dihedral term and full form factor remain open.",
+      "registered_boundary": "Original fixed map and complete distinct cyclic/reversed sector, at every m_N growing including Heisenberg. Finite-N resonance must be retained inside the powers. Non-dihedral term and full form factor remain open. Independent 2026-12-27 review: Finite-N actual signed oscillatory dihedral correction, not non-dihedral sum.",
       "closure_condition": null
     },
     {
@@ -25169,16 +25215,19 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-dihedral-corrections/README.md"
+        "evidence/executions/20261211/native-dihedral-corrections/README.md",
+        "record/audits/legacy_batch32_20261227/trace564570.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace564570_independent_guards.txt"
       ],
       "verifiers": [
         "computations/verification/replay_subleading_graded_eigenpair.py",
-        "computations/verification/replay_literal_graded_pencil.py"
+        "computations/verification/replay_literal_graded_pencil.py",
+        "computations/verification/replay_legacy_trace564570_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeSubleadingResonance.lean"
       ],
-      "registered_boundary": "Original literal tau and each growing clock. Exact leading finite resonance subtraction, then alternating and then positive corrections. The unknown non-dihedral term is not estimated.",
+      "registered_boundary": "Original literal tau and each growing clock. Exact leading finite resonance subtraction, then alternating and then positive corrections. The unknown non-dihedral term is not estimated. Independent 2026-12-27 review: Opposite-sign subleading real dihedral resonances; finite powers and scope.",
       "closure_condition": null
     },
     {
@@ -25203,13 +25252,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-optimal-mesh/README.md"
+        "evidence/executions/20261211/native-optimal-mesh/README.md",
+        "record/audits/legacy_batch32_20261227/trace564570.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace564570_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_weyl_mean_sandwich_near_mesh.py"
+        "computations/verification/replay_weyl_mean_sandwich_near_mesh.py",
+        "computations/verification/replay_legacy_trace564570_independent_guards.py"
       ],
       "formalization": [],
-      "registered_boundary": "Actual equivariant transfers with independently stated spectral gap or forced inverse. The insertion sandwich controls twist frequencies, not a single pinned boundary or an unconditional fixed-map local law.",
+      "registered_boundary": "Actual equivariant transfers with independently stated spectral gap or forced inverse. The insertion sandwich controls twist frequencies, not a single pinned boundary or an unconditional fixed-map local law. Independent 2026-12-27 review: Forced Schur nonnormal power estimate in compatible twist frequency sandwich.",
       "closure_condition": null
     },
     {
@@ -25235,13 +25287,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-optimal-mesh/README.md"
+        "evidence/executions/20261211/native-optimal-mesh/README.md",
+        "record/audits/legacy_batch32_20261227/trace564570.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace564570_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_weyl_mean_sandwich_near_mesh.py"
+        "computations/verification/replay_weyl_mean_sandwich_near_mesh.py",
+        "computations/verification/replay_legacy_trace564570_independent_guards.py"
       ],
       "formalization": [],
-      "registered_boundary": "The previously justified varying-kick balanced tensor regime and its delayed clocks. Uniform over the stated positive-width compatible windows, not the fixed-kick Heisenberg limit or a single pin.",
+      "registered_boundary": "The previously justified varying-kick balanced tensor regime and its delayed clocks. Uniform over the stated positive-width compatible windows, not the fixed-kick Heisenberg limit or a single pin. Independent 2026-12-27 review: Conditional auxiliary Sine2 at exponentially small compatible rectangles with stated delayed clocks.",
       "closure_condition": null
     },
     {
@@ -25268,15 +25323,18 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-optimal-mesh/README.md"
+        "evidence/executions/20261211/native-optimal-mesh/README.md",
+        "record/audits/legacy_batch32_20261227/trace564570.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace564570_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_weyl_mean_sandwich_near_mesh.py"
+        "computations/verification/replay_weyl_mean_sandwich_near_mesh.py",
+        "computations/verification/replay_legacy_trace564570_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/HyperbolicWeylMeanSandwichGuard.lean"
       ],
-      "registered_boundary": "True twisted transfer, relative L1 bandwidth cost, for each stated representation and kick/clock regime. Conditional fourth, auxiliary sine, and delayed literal conclusions are separate; an individual pin is not recovered.",
+      "registered_boundary": "True twisted transfer, relative L1 bandwidth cost, for each stated representation and kick/clock regime. Conditional fourth, auxiliary sine, and delayed literal conclusions are separate; an individual pin is not recovered. Independent 2026-12-27 review: Mean trace-norm sandwich for higher compatible laws near mesh, delayed clocks.",
       "closure_condition": null
     },
     {
@@ -25302,13 +25360,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-optimal-mesh/README.md"
+        "evidence/executions/20261211/native-optimal-mesh/README.md",
+        "record/audits/legacy_batch32_20261227/trace564570.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace564570_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_optimal_conditional_twist_mesh.py"
+        "computations/verification/replay_native_optimal_conditional_twist_mesh.py",
+        "computations/verification/replay_legacy_trace564570_independent_guards.py"
       ],
       "formalization": [],
-      "registered_boundary": "Fixed odd N exact projective Haar iff the window contains diverging cells across the grid. The growing-N delayed factorial and weak statements require their stated computable much larger scale. Neither is the pinned Heisenberg limit.",
+      "registered_boundary": "Fixed odd N exact projective Haar iff the window contains diverging cells across the grid. The growing-N delayed factorial and weak statements require their stated computable much larger scale. Neither is the pinned Heisenberg limit. Independent 2026-12-27 review: Sharp fixed-N Haar mesh threshold and sufficient growing-N delayed version.",
       "closure_condition": null
     },
     {
@@ -25334,15 +25395,18 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-optimal-mesh/README.md"
+        "evidence/executions/20261211/native-optimal-mesh/README.md",
+        "record/audits/legacy_batch32_20261227/trace564570.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace564570_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_literal_first_energy_near_mesh.py"
+        "computations/verification/replay_literal_first_energy_near_mesh.py",
+        "computations/verification/replay_legacy_trace564570_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFirstEnergyNearMeshGuard.lean"
       ],
-      "registered_boundary": "Original fixed physical coupling and genuine near-grid rectangular averaging; first raw trace energy tends to one at the stated scales. No fourth moment, full spectral law, or single pinned value follows.",
+      "registered_boundary": "Original fixed physical coupling and genuine near-grid rectangular averaging; first raw trace energy tends to one at the stated scales. No fourth moment, full spectral law, or single pinned value follows. Independent 2026-12-27 review: Literal first compatible adjoint contraction uses t not Nt; m>=N near-grid first energy, not pin.",
       "closure_condition": null
     },
     {
@@ -25367,15 +25431,18 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-optimal-mesh/README.md"
+        "evidence/executions/20261211/native-optimal-mesh/README.md",
+        "record/audits/legacy_batch32_20261227/trace571573.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace571573_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_recurrent_mesh_moment_obstructions.py"
+        "computations/verification/replay_native_recurrent_mesh_moment_obstructions.py",
+        "computations/verification/replay_legacy_trace571573_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeRecurrentMeshMomentGuard.lean"
       ],
-      "registered_boundary": "Arbitrarily late literal native recurrence clocks. Conditional moment lower bounds and a separate bounded-cell weak obstruction; no necessary superpolynomial scale for weak tests or obstruction at Heisenberg clocks is inferred.",
+      "registered_boundary": "Arbitrarily late literal native recurrence clocks. Conditional moment lower bounds and a separate bounded-cell weak obstruction; no necessary superpolynomial scale for weak tests or obstruction at Heisenberg clocks is inferred. Independent 2026-12-27 review: Recurrent pinned obstructions to uniform growing-dimensional mesh moments.",
       "closure_condition": null
     },
     {
@@ -25399,16 +25466,19 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-physical-reversal/README.md"
+        "evidence/executions/20261211/native-physical-reversal/README.md",
+        "record/audits/legacy_batch32_20261227/trace571573.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace571573_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_gabor_reverse_cubature.py",
-        "computations/verification/replay_gabor_absolute_numeric.py"
+        "computations/verification/replay_gabor_absolute_numeric.py",
+        "computations/verification/replay_legacy_trace571573_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeGaborAbsolute.lean"
       ],
-      "registered_boundary": "Original fixed physical Gabor frame and fixed stride on pinned Heisenberg bands. Lower and upper variation and almost-everywhere weighted internal phase cancellation; no full inter-orbit signed estimate or Sine2.",
+      "registered_boundary": "Original fixed physical Gabor frame and fixed stride on pinned Heisenberg bands. Lower and upper variation and almost-everywhere weighted internal phase cancellation; no full inter-orbit signed estimate or Sine2. Independent 2026-12-27 review: Exact positive absolute Gabor tube variation and within-orbit destructive interference.",
       "closure_condition": null
     },
     {
@@ -25434,16 +25504,19 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-physical-reversal/README.md"
+        "evidence/executions/20261211/native-physical-reversal/README.md",
+        "record/audits/legacy_batch32_20261227/trace571573.md",
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace571573_replay.txt"
       ],
       "verifiers": [
         "computations/verification/physical_native_reversal_coincidence_exact.py",
-        "computations/verification/physical_native_reversal_coincidence_numeric.py"
+        "computations/verification/physical_native_reversal_coincidence_numeric.py",
+        "computations/verification/replay_legacy_trace571573_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeReversalCoincidenceGuard.lean"
       ],
-      "registered_boundary": "At original fixed coupling and Heisenberg clocks, pairs matched under one fixed momentum reflection on at least 99 percent of dates with the stated tolerance. Exact complete Gabor absolute mass, not arbitrary reversors, coordinate-only reversal or generic remaining primitive pair interference.",
+      "registered_boundary": "At original fixed coupling and Heisenberg clocks, pairs matched under one fixed momentum reflection on at least 99 percent of dates with the stated tolerance. Exact complete Gabor absolute mass, not arbitrary reversors, coordinate-only reversal or generic remaining primitive pair interference. Independent 2026-12-27 review: Exponential absolute suppression of physically near-reversed Gabor pairs under prescribed scopes.",
       "closure_condition": null
     },
     {
@@ -25470,13 +25543,16 @@
         "EXT-PP-1990"
       ],
       "evidence": [
-        "evidence/executions/20261212/native-short-loop/README.md"
+        "evidence/executions/20261212/native-short-loop/README.md",
+        "record/audits/legacy_batch33_20261227/trace592598.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace592598_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_short_loop_overlap.py"
+        "computations/verification/replay_native_short_loop_overlap.py",
+        "computations/verification/replay_legacy_trace592598_independent_guards.py"
       ],
       "formalization": [],
-      "registered_boundary": "Original fixed coupling, a prescribed marked interleaved reconnection at Heisenberg clocks, with the three stated long arcs. Exact double/triple shadow equality when the two short strips track; the signed excess depends on the window. No unrestricted once-counting, net form factor or Sine2 law.",
+      "registered_boundary": "Original fixed coupling, a prescribed marked interleaved reconnection at Heisenberg clocks, with the three stated long arcs. Exact double/triple shadow equality when the two short strips track; the signed excess depends on the window. No unrestricted once-counting, net form factor or Sine2 law. Independent 2026-12-27 review: Shared primitive shadows and signed one-short-link kernel; marked schedules only.",
       "closure_condition": null
     },
     {
@@ -25503,13 +25579,16 @@
         "EXT-PP-1990"
       ],
       "evidence": [
-        "evidence/executions/20261212/native-two-short-links/README.md"
+        "evidence/executions/20261212/native-two-short-links/README.md",
+        "record/audits/legacy_batch33_20261227/trace592598.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace592598_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_gibbs_stopping_control.py"
+        "computations/verification/replay_native_gibbs_stopping_control.py",
+        "computations/verification/replay_legacy_trace592598_independent_guards.py"
       ],
       "formalization": [],
-      "registered_boundary": "Two independent area starting points of the stated pinched classical map, for all unequal integer lags, and equal lag outside the genuine close pass. No quantum or signed assertion.",
+      "registered_boundary": "Two independent area starting points of the stated pinched classical map, for all unequal integer lags, and equal lag outside the genuine close pass. No quantum or signed assertion. Independent 2026-12-27 review: Physical independent-point two-encounter bound, including unequal overlapping lags and strict stopping count.",
       "closure_condition": null
     },
     {
@@ -25545,13 +25624,16 @@
         "EXT-PP-1990"
       ],
       "evidence": [
-        "evidence/executions/20261212/native-two-short-links/README.md"
+        "evidence/executions/20261212/native-two-short-links/README.md",
+        "record/audits/legacy_batch33_20261227/trace592598.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace592598_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_cyclic_marked_blocks.py"
+        "computations/verification/replay_native_cyclic_marked_blocks.py",
+        "computations/verification/replay_legacy_trace592598_independent_guards.py"
       ],
       "formalization": [],
-      "registered_boundary": "Original fixed map and two short links with separated exterior gaps. Absolute O(N) per fixed lag pair and O(N log^2 N) over the logarithmic range at fixed microscopic width. For distinct orbits the equal-lag synchronous close pass is automatically absent; otherwise it is excluded. No signed form factor or Sine2 law.",
+      "registered_boundary": "Original fixed map and two short links with separated exterior gaps. Absolute O(N) per fixed lag pair and O(N log^2 N) over the logarithmic range at fixed microscopic width. For distinct orbits the equal-lag synchronous close pass is automatically absent; otherwise it is excluded. No signed form factor or Sine2 law. Independent 2026-12-27 review: Absolute Heisenberg bound per prescribed short-link schedule; relative Gibbs weights and nontrivial target exclusion.",
       "closure_condition": null
     },
     {
@@ -25576,13 +25658,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-mixed-lag-signed/README.md"
+        "evidence/executions/20261212/native-mixed-lag-signed/README.md",
+        "record/audits/legacy_batch33_20261227/trace592598.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace592598_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_mixed_lag_signed_kernel.py"
+        "computations/verification/replay_native_mixed_lag_signed_kernel.py",
+        "computations/verification/replay_legacy_trace592598_independent_guards.py"
       ],
       "formalization": [],
-      "registered_boundary": "Original fixed map and Heisenberg clocks, two macroscopic exterior gaps and unequal positive durations with the smaller below the stated logarithmic threshold. Actual marked signed Gaussian or Gaussian-annulus coefficient; the matching logarithmic-order bound sums over all descriptions, not distinct physical pairs or the full form factor.",
+      "registered_boundary": "Original fixed map and Heisenberg clocks, two macroscopic exterior gaps and unequal positive durations with the smaller below the stated logarithmic threshold. Actual marked signed Gaussian or Gaussian-annulus coefficient; the matching logarithmic-order bound sums over all descriptions, not distinct physical pairs or the full form factor. Independent 2026-12-27 review: Oriented mixed-lag coarea and signed kernel, not all unmarked schedules.",
       "closure_condition": null
     },
     {
@@ -25606,16 +25691,19 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-once-hard-cancellation/README.md"
+        "evidence/executions/20261212/native-once-hard-cancellation/README.md",
+        "record/audits/legacy_batch33_20261227/trace592598.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace592598_independent_guards.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_two_short_once_counting.py",
-        "computations/verification/replay_native_bare_deck_ribbon_control.py"
+        "computations/verification/replay_native_bare_deck_ribbon_control.py",
+        "computations/verification/replay_legacy_trace592598_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeShortLinkSectionGuard.lean"
       ],
-      "registered_boundary": "Original fixed map and Heisenberg clocks. In the stated oriented two-unequal-short-link annulus, after deleting an arbitrarily small polynomial absolute exceptional mass, each ordered primitive physical pair has a unique admissible description. The fixed weighted annulus and two separate unweighted inner patches have their stated signed orders, not the unrestricted trace sum. The Lean source is limited to rational sublemmas.",
+      "registered_boundary": "Original fixed map and Heisenberg clocks. In the stated oriented two-unequal-short-link annulus, after deleting an arbitrarily small polynomial absolute exceptional mass, each ordered primitive physical pair has a unique admissible description. The fixed weighted annulus and two separate unweighted inner patches have their stated signed orders, not the unrestricted trace sum. The Lean source is limited to rational sublemmas. Independent 2026-12-27 review: Unique clock section only for prescribed oriented double annuli.",
       "closure_condition": null
     },
     {
@@ -25639,16 +25727,19 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-once-hard-cancellation/README.md"
+        "evidence/executions/20261212/native-once-hard-cancellation/README.md",
+        "record/audits/legacy_batch33_20261227/trace592598.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace592598_independent_guards.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_two_short_once_counting.py",
-        "computations/verification/replay_native_bare_deck_ribbon_control.py"
+        "computations/verification/replay_native_bare_deck_ribbon_control.py",
+        "computations/verification/replay_legacy_trace592598_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeShortLinkSectionGuard.lean"
       ],
-      "registered_boundary": "Original fixed map, same annular section and compact Heisenberg band. The unweighted broader stable box of selected ordered pairs has signed real and complex sum o(N), with the stated power saving for stricter short lengths. The complement of the narrower positive patch has the opposite leading subtotal. No assertion for unselected sectors or Sine2. The Lean source is limited to rational sublemmas.",
+      "registered_boundary": "Original fixed map, same annular section and compact Heisenberg band. The unweighted broader stable box of selected ordered pairs has signed real and complex sum o(N), with the stated power saving for stricter short lengths. The complement of the narrower positive patch has the opposite leading subtotal. No assertion for unselected sectors or Sine2. The Lean source is limited to rational sublemmas. Independent 2026-12-27 review: Actual hard stable-box cancellation for selected short pairs with exact power widths.",
       "closure_condition": null
     },
     {
@@ -25673,15 +25764,18 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-interleaved-winding/README.md"
+        "evidence/executions/20261212/native-interleaved-winding/README.md",
+        "record/audits/legacy_batch33_20261227/trace592598.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace592598_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_interleaved_winding.py"
+        "computations/verification/replay_native_interleaved_winding.py",
+        "computations/verification/replay_legacy_trace592598_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeInterleavedWindingGuard.lean"
       ],
-      "registered_boundary": "Original fixed map and Heisenberg clocks, interleaved two swaps with two microscopic endpoint displacements and a longest final gap. Integer winding detects equality of specifically aligned roots, not all rotations. Without an annulus the off-diagonal positive mass has stated nearly sharp thresholds and power bounds; three gaps up to N^0.33 give o(N) absolute contribution in this pattern. No signed law or full form factor. Lean scope is the scalar-coordinate four-jump identity.",
+      "registered_boundary": "Original fixed map and Heisenberg clocks, interleaved two swaps with two microscopic endpoint displacements and a longest final gap. Integer winding detects equality of specifically aligned roots, not all rotations. Without an annulus the off-diagonal positive mass has stated nearly sharp thresholds and power bounds; three gaps up to N^0.33 give o(N) absolute contribution in this pattern. No signed law or full form factor. Lean scope is the scalar-coordinate four-jump identity. Independent 2026-12-27 review: Aligned-root winding criterion and separate finite nonaligned rotation warning, not unrestricted relinking.",
       "closure_condition": null
     },
     {
@@ -25728,19 +25822,23 @@
       "dependencies": [
         "BGS-TRACE-594",
         "BGS-TRACE-596",
-        "BGS-TRACE-597"
+        "BGS-TRACE-597",
+        "BGS-TRACE-112"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-intrinsic-cell/README.md"
+        "evidence/executions/20261212/native-intrinsic-cell/README.md",
+        "record/audits/legacy_batch33_20261227/trace599605.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace599605_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_four_switches_intrinsic_cell.py"
+        "computations/verification/replay_native_four_switches_intrinsic_cell.py",
+        "computations/verification/replay_legacy_trace599605_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeIntrinsicCellGuard.lean"
       ],
-      "registered_boundary": "Original fixed map and compact Heisenberg band, only the prescribed two interleaved swaps with all four gaps above the stated logarithmic threshold. Actual distinct ordered primitive pairs in the weight-one classical half-density cell contribute O(N^0.01) signed, despite positive absolute and half-cell subtotals of order m^5/N^2. The cell is not affine or unsectioned; no inference for unselected patterns, the full form factor or Sine2. Lean scope is finite contraction and normalization arithmetic.",
+      "registered_boundary": "Original fixed map and compact Heisenberg band, only the prescribed two interleaved swaps with all four gaps above the stated logarithmic threshold. Actual distinct ordered primitive pairs in the weight-one classical half-density cell contribute O(N^0.01) signed, despite positive absolute and half-cell subtotals of order m^5/N^2. The cell is not affine or unsectioned; no inference for unselected patterns, the full form factor or Sine2. Lean scope is finite contraction and normalization arithmetic. Independent 2026-12-27 review: Selected intrinsic action cell; independent pressure and relative mixing, not arbitrary complement.",
       "closure_condition": null
     },
     {
@@ -25764,14 +25862,17 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-dual-graph-intrinsic/README.md"
+        "evidence/executions/20261212/native-dual-graph-intrinsic/README.md",
+        "record/audits/legacy_batch33_20261227/trace599605.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace599605_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_intrinsic_two_graph.py",
-        "computations/verification/replay_native_intrinsic_lex.py"
+        "computations/verification/replay_native_intrinsic_lex.py",
+        "computations/verification/replay_legacy_trace599605_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "The chosen fixed half-density hard cell and ordered separated primitive pairs of TRACE-599, with the original pre-cell lexicographic timing convention. Opposite one-sided Gaussian jet derivatives give an O(N^-49/50) signed aggregate even through rotational ties. Positive half-cell and absolute leading terms are unchanged. No control of the unselected form factor, the affine cell, or Sine2.",
+      "registered_boundary": "The chosen fixed half-density hard cell and ordered separated primitive pairs of TRACE-599, with the original pre-cell lexicographic timing convention. Opposite one-sided Gaussian jet derivatives give an O(N^-49/50) signed aggregate even through rotational ties. Positive half-cell and absolute leading terms are unchanged. No control of the unselected form factor, the affine cell, or Sine2. Independent 2026-12-27 review: Mixed directional scalar jet and lexicographic addendum, including both small error factors.",
       "closure_condition": null
     },
     {
@@ -25796,13 +25897,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-many-transpositions/README.md"
+        "evidence/executions/20261212/native-many-transpositions/README.md",
+        "record/audits/legacy_batch33_20261227/trace599605.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace599605_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_many_transpositions.py"
+        "computations/verification/replay_native_many_transpositions.py",
+        "computations/verification/replay_legacy_trace599605_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Actual pinned odd-dimensional Heisenberg band, same fixed intrinsic hard cells, growing disjoint transposition count S with S^2 log N=O(N), common gap at least C S log N, least-midpoint orientation and one-cycle reordered target. Exact matching and packing constants and signed decay O(N^-49/50), with higher-order tail O(N^-74/25). No overlapping cuts, longer encounter cycles, affine window or full spectral law.",
+      "registered_boundary": "Actual pinned odd-dimensional Heisenberg band, same fixed intrinsic hard cells, growing disjoint transposition count S with S^2 log N=O(N), common gap at least C S log N, least-midpoint orientation and one-cycle reordered target. Exact matching and packing constants and signed decay O(N^-49/50), with higher-order tail O(N^-74/25). No overlapping cuts, longer encounter cycles, affine window or full spectral law. Independent 2026-12-27 review: Growing separated transposition count with gap and packing constraints.",
       "closure_condition": null
     },
     {
@@ -25827,13 +25931,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-eight-cut-winding/README.md"
+        "evidence/executions/20261212/native-eight-cut-winding/README.md",
+        "record/audits/legacy_batch33_20261227/trace599605.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace599605_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_eight_cut_winding.py"
+        "computations/verification/replay_native_eight_cut_winding.py",
+        "computations/verification/replay_legacy_trace599605_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Original fixed map, connected four-transposition eight-cut reconnection at Heisenberg clocks. Winding detects aligned equality, not alternate rotations. In the stated two-paired-lag families a one-date change moves the minimum forward translated-piece count from four to seven and the rooted absolute mass scale from N^-3 to N^-4 up to the tiny exponents. No signed trace or universality claim.",
+      "registered_boundary": "Original fixed map, connected four-transposition eight-cut reconnection at Heisenberg clocks. Winding detects aligned equality, not alternate rotations. In the stated two-paired-lag families a one-date change moves the minimum forward translated-piece count from four to seven and the rooted absolute mass scale from N^-3 to N^-4 up to the tiny exponents. No signed trace or universality claim. Independent 2026-12-27 review: Eight-cut classical winding and exact four-to-seven matching, no signed quantum bound.",
       "closure_condition": null
     },
     {
@@ -25859,13 +25966,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-critical-gaussian-turns/README.md"
+        "evidence/executions/20261212/native-critical-gaussian-turns/README.md",
+        "record/audits/legacy_batch33_20261227/trace599605.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace599605_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_critical_gaussian.py"
+        "computations/verification/replay_native_critical_gaussian.py",
+        "computations/verification/replay_legacy_trace599605_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Actual pinned odd-dimensional Heisenberg band, same fixed intrinsic chart, separated disjoint transpositions as in TRACE-601, all complete action turns and prescribed bin refinements. Critical exact Gaussian transport gives O(M^2 N^-1 log^4 N) signed variation and o(N) for physical radius o(1/log N). Endpoint only O(N); no partial turns, overlapping cuts, other cycles or full spectral law.",
+      "registered_boundary": "Actual pinned odd-dimensional Heisenberg band, same fixed intrinsic chart, separated disjoint transpositions as in TRACE-601, all complete action turns and prescribed bin refinements. Critical exact Gaussian transport gives O(M^2 N^-1 log^4 N) signed variation and o(N) for physical radius o(1/log N). Endpoint only O(N); no partial turns, overlapping cuts, other cycles or full spectral law. Independent 2026-12-27 review: Critical Gaussian jets for complete action turns, M=o(N/log²N); endpoint errors separate.",
       "closure_condition": null
     },
     {
@@ -25891,13 +26001,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-polygon-cycles/README.md"
+        "evidence/executions/20261212/native-polygon-cycles/README.md",
+        "record/audits/legacy_batch33_20261227/trace599605.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace599605_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_polygon_cycles.py"
+        "computations/verification/replay_native_polygon_cycles.py",
+        "computations/verification/replay_legacy_trace599605_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Actual pinned odd-dimensional Heisenberg band, selected separated natural polygon action cells, fixed-point-free arbitrary cycle profiles and single-cycle targets, growing cut count under the stated common gap. Signed topology magnitude sum O(log^6 N), longer cycles O(log^4 N), five or more cuts O(N^-1 log^12 N). Excludes overlap, unmatched windows, the normalized full trace and Sine2.",
+      "registered_boundary": "Actual pinned odd-dimensional Heisenberg band, selected separated natural polygon action cells, fixed-point-free arbitrary cycle profiles and single-cycle targets, growing cut count under the stated common gap. Signed topology magnitude sum O(log^6 N), longer cycles O(log^4 N), five or more cuts O(N^-1 log^12 N). Excludes overlap, unmatched windows, the normalized full trace and Sine2. Independent 2026-12-27 review: Natural versus flattened cell distinction; finite-resolution density only, selected separated cycles.",
       "closure_condition": null
     },
     {
@@ -25924,14 +26037,17 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-intrinsic-family/README.md"
+        "evidence/executions/20261212/native-intrinsic-family/README.md",
+        "record/audits/legacy_batch33_20261227/trace599605.md",
+        "evidence/executions/20261227/legacy_batch33/replay_legacy_trace599605_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_intrinsic_family_exact.py",
-        "computations/verification/replay_native_family_zero_trace.py"
+        "computations/verification/replay_native_family_zero_trace.py",
+        "computations/verification/replay_legacy_trace599605_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "The selected intrinsic chart, two Gaussian graphs, separated disjoint transpositions and critical complete-turn results are uniform for the explicit real midpoint finite Fourier radius-nine family with coefficient l1 norm at most two and fixed |tau|<=10^-28, including zero. The chart and physical coefficients are those of each member. No transfer of winding, symmetry or arithmetic witnesses, no arbitrary analytic map or full form factor.",
+      "registered_boundary": "The selected intrinsic chart, two Gaussian graphs, separated disjoint transpositions and critical complete-turn results are uniform for the explicit real midpoint finite Fourier radius-nine family with coefficient l1 norm at most two and fixed |tau|<=10^-28, including zero. The chart and physical coefficients are those of each member. No transfer of winding, symmetry or arithmetic witnesses, no arbitrary analytic map or full form factor. Independent 2026-12-27 review: Uniform stated bounded finite-frequency family, inherited quantum framework; not unconstrained perturbations.",
       "closure_condition": null
     },
     {
@@ -25952,17 +26068,21 @@
       "editorial_locator": null,
       "dependencies": [
         "BGS-TRACE-603",
-        "BGS-TRACE-604"
+        "BGS-TRACE-604",
+        "BGS-TRACE-600"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-distinguished-polygon-row/README.md"
+        "evidence/executions/20261212/native-distinguished-polygon-row/README.md",
+        "record/audits/legacy_batch34_20261227/trace606612.md",
+        "evidence/executions/20261227/legacy_batch34/replay_legacy_trace606612_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_distinguished_row.py"
+        "computations/verification/replay_native_distinguished_row.py",
+        "computations/verification/replay_legacy_trace606612_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Actual pinned odd-dimensional Heisenberg band, selected separated fixed-point-free relinking permutations with a one-cycle partner. One specially flattened classical row per encounter permits conditional complete-turn cancellation at all cycle sizes, with critical signed variation O(M^2 log^4 N/N) for M=o(N/log^2 N). No arbitrary partial turn, unflattened or unselected cells, overlapping cuts, or full spectral law.",
+      "registered_boundary": "Actual pinned odd-dimensional Heisenberg band, selected separated fixed-point-free relinking permutations with a one-cycle partner. One specially flattened classical row per encounter permits conditional complete-turn cancellation at all cycle sizes, with critical signed variation O(M^2 log^4 N/N) for M=o(N/log^2 N). No arbitrary partial turn, unflattened or unselected cells, overlapping cuts, or full spectral law. Independent 2026-12-27 review: Distinguished first row and full-turn cancellation, no repeated flattening.",
       "closure_condition": null
     },
     {
@@ -25988,13 +26108,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-triangle-stable-wall/README.md"
+        "evidence/executions/20261212/native-triangle-stable-wall/README.md",
+        "record/audits/legacy_batch34_20261227/trace606612.md",
+        "evidence/executions/20261227/legacy_batch34/replay_legacy_trace606612_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_triangle_movable_wall.py"
+        "computations/verification/replay_native_triangle_movable_wall.py",
+        "computations/verification/replay_legacy_trace606612_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Actual pinned odd-dimensional Heisenberg band, selected separated directed triangle in unflattened normalized coordinates, replacing action walls by the stated stable-label caps. The cap and two-terminal remainder have signed positive leading order N^2/M^2 for the explicit nonresonant range; adjacent complete continuation cancels at the stated stricter size. No arbitrary caps, other topologies, or full form factor.",
+      "registered_boundary": "Actual pinned odd-dimensional Heisenberg band, selected separated directed triangle in unflattened normalized coordinates, replacing action walls by the stated stable-label caps. The cap and two-terminal remainder have signed positive leading order N^2/M^2 for the explicit nonresonant range; adjacent complete continuation cancels at the stated stricter size. No arbitrary caps, other topologies, or full form factor. Independent 2026-12-27 review: Actual stable wall incomplete turn; no global sign transfer.",
       "closure_condition": null
     },
     {
@@ -26021,13 +26144,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-exponential-cap-completion/README.md"
+        "evidence/executions/20261212/native-exponential-cap-completion/README.md",
+        "record/audits/legacy_batch34_20261227/trace606612.md",
+        "evidence/executions/20261227/legacy_batch34/replay_legacy_trace606612_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_exponential_cap.py"
+        "computations/verification/replay_native_exponential_cap.py",
+        "computations/verification/replay_legacy_trace606612_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Actual pinned odd-dimensional Heisenberg band, growing even S of selected separated disjoint transpositions, stable cap and its literal adjacent full-turn completion. All 2^S signed cap/strip patterns have leading alternating size exp((3/8+o(1))S log N); direct completed sum is exponentially small. The entire true complement of the positive selected cap is negative at that leading order. No implication for the full O(N) trace scale or unselected individual signs.",
+      "registered_boundary": "Actual pinned odd-dimensional Heisenberg band, growing even S of selected separated disjoint transpositions, stable cap and its literal adjacent full-turn completion. All 2^S signed cap/strip patterns have leading alternating size exp((3/8+o(1))S log N); direct completed sum is exponentially small. The entire true complement of the positive selected cap is negative at that leading order. No implication for the full O(N) trace scale or unselected individual signs. Independent 2026-12-27 review: Selected enormous cap family and exponentially small completion, correct packing and strict boundaries.",
       "closure_condition": null
     },
     {
@@ -26053,13 +26179,16 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-general-relinking-winding/README.md"
+        "evidence/executions/20261212/native-general-relinking-winding/README.md",
+        "record/audits/legacy_batch34_20261227/trace606612.md",
+        "evidence/executions/20261227/legacy_batch34/replay_legacy_trace606612_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_general_relinking_winding.py"
+        "computations/verification/replay_native_general_relinking_winding.py",
+        "computations/verification/replay_legacy_trace606612_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Actual fixed map and connected forward relinking. Exact normalized integer winding quotient and abstract finite image index for zero circulation; a precise correction for winding cycles. Cross-color absolute primitive pair fraction 3/4+O(N^-2), outside all localized forward reconnections with zero parity circulation. Arbitrary short jumps can wind at valence of order sqrt N. No signed mass or unrestricted spectral law.",
+      "registered_boundary": "Actual fixed map and connected forward relinking. Exact normalized integer winding quotient and abstract finite image index for zero circulation; a precise correction for winding cycles. Cross-color absolute primitive pair fraction 3/4+O(N^-2), outside all localized forward reconnections with zero parity circulation. Arbitrary short jumps can wind at valence of order sqrt N. No signed mass or unrestricted spectral law. Independent 2026-12-27 review: Primitive winding quotient and companion positive-mass theorem; cross-color outside local forward relinkings.",
       "closure_condition": null
     },
     {
@@ -26085,14 +26214,17 @@
         "EXT-POPESCU-2023"
       ],
       "evidence": [
-        "evidence/executions/20261212/native-four-fibre-cross-color/README.md"
+        "evidence/executions/20261212/native-four-fibre-cross-color/README.md",
+        "record/audits/legacy_batch34_20261227/trace606612.md",
+        "evidence/executions/20261227/legacy_batch34/replay_legacy_trace606612_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_four_fibre_cross_color.py",
-        "computations/verification/replay_native_four_color_derivative_numeric.py"
+        "computations/verification/replay_native_four_color_derivative_numeric.py",
+        "computations/verification/replay_legacy_trace606612_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Exact original odd-sector cross-color identity through the four compatible half-character traces. Full-root finite nonvanishing at nonzero real algebraic coupling when I-S^m is invertible modulo the odd dimension and S^m is not -I. Certified opposite signs on the stated finite literal families; no lower bound for the primitive difference or an asymptotic spectral law.",
+      "registered_boundary": "Exact original odd-sector cross-color identity through the four compatible half-character traces. Full-root finite nonvanishing at nonzero real algebraic coupling when I-S^m is invertible modulo the odd dimension and S^m is not -I. Certified opposite signs on the stated finite literal families; no lower bound for the primitive difference or an asymptotic spectral law. Independent 2026-12-27 review: Finite full-root signed cross-color identity and arithmetic nonvanishing, no asymptotic primitive sign.",
       "closure_condition": null
     },
     {
@@ -26116,15 +26248,18 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-four-fibre-factorial-projection/README.md"
+        "evidence/executions/20261212/native-four-fibre-factorial-projection/README.md",
+        "record/audits/legacy_batch34_20261227/trace606612.md",
+        "evidence/executions/20261227/legacy_batch34/replay_legacy_trace606612_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_four_fibre_factorial_projection.py"
+        "computations/verification/replay_native_four_fibre_factorial_projection.py",
+        "computations/verification/replay_legacy_trace606612_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFourFibreHomometryGuard.lean"
       ],
-      "registered_boundary": "All-order arithmetic identity for zero-sum factorial clock tuples. A synthetic simple odd-dimensional quadruple has identical squared traces at every clock and a nonzero admissible cubic comparison. No asymptotic comparison for the BGS fibres or the Haar mean.",
+      "registered_boundary": "All-order arithmetic identity for zero-sum factorial clock tuples. A synthetic simple odd-dimensional quadruple has identical squared traces at every clock and a nonzero admissible cubic comparison. No asymptotic comparison for the BGS fibres or the Haar mean. Independent 2026-12-27 review: Exact four-fibre factorial projection with homometric pair-information obstruction.",
       "closure_condition": null
     },
     {
@@ -26144,17 +26279,22 @@
       ],
       "editorial_locator": null,
       "dependencies": [
-        "BGS-TRACE-608"
+        "BGS-TRACE-608",
+        "BGS-TRACE-600",
+        "BGS-TRACE-599"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261212/native-all-orders-cap-completion/README.md"
+        "evidence/executions/20261212/native-all-orders-cap-completion/README.md",
+        "record/audits/legacy_batch34_20261227/trace606612.md",
+        "evidence/executions/20261227/legacy_batch34/replay_legacy_trace606612_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_all_orders_cap_completion.py"
+        "computations/verification/replay_native_all_orders_cap_completion.py",
+        "computations/verification/replay_legacy_trace606612_replay.py"
       ],
       "formalization": [],
-      "registered_boundary": "Original fixed map and common growing separation. Completing the stable caps over every feasible even disjoint-transposition order gives O(N^(4/5)) signed variation after source summation. The exponentially large inner class is compensated within this selected union. Close cuts, general reconnections, the unselected signed trace, and the spectral law are not controlled.",
+      "registered_boundary": "Original fixed map and common growing separation. Completing the stable caps over every feasible even disjoint-transposition order gives O(N^(4/5)) signed variation after source summation. The exponentially large inner class is compensated within this selected union. Close cuts, general reconnections, the unselected signed trace, and the spectral law are not controlled. Independent 2026-12-27 review: Sub-Heisenberg selected completed all-orders union, not exterior or full statistic.",
       "closure_condition": null
     },
     {
