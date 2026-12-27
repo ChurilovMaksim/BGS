@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Complementary monitored laws:** TRACE1822–1826 distinguish assigned-cycle Pell separation, a strict capped-clock near-unit rank law, fixed-time Bernoulli bulk, a stopped positive-rank upper bound, and the polynomial singular plateau/entropy slope. They do not determine the unmonitored pinned trace.
+
+
 **Fixed-strength scalar symmetries, logarithmic monitor rank and conditional Gibbs regularity:** TRACE-1815, TRACE-1816, TRACE-1817, TRACE-1818, TRACE-1819, TRACE-1820, TRACE-1821 establish compatible scalar symmetries, actual logarithmic diffuse quasimodes and near-unit singular-rank law, and uniform conditional Gibbs regularity. No unconditional higher-copy Heisenberg Haar or pinned scalar asymptotic.
 
 

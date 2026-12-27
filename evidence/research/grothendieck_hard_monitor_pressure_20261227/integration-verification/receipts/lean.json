@@ -1,0 +1,78 @@
+{
+  "checked_commit": "00922e342dcb7950888ed020053091b10dd9e978",
+  "checked_tree": "bf0d330289823431cbde3902b55a572ec269f8ed",
+  "engine": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Compiles the four exact canonical finite modules independently using the pinned Lean standard distribution, ensures #print axioms for every declared theorem and no sorryAx; not a full Lake project build.",
+  "modules": [
+    {
+      "module": "CappedPressureRankFinite",
+      "canonical_sha256": "8b94dce1c5ed984221ef36c3b9d7bfa3ff2f0a18879100edde473cdb84ff72b7",
+      "theorems": [
+        "total_zero",
+        "total_add",
+        "total_mono",
+        "total_swap",
+        "shared_column_budget",
+        "first_exit_scalar",
+        "absorb_quarter",
+        "shared_prefix",
+        "strict_superhalf",
+        "cap_margin",
+        "cap_stop_product",
+        "half_exterior_count"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "df38e3b74e444c958424821f60d633a167ecff3488e663f152c7a8e65f3afd5b",
+      "checked": true
+    },
+    {
+      "module": "HardMonitorRadialBulkFinite",
+      "canonical_sha256": "813b6673026e44eb6ccafb71f945efdf17ef4a1500e8e259765cd422ccaae873",
+      "theorems": [
+        "exteriorBudget",
+        "killedShiftProfile",
+        "initialMaskMatters",
+        "slowFeedbackBudget",
+        "factorTwoExact"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "a43954dd12ba7d3763cfad63c6a265d45bfbbd4c25f038554424dbaf027628fa",
+      "checked": true
+    },
+    {
+      "module": "NativeShadowedSchmidtPellFinite",
+      "canonical_sha256": "80e6e01823fd2259b871fa772009d94791cc6a830476f09bd6753a545f5fdb94",
+      "theorems": [
+        "pell_step",
+        "pell_factor",
+        "composed_x",
+        "composed_y",
+        "assigned_cycle_budget",
+        "nonzero_norm",
+        "noalias_integer",
+        "inverse_power_margin"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "ba5e5eead3635d5e83a2f8347cbb490c6db1e0ba3280d49b9d2e545e3c1cbcfb",
+      "checked": true
+    },
+    {
+      "module": "PolynomialSingularPlateauFinite",
+      "canonical_sha256": "6760229e0061b51326cd25e842361bdb406284dcb430c405853b8c83d1349deb",
+      "theorems": [
+        "small_lift",
+        "two_ended_path",
+        "cutoff_miss",
+        "sum_floor",
+        "sum_ceiling",
+        "rank_trace_cutoff",
+        "positive_moment_split"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "e67c760e9f9556eee9292b750d0594b37e337cda6b165bb08dd99f25a6ad6718",
+      "checked": true
+    }
+  ],
+  "passed_modules": 4,
+  "total_theorems": 32
+}

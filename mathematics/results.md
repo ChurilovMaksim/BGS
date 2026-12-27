@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1822](fixed-map/native-shadowed-schmidt-Pell-separation-refinement.md) Actual effective operator-Schmidt delocalization with sharp exponential assigned Pell-cycle spacing; [TRACE-1823](fixed-map/hard-monitor-capped-pressure-rank.md) Capped expansion clocks and a super-half-Ehrenfest pressure law for near-unit singular ranks of the actual hard monitor; [TRACE-1824](fixed-map/hard-monitor-radial-bulk.md) Algebraic radial bulk collapse, fixed-time Bernoulli singular law and nonnormality of the literal hard Green monitor; [TRACE-1825](fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md) Simultaneous all-order rank approximation and a stopped fractal Weyl upper bound for the actual hard monitor; [TRACE-1826](fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md) Complete positive polynomial singular plateau and Renyi pressure slope for the hard monitored map. All within their stated scopes.
+
+
 [TRACE-1815](fixed-map/native-compatible-exact-scalar-deck-symmetry-revised.md) Exact scalar-compatible deck covariance, actual generic-clock trace-phase equidistribution, angular twirl and charged representation HS comparison at fixed physical strength; [TRACE-1816](fixed-map/native-nonpair-leaf-line-porosity-obstruction.md) Actual nonpair equal-holonomy relation fails local stable and unstable line porosity, including specified paired-shift quotients; [TRACE-1817](fixed-map/native-logarithmic-nonpair-packet-filter-high-rank-quasimodes-final.md) Actual logarithmic nonpair broad quasimodes and high-dimensional near-lossless singular sector with polynomial winding and Schmidt spread; [TRACE-1818](fixed-map/native-haar-sum-graph-near-cubic-monitor-singular-rank.md) Actual near-cubic and exact cubic logarithmic complementary monitored singular-rank bounds from invariant SUM-graph packet covariance; [TRACE-1819](fixed-map/native-gibbs-homoclinic-conditional-frostman.md) Uniform two-sided near-volume conditional ball bounds via homoclinic Gibbs translations and untrimmed native near-cubic coherent covariance; [TRACE-1820](fixed-map/native-hard-monitor-logarithmic-pressure-rank-law.md) Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks; [TRACE-1821](fixed-map/gibbs-integral-affine-factor-conditional-regularity-revised.md) Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances. All within stated scopes.
 
 
@@ -1110,7 +1113,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1739 registered claims: 1666 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1744 registered claims: 1671 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1277,7 +1280,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1629 claims)
+### TRACE family (1634 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2910,5 +2913,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1819` | **PROVED** | Uniform two-sided near-volume conditional ball bounds via homoclinic Gibbs translations and untrimmed native near-cubic coherent covariance |
 | `BGS-TRACE-1820` | **PROVED** | Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks |
 | `BGS-TRACE-1821` | **PROVED** | Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances |
+| `BGS-TRACE-1822` | **PROVED** | Actual effective operator-Schmidt delocalization with sharp exponential assigned Pell-cycle spacing |
+| `BGS-TRACE-1823` | **PROVED** | Capped expansion clocks and a super-half-Ehrenfest pressure law for near-unit singular ranks of the actual hard monitor |
+| `BGS-TRACE-1824` | **PROVED** | Algebraic radial bulk collapse, fixed-time Bernoulli singular law and nonnormality of the literal hard Green monitor |
+| `BGS-TRACE-1825` | **PROVED** | Simultaneous all-order rank approximation and a stopped fractal Weyl upper bound for the actual hard monitor |
+| `BGS-TRACE-1826` | **PROVED** | Complete positive polynomial singular plateau and Renyi pressure slope for the hard monitored map |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

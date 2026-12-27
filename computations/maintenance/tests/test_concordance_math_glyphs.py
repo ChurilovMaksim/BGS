@@ -1,4 +1,4 @@
-"""The concordance must preserve distinct Greek constants in the registry's scope text."""
+"""The concordance must preserve distinct mathematical constants and rank subscripts in the registry's scope text."""
 from pathlib import Path
 import sys
 import unittest
@@ -8,6 +8,9 @@ from render_manuscript_scope import tex
 
 
 class ConcordanceMathGlyphs(unittest.TestCase):
+    def test_exact_finite_rank_subscript(self):
+        self.assertEqual(tex("K₀"), r"K\ensuremath{{}_0}")
+
     def test_expansion_rate_and_order_bounds_remain_distinct(self):
         self.assertEqual(tex("λΛθΘ"),
                          r"\ensuremath{\lambda}\ensuremath{\Lambda}"

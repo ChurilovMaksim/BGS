@@ -1,0 +1,193 @@
+{
+  "protocol": "bgs-monitor-overlay-1822-1826-v1",
+  "base_commit": "0ca2e7dafd7eff59a1420d0b54873bedce6c043d",
+  "base_tree": "7fa139405ad8d93c7a63bbf7d2ff131c22c76342",
+  "base_count": 1739,
+  "previous_last": "BGS-TRACE-1821",
+  "base_external": 128,
+  "parent_approval": "Exact five scoped IDs and independent reviewed sources; local isolated application, no publication.",
+  "sha256": {
+    "native-schmidt-Pell-1822-frozen-fragment.json": "35e60361de3beb90cdd48d0644003629ffda4bcea26c6490019a65f3560e7f2a",
+    "native-shadowed-schmidt-Pell-separation-refinement.md": "e5ae54c5ed98bacc95ea251a14327c4f200a01a27210e25cc17b459504b8828a",
+    "audit-native-shadowed-schmidt-Pell-separation-arithmetic.md": "890a80f276b7951add4548ad12a721ef109d280cae695616fc99af9eba9af2ca",
+    "audit-native-shadowed-schmidt-Pell-separation-neumann.md": "74256f4b2fc239f2e580d2780df9070fa8e1f66d439ce9c9da1e1f845e04f301",
+    "native-shadowed-schmidt-Pell-separation-replay.py": "f1f1bb093e419c194e99cfb2bddec6f2d5680b8e1b80ec26756328053610d154",
+    "NativeShadowedSchmidtPellFinite.lean": "80e6e01823fd2259b871fa772009d94791cc6a830476f09bd6753a545f5fdb94",
+    "capped_pressure_rank.md": "6226f3d5690a2dd67909aa387e1a40a11b1688ec643042b0615ea4b66142096c",
+    "hard_monitor_radial_bulk.md": "7f32b2f39f1b270446bf7521119c96327038314e9f26e7a84abe858da9fcb6cb",
+    "hard_monitor_soft_stopped_fractal_weyl.md": "6c7b19ab06382607689ed26c1c55818c62a4ea9958a3deb573e48e24414ce848",
+    "polynomial_singular_plateau_entropy.md": "e4628fff1ee5c1a13303208d2bd960af9f9c37e8d6d1490839b7c47d7907cd20",
+    "check_capped_pressure_rank.py": "5ce6e0af9eb29edb3d4f232c30009fecc21cf583c69253de78bb900b0a3fa4e4",
+    "CappedPressureRankFinite.lean": "8b94dce1c5ed984221ef36c3b9d7bfa3ff2f0a18879100edde473cdb84ff72b7",
+    "check_hard_monitor_radial_bulk.py": "0f9ac2a97a8ac8559d40fe37ba3dccaa945f2ad2f0ac7e598cb53ad05e12854e",
+    "HardMonitorRadialBulkFinite.lean": "813b6673026e44eb6ccafb71f945efdf17ef4a1500e8e259765cd422ccaae873",
+    "check_polynomial_singular_plateau.py": "a795b032935f7ff03d253220f1b896d13da0e4b6f42832a7cc476df5d0ebfa09",
+    "PolynomialSingularPlateauFinite.lean": "6760229e0061b51326cd25e842361bdb406284dcb430c405853b8c83d1349deb",
+    "capped-finite-verification.md": "e7ba4cc8bfe184924a61ed91251f4c2c91c5492492b395aa6a06b61e8612e22e",
+    "radial-finite-and-lean-receipt.txt": "d32ce0412f02af8e4dd832b1a0498c9d44e209d873b08edb004fb988a02878d1",
+    "independent-smooth-stopped-audit.md": "281fcd77417b290497ea6abce0a753b1779d1a7c22a355f593cdde059b2b7c52",
+    "plateau-finite-verification.md": "e833630d2b2d37eff16c05650563ee409a3f8304423ddc482dd164fc831bdcfd",
+    "independent-capped-plateau-spectral-review.md": "d11e22dbd52b32f6b57809c31e0fed74842caec3f12f004977006da046ae1fb8",
+    "independent-capped-pressure-audit.md": "20a6b917d976627435c30f7f16b3773818553015f44b7bbeafbbf51dec0a31cd",
+    "independent-four-source-review.md": "2e0581687b0013f812dbfdab2ba808c6e917d37f113b4386a1ac58fba5e14679"
+  },
+  "claims": [
+    {
+      "id": "1822",
+      "proof": "native-shadowed-schmidt-Pell-separation-refinement.md",
+      "title": "Actual effective operator-Schmidt delocalization with sharp exponential assigned Pell-cycle spacing",
+      "dependencies": [
+        "1814",
+        "1296",
+        "1297",
+        "1551",
+        "1613"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual traceless one-copy Q and fixed anchors. Uniform explicit dimension K subspace leakage η+N^{-κ/2}≥c K^{-3} λ^{-K/2}/logN, absorbing inverse power when K≤κlogN/(2logλ). Arbitrary finite spectator effective cutoff K=ceil(4/||sqrtρ||_op²) yields K^{3/2}D+N^{-κ/2}≥same lower bound; true finite rank K₀ gives D≥c K₀^{-9/2} λ^{-K₀/2}/logN in its range, substantial traceless factor by normalized projection. Refines TRACE1814 quadratic compression and uniform periodic shadowing: assigned same-cycle p/different p,q with p+q≤K Pell integer determinant×anisotropic norm gives gap cλ^{-K/2}, exact block polar; nonzero informative visit + true modulus norm drift yields δ≥c/(logN+K) without phase denominator or √K loss. Inverse-power D gives max Schmidt weight O(1/logN), o(log^-1) forces vanishing for substantial traceless weight. No exclusion of diffuse high-rank native modes or general higher-copy gap/pin.",
+      "evidence": [
+        "audit-native-shadowed-schmidt-Pell-separation-arithmetic.md",
+        "audit-native-shadowed-schmidt-Pell-separation-neumann.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-shadowed-schmidt-Pell-separation-replay.py",
+          "dest": "verify_neumann_native_shadowed_schmidt_pell_separation.py"
+        }
+      ],
+      "lean": [
+        "NativeShadowedSchmidtPellFinite"
+      ],
+      "companions": [],
+      "external_dependencies": [],
+      "source_file": "native-shadowed-schmidt-Pell-separation-refinement.md",
+      "gate_scope": "Two pinned analytic receipts, an exact finite fixture and a narrow Lean module; no gap law for diffuse high-rank modes."
+    },
+    {
+      "id": "1823",
+      "title": "Capped expansion clocks and a super-half-Ehrenfest pressure law for near-unit singular ranks of the actual hard monitor",
+      "source_file": "capped_pressure_rank.md",
+      "proof": "hard-monitor-capped-pressure-rank.md",
+      "dependencies": [
+        "1307",
+        "1312",
+        "1315",
+        "1603",
+        "1820"
+      ],
+      "boundary": "Actual N=41^n, tau=10^-80, complementary hard two-copy monitor; for each fixed 0<alpha<1/D2 and gamma>0, 0<=h<=alpha log_lambda N, N^-gamma<=epsilon<=1/[8(1+2h)], the count with squared singular value >=1-epsilon is of order N^4 lambda^(-h D2). Since D2<2 this covers some strictly super-half-Ehrenfest centered clocks, without an effective width or the endpoint. Exterior powers give only an upper algebraic count O_eta(N^(3+eta)) at radius exp(-c/log^2 N) and a long-time low-rank nuclear tail, not a fixed-radius matching count, a spectral gap or unmonitored pinned law.",
+      "evidence": [
+        "independent-four-source-review.md",
+        "independent-capped-pressure-audit.md",
+        "independent-capped-plateau-spectral-review.md",
+        "capped-finite-verification.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_capped_pressure_rank.py",
+          "dest": "verify_grothendieck_capped_pressure_rank.py"
+        }
+      ],
+      "lean": [
+        "CappedPressureRankFinite"
+      ],
+      "external_dependencies": [],
+      "companions": [],
+      "gate_scope": "Analytic common-column first exit, capped/stopped graph pressure and exterior powers; independent finite rotation, frame and stopping fixtures; scoped Lean arithmetic."
+    },
+    {
+      "id": "1824",
+      "title": "Algebraic radial bulk collapse, fixed-time Bernoulli singular law and nonnormality of the literal hard Green monitor",
+      "source_file": "hard_monitor_radial_bulk.md",
+      "proof": "hard-monitor-radial-bulk.md",
+      "dependencies": [
+        "1307",
+        "1312",
+        "1315",
+        "1603"
+      ],
+      "boundary": "Literal zero-padded hard four-endpoint monitor D=PQP on dimension N^4, with fixed coupling. For each fixed T>=1 the empirical law of the singular values of D^T tends to a Bernoulli law with survivor mass p_T; on the retained space normalize the nonzero atom by area(G). Normalized Hilbert-Schmidt nonnormality has positive liminf. For fixed r>0 the algebraic count outside radius r has a power saving; for each fixed s>0 the count outside radius N^-s is only o(N^4), with no asserted rate. Removing the two exact permutation invariants changes counts by at most two. Not a fixed-time statement for growing T or an unmonitored BGS result.",
+      "evidence": [
+        "independent-four-source-review.md",
+        "radial-finite-and-lean-receipt.txt"
+      ],
+      "verifiers": [
+        {
+          "file": "check_hard_monitor_radial_bulk.py",
+          "dest": "verify_grothendieck_hard_monitor_radial_bulk.py"
+        }
+      ],
+      "lean": [
+        "HardMonitorRadialBulkFinite"
+      ],
+      "external_dependencies": [],
+      "companions": [],
+      "gate_scope": "Independent shrinking-collar, covariance/rank and nonnormality audit; finite frame and compression fixtures, plus partial finite Lean."
+    },
+    {
+      "id": "1825",
+      "title": "Simultaneous all-order rank approximation and a stopped fractal Weyl upper bound for the actual hard monitor",
+      "source_file": "hard_monitor_soft_stopped_fractal_weyl.md",
+      "proof": "hard-monitor-smooth-stopped-fractal-weyl.md",
+      "dependencies": [
+        "1307",
+        "1312",
+        "1315",
+        "1603",
+        "1823"
+      ],
+      "boundary": "For every fixed epsilon>0 a logarithmic block of the actual hard monitor has one accuracy-independent approximant of rank q=O_epsilon(N^(3+epsilon)), with operator error O_A(N^-A) for all fixed A>0. For each fixed 0<r<1 there are at most 2q algebraic eigenvalues outside radius r at large tower levels. For t>=cN a rank <2q truncated SVD has nuclear remainder O_C(exp(-Ct)) for every fixed C>0. Upper counts only, not a matching algebraic lower bound, largest gap, same bound for inverse-polynomial radii or unmonitored signed trace.",
+      "evidence": [
+        "independent-four-source-review.md",
+        "independent-smooth-stopped-audit.md",
+        "plateau-finite-verification.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_polynomial_singular_plateau.py",
+          "dest": "verify_grothendieck_polynomial_singular_plateau.py"
+        }
+      ],
+      "lean": [
+        "PolynomialSingularPlateauFinite"
+      ],
+      "external_dependencies": [],
+      "companions": [],
+      "gate_scope": "Independent stopped-microlocal proof and separate smooth-bridge audit. Shared finite bridge/cutoff and Lean kernels with TRACE1826 do not formalize analytical propagation."
+    },
+    {
+      "id": "1826",
+      "title": "Complete positive polynomial singular plateau and Renyi pressure slope for the hard monitored map",
+      "source_file": "polynomial_singular_plateau_entropy.md",
+      "proof": "hard-monitor-polynomial-singular-plateau-entropy.md",
+      "dependencies": [
+        "1307",
+        "1312",
+        "1315",
+        "1603",
+        "1820",
+        "1823",
+        "1825"
+      ],
+      "boundary": "Actual complementary hard monitor A, fixed alpha<1/D2, L,gamma>0 and 0<=h<=alpha log_lambda N. Uniformly for N^-L<=s<=sqrt(1-N^-gamma), the singular count of A^(2h) is of order R_h=N^4 lambda^(-h D2). For C_h=(A^(2h))*A^(2h), positive fixed Schatten moments are of order R_h. The normalized covariance has Renyi entropy log R_h+O_q(1) for every fixed 0<q<=infinity, including von Neumann at q=1; the entropy slope recovers D2 when h tends to infinity. Not order-zero entropy, exact rank, an algebraic-eigenvalue lower bound, endpoint alpha=1/D2 or unmonitored universality.",
+      "evidence": [
+        "independent-four-source-review.md",
+        "independent-capped-plateau-spectral-review.md",
+        "independent-smooth-stopped-audit.md",
+        "plateau-finite-verification.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_polynomial_singular_plateau.py",
+          "dest": "verify_grothendieck_polynomial_singular_plateau.py"
+        }
+      ],
+      "lean": [
+        "PolynomialSingularPlateauFinite"
+      ],
+      "external_dependencies": [],
+      "companions": [],
+      "gate_scope": "Independent finite bridge, stopping, thickening and moment controls; analytic endpoint and Schatten split checked separately, Lean kernels narrow."
+    }
+  ],
+  "predecessor_fragment": "native-schmidt-Pell-1822-frozen-fragment.json"
+}

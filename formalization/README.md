@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[CappedPressureRankFinite](Bgs/CappedPressureRankFinite.lean), [HardMonitorRadialBulkFinite](Bgs/HardMonitorRadialBulkFinite.lean), [NativeShadowedSchmidtPellFinite](Bgs/NativeShadowedSchmidtPellFinite.lean), [PolynomialSingularPlateauFinite](Bgs/PolynomialSingularPlateauFinite.lean) check finite constituents of TRACE1822–1826. The analytic claims and unmonitored BGS target are not fully formalized.
+
+
 [GibbsIntegralAffineFactorFinite](Bgs/GibbsIntegralAffineFactorFinite.lean), [NativeChargedCosetFinite](Bgs/NativeChargedCosetFinite.lean), [NativeHardMonitorPressureRankFinite](Bgs/NativeHardMonitorPressureRankFinite.lean), [NativeHomoclinicConditionalFinite](Bgs/NativeHomoclinicConditionalFinite.lean), [NativeHomoclinicNetFinite](Bgs/NativeHomoclinicNetFinite.lean), [NativeLogarithmicNonpairPacketFilterFinite](Bgs/NativeLogarithmicNonpairPacketFilterFinite.lean), [NativeLogarithmicPacketFilterCompanionsFinite](Bgs/NativeLogarithmicPacketFilterCompanionsFinite.lean), [NativeNonpairLeafPorosityFinite](Bgs/NativeNonpairLeafPorosityFinite.lean), [NativeScalarDeckSymmetryFinite](Bgs/NativeScalarDeckSymmetryFinite.lean), [NativeSumGraphMonitorRankFinite](Bgs/NativeSumGraphMonitorRankFinite.lean), [NativeSupercriticalMonitorLowerFinite](Bgs/NativeSupercriticalMonitorLowerFinite.lean) are finite arithmetic and exact identity gates only, not full formalizations of analytic results.
 
 

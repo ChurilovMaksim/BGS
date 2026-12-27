@@ -1,0 +1,43 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": true,
+  "note": "Root authorized distinct TRACE1822 after 1815–1821. Exact two independent analytic PASS on e5ae54c5 (arithmetic890a80f2/root74256f4b); author strict replay normal/-OO PASS and narrow Lean finite kernel PASS. Preserve approved1814 exact companion unchanged; no main write. Optional spacing-sharpness and polynomial note NOT part of this frozen theorem.",
+  "claims": [
+    {
+      "id": "1822",
+      "proof": "native-shadowed-schmidt-Pell-separation-refinement.md",
+      "title": "Actual effective operator-Schmidt delocalization with sharp exponential assigned Pell-cycle spacing",
+      "dependencies": [
+        "1814",
+        "1296",
+        "1297",
+        "1551",
+        "1613"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual traceless one-copy Q and fixed anchors. Uniform explicit dimension K subspace leakage η+N^{-κ/2}≥c K^{-3} λ^{-K/2}/logN, absorbing inverse power when K≤κlogN/(2logλ). Arbitrary finite spectator effective cutoff K=ceil(4/||sqrtρ||_op²) yields K^{3/2}D+N^{-κ/2}≥same lower bound; true finite rank K₀ gives D≥c K₀^{-9/2} λ^{-K₀/2}/logN in its range, substantial traceless factor by normalized projection. Refines TRACE1814 quadratic compression and uniform periodic shadowing: assigned same-cycle p/different p,q with p+q≤K Pell integer determinant×anisotropic norm gives gap cλ^{-K/2}, exact block polar; nonzero informative visit + true modulus norm drift yields δ≥c/(logN+K) without phase denominator or √K loss. Inverse-power D gives max Schmidt weight O(1/logN), o(log^-1) forces vanishing for substantial traceless weight. No exclusion of diffuse high-rank native modes or general higher-copy gap/pin.",
+      "evidence": [
+        "audit-native-shadowed-schmidt-Pell-separation-arithmetic.md",
+        "audit-native-shadowed-schmidt-Pell-separation-neumann.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-shadowed-schmidt-Pell-separation-replay.py",
+          "dest": "verify_neumann_native_shadowed_schmidt_pell_separation.py"
+        }
+      ],
+      "lean": [
+        "NativeShadowedSchmidtPellFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    }
+  ],
+  "sha256": {
+    "native-shadowed-schmidt-Pell-separation-refinement.md": "e5ae54c5ed98bacc95ea251a14327c4f200a01a27210e25cc17b459504b8828a",
+    "audit-native-shadowed-schmidt-Pell-separation-arithmetic.md": "890a80f276b7951add4548ad12a721ef109d280cae695616fc99af9eba9af2ca",
+    "audit-native-shadowed-schmidt-Pell-separation-neumann.md": "74256f4b2fc239f2e580d2780df9070fa8e1f66d439ce9c9da1e1f845e04f301",
+    "native-shadowed-schmidt-Pell-separation-replay.py": "f1f1bb093e419c194e99cfb2bddec6f2d5680b8e1b80ec26756328053610d154",
+    "NativeShadowedSchmidtPellFinite.lean": "80e6e01823fd2259b871fa772009d94791cc6a830476f09bd6753a545f5fdb94"
+  }
+}
