@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+from pathlib import Path
+import subprocess,sys
+W=Path(sys.argv[1]);p=W/'manuscript/unified_sections/fixed_map_frontier.tex';base=subprocess.check_output(['git','-C',str(W),'show','HEAD:manuscript/unified_sections/fixed_map_frontier.tex']).decode();whole=p.read_text();assert whole.startswith(base);s=whole[len(base):]
+def rep(a,b):
+ global s
+ assert s.count(a)==1,(a[:120],s.count(a));s=s.replace(a,b)
+rep(r'''By boundedness of Y and m\_v, uniform Taylor expansion gives log \ensuremath{\phi}\_v(u)=\ensuremath{-}u\^{}T\ensuremath{\sum}\_vu/2+O(\textbar u\textbar\ensuremath{{}^3}) for \textbar u\textbar\ensuremath{\le}u\_0 and \textbar \ensuremath{\phi}\_v(u)\textbar\ensuremath{\le}e\^{}\{\ensuremath{-}c\textbar u\textbar\ensuremath{{}^2}\}, taking v\_0,u\_0 small; the log branch is continuous at zero. \ensuremath{\sum}\_v\ensuremath{\ge}cI uniformly. The Fourier comparison on \textbar \ensuremath{\xi}\textbar\ensuremath{\le}u\_0\ensuremath{\surd}N thus has integrable bound''',r'''By boundedness of \(Y\) and \(m_v\), uniform Taylor expansion gives
+\[\log\phi_v(u)=-u^T\Sigma_vu/2+O(|u|^3)\]
+for \(|u|\le u_0\) and \(|\phi_v(u)|\le e^{-c|u|^2}\), taking \(v_0,u_0\) small; the log branch is continuous at zero. \(\Sigma_v\ge cI\) uniformly. The Fourier comparison on \(|\xi|\le u_0\sqrt N\) thus has integrable bound''')
+rep(r'''The observed return matrix at characteristic x is the actual unitary V\_\{m,h\}(x)=B\_m(x)W\_\{Jh\}; use the genuine uniform average of \ensuremath{\Delta}\_m points. Thus with \textbf{unnormalized matrix trace} put X\_\{m,h\}(x)=\textbar Tr V\_\{m,h\}(x)\textbar\ensuremath{{}^2}\ensuremath{\in}{[}0,N\ensuremath{{}^2}{]} and M\_\{N,r\}(m,h)=\ensuremath{\Delta}\_m\^{}(-1)\ensuremath{\sum}\_x X\_\{m,h\}(x)\^{}r. On h=0, x=0 is one genuine point with weight \ensuremath{\Delta}\_m\^{}(-1), and X\_\{m,0\}(0)=\textbar Tr U\_N\^{}m\textbar\ensuremath{{}^2}. At m/N\ensuremath{\to}c\textgreater0, log \ensuremath{\Delta}\_m=Hm+o(1) and log \ensuremath{\Delta}\_m/N\ensuremath{\to}Hc. These statements require no mixing hypothesis and apply at literal \ensuremath{\tau}=10\^{}-80.''',r'''The observed return matrix at characteristic \(x\) is the actual unitary \(V_{m,h}(x)=B_m(x)W_{Jh}\); use the genuine uniform average of \(\Delta_m\) points. Thus with \textbf{unnormalized matrix trace} put
+\[X_{m,h}(x)=|\operatorname{Tr}V_{m,h}(x)|^2\in[0,N^2],\qquad
+M_{N,r}(m,h)=\Delta_m^{-1}\sum_x X_{m,h}(x)^r.\]
+On \(h=0\), \(x=0\) is one genuine point with weight \(\Delta_m^{-1}\), and \(X_{m,0}(0)=|\operatorname{Tr}U_N^m|^2\). At \(m/N\to c>0\), \(\log\Delta_m=Hm+o(1)\) and \(\log\Delta_m/N\to Hc\). These statements require no mixing hypothesis and apply at literal \(\tau=10^{-80}\).''')
+rep(r'''A corresponding identity for general positive weights p\_x is t\_r\ensuremath{\ge}N\^{}\{2r\}\ensuremath{\sum}\_x p\_x\ensuremath{{}^2}\ensuremath{-}a\_\{N,r\}; at a designated point x\emph{, trace duality and positivity give X\_*\ensuremath{\le}{[}(a\_\{N,r\}+E\_r)/p\_\{x*\}{]}\^{}\{1/r\}. Uniform weights make the lower factor exactly N\^{}\{2r\}. For nonuniform weights the lower bound is instead N\^{}\{2r\}\ensuremath{\sum} p\_x\ensuremath{{}^2}/p\_\{x}\}; it need not equal or exceed N\^{}\{2r\}.''',r'''A corresponding identity for general positive weights \(p_x\) is \(t_r\ge N^{2r}\sum_x p_x^2-a_{N,r}\); at a designated point \(x_*\), trace duality and positivity give
+\[X_*\le[(a_{N,r}+E_r)/p_{x_*}]^{1/r}.\]
+Uniform weights make the lower factor exactly \(N^{2r}\). For nonuniform weights the lower bound is instead \(N^{2r}\sum_x p_x^2/p_{x_*}\); it need not equal or exceed \(N^{2r}\).''')
+p.write_text(base+s)
