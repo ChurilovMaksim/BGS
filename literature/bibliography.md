@@ -494,3 +494,7 @@ truth of every mathematical dependency.
 
 - C. Bordenave and B. Collins, *Eigenvalues of random lifts and polynomials of random permutation matrices*, Annals of Mathematics 190 (2019), 811–875. DOI:10.4007/annals.2019.190.3.3; [primary PDF](https://annals.math.princeton.edu/wp-content/uploads/annals-v190-n3-p03-s.pdf), printed p. 823, Proposition 9. Matrix-valued weighted nonbacktracking context; no use of random-lift conclusions in the deterministic unitary cell coefficient theorem.
 - T. d'Orsi and L. Trevisan, *A Ihara-Bass Formula for Non-Boolean Matrices and Strong Refutations of Random CSPs*, arXiv:2204.10881v2, 14 May 2023, [primary text](https://arxiv.org/html/2204.10881v2), Section 3, Theorem 3.1. Different real-symmetric weighted matrix version, cited for established context. The project proves its own block edge factorization and dimension-free trace log estimates without importing this theorem.
+
+### Conditional cluster expansion
+
+Daniel Ueltschi, *Cluster expansions and correlation functions*, Moscow Mathematical Journal 4 (2004), 511–522, [arXiv:math-ph/0304003v3](https://arxiv.org/abs/math-ph/0304003v3), Theorem 1 and equations (3), (4). The [primary-source application review](ueltschi_2004_cluster_expansion_sources_20261227.md) specifies the conditional model boundary.

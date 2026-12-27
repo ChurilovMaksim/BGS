@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "f80928266510e9caedc9e99a76f13d9c2a4a0eb3a3e7473b96b35f541a1e9825",
+  "registry_sha256": "a2f61215c4b36336db24339891f7291ddafba0078b9b24e55fa59f469a34628e",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -137,8 +137,8 @@
     "claims_with_editorial_locator": 51,
     "claims_with_either_locator": 1584,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 1864,
-    "topic_paths_without_direct_registered_claim": 519
+    "maintained_topic_paths": 1865,
+    "topic_paths_without_direct_registered_claim": 520
   },
   "claims": [
     {
@@ -10688,7 +10688,10 @@
       "evidence": [
         "evidence/executions/20261029/lineB-derandomized/receipt.json",
         "record/audits/legacy_batch12_20261227/trace170176.md",
-        "evidence/executions/20261227/legacy_batch12/replay_legacy_trace170176.txt"
+        "evidence/executions/20261227/legacy_batch12/replay_legacy_trace170176.txt",
+        "record/audits/legacy_batch96_20261227/trace173-fresh.md",
+        "evidence/executions/20261227/legacy_batch96/trace173/README.md",
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
       ],
       "verifiers": [
         "computations/verification/lineB/phase4/certify3.py",
@@ -10703,12 +10706,13 @@
         "computations/verification/lineB/second_reader/code/b1_summarize.py",
         "computations/verification/lineB/second_reader/code/sr173_ballcover.py",
         "computations/verification/lineB/second_reader/code/sr173_coefcheck.py",
-        "computations/verification/replay_legacy_trace170176.py"
+        "computations/verification/replay_legacy_trace170176.py",
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
       ],
       "formalization": [
         "formalization/Bgs/LineBPhase4.lean"
       ],
-      "registered_boundary": "For every eta in [1, 81.57406988] (93 closed intervals I with shared endpoints) and every odd m >= 5: 1 - m sigma^2 eta^2/2 <= chi_m(eta) and |chi_m(eta)| <= C'_I rho'_I^{m-1} with the directed-rounding constants of the second-reader run (computations/verification/lineB/second_reader/logs/b1/b1_summary.json): rho'_I in [0.90000, 0.99982], C'_I <= 1.43e+07. The authors' sharper table (rho_I in [0.853, 0.99986], C_I <= 3.64e6; IEEE float with a-priori bound SAFE = 1 + 1e-9, libm exp/log <= 4 ulp) is a float certificate only and is not part of the proved statement. The upper bound is < 1 only for m >= m+(eta) (directed-rounding constants: about 1.2e+05 at eta = 1, 1e2-1e3 for most eta >= 15, at most 1.2e+05); it says nothing at m <= 13 nor, for eta <= 10, at the NSW-prime m of BGS-TRACE-168. eta in (81.6, 100] is not certified. Hypotheses of the directed-rounding proof: IEEE-754 binary64 round-to-nearest (outward rounding by nextafter; sparse mat-vec by the a-priori bound for nonnegative sums), python-flint/arb enclosures, and libm exp accurate to relative 1e-6 in the dropped-coefficient mass (a term <= 1e-29). Fresh 2026-12-27 certificate review partial; raw per-interval printed constants require conservative padding (rho+1e−7, C×1.000001) or outward serialization. Global rounded envelope within padded maxima under documented arithmetic assumptions; independent full Arb rerun outstanding. Independent 2026-12-27 review: Partial fresh archival certification audit: 372 stored subcases and exact 2232 ball envelopes, safe padded global maxima; no fresh complete Arb run, raw serialized numbers not literal outward bounds; explicit arithmetic assumptions and distinct threshold for 2mχ.",
+      "registered_boundary": "For every eta in [1, 81.57406988] (93 closed intervals I with shared endpoints) and every odd m >= 5: 1 - m sigma^2 eta^2/2 <= chi_m(eta) and |chi_m(eta)| <= C'_I rho'_I^{m-1} with the directed-rounding constants of the second-reader run (computations/verification/lineB/second_reader/logs/b1/b1_summary.json): rho'_I in [0.90000, 0.99982], C'_I <= 1.43e+07. The authors' sharper table (rho_I in [0.853, 0.99986], C_I <= 3.64e6; IEEE float with a-priori bound SAFE = 1 + 1e-9, libm exp/log <= 4 ulp) is a float certificate only and is not part of the proved statement. The upper bound is < 1 only for m >= m+(eta) (directed-rounding constants: about 1.2e+05 at eta = 1, 1e2-1e3 for most eta >= 15, at most 1.2e+05); it says nothing at m <= 13 nor, for eta <= 10, at the NSW-prime m of BGS-TRACE-168. eta in (81.6, 100] is not certified. Hypotheses of the directed-rounding proof: IEEE-754 binary64 round-to-nearest (outward rounding by nextafter; sparse mat-vec by the a-priori bound for nonnegative sums), python-flint/arb enclosures, and libm exp accurate to relative 1e-6 in the dropped-coefficient mass (a term <= 1e-29). Fresh 2026-12-27 certificate review partial; raw per-interval printed constants require conservative padding (rho+1e−7, C×1.000001) or outward serialization. Global rounded envelope within padded maxima under documented arithmetic assumptions; independent full Arb rerun outstanding. Independent 2026-12-27 review: Partial fresh archival certification audit: 372 stored subcases and exact 2232 ball envelopes, safe padded global maxima; no fresh complete Arb run, raw serialized numbers not literal outward bounds; explicit arithmetic assumptions and distinct threshold for 2mχ. Fresh audit supplement: Fresh directed-rounding Arb checks of both archived extreme intervals and hardened max-rho check; all strict padded bounds survive. Entire 93-interval fresh run remains outstanding; no full CA/Lean promotion.",
       "closure_condition": null
     },
     {
@@ -11624,7 +11628,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 319
+          "line": 346
         }
       ],
       "primary_source_locators": [],
@@ -12079,7 +12083,10 @@
         "evidence/executions/20261030/lineH/receipt.json",
         "record/audits/legacy_batch13_20261227/trace206212.md",
         "evidence/executions/20261227/legacy_batch13/replay_legacy_trace206212.txt",
-        "evidence/executions/20261227/legacy_batch13/replay_legacy_trace206212_redecide208.txt"
+        "evidence/executions/20261227/legacy_batch13/replay_legacy_trace206212_redecide208.txt",
+        "record/audits/legacy_batch96_20261227/trace208-fresh.md",
+        "evidence/executions/20261227/legacy_batch96/trace208/README.md",
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
       ],
       "verifiers": [
         "computations/verification/lineH/code/ghat_arb.py",
@@ -12089,10 +12096,11 @@
         "computations/verification/lineH/referee/code/ref_bounds.py",
         "computations/verification/lineH/referee/code/ref_entries.py",
         "computations/verification/replay_legacy_trace206212.py",
-        "computations/verification/replay_legacy_trace206212_redecide208.py"
+        "computations/verification/replay_legacy_trace206212_redecide208.py",
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
       ],
       "formalization": [],
-      "registered_boundary": "Line B diagonal kick f_B (fCoeff(k,0)), eta = 2, s = -1 (nu* with N == +196 mod h_m), lifted 49-state operators of BGS-TRACE-207 (K0 = 2, rho = 0.85, beta = 3.5; Galerkin V: K = 30/24, D = 6762; E: K = 22/18, D = 3920): V_0 has exactly one eigenvalue mu* in |z| > 1.5, algebraically simple, |mu* - b11| < 0.05, |mu*| in [1.846834, 1.946835] (outward rounded) > lambda^(1/4) = 1.5537740; the rest of sigma(V_0) and sigma(V_2), sigma(V_4), sigma(V_6) lie in |z| < 1.5 resp. 1.45; sigma(E_b) in |z| < 1 (b = 0,2,4,6); ||V_b||_1 <= 10672.622, ||E_b||_1 <= 1106.332. Certificate values (F.R < 1, arb): V_0 (R, r1) = (1.5, 0.05): referee 0.8947/0.5916, author v4 0.9135/0.6235 (margin 8.6%; at r1 = 0.1: F.R1 = 0.5859). Relies on OpenBLAS zgemm without Strassen (verified build: scipy-openblas 0.3.34, SkylakeX). s = +1 not certified. Independent 2026-12-27 review: Independent exact scalar redecision of eight archived padded contour certificates and input hashes; actual large matrices not rebuilt, Arb absent; fresh full audit partial.",
+      "registered_boundary": "Line B diagonal kick f_B (fCoeff(k,0)), eta = 2, s = -1 (nu* with N == +196 mod h_m), lifted 49-state operators of BGS-TRACE-207 (K0 = 2, rho = 0.85, beta = 3.5; Galerkin V: K = 30/24, D = 6762; E: K = 22/18, D = 3920): V_0 has exactly one eigenvalue mu* in |z| > 1.5, algebraically simple, |mu* - b11| < 0.05, |mu*| in [1.846834, 1.946835] (outward rounded) > lambda^(1/4) = 1.5537740; the rest of sigma(V_0) and sigma(V_2), sigma(V_4), sigma(V_6) lie in |z| < 1.5 resp. 1.45; sigma(E_b) in |z| < 1 (b = 0,2,4,6); ||V_b||_1 <= 10672.622, ||E_b||_1 <= 1106.332. Certificate values (F.R < 1, arb): V_0 (R, r1) = (1.5, 0.05): referee 0.8947/0.5916, author v4 0.9135/0.6235 (margin 8.6%; at r1 = 0.1: F.R1 = 0.5859). Relies on OpenBLAS zgemm without Strassen (verified build: scipy-openblas 0.3.34, SkylakeX). s = +1 not certified. Independent 2026-12-27 review: Independent exact scalar redecision of eight archived padded contour certificates and input hashes; actual large matrices not rebuilt, Arb absent; fresh full audit partial. Fresh audit supplement: Actual E0 and V0 matrix and radius SHA identical to archived; E0 full strict contour freshly certified. Remaining seven contour certificates not freshly replayed.",
       "closure_condition": null
     },
     {
@@ -12168,7 +12176,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 345
+          "line": 372
         }
       ],
       "primary_source_locators": [],
@@ -12648,7 +12656,7 @@
     {
       "id": "BGS-TRACE-223",
       "state": "proved",
-      "title": "Line J: certified top-orbit and rest certificates for the d = 7 sector operators: |mu_2:1| in [1.28359503, 1.28359523], |xi| = |mu* mu_2:1| >= 2.4586893 > sqrt(lambda)",
+      "title": "Line J: certified top-orbit and rest certificates for the d = 7 sector operators: |mu_2:1| in [1.28359503, 1.28359524], |xi| = |mu* mu_2:1| >= 2.4586893 > sqrt(lambda)",
       "source": "mathematics/fixed-map/lineJ_d7_twisted_coefficient.md",
       "declared_manuscript_targets": [],
       "prose_locators": [
@@ -12671,7 +12679,10 @@
         "evidence/executions/20261031/lineJ/receipt.json",
         "record/audits/legacy_batch14_20261227/trace220226.md",
         "evidence/executions/20261227/legacy_batch14/replay_legacy_trace220226.txt",
-        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace220226_cert223_redecision.txt"
+        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace220226_cert223_redecision.txt",
+        "record/audits/legacy_batch96_20261227/trace223-fresh.md",
+        "evidence/executions/20261227/legacy_batch96/trace223/README.md",
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
       ],
       "verifiers": [
         "computations/verification/lineJ/code/certG_build_sector.py",
@@ -12683,10 +12694,13 @@
         "computations/verification/lineJ/code/run_cert_rest2_0.sh",
         "computations/verification/lineJ/code/run_cert_rest2_1.sh",
         "computations/verification/replay_legacy_trace220226.py",
-        "computations/verification/replay_legacy_trace220226_cert223_redecision.py"
+        "computations/verification/replay_legacy_trace220226_cert223_redecision.py",
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
       ],
-      "formalization": [],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, m == 3 (mod 6) (so 7 | h_m), frozen definition of BGS-TRACE-206. Lifted twisted sector operators (builder certG_build_sector.py = Line I dom_v3 builder with the sector state factor; V: K0 = 5, rho = 1.2, K = 60, beta = 2.5, D = 1980; E: K0 = 4, rho = 0.8, K = 40; cases a = +2 (m == 9 mod 24) and a = -2 (m == 15 mod 24), the other cases by exact symmetry). Certificates (arb ball arithmetic, python-flint; float BLAS with a-priori bound; total perturbation pertT ~ 2.37e-10, deflation-dominated, included in F): count certificates (rig_dom3b.py, Line I v3 sha e4ff0f7f, unchanged): exactly 3 eigenvalues in |z| > 0.8 (2:1), > 0.9 (0:1), > 1.0 (1:3); disc certificates (rig_disc.py, new, audited line by line; r = 1e-7): |mu_2:1| in [1.2835950326, 1.2835952327], |mu_0:1| <= 1.2624308, |mu_1:3| <= 1.2837144; orbits {mu, omega mu, omega^2 mu} by the exact Z/3 symmetry; rest certificates (rig_spec.py, Line H v4 sha f346e22c, mode rest): the other 58 V blocks with R <= 1.247 (Neumann order p = 64) and all 64 E blocks with R = 0.45 (122 rest certificates; 6 count + 6 disc certificates). With mu* in D(b11, 2e-6), |mu*| in [1.9154712, 1.9154753] (BGS-TRACE-198): |xi_2:1| >= 2.4586893 > sqrt(lambda) = 2.4142136 and |xi|/sqrt(lambda) >= 1.0184224. Relies on OpenBLAS zgemm without Strassen, IEEE binary64, python-flint/arb. Independent 2026-12-27 review: Partial fresh audit of 134 archived spectral certificates, exact rational redecisions and hashes pass; raw large matrices not rebuilt. Correct inward eigenvalue upper endpoint to 1.2835952327 or weaker.",
+      "formalization": [
+        "formalization/Bgs/LegacyCertificateArithmetic.lean"
+      ],
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, m == 3 (mod 6) (so 7 | h_m), frozen definition of BGS-TRACE-206. Lifted twisted sector operators (builder certG_build_sector.py = Line I dom_v3 builder with the sector state factor; V: K0 = 5, rho = 1.2, K = 60, beta = 2.5, D = 1980; E: K0 = 4, rho = 0.8, K = 40; cases a = +2 (m == 9 mod 24) and a = -2 (m == 15 mod 24), the other cases by exact symmetry). Certificates (arb ball arithmetic, python-flint; float BLAS with a-priori bound; total perturbation pertT ~ 2.37e-10, deflation-dominated, included in F): count certificates (rig_dom3b.py, Line I v3 sha e4ff0f7f, unchanged): exactly 3 eigenvalues in |z| > 0.8 (2:1), > 0.9 (0:1), > 1.0 (1:3); disc certificates (rig_disc.py, new, audited line by line; r = 1e-7): |mu_2:1| in [1.2835950326, 1.28359524], |mu_0:1| <= 1.2624308, |mu_1:3| <= 1.2837144; orbits {mu, omega mu, omega^2 mu} by the exact Z/3 symmetry; rest certificates (rig_spec.py, Line H v4 sha f346e22c, mode rest): the other 58 V blocks with R <= 1.247 (Neumann order p = 64) and all 64 E blocks with R = 0.45 (122 rest certificates; 6 count + 6 disc certificates). With mu* in D(b11, 2e-6), |mu*| in [1.9154712, 1.9154753] (BGS-TRACE-198): |xi_2:1| >= 2.4586893 > sqrt(lambda) = 2.4142136 and |xi|/sqrt(lambda) >= 1.0184224. Relies on OpenBLAS zgemm without Strassen, IEEE binary64, python-flint/arb. Independent 2026-12-27 review: Partial fresh audit of 134 archived spectral certificates, exact rational redecisions and hashes pass; raw large matrices not rebuilt. Correct inward eigenvalue upper endpoint to 1.28359524 or weaker. Fresh audit supplement: Rebuilt eight raw matrices; dominant orbit count and radius-1e-7 disc, competing rest block strictly certified. Safe common upper 1.28359524, lower 1.28359503. Other certificates historically supported, not freshly replayed. No loss of growth conclusion.",
       "closure_condition": null
     },
     {
@@ -12820,7 +12834,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 339
+          "line": 366
         }
       ],
       "primary_source_locators": [],
@@ -14419,7 +14433,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 339
+          "line": 366
         }
       ],
       "primary_source_locators": [],
@@ -15147,7 +15161,10 @@
       "evidence": [
         "evidence/executions/20261031/lineN2N4/receipt.json",
         "record/audits/legacy_batch17_20261227/trace290296.md",
-        "evidence/executions/20261227/legacy_batch17/replay_legacy_trace290296_replay.txt"
+        "evidence/executions/20261227/legacy_batch17/replay_legacy_trace290296_replay.txt",
+        "record/audits/legacy_batch96_20261227/trace290-fresh.md",
+        "evidence/executions/20261227/legacy_batch96/trace290/README.md",
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
       ],
       "verifiers": [
         "computations/verification/lineN2/code/e_r2_cert.py",
@@ -15156,12 +15173,13 @@
         "computations/verification/lineN2/referee/logs/ref_e_cert.jsonl",
         "computations/verification/lineN4/integration_checks/lineN2N4_checks.py",
         "computations/verification/lineN4/integration_checks/logs/lineN2N4_checks.log",
-        "computations/verification/replay_legacy_trace290296_replay.py"
+        "computations/verification/replay_legacy_trace290296_replay.py",
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
       ],
       "formalization": [
         "formalization/Bgs/LineN2Arith.lean"
       ],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). [P] rho_i(d) = sum_a u_i(a) u_i(a - d) with u_i >= 0, so rhohat_i = |uhat_i|^2 >= 0; rhohat_i <= g_i := sum_{|d| <= V} rho_i(d) e(dt) + eps_i pointwise (eps_i >= sum_{|d| > V} rho_i(d)); an exact collision v = (X^2 - 6X + 1) E(X) has carries e_j = -sum_k G(j+1-k) v_k with G(n) = lambda^{-|n|}/(lambda - lambda^{-1}), sum_n G(n) = 1/4 exactly (Lean Bgs.LineN2.green_quarter), so |v_i| <= V forces |e_j| <= floor(V/4); the finite carry automaton on [-floor(V/4), floor(V/4)]^2 computes the majorant exactly (no tail), and Bx <= Rx with x > 0 gives <0|B^Q|0> <= R^Q (the author's Perron vector is clipped at 1e-200; any x > 0 is rigorous). [CA] (e_r2_cert.py, arb 128 bits; V = 40, E0 = 10, 441 states, a = 1, J1 = 14 boundary letters with their own tau_j, middle letters at the upper tau_mid by monotonicity of rho in tau, Bessel tails (x/2)^a/a!, float rounding absorbed by (1 + 2^-40)): r_2(4000) <= 1.0529012 (8V, C_pair 25.83), 1.0519234 (8E, 9.09), 1.0534557 (16V, 1044.9), 1.0529202 (16E, 582.0); thresholds T^3/r_2(4000) = 2.00859, 2.01046, 3.04126, 3.04280. Independently reproduced by the referee (ref_e_cert.py). Independent 2026-12-27 review: Green kernel sign/index corrected; max principle exact and archived CA rates not new Arb replay.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). [P] rho_i(d) = sum_a u_i(a) u_i(a - d) with u_i >= 0, so rhohat_i = |uhat_i|^2 >= 0; rhohat_i <= g_i := sum_{|d| <= V} rho_i(d) e(dt) + eps_i pointwise (eps_i >= sum_{|d| > V} rho_i(d)); an exact collision v = (X^2 - 6X + 1) E(X) has carries e_j = -sum_k G(j+1-k) v_k with G(n) = lambda^{-|n|}/(lambda - lambda^{-1}), sum_n G(n) = 1/4 exactly (Lean Bgs.LineN2.green_quarter), so |v_i| <= V forces |e_j| <= floor(V/4); the finite carry automaton on [-floor(V/4), floor(V/4)]^2 computes the majorant exactly (no tail), and Bx <= Rx with x > 0 gives <0|B^Q|0> <= R^Q (the author's Perron vector is clipped at 1e-200; any x > 0 is rigorous). [CA] (e_r2_cert.py, arb 128 bits; V = 40, E0 = 10, 441 states, a = 1, J1 = 14 boundary letters with their own tau_j, middle letters at the upper tau_mid by monotonicity of rho in tau, Bessel tails (x/2)^a/a!, float rounding absorbed by (1 + 2^-40)): r_2(4000) <= 1.0529012 (8V, C_pair 25.83), 1.0519234 (8E, 9.09), 1.0534557 (16V, 1044.9), 1.0529202 (16E, 582.0); thresholds T^3/r_2(4000) = 2.00859, 2.01046, 3.04126, 3.04280. Independently reproduced by the referee (ref_e_cert.py). Independent 2026-12-27 review: Green kernel sign/index corrected; max principle exact and archived CA rates not new Arb replay. Fresh audit supplement: All four certified carry-majorant Arb computations freshly replayed, and corrected discrete Green sign/maximum-principle proof already independently audited. Original inherited model and tail-free scopes only.",
       "closure_condition": null
     },
     {
@@ -15327,7 +15345,10 @@
       "evidence": [
         "evidence/executions/20261031/lineN2N4/receipt.json",
         "record/audits/legacy_batch17_20261227/trace290296.md",
-        "evidence/executions/20261227/legacy_batch17/replay_legacy_trace290296_replay.txt"
+        "evidence/executions/20261227/legacy_batch17/replay_legacy_trace290296_replay.txt",
+        "record/audits/legacy_batch96_20261227/trace295-fresh.md",
+        "evidence/executions/20261227/legacy_batch96/trace295/README.md",
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
       ],
       "verifiers": [
         "computations/verification/lineN4/code/b_arb_cert.py",
@@ -15351,12 +15372,13 @@
         "computations/verification/lineN4/referee/logs/ref_cover.log",
         "computations/verification/lineN4/integration_checks/lineN2N4_checks.py",
         "computations/verification/lineN4/integration_checks/logs/lineN2N4_checks.log",
-        "computations/verification/replay_legacy_trace290296_replay.py"
+        "computations/verification/replay_legacy_trace290296_replay.py",
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
       ],
       "formalization": [
         "formalization/Bgs/LineN4Arith.lean"
       ],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Free family {L_tau : tau in R/Z} with arbitrary sequences (contains every cat-map twist sequence), Line F certificate spaces (K0 = 4, rho_V = 1.2, rho_E = 0.8, beta = 2.5, letters |n| <= 60, Line F error terms delta, Delta, ||X|| uniform in the twist, BGS-TRACE-198). [CA] For every twist sequence and n, ||prod_{i<n} L_{tau_i}|| <= kappa_F Lambda^n with: 8V Lambda <= 1.9656353 < 2.00859 (arb tau-cell certificate b_arb_cert.py with the N3 extremal norm R = computations/verification/lineN3/logs/g_R_V_final.npy (sha256 3dec95e4...), 442 cells covering [0,1] exactly, max cell bound 1.9656276, penalty 7.7e-6, kappa = 4036); 8E Lambda <= 0.4915932 < 2.01046 (arb Schur test, Lemma S: D = diag(sqrt(x/y)) from stored float x, y > 0, f = sqrt(alpha beta) <= 0.4915878, ||R|| <= 13082, penalty 5.3e-6); 16V Lambda <= 2.9413897 < 3.04126 and 16E Lambda <= 0.4474396 < 3.04280 (Schur tests on the 128 exact (+-2,16) blocks of Lemma L16, BGS-TRACE-226: 16 cases x 8 blocks, 16 distinct actions, 2 permutation patterns, both parities PAR; tensor factor [P]: delta, Delta, ||X|| at most twice the scalar Line F bounds; penalties 3.9e-8 and 3.8e-7). Integration note I-1: the 16V core bound f = 2.94138957 plus penalty 3.9e-8 is 2.94138961 > 2.9413896 (the author's and referee's rounded value), so the registered bound is 2.9413897 (Lean Bgs.LineN4.lam16V_rounding, assembly). The (-) families: for (+-2,8), RK (BGS-TRACE-222, widened; scoped to (+-2,8)) is an isometry of H(rho, beta) mapping (C, a, tau) -> (-C, a - 4, tau) letterwise, so Lambda_free^{(-2,8)} = Lambda_free^{(+2,8)} (N3-F6). For (+-2,16), BGS-TRACE-222 is not used: the Schur certificate is sign-independent (the majorant M = sum_n |J_n(1.8)| |B_n| (x) P_n depends only on |C| = c0/2 and not on the sign of a or the zeta16 phases; b16_schur.py, REPORT_N4_v2 section 2.2), so the same bounds hold for both (+2,16) and (-2,16). Integration checks: the six Schur runs rerun bit for bit with x, y stored and d = sqrt(x/y)/max exactly (N4-F8, check_schur_xy.py); exact Z[zeta16] inner products and norms of all 128 blocks (N4-F5, blocks16_exact_inner.py). Referee: independent arb spot checks, Schur rerun, cell-coverage check. Consistency: mu* <= 1.9154752 <= Lambda_free^{8V}; Line F 8E sector-4 complement radius 0.3825 <= 0.4916. Supersedes the N3 [CA*] values 1.965736 (8V) and 1.660338 (8E). Independent 2026-12-27 review: Archived finite cell coverage and outward scalar margins only; original full Arb matrices not rebuilt.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Free family {L_tau : tau in R/Z} with arbitrary sequences (contains every cat-map twist sequence), Line F certificate spaces (K0 = 4, rho_V = 1.2, rho_E = 0.8, beta = 2.5, letters |n| <= 60, Line F error terms delta, Delta, ||X|| uniform in the twist, BGS-TRACE-198). [CA] For every twist sequence and n, ||prod_{i<n} L_{tau_i}|| <= kappa_F Lambda^n with: 8V Lambda <= 1.9656353 < 2.00859 (arb tau-cell certificate b_arb_cert.py with the N3 extremal norm R = computations/verification/lineN3/logs/g_R_V_final.npy (sha256 3dec95e4...), 442 cells covering [0,1] exactly, max cell bound 1.9656276, penalty 7.7e-6, kappa = 4036); 8E Lambda <= 0.4915932 < 2.01046 (arb Schur test, Lemma S: D = diag(sqrt(x/y)) from stored float x, y > 0, f = sqrt(alpha beta) <= 0.4915878, ||R|| <= 13082, penalty 5.3e-6); 16V Lambda <= 2.9413897 < 3.04126 and 16E Lambda <= 0.4474396 < 3.04280 (Schur tests on the 128 exact (+-2,16) blocks of Lemma L16, BGS-TRACE-226: 16 cases x 8 blocks, 16 distinct actions, 2 permutation patterns, both parities PAR; tensor factor [P]: delta, Delta, ||X|| at most twice the scalar Line F bounds; penalties 3.9e-8 and 3.8e-7). Integration note I-1: the 16V core bound f = 2.94138957 plus penalty 3.9e-8 is 2.94138961 > 2.9413896 (the author's and referee's rounded value), so the registered bound is 2.9413897 (Lean Bgs.LineN4.lam16V_rounding, assembly). The (-) families: for (+-2,8), RK (BGS-TRACE-222, widened; scoped to (+-2,8)) is an isometry of H(rho, beta) mapping (C, a, tau) -> (-C, a - 4, tau) letterwise, so Lambda_free^{(-2,8)} = Lambda_free^{(+2,8)} (N3-F6). For (+-2,16), BGS-TRACE-222 is not used: the Schur certificate is sign-independent (the majorant M = sum_n |J_n(1.8)| |B_n| (x) P_n depends only on |C| = c0/2 and not on the sign of a or the zeta16 phases; b16_schur.py, REPORT_N4_v2 section 2.2), so the same bounds hold for both (+2,16) and (-2,16). Integration checks: the six Schur runs rerun bit for bit with x, y stored and d = sqrt(x/y)/max exactly (N4-F8, check_schur_xy.py); exact Z[zeta16] inner products and norms of all 128 blocks (N4-F5, blocks16_exact_inner.py). Referee: independent arb spot checks, Schur rerun, cell-coverage check. Consistency: mu* <= 1.9154752 <= Lambda_free^{8V}; Line F 8E sector-4 complement radius 0.3825 <= 0.4916. Supersedes the N3 [CA*] values 1.965736 (8V) and 1.660338 (8E). Independent 2026-12-27 review: Archived finite cell coverage and outward scalar margins only; original full Arb matrices not rebuilt. Fresh audit supplement: All five Schur-Arb checks and independent 442-cell hybrid core enclosure pass; all four caps retained under explicit IEEE binary64 BLAS model and inherited certified input tails. No equivalence to full pure-Arb SVD or fixed-pin asymptotic.",
       "closure_condition": null
     },
     {
@@ -15547,7 +15569,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 336
+          "line": 363
         }
       ],
       "primary_source_locators": [],
@@ -15574,7 +15596,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 322
+          "line": 349
         }
       ],
       "primary_source_locators": [],
@@ -15606,7 +15628,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 323
+          "line": 350
         }
       ],
       "primary_source_locators": [],
@@ -15647,7 +15669,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 324
+          "line": 351
         }
       ],
       "primary_source_locators": [],
@@ -15675,7 +15697,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 325
+          "line": 352
         }
       ],
       "primary_source_locators": [],
@@ -15702,7 +15724,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 326
+          "line": 353
         }
       ],
       "primary_source_locators": [],
@@ -15740,7 +15762,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 327
+          "line": 354
         }
       ],
       "primary_source_locators": [],
@@ -15772,7 +15794,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 321
+          "line": 348
         }
       ],
       "primary_source_locators": [],
@@ -15785,16 +15807,20 @@
       "evidence": [
         "evidence/executions/20261101/lineNgas/receipt.json",
         "record/audits/legacy_batch18_20261227/trace304310.md",
-        "evidence/executions/20261227/legacy_batch18/replay_legacy_trace304310_scalars.txt"
+        "evidence/executions/20261227/legacy_batch18/replay_legacy_trace304310_scalars.txt",
+        "record/audits/legacy_batch96_20261227/trace307-fresh.md",
+        "evidence/executions/20261227/legacy_batch96/trace307/README.md",
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
       ],
       "verifiers": [
         "computations/verification/lineN15/code/c3_mid.py",
-        "computations/verification/replay_legacy_trace304310_scalars.py"
+        "computations/verification/replay_legacy_trace304310_scalars.py",
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
       ],
       "formalization": [
         "formalization/Bgs/LineN15Arith.lean"
       ],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] IEEE binary64 with derived a-priori rounding bounds (standard model + libm <= 1 ulp): kappa_der < 5.879e-14, KAP = 1e-13 + 2u (Lean Bgs.LineN15.epsc_bound, kapd_bound, kap_slack); coded upper 5.144750e-7 <= 5.14476e-7 (dint_round). Referee arb confirmation 5.1447502e-7 (lineN15 section 1b). Superseded: c2_mid radii and 5.14415e-7 / 5.14416e-7. The Lemma D core tail G > 15 <= 1.56e-8 is [P+N] and not part of this claim. This is the CORE functional; the true functional is H4 (BGS-TRACE-302). Independent 2026-12-27 review: Independent exact postprocess of 1350 boxes, raw chain input vectors absent; partial fresh full replay.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] IEEE binary64 with derived a-priori rounding bounds (standard model + libm <= 1 ulp): kappa_der < 5.879e-14, KAP = 1e-13 + 2u (Lean Bgs.LineN15.epsc_bound, kapd_bound, kap_slack); coded upper 5.144750e-7 <= 5.14476e-7 (dint_round). Referee arb confirmation 5.1447502e-7 (lineN15 section 1b). Superseded: c2_mid radii and 5.14415e-7 / 5.14416e-7. The Lemma D core tail G > 15 <= 1.56e-8 is [P+N] and not part of this claim. This is the CORE functional; the true functional is H4 (BGS-TRACE-302). Independent 2026-12-27 review: Independent exact postprocess of 1350 boxes, raw chain input vectors absent; partial fresh full replay. Fresh audit supplement: Fresh exact scalar postprocessing on 1560 archived rows and 1350 pairs and 20 raw consistency samples. Regenerated defining arrays differ in SHA, hence no complete fresh archive equivalence.",
       "closure_condition": null
     },
     {
@@ -16149,7 +16175,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 343
+          "line": 370
         }
       ],
       "primary_source_locators": [],
@@ -16283,7 +16309,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 333
+          "line": 360
         }
       ],
       "primary_source_locators": [],
@@ -16361,7 +16387,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 319
+          "line": 346
         }
       ],
       "primary_source_locators": [],
@@ -16476,18 +16502,22 @@
       "evidence": [
         "evidence/executions/20261101/lineNgas/v5_integration/receipt.json",
         "record/audits/legacy_batch19_20261227/trace326332.md",
-        "evidence/executions/20261227/legacy_batch19/replay_legacy_trace326332_boxsum.txt"
+        "evidence/executions/20261227/legacy_batch19/replay_legacy_trace326332_boxsum.txt",
+        "record/audits/legacy_batch96_20261227/trace326-fresh.md",
+        "evidence/executions/20261227/legacy_batch96/trace326/README.md",
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
       ],
       "verifiers": [
         "evidence/executions/20261101/lineNgas/N21/REPORT_N21_v2.md",
         "evidence/executions/20261101/lineNgas/N21/code/final_delta.py",
         "evidence/executions/20261101/lineNgas/N21/logs/final_delta_v2.json",
-        "computations/verification/replay_legacy_trace326332_boxsum.py"
+        "computations/verification/replay_legacy_trace326332_boxsum.py",
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
       ],
       "formalization": [
         "formalization/Bgs/LineN21Arith.lean"
       ],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] + [CA-fp] (N21 v2 section 5; parts sum to 5.031288e-6 <= 5.0313e-6, Lean Bgs.LineN21.delta_true_sum). Not [CA]: the window chains are [CA-fp] (IEEE binary64, standard model + libm <= 1 ulp). Standing-package inputs taken as certified and not registered as dependencies (as for BGS-TRACE-307): the N8 n_cert constants (Pert/Xn/dPi/...), N13 V1-V3b, Line F F2 (BGS-TRACE-198) and the N6 symmetry. For comparison the core functional gives delta_int^core <= 5.14476e-7 (BGS-TRACE-307). Refereed lineN21 (bit-identical spot reruns, own aggregation), lineN21b (N_H table, budgets) and lineN22. Independent 2026-12-27 review: Exact outward disk redecision including all-G tail summation; original chain arrays unavailable, partial full replay.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] + [CA-fp] (N21 v2 section 5; parts sum to 5.031288e-6 <= 5.0313e-6, Lean Bgs.LineN21.delta_true_sum). Not [CA]: the window chains are [CA-fp] (IEEE binary64, standard model + libm <= 1 ulp). Standing-package inputs taken as certified and not registered as dependencies (as for BGS-TRACE-307): the N8 n_cert constants (Pert/Xn/dPi/...), N13 V1-V3b, Line F F2 (BGS-TRACE-198) and the N6 symmetry. For comparison the core functional gives delta_int^core <= 5.14476e-7 (BGS-TRACE-307). Refereed lineN21 (bit-identical spot reruns, own aggregation), lineN21b (N_H table, budgets) and lineN22. Independent 2026-12-27 review: Exact outward disk redecision including all-G tail summation; original chain arrays unavailable, partial full replay. Fresh audit supplement: Independent fresh tail and representative windows; exact aggregate upper retained with archived low/box entries. Full low/mid chain and exact equivalence to archived binary input pending.",
       "closure_condition": null
     },
     {
@@ -16513,19 +16543,23 @@
       "evidence": [
         "evidence/executions/20261101/lineNgas/v5_integration/receipt.json",
         "record/audits/legacy_batch19_20261227/trace326332.md",
-        "evidence/executions/20261227/legacy_batch19/replay_legacy_trace326332_boxsum.txt"
+        "evidence/executions/20261227/legacy_batch19/replay_legacy_trace326332_boxsum.txt",
+        "record/audits/legacy_batch96_20261227/trace327-fresh.md",
+        "evidence/executions/20261227/legacy_batch96/trace326/README.md",
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
       ],
       "verifiers": [
         "evidence/executions/20261101/lineNgas/N21/code/tail_DT.py",
         "evidence/executions/20261101/lineNgas/N21/logs/tail_DT_40_200_v2.json",
         "evidence/executions/20261101/lineNgas/referee/lineN21/code/ref_DT.py",
         "evidence/executions/20261101/lineNgas/referee/lineN21/code/rerun_tail_DT.py",
-        "computations/verification/replay_legacy_trace326332_boxsum.py"
+        "computations/verification/replay_legacy_trace326332_boxsum.py",
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
       ],
       "formalization": [
         "formalization/Bgs/LineN21Arith.lean"
       ],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] (after referee fixes F1/F2; step 4 written out, N21 v2 section 4) + [CA-fp] anchors + arb sums (tail_DT.py v2). Refereed lineN21 (independent rerun of tail_DT, ref_DT.py). Independent 2026-12-27 review: Analytic telescoping/Gronwall and tail proof reviewed; required original spectral/anchor arrays unavailable.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] (after referee fixes F1/F2; step 4 written out, N21 v2 section 4) + [CA-fp] anchors + arb sums (tail_DT.py v2). Refereed lineN21 (independent rerun of tail_DT, ref_DT.py). Independent 2026-12-27 review: Analytic telescoping/Gronwall and tail proof reviewed; required original spectral/anchor arrays unavailable. Fresh audit supplement: Full corrected D^T numerical tail freshly evaluated under historical CA-fp, regenerated input arrays and standing scalar assumptions; exact outward bound preserved. No new proof of archival binary-array equivalence.",
       "closure_condition": null
     },
     {
@@ -16688,7 +16722,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 322
+          "line": 349
         }
       ],
       "primary_source_locators": [],
@@ -16726,7 +16760,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 340
+          "line": 367
         }
       ],
       "primary_source_locators": [],
@@ -16785,7 +16819,10 @@
       "evidence": [
         "evidence/executions/20261101/lineNgas/v5_integration/receipt.json",
         "record/audits/legacy_batch19_20261227/trace333339.md",
-        "evidence/executions/20261227/legacy_batch19/replay_legacy_trace333339_replay.txt"
+        "evidence/executions/20261227/legacy_batch19/replay_legacy_trace333339_replay.txt",
+        "record/audits/legacy_batch96_20261227/trace335-fresh.md",
+        "evidence/executions/20261227/legacy_batch96/trace326/README.md",
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
       ],
       "verifiers": [
         "evidence/executions/20261101/lineNgas/N21/code/conv_c.py",
@@ -16793,12 +16830,13 @@
         "evidence/executions/20261101/lineNgas/N21/logs/f_postC_v2.json",
         "evidence/executions/20261101/lineNgas/referee/lineN21/code/rerun_convC_spot.py",
         "evidence/executions/20261101/lineNgas/referee/lineN21/logs/rerun_convC_spot.json",
-        "computations/verification/replay_legacy_trace333339_replay.py"
+        "computations/verification/replay_legacy_trace333339_replay.py",
+        "computations/verification/replay_legacy_fresh_certificate_receipts.py"
       ],
       "formalization": [
         "formalization/Bgs/LineN21Arith.lean"
       ],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] (N21 v2 section 2, verified line by line by referee lineN21) + [CA-fp] window numerics (conv_c.py, f_postC.py v2; IEEE standard model + libm <= 1 ulp), conditional on the certified inputs of N21 v2 section 7 (N8 n_cert constants, N13 V1-V3b, Line F F2, N6 symmetry), taken as certified as for BGS-TRACE-307. tau = dPi ||psi_T|| ||Phi_T|| < 6.1374e-4 (Lean Bgs.LineN21.tau_lt, den_tau_pos). Proves BGS-TRACE-322 a fortiori; does not use the N16 vector-chain code (defects F21-1/F21-3). Independent 2026-12-27 review: Two-sided projection conversion algebra and archived 1350 coded/1560 jobs scalar bounds; no fresh raw Arb chain.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] (N21 v2 section 2, verified line by line by referee lineN21) + [CA-fp] window numerics (conv_c.py, f_postC.py v2; IEEE standard model + libm <= 1 ulp), conditional on the certified inputs of N21 v2 section 7 (N8 n_cert constants, N13 V1-V3b, Line F F2, N6 symmetry), taken as certified as for BGS-TRACE-307. tau = dPi ||psi_T|| ||Phi_T|| < 6.1374e-4 (Lean Bgs.LineN21.tau_lt, den_tau_pos). Proves BGS-TRACE-322 a fortiori; does not use the N16 vector-chain code (defects F21-1/F21-3). Independent 2026-12-27 review: Two-sided projection conversion algebra and archived 1350 coded/1560 jobs scalar bounds; no fresh raw Arb chain. Fresh audit supplement: Fresh representative two-sided conversion and single windows; second-order projection term retained, archive chain coverage not fully replayed. Historical CA-fp not changed into all-Arb or Lean.",
       "closure_condition": null
     },
     {
@@ -16814,11 +16852,11 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 320
+          "line": 347
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 337
+          "line": 364
         },
         {
           "tex": "unified_sections/ch15_conclusion.tex",
@@ -16967,20 +17005,29 @@
         "BGS-TRACE-332",
         "BGS-TRACE-337"
       ],
-      "external_dependencies": [],
+      "external_dependencies": [
+        "EXT-UELTSCHI-2004-KP"
+      ],
       "evidence": [
         "evidence/executions/20261104/span_theorem/receipt.json",
         "record/audits/legacy_batch19_20261227/trace340346.md",
-        "evidence/executions/20261227/legacy_batch19/replay_legacy_trace340346_replay.txt"
+        "evidence/executions/20261227/legacy_batch19/replay_legacy_trace340346_replay.txt",
+        "mathematics/fixed-map/lineN_background_interplay_reconstruction.md",
+        "record/audits/legacy_batch96_20261227/trace340-fresh.md",
+        "evidence/executions/20261227/legacy_batch96/trace340/README.md",
+        "evidence/executions/20261227/legacy_batch96/trace340/guards.txt"
       ],
       "verifiers": [
         "computations/verification/lineN_span/code/crossover_sharp_bi.py",
         "computations/verification/lineN_span/logs/crossover_sharp_bi.json",
         "computations/verification/lineN_span/logs/crossover_sharp_bi.log",
-        "computations/verification/replay_legacy_trace340346_replay.py"
+        "computations/verification/replay_legacy_trace340346_replay.py",
+        "computations/verification/replay_legacy_trace03400340_reconstructed_kp.py"
       ],
-      "formalization": [],
-      "registered_boundary": "Setting: alpha = a + b sqrt2 in Z[sqrt2] \\ {0}, eps = 1 + sqrt2, lambda = eps^2, N(alpha) = a^2 - 2b^2, shell j: 2^j <= |N| < 2^{j+1}; mu = (sqrt2/4) alpha, theta_k = sigma+(mu) eps^k, conj theta_k = sigma-(mu) conj(eps)^k, theta_k + conj theta_k = T_k in Z, |theta_k conj theta_k| = |N|/8; red(x) = x - floor(x + 1/2) in [-1/2, 1/2), n_k = floor(theta_k + 1/2), E_k = n_k - 2 n_{k-1} - n_{k-2}; span = length of the word from the first to the last nonzero E_k; L(alpha) = log_eps(|N|/2); c_eps = log 2 / log eps = 0.786440 (0.7864397013573949). [P mod (M)] Hypothesis (M): the level-h_p coded gas after the interaction correction delta is a hard-core product-activity polymer system on Z/p (model polymers: support <= 3, l_M <= 7, per-site anchored activity A_M <= 1.03e-3 (N11); bad polymers: exclusion span + g0, g0 = 4), with bad-model gap interactions absent or inside delta and wrap-around polymers excluded; (M) is a residual [P-sketch], not covered by delta_true as registered. NOT PROVED: (M), and the per-site / factor-2 convention of A_M relative to the factor 2 of S_0. Proof [P mod (M)]: BI.1 cluster-expansion factorisation (Ueltschi 2004 Thm 1, external polymers), BI.2 tree bound with decorated activities <= u(gamma) e^{kappa(l + 7)}, kappa = e^{7c'} A_M e^{7c' + 7(a + S*) + S1*}, BI.3 KP condition S* + (S1* + 12 kappa)/5 <= a. Numbers (crossover_sharp_bi.py, mpmath dps 40, conditional also on H1-bad through C, V5 idealised additive terms): C = 0.082, J0 = 12: first prime 3389 at the minimal KP weight (a = 4.318e-3, kappa = 1.1112e-3, Stilde_0 = 3.51054e-4) and 3407 at the N20-style x1.02 iterate (a = 4.409e-3); C = 8.8e-4: 1409 (unchanged); C = 0.04: 1753; J0 = 14: 1831. Boundary note on BGS-TRACE-332: with BGS-TRACE-337 the H1 => H3 step needs only the shell-law half H1-bad, and is proved modulo (M) and the per-site normalisation; it is not an unconditional implication, and H1 stays open. No registered value or state (BGS-TRACE-325, 332, 333, 336, 301, 206) is changed. Independent 2026-12-27 review: Partial original P2 source missing; exact factorization conditional on M, inherited KP constants.",
+      "formalization": [
+        "formalization/Bgs/LegacyCertificateArithmetic.lean"
+      ],
+      "registered_boundary": "Setting: alpha = a + b sqrt2 in Z[sqrt2] \\ {0}, eps = 1 + sqrt2, lambda = eps^2, N(alpha) = a^2 - 2b^2, shell j: 2^j <= |N| < 2^{j+1}; mu = (sqrt2/4) alpha, theta_k = sigma+(mu) eps^k, conj theta_k = sigma-(mu) conj(eps)^k, theta_k + conj theta_k = T_k in Z, |theta_k conj theta_k| = |N|/8; red(x) = x - floor(x + 1/2) in [-1/2, 1/2), n_k = floor(theta_k + 1/2), E_k = n_k - 2 n_{k-1} - n_{k-2}; span = length of the word from the first to the last nonzero E_k; L(alpha) = log_eps(|N|/2); c_eps = log 2 / log eps = 0.786440 (0.7864397013573949). [P mod (M)] Hypothesis (M): the level-h_p coded gas after the interaction correction delta is a hard-core product-activity polymer system on Z/p (model polymers: support <= 3, l_M <= 7, per-site anchored activity A_M <= 1.03e-3 (N11); bad polymers: exclusion span + g0, g0 = 4), with bad-model gap interactions absent or inside delta and wrap-around polymers excluded; (M) is a residual [P-sketch], not covered by delta_true as registered. NOT PROVED: (M), and the per-site / factor-2 convention of A_M relative to the factor 2 of S_0. Proof [P mod (M)]: BI.1 cluster-expansion factorisation (Ueltschi 2004 Thm 1, external polymers), BI.2 tree bound with decorated activities <= u(gamma) e^{kappa(l + 7)}, kappa = e^{7c'} A_M e^{7c' + 7(a + S*) + S1*}, BI.3 KP condition S* + (S1* + 12 kappa)/5 <= a. Numbers (crossover_sharp_bi.py, mpmath dps 40, conditional also on H1-bad through C, V5 idealised additive terms): C = 0.082, J0 = 12: first prime 3389 at the minimal KP weight (a = 4.318e-3, kappa = 1.1112e-3, Stilde_0 = 3.51054e-4) and 3407 at the N20-style x1.02 iterate (a = 4.409e-3); C = 8.8e-4: 1409 (unchanged); C = 0.04: 1753; J0 = 14: 1831. Boundary note on BGS-TRACE-332: with BGS-TRACE-337 the H1 => H3 step needs only the shell-law half H1-bad, and is proved modulo (M) and the per-site normalisation; it is not an unconditional implication, and H1 stays open. No registered value or state (BGS-TRACE-325, 332, 333, 336, 301, 206) is changed. Independent 2026-12-27 review: Partial original P2 source missing; exact factorization conditional on M, inherited KP constants. Independent full conditional BI.1–3 proof reconstructed, including rooted-tree and simpler direct two-species KP bounds. Requires common per-type translation-invariant activity envelope and exact hard-core M, all label multiplicities included, no unbudgeted gap interactions, H1-bad for tail. Strict feasible boxes independently verified; no actual M or least prime proved.",
       "closure_condition": "A proof of hypothesis (M) for the level-h_p coded gas (in particular that bad-model gap interactions are absent or inside delta) and of the per-site / factor-2 normalisation of A_M consistent with S_0."
     },
     {
@@ -66635,6 +66682,13 @@
         "BGS-TRACE-335",
         "BGS-TRACE-336"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/lineN_background_interplay_reconstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/lineN_span_theorem.md",

@@ -2,8 +2,8 @@
 
 At the frozen historical snapshot ending in TRACE-1525, all 1589 claim entries have an explicit independent disposition.
 
-- Scoped analytic/refutation PASS: 1,534 (including conditional results in their stated domain and one verified refutation).
-- Partial checks: 10 (not promoted to complete verification).
+- Scoped analytic/refutation PASS: 1,537 (including conditional results in their stated domain and one verified refutation).
+- Partial checks: 7 (not promoted to complete verification).
 - Status-only open/pending: 45.
 - Untouched or missing current direct-source snapshots: 0.
 - Compiled source-identical Lean constituent links: 705 across 572 reviewed claims (not full formalization).
@@ -12,20 +12,19 @@ The canonical original Heisenberg-scale BGS target remains open. The complete sc
 
 ## Partial cases still requiring stronger evidence
 
-- **BGS-TRACE-173**: Partial fresh archival certification audit: 372 stored subcases and exact 2232 ball envelopes, safe padded global maxima; no fresh complete Arb run, raw serialized numbers not literal outward bounds; explicit arithmetic assumptions and distinct threshold for 2mχ. [Receipt](../legacy_batch12_20261227/review_receipt.json).
-- **BGS-TRACE-208**: Independent exact scalar redecision of eight archived padded contour certificates and input hashes; actual large matrices not rebuilt, Arb absent; fresh full audit partial. [Receipt](../legacy_batch13_20261227/review_receipt.json).
-- **BGS-TRACE-223**: Partial fresh audit of 134 archived spectral certificates, exact rational redecisions and hashes pass; raw large matrices not rebuilt. Correct inward eigenvalue upper endpoint to 1.2835952327 or weaker. [Receipt](../legacy_batch14_20261227/review_receipt.json).
-- **BGS-TRACE-290**: Green kernel sign/index corrected; max principle exact and archived CA rates not new Arb replay. [Receipt](../legacy_batch17_20261227/review_receipt.json).
-- **BGS-TRACE-295**: Archived finite cell coverage and outward scalar margins only; original full Arb matrices not rebuilt. [Receipt](../legacy_batch17_20261227/review_receipt.json).
-- **BGS-TRACE-307**: Independent exact postprocess of 1350 boxes, raw chain input vectors absent; partial fresh full replay. [Receipt](../legacy_batch18_20261227/review_receipt.json).
-- **BGS-TRACE-326**: Exact outward disk redecision including all-G tail summation; original chain arrays unavailable, partial full replay. [Receipt](../legacy_batch19_20261227/review_receipt.json).
-- **BGS-TRACE-327**: Analytic telescoping/Gronwall and tail proof reviewed; required original spectral/anchor arrays unavailable. [Receipt](../legacy_batch19_20261227/review_receipt.json).
-- **BGS-TRACE-335**: Two-sided projection conversion algebra and archived 1350 coded/1560 jobs scalar bounds; no fresh raw Arb chain. [Receipt](../legacy_batch19_20261227/review_receipt.json).
-- **BGS-TRACE-340**: Partial original P2 source missing; exact factorization conditional on M, inherited KP constants. [Receipt](../legacy_batch19_20261227/review_receipt.json).
+- **BGS-TRACE-173**: Fresh directed-rounding Arb checks of both archived extreme intervals and hardened max-rho check; all strict padded bounds survive. Entire 93-interval fresh run remains outstanding; no full CA/Lean promotion. [Receipt](../legacy_batch96_20261227/review_receipt.json).
+- **BGS-TRACE-208**: Actual E0 and V0 matrix and radius SHA identical to archived; E0 full strict contour freshly certified. Remaining seven contour certificates not freshly replayed. [Receipt](../legacy_batch96_20261227/review_receipt.json).
+- **BGS-TRACE-223**: Rebuilt eight raw matrices; dominant orbit count and radius-1e-7 disc, competing rest block strictly certified. Safe common upper 1.28359524, lower 1.28359503. Other certificates historically supported, not freshly replayed. No loss of growth conclusion. [Receipt](../legacy_batch96_20261227/review_receipt.json).
+- **BGS-TRACE-307**: Fresh exact scalar postprocessing on 1560 archived rows and 1350 pairs and 20 raw consistency samples. Regenerated defining arrays differ in SHA, hence no complete fresh archive equivalence. [Receipt](../legacy_batch96_20261227/review_receipt.json).
+- **BGS-TRACE-326**: Independent fresh tail and representative windows; exact aggregate upper retained with archived low/box entries. Full low/mid chain and exact equivalence to archived binary input pending. [Receipt](../legacy_batch96_20261227/review_receipt.json).
+- **BGS-TRACE-327**: Full corrected D^T numerical tail freshly evaluated under historical CA-fp, regenerated input arrays and standing scalar assumptions; exact outward bound preserved. No new proof of archival binary-array equivalence. [Receipt](../legacy_batch96_20261227/review_receipt.json).
+- **BGS-TRACE-335**: Fresh representative two-sided conversion and single windows; second-order projection term retained, archive chain coverage not fully replayed. Historical CA-fp not changed into all-Arb or Lean. [Receipt](../legacy_batch96_20261227/review_receipt.json).
 
 ## Independent restoration of three missing analytical modules
 
 TRACE-639, TRACE-641 and TRACE-658 have now been independently reconstructed and second-reviewed within their original narrow scopes. See [proof-restoration packet](../legacy_batch95_20261227/review_receipt.json). Finite guards and Lean constituents are not substitutes for the analytic proofs.
+
+TRACE-290 and TRACE-295 now have full fresh scoped numerical replays. TRACE-340 has a complete reconstructed *conditional* analytical argument; M and H1-bad remain unproved. See [fresh evidence packet](../legacy_batch96_20261227/review_receipt.json).
 
 ## Reproduction and evidence
 

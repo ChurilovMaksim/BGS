@@ -1,0 +1,21 @@
+# TRACE223: fresh dominant d=7 twisted-sector matrix reconstruction, count and disc certificates
+
+Status: partial fresh independent raw matrix audit. Successfully regenerated actual decisive block, freshly checked its top orbit and a competing rest block. No failure of registered theorem; fresh results warrant the same conservative rounded spectral interval, not an unjustified tighter decimal.
+
+## Minimal reproducible source inputs
+Original tracked lineJ/code/certG_build_sector.py, gstates_sector.py, rig_dom3b.py, rig_disc.py, rig_spec.py; exact supporting law.py and gstates.py from lineI/dom_v3. Copied to local /tmp directory, no source edits. Missing historical absolute paths fall through to local copies of required modules. Python 3.12.16, flint 0.8.0, NumPy 2.3.5, SciPy 1.17.0, OpenBLAS 0.3.30; original IEEE binary64, classical zgemm (non-Strassen) premise, Arb scalar enclosures, normal unoptimized interpreter. No claim to have independently verified BLAS library implementation.
+
+## Actual raw source matrices
+Original sector builder BGS_SECTOR=4, V m=9 a=+2 K0=5 rho=1.2 K=60 beta=2.5 Nmax=150 Rmax=40 full historical classes [1:3,2:1,0:1,1:2,1:5,0:3,1:0,0:2], dimension 1980. All 8 blocks regenerated, with bound fields delta1 2.2171994392475807e-13, delta2 3.6745198279649806e-13, Delta 7.818383652836023e-14, Xnorm 6.193619104222368, trace_norm 2688.868411141278 matching historical. The decisive class2:1 is b1 and its complex midpoint array has the historical exact SHA256 3a2e256f2e4363579888a1c4673a80e746578de99e2b14f786654ac8dbb0ea81. Five of eight midpoint hashes match historical exactly; fresh Arb radius arrays differ, as expected from changed flint version so **not** imported from archived run. Fresh certificates run using new Arb radii, not archived enclosures.
+
+## Fresh actual certificates
+- Dominant class2:1 (V_2_s4 b1): rig_dom3b.py contour R=.8, k=3, p=32, result count=3, F=[5.162700575e-7 +/- 2.24e-17] <1.
+- Same block small-disc rig_disc.py radius1e-7, p32, 4096 grid nodes, count=1, F=[0.1934367891 +/- 4.78e-11]<1. Fresh certified center 1.2795445310393632+0.10189336562494587i, magnitude enclosure [1.2835950327701122,1.2835952327701128]. Exact Z/3 symmetry from registered operator factor supplies the 3-element dominant orbit. Tighter radius1e-9 not established and 1e-8 fails F=1.9582063>1, consistent with historical negative control; neither is a counterexample to the 1e-7 certificate.
+- Other class1:3 V_2_s4 b0, actual original rest contour R=1.176, p=64: fresh strict F_R2=[1.639024276e-9 +/- 3.45e-19]<1.
+These computations use actual rebuilt matrices; no relying on SVD approximate eigenvalues alone. Count/disc certifiers use positive Neumann norm bounds, deflation residuals, and resolvent contour homotopy. Fresh exact verification in verify_results.py checks Arb printed test bounds, integer counts, and outward conservative common interval. Optimized interpreter fails closed.
+
+## Correct rounding and downstream implication
+Historical and fresh bounds jointly imply lower 1.28359503 and upper 1.28359524. The previously noted inward endpoint 1.28359523 is not valid as a rounded enclosure; even 1.2835952327 is not an enclosure of the fresh disc (fresh upper 1.2835952327701128). This is a decimal rounding issue only, not an observed failure of the true mathematical inequality. Use conservative common upper **1.28359524** as already used in preceding exact reassembly of TRACE225. Exact rational product of 1.28359503 with inherited μ* lower1.9154712 still ≥2.4586893, hence the growth factor ≥1.0184224 remains valid; no downstream loss under this correction.
+
+## Remaining
+This is not all 134 certificates (122 rests, 6 counts, 6 discs). Only one sector's eight raw matrices and three relevant certificates are freshly computed; the other archived records still rely on historical proof and the prior exact scalar redecision. Full rerun technically feasible by same copied builders and original script commands, after allocating requisite disk/time, but not performed in this tranche. Keep partial fresh audit status rather than promote all blocks. Scope is fixed k1 kick, η=2, m≡3 mod6 historical twisted sector, not a literal fixed-pin BGS limit.
