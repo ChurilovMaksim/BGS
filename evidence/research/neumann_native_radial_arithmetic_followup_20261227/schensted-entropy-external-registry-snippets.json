@@ -1,0 +1,66 @@
+{
+  "registry_row": {
+    "id": "EXT-SCHENSTED-1961-LDS",
+    "title": "Longest Increasing and Decreasing Subsequences",
+    "authors": [
+      "C. Schensted"
+    ],
+    "identifier": "DOI:10.4153/CJM-1961-015-3",
+    "pinned_version": "Canadian Journal of Mathematics 13 (1961), 179–191, original published 13-page PDF",
+    "locator": "Lemma 3 and following note, printed p. 182 (PDF p. 4); Theorems 2–3, printed p. 188 (PDF p. 10), and continuation proof p. 189 (PDF p. 11)",
+    "dependency_role": "finite permutation/tableau-pair and longest decreasing subsequence counting identity for relative Haar trace factorial moments only",
+    "mapping": "For the project Haar trace moment a_{N,r}=sum_{lambda partition r, length(lambda)<=N}(f^lambda)^2; Schensted counts permutations of r distinct letters via equal-shape standard-tableau pairs and identifies the number of rows with longest decreasing subsequence. Thus missing fraction 1-a_{N,r}/r! equals probability of a decreasing subsequence of length >=N+1 under uniform permutations. The project uses only elementary union bound binom(r,N+1)/(N+1)!, giving relative factorial asymptotic uniformly r<=CN; no asymptotic longest-subsequence law, limiting spectral statistic, or native dynamics claim imported.",
+    "project_sources": [
+      "mathematics/fixed-map/native-conditioned-moment-entropy-pin-envelope.md",
+      "literature/schensted-linear-haar-moment-source-attribution.md"
+    ],
+    "checked_on": "2026-12-27",
+    "source_url": "https://doi.org/10.4153/CJM-1961-015-3",
+    "metadata_audit": "<FUTURE_REVIEWED_CACHE_PATH>#EXT-SCHENSTED-1961-LDS"
+  },
+  "metadata_cache_new_record": {
+    "id": "EXT-SCHENSTED-1961-LDS",
+    "checked_on": "2026-12-27",
+    "accepted_registry_fields": {
+      "title": "Longest Increasing and Decreasing Subsequences",
+      "authors": [
+        "C. Schensted"
+      ],
+      "identifier": "DOI:10.4153/CJM-1961-015-3",
+      "pinned_version": "Canadian Journal of Mathematics 13 (1961), 179–191, original published 13-page PDF",
+      "locator": "Lemma 3 and following note, printed p. 182 (PDF p. 4); Theorems 2–3, printed p. 188 (PDF p. 10), and continuation proof p. 189 (PDF p. 11)",
+      "dependency_role": "finite permutation/tableau-pair and longest decreasing subsequence counting identity for relative Haar trace factorial moments only",
+      "mapping": "For the project Haar trace moment a_{N,r}=sum_{lambda partition r, length(lambda)<=N}(f^lambda)^2; Schensted counts permutations of r distinct letters via equal-shape standard-tableau pairs and identifies the number of rows with longest decreasing subsequence. Thus missing fraction 1-a_{N,r}/r! equals probability of a decreasing subsequence of length >=N+1 under uniform permutations. The project uses only elementary union bound binom(r,N+1)/(N+1)!, giving relative factorial asymptotic uniformly r<=CN; no asymptotic longest-subsequence law, limiting spectral statistic, or native dynamics claim imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native-conditioned-moment-entropy-pin-envelope.md",
+        "literature/schensted-linear-haar-moment-source-attribution.md"
+      ],
+      "additional_uses": null
+    },
+    "identity_status": "verified",
+    "field_coverage": {
+      "title": "verified",
+      "authors": "verified",
+      "identifier": "verified",
+      "version_date": "verified publisher bibliographic record and journal PDF",
+      "theorem_locator": "verified primary PDF printed pp.182,188–189"
+    },
+    "source_observations": {
+      "abstract_url": "https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/longest-increasing-and-decreasing-subsequences/B5098D9BC8B226C575402B971852C05E",
+      "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0008414X00013146",
+      "locator": "Lemma 3 and following note, printed p. 182 (PDF p. 4); Theorems 2–3, printed p. 188 (PDF p. 10), and continuation proof p. 189 (PDF p. 11)",
+      "observation_method": "Original publisher bibliographic record and 13-page PDF theorem text inspected 2026-12-27; no original-byte digest recorded."
+    },
+    "application_status": "scoped_application_checked",
+    "application_review": "For the project Haar trace moment a_{N,r}=sum_{lambda partition r, length(lambda)<=N}(f^lambda)^2; Schensted counts permutations of r distinct letters via equal-shape standard-tableau pairs and identifies the number of rows with longest decreasing subsequence. Thus missing fraction 1-a_{N,r}/r! equals probability of a decreasing subsequence of length >=N+1 under uniform permutations. The project uses only elementary union bound binom(r,N+1)/(N+1)!, giving relative factorial asymptotic uniformly r<=CN; no asymptotic longest-subsequence law, limiting spectral statistic, or native dynamics claim imported.",
+    "direct_claim_dependencies": [
+      "<ALLOCATED_ENTROPY_CLAIM_ID>"
+    ],
+    "transitive_claim_dependencies": [],
+    "project_sources": [
+      "mathematics/fixed-map/native-conditioned-moment-entropy-pin-envelope.md",
+      "literature/schensted-linear-haar-moment-source-attribution.md"
+    ]
+  },
+  "instructions": "Append new identity only if claim is promoted and replace explicit placeholders with final reviewed cache path/claim ID. Recompute graph closure from all current rows; preserve earlier source observations and accepted registry fields. Do not treat source as direct input for native dynamical estimates."
+}

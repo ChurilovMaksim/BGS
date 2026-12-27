@@ -120,8 +120,18 @@ def check_external_epoch(root, epoch):
              'EXT-BADEA-BECKERMANN-CROUZEIX-2009-ANNULUS',
              'EXT-ERDOS-TURAN-1948-DISCREPANCY',
              'EXT-BOWEN-1970',
-             'EXT-ADLER-1996',
-             'EXT-ZEHNDER-2019-TORUS-FP'}
+             'EXT-GRAF-VAGHI-2006',
+             'EXT-BISCIO-LAVANCIER-2016',
+             'EXT-GABRIELLI-2004',
+             'EXT-ASSIOTIS-2026',
+             'EXT-LEBLE-SERFATY-2017',
+             'EXT-KUIJLAARS-MINA-DIAZ-2019',
+             'EXT-COTLAR-COMEZ-2006',
+             'EXT-SIEMASZKO-WOJTKOWSKI-2011',
+             'EXT-NISSIM-2026-WEINGARTEN',
+             'EXT-SCHENSTED-1961-LDS',
+             'EXT-ZEHNDER-2019-TORUS-FP',
+             'EXT-ADLER-1996'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')

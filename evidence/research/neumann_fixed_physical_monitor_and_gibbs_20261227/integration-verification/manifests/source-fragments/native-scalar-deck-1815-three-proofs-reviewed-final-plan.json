@@ -1,0 +1,70 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": false,
+  "scope": "Final reviewed-input fragment for future TRACE1815, separate from current frozen main. Exact main source and both companions independently analytic PASS root + Pinned, author finite replays fail-closed -OO and both scoped Lean guards PASS. Future exact base/remote merge approval and all integrated gates remain separate; this is not remote repo edit.",
+  "claims": [
+    {
+      "id": "1815",
+      "proof": "native-compatible-exact-scalar-deck-symmetry-revised.md",
+      "companions": [
+        "native-compatible-angular-twirl-uniform-companion.md",
+        "native-compatible-charged-hilbert-schmidt-companion.md"
+      ],
+      "title": "Exact scalar-compatible deck covariance, actual generic-clock trace-phase equidistribution, angular twirl and charged representation HS comparison at fixed physical strength",
+      "dependencies": [
+        "496",
+        "502",
+        "522",
+        "1097",
+        "1330",
+        "1613",
+        "1745",
+        "1808"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "boundary": "Actual chosen ordinary integer-Weyl matrix return B_m(x)W_Jh, all real beta including literal N*tau. Exact scalar translation covariance and canonical-even parity sign, R^m mod41 order5 plus lift. Individual stabilizer K_m gives cyclic scalar order 41^(s_m−v(h))_+; conditional phase of nonzero trace invariant/relative against scalar-conjugation invariant events. Same coset projective spectrum laws; generic 5∤m one coset, exact equal projective spectrum laws across all h, but no selected pin. Uniform deck marking charge-k test bound O(p^(2v_p(k)) log²N/N) canonical, without logs even, all m. Generic scalar independent of starting x_0 and even-gauge W1 O(n/N); canonical weak circle convergence; LW nonzero trace every generic fibre at nonzero algebraic beta. Actual one-copy tightness uses TRACE1613 fixed Heisenberg band/clock corridor; no uniform integrability/radial law. Companion every bounded conjugation-invariant angular-Lipschitz test with constant L: actual uniform deck law vs independent scalar Haar twirl O(L log2N/sqrtN) canonical and O(L/sqrtN) even via weighted p-adic harmonics and squared-Fejer positive kernel. No arbitrary x-dependent phase gauge, pinned law, Haar gaps, BGS, total variation against continuous matrix law, or radial/projective Haar conclusion. Additional all-m/all-strength uniform marked deck ordinary homogeneous scalar-charge k nonzero representation moment: optional bounded scalar/conjugation-invariant G, normalized Hilbert--Schmidt expectation norm≤C||G||∞ p^(2v_p(k)) log²N/N canonical, without logs even, exact orthogonal Weyl-conjugate character projection and square-root coset gain. Normalized Schatten-r interpolation r≥2, defining representation ordinary op bound O(log²N/sqrtN) fixed charge±1. Generic m p∤k even exact HS factor1/N. No ordinary full op norm for arbitrary growing reps or balanced moment control.",
+      "evidence": [
+        "audit-native-scalar-deck-symmetry-angular-twirl-neumann.md",
+        "audit-native-scalar-deck-symmetry-angular-twirl-deck.md",
+        "audit-native-compatible-charged-hilbert-schmidt-neumann.md",
+        "audit-native-compatible-charged-hilbert-schmidt-deck.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-compatible-exact-scalar-deck-symmetry-replay.py",
+          "dest": "verify_neumann_native_compatible_scalar_deck_symmetry.py"
+        },
+        {
+          "file": "native-compatible-angular-twirl-replay.py",
+          "dest": "verify_neumann_native_compatible_angular_twirl.py"
+        },
+        {
+          "file": "native-compatible-charged-hilbert-schmidt-replay.py",
+          "dest": "verify_neumann_native_compatible_charged_hilbert_schmidt.py"
+        }
+      ],
+      "lean": [
+        "NativeScalarDeckSymmetryFinite",
+        "NativeChargedCosetFinite"
+      ],
+      "gate_scope": "Root independent exact primary+companion PASS. Author primary replay exact 4320 phase/alias,1800 stabilizer character,384 cyclotomic quadratic sums,1816 coset bounds,5 parity Fourier,150 numeric bare covariance,300 bare generic trace; -OO reject PASS. Author companion replay56 exact p-adic sums,12719 exact Fejer-square coefficients,11 numerical first moments; -OO reject PASS. Narrow primary finite Lean exact symplectic numerator and parity PASS, no sorryAx. Pinned independent main/angular PASS. No full analytic Lean proof. Pinned independent main/angular analytic PASS written receipt. Charged HS root analytic PASS, author replay385 group laws,539 projection cases,10 quadratic twirl,330088 coset support/Cauchy cases, -OO reject PASS, extra narrow Lean p-power exponents and finite congruence counts PASS no sorryAx. Charged HS exact independent Pinned analytic PASS. No remaining source-review blocker for this input fragment; future integrated source/format/verifier/Lean gates and parent freeze still required."
+    }
+  ],
+  "exact_source_sha256": {
+    "native-compatible-exact-scalar-deck-symmetry-revised.md": "90b994dee28a68f725b8284568022d591927a2ab650ca8bac6804b0d0affb867",
+    "native-compatible-angular-twirl-uniform-companion.md": "864a7828d708e2a4c7c0673da92fdc7f7037b49a71ae9f4781a35dae9f86f725",
+    "audit-native-scalar-deck-symmetry-angular-twirl-neumann.md": "a9388c0da5118f0c3d4a6e50074c19dfd027667ebb2a0699212271ad00188e66",
+    "native-compatible-exact-scalar-deck-symmetry-replay.py": "7b038354c6eca8840772e559c6bb7801e2281f93a317ab0da15be22a2ddead20",
+    "NativeScalarDeckSymmetryFinite.lean": "059367918d343e19ec74f85c5a5804d31ed188f1ed3afd0891bfd3b7ff8db5f7",
+    "native-compatible-angular-twirl-replay.py": "ec5cab5e7fb433d0d01d56637f07c16804a1fbb4f5fee132b605f7ab14bcf193",
+    "audit-native-scalar-deck-symmetry-angular-twirl-deck.md": "ccff4eadd06db8e12c68df2a2102b3a81152a4a7537144288db70f1286936d4b",
+    "native-compatible-charged-hilbert-schmidt-companion.md": "a34a57ba28cfb6d65f6019922b87c06d5627f82599e4082cd7a6f9b33d15e3f6",
+    "audit-native-compatible-charged-hilbert-schmidt-neumann.md": "f80139a8062e9d70a284e817af112b7b9793a2a90feb89f5cff0e3a25f5974d2",
+    "native-compatible-charged-hilbert-schmidt-replay.py": "3513d19a7a173e616689378d1407bee6f70fdf0ffbbe666ad0cbe6d5c9e8523e",
+    "NativeChargedCosetFinite.lean": "6936f5012ff0f704339e349d2c0ef1d62e157e84682cfd75f9ff1a4889ad4bd1",
+    "audit-native-compatible-charged-hilbert-schmidt-deck.md": "18b825866f9242d854aca23bcf228930bfd67576f700afa8b993558c6046278a"
+  }
+}

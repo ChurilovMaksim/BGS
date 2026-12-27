@@ -1,0 +1,335 @@
+{
+  "checked_commit": "db6a991c06709598f7c160caa5f00da86f935da0",
+  "checked_tree": "e99b906d7fada1cc960c02d911fe60f3acda1a7e",
+  "base_for_overlay": "74381ba36121129df0f249ac555951a9ff0726d2",
+  "scope": "published exact finite/numerical diagnostic scripts, not analytic theorem or full repo CI",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "scripts": [
+    {
+      "path": "computations/verification/verify_neumann_gibbs_integral_affine_factor_conditional_regularity.py",
+      "source_sha256": "eeb37d64cae2d789f4ca7a050c9d7446ac78da41e2afabb82596981f190879dd",
+      "canonical_sha256": "f5473043386eb14eb6b5e4d881a457632f4f00c487af337d6a32792dcd21eabf",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "8269fb08b524bc7c427abfcf6a261b2676f7ccddbce8947043c6825bb0ac57b9",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "d7986676240e68bdc5bc32e32627224464777bcbe095c8b58ab1f95e92062ffb",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "d7986676240e68bdc5bc32e32627224464777bcbe095c8b58ab1f95e92062ffb",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_neumann_native_compatible_angular_twirl.py",
+      "source_sha256": "ec5cab5e7fb433d0d01d56637f07c16804a1fbb4f5fee132b605f7ab14bcf193",
+      "canonical_sha256": "3d2950adcc7519df56fbea8970e73e894ada7cd5d724e9ddadebaf5d6af69399",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "33ec4bab0c2d30752feafb3482b1f404c82a210b3b52e88e68efe081b7fef492",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "c3b80cef5bea2930c4466556884fa1285d1461aee68f47e589fb7930272ab821",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "c3b80cef5bea2930c4466556884fa1285d1461aee68f47e589fb7930272ab821",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_neumann_native_compatible_charged_hilbert_schmidt.py",
+      "source_sha256": "3513d19a7a173e616689378d1407bee6f70fdf0ffbbe666ad0cbe6d5c9e8523e",
+      "canonical_sha256": "794b938822c4cb226785dc9b05398806bcd5b9d4361417adb6eaf9577217c6eb",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "88b18037adb4544b1c62eedfb3a10d860ffc570b431429d8a709e269d75e00b4",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "8e998417087f9ac416fb53e50f8970bacc7ce171e17add01a2b05727e8a44c8a",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "8e998417087f9ac416fb53e50f8970bacc7ce171e17add01a2b05727e8a44c8a",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_neumann_native_compatible_scalar_deck_symmetry.py",
+      "source_sha256": "7b038354c6eca8840772e559c6bb7801e2281f93a317ab0da15be22a2ddead20",
+      "canonical_sha256": "f5c8ee29387083f9992709bf31beded8ef14e1f81aa5b8586bb2856d7f908351",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "abae971155cb56bad76eccae67319da3ce457b16462c1ed3f47651e839267e14",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "d5e941b986dfd71b3149e791e8a49ada129b6ffa74b85792096177b9399e506f",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "d5e941b986dfd71b3149e791e8a49ada129b6ffa74b85792096177b9399e506f",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_neumann_native_gibbs_homoclinic_conditional_frostman.py",
+      "source_sha256": "f16f54793fd4e515302fe8046e48e6b2b52ede0e320fc248e8ce9a0fc80e5238",
+      "canonical_sha256": "06fac4a5e0659a461e75c14e4db023ed7005d2e30bf2ee74db6db7df74a77e00",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "fe5d40c4d8a23c855e55f2dbe7fd19c57ae4a04537f2e7c4f7983037991fdd8d",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "e8d5e3f3b4aa36960f56477b0411e9212e6e67490c2fcf7c68d246908b638c43",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "e8d5e3f3b4aa36960f56477b0411e9212e6e67490c2fcf7c68d246908b638c43",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_neumann_native_gibbs_homoclinic_conditional_net.py",
+      "source_sha256": "db4ca523968e4b958c7688432a99229d75cd4556d30bfbdab8c7e0b8e523e2ce",
+      "canonical_sha256": "8c525bb4f340a6fd195bb322cd06df3cab9873ffcae236f7d707664a17fea080",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "aaae8fbfa44fda751c0067122243fd3f8263f433e3dbeeb795cc8ec7770f06ff",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "6c994a44b295c635629ead83b7a5dc2545e9e6d5c362ea3ba7696da812d5686a",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "6c994a44b295c635629ead83b7a5dc2545e9e6d5c362ea3ba7696da812d5686a",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_neumann_native_hard_monitor_logarithmic_pressure_rank.py",
+      "source_sha256": "55a103656734efd29d41696e8499a492d26a9606ffc8f548cd5b9da80c635c29",
+      "canonical_sha256": "cbd387bc8647e6ee21facff44f8d26d799c69ba0984f13a6d16933bb9566e07a",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "3bd5df7ff9dd022aa11f988e02689548316155db5f5dd78f0577afd93adeeed4",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "dccff7166e2d8b061c19c98af76896ad8a6d922332f968aa89d1932aa58c4f8a",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "dccff7166e2d8b061c19c98af76896ad8a6d922332f968aa89d1932aa58c4f8a",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_neumann_native_hard_monitor_supercritical_collision_pressure_lower.py",
+      "source_sha256": "9bd80c11fe5b67f5bf41b645174ffc112056ef6c10064c3b8136402cd619fcd2",
+      "canonical_sha256": "27dfcdc8128d1687bee5155938a0f5b84a094a47ea144f097dc0616bda067a22",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "b8db4a82016d082a11c797694eb001712220c9770ce8b915d3639793a3854bfc",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "7a6f99a1a88381bddd1be6a089a17ec008d08d8ee4c4352974aefae73b92c473",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "7a6f99a1a88381bddd1be6a089a17ec008d08d8ee4c4352974aefae73b92c473",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_neumann_native_logarithmic_nonpair_gaussian_independent.py",
+      "source_sha256": "62f6dfc8775da5511dcebb87d8ff65ad4cc1cba52c87702ad8487089eda06ff1",
+      "canonical_sha256": "aebb3062edbf6cddd6f0fe68cace65bc12f19db64d240c6b2780cebfb3443298",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "1883471fbae762f2e0d428d87be7554adceeec6bec00a77ecec745c26a7042d4",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "f111d18e99e4c65e3bd7001158bcf70eb244db8b43a72f790b439cd8edd0a0fc",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "f111d18e99e4c65e3bd7001158bcf70eb244db8b43a72f790b439cd8edd0a0fc",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_neumann_native_logarithmic_nonpair_packet_filter.py",
+      "source_sha256": "f9abd298d63a1704a70d24c56535054ebc9615d41e27da29254c1a0dffc62532",
+      "canonical_sha256": "b2ce9fe8b00f759f6bf7c65ed7f13dec096efbf5d0891430847525ef10240cf5",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "af45c9b8d30d3873b06545e464922243dcbc59bf317bba6f4c082b094284a951",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "9dcee5261aa600e708afff27dea35bef7b35b5302bca8616d8e250482a67b7b6",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "9dcee5261aa600e708afff27dea35bef7b35b5302bca8616d8e250482a67b7b6",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_neumann_native_logarithmic_packet_filter_companions.py",
+      "source_sha256": "6b4be70759ac9726c11dbf1e38334f209bf8278d8eeab6d27bd8f7e76aaf249a",
+      "canonical_sha256": "835a7a22742338a9ad1bfc10febe8b23a9badef9a543cc18a4dc777fbdc9e1ba",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "6f39664771fd293aceacaeae64878e3a01fe271ecd4d88ebd18362dd58182217",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "3ab5ba66632b5dc505f18b81f26d146c14a70d1dd8c53af854b756d0935eb928",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "3ab5ba66632b5dc505f18b81f26d146c14a70d1dd8c53af854b756d0935eb928",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_neumann_native_nonpair_leaf_line_porosity.py",
+      "source_sha256": "d66981652dbe7e31f33031786ea908d4ae97206c6c27460a891c2d4e286d1aea",
+      "canonical_sha256": "295eff35a0350c37492c59ba8570671da28b10f82bbab06a559c4c4dc4041ee8",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "071817cb3b6a6efa863ee06fddf7ed8a25efa3abecc2f283c139d2aa454974aa",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "438769468f9328af6cdfca4c5fb958b858a46fbbf83b2d572c80d5cbfca5e85f",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "438769468f9328af6cdfca4c5fb958b858a46fbbf83b2d572c80d5cbfca5e85f",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_neumann_native_sum_graph_monitor_rank.py",
+      "source_sha256": "e3d654736f63ab35f68e7abe0ae83fd079c57e4e8c92f5a5bd10dc14c9f00ac2",
+      "canonical_sha256": "ef66bfacdd313328353fc6eb5081cbb7da8dcbfb722f68b61a12abf37362c5f2",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "1a005f2d2da503879ca0e4bcc68f90816b2ea958d8079c0abb86cdedf4313d65",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "b061b58d655107c3b026233de120b1000ac7e0109737f48b468b777bcb1a5f09",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "b061b58d655107c3b026233de120b1000ac7e0109737f48b468b777bcb1a5f09",
+          "pass_check": true
+        }
+      ]
+    }
+  ],
+  "passed": 39
+}

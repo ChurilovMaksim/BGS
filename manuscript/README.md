@@ -13,7 +13,7 @@ Two editions serve different purposes:
 
 SHA-256: `b51694a22c0740a938c24dae27c7c91ad2c5354308bfc50eb405c52f7627cdb4`.
 
-The recorded TeX input hashes match the checked-in source.
+**The TeX inputs have changed since this build.** The PDF is a historical snapshot until rebuilt.
 
 [Build receipt](current_snapshot.json). Typesetting verification does not certify mathematical truth.
 
