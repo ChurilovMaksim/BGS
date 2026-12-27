@@ -1,0 +1,12 @@
+Bgs/Trace212CompositeGauss.lean:140:2: error: Type mismatch
+  G_norm t tb (-↑k) ht hc
+has type
+  ∀ (β : ZMod d × ZMod d), ‖G t β‖ = ↑d
+but is expected to have type
+  ‖G t β‖ = ↑d
+'Bgs.Trace212CompositeGauss.g_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.Trace212CompositeGauss.G_zero_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.Trace212CompositeGauss.G_zero_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.Trace212CompositeGauss.conj_G_mul_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.Trace212CompositeGauss.G_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.Trace212CompositeGauss.G_norm_odd' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

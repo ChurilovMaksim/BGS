@@ -137,7 +137,7 @@ theorem G_norm_odd (hodd : Odd d) (t tb : ZMod d) (ht : t*tb=1)
   push_cast at hz
   have hc : (2 : ZMod d)*(-(k : ZMod d))=1 := by
     linear_combination -hz
-  exact G_norm t tb (-(k : ZMod d)) ht hc
+  exact G_norm t tb (-(k : ZMod d)) ht hc β
 
 #print axioms g_normSq
 #print axioms G_zero_split
