@@ -36,7 +36,7 @@ def acos_bounds(x):
  return t,t+x**49/49
 def trig():
  a,b=acos_bounds(F(1,5));c,d=acos_bounds(F(1,239))
- plo,phi=F(314159,100000),F(314160,100000)
+ plo,phi=F(314159265358979,10**14),F(314159265358980,10**14)
  assert 16*a-4*d>plo and 16*b-4*c<phi
  lo=[];hi=[]
  for r in range(21):
