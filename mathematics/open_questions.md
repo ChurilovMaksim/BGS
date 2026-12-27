@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+28 December twentieth wave: optimal linear local/global transport, actual anti-periodic retained seam, critical subgroup echo, all-order generator-phase log transport. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December nineteenth wave: sharp general L^s microscopic factorial transport hierarchy, arithmetic subgroup endpoint and stable phase coset bridge, tensor dual Wiener cost barrier. Native full signed target remains open; see exact scope in claims registry.
 
 
