@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1699 registered claims; latest TRACE: BGS-TRACE-1781.**
-Proved at stated scope: 1626; verification pending: 6; conditional: 24; open: 42; refuted: 1.
+**1707 registered claims; latest TRACE: BGS-TRACE-1789.**
+Proved at stated scope: 1634; verification pending: 6; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1789](mathematics/fixed-map/native-harmonic-shallow-entry-genus-corridor.md) | Bell insertion degree filtration gives dimension-sharp relative native shallow permutation entries and genus recovery | proved |
+| [BGS-TRACE-1788](mathematics/fixed-map/heisenberg-harmonic-relative-trace-moderate-deviations.md) | Harmonic partial Bell multiplicity trace-norm refinement, relative factorial trace moments and moderate deviations | proved |
+| [BGS-TRACE-1787](mathematics/fixed-map/heisenberg-harmonic-commutator-gauge-corridor.md) | Cumulative arithmetic pair-discrepancy collective gauge improves actual harmonic Heisenberg corridor | proved |
+| [BGS-TRACE-1786](mathematics/fixed-map/fixed-laplace-generic-rate-obstruction.md) | Baire-generic fixed Laplace rate obstruction, weak diffuse reference and regularity-sensitive smooth extension | proved |
+| [BGS-TRACE-1785](mathematics/fixed-map/native-signed-gap-poisson-localization.md) | Exact signed relative determinant-phase boundary primitive and localized weighted scalar parity target for actual half pins | proved |
+| [BGS-TRACE-1784](mathematics/fixed-map/native-first-clock-half-character-microscopic-separation.md) | Actual fixed first-clock arithmetic energy separation and projective unfolded Wasserstein gap among half-character pins | proved |
+| [BGS-TRACE-1783](mathematics/fixed-map/heisenberg-harmonic-kinetic-degree-corridor.md) | Exact harmonic Bell reduction and degree-proportional native kinetic gap give stronger compatible moment/genus corridor | proved |
+| [BGS-TRACE-1782](mathematics/fixed-map/heisenberg-commutator-adaptive-corridor.md) | Collective-commutator real block splitting enlarges actual compatible Heisenberg degree and genus corridor | proved |
 | [BGS-TRACE-1781](mathematics/fixed-map/elementary-abelian-deck-circuit-inverse.md) | Exact binary relation orbit fibres, anchored linear metric criterion and uniform physical quantum response inverse for elementary abelian deck signs | proved |
 | [BGS-TRACE-1780](mathematics/fixed-map/native-single-moment-metric-inverse.md) | Native single complete first one-step adjoint moment linear metric inverse at literal physical coupling | proved |
 | [BGS-TRACE-1779](mathematics/fixed-map/native-symbolic-prime-finite-budget.md) | Finite symbolic prime Frobenius coefficient uniqueness budget and all-Gauss-place improvement | proved |
@@ -136,14 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1776](mathematics/fixed-map/optimal-deleted-winding-large-sieve-obstruction.md) | Optimal finite deleted Fourier comparator and common-native spectral-field power obstruction (both nonnative) | proved |
 | [BGS-TRACE-1775](mathematics/fixed-map/native-unshadowed-odd-winding-operator-obstruction.md) | Actual anchored odd Fourier operator obstruction after rational, arbitrary-word and old-blank coherent deletion | proved |
 | [BGS-TRACE-1774](mathematics/fixed-map/native-arbitrary-calendar-convex-tube-winding.md) | Actual fixed-coupling signed real-calendar convex tube and disjoint-block winding library deletion | proved |
-| [BGS-TRACE-1773](mathematics/fixed-map/circular-gibbs-microscopic-transport-stability.md) | Deterministic full circular Gibbs heat-bath residual stability for every fixed positive Dyson beta | proved |
-| [BGS-TRACE-1772](mathematics/fixed-map/native-symbolic-prime-orbit-frobenius.md) | Exact marked symbolic prime-orbit Frobenius recovery of individual native pin intensities | proved |
-| [BGS-TRACE-1771](mathematics/fixed-map/native-prime-clock-projective-pin-extraction.md) | Exact rare prime-clock orbit and integer tomography inverse of the four physical projective pin spectra | proved |
-| [BGS-TRACE-1770](mathematics/fixed-map/native-one-step-calibrated-inverse.md) | Exact calibrated fixed-support one-step native inverse and dimension-uniform finite-feature physical-time metric | proved |
-| [BGS-TRACE-1765](mathematics/fixed-map/native-projective-character-heisenberg-rank-obstruction.md) | Actual native projective bounded-charge Heisenberg time Gram and uniform dephasing obstruction | proved |
-| [BGS-TRACE-1764](mathematics/fixed-map/native-effective-profile-clock-floor.md) | Effective literal native signed-charge phase separation and arbitrary relative-profile finite-clock Cesaro floor | proved |
-| [BGS-TRACE-1763](mathematics/fixed-map/native-arbitrary-mask-twist-gauge.md) | Exact arbitrary narrow-mask residual gauges and missing coherent winding signs in native all-twist singular data | proved |
-| [BGS-TRACE-1762](mathematics/fixed-map/native-unmeasured-marginal-escape-and-surgery-bandwidth.md) | Actual unmeasured marginal escape and macroscopic Weyl bandwidth of commuting pin surgery | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

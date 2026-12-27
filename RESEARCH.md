@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Harmonic kinetics and actual scalar obstructions:** TRACE-1782, TRACE-1783, TRACE-1784, TRACE-1785, TRACE-1786, TRACE-1787, TRACE-1788, TRACE-1789 provide stronger conditional weak-strength Heisenberg corridors and exact fixed-clock/relative signed phase results; fixed continuous Laplace rates generically fail. No unconditional pinned scalar asymptotic.
+
+
 **Native two-/single-moment inverse and finite symbolic prime budget:** TRACE-1778–1781 sharpen complete one-step native identification and calibrated stability, and quantify exact bounded symbolic coefficient uniqueness. These require actual one-step or exact symbolic input; no pinned scalar limit follows.
 
 

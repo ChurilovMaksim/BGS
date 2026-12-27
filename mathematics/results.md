@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1782](fixed-map/heisenberg-commutator-adaptive-corridor.md) Collective-commutator real block splitting enlarges actual compatible Heisenberg degree and genus corridor; [TRACE-1783](fixed-map/heisenberg-harmonic-kinetic-degree-corridor.md) Exact harmonic Bell reduction and degree-proportional native kinetic gap give stronger compatible moment/genus corridor; [TRACE-1784](fixed-map/native-first-clock-half-character-microscopic-separation.md) Actual fixed first-clock arithmetic energy separation and projective unfolded Wasserstein gap among half-character pins; [TRACE-1785](fixed-map/native-signed-gap-poisson-localization.md) Exact signed relative determinant-phase boundary primitive and localized weighted scalar parity target for actual half pins; [TRACE-1786](fixed-map/fixed-laplace-generic-rate-obstruction.md) Baire-generic fixed Laplace rate obstruction, weak diffuse reference and regularity-sensitive smooth extension; [TRACE-1787](fixed-map/heisenberg-harmonic-commutator-gauge-corridor.md) Cumulative arithmetic pair-discrepancy collective gauge improves actual harmonic Heisenberg corridor; [TRACE-1788](fixed-map/heisenberg-harmonic-relative-trace-moderate-deviations.md) Harmonic partial Bell multiplicity trace-norm refinement, relative factorial trace moments and moderate deviations; [TRACE-1789](fixed-map/native-harmonic-shallow-entry-genus-corridor.md) Bell insertion degree filtration gives dimension-sharp relative native shallow permutation entries and genus recovery. All within stated scopes.
+
+
 [TRACE-1778](fixed-map/native-two-moment-cubic-inverse.md), [TRACE-1779](fixed-map/native-symbolic-prime-finite-budget.md), [TRACE-1780](fixed-map/native-single-moment-metric-inverse.md) give exact/metric native inverse refinements and finite symbolic prime Frobenius coefficient uniqueness, with stated input hypotheses and thresholds.
 
 
@@ -1095,7 +1098,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1699 registered claims: 1626 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1707 registered claims: 1634 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1262,7 +1265,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1589 claims)
+### TRACE family (1597 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2855,5 +2858,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1779` | **PROVED** | Finite symbolic prime Frobenius coefficient uniqueness budget and all-Gauss-place improvement |
 | `BGS-TRACE-1780` | **PROVED** | Native single complete first one-step adjoint moment linear metric inverse at literal physical coupling |
 | `BGS-TRACE-1781` | **PROVED** | Exact binary relation orbit fibres, anchored linear metric criterion and uniform physical quantum response inverse for elementary abelian deck signs |
+| `BGS-TRACE-1782` | **PROVED** | Collective-commutator real block splitting enlarges actual compatible Heisenberg degree and genus corridor |
+| `BGS-TRACE-1783` | **PROVED** | Exact harmonic Bell reduction and degree-proportional native kinetic gap give stronger compatible moment/genus corridor |
+| `BGS-TRACE-1784` | **PROVED** | Actual fixed first-clock arithmetic energy separation and projective unfolded Wasserstein gap among half-character pins |
+| `BGS-TRACE-1785` | **PROVED** | Exact signed relative determinant-phase boundary primitive and localized weighted scalar parity target for actual half pins |
+| `BGS-TRACE-1786` | **PROVED** | Baire-generic fixed Laplace rate obstruction, weak diffuse reference and regularity-sensitive smooth extension |
+| `BGS-TRACE-1787` | **PROVED** | Cumulative arithmetic pair-discrepancy collective gauge improves actual harmonic Heisenberg corridor |
+| `BGS-TRACE-1788` | **PROVED** | Harmonic partial Bell multiplicity trace-norm refinement, relative factorial trace moments and moderate deviations |
+| `BGS-TRACE-1789` | **PROVED** | Bell insertion degree filtration gives dimension-sharp relative native shallow permutation entries and genus recovery |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

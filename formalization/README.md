@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[FirstClockHalfCharacterFinite](Bgs/FirstClockHalfCharacterFinite.lean), [FixedLaplaceCoherentMarksFinite](Bgs/FixedLaplaceCoherentMarksFinite.lean), [GaugeTraceOneSixthFinite](Bgs/GaugeTraceOneSixthFinite.lean), [HarmonicGaugeFinite](Bgs/HarmonicGaugeFinite.lean), [HarmonicShallowEntryFinite](Bgs/HarmonicShallowEntryFinite.lean), [HeisenbergCollectiveCommutatorFinite](Bgs/HeisenbergCollectiveCommutatorFinite.lean), [HeisenbergHarmonicKineticFinite](Bgs/HeisenbergHarmonicKineticFinite.lean), [HeisenbergRelativeTraceFinite](Bgs/HeisenbergRelativeTraceFinite.lean), [SignedGapPoissonFinite](Bgs/SignedGapPoissonFinite.lean) are finite arithmetic and exact identity gates only, not full formalizations of analytic results.
+
+
 [NativeTwoMomentCubicFinite](Bgs/NativeTwoMomentCubicFinite.lean), [SymbolicPrimeFiniteBudgetArithmetic](Bgs/SymbolicPrimeFiniteBudgetArithmetic.lean), [NativeSingletonMetricArithmetic](Bgs/NativeSingletonMetricArithmetic.lean) provide constituent exact finite carrier, divisibility and numerical threshold gates, not full formalizations of the analytic inverse or algebraic norm argument.
 
 
