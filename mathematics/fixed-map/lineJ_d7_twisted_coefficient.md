@@ -121,7 +121,7 @@ The total perturbation in the count/disc certificates is pertT ≈ 2.37e−10, d
 
 | class (sector, +2 / −2) | count certificate | disc certificate (r = 1e−7) |
 |---|---|---|
-| 2:1 (s4 / s0) | exactly 3 eigenvalues in \|z\| > 0.8 | \|μ₂:₁\| ∈ [1.2835950326, 1.2835952327] |
+| 2:1 (s4 / s0) | exactly 3 eigenvalues in \|z\| > 0.8 | \|μ₂:₁\| ∈ [1.2835950326, 1.28359524] |
 | 0:1 (s0 / s4) | 3 in \|z\| > 0.9 | \|μ₀:₁\| ≤ 1.2624308 |
 | 1:3 (s6 / s2) | 3 in \|z\| > 1.0 | \|μ₁:₃\| ≤ 1.2837144 |
 

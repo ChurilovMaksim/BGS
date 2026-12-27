@@ -437,7 +437,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-337](../mathematics/fixed-map/lineN_span_theorem.md) | proved | None registered | None registered | 4 |
 | [BGS-TRACE-338](../mathematics/fixed-map/lineN_span_theorem.md) | proved | `BGS-TRACE-337` | None registered | 0 |
 | [BGS-TRACE-339](../mathematics/fixed-map/lineN_span_theorem.md) | proved | `BGS-TRACE-337` | None registered | 0 |
-| [BGS-TRACE-340](../mathematics/fixed-map/lineN_span_theorem.md) | conditional | `BGS-TRACE-332`, `BGS-TRACE-337` | None registered | 1 |
+| [BGS-TRACE-340](../mathematics/fixed-map/lineN_span_theorem.md) | conditional | `BGS-TRACE-332`, `BGS-TRACE-337` | `EXT-UELTSCHI-2004-KP` | 1 |
 | [BGS-TRACE-341](../mathematics/fixed-map/lineN_span_theorem.md) | conditional | `BGS-TRACE-333`, `BGS-TRACE-336`, `BGS-TRACE-337`, `BGS-TRACE-340` | None registered | 0 |
 | [BGS-TRACE-342](../computations/verification/h6_p0/REPORT_P4_v2.md) | proved | None registered | None registered | 2 |
 | [BGS-TRACE-343](../computations/verification/h6_p0/REPORT_P4_v2.md) | conditional | `BGS-TRACE-289`, `BGS-TRACE-294`, `BGS-TRACE-296`, `BGS-TRACE-342` | None registered | 0 |

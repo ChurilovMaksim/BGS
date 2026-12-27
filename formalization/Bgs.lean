@@ -604,3 +604,5 @@ import Bgs.LegacyHammingDomain
 import Bgs.LegacyCriticalSquarefree
 
 import Bgs.LegacyPhysicalMaskArithmetic
+
+import Bgs.LegacyCertificateArithmetic

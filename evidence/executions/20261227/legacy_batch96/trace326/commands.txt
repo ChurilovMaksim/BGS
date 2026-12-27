@@ -1,0 +1,11 @@
+Working source: /tmp/bgs-audit-main (N21 v2, computations/verification/lineN8, N12–15).
+Inputs regenerated during TRACE307: /tmp/legacy-recheck307/N12/logs/a_ops.npz and adapted_norm_t0.0_k0.45.npz. N12/N14 symlink to 307; N15/rig.py and c3_mid.jsonl, N8/n8_cert_fam.json, N13/b_arb.json, N15/nh_table_rig_2048.json copied unchanged.
+For each N21 code file copy original and replace absolute /workspace/bgs-lineN prefix by /tmp/legacy-recheck326, prepend __debug__ fail-closed guard. For tail_DT.py replace nPiA/(abs_s-1) with nPiA/(mu_lo-1) (core spectral disk lower, see TRACE328 review).
+cd /tmp/legacy-recheck326/N21/code
+export PYTHONPATH=/tmp/legacy-recheck173/deps OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
+python conv_c.py test > ../../fresh_test.log
+python tail_DT.py 36 60 16 > ../../fresh_tail.log
+python sample.py > ../../fresh_samples.log
+cd ../..
+python verify.py > verify.log
+python -O verify.py  # required exit 1

@@ -27,7 +27,7 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1864 maintained proof notes; 10 topic views; 1589 core claim IDs.**
+**1865 maintained proof notes; 10 topic views; 1589 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1662 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1663 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -297,6 +297,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Lines M and N: conductor structure along m = 3p, the explicit range beyond Weil, and scarred conductors](../mathematics/fixed-map/lineMN_conductor_structure.md) | `BGS-TRACE-269` (proved); `BGS-TRACE-270` (proved); `BGS-TRACE-271` (proved); `BGS-TRACE-272` (proved); `BGS-TRACE-273` (proved); `BGS-TRACE-274` (open); `BGS-TRACE-275` (proved); `BGS-TRACE-276` (open); `BGS-TRACE-277` (proved); `BGS-TRACE-278` (proved); `BGS-TRACE-279` (proved); `BGS-TRACE-280` (proved); `BGS-TRACE-281` (proved); `BGS-TRACE-282` (open); `BGS-TRACE-283` (proved); `BGS-TRACE-284` (proved); `BGS-TRACE-285` (proved) |
 | [Lines N2–N4: the inherited level c = h_p as a periodic-orbit / pressure problem, certified Λ, and the isotropic obstruction](../mathematics/fixed-map/lineN2N4_inherited_level.md) | `BGS-TRACE-286` (proved); `BGS-TRACE-287` (open); `BGS-TRACE-288` (proved); `BGS-TRACE-289` (proved); `BGS-TRACE-290` (proved); `BGS-TRACE-291` (proved); `BGS-TRACE-292` (proved); `BGS-TRACE-293` (proved); `BGS-TRACE-294` (proved); `BGS-TRACE-295` (proved); `BGS-TRACE-296` (proved); `BGS-TRACE-297` (proved); `BGS-TRACE-298` (open) |
 | [Lines N5–N19b: the polymer-gas route to frozen R′ along m = 3p — a conditional reduction (Theorem R♯-mod v4 = v3 after lineN16 edits E1–E7)](../mathematics/fixed-map/lineN5N18_gas_conditional.md) | `BGS-TRACE-299` (conditional); `BGS-TRACE-300` (open); `BGS-TRACE-301` (open); `BGS-TRACE-302` (proved); `BGS-TRACE-303` (open); `BGS-TRACE-304` (open); `BGS-TRACE-305` (open); `BGS-TRACE-306` (open); `BGS-TRACE-307` (proved); `BGS-TRACE-308` (proved); `BGS-TRACE-309` (proved); `BGS-TRACE-310` (proved); `BGS-TRACE-311` (proved); `BGS-TRACE-312` (proved); `BGS-TRACE-313` (proved); `BGS-TRACE-314` (proved); `BGS-TRACE-315` (proved); `BGS-TRACE-316` (proved); `BGS-TRACE-317` (proved); `BGS-TRACE-318` (proved); `BGS-TRACE-319` (proved); `BGS-TRACE-320` (verification-pending); `BGS-TRACE-321` (proved); `BGS-TRACE-322` (proved); `BGS-TRACE-323` (proved); `BGS-TRACE-324` (verification-pending); `BGS-TRACE-325` (conditional); `BGS-TRACE-326` (proved); `BGS-TRACE-327` (proved); `BGS-TRACE-328` (proved); `BGS-TRACE-329` (proved); `BGS-TRACE-330` (proved); `BGS-TRACE-331` (proved); `BGS-TRACE-332` (conditional); `BGS-TRACE-333` (conditional); `BGS-TRACE-335` (proved); `BGS-TRACE-336` (open) |
+| [TRACE340 independent reconstruction of BI.2–3 (conditional; H1 and M remain open)](../mathematics/fixed-map/lineN_background_interplay_reconstruction.md) | Consult proof and full ledger |
 | [The balanced ε-digit span on ℤ[√2] (span theorem) and its effect on Prop. K](../mathematics/fixed-map/lineN_span_theorem.md) | `BGS-TRACE-337` (proved); `BGS-TRACE-338` (proved); `BGS-TRACE-339` (proved); `BGS-TRACE-340` (conditional); `BGS-TRACE-341` (conditional) |
 | [A Hölder obstruction to reversing the literal kicked cat](../mathematics/fixed-map/literal_cat_holder_symmetry_20261130.md) | Consult proof and full ledger |
 | [Signed trace filters extend finite dyadic spectral separation at the literal coupling](../mathematics/fixed-map/literal_fixed_coupling_trace_filters_20261130.md) | Consult proof and full ledger |

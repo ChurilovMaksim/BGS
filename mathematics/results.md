@@ -543,7 +543,7 @@ Limits: [TRACE-206](fixed-map/resonance_classification_lineG.md) (R′) stays op
   root of unity)/2. In the ρ = (2,8) + (−2,8) combination, the sectors 2 and 6 (including class 1:3) cancel exactly, and the sectors
   0 and 4 (classes 2:1 and 0:1) survive with |B| = |W|/2.
 * [TRACE-222](fixed-map/lineJ_d7_twisted_coefficient.md) (proved): sector-level antiunitary map.
-* [TRACE-223](fixed-map/lineJ_d7_twisted_coefficient.md) (proved, computer-assisted): |μ₂:₁| ∈ [1.28359503, 1.28359523], and |μ*μ₂:₁| ≥ 2.4586893 > √λ.
+* [TRACE-223](fixed-map/lineJ_d7_twisted_coefficient.md) (proved, computer-assisted): |μ₂:₁| ∈ [1.28359503, 1.28359524], and |μ*μ₂:₁| ≥ 2.4586893 > √λ.
 * [TRACE-224](fixed-map/lineJ_d7_twisted_coefficient.md) (proved; Lean core): window lemma.
 * [TRACE-225](fixed-map/lineJ_d7_twisted_coefficient.md) (proved, computer-assisted): **Theorem J**. The frozen d = 7, (±2,8) contribution to W′/m is
   ≥ K_j·1.0184224^m/m in absolute value, with each sign, for some m in every 6 consecutive members of each class j mod 168
@@ -1433,7 +1433,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-220` | **OPEN** | Line I: Conjecture R'_A (amended mean law with actual dilation-member values) for the k1 kick at eta = 2 |
 | `BGS-TRACE-221` | **PROVED** | Line J Prop J-C: exact sector law, exact leading d = 7 coefficient B_C, exact cancellation of sectors 2, 6 and survival of sectors 0, 4 for rho = (+-2,8) |
 | `BGS-TRACE-222` | **PROVED** | Line J: sector-level antiunitary map sigma(V^(-2)_{tau,a+4}) = conj sigma(V^(+2)_{tau,a}) (and likewise for E) for the (+-2,8) twisted sector operators, for every twist tau in R/Z and for every non-autonomous product (scope widened at the Lines N2-N4 integration) |
-| `BGS-TRACE-223` | **PROVED** | Line J: certified top-orbit and rest certificates for the d = 7 sector operators: \|mu_2:1\| in [1.28359503, 1.28359523], \|xi\| = \|mu* mu_2:1\| >= 2.4586893 > sqrt(lambda) |
+| `BGS-TRACE-223` | **PROVED** | Line J: certified top-orbit and rest certificates for the d = 7 sector operators: \|mu_2:1\| in [1.28359503, 1.28359524], \|xi\| = \|mu* mu_2:1\| >= 2.4586893 > sqrt(lambda) |
 | `BGS-TRACE-224` | **PROVED** | Line J window lemma: for theta in [theta_lo, theta_up] subset (0, pi], among N = ceil(2 pi/theta_lo) consecutive k some cos(alpha + k theta) >= cos(theta_up/2) and some <= -cos(theta_up/2) |
 | `BGS-TRACE-225` | **PROVED** | Line J Theorem J: the frozen d = 7, (+-2,8) contribution oscillates with growth >= 1.0184224^m: both signs in every 6 consecutive members of each class mod 168 (m == 3 mod 6) |
 | `BGS-TRACE-226` | **PROVED** | Line J3 Lemma L16: lifted trace formula for rho = (+-2,16) restricted to the exact 2-dimensional monomial blocks |

@@ -192,7 +192,7 @@ first prime 3299 (the registered 3307 is the same slope-2 majorant at the N20 ×
 Sensitivity of 3067 to S₀ × (0.99, 1, 1.01, 1.03, 1.10): 3037, 3067, 3109, 3181, 3463.
 C = 0.04: 1721. C = 8.8e-4: **1409** (unchanged).
 
-**Lemma BI (P2 `BACKGROUND_INTERPLAY.md`) [P mod (M)] (BGS-TRACE-340).** Under hypothesis (M) — the level-h_p
+**Lemma BI (BGS-TRACE-340, conditional).** The missing historical P2 analytical argument is replaced by the [independently reconstructed proof](lineN_background_interplay_reconstruction.md), which makes explicit the common translation-invariant type-by-type majorant and all anchor factors. The exact conditional factorisation and anchored sum estimates (not unconditional individual physical activities) hold with the stated scalar inequalities. The original missing P2 is not treated as an accessible authority. Under hypothesis (M) — the level-h_p
 coded gas is a hard-core product-activity polymer system on ℤ/p with model polymers (support
 ≤ 3, ℓ_M ≤ 7, per-site anchored activity A_M ≤ 1.03e-3) and bad polymers, with **bad–model gap
 interactions absent or inside δ**, wrap-around polymers excluded — one has the exact factorisation
@@ -202,7 +202,7 @@ activities bounded by u(γ)e^{κ(ℓ(γ)+7)}, and, when S* + (S₁* + 12κ)/5 �
 not covered by δ_true as registered), and the per-site / factor-2 normalisation of A_M relative
 to S₀'s factor 2. Numbers (C = 0.082, J₀ = 12): **3389** at the minimal KP weight
 (a = 4.318e-3, κ = 1.1112e-3, S̃₀ = 3.51054e-4) and **3407** at the N20-style ×1.02 iterate
-(a = 4.409e-3, S̃₀ = 3.51654e-4); both are valid sufficient primes under the stated hypotheses.
+(a = 4.409e-3, S̃₀ = 3.51654e-4); both are historical numerical conditional crossover values, not newly certified exact minima; the independent Arb feasibility tests use conservative parameter boxes and do not certify a least crossover prime.
 C = 0.04: 1753; J₀ = 13: 2237; J₀ = 14: 1831; A_M × 2: 3907; ℓ_M ≤ 8: 3433;
 C = 8.8e-4: **1409** (unchanged). Like-for-like, the charge moves 3.240e-4 → 3.511e-4 (+8.3%),
 i.e. +1.9% against the registered 3.4457e-4. The registered 3307 is not supported once the

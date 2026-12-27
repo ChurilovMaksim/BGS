@@ -17,7 +17,7 @@ This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one
 | refuted | 1 | Shown false as stated |
 | **total** | **1589** | |
 
-573 non-open claims link Lean 4 files, out of 530 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
+575 non-open claims link Lean 4 files, out of 531 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
 
 ## Headline results
 
@@ -356,7 +356,7 @@ Five integrations, each after an independent internal referee audit. They narrow
 | Claim | State | Result (short label) | Lean | Source |
 |---|---|---|---|---|
 | `BGS-TRACE-337` | **proved** | Span theorem (Theorem A) for the balanced eps-digit word on Z[sqrt2] | yes | [lineN_span_theorem.md](mathematics/fixed-map/lineN_span_theorem.md) |
-| `BGS-TRACE-340` | **conditional** | Lemma BI (background interplay), conditional on (M) | — | [lineN_span_theorem.md](mathematics/fixed-map/lineN_span_theorem.md) |
+| `BGS-TRACE-340` | **conditional** | Lemma BI (background interplay), conditional on (M) | yes | [lineN_span_theorem.md](mathematics/fixed-map/lineN_span_theorem.md) |
 | `BGS-TRACE-341` | **conditional** | Sharp-span Prop. K crossover rows, conditional on H1-bad | — | [lineN_span_theorem.md](mathematics/fixed-map/lineN_span_theorem.md) |
 | `BGS-TRACE-342` | **proved** | Lemma W: every prime q \| h_p has q = ±1 (mod 2p) | yes | [REPORT_P4_v2.md](computations/verification/h6_p0/REPORT_P4_v2.md) |
 | `BGS-TRACE-343` | **conditional** | Explicit H6 / Theorem C′ threshold (p ≥ 28,424,695 for 8V; p ≥ 3,934 for 8E), given squarefree h_p and u = 1 | — | [REPORT_P4_v2.md](computations/verification/h6_p0/REPORT_P4_v2.md) |
