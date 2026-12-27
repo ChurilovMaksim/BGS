@@ -88897,11 +88897,13 @@ We sharpen the pure-pairing bookkeeping by one elementary step already present i
 Use \(p=41,N=p^n,\ B(x)=e^{i\beta A(x)}M_N\) with the actual physical midpoint score in F6. Let \(\mathfrak M^{(2)}_{h,m}\) be the complete, balanced same-return superoperator in the common cover chart at each compatible deck h and time m, as in F6 (the average of conjugation by \((B_m(x)W_{Jh})^{\otimes2}\) on \(D_mx=h/N\)). The Haar moment is its orthogonal comparison projection \(\Pi_{\rm H}\) on the span of identity and swap in \(\mathcal K=\mathrm{End}((\mathbb C^N)^{\otimes2})\). The norm \(\|\cdot\|_{2\to2}\) below is the operator norm on this normalized Hilbert--Schmidt space; \(\|\cdot\|_1\) is the strong trace norm of this \(N^4\)-dimensional \textbf{superoperator}, without normalization.
 
 There are fixed absolute \(C,c_0>0\) (depending on the native score and cat but not \(N,\beta,h,m\)) such that all sufficiently large tower N and all real \(0<|\beta|\le10^{-12}\), all compatible h and all integers \(m\ge1\) satisfy \[
+\begin{aligned}
   \|\mathfrak M^{(2)}_{h,m}-\Pi_{\rm H}\|_{2\to2}
-        \le C\exp[-c_0 g_N(\beta)(m-1)],\qquad
+        &\le C\exp[-c_0 g_N(\beta)(m-1)],\\
   \|\mathfrak M^{(2)}_{h,m}-\Pi_{\rm H}\|_1
-        \le C N^4\exp[-c_0g_N(\beta)(m-1)],
- \quad g_N(\beta)={\beta^2\over(1+\sqrt N\,\beta^2)^2}.
+        &\le C N^4\exp[-c_0g_N(\beta)(m-1)],\\
+ g_N(\beta)&={\beta^2\over(1+\sqrt N\,\beta^2)^2}.
+\end{aligned}
  \tag{1}
 \] In particular at \(m\ge aN\), fixed \(a>0\), the conditional 2\ensuremath{\to}2 error tends uniformly to zero for \textbf{every} vanishing sequence \(\beta\to0\) for which \(N\beta^2\to\infty\), even \(\beta=1/\log\log(3N)\) eventually. For the unnormalized superoperator trace norm, hence also the unnormalized fourth trace moment, this proof gives superpolynomial convergence if \[
       {\min(N\beta^2,\ |\beta|^{-2})\over\log(2N)}\longrightarrow\infty.
@@ -89026,9 +89028,11 @@ Let \(p=41,N=p^n\to\infty\), and take the native centered score, \(\beta=Nt\), a
         \mathscr R(B_m(x)W_{Jh}),\qquad
  \mathscr R(U)X=U^{\otimes2}X(U^{\otimes2})^* .
 \] This is a superoperator on normalized Hilbert--Schmidt \(\mathcal K\) of dimension \(N^4\). Write \(H\) for the Haar projection onto \(I,\mathrm{Swap}\), and \[
- X_N=N\beta_N^2,\quad {\cal I}_N=\{m\in\mathbb Z:5N/4\le m\le7N/4\},\quad
- d_N=\sup_{h,\ m\in{\cal I}_N}\|{\cal M}_{h,m}-H\|_{2\to2},\qquad
+\begin{gathered}
+ X_N=N\beta_N^2,\quad {\cal I}_N=\{m\in\mathbb Z:5N/4\le m\le7N/4\},\\
+ d_N=\sup_{h,\ m\in{\cal I}_N}\|{\cal M}_{h,m}-H\|_{2\to2},\\
  s_N=\sup_{h,\ m\in{\cal I}_N}\|{\cal M}_{h,m}-H\|_1 .
+\end{gathered}
 \] Here the suprema run over every compatible deck, and the 1-norm is \textbf{unnormalized trace norm of the superoperator}, not the physical matrix norm. For every real sequence \(|\beta_N|\le10^{-12}\), allowing fixed nonzero small phases, arbitrary oscillation and zeros: \[
  \boxed{\quad d_N\longrightarrow0\quad\Longleftrightarrow\quad
                          X_N\longrightarrow\infty .\quad}        \tag{1}
@@ -89049,10 +89053,11 @@ Put \(\kappa=55/41,\ m_*=\kappa N=11(5N/41)\), \(\sigma_g^2=1650797/4000000\), a
 \] Here \(\operatorname{tr}_N=\operatorname{Tr}/N\), and the denominator has modulus one but is not assumed to be exactly 1 or to converge. At \(b=0\) one has \(d_N\to1\) along the subsequence. At \(b>0\) (3) is a lower bound for the channel distance: we do \textbf{not} identify its entire critical limiting moment or its largest singular value.
 
 There is a genuine weak-versus-strong separation: \[
- 1\ll X_N\ll\log N\quad\Longrightarrow\quad
- d_N\to0,\qquad
+\begin{gathered}
+ 1\ll X_N\ll\log N\quad\Longrightarrow\quad d_N\to0,\\
  s_N\ge(1+o(1))N^4e^{-a_*X_N}-2=N^{4-o(1)}\ \text{in lower-bound order}.
-                                                                 \tag{4}
+\end{gathered}
+ \tag{4}
 \] The conditional scalar fourth trace moment diverges at the same witness. More generally, if \[
  \limsup {X_N\over\log N}
      <{4\over a_*}={65600000\over18158767}\simeq3.61258008,
@@ -89070,7 +89075,7 @@ For \(N^{-1/4}\le|\beta|\le10^{-12}\), invoke the all-odd, fixed-small-strength 
 
 \subsection{3. Exact coherent witness on the correct deck and clock}\label{bgs-trace-1722-exact-coherent-witness-on-the-correct-deck-and-clock}
 
-The primary source for this lower argument is TRACE1609, native\_coherent\_magnetic\_deck\_factor\_finite\_floor.md, §1 (1), §2 (3)--(4) and §3, as certified on the PR-519 frontier. Its identity concerns the \textbf{complex} single-chart amplitudes with ordinary specified Weyl lifts: \[
+The primary source for this lower argument is TRACE1609, native\_\allowbreak coherent\_\allowbreak magnetic\_\allowbreak deck\_\allowbreak factor\_\allowbreak finite\_\allowbreak floor.md, §1 (1), §2 (3)--(4) and §3, as certified on the PR-519 frontier. Its identity concerns the \textbf{complex} single-chart amplitudes with ordinary specified Weyl lifts: \[
     \mathbb E[\operatorname{Tr}(B_m(x)W_{Jh})\mid D_mx=h/N]
              =Z_{N,m}(\beta)\operatorname{Tr}(M_N^mW_{Jh}).       \tag{6}
 \] The scalar magnetic factor is dimension-uniform: \[
