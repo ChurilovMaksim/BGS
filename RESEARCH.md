@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Exact native algebraic rigidity:** TRACE-1740–1745 establish native half-character complete-law nonidentifiability, single-root and ordered-gap inverse rigidity, full S_N secular monodromy, arbitrary signed charge-profile rigidity and complete relative phase nonrelation to each nontrivial combined alternative. Exact late laws are not quantitative Heisenberg universality.
+
+
 **Critical law and growing degree:** TRACE-1730–1734 recover a rigorous polynomial-clock growing-genus Haar transfer and, independently, exact conditional critical semigroup and sharp full two-copy operator-norm profile for bounded N beta²; growing-degree Heisenberg effective law is not a Haar or relative genus limit.
 
 

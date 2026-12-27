@@ -607,3 +607,7 @@ import Bgs.GrowingGenusFiniteExterior
 import Bgs.CriticalTwoCopyProfileFiniteCore
 
 import Bgs.GrowingCriticalDegreeFinite
+
+import Bgs.HalfCharacterDeckFinite
+import Bgs.OrderedGapWallFinite
+import Bgs.NativeFullSymmetricWallFinite

@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1740](fixed-map/half-character-deck-rigidity.md), [TRACE-1741](fixed-map/single-root-projective-rigidity.md), [TRACE-1742](fixed-map/ordered-gap-projective-rigidity.md), [TRACE-1743](fixed-map/native-full-symmetric-wall.md), [TRACE-1744](fixed-map/native-same-profile-rigidity.md), [TRACE-1745](fixed-map/native-complete-relative-phase-independence.md) give exact structural native spectral rigidity and relative phase nonrelation. No fixed physical asymptotic inference.
+
+
 [TRACE-1730](fixed-map/growing-genus-polynomial-resolvent.md) proves polynomial-clock relative Weingarten coefficient transfer. [TRACE-1731](fixed-map/critical-window-effective-channel.md), [TRACE-1732](fixed-map/critical-two-copy-norm-profile.md), [TRACE-1733](fixed-map/growing-degree-critical-effective-law.md), [TRACE-1734](fixed-map/critical-normalized-trace-concentration.md) give the full critical effective operator, sharp norm and normalized trace laws.
 
 
@@ -1080,7 +1083,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1671 registered claims: 1590 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1677 registered claims: 1596 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1247,7 +1250,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1561 claims)
+### TRACE family (1567 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2812,5 +2815,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1732` | **PROVED** | Exact native critical Heisenberg full two-copy Haar operator-norm profile |
 | `BGS-TRACE-1733` | **PROVED** | Actual critical Heisenberg effective law for growing balanced degree |
 | `BGS-TRACE-1734` | **PROVED** | Uniform critical normalized complex trace concentration on the actual compatible fibre |
+| `BGS-TRACE-1740` | **PROVED** | Native half-character exact full conditional-law nonidentifiability and algebraic canonical separation |
+| `BGS-TRACE-1741` | **PROVED** | Native projective secular rigidity from a single algebraically scaled common root |
+| `BGS-TRACE-1742` | **PROVED** | Native ordered-gap two-transitivity, irreducibility and projective inverse rigidity |
+| `BGS-TRACE-1743` | **PROVED** | Full symmetric native secular monodromy from an isolated 41-adic actual wall |
+| `BGS-TRACE-1744` | **PROVED** | Arbitrary same signed charge-profile inverse spectral rigidity |
+| `BGS-TRACE-1745` | **PROVED** | Complete relative projective phase nonrelation to each combined Galois/half-character alternative |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

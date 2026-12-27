@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+`HalfCharacterDeckFinite`, `OrderedGapWallFinite` and `NativeFullSymmetricWallFinite` verify finite native residue, character, signed support and isolated-wall arithmetic. Full monodromy, resultant specialization and analytic gluing remain mathematical proofs.
+
+
 `GrowingGenusFiniteExterior` and `CriticalTwoCopyProfileFiniteCore` verify finite algebra, coefficient and conductor margins, not the analytic operator laws.
 
 

@@ -43018,6 +43018,198 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1740",
+      "title": "Native half-character exact full conditional-law nonidentifiability and algebraic canonical separation",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/half-character-deck-rigidity.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-1097",
+        "BGS-TRACE-1241",
+        "BGS-TRACE-1310",
+        "BGS-TRACE-1516",
+        "BGS-TRACE-1613"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_native_rigidity_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_half_character_deck.py",
+        "computations/verification/verify_neumann_half_character_deck_independent.py"
+      ],
+      "boundary": "Four actual half-character translates of the native finite Fourier symbol, identical complete conditional matrix-return laws at each compatible h and all clocks/orders, and identical marks trivial on the half lattice. At N=41^n every nonzero algebraic strength, 1 and four canonical values are Q-linearly independent; nonresonant single-clock and bare Galois susceptibility scope as in proof. Exact not metric or different limiting law.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/HalfCharacterDeckFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1741",
+      "title": "Native projective secular rigidity from a single algebraically scaled common root",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/single-root-projective-rigidity.md",
+      "dependencies": [
+        "BGS-TRACE-826",
+        "BGS-TRACE-1097",
+        "BGS-TRACE-1516",
+        "BGS-TRACE-1740"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_native_rigidity_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_half_character_deck.py",
+        "computations/verification/verify_neumann_ordered_gap_wall.py"
+      ],
+      "boundary": "Under registered toric irreducibility scope, a single shared literal eigenphase up to nonzero algebraic scaling forces full analytic projective spectral equality via resultant and Lindemann-Weierstrass. Combined nontrivial half/Galois alternatives share no algebraic eigenvalue ratio; no approximate or Heisenberg bound.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/OrderedGapWallFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1742",
+      "title": "Native ordered-gap two-transitivity, irreducibility and projective inverse rigidity",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/ordered-gap-projective-rigidity.md",
+      "dependencies": [
+        "BGS-TRACE-826",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1097",
+        "BGS-TRACE-1516",
+        "BGS-TRACE-1740",
+        "BGS-TRACE-1741"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_native_rigidity_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_ordered_gap_wall.py",
+        "computations/verification/verify_neumann_profile_rigidity_independent.py"
+      ],
+      "boundary": "Actual wall pair-character theorem yields two-transitive secular gluing, distinct gaps and irreducible ordered-gap polynomial in the joint torus. One algebraically scaled gap match forces analytic projective spectral equality or reflection, as scoped. All combined nontrivial alternatives exact gap-ratio separation; fixed-N late Cesaro cross covariance, not m~N.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/OrderedGapWallFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1743",
+      "title": "Full symmetric native secular monodromy from an isolated 41-adic actual wall",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-full-symmetric-wall.md",
+      "dependencies": [
+        "BGS-TRACE-826",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1097",
+        "BGS-TRACE-1742"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_native_rigidity_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_full_symmetric_wall.py",
+        "computations/verification/verify_neumann_profile_rigidity_independent.py"
+      ],
+      "boundary": "For every N=41^n in registered native toric certificate range, isolated actual tied pair direction (16,22) and unequal slope valuation lift yield transposition; two-transitivity gives S_N on joint torus and actual algebraic specialization field. Nonconstant signed charge orbit polynomials irreducible of multinomial degree via native projective independence, not numerical spacing.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullSymmetricWallFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1744",
+      "title": "Arbitrary same signed charge-profile inverse spectral rigidity",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-same-profile-rigidity.md",
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1097",
+        "BGS-TRACE-1742",
+        "BGS-TRACE-1743"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_native_rigidity_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_profile_rigidity_independent.py"
+      ],
+      "boundary": "One actual nonconstant integer charge-pattern product match up to nonzero algebraic scalar implies full analytic pattern orbit matching and projective spectral equality or inversion; repeated/divisible signatures included via centered permutahedron root-line automorphism and monodromy phase elimination. No generic metric claim.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullSymmetricWallFinite.lean",
+        "formalization/Bgs/OrderedGapWallFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1745",
+      "title": "Complete relative projective phase nonrelation to each combined Galois/half-character alternative",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-complete-relative-phase-independence.md",
+      "dependencies": [
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1097",
+        "BGS-TRACE-1740",
+        "BGS-TRACE-1742",
+        "BGS-TRACE-1743",
+        "BGS-TRACE-1744"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_native_rigidity_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_profile_rigidity_independent.py"
+      ],
+      "boundary": "At N=41^n in native certificate range and every nonzero algebraic strength, ratio of any alternate integer charge-product to any nonconstant original integer charge-product is transcendental for every one nontrivial combined Galois/half-boundary choice, including differing profiles. Full native projective Haar late orbit closure is independent of alternative own projective closure; no simultaneous many-alternative or quantitative Heisenberg claim.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullSymmetricWallFinite.lean",
+        "formalization/Bgs/OrderedGapWallFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
