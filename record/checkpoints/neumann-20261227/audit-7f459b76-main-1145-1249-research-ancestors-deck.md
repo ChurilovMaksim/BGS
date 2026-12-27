@@ -1,0 +1,30 @@
+# Independent historical-ancestor impact audit: main 1d44a612 → 7f459b760
+
+**PASS, no new mathematical ancestor blocker for the frozen 128 research additions.** Inspected exact GitHub compare of `1d44a61214b7a75b09450c1dc75618d64c90e430` to `7f459b76009c62b62f349e4ec7b666bb69cd87e9` (ahead by two commits; historical PR #545 merge), the exact eight changed mathematics patches from the pinned merge-commit payload, and the historical registry slice for TRACE1145–1249 directly from latest-main blob `b81d441700fa8bf96f5b72cceabfdd7395e75912`. Independently compared the latter against old main registry and the frozen prior consolidation tree `a7c5220d9a4c0a8ece15f19a0bf9ab2f70568219`. This is a source/ancestor impact audit, not the forthcoming new combined-tree preservation or CI/typeset receipt.
+
+## Exact mathematics changes and descendant check
+
+- TRACE1152 `native_force_delay_soft_gate_and_exceptional_template_entropy.md`: replaces macro-block count 64r by C_zeta r for the fixed separation, and corresponding signed 2^{C_zeta r}/3^{C_zeta r} entropy factors. Original fixed macro threshold may give 64, but general fixed separation only requires a finite constant. The same O(r) entropy is absorbed against stronger r loglog N suppression; no change to mask/soft block mathematical interface. No descendants among the 128 additions.
+- TRACE1158 `complete_critical_clock_profile.md`: nine added lines/two deleted clarify complement notation M=L=N²/H, normalized μ_N and σ_N, F=f, and use K=floor(N/q) for packet multiplicity (rather than overloaded L). Sharpness requires the explicit H/q→1 cutoff; the primary super-Heisenberg profile, signed density and W6 are unchanged. No direct new users; 38 transitive descendants via existing older 1159/1182/1183/1294. Replacing the packet count notation and clarifying sharpness cutoff cannot alter the genuine native profile; nonnative comparison is correctly scoped.
+- TRACE1165 `quantitative_bispectrum_bandwidth_stability.md`: the W1 upper bound tending to zero under bandwidth growth and small moment error is sufficient, not necessary for actual displacement. No bound changes; no new descendant.
+- TRACE1179 `split_rare_clusters_power_wide_clock_divergence.md`: clarifies the general cluster comparison as two-sided Fejér energy minus zero clock, with the (1−o(1)) close-pair factor; positive clocks alone receive half the estimate. Earlier actual logarithmic exponent statement is unchanged, and there is no new descendant.
+- TRACE1195 `native_quantitative_translated_all_fixed_lag_polynomial_twirl.md`: relocates a private note citation to actual admitted TRACE1178 source §§1–5. Neither phase formula nor uniform finite translated-lag estimate changes. No direct new uses, 123 transitive descendants. This is a citation correction, not a mathematical weakening.
+- TRACE1197 `native_time_dependent_marked_edge_joint_growth.md`: replaces private note locators by actual admitted TRACE1193 and TRACE1185 repository paths. Uniform nonautonomous marked product and exact signed recurrence deletion scope unchanged. No direct new users, 123 transitive descendants.
+- TRACE1198 `native_every_fixed_clock_displacement_l2_flatness.md`: adds brackets to the Hessian-vector integral, making D²S(z+rd) d explicit, no mathematical change. Only older direct child 1203; 119 transitive research descendants.
+- TRACE1249 `native_exact_quantum_modulus_pressure_zero_bloch_transfer.md`: a single later nuclear-transfer paragraph explicitly cites the genuine anisotropic kick support |u_q|≤9, |u_p|≤1 in the already used |ω(u,l)|≤14|l|_* estimate. Neither that bound nor any surrounding Dyson coefficient estimate changes. New direct users TRACE1554,1559,1565,1579,1603 were individually inspected in the exact frozen research tree; they cite *unchanged* §§2–3 true Markov charts/exact stable future gauge, not a changed theorem. TRACE1554 additionally credits previously established one-copy compatible trace mixing, which is not altered by the explanatory support sentence. 123 transitive new descendants. No quantitative higher-copy/pin implication is introduced.
+
+The GitHub compare reports precisely these eight changed mathematics files; no research claim proof was touched by that historical merge.
+
+## Exact registry scope/dependency changes
+
+All 105 historical IDs TRACE1145–1249 remain `proved`; every title, source locator, external-dependency array and closure condition inspected is identical. Every old boundary is a literal prefix of its new boundary with an independent scoped review statement appended; every old ledger status is likewise a literal prefix. Direct internal dependencies change on only five rows, all additive, six edges:
+
+- 1223 adds 625 (actual Wiener sector-harmonics); already transitive.
+- 1225 adds FM-008 (qualitative exact simplicity); already transitive; no new descendants.
+- 1227 adds 625 and 632 (raw clock-energy/pressure-prefix result); both already transitive.
+- 1237 adds 632; already transitive.
+- 1238 adds 632; not previously an ancestor of *that* historical row, but its sole research descendant 1776 in the old frozen combined DAG already independently depends transitively on 632. Its own scoped fixed-N translated-origin concentration remains unchanged.
+
+1227 and 1237 are direct inputs to new 1589; their added dependencies were independently already in their actual old graph closures. Thus no new research closure ancestor or external-theorem obligation is introduced by these six edges. The three added target nodes are established earlier proved records, and all old dependency edges are retained. The final reconciliation must use the latest-main registry/metadata and recompute graph and external cache; this note is not a substitute for that exact preservation check.
+
+**Conclusion:** no identified weakening or contradiction to a premise of any of the 128 reviewed new claims; preserve all eight latest-main source adjustments and newest 105 historical review rows as authoritative. No renewed proof source change, graph workaround, new external leaf, or pin/BGS claim is warranted from the historical merge alone.
