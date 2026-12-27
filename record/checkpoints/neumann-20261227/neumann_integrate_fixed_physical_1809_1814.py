@@ -26,7 +26,7 @@ def render_latex(old,raw,key,pandoc):
   toks[i]=re.sub(r'(?<!\\)_',r'\\_',toks[i]);toks[i]=re.sub(r'(?<=[_^])\*',r'\\*',toks[i])
  raw=''.join(toks)
  s=old.latex(raw,key,pandoc)
- extras={'⇒':r'\ensuremath{\Rightarrow}','Ψ':r'\ensuremath{\Psi}','Π':r'\ensuremath{\Pi}','∘':r'\ensuremath{\circ}','⟂':r'\ensuremath{\perp}','⋃':r'\ensuremath{\bigcup}','γ':r'\ensuremath{\gamma}','Ω':r'\ensuremath{\Omega}','∫':r'\ensuremath{\int}','ι':r'\ensuremath{\iota}','ℓ':r'\ensuremath{\ell}','⋮':r'\ensuremath{\vdots}','⋆':r'\ensuremath{\star}','ℝ':r'\ensuremath{\mathbb R}','ℂ':r'\ensuremath{\mathbb C}','ℤ':r'\ensuremath{\mathbb Z}','∥':r'\ensuremath{\|}','≍':r'\ensuremath{\asymp}','⊕':r'\ensuremath{\oplus}','ℋ':r'\ensuremath{\mathcal H}','ℒ':r'\ensuremath{\mathcal L}'}
+ extras={'↓':r'\ensuremath{\downarrow}','⇒':r'\ensuremath{\Rightarrow}','Ψ':r'\ensuremath{\Psi}','Π':r'\ensuremath{\Pi}','∘':r'\ensuremath{\circ}','⟂':r'\ensuremath{\perp}','⋃':r'\ensuremath{\bigcup}','γ':r'\ensuremath{\gamma}','Ω':r'\ensuremath{\Omega}','∫':r'\ensuremath{\int}','ι':r'\ensuremath{\iota}','ℓ':r'\ensuremath{\ell}','⋮':r'\ensuremath{\vdots}','⋆':r'\ensuremath{\star}','ℝ':r'\ensuremath{\mathbb R}','ℂ':r'\ensuremath{\mathbb C}','ℤ':r'\ensuremath{\mathbb Z}','∥':r'\ensuremath{\|}','≍':r'\ensuremath{\asymp}','⊕':r'\ensuremath{\oplus}','ℋ':r'\ensuremath{\mathcal H}','ℒ':r'\ensuremath{\mathcal L}'}
  ascii_extra={'⇒':'=>','γ':'gamma','Ψ':'Psi','Π':'Pi','∘':' o ','⟂':'perp','⋃':'union','∫':'int','ι':'iota','⋮':'...','⋆':'*','ℝ':'R','ℂ':'C','ℤ':'Z','∥':'||','≍':'asymp','⊕':'plus','ℋ':'H','ℒ':'L'}
  parts=re.split(r'(\\begin\{verbatim\}.*?\\end\{verbatim\})',s,flags=re.S)
  for i,chunk in enumerate(parts):
