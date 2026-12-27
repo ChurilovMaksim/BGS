@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1655 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1613.**
-Доказано в заявленном объёме: 1574; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
+**1659 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1703.**
+Доказано в заявленном объёме: 1578; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1703](mathematics/fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md) | Arbitrary narrow moving Weyl masks and uniform literal traceless escape | proved |
+| [BGS-TRACE-1702](mathematics/fixed-map/native_rational_conductor_shadow_signed_dense_sector.md) | Literal signed rational-conductor shadow union and dense-sector subtraction | proved |
+| [BGS-TRACE-1701](mathematics/fixed-map/native_signed_cyclic_torsion_shadow_track_union.md) | Full signed cyclic nonzero congruence-shadow-track deletion in the literal pinned winding return | proved |
+| [BGS-TRACE-1700](mathematics/fixed-map/native_real_moving_aperture_excursion_loss.md) | Geometrically weighted first exit and uniform real-center traceless Weyl-aperture decay | proved |
 | [BGS-TRACE-1613](mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md) | Uniform true Heisenberg conditional energy at every individual native deck | proved |
 | [BGS-TRACE-1612](mathematics/fixed-map/native_dark_cluster_escape_short_palm_selection.md) | Positive physical dark-cluster monitored escape and short-Palm selection | proved |
 | [BGS-TRACE-1611](mathematics/fixed-map/native_actual_neutral_one_step_sharp_literal_band.md) | Sharp finite native neutral one-step deficit and primary-axis observations | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-1604](mathematics/fixed-map/native_polylog_short_clock_lie_frame.md) | Explicit nine-summand polylog arithmetic Lie frame and neutral graph coercivity | proved |
 | [BGS-TRACE-1603](mathematics/fixed-map/native_hard_green_word_singular_sandwich.md) | Native hard-Green all-singular-value sandwich for true future words | proved |
 | [BGS-TRACE-1602](mathematics/fixed-map/native_weak_bond_void_resampling_stability.md) | Physical growing weak-bond surgery for circular Gibbs and void stability | proved |
-| [BGS-TRACE-1601](mathematics/fixed-map/native_rank_one_delay_krylov_vacuum_criterion.md) | Native rank-one phase delay and true time-Krylov vacuum noncollapse | proved |
-| [BGS-TRACE-1600](mathematics/fixed-map/native_n33_cartan_transport_upper_palm_tails.md) | Literal N=41^33 Cartan transport and upper Palm tails | proved |
-| [BGS-TRACE-1599](mathematics/fixed-map/native_flat_clark_first_return_survival.md) | Native flat Clark first-return density equivalence and physical-coordinate monitor transfer | proved |
-| [BGS-TRACE-1598](mathematics/fixed-map/circular_beta2_green_phase_hankel_hierarchy.md) | Complete rational Hankel hierarchy for abstract Green phase admissibility | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

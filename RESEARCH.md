@@ -1,5 +1,11 @@
 # BGS research brief
 
+**Continued 27 December:** [TRACE-1702](mathematics/fixed-map/native_rational_conductor_shadow_signed_dense_sector.md) broadens the signed selector to rational conductors up to exp(cH/log²N), with a separately controlled no-zero-blank dense-sector subtraction. [TRACE-1703](mathematics/fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md) removes the prescribed-orbit requirement for narrow one-copy Weyl tubes. The complete coherently summed complement remains open.
+
+
+**27 December operator and signed winding continuation.** [TRACE-1700](mathematics/fixed-map/native_real_moving_aperture_excursion_loss.md) and [TRACE-1701](mathematics/fixed-map/native_signed_cyclic_torsion_shadow_track_union.md) give actual real-centred norm loss and a signed exponentially large selected winding-library deletion, at the literal fixed map. The complete pinned remainder, full conditional fourth and canonical V remain open.
+
+
 ## Current fixed-map proof route
 
 The target is the unmodified zero-boundary \(U_N=e^{iN\tau A_N}M_N\),

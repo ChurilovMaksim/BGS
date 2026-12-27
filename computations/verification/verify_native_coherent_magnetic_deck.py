@@ -2,7 +2,7 @@
 """Independent raw coordinate cosets vs unreduced scalar closed magnetic paths.
 Pass the path to a BGS checkout (default: ./BGS). Float controls only, not a proof."""
 if not __debug__:
-    raise RuntimeError("Verification requires assertions")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction
 from itertools import product
 from pathlib import Path

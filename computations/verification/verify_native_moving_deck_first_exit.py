@@ -2,7 +2,7 @@
 """Independent finite geometry, sparse true-kick derivatives and deck-sector trace controls.
 Pass path to BGS checkout (default: ./BGS). No large-tower mixing inference from small matrices."""
 if not __debug__:
-    raise RuntimeError("Verification requires assertions")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from itertools import product
 from pathlib import Path
 from math import isqrt,ceil,log,sqrt

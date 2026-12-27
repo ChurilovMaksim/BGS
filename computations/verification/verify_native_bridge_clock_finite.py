@@ -1,6 +1,6 @@
 """Finite controls for TRACE-1578--1583; not an asymptotic native simulation."""
 if not __debug__:
-    raise RuntimeError("Verification requires assertions")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 import argparse, json
 from itertools import product
 from pathlib import Path
