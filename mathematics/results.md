@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December fifth wave: direct lattice-clock signed cancellation extended to arbitrary dated and sparse polynomial constraints, distinct primitive orbit strata, exponentially many affine offsets and zero-sum four-slot selected sectors. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December fourth wave: general ordered coherent instrument-wire cancellation, exact native fractional-charge interference, actual Choi entropy witnesses, unconditional one-port annular/Clark readout and actual signed arithmetic equal-sum graph deletion. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1152,7 +1155,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1812 registered claims: 1741 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1815 registered claims: 1744 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1319,7 +1322,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1702 claims)
+### TRACE family (1705 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3025,5 +3028,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1895` | **PROVED** | Low-entropy exact Choi witnesses at native holonomy and quantitative log rate |
 | `BGS-TRACE-1896` | **PROVED** | Actual one-state annular determinant and common-Clark-phase readout |
 | `BGS-TRACE-1897` | **PROVED** | Actual all-clock equal-sum W6 block cancellation and charged finite-abelian networks |
+| `BGS-TRACE-1898` | **PROVED** | Actual raw primitive distinct-orbit deletion in sparse polynomial toral networks |
+| `BGS-TRACE-1899` | **PROVED** | Actual arbitrary-date toral network cancellation and twisted distinct primitive graphs |
+| `BGS-TRACE-1900` | **PROVED** | Actual all-clock signed cancellation for exponentially many affine offsets in a coarse coset |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

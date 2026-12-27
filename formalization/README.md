@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+28 December fifth wave: direct lattice-clock signed cancellation extended to arbitrary dated and sparse polynomial constraints, distinct primitive orbit strata, exponentially many affine offsets and zero-sum four-slot selected sectors. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December fourth wave: general ordered coherent instrument-wire cancellation, exact native fractional-charge interference, actual Choi entropy witnesses, unconditional one-port annular/Clark readout and actual signed arithmetic equal-sum graph deletion. Native full signed target remains open; see exact scope in claims registry.
 
 

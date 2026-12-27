@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2159 maintained proof notes; 10 topic views; 1812 core claim IDs.**
+**2165 maintained proof notes; 10 topic views; 1815 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1741 |
+| proved | 1744 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1957 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1963 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -161,6 +161,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [CUE pair bands away from zero do not determine the local law](../mathematics/fixed-map/cue_bands_without_local_limit_20261129.md) | Consult proof and full ledger |
 | [A CUE-eigenvalue reference with nonzero hard microscopic Schur phase and negative canonical signed hit](../mathematics/fixed-map/cue_fourier_hard_schur_reference.md) | `BGS-TRACE-1124` (proved) |
 | [Finite CUE plateau covariance and comparison at \(41^{33}\)](../mathematics/fixed-map/cue_plateau_fourth_cumulant_and_tail.md) | Consult proof and full ledger |
+| [Actual arbitrary-date toral network cancellation, including all distinct primitive geometric orbits](../mathematics/fixed-map/dated_native_network_and_distinct_orbit_cancellation.md) | `BGS-TRACE-1899` (proved) |
 | [Coherent tower-transport obstruction with the complete deck bounds retained](../mathematics/fixed-map/deck_tower_coherent_recurrence_obstruction.md) | `BGS-TRACE-1072` (proved) |
 | [A common jump cutoff for dense signed boundary sums](../mathematics/fixed-map/dense_boundary_jump_folding_20261127.md) | Consult proof and full ledger |
 | [Near-Planck blank excess removes complete native dense opposite-sign windings](../mathematics/fixed-map/dense_opposite_near_planck_blank_excess_full_removal.md) | `BGS-TRACE-1151` (proved) |
@@ -933,6 +934,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Quantitative every-fixed-lag translated affine mixing and polynomial-density sliding-lag innovation deletion](../mathematics/fixed-map/native_quantitative_translated_all_fixed_lag_polynomial_twirl.md) | `BGS-TRACE-1195` (proved) |
 | [Quantitative relative Poisson corridor at growing weak noise](../mathematics/fixed-map/native_quantitative_weak_gaussian_relative_poisson_corridor.md) | `BGS-TRACE-1418` (proved) |
 | [Actual centered seam diffraction and a quantitative one-step matched-deck singular gate](../mathematics/fixed-map/native_quantum_seam_diffraction_matched_deck_gate.md) | `BGS-TRACE-1340` (proved) |
+| [Actual all-clock W6 cancellation for exponentially many affine offsets in a coarse coset](../mathematics/fixed-map/native_quotient_offset_network_cancellation.md) | `BGS-TRACE-1900` (proved) |
 | [Fixed random relative color matching: exact coherent alternating decomposition and two-clock leading covariance](../mathematics/fixed-map/native_random_relative_color_matching_anova.md) | `BGS-TRACE-1127` (proved) |
 | [Finite rank robustness at the actual \(41^{33}\) level, and the asymptotic necessity of diverging native Cartan transport](../mathematics/fixed-map/native_rank_budget_transport.md) | `BGS-TRACE-1884` (proved) |
 | [Detecting true vacuum with a single physical delay probe or time-Krylov noncollapse](../mathematics/fixed-map/native_rank_one_delay_krylov_vacuum_criterion.md) | `BGS-TRACE-1601` (proved) |
@@ -1883,6 +1885,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A finite lift preserves unstable pressure but obstructs the full quantum local law](../mathematics/fixed-map/pressure_only_universality_obstruction_20261129.md) | Consult proof and full ledger |
 | [Discrete prime-power return bounds at the literal kick](../mathematics/fixed-map/prime_power_chronological_return_20261130.md) | Consult proof and full ledger |
 | [Prime resonant blocks: exact sector criterion and spectral comb](../mathematics/fixed-map/prime_resonant_sector.md) | `BGS-TRACE-009` (proved) |
+| [Primitive distinct-orbit deletion in exponentially large native coarse cosets](../mathematics/fixed-map/primitive_distinct_coarse_coset_synthesis.md) | Consult proof and full ledger |
+| [Primitive distinct-orbit deletion in actual all-clock signed constraint networks](../mathematics/fixed-map/primitive_distinct_orbit_raw_network_cancellation.md) | `BGS-TRACE-1898` (proved) |
 | [The primitive edge is differentiable almost everywhere and rough on a residual set](../mathematics/fixed-map/primitive_edge_area_category_dichotomy.md) | `BGS-TRACE-371` (proved) |
 | [The original primitive-edge normalization: exact quadratic coefficient and literal-coupling bound](../mathematics/fixed-map/primitive_edge_normalization.md) | `BGS-TRACE-369` (proved) |
 | [The geometric cutoff rate is sharp for the actual early-edge operator](../mathematics/fixed-map/primitive_edge_operator_tail_lower.md) | Consult proof and full ledger |
@@ -1952,6 +1956,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Local antiunitary for a position-diagonal kick](../mathematics/fixed-map/sixteen_phase_symmetry.md) | `BGS-TRACE-130` (proved) |
 | [What UI adds beyond a bounded collision cap: a sparse-amplitude minimax equivalence](../mathematics/fixed-map/sparse-eigenweights-ui-minimax.md) | `BGS-TRACE-1843` (proved) |
 | [Signed deletion of sparse edits with rearranged common coordinate blocks](../mathematics/fixed-map/sparse_edits_partial_matching_theorem.md) | Consult proof and full ledger |
+| [Raw distinct-primitive-orbit cancellation for sparse Laurent-polynomial toral networks](../mathematics/fixed-map/sparse_polynomial_network_distinct_orbit_cancellation.md) | Consult proof and full ledger |
 | [Endpoint limits of sparse soft defects on the actual Pell product](../mathematics/fixed-map/sparse_soft_literal_endpoint_limits.md) | `BGS-TRACE-1082` (proved) |
 | [Sparse soft translation defects suppress averaged actual long returns](../mathematics/fixed-map/sparse_soft_pell_defect_mean_square.md) | `BGS-TRACE-1080` (proved) |
 | [Distance to the unperturbed spectral orbit: proved global bounds](../mathematics/fixed-map/spectral_orbit_distance.md) | `BGS-TRACE-110` (proved) |
@@ -1963,6 +1968,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Canonical beta-two DLR classification by density; a weaker finite determinant-resampling criterion](../mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | `BGS-TRACE-1576` (proved); `BGS-TRACE-1577` (proved) |
 | [A once-counted stationary-label residual on the pair normalization](../mathematics/fixed-map/stationary_cyclic_residual.md) | Consult proof and full ledger |
 | [Deterministic Palm-overcrowding control from a disjoint pre-Heisenberg harmonic prefix](../mathematics/fixed-map/sub-heisenberg-overcrowding-and-regularized-logdet.md) | `BGS-TRACE-1844` (proved) |
+| [Subexponential polynomial block determinant is not a sufficient raw input-only condition](../mathematics/fixed-map/subexponential_basis_index_barrier.md) | Consult proof and full ledger |
 | [Sharp Abel energy from an arbitrary harmonic prefix, and the native static determinant](../mathematics/fixed-map/subheisenberg_prefix_radial_energy_equivalence.md) | `BGS-TRACE-1846` (proved) |
 | [Level-rooted crowding from capped window counts and return moments](../mathematics/fixed-map/successor_crowding_20261129.md) | Consult proof and full ledger |
 | [Half-radius obstruction even with reverse-kernel decay](../mathematics/fixed-map/symplectic_half_radius_obstruction.md) | Consult proof and full ledger |

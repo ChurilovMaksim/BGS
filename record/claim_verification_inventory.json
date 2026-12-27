@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "2f6a80831865dbf6896664ae7f771369ed0cc073",
+  "source_blob_sha": "a4b1757e725f4c534059607c8504e35913877a54",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -70466,6 +70466,129 @@
         "evidence": 7,
         "verifiers": 2,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1898",
+      "title": "Actual raw primitive distinct-orbit deletion in sparse polynomial toral networks",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Raw signed estimates at exact geometric primitive equality patterns, including all-distinct, by unique reroot Möbius, exponentially small fused triple/nonzero pair norms, zero-pair clock reduction and partial original basis. Sparse Laurent-polynomial date-dependent coefficients via largest-gap support compression and quantified basis index; explicit fixed-complexity and determinant hypotheses. Actual marked sectors, not the full unmarked factorial trace sum.",
+      "evidence": [
+        "evidence/research/hilbert_fifth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/audits/audit_primitive_distinct_orbit_raw_network_cancellation.md",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/lean-replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/root/sparse_polynomial_replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/root/sparse_polynomial_lean_replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/audits/audit_sparse_polynomial_distinct_orbit_cancellation.final.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_primitive_distinct_orbit_raw_network.py",
+        "computations/verification/check_sparse_polynomial_distinct.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PrimitiveDistinctOrbitNetworkFinite.lean",
+        "formalization/Bgs/SparsePolynomialDistinctFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1899",
+      "title": "Actual arbitrary-date toral network cancellation and twisted distinct primitive graphs",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual raw W6 marked graph cancellation for arbitrary independent endpoint dates and heterogeneous toral block matrices with quantified dual image index, additional exact affine constraints and finite marked unions; distinct primitive twisted incidence graph via fused pair and residual forest count. No unweighted Haar phase assumption, no full spectral/canonical result. Nonnative finite-abelian comparison proves subexponential determinant bound alone does not force raw power cancellation under known input caps; not a native counterexample.",
+      "evidence": [
+        "evidence/research/hilbert_fifth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/audits/audit_dated_native_network_and_index_barrier.md",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/general/dated_native_network_replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/general/dated_native_network_lean_receipt.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/general/basis_index_barrier_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_dated_native_network.py",
+        "computations/verification/verify_basis_index_barrier.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DatedNativeNetworkFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1900",
+      "title": "Actual all-clock signed cancellation for exponentially many affine offsets in a coarse coset",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Exact conditional dual quotient two-basis estimate with subgroup intersection cost; actual clock-adapted coarse cosets can contain exponentially many offsets while retaining raw signed deletion by visible/hidden gcd isolation. Explicit eligible hidden slots and no arbitrary all-offset union or full unmarked canonical estimate. The same raw bound retains exact distinct primitive geometric orbit exclusion via quotient pushforward, hidden-fibre intersection and singleton partial bases.",
+      "evidence": [
+        "evidence/research/hilbert_fifth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/handoff/replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/handoff/lean-replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/independent_quotient_offset_audit.md",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/audits/audit_primitive_distinct_coarse_coset_synthesis.md",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/synthesis-replay.txt",
+        "evidence/research/hilbert_fifth_wave_20261228/originals/fifth-wave/carry/synthesis-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_quotient_offset_network.py",
+        "computations/verification/check_primitive_distinct_coarse_coset.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeQuotientOffsetNetworkFinite.lean",
+        "formalization/Bgs/PrimitiveDistinctCoarseCosetFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 2,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",

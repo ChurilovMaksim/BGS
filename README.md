@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1812 registered claims; latest TRACE: BGS-TRACE-1897.**
-Proved at stated scope: 1741; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**1815 registered claims; latest TRACE: BGS-TRACE-1900.**
+Proved at stated scope: 1744; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1900](mathematics/fixed-map/native_quotient_offset_network_cancellation.md) | Actual all-clock signed cancellation for exponentially many affine offsets in a coarse coset | proved |
+| [BGS-TRACE-1899](mathematics/fixed-map/dated_native_network_and_distinct_orbit_cancellation.md) | Actual arbitrary-date toral network cancellation and twisted distinct primitive graphs | proved |
+| [BGS-TRACE-1898](mathematics/fixed-map/primitive_distinct_orbit_raw_network_cancellation.md) | Actual raw primitive distinct-orbit deletion in sparse polynomial toral networks | proved |
 | [BGS-TRACE-1897](mathematics/fixed-map/actual_equal_sum_all_clock_graph_cancellation.md) | Actual all-clock equal-sum W6 block cancellation and charged finite-abelian networks | proved |
 | [BGS-TRACE-1896](mathematics/fixed-map/native_annular_clark_probe.md) | Actual one-state annular determinant and common-Clark-phase readout | proved |
 | [BGS-TRACE-1895](mathematics/fixed-map/native_arbitrarily_low_entropy_exact_Choi_nonpair_obstruction.md) | Low-entropy exact Choi witnesses at native holonomy and quantitative log rate | proved |
@@ -141,9 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1887](mathematics/fixed-map/near_native_dense_mode_information_obstruction.md) | Sharp near-native information obstruction on the dense carry complement | proved |
 | [BGS-TRACE-1886](mathematics/fixed-map/quantitative_multirank_pin.md) | Quantitative pin de-annealing for growing weighted projection-phase dimension | proved |
 | [BGS-TRACE-1885](mathematics/fixed-map/jacobi_overcrowding_halo.md) | Universal overcrowded bandlimited determinantal Jacobi law and expanding Palm void halo | proved |
-| [BGS-TRACE-1884](mathematics/fixed-map/native_rank_budget_transport.md) | Literal rank-budget obstruction and necessary divergent bare transport for Sine limit | proved |
-| [BGS-TRACE-1883](mathematics/fixed-map/w6_saturation_extremal_information_barrier.md) | Physical W6 saturation front and sharp extremal information barrier | proved |
-| [BGS-TRACE-1882](mathematics/fixed-map/native_relative_weak_mixing_equal_sum_joinings.md) | Native equal-sum relative weak mixing and uniform independently-clocked diffuse aperture loss | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
