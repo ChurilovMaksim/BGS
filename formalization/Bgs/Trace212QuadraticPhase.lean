@@ -43,7 +43,7 @@ theorem pell_inner (i j : ℕ) :
 
 /-- In particular each power has norm one. -/
 theorem pell_norm_one (i : ℕ) : X i^2-8*Y i^2 = 1 := by
-  simpa only [pow_two, Nat.sub_self, Nat.add_zero, X_zero]
+  simpa only [pow_two, Nat.sub_self, Nat.add_zero, X_zero, mul_assoc]
     using pell_inner i i
 
 /-- Finite word coordinates for alpha_n. -/

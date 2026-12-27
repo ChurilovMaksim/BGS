@@ -14,7 +14,7 @@ theorem sum_scale (p : Rat) (l : List Rat) :
 
 theorem normalized (p : Rat) (h : Nat) : (weights p h).sum = 1 := by
   induction h with
-  | zero => simp [weights]; grind
+  | zero => simp [weights]
   | succ h ih =>
       rw [weights, List.sum_append, sum_scale, sum_scale, ih]
       grind
