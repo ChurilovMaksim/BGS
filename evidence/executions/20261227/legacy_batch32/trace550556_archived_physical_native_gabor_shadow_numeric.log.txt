@@ -1,0 +1,55 @@
+{
+  "tight_and_profile": [
+    {
+      "N": 7,
+      "clock": 3,
+      "frame_tight_residual": 1.0638869167287141e-15,
+      "full_profile_sum_error": 4.44589529791178e-15,
+      "bad_schur": 1.9172205482360989,
+      "absolute_profile_traces_by_count": [
+        0.13443064843172128,
+        0.4950910602861105,
+        3.1182615000404645,
+        3.3162956392203906
+      ]
+    },
+    {
+      "N": 11,
+      "clock": 3,
+      "frame_tight_residual": 3.4630762329063187e-15,
+      "full_profile_sum_error": 4.755352949430902e-15,
+      "bad_schur": 1.93186726193823,
+      "absolute_profile_traces_by_count": [
+        0.06073999645694678,
+        0.28353071474873326,
+        0.4273451158659201,
+        0.22876101794979026
+      ]
+    },
+    {
+      "N": 17,
+      "clock": 2,
+      "frame_tight_residual": 3.377855561617254e-15,
+      "full_profile_sum_error": 9.375727037765894e-16,
+      "bad_schur": 2.029743557693133,
+      "absolute_profile_traces_by_count": [
+        0.21298315059563663,
+        0.5135355949178901,
+        0.273612822369352
+      ]
+    }
+  ],
+  "twisted": {
+    "N": 5,
+    "trivial_bare_comb_scalar_residual": 1.3891310605586264e-14,
+    "nontrivial_intertwiner_source_Gram": 1.510888024907868e-14,
+    "nontrivial_intertwiner_target_Gram": 1.0744749364941701e-14,
+    "transported_two_clock_return_residual": 4.2969357613424416e-13
+  },
+  "literal": {
+    "N": 9,
+    "clock": 3,
+    "absolute_literal_central_coherent_kicked_minus_bare": "2.7408104265244224078762133320155e-80",
+    "arithmetic": "110 digits, finite diagnostic not interval proof"
+  }
+}

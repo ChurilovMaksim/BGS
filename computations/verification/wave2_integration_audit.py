@@ -119,6 +119,7 @@ def check_external_epoch(root, epoch):
              'EXT-NAZAROV-1993-EXPONENTIAL-REMEZ',
              'EXT-BADEA-BECKERMANN-CROUZEIX-2009-ANNULUS',
              'EXT-ERDOS-TURAN-1948-DISCREPANCY',
+             'EXT-BOWEN-1970',
              'EXT-GRAF-VAGHI-2006',
              'EXT-BISCIO-LAVANCIER-2016',
              'EXT-GABRIELLI-2004',

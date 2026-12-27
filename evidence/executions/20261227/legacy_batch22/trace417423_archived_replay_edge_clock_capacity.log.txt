@@ -1,0 +1,44 @@
+{
+  "all_digits_within": "(3-2sqrt(2))^16 in eigensup metric",
+  "arithmetic": "exact fractions in Q(sqrt(2)); positive real embedding by squares; integer Hamming geometry",
+  "detector_plateaus": [
+    "X <= 1/10",
+    "X >= 3/10"
+  ],
+  "events_per_word": 8,
+  "exact_sampled_digit_checks": 2048,
+  "finite_words": 256,
+  "hamming_example": {
+    "dimension": 16,
+    "length": 7,
+    "messages": 128,
+    "success_exact": "1/8",
+    "success_within_radius_one": "1"
+  },
+  "homoclinic_integer_n": [
+    -313506783024,
+    -313506783024
+  ],
+  "homoclinic_seed_m": 16,
+  "map_A": [
+    [
+      3,
+      -4
+    ],
+    [
+      -2,
+      3
+    ]
+  ],
+  "period_y": 2,
+  "point_y": [
+    "1/4",
+    "1/8"
+  ],
+  "replay_sha256": "1b275aa7e2ffc4a7c9948c9b82eb5d76480dde6515069050522ea265b762619f",
+  "schema": "bgs-physical-endpoint-clock-capacity-v1",
+  "scope": "finite exact arithmetic only; infinite coding/capacity, area entropy, physical Egorov, and tent minimax are proved analytically",
+  "source_Holder_guard": "84/(29/5)^4 < 3/40",
+  "symbol_clock_spacing": 32,
+  "torus_lift_congruences": 15
+}

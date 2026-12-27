@@ -27,22 +27,22 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1970 maintained proof notes; 10 topic views; 1695 core claim IDs.**
+**1971 maintained proof notes; 10 topic views; 1695 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1619 |
+| proved | 1622 |
 | refuted | 1 |
-| verification-pending | 9 |
+| verification-pending | 6 |
 
 “Proved” reports the project registry at its stated scope, not external refereeing.
 No state is inferred for an unregistered note. Read its proof and the full ledger.
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1768 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1769 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -77,18 +77,19 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The one-spacing void gap at every odd dimension through \(4.4\cdot10^{51}\)](../mathematics/fixed-map/all_odd_one_spacing_void_20261130.md) | Consult proof and full ledger |
 | [A unit-spacing void test across prime dimensions and toral kicks](../mathematics/fixed-map/all_prime_void_20261129.md) | Consult proof and full ledger |
 | [BGS-F continuation: scoped integration of the November packet](../mathematics/fixed-map/archive_continuation/README.md) | Consult proof and full ledger |
-| [Once-counted path pairs above half alignment](../mathematics/fixed-map/archive_continuation/alignment/README.md) | `BGS-TRACE-356` (verification-pending) |
+| [Once-counted path pairs above half alignment](../mathematics/fixed-map/archive_continuation/alignment/README.md) | `BGS-TRACE-356` (proved) |
 | [Fixed-time contact inputs for the alignment proof](../mathematics/fixed-map/archive_continuation/contacts/README.md) | Consult proof and full ledger |
+| [TRACE356 fixed-time contact inputs: independent completion of the remaining proof](../mathematics/fixed-map/archive_continuation/contacts/contact_fixed_time_closure_20261227.md) | Consult proof and full ledger |
 | [Earlier fixed-map routes: signed classes, return obstructions, and arithmetic](../mathematics/fixed-map/archive_continuation/earlier_routes/README.md) | Consult proof and full ledger |
-| [Effective separation of noncoincident eigenvalues](../mathematics/fixed-map/archive_continuation/effective_gaps/README.md) | `BGS-TRACE-361` (verification-pending) |
-| [Exact splitting on powers of seven](../mathematics/fixed-map/archive_continuation/exact_splitting/README.md) | `BGS-TRACE-360` (verification-pending) |
-| [Coherent histories on a separated torsion grid](../mathematics/fixed-map/archive_continuation/histories/README.md) | `BGS-TRACE-357` (verification-pending) |
+| [Effective separation of noncoincident eigenvalues](../mathematics/fixed-map/archive_continuation/effective_gaps/README.md) | `BGS-TRACE-361` (proved) |
+| [Exact splitting on powers of seven](../mathematics/fixed-map/archive_continuation/exact_splitting/README.md) | `BGS-TRACE-360` (proved) |
+| [Coherent histories on a separated torsion grid](../mathematics/fixed-map/archive_continuation/histories/README.md) | `BGS-TRACE-357` (proved) |
 | [What weak Sine₂ convergence would force](../mathematics/fixed-map/archive_continuation/pair_implications/README.md) | `BGS-TRACE-365` (proved) |
 | [Finite Pell witnesses and necessary spectral tests](../mathematics/fixed-map/archive_continuation/pell/README.md) | `BGS-TRACE-362` (proved); `BGS-TRACE-363` (proved) |
 | [BGS-F: полная независимая математическая задача](../mathematics/fixed-map/archive_continuation/pell/problem.md) | Consult proof and full ledger |
-| [Multiplicative rank of a selected spectrum at powers of seven](../mathematics/fixed-map/archive_continuation/relation_rank/README.md) | `BGS-TRACE-359` (verification-pending) |
+| [Multiplicative rank of a selected spectrum at powers of seven](../mathematics/fixed-map/archive_continuation/relation_rank/README.md) | `BGS-TRACE-359` (proved) |
 | [Microscopic precision and exact pair-test stability](../mathematics/fixed-map/archive_continuation/resolution_precision/README.md) | `BGS-TRACE-364` (proved) |
-| [One-step transport between exact torsion sectors](../mathematics/fixed-map/archive_continuation/torsion_transport/README.md) | `BGS-TRACE-358` (verification-pending) |
+| [One-step transport between exact torsion sectors](../mathematics/fixed-map/archive_continuation/torsion_transport/README.md) | `BGS-TRACE-358` (proved) |
 | [Powers of seven: finite witnesses and changed-coupling results](../mathematics/fixed-map/archive_continuation/weak_kick/README.md) | Consult proof and full ledger |
 | [Charge-balance counting refinement and exact new-sector size](../mathematics/fixed-map/balanced_hamming_growth.md) | Consult proof and full ledger |
 | [Exponentially negligible balanced coordinate-Hamming hierarchy](../mathematics/fixed-map/balanced_hamming_hierarchy.md) | Consult proof and full ledger |
@@ -1225,9 +1226,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact bipartite matching through a sublinear interface](../mathematics/fixed-map/physical_native_dense_phase_portal_protocol.md) | Consult proof and full ledger |
 | [Integer certificate of the physical four- and five-cycle signs](../mathematics/fixed-map/physical_native_dense_phase_run_kernel.md) | Consult proof and full ledger |
 | [Sharp exponent of what the labelled encounter array and the other root reveal](../mathematics/fixed-map/physical_native_dense_phase_sharp_information_exponent.md) | `BGS-TRACE-629` (proved) |
-| [Two signs at the same physical radius in near-linear incidence masks](../mathematics/fixed-map/physical_native_dense_phase_signed_palette.md) | `BGS-TRACE-641` (proved) |
+| [Two signs at the same physical radius in near-linear incidence masks](../mathematics/fixed-map/physical_native_dense_phase_signed_palette.md) | `BGS-TRACE-641` (verification-pending) |
 | [Stretched-exponential conditional angular resolution for the quantum encounter array](../mathematics/fixed-map/physical_native_dense_phase_stretched_angular_resolution.md) | Consult proof and full ledger |
-| [Two freely prescribed individual phases at the full support exponent](../mathematics/fixed-map/physical_native_dense_phase_two_angles_full.md) | `BGS-TRACE-639` (proved) |
+| [Two freely prescribed individual phases at the full support exponent](../mathematics/fixed-map/physical_native_dense_phase_two_angles_full.md) | `BGS-TRACE-639` (verification-pending) |
 | [Optional extensive exchange version: exact interaction expansion and occupation-class pairing](../mathematics/fixed-map/physical_native_dense_polymer.md) | `BGS-TRACE-917` (proved) |
 | [Spatial testing of the actual signed distinct-primitive complement](../mathematics/fixed-map/physical_native_dense_position_primitive_complement.md) | `BGS-TRACE-751` (proved) |
 | [True exponential relink compensation survives the W6 dense nonradical exclusions](../mathematics/fixed-map/physical_native_dense_survivor_relink.md) | `BGS-TRACE-908` (proved) |
@@ -1624,7 +1625,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Positive-typical different-ordered-itinerary cubes by exact protected-word swaps](../mathematics/fixed-map/physical_native_typical_symbolic_geometry.md) | `BGS-TRACE-920` (proved) |
 | [Conditional physical phase law on a repeated four-word type, and typical Hall-cube signed cancellation](../mathematics/fixed-map/physical_native_typical_symbolic_phase.md) | `BGS-TRACE-921` (proved) |
 | [Uncorrected physical orbit sum: a unitary realization and its spectral response](../mathematics/fixed-map/physical_native_uncorrected_orbit_spectral_response.md) | `BGS-TRACE-847` (proved) |
-| [The uncut triple crossover for the physical minimum](../mathematics/fixed-map/physical_native_uncut_natural_triple_crossover.md) | `BGS-TRACE-658` (proved) |
+| [The uncut triple crossover for the physical minimum](../mathematics/fixed-map/physical_native_uncut_natural_triple_crossover.md) | `BGS-TRACE-658` (verification-pending) |
 | [A lower bound for the unmarked no-meeting subtotal with a positive clock](../mathematics/fixed-map/physical_native_uncut_positive_no_meet_lower.md) | `BGS-TRACE-870` (proved) |
 | [All-time microscopic force screening and shadowing of bare periodic differences](../mathematics/fixed-map/physical_native_uniform_force_shadowing.md) | `BGS-TRACE-472` (proved) |
 | [Uniform mixed trace cancellation and coherent return deletion](../mathematics/fixed-map/physical_native_uniform_mixed_trace_and_return_deletion.md) | `BGS-TRACE-787` (proved) |

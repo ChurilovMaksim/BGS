@@ -1,0 +1,304 @@
+{
+  "scope": "Exact finite countermodels to inference from low Bloch coefficients alone; no analytic assertion about native U_N or its pinned return.",
+  "synthetic_finite_toral_orbit_model": {
+    "clock_fixtures": [
+      {
+        "all_Fourier_coefficients_pin_perturbation": "9/32",
+        "clock": 2,
+        "compatible_points": 32,
+        "default_energy_mean": "1",
+        "high_pin_energy_mean": "5/4",
+        "low_pin_energy_mean": "31/32",
+        "origin_high_energy": 9,
+        "origin_low_energy": 0,
+        "true_period_counts": {
+          "1": 4,
+          "2": 28
+        }
+      },
+      {
+        "all_Fourier_coefficients_pin_perturbation": "0",
+        "clock": 3,
+        "compatible_points": 196,
+        "default_energy_mean": "1",
+        "high_pin_energy_mean": "51/49",
+        "low_pin_energy_mean": "51/49",
+        "origin_high_energy": 9,
+        "origin_low_energy": 9,
+        "true_period_counts": {
+          "1": 4,
+          "3": 192
+        }
+      },
+      {
+        "all_Fourier_coefficients_pin_perturbation": "1/128",
+        "clock": 4,
+        "compatible_points": 1152,
+        "default_energy_mean": "37/36",
+        "high_pin_energy_mean": "37/36",
+        "low_pin_energy_mean": "1175/1152",
+        "origin_high_energy": 9,
+        "origin_low_energy": 0,
+        "true_period_counts": {
+          "1": 4,
+          "2": 28,
+          "4": 1120
+        }
+      },
+      {
+        "all_Fourier_coefficients_pin_perturbation": "9/6724",
+        "clock": 5,
+        "compatible_points": 6724,
+        "default_energy_mean": "1",
+        "high_pin_energy_mean": "1683/1681",
+        "low_pin_energy_mean": "6723/6724",
+        "origin_high_energy": 9,
+        "origin_low_energy": 0,
+        "true_period_counts": {
+          "1": 4,
+          "5": 6720
+        }
+      },
+      {
+        "all_Fourier_coefficients_pin_perturbation": "0",
+        "clock": 6,
+        "compatible_points": 39200,
+        "default_energy_mean": "1",
+        "high_pin_energy_mean": "4901/4900",
+        "low_pin_energy_mean": "4901/4900",
+        "origin_high_energy": 9,
+        "origin_low_energy": 9,
+        "true_period_counts": {
+          "1": 4,
+          "2": 28,
+          "3": 192,
+          "6": 38976
+        }
+      }
+    ],
+    "common_grid_denominator": 2372227200,
+    "compatible_union_size": 47040,
+    "construction": "One diagonal unitary with nontrivial fourth roots per primitive orbit; identity elsewhere; independent finite-value changes at the fixed point. Continuous tent extension is synthetic, not native.",
+    "marked_representatives": 8202,
+    "orbit_counts_by_primitive_period": {
+      "1": 4,
+      "2": 14,
+      "3": 64,
+      "4": 280,
+      "5": 1344,
+      "6": 6496
+    },
+    "torus_tent_radius": "1/7116681600"
+  },
+  "true_deck_nonidentifiability": {
+    "Dirichlet_height_K": 9,
+    "chosen_high_frequencies": [
+      {
+        "Dirichlet_height": "9",
+        "integer_representative": [
+          -3,
+          -1
+        ],
+        "mean_Dirichlet": "1",
+        "mean_cosine_model": "1",
+        "nonzero_positive_multiples": [
+          [
+            16,
+            7
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            0,
+            21
+          ],
+          [
+            16,
+            28
+          ],
+          [
+            8,
+            35
+          ],
+          [
+            0,
+            42
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "order": 48,
+        "smith_coordinates": [
+          16,
+          7
+        ]
+      },
+      {
+        "Dirichlet_height": "9",
+        "integer_representative": [
+          -3,
+          1
+        ],
+        "mean_Dirichlet": "1",
+        "mean_cosine_model": "1",
+        "nonzero_positive_multiples": [
+          [
+            2,
+            41
+          ],
+          [
+            4,
+            34
+          ],
+          [
+            6,
+            27
+          ],
+          [
+            8,
+            20
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            14,
+            47
+          ],
+          [
+            16,
+            40
+          ]
+        ],
+        "order": 48,
+        "smith_coordinates": [
+          2,
+          41
+        ]
+      }
+    ],
+    "clock_m": 4,
+    "constant_and_nonconstant_same_pin_example": {
+      "constant_model": "1",
+      "nonconstant_model_at_character": "145/81",
+      "smith_dual_character": [
+        0,
+        24
+      ]
+    },
+    "deck_matrix": [
+      576,
+      408,
+      816,
+      576
+    ],
+    "declared_low_representative_max_norm": 2,
+    "discrete_character_count": 1152,
+    "exact_discrete_fourier_checks": 100,
+    "mixed_pin_checks": [
+      {
+        "at_origin": "0",
+        "constant_coefficient": "1",
+        "frequency": [
+          -3,
+          -1
+        ],
+        "pinned_scalar": "0"
+      },
+      {
+        "at_origin": "1",
+        "constant_coefficient": "1",
+        "frequency": [
+          -3,
+          -1
+        ],
+        "pinned_scalar": "1"
+      },
+      {
+        "at_origin": "7/3",
+        "constant_coefficient": "1",
+        "frequency": [
+          -3,
+          -1
+        ],
+        "pinned_scalar": "7/3"
+      },
+      {
+        "at_origin": "9",
+        "constant_coefficient": "1",
+        "frequency": [
+          -3,
+          -1
+        ],
+        "pinned_scalar": "9"
+      },
+      {
+        "at_origin": "0",
+        "constant_coefficient": "1",
+        "frequency": [
+          -3,
+          1
+        ],
+        "pinned_scalar": "0"
+      },
+      {
+        "at_origin": "1",
+        "constant_coefficient": "1",
+        "frequency": [
+          -3,
+          1
+        ],
+        "pinned_scalar": "1"
+      },
+      {
+        "at_origin": "7/3",
+        "constant_coefficient": "1",
+        "frequency": [
+          -3,
+          1
+        ],
+        "pinned_scalar": "7/3"
+      },
+      {
+        "at_origin": "9",
+        "constant_coefficient": "1",
+        "frequency": [
+          -3,
+          1
+        ],
+        "pinned_scalar": "9"
+      }
+    ],
+    "native_N": 3,
+    "represented_low_classes": 25,
+    "smith_invariants": [
+      24,
+      48
+    ],
+    "smith_left": [
+      -7,
+      5,
+      -24,
+      17
+    ],
+    "smith_right": [
+      0,
+      1,
+      1,
+      -2
+    ]
+  }
+}

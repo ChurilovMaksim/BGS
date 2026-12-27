@@ -1,0 +1,236 @@
+{
+  "physical": [
+    {
+      "N": 3,
+      "tau": "1e-80",
+      "finite_endpoint_R": 4,
+      "T": 3,
+      "L": 3,
+      "precision": 200,
+      "sampled": [
+        {
+          "start": 0,
+          "scalar_energy": "1.222222222",
+          "symmetric_cos_energy": "11.92978328"
+        },
+        {
+          "start": 1,
+          "scalar_energy": "0.3333333333",
+          "symmetric_cos_energy": "15.27106756"
+        },
+        {
+          "start": 7,
+          "scalar_energy": "1.222222222",
+          "symmetric_cos_energy": "6.682568556"
+        },
+        {
+          "start": 23,
+          "scalar_energy": "1.222222222",
+          "symmetric_cos_energy": "6.682568556"
+        },
+        {
+          "start": 11,
+          "scalar_energy": "1.222222222",
+          "symmetric_cos_energy": "6.682568556"
+        },
+        {
+          "start": 10003,
+          "scalar_energy": "1.222222222",
+          "symmetric_cos_energy": "6.682568556"
+        }
+      ],
+      "unitary_error": "3.15e-201",
+      "max_cyclicity_and_time_gram_residual": "6.534e-198",
+      "min_projection_or_covariance_margin": "-3.887e-202",
+      "min_nuclear_margin": "0.1249",
+      "min_source_gram_eigen": "1.3579"
+    },
+    {
+      "N": 5,
+      "tau": "1e-80",
+      "finite_endpoint_R": 4,
+      "T": 3,
+      "L": 3,
+      "precision": 200,
+      "sampled": [
+        {
+          "start": 0,
+          "scalar_energy": "1.08",
+          "symmetric_cos_energy": "10.959603"
+        },
+        {
+          "start": 1,
+          "scalar_energy": "0.12",
+          "symmetric_cos_energy": "23.96903961"
+        },
+        {
+          "start": 7,
+          "scalar_energy": "0.12",
+          "symmetric_cos_energy": "23.96903961"
+        },
+        {
+          "start": 23,
+          "scalar_energy": "1.08",
+          "symmetric_cos_energy": "17.35895314"
+        },
+        {
+          "start": 27,
+          "scalar_energy": "0.12",
+          "symmetric_cos_energy": "23.96903961"
+        },
+        {
+          "start": 10003,
+          "scalar_energy": "0.12",
+          "symmetric_cos_energy": "23.96903961"
+        }
+      ],
+      "unitary_error": "5.52e-201",
+      "max_cyclicity_and_time_gram_residual": "1.615e-197",
+      "min_projection_or_covariance_margin": "-5.738e-402",
+      "min_nuclear_margin": "1.277",
+      "min_source_gram_eigen": "13.137"
+    },
+    {
+      "N": 7,
+      "tau": "1e-80",
+      "finite_endpoint_R": 4,
+      "T": 3,
+      "L": 3,
+      "precision": 200,
+      "sampled": [
+        {
+          "start": 0,
+          "scalar_energy": "1.040816327",
+          "symmetric_cos_energy": "17.57454882"
+        },
+        {
+          "start": 1,
+          "scalar_energy": "1.040816327",
+          "symmetric_cos_energy": "17.57454882"
+        },
+        {
+          "start": 7,
+          "scalar_energy": "1.040816327",
+          "symmetric_cos_energy": "17.57454882"
+        },
+        {
+          "start": 23,
+          "scalar_energy": "1.040816327",
+          "symmetric_cos_energy": "17.57454882"
+        },
+        {
+          "start": 51,
+          "scalar_energy": "1.040816327",
+          "symmetric_cos_energy": "17.57454882"
+        },
+        {
+          "start": 10003,
+          "scalar_energy": "1.040816327",
+          "symmetric_cos_energy": "17.57454882"
+        }
+      ],
+      "unitary_error": "1.06e-200",
+      "max_cyclicity_and_time_gram_residual": "1.561e-197",
+      "min_projection_or_covariance_margin": "-1.633e-201",
+      "min_nuclear_margin": "3.006",
+      "min_source_gram_eigen": "0.00027822"
+    }
+  ],
+  "tomography": {
+    "noncommuting_complete_tomography_cases": 37,
+    "largest_parseval_echo_overlap_discrepancy": 1.3322676295501878e-15,
+    "trigonometric_tests": 75749,
+    "observed_cost_ratio": [
+      1.7496307786255145,
+      39.4784176043574
+    ],
+    "target_recurrence_guards": [
+      [
+        3,
+        7,
+        1,
+        0.18663576,
+        0.28442163
+      ],
+      [
+        5,
+        9,
+        1,
+        0.10844888,
+        0.25405277
+      ],
+      [
+        7,
+        11,
+        2,
+        0.16702665,
+        0.39461625
+      ],
+      [
+        9,
+        13,
+        3,
+        0.24721288,
+        0.33273179
+      ],
+      [
+        13,
+        17,
+        4,
+        0.26512525,
+        0.40333962
+      ]
+    ]
+  },
+  "sharp_occupancy_exact": [
+    [
+      3,
+      "1/2",
+      "1/3",
+      "1/2"
+    ],
+    [
+      5,
+      "1/2",
+      "3/10",
+      "1/2"
+    ],
+    [
+      9,
+      "1/2",
+      "5/18",
+      "1/2"
+    ],
+    [
+      15,
+      "1/2",
+      "4/15",
+      "1/2"
+    ],
+    [
+      37,
+      "1/2",
+      "19/74",
+      "1/2"
+    ],
+    [
+      101,
+      "1/2",
+      "51/202",
+      "1/2"
+    ]
+  ],
+  "balanced_words": {
+    "N": 3,
+    "clock_budget": 2,
+    "grid_size": 13,
+    "native_alphabet": 9,
+    "all_signed_words": 3087,
+    "exhaustive_rounds": 8,
+    "max_taylor_remainder": 0.46735549326779363,
+    "universal_remainder": 1.4016006250067725,
+    "max_first_variation_expectation": 8.441528768080323e-17,
+    "successful_hoeffding_mass": 1.0,
+    "best_worst_unnormalized_word_error": 0.7337132320358899
+  }
+}

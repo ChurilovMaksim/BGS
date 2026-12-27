@@ -237,3 +237,7 @@ made here.
 | BGS-TRACE-339 | proved | Examples 116, 82√2, 118 (and α = 2) |
 | BGS-TRACE-340 | conditional | Lemma BI, conditional on (M) and the A_M normalisation |
 | BGS-TRACE-341 | conditional | Sharp-span crossover rows (bare 3067; BI 3389 / 3407; 1409), conditional on H1-bad |
+
+### Independent scope note (27 December 2026)
+
+The background-interplay identity requires hypothesis (M); neither H1 alone nor the idealized additive budgets yield actual positivity. The scalar rate-only crossover in TRACE333 is conditional on the supplied effective activity budget and per-site normalization; the later charged BI rows are conditional on (M).

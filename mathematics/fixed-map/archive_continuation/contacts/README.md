@@ -1,6 +1,6 @@
 # Fixed-time contact inputs for the alignment proof
 
-**Status:** analytic inputs from the [22 November chapter](BGS_Contacts.tex),
+**Status:** analytic inputs from the [22 November chapter](BGS_Contacts.tex), now reconstructed and independently challenged in the [27 December proof](contact_fixed_time_closure_20261227.md),
 retained with their proof dependencies and finite-check boundary. The
 independently maintained [position-chain estimate](../../position_chain_mixing.md)
 and [reversed-path decay](../../reversed_path_decay.md) give the corresponding

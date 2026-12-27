@@ -12,8 +12,16 @@
       "finite_replay": "computations/verification/verify_legacy_cayley_independent.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/CayleyGeneralAlgebra.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent coset counting, pair reconstruction, exact original-pair replay at 135 designs; additional Lean field identities and integer polynomial count only, no universal finite-field cardinality formalization."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent coset counting, pair reconstruction, exact original-pair replay at 135 designs; additional Lean field identities and integer polynomial count only, no universal finite-field cardinality formalization.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "d97193fd11725a82d66145be0c172c5297b3f9b8442d2fdf9f6785d4931e5024"
+      }
     },
     {
       "id": "BGS-CAYLEY-002",
@@ -23,8 +31,16 @@
       "finite_replay": "computations/verification/verify_legacy_cayley_independent.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/CayleyGeneralAlgebra.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent Cayley energy reduction and resultant checks, original-pair replay; new Lean scalar field identities only, not the full additive-energy or uniform asymptotic theorem."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent Cayley energy reduction and resultant checks, original-pair replay; new Lean scalar field identities only, not the full additive-energy or uniform asymptotic theorem.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "d97193fd11725a82d66145be0c172c5297b3f9b8442d2fdf9f6785d4931e5024"
+      }
     },
     {
       "id": "BGS-CAYLEY-003",
@@ -45,8 +61,16 @@
       "finite_replay": "computations/verification/verify_legacy_cayley_independent.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/CayleyGeneralAlgebra.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent primary Corvaja–Zannier hypothesis check and primitive curve geometry; exact 135-design replay, Lean algebra and explicit exceptional design only, not the imported point-count theorem."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent primary Corvaja–Zannier hypothesis check and primitive curve geometry; exact 135-design replay, Lean algebra and explicit exceptional design only, not the imported point-count theorem.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "d97193fd11725a82d66145be0c172c5297b3f9b8442d2fdf9f6785d4931e5024"
+      }
     },
     {
       "id": "BGS-FM-002",
@@ -56,8 +80,16 @@
       "finite_replay": "computations/verification/replay_legacy_fm002004_algebra.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/Fm002004Elementary.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent fixed-order moment argument audit and explicit correction of the algebraic field norm description. Lean variance arithmetic only; no CLT formalization."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent fixed-order moment argument audit and explicit correction of the algebraic field norm description. Lean variance arithmetic only; no CLT formalization.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "60807662e796c5d18e41806940bae38fb91fee507b10863ada2c2597be25b7f6"
+      }
     },
     {
       "id": "BGS-FM-003",
@@ -67,8 +99,16 @@
       "finite_replay": "computations/verification/replay_legacy_fm002004_algebra.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/Fm002004Elementary.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent projection/Jensen proof, all-one-upper falsifier and spectral-flow review; sharpened RMS quadratic term by factor 1/2. Lean scalar factorization and quadratic bounds only."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent projection/Jensen proof, all-one-upper falsifier and spectral-flow review; sharpened RMS quadratic term by factor 1/2. Lean scalar factorization and quadratic bounds only.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "60807662e796c5d18e41806940bae38fb91fee507b10863ada2c2597be25b7f6"
+      }
     },
     {
       "id": "BGS-FM-004",
@@ -78,8 +118,16 @@
       "finite_replay": "computations/verification/replay_legacy_fm002004_algebra.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/Fm002004Elementary.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent Gram and scalar differential comparison, filled omitted strict barrier derivative margins. Mixed-residual H3 remains unproved; Lean algebraic margins only."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent Gram and scalar differential comparison, filled omitted strict barrier derivative margins. Mixed-residual H3 remains unproved; Lean algebraic margins only.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "60807662e796c5d18e41806940bae38fb91fee507b10863ada2c2597be25b7f6"
+      }
     },
     {
       "id": "BGS-RES-006",
@@ -89,8 +137,16 @@
       "finite_replay": "computations/verification/verify_legacy_resolvent_exact.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/LegacyAdjointResolventFinite.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent universal operator resolvent derivation, sign and leading coefficient audit; exact rational-complex matrix replay 12 cases, Lean scalar identities only. Prior float64 regression remains distinct."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent universal operator resolvent derivation, sign and leading coefficient audit; exact rational-complex matrix replay 12 cases, Lean scalar identities only. Prior float64 regression remains distinct.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "ca4ac601d3a980d792554f872ed05e8c8bf31dff70fc1c86f3bbcf807e19de6e"
+      }
     },
     {
       "id": "BGS-RES-007",
@@ -111,8 +167,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace_bridge_finite.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/TraceBridgeFinite.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent distinct-index inclusion-exclusion and all-k cycle representation check, exact group-ring replay through k=8. Lean cycle-form and finite weighted substitutions; grouping proof separate."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent distinct-index inclusion-exclusion and all-k cycle representation check, exact group-ring replay through k=8. Lean cycle-form and finite weighted substitutions; grouping proof separate.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "f43691e3287cd49e4c623c6ebf11bbd5db1e8f36fa459663763397ed06df61c1"
+      }
     },
     {
       "id": "BGS-TRACE-002",
@@ -122,8 +186,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace_bridge_finite.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/TraceBridgeFinite.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent Fourier normalization and anchored periodization audit, exact finite group-ring coefficient checks; Lean finite weighted replacement only, not Poisson summation or continuum Fourier argument."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent Fourier normalization and anchored periodization audit, exact finite group-ring coefficient checks; Lean finite weighted replacement only, not Poisson summation or continuum Fourier argument.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "f43691e3287cd49e4c623c6ebf11bbd5db1e8f36fa459663763397ed06df61c1"
+      }
     },
     {
       "id": "BGS-TRACE-003",
@@ -133,8 +205,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace_bridge_finite.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/TraceBridgeFinite.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent signed weighted difference and support count; linearity of averaging made explicit. Lean absolute finite triangle and cardinality, no actual microscopic discrepancy bound."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent signed weighted difference and support count; linearity of averaging made explicit. Lean absolute finite triangle and cardinality, no actual microscopic discrepancy bound.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "f43691e3287cd49e4c623c6ebf11bbd5db1e8f36fa459663763397ed06df61c1"
+      }
     },
     {
       "id": "BGS-TRACE-004",

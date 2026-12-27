@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "results": {
+    "exact": {
+      "exact_projective_residuals": 324,
+      "exact_kadison_and_bayes_scores": 81,
+      "exact_nonprojective_excesses": 243,
+      "exact_sector_covariance_and_products": 729,
+      "exact_pilot_flag": [
+        "1/2",
+        4,
+        12
+      ]
+    },
+    "floating": {
+      "native_bare_dilations": 72,
+      "dimensions": [
+        7,
+        13,
+        21,
+        31
+      ],
+      "bare_clocks": [
+        0,
+        1,
+        2
+      ],
+      "max_identity_error": 3.2423769450361825e-15,
+      "largest_local_true_Kadison_defect": 0.507967620702831,
+      "random_separation_controls": 10000,
+      "smallest_real_Fourier_separation": 0.05418265602100625,
+      "guaranteed_separation": 0.03125
+    }
+  },
+  "source_sha256": "ffa2e7b35fc26475c923a14e2b545deafe4b83b61cf05cfaf3e9a1e199d8d98c",
+  "boundary": "Exact finite algebra and separate zero-coupling tent controls; not a finite simulation of tau=10^-80 or the asymptotic norm gap."
+}

@@ -9,9 +9,9 @@ Two editions serve different purposes:
 
 ## Checked-in PDF
 
-**2046 pages**; verified typesetting build on 2026-12-27 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
+**2049 pages**; verified typesetting build on 2026-12-27 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
 
-SHA-256: `bcee1c4f618651af53fe84f4082eb6ba54bd4f39fb15b3c9f7741c93d5409302`.
+SHA-256: `a9d3ce1ac65fe721e4dd7477c7d9f7da40e356bc95a6f843a71c563021133d46`.
 
 **The TeX inputs have changed since this build.** The PDF is a historical snapshot until rebuilt.
 

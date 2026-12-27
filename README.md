@@ -118,7 +118,7 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
 **1695 registered claims; latest TRACE: BGS-TRACE-1777.**
-Proved at stated scope: 1619; verification pending: 9; conditional: 24; open: 42; refuted: 1.
+Proved at stated scope: 1622; verification pending: 6; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 

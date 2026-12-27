@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "results": {
+    "finite_bounds": {
+      "exact_good_pair_gram_and_root_bounds": 420,
+      "exact_stieltjes_Lipschitz_controls": 420
+    },
+    "finite_fields": [
+      {
+        "N": 25,
+        "K": 2,
+        "native_bin_counts": [
+          5,
+          8,
+          4,
+          8
+        ],
+        "primitive_mod5_polynomial": [
+          2,
+          1,
+          1
+        ],
+        "fixture_group_variance": "144/15625",
+        "contiguous_band": 24,
+        "exact_central_energy": "4056/625",
+        "exact_expected_energy": "112344/15625",
+        "largest_SqrtN_entry_each_short_power": [
+          1.2
+        ]
+      },
+      {
+        "N": 625,
+        "K": 4,
+        "native_bin_counts": [
+          53,
+          104,
+          52,
+          104,
+          52,
+          104,
+          52,
+          104
+        ],
+        "primitive_mod5_polynomial": [
+          2,
+          0,
+          2,
+          1,
+          1
+        ],
+        "fixture_group_variance": "86944/244140625",
+        "contiguous_band": 624,
+        "exact_central_energy": "6762288/78125",
+        "exact_expected_energy": "4268417712/48828125",
+        "largest_SqrtN_entry_each_short_power": [
+          1.2230510894660789,
+          1.04,
+          1.6006953751087105
+        ]
+      }
+    ]
+  },
+  "source_sha256": "3691ad77e813704f13c37927469dc8eab97412f9d668646f9fb15f3ff8152076",
+  "scope": "Exact fixed finite algebra, field counts and separate floating Gauss sums; no BGS microscopic form-factor evaluation."
+}

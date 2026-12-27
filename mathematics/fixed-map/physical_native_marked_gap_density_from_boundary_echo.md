@@ -123,7 +123,7 @@ boundary unitary (and likewise for the finite actual word). All scalar
 cross terms are at zero gap and their sum vanishes by centering. Its
 limit is $p_a(x)dx+|s_a|^2\delta_0$, including the tiny nonzero
 coherent return mass at the literal pin. In every original eigenbasis,
-the phase gap after applying the unitary to **individual** eigenstates
+the phase gap (initial phase minus final phase) after applying the unitary to **individual** eigenstates
 has this same weak distribution for a relative-density-one set of states.
 Indeed its $h$th conditional moment on state $e_i$ is the diagonal
 expectation of $(B^e_{a,N})^*U^{-h}B^e_{a,N}U^h$. For each fixed $h$

@@ -1,0 +1,97 @@
+{
+  "exact": {
+    "exact_sliding_arm_coefficients": 278850,
+    "exhaustive_grouped_weight_and_budget_cases": 540,
+    "all_exact_late_window_tests": 2724,
+    "triangle_tests": 1000
+  },
+  "literal": [
+    {
+      "N": 3,
+      "base_tau": "1e-80",
+      "s": ".09",
+      "dps": 165,
+      "max_spectral_identity_residual": "1.876e-165",
+      "min_grouped_Fejer_margin": "1.357e-166",
+      "max_grouped_IPR": "0.9999995",
+      "sharp_projection_tests": 3,
+      "local_diagonal_tests": 24,
+      "complete_joint_signed_fourier_coefficients": 49
+    },
+    {
+      "N": 5,
+      "base_tau": "1e-80",
+      "s": ".36",
+      "dps": 165,
+      "max_spectral_identity_residual": "4.748e-165",
+      "min_grouped_Fejer_margin": "0.0003663",
+      "max_grouped_IPR": "0.99418345",
+      "sharp_projection_tests": 3,
+      "local_diagonal_tests": 24,
+      "complete_joint_signed_fourier_coefficients": 49
+    },
+    {
+      "N": 7,
+      "base_tau": "1e-80",
+      "s": ".25",
+      "dps": 165,
+      "max_spectral_identity_residual": "4.311e-165",
+      "min_grouped_Fejer_margin": "-2.713e-166",
+      "max_grouped_IPR": "1.0",
+      "sharp_projection_tests": 3,
+      "local_diagonal_tests": 24,
+      "complete_joint_signed_fourier_coefficients": 49
+    },
+    {
+      "N": 9,
+      "base_tau": "1e-80",
+      "s": ".05",
+      "dps": 165,
+      "max_spectral_identity_residual": "4.284e-165",
+      "min_grouped_Fejer_margin": "4.455e-6",
+      "max_grouped_IPR": "0.9997684",
+      "sharp_projection_tests": 3,
+      "local_diagonal_tests": 24,
+      "complete_joint_signed_fourier_coefficients": 49
+    },
+    {
+      "N": 13,
+      "base_tau": "1e-80",
+      "s": ".12",
+      "dps": 165,
+      "max_spectral_identity_residual": "5.427e-165",
+      "min_grouped_Fejer_margin": "0.000393",
+      "max_grouped_IPR": "0.99758599",
+      "sharp_projection_tests": 3,
+      "local_diagonal_tests": 24,
+      "complete_joint_signed_fourier_coefficients": 49
+    }
+  ],
+  "continuum": {
+    "wrapped_alias_tests": 156,
+    "uniform_periodic_tail_guards": 12,
+    "Cauchy_projector_retention": [
+      [
+        "0.001",
+        "0.000318309833132164195"
+      ],
+      [
+        "0.1",
+        "0.0317781480474772072"
+      ],
+      [
+        "1.0",
+        "0.279364399847348407"
+      ],
+      [
+        "5.0",
+        "0.666917215983313559"
+      ],
+      [
+        "40.0",
+        "0.925372508178340397"
+      ]
+    ],
+    "late_crossover_quadratures": 4
+  }
+}

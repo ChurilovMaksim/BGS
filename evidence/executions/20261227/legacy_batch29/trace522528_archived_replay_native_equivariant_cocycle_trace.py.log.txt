@@ -1,0 +1,228 @@
+{
+  "finite_exterior": [
+    {
+      "N": 3,
+      "clock": 2,
+      "cover_check_points": 5,
+      "kick": 0.079,
+      "max_raw_cocycle_deck_error": 5.72431516522864e-15,
+      "weighted_trace": [
+        {
+          "all_fiber_sectors": 9,
+          "exterior_frequencies": 7,
+          "max_sector_error": 2.8015050381848075e-16,
+          "max_weighted_exterior_error": 4.514334549165333e-16,
+          "tensor_power": 1
+        },
+        {
+          "all_fiber_sectors": 9,
+          "exterior_frequencies": 7,
+          "max_sector_error": 5.419553742822783e-16,
+          "max_weighted_exterior_error": 4.181621464238084e-16,
+          "tensor_power": 2
+        }
+      ]
+    },
+    {
+      "N": 7,
+      "clock": 3,
+      "cover_check_points": 5,
+      "kick": 0.079,
+      "max_raw_cocycle_deck_error": 9.025512311492416e-14,
+      "weighted_trace": [
+        {
+          "all_fiber_sectors": 49,
+          "exterior_frequencies": 7,
+          "max_sector_error": 6.673349298718386e-16,
+          "max_weighted_exterior_error": 3.376611507232129e-16,
+          "tensor_power": 1
+        },
+        {
+          "all_fiber_sectors": 49,
+          "exterior_frequencies": 7,
+          "max_sector_error": 5.68492847553539e-14,
+          "max_weighted_exterior_error": 5.2814885788587084e-14,
+          "tensor_power": 2
+        }
+      ]
+    },
+    {
+      "N": 9,
+      "clock": 2,
+      "cover_check_points": 5,
+      "kick": 0.079,
+      "max_raw_cocycle_deck_error": 1.555026404748558e-14,
+      "weighted_trace": [
+        {
+          "all_fiber_sectors": 81,
+          "exterior_frequencies": 7,
+          "max_sector_error": 7.671200757904342e-16,
+          "max_weighted_exterior_error": 2.237726045655905e-16,
+          "tensor_power": 1
+        },
+        {
+          "all_fiber_sectors": 81,
+          "exterior_frequencies": 7,
+          "max_sector_error": 2.047902597024e-15,
+          "max_weighted_exterior_error": 8.95090418262362e-16,
+          "tensor_power": 2
+        }
+      ]
+    }
+  ],
+  "fixed_point_tests": [
+    {
+      "N": 3,
+      "affine_base_twist": [
+        0,
+        0
+      ],
+      "base_fixed_count": 4,
+      "clock": 1,
+      "cover_fixed_lifts": 36,
+      "determinant": 4,
+      "gcd_N_determinant": 1,
+      "kick": 0.079,
+      "max_lift_difference": 2.6645352591003757e-15,
+      "twist_denominator": 1,
+      "values": {
+        "1": {
+          "absolute_difference": 2.220446049250313e-16,
+          "base_fixed_value": 1.0225413596725297,
+          "cover_sector_average": 1.02254135967253
+        },
+        "2": {
+          "absolute_difference": 4.440892098500626e-16,
+          "base_fixed_value": 1.2037743714919673,
+          "cover_sector_average": 1.2037743714919669
+        }
+      }
+    },
+    {
+      "N": 7,
+      "affine_base_twist": [
+        0,
+        0
+      ],
+      "base_fixed_count": 196,
+      "clock": 3,
+      "cover_fixed_lifts": 9604,
+      "determinant": 196,
+      "gcd_N_determinant": 7,
+      "kick": 0.079,
+      "max_lift_difference": 1.4921397450962104e-13,
+      "twist_denominator": 1,
+      "values": {
+        "1": {
+          "absolute_difference": 5.551115123125783e-16,
+          "base_fixed_value": 0.9958989517106744,
+          "cover_sector_average": 0.9958989517106739
+        },
+        "2": {
+          "absolute_difference": 5.684341886080802e-14,
+          "base_fixed_value": 48.12447072607117,
+          "cover_sector_average": 48.12447072607112
+        }
+      }
+    },
+    {
+      "N": 7,
+      "affine_base_twist": [
+        1,
+        2
+      ],
+      "base_fixed_count": 196,
+      "clock": 3,
+      "cover_fixed_lifts": 9604,
+      "determinant": 196,
+      "gcd_N_determinant": 7,
+      "kick": 0.079,
+      "max_lift_difference": 1.7053025658242404e-13,
+      "twist_denominator": 5,
+      "values": {
+        "1": {
+          "absolute_difference": 1.1102230246251565e-16,
+          "base_fixed_value": 0.9990265095712719,
+          "cover_sector_average": 0.999026509571272
+        },
+        "2": {
+          "absolute_difference": 2.842170943040401e-14,
+          "base_fixed_value": 48.275642952960325,
+          "cover_sector_average": 48.275642952960354
+        }
+      }
+    }
+  ],
+  "literal_high_precision": {
+    "N": 7,
+    "clock": 3,
+    "cocycle_distance_from_bare": "2.269372081e-79",
+    "deck_trace_rebase_error": "3.732288632e-193",
+    "determinant": 196,
+    "kick": "1e-80",
+    "prec_digits": 112
+  },
+  "scope": "actual finite cocycle; amplified double precision and literal high precision",
+  "sharp_fourier_cutoff": {
+    "N": 3,
+    "clock": 1,
+    "cutoffs": [
+      {
+        "K": 1,
+        "absolute_fixed_error": 0.12684547965042658,
+        "value": 1.0670295755579482
+      },
+      {
+        "K": 2,
+        "absolute_fixed_error": 0.12382830697388458,
+        "value": 1.0640124028814062
+      },
+      {
+        "K": 4,
+        "absolute_fixed_error": 0.12377574577944861,
+        "value": 1.0639598416869702
+      },
+      {
+        "K": 8,
+        "absolute_fixed_error": 0.1083599260517949,
+        "value": 1.0485440219593165
+      },
+      {
+        "K": 12,
+        "absolute_fixed_error": 0.10820412404627655,
+        "value": 1.0483882199537982
+      },
+      {
+        "K": 16,
+        "absolute_fixed_error": 4.624981954215457e-05,
+        "value": 0.9402303457270638
+      },
+      {
+        "K": 24,
+        "absolute_fixed_error": 0.00021526613941880157,
+        "value": 0.9399688297681028
+      },
+      {
+        "K": 32,
+        "absolute_fixed_error": 1.236640802149136e-05,
+        "value": 0.9401964623155431
+      },
+      {
+        "K": 48,
+        "absolute_fixed_error": 4.4896372397573714e-08,
+        "value": 0.9401840510111492
+      },
+      {
+        "K": 64,
+        "absolute_fixed_error": 6.3504757008558954e-12,
+        "value": 0.9401840959011711
+      }
+    ],
+    "fixed_value": 0.9401840959075216,
+    "grid_side": 768,
+    "kick": 0.079,
+    "tensor_power": 2
+  },
+  "status": "pass",
+  "verifier_sha256": "dbacc2c8ffdd0789509adeea511844223bc4a0edda171c1ba98a59218dd8bd7b"
+}

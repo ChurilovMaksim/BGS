@@ -2,6 +2,8 @@
 
 **BGS-TRACE-639**. Independently reviewed analytic source.
 
+> Independent 27 December audit: complete physical theorem is **verification-pending**. The finite additive basis in §2 and conditional transfer remain valid, but the cited one-module arbitrary-angle calibration and within-slot relay in P §§2–3 are not present in the accessible source record. See the [independent review](../../record/audits/legacy_batch36_20261227/trace634640.md). No unconditional phase-pair conclusion is asserted here until that analytic input is recovered or independently proved.
+
 12 December 2026. **Working strengthening for independent audit** of the two-angle phase-bank argument in **bgs_20261212_dense_phase_two_angles.md**. Use the hypotheses, notation and actual physical weights of [physical_native_dense_phase_joint_reconstruction.md](physical_native_dense_phase_joint_reconstruction.md) (J), the one-module shifter and relay construction in **bgs_20261212_dense_phase_arbitrary_angle.md** (P), and the local action formulas (D6)–(D7) of **bgs_20261212_dense_phase_hidden_area_block.md** (D). The additive-basis argument below is elementary. No assumption of random or uniformly distributed sector phases is made.
 
 ## 1. Statement

@@ -111,8 +111,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace081086.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/LegacyTrace084Bound.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent resonant energy and mesoscopic deletion criterion; exact lower envelope 639894351560357089/640000000000000000, corrected upward-rounded decimal. New Lean rational identities only; not asymptotic disproof."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent resonant energy and mesoscopic deletion criterion; exact lower envelope 639894351560357089/640000000000000000, corrected upward-rounded decimal. New Lean rational identities only; not asymptotic disproof.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "b5a161e2821e58a9b068736f4b1d8ff5d09ac2ba9fd55d6d20d5ec0517c4a35a"
+      }
     },
     {
       "id": "BGS-TRACE-085",
