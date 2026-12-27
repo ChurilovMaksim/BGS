@@ -1,5 +1,5 @@
 if not __debug__:
-    raise SystemExit("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as F
 from itertools import product
 # Every possible touched component p_C≥1, p_C≤B//2. p_C=1 ⇒ u=1.
