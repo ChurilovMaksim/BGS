@@ -1,0 +1,37 @@
+$ lean --version
+exit = 0
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+$ lean HardMonitorExactPowerMomentsFinite.lean
+exit = 0
+'HardMonitorExactPowerMoments.taperMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardMonitorExactPowerMoments.taperEnds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardMonitorExactPowerMoments.correctedMoment' depends on axioms: [propext, Quot.sound]
+'HardMonitorExactPowerMoments.correctedBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardMonitorExactPowerMoments.flatWindow' depends on axioms: [propext, Quot.sound]
+'HardMonitorExactPowerMoments.taperConstant' does not depend on any axioms
+
+$ python3 check_hard_monitor_exact_power_moments.py
+exit = 0
+{"exact_all_angle_rational_taper_certificates": 76, "exact_clock_corridors": 2009, "exact_nonnormal_moment_fixtures": 16, "exact_right_factor_fourier_checks": 64, "exact_simultaneous_affine_matrix_moment_reconstructions": 48, "native_exact_existence_or_topological_step_simulated": false, "one_step_iteration_guard": true, "separate_floating_poisson_diagnostics": 1028, "sharp_cutoff_negativity_guard": true, "smallest_sampled_relative_poisson_bound": 0.999294197, "status": "pass"}
+
+$ python3 -O check_hard_monitor_exact_power_moments.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_exact_power_moments.py", line 4, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ python3 -OO check_hard_monitor_exact_power_moments.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_exact_power_moments.py", line 4, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ PYTHONOPTIMIZE=1 python3 check_hard_monitor_exact_power_moments.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_exact_power_moments.py", line 4, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.

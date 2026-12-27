@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "98e4bc57a61a0aaf5d53f6b99d6b1ff597a2606b53f2a0d5d6c7654bbba28800",
+  "registry_sha256": "5f415d35fed1969b0e74554b07d7a2adb5080d28ef1b2ed6051d64a00ca9200f",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1772,
-    "claim_sources": 1531,
-    "claims_with_prose_locator": 1627,
+    "claims": 1777,
+    "claim_sources": 1536,
+    "claims_with_prose_locator": 1632,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1767,
+    "claims_with_either_locator": 1772,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2079,
-    "topic_paths_without_direct_registered_claim": 559
+    "maintained_topic_paths": 2085,
+    "topic_paths_without_direct_registered_claim": 560
   },
   "claims": [
     {
@@ -67702,6 +67702,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 99995
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100081
         }
       ],
       "primary_source_locators": [],
@@ -72476,6 +72480,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 99313
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100239
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100282
         }
       ],
       "primary_source_locators": [],
@@ -72678,6 +72690,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 99288
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100244
         }
       ],
       "primary_source_locators": [],
@@ -73336,6 +73352,209 @@
         "formalization/Bgs/SuperlinearMesoscopicSieveFinite.lean"
       ],
       "registered_boundary": "For any fixed winding exponent below 1+epsilon_0 from TRACE1313, each prescribed phase has polynomially many native mixed-cell directions with whole-space temporal residual O(1/log N), polynomial winding defect, and true degree-two broad hard transfer. Every fixed balanced degree has a product-basis space of mutually disjoint traceless physical colors, with the prior logarithmic lower only on individual products. The same spaces have mean squared winding defect at least 2-o(1) for the actual larger near-one-design library. No general two-copy or entangled lower, algebraic resonances, flat unitary factors or unmonitored form factor.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1855",
+      "state": "proved",
+      "title": "One spatial code for a native logarithmic window of positive powers",
+      "source": "mathematics/fixed-map/hard-monitor-simultaneous-power-compressions.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100030
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1836"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/simultaneous-power_finite_verification.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_simultaneous_power_compressions.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/prior_work_exact_power_compressions.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_simultaneous_power_compressions.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HardMonitorPowerWindowFinite.lean"
+      ],
+      "registered_boundary": "For each fixed short clock 0<alpha<a, m=floor(alpha log N), ell=floor(3m/4), p=floor(m/8), multiplicity M at least a constant times N^(4-c alpha). Each target contraction with (p+1)k<=M has a single code for its actual positive powers through p, with explicit sine autocorrelation filter and polynomially small error. For fixed strict norm bound rho<1 and k<=M, one code has unfiltered polynomial accuracy. Not an invariant copy, mixed-word theorem, unitary target at unweighted fractional horizon, or statement about the spectrum or unmonitored form factor.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1856",
+      "state": "proved",
+      "title": "Exact joint power compressions to the logarithmic radial margin and true native defect registers",
+      "source": "mathematics/fixed-map/hard-monitor-exact-logarithmic-power-dilations.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100088
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100130
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1834",
+        "BGS-TRACE-1836",
+        "BGS-TRACE-1839",
+        "BGS-TRACE-1855"
+      ],
+      "external_dependencies": [
+        "EXT-DR-2009"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/exact_power_moments_finite_and_lean_receipt.txt",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_exact_logarithmic_power_dilations_final.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/true_defect_registers_verification.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_true_native_defect_registers.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/prior_work_exact_power_compressions.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_hard_monitor_exact_power_moments.py",
+        "computations/verification/verify_grothendieck_true_native_defect_registers.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HardMonitorExactPowerMomentsFinite.lean",
+        "formalization/Bgs/HardMonitorDefectRegistersFinite.lean"
+      ],
+      "registered_boundary": "At the TRACE1855 clock and full k<=M, one code per target gives exact actual powers through p for every norm at most exp(-20/ell); all contractions admit exact positive sine-calibrated moments. A scalar phase test proves a radial obstruction of the same inverse-logarithmic order at that capacity, not a sharp radial constant. A separate complete proof extracts mutually orthogonal outgoing native registers on the same code, approximately isometrically transporting finite Schaeffer histories in ambient norm. No invariance, equality of mixed target words, eigenvalues, or unmonitored law.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1857",
+      "state": "proved",
+      "title": "Harmonic collapse of all short adjoint words on one buffered native subspace",
+      "source": "mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100156
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1836",
+        "BGS-TRACE-1855",
+        "BGS-TRACE-1856"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/harmonic_mixed_words_verification.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_harmonic_mixed_words.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_hard_monitor_harmonic_mixed_words.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HardMonitorHarmonicMixedWordsFinite.lean"
+      ],
+      "registered_boundary": "On a native subspace of dimension ell*M all adjoint words of length <=p and equal signed displacement differ in ambient norm by a polynomially small error, simultaneously, and are near-isometric there. Exact positive/negative moments of each radial-margin target can be realized on one code, with mixed words approximating the harmonic displacement moment, not the generally different product word in B,B*. Exact sine-calibration covers unrestricted contraction norms. This is not target *-homomorphism, invariance, or an eigenvalue statement.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1858",
+      "state": "proved",
+      "title": "The full normalized block Toeplitz moment body and sharp horizon-dependent native minimax order",
+      "source": "mathematics/fixed-map/hard-monitor-toeplitz-body-sharp-minimax.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100206
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1834",
+        "BGS-TRACE-1836",
+        "BGS-TRACE-1839",
+        "BGS-TRACE-1855",
+        "BGS-TRACE-1856"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/toeplitz_body_minimax_verification.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_toeplitz_body_sharp_minimax.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_hard_monitor_toeplitz_body_minimax.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HardMonitorToeplitzMinimaxFinite.lean"
+      ],
+      "registered_boundary": "For 1<=h<=p and k<=K comparable at its top to N^(4-c alpha), every normalized positive matrix Toeplitz moment history admits exact geometric and exact sine-calibrated realization by one physical isometry. The native spatial range is contained in the full moment body. Their Hausdorff distance in the maximum operator norm is Theta((h/log N)^2) uniformly for k in a fixed top fraction of K, with an upper bound for all k<=K. These tuples need not be matrix powers. Neither native algebraic resonances nor a convexity assertion for the native range follow.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1859",
+      "state": "proved",
+      "title": "All-horizon native moment bracket and the exact mesoscopic dimension-clock coefficient",
+      "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 100255
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1834",
+        "BGS-TRACE-1836",
+        "BGS-TRACE-1858"
+      ],
+      "external_dependencies": [
+        "EXT-DR-2009"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/all_horizon_moment_resolution_verification.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_all_horizon_pinned_independent.md",
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_all_horizon_moment_resolution.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_all_horizon_moment_resolution.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HardMonitorAllHorizonFinite.lean"
+      ],
+      "registered_boundary": "For t=log(N^4/k)/c in the strict short corridor t0<=t<=a-prime log N, at every finite h the full Toeplitz-body to native-range Hausdorff distance is bracketed, up to power-small native error, by finite scalar trigonometric extrema with degrees t+O(1) and t-O(1). Uniformly for t tending to infinity and h=o(t), its leading term is (pi^2/2)(h/t)^2, including fixed h=1 and moving multiplicity k. For h>=t+C the distance is 1 up to power-small error. No exact transition profile for fixed intermediate h/t, native nilpotence, eigenvalue law or unmonitored form factor.",
       "closure_condition": null
     }
   ],
@@ -75666,6 +75885,15 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1859"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/hard-monitor-capped-pressure-rank.md",
       "topics": [
         "fixed-map"
@@ -75675,12 +75903,30 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/hard-monitor-exact-logarithmic-power-dilations.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1856"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/hard-monitor-exact-matricial-ball-universality.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1840"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1857"
       ]
     },
     {
@@ -75720,6 +75966,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/hard-monitor-simultaneous-power-compressions.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1855"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md",
       "topics": [
         "fixed-map"
@@ -75745,6 +76000,22 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1833"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/hard-monitor-toeplitz-body-sharp-minimax.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1858"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/hard-monitor-true-defect-registers.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/hard-monitor-two-sided-clock-exterior-floor.md",

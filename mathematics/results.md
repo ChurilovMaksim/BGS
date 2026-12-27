@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1855](fixed-map/hard-monitor-simultaneous-power-compressions.md) One spatial code for a native logarithmic window of positive powers; [TRACE-1856](fixed-map/hard-monitor-exact-logarithmic-power-dilations.md) Exact joint power compressions to the logarithmic radial margin and true native defect registers; [TRACE-1857](fixed-map/hard-monitor-harmonic-mixed-words.md) Harmonic collapse of all short adjoint words on one buffered native subspace; [TRACE-1858](fixed-map/hard-monitor-toeplitz-body-sharp-minimax.md) The full normalized block Toeplitz moment body and sharp horizon-dependent native minimax order; [TRACE-1859](fixed-map/hard-monitor-all-horizon-moment-resolution.md) All-horizon native moment bracket and the exact mesoscopic dimension-clock coefficient. All within their stated scopes.
+
+
 [TRACE-1854](fixed-map/native_superlinear_winding_mesoscopic_all_phase_sieve.md) Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation. All within their stated scopes.
 
 
@@ -1134,7 +1137,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1772 registered claims: 1699 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1777 registered claims: 1704 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1301,7 +1304,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1662 claims)
+### TRACE family (1667 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2967,5 +2970,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1852` | **PROVED** | All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity |
 | `BGS-TRACE-1853` | **PROVED** | Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity |
 | `BGS-TRACE-1854` | **PROVED** | Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation |
+| `BGS-TRACE-1855` | **PROVED** | One spatial code for a native logarithmic window of positive powers |
+| `BGS-TRACE-1856` | **PROVED** | Exact joint power compressions to the logarithmic radial margin and true native defect registers |
+| `BGS-TRACE-1857` | **PROVED** | Harmonic collapse of all short adjoint words on one buffered native subspace |
+| `BGS-TRACE-1858` | **PROVED** | The full normalized block Toeplitz moment body and sharp horizon-dependent native minimax order |
+| `BGS-TRACE-1859` | **PROVED** | All-horizon native moment bracket and the exact mesoscopic dimension-clock coefficient |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2079 maintained proof notes; 10 topic views; 1772 core claim IDs.**
+**2085 maintained proof notes; 10 topic views; 1777 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1699 |
+| proved | 1704 |
 | refuted | 1 |
 | verification-pending | 6 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1877 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1883 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -289,15 +289,21 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Growing neutral degree: exact evaluation cost and the actual logarithmic window](../mathematics/fixed-map/growing_degree_trace_projection.md) | `BGS-FLOW-020` (proved) |
 | [An exact dyadic obstruction to recovering the literal pinned spectrum from complete compatible-deck laws](../mathematics/fixed-map/half-character-deck-rigidity.md) | `BGS-TRACE-1740` (proved) |
 | [A genuine residual after disjoint Hamming and low-switch removal](../mathematics/fixed-map/hamming_low_switch_residual.md) | Consult proof and full ledger |
+| [All-horizon extremal comparison and the exact mesoscopic moment-resolution constant](../mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md) | `BGS-TRACE-1859` (proved) |
 | [Capped expansion clocks and a super-half-Ehrenfest singular-rank pressure law for the actual hard Green monitor](../mathematics/fixed-map/hard-monitor-capped-pressure-rank.md) | `BGS-TRACE-1823` (proved) |
+| [Exact simultaneous spatial compression of positive powers, with a sharp logarithmic radial boundary](../mathematics/fixed-map/hard-monitor-exact-logarithmic-power-dilations.md) | `BGS-TRACE-1856` (proved) |
 | [Sharp spatial matrix-ball universality and finite-rank resilience of the monitored compression](../mathematics/fixed-map/hard-monitor-exact-matricial-ball-universality.md) | `BGS-TRACE-1840` (proved) |
+| [A two-sided logarithmic window: all adjoint words collapse to their signed displacement on one native subspace](../mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md) | `BGS-TRACE-1857` (proved) |
 | [Actual polynomial-resolution pseudospectral counting inside the disk](../mathematics/fixed-map/hard-monitor-interior-polynomial-pseudospectral-count.md) | `BGS-TRACE-1834` (proved) |
 | [Directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions of the hard monitor](../mathematics/fixed-map/hard-monitor-numerical-range-scalar-compressions.md) | `BGS-TRACE-1839` (proved) |
 | [The complete polynomial singular plateau and the Rényi pressure slope of the hard monitor](../mathematics/fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md) | `BGS-TRACE-1826` (proved) |
 | [Algebraic resonance bulk collapse and a Bernoulli singular law for the literal hard Green monitor](../mathematics/fixed-map/hard-monitor-radial-bulk.md) | `BGS-TRACE-1824` (proved) |
+| [One spatial code for a logarithmic window of hard-monitor powers](../mathematics/fixed-map/hard-monitor-simultaneous-power-compressions.md) | `BGS-TRACE-1855` (proved) |
 | [An adaptive almost-cubic fractal Weyl upper bound for the actual hard two-copy monitor](../mathematics/fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md) | `BGS-TRACE-1825` (proved) |
 | [Strictly subcubic algebraic count in an inverse-log-squared annulus of the literal hard Green monitor](../mathematics/fixed-map/hard-monitor-strict-subcubic-inverse-log-squared.md) | `BGS-TRACE-1832` (proved) |
 | [Strictly subcubic singular rank after a squared-logarithmic time: time-tapered purifications](../mathematics/fixed-map/hard-monitor-time-tapered-strict-subcubic-singular-rank.md) | `BGS-TRACE-1833` (proved) |
+| [The whole matrix Toeplitz moment body and its sharp horizon-dependent distance from one native power range](../mathematics/fixed-map/hard-monitor-toeplitz-body-sharp-minimax.md) | `BGS-TRACE-1858` (proved) |
+| [The same exact power code carries the outgoing norm in explicit native defect registers](../mathematics/fixed-map/hard-monitor-true-defect-registers.md) | Consult proof and full ledger |
 | [The two-sided Jordan pseudospectral clock: extension through and beyond the unit circle](../mathematics/fixed-map/hard-monitor-two-sided-clock-exterior-floor.md) | `BGS-TRACE-1838` (proved) |
 | [A uniform finite Jordan clock and the Robin crossover for the native shifted singular spectrum](../mathematics/fixed-map/hard-monitor-uniform-jordan-clock-robin-crossover.md) | `BGS-TRACE-1837` (proved) |
 | [A phase-space coloring removes the logarithmic rank loss at the unit-circle edge](../mathematics/fixed-map/hard-monitor-unit-edge-colored-sharp-rank.md) | `BGS-TRACE-1836` (proved) |
