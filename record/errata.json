@@ -1,6 +1,6 @@
 {
   "schema": "bgs-errata-v1",
-  "updated": "2026-12-19",
+  "updated": "2026-12-27",
   "status_authority": "record/retractions.md",
   "entries": [
     {
@@ -504,6 +504,20 @@
       "disposition": "Use exact action grouping; under ND the mean is the stabilizer-weighted diagonal value, not 2m. Distinguish the m=4 single-action and pair-sum tests.",
       "downstream": "The exact trace formula, conditional estimate and open general non-degeneracy question retain their statuses.",
       "authority": "record/retractions.md"
+    },
+    {
+      "id": "ERR-070",
+      "title": "TRACE-084 finite-range envelope was rounded upward",
+      "disposition": "Replace 0.9998349243130581 by exact rational 639894351560357089/640000000000000000 = 0.9998349243130579515625; downward bound 0.9998349243130579 is safe.",
+      "downstream": "The displayed mathematical inequality and finite-range conclusion remain valid at corrected bound. No asymptotic claim.",
+      "authority": "record/audits/legacy_batch6_20261227/trace081086.md"
+    },
+    {
+      "id": "ERR-071",
+      "title": "TRACE-086 factorial correlation test must be continuous",
+      "disposition": "State every fixed compactly supported continuous factorial correlation test. Countable deterministic unfolded pair-difference indicator times a continuous product gives counterexample to arbitrary measurable tests.",
+      "downstream": "Conditional point-process implication and local count moment UI remain proved; H_diag for original map remains open.",
+      "authority": "record/audits/legacy_batch6_20261227/trace081086.md"
     }
   ]
 }

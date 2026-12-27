@@ -65,7 +65,10 @@ Because `d<=p+1`, `r=ceil(p/d)` gives `p<=m=rd<=2p`. Accordingly
 \boxed{E_p([1,2])\ge (1-2\sigma_g^2\tau^2p^4)_+^2.}
 \]
 
-For all primes `19<=p<=10^39` this is at least `0.9998349243130581`. This is finite-range information, **not** asymptotic disproof of `E_p -> 0`.
+For all primes `19<=p<=10^39` this is at least the exact rational
+\(\frac{639894351560357089}{640000000000000000}\), i.e.
+`0.9998349243130579515625` (in particular, strictly greater than
+`0.9998349243130579`). This is finite-range information, **not** asymptotic disproof of `E_p -> 0`.
 
 ## Result II: mesoscopic arc-count criterion
 

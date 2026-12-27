@@ -3,7 +3,7 @@ namespace Bgs.LegacyTraceAudit
 
 -- Finite scalar leaves only; no asymptotic/correlation theorem.
 theorem sector_abs (x y : ℝ) (hx : 0 ≤ x) (hy : 0 ≤ y) :
-    | |x-y| - x | ≤ y := by
+    abs (abs (x - y) - x) ≤ y := by
   rcases le_total x y with h | h
   · rw [abs_of_nonpos (sub_nonpos.mpr h)]
     rw [abs_le]

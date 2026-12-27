@@ -176,7 +176,7 @@ F_r(z)=\operatorname{diag}(z b_r(z),z,\ldots,z),\qquad r\uparrow1.
 
 The first component is the scalar sharp family. The other components contribute zero to the second jet and only `m-1` to `int Tr T^3`. Thus the ratio of the integrated right-weighted second jet to `int Tr T^3` tends to `4/3`. The leading constant is universally sharp for the full matrix class as well.
 
-## 2. Optimality of 4/3
+### Optimality of 4/3 (scalar family)
 
 Take F_r(z)=z b_r(z), 0<r<1, T=1+p_r. The exact Poisson moments are
 

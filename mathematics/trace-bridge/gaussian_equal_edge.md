@@ -598,9 +598,10 @@ including scales approaching Heisenberg times by an arbitrary vanishing
 factor. The exact product must be retained when truncating its logarithm
 would leave a nonvanishing error.
 
-No statement here bounds the signed difference between |Tr U^m|^2 and its
-positive equal-edge part for a specified unitary U. The physical intensity
-profile is not exactly flat, so this theorem is not automatically a
+The relative compensation estimate in Section 9 has the explicit assumptions
+(C1)--(C3). It does not yield an absolute CUE-scale signed-residual bound for
+the specified physical nonflat unitary. The physical intensity profile is not
+exactly flat, so the Gaussian comparison theorem is not automatically a
 theorem for that profile. Neither determinant cancellation nor Gaussian
 comparison identifies the CUE value of the required physical signed sum.
 

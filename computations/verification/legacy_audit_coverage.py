@@ -38,6 +38,11 @@ def coverage(root):
                     q=(root/p).resolve()
                     if not q.is_relative_to(root.resolve()) or not q.is_file():
                         raise ValueError(f"Missing or unsafe {field}: {p}")
+            for field in ("supplemental_audits","supplemental_replays"):
+                for p in row.get(field,[]):
+                    q=(root/p).resolve()
+                    if not q.is_relative_to(root.resolve()) or not q.is_file():
+                        raise ValueError(f"Missing or unsafe {field}: {p}")
             if not row.get("scope"):
                 raise ValueError(f"Missing review scope: {cid}")
             reviewed[cid]=row | {"receipt":str(path.relative_to(root)), "base": b["base"]}
@@ -45,6 +50,7 @@ def coverage(root):
     # Matching status is not a claim of unchanged proof text or all
     # dependencies. The immutable audit base identifies what was reviewed.
     proportions=Counter(row["registered_state"] for row in reviewed.values())
+    verdicts=Counter(row.get("independent_analytic_review","unspecified") for row in reviewed.values())
     changed_state=sorted(c for c,r in reviewed.items() if by_id[c]["state"]!=r["registered_state"])
     pending=[c["id"] for c in registry if c["id"] not in reviewed]
     snapshot_file=root/"record/audits/legacy_review_source_snapshots.json"
@@ -71,7 +77,11 @@ def coverage(root):
             direct_changes[cid]=changed
     return {"scope":"explicit batch receipts only; no completeness, freshness, or proof inference from a link",
             "registry_count":len(registry),"unique_reviewed_claims":len(reviewed),
-            "reviewed_registered_states":dict(proportions),"batches":batches,
+            "reviewed_registered_states":dict(proportions),"review_verdict_counts":dict(verdicts),
+            "complete_scoped_proof_reviews":sum(v for k,v in verdicts.items() if k.startswith("PASS")),
+            "partial_proof_reviews":sum(v for k,v in verdicts.items() if k.startswith("PARTIAL")),
+            "status_only_reviews":sum(v for k,v in verdicts.items() if k.startswith("STATUS_ONLY")),
+            "batches":batches,
             "changed_state_requires_review":changed_state,
             "changed_direct_source_or_contract_requires_review":direct_changes,
             "missing_current_source_snapshot":sorted(missing),

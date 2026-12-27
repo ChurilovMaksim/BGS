@@ -128,3 +128,14 @@ of the numerical product (N-1)(N-r) under N>=2 and r<N; compilation
 status and printed axioms belong to the actual execution receipt.
 Neither the complex dimension argument nor the operator norm theorem
 is formally certified by that arithmetic kernel.
+
+The later Mathlib module
+[CoherenceMemory](../../formalization/Bgs/Mathlib/CoherenceMemory.lean)
+separately formalizes the abstract memory recurrence
+(`return_memory_recurrence`), diagonal-conjugation identification and
+unistochastic row/column sums, existence of an off-diagonal orbit, and the
+universal Hilbert--Schmidt equality and induced operator norm plateau
+(`coherence_plateau_hs`, `coherence_plateau_opNorm`) for all N >= 2 and r < N.
+This is actual finite-dimensional matrix formalization, not merely the
+arithmetic budget. The analytic resolvent formula, observed return
+construction, asymptotic conclusions and BGS are not thereby formalized.

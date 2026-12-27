@@ -769,3 +769,10 @@ the three narrow TRACE constituents are recorded separately by the
 Exact-head CI is required to certify compilation. The historical SevenPrimary
 certificate is unchanged; its namespace-only [source succession](seven_primary_certificate_succession.md)
 must be distinguished from a fresh aggregate build.
+
+### Later historical review: exact TRACE-084 decimal correction
+
+[LegacyTrace084Bound](Bgs/LegacyTrace084Bound.lean) gives the exact
+rational envelope and compares both adjacent decimal bounds. This is a
+finite rational constituent, not a formalization of the analytic trace
+estimate or BGS. Exact-head compilation remains required.

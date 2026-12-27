@@ -586,3 +586,5 @@ import Bgs.TraceFiniteAudit
 import Bgs.Flow017021Elementary
 import Bgs.Fm024027Elementary
 import Bgs.Trace024027Elementary
+
+import Bgs.LegacyTrace084Bound

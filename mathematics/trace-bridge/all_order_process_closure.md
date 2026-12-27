@@ -137,7 +137,7 @@ There is no exchange of the N limit with an infinite factorial expansion. For a 
 
 ## 5. Conditional local Sine2 theorem
 
-**Theorem.** If (H_diag) holds, then Xi_(N,alpha) converges in distribution to the Sine2 point process. Every fixed local count moment is uniformly integrable and converges to the corresponding Sine2 moment. Every fixed compactly supported factorial correlation test also converges. An independent tightness or UI assumption is unnecessary under this all-order hypothesis.
+**Theorem.** If (H_diag) holds, then Xi_(N,alpha) converges in distribution to the Sine2 point process. Every fixed local count moment is uniformly integrable and converges to the corresponding Sine2 moment. Every fixed compactly supported continuous factorial correlation test also converges. An independent tightness or UI assumption is unnecessary under this all-order hypothesis.
 
 **Proof of weak convergence.** At fixed B,J the middle term of (8) vanishes by (H_diag). Let B and J increase afterward. The finite CUE unfolded kernel, up to a gauge that cancels from determinants, is
 
@@ -151,6 +151,21 @@ Its correlation determinants converge locally to those of K(x,y)=sin(pi(x-y))/(p
                    b_N(theta_1-alpha),...,b_N(theta_N-alpha)).
 
 Averaging and using (H_diag) and (4) shows that every fixed falling-factorial count moment is bounded uniformly in N. Stirling's identity expresses every ordinary count moment as a finite positive combination of these. In particular, the (r+1)st moment is uniformly bounded, proving UI of the rth power. Sine2 has no point at any deterministic endpoint, so count moments on intervals converge under weak convergence and UI. Compact continuous factorial tests are bounded by a fixed power of a local count, and converge in the same way. Extension to anchored Schwartz tests can also use the existing TRACE-004 occupation argument: Holder bounds masses in every translated unit cube by the same local moment, making Schwartz tails uniformly summable.
+
+**Necessity of the continuity scope.** Arbitrary bounded measurable compactly
+supported factorial correlation tests need not converge. Let D be the countable
+union over N of the possible unfolded differences of distinct original labels,
+including the periodic copies; the common random origin does not affect
+differences. Choose a nonzero nonnegative continuous compactly supported h on
+the line. The bounded measurable pair test h(x)h(y) 1_D(y-x) equals the
+continuous pair test h(x)h(y) on every such deterministic spectrum. Under
+(H_diag) its expected integral therefore tends to the Sine2 factorial
+integral of h(x)h(y), which is strictly positive (the Sine2 two-point density
+is positive off the diagonal). The expected Sine2 integral of the measurable
+test itself is zero: its support in differences is countable and the
+two-point correlation measure is absolutely continuous. Thus the claimed
+convergence is for continuous compactly supported tests, not arbitrary
+measurable ones.
 
 This is a sufficient theorem based on (H_diag), which is implied by the project's full H. It does not infer (H_diag) from a pair law, from one Fourier bandwidth, or from sublinear-time traces.
 
