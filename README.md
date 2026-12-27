@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1666 registered claims; latest TRACE: BGS-TRACE-1722.**
-Proved at stated scope: 1585; verification pending: 14; conditional: 24; open: 42; refuted: 1.
+**1671 registered claims; latest TRACE: BGS-TRACE-1734.**
+Proved at stated scope: 1590; verification pending: 14; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1734](mathematics/fixed-map/critical-normalized-trace-concentration.md) | Uniform critical normalized complex trace concentration on the actual compatible fibre | proved |
+| [BGS-TRACE-1733](mathematics/fixed-map/growing-degree-critical-effective-law.md) | Actual critical Heisenberg effective law for growing balanced degree | proved |
+| [BGS-TRACE-1732](mathematics/fixed-map/critical-two-copy-norm-profile.md) | Exact native critical Heisenberg full two-copy Haar operator-norm profile | proved |
+| [BGS-TRACE-1731](mathematics/fixed-map/critical-window-effective-channel.md) | Exact noncommuting homogenized critical effective full conditional channel | proved |
+| [BGS-TRACE-1730](mathematics/fixed-map/growing-genus-polynomial-resolvent.md) | Actual same-deck growing-degree weak-kick moments and polynomial-clock relative growing-genus Weingarten transfer | proved |
 | [BGS-TRACE-1722](mathematics/fixed-map/sharp-weak-haar-threshold.md) | Sharp necessary and sufficient conditional Haar-2 Heisenberg threshold and weak/strong norm separation | proved |
 | [BGS-TRACE-1721](mathematics/fixed-map/triangular-weak-haar-corridor.md) | Diffusive-length triangular four-leg observability and dimension-free whole-deck Haar-2 decay | proved |
 | [BGS-TRACE-1720](mathematics/fixed-map/F10_weak_uniform_and_finite42_44.md) | Uniform complete Haar-2 at fixed small dimensionless kick on all odd moduli; finite literal n42–44 | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1702](mathematics/fixed-map/native_rational_conductor_shadow_signed_dense_sector.md) | Literal signed rational-conductor shadow union and dense-sector subtraction | proved |
 | [BGS-TRACE-1701](mathematics/fixed-map/native_signed_cyclic_torsion_shadow_track_union.md) | Full signed cyclic nonzero congruence-shadow-track deletion in the literal pinned winding return | proved |
 | [BGS-TRACE-1700](mathematics/fixed-map/native_real_moving_aperture_excursion_loss.md) | Geometrically weighted first exit and uniform real-center traceless Weyl-aperture decay | proved |
-| [BGS-TRACE-1613](mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md) | Uniform true Heisenberg conditional energy at every individual native deck | proved |
-| [BGS-TRACE-1612](mathematics/fixed-map/native_dark_cluster_escape_short_palm_selection.md) | Positive physical dark-cluster monitored escape and short-Palm selection | proved |
-| [BGS-TRACE-1611](mathematics/fixed-map/native_actual_neutral_one_step_sharp_literal_band.md) | Sharp finite native neutral one-step deficit and primary-axis observations | proved |
-| [BGS-TRACE-1610](mathematics/fixed-map/native_magnetic_scalar_strict_mesoscopic_decay.md) | Strict literal scalar magnetic decay and uniform compact mesoscopic escape | proved |
-| [BGS-TRACE-1609](mathematics/fixed-map/native_coherent_magnetic_deck_factor_finite_floor.md) | Actual coherent magnetic deck factor and finite resonant floor | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

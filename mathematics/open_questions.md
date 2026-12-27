@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Critical conditional update:** the exact profile at every compatible deck is exp(-a b lambda_*), lambda_* certified by the native conductor-41 finite orbit. This does not resolve actual pinned spectral statistics, fixed physical coupling or relative growing genus at Heisenberg time.
+
+
 **Sharp threshold update:** on the native 41 tower in the small fixed dimensionless kick corridor, uniform complete same-return Haar-2 HS operator convergence holds iff N beta² tends to infinity. Strong trace-norm threshold constant and actual pinned law remain open.
 
 

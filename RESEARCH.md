@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Critical law and growing degree:** TRACE-1730–1734 recover a rigorous polynomial-clock growing-genus Haar transfer and, independently, exact conditional critical semigroup and sharp full two-copy operator-norm profile for bounded N beta²; growing-degree Heisenberg effective law is not a Haar or relative genus limit.
+
+
 **Sharp conditional threshold:** TRACE-1720–1722 establish all-odd small dimensionless kick mixing, diffusive triangular observability and an iff for canonical Heisenberg uniform compatible Haar-2 in HS operator norm. Strong norm can diverge even as weak norm tends to zero.
 
 

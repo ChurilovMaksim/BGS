@@ -42866,6 +42866,158 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1730",
+      "title": "Actual same-deck growing-degree weak-kick moments and polynomial-clock relative growing-genus Weingarten transfer",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/growing-genus-polynomial-resolvent.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-525",
+        "BGS-TRACE-527",
+        "BGS-TRACE-528",
+        "BGS-TRACE-529",
+        "BGS-TRACE-550",
+        "BGS-TRACE-1613"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_critical_growing_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_growing_genus.py"
+      ],
+      "boundary": "All compatible h on actual common cover, odd N, r|beta|≤10^-12, raw relative resolvent and polynomial long-clock degree-r convergence. With beta=N^-a, r=N^alpha, alpha<min(a,2/3), genus cutoff G=r, sufficient m=N^(12+2a+3alpha+epsilon) for controlled relative-to-sign-free-leading Weingarten coefficients. Uses primary Nissim v2 all-genus bound; no Heisenberg Haar, geometric genus, or fixed literal asymptotic.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-NISSIM-2026-WEINGARTEN"
+      ],
+      "formalization": [
+        "formalization/Bgs/GrowingGenusFiniteExterior.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1731",
+      "title": "Exact noncommuting homogenized critical effective full conditional channel",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/critical-window-effective-channel.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-525",
+        "BGS-TRACE-1609",
+        "BGS-TRACE-1710",
+        "BGS-TRACE-1711",
+        "BGS-TRACE-1712"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_critical_growing_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_critical_rankone.py",
+        "computations/verification/verify_neumann_critical_two_copy_independent.py"
+      ],
+      "boundary": "Tower 41^n, full balanced degree one/two same-return channel every compatible h, m~N and bounded N beta², operator comparison to exp(-m beta² bar H_N) D^m rho(W_Jh) with uniform o(1). Dimension-uniform exact lag-one memory, full Fourier diagonal and noncommuting block homogenization. No absolute trace-norm or pin claim.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/CriticalTwoCopyProfileFiniteCore.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1732",
+      "title": "Exact native critical Heisenberg full two-copy Haar operator-norm profile",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/critical-two-copy-norm-profile.md",
+      "dependencies": [
+        "BGS-TRACE-1609",
+        "BGS-TRACE-1721",
+        "BGS-TRACE-1722",
+        "BGS-TRACE-1731"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_critical_growing_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_critical_two_copy.py",
+        "computations/verification/verify_neumann_critical_two_copy_independent.py"
+      ],
+      "boundary": "For every compatible h at m/N→a>0, N beta²→b finite, actual degree-one and degree-two norm distance from Haar tends exp(-a b lambda_*), lambda_* finite conductor-41 exact cosine polynomial, .06817116525962<lambda_*<.06817116529861. Uniform canonical band sup limit exp(-(5/4)b lambda_*). Ten optimizing residues. No pinned transfer.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/CriticalTwoCopyProfileFiniteCore.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1733",
+      "title": "Actual critical Heisenberg effective law for growing balanced degree",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/growing-degree-critical-effective-law.md",
+      "dependencies": [
+        "BGS-TRACE-1710",
+        "BGS-TRACE-1712",
+        "BGS-TRACE-1731",
+        "BGS-TRACE-1732"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_critical_growing_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_critical_two_copy_independent.py",
+        "computations/verification/verify_neumann_growing_critical_degree.py"
+      ],
+      "boundary": "For r=o(N^1/16), bounded N beta² and m~N, every compatible h, raw balanced degree-r conditional channel has uniform HS-operator effective noncommutative exponential comparison. Normalized trace-norm bulk controlled absolutely; no higher-degree Haar gap, absolute strong trace or relative genus expansion.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/CriticalTwoCopyProfileFiniteCore.lean",
+        "formalization/Bgs/GrowingCriticalDegreeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1734",
+      "title": "Uniform critical normalized complex trace concentration on the actual compatible fibre",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/critical-normalized-trace-concentration.md",
+      "dependencies": [
+        "BGS-TRACE-1609",
+        "BGS-TRACE-1731",
+        "BGS-TRACE-1732"
+      ],
+      "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+      "evidence": [
+        "evidence/research/neumann_critical_growing_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_critical_rankone.py",
+        "computations/verification/verify_neumann_growing_critical_degree.py"
+      ],
+      "boundary": "Uniform h and m~N at bounded N beta², normalized complex trace is L²-close to coherent attenuation times explicit bare trace; at true bare resonance convergence in probability and all fixed L^q after scalar dephasing. Normalized only, not pinned or unnormalized moments.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/CriticalTwoCopyProfileFiniteCore.lean",
+        "formalization/Bgs/GrowingCriticalDegreeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
