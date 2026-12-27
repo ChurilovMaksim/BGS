@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1749 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1831.**
-Доказано в заявленном объёме: 1676; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
+**1753 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1835.**
+Доказано в заявленном объёме: 1680; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1835](mathematics/fixed-map/hard-monitor-unit-edge-logarithmic-resolution.md) | Unit-circle logarithmic-resolution pseudospectral exponent for the actual hard monitor | proved |
+| [BGS-TRACE-1834](mathematics/fixed-map/hard-monitor-interior-polynomial-pseudospectral-count.md) | Two-sided polynomial-resolution pseudospectral count at fixed interior radius for the literal hard monitor | proved |
+| [BGS-TRACE-1833](mathematics/fixed-map/hard-monitor-time-tapered-strict-subcubic-singular-rank.md) | Strictly subcubic singular-rank approximation after a squared-logarithmic time, with a Parry-word transfer application | proved |
+| [BGS-TRACE-1832](mathematics/fixed-map/hard-monitor-strict-subcubic-inverse-log-squared.md) | Strictly subcubic algebraic count in an inverse-log-squared annulus of the actual hard Green monitor | proved |
 | [BGS-TRACE-1831](mathematics/fixed-map/recentered-native-marked-return-interpolation.md) | Actual stable logarithmic nonzero-twist interpolation of native Heisenberg marked returns | proved |
 | [BGS-TRACE-1830](mathematics/fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md) | Actual complete fixed-word tracial law, Jordan run mixture and collision-pressure shifted singular tails | proved |
 | [BGS-TRACE-1829](mathematics/fixed-map/pinned-compatible-surgery.md) | Exact compatible-grid analytic comparison with prescribed pin levels and stable regularity-controlled one-step reconstruction | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-1822](mathematics/fixed-map/native-shadowed-schmidt-Pell-separation-refinement.md) | Actual effective operator-Schmidt delocalization with sharp exponential assigned Pell-cycle spacing | proved |
 | [BGS-TRACE-1821](mathematics/fixed-map/gibbs-integral-affine-factor-conditional-regularity-revised.md) | Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances | proved |
 | [BGS-TRACE-1820](mathematics/fixed-map/native-hard-monitor-logarithmic-pressure-rank-law.md) | Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks | proved |
-| [BGS-TRACE-1819](mathematics/fixed-map/native-gibbs-homoclinic-conditional-frostman.md) | Uniform two-sided near-volume conditional ball bounds via homoclinic Gibbs translations and untrimmed native near-cubic coherent covariance | proved |
-| [BGS-TRACE-1818](mathematics/fixed-map/native-haar-sum-graph-near-cubic-monitor-singular-rank.md) | Actual near-cubic and exact cubic logarithmic complementary monitored singular-rank bounds from invariant SUM-graph packet covariance | proved |
-| [BGS-TRACE-1817](mathematics/fixed-map/native-logarithmic-nonpair-packet-filter-high-rank-quasimodes-final.md) | Actual logarithmic nonpair broad quasimodes and high-dimensional near-lossless singular sector with polynomial winding and Schmidt spread | proved |
-| [BGS-TRACE-1816](mathematics/fixed-map/native-nonpair-leaf-line-porosity-obstruction.md) | Actual nonpair equal-holonomy relation fails local stable and unstable line porosity, including specified paired-shift quotients | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

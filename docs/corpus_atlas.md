@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2051 maintained proof notes; 10 topic views; 1749 core claim IDs.**
+**2056 maintained proof notes; 10 topic views; 1753 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1676 |
+| proved | 1680 |
 | refuted | 1 |
 | verification-pending | 6 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1849 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1854 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -289,9 +289,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An exact dyadic obstruction to recovering the literal pinned spectrum from complete compatible-deck laws](../mathematics/fixed-map/half-character-deck-rigidity.md) | `BGS-TRACE-1740` (proved) |
 | [A genuine residual after disjoint Hamming and low-switch removal](../mathematics/fixed-map/hamming_low_switch_residual.md) | Consult proof and full ledger |
 | [Capped expansion clocks and a super-half-Ehrenfest singular-rank pressure law for the actual hard Green monitor](../mathematics/fixed-map/hard-monitor-capped-pressure-rank.md) | `BGS-TRACE-1823` (proved) |
+| [Actual polynomial-resolution pseudospectral counting inside the disk](../mathematics/fixed-map/hard-monitor-interior-polynomial-pseudospectral-count.md) | `BGS-TRACE-1834` (proved) |
 | [The complete polynomial singular plateau and the Rényi pressure slope of the hard monitor](../mathematics/fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md) | `BGS-TRACE-1826` (proved) |
 | [Algebraic resonance bulk collapse and a Bernoulli singular law for the literal hard Green monitor](../mathematics/fixed-map/hard-monitor-radial-bulk.md) | `BGS-TRACE-1824` (proved) |
 | [An adaptive almost-cubic fractal Weyl upper bound for the actual hard two-copy monitor](../mathematics/fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md) | `BGS-TRACE-1825` (proved) |
+| [Strictly subcubic algebraic count in an inverse-log-squared annulus of the literal hard Green monitor](../mathematics/fixed-map/hard-monitor-strict-subcubic-inverse-log-squared.md) | `BGS-TRACE-1832` (proved) |
+| [Strictly subcubic singular rank after a squared-logarithmic time: time-tapered purifications](../mathematics/fixed-map/hard-monitor-time-tapered-strict-subcubic-singular-rank.md) | `BGS-TRACE-1833` (proved) |
+| [The unit-circle logarithmic-resolution pseudospectral exponent](../mathematics/fixed-map/hard-monitor-unit-edge-logarithmic-resolution.md) | `BGS-TRACE-1835` (proved) |
 | [The complete fixed-word law, Jordan run mixture, and pressure tails of shifted singular values](../mathematics/fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md) | `BGS-TRACE-1830` (proved) |
 | [Negative full signed window at 3^109, with the original fixed physical kick](../mathematics/fixed-map/heis_physical_first_four_ternary_layers_109_20261203.md) | Consult proof and full ledger |
 | [Signed original window through 3^108 and its infinite shrinking-coupling arithmetic law](../mathematics/fixed-map/heis_physical_fractional_transport_ternary_20261203.md) | Consult proof and full ledger |
@@ -1023,6 +1027,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Ordinary compact-stratum centering and fixed-N cutoff](../mathematics/fixed-map/ordinary_compact_stratum_centering.md) | `BGS-FM-031` (proved) |
 | [Original ordered two-pair channel: logarithmic-loss gap](../mathematics/fixed-map/original_channel_gap.md) | `BGS-FM-020` (proved) |
 | [Actual paired-box coordinates and the exact autocorrelation character](../mathematics/fixed-map/paired_character_identity.md) | Consult proof and full ledger |
+| [A strictly subcubic squared-logarithmic rank for the actual Parry future-word transfer](../mathematics/fixed-map/parry-word-time-tapered-strict-subcubic-corollary.md) | Consult proof and full ledger |
 | [The Pell linear response is an endpoint effect to all algebraic orders](../mathematics/fixed-map/pell_boundary_jets_and_parity.md) | Consult proof and full ledger |
 | [The actual centered marked contact saturates the clustering factor on short Pell returns](../mathematics/fixed-map/pell_centered_mark_contact.md) | `BGS-TRACE-379` (proved) |
 | [Coupling scale and signed action-velocity profile of the second Pell return](../mathematics/fixed-map/pell_coupling_band_20261130.md) | Consult proof and full ledger |

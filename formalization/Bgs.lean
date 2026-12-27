@@ -734,3 +734,9 @@ import Bgs.DualPortLocalTransport
 import Bgs.HardMonitorJordanMixtureFinite
 import Bgs.PinnedCompatibleInterpolation
 import Bgs.RecenteredMarkedInterpolation
+
+import Bgs.HardMonitorInteriorResolutionFinite
+import Bgs.HardMonitorUnitEdgeFinite
+import Bgs.ParryWordTaperedFinite
+import Bgs.StrictSubcubicInverseLogSquaredFinite
+import Bgs.TimeTaperedSingularRankFinite

@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open:** a matching algebraic lower count, a strictly subcubic fixed-radius algebraic upper bound, and control of the unmonitored signed pinned trace. The polynomial interior and logarithmic unit-edge laws count shifted singular values, not eigenvalues.
+
+
 **Still open:** the signed canonical marked-row stencil, the arbitrary fixed-carrier count distribution, the smallest singular scales of the actual hard monitor and one-body BGS law are not supplied by these scoped results.
 
 
