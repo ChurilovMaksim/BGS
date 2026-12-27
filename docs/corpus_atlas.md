@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2075 maintained proof notes; 10 topic views; 1770 core claim IDs.**
+**2077 maintained proof notes; 10 topic views; 1771 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1697 |
+| proved | 1698 |
 | refuted | 1 |
 | verification-pending | 6 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1873 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1875 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -501,6 +501,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Every fixed-power rank-one mixing in arithmetic split bases: exact doubled FIO composition and cohomological Gram theorem](../mathematics/fixed-map/native_all_fixed_powers_split_mixing_and_renewal.md) | `BGS-TRACE-1178` (proved) |
 | [Joint projective phase independence and almost-sure common late-clock plateau across the whole arithmetic tower](../mathematics/fixed-map/native_all_level_projective_independence_late_haar_plateau.md) | `BGS-TRACE-1474` (proved) |
 | [An exact commuting character basis of actual qualitative near-modes in every phase](../mathematics/fixed-map/native_all_phase_commuting_product_quasimodes.md) | `BGS-TRACE-1852` (proved) |
+| [Sharp all-phase logarithmic native joint quasimodes by packing one-body orbit tubes](../mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md) | `BGS-TRACE-1853` (proved) |
 | [An all-rank tail transfer for signed dictionary avoidance](../mathematics/fixed-map/native_all_rank_tail_transfer.md) | `BGS-TRACE-1024` (proved) |
 | [Fixed-band removal of charged tails through three sewn cycles](../mathematics/fixed-map/native_all_rank_timed_cycle_removal.md) | `BGS-TRACE-1025` (proved) |
 | [A bounded-order signed sieve for circular word coincidences](../mathematics/fixed-map/native_all_start_position_mobius_sieve.md) | `BGS-TRACE-1018` (proved) |
@@ -1031,6 +1032,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Sharp Fourier-positive spectral mass obstruction between the critical and canonical scales](../mathematics/fixed-map/optimal_canonical_mass_cross_scale_obstruction.md) | `BGS-TRACE-1159` (proved) |
 | [Two consequences: exact local transport cost and a pinned inverse-speed sum rule](../mathematics/fixed-map/optional-dual-port-transport-speeds.md) | `BGS-TRACE-1828` (proved) |
 | [Orbit-orthogonal kick at the Pell dimension \(u_{203}\)](../mathematics/fixed-map/orbit_orthogonal_kick_spike.md) | `BGS-TRACE-118` (proved) |
+| [Sharp pure-product scale for individually prescribed phases](../mathematics/fixed-map/orbit_packed_sharp_pure_product_scale.md) | Consult proof and full ledger |
 | [The cat-map order governs the Abel statistic](../mathematics/fixed-map/order_ladder_abel.md) | `BGS-TRACE-120` (proved) |
 | [An order-preserving microscopic spectral transport that changes the Heisenberg test](../mathematics/fixed-map/order_preserving_heisenberg_transport_barrier.md) | `BGS-TRACE-1040` (proved) |
 | [The cat-map order is a trichotomy](../mathematics/fixed-map/order_trichotomy_abel.md) | `BGS-TRACE-121` (proved) |

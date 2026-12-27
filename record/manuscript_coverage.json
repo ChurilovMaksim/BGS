@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "8a22e767bf0f82e78667150f90e3d43eb5bfdb8665f28ce3e4017320a16fd72b",
+  "registry_sha256": "9f5469a8216d2af457c0a4da8f2dccb65334efdf6ca019f24a9da93736a0134a",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1770,
-    "claim_sources": 1529,
-    "claims_with_prose_locator": 1625,
+    "claims": 1771,
+    "claim_sources": 1530,
+    "claims_with_prose_locator": 1626,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1765,
+    "claims_with_either_locator": 1766,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2075,
-    "topic_paths_without_direct_registered_claim": 557
+    "maintained_topic_paths": 2077,
+    "topic_paths_without_direct_registered_claim": 558
   },
   "claims": [
     {
@@ -54220,6 +54220,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 99090
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99942
         }
       ],
       "primary_source_locators": [
@@ -54653,6 +54657,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 17699
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99942
         }
       ],
       "primary_source_locators": [
@@ -54912,6 +54920,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 99879
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99911
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99942
         }
       ],
       "primary_source_locators": [
@@ -55206,6 +55222,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 99555
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99899
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99953
         }
       ],
       "primary_source_locators": [
@@ -56063,6 +56087,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 99722
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99903
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99942
         }
       ],
       "primary_source_locators": [
@@ -65219,6 +65251,18 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 88349
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99899
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99911
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99942
         }
       ],
       "primary_source_locators": [],
@@ -67594,6 +67638,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 99875
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99897
         }
       ],
       "primary_source_locators": [],
@@ -71222,6 +71270,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 95764
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99953
         }
       ],
       "primary_source_locators": [],
@@ -73115,6 +73167,53 @@
         "formalization/Bgs/AllPhaseCommutingProductsFinite.lean"
       ],
       "registered_boundary": "At divisible Rokhlin height h tending to infinity arbitrarily slowly, every sampled phase has exactly N^k/h-N^(k-1) orthogonal actual unitary products with exact universal Haar orthogonality and exact flat complete same-sign marginals. They approximate any moving phase and have direct-pair independent area Husimi law. In degree two a positive spectral cutoff transfers almost N^2/b(N) true hard-complementary directions for every prescribed b(N) tending to infinity. Only o(1) defects; projected arbitrary superpositions need not stay products or flat, and no algebraic eigenvalues follow.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1853",
+      "state": "proved",
+      "title": "Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity",
+      "source": "mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99891
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 99949
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1274",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1522",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1811"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/README.md",
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/orbit_packed_logarithmic_verification.md",
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_logarithmic_orbit_packed_product_quasimodes.md",
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_native_logarithmic_orbit_packing_checkpoint.md",
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_product_scale_and_disjoint_physical_colors.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_logarithmic_orbit_packing.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OrbitPackedProductQuasimodesFinite.lean"
+      ],
+      "registered_boundary": "For fixed k, every phase, epsilon>0 and winding exponent alpha below b_tau minus one half, an at least N^(k-epsilon)-dimensional Haar-complementary space has a basis of k traceless products, whole-space temporal residual O(1/log N), and polynomially small uniform winding defect. The sharp matching lower at each phase is known on individual products, not arbitrary superpositions. True broad-aperture transfer only for k=2, with no eigenvalue count, flat or unitary factors, unrestricted two-copy lower or unmonitored law.",
       "closure_condition": null
     }
   ],
@@ -77358,6 +77457,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1852"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1853"
       ]
     },
     {
@@ -82100,6 +82208,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-118"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/orbit_packed_sharp_pure_product_scale.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/order_ladder_abel.md",

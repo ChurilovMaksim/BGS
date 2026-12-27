@@ -50857,6 +50857,42 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1853",
+      "title": "Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md",
+      "dependencies": [
+        "BGS-TRACE-1274",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1522",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1811"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/README.md",
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/orbit_packed_logarithmic_verification.md",
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_logarithmic_orbit_packed_product_quasimodes.md",
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_native_logarithmic_orbit_packing_checkpoint.md",
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_product_scale_and_disjoint_physical_colors.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_logarithmic_orbit_packing.py"
+      ],
+      "boundary": "For fixed k, every phase, epsilon>0 and winding exponent alpha below b_tau minus one half, an at least N^(k-epsilon)-dimensional Haar-complementary space has a basis of k traceless products, whole-space temporal residual O(1/log N), and polynomially small uniform winding defect. The sharp matching lower at each phase is known on individual products, not arbitrary superpositions. True broad-aperture transfer only for k=2, with no eigenvalue count, flat or unitary factors, unrestricted two-copy lower or unmonitored law.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/OrbitPackedProductQuasimodesFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

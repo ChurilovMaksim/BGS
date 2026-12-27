@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[OrbitPackedProductQuasimodesFinite](Bgs/OrbitPackedProductQuasimodesFinite.lean) check finite constituents of TRACE1853, not full analytic operator proofs or the unmonitored BGS target.
+
+
 [AllPhaseCommutingProductsFinite](Bgs/AllPhaseCommutingProductsFinite.lean), [MonomialNativePolarizationFinite](Bgs/MonomialNativePolarizationFinite.lean), [MovingMonomialCollisionFinite](Bgs/MovingMonomialCollisionFinite.lean), [OverlappingPairTwirlFinite](Bgs/OverlappingPairTwirlFinite.lean) check finite constituents of TRACE1849–1852, not full analytic operator proofs or the unmonitored BGS target.
 
 

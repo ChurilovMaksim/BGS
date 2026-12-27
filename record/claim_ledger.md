@@ -1,5 +1,11 @@
 # Claim ledger
 
+## 27 December 2026: sharp all-phase orbit-packed native product quasimodes
+
+- **BGS-TRACE-1853 (proved within scope):** [Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity](../mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md). For fixed k, every phase, epsilon>0 and winding exponent alpha below b_tau minus one half, an at least N^(k-epsilon)-dimensional Haar-complementary space has a basis of k traceless products, whole-space temporal residual O(1/log N), and polynomially small uniform winding defect. The sharp matching lower at each phase is known on individual products, not arbitrary superpositions. True broad-aperture transfer only for k=2, with no eigenvalue count, flat or unitary factors, unrestricted two-copy lower or unmonitored law.
+
+[Scoped reviews and finite formal kernels](../evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/README.md). BGS-TRACE-005 and BGS-BGS-001 remain OPEN.
+
 ## 27 December 2026: native physical pair coherence, moving collision bases and all-phase product capacity
 
 - **BGS-TRACE-1849 (proved within scope):** [Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap](../mathematics/fixed-map/monomial_obstruction_native_polarization_gap.md). A genuine monomial/Haar ensemble has an exact one-copy Haar moment, a rank-three two-copy moment with a unique, highly delocalized, slow complementary mode and no Heisenberg decay. It is not the native map. The actual two winding tests exclude every integral primitive polarization template of size at most N^beta, beta<1, with no arbitrary-basis, full-spectrum, or unmonitored implication. Historical TRACE1290 already noted the equal-index obstruction in isolation.

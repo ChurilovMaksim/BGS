@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1853](fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md) Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity. All within their stated scopes.
+
+
 [TRACE-1849](fixed-map/monomial_obstruction_native_polarization_gap.md) Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap; [TRACE-1850](fixed-map/native_overlapping_pair_twirl_coherence_witness.md) Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges; [TRACE-1851](fixed-map/native_moving_monomial_collision_quasimodes.md) Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace; [TRACE-1852](fixed-map/native_all_phase_commuting_product_quasimodes.md) All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity. All within their stated scopes.
 
 
@@ -1128,7 +1131,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1770 registered claims: 1697 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1771 registered claims: 1698 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1295,7 +1298,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1660 claims)
+### TRACE family (1661 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2959,5 +2962,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1850` | **PROVED** | Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges |
 | `BGS-TRACE-1851` | **PROVED** | Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace |
 | `BGS-TRACE-1852` | **PROVED** | All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity |
+| `BGS-TRACE-1853` | **PROVED** | Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
