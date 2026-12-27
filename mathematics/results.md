@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1800](fixed-map/native-large-beta-layer-cake-escape.md) Actual fixed-physical large-strength layer-cake Fourier escape and direct complete conditioned Haar gap transfer; [TRACE-1801](fixed-map/native-broad-monitor-exact-logarithmic-leakage.md) Literal all-offset coherent broad total-label monitored strict logarithmic leakage at every nonzero algebraic strength; [TRACE-1802](fixed-map/native-harmonic-schur-all-permutation-genus.md) Harmonic Schur convolution gives actual all-permutation relative Heisenberg entries and individual genus recovery below degree exponent 1/6; [TRACE-1803](fixed-map/native-harmonic-schur-repeated-diagram-companion.md) Repeated-index Schur transfer, absolute signed diagram control, positive mixed coordinate factorial moments and joint logarithmic tails; [TRACE-1804](fixed-map/native-even-winding-commutator-anchor-gap.md) Sharp actual even-winding commutator-anchor gap and two-primitive coercivity on every exact native Floquet eigenspace; [TRACE-1805](fixed-map/native-harmonic-joint-matrix-entry-cdf.md) Quantitative joint native compatible matrix-entry rectangle law and fixed-cell projective complex Gaussian convergence; [TRACE-1806](fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md) Actual broad monitored tensor survivor marginal flatness and conditional reduction of all moving two-copy gaps to zero center; [TRACE-1807](fixed-map/native-holonomy-centered-eigenbasis-spreading.md) Centered actual fixed-winding eigenbasis spreading, sharp inverse participation and coherent distinct-pair exchange suppression; [TRACE-1808](fixed-map/native-unbalanced-harmonic-chosen-gauge-complex-law.md) Scalar-safe full-cover unequal-slot harmonic compatible channels and chosen matrix gauge raw complex Gaussian trace and fixed-entry laws. All within stated scopes.
+
+
 [TRACE-1790](fixed-map/native-harmonic-laguerre-gram-small-ball.md) Stable harmonic Laguerre characters, relative polynomial-square Gram, and scale-sensitive compatible trace small-ball; [TRACE-1791](fixed-map/native-harmonic-relative-cdf-trace-law.md) Positive kernel polynomial brackets give quantitative compatible trace CDF and relative small-ball law; [TRACE-1792](fixed-map/native-all-clock-weyl-algebraic-escape.md) Sharp algebraic-time Weyl-algebra normalizers and literal all-clock algebraic escape with primitive dephased Weyl intensity; [TRACE-1793](fixed-map/native-joint-all-p-galois-phase-independence.md) Simultaneous native p-half and all cyclotomic projective relative phase laws by distinct secular splitting fields; [TRACE-1794](fixed-map/native-joint-all-qhalf-field-distinction.md) Actual q-half Jacobi residue tower gives alternate-only secular branch and full original-relative joint phase independence; [TRACE-1795](fixed-map/native-joint-late-alternative-extremes.md) Ordered late native alternative extremes, canonical ensemble concentration and nonlinear original-intensity estimator obstruction; [TRACE-1796](fixed-map/native-conditioned-moment-entropy-pin-envelope.md) Sharp entropy-scale conditional scalar Haar moment pin envelope and all-orders positive-moment sensitivity barrier; [TRACE-1797](fixed-map/native-complete-channel-absolute-pin-information-barrier.md) Exact complete-channel trace-norm no-pin-gain for uniform and positively marked native compatible averages; [TRACE-1798](fixed-map/fixed-physical-arithmetic-cover-obstruction.md) Fixed physical hidden arithmetic-cover spectral obstructions with trivial commuting affine centralizer; [TRACE-1799](fixed-map/native-second-clock-protected-parity-oscillation.md) Actual fixed physical second-clock coherent Walsh parity projection and dimension-tower oscillation. All within stated scopes.
 
 
@@ -1101,7 +1104,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1717 registered claims: 1644 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1726 registered claims: 1653 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1268,7 +1271,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1607 claims)
+### TRACE family (1616 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2879,5 +2882,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1797` | **PROVED** | Exact complete-channel trace-norm no-pin-gain for uniform and positively marked native compatible averages |
 | `BGS-TRACE-1798` | **PROVED** | Fixed physical hidden arithmetic-cover spectral obstructions with trivial commuting affine centralizer |
 | `BGS-TRACE-1799` | **PROVED** | Actual fixed physical second-clock coherent Walsh parity projection and dimension-tower oscillation |
+| `BGS-TRACE-1800` | **PROVED** | Actual fixed-physical large-strength layer-cake Fourier escape and direct complete conditioned Haar gap transfer |
+| `BGS-TRACE-1801` | **PROVED** | Literal all-offset coherent broad total-label monitored strict logarithmic leakage at every nonzero algebraic strength |
+| `BGS-TRACE-1802` | **PROVED** | Harmonic Schur convolution gives actual all-permutation relative Heisenberg entries and individual genus recovery below degree exponent 1/6 |
+| `BGS-TRACE-1803` | **PROVED** | Repeated-index Schur transfer, absolute signed diagram control, positive mixed coordinate factorial moments and joint logarithmic tails |
+| `BGS-TRACE-1804` | **PROVED** | Sharp actual even-winding commutator-anchor gap and two-primitive coercivity on every exact native Floquet eigenspace |
+| `BGS-TRACE-1805` | **PROVED** | Quantitative joint native compatible matrix-entry rectangle law and fixed-cell projective complex Gaussian convergence |
+| `BGS-TRACE-1806` | **PROVED** | Actual broad monitored tensor survivor marginal flatness and conditional reduction of all moving two-copy gaps to zero center |
+| `BGS-TRACE-1807` | **PROVED** | Centered actual fixed-winding eigenbasis spreading, sharp inverse participation and coherent distinct-pair exchange suppression |
+| `BGS-TRACE-1808` | **PROVED** | Scalar-safe full-cover unequal-slot harmonic compatible channels and chosen matrix gauge raw complex Gaussian trace and fixed-entry laws |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

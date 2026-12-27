@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1717 registered claims; latest TRACE: BGS-TRACE-1799.**
-Proved at stated scope: 1644; verification pending: 6; conditional: 24; open: 42; refuted: 1.
+**1726 registered claims; latest TRACE: BGS-TRACE-1808.**
+Proved at stated scope: 1653; verification pending: 6; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,15 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1808](mathematics/fixed-map/native-unbalanced-harmonic-chosen-gauge-complex-law.md) | Scalar-safe full-cover unequal-slot harmonic compatible channels and chosen matrix gauge raw complex Gaussian trace and fixed-entry laws | proved |
+| [BGS-TRACE-1807](mathematics/fixed-map/native-holonomy-centered-eigenbasis-spreading.md) | Centered actual fixed-winding eigenbasis spreading, sharp inverse participation and coherent distinct-pair exchange suppression | proved |
+| [BGS-TRACE-1806](mathematics/fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md) | Actual broad monitored tensor survivor marginal flatness and conditional reduction of all moving two-copy gaps to zero center | proved |
+| [BGS-TRACE-1805](mathematics/fixed-map/native-harmonic-joint-matrix-entry-cdf.md) | Quantitative joint native compatible matrix-entry rectangle law and fixed-cell projective complex Gaussian convergence | proved |
+| [BGS-TRACE-1804](mathematics/fixed-map/native-even-winding-commutator-anchor-gap.md) | Sharp actual even-winding commutator-anchor gap and two-primitive coercivity on every exact native Floquet eigenspace | proved |
+| [BGS-TRACE-1803](mathematics/fixed-map/native-harmonic-schur-repeated-diagram-companion.md) | Repeated-index Schur transfer, absolute signed diagram control, positive mixed coordinate factorial moments and joint logarithmic tails | proved |
+| [BGS-TRACE-1802](mathematics/fixed-map/native-harmonic-schur-all-permutation-genus.md) | Harmonic Schur convolution gives actual all-permutation relative Heisenberg entries and individual genus recovery below degree exponent 1/6 | proved |
+| [BGS-TRACE-1801](mathematics/fixed-map/native-broad-monitor-exact-logarithmic-leakage.md) | Literal all-offset coherent broad total-label monitored strict logarithmic leakage at every nonzero algebraic strength | proved |
+| [BGS-TRACE-1800](mathematics/fixed-map/native-large-beta-layer-cake-escape.md) | Actual fixed-physical large-strength layer-cake Fourier escape and direct complete conditioned Haar gap transfer | proved |
 | [BGS-TRACE-1799](mathematics/fixed-map/native-second-clock-protected-parity-oscillation.md) | Actual fixed physical second-clock coherent Walsh parity projection and dimension-tower oscillation | proved |
 | [BGS-TRACE-1798](mathematics/fixed-map/fixed-physical-arithmetic-cover-obstruction.md) | Fixed physical hidden arithmetic-cover spectral obstructions with trivial commuting affine centralizer | proved |
 | [BGS-TRACE-1797](mathematics/fixed-map/native-complete-channel-absolute-pin-information-barrier.md) | Exact complete-channel trace-norm no-pin-gain for uniform and positively marked native compatible averages | proved |
@@ -135,15 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1795](mathematics/fixed-map/native-joint-late-alternative-extremes.md) | Ordered late native alternative extremes, canonical ensemble concentration and nonlinear original-intensity estimator obstruction | proved |
 | [BGS-TRACE-1794](mathematics/fixed-map/native-joint-all-qhalf-field-distinction.md) | Actual q-half Jacobi residue tower gives alternate-only secular branch and full original-relative joint phase independence | proved |
 | [BGS-TRACE-1793](mathematics/fixed-map/native-joint-all-p-galois-phase-independence.md) | Simultaneous native p-half and all cyclotomic projective relative phase laws by distinct secular splitting fields | proved |
-| [BGS-TRACE-1792](mathematics/fixed-map/native-all-clock-weyl-algebraic-escape.md) | Sharp algebraic-time Weyl-algebra normalizers and literal all-clock algebraic escape with primitive dephased Weyl intensity | proved |
-| [BGS-TRACE-1791](mathematics/fixed-map/native-harmonic-relative-cdf-trace-law.md) | Positive kernel polynomial brackets give quantitative compatible trace CDF and relative small-ball law | proved |
-| [BGS-TRACE-1790](mathematics/fixed-map/native-harmonic-laguerre-gram-small-ball.md) | Stable harmonic Laguerre characters, relative polynomial-square Gram, and scale-sensitive compatible trace small-ball | proved |
-| [BGS-TRACE-1789](mathematics/fixed-map/native-harmonic-shallow-entry-genus-corridor.md) | Bell insertion degree filtration gives dimension-sharp relative native shallow permutation entries and genus recovery | proved |
-| [BGS-TRACE-1788](mathematics/fixed-map/heisenberg-harmonic-relative-trace-moderate-deviations.md) | Harmonic partial Bell multiplicity trace-norm refinement, relative factorial trace moments and moderate deviations | proved |
-| [BGS-TRACE-1787](mathematics/fixed-map/heisenberg-harmonic-commutator-gauge-corridor.md) | Cumulative arithmetic pair-discrepancy collective gauge improves actual harmonic Heisenberg corridor | proved |
-| [BGS-TRACE-1786](mathematics/fixed-map/fixed-laplace-generic-rate-obstruction.md) | Baire-generic fixed Laplace rate obstruction, weak diffuse reference and regularity-sensitive smooth extension | proved |
-| [BGS-TRACE-1785](mathematics/fixed-map/native-signed-gap-poisson-localization.md) | Exact signed relative determinant-phase boundary primitive and localized weighted scalar parity target for actual half pins | proved |
-| [BGS-TRACE-1784](mathematics/fixed-map/native-first-clock-half-character-microscopic-separation.md) | Actual fixed first-clock arithmetic energy separation and projective unfolded Wasserstein gap among half-character pins | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

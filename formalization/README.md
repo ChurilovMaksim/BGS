@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[BroadMonitorExactLeakageFinite](Bgs/BroadMonitorExactLeakageFinite.lean), [BroadSurvivorMovingFinite](Bgs/BroadSurvivorMovingFinite.lean), [HarmonicJointEntryCDFFinite](Bgs/HarmonicJointEntryCDFFinite.lean), [HarmonicSchurGenusFinite](Bgs/HarmonicSchurGenusFinite.lean), [HarmonicSchurRepeatedFinite](Bgs/HarmonicSchurRepeatedFinite.lean), [NativeEvenWindingGapFinite](Bgs/NativeEvenWindingGapFinite.lean), [NativeLargeBetaEscapeFinite](Bgs/NativeLargeBetaEscapeFinite.lean), [NativePrimitiveCollectiveChargeFinite](Bgs/NativePrimitiveCollectiveChargeFinite.lean), [UnbalancedHarmonicFinite](Bgs/UnbalancedHarmonicFinite.lean) are finite arithmetic and exact identity gates only, not full formalizations of analytic results.
+
+
 [ConditionedCompletePinFinite](Bgs/ConditionedCompletePinFinite.lean), [ConditionedMomentEntropyFinite](Bgs/ConditionedMomentEntropyFinite.lean), [FixedPhysicalArithmeticCoverFinite](Bgs/FixedPhysicalArithmeticCoverFinite.lean), [HarmonicLaguerreFinite](Bgs/HarmonicLaguerreFinite.lean), [HarmonicRelativeCDFFinite](Bgs/HarmonicRelativeCDFFinite.lean), [NativeAllClockWeylEscapeFinite](Bgs/NativeAllClockWeylEscapeFinite.lean), [NativeJointLateMomentFinite](Bgs/NativeJointLateMomentFinite.lean), [NativeJointPFieldFinite](Bgs/NativeJointPFieldFinite.lean), [NativeQHalfResidueFinite](Bgs/NativeQHalfResidueFinite.lean), [SecondClockProtectedParityFinite](Bgs/SecondClockProtectedParityFinite.lean) are finite arithmetic and exact identity gates only, not full formalizations of analytic results.
 
 

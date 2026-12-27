@@ -1,0 +1,39 @@
+{
+  "freeze_approved": false,
+  "note": "Exact analytic PASS by root and deck; finite exchange/Fejer controls PASS. Root chooses integration head separately from current main-target freeze.",
+  "claims": [
+    {
+      "id": "1807",
+      "proof": "native-holonomy-centered-eigenbasis-spreading.md",
+      "title": "Centered actual fixed-winding eigenbasis spreading, sharp inverse participation and coherent distinct-pair exchange suppression",
+      "dependencies": [
+        "1293",
+        "1296",
+        "1301"
+      ],
+      "boundary": "Actual fixed physical holonomy W_l for each fixed integer l, true principal mean m_l. Center operator V=W_l−m_l I before positive row/column spectral measure. Fixed finite-clock QE arbitrary high logarithmic threshold exception sets O_p(N/(log N)^p) and centered mixing/positive Fejér, all entries of V in good rows/columns ≤sqrt(eta) for every fixed eta. Exact normalized IPR→|m_l|⁴, nonzero l strictly <1. Exact Parseval frame of pairwise row products gives coherent exchange kernel on distinct good output pairs norm ≤sqrt(2eta), no dimension factor. No growing winding or shrinking tolerance rate, no near-charge closure or product-of-probabilities claim.",
+      "evidence": [
+        "audit-native-holonomy-centered-eigenbasis-spreading-deck.md",
+        "audit-native-holonomy-centered-spreading-neumann.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-even-stationary-charge-replay.py",
+          "dest": "verify_neumann_even_stationary_charge.py"
+        }
+      ],
+      "lean": [
+        "NativePrimitiveCollectiveChargeFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    }
+  ],
+  "sha256": {
+    "NativePrimitiveCollectiveChargeFinite.lean": "4f479a7231dc287b285a317cfa4e481b543e0a43605c439b48cd6eaee5186ad3",
+    "audit-native-holonomy-centered-eigenbasis-spreading-deck.md": "d32293bfe9bae9a749cd53de8949aa77e73a5cc670767beb4cca4fba464c24f7",
+    "native-even-stationary-charge-replay.py": "a4320cb4b7aa2a5c4bf7304a849bb97feffe40ea880e59f6741fa556e5634314",
+    "native-holonomy-centered-eigenbasis-spreading.md": "da9b0c2f078d488f11054907eefb6f7aca8f6976e956f52edc81527122c6cc18",
+    "audit-native-holonomy-centered-spreading-neumann.md": "dfc0af76cbea4c62a35be0f58228cc627a7c60c0c34d713149fe95fd550ddbcf"
+  }
+}

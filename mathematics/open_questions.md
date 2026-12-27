@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open actual pin:** strict finite broad leakage is not a quantitative loss, and exact single-charge structural gaps do not imply near-charge coercivity. Better harmonic Schur and entry laws remain compatible weak-strength conditional; no fixed-strength pin evaluation or canonical energy.
+
+
 **Still open actual pin:** stronger compatible conditional weak-strength radial trace results, arithmetic phase distinctions, finite clock and exact channel information barriers do not evaluate native fixed-strength microscopic law or canonical energy. No transfer from conditional to pinned scalar.
 
 

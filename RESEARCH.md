@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Fixed-physical monitored leakage and harmonic Schur laws:** TRACE-1800, TRACE-1801, TRACE-1802, TRACE-1803, TRACE-1804, TRACE-1805, TRACE-1806, TRACE-1807, TRACE-1808 provide strict finite algebraic monitored leakage, conditional quantitative readout and moving-gap reduction, coherent exact-charge structural gaps, and stronger all-depth compatible weak harmonic Schur entry/complex phase laws. No unconditional broad monitored degree-two gap or pinned scalar asymptotic.
+
+
 **Compatible trace radial law and actual pin-information obstructions:** TRACE-1790, TRACE-1791, TRACE-1792, TRACE-1793, TRACE-1794, TRACE-1795, TRACE-1796, TRACE-1797, TRACE-1798, TRACE-1799 provide stronger compatible radial trace laws under the precise weak corridor, exact arithmetic field/Weyl distinctions, and actual pin-information or arithmetic-cover barriers. No unconditional pinned scalar asymptotic.
 
 
