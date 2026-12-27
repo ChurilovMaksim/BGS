@@ -63,7 +63,10 @@ class ReplayTest(unittest.TestCase):
             (root/'requirements.txt').write_text('');(root/'CMakeLists.txt').write_text('')
             manifest=build/'manifest.json';manifest.write_text(json.dumps({'schema':sources.SCHEMA,'upstream_commit':None,'files':sources.inventory(root)}))
             argv=['runner','--build',str(build),'--logs',str(logs),'--output',str(build/'result.json'),'--archive-manifest',str(manifest)]
-            with patch.object(runner,'ROOT',root),patch.object(sys,'argv',argv),patch.object(runner,'validate_versions',return_value=[]),contextlib.redirect_stdout(io.StringIO()):
+            # This miniature fixture has only the dependency producers it tests.
+            with patch.object(runner,'ROOT',root),patch.object(sys,'argv',argv), \
+                 patch.object(runner,'HILBERT_STANDALONE_CHECKS',frozenset()), \
+                 patch.object(runner,'validate_versions',return_value=[]),contextlib.redirect_stdout(io.StringIO()):
                 with self.assertRaisesRegex(SystemExit,'Verification failed'):runner.main()
             result=json.loads((build/'result.json').read_text())
             rows={row['name']:row for row in result['checks']}
