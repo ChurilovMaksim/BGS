@@ -14,7 +14,7 @@ and scope is [`record/claim_ledger.md`](record/claim_ledger.md).
 ## Registered claims
 
 Registry schema `bgs-claims-v1`; registry updated
-**2026-12-26**. **1589 registered claims.**
+**2026-12-27**. **1589 registered claims.**
 
 | Registered state | Claims |
 |---|---:|

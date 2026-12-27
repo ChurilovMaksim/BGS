@@ -566,3 +566,8 @@ import Bgs.NativeTerminalFinite
 import Bgs.HistoricalProofKernels
 import Bgs.HistoricalWitnessBounds
 import Bgs.HistoricalQuartic
+
+import Bgs.CayleyGeneralAlgebra
+import Bgs.Fm002004Elementary
+import Bgs.TraceBridgeFinite
+import Bgs.LegacyAdjointResolventFinite

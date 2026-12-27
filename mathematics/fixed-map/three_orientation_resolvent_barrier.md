@@ -159,6 +159,34 @@ At this value it equals
 \tag{7}
 \]
 
+For completeness, the scalar comparison can be checked explicitly.
+Write \(d=ct^3(1-t^2)^2\), \(y=t^2(1-t^2)\in[0,1/4]\), and
+\(D=\partial_s^2+2s^{-1}\partial_s\). In the variable \(t\),
+\[
+ D=(1-t^2)^3\partial_t^2+(1-t^2)^2(2/t-3t)\partial_t.
+\]
+Direct differentiation gives \(Dl_0-8K(l_0)=G_0\), \(F(l_0)=0\),
+and
+\[
+ \frac{Dd}{G_0}=6cy(4-21y)\ge-15c/8,\qquad
+ \frac{8K'(l_0)d}{G_0}=8ct^2(1+t)\le16c .
+\]
+The functions \(K,J,F\) are concave on positive arguments, with positive
+slopes at \(l_0\); thus tangent bounds apply on \([l_0,l_0+d]\).
+At an actual limiting value \(l\) the factors \(J(l),F(l)\) are
+nonnegative by Gram positivity. A further exact calculation yields
+\[
+ \frac{32(J(l_0)+J'(l_0)d)F'(l_0)d}{G_0^2}
+ =\frac{16c[1+c(-2t^7+2t^6+10t^5+6t^4)]}{1+t}
+ \le 16c(1+8c).
+\]
+For the last inequality use
+\(-2t^7+2t^6\le2(1-t)\), \(10t^5\le10t\), and \(6t^4\le6\).
+These three bounds give precisely the strict margin (7).
+The lower barrier \(l\ge l_0\) and \(d\to0\) at both ends of the
+positive half-line ensure an interior negative minimum if the new barrier
+fails.
+
 If a limiting \(l\) fell below \(B\), \(l-B\) would attain a negative interior minimum. At that point the differential inequality (6), concavity bounds for \(K,J,F\), and (7) imply simultaneously \(Dl\ge DB\) and \(Dl<DB\), a contradiction. Hence \(l\ge B\), proving (1).
 
 At \(s=1\), the previous lower bound \(0.2071067812\ldots\) rises to \(0.2084878491\ldots\), while the CUE value is \(0.2161661792\ldots\).

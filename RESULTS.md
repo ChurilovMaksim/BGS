@@ -1,6 +1,6 @@
 # BGS programme: what was achieved
 
-*Generated from [`record/claims.json`](record/claims.json) (registry updated 2026-12-26) and [`record/results_spec.json`](record/results_spec.json) by `computations/maintenance/render_results.py`. Do not edit by hand. This page is a summary for navigation. The registry decides every status; see [SOURCE_OF_TRUTH.md](SOURCE_OF_TRUTH.md).*
+*Generated from [`record/claims.json`](record/claims.json) (registry updated 2026-12-27) and [`record/results_spec.json`](record/results_spec.json) by `computations/maintenance/render_results.py`. Do not edit by hand. This page is a summary for navigation. The registry decides every status; see [SOURCE_OF_TRUTH.md](SOURCE_OF_TRUTH.md).*
 
 ## In one paragraph
 
@@ -17,7 +17,7 @@ This repository studies the Bohigas–Giannoni–Schmit (BGS) conjecture for one
 | refuted | 1 | Shown false as stated |
 | **total** | **1589** | |
 
-531 non-open claims link Lean 4 files, out of 502 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
+537 non-open claims link Lean 4 files, out of 506 modules in `formalization/Bgs`. Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.
 
 ## Headline results
 
@@ -257,7 +257,7 @@ The earliest corpus: arithmetic and dynamical side programmes that fix the vocab
 
 | Claim | State | Result (short label) | Lean | Source |
 |---|---|---|---|---|
-| `BGS-TRACE-003` | **proved** | Weighted Heisenberg-scale joint-trace comparison suffices for band-limited RMT correlations | — | [trace_to_local_statistics_bridge.md](mathematics/trace-bridge/trace_to_local_statistics_bridge.md) |
+| `BGS-TRACE-003` | **proved** | Weighted Heisenberg-scale joint-trace comparison suffices for band-limited RMT correlations | yes | [trace_to_local_statistics_bridge.md](mathematics/trace-bridge/trace_to_local_statistics_bridge.md) |
 | `BGS-TRACE-004` | **proved** | Every-compact-bandwidth comparison extends to Schwartz tests | — | [bandlimited_correlation_extension.md](mathematics/trace-bridge/bandlimited_correlation_extension.md) |
 | `BGS-LOOP-001` | **conditional** | Full mixed loop hierarchy implies the target compact correlations | yes | [fixed_map_resolvent_frontier.md](mathematics/fixed-map/fixed_map_resolvent_frontier.md) |
 | `BGS-FM-001` | **proved** | Classical symmetry exclusions for the frozen model | yes | [fixed_model_symmetry_theorem.md](mathematics/fixed-map/fixed_model_symmetry_theorem.md) |

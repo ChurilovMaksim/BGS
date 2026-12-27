@@ -714,3 +714,16 @@ the changed-edge rank minor, the Cayley summation, the quadratic
 hyperbolic recurrence and the greedy sign construction. Each declaration
 states its own hypotheses. Analytic reductions and external results
 remain outside these formal proofs.
+
+### Foundational proof re-audit (27 December 2026)
+
+The four new modules cover only finite constituents:
+[CayleyGeneralAlgebra](Bgs/CayleyGeneralAlgebra.lean) (universal field
+identities and integer bookkeeping), [Fm002004Elementary](Bgs/Fm002004Elementary.lean)
+(quadratic inequalities, polynomial margins and variance),
+[TraceBridgeFinite](Bgs/TraceBridgeFinite.lean) (finite weighted cycle sums
+and discrepancy bounds), and [LegacyAdjointResolventFinite](Bgs/LegacyAdjointResolventFinite.lean)
+(scalar Poisson/resolvent denominator, ratio and leading coefficient).
+Compilation is checked by exact-head CI; no full analytical CLT, imported
+point-count theorem, Poisson summation, Schwartz limit, or BGS conclusion
+is thereby formalized. See the [independent per-claim audit](../record/audits/legacy_batch1_20261227/review_receipt.json).

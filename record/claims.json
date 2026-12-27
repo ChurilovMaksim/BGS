@@ -1,6 +1,6 @@
 {
   "schema": "bgs-claims-v1",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "status_authority": "record/claims.json",
   "id_policy": {
     "format": "BGS-<AREA>-<serial>",
@@ -52,30 +52,34 @@
       "id": "BGS-CAYLEY-001",
       "title": "Pair-key and fourth-moment reduction",
       "state": "proved",
-      "ledger_status": "EXACT + FINITE-CERTIFICATE (PARTIAL AT LARGEST DESIGNS)",
+      "ledger_status": "EXACT + FINITE-CERTIFICATE (PARTIAL AT LARGEST DESIGNS); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/cayley-arithmetic/fourth_moment_reduction.md",
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "evidence/certificates/fourth_moment_factorization.json"
+        "evidence/certificates/fourth_moment_factorization.json",
+        "record/audits/legacy_batch1_20261227/cayley.md",
+        "evidence/executions/20261227/legacy_batch1/verify_legacy_cayley_independent.txt"
       ],
       "verifiers": [
-        "computations/verification/current_regression.py"
+        "computations/verification/current_regression.py",
+        "computations/verification/verify_legacy_cayley_independent.py"
       ],
       "formalization": [
         "formalization/Bgs/PairKeyFourthMoment.lean",
-        "formalization/Bgs/PairKeySecondMoment.lean"
+        "formalization/Bgs/PairKeySecondMoment.lean",
+        "formalization/Bgs/CayleyGeneralAlgebra.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/ch02_arithmetic_core.tex"
       ],
-      "boundary": "Finite-field reduction; not a microscopic spectral theorem. Finite-certificate coverage: the receipt verdict PASS is corpus-level; at (461,23) original_pair_vs_explicit_key, direct_vs_fast_distribution and twist_collapse are NOT_RUN_AT_THIS_SIZE (q_values_checked [1] only), and at (199,11) the first two are likewise NOT_RUN_AT_THIS_SIZE; the Python regression anchors only (23,11) and (53,13) and its corpus check verifies file presence and JSON parsing only."
+      "boundary": "Finite-field reduction; not a microscopic spectral theorem. Finite-certificate coverage: the receipt verdict PASS is corpus-level; at (461,23) original_pair_vs_explicit_key, direct_vs_fast_distribution and twist_collapse are NOT_RUN_AT_THIS_SIZE (q_values_checked [1] only), and at (199,11) the first two are likewise NOT_RUN_AT_THIS_SIZE; the Python regression anchors only (23,11) and (53,13) and its corpus check verifies file presence and JSON parsing only. Independent 2026-12-27 review: Independent coset counting, pair reconstruction, exact original-pair replay at 135 designs; additional Lean field identities and integer polynomial count only, no universal finite-field cardinality formalization."
     },
     {
       "id": "BGS-CAYLEY-002",
       "title": "Cayley additive-energy reduction",
       "state": "proved",
-      "ledger_status": "EXACT + FINITE-DESIGN-INSTANCES",
+      "ledger_status": "EXACT + FINITE-DESIGN-INSTANCES; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/cayley-arithmetic/cayley_additive_energy.md",
       "dependencies": [
         "BGS-CAYLEY-001"
@@ -83,25 +87,29 @@
       "external_dependencies": [],
       "evidence": [
         "evidence/certificates/cayley_fixed_k_audit.json",
-        "evidence/certificates/cayley_exception_k23.json"
+        "evidence/certificates/cayley_exception_k23.json",
+        "record/audits/legacy_batch1_20261227/cayley.md",
+        "evidence/executions/20261227/legacy_batch1/verify_legacy_cayley_independent.txt"
       ],
       "verifiers": [
         "computations/verification/mixed_cayley_energy.py",
-        "computations/cpp/cayley_energy_verifier.cpp"
+        "computations/cpp/cayley_energy_verifier.cpp",
+        "computations/verification/verify_legacy_cayley_independent.py"
       ],
       "formalization": [
-        "formalization/Bgs/CayleyEnergy.lean"
+        "formalization/Bgs/CayleyEnergy.lean",
+        "formalization/Bgs/CayleyGeneralAlgebra.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/ch02_arithmetic_core.tex"
       ],
-      "boundary": "Reduces the mixed layer to additive energy; does not close the centered pointwise target. Formalization coverage is finite design instances only: formalization/Bgs/CayleyEnergy.lean proves the collision energies at the five explicit designs (199,11,139), (67,11,64), (521,13,101), (53,13,10) and (461,23,23); 19 of its 21 theorems (all checks at the four designs with K = 11 and K = 13, and the K = 23 generator, pair-count and forced-baseline checks) are kernel-checked by decide +kernel, while the K = 23 collision energy and its excess comparison still use native_decide; it states no general (for all K) reduction of the mixed layer to additive energy and no uniform cutoff theorem in K."
+      "boundary": "Reduces the mixed layer to additive energy; does not close the centered pointwise target. Formalization coverage is finite design instances only: formalization/Bgs/CayleyEnergy.lean proves the collision energies at the five explicit designs (199,11,139), (67,11,64), (521,13,101), (53,13,10) and (461,23,23); 19 of its 21 theorems (all checks at the four designs with K = 11 and K = 13, and the K = 23 generator, pair-count and forced-baseline checks) are kernel-checked by decide +kernel, while the K = 23 collision energy and its excess comparison still use native_decide; it states no general (for all K) reduction of the mixed layer to additive energy and no uniform cutoff theorem in K. Independent 2026-12-27 review: Independent Cayley energy reduction and resultant checks, original-pair replay; new Lean scalar field identities only, not the full additive-energy or uniform asymptotic theorem."
     },
     {
       "id": "BGS-CAYLEY-003",
       "title": "Direct K^(8/3) Cayley energy bound in the explicit subgroup-size range",
       "state": "proved",
-      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). External Theorem 2 (pinned v2), fiber proof with singular pair removed, Lean summation and exact direct replays. Coefficient improved from 34 to 32.",
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). External Theorem 2 (pinned v2), fiber proof with singular pair removed, Lean summation and exact direct replays. Coefficient improved from 34 to 32.; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/cayley-arithmetic/cayley_direct_energy.md",
       "dependencies": [
         "BGS-CAYLEY-002"
@@ -111,7 +119,8 @@
       ],
       "evidence": [
         "evidence/executions/20261226/historical/proofs.log",
-        "evidence/executions/20261226/historical/cayley.log"
+        "evidence/executions/20261226/historical/cayley.log",
+        "record/audits/legacy_batch1_20261227/cayley.md"
       ],
       "verifiers": [
         "computations/verification/cayley_energy_curve_regression.py",
@@ -123,13 +132,13 @@
       "manuscript": [
         "manuscript/unified_sections/ch02_arithmetic_core.tex"
       ],
-      "boundary": "For 100 < K < p^(3/4)/3, E_+(A) < 32 K^(8/3), and mixed variance < 128 p K^(8/3), using EXT-VM-2015. The centered K^(2+o(1)) target is open."
+      "boundary": "For 100 < K < p^(3/4)/3, E_+(A) < 32 K^(8/3), and mixed variance < 128 p K^(8/3), using EXT-VM-2015. The centered K^(2+o(1)) target is open. Independent 2026-12-27 review: Independent primary-source and fibre proof recheck of the previously improved coefficient 32. No further external theorem formalization."
     },
     {
       "id": "BGS-CAYLEY-004",
       "title": "Uniform subgroup-curve Cayley energy bound",
       "state": "proved",
-      "ledger_status": "EXACT + EXTERNAL-THEOREM + FINITE-REGRESSION",
+      "ledger_status": "EXACT + EXTERNAL-THEOREM + FINITE-REGRESSION; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/cayley-arithmetic/cayley_curve_uniform.md",
       "dependencies": [
         "BGS-CAYLEY-002"
@@ -138,18 +147,22 @@
         "EXT-CZ-2013"
       ],
       "evidence": [
-        "evidence/certificates/cayley_curve_uniform_20260907.json"
+        "evidence/certificates/cayley_curve_uniform_20260907.json",
+        "record/audits/legacy_batch1_20261227/cayley.md",
+        "evidence/executions/20261227/legacy_batch1/verify_legacy_cayley_independent.txt"
       ],
       "verifiers": [
-        "computations/verification/cayley_curve_uniform.py"
+        "computations/verification/cayley_curve_uniform.py",
+        "computations/verification/verify_legacy_cayley_independent.py"
       ],
       "formalization": [
-        "formalization/Bgs/CayleyCurveEnergy.lean"
+        "formalization/Bgs/CayleyCurveEnergy.lean",
+        "formalization/Bgs/CayleyGeneralAlgebra.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/ch02_arithmetic_core.tex"
       ],
-      "boundary": "Uniform K^(8/3)+K^4/p scale; does not prove centered quadratic pointwise energy."
+      "boundary": "Uniform K^(8/3)+K^4/p scale; does not prove centered quadratic pointwise energy. Independent 2026-12-27 review: Independent primary Corvaja–Zannier hypothesis check and primitive curve geometry; exact 135-design replay, Lean algebra and explicit exceptional design only, not the imported point-count theorem."
     },
     {
       "id": "BGS-CAYLEY-005",
@@ -196,22 +209,27 @@
       "id": "BGS-FM-002",
       "title": "Odd-Pell full-symbol Gaussian crossover",
       "state": "proved",
-      "ledger_status": "PROJECT PROOF + FRESH FINITE-REGRESSION",
+      "ledger_status": "PROJECT PROOF + FRESH FINITE-REGRESSION; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/fixed_model_pell_crossover.md",
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
         "supplement/fixed_map/README.md",
-        "evidence/executions/20261226/historical/sept.json"
+        "evidence/executions/20261226/historical/sept.json",
+        "record/audits/legacy_batch1_20261227/fm.md",
+        "evidence/executions/20261227/legacy_batch1/replay_legacy_fm002004_algebra.txt"
       ],
       "verifiers": [
-        "computations/verification/bgs_20260921_regression.py"
+        "computations/verification/bgs_20260921_regression.py",
+        "computations/verification/replay_legacy_fm002004_algebra.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/Fm002004Elementary.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Frozen epsilon_K=tau N_K lies outside the proved bounded crossover window. The general finite-symbol extension assumes mean zero; otherwise the scalar phase must be split off. The centered-model theorem and its range are unchanged.",
+      "boundary": "Frozen epsilon_K=tau N_K lies outside the proved bounded crossover window. The general finite-symbol extension assumes mean zero; otherwise the scalar phase must be split off. The centered-model theorem and its range are unchanged. Independent 2026-12-27 review: Independent fixed-order moment argument audit and explicit correction of the algebraic field norm description. Lean variance arithmetic only; no CLT formalization.",
       "proof_dependencies": [
         "mathematics/returns/smooth_recurrence_and_compensation.md",
         "supplement/fixed_map/design-return/finite_symbol_normal_form.md",
@@ -222,25 +240,31 @@
       "id": "BGS-FM-003",
       "title": "Fixed-map moment controls, falsifier, and perturbation transfer",
       "state": "proved",
-      "ledger_status": "EXACT IDENTITIES / PROJECT ASYMPTOTIC CONSEQUENCES + FRESH REGRESSION",
+      "ledger_status": "EXACT IDENTITIES / PROJECT ASYMPTOTIC CONSEQUENCES + FRESH REGRESSION; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/fixed_map_moment_control_and_transfer.md",
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "supplement/fixed_map/README.md"
+        "supplement/fixed_map/README.md",
+        "record/audits/legacy_batch1_20261227/fm.md",
+        "evidence/executions/20261227/legacy_batch1/replay_legacy_fm002004_algebra.txt"
       ],
-      "verifiers": [],
-      "formalization": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_fm002004_algebra.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/Fm002004Elementary.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Low-order and one-orientation loop information does not identify CUE."
+      "boundary": "Low-order and one-orientation loop information does not identify CUE. Independent 2026-12-27 review: Independent projection/Jensen proof, all-one-upper falsifier and spectral-flow review; sharpened RMS quadratic term by factor 1/2. Lean scalar factorization and quadratic bounds only."
     },
     {
       "id": "BGS-FM-004",
       "title": "Three-orientation mixed-resolvent lower barrier",
       "state": "conditional",
-      "ledger_status": "CONDITIONAL PROJECT THEOREM + FRESH FINITE-REGRESSION",
+      "ledger_status": "CONDITIONAL PROJECT THEOREM + FRESH FINITE-REGRESSION; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/three_orientation_resolvent_barrier.md",
       "dependencies": [
         "BGS-FM-003"
@@ -248,16 +272,21 @@
       "external_dependencies": [],
       "evidence": [
         "supplement/fixed_map/README.md",
-        "evidence/executions/20261226/historical/sept.json"
+        "evidence/executions/20261226/historical/sept.json",
+        "record/audits/legacy_batch1_20261227/fm.md",
+        "evidence/executions/20261227/legacy_batch1/replay_legacy_fm002004_algebra.txt"
       ],
       "verifiers": [
-        "computations/verification/bgs_20260921_regression.py"
+        "computations/verification/bgs_20260921_regression.py",
+        "computations/verification/replay_legacy_fm002004_algebra.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/Fm002004Elementary.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Normalized mixed-residual decay hypotheses remain unproved for the frozen propagator.",
+      "boundary": "Normalized mixed-residual decay hypotheses remain unproved for the frozen propagator. Independent 2026-12-27 review: Independent Gram and scalar differential comparison, filled omitted strict barrier derivative margins. Mixed-residual H3 remains unproved; Lean algebraic margins only.",
       "closure_condition": "The normalized mixed-residual decay hypotheses (H3) hold for the frozen propagator: for every fixed s > 0, with w = is/2 and v = −is/2, |E_{2,N}(w,v)|/(1+M_3) → 0, |E_{3,N}(w,v,v)|/(1+M_4) → 0, and |E_{3,N}(w,w,v)|/(1+M_4) → 0, for U_N = exp(i 10^(−80) N A_N) M_N. Finite regression is supporting evidence, not part of the condition."
     },
     {
@@ -626,25 +655,31 @@
       "id": "BGS-RES-006",
       "title": "Exact adjoint-resolvent representation and pair-Abel equivalence",
       "state": "proved",
-      "ledger_status": "FINITE-N IDENTITY + PROJECT DERIVATION; COMPUTATIONAL CONTROL IS FLOAT64 FINITE-N REGRESSION, NOT EXACT",
+      "ledger_status": "FINITE-N IDENTITY + PROJECT DERIVATION; COMPUTATIONAL CONTROL IS FLOAT64 FINITE-N REGRESSION, NOT EXACT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/fixed_map_resolvent_frontier.md",
       "dependencies": [],
       "external_dependencies": [],
-      "evidence": [],
-      "verifiers": [
-        "computations/verification/gram_resolvent_normalization.py"
+      "evidence": [
+        "record/audits/legacy_batch1_20261227/resolvent.md",
+        "evidence/executions/20261227/legacy_batch1/verify_legacy_resolvent_exact.txt"
       ],
-      "formalization": [],
+      "verifiers": [
+        "computations/verification/gram_resolvent_normalization.py",
+        "computations/verification/verify_legacy_resolvent_exact.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LegacyAdjointResolventFinite.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Any unitary N×N matrix. The pair Abel limit is equivalent to the displayed scalar adjoint-resolvent limit; no model-specific convergence or higher joint-trace estimate follows. Computational control scope: double-precision (float64) diagonal clock spectra at N=10, 11, 20, 21 and s=1.3, 2.5 only, with a manually inserted phase 0.21374 for odd N; PASS covers 8 finite cases with no asymptotic claim and does not exercise arbitrary unitaries."
+      "boundary": "Any unitary N×N matrix. The pair Abel limit is equivalent to the displayed scalar adjoint-resolvent limit; no model-specific convergence or higher joint-trace estimate follows. Computational control scope: double-precision (float64) diagonal clock spectra at N=10, 11, 20, 21 and s=1.3, 2.5 only, with a manually inserted phase 0.21374 for odd N; PASS covers 8 finite cases with no asymptotic claim and does not exercise arbitrary unitaries. Independent 2026-12-27 review: Independent universal operator resolvent derivation, sign and leading coefficient audit; exact rational-complex matrix replay 12 cases, Lean scalar identities only. Prior float64 regression remains distinct."
     },
     {
       "id": "BGS-RES-007",
       "title": "Smooth scalar-resolvent transfer between the original and seven-cut full propagators",
       "state": "proved",
-      "ledger_status": "PROJECT DERIVATION FROM FM-007 AND RES-006 + AUTHOR CHECK",
+      "ledger_status": "PROJECT DERIVATION FROM FM-007 AND RES-006 + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/fixed-map/fixed_map_resolvent_frontier.md",
       "dependencies": [
         "BGS-FM-007",
@@ -653,14 +688,15 @@
       "external_dependencies": [],
       "evidence": [
         "mathematics/fixed-map/fixed_map_resolvent_frontier.md",
-        "mathematics/fixed-map/frozen_seven_cut_reduction.md"
+        "mathematics/fixed-map/frozen_seven_cut_reduction.md",
+        "record/audits/legacy_batch1_20261227/resolvent.md"
       ],
       "verifiers": [],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "C-infinity local equivalence of scalar resolvents for the two full propagators; does not establish the value or existence of either limit, or a mixed hierarchy."
+      "boundary": "C-infinity local equivalence of scalar resolvents for the two full propagators; does not establish the value or existence of either limit, or a mixed hierarchy. Independent 2026-12-27 review: Independent proof of complex-neighborhood uniform bound and Cauchy derivatives given the audited FM-007 coupling premise. No new model-specific claim."
     },
     {
       "id": "BGS-RET-001",
@@ -712,29 +748,34 @@
       "id": "BGS-TRACE-001",
       "title": "Partition-Mobius formula for distinct-index spectral sums",
       "state": "proved",
-      "ledger_status": "EXACT",
+      "ledger_status": "EXACT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
       "dependencies": [],
       "external_dependencies": [],
       "evidence": [
-        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md"
+        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
+        "record/audits/legacy_batch1_20261227/trace.md",
+        "evidence/executions/20261227/legacy_batch1/replay_legacy_trace_bridge_finite.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace_bridge_finite.py"
+      ],
       "formalization": [
         "formalization/Bgs/Mathlib/TraceMobius.lean",
         "formalization/Bgs/Mathlib/TraceMobiusGeneral.lean",
-        "formalization/Bgs/Mathlib/TraceReconstruction.lean"
+        "formalization/Bgs/Mathlib/TraceReconstruction.lean",
+        "formalization/Bgs/TraceBridgeFinite.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/appendix_b_provenance_and_verification.tex"
       ],
-      "boundary": "Deterministic finite-N identity."
+      "boundary": "Deterministic finite-N identity. Independent 2026-12-27 review: Independent distinct-index inclusion-exclusion and all-k cycle representation check, exact group-ring replay through k=8. Lean cycle-form and finite weighted substitutions; grouping proof separate."
     },
     {
       "id": "BGS-TRACE-002",
       "title": "Exact Fourier trace representation of microscopic factorial statistics",
       "state": "proved",
-      "ledger_status": "EXACT",
+      "ledger_status": "EXACT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
       "dependencies": [
         "BGS-TRACE-001"
@@ -742,22 +783,27 @@
       "external_dependencies": [],
       "evidence": [
         "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
-        "evidence/executions/20261226/historical/bridges.log"
+        "evidence/executions/20261226/historical/bridges.log",
+        "record/audits/legacy_batch1_20261227/trace.md",
+        "evidence/executions/20261227/legacy_batch1/replay_legacy_trace_bridge_finite.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_historical_bridges.py"
+        "computations/verification/replay_historical_bridges.py",
+        "computations/verification/replay_legacy_trace_bridge_finite.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/TraceBridgeFinite.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/appendix_b_provenance_and_verification.tex"
       ],
-      "boundary": "Compact Fourier support probes trace powers of order N."
+      "boundary": "Compact Fourier support probes trace powers of order N. Independent 2026-12-27 review: Independent Fourier normalization and anchored periodization audit, exact finite group-ring coefficient checks; Lean finite weighted replacement only, not Poisson summation or continuum Fourier argument."
     },
     {
       "id": "BGS-TRACE-003",
       "title": "Weighted Heisenberg-scale joint-trace comparison is sufficient for band-limited microscopic RMT correlations",
       "state": "proved",
-      "ledger_status": "EXACT",
+      "ledger_status": "EXACT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
       "dependencies": [
         "BGS-TRACE-002"
@@ -765,22 +811,27 @@
       "external_dependencies": [],
       "evidence": [
         "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
-        "evidence/executions/20261226/historical/bridges.log"
+        "evidence/executions/20261226/historical/bridges.log",
+        "record/audits/legacy_batch1_20261227/trace.md",
+        "evidence/executions/20261227/legacy_batch1/replay_legacy_trace_bridge_finite.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_historical_bridges.py"
+        "computations/verification/replay_historical_bridges.py",
+        "computations/verification/replay_legacy_trace_bridge_finite.py"
       ],
-      "formalization": [],
+      "formalization": [
+        "formalization/Bgs/TraceBridgeFinite.lean"
+      ],
       "manuscript": [
         "manuscript/unified_sections/appendix_b_provenance_and_verification.tex"
       ],
-      "boundary": "Triangle-inequality sufficiency only; averaging is before modulus. TRACE-010 excludes simultaneous unaveraged all-order absolute CUE premises under pair absolute comparison. The exact signed bridge is viable but its actual-map estimate is open."
+      "boundary": "Triangle-inequality sufficiency only; averaging is before modulus. TRACE-010 excludes simultaneous unaveraged all-order absolute CUE premises under pair absolute comparison. The exact signed bridge is viable but its actual-map estimate is open. Independent 2026-12-27 review: Independent signed weighted difference and support count; linearity of averaging made explicit. Lean absolute finite triangle and cardinality, no actual microscopic discrepancy bound."
     },
     {
       "id": "BGS-TRACE-004",
       "title": "Every-compact-bandwidth comparison extends to Schwartz correlation tests",
       "state": "proved",
-      "ledger_status": "EXACT",
+      "ledger_status": "EXACT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "source": "mathematics/trace-bridge/bandlimited_correlation_extension.md",
       "dependencies": [
         "BGS-TRACE-003"
@@ -788,16 +839,19 @@
       "external_dependencies": [],
       "evidence": [
         "mathematics/trace-bridge/bandlimited_correlation_extension.md",
-        "evidence/executions/20261226/historical/bridges.log"
+        "evidence/executions/20261226/historical/bridges.log",
+        "record/audits/legacy_batch1_20261227/trace.md",
+        "evidence/executions/20261227/legacy_batch1/replay_legacy_trace_bridge_finite.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_historical_bridges.py"
+        "computations/verification/replay_historical_bridges.py",
+        "computations/verification/replay_legacy_trace_bridge_finite.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/appendix_b_provenance_and_verification.tex"
       ],
-      "boundary": "Requires positive normalized spectral averages and a reference Schwartz limit; a single fixed bandwidth is insufficient."
+      "boundary": "Requires positive normalized spectral averages and a reference Schwartz limit; a single fixed bandwidth is insufficient. Independent 2026-12-27 review: Independent positive-measure Hölder occupation and Schwartz approximation proof review with exact finite occupation checks. Analytical extension and positivity not fully formalized."
     },
     {
       "id": "BGS-TRACE-005",
