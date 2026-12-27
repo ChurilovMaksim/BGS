@@ -1,0 +1,1640 @@
+{
+  "scope": "TRACE1782–1789 independent scoped harmonic, first-clock, signed phase, fixed Laplace followup; no remote writes; no actual pinned BGS conclusion",
+  "status": "exact staged tree checkpoint, 44 prelayout gates PASS, suffix strict typeset PASS; full strict Tectonic and exact remote CI separate",
+  "base_commit": "57de5e067f29bbdf054693fab5e3f5634b399a37",
+  "base_tree": "8da266772975575620e205275f4ecd427f5f3564",
+  "provisional_tree": "871ed61544b22b4c4ea29ea1df0b28d085f60f61",
+  "staged_tree": "814a318db319a5ff62e031d397986e8c7ad72f67",
+  "base_claim_count": 1699,
+  "base_rows_preserved_exact": 1699,
+  "claims_count": 1707,
+  "state_counts": {
+    "open": 42,
+    "proved": 1634,
+    "conditional": 24,
+    "verification-pending": 6,
+    "refuted": 1
+  },
+  "new_rows": [
+    {
+      "id": "BGS-TRACE-1782",
+      "title": "Collective-commutator real block splitting enlarges actual compatible Heisenberg degree and genus corridor",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/heisenberg-commutator-adaptive-corridor.md",
+      "dependencies": [
+        "BGS-TRACE-1750",
+        "BGS-TRACE-1751",
+        "BGS-TRACE-1752",
+        "BGS-TRACE-1753"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-commutator-adaptive-corridor-deck.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-commutator-adaptive-gibbs.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_heisenberg_collective_commutator.py",
+        "computations/verification/verify_neumann_heisenberg_collective_commutator_independent.py"
+      ],
+      "boundary": "Actual balanced degree r, N=41^n, weak triangular beta real, X=N beta²→∞, X r^7=o(sqrt N), X r^5(1+n)^2=o(sqrt N). Collective Weyl Lie differential commutator O(r), positive generator commutator O(r³), exact contractive chronological splitting, arithmetic adaptive length and true weighted kinetic tiling imply prior exponential compatible moment, dimension-weighted trace norm and relative individual genus bounds with (r+G)log N=o(X). Simultaneous r=G=N^gamma for gamma<1/16. No fixed physical tau or unaveraged pin, no sharpness.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/HeisenbergCollectiveCommutatorFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1783",
+      "title": "Exact harmonic Bell reduction and degree-proportional native kinetic gap give stronger compatible moment/genus corridor",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/heisenberg-harmonic-kinetic-degree-corridor.md",
+      "dependencies": [
+        "BGS-TRACE-1750",
+        "BGS-TRACE-1751",
+        "BGS-TRACE-1752",
+        "BGS-TRACE-1753",
+        "BGS-TRACE-1782"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-kinetic-degree-corridor-deck.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_heisenberg_harmonic_kinetic.py"
+      ],
+      "boundary": "Actual full compatible deck weighted Fourier cover of weak triangular real beta, X=N beta²→∞, Xr^4=o(sqrt N), Xr³(1+n)^2=o(sqrt N). Isometric polar reduction of overlapping Bell insertions to lower degrees, harmonic kernel gap ≥c d and degree-dependent time j_d=ceil(C*/(beta²d)), true full-cover tiling and exact deck-first all-column trace give C exp[-c beta² d(m−1)] on harmonic d and C exp[-c beta²(m−1)] full degree r. Relative individual genus with (r+G)log N=o(X) admits simultaneous gamma<1/10. No classification or orthogonality of overlaps assumed; no fixed-strength pin conclusion.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/HeisenbergHarmonicKineticFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1784",
+      "title": "Actual fixed first-clock arithmetic energy separation and projective unfolded Wasserstein gap among half-character pins",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-first-clock-half-character-microscopic-separation.md",
+      "dependencies": [
+        "BGS-TRACE-510",
+        "BGS-TRACE-610",
+        "BGS-TRACE-1740"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-gibbs.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-exterior.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_first_clock_half_character.py"
+      ],
+      "boundary": "Literal tau=10^-80, v=pi tau/125. Four protected stationary sectors share exact signed character amplitudes; for sufficiently large odd N group energy difference >21000v, actual cross-color subtotal >10900v, rotation-optimized unfolded W1 >28tau despite identical complete deck data. On N=41^n first-clock pin and cross-color energy oscillation width >v/20000 via Chebyshev repelling fixed points; no digit normality. First clock only, not differing limiting local laws or Heisenberg scalar parity result.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/FirstClockHalfCharacterFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1785",
+      "title": "Exact signed relative determinant-phase boundary primitive and localized weighted scalar parity target for actual half pins",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-signed-gap-poisson-localization.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-651",
+        "BGS-TRACE-918",
+        "BGS-TRACE-1044",
+        "BGS-TRACE-1254",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1700",
+        "BGS-TRACE-1701",
+        "BGS-TRACE-1702",
+        "BGS-TRACE-1740",
+        "BGS-TRACE-1774",
+        "BGS-TRACE-1775"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-signed-gap-poisson-localization-deck.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-weighted-scalar-parity-relative-gap-exterior.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-weighted-scalar-parity-revised-dense.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_signed_gap_poisson_localization.py",
+        "computations/verification/verify_neumann_weighted_relative_gap_phase.py"
+      ],
+      "boundary": "Literal fixed physical tau at N=41^n. Alternative Weyl-Fejer/Hölder proof of previously available simultaneous all-half-pin short prefix (TRACE918 already implies coarse arc cap B_N=N/log N). Signed gap difference primitive includes zero/antipodal atoms exactly, radial relative determinant phase is positive Poisson smoothing of odd primitive. Signed localized pairing tail O_A(R^-1+B_N/R²), radius R≫sqrt(N/log N); one-direction local count-to-radial absolute transfer via odd-tail derivative, and almost-boundary BV L1 transfer at a_N=N^-2. Full companion exact squared-tent Fourier kernel and alias O(N^-1), Stieltjes and determinant identities, generic radius R≫sqrt N; selected-before-smoothing variant only probability/uniform TV weights. No bound making actual relative counts or localized phase vanish, no individual microscopic tightness, weighted parity cancellation or 8/3 limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/SignedGapPoissonFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1786",
+      "title": "Baire-generic fixed Laplace rate obstruction, weak diffuse reference and regularity-sensitive smooth extension",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/fixed-laplace-generic-rate-obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-1587"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-generic-rate-neumann.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-rate-obstruction-exterior.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-transcription-neumann.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_fixed_laplace_rate_obstruction.py",
+        "computations/verification/verify_neumann_fixed_laplace_smooth_independent.py"
+      ],
+      "boundary": "Any deterministic N-point arrays uniformly rooted on circumference N, fixed compact nonnegative positive-interior envelope, comparison Sine or local-TV-to-Sine. For countably specified rates→0, residual positive continuous fixed parameters fail each by unbounded limsup normalized discrepancy, including every power N^-c; synchronization of arbitrarily high Fourier marks vs diffuse independent marks, strict two-label gap, Baire. Applies actual native deterministic spectrum and established growing circular Gibbs comparison. Companion weak-diffuse finite comparison with accessible two-label weak limit; separate fixed C^m/C∞ result only rates faster than exp(-cN) for every c, via bounded exponential frequency and normalized second difference. No failure of weak Sine itself, no ordinary exponential/polynomial obstruction for smooth tests, no named observable or native orbit cancellation.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/FixedLaplaceCoherentMarksFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1787",
+      "title": "Cumulative arithmetic pair-discrepancy collective gauge improves actual harmonic Heisenberg corridor",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/heisenberg-harmonic-commutator-gauge-corridor.md",
+      "dependencies": [
+        "BGS-TRACE-1750",
+        "BGS-TRACE-1751",
+        "BGS-TRACE-1752",
+        "BGS-TRACE-1753",
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-neumann.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-gibbs.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-gauge-simple-equivalence-exterior.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_heisenberg_harmonic_gauge.py"
+      ],
+      "boundary": "Actual compatible weak triangular beta, X=N beta²→∞, deterministic H_N=sqrt N max(r²,r(1+n)²), M_N(L)=L^(4/5)+(1+n)²sqrt N+N^(1/4)L^(1/2)+(1+n)^(1/4)L^(3/4), (X/N)r² M_N(H_N)→0. Individual two-leg cumulative discrepancy, support-local commutator and bounded positive nonunitary chronological gauge replace crude block splitting. True harmonic exponential rate C exp[-c beta² d(m−1)] and full max, ordinary full trace norm and individual genus under stronger (r+G)log N=o(X); simultaneous polynomial gamma<1/8; raw compatible degree gamma<1/6 at X=log²N. No sharpness, fixed physical tau, arbitrary signed cancellations or pinned scalar law. Equivalent simple gate Xr³=o(sqrt N), Xr²(1+n)²=o(sqrt N) by explicit envelope comparison. Polynomial X=N^u and r=N^gamma satisfy u+3gamma<1/2; all-permutation joint degree/genus still u>gamma.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/HarmonicGaugeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1788",
+      "title": "Harmonic partial Bell multiplicity trace-norm refinement, relative factorial trace moments and moderate deviations",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/heisenberg-harmonic-relative-trace-moderate-deviations.md",
+      "dependencies": [
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1787"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-relative-trace-neumann.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-shallow-dense.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-moderate-deviations-deck.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_heisenberg_relative_trace.py"
+      ],
+      "boundary": "Under reviewed harmonic weak triangular hypotheses, exact partial matching multiplicities binom(r,d)^2(r-d)! bound harmonic rank and trace norm by sum over d≥1 with N^(2d)e^{-c beta² d(m−1)}. For Z=|Tr V|² actual compatible same-return endpoint, uniformly k≤r relative factorial moment error ≤C(expm1(k N² e^-c_aX)) with sharper Bessel alternative. X/log N→∞ suffices, not r log N=oX, for relative factorial moments across degree gamma<1/8 at X=log²N. Uniform logarithmic moderate deviations (log P[Z≥x])/x→−1 for x→∞, x≤(1−eta)r from positive tilt, no prefactor, complex argument distribution, individual entry norm or fixed-strength pin. Separate cumulative gauge companion strengthens raw and relative trace degree and logarithmic moderate-deviation thresholds to every exponent below 1/6 at X=log²N, and relative full Schatten-1 error normalized by Haar projector rank r!, not absolute or cancelled contraction-relative error.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/HeisenbergRelativeTraceFinite.lean",
+        "formalization/Bgs/GaugeTraceOneSixthFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1789",
+      "title": "Bell insertion degree filtration gives dimension-sharp relative native shallow permutation entries and genus recovery",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-harmonic-shallow-entry-genus-corridor.md",
+      "dependencies": [
+        "BGS-TRACE-1750",
+        "BGS-TRACE-1752",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1787"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-harmonic-shallow-entry-neumann.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-shallow-dense.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-harmonic-shallow-entry-gibbs.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-gauge-simple-equivalence-exterior.md",
+        "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_shallow_entry_genus.py"
+      ],
+      "boundary": "Under harmonic weak triangular compatible law, all four index tuples separately distinct, overlaps M_a,M_b. Actual entry error ≤C sum_d sqrt[binom(M_a,r−d)binom(M_b,r−d)]N^{-(r−d)}e^{-c_aXd}, disjoint case e^{-c_aXr}; matched entry absolute N^-r controlled binomial expression gives shallow permutation |pi|≤K_N and genus G≤G_N relative recovery when (K_N+G_N+1)log N=o(X), not r log N=o(X). For degree gamma<1/8, X=N^u with u<1/2−4gamma and shallow depths N^delta, delta<u. All-permutation simultaneous corridor not improved by this theorem alone; full trace norm separate. No signed contractions, fixed physical tau or pinned limit. Separate cumulative gauge corollary gives degree gamma<1/6, X=N^u with 0<u<1/2−3gamma and shallow depths N^delta, delta<u; at X=log²N K_N+G_N=o(log N) suffices. All-permutation simultaneous relative genus gamma<1/8 remains separate.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/HarmonicShallowEntryFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    }
+  ],
+  "all_base_paths_retained": 21855,
+  "external_identity_contracts_byte_exact": 126,
+  "external_graph_changes": [
+    {
+      "id": "EXT-ASSIOTIS-2026",
+      "transitive_added": [
+        "BGS-TRACE-1786"
+      ]
+    },
+    {
+      "id": "EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-BAK-OBERLIN-SEEGER-2002-RADON",
+      "transitive_added": [
+        "BGS-TRACE-1786"
+      ]
+    },
+    {
+      "id": "EXT-BIERSTONE-MILMAN-1988-STRATIFICATION",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-BJORKLUND-BYLEHN-2026",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-BONA-FLYNN-2009-HULTMAN",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-BOWEN-1970",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-BR-1975",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-BRESSAUD-LIVERANI-2002-MIXING",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-BRIN-STUCK-2002-AC",
+      "transitive_added": [
+        "BGS-TRACE-1786"
+      ]
+    },
+    {
+      "id": "EXT-BROOKS-1941-COLORING",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-CHOI-2000-SELBERG-WINDOW",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-CK-2006",
+      "transitive_added": [
+        "BGS-TRACE-1786"
+      ]
+    },
+    {
+      "id": "EXT-COELHO-PARRY-1990",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-COTLAR-COMEZ-2006",
+      "transitive_added": [
+        "BGS-TRACE-1786"
+      ]
+    },
+    {
+      "id": "EXT-CS-2006",
+      "transitive_added": [
+        "BGS-TRACE-1786"
+      ]
+    },
+    {
+      "id": "EXT-DE-2001",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-DLMF-BESSEL-TAIL",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-DYATLOV-2019-REAL-FUP",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-DYDA-2012",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-EV-2015",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-FORD-2002-EXPLICIT-VMVT",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-KACHKOVSKIY-SAFAROV-2015",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-KALININ-2011",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-KUIJLAARS-MINA-DIAZ-2019",
+      "transitive_added": [
+        "BGS-TRACE-1786"
+      ]
+    },
+    {
+      "id": "EXT-LEBLE-SERFATY-2017",
+      "transitive_added": [
+        "BGS-TRACE-1786"
+      ]
+    },
+    {
+      "id": "EXT-LECLERC-2026-FOURIER",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-MANE-1981",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-MELBOURNE-NICOL-2006",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-MELBOURNE-NICOL-2009-VECTOR-ASIP",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-MILNOR-1964-BETTI",
+      "transitive_added": [
+        "BGS-TRACE-1786"
+      ]
+    },
+    {
+      "id": "EXT-MSS-2007-SECOND-ORDER",
+      "transitive_added": [
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785"
+      ]
+    },
+    {
+      "id": "EXT-NISSIM-2026-WEINGARTEN",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-NONNENMACHER-2010",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-PESIN-1977",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-PITTEL-2016",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-POPESCU-2023",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-PP-1990",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-RUELLE-1976-AXIOM-A-MIXING",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-RUELLE-1978",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-SIEGEL-MOSER-1971-HYPERBOLIC-NORMAL-FORM",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-SIEMASZKO-WOJTKOWSKI-2011",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-SIU-1969-FRISCH-NOETHERIAN",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    },
+    {
+      "id": "EXT-SOSH-2000",
+      "transitive_added": [
+        "BGS-TRACE-1786"
+      ]
+    },
+    {
+      "id": "EXT-STANLEY-1981",
+      "transitive_added": [
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1784",
+        "BGS-TRACE-1785",
+        "BGS-TRACE-1786",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1789"
+      ]
+    }
+  ],
+  "new_epoch_admissions_only": [
+    "BGS-TRACE-1782",
+    "BGS-TRACE-1783",
+    "BGS-TRACE-1784",
+    "BGS-TRACE-1785",
+    "BGS-TRACE-1786",
+    "BGS-TRACE-1787",
+    "BGS-TRACE-1788",
+    "BGS-TRACE-1789"
+  ],
+  "prior_errata_pdf_and_snapshot_byte_exact": true,
+  "changes": [
+    {
+      "status": "M",
+      "path": "README.md",
+      "sha256": "4c009a401ac507099d00b5854ba9b80ca2ff18af2c2295898097c4559deaed9f"
+    },
+    {
+      "status": "M",
+      "path": "README.ru.md",
+      "sha256": "4b84b85bf4ee8fbd10aba2d67e0f0d227609115f0b471f81eb599b39239ca708"
+    },
+    {
+      "status": "M",
+      "path": "RESEARCH.md",
+      "sha256": "e059c32b704901be57e37e9a4880f76644ca13669e28c4192ad8a7b02646a4fd"
+    },
+    {
+      "status": "M",
+      "path": "RESULTS.md",
+      "sha256": "33869cf38f6ad1d4f2c90804b5f089635f81237b4f0c73df433f9b18b9cc94b5"
+    },
+    {
+      "status": "M",
+      "path": "STATUS.md",
+      "sha256": "432db953aec8db1a42a9cba68195cb416592dd206609b8dcf78dc315314697ef"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_first_clock_half_character.py",
+      "sha256": "d84143870d32563e00b28030f3b22e67789db837f4fbfcb5b6f4a4087e326d52"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_fixed_laplace_rate_obstruction.py",
+      "sha256": "45b4c073881ecaa83bbad5eba68fb177031f1cfb917ff0d73fdb695217bac18c"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_fixed_laplace_smooth_independent.py",
+      "sha256": "b088be8401397a32bbb15799c14b2d1efe8ab09bc2670b9311fdb1f308324ef0"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_heisenberg_collective_commutator.py",
+      "sha256": "17ce8ae037b9ddc090de2caa740292d6cd65d28f521a93c2716dcab602e2a536"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_heisenberg_collective_commutator_independent.py",
+      "sha256": "707caa40ae8130a36b390af822c086bc0010dc2e912822ae9617f857a8e5d21f"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_heisenberg_harmonic_gauge.py",
+      "sha256": "da736ab063d82e8100b059aabbd844d68619f7caaf4f9ae0744c81c63d412464"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_heisenberg_harmonic_kinetic.py",
+      "sha256": "ccc436974d14dda1306e4c5ea8ba7684a8f7ac33a71e921ea86f8578e36dab7e"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_heisenberg_relative_trace.py",
+      "sha256": "447b3e5c74c973210aaa4d666ad83bd6b513c947dbff7666da049f7c5a18f344"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_native_shallow_entry_genus.py",
+      "sha256": "d0b798d33f048b3201b270e40c571649afdf6668cab11a571e5a4c3546b94525"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_signed_gap_poisson_localization.py",
+      "sha256": "211e0c0b9553ce12231fe07170bb38e94281ba57da66d7179759d3160e312643"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_weighted_relative_gap_phase.py",
+      "sha256": "4c21e3ee6ee8a3162c7ef2ae0b6ba45b249a890f0df04070dab068f759d66f82"
+    },
+    {
+      "status": "M",
+      "path": "docs/corpus_atlas.md",
+      "sha256": "154fb0cf5556e81bbab13f86bcff4570dabc516a1b82d1e8ed529a3535ebb468"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/README.md",
+      "sha256": "cbe647f7a7dbd08ce3c828394a0746538cf2b5bea144456edad3076b2259855d"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md",
+      "sha256": "094cd421c804776f45cacbb17c1a0d6f9f733687c3ac512362aa293387f1a10f"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-generic-rate-neumann.md",
+      "sha256": "381cc09bfc0979606831808818973d3354b7cc1178e6fef3039f9ea6e6e402d8"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-rate-obstruction-exterior.md",
+      "sha256": "aba4450f753f974b60262bea082a5b5b00e8e32e625eaf1d5b62ce10358de5f9"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-transcription-neumann.md",
+      "sha256": "7b728a885fd9d955c3e5d2259e0834600a5e6fb336cac918bac5c73b7fa084fc"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-gauge-simple-equivalence-exterior.md",
+      "sha256": "b4db0b6d65956227a8a605fc64a41ae5ad42010b03624afbe668abc851e8df1d"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md",
+      "sha256": "389cdd2c8e484e4e3efd6470effcfb6d1bd08d6154345d6ad3d9de097086ecd8"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-moderate-deviations-deck.md",
+      "sha256": "34ec84bc1a90a3e652fcff3408a82af7f51da08f97a8e1b67e53bec1f75c8fe5"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-shallow-dense.md",
+      "sha256": "01fa9d05bb88e7145c07df432ef710514433f6a80dda2e0a44667fc2d19b1666"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-commutator-adaptive-corridor-deck.md",
+      "sha256": "742d0c22bc42dd8db65c0b18c8df0de7f49936b683a04929567857da2244b5ae"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-commutator-adaptive-gibbs.md",
+      "sha256": "d09b2a0d56e4feb2f3d189f04c93ea6c81e35fb1eb0862ddae7d6f2054d52297"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md",
+      "sha256": "1ff9e75a245c759e81fbaed4f56aefee7f411c6ff652f479f925f1bbea97d894"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-gibbs.md",
+      "sha256": "d2f517442a38fe039682a204a41a07c9a4c8494d90d9e95f4e83a6b5498f1d5c"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-neumann.md",
+      "sha256": "d3971d479accc83fbc1131d26cdbdea10c752cf9079bf994658e8b34de36a5bf"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-kinetic-degree-corridor-deck.md",
+      "sha256": "3444bbeceb233ba5eb8206a9f4a5c819021fa6698ac553b8fb79b5454e8dc2ba"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-relative-trace-neumann.md",
+      "sha256": "518955dde6ceb00c5ecb1b2df011501ec8a3bb109dd14edda2376e14f0062ddf"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-exterior.md",
+      "sha256": "05600d6e18ab40e4fe49df2d716fa89a2f44f18c2be766593a7e95e8f124dda6"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-gibbs.md",
+      "sha256": "44b83d5edb344893f898941b79d74efee80c4e405b7d36487b444df401524376"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-harmonic-shallow-entry-gibbs.md",
+      "sha256": "d5d8bf2de6032be346ba63e13ca300cb03ed872898b209ec448b80105482f04c"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-harmonic-shallow-entry-neumann.md",
+      "sha256": "dc760b460f6204ecd26e342711cdf05be455cd33a1d621c7fb27886579187bc5"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-signed-gap-poisson-localization-deck.md",
+      "sha256": "f95e3d33bdbe4cb23091f235ef3a5c557badeee28d4b1291bb8eb3b0bb59418f"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-weighted-scalar-parity-relative-gap-exterior.md",
+      "sha256": "ff0d2387c9627c4e17fef82db90705fd71e1a9d4b358779be6c6e662cad9fe33"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/audit-weighted-scalar-parity-revised-dense.md",
+      "sha256": "599652dea94ea58a838e16ed77b68ca95728bff80363d8cd416e27d3a9f54b31"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/fixed-laplace-generic-rate-obstruction-revision.diff",
+      "sha256": "af035bcb0289a3ae97331ddb8e8bdc8c05f40efd037507e5e1e7a62acb192829"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/fixed-laplace-generic-rate-obstruction.original.md",
+      "sha256": "99c2d547c3cfb6a823e272e5cdbe73966fd21780e69e5f538e0ec62a0cc18b11"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/weighted-scalar-parity-relative-gap-phase-revision.diff",
+      "sha256": "6e32f20f1db745c9b5a17e5244af9cc8654d918a0c30935b4445ae6fe09c5980"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_harmonic_signed_followup_20261227/weighted-scalar-parity-relative-gap-phase.original.md",
+      "sha256": "871e6a8dc4b6347af1edbf648e7dac9180b79038f1e8cd4e2416ccbb0af07f86"
+    },
+    {
+      "status": "A",
+      "path": "evidence/source_metadata/registry_metadata_20261227_trace1789.json",
+      "sha256": "55aa75242a06e93c99ec56d73683dd77fa0f333b3fc8b704c1e8dd1c9a0e366b"
+    },
+    {
+      "status": "A",
+      "path": "evidence/source_metadata/registry_metadata_20261227_trace1789.sha256",
+      "sha256": "d9a9aa48ea16b8f054c81abf8e9b335bc9c638717da850612f9a42f83df3c25c"
+    },
+    {
+      "status": "M",
+      "path": "formalization/Bgs.lean",
+      "sha256": "5fa7b4a4bd85530013f7583d19f8d27987f8d513f6b646b0561d5ccc6ed31f62"
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/FirstClockHalfCharacterFinite.lean",
+      "sha256": "3c64d6abebc8b2e799960df87798482ae6682c095c141e4aa80fe3f8b66d71f3"
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/FixedLaplaceCoherentMarksFinite.lean",
+      "sha256": "74895c469a510df967391167c83c6f3833426b806b3fdf43073ea4152615a357"
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/GaugeTraceOneSixthFinite.lean",
+      "sha256": "aa8d05fd7adfaa9bc97dcb39925e8a999a6ee881e8cadbe21e5f2d3c17093398"
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/HarmonicGaugeFinite.lean",
+      "sha256": "7dc7352e97c0af2c758e1798372e41c7bd47fbaf0a05aab9c6b27e366ce4190d"
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/HarmonicShallowEntryFinite.lean",
+      "sha256": "a46336d8bc507f92df0deb30ed9f87a2a4a9336561149c070d667402380e0c11"
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/HeisenbergCollectiveCommutatorFinite.lean",
+      "sha256": "b4fa99a3524e8a5fb55878c9a9a57c67c06bd3f5217261170f127f3927761478"
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/HeisenbergHarmonicKineticFinite.lean",
+      "sha256": "8ddd556f3ce65f11a904dfccfc31da2b28515a88a3f5c08c0a0d3894683fc404"
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/HeisenbergRelativeTraceFinite.lean",
+      "sha256": "76e5c6bf328094a29e2b435d16a867603796ac840dd1afa2bcdcf8cd934284be"
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/SignedGapPoissonFinite.lean",
+      "sha256": "845149b19fbd6c795baa43053e3d0f74ade76fbc89e8fe349bf8c8911d99d533"
+    },
+    {
+      "status": "M",
+      "path": "formalization/README.md",
+      "sha256": "5bb96cf8d66f270b1684efe0419ca6a998dcef166fbfe4f644d22004118f83f2"
+    },
+    {
+      "status": "M",
+      "path": "literature/metadata_audit.json",
+      "sha256": "f553b3044a5a54b41d4d07ccbab0541e933d32fbaceddda0774774ee44d20fc4"
+    },
+    {
+      "status": "M",
+      "path": "manuscript/appendix_a_claim_index.tex",
+      "sha256": "449a9eebab726ba3ef034cf8e934dcea603bbc31c288b2c5dd1e85ffec85271a"
+    },
+    {
+      "status": "M",
+      "path": "manuscript/appendix_c_scope_concordance.tex",
+      "sha256": "702e9dfbd59474c504ff24c3143604d7008366889b44e6fd35e82d548c628174"
+    },
+    {
+      "status": "M",
+      "path": "manuscript/registry_snapshot.tex",
+      "sha256": "07ddba34aafa2a5ad0b8a7c5a9a1db57a3bcbeeb751704b7d5895a611900736a"
+    },
+    {
+      "status": "M",
+      "path": "manuscript/unified_sections/fixed_map_frontier.tex",
+      "sha256": "4bc7c9b27b06fa3517c684ff40c338a40bf83c472c5d8150faa61d092392c765"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/fixed-laplace-generic-rate-obstruction.md",
+      "sha256": "b8aed739ac0577d41bb6a2b83687c0e446bfd946d446eb0fd8c2c7a80da56769"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/fixed-laplace-rate-obstruction-extensions.md",
+      "sha256": "d87161d8085752927fc9af51898818cb58ef4a8423edec61e82ae7f69cfadfb6"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/heisenberg-commutator-adaptive-corridor.md",
+      "sha256": "16bf228342c54092cda5b55b83e1b31498179fa315aa44582e7f79374c7ab2fd"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/heisenberg-gauge-relative-trace-one-sixth-companion.md",
+      "sha256": "dedb508d651bc5182b1d9ca4fdf91b98df856a1531a19b1c240367285416af84"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/heisenberg-harmonic-commutator-gauge-corridor.md",
+      "sha256": "8cbfc43f1aaeb77e5bb5d45f0aa3c148e2fa3c021a6abdfa398aacb4e73bb9ee"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/heisenberg-harmonic-kinetic-degree-corridor.md",
+      "sha256": "0b360575ec7e922eb0f432edd1044d032a36afc765490d8f1670282f65d4270c"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/heisenberg-harmonic-relative-trace-moderate-deviations.md",
+      "sha256": "3378b619cbee7337e259798131f15cfa62212349819303176cc58432dc31902f"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native-first-clock-half-character-microscopic-separation.md",
+      "sha256": "511a38b2003285c196080ebb84f0d4119b3ea4587e883fc2fe5e2f3a058bd6ec"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native-gauge-shallow-entry-genus-companion.md",
+      "sha256": "cd61ae80f4039ded218dc93725853635935729325b6758fdad00a5bb3405ba78"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native-harmonic-gauge-simple-corridor-equivalence.md",
+      "sha256": "233852435275e0cc057f7466a01a936226f58dec7f0e6607764c5a8d421e7dc4"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native-harmonic-shallow-entry-genus-corridor.md",
+      "sha256": "02b3348cb5c1abe18a8caa6d59897da9e9f205856f6cdf3ec6c039700ab65c61"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native-signed-gap-poisson-localization.md",
+      "sha256": "699537a14b2d21bbf40110500fc4aeee2ccf2249f2ab0fe07434c59c9d9fe567"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/weighted-scalar-parity-relative-gap-phase.md",
+      "sha256": "e39d724fdacbb30ed1a837b402fcad8bd91c03c24a73eaca167e3fca7e2d0e0d"
+    },
+    {
+      "status": "M",
+      "path": "mathematics/open_questions.md",
+      "sha256": "cdc99eaa5820aa7802c10efd9aafa0f5f02675434e7ca261641334132acaa7cf"
+    },
+    {
+      "status": "M",
+      "path": "mathematics/results.md",
+      "sha256": "5b839ec3748533f059e02093ca88f08f16c6719bc1fbb61a5c23e663e00e1044"
+    },
+    {
+      "status": "A",
+      "path": "record/audits/metadata_cache_refresh_20261227_trace1789/report.md",
+      "sha256": "910557554d60c6df157b3dc009fe52ec8033fa271ef5abb61bc0821285e444b6"
+    },
+    {
+      "status": "M",
+      "path": "record/claim_integration_epochs.json",
+      "sha256": "5a10fb8b9c49ddc437e021d290906ca083b439c0077739a701c4805650acb20a"
+    },
+    {
+      "status": "M",
+      "path": "record/claim_ledger.md",
+      "sha256": "1b0a4be39a95506a5b10c01c2270ae032d2d1188f0d059f72b8bdc10025d93c4"
+    },
+    {
+      "status": "M",
+      "path": "record/claim_registry.md",
+      "sha256": "d2c0823a3332cbeb101e6d9021f73543e79f03ea97c6d418de358191f18776f1"
+    },
+    {
+      "status": "M",
+      "path": "record/claim_verification_inventory.json",
+      "sha256": "6514fb8c44e9ee8b27bdda75399e3d3b99c6b578e16709f2f9d1bd9cf36410b2"
+    },
+    {
+      "status": "M",
+      "path": "record/claims.json",
+      "sha256": "2930b0d515cb8cd532b33f1b3d12c87510be236ae2525d282d99286d7830e00a"
+    },
+    {
+      "status": "M",
+      "path": "record/manuscript_coverage.json",
+      "sha256": "a9929a4eb94083d1bd8d65e4d2c6f76870b79bb8e755523eec14f66964cc53d5"
+    },
+    {
+      "status": "M",
+      "path": "record/mathematics_topics.json",
+      "sha256": "078dd1afa7a6d6ee8193c1ae8690478a3bd2f0ba00e3bbe7bb921a3e848cc9ca"
+    },
+    {
+      "status": "M",
+      "path": "record/scientific_dependencies.json",
+      "sha256": "ae4429f55d36b3e4b6be311a36af46c5273ec421494ae7d71e23e12890c0fa7d"
+    },
+    {
+      "status": "M",
+      "path": "record/scientific_dependency_graph.md",
+      "sha256": "6aa158f165a99a4c2144481be2166191c301178bed4d03cfe93abff0e7f5b9f5"
+    }
+  ],
+  "layout_only_increment": [
+    {
+      "status": "M",
+      "path": "manuscript/appendix_a_claim_index.tex"
+    },
+    {
+      "status": "M",
+      "path": "manuscript/unified_sections/fixed_map_frontier.tex"
+    },
+    {
+      "status": "M",
+      "path": "record/manuscript_coverage.json"
+    }
+  ],
+  "generated_layout_artifact_hashes": {
+    "harmonic-signed-1782-1789-layout-v1.diff": "4d46f98472074e150f00a29f68e3242d350ec1f5be9f2b0d16d3c6676f7ff04a",
+    "harmonic-signed-1782-1789-layout-v2.diff": "583be7971f11e28924963161cb77bedda0bb76e1969b37cd6f3f6bf9b1d448b5",
+    "harmonic-signed-1782-1789-layout-v3.diff": "d44a6b794eecf398920eb6aac6074144f16d75c267a53468c503b2cbf6846a76",
+    "fix_harmonic_signed_layout.py": "df0075810e5b49fc15d1e1dd9c47d2406407f35d96a01169efe09ee07341037f",
+    "fix_harmonic_signed_layout_v2.py": "530be2672d312b54f1d474f486607fb549c28ca40dddc11589ecf3a1f245244b",
+    "fix_harmonic_signed_layout_v3.py": "b37ea02c113b90798af4948303d67d9219cc96345fe3874f0a8739e51558a24a"
+  },
+  "exact_frozen_input_manifest_sha256": "af016b294dd29c5a6894fca948af43418e0e4202f128e082da9d9cf917c31d25",
+  "exact_reviewed_original_source_sha256": {
+    "FirstClockHalfCharacterFinite.lean": "3c64d6abebc8b2e799960df87798482ae6682c095c141e4aa80fe3f8b66d71f3",
+    "FixedLaplaceCoherentMarksFinite.lean": "74895c469a510df967391167c83c6f3833426b806b3fdf43073ea4152615a357",
+    "GaugeTraceOneSixthFinite.lean": "aa8d05fd7adfaa9bc97dcb39925e8a999a6ee881e8cadbe21e5f2d3c17093398",
+    "HarmonicGaugeFinite.lean": "7dc7352e97c0af2c758e1798372e41c7bd47fbaf0a05aab9c6b27e366ce4190d",
+    "HarmonicShallowEntryFinite.lean": "a46336d8bc507f92df0deb30ed9f87a2a4a9336561149c070d667402380e0c11",
+    "HeisenbergCollectiveCommutatorFinite.lean": "b4fa99a3524e8a5fb55878c9a9a57c67c06bd3f5217261170f127f3927761478",
+    "HeisenbergHarmonicKineticFinite.lean": "8ddd556f3ce65f11a904dfccfc31da2b28515a88a3f5c08c0a0d3894683fc404",
+    "HeisenbergRelativeTraceFinite.lean": "76e5c6bf328094a29e2b435d16a867603796ac840dd1afa2bcdcf8cd934284be",
+    "SignedGapPoissonFinite.lean": "845149b19fbd6c795baa43053e3d0f74ade76fbc89e8fe349bf8c8911d99d533",
+    "audit-final-typography-gauge-companions-exterior.md": "094cd421c804776f45cacbb17c1a0d6f9f733687c3ac512362aa293387f1a10f",
+    "audit-fixed-laplace-generic-rate-neumann.md": "381cc09bfc0979606831808818973d3354b7cc1178e6fef3039f9ea6e6e402d8",
+    "audit-fixed-laplace-rate-obstruction-exterior.md": "aba4450f753f974b60262bea082a5b5b00e8e32e625eaf1d5b62ce10358de5f9",
+    "audit-fixed-laplace-smooth-exterior-replay.py": "bc8ccffdec770ee421a2e035a6602b773b9d03805e8762ab7144727d83924ff6",
+    "audit-fixed-laplace-transcription-neumann.md": "7b728a885fd9d955c3e5d2259e0834600a5e6fb336cac918bac5c73b7fa084fc",
+    "audit-harmonic-gauge-simple-equivalence-exterior.md": "b4db0b6d65956227a8a605fc64a41ae5ad42010b03624afbe668abc851e8df1d",
+    "audit-harmonic-kinetic-commutator-dense.md": "389cdd2c8e484e4e3efd6470effcfb6d1bd08d6154345d6ad3d9de097086ecd8",
+    "audit-harmonic-relative-trace-moderate-deviations-deck.md": "34ec84bc1a90a3e652fcff3408a82af7f51da08f97a8e1b67e53bec1f75c8fe5",
+    "audit-harmonic-relative-trace-shallow-dense.md": "01fa9d05bb88e7145c07df432ef710514433f6a80dda2e0a44667fc2d19b1666",
+    "audit-heisenberg-commutator-adaptive-corridor-deck.md": "742d0c22bc42dd8db65c0b18c8df0de7f49936b683a04929567857da2244b5ae",
+    "audit-heisenberg-commutator-adaptive-corridor-replay.py": "e2eac072b14084dd6feaf8f453ed2b13583f4c2f3476e70a64267cf6f58751cc",
+    "audit-heisenberg-commutator-adaptive-gibbs.md": "d09b2a0d56e4feb2f3d189f04c93ea6c81e35fb1eb0862ddae7d6f2054d52297",
+    "audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md": "1ff9e75a245c759e81fbaed4f56aefee7f411c6ff652f479f925f1bbea97d894",
+    "audit-heisenberg-harmonic-commutator-gauge-gibbs.md": "d2f517442a38fe039682a204a41a07c9a4c8494d90d9e95f4e83a6b5498f1d5c",
+    "audit-heisenberg-harmonic-commutator-gauge-neumann.md": "d3971d479accc83fbc1131d26cdbdea10c752cf9079bf994658e8b34de36a5bf",
+    "audit-heisenberg-harmonic-kinetic-degree-corridor-deck.md": "3444bbeceb233ba5eb8206a9f4a5c819021fa6698ac553b8fb79b5454e8dc2ba",
+    "audit-heisenberg-harmonic-relative-trace-neumann.md": "518955dde6ceb00c5ecb1b2df011501ec8a3bb109dd14edda2376e14f0062ddf",
+    "audit-native-first-clock-half-character-exterior.md": "05600d6e18ab40e4fe49df2d716fa89a2f44f18c2be766593a7e95e8f124dda6",
+    "audit-native-first-clock-half-character-gibbs.md": "44b83d5edb344893f898941b79d74efee80c4e405b7d36487b444df401524376",
+    "audit-native-harmonic-shallow-entry-gibbs.md": "d5d8bf2de6032be346ba63e13ca300cb03ed872898b209ec448b80105482f04c",
+    "audit-native-harmonic-shallow-entry-neumann.md": "dc760b460f6204ecd26e342711cdf05be455cd33a1d621c7fb27886579187bc5",
+    "audit-native-signed-gap-poisson-localization-deck.md": "f95e3d33bdbe4cb23091f235ef3a5c557badeee28d4b1291bb8eb3b0bb59418f",
+    "audit-weighted-scalar-parity-relative-gap-exterior.md": "ff0d2387c9627c4e17fef82db90705fd71e1a9d4b358779be6c6e662cad9fe33",
+    "audit-weighted-scalar-parity-revised-dense.md": "599652dea94ea58a838e16ed77b68ca95728bff80363d8cd416e27d3a9f54b31",
+    "fixed-laplace-generic-rate-obstruction-revised.md": "95e2cafbf4431590102f02c38be85208b4739daf64292b7a2a5d4009fafa6081",
+    "fixed-laplace-generic-rate-obstruction-revision-portable.diff": "af035bcb0289a3ae97331ddb8e8bdc8c05f40efd037507e5e1e7a62acb192829",
+    "fixed-laplace-generic-rate-obstruction.md": "99c2d547c3cfb6a823e272e5cdbe73966fd21780e69e5f538e0ec62a0cc18b11",
+    "fixed-laplace-generic-rate-replay.py": "0e29356fb386f22af8f08e97fccf6dc0d5b6dc1cd5a48dd756b0bf9163475620",
+    "fixed-laplace-rate-obstruction-extensions.md": "135057c9344105b99b69b6c90e8fd1c3578946809983bafb22e9aee754a43894",
+    "heisenberg-commutator-adaptive-corridor.md": "79c112c818673c1d8b20be35c5de0bde610d78e74bfcfbd4ac0a771eced95cea",
+    "heisenberg-commutator-adaptive-replay.py": "53e13089d11efd84d7bfc903476c2a5ad6d70321a8d13d67e1609eee2b55874e",
+    "heisenberg-gauge-relative-trace-one-sixth-companion.md": "f05d61735f6a53791b8e2f221442b6c1d0b21b90887b5ca69ea55f4fa7c34f1d",
+    "heisenberg-harmonic-commutator-gauge-corridor.md": "500fe11039be45daa18c45b0777322fd8dcd9d61781ddf8f4553535729d906d3",
+    "heisenberg-harmonic-commutator-gauge-replay.py": "7730faec3fb490a5e1379a16d508df62331fb3095f7f02abc62efcfa844ef8c7",
+    "heisenberg-harmonic-kinetic-degree-corridor.md": "238256ecb6795880f7139dce8a17d03ecc4653a11245308e3fa342f5e635e211",
+    "heisenberg-harmonic-kinetic-replay.py": "6023d606f028e596c6951116cb94c93cc6ba52ff4275521058d6e2aa1a0a429e",
+    "heisenberg-harmonic-relative-trace-moderate-deviations.md": "3f312d4f664b89136a245f7e271340217647b1d96e0437d048f35151526f9096",
+    "heisenberg-harmonic-relative-trace-replay.py": "b65f4fa5b517aa2e1a5bbcf7a1c575f22a86f2141905ebec66a5696e5ffc8517",
+    "native-first-clock-half-character-microscopic-separation.md": "96711ce3709b5ec603d0b3a0e1f06ed9289200e19d4e86876bf1d1016a11a730",
+    "native-first-clock-half-character-replay.py": "cb7f7b3172a6da4883e0c7c6c0d2c1d8ac0f6a2ec3ae7d874a86b57dcddb3815",
+    "native-gauge-shallow-entry-genus-companion.md": "8b87f7e54c9fc9349f3138e85bd7709f27aced90c27dfab453800c23ddecb592",
+    "native-harmonic-gauge-simple-corridor-equivalence.md": "442ac423e586904e1e7f1416f4c8261dcc256965a3f2d7fa0e4ea239cb4930d5",
+    "native-harmonic-shallow-entry-genus-corridor.md": "8224badca148137baeda2da14fd0d5d0dba9b3bfd00e3db98235384c18baa312",
+    "native-harmonic-shallow-entry-genus-replay.py": "ef559757eacefd064cecff0fdd570273685c4520b4b0bb98d1b1e5a8ff7d9328",
+    "native-signed-gap-poisson-localization-replay.py": "d934b6c796c8d7a61d4fe21b76486ba54fe62af1b742fce94c1e23f472a6a101",
+    "native-signed-gap-poisson-localization.md": "fd096222efdde656dc442b0799cdaaf31fae3ca78b4bc1e852f48659dea4f480",
+    "weighted-scalar-parity-relative-gap-phase-replay.py": "c916b9f0d304b94e344a3eca03e6168102eb6edfd7c20b72e82106d2552737c0",
+    "weighted-scalar-parity-relative-gap-phase-revised.md": "32d5a0642299b55fd9918710b025039fae89de416d9788a0b9c7ad6a6eeeba15",
+    "weighted-scalar-parity-relative-gap-phase-revision-portable.diff": "6e32f20f1db745c9b5a17e5244af9cc8654d918a0c30935b4445ae6fe09c5980",
+    "weighted-scalar-parity-relative-gap-phase.md": "871e6a8dc4b6347af1edbf648e7dac9180b79038f1e8cd4e2416ccbb0af07f86"
+  },
+  "proofs": {
+    "mathematics/fixed-map/heisenberg-commutator-adaptive-corridor.md": {
+      "deposited_sha256": "16bf228342c54092cda5b55b83e1b31498179fa315aa44582e7f79374c7ab2fd",
+      "reviewed_raw_sha256": "79c112c818673c1d8b20be35c5de0bde610d78e74bfcfbd4ac0a771eced95cea"
+    },
+    "mathematics/fixed-map/heisenberg-harmonic-kinetic-degree-corridor.md": {
+      "deposited_sha256": "0b360575ec7e922eb0f432edd1044d032a36afc765490d8f1670282f65d4270c",
+      "reviewed_raw_sha256": "238256ecb6795880f7139dce8a17d03ecc4653a11245308e3fa342f5e635e211"
+    },
+    "mathematics/fixed-map/native-first-clock-half-character-microscopic-separation.md": {
+      "deposited_sha256": "511a38b2003285c196080ebb84f0d4119b3ea4587e883fc2fe5e2f3a058bd6ec",
+      "reviewed_raw_sha256": "96711ce3709b5ec603d0b3a0e1f06ed9289200e19d4e86876bf1d1016a11a730"
+    },
+    "mathematics/fixed-map/native-signed-gap-poisson-localization.md": {
+      "deposited_sha256": "699537a14b2d21bbf40110500fc4aeee2ccf2249f2ab0fe07434c59c9d9fe567",
+      "reviewed_raw_sha256": "fd096222efdde656dc442b0799cdaaf31fae3ca78b4bc1e852f48659dea4f480"
+    },
+    "mathematics/fixed-map/weighted-scalar-parity-relative-gap-phase.md": {
+      "deposited_sha256": "e39d724fdacbb30ed1a837b402fcad8bd91c03c24a73eaca167e3fca7e2d0e0d",
+      "reviewed_raw_sha256": "32d5a0642299b55fd9918710b025039fae89de416d9788a0b9c7ad6a6eeeba15"
+    },
+    "mathematics/fixed-map/fixed-laplace-generic-rate-obstruction.md": {
+      "deposited_sha256": "b8aed739ac0577d41bb6a2b83687c0e446bfd946d446eb0fd8c2c7a80da56769",
+      "reviewed_raw_sha256": "95e2cafbf4431590102f02c38be85208b4739daf64292b7a2a5d4009fafa6081"
+    },
+    "mathematics/fixed-map/fixed-laplace-rate-obstruction-extensions.md": {
+      "deposited_sha256": "d87161d8085752927fc9af51898818cb58ef4a8423edec61e82ae7f69cfadfb6",
+      "reviewed_raw_sha256": "135057c9344105b99b69b6c90e8fd1c3578946809983bafb22e9aee754a43894"
+    },
+    "mathematics/fixed-map/heisenberg-harmonic-commutator-gauge-corridor.md": {
+      "deposited_sha256": "8cbfc43f1aaeb77e5bb5d45f0aa3c148e2fa3c021a6abdfa398aacb4e73bb9ee",
+      "reviewed_raw_sha256": "500fe11039be45daa18c45b0777322fd8dcd9d61781ddf8f4553535729d906d3"
+    },
+    "mathematics/fixed-map/native-harmonic-gauge-simple-corridor-equivalence.md": {
+      "deposited_sha256": "233852435275e0cc057f7466a01a936226f58dec7f0e6607764c5a8d421e7dc4",
+      "reviewed_raw_sha256": "442ac423e586904e1e7f1416f4c8261dcc256965a3f2d7fa0e4ea239cb4930d5"
+    },
+    "mathematics/fixed-map/heisenberg-harmonic-relative-trace-moderate-deviations.md": {
+      "deposited_sha256": "3378b619cbee7337e259798131f15cfa62212349819303176cc58432dc31902f",
+      "reviewed_raw_sha256": "3f312d4f664b89136a245f7e271340217647b1d96e0437d048f35151526f9096"
+    },
+    "mathematics/fixed-map/heisenberg-gauge-relative-trace-one-sixth-companion.md": {
+      "deposited_sha256": "dedb508d651bc5182b1d9ca4fdf91b98df856a1531a19b1c240367285416af84",
+      "reviewed_raw_sha256": "f05d61735f6a53791b8e2f221442b6c1d0b21b90887b5ca69ea55f4fa7c34f1d"
+    },
+    "mathematics/fixed-map/native-harmonic-shallow-entry-genus-corridor.md": {
+      "deposited_sha256": "02b3348cb5c1abe18a8caa6d59897da9e9f205856f6cdf3ec6c039700ab65c61",
+      "reviewed_raw_sha256": "8224badca148137baeda2da14fd0d5d0dba9b3bfd00e3db98235384c18baa312"
+    },
+    "mathematics/fixed-map/native-gauge-shallow-entry-genus-companion.md": {
+      "deposited_sha256": "cd61ae80f4039ded218dc93725853635935729325b6758fdad00a5bb3405ba78",
+      "reviewed_raw_sha256": "8b87f7e54c9fc9349f3138e85bd7709f27aced90c27dfab453800c23ddecb592"
+    }
+  },
+  "audit_and_archival_evidence": {
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-commutator-adaptive-corridor-deck.md": {
+      "deposited_sha256": "742d0c22bc42dd8db65c0b18c8df0de7f49936b683a04929567857da2244b5ae",
+      "reviewed_raw_sha256": "742d0c22bc42dd8db65c0b18c8df0de7f49936b683a04929567857da2244b5ae"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-commutator-adaptive-gibbs.md": {
+      "deposited_sha256": "d09b2a0d56e4feb2f3d189f04c93ea6c81e35fb1eb0862ddae7d6f2054d52297",
+      "reviewed_raw_sha256": "d09b2a0d56e4feb2f3d189f04c93ea6c81e35fb1eb0862ddae7d6f2054d52297"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-kinetic-commutator-dense.md": {
+      "deposited_sha256": "389cdd2c8e484e4e3efd6470effcfb6d1bd08d6154345d6ad3d9de097086ecd8",
+      "reviewed_raw_sha256": "389cdd2c8e484e4e3efd6470effcfb6d1bd08d6154345d6ad3d9de097086ecd8"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-kinetic-degree-corridor-deck.md": {
+      "deposited_sha256": "3444bbeceb233ba5eb8206a9f4a5c819021fa6698ac553b8fb79b5454e8dc2ba",
+      "reviewed_raw_sha256": "3444bbeceb233ba5eb8206a9f4a5c819021fa6698ac553b8fb79b5454e8dc2ba"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-gibbs.md": {
+      "deposited_sha256": "44b83d5edb344893f898941b79d74efee80c4e405b7d36487b444df401524376",
+      "reviewed_raw_sha256": "44b83d5edb344893f898941b79d74efee80c4e405b7d36487b444df401524376"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-first-clock-half-character-exterior.md": {
+      "deposited_sha256": "05600d6e18ab40e4fe49df2d716fa89a2f44f18c2be766593a7e95e8f124dda6",
+      "reviewed_raw_sha256": "05600d6e18ab40e4fe49df2d716fa89a2f44f18c2be766593a7e95e8f124dda6"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-signed-gap-poisson-localization-deck.md": {
+      "deposited_sha256": "f95e3d33bdbe4cb23091f235ef3a5c557badeee28d4b1291bb8eb3b0bb59418f",
+      "reviewed_raw_sha256": "f95e3d33bdbe4cb23091f235ef3a5c557badeee28d4b1291bb8eb3b0bb59418f"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-weighted-scalar-parity-relative-gap-exterior.md": {
+      "deposited_sha256": "ff0d2387c9627c4e17fef82db90705fd71e1a9d4b358779be6c6e662cad9fe33",
+      "reviewed_raw_sha256": "ff0d2387c9627c4e17fef82db90705fd71e1a9d4b358779be6c6e662cad9fe33"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-weighted-scalar-parity-revised-dense.md": {
+      "deposited_sha256": "599652dea94ea58a838e16ed77b68ca95728bff80363d8cd416e27d3a9f54b31",
+      "reviewed_raw_sha256": "599652dea94ea58a838e16ed77b68ca95728bff80363d8cd416e27d3a9f54b31"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-final-typography-gauge-companions-exterior.md": {
+      "deposited_sha256": "094cd421c804776f45cacbb17c1a0d6f9f733687c3ac512362aa293387f1a10f",
+      "reviewed_raw_sha256": "094cd421c804776f45cacbb17c1a0d6f9f733687c3ac512362aa293387f1a10f"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-generic-rate-neumann.md": {
+      "deposited_sha256": "381cc09bfc0979606831808818973d3354b7cc1178e6fef3039f9ea6e6e402d8",
+      "reviewed_raw_sha256": "381cc09bfc0979606831808818973d3354b7cc1178e6fef3039f9ea6e6e402d8"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-rate-obstruction-exterior.md": {
+      "deposited_sha256": "aba4450f753f974b60262bea082a5b5b00e8e32e625eaf1d5b62ce10358de5f9",
+      "reviewed_raw_sha256": "aba4450f753f974b60262bea082a5b5b00e8e32e625eaf1d5b62ce10358de5f9"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-fixed-laplace-transcription-neumann.md": {
+      "deposited_sha256": "7b728a885fd9d955c3e5d2259e0834600a5e6fb336cac918bac5c73b7fa084fc",
+      "reviewed_raw_sha256": "7b728a885fd9d955c3e5d2259e0834600a5e6fb336cac918bac5c73b7fa084fc"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-neumann.md": {
+      "deposited_sha256": "d3971d479accc83fbc1131d26cdbdea10c752cf9079bf994658e8b34de36a5bf",
+      "reviewed_raw_sha256": "d3971d479accc83fbc1131d26cdbdea10c752cf9079bf994658e8b34de36a5bf"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-gibbs.md": {
+      "deposited_sha256": "d2f517442a38fe039682a204a41a07c9a4c8494d90d9e95f4e83a6b5498f1d5c",
+      "reviewed_raw_sha256": "d2f517442a38fe039682a204a41a07c9a4c8494d90d9e95f4e83a6b5498f1d5c"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-commutator-gauge-corridor-deck.md": {
+      "deposited_sha256": "1ff9e75a245c759e81fbaed4f56aefee7f411c6ff652f479f925f1bbea97d894",
+      "reviewed_raw_sha256": "1ff9e75a245c759e81fbaed4f56aefee7f411c6ff652f479f925f1bbea97d894"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-gauge-simple-equivalence-exterior.md": {
+      "deposited_sha256": "b4db0b6d65956227a8a605fc64a41ae5ad42010b03624afbe668abc851e8df1d",
+      "reviewed_raw_sha256": "b4db0b6d65956227a8a605fc64a41ae5ad42010b03624afbe668abc851e8df1d"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-heisenberg-harmonic-relative-trace-neumann.md": {
+      "deposited_sha256": "518955dde6ceb00c5ecb1b2df011501ec8a3bb109dd14edda2376e14f0062ddf",
+      "reviewed_raw_sha256": "518955dde6ceb00c5ecb1b2df011501ec8a3bb109dd14edda2376e14f0062ddf"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-shallow-dense.md": {
+      "deposited_sha256": "01fa9d05bb88e7145c07df432ef710514433f6a80dda2e0a44667fc2d19b1666",
+      "reviewed_raw_sha256": "01fa9d05bb88e7145c07df432ef710514433f6a80dda2e0a44667fc2d19b1666"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-harmonic-relative-trace-moderate-deviations-deck.md": {
+      "deposited_sha256": "34ec84bc1a90a3e652fcff3408a82af7f51da08f97a8e1b67e53bec1f75c8fe5",
+      "reviewed_raw_sha256": "34ec84bc1a90a3e652fcff3408a82af7f51da08f97a8e1b67e53bec1f75c8fe5"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-harmonic-shallow-entry-neumann.md": {
+      "deposited_sha256": "dc760b460f6204ecd26e342711cdf05be455cd33a1d621c7fb27886579187bc5",
+      "reviewed_raw_sha256": "dc760b460f6204ecd26e342711cdf05be455cd33a1d621c7fb27886579187bc5"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/audit-native-harmonic-shallow-entry-gibbs.md": {
+      "deposited_sha256": "d5d8bf2de6032be346ba63e13ca300cb03ed872898b209ec448b80105482f04c",
+      "reviewed_raw_sha256": "d5d8bf2de6032be346ba63e13ca300cb03ed872898b209ec448b80105482f04c"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/weighted-scalar-parity-relative-gap-phase.original.md": {
+      "deposited_sha256": "871e6a8dc4b6347af1edbf648e7dac9180b79038f1e8cd4e2416ccbb0af07f86",
+      "reviewed_raw_sha256": "871e6a8dc4b6347af1edbf648e7dac9180b79038f1e8cd4e2416ccbb0af07f86"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/weighted-scalar-parity-relative-gap-phase-revision.diff": {
+      "deposited_sha256": "6e32f20f1db745c9b5a17e5244af9cc8654d918a0c30935b4445ae6fe09c5980",
+      "reviewed_raw_sha256": "6e32f20f1db745c9b5a17e5244af9cc8654d918a0c30935b4445ae6fe09c5980"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/fixed-laplace-generic-rate-obstruction.original.md": {
+      "deposited_sha256": "99c2d547c3cfb6a823e272e5cdbe73966fd21780e69e5f538e0ec62a0cc18b11",
+      "reviewed_raw_sha256": "99c2d547c3cfb6a823e272e5cdbe73966fd21780e69e5f538e0ec62a0cc18b11"
+    },
+    "evidence/research/neumann_harmonic_signed_followup_20261227/fixed-laplace-generic-rate-obstruction-revision.diff": {
+      "deposited_sha256": "af035bcb0289a3ae97331ddb8e8bdc8c05f40efd037507e5e1e7a62acb192829",
+      "reviewed_raw_sha256": "af035bcb0289a3ae97331ddb8e8bdc8c05f40efd037507e5e1e7a62acb192829"
+    }
+  },
+  "lean_finite_kernels": {
+    "formalization/Bgs/HeisenbergCollectiveCommutatorFinite.lean": {
+      "deposited_sha256": "b4fa99a3524e8a5fb55878c9a9a57c67c06bd3f5217261170f127f3927761478",
+      "reviewed_raw_sha256": "b4fa99a3524e8a5fb55878c9a9a57c67c06bd3f5217261170f127f3927761478"
+    },
+    "formalization/Bgs/HeisenbergHarmonicKineticFinite.lean": {
+      "deposited_sha256": "8ddd556f3ce65f11a904dfccfc31da2b28515a88a3f5c08c0a0d3894683fc404",
+      "reviewed_raw_sha256": "8ddd556f3ce65f11a904dfccfc31da2b28515a88a3f5c08c0a0d3894683fc404"
+    },
+    "formalization/Bgs/FirstClockHalfCharacterFinite.lean": {
+      "deposited_sha256": "3c64d6abebc8b2e799960df87798482ae6682c095c141e4aa80fe3f8b66d71f3",
+      "reviewed_raw_sha256": "3c64d6abebc8b2e799960df87798482ae6682c095c141e4aa80fe3f8b66d71f3"
+    },
+    "formalization/Bgs/SignedGapPoissonFinite.lean": {
+      "deposited_sha256": "845149b19fbd6c795baa43053e3d0f74ade76fbc89e8fe349bf8c8911d99d533",
+      "reviewed_raw_sha256": "845149b19fbd6c795baa43053e3d0f74ade76fbc89e8fe349bf8c8911d99d533"
+    },
+    "formalization/Bgs/FixedLaplaceCoherentMarksFinite.lean": {
+      "deposited_sha256": "74895c469a510df967391167c83c6f3833426b806b3fdf43073ea4152615a357",
+      "reviewed_raw_sha256": "74895c469a510df967391167c83c6f3833426b806b3fdf43073ea4152615a357"
+    },
+    "formalization/Bgs/HarmonicGaugeFinite.lean": {
+      "deposited_sha256": "7dc7352e97c0af2c758e1798372e41c7bd47fbaf0a05aab9c6b27e366ce4190d",
+      "reviewed_raw_sha256": "7dc7352e97c0af2c758e1798372e41c7bd47fbaf0a05aab9c6b27e366ce4190d"
+    },
+    "formalization/Bgs/HeisenbergRelativeTraceFinite.lean": {
+      "deposited_sha256": "76e5c6bf328094a29e2b435d16a867603796ac840dd1afa2bcdcf8cd934284be",
+      "reviewed_raw_sha256": "76e5c6bf328094a29e2b435d16a867603796ac840dd1afa2bcdcf8cd934284be"
+    },
+    "formalization/Bgs/GaugeTraceOneSixthFinite.lean": {
+      "deposited_sha256": "aa8d05fd7adfaa9bc97dcb39925e8a999a6ee881e8cadbe21e5f2d3c17093398",
+      "reviewed_raw_sha256": "aa8d05fd7adfaa9bc97dcb39925e8a999a6ee881e8cadbe21e5f2d3c17093398"
+    },
+    "formalization/Bgs/HarmonicShallowEntryFinite.lean": {
+      "deposited_sha256": "a46336d8bc507f92df0deb30ed9f87a2a4a9336561149c070d667402380e0c11",
+      "reviewed_raw_sha256": "a46336d8bc507f92df0deb30ed9f87a2a4a9336561149c070d667402380e0c11"
+    }
+  },
+  "verifiers": {
+    "computations/verification/verify_neumann_heisenberg_collective_commutator.py": {
+      "deposited_sha256": "17ce8ae037b9ddc090de2caa740292d6cd65d28f521a93c2716dcab602e2a536",
+      "reviewed_raw_sha256": "53e13089d11efd84d7bfc903476c2a5ad6d70321a8d13d67e1609eee2b55874e"
+    },
+    "computations/verification/verify_neumann_heisenberg_collective_commutator_independent.py": {
+      "deposited_sha256": "707caa40ae8130a36b390af822c086bc0010dc2e912822ae9617f857a8e5d21f",
+      "reviewed_raw_sha256": "e2eac072b14084dd6feaf8f453ed2b13583f4c2f3476e70a64267cf6f58751cc"
+    },
+    "computations/verification/verify_neumann_heisenberg_harmonic_kinetic.py": {
+      "deposited_sha256": "ccc436974d14dda1306e4c5ea8ba7684a8f7ac33a71e921ea86f8578e36dab7e",
+      "reviewed_raw_sha256": "6023d606f028e596c6951116cb94c93cc6ba52ff4275521058d6e2aa1a0a429e"
+    },
+    "computations/verification/verify_neumann_first_clock_half_character.py": {
+      "deposited_sha256": "d84143870d32563e00b28030f3b22e67789db837f4fbfcb5b6f4a4087e326d52",
+      "reviewed_raw_sha256": "cb7f7b3172a6da4883e0c7c6c0d2c1d8ac0f6a2ec3ae7d874a86b57dcddb3815"
+    },
+    "computations/verification/verify_neumann_signed_gap_poisson_localization.py": {
+      "deposited_sha256": "211e0c0b9553ce12231fe07170bb38e94281ba57da66d7179759d3160e312643",
+      "reviewed_raw_sha256": "d934b6c796c8d7a61d4fe21b76486ba54fe62af1b742fce94c1e23f472a6a101"
+    },
+    "computations/verification/verify_neumann_weighted_relative_gap_phase.py": {
+      "deposited_sha256": "4c21e3ee6ee8a3162c7ef2ae0b6ba45b249a890f0df04070dab068f759d66f82",
+      "reviewed_raw_sha256": "c916b9f0d304b94e344a3eca03e6168102eb6edfd7c20b72e82106d2552737c0"
+    },
+    "computations/verification/verify_neumann_fixed_laplace_rate_obstruction.py": {
+      "deposited_sha256": "45b4c073881ecaa83bbad5eba68fb177031f1cfb917ff0d73fdb695217bac18c",
+      "reviewed_raw_sha256": "0e29356fb386f22af8f08e97fccf6dc0d5b6dc1cd5a48dd756b0bf9163475620"
+    },
+    "computations/verification/verify_neumann_fixed_laplace_smooth_independent.py": {
+      "deposited_sha256": "b088be8401397a32bbb15799c14b2d1efe8ab09bc2670b9311fdb1f308324ef0",
+      "reviewed_raw_sha256": "bc8ccffdec770ee421a2e035a6602b773b9d03805e8762ab7144727d83924ff6"
+    },
+    "computations/verification/verify_neumann_heisenberg_harmonic_gauge.py": {
+      "deposited_sha256": "da736ab063d82e8100b059aabbd844d68619f7caaf4f9ae0744c81c63d412464",
+      "reviewed_raw_sha256": "7730faec3fb490a5e1379a16d508df62331fb3095f7f02abc62efcfa844ef8c7"
+    },
+    "computations/verification/verify_neumann_heisenberg_relative_trace.py": {
+      "deposited_sha256": "447b3e5c74c973210aaa4d666ad83bd6b513c947dbff7666da049f7c5a18f344",
+      "reviewed_raw_sha256": "b65f4fa5b517aa2e1a5bbcf7a1c575f22a86f2141905ebec66a5696e5ffc8517"
+    },
+    "computations/verification/verify_neumann_native_shallow_entry_genus.py": {
+      "deposited_sha256": "d0b798d33f048b3201b270e40c571649afdf6668cab11a571e5a4c3546b94525",
+      "reviewed_raw_sha256": "ef559757eacefd064cecff0fdd570273685c4520b4b0bb98d1b1e5a8ff7d9328"
+    }
+  },
+  "local_gates": {
+    "python3 computations/verification/scientific_registry_audit.py": "0",
+    "python3 computations/verification/bibliographic_metadata_audit.py --self-test": "0",
+    "python3 computations/maintenance/render_bibliography.py --check": "0",
+    "python3 computations/maintenance/render_claim_registry.py --check": "0",
+    "python3 computations/maintenance/render_errata.py --check": "0",
+    "python3 computations/maintenance/render_research_views.py --check": "0",
+    "python3 computations/maintenance/render_status.py --check": "0",
+    "python3 computations/maintenance/render_results.py --check": "0",
+    "python3 computations/maintenance/render_appendix_a.py --check": "0",
+    "python3 computations/maintenance/render_manuscript_scope.py --check": "0",
+    "python3 computations/maintenance/frozen_packets.py --check": "0",
+    "python3 computations/verification/repository_audit.py": "0",
+    "python3 computations/verification/text_control_audit.py": "0",
+    "python3 computations/verification/wave2_integration_audit.py": "0",
+    "python3 computations/verification/wave3_integration_audit.py": "0",
+    "python3 -m unittest discover -s computations/maintenance/tests -p test_external_epoch_preservation.py -v": "0",
+    "python3 -m unittest discover -s computations/maintenance/tests -p test_registry_nodes.py -v": "0",
+    "python3 -m unittest discover -s computations/maintenance/tests -p test_legacy_audit_snapshots.py -v": "0",
+    "python3 -m unittest discover -s computations/maintenance/tests -p test_manuscript_scope_date.py -v": "0",
+    "python3 computations/maintenance/audit_manuscript_references.py --check --strict-labels": "0",
+    "python3 computations/maintenance/sync_return_sections.py --check": "0",
+    "python3 computations/maintenance/sync_finite_orbit_section.py --check": "0",
+    "python3 computations/maintenance/sync_fixed_map_section.py --check": "0",
+    "python3 computations/verification/legacy_lean_link_coverage.py": "0",
+    "python3 computations/verification/verify_neumann_first_clock_half_character.py": "0",
+    "python3 computations/verification/verify_neumann_fixed_laplace_rate_obstruction.py": "0",
+    "python3 computations/verification/verify_neumann_fixed_laplace_smooth_independent.py": "0",
+    "python3 computations/verification/verify_neumann_heisenberg_collective_commutator.py": "0",
+    "python3 computations/verification/verify_neumann_heisenberg_collective_commutator_independent.py": "0",
+    "python3 computations/verification/verify_neumann_heisenberg_harmonic_gauge.py": "0",
+    "python3 computations/verification/verify_neumann_heisenberg_harmonic_kinetic.py": "0",
+    "python3 computations/verification/verify_neumann_heisenberg_relative_trace.py": "0",
+    "python3 computations/verification/verify_neumann_native_shallow_entry_genus.py": "0",
+    "python3 computations/verification/verify_neumann_signed_gap_poisson_localization.py": "0",
+    "python3 computations/verification/verify_neumann_weighted_relative_gap_phase.py": "0",
+    "/workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/FirstClockHalfCharacterFinite.lean": "0",
+    "/workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/FixedLaplaceCoherentMarksFinite.lean": "0",
+    "/workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/GaugeTraceOneSixthFinite.lean": "0",
+    "/workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/HarmonicGaugeFinite.lean": "0",
+    "/workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/HarmonicShallowEntryFinite.lean": "0",
+    "/workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/HeisenbergCollectiveCommutatorFinite.lean": "0",
+    "/workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/HeisenbergHarmonicKineticFinite.lean": "0",
+    "/workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/HeisenbergRelativeTraceFinite.lean": "0",
+    "/workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/SignedGapPoissonFinite.lean": "0"
+  },
+  "gate_log_sha256": "a047298b19bdb67721d714d7937e8a2ece71fbd616e83cc06f7a2b96b23d1272"
+}
