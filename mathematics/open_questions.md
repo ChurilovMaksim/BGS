@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open actual pin:** compatible scalar angular laws and logarithmic monitor singular ranks, even sharp at centered sub-Ehrenfest clocks, together with conditional Gibbs regularity do not furnish the broad two-copy polylog monitored half-gap or evaluate native microscopic law/canonical energy. No transfer from conditional to pinned scalar.
+
+
 **Still open actual pin:** finite exact charge/sublattice and near-mode constraints, qualitative quantum nonpair realizations, and logarithmic Schmidt delocalization do not furnish the broad two-copy polylog monitored half-gap or evaluate native microscopic law/canonical energy. No transfer from conditional to pinned scalar.
 
 

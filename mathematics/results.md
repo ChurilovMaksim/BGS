@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1815](fixed-map/native-compatible-exact-scalar-deck-symmetry-revised.md) Exact scalar-compatible deck covariance, actual generic-clock trace-phase equidistribution, angular twirl and charged representation HS comparison at fixed physical strength; [TRACE-1816](fixed-map/native-nonpair-leaf-line-porosity-obstruction.md) Actual nonpair equal-holonomy relation fails local stable and unstable line porosity, including specified paired-shift quotients; [TRACE-1817](fixed-map/native-logarithmic-nonpair-packet-filter-high-rank-quasimodes-final.md) Actual logarithmic nonpair broad quasimodes and high-dimensional near-lossless singular sector with polynomial winding and Schmidt spread; [TRACE-1818](fixed-map/native-haar-sum-graph-near-cubic-monitor-singular-rank.md) Actual near-cubic and exact cubic logarithmic complementary monitored singular-rank bounds from invariant SUM-graph packet covariance; [TRACE-1819](fixed-map/native-gibbs-homoclinic-conditional-frostman.md) Uniform two-sided near-volume conditional ball bounds via homoclinic Gibbs translations and untrimmed native near-cubic coherent covariance; [TRACE-1820](fixed-map/native-hard-monitor-logarithmic-pressure-rank-law.md) Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks; [TRACE-1821](fixed-map/gibbs-integral-affine-factor-conditional-regularity-revised.md) Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances. All within stated scopes.
+
+
 [TRACE-1809](fixed-map/native-dyadic-sublattice-spectator-clock-intersection.md) Actual dyadic torsion-cycle phase gaps, spectator uniformity and sharper independent subset-clock intersection pairing; [TRACE-1810](fixed-map/native-pair-clock-window-commutator-cost.md) Exact finite-log sine-window independent pair-clock coherence cost and leading classical nonpair obstruction; [TRACE-1811](fixed-map/native-projective-anchor-and-product-tensor-gap.md) Actual phase-uniform projective one-copy anchor gap and product-tensor exclusion; [TRACE-1812](fixed-map/native-quantum-nonpair-joining-near-charge-realization.md) Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law; [TRACE-1813](fixed-map/native-bounded-schmidt-collective-joint-gap.md) Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stabilization; [TRACE-1814](fixed-map/native-quantitative-schmidt-delocalization-inverse-power.md) Actual inverse-power near-mode operator-Schmidt delocalization with explicit growing-rank stability. All within stated scopes.
 
 
@@ -1107,7 +1110,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1732 registered claims: 1659 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1739 registered claims: 1666 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1274,7 +1277,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1622 claims)
+### TRACE family (1629 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2900,5 +2903,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1812` | **PROVED** | Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law |
 | `BGS-TRACE-1813` | **PROVED** | Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stabilization |
 | `BGS-TRACE-1814` | **PROVED** | Actual inverse-power near-mode operator-Schmidt delocalization with explicit growing-rank stability |
+| `BGS-TRACE-1815` | **PROVED** | Exact scalar-compatible deck covariance, actual generic-clock trace-phase equidistribution, angular twirl and charged representation HS comparison at fixed physical strength |
+| `BGS-TRACE-1816` | **PROVED** | Actual nonpair equal-holonomy relation fails local stable and unstable line porosity, including specified paired-shift quotients |
+| `BGS-TRACE-1817` | **PROVED** | Actual logarithmic nonpair broad quasimodes and high-dimensional near-lossless singular sector with polynomial winding and Schmidt spread |
+| `BGS-TRACE-1818` | **PROVED** | Actual near-cubic and exact cubic logarithmic complementary monitored singular-rank bounds from invariant SUM-graph packet covariance |
+| `BGS-TRACE-1819` | **PROVED** | Uniform two-sided near-volume conditional ball bounds via homoclinic Gibbs translations and untrimmed native near-cubic coherent covariance |
+| `BGS-TRACE-1820` | **PROVED** | Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks |
+| `BGS-TRACE-1821` | **PROVED** | Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

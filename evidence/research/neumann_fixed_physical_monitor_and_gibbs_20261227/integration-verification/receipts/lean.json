@@ -1,0 +1,159 @@
+{
+  "checked_commit": "db6a991c06709598f7c160caa5f00da86f935da0",
+  "checked_tree": "e99b906d7fada1cc960c02d911fe60f3acda1a7e",
+  "engine": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Compiles the eleven exact canonical Std-only modules independently, ensures #print axioms for every declared theorem and no sorryAx; not a full Lake project build.",
+  "modules": [
+    {
+      "module": "GibbsIntegralAffineFactorFinite",
+      "canonical_sha256": "ddaee7f6394157165ee08e4f15c43366f829b576489226ec8bf75648a2e91364",
+      "theorems": [
+        "quadraticNorm",
+        "affineKernelTwoComponents",
+        "restrictedRowsThree",
+        "rankTwoProjection",
+        "disconnectedSix",
+        "verticalPreservesSix",
+        "finiteNormNonzero",
+        "actualOscMargin"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "5b37df6ceba0038ebe09d8b9975acda5e27374a816bf302418667a4b96d0c5e8",
+      "checked": true
+    },
+    {
+      "module": "NativeChargedCosetFinite",
+      "canonical_sha256": "6936f5012ff0f704339e349d2c0ef1d62e157e84682cfd75f9ff1a4889ad4bd1",
+      "theorems": [
+        "cosetExponent",
+        "cosetSquaredExponent",
+        "mod27Charge3",
+        "mod27Charge9"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "718b6248e68caab62599e66be4610a2acd71e29a33f975001ce88ca30f90e1cf",
+      "checked": true
+    },
+    {
+      "module": "NativeHardMonitorPressureRankFinite",
+      "canonical_sha256": "f53362febc78baa488f142d8bb87a2dc83220504598ad268c2c7c5b81562b8d8",
+      "theorems": [
+        "noWrapFinite",
+        "finiteLoss",
+        "rankCeiling"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "f7b31ea60e7c2e88161c4150de024be349e8d0e6d24a110c3443e765afd758a5",
+      "checked": true
+    },
+    {
+      "module": "NativeHomoclinicConditionalFinite",
+      "canonical_sha256": "f3d03379f78aa57a28fead0a4f3781f33ea1a738d98b79ba1aa4e490b5214354",
+      "theorems": [
+        "quadraticNorm",
+        "signedVertical",
+        "finiteNormNonzero"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "d0bee1c388b47c1478b3f801a45e32a455c7065385b84758548b4fef9f14d775",
+      "checked": true
+    },
+    {
+      "module": "NativeHomoclinicNetFinite",
+      "canonical_sha256": "83401f823b0f7d0c9b5f6bee2d6fb2f872a3764259d22a93b9bde7d522ae754e",
+      "theorems": [
+        "adjugateVector",
+        "finiteDiscriminantNonSquare"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "843070d454a0df930e2b606dd25f9a935564d4b655a5adec11cecd4551e86a13",
+      "checked": true
+    },
+    {
+      "module": "NativeLogarithmicNonpairPacketFilterFinite",
+      "canonical_sha256": "d17c19917bbf554f2fce7ee2b3eab44e2c530ef1771a9bea3a7f2f072faf7eca",
+      "theorems": [
+        "derivativePowerMargins",
+        "returnExponentMargin",
+        "noncommonDateWitness",
+        "wordDateCorridor",
+        "scalarCauchyTwoIdentity",
+        "telescopeScalar",
+        "positiveProjectorDimension",
+        "unionWindingExponent",
+        "combinedFormExponent"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "7ed1fec4c0066a3a1ae9b543ee0e67f35222c20250ddc7d593b23d5a15f823f4",
+      "checked": true
+    },
+    {
+      "module": "NativeLogarithmicPacketFilterCompanionsFinite",
+      "canonical_sha256": "011c165f8ee524405e875bf3357b312edae06bf9592ab3ba5c6a38c6575dd37b",
+      "theorems": [
+        "affineCharacter",
+        "bilateralWindow",
+        "expandedFactorWindow",
+        "badDateNameCount",
+        "nearCubicMargin",
+        "bilateralRadiusMargin",
+        "entropySlackMargin"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "586be9c76b40d6b02700b80b027895eefedd90976a45ba7ddf30eda1c704ee4f",
+      "checked": true
+    },
+    {
+      "module": "NativeNonpairLeafPorosityFinite",
+      "canonical_sha256": "d3bebc1928dde879e301cafdb03ebe5437d13b3a3320c419e7f725ece8e748dd",
+      "theorems": [
+        "sameSignMove",
+        "monotoneIncrement",
+        "pairedQuotient",
+        "finiteSlopeGuard"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "ec746ebb0f5bffd7c5488e9c03b6739ad7843a0c05f8dbcade17ec36e16cefa1",
+      "checked": true
+    },
+    {
+      "module": "NativeScalarDeckSymmetryFinite",
+      "canonical_sha256": "059367918d343e19ec74f85c5a5804d31ed188f1ed3afd0891bfd3b7ff8db5f7",
+      "theorems": [
+        "endpointPhase",
+        "oneEvenAliasFinite"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "359be12a1ff02a22101cb86a61e35abebd06bf557b4946aa7d0c069e66e7bb37",
+      "checked": true
+    },
+    {
+      "module": "NativeSumGraphMonitorRankFinite",
+      "canonical_sha256": "cc48143f6de5bda42d48591ce4bf2d221e874fb6b5bb611ec91a689f2b2a126e",
+      "theorems": [
+        "sumGraphFinite",
+        "freeFrameDiagonal",
+        "rankCeilingFinite"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "f5e2f6b1f4cbb7b3fab40e30cc48ec37446640f345b1e1dbfcda6518ba890cd7",
+      "checked": true
+    },
+    {
+      "module": "NativeSupercriticalMonitorLowerFinite",
+      "canonical_sha256": "6445169feac5259ff4e37845d0413bd46c307c823ca38a45d453fb1ace333265",
+      "theorems": [
+        "exact_margin",
+        "conditioning_forward_prefix",
+        "conditioning_inverse_prefix",
+        "half_retained",
+        "positive_rank_budget"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "eed6adce19e70af93ebfad4034e7eed2c8bfa3d027423858b662ace9dcbb6566",
+      "checked": true
+    }
+  ],
+  "passed_modules": 11,
+  "total_theorems": 50
+}
