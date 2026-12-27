@@ -1,0 +1,81 @@
+From acadb0cb13fadce93c93d5fbd8de36a29332583c Mon Sep 17 00:00:00 2001
+From: BGS independent review <review@example.invalid>
+Date: Sun, 27 Dec 2026 21:24:11 +0100
+Subject: [PATCH] Scope verifier inventory to synthetic fixtures and test
+ required-check deletion
+
+---
+ .../tests/test_dependent_replay.py            |  5 ++-
+ .../tests/test_workspace_sources.py           | 32 +++++++++++++++++--
+ 2 files changed, 34 insertions(+), 3 deletions(-)
+
+diff --git a/computations/maintenance/tests/test_dependent_replay.py b/computations/maintenance/tests/test_dependent_replay.py
+index 6cd2b4f2c..180d7b200 100644
+--- a/computations/maintenance/tests/test_dependent_replay.py
++++ b/computations/maintenance/tests/test_dependent_replay.py
+@@ -63,7 +63,10 @@ class ReplayTest(unittest.TestCase):
+             (root/'requirements.txt').write_text('');(root/'CMakeLists.txt').write_text('')
+             manifest=build/'manifest.json';manifest.write_text(json.dumps({'schema':sources.SCHEMA,'upstream_commit':None,'files':sources.inventory(root)}))
+             argv=['runner','--build',str(build),'--logs',str(logs),'--output',str(build/'result.json'),'--archive-manifest',str(manifest)]
+-            with patch.object(runner,'ROOT',root),patch.object(sys,'argv',argv),patch.object(runner,'validate_versions',return_value=[]),contextlib.redirect_stdout(io.StringIO()):
++            # This miniature fixture has only the dependency producers it tests.
++            with patch.object(runner,'ROOT',root),patch.object(sys,'argv',argv), \
++                 patch.object(runner,'HILBERT_STANDALONE_CHECKS',frozenset()), \
++                 patch.object(runner,'validate_versions',return_value=[]),contextlib.redirect_stdout(io.StringIO()):
+                 with self.assertRaisesRegex(SystemExit,'Verification failed'):runner.main()
+             result=json.loads((build/'result.json').read_text())
+             rows={row['name']:row for row in result['checks']}
+diff --git a/computations/maintenance/tests/test_workspace_sources.py b/computations/maintenance/tests/test_workspace_sources.py
+index 35bfbdc31..36e6893c5 100644
+--- a/computations/maintenance/tests/test_workspace_sources.py
++++ b/computations/maintenance/tests/test_workspace_sources.py
+@@ -106,16 +106,44 @@ class SourcesTest(unittest.TestCase):
+         (self.root / 'requirements.txt').write_text('numpy==1.2.3\n')
+         (self.root / 'CMakeLists.txt').write_text('# fixture\n')
+ 
+-    def run_fixture(self, *extra):
++    def run_fixture(self, *extra, standalone_checks=frozenset(), stderr=None):
+         args = ['verify_workspace.py', '--build', str(self.root/'build'),
+                 '--logs', str(self.root/'build/logs'), '--output', str(self.root/'build/result.json'),
+                 '--only', 'fixture', *extra]
++        # The synthetic miniature source tree does not contain real Hilbert checks.
++        # Only this scoped test call substitutes its expected standalone inventory.
+         with patch.object(runner, 'ROOT', self.root), patch.object(sys, 'argv', args), \
++             patch.object(runner, 'HILBERT_STANDALONE_CHECKS', standalone_checks), \
+              patch.object(runner, 'package_versions', return_value={'numpy':'1.2.3'}), \
+-             contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
++             contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(stderr if stderr is not None else io.StringIO()):
+             runner.main()
+         return json.loads((self.root/'build/result.json').read_text())
+ 
++    def test_missing_explicit_hilbert_standalone_verifier_is_rejected(self):
++        # Exercise the production inventory guard with the actual expected names.
++        # Regenerate the fixture manifest after deletion so provenance validation
++        # succeeds and the failure comes specifically from the inventory guard.
++        self.prepare_runner()
++        expected = runner.HILBERT_STANDALONE_CHECKS
++        self.assertTrue(expected)
++        verification_dir = self.root/'computations/verification'
++        for name in expected:
++            (verification_dir/(name+'.py')).write_text('pass\n')
++        path = self.manifest()
++        self.assertEqual(self.run_fixture('--archive-manifest', str(path),
++                                          standalone_checks=expected)['passed'], 1)
++        missing = sorted(expected)[0]
++        (verification_dir/(missing+'.py')).unlink()
++        path = self.manifest()
++        stderr = io.StringIO()
++        with self.assertRaises(SystemExit) as exc:
++            self.run_fixture('--archive-manifest', str(path),
++                             standalone_checks=expected, stderr=stderr)
++        self.assertEqual(exc.exception.code, 2)
++        self.assertIn('Missing explicit Hilbert standalone verifiers: '+missing,
++                      stderr.getvalue())
++        self.assertEqual(runner.HILBERT_STANDALONE_CHECKS, expected)
++
+     def test_archive_runner_success_missing_manifest_and_during_run_mutation(self):
+         self.prepare_runner()
+         with self.assertRaises(SystemExit): self.run_fixture()
+-- 
+2.56.1
+
