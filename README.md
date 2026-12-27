@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1894 registered claims; latest TRACE: BGS-TRACE-1979.**
-Proved at stated scope: 1823; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**1898 registered claims; latest TRACE: BGS-TRACE-1983.**
+Proved at stated scope: 1827; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1983](mathematics/fixed-map/native_broad_difference_plateau_wiener_cost_barrier.md) | Exact broad difference plateau Wiener norm barrier including nonfactorized calendar tensor dual witness | proved |
+| [BGS-TRACE-1982](mathematics/fixed-map/native_stable_polynomial_subgroup_spectator_and_coset_gauge_phase_conditioning.md) | Stable polynomial-index and subsquare-root spectator decoupling with exact compatible gauge phase conditioning | proved |
+| [BGS-TRACE-1981](mathematics/fixed-map/native_subsquare_root_arithmetic_subgroup_endpoint_corollary.md) | Actual arithmetic subgroup affine design up to arbitrary subsquare-root envelope and conditioned gauge bridge | proved |
+| [BGS-TRACE-1980](mathematics/fixed-map/sharp_local_factorial_moment_transport_hierarchy.md) | Sharp deterministic L^s spectral transport hierarchy of common-origin microscopic factorial moments | proved |
 | [BGS-TRACE-1979](mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md) | Actual polynomial-index arithmetic subgroup affine monitor design in prescribed digit cosets | proved |
 | [BGS-TRACE-1978](mathematics/fixed-map/native_quantitative_logarithmic_generator_phase_weak_transfer.md) | Explicit logarithmic generator-phase weak transfer from native energy diagonal arc escape | proved |
 | [BGS-TRACE-1977](mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md) | Sharp cubic microscopic crowding moment criterion for canonical stability under RMS eigenphase transport | proved |
@@ -140,10 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1970](mathematics/fixed-map/native_eigenvector_intensity_overlap_positive_abel_bridge.md) | Exact native eigenvector intensity Gram positive Abel bridge and robust rare-cluster obstruction | proved |
 | [BGS-TRACE-1969](mathematics/fixed-map/native_uniform_complete_displacement_affinity_entropy_and_phase_exceptional_support.md) | Actual uniform complete-displacement affinity entropy floor and exceptional phase support | proved |
 | [BGS-TRACE-1968](mathematics/fixed-map/native_mixed_actual_bare_affine_gap_and_closed_gauge_complex_gaussian.md) | Actual mixed native-bare affine strict gap and full complex Gaussian closed gauge bridge | proved |
-| [BGS-TRACE-1967](mathematics/fixed-map/native_closed_weyl_gauge_translated_kick_bridge.md) | Actual closed one-axis Weyl gauge translated-kick bridge and radial Gaussian law | proved |
-| [BGS-TRACE-1966](mathematics/fixed-map/native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md) | Native signed incidence atom overlap and staggered collective monitor gap | proved |
-| [BGS-TRACE-1965](mathematics/fixed-map/native_asynchronous_subset_monitor_window_gap.md) | Native asynchronous overlapping subset monitor windows and fuzzy signed calendar gap | proved |
-| [BGS-TRACE-1964](mathematics/fixed-map/native_uniform_mixed_sign_affine_collective_calendar_gap.md) | Uniform native mixed-sign collective affine logarithmic gap | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
