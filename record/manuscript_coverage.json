@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "c6d6a0148ae3907699c6824cb80ac6ba17cdeee5e63e30d43b8aec8664473dfd",
+  "registry_sha256": "47da8ba9be8633ba01bb314994f4a509f6d1198fbb295d1e2fa848854d298eb5",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1902,
-    "claim_sources": 1661,
-    "claims_with_prose_locator": 1758,
+    "claims": 1907,
+    "claim_sources": 1666,
+    "claims_with_prose_locator": 1763,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1897,
+    "claims_with_either_locator": 1902,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2275,
-    "topic_paths_without_direct_registered_claim": 625
+    "maintained_topic_paths": 2281,
+    "topic_paths_without_direct_registered_claim": 626
   },
   "claims": [
     {
@@ -81030,7 +81030,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 110188
+          "line": 110190
         }
       ],
       "primary_source_locators": [],
@@ -81073,7 +81073,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 110254
+          "line": 110256
         }
       ],
       "primary_source_locators": [],
@@ -81115,7 +81115,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 110320
+          "line": 110322
         }
       ],
       "primary_source_locators": [],
@@ -81144,6 +81144,226 @@
         "formalization/Bgs/NativeIndependentGeneratorPhaseAllOrderLogTransportFinite.lean"
       ],
       "registered_boundary": "Actual literal independent bounded generator phases b/N for b=o(sqrt logN), all fixed unfolded L^{2r} displacement moments vanish by native TRACE1380 short-return Gram row bound, Schatten variance and self-contained matrix moment inequality, moving commutant pinching and eigenbranch Minkowski. Annealed random-source transport for compact local factorial order k under additional uniform source p>k count moment, conditional global canonical via p>2 and summable kernel. Does not establish native occupancy or ensemble universality.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1988",
+      "state": "proved",
+      "title": "Actual all-fixed-polynomial arithmetic subgroup unbalanced gap from iterated exact quantum echo",
+      "source": "mathematics/fixed-map/native_polynomial_spacing_unbalanced_affine_gap_iterated_quantum_echo.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110389
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1979",
+        "BGS-TRACE-1981",
+        "BGS-TRACE-1982",
+        "BGS-TRACE-1986"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twentyfirst_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/iterative-lean-replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/iterative-replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/independent_polynomial_spacing_iterated_echo_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_polynomial_spacing_iterated_echo.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PolynomialSpacingIteratedEchoFinite.lean"
+      ],
+      "registered_boundary": "Actual arithmetic divisor h≤N^β for any fixed β<1: exact integer-label star algebra Sobolev transport, bounded-depth iterated translated-generator differences, calibrated finite commutator word and nonconstant stripe recover actual signed-class charge balance at any fixed order. Uniform strict unbalanced gap with arbitrary scalar-commutator spectator; balanced near-survivor pairing support only here, no full deterministic pin.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1989",
+      "state": "proved",
+      "title": "Actual supercritical stable squeezed pairing subgroup gap and two-thirds echo endpoint",
+      "source": "mathematics/fixed-map/native_supercritical_arithmetic_subgroup_squeezed_pair_gap_and_second_carrier.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110455
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110529
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1975",
+        "BGS-TRACE-1979",
+        "BGS-TRACE-1981",
+        "BGS-TRACE-1982",
+        "BGS-TRACE-1986",
+        "BGS-TRACE-1988"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twentyfirst_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/handoff/supercritical-pair-lean-replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/handoff/supercritical-pair-replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/independent_supercritical_squeezed_pair_gap_audit.md",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/holonomy/audit_native_supercritical_arithmetic_subgroup_squeezed_pair_gap_and_second_carrier.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_supercritical_arithmetic_subgroup_squeezed_pair_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SupercriticalArithmeticSqueezedPairFinite.lean"
+      ],
+      "registered_boundary": "Actual full stable balanced/unbalanced subgroup gap beyond coherent square-root scale: finite-torus CV plane Gaussian frame and exact bump embedding, high second carrier, exact unimodular paired squeezed coherent frame, individual chart drift. Initial h=o(N^(3/5)), adaptive exact iterated echo endpoint h=o(N^(2/3)); uniform arbitrary projective spectator and exact compatible gauge phase-conditioned Gaussian. No arbitrary broad contiguous or fixed pin claim.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1990",
+      "state": "proved",
+      "title": "Actual full balanced and unbalanced affine subgroup gap at every fixed polynomial spacing",
+      "source": "mathematics/fixed-map/native_paired_sine_residual_and_all_polynomial_balanced_subgroup_gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110554
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1940",
+        "BGS-TRACE-1975",
+        "BGS-TRACE-1979",
+        "BGS-TRACE-1981",
+        "BGS-TRACE-1982",
+        "BGS-TRACE-1988",
+        "BGS-TRACE-1989"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twentyfirst_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/paired-sine-lean-replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/paired-sine-replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/independent_paired_sine_residual_all_polynomial_gap_audit.md",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/holonomy/audit_native_paired_sine_residual_and_all_polynomial_balanced_subgroup_gap.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_paired_sine_residual_polynomial_balanced_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PairedSineResidualFinite.lean"
+      ],
+      "registered_boundary": "Actual balanced log² complementary and full unbalanced strict affine gap uniformly for every fixed divisor exponent β<1, with arbitrary scalar-commutator spectators. Exact physical outgoing/incoming transpose sine sign, paired residual leading relative cubic cancellation and scaled Fourier l1 gain, error N^-2σ^-2 integrated M^-2; squeezed coordinate frames enable M=N^α any positive α<min(2/3,1−β). Combines exact iterated charge support, stable low cube, signed log-distance drift and all-compatible-low-digit exact allowed cocycle-conditioned Gaussian. Residual high-word entropy remains exponential, no deterministic single pin or full BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1991",
+      "state": "proved",
+      "title": "General fixed-order cyclotomic structural displacement total seam and exact retained nonvanishing",
+      "source": "mathematics/fixed-map/native_general_cyclotomic_displacement_total_seam_and_exact_nonvanishing.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110623
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-684",
+        "BGS-TRACE-1242",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-1972",
+        "BGS-TRACE-1974",
+        "BGS-TRACE-1985"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_twentyfirst_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/general/general_cyclotomic_total_seam_lean_replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/general/general_cyclotomic_total_seam_replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/holonomy/audit_native_general_cyclotomic_displacement_total_seam_and_exact_nonvanishing.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_general_cyclotomic_displacement_total_seam_and_exact_nonvanishing.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGeneralCyclotomicDisplacementTotalSeamFinite.lean"
+      ],
+      "registered_boundary": "Actual fixed k≥2 cyclotomic subgroup ker P_k(L^h) for m=kh in declared literal margins, exact h-return twist mean, total-sum cut seam broad monitor, center kernel and true permutation centralizer pedestal k. Exact primitive distinct-geometric removal by W17 all-character imprimitive mask and geometric reroot fiber, bare perfect quadratic pairing and radical, integer witness 41^{2min(n,b)}−k+exp-small nonzero for every fixed k incl resonances, actual finite nonzero via qualitative Lindemann-Weierstrass. No sign/quantitative lower or unrestricted broad trace estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1992",
+      "state": "proved",
+      "title": "Actual bare vanishing-coupling all-fixed factorial window and explicit 41-adic cluster process",
+      "source": "mathematics/fixed-map/native_bare_all_fixed_local_factorial_window.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 110688
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1973",
+        "BGS-TRACE-1977",
+        "BGS-TRACE-1980",
+        "BGS-TRACE-1984"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twentyfirst_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/spectral/native_bare_all_fixed_local_factorial_window_lean_replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/spectral/native_bare_all_fixed_local_factorial_window_replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/general/independent_linear_and_native_bare_factorial_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_bare_all_fixed_local_factorial_window.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBareAllFixedLocalFactorialWindowFinite.lean"
+      ],
+      "registered_boundary": "Actual 41-adic bare common-origin limiting cluster process exact Haar 41-adic multiplicity valuation and independent uniform shift, all fixed factorial moments by dominated convergence, explicit void and coincident/separated pair coefficients; actual varying physical coupling with u=N²|t|=N^{o(1)} preserves every fixed local factorial moment (k≥3 also u≤N^η, η<1/k; pair/canonical u=o(N^1/3)). No fixed literal tau or growing-order claim.",
       "closure_condition": null
     }
   ],
@@ -86038,6 +86258,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_bare_all_fixed_local_factorial_window.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1992"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md",
       "topics": [
         "fixed-map"
@@ -87874,6 +88103,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_general_cyclotomic_displacement_total_seam_and_exact_nonvanishing.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1991"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_general_permutation_short_segment_hamiltonian_copy_network_decay.md",
       "topics": [
         "fixed-map"
@@ -89280,6 +89518,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_paired_sine_residual_and_all_polynomial_balanced_subgroup_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1990"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_pell_hard_void_marked_clock_aliases.md",
       "topics": [
         "fixed-map"
@@ -89412,6 +89659,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1276"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_polynomial_spacing_unbalanced_affine_gap_iterated_quantum_echo.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1988"
       ]
     },
     {
@@ -90382,6 +90638,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_stable_arithmetic_subgroup_squeezed_echo_endpoint_two_thirds.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_stable_near_diagonal_detector_frame_unweighted_poisson_reconstruction.md",
       "topics": [
         "fixed-map"
@@ -90577,6 +90840,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_supercritical_arithmetic_subgroup_squeezed_pair_gap_and_second_carrier.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1989"
+      ]
     },
     {
       "source": "mathematics/fixed-map/native_superlinear_holonomy_centrality_and_frame_scale.md",

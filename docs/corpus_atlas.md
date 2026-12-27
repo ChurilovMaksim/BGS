@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2275 maintained proof notes; 10 topic views; 1902 core claim IDs.**
+**2281 maintained proof notes; 10 topic views; 1907 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1831 |
+| proved | 1836 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2073 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2079 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -577,6 +577,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The root-energy and relative-only regimes are sharp under full short-power flatness](../mathematics/fixed-map/native_band_flat_character_sharpness.md) | `BGS-TRACE-441` (proved) |
 | [High-pass spectral winding transport against a positive bandlimited baseline](../mathematics/fixed-map/native_bandlimited_winding_highpass.md) | `BGS-TRACE-1866` (verification-pending) |
 | [Actual bare-action low-mode compression and exponential instability between integer Chern levels](../mathematics/fixed-map/native_bare_action_low_modes_and_fractional_charge_instability.md) | `BGS-TRACE-1894` (proved) |
+| [Actual super-Planck vanishing-coupling arithmetic cluster law and all fixed local factorial moments](../mathematics/fixed-map/native_bare_all_fixed_local_factorial_window.md) | `BGS-TRACE-1992` (proved) |
 | [Bare prime-power sharp noise scale and exact same-tower noise-response obstruction](../mathematics/fixed-map/native_bare_prime_power_noise_threshold_and_same_tower_response_obstruction.md) | `BGS-TRACE-1330` (proved) |
 | [Quantitative native bare-cat canonical stability beyond the Planck phase scale](../mathematics/fixed-map/native_bare_super_planck_canonical_stability.md) | `BGS-TRACE-1973` (proved) |
 | [Compressed analytic observations and a near-extensive primitive insertion library at pressure zero](../mathematics/fixed-map/native_binomial_observation_pressure_zero_near_extensive_primitive_library.md) | `BGS-TRACE-1476` (proved) |
@@ -785,6 +786,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform generator diameter separation and exact all-clock cyclotomic intensity distinction](../mathematics/fixed-map/native_galois_diameter_all_clock_exact_intensity.md) | `BGS-TRACE-1519` (proved) |
 | [Complete microscopic Gaussian Hamiltonian noisy trace and qualitative enhanced mixing](../mathematics/fixed-map/native_gaussian_hamiltonian_noise_complete_trace_microscopic_threshold.md) | `BGS-TRACE-1405` (proved) |
 | [Asymmetric, bounded and variable-aspect actual collective fractal uncertainty exclusion](../mathematics/fixed-map/native_general_asymmetric_two_shore_fup_and_variable_aspect_exclusion.md) | `BGS-TRACE-1433` (proved) |
+| [General fixed-block cyclotomic displacement sector of actual W6: exact cyclic total seam, retained primitive score, and bare nonzero witness on the 41 tower](../mathematics/fixed-map/native_general_cyclotomic_displacement_total_seam_and_exact_nonvanishing.md) | `BGS-TRACE-1991` (proved) |
 | [Arbitrary permutation short-segment certificate cancellation by a Hamiltonian copy network](../mathematics/fixed-map/native_general_permutation_short_segment_hamiltonian_copy_network_decay.md) | `BGS-TRACE-1400` (proved) |
 | [Exact two- and three-occupation additive rigidity of the literal 41-power generator](../mathematics/fixed-map/native_generator_all_41_power_two_occupation_rigidity.md) | `BGS-TRACE-1354` (proved) |
 | [Arbitrary-degree generator relation congruences and discrete branch phase symmetry](../mathematics/fixed-map/native_generator_arbitrary_degree_base_histogram_congruences.md) | `BGS-TRACE-1359` (proved) |
@@ -944,6 +946,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual overlapping-subset collective monitor gap: exact membership atoms and sign-distinct multilinear Hamming balls](../mathematics/fixed-map/native_overlapping_subset_collective_monitor_atom_gap.md) | `BGS-TRACE-1960` (proved) |
 | [Native p-adic porous cross-polarization transfer and quantitative signed deletion](../mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md) | `BGS-TRACE-1246` (proved) |
 | [Paired alphabet gap, even-clock sewing, and a derivative odd-clock decomposition](../mathematics/fixed-map/native_paired_charge_removal_and_odd_derivative.md) | `BGS-TRACE-1036` (proved) |
+| [Paired sine-residual cancellation and full native arithmetic-subgroup design at every fixed polynomial spacing](../mathematics/fixed-map/native_paired_sine_residual_and_all_polynomial_balanced_subgroup_gap.md) | `BGS-TRACE-1990` (proved) |
 | [Native marked clock sparsity and exact hard-void Pell harmonic jumps](../mathematics/fixed-map/native_pell_hard_void_marked_clock_aliases.md) | `BGS-TRACE-1558` (proved) |
 | [Positional distribution of the physical cyclic rotations](../mathematics/fixed-map/native_physical_rotation_fractional_positional_distribution.md) | `BGS-TRACE-1413` (proved) |
 | [Physical ordinary-coordinate and coherent-aperture uncertainty for the actual nonlinear quantum map](../mathematics/fixed-map/native_physical_untransported_porous_coordinate_and_coherent_apertures.md) | `BGS-TRACE-1251` (proved) |
@@ -959,6 +962,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual polynomial-index arithmetic subgroup monitors: affine gaps and phase-marked design on every prescribed residue coset](../mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md) | `BGS-TRACE-1979` (proved) |
 | [Gram-free positive pairing-union monitor at a polynomially supercritical radius](../mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md) | `BGS-TRACE-1280` (proved) |
 | [Actual free escape across a polynomial mesoscopic radial slab, with all relative center differences](../mathematics/fixed-map/native_polynomial_radial_slab_collective_free_escape.md) | `BGS-TRACE-1276` (proved) |
+| [Every fixed polynomial arithmetic subgroup spacing: native nonzero charge gap by iterated exact quantum echoes](../mathematics/fixed-map/native_polynomial_spacing_unbalanced_affine_gap_iterated_quantum_echo.md) | `BGS-TRACE-1988` (proved) |
 | [Native signed deletion of time-varying polynomial temporal templates at positive density](../mathematics/fixed-map/native_polynomial_temporal_template_recurrence_deletion.md) | `BGS-TRACE-1201` (proved) |
 | [Polynomial total-band macro escape by analytic jets and finite local-density uncertainty](../mathematics/fixed-map/native_polynomial_total_band_macro_escape_local_sublevel.md) | `BGS-TRACE-1272` (proved) |
 | [Exact direct majority-alignment union in the canonical position basis](../mathematics/fixed-map/native_position_direct_majority_union.md) | `BGS-TRACE-983` (proved) |
@@ -1067,6 +1071,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform native split-basis entries and complete sparse state-path deletion](../mathematics/fixed-map/native_split_uniform_entry_sparse_path_removal.md) | `BGS-TRACE-1168` (proved) |
 | [Actual squeezed stopped packet localization and global positive near-vector support](../mathematics/fixed-map/native_squeezed_actual_stopped_packet_and_global_neareigenvector_support.md) | `BGS-TRACE-1430` (proved) |
 | [Actual stable affine monitor gap with arbitrary-dimensional bare spectators and joint operator-moment decoupling](../mathematics/fixed-map/native_stable_actual_affine_gap_arbitrary_bare_spectator_and_joint_decoupling.md) | `BGS-TRACE-1975` (proved) |
+| [Stable actual arithmetic subgroup gap through h=o(N^{2/3}) by exact echo support and squeezed chart drift](../mathematics/fixed-map/native_stable_arithmetic_subgroup_squeezed_echo_endpoint_two_thirds.md) | Consult proof and full ledger |
 | [Stable near-diagonal detector frame and exact unweighted Poisson reconstruction](../mathematics/fixed-map/native_stable_near_diagonal_detector_frame_unweighted_poisson_reconstruction.md) | `BGS-TRACE-1381` (proved) |
 | [Stable polynomial-index subgroup monitors and exact cocycle phase conditioning with every low mark residue prescribed](../mathematics/fixed-map/native_stable_polynomial_subgroup_spectator_and_coset_gauge_phase_conditioning.md) | `BGS-TRACE-1982` (proved) |
 | [Endpoint: stable arithmetic subgroup spectators and exact cocycle phase conditioning for h=o(√N)](../mathematics/fixed-map/native_stable_subsquare_root_spectator_and_exact_cocycle_coset_endpoint.md) | Consult proof and full ledger |
@@ -1090,6 +1095,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Literal subcoherent Weyl annular escape by a deterministic symbol–Koopman bridge](../mathematics/fixed-map/native_subcoherent_symbol_koopman_annular_bridge.md) | `BGS-TRACE-1105` (proved) |
 | [Endpoint refinement of the native arithmetic subgroup monitor: any divisor h=o(√N)](../mathematics/fixed-map/native_subsquare_root_arithmetic_subgroup_endpoint_corollary.md) | `BGS-TRACE-1981` (proved) |
 | [A genuine simple-spectrum super-Planck rounding obstruction to the weighted overlap cap](../mathematics/fixed-map/native_super_planck_rounding_weighted_overlap_obstruction.md) | Consult proof and full ledger |
+| [Actual supercritical arithmetic subgroup monitor: squeezed physical pairing charts and second-carrier support for h=o(N^{3/5})](../mathematics/fixed-map/native_supercritical_arithmetic_subgroup_squeezed_pair_gap_and_second_carrier.md) | `BGS-TRACE-1989` (proved) |
 | [Superlinear native holonomy centrality and necessity of a supermacro one-design library](../mathematics/fixed-map/native_superlinear_holonomy_centrality_and_frame_scale.md) | `BGS-TRACE-1313` (proved) |
 | [Actual superlinear winding libraries: sharp all-phase logarithmic one-body gap and polynomial product capacity](../mathematics/fixed-map/native_superlinear_winding_mesoscopic_all_phase_sieve.md) | `BGS-TRACE-1854` (proved) |
 | [Native swapped-energy bracket separation and uniform two-step diagonal-phase trace cancellation](../mathematics/fixed-map/native_swapped_bracket_separation_uniform_two_step_phase_trace_and_inverse_radius.md) | `BGS-TRACE-1428` (proved) |
