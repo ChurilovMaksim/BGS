@@ -2328,6 +2328,23 @@
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_legacy20.json#EXT-BOWEN-1970"
     },
     {
+      "id": "EXT-ZEHNDER-2019-TORUS-FP",
+      "authors": [
+        "Eduard Zehnder"
+      ],
+      "title": "The beginnings of symplectic topology in Bochum in the early eighties",
+      "identifier": "arXiv:1906.08618v2 [math.SG]",
+      "pinned_version": "11 November 2019, v2",
+      "locator": "Printed pp.12–13, section 1982 – Our proof [10], cup-length and forced-oscillation count; stronger nondegenerate claim separately on pp.13–14.",
+      "checked_on": "2026-12-27",
+      "dependency_role": "Torus Hamiltonian fixed-point existence",
+      "mapping": "The Hamiltonian torus fixed-point theorem yields at least 2n+1 fixed points without nondegeneracy. On the standard two-torus, the commutator of a translation with the Hamiltonian kick composition is Hamiltonian because Ham is normal under symplectic conjugation, and product/inverse preserve Ham. Time reparametrization gives a smooth periodic Hamiltonian. TRACE950 uses only existence of real fixed points, not nondegeneracy, oscillatory summability, return phases or quantum spectral estimates. Original result: C. C. Conley and E. Zehnder, Invent. Math. 73 (1983), 33–49, DOI 10.1007/BF01393824; original full text not retrieved; coauthor proof account directly checked.",
+      "project_sources": [
+        "mathematics/fixed-map/physical_native_native_coherent_joining.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_legacy63.json#EXT-ZEHNDER-2019-TORUS-FP"
+    },
+    {
       "id": "EXT-GRAF-VAGHI-2006",
       "title": "A remark on an estimate by Minami",
       "authors": [
@@ -2510,6 +2527,25 @@
       "checked_on": "2026-12-27",
       "source_url": "https://arxiv.org/abs/2502.15892v2",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_trace1730.json#EXT-NISSIM-2026-WEINGARTEN"
+    },
+    {
+      "id": "EXT-SCHENSTED-1961-LDS",
+      "title": "Longest Increasing and Decreasing Subsequences",
+      "authors": [
+        "C. Schensted"
+      ],
+      "identifier": "DOI:10.4153/CJM-1961-015-3",
+      "pinned_version": "Canadian Journal of Mathematics 13 (1961), 179–191; 13-page publisher journal PDF, Part I distinct integers",
+      "locator": "Part I, Lemma 3 and following note, printed p.182 (PDF index 3); Theorems 2–3, printed p.188 (PDF index 9); proof of Theorem 3, printed p.189 (PDF index 10)",
+      "dependency_role": "Exact finite distinct-permutation-to-tableau-pair counting and row-count/longest-decreasing-subsequence identity",
+      "mapping": "For the uniform permutation of r distinct labels, use the matching-shape standard-tableau-pair bijection; the probability of shape lambda is (f^lambda)^2/r!, and its row count is the longest decreasing subsequence. Combine with the already established internal Haar Schur–Weyl character identity a_{N,r}=sum_{lambda: length(lambda)<=N}(f^lambda)^2. The missing fraction 1-a_{N,r}/r! equals probability of a decreasing subsequence of length N+1. Elementary union bound over binom(r,N+1) position choices, each with probability 1/(N+1)!, gives exp(-N log N+O_C(N)) deficit uniformly r<=CN. The simple moment upper a_{N,r}<=r! is internal and does not require this leaf. No asymptotic longest-subsequence theorem, Tracy–Widom law, native Heisenberg moment estimate, local law or pin universality imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native-conditioned-moment-entropy-pin-envelope.md",
+        "literature/schensted-linear-haar-moment-source-attribution.md"
+      ],
+      "checked_on": "2026-12-27",
+      "source_url": "https://doi.org/10.4153/CJM-1961-015-3",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_trace1799.json#EXT-SCHENSTED-1961-LDS"
     }
   ]
 }

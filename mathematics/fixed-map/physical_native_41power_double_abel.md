@@ -2,6 +2,24 @@
 
 **BGS-TRACE-806.** On the original unmodified U=e^{isA}M, s=τN, fixed τ=10^-80, zero phase, at N=41^30 the full canonical squared tent is >21.19, against finite Haar CUE <8/3. At each exact bare revival m=kT, k=11,12,13,14, T=5N/41, the actual normalized squared trace is >1−.024². This extends the four levels 26..29 of the one-Abel scalar proof; no result for n≥31 or an infinite subsequence follows, and the alternative smoothed clock weight is not treated.
 
+## Complete earlier one-Abel estimate at 41^26–41^29 (27 December independent reconstruction)
+
+Let \(s=N/10^{80}\), \(a=1.151\), and \(L=\lfloor1/s\rfloor\le T\). The nonscalar Weyl tracks have no repetition within each such block, so every prefix \(q\le L\) obeys \(\|\sum_{j<q}A_j\|_{2,\mathrm{norm}}\le a\sqrt q\). For \(B_j=e^{isA_j}-I\) the Taylor remainder is at most \(a^2s^2/2\) in operator norm. Thus the prefix sum \(H_q=\sum_{j<q}B_j\) satisfies
+\[
+  \|H_q\|_{2,\mathrm{norm}}\le as\sqrt q+\tfrac12 a^2s^2q.
+\]
+The ordered product \(P_l\) of its first \(l\le L\) unitary factors satisfies \(P_l-I=\sum_{j<l}P_jB_j\). Summation by parts with \(\|P_{j+1}-P_j\|\le as\), \(\sum_{q<L}\sqrt q\le2L^{3/2}/3\), and \(\sum_{q<L}q\le L^2/2\) gives, uniformly for every shorter block,
+\[
+  \|P_l-I\|_2
+  \le as\sqrt L(1+2asL/3)+\tfrac12a^2s^2L(1+asL/2)
+  \le2.04s\sqrt L.
+\]
+Here \(sL\le1\), \(\sqrt{s}<10^{-16}\), and the strict constant is bounded by rational arithmetic. Concatenating at most \((m+L)/L\) blocks by exact unitarity and \(m\le70N/41\) yields distance from identity bounded by
+\[
+  2.04\bigl[(70/41)Ns^{3/2}/\sqrt{1-s}+\sqrt{s}\bigr]<.003
+\]
+for \(N=41^n\), \(26\le n\le29\), using the exact rational squared check \(N^2s^3/(1-s)<(845\cdot10^{-6})^2\). At the same four scalar bare clocks, the normalized squared trace is therefore greater than \(1-.003^2\). Multiplying by the exact total canonical weight \(16\cdot2228/1681\) gives \(V_N>21.2\). These are four finite dimensions, not a bound on an infinite sequence or on the next levels. The exact arithmetic and the independent derivation are archived in [TRACE802–808 audit](../../record/audits/legacy_batch50_20261227/trace802808.md).
+
 ## Local quadratic collision bound
 
 Use the modular midpoint Weyl basis, in which Egorov is exact. The two split Cat coordinate multipliers are λ and λ^−1, with λ=3+2√2 (or inverse), √2 chosen as 17 mod 41 and lifted by Hensel. λ has order T_w=5·41^(w−1) modulo 41^w, via the exact S^5−I=41[[82,116],[58,82]] quotient invertible modulo p=41. Every nonzero native Fourier mark has both split coordinates units at p=41: its norm is a unit because in the (horizontal, vertical) Weyl convention the invariant is p_mark²−2q_mark², |p_mark|≤1, |q_mark|≤9, and none of twice the squares 1..9 is 1 mod41. Scalar mark, if any, may be removed from A; it only changes a global phase. Fourier mass is a<1.151, as in TRACE-672's strengthened finite section.

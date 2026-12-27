@@ -27,9 +27,9 @@ All Schatten norms are unnormalized. For \(K_m=\||U^m-M^m|^{\circ2}\|_1\) use
 \]
 Only the linear-square term uses rank times Hilbert--Schmidt; the other terms use the entrywise absolute mass. The direct transition difference has nuclear norm \(\le2\sqrt{g_m}A_m+K_m\), while the bare transition has nuclear norm \(g_m\). Expand the two direct tensor squares; use \(K_m\le A_m^2\) only in the term linear in \(g_m K_m\). The two crossed blocks have total bound \(8\sqrt N A_m\) by the rank-one row-vector telescoping argument of TRACE-1001. Thus
 \[
- \|\Delta C_m\|_1\le 88\sqrt N A_m+20g_m A_m^2+4K_m^2 .
+ \|\Delta C_m\|_1\le 8g_m^{3/2} A_m+8\sqrt N A_m+20g_m A_m^2+4K_m^2 .
 \]
-On every \(T\)-clock block, the exact period moment bounds are \(\overline{g_m}\le225\), \(\overline{\sqrt{g_m}}<3\), and \(\overline{g_m^{3/2}}<10\sqrt N\). For \(\rho=e^{-2/h}\) use damping \((4/5)^j\) in block \(j\) and monotone upper functions at \(t=j+1\). Their geometric moments are exact rational finite differences. Hence
+On every \(T\)-clock block, the exact period moment bounds are \(\overline{g_m}\le225\), \(\overline{\sqrt{g_m}}<3\), and \(\overline{g_m^{3/2}}<10\sqrt N\). Thus with monotone envelope \(A_{\mathrm{end}}\) at each block endpoint the averaged first two terms are \(\le88\sqrt N A_{\mathrm{end}}\); this is a block-averaged estimate, not the pointwise bound. This is the envelope used by the maintained exact verifier. For \(\rho=e^{-2/h}\) use damping \((4/5)^j\) in block \(j\) and monotone upper functions at \(t=j+1\). Their geometric moments are exact rational finite differences. Hence
 \[
  B_{\rm rad}:=\sum_{m\ge1}\rho^m\|\Delta C_m\|_1,\qquad B_{\rm rad}/(TN)<9.04\cdot10^{-5}.
 \]

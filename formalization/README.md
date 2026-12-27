@@ -1,5 +1,14 @@
 # Lean 4 formalization
 
+[ConditionedCompletePinFinite](Bgs/ConditionedCompletePinFinite.lean), [ConditionedMomentEntropyFinite](Bgs/ConditionedMomentEntropyFinite.lean), [FixedPhysicalArithmeticCoverFinite](Bgs/FixedPhysicalArithmeticCoverFinite.lean), [HarmonicLaguerreFinite](Bgs/HarmonicLaguerreFinite.lean), [HarmonicRelativeCDFFinite](Bgs/HarmonicRelativeCDFFinite.lean), [NativeAllClockWeylEscapeFinite](Bgs/NativeAllClockWeylEscapeFinite.lean), [NativeJointLateMomentFinite](Bgs/NativeJointLateMomentFinite.lean), [NativeJointPFieldFinite](Bgs/NativeJointPFieldFinite.lean), [NativeQHalfResidueFinite](Bgs/NativeQHalfResidueFinite.lean), [SecondClockProtectedParityFinite](Bgs/SecondClockProtectedParityFinite.lean) are finite arithmetic and exact identity gates only, not full formalizations of analytic results.
+
+
+[FirstClockHalfCharacterFinite](Bgs/FirstClockHalfCharacterFinite.lean), [FixedLaplaceCoherentMarksFinite](Bgs/FixedLaplaceCoherentMarksFinite.lean), [GaugeTraceOneSixthFinite](Bgs/GaugeTraceOneSixthFinite.lean), [HarmonicGaugeFinite](Bgs/HarmonicGaugeFinite.lean), [HarmonicShallowEntryFinite](Bgs/HarmonicShallowEntryFinite.lean), [HeisenbergCollectiveCommutatorFinite](Bgs/HeisenbergCollectiveCommutatorFinite.lean), [HeisenbergHarmonicKineticFinite](Bgs/HeisenbergHarmonicKineticFinite.lean), [HeisenbergRelativeTraceFinite](Bgs/HeisenbergRelativeTraceFinite.lean), [SignedGapPoissonFinite](Bgs/SignedGapPoissonFinite.lean) are finite arithmetic and exact identity gates only, not full formalizations of analytic results.
+
+
+[NativeTwoMomentCubicFinite](Bgs/NativeTwoMomentCubicFinite.lean), [SymbolicPrimeFiniteBudgetArithmetic](Bgs/SymbolicPrimeFiniteBudgetArithmetic.lean), [NativeSingletonMetricArithmetic](Bgs/NativeSingletonMetricArithmetic.lean) provide constituent exact finite carrier, divisibility and numerical threshold gates, not full formalizations of the analytic inverse or algebraic norm argument.
+
+
 [ArbitraryCalendarTubeArithmetic](Bgs/ArbitraryCalendarTubeArithmetic.lean), [ArbitraryWordOptimalWindingFinite](Bgs/ArbitraryWordOptimalWindingFinite.lean), [NativeFixedPhysicalCouplingInverseFinite](Bgs/NativeFixedPhysicalCouplingInverseFinite.lean), [NativeSeparatedOneStepLinearFinite](Bgs/NativeSeparatedOneStepLinearFinite.lean), [PrimeOrbitGibbsTransportFinite](Bgs/PrimeOrbitGibbsTransportFinite.lean), [SpectralPowerComparatorFinite](Bgs/SpectralPowerComparatorFinite.lean), [ThreeMomentLinearInverseArithmetic](Bgs/ThreeMomentLinearInverseArithmetic.lean), [UnshadowedOddWindingFinite](Bgs/UnshadowedOddWindingFinite.lean) provide constituent finite Newton/physical-time arithmetic, prime orbit/Walsh count, transport sweep, narrow-word arrangement/seam, parity Fourier and spectral power exponent identities. They are partial finite kernels, not full formalizations of native inverse, analytic compression, Galois theory, or BGS.
 
 
@@ -819,7 +828,12 @@ Exact-head compilation is required.
 
 `Bgs/LegacyAuditPositivePart.lean`: positive-part square bound, explicit negative-lower-bound falsifier, and real quadratic completion/offset counterexample (TRACE-275). It does not certify the complex transfer families or full conditional assembly. Exact-head Lean compilation passed for this constituent, with the [verified source-bound receipt](../record/audits/legacy_lean_ci_receipts_20261227.json).
 
-`Bgs/LegacyAuditDyadicGuard.lean`: exact integer margins for the clean dyadic Hilbert-block Schur estimate (TRACE-505), including the far-block prefactor and weight exponents. The real-variable Dyson/Schur proof is separate in the [supplemental independent review](../record/audits/legacy_batch37_20261227/trace505-precursor.md). New module awaiting exact-head compilation; no whole-claim Lean proof is asserted.
+`Bgs/LegacyAuditDyadicGuard.lean`: exact integer margins for the clean dyadic Hilbert-block Schur estimate (TRACE-505), including the far-block prefactor and weight exponents. The real-variable Dyson/Schur proof is separate in the [supplemental independent review](../record/audits/legacy_batch37_20261227/trace505-precursor.md). Exact-head compilation passed on 05fc3a42, [workflow 52063997403](https://github.com/ChurilovMaksim/BGS/actions/runs/52063997403); no whole-claim Lean proof is asserted.
+
+`Bgs/LegacyDifferenceCover.lean`: a general finite difference-cover injection proving the cardinal inequality used in the additive menu of TRACE-639. Pending exact-head Lean compilation. This does **not** prove the missing physical phase-shifter and matching-relay inputs, so TRACE-639 remains verification-pending.
+
+`Bgs/LegacyAuditRareClockArithmetic.lean`: source for the exact rare-clock sign orientation (TRACE822), positive denominator margin (TRACE672), four rational one-Abel guards and final weighted floor (TRACE806). Pending exact-head compilation. The physical decomposition, unitary operator estimate, and complete BGS limit are not claimed formalized.
+
 
 ### Static carrier determinant, finite two-port and phase-lattice algebra (TRACE-1548–1550)
 

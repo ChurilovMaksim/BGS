@@ -2,7 +2,7 @@
 
 **Claim:** `BGS-TRACE-1104`.
 
-Throughout \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), \(N=41^n\), unchanged zero-boundary map. Use the already audited finite observation \(H=(g\circ F^j)_{j\in\mathcal J}\) of the actual Anosov map, with finite fibers and only finitely many off-diagonal equal pairs, and the actual uniform positive eigenstate semiclassical entropy lower bound \(h_{\rm KS}(\mu)\ge h_0>0\). These inputs are precisely Sections 1–2 and 4 of bgs_20261223_actual_delay_finite_exceptions_and_quantitative_commutant_gap.md.
+Throughout \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), \(N=41^n\), unchanged zero-boundary map. Use the already audited finite observation \(H=(g\circ F^j)_{j\in\mathcal J}\) of the actual Anosov map, with finite fibers and only finitely many off-diagonal equal pairs, and the actual uniform positive eigenstate semiclassical entropy lower bound \(h_{\rm KS}(\mu)\ge h_0>0\). The geometric finite-exception input is the complete [TRACE-1095](actual_hamiltonian_delay_finite_exceptions.md); the actual entropy and commutant inputs are separately proved and scoped in [TRACE-1096](native_polynomial_commutant_gap.md).
 
 For an actual normalized native eigenvector \(\psi_a\) with eigenvalue \(\lambda_a\), define its positive (not necessarily probability) gap law by
 \[

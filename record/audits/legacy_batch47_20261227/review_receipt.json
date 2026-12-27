@@ -1,0 +1,22 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "New general finite-cardinal Lean draft, physical claim stays pending.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-639",
+      "registered_state": "verification-pending",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch47_20261227/trace639-finite-lemma.md",
+      "supplemental_audits": [
+        "record/audits/legacy_batch36_20261227/trace634640.md"
+      ],
+      "finite_replay": "computations/verification/replay_legacy_trace634640_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/LegacyDifferenceCover.lean",
+      "lean_status": "source_added_pending_exact_ci",
+      "scope": "Exact general finite cardinal injection for the conditional additive menu; missing physical phase module and relay remain pending."
+    }
+  ]
+}

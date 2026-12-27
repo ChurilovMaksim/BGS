@@ -1,5 +1,14 @@
 # BGS research brief
 
+**Compatible trace radial law and actual pin-information obstructions:** TRACE-1790, TRACE-1791, TRACE-1792, TRACE-1793, TRACE-1794, TRACE-1795, TRACE-1796, TRACE-1797, TRACE-1798, TRACE-1799 provide stronger compatible radial trace laws under the precise weak corridor, exact arithmetic field/Weyl distinctions, and actual pin-information or arithmetic-cover barriers. No unconditional pinned scalar asymptotic.
+
+
+**Harmonic kinetics and actual scalar obstructions:** TRACE-1782, TRACE-1783, TRACE-1784, TRACE-1785, TRACE-1786, TRACE-1787, TRACE-1788, TRACE-1789 provide stronger conditional weak-strength Heisenberg corridors and exact fixed-clock/relative signed phase results; fixed continuous Laplace rates generically fail. No unconditional pinned scalar asymptotic.
+
+
+**Native two-/single-moment inverse and finite symbolic prime budget:** TRACE-1778–1781 sharpen complete one-step native identification and calibrated stability, and quantify exact bounded symbolic coefficient uniqueness. These require actual one-step or exact symbolic input; no pinned scalar limit follows.
+
+
 **Exact native inverse and signed winding deletion:** TRACE-1770–1777 establish calibrated fixed-support one-step identification and metric precision, exact rare prime-orbit projective and symbolic extraction, beta-general circular Gibbs transport, arbitrary-calendar/disjoint-block signed deletion, an actual odd operator obstruction, and nonnative exact Fourier/spectral-field comparators. No pinned scalar limit follows.
 
 

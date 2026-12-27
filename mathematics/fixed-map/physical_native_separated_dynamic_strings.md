@@ -6,6 +6,8 @@ This is a selected binary chart estimate, not the full actual Hamming intersecti
 
 ## A single isolated flip
 
+Independent 27 December scope correction: assume circular lag distance \(j=\operatorname{dist}_k(0,\ell)\ge2\), together with the protected geometry and collars used below. For \(\ell=\pm1\) the target and opposite veto coincide with the two adjacent endpoints; the flat paired-arm argument does not supply the extra pristine gain. The selected nearest isolated-flip chart remains verification-pending. The width-one strings below already require \(h>4R\), so nearest lags are excluded. See the [independent source audit and exact flat-circulant model control](../../record/audits/legacy_batch57_20261227/trace865871.md). This is not a counterexample to the literal physical map.
+
 In a protected monochrome portion reverse the assignment of one date \(t\), and keep the target \(u=x_{t+\ell}\) and opposite tested neighbor \(v=x_{t-\ell}\). Write \(x=x_{t-1}\), \(y=x_{t+1}\) and sum the removed upper label exactly. The resulting local kernel is
 \[
  K(x,y;u,v)=

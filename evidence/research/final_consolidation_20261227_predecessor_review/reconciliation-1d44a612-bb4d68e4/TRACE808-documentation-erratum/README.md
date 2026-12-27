@@ -1,0 +1,3 @@
+# Exact documentation-only correction TRACE808
+
+Actual final main 1d44a61214b7a75b09450c1dc75618d64c90e430, source prior SHA256 e75fa99d588aafe599cd7f58934481bc41a849e895bca732bb5ba3e7999d27b6, corrected SHA256 cac45f97801c437d2000a483df42beb5757efa8d56a6397969ea61aba94c8a22, maintained verifier SHA256 b2a7f8f06e1be4016fa5c52e84033fb071c7e85c90f1fcd4593c32608afc1dd7. All math and claim contract unchanged. [Original exact main source](prior-main-source.md), [minimal diff](minimal.diff), [prior main snapshot rows](prior-main-snapshot-rows.json), [independent review](review.md). Safe ordinary and optimized import both preserved explicit check exceptions; no assertion-sensitive guards in exact maintained script. This is not a new proof claim or application upgrade.

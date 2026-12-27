@@ -329,6 +329,8 @@ The scalar always remains excluded.
 
 ## A near-optimal density bound for nearly isometric frames
 
+Throughout this optional density and near-attainment section, assume \(R=R_N\to\infty\) as well as \(R_N=o(N)\). The preceding main frame and no-wrap estimates do not require growing R.
+
 For the literal nonzero kick, a flux argument also bounds the density
 of *any* time-frame subspace of the centered Weyl square
 \(B=B_R\), not just an angular selector. Let \(P\le B\) be any
