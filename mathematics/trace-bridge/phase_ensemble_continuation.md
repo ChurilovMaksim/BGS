@@ -143,11 +143,13 @@ No growing-power conclusion follows from this estimate.
 
 ## BGS-TRACE-099: polynomial trace windows
 
-For the specified symplectic seeds, the signed mixed-moment comparison reaches trace powers $o(N^{1/5})$. For the generic fixed bilinear seeds of dimension $b$, the proved sufficient range is $o(N^{1/(6b)})$. Complex quadratic Gauss phases are retained in the latter case. The associated disk laws concern fixed compact subsets of $|z|<1$; they do not reach $z=e^{-s/N}$.
+For the specified symplectic seeds, the signed mixed-moment comparison reaches trace powers $o(N^{1/5})$ provided all factors in the growing-power moments have lengths at least 3. Lengths 1 and 2 remain the exceptional joint law from TRACE-098. For generic fixed bilinear seeds of dimension $b$, with invertible seed matrix $A$ and $A^\mathsf T\ne\pm A$, the sufficient range is $o(N^{1/(6b)})$. Complex quadratic Gauss phases are retained in the latter case. The associated disk laws are convergence in distribution on fixed compact subsets of $|z|<1$; they do not assert full-disk moments and do not reach $z=e^{-s/N}$. The 2026-12-27 independent re-audits reconstruct the proof and add exact collision/rank/coefficient controls; the historical failed integrity receipt is retained as provenance, not a proof certificate.
 
 Adopted proofs: [symplectic window](../../archive/evidence/executions/20261019/chat-research/bgs_boundary_20261018/polynomial_trace_window_ru.md) and [generic bilinear window](../../archive/evidence/executions/20261019/chat-research/bgs_boundary_20261018/generic_bilinear_window_ru.md). Their [positive Gaussian comparison obstruction](../../archive/evidence/executions/20261019/chat-research/bgs_boundary_20261018/gaussian_comparison_boundary_ru.md) explicitly prevents extending that positive bound to Heisenberg powers by the same argument.
 
 ## BGS-TRACE-100: exact signed expansion and low stable cancellations
+
+The 2026-12-27 independent re-audits support this fixed-power computer-assisted theorem: the full nine-prime direct open-rank histograms and exact finite recombination independently agree, and the original failed integration receipt remains archived as provenance.
 
 Writing $V_m=\mathbb E|\operatorname{Tr}U^m|^2$, the exact phase average is a finite sum over cycle covers and set partitions. The original circular cumulants arise from
 

@@ -53,7 +53,7 @@ The target was W_m(η) = o(m) at fixed η. Its status:
 
 *Check:* the values agree to all printed digits with the phase-2 FFT/`Orbits` computation for m = 5, 7, 9 (logs/W_scan.log vs fast_classes.py output). The class formula reduces the cost from D log D to m·h², which makes m = 11 (h² = 6.6·10⁷) and m = 13 (h² = 2.2·10⁹) feasible.
 
-*Self-duality [P].* Expand Φ in characters. Then A_r = Σ_s B_s Kl_T(rs) + (s = 0 terms), with B_s = Σ_{n: Nm α_n ≡ s} Ĝ(n), and Kl_T(u) = Σ_{Nm y = u} e(Tr y/h) is a (norm-torus) Kloosterman sum. The Gauss-sum evaluation Σ_y e((aNm y + Tr y)/h) = ±h·e(−ā/h) gives the orthogonality
+*Self-duality [P].* Expand the shifted function Φ(x)=exp(iηS(½+x/h)) in characters of x∈(Z/h)², with the normalized Fourier coefficients of this shifted function. The exact class sum is A_r=Σ_ℓ Φ̂(ℓ) Σ_{q(x)=r} e_h(ℓ·x). On identifying the dual coordinates with trace pairing in the quadratic ring, the inner sum at a nonzero norm class reduces to a norm-torus Kloosterman sum Kl_T(u)=Σ_{Nm y=u}e(Tr y/h), with u scaled by the dual-coordinate identification. Thus a schematic grouping by norm classes requires the shifted Fourier coefficients and the correct coordinate scale; the unscaled unshifted coefficients alone are not asserted to be an exact A_r identity. The Gauss-sum evaluation Σ_y e((aNm y + Tr y)/h) = ±h·e(−ā/h) gives the orthogonality
 
   Σ_r Kl_T(rs) conj Kl_T(rs′) = h(h·[s = s′] − 1)   for s, s′ ∈ (Z/h)^×, h prime [ref23-fix].
 

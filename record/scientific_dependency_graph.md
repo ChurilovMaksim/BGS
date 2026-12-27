@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**1589 registered nodes; 4991 direct prerequisite edges.**
+**1589 registered nodes; 4995 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -199,21 +199,21 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-096](../mathematics/trace-bridge/phase_ensemble_continuation.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-097](../mathematics/trace-bridge/phase_ensemble_continuation.md) | conditional | None registered | None registered | 0 |
 | [BGS-TRACE-098](../mathematics/trace-bridge/phase_ensemble_continuation.md) | proved | None registered | None registered | 1 |
-| [BGS-TRACE-099](../mathematics/trace-bridge/phase_ensemble_continuation.md) | verification-pending | `BGS-TRACE-098` | None registered | 0 |
-| [BGS-TRACE-100](../mathematics/trace-bridge/phase_ensemble_continuation.md) | verification-pending | None registered | None registered | 1 |
-| [BGS-TRACE-101](../mathematics/trace-bridge/phase_neutral_primitives.md) | verification-pending | `BGS-TRACE-100` | None registered | 2 |
-| [BGS-TRACE-102](../mathematics/trace-bridge/phase_second_defect.md) | verification-pending | `BGS-TRACE-101` | None registered | 1 |
-| [BGS-TRACE-103](../mathematics/trace-bridge/phase_quartic_cluster_sum.md) | verification-pending | `BGS-TRACE-101`, `BGS-TRACE-102` | `EXT-STANLEY-1981` | 0 |
+| [BGS-TRACE-099](../mathematics/trace-bridge/phase_ensemble_continuation.md) | proved | `BGS-TRACE-098` | None registered | 0 |
+| [BGS-TRACE-100](../mathematics/trace-bridge/phase_ensemble_continuation.md) | proved | None registered | None registered | 1 |
+| [BGS-TRACE-101](../mathematics/trace-bridge/phase_neutral_primitives.md) | proved | `BGS-TRACE-100` | None registered | 2 |
+| [BGS-TRACE-102](../mathematics/trace-bridge/phase_second_defect.md) | proved | `BGS-TRACE-101` | None registered | 1 |
+| [BGS-TRACE-103](../mathematics/trace-bridge/phase_quartic_cluster_sum.md) | proved | `BGS-TRACE-101`, `BGS-TRACE-102` | `EXT-STANLEY-1981` | 0 |
 | [BGS-TRACE-104](../mathematics/trace-bridge/phase_cayley_cauchy_transfer.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-105](../mathematics/trace-bridge/cauchy_positive_source_boundary.md) | proved | None registered | None registered | 0 |
-| [BGS-TRACE-106](../mathematics/fixed-map/physical_kick_trace_decay.md) | proved | None registered | None registered | 28 |
+| [BGS-TRACE-106](../mathematics/fixed-map/physical_kick_trace_decay.md) | proved | None registered | None registered | 30 |
 | [BGS-TRACE-107](../mathematics/fixed-map/physical_trace_polynomial_approximation.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-108](../mathematics/fixed-map/coordinate_return_quartic.md) | proved | None registered | None registered | 2 |
 | [BGS-TRACE-109](../mathematics/fixed-map/inserted_trace_coboundary.md) | proved | None registered | None registered | 4 |
 | [BGS-TRACE-110](../mathematics/fixed-map/spectral_orbit_distance.md) | proved | `BGS-TRACE-112`, `BGS-TRACE-113` | None registered | 0 |
-| [BGS-TRACE-111](../mathematics/fixed-map/pell_weighted_curvature.md) | proved | None registered | None registered | 1 |
+| [BGS-TRACE-111](../mathematics/fixed-map/pell_weighted_curvature.md) | proved | `BGS-TRACE-106` | None registered | 1 |
 | [BGS-TRACE-112](../mathematics/fixed-map/displacement_density_trace_bound.md) | proved | `BGS-TRACE-106` | None registered | 7 |
-| [BGS-TRACE-113](../mathematics/fixed-map/fixed_kick_uniform_trace_bound.md) | proved | None registered | `EXT-BR-1975` | 62 |
+| [BGS-TRACE-113](../mathematics/fixed-map/fixed_kick_uniform_trace_bound.md) | proved | `BGS-TRACE-106` | `EXT-BR-1975` | 62 |
 | [BGS-TRACE-114](../mathematics/fixed-map/balanced_rounding_research_20261027.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-115](../mathematics/trace-bridge/microscopic_unitary_stability_20261027.md) | proved | `BGS-RES-006` | None registered | 16 |
 | [BGS-TRACE-116](../mathematics/trace-bridge/microscopic_unitary_stability_20261027.md) | proved | `BGS-TRACE-113`, `BGS-TRACE-115` | None registered | 5 |
@@ -248,8 +248,8 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-147](../mathematics/fixed-map/random_phase_encounter_pairs.md) | proved | `BGS-TRACE-144`, `BGS-TRACE-146` | None registered | 1 |
 | [BGS-TRACE-148](../mathematics/fixed-map/random_phase_encounter_pairs.md) | open | `BGS-TRACE-147` | None registered | 1 |
 | [BGS-TRACE-149](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-131`, `BGS-TRACE-133` | None registered | 2 |
-| [BGS-TRACE-150](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-149` | None registered | 1 |
-| [BGS-TRACE-151](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-133`, `BGS-TRACE-149` | None registered | 4 |
+| [BGS-TRACE-150](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-149`, `BGS-TRACE-151` | None registered | 1 |
+| [BGS-TRACE-151](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-133`, `BGS-TRACE-149` | None registered | 5 |
 | [BGS-TRACE-152](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-151` | None registered | 1 |
 | [BGS-TRACE-153](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-152`, `BGS-TRACE-156` | None registered | 1 |
 | [BGS-TRACE-154](../mathematics/fixed-map/band_limited_kick_bridge.md) | proved | `BGS-TRACE-151` | None registered | 1 |
@@ -277,7 +277,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-176](../mathematics/fixed-map/derandomized_fixed_kick.md) | conditional | `BGS-TRACE-165`, `BGS-TRACE-168` | None registered | 1 |
 | [BGS-TRACE-177](../mathematics/fixed-map/derandomized_fixed_kick.md) | open | `BGS-TRACE-170` | None registered | 3 |
 | [BGS-TRACE-178](../mathematics/fixed-map/derandomized_fixed_kick.md) | proved | `BGS-TRACE-169` | None registered | 1 |
-| [BGS-TRACE-179](../mathematics/fixed-map/derandomized_fixed_kick.md) | refuted | `BGS-TRACE-170`, `BGS-TRACE-177` | None registered | 3 |
+| [BGS-TRACE-179](../mathematics/fixed-map/derandomized_fixed_kick.md) | refuted | `BGS-TRACE-170`, `BGS-TRACE-177`, `BGS-TRACE-209` | None registered | 3 |
 | [BGS-TRACE-180](../mathematics/fixed-map/derandomized_fixed_kick.md) | open | `BGS-TRACE-176`, `BGS-TRACE-179` | None registered | 0 |
 | [BGS-TRACE-181](../mathematics/fixed-map/derandomized_fixed_kick.md) | open | `BGS-TRACE-164`, `BGS-TRACE-168` | None registered | 0 |
 | [BGS-TRACE-182](../mathematics/fixed-map/derandomized_fixed_kick.md) | open | `BGS-TRACE-177`, `BGS-TRACE-178` | None registered | 1 |
@@ -307,7 +307,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-206](../mathematics/fixed-map/resonance_classification_lineG.md) | open | `BGS-TRACE-179`, `BGS-TRACE-205` | None registered | 20 |
 | [BGS-TRACE-207](../mathematics/fixed-map/lineH_49state_certificate.md) | proved | `BGS-TRACE-194`, `BGS-TRACE-197` | None registered | 3 |
 | [BGS-TRACE-208](../mathematics/fixed-map/lineH_49state_certificate.md) | proved | `BGS-TRACE-197`, `BGS-TRACE-207` | None registered | 1 |
-| [BGS-TRACE-209](../mathematics/fixed-map/lineH_49state_certificate.md) | proved | `BGS-TRACE-165`, `BGS-TRACE-170`, `BGS-TRACE-207`, `BGS-TRACE-208` | None registered | 0 |
+| [BGS-TRACE-209](../mathematics/fixed-map/lineH_49state_certificate.md) | proved | `BGS-TRACE-165`, `BGS-TRACE-170`, `BGS-TRACE-207`, `BGS-TRACE-208` | None registered | 1 |
 | [BGS-TRACE-210](../mathematics/fixed-map/derandomized_fixed_kick.md) | open | `BGS-TRACE-170`, `BGS-TRACE-177` | None registered | 1 |
 | [BGS-TRACE-211](../mathematics/fixed-map/lineI_rprime_reduction.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-212](../mathematics/fixed-map/lineI_rprime_reduction.md) | proved | `BGS-TRACE-183` | None registered | 14 |

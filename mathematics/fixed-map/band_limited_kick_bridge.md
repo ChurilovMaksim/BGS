@@ -34,7 +34,7 @@ X_m = D_m H_m^{-1} ∈ Z^{m×m}. Γ = dihedral group of order 2m acting on index
 | D3 | Orbit-pair formula over Fix_m = {ξ ∈ (R/Z)^m : H_mξ ∈ Z^m} (period-m solutions of q_{j+1}+q_{j−1} = 6q_j mod 1): Ψ_m(s/D) = Σ_{ξ,ξ'} φ̂_s(ξ) conj φ̂_s(ξ') Π_k ω_k(η(S_k(ξ)−S_k(ξ'))). \|φ̂_s\|² ∈ {0, \|V[4]\|/D_m} with s-independent support. | [P] | proved |
 | D4 | If P_𝒦 separates Γ-classes on the support, lim_{η→∞}Ψ_m(t*) = B_m^sym for every residue. B_m^sym < 2m for every odd m [P]; for even m only by enumeration (m ≤ 9). Values m = 3..7 exact rationals. | implication [P]; instances [CA] | proved / computer-assisted within scope; even m open |
 | D5 | (a) 𝒦 ⊇ {1..m} separates point multisets [P]; multiset ⇒ Γ-class checked exactly for m ≤ 7 [CA]. (b) half-turn invariant orbits collide for odd 𝒦 at even m [P]. (c) K = 1 separates on the support for m = 3, 5, 7 (gaps 0.753, 1.936e-3, 3.685e-5); collisions at m = 4, 6; {1,2} separates for m ≤ 7 [CA]. | [P]/[CA] | proved / computer-assisted within scope |
-| D6 | (a) The Γ-diagonal part of c₁ vanishes [P]. (b) G ensemble, Γ-separating 𝒦: \|c₁\| ≤ C_m η⁴ e^{−a_min²η²δ²/4} → 0 [P, conditional on separation]. J0 ensemble: c₁ grows numerically (≈ η^{1.5} at m = 3, K = 1) [N]. c₁ is odd under N ↦ −N (mod g'_m), so it is not −2m² uniformly in N [P]. | [P]/[N] | (a) proved; (b) conditional; J0 open |
+| D6 | (a) The Γ-diagonal part of c₁ vanishes [P]. (b) G ensemble, Γ-separating 𝒦, |η|≥1: \|c₁\| ≤ C_{m,𝒦,a} η⁴ e^{−a_min²η²δ²/4} → 0 [P, conditional on separation]. J0 ensemble: c₁ grows numerically (≈ η^{1.5} at m = 3, K = 1) [N]. c₁ is odd under N ↦ −N (mod g'_m), so it is not −2m² uniformly in N [P]. | [P]/[N] | (a) proved; (b) conditional; J0 open |
 | D7 | Full band K = (N−1)/2, a_k ≡ a, prime p > 4^m: \|E − E_LineC(p,m)\| ≤ p^m e^{−η²a²p/4} (G), ≤ p^m e^{−βη²a²p} (J0); with BGS-TRACE-146: E = 2m − 2m²/p + O_m(p^{-3/2}) for m ≥ 5. | [P] | proved (transfer from TRACE-146) |
 | D7' | K = κN, 0 < κ < ½ | [P-sketch] | open |
 | D8 | R-scaling of E − E_LineC and the threshold R_* ≈ 1.6 (K_* ≈ 12, 20, 31 at p = 101, 211, 401 for ηa = 2), J0 data | [C] + [N] | open (conjecture) |
@@ -105,13 +105,13 @@ Tr U^m = Tr M_N^m · Σ_{n∈Z^m} Ĝ_θ(n) e(t_N A_m(n)), A_m(n) = 2nᵀX_m n, t
 
 *Proof.* Tr U^m = N^{-m/2} Σ_{x∈(Z/N)^m} G^{⊗m}(x) e_N(c xᵀH_m x), c = −8̄ (2 invertible since N odd); the cycle form is
 Σ_j(3x_j² − 2x_jx_{j+1} + 3x_{j+1}²) = xᵀH_m x. Expand G^{⊗m}(x) = Σ_n Ĝ(n) e_N(n·x) (absolutely convergent:
-Ĝ decays like exp(−c|n| log|n|)). H_m is invertible mod N (gcd(N, D_m) = 1); with u = −4H^{-1}n,
+Ĝ decays like exp(−c|n| log|n|)). H_m is invertible mod N (gcd(N, D_m) = 1); with u = +4H^{-1}n,
 c xᵀHx + n·x = c(x−u)ᵀH(x−u) + 2nᵀH^{-1}n and 2nᵀH^{-1}n ≡ 2D̄ nᵀX_m n. The remaining non-degenerate Gauss sum is
 Tr M_N^m, of modulus 1. ∎ This is Line B Thm 1 applied for each θ. When N | D_m the normalisation fails
 (referee: |Tr M_7³| = 7, |Tr M_3⁴| = 3).
 
 **Regularity and symmetry.** Ψ_m(t) := E_θ|Σ_n Ĝ_θ(n)e(tA(n))|² = Σ_{n,n'} E[Ĝ(n)conj Ĝ(n')] e(t(A(n)−A(n'))) is
-1-periodic (A integer valued) and **C^∞**: all derivatives are absolutely convergent series. (Real-analyticity is
+1-periodic (A integer valued) and **C^∞**: all derivatives are absolutely convergent series. To justify averaging before differentiation in the Gaussian ensemble, for each required polynomial Fourier weight apply Cauchy–Schwarz with a summable inverse Sobolev weight. The resulting weighted ℓ¹ norm of the finite product Fourier series is bounded by a Sobolev norm of a fixed higher order; differentiating exp(iηV) by the product rule makes this norm at most a polynomial in the finite Gaussian amplitudes for fixed η, m and frequency set. These polynomials have all finite moments, permitting dominated differentiation and averaging. (Real-analyticity is
 *not* claimed: Ĝ decays only like exp(−c|n|log|n|) while the frequencies are quadratic in n.) **Evenness:**
 conj Ĝ_θ(n) is the coefficient of e^{−iηV_θ} at −n; −V_θ = V_{θ+π} (G ensemble: c ↦ −c) and both ensembles are
 invariant under this map; A(−n) = A(n). Hence Ψ(−t) = E|conj Σ|² = Ψ(t). Gauss-sum signs/Jacobi symbols enter only
@@ -144,7 +144,21 @@ s = 163):
 | 16 | 4.1962 | 3.7953 | +40.5 | −201 |
 | 64 | 4.7821 | 4.3689 | +41.7 | −7182 |
 
-At η = 16 the two-term expansion has the wrong sign. The often-quoted regime condition η²(Σk²a_k²)m ≪ N is a
+At η = 16 the two-term expansion has the wrong sign.
+This finite observation alone does not establish noncommuting limits.
+There is nevertheless a separate exact example in the J0 or G ensemble:
+take m=3 and K={1}, along any infinite prime subsequence in an admissible
+unit residue class. At fixed prime p, equality of one-mode occupation
+phasors is equality of integer polynomials of degree at most p−1 at a
+primitive p-th root. Their difference is divisible by Φ_p; its coefficient
+sum is zero, so it must vanish identically. Sending |η|→∞ first thus leaves
+precisely equal occupations, the maximal random-phase moment, which tends
+to 6 as p→∞. If the dimension tends to infinity first at fixed η, D2
+gives the residue limit, then D3/D4 and the exact m=3 separation on the
+49-point support give B_3^sym=235/49. The two iterated limits are distinct.
+This argument uses the independently rechecked finite support and
+cyclotomic separation, not the numerical wrong-sign row.
+ The often-quoted regime condition η²(Σk²a_k²)m ≪ N is a
 heuristic [C].
 
 *Checks [N].* `logs/regime1_k1_a1.0_eta1.0.log` (J0, K = 1, a = η = 1; exact θ-quadrature at p = 101, 197, 401,
@@ -164,7 +178,7 @@ and averaging |·|² uses E_θ[G^{⊗m}(ξ) conj G^{⊗m}(ξ')] = Π_k ω_k(η(S
 ω = J0(a|z|) (uniform θ: the standard Kluyver average, as recorded in BGS-TRACE-133) or exp(−a²|z|²/4) (G). ∎
 Σ_ξ φ̂_s(ξ) = 1; φ̂_s is invariant under Γ and parity (phase included).
 
-**Support structure [P]** (Line B Prop R; referee's three-line argument). Put Q(β) = βᵀH^{-1}β, β = β' + γ. Then
+**Support structure [P], for gcd(s,D_m)=1** (Line B Prop R; referee's three-line argument). Put Q(β) = βᵀH^{-1}β, β = β' + γ. Then
 |φ̂_s(ξ)|² = D^{-1}Σ_{γ∈V[4]} e(2sQ(γ) − γ·ξ), because Σ_{β'} e(4sγᵀH^{-1}β') = D·1[4H^{-1}γ ∈ Z^m] for s a unit.
 On V[4], 2Q(γ) ∈ ½Z, so e(2sQ(γ)) = ±1 depends only on s mod 2 (s is odd); and γ ↦ e(2sQ(γ) − γ·ξ) is a character of
 V[4]. Hence |φ̂_s|² ∈ {0, |V[4]|/D} and the support (a coset of the annihilator) does not depend on s. ∎
@@ -179,7 +193,7 @@ D_eff = D/|V[4]| = 49, 72, 1681, 4900, 57121 and |Rad| = |V[4]| = |ker(H_m mod 4
 
 **Theorem D4 [P] (implication).** Assume a_k ≠ 0 for k ∈ 𝒦 and let P_𝒦(ξ) = (S_k(ξ))_{k∈𝒦}. As η → ∞ every pair
 with P_𝒦(ξ) ≠ P_𝒦(ξ') has weight → 0 and every pair with equal P_𝒦 has weight 1, so
-lim_{η→∞}Ψ_m(s/D) = Σ_{P_𝒦-classes C}|Σ_{ξ∈C}φ̂_s(ξ)|². If P_𝒦 separates Γ-classes on the support,
+lim_{η→∞}Ψ_m(s/D) = Σ_{P_𝒦-classes C}|Σ_{ξ∈C}φ̂_s(ξ)|². If gcd(s,D_m)=1 and P_𝒦 separates Γ-classes on the support,
 lim_{η→∞}Ψ_m = B_m^sym := D_eff^{-1}Σ_{ξ∈supp}|Γξ|, the same for every residue s. ∎
 
 **Values [CA, exact rationals for m ≤ 7]:** B_3^sym = 235/49 = 4.795918, B_4^sym = 61/12 = 5.083333,
@@ -244,9 +258,9 @@ Checks [N]: J0 θ-quadrature vs finite-p exact (c₁ = 7.2156 at m = 4); G close
 φ̂(ξ)conj φ̂(ξ') = |φ̂(ξ)|² for ξ' ∈ Γξ; G^{⊗m}(ξ') = G^{⊗m}(ξ) and |G| = 1 for both ensembles (V real), so the
 expectation is E[β(ξ)], which is real (E v'' = 0, v'ᵀH^{-1}v' real). (Referee: ≤ 1e-12 in every run.)
 (b) [P, conditional on Γ-separation] **G ensemble only.** If P_𝒦 separates Γ-classes on the support with gap
-δ_𝒦 > 0, every remaining pair has f ≤ exp(−a_min²η²δ_𝒦²/4) and |b| = O(η⁴), so |c₁| ≤ C_m η⁴ e^{−a_min²η²δ_𝒦²/4} → 0.
+δ_𝒦 > 0, every remaining pair has f ≤ exp(−a_min²η²δ_𝒦²/4) and |b| ≤ C_{m,𝒦,a}(η²+η⁴). Thus |c₁| ≤ C_{m,𝒦,a}(η²+η⁴)e^{−a_min²η²δ_𝒦²/4} → 0; the simpler η⁴ bound holds for |η|≥1.
 For 𝒦 ⊇ {1..m} the separation hypothesis holds for m ≤ 7 by the computer check of D5(a) only.
-(c) [N] **J0 ensemble (uniform phases): c₁ does not tend to 0.** The tilted moments are Bessel functions decaying
+(c) [N] **J0 ensemble (uniform phases): numerical growth of c₁, large-η limit open.** The tilted moments are Bessel functions decaying
 like (η|Δ|)^{-1/2} while β carries η². Referee (`referee_replay/c1_j0.py`, m = 3, K = 1, separating, gap 0.753):
 max_s|c₁| = 13.3, 128.7, 682.7, 7182, 85063, 453908 at η = 1, 4, 16, 64, 256, 1024 (roughly η^{1.5}), against
 ≤ 3e-10 for the G ensemble at η ≥ 16. The J0 large-η behaviour is **open**. This matters for D8, whose data are J0.
@@ -296,10 +310,10 @@ exp(−(η²/4)Σ_k a_k²|e(kd/N) − 1|²) ≈ exp(−R²d²), R := πη(Σ_k k
 every odd prime), 𝒦 = {1,…,(p−1)/2}, a_k ≡ a. For x, y ∈ (Z/p)^m with occupation vectors N_x, N_y,
 E_θ[e^{iη(ΣV(x_j) − ΣV(y_j))}] = Π_k ω(ηa|ΔS_k|), ΔS_k = Σ_z(N_x − N_y)(z)e(kz/p). If N_x = N_y the weight is 1 and these
 pairs give exactly E_LineC(p,m). Otherwise Σ_{k=1}^{(p−1)/2}|ΔS_k|² = (p/2)‖N_x − N_y‖² ≥ p (Parseval; zero sum;
-‖Δ‖² ≥ 2; symmetric spectrum). G: weight ≤ e^{−η²a²p/4}. J0: arguments ≤ X = 2mηa and |J0(x)| ≤ e^{−βx²} on [0, X],
-β = min(0.2, 0.2676/X²), so weight ≤ e^{−βη²a²p}. With Σ_{x,y}|K(x)K(y)| = p^m:
+‖Δ‖² ≥ 2; symmetric spectrum). G: weight ≤ e^{−η²a²p/4}. J0: arguments ≤ X = 2m|ηa| and |J0(x)| ≤ e^{−βx²} on [0, X],
+β = min(0.2, 0.2676/X²) for X>0 and β=0.2 for X=0, so weight ≤ e^{−βη²a²p}. With Σ_{x,y}|K(x)K(y)| = p^m:
 |E − E_LineC| ≤ p^m e^{−η²a²p/4} (G), ≤ p^m e^{−βη²a²p} (J0). With BGS-TRACE-146,
-E = 2m − 2m²/p + O_m(p^{-3/2}) for m ≥ 5, p > 4^m. ∎
+for fixed m≥5 and fixed nonzero |ηa|, E = 2m − 2m²/p + O_{m,η,a}(p^{-3/2}) as p→∞ through p>4^m. No such expansion follows at ηa=0 or in a varying-coupling limit. ∎
 Remarks. (i) For the G full band the site field is Gaussian with the k = 0 mode missing (a zero-sum constraint): the sites are i.i.d. **up to a global phase that cancels in
 |Tr U^m|²** (v1's "literally i.i.d." was wrong; the zero-sum constraint). (ii) For J0 with ηa ≳ 1 the exponent
 βη²a²p ≈ 0.067p/m² does not improve with η; the error is exponentially small only for p ≫ m³ log p (vacuous at p = 101).
@@ -359,7 +373,7 @@ R ≳ 1.6 at all three primes (p = 401, K = 31, R = 1.60: all m = 3..7 within 1.
 R ≈ 1.2 an m = 3 deviation ≈ −0.08…−0.16 (3–4σ) persists.
 
 **Conjecture D8 [C].** For fixed m, η, a, along K = K(p) with R fixed, lim_{p→∞}E_θ|Tr U^m|² = 2m + F_m(R) exists,
-with F_m(R) → 0 as R → ∞; recovering Line C's −2m²/p term needs F_m(R(p)) = o(1/p), i.e. R → ∞.
+with F_m(R) → 0 as R → ∞. Recovering the Line C coefficient −2m²/p requires a separate joint-limit estimate on the actual discrepancy, not merely fixed-R convergence or R→∞. In particular no sufficiency or necessity equivalence between F_m(R(p))=o(1/p) and R→∞ is established.
 **Caveats (referee):** (1) the collapse rests on **two primes (211, 401)**; p = 101 does not collapse. (2) R is derived
 from the **G-ensemble** pair weight but tested on **J0** data (and D6(c) shows the two ensembles differ at large η).
 (3) "K_* ∝ p^{2/3}" is merely a restatement of "the threshold sits at fixed R" (R ∝ K^{3/2}/p); any log factor is
@@ -481,7 +495,7 @@ Referee replay (copied unchanged into the packet under `referee_replay/`): `core
 **BGS-TRACE-151 — Band-limited random kick: orbit-pair formula and Gauss-weight support** (state: `proved`; ANALYTIC PROOF + NUMERICAL CHECK (1e-10) + LEAN FINITE INSTANCES (|ker(H_m mod 4)|, m=3..6) + INDEPENDENT REFEREE AUDIT). Psi_m(s/D) = sum over xi, xi' in Fix_m = {xi : H_m xi in Z^m} (period-m solutions of q_{j+1}+q_{j-1} = 6 q_j mod 1; same count D_m as Fix S^m, no bijection claimed) of phihat_s(xi) conj phihat_s(xi') prod_k omega_k(eta(S_k(xi)-S_k(xi'))), omega = J0(a|z|) (standard Kluyver average, as in BGS-TRACE-133) or exp(-a^2|z|^2/4). |phihat_s|^2 in {0, |V[4]|/D_m}, support independent of s (Line B Prop R). D_eff = 49, 72, 1681, 4900, 57121 (m=3..7). Orbit form not claimed as new (Boasman-Keating). Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
 
 <a id="claim-152"></a>
-**BGS-TRACE-152 — Band-limited random kick: strong-kick limit B_m^sym at every residue under P_K-separation** (state: `proved`; ANALYTIC PROOF + INDEPENDENT REFEREE AUDIT). If a_k != 0 for k in K and P_K(xi) = (S_k(xi))_{k in K} separates dihedral (Gamma) classes on the support, then lim_{eta->inf} Psi_m(t*) = B_m^sym = D_eff^{-1} sum_{supp}|Gamma xi| for every residue. Iterated limit (N -> infinity first). Quenched-ensemble analogue of Line B Theorem 4. At finite eta Psi_m(t*) is residue dependent and takes values in a range containing 2m; the COE value 2m is not obtained at any fixed m. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
+**BGS-TRACE-152 — Band-limited random kick: strong-kick limit B_m^sym at every residue under P_K-separation** (state: `proved`; ANALYTIC PROOF + INDEPENDENT REFEREE AUDIT). If a_k != 0 for k in K and P_K(xi) = (S_k(xi))_{k in K} separates dihedral (Gamma) classes on the support, then lim_{eta->inf} Psi_m(t*) = B_m^sym = D_eff^{-1} sum_{supp}|Gamma xi| for every residue. Iterated limit (N -> infinity first). Quenched-ensemble analogue of Line B Theorem 4. At finite eta Psi_m(t*) is residue dependent and takes values in a range containing 2m; isolated finite-coupling numerical equality to 2m may occur; this is not COE spectral universality. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
 
 <a id="claim-153"></a>
 **BGS-TRACE-153 — Band-limited random kick: computer-assisted instances m=3..7 (B^sym values, Gamma-separation, K=1 collisions)** (state: `proved`; COMPUTER-ASSISTED (exact integer and 60-digit checks) + INDEPENDENT REFEREE REPLAY; second exact replay completed on 26 December). B_m^sym = 235/49, 61/12, 15801/1681, 27417/2450, 788019/57121 (m=3..7). Multiset => Gamma-class on Fix_m checked exactly for m <= 7, so K = {1..m} and K = {1,2} separate Gamma-classes for m <= 7. K = {1}: separates on the support for m = 3, 5, 7 (gaps 0.753, 1.936e-3, 3.685e-5); m = 4 and 6 have one collision group each (2 and 26 Gamma-classes, half-turn invariant; listed sequences Lean-certified as orbits, support/distinctness/completeness checked in Python). Non-separation is necessary, not sufficient, for residue dependence of the limit (m=4, K=1: 175/36 at all residues; m=6, K=1: (53586 ± 504 sqrt(5))/4900). eta-threshold tables are N -> infinity values only. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
@@ -499,19 +513,19 @@ Referee replay (copied unchanged into the packet under `referee_replay/`): `core
 **BGS-TRACE-157 — 1/N coefficient: Gamma-diagonal part vanishes; oddness in the residue** (state: `proved`; ANALYTIC PROOF + NUMERICAL CHECK (Gamma-diagonal part <= 1e-12; residue sum 0 to 1e-11) + INDEPENDENT REFEREE RE-DERIVATION). c_1 = (2/pi) Im sum phihat(xi) conj phihat(xi') E[G(xi) conj G(xi') beta(xi)], beta = i eta h_0 sum v''(xi_i) - eta^2 v'^T H^{-1} v'. (a) The pairs xi' in Gamma xi contribute zero (both ensembles). (e) c_1(-N mod g'_m) = -c_1(N mod g'_m), so c_1 averages to 0 over residues and cannot equal -2m^2 uniformly in N; for single residues and some eta, c_1 = -2m^2 is not excluded. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
 
 <a id="claim-158"></a>
-**BGS-TRACE-158 — 1/N coefficient, Gaussian ensemble: c_1 -> 0 as eta -> infinity under Gamma-separation** (state: `conditional`; CONDITIONAL on P_K-separation of Gamma-classes (unconditional for m <= 7 once BGS-TRACE-153 is promoted); ANALYTIC PROOF + EXACT TABLES m=3..6). G ensemble only. Tilted expectation f*b with f = prod exp(-a_k^2 eta^2 |Delta S_k|^2/4) and b real, polynomial of degree 4 in eta; if P_K separates Gamma-classes with gap delta, |c_1| <= C_m eta^4 exp(-a_min^2 eta^2 delta^2/4) -> 0. Separation holds for K containing {1..m} or {1,2} only for m <= 7 (computer check, BGS-TRACE-153). Non-separating K: c_1 grows (m=4, K=1: c_1 = +-0.302 eta^2). Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
+**BGS-TRACE-158 — 1/N coefficient, Gaussian ensemble: c_1 -> 0 as eta -> infinity under Gamma-separation** (state: `conditional`; CONDITIONAL on P_K-separation of Gamma-classes (unconditional for m <= 7 once BGS-TRACE-153 is promoted); ANALYTIC PROOF + EXACT TABLES m=3..6). G ensemble only. Tilted expectation f*b with f = prod exp(-a_k^2 eta^2 |Delta S_k|^2/4) and b real, polynomial of degree 4 in eta; if P_K separates Gamma-classes with gap delta and |eta|>=1, |c_1| <= C_{m,K,a} eta^4 exp(-a_min^2 eta^2 delta^2/4) -> 0. Separation holds for K containing {1..m} or {1,2} only for m <= 7 (computer check, BGS-TRACE-153). Non-separating K: c_1 grows (m=4, K=1: c_1 = +-0.302 eta^2). Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
 
 <a id="claim-159"></a>
 **BGS-TRACE-159 — 1/N coefficient for uniform phases (J0) at large eta** (state: `open`; OPEN (numerics by independent referee)). Open. Numerically c_1 does not tend to 0 for the J0 ensemble: m=3, K=1 (separating): max_s|c_1| = 13.3, 128.7, 682.7, 7182, 85063, 453908 at eta = 1, 4, 16, 64, 256, 1024 (about eta^1.5). Closure: an asymptotic for the Bessel-tilted moments. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
 
 <a id="claim-160"></a>
-**BGS-TRACE-160 — Full-band random kick equals the maximal random-phase ensemble up to p^m exp(-c p)** (state: `proved`; ANALYTIC PROOF + EXACT ENUMERATION (p = 5..13) + INDEPENDENT REFEREE AUDIT). K = {1..(p-1)/2}, a_k = a, odd prime p: |E - E_LineC(p,m)| <= p^m exp(-eta^2 a^2 p/4) (G) and <= p^m exp(-beta eta^2 a^2 p), beta = min(0.2, 0.2676/(2 m eta a)^2) (J0). With BGS-TRACE-146 (prime p > 4^m): E = 2m - 2m^2/p + O_m(p^{-3/2}) for m >= 5. Only a transfer of Line C, not a new COE theorem. G full band: sites iid up to a global phase that cancels. J0 bound useful only for p >> m^3 log p. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
+**BGS-TRACE-160 — Full-band random kick equals the maximal random-phase ensemble up to p^m exp(-c p)** (state: `proved`; ANALYTIC PROOF + EXACT ENUMERATION (p = 5..13) + INDEPENDENT REFEREE AUDIT). K = {1..(p-1)/2}, a_k = a, odd prime p: |E - E_LineC(p,m)| <= p^m exp(-eta^2 a^2 p/4) (G) and <= p^m exp(-beta eta^2 a^2 p), beta = min(0.2, 0.2676/(2 m eta a)^2) (J0). With BGS-TRACE-146: for fixed m≥5 and fixed nonzero eta*a, E = 2m - 2m^2/p + O_{m,eta,a}(p^{-3/2}); not at zero or varying coupling. Only a transfer of Line C, not a new COE theorem. G full band: sites iid up to a global phase that cancels. J0 bound useful only for p >> m^3 log p. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
 
 <a id="claim-161"></a>
 **BGS-TRACE-161 — Intermediate band K = kappa N** (state: `open`; OPEN (SKETCH)). Sketch only: needs a lower bound min_{Delta} sum_{k<=K}|Delta_hat(k)|^2 >= c N^gamma over admissible Delta (super-resolution / partial-Fourier smallest singular value on the N-th roots of unity with multiplicities). Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
 
 <a id="claim-162"></a>
-**BGS-TRACE-162 — Crossover conjecture: R-scaling of the band-limited deviation and the mode threshold** (state: `open`; OPEN / CONJECTURE (NUMERICAL DIAGNOSTICS ONLY)). Conjecture: with R = pi eta (sum k^2 a_k^2)^{1/2}/p fixed, lim_p E = 2m + F_m(R), F_m(R) -> 0 as R -> infinity; Line C's -2m^2/p needs R -> infinity. Numerics (J0, eta a = 2, Monte Carlo, p = 101, 211, 401): collapse at p = 211 and 401 only; deviations below MC error for R >~ 1.6 (K ~ 12, 20, 31). Caveats: two primes; R derived from the G weight but tested on J0 data; K_* ~ p^{2/3} only restates fixed R; R_* depends on the MC precision. Line C's chi^2/dof ~ 967 for its 7-mode kick is consistent with an effectively single-mode regime (K_eff = 1.04, R = 0.39); numerical record, not derived from fixed-m results. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
+**BGS-TRACE-162 — Crossover conjecture: R-scaling of the band-limited deviation and the mode threshold** (state: `open`; OPEN / CONJECTURE (NUMERICAL DIAGNOSTICS ONLY)). Conjecture: with R = pi eta (sum k^2 a_k^2)^{1/2}/p fixed, lim_p E = 2m + F_m(R), F_m(R) -> 0 as R -> infinity; Recovering Line C's -2m^2/p needs a separate joint-limit bound; equivalence with R -> infinity is not proved. Numerics (J0, eta a = 2, Monte Carlo, p = 101, 211, 401): collapse at p = 211 and 401 only; deviations below MC error for R >~ 1.6 (K ~ 12, 20, 31). Caveats: two primes; R derived from the G weight but tested on J0 data; K_* ~ p^{2/3} only restates fixed R; R_* depends on the MC precision. Line C's chi^2/dof ~ 967 for its 7-mode kick is consistent with an effectively single-mode regime (K_eff = 1.04, R = 0.39); numerical record, not derived from fixed-m results. Does not prove BGS-TRACE-005 or BGS-BGS-001; says nothing about eigenvalue statistics beyond the second moment of Tr U^m at fixed m.
 
 ## Exact collision check (26 December)
 

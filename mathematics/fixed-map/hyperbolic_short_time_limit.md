@@ -78,7 +78,7 @@ If \(\rho\) is not dihedral, the undirected edge sets differ, so the phase diffe
 \]
 has some coefficient \(\pm\beta^{-1}\) in front of a product \(x_i x_j\) with \(i\neq j\). There is no square term. Since \(\gcd(\beta,N)=1\), that coefficient is a unit. The bilinear lemma of `BGS-TRACE-128`, Section 2, bounds the character sum by \(N^{m-1}\). The same arithmetic as in that section produces the error \(m!(1+m(m-1))/N\).
 
-The limit \(2m\) is the limit of the main term. The logarithmic window is the estimate \(m!\le m^m\) already recorded in `BGS-TRACE-128`. A positive power of \(N\) overtakes the hypothesis \(m!=o(N)\), so the bound does not reach \(m\le N^{\alpha}\).
+For fixed \(m\), the main term tends to \(2m\). In the stated logarithmic window with varying \(m=m(N)\), the absolute difference from \(2m\) tends to zero. The logarithmic window is the estimate \(m!\le m^m\) already recorded in `BGS-TRACE-128`. A positive power of \(N\) overtakes the hypothesis \(m!=o(N)\), so the bound does not reach \(m\le N^{\alpha}\).
 
 ## 3. The perturbative window
 

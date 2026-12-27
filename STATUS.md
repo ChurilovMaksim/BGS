@@ -18,8 +18,8 @@ Registry schema `bgs-claims-v1`; registry updated
 
 | Registered state | Claims |
 |---|---:|
-| proved | 1508 |
-| verification-pending | 14 |
+| proved | 1513 |
+| verification-pending | 9 |
 | conditional | 24 |
 | open | 42 |
 | refuted | 1 |
@@ -44,8 +44,8 @@ external refereeing. The complete per-claim surface is the generated
 | LOOP | 0 | 0 | 1 | 0 | 0 | 1 |
 | RES | 22 | 0 | 0 | 1 | 0 | 23 |
 | RET | 3 | 0 | 1 | 0 | 0 | 4 |
-| TRACE | 1406 | 14 | 20 | 38 | 1 | 1479 |
-| **Total** | 1508 | 14 | 24 | 42 | 1 | **1589** |
+| TRACE | 1411 | 9 | 20 | 38 | 1 | 1479 |
+| **Total** | 1513 | 9 | 24 | 42 | 1 | **1589** |
 
 ## Open programme obligations
 
@@ -101,7 +101,7 @@ rendered in full in the [claim registry](record/claim_registry.md).
 ## Corrections
 
 Errata registry schema `bgs-errata-v1`; updated
-**2026-12-27**; **71 registered entries**.
+**2026-12-27**; **81 registered entries**.
 The status authority for corrections is
 `record/retractions.md`; the generated reader-facing index
 is [`ERRATA.md`](ERRATA.md).

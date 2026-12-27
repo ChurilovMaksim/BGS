@@ -147,6 +147,10 @@ The trace \(\operatorname{Tr}(T_N(v)^*T_N(w))\) equals \(N\) if \(v\equiv w\pmod
 \[
 \Bigl\lVert\sum_v a_v T_N(v)\Bigr\rVert_{\mathrm{HS}}^2=N\sum_v\lvert a_v\rvert^2.
 \]
+Here the sum on the right is over distinct residue labels
+\(v\in(\mathbb Z/N\mathbb Z)^2\); if a coefficient list is initially
+indexed by integer modes, coefficients at congruent labels must first be
+added before taking squared absolute values.
 
 **Lemma (Egorov).** \(M_NT_N(a,b)M_N^{-1}=T_N(S(a,b))\).
 
@@ -180,7 +184,20 @@ T_N(w)M_N^m T_N(-w)=e_N(-\psi_m(w))\,T_N((I-S^m)w)\,M_N^m.
 \]
 Taking traces yields the displayed formula whenever a preimage \(w\) exists. If \(w'=w+k\) with \(S^m k=k\), the cross terms in \(\omega(w',S^m w')\) cancel, so the phase is constant on the coset.
 
-The image is contained in the symplectic orthogonal \(K_m^\perp\). For the reverse inclusion, the first isomorphism theorem gives \(\lvert\operatorname{Im}(I-S^m)\rvert=N^2/\lvert K_m\rvert\). A subgroup of \((\mathbb Z/N\mathbb Z)^2\) is the reduction of the image of a \(2\times 2\) integer matrix, and elementary row and column operations put that matrix in Smith form \(\operatorname{diag}(d_1,d_2)\) with \(d_1\mid d_2\). Hence the subgroup is isomorphic to \(\mathbb Z/\gcd(d_1,N)\times\mathbb Z/\gcd(d_2,N)\), and the group of homomorphisms into \(\mathbb Z/N\mathbb Z\) has the same order. The map \(g\mapsto\omega(g,\cdot)\) from \((\mathbb Z/N\mathbb Z)^2\) to that dual therefore has image of size at most \(\lvert K_m\rvert\), which means \(\lvert K_m^\perp\rvert\ge N^2/\lvert K_m\rvert\). The two inclusions force \(\operatorname{Im}(I-S^m)=K_m^\perp\).
+The image is contained in the symplectic orthogonal \(K_m^\perp\).
+The first isomorphism theorem gives
+\(\lvert\operatorname{Im}(I-S^m)\rvert=N^2/\lvert K_m\rvert\).
+To prove the reverse inclusion, use finite character orthogonality on
+\(G=(\mathbb Z/N\mathbb Z)^2\):
+\[
+\sum_{v\in G}\sum_{k\in K_m}e_N(\omega(v,k))
+ = N^2 = |K_m|\,|K_m^\perp|.
+\]
+The first equality follows because the inner character summed over \(v\)
+vanishes unless \(k=0\), by nondegeneracy of the standard symplectic form
+over \(\mathbb Z/N\mathbb Z\). Summing in the other order gives the
+second equality. Thus the contained image and \(K_m^\perp\) have the
+same finite cardinality, hence are equal.
 
 If \(v\notin K_m^\perp\), some \(k\in K_m\) has \(\omega(k,v)\ne 0\). Then \(T_N(k)\) commutes with \(M_N^m\), while \(T_N(k)T_N(v)T_N(-k)=e_N(\omega(k,v))T_N(v)\). The trace of \(T_N(v)M_N^m\) equals \(e_N(\omega(k,v))\) times itself, so the trace vanishes.
 

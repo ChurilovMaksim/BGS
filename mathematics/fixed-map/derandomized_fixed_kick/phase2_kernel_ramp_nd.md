@@ -99,8 +99,8 @@ Let p be prime, p ∤ M, and A: μ_{p^e} → Q(ζ_M) with Σ_w A(w)·w = 0. Then
 *Corollary.* If A is supported on fewer than p points, then A ≡ 0. If all prime factors of the order of the roots exceed the support size, every vanishing sum vanishes formally (iterate over primes; this is the Lam–Leung / Conway–Jones mechanism in its easiest regime).
 
 ### C3. Galois covariance and the absence of hidden symmetries [P + finite computation]
-- S(aξ) = σ_a(S(ξ)) for a ≡ 1 (mod 4), and multiplication by odd a preserves 𝒮. So rational S-equalities are Galois-stable. This is the only source of "arithmetic" coincidences apart from symbol symmetries.
-- *Symbol symmetries.* Look for affine maps θ ↦ aθ + b on (1/n)Z/Z that preserve the aliased symbol f_n. They exist only for n = 7, where f ≡ 9/10 is constant on (1/7)Z and every unit a works.
+- S(aξ) = σ_a(S(ξ)) for a ≡ 1 (mod 4) that is also a unit modulo the joint cyclotomic conductor, and multiplication by such a preserves 𝒮. So rational S-equalities are Galois-stable. This is one source of arithmetic coincidences; it does not classify all other coincidences.
+- *Symbol symmetries.* Look for affine maps θ ↦ aθ + b on (1/n)Z/Z that preserve the aliased symbol f_n. The nonidentity symmetries exist only for n = 7, where f ≡ 9/10 is constant on (1/7)Z and every unit a and grid shift work. The independent 2026-12-27 replay checked all unit a and all grid shifts b=j/n for n≤40. For n≥19 the unaliased Fourier pair of modulus |c₁| is unique, forcing a≡±1 mod n. The + case forces b=0 via c₁≠0; the − case would force e(b)=(10+i)/(10−i) or its inverse, a Gaussian rational that is not a fourth root of unity and hence not a root of unity in Q(i). This excludes further nonidentity symmetries.
   - For n ≤ 400 this is an exhaustive computation (logs/alias_symmetry.log; Lean `only_n7_has_symmetries` covers n ≤ 60).
   - For n ≥ 19 there is no aliasing. |c_k| = |c_1| forces a ≡ ±1. Since (10−i)/(10+i) is not a root of unity (its norm-1 Gaussian prime ratio is not a unit), a = 1 and b = 0.
 - *Shifted-symbol structure (odd m).* Over 800, c̃_{±7} = (−360, 0) [ref23-fix], and every other real part lies in {0, −20, −40}. So Σ_{k∉±7} 2|Re c̃_k| = 320 < 360 (Lean `big_weight_separation`). The equal-coefficient classes of c̃ are {7,−7}, {6,−8}, {8,−6}, {5,−9}, {−5,9}, and every other k is alone (Lean `coefficient_classes`).
@@ -123,7 +123,7 @@ Let p be prime, p ∤ M, and A: μ_{p^e} → Q(ζ_M) with Σ_w A(w)·w = 0. Then
 
 **Proof.**
 - (i) By the Addendum, S(½+x) = Σ_{k∈K} c̃_k Σ_j e(kx_j/h) with x_j ∈ F_h. In S(ξ) − S(ξ′), at most 28m roots of unity of order h appear, with coefficients in Q(i). Since h > 28m, C2 applies.
-- (iii) Write x_j = Tr(λ^j x) = Aμ^j + Bμ^{−j} over F_{h²} (μ an eigenvalue of λ, of order m). Then x_j = v has at most 2 solutions j for each v. At a point P the weight is −0.45·c₇(P) − r with r ∈ [0, 0.4], where c₇(P) = #{(±7, j) hitting P}, by C3. So formal equality determines c₇(·), hence the multiset {±7x_j}, hence {±x_j} (7 is invertible mod h). A partner x′ is determined by (x′₀, x′₁) ∈ {±x_j}², which gives at most 4m² partners.
+- (iii) Write x_j = Tr(λ^j x) = Aμ^j + Bμ^{−j} over F_{h²} (μ an eigenvalue of λ, of order m). For a nonzero initial point, the quadratic equation in μ^j gives at most two such solutions when both coefficients are nonzero; the zero initial point is excluded from that observation. This observation is not used in the partner bound below. At a point P the weight is −0.45·c₇(P) − r with r ∈ [0, 0.4], where c₇(P) = #{(±7, j) hitting P}, by C3. So formal equality determines c₇(·), hence the multiset {±7x_j}, hence {±x_j} (7 is invertible mod h). A partner x′ is determined by (x′₀, x′₁) ∈ {±x_j}², which gives at most 4m² partners.
 - (ii) Call x generic if it satisfies:
   - G1: the 14m points kx_j are pairwise distinct and nonzero;
   - G2: x_a + x_b = x_{j−1} + x_{j+1} only for {a,b} = {j−1, j+1}.

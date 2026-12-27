@@ -1,0 +1,58 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "TRACE099 independently reviewed twice and adopted within exact auxiliary bounds; TRACE140 scoped proof audit; two open boundaries status-only. Historical integrity failure retained.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-099",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch8_20261227/trace099-136140.md",
+      "finite_replay": "computations/verification/replay_legacy_trace099_136140.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Auxiliary symplectic powers o(N^(1/5)) with all factors of growing-power moments of length at least 3; first and second powers retain the separate fixed-length joint law of TRACE-098. Generic fixed bilinear seed dimension b, A invertible and A^T≠±A, powers o(N^(1/(6b))) with actual complex Gauss phases. Disk convergence in distribution on fixed compact subsets; no full-disk moments, microscopic absorption or original map. Two independent analytic reconstructions and finite exact controls.",
+      "supplemental_audits": [
+        "record/audits/legacy_batch7_20261227/trace094099.md"
+      ],
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace099_exact_coefficients.py"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-136",
+      "registered_state": "open",
+      "independent_analytic_review": "STATUS_ONLY_OPEN_NOT_PROVED",
+      "audit": "record/audits/legacy_batch8_20261227/trace099-136140.md",
+      "finite_replay": null,
+      "finite_replay_status": "not_applicable_open",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Reviewed conjectural/diagnostic scope only; no identification of actual evolution or full proof."
+    },
+    {
+      "id": "BGS-TRACE-137",
+      "registered_state": "open",
+      "independent_analytic_review": "STATUS_ONLY_OPEN_NOT_PROVED",
+      "audit": "record/audits/legacy_batch8_20261227/trace099-136140.md",
+      "finite_replay": null,
+      "finite_replay_status": "not_applicable_open",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Reviewed conjectural/diagnostic scope only; no identification of actual evolution or full proof."
+    },
+    {
+      "id": "BGS-TRACE-140",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch8_20261227/trace099-136140.md",
+      "finite_replay": "computations/verification/replay_legacy_trace099_136140.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent Haar position-momentum occupancy and zero-class combinatorics, exact 88 boxes; λ^m=1 allowed without assuming invertible I−λC; finite Lean integers only, no actual-map or Heisenberg law."
+    }
+  ]
+}

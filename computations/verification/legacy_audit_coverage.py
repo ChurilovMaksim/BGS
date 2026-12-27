@@ -9,6 +9,7 @@ if not __debug__:
 import argparse
 import hashlib
 import json
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -22,7 +23,12 @@ def coverage(root):
         raise ValueError("Duplicate registry IDs")
     batches=[]
     reviewed={}
-    for path in sorted((root/"record/audits").glob("legacy_batch*/review_receipt.json")):
+    def receipt_order(path):
+        number=re.match(r"legacy_batch(\d+)(?:_|$)",path.parent.name)
+        if not number:
+            raise ValueError("Malformed legacy batch number: "+path.parent.name)
+        return int(number.group(1)),str(path)
+    for path in sorted((root/"record/audits").glob("legacy_batch*/review_receipt.json"),key=receipt_order):
         b=json.loads(path.read_text())
         if b["schema"]!="bgs-legacy-proof-review-receipt-v1":
             raise ValueError(f"Unexpected receipt schema: {path}")

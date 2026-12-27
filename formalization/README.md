@@ -776,3 +776,12 @@ must be distinguished from a fresh aggregate build.
 rational envelope and compares both adjacent decimal bounds. This is a
 finite rational constituent, not a formalization of the analytic trace
 estimate or BGS. Exact-head compilation remains required.
+
+### Later historical audit: algebraic counterexample guards
+
+[LegacyAuditCounterexamples](Bgs/LegacyAuditCounterexamples.lean) records
+the scalar fourth-order Bessel-discrepancy algebra in TRACE-129, the
+ramified-prime determinant calculation in TRACE-131, and the exact
+negative unguarded remainder in TRACE-134. These are narrow rational or
+integer proof constituents, not formalization of the operator asymptotics.
+Exact-head compilation is required.

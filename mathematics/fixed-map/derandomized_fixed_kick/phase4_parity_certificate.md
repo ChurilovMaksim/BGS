@@ -126,7 +126,7 @@ Every 3rd row is shown below. Columns: ρ_I and C_I (summed over a); the ratio o
  1 − ½mσ²η² ≤ χ_m(η) and |χ_m(η)| ≤ C_I ρ_I^{m−1}, with C_I, ρ_I from the row containing η.
 
 **Non-claim [ref8-fix].** The upper bound is < 1 only for m ≥ m⁺(η) (≈ 1.4·10⁵ at η = 1, ≈ 6·10³ at η = 5, 10²–10³ for η ≳ 15). It is a qualitative decay statement with explicit but large thresholds and gives no information at m ≤ 13, i.e. at the m where the numerics live, nor (for η ≲ 10) at the NSW-prime m of Theorem N.
-In particular 2m|χ_m(η)| ≤ 2mC_Iρ_I^{m−1}, which is ≤ δ for m ≥ m^+ (column m+(.01) for δ = 0.01).
+In particular 2m|χ_m(η)| ≤ 2mC_Iρ_I^{m−1}. The threshold m⁺ in the table is for C_Iρ_I^{m−1}≤δ only; to bound 2m|χ_m| by δ one must solve the stronger inequality 2m C_Iρ_I^{m−1}≤δ, with a separate threshold.
 - The lower window m ≤ 2δ/(σ²η²) (column m_lo(.99)) is nonempty only for η ≲ 7 at δ = 0.01.
 - The Gaussian scale m_gauss is shown for comparison only; per the referee it is meaningful only for η ≲ 25.
 

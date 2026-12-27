@@ -53,7 +53,19 @@ where \(V(z)=\sum_{j<m}e_p(k\,q(S^j z))\). Consequently the degree-two jet of th
 \]
 with \(\sigma_{\mathrm{diag}}\) the energy of the diagonal modes. The same jet is \(1-m(\sigma_{\mathrm{diag}}-\sigma_0)\eta^2\) when zero modes are present. This is the degree-two jet of \(\exp(-m(\sigma_{\mathrm{diag}}-\sigma_0)\eta^2)\).
 
-**Boundary.** The identity \(\mathbb E\lvert\operatorname{Tr} U^m\rvert^2=N^2\exp(-m(\sigma-\sigma_0)\eta^2)\) is not proved for \(\eta^2\sigma m\) of order one. Inside the window \(m B\lvert\eta\rvert\le 1\) of `BGS-TRACE-126`, that exponential and the proved quadratic differ by at most \(\mu^2 e^{\mu}/2\) with \(\mu=m(\sigma-\sigma_0)\eta^2=O(1/m)\), so both lie within the remainder of that note of the expectation. At a scalar return the same quadratic is the jet of Theorem 3. The degree-four gap is the number of non-permutation solutions of \(U_a+U_b=U_c+U_d\). That excess vanishes at the primes \(7\), \(31\), \(41\) and \(47\), and it does not vanish at \(11\). The rows \(\ell=+1\) and \(\ell=-1\) each have energy \(9/160000\), hence \(9/80000\) together. They are the only modes that can break position conjugation. Their smallness is why a COE regime can persist, and it is not a proof of a COE limit or of a CUE crossover. The asymmetry between \(N=201\) and \(N=203\) is not treated. `BGS-TRACE-005` and `BGS-BGS-001` remain open.
+**Boundary.** The quantum exponential identity is not proved at order-one
+\(\eta^2\sigma m\). In the window \(mB|\eta|\le1\) the normalized quantum
+error from the exponential is bounded by the normalized quadratic remainder
+of BGS-TRACE-126 **plus** \(\mu^2e^\mu/2\), where
+\(\mu=m(\sigma-\sigma_0)\eta^2\). At a scalar return, the quadratic jet
+agrees with Theorem 3 only after restricting the quantum kick to the
+position-diagonal modes and using their energy. The phasor fourth-moment
+excess is the number of non-permutation coincidences, not the full
+Bessel/exponential quartic discrepancy (see Section 5). The two momentum
+rows each have energy \(9/160000\); this identifies the weight that may break
+position conjugation, not a reason establishing a COE regime or CUE
+crossover. The asymmetry between \(N=201\) and \(N=203\) is not treated.
+BGS-TRACE-005 and BGS-BGS-001 remain open.
 
 ## 2. Scalar return and time one
 
@@ -116,7 +128,7 @@ and the average of \(\lvert\Delta V_r\rvert^2\) is \(2m\) for every non-zero mod
 
 The rows are distinct for every prime in the certificate. In general \(U_j=U_\ell\) would mean that \(S^j-S^\ell\) has first row zero, hence determinant zero, hence \(\operatorname{tr}(S^{j-\ell})\equiv 2\pmod p\). The verifier records the quadruple count rather than relying on that trace condition alone.
 
-## 5. The degree-four gap
+## 5. Phasor fourth-moment excess and the actual quartic discrepancy
 
 The fourth moment \(p^{-2}\sum_z\lvert V\rvert^4\) equals the number of quadruples \((a,b,c,d)\) with \(U_a+U_b=U_c+U_d\). If the rows are pairwise distinct, the permutation solutions \(\{c,d\}=\{a,b\}\) number \(2m^2-m\). Any further solution is an additive coincidence of the orbit. The certificate values are:
 
@@ -129,13 +141,46 @@ The fourth moment \(p^{-2}\sum_z\lvert V\rvert^4\) equals the number of quadrupl
 | 41 | 5 | 45 | 45 | 0 |
 | 47 | 23 | 1035 | 1035 | 0 |
 
-Where the excess vanishes, the fourth moment is the Wick count \(2m^2-m\). Where it does not, the Bessel average lies above the exponential once \(\eta^2 m\) is of order one. At \(p=11\), order \(12\), and \(\lambda=m\sigma_{\mathrm{diag}}\eta^2=1\), the programs record a ratio greater than \(1.1\). At \(p=31\) and \(p=47\), where the excess vanishes, the same ratio at \(\lambda=1\) stays within three percent of \(1\). Neither numerical row is the missing estimate that would promote the exponential to an identity.
+Where the excess vanishes, the phasor fourth moment is exactly the
+permutation count \(2m^2-m\). This is not the quartic coefficient discrepancy
+between the Bessel product and the Gaussian exponential. To see this, take
+nonzero modes only, write \(a_r=|c_r|^2\) and
+\(A_r=|V_r(z)-V_r(z')|^2\) for independent uniform orbit labels \(z,z'\).
+The Bessel series gives
+\[
+J_0(2\eta\sqrt{a_rA_r})
+=1-\eta^2a_rA_r+\tfrac14\eta^4a_r^2A_r^2+O(\eta^6).
+\]
+Using \(\mathbb E A_r=2m\), the quartic coefficient of the difference
+from \(\exp(-2m\eta^2\sum_r a_r)\) is
+\[
+\sum_r a_r^2(\mathbb E A_r^2/4-2m^2)
++\sum_{r<s}a_ra_s(\mathbb E A_rA_s-4m^2).
+\]
+Independence of the two labels and centering the phasors give
+\[
+\begin{aligned}
+\mathbb E A_r^2&=2\mathbb E|V_r|^4+4m^2+2|\mathbb E V_r^2|^2,\\
+\mathbb E A_rA_s&=2\mathbb E(|V_r|^2|V_s|^2)+2m^2
+ +2|\mathbb E V_rV_s|^2+2|\mathbb E V_r\overline{V_s}|^2 .
+\end{aligned}
+\]
+Thus even for one mode the discrepancy is
+\(\frac12|c_r|^4(\mathrm{excess}-m+|\mathbb E V_r^2|^2)\).
+At \(p=7,m=3\) the excess and pseudo-covariance vanish but this coefficient
+is nonzero. The exact full diagonal-family quartic discrepancies at
+\(p=7,m=3\) and \(p=31,m=15\), respectively, are
+\(39661731/409600000000\) and \(-2637177771/16384000000\), despite zero
+phasor excess in both cases. These are finite exact arithmetic controls,
+not order-one coupling estimates. At order-one coupling the ratios reported
+by the original numerical experiment remain finite observations; no
+general sign or exponential identity follows.
 
 The momentum row \(\ell=1\) has scaled energy \(\sum 25 r(k)^2=900\), hence energy \(900/4000^2=9/160000\). The row \(\ell=-1\) has the same energy, so the two rows together have energy \(9/80000\). Position conjugation fixes every \(\ell=0\) mode and moves the \(\ell=\pm 1\) modes. That per-row energy is the exact weight of the breaking. The rows of the table at \(11\), \(31\), \(41\) and \(47\) are Python and C++ counts. Lean certifies the quadruple counts only at \(5\) and \(7\), and it does not certify that \(12\) is the minimal order at \(p=11\). A limit shape for the form factor at times of order \(N\), whether orthogonal or unitary, is not deduced from it.
 
 ## 6. Self-audit
 
-The factor \(J_0\) is an average over a phase, not an eigenvalue of the propagator. Theorem 3 is an identity for the classical position-diagonal orbit sum. It is not an identity for the quantum sixteen-phase average \(\mathbb E\lvert\operatorname{Tr} U^m\rvert^2/N^2\). The several-time quantum product \(\prod_j\exp(i\eta A_j)\) is not the exponential of the sum, and it is not claimed to equal the orbit sum. They share the value \(Z_m\) at \(\eta=0\) and the same order-two coefficient at a scalar return; the gap is not given a uniform bound of size \(o(N^2)\) for \(\eta^2 m\) of order one.
+The factor \(J_0\) is an average over a phase, not an eigenvalue of the propagator. Theorem 3 is an identity for the classical position-diagonal orbit sum. It is not an identity for the quantum sixteen-phase average \(\mathbb E\lvert\operatorname{Tr} U^m\rvert^2/N^2\). The several-time quantum product \(\prod_j\exp(i\eta A_j)\) is not the exponential of the sum, and it is not claimed to equal the orbit sum. They share the value \(Z_m\) at \(\eta=0\) and the same order-two coefficient at a scalar return for the position-diagonal restriction; the gap is not given a uniform bound of size \(o(N^2)\) for \(\eta^2 m\) of order one.
 
 The independent referee audit of 29 October 2026 recorded the following Monte Carlo of \(\mathbb E\lvert\operatorname{Tr} U^m\rvert^2/N^2\) at \(m=\operatorname{ord}(S\bmod N)\), beside the Bessel average of Theorem 3, a classical Monte Carlo of the orbit sum, and \(\exp(-m\eta^2(\sigma-\sigma_0))\). The three couplings are \(\eta=1/2\), \(1\) and \(2\). This table is numerical evidence from that audit. It was not re-executed by the certificates of this note.
 
@@ -147,7 +192,7 @@ The independent referee audit of 29 October 2026 recorded the following Monte Ca
 | 41 | 5 | 0.593, 0.1154, 0.0088 | 0.595, 0.116, 0.006 | 0.594, 0.1162, 0.0077 | 0.597, 0.127, 0.0003 |
 | 199 | 9 | 0.395, 0.032, 0.0011 | 0.391, 0.021, 0.001 |  | 0.395, 0.024, 0 |
 
-The quantum column tracks the Bessel column at the zero-excess primes \(7\) and \(41\) for small \(\lambda\), and at \(N=199\), \(m=9\), with \(\eta=1/2\) (quantum \(0.395\) vs Bessel \(0.391\)); at \(\eta=1\) on that row the quantum value \(0.032\pm 0.002\) differs from Bessel \(0.021\pm 0.001\). At \(N=11\), \(m=12\), and at \(N=29\), \(m=10\), the quantum average and the Bessel average differ by ≈1.7 and by up to ≈6 respectively (\(\eta=2\)). The exponential tracks the Bessel average only for \(\lambda\lesssim 1\) at zero excess. None of these rows promotes Theorem 3 to a quantum identity.
+The quantum column tracks the Bessel column at the zero-excess primes \(7\) and \(41\) for small \(\lambda\), and at \(N=199\), \(m=9\), with \(\eta=1/2\) (quantum \(0.395\) vs Bessel \(0.391\)); at \(\eta=1\) on that row the quantum value \(0.032\pm 0.002\) differs from Bessel \(0.021\pm 0.001\). At \(N=11\), \(m=12\), and at \(N=29\), \(m=10\), the quantum average and the Bessel average differ by ≈1.7 and by up to ≈6 respectively (\(\eta=2\)). In the listed zero-excess numerical cases, the exponential was close to the Bessel average for small \(\lambda\). None of these rows promotes Theorem 3 to a quantum identity.
 
 The exponential \(\exp(-m\sigma\eta^2)\) is the degree-two jet, and it is the exact Bessel average of a complex Gaussian whose second moment equals \(2m\). The orbit is not that Gaussian whenever the quadruple excess is positive. A bound \(\lvert\mathbb E\lvert\operatorname{Tr}\rvert^2-N^2 e^{-\mu}\rvert\le N^2\varepsilon(\mu)\) with \(\varepsilon(\mu)\to 0\) for each fixed \(\mu\), uniformly in the prime, is not proved. The window \(m B\lvert\eta\rvert\le 1\) remains the one in which `BGS-TRACE-126` controls the quantum expectation.
 

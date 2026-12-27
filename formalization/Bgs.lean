@@ -588,3 +588,5 @@ import Bgs.Fm024027Elementary
 import Bgs.Trace024027Elementary
 
 import Bgs.LegacyTrace084Bound
+
+import Bgs.LegacyAuditCounterexamples

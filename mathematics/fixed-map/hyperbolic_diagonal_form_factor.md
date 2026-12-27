@@ -236,7 +236,15 @@ with \(\lvert\theta\rvert\le 1\). There are \(m(m-1)/2\) pairs \((j,k)\) and the
 
 For the diagonal modes, \(\omega((0,\ell),S^\delta(0,\ell))=-\ell^2\beta v_\delta\). The phase therefore sees \(\beta\) and the companion sequence \(v_\delta\), not the trace alone. The image condition sees the whole matrix \(S\).
 
-Now let \(S^m\equiv I\pmod p\). The image of \(I-S^m\) is \(\{0\}\), and \(\lvert K_m\rvert=p^2\). A symbol mode lies in that image precisely when it is \(0\) modulo \(p\), that is, when \(p\) divides its frequency. For \(1\le\delta<m\) the matrix \(S^\delta-I\) is invertible, so \((S^j-S^k)v\equiv 0\) if and only if \(v\equiv 0\). On those modes the cocycle and the Gauss phase both vanish, and \(\theta=1\). On every other mode \(\theta=0\). The parenthesis collapses to \(-m(\sigma-\sigma_0(p))\), which is Theorem 5.
+Now let \(S^m\equiv I\pmod p\). The image of \(I-S^m\) is \(\{0\}\), and \(\lvert K_m\rvert=p^2\). A symbol mode lies in that image precisely when it is \(0\) modulo \(p\), that is, when \(p\) divides its frequency. For \(1\le\delta<m\), it is not necessary that
+\(S^\delta-I\) be invertible (ramified primes are a counterexample).
+For a nonzero diagonal mode \(v=ke_2\) over \(\mathbb F_p\), if
+\(S^\delta v=v\) then \(S^\delta e_2=e_2\). Since \(S^\delta\)
+commutes with \(S\), it also fixes \(Se_2\). The determinant
+\(\det(e_2,Se_2)=-\beta\) is a unit by the standing hypothesis, so
+these two vectors form a basis. This forces \(S^\delta=I\), contrary
+to minimality of \(m\). Consequently \((S^j-S^k)v\equiv0\) on the
+diagonal mode orbit only for \(v\equiv0\) when \(j\ne k\). On those modes the cocycle and the Gauss phase both vanish, and \(\theta=1\). On every other mode \(\theta=0\). The parenthesis collapses to \(-m(\sigma-\sigma_0(p))\), which is Theorem 5.
 
 The two numerical revivals are this identity. For \(a_1=1\) and \(a_2=1/2\), \(\sigma=1/2+1/8=5/8\). Neither frequency is divisible by \(41\) or by \(5\). The order of \(\begin{pmatrix}3&4\\2&3\end{pmatrix}\) modulo \(41\) is \(5\), and \(41^2=1681\), so \(D_2=-5\cdot(5/8)\cdot 1681=-42025/8\). The order of \(\begin{pmatrix}2&1\\3&2\end{pmatrix}\) modulo \(5\) is \(3\), so \(D_2=-3\cdot(5/8)\cdot 25=-375/8\).
 
