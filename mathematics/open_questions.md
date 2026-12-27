@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Algebraic update:** native secular monodromy is S_N over the joint kick torus in the registered certificate range, and exact projective independence is stronger than common-root rigidity. Effective microscopic spacing and pinned statistics at Heisenberg clocks remain open.
+
+
 **Critical conditional update:** the exact profile at every compatible deck is exp(-a b lambda_*), lambda_* certified by the native conductor-41 finite orbit. This does not resolve actual pinned spectral statistics, fixed physical coupling or relative growing genus at Heisenberg time.
 
 

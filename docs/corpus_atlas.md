@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1935 maintained proof notes; 10 topic views; 1671 core claim IDs.**
+**1941 maintained proof notes; 10 topic views; 1677 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1590 |
+| proved | 1596 |
 | refuted | 1 |
 | verification-pending | 14 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1733 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1739 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -274,6 +274,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Supplement: polynomial-clock raw growing-degree transfer from the relative Schur resolvent](../mathematics/fixed-map/growing-genus-polynomial-resolvent.md) | `BGS-TRACE-1730` (proved) |
 | [Same-deck growing-degree weak-kick moments and a controlled growing-genus Weingarten transfer](../mathematics/fixed-map/growing-genus-reconstruction.md) | Consult proof and full ledger |
 | [Growing neutral degree: exact evaluation cost and the actual logarithmic window](../mathematics/fixed-map/growing_degree_trace_projection.md) | `BGS-FLOW-020` (proved) |
+| [An exact dyadic obstruction to recovering the literal pinned spectrum from complete compatible-deck laws](../mathematics/fixed-map/half-character-deck-rigidity.md) | `BGS-TRACE-1740` (proved) |
 | [A genuine residual after disjoint Hamming and low-switch removal](../mathematics/fixed-map/hamming_low_switch_residual.md) | Consult proof and full ledger |
 | [Negative full signed window at 3^109, with the original fixed physical kick](../mathematics/fixed-map/heis_physical_first_four_ternary_layers_109_20261203.md) | Consult proof and full ledger |
 | [Signed original window through 3^108 and its infinite shrinking-coupling arithmetic law](../mathematics/fixed-map/heis_physical_fractional_transport_ternary_20261203.md) | Consult proof and full ledger |
@@ -350,6 +351,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Unitary short-time form factor for a momentum-phase cat map](../mathematics/fixed-map/momentum_phase_cue.md) | `BGS-TRACE-140` (proved); `BGS-TRACE-141` (proved); `BGS-TRACE-142` (proved) |
 | [Signed cancellation across all majority alignments with multiple common runs](../mathematics/fixed-map/multiarc_majority_alignment_union.md) | Consult proof and full ledger |
 | [Explicit finite signed and undressed two-hop deficits at the actual first Pell return](../mathematics/fixed-map/n33_early_signed_and_undressed_deficit.md) | `BGS-TRACE-1107` (proved) |
+| [Complete relative algebraic nonrelation of the original projective phases to every individual combined Galois/boundary alternative](../mathematics/fixed-map/native-complete-relative-phase-independence.md) | `BGS-TRACE-1745` (proved) |
+| [Full symmetric secular monodromy of the literal 41-primary tower via an isolated actual wall](../mathematics/fixed-map/native-full-symmetric-wall.md) | `BGS-TRACE-1743` (proved) |
+| [Arbitrary signed-profile one-product inverse rigidity via native symmetric monodromy and permutahedra](../mathematics/fixed-map/native-same-profile-rigidity.md) | `BGS-TRACE-1744` (proved) |
 | [Two finite signed spectral-kernel certificates at the literal Cartan return](../mathematics/fixed-map/native_41_marked_spectral_kernel.md) | `BGS-TRACE-978` (proved) |
 | [Literal 41-tower character scattering and failure of near oldform intertwining](../mathematics/fixed-map/native_41_tower_character_scattering_obstruction.md) | `BGS-TRACE-1064` (proved) |
 | [Global exact auxiliary cap rigidity up to a common scalar action, by a three-point homometry argument](../mathematics/fixed-map/native_K1_global_algebraic_unit_rephase_classification.md) | `BGS-TRACE-1241` (proved) |
@@ -908,6 +912,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The cat-map order governs the Abel statistic](../mathematics/fixed-map/order_ladder_abel.md) | `BGS-TRACE-120` (proved) |
 | [An order-preserving microscopic spectral transport that changes the Heisenberg test](../mathematics/fixed-map/order_preserving_heisenberg_transport_barrier.md) | `BGS-TRACE-1040` (proved) |
 | [The cat-map order is a trichotomy](../mathematics/fixed-map/order_trichotomy_abel.md) | `BGS-TRACE-121` (proved) |
+| [Two-transitive secular monodromy and exact ordered-gap rigidity of the literal spectrum](../mathematics/fixed-map/ordered-gap-projective-rigidity.md) | `BGS-TRACE-1742` (proved) |
 | [Centered ordered-diagonal cyclic trace](../mathematics/fixed-map/ordered_diagonal_cyclic_trace.md) | Consult proof and full ledger |
 | [Ordinary compact-stratum centering and fixed-N cutoff](../mathematics/fixed-map/ordinary_compact_stratum_centering.md) | `BGS-FM-031` (proved) |
 | [Original ordered two-pair channel: logarithmic-loss gap](../mathematics/fixed-map/original_channel_gap.md) | `BGS-FM-020` (proved) |
@@ -1732,6 +1737,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A period-sensitive Fejér obstruction to the one-spacing void law](../mathematics/fixed-map/short_return_fejer_envelope_20261129.md) | Consult proof and full ledger |
 | [Which number fields admit logarithmic worst-case loss?](../mathematics/fixed-map/signature_refinement.md) | Consult proof and full ledger |
 | [Signed block bounds and exact deck phase information](../mathematics/fixed-map/signed_deck_phase_information_20261129.md) | Consult proof and full ledger |
+| [Single-root projective rigidity at the literal algebraic pin](../mathematics/fixed-map/single-root-projective-rigidity.md) | `BGS-TRACE-1741` (proved) |
 | [Local antiunitary for a position-diagonal kick](../mathematics/fixed-map/sixteen_phase_symmetry.md) | `BGS-TRACE-130` (proved) |
 | [Signed deletion of sparse edits with rearranged common coordinate blocks](../mathematics/fixed-map/sparse_edits_partial_matching_theorem.md) | Consult proof and full ledger |
 | [Endpoint limits of sparse soft defects on the actual Pell product](../mathematics/fixed-map/sparse_soft_literal_endpoint_limits.md) | `BGS-TRACE-1082` (proved) |

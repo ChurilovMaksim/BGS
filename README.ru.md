@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1671 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1734.**
-Доказано в заявленном объёме: 1590; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
+**1677 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1745.**
+Доказано в заявленном объёме: 1596; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1745](mathematics/fixed-map/native-complete-relative-phase-independence.md) | Complete relative projective phase nonrelation to each combined Galois/half-character alternative | proved |
+| [BGS-TRACE-1744](mathematics/fixed-map/native-same-profile-rigidity.md) | Arbitrary same signed charge-profile inverse spectral rigidity | proved |
+| [BGS-TRACE-1743](mathematics/fixed-map/native-full-symmetric-wall.md) | Full symmetric native secular monodromy from an isolated 41-adic actual wall | proved |
+| [BGS-TRACE-1742](mathematics/fixed-map/ordered-gap-projective-rigidity.md) | Native ordered-gap two-transitivity, irreducibility and projective inverse rigidity | proved |
+| [BGS-TRACE-1741](mathematics/fixed-map/single-root-projective-rigidity.md) | Native projective secular rigidity from a single algebraically scaled common root | proved |
+| [BGS-TRACE-1740](mathematics/fixed-map/half-character-deck-rigidity.md) | Native half-character exact full conditional-law nonidentifiability and algebraic canonical separation | proved |
 | [BGS-TRACE-1734](mathematics/fixed-map/critical-normalized-trace-concentration.md) | Uniform critical normalized complex trace concentration on the actual compatible fibre | proved |
 | [BGS-TRACE-1733](mathematics/fixed-map/growing-degree-critical-effective-law.md) | Actual critical Heisenberg effective law for growing balanced degree | proved |
 | [BGS-TRACE-1732](mathematics/fixed-map/critical-two-copy-norm-profile.md) | Exact native critical Heisenberg full two-copy Haar operator-norm profile | proved |
@@ -138,12 +144,6 @@ $$
 | [BGS-TRACE-1720](mathematics/fixed-map/F10_weak_uniform_and_finite42_44.md) | Uniform complete Haar-2 at fixed small dimensionless kick on all odd moduli; finite literal n42–44 | proved |
 | [BGS-TRACE-1713](mathematics/fixed-map/recovery-gibbs-ready.md) | One common full circular Gibbs Laplace witness on the first 33 native levels | proved |
 | [BGS-TRACE-1712](mathematics/fixed-map/F8_haar2_finite34_41.md) | Complete literal conditional Haar-2 at every compatible deck for tower levels 34–41 | proved |
-| [BGS-TRACE-1711](mathematics/fixed-map/F7_haar2_finite_schur_budget.md) | Full-cover explicit relative Schur residual bounds for conditional Haar-2 | proved |
-| [BGS-TRACE-1710](mathematics/fixed-map/F6_conditional_haar2_weak_complete.md) | Uniform complete same-return conditional Haar-2 at weak dimensionless kick and Heisenberg clocks | proved |
-| [BGS-TRACE-1703](mathematics/fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md) | Arbitrary narrow moving Weyl masks and uniform literal traceless escape | proved |
-| [BGS-TRACE-1702](mathematics/fixed-map/native_rational_conductor_shadow_signed_dense_sector.md) | Literal signed rational-conductor shadow union and dense-sector subtraction | proved |
-| [BGS-TRACE-1701](mathematics/fixed-map/native_signed_cyclic_torsion_shadow_track_union.md) | Full signed cyclic nonzero congruence-shadow-track deletion in the literal pinned winding return | proved |
-| [BGS-TRACE-1700](mathematics/fixed-map/native_real_moving_aperture_excursion_loss.md) | Geometrically weighted first exit and uniform real-center traceless Weyl-aperture decay | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
