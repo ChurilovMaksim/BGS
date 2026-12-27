@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "348c329611392c2e4e04792a2cab3281ec91d470ca8d2e74706336e38372c7a0",
+  "registry_sha256": "6c43727c362dfa577821b49dc48e500af87c4498940def8447b03a0d54fdbaed",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1846,
-    "claim_sources": 1605,
-    "claims_with_prose_locator": 1702,
+    "claims": 1853,
+    "claim_sources": 1612,
+    "claims_with_prose_locator": 1709,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1841,
+    "claims_with_either_locator": 1848,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2209,
+    "maintained_topic_paths": 2216,
     "topic_paths_without_direct_registered_claim": 615
   },
   "claims": [
@@ -78809,6 +78809,293 @@
       ],
       "registered_boundary": "Actual exact collective total-hop two-copy monitor on reducing complement of I and Swap has uniform two-step norm ≤1−c/log²N at all sufficiently large odd N. Finite native shear-log drift, scaled Fourier/Egorov and Gaussian Husimi lower-cap control plus independently proved pairing support. Positive same-record trace tends to 2 at Heisenberg scale. No broad total aperture, unmarked signed trace or BGS result.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1932",
+      "state": "proved",
+      "title": "Actual exact collective all-fixed-order logarithmic norm gap and balanced unitary-moment mixing",
+      "source": "mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106613
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1812",
+        "BGS-TRACE-1907",
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1917",
+        "BGS-TRACE-1922",
+        "BGS-TRACE-1929",
+        "BGS-TRACE-1931"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/handoff/all-fixed-order-log-gap-replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/handoff/all-fixed-order-log-gap-lean-replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/holonomy/audit_native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/general/independent_all_fixed_order_balanced_design_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCollectiveAllFixedOrderLogarithmicGapFinite.lean"
+      ],
+      "registered_boundary": "Actual exact collective monitor for every fixed tensor order r on permutation-span complement has two-step norm ≤1−c_r/log²N all sufficiently large odd N. Stable classical spectator tensor gap via HS dilation, all permutation-chart mesoscopic log drift, exact Haar balanced moment op norm convergence of explicitly iid phase-twirled native product; trace moments r! at Heisenberg scale. Not N-growing r, total variation Haar, broad aperture or fixed deterministic U^d BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1933",
+      "state": "proved",
+      "title": "Actual unbalanced collective exact-hop constant gap and marked complex Gaussian trace limit",
+      "source": "mathematics/fixed-map/native_unbalanced_collective_hop_gap_marked_gaussian.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106706
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1917",
+        "BGS-TRACE-1929",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/root/audit_native_unbalanced_collective_hop_gap_marked_gaussian.md",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/holonomy/fixed_order_unbalanced_replay_stdout.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/holonomy/fixed_order_unbalanced_lean_stdout.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_collective_fixed_order_and_unbalanced_design.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCollectiveFixedOrderUnbalancedDesignFinite.lean"
+      ],
+      "registered_boundary": "Actual exact collective U^{tensor p}⊗conj U^{tensor q} unbalanced fixed (p,q) has uniform strict two-step constant contraction by invariant pair and nonzero charge contradiction. Exact independent uniform Z phase marks yield full convergent mixed trace moments and circular complex Gaussian weak law at d comparable N. Explicit phased product only, not unmarked deterministic sequence.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1934",
+      "state": "proved",
+      "title": "Actual raw offset-record positive versus signed square mass at Heisenberg scale",
+      "source": "mathematics/fixed-map/native_raw_offset_record_positive_signed_mass_law.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106757
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-483",
+        "BGS-TRACE-1893",
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1931"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/holonomy/raw_record_mass_replay_stdout.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/holonomy/raw_record_mass_lean_stdout.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/root/independent_raw_record_mass_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_raw_offset_record_positive_signed_mass_law.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRawOffsetRecordMassFinite.lean"
+      ],
+      "registered_boundary": "Actual full offset-record amplitudes Z(w) squared absolute mass tends 2, signed square mass tends 1, complete zero word contributes 1; nonzero records positive mass→1 and signed-square→0, equal real/imaginary energy, exact conjugation symmetry, primitive and atom caps at Heisenberg scale. No unweighted signed sum or fixed pin estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1935",
+      "state": "proved",
+      "title": "Full date-resolved signed balanced static rare-collision calendar ℓ1 law",
+      "source": "mathematics/fixed-map/native_signed_balanced_collision_calendar_total_variation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106807
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1363",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1452",
+        "BGS-TRACE-1923",
+        "BGS-TRACE-1927",
+        "BGS-TRACE-1928"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/coherent/signed_date_resolved_balanced_calendar_independent_audit.md",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/spectral/independent_signed_calendar_audit.md",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/general/signed_balanced_collision_calendar_tv_replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/general/signed_balanced_collision_calendar_tv_lean_replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/spectral/independent_signed_calendar_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_signed_balanced_collision_calendar_tv.py",
+        "computations/verification/check_signed_calendar_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SignedBalancedCollisionCalendarTVFinite.lean"
+      ],
+      "registered_boundary": "Actual fixed derangement balanced weak static sectors, date-resolved signed coefficient law in counting L1 close to independent categorical rare-collision process, via asymmetric slow basis and cyclic excursion Wiener algebra. General signed isolated switch counts and union overlaps, no positivity of individual microscopic paths, arbitrary calendar subsets only within specified weak balanced sectors, no full trace.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1936",
+      "state": "proved",
+      "title": "General one-copy balanced cyclic-shift static boundary and sublinear seam law",
+      "source": "mathematics/fixed-map/native_one_copy_balanced_block_calendar_boundary.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106865
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1452",
+        "BGS-TRACE-1911",
+        "BGS-TRACE-1923",
+        "BGS-TRACE-1928",
+        "BGS-TRACE-1930",
+        "BGS-TRACE-1935"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/general/one_copy_balanced_block_boundary_replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/general/one_copy_balanced_block_boundary_lean_replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/coherent/independent_one_copy_balanced_boundary_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_one_copy_balanced_block_boundary.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OneCopyBalancedBlockBoundaryFinite.lean"
+      ],
+      "registered_boundary": "Actual one-copy static chronological general balanced weak derangement mask under arbitrary deterministic seams: signed date-calendar L1 law with exact slow boundary scalar. No-seam survivors exactly nonzero cyclic shifts; sublinear seam boundary evaluated via full bare one-body trace product/rank-power error, small unequal seam kills. Scope specified selected histories, not fixed pin.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1937",
+      "state": "proved",
+      "title": "Exact character collision-resolvent log-determinant localization for static all-distinct signed trace",
+      "source": "mathematics/fixed-map/static_all_distinct_character_collision_resolvent_localization.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106938
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1925",
+        "BGS-TRACE-1926"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/carry/replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/carry/lean-replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/spectral/independent_character_resolvent_audit.md",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/spectral/independent_character_resolvent_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_static_character_resolvent_localization.py",
+        "computations/verification/check_character_resolvent_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StaticCharacterResolventLocalizationFinite.lean"
+      ],
+      "registered_boundary": "Exact Jacobi determinant relation between all-distinct static cyclic folded signed trace and unmarked trace, character-weighted collision resolvent. Simultaneous few hard/persistent relinks and no long same-sign grid bad windows localized in nonlinear accretive logdet with superpolynomial N-scale coefficient error; residual angular correction not evaluated, no free terminal seams or primitive BGS claim.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1938",
+      "state": "proved",
+      "title": "Actual deterministic raw canonical reduction to sign-distinct nonzero macroscopic offset records",
+      "source": "mathematics/fixed-map/native_raw_sign_distinct_macroblock_reduction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 107013
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-483",
+        "BGS-TRACE-1893",
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1911",
+        "BGS-TRACE-1912",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1934"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/root/independent_raw_sign_distinct_review.md",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/coherent/raw_sign_distinct_macroblock_replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/coherent/raw_sign_distinct_macroblock_lean_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_raw_sign_distinct_macroblock.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/RawSignDistinctMacroblockFinite.lean"
+      ],
+      "registered_boundary": "Actual single native deterministic canonical raw trace, fixed prescribed disjoint equal-length macroscopic offset blocks with free seams. Same-sign pair or class ≥3 stretched exp via nested projection gap, opposite pairs Bell closure O(1) per clock; signed partition IE with inconsistent negative cycle forces zero, scalar/zero sectors controlled. Removing all sign-equal pairs and zero marked block records changes normalized canonical V by O(1/N). No evaluation of sign-distinct remainder, no arbitrary block count or full BGS result.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -83863,6 +84150,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1932"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md",
       "topics": [
         "fixed-map"
@@ -86625,6 +86921,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_one_copy_balanced_block_calendar_boundary.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1936"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_one_step_displacement_marginal_l2_flatness.md",
       "topics": [
         "fixed-map"
@@ -87199,6 +87504,24 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_raw_offset_record_positive_signed_mass_law.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1934"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_raw_sign_distinct_macroblock_reduction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1938"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_real_moving_aperture_excursion_loss.md",
       "topics": [
         "fixed-map"
@@ -87492,6 +87815,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1122"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_signed_balanced_collision_calendar_total_variation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1935"
       ]
     },
     {
@@ -88036,6 +88368,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1347"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_unbalanced_collective_hop_gap_marked_gaussian.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1933"
       ]
     },
     {
@@ -96012,6 +96353,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1842"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/static_all_distinct_character_collision_resolvent_localization.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1937"
       ]
     },
     {

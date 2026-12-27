@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2209 maintained proof notes; 10 topic views; 1846 core claim IDs.**
+**2216 maintained proof notes; 10 topic views; 1853 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1775 |
+| proved | 1782 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2007 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2014 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -595,6 +595,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A coherent magnetic deck factor for the physical compatible returns](../mathematics/fixed-map/native_coherent_magnetic_deck_factor_finite_floor.md) | `BGS-TRACE-1609` (proved) |
 | [Actual coherent near-gap compression and weak-mark rank saving](../mathematics/fixed-map/native_coherent_near_gap_aperture_compression_weak_mark_rank.md) | `BGS-TRACE-1336` (proved) |
 | [Coherent polynomial kick harmonic sandwiches and all-length phase-conditioned boundary budget](../mathematics/fixed-map/native_coherent_polynomial_kick_harmonic_sandwich_and_boundary_budget.md) | `BGS-TRACE-1455` (proved) |
+| [Actual exact collective all-fixed-order logarithmic norm gap and balanced unitary-moment mixing](../mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md) | `BGS-TRACE-1932` (proved) |
 | [Actual collective exact-hop near-loss: all fixed-order physical multiset pairing support by pairwise invariant law](../mathematics/fixed-map/native_collective_all_fixed_order_pair_support.md) | `BGS-TRACE-1929` (proved) |
 | [Collective compactness of native kick-energy transitions and regular-slab spectral diffusion](../mathematics/fixed-map/native_collective_compactness_regular_energy_transitions.md) | `BGS-TRACE-1447` (proved) |
 | [Collective actual marked-word dephasing and local-edit obstruction](../mathematics/fixed-map/native_collective_marked_word_dephasing_local_edit_obstruction.md) | `BGS-TRACE-1480` (proved) |
@@ -907,6 +908,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Positive trapped-measure free quantum gates and a collective constant-loss logarithmic block](../mathematics/fixed-map/native_nonstationary_free_collective_trapped_gate.md) | `BGS-TRACE-1270` (proved) |
 | [Normalized signed multiset moments and power spreading from translated total bands](../mathematics/fixed-map/native_normalized_multiset_translated_total_band_power_spreading.md) | `BGS-TRACE-1291` (proved) |
 | [An actual distinct-primitive insertion sector with order-one unsigned mass and vanishing signed band](../mathematics/fixed-map/native_odd_primitive_one_step_repeat_insertion_sector.md) | `BGS-TRACE-1137` (proved) |
+| [Actual one-copy chronological balanced block calendars: signed boundary law and cyclic-shift classification](../mathematics/fixed-map/native_one_copy_balanced_block_calendar_boundary.md) | `BGS-TRACE-1936` (proved) |
 | [Actual one-step relative L² flatness of the complete split displacement marginal](../mathematics/fixed-map/native_one_step_displacement_marginal_l2_flatness.md) | `BGS-TRACE-1196` (proved) |
 | [Uniform anticommutator gap and exact two-hop Dirichlet comparison](../mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md) | `BGS-TRACE-1098` (proved) |
 | [The fixed-pin tangent of the outer W6 sector](../mathematics/fixed-map/native_outer_kick_response.md) | `BGS-TRACE-970` (proved) |
@@ -971,6 +973,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Ratio-free unit raw coverage for all long-track relative cycle lengths](../mathematics/fixed-map/native_ratio_free_all_cycle_raw_coverage.md) | `BGS-TRACE-1505` (proved) |
 | [Arbitrary rational-conductor shadow templates: signed full and dense-sector deletion](../mathematics/fixed-map/native_rational_conductor_shadow_signed_dense_sector.md) | `BGS-TRACE-1702` (proved) |
 | [Rational affine support of the native balanced joining: the two-copy algebraic-envelope dichotomy](../mathematics/fixed-map/native_rational_subtorus_envelope.md) | Consult proof and full ledger |
+| [Actual raw offset-record ℓ² mass law: positive mass one and balanced real/imaginary energy outside the exact zero record](../mathematics/fixed-map/native_raw_offset_record_positive_signed_mass_law.md) | `BGS-TRACE-1934` (proved) |
+| [Native raw signed-reversal macroblock classification and canonical sign-distinct reduction](../mathematics/fixed-map/native_raw_sign_distinct_macroblock_reduction.md) | `BGS-TRACE-1938` (proved) |
 | [Geometrically weighted first exit and a logarithmic padded gate for every real moving one-copy Weyl aperture](../mathematics/fixed-map/native_real_moving_aperture_excursion_loss.md) | `BGS-TRACE-1700` (proved) |
 | [Exact fixed-joining reference cancellation coboundary criterion](../mathematics/fixed-map/native_reference_product_aspect_cancellation_coboundary_criterion.md) | `BGS-TRACE-1436` (proved) |
 | [Regular microscopic energy-bin count and complete once-counted hybrid near-rotation union](../mathematics/fixed-map/native_regular_planck_energy_count_hybrid_near_rotation_union.md) | `BGS-TRACE-1406` (proved) |
@@ -1004,6 +1008,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual once-counted near-affine-rotation union across every time alignment and every spatial offset](../mathematics/fixed-map/native_sharper_affine_rotation_overlap_threshold.md) | `BGS-TRACE-1190` (proved) |
 | [Exact signed additive collision pressure and scarcity of coherent near-charge states](../mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md) | `BGS-TRACE-1307` (proved) |
 | [Signed color-collision diagrams and completely positive monitored form factors](../mathematics/fixed-map/native_signed_and_monitored_color_collision_diagrams.md) | `BGS-TRACE-1122` (proved) |
+| [Signed date-resolved Poisson calendar for every native balanced permutation](../mathematics/fixed-map/native_signed_balanced_collision_calendar_total_variation.md) | `BGS-TRACE-1935` (proved) |
 | [Entire signed color hit sector through the Schur logarithm](../mathematics/fixed-map/native_signed_color_hit_schur_log_bound.md) | `BGS-TRACE-1123` (proved) |
 | [Signed removal of all cyclic finite-grid shadow tracks in the actual pinned winding return](../mathematics/fixed-map/native_signed_cyclic_torsion_shadow_track_union.md) | `BGS-TRACE-1701` (proved) |
 | [Short signed dephasing and the connected Hamiltonian rectangle](../mathematics/fixed-map/native_signed_short_dephasing_limit.md) | `BGS-TRACE-1054` (proved) |
@@ -1065,6 +1070,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Two-sided escape of the actual commutant from every polynomial-margin Weyl ball](../mathematics/fixed-map/native_two_sided_polynomial_chord_escape.md) | `BGS-TRACE-1106` (proved) |
 | [Full cyclicity at two adjacent native coordinates](../mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md) | `BGS-TRACE-1115` (proved) |
 | [Two-way nonnative spectral comparison under vanishing eigenangle perturbations](../mathematics/fixed-map/native_two_way_canonical_spectral_jitter_rounding_obstruction.md) | `BGS-TRACE-1347` (proved) |
+| [Actual unbalanced total-hop gaps and complex Gaussian moments of independent one-coordinate marked trace products](../mathematics/fixed-map/native_unbalanced_collective_hop_gap_marked_gaussian.md) | `BGS-TRACE-1933` (proved) |
 | [Hall–Littlewood projection of the uncharged shell and the grouped CUE reference](../mathematics/fixed-map/native_uncharged_hall_littlewood_self_inversive.md) | `BGS-TRACE-1048` (proved) |
 | [Fixed-time spectral harmonics of the uncharged all-rank baseline](../mathematics/fixed-map/native_uncharged_physical_fourier_harmonics.md) | `BGS-TRACE-1026` (proved) |
 | [Unconditional native signed and positive static scattering transfer](../mathematics/fixed-map/native_unconditional_static_scattering_signed_positive_transfer.md) | `BGS-TRACE-1450` (proved) |
@@ -2007,6 +2013,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Split rare clusters force full low-to-Heisenberg and power-wide high-clock trace-energy divergence](../mathematics/fixed-map/split_rare_clusters_power_wide_clock_divergence.md) | `BGS-TRACE-1179` (proved) |
 | [Square-free products of at least three primes](../mathematics/fixed-map/squarefree_product_abel.md) | `BGS-TRACE-123` (proved) |
 | [Actual stationary partial-match incidence is uniformly preserved by the static exterior](../mathematics/fixed-map/static-stationary-one-body-incidence.md) | `BGS-TRACE-1842` (proved) |
+| [Character-resolved collision resolvent for the signed all-distinct static trace, with coherent low-relink excursion localization](../mathematics/fixed-map/static_all_distinct_character_collision_resolvent_localization.md) | `BGS-TRACE-1937` (proved) |
 | [A static-exterior information obstruction with flat eigenvectors and polynomial-clock mixing](../mathematics/fixed-map/static_exterior_flat_polynomial_clock_obstruction.md) | `BGS-TRACE-1557` (proved) |
 | [Canonical beta-two DLR classification by density; a weaker finite determinant-resampling criterion](../mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md) | `BGS-TRACE-1576` (proved); `BGS-TRACE-1577` (proved) |
 | [A once-counted stationary-label residual on the pair normalization](../mathematics/fixed-map/stationary_cyclic_residual.md) | Consult proof and full ledger |

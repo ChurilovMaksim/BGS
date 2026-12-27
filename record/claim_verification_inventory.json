@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "b79ecd05e09d96fef10c5eb48eb076a5f94656f5",
+  "source_blob_sha": "c01e3c6822f8ee967ff639667db7d563d3eec960",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -71803,6 +71803,271 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeCollectiveTotalHopLogarithmicDriftFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1932",
+      "title": "Actual exact collective all-fixed-order logarithmic norm gap and balanced unitary-moment mixing",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual exact collective monitor for every fixed tensor order r on permutation-span complement has two-step norm ≤1−c_r/log²N all sufficiently large odd N. Stable classical spectator tensor gap via HS dilation, all permutation-chart mesoscopic log drift, exact Haar balanced moment op norm convergence of explicitly iid phase-twirled native product; trace moments r! at Heisenberg scale. Not N-growing r, total variation Haar, broad aperture or fixed deterministic U^d BGS.",
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/handoff/all-fixed-order-log-gap-replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/handoff/all-fixed-order-log-gap-lean-replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/holonomy/audit_native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/general/independent_all_fixed_order_balanced_design_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCollectiveAllFixedOrderLogarithmicGapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1933",
+      "title": "Actual unbalanced collective exact-hop constant gap and marked complex Gaussian trace limit",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual exact collective U^{tensor p}⊗conj U^{tensor q} unbalanced fixed (p,q) has uniform strict two-step constant contraction by invariant pair and nonzero charge contradiction. Exact independent uniform Z phase marks yield full convergent mixed trace moments and circular complex Gaussian weak law at d comparable N. Explicit phased product only, not unmarked deterministic sequence.",
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/root/audit_native_unbalanced_collective_hop_gap_marked_gaussian.md",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/holonomy/fixed_order_unbalanced_replay_stdout.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/holonomy/fixed_order_unbalanced_lean_stdout.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_collective_fixed_order_and_unbalanced_design.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCollectiveFixedOrderUnbalancedDesignFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1934",
+      "title": "Actual raw offset-record positive versus signed square mass at Heisenberg scale",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual full offset-record amplitudes Z(w) squared absolute mass tends 2, signed square mass tends 1, complete zero word contributes 1; nonzero records positive mass→1 and signed-square→0, equal real/imaginary energy, exact conjugation symmetry, primitive and atom caps at Heisenberg scale. No unweighted signed sum or fixed pin estimate.",
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/holonomy/raw_record_mass_replay_stdout.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/holonomy/raw_record_mass_lean_stdout.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/root/independent_raw_record_mass_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_raw_offset_record_positive_signed_mass_law.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRawOffsetRecordMassFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1935",
+      "title": "Full date-resolved signed balanced static rare-collision calendar ℓ1 law",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual fixed derangement balanced weak static sectors, date-resolved signed coefficient law in counting L1 close to independent categorical rare-collision process, via asymmetric slow basis and cyclic excursion Wiener algebra. General signed isolated switch counts and union overlaps, no positivity of individual microscopic paths, arbitrary calendar subsets only within specified weak balanced sectors, no full trace.",
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/coherent/signed_date_resolved_balanced_calendar_independent_audit.md",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/spectral/independent_signed_calendar_audit.md",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/general/signed_balanced_collision_calendar_tv_replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/general/signed_balanced_collision_calendar_tv_lean_replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/spectral/independent_signed_calendar_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_signed_balanced_collision_calendar_tv.py",
+        "computations/verification/check_signed_calendar_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SignedBalancedCollisionCalendarTVFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1936",
+      "title": "General one-copy balanced cyclic-shift static boundary and sublinear seam law",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual one-copy static chronological general balanced weak derangement mask under arbitrary deterministic seams: signed date-calendar L1 law with exact slow boundary scalar. No-seam survivors exactly nonzero cyclic shifts; sublinear seam boundary evaluated via full bare one-body trace product/rank-power error, small unequal seam kills. Scope specified selected histories, not fixed pin.",
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/general/one_copy_balanced_block_boundary_replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/general/one_copy_balanced_block_boundary_lean_replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/coherent/independent_one_copy_balanced_boundary_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_one_copy_balanced_block_boundary.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OneCopyBalancedBlockBoundaryFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1937",
+      "title": "Exact character collision-resolvent log-determinant localization for static all-distinct signed trace",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Exact Jacobi determinant relation between all-distinct static cyclic folded signed trace and unmarked trace, character-weighted collision resolvent. Simultaneous few hard/persistent relinks and no long same-sign grid bad windows localized in nonlinear accretive logdet with superpolynomial N-scale coefficient error; residual angular correction not evaluated, no free terminal seams or primitive BGS claim.",
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/carry/replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/carry/lean-replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/spectral/independent_character_resolvent_audit.md",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/spectral/independent_character_resolvent_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_static_character_resolvent_localization.py",
+        "computations/verification/check_character_resolvent_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StaticCharacterResolventLocalizationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1938",
+      "title": "Actual deterministic raw canonical reduction to sign-distinct nonzero macroscopic offset records",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual single native deterministic canonical raw trace, fixed prescribed disjoint equal-length macroscopic offset blocks with free seams. Same-sign pair or class ≥3 stretched exp via nested projection gap, opposite pairs Bell closure O(1) per clock; signed partition IE with inconsistent negative cycle forces zero, scalar/zero sectors controlled. Removing all sign-equal pairs and zero marked block records changes normalized canonical V by O(1/N). No evaluation of sign-distinct remainder, no arbitrary block count or full BGS result.",
+      "evidence": [
+        "evidence/research/hilbert_twelfth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/root/independent_raw_sign_distinct_review.md",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/coherent/raw_sign_distinct_macroblock_replay.txt",
+        "evidence/research/hilbert_twelfth_wave_20261228/originals/twelfth-wave/coherent/raw_sign_distinct_macroblock_lean_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_raw_sign_distinct_macroblock.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/RawSignDistinctMacroblockFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 4,

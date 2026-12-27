@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December twelfth wave: actual all-fixed-order collective logarithmic gap and phase-twirled balanced unitary design/complex Gaussian, signed date-resolved survival, one-copy boundary, character-resolvent localization and raw record energy law. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December eleventh wave: actual static singleton endpoint transfer, entropy-free relink deletion, protected balanced/Wick sectors, and every fixed-order collective multiset support. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1176,7 +1179,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1846 registered claims: 1775 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1853 registered claims: 1782 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1343,7 +1346,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1736 claims)
+### TRACE family (1743 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3083,5 +3086,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1929` | **PROVED** | Actual collective exact total-hop near-loss semiclassical multiset pairing support at every fixed order |
 | `BGS-TRACE-1930` | **PROVED** | Actual one-copy chronological transpose folds, antipodal surviving seam law and long half-turn union |
 | `BGS-TRACE-1931` | **PROVED** | Actual collective total-hop complementary logarithmic norm gap and positive same-record trace |
+| `BGS-TRACE-1932` | **PROVED** | Actual exact collective all-fixed-order logarithmic norm gap and balanced unitary-moment mixing |
+| `BGS-TRACE-1933` | **PROVED** | Actual unbalanced collective exact-hop constant gap and marked complex Gaussian trace limit |
+| `BGS-TRACE-1934` | **PROVED** | Actual raw offset-record positive versus signed square mass at Heisenberg scale |
+| `BGS-TRACE-1935` | **PROVED** | Full date-resolved signed balanced static rare-collision calendar ℓ1 law |
+| `BGS-TRACE-1936` | **PROVED** | General one-copy balanced cyclic-shift static boundary and sublinear seam law |
+| `BGS-TRACE-1937` | **PROVED** | Exact character collision-resolvent log-determinant localization for static all-distinct signed trace |
+| `BGS-TRACE-1938` | **PROVED** | Actual deterministic raw canonical reduction to sign-distinct nonzero macroscopic offset records |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
