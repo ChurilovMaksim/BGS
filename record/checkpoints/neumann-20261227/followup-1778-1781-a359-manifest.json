@@ -1,0 +1,1118 @@
+{
+  "scope": "TRACE1778–1781 independent reviewed follow-up; no external write, merge, or BGS universality conclusion",
+  "status": "source checkpoint; strict full typeset pending; exact remote CI not performed",
+  "base_commit": "35a21bc62bdc838f5c78f69eb963d498045ffe56",
+  "base_tree": "fe69229d0255b69e9b312ffe0d7bbb1dc3dd43de",
+  "latest_main_lineage": "a359fdf6e9a882bb3f2b9891f8c438ad1ff5874d",
+  "prior_research_lineage": "29f0d37718410631667795d46313f33066760dbe",
+  "provisional_audited_tree": "42797dc936dbde6fb45293d2abbe2cadd3bf74a5",
+  "staged_tree": "8da266772975575620e205275f4ecd427f5f3564",
+  "base_claim_count": 1695,
+  "main_rows_exact": 1589,
+  "prior_research_additions_exact": 106,
+  "claim_count": 1699,
+  "state_counts": {
+    "open": 42,
+    "proved": 1626,
+    "conditional": 24,
+    "verification-pending": 6,
+    "refuted": 1
+  },
+  "new_rows": [
+    {
+      "id": "BGS-TRACE-1778",
+      "title": "Native two-moment fixed-physical linear inverse and exact single-moment algebraic projective identification",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-two-moment-cubic-inverse.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-826",
+        "BGS-TRACE-1609",
+        "BGS-TRACE-1740",
+        "BGS-TRACE-1770",
+        "BGS-TRACE-1777"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped inverse or symbolic prime coefficient uniqueness proof. Finite replays and Lean verify only listed constituent finite identities and numerical gates; no literal BGS conclusion.",
+      "evidence": [
+        "evidence/research/neumann_native_inverse_followup_20261227/README.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-two-moment-cubic-inverse.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-exact-inverse.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-two-single-moment-gibbs.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_two_moment_cubic.py",
+        "computations/verification/verify_neumann_two_moment_cubic_independent.py",
+        "computations/verification/verify_neumann_single_moment_exact.py"
+      ],
+      "boundary": "Native centered 32-carrier same-support scores, common bare, every N=41^n. Exact first two complete one-step tensors determine algebraic scores modulo half deck at arbitrary nonzero common algebraic beta by LW; the actual native cubic first-entry witness, including N=41 modulo alias gate, selects the compatible parity sign product. Quantitative fixed small physical tau linear score and full-adjoint affine matching from first two complete tensors under native amplitude, mass and explicit precision gates; calibrated full-adjoint root/add/W1 precisions o(N^-3/2), o(N^-2), o(N^-1). A separate exact singleton algebraic companion extracts J1/J2 from first and projected second analytic derivatives of one complete adjoint moment and uses the same cubic witness. Exact singleton is not numerical singleton inversion; no actual Heisenberg-to-pin transfer or pinned limit.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoMomentCubicFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1779",
+      "title": "Finite symbolic prime Frobenius coefficient uniqueness budget and all-Gauss-place improvement",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-symbolic-prime-finite-budget.md",
+      "dependencies": [
+        "BGS-TRACE-1772"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped inverse or symbolic prime coefficient uniqueness proof. Finite replays and Lean verify only listed constituent finite identities and numerical gates; no literal BGS conclusion.",
+      "evidence": [
+        "evidence/research/neumann_native_inverse_followup_20261227/README.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-symbolic-prime-finite-budget-alt.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_symbolic_prime_finite_budget.py"
+      ],
+      "boundary": "Fixed N,m; exact common symbolic deformation and known labels, discriminant-cleared admissible integral coefficient class with explicit bounded B. Product of good primes >(2B)^(field degree) suffices for one chosen Gauss place per prime; >2B suffices when every Gauss place is reduced and the fixed pin splitting field is unramified as proved via separable-residue Hensel. Exact finite uniqueness, not numerical modular reconstruction or a practical/optimal Heisenberg-band budget. Archimedean error has no modular continuity. No pinned spectral limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/SymbolicPrimeFiniteBudgetArithmetic.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1780",
+      "title": "Native single complete first one-step adjoint moment linear metric inverse at literal physical coupling",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-single-moment-metric-inverse.md",
+      "dependencies": [
+        "BGS-TRACE-826",
+        "BGS-TRACE-1609",
+        "BGS-TRACE-1740",
+        "BGS-TRACE-1770",
+        "BGS-TRACE-1777",
+        "BGS-TRACE-1778"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped inverse or symbolic prime coefficient uniqueness proof. Finite replays and Lean verify only listed constituent finite identities and numerical gates; no literal BGS conclusion.",
+      "evidence": [
+        "evidence/research/neumann_native_inverse_followup_20261227/README.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-inverse.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-gibbs.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_singleton_metric.py"
+      ],
+      "boundary": "Actual native centered fixed 32-carrier common bare, literal tau=10^-80, high tower N=41^n>=10^40, bounded centered Hermitian comparison mass <=10, no algebraicity. Single complete normalized-HS adjoint operator error eps<=10^-246. Explicit uniform-N dist(h,Hg)<=2*10^51|tau|^-2 eps from low-probe covariance extraction, triangular complex Laurent inverse and cubic sign gate. Calibration and coefficient Duhamel only: root/add/W1 precision o(N^-5/2), o(N^-3), o(N^-2). No direct full-adjoint individual-atom recovery from one mixture; no stronger two-moment rates, no numerical derivative, no native BGS proof or Heisenberg-to-pin transfer.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeSingletonMetricArithmetic.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1781",
+      "title": "Exact binary relation orbit fibres, anchored linear metric criterion and uniform physical quantum response inverse for elementary abelian deck signs",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/elementary-abelian-deck-circuit-inverse.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-1740",
+        "BGS-TRACE-1770",
+        "BGS-TRACE-1777"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped inverse or symbolic prime coefficient uniqueness proof. Finite replays and Lean verify only listed constituent finite identities and numerical gates; no literal BGS conclusion.",
+      "evidence": [
+        "evidence/research/neumann_native_inverse_followup_20261227/README.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse-gibbs.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/elementary-abelian-deck-source-attribution.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_elementary_abelian_deck_circuit.py",
+        "computations/verification/verify_neumann_elementary_abelian_deck_circuit_independent.py",
+        "computations/verification/verify_neumann_elementary_abelian_metric.py"
+      ],
+      "boundary": "Real orthogonal sign blocks H=F2^d, active set C, K character relation kernel and K_{<=D} span of weight<=D relations: ideal moment fibre has 2^(dim K-dim K_{<=D}) deck orbits. Cubic full-support and universal sparse d+1 sharp separating degree already known. Anchored linear ideal inverse requires full relation generation and each inactive permitted character sum of <=D-1 active characters; explicit constants and necessary local quadratic inactive obstruction. If inactive character outside active span, actual analytic one-step moment families all even along that perturbation, so no anchored linear inverse, an explicit stabilizer obstruction. Given actual uniform signed input one-step law and common bare, exact algebraic comparison gives ideal identities via qualitative LW; metric small fixed physical tau gives uniform-N linear inverse under stated amplitude, character and perturbation gates (all wrapped Weyl words controlled). Abstract phase dimension q, fibre n=N^q, natural Heisenberg m~n: calibrated coefficient Duhamel gives sqrt O(N n^(3/2) eps), additive O(N n^2 eps), unfolded W1 O(N n eps). No generic invariant-degree novelty, no direct full-adjoint individual-atom recovery, no rank>d native cover assertion and no Heisenberg-to-pin transfer or pinned limit.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/ElementaryAbelianDeckCircuitFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    }
+  ],
+  "all_base_paths_retained": 21824,
+  "external_identity_contracts_byte_exact": 126,
+  "external_graph_changes": [
+    {
+      "id": "EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-BIERSTONE-MILMAN-1988-STRATIFICATION",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-BJORKLUND-BYLEHN-2026",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-BONA-FLYNN-2009-HULTMAN",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-BOWEN-1970",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-BR-1975",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-BRESSAUD-LIVERANI-2002-MIXING",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-BROOKS-1941-COLORING",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-CHOI-2000-SELBERG-WINDOW",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-COELHO-PARRY-1990",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-DE-2001",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-DLMF-BESSEL-TAIL",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-DYATLOV-2019-REAL-FUP",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-DYDA-2012",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-EV-2015",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-FORD-2002-EXPLICIT-VMVT",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-KACHKOVSKIY-SAFAROV-2015",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-KALININ-2011",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-LECLERC-2026-FOURIER",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-MANE-1981",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-MELBOURNE-NICOL-2006",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-MELBOURNE-NICOL-2009-VECTOR-ASIP",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-MSS-2007-SECOND-ORDER",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-NONNENMACHER-2010",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-PESIN-1977",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-PITTEL-2016",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-POPESCU-2023",
+      "changed_fields": [
+        "application_review",
+        "direct_claim_dependencies",
+        "transitive_claim_dependencies"
+      ],
+      "direct": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1781"
+      ],
+      "transitive": [
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780"
+      ]
+    },
+    {
+      "id": "EXT-PP-1990",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-RUELLE-1976-AXIOM-A-MIXING",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-RUELLE-1978",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-SIEGEL-MOSER-1971-HYPERBOLIC-NORMAL-FORM",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-SIEMASZKO-WOJTKOWSKI-2011",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-SIU-1969-FRISCH-NOETHERIAN",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-STANLEY-1981",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1778",
+        "BGS-TRACE-1779",
+        "BGS-TRACE-1780",
+        "BGS-TRACE-1781"
+      ]
+    },
+    {
+      "id": "EXT-ZAGIER-1997",
+      "changed_fields": [
+        "transitive_claim_dependencies"
+      ],
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1779"
+      ]
+    }
+  ],
+  "new_epoch_admissions_only": [
+    "BGS-TRACE-1778",
+    "BGS-TRACE-1779",
+    "BGS-TRACE-1780",
+    "BGS-TRACE-1781"
+  ],
+  "contextual_bibliographic_keys_not_external_proof_identities": [
+    "Domokos2017",
+    "Domokos2023",
+    "BandeiraEtAl2023",
+    "CahillIversonMixon2024"
+  ],
+  "prior_errata_pdf_and_snapshot_byte_exact": true,
+  "changes": [
+    {
+      "status": "M",
+      "path": "README.md",
+      "sha256": "b9bea7e64de492a8370de15c2c21a1c311e2e45efe2686451fe20ea4ab4a092a"
+    },
+    {
+      "status": "M",
+      "path": "README.ru.md",
+      "sha256": "154f9aea0549df2be13c3e5437103f262795ee83f30cd45bdfd504ce20afdf95"
+    },
+    {
+      "status": "M",
+      "path": "RESEARCH.md",
+      "sha256": "a5c6a1453d35e91133f0888066094203e849c01ce3ba37e6997c70d3c0061bba"
+    },
+    {
+      "status": "M",
+      "path": "RESULTS.md",
+      "sha256": "3ff9af3d1e1359ee9d13c0c0e9320dce1a73d4111f6016e05e122c0a01de4e93"
+    },
+    {
+      "status": "M",
+      "path": "STATUS.md",
+      "sha256": "ab2c7306ad4a6dfd65b6e2d24036b189534779004dfb5d55c985f71074bbb321"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_elementary_abelian_deck_circuit.py",
+      "sha256": "ce4cc4739bc9d88e64b94e26ed53925f003c6de821dd31f6f0df207dfe72d864"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_elementary_abelian_deck_circuit_independent.py",
+      "sha256": "a1a1ca853e007a24d0edd4c076ef00bd5473274fff8da20da6a080af352ff65a"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_elementary_abelian_metric.py",
+      "sha256": "6dfbaae70110b3040417b2788269c16ee6546d934e4261ad3d5d4bb2986f7b2b"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_native_singleton_metric.py",
+      "sha256": "0a54a1a6425f87fc2fe4732bb0ec1669b40dba4315724673c142d2ca9c5b4026"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_single_moment_exact.py",
+      "sha256": "4ad852bd1f76c76079e6e25982284f0fa511914f5e29c70db3310f71583b561f"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_symbolic_prime_finite_budget.py",
+      "sha256": "36d0bd6316052cb382affd591ad443898b8a25ebd7e8278b1db973a675084778"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_two_moment_cubic.py",
+      "sha256": "d01e0cb9834a8905711ff27164a4c6306c0d53758dd2637807a170b03b93b3c9"
+    },
+    {
+      "status": "A",
+      "path": "computations/verification/verify_neumann_two_moment_cubic_independent.py",
+      "sha256": "6747e7a1667a040efa435eb6b8902bebdb89394b1a16acad4e69c38347da1e41"
+    },
+    {
+      "status": "M",
+      "path": "docs/corpus_atlas.md",
+      "sha256": "6d9fbd2f7501e28a34420b8ff32fa97c218554f6c9a51e5ac9260164bc6f4ded"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_native_inverse_followup_20261227/README.md",
+      "sha256": "7e0d08c7109886560fc83ea7a3f2e2994a14549252e6979969af3c58e900614d"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse-gibbs.md",
+      "sha256": "f735eb92fb254234fb07d02d5ca545199e23964864c12cbf58bbf43e97c19d4b"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse.md",
+      "sha256": "659c625ea1a77566e17cac169d0489da6d5ddad5d29e9a9a8da9bd2ab4418924"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-exact-inverse.md",
+      "sha256": "0e604b5eba205228890a0c01ed98e26e0ee871a77c8dd2b863c8715994d4adc9"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-gibbs.md",
+      "sha256": "a5d7f405519dd1dbee1ef9e29b90e60b962fcabf12a9987a95bc258612101d0b"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-inverse.md",
+      "sha256": "fc617418b7db562b2e9af9f3dba84d691588c51faf29df6c7240f932bed4c38d"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_native_inverse_followup_20261227/audit-native-two-moment-cubic-inverse.md",
+      "sha256": "8225df0552421fbc6dfd71a389af0364d125dbc6e05fe4c60761af70c2dec38d"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_native_inverse_followup_20261227/audit-symbolic-prime-finite-budget-alt.md",
+      "sha256": "87f13b80901c4ec5572fd66709404bd698fe71f35fe2bd80331bc3e492d90ca3"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_native_inverse_followup_20261227/audit-two-single-moment-gibbs.md",
+      "sha256": "c2ceb3d9286f25306e107150da7b6c436b48c850016eaea375aa31aa8d459d5c"
+    },
+    {
+      "status": "A",
+      "path": "evidence/research/neumann_native_inverse_followup_20261227/elementary-abelian-deck-source-attribution.md",
+      "sha256": "cea8018d4cb326c25372326b4e66082739b33bcd110f266799b8fc510b47f618"
+    },
+    {
+      "status": "A",
+      "path": "evidence/source_metadata/registry_metadata_20261227_trace1781.json",
+      "sha256": "07e8c596d10ca4bf0fcc1c40e6331e4b7d6527c862ee4ff3842128d83c8ee363"
+    },
+    {
+      "status": "A",
+      "path": "evidence/source_metadata/registry_metadata_20261227_trace1781.sha256",
+      "sha256": "6831320a430e58c1eac9ad3dfa04865cec5953e3968bce3d9855ec756e709594"
+    },
+    {
+      "status": "M",
+      "path": "formalization/Bgs.lean",
+      "sha256": "665117451a27ed3c751890140c3834523195428b62c4994c031ef989fcebe42c"
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/ElementaryAbelianDeckCircuitFinite.lean",
+      "sha256": "0f0d4e16ef89112b8b320dad608420842e316b0e8d604634989605ff519768bd"
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/NativeSingletonMetricArithmetic.lean",
+      "sha256": "747ab7886e5025c8a81d4d8f8c388989b25c4cad0d094fb52487a729841d1a61"
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/NativeTwoMomentCubicFinite.lean",
+      "sha256": "bf357728c061781a8a1a0c251203b5b7ed0fbc7e848593b17d7eba68f2c19f13"
+    },
+    {
+      "status": "A",
+      "path": "formalization/Bgs/SymbolicPrimeFiniteBudgetArithmetic.lean",
+      "sha256": "77d839ca880e8c0ce49e74ff2a0467ee4bcf0dc82070eb48c3a68f0095b1c722"
+    },
+    {
+      "status": "M",
+      "path": "formalization/README.md",
+      "sha256": "2958e1c789ec3dddf0d28a35f86b2e55f86278edb1dabd4f11c72b6733c5ae46"
+    },
+    {
+      "status": "M",
+      "path": "literature/bibliography.md",
+      "sha256": "ea7d01531591d5ffd71040a9a5b56bac186720fe78001ea203d8ba4c48d339e1"
+    },
+    {
+      "status": "A",
+      "path": "literature/elementary_abelian_deck_sources_20261227.md",
+      "sha256": "cea8018d4cb326c25372326b4e66082739b33bcd110f266799b8fc510b47f618"
+    },
+    {
+      "status": "M",
+      "path": "literature/metadata_audit.json",
+      "sha256": "754a057fb9318704b4949657a0df3c742ebd4312acec1575e6e380b04f9c5856"
+    },
+    {
+      "status": "M",
+      "path": "literature/references.bib",
+      "sha256": "d34efe4913aa8bd5e74a287ba59590b758b68131456fa5b20718ddbe4ba39e42"
+    },
+    {
+      "status": "M",
+      "path": "manuscript/appendix_a_claim_index.tex",
+      "sha256": "87aff4f9c4170ebd6c3df5e6121ca121546fedbbb41144aa8e082052d200a389"
+    },
+    {
+      "status": "M",
+      "path": "manuscript/appendix_c_scope_concordance.tex",
+      "sha256": "c445ada896d9e7532b5b17c1af180bdffa9ce9a5add60c32e758a5d18f35cccd"
+    },
+    {
+      "status": "M",
+      "path": "manuscript/registry_snapshot.tex",
+      "sha256": "5bd99a4029ecf89d7dbee2f0280ad4132f05c970b09b708577f5f9c4fb59f736"
+    },
+    {
+      "status": "M",
+      "path": "manuscript/unified_bibliography.tex",
+      "sha256": "7cfcf06780d741dc3a463e2cc8c4ca361b46354f62fc849f4d0d004ae9c8fc8b"
+    },
+    {
+      "status": "M",
+      "path": "manuscript/unified_sections/fixed_map_frontier.tex",
+      "sha256": "be7ab953b0b96751eb9a2ec50cba50784ab4cfbdb58cd82268339b8dbc222630"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/elementary-abelian-deck-circuit-inverse.md",
+      "sha256": "a1bac44a37d67c14967656466fe601a815958bf2804c839281f8b800f0ffea5a"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native-single-moment-exact-inverse.md",
+      "sha256": "094c97f89f7cd645c707306fedbebc5ef3586d7016f13afe6b3c99668a3d816a"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native-single-moment-metric-inverse.md",
+      "sha256": "a0636255ec402253c2eddd42d2150d0e494235ceb2aec8bff050b323c987734d"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native-symbolic-prime-finite-budget.md",
+      "sha256": "8ca7e95e5d54bfc9fbee0b5ad902b63517aaff2f760e4861e133cc773db20602"
+    },
+    {
+      "status": "A",
+      "path": "mathematics/fixed-map/native-two-moment-cubic-inverse.md",
+      "sha256": "f66653a5b1249528ffff86da4c50a071f12d3be68424bcc8c9c98153474a65c6"
+    },
+    {
+      "status": "M",
+      "path": "mathematics/open_questions.md",
+      "sha256": "ad2618fb9e31ff6cf8429bd6d0efa18854e337eb2cfb85bd0d7702e8b8025987"
+    },
+    {
+      "status": "M",
+      "path": "mathematics/results.md",
+      "sha256": "aeecc7c05cc7361050c20374dad67c429c4743da5f3cc01f906cb4afe73bc691"
+    },
+    {
+      "status": "A",
+      "path": "record/audits/metadata_cache_refresh_20261227_trace1781/report.md",
+      "sha256": "80abee97385b23f0081e5b0b254f9173d907fd52369f24fee41eb3029cf6afc5"
+    },
+    {
+      "status": "M",
+      "path": "record/claim_integration_epochs.json",
+      "sha256": "0064866106fd28dd480056d9786b312500e7988f73f2c18a8239f8de6f58c837"
+    },
+    {
+      "status": "M",
+      "path": "record/claim_ledger.md",
+      "sha256": "1369ab9a3d85253e61c610224969380320863adb62d413a2893680489f004f0c"
+    },
+    {
+      "status": "M",
+      "path": "record/claim_registry.md",
+      "sha256": "1eb225b81a40a6cd7b213ff18b6b51e42020a27624e4dd5ef1024a26d81b95a1"
+    },
+    {
+      "status": "M",
+      "path": "record/claim_verification_inventory.json",
+      "sha256": "b77aaba20ab9dda8598a9f25315672bc3caa8e5a14f45f4935b070fe1443ff86"
+    },
+    {
+      "status": "M",
+      "path": "record/claims.json",
+      "sha256": "90e22d4d4baaa6d4d190abb1dbeb3082d70fc36e4db7cf9fdee7fc2c1378053c"
+    },
+    {
+      "status": "M",
+      "path": "record/manuscript_coverage.json",
+      "sha256": "2e79c52f11b03409a73f8b1e4e7c067d2353282761c4bdd89619da489e53f6e6"
+    },
+    {
+      "status": "M",
+      "path": "record/mathematics_topics.json",
+      "sha256": "f1286399da241b29a9bbc4fbb0e6671d54e0ccdc06c20c283420361117bd9938"
+    },
+    {
+      "status": "M",
+      "path": "record/scientific_dependencies.json",
+      "sha256": "05c5e2a22daf029285735df3e05de52c1775ca236822a1a267f3b9784dc2b672"
+    },
+    {
+      "status": "M",
+      "path": "record/scientific_dependency_graph.md",
+      "sha256": "8ad425ac57d5ee54cef2d7d3192a14f1ce3b19e350c60b045a190fc54f7a1bad"
+    }
+  ],
+  "layout_only_increment": [
+    {
+      "status": "M",
+      "path": "manuscript/appendix_a_claim_index.tex"
+    },
+    {
+      "status": "M",
+      "path": "manuscript/unified_sections/fixed_map_frontier.tex"
+    },
+    {
+      "status": "M",
+      "path": "record/manuscript_coverage.json"
+    }
+  ],
+  "generated_layout_artifact_hashes": {
+    "followup-1778-1781-formatting.diff": "c7f89c0dfe4bc1503062d750630d12dae10421570356e00bb6b36447dbbea0fc",
+    "followup-1778-1781-formatting-v2.diff": "09a348d54c5b9e26764b0b9d211f9985050932d74061e33d76b9401c3d3d6350",
+    "fix_followup_1778_1781_layout.py": "e62f43e9c20d45cee0f5c9e05461b16a3d64a8659f23efa29b08dd722f0710ff"
+  },
+  "exact_reviewed_original_source_sha256": {
+    "native-two-moment-cubic-inverse.md": "851132c4b09e02c4694f9bc49e628a70c9a0bb67176dede70dd09cc80b886555",
+    "native-single-moment-exact-inverse.md": "9aa3280b1212baa72eb8d9e4a7706ffe9724abb1c9976b09eaf17e31faba0516",
+    "native-symbolic-prime-finite-budget.md": "3585e99c9ae9278b6a5e9513b28f35bbbca2c8ed6911a71e2b1172d56f3822a7",
+    "native-single-moment-metric-inverse.md": "db01b6809aa2e14a54bfb839fb0139a61f23ac41093e49563a3754ba74342c92",
+    "audit-native-two-moment-cubic-inverse.md": "8225df0552421fbc6dfd71a389af0364d125dbc6e05fe4c60761af70c2dec38d",
+    "audit-native-single-moment-exact-inverse.md": "0e604b5eba205228890a0c01ed98e26e0ee871a77c8dd2b863c8715994d4adc9",
+    "audit-two-single-moment-gibbs.md": "c2ceb3d9286f25306e107150da7b6c436b48c850016eaea375aa31aa8d459d5c",
+    "audit-symbolic-prime-finite-budget-alt.md": "87f13b80901c4ec5572fd66709404bd698fe71f35fe2bd80331bc3e492d90ca3",
+    "audit-native-single-moment-metric-inverse.md": "fc617418b7db562b2e9af9f3dba84d691588c51faf29df6c7240f932bed4c38d",
+    "audit-native-single-moment-metric-gibbs.md": "a5d7f405519dd1dbee1ef9e29b90e60b962fcabf12a9987a95bc258612101d0b",
+    "native-two-moment-cubic-replay.py": "0e0951ab9b98804aa27e4d8cc4b1844499865f35915451e6f646a36a2c31f9d9",
+    "audit-native-two-moment-cubic-replay.py": "85178ac3f71dccd1daeb3f3c74d7cf073d0535b7146e322b1a61500ab3b23359",
+    "audit-native-single-moment-exact-replay.py": "7a07978bd355f7dfa717413ba060e7c9fb0e73bc5100b7a37df82aa1a1c64685",
+    "symbolic-prime-finite-budget-replay.py": "f6b33798cefb0444ba8d5a4b759c1a0bcc2f1738b164f216d342733d088254f6",
+    "audit-native-single-moment-metric-replay.py": "4c14cfb2312c32e2263cd9dd2c170229be3ad99e3cc28b495acebf6f83e78e49",
+    "NativeTwoMomentCubicFinite.lean": "bf357728c061781a8a1a0c251203b5b7ed0fbc7e848593b17d7eba68f2c19f13",
+    "SymbolicPrimeFiniteBudgetArithmetic.lean": "77d839ca880e8c0ce49e74ff2a0467ee4bcf0dc82070eb48c3a68f0095b1c722",
+    "NativeSingletonMetricArithmetic.lean": "747ab7886e5025c8a81d4d8f8c388989b25c4cad0d094fb52487a729841d1a61",
+    "elementary-abelian-deck-circuit-inverse.md": "ee6dbf9f5b6b75649207ab3852270a43fe2a891d0c469efe2076aa861ec6b7af",
+    "audit-elementary-abelian-deck-circuit-inverse.md": "659c625ea1a77566e17cac169d0489da6d5ddad5d29e9a9a8da9bd2ab4418924",
+    "audit-elementary-abelian-deck-circuit-inverse-gibbs.md": "f735eb92fb254234fb07d02d5ca545199e23964864c12cbf58bbf43e97c19d4b",
+    "elementary-abelian-deck-source-attribution.md": "cea8018d4cb326c25372326b4e66082739b33bcd110f266799b8fc510b47f618",
+    "ElementaryAbelianDeckCircuitFinite.lean": "0f0d4e16ef89112b8b320dad608420842e316b0e8d604634989605ff519768bd",
+    "elementary-abelian-deck-circuit-replay.py": "1972562f92707609fd2e0cdc191baa7d2301010ebd250bcbdcaa4ddb2b6f083d",
+    "audit-elementary-abelian-deck-circuit-replay.py": "344887f516d5e1d5733a20c12c4199b2d5ddf08c4cc2041f7bdaf4d967f3e150",
+    "audit-elementary-abelian-metric-replay.py": "4200f7decc257da266918f640059f5dc2bbee9c83d45225258ba6a4d4e5f3627"
+  },
+  "proofs": {
+    "mathematics/fixed-map/native-two-moment-cubic-inverse.md": {
+      "deposited_sha256": "f66653a5b1249528ffff86da4c50a071f12d3be68424bcc8c9c98153474a65c6",
+      "reviewed_raw_sha256": "851132c4b09e02c4694f9bc49e628a70c9a0bb67176dede70dd09cc80b886555",
+      "only_transform": "exact registry banner insertion"
+    },
+    "mathematics/fixed-map/native-symbolic-prime-finite-budget.md": {
+      "deposited_sha256": "8ca7e95e5d54bfc9fbee0b5ad902b63517aaff2f760e4861e133cc773db20602",
+      "reviewed_raw_sha256": "3585e99c9ae9278b6a5e9513b28f35bbbca2c8ed6911a71e2b1172d56f3822a7",
+      "only_transform": "exact registry banner insertion"
+    },
+    "mathematics/fixed-map/native-single-moment-metric-inverse.md": {
+      "deposited_sha256": "a0636255ec402253c2eddd42d2150d0e494235ceb2aec8bff050b323c987734d",
+      "reviewed_raw_sha256": "db01b6809aa2e14a54bfb839fb0139a61f23ac41093e49563a3754ba74342c92",
+      "only_transform": "exact registry banner insertion"
+    },
+    "mathematics/fixed-map/elementary-abelian-deck-circuit-inverse.md": {
+      "deposited_sha256": "a1bac44a37d67c14967656466fe601a815958bf2804c839281f8b800f0ffea5a",
+      "reviewed_raw_sha256": "ee6dbf9f5b6b75649207ab3852270a43fe2a891d0c469efe2076aa861ec6b7af",
+      "only_transform": "exact registry banner insertion"
+    },
+    "mathematics/fixed-map/native-single-moment-exact-inverse.md": {
+      "deposited_sha256": "094c97f89f7cd645c707306fedbebc5ef3586d7016f13afe6b3c99668a3d816a",
+      "reviewed_raw_sha256": "9aa3280b1212baa72eb8d9e4a7706ffe9724abb1c9976b09eaf17e31faba0516",
+      "only_transform": "exact companion banner insertion"
+    }
+  },
+  "evidence": {
+    "evidence/research/neumann_native_inverse_followup_20261227/audit-native-two-moment-cubic-inverse.md": "8225df0552421fbc6dfd71a389af0364d125dbc6e05fe4c60761af70c2dec38d",
+    "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-exact-inverse.md": "0e604b5eba205228890a0c01ed98e26e0ee871a77c8dd2b863c8715994d4adc9",
+    "evidence/research/neumann_native_inverse_followup_20261227/audit-two-single-moment-gibbs.md": "c2ceb3d9286f25306e107150da7b6c436b48c850016eaea375aa31aa8d459d5c",
+    "evidence/research/neumann_native_inverse_followup_20261227/audit-symbolic-prime-finite-budget-alt.md": "87f13b80901c4ec5572fd66709404bd698fe71f35fe2bd80331bc3e492d90ca3",
+    "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-inverse.md": "fc617418b7db562b2e9af9f3dba84d691588c51faf29df6c7240f932bed4c38d",
+    "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-gibbs.md": "a5d7f405519dd1dbee1ef9e29b90e60b962fcabf12a9987a95bc258612101d0b",
+    "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse.md": "659c625ea1a77566e17cac169d0489da6d5ddad5d29e9a9a8da9bd2ab4418924",
+    "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse-gibbs.md": "f735eb92fb254234fb07d02d5ca545199e23964864c12cbf58bbf43e97c19d4b",
+    "evidence/research/neumann_native_inverse_followup_20261227/elementary-abelian-deck-source-attribution.md": "cea8018d4cb326c25372326b4e66082739b33bcd110f266799b8fc510b47f618"
+  },
+  "lean_finite_kernels": {
+    "formalization/Bgs/NativeTwoMomentCubicFinite.lean": "bf357728c061781a8a1a0c251203b5b7ed0fbc7e848593b17d7eba68f2c19f13",
+    "formalization/Bgs/SymbolicPrimeFiniteBudgetArithmetic.lean": "77d839ca880e8c0ce49e74ff2a0467ee4bcf0dc82070eb48c3a68f0095b1c722",
+    "formalization/Bgs/NativeSingletonMetricArithmetic.lean": "747ab7886e5025c8a81d4d8f8c388989b25c4cad0d094fb52487a729841d1a61",
+    "formalization/Bgs/ElementaryAbelianDeckCircuitFinite.lean": "0f0d4e16ef89112b8b320dad608420842e316b0e8d604634989605ff519768bd"
+  },
+  "verifiers": {
+    "computations/verification/verify_neumann_two_moment_cubic.py": {
+      "deposited_sha256": "d01e0cb9834a8905711ff27164a4c6306c0d53758dd2637807a170b03b93b3c9",
+      "reviewed_raw_sha256": "0e0951ab9b98804aa27e4d8cc4b1844499865f35915451e6f646a36a2c31f9d9",
+      "only_transform": "canonical early fail-closed -O guard"
+    },
+    "computations/verification/verify_neumann_two_moment_cubic_independent.py": {
+      "deposited_sha256": "6747e7a1667a040efa435eb6b8902bebdb89394b1a16acad4e69c38347da1e41",
+      "reviewed_raw_sha256": "85178ac3f71dccd1daeb3f3c74d7cf073d0535b7146e322b1a61500ab3b23359",
+      "only_transform": "canonical early fail-closed -O guard"
+    },
+    "computations/verification/verify_neumann_single_moment_exact.py": {
+      "deposited_sha256": "4ad852bd1f76c76079e6e25982284f0fa511914f5e29c70db3310f71583b561f",
+      "reviewed_raw_sha256": "7a07978bd355f7dfa717413ba060e7c9fb0e73bc5100b7a37df82aa1a1c64685",
+      "only_transform": "canonical early fail-closed -O guard"
+    },
+    "computations/verification/verify_neumann_symbolic_prime_finite_budget.py": {
+      "deposited_sha256": "36d0bd6316052cb382affd591ad443898b8a25ebd7e8278b1db973a675084778",
+      "reviewed_raw_sha256": "f6b33798cefb0444ba8d5a4b759c1a0bcc2f1738b164f216d342733d088254f6",
+      "only_transform": "canonical early fail-closed -O guard"
+    },
+    "computations/verification/verify_neumann_native_singleton_metric.py": {
+      "deposited_sha256": "0a54a1a6425f87fc2fe4732bb0ec1669b40dba4315724673c142d2ca9c5b4026",
+      "reviewed_raw_sha256": "4c14cfb2312c32e2263cd9dd2c170229be3ad99e3cc28b495acebf6f83e78e49",
+      "only_transform": "canonical early fail-closed -O guard"
+    },
+    "computations/verification/verify_neumann_elementary_abelian_deck_circuit.py": {
+      "deposited_sha256": "ce4cc4739bc9d88e64b94e26ed53925f003c6de821dd31f6f0df207dfe72d864",
+      "reviewed_raw_sha256": "1972562f92707609fd2e0cdc191baa7d2301010ebd250bcbdcaa4ddb2b6f083d",
+      "only_transform": "canonical early fail-closed -O guard"
+    },
+    "computations/verification/verify_neumann_elementary_abelian_deck_circuit_independent.py": {
+      "deposited_sha256": "a1a1ca853e007a24d0edd4c076ef00bd5473274fff8da20da6a080af352ff65a",
+      "reviewed_raw_sha256": "344887f516d5e1d5733a20c12c4199b2d5ddf08c4cc2041f7bdaf4d967f3e150",
+      "only_transform": "canonical early fail-closed -O guard"
+    },
+    "computations/verification/verify_neumann_elementary_abelian_metric.py": {
+      "deposited_sha256": "6dfbaae70110b3040417b2788269c16ee6546d934e4261ad3d5d4bb2986f7b2b",
+      "reviewed_raw_sha256": "4200f7decc257da266918f640059f5dc2bbee9c83d45225258ba6a4d4e5f3627",
+      "only_transform": "canonical early fail-closed -O guard"
+    }
+  },
+  "original_integration_script_sha256": "0baf9312e9dcad817b824e0743e609e6c6a2f4ece7bfd440709f26fdf7fa0c7c",
+  "adapted_script_sha256": "0119fa0feaadf68138363bb0b2c838cb37cef21fa9ee76cbc310a9be1d9a91c3",
+  "adaptation": "exactly two cache-pointer literal replacements; all proof/product logic unchanged",
+  "local_gates": {
+    "python3 computations/verification/scientific_registry_audit.py": "0",
+    "python3 computations/verification/bibliographic_metadata_audit.py --self-test": "0",
+    "python3 computations/maintenance/render_bibliography.py --check": "0",
+    "python3 computations/maintenance/render_claim_registry.py --check": "0",
+    "python3 computations/maintenance/render_errata.py --check": "0",
+    "python3 computations/maintenance/render_research_views.py --check": "0",
+    "python3 computations/maintenance/render_status.py --check": "0",
+    "python3 computations/maintenance/render_results.py --check": "0",
+    "python3 computations/maintenance/render_appendix_a.py --check": "0",
+    "python3 computations/maintenance/render_manuscript_scope.py --check": "0",
+    "python3 computations/maintenance/frozen_packets.py --check": "0",
+    "python3 computations/verification/repository_audit.py": "0",
+    "python3 computations/verification/text_control_audit.py": "0",
+    "python3 computations/verification/wave2_integration_audit.py": "0",
+    "python3 computations/verification/wave3_integration_audit.py": "0",
+    "python3 -m unittest discover -s computations/maintenance/tests -p test_external_epoch_preservation.py -v": "0",
+    "python3 -m unittest discover -s computations/maintenance/tests -p test_registry_nodes.py -v": "0",
+    "python3 -m unittest discover -s computations/maintenance/tests -p test_legacy_audit_snapshots.py -v": "0",
+    "python3 -m unittest discover -s computations/maintenance/tests -p test_manuscript_scope_date.py -v": "0",
+    "python3 computations/maintenance/audit_manuscript_references.py --check --strict-labels": "0",
+    "python3 computations/maintenance/sync_return_sections.py --check": "0",
+    "python3 computations/maintenance/sync_finite_orbit_section.py --check": "0",
+    "python3 computations/maintenance/sync_fixed_map_section.py --check": "0",
+    "python3 computations/verification/legacy_lean_link_coverage.py": "0",
+    "python3 computations/verification/verify_neumann_elementary_abelian_deck_circuit.py": "0",
+    "python3 computations/verification/verify_neumann_elementary_abelian_deck_circuit_independent.py": "0",
+    "python3 computations/verification/verify_neumann_elementary_abelian_metric.py": "0",
+    "python3 computations/verification/verify_neumann_native_singleton_metric.py": "0",
+    "python3 computations/verification/verify_neumann_single_moment_exact.py": "0",
+    "python3 computations/verification/verify_neumann_symbolic_prime_finite_budget.py": "0",
+    "python3 computations/verification/verify_neumann_two_moment_cubic.py": "0",
+    "python3 computations/verification/verify_neumann_two_moment_cubic_independent.py": "0",
+    "/workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/ElementaryAbelianDeckCircuitFinite.lean": "0",
+    "/workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/NativeSingletonMetricArithmetic.lean": "0",
+    "/workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/NativeTwoMomentCubicFinite.lean": "0",
+    "/workspace/shared/bgs-neumann-toolchain/lean-4.33.1-linux/bin/lean formalization/Bgs/SymbolicPrimeFiniteBudgetArithmetic.lean": "0"
+  },
+  "gate_log_sha256": "be246f1e6ef0824b4be137aea36beab72c2747c8b3019055e70fc27710e2645b"
+}
