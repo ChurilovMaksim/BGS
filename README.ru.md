@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1801 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1886.**
-Доказано в заявленном объёме: 1730; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1807 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1892.**
+Доказано в заявленном объёме: 1736; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1892](mathematics/fixed-map/local_gibbs_shadow_packing.md) | Weighted local Gibbs shadow packing for every normalized mixing Hölder potential | proved |
+| [BGS-TRACE-1891](mathematics/fixed-map/digit_matching_evacuation.md) | Sharp conditional native valuation-digit matching cost and crowded-source evacuation | proved |
+| [BGS-TRACE-1890](mathematics/fixed-map/native_transport_profile_flux.md) | Exact native short-match profile, flux escape and protected first harmonic | proved |
+| [BGS-TRACE-1889](mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md) | Native relative K, unique entropy-maximal joining and strict dimension/collision gap | proved |
+| [BGS-TRACE-1888](mathematics/fixed-map/native_conditional_phase_and_sharp_shadow_front.md) | Actual conditional relative-action dephasing and sharp primitive shadow front | proved |
+| [BGS-TRACE-1887](mathematics/fixed-map/near_native_dense_mode_information_obstruction.md) | Sharp near-native information obstruction on the dense carry complement | proved |
 | [BGS-TRACE-1886](mathematics/fixed-map/quantitative_multirank_pin.md) | Quantitative pin de-annealing for growing weighted projection-phase dimension | proved |
 | [BGS-TRACE-1885](mathematics/fixed-map/jacobi_overcrowding_halo.md) | Universal overcrowded bandlimited determinantal Jacobi law and expanding Palm void halo | proved |
 | [BGS-TRACE-1884](mathematics/fixed-map/native_rank_budget_transport.md) | Literal rank-budget obstruction and necessary divergent bare transport for Sine limit | proved |
@@ -138,12 +144,6 @@ $$
 | [BGS-TRACE-1879](mathematics/fixed-map/actual_w6_factorial_lattice.md) | Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover | proved |
 | [BGS-TRACE-1878](mathematics/fixed-map/native_product_continuous_centralizer_and_mixed_graph_exclusion.md) | Native continuous product factors, nonlinear graph exclusion and entropy smoothing | proved |
 | [BGS-TRACE-1877](mathematics/fixed-map/rank_one_pin.md) | Rank-one phase de-annealing, exact exterior floor count and pin transfer | proved |
-| [BGS-TRACE-1876](mathematics/fixed-map/folded_support_rank_entropy.md) | Folded hyperbolic support–rank entropy and actual geometric incidence | proved |
-| [BGS-TRACE-1872](mathematics/fixed-map/native_whole_geometric_primitive_pair_cluster_excision.md) | Whole geometric primitive pair excision via alignment quotient entropy | proved |
-| [BGS-TRACE-1871](mathematics/fixed-map/native_clean_twenty_three_exact_symbol_dyadic_contraction.md) | Actual native p23 clean Weyl contraction via exact symbol moments | proved |
-| [BGS-TRACE-1870](mathematics/fixed-map/native_topological_entropy_clustered_winding_cancellation.md) | Sharp topological entropy of centered carry intervals and signed physical cancellation | proved |
-| [BGS-TRACE-1869](mathematics/fixed-map/native_regularized_clark_mean_transfer.md) | Dimension-free regularized Clark mean and exact physical Krylov transfer | proved |
-| [BGS-TRACE-1868](mathematics/fixed-map/literal-primitive-log-and-clark-transfer.md) | Literal primitive-ground one-copy Planck logarithm and matched L²/L⁴ sectors | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

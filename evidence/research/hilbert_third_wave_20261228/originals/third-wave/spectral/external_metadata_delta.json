@@ -1,0 +1,79 @@
+{
+  "schema": "bgs-scoped-source-delta-for-integration-v1",
+  "checked_on": "2026-12-27",
+  "new_dependencies": [
+    {
+      "id": "EXT-ZEILBERGER-ZUDILIN-2020-PI-IRRATIONALITY",
+      "title": "The irrationality measure of π is at most 7.103205334137…",
+      "authors": [
+        "Doron Zeilberger",
+        "Wadim Zudilin"
+      ],
+      "identifier": "arXiv:1912.06345v2; DOI:10.2140/moscow.2020.9.407",
+      "pinned_version": "Author arXiv v2, submitted 8 January 2020, corrected Lemma 2; 13-page PDF; published Moscow J. Comb. Number Th. 9 (2020), 407–419.",
+      "locator": "Introduction, printed/arXiv p. 1 (definition of irrationality exponent); Part II, Propositions 1–2 on printed p. 12 and conclusion “World record” on p. 13, final displayed bound 7.10320533413700172750577342281….",
+      "dependency_role": "Published strict upper exponent bound μ(π)<7.11 for rational approximations to π, applied at one fixed protected spectral action.",
+      "mapping": "The protected one-step input supplies exp(-i(11/10)τ 41^n); put α=11τ/(20π). A rational approximation p/q to α yields a rational approximation (11τ/20)q/p to π with denominator O(q) and comparable approximation error. Hence μ(α)≤μ(π)<7.11; choosing a strictly larger exponent 7.2 absorbs fixed constants and denominator reductions. For all sufficiently large n and all integers k, |α-k/41^n|≥41^{-7.2n}. If every j in [n,ceil(7.2n)] had distance to its nearest integer ≤1/43, the integer recurrence k_{j+1}=41 k_j would yield |α-k_n/41^n|≤41^{-ceil(7.2n)}/43, contrary to that bound. The protected trace then gives the stated sparse unconditional transport obstruction. No normality of π, positive-density subsequence, equidistribution, microscopic Sine₂, or actual W1 divergence is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/protected_trace_transport.md"
+      ],
+      "source_url": "https://arxiv.org/abs/1912.06345v2",
+      "checked_on": "2026-12-27",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_trace1890.json#EXT-ZEILBERGER-ZUDILIN-2020-PI-IRRATIONALITY"
+    }
+  ],
+  "audit_records": [
+    {
+      "id": "EXT-ZEILBERGER-ZUDILIN-2020-PI-IRRATIONALITY",
+      "checked_on": "2026-12-27",
+      "accepted_registry_fields": {
+        "title": "The irrationality measure of π is at most 7.103205334137…",
+        "authors": [
+          "Doron Zeilberger",
+          "Wadim Zudilin"
+        ],
+        "identifier": "arXiv:1912.06345v2; DOI:10.2140/moscow.2020.9.407",
+        "pinned_version": "Author arXiv v2, submitted 8 January 2020, corrected Lemma 2; 13-page PDF; published Moscow J. Comb. Number Th. 9 (2020), 407–419.",
+        "locator": "Introduction, printed/arXiv p. 1 (definition of irrationality exponent); Part II, Propositions 1–2 on printed p. 12 and conclusion “World record” on p. 13, final displayed bound 7.10320533413700172750577342281….",
+        "dependency_role": "Published strict upper exponent bound μ(π)<7.11 for rational approximations to π, applied at one fixed protected spectral action.",
+        "mapping": "The protected one-step input supplies exp(-i(11/10)τ 41^n); put α=11τ/(20π). A rational approximation p/q to α yields a rational approximation (11τ/20)q/p to π with denominator O(q) and comparable approximation error. Hence μ(α)≤μ(π)<7.11; choosing a strictly larger exponent 7.2 absorbs fixed constants and denominator reductions. For all sufficiently large n and all integers k, |α-k/41^n|≥41^{-7.2n}. If every j in [n,ceil(7.2n)] had distance to its nearest integer ≤1/43, the integer recurrence k_{j+1}=41 k_j would yield |α-k_n/41^n|≤41^{-ceil(7.2n)}/43, contrary to that bound. The protected trace then gives the stated sparse unconditional transport obstruction. No normality of π, positive-density subsequence, equidistribution, microscopic Sine₂, or actual W1 divergence is imported.",
+        "project_sources": [
+          "mathematics/fixed-map/protected_trace_transport.md"
+        ],
+        "additional_uses": null
+      },
+      "identity_status": "verified",
+      "field_coverage": {
+        "title": "verified primary title",
+        "authors": "verified primary printed attribution",
+        "identifier": "verified arXiv version and journal DOI on author submission metadata",
+        "version_date": "verified v2 history and PDF",
+        "theorem_locator": "verified printed pp.1,12,13 of pinned PDF"
+      },
+      "source_observations": {
+        "primary_pdf": "https://arxiv.org/pdf/1912.06345v2",
+        "byte_count": 203815,
+        "page_count": 13,
+        "sha256": "b922ee68a427ad5b74617bd2ac6b6a549824eb2d5a8c97eed0d34b2de984155f",
+        "observation_method": "Downloaded exact pinned author PDF; independently hashed bytes and extracted title, introduction and concluding Part II pages; checked submission history, journal pagination and DOI from arXiv official record.",
+        "observation": "Introduction defines μ via eventual rational lower bounds above any strictly greater exponent. Part II p.13 final display gives μ(π)≤7.10320533413700172750577342281…. The downstream proof only needs μ(π)<7.11 and uses an even looser exponent 7.2; no constants for an initial valid n are taken."
+      },
+      "application_status": "scoped_application_checked",
+      "application_review": "The protected one-step input supplies exp(-i(11/10)τ 41^n); put α=11τ/(20π). A rational approximation p/q to α yields a rational approximation (11τ/20)q/p to π with denominator O(q) and comparable approximation error. Hence μ(α)≤μ(π)<7.11; choosing a strictly larger exponent 7.2 absorbs fixed constants and denominator reductions. For all sufficiently large n and all integers k, |α-k/41^n|≥41^{-7.2n}. If every j in [n,ceil(7.2n)] had distance to its nearest integer ≤1/43, the integer recurrence k_{j+1}=41 k_j would yield |α-k_n/41^n|≤41^{-ceil(7.2n)}/43, contrary to that bound. The protected trace then gives the stated sparse unconditional transport obstruction. No normality of π, positive-density subsequence, equidistribution, microscopic Sine₂, or actual W1 divergence is imported.",
+      "direct_claim_dependencies": [
+        "BGS-TRACE-1890"
+      ],
+      "transitive_claim_dependencies": []
+    }
+  ],
+  "carry_forward": {
+    "ids": [
+      "EXT-SOSH-2000"
+    ],
+    "mappings": [
+      "Reference Sine₂ count PGF yields the Bernoulli variables and elementary Fourier point anti-concentration; actual flux small-ball proof internal."
+    ],
+    "source_cache": "Pinned Soshnikov source previously audited; no additional PDF imported."
+  },
+  "scope": "Prospective claim/path subject to integrator; do not copy PDF bytes into repo, only metadata/audit. This external bound is used solely for the proportional exponent-block recurrence, not the unconditional limsup, which needs irrationality alone. The protected fixed-time stationary-phase trace and coordinate flatness are cited internal results."
+}

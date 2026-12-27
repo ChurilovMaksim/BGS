@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "f44e772c6a57a9265e0d16fecf1a64f1a5a3691875f0a21d738792a21326dba3",
+  "registry_sha256": "96e4c7dc64e4d666d05d991dcae45085b0fdb45d4becee085d9b76c1fd76d7af",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1801,
-    "claim_sources": 1560,
-    "claims_with_prose_locator": 1656,
+    "claims": 1807,
+    "claim_sources": 1566,
+    "claims_with_prose_locator": 1662,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1796,
+    "claims_with_either_locator": 1802,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2135,
-    "topic_paths_without_direct_registered_claim": 586
+    "maintained_topic_paths": 2147,
+    "topic_paths_without_direct_registered_claim": 592
   },
   "claims": [
     {
@@ -20602,6 +20602,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 99947
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102946
         }
       ],
       "primary_source_locators": [],
@@ -23420,6 +23424,10 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102932
+        },
         {
           "tex": "unified_sections/editorial_fixed_map_early.tex",
           "line": 240
@@ -63372,6 +63380,18 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 102226
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102869
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102978
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103034
         }
       ],
       "primary_source_locators": [
@@ -66984,6 +67004,18 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 102247
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102879
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102980
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103034
         }
       ],
       "primary_source_locators": [],
@@ -69296,6 +69328,18 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 102179
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102963
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102998
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103034
         }
       ],
       "primary_source_locators": [],
@@ -75690,6 +75734,18 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 102245
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102869
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102912
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103034
         }
       ],
       "primary_source_locators": [],
@@ -76033,6 +76089,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 101519
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102951
         }
       ],
       "primary_source_locators": [],
@@ -76429,6 +76489,26 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 102318
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102865
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102893
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102896
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102900
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103034
         }
       ],
       "primary_source_locators": [],
@@ -76499,6 +76579,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 102455
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103034
         }
       ],
       "primary_source_locators": [],
@@ -76577,6 +76661,326 @@
         "formalization/Bgs/MultirankPinFinite.lean"
       ],
       "registered_boundary": "Any fixed or growing product of projection phases, common zero pin with arbitrary conditional apertures: exact rank-weighted transport and Haar simplex budget bound M^{r+2} ≤ 4 K^r r! product ranks times spatial annealed squared-test error. Full tent alternative, conditional growing-r regime; metric sharp-power and low-rank degenerate countermodel. No actual native annealed error or pair UI estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1887",
+      "state": "proved",
+      "title": "Sharp near-native information obstruction on the dense carry complement",
+      "source": "mathematics/fixed-map/near_native_dense_mode_information_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102508
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1774",
+        "BGS-TRACE-1876",
+        "BGS-TRACE-1881",
+        "BGS-TRACE-1883",
+        "BGS-TRACE-1870",
+        "BGS-TRACE-1863"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_third_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_near_native_dense_mode_information_obstruction.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/carry/lean_stdout.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/carry/replay_stdout.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_third_wave_companions_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_near_native_dense_mode_information_obstruction.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NearNativeDenseModeFinite.lean"
+      ],
+      "registered_boundary": "Nonnative scalar-array comparators starting from actual coefficients, preserving off-pin traces exactly with exponentially small modulus errors or preserving actual moduli exactly with approximate off-pin traces; distinct constructions. Both stable on all specified sub-full-entropy selected masks, and shift canonical comparator energy by a macroscopic amount. No construction of alternate physical dynamics or native dense signed estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1888",
+      "state": "proved",
+      "title": "Actual conditional relative-action dephasing and sharp primitive shadow front",
+      "source": "mathematics/fixed-map/native_conditional_phase_and_sharp_shadow_front.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102585
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102587
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-802",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1876",
+        "BGS-TRACE-1881",
+        "BGS-TRACE-1296"
+      ],
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-BOWEN-1970",
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_third_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_conditional_phase_and_sharp_shadow_front.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/coherent/lean_receipt.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/coherent/numerical_receipt.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/coherent/final_verification_receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_conditional_phase_shadow.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeConditionalPhaseShadowFinite.lean"
+      ],
+      "registered_boundary": "True distinct geometric primitive half-density longest mutual shadow logarithmic front, conditional principal and physical action harmonic bounds up to m−C log m with exact rare-event conditioning, and dense residual angular bin coherent masses. Neither normalized angular discrepancy nor absolute bin estimates yield the raw canonical signed cancellation.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1889",
+      "state": "proved",
+      "title": "Native relative K, unique entropy-maximal joining and strict dimension/collision gap",
+      "source": "mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102679
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102756
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102792
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102811
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1812",
+        "BGS-TRACE-1817",
+        "BGS-TRACE-1819",
+        "BGS-TRACE-1882",
+        "BGS-TRACE-1247"
+      ],
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-LEDRAPPIER-YOUNG-1985-DIMENSION",
+        "EXT-BARREIRA-PESIN-SCHMELING-1999"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_third_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_relative_K_and_entropy_maximal_joining.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_diffuse_joining_exact_dimensions.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_relative_K_audit.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/holonomy/verified_receipt.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_third_wave_companions_audit.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_flux_pressure_replay.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_strict_Shannon_collision_gap.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_relative_K.py",
+        "computations/verification/verify_native_strict_Shannon_collision.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRelativeKFinite.lean",
+        "formalization/Bgs/NativeStrictShannonCollisionFinite.lean"
+      ],
+      "registered_boundary": "Canonical native classical equal-sum relative product is relatively K and uniquely maximizes entropy among admissible invariant joinings, including singular competitors; quantitative weak-test gap. Exact pointwise dimensions and positive literal deficit, strict Shannon–collision dimension gap and improved typical coherent aperture family rank conditional on full product marginal and corridor. No proof quantum near-modes maximize classical entropy or all-mode tensor gap.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1890",
+      "state": "proved",
+      "title": "Exact native short-match profile, flux escape and protected first harmonic",
+      "source": "mathematics/fixed-map/native_transport_profile_flux.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102863
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102865
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102920
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102922
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-434",
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1550",
+        "BGS-TRACE-1600",
+        "BGS-TRACE-1867",
+        "BGS-TRACE-1884",
+        "BGS-TRACE-510",
+        "BGS-TRACE-1877"
+      ],
+      "external_dependencies": [
+        "EXT-LYONS-2014-DPP-NA",
+        "EXT-ZEILBERGER-ZUDILIN-2020-PI-IRRATIONALITY"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_third_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/spectral/replay.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_third_wave_companions_audit.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/independent_flux_pressure_replay.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_native_transport_profile_flux.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_transport_flux.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTransportFluxFinite.lean"
+      ],
+      "registered_boundary": "Under literal weak Sine limit, sharp finite-radius matching cost and full flux anti-concentration over arbitrary centers/matchings, plus diverging long-arc crossings in probability. Unconditional protected native first harmonic gives transport W1 lower limsup and proportional tower exponent blocks, stable for specified physical openings/edits. Not unconditional flux escape, local level law or canonical target.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1891",
+      "state": "proved",
+      "title": "Sharp conditional native valuation-digit matching cost and crowded-source evacuation",
+      "source": "mathematics/fixed-map/digit_matching_evacuation.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102961
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 102963
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1550",
+        "BGS-TRACE-1600",
+        "BGS-TRACE-1867",
+        "BGS-TRACE-1884",
+        "BGS-TRACE-1885",
+        "BGS-TRACE-1890"
+      ],
+      "external_dependencies": [
+        "EXT-LYONS-2014-DPP-NA"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_third_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_digit_matching_evacuation.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/spectral/independent_digit_audit.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/replay.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/general/lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_digit_matching_evacuation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/DigitMatchingEvacuationFinite.lean"
+      ],
+      "registered_boundary": "Exact optimal high-digit label transport under hypothetical weak Sine limit, literal finite N=41^33 fixed rank≤5 physical mixture separation, and forced evacuation from a crowded core under conditional expanding Palm halo. No simultaneous native N,k limit or unconditional BGS failure.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1892",
+      "state": "proved",
+      "title": "Weighted local Gibbs shadow packing for every normalized mixing Hölder potential",
+      "source": "mathematics/fixed-map/local_gibbs_shadow_packing.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103042
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103109
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103149
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1876",
+        "BGS-TRACE-1881",
+        "BGS-TRACE-1307"
+      ],
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-BOWEN-1970",
+        "EXT-BOWEN-1975-GIBBS-ANOSOV"
+      ],
+      "evidence": [
+        "evidence/research/hilbert_third_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/audits/audit_local_gibbs_shadow_packing.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/coherent/audit_local_gibbs_shadow_packing.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/root/audit_normalized_gibbs_uniform_block_cost_by_carry.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/root/audit_positive_cohomology_and_shadow_weights_by_carry.md",
+        "evidence/research/hilbert_third_wave_20261228/originals/second-wave/carry/local_gibbs_lean_stdout.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/second-wave/carry/local_gibbs_replay_stdout.json",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/root/positive_cohomology_lean_stdout.txt",
+        "evidence/research/hilbert_third_wave_20261228/originals/third-wave/root/positive_cohomology_presentation_receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_local_gibbs_shadow_packing.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LocalGibbsShadowPackingFinite.lean",
+        "formalization/Bgs/PositiveCohomologyShadowFinite.lean"
+      ],
+      "registered_boundary": "General multiorbit weighted recurrence shadow packing, all pressure-normalized Hölder potentials on mixing positive-entropy hyperbolic toral automorphisms by exact positive cohomology representative preserving periodic weights. Actual distinct primitive signed tail for large total clean observed tenure; no result for densely distributed short returns or full fixed pin.",
       "closure_condition": null
     }
   ],
@@ -77926,6 +78330,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-128"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/digit_matching_evacuation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1891"
       ]
     },
     {
@@ -79826,6 +80239,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/local_gibbs_shadow_packing.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1892"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/local_moment_transport.md",
       "topics": [
         "fixed-map",
@@ -81642,6 +82064,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_conditional_phase_and_sharp_shadow_front.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1888"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_conjugacy_digit_near_sharp_pressure_dephasing.md",
       "topics": [
         "fixed-map"
@@ -81946,6 +82377,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1185"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_diffuse_joining_exact_dimensions.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_diffuse_linear_aperture_and_independent_clock_loss.md",
@@ -83492,6 +83930,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_literal_entropy_dimension_deficit.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
       "topics": [
         "fixed-map"
@@ -84635,6 +85080,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1889"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_relative_alignment_multi_arc_quotient_entropy.md",
       "topics": [
         "fixed-map"
@@ -85039,6 +85493,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_strict_Shannon_collision_gap_and_typical_aperture_rank.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_strict_subcubic_actual_hard_green_density_uniformization.md",
       "topics": [
         "fixed-map"
@@ -85171,6 +85632,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1287"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_transport_profile_flux.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1890"
       ]
     },
     {
@@ -85713,6 +86183,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/near_native_dense_mode_information_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1887"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/nonbandlimited_halo_counterexample.md",
       "topics": [
         "fixed-map"
@@ -85797,6 +86276,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1594"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/normalized_gibbs_uniform_block_cost.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/odd_base_even_cover_invariant_character_20261129.md",
@@ -92506,6 +92992,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/positive_cohomology_and_shadow_weights.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/positive_time_spike.md",
       "topics": [
         "fixed-map"
@@ -92579,6 +93072,13 @@
     },
     {
       "source": "mathematics/fixed-map/primitive_edge_pressure_roughness.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/protected_trace_transport.md",
       "topics": [
         "fixed-map"
       ],
