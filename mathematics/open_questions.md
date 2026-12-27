@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open:** The signed complementary dense winding mass, actual weak pre-Heisenberg harmonic prefix and full BGS form factor remain open.
+
+
 **Still open:** the unmonitored pinned form factor and matching algebraic resonance counts. A common finite-window moment code and harmonic reduction are not invariant target representations or identifications of complex eigenvalues.
 
 

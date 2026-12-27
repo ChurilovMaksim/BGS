@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1777 registered claims; latest TRACE: BGS-TRACE-1859.**
-Proved at stated scope: 1704; verification pending: 6; conditional: 24; open: 42; refuted: 1.
+**1781 registered claims; latest TRACE: BGS-TRACE-1863.**
+Proved at stated scope: 1708; verification pending: 6; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1863](mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md) | Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks | proved |
+| [BGS-TRACE-1862](mathematics/fixed-map/native_critical_sparse_carry_signed_entropy.md) | Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor | proved |
+| [BGS-TRACE-1861](mathematics/fixed-map/native_mixed_conductor_polynomial_preimages.md) | Mixed-conductor arithmetic removal through sparse polynomial pullback at arbitrary prime support | proved |
+| [BGS-TRACE-1860](mathematics/fixed-map/native_sparse_lag_arithmetic_conditioning.md) | Actual short sparse-lag arithmetic conditioning and growing-width primary carry removal | proved |
 | [BGS-TRACE-1859](mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md) | All-horizon native moment bracket and the exact mesoscopic dimension-clock coefficient | proved |
 | [BGS-TRACE-1858](mathematics/fixed-map/hard-monitor-toeplitz-body-sharp-minimax.md) | The full normalized block Toeplitz moment body and sharp horizon-dependent native minimax order | proved |
 | [BGS-TRACE-1857](mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md) | Harmonic collapse of all short adjoint words on one buffered native subspace | proved |
@@ -140,10 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1850](mathematics/fixed-map/native_overlapping_pair_twirl_coherence_witness.md) | Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges | proved |
 | [BGS-TRACE-1849](mathematics/fixed-map/monomial_obstruction_native_polarization_gap.md) | Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap | proved |
 | [BGS-TRACE-1848](mathematics/fixed-map/literal-finite-prefix-and-sharp-comparator-defect.md) | Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction | proved |
-| [BGS-TRACE-1847](mathematics/fixed-map/cauchy_schur_exact_radial_extremizers.md) | Sharp all-radius Abel extremizers by a Cauchy determinant and Schwarz prefixes | proved |
-| [BGS-TRACE-1846](mathematics/fixed-map/subheisenberg_prefix_radial_energy_equivalence.md) | Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant | proved |
-| [BGS-TRACE-1845](mathematics/fixed-map/recentered-endpoint-subgaussian-prefix-transfer.md) | Actual fixed-ray exponential diagonal tail and weak pre-Heisenberg harmonic-prefix criterion for positive marked transfer | proved |
-| [BGS-TRACE-1844](mathematics/fixed-map/sub-heisenberg-overcrowding-and-regularized-logdet.md) | Deterministic logarithmic overcrowding bound from disjoint pre-Heisenberg prefix and native positive regularized logarithmic determinant | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

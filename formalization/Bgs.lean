@@ -767,3 +767,9 @@ import Bgs.HardMonitorExactPowerMomentsFinite
 import Bgs.HardMonitorHarmonicMixedWordsFinite
 import Bgs.HardMonitorPowerWindowFinite
 import Bgs.HardMonitorToeplitzMinimaxFinite
+
+import Bgs.ClusteredCarryFinite
+import Bgs.ClusteredCarryFullPrefixFinite
+import Bgs.NativeArithmeticConditioningFinite
+import Bgs.NativeDenseSphereFinite
+import Bgs.NativeMixedCarryFinite
