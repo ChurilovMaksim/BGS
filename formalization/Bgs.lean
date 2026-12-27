@@ -802,3 +802,12 @@ import Bgs.PrimitiveLogMatchedGuard
 import Bgs.WholeGeometricPairsFinite
 import Bgs.WindingVarianceFinite
 import Bgs.RegularizedClarkTransferFinite
+
+import Bgs.CommonCalendarPlancherelFinite
+import Bgs.CountProfileFinite
+import Bgs.MultirankPinFinite
+import Bgs.NativeRankBudgetFinite
+import Bgs.NativeRelativeJoiningFinite
+import Bgs.OvercrowdingHaloFinite
+import Bgs.W6ClusterExtremalFinite
+import Bgs.ResonantBareCountFinite

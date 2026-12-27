@@ -574,6 +574,16 @@
           "mapping": "Pinned arXiv:math/0002099v4, §1 Theorem 2 and (1.28), printed p.10 (zero-based PDF index 9), for joint count Fredholm PGF and Bernoulli decomposition; §1 (1.36), p.13 (index 12), with Janossy interpretation p.14 (index 13). For bounded I the sine Fourier projection compression is trace class; ||K_I||<1 by compact support vs bandlimitation, allowing J=K_I(I-K_I)^{-1}; pointwise positive Gram comparison and strict positivity are internal. §3 Theorem 7 p.40 (index 39) proves translation mixing, hence ergodicity for the time-a map. No native convergence, concentration or UI is inferred.",
           "locator": "arXiv:math/0002099v4 §1 Theorem 2/(1.28), p.10; (1.36), p.13, interpretation p.14; §3 Theorem 7, p.40.",
           "checked_on": "2026-12-27"
+        },
+        {
+          "role": "Fredholm and Janossy reference for conditional overcrowding and Palm halo",
+          "project_sources": [
+            "mathematics/fixed-map/jacobi_overcrowding_halo.md",
+            "mathematics/fixed-map/quantitative_multirank_pin.md",
+            "mathematics/fixed-map/native_rank_budget_transport.md"
+          ],
+          "mapping": "Use Fredholm count PGF and Janossy inclusion-exclusion (1.38), as well as (1.36), for the reference Schur-complement kernel; no proof of Palm independence for native spectrum imported. Negative control further uses Fredholm block Fischer, proved via finite compression. The multirank reference uses only bounded stationary Laplace/Fredholm test and the known ergodic example.",
+          "checked_on": "2026-12-28"
         }
       ]
     },
@@ -2650,6 +2660,25 @@
       "checked_on": "2026-12-27",
       "source_url": "https://arxiv.org/abs/1806.11155v2",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_hilbert_first_wave.json#EXT-MCSWIGGEN-2021-UNITARY-HCIZ"
+    },
+    {
+      "id": "EXT-COLLINS-SNIADY-2004-UNITARY-WG",
+      "title": "Integration with respect to the Haar measure on unitary, orthogonal and symplectic group",
+      "authors": [
+        "Benoît Collins",
+        "Piotr Śniady"
+      ],
+      "identifier": "arXiv:math-ph/0402073v1; DOI:10.1007/s00220-006-1554-3",
+      "pinned_version": "Author arXiv v1, 26 February 2004, 26-page PDF; published Commun. Math. Phys. 264 (2006), 773–795.",
+      "locator": "§2.2, Proposition 2.2 and 2.3 (printed p.4, PDF index 3), equations (7)–(10); Corollary 2.4 and equation (11) (printed p.5, index 4); §2.3 Corollary 2.7 (printed p.7, index 6).",
+      "dependency_role": "Exact fixed-order unitary entry integration and Gram inverse for orbital trace moments.",
+      "mapping": "For centered real bounded diagonal arrays X,Y, expand (Tr XUYU*)^r at each fixed r and use (11); the cycles give ordinary trace products for pairings of row and column indices. The equivalent permutation Gram inverse has entries k^{#cycles(pi^-1 tau)} before inversion, since it is the Gram of permutation operators with the ordinary tensor trace (derived from Prop. 2.2/2.3). For fixed r, divide by k^r and use the finite-size inverse expansion. Nonzero centered terms have no singleton cycles; even-degree leading terms are equal pairing permutations and odd moments are o(1). Uniform bounded-array orbital Gaussian characteristic asymptotic is proved internally by moments + compactness. No growing-r uniform asymptotic, deterministic native convergence, HCIZ large-parameter result, or unproved statistical independence imported.",
+      "project_sources": [
+        "mathematics/fixed-map/jacobi_overcrowding_halo.md"
+      ],
+      "source_url": "https://arxiv.org/abs/math-ph/0402073v1",
+      "checked_on": "2026-12-27",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_hilbert_second_wave.json#EXT-COLLINS-SNIADY-2004-UNITARY-WG"
     }
   ]
 }
