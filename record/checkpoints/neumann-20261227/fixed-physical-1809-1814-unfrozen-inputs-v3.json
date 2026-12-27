@@ -1,0 +1,301 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "base_last_claim": "BGS-TRACE-1808",
+  "base_claim_count": null,
+  "base_external_count": null,
+  "old_cache": null,
+  "freeze_approved": false,
+  "note": "Complete 1809–1814 exact reviewed source packet. Await exact clean 1808 base and explicit root freeze. Never applies to frozen main.",
+  "source_fragment_sha256": {
+    "dyadic-intersection-1809-reviewed-inputs.json": "024c4114e2ebb92bd28d13ca3ea241b21566ed6407fcb4f62b442ecf7199bb40",
+    "pair-window-1810-reviewed-inputs.json": "d759eecb9997aee5d294e5eed7ad9224107fdc1989a32b084b9268e268f64409",
+    "native-projective-anchor-1811-frozen-fragment.json": "de8a7d3bc0de4fea394fe1d79d1c06c41f16c7e475377b83d2de306b4c9a4ebf",
+    "quantum-nonpair-1812-frozen-fragment-v2.json": "88e8b3776691f00fcf7cb25f6567628a1a560bc2c13f57b34afe3399541b9a83",
+    "native-bounded-schmidt-1813-frozen-fragment.json": "a288c6655a77b4a518b4e4ddef404cc3e5ecd5e2862f685671663a44a294c49e",
+    "quantitative-schmidt-1814-reviewed-inputs.json": "f50e73a041994e62746aac8764070f1271065eb1e704b2c90fa09ef5f987b1d4"
+  },
+  "claims": [
+    {
+      "id": "1809",
+      "proof": "native-dyadic-sublattice-spectator-clock-intersection.md",
+      "title": "Actual dyadic torsion-cycle phase gaps, spectator uniformity and sharper independent subset-clock intersection pairing",
+      "dependencies": [
+        "1293",
+        "1296",
+        "1297",
+        "1298",
+        "1551",
+        "1613",
+        "1700",
+        "1703",
+        "1804"
+      ],
+      "boundary": "Literal tau, N=41^n, any fixed M=2^s with M tau≤10^-8. Positive sublattice Fejér norm localization to S_M, exact cut images in disjoint destination torsion balls, true Q piece cycle, weighted first exit phased markers, finite cyclic DFT of both positive moduli, primitive nonzero-trace elimination of nonzero dyadic phases. Phase-uniform c_M/log N extends to arbitrary finite spectator unitary by spectral decomposition. Given supplied s fixed local subset-clock approximate eigenconditions with intersection exactly one opposite-sign pair, TRACE1298 extraction + spectator yields scalar distance O(log N*(primitive collective defects + supplied clock defects + N^-β)), no common frame or independent Q_A condition. Degree2 selected pair clock and total clock excludes complementary candidate at c/log. Does not infer a subset clock from arbitrary near-total cluster, no arbitrary growing M or near-total gap/pin law.",
+      "evidence": [
+        "audit-native-dyadic-sublattice-spectator-clock-intersection-arithmetic.md",
+        "audit-native-dyadic-sublattice-spectator-clock-intersection-deck.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-dyadic-sublattice-intersection-replay.py",
+          "dest": "verify_neumann_dyadic_sublattice_intersection.py"
+        }
+      ],
+      "lean": [
+        "NativeDyadicClockIntersectionFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    },
+    {
+      "id": "1810",
+      "proof": "native-pair-clock-window-commutator-cost.md",
+      "title": "Exact finite-log sine-window independent pair-clock coherence cost and leading classical nonpair obstruction",
+      "dependencies": [
+        "1293",
+        "1296",
+        "1297",
+        "1298",
+        "1551",
+        "1613",
+        "1804",
+        "1809"
+      ],
+      "boundary": "Actual fixed tau, degree two, any true opposite-sign pair A. Exact sine-taper Fourier phase windows J, integrated unit norm and μ_J=4sin²(π/2(J+1)) pair residual, homogeneous actual s=1 intersection pairing estimate. Integrated collective projection defect cost exact Σ_l,j a_j²||((R^A_{B^-jl})*R_l^A−I)X||² from covariance, no growing-l symbol approximation. Necessarily ≥c/log²N at J=C logN for complementary common near-modes with global defects o(1/log), using projected one-copy scalar/traceless gap; no upper proved. Actual leading classical TRACE1293 nonpaired joining κ has no fixed half-torsion pair difference by marginal ergodicity/translation Fourier exclusion, sine-square averaged independent pair character cost positive in classical ordered limit. Not arbitrary quantum near-charge gap, no quantum realization asserted by this source, no product-of-probabilities claim or pinned law.",
+      "evidence": [
+        "audit-native-pair-clock-window-dense.md",
+        "audit-native-pair-clock-window-commutator-cost-arithmetic.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-pair-clock-window-replay.py",
+          "dest": "verify_neumann_pair_clock_window.py"
+        }
+      ],
+      "lean": [
+        "NativePairClockWindowFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    },
+    {
+      "id": "1811",
+      "proof": "native-projective-anchor-and-product-tensor-gap.md",
+      "title": "Actual phase-uniform projective one-copy anchor gap and product-tensor exclusion",
+      "dependencies": [
+        "1296",
+        "1297",
+        "1551",
+        "1613"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary fixed-holonomy Q,R_(7,0),R_(0,1). On traceless one-copy HS, independent arbitrary scalar phases ζ,α1,α2 have uniform summed residual ≥c/log N. Exact covariance and finite fixed-word multiplication force the phases near four sign characters; positive left/right matrix moduli and nonzero normalized native traces exclude every nontrivial sign. For fixed r, normalized pure product operator tensors have distance to scalar tensor line O_r(log N times actual collective clock-and-anchor residual), hence Haar-complementary product tensors exhibit logarithmic joint gap. Near-product variant includes explicit norm perturbation error. No arbitrary entangled near-charge, collective all-sector or pin conclusion; fixed strength constants only.",
+      "evidence": [
+        "audit-native-projective-anchor-and-product-tensor-gap-arithmetic.md",
+        "audit-native-projective-anchor-and-product-tensor-gap-gibbs.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-projective-anchor-product-replay.py",
+          "dest": "verify_neumann_native_projective_anchor_product.py"
+        },
+        {
+          "file": "audit-native-projective-anchor-product-replay.py",
+          "dest": "verify_neumann_native_projective_anchor_product_independent.py"
+        }
+      ],
+      "lean": [
+        "NativeProjectiveAnchorFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    },
+    {
+      "id": "1812",
+      "proof": "native-quantum-nonpair-joining-near-charge-realization.md",
+      "title": "Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law",
+      "dependencies": [
+        "1005",
+        "1259",
+        "1293",
+        "1296",
+        "1317",
+        "1442",
+        "1603",
+        "1810"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary two-copy Q=Ad(U_N⊗U_N) and true holonomies R_l. Exact auxiliary unitaries V_N on H_N⊗H_N realize every invariant self-joining of product physical area with equal conjugacy total as a normalized vector X_N=vec(V_N)/N satisfying qualitative common-clock and all fixed-winding defects→0, exact same-sign pair densities I/N² and one-leg I/N. For distinguished actual atomless relatively-independent conditional same-sum joining of TRACE1293, every noncommon independent integer endpoint shift sends its Husimi limit off original total-zero support by conditional atomlessness and finite torus fibers. Exact product Egorov plus PSD coherent cutoff separation implies full Floquet eigenangle coordinate distribution Haar on theta1+theta2−theta3−theta4=0. All repeated labels and shrinking individual pair matchings mass→0; project/normalize into actual four-distinct NONZERO charge common phase window width w_N→0 preserving all limits and exact orthogonality to full stationary eigenspace. Separate physical true broad P0 complementary normalized projection also retains all qualitative limits and near-clock residual; not simultaneous exact spectral-and-mask intersection. Product TRACE1442 tower proof has no stage-rate; no o(log^-C N) defects, no full N-dependent polynomial frame or polylog contraction conclusion. V_N auxiliary, not literal powers or spectral functions, no pinned BGS law. Separate exact uniform growing-window companion: positive pair-window coherence cost on actual diffuse qualitative nonpair near-modes for ANY J_N→∞, via fixed-k clock shift and true pair conjugation, also separately projected charge/broad modes; no residual-rate or polylog gap inference.",
+      "evidence": [
+        "audit-native-quantum-nonpair-joining-near-charge-realization-alt.md",
+        "audit-native-quantum-nonpair-joining-deck.md",
+        "audit-native-realized-nonpair-polynomial-schmidt-companion-alt.md",
+        "audit-native-realized-nonpair-polynomial-schmidt-neumann.md",
+        "audit-native-realized-nonpair-uniform-window-cost-alt.md",
+        "audit-native-realized-nonpair-uniform-window-cost-exterior.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-quantum-nonpair-joining-replay.py",
+          "dest": "verify_neumann_native_quantum_nonpair_joining.py"
+        },
+        {
+          "file": "native-realized-nonpair-polynomial-schmidt-companion-replay.py",
+          "dest": "verify_neumann_native_realized_nonpair_polynomial_schmidt_companion.py"
+        },
+        {
+          "file": "native-realized-nonpair-uniform-window-cost-replay.py",
+          "dest": "verify_neumann_native_realized_nonpair_uniform_window_cost.py"
+        }
+      ],
+      "lean": [
+        "NativeQuantumNonpairJoiningFinite",
+        "NonpairPolynomialSchmidtFinite",
+        "NativeUniformPairWindowFinite"
+      ],
+      "companions": [
+        {
+          "file": "native-realized-nonpair-polynomial-schmidt-companion.md",
+          "dest": "native-realized-nonpair-polynomial-schmidt-companion.md",
+          "scope": "Route-color-global deterministic signs preserve all exact unitary completion, actual finite-stage qualitative temporal/Husimi controls and diffuse angle law. Both opposite-sign operator-Schmidt flattenings have variance H/N; self-contained Hermitian dilation, Gaussian IBP moments and Rademacher comparison yield simultaneous sign choice largest reduced eigenvalue O(H log(2N)/N), H tower height can grow arbitrarily slowly under prescribed diverging upper schedule e.g. loglogN. Projected actual four-distinct near-common nonzero charges and separately broad complement inherit rank-k mass ≤C k H log(2N)/N+o(1), exact rank ≥cN/(logN loglogN), entropy liminf/logN≥1, no quantitative maximum eigenvalue rate on projected states, no rate of common residual or full frame/pin/gap. Standard Tropp Thm1.5 credited, all concentration inequalities proved internally (no load-bearing new external leaf)."
+        },
+        {
+          "file": "native-realized-nonpair-uniform-window-cost-obstruction.md",
+          "dest": "native-realized-nonpair-uniform-window-cost-obstruction.md",
+          "scope": "Actual pair-window weighted commutator cost for any diverging horizon has positive liminf on genuinely realized qualitative diffuse nonpair vectors and their separate near-charge/broad projections; exact shift d_k≤d_{j+k}+d_j+2kr, sine weight shift, fixed-date atomless pairing difference only. No growing-date Egorov, no rate o(1/log N), no quantitative broad gap refutation."
+        }
+      ],
+      "external_dependencies": []
+    },
+    {
+      "id": "1813",
+      "proof": "native-bounded-schmidt-collective-joint-gap.md",
+      "title": "Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stabilization",
+      "dependencies": [
+        "1296",
+        "1297",
+        "1426",
+        "1551",
+        "1613",
+        "1703",
+        "1806"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary two-copy balanced clock/anchor action. For fixed operator Schmidt bound K and true unit Haar-complementary vector, summed joint residual at arbitrary unit clock phase and fixed unphased anchors is at least c_K/log^4 N by reduced square-root spectral cut, finite-dimensional approximate commuting character stabilization, exact periodic torsion model and actual true moving Weyl aperture escape. Separate exact periodic-cycle companion strengthens to c_K/log^2 N by exactly periodic left/right positive moduli, phase-uniform native one-copy gap and primitive nonzero normalized trace test, without moving-tube telescope. Constants depend on fixed K. Does not imply rank restriction or a full gap for arbitrary entangled near-charge clusters. No all-deck or pinned BGS inference. Stronger separately audited quadratic compression companion yields sharp c_D/log N uniform fixed-dimensional traceless subspace leakage and actual fixed-r joint defect for bounded one-factor rank and positive traceless weight, including all single-factor bounded-rank Haar-complementary vectors. Optimal order in rank-at-most-D sense by rank-one examples, no growing full gap.",
+      "evidence": [
+        "audit-native-bounded-schmidt-collective-joint-gap-arithmetic.md",
+        "audit-native-bounded-schmidt-periodic-cycle-gibbs.md",
+        "audit-native-bounded-schmidt-sharp-logarithmic-companion-arithmetic.md",
+        "audit-native-bounded-schmidt-sharp-logarithmic-deck.md",
+        "audit-native-sharp-log-and-quantitative-schmidt-neumann.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-bounded-schmidt-collective-gap-replay.py",
+          "dest": "verify_neumann_native_bounded_schmidt_collective_gap.py"
+        },
+        {
+          "file": "native-bounded-schmidt-quadratic-compression-replay.py",
+          "dest": "verify_neumann_native_bounded_schmidt_quadratic_compression.py"
+        }
+      ],
+      "lean": [
+        "NativeBoundedSchmidtFinite",
+        "NativeQuadraticCompressionFinite"
+      ],
+      "companions": [
+        {
+          "file": "native-bounded-schmidt-periodic-cycle-companion.md",
+          "dest": "native-bounded-schmidt-periodic-cycle-companion.md",
+          "scope": "For fixed operator-Schmidt K, sharp actual c_K/log^2 joint gap from exact finite character cycles, periodic left/right positive moduli, phase-uniform native one-copy gap by cyclic DFT, and primitive nonzero normalized trace; no rank-growing gap."
+        },
+        {
+          "file": "native-bounded-schmidt-sharp-logarithmic-companion.md",
+          "dest": "native-bounded-schmidt-sharp-logarithmic-companion.md",
+          "scope": "Sharp fixed-dimensional subspace leakage c_D/log N by truly quadratic internal square-compression word defects O(eta²+N^-kappa), polar correction, exact periodic character cycles, and both moduli plus trace test. For fixed r,D, actual Haar-complement vector all single-factor Schmidt ranks≤D (or one such factor with fixed positive traceless weight), actual common joint residual≥c_{r,D}/log N. Optimal order of uniform lower over dimension at most D because rank one competitor TRACE1551. This supersedes log^-4 and log^-2 bounds without changing their proofs; no growing-rank inference."
+        }
+      ],
+      "external_dependencies": []
+    },
+    {
+      "id": "1814",
+      "proof": "native-quantitative-schmidt-delocalization-inverse-power.md",
+      "title": "Actual inverse-power near-mode operator-Schmidt delocalization with explicit growing-rank stability",
+      "dependencies": [
+        "1296",
+        "1297",
+        "1302",
+        "1551",
+        "1613",
+        "1806",
+        "1809",
+        "1813"
+      ],
+      "boundary": "Literal physical tau, N=41^n, actual traceless one-copy Q and primitive holonomies tensored by arbitrary finite spectator unitaries; summed joint defect D, sigma=op norm of reduced square root, K=ceil(4/sigma^2). Uniform explicit K^{3/2}D+N^{-gamma} >= c K^{-7} lambda^{-10K}/log^2 N by finite character polar/Hall stabilization, exact periodic-cycle rounding, and both moduli trace test. For D=O(N^{-a}) largest reduced eigenvalue <=C_a/log N. On true complementary balanced two-copy vectors remove scalar factor sectors using one-copy gap, then for either opposite-sign pairing or side Schmidt operator density entropy >=loglog N-O_a(1), exact rank at least c_a log N. No arbitrary entangled near-cluster monitored gap, no rate of qualitative nonpair realization, no pin BGS.",
+      "evidence": [
+        "audit-native-quantitative-schmidt-delocalization-deck.md",
+        "audit-native-quantitative-schmidt-delocalization-inverse-power-arithmetic.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-quantitative-schmidt-delocalization-replay.py",
+          "dest": "verify_neumann_native_quantitative_schmidt_delocalization.py"
+        }
+      ],
+      "lean": [
+        "NativeQuantitativeSchmidtFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    }
+  ],
+  "sha256": {
+    "native-dyadic-sublattice-spectator-clock-intersection.md": "be61c4c4fd96350af9012b1f6f735e99f046b10092fa83ff6fe4cb9b1218117f",
+    "audit-native-dyadic-sublattice-spectator-clock-intersection-arithmetic.md": "874f8470572e0048bfdb1007a38bc2a457e856e22e030fdf84c9d642bb31b25e",
+    "native-dyadic-sublattice-intersection-replay.py": "ee8f69c84681e0cd8aec7602ad36b62255bc27954c35d1da2c35b2d7dab93e83",
+    "NativeDyadicClockIntersectionFinite.lean": "59cda28d67e0135dc19b1f786d8224931879801571372a82749e73167ada6515",
+    "audit-native-dyadic-sublattice-spectator-clock-intersection-deck.md": "384f71472274eea4573209d0db574f3755a879e08e9872b3e6a063884b747743",
+    "native-pair-clock-window-commutator-cost.md": "1988053b325fb3f1192c4b7720185f9c689b97714a8d81da0fe8538e0aab7687",
+    "audit-native-pair-clock-window-dense.md": "f3526f5a5f4d03b2fedb561f5af8fdeebef8779882220363eb1f65dde9567d4a",
+    "audit-native-pair-clock-window-commutator-cost-arithmetic.md": "6fb2371aa8e114d063381a18a0cdeb9776c943cef41a1067f237675c73ea91e5",
+    "native-pair-clock-window-replay.py": "1b0ba085c961e6ed8c20be0645d39cc4ca6d3227c0718bb9632d365b4fd2027c",
+    "NativePairClockWindowFinite.lean": "da62d2b44e4e8a8ebce1e4f0d7bd53273fe4814bc7c8a64b60fe3d28018953f3",
+    "native-projective-anchor-and-product-tensor-gap.md": "7d53efe4f3d79ca85f3eda22f3c71d6c1c3c5190099cbf61a7f794cbae890792",
+    "native-projective-anchor-product-replay.py": "20a344ed74019d587029a84f4bb5d07231ab716b40e77a77117b4f2dd844f511",
+    "NativeProjectiveAnchorFinite.lean": "51db355ec10622806c5a32c2bf89e08535524f88d6d41444384fc11e03cfd349",
+    "audit-native-projective-anchor-and-product-tensor-gap-arithmetic.md": "6efa372d196cc0a76acf03b5b41e34f686ce8a95a6131d692601732961511869",
+    "audit-native-projective-anchor-and-product-tensor-gap-gibbs.md": "e86d64b863abe8ce1cc3e69cfbeba1cdb9a7ffaa7bf9d7b7c55bb1d52c40d244",
+    "audit-native-projective-anchor-product-replay.py": "f8e95a5b1b4dd0e3863f26f7509f9f60ce29f65f86e72e13be2534da7043b102",
+    "native-quantum-nonpair-joining-near-charge-realization.md": "7ec1ecb221aae7e91ace4aa955be359abb5e6e2688f2463bfd645b243f130cc2",
+    "audit-native-quantum-nonpair-joining-near-charge-realization-alt.md": "87c7ea226b13ff13585fc51ae7391aea748c50224dce4e08a842eb05105f5d1a",
+    "audit-native-quantum-nonpair-joining-deck.md": "c2a3894e8e691b6c2ebe77bc623f17b11e9dd2371c4801aa97e7db5e2ad77a45",
+    "audit-native-realized-nonpair-polynomial-schmidt-companion-alt.md": "bf5fdc8c23793abdd24711af96b25b5280b8959ef8536eb551b7358ca7a22616",
+    "audit-native-realized-nonpair-polynomial-schmidt-neumann.md": "bc9f44ae9ecbbfeeec21010c2cf4d0f0a7db540120af869c28278535034a2eeb",
+    "native-quantum-nonpair-joining-replay.py": "9bb75c226a611788e74c52b72e11fcc628898cc7f23d385ca0b4c7b54077deb6",
+    "native-realized-nonpair-polynomial-schmidt-companion-replay.py": "79a6fe5bdbde829631f79c88bfb134242fc2a9db1a004a7e9af7d4cfc12bb992",
+    "NativeQuantumNonpairJoiningFinite.lean": "c2bfe6e39b097aaacdae4b8f5b8234f91e208ddc793395d4448b13f9221f70b8",
+    "NonpairPolynomialSchmidtFinite.lean": "45dab5510a1d111f01c99ea47b9413bf539c5696a4a1d4f38ed0862da337ddea",
+    "native-realized-nonpair-polynomial-schmidt-companion.md": "7e6c602453f475f13bb1e7c5cde8fa797ada3389551e870fa25e3ca6d74395b1",
+    "native-bounded-schmidt-collective-joint-gap.md": "a50e2a310ef3ca7af417a3e3743676887d4c5ee77efd6f9041c6a7b22e208cc6",
+    "native-bounded-schmidt-periodic-cycle-companion.md": "3fcea6cb6c43936e465b21cd687cc5e10e006938b5cfb8342009564a192b9aeb",
+    "native-bounded-schmidt-collective-gap-replay.py": "57f18a0ff62af2335794a9723887ef63245073c47516be1b8e0cbd5e54d90d1c",
+    "NativeBoundedSchmidtFinite.lean": "2dad7540760c21893b33ac264f3ba8e4184106fce989b8faf876cbeb9ab688bf",
+    "audit-native-bounded-schmidt-collective-joint-gap-arithmetic.md": "d64e38dd6125199ec11eac1f5173ea30486aaf4be8790b85762c1cd0a38fc3cb",
+    "audit-native-bounded-schmidt-periodic-cycle-gibbs.md": "1e3da2bf95799d2041e9f61f369e853351caaef581c9920f87e7b573430f8b65",
+    "native-quantitative-schmidt-delocalization-inverse-power.md": "268ade603180823a259c20f9fa6c441254a3d508ef0bc7eb6c8fd93a1775783d",
+    "audit-native-quantitative-schmidt-delocalization-deck.md": "a6cc46535eb8ca1bc482221fdac2c12ecd0ad32e2bf30aec2467a63d023ea085",
+    "audit-native-quantitative-schmidt-delocalization-inverse-power-arithmetic.md": "37c555ec420a7d1c2e01a016fa79c33fda31fd34ec8d679fdedef33dafda4d4b",
+    "native-quantitative-schmidt-delocalization-replay.py": "71bcc5114310acb36b199e6eee8d706c2fc53794b020d3fea94de5509b2030eb",
+    "NativeQuantitativeSchmidtFinite.lean": "faa7afe14e4df5b40451509f6f4167b837d4b4a2bfb1b6badb4c246c4678223c",
+    "native-bounded-schmidt-sharp-logarithmic-companion.md": "348a9251b4054cf99ff2edd2b7ac26a02c0d2bac0a46a83099050dd8e2fb554f",
+    "audit-native-bounded-schmidt-sharp-logarithmic-companion-arithmetic.md": "7d9595a571054b31cc4a87c12772cc2659e2c90315d4f2c2e348c95ed4ce34e9",
+    "audit-native-bounded-schmidt-sharp-logarithmic-deck.md": "6f07b5f6e481c586e315d750d8b1ea913e28a13916a3b00511ca4d1a4e31adb0",
+    "audit-native-sharp-log-and-quantitative-schmidt-neumann.md": "4479b268cf21407fb98197bc68d3b33409d232ec5d06895599f4926376dc7acc",
+    "native-bounded-schmidt-quadratic-compression-replay.py": "b1d7b7f7794555fdd449393a5fc339a08c5ecde7de17747cf6afeac95b6ad93c",
+    "NativeQuadraticCompressionFinite.lean": "9703f8e11bbbf260ccbf20d41503ffc1dd2e4c6f5a0349c69dd0150e8354f6b8",
+    "native-realized-nonpair-uniform-window-cost-obstruction.md": "9eca92f7ceaf89921baffb8995d0572f9a2b13cce8e589d63c71b7f8843ecef6",
+    "audit-native-realized-nonpair-uniform-window-cost-alt.md": "740cd1673fb14dd89fc60c74e749c11e36691ae0da3f512233e3d1c7ebb4841c",
+    "audit-native-realized-nonpair-uniform-window-cost-exterior.md": "c2afb20b5ac2adc5393b90fb56571308912754567febc7de051a60787f2d89dc",
+    "native-realized-nonpair-uniform-window-cost-replay.py": "e8ba423eb19bf0c005d4d5cfbc08a38825bda3b86a26913985e0fe3c915190fb",
+    "NativeUniformPairWindowFinite.lean": "8ab38964cddf64e5b9f21ab46e46031a27e5a4a0f0f65ad2a94e7b8fe3a75235"
+  },
+  "direct_application_reviews": {}
+}

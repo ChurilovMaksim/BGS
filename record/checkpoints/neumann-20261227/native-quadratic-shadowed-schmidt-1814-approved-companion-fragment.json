@@ -1,0 +1,44 @@
+{
+  "freeze_approved": true,
+  "claim_id": "1814",
+  "note": "Root authorized exact companion to TRACE1814. No main modifications; retain primary 268ade60 bytes and evidence, no distinct new claim ID. Root and pinned independent exact analytic PASS; author replay ordinary/-OO and Lean finite PASS. Dense note separately audits both upstream inputs 348a and268a; no self-certification of companion.",
+  "dependencies_existing": [
+    "1296",
+    "1297",
+    "1302",
+    "1551",
+    "1613",
+    "1806",
+    "1809",
+    "1813"
+  ],
+  "external_dependencies": [],
+  "companions": [
+    "native-quadratic-shadowed-schmidt-delocalization.md"
+  ],
+  "evidence": [
+    "audit-native-quadratic-shadowed-schmidt-delocalization-deck.md",
+    "audit-native-quadratic-shadowed-schmidt-delocalization-neumann.md",
+    "audit-native-bounded-schmidt-quadratic-quantitative-dense.md"
+  ],
+  "verifiers": [
+    {
+      "file": "native-quadratic-shadowed-schmidt-replay.py",
+      "dest": "verify_neumann_native_quadratic_shadowed_schmidt.py"
+    }
+  ],
+  "lean": [
+    "NativeQuadraticShadowSchmidtFinite"
+  ],
+  "boundary_extension": "Separate exact companion improves fixed subspace leakage to η+N^{-κ/2}≥c K^{-3}λ^{-3K}/log N for every nonzero traceless subspace dim≤K, uniform constants; η≥c′ K^{-3}λ^{-3K}/logN for K≤κlogN/(12logλ). Arbitrary finite spectator effective cutoff K=ceil(4/||sqrtρ||_op²) yields K^{3/2}D+N^{-κ/2}≥same lower bound; true finite rank K₀ leakage c K₀^{-9/2}λ^{-3K₀}/logN in its range, fixed positive traceless weight included by normalized projection. Quadratic compression internal error, Hall matching, uniform periodic hyperbolic pseudo-orbit Green inverse and favorable cycle date averaged positive moduli; no growing physical holonomy words. D=o(log^-1 N) forces maximal Schmidt weight→0 for substantial traceless factor, inverse-power D forces O(1/logN) with entropy floor. Does not preclude diffuse high-rank genuine modes or yield arbitrary higher-copy joint/monitored gap or pin.",
+  "finite_replay": "2100 exact rational compression/Gram controls, 4920 Hall subsets, 83200 exact periodic shadow recurrence/uniform bounds; normal and Python -OO PASS.",
+  "lean_scope": "Lean 4.33.1 compile PASS, exact finite integer lifted correction recurrence, Hall counting, matrix orientation and exponent arithmetic only; no full analytic Lean proof.",
+  "sha256": {
+    "native-quadratic-shadowed-schmidt-delocalization.md": "93abb4099f7fde9fda4f6958b3a11186a1a8a052faac0dec49c2f1d85e11566b",
+    "audit-native-quadratic-shadowed-schmidt-delocalization-deck.md": "cf6c9fe412c73620dbcb6d78d7d9ff51b4b020b8b5a6e1b16d673e14c6671707",
+    "audit-native-quadratic-shadowed-schmidt-delocalization-neumann.md": "d35713b578c71a8ddfe78774fa7550628ec848aa1fc09b711d2d1228d2e3b56e",
+    "native-quadratic-shadowed-schmidt-replay.py": "72e8a239ce1e6d2577d3836b8a3fa2d5f6713bbfaeeb7f165828f087d5c2486c",
+    "NativeQuadraticShadowSchmidtFinite.lean": "ff722447820ae814753a34429f84ea7f7df76fde546b079ab12b3955bdccaa20",
+    "audit-native-bounded-schmidt-quadratic-quantitative-dense.md": "fcff2a05b57d7aa042869c3414228c3c62b513405ff65f320efb89cc62014bc4"
+  }
+}
