@@ -1,0 +1,91 @@
+{
+  "id": "EXT-NISSIM-2026-WEINGARTEN",
+  "checked_on": "2026-12-27",
+  "accepted_registry_fields": {
+    "title": "Sharp estimates for large N Weingarten functions",
+    "authors": [
+      "Ron Nissim"
+    ],
+    "identifier": "arXiv:2502.15892v2; DOI:10.48550/arXiv.2502.15892 (arXiv-issued)",
+    "pinned_version": "arXiv v2, 6 January 2026, 28 PDF pages; unitary case only",
+    "locator": "Equation (1.4), printed/PDF p. 2; Section 2.2 and Definition 2.1, equation (2.1), p. 4; Definition 2.2, Lemma 2.3 and Theorem 2.4, p. 5; Lemma 3.18, equation (3.6), p. 12",
+    "dependency_role": "Uniform all-genus positive path-coefficient bound and exact normalized unitary Haar Weingarten path/entry identities",
+    "mapping": "For the Haar unitary group at project dimension N and tensor degree r<=N, source degree n=r and permutation sigma=pi. The distance |pi| is r minus the cycle count. Its path count p_g=|P(pi,|pi|+2g)| has p_0=|Moeb(pi)|=product of Catalan numbers. Lemma 3.18 gives p_g<=p_0 (C_W r^3)^g for every g>=0, C_W=6 sqrt(8)*10^6. Definition 2.1/eq. (2.1) and eq. (1.4) give the sign (-1)^|pi| and N^(-r-|pi|) normalization; Theorem 2.4 gives the exact balanced Haar entry formula. For x=C_W r^3/N^2<1 the project sums the positive omitted terms, obtaining coefficient truncation bound N^(-r-|pi|) p_0 x^(G+1)/(1-x) for arbitrary G>=0. For normalized permutation Gram inversion multiply by N^r; for general contractions the error is relative to the absolute leading-weight sum, not a possibly zero signed sum. The actual compatible-return departure from Haar is an independently proved additive weak-kick error at the project's stated sufficiently long clocks. No pinned spectral claim, literal fixed-t asymptotic, arbitrary geometric genus correspondence, or growing-degree Heisenberg-time law is imported.",
+    "project_sources": [
+      "mathematics/fixed-map/growing-genus-reconstruction.md",
+      "mathematics/fixed-map/growing-genus-polynomial-resolvent.md",
+      "literature/nissim_2026_growing_weingarten_sources_20261227.md"
+    ],
+    "additional_uses": null
+  },
+  "identity_status": "verified",
+  "field_coverage": {
+    "title": "verified pinned primary arXiv abstract and PDF",
+    "authors": "verified Ron Nissim",
+    "identifier": "verified versioned arXiv identifier and arXiv-issued DataCite DOI displayed on pinned abstract",
+    "version_date": "verified v2 submission-history date 6 January 2026, 28 pages",
+    "theorem_locator": "verified original equations and statements by pinned PDF text and visual inspection (printed/PDF pp. 2, 4, 5, 12)"
+  },
+  "source_observations": {
+    "primary_url": "https://arxiv.org/abs/2502.15892v2",
+    "primary_pdf": "https://arxiv.org/pdf/2502.15892v2",
+    "page_count": 28,
+    "version_history": [
+      {
+        "version": "v1",
+        "posted": "2025-02-21"
+      },
+      {
+        "version": "v2",
+        "posted": "2026-01-06"
+      }
+    ],
+    "metadata": {
+      "title": "Sharp estimates for large N Weingarten functions",
+      "authors": [
+        "Ron Nissim"
+      ],
+      "arxiv_id": "2502.15892v2",
+      "arxiv_issued_doi": "10.48550/arXiv.2502.15892"
+    },
+    "locator_checks": [
+      {
+        "locator": "Equation (1.4) and Theorem 1.1",
+        "printed_page": 2,
+        "pdf_page_index": 1,
+        "observation": "Visually reviewed: expansion uses N^(n+|sigma|) and sign (-1)^|sigma|."
+      },
+      {
+        "locator": "Section 2.2, Definition 2.1, equation (2.1)",
+        "printed_page": 4,
+        "pdf_page_index": 3,
+        "observation": "Visually reviewed: paths have exactly l solid edges and n dashed deletions; Wg_U for n<=N has the signed N^(-n-|sigma|) expansion."
+      },
+      {
+        "locator": "Definition 2.2, Lemma 2.3 and Theorem 2.4",
+        "printed_page": 5,
+        "pdf_page_index": 4,
+        "observation": "Visually reviewed: Moebius product, leading path count and exact unitary Haar entry formula."
+      },
+      {
+        "locator": "Lemma 3.18, equation (3.6)",
+        "printed_page": 12,
+        "pdf_page_index": 11,
+        "observation": "Visually reviewed: ratio of path counts bounded by (6 sqrt(8) * 10^6 * n^3)^g for all n, sigma and genus g."
+      }
+    ],
+    "observation_method": "Pinned author arXiv abstract, PDF text searches, and direct visual page inspections via web source viewer, 27 December 2026. No PDF-byte digest or independent publication/version after v2 asserted."
+  },
+  "application_status": "scoped_application_checked",
+  "application_review": "For the Haar unitary group at project dimension N and tensor degree r<=N, source degree n=r and permutation sigma=pi. The distance |pi| is r minus the cycle count. Its path count p_g=|P(pi,|pi|+2g)| has p_0=|Moeb(pi)|=product of Catalan numbers. Lemma 3.18 gives p_g<=p_0 (C_W r^3)^g for every g>=0, C_W=6 sqrt(8)*10^6. Definition 2.1/eq. (2.1) and eq. (1.4) give the sign (-1)^|pi| and N^(-r-|pi|) normalization; Theorem 2.4 gives the exact balanced Haar entry formula. For x=C_W r^3/N^2<1 the project sums the positive omitted terms, obtaining coefficient truncation bound N^(-r-|pi|) p_0 x^(G+1)/(1-x) for arbitrary G>=0. For normalized permutation Gram inversion multiply by N^r; for general contractions the error is relative to the absolute leading-weight sum, not a possibly zero signed sum. The actual compatible-return departure from Haar is an independently proved additive weak-kick error at the project's stated sufficiently long clocks. No pinned spectral claim, literal fixed-t asymptotic, arbitrary geometric genus correspondence, or growing-degree Heisenberg-time law is imported. The source's introduction and later theorem-proof display contain a stray negative normalization exponent; this application uses the consistent exact equations (1.4), (2.1) and the explicitly defined normalized Weingarten function on p. 5 instead. The analytic transfer proof remains an internal input. Independent exterior-sector and Gibbs reviews of the growing-genus drafts corroborate this application.",
+  "project_sources": [
+    "mathematics/fixed-map/growing-genus-reconstruction.md",
+    "mathematics/fixed-map/growing-genus-polynomial-resolvent.md",
+    "literature/nissim_2026_growing_weingarten_sources_20261227.md"
+  ],
+  "direct_claim_dependencies": [
+    "BGS-TRACE-1730"
+  ],
+  "transitive_claim_dependencies": [],
+  "dependency_coverage_note": "Direct claim ID supplied for integration. Recompute the final transitive impact sets from the assembled record/claims.json, as for all carried-forward cached records; an empty preintegration list does not assert no later use."
+}

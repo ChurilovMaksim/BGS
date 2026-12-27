@@ -1,0 +1,10 @@
+{
+  "id": "EXT-CS-2006",
+  "instruction": "Optional only if BGS-TRACE-1730 explicitly lists this existing dependency. Do not register a duplicate. Preserve historical mapping, locator, checked_on and original sources. Append the following additional_uses entry to the registry and its exact copy at accepted_registry_fields.additional_uses in the existing cache record; recompute direct/transitive claim impact. Nissim's pinned Theorem 2.4 and Def 2.1 also suffice for the actual imported exact identities, so the clean one-external-ID integration can leave EXT-CS-2006 unchanged.",
+  "additional_uses_append": {
+    "claim": "BGS-TRACE-1730",
+    "source": "mathematics/fixed-map/growing-genus-reconstruction.md",
+    "scope": "arXiv:math-ph/0402073v1 pp. 4–5, Proposition 2.2 (Haar conditional expectation as orthogonal projection), Proposition 2.3 (inverse character/convolution kernel) and Corollary 2.4, equation (11) (exact balanced Haar entry integral); applied with source dimension d=N and degree n=r<=N, not the fixed derivative degree of the prior registry mapping. The independent project normalized-HS Gram is N^(-r) times the ordinary Gram, hence its inverse is N^r Wg. The permutation argument conventions tau sigma^(-1) and sigma^(-1) tau agree by class invariance. The new uniform growing-genus bound is from Nissim 2502.15892v2, not the fixed-order asymptotic in Collins–Śniady."
+  },
+  "fresh_observation": "https://arxiv.org/pdf/math-ph/0402073v1 Proposition 2.2, 2.3 and Corollary 2.4 equation (11) read 2026-12-27. Primary PDF text inspected; no byte digest asserted."
+}
