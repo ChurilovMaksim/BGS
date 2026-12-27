@@ -1,0 +1,79 @@
+{
+  "checked_commit": "2bd4afb37f862dcb6607cb83a2c6008e02aad4cd",
+  "checked_tree": "d28ebabb70b0215451c9fa0fc61e2cb89807bfc4",
+  "engine": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Compiles the exact canonical Std-only modules independently, ensures #print axioms for every declared theorem and no sorryAx; not a full Lake project build.",
+  "modules": [
+    {
+      "module": "ClusteredCarryFinite",
+      "canonical_sha256": "c0e754be7a38fb3391e4505d04d73e723dfeab4a713bc7786de5a5c273f1facf",
+      "theorems": [
+        "dyson_exponent_guard",
+        "enlarged_no_alias",
+        "enlarged_weight_radius",
+        "uncentered_projection_radius",
+        "trim_budget",
+        "four_entropy_rows",
+        "primitive_excision_ratio"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "901ea24e89320c576c9cc30aa71a9718fb7f984ba6e9c72c170f8c435fd71b19",
+      "checked": true
+    },
+    {
+      "module": "ClusteredCarryFullPrefixFinite",
+      "canonical_sha256": "869374d06120edf4366f92e3840c678d34a4c6d1aae9341a9a69426fc09803a8",
+      "theorems": [
+        "four_main_margins",
+        "primitive_margins",
+        "nonempty_budget"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "47f5d9a77ca1f6a7a41d69c47b7a7112ae349b283dfcb342bcd6a15210febb71",
+      "checked": true
+    },
+    {
+      "module": "NativeArithmeticConditioningFinite",
+      "canonical_sha256": "e7bd88a399a2938fe78fe1de4252b5fd4099dcfcce0d84dd689b46d4f893371b",
+      "theorems": [
+        "fifthResidual",
+        "otherResiduals",
+        "primaryOrder",
+        "trueCarryBudget",
+        "conditionalNewCount"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "b0491282658e82b114cbb946df7ad9482d9d1c952473a02d4770e943268c987d",
+      "checked": true
+    },
+    {
+      "module": "NativeDenseSphereFinite",
+      "canonical_sha256": "48ca1a0d683c1aa132da14ff6adb55be451bcd8a2e40c9ecfbb4514c071c3f87",
+      "theorems": [
+        "nonemptyClock",
+        "forcedResidual",
+        "exceptionBudget",
+        "denseNegative"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "6eb7bc42878b98f22a2d34b2551fe071a2bb5dac2adbd658d6c6321a636aff26",
+      "checked": true
+    },
+    {
+      "module": "NativeMixedCarryFinite",
+      "canonical_sha256": "f680460e5c5f64358bce5b55c20b70864e3e7b649d9fdd316c122fd6e524d88b",
+      "theorems": [
+        "transfer",
+        "chartSeam",
+        "sparseRankTwo",
+        "nonzeroWord",
+        "lowerSeam"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "f9ee3d2a882f4bc21dd8ab9bc6def3f7ca0996ca07de750f98c2cd4fc146a584",
+      "checked": true
+    }
+  ],
+  "passed_modules": 5,
+  "total_theorems": 24
+}

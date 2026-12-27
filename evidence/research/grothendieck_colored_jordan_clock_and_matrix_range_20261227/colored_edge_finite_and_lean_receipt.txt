@@ -1,0 +1,32 @@
+$ lean --version
+exit = 0
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+$ lean HardMonitorColoredEdgeFinite.lean
+exit = 0
+'HardMonitorColoredEdge.longLagWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardMonitorColoredEdge.omittedMixedIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardMonitorColoredEdge.variableThresholdRank' depends on axioms: [propext, Quot.sound]
+'HardMonitorColoredEdge.colorWeightCap' depends on axioms: [propext, Quot.sound]
+
+$ python3 check_hard_monitor_colored_edge.py
+exit = 0
+{"arithmetic": "exact integer/Fraction", "fixed_frame_threshold_negative": true, "greedy_color_classes": 52546, "long_lag_witnesses": 76195, "native_tower_simulated": false, "nonempty_binary_mask_clock_cases": 32246, "qualifying_starts": 60538, "status": "pass", "thresholded_positive_frames": 19524, "uncolored_collision_negative": true, "uncontrolled_late_pair_negative": true}
+
+$ python3 -O check_hard_monitor_colored_edge.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_colored_edge.py", line 9, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ python3 -OO check_hard_monitor_colored_edge.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_colored_edge.py", line 9, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+a1b20bc867874273f62701a956debb35bac2ee2faf740e1a30eb1c89a3663a9b  HardMonitorColoredEdgeFinite.lean
+
+4c1a0ce867a78f96ce741679fc6e9055e4556a87ca2debb4cb9cfe5ca5eb336d  check_hard_monitor_colored_edge.py

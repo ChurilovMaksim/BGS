@@ -19,7 +19,7 @@ import unittest
 
 ROOT=Path(__file__).resolve().parents[3]
 sys.path.insert(0,str(ROOT/'computations/verification'))
-from wave2_integration_audit import check_external_epoch, check_prior_claims
+from wave2_integration_audit import check_external_epoch, check_prior_claims, reviewed_dr_operator_successor
 
 
 class ExternalEpochPreservation(unittest.TestCase):
@@ -81,6 +81,38 @@ class ExternalEpochPreservation(unittest.TestCase):
     def test_current_epoch_preserves_39_contracts(self):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
         self.assertEqual(check_external_epoch(ROOT,epoch),(39,90))
+
+    def test_exact_dr_operator_extension_rejects_all_unreviewed_mutations(self):
+        epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
+        sealed=json.loads((ROOT/epoch['external_dependency_extension']['historical_registry']).read_text())
+        old=next(r for r in sealed['dependencies'] if r['id']=='EXT-DR-2009')
+        store=json.loads((ROOT/'record/external_epoch_amendments.json').read_text())
+        pred={k:v for k,v in old.items() if k!='metadata_audit'}
+        for row in store['amendments']:
+            if row['id']=='EXT-DR-2009':
+                pred[row['field']]=row['new_value']
+        current=json.loads((ROOT/'literature/external_dependencies.json').read_text())
+        succ={k:v for k,v in next(r for r in current['dependencies'] if r['id']=='EXT-DR-2009').items() if k!='metadata_audit'}
+        self.assertTrue(reviewed_dr_operator_successor(ROOT,'EXT-DR-2009',pred,succ))
+        self.assertFalse(reviewed_dr_operator_successor(ROOT,'EXT-OTHER',pred,succ))
+        for row,which in ((pred,0),(succ,1)):
+            for field in row:
+                mutated=copy.deepcopy(row)
+                mutated[field]='tampered field'
+                pair=[pred,succ];pair[which]=mutated
+                self.assertFalse(reviewed_dr_operator_successor(ROOT,'EXT-DR-2009',*pair),field)
+        with tempfile.TemporaryDirectory() as temporary:
+            self.assertFalse(reviewed_dr_operator_successor(Path(temporary),'EXT-DR-2009',pred,succ))
+        with tempfile.TemporaryDirectory() as temporary:
+            root=Path(temporary)
+            epoch,registry,_=self.fixture(root)
+            active=json.loads((ROOT/'literature/external_dependencies.json').read_text())
+            active['dependencies']=[(pred if r['id']=='EXT-DR-2009' else r) for r in active['dependencies']]
+            self.save(root,active)
+            (root/'record/claims.json').write_text(json.dumps({'claims':[{'id':'BGS-TRACE-1856'}]}))
+            with self.assertRaisesRegex(RuntimeError,'historical external contract changed: EXT-DR-2009'):
+                check_external_epoch(root,epoch)
+
 
     def test_historical_claim_amendments_are_exact_and_explicit(self):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())

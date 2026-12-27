@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1739 registered claims; latest TRACE: BGS-TRACE-1821.**
-Proved at stated scope: 1669; verification pending: 3; conditional: 24; open: 42; refuted: 1.
+**1781 registered claims; latest TRACE: BGS-TRACE-1863.**
+Proved at stated scope: 1711; verification pending: 3; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-1821](mathematics/fixed-map/gibbs-integral-affine-factor-conditional-regularity-revised.md) | Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances | proved |
-| [BGS-TRACE-1820](mathematics/fixed-map/native-hard-monitor-logarithmic-pressure-rank-law.md) | Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks | proved |
-| [BGS-TRACE-1819](mathematics/fixed-map/native-gibbs-homoclinic-conditional-frostman.md) | Uniform two-sided near-volume conditional ball bounds via homoclinic Gibbs translations and untrimmed native near-cubic coherent covariance | proved |
-| [BGS-TRACE-1818](mathematics/fixed-map/native-haar-sum-graph-near-cubic-monitor-singular-rank.md) | Actual near-cubic and exact cubic logarithmic complementary monitored singular-rank bounds from invariant SUM-graph packet covariance | proved |
-| [BGS-TRACE-1817](mathematics/fixed-map/native-logarithmic-nonpair-packet-filter-high-rank-quasimodes-final.md) | Actual logarithmic nonpair broad quasimodes and high-dimensional near-lossless singular sector with polynomial winding and Schmidt spread | proved |
-| [BGS-TRACE-1816](mathematics/fixed-map/native-nonpair-leaf-line-porosity-obstruction.md) | Actual nonpair equal-holonomy relation fails local stable and unstable line porosity, including specified paired-shift quotients | proved |
-| [BGS-TRACE-1815](mathematics/fixed-map/native-compatible-exact-scalar-deck-symmetry-revised.md) | Exact scalar-compatible deck covariance, actual generic-clock trace-phase equidistribution, angular twirl and charged representation HS comparison at fixed physical strength | proved |
-| [BGS-TRACE-1814](mathematics/fixed-map/native-quantitative-schmidt-delocalization-inverse-power.md) | Actual inverse-power near-mode operator-Schmidt delocalization with explicit growing-rank stability | proved |
-| [BGS-TRACE-1813](mathematics/fixed-map/native-bounded-schmidt-collective-joint-gap.md) | Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stabilization | proved |
-| [BGS-TRACE-1812](mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md) | Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law | proved |
-| [BGS-TRACE-1811](mathematics/fixed-map/native-projective-anchor-and-product-tensor-gap.md) | Actual phase-uniform projective one-copy anchor gap and product-tensor exclusion | proved |
-| [BGS-TRACE-1810](mathematics/fixed-map/native-pair-clock-window-commutator-cost.md) | Exact finite-log sine-window independent pair-clock coherence cost and leading classical nonpair obstruction | proved |
-| [BGS-TRACE-1809](mathematics/fixed-map/native-dyadic-sublattice-spectator-clock-intersection.md) | Actual dyadic torsion-cycle phase gaps, spectator uniformity and sharper independent subset-clock intersection pairing | proved |
-| [BGS-TRACE-1808](mathematics/fixed-map/native-unbalanced-harmonic-chosen-gauge-complex-law.md) | Scalar-safe full-cover unequal-slot harmonic compatible channels and chosen matrix gauge raw complex Gaussian trace and fixed-entry laws | proved |
-| [BGS-TRACE-1807](mathematics/fixed-map/native-holonomy-centered-eigenbasis-spreading.md) | Centered actual fixed-winding eigenbasis spreading, sharp inverse participation and coherent distinct-pair exchange suppression | proved |
-| [BGS-TRACE-1806](mathematics/fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md) | Actual broad monitored tensor survivor marginal flatness and conditional reduction of all moving two-copy gaps to zero center | proved |
+| [BGS-TRACE-1863](mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md) | Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks | proved |
+| [BGS-TRACE-1862](mathematics/fixed-map/native_critical_sparse_carry_signed_entropy.md) | Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor | proved |
+| [BGS-TRACE-1861](mathematics/fixed-map/native_mixed_conductor_polynomial_preimages.md) | Mixed-conductor arithmetic removal through sparse polynomial pullback at arbitrary prime support | proved |
+| [BGS-TRACE-1860](mathematics/fixed-map/native_sparse_lag_arithmetic_conditioning.md) | Actual short sparse-lag arithmetic conditioning and growing-width primary carry removal | proved |
+| [BGS-TRACE-1859](mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md) | All-horizon native moment bracket and the exact mesoscopic dimension-clock coefficient | proved |
+| [BGS-TRACE-1858](mathematics/fixed-map/hard-monitor-toeplitz-body-sharp-minimax.md) | The full normalized block Toeplitz moment body and sharp horizon-dependent native minimax order | proved |
+| [BGS-TRACE-1857](mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md) | Harmonic collapse of all short adjoint words on one buffered native subspace | proved |
+| [BGS-TRACE-1856](mathematics/fixed-map/hard-monitor-exact-logarithmic-power-dilations.md) | Exact joint power compressions to the logarithmic radial margin and true native defect registers | proved |
+| [BGS-TRACE-1855](mathematics/fixed-map/hard-monitor-simultaneous-power-compressions.md) | One spatial code for a native logarithmic window of positive powers | proved |
+| [BGS-TRACE-1854](mathematics/fixed-map/native_superlinear_winding_mesoscopic_all_phase_sieve.md) | Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation | proved |
+| [BGS-TRACE-1853](mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md) | Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity | proved |
+| [BGS-TRACE-1852](mathematics/fixed-map/native_all_phase_commuting_product_quasimodes.md) | All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity | proved |
+| [BGS-TRACE-1851](mathematics/fixed-map/native_moving_monomial_collision_quasimodes.md) | Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace | proved |
+| [BGS-TRACE-1850](mathematics/fixed-map/native_overlapping_pair_twirl_coherence_witness.md) | Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges | proved |
+| [BGS-TRACE-1849](mathematics/fixed-map/monomial_obstruction_native_polarization_gap.md) | Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap | proved |
+| [BGS-TRACE-1848](mathematics/fixed-map/literal-finite-prefix-and-sharp-comparator-defect.md) | Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

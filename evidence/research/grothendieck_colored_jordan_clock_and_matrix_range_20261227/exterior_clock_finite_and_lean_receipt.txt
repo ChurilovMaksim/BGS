@@ -1,0 +1,31 @@
+$ lean --version
+exit = 0
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+$ lean HardMonitorExteriorClockFinite.lean
+exit = 0
+'HardMonitorExteriorClock.calibratedDispersion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardMonitorExteriorClock.paddedDrop' depends on axioms: [propext, Quot.sound]
+'HardMonitorExteriorClock.nonterminalPeak' does not depend on any axioms
+
+$ python3 check_hard_monitor_exterior_clock.py
+exit = 0
+{"arithmetic": "exact integer/Fraction for Sturm, parameterized eigenvectors, floor and absolute slope; explicitly floating crossover diagnostics", "certified_absolute_clock_drops": 252, "certified_quadrant_II_hitting_lengths": 20, "exterior_exact_jacobi_vectors": 96, "finite_strict_floor_controls": 120, "interior_relative_gap_fails_outside": true, "largest_observed_absolute_clock_correction": 6.07373033, "native_tower_simulated": false, "separate_floating_bounded_clock_diagnostics": 40, "status": "pass"}
+
+$ python3 -O check_hard_monitor_exterior_clock.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_exterior_clock.py", line 9, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ python3 -OO check_hard_monitor_exterior_clock.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_exterior_clock.py", line 9, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+723fbd50d7da670bed43af597480f9d393ec44f4bbb50c197ea969a165a1335d  HardMonitorExteriorClockFinite.lean
+
+88393f6cbd872bab256938cf10d9e1fa50893580df9982fff5ea1243e00d0508  check_hard_monitor_exterior_clock.py

@@ -1,0 +1,165 @@
+{
+  "protocol": "native-moving-polarization-overlay-1849-1852-candidate-v1",
+  "base_commit": null,
+  "base_tree": null,
+  "base_claim_count": 1766,
+  "base_last_claim": "BGS-TRACE-1848",
+  "base_external_count": 128,
+  "old_cache": "evidence/source_metadata/registry_metadata_20261227_trace1848.json",
+  "freeze_approved": false,
+  "note": "Exact scientific sources; target base and independent stamped reviews still to be bound after verified predecessor evidence freeze. No remote writes.",
+  "sha256": {
+    "monomial_obstruction_native_polarization_gap.md": "4c854096139708a3e5b9a33a52aae4190d5c1503fc736c5ccb6f5b0a84abdf4c",
+    "check_monomial_native_polarization.py": "1e51fc011fd805973cd41a2b4d859280f3c995fadf595fcb7392a8f592d6d0c7",
+    "MonomialNativePolarizationFinite.lean": "432f11024df6b4f0b481230ec4e274249e1ca3e35aaf649bba338140ee14da56",
+    "monomial_native_finite_verification.md": "9d9d192453cb450a12b281681abf5c5bfdac815ef5641f147c5ee0593d404449",
+    "native_overlapping_pair_twirl_coherence_witness.md": "d6ee52ee6cc067414f8b7ce00ed1b3fbe5c8a75fd4760c0a121753158010b9a7",
+    "check_native_overlapping_pair_twirl.py": "7f49e682d0e25380ee15c22831f78e8115c49f99aa628a738689d4d1de76600c",
+    "OverlappingPairTwirlFinite.lean": "182dca619341f17d19db56b397ff0aad7eb5174c90e2bae76cd9f466690098d2",
+    "overlapping_pair_twirl_verification.md": "adbe10dc20c611a8b1a889ac9de33f88b36163e07c97a5e151ab66c38c41f6fa",
+    "native_moving_monomial_collision_quasimodes.md": "b4bf79441767c98891f255a967dae80cb964447cc3d8f9419221c102b5ddc3c5",
+    "check_native_moving_monomial_collision.py": "23ce278b1bbcf6d46b58ee58be73c1a0007c20a684299a598d3d78ae4ff5b48c",
+    "MovingMonomialCollisionFinite.lean": "8cc2ad6ef10d3a9789eafe7a7a849540e60ba928257927d7b816e2e572ec0b27",
+    "moving_monomial_collision_verification.md": "84bdb1c4901c77769bb4855b0599535dcfd3de0d00f0fdc7f22fc4d5fb69ae5a",
+    "native_all_phase_commuting_product_quasimodes.md": "bb41381e45f39d0f124b9c2b6bff04c742ca18c1b4749543328071f98530ca26",
+    "check_native_all_phase_commuting_products.py": "e6f9dc89af9e252d2a54c6dbf26c0b768645689059ace66c06165690b8476746",
+    "AllPhaseCommutingProductsFinite.lean": "9a3de47a4bd4349275782cab45cbca0733a50511ad31621e29d663615e9d166d",
+    "all_phase_commuting_products_verification.md": "44f6ee3e21931c825cceb4e2a689727b3abcfd5aedbacad5c519500e4922cfa6",
+    "prior_credit_and_elementary_monomial_facts.md": "dcf4c4e396bdcea6d33c4e2a6f5e08668462136ac63d51013b7b3b737d9b5a49"
+  },
+  "origins": {
+    "monomial_obstruction_native_polarization_gap.md": "pressure/monomial_obstruction_native_polarization_gap.md",
+    "check_monomial_native_polarization.py": "pressure/check_monomial_native_polarization.py",
+    "MonomialNativePolarizationFinite.lean": "pressure/MonomialNativePolarizationFinite.lean",
+    "monomial_native_finite_verification.md": "pressure/monomial_native_finite_verification.md",
+    "native_overlapping_pair_twirl_coherence_witness.md": "pressure/native_overlapping_pair_twirl_coherence_witness.md",
+    "check_native_overlapping_pair_twirl.py": "pressure/check_native_overlapping_pair_twirl.py",
+    "OverlappingPairTwirlFinite.lean": "pressure/OverlappingPairTwirlFinite.lean",
+    "overlapping_pair_twirl_verification.md": "pressure/overlapping_pair_twirl_verification.md",
+    "native_moving_monomial_collision_quasimodes.md": "pressure/native_moving_monomial_collision_quasimodes.md",
+    "check_native_moving_monomial_collision.py": "pressure/check_native_moving_monomial_collision.py",
+    "MovingMonomialCollisionFinite.lean": "pressure/MovingMonomialCollisionFinite.lean",
+    "moving_monomial_collision_verification.md": "pressure/moving_monomial_collision_verification.md",
+    "native_all_phase_commuting_product_quasimodes.md": "pressure/native_all_phase_commuting_product_quasimodes.md",
+    "check_native_all_phase_commuting_products.py": "pressure/check_native_all_phase_commuting_products.py",
+    "AllPhaseCommutingProductsFinite.lean": "pressure/AllPhaseCommutingProductsFinite.lean",
+    "all_phase_commuting_products_verification.md": "pressure/all_phase_commuting_products_verification.md",
+    "prior_credit_and_elementary_monomial_facts.md": "pressure/prior_credit_and_elementary_monomial_facts.md"
+  },
+  "claims": [
+    {
+      "id": "1849",
+      "proof": "monomial_obstruction_native_polarization_gap.md",
+      "title": "Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap",
+      "dependencies": [
+        "433",
+        "1307",
+        "1312",
+        "1318"
+      ],
+      "external_dependencies": [],
+      "boundary": "A genuine monomial/Haar ensemble has an exact one-copy Haar moment, a rank-three two-copy moment with a unique, highly delocalized, slow complementary mode and no Heisenberg decay. It is not the native map. The actual two winding tests exclude every integral primitive polarization template of size at most N^beta, beta<1, with no arbitrary-basis, full-spectrum, or unmonitored implication. Historical TRACE1290 already noted the equal-index obstruction in isolation.",
+      "evidence": [
+        "monomial_native_finite_verification.md",
+        "prior_credit_and_elementary_monomial_facts.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_monomial_native_polarization.py",
+          "dest": "verify_monomial_native_polarization.py"
+        }
+      ],
+      "lean": [
+        "MonomialNativePolarizationFinite"
+      ],
+      "gate_scope": "Finite orbit classification, Haar/Schmidt/one-leg formulas, Fourier selection and an oversized-direction modular alias. Lean checks finite Gram, no-alias and symplectic parity kernels only.",
+      "companions": []
+    },
+    {
+      "id": "1850",
+      "proof": "native_overlapping_pair_twirl_coherence_witness.md",
+      "title": "Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges",
+      "dependencies": [
+        "1260",
+        "1318",
+        "1812"
+      ],
+      "external_dependencies": [],
+      "boundary": "For any four-leg density and any two nontrivial finite physical displacement subgroups, the sum of two true fixed-winding deficits, one-leg loss and the two overlapping pair-twirl trace losses is at least (tau/3000)^2/24 eventually. Soft edges form a matching; all finite stabilizer collision templates, even noncyclic, and incoherent sectors are excluded from jointly vanishing tests. Actual TRACE1812 complementary qualitative modes obstruct a dephasing bridge; no fixed-rate gap follows.",
+      "evidence": [
+        "overlapping_pair_twirl_verification.md",
+        "prior_credit_and_elementary_monomial_facts.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_native_overlapping_pair_twirl.py",
+          "dest": "verify_native_overlapping_pair_twirl.py"
+        }
+      ],
+      "lean": [
+        "OverlappingPairTwirlFinite"
+      ],
+      "gate_scope": "Finite subgroup character coverage, exact four-corner signs, noncyclic sector ranks, and trace-distance constants. Formal kernel checks selection, scalar energies and matching, not native asymptotics.",
+      "companions": []
+    },
+    {
+      "id": "1851",
+      "proof": "native_moving_monomial_collision_quasimodes.md",
+      "title": "Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace",
+      "dependencies": [
+        "1293",
+        "1442",
+        "1603",
+        "1812",
+        "1849",
+        "1850"
+      ],
+      "external_dependencies": [],
+      "boundary": "A single moving one-body basis gives genuine tracial monomial dynamics and diagonal sampling for every fixed continuous observable. Its Haar-subtracted collision template is a qualitative quasimode and in degree two nearly lies in the true broad range; fixed-degree Haar weight N/binom(N+k-1,k). The column-phase family gives nearly linear multiplicity with no explicit decay clock. No four-distinct or same-sign Haar law for the collision template and no monitored eigenvalue asserted.",
+      "evidence": [
+        "moving_monomial_collision_verification.md",
+        "prior_credit_and_elementary_monomial_facts.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_native_moving_monomial_collision.py",
+          "dest": "verify_native_moving_monomial_collision.py"
+        }
+      ],
+      "lean": [
+        "MovingMonomialCollisionFinite"
+      ],
+      "gate_scope": "Source pre-routing level isometries, occupation Gram and Haar subtraction, terminal weights, nilpotent negative control, and finite trace-zero/rank kernels.",
+      "companions": []
+    },
+    {
+      "id": "1852",
+      "proof": "native_all_phase_commuting_product_quasimodes.md",
+      "title": "All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity",
+      "dependencies": [
+        "1851",
+        "1812",
+        "1603"
+      ],
+      "external_dependencies": [],
+      "boundary": "At divisible Rokhlin height h tending to infinity arbitrarily slowly, every sampled phase has exactly N^k/h-N^(k-1) orthogonal actual unitary products with exact universal Haar orthogonality and exact flat complete same-sign marginals. They approximate any moving phase and have direct-pair independent area Husimi law. In degree two a positive spectral cutoff transfers almost N^2/b(N) true hard-complementary directions for every prescribed b(N) tending to infinity. Only o(1) defects; projected arbitrary superpositions need not stay products or flat, and no algebraic eigenvalues follow.",
+      "evidence": [
+        "all_phase_commuting_products_verification.md",
+        "prior_credit_and_elementary_monomial_facts.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_native_all_phase_commuting_products.py",
+          "dest": "verify_native_all_phase_commuting_products.py"
+        }
+      ],
+      "lean": [
+        "AllPhaseCommutingProductsFinite"
+      ],
+      "gate_scope": "Finite charge counts, all permutation rotations, a tilted rational clock, exact partial traces, and a negative example for converting basis errors to a full-span norm. Lean verifies phase elimination and spectral Markov, not a rate.",
+      "companions": []
+    }
+  ],
+  "external_direct_reviews": {},
+  "archival_evidence": {}
+}

@@ -1,0 +1,75 @@
+{
+  "protocol": "native-superlinear-mesoscopic-trace1854-v1",
+  "base_commit": null,
+  "base_tree": null,
+  "base_claim_count": 1771,
+  "base_last_claim": "BGS-TRACE-1853",
+  "base_external_count": 128,
+  "old_cache": "evidence/source_metadata/registry_metadata_20261227_trace1853.json",
+  "freeze_approved": false,
+  "note": "Independent source, finite, formal and scope preflight; local tree only.",
+  "sha256": {
+    "native_superlinear_winding_mesoscopic_all_phase_sieve.md": "fc81691d9a51c1c5b7b37ca77a93bad19ddd41911d04dc1bd8a539b30ef10690",
+    "sharp_product_sector_orthogonal_physical_cells.md": "3406d6ce66758cd40f9821a8836d8f1309a8780f0e76bf4305c916e9e1ddffe8",
+    "superlinear_mesoscopic_verification.md": "f7622f5b9428b283e0d04765d85066851ed8ce7f447a279734e2cac3aaa88ae1",
+    "SuperlinearMesoscopicSieveFinite.lean": "3b596ee1d5a34ae752e49e017dd2fbbe67c2fa7616e6c657c7e39f2a858422a6",
+    "check_native_superlinear_mesoscopic_sieve.py": "f70b6409820447b331cc9afced518c53a7d3104020386df5b27659c172090c5b",
+    "audit_superlinear_winding_mesoscopic_all_phase_sieve.md": "cbeeea28a78588bc0b039b7ca0b19b121da905c666143d2ce46860f9ad3d3f0e",
+    "audit_product_scale_and_disjoint_physical_colors.md": "c97fca9c4aeb930e9227d4ad80c59861aa1bc57a13849f31fe9e74415ccbc720"
+  },
+  "origins": {
+    "native_superlinear_winding_mesoscopic_all_phase_sieve.md": "frozen primary scientific material",
+    "sharp_product_sector_orthogonal_physical_cells.md": "frozen primary scientific material",
+    "superlinear_mesoscopic_verification.md": "frozen primary scientific material",
+    "SuperlinearMesoscopicSieveFinite.lean": "frozen primary scientific material",
+    "check_native_superlinear_mesoscopic_sieve.py": "frozen primary scientific material",
+    "audit_superlinear_winding_mesoscopic_all_phase_sieve.md": "independent spectral source review",
+    "audit_product_scale_and_disjoint_physical_colors.md": "independent spectral source review"
+  },
+  "claims": [
+    {
+      "id": "1854",
+      "proof": "native_superlinear_winding_mesoscopic_all_phase_sieve.md",
+      "title": "Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation",
+      "dependencies": [
+        "1255",
+        "1274",
+        "1290",
+        "1296",
+        "1312",
+        "1313",
+        "1522",
+        "1551",
+        "1603",
+        "1811",
+        "1853"
+      ],
+      "external_dependencies": [],
+      "boundary": "For any fixed winding exponent below 1+epsilon_0 from TRACE1313, each prescribed phase has polynomially many native mixed-cell directions with whole-space temporal residual O(1/log N), polynomial winding defect, and true degree-two broad hard transfer. Every fixed balanced degree has a product-basis space of mutually disjoint traceless physical colors, with the prior logarithmic lower only on individual products. The same spaces have mean squared winding defect at least 2-o(1) for the actual larger near-one-design library. No general two-copy or entangled lower, algebraic resonances, flat unitary factors or unmonitored form factor.",
+      "evidence": [
+        "superlinear_mesoscopic_verification.md",
+        "audit_superlinear_winding_mesoscopic_all_phase_sieve.md",
+        "audit_product_scale_and_disjoint_physical_colors.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_native_superlinear_mesoscopic_sieve.py",
+          "dest": "verify_native_superlinear_mesoscopic_sieve.py"
+        }
+      ],
+      "lean": [
+        "SuperlinearMesoscopicSieveFinite"
+      ],
+      "gate_scope": "Finite Gaussian positive-mask covariance, Gram polar and exactly disjoint traceless color blocks, correlated tensor Choi occupancy and a one-design-not-two-design counterexample. Eight bundled Lean/Std lemmas check finite disjoint matrix multiplication, energy and exponent accounting only.",
+      "companions": [
+        {
+          "file": "sharp_product_sector_orthogonal_physical_cells.md",
+          "dest": "sharp_product_sector_orthogonal_physical_cells.md",
+          "scope": "All fixed degrees, exact orthogonal outgoing physical colors and matched order only for individual products, using the existing TRACE1811(3) lower."
+        }
+      ]
+    }
+  ],
+  "external_direct_reviews": {},
+  "archival_evidence": {}
+}

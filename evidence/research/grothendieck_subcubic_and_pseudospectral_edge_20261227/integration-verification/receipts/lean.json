@@ -1,0 +1,79 @@
+{
+  "checked_commit": "246322799136a3e9f3769fc2b8172f541c7c8266",
+  "checked_tree": "a256c67e322107e31ca93e7e78af6c4c856bd9cf",
+  "engine": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Compiles the five exact canonical finite modules independently using the pinned Lean standard distribution, ensures #print axioms for every declared theorem and no sorryAx; not a full Lake project build.",
+  "modules": [
+    {
+      "module": "HardMonitorInteriorResolutionFinite",
+      "canonical_sha256": "74585520a433d2911ab613e36d5e6016e5323b74bcfe28a3c48fe459b04535bc",
+      "theorems": [
+        "geometricTelescoping",
+        "covarianceCount",
+        "bufferedSupply"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "2ab0b777796a0095119d58f598b4ed773eb8de3357f90df858ef5c15baf4a68f",
+      "checked": true
+    },
+    {
+      "module": "HardMonitorUnitEdgeFinite",
+      "canonical_sha256": "dac731832ba25d9bf91f1970a99bf812124a2d44f5cb64a42e3d79b64b7f8c7b",
+      "theorems": [
+        "observationEnergy",
+        "sumByParts",
+        "mixedBoundary"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "8a509bc6364a139f4abae72540e05dedb825d714da3bf02452376c6758d8792b",
+      "checked": true
+    },
+    {
+      "module": "ParryWordTaperedFinite",
+      "canonical_sha256": "fbcc4cd56278b836df7f2bc3d3ff84550e3a28937bb0a90da33612bbde5a7ffe",
+      "theorems": [
+        "parry_variance",
+        "fixed_threshold",
+        "burn_indices",
+        "exterior_count"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "09da249d073e83cd12d266154127c323c436a22495f81253083da47ebff161f1",
+      "checked": true
+    },
+    {
+      "module": "StrictSubcubicInverseLogSquaredFinite",
+      "canonical_sha256": "bc6cc1ac918baa344fa8234996b26ca1616132621ce161e04ffbe639713e2cc5",
+      "theorems": [
+        "scalar_modulus",
+        "weighted_spectral_modulus",
+        "square_radius",
+        "shell_budget",
+        "scalar_trace_cleanup",
+        "positive_mass",
+        "strict_native_gate"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "899e7794340647c4f73f5e1cfc3efbfff8ac12b5cb8ee1ae0b5dcd7f4f89f3d3",
+      "checked": true
+    },
+    {
+      "module": "TimeTaperedSingularRankFinite",
+      "canonical_sha256": "ee8b696c5a6dd1b1c0bececcadd5123a678fe0e644088a0836af4b7bf83b590c",
+      "theorems": [
+        "tent_norm",
+        "overlap_range",
+        "overlap_injective",
+        "time_product",
+        "square_nonnegative",
+        "time_energy_split",
+        "average_mass"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "9766fe7a9e0b93516c5b08926c104a4a4bd7a4141221caf953fc6a73fce8f249",
+      "checked": true
+    }
+  ],
+  "passed_modules": 5,
+  "total_theorems": 24
+}

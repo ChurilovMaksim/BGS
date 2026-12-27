@@ -1,0 +1,135 @@
+{
+  "checked_commit": "405f436e09c37d5c926416b20ae62ae861ba6ba8",
+  "checked_tree": "1c70806870a652d2f9ff1037125f784e387a09fd",
+  "base_for_overlay": "eb9a03aad67443cbe0f9406a2665fabbe0f98135",
+  "scope": "published exact finite/numerical diagnostic scripts, not analytic theorem or full repo CI",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "scripts": [
+    {
+      "path": "computations/verification/dual_port_carrier_replay.py",
+      "source_sha256": "0b8e1ed2b31c14db05a60b25844b3ba9352e8ecd1ec2ecc288fed1b35263a7ae",
+      "canonical_sha256": "a508409790c49c8dc25757baca89fb5b837cef83279b307a7e3b653b6292bf9e",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "0438083596a2dea00b59ef24925ec41ee89178d2b739e05e295a222000227bc0",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "cc48722141fab70ff05c5b6c01a8f933c2dcd8232b74a8de2ca8ce33a41efad9",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "cc48722141fab70ff05c5b6c01a8f933c2dcd8232b74a8de2ca8ce33a41efad9",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/optional_dual_port_transport_speeds_replay.py",
+      "source_sha256": "1e2f8d81418f0ca9a1b6343a0bb575bf7b61a0cbcdcdc8f326c92ae5e660e2cd",
+      "canonical_sha256": "4af0c3f5cce4ebaa08c344e8cd1cb215bdf0145f44a966684db85c708d5b546e",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "805b39589e91cb465420aa14ea3af601ed35f27ebd413e5c06a8b4b4520fd969",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "f4803d39a052bba7bf6b2538f0f5734929ffac72b58e4aa46f79dd1e65035025",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "f4803d39a052bba7bf6b2538f0f5734929ffac72b58e4aa46f79dd1e65035025",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_native_hard_monitor_jordan_mixture.py",
+      "source_sha256": "065685f5ac3ef751f1497ef98ded630d3330fbdf47eb823bd17658418fed0223",
+      "canonical_sha256": "e167f9d74c5502c64d563ed60a74a310ac98057cfc7e22304d09fae15503ae8c",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "9e9ffea9949a063be3697bb06e4ab1b66159892d73ef7b7cc049b12fde9f7f1b",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "3bf3bddd1f7d4abd079dbf248c1c5e029bc409428ed0525a079c7a8304c35ed1",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "3bf3bddd1f7d4abd079dbf248c1c5e029bc409428ed0525a079c7a8304c35ed1",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_native_pinned_compatible_surgery.py",
+      "source_sha256": "13f4b721241809d3c2d8ad8b7cd873dbea23d5d87f3af91c82a900952ee8c60c",
+      "canonical_sha256": "b36dc6d9edabb03b7e8e3869e87ae1a49004b68ed406c60feb3cd64c638ead8b",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "006d4fdbb04e3b6244e0df947797696bbf31d94b875b8718887ba0c6da18240b",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "51f9b4512659d2585493a0acd26b6e49a0a4733e3246131238972851b1658491",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "51f9b4512659d2585493a0acd26b6e49a0a4733e3246131238972851b1658491",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_native_recentered_marked_interpolation.py",
+      "source_sha256": "50c3685876d11e73dd5a6814c69bce015ed9c0d99863ec3a9403c14585334a5b",
+      "canonical_sha256": "5c13a2e56ec246be5190c5a002e6e93ca4298793602a74ebfe8769b7ee19d91f",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "9fbedeebab54920d8669367b6b09dd9612ef624d59328de8e7de9263af0bba30",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "bcaebb7929920350af3f599177588328ee289de311bea85435fefc2268f38514",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "bcaebb7929920350af3f599177588328ee289de311bea85435fefc2268f38514",
+          "pass_check": true
+        }
+      ]
+    }
+  ],
+  "passed": 15
+}

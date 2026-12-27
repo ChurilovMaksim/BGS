@@ -1,0 +1,30 @@
+# Mixed denominators at arbitrary prime support: true harmonic removal after sparse polynomial pullback
+
+**Registry:** BGS-TRACE-1861. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
+
+Continue the ordinary true all-period $G_m, L, C_m, W_m$, and finite carry count $\sigma_m$ of the two companions `native_sparse_lag_arithmetic_conditioning.md` and `native_growing_relation_width_and_carry_suppression.md`. Unlike the 41-primary detector, this result can remove directions of order coprime to 41 and at clocks $5\nmid m$. It does not claim that all high-order images vanish.
+
+For $Q\ge2$ let $\mathcal D_Q=\{b\in G_m:2\le\operatorname{ord}(b)\le Q\}$. Let $\mathscr P$ be a finite list of integer polynomials or cyclic lag arrays, each with sum of absolute coefficients at most $B\ge1$. Write $K_P=\ker(P(L)|G_m)$, $\mathcal K=\sum_{P\in\mathscr P}|K_P|$ (empty tests need not be included), and $\mathcal U=\bigcup_{P\in\mathscr P}P(L)^{-1}\mathcal D_Q$. Set $J$ to be the least positive integer with $5^J>3Q^2$, $t=2J$, $q=\lfloor m/t\rfloor$. For $q\ge1$,
+\[
+ \boxed{\sum_{a\in\mathcal U} W_m(a)\le C \mathcal K\,e^{Cm/N^2}
+            \big[(1+80e^{-g_\tau q/B})^t-1\big].}                       \tag{1}
+\]
+All constants are independent of $m,N,Q,B,\mathscr P$ at the literal coupling, $N$ sufficiently large. This is the true **termwise absolute** rooted scalar interference. In particular any choice of unit-bounded weights after selecting these terms costs nothing, including primitive masks. Unlike a subgroup, a set of bounded denominators in general has no character-conditioning formula.
+
+**Carry transfer and counting.** The hyperbolic Green formula gives $\sum d(L^ja)\le C_G\sigma_m(a)$; conversely a nonzero centered digit of any $b$ costs at least one unit of $d(L^{j+1}b)+7d(L^jb)$, so $\sigma_m(b)\le8\sum d(L^jb)$. For $b=P(L)a$, cyclic subadditivity gives $\sigma_m(b)\le8C_G B\sigma_m(a)$. Applying the all-period exact physical cap $W_m(a)\le C\exp(Cm/N^2-c_\tau\sigma_m(a))$ and paying at most $|K_P|$ preimages per $b$ reduces (1) to a purely combinatorial inequality with coefficient $g_\tau=c_\tau/(8C_G)$. No closeness of $P(L)a$ to a chosen additive representative is used.
+
+The mixed-order estimate itself is prior: `physical_arithmetic_radical_suppression_20261204.md`, §2. For completeness, on any specified length-$t$ digit block two points of order $\le Q$ with the same word have centered lift differences evolving exactly homogeneously. At the middle date each eigencomponent is bounded by the eigenprojector norm times $\lambda^{-J}$ from its respective opposite endpoint. In these coordinates the total sup distance is at most $(1+\sqrt2)\lambda^{-J}<1/Q^2$ since endpoint coordinate differences are at most one, as in that proof. A nonzero difference of two points of the allowed orders has denominator at most $Q^2$ and norm at least $1/Q^2$, a contradiction. Thus the word map is injective on $\mathcal D_Q\cup\{0\}$ and the all-zero word is absent from its nonzero part. In particular each specified block has at most $\binom tk80^k$ possible images of support $k$; the exact digit alphabet has at most 80 nonzero choices. Use $q$ disjoint such blocks and denote their supports by $s_i(b)$. Hölder on the **same** finite set of $b$ gives
+\[
+ \sum_{b\in\mathcal D_Q}e^{-g_\tau\sigma_m(b)/B}
+ \le\prod_{i=1}^{q}\left(\sum_{b\in\mathcal D_Q}e^{-g_\tau q s_i(b)/B}\right)^{1/q}
+ \le(1+80e^{-g_\tau q/B})^t-1.
+\]
+No independence of these block words or unitaries was assumed. This proves (1).
+
+**Budget consequences.** If $80t e^{-g_\tau q/B}\le1$, the bracket is at most $160t e^{-g_\tau q/B}$ by $(1+x)^t\le e^{tx}$, $e^y-1\le2y$ on $[0,1]$. Thus a logarithmic cost, not the much larger $3\log Q$ union-count penalty, needs to be paid for mixed denominators. In the actual pre-Heisenberg range $m\le N/4$, $e^{Cm/N^2}$ is uniformly bounded. For a finite family with $\log(2\mathcal K)\le k$, a convenient sufficient range for a bound $C_A(2+m)^{-A}$ is
+\[
+   \log(2Q)\le {b_A m\over B(k+\log(2+m))}                                                   \tag{2}
+\]
+with sufficiently small $b_A>0$ (empty/vacuous ranges at small $m$ are harmless). Indeed $t\le C\log(2Q)$, $\log t\le C+\log(2+m)$, and (2) forces $g_\tau q/B$ to dominate $k+(A+2)\log(2+m)$ including the floor. For the entire Abel or $S_2$ tail beyond $N/4$, (1) remains valid; e.g. replace the denominator $k+\log(2+m)$ in (2) by $k+\log(2+m)+m/N^2$ to retain the same power bound all clocks. A family satisfying these bounds has uniformly bounded unnormalized selected harmonic total, while the pure-nonzero input $P=1$ recovers the old mixed-order bound, not a new low-denominator theorem.
+
+For all lists with arbitrary full-period lags, norm $B$ and $|K_P|\le K$, one may take $\mathcal K\le(2m+1)^B K$. For all polynomials translated to a span $h$, the rank-two entry count from the growing-width companion gives $\mathcal K\le C B^4\lambda^{3h}$ (ignore identically zero maps). Hence (2) applies with $k=C+4\log(1+B)+3h\log\lambda$. At fixed $B$ and $h=O(\log m)$ this permits genuinely arbitrary prime support up to $Q=\exp(b_A m/\log m)$ even after these polynomial pullbacks. At the balanced stretched-exponential scale, $\log Q\le b\sqrt{m/B}$, $\log(2\mathcal K)\le b\sqrt{m/B}$ and $\log(2+m)=o(\sqrt{m/B})$ imply $O(e^{-c\sqrt{m/B}})$ uniformly $m\le N/4$ if $b$ is a small positive actual constant; the displayed general tradeoff (1) also permits unbalanced choices. This goes beyond a direct $O(Q^3)$ count and does not declare the balanced square-root scale a maximal individual conductor. For nonvacuity at $5\nmid m$, already the nonzero half-grid is fixed by $L\bmod2$ for every $m$, and these tests apply also to any existing bounded-order prime-to-41 points. Purely prime-to-41 points are not killed in their *entirety*; this statement detects only their bounded-order images under the tested maps. This is not an entropy cancellation of generic high-order dense shifts, an unequal-clock graph-field theorem, or the full scalar test.

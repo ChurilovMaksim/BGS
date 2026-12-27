@@ -1,0 +1,72 @@
+{
+  "protocol": "native-orbit-packing-trace1853-v1",
+  "base_commit": null,
+  "base_tree": null,
+  "base_claim_count": 1770,
+  "base_last_claim": "BGS-TRACE-1852",
+  "base_external_count": 128,
+  "old_cache": "evidence/source_metadata/registry_metadata_20261227_trace1852.json",
+  "freeze_approved": false,
+  "note": "Independent source, finite, formal and scope preflight; local tree only.",
+  "sha256": {
+    "native_all_phase_logarithmic_orbit_packed_product_quasimodes.md": "0d000f4624b7db9cffb7b25ad9b40bf94328378d4635dfdd49eee116ced1e2fd",
+    "orbit_packed_sharp_pure_product_scale.md": "2e691aae184849973354cc48557102db6e9116e4cfd89dcf5ab2e66a0cfb1512",
+    "orbit_packed_logarithmic_verification.md": "1747a0e5ce573482245c09f2083e5a1c4b2f32262614b748584bab43ca76725f",
+    "OrbitPackedProductQuasimodesFinite.lean": "bec60cb9ebe3e08c4be27f961b17a36ee55a07db06ec6a70777e7b8362868399",
+    "check_native_logarithmic_orbit_packing.py": "3471f417c5d8bd901e3d1ecf9a08f8ef24744f1148298aa90cea834a88127318",
+    "audit_logarithmic_orbit_packed_product_quasimodes.md": "f3765d428517d685f57a8d905a7761d7783a67dbbf6495bb4c30ac9929cb652b",
+    "audit_native_logarithmic_orbit_packing_checkpoint.md": "4057880cf2ce62b837cc38d6c49ffbb54809588a85e88cdaa7285f195b7e5429"
+  },
+  "origins": {
+    "native_all_phase_logarithmic_orbit_packed_product_quasimodes.md": "frozen primary scientific material",
+    "orbit_packed_sharp_pure_product_scale.md": "frozen primary scientific material",
+    "orbit_packed_logarithmic_verification.md": "frozen primary scientific material",
+    "OrbitPackedProductQuasimodesFinite.lean": "frozen primary scientific material",
+    "check_native_logarithmic_orbit_packing.py": "frozen primary scientific material",
+    "audit_logarithmic_orbit_packed_product_quasimodes.md": "independent spectral source review",
+    "audit_native_logarithmic_orbit_packing_checkpoint.md": "checkpoint 9df53bd76e955f6b1ce2249cb74fb7faacea08f8 / blob 5b58239a6165cb3d9f04b8ad587c9bd4c5ea8d3d"
+  },
+  "claims": [
+    {
+      "id": "1853",
+      "proof": "native_all_phase_logarithmic_orbit_packed_product_quasimodes.md",
+      "title": "Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity",
+      "dependencies": [
+        "1274",
+        "1290",
+        "1296",
+        "1312",
+        "1522",
+        "1551",
+        "1603",
+        "1811"
+      ],
+      "external_dependencies": [],
+      "boundary": "For fixed k, every phase, epsilon>0 and winding exponent alpha below b_tau minus one half, an at least N^(k-epsilon)-dimensional Haar-complementary space has a basis of k traceless products, whole-space temporal residual O(1/log N), and polynomially small uniform winding defect. The sharp matching lower at each phase is known on individual products, not arbitrary superpositions. True broad-aperture transfer only for k=2, with no eigenvalue count, flat or unitary factors, unrestricted two-copy lower or unmonitored law.",
+      "evidence": [
+        "orbit_packed_logarithmic_verification.md",
+        "audit_logarithmic_orbit_packed_product_quasimodes.md",
+        "audit_native_logarithmic_orbit_packing_checkpoint.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_native_logarithmic_orbit_packing.py",
+          "dest": "verify_native_logarithmic_orbit_packing.py"
+        }
+      ],
+      "lean": [
+        "OrbitPackedProductQuasimodesFinite"
+      ],
+      "gate_scope": "Exact rational row/column and product deficits, sharp factor-four and false phase-wrap control; finite linear-cat all-date packing and a cyclic Gaussian diagnostic. Nine bundled Lean/Std lemmas check finite quadratic and exponent identities. The analytic cap propagation and nonlinear native system are not formally verified by the finite fixtures.",
+      "companions": [
+        {
+          "file": "orbit_packed_sharp_pure_product_scale.md",
+          "dest": "orbit_packed_sharp_pure_product_scale.md",
+          "scope": "Matching order on the individual fixed-rank-one product locus by the prior TRACE1811(3), not an entangled lower bound."
+        }
+      ]
+    }
+  ],
+  "external_direct_reviews": {},
+  "archival_evidence": {}
+}

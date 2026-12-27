@@ -1,5 +1,35 @@
 # Open mathematical obligations
 
+**Still open:** The signed complementary dense winding mass, actual weak pre-Heisenberg harmonic prefix and full BGS form factor remain open.
+
+
+**Still open:** the unmonitored pinned form factor and matching algebraic resonance counts. A common finite-window moment code and harmonic reduction are not invariant target representations or identifications of complex eigenvalues.
+
+
+**Still open:** The unrestricted two-copy joint gap, algebraic hard spectrum and unmonitored form factor are not supplied by this product-sector result.
+
+
+**Still open:** The unrestricted two-copy joint gap, algebraic hard spectrum and unmonitored form factor are not supplied by this product-sector result.
+
+
+**Still open:** excluding fixed physical collision templates or constructing moving near-invariants does not determine the sharp two-copy gap of the true holonomy library, actual eigenvalue counts, or the long-time signed form factor.
+
+
+**Still open:** the native pre-Heisenberg harmonic energy O(N) or o(Nlog N), actual Palm UI and the long-clock signed canonical/one-body BGS law are not supplied by these scoped criteria.
+
+
+**Still open:** the unmonitored pinned form factor and matching algebraic resonance counts. A sharp shifted singular count or exact one-step spatial matrix ball is not an invariant target simulation or an identification of complex eigenvalues.
+
+
+**Still open:** a matching algebraic lower count, a strictly subcubic fixed-radius algebraic upper bound, and control of the unmonitored signed pinned trace. The polynomial interior and logarithmic unit-edge laws count shifted singular values, not eigenvalues.
+
+
+**Still open:** the signed canonical marked-row stencil, the arbitrary fixed-carrier count distribution, the smallest singular scales of the actual hard monitor and one-body BGS law are not supplied by these scoped results.
+
+
+**Still open:** the sparse exceptional component and its signed unmonitored pinned contribution are not controlled by the sharp pressure rank, fixed-time radial law, stopped upper bound, or entropy slope; no matching exterior eigenvalue lower bound follows.
+
+
 **Still open actual pin:** compatible scalar angular laws and logarithmic monitor singular ranks, even sharp at centered sub-Ehrenfest clocks, together with conditional Gibbs regularity do not furnish the broad two-copy polylog monitored half-gap or evaluate native microscopic law/canonical energy. No transfer from conditional to pinned scalar.
 
 

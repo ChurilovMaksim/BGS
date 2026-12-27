@@ -1,0 +1,72 @@
+{
+  "checked_commit": "796610c0b42c4492b948836f7ac2ca512e8b9981",
+  "checked_tree": "e5a33c276eff119d85b7c4a4e3663e1d2eaeb752",
+  "engine": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Compiles the four exact canonical bundled Lean/Std modules independently, ensures #print axioms for every declared theorem and no sorryAx; not a full Lake project build.",
+  "modules": [
+    {
+      "module": "AllPhaseCommutingProductsFinite",
+      "canonical_sha256": "9a3de47a4bd4349275782cab45cbca0733a50511ad31621e29d663615e9d166d",
+      "theorems": [
+        "charge_completion",
+        "pow_mul_int",
+        "fibre_count",
+        "phase_orthogonality",
+        "trace_cutoff",
+        "near_projection"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "0ba802e742cade5a6a95db66076761a14af77359cdee71bffb5a0307c13a9ba4",
+      "checked": true
+    },
+    {
+      "module": "MonomialNativePolarizationFinite",
+      "canonical_sha256": "432f11024df6b4f0b481230ec4e274249e1ca3e35aaf649bba338140ee14da56",
+      "theorems": [
+        "aligned_overlap",
+        "schmidt_norm_cleared",
+        "haar_gram",
+        "common_phase",
+        "no_alias",
+        "symplectic_product",
+        "two_phase_defects"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "3d740a072168121bfae51384cf18a76ed4d00e337ad220c19d79412fdb089099",
+      "checked": true
+    },
+    {
+      "module": "MovingMonomialCollisionFinite",
+      "canonical_sha256": "8cc2ad6ef10d3a9789eafe7a7a849540e60ba928257927d7b816e2e572ec0b27",
+      "theorems": [
+        "row_budget",
+        "full_column_mass",
+        "terminal_residual",
+        "haar_mass_cleared",
+        "complement_trace",
+        "rank_after_one"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "337796d44d39601e041805e9389e83f8d2a17730786f5ae8cbddafe2e1136a7b",
+      "checked": true
+    },
+    {
+      "module": "OverlappingPairTwirlFinite",
+      "canonical_sha256": "182dca619341f17d19db56b397ff0aad7eb5174c90e2bae76cd9f466690098d2",
+      "theorems": [
+        "shared_label",
+        "overlapping_corner",
+        "square_nonnegative",
+        "four_square",
+        "coefficient_gate",
+        "concrete_budget",
+        "no_two_soft"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "31182dccd9dddc66fe8f802689842dba9b01c830ac4fb808a88c6a95fbe24e56",
+      "checked": true
+    }
+  ],
+  "passed_modules": 4,
+  "total_theorems": 26
+}

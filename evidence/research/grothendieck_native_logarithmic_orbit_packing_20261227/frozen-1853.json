@@ -1,0 +1,89 @@
+{
+  "protocol": "native-orbit-packing-trace1853-v1",
+  "base_commit": "1a21f2032439ce6a649c21abd5e480306ac7074a",
+  "base_tree": "6a198c81b5f2fee316872acd5df834f12309b919",
+  "base_claim_count": 1770,
+  "base_last_claim": "BGS-TRACE-1852",
+  "base_external_count": 128,
+  "old_cache": "evidence/source_metadata/registry_metadata_20261227_trace1852.json",
+  "freeze_approved": true,
+  "note": "Single reviewed scoped theorem on exact frozen predecessor with full joint manuscript, independent mathematical readers, finite and standalone formal checks. Not a hosted CI or complete formalization receipt.",
+  "sha256": {
+    "native_all_phase_logarithmic_orbit_packed_product_quasimodes.md": "0d000f4624b7db9cffb7b25ad9b40bf94328378d4635dfdd49eee116ced1e2fd",
+    "orbit_packed_sharp_pure_product_scale.md": "2e691aae184849973354cc48557102db6e9116e4cfd89dcf5ab2e66a0cfb1512",
+    "orbit_packed_logarithmic_verification.md": "1747a0e5ce573482245c09f2083e5a1c4b2f32262614b748584bab43ca76725f",
+    "OrbitPackedProductQuasimodesFinite.lean": "bec60cb9ebe3e08c4be27f961b17a36ee55a07db06ec6a70777e7b8362868399",
+    "check_native_logarithmic_orbit_packing.py": "3471f417c5d8bd901e3d1ecf9a08f8ef24744f1148298aa90cea834a88127318",
+    "audit_logarithmic_orbit_packed_product_quasimodes.md": "f3765d428517d685f57a8d905a7761d7783a67dbbf6495bb4c30ac9929cb652b",
+    "audit_native_logarithmic_orbit_packing_checkpoint.md": "4057880cf2ce62b837cc38d6c49ffbb54809588a85e88cdaa7285f195b7e5429",
+    "audit_product_scale_and_disjoint_physical_colors.md": "c97fca9c4aeb930e9227d4ad80c59861aa1bc57a13849f31fe9e74415ccbc720",
+    "unbound-source-candidate-1853.json": "7acb16cbf96793b8b615eafe76b770ce41ab09a5f14caf9f849c0d6df1b578fb",
+    "source-canonical-preflight-replay.json": "fc1e7860286bf68f2db6505fa9db989ae7108d0134a725f1b05804824282e61a",
+    "source-render-preflight-formulas.json": "210d183daaecd8af850f4c90fd9e2c3a000c8c95a8751a16cb80ab117c4ae77c",
+    "exact-render-only-repairs.py": "d7d83e98d946c647789edc54dc46f359431359dd0661c87cea886639df0df51b"
+  },
+  "origins": {
+    "native_all_phase_logarithmic_orbit_packed_product_quasimodes.md": "frozen primary scientific material",
+    "orbit_packed_sharp_pure_product_scale.md": "frozen primary scientific material",
+    "orbit_packed_logarithmic_verification.md": "frozen primary scientific material",
+    "OrbitPackedProductQuasimodesFinite.lean": "frozen primary scientific material",
+    "check_native_logarithmic_orbit_packing.py": "frozen primary scientific material",
+    "audit_logarithmic_orbit_packed_product_quasimodes.md": "independent spectral source review",
+    "audit_native_logarithmic_orbit_packing_checkpoint.md": "checkpoint 9df53bd76e955f6b1ce2249cb74fb7faacea08f8 / blob 5b58239a6165cb3d9f04b8ad587c9bd4c5ea8d3d",
+    "audit_product_scale_and_disjoint_physical_colors.md": "independent exact-scope reader report",
+    "unbound-source-candidate-1853.json": "local source preflight (not target HEAD)",
+    "source-canonical-preflight-replay.json": "local source preflight (not target HEAD)",
+    "source-render-preflight-formulas.json": "local source preflight (not target HEAD)",
+    "exact-render-only-repairs.py": "local source preflight (not target HEAD)"
+  },
+  "claims": [
+    {
+      "id": "1853",
+      "proof": "native_all_phase_logarithmic_orbit_packed_product_quasimodes.md",
+      "title": "Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity",
+      "dependencies": [
+        "1274",
+        "1290",
+        "1296",
+        "1312",
+        "1522",
+        "1551",
+        "1603",
+        "1811"
+      ],
+      "external_dependencies": [],
+      "boundary": "For fixed k, every phase, epsilon>0 and winding exponent alpha below b_tau minus one half, an at least N^(k-epsilon)-dimensional Haar-complementary space has a basis of k traceless products, whole-space temporal residual O(1/log N), and polynomially small uniform winding defect. The sharp matching lower at each phase is known on individual products, not arbitrary superpositions. True broad-aperture transfer only for k=2, with no eigenvalue count, flat or unitary factors, unrestricted two-copy lower or unmonitored law.",
+      "evidence": [
+        "orbit_packed_logarithmic_verification.md",
+        "audit_logarithmic_orbit_packed_product_quasimodes.md",
+        "audit_native_logarithmic_orbit_packing_checkpoint.md",
+        "audit_product_scale_and_disjoint_physical_colors.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_native_logarithmic_orbit_packing.py",
+          "dest": "verify_native_logarithmic_orbit_packing.py"
+        }
+      ],
+      "lean": [
+        "OrbitPackedProductQuasimodesFinite"
+      ],
+      "gate_scope": "Exact rational row/column and product deficits, sharp factor-four and false phase-wrap control; finite linear-cat all-date packing and a cyclic Gaussian diagnostic. Nine bundled Lean/Std lemmas check finite quadratic and exponent identities. The analytic cap propagation and nonlinear native system are not formally verified by the finite fixtures.",
+      "companions": [
+        {
+          "file": "orbit_packed_sharp_pure_product_scale.md",
+          "dest": "orbit_packed_sharp_pure_product_scale.md",
+          "scope": "Matching order on the individual fixed-rank-one product locus by the prior TRACE1811(3), not an entangled lower bound."
+        }
+      ]
+    }
+  ],
+  "external_direct_reviews": {},
+  "archival_evidence": {
+    "unbound-source-candidate-1853.json": "unbound-source-candidate-1853.json",
+    "source-canonical-preflight-replay.json": "source-canonical-preflight-replay.json",
+    "source-render-preflight-formulas.json": "source-render-preflight-formulas.json",
+    "exact-render-only-repairs.py": "exact-render-only-repairs.py"
+  },
+  "parent_approval": "Explicit isolated local integration authorized on this exact predecessor, no remote write implied."
+}
