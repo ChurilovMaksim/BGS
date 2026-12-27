@@ -1,0 +1,61 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": false,
+  "scope": "Standalone proposed future TRACE1805 after TRACE1802/1803, not part of already frozen 1717-row through TRACE1799 source. Exact approved source and existing independent analytic/finite receipts; supplemental later independent receipts may be preserved separately without source modification. No new external sources; no raw global phase in 1805. Canonical fail-closed -OO deployment guards, preserve normalized verifier ASTs.",
+  "claims": [
+    {
+      "id": "1805",
+      "proof": "native-harmonic-joint-matrix-entry-cdf.md",
+      "companions": [
+        "native-harmonic-projective-complex-entry-clt.md"
+      ],
+      "title": "Quantitative joint native compatible matrix-entry rectangle law and fixed-cell projective complex Gaussian convergence",
+      "dependencies": [
+        "1750",
+        "1751",
+        "1783",
+        "1787",
+        "1791",
+        "1802",
+        "1803"
+      ],
+      "external_dependencies": [],
+      "boundary": "Actual weak triangular compatible law on N=41^n, exact harmonic gauge corridor, r→∞, X/logN→∞, m≥aN. Distinct listed l cells can share arbitrary rows/columns. K=min(r,floor(c_a X/(4 log C_*))), D=floor(K/l), tau_N=C_a N^49 exp(-c_a X) C_*^K. Actual-to-Haar factorial moments transferred by positive product polynomial coefficient bounds, exact Haar block density and relative Gaussian conditioning. Absolute rectangle error O(l^(3/2)/sqrt(K)+l^3/N+tau_N), l^3/K→0; relative rectangle ratio when sum positive endpoint gap divided by each Exp interval probability→0 and (l²+sum lower endpoints)²/N→0. All open/closed endpoint conventions. Upper/lower rare mixed orthants and polynomial l exponent<1/24 possible. Fixed-cell complex companion is common auxiliary independent scalar twirl and actual projective relative phases/moduli only; full cell matching at Haar identity, balanced moments preserved. No raw global phase, finite-law TV to continuous, all-N²-cell limit, literal fixed tau, unaveraged pin, or eigenangle BGS result.",
+      "evidence": [
+        "audit-native-harmonic-joint-matrix-entry-cdf-arithmetic.md",
+        "audit-native-harmonic-joint-matrix-entry-cdf-neumann.md",
+        "audit-native-harmonic-projective-complex-entry-clt-arithmetic.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-harmonic-joint-matrix-entry-cdf-replay.py",
+          "dest": "verify_neumann_native_harmonic_joint_matrix_entry_cdf.py"
+        },
+        {
+          "file": "audit-native-harmonic-joint-matrix-entry-cdf-arithmetic-replay.py",
+          "dest": "verify_neumann_native_harmonic_joint_matrix_entry_cdf_independent.py"
+        },
+        {
+          "file": "native-harmonic-projective-complex-entry-replay.py",
+          "dest": "verify_neumann_native_harmonic_projective_complex_entry.py"
+        }
+      ],
+      "lean": [
+        "HarmonicJointEntryCDFFinite"
+      ],
+      "gate_scope": "Analytic source independently PASS root/arithmetic principal; dense separate PASS pending written receipt. Principal author replay+arithmetic independent replay PASS; narrow finite Lean PASS no sorryAx. Projective companion arithmetic analytic PASS; additional exact finite guard PASS 12850 full-match, 124 false separate row/column match, 845 scalar charges, 77 radial moments. Not full Lean proof."
+    }
+  ],
+  "exact_source_sha256": {
+    "native-harmonic-joint-matrix-entry-cdf.md": "9d22b9808e87114051dd0e1d631be0ca2553660625d2e37255529d82a2c43329",
+    "native-harmonic-projective-complex-entry-clt.md": "268bdd7c016e4b580b37fc9f7796ff4326c507fd05f83221b5ca89e674f18e3a",
+    "audit-native-harmonic-joint-matrix-entry-cdf-arithmetic.md": "2dd22b2fd846021f14d5be2d318d9ba6bf5330f9a903cb087a28520d67f38449",
+    "audit-native-harmonic-joint-matrix-entry-cdf-neumann.md": "1a86c5fcff7deb3500af4a062d94d9cabe6fbc4faacdc7fd5ea9e1b9344d772b",
+    "audit-native-harmonic-projective-complex-entry-clt-arithmetic.md": "b9431989c0f4cd959e08054287481bbf42d2203fd61e05a11b137273e0d948d9",
+    "native-harmonic-joint-matrix-entry-cdf-replay.py": "f9a3900a6dbe30c63d559486bab422f56327eafca18b484f6d9c3df328200988",
+    "audit-native-harmonic-joint-matrix-entry-cdf-arithmetic-replay.py": "0a4721c1decd369be901f4a5d5a0f3ae1a6f30515a19905e3a57d0e890c7510f",
+    "native-harmonic-projective-complex-entry-replay.py": "c4bb717ba4daff600ed76f5057aa19a1e889e9f2d58c521adb07657bc46046db",
+    "HarmonicJointEntryCDFFinite.lean": "9d9e6e761e7e8477b630444111788244313acae96b6ed18231f1d660b9c406c1"
+  }
+}

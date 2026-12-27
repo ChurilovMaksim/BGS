@@ -1,0 +1,46 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": false,
+  "scope": "Standalone future TRACE1808; separate from 1805 scalar-twirled projective law, and no edits to current frozen 1717 claims through1799. Exact reviewed theorem and current root receipt. Arithmetic and dense independent analytic PASS on exact b141518d, written receipts pending addendum; external independent reviewer also offered. Do not treat this partial plan as final multi-review freeze before exact additional receipts arrive.",
+  "claims": [
+    {
+      "id": "1808",
+      "proof": "native-unbalanced-harmonic-chosen-gauge-complex-law.md",
+      "title": "Scalar-safe full-cover unequal-slot harmonic compatible channels and chosen matrix gauge raw complex Gaussian trace and fixed-entry laws",
+      "dependencies": [
+        "502",
+        "522",
+        "1750",
+        "1751",
+        "1783",
+        "1787",
+        "1788",
+        "1802",
+        "1803",
+        "1805"
+      ],
+      "external_dependencies": [],
+      "boundary": "Explicit chosen matrix representative B_m(x)W_Jh with fixed ordinary integer Weyls, exact bare M_N and fixed h representative; full integral Fourier transfer directly ordinary U(N) mixed rho_{p,q}, all scalar phases inside, no projective reduction. Weak triangular harmonic cumulative-gauge corridor r≤o(N^1/6), p+q≤2r, p≠q. Rectangular harmonic gap ≥lambda_*(p+q)/4 and charge-preserving polar recursion, actual operator expectation norm≤C exp[-cβ²|p−q|(m−1)] including all compatible h,m. If X/logN→∞ and r→∞, fixed normalized complex entries jointly iid circular Gaussian and ordinary trace circular Gaussian for m≥aN in precisely this chosen gauge, no auxiliary twirl. Deterministic scalar representative changes harmless; arbitrary point-dependent scalar physical convention explicitly excluded. No literal fixed tau, pinned unaveraged BGS or full phase-canonical law.",
+      "evidence": [
+        "audit-native-unbalanced-harmonic-chosen-gauge-neumann.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-unbalanced-harmonic-chosen-gauge-replay.py",
+          "dest": "verify_neumann_native_unbalanced_harmonic_chosen_gauge.py"
+        }
+      ],
+      "lean": [
+        "UnbalancedHarmonicFinite"
+      ],
+      "gate_scope": "Root independent PASS exact primary; dense and arithmetic independent analytic PASS messages, written receipts pending. Author replay PASS five pure/unequal rectangular harmonic cases plus 40 full mixed-rep Fourier/fibre cases (32 phase-sensitive unequal, max residual6.255e−16); Lean charge/gap finite guard PASS no sorryAx. Not full analytic Lean proof."
+    }
+  ],
+  "exact_source_sha256": {
+    "native-unbalanced-harmonic-chosen-gauge-complex-law.md": "b141518dcfee789a33cbaa2fe8b9a97e941f1dc52deace33f5934c9670421c89",
+    "audit-native-unbalanced-harmonic-chosen-gauge-neumann.md": "0bf8e669adad94f109e41229546cffb7655ae98d45d1a23a6cc8f442210eb20b",
+    "native-unbalanced-harmonic-chosen-gauge-replay.py": "265051befd0fa29086f84ceb94c8789dd257641dcbe3f11ec587089b2cbae939",
+    "UnbalancedHarmonicFinite.lean": "ea565c5c07cad1ea94e94c50e8aabbfb10f08545de3e6e9116b74b41edd361b5"
+  }
+}

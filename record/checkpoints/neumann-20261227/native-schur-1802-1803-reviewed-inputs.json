@@ -1,0 +1,99 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": false,
+  "scope": "Separate reviewed TRACE1802–1803 proposal, exact source hashes and independent receipts complete; no repo writes or promotion until parent confirms a new isolated post-1799 target branch and IDs. NOT part of frozen 1717-claim main reconciliation. Both claims may reference the same exact combined independent verifier; deploy it only once with one canonical path and link both claim rows. All verifiers receive canonical fail-closed -OO assertion guard on deployment with normalized-body/AST equivalence.",
+  "claims": [
+    {
+      "id": "1802",
+      "proof": "native-harmonic-schur-all-permutation-genus.md",
+      "title": "Harmonic Schur convolution gives actual all-permutation relative Heisenberg entries and individual genus recovery below degree exponent 1/6",
+      "dependencies": [
+        "1730",
+        "1750",
+        "1751",
+        "1752",
+        "1783",
+        "1787",
+        "1789"
+      ],
+      "external_dependencies": [],
+      "boundary": "Actual weak triangular compatible deck law N=41^n, exact harmonic cumulative gauge corridor, X/log N→∞, all balanced matched distinct-index monomials at m≥aN. Central Casimir disjoint harmonic irreps, exact auxiliary Schur convolution with multiplicity dimλ/m factor, static Haar auxiliary degree r+d, compatible padded matching support ≤2d and Catalan ratio cost only O(d), uniform native relative error 2C Σ_d(N^49 e^-cXd)^d after full Wg leading normalization, all π including |π|=r−1. Individual genus condition (G+1)logN=o(X) independent of |π| and r; r=N^γ γ<1/6 with X=log²N, separate polynomial genus with δ<u under raw gauge inequalities. Simultaneous r=G power still γ<1/8. No repeated/signed cancellations, literal pin, fixed physical τ, all-entry strong trace norm, or BGS eigenphase conclusion.",
+      "evidence": [
+        "audit-native-harmonic-schur-all-permutation-neumann.md",
+        "audit-native-harmonic-schur-repeated-arithmetic.md",
+        "audit-native-harmonic-schur-all-permutation-genus-deck.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-harmonic-schur-all-permutation-genus-replay.py",
+          "dest": "verify_neumann_native_harmonic_schur_all_permutation.py"
+        },
+        {
+          "file": "audit-native-harmonic-schur-repeated-replay.py",
+          "dest": "verify_neumann_native_harmonic_schur_repeated_independent.py"
+        }
+      ],
+      "lean": [
+        "HarmonicSchurGenusFinite"
+      ]
+    },
+    {
+      "id": "1803",
+      "proof": "native-harmonic-schur-repeated-diagram-companion.md",
+      "title": "Repeated-index Schur transfer, absolute signed diagram control, positive mixed coordinate factorial moments and joint logarithmic tails",
+      "dependencies": [
+        "1752",
+        "1783",
+        "1787",
+        "1802"
+      ],
+      "external_dependencies": [],
+      "boundary": "Same actual weak compatible law and raw harmonic gauge, X/log N→∞. All repeated index balanced monomials: deterministic minimal-mismatch original completion with per-base ≤(r+d)^{4d} augmented preimages, exact zero harmonic terms d<multiset defect D, unmatched Haar zero and absolute e^-cXD. Relative error normalized by positive matched absolute Haar diagram mass (or explicitly synthetic minimal-defect comparison for unmatched), signed finite combinations only absolute genus mass denominator, not canceled expectation. Positive repeated modulus mixed moments total k≤r: E∏(N|V_ab|²)^m_ab=∏m_ab! [1+O(k²/N+N^49 e^-cX)], shared rows/columns allowed, all locations; fixed distinct coordinate cells joint independent Exp in squared moduli; growing-cell joint log tails log P(Z_j≥t_j all)=−(1+o(1))Σt_j when Σ t_j≤(1−η)r and Σ1/t_j+lε_N→0, positive multivariate tilt. No relative tail probability ratio, phase law, native fixed τ or BGS eigenphase law.",
+      "evidence": [
+        "audit-native-harmonic-schur-repeated-arithmetic.md",
+        "audit-native-harmonic-schur-repeated-diagram-deck.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-harmonic-schur-repeated-diagram-replay.py",
+          "dest": "verify_neumann_native_harmonic_schur_repeated.py"
+        },
+        {
+          "file": "audit-native-harmonic-schur-repeated-replay.py",
+          "dest": "verify_neumann_native_harmonic_schur_repeated_independent.py"
+        }
+      ],
+      "lean": [
+        "HarmonicSchurRepeatedFinite"
+      ]
+    }
+  ],
+  "exact_source_sha256": {
+    "HarmonicSchurGenusFinite.lean": "9ca80f1d6b51af3c4bcd287cee2516e656acffa54e8b4b4f079847644adcb795",
+    "HarmonicSchurRepeatedFinite.lean": "3ef2d66878e407d16d198e3871092f3ddc2cac64484b815a14e1bd6226896d10",
+    "audit-native-harmonic-schur-all-permutation-neumann.md": "62cacc3141dfe603eec52cb4d89160424517a53c3945076f1f1c324e2f146bfe",
+    "audit-native-harmonic-schur-repeated-arithmetic.md": "6880909f9db17ad910f11f2a8c1620d4ddd9d48d71ddc85057fbee42630ac63c",
+    "audit-native-harmonic-schur-repeated-replay.py": "32d41dccf0cf0eb43eb9628df10a7d2ffebecc556ed1e9cba176fb020c715700",
+    "native-harmonic-schur-all-permutation-genus-replay.py": "cf685e92a39c5cb213aa017c1c6058097f2e8683ac148cb8510533e66b596f63",
+    "native-harmonic-schur-all-permutation-genus.md": "2027f7205cfdfc3a770299022901d1ae406229e5054be1c4abd05ee69b54c35e",
+    "native-harmonic-schur-repeated-diagram-companion.md": "b93deca6595689667e596a859a81f43e2601d02fe276dd775f4cfb7d257f489f",
+    "native-harmonic-schur-repeated-diagram-replay.py": "43ca91d7d9772b14686e24ce96237b4b53a83f3c6d02f477bfb6461d8906c98f",
+    "audit-native-harmonic-schur-all-permutation-genus-deck.md": "feb36110b40bd7b9b269f853381a3f074084205397c9a69661278776fdafe0a5",
+    "audit-native-harmonic-schur-repeated-diagram-deck.md": "4283866e65fddff7ae96b89ac8aa0516ea29137419ab8497d42a8f5976461782"
+  },
+  "independent_review_status": {
+    "1802": [
+      "root exact analytic PASS",
+      "pinned exact analytic PASS portable receipt",
+      "arithmetic exact analytic PASS shared joint receipt",
+      "independent exact synthetic/finite controls"
+    ],
+    "1803": [
+      "arithmetic exact analytic PASS shared joint receipt",
+      "pinned exact analytic PASS portable receipt",
+      "parent approved proof scope, finite independent controls"
+    ]
+  },
+  "local_finite_and_lean_status": "Two independently authored exact replay scripts plus arithmetic independent companion PASS; both narrow Std Lean 4.33.1 modules compile, no warnings/sorry. Full analytic proof not formalized. Exact staged typesetting/negative/CI gates still required."
+}
