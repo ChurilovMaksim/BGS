@@ -2,8 +2,8 @@
 
 At the frozen historical snapshot ending in TRACE-1525, all 1589 claim entries have an explicit independent disposition.
 
-- Scoped analytic/refutation PASS: 1,540 (including conditional results in their stated domain and one verified refutation).
-- Partial checks: 4 (not promoted to complete verification).
+- Scoped analytic/refutation PASS: 1,541 (including conditional results in their stated domain and one verified refutation).
+- Partial checks: 3 (not promoted to complete verification).
 - Status-only open/pending: 45.
 - Untouched or missing current direct-source snapshots: 0.
 - Compiled source-identical Lean constituent links: 722 across 586 reviewed claims (not full formalization).
@@ -12,10 +12,11 @@ The canonical original Heisenberg-scale BGS target remains open. The complete sc
 
 ## Partial cases still requiring stronger evidence
 
-- **BGS-TRACE-173**: Fresh directed-rounding Arb checks of both archived extreme intervals and hardened max-rho check; all strict padded bounds survive. Entire 93-interval fresh run remains outstanding; no full CA/Lean promotion. [Receipt](../legacy_batch96_20261227/review_receipt.json).
-- **BGS-TRACE-208**: Actual E0 and V0 matrix and radius SHA identical to archived; E0 full strict contour freshly certified. Remaining seven contour certificates not freshly replayed. [Receipt](../legacy_batch96_20261227/review_receipt.json).
-- **BGS-TRACE-223**: Rebuilt eight raw matrices; dominant orbit count and radius-1e-7 disc, competing rest block strictly certified. Safe common upper 1.28359524, lower 1.28359503. Other certificates historically supported, not freshly replayed. No loss of growth conclusion. [Receipt](../legacy_batch96_20261227/review_receipt.json).
-- **BGS-TRACE-307**: Fresh exact scalar postprocessing on 1560 archived rows and 1350 pairs and 20 raw consistency samples. Regenerated defining arrays differ in SHA, hence no complete fresh archive equivalence. [Receipt](../legacy_batch96_20261227/review_receipt.json).
+- **BGS-TRACE-173**: 46/93 complete fresh hardened intervals; no whole-chain promotion. [Progress evidence](../../../evidence/executions/20261227/legacy_batch99/trace173-progress/snapshot.json).
+- **BGS-TRACE-208**: all four E sectors freshly rebuilt and certified; four V sectors still outstanding.
+- **BGS-TRACE-307**: complete fresh equivalent Galerkin/core and robust old-witness bound under historical scalar premises, but missing original raw arrays and historical scalar measurements still partial. [Report](../legacy_batch99_20261227/trace307-robust.md).
+
+TRACE223 now has all 134 actual fresh spectral certificates; all 56 TRACE225 printed threshold inequalities remain intact. [Report](../legacy_batch99_20261227/trace223225-complete.md).
 
 ## Independent restoration of three missing analytical modules
 

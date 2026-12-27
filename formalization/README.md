@@ -803,3 +803,12 @@ Exact-head compilation is required.
 `Bgs/LegacyHammingDomain.lean`: TRACE-1377 exact two-word quadratic sign on and beyond the physical dephasing domain; pending exact-head compilation. It is a finite constituent and counterexample, not the full occupation theorem.
 
 `Bgs/LegacyCriticalSquarefree.lean`: TRACE-1406 exact coefficient Bezout identities modulo 101 and endpoint exclusions for the two critical polynomials, pending exact-head compilation. The symbolic reduction from the native generator and analytic Morse implication are separate proof steps.
+
+### TRACE-307 scalar stability
+`Bgs.Trace307ScalarStability` contains generic complex quotient stability,
+disk product/cube and pair discrepancy bounds, plus rational slack. These
+are analytic scalar constituents only; the raw CA-fp chains, spectral
+projection estimates, historical input identity, and full true functional
+are outside this module. Local Lean was unavailable when the module was
+prepared; only a successful exact-source CI build establishes its
+compilation status.
