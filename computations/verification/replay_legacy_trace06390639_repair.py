@@ -1,7 +1,7 @@
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from itertools import product, permutations
 from fractions import Fraction as F
-if not __debug__:
-    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
 # Check tagged shifted path relay covers every date once even with repeated physical points.
 n=0
 for a in range(1,6):
