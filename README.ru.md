@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1589 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1525.**
-Доказано в заявленном объёме: 1513; на проверке: 9; условных: 24; открытых: 42; опровергнутых: 1.
+**1695 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1777.**
+Доказано в заявленном объёме: 1619; на проверке: 9; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
-| [BGS-TRACE-1525](mathematics/fixed-map/native_bloch_polynomial_nuclear_norm_spectral_gap_transfer.md) | Sharp polynomial nuclear norm and exact compatible Bloch gap readout | proved |
-| [BGS-TRACE-1524](mathematics/fixed-map/native_full_macro_translated_terminal_mark_field.md) | Native infinite terminal mark density and entire translated field on ordinary periodic support | proved |
-| [BGS-TRACE-1523](mathematics/fixed-map/native_full_grid_two_source_logarithmic_track_relinking.md) | All legal logarithmic-track translated two-source relinkings including exchanged endpoints | proved |
-| [BGS-TRACE-1522](mathematics/fixed-map/native_full_bloch_holonomy_group_prime_power_monodromy.md) | Full native Bloch holonomy group and fixed-dimension all-moment mixing | proved |
-| [BGS-TRACE-1521](mathematics/fixed-map/native_all_deck_character_polynomial_marked_word_transfer.md) | Polynomial native deck-character bound through arbitrary Heisenberg marked words | proved |
-| [BGS-TRACE-1520](mathematics/fixed-map/native_different_clock_scalar_far_residual_contour_deletion.md) | Actual different-clock scalar sewing and exponential far-residual deletion | proved |
-| [BGS-TRACE-1519](mathematics/fixed-map/native_galois_diameter_all_clock_exact_intensity.md) | Uniform generator diameter separation and exact all-clock cyclotomic intensity distinction | proved |
-| [BGS-TRACE-1518](mathematics/fixed-map/native_full_grid_translated_cross_source_four_distinct_swap_cancellation.md) | Actual translated four-distinct cross-source swapping cancellation | proved |
-| [BGS-TRACE-1517](mathematics/fixed-map/native_complex_deck_character_fourier_algebra_contour.md) | Complex deck-character Fourier algebra and exponentially small translated far residual | proved |
-| [BGS-TRACE-1516](mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md) | Exact cyclotomic generator and Floquet-power nonisospectrality | proved |
-| [BGS-TRACE-1515](mathematics/fixed-map/native_log_track_unit_raw_all_skew_all_cycle_coverage.md) | Unit raw arbitrary-skew coverage at logarithmic track lengths for every relative cycle length | proved |
-| [BGS-TRACE-1514](mathematics/fixed-map/native_far_bare_parallelogram_four_root_contour_deletion.md) | Exponential deletion of far translated four-distinct roots by a native analytic contour | proved |
-| [BGS-TRACE-1513](mathematics/fixed-map/native_full_period_relative_propagator_dephasing_bare_readout.md) | Native full-period relative-propagator dephasing and all-clock bare spectral readout | proved |
-| [BGS-TRACE-1512](mathematics/fixed-map/native_log_track_all_relative_cycle_row_local_physical_cancellation.md) | Actual physical logarithmic track cancellation for arbitrary relative cycle lengths | proved |
-| [BGS-TRACE-1511](mathematics/fixed-map/nonnative_log_row_sharp_weighted_micro_charge_comparison.md) | Nonnative sharp logarithmic weighted-charge cap despite constant monitored gap | proved |
-| [BGS-TRACE-1510](mathematics/fixed-map/native_log_track_bounded_relative_cycles.md) | Actual logarithmic primitive track cancellation for all bounded relative cycle types | proved |
+| [BGS-TRACE-1777](mathematics/fixed-map/native-three-moment-linear-inverse.md) | Exact three-moment native parity orbit inverse and linear full-adjoint affine matching | proved |
+| [BGS-TRACE-1776](mathematics/fixed-map/optimal-deleted-winding-large-sieve-obstruction.md) | Optimal finite deleted Fourier comparator and common-native spectral-field power obstruction (both nonnative) | proved |
+| [BGS-TRACE-1775](mathematics/fixed-map/native-unshadowed-odd-winding-operator-obstruction.md) | Actual anchored odd Fourier operator obstruction after rational, arbitrary-word and old-blank coherent deletion | proved |
+| [BGS-TRACE-1774](mathematics/fixed-map/native-arbitrary-calendar-convex-tube-winding.md) | Actual fixed-coupling signed real-calendar convex tube and disjoint-block winding library deletion | proved |
+| [BGS-TRACE-1773](mathematics/fixed-map/circular-gibbs-microscopic-transport-stability.md) | Deterministic full circular Gibbs heat-bath residual stability for every fixed positive Dyson beta | proved |
+| [BGS-TRACE-1772](mathematics/fixed-map/native-symbolic-prime-orbit-frobenius.md) | Exact marked symbolic prime-orbit Frobenius recovery of individual native pin intensities | proved |
+| [BGS-TRACE-1771](mathematics/fixed-map/native-prime-clock-projective-pin-extraction.md) | Exact rare prime-clock orbit and integer tomography inverse of the four physical projective pin spectra | proved |
+| [BGS-TRACE-1770](mathematics/fixed-map/native-one-step-calibrated-inverse.md) | Exact calibrated fixed-support one-step native inverse and dimension-uniform finite-feature physical-time metric | proved |
+| [BGS-TRACE-1765](mathematics/fixed-map/native-projective-character-heisenberg-rank-obstruction.md) | Actual native projective bounded-charge Heisenberg time Gram and uniform dephasing obstruction | proved |
+| [BGS-TRACE-1764](mathematics/fixed-map/native-effective-profile-clock-floor.md) | Effective literal native signed-charge phase separation and arbitrary relative-profile finite-clock Cesaro floor | proved |
+| [BGS-TRACE-1763](mathematics/fixed-map/native-arbitrary-mask-twist-gauge.md) | Exact arbitrary narrow-mask residual gauges and missing coherent winding signs in native all-twist singular data | proved |
+| [BGS-TRACE-1762](mathematics/fixed-map/native-unmeasured-marginal-escape-and-surgery-bandwidth.md) | Actual unmeasured marginal escape and macroscopic Weyl bandwidth of commuting pin surgery | proved |
+| [BGS-TRACE-1761](mathematics/fixed-map/native-nearby-analytic-pinned-surgery.md) | Deck-covariant nearby analytic surgery defeats pinned Sine2 and canonical plateau inference from absolute conditional channels | proved |
+| [BGS-TRACE-1760](mathematics/fixed-map/native-compatible-pin-locking-and-frame-obstruction.md) | Actual two-ended compatible pin locking, central-word reduction and complete-channel sample-count obstruction | proved |
+| [BGS-TRACE-1753](mathematics/fixed-map/heisenberg-adaptive-kinetic-block.md) | Adaptive kinetic block enlarges actual strong Heisenberg Haar and growing-genus window | proved |
+| [BGS-TRACE-1752](mathematics/fixed-map/adjacent-genus-individual-recovery.md) | Positive adjacent-genus Haar recurrence and individual growing genus relative recovery | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

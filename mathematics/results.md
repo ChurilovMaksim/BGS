@@ -1,5 +1,32 @@
 # Theorem families and their limits
 
+[TRACE-1770](fixed-map/native-one-step-calibrated-inverse.md), [TRACE-1771](fixed-map/native-prime-clock-projective-pin-extraction.md), [TRACE-1772](fixed-map/native-symbolic-prime-orbit-frobenius.md), [TRACE-1773](fixed-map/circular-gibbs-microscopic-transport-stability.md), [TRACE-1774](fixed-map/native-arbitrary-calendar-convex-tube-winding.md), [TRACE-1775](fixed-map/native-unshadowed-odd-winding-operator-obstruction.md), [TRACE-1776](fixed-map/optimal-deleted-winding-large-sieve-obstruction.md), [TRACE-1777](fixed-map/native-three-moment-linear-inverse.md) document positive exact native inverses at one-step and rare prime clocks, full circular residual transport for fixed beta>0, real-calendar word deletion, a genuine surviving odd winding operator, and optimal finite nonnative comparators. Each claim retains its input precision and scope.
+
+
+[TRACE-1760](fixed-map/native-compatible-pin-locking-and-frame-obstruction.md), [TRACE-1761](fixed-map/native-nearby-analytic-pinned-surgery.md), [TRACE-1762](fixed-map/native-unmeasured-marginal-escape-and-surgery-bandwidth.md), [TRACE-1763](fixed-map/native-arbitrary-mask-twist-gauge.md), [TRACE-1764](fixed-map/native-effective-profile-clock-floor.md), [TRACE-1765](fixed-map/native-projective-character-heisenberg-rank-obstruction.md) document exact local pin locking, nonnative comparative surgery, actual native marginal/phase-gauge constraints, effective signed-charge nonresonance, and the actual projective finite-clock rank obstruction. Scope and countermodels are distinguished; no literal BGS conclusion.
+
+
+[TRACE-1750](fixed-map/growing-degree-sharp-haar-gap.md), [TRACE-1751](fixed-map/heisenberg-strong-growing-genus.md), [TRACE-1752](fixed-map/adjacent-genus-individual-recovery.md), [TRACE-1753](fixed-map/heisenberg-adaptive-kinetic-block.md) recover genuine relative growing genus at Heisenberg clocks in the triangular weak-kick corridor, not at fixed physical τ.
+
+
+[TRACE-1740](fixed-map/half-character-deck-rigidity.md), [TRACE-1741](fixed-map/single-root-projective-rigidity.md), [TRACE-1742](fixed-map/ordered-gap-projective-rigidity.md), [TRACE-1743](fixed-map/native-full-symmetric-wall.md), [TRACE-1744](fixed-map/native-same-profile-rigidity.md), [TRACE-1745](fixed-map/native-complete-relative-phase-independence.md) give exact structural native spectral rigidity and relative phase nonrelation. No fixed physical asymptotic inference.
+
+
+[TRACE-1730](fixed-map/growing-genus-polynomial-resolvent.md) proves polynomial-clock relative Weingarten coefficient transfer. [TRACE-1731](fixed-map/critical-window-effective-channel.md), [TRACE-1732](fixed-map/critical-two-copy-norm-profile.md), [TRACE-1733](fixed-map/growing-degree-critical-effective-law.md), [TRACE-1734](fixed-map/critical-normalized-trace-concentration.md) give the full critical effective operator, sharp norm and normalized trace laws.
+
+
+[TRACE-1720](fixed-map/F10_weak_uniform_and_finite42_44.md), [TRACE-1721](fixed-map/triangular-weak-haar-corridor.md), [TRACE-1722](fixed-map/sharp-weak-haar-threshold.md) give the sharp conditional threshold and a strict weak/strong norm separation; finite literal n42–44 extend the earlier verified corridor.
+
+
+[TRACE-1710](fixed-map/F6_conditional_haar2_weak_complete.md), [TRACE-1711](fixed-map/F7_haar2_finite_schur_budget.md), [TRACE-1712](fixed-map/F8_haar2_finite34_41.md) restore weak and genuine finite complete deck Haar-2. [TRACE-1713](fixed-map/recovery-gibbs-ready.md) establishes the signed Gibbs residual >.8706 on all first 33 native levels.
+
+
+[TRACE-1702](fixed-map/native_rational_conductor_shadow_signed_dense_sector.md) extends signed shadow deletion to a stretched-exponential rational conductor and the actual no-long-blank complement; [TRACE-1703](fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md) gives uniform all-center arbitrary narrow Weyl-mask traceless escape.
+
+
+[TRACE-1700](fixed-map/native_real_moving_aperture_excursion_loss.md) and [TRACE-1701](fixed-map/native_signed_cyclic_torsion_shadow_track_union.md) give a logarithm-squared moving-cap block and exact selected signed nonzero shadow-track cancellation, with full scope boundaries. Neither is a full local-law proof.
+
+
 TRACE-546–550 give exact modular analytic-score fourth mixing and a polylogarithmic horizon by wrapped irrational strip transport, also for the genuine native compatible ensemble in its different kick regime.
 
 TRACE-545 proves uniform dressed short-power flatness and stability under arbitrary weak supported defects of the original kick.
@@ -1065,7 +1092,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1589 registered claims: 1513 proved, 9 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1695 registered claims: 1619 proved, 9 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1259,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1479 claims)
+### TRACE family (1585 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2715,5 +2742,111 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1523` | **PROVED** | All legal logarithmic-track translated two-source relinkings including exchanged endpoints |
 | `BGS-TRACE-1524` | **PROVED** | Native infinite terminal mark density and entire translated field on ordinary periodic support |
 | `BGS-TRACE-1525` | **PROVED** | Sharp polynomial nuclear norm and exact compatible Bloch gap readout |
+| `BGS-TRACE-1548` | **PROVED** | Quantitative static exterior transfer at every carrier and clock scale |
+| `BGS-TRACE-1549` | **PROVED** | Minimal-port angular averaging and a coherent all-pair obstruction |
+| `BGS-TRACE-1550` | **PROVED** | Deterministic phase-lattice conditioning and nonlinear marked spectral aliases |
+| `BGS-TRACE-1551` | **PROVED** | Sharp logarithmic native one-copy joint holonomy gap and multiplicity |
+| `BGS-TRACE-1552` | **PROVED** | Positive equal-length bridge coercivity for nonnormal compatible transfer |
+| `BGS-TRACE-1553` | **PROVED** | Conditional marked multiplier DPP rigidity and sharp plateau stability |
+| `BGS-TRACE-1554` | **PROVED** | Native equal-length bridge comparison by measure-preserving homoclinic translation |
+| `BGS-TRACE-1555` | **PROVED** | Conditional DLR route via discriminant and bounded determinant resampling |
+| `BGS-TRACE-1556` | **PROVED** | Deterministic coupling-angle criterion for the positive microscopic pin |
+| `BGS-TRACE-1557` | **PROVED** | Static exterior obstruction with flat eigenvectors and polynomial-clock mixing |
+| `BGS-TRACE-1558` | **PROVED** | Native marked clock sparsity and exact hard-void Pell harmonic jumps |
+| `BGS-TRACE-1559` | **PROVED** | Exact native same-endpoint two-color winding panel and high-frame criterion |
+| `BGS-TRACE-1560` | **PROVED** | Native unconditional logarithmic improvement of the joint-return budget |
+| `BGS-TRACE-1561` | **PROVED** | Sharp logarithmic-clock nonnative comparator with all finite physical directional moments |
+| `BGS-TRACE-1562` | **PROVED** | Fixed native generator and algebraic phase-independent obstruction to circular determinant resampling |
+| `BGS-TRACE-1563` | **PROVED** | Exact cyclic opening discriminant identity and actual full logarithmic Krylov energy transfer |
+| `BGS-TRACE-1564` | **PROVED** | Clark mean entropy cancellation and pinned deficit obstruction |
+| `BGS-TRACE-1565` | **PROVED** | Native short-loop flatness and polynomially many high-tensor short-bridge slow modes |
+| `BGS-TRACE-1566` | **PROVED** | Conditional polylogarithmic nuclear burn-in and quantitative high-frame clock converse |
+| `BGS-TRACE-1567` | **PROVED** | Actual two-port algebraic transversality and determinant-weighted slow coupling flow |
+| `BGS-TRACE-1568` | **PROVED** | Nonnative logarithmic-clock budget obstruction preserves all-label Weyl and Fejer moments |
+| `BGS-TRACE-1569` | **PROVED** | Single fixed logarithmic Abel width and bounded DLR imply weak Sine-2 and full canonical universality |
+| `BGS-TRACE-1570` | **PROVED** | Exact circle-smear cutoff equivalence and robust positive radial Bregman pair uniform integrability |
+| `BGS-TRACE-1571` | **PROVED** | Square-root mean-displacement stability of bounded circular Gibbs resampling residual |
+| `BGS-TRACE-1572` | **PROVED** | Actual corrected primitive-orbit Gibbs reference purification and exact distinct-product decomposition |
+| `BGS-TRACE-1573` | **PROVED** | Native unitary virial and vanishing rank-excess weighted crowding pressure |
+| `BGS-TRACE-1574` | **PROVED** | Rank-one phase-loop void obstruction and universal independent-phase factorial bounds |
+| `BGS-TRACE-1575` | **PROVED** | Classically expanding non-sine static random-phase unitary ensemble |
+| `BGS-TRACE-1576` | **PROVED** | Stationary canonical beta-two DLR density-mixture classification and weak finite-spectrum criterion |
+| `BGS-TRACE-1577` | **PROVED** | Canonical statistic of density mixtures and strict weakness of mesoscopic density criterion |
+| `BGS-TRACE-1578` | **PROVED** | Exact native-prefix preserving nonnative rare-gap obstruction |
+| `BGS-TRACE-1579` | **PROVED** | Native block winding residue equidistribution and finite-holonomy obstruction |
+| `BGS-TRACE-1580` | **PROVED** | Exact modular innovation dephasing and native short bridge separation |
+| `BGS-TRACE-1581` | **PROVED** | Conditional native compact-clock reduction of circular Gibbs resampling |
+| `BGS-TRACE-1582` | **PROVED** | Native smooth cutoff, fixed-phase synthetic foil and genuine pair-marked sectors |
+| `BGS-TRACE-1583` | **PROVED** | Native exactly balanced adaptive hard area-period masks |
+| `BGS-TRACE-1584` | **PROVED** | Circular beta-two residual implies a density mixture and vacuum/Jensen selection |
+| `BGS-TRACE-1585` | **PROVED** | Green-potential domination of the circular Gibbs density mixture |
+| `BGS-TRACE-1586` | **PROVED** | Uniform native growing exterior Gibbs resampling Sine bulk and separated windows |
+| `BGS-TRACE-1587` | **PROVED** | Growing reference local total variation, quantization barrier and sparse-refresh derivative |
+| `BGS-TRACE-1588` | **PROVED** | Complete dense unmarked opposite-charge probe, positive trace hierarchy and dust/spike classification |
+| `BGS-TRACE-1589` | **PROVED** | Native W6 unmarked hard-box compensation and endpoint collapse |
+| `BGS-TRACE-1590` | **PROVED** | Actual integrated full dense deletion free energy and quartic confinement |
+| `BGS-TRACE-1591` | **PROVED** | Nonnative circular Gibbs sharpness under full native scalar prefix and subquadratic moments |
+| `BGS-TRACE-1592` | **PROVED** | Independent-cell reflectionless arc counterfamily for the circular residual |
+| `BGS-TRACE-1593` | **PROVED** | Complete Green characterization and realization of abstract circular Gibbs weak phases |
+| `BGS-TRACE-1594` | **PROVED** | Universal nonnative exact native trace-prefix matching for every Green phase |
+| `BGS-TRACE-1595` | **PROVED** | Single void, neighbor-gap and positive Harnack defect selection |
+| `BGS-TRACE-1596` | **PROVED** | Critical logarithmic Orlicz and weak tail selection of unit Sine law |
+| `BGS-TRACE-1597` | **PROVED** | Log-convolution phase criterion, sharp log-density stability and fixed-window TV |
+| `BGS-TRACE-1598` | **PROVED** | Complete rational Hankel hierarchy for abstract Green phase admissibility |
+| `BGS-TRACE-1599` | **PROVED** | Native flat Clark first-return density equivalence and physical-coordinate monitor transfer |
+| `BGS-TRACE-1600` | **PROVED** | Literal N=41^33 Cartan transport and upper Palm tails |
+| `BGS-TRACE-1601` | **PROVED** | Native rank-one phase delay and true time-Krylov vacuum noncollapse |
+| `BGS-TRACE-1602` | **PROVED** | Physical growing weak-bond surgery for circular Gibbs and void stability |
+| `BGS-TRACE-1603` | **PROVED** | Native hard-Green all-singular-value sandwich for true future words |
+| `BGS-TRACE-1604` | **PROVED** | Explicit nine-summand polylog arithmetic Lie frame and neutral graph coercivity |
+| `BGS-TRACE-1605` | **PROVED** | Optimal-cardinality logarithmic digit Lie frame and simultaneous all-degree gap |
+| `BGS-TRACE-1606` | **PROVED** | Actual logarithmic-clock exclusion of every exact lossless high survivor |
+| `BGS-TRACE-1607` | **PROVED** | Actual exact one-step lossless high multiplicity for broad apertures |
+| `BGS-TRACE-1608` | **PROVED** | Actual near-double-Ehrenfest stretched-exponential high singular rank |
+| `BGS-TRACE-1609` | **PROVED** | Actual coherent magnetic deck factor and finite resonant floor |
+| `BGS-TRACE-1610` | **PROVED** | Strict literal scalar magnetic decay and uniform compact mesoscopic escape |
+| `BGS-TRACE-1611` | **PROVED** | Sharp finite native neutral one-step deficit and primary-axis observations |
+| `BGS-TRACE-1612` | **PROVED** | Positive physical dark-cluster monitored escape and short-Palm selection |
+| `BGS-TRACE-1613` | **PROVED** | Uniform true Heisenberg conditional energy at every individual native deck |
+| `BGS-TRACE-1700` | **PROVED** | Geometrically weighted first exit and uniform real-center traceless Weyl-aperture decay |
+| `BGS-TRACE-1701` | **PROVED** | Full signed cyclic nonzero congruence-shadow-track deletion in the literal pinned winding return |
+| `BGS-TRACE-1702` | **PROVED** | Literal signed rational-conductor shadow union and dense-sector subtraction |
+| `BGS-TRACE-1703` | **PROVED** | Arbitrary narrow moving Weyl masks and uniform literal traceless escape |
+| `BGS-TRACE-1710` | **PROVED** | Uniform complete same-return conditional Haar-2 at weak dimensionless kick and Heisenberg clocks |
+| `BGS-TRACE-1711` | **PROVED** | Full-cover explicit relative Schur residual bounds for conditional Haar-2 |
+| `BGS-TRACE-1712` | **PROVED** | Complete literal conditional Haar-2 at every compatible deck for tower levels 34–41 |
+| `BGS-TRACE-1713` | **PROVED** | One common full circular Gibbs Laplace witness on the first 33 native levels |
+| `BGS-TRACE-1720` | **PROVED** | Uniform complete Haar-2 at fixed small dimensionless kick on all odd moduli; finite literal n42–44 |
+| `BGS-TRACE-1721` | **PROVED** | Diffusive-length triangular four-leg observability and dimension-free whole-deck Haar-2 decay |
+| `BGS-TRACE-1722` | **PROVED** | Sharp necessary and sufficient conditional Haar-2 Heisenberg threshold and weak/strong norm separation |
+| `BGS-TRACE-1730` | **PROVED** | Actual same-deck growing-degree weak-kick moments and polynomial-clock relative growing-genus Weingarten transfer |
+| `BGS-TRACE-1731` | **PROVED** | Exact noncommuting homogenized critical effective full conditional channel |
+| `BGS-TRACE-1732` | **PROVED** | Exact native critical Heisenberg full two-copy Haar operator-norm profile |
+| `BGS-TRACE-1733` | **PROVED** | Actual critical Heisenberg effective law for growing balanced degree |
+| `BGS-TRACE-1734` | **PROVED** | Uniform critical normalized complex trace concentration on the actual compatible fibre |
+| `BGS-TRACE-1740` | **PROVED** | Native half-character exact full conditional-law nonidentifiability and algebraic canonical separation |
+| `BGS-TRACE-1741` | **PROVED** | Native projective secular rigidity from a single algebraically scaled common root |
+| `BGS-TRACE-1742` | **PROVED** | Native ordered-gap two-transitivity, irreducibility and projective inverse rigidity |
+| `BGS-TRACE-1743` | **PROVED** | Full symmetric native secular monodromy from an isolated 41-adic actual wall |
+| `BGS-TRACE-1744` | **PROVED** | Arbitrary same signed charge-profile inverse spectral rigidity |
+| `BGS-TRACE-1745` | **PROVED** | Complete relative projective phase nonrelation to each combined Galois/half-character alternative |
+| `BGS-TRACE-1750` | **PROVED** | Sharp growing balanced-degree homogenized gap via Bell monogamy and self-contained Casimir |
+| `BGS-TRACE-1751` | **PROVED** | Exponentially accurate complete raw growing-degree Haar and relative growing-genus at native Heisenberg clock |
+| `BGS-TRACE-1752` | **PROVED** | Positive adjacent-genus Haar recurrence and individual growing genus relative recovery |
+| `BGS-TRACE-1753` | **PROVED** | Adaptive kinetic block enlarges actual strong Heisenberg Haar and growing-genus window |
+| `BGS-TRACE-1760` | **PROVED** | Actual two-ended compatible pin locking, central-word reduction and complete-channel sample-count obstruction |
+| `BGS-TRACE-1761` | **PROVED** | Deck-covariant nearby analytic surgery defeats pinned Sine2 and canonical plateau inference from absolute conditional channels |
+| `BGS-TRACE-1762` | **PROVED** | Actual unmeasured marginal escape and macroscopic Weyl bandwidth of commuting pin surgery |
+| `BGS-TRACE-1763` | **PROVED** | Exact arbitrary narrow-mask residual gauges and missing coherent winding signs in native all-twist singular data |
+| `BGS-TRACE-1764` | **PROVED** | Effective literal native signed-charge phase separation and arbitrary relative-profile finite-clock Cesaro floor |
+| `BGS-TRACE-1765` | **PROVED** | Actual native projective bounded-charge Heisenberg time Gram and uniform dephasing obstruction |
+| `BGS-TRACE-1770` | **PROVED** | Exact calibrated fixed-support one-step native inverse and dimension-uniform finite-feature physical-time metric |
+| `BGS-TRACE-1771` | **PROVED** | Exact rare prime-clock orbit and integer tomography inverse of the four physical projective pin spectra |
+| `BGS-TRACE-1772` | **PROVED** | Exact marked symbolic prime-orbit Frobenius recovery of individual native pin intensities |
+| `BGS-TRACE-1773` | **PROVED** | Deterministic full circular Gibbs heat-bath residual stability for every fixed positive Dyson beta |
+| `BGS-TRACE-1774` | **PROVED** | Actual fixed-coupling signed real-calendar convex tube and disjoint-block winding library deletion |
+| `BGS-TRACE-1775` | **PROVED** | Actual anchored odd Fourier operator obstruction after rational, arbitrary-word and old-blank coherent deletion |
+| `BGS-TRACE-1776` | **PROVED** | Optimal finite deleted Fourier comparator and common-native spectral-field power obstruction (both nonnative) |
+| `BGS-TRACE-1777` | **PROVED** | Exact three-moment native parity orbit inverse and linear full-adjoint affine matching |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

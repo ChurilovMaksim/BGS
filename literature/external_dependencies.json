@@ -1,6 +1,6 @@
 {
   "schema": "bgs-external-dependencies-v1",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "dependencies": [
     {
       "id": "EXT-BAB-2013",
@@ -297,6 +297,11 @@
           "claim": "BGS-FM-029",
           "source": "mathematics/fixed-map/literal_growing_word_window.md",
           "scope": "One-exponent degree/height/conjugate/integrality dictionary in the independently accepted triple-log word-window proof; theorem 1.1 freshly checked from exact v1 primary text by extension reviewer."
+        },
+        {
+          "claim": "BGS-TRACE-1764",
+          "source": "mathematics/fixed-map/native-effective-profile-clock-floor.md",
+          "scope": "Roy v1 Theorem 1.1, printed p.2, applies to the integral Q-independent exponent basis and explicit integer norm of the symmetric native signed-charge/relative-profile certificate; yields only an astronomically small fixed-dimension phase separation and effective extremely late Cesaro cutoff, not microscopic separation, physical Heisenberg transfer or BGS. Independent source/application audit is recorded."
         }
       ]
     },
@@ -541,6 +546,22 @@
           ],
           "mapping": "Sine projection kernel is translation invariant and a locally trace-class Hermitian positive contraction. Theorem 7 supplies ergodicity/mixing, not convergence for the deterministic map.",
           "checked_on": "2026-10-06"
+        },
+        {
+          "role": "discrete translation mixing of Sine process for exact phase conditioning",
+          "project_sources": [
+            "mathematics/fixed-map/weak_sine_phase_lattice_palm_aliases.md"
+          ],
+          "mapping": "Sine Fourier projection is translation invariant and falls in the Hermitian locally trace-class convolution class; Theorem 7 gives mixing. The conditioned exact offset theorem and finite Palm alias tests are internal proofs, not a literal fixed-map limit.",
+          "checked_on": "2026-12-26"
+        },
+        {
+          "role": "existence and uniqueness for the positive-contraction locally trace-class kernel",
+          "project_sources": [
+            "mathematics/fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md"
+          ],
+          "mapping": "The finite-mark translation-invariant Fourier multiplier has exactly the positive-contraction and local trace-class hypotheses of Theorem 3. All conditional rigidity and countermodel steps are derived internally; native multiplier-DPP structure is unproved.",
+          "checked_on": "2026-12-26"
         }
       ]
     },
@@ -2288,6 +2309,190 @@
       "checked_on": "2026-12-26",
       "source_url": "https://users.renyi.hu/~p_erdos/1948-02.pdf",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261226_trace1485.json#EXT-ERDOS-TURAN-1948-DISCREPANCY"
+    },
+    {
+      "id": "EXT-GRAF-VAGHI-2006",
+      "title": "A remark on an estimate by Minami",
+      "authors": [
+        "Gian Michele Graf",
+        "Alessio Vaghi"
+      ],
+      "identifier": "arXiv:math-ph/0604033v1",
+      "pinned_version": "v1, 14 April 2006",
+      "locator": "PDF p. 2, Lemma 1, Eq. (4), and Lemma 2",
+      "checked_on": "2026-12-26",
+      "source_url": "https://arxiv.org/abs/math-ph/0604033",
+      "dependency_role": "Prior exact determinant averaging and higher-order bound, identified by Cayley transform",
+      "mapping": "The strict contraction two-port full Haar formula is the Cayley transform of their self-adjoint integral, using C=i(I+T)(I-T)^(-1) and the circle-to-line Haar Jacobians. The new one-fewer-port result uses the true angular harmonic mean in the remaining scalar and is proved internally. No claim of priority for the general determinant averaging method and no deterministic fixed-map transfer is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/minimal_port_angular_averaging_paley_obstruction.md",
+        "literature/graf_vaghi_2006_minimal_port_20261226.md"
+      ]
+    },
+    {
+      "id": "EXT-BISCIO-LAVANCIER-2016",
+      "title": "Quantifying repulsiveness of determinantal point processes",
+      "authors": [
+        "C. A. N. Biscio",
+        "F. Lavancier"
+      ],
+      "identifier": "DOI:10.3150/15-BEJ718; arXiv:1406.2796",
+      "pinned_version": "Bernoulli 22 (2016), 2001–2028; author preprint",
+      "locator": "Definition 2.2, Proposition 3.2 and Corollary 3.3, proof Section 6.1",
+      "checked_on": "2026-12-26",
+      "source_url": "https://arxiv.org/abs/1406.2796",
+      "dependency_role": "Prior scalar DPP repulsion extremizer",
+      "mapping": "Their real symmetric scalar Fourier multiplier setting and curvature extremizer identify the scalar sine interval optimizer; the internal marked purification and bounded two-hit test reduce to the scalar extremization and prove the sharp stability separately. No actual pin DPP property imported.",
+      "project_sources": [
+        "mathematics/fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md"
+      ]
+    },
+    {
+      "id": "EXT-GABRIELLI-2004",
+      "title": "Point processes and stochastic displacement fields",
+      "authors": [
+        "Andrea Gabrielli"
+      ],
+      "identifier": "DOI:10.1103/PhysRevE.70.066131; arXiv:cond-mat/0409594",
+      "pinned_version": "Physical Review E 70 (2004), 066131; author preprint",
+      "locator": "Eq. (23), independent-displacement power spectrum",
+      "checked_on": "2026-12-26",
+      "source_url": "https://arxiv.org/abs/cond-mat/0409594",
+      "dependency_role": "Prior independent displacement formula",
+      "mapping": "Bernoulli independent shifts {0,d} of sine points multiply covariance correction by the squared characteristic function cos²(πdt); the matrix multiplier example and finite deterministic periodization are internal constructions. No native law imported.",
+      "project_sources": [
+        "mathematics/fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md"
+      ]
+    },
+    {
+      "id": "EXT-ASSIOTIS-2026",
+      "title": "Uniqueness for DLR equations of Sine beta",
+      "authors": [
+        "Theodoros Assiotis"
+      ],
+      "identifier": "arXiv:2609.06832v1",
+      "pinned_version": "arXiv v1, 6 September 2026",
+      "locator": "Theorem 1.1; Definitions 2.2, 2.5–2.6; Proposition 9.4",
+      "checked_on": "2026-12-26",
+      "source_url": "https://arxiv.org/abs/2609.06832v1",
+      "dependency_role": "Stationary finite-electric-energy DLR uniqueness",
+      "mapping": "At beta=2, apply only after the two distinct conditional native inputs imply stationarity, finite process energy and the canonical count-preserving DLR identity. Preprint theorem; native hypotheses not proved.",
+      "project_sources": [
+        "mathematics/fixed-map/native_conditional_discriminant_dlr_resampling.md"
+      ]
+    },
+    {
+      "id": "EXT-LEBLE-SERFATY-2017",
+      "title": "Large Deviation Principle for Empirical Fields of Log and Riesz Gases",
+      "authors": [
+        "Thomas Leblé",
+        "Sylvia Serfaty"
+      ],
+      "identifier": "Inventiones mathematicae 210 (2017), 645–757",
+      "pinned_version": "Published 2017, corrected author PDF",
+      "locator": "Sections 2.6.4 and 2.7.1/3/4, equations (2.22)–(2.25); Lemmas 3.2 and 3.9",
+      "checked_on": "2026-12-26",
+      "source_url": "https://courant.nyu.edu/~serfaty/LDPcorrection.pdf",
+      "dependency_role": "Electric renormalized energy and stationary process compactness",
+      "mapping": "Log1 normalization, discrepancy bound and lower semicontinuity of stationary energy sublevels. Explicit circular field gives upper bound; no uniqueness of all divergence-compatible fields assumed.",
+      "project_sources": [
+        "mathematics/fixed-map/native_conditional_discriminant_dlr_resampling.md"
+      ]
+    },
+    {
+      "id": "EXT-KUIJLAARS-MINA-DIAZ-2019",
+      "title": "Universality for conditional measures of the sine point process",
+      "authors": [
+        "Arno B. J. Kuijlaars",
+        "Erwin Miña-Díaz"
+      ],
+      "identifier": "DOI:10.1016/j.jat.2019.03.002; arXiv:1703.02349v2",
+      "pinned_version": "Journal of Approximation Theory 243 (2019), 1–24; arXiv v2 21 March 2019",
+      "locator": "Assumption 1.2 printed p.3, Theorem 1.3 printed p.4; Theorem 1.4 printed p.5",
+      "checked_on": "2026-12-26",
+      "source_url": "https://arxiv.org/abs/1703.02349v2",
+      "dependency_role": "Deterministic conditional OPE bulk sine-kernel universality",
+      "mapping": "For strictly increasing bi-infinite ordered sequence with unit asymptotic density and balanced reciprocal principal value, the conditional weight and correct count yield local uniform Sine2 kernel. Apply after conditioning on invariant density, rescaling to unit density, using stationarity and PV. No native DLR claimed. The beta-two uniqueness connection is already acknowledged in Assiotis.",
+      "project_sources": [
+        "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md",
+        "mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md",
+        "mathematics/fixed-map/native_growing_exterior_sine_resampling.md"
+      ],
+      "additional_uses": [
+        {
+          "claim": "BGS-TRACE-1584",
+          "source": "mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md",
+          "scope": "Proposition 1.5 (printed pp.5–6), compact potential convergence and global upper comparison for the fixed, density-normalized line sequence; Theorem 1.3 conditional bulk limit after excluding tilt. Tilted macroscopic comparison is proved separately."
+        },
+        {
+          "claim": "BGS-TRACE-1586",
+          "source": "mathematics/fixed-map/native_growing_exterior_sine_resampling.md",
+          "scope": "Proposition 3.2 (printed pp.15–16), compact tilt uniformity; §3.3 pp.16–17; Proposition 1.6(b) printed p.6 kernel constants; §4 comparison. Exact triangular finite circular discrepancy and Cayley-weight squeeze are proved separately, not application of Theorem 1.3 to a changing infinite sequence."
+        }
+      ]
+    },
+    {
+      "id": "EXT-COTLAR-COMEZ-2006",
+      "title": "The Ergodic Hilbert Transform for Admissible Processes",
+      "authors": [
+        "Doğan Çömez"
+      ],
+      "identifier": "DOI:10.4153/CMB-2006-021-2",
+      "pinned_version": "Canadian Mathematical Bulletin 49(2) (2006), 203–212",
+      "locator": "Introduction printed p.203, explicitly stated classical Cotlar 1955 two-sided almost-everywhere L1 convergence theorem; reference [C] p.212",
+      "checked_on": "2026-12-26",
+      "source_url": "https://www.cambridge.org/core/journals/canadian-mathematical-bulletin/article/ergodic-hilbert-transform-for-admissible-processes/B3C8AC2FBDEDB879493303507769E0CC",
+      "dependency_role": "Verified statement of classical Cotlar ergodic Hilbert transform",
+      "mapping": "Apply the two-sided symmetric almost-everywhere convergence for L1 functions on invertible probability-preserving systems to unit-bin counts under a stationary finite-intensity law. This uses the explicitly stated classical result, not a claim that the original 1955 scan was inspected or that the newer admissible-process extension is needed. The circular weak-type argument is proved separately.",
+      "project_sources": [
+        "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md",
+        "mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md"
+      ],
+      "additional_uses": [
+        {
+          "claim": "BGS-TRACE-1584",
+          "source": "mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md",
+          "scope": "Same classical two-sided L1 ergodic Hilbert PV, now for the retained-tilt diagonal joint limit. No stronger external theorem imported."
+        }
+      ]
+    },
+    {
+      "id": "EXT-SIEMASZKO-WOJTKOWSKI-2011",
+      "title": "Counting Berg partitions",
+      "authors": [
+        "Artur Siemaszko",
+        "Maciej P. Wojtkowski"
+      ],
+      "identifier": "DOI:10.1088/0951-7715/24/9/001; arXiv:1007.3984v1",
+      "pinned_version": "Nonlinearity 24 (2011), 2383; arXiv v1 22 July 2010",
+      "locator": "Introduction printed p.1 (refinement); Theorem 4.2 printed p.10 and following discussion",
+      "checked_on": "2026-12-26",
+      "source_url": "https://arxiv.org/abs/1007.3984v1",
+      "dependency_role": "Geometric two-rectangle Markov partition and generating refinement",
+      "mapping": "Use existence and standard finite geometric refinement for the positive-eigenvalue hyperbolic toral automorphism. Exact path winding counting and native quantum finite truncation are proved separately. No high-sector mixing input imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native_block_winding_residue_equidistribution.md"
+      ]
+    },
+    {
+      "id": "EXT-NISSIM-2026-WEINGARTEN",
+      "title": "Sharp estimates for large N Weingarten functions",
+      "authors": [
+        "Ron Nissim"
+      ],
+      "identifier": "arXiv:2502.15892v2; DOI:10.48550/arXiv.2502.15892 (arXiv-issued)",
+      "pinned_version": "arXiv v2, 6 January 2026, 28 PDF pages; unitary case only",
+      "locator": "Equation (1.4), printed/PDF p. 2; Section 2.2 and Definition 2.1, equation (2.1), p. 4; Definition 2.2, Lemma 2.3 and Theorem 2.4, p. 5; Lemma 3.18, equation (3.6), p. 12",
+      "dependency_role": "Uniform all-genus positive path-coefficient bound and exact normalized unitary Haar Weingarten path/entry identities",
+      "mapping": "For the Haar unitary group at project dimension N and tensor degree r<=N, source degree n=r and permutation sigma=pi. The distance |pi| is r minus the cycle count. Its path count p_g=|P(pi,|pi|+2g)| has p_0=|Moeb(pi)|=product of Catalan numbers. Lemma 3.18 gives p_g<=p_0 (C_W r^3)^g for every g>=0, C_W=6 sqrt(8)*10^6. Definition 2.1/eq. (2.1) and eq. (1.4) give the sign (-1)^|pi| and N^(-r-|pi|) normalization; Theorem 2.4 gives the exact balanced Haar entry formula. For x=C_W r^3/N^2<1 the project sums the positive omitted terms, obtaining coefficient truncation bound N^(-r-|pi|) p_0 x^(G+1)/(1-x) for arbitrary G>=0. For normalized permutation Gram inversion multiply by N^r; for general contractions the error is relative to the absolute leading-weight sum, not a possibly zero signed sum. The actual compatible-return departure from Haar is an independently proved additive weak-kick error at the project's stated sufficiently long clocks. No pinned spectral claim, literal fixed-t asymptotic, arbitrary geometric genus correspondence, or growing-degree Heisenberg-time law is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/growing-genus-reconstruction.md",
+        "mathematics/fixed-map/growing-genus-polynomial-resolvent.md",
+        "literature/nissim_2026_growing_weingarten_sources_20261227.md"
+      ],
+      "checked_on": "2026-12-27",
+      "source_url": "https://arxiv.org/abs/2502.15892v2",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_trace1730.json#EXT-NISSIM-2026-WEINGARTEN"
     }
   ]
 }

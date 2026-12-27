@@ -1,5 +1,34 @@
 # Lean 4 formalization
 
+[ArbitraryCalendarTubeArithmetic](Bgs/ArbitraryCalendarTubeArithmetic.lean), [ArbitraryWordOptimalWindingFinite](Bgs/ArbitraryWordOptimalWindingFinite.lean), [NativeFixedPhysicalCouplingInverseFinite](Bgs/NativeFixedPhysicalCouplingInverseFinite.lean), [NativeSeparatedOneStepLinearFinite](Bgs/NativeSeparatedOneStepLinearFinite.lean), [PrimeOrbitGibbsTransportFinite](Bgs/PrimeOrbitGibbsTransportFinite.lean), [SpectralPowerComparatorFinite](Bgs/SpectralPowerComparatorFinite.lean), [ThreeMomentLinearInverseArithmetic](Bgs/ThreeMomentLinearInverseArithmetic.lean), [UnshadowedOddWindingFinite](Bgs/UnshadowedOddWindingFinite.lean) provide constituent finite Newton/physical-time arithmetic, prime orbit/Walsh count, transport sweep, narrow-word arrangement/seam, parity Fourier and spectral power exponent identities. They are partial finite kernels, not full formalizations of native inverse, analytic compression, Galois theory, or BGS.
+
+
+[ArbitraryMaskTwistGaugeFinite](Bgs/ArbitraryMaskTwistGaugeFinite.lean), [MarginalEscapeFinite](Bgs/MarginalEscapeFinite.lean), [NativeEffectiveProfileArithmetic](Bgs/NativeEffectiveProfileArithmetic.lean), [NearbySurgeryFinite](Bgs/NearbySurgeryFinite.lean), [NearbySurgerySpikeFinite](Bgs/NearbySurgerySpikeFinite.lean), [PinLockingFinite](Bgs/PinLockingFinite.lean), [ProjectiveCharacterClockFinite](Bgs/ProjectiveCharacterClockFinite.lean) verify elementary finite geometric, Weyl gauge, arithmetic, projection-loss, Cartesian interpolation and clock identities. They are narrow finite kernels, not formal proofs of the analytic cocycle estimates, external effective theorem, or BGS.
+
+
+`GrowingDegreeGapArithmetic`, `HeisenbergStrongGrowingGenusFinite` and `AdjacentGenusPositiveOperator` verify finite Casimir/exponent and general positive-operator coefficient bounds; not full analytic transfer proof.
+
+
+`HalfCharacterDeckFinite`, `OrderedGapWallFinite` and `NativeFullSymmetricWallFinite` verify finite native residue, character, signed support and isolated-wall arithmetic. Full monodromy, resultant specialization and analytic gluing remain mathematical proofs.
+
+
+`GrowingGenusFiniteExterior` and `CriticalTwoCopyProfileFiniteCore` verify finite algebra, coefficient and conductor margins, not the analytic operator laws.
+
+
+`F10WiderSchurFinite` checks explicit finite Taylor/Schur and n42–44 cleared arithmetic gates; no full analytic formalization.
+
+`TriangularWeakCorridorFinite` and `SharpWeakHaarFinite` certify finite taper, variance, Jensen and rank arithmetic; not analytic operator convergence.
+
+
+`F9HaarFiniteArithmetic`, `WeightedDiscriminantArcFinite`, `LiteralLongOrbitFinite`, and `FinitePanelGibbsLaplace` certify separate finite algebra and rational guards; the analytic full-cover moment estimates and Gibbs witness are not formalized end-to-end.
+
+
+`ArbitraryWeylTubeFiniteRoot` verifies cleared rational radius margins and an affine recurrence kernel in Lean 4.33.1. No theorem-level analytical norm or Sine₂ formalization is claimed.
+
+
+`MovingApertureExcursionFinite` and `ShadowTrack` check the local loss-budget/seam and exact finite unwrapping, gauge and inclusion-exclusion kernels. Compiled individually with Lean 4.33.1. The moving-cap analytical loss and full signed large-clock deletion are not Lean-formalized.
+
+
 NativeGaborAbsolute and NativeReversalCoincidenceGuard check exact entropy, coarea benchmark and reversal arithmetic.
 
 The mesh guards check exact scale and packing arithmetic, not the all-dimensional analytic transfer.
@@ -789,3 +818,57 @@ Exact-head compilation is required.
 ### Historical scalar guard (2026-12-27)
 
 `Bgs/LegacyAuditPositivePart.lean`: positive-part square bound, explicit negative-lower-bound falsifier, and real quadratic completion/offset counterexample (TRACE-275). It does not certify the complex transfer families or full conditional assembly. Exact CI build pending until verified.
+
+### Static carrier determinant, finite two-port and phase-lattice algebra (TRACE-1548–1550)
+
+[NativeStaticPhaseAveragingFinite.lean](Bgs/NativeStaticPhaseAveragingFinite.lean) checks only the scalar Schur numerator and unit-circle positivity identity, two-port discriminant and correlated distance identities, and rational void-fraction/cubic arithmetic. It does not formalize the analytic spectral transfers, angular integral inequalities, Paley asymptotic family, point-process compactness/mixing, or BGS.
+
+
+### Bridge Gram and DPP finite algebra (TRACE-1551–1553)
+
+[NativeBridgeDppFinite.lean](Bgs/NativeBridgeDppFinite.lean) checks only the scalar weighted minorization inequality, Fejer square sum, integer-count domination and sharp polynomial strip/plateau identities. The actual holonomy and transfer estimates, Fredholm/DPP arguments, and BGS remain unformalized by these narrow kernels.
+
+
+### Bridge, DLR and marked-clock finite safeguards (TRACE-1554–1558)
+
+[NativeBridgeDlrVoidFinite.lean](Bgs/NativeBridgeDlrVoidFinite.lean) certifies only scalar variance, positive quadratic count, dyadic exponent and hard-void jump algebra. No dynamical cocycle, infinite-energy limit, DLR uniqueness, algebraic transcendence or native BGS proof is formalized by these narrow kernels.
+
+
+### Two-color and logarithmic pin finite algebra (TRACE-1559–1562)
+
+[NativeTwoColorLogBudgetFinite.lean](Bgs/NativeTwoColorLogBudgetFinite.lean) certifies only character subtraction, elementary positive finite panel/mixture inequalities, and scalar finite guard identities. No native higher-copy bridge gap, all-direction concentration proof, secular monodromy or DLR theorem formalized by these narrow kernels.
+
+
+### All-clock logarithmic energy, short bridge and port-flow finite algebra (TRACE-1563–1568)
+
+[NativeLogEnergyShortBridgePortFinite.lean](Bgs/NativeLogEnergyShortBridgePortFinite.lean) certifies only finite arithmetic, scalar positive inequalities and exact finite certificate. Native analytic transfer, holonomy, transcendence, coarea and BGS are not formalized by these narrow kernels.
+
+
+### Robust Abel/DLR and phase dynamics finite algebra (TRACE-1569–1575)
+
+[RobustAbelDlrPhaseFinite.lean](Bgs/RobustAbelDlrPhaseFinite.lean) certifies only finite arithmetic, scalar positive inequalities and exact finite certificate. The analytic Gibbs limit, determinantal projection response, native dynamics and Cauchy resolvent argument are not formalized by these narrow kernels.
+
+
+### DLR density mixture finite algebra (TRACE-1576–1577)
+
+[DlrDensityMixtureFinite.lean](Bgs/DlrDensityMixtureFinite.lean) certifies only finite arithmetic, scalar positive inequalities and exact finite certificate. The KMD theorem, Cotlar convergence, DLR limit, and native density criterion are not formalized by these narrow kernels.
+
+
+### Native bridge and compact-clock finite algebra (TRACE-1578–1583)
+
+[NativeBridgeAndClockFinite.lean](Bgs/NativeBridgeAndClockFinite.lean) certifies finite gauge, projection, and cutoff algebra only. The Markov geometry, analytic cutoff, fixed-action construction, and native primitive shadowing are not formalized by these narrow kernels.
+
+
+### Circular density selection and dense exclusion finite algebra (TRACE-1584–1590)
+
+[CircularDensitySelectionFinite.lean](Bgs/CircularDensitySelectionFinite.lean) proves finite reciprocal density selection and no-positive-atom algebra; [CompleteDenseSpinGuard.lean](Bgs/CompleteDenseSpinGuard.lean) proves the exact once-counted dense recursion, compensation and scaling algebra. The analytic Jensen/Herglotz, Cotlar, KMD and native Gibbs limits are not fully formalized.
+
+
+### Circular Green phase finite algebra (TRACE-1591–1597)
+
+[CircularGreenPhaseFinite.lean](Bgs/CircularGreenPhaseFinite.lean) certifies finite scalar Green-phase mass, variance, and correction algebra only. Analytic-disc approximation, deterministic process extraction and all limit theorems are not fully formalized.
+
+
+### Native Green observability finite algebra and complete Hankel positivity (TRACE-1598–1613)
+
+[GreenHankelCertificate.lean](Bgs/GreenHankelCertificate.lean) formalizes all-degree Hankel positivity for positive defect measures with existing moments plus exact rational witnesses. [NativeGreenSurvivalFinite.lean](Bgs/NativeGreenSurvivalFinite.lean) proves finite Green-cat inverse, norm-loss, and tooth-gap scalar identities. Analytic observability, physical limit estimates, and Hankel completeness are separate.
