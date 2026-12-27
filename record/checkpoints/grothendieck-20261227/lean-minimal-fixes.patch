@@ -1,0 +1,33 @@
+--- a/formalization/Bgs/Trace212CompositeGauss.lean
++++ b/formalization/Bgs/Trace212CompositeGauss.lean
+@@ -137,7 +137,7 @@
+   push_cast at hz
+   have hc : (2 : ZMod d)*(-(k : ZMod d))=1 := by
+     linear_combination -hz
+-  exact G_norm t tb (-(k : ZMod d)) ht hc
++  exact G_norm t tb (-(k : ZMod d)) ht hc β
+ 
+ #print axioms g_normSq
+ #print axioms G_zero_split
+--- a/formalization/Bgs/Trace212QuadraticPhase.lean
++++ b/formalization/Bgs/Trace212QuadraticPhase.lean
+@@ -43,7 +43,7 @@
+ 
+ /-- In particular each power has norm one. -/
+ theorem pell_norm_one (i : ℕ) : X i^2-8*Y i^2 = 1 := by
+-  simpa only [pow_two, Nat.sub_self, Nat.add_zero, X_zero]
++  simpa only [pow_two, Nat.sub_self, Nat.add_zero, X_zero, mul_assoc]
+     using pell_inner i i
+ 
+ /-- Finite word coordinates for alpha_n. -/
+--- a/formalization/Bgs/ActivationLawGuard.lean
++++ b/formalization/Bgs/ActivationLawGuard.lean
+@@ -14,7 +14,7 @@
+ 
+ theorem normalized (p : Rat) (h : Nat) : (weights p h).sum = 1 := by
+   induction h with
+-  | zero => simp [weights]; grind
++  | zero => simp [weights]
+   | succ h ih =>
+       rw [weights, List.sum_append, sum_scale, sum_scale, ih]
+       grind

@@ -86,7 +86,7 @@ theorem positive_mass (p a b e : Rat) (ha : a+b≤1/4) (he : e≤1/4)
 set_option maxRecDepth 16384 in
 /-- Exact rational gate from the source lower and super-half clock. -/
 theorem strict_native_gate :
-    (4:Rat)-(1/2+1/(10^160))*(2-1/(10^244)) < 3-1/(10^161) := by decide
+    (4:Rat)-(1/2+1/(10^160))*(2-1/(10^244)) < 3-1/(10^161) := by grind
 
 #print axioms weighted_spectral_modulus
 #print axioms shell_budget

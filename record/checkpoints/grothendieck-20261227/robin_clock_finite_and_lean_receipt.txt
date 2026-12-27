@@ -1,0 +1,31 @@
+$ lean --version
+exit = 0
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+$ lean HardMonitorRobinClockFinite.lean
+exit = 0
+'HardMonitorRobinClock.chebCassini' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HardMonitorRobinClock.criticalBand' depends on axioms: [propext, Quot.sound]
+'HardMonitorRobinClock.rayleighSlope' depends on axioms: [propext, Quot.sound]
+
+$ python3 check_hard_monitor_robin_clock.py
+exit = 0
+{"arithmetic": "exact integer/Fraction for Jacobi calibrations, Sturm and one-clock slope; double only for separately labeled crossover diagnostics/proposals", "certified_uniform_slope_pairs": 196, "exact_critical_equalities": 32, "exact_rational_calibrations_including_atoms": 128, "floating_robin_double_scaling_diagnostics": 42, "max_observed_abs_clock_correction": 0.945520664, "native_tower_simulated": false, "status": "pass", "sturm_certified_inverse_clock_proposals": 24}
+
+$ python3 -O check_hard_monitor_robin_clock.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_robin_clock.py", line 9, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ python3 -OO check_hard_monitor_robin_clock.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_robin_clock.py", line 9, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+a6b602d03385f1660b115450e79792d6eb568034f4523eed6b51b9509904bff2  HardMonitorRobinClockFinite.lean
+
+6ef96247ec3a9c83458ba0acbd0264df0d37f2adc6fcca725aa9936d4e9e3d08  check_hard_monitor_robin_clock.py
