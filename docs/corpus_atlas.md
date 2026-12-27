@@ -51,7 +51,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual charge compactness and the radial switch boundary](../mathematics/fixed-map/actual_charge_radial_shell.md) | Consult proof and full ledger |
 | [All actual complete-shift terms reduce to Markov word collisions](../mathematics/fixed-map/actual_complete_shift_markov_collision.md) | Consult proof and full ledger |
 | [Actual scalar commutant at the first unramified seven-primary level](../mathematics/fixed-map/actual_first_seven_commutant.md) | Consult proof and full ledger |
-| [Actual Hamiltonian observations have finite exceptions; polynomial stationary graph coercivity](../mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md) | `BGS-TRACE-1095` (proved) |
+| [Actual Hamiltonian observations have finite critical and equal-record exceptions](../mathematics/fixed-map/actual_hamiltonian_delay_finite_exceptions.md) | `BGS-TRACE-1095` (proved) |
 | [Actual coherent chords forbid a contracting mesoscopic low–low gate](../mathematics/fixed-map/actual_mesoscopic_low_gate_coherent_chord_obstruction.md) | `BGS-TRACE-1147` (proved) |
 | [Actual native length-6.5 voids and stronger radial separation at \(N=41^{33}\)](../mathematics/fixed-map/actual_n33_long_void_and_strong_green.md) | `BGS-TRACE-1131` (proved) |
 | [Actual unmasked q1 occupation-subtracted one-pinch disappearance](../mathematics/fixed-map/actual_one_pinch_disappearance.md) | `BGS-TRACE-024` (proved) |

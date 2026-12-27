@@ -1,8 +1,8 @@
-# Actual Hamiltonian observations have finite exceptions; polynomial stationary graph coercivity
+# Actual Hamiltonian observations have finite critical and equal-record exceptions
 
 **Claim:** `BGS-TRACE-1095`.
 
-This is a fixed-pin result for the literal nonlinear torus map \(F=\Phi_g^{-\kappa}\circ S^{-1}\) written in radians; here \(\kappa\) denotes its effective Hamiltonian time in the standard radians Poisson convention (thus \(\kappa=2\pi\tau\) if the time in turn coordinates was \(\tau/(2\pi)\)). A sign or orientation change just uses both date directions. The quantization is the unchanged zero-boundary \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), \(N=41^n\). This does not imply microscopic angular UI or the unmarked BGS limit. The bounded-operator-norm coercivity part uses no quantum entropy; the unrestricted part invokes a specified entropy theorem for precisely the smooth perturbed torus quantization model.
+This is a fixed-pin result for the literal nonlinear torus map \(F=\Phi_g^{-\kappa}\circ S^{-1}\) written in radians; here \(\kappa\) denotes its effective Hamiltonian time in the standard radians Poisson convention (thus \(\kappa=2\pi\tau\) if the time in turn coordinates was \(\tau/(2\pi)\)). A sign or orientation change just uses both date directions. The quantization is the unchanged zero-boundary \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), \(N=41^n\). This does not imply microscopic angular UI or the unmarked BGS limit. This note proves only the geometric finite-exception statement. Quantitative stationary graph coercivity and unrestricted quantum gap estimates would require further arguments and are not asserted here.
 
 ## 1. Literal fixed-point exceptions, exact unique maximum, and a regular singleton
 
@@ -51,4 +51,4 @@ It follows that the set of \(x\in X_0\) possessing an off-diagonal 2-dimensional
 \[
  \boxed{\quad \mathcal E=\Delta_{\mathbb T^2}\ \cup\ \{\text{finitely many off-diagonal periodic pairs}\}.\quad}
 \]
-This is a literal pinned conclusion; no quantitative perturbation from a bare-torus algebraic geometry threshold is used. It is **not** global point separation or immersion. The explicit same-rail fixed pairs show the finite defects are nonempty. For a simpler area-a.e. variant alone, every dense orbit enters the singleton-max regular neighborhood, so an equality partner eventually enters the same injective delay chart; equality at that date forces equality of the pair by invertibility. The finite-exception statement is needed for the unrestricted quantum gap below.
+This is a literal pinned conclusion; no quantitative perturbation from a bare-torus algebraic geometry threshold is used. It is **not** global point separation or immersion. The explicit same-rail fixed pairs show the finite defects are nonempty. For a simpler area-a.e. variant alone, every dense orbit enters the singleton-max regular neighborhood, so an equality partner eventually enters the same injective delay chart; equality at that date forces equality of the pair by invertibility. The finite-exception statement can serve as a geometric input to a separate quantum-gap argument; no such gap is proved in this note.

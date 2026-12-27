@@ -49,6 +49,20 @@ def coverage(root):
                     q=(root/p).resolve()
                     if not q.is_relative_to(root.resolve()) or not q.is_file():
                         raise ValueError(f"Missing or unsafe {field}: {p}")
+            # For numbered TRACE batch packets, enforce the claim-to-packet
+            # mapping rather than merely checking that a file exists. This
+            # prevents a wrong neighboring audit/replay from passing coverage.
+            if cid.startswith("BGS-TRACE-"):
+                claim_number=int(cid.rsplit("-",1)[-1])
+                for field, pattern in (("audit", r"trace(\d{8})\.md"),
+                                       ("finite_replay", r"replay_legacy_trace(\d{8})_[^/]+\.py")):
+                    value=row.get(field)
+                    if value:
+                        match=re.fullmatch(pattern,Path(value).name)
+                        if match:
+                            digits=match.group(1)
+                            if not int(digits[:4])<=claim_number<=int(digits[4:]):
+                                raise ValueError(f"Wrong {field} packet for {cid}: {value}")
             if not row.get("scope"):
                 raise ValueError(f"Missing review scope: {cid}")
             reviewed[cid]=row | {"receipt":str(path.relative_to(root)), "base": b["base"]}
