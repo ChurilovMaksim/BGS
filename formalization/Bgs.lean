@@ -834,3 +834,13 @@ import Bgs.NativeQuotientOffsetNetworkFinite
 import Bgs.PrimitiveDistinctCoarseCosetFinite
 import Bgs.PrimitiveDistinctOrbitNetworkFinite
 import Bgs.SparsePolynomialDistinctFinite
+
+import Bgs.NativeBalancedProbeFinite
+import Bgs.NativeConditionalGcdFourSlotFinite
+import Bgs.NativeEqualOffsetPolynomialGapFinite
+import Bgs.NativeEqualOffsetPolarFourierGapFinite
+import Bgs.NativeContrastSmallballFinite
+import Bgs.CriticalTwoBasisClockComponentEnergyFinite
+
+import Bgs.FineGcdAllOrderMarkedNetworkFinite
+import Bgs.NativeEqualOffsetThreeClockPositionGapFinite

@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1815 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1900.**
-Доказано в заявленном объёме: 1744; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1819 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1904.**
+Доказано в заявленном объёме: 1748; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1904](mathematics/fixed-map/fine_gcd_all_order_native_marked_network_cancellation.md) | Rank-free all fixed-order raw native cancellation for marked monomial networks | proved |
+| [BGS-TRACE-1903](mathematics/fixed-map/native_balanced_probe_cumulants.md) | Actual balanced physical phase-probe connected cumulants and signed local tightness | proved |
+| [BGS-TRACE-1902](mathematics/fixed-map/native_equal_offset_polynomial_norm_gap.md) | Explicit polynomial two-step native equal-offset pair-only norm gap | proved |
+| [BGS-TRACE-1901](mathematics/fixed-map/native_conditional_gcd_energy_and_four_slot_clock_cancellation.md) | Actual zero-sum four-slot distinct primitive raw cancellation via conditional gcd energy | proved |
 | [BGS-TRACE-1900](mathematics/fixed-map/native_quotient_offset_network_cancellation.md) | Actual all-clock signed cancellation for exponentially many affine offsets in a coarse coset | proved |
 | [BGS-TRACE-1899](mathematics/fixed-map/dated_native_network_and_distinct_orbit_cancellation.md) | Actual arbitrary-date toral network cancellation and twisted distinct primitive graphs | proved |
 | [BGS-TRACE-1898](mathematics/fixed-map/primitive_distinct_orbit_raw_network_cancellation.md) | Actual raw primitive distinct-orbit deletion in sparse polynomial toral networks | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-1891](mathematics/fixed-map/digit_matching_evacuation.md) | Sharp conditional native valuation-digit matching cost and crowded-source evacuation | proved |
 | [BGS-TRACE-1890](mathematics/fixed-map/native_transport_profile_flux.md) | Exact native short-match profile, flux escape and protected first harmonic | proved |
 | [BGS-TRACE-1889](mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md) | Native relative K, unique entropy-maximal joining and strict dimension/collision gap | proved |
-| [BGS-TRACE-1888](mathematics/fixed-map/native_conditional_phase_and_sharp_shadow_front.md) | Actual conditional relative-action dephasing and sharp primitive shadow front | proved |
-| [BGS-TRACE-1887](mathematics/fixed-map/near_native_dense_mode_information_obstruction.md) | Sharp near-native information obstruction on the dense carry complement | proved |
-| [BGS-TRACE-1886](mathematics/fixed-map/quantitative_multirank_pin.md) | Quantitative pin de-annealing for growing weighted projection-phase dimension | proved |
-| [BGS-TRACE-1885](mathematics/fixed-map/jacobi_overcrowding_halo.md) | Universal overcrowded bandlimited determinantal Jacobi law and expanding Palm void halo | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

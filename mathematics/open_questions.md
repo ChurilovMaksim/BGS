@@ -1,5 +1,11 @@
 # Open mathematical obligations
 
+28 December sixth wave addendum: rank-free all-order actual marked raw monomial-network cancellation, arbitrary independent clocks and distinct primitive strata. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December sixth wave: actual four-slot zero-sum signed deletion, explicit quantitative pair-offset transfer norm gap, and evaluated balanced probe connected cumulants. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December fifth wave: direct lattice-clock signed cancellation extended to arbitrary dated and sparse polynomial constraints, distinct primitive orbit strata, exponentially many affine offsets and zero-sum four-slot selected sectors. Native full signed target remains open; see exact scope in claims registry.
 
 
