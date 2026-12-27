@@ -26,8 +26,7 @@ A convention giving the entire seam to either aperture assigns
 zero or \(b_N\) and is wrong for this quantum coefficient. Even assigning different
 binary labels to the two seam fixed points cannot reproduce their
 half sum: their Hessian parameters have distinct values
-\(b_x/\pi^2=24306/125,24894/125\), hence \(A_1
-e A_3\) at fixed \(t>0\).
+\(b_x/\pi^2=24306/125,24894/125\), hence \(A_1\ne A_3\) at fixed \(t>0\).
 At \(\eta=-1\) the seam terms cancel at leading order; this
 does not assert cancellation of the off-seam term or any
 Heisenberg-time asymptotic.

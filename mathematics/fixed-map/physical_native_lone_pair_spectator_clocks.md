@@ -6,8 +6,8 @@ Use the original zero-character fixed-strength uncut return
 \(\Phi\) on \(N=41^n\). This note concerns a **single fixed
 rooted template** at each even \(k=2h\asymp N\): group
 two replicas on each shore, and at every grouped date
-require precisely the same lone cross pair, with the three
-remaining coordinate labels distinct. The half-turn wrap
+require precisely the same lone cross pair, with three pairwise
+distinct labels in total: the shared label and the two unmatched labels. The half-turn wrap
 swaps the two matched-coordinate pairs. Include at most
 \(O(k)\) alignment witnesses at each \(k\) and use the exact
 physical \(k^{-2}\) normalization. For the unmarked identity

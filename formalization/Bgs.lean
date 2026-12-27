@@ -594,3 +594,7 @@ import Bgs.LegacyAuditCounterexamples
 import Bgs.LegacyAuditPositivePart
 
 import Bgs.LegacyAuditDyadicGuard
+
+import Bgs.LegacyDifferenceCover
+
+import Bgs.LegacyAuditRareClockArithmetic

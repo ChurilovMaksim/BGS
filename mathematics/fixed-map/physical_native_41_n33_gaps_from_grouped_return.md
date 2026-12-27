@@ -13,8 +13,7 @@ In unfolded units (mean spacing 1), let `G_N(R)` be the fraction of labelled con
 | 1/6 | 0.07254 | 0.00500 | 0.0112566 |
 | 0.25 | 0.2884 | 0.01632 | 0.06802 |
 | 0.5 | 0.54879 | 0.11317 | 0.21781 |
-| 0.7 | 0.63018 | 0.26130 | 1/6 | 0.07254 | 0.00500 | 0.0112566 |
-| 0.258216 |
+| 0.7 | 0.63018 | 0.26130 | 0.258216 |
 
 The last column compares the bounded binary gap indicator from TRACE-830 to the finite CUE expectation and also to the Sine₂ expectation. It does not assert that a random CUE realization cannot exhibit a deviation. In particular **more than half of the actual consecutive gaps at this dimension are less than half the mean spacing**.
 
