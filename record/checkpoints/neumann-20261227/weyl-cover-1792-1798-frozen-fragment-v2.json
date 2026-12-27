@@ -1,0 +1,83 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": true,
+  "claims": [
+    {
+      "id": "1792",
+      "proof": "native-all-clock-weyl-algebraic-escape.md",
+      "title": "Sharp algebraic-time Weyl-algebra normalizers and literal all-clock algebraic escape with primitive dephased Weyl intensity",
+      "dependencies": [
+        "826",
+        "1164",
+        "1516"
+      ],
+      "boundary": "Any odd N with algebraic Hermitian Weyl generator A and algebraic Weyl-covariant M, nonzero algebraic s: C-invariant additive-subgroup algebra normalized at one step iff modular support(A)⊂L∪L^perp; individual label normalization iff support in L^perp, exact deck divisibility for fixed nonalias support. Literal N=41^n, every nonzero signed integer clock m (including repeated cycles) and nonzero label w: isolated invariant-Q mod41 carrier u=(9,0) gives two unit-paired derivative supports, derivative at s=0 ≥b_m/(200N), exact projective nonalgebraicity of Weyl image and individual off-L leakage for every proper C-invariant L. General unit-pair derivative criterion gives actual traceless Weyl unistochastic primitive power (2N−2)ord(C^m), native O(N²) positivity exponent for dephased Markov powers; no invariant proper nonempty Weyl-coordinate subspace or arbitrary proper nontrivial Weyl subgroup. TRACE659's stronger quantitative one-step singular gap and TRACE1281's alternative R=0 spectral gap expressly credited. No finite uniform weight/mixing rate, no coherent power identity, no signed compact form factor, local law or literal BGS resolution.",
+      "evidence": [
+        "audit-native-all-clock-weyl-escape-neumann.md",
+        "audit-laguerre-weyl-dense.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-all-clock-weyl-escape-replay.py",
+          "dest": "verify_neumann_native_all_clock_weyl_escape.py"
+        },
+        {
+          "file": "audit-laguerre-weyl-dense-replay.py",
+          "dest": "verify_neumann_laguerre_weyl_dense_independent.py"
+        }
+      ],
+      "lean": [
+        "NativeAllClockWeylEscapeFinite"
+      ],
+      "companions": [],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ]
+    },
+    {
+      "id": "1798",
+      "proof": "fixed-physical-arithmetic-cover-obstruction.md",
+      "title": "Fixed physical hidden arithmetic-cover spectral obstructions with trivial commuting affine centralizer",
+      "dependencies": [
+        "120",
+        "1481"
+      ],
+      "boundary": "Changed genuinely nonlinear fixed real trigonometric-polynomial Hamiltonians on same two-dimensional checkerboard cat S at tau=10^-80. For p-imprimitive symbol g(p x), exact coprime CRT reduction U_{pL}=M_{p,r}⊗V_L up to scalar; with p=41 and gcd(41,L)=1 all complete eigenphase multiplicities≥8. On p²|N an inversion-even imprimitive symbol has exact abelian Weyl deck char blocks of rank N/p²; odd bare order pairs opposite orbit spectra, hence mass ≥1−1/41² duplicated on whole 41^n dimension tower (n=1 stronger bare factor). Same fixed bounded continuous singleton test defect >0.24 vs Sine2, collision atom/positive Abel lower ≥7/2 CRT or ≥(1−41^-2)/2 tower, not compact canonical weight. Explicit asymmetric fixed single kick on CRT dims and fixed three-gate primitive-joint-support conjugate on primary tower: rigorous Anosov at literal τ, trivial commuting affine centralizer including determinant−1, fixed-point derivative trace>6 excludes C¹ affine conjugacy. Exact hidden quantum symmetry remains; not symmetry-resolved spectral claim, not unchanged native primitive kick, not Heisenberg/pinned BGS.",
+      "evidence": [
+        "audit-fixed-physical-cover-dense.md",
+        "audit-fixed-physical-arithmetic-cover-deck.md"
+      ],
+      "verifiers": [
+        {
+          "file": "fixed-physical-arithmetic-cover-replay.py",
+          "dest": "verify_neumann_fixed_physical_arithmetic_cover.py"
+        },
+        {
+          "file": "audit-fixed-physical-cover-dense-replay.py",
+          "dest": "verify_neumann_fixed_physical_cover_dense_independent.py"
+        }
+      ],
+      "lean": [
+        "FixedPhysicalArithmeticCoverFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    }
+  ],
+  "archival_evidence": {},
+  "sha256": {
+    "FixedPhysicalArithmeticCoverFinite.lean": "a2729802ce902e4eb0d4a078d86a2b9648d4f52681f9b84b55022b28b28f1a28",
+    "NativeAllClockWeylEscapeFinite.lean": "a66f44654052f593f4836df121fb2986712eb8dd908f91ca8d943ff9333c1803",
+    "audit-fixed-physical-cover-dense-replay.py": "097ff367ea9acf051e5f5cb544c18da7d0c7f7786e75513599d02a86fd70593e",
+    "audit-fixed-physical-cover-dense.md": "4a396ffbafdfdeb99c6371a19241646b1580240ced7cc0d04a1dc37a0d3edde9",
+    "audit-laguerre-weyl-dense-replay.py": "e54aa5599c3301376e292ddab875b6529920940d062f8706fee64cafab99e518",
+    "audit-laguerre-weyl-dense.md": "3e533b5938f10985229fc8418dfaa8f2354c86db08e2e83584b060a076ce77de",
+    "audit-native-all-clock-weyl-escape-neumann.md": "596060fdd6d9e196ecd2a2c21e8c50de7871232c5e218194a98d78b8e718d78f",
+    "fixed-physical-arithmetic-cover-obstruction.md": "043250d00c7b2c8802e2330f43c1ce7cb96ed852d9590b5516919444b015af6a",
+    "fixed-physical-arithmetic-cover-replay.py": "8eb38bc8a8ac2ffaacb60ed181fd57f447fbb3d4b6f7d6921c2ea98895f3c564",
+    "native-all-clock-weyl-algebraic-escape.md": "e7e8e6899e4ee80e6943e3eaeec7025db1982a0816438151216985c409805ca8",
+    "native-all-clock-weyl-escape-replay.py": "e55a9fbf17ed27fc96114f8ef7fb6d051da0336c8ee37c374fa508cc53a86efa",
+    "audit-fixed-physical-arithmetic-cover-deck.md": "130e2adcd5be24eb4330af78328cf28286f3b1554150ee92270487a9d570e243"
+  }
+}

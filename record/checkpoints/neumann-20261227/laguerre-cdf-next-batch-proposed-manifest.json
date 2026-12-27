@@ -1,0 +1,90 @@
+{
+  "scope": "NEXT BATCH ONLY, pending parent claim IDs and current exact main base; not an integration authorization or approved freeze",
+  "freeze_approved": false,
+  "prior_batch": "TRACE1782–1789 immutable, do not modify those sources",
+  "claims": [
+    {
+      "proposed_key": "stable-harmonic-laguerre-gram-small-ball",
+      "title": "Stable harmonic Laguerre characters, relative polynomial-square Gram, and scale-sensitive compatible trace small-ball",
+      "source": "native-harmonic-laguerre-gram-small-ball.md",
+      "dependencies": [
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788"
+      ],
+      "boundary": "Actual weak triangular compatible deck matrix law, N=41^n, exact cumulative-gauge raw corridor, r=o(N^1/6), X/log N→∞ and r→∞ for limits. Stable disjoint Bell matching graph gives exact harmonic character χ_d/d!=(-1)^d L_d(|Tr V|²), degree-sensitive actual harmonic rate bounds E L_d by Cq_N^d/d!, q_N=N²e^-c_aX. Uniform relative ordinary Laguerre polynomial-square Gram to degree r/2 and separate weighted absolute error. P(Z≤x)≤C(x+1/r) all x, c x≤P≤C x for 48/r≤x≤1. X=log²N gives every raw degree exponent γ<1/6. No ratio at x~1/r, fixed physical pin, local spectral law, or full analytic Lean claim.",
+      "audits": [
+        "audit-native-harmonic-laguerre-gram-neumann.md",
+        "audit-native-harmonic-laguerre-gram-small-ball-deck.md",
+        "audit-native-harmonic-laguerre-gram-arithmetic.md",
+        "audit-laguerre-weyl-dense.md"
+      ],
+      "verifiers": [
+        "native-harmonic-laguerre-replay.py",
+        "audit-native-harmonic-laguerre-replay.py",
+        "audit-laguerre-weyl-dense-replay.py"
+      ],
+      "lean": [
+        "HarmonicLaguerreFinite.lean"
+      ],
+      "companions": []
+    },
+    {
+      "proposed_key": "compatible-trace-relative-cdf",
+      "title": "Positive kernel polynomial brackets give quantitative compatible trace CDF and relative small-ball law",
+      "source": "native-harmonic-relative-cdf-trace-law.md",
+      "dependencies": [
+        "stable-harmonic-laguerre-gram-small-ball",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788"
+      ],
+      "boundary": "Same actual weak-strength compatible trace squared modulus; r→∞, X/log N→∞, gauge corridor. Relative expectation for every nonnegative polynomial degree≤r by Laguerre Hardy and half-line square factorization. Positive Fejer-cube convolution plus shifted square correction, global polynomial tail dominates outside interval. CDF error ≤C(e^-t sqrt(t/r)+1/r) to b~r and exp tail after, global Kolmogorov O(r^-1/2), relative small-ball for rt→∞ with t≤1; relative upper tail through log r−ω. Separate W1 squared-radius and radius rates O(r^-1/2), radial only. Gauss–Radau moment-only 1/r endpoint obstruction exact, not actual native atom. X=log²N gives γ<1/6. No fixed physical pin or local spectral BGS.",
+      "audits": [
+        "audit-native-harmonic-relative-cdf-neumann.md",
+        "audit-native-harmonic-relative-cdf-trace-law-deck.md",
+        "audit-native-harmonic-relative-cdf-trace-law-arithmetic.md",
+        "audit-laguerre-gauss-radau-sharpness-gibbs.md"
+      ],
+      "verifiers": [
+        "native-harmonic-relative-cdf-replay.py",
+        "audit-native-harmonic-relative-cdf-replay.py",
+        "laguerre-gauss-radau-sharpness-replay.py"
+      ],
+      "lean": [
+        "HarmonicRelativeCDFFinite.lean"
+      ],
+      "companions": [
+        {
+          "file": "native-harmonic-relative-cdf-wasserstein-companion.md",
+          "scope": "W1 squared-trace and trace-modulus O(r^-1/2) via threshold-dependent CDF and factorial tails; radial only. Additional independent receipt pending."
+        },
+        {
+          "file": "laguerre-gauss-radau-moment-sharpness.md",
+          "scope": "Exact Gauss–Radau quadrature gives sharp endpoint 1/(k+1) atom among exact degree-2k moment matches; uniform moment-only error cannot be o(1/r), including approximate no-atom/smoothed support. Not native atom. Additional independent receipt pending."
+        }
+      ]
+    }
+  ],
+  "sha256": {
+    "HarmonicLaguerreFinite.lean": "b11130a55a99b923f5faf979b8701dd33b9ac4309acbfc6183767ebdef2a67a9",
+    "HarmonicRelativeCDFFinite.lean": "93c504e12569864a53a8e24e34c694fa02332540e3491cec79bfae6d0b158e19",
+    "audit-laguerre-gauss-radau-sharpness-gibbs.md": "9da8964124753b3889400e47a47955125725268ae77029ac0d04ae58b7dd5046",
+    "audit-laguerre-weyl-dense-replay.py": "e54aa5599c3301376e292ddab875b6529920940d062f8706fee64cafab99e518",
+    "audit-laguerre-weyl-dense.md": "3e533b5938f10985229fc8418dfaa8f2354c86db08e2e83584b060a076ce77de",
+    "audit-native-harmonic-laguerre-gram-arithmetic.md": "bad7093381976632de3ddd1e9360649b633d8a81abf7bdafc28cc3537b82c0c7",
+    "audit-native-harmonic-laguerre-gram-neumann.md": "9efdfbe2b34564257a382356c658e392742eca2bf9412bc62f8198ecdf61e62f",
+    "audit-native-harmonic-laguerre-gram-small-ball-deck.md": "aa03ff358ff735c18009d528b2028ef1a4ef850109a4265f089f3128949a088d",
+    "audit-native-harmonic-laguerre-replay.py": "24a356619c6df89c0c3030e955b89c726dc824e4f3fe99f1b8f01e2b925e33e0",
+    "audit-native-harmonic-relative-cdf-neumann.md": "af34a7c69833abe7d36ba2465b610d37faef5618417f2f9a3f423a589470868f",
+    "audit-native-harmonic-relative-cdf-replay.py": "8d76100d6d6a0c416a78da883795a2e74e0634fe51c9fc9ca74c0c75c275948b",
+    "audit-native-harmonic-relative-cdf-trace-law-arithmetic.md": "4d1ab816b1f7cea02225b228cc78f8b9364e4ef0e389606628b997e282e4926f",
+    "audit-native-harmonic-relative-cdf-trace-law-deck.md": "30e000fc6a0045fd1c4af2cf70f303ff1ee284405301fefeb348ea1d4066f27d",
+    "laguerre-gauss-radau-moment-sharpness.md": "2ecef63212d5dea00dffaaeb1d4494a18591eefca8001f6d90b1e1d5b98276b7",
+    "laguerre-gauss-radau-sharpness-replay.py": "31df3039009cf251a753678f49d7b70d90eccda0496f62de091288cb4ff1592c",
+    "native-harmonic-laguerre-gram-small-ball.md": "3959ac25ce5ed6810a2089b88b4a10e643493ca231e1f4904815aee56e26e01f",
+    "native-harmonic-laguerre-replay.py": "d060fc5c94c550e092ebe0b04f7c57140e6389fad23586524f2f9316d4e41062",
+    "native-harmonic-relative-cdf-replay.py": "cf2fb9c4d18c49c750e7157baf0bf2f5c0d605b5f634828a83cb9d576d288a39",
+    "native-harmonic-relative-cdf-trace-law.md": "9513c1bb53ec4a87cb31c1376430662c3cd25fe40842824c253e4dc40653e3aa",
+    "native-harmonic-relative-cdf-wasserstein-companion.md": "ca501cd7a2b397c0e68a53a41943fe7f7860aea95d1582a99c3be042fdd7bca2"
+  }
+}

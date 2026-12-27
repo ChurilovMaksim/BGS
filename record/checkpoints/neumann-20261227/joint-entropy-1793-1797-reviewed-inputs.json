@@ -1,0 +1,206 @@
+{
+  "freeze_approved": false,
+  "note": "Exact reviewed source fragment for integration after previous frozen head; root/exterior still decide branch and exact CI. All analytic sources independently PASS, finite Lean constituent identities only. New Schensted identity/cache additions required; existing EXT-POPESCU leaf direct uses 1793/1794 and transitive closure update. The 1794 arithmetic audit covers 092396fe original plus sole generic-slice correction reviewed exactly by deck audit at final hash 7ee72840.",
+  "claims": [
+    {
+      "id": "1793",
+      "proof": "native-joint-all-p-galois-phase-independence.md",
+      "title": "Simultaneous native p-half and all cyclotomic projective relative phase laws by distinct secular splitting fields",
+      "dependencies": [
+        "826",
+        "1005",
+        "1743",
+        "1745"
+      ],
+      "boundary": "N=41^n, actual literal p-half/Galois alternatives J=2φ(N), exact combined frequency torus. Compositum field lemma with S_N/A_N and degree≤2 intersection; equal-field comparison of genuine adjacent wall discriminants and rank correspondence, cyclotomic residue injection and first nonzero extremal-minor momentum sign correction give pairwise distinct S_N factors. Every distinguished factor independent of all others jointly, exact product projective Haar Cesàro at fixed N. No q-half mutual independence or uniform late onset, no fixed Heisenberg/pinned law.",
+      "evidence": [
+        "audit-native-joint-p-galois-neumann.md",
+        "audit-native-joint-all-p-q-field-distinction-arithmetic.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-joint-all-alternative-replay.py",
+          "dest": "verify_neumann_native_joint_alternatives.py"
+        },
+        {
+          "file": "audit-native-joint-all-alternative-replay.py",
+          "dest": "verify_neumann_native_joint_alternatives_independent.py"
+        }
+      ],
+      "lean": [
+        "NativeJointPFieldFinite"
+      ],
+      "companions": [],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ]
+    },
+    {
+      "id": "1794",
+      "proof": "native-joint-all-qhalf-field-distinction.md",
+      "title": "Actual q-half Jacobi residue tower gives alternate-only secular branch and full original-relative joint phase independence",
+      "dependencies": [
+        "826",
+        "1005",
+        "1743",
+        "1745",
+        "1793"
+      ],
+      "boundary": "Actual position half-character and combined Galois/momentum signs at every N=41^n. True open Jacobi, simple F41 base residues, derivative −2η mod η², Tate gluing with all native normalized gaps below e, selected degree4/5 pair has no rationally parallel native difference and no third rational-collinear alternative; real toric scale simple alternative-only local pair branch, verified extremal 5-adic minors. Original S_N field distinct from every q-half splitting field (degree≤N!), implying original projective torus independent of complete all 4φ(N)−1 alternatives' joint late closure. Does not assert all q-half factors are mutually independent, full q-half S_N, uniform finite-clock onset, or actual pin law.",
+      "evidence": [
+        "audit-native-joint-all-p-q-field-distinction-arithmetic.md",
+        "audit-native-joint-all-qhalf-field-distinction-deck.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-joint-all-alternative-replay.py",
+          "dest": "verify_neumann_native_joint_alternatives.py"
+        },
+        {
+          "file": "audit-native-joint-all-alternative-replay.py",
+          "dest": "verify_neumann_native_joint_alternatives_independent.py"
+        }
+      ],
+      "lean": [
+        "NativeQHalfResidueFinite"
+      ],
+      "companions": [],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ]
+    },
+    {
+      "id": "1795",
+      "proof": "native-joint-late-alternative-extremes.md",
+      "title": "Ordered late native alternative extremes, canonical ensemble concentration and nonlinear original-intensity estimator obstruction",
+      "dependencies": [
+        "1793",
+        "1794",
+        "1740"
+      ],
+      "boundary": "First fixed-N common integer Cesàro clock, then N→∞, literal s=Nτ. J=2φ(N) actual p-half/Galois projective factors iid intensity X=|Σ independent circular phases|²/N under joint late law. Uniform tilted two-dimensional Fourier local CLT gives moderate tails at log J+fixed t, Gumbel/Poisson extremes and ensemble mean CLT; positive canonical-offset energy concentrates by moments ≤r! and independent factors (not independent clocks). Full original-vs-all-alternative late closure gives exact L² optimal nonlinear estimator risk 1−1/N and best fixed-ε success limit 1−e^-2ε; continuous estimators actual Cesàro, arbitrary measurable estimators Haar-product law only. No uniform late onset, late canonical variance claim, Heisenberg or M=0.",
+      "evidence": [
+        "audit-native-joint-late-extremes-estimator-arithmetic.md"
+      ],
+      "verifiers": [
+        {
+          "file": "audit-native-joint-late-extremes-replay.py",
+          "dest": "verify_neumann_native_joint_late_extremes.py"
+        }
+      ],
+      "lean": [
+        "NativeJointLateMomentFinite"
+      ],
+      "companions": [
+        {
+          "file": "native-joint-late-nonlinear-readout-obstruction.md",
+          "dest": "native-joint-late-nonlinear-readout-obstruction.md",
+          "scope": "Exact L² product-Haar original intensity estimator and best ε-success obstruction; genuine Cesàro for continuous functions only, no original clock input or M=0."
+        }
+      ],
+      "external_dependencies": []
+    },
+    {
+      "id": "1796",
+      "proof": "native-conditioned-moment-entropy-pin-envelope.md",
+      "title": "Sharp entropy-scale conditional scalar Haar moment pin envelope and all-orders positive-moment sensitivity barrier",
+      "dependencies": [
+        "522",
+        "1613",
+        "1760"
+      ],
+      "boundary": "Actual genuine affine compatible grid Δ_m=λ^m+λ^-m−2, unnormalized trace-square intensity, m/N→c. Haar rank a_{N,r}≤r!, relative a/r!→1 uniformly r≤CN by primary Schensted LDS count. Conditional scalar Haar upper at r≈Hm with log error o(N) gives pin upper HcN; under uniform canonical band gives at most 4H, not target 8/3. Sharp exact envelope inf_r(Δ a_r)^(1/r)/N→Hc and sup_r (bN)^r/a_r=e^(bN+o(N)); abstract tables/contamination show the entire approximate relative hierarchy cannot detect below entropy threshold. No actual fixed physical Haar estimates, no native realization counterexample; distinguish scalar hierarchy from complete superoperator topology.",
+      "evidence": [
+        "audit-native-conditioned-moment-entropy-neumann.md",
+        "audit-native-conditioned-moment-entropy-pin-envelope-deck.md",
+        "schensted-linear-haar-moment-source-attribution.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-conditioned-moment-entropy-replay.py",
+          "dest": "verify_neumann_conditioned_moment_entropy.py"
+        }
+      ],
+      "lean": [
+        "ConditionedMomentEntropyFinite"
+      ],
+      "companions": [],
+      "external_dependencies": [
+        "EXT-SCHENSTED-1961-LDS"
+      ]
+    },
+    {
+      "id": "1797",
+      "proof": "native-complete-channel-absolute-pin-information-barrier.md",
+      "title": "Exact complete-channel trace-norm no-pin-gain for uniform and positively marked native compatible averages",
+      "dependencies": [
+        "522",
+        "1613",
+        "1760",
+        "1796"
+      ],
+      "boundary": "Actual complete balanced channels all degrees r and any clock/coupling, true invariant rank a_{N,r}; ordinary trace norm ≥HS²≥N^{2r}/Δ−a. Any correct absolute norm-to-scalar plus uniform atom positivity bound no better than N². Relative error exp(o(N)) at m/N→c forces limsup r logN/N≤Hc by normalized intensity moment monotonicity; isometric lower-degree reduction for absolute errors only. Positive marked companion any p*>0 forces resulting numerical pin bound ≥N a^(1/(2r)), impossible O(N) at any growing r; minimizes Σp²/p* exactly 2/(√Δ+1). Actual same-deck cyclic innovation enumeration for sparse exceptional calendars ℓ=o(m) gives subexponential cluster size, fixed-physical β derivative sufficient test admits only reference. Does not exclude scalar signed cancellation, signed arbitrary marks, genuine matrix locking by interference, or fixed-degree marked improvement.",
+      "evidence": [
+        "audit-native-complete-channel-absolute-pin-neumann.md",
+        "audit-native-complete-channel-absolute-pin-deck.md",
+        "audit-native-weighted-complete-pin-method-deck.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-complete-channel-absolute-pin-replay.py",
+          "dest": "verify_neumann_complete_channel_absolute_pin.py"
+        },
+        {
+          "file": "native-weighted-complete-pin-replay.py",
+          "dest": "verify_neumann_weighted_complete_pin.py"
+        }
+      ],
+      "lean": [
+        "ConditionedCompletePinFinite"
+      ],
+      "companions": [
+        {
+          "file": "native-weighted-complete-pin-method-obstruction.md",
+          "dest": "native-weighted-complete-pin-method-obstruction.md",
+          "scope": "All nonnegative marks growing-degree no-gain; geometric collision-to-pin optimization and actual same-deck sparse-calendar cyclic innovation entropy obstruction. Not arbitrary signed marks or lower bound on actual matrix distance."
+        }
+      ],
+      "external_dependencies": []
+    }
+  ],
+  "external_registry_snippets": "schensted-entropy-external-registry-snippets.json",
+  "literature_evidence": [
+    "schensted-linear-haar-moment-source-attribution.md"
+  ],
+  "sha256": {
+    "ConditionedCompletePinFinite.lean": "5cf53172b4d3fa46cd692a073f86bf1eb1315b7e067fa690c6bb762a65d9bd6e",
+    "ConditionedMomentEntropyFinite.lean": "616d23140df973c418e5a116d84ccc141f05ffe31077855f39a569b917a6d1cd",
+    "NativeJointLateMomentFinite.lean": "3e6a420ed18f37d3c96879430b590cbb8fb6c8d9c4ec49e709b938f8330dd381",
+    "NativeJointPFieldFinite.lean": "926320e350ea9ee4ddd899aef888c5999854fedceae93a64567814f64533b873",
+    "NativeQHalfResidueFinite.lean": "996b8de5973a55a73c06d3839293b63618b8ba1b3c27bf5968693502a6d2405f",
+    "audit-native-complete-channel-absolute-pin-deck.md": "56215c42c726e0663e2ac719293fbc65b2f2008bbe48cda7b3bab16968524c75",
+    "audit-native-complete-channel-absolute-pin-neumann.md": "e0854f4ec3434dbd7ac3b55af31915bbd898cc48d81a944cd62f458079359675",
+    "audit-native-conditioned-moment-entropy-neumann.md": "7043c0a6237f694e50040b3af91a7ca7dd6509293ecf9f43baa9378fbcf159e0",
+    "audit-native-conditioned-moment-entropy-pin-envelope-deck.md": "eb4c667f31af7d9a0312ba2092e68a24966fd07371492018b2ebd206a0c83daf",
+    "audit-native-joint-all-alternative-replay.py": "97fb1d78662ed4854655db76e7daf1716f966197f66b9ffaa4c00fdb0beab68f",
+    "audit-native-joint-all-p-q-field-distinction-arithmetic.md": "9beb5149dea52b2273b2e1bdabe502cf4b49965cfe8991c8b4f98a19986bc8da",
+    "audit-native-joint-all-qhalf-field-distinction-deck.md": "8c76e6d279014ce5ae27a72f19a3b0bec5a18dd2324d733b3f3e47d909cad023",
+    "audit-native-joint-late-extremes-estimator-arithmetic.md": "37695244bc7bd029e16afe33835f56ca595742c568aa21bf505367ba910c7a30",
+    "audit-native-joint-late-extremes-replay.py": "74c4be8c02540992bd3112d298889c3690f5879db7559828de9f666f875b7d67",
+    "audit-native-joint-p-galois-neumann.md": "50bd3f3a5b1f993291e87c9005738ac5e000d960009c2132dad01a9160bcc430",
+    "audit-native-weighted-complete-pin-method-deck.md": "d247f9d63ee542d3994b138ae4111ffaf3dcdc30b659a02401f3eff561e21547",
+    "native-complete-channel-absolute-pin-information-barrier.md": "a7b4729fc2013ca95b3018490ca196cc3a7fa417cb1996c3572227ac3b005a1c",
+    "native-complete-channel-absolute-pin-replay.py": "c3c0e1e2a439fab61b31f6a6d726a2f354b87b3ed72f97042165aac824693828",
+    "native-conditioned-moment-entropy-pin-envelope.md": "9656906dd33dbe490467a92eed37167d801ee12102545576736962adfd0686c6",
+    "native-conditioned-moment-entropy-replay.py": "6b3e14fe3ea88b0fa95c28b54343ab2123b2bf6ef93d69c256bdc8c7cf510026",
+    "native-joint-all-alternative-replay.py": "9d1426fa94f439d365657a78acc5b6d0ef2fe3aaf862a207a23ee7cc464f743e",
+    "native-joint-all-p-galois-phase-independence.md": "45931f2f0ec2da78dce1e34dc123007bccfdb70cd3867c3aba46639868130666",
+    "native-joint-all-qhalf-field-distinction.md": "7ee72840e5e0d251b042b9ff0b316edd9455dc4119dd4946081467a9bfaaa3ee",
+    "native-joint-late-alternative-extremes.md": "20cfe6602f61276574b5f400bdc263c8032dd6a9cfe108765bef621e7e588458",
+    "native-joint-late-nonlinear-readout-obstruction.md": "da8606e88e1f4290d03ea9ece193ba8330a5a857f9e7f646de48795b88876b29",
+    "native-weighted-complete-pin-method-obstruction.md": "e6bb00480a2cf3ee7aaef1b6b114126707f406d5bf11094c0797474c33ca4fbe",
+    "native-weighted-complete-pin-replay.py": "2128e239bcd67a6a30021ab4fb3305a5dad724ea21166af522d9ee7afcf0f194",
+    "schensted-entropy-external-registry-snippets.json": "781fce63e03203b215cbe6905f7b5ebb0e5329a30f7551773dfe9898df3affdb",
+    "schensted-linear-haar-moment-source-attribution.md": "c18916349bad739964c87726b87da330c7a6a2d6452079035ef29f51b4a28b24"
+  }
+}

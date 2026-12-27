@@ -1,0 +1,111 @@
+{
+  "base_commit": "8225ba9ffd8fbde181e066c29ede45aa940192b8",
+  "base_tree": "e9ef2cbb7753c296bab25365c4ae7158ec9883f6",
+  "freeze_approved": true,
+  "scope": "Exact reviewed 1790–1791 principal sources, finite controls, scoped Lean and reviewed companions; integration authorized by parent assignment, no remote merge/CI authorization implied. No new external identities or direct application; prior registered harmonic/gauge reused.",
+  "claims": [
+    {
+      "id": "1790",
+      "proof": "native-harmonic-laguerre-gram-small-ball.md",
+      "title": "Stable harmonic Laguerre characters, relative polynomial-square Gram, and scale-sensitive compatible trace small-ball",
+      "dependencies": [
+        "1750",
+        "1783",
+        "1787",
+        "1788"
+      ],
+      "external_dependencies": [],
+      "boundary": "Actual weak triangular compatible deck matrix law, N=41^n, exact cumulative-gauge raw corridor, r=o(N^1/6), X/log N→∞ and r→∞ for limits. Stable disjoint Bell graph exact character multiplicities; χ_Hd/d!=(-1)^d L_d(|Tr V|²), degree-sensitive actual harmonic rate |E L_d|≤Cq_N^d/d!, q_N=N²e^-c_aX. Uniform relative ordinary Laguerre polynomial-square Gram to degree r/2 and separate weighted absolute error. P(Z≤x)≤C(x+1/r) all x; c x≤P≤C x for 48/r≤x≤1. X=log²N gives every raw degree exponent γ<1/6. Companion exact finite Gauss–Radau endpoint moment-only floor 1/(k+1), no native atom claim. No ratio at x~1/r, fixed physical pin, local spectral law or complete analytic Lean claim.",
+      "evidence": [
+        "audit-native-harmonic-laguerre-gram-neumann.md",
+        "audit-native-harmonic-laguerre-gram-small-ball-deck.md",
+        "audit-native-harmonic-laguerre-gram-arithmetic.md",
+        "audit-laguerre-gauss-radau-sharpness-gibbs.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-harmonic-laguerre-replay.py",
+          "dest": "verify_neumann_native_harmonic_laguerre.py"
+        },
+        {
+          "file": "audit-native-harmonic-laguerre-replay.py",
+          "dest": "verify_neumann_native_harmonic_laguerre_independent.py"
+        },
+        {
+          "file": "laguerre-gauss-radau-sharpness-replay.py",
+          "dest": "verify_neumann_laguerre_gauss_radau_sharpness.py"
+        }
+      ],
+      "lean": [
+        "HarmonicLaguerreFinite"
+      ],
+      "companions": [
+        {
+          "file": "laguerre-gauss-radau-moment-sharpness.md",
+          "dest": "laguerre-gauss-radau-moment-sharpness.md",
+          "scope": "Classical endpoint Gauss–Radau quadrature with direct proof: sharp 1/(k+1) atom among exact degree-2k Exp moment matches, all nodes ≤k(k+1), uniqueness and first missing order. Uniform moment-only approximation cannot improve o(1/r), including approximate no-atom/smoothed support. Artificial finite positive measure only; no actual native atom or native sharp rate."
+        }
+      ]
+    },
+    {
+      "id": "1791",
+      "proof": "native-harmonic-relative-cdf-trace-law.md",
+      "title": "Positive kernel polynomial brackets give quantitative compatible trace CDF and relative small-ball law",
+      "dependencies": [
+        "1787",
+        "1788",
+        "1790"
+      ],
+      "external_dependencies": [],
+      "boundary": "Actual weak triangular compatible trace squared modulus; r→∞, X/log N→∞, gauge corridor. Relative expectation every nonnegative polynomial degree≤r by Laguerre Hardy and half-line square factorization. Positive Fejer-cube convolution plus shifted square correction, global polynomial tail dominates outside interval. CDF error ≤C(e^-t sqrt(t/r)+1/r) up to b~r and exponential error after, global Kolmogorov O(r^-1/2), relative small-ball for rt→∞ with t≤1; relative upper tail through log r−ω with ω→∞. Companion W1 squared-radius and radius rates O(r^-1/2), radial only. X=log²N gives γ<1/6. No ratio at t~1/r, trace argument law, fixed physical pin or local spectral BGS.",
+      "evidence": [
+        "audit-native-harmonic-relative-cdf-neumann.md",
+        "audit-native-harmonic-relative-cdf-trace-law-deck.md",
+        "audit-native-harmonic-relative-cdf-trace-law-arithmetic.md",
+        "audit-native-harmonic-relative-cdf-wasserstein-deck.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-harmonic-relative-cdf-replay.py",
+          "dest": "verify_neumann_native_harmonic_relative_cdf.py"
+        },
+        {
+          "file": "audit-native-harmonic-relative-cdf-replay.py",
+          "dest": "verify_neumann_native_harmonic_relative_cdf_independent.py"
+        }
+      ],
+      "lean": [
+        "HarmonicRelativeCDFFinite"
+      ],
+      "companions": [
+        {
+          "file": "native-harmonic-relative-cdf-wasserstein-companion.md",
+          "dest": "native-harmonic-relative-cdf-wasserstein-companion.md",
+          "scope": "CDF threshold-weighted integral and factorial-moment tails give ordinary Wasserstein-1 O(r^-1/2) for actual compatible squared trace vs Exp and modulus vs sqrt Exp; radial only. No fixed physical pin or complex argument law."
+        }
+      ]
+    }
+  ],
+  "archival_evidence": {},
+  "sha256": {
+    "HarmonicLaguerreFinite.lean": "b11130a55a99b923f5faf979b8701dd33b9ac4309acbfc6183767ebdef2a67a9",
+    "HarmonicRelativeCDFFinite.lean": "93c504e12569864a53a8e24e34c694fa02332540e3491cec79bfae6d0b158e19",
+    "audit-laguerre-gauss-radau-sharpness-gibbs.md": "9da8964124753b3889400e47a47955125725268ae77029ac0d04ae58b7dd5046",
+    "audit-native-harmonic-laguerre-gram-arithmetic.md": "bad7093381976632de3ddd1e9360649b633d8a81abf7bdafc28cc3537b82c0c7",
+    "audit-native-harmonic-laguerre-gram-neumann.md": "9efdfbe2b34564257a382356c658e392742eca2bf9412bc62f8198ecdf61e62f",
+    "audit-native-harmonic-laguerre-gram-small-ball-deck.md": "aa03ff358ff735c18009d528b2028ef1a4ef850109a4265f089f3128949a088d",
+    "audit-native-harmonic-laguerre-replay.py": "24a356619c6df89c0c3030e955b89c726dc824e4f3fe99f1b8f01e2b925e33e0",
+    "audit-native-harmonic-relative-cdf-neumann.md": "af34a7c69833abe7d36ba2465b610d37faef5618417f2f9a3f423a589470868f",
+    "audit-native-harmonic-relative-cdf-replay.py": "8d76100d6d6a0c416a78da883795a2e74e0634fe51c9fc9ca74c0c75c275948b",
+    "audit-native-harmonic-relative-cdf-trace-law-arithmetic.md": "4d1ab816b1f7cea02225b228cc78f8b9364e4ef0e389606628b997e282e4926f",
+    "audit-native-harmonic-relative-cdf-trace-law-deck.md": "30e000fc6a0045fd1c4af2cf70f303ff1ee284405301fefeb348ea1d4066f27d",
+    "audit-native-harmonic-relative-cdf-wasserstein-deck.md": "092695c0e6cab3dae0ca6e4df0bd244fc592b4b5af93780ab3d317b2354c9ed1",
+    "laguerre-gauss-radau-moment-sharpness.md": "2ecef63212d5dea00dffaaeb1d4494a18591eefca8001f6d90b1e1d5b98276b7",
+    "laguerre-gauss-radau-sharpness-replay.py": "31df3039009cf251a753678f49d7b70d90eccda0496f62de091288cb4ff1592c",
+    "native-harmonic-laguerre-gram-small-ball.md": "3959ac25ce5ed6810a2089b88b4a10e643493ca231e1f4904815aee56e26e01f",
+    "native-harmonic-laguerre-replay.py": "d060fc5c94c550e092ebe0b04f7c57140e6389fad23586524f2f9316d4e41062",
+    "native-harmonic-relative-cdf-replay.py": "cf2fb9c4d18c49c750e7157baf0bf2f5c0d605b5f634828a83cb9d576d288a39",
+    "native-harmonic-relative-cdf-trace-law.md": "9513c1bb53ec4a87cb31c1376430662c3cd25fe40842824c253e4dc40653e3aa",
+    "native-harmonic-relative-cdf-wasserstein-companion.md": "ca501cd7a2b397c0e68a53a41943fe7f7860aea95d1582a99c3be042fdd7bca2"
+  }
+}
