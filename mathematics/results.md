@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December eighteenth wave: strict 41-adic unique-center static signed seam; arbitrary projective spectator stable actual affine mixing, uniform exact gauge cocycle phase, sharp cubic RMS transfer, explicit logarithmic phase stability. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December seventeenth wave: actual closed translated literal kick bridge and mixed actual-bare gap, complete displacement affinity floor, weighted Gram Abel and rare-cluster comparator, arbitrary weighted soft deletion, exact proper-period cyclic fold, arithmetic bare stability at enlarged vanishing coupling. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1194,7 +1197,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1888 registered claims: 1817 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1894 registered claims: 1823 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1361,7 +1364,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1778 claims)
+### TRACE family (1784 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3143,5 +3146,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1971` | **PROVED** | Actual arbitrary weighted soft marker nuclear bound and low-defect canonical deletion |
 | `BGS-TRACE-1972` | **PROVED** | Actual proper-period W6 displacement subgroup exact cyclic difference fold |
 | `BGS-TRACE-1973` | **PROVED** | Actual 41-adic bare super-Planck canonical stability at polynomially enlarged vanishing coupling |
+| `BGS-TRACE-1974` | **PROVED** | Exact 41-adic proper-period unique-center static signed Sym/Alt difference seam |
+| `BGS-TRACE-1975` | **PROVED** | Stable actual affine collective gap and joint decoupling with arbitrary projective bare spectators |
+| `BGS-TRACE-1976` | **PROVED** | Actual exact gauge cocycle phase uniformity and complex Gaussian conditional on any phase subset |
+| `BGS-TRACE-1977` | **PROVED** | Sharp cubic microscopic crowding moment criterion for canonical stability under RMS eigenphase transport |
+| `BGS-TRACE-1978` | **PROVED** | Explicit logarithmic generator-phase weak transfer from native energy diagonal arc escape |
+| `BGS-TRACE-1979` | **PROVED** | Actual polynomial-index arithmetic subgroup affine monitor design in prescribed digit cosets |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

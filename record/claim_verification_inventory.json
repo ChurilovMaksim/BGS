@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "56d03a0a181b050f4ccd94cdfc0509275c91432a",
+  "source_blob_sha": "9a8ac0ff912e4f0ec8279d6eae13ae5b979bf08b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -73399,6 +73399,228 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeBareSuperPlanckCanonicalFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1974",
+      "title": "Exact 41-adic proper-period unique-center static signed Sym/Alt difference seam",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Exact 41-adic polynomial center kernel valuations and unique-center cases, genuinely static broad difference monitor trace with cyclic seam; for k=2 exact Sym/Alt trace difference with scalar subtraction. Actual retained primitive distinct-geometric proper-period displacement score agrees up to exponential error using exact W17 repeated subgroup block (not arbitrary signed deletion). Broad long-time signed trace estimate remains open.",
+      "evidence": [
+        "evidence/research/hilbert_eighteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/general/prime_power_unique_center_signed_seam_lean_replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/general/prime_power_unique_center_signed_seam_replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/holonomy/audit_native_prime_power_unique_center_and_signed_static_difference_seam.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_prime_power_unique_center_and_signed_static_difference_seam.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePrimePowerUniqueCenterSignedSeamFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1975",
+      "title": "Stable actual affine collective gap and joint decoupling with arbitrary projective bare spectators",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual all-fixed-order affine complementary log gap stable under arbitrary dimension and degree of projective spectator with order-N observed subgroup and scalar mixed commutator; exact shifted spectral block lifts and operator-valued low-mode Duhamel, actual marginal logarithmic drift. Exact conditional calendar decoupling of projected actual Haar law from arbitrary spectator expectation. Separate fixed-degree corollary suppresses either individual nonzero actual or bare central charge. No transfer to fixed unmarked pin.",
+      "evidence": [
+        "evidence/research/hilbert_eighteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/handoff/stable-spectator-replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/handoff/stable-spectator-lean-replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/root/independent_spectator_cocycle_subgroup_cubic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_stable_actual_affine_gap_arbitrary_bare_spectator.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StableActualAffineBareSpectatorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1976",
+      "title": "Actual exact gauge cocycle phase uniformity and complex Gaussian conditional on any phase subset",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Exact closed translated literal kick gauge path quadratic cocycle Gamma on free arithmetic coordinates with sparse anchors, composite odd modulus local quadratic Gauss Cauchy yields exponentially uniform Nth-root phase. Uniform arbitrary-degree bare spectator unit matrix coefficients give joint actual Gaussian independent of Gamma, conditioned on any phase subset or single exact phase. Genuine translated-kick ensemble, not deterministic zero gauge path.",
+      "evidence": [
+        "evidence/research/hilbert_eighteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/handoff/uniform-gauge-phase-replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/handoff/uniform-gauge-phase-lean-replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/root/independent_spectator_cocycle_subgroup_cubic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_uniform_gauge_cocycle_phase_and_exact_phase_conditioned_gaussian.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/UniformGaugeCocyclePhaseConditioningFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1977",
+      "title": "Sharp cubic microscopic crowding moment criterion for canonical stability under RMS eigenphase transport",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "General matched unitary spectra canonical squared trace stability for unfolded RMS e→0 under source cubic unit-bin occupancy moment O(N), no max displacement or destination crowding; explicit p<3 sharpness counterexamples. Actual native 41-adic bare corridor sharpened to |t|=o(N^-5/3) using arithmetic RMS bound and exact bare moments. Fixed literal τ not covered unless additional crowding and RMS hypotheses proved.",
+      "evidence": [
+        "evidence/research/hilbert_eighteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/spectral/native_rms_canonical_transfer_lean_replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/spectral/native_rms_canonical_transfer_replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/root/independent_spectator_cocycle_subgroup_cubic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_rms_canonical_transfer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRmsCanonicalTransferFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1978",
+      "title": "Explicit logarithmic generator-phase weak transfer from native energy diagonal arc escape",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual literal generator-phase family quantitative old arc projection trace O(N/log N), direct duality on moving full commutant gives RMS transfer covariance bound and independent bounded phase b=o(sqrt logN) at perturbation b/N. Deterministic high-dimensional phase subspace quantitative rank/amplitude. Conditional weak common-origin law and DLR residual stability only; no DLR derivation or actual positive weighted cap.",
+      "evidence": [
+        "evidence/research/hilbert_eighteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/holonomy/log_phase_transfer_replay.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/holonomy/log_phase_transfer_lean_replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/general/independent_quantitative_logarithmic_generator_phase_transfer_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_quantitative_generator_phase_weak_transfer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeQuantitativeGeneratorPhaseWeakTransferFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1979",
+      "title": "Actual polynomial-index arithmetic subgroup affine monitor design in prescribed digit cosets",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual arithmetic mark subgroup h|N with h≤N^β, β<1/2, growing modulus K=N/h, arbitrary per-date low digit cosets and affine-conditioned high digits. High-carrier quantum commutator phase cancellation gives limiting multiset support, quantitative low Weyl grid estimates and actual logarithmic distance drift yield balanced uniform log² and unbalanced strict affine triple gaps. Genuine polynomial-index separated arithmetic coarse masks, not contiguous aperture or unrestricted pin.",
+      "evidence": [
+        "evidence/research/hilbert_eighteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/carry/subgroup-replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/carry/subgroup-lean-replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/root/independent_spectator_cocycle_subgroup_cubic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_polynomial_subgroup_affine_monitor.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ArithmeticSubgroupAffineMonitorFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 4,
