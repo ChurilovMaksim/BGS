@@ -1,0 +1,31 @@
+$ lean --version
+exit = 0
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+$ lean HardMonitorUnitEdgeFinite.lean
+exit = 0
+'HardMonitorUnitEdgeFinite.observationEnergy' depends on axioms: [propext, Quot.sound]
+'HardMonitorUnitEdgeFinite.sumByParts' depends on axioms: [propext, Quot.sound]
+'HardMonitorUnitEdgeFinite.mixedBoundary' depends on axioms: [propext, Quot.sound]
+
+$ python3 check_hard_monitor_unit_edge.py
+exit = 0
+{"arithmetic": "exact integer/Fraction", "certified_rational_sturm_edge_brackets": 64, "defect_energy_identities": 792, "defect_shifted_observations": 1584, "dirichlet_vs_neumann_negative_control": true, "native_tower_simulated": false, "status": "pass", "two_clock_rounding_guards": 89}
+
+$ python3 -O check_hard_monitor_unit_edge.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_unit_edge.py", line 8, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ python3 -OO check_hard_monitor_unit_edge.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_unit_edge.py", line 8, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+dac731832ba25d9bf91f1970a99bf812124a2d44f5cb64a42e3d79b64b7f8c7b  HardMonitorUnitEdgeFinite.lean
+
+41e3ab445853b54ff40e2c6e28d903cd771e30dbafe5c0f4bc1fe20a21393f2f  check_hard_monitor_unit_edge.py

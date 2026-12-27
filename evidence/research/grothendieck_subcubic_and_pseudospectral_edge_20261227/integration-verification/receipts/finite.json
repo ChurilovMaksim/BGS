@@ -1,0 +1,160 @@
+{
+  "checked_commit": "246322799136a3e9f3769fc2b8172f541c7c8266",
+  "checked_tree": "a256c67e322107e31ca93e7e78af6c4c856bd9cf",
+  "base_for_overlay": "26e89a97c2482837e2fefb3446d35798a01dda03",
+  "scope": "published exact finite/numerical diagnostic scripts, not analytic theorem or full repo CI",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "scripts": [
+    {
+      "path": "computations/verification/verify_grothendieck_hard_monitor_interior_polynomial.py",
+      "source_sha256": "cbc85fa3119dd36be1620f7cdccc2adbcccccc28e42d254e0a399fe092569b2f",
+      "canonical_sha256": "b4621676a31c72fefc56b07f8bdfcd11ffdad41b36497de2f16b86ccabc24716",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "fa3bbe419afe6845bf283b2ed2fce797e12d0732d1ad9af56ab025fac5694405",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "4d147012592f0feeeb8110c995cd8760fdd769cb6ed6a5d7137729ab435d6462",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "4d147012592f0feeeb8110c995cd8760fdd769cb6ed6a5d7137729ab435d6462",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_grothendieck_hard_monitor_unit_edge.py",
+      "source_sha256": "41e3ab445853b54ff40e2c6e28d903cd771e30dbafe5c0f4bc1fe20a21393f2f",
+      "canonical_sha256": "a5348218b6c5d8e941139cc177d63a4ae6b2823565633aceea482a46d2d9ddbe",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "3851b50c2611db8286d0cc829d13c54807984e0d90546bd3dbb0395fe81ae265",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "232917757ece085fd6ad34c108c076df90478479b27f9cabb99a821ab6932a89",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "232917757ece085fd6ad34c108c076df90478479b27f9cabb99a821ab6932a89",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_grothendieck_independent_shifted_pseudospectral_controls.py",
+      "source_sha256": "e5844ec89ad6f37befb84632d65eb59b68d8637f3b37153be58c33a872d26afb",
+      "canonical_sha256": "e9ad7da480b90d024914a735601ef39d5182fbd3a694c9ab4c17287052a183d0",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "fbb1ee0ac31dd5910a3663ad55132c5ed69c3c2ab6c4c6724fdd06755efe39f1",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "9a3a3dca70212e152a56417dac4db816ad0d903742eefc36675001a29af6fafc",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "9a3a3dca70212e152a56417dac4db816ad0d903742eefc36675001a29af6fafc",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_grothendieck_parry_word_tapered.py",
+      "source_sha256": "737f73fd20b8f616df51225a2be66e13be6ee6d09e3ee36a9cbc429b437891db",
+      "canonical_sha256": "9849382d95aa7c79cb30f9dbdd4bf6ecbf87c56efaa1a24236a48374aa5226fb",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "6777d9239ae669cce116477332093ca28e6f0bab14c27f7928675278362901a5",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "8f2e9c41cc11581e0fe0f2e44be2be283cd02d9b350fc46e41acf07ca454eb22",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "8f2e9c41cc11581e0fe0f2e44be2be283cd02d9b350fc46e41acf07ca454eb22",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_grothendieck_strict_subcubic_inverse_log_squared.py",
+      "source_sha256": "d6928981fe2ec12fd8999b20c02910939fd3cf311d92e1a7ee3d92b9ffe1c5c7",
+      "canonical_sha256": "1775299f2450e0c3740489e2bbe33ab1895f678bbe95a98ee5d7025d0dbf4e00",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "82ccbeb7633572d1820e59a9be2361facf5e402ce845c3ff50a65fbbbde8a48f",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "61c9274f1fcbcc9c339b99afd1206c2ffe67bffbc680142f6ed69a5dca6f36fd",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "61c9274f1fcbcc9c339b99afd1206c2ffe67bffbc680142f6ed69a5dca6f36fd",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_grothendieck_time_tapered_singular_rank.py",
+      "source_sha256": "42b59451120e2e4857211a7ddb6494271587b602e22253c056e2b50dea368e11",
+      "canonical_sha256": "fcae499a185ca9ec685d3d9506cf63051f8f89c6c281b562c8c103c1980bc204",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "d99835851bf20aa7d810deb0430c1a86883f4de84fc85bde4f5ca99c9ab73576",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "8e243c85a104eff148df47363c5b05169bfc23eab18b266d77412c86773d4e8e",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "8e243c85a104eff148df47363c5b05169bfc23eab18b266d77412c86773d4e8e",
+          "pass_check": true
+        }
+      ]
+    }
+  ],
+  "passed": 18
+}

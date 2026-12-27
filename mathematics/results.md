@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1832](fixed-map/hard-monitor-strict-subcubic-inverse-log-squared.md) Strictly subcubic algebraic count in an inverse-log-squared annulus of the actual hard Green monitor; [TRACE-1833](fixed-map/hard-monitor-time-tapered-strict-subcubic-singular-rank.md) Strictly subcubic singular-rank approximation after a squared-logarithmic time, with a Parry-word transfer application; [TRACE-1834](fixed-map/hard-monitor-interior-polynomial-pseudospectral-count.md) Two-sided polynomial-resolution pseudospectral count at fixed interior radius for the literal hard monitor; [TRACE-1835](fixed-map/hard-monitor-unit-edge-logarithmic-resolution.md) Unit-circle logarithmic-resolution pseudospectral exponent for the actual hard monitor. All within their stated scopes.
+
+
 [TRACE-1827](fixed-map/dual-port-carrier-hard-counts.md) Exact dual-port hard-count reciprocity, Haar-carrier transfer and sharp adjoint pinned obstruction; [TRACE-1828](fixed-map/optional-dual-port-transport-speeds.md) Exact local Lipschitz transport cost and pinned inverse-speed overlap sum rule; [TRACE-1829](fixed-map/pinned-compatible-surgery.md) Exact compatible-grid analytic comparison with prescribed pin levels and stable regularity-controlled one-step reconstruction; [TRACE-1830](fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md) Actual complete fixed-word tracial law, Jordan run mixture and collision-pressure shifted singular tails; [TRACE-1831](fixed-map/recentered-native-marked-return-interpolation.md) Actual stable logarithmic nonzero-twist interpolation of native Heisenberg marked returns. All within their stated scopes.
 
 
@@ -1116,7 +1119,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1749 registered claims: 1676 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1753 registered claims: 1680 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1283,7 +1286,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1639 claims)
+### TRACE family (1643 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2926,5 +2929,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1829` | **PROVED** | Exact compatible-grid analytic comparison with prescribed pin levels and stable regularity-controlled one-step reconstruction |
 | `BGS-TRACE-1830` | **PROVED** | Actual complete fixed-word tracial law, Jordan run mixture and collision-pressure shifted singular tails |
 | `BGS-TRACE-1831` | **PROVED** | Actual stable logarithmic nonzero-twist interpolation of native Heisenberg marked returns |
+| `BGS-TRACE-1832` | **PROVED** | Strictly subcubic algebraic count in an inverse-log-squared annulus of the actual hard Green monitor |
+| `BGS-TRACE-1833` | **PROVED** | Strictly subcubic singular-rank approximation after a squared-logarithmic time, with a Parry-word transfer application |
+| `BGS-TRACE-1834` | **PROVED** | Two-sided polynomial-resolution pseudospectral count at fixed interior radius for the literal hard monitor |
+| `BGS-TRACE-1835` | **PROVED** | Unit-circle logarithmic-resolution pseudospectral exponent for the actual hard monitor |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

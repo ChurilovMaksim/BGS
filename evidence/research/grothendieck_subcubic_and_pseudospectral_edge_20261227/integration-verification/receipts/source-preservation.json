@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "baseline_tree": "52e352d86fb97fc831fd73600503c8d72d7ccc69",
+  "science_tree": "a256c67e322107e31ca93e7e78af6c4c856bd9cf",
+  "prior_paths": 22979,
+  "new_paths": 33,
+  "changed_prior_paths": 24,
+  "prior_fixed_map_proof_paths": 1872,
+  "prior_claim_and_inventory_rows": 1749,
+  "all_claims": 1753,
+  "state_counts": {
+    "open": 42,
+    "proved": 1680,
+    "conditional": 24,
+    "verification-pending": 6,
+    "refuted": 1
+  },
+  "new_ids": [
+    "BGS-TRACE-1832",
+    "BGS-TRACE-1833",
+    "BGS-TRACE-1834",
+    "BGS-TRACE-1835"
+  ],
+  "source_assets_with_sha256": 27,
+  "independent_and_author_review_files": 11,
+  "canonical_verifier_asts": 6,
+  "Lean_source_files": 5,
+  "graph_edges_before": 5870,
+  "graph_edges_after": 5900,
+  "prior_external_identities": 128,
+  "changed_transitive_attachments": 39,
+  "new_direct_external_uses": 0,
+  "scientific_ancestor_counts": {
+    "BGS-TRACE-1832": 582,
+    "BGS-TRACE-1833": 583,
+    "BGS-TRACE-1834": 539,
+    "BGS-TRACE-1835": 540
+  },
+  "prior_manuscript_rows_with_new_locators_only": 7,
+  "retained_complete_proofs_and_companion": 5,
+  "rendered_suffix_bytes": 58642,
+  "rendered_suffix_sha256": "9fdd947f1da82d85211ec917438680e8a9ee0c0b42db770f55375125ea819427",
+  "explicit_proof_formula_bodies": 720,
+  "notes": [
+    {
+      "key": "1832",
+      "source": "strict_subcubic_inverse_log_squared.md",
+      "source_sha256": "2bb73294e301fbd3385bdca7d24cf110abc9594581086ed7e377ca5b31d47cf7",
+      "rendered_sha256": "b4cac0c1088b498e4f213e13edaf4764dff43eb51790de3481d4cd4e3452b505",
+      "explicit_math_bodies": 139
+    },
+    {
+      "key": "1833",
+      "source": "time_tapered_strict_subcubic_singular_rank.md",
+      "source_sha256": "4567150e65f3e792a42e0fcb7bd1321a346b6c0ecc2f66e52b58de9cc05358dc",
+      "rendered_sha256": "4a92c34ea6aee131cfa85d7e328b51725d1f92842858d1ac21e8db5b1ab27b7d",
+      "explicit_math_bodies": 134
+    },
+    {
+      "key": "1833-companion-parry-word-time-tapered-strict-subcubic-corollary",
+      "source": "parry_word_time_tapered_corollary.md",
+      "source_sha256": "75dd25ce748b1baf146d799120741f66c90cdd48a522cc316fafaf170860aed3",
+      "rendered_sha256": "5f9df998c7cefdbebd5dd89c4f528ecc785e0fd4e48aadd57a0f9212965c714d",
+      "explicit_math_bodies": 68
+    },
+    {
+      "key": "1834",
+      "source": "hard_monitor_interior_polynomial_pseudospectral_count.md",
+      "source_sha256": "e3060640755afad5e3e2da6d6eae2735fc7f2ea461da34b4589e9e15951b9158",
+      "rendered_sha256": "aacbad8a8de51ddeff32f0b9864b4d355cb2b98f82ecdb4a6df2db25b4fcda85",
+      "explicit_math_bodies": 199
+    },
+    {
+      "key": "1835",
+      "source": "hard_monitor_unit_edge_log_resolution.md",
+      "source_sha256": "5e1b22a2018e0d7b0b6b8b5bd4bc508f055843833517d2735700291d1797ff48",
+      "rendered_sha256": "c6c840b329202f7df4955f8dc255a77e5a1d76d2fe38a88dfdba2faaee2ac070",
+      "explicit_math_bodies": 180
+    }
+  ],
+  "limit": "Proof-source equivalence, registry and graph structure do not prove the full analytic theorem or reconcile latest main."
+}

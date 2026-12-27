@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Monitored spectrum at shrinking scales:** TRACE1832–1835 give strictly subcubic upper ranks in a shrinking algebraic annulus and at a squared-logarithmic power, including a properly shifted Parry-word companion. Separate shifted singular counts distinguish fixed interior radius from logarithmic resolution on the unit circle. They do not determine the unmonitored pinned trace.
+
+
 **Complementary dual-port and marked-readout laws:** TRACE1827–1831 give exact static-port hard-count reciprocity, carrier averages and delay overlap, a carefully delimited analytic pin comparator, a fixed-word monitored law and an actual sparse nonzero-twist Weyl-marked interpolation. They do not determine the unmonitored pinned trace.
 
 

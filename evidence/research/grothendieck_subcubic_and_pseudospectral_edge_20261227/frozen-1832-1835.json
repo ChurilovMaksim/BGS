@@ -1,0 +1,203 @@
+{
+  "protocol": "bgs-subcubic-and-shifted-pseudospectral-1832-1835-v1",
+  "sha256": {
+    "strict_subcubic_inverse_log_squared.md": "2bb73294e301fbd3385bdca7d24cf110abc9594581086ed7e377ca5b31d47cf7",
+    "check_strict_subcubic_inverse_log_squared.py": "d6928981fe2ec12fd8999b20c02910939fd3cf311d92e1a7ee3d92b9ffe1c5c7",
+    "StrictSubcubicInverseLogSquaredFinite.lean": "bc6cc1ac918baa344fa8234996b26ca1616132621ce161e04ffbe639713e2cc5",
+    "strict_subcubic_finite_verification.md": "4c3479ba0982dae9f84ab2c0542121a6cdc43af9c2310b0399d34c7380ae0ae1",
+    "audit_strict_subcubic_inverse_log_squared.md": "9c03d5b13df3e7ed60b1eb50b74f103bec53732eeaa3c10012d6a6ac94c5611f",
+    "time_tapered_strict_subcubic_singular_rank.md": "4567150e65f3e792a42e0fcb7bd1321a346b6c0ecc2f66e52b58de9cc05358dc",
+    "check_time_tapered_singular_rank.py": "42b59451120e2e4857211a7ddb6494271587b602e22253c056e2b50dea368e11",
+    "TimeTaperedSingularRankFinite.lean": "ee8b696c5a6dd1b1c0bececcadd5123a678fe0e644088a0836af4b7bf83b590c",
+    "time_tapered_finite_verification.md": "9cebae3e04f924477e1c50b75d54f4fbaba1b92189f2f534398e04a97ce303e2",
+    "audit_time_tapered_strict_subcubic_singular_rank.md": "35ba7520bc1578b0759553ebcc66c3bdab5e1459c4bf737fae2d32ee76a26e96",
+    "parry_word_time_tapered_corollary.md": "75dd25ce748b1baf146d799120741f66c90cdd48a522cc316fafaf170860aed3",
+    "check_parry_word_tapered.py": "737f73fd20b8f616df51225a2be66e13be6ee6d09e3ee36a9cbc429b437891db",
+    "ParryWordTaperedFinite.lean": "fbcc4cd56278b836df7f2bc3d3ff84550e3a28937bb0a90da33612bbde5a7ffe",
+    "hard_monitor_interior_polynomial_pseudospectral_count.md": "e3060640755afad5e3e2da6d6eae2735fc7f2ea461da34b4589e9e15951b9158",
+    "HardMonitorInteriorResolutionFinite.lean": "74585520a433d2911ab613e36d5e6016e5323b74bcfe28a3c48fe459b04535bc",
+    "check_hard_monitor_interior_polynomial.py": "cbc85fa3119dd36be1620f7cdccc2adbcccccc28e42d254e0a399fe092569b2f",
+    "interior_polynomial_finite_and_lean_receipt.txt": "b98ca61ca2e2759ec45d6d4980972a8cf387e73595d760a7de43f8dec8b88f55",
+    "hard_monitor_unit_edge_log_resolution.md": "5e1b22a2018e0d7b0b6b8b5bd4bc508f055843833517d2735700291d1797ff48",
+    "HardMonitorUnitEdgeFinite.lean": "dac731832ba25d9bf91f1970a99bf812124a2d44f5cb64a42e3d79b64b7f8c7b",
+    "check_hard_monitor_unit_edge.py": "41e3ab445853b54ff40e2c6e28d903cd771e30dbafe5c0f4bc1fe20a21393f2f",
+    "unit_edge_finite_and_lean_receipt.txt": "35b79891574416fcec38eada8b7d5f44ec8b8e312559adb6fdc9416664badee5",
+    "audit_unit_edge_log_resolution.md": "0f3e57e147e9d0171d2e08f9bcfaae54bb3d82c5c882434eced80e8bef7acd41",
+    "independent_interior_and_unit_edge_audit.md": "4b7aac9309c6ef036cbbdb75120352b8e43b05b36ad8621f2bf17d5a2ec3e058",
+    "independent_shifted_pseudospectral_controls.py": "e5844ec89ad6f37befb84632d65eb59b68d8637f3b37153be58c33a872d26afb",
+    "independent-shift-controls.txt": "fbb1ee0ac31dd5910a3663ad55132c5ed69c3c2ab6c4c6724fdd06755efe39f1",
+    "independent-four-claim-logic-review.md": "2613bce943d2b621f681958409df04a517955fa84d887720e9d95b3217d2ad11",
+    "parry_word_finite_verification.md": "04d4d7bde2549661372b6e47de4db743c30f491b41e03c311614eb852ea7fd75"
+  },
+  "claims": [
+    {
+      "id": "1832",
+      "title": "Strictly subcubic algebraic count in an inverse-log-squared annulus of the actual hard Green monitor",
+      "source_file": "strict_subcubic_inverse_log_squared.md",
+      "proof": "hard-monitor-strict-subcubic-inverse-log-squared.md",
+      "dependencies": [
+        "1307",
+        "1312",
+        "1316",
+        "1318",
+        "1603",
+        "1813",
+        "1814",
+        "1823"
+      ],
+      "boundary": "Actual hard four-endpoint monitor D=PQP at N=41^n, tau=10^-80, full retained space or rank-two permutation complement. The algebraic count in |z|>=1-c0/(log N)^2 is O(N^d*) with d*=4-(1/2+10^-160)D2<3-10^-161. For t>=1 the monitored trace is bounded in absolute value by C N^(3-10^-161)+N^4 exp(-c0 t/(log N)^2); the strictly subcubic regime begins by sufficiently large constant times (log N)^3. This is not a fixed-radius count, a matching lower bound, a resonance-free gap or an unmonitored pinned law. The older rectangular matrix-modulus inequality and sharp one-copy gap are inputs, not new results.",
+      "evidence": [
+        "audit_strict_subcubic_inverse_log_squared.md",
+        "strict_subcubic_finite_verification.md",
+        "independent-four-claim-logic-review.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_strict_subcubic_inverse_log_squared.py",
+          "dest": "verify_grothendieck_strict_subcubic_inverse_log_squared.py"
+        }
+      ],
+      "lean": [
+        "StrictSubcubicInverseLogSquaredFinite"
+      ],
+      "external_dependencies": [],
+      "companions": [],
+      "float_diagnostics": false,
+      "gate_scope": "Independent review checks common-column escape classes, anchor and time marginal defects, and the actual one-copy gap. Numerical/finite and Lean kernels test only constituent assertions."
+    },
+    {
+      "id": "1833",
+      "title": "Strictly subcubic singular-rank approximation after a squared-logarithmic time, with a Parry-word transfer application",
+      "source_file": "time_tapered_strict_subcubic_singular_rank.md",
+      "proof": "hard-monitor-time-tapered-strict-subcubic-singular-rank.md",
+      "dependencies": [
+        "1307",
+        "1309",
+        "1312",
+        "1316",
+        "1318",
+        "1603",
+        "1813",
+        "1814",
+        "1823",
+        "1832"
+      ],
+      "boundary": "Actual hard monitor, m*=ceil(C*(log N)^2), fixed singular threshold 1/2: at most O(N^d*) singular values above threshold, d*=4-(1/2+10^-160)D2<3-10^-161. A rank R=O(N^d*) cutoff gives sigma_R(D^t)<=2^(-floor(t/m*)/2), hence arbitrary fixed inverse-power nuclear accuracy after C_A(log N)^3. The Parry companion transfers a one-time bound to a fixed selected logarithmic memory with the additional 2b_N burn, then takes exterior powers and pays its actual polynomial Hilbert dimension. No lower algebraic count, norm gap or unmonitored trace cancellation.",
+      "evidence": [
+        "audit_time_tapered_strict_subcubic_singular_rank.md",
+        "time_tapered_finite_verification.md",
+        "independent-four-claim-logic-review.md",
+        "parry_word_finite_verification.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_time_tapered_singular_rank.py",
+          "dest": "verify_grothendieck_time_tapered_singular_rank.py"
+        },
+        {
+          "file": "check_parry_word_tapered.py",
+          "dest": "verify_grothendieck_parry_word_tapered.py"
+        }
+      ],
+      "lean": [
+        "TimeTaperedSingularRankFinite",
+        "ParryWordTaperedFinite"
+      ],
+      "external_dependencies": [],
+      "companions": [
+        {
+          "file": "parry_word_time_tapered_corollary.md",
+          "dest": "parry-word-time-tapered-strict-subcubic-corollary.md",
+          "scope": "Fixed chosen logarithmic-memory Parry word transfer; the upper singular comparison uses a one-time +2b_N burn. The optional lower pressure count uses the other comparison direction at the unshifted clock. No separate claim ID and no matching eigenvalue law."
+        }
+      ],
+      "float_diagnostics": false,
+      "gate_scope": "Independent review of tent taper, genuine purifications, pre-existing rectangular modulus estimate, one-copy gap and exterior powers. The companion retains its own conditional expectation contraction and shifted-clock hypothesis."
+    },
+    {
+      "id": "1834",
+      "title": "Two-sided polynomial-resolution pseudospectral count at fixed interior radius for the literal hard monitor",
+      "source_file": "hard_monitor_interior_polynomial_pseudospectral_count.md",
+      "proof": "hard-monitor-interior-polynomial-pseudospectral-count.md",
+      "dependencies": [
+        "1259",
+        "1307",
+        "1312",
+        "1603",
+        "1825"
+      ],
+      "boundary": "For each fixed 0<r<1 there exists s*(r)>0, and for fixed 0<s<s*(r) the number of singular values of D-zI <=N^-s is comparable to N^(4-s c/|log r|), c=(log lambda)D2/2, uniformly over phases |z|=r on the genuine fixed-coupling tower. Uses a fixed aperture, two-sided short-clock survivor bounds, separated actual packets and a positive covariance rank extraction. No exact prefactor, r=0 or r=1 endpoint, N-dependent radius, algebraic resonance count or unmonitored result.",
+      "evidence": [
+        "interior_polynomial_finite_and_lean_receipt.txt",
+        "independent_interior_and_unit_edge_audit.md",
+        "independent-shift-controls.txt",
+        "independent-four-claim-logic-review.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_hard_monitor_interior_polynomial.py",
+          "dest": "verify_grothendieck_hard_monitor_interior_polynomial.py"
+        },
+        {
+          "file": "independent_shifted_pseudospectral_controls.py",
+          "dest": "verify_grothendieck_independent_shifted_pseudospectral_controls.py"
+        }
+      ],
+      "lean": [
+        "HardMonitorInteriorResolutionFinite"
+      ],
+      "external_dependencies": [],
+      "companions": [],
+      "float_diagnostics": true,
+      "gate_scope": "The finite control checks shifted identities and count constants; a separate dense-complex nonnormal stress test and independent source audit check proof mechanisms. No numerical simulation of native collision pressure."
+    },
+    {
+      "id": "1835",
+      "title": "Unit-circle logarithmic-resolution pseudospectral exponent for the actual hard monitor",
+      "source_file": "hard_monitor_unit_edge_log_resolution.md",
+      "proof": "hard-monitor-unit-edge-logarithmic-resolution.md",
+      "dependencies": [
+        "1259",
+        "1274",
+        "1307",
+        "1312",
+        "1603",
+        "1825",
+        "1834"
+      ],
+      "boundary": "For every fixed b>b0 and all phases |z|=1 the count of singular values of D-zI <= b/log N has upper bound C_b N^(4-pi c/(2b)) and lower bound c_b N^(4-pi c/(2b))/(log N)^2, with c=(log lambda)D2/2. This is a matching logarithmic exponent, NOT constant-factor matching or removal of the logarithmic lower loss. The defect observation map, mixed Dirichlet-Neumann constant and actual short-time separation are required. No claim for all b, a specified resonant eigenvalue, all radii uniformly, unmonitored cancellation, or effective b0.",
+      "evidence": [
+        "unit_edge_finite_and_lean_receipt.txt",
+        "audit_unit_edge_log_resolution.md",
+        "independent_interior_and_unit_edge_audit.md",
+        "independent-shift-controls.txt",
+        "independent-four-claim-logic-review.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_hard_monitor_unit_edge.py",
+          "dest": "verify_grothendieck_hard_monitor_unit_edge.py"
+        },
+        {
+          "file": "independent_shifted_pseudospectral_controls.py",
+          "dest": "verify_grothendieck_independent_shifted_pseudospectral_controls.py"
+        }
+      ],
+      "lean": [
+        "HardMonitorUnitEdgeFinite"
+      ],
+      "external_dependencies": [],
+      "companions": [],
+      "float_diagnostics": true,
+      "gate_scope": "Independent analytic and numerical controls check endpoint orientation, mixed-boundary clock constants, trace/rank extraction and nonorthogonal delayed tails; Lean checks finite identities rather than the analytical tower result."
+    }
+  ],
+  "base_commit": "26e89a97c2482837e2fefb3446d35798a01dda03",
+  "base_tree": "52e352d86fb97fc831fd73600503c8d72d7ccc69",
+  "base_count": 1749,
+  "base_external": 128,
+  "old_cache": "evidence/source_metadata/registry_metadata_20261227_trace1831.json",
+  "previous_last": "BGS-TRACE-1831",
+  "logical_boundary": "All four claims are scoped to monitored maps; 1833 includes a separate word-memory application, 1835 retains its logarithmic lower loss. No direct external equation or quote and no new external source.",
+  "approval_scope": "Reviewed exact 1831 base. Isolated local application; source tree and fresh mandatory checks remain separate."
+}
