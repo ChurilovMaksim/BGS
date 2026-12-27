@@ -751,3 +751,8 @@ import Bgs.ActualEndpointPrefixGuard
 import Bgs.NativeHolonomyParityGuard
 import Bgs.PrefixAbelEnergyFinite
 import Bgs.StaticExteriorOccupancyGuard
+
+import Bgs.AllPhaseCommutingProductsFinite
+import Bgs.MonomialNativePolarizationFinite
+import Bgs.MovingMonomialCollisionFinite
+import Bgs.OverlappingPairTwirlFinite

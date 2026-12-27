@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2071 maintained proof notes; 10 topic views; 1766 core claim IDs.**
+**2075 maintained proof notes; 10 topic views; 1770 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1693 |
+| proved | 1697 |
 | refuted | 1 |
 | verification-pending | 6 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1869 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1873 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -385,6 +385,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Mixed trace frequencies: reduce joinings to static transport](../mathematics/fixed-map/mixed_frequency_static_transport.md) | `BGS-TRACE-397` (proved) |
 | [Ordered-diagonal interfaces for several and mismatched cycles](../mathematics/fixed-map/mixed_ordered_diagonal.md) | Consult proof and full ledger |
 | [Unitary short-time form factor for a momentum-phase cat map](../mathematics/fixed-map/momentum_phase_cue.md) | `BGS-TRACE-140` (proved); `BGS-TRACE-141` (proved); `BGS-TRACE-142` (proved) |
+| [A genuine-moment obstruction and native exclusion of primitive-polarization collision tensors](../mathematics/fixed-map/monomial_obstruction_native_polarization_gap.md) | `BGS-TRACE-1849` (proved) |
 | [Signed cancellation across all majority alignments with multiple common runs](../mathematics/fixed-map/multiarc_majority_alignment_union.md) | Consult proof and full ledger |
 | [Explicit finite signed and undressed two-hop deficits at the actual first Pell return](../mathematics/fixed-map/n33_early_signed_and_undressed_deficit.md) | `BGS-TRACE-1107` (proved) |
 | [Exact arithmetic-algebra normalizers at one step and all-clock Weyl escape for the literal 41-primary map](../mathematics/fixed-map/native-all-clock-weyl-algebraic-escape.md) | `BGS-TRACE-1792` (proved) |
@@ -499,6 +500,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All fixed-power native chord regularity at every nonzero displacement (including directional limits)](../mathematics/fixed-map/native_all_fixed_powers_every_chord_regularity.md) | `BGS-TRACE-1177` (proved) |
 | [Every fixed-power rank-one mixing in arithmetic split bases: exact doubled FIO composition and cohomological Gram theorem](../mathematics/fixed-map/native_all_fixed_powers_split_mixing_and_renewal.md) | `BGS-TRACE-1178` (proved) |
 | [Joint projective phase independence and almost-sure common late-clock plateau across the whole arithmetic tower](../mathematics/fixed-map/native_all_level_projective_independence_late_haar_plateau.md) | `BGS-TRACE-1474` (proved) |
+| [An exact commuting character basis of actual qualitative near-modes in every phase](../mathematics/fixed-map/native_all_phase_commuting_product_quasimodes.md) | `BGS-TRACE-1852` (proved) |
 | [An all-rank tail transfer for signed dictionary avoidance](../mathematics/fixed-map/native_all_rank_tail_transfer.md) | `BGS-TRACE-1024` (proved) |
 | [Fixed-band removal of charged tails through three sewn cycles](../mathematics/fixed-map/native_all_rank_timed_cycle_removal.md) | `BGS-TRACE-1025` (proved) |
 | [A bounded-order signed sieve for circular word coincidences](../mathematics/fixed-map/native_all_start_position_mobius_sieve.md) | `BGS-TRACE-1018` (proved) |
@@ -807,6 +809,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact modular innovation dephasing versus native Bloch bridge survival](../mathematics/fixed-map/native_modular_dephasing_short_bridge_separation.md) | `BGS-TRACE-1580` (proved) |
 | [Actual almost-unmarked modular innovation channel attenuation and reducing-copy trace](../mathematics/fixed-map/native_modular_innovation_attenuation_and_reducing_copy_trace.md) | `BGS-TRACE-1341` (proved) |
 | [Matched modular innovation channels: exact mixing and complete cyclic-near pairing](../mathematics/fixed-map/native_modular_innovation_matched_mixing_and_cyclic_near_pairing.md) | `BGS-TRACE-1338` (proved) |
+| [Actual moving monomial bases and a large coherent collision-quasimode subspace](../mathematics/fixed-map/native_moving_monomial_collision_quasimodes.md) | `BGS-TRACE-1851` (proved) |
 | [Coherent aspect-bin overlap and multi-reference absolute mirror constraints](../mathematics/fixed-map/native_multi_reference_aspect_overlap_mirror_constraint.md) | `BGS-TRACE-1437` (proved) |
 | [Actual two-tower per-primitive principal-charge-neutral canonical sector factorizes at leading order](../mathematics/fixed-map/native_multi_tower_charge_neutral_connected_factorization.md) | `BGS-TRACE-1234` (proved) |
 | [Three finite angular transport certificates on the original 41-power tower](../mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md) | `BGS-TRACE-997` (proved) |
@@ -830,6 +833,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Uniform anticommutator gap and exact two-hop Dirichlet comparison](../mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md) | `BGS-TRACE-1098` (proved) |
 | [The fixed-pin tangent of the outer W6 sector](../mathematics/fixed-map/native_outer_kick_response.md) | `BGS-TRACE-970` (proved) |
 | [Actual exterior marking, stationary absorption and microscopic weak-mark localization](../mathematics/fixed-map/native_outside_marked_rank_stationary_absorption_and_weak_mark_localization.md) | `BGS-TRACE-1323` (proved) |
+| [Two overlapping pair translations cannot both dephase a flat native near-holonomy state](../mathematics/fixed-map/native_overlapping_pair_twirl_coherence_witness.md) | `BGS-TRACE-1850` (proved) |
 | [Native p-adic porous cross-polarization transfer and quantitative signed deletion](../mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md) | `BGS-TRACE-1246` (proved) |
 | [Paired alphabet gap, even-clock sewing, and a derivative odd-clock decomposition](../mathematics/fixed-map/native_paired_charge_removal_and_odd_derivative.md) | `BGS-TRACE-1036` (proved) |
 | [Native marked clock sparsity and exact hard-void Pell harmonic jumps](../mathematics/fixed-map/native_pell_hard_void_marked_clock_aliases.md) | `BGS-TRACE-1558` (proved) |

@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1849](fixed-map/monomial_obstruction_native_polarization_gap.md) Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap; [TRACE-1850](fixed-map/native_overlapping_pair_twirl_coherence_witness.md) Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges; [TRACE-1851](fixed-map/native_moving_monomial_collision_quasimodes.md) Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace; [TRACE-1852](fixed-map/native_all_phase_commuting_product_quasimodes.md) All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity. All within their stated scopes.
+
+
 [TRACE-1841](fixed-map/native-static-exterior-occupancy-trace-norm.md) Actual native static-exterior radial resolvent and Gram trace-norm transfer and equivalent Palm occupancy test; [TRACE-1842](fixed-map/static-stationary-one-body-incidence.md) Actual stationary partial-match incidence and centered stationary nuclear distance for all carriers; [TRACE-1843](fixed-map/sparse-eigenweights-ui-minimax.md) Sparse spectral-amplitude minimax UI and conditional positive recentered single-ray transfer, with explicit parity endpoint holonomy; [TRACE-1844](fixed-map/sub-heisenberg-overcrowding-and-regularized-logdet.md) Deterministic logarithmic overcrowding bound from disjoint pre-Heisenberg prefix and native positive regularized logarithmic determinant; [TRACE-1845](fixed-map/recentered-endpoint-subgaussian-prefix-transfer.md) Actual fixed-ray exponential diagonal tail and weak pre-Heisenberg harmonic-prefix criterion for positive marked transfer; [TRACE-1846](fixed-map/subheisenberg_prefix_radial_energy_equivalence.md) Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant; [TRACE-1847](fixed-map/cauchy_schur_exact_radial_extremizers.md) Sharp all-radius Abel extremizers by a Cauchy determinant and Schwarz prefixes; [TRACE-1848](fixed-map/literal-finite-prefix-and-sharp-comparator-defect.md) Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction. All within their stated scopes.
 
 
@@ -1125,7 +1128,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1766 registered claims: 1693 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1770 registered claims: 1697 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1292,7 +1295,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1656 claims)
+### TRACE family (1660 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2952,5 +2955,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1846` | **PROVED** | Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant |
 | `BGS-TRACE-1847` | **PROVED** | Sharp all-radius Abel extremizers by a Cauchy determinant and Schwarz prefixes |
 | `BGS-TRACE-1848` | **PROVED** | Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction |
+| `BGS-TRACE-1849` | **PROVED** | Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap |
+| `BGS-TRACE-1850` | **PROVED** | Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges |
+| `BGS-TRACE-1851` | **PROVED** | Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace |
+| `BGS-TRACE-1852` | **PROVED** | All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

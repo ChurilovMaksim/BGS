@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "be23b959eb38ff842bbf3cecbcd98e4c247f650f",
+  "source_blob_sha": "1d25c5ceb88d42772aa32e66347f1efeffd84033",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -65181,6 +65181,162 @@
       ],
       "receipt_counts": {
         "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1849",
+      "title": "Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "A genuine monomial/Haar ensemble has an exact one-copy Haar moment, a rank-three two-copy moment with a unique, highly delocalized, slow complementary mode and no Heisenberg decay. It is not the native map. The actual two winding tests exclude every integral primitive polarization template of size at most N^beta, beta<1, with no arbitrary-basis, full-spectrum, or unmonitored implication. Historical TRACE1290 already noted the equal-index obstruction in isolation.",
+      "evidence": [
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/monomial_native_finite_verification.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_monomial_native_polarization.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MonomialNativePolarizationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1850",
+      "title": "Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For any four-leg density and any two nontrivial finite physical displacement subgroups, the sum of two true fixed-winding deficits, one-leg loss and the two overlapping pair-twirl trace losses is at least (tau/3000)^2/24 eventually. Soft edges form a matching; all finite stabilizer collision templates, even noncyclic, and incoherent sectors are excluded from jointly vanishing tests. Actual TRACE1812 complementary qualitative modes obstruct a dephasing bridge; no fixed-rate gap follows.",
+      "evidence": [
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/overlapping_pair_twirl_verification.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_overlapping_pair_twirl.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OverlappingPairTwirlFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1851",
+      "title": "Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "A single moving one-body basis gives genuine tracial monomial dynamics and diagonal sampling for every fixed continuous observable. Its Haar-subtracted collision template is a qualitative quasimode and in degree two nearly lies in the true broad range; fixed-degree Haar weight N/binom(N+k-1,k). The column-phase family gives nearly linear multiplicity with no explicit decay clock. No four-distinct or same-sign Haar law for the collision template and no monitored eigenvalue asserted.",
+      "evidence": [
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/moving_monomial_collision_verification.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_moving_monomial_collision.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MovingMonomialCollisionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1852",
+      "title": "All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "At divisible Rokhlin height h tending to infinity arbitrarily slowly, every sampled phase has exactly N^k/h-N^(k-1) orthogonal actual unitary products with exact universal Haar orthogonality and exact flat complete same-sign marginals. They approximate any moving phase and have direct-pair independent area Husimi law. In degree two a positive spectral cutoff transfers almost N^2/b(N) true hard-complementary directions for every prescribed b(N) tending to infinity. Only o(1) defects; projected arbitrary superpositions need not stay products or flat, and no algebraic eigenvalues follow.",
+      "evidence": [
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/all_phase_commuting_products_verification.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_phase_commuting_products.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AllPhaseCommutingProductsFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
         "verifiers": 1,
         "formalization": 1
       },
