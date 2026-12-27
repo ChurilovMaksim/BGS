@@ -1,0 +1,45 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": true,
+  "claims": [
+    {
+      "id": "1812",
+      "proof": "native-quantum-nonpair-joining-near-charge-realization.md",
+      "title": "Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law",
+      "dependencies": [
+        "1293",
+        "1442",
+        "1005",
+        "1259",
+        "1296",
+        "1317",
+        "1603"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary two-copy Q=Ad(U_N⊗U_N) and true holonomies R_l. Exact auxiliary unitaries V_N on H_N⊗H_N realize every invariant self-joining of product physical area with equal conjugacy total as a normalized vector X_N=vec(V_N)/N satisfying qualitative common-clock and all fixed-winding defects→0, exact same-sign pair densities I/N² and one-leg I/N. For distinguished actual atomless relatively-independent conditional same-sum joining of TRACE1293, every noncommon independent integer endpoint shift sends its Husimi limit off original total-zero support by conditional atomlessness and finite torus fibers. Exact product Egorov plus PSD coherent cutoff separation implies full Floquet eigenangle coordinate distribution Haar on theta1+theta2−theta3−theta4=0. All repeated labels and shrinking individual pair matchings mass→0; project/normalize into actual four-distinct NONZERO charge common phase window width w_N→0 preserving all limits and exact orthogonality to full stationary eigenspace. Separate physical true broad P0 complementary normalized projection also retains all qualitative limits and near-clock residual; not simultaneous exact spectral-and-mask intersection. Product TRACE1442 tower proof has no stage-rate; no o(log^-C N) defects, no full N-dependent polynomial frame or polylog contraction conclusion. V_N auxiliary, not literal powers or spectral functions, no pinned BGS law.",
+      "evidence": [
+        "audit-native-quantum-nonpair-joining-near-charge-realization-alt.md",
+        "audit-native-quantum-nonpair-joining-deck.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-quantum-nonpair-joining-replay.py",
+          "dest": "verify_neumann_native_quantum_nonpair_joining.py"
+        }
+      ],
+      "lean": [
+        "NativeQuantumNonpairJoiningFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    }
+  ],
+  "archival_evidence": {},
+  "sha256": {
+    "native-quantum-nonpair-joining-near-charge-realization.md": "7ec1ecb221aae7e91ace4aa955be359abb5e6e2688f2463bfd645b243f130cc2",
+    "audit-native-quantum-nonpair-joining-near-charge-realization-alt.md": "87c7ea226b13ff13585fc51ae7391aea748c50224dce4e08a842eb05105f5d1a",
+    "audit-native-quantum-nonpair-joining-deck.md": "c2a3894e8e691b6c2ebe77bc623f17b11e9dd2371c4801aa97e7db5e2ad77a45",
+    "native-quantum-nonpair-joining-replay.py": "9bb75c226a611788e74c52b72e11fcc628898cc7f23d385ca0b4c7b54077deb6",
+    "NativeQuantumNonpairJoiningFinite.lean": "c2bfe6e39b097aaacdae4b8f5b8234f91e208ddc793395d4448b13f9221f70b8"
+  }
+}
