@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "6f71c539d9d39bccf362502fe95594b6d24eb296",
+  "source_blob_sha": "be23b959eb38ff842bbf3cecbcd98e4c247f650f",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -64882,6 +64882,314 @@
         "lean_formalization",
         "finite_control",
         "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1841",
+      "title": "Actual native static-exterior radial resolvent and Gram trace-norm transfer and equivalent Palm occupancy test",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "All carriers and real radial h<=1/2 exact rank≤2d normalized resolvent comparison and trace-norm Grams; native O(sqrt(h+1/logN)) normalized error. Fixed pin ordinary unnormalized one-body partial trace including scalar E_I gives equivalent UI and rank-o(N) nonconcentration. No actually established UI, sharp local-count bound, or native form factor.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-static-occupancy-stationary-sparse-holonomy.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-replay.txt",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_static_exterior_occupancy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StaticExteriorOccupancyGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1842",
+      "title": "Actual stationary partial-match incidence and centered stationary nuclear distance for all carriers",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Native simple eigenphases produce partial injective matching for any carrier; uniform one-body stationary marginal operator discrepancy ≤2sqrt(epsilon_N)+C epsilon_N+1/N=o(1) from individual TRACE1388, not aggregate rate. At eta=1 exact stationary nuclear distance 2||H_c||_1, and positive nonstationary marginal UI equivalence. No actual UI, no individual epsilon_N rate and no claims for all near-resonance pairs.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-static-occupancy-stationary-sparse-holonomy.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-replay.txt",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_static_exterior_occupancy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StaticExteriorOccupancyGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1843",
+      "title": "Sparse spectral-amplitude minimax UI and conditional positive recentered single-ray transfer, with explicit parity endpoint holonomy",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Deterministic Palm UI iff quadratic-bin UI iff every bounded mean-square-vanishing spectral amplitude has vanishing canonical norm iff sparse signed amplitudes do. Distinct 1829 comparator pins opposite UI even with bounded total collision cap and static inputs. Explicit two-ended actual parity-ray geometry, compensated operator limits, fixed-cutoff semiclassical action/QE, exact signed sinc² aggregate gain and parity damping constants, with corrected ordinary coefficients. Conditional single-ray positive transfer on native UI only. Prior TRACE369/374 and earlier full-pair endpoint work credited; no first general endpoint or QE result, no microscopic trace error or actual UI/BGS.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-static-occupancy-stationary-sparse-holonomy.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-replay.txt",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/holonomy-finite-replay.txt",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/holonomy-lean-replay.txt",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/holonomy-provenance.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_static_exterior_occupancy.py",
+        "computations/verification/verify_native_recentered_holonomy_symbol.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StaticExteriorOccupancyGuard.lean",
+        "formalization/Bgs/NativeHolonomyParityGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1844",
+      "title": "Deterministic logarithmic overcrowding bound from disjoint pre-Heisenberg prefix and native positive regularized logarithmic determinant",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact dyadic inequality Σ n_B² log₂⁺(n_B/128) ≤4096 Σ_{m<N/4}|p_m|²/m; order-N prefix sufficient for Palm UI, not necessary even with bounded bin occupancies. Native trace log of interior full adjoint and centered static exterior additive O(N/logN); isolated tiny gap need not force large regularized energy. Boundary discriminant route credited TRACE795; no actual native prefix/negative logdet upper.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-static-occupancy-stationary-sparse-holonomy.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_pinned_prefix_energy.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/subheisenberg-replay.txt",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_subheisenberg_energy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StaticExteriorOccupancyGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1845",
+      "title": "Actual fixed-ray exponential diagonal tail and weak pre-Heisenberg harmonic-prefix criterion for positive marked transfer",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal fixed j and parity p: exp(c log N |diagonal error|²) averaged over actual eigenbasis bounded using two finite logarithmic cutoffs, positive frame and Gibbs pressure; conditional root-energy error O(sqrt((1+P_N/N)/logN)), weak P_N=o(NlogN) suffices and is not UI. Prior TRACE915 row-load and TRACE1042 smooth subprincipal UI credited; no actual weak-prefix estimate, signed band limit, independent rays, nor growing-label tail. Separate 1848 finite calibration only, not part of this theorem.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_pinned_subgaussian_prefix.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-replay.txt",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_endpoint_prefix.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ActualEndpointPrefixGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1846",
+      "title": "Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For arbitrary spectra including multiplicities, E_theta comparable to N+P_K at fixed K/N>0; every K≤N bound with log(1+N/K) × (N²/K+P_K) sharp even for simple vanishing-prefix comparators. At real native carrier W antiunitarily conjugation symmetric, determinant positive and relative O(1/logN) against universal order-N floor. Native bounded prefix criterion necessary/sufficient for radial determinant size, sufficient not necessary for UI; missing upper remains.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_prefix_radial_cauchy_schur.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_prefix_abel_radial_extremizers.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PrefixAbelEnergyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1847",
+      "title": "Sharp all-radius Abel extremizers by a Cauchy determinant and Schwarz prefixes",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Exact weighted support q lower energy E≥L_q, and finite vanishing-prefix upper E≤L_K, equality even one radius iff equally weighted regular clock. Additional L_q≥L_N only for q≤N, automatic integer multiplicity (not arbitrary positive real masses). Simple comparison supremum when divisibility, strict inequality when nondivision without uniform gap. Classical Cohn-Kumar universal optimality credited background only; self-contained Cauchy/Schur proof. Native universal radial lower floor, not actual missing upper or BGS. Ordinary integer-weight N-point lower floor and regular-clock equality already follow by integrating TRACE-007 and TRACE-1138; TRACE-1219 explicitly credits those antecedents. The added scope is the weighted q-atom version, self-contained finite Cauchy proof, exact zero-prefix upper extremizer/equality and simplicity/divisibility analysis, with native static transfer as in TRACE-1548.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_prefix_radial_cauchy_schur.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_prefix_abel_radial_extremizers.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PrefixAbelEnergyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1848",
+      "title": "Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal n<=24: 12.2<P/N<14.1; n=25 bound <264 from exact bare multiplicities and intrinsic unwrapped phase transport, fixed coupling only finite scope, not extrapolated. Exact bare τ=0 full tower harmonic/radial constants; separately the same determinant-prefix-compatible nonnative 1829 surgery has P_N/(NlogN)→b/2. No native weak-prefix proof; finite n=33 different transport context TRACE1600 only.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-finite-native-prefix.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-replay.txt",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_endpoint_prefix.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ActualEndpointPrefixGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",

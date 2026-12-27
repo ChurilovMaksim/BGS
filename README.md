@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1758 registered claims; latest TRACE: BGS-TRACE-1840.**
-Proved at stated scope: 1685; verification pending: 6; conditional: 24; open: 42; refuted: 1.
+**1766 registered claims; latest TRACE: BGS-TRACE-1848.**
+Proved at stated scope: 1693; verification pending: 6; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1848](mathematics/fixed-map/literal-finite-prefix-and-sharp-comparator-defect.md) | Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction | proved |
+| [BGS-TRACE-1847](mathematics/fixed-map/cauchy_schur_exact_radial_extremizers.md) | Sharp all-radius Abel extremizers by a Cauchy determinant and Schwarz prefixes | proved |
+| [BGS-TRACE-1846](mathematics/fixed-map/subheisenberg_prefix_radial_energy_equivalence.md) | Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant | proved |
+| [BGS-TRACE-1845](mathematics/fixed-map/recentered-endpoint-subgaussian-prefix-transfer.md) | Actual fixed-ray exponential diagonal tail and weak pre-Heisenberg harmonic-prefix criterion for positive marked transfer | proved |
+| [BGS-TRACE-1844](mathematics/fixed-map/sub-heisenberg-overcrowding-and-regularized-logdet.md) | Deterministic logarithmic overcrowding bound from disjoint pre-Heisenberg prefix and native positive regularized logarithmic determinant | proved |
+| [BGS-TRACE-1843](mathematics/fixed-map/sparse-eigenweights-ui-minimax.md) | Sparse spectral-amplitude minimax UI and conditional positive recentered single-ray transfer, with explicit parity endpoint holonomy | proved |
+| [BGS-TRACE-1842](mathematics/fixed-map/static-stationary-one-body-incidence.md) | Actual stationary partial-match incidence and centered stationary nuclear distance for all carriers | proved |
+| [BGS-TRACE-1841](mathematics/fixed-map/native-static-exterior-occupancy-trace-norm.md) | Actual native static-exterior radial resolvent and Gram trace-norm transfer and equivalent Palm occupancy test | proved |
 | [BGS-TRACE-1840](mathematics/fixed-map/hard-monitor-exact-matricial-ball-universality.md) | Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression | proved |
 | [BGS-TRACE-1839](mathematics/fixed-map/hard-monitor-numerical-range-scalar-compressions.md) | Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions | proved |
 | [BGS-TRACE-1838](mathematics/fixed-map/hard-monitor-two-sided-clock-exterior-floor.md) | Full compact annular Jordan clock and exterior resolvent-floor counting transition | proved |
@@ -136,14 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1835](mathematics/fixed-map/hard-monitor-unit-edge-logarithmic-resolution.md) | Unit-circle logarithmic-resolution pseudospectral exponent for the actual hard monitor | proved |
 | [BGS-TRACE-1834](mathematics/fixed-map/hard-monitor-interior-polynomial-pseudospectral-count.md) | Two-sided polynomial-resolution pseudospectral count at fixed interior radius for the literal hard monitor | proved |
 | [BGS-TRACE-1833](mathematics/fixed-map/hard-monitor-time-tapered-strict-subcubic-singular-rank.md) | Strictly subcubic singular-rank approximation after a squared-logarithmic time, with a Parry-word transfer application | proved |
-| [BGS-TRACE-1832](mathematics/fixed-map/hard-monitor-strict-subcubic-inverse-log-squared.md) | Strictly subcubic algebraic count in an inverse-log-squared annulus of the actual hard Green monitor | proved |
-| [BGS-TRACE-1831](mathematics/fixed-map/recentered-native-marked-return-interpolation.md) | Actual stable logarithmic nonzero-twist interpolation of native Heisenberg marked returns | proved |
-| [BGS-TRACE-1830](mathematics/fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md) | Actual complete fixed-word tracial law, Jordan run mixture and collision-pressure shifted singular tails | proved |
-| [BGS-TRACE-1829](mathematics/fixed-map/pinned-compatible-surgery.md) | Exact compatible-grid analytic comparison with prescribed pin levels and stable regularity-controlled one-step reconstruction | proved |
-| [BGS-TRACE-1828](mathematics/fixed-map/optional-dual-port-transport-speeds.md) | Exact local Lipschitz transport cost and pinned inverse-speed overlap sum rule | proved |
-| [BGS-TRACE-1827](mathematics/fixed-map/dual-port-carrier-hard-counts.md) | Exact dual-port hard-count reciprocity, Haar-carrier transfer and sharp adjoint pinned obstruction | proved |
-| [BGS-TRACE-1826](mathematics/fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md) | Complete positive polynomial singular plateau and Renyi pressure slope for the hard monitored map | proved |
-| [BGS-TRACE-1825](mathematics/fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md) | Simultaneous all-order rank approximation and a stopped fractal Weyl upper bound for the actual hard monitor | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

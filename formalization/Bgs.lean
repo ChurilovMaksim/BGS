@@ -746,3 +746,8 @@ import Bgs.HardMonitorExteriorClockFinite
 import Bgs.HardMonitorMatricialBallFinite
 import Bgs.HardMonitorNumericalRangeFinite
 import Bgs.HardMonitorRobinClockFinite
+
+import Bgs.ActualEndpointPrefixGuard
+import Bgs.NativeHolonomyParityGuard
+import Bgs.PrefixAbelEnergyFinite
+import Bgs.StaticExteriorOccupancyGuard

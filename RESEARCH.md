@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Static one-body and signed-ray criteria:** TRACE1841–1848 give operator-level exterior transfer, stationary incidence, sparse amplitude UI, explicit parity endpoint holonomy, exact harmonic-prefix domination and radial equivalence/extremizers. The literal finite prefix is controlled through level 25, but neither an asymptotic native weak prefix nor microscopic canonical cancellation has been shown.
+
+
 **Monitored shifted thresholds and spatial compression:** TRACE1836–1840 give sharp two-sided shifted singular counts and interior/exterior crossover laws, a directional Hermitian edge, and exact one-step matrix-ball universality of sharp order. They do not imply complex eigenvalue lower counts or a pinned unmonitored trace.
 
 

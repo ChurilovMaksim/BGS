@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[ActualEndpointPrefixGuard](Bgs/ActualEndpointPrefixGuard.lean), [NativeHolonomyParityGuard](Bgs/NativeHolonomyParityGuard.lean), [PrefixAbelEnergyFinite](Bgs/PrefixAbelEnergyFinite.lean), [StaticExteriorOccupancyGuard](Bgs/StaticExteriorOccupancyGuard.lean) check finite constituents of TRACE1841–1848, not full analytic operator proofs or the unmonitored BGS target.
+
+
 [HardMonitorColoredEdgeFinite](Bgs/HardMonitorColoredEdgeFinite.lean), [HardMonitorExteriorClockFinite](Bgs/HardMonitorExteriorClockFinite.lean), [HardMonitorMatricialBallFinite](Bgs/HardMonitorMatricialBallFinite.lean), [HardMonitorNumericalRangeFinite](Bgs/HardMonitorNumericalRangeFinite.lean), [HardMonitorRobinClockFinite](Bgs/HardMonitorRobinClockFinite.lean) check finite constituents of TRACE1836–1840, not the native asymptotic propagation or the full analytical operator laws.
 
 

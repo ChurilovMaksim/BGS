@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open:** the native pre-Heisenberg harmonic energy O(N) or o(Nlog N), actual Palm UI and the long-clock signed canonical/one-body BGS law are not supplied by these scoped criteria.
+
+
 **Still open:** the unmonitored pinned form factor and matching algebraic resonance counts. A sharp shifted singular count or exact one-step spatial matrix ball is not an invariant target simulation or an identification of complex eigenvalues.
 
 
