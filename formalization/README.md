@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[SuperlinearMesoscopicSieveFinite](Bgs/SuperlinearMesoscopicSieveFinite.lean) check finite constituents of TRACE1854, not full analytic operator proofs or the unmonitored BGS target.
+
+
 [OrbitPackedProductQuasimodesFinite](Bgs/OrbitPackedProductQuasimodesFinite.lean) check finite constituents of TRACE1853, not full analytic operator proofs or the unmonitored BGS target.
 
 

@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1854](fixed-map/native_superlinear_winding_mesoscopic_all_phase_sieve.md) Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation. All within their stated scopes.
+
+
 [TRACE-1853](fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md) Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity. All within their stated scopes.
 
 
@@ -1131,7 +1134,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1771 registered claims: 1698 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1772 registered claims: 1699 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1298,7 +1301,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1661 claims)
+### TRACE family (1662 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2963,5 +2966,6 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1851` | **PROVED** | Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace |
 | `BGS-TRACE-1852` | **PROVED** | All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity |
 | `BGS-TRACE-1853` | **PROVED** | Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity |
+| `BGS-TRACE-1854` | **PROVED** | Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

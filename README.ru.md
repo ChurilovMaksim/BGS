@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1771 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1853.**
-Доказано в заявленном объёме: 1698; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
+**1772 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1854.**
+Доказано в заявленном объёме: 1699; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1854](mathematics/fixed-map/native_superlinear_winding_mesoscopic_all_phase_sieve.md) | Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation | proved |
 | [BGS-TRACE-1853](mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md) | Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity | proved |
 | [BGS-TRACE-1852](mathematics/fixed-map/native_all_phase_commuting_product_quasimodes.md) | All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity | proved |
 | [BGS-TRACE-1851](mathematics/fixed-map/native_moving_monomial_collision_quasimodes.md) | Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace | proved |
@@ -143,7 +144,6 @@ $$
 | [BGS-TRACE-1841](mathematics/fixed-map/native-static-exterior-occupancy-trace-norm.md) | Actual native static-exterior radial resolvent and Gram trace-norm transfer and equivalent Palm occupancy test | proved |
 | [BGS-TRACE-1840](mathematics/fixed-map/hard-monitor-exact-matricial-ball-universality.md) | Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression | proved |
 | [BGS-TRACE-1839](mathematics/fixed-map/hard-monitor-numerical-range-scalar-compressions.md) | Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions | proved |
-| [BGS-TRACE-1838](mathematics/fixed-map/hard-monitor-two-sided-clock-exterior-floor.md) | Full compact annular Jordan clock and exterior resolvent-floor counting transition | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
