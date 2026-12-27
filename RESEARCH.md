@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Fixed-strength quantum constraints and realizations:** TRACE-1809, TRACE-1810, TRACE-1811, TRACE-1812, TRACE-1813, TRACE-1814 strengthen exact and conditional tensor constraints, construct actual qualitative nonpair near-charge realizations, and quantify selected Schmidt/pair-clock obstructions. No unconditional higher-copy Heisenberg Haar or pinned scalar asymptotic.
+
+
 **Fixed-physical monitored leakage and harmonic Schur laws:** TRACE-1800, TRACE-1801, TRACE-1802, TRACE-1803, TRACE-1804, TRACE-1805, TRACE-1806, TRACE-1807, TRACE-1808 provide strict finite algebraic monitored leakage, conditional quantitative readout and moving-gap reduction, coherent exact-charge structural gaps, and stronger all-depth compatible weak harmonic Schur entry/complex phase laws. No unconditional broad monitored degree-two gap or pinned scalar asymptotic.
 
 

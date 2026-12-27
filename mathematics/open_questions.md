@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open actual pin:** finite exact charge/sublattice and near-mode constraints, qualitative quantum nonpair realizations, and logarithmic Schmidt delocalization do not furnish the broad two-copy polylog monitored half-gap or evaluate native microscopic law/canonical energy. No transfer from conditional to pinned scalar.
+
+
 **Still open actual pin:** strict finite broad leakage is not a quantitative loss, and exact single-charge structural gaps do not imply near-charge coercivity. Better harmonic Schur and entry laws remain compatible weak-strength conditional; no fixed-strength pin evaluation or canonical energy.
 
 

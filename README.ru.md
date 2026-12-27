@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1726 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1808.**
-Доказано в заявленном объёме: 1653; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
+**1732 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1814.**
+Доказано в заявленном объёме: 1659; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1814](mathematics/fixed-map/native-quantitative-schmidt-delocalization-inverse-power.md) | Actual inverse-power near-mode operator-Schmidt delocalization with explicit growing-rank stability | proved |
+| [BGS-TRACE-1813](mathematics/fixed-map/native-bounded-schmidt-collective-joint-gap.md) | Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stabilization | proved |
+| [BGS-TRACE-1812](mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md) | Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law | proved |
+| [BGS-TRACE-1811](mathematics/fixed-map/native-projective-anchor-and-product-tensor-gap.md) | Actual phase-uniform projective one-copy anchor gap and product-tensor exclusion | proved |
+| [BGS-TRACE-1810](mathematics/fixed-map/native-pair-clock-window-commutator-cost.md) | Exact finite-log sine-window independent pair-clock coherence cost and leading classical nonpair obstruction | proved |
+| [BGS-TRACE-1809](mathematics/fixed-map/native-dyadic-sublattice-spectator-clock-intersection.md) | Actual dyadic torsion-cycle phase gaps, spectator uniformity and sharper independent subset-clock intersection pairing | proved |
 | [BGS-TRACE-1808](mathematics/fixed-map/native-unbalanced-harmonic-chosen-gauge-complex-law.md) | Scalar-safe full-cover unequal-slot harmonic compatible channels and chosen matrix gauge raw complex Gaussian trace and fixed-entry laws | proved |
 | [BGS-TRACE-1807](mathematics/fixed-map/native-holonomy-centered-eigenbasis-spreading.md) | Centered actual fixed-winding eigenbasis spreading, sharp inverse participation and coherent distinct-pair exchange suppression | proved |
 | [BGS-TRACE-1806](mathematics/fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md) | Actual broad monitored tensor survivor marginal flatness and conditional reduction of all moving two-copy gaps to zero center | proved |
@@ -138,12 +144,6 @@ $$
 | [BGS-TRACE-1801](mathematics/fixed-map/native-broad-monitor-exact-logarithmic-leakage.md) | Literal all-offset coherent broad total-label monitored strict logarithmic leakage at every nonzero algebraic strength | proved |
 | [BGS-TRACE-1800](mathematics/fixed-map/native-large-beta-layer-cake-escape.md) | Actual fixed-physical large-strength layer-cake Fourier escape and direct complete conditioned Haar gap transfer | proved |
 | [BGS-TRACE-1799](mathematics/fixed-map/native-second-clock-protected-parity-oscillation.md) | Actual fixed physical second-clock coherent Walsh parity projection and dimension-tower oscillation | proved |
-| [BGS-TRACE-1798](mathematics/fixed-map/fixed-physical-arithmetic-cover-obstruction.md) | Fixed physical hidden arithmetic-cover spectral obstructions with trivial commuting affine centralizer | proved |
-| [BGS-TRACE-1797](mathematics/fixed-map/native-complete-channel-absolute-pin-information-barrier.md) | Exact complete-channel trace-norm no-pin-gain for uniform and positively marked native compatible averages | proved |
-| [BGS-TRACE-1796](mathematics/fixed-map/native-conditioned-moment-entropy-pin-envelope.md) | Sharp entropy-scale conditional scalar Haar moment pin envelope and all-orders positive-moment sensitivity barrier | proved |
-| [BGS-TRACE-1795](mathematics/fixed-map/native-joint-late-alternative-extremes.md) | Ordered late native alternative extremes, canonical ensemble concentration and nonlinear original-intensity estimator obstruction | proved |
-| [BGS-TRACE-1794](mathematics/fixed-map/native-joint-all-qhalf-field-distinction.md) | Actual q-half Jacobi residue tower gives alternate-only secular branch and full original-relative joint phase independence | proved |
-| [BGS-TRACE-1793](mathematics/fixed-map/native-joint-all-p-galois-phase-independence.md) | Simultaneous native p-half and all cyclotomic projective relative phase laws by distinct secular splitting fields | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

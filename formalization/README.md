@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[NativeBoundedSchmidtFinite](Bgs/NativeBoundedSchmidtFinite.lean), [NativeDyadicClockIntersectionFinite](Bgs/NativeDyadicClockIntersectionFinite.lean), [NativePairClockWindowFinite](Bgs/NativePairClockWindowFinite.lean), [NativeProjectiveAnchorFinite](Bgs/NativeProjectiveAnchorFinite.lean), [NativeQuadraticCompressionFinite](Bgs/NativeQuadraticCompressionFinite.lean), [NativeQuadraticShadowSchmidtFinite](Bgs/NativeQuadraticShadowSchmidtFinite.lean), [NativeQuantitativeSchmidtFinite](Bgs/NativeQuantitativeSchmidtFinite.lean), [NativeQuantumNonpairJoiningFinite](Bgs/NativeQuantumNonpairJoiningFinite.lean), [NativeUniformPairWindowFinite](Bgs/NativeUniformPairWindowFinite.lean), [NonpairPolynomialSchmidtFinite](Bgs/NonpairPolynomialSchmidtFinite.lean) are finite arithmetic and exact identity gates only, not full formalizations of analytic results.
+
+
 [BroadMonitorExactLeakageFinite](Bgs/BroadMonitorExactLeakageFinite.lean), [BroadSurvivorMovingFinite](Bgs/BroadSurvivorMovingFinite.lean), [HarmonicJointEntryCDFFinite](Bgs/HarmonicJointEntryCDFFinite.lean), [HarmonicSchurGenusFinite](Bgs/HarmonicSchurGenusFinite.lean), [HarmonicSchurRepeatedFinite](Bgs/HarmonicSchurRepeatedFinite.lean), [NativeEvenWindingGapFinite](Bgs/NativeEvenWindingGapFinite.lean), [NativeLargeBetaEscapeFinite](Bgs/NativeLargeBetaEscapeFinite.lean), [NativePrimitiveCollectiveChargeFinite](Bgs/NativePrimitiveCollectiveChargeFinite.lean), [UnbalancedHarmonicFinite](Bgs/UnbalancedHarmonicFinite.lean) are finite arithmetic and exact identity gates only, not full formalizations of analytic results.
 
 

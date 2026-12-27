@@ -1,0 +1,47 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": true,
+  "claims": [
+    {
+      "id": "1811",
+      "proof": "native-projective-anchor-and-product-tensor-gap.md",
+      "title": "Actual phase-uniform projective one-copy anchor gap and product-tensor exclusion",
+      "dependencies": [
+        "1296",
+        "1297",
+        "1551",
+        "1613"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary fixed-holonomy Q,R_(7,0),R_(0,1). On traceless one-copy HS, independent arbitrary scalar phases \u03b6,\u03b11,\u03b12 have uniform summed residual \u2265c/log N. Exact covariance and finite fixed-word multiplication force the phases near four sign characters; positive left/right matrix moduli and nonzero normalized native traces exclude every nontrivial sign. For fixed r, normalized pure product operator tensors have distance to scalar tensor line O_r(log N times actual collective clock-and-anchor residual), hence Haar-complementary product tensors exhibit logarithmic joint gap. Near-product variant includes explicit norm perturbation error. No arbitrary entangled near-charge, collective all-sector or pin conclusion; fixed strength constants only.",
+      "evidence": [
+        "audit-native-projective-anchor-and-product-tensor-gap-arithmetic.md",
+        "audit-native-projective-anchor-and-product-tensor-gap-gibbs.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-projective-anchor-product-replay.py",
+          "dest": "verify_neumann_native_projective_anchor_product.py"
+        },
+        {
+          "file": "audit-native-projective-anchor-product-replay.py",
+          "dest": "verify_neumann_native_projective_anchor_product_independent.py"
+        }
+      ],
+      "lean": [
+        "NativeProjectiveAnchorFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    }
+  ],
+  "sha256": {
+    "native-projective-anchor-and-product-tensor-gap.md": "7d53efe4f3d79ca85f3eda22f3c71d6c1c3c5190099cbf61a7f794cbae890792",
+    "native-projective-anchor-product-replay.py": "20a344ed74019d587029a84f4bb5d07231ab716b40e77a77117b4f2dd844f511",
+    "NativeProjectiveAnchorFinite.lean": "51db355ec10622806c5a32c2bf89e08535524f88d6d41444384fc11e03cfd349",
+    "audit-native-projective-anchor-and-product-tensor-gap-arithmetic.md": "6efa372d196cc0a76acf03b5b41e34f686ce8a95a6131d692601732961511869",
+    "audit-native-projective-anchor-and-product-tensor-gap-gibbs.md": "e86d64b863abe8ce1cc3e69cfbeba1cdb9a7ffaa7bf9d7b7c55bb1d52c40d244",
+    "audit-native-projective-anchor-product-replay.py": "f8e95a5b1b4dd0e3863f26f7509f9f60ce29f65f86e72e13be2534da7043b102"
+  },
+  "note": "Root allocation 1811; exact arithmetic and Gibbs independent analytic PASS, independent replay, author finite replay and Std-only Lean arithmetic kernel PASS (no axioms). No new direct external premise."
+}

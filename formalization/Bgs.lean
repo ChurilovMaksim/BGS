@@ -700,3 +700,14 @@ import Bgs.NativeEvenWindingGapFinite
 import Bgs.NativeLargeBetaEscapeFinite
 import Bgs.NativePrimitiveCollectiveChargeFinite
 import Bgs.UnbalancedHarmonicFinite
+
+import Bgs.NativeBoundedSchmidtFinite
+import Bgs.NativeDyadicClockIntersectionFinite
+import Bgs.NativePairClockWindowFinite
+import Bgs.NativeProjectiveAnchorFinite
+import Bgs.NativeQuadraticCompressionFinite
+import Bgs.NativeQuadraticShadowSchmidtFinite
+import Bgs.NativeQuantitativeSchmidtFinite
+import Bgs.NativeQuantumNonpairJoiningFinite
+import Bgs.NativeUniformPairWindowFinite
+import Bgs.NonpairPolynomialSchmidtFinite
