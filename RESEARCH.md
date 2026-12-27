@@ -1,5 +1,8 @@
 # BGS research brief
 
+28 December eighteenth wave: strict 41-adic unique-center static signed seam; arbitrary projective spectator stable actual affine mixing, uniform exact gauge cocycle phase, sharp cubic RMS transfer, explicit logarithmic phase stability. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December seventeenth wave: actual closed translated literal kick bridge and mixed actual-bare gap, complete displacement affinity floor, weighted Gram Abel and rare-cluster comparator, arbitrary weighted soft deletion, exact proper-period cyclic fold, arithmetic bare stability at enlarged vanishing coupling. Native full signed target remains open; see exact scope in claims registry.
 
 

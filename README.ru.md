@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1888 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1973.**
-Доказано в заявленном объёме: 1817; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1894 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1979.**
+Доказано в заявленном объёме: 1823; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1979](mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md) | Actual polynomial-index arithmetic subgroup affine monitor design in prescribed digit cosets | proved |
+| [BGS-TRACE-1978](mathematics/fixed-map/native_quantitative_logarithmic_generator_phase_weak_transfer.md) | Explicit logarithmic generator-phase weak transfer from native energy diagonal arc escape | proved |
+| [BGS-TRACE-1977](mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md) | Sharp cubic microscopic crowding moment criterion for canonical stability under RMS eigenphase transport | proved |
+| [BGS-TRACE-1976](mathematics/fixed-map/native_uniform_gauge_cocycle_phase_and_exact_phase_conditioned_complex_gaussian.md) | Actual exact gauge cocycle phase uniformity and complex Gaussian conditional on any phase subset | proved |
+| [BGS-TRACE-1975](mathematics/fixed-map/native_stable_actual_affine_gap_arbitrary_bare_spectator_and_joint_decoupling.md) | Stable actual affine collective gap and joint decoupling with arbitrary projective bare spectators | proved |
+| [BGS-TRACE-1974](mathematics/fixed-map/native_prime_power_unique_center_and_signed_static_difference_seam.md) | Exact 41-adic proper-period unique-center static signed Sym/Alt difference seam | proved |
 | [BGS-TRACE-1973](mathematics/fixed-map/native_bare_super_planck_canonical_stability.md) | Actual 41-adic bare super-Planck canonical stability at polynomially enlarged vanishing coupling | proved |
 | [BGS-TRACE-1972](mathematics/fixed-map/native_proper_period_displacement_exact_cyclic_difference_fold.md) | Actual proper-period W6 displacement subgroup exact cyclic difference fold | proved |
 | [BGS-TRACE-1971](mathematics/fixed-map/native_arbitrary_weighted_soft_marker_nuclear_deletion.md) | Actual arbitrary weighted soft marker nuclear bound and low-defect canonical deletion | proved |
@@ -138,12 +144,6 @@ $$
 | [BGS-TRACE-1966](mathematics/fixed-map/native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md) | Native signed incidence atom overlap and staggered collective monitor gap | proved |
 | [BGS-TRACE-1965](mathematics/fixed-map/native_asynchronous_subset_monitor_window_gap.md) | Native asynchronous overlapping subset monitor windows and fuzzy signed calendar gap | proved |
 | [BGS-TRACE-1964](mathematics/fixed-map/native_uniform_mixed_sign_affine_collective_calendar_gap.md) | Uniform native mixed-sign collective affine logarithmic gap | proved |
-| [BGS-TRACE-1963](mathematics/fixed-map/native_generator_phase_brownian_weighted_dyson_residual.md) | Exact native generator-phase Brownian weighted Dyson residual and local overlap criterion | proved |
-| [BGS-TRACE-1962](mathematics/fixed-map/native_equal_clock_complete_displacement_joint_phase_law.md) | Actual equal-clock full displacement joint phase law and adaptive signed phase response | proved |
-| [BGS-TRACE-1961](mathematics/fixed-map/native_static_bare_comb_canonical_nonvanishing.md) | Actual static exterior stationary multiplicity comb and canonical finite nonvanishing | proved |
-| [BGS-TRACE-1960](mathematics/fixed-map/native_overlapping_subset_collective_monitor_atom_gap.md) | Uniform simultaneous overlapping-subset collective affine monitor gap via exact membership atom invariant angle | proved |
-| [BGS-TRACE-1959](mathematics/fixed-map/native_diffuse_phase_dephasing_rate_limit.md) | Quantitative limits of native diffuse phase dephasing from microscopic diffusion and covariance budgets | proved |
-| [BGS-TRACE-1958](mathematics/fixed-map/native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md) | Actual W6 radical coherent autocorrelation and retained distinct-geometric signed cross nonvanishing | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

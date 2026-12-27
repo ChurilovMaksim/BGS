@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "9bc9bc4d264e3ab884c5969cddf0eaaa62ffde29bfa35d3c00ee4c5cf5db6691",
+  "registry_sha256": "c744fb4f479a2788e4286b99489aee54bd15f68b32a21bfaecb30edfdf699697",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1888,
-    "claim_sources": 1647,
-    "claims_with_prose_locator": 1744,
+    "claims": 1894,
+    "claim_sources": 1653,
+    "claims_with_prose_locator": 1750,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1883,
+    "claims_with_either_locator": 1889,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2258,
-    "topic_paths_without_direct_registered_claim": 622
+    "maintained_topic_paths": 2265,
+    "topic_paths_without_direct_registered_claim": 623
   },
   "claims": [
     {
@@ -80407,11 +80407,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 109153
+          "line": 109158
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 109204
+          "line": 109209
         }
       ],
       "primary_source_locators": [],
@@ -80457,7 +80457,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 109240
+          "line": 109245
         }
       ],
       "primary_source_locators": [],
@@ -80497,7 +80497,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 109292
+          "line": 109297
         }
       ],
       "primary_source_locators": [],
@@ -80539,7 +80539,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 109350
+          "line": 109355
         }
       ],
       "primary_source_locators": [],
@@ -80564,6 +80564,251 @@
         "formalization/Bgs/NativeBareSuperPlanckCanonicalFinite.lean"
       ],
       "registered_boundary": "Genuine native vanishing-coupling arithmetic corridor on odd 41-adic tower: exact split Fourier Weyl orbit overlap and coboundary norm/HS commutator bounds, simultaneous max/RMS eigenangle match, bare cubic multiplicity, good-bad kernel derivative estimate yields V_N(U(t_N))=V_N(M_N)+o(1) for N²|t_N|=o((N²/logN)^(1/7)), bare limit exceeds 8/3. Uniform in this physical vanishing range only, not fixed literal coupling.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1974",
+      "state": "proved",
+      "title": "Exact 41-adic proper-period unique-center static signed Sym/Alt difference seam",
+      "source": "mathematics/fixed-map/native_prime_power_unique_center_and_signed_static_difference_seam.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 109441
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-684",
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-1972"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eighteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/general/prime_power_unique_center_signed_seam_lean_replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/general/prime_power_unique_center_signed_seam_replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/holonomy/audit_native_prime_power_unique_center_and_signed_static_difference_seam.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_prime_power_unique_center_and_signed_static_difference_seam.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePrimePowerUniqueCenterSignedSeamFinite.lean"
+      ],
+      "registered_boundary": "Exact 41-adic polynomial center kernel valuations and unique-center cases, genuinely static broad difference monitor trace with cyclic seam; for k=2 exact Sym/Alt trace difference with scalar subtraction. Actual retained primitive distinct-geometric proper-period displacement score agrees up to exponential error using exact W17 repeated subgroup block (not arbitrary signed deletion). Broad long-time signed trace estimate remains open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1975",
+      "state": "proved",
+      "title": "Stable actual affine collective gap and joint decoupling with arbitrary projective bare spectators",
+      "source": "mathematics/fixed-map/native_stable_actual_affine_gap_arbitrary_bare_spectator_and_joint_decoupling.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 109517
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 109583
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1940",
+        "BGS-TRACE-1964",
+        "BGS-TRACE-1967",
+        "BGS-TRACE-1968"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eighteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/handoff/stable-spectator-replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/handoff/stable-spectator-lean-replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/root/independent_spectator_cocycle_subgroup_cubic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_stable_actual_affine_gap_arbitrary_bare_spectator.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/StableActualAffineBareSpectatorFinite.lean"
+      ],
+      "registered_boundary": "Actual all-fixed-order affine complementary log gap stable under arbitrary dimension and degree of projective spectator with order-N observed subgroup and scalar mixed commutator; exact shifted spectral block lifts and operator-valued low-mode Duhamel, actual marginal logarithmic drift. Exact conditional calendar decoupling of projected actual Haar law from arbitrary spectator expectation. Separate fixed-degree corollary suppresses either individual nonzero actual or bare central charge. No transfer to fixed unmarked pin.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1976",
+      "state": "proved",
+      "title": "Actual exact gauge cocycle phase uniformity and complex Gaussian conditional on any phase subset",
+      "source": "mathematics/fixed-map/native_uniform_gauge_cocycle_phase_and_exact_phase_conditioned_complex_gaussian.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 109600
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1967",
+        "BGS-TRACE-1968",
+        "BGS-TRACE-1975"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eighteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/handoff/uniform-gauge-phase-replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/handoff/uniform-gauge-phase-lean-replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/root/independent_spectator_cocycle_subgroup_cubic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_uniform_gauge_cocycle_phase_and_exact_phase_conditioned_gaussian.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/UniformGaugeCocyclePhaseConditioningFinite.lean"
+      ],
+      "registered_boundary": "Exact closed translated literal kick gauge path quadratic cocycle Gamma on free arithmetic coordinates with sparse anchors, composite odd modulus local quadratic Gauss Cauchy yields exponentially uniform Nth-root phase. Uniform arbitrary-degree bare spectator unit matrix coefficients give joint actual Gaussian independent of Gamma, conditioned on any phase subset or single exact phase. Genuine translated-kick ensemble, not deterministic zero gauge path.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1977",
+      "state": "proved",
+      "title": "Sharp cubic microscopic crowding moment criterion for canonical stability under RMS eigenphase transport",
+      "source": "mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 109654
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1953",
+        "BGS-TRACE-1973"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eighteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/spectral/native_rms_canonical_transfer_lean_replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/spectral/native_rms_canonical_transfer_replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/root/independent_spectator_cocycle_subgroup_cubic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_rms_canonical_transfer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRmsCanonicalTransferFinite.lean"
+      ],
+      "registered_boundary": "General matched unitary spectra canonical squared trace stability for unfolded RMS e→0 under source cubic unit-bin occupancy moment O(N), no max displacement or destination crowding; explicit p<3 sharpness counterexamples. Actual native 41-adic bare corridor sharpened to |t|=o(N^-5/3) using arithmetic RMS bound and exact bare moments. Fixed literal τ not covered unless additional crowding and RMS hypotheses proved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1978",
+      "state": "proved",
+      "title": "Explicit logarithmic generator-phase weak transfer from native energy diagonal arc escape",
+      "source": "mathematics/fixed-map/native_quantitative_logarithmic_generator_phase_weak_transfer.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 109717
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1380",
+        "BGS-TRACE-1447",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1477",
+        "BGS-TRACE-1953",
+        "BGS-TRACE-1959",
+        "BGS-TRACE-1963",
+        "BGS-TRACE-1970"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eighteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/holonomy/log_phase_transfer_replay.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/holonomy/log_phase_transfer_lean_replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/general/independent_quantitative_logarithmic_generator_phase_transfer_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_quantitative_generator_phase_weak_transfer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeQuantitativeGeneratorPhaseWeakTransferFinite.lean"
+      ],
+      "registered_boundary": "Actual literal generator-phase family quantitative old arc projection trace O(N/log N), direct duality on moving full commutant gives RMS transfer covariance bound and independent bounded phase b=o(sqrt logN) at perturbation b/N. Deterministic high-dimensional phase subspace quantitative rank/amplitude. Conditional weak common-origin law and DLR residual stability only; no DLR derivation or actual positive weighted cap.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1979",
+      "state": "proved",
+      "title": "Actual polynomial-index arithmetic subgroup affine monitor design in prescribed digit cosets",
+      "source": "mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 109765
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1940",
+        "BGS-TRACE-1941",
+        "BGS-TRACE-1957",
+        "BGS-TRACE-1964"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_eighteenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/carry/subgroup-replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/carry/subgroup-lean-replay.txt",
+        "evidence/research/hilbert_eighteenth_wave_20261228/originals/eighteenth-packet/root/independent_spectator_cocycle_subgroup_cubic_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_polynomial_subgroup_affine_monitor.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ArithmeticSubgroupAffineMonitorFinite.lean"
+      ],
+      "registered_boundary": "Actual arithmetic mark subgroup h|N with h≤N^β, β<1/2, growing modulus K=N/h, arbitrary per-date low digit cosets and affine-conditioned high digits. High-carrier quantum commutator phase cancellation gives limiting multiset support, quantitative low Weyl grid estimates and actual logarithmic distance drift yield balanced uniform log² and unbalanced strict affine triple gaps. Genuine polynomial-index separated arithmetic coarse masks, not contiguous aperture or unrestricted pin.",
       "closure_condition": null
     }
   ],
@@ -88316,6 +88561,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_mixed_affine_individual_central_charge_corollary.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_mixed_conductor_polynomial_preimages.md",
       "topics": [
         "fixed-map"
@@ -88758,6 +89010,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1979"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md",
       "topics": [
         "fixed-map"
@@ -88890,6 +89151,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1516"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_prime_power_unique_center_and_signed_static_difference_seam.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1974"
       ]
     },
     {
@@ -89050,6 +89320,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1457"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_quantitative_logarithmic_generator_phase_weak_transfer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1978"
       ]
     },
     {
@@ -89361,6 +89640,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1019"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1977"
       ]
     },
     {
@@ -89704,6 +89992,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1430"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_stable_actual_affine_gap_arbitrary_bare_spectator_and_joint_decoupling.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1975"
       ]
     },
     {
@@ -90264,6 +90561,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1256"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_uniform_gauge_cocycle_phase_and_exact_phase_conditioned_complex_gaussian.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1976"
       ]
     },
     {
