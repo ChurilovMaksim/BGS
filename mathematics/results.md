@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1836](fixed-map/hard-monitor-unit-edge-colored-sharp-rank.md) Sharp unit-circle shifted singular count without logarithmic prefactor loss by coloring native histories; [TRACE-1837](fixed-map/hard-monitor-uniform-jordan-clock-robin-crossover.md) Phase-uniform interior Jordan-clock count and oscillatory, critical and evanescent Robin crossover; [TRACE-1838](fixed-map/hard-monitor-two-sided-clock-exterior-floor.md) Full compact annular Jordan clock and exterior resolvent-floor counting transition; [TRACE-1839](fixed-map/hard-monitor-numerical-range-scalar-compressions.md) Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions; [TRACE-1840](fixed-map/hard-monitor-exact-matricial-ball-universality.md) Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression. All within their stated scopes.
+
+
 [TRACE-1832](fixed-map/hard-monitor-strict-subcubic-inverse-log-squared.md) Strictly subcubic algebraic count in an inverse-log-squared annulus of the actual hard Green monitor; [TRACE-1833](fixed-map/hard-monitor-time-tapered-strict-subcubic-singular-rank.md) Strictly subcubic singular-rank approximation after a squared-logarithmic time, with a Parry-word transfer application; [TRACE-1834](fixed-map/hard-monitor-interior-polynomial-pseudospectral-count.md) Two-sided polynomial-resolution pseudospectral count at fixed interior radius for the literal hard monitor; [TRACE-1835](fixed-map/hard-monitor-unit-edge-logarithmic-resolution.md) Unit-circle logarithmic-resolution pseudospectral exponent for the actual hard monitor. All within their stated scopes.
 
 
@@ -1119,7 +1122,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1753 registered claims: 1680 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1758 registered claims: 1685 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1286,7 +1289,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1643 claims)
+### TRACE family (1648 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2933,5 +2936,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1833` | **PROVED** | Strictly subcubic singular-rank approximation after a squared-logarithmic time, with a Parry-word transfer application |
 | `BGS-TRACE-1834` | **PROVED** | Two-sided polynomial-resolution pseudospectral count at fixed interior radius for the literal hard monitor |
 | `BGS-TRACE-1835` | **PROVED** | Unit-circle logarithmic-resolution pseudospectral exponent for the actual hard monitor |
+| `BGS-TRACE-1836` | **PROVED** | Sharp unit-circle shifted singular count without logarithmic prefactor loss by coloring native histories |
+| `BGS-TRACE-1837` | **PROVED** | Phase-uniform interior Jordan-clock count and oscillatory, critical and evanescent Robin crossover |
+| `BGS-TRACE-1838` | **PROVED** | Full compact annular Jordan clock and exterior resolvent-floor counting transition |
+| `BGS-TRACE-1839` | **PROVED** | Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions |
+| `BGS-TRACE-1840` | **PROVED** | Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open:** the unmonitored pinned form factor and matching algebraic resonance counts. A sharp shifted singular count or exact one-step spatial matrix ball is not an invariant target simulation or an identification of complex eigenvalues.
+
+
 **Still open:** a matching algebraic lower count, a strictly subcubic fixed-radius algebraic upper bound, and control of the unmonitored signed pinned trace. The polynomial interior and logarithmic unit-edge laws count shifted singular values, not eigenvalues.
 
 
