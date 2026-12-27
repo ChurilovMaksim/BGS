@@ -1,5 +1,8 @@
 # BGS research brief
 
+28 December fifteenth wave: native equal-clock approximate piecewise affine pair deletion and half-density coverage, arithmetic radical retained W6 signed nonvanishing, sign-distinct fuzzy calendars, coarse short-window obstruction, overlapping subset collective atom gap. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December fourteenth wave: native equal-clock primitive reroot entropy, true symmetric half-orbit absolute deletion, exact generator-phase local rigidity, repeated-mark trace-power calendar mass and affine fuzzy calendars. Native full signed target remains open; see exact scope in claims registry.
 
 

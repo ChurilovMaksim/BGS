@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December fifteenth wave: native equal-clock approximate piecewise affine pair deletion and half-density coverage, arithmetic radical retained W6 signed nonvanishing, sign-distinct fuzzy calendars, coarse short-window obstruction, overlapping subset collective atom gap. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December fourteenth wave: native equal-clock primitive reroot entropy, true symmetric half-orbit absolute deletion, exact generator-phase local rigidity, repeated-mark trace-power calendar mass and affine fuzzy calendars. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1185,7 +1188,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1869 registered claims: 1798 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1875 registered claims: 1804 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1352,7 +1355,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1759 claims)
+### TRACE family (1765 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3115,5 +3118,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1952` | **PROVED** | Nearby simple unitary static-exterior Planck barrier and exact generator-phase family rigidity |
 | `BGS-TRACE-1953` | **PROVED** | Actual diffuse super-Planck generator-diagonal local spectral rigidity |
 | `BGS-TRACE-1954` | **PROVED** | Exact weak rank-port phase annealing retention of the native deterministic intensity |
+| `BGS-TRACE-1955` | **PROVED** | Exact native sign-distinct collective fuzzy Hamming-ball deletion with explicit invariant coefficient |
+| `BGS-TRACE-1956` | **PROVED** | Actual equal-clock approximate piecewise affine partner absolute deletion and half-density template coverage |
+| `BGS-TRACE-1957` | **PROVED** | Native coarse affine Ehrenfest-window near-survival on full permutation complement |
+| `BGS-TRACE-1958` | **PROVED** | Actual W6 radical coherent autocorrelation and retained distinct-geometric signed cross nonvanishing |
+| `BGS-TRACE-1959` | **PROVED** | Quantitative limits of native diffuse phase dephasing from microscopic diffusion and covariance budgets |
+| `BGS-TRACE-1960` | **PROVED** | Uniform simultaneous overlapping-subset collective affine monitor gap via exact membership atom invariant angle |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
