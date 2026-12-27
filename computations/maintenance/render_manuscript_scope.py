@@ -48,6 +48,7 @@ ESCAPES = {
     "→": r"\ensuremath{\to}", "∞": r"\ensuremath{\infty}",
     "∈": r"\ensuremath{\in}", "∤": r"\ensuremath{\nmid}",
     "≈": r"\ensuremath{\approx}", "∼": r"\ensuremath{\sim}",
+    "⊂": r"\ensuremath{\subset}", "∪": r"\ensuremath{\cup}", "Δ": r"\ensuremath{\Delta}",
     "×": r"\ensuremath{\times}", "±": r"\ensuremath{\pm}", "√": r"\ensuremath{\surd}",
     "¹": r"\textsuperscript{1}", "²": r"\textsuperscript{2}",
     "³": r"\textsuperscript{3}", "⁴": r"\textsuperscript{4}", "⁶": r"\textsuperscript{6}", "⁸": r"\textsuperscript{8}",

@@ -1,0 +1,100 @@
+{
+  "row": {
+    "id": "EXT-SCHENSTED-1961-LDS",
+    "title": "Longest Increasing and Decreasing Subsequences",
+    "authors": [
+      "C. Schensted"
+    ],
+    "identifier": "DOI:10.4153/CJM-1961-015-3",
+    "pinned_version": "Canadian Journal of Mathematics 13 (1961), 179–191; 13-page publisher journal PDF, Part I distinct integers",
+    "locator": "Part I, Lemma 3 and following note, printed p.182 (PDF index 3); Theorems 2–3, printed p.188 (PDF index 9); proof of Theorem 3, printed p.189 (PDF index 10)",
+    "dependency_role": "Exact finite distinct-permutation-to-tableau-pair counting and row-count/longest-decreasing-subsequence identity",
+    "mapping": "For the uniform permutation of r distinct labels, use the matching-shape standard-tableau-pair bijection; the probability of shape lambda is (f^lambda)^2/r!, and its row count is the longest decreasing subsequence. Combine with the already established internal Haar Schur–Weyl character identity a_{N,r}=sum_{lambda: length(lambda)<=N}(f^lambda)^2. The missing fraction 1-a_{N,r}/r! equals probability of a decreasing subsequence of length N+1. Elementary union bound over binom(r,N+1) position choices, each with probability 1/(N+1)!, gives exp(-N log N+O_C(N)) deficit uniformly r<=CN. The simple moment upper a_{N,r}<=r! is internal and does not require this leaf. No asymptotic longest-subsequence theorem, Tracy–Widom law, native Heisenberg moment estimate, local law or pin universality imported.",
+    "project_sources": [
+      "mathematics/fixed-map/native-conditioned-moment-entropy-pin-envelope.md",
+      "literature/schensted-linear-haar-moment-source-attribution.md"
+    ],
+    "checked_on": "2026-12-27",
+    "source_url": "https://doi.org/10.4153/CJM-1961-015-3",
+    "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_trace1799.json#EXT-SCHENSTED-1961-LDS"
+  },
+  "record": {
+    "id": "EXT-SCHENSTED-1961-LDS",
+    "checked_on": "2026-12-27",
+    "accepted_registry_fields": {
+      "title": "Longest Increasing and Decreasing Subsequences",
+      "authors": [
+        "C. Schensted"
+      ],
+      "identifier": "DOI:10.4153/CJM-1961-015-3",
+      "pinned_version": "Canadian Journal of Mathematics 13 (1961), 179–191; 13-page publisher journal PDF, Part I distinct integers",
+      "locator": "Part I, Lemma 3 and following note, printed p.182 (PDF index 3); Theorems 2–3, printed p.188 (PDF index 9); proof of Theorem 3, printed p.189 (PDF index 10)",
+      "dependency_role": "Exact finite distinct-permutation-to-tableau-pair counting and row-count/longest-decreasing-subsequence identity",
+      "mapping": "For the uniform permutation of r distinct labels, use the matching-shape standard-tableau-pair bijection; the probability of shape lambda is (f^lambda)^2/r!, and its row count is the longest decreasing subsequence. Combine with the already established internal Haar Schur–Weyl character identity a_{N,r}=sum_{lambda: length(lambda)<=N}(f^lambda)^2. The missing fraction 1-a_{N,r}/r! equals probability of a decreasing subsequence of length N+1. Elementary union bound over binom(r,N+1) position choices, each with probability 1/(N+1)!, gives exp(-N log N+O_C(N)) deficit uniformly r<=CN. The simple moment upper a_{N,r}<=r! is internal and does not require this leaf. No asymptotic longest-subsequence theorem, Tracy–Widom law, native Heisenberg moment estimate, local law or pin universality imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native-conditioned-moment-entropy-pin-envelope.md",
+        "literature/schensted-linear-haar-moment-source-attribution.md"
+      ],
+      "additional_uses": null
+    },
+    "identity_status": "verified",
+    "field_coverage": {
+      "title": "verified primary publisher article and PDF",
+      "authors": "verified C. Schensted",
+      "identifier": "verified DOI 10.4153/CJM-1961-015-3",
+      "version_date": "verified original journal volume 13 (1961), pages 179–191",
+      "theorem_locator": "independently checked complete primary publisher PDF Part I, Lemma 3 and Theorems 2–3 exact pages"
+    },
+    "source_observations": {
+      "primary_url": "https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/longest-increasing-and-decreasing-subsequences/B5098D9BC8B226C575402B971852C05E",
+      "primary_pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0008414X00013146",
+      "page_count": 13,
+      "metadata": {
+        "title": "Longest Increasing and Decreasing Subsequences",
+        "authors": [
+          "C. Schensted"
+        ],
+        "journal": "Canadian Journal of Mathematics",
+        "volume": 13,
+        "year": 1961,
+        "pages": "179–191",
+        "doi": "10.4153/CJM-1961-015-3"
+      },
+      "locator_checks": [
+        {
+          "locator": "Lemma 3 and following note",
+          "printed_page": 182,
+          "pdf_page_index": 3,
+          "observation": "Matching-shape ordered standard-tableau-pair bijection, count for each shape is square of the tableau count, distinct labels."
+        },
+        {
+          "locator": "Theorems 2 and 3",
+          "printed_page": 188,
+          "pdf_page_index": 9,
+          "observation": "Row count identifies longest decreasing subsequence and shape counts sum over the allowed numbers of rows/columns."
+        },
+        {
+          "locator": "Proof of Theorem 3",
+          "printed_page": 189,
+          "pdf_page_index": 10,
+          "observation": "Proof combines Lemma 3 and Theorems 1 and 2, confirming distinct-label shape count."
+        }
+      ],
+      "observation_method": "Two independent primary-source reviewers opened publisher metadata and full PDF text at exact printed pages, 27 December 2026. No PDF-byte digest or post-publication edition asserted."
+    },
+    "application_status": "scoped_application_checked",
+    "application_review": "For the uniform permutation of r distinct labels, use the matching-shape standard-tableau-pair bijection; the probability of shape lambda is (f^lambda)^2/r!, and its row count is the longest decreasing subsequence. Combine with the already established internal Haar Schur–Weyl character identity a_{N,r}=sum_{lambda: length(lambda)<=N}(f^lambda)^2. The missing fraction 1-a_{N,r}/r! equals probability of a decreasing subsequence of length N+1. Elementary union bound over binom(r,N+1) position choices, each with probability 1/(N+1)!, gives exp(-N log N+O_C(N)) deficit uniformly r<=CN. The simple moment upper a_{N,r}<=r! is internal and does not require this leaf. No asymptotic longest-subsequence theorem, Tracy–Widom law, native Heisenberg moment estimate, local law or pin universality imported. See literature/schensted-linear-haar-moment-source-attribution.md and evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-schensted-primary-leaf-exterior.md for primary-source and independent finite leaf review.",
+    "direct_claim_dependencies": [
+      "BGS-TRACE-1796"
+    ],
+    "transitive_claim_dependencies": []
+  },
+  "source_attribution_file": "schensted-linear-haar-moment-source-attribution.md",
+  "source_attribution_path": "literature/schensted-linear-haar-moment-source-attribution.md",
+  "independent_review": "audit-schensted-primary-leaf-exterior.md",
+  "epoch_scope_append": "Reviewed on 2026-12-27: EXT-SCHENSTED-1961-LDS pinned 1961 journal publication, Part I Lemma 3 p.182 and Theorems 2–3 pp.188–189, is expressly admitted only for the finite uniform-distinct-permutation/tableau LDS identity and its elementary linear-degree Haar factorial deficit application in TRACE-1796. See literature/schensted-linear-haar-moment-source-attribution.md and independent exact primary-source review. Prior 39 sealed contracts, historical amendments and all other admissions unchanged. No asymptotic longest-subsequence theorem or actual fixed-strength conditional/pin Haar law is admitted.",
+  "bibliography_key": "Schensted1961LDS",
+  "bibtex": "@article{Schensted1961LDS,\n  author = {Schensted, C.},\n  title = {Longest Increasing and Decreasing Subsequences},\n  journal = {Canadian Journal of Mathematics},\n  volume = {13},\n  pages = {179--191},\n  year = {1961},\n  doi = {10.4153/CJM-1961-015-3},\n}\n",
+  "tex_bibitem": "\\bibitem{Schensted1961LDS}\nC.~Schensted, \\emph{Longest Increasing and Decreasing Subsequences}, Canadian Journal of Mathematics 13 (1961), 179--191, doi:10.4153/CJM-1961-015-3.\n",
+  "bibliography_md": "## Finite longest decreasing subsequence counting for linear-degree Haar moments\n\nC. Schensted (1961), *Longest Increasing and Decreasing Subsequences*, Canadian Journal of Mathematics 13, 179–191, doi:10.4153/CJM-1961-015-3; [primary publisher PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0008414X00013146). Part I Lemma 3 (p.182) and Theorems 2–3 (pp.188–189) directly supply the finite distinct-permutation/tableau shape and LDS count for the reviewed TRACE1796 linear-degree Haar factorial comparison. No asymptotic longest-subsequence result is imported; see [scoped primary-source review](schensted-linear-haar-moment-source-attribution.md).\n"
+}
