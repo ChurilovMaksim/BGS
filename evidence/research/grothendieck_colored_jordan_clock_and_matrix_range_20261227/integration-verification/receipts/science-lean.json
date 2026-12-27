@@ -1,0 +1,79 @@
+{
+  "checked_commit": "d30dcf1d64f6f26e3d2e87d1921d939e1c65a347",
+  "checked_tree": "fc157d61774e609d0c898d3c14b007c2d1350314",
+  "engine": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Compiles the five exact canonical finite modules independently using the pinned Lean standard distribution, ensures #print axioms for every declared theorem and no sorryAx; not a full Lake project build.",
+  "modules": [
+    {
+      "module": "HardMonitorColoredEdgeFinite",
+      "canonical_sha256": "a1b20bc867874273f62701a956debb35bac2ee2faf740e1a30eb1c89a3663a9b",
+      "theorems": [
+        "longLagWitness",
+        "omittedMixedIndex",
+        "variableThresholdRank",
+        "colorWeightCap"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "3a7cfca8d511afd29af5641dd062c29893019e9ccf55ee5879b3917b2443c35b",
+      "checked": true
+    },
+    {
+      "module": "HardMonitorExteriorClockFinite",
+      "canonical_sha256": "723fbd50d7da670bed43af597480f9d393ec44f4bbb50c197ea969a165a1335d",
+      "theorems": [
+        "calibratedDispersion",
+        "paddedDrop",
+        "nonterminalPeak"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "195e96f49922e6fc4ae7a6bc0bbdd06ee48f8d713bc9f04b0ae3aa015703d6f7",
+      "checked": true
+    },
+    {
+      "module": "HardMonitorMatricialBallFinite",
+      "canonical_sha256": "ad2e6e4751abdc2c917b286ca0f55f72a0ec0f23c49bc4a117d57952495fc1e3",
+      "theorems": [
+        "mulAssoc",
+        "transposeProduct",
+        "nestedCompression",
+        "reflectionUnitary",
+        "combinedBudget",
+        "rankOneNotHermitianRankOne",
+        "oneStepNotPowers"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "b7745474b3477ede9002beae0d3060f4cfb82ae94fd521f7ed2b20b7fadaae6b",
+      "checked": true
+    },
+    {
+      "module": "HardMonitorNumericalRangeFinite",
+      "canonical_sha256": "134f051b4e5fc75a3fc29f1e4828afc441c4f08f1fb02060c66b89487499959a",
+      "theorems": [
+        "defectTelescope",
+        "pathRecurrence",
+        "twoDirichlet",
+        "gramDeficit",
+        "blochNorm",
+        "deletionBudget",
+        "nonEigenCompression"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "32015fd2066ea47533fce74782957524764a746e8f3b877ec74cdefb7382c34b",
+      "checked": true
+    },
+    {
+      "module": "HardMonitorRobinClockFinite",
+      "canonical_sha256": "a6b602d03385f1660b115450e79792d6eb568034f4523eed6b51b9509904bff2",
+      "theorems": [
+        "chebCassini",
+        "criticalBand",
+        "rayleighSlope"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "ceb4208dab8e01003b509fc7c865497044eff54df9ac671f223d239dfd2d239c",
+      "checked": true
+    }
+  ],
+  "passed_modules": 5,
+  "total_theorems": 24
+}

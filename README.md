@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1753 registered claims; latest TRACE: BGS-TRACE-1835.**
-Proved at stated scope: 1680; verification pending: 6; conditional: 24; open: 42; refuted: 1.
+**1758 registered claims; latest TRACE: BGS-TRACE-1840.**
+Proved at stated scope: 1685; verification pending: 6; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1840](mathematics/fixed-map/hard-monitor-exact-matricial-ball-universality.md) | Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression | proved |
+| [BGS-TRACE-1839](mathematics/fixed-map/hard-monitor-numerical-range-scalar-compressions.md) | Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions | proved |
+| [BGS-TRACE-1838](mathematics/fixed-map/hard-monitor-two-sided-clock-exterior-floor.md) | Full compact annular Jordan clock and exterior resolvent-floor counting transition | proved |
+| [BGS-TRACE-1837](mathematics/fixed-map/hard-monitor-uniform-jordan-clock-robin-crossover.md) | Phase-uniform interior Jordan-clock count and oscillatory, critical and evanescent Robin crossover | proved |
+| [BGS-TRACE-1836](mathematics/fixed-map/hard-monitor-unit-edge-colored-sharp-rank.md) | Sharp unit-circle shifted singular count without logarithmic prefactor loss by coloring native histories | proved |
 | [BGS-TRACE-1835](mathematics/fixed-map/hard-monitor-unit-edge-logarithmic-resolution.md) | Unit-circle logarithmic-resolution pseudospectral exponent for the actual hard monitor | proved |
 | [BGS-TRACE-1834](mathematics/fixed-map/hard-monitor-interior-polynomial-pseudospectral-count.md) | Two-sided polynomial-resolution pseudospectral count at fixed interior radius for the literal hard monitor | proved |
 | [BGS-TRACE-1833](mathematics/fixed-map/hard-monitor-time-tapered-strict-subcubic-singular-rank.md) | Strictly subcubic singular-rank approximation after a squared-logarithmic time, with a Parry-word transfer application | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1827](mathematics/fixed-map/dual-port-carrier-hard-counts.md) | Exact dual-port hard-count reciprocity, Haar-carrier transfer and sharp adjoint pinned obstruction | proved |
 | [BGS-TRACE-1826](mathematics/fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md) | Complete positive polynomial singular plateau and Renyi pressure slope for the hard monitored map | proved |
 | [BGS-TRACE-1825](mathematics/fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md) | Simultaneous all-order rank approximation and a stopped fractal Weyl upper bound for the actual hard monitor | proved |
-| [BGS-TRACE-1824](mathematics/fixed-map/hard-monitor-radial-bulk.md) | Algebraic radial bulk collapse, fixed-time Bernoulli singular law and nonnormality of the literal hard Green monitor | proved |
-| [BGS-TRACE-1823](mathematics/fixed-map/hard-monitor-capped-pressure-rank.md) | Capped expansion clocks and a super-half-Ehrenfest pressure law for near-unit singular ranks of the actual hard monitor | proved |
-| [BGS-TRACE-1822](mathematics/fixed-map/native-shadowed-schmidt-Pell-separation-refinement.md) | Actual effective operator-Schmidt delocalization with sharp exponential assigned Pell-cycle spacing | proved |
-| [BGS-TRACE-1821](mathematics/fixed-map/gibbs-integral-affine-factor-conditional-regularity-revised.md) | Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances | proved |
-| [BGS-TRACE-1820](mathematics/fixed-map/native-hard-monitor-logarithmic-pressure-rank-law.md) | Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

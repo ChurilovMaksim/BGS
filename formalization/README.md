@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[HardMonitorColoredEdgeFinite](Bgs/HardMonitorColoredEdgeFinite.lean), [HardMonitorExteriorClockFinite](Bgs/HardMonitorExteriorClockFinite.lean), [HardMonitorMatricialBallFinite](Bgs/HardMonitorMatricialBallFinite.lean), [HardMonitorNumericalRangeFinite](Bgs/HardMonitorNumericalRangeFinite.lean), [HardMonitorRobinClockFinite](Bgs/HardMonitorRobinClockFinite.lean) check finite constituents of TRACE1836–1840, not the native asymptotic propagation or the full analytical operator laws.
+
+
 [HardMonitorInteriorResolutionFinite](Bgs/HardMonitorInteriorResolutionFinite.lean), [HardMonitorUnitEdgeFinite](Bgs/HardMonitorUnitEdgeFinite.lean), [ParryWordTaperedFinite](Bgs/ParryWordTaperedFinite.lean), [StrictSubcubicInverseLogSquaredFinite](Bgs/StrictSubcubicInverseLogSquaredFinite.lean), [TimeTaperedSingularRankFinite](Bgs/TimeTaperedSingularRankFinite.lean) check finite constituents of TRACE1832–1835; the analytic operator and propagation proofs and the unmonitored BGS target are not fully formalized.
 
 

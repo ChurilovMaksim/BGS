@@ -1,0 +1,178 @@
+{
+  "checked_commit": "d30dcf1d64f6f26e3d2e87d1921d939e1c65a347",
+  "checked_tree": "fc157d61774e609d0c898d3c14b007c2d1350314",
+  "checks": [
+    {
+      "name": "registry",
+      "command": [
+        "computations/verification/scientific_registry_audit.py"
+      ],
+      "returncode": 0,
+      "output_sha256": "b364294a6236e813b05607370aa46fa93489efcb35b5b8a4481c891f3b91bf04"
+    },
+    {
+      "name": "metadata",
+      "command": [
+        "computations/verification/bibliographic_metadata_audit.py",
+        "--self-test"
+      ],
+      "returncode": 0,
+      "output_sha256": "a8723b26a3b3e8bf7f2d6053dcea5f69cc244e24133f13b32d90b25bf4631fde"
+    },
+    {
+      "name": "repository",
+      "command": [
+        "computations/verification/repository_audit.py"
+      ],
+      "returncode": 0,
+      "output_sha256": "197d1403b25a79462793357cd5700c87217b146eb72d193c7bf74f810018461c"
+    },
+    {
+      "name": "text",
+      "command": [
+        "computations/verification/text_control_audit.py"
+      ],
+      "returncode": 0,
+      "output_sha256": "1a42505db00fd87b236024ac4a4552838336183bf3a8474b65c43ce47017b0d0"
+    },
+    {
+      "name": "frozen",
+      "command": [
+        "computations/maintenance/frozen_packets.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "output_sha256": "523b8ca7883c579fb76a765f0a22490e38e05d7d5cf4ae76d1bc7265741347b3"
+    },
+    {
+      "name": "appendix",
+      "command": [
+        "computations/maintenance/render_appendix_a.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "output_sha256": "4ce73b828e9d4f920320281eb177240ed42317a4dceb16adfe5c45147ba23599"
+    },
+    {
+      "name": "references",
+      "command": [
+        "computations/maintenance/audit_manuscript_references.py",
+        "--check",
+        "--strict-labels"
+      ],
+      "returncode": 0,
+      "output_sha256": "d300a7b835dcfb45030ad78c1d720c168303bf0eb73712da963bcf7a82332f9f"
+    },
+    {
+      "name": "wave2-source",
+      "command": [
+        "computations/verification/wave2_portable_replay.py",
+        "--check-sources"
+      ],
+      "returncode": 0,
+      "output_sha256": "5b29705e725840c8ba67d53f413df48d12a405b71d02d0ea8222862620c97ea7"
+    },
+    {
+      "name": "wave3-source",
+      "command": [
+        "computations/verification/wave3_checked_replay.py",
+        "--check-sources"
+      ],
+      "returncode": 0,
+      "output_sha256": "c2b6593b1a9cf71f4d8c5deb55424a6f3da28cdfe2fa5fc3b51bb3af7bfe8e7d"
+    },
+    {
+      "name": "render_bibliography",
+      "command": [
+        "computations/maintenance/render_bibliography.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "output_sha256": "ea588207ecb962b9313dfaaeb55bbf2b12d7a3439a73d8891c798b7e64fbaeed"
+    },
+    {
+      "name": "render_claim_registry",
+      "command": [
+        "computations/maintenance/render_claim_registry.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "output_sha256": "ca57b079e313b85e314f167b8b2784cc10aadcdf7ec672b35a78d9065ad3dc5a"
+    },
+    {
+      "name": "render_errata",
+      "command": [
+        "computations/maintenance/render_errata.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "output_sha256": "4c0cee0495ac114569d0dc29c4b2d2ffec590d0b532696fa296de85e50e96efc"
+    },
+    {
+      "name": "render_research_views",
+      "command": [
+        "computations/maintenance/render_research_views.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "output_sha256": "77d8f3f326c3a4c06c05f9e6a853324a9dc2cdf600821ce85a2ab0f3638e6683"
+    },
+    {
+      "name": "render_status",
+      "command": [
+        "computations/maintenance/render_status.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "output_sha256": "c13d82bc335c4b8ca33961a4e133fd64824209af734e8257b816d8e74bce78b0"
+    },
+    {
+      "name": "render_results",
+      "command": [
+        "computations/maintenance/render_results.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "output_sha256": "a91233605418c179587c5f70dd78809b14cc1585911359a16e9be8fc834ad7dc"
+    },
+    {
+      "name": "render_manuscript_scope",
+      "command": [
+        "computations/maintenance/render_manuscript_scope.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "output_sha256": "201ceba143ca8beab2bc8fdfbef6194c7ab01a2e1dc5df1ce702159c86ccda3c"
+    },
+    {
+      "name": "sync_return_sections",
+      "command": [
+        "computations/maintenance/sync_return_sections.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "output_sha256": "a139b4c496c258d15356d7de93921ecab173e2e22dda58acd7146a65c49b639c"
+    },
+    {
+      "name": "sync_finite_orbit_section",
+      "command": [
+        "computations/maintenance/sync_finite_orbit_section.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "output_sha256": "14599067dac55e9109cffedcafa6ec58a624b54f4335d533a108656fcd3db494"
+    },
+    {
+      "name": "sync_fixed_map_section",
+      "command": [
+        "computations/maintenance/sync_fixed_map_section.py",
+        "--check"
+      ],
+      "returncode": 0,
+      "output_sha256": "b1fc12633eeed4f68cfac406217e170d00a5f9441332b49d3c5e1d8e05587570"
+    }
+  ],
+  "passed": 19,
+  "total": 19,
+  "scope": "exact repository checks listed; not all CI jobs"
+}

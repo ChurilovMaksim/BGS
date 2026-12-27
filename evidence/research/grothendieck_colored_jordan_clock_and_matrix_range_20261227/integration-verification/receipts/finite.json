@@ -1,0 +1,135 @@
+{
+  "checked_commit": "7011b39150375c018aa0e0f7871a6c5d7bcfedcb",
+  "checked_tree": "0b5e544e13b9283b95f9cb5f60d3a824064e9ad0",
+  "base_for_overlay": "9141e5d96d9fbd53d4d546af2b4e06157319ab82",
+  "scope": "published exact finite/numerical diagnostic scripts, not analytic theorem or full repo CI",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "scripts": [
+    {
+      "path": "computations/verification/verify_grothendieck_exact_matricial_ball_universality.py",
+      "source_sha256": "0e3078e0d2229c178e7192ba97a7dac9c8d384f3244ef41607bddae7178c2218",
+      "canonical_sha256": "45318d636074b4a20ae525cd577afec6160f08dea54835d69c76cfa4329bf950",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "0c6519d643f7fe7cfe361a59594808d30e30680d04abe4ca2ae6a60318949e74",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "3b96d21323991e18ba21cbc81f355ad6154b12df2b325f392625ac90b8a7190d",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "3b96d21323991e18ba21cbc81f355ad6154b12df2b325f392625ac90b8a7190d",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_grothendieck_hard_monitor_colored_edge.py",
+      "source_sha256": "4c1a0ce867a78f96ce741679fc6e9055e4556a87ca2debb4cb9cfe5ca5eb336d",
+      "canonical_sha256": "c77e45c7a51ae28dce3db5a0770ff85e3374e559693ca6f9f0bc6211f2f6599f",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "551a14ef16d0e94c00d03296dea9a7ea0686c069ba08ffe2a830428533f774a3",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "27ae813cb75b7e3a059bd2e8e1f83b7e08ca3c89c77a8974a8ccf3184c67194d",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "27ae813cb75b7e3a059bd2e8e1f83b7e08ca3c89c77a8974a8ccf3184c67194d",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_grothendieck_hard_monitor_exterior_clock.py",
+      "source_sha256": "88393f6cbd872bab256938cf10d9e1fa50893580df9982fff5ea1243e00d0508",
+      "canonical_sha256": "396fa2466806ce4bc302b2faa49bcece4745958cfcfa6b28df400c5664d8bb37",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "f91792bce62a45a91b28151adc4622bb68fa6621e857ecddb5b63c5380883fe1",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "3d64535c2833db5f0c80c17f0fbb1e80776aaf9c5af08cbe6988400c0540d8b8",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "3d64535c2833db5f0c80c17f0fbb1e80776aaf9c5af08cbe6988400c0540d8b8",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_grothendieck_hard_monitor_robin_clock.py",
+      "source_sha256": "6ef96247ec3a9c83458ba0acbd0264df0d37f2adc6fcca725aa9936d4e9e3d08",
+      "canonical_sha256": "c5688fff1d4b1f9a5b8ba54aee48c54ec9690a47af06e1ea96e0a0c5fbf55db2",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "678439d0c4ffd66fd92bb9fb74eeb986f2aa04abe6e1a83fada3b1bffb779de2",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "49d0bd334b85fa644046ad563156451925153cf2d6b49e663daae9f5e5e173e9",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "49d0bd334b85fa644046ad563156451925153cf2d6b49e663daae9f5e5e173e9",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_grothendieck_numerical_range_scalar_compressions.py",
+      "source_sha256": "9fad0b401511603f2924150670299d7aaf4d78e89b76d047140363592b60031c",
+      "canonical_sha256": "a130781276ed70d0ba87033a57c77dd593b635bb8275b0ee4498dcd674c695f7",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "b6268053213cf37eb45e2c498920cafb69f6b04749ca33e876bd6765a7728642",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "b55760dfa0a77c7be1435766d8ad7b564a2ca4708a30e2d531aa92cb445d83ca",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "b55760dfa0a77c7be1435766d8ad7b564a2ca4708a30e2d531aa92cb445d83ca",
+          "pass_check": true
+        }
+      ]
+    }
+  ],
+  "passed": 15
+}

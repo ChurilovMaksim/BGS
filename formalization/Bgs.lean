@@ -740,3 +740,9 @@ import Bgs.HardMonitorUnitEdgeFinite
 import Bgs.ParryWordTaperedFinite
 import Bgs.StrictSubcubicInverseLogSquaredFinite
 import Bgs.TimeTaperedSingularRankFinite
+
+import Bgs.HardMonitorColoredEdgeFinite
+import Bgs.HardMonitorExteriorClockFinite
+import Bgs.HardMonitorMatricialBallFinite
+import Bgs.HardMonitorNumericalRangeFinite
+import Bgs.HardMonitorRobinClockFinite

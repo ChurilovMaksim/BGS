@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2056 maintained proof notes; 10 topic views; 1753 core claim IDs.**
+**2061 maintained proof notes; 10 topic views; 1758 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1680 |
+| proved | 1685 |
 | refuted | 1 |
 | verification-pending | 6 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1854 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1859 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -289,12 +289,17 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An exact dyadic obstruction to recovering the literal pinned spectrum from complete compatible-deck laws](../mathematics/fixed-map/half-character-deck-rigidity.md) | `BGS-TRACE-1740` (proved) |
 | [A genuine residual after disjoint Hamming and low-switch removal](../mathematics/fixed-map/hamming_low_switch_residual.md) | Consult proof and full ledger |
 | [Capped expansion clocks and a super-half-Ehrenfest singular-rank pressure law for the actual hard Green monitor](../mathematics/fixed-map/hard-monitor-capped-pressure-rank.md) | `BGS-TRACE-1823` (proved) |
+| [Sharp spatial matrix-ball universality and finite-rank resilience of the monitored compression](../mathematics/fixed-map/hard-monitor-exact-matricial-ball-universality.md) | `BGS-TRACE-1840` (proved) |
 | [Actual polynomial-resolution pseudospectral counting inside the disk](../mathematics/fixed-map/hard-monitor-interior-polynomial-pseudospectral-count.md) | `BGS-TRACE-1834` (proved) |
+| [Directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions of the hard monitor](../mathematics/fixed-map/hard-monitor-numerical-range-scalar-compressions.md) | `BGS-TRACE-1839` (proved) |
 | [The complete polynomial singular plateau and the Rényi pressure slope of the hard monitor](../mathematics/fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md) | `BGS-TRACE-1826` (proved) |
 | [Algebraic resonance bulk collapse and a Bernoulli singular law for the literal hard Green monitor](../mathematics/fixed-map/hard-monitor-radial-bulk.md) | `BGS-TRACE-1824` (proved) |
 | [An adaptive almost-cubic fractal Weyl upper bound for the actual hard two-copy monitor](../mathematics/fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md) | `BGS-TRACE-1825` (proved) |
 | [Strictly subcubic algebraic count in an inverse-log-squared annulus of the literal hard Green monitor](../mathematics/fixed-map/hard-monitor-strict-subcubic-inverse-log-squared.md) | `BGS-TRACE-1832` (proved) |
 | [Strictly subcubic singular rank after a squared-logarithmic time: time-tapered purifications](../mathematics/fixed-map/hard-monitor-time-tapered-strict-subcubic-singular-rank.md) | `BGS-TRACE-1833` (proved) |
+| [The two-sided Jordan pseudospectral clock: extension through and beyond the unit circle](../mathematics/fixed-map/hard-monitor-two-sided-clock-exterior-floor.md) | `BGS-TRACE-1838` (proved) |
+| [A uniform finite Jordan clock and the Robin crossover for the native shifted singular spectrum](../mathematics/fixed-map/hard-monitor-uniform-jordan-clock-robin-crossover.md) | `BGS-TRACE-1837` (proved) |
+| [A phase-space coloring removes the logarithmic rank loss at the unit-circle edge](../mathematics/fixed-map/hard-monitor-unit-edge-colored-sharp-rank.md) | `BGS-TRACE-1836` (proved) |
 | [The unit-circle logarithmic-resolution pseudospectral exponent](../mathematics/fixed-map/hard-monitor-unit-edge-logarithmic-resolution.md) | `BGS-TRACE-1835` (proved) |
 | [The complete fixed-word law, Jordan run mixture, and pressure tails of shifted singular values](../mathematics/fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md) | `BGS-TRACE-1830` (proved) |
 | [Negative full signed window at 3^109, with the original fixed physical kick](../mathematics/fixed-map/heis_physical_first_four_ternary_layers_109_20261203.md) | Consult proof and full ledger |

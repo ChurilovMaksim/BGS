@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "42a48f6e9f6416cd7f8d8a64380715e3b2b93774",
+  "source_blob_sha": "6f71c539d9d39bccf362502fe95594b6d24eb296",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -64680,6 +64680,199 @@
       "receipt_counts": {
         "evidence": 6,
         "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1836",
+      "title": "Sharp unit-circle shifted singular count without logarithmic prefactor loss by coloring native histories",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual hard monitored four-endpoint operator at fixed coupling. For every fixed sufficiently large b, uniformly over |z|=1, the count of singular values of D-zI at most b/log N is comparable by constants to N^(4-pi*c/(2b)), c=(log lambda)D2/2. Bounded-degree phase-space coloring removes the log-squared lower prefactor from TRACE1835. No limiting prefactor, complex eigenvalue lower bound, or unmonitored form-factor law.",
+      "evidence": [
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/colored_edge_finite_and_lean_receipt.txt",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_colored_two_sided_jordan_clock.md",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_hard_monitor_colored_edge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HardMonitorColoredEdgeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1837",
+      "title": "Phase-uniform interior Jordan-clock count and oscillatory, critical and evanescent Robin crossover",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Uniformly on each fixed r0<=|z|<=1, r0>0, and a sufficiently short logarithmic clock T, the actual shifted singular count at the least singular value of the length-T Jordan shift minus |z|I is comparable to N^4 exp(-cT). For |z|=exp(-alpha/log N), alpha>=0, threshold b/log N with fixed b>0, and strict interior calibrated time t(alpha,b)<a, the count is comparable to N^(4-c*t(alpha,b)); oscillatory, critical and evanescent branches are stated in the proof. Not a Jordan normal form, a uniform result near zero, or an algebraic resonance count.",
+      "evidence": [
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/robin_clock_finite_and_lean_receipt.txt",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_colored_two_sided_jordan_clock.md",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_hard_monitor_robin_clock.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HardMonitorRobinClockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1838",
+      "title": "Full compact annular Jordan clock and exterior resolvent-floor counting transition",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Same calibrated two-sided shifted singular count on each fixed compact annulus 0<r0<=|z|<=r1 through and beyond the unit circle, in a short log clock. At fixed r>1 the window r-1+b/(log N)^2 gives N^(4-pi*c*sqrt(r/(2*(r-1)*b))) up to constants when its calibrated time is strictly within the corridor. With |z|=exp(-alpha/log N)>1 and fixed alpha<0, b>|alpha| uses the quadrant-II atan2 clock, while 0<b<=|alpha| gives zero at b/log N. The contraction floor can have equality; no general spectral exclusion at the exact floor, no eigenvalue count or unmonitored result.",
+      "evidence": [
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/exterior_clock_finite_and_lean_receipt.txt",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_colored_two_sided_jordan_clock.md",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_exterior_floor.md",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_hard_monitor_exterior_clock.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HardMonitorExteriorClockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1839",
+      "title": "Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every phase zeta, the count of real eigenvalues of Re(conj(zeta)D) at least cos(pi/(T+1)) is comparable to N^4 exp(-cT) in the short-clock corridor. At y=1-b/(log N)^2 and pi/sqrt(2b)<a it is comparable to N^(4-pi*c/sqrt(2b)). After arbitrary subspace deletions of sufficiently small comparable size the full closed disk of radius y persists in the numerical range; every boundary point has exact maximal scalar-compression rank of that order. Compression means SDS=wS, not an invariant space, and the counted eigenvalues belong to the Hermitian part, not to D.",
+      "evidence": [
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/numerical-range_finite_verification.md",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_quadrature_scalar_compressions.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_numerical_range_scalar_compressions.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HardMonitorNumericalRangeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1840",
+      "title": "Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "At either directionally calibrated radius y of TRACE1839, every k-by-k complex target of norm at most y is an exact one-step spatial compression V*DV for all k up to a sufficiently small fixed multiple of its edge multiplicity M. This still holds after arbitrary subspace deletion and arbitrary-magnitude additive perturbation of ranks at most small multiples of M. The maximal universal size is comparable to M. For every phase the inclusive count changes by at most rank R; the minimum unrestricted perturbation rank making that directional support strictly below y equals its count, and if contractivity is required the cost is between that count and twice it. Not dynamics, powers, an invariant copy, or an eigenvalue law for D.",
+      "evidence": [
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/matricial-ball_finite_verification.md",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_exact_matricial_ball.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_exact_matricial_ball_universality.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HardMonitorMatricialBallFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 1
       },
       "methods": [

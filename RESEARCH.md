@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Monitored shifted thresholds and spatial compression:** TRACE1836–1840 give sharp two-sided shifted singular counts and interior/exterior crossover laws, a directional Hermitian edge, and exact one-step matrix-ball universality of sharp order. They do not imply complex eigenvalue lower counts or a pinned unmonitored trace.
+
+
 **Monitored spectrum at shrinking scales:** TRACE1832–1835 give strictly subcubic upper ranks in a shrinking algebraic annulus and at a squared-logarithmic power, including a properly shifted Parry-word companion. Separate shifted singular counts distinguish fixed interior radius from logarithmic resolution on the unit circle. They do not determine the unmonitored pinned trace.
 
 
