@@ -1,0 +1,81 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": true,
+  "claims": [
+    {
+      "id": "1812",
+      "proof": "native-quantum-nonpair-joining-near-charge-realization.md",
+      "title": "Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law",
+      "dependencies": [
+        "1293",
+        "1442",
+        "1005",
+        "1259",
+        "1296",
+        "1317",
+        "1603",
+        "1810"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary two-copy Q=Ad(U_N⊗U_N) and true holonomies R_l. Exact auxiliary unitaries V_N on H_N⊗H_N realize every invariant self-joining of product physical area with equal conjugacy total as a normalized vector X_N=vec(V_N)/N satisfying qualitative common-clock and all fixed-winding defects→0, exact same-sign pair densities I/N² and one-leg I/N. For distinguished actual atomless relatively-independent conditional same-sum joining of TRACE1293, every noncommon independent integer endpoint shift sends its Husimi limit off original total-zero support by conditional atomlessness and finite torus fibers. Exact product Egorov plus PSD coherent cutoff separation implies full Floquet eigenangle coordinate distribution Haar on theta1+theta2−theta3−theta4=0. All repeated labels and shrinking individual pair matchings mass→0; project/normalize into actual four-distinct NONZERO charge common phase window width w_N→0 preserving all limits and exact orthogonality to full stationary eigenspace. Separate physical true broad P0 complementary normalized projection also retains all qualitative limits and near-clock residual; not simultaneous exact spectral-and-mask intersection. Product TRACE1442 tower proof has no stage-rate; no o(log^-C N) defects, no full N-dependent polynomial frame or polylog contraction conclusion. V_N auxiliary, not literal powers or spectral functions, no pinned BGS law.",
+      "evidence": [
+        "audit-native-quantum-nonpair-joining-near-charge-realization-alt.md",
+        "audit-native-quantum-nonpair-joining-deck.md",
+        "audit-native-realized-nonpair-polynomial-schmidt-companion-alt.md",
+        "audit-native-realized-nonpair-polynomial-schmidt-neumann.md",
+        "audit-native-realized-nonpair-uniform-window-cost-alt.md",
+        "audit-native-realized-nonpair-uniform-window-cost-exterior.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-quantum-nonpair-joining-replay.py",
+          "dest": "verify_neumann_native_quantum_nonpair_joining.py"
+        },
+        {
+          "file": "native-realized-nonpair-polynomial-schmidt-companion-replay.py",
+          "dest": "verify_neumann_native_realized_nonpair_polynomial_schmidt_companion.py"
+        },
+        {
+          "file": "native-realized-nonpair-uniform-window-cost-replay.py",
+          "dest": "verify_neumann_native_realized_nonpair_uniform_window_cost.py"
+        }
+      ],
+      "lean": [
+        "NativeQuantumNonpairJoiningFinite",
+        "NonpairPolynomialSchmidtFinite",
+        "NativeUniformWindowCostFinite"
+      ],
+      "companions": [
+        {
+          "file": "native-realized-nonpair-polynomial-schmidt-companion.md",
+          "dest": "native-realized-nonpair-polynomial-schmidt-companion.md",
+          "scope": "Route-color-global deterministic signs preserve all exact unitary completion, actual finite-stage qualitative temporal/Husimi controls and diffuse angle law. Both opposite-sign operator-Schmidt flattenings have variance H/N; self-contained Hermitian dilation, Gaussian IBP moments and Rademacher comparison yield simultaneous sign choice largest reduced eigenvalue O(H log(2N)/N), H tower height can grow arbitrarily slowly under prescribed diverging upper schedule e.g. loglogN. Projected actual four-distinct near-common nonzero charges and separately broad complement inherit rank-k mass ≤C k H log(2N)/N+o(1), exact rank ≥cN/(logN loglogN), entropy liminf/logN≥1, no quantitative maximum eigenvalue rate on projected states, no rate of common residual or full frame/pin/gap. Standard Tropp Thm1.5 credited, all concentration inequalities proved internally (no load-bearing new external leaf)."
+        },
+        {
+          "file": "native-realized-nonpair-uniform-window-cost-obstruction.md",
+          "dest": "native-realized-nonpair-uniform-window-cost-obstruction.md",
+          "scope": "Exact shifted pair holonomy triangle d_k≤d_{j+k}+d_j+2kr_all for fixed k and every arbitrary integer j, by product common-clock telescope and spectator commutation. Sine weight variation yields S_l,J≥(d_k−2kr)_+²(1−2k/(J+1))/4−4π k/(J+1), no growing-date Egorov. On actual realized nonpair X/Y/Z with qualitative o(1) common and fixed-winding defects, k=1 primitive fixed-symbol discrepancy positive by atomless difference off finite Fix L, so liminf actual pair-window weighted cost≥positive constant for every diverging J_N, including log/N/later. No o(1/logN) construction or contradiction to quantitative high-sector gap; proves just qualitative joint constraints cannot imply vanishing coherence cost."
+        }
+      ],
+      "external_dependencies": []
+    }
+  ],
+  "archival_evidence": {},
+  "sha256": {
+    "native-quantum-nonpair-joining-near-charge-realization.md": "7ec1ecb221aae7e91ace4aa955be359abb5e6e2688f2463bfd645b243f130cc2",
+    "audit-native-quantum-nonpair-joining-near-charge-realization-alt.md": "87c7ea226b13ff13585fc51ae7391aea748c50224dce4e08a842eb05105f5d1a",
+    "audit-native-quantum-nonpair-joining-deck.md": "c2a3894e8e691b6c2ebe77bc623f17b11e9dd2371c4801aa97e7db5e2ad77a45",
+    "audit-native-realized-nonpair-polynomial-schmidt-companion-alt.md": "bf5fdc8c23793abdd24711af96b25b5280b8959ef8536eb551b7358ca7a22616",
+    "audit-native-realized-nonpair-polynomial-schmidt-neumann.md": "bc9f44ae9ecbbfeeec21010c2cf4d0f0a7db540120af869c28278535034a2eeb",
+    "audit-native-realized-nonpair-uniform-window-cost-alt.md": "740cd1673fb14dd89fc60c74e749c11e36691ae0da3f512233e3d1c7ebb4841c",
+    "audit-native-realized-nonpair-uniform-window-cost-exterior.md": "c2afb20b5ac2adc5393b90fb56571308912754567febc7de051a60787f2d89dc",
+    "native-quantum-nonpair-joining-replay.py": "9bb75c226a611788e74c52b72e11fcc628898cc7f23d385ca0b4c7b54077deb6",
+    "native-realized-nonpair-polynomial-schmidt-companion-replay.py": "79a6fe5bdbde829631f79c88bfb134242fc2a9db1a004a7e9af7d4cfc12bb992",
+    "native-realized-nonpair-uniform-window-cost-replay.py": "e8ba423eb19bf0c005d4d5cfbc08a38825bda3b86a26913985e0fe3c915190fb",
+    "NativeQuantumNonpairJoiningFinite.lean": "c2bfe6e39b097aaacdae4b8f5b8234f91e208ddc793395d4448b13f9221f70b8",
+    "NonpairPolynomialSchmidtFinite.lean": "45dab5510a1d111f01c99ea47b9413bf539c5696a4a1d4f38ed0862da337ddea",
+    "NativeUniformWindowCostFinite.lean": "832fde2571033e7203c70670ebf04c9437dc64d40e100b0317e3057b76b59624",
+    "native-realized-nonpair-polynomial-schmidt-companion.md": "7e6c602453f475f13bb1e7c5cde8fa797ada3389551e870fa25e3ca6d74395b1",
+    "native-realized-nonpair-uniform-window-cost-obstruction.md": "9eca92f7ceaf89921baffb8995d0572f9a2b13cce8e589d63c71b7f8843ecef6"
+  }
+}

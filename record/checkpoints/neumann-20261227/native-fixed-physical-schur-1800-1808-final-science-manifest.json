@@ -1,0 +1,775 @@
+{
+  "scope": "Exact local reviewed science tree TRACE1800–1808; strict Tectonic v4 PASS, independent structural audit; no remote publication. Mandatory full exact-head CI separate. Pending local direct static coverage recorded separately.",
+  "base_commit": "e64aa744e310d6240ed9240084b9a63ca6ca51d8",
+  "base_tree": "a7c5220d9a4c0a8ece15f19a0bf9ab2f70568219",
+  "initial_science_tree": "0f1b3b3bb6c880325687e4f986a2f9d5f115f2d0",
+  "final_science_tree": "c39c14f649aab05390043ca03dac3ed48c565f12",
+  "prior_paths": 22605,
+  "all_prior_paths_retained": true,
+  "old_claim_rows_equal": 1717,
+  "old_inventory_rows_equal": 1717,
+  "new_claims": [
+    "BGS-TRACE-1800",
+    "BGS-TRACE-1801",
+    "BGS-TRACE-1802",
+    "BGS-TRACE-1803",
+    "BGS-TRACE-1804",
+    "BGS-TRACE-1805",
+    "BGS-TRACE-1806",
+    "BGS-TRACE-1807",
+    "BGS-TRACE-1808"
+  ],
+  "states": {
+    "open": 42,
+    "proved": 1653,
+    "conditional": 24,
+    "verification-pending": 6,
+    "refuted": 1
+  },
+  "raw_source_hashes": {
+    "native-large-beta-layer-cake-escape.md": "a28686e893371d19d9b045d476487e454df237ca34a3cb808f4c15d81492b986",
+    "native-broad-monitor-exact-logarithmic-leakage.md": "0fdcc8041128ce7e6b0ad8d9b06df511d56c919241426c8b9bdddf4c05b6f145",
+    "native-harmonic-schur-all-permutation-genus.md": "2027f7205cfdfc3a770299022901d1ae406229e5054be1c4abd05ee69b54c35e",
+    "native-harmonic-schur-repeated-diagram-companion.md": "b93deca6595689667e596a859a81f43e2601d02fe276dd775f4cfb7d257f489f",
+    "native-even-winding-commutator-anchor-gap.md": "e1e17f802e438a5ad5a1df7d374962534578c9dec6cb23d19604dafb4e8dd321",
+    "native-two-primitive-stationary-collective-gap.md": "7c4b493c23779b5435a97ff3413aa9b0ed61cec6736fdbb98f8054f5d4e7bd91",
+    "native-pure-charge-two-primitive-gap.md": "f159d59109672ce7475c5d74b557a2a1ded65ce747c3f642eaef2a3ece20d617",
+    "native-harmonic-joint-matrix-entry-cdf.md": "9d22b9808e87114051dd0e1d631be0ca2553660625d2e37255529d82a2c43329",
+    "native-harmonic-projective-complex-entry-clt.md": "268bdd7c016e4b580b37fc9f7796ff4326c507fd05f83221b5ca89e674f18e3a",
+    "native-broad-survivor-marginals-and-moving-gap-reduction.md": "e488fd0e3e3bb0a5e1e03816d8fefef80ae2c69087992ec3940ff30e0de26b2c",
+    "native-holonomy-centered-eigenbasis-spreading.md": "da9b0c2f078d488f11054907eefb6f7aca8f6976e956f52edc81527122c6cc18",
+    "native-unbalanced-harmonic-chosen-gauge-complex-law.md": "b141518dcfee789a33cbaa2fe8b9a97e941f1dc52deace33f5934c9670421c89"
+  },
+  "exact_deposited_assets": {
+    "mathematics/fixed-map/native-large-beta-layer-cake-escape.md": "2b3d2802b4b72d8c9e63fc04fda559e33634f76e43cebe866766052a2defc6eb",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-neumann.md": "2100491560d4c370ad4123b973c25e6f6b6100af071db7c92ae0af606d1c5767",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-escape-deck.md": "9590756e66259a543c54e643760e94a2d2c6dbec33bf90e0c8ba0831d7411350",
+    "computations/verification/verify_neumann_large_beta_layer_cake.py": "f265d73f25bb9feca7006ec701bf81cb4b37cc8951b3867f045be4d51692c50a",
+    "formalization/Bgs/NativeLargeBetaEscapeFinite.lean": "d13c7a01063d4e54383f6715a3fa9138686dd838bd5f709a1a8c357c0aa0fc48",
+    "mathematics/fixed-map/native-broad-monitor-exact-logarithmic-leakage.md": "50f80b9bf646caf562ce3481b8130fc03d22a18ccc4df5ca484f09ac78c91266",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-alt.md": "6f1b685e5af21ce40cd4ff4cd3164489408ec57dc2714309e193d0ca50da585c",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-deck.md": "2b05b64e9bdd66c7e741624f5f5e48f1d3682f40671531ae2bc899de8470d1e5",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-neumann.md": "fc4bdf1cc573f43f9285decacff969f6b006993780ceb740dc440b13756f77e0",
+    "computations/verification/verify_neumann_native_broad_monitor_exact_logarithmic_leakage.py": "8f1a26fabf6e7e00b901013a512762960d2fc4f3e0456457c85d928f7d38137d",
+    "formalization/Bgs/BroadMonitorExactLeakageFinite.lean": "faf55b657252da22b699d3cccedf43b483407d6ce74fcdb88ee9aedd5bbd7059",
+    "mathematics/fixed-map/native-harmonic-schur-all-permutation-genus.md": "5af7657274550e9af76d947a664ceb8c608eaf26771ebd916dbc3948be8e5f98",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-neumann.md": "62cacc3141dfe603eec52cb4d89160424517a53c3945076f1f1c324e2f146bfe",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-arithmetic.md": "6880909f9db17ad910f11f2a8c1620d4ddd9d48d71ddc85057fbee42630ac63c",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-genus-deck.md": "feb36110b40bd7b9b269f853381a3f074084205397c9a69661278776fdafe0a5",
+    "computations/verification/verify_neumann_native_harmonic_schur_all_permutation.py": "934064114f43bea4ac30ea95c0772c795f2aea4a9eda121edc957b9723c3e15a",
+    "computations/verification/verify_neumann_native_harmonic_schur_repeated_independent.py": "58a5345254cdf64ccbe986faff67451372c21f7cb471923b6d5e8357e58cf1ac",
+    "formalization/Bgs/HarmonicSchurGenusFinite.lean": "9ca80f1d6b51af3c4bcd287cee2516e656acffa54e8b4b4f079847644adcb795",
+    "mathematics/fixed-map/native-harmonic-schur-repeated-diagram-companion.md": "cb0482b931bc0b1e6cd313aac6085958bd3b23caac47d65ff3823bf7d2cd7a47",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-diagram-deck.md": "4283866e65fddff7ae96b89ac8aa0516ea29137419ab8497d42a8f5976461782",
+    "computations/verification/verify_neumann_native_harmonic_schur_repeated.py": "fb693141cbe5d8fce943f119e26523511358e8964b9f1c8ac94d9435d917a9bb",
+    "formalization/Bgs/HarmonicSchurRepeatedFinite.lean": "3ef2d66878e407d16d198e3871092f3ddc2cac64484b815a14e1bd6226896d10",
+    "mathematics/fixed-map/native-even-winding-commutator-anchor-gap.md": "a902d3c7a14de2f4ec002cd8e819300472d094b0e73e2d0b9979fa8af4a32bfa",
+    "mathematics/fixed-map/native-two-primitive-stationary-collective-gap.md": "8994168165f9a469bac78aff480829c17316837e0d2c502b0b20e7b9d6acc3e1",
+    "mathematics/fixed-map/native-pure-charge-two-primitive-gap.md": "1f37d578097cf38593de1a75ab02805d042a0ef5c748398abd569b65d083be71",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-even-winding-commutator-anchor-deck.md": "5f5504b18de18793f8dc64971bf8f78102da6ce927937f21de3a7a6025fcb278",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-even-winding-commutator-anchor-neumann.md": "2f33493e7edcbcfd371be9e29e3b048e4966f1f6141129b5e20aefb93e8fc80a",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-two-primitive-stationary-collective-gap-deck.md": "b19de5b8ccc054cd2e4b338f6279c2dab89014806101743ad7dc57df88016031",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-two-primitive-stationary-pure-charge-neumann.md": "54043e319d4e76405c9477ef3cb3c333c11349513f389136efe264e1e999ac32",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-pure-charge-two-primitive-gap-deck.md": "f30f1d04529b704ccc7a2fce6dd79b4f80782b018f6aff5a09feff71b124096e",
+    "computations/verification/verify_neumann_even_stationary_charge.py": "bd5cc068664f9779b455e41c15720f2a77bc110a8863df71b442856753d962b9",
+    "formalization/Bgs/NativeEvenWindingGapFinite.lean": "3095d28353d31cb98cfae5a6522be56a1d07a48664194547cb8154ce852c165e",
+    "formalization/Bgs/NativePrimitiveCollectiveChargeFinite.lean": "4f479a7231dc287b285a317cfa4e481b543e0a43605c439b48cd6eaee5186ad3",
+    "mathematics/fixed-map/native-harmonic-joint-matrix-entry-cdf.md": "1e6df1b657f8ad35331557f4ae6c05a763fa906d2e411858e9ccf34aa3fd9489",
+    "mathematics/fixed-map/native-harmonic-projective-complex-entry-clt.md": "2cd5d837647eb87f24e43e8160094ef3e0af6b6f0daf301e10d955d8c582abbb",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-joint-matrix-entry-cdf-arithmetic.md": "2dd22b2fd846021f14d5be2d318d9ba6bf5330f9a903cb087a28520d67f38449",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-joint-matrix-entry-cdf-neumann.md": "1a86c5fcff7deb3500af4a062d94d9cabe6fbc4faacdc7fd5ea9e1b9344d772b",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-projective-complex-entry-clt-arithmetic.md": "b9431989c0f4cd959e08054287481bbf42d2203fd61e05a11b137273e0d948d9",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-joint-cdf-unbalanced-dense.md": "5b0dead729c906a115a3f1e1b168e906a569365ab80d9cab44f9b21395bc058e",
+    "computations/verification/verify_neumann_native_harmonic_joint_matrix_entry_cdf.py": "b492c23a6a257c6f62d2cc57b184b544c44da35f508dc7a32eb3b6ee6262c18d",
+    "computations/verification/verify_neumann_native_harmonic_joint_matrix_entry_cdf_independent.py": "a44e6e45ecdf9c35801bc15b4f536eda0974b774f54d607a3f4a2b5de2185482",
+    "computations/verification/verify_neumann_native_harmonic_projective_complex_entry.py": "68485dbe43d7fecd1f9236fe139b02ff2f45cbc6fb074293fffb0a3688198da8",
+    "formalization/Bgs/HarmonicJointEntryCDFFinite.lean": "9d9e6e761e7e8477b630444111788244313acae96b6ed18231f1d660b9c406c1",
+    "mathematics/fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md": "b1e4a20d8e1418683af8fb31f25cdaca6ce3817e235385a8576d49e09fbf2b55",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-arithmetic.md": "6fc8bec9de6d52f75874826504b65979bb3416c12a4d13cb8db6f8ccab08c3f2",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-and-moving-gap-reduction-alt.md": "5fd60982be9797ea7bc53d77144f80339e1dfc1d708bc53b62b248bdf6328abc",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-moving-neumann.md": "500f85d96b7a5fe555a81db8a3e47966bb07ae79564aa8169aca6f5be52d6a6d",
+    "computations/verification/verify_neumann_native_broad_survivor_moving_reduction.py": "7d1ec38dd628bdcf9dc54c944d03fced34471a3d71554730807ad3166f14f8e6",
+    "computations/verification/verify_neumann_native_broad_survivor_marginals_independent.py": "fca795c9458075a6d644128af8a0ef0746b8aa8c7283c52a013e677243105207",
+    "formalization/Bgs/BroadSurvivorMovingFinite.lean": "fb3234192f5d51351fb72c695ebc1a037b31773c7902396d1b42086540f9a680",
+    "mathematics/fixed-map/native-holonomy-centered-eigenbasis-spreading.md": "2e2152fbeb2dc7ad39c3f576eb863358546f7409b6cd2a5cb92cec3bf0561d3f",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-eigenbasis-spreading-deck.md": "d32293bfe9bae9a749cd53de8949aa77e73a5cc670767beb4cca4fba464c24f7",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-spreading-neumann.md": "dfc0af76cbea4c62a35be0f58228cc627a7c60c0c34d713149fe95fd550ddbcf",
+    "mathematics/fixed-map/native-unbalanced-harmonic-chosen-gauge-complex-law.md": "b984c595539f66e2f82791356038185fe0bd6a34be9527dea7afc509c518b7fa",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-unbalanced-harmonic-chosen-gauge-neumann.md": "0bf8e669adad94f109e41229546cffb7655ae98d45d1a23a6cc8f442210eb20b",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-unbalanced-harmonic-chosen-gauge-complex-law-arithmetic.md": "e93ff4ccad120fcd19a55efc5ab6d7b0319f271e4f1d67f53539f3ab3470009a",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-unbalanced-harmonic-chosen-gauge-exterior.md": "7bf4065956453d205a09da84b9a452380531efdc807286ce82ce6ca80f9af959",
+    "computations/verification/verify_neumann_native_unbalanced_harmonic_chosen_gauge.py": "dc83992beccaba8f4a53222ad2c41b2d216c9fe6e7a126b05136c015b8cccad7",
+    "computations/verification/verify_neumann_native_unbalanced_harmonic_exact_affine_independent.py": "3a633c21c865f563d75fc822785401688b02b6ca065bd07442874117af054a86",
+    "formalization/Bgs/UnbalancedHarmonicFinite.lean": "ea565c5c07cad1ea94e94c50e8aabbfb10f08545de3e6e9116b74b41edd361b5",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-large-beta-1800-reviewed-inputs.json": "26c1972538d9a4955deaa90da8f15e1425f0bec0c91e49dc05f62075725fcb45",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-broad-monitor-1801-frozen-fragment.json": "78c6e5650f68254935ebc13462e47925394b97848062866a81ea603c2e8378ca",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-native-schur-1802-1803-reviewed-inputs.json": "ad0b9d1c34d54b9012e6ac13b0ba5f4088ac73f9e25406af0f1c1b50dc7fa200",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-even-stationary-1804-reviewed-inputs.json": "e2a2ee7e518119a8299a9a865483cd22668de308c988b0e3c8bb0fcf9093439a",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-native-joint-entry-1805-reviewed-final-plan.json": "1a45cbf7b8e036060afa93b24685df779c27557cf0d7c4c3b00a79849f708764",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-native-broad-survivor-1806-reviewed-fragment.json": "708aaabbae8c05db4eb2e4e06912309d80a1f43cd3352033a90c13a553c85613",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-centered-IPR-1807-reviewed-inputs.json": "8b5973e7ec606f2fc86bec54e48533b38998739dff4826adecac24ae195f5c8b",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-native-unbalanced-1808-reviewed-final-plan.json": "685eea238a77234bbe7f6748c1e1644dab8f102a3086d3cb8de21e5ff84dba0e"
+  },
+  "metadata_count": 128,
+  "metadata_deltas": {
+    "EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-BIERSTONE-MILMAN-1988-STRATIFICATION": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-BJORKLUND-BYLEHN-2026": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-BONA-FLYNN-2009-HULTMAN": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-BOWEN-1970": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-BR-1975": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-BRESSAUD-LIVERANI-2002-MIXING": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-BROOKS-1941-COLORING": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010": {
+      "direct": [
+        "BGS-TRACE-1804"
+      ],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-CHOI-2000-SELBERG-WINDOW": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-COELHO-PARRY-1990": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-DE-2001": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-DLMF-BESSEL-TAIL": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-DYATLOV-2019-REAL-FUP": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-DYDA-2012": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-EV-2015": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-FORD-2002-EXPLICIT-VMVT": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-KACHKOVSKIY-SAFAROV-2015": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-KALININ-2011": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-LECLERC-2026-FOURIER": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-MANE-1981": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-MELBOURNE-NICOL-2006": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-MELBOURNE-NICOL-2009-VECTOR-ASIP": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-NISSIM-2026-WEINGARTEN": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-NONNENMACHER-2010": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-PESIN-1977": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-PITTEL-2016": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-POPESCU-2023": {
+      "direct": [
+        "BGS-TRACE-1801"
+      ],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-PP-1990": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-RUELLE-1976-AXIOM-A-MIXING": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-RUELLE-1978": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-SCHENSTED-1961-LDS": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1806"
+      ]
+    },
+    "EXT-SIEGEL-MOSER-1971-HYPERBOLIC-NORMAL-FORM": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-SIEMASZKO-WOJTKOWSKI-2011": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-SIU-1969-FRISCH-NOETHERIAN": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-STANLEY-1981": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    },
+    "EXT-THOMPSON-1965-GT": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1807"
+      ]
+    },
+    "EXT-ZEHNDER-2019-TORUS-FP": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1800",
+        "BGS-TRACE-1801",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1804",
+        "BGS-TRACE-1805",
+        "BGS-TRACE-1806",
+        "BGS-TRACE-1807",
+        "BGS-TRACE-1808"
+      ]
+    }
+  },
+  "layout_only_paths": [
+    "manuscript/unified_sections/fixed_map_frontier.tex"
+  ],
+  "changed_paths": {
+    "README.md": "aad00c3297c898538bb89ce4952f5283cd33a994eba61e8ad1ccf73cd1806497",
+    "README.ru.md": "53670f2d4240e6cf1248697b6dd463314a4f6944c42232afd6b86a0429a1a075",
+    "RESEARCH.md": "110786ba7ed930decb75c0ef929f5c252286f3ac82bda50b8291fcbea08de2dc",
+    "RESULTS.md": "a60fbb3f24897fc28a7df1f2d9625c6bd4d3a74676e4c5c3df904a1e9a0c21b5",
+    "STATUS.md": "2aa588b2f5f32c8447d552d12da0f859c076d4483b7a80f4244c6f306e4a4245",
+    "computations/verification/verify_neumann_even_stationary_charge.py": "bd5cc068664f9779b455e41c15720f2a77bc110a8863df71b442856753d962b9",
+    "computations/verification/verify_neumann_large_beta_layer_cake.py": "f265d73f25bb9feca7006ec701bf81cb4b37cc8951b3867f045be4d51692c50a",
+    "computations/verification/verify_neumann_native_broad_monitor_exact_logarithmic_leakage.py": "8f1a26fabf6e7e00b901013a512762960d2fc4f3e0456457c85d928f7d38137d",
+    "computations/verification/verify_neumann_native_broad_survivor_marginals_independent.py": "fca795c9458075a6d644128af8a0ef0746b8aa8c7283c52a013e677243105207",
+    "computations/verification/verify_neumann_native_broad_survivor_moving_reduction.py": "7d1ec38dd628bdcf9dc54c944d03fced34471a3d71554730807ad3166f14f8e6",
+    "computations/verification/verify_neumann_native_harmonic_joint_matrix_entry_cdf.py": "b492c23a6a257c6f62d2cc57b184b544c44da35f508dc7a32eb3b6ee6262c18d",
+    "computations/verification/verify_neumann_native_harmonic_joint_matrix_entry_cdf_independent.py": "a44e6e45ecdf9c35801bc15b4f536eda0974b774f54d607a3f4a2b5de2185482",
+    "computations/verification/verify_neumann_native_harmonic_projective_complex_entry.py": "68485dbe43d7fecd1f9236fe139b02ff2f45cbc6fb074293fffb0a3688198da8",
+    "computations/verification/verify_neumann_native_harmonic_schur_all_permutation.py": "934064114f43bea4ac30ea95c0772c795f2aea4a9eda121edc957b9723c3e15a",
+    "computations/verification/verify_neumann_native_harmonic_schur_repeated.py": "fb693141cbe5d8fce943f119e26523511358e8964b9f1c8ac94d9435d917a9bb",
+    "computations/verification/verify_neumann_native_harmonic_schur_repeated_independent.py": "58a5345254cdf64ccbe986faff67451372c21f7cb471923b6d5e8357e58cf1ac",
+    "computations/verification/verify_neumann_native_unbalanced_harmonic_chosen_gauge.py": "dc83992beccaba8f4a53222ad2c41b2d216c9fe6e7a126b05136c015b8cccad7",
+    "computations/verification/verify_neumann_native_unbalanced_harmonic_exact_affine_independent.py": "3a633c21c865f563d75fc822785401688b02b6ca065bd07442874117af054a86",
+    "docs/corpus_atlas.md": "aed36cb214574193eb39d6131f94669e02dde4d959d56bd319d2d803e4abc722",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md": "26ea5484ff23ec91f74df969694895a386cfc9bb6699e7bfdb3de9756caff947",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-alt.md": "6f1b685e5af21ce40cd4ff4cd3164489408ec57dc2714309e193d0ca50da585c",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-deck.md": "2b05b64e9bdd66c7e741624f5f5e48f1d3682f40671531ae2bc899de8470d1e5",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-neumann.md": "fc4bdf1cc573f43f9285decacff969f6b006993780ceb740dc440b13756f77e0",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-and-moving-gap-reduction-alt.md": "5fd60982be9797ea7bc53d77144f80339e1dfc1d708bc53b62b248bdf6328abc",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-arithmetic.md": "6fc8bec9de6d52f75874826504b65979bb3416c12a4d13cb8db6f8ccab08c3f2",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-moving-neumann.md": "500f85d96b7a5fe555a81db8a3e47966bb07ae79564aa8169aca6f5be52d6a6d",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-even-winding-commutator-anchor-deck.md": "5f5504b18de18793f8dc64971bf8f78102da6ce927937f21de3a7a6025fcb278",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-even-winding-commutator-anchor-neumann.md": "2f33493e7edcbcfd371be9e29e3b048e4966f1f6141129b5e20aefb93e8fc80a",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-joint-matrix-entry-cdf-arithmetic.md": "2dd22b2fd846021f14d5be2d318d9ba6bf5330f9a903cb087a28520d67f38449",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-joint-matrix-entry-cdf-neumann.md": "1a86c5fcff7deb3500af4a062d94d9cabe6fbc4faacdc7fd5ea9e1b9344d772b",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-projective-complex-entry-clt-arithmetic.md": "b9431989c0f4cd959e08054287481bbf42d2203fd61e05a11b137273e0d948d9",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-genus-deck.md": "feb36110b40bd7b9b269f853381a3f074084205397c9a69661278776fdafe0a5",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-neumann.md": "62cacc3141dfe603eec52cb4d89160424517a53c3945076f1f1c324e2f146bfe",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-arithmetic.md": "6880909f9db17ad910f11f2a8c1620d4ddd9d48d71ddc85057fbee42630ac63c",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-diagram-deck.md": "4283866e65fddff7ae96b89ac8aa0516ea29137419ab8497d42a8f5976461782",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-eigenbasis-spreading-deck.md": "d32293bfe9bae9a749cd53de8949aa77e73a5cc670767beb4cca4fba464c24f7",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-spreading-neumann.md": "dfc0af76cbea4c62a35be0f58228cc627a7c60c0c34d713149fe95fd550ddbcf",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-joint-cdf-unbalanced-dense.md": "5b0dead729c906a115a3f1e1b168e906a569365ab80d9cab44f9b21395bc058e",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-escape-deck.md": "9590756e66259a543c54e643760e94a2d2c6dbec33bf90e0c8ba0831d7411350",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-neumann.md": "2100491560d4c370ad4123b973c25e6f6b6100af071db7c92ae0af606d1c5767",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-pure-charge-two-primitive-gap-deck.md": "f30f1d04529b704ccc7a2fce6dd79b4f80782b018f6aff5a09feff71b124096e",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-two-primitive-stationary-collective-gap-deck.md": "b19de5b8ccc054cd2e4b338f6279c2dab89014806101743ad7dc57df88016031",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-two-primitive-stationary-pure-charge-neumann.md": "54043e319d4e76405c9477ef3cb3c333c11349513f389136efe264e1e999ac32",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-unbalanced-harmonic-chosen-gauge-complex-law-arithmetic.md": "e93ff4ccad120fcd19a55efc5ab6d7b0319f271e4f1d67f53539f3ab3470009a",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-unbalanced-harmonic-chosen-gauge-neumann.md": "0bf8e669adad94f109e41229546cffb7655ae98d45d1a23a6cc8f442210eb20b",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-unbalanced-harmonic-chosen-gauge-exterior.md": "7bf4065956453d205a09da84b9a452380531efdc807286ce82ce6ca80f9af959",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/exact-selected-input-manifest.json": "28d029a27a1408f9d439b23ce29b9af8483cd0e572e2d591395d8b725e23fe89",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-broad-monitor-1801-frozen-fragment.json": "78c6e5650f68254935ebc13462e47925394b97848062866a81ea603c2e8378ca",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-centered-IPR-1807-reviewed-inputs.json": "8b5973e7ec606f2fc86bec54e48533b38998739dff4826adecac24ae195f5c8b",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-even-stationary-1804-reviewed-inputs.json": "e2a2ee7e518119a8299a9a865483cd22668de308c988b0e3c8bb0fcf9093439a",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-large-beta-1800-reviewed-inputs.json": "26c1972538d9a4955deaa90da8f15e1425f0bec0c91e49dc05f62075725fcb45",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-native-broad-survivor-1806-reviewed-fragment.json": "708aaabbae8c05db4eb2e4e06912309d80a1f43cd3352033a90c13a553c85613",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-native-joint-entry-1805-reviewed-final-plan.json": "1a45cbf7b8e036060afa93b24685df779c27557cf0d7c4c3b00a79849f708764",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-native-schur-1802-1803-reviewed-inputs.json": "ad0b9d1c34d54b9012e6ac13b0ba5f4088ac73f9e25406af0f1c1b50dc7fa200",
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-native-unbalanced-1808-reviewed-final-plan.json": "685eea238a77234bbe7f6748c1e1644dab8f102a3086d3cb8de21e5ff84dba0e",
+    "evidence/source_metadata/registry_metadata_20261227_trace1808.json": "fa91b6bbd78528f9267b4f05578e2c0d7969aaf852947e7744d70eeb62e07a2e",
+    "evidence/source_metadata/registry_metadata_20261227_trace1808.sha256": "00541d1b5504801400f11dba67a9aadc7a8655730a3fc9438f99a73a9a29177e",
+    "formalization/Bgs.lean": "87525d2d352d3035551fbdcca81232bbef60e932182394c57b5285d650af84d1",
+    "formalization/Bgs/BroadMonitorExactLeakageFinite.lean": "faf55b657252da22b699d3cccedf43b483407d6ce74fcdb88ee9aedd5bbd7059",
+    "formalization/Bgs/BroadSurvivorMovingFinite.lean": "fb3234192f5d51351fb72c695ebc1a037b31773c7902396d1b42086540f9a680",
+    "formalization/Bgs/HarmonicJointEntryCDFFinite.lean": "9d9e6e761e7e8477b630444111788244313acae96b6ed18231f1d660b9c406c1",
+    "formalization/Bgs/HarmonicSchurGenusFinite.lean": "9ca80f1d6b51af3c4bcd287cee2516e656acffa54e8b4b4f079847644adcb795",
+    "formalization/Bgs/HarmonicSchurRepeatedFinite.lean": "3ef2d66878e407d16d198e3871092f3ddc2cac64484b815a14e1bd6226896d10",
+    "formalization/Bgs/NativeEvenWindingGapFinite.lean": "3095d28353d31cb98cfae5a6522be56a1d07a48664194547cb8154ce852c165e",
+    "formalization/Bgs/NativeLargeBetaEscapeFinite.lean": "d13c7a01063d4e54383f6715a3fa9138686dd838bd5f709a1a8c357c0aa0fc48",
+    "formalization/Bgs/NativePrimitiveCollectiveChargeFinite.lean": "4f479a7231dc287b285a317cfa4e481b543e0a43605c439b48cd6eaee5186ad3",
+    "formalization/Bgs/UnbalancedHarmonicFinite.lean": "ea565c5c07cad1ea94e94c50e8aabbfb10f08545de3e6e9116b74b41edd361b5",
+    "formalization/README.md": "d6f304ed50bc8d658e60b8d5ebeba97694e87238bf0c09bbefe1cefc3b09ed0c",
+    "literature/metadata_audit.json": "3f841b9784d8936ecb201d02d66cef485193e4d2692264f40b699f542957acb7",
+    "manuscript/appendix_a_claim_index.tex": "b2267e7fd3b090bff9eec0d7748c9c3526c6f3352b145ee130c9419f4424309d",
+    "manuscript/appendix_c_scope_concordance.tex": "8fda48b25a0159de5f3df658b544eee255fb73456924f7ff43f065947dcaa878",
+    "manuscript/registry_snapshot.tex": "51ccb97870238096284909465aad59c035888f21e0cd37bf7a21e51269d66faf",
+    "manuscript/unified_sections/fixed_map_frontier.tex": "7fb641a470168fc39dee9daa65f4f9a06afda4f13c038406f80edb54bf6cc071",
+    "mathematics/fixed-map/native-broad-monitor-exact-logarithmic-leakage.md": "50f80b9bf646caf562ce3481b8130fc03d22a18ccc4df5ca484f09ac78c91266",
+    "mathematics/fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md": "b1e4a20d8e1418683af8fb31f25cdaca6ce3817e235385a8576d49e09fbf2b55",
+    "mathematics/fixed-map/native-even-winding-commutator-anchor-gap.md": "a902d3c7a14de2f4ec002cd8e819300472d094b0e73e2d0b9979fa8af4a32bfa",
+    "mathematics/fixed-map/native-harmonic-joint-matrix-entry-cdf.md": "1e6df1b657f8ad35331557f4ae6c05a763fa906d2e411858e9ccf34aa3fd9489",
+    "mathematics/fixed-map/native-harmonic-projective-complex-entry-clt.md": "2cd5d837647eb87f24e43e8160094ef3e0af6b6f0daf301e10d955d8c582abbb",
+    "mathematics/fixed-map/native-harmonic-schur-all-permutation-genus.md": "5af7657274550e9af76d947a664ceb8c608eaf26771ebd916dbc3948be8e5f98",
+    "mathematics/fixed-map/native-harmonic-schur-repeated-diagram-companion.md": "cb0482b931bc0b1e6cd313aac6085958bd3b23caac47d65ff3823bf7d2cd7a47",
+    "mathematics/fixed-map/native-holonomy-centered-eigenbasis-spreading.md": "2e2152fbeb2dc7ad39c3f576eb863358546f7409b6cd2a5cb92cec3bf0561d3f",
+    "mathematics/fixed-map/native-large-beta-layer-cake-escape.md": "2b3d2802b4b72d8c9e63fc04fda559e33634f76e43cebe866766052a2defc6eb",
+    "mathematics/fixed-map/native-pure-charge-two-primitive-gap.md": "1f37d578097cf38593de1a75ab02805d042a0ef5c748398abd569b65d083be71",
+    "mathematics/fixed-map/native-two-primitive-stationary-collective-gap.md": "8994168165f9a469bac78aff480829c17316837e0d2c502b0b20e7b9d6acc3e1",
+    "mathematics/fixed-map/native-unbalanced-harmonic-chosen-gauge-complex-law.md": "b984c595539f66e2f82791356038185fe0bd6a34be9527dea7afc509c518b7fa",
+    "mathematics/open_questions.md": "92a8c4689269a88c5882b7041662adf45d2ed3708b7d2cf4edff62afe84d4d12",
+    "mathematics/results.md": "d07d854edb81518eb6afa2cec2b65bacf1159bbdd224a64f777eb2458aa3f23a",
+    "record/audits/metadata_cache_refresh_20261227_trace1808/report.md": "9ba006af5c14e915dbc4d3460aa9f91a1fefcd2db68556e2c5a77756b0b6524c",
+    "record/claim_integration_epochs.json": "21294f2920c8c0469cf0d526e487484a0a05051445848d5d6f68bd56e1089c49",
+    "record/claim_ledger.md": "c40cec0004c65b28d5ce577e0286d42cfc288ffe2811480080ade7a08471d25a",
+    "record/claim_registry.md": "48d506900b5286a461dad02be106f16cd18bb2b04b8196b3bd84ff4e84441b3b",
+    "record/claim_verification_inventory.json": "f95bf2401a0c642e5b5b0b412449b8ebf5458a632bbfbc166d36eefde49bcf39",
+    "record/claims.json": "af7b165b43049376e24c8d2e847363491047ac425d9e4737a9b56e55725c3683",
+    "record/manuscript_coverage.json": "a716a4f1d1549f86393d84a1e008506b58e961ca7a0a941e0ca8a4c33ccf1514",
+    "record/mathematics_topics.json": "1a5b18124a82825ccc1eb9f9d9ee48ae4adee66c4e4d5ea9417e6799a1c15066",
+    "record/scientific_dependencies.json": "7a7d120cc2cedc7711cb6701008f126730cfe57fa275bfce2b51b92ce66e8f65",
+    "record/scientific_dependency_graph.md": "f2ddb58b1d0a366c42b1c6f6917f898ec82545ce8ae2ac91979f42d44dcfda58"
+  },
+  "layout_diff_sha256": {
+    "native-fixed-physical-schur-1800-1808-layout-v1.diff": "9357dbb9a4e21d44e6da4449f60a9368053a21c5cc9820e10ba686d66206ea4a",
+    "native-fixed-physical-schur-1800-1808-layout-v2.diff": "8c8e16c7dfcf774d79f947076de196d7a4c5cda57afe4745b4d74b449759f3d2",
+    "native-fixed-physical-schur-1800-1808-layout-v3.diff": "123d4ae090dc0f5e3b44c8722336be6da7f869b66bdbc56d872c13342d5562bb"
+  },
+  "input_manifest_sha256": "28d029a27a1408f9d439b23ce29b9af8483cd0e572e2d591395d8b725e23fe89",
+  "normal_gate_status": "45/46 initial suite PASS; sole sync_return environment Pandoc version mismatch; 7/7 pinned postlayout gates PASS incl that actual rerun; all 13 replays and nine Lean modules PASS",
+  "negative_control_status": "39/39 PASS",
+  "strict_typeset": {
+    "receipt_sha256": "46a9fbd57d6cba8966c8b121a74447a98e47f9f39d968feb23732edd4c6c8b39",
+    "engine": "Tectonic 0.17.0",
+    "page_count": 2753,
+    "pdf_sha256": "147fb8bbbb91e3b722daf34670b567f4b7854ec5f6b140457d251aef55559197",
+    "pdf_bytes": 14734814,
+    "log_sha256": "c13a40934d290091238906603af4039f03ee593e987b72e3ae03892e36d0237e",
+    "source_count": 126,
+    "forbidden_warnings": []
+  },
+  "prior_science_manifest_sha256": "7e2f4d54b907b06ec2dbdc48e38428c7225bbd739bd876c25a9d40bc697d621b",
+  "prior_strict_pass_tree": "ddd99865e1061aaace4c47c43e83fe1913339b9b",
+  "gate_file_sha256": {
+    "native-fixed-physical-schur-1800-1808-gates.log": "daa5016604bdae163f3485a7ea7bf7d568684c4649d89555543ac70b07750512",
+    "native-fixed-physical-schur-1800-1808-postlayout-gates.log": "ac58eebd290b0a2dcf39c89b681971a995216f6e04fbbe58cab6c9848428f618",
+    "native-fixed-physical-schur-1800-1808-final-layout-gates.log": "fb21aa0122da91b2c2e4e7b4c34d0eb0f085ddc257855bc9f63e5da68b957802",
+    "native-fixed-physical-schur-1800-1808-negative-controls.log": "0bc32a141fd2190f191d38b4c4a04c8395dc4b8624b18fd0859ad4b8b94c109e",
+    "audit-native-fixed-physical-schur-followup-1800-1808-tree-deck.md": "27cf55d0c9ca89bc92dd86409f3e5c9c2d0b1362c450aecbdd436516e4f23f75"
+  }
+}

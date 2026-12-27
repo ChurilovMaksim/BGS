@@ -1,0 +1,798 @@
+{
+  "scope": "Immutable local checkpoint only; no branch or remote change. All prior science and mandatory exact-head CI boundaries remain in force.",
+  "base_commit": "e64aa744e310d6240ed9240084b9a63ca6ca51d8",
+  "base_tree": "a7c5220d9a4c0a8ece15f19a0bf9ab2f70568219",
+  "final_science_tree": "c39c14f649aab05390043ca03dac3ed48c565f12",
+  "local_commit": "639e80d9adbc4c665a69bd6ba9c7ccbdf13d2813",
+  "final_tree": "a5e92834eabc3a356386c8fc530c784c2934e3d0",
+  "science_manifest_sha256": "0610042f7aa819b547dc36c236eac50dde0f79ab6fbdb1a35490d499d96373cf",
+  "claim_count": 1726,
+  "old_claim_rows_equal": 1717,
+  "old_inventory_rows_equal": 1717,
+  "new_claims": [
+    "BGS-TRACE-1800",
+    "BGS-TRACE-1801",
+    "BGS-TRACE-1802",
+    "BGS-TRACE-1803",
+    "BGS-TRACE-1804",
+    "BGS-TRACE-1805",
+    "BGS-TRACE-1806",
+    "BGS-TRACE-1807",
+    "BGS-TRACE-1808"
+  ],
+  "states": {
+    "open": 42,
+    "proved": 1653,
+    "conditional": 24,
+    "verification-pending": 6,
+    "refuted": 1
+  },
+  "metadata_count": 128,
+  "dependency_edges": 5718,
+  "changed_path_count": 110,
+  "changed_paths": {
+    "README.md": {
+      "mode": "100644",
+      "git_blob": "80443228a2fa7cb411e641633d225fd11c71c358",
+      "sha256": "aad00c3297c898538bb89ce4952f5283cd33a994eba61e8ad1ccf73cd1806497",
+      "bytes": 40751
+    },
+    "README.ru.md": {
+      "mode": "100644",
+      "git_blob": "de4357e4f795d45557d8217830db6fe093f71cf5",
+      "sha256": "53670f2d4240e6cf1248697b6dd463314a4f6944c42232afd6b86a0429a1a075",
+      "bytes": 63562
+    },
+    "RESEARCH.md": {
+      "mode": "100644",
+      "git_blob": "d27bf6e6b751b06fdac785568f1c37fe02f5fedc",
+      "sha256": "110786ba7ed930decb75c0ef929f5c252286f3ac82bda50b8291fcbea08de2dc",
+      "bytes": 618683
+    },
+    "RESULTS.md": {
+      "mode": "100644",
+      "git_blob": "51aad4600001b933e819b3bb4597fee04b0248b6",
+      "sha256": "a60fbb3f24897fc28a7df1f2d9625c6bd4d3a74676e4c5c3df904a1e9a0c21b5",
+      "bytes": 77502
+    },
+    "STATUS.md": {
+      "mode": "100644",
+      "git_blob": "dbc9d60e6fd8160b8d9d680240a81dabcf808903",
+      "sha256": "2aa588b2f5f32c8447d552d12da0f859c076d4483b7a80f4244c6f306e4a4245",
+      "bytes": 12963
+    },
+    "computations/verification/verify_neumann_even_stationary_charge.py": {
+      "mode": "100644",
+      "git_blob": "e92043aee396a35085bf536454914ade9beebb74",
+      "sha256": "bd5cc068664f9779b455e41c15720f2a77bc110a8863df71b442856753d962b9",
+      "bytes": 3327
+    },
+    "computations/verification/verify_neumann_large_beta_layer_cake.py": {
+      "mode": "100644",
+      "git_blob": "5a05ef74a15038da3e6846c2312aa90f7ea0e20f",
+      "sha256": "f265d73f25bb9feca7006ec701bf81cb4b37cc8951b3867f045be4d51692c50a",
+      "bytes": 2284
+    },
+    "computations/verification/verify_neumann_native_broad_monitor_exact_logarithmic_leakage.py": {
+      "mode": "100644",
+      "git_blob": "25e8f5d4f851b77ff115a3c4b39aba46ae57554c",
+      "sha256": "8f1a26fabf6e7e00b901013a512762960d2fc4f3e0456457c85d928f7d38137d",
+      "bytes": 5073
+    },
+    "computations/verification/verify_neumann_native_broad_survivor_marginals_independent.py": {
+      "mode": "100644",
+      "git_blob": "e07dece3c7e2b717d03c3d631a1ff434b7da99b9",
+      "sha256": "fca795c9458075a6d644128af8a0ef0746b8aa8c7283c52a013e677243105207",
+      "bytes": 6657
+    },
+    "computations/verification/verify_neumann_native_broad_survivor_moving_reduction.py": {
+      "mode": "100644",
+      "git_blob": "f99d2aa874f6ca9ce840ba98cf6b07084de5a986",
+      "sha256": "7d1ec38dd628bdcf9dc54c944d03fced34471a3d71554730807ad3166f14f8e6",
+      "bytes": 5324
+    },
+    "computations/verification/verify_neumann_native_harmonic_joint_matrix_entry_cdf.py": {
+      "mode": "100644",
+      "git_blob": "97fc836c8c0c65d9b3d1c1d17b10484750789ca0",
+      "sha256": "b492c23a6a257c6f62d2cc57b184b544c44da35f508dc7a32eb3b6ee6262c18d",
+      "bytes": 4844
+    },
+    "computations/verification/verify_neumann_native_harmonic_joint_matrix_entry_cdf_independent.py": {
+      "mode": "100644",
+      "git_blob": "e3d5913346fe54c677ea024c732ca03965a2dacc",
+      "sha256": "a44e6e45ecdf9c35801bc15b4f536eda0974b774f54d607a3f4a2b5de2185482",
+      "bytes": 7267
+    },
+    "computations/verification/verify_neumann_native_harmonic_projective_complex_entry.py": {
+      "mode": "100644",
+      "git_blob": "be8676639a41647813150b232a10c6b41e0dbd0d",
+      "sha256": "68485dbe43d7fecd1f9236fe139b02ff2f45cbc6fb074293fffb0a3688198da8",
+      "bytes": 2174
+    },
+    "computations/verification/verify_neumann_native_harmonic_schur_all_permutation.py": {
+      "mode": "100644",
+      "git_blob": "ce21517d95200818d1605d0a80d2f4a9043159c2",
+      "sha256": "934064114f43bea4ac30ea95c0772c795f2aea4a9eda121edc957b9723c3e15a",
+      "bytes": 6338
+    },
+    "computations/verification/verify_neumann_native_harmonic_schur_repeated.py": {
+      "mode": "100644",
+      "git_blob": "5df39a37fcafe853562da61c620881e909e8d70c",
+      "sha256": "fb693141cbe5d8fce943f119e26523511358e8964b9f1c8ac94d9435d917a9bb",
+      "bytes": 5547
+    },
+    "computations/verification/verify_neumann_native_harmonic_schur_repeated_independent.py": {
+      "mode": "100644",
+      "git_blob": "67479e2e9ae83761a79ecaf9e47cf8eee86123a6",
+      "sha256": "58a5345254cdf64ccbe986faff67451372c21f7cb471923b6d5e8357e58cf1ac",
+      "bytes": 6580
+    },
+    "computations/verification/verify_neumann_native_unbalanced_harmonic_chosen_gauge.py": {
+      "mode": "100644",
+      "git_blob": "40732174daa709b597208699d499f7fd4089dd01",
+      "sha256": "dc83992beccaba8f4a53222ad2c41b2d216c9fe6e7a126b05136c015b8cccad7",
+      "bytes": 6019
+    },
+    "computations/verification/verify_neumann_native_unbalanced_harmonic_exact_affine_independent.py": {
+      "mode": "100644",
+      "git_blob": "03c70900b93c03fc2192d0d3dc33570eb0e30616",
+      "sha256": "3a633c21c865f563d75fc822785401688b02b6ca065bd07442874117af054a86",
+      "bytes": 2568
+    },
+    "docs/corpus_atlas.md": {
+      "mode": "100644",
+      "git_blob": "ff57f4fe068ca7e526b5e9a7c2d43eee3d22bf96",
+      "sha256": "aed36cb214574193eb39d6131f94669e02dde4d959d56bd319d2d803e4abc722",
+      "bytes": 389462
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md": {
+      "mode": "100644",
+      "git_blob": "8e3c5541f72ab0b090f78254ed34b0fec8de1c89",
+      "sha256": "53e1782f8d887346a25b9e82c0be796dfee2e7b2829c1e09d0de0872f4f18b39",
+      "bytes": 27635
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-alt.md": {
+      "mode": "100644",
+      "git_blob": "e01a7d7ab52c567727bf6e8ef44182cea0058120",
+      "sha256": "6f1b685e5af21ce40cd4ff4cd3164489408ec57dc2714309e193d0ca50da585c",
+      "bytes": 7906
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-deck.md": {
+      "mode": "100644",
+      "git_blob": "10487c3348f509312a731fb1ca4c09bb952bf1f3",
+      "sha256": "2b05b64e9bdd66c7e741624f5f5e48f1d3682f40671531ae2bc899de8470d1e5",
+      "bytes": 4624
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-neumann.md": {
+      "mode": "100644",
+      "git_blob": "d8b2274d9853e6c6c8828715733cf7259203c28b",
+      "sha256": "fc4bdf1cc573f43f9285decacff969f6b006993780ceb740dc440b13756f77e0",
+      "bytes": 3810
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-and-moving-gap-reduction-alt.md": {
+      "mode": "100644",
+      "git_blob": "9271bff39ce79d6e2c12836be03d229097a119d6",
+      "sha256": "5fd60982be9797ea7bc53d77144f80339e1dfc1d708bc53b62b248bdf6328abc",
+      "bytes": 7075
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-arithmetic.md": {
+      "mode": "100644",
+      "git_blob": "bb3d3e8c441185a961db35119fe543239e50f183",
+      "sha256": "6fc8bec9de6d52f75874826504b65979bb3416c12a4d13cb8db6f8ccab08c3f2",
+      "bytes": 6801
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-moving-neumann.md": {
+      "mode": "100644",
+      "git_blob": "2064b619d0cb69ddfd022bc5c870d96cb0009437",
+      "sha256": "500f85d96b7a5fe555a81db8a3e47966bb07ae79564aa8169aca6f5be52d6a6d",
+      "bytes": 4846
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-even-winding-commutator-anchor-deck.md": {
+      "mode": "100644",
+      "git_blob": "21fdac816fbbd451754a1cb627f68b134b835c07",
+      "sha256": "5f5504b18de18793f8dc64971bf8f78102da6ce927937f21de3a7a6025fcb278",
+      "bytes": 4903
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-even-winding-commutator-anchor-neumann.md": {
+      "mode": "100644",
+      "git_blob": "84c886cf640da09f49380e8bbc7078763fec4f9e",
+      "sha256": "2f33493e7edcbcfd371be9e29e3b048e4966f1f6141129b5e20aefb93e8fc80a",
+      "bytes": 4081
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-fixed-physical-schur-followup-1800-1808-tree-deck.md": {
+      "mode": "100644",
+      "git_blob": "fcdc3e553e489a948e51861757783f92d5cae95f",
+      "sha256": "27cf55d0c9ca89bc92dd86409f3e5c9c2d0b1362c450aecbdd436516e4f23f75",
+      "bytes": 6031
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-fixed-physical-schur-followup-1800-1808-typeset-v4-deck.md": {
+      "mode": "100644",
+      "git_blob": "c8af1a2ca57dc6e2db1fce91378e2de1e67ab6b8",
+      "sha256": "9b8b1a9c38db9bcea0b3709c2321e180dc43af6821b8d94f853c43fda9ebdbe3",
+      "bytes": 1477
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-joint-matrix-entry-cdf-arithmetic.md": {
+      "mode": "100644",
+      "git_blob": "bad3d23b7e7f35c929ef6c84a0800bd72a4230fc",
+      "sha256": "2dd22b2fd846021f14d5be2d318d9ba6bf5330f9a903cb087a28520d67f38449",
+      "bytes": 8520
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-joint-matrix-entry-cdf-neumann.md": {
+      "mode": "100644",
+      "git_blob": "8702aaeddc7ad3bbe8576c59d1d78d777fd04a90",
+      "sha256": "1a86c5fcff7deb3500af4a062d94d9cabe6fbc4faacdc7fd5ea9e1b9344d772b",
+      "bytes": 3473
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-projective-complex-entry-clt-arithmetic.md": {
+      "mode": "100644",
+      "git_blob": "4b1ed14df3cc89a6bc080f6b81f6856c68ceec32",
+      "sha256": "b9431989c0f4cd959e08054287481bbf42d2203fd61e05a11b137273e0d948d9",
+      "bytes": 3269
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-genus-deck.md": {
+      "mode": "100644",
+      "git_blob": "5e9f66315b44b1f480eeee359edb45ca79ae6bb0",
+      "sha256": "feb36110b40bd7b9b269f853381a3f074084205397c9a69661278776fdafe0a5",
+      "bytes": 3955
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-neumann.md": {
+      "mode": "100644",
+      "git_blob": "161cd6998cfb85084a9ea6f53bc51a1068ee4402",
+      "sha256": "62cacc3141dfe603eec52cb4d89160424517a53c3945076f1f1c324e2f146bfe",
+      "bytes": 3609
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-arithmetic.md": {
+      "mode": "100644",
+      "git_blob": "e3f1716e349a99be8a8ac7f99bb5fdc225523456",
+      "sha256": "6880909f9db17ad910f11f2a8c1620d4ddd9d48d71ddc85057fbee42630ac63c",
+      "bytes": 12100
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-diagram-deck.md": {
+      "mode": "100644",
+      "git_blob": "f033cd71d842e106e696adeef136e7b3e749e979",
+      "sha256": "4283866e65fddff7ae96b89ac8aa0516ea29137419ab8497d42a8f5976461782",
+      "bytes": 4367
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-eigenbasis-spreading-deck.md": {
+      "mode": "100644",
+      "git_blob": "99ddac9fc00d069ad212e749686e8f08b0aef8c8",
+      "sha256": "d32293bfe9bae9a749cd53de8949aa77e73a5cc670767beb4cca4fba464c24f7",
+      "bytes": 2990
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-spreading-neumann.md": {
+      "mode": "100644",
+      "git_blob": "b20adb5cc09b4dcf9ca70d21c03378c0f75f4815",
+      "sha256": "dfc0af76cbea4c62a35be0f58228cc627a7c60c0c34d713149fe95fd550ddbcf",
+      "bytes": 2820
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-joint-cdf-unbalanced-dense.md": {
+      "mode": "100644",
+      "git_blob": "582a9ae67b302b95d9b1592bd949a732b6856714",
+      "sha256": "5b0dead729c906a115a3f1e1b168e906a569365ab80d9cab44f9b21395bc058e",
+      "bytes": 8355
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-escape-deck.md": {
+      "mode": "100644",
+      "git_blob": "3523dd0dd180eaac1b1693eec537e8bfd5ef6ebc",
+      "sha256": "9590756e66259a543c54e643760e94a2d2c6dbec33bf90e0c8ba0831d7411350",
+      "bytes": 4839
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-neumann.md": {
+      "mode": "100644",
+      "git_blob": "698646aa640ce9c0aae4755e51b2ea23f28e0ce2",
+      "sha256": "2100491560d4c370ad4123b973c25e6f6b6100af071db7c92ae0af606d1c5767",
+      "bytes": 4253
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-pure-charge-two-primitive-gap-deck.md": {
+      "mode": "100644",
+      "git_blob": "c24641221e653d53dec3fba2aaf1481833a52495",
+      "sha256": "f30f1d04529b704ccc7a2fce6dd79b4f80782b018f6aff5a09feff71b124096e",
+      "bytes": 2150
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-two-primitive-stationary-collective-gap-deck.md": {
+      "mode": "100644",
+      "git_blob": "40c9192ab44dccf8a1835afb2c9ad12ee315d987",
+      "sha256": "b19de5b8ccc054cd2e4b338f6279c2dab89014806101743ad7dc57df88016031",
+      "bytes": 3852
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-two-primitive-stationary-pure-charge-neumann.md": {
+      "mode": "100644",
+      "git_blob": "19ab96bbde855aaf30cc7f03738bc18e084632f4",
+      "sha256": "54043e319d4e76405c9477ef3cb3c333c11349513f389136efe264e1e999ac32",
+      "bytes": 3824
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-unbalanced-harmonic-chosen-gauge-complex-law-arithmetic.md": {
+      "mode": "100644",
+      "git_blob": "e9f2a0ef9acd9d731749ff33afc8e2c07e760461",
+      "sha256": "e93ff4ccad120fcd19a55efc5ab6d7b0319f271e4f1d67f53539f3ab3470009a",
+      "bytes": 7054
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-unbalanced-harmonic-chosen-gauge-neumann.md": {
+      "mode": "100644",
+      "git_blob": "f6282a712b598737c282afd83b52df58f109a873",
+      "sha256": "0bf8e669adad94f109e41229546cffb7655ae98d45d1a23a6cc8f442210eb20b",
+      "bytes": 3992
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-unbalanced-harmonic-chosen-gauge-exterior.md": {
+      "mode": "100644",
+      "git_blob": "2456ada8d537d9e5863d20deeb6ce0a454bd856a",
+      "sha256": "7bf4065956453d205a09da84b9a452380531efdc807286ce82ce6ca80f9af959",
+      "bytes": 8093
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/exact-selected-input-manifest.json": {
+      "mode": "100644",
+      "git_blob": "4a5ec6edf1342f90a611401ccdf73f74327f1435",
+      "sha256": "28d029a27a1408f9d439b23ce29b9af8483cd0e572e2d591395d8b725e23fe89",
+      "bytes": 33543
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-final-layout-gates.log": {
+      "mode": "100644",
+      "git_blob": "f748c383a3daff8876b0266cbd7e837cf2f4d5c7",
+      "sha256": "fb21aa0122da91b2c2e4e7b4c34d0eb0f085ddc257855bc9f63e5da68b957802",
+      "bytes": 1170
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-final-science-manifest.json": {
+      "mode": "100644",
+      "git_blob": "d58dc49afc62627a541fe701f27d79024c1b50b1",
+      "sha256": "0610042f7aa819b547dc36c236eac50dde0f79ab6fbdb1a35490d499d96373cf",
+      "bytes": 43377
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-gates.log": {
+      "mode": "100644",
+      "git_blob": "0ed0de240e6e95b8440c7735a8f4f52fd207adbb",
+      "sha256": "daa5016604bdae163f3485a7ea7bf7d568684c4649d89555543ac70b07750512",
+      "bytes": 18732
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-layout-v1.diff": {
+      "mode": "100644",
+      "git_blob": "e9d189f1755c5343be97163f8872b8928ec6a1a4",
+      "sha256": "9357dbb9a4e21d44e6da4449f60a9368053a21c5cc9820e10ba686d66206ea4a",
+      "bytes": 23920
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-layout-v2.diff": {
+      "mode": "100644",
+      "git_blob": "b5820bc64187067de64406f0c388aaf5840b5cbe",
+      "sha256": "8c8e16c7dfcf774d79f947076de196d7a4c5cda57afe4745b4d74b449759f3d2",
+      "bytes": 47891
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-layout-v3.diff": {
+      "mode": "100644",
+      "git_blob": "569d413d29b59fc242d4374a09f9c6d0ba8bbece",
+      "sha256": "123d4ae090dc0f5e3b44c8722336be6da7f869b66bdbc56d872c13342d5562bb",
+      "bytes": 2532
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-negative-controls.log": {
+      "mode": "100644",
+      "git_blob": "3732b99cb64c7982672aeb9f96ea1f4e28f7e2b1",
+      "sha256": "0bc32a141fd2190f191d38b4c4a04c8395dc4b8624b18fd0859ad4b8b94c109e",
+      "bytes": 2753
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-postlayout-gates.log": {
+      "mode": "100644",
+      "git_blob": "6e353eca1cda43db2e5c5e6f6523f5d92e46bd78",
+      "sha256": "ac58eebd290b0a2dcf39c89b681971a995216f6e04fbbe58cab6c9848428f618",
+      "bytes": 1674
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-science-manifest.json": {
+      "mode": "100644",
+      "git_blob": "2b11d7aa8b444dff5ff87a59b7927b7f77e29875",
+      "sha256": "7e2f4d54b907b06ec2dbdc48e38428c7225bbd739bd876c25a9d40bc697d621b",
+      "bytes": 42334
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-static-coverage.log": {
+      "mode": "100644",
+      "git_blob": "348a829b20f69e68d620f81e69c6e25e481254b9",
+      "sha256": "86b7692d1575dc81f05107ac7d8c7b56e4edfb0d17e13e9ffe00cb3de3c9cc2c",
+      "bytes": 73
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-broad-monitor-1801-frozen-fragment.json": {
+      "mode": "100644",
+      "git_blob": "f38ca13a1ac5e7591f86f74bdb4372c9c17a1fd5",
+      "sha256": "78c6e5650f68254935ebc13462e47925394b97848062866a81ea603c2e8378ca",
+      "bytes": 3009
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-centered-IPR-1807-reviewed-inputs.json": {
+      "mode": "100644",
+      "git_blob": "e51ef8c9d8cb292c1910fadd445c2b8289d61e65",
+      "sha256": "8b5973e7ec606f2fc86bec54e48533b38998739dff4826adecac24ae195f5c8b",
+      "bytes": 2331
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-even-stationary-1804-reviewed-inputs.json": {
+      "mode": "100644",
+      "git_blob": "69026ba6b79b5ace93f84bda6746b850c62bb638",
+      "sha256": "e2a2ee7e518119a8299a9a865483cd22668de308c988b0e3c8bb0fcf9093439a",
+      "bytes": 4741
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-large-beta-1800-reviewed-inputs.json": {
+      "mode": "100644",
+      "git_blob": "ef5f73c1168c9abfbf1d998bb824d5ecebf0b630",
+      "sha256": "26c1972538d9a4955deaa90da8f15e1425f0bec0c91e49dc05f62075725fcb45",
+      "bytes": 2768
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-native-broad-survivor-1806-reviewed-fragment.json": {
+      "mode": "100644",
+      "git_blob": "6c3c2fcd3950e0a5a8470ac09114c99139ed0e28",
+      "sha256": "708aaabbae8c05db4eb2e4e06912309d80a1f43cd3352033a90c13a553c85613",
+      "bytes": 3898
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-native-joint-entry-1805-reviewed-final-plan.json": {
+      "mode": "100644",
+      "git_blob": "b4d0f05f3571137ce6c028407872e9eef35b7942",
+      "sha256": "1a45cbf7b8e036060afa93b24685df779c27557cf0d7c4c3b00a79849f708764",
+      "bytes": 4379
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-native-schur-1802-1803-reviewed-inputs.json": {
+      "mode": "100644",
+      "git_blob": "f6e6e56ac22960b43d483243678bbc7bdb826b12",
+      "sha256": "ad0b9d1c34d54b9012e6ac13b0ba5f4088ac73f9e25406af0f1c1b50dc7fa200",
+      "bytes": 6651
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/reviewed-input-native-unbalanced-1808-reviewed-final-plan.json": {
+      "mode": "100644",
+      "git_blob": "5ea1bfa90b9bcc247090a2cba212e1bc979140de",
+      "sha256": "685eea238a77234bbe7f6748c1e1644dab8f102a3086d3cb8de21e5ff84dba0e",
+      "bytes": 4187
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/strict-local-tectonic-v4-receipt.json": {
+      "mode": "100644",
+      "git_blob": "3ad8197946e5667010ee5afbe7d84b368b55d7fb",
+      "sha256": "46a9fbd57d6cba8966c8b121a74447a98e47f9f39d968feb23732edd4c6c8b39",
+      "bytes": 17229
+    },
+    "evidence/source_metadata/registry_metadata_20261227_trace1808.json": {
+      "mode": "100644",
+      "git_blob": "4cf37c7f43c849fca2baf69df964514aec68582d",
+      "sha256": "fa91b6bbd78528f9267b4f05578e2c0d7969aaf852947e7744d70eeb62e07a2e",
+      "bytes": 1167801
+    },
+    "evidence/source_metadata/registry_metadata_20261227_trace1808.sha256": {
+      "mode": "100644",
+      "git_blob": "565d9ea6202beca85e8b39d7d193e5e263ae575d",
+      "sha256": "00541d1b5504801400f11dba67a9aadc7a8655730a3fc9438f99a73a9a29177e",
+      "bytes": 108
+    },
+    "formalization/Bgs.lean": {
+      "mode": "100644",
+      "git_blob": "612c221c54e7fdf11112fd819003911b723c55e0",
+      "sha256": "87525d2d352d3035551fbdcca81232bbef60e932182394c57b5285d650af84d1",
+      "bytes": 19431
+    },
+    "formalization/Bgs/BroadMonitorExactLeakageFinite.lean": {
+      "mode": "100644",
+      "git_blob": "5167679ff10abc9a82c1d827c0ad60dcc9c695e1",
+      "sha256": "faf55b657252da22b699d3cccedf43b483407d6ce74fcdb88ee9aedd5bbd7059",
+      "bytes": 2102
+    },
+    "formalization/Bgs/BroadSurvivorMovingFinite.lean": {
+      "mode": "100644",
+      "git_blob": "0744ff0800a76748e4b53315c5889e3f1ed987cb",
+      "sha256": "fb3234192f5d51351fb72c695ebc1a037b31773c7902396d1b42086540f9a680",
+      "bytes": 819
+    },
+    "formalization/Bgs/HarmonicJointEntryCDFFinite.lean": {
+      "mode": "100644",
+      "git_blob": "b8c9e638388626255bdc4f6a8be81777d76a1823",
+      "sha256": "9d9e6e761e7e8477b630444111788244313acae96b6ed18231f1d660b9c406c1",
+      "bytes": 900
+    },
+    "formalization/Bgs/HarmonicSchurGenusFinite.lean": {
+      "mode": "100644",
+      "git_blob": "803113ae8e6fb363f53e790ae63c6be6b26bcdcd",
+      "sha256": "9ca80f1d6b51af3c4bcd287cee2516e656acffa54e8b4b4f079847644adcb795",
+      "bytes": 993
+    },
+    "formalization/Bgs/HarmonicSchurRepeatedFinite.lean": {
+      "mode": "100644",
+      "git_blob": "90e0a9b0b57cb3a73440b4aef2a6797796c94625",
+      "sha256": "3ef2d66878e407d16d198e3871092f3ddc2cac64484b815a14e1bd6226896d10",
+      "bytes": 1109
+    },
+    "formalization/Bgs/NativeEvenWindingGapFinite.lean": {
+      "mode": "100644",
+      "git_blob": "5a3cd0514a4dc9a3a1377e16ed3d6a2380016750",
+      "sha256": "3095d28353d31cb98cfae5a6522be56a1d07a48664194547cb8154ce852c165e",
+      "bytes": 1101
+    },
+    "formalization/Bgs/NativeLargeBetaEscapeFinite.lean": {
+      "mode": "100644",
+      "git_blob": "5c62ffb3549b07cf1534abaa82e650fc30d08eba",
+      "sha256": "d13c7a01063d4e54383f6715a3fa9138686dd838bd5f709a1a8c357c0aa0fc48",
+      "bytes": 2292
+    },
+    "formalization/Bgs/NativePrimitiveCollectiveChargeFinite.lean": {
+      "mode": "100644",
+      "git_blob": "a8ab0599c91ebaa0c5635f7c7d7afd6aded76974",
+      "sha256": "4f479a7231dc287b285a317cfa4e481b543e0a43605c439b48cd6eaee5186ad3",
+      "bytes": 1382
+    },
+    "formalization/Bgs/UnbalancedHarmonicFinite.lean": {
+      "mode": "100644",
+      "git_blob": "76bffb152b16395ae9412b3f26f9110f717aae60",
+      "sha256": "ea565c5c07cad1ea94e94c50e8aabbfb10f08545de3e6e9116b74b41edd361b5",
+      "bytes": 805
+    },
+    "formalization/README.md": {
+      "mode": "100644",
+      "git_blob": "f836c3d12958d6b64921479699ca2f12f6be96f2",
+      "sha256": "d6f304ed50bc8d658e60b8d5ebeba97694e87238bf0c09bbefe1cefc3b09ed0c",
+      "bytes": 95490
+    },
+    "literature/metadata_audit.json": {
+      "mode": "100644",
+      "git_blob": "3d6e673b2f88aa2774a48eb07a2677ed9b7f3013",
+      "sha256": "3f841b9784d8936ecb201d02d66cef485193e4d2692264f40b699f542957acb7",
+      "bytes": 405
+    },
+    "manuscript/appendix_a_claim_index.tex": {
+      "mode": "100644",
+      "git_blob": "23675acf4e1689fb2c6d09a476b0095df2d3c7d0",
+      "sha256": "b2267e7fd3b090bff9eec0d7748c9c3526c6f3352b145ee130c9419f4424309d",
+      "bytes": 654734
+    },
+    "manuscript/appendix_c_scope_concordance.tex": {
+      "mode": "100644",
+      "git_blob": "dd90bfbb4a979be92f2d48892e6e544f1eb2d267",
+      "sha256": "8fda48b25a0159de5f3df658b544eee255fb73456924f7ff43f065947dcaa878",
+      "bytes": 1438421
+    },
+    "manuscript/registry_snapshot.tex": {
+      "mode": "100644",
+      "git_blob": "46082ead79c5e4e3443089b8325a51431087e75b",
+      "sha256": "51ccb97870238096284909465aad59c035888f21e0cd37bf7a21e51269d66faf",
+      "bytes": 383
+    },
+    "manuscript/unified_sections/fixed_map_frontier.tex": {
+      "mode": "100644",
+      "git_blob": "e1c05b451c509a343cceed750bc6a439330c2e18",
+      "sha256": "7fb641a470168fc39dee9daa65f4f9a06afda4f13c038406f80edb54bf6cc071",
+      "bytes": 8254715
+    },
+    "mathematics/fixed-map/native-broad-monitor-exact-logarithmic-leakage.md": {
+      "mode": "100644",
+      "git_blob": "3b167b9a9fbf00a1a2b2f929753940aa5872d28d",
+      "sha256": "50f80b9bf646caf562ce3481b8130fc03d22a18ccc4df5ca484f09ac78c91266",
+      "bytes": 22006
+    },
+    "mathematics/fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md": {
+      "mode": "100644",
+      "git_blob": "4649eef1fa0c169ed4093562343081664bc5d510",
+      "sha256": "b1e4a20d8e1418683af8fb31f25cdaca6ce3817e235385a8576d49e09fbf2b55",
+      "bytes": 22868
+    },
+    "mathematics/fixed-map/native-even-winding-commutator-anchor-gap.md": {
+      "mode": "100644",
+      "git_blob": "d6edfe06c4717bc9cf83a9d2df39207c6cb398dd",
+      "sha256": "a902d3c7a14de2f4ec002cd8e819300472d094b0e73e2d0b9979fa8af4a32bfa",
+      "bytes": 16417
+    },
+    "mathematics/fixed-map/native-harmonic-joint-matrix-entry-cdf.md": {
+      "mode": "100644",
+      "git_blob": "7690a541e56516705550933006e943ea99836508",
+      "sha256": "1e6df1b657f8ad35331557f4ae6c05a763fa906d2e411858e9ccf34aa3fd9489",
+      "bytes": 24028
+    },
+    "mathematics/fixed-map/native-harmonic-projective-complex-entry-clt.md": {
+      "mode": "100644",
+      "git_blob": "c434efc66b55f086d6c88e82585084711a979419",
+      "sha256": "2cd5d837647eb87f24e43e8160094ef3e0af6b6f0daf301e10d955d8c582abbb",
+      "bytes": 8154
+    },
+    "mathematics/fixed-map/native-harmonic-schur-all-permutation-genus.md": {
+      "mode": "100644",
+      "git_blob": "5cc7598db4ef4d0e55784aba96a71b74b6e33770",
+      "sha256": "5af7657274550e9af76d947a664ceb8c608eaf26771ebd916dbc3948be8e5f98",
+      "bytes": 17893
+    },
+    "mathematics/fixed-map/native-harmonic-schur-repeated-diagram-companion.md": {
+      "mode": "100644",
+      "git_blob": "f3e5c03cfd65f7936743d1a3a0717f8600ed0afd",
+      "sha256": "cb0482b931bc0b1e6cd313aac6085958bd3b23caac47d65ff3823bf7d2cd7a47",
+      "bytes": 20833
+    },
+    "mathematics/fixed-map/native-holonomy-centered-eigenbasis-spreading.md": {
+      "mode": "100644",
+      "git_blob": "01457c773bf504c70c66f9077150960141b8df54",
+      "sha256": "2e2152fbeb2dc7ad39c3f576eb863358546f7409b6cd2a5cb92cec3bf0561d3f",
+      "bytes": 10025
+    },
+    "mathematics/fixed-map/native-large-beta-layer-cake-escape.md": {
+      "mode": "100644",
+      "git_blob": "2b976954952d322bc53bb72a0251e353420428c9",
+      "sha256": "2b3d2802b4b72d8c9e63fc04fda559e33634f76e43cebe866766052a2defc6eb",
+      "bytes": 17480
+    },
+    "mathematics/fixed-map/native-pure-charge-two-primitive-gap.md": {
+      "mode": "100644",
+      "git_blob": "ee61767b3ec14a73c51a632336a016d2a1ec9b38",
+      "sha256": "1f37d578097cf38593de1a75ab02805d042a0ef5c748398abd569b65d083be71",
+      "bytes": 4073
+    },
+    "mathematics/fixed-map/native-two-primitive-stationary-collective-gap.md": {
+      "mode": "100644",
+      "git_blob": "2b7bc0ec7bb2d895a537b5ed9bd283c7f9b17642",
+      "sha256": "8994168165f9a469bac78aff480829c17316837e0d2c502b0b20e7b9d6acc3e1",
+      "bytes": 10786
+    },
+    "mathematics/fixed-map/native-unbalanced-harmonic-chosen-gauge-complex-law.md": {
+      "mode": "100644",
+      "git_blob": "257550aa14c42625465025af698dd6021e60b694",
+      "sha256": "b984c595539f66e2f82791356038185fe0bd6a34be9527dea7afc509c518b7fa",
+      "bytes": 26136
+    },
+    "mathematics/open_questions.md": {
+      "mode": "100644",
+      "git_blob": "6ff08011e51dd03cbd2161faaa33bbd1d5eb1aca",
+      "sha256": "92a8c4689269a88c5882b7041662adf45d2ed3708b7d2cf4edff62afe84d4d12",
+      "bytes": 143797
+    },
+    "mathematics/results.md": {
+      "mode": "100644",
+      "git_blob": "44151227bd7c5ab985e31966ab1c60dfae259d4d",
+      "sha256": "d07d854edb81518eb6afa2cec2b65bacf1159bbdd224a64f777eb2458aa3f23a",
+      "bytes": 312629
+    },
+    "record/audits/metadata_cache_refresh_20261227_trace1808/report.md": {
+      "mode": "100644",
+      "git_blob": "9c2dd96c90e915b9325f2486fdd6828583ece4c3",
+      "sha256": "9ba006af5c14e915dbc4d3460aa9f91a1fefcd2db68556e2c5a77756b0b6524c",
+      "bytes": 20192
+    },
+    "record/claim_integration_epochs.json": {
+      "mode": "100644",
+      "git_blob": "41711b246fddc43f5a66ca8a478a6e4dd8205cf0",
+      "sha256": "21294f2920c8c0469cf0d526e487484a0a05051445848d5d6f68bd56e1089c49",
+      "bytes": 1540112
+    },
+    "record/claim_ledger.md": {
+      "mode": "100644",
+      "git_blob": "58a0b63ab9ee9ca7fbf1d338abbb0f31011de8e2",
+      "sha256": "c40cec0004c65b28d5ce577e0286d42cfc288ffe2811480080ade7a08471d25a",
+      "bytes": 1188539
+    },
+    "record/claim_registry.md": {
+      "mode": "100644",
+      "git_blob": "9ea6121fd62264fdca9e0c95f9fc6f789f6568be",
+      "sha256": "48d506900b5286a461dad02be106f16cd18bb2b04b8196b3bd84ff4e84441b3b",
+      "bytes": 1510402
+    },
+    "record/claim_verification_inventory.json": {
+      "mode": "100644",
+      "git_blob": "f88b4bc9ea94050e3661c3cc09a464c7de825663",
+      "sha256": "f95bf2401a0c642e5b5b0b412449b8ebf5458a632bbfbc166d36eefde49bcf39",
+      "bytes": 3627579
+    },
+    "record/claims.json": {
+      "mode": "100644",
+      "git_blob": "8801ca0376e50221fa297ed940e8a3f1d524911b",
+      "sha256": "af7b165b43049376e24c8d2e847363491047ac425d9e4737a9b56e55725c3683",
+      "bytes": 3490093
+    },
+    "record/manuscript_coverage.json": {
+      "mode": "100644",
+      "git_blob": "7aced4ed9dfe4cfc769952601a0725499e6bf7f6",
+      "sha256": "a716a4f1d1549f86393d84a1e008506b58e961ca7a0a941e0ca8a4c33ccf1514",
+      "bytes": 4045827
+    },
+    "record/mathematics_topics.json": {
+      "mode": "100644",
+      "git_blob": "908a836b40c10bf0e3a6c95f0b8dc8a0757aecf6",
+      "sha256": "1a5b18124a82825ccc1eb9f9d9ee48ae4adee66c4e4d5ea9417e6799a1c15066",
+      "bytes": 160394
+    },
+    "record/scientific_dependencies.json": {
+      "mode": "100644",
+      "git_blob": "e112171fd476c28a3568cb483396a51118767e72",
+      "sha256": "7a7d120cc2cedc7711cb6701008f126730cfe57fa275bfce2b51b92ce66e8f65",
+      "bytes": 687698
+    },
+    "record/scientific_dependency_graph.md": {
+      "mode": "100644",
+      "git_blob": "6dd68c47bc33cf579860ee20822697e8df2aa04e",
+      "sha256": "f2ddb58b1d0a366c42b1c6f6917f898ec82545ce8ae2ac91979f42d44dcfda58",
+      "bytes": 317501
+    }
+  },
+  "evidence_only_increment": {
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md": {
+      "mode": "100644",
+      "git_blob": "8e3c5541f72ab0b090f78254ed34b0fec8de1c89",
+      "sha256": "53e1782f8d887346a25b9e82c0be796dfee2e7b2829c1e09d0de0872f4f18b39",
+      "bytes": 27635
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-fixed-physical-schur-followup-1800-1808-tree-deck.md": {
+      "mode": "100644",
+      "git_blob": "fcdc3e553e489a948e51861757783f92d5cae95f",
+      "sha256": "27cf55d0c9ca89bc92dd86409f3e5c9c2d0b1362c450aecbdd436516e4f23f75",
+      "bytes": 6031
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-fixed-physical-schur-followup-1800-1808-typeset-v4-deck.md": {
+      "mode": "100644",
+      "git_blob": "c8af1a2ca57dc6e2db1fce91378e2de1e67ab6b8",
+      "sha256": "9b8b1a9c38db9bcea0b3709c2321e180dc43af6821b8d94f853c43fda9ebdbe3",
+      "bytes": 1477
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-final-layout-gates.log": {
+      "mode": "100644",
+      "git_blob": "f748c383a3daff8876b0266cbd7e837cf2f4d5c7",
+      "sha256": "fb21aa0122da91b2c2e4e7b4c34d0eb0f085ddc257855bc9f63e5da68b957802",
+      "bytes": 1170
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-final-science-manifest.json": {
+      "mode": "100644",
+      "git_blob": "d58dc49afc62627a541fe701f27d79024c1b50b1",
+      "sha256": "0610042f7aa819b547dc36c236eac50dde0f79ab6fbdb1a35490d499d96373cf",
+      "bytes": 43377
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-gates.log": {
+      "mode": "100644",
+      "git_blob": "0ed0de240e6e95b8440c7735a8f4f52fd207adbb",
+      "sha256": "daa5016604bdae163f3485a7ea7bf7d568684c4649d89555543ac70b07750512",
+      "bytes": 18732
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-layout-v1.diff": {
+      "mode": "100644",
+      "git_blob": "e9d189f1755c5343be97163f8872b8928ec6a1a4",
+      "sha256": "9357dbb9a4e21d44e6da4449f60a9368053a21c5cc9820e10ba686d66206ea4a",
+      "bytes": 23920
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-layout-v2.diff": {
+      "mode": "100644",
+      "git_blob": "b5820bc64187067de64406f0c388aaf5840b5cbe",
+      "sha256": "8c8e16c7dfcf774d79f947076de196d7a4c5cda57afe4745b4d74b449759f3d2",
+      "bytes": 47891
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-layout-v3.diff": {
+      "mode": "100644",
+      "git_blob": "569d413d29b59fc242d4374a09f9c6d0ba8bbece",
+      "sha256": "123d4ae090dc0f5e3b44c8722336be6da7f869b66bdbc56d872c13342d5562bb",
+      "bytes": 2532
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-negative-controls.log": {
+      "mode": "100644",
+      "git_blob": "3732b99cb64c7982672aeb9f96ea1f4e28f7e2b1",
+      "sha256": "0bc32a141fd2190f191d38b4c4a04c8395dc4b8624b18fd0859ad4b8b94c109e",
+      "bytes": 2753
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-postlayout-gates.log": {
+      "mode": "100644",
+      "git_blob": "6e353eca1cda43db2e5c5e6f6523f5d92e46bd78",
+      "sha256": "ac58eebd290b0a2dcf39c89b681971a995216f6e04fbbe58cab6c9848428f618",
+      "bytes": 1674
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-science-manifest.json": {
+      "mode": "100644",
+      "git_blob": "2b11d7aa8b444dff5ff87a59b7927b7f77e29875",
+      "sha256": "7e2f4d54b907b06ec2dbdc48e38428c7225bbd739bd876c25a9d40bc697d621b",
+      "bytes": 42334
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/native-fixed-physical-schur-1800-1808-static-coverage.log": {
+      "mode": "100644",
+      "git_blob": "348a829b20f69e68d620f81e69c6e25e481254b9",
+      "sha256": "86b7692d1575dc81f05107ac7d8c7b56e4edfb0d17e13e9ffe00cb3de3c9cc2c",
+      "bytes": 73
+    },
+    "evidence/research/neumann_fixed_physical_schur_followup_20261227/strict-local-tectonic-v4-receipt.json": {
+      "mode": "100644",
+      "git_blob": "3ad8197946e5667010ee5afbe7d84b368b55d7fb",
+      "sha256": "46a9fbd57d6cba8966c8b121a74447a98e47f9f39d968feb23732edd4c6c8b39",
+      "bytes": 17229
+    }
+  },
+  "strict_typeset": {
+    "receipt_sha256": "46a9fbd57d6cba8966c8b121a74447a98e47f9f39d968feb23732edd4c6c8b39",
+    "engine": "Tectonic 0.17.0",
+    "page_count": 2753,
+    "pdf_sha256": "147fb8bbbb91e3b722daf34670b567f4b7854ec5f6b140457d251aef55559197",
+    "pdf_bytes": 14734814,
+    "log_sha256": "c13a40934d290091238906603af4039f03ee593e987b72e3ae03892e36d0237e",
+    "source_count": 126,
+    "forbidden_warnings": []
+  },
+  "strict_final_tree_input_hashes_verified": 126,
+  "normal_gate_status": "45/46 initial suite PASS; sole sync_return environment Pandoc version mismatch; 7/7 pinned postlayout gates PASS incl that actual rerun; all 13 replays and nine Lean modules PASS",
+  "negative_control_status": "39/39 PASS",
+  "static_coverage_status": "PASS, maintained direct assertion-entry coverage; not a mathematical certificate. Supplementary exhaustive dynamic unittest interrupted without a predicate failure. Exact ordinary CI remains mandatory.",
+  "independent_preservation_receipt": "audit-native-fixed-physical-schur-followup-1800-1808-tree-deck.md SHA256 27cf55d0c9ca89bc92dd86409f3e5c9c2d0b1362c450aecbdd436516e4f23f75",
+  "independent_strict_receipt": "audit-native-fixed-physical-schur-followup-1800-1808-typeset-v4-deck.md SHA256 9b8b1a9c38db9bcea0b3709c2321e180dc43af6821b8d94f853c43fda9ebdbe3",
+  "worktree_status": "No changes relative to immutable local commit; staged source on detached base; no unstaged/untracked."
+}

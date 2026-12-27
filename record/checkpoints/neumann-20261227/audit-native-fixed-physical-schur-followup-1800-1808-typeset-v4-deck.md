@@ -1,0 +1,7 @@
+# Independent strict-v4 exact receipt check for TRACE1800–1808
+
+**PASS** on exact local corrected source tree `c39c14f649aab05390043ca03dac3ed48c565f12`. This supplements the full structural audit `audit-native-fixed-physical-schur-followup-1800-1808-tree-deck.md` SHA-256 `27cf55d0c9ca89bc92dd86409f3e5c9c2d0b1362c450aecbdd436516e4f23f75`.
+
+Independently read actual strict Tectonic v4 output manifest SHA-256 `46a9fbd57d6cba8966c8b121a74447a98e47f9f39d968feb23732edd4c6c8b39`. Directly compared every one of its 126 TeX source SHA-256 inputs against the immutable c39 Git tree objects: all exact. Manifest status PASS, Tectonic 0.17.0, no forbidden warnings, 2753 pages. Independently hashed actual produced PDF and inspected page count: 14,734,814 bytes, SHA-256 `147fb8bbbb91e3b722daf34670b567f4b7854ec5f6b140457d251aef55559197`, 2753 pages by pdfinfo. Actual final LaTeX log SHA `c13a40934d290091238906603af4039f03ee593e987b72e3ae03892e36d0237e`, actual pass log SHA `7404e351b0cec9c5dad996e9ed816a758576060e1880f215007eec4c28bed911`, both exact receipt match. The one-line corrected adjacent adjoint rendering is included in this verified source hash, unlike historical v3.
+
+This confirms the local source-specific strict typeset gate, without publishing PDF, remote CI or a new mathematical truth claim. An evidence-only append preserving all 126 TeX hashes does not change this receipt's mathematical/layout inputs; any new source change would require recompilation.

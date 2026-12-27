@@ -1,0 +1,82 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": false,
+  "scope": "Final reviewed-input proposal for standalone TRACE1819: exact untrimmed uniform conditional Frostman + coherent op cap primary and exact uniform lower conditional mass companion. Primary root/arithmetic/Pinned analytic PASS, lower companion arithmetic/dense independent analytic PASS; both finite guards -OO reject + narrow Lean PASS. Contextual literature attribution separate from load-bearing proof. Future exact base and integrated formatting/verifier/Lean gates/parent freeze remain separate; no current main edits.",
+  "claims": [
+    {
+      "id": "1819",
+      "proof": "native-gibbs-homoclinic-conditional-frostman.md",
+      "companions": [
+        "native-gibbs-homoclinic-conditional-net-companion.md"
+      ],
+      "title": "Uniform two-sided near-volume conditional ball bounds via homoclinic Gibbs translations and untrimmed native near-cubic coherent covariance",
+      "dependencies": [
+        "1293",
+        "1297",
+        "1307",
+        "1817",
+        "1818"
+      ],
+      "external_dependencies": [],
+      "contextual_sources": [
+        {
+          "identity": "Kucherenko–Quas, Realization of Anosov diffeomorphisms on the torus (2025), JLMS 111 e70194",
+          "doi": "10.1112/jlms.70194",
+          "url": "https://arxiv.org/abs/2407.03184",
+          "scope": "Context only: standard homoclinic translation Gibbs RN cocycle (§2.1 eq1), regularity Lemma3. No new load-bearing theorem; source proof derives comparison from already deposited Gibbs Bowen bounds."
+        },
+        {
+          "identity": "Lind–Schmidt, Homoclinic points of algebraic Z^d-actions (1999), JAMS12(4) 953–980",
+          "doi": "10.1090/S0894-0347-99-00306-9",
+          "url": "https://sites.math.washington.edu/~lind/Papers/HomoclinicPoints.pdf",
+          "scope": "Context only: algebraic homoclinic points, exponential decay, specification; projector and quantitative separation explicitly proved."
+        },
+        {
+          "identity": "Denker–Gordin, Gibbs Measures for Fibred Systems (1999), Adv Math148 161–192",
+          "doi": "10.1006/aima.1999.1843",
+          "url": "https://doi.org/10.1006/aima.1999.1843",
+          "scope": "Related context only, fibrewise expanding systems distinct; no dependence or priority assertion."
+        }
+      ],
+      "boundary": "General fixed k≥2 signed additive factors of products of fixed Hölder Gibbs equilibria on quadratic hyperbolic L∈SL(2,Z) with irrational axes, H=log λ. Exact conditional measures over additive sum have uniformly all-center all-radius Frostman upper d_k=2(k−1)−2Σ_i oscψ_i/H>0, same full-measure t-set, no AC of convolution. Two-sided Gibbs translated Bowen-ball comparison implies polynomial height homoclinic RN via Lebesgue approximate kernel; vertical translations preserve exact sum, disintegration countable algebra, algebraic norm c/M separation, disjoint packing. Actual repeated geometric μ=h_*area and trace-zero coherent packet physical rounding, forward h Hölder bτ, actual Gaussian Gram Schur yield uniform op cap ||D_t,N||≤C N^-γ_k with γ_k=bτ[(k−1)−k oscψ/H], γ_2>1−10^-68, q_N same rate. Exact untrimmed covariance Ω_N≤C N^-k−γ_k I, trace one; k2 previously proven logarithmic monitor rank ≥c N^{2+γ_2}, phase-constrained ≥c N^{2+γ_2}/logN with original logarithmic-time positive filter estimates. No additional trimming or coarse conditioning, no conditional density/AC assumption, no priority claim for known Gibbs RN relation, no pin BGS, super-logarithmic persistence or near-eigenvalue count. Geometric companion exact adjugate homoclinic sublattice independent irrational rotations −√discriminant u, reduced Dirichlet denominator≥cM exact covering net of height O(M), conditional RN upper comparison yields lower c r^{2(k−1)+2Σ oscψ_i/H} at all fibre centers same full σ-measure set. Uniform two-sided near-volume exponents, full conditional support and local upper/lower dimensions squeezed, no exact dimension or absolute continuity claim. Lower bound remains if upper exponent nonpositive. No additional quantum-gap result from companion.",
+      "evidence": [
+        "native-gibbs-homoclinic-conditional-frostman-literature-note.md",
+        "audit-native-gibbs-homoclinic-conditional-frostman-neumann.md",
+        "audit-native-gibbs-homoclinic-conditional-frostman-arithmetic.md",
+        "audit-native-gibbs-homoclinic-conditional-frostman-deck.md",
+        "audit-native-gibbs-homoclinic-conditional-net-companion-arithmetic.md",
+        "audit-native-gibbs-homoclinic-conditional-net-dense.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-gibbs-homoclinic-conditional-frostman-replay.py",
+          "dest": "verify_neumann_native_gibbs_homoclinic_conditional_frostman.py"
+        },
+        {
+          "file": "native-gibbs-homoclinic-conditional-net-replay.py",
+          "dest": "verify_neumann_native_gibbs_homoclinic_conditional_net.py"
+        }
+      ],
+      "lean": [
+        "NativeHomoclinicConditionalFinite",
+        "NativeHomoclinicNetFinite"
+      ],
+      "gate_scope": "All exact analytic root/arithmetic/deck PASS. Author replay PASS 24 exact projector/eigen identities,37632 exact quadratic norm separation,2000 signed vertical sums,800 finite conditioning comparability packing,2165 actual Haar-fibre coherent Gram rows, -OO reject PASS. Narrow Lean quadratic norm, exact signed vertical, finite norm nonzero PASS no sorryAx. Not full analytic or disintegration formalization. Literature note contextual, no declared priority. Lower companion exact arithmetic/dense analytic PASS; finite 2400 exact adjugate projection,364 exact reduced Dirichlet,364 numerical net,12 cover mass, -OO reject PASS; scoped Lean exact general adjugate-vector and finite discrim nonsquare PASS no sorryAx."
+    }
+  ],
+  "exact_source_sha256": {
+    "native-gibbs-homoclinic-conditional-frostman.md": "495c1475037856230b6768678f3ad514a64d21d4aecaae2278f75706edeb55c3",
+    "native-gibbs-homoclinic-conditional-frostman-literature-note.md": "fdd629bc49ddac63922c6d23d3a25522d7017ea0d6243cfdd5e6bbee70fe5512",
+    "audit-native-gibbs-homoclinic-conditional-frostman-neumann.md": "312f016a15264e6fe656ad684ccc4db2ac4603ef3cfcec654166e6dd2aaf7ddc",
+    "audit-native-gibbs-homoclinic-conditional-frostman-arithmetic.md": "066d84a315a1472500107645caadc037e699a850b8d0d2466f81bbbe06d7870b",
+    "audit-native-gibbs-homoclinic-conditional-frostman-deck.md": "54ad223eb2510872c5fed6cad09593caa20372bc8468201d86101d75f4b06953",
+    "native-gibbs-homoclinic-conditional-frostman-replay.py": "f16f54793fd4e515302fe8046e48e6b2b52ede0e320fc248e8ce9a0fc80e5238",
+    "NativeHomoclinicConditionalFinite.lean": "f3d03379f78aa57a28fead0a4f3781f33ea1a738d98b79ba1aa4e490b5214354",
+    "native-gibbs-homoclinic-conditional-net-companion.md": "f519230e520132dc3caf5c6d0e544b1a24473cd7d7cd5c2948eba5d064cff37c",
+    "audit-native-gibbs-homoclinic-conditional-net-companion-arithmetic.md": "0780a50af9f378a9e5105d1eef44195453f7e6b2d60b53c97546ecd3b83695da",
+    "audit-native-gibbs-homoclinic-conditional-net-dense.md": "95d9107a65ad934ac18bb5ecf36bce70f23b5ac018d5c0660c1a875683d037d9",
+    "native-gibbs-homoclinic-conditional-net-replay.py": "db4ca523968e4b958c7688432a99229d75cd4556d30bfbdab8c7e0b8e523e2ce",
+    "NativeHomoclinicNetFinite.lean": "83401f823b0f7d0c9b5f6bee2d6fb2f872a3764259d22a93b9bde7d522ae754e"
+  }
+}

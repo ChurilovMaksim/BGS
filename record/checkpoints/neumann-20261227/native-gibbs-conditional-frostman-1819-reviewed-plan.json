@@ -1,0 +1,68 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": false,
+  "scope": "Standalone future TRACE1819 approved-input proposal, exact general theorem and native application. Root/arithmetic/deck independent analytic PASS on full exact source; author finite+Lean PASS, optimized rejection. Context literature separate, not a new load-bearing external assumption. Future exact base/source and integrated gates separate; no current main edits.",
+  "claims": [
+    {
+      "id": "1819",
+      "proof": "native-gibbs-homoclinic-conditional-frostman.md",
+      "companions": [],
+      "title": "Uniform quantitative additive-fibre conditional Frostman theorem for quadratic hyperbolic Gibbs measures and untrimmed native near-cubic coherent covariance",
+      "dependencies": [
+        "1293",
+        "1297",
+        "1307",
+        "1817",
+        "1818"
+      ],
+      "external_dependencies": [],
+      "contextual_sources": [
+        {
+          "identity": "Kucherenko–Quas, Realization of Anosov diffeomorphisms on the torus (2025), JLMS 111 e70194",
+          "doi": "10.1112/jlms.70194",
+          "url": "https://arxiv.org/abs/2407.03184",
+          "scope": "Context only: standard homoclinic translation Gibbs RN cocycle (§2.1 eq1), regularity Lemma3. No new load-bearing theorem; source proof derives comparison from already deposited Gibbs Bowen bounds."
+        },
+        {
+          "identity": "Lind–Schmidt, Homoclinic points of algebraic Z^d-actions (1999), JAMS12(4) 953–980",
+          "doi": "10.1090/S0894-0347-99-00306-9",
+          "url": "https://sites.math.washington.edu/~lind/Papers/HomoclinicPoints.pdf",
+          "scope": "Context only: algebraic homoclinic points, exponential decay, specification; projector and quantitative separation explicitly proved."
+        },
+        {
+          "identity": "Denker–Gordin, Gibbs Measures for Fibred Systems (1999), Adv Math148 161–192",
+          "doi": "10.1006/aima.1999.1843",
+          "url": "https://doi.org/10.1006/aima.1999.1843",
+          "scope": "Related context only, fibrewise expanding systems distinct; no dependence or priority assertion."
+        }
+      ],
+      "boundary": "General fixed k≥2 signed additive factors of products of fixed Hölder Gibbs equilibria on quadratic hyperbolic L∈SL(2,Z) with irrational axes, H=log λ. Exact conditional measures over additive sum have uniformly all-center all-radius Frostman upper d_k=2(k−1)−2Σ_i oscψ_i/H>0, same full-measure t-set, no AC of convolution. Two-sided Gibbs translated Bowen-ball comparison implies polynomial height homoclinic RN via Lebesgue approximate kernel; vertical translations preserve exact sum, disintegration countable algebra, algebraic norm c/M separation, disjoint packing. Actual repeated geometric μ=h_*area and trace-zero coherent packet physical rounding, forward h Hölder bτ, actual Gaussian Gram Schur yield uniform op cap ||D_t,N||≤C N^-γ_k with γ_k=bτ[(k−1)−k oscψ/H], γ_2>1−10^-68, q_N same rate. Exact untrimmed covariance Ω_N≤C N^-k−γ_k I, trace one; k2 previously proven logarithmic monitor rank ≥c N^{2+γ_2}, phase-constrained ≥c N^{2+γ_2}/logN with original logarithmic-time positive filter estimates. No additional trimming or coarse conditioning, no conditional density/AC assumption, no priority claim for known Gibbs RN relation, no pin BGS, super-logarithmic persistence or near-eigenvalue count.",
+      "evidence": [
+        "native-gibbs-homoclinic-conditional-frostman-literature-note.md",
+        "audit-native-gibbs-homoclinic-conditional-frostman-neumann.md",
+        "audit-native-gibbs-homoclinic-conditional-frostman-arithmetic.md",
+        "audit-native-gibbs-homoclinic-conditional-frostman-deck.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-gibbs-homoclinic-conditional-frostman-replay.py",
+          "dest": "verify_neumann_native_gibbs_homoclinic_conditional_frostman.py"
+        }
+      ],
+      "lean": [
+        "NativeHomoclinicConditionalFinite"
+      ],
+      "gate_scope": "All exact analytic root/arithmetic/deck PASS. Author replay PASS 24 exact projector/eigen identities,37632 exact quadratic norm separation,2000 signed vertical sums,800 finite conditioning comparability packing,2165 actual Haar-fibre coherent Gram rows, -OO reject PASS. Narrow Lean quadratic norm, exact signed vertical, finite norm nonzero PASS no sorryAx. Not full analytic or disintegration formalization. Literature note contextual, no declared priority."
+    }
+  ],
+  "exact_source_sha256": {
+    "native-gibbs-homoclinic-conditional-frostman.md": "495c1475037856230b6768678f3ad514a64d21d4aecaae2278f75706edeb55c3",
+    "native-gibbs-homoclinic-conditional-frostman-literature-note.md": "fdd629bc49ddac63922c6d23d3a25522d7017ea0d6243cfdd5e6bbee70fe5512",
+    "audit-native-gibbs-homoclinic-conditional-frostman-neumann.md": "312f016a15264e6fe656ad684ccc4db2ac4603ef3cfcec654166e6dd2aaf7ddc",
+    "audit-native-gibbs-homoclinic-conditional-frostman-arithmetic.md": "066d84a315a1472500107645caadc037e699a850b8d0d2466f81bbbe06d7870b",
+    "audit-native-gibbs-homoclinic-conditional-frostman-deck.md": "54ad223eb2510872c5fed6cad09593caa20372bc8468201d86101d75f4b06953",
+    "native-gibbs-homoclinic-conditional-frostman-replay.py": "f16f54793fd4e515302fe8046e48e6b2b52ede0e320fc248e8ce9a0fc80e5238",
+    "NativeHomoclinicConditionalFinite.lean": "f3d03379f78aa57a28fead0a4f3781f33ea1a738d98b79ba1aa4e490b5214354"
+  }
+}
