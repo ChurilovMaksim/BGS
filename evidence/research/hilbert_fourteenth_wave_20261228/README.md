@@ -16,3 +16,5 @@ Independent mathematical/scientific reviews, exact source and finite kernel rece
 Presentation-only canonical math delimiter repairs for half-orbit Gibbs reference means and primitive Fourier weight; all archived exact sources retained. Prior exact integrated thirteenth audit preserved. The smooth scalar τ-window in diffuse phase rigidity is a reformulation of maintained QE/critical-window estimates rather than a new result.
 
 Strict TeX presentation repair in repeated-mark identity (8): insert missing backslash before left delimiter. Formula unchanged; original bytes preserved.
+
+Independent archive audit caught the exact approximate-half-symmetry replay stdout captured empty while being written; synchronize final author replay bytes and manifest. Independent integrated normal preflight already recorded PASS, proof and verifier unchanged.
