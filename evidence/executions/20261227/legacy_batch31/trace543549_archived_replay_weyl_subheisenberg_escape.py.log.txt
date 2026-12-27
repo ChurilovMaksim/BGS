@@ -1,0 +1,289 @@
+{
+  "annulus": {
+    "design": "Literal native Pell T; K much larger than sqrt(N), exact sign of a+b\u221a2; unwrapped target annulus N/256..7(N+255)/256.",
+    "exact_Qsqrt2_cone_tests": 2210,
+    "exact_rays": 2210,
+    "max_decimal_digits": 205,
+    "max_transport_time": 264,
+    "rays_outside_earlier_K_squared_regime": 2210,
+    "scales": [
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 10,
+        "max_initial_radius": "135",
+        "number": 95
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 10,
+        "max_initial_radius": "135",
+        "number": 100
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 10,
+        "max_initial_radius": "135",
+        "number": 95
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 19,
+        "max_initial_radius": "34156498",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 19,
+        "max_initial_radius": "34156498",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 19,
+        "max_initial_radius": "34156498",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 32,
+        "max_initial_radius": "1713358846015547",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 32,
+        "max_initial_radius": "1713358846015547",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 32,
+        "max_initial_radius": "1713358846015547",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 61,
+        "max_initial_radius": "195789002074512176449474972198822",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 61,
+        "max_initial_radius": "195789002074512176449474972198822",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 61,
+        "max_initial_radius": "195789002074512176449474972198822",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 118,
+        "max_initial_radius": "487001873212648382211353098199838111565672694196298703145131625583",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 118,
+        "max_initial_radius": "487001873212648382211353098199838111565672694196298703145131625583",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 118,
+        "max_initial_radius": "487001873212648382211353098199838111565672694196298703145131625583",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 205,
+        "max_initial_radius": "361324723144646656983160408012201655971144291453673670878519442892568295697563215503966742490860314314157860144116851",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 205,
+        "max_initial_radius": "361324723144646656983160408012201655971144291453673670878519442892568295697563215503966742490860314314157860144116851",
+        "number": 128
+      },
+      {
+        "K_squared_exceeds_N": true,
+        "digits": 205,
+        "max_initial_radius": "361324723144646656983160408012201655971144291453673670878519442892568295697563215503966742490860314314157860144116851",
+        "number": 128
+      }
+    ]
+  },
+  "scale_budget_float": [
+    {
+      "A_scaled": 0.013,
+      "N_power10": 10,
+      "endpoint_over_N_power_minus_1": 0.049783337049914056,
+      "first_cost": 0.012499999992881388,
+      "mixed_cost": 0.11858355878520614,
+      "nonvanishing_endpoint_monomial": 0.0014822280526288817,
+      "rounding_gradient_cost": 2.3819929681755003e-10
+    },
+    {
+      "A_scaled": 0.013,
+      "N_power10": 30,
+      "endpoint_over_N_power_minus_1": 26705.28346873627,
+      "first_cost": 0.0125,
+      "mixed_cost": 0.11857824421031081,
+      "nonvanishing_endpoint_monomial": 0.0014822280526288853,
+      "rounding_gradient_cost": 4.440254092383245e-36
+    },
+    {
+      "A_scaled": 0.013,
+      "N_power10": 60,
+      "endpoint_over_N_power_minus_1": 67431452433428.516,
+      "first_cost": 0.0125,
+      "mixed_cost": 0.11857824421031127,
+      "nonvanishing_endpoint_monomial": 0.0014822280526288905,
+      "rounding_gradient_cost": 1.758500520619473e-75
+    },
+    {
+      "A_scaled": 0.013,
+      "N_power10": 120,
+      "endpoint_over_N_power_minus_1": 1.694233573029505e+33,
+      "first_cost": 0.012499999999999999,
+      "mixed_cost": 0.11857824421031217,
+      "nonvanishing_endpoint_monomial": 0.0014822280526289023,
+      "rounding_gradient_cost": 6.998931321982909e-155
+    },
+    {
+      "A_scaled": 0.013,
+      "N_power10": 240,
+      "endpoint_over_N_power_minus_1": 4.246202584069403e+72,
+      "first_cost": 0.012499999999999999,
+      "mixed_cost": 0.118578244210314,
+      "nonvanishing_endpoint_monomial": 0.0014822280526289246,
+      "rounding_gradient_cost": 2.792571524e-314
+    }
+  ],
+  "scope": "Finite algebra and trajectory controls; no finite small N is claimed to empirically resolve the asymptotic compatible moment.",
+  "survival": {
+    "matrix_dimensions": 294,
+    "max_first_signed_exit": 7,
+    "nonzero_centered_points": 1494000,
+    "per_matrix": [
+      {
+        "T": [
+          2,
+          1,
+          1,
+          1
+        ],
+        "coordinate_axis_cases": 3752,
+        "first_escape_histogram": {
+          "1": 502468,
+          "2": 107140,
+          "3": 15756,
+          "4": 2292,
+          "5": 336,
+          "6": 44,
+          "7": 4
+        },
+        "safe_box_denominator": 13,
+        "sample_count": 628040
+      },
+      {
+        "T": [
+          -2,
+          -1,
+          -1,
+          -1
+        ],
+        "coordinate_axis_cases": 3752,
+        "first_escape_histogram": {
+          "1": 502468,
+          "2": 107140,
+          "3": 15756,
+          "4": 2292,
+          "5": 336,
+          "6": 44,
+          "7": 4
+        },
+        "safe_box_denominator": 13,
+        "sample_count": 628040
+      },
+      {
+        "T": [
+          3,
+          2,
+          4,
+          3
+        ],
+        "coordinate_axis_cases": 1632,
+        "first_escape_histogram": {
+          "1": 121366,
+          "2": 5104,
+          "3": 150,
+          "4": 4
+        },
+        "safe_box_denominator": 29,
+        "sample_count": 126624
+      },
+      {
+        "T": [
+          3,
+          1,
+          5,
+          2
+        ],
+        "coordinate_axis_cases": 1424,
+        "first_escape_histogram": {
+          "1": 93630,
+          "2": 3720,
+          "3": 158,
+          "4": 4
+        },
+        "safe_box_denominator": 33,
+        "sample_count": 97512
+      },
+      {
+        "T": [
+          1,
+          8,
+          2,
+          17
+        ],
+        "coordinate_axis_cases": 412,
+        "first_escape_histogram": {
+          "1": 10292,
+          "2": 28
+        },
+        "safe_box_denominator": 101,
+        "sample_count": 10320
+      },
+      {
+        "T": [
+          -15,
+          8,
+          28,
+          -15
+        ],
+        "coordinate_axis_cases": 228,
+        "first_escape_histogram": {
+          "1": 3462,
+          "2": 2
+        },
+        "safe_box_denominator": 173,
+        "sample_count": 3464
+      }
+    ],
+    "radius_class_histogram": {
+      "1": 1233686,
+      "2": 223134,
+      "3": 31820,
+      "4": 4592,
+      "5": 672,
+      "6": 88,
+      "7": 8
+    },
+    "unwrapped_integer_transitions": 3595452
+  }
+}

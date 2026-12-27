@@ -16470,7 +16470,7 @@
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; PARTIAL FRESH PROOF REVIEW",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-478",
       "title": "Native Heisenberg complexity threshold from bounded-force offset transfers",
       "source": "mathematics/fixed-map/physical_native_bounded_integer_force_escape.md",
@@ -16482,7 +16482,8 @@
       "evidence": [
         "evidence/executions/20261211/native-resolvent-force/README.md",
         "record/audits/legacy_batch25_20261227/trace473479.md",
-        "evidence/executions/20261227/legacy_batch25/replay_legacy_trace473479_replay.txt"
+        "evidence/executions/20261227/legacy_batch25/replay_legacy_trace473479_replay.txt",
+        "record/audits/legacy_batch30_20261227/trace478-precursors.md"
       ],
       "verifiers": [
         "computations/verification/replay_native_bounded_offset_excursions.py",
@@ -16494,7 +16495,7 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "At actual m≈N, the sum of absolute full displacement-word residuals beyond the exact identity contribution is exponentially small if at most ηm/log N times have integer force exceeding 20000. Combines with all-time Ward cutoff to constrain the surviving physical trace to an explicitly intermediate annulus; not a claim about arbitrary occupancy subfamilies or its sign. Independent 2026-12-27 review: Bounded-force Heisenberg threshold conditional on exact two-offset decay and Koopman norm precursor; full independent precursor proof review not yet complete.",
+      "boundary": "At actual m≈N, the sum of absolute full displacement-word residuals beyond the exact identity contribution is exponentially small if at most ηm/log N times have integer force exceeding 20000. Combines with all-time Ward cutoff to constrain the surviving physical trace to an explicitly intermediate annulus; not a claim about arbitrary occupancy subfamilies or its sign. Independent 2026-12-27 review: complete bounded-force proof plus explicit independent two-offset finite-type and fixed-offset Koopman precursor review, no whole BGS limit.",
       "proof_dependencies": [
         "mathematics/fixed-map/physical_sparse_displacement_clock_words.md",
         "mathematics/fixed-map/all_coordinate_translation.md"
@@ -16736,7 +16737,7 @@
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-487",
       "title": "Native second-clock dimension mean and two analytic dephasing scales",
       "source": "mathematics/fixed-map/physical_native_second_clock_dimension_dephasing.md",
@@ -16746,10 +16747,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-fixed-second-clock/README.md"
+        "evidence/executions/20261211/native-fixed-second-clock/README.md",
+        "record/audits/legacy_batch29_20261227/trace487493.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace487493_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_second_clock_dephasing.py"
+        "computations/verification/replay_native_second_clock_dephasing.py",
+        "computations/verification/replay_legacy_trace487493_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeSecondClockDephasingGuard.lean"
@@ -16757,11 +16761,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Original fixed physical τ=10^-80, m=2: each odd mod-16 dimension-Cesàro mean differs from 3/2 by <10^-68, with two persistent frequencies and an explicit variance lower bound. Separately, common varying τ_X has two exact dephasing scales. Neither statement determines microscopic BGS at the genuinely Heisenberg clock."
+      "boundary": "Original fixed physical τ=10^-80, m=2: each odd mod-16 dimension-Cesàro mean differs from 3/2 by <10^-68, with two persistent frequencies and an explicit variance lower bound. Separately, common varying τ_X has two exact dephasing scales. Neither statement determines microscopic BGS at the genuinely Heisenberg clock. Independent 2026-12-27 review: Fixed two-clock native trace moment only; exact independent second jets and modular forces."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-488",
       "title": "Strictly positive literal cubic balanced forward renewal coefficient",
       "source": "mathematics/fixed-map/physical_native_forward_balanced_two_two_20261211.md",
@@ -16771,10 +16775,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-fixed-second-clock/README.md"
+        "evidence/executions/20261211/native-fixed-second-clock/README.md",
+        "record/audits/legacy_batch29_20261227/trace487493.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace487493_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/native_forward_two_two_replay_20261211.py"
+        "computations/verification/native_forward_two_two_replay_20261211.py",
+        "computations/verification/replay_legacy_trace487493_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/ForwardBalancedTwoTwoNumerals20261211.lean"
@@ -16782,11 +16789,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "The limiting mean-zero native forward trace-log coefficient [z^2 w^2] lies between .0015 τ^3 and .0017 τ^3 at the literal fixed coupling. Its exact cubic Fourier coefficient is checked. No growing-clock or whole unweighted form-factor assertion."
+      "boundary": "The limiting mean-zero native forward trace-log coefficient [z^2 w^2] lies between .0015 τ^3 and .0017 τ^3 at the literal fixed coupling. Its exact cubic Fourier coefficient is checked. No growing-clock or whole unweighted form-factor assertion. Independent 2026-12-27 review: Exact mixed compression cubic coefficient and signed force identities."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-489",
       "title": "Physical fixed-bidegree off-balance selection of the forward trace log",
       "source": "mathematics/fixed-map/physical_native_forward_unbalanced_selection_20261211.md",
@@ -16797,20 +16804,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-fixed-second-clock/README.md"
+        "evidence/executions/20261211/native-fixed-second-clock/README.md",
+        "record/audits/legacy_batch29_20261227/trace487493.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace487493_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/native_forward_two_two_replay_20261211.py"
+        "computations/verification/native_forward_two_two_replay_20261211.py",
+        "computations/verification/replay_legacy_trace487493_independent_guards.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "At each fixed unequal bidegree the actual native forward trace-log coefficients vanish in the large-dimension limit, including lengths one and two by exact alias-safe phase separation. Small compact bidisks consequently give angular balance of the total unresolved trace log. Equal growing bidegrees and Heisenberg coefficients are not evaluated."
+      "boundary": "At each fixed unequal bidegree the actual native forward trace-log coefficients vanish in the large-dimension limit, including lengths one and two by exact alias-safe phase separation. Small compact bidisks consequently give angular balance of the total unresolved trace log. Equal growing bidegrees and Heisenberg coefficients are not evaluated. Independent 2026-12-27 review: Unbalanced fixed logarithmic clocks, exact seams and sign controls."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-490",
       "title": "Exact optimal mixed-clock seams and native factorial Heisenberg force screening",
       "source": "mathematics/fixed-map/physical_native_mixed_clock_seam_ward.md",
@@ -16821,12 +16831,15 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-mixed-clock/README.md"
+        "evidence/executions/20261211/native-mixed-clock/README.md",
+        "record/audits/legacy_batch29_20261227/trace487493.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace487493_independent_guards.txt"
       ],
       "verifiers": [
         "computations/verification/replay_mixed_clock_exact_seams.py",
         "computations/verification/replay_literal_mixed_factorial_ward.py",
-        "computations/verification/replay_mixed_clock_ward.py"
+        "computations/verification/replay_mixed_clock_ward.py",
+        "computations/verification/replay_legacy_trace487493_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeMixedClockSeamGuard.lean"
@@ -16834,11 +16847,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Original unweighted, fixed-kick balanced trace products at arbitrary individual clocks have a sharp outgoing-seam count and a local clean Ward reduction. Eigenvalue-label Möbius inversion transfers the exponential additive error to actual signed factorial Heisenberg Fourier tests, even the stated growing orders. It does not evaluate the retained mixed terms or resolve TRACE-005 or Sine2."
+      "boundary": "Original unweighted, fixed-kick balanced trace products at arbitrary individual clocks have a sharp outgoing-seam count and a local clean Ward reduction. Eigenvalue-label Möbius inversion transfers the exponential additive error to actual signed factorial Heisenberg Fourier tests, even the stated growing orders. It does not evaluate the retained mixed terms or resolve TRACE-005 or Sine2. Independent 2026-12-27 review: Optimal outgoing seam count and signed factorial cleaning, not retained subtotal bound."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-491",
       "title": "An explicit analytic cat-map probe with computably chosen independent primitive actions",
       "source": "mathematics/fixed-map/explicit_probe_primitive_actions_20261211.md",
@@ -16849,10 +16862,13 @@
         "EXT-POPESCU-2023"
       ],
       "evidence": [
-        "evidence/executions/20261211/analytic-probe-comparison/README.md"
+        "evidence/executions/20261211/analytic-probe-comparison/README.md",
+        "record/audits/legacy_batch29_20261227/trace487493.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace487493_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/explicit_probe_odd_orbit_replay_20261211.py"
+        "computations/verification/explicit_probe_odd_orbit_replay_20261211.py",
+        "computations/verification/replay_legacy_trace487493_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/ExplicitProbeOddDeck20261211.lean"
@@ -16860,11 +16876,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Distinct rational bare points give an exact Lindemann-Weierstrass probe which breaks every nontrivial primitive-action character for a computably chosen coupling and generically on an analytic arc through the literal native map. This explicitly alters the map except at its exceptional native endpoint."
+      "boundary": "Distinct rational bare points give an exact Lindemann-Weierstrass probe which breaks every nontrivial primitive-action character for a computably chosen coupling and generically on an analytic arc through the literal native map. This explicitly alters the map except at its exceptional native endpoint. Independent 2026-12-27 review: Altered explicit probe finite law, not literal fixed map."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-492",
       "title": "Dimension-first joint odd trace law and sequential Gaussian limit for the explicit probe",
       "source": "mathematics/fixed-map/explicit_probe_odd_trace_gaussian_20261211.md",
@@ -16872,22 +16888,27 @@
         "BGS-TRACE-443",
         "BGS-TRACE-491"
       ],
-      "external_dependencies": [],
+      "external_dependencies": [
+        "EXT-FAURE-2007"
+      ],
       "evidence": [
-        "evidence/executions/20261211/analytic-probe-comparison/README.md"
+        "evidence/executions/20261211/analytic-probe-comparison/README.md",
+        "record/audits/legacy_batch29_20261227/trace487493.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace487493_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/explicit_probe_odd_orbit_replay_20261211.py"
+        "computations/verification/explicit_probe_odd_orbit_replay_20261211.py",
+        "computations/verification/replay_legacy_trace487493_independent_guards.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Actual quantization of the altered analytic probe, with odd torus deck factors retained, yields independent primitive phase coordinates for finitely many fixed clocks after dimension averaging. A subsequent long-clock limit gives Gaussians. No uniformity at Heisenberg time or assertion at original pinned coupling."
+      "boundary": "Actual quantization of the altered analytic probe, with odd torus deck factors retained, yields independent primitive phase coordinates for finitely many fixed clocks after dimension averaging. A subsequent long-clock limit gives Gaussians. No uniformity at Heisenberg time or assertion at original pinned coupling. Independent 2026-12-27 review: Altered-probe torus/sequential Gaussian law with direct plane-sector Faure input and stationary derivation."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-493",
       "title": "Near-native analytic comparisons preserving finite protected orbit data",
       "source": "mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md",
@@ -16897,20 +16918,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/analytic-probe-comparison/README.md"
+        "evidence/executions/20261211/analytic-probe-comparison/README.md",
+        "record/audits/legacy_batch29_20261227/trace487493.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace487493_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/explicit_probe_odd_orbit_replay_20261211.py"
+        "computations/verification/explicit_probe_odd_orbit_replay_20261211.py",
+        "computations/verification/replay_legacy_trace487493_independent_guards.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Constructs arbitrarily small computable left-kick perturbations preserving specified finite native short orbit jets and holonomies, and short-clock trace asymptotics. Long-clock-after-dimension Gaussian laws hold for the altered map despite protected finite relations; not an original native Heisenberg theorem."
+      "boundary": "Constructs arbitrarily small computable left-kick perturbations preserving specified finite native short orbit jets and holonomies, and short-clock trace asymptotics. Long-clock-after-dimension Gaussian laws hold for the altered map despite protected finite relations; not an original native Heisenberg theorem. Independent 2026-12-27 review: Near-native comparator preserving finite protected data; no actual Heisenberg limit."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-494",
       "title": "Gaussian log-field coupling with an analytic remainder for the probe family",
       "source": "mathematics/fixed-map/explicit_probe_log_field_analytic_coupling_20261211.md",
@@ -16920,10 +16944,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/analytic-probe-comparison/README.md"
+        "evidence/executions/20261211/analytic-probe-comparison/README.md",
+        "record/audits/legacy_batch29_20261227/trace494500.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace494500_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/explicit_probe_log_field_replay_20261211.py"
+        "computations/verification/explicit_probe_log_field_replay_20261211.py",
+        "computations/verification/replay_legacy_trace494500_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/ExplicitProbeFieldRadius20261211.lean"
@@ -16931,11 +16958,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "On the dimension-first limit coefficient field of the altered probe, construct the circular Gaussian Fourier field coupled with an almost surely analytic remainder beyond unit radius. Finite protected interpolants are allowed. No assertion about untruncated quantum logdet or original pinned phase law."
+      "boundary": "On the dimension-first limit coefficient field of the altered probe, construct the circular Gaussian Fourier field coupled with an almost surely analytic remainder beyond unit radius. Finite protected interpolants are allowed. No assertion about untruncated quantum logdet or original pinned phase law. Independent 2026-12-27 review: Gaussian log-field for probe family only, inherited 492/493 scoped."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-495",
       "title": "Growing logarithmic force floor for original Heisenberg trace energy",
       "source": "mathematics/fixed-map/physical_native_anisotropic_force_floor.md",
@@ -16946,10 +16973,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-force-deck-codes/README.md"
+        "evidence/executions/20261211/native-force-deck-codes/README.md",
+        "record/audits/legacy_batch29_20261227/trace494500.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace494500_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_anisotropic_force.py"
+        "computations/verification/replay_native_anisotropic_force.py",
+        "computations/verification/replay_legacy_trace494500_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeAnisotropicForceGuard.lean"
@@ -16957,11 +16987,15 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A growing integer force floor and logarithmically many exceptional sites are necessary outside the identity, with absolute coherent-bin removal; this does not evaluate the retained Heisenberg signed sum."
+      "boundary": "A growing integer force floor and logarithmically many exceptional sites are necessary outside the identity, with absolute coherent-bin removal; this does not evaluate the retained Heisenberg signed sum. Independent 2026-12-27 review: Growing-H actual uniform finite-type kernel, absolute weighted transfer, not arbitrary growing-frequency Egorov.",
+      "proof_dependencies": [
+        "mathematics/fixed-map/four_branch_parametrix.md",
+        "mathematics/fixed-map/physical_sparse_displacement_clock_words.md"
+      ]
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-496",
       "title": "Exact uniform exponential absolute bound on the nonidentity Weyl null deck class",
       "source": "mathematics/fixed-map/physical_native_weyl_null_deck_class.md",
@@ -16972,20 +17006,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-force-deck-codes/README.md"
+        "evidence/executions/20261211/native-force-deck-codes/README.md",
+        "record/audits/legacy_batch29_20261227/trace494500.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace494500_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_weyl_deck_obstruction.py"
+        "computations/verification/replay_native_weyl_deck_obstruction.py",
+        "computations/verification/replay_legacy_trace494500_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Absolute termwise bound within the exact null class of original finite Weyl–Lie histories, uniform at all clocks; its complement is a genuine signed sum, not claimed small."
+      "boundary": "Absolute termwise bound within the exact null class of original finite Weyl–Lie histories, uniform at all clocks; its complement is a genuine signed sum, not claimed small. Independent 2026-12-27 review: Exact null-lift absolute sum outside identity, no arbitrary occupation mask."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-497",
       "title": "Four-state winding register and entropy screening of position-shadow codes",
       "source": "mathematics/fixed-map/physical_native_shadow_code_pressure.md",
@@ -16996,11 +17033,14 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-force-deck-codes/README.md"
+        "evidence/executions/20261211/native-force-deck-codes/README.md",
+        "record/audits/legacy_batch29_20261227/trace494500.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace494500_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_shadow_code_pressure.py",
-        "computations/verification/replay_literal_shadow_code_masses.py"
+        "computations/verification/replay_literal_shadow_code_masses.py",
+        "computations/verification/replay_legacy_trace494500_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/PositionShadowCodeGuard.lean"
@@ -17008,11 +17048,15 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Screens complete Hamming balls near active words and arbitrary low-complexity splices of short-period words in the physical signed bins; does not sum the unrestricted shadow group."
+      "boundary": "Screens complete Hamming balls near active words and arbitrary low-complexity splices of short-period words in the physical signed bins; does not sum the unrestricted shadow group. Independent 2026-12-27 review: Exact four-state winding register and activity code entropy; direct affinity and blank suppression source dependencies.",
+      "proof_dependencies": [
+        "mathematics/fixed-map/physical_arithmetic_radical_suppression_20261204.md",
+        "mathematics/fixed-map/physical_logarithmic_blank_winding_suppression_2026-12-04.md"
+      ]
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-498",
       "title": "Exact physical Dirichlet echo tensor for mixed clocks",
       "source": "mathematics/fixed-map/physical_native_mixed_dirichlet_arc_echo.md",
@@ -17022,12 +17066,15 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-dirichlet-arc-echo/README.md"
+        "evidence/executions/20261211/native-dirichlet-arc-echo/README.md",
+        "record/audits/legacy_batch29_20261227/trace494500.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace494500_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_dirichlet_bare_seams.py",
         "computations/verification/replay_literal_dirichlet_arc_echo.py",
-        "computations/verification/replay_exact_arc_linear_response.py"
+        "computations/verification/replay_exact_arc_linear_response.py",
+        "computations/verification/replay_legacy_trace494500_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/DirichletArcEchoGuard.lean"
@@ -17035,11 +17082,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "An exact finite cyclic arc transform and two-color sewing rule up to physical alias errors, with bare rank cutoff, literal small-size response and stable fixed low-character seam observables; no long-clock CUE comparison."
+      "boundary": "An exact finite cyclic arc transform and two-color sewing rule up to physical alias errors, with bare rank cutoff, literal small-size response and stable fixed low-character seam observables; no long-clock CUE comparison. Independent 2026-12-27 review: Dirichlet unwrapped echo tensor, exact sewing and seam phase; mixed clocks scoped."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-499",
       "title": "Linear Taylor flatness and finite Heisenberg depolarization in the principal physical arc",
       "source": "mathematics/fixed-map/physical_native_principal_arc_taylor_flatness.md",
@@ -17049,11 +17096,14 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-dirichlet-arc-echo/README.md"
+        "evidence/executions/20261211/native-dirichlet-arc-echo/README.md",
+        "record/audits/legacy_batch29_20261227/trace494500.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace494500_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_principal_arc_split.py",
-        "computations/verification/replay_principal_arc_green_reset.py"
+        "computations/verification/replay_principal_arc_green_reset.py",
+        "computations/verification/replay_legacy_trace494500_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativePrincipalArcResetGuard.lean"
@@ -17061,11 +17111,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Exact vanishing of principal arc Taylor coefficients through a linear cutoff by a Green reset. Exponentially accurate depolarization for sufficiently small N times the kick, not the original fixed-kick N-to-infinity limit or the sum over labels."
+      "boundary": "Exact vanishing of principal arc Taylor coefficients through a linear cutoff by a Green reset. Exponentially accurate depolarization for sufficiently small N times the kick, not the original fixed-kick N-to-infinity limit or the sum over labels. Independent 2026-12-27 review: Principal arc linear Taylor flatness and finite Heisenberg depolarization, Green reset cut."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-500",
       "title": "Exponential Weyl deck radius by exact lifted unitary cap compression",
       "source": "mathematics/fixed-map/physical_native_weyl_small_deck_classes.md",
@@ -17075,20 +17125,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-bloch-deck-cutoff/README.md"
+        "evidence/executions/20261211/native-bloch-deck-cutoff/README.md",
+        "record/audits/legacy_batch29_20261227/trace494500.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace494500_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_weyl_deck_cap.py"
+        "computations/verification/replay_native_weyl_deck_cap.py",
+        "computations/verification/replay_legacy_trace494500_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A first dimension-uniform exponential radius of original Weyl return classes is negligible, carrier-resolved after coherent kick sums; no estimate on the complement."
+      "boundary": "A first dimension-uniform exponential radius of original Weyl return classes is negligible, carrier-resolved after coherent kick sums; no estimate on the complement. Independent 2026-12-27 review: Exact lifted unitary cap compression and representative count, coherent sum only."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-501",
       "title": "Native signed Weyl deck returns screened at nearly the Bloch grid scale",
       "source": "mathematics/fixed-map/physical_native_weyl_deck_eighty_percent.md",
@@ -17098,10 +17151,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-bloch-deck-cutoff/README.md"
+        "evidence/executions/20261211/native-bloch-deck-cutoff/README.md",
+        "record/audits/legacy_batch29_20261227/trace501507.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace501507_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_strong_deck_bloch.py"
+        "computations/verification/replay_native_strong_deck_bloch.py",
+        "computations/verification/replay_legacy_trace501507_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeStrongDeckBlochGuard.lean"
@@ -17109,11 +17165,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "On the original unaveraged map at fixed coupling, the aggregate absolute carrier-resolved error in an exponential family of exact deck classes tends to zero; the remaining original signed sum is not bounded."
+      "boundary": "On the original unaveraged map at fixed coupling, the aggregate absolute carrier-resolved error in an exponential family of exact deck classes tends to zero; the remaining original signed sum is not bounded. Independent 2026-12-27 review: Native signed deck screening at compatible Bloch-grid scale, exact rank paths."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-502",
       "title": "Mean energy one in exponentially narrow compatible Bloch windows",
       "source": "mathematics/fixed-map/physical_native_bloch_near_grid_energy.md",
@@ -17122,20 +17178,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-bloch-deck-cutoff/README.md"
+        "evidence/executions/20261211/native-bloch-deck-cutoff/README.md",
+        "record/audits/legacy_batch29_20261227/trace501507.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace501507_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_strong_deck_bloch.py"
+        "computations/verification/replay_native_strong_deck_bloch.py",
+        "computations/verification/replay_legacy_trace501507_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "The exact positive Bloch fiber family has mean return energy one in sufficiently wide compatible-grid boxes. This averaging result does not determine the original pinned twist."
+      "boundary": "The exact positive Bloch fiber family has mean return energy one in sufficiently wide compatible-grid boxes. This averaging result does not determine the original pinned twist. Independent 2026-12-27 review: Mean energy one in exponentially narrow compatible windows, averaging not literal pin."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-503",
       "title": "Optimized Pell arithmetic action test before individual Weyl insertion cancellation",
       "source": "mathematics/fixed-map/physical_native_pell_deck_action.md",
@@ -17145,20 +17204,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-bloch-deck-cutoff/README.md"
+        "evidence/executions/20261211/native-bloch-deck-cutoff/README.md",
+        "record/audits/legacy_batch29_20261227/trace501507.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace501507_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_weyl_deck_cap.py"
+        "computations/verification/replay_native_weyl_deck_cap.py",
+        "computations/verification/replay_legacy_trace501507_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A separate nonzero-class bound before summing individual terms, with a sharp lattice variational criterion; not a full form-factor estimate."
+      "boundary": "A separate nonzero-class bound before summing individual terms, with a sharp lattice variational criterion; not a full form-factor estimate. Independent 2026-12-27 review: Optimized Pell action arithmetic before individual insertion cancellation."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-504",
       "title": "Compatible Bloch low-mode control cannot alone determine the pinned return",
       "source": "mathematics/fixed-map/physical_native_bloch_pinned_nonidentifiability.md",
@@ -17167,20 +17229,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-sheet-dominance/README.md"
+        "evidence/executions/20261211/native-sheet-dominance/README.md",
+        "record/audits/legacy_batch29_20261227/trace501507.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace501507_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_bloch_nonidentifiability.py"
+        "computations/verification/replay_native_bloch_nonidentifiability.py",
+        "computations/verification/replay_legacy_trace501507_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Sharp abstract information obstruction, including time-consistent comparatively nonuniform analytic cocycles. These are not the physical native map and are not counterexamples to its BGS claim."
+      "boundary": "Sharp abstract information obstruction, including time-consistent comparatively nonuniform analytic cocycles. These are not the physical native map and are not counterexamples to its BGS claim. Independent 2026-12-27 review: Compatible Bloch low-mode information cannot determine pinned return; comparison only."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; PARTIAL FRESH PROOF REVIEW",
       "id": "BGS-TRACE-505",
       "title": "Actual fixed-kick long arc four-sheet Choi dominance and mixed-skeleton bound",
       "source": "mathematics/fixed-map/physical_native_four_sheet_principal_channel.md",
@@ -17191,12 +17256,15 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-sheet-dominance/README.md"
+        "evidence/executions/20261211/native-sheet-dominance/README.md",
+        "record/audits/legacy_batch29_20261227/trace501507.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace501507_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_four_sheet_taylor.py",
         "computations/verification/replay_literal_four_choi.py",
-        "computations/verification/replay_quarter_register_geometry.py"
+        "computations/verification/replay_quarter_register_geometry.py",
+        "computations/verification/replay_legacy_trace501507_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/FourSheetPrincipalGuard.lean"
@@ -17204,11 +17272,14 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "For original closed quantization, integer open sheet depolarizes, full principal Choi is dominated by four copies, and all individual mixed skeletons are controlled. Does not sum all skeletons or settle Sine2."
+      "boundary": "For original closed quantization, integer open sheet depolarizes, full principal Choi is dominated by four copies, and all individual mixed skeletons are controlled. Does not sum all skeletons or settle Sine2. Independent 2026-12-27 review: Actual long-arc four-sheet Choi dominance, application of signed dyadic 1/8 contraction checked; full precursor source still needs independent audit.",
+      "proof_dependencies": [
+        "mathematics/fixed-map/physical_logarithmic_blank_winding_suppression_2026-12-04.md"
+      ]
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-506",
       "title": "Logarithmic-clock sheet dominance for general analytically kicked hyperbolic cats",
       "source": "mathematics/fixed-map/physical_general_cat_dirichlet_sheet_dominance.md",
@@ -17218,11 +17289,14 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-sheet-dominance/README.md"
+        "evidence/executions/20261211/native-sheet-dominance/README.md",
+        "record/audits/legacy_batch29_20261227/trace501507.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace501507_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_general_dirichlet_sheet.py",
-        "computations/verification/replay_general_dirichlet_channel.py"
+        "computations/verification/replay_general_dirichlet_channel.py",
+        "computations/verification/replay_legacy_trace501507_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/GeneralDirichletSheetGuard.lean"
@@ -17230,11 +17304,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "For odd grids coprime to the polarized transfer entry c and sufficiently small fixed analytic kick, integer sheet depolarizes and the principal channel is CP dominated by |c| times depolarization. Full principal depolarization if |c|=1; not a full spectral statistics result."
+      "boundary": "For odd grids coprime to the polarized transfer entry c and sufficiently small fixed analytic kick, integer sheet depolarizes and the principal channel is CP dominated by |c| times depolarization. Full principal depolarization if |c|=1; not a full spectral statistics result. Independent 2026-12-27 review: General analytic log-clock sheet dominance, scoped fixed assumptions."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-507",
       "title": "Finite dimensional action filtration and native short-clock torus windows",
       "source": "mathematics/fixed-map/physical_native_finite_dimension_action_filtration.md",
@@ -17243,11 +17317,14 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-low-clock-filtration/README.md"
+        "evidence/executions/20261211/native-low-clock-filtration/README.md",
+        "record/audits/legacy_batch29_20261227/trace501507.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace501507_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_two_clock_exact_action_filtration.py",
-        "computations/verification/replay_native_two_clock_action_modular_jets.py"
+        "computations/verification/replay_native_two_clock_action_modular_jets.py",
+        "computations/verification/replay_legacy_trace501507_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeSecondClockFiltrationGuard.lean"
@@ -17255,11 +17332,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "General dimension-first fixed-clock action filtration and exact physical clock-two application. Parameter-dependent windows are not literal arbitrary-frequency irrationality or Heisenberg statistics."
+      "boundary": "General dimension-first fixed-clock action filtration and exact physical clock-two application. Parameter-dependent windows are not literal arbitrary-frequency irrationality or Heisenberg statistics. Independent 2026-12-27 review: Finite action filtration and short-clock torus law with varying coupling, not literal fixed tau torus closure."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-508",
       "title": "Literal fixed-parameter short-clock finite moment transfer",
       "source": "mathematics/fixed-map/physical_native_second_clock_literal_moment_transfer.md",
@@ -17269,20 +17346,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-low-clock-filtration/README.md"
+        "evidence/executions/20261211/native-low-clock-filtration/README.md",
+        "record/audits/legacy_batch29_20261227/trace508514.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace508514_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_two_clock_exact_action_filtration.py"
+        "computations/verification/replay_native_two_clock_exact_action_filtration.py",
+        "computations/verification/replay_legacy_trace508514_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Pinned clock-two fixed-dimension-family moments through the explicitly proved frequency cutoff; no arbitrary-angle independence."
+      "boundary": "Pinned clock-two fixed-dimension-family moments through the explicitly proved frequency cutoff; no arbitrary-angle independence. Independent 2026-12-27 review: Literal fixed-parameter finite short-clock moments; not growing-clock distribution."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-509",
       "title": "Quantitative dimension-averaged second-clock law at the original literal kick",
       "source": "mathematics/fixed-map/physical_native_second_clock_literal_quantitative_law.md",
@@ -17295,20 +17375,23 @@
         "EXT-DE-2001"
       ],
       "evidence": [
-        "evidence/executions/20261211/native-low-clock-filtration/README.md"
+        "evidence/executions/20261211/native-low-clock-filtration/README.md",
+        "record/audits/legacy_batch29_20261227/trace508514.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace508514_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_second_clock_literal_quantitative_law.py"
+        "computations/verification/replay_native_second_clock_literal_quantitative_law.py",
+        "computations/verification/replay_legacy_trace508514_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Explicit fixed-clock W1/CDF finite frequency estimates and one bounded short-clock deviation from Haar; not CUE/Sine2 at microscopic scale."
+      "boundary": "Explicit fixed-clock W1/CDF finite frequency estimates and one bounded short-clock deviation from Haar; not CUE/Sine2 at microscopic scale. Independent 2026-12-27 review: Quantitative dimension-averaged second-clock law, finite character/CDF/W1 scope."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-510",
       "title": "Literal mixed trace cycle-type coherence and two-particle exchange-sector gap",
       "source": "mathematics/fixed-map/physical_native_protected_mixed_trace_cycle_type_coherence.md",
@@ -17322,10 +17405,13 @@
         "EXT-DE-2001"
       ],
       "evidence": [
-        "evidence/executions/20261211/native-low-clock-filtration/README.md"
+        "evidence/executions/20261211/native-low-clock-filtration/README.md",
+        "record/audits/legacy_batch29_20261227/trace508514.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace508514_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_protected_mixed_trace_coherence.py"
+        "computations/verification/replay_native_protected_mixed_trace_coherence.py",
+        "computations/verification/replay_legacy_trace508514_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeProtectedMixedTraceGuard.lean"
@@ -17333,11 +17419,14 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Actual fixed clocks one and two, protected mixed phase and bounded degree hierarchy after dimension averaging, with separate varying-coupling model. No long-clock conclusion."
+      "boundary": "Actual fixed clocks one and two, protected mixed phase and bounded degree hierarchy after dimension averaging, with separate varying-coupling model. No long-clock conclusion. Independent 2026-12-27 review: Protected mixed Laurent hierarchy with relative guard, one-clock protected-action input explicit.",
+      "proof_dependencies": [
+        "mathematics/spectral_research/proofs/research_round13_2026_10_21/orbit_correlations/protected_actions_and_one_step_trace.md"
+      ]
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-511",
       "title": "Actual centered Dirichlet beam reconstruction on every Weyl carrier",
       "source": "mathematics/fixed-map/physical_native_all_weyl_dirichlet_scattering.md",
@@ -17348,11 +17437,14 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-centered-beam/README.md"
+        "evidence/executions/20261211/native-centered-beam/README.md",
+        "record/audits/legacy_batch29_20261227/trace508514.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace508514_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_weyl_dirichlet_scattering.py",
-        "computations/verification/replay_literal_weyl_scattering.py"
+        "computations/verification/replay_literal_weyl_scattering.py",
+        "computations/verification/replay_legacy_trace508514_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/WeylDirichletScatteringGuard.lean"
@@ -17360,11 +17452,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Original fixed-coupling adjoint reconstructed from simultaneous two-ended narrow sets of true geometric labels at Heisenberg clocks. Exact positive transport probabilities and uniform Weyl marginals, not an evaluation of surviving signed amplitudes or the pinned point process."
+      "boundary": "Original fixed-coupling adjoint reconstructed from simultaneous two-ended narrow sets of true geometric labels at Heisenberg clocks. Exact positive transport probabilities and uniform Weyl marginals, not an evaluation of surviving signed amplitudes or the pinned point process. Independent 2026-12-27 review: Signed HS centered beam and positive squared marginals on every carrier."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-512",
       "title": "Exact centered-beam geometry and squared transport do not identify a pinned return",
       "source": "mathematics/fixed-map/physical_native_centered_beam_information_boundary.md",
@@ -17374,10 +17466,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-centered-beam/README.md"
+        "evidence/executions/20261211/native-centered-beam/README.md",
+        "record/audits/legacy_batch29_20261227/trace508514.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace508514_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_centered_beam_boundary.py"
+        "computations/verification/replay_centered_beam_boundary.py",
+        "computations/verification/replay_legacy_trace508514_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/CenteredBeamBoundaryGuard.lean"
@@ -17385,11 +17480,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Abstract finite comparison preserves Hilbert–Schmidt unitary duals, Hermiticity, interval filters and entire squared-beam transport with distinct pins. It does not impose original native amplitudes or claim a native counterexample."
+      "boundary": "Abstract finite comparison preserves Hilbert–Schmidt unitary duals, Hermiticity, interval filters and entire squared-beam transport with distinct pins. It does not impose original native amplitudes or claim a native counterexample. Independent 2026-12-27 review: Abstract exact nonidentifiability, not native counterexample."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-513",
       "title": "Native third-return cubic action splitting and the cycle-type Gram matrix",
       "source": "mathematics/fixed-map/physical_native_third_clock_cubic_splitting_and_cycle_gram.md",
@@ -17402,11 +17497,14 @@
         "EXT-DE-2001"
       ],
       "evidence": [
-        "evidence/executions/20261211/native-three-clock-filtration/README.md"
+        "evidence/executions/20261211/native-three-clock-filtration/README.md",
+        "record/audits/legacy_batch29_20261227/trace508514.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace508514_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_third_clock_action_splitting.py",
-        "computations/verification/replay_native_third_clock_local_action_jets.py"
+        "computations/verification/replay_native_third_clock_local_action_jets.py",
+        "computations/verification/replay_legacy_trace508514_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeThirdClockCubicGuard.lean"
@@ -17414,24 +17512,29 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Actual fixed third clock dimension averages, exchange-sector contrasts and successively varying tiny coupling scales; not the Heisenberg-time limit."
+      "boundary": "Actual fixed third clock dimension averages, exchange-sector contrasts and successively varying tiny coupling scales; not the Heisenberg-time limit. Independent 2026-12-27 review: Native cubic orbit-action splitting and finite cycle Gram."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-514",
       "title": "Connected third-return quartets at the fourth action scale",
       "source": "mathematics/fixed-map/physical_native_third_clock_connected_quartet_dephasing.md",
       "dependencies": [
         "BGS-TRACE-513"
       ],
-      "external_dependencies": [],
+      "external_dependencies": [
+        "EXT-DE-2001"
+      ],
       "evidence": [
-        "evidence/executions/20261211/native-three-clock-filtration/README.md"
+        "evidence/executions/20261211/native-three-clock-filtration/README.md",
+        "record/audits/legacy_batch29_20261227/trace508514.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace508514_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_third_clock_connected_fourth.py",
-        "computations/verification/replay_native_third_clock_local_action_jets.py"
+        "computations/verification/replay_native_third_clock_local_action_jets.py",
+        "computations/verification/replay_legacy_trace508514_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeThirdClockQuartetGuard.lean"
@@ -17439,11 +17542,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Ten native primitive quartets survive the cubic form-factor plateau and split at fourth order; finite named frequency moments and varying coupling windows, not long clocks."
+      "boundary": "Ten native primitive quartets survive the cubic form-factor plateau and split at fourth order; finite named frequency moments and varying coupling windows, not long clocks. Independent 2026-12-27 review: Connected quartets and degree<=3 crossover, explicit Haar comparator source."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-515",
       "title": "Sharp effective dimension dephasing with algebraic action jets",
       "source": "mathematics/fixed-map/physical_native_effective_cyclotomic_dimension_dephasing.md",
@@ -17453,10 +17556,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-three-clock-filtration/README.md"
+        "evidence/executions/20261211/native-three-clock-filtration/README.md",
+        "record/audits/legacy_batch29_20261227/trace515521.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace515521_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_effective_cyclotomic_dephasing.py"
+        "computations/verification/replay_native_effective_cyclotomic_dephasing.py",
+        "computations/verification/replay_legacy_trace515521_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeCyclotomicDephasingSharpnessGuard.lean"
@@ -17464,11 +17570,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A general sharp small-parameter quantitative bound for fixed spectral clocks, with explicit progression and finite-frequency conditions. Does not assert arbitrary fixed-parameter irrationality."
+      "boundary": "A general sharp small-parameter quantitative bound for fixed spectral clocks, with explicit progression and finite-frequency conditions. Does not assert arbitrary fixed-parameter irrationality. Independent 2026-12-27 review: Finite-resolution dimension dephasing and algebraic jets, no unrestricted phase law."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-516",
       "title": "Exact exhaustion ranks for the varying-coupling native three-clock action torus",
       "source": "mathematics/fixed-map/physical_native_three_clock_joint_torus_exhaustion.md",
@@ -17481,11 +17587,14 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-three-clock-filtration/README.md"
+        "evidence/executions/20261211/native-three-clock-filtration/README.md",
+        "record/audits/legacy_batch29_20261227/trace515521.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace515521_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_joint_clock_exhaustion.py",
-        "computations/verification/replay_native_joint_action_collocation.py"
+        "computations/verification/replay_native_joint_action_collocation.py",
+        "computations/verification/replay_legacy_trace515521_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeThreeClockTorusExhaustionGuard.lean"
@@ -17493,11 +17602,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Separate fixed spectral clocks and varying coupling limits; full anchored third, absolute third and joint action windows at ranks reached at orders 16, 17 and 23. Not the literal all-frequency law or the fixed-pin microscopic limit."
+      "boundary": "Separate fixed spectral clocks and varying coupling limits; full anchored third, absolute third and joint action windows at ranks reached at orders 16, 17 and 23. Not the literal all-frequency law or the fixed-pin microscopic limit. Independent 2026-12-27 review: Exact varying-coupling action torus exhaustion ranks."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-517",
       "title": "Named-parameter joint native trace law through exact action-lattice nonresonance",
       "source": "mathematics/fixed-map/physical_native_literal_joint_phase_lattice_law.md",
@@ -17513,12 +17622,15 @@
         "EXT-DE-2001"
       ],
       "evidence": [
-        "evidence/executions/20261211/native-literal-joint-clock/README.md"
+        "evidence/executions/20261211/native-literal-joint-clock/README.md",
+        "record/audits/legacy_batch29_20261227/trace515521.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace515521_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_pinned_joint_phase_law.py",
         "computations/verification/replay_native_joint_action_integral_lift.py",
-        "computations/verification/native_joint_action_directed_intervals.py"
+        "computations/verification/native_joint_action_directed_intervals.py",
+        "computations/verification/replay_legacy_trace515521_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeLiteralJointPhaseLatticeGuard.lean"
@@ -17526,11 +17638,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Actual fixed tau and fixed clocks one through three, explicit finite action-band and dimension-Cesàro Wasserstein comparison with the protected-phase law. Not unrestricted phase independence, not local statistics."
+      "boundary": "Actual fixed tau and fixed clocks one through three, explicit finite action-band and dimension-Cesàro Wasserstein comparison with the protected-phase law. Not unrestricted phase independence, not local statistics. Independent 2026-12-27 review: Named-parameter finite-band joint law and exact action-lattice nonresonance; independent 27-prime CRT reproduction byte-identical."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-518",
       "title": "Rare native fixed-clock recurrence and quantitative attainable trace support",
       "source": "mathematics/fixed-map/physical_native_literal_trace_support_and_recurrence.md",
@@ -17542,10 +17654,13 @@
         "EXT-CHOI-2000-SELBERG-WINDOW"
       ],
       "evidence": [
-        "evidence/executions/20261211/native-literal-joint-clock/README.md"
+        "evidence/executions/20261211/native-literal-joint-clock/README.md",
+        "record/audits/legacy_batch29_20261227/trace515521.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace515521_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_literal_trace_support_recurrence.py"
+        "computations/verification/replay_native_literal_trace_support_recurrence.py",
+        "computations/verification/replay_legacy_trace515521_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeLiteralTraceSupportRecurrenceGuard.lean"
@@ -17553,11 +17668,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "From the exact finite-band pin law, bounds relative rare box frequencies and trace support of fixed powers one through three. Long finite dimension blocks apply to exact action rotations before stationary errors, not long physical clocks."
+      "boundary": "From the exact finite-band pin law, bounds relative rare box frequencies and trace support of fixed powers one through three. Long finite dimension blocks apply to exact action rotations before stationary errors, not long physical clocks. Independent 2026-12-27 review: Rare finite fixed-clock recurrence/support; not all-clock distribution."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-519",
       "title": "Physical long-arc Dirichlet angular boundary functional calculus",
       "source": "mathematics/fixed-map/physical_native_smooth_dirichlet_boundary_calculus.md",
@@ -17567,20 +17682,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-dirichlet-coherent-phase/README.md"
+        "evidence/executions/20261211/native-dirichlet-coherent-phase/README.md",
+        "record/audits/legacy_batch29_20261227/trace515521.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace515521_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_boundary_finite.py"
+        "computations/verification/replay_native_boundary_finite.py",
+        "computations/verification/replay_legacy_trace515521_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A single original interaction-picture HS boundary phase controls all smooth centered filters with a genuine limiting scalar angle. Does not evaluate the full signed channel or the Floquet spectrum."
+      "boundary": "A single original interaction-picture HS boundary phase controls all smooth centered filters with a genuine limiting scalar angle. Does not evaluate the full signed channel or the Floquet spectrum. Independent 2026-12-27 review: Relative boundary Dirichlet echo calculus, not Floquet U itself."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-520",
       "title": "Physical non-Haar centered angular law and a lacunary quadratic boundary response",
       "source": "mathematics/fixed-map/physical_native_dirichlet_boundary_lacunary_response.md",
@@ -17589,11 +17707,14 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-dirichlet-coherent-phase/README.md"
+        "evidence/executions/20261211/native-dirichlet-coherent-phase/README.md",
+        "record/audits/legacy_batch29_20261227/trace515521.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace515521_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_boundary_lacunary_response.py",
-        "computations/verification/certify_boundary_harmonic_constants.py"
+        "computations/verification/certify_boundary_harmonic_constants.py",
+        "computations/verification/replay_legacy_trace515521_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/DirichletBoundaryResponseGuard.lean"
@@ -17601,11 +17722,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Actual fixed-kick boundary-angle moment is nonzero; its coefficientwise small-coupling response is not a finite signed measure and gives a TV lower bound. This is not a native Floquet phase law."
+      "boundary": "Actual fixed-kick boundary-angle moment is nonzero; its coefficientwise small-coupling response is not a finite signed measure and gives a TV lower bound. This is not a native Floquet phase law. Independent 2026-12-27 review: Relative non-Haar angular law and lacunary boundary response."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-521",
       "title": "Non-Haar fixed-phase law of an actual single-copy relative Dirichlet echo",
       "source": "mathematics/fixed-map/physical_native_single_echo_boundary_law.md",
@@ -17616,20 +17737,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-dirichlet-coherent-phase/README.md"
+        "evidence/executions/20261211/native-dirichlet-coherent-phase/README.md",
+        "record/audits/legacy_batch29_20261227/trace515521.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace515521_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_numeric_endpoint_echo.py"
+        "computations/verification/replay_numeric_endpoint_echo.py",
+        "computations/verification/replay_legacy_trace515521_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Numerical endpoint convention and fixed-phase unwrapped echo yield a genuine relative evolution with non-Haar eigenvalues. The operator is U^{-ell}E_ell, not U itself."
+      "boundary": "Numerical endpoint convention and fixed-phase unwrapped echo yield a genuine relative evolution with non-Haar eigenvalues. The operator is U^{-ell}E_ell, not U itself. Independent 2026-12-27 review: Non-Haar single-copy relative echo fixed-phase law, not unmarked native statistic."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-522",
       "title": "Higher native compatible-return moments from equivariant Fejer and permutation invariants",
       "source": "mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md",
@@ -17642,21 +17766,24 @@
         "EXT-DE-2001"
       ],
       "evidence": [
-        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md",
+        "record/audits/legacy_batch29_20261227/trace522528.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace522528_independent_guards.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_equivariant_cocycle_trace.py",
-        "computations/verification/replay_native_adaptive_cutoff.py"
+        "computations/verification/replay_native_adaptive_cutoff.py",
+        "computations/verification/replay_legacy_trace522528_independent_guards.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A quantitative lower floor for actual compatible-twist moments under polynomially longer clock averaging, and positive high-deck squared mass. Not the pinned trace, equality to Haar, or a Heisenberg-time limit."
+      "boundary": "A quantitative lower floor for actual compatible-twist moments under polynomially longer clock averaging, and positive high-deck squared mass. Not the pinned trace, equality to Haar, or a Heisenberg-time limit. Independent 2026-12-27 review: Compatible higher-return moment floor and Cesaro integer, actual compatible boundary grids only."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-523",
       "title": "Local higher compatible-return moment floor on shrinking twist rectangles",
       "source": "mathematics/fixed-map/physical_native_bloch_local_moment_floor.md",
@@ -17665,20 +17792,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md",
+        "record/audits/legacy_batch29_20261227/trace522528.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace522528_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_weighted_adaptive_cutoff.py"
+        "computations/verification/replay_native_weighted_adaptive_cutoff.py",
+        "computations/verification/replay_legacy_trace522528_independent_guards.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Long-clock positive moment floor local in compatible twist, with controlled band-width; not a pinned or individual Heisenberg-clock assertion."
+      "boundary": "Long-clock positive moment floor local in compatible twist, with controlled band-width; not a pinned or individual Heisenberg-clock assertion. Independent 2026-12-27 review: Local compatible rectangles with gamma<epsilon/2, no unrestricted pointwise pin conclusion."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-524",
       "title": "Literal finite neighboring Heisenberg clocks can have very different compatible fourth moments",
       "source": "mathematics/fixed-map/physical_native_bloch_adjacent_moment_contrast.md",
@@ -17688,10 +17818,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md",
+        "record/audits/legacy_batch29_20261227/trace522528.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace522528_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_bloch_adjacent_moments.py"
+        "computations/verification/replay_native_bloch_adjacent_moments.py",
+        "computations/verification/replay_legacy_trace522528_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeBlochMomentGuard.lean"
@@ -17699,11 +17832,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "An exact bare comparison and certified finite literal range for the genuine full compatible grids. Not an asymptotic fixed-coupling counterexample."
+      "boundary": "An exact bare comparison and certified finite literal range for the genuine full compatible grids. Not an asymptotic fixed-coupling counterexample. Independent 2026-12-27 review: Finite neighboring prime-clock contrast, genuine compatible model."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-525",
       "title": "Physical compact-cocycle Fermi golden rule and a literal finite-dimensional fourth-moment law",
       "source": "mathematics/fixed-map/physical_native_bloch_peripheral_fgr.md",
@@ -17714,12 +17847,15 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md",
+        "record/audits/legacy_batch29_20261227/trace522528.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace522528_independent_guards.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_fgr_graph.py",
         "computations/verification/replay_native_fgr_quantitative.py",
-        "computations/verification/replay_native_fgr_phase_free.py"
+        "computations/verification/replay_native_fgr_phase_free.py",
+        "computations/verification/replay_legacy_trace522528_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFGRGraphGuard.lean"
@@ -17727,11 +17863,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "At each fixed odd dimension a sufficiently small nonzero explicit native kick damps all non-Schur unit modes for each fixed tensor degree. A quantitative literal r=2 range gives long-clock compatible fourth-moment equality, not pinned spectral statistics."
+      "boundary": "At each fixed odd dimension a sufficiently small nonzero explicit native kick damps all non-Schur unit modes for each fixed tensor degree. A quantitative literal r=2 range gives long-clock compatible fourth-moment equality, not pinned spectral statistics. Independent 2026-12-27 review: Physical compact-cocycle FGR and exact fixed-N small kick gap, not full Heisenberg law."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-526",
       "title": "Generic single-parameter projective Haar conjugacy law for compatible returns at fixed dimension",
       "source": "mathematics/fixed-map/physical_native_bloch_generic_projective_haar.md",
@@ -17741,18 +17877,22 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md"
+        "evidence/executions/20261211/native-compatible-bloch-mixing/README.md",
+        "record/audits/legacy_batch29_20261227/trace522528.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace522528_independent_guards.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace522528_independent_guards.py"
+      ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A common co-countable set of real kick strengths gives convergence of compatible projective class averages at each fixed odd N as the individual clock grows. It does not settle the literal pin for all N or the original pinned Heisenberg limit."
+      "boundary": "A common co-countable set of real kick strengths gives convergence of compatible projective class averages at each fixed odd N as the individual clock grows. It does not settle the literal pin for all N or the original pinned Heisenberg limit. Independent 2026-12-27 review: Generic common-scalar projective class law at fixed dimension, ordinary rank-one eigensection proof."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-527",
       "title": "Uniform small inverse-dimension kick window for genuine compatible fourth moments",
       "source": "mathematics/fixed-map/physical_native_bloch_uniform_fourth_mixing.md",
@@ -17762,10 +17902,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-auxiliary-sine2/README.md"
+        "evidence/executions/20261211/native-auxiliary-sine2/README.md",
+        "record/audits/legacy_batch29_20261227/trace522528.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace522528_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_fgr_relative_window.py"
+        "computations/verification/replay_native_fgr_relative_window.py",
+        "computations/verification/replay_legacy_trace522528_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFGRRelativeWindowGuard.lean"
@@ -17773,11 +17916,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A quantitative simultaneous N and clock mixing estimate for the actual compatible fourth moment when 0<|Nt| is sufficiently small, not the pinned Heisenberg limit."
+      "boundary": "A quantitative simultaneous N and clock mixing estimate for the actual compatible fourth moment when 0<|Nt| is sufficiently small, not the pinned Heisenberg limit. Independent 2026-12-27 review: Strict quantitative beta<=1e-32 inverse-dimension fourth-moment gap, compatible return."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-528",
       "title": "Polynomial Lie coercivity from adjacent Weyl gaps at arbitrary tensor degree",
       "source": "mathematics/fixed-map/physical_bloch_polynomial_lie_coercivity.md",
@@ -17786,10 +17929,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-auxiliary-sine2/README.md"
+        "evidence/executions/20261211/native-auxiliary-sine2/README.md",
+        "record/audits/legacy_batch29_20261227/trace522528.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace522528_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_polynomial_lie_coercivity.py"
+        "computations/verification/replay_polynomial_lie_coercivity.py",
+        "computations/verification/replay_legacy_trace522528_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/PolynomialLieCoercivityGuard.lean"
@@ -17797,26 +17943,30 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Elementary finite-dimensional clock/shift control with a polynomial, degree-uniform loss; analytic gap and spectral consequences require the separate native FGR estimate."
+      "boundary": "Elementary finite-dimensional clock/shift control with a polynomial, degree-uniform loss; analytic gap and spectral consequences require the separate native FGR estimate. Independent 2026-12-27 review: Polynomial finite Lie coercivity; FGR consequences conditional, no automatic dimension-uniform native mixing."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-529",
       "title": "Polynomial native compatible-tensor damping for growing balanced trace degree",
       "source": "mathematics/fixed-map/physical_native_bloch_tensor_quantitative_mixing.md",
       "dependencies": [
         "BGS-TRACE-525",
         "BGS-TRACE-527",
-        "BGS-TRACE-528"
+        "BGS-TRACE-528",
+        "BGS-TRACE-522"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-auxiliary-sine2/README.md"
+        "evidence/executions/20261211/native-auxiliary-sine2/README.md",
+        "record/audits/legacy_batch31_20261227/trace529535.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace529535_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_fgr_phase_alignment.py",
-        "computations/verification/replay_native_sparse_commutant_bound.py"
+        "computations/verification/replay_native_sparse_commutant_bound.py",
+        "computations/verification/replay_legacy_trace529535_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFGRPhaseAlignmentGuard.lean"
@@ -17824,11 +17974,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Uniform quantitative mixing of balanced trace products in the genuine compatible-twist ensemble at sufficiently small dimension-dependent coupling; no pinned Heisenberg claim."
+      "boundary": "Uniform quantitative mixing of balanced trace products in the genuine compatible-twist ensemble at sufficiently small dimension-dependent coupling; no pinned Heisenberg claim. Independent 2026-12-27 review: Growing balanced degree compatible tensor damping, exact equivariant flat trace from 522."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-530",
       "title": "Auxiliary microscopic Sine2 at polynomially late clocks with a shrinking native kick",
       "source": "mathematics/fixed-map/physical_native_bloch_auxiliary_sine2_polynomial_clocks.md",
@@ -17838,21 +17988,24 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-auxiliary-sine2/README.md"
+        "evidence/executions/20261211/native-auxiliary-sine2/README.md",
+        "record/audits/legacy_batch31_20261227/trace529535.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace529535_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_auxiliary_microscopic_rmt.py",
-        "computations/verification/replay_balanced_projective_tensor.py"
+        "computations/verification/replay_balanced_projective_tensor.py",
+        "computations/verification/replay_legacy_trace529535_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Full point-process Sine2 for t_N=N^-3 and m_N=N^20 with compatible twist averaging and an independent uniform origin, plus a density-one conditional statement. Not the literal fixed-coupling pinned BGS law, and no implication at m∼N."
+      "boundary": "Full point-process Sine2 for t_N=N^-3 and m_N=N^20 with compatible twist averaging and an independent uniform origin, plus a density-one conditional statement. Not the literal fixed-coupling pinned BGS law, and no implication at m∼N. Independent 2026-12-27 review: Auxiliary microscopic Sine2 at shrinking native kick and polynomially late clocks; not literal fixed pin."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-531",
       "title": "Actual two-end Dirichlet phase mixing in shifted Heisenberg clock windows",
       "source": "mathematics/fixed-map/physical_native_two_end_dirichlet_clock_mixing.md",
@@ -17860,15 +18013,21 @@
         "BGS-TRACE-498",
         "BGS-TRACE-511",
         "BGS-TRACE-519",
-        "BGS-FM-018"
+        "BGS-FM-018",
+        "BGS-TRACE-520",
+        "BGS-FM-001",
+        "BGS-FM-006"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-marked-gap-two-end/README.md"
+        "evidence/executions/20261211/native-marked-gap-two-end/README.md",
+        "record/audits/legacy_batch31_20261227/trace529535.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace529535_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_two_end_exact.py",
-        "computations/verification/replay_two_end_unitaries.py"
+        "computations/verification/replay_two_end_unitaries.py",
+        "computations/verification/replay_legacy_trace529535_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/TwoEndClockMixingGuard.lean"
@@ -17876,11 +18035,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Coherent original phase selectors have a two-end quantum transport interpretation and density-one/averaged clock mixing by fixed-time semiclassical controls. Does not evaluate unweighted spectral gaps or the original full signed sum."
+      "boundary": "Non-Haar marginal assertion requires nonzero fixed tau; at tau=0 the angular marginals are Haar. Coherent original phase selectors have a two-end quantum transport interpretation and density-one/averaged clock mixing by fixed-time semiclassical controls. Does not evaluate unweighted spectral gaps or the original full signed sum. Independent 2026-12-27 review: Actual shifted-window two-end Dirichlet mixing; non-Haar only at nonzero kick, Haar at tau=0, exact area/Gibbs inputs."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-532",
       "title": "True native marked eigenphase-gap law from a relative Dirichlet echo",
       "source": "mathematics/fixed-map/physical_native_marked_gap_density_from_boundary_echo.md",
@@ -17890,20 +18049,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-marked-gap-two-end/README.md"
+        "evidence/executions/20261211/native-marked-gap-two-end/README.md",
+        "record/audits/legacy_batch31_20261227/trace529535.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace529535_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_marked_spectral_blocks.py"
+        "computations/verification/replay_marked_spectral_blocks.py",
+        "computations/verification/replay_legacy_trace529535_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A marked gap probability of actual original Floquet eigenphases and density-one eigenstates, including degenerate blocks. No claim for unweighted gaps."
+      "boundary": "State-wise gap orientation is initial minus final phase after applying the mark. A marked gap probability of actual original Floquet eigenphases and density-one eigenstates, including degenerate blocks. No claim for unweighted gaps. Independent 2026-12-27 review: True marked eigenphase-gap law of original spectrum, state-wise initial-minus-final orientation."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-533",
       "title": "Explicit order-one nonuniform marked gaps for analytic kicks of general hyperbolic cats",
       "source": "mathematics/fixed-map/physical_general_cat_order_one_marked_gap.md",
@@ -17913,10 +18075,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-marked-gap-two-end/README.md"
+        "evidence/executions/20261211/native-marked-gap-two-end/README.md",
+        "record/audits/legacy_batch31_20261227/trace529535.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace529535_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_general_marked_gap.py"
+        "computations/verification/replay_general_marked_gap.py",
+        "computations/verification/replay_legacy_trace529535_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/GeneralMarkedGapGuard.lean"
@@ -17924,48 +18089,59 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "An exact finite bare maximum and dimension-uniform actual kick error for a prescribed displacement mark; conditional marked eigenstate statement under ordinary ergodicity and Egorov. Not unweighted CUE."
+      "boundary": "An exact finite bare maximum and dimension-uniform actual kick error for a prescribed displacement mark; conditional marked eigenstate statement under ordinary ergodicity and Egorov. Not unweighted CUE. Independent 2026-12-27 review: Explicit marked gap nonuniformity for analytic general hyperbolic cats, not unmarked gap law."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-534",
       "title": "Actual pinned-scope contrast for the shrinking native Sine2 family",
       "source": "mathematics/fixed-map/physical_native_auxiliary_sine2_pinned_scope.md",
       "dependencies": [
-        "BGS-TRACE-530"
+        "BGS-TRACE-530",
+        "BGS-TRACE-524",
+        "BGS-TRACE-502",
+        "BGS-TRACE-526"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-literal-algebraic-bloch/README.md"
+        "evidence/executions/20261211/native-literal-algebraic-bloch/README.md",
+        "record/audits/legacy_batch31_20261227/trace529535.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace529535_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_auxiliary_scope_comparison.py"
+        "computations/verification/replay_native_auxiliary_scope_comparison.py",
+        "computations/verification/replay_legacy_trace529535_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A real finite cat-map comparison and a genuine same-clock Dirichlet recurrence sequence show why auxiliary compatible Sine2 does not determine the distinguished pinned return. Not a statement about the fixed literal Heisenberg limit."
+      "boundary": "A real finite cat-map comparison and a genuine same-clock Dirichlet recurrence sequence show why auxiliary compatible Sine2 does not determine the distinguished pinned return. Not a statement about the fixed literal Heisenberg limit. Independent 2026-12-27 review: Shrinking-family pinned contrast under specific compatible clustering, exact direct inputs."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-535",
       "title": "Auxiliary microscopic Sine2 in shrinking neighborhoods of any compatible boundary center",
       "source": "mathematics/fixed-map/physical_native_bloch_near_pin_auxiliary_sine2.md",
       "dependencies": [
         "BGS-TRACE-529",
         "BGS-TRACE-530",
-        "BGS-TRACE-534"
+        "BGS-TRACE-534",
+        "BGS-TRACE-522",
+        "BGS-TRACE-502"
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-literal-algebraic-bloch/README.md"
+        "evidence/executions/20261211/native-literal-algebraic-bloch/README.md",
+        "record/audits/legacy_batch31_20261227/trace529535.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace529535_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_bloch_conditional_boxes.py",
-        "computations/verification/replay_native_fgr_twisted_resolvent.py"
+        "computations/verification/replay_native_fgr_twisted_resolvent.py",
+        "computations/verification/replay_legacy_trace529535_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFGRTwistedResolventGuard.lean"
@@ -17973,11 +18149,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Conditional auxiliary point process with t_N=N^-3 and polynomially late clocks, and shrinking compatible boundary windows, not the individual distinguished twist."
+      "boundary": "Conditional auxiliary point process with t_N=N^-3 and polynomially late clocks, and shrinking compatible boundary windows, not the individual distinguished twist. Independent 2026-12-27 review: Auxiliary Sine2 in shrinking compatible-center neighborhoods, forced resolvent insertion, not distinguished pin."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-536",
       "title": "Literal projective Haar equidistribution of actual compatible returns at fixed dimension",
       "source": "mathematics/fixed-map/physical_native_bloch_algebraic_literal_haar.md",
@@ -17991,12 +18167,15 @@
         "EXT-POPESCU-2023"
       ],
       "evidence": [
-        "evidence/executions/20261211/native-literal-algebraic-bloch/README.md"
+        "evidence/executions/20261211/native-literal-algebraic-bloch/README.md",
+        "record/audits/legacy_batch31_20261227/trace536542.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace536542_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_algebraic_parameter_rigidity.py",
         "computations/verification/replay_native_bloch_block_cover_holonomy.py",
-        "computations/verification/replay_affine_block_cover_gauges.py"
+        "computations/verification/replay_affine_block_cover_gauges.py",
+        "computations/verification/replay_legacy_trace536542_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeAlgebraicParameterRigidityGuard.lean"
@@ -18004,11 +18183,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Every fixed odd dimension at original tau=10^-80, actual compatible-twist average at individual clock m→∞. No pin, uniform clock rate or Heisenberg limit."
+      "boundary": "Every fixed odd dimension at original tau=10^-80, actual compatible-twist average at individual clock m→∞. No pin, uniform clock rate or Heisenberg limit. Independent 2026-12-27 review: Fixed-dimension projective Haar equidistribution of compatible native returns; exact stabilizer/cover and rank."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-537",
       "title": "Computable delayed literal compatible Sine2 with an actual same-clock pinned exception",
       "source": "mathematics/fixed-map/physical_native_bloch_literal_late_clock_sine2.md",
@@ -18020,20 +18199,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-literal-algebraic-bloch/README.md"
+        "evidence/executions/20261211/native-literal-algebraic-bloch/README.md",
+        "record/audits/legacy_batch31_20261227/trace536542.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace536542_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_literal_clock_search.py"
+        "computations/verification/replay_native_literal_clock_search.py",
+        "computations/verification/replay_legacy_trace536542_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Original fixed literal coupling but dimension-dependent extremely delayed clock, averaged compatible boundary and independent origin. Gives explicit computability without useful onset bound and an exact pinned-collapse sequence, not m∼N."
+      "boundary": "Original fixed literal coupling but dimension-dependent extremely delayed clock, averaged compatible boundary and independent origin. Gives explicit computability without useful onset bound and an exact pinned-collapse sequence, not m∼N. Independent 2026-12-27 review: Computable delayed compatible clocks and actual same-clock exception, not arbitrary fixed clock."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-538",
       "title": "Exact optimal binary-shift witness for marked gaps of the original spectrum",
       "source": "mathematics/fixed-map/physical_unmodified_optimized_marked_gap_witness.md",
@@ -18043,11 +18225,14 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-binary-transition/README.md"
+        "evidence/executions/20261211/native-binary-transition/README.md",
+        "record/audits/legacy_batch31_20261227/trace536542.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace536542_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_binary_shift_exact.py",
-        "computations/verification/replay_binary_shift_literal.py"
+        "computations/verification/replay_binary_shift_literal.py",
+        "computations/verification/replay_legacy_trace536542_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/BinaryShiftGapGuard.lean"
@@ -18055,11 +18240,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Actual fixed coupling and pinned spectrum at every odd dimension; gap probabilities after a specified unitary shift. Gives an optimized first moment in the stated variation class, not an ordinary spacing law."
+      "boundary": "Actual fixed coupling and pinned spectrum at every odd dimension; gap probabilities after a specified unitary shift. Gives an optimized first moment in the stated variation class, not an ordinary spacing law. Independent 2026-12-27 review: Optimal binary-shift witness for marked gaps only."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-539",
       "title": "Certified half-circle transition probabilities for the physical binary mark",
       "source": "mathematics/fixed-map/physical_half_circle_binary_transition_certificate.md",
@@ -18068,21 +18253,24 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-binary-transition/README.md"
+        "evidence/executions/20261211/native-binary-transition/README.md",
+        "record/audits/legacy_batch31_20261227/trace536542.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace536542_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_binary_minorant.py",
-        "computations/verification/certify_binary_half_circle.py"
+        "computations/verification/certify_binary_half_circle.py",
+        "computations/verification/replay_legacy_trace536542_replay.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A fixed finite-mode analytic certificate for all sufficiently large odd dimensions plus exact interval values for N=5,41. Weighted phase transitions after a native coordinate operation, not unweighted gaps."
+      "boundary": "A fixed finite-mode analytic certificate for all sufficiently large odd dimensions plus exact interval values for N=5,41. Weighted phase transitions after a native coordinate operation, not unweighted gaps. Independent 2026-12-27 review: Exact half-circle transition probability certification with physical binary mark."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-540",
       "title": "Independent native coordinate and cyclotomic FGR controls",
       "source": "mathematics/fixed-map/physical_native_fgr_independent_coordinate_verification.md",
@@ -18092,11 +18280,14 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-hyperbolic-fgr/README.md"
+        "evidence/executions/20261211/native-hyperbolic-fgr/README.md",
+        "record/audits/legacy_batch31_20261227/trace536542.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace536542_replay.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_fgr_coordinate_audit.py",
-        "computations/verification/replay_native_fgr_exact_cyclotomic_probe.py"
+        "computations/verification/replay_native_fgr_exact_cyclotomic_probe.py",
+        "computations/verification/replay_legacy_trace536542_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFGRIndependentBudgetGuard.lean"
@@ -18104,11 +18295,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Directional finite FGR checks, exact at selected probes and rounded in explicitly labeled dense independent tests; not full finite-coupling eigenvalue or spectral-gap certificates."
+      "boundary": "Directional finite FGR checks, exact at selected probes and rounded in explicitly labeled dense independent tests; not full finite-coupling eigenvalue or spectral-gap certificates. Independent 2026-12-27 review: Native coordinate and cyclotomic FGR controls, dense tests rounded and exact probes separately scoped."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-541",
       "title": "Sharp all-vector inverse-square scale of the native axis damping graph",
       "source": "mathematics/fixed-map/physical_native_fgr_sharp_axis_poincare.md",
@@ -18119,10 +18310,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-hyperbolic-fgr/README.md"
+        "evidence/executions/20261211/native-hyperbolic-fgr/README.md",
+        "record/audits/legacy_batch31_20261227/trace536542.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace536542_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_fgr_sharp_axis_poincare.py"
+        "computations/verification/replay_native_fgr_sharp_axis_poincare.py",
+        "computations/verification/replay_legacy_trace536542_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFGRSharpAxisGuard.lean"
@@ -18130,11 +18324,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A sharp scale for the graph and general second-order form on the relative label space, not necessarily an attained eigenvalue of the compatible transfer."
+      "boundary": "A sharp scale for the graph and general second-order form on the relative label space, not necessarily an attained eigenvalue of the compatible transfer. Independent 2026-12-27 review: Sharp arbitrary-vector N^-2 scale for axis damping graph."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-542",
       "title": "Native compatible fourth moment above a logarithmically enlarged Heisenberg scale",
       "source": "mathematics/fixed-map/physical_native_fgr_hyperbolic_fourier_uncertainty.md",
@@ -18145,10 +18339,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-hyperbolic-fgr/README.md"
+        "evidence/executions/20261211/native-hyperbolic-fgr/README.md",
+        "record/audits/legacy_batch31_20261227/trace536542.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace536542_replay.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_fgr_hyperbolic_fourier_uncertainty.py"
+        "computations/verification/replay_native_fgr_hyperbolic_fourier_uncertainty.py",
+        "computations/verification/replay_legacy_trace536542_replay.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeFGRHyperbolicFourierUncertaintyGuard.lean"
@@ -18156,11 +18353,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Actual average on each clock's compatible grid with 0<|Nt|≤10^-32; at t=b/N, m≫N log N suffices. Neither pinned nor the original fixed-kick N→∞ problem."
+      "boundary": "Actual average on each clock's compatible grid with 0<|Nt|≤10^-32; at t=b/N, m≫N log N suffices. Neither pinned nor the original fixed-kick N→∞ problem. Independent 2026-12-27 review: Improved approximate-transport uncertainty in inverse-dimension kick window, not all vectors or literal fixed tau."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-543",
       "title": "Signed weak native bond shells vanish at each pinned Heisenberg clock",
       "source": "mathematics/fixed-map/physical_native_heisenberg_weak_bond_shells_20261211.md",
@@ -18170,11 +18367,14 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-pinned-weak-cut/README.md"
+        "evidence/executions/20261211/native-pinned-weak-cut/README.md",
+        "record/audits/legacy_batch31_20261227/trace543549.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace543549_independent_guards.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_weak_cut_coordinate_audit.py",
-        "computations/verification/physical_native_weak_bond_replay_20261211.py"
+        "computations/verification/physical_native_weak_bond_replay_20261211.py",
+        "computations/verification/replay_legacy_trace543549_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeHeisenbergWeakBondGuard.lean"
@@ -18182,11 +18382,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Original odd-dimensional operator at fixed literal coupling; only chosen Jacobi hops near quadratic zeros are removed, the full metaplectic map remains. Controls multiple encounters pointwise and all positive sectors in diverging windows; weak local law transfers but remains open for both maps."
+      "boundary": "Original odd-dimensional operator at fixed literal coupling; only chosen Jacobi hops near quadratic zeros are removed, the full metaplectic map remains. Controls multiple encounters pointwise and all positive sectors in diverging windows; weak local law transfers but remains open for both maps. Independent 2026-12-27 review: Signed weak native bond shells vanish as coherent absolute sum in stated sector, no complete return."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-544",
       "title": "Exact unramified pinned inverse kick fiber and a distinct unitary profile in every admissible dimension",
       "source": "mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md",
@@ -18198,22 +18398,25 @@
         "EXT-POPESCU-2023"
       ],
       "evidence": [
-        "evidence/executions/20261211/native-pinned-isospectral/README.md"
+        "evidence/executions/20261211/native-pinned-isospectral/README.md",
+        "record/audits/legacy_batch31_20261227/trace543549.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace543549_independent_guards.txt"
       ],
       "verifiers": [
         "computations/verification/replay_native_pinned_kick_isospectral.py",
         "computations/verification/replay_native_inverse_literal_three.py",
-        "computations/verification/replay_native_kick_cubic_skew.py"
+        "computations/verification/replay_native_kick_cubic_skew.py",
+        "computations/verification/replay_legacy_trace543549_independent_guards.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Actual fixed spectrum, arbitrary nonzero algebraic time, odd dimensions not divisible by seven. The alternate unitary profile is in the generator eigenbasis, not the native position basis or another real algebraic scalar kick. Exact isospectrality does not imply any spacing law."
+      "boundary": "Actual fixed spectrum, arbitrary nonzero algebraic time, odd dimensions not divisible by seven. The alternate unitary profile is in the generator eigenbasis, not the native position basis or another real algebraic scalar kick. Exact isospectrality does not imply any spacing law. Independent 2026-12-27 review: Exact inverse N! fibre via algebraic rank and LW; admissible dimensions only."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-545",
       "title": "Dressed short-power flatness and arbitrary localized weak-kick stability",
       "source": "mathematics/fixed-map/physical_native_dressed_local_defect_stability.md",
@@ -18223,10 +18426,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-dressed-defect/README.md"
+        "evidence/executions/20261211/native-dressed-defect/README.md",
+        "record/audits/legacy_batch31_20261227/trace543549.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace543549_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_native_dressed_comb.py"
+        "computations/verification/replay_native_dressed_comb.py",
+        "computations/verification/replay_legacy_trace543549_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/NativeDressedCombGuard.lean"
@@ -18234,11 +18440,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Uniform nonzero real physical coupling |tau|<=10^-25, with the original quantizer. Arbitrary coordinate-supported weak additions at the stated scale, fixed-time Heisenberg trace-shell bounds and weak local law transfer, not unweighted Sine2 or an extension of the stronger trace-pressure theorem."
+      "boundary": "Uniform nonzero real physical coupling |tau|<=10^-25, with the original quantizer. Arbitrary coordinate-supported weak additions at the stated scale, fixed-time Heisenberg trace-shell bounds and weak local law transfer, not unweighted Sine2 or an extension of the stronger trace-pressure theorem. Independent 2026-12-27 review: Dressed short-power flatness with exact source strip loss and localized weak-kick stability."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-546",
       "title": "Uniform finite Weyl routing for fixed hyperbolic integral automorphisms",
       "source": "mathematics/fixed-map/hyperbolic_weyl_fourier_uncertainty_and_routing.md",
@@ -18248,10 +18454,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-polylog-fgr/README.md"
+        "evidence/executions/20261211/native-polylog-fgr/README.md",
+        "record/audits/legacy_batch31_20261227/trace543549.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace543549_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_hyperbolic_weyl_general_routing.py"
+        "computations/verification/replay_hyperbolic_weyl_general_routing.py",
+        "computations/verification/replay_legacy_trace543549_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/HyperbolicWeylGeneralRoutingGuard.lean"
@@ -18259,11 +18468,11 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A finite graph and transport inequality, including composite odd quotients. It neither asserts transfer for arbitrary quantizers nor a pinned spectral estimate."
+      "boundary": "A finite graph and transport inequality, including composite odd quotients. It neither asserts transfer for arbitrary quantizers nor a pinned spectral estimate. Independent 2026-12-27 review: Uniform finite Weyl routing for fixed hyperbolic integral automorphisms."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-547",
       "title": "Compatible fourth mixing for an analytic coefficient class in the exact modular Weyl model",
       "source": "mathematics/fixed-map/hyperbolic_modular_weyl_compatible_fourth_mixing.md",
@@ -18274,20 +18483,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-polylog-fgr/README.md"
+        "evidence/executions/20261211/native-polylog-fgr/README.md",
+        "record/audits/legacy_batch31_20261227/trace543549.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace543549_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_modular_weyl_compatible_fourth.py"
+        "computations/verification/replay_modular_weyl_compatible_fourth.py",
+        "computations/verification/replay_legacy_trace543549_independent_guards.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "An explicitly defined modular torus cocycle and clock-compatible average under the protected-orbit seed dominance condition, in a small range of inverse-dimension physical kicks; not arbitrary quantizers."
+      "boundary": "An explicitly defined modular torus cocycle and clock-compatible average under the protected-orbit seed dominance condition, in a small range of inverse-dimension physical kicks; not arbitrary quantizers. Independent 2026-12-27 review: Compatible fourth-moment seed dominance for analytic coefficient class."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-548",
       "title": "Open dense orbit-sum damping for compatible modular Weyl fourth moments",
       "source": "mathematics/fixed-map/hyperbolic_modular_weyl_orbit_sum_damping.md",
@@ -18297,20 +18509,23 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-polylog-fgr/README.md"
+        "evidence/executions/20261211/native-polylog-fgr/README.md",
+        "record/audits/legacy_batch31_20261227/trace543549.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace543549_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_modular_weyl_orbit_sum_damping.py"
+        "computations/verification/replay_modular_weyl_orbit_sum_damping.py",
+        "computations/verification/replay_legacy_trace543549_independent_guards.py"
       ],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "Open dense in each stated analytic Wiener space for a fixed explicit model, with constants dependent on the score and no universal lower small-kick radius. Exact coboundary witness concerns vanishing quadratic, not absence of nonlinear mixing."
+      "boundary": "Open dense in each stated analytic Wiener space for a fixed explicit model, with constants dependent on the score and no universal lower small-kick radius. Exact coboundary witness concerns vanishing quadratic, not absence of nonlinear mixing. Independent 2026-12-27 review: Open dense compatible modular Weyl orbit-sum damping, not literal fixed-pin solution."
     },
     {
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "id": "BGS-TRACE-549",
       "title": "Native compatible fourth moment at sub-Heisenberg clocks by unwrapped transport",
       "source": "mathematics/fixed-map/hyperbolic_weyl_subheisenberg_escape.md",
@@ -18321,10 +18536,13 @@
       ],
       "external_dependencies": [],
       "evidence": [
-        "evidence/executions/20261211/native-polylog-fgr/README.md"
+        "evidence/executions/20261211/native-polylog-fgr/README.md",
+        "record/audits/legacy_batch31_20261227/trace543549.md",
+        "evidence/executions/20261227/legacy_batch31/replay_legacy_trace543549_independent_guards.txt"
       ],
       "verifiers": [
-        "computations/verification/replay_weyl_subheisenberg_escape.py"
+        "computations/verification/replay_weyl_subheisenberg_escape.py",
+        "computations/verification/replay_legacy_trace543549_independent_guards.py"
       ],
       "formalization": [
         "formalization/Bgs/HyperbolicWeylSubHeisenbergEscapeGuard.lean"
@@ -18332,7 +18550,7 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "A genuine compatible averaged fourth moment for inverse-dimension physical kicks, including m near N; no whole Haar law, pinned return or dimension limit at original fixed coupling."
+      "boundary": "A genuine compatible averaged fourth moment for inverse-dimension physical kicks, including m near N; no whole Haar law, pinned return or dimension limit at original fixed coupling. Independent 2026-12-27 review: Sub-Heisenberg full compatible fourth moment for fixed small beta=Nt, not original fixed tau as N grows."
     },
     {
       "state": "proved",

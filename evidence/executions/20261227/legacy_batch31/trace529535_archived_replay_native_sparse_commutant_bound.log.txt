@@ -1,0 +1,154 @@
+{
+  "adjacent_QR": {
+    "degree_power_of_N": "4s",
+    "exact_rational_adjacent_eliminations": 286,
+    "examples": [
+      {
+        "N": 2,
+        "active_steps": 1,
+        "adjacent_elimination_steps": 1,
+        "diagonal_phase_steps": 1,
+        "max_total_su2_gates": 4
+      },
+      {
+        "N": 3,
+        "active_steps": 3,
+        "adjacent_elimination_steps": 3,
+        "diagonal_phase_steps": 2,
+        "max_total_su2_gates": 9
+      },
+      {
+        "N": 4,
+        "active_steps": 6,
+        "adjacent_elimination_steps": 6,
+        "diagonal_phase_steps": 3,
+        "max_total_su2_gates": 16
+      },
+      {
+        "N": 5,
+        "active_steps": 10,
+        "adjacent_elimination_steps": 10,
+        "diagonal_phase_steps": 4,
+        "max_total_su2_gates": 25
+      },
+      {
+        "N": 6,
+        "active_steps": 15,
+        "adjacent_elimination_steps": 15,
+        "diagonal_phase_steps": 5,
+        "max_total_su2_gates": 36
+      },
+      {
+        "N": 7,
+        "active_steps": 21,
+        "adjacent_elimination_steps": 21,
+        "diagonal_phase_steps": 6,
+        "max_total_su2_gates": 49
+      },
+      {
+        "N": 8,
+        "active_steps": 28,
+        "adjacent_elimination_steps": 28,
+        "diagonal_phase_steps": 7,
+        "max_total_su2_gates": 64
+      },
+      {
+        "N": 9,
+        "active_steps": 36,
+        "adjacent_elimination_steps": 36,
+        "diagonal_phase_steps": 8,
+        "max_total_su2_gates": 81
+      },
+      {
+        "N": 10,
+        "active_steps": 45,
+        "adjacent_elimination_steps": 45,
+        "diagonal_phase_steps": 9,
+        "max_total_su2_gates": 100
+      },
+      {
+        "N": 11,
+        "active_steps": 55,
+        "adjacent_elimination_steps": 55,
+        "diagonal_phase_steps": 10,
+        "max_total_su2_gates": 121
+      },
+      {
+        "N": 12,
+        "active_steps": 66,
+        "adjacent_elimination_steps": 66,
+        "diagonal_phase_steps": 11,
+        "max_total_su2_gates": 144
+      }
+    ],
+    "local_rotation_conjugation": "(I+B)A(I-B)=-2D",
+    "max_offdiagonal_generator_exponentials_per_SU2": 7,
+    "per_SU2_commutator_bound": 22
+  },
+  "exact_native_Weyl_ladder_entries": 3000,
+  "scope": "exact finite sparse-site and tensor algebra; not a transfer limit",
+  "sparse_cases": [
+    {
+      "N": 3,
+      "exact_native_fourier_entries": 30,
+      "max_local_sites": 2,
+      "site_entries": 18,
+      "sparse_Vandermonde_inversions_after_clearing_denom": 30,
+      "tensor_order": 1
+    },
+    {
+      "N": 3,
+      "exact_native_fourier_entries": 390,
+      "max_local_sites": 3,
+      "site_entries": 162,
+      "sparse_Vandermonde_inversions_after_clearing_denom": 390,
+      "tensor_order": 2
+    },
+    {
+      "N": 3,
+      "exact_native_fourier_entries": 3990,
+      "max_local_sites": 3,
+      "site_entries": 1458,
+      "sparse_Vandermonde_inversions_after_clearing_denom": 3990,
+      "tensor_order": 3
+    },
+    {
+      "N": 5,
+      "exact_native_fourier_entries": 1544,
+      "max_local_sites": 4,
+      "site_entries": 512,
+      "sparse_Vandermonde_inversions_after_clearing_denom": 1544,
+      "tensor_order": 2
+    },
+    {
+      "N": 7,
+      "exact_native_fourier_entries": 2200,
+      "max_local_sites": 6,
+      "site_entries": 520,
+      "sparse_Vandermonde_inversions_after_clearing_denom": 2200,
+      "tensor_order": 3
+    },
+    {
+      "N": 9,
+      "exact_native_fourier_entries": 5619,
+      "max_local_sites": 8,
+      "site_entries": 1024,
+      "sparse_Vandermonde_inversions_after_clearing_denom": 5619,
+      "tensor_order": 4
+    },
+    {
+      "N": 15,
+      "exact_native_fourier_entries": 5403,
+      "max_local_sites": 12,
+      "site_entries": 640,
+      "sparse_Vandermonde_inversions_after_clearing_denom": 5403,
+      "tensor_order": 6
+    }
+  ],
+  "status": "pass",
+  "tensor_permutations": {
+    "balanced_tensor_trace_checks": 42,
+    "single_permutation_trace_checks": 62
+  },
+  "verifier_sha256": "2877b6dd27659cc714503a5a18f3b516b94b10942e3e72376ab9a171484e222e"
+}

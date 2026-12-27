@@ -1,0 +1,22 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "Follow-up independently reviewed previously partial analytic input; preserve prior receipt.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-478",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch30_20261227/trace478-precursors.md",
+      "finite_replay": "computations/verification/replay_legacy_trace473479_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "At actual m≈N, the sum of absolute full displacement-word residuals beyond the exact identity contribution is exponentially small if at most ηm/log N times have integer force exceeding 20000. Combines with all-time Ward cutoff to constrain the surviving physical trace to an explicitly intermediate annulus; not a claim about arbitrary occupancy subfamilies or its sign. Independent 2026-12-27 review: complete bounded-force proof plus explicit independent two-offset finite-type and fixed-offset Koopman precursor review, no whole BGS limit.",
+      "supplemental_audits": [
+        "record/audits/legacy_batch25_20261227/trace473479.md"
+      ]
+    }
+  ]
+}

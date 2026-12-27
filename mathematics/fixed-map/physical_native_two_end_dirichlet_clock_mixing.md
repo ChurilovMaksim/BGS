@@ -32,7 +32,7 @@ where $E_A(R)=2[(1+2e^{-2.39N})^{R-1}-1]$ is the inherited native
 centered-force alias bound. In particular at Heisenberg times, in **any**
 window of diverging length, these signed moments approach the product
 in mean square and in relative density. Each angular marginal is
-*non-Haar* at this fixed kick; their full quadratic variations agree,
+*non-Haar* at nonzero fixed kick in the stated small range (in particular at the literal pin), and Haar at zero kick; their full quadratic variations agree,
 although no symmetry of their higher terms is assumed. The proof does
 not require Egorov at the observed clock: the only propagated symbols
 are at an auxiliary sufficiently small multiple of $\log N$.
