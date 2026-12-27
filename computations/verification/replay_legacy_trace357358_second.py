@@ -1,8 +1,10 @@
+if not __debug__:
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
 from fractions import Fraction as Q
 from math import factorial,gcd
 from itertools import product
-if not __debug__:
-    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+if __name__ != '__main__':
+    raise RuntimeError('Run this independent replay as a script.')
 # Exact Fourier symbol from product formula, ordinary midpoint coefficient.
 r4={0:4,1:2,-1:2,6:-1,-6:-1,7:-2,-7:-2,8:-1,-8:-1}
 raw={}

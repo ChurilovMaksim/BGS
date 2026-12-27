@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 if not __debug__:
-    raise SystemExit("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+if __name__ != '__main__':
+    raise RuntimeError('Run this independent replay as a script.')
 from fractions import Fraction as F
 from collections import Counter,defaultdict
 from itertools import product,combinations_with_replacement
