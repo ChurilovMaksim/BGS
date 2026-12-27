@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**27 December recovery:** full same-return degree-two conditional channel is controlled in the weak-kick corridor and literal levels 34..41; transfer from conditional deck averaging to the pinned spectrum and fixed physical-coupling asymptotics remains open.
+
+
 **27 December update.** [Moving-aperture norm loss (TRACE-1700)](fixed-map/native_real_moving_aperture_excursion_loss.md) and [signed shadow-track removal (TRACE-1701)](fixed-map/native_signed_cyclic_torsion_shadow_track_union.md) now handle exponentially many selected winding directions including true nonzero congruence shadow segments. The signed unshadowed remainder, same-return conditional fourth and transfer to the pinned spectrum are not controlled.
 
 

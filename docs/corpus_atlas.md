@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1922 maintained proof notes; 10 topic views; 1659 core claim IDs.**
+**1926 maintained proof notes; 10 topic views; 1663 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1578 |
+| proved | 1582 |
 | refuted | 1 |
 | verification-pending | 14 |
 
@@ -42,10 +42,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1720 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1724 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
+| [Uniform complete conditional Haar-2 channel at Heisenberg clocks in a vanishing dimensionless kick corridor](../mathematics/fixed-map/F6_conditional_haar2_weak_complete.md) | `BGS-TRACE-1710` (proved) |
+| [Explicit full-cover Schur residual bounds for the finite Haar-2 review](../mathematics/fixed-map/F7_haar2_finite_schur_budget.md) | `BGS-TRACE-1711` (proved) |
+| [Finite uniform complete conditional Haar-2 through tower levels 34–41](../mathematics/fixed-map/F8_haar2_finite34_41.md) | `BGS-TRACE-1712` (proved) |
 | [Closed Frobenius update and actual early high-band survival under all openings](../mathematics/fixed-map/actual_aperture_average_frobenius_finite_survival.md) | `BGS-TRACE-1078` (proved) |
 | [Actual radial resolvent equivalence at every vanishing switch scale](../mathematics/fixed-map/actual_charge_radial_resolvent.md) | Consult proof and full ledger |
 | [Actual charge compactness and the radial switch boundary](../mathematics/fixed-map/actual_charge_radial_shell.md) | Consult proof and full ledger |
@@ -1696,6 +1699,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Random-port phase loops, universal factorial bounds, and a classically expanding non-sine comparator](../mathematics/fixed-map/random_port_phase_loop_factorial_gap_barriers.md) | `BGS-TRACE-1574` (proved); `BGS-TRACE-1575` (proved) |
 | [Finite-cover rigidity removes every fixed rational normalizer correspondence](../mathematics/fixed-map/rational_correspondence_rigidity_20261202.md) | Consult proof and full ledger |
 | [Low-order raw reconnection coverage and the size of signed cancellations](../mathematics/fixed-map/raw_reconnection_coverage_and_signed_compensation.md) | Consult proof and full ledger |
+| [A common Laplace witness for the original full-circle Gibbs residual on the first 33 native levels](../mathematics/fixed-map/recovery-gibbs-ready.md) | `BGS-TRACE-1713` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

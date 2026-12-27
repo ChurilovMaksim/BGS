@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1659 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1703.**
-Доказано в заявленном объёме: 1578; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
+**1663 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1713.**
+Доказано в заявленном объёме: 1582; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1713](mathematics/fixed-map/recovery-gibbs-ready.md) | One common full circular Gibbs Laplace witness on the first 33 native levels | proved |
+| [BGS-TRACE-1712](mathematics/fixed-map/F8_haar2_finite34_41.md) | Complete literal conditional Haar-2 at every compatible deck for tower levels 34–41 | proved |
+| [BGS-TRACE-1711](mathematics/fixed-map/F7_haar2_finite_schur_budget.md) | Full-cover explicit relative Schur residual bounds for conditional Haar-2 | proved |
+| [BGS-TRACE-1710](mathematics/fixed-map/F6_conditional_haar2_weak_complete.md) | Uniform complete same-return conditional Haar-2 at weak dimensionless kick and Heisenberg clocks | proved |
 | [BGS-TRACE-1703](mathematics/fixed-map/native_arbitrary_moving_weyl_tube_traceless_escape.md) | Arbitrary narrow moving Weyl masks and uniform literal traceless escape | proved |
 | [BGS-TRACE-1702](mathematics/fixed-map/native_rational_conductor_shadow_signed_dense_sector.md) | Literal signed rational-conductor shadow union and dense-sector subtraction | proved |
 | [BGS-TRACE-1701](mathematics/fixed-map/native_signed_cyclic_torsion_shadow_track_union.md) | Full signed cyclic nonzero congruence-shadow-track deletion in the literal pinned winding return | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-1608](mathematics/fixed-map/native_actual_double_ehrenfest_high_singular_rank.md) | Actual near-double-Ehrenfest stretched-exponential high singular rank | proved |
 | [BGS-TRACE-1607](mathematics/fixed-map/native_actual_one_step_lossless_high_multiplicity.md) | Actual exact one-step lossless high multiplicity for broad apertures | proved |
 | [BGS-TRACE-1606](mathematics/fixed-map/native_actual_log_clock_no_lossless_high_survivor.md) | Actual logarithmic-clock exclusion of every exact lossless high survivor | proved |
-| [BGS-TRACE-1605](mathematics/fixed-map/native_all_degree_logarithmic_digit_lie_frame.md) | Optimal-cardinality logarithmic digit Lie frame and simultaneous all-degree gap | proved |
-| [BGS-TRACE-1604](mathematics/fixed-map/native_polylog_short_clock_lie_frame.md) | Explicit nine-summand polylog arithmetic Lie frame and neutral graph coercivity | proved |
-| [BGS-TRACE-1603](mathematics/fixed-map/native_hard_green_word_singular_sandwich.md) | Native hard-Green all-singular-value sandwich for true future words | proved |
-| [BGS-TRACE-1602](mathematics/fixed-map/native_weak_bond_void_resampling_stability.md) | Physical growing weak-bond surgery for circular Gibbs and void stability | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

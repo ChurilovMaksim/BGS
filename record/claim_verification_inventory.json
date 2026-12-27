@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "5ce9aaca39c45675737974fc5540eef020290e40",
+  "source_blob_sha": "e8876f75902fa7310fc94e4a810dd146ad742ecc",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -53110,6 +53110,153 @@
       "receipt_counts": {
         "evidence": 1,
         "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1710",
+      "title": "Uniform complete same-return conditional Haar-2 at weak dimensionless kick and Heisenberg clocks",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Each compatible deck in the actual common N-fold chart, full balanced degree-two operator trace norm; N=41^n, 0<|beta|≤b log^-12(2N), bound C N^4 log^12(2N)/beta² exp(-c beta²(m-1)/log^12(2N)); includes beta=N^-a for 0<a<1/2 and m comparable to N. No equivalence to the literal pinned spectrum or fixed physical t.",
+      "evidence": [
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_haar_finite_34_41.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/F9HaarFiniteArithmetic.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1711",
+      "title": "Full-cover explicit relative Schur residual bounds for conditional Haar-2",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Explicit approximate-kernel Schur residual on every sector, for 0<|beta|≤10^-12 and 0<c≤.046, epsilon=10^-6 c beta². Bounds b_g²≤2.79c, I≤2.00002c and phase delta≤4.2 beta² sqrt(c). Conditional on exclusion of the small residual by a long-orbit inequality; this lemma alone is not a finite Haar mixing claim.",
+      "evidence": [
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_haar_finite_34_41.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/F9HaarFiniteArithmetic.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1712",
+      "title": "Complete literal conditional Haar-2 at every compatible deck for tower levels 34–41",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal beta=N·10^-80, N=41^n, n=34..41, all compatible h and integer m≥5N/4. Full same-return degree-two channel trace-norm error <10^-515 at n34 and <10^-531 at n35..41 via weighted completion, mixed charge energy, MUB and explicit Schur margin. Independent tighter gate at n34 gives <10^-516. Not a fixed physical-coupling asymptotic or pinned spectral limit.",
+      "evidence": [
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_haar_finite_34_41.py",
+        "computations/verification/verify_neumann_haar_finite_34_41_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/F9HaarFiniteArithmetic.lean",
+        "formalization/Bgs/WeightedDiscriminantArcFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1713",
+      "title": "One common full circular Gibbs Laplace witness on the first 33 native levels",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual fixed physical coupling t=10^-80, N=41^j for 1≤j≤33, common continuous nonnegative compactly supported test phi, I=[-20,20], count-preserving original full circular beta-two kernel. Signed Laplace residual >.8706 on every level, strengthening .7344 existentially; explicit but astronomical frequency bound, no earlier unspecified test reconstructed and no asymptotic implication.",
+      "evidence": [
+        "evidence/research/neumann_haar_gibbs_recovery_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_gibbs_first33.py",
+        "computations/verification/verify_neumann_gibbs_first33_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FinitePanelGibbsLaplace.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [
