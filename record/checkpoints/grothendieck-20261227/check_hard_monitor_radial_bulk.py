@@ -6,6 +6,9 @@ from itertools import product
 from math import gcd
 import json
 
+if not __debug__:
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+
 def matmul(a,b):
     return [[sum(x*y for x,y in zip(row,col)) for col in zip(*b)] for row in a]
 def transpose(a): return list(map(list,zip(*a)))
