@@ -2077,9 +2077,11 @@
     },
     {
       "id": "BGS-TRACE-356",
-      "state": "verification-pending",
+      "state": "proved",
       "source": "mathematics/fixed-map/archive_continuation/alignment/README.md",
-      "disposition": "24 November BGS-F archive integration. For each fixed d>1/2 and m>=ceil(log N), with direct and reverse alignments. Relies on the fixed-power semiclassical and compression inputs of Contacts (4),(7), still requiring a separate complete audit. At d=1/2 only a specified half-turn intersection is treated. The residual and the Heisenberg pair limit remain open."
+      "disposition": "24 November BGS-F archive integration. For each fixed d>1/2 and m>=ceil(log N), with direct and reverse alignments. Relies on the fixed-power semiclassical and compression inputs of Contacts (4),(7), still requiring a separate complete audit. At d=1/2 only a specified half-turn intersection is treated. The residual and the Heisenberg pair limit remain open. 27 December 2026: previously missing fixed-time WKB/compression inputs reconstructed and independently scrutinized with branch analytic-continuation repair. Adopt scoped d>1/2 only.",
+      "prior_review_state": "verification-pending",
+      "review": "record/audits/legacy_batch26_20261227/trace356-hostile.md"
     },
     {
       "id": "BGS-TRACE-357",
@@ -2115,9 +2117,11 @@
     },
     {
       "id": "BGS-TRACE-361",
-      "state": "verification-pending",
+      "state": "proved",
       "source": "mathematics/fixed-map/archive_continuation/effective_gaps/README.md",
-      "disposition": "24 November BGS-F archive integration. Arbitrary odd N, only nonzero gaps. Uses an effective transcendence bound and yields averaging control only far beyond the Heisenberg scale. N=49 interval checks do not validate this all-N arithmetic height argument."
+      "disposition": "24 November BGS-F archive integration. Arbitrary odd N, only nonzero gaps. Uses an effective transcendence bound and yields averaging control only far beyond the Heisenberg scale. N=49 interval checks do not validate this all-N arithmetic height argument. 27 December 2026: re-adopt after dual source audits including all-N height and discriminant proof and exact independent finite controls, with imported Huang/Sert.",
+      "prior_review_state": "verification-pending",
+      "review": "record/audits/legacy_batch21_20261227/trace361-second.md"
     },
     {
       "id": "BGS-TRACE-362",

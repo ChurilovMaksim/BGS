@@ -1,0 +1,26 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "Strict-majority alignment input reconstruction and independent hostile review, no whole BGS.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-356",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch26_20261227/trace356-reconstruction.md",
+      "finite_replay": "computations/verification/replay_legacy_trace356_second.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "For each fixed d>1/2 and m>=ceil(log N), direct/reverse once-counted alignments. Fixed-j contact inputs now reconstructed by exact Abel kernel/comb/WKB, mixed branch Schatten oscillatory proof and summable return estimate; local branch separability extends globally by real-analytic continuation. Order of limits is fixed j then odd N; no uniformity as d descends to 1/2. Only specified half-turn boundary intersection treated. No whole Heisenberg pair limit.",
+      "supplemental_audits": [
+        "record/audits/legacy_batch26_20261227/trace356-hostile.md",
+        "record/audits/legacy_batch19_20261227/trace354360.md"
+      ],
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace354360_symbol_bounds.py"
+      ]
+    }
+  ]
+}

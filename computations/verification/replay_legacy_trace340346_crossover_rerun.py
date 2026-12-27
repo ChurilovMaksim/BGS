@@ -12,6 +12,8 @@ Output: computations/verification/lineN_span/logs/crossover_sharp_bi.json
 """
 if not __debug__:
     raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+if __name__ != '__main__':
+    raise RuntimeError('Run this independent replay as a script.')
 import pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LOG = ROOT / 'computations/verification/lineN_span/logs'

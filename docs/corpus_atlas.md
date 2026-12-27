@@ -27,22 +27,22 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1860 maintained proof notes; 10 topic views; 1589 core claim IDs.**
+**1861 maintained proof notes; 10 topic views; 1589 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1517 |
+| proved | 1519 |
 | refuted | 1 |
-| verification-pending | 5 |
+| verification-pending | 3 |
 
 “Proved” reports the project registry at its stated scope, not external refereeing.
 No state is inferred for an unregistered note. Read its proof and the full ledger.
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1658 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1659 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -72,10 +72,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The one-spacing void gap at every odd dimension through \(4.4\cdot10^{51}\)](../mathematics/fixed-map/all_odd_one_spacing_void_20261130.md) | Consult proof and full ledger |
 | [A unit-spacing void test across prime dimensions and toral kicks](../mathematics/fixed-map/all_prime_void_20261129.md) | Consult proof and full ledger |
 | [BGS-F continuation: scoped integration of the November packet](../mathematics/fixed-map/archive_continuation/README.md) | Consult proof and full ledger |
-| [Once-counted path pairs above half alignment](../mathematics/fixed-map/archive_continuation/alignment/README.md) | `BGS-TRACE-356` (verification-pending) |
+| [Once-counted path pairs above half alignment](../mathematics/fixed-map/archive_continuation/alignment/README.md) | `BGS-TRACE-356` (proved) |
 | [Fixed-time contact inputs for the alignment proof](../mathematics/fixed-map/archive_continuation/contacts/README.md) | Consult proof and full ledger |
+| [TRACE356 fixed-time contact inputs: independent completion of the remaining proof](../mathematics/fixed-map/archive_continuation/contacts/contact_fixed_time_closure_20261227.md) | Consult proof and full ledger |
 | [Earlier fixed-map routes: signed classes, return obstructions, and arithmetic](../mathematics/fixed-map/archive_continuation/earlier_routes/README.md) | Consult proof and full ledger |
-| [Effective separation of noncoincident eigenvalues](../mathematics/fixed-map/archive_continuation/effective_gaps/README.md) | `BGS-TRACE-361` (verification-pending) |
+| [Effective separation of noncoincident eigenvalues](../mathematics/fixed-map/archive_continuation/effective_gaps/README.md) | `BGS-TRACE-361` (proved) |
 | [Exact splitting on powers of seven](../mathematics/fixed-map/archive_continuation/exact_splitting/README.md) | `BGS-TRACE-360` (proved) |
 | [Coherent histories on a separated torsion grid](../mathematics/fixed-map/archive_continuation/histories/README.md) | `BGS-TRACE-357` (proved) |
 | [What weak Sine₂ convergence would force](../mathematics/fixed-map/archive_continuation/pair_implications/README.md) | `BGS-TRACE-365` (proved) |

@@ -386,8 +386,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace269275_replay.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/LegacyAuditPositivePart.lean",
-      "lean_status": "pending_exact_ci_build",
-      "scope": "Exact quadratic lower envelope d^2 X>=4|Z|^2 n; threshold 4|Z|^2/X sufficient, not necessary actual offset."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Exact quadratic lower envelope d^2 X>=4|Z|^2 n; threshold 4|Z|^2/X sufficient, not necessary actual offset.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "e32f9d6fe26757706765ba2b8fe91703f0fa52cd6385d1b4645eecc25deea842"
+      }
     },
     {
       "id": "BGS-TRACE-276",

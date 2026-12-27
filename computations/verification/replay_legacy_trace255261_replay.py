@@ -1,6 +1,8 @@
 """Independent exact finite controls TRACE255–261, no spectral rerun."""
 if not __debug__:
     raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+if __name__ != '__main__':
+    raise RuntimeError('Run this independent replay as a script.')
 from fractions import Fraction as F
 from itertools import product
 from math import factorial, isqrt, gcd

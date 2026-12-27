@@ -3,7 +3,7 @@
 **Registry:** BGS-TRACE-361.
 
 **Scope.** These results concern the original fixed-kick propagator at
-every odd dimension. The constants are effective but do not give
+every odd dimension N>=3. The constants are effective but do not give
 microscopic control; exact coincidences are explicitly allowed.
 
 Write the distinct eigenvalues as $\lambda_j$, with multiplicities

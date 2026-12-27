@@ -1,5 +1,7 @@
 if not __debug__:
     raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+if __name__ != '__main__':
+    raise RuntimeError('Run this independent replay as a script.')
 # Independent exact interval arithmetic for the source's quantitative budgets.
 from fractions import Fraction as F
 from mpmath import iv

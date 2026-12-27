@@ -364,8 +364,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace124129.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/LegacyAuditCounterexamples.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Corrected false quartic identification: pseudo-covariances and joint-mode moments enter, exact actual diagonal p7 positive and p31 negative quartic gaps despite zero excess; order-one sign not inferred. Quadratic and exact Bessel theorem remain position-diagonal only."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Corrected false quartic identification: pseudo-covariances and joint-mode moments enter, exact actual diagonal p7 positive and p31 negative quartic gaps despite zero excess; order-one sign not inferred. Quadratic and exact Bessel theorem remain position-diagonal only.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "837ff1d8a2da8f7a0b214742a201b6befad3fcfa3164f6da5c7277fe84dd62f6"
+      }
     },
     {
       "id": "BGS-TRACE-130",
@@ -386,8 +394,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace130135.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/LegacyAuditCounterexamples.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Corrected false ramified-prime invertibility assumption using cyclic e2 basis; exact prime order controls. The diagonal orbit trace theorem remains true."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Corrected false ramified-prime invertibility assumption using cyclic e2 basis; exact prime order controls. The diagonal orbit trace theorem remains true.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "837ff1d8a2da8f7a0b214742a201b6befad3fcfa3164f6da5c7277fe84dd62f6"
+      }
     },
     {
       "id": "BGS-TRACE-132",
@@ -419,8 +435,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace130135.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/LegacyAuditCounterexamples.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Explicit exact counterexample to original unguarded geometric remainder (N41,t5,A2,ρ2; RHS −15966). Finite E_R only when (G_A+1)ρ<1; otherwise +∞. W=sum|w|, minimal t; asymptotic guard holds, limit preserved."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Explicit exact counterexample to original unguarded geometric remainder (N41,t5,A2,ρ2; RHS −15966). Finite E_R only when (G_A+1)ρ<1; otherwise +∞. W=sum|w|, minimal t; asymptotic guard holds, limit preserved.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "837ff1d8a2da8f7a0b214742a201b6befad3fcfa3164f6da5c7277fe84dd62f6"
+      }
     },
     {
       "id": "BGS-TRACE-135",
