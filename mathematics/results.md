@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December seventeenth wave: actual closed translated literal kick bridge and mixed actual-bare gap, complete displacement affinity floor, weighted Gram Abel and rare-cluster comparator, arbitrary weighted soft deletion, exact proper-period cyclic fold, arithmetic bare stability at enlarged vanishing coupling. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December sixteenth wave: complete displacement joint phase and adaptive signed response, static bare comb witness, native weighted Dyson, mixed-sign collective logarithmic gap, asynchronous signed incidence atom monitor gap. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1191,7 +1194,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1881 registered claims: 1810 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1888 registered claims: 1817 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1358,7 +1361,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1771 claims)
+### TRACE family (1778 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3133,5 +3136,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1964` | **PROVED** | Uniform native mixed-sign collective affine logarithmic gap |
 | `BGS-TRACE-1965` | **PROVED** | Native asynchronous overlapping subset monitor windows and fuzzy signed calendar gap |
 | `BGS-TRACE-1966` | **PROVED** | Native signed incidence atom overlap and staggered collective monitor gap |
+| `BGS-TRACE-1967` | **PROVED** | Actual closed one-axis Weyl gauge translated-kick bridge and radial Gaussian law |
+| `BGS-TRACE-1968` | **PROVED** | Actual mixed native-bare affine strict gap and full complex Gaussian closed gauge bridge |
+| `BGS-TRACE-1969` | **PROVED** | Actual uniform complete-displacement affinity entropy floor and exceptional phase support |
+| `BGS-TRACE-1970` | **PROVED** | Exact native eigenvector intensity Gram positive Abel bridge and robust rare-cluster obstruction |
+| `BGS-TRACE-1971` | **PROVED** | Actual arbitrary weighted soft marker nuclear bound and low-defect canonical deletion |
+| `BGS-TRACE-1972` | **PROVED** | Actual proper-period W6 displacement subgroup exact cyclic difference fold |
+| `BGS-TRACE-1973` | **PROVED** | Actual 41-adic bare super-Planck canonical stability at polynomially enlarged vanishing coupling |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
