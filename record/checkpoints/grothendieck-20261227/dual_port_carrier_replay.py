@@ -66,6 +66,15 @@ def root_degrees(q):
     assert h == {(2,T):s}
     assert all(d == [T//2,T//2] for v,d in dual)
     assert all((sorted(d)==[1]*(T-4)+[2,2]) for v,d in ext if len(d) == T-2)
+    # Independent consequences of the actual label powers: until the half period
+    # every diagonal label leaves its line, and no canonical clock fixes a Weyl label.
+    vl={v:v for v in line}
+    for clock in range(1,T):
+        vl={v:perm[u] for v,u in vl.items()}
+        assert all((u in line)==(clock%(T//2)==0) for u in vl.values())
+    assert sum(f.values())+1==q  # dimension of the one-body commutant
+    band=range((5*q+3)//4,7*q//4+1)
+    assert all(1+sum(c*L for (L,E),c in f.items() if m%L==0)==1 for m in band)
     return tr,f,e,h
 
 def nroots(pr, a, l, r, left_closed):
