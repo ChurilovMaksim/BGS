@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "a4b1757e725f4c534059607c8504e35913877a54",
+  "source_blob_sha": "f0c057821d9b79371d22fc54b54cb13789e15d71",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -70589,6 +70589,187 @@
         "evidence": 7,
         "verifiers": 2,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1901",
+      "title": "Actual zero-sum four-slot distinct primitive raw cancellation via conditional gcd energy",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual four-root selected affine group equation with independently dated signed monomial columns on the physical zero-sum clock carrier; native repeated carry/Hellinger conditional dual gcd energy and exact primitive distinctness give raw normalized O(log N/N); lower-tech O(1/log N) fallback. No full unmarked factorial four-point law, canonical pair scalar or BGS proof. Extended critical monomial two-basis networks with floor(s/2)≤2r, arbitrary endpoint dates and affine offsets, exact distinct primitive orbit strata and all independent clock tuples without imposing physical zero-sum. Component-conditional dual energy with bounded rational orders yields O(log(2N)/N) normalized raw selected sum. No arbitrary polynomial determinant loss or full unmarked result.",
+      "evidence": [
+        "evidence/research/hilbert_sixth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/audits/audit_native_conditional_gcd_energy_and_four_slot_clock_cancellation.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/coherent/final_verification_receipt.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/root/critical_two_basis_clock_component_energy.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/handoff/verify_native_critical_network_conditional.py",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/handoff/NativeCriticalNetworkConditionalFinite.lean",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/handoff/critical-replay.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/handoff/critical-lean-replay.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/root/verify_critical_two_basis_clock_component_energy.py",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/root/CriticalTwoBasisClockComponentEnergyFinite.lean",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/root/critical_component_lean_replay.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/root/critical_component_replay.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/coherent/critical_two_basis_clock_component_energy_independent_audit.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/coherent/check_critical_component_pullback_independent.py",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/coherent/critical_component_independent_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_gcd_four_slot.py",
+        "computations/verification/verify_critical_two_basis_clock_component_energy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeConditionalGcdFourSlotFinite.lean",
+        "formalization/Bgs/CriticalTwoBasisClockComponentEnergyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 15,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1902",
+      "title": "Explicit polynomial two-step native equal-offset pair-only norm gap",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For unchanged literal map and all sufficiently large odd N, actual two-copy traceless same-offset compression has ||A²||≤1−10^-219 N^-22 via exact Weyl phases, three chronological generators and weighted Wiener jet absorption, without effective transcendence. Nonuniform-in-Heisenberg sense; not a full tensor or canonical BGS gap. Improved exact same-offset native norm gap ||A²||≤1−10^-200 N^-6 using long polar Fourier extraction with uniform analytic strip bound, independently reviewed; still not Heisenberg. Further sharp three-step norm gap ||A³||≤1−10^-200 N^-4 using exact backward dominant stripe, native pure-position coefficient separation and one long polar Fourier average. A genuine different three-step monitor, still far too weak for Heisenberg-time events.",
+      "evidence": [
+        "evidence/research/hilbert_sixth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/audits/audit_native_equal_offset_polynomial_norm_gap.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/native_equal_offset_polar_Fourier_gap.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/verify_native_equal_offset_polar_Fourier_gap.py",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/NativeEqualOffsetPolarFourierGapFinite.lean",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/audits/audit_native_equal_offset_polar_Fourier_gap.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/native_equal_offset_three_clock_position_gap.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/verify_native_equal_offset_three_clock_position_gap.py",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/NativeEqualOffsetThreeClockPositionGapFinite.lean",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/audits/audit_native_equal_offset_three_clock_position_gap.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_equal_offset_polynomial_norm_gap.py",
+        "computations/verification/verify_native_equal_offset_polar_Fourier_gap.py",
+        "computations/verification/verify_native_equal_offset_three_clock_position_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeEqualOffsetPolynomialGapFinite.lean",
+        "formalization/Bgs/NativeEqualOffsetPolarFourierGapFinite.lean",
+        "formalization/Bgs/NativeEqualOffsetThreeClockPositionGapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 3,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1903",
+      "title": "Actual balanced physical phase-probe connected cumulants and signed local tightness",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual two-probe signed local contrast, exact balanced connected partition and Eulerian wire bounds, every fixed-order origin-average conditional cumulant evaluated (not unconditional joint cumulants), covariance limit and unconditional negative-Sobolev tightness. Exact UI equivalence for count powers vs contrast moments, disconnected fourth-moment obstruction and nonnative flat-prefix countercontrols. No unweighted native count UI or limiting Laplace functional evaluation. Uniform small-ball bound on actual nonempty-window balanced contrast and one-common-origin union-void readout without count UI; no evaluation of the void limit.",
+      "evidence": [
+        "evidence/research/hilbert_sixth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/audits/audit_native_balanced_probe_cumulants.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/replay.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/native_contrast_smallball_void.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/check_contrast_smallball.py",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/NativeContrastSmallballFinite.lean",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/general/independent_smallball_void_audit.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/smallball_replay.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/general/independent_balanced_probe_audit.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/native_balanced_probe_cumulants.final.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_balanced_probe.py",
+        "computations/verification/check_contrast_smallball.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBalancedProbeFinite.lean",
+        "formalization/Bgs/NativeContrastSmallballFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1904",
+      "title": "Rank-free all fixed-order raw native cancellation for marked monomial networks",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Unconditional actual raw signed selected affine monomial network O(log^{2s−2}(2N)/N) at every fixed order s with nonzero columns and bounded integer monomial coefficients, arbitrary row rank/dates/offsets and extra affine constraints; no disjoint basis or physical carrier equation required. Fine N/logN gcd clock components, conditional subgroup energy, and exact primitive orbit partition fusion. No zero-column/unmarked sector, arbitrary offset unions, or full BGS result.",
+      "evidence": [
+        "evidence/research/hilbert_sixth_wave_all_order_20261228/MANIFEST.json",
+        "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/root/fine_gcd_replay.txt",
+        "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/root/fine_gcd_lean_replay.txt",
+        "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/coherent/fine_gcd_all_order_independent_audit.md",
+        "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/coherent/check_fine_gcd_independent.py",
+        "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/coherent/fine_gcd_independent_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_fine_gcd_all_order_native_marked_network.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FineGcdAllOrderMarkedNetworkFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",

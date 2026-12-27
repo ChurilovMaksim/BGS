@@ -1,5 +1,11 @@
 # Theorem families and their limits
 
+28 December sixth wave addendum: rank-free all-order actual marked raw monomial-network cancellation, arbitrary independent clocks and distinct primitive strata. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December sixth wave: actual four-slot zero-sum signed deletion, explicit quantitative pair-offset transfer norm gap, and evaluated balanced probe connected cumulants. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December fifth wave: direct lattice-clock signed cancellation extended to arbitrary dated and sparse polynomial constraints, distinct primitive orbit strata, exponentially many affine offsets and zero-sum four-slot selected sectors. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1155,7 +1161,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1815 registered claims: 1744 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1819 registered claims: 1748 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1322,7 +1328,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1705 claims)
+### TRACE family (1709 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3031,5 +3037,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1898` | **PROVED** | Actual raw primitive distinct-orbit deletion in sparse polynomial toral networks |
 | `BGS-TRACE-1899` | **PROVED** | Actual arbitrary-date toral network cancellation and twisted distinct primitive graphs |
 | `BGS-TRACE-1900` | **PROVED** | Actual all-clock signed cancellation for exponentially many affine offsets in a coarse coset |
+| `BGS-TRACE-1901` | **PROVED** | Actual zero-sum four-slot distinct primitive raw cancellation via conditional gcd energy |
+| `BGS-TRACE-1902` | **PROVED** | Explicit polynomial two-step native equal-offset pair-only norm gap |
+| `BGS-TRACE-1903` | **PROVED** | Actual balanced physical phase-probe connected cumulants and signed local tightness |
+| `BGS-TRACE-1904` | **PROVED** | Rank-free all fixed-order raw native cancellation for marked monomial networks |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

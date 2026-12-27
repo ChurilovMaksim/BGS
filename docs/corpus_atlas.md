@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2165 maintained proof notes; 10 topic views; 1815 core claim IDs.**
+**2173 maintained proof notes; 10 topic views; 1819 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1744 |
+| proved | 1748 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1963 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1971 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -156,6 +156,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual full conditional operator law in the diffusive critical window](../mathematics/fixed-map/critical-window-effective-channel.md) | `BGS-TRACE-1731` (proved) |
 | [The critical \(N^{-5/3}\) scale excludes weak Sine₂ along every odd dimension sequence](../mathematics/fixed-map/critical_all_odd_transport_20261129.md) | Consult proof and full ledger |
 | [Bounded mean spectral transport prevents Sine₂ on every fixed prime-power tower](../mathematics/fixed-map/critical_prime_power_transport_20261129.md) | Consult proof and full ledger |
+| [Critical all-clock network cancellation from conditional energy of clock components](../mathematics/fixed-map/critical_two_basis_clock_component_energy.md) | Consult proof and full ledger |
 | [Chinese product for the cat-map trace square](../mathematics/fixed-map/crt_composite_abel.md) | `BGS-TRACE-122` (proved) |
 | [Distinct eigenvalues for the literal kick at \(N=3\cdot7^k\)](../mathematics/fixed-map/crt_three_seven_distinct_phases.md) | Consult proof and full ledger |
 | [CUE pair bands away from zero do not determine the local law](../mathematics/fixed-map/cue_bands_without_local_limit_20261129.md) | Consult proof and full ledger |
@@ -226,6 +227,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual different-histogram far cancellation through translated short tracks](../mathematics/fixed-map/far_translated_short_track_different_histograms.md) | `BGS-TRACE-1059` (proved) |
 | [Fejér averaging gives a one-spacing witness at all large odd sizes](../mathematics/fixed-map/fejer_all_odd_void_20261129.md) | Consult proof and full ledger |
 | [A rare dense interval separates the canonical window from full pair convergence](../mathematics/fixed-map/filtered_vs_count_ui.md) | Consult proof and full ledger |
+| [All fixed-order native marked affine network cancellation without a rank condition](../mathematics/fixed-map/fine_gcd_all_order_native_marked_network_cancellation.md) | `BGS-TRACE-1904` (proved) |
 | [Finite-block dimension-compatible primitive rephasing with exact unitary polynomials, all individual pressure prefixes, and zero canonical energy](../mathematics/fixed-map/finite_block_coherent_rephase_exact_polynomial_full_prefix_obstruction.md) | `BGS-TRACE-1233` (proved) |
 | [Numerical marked repeat and mixed-charge caps in coherent finite-block comparison](../mathematics/fixed-map/finite_block_coherent_rephase_preserving_marked_and_charge_caps.md) | `BGS-TRACE-1235` (proved) |
 | [First-order splitting in actual cat eigenspaces](../mathematics/fixed-map/finite_cat_first_jet.md) | Consult proof and full ledger |
@@ -561,6 +563,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Local kernel-cycle cancellation beyond all free-duration entropy of balanced partner pairs](../mathematics/fixed-map/native_balanced_kernel_all_free_durations.md) | `BGS-TRACE-1486` (proved) |
 | [Intrinsic anisotropic balanced cancellation at every polynomial symplectic area](../mathematics/fixed-map/native_balanced_mesoscopic_symplectic_area_deletion.md) | `BGS-TRACE-1487` (proved) |
 | [Balanced primitive permutation pairs with no long self-tracks and full seam telescope for variable lengths](../mathematics/fixed-map/native_balanced_noselftrack_permutations_full_seam_telescope.md) | `BGS-TRACE-1485` (proved) |
+| [Native balanced phase-probe chaos: all connected local cumulants evaluated, uniform distributional tightness, and the precise disconnected obstruction](../mathematics/fixed-map/native_balanced_probe_cumulants.md) | `BGS-TRACE-1903` (proved) |
 | [The root-energy and relative-only regimes are sharp under full short-power flatness](../mathematics/fixed-map/native_band_flat_character_sharpness.md) | `BGS-TRACE-441` (proved) |
 | [High-pass spectral winding transport against a positive bandlimited baseline](../mathematics/fixed-map/native_bandlimited_winding_highpass.md) | `BGS-TRACE-1866` (verification-pending) |
 | [Actual bare-action low-mode compression and exponential instability between integer Chern levels](../mathematics/fixed-map/native_bare_action_low_modes_and_fractional_charge_instability.md) | `BGS-TRACE-1894` (proved) |
@@ -605,9 +608,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complex deck-character Fourier algebra and exponentially small translated far residual](../mathematics/fixed-map/native_complex_deck_character_fourier_algebra_contour.md) | `BGS-TRACE-1517` (proved) |
 | [Computable shrinking threshold for native signed vertex recurrence by effective fixed-lag certification](../mathematics/fixed-map/native_computable_vertex_recurrence_effective_fixed_lag.md) | `BGS-TRACE-1472` (proved) |
 | [Conditional DLR route from the native discriminant and a bounded determinant-resampling test](../mathematics/fixed-map/native_conditional_discriminant_dlr_resampling.md) | `BGS-TRACE-1555` (proved) |
+| [Native conditional gcd energy, high repetition affinity, and four-slot carrier-resonant cancellation](../mathematics/fixed-map/native_conditional_gcd_energy_and_four_slot_clock_cancellation.md) | `BGS-TRACE-1901` (proved) |
 | [Actual local angular and radial transfer for a weakly marked spectrum under two precise hypotheses](../mathematics/fixed-map/native_conditional_local_single_coupling_weak_mark_trace_transfer.md) | `BGS-TRACE-1339` (proved) |
 | [Actual native conditional relative-action dephasing and the sharp primitive shadow front](../mathematics/fixed-map/native_conditional_phase_and_sharp_shadow_front.md) | `BGS-TRACE-1888` (proved) |
 | [Conjugacy-digit near-sharp pressure-zero dephasing and joint marks on near-complete source windows](../mathematics/fixed-map/native_conjugacy_digit_near_sharp_pressure_dephasing.md) | `BGS-TRACE-1483` (proved) |
+| [A uniform actual local-filter anti-small-ball theorem and quantitative common-origin void readout](../mathematics/fixed-map/native_contrast_smallball_void.md) | Consult proof and full ledger |
 | [Coordinate-erasure depth doubling and the native unequal-support defect](../mathematics/fixed-map/native_coordinate_erasure_doubling.md) | `BGS-TRACE-981` (proved) |
 | [Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking](../mathematics/fixed-map/native_core_good_logarithmic_track_matching.md) | `BGS-TRACE-1507` (proved) |
 | [Corrected analytic orbit determinant captures every native microscopic spacing](../mathematics/fixed-map/native_corrected_orbit_determinant_micro_matching.md) | `BGS-TRACE-1128` (proved) |
@@ -655,6 +660,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact occupation endpoint derivatives and sharp dephasing information barrier](../mathematics/fixed-map/native_endpoint_occupation_derivatives_and_dephasing_information_barrier.md) | `BGS-TRACE-1377` (proved) |
 | [Energy-transfer bounds for the native kicked map](../mathematics/fixed-map/native_energy_transfer_shifted_windows_and_phase_plate_volume.md) | `BGS-TRACE-1112` (proved) |
 | [Exact native peripheral exclusion for the equal-offset paired transfer](../mathematics/fixed-map/native_equal_offset_pair_peripheral_exclusion.md) | Consult proof and full ledger |
+| [Improved \(N^{-6}\) actual equal-offset norm gap by long polar Fourier extraction](../mathematics/fixed-map/native_equal_offset_polar_Fourier_gap.md) | Consult proof and full ledger |
+| [Explicit polynomial two-step norm gap of the native equal-offset pair-only compression](../mathematics/fixed-map/native_equal_offset_polynomial_norm_gap.md) | `BGS-TRACE-1902` (proved) |
+| [A three-step \(N^{-4}\) native equal-offset norm gap from the backward clock and position odd modes](../mathematics/fixed-map/native_equal_offset_three_clock_position_gap.md) | Consult proof and full ledger |
 | [Exponential equal-edge Eulerian rewirings and forced internal coherent compensation](../mathematics/fixed-map/native_eulerian_equal_edge_exponential_forced_coherent_compensation.md) | `BGS-TRACE-1391` (proved) |
 | [Eulerian graph contractions and common-mask free principal compressions](../mathematics/fixed-map/native_eulerian_graph_contraction_same_mask_free_projection_principal_minors.md) | `BGS-TRACE-1411` (proved) |
 | [Relative L² flatness of the actual complete split displacement marginal at every fixed nonzero clock](../mathematics/fixed-map/native_every_fixed_clock_displacement_l2_flatness.md) | `BGS-TRACE-1198` (proved) |

@@ -54294,6 +54294,183 @@
       "proof_dependencies": [
         "mathematics/fixed-map/primitive_distinct_coarse_coset_synthesis.md"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1901",
+      "title": "Actual zero-sum four-slot distinct primitive raw cancellation via conditional gcd energy",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_conditional_gcd_energy_and_four_slot_clock_cancellation.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1862",
+        "BGS-TRACE-1878",
+        "BGS-TRACE-1897",
+        "BGS-TRACE-1898",
+        "BGS-TRACE-1899"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_sixth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/audits/audit_native_conditional_gcd_energy_and_four_slot_clock_cancellation.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/coherent/final_verification_receipt.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/root/critical_two_basis_clock_component_energy.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/handoff/verify_native_critical_network_conditional.py",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/handoff/NativeCriticalNetworkConditionalFinite.lean",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/handoff/critical-replay.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/handoff/critical-lean-replay.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/root/verify_critical_two_basis_clock_component_energy.py",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/root/CriticalTwoBasisClockComponentEnergyFinite.lean",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/root/critical_component_lean_replay.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/root/critical_component_replay.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/coherent/critical_two_basis_clock_component_energy_independent_audit.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/coherent/check_critical_component_pullback_independent.py",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/sixth-wave/coherent/critical_component_independent_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_gcd_four_slot.py",
+        "computations/verification/verify_critical_two_basis_clock_component_energy.py"
+      ],
+      "boundary": "Actual four-root selected affine group equation with independently dated signed monomial columns on the physical zero-sum clock carrier; native repeated carry/Hellinger conditional dual gcd energy and exact primitive distinctness give raw normalized O(log N/N); lower-tech O(1/log N) fallback. No full unmarked factorial four-point law, canonical pair scalar or BGS proof. Extended critical monomial two-basis networks with floor(s/2)≤2r, arbitrary endpoint dates and affine offsets, exact distinct primitive orbit strata and all independent clock tuples without imposing physical zero-sum. Component-conditional dual energy with bounded rational orders yields O(log(2N)/N) normalized raw selected sum. No arbitrary polynomial determinant loss or full unmarked result.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeConditionalGcdFourSlotFinite.lean",
+        "formalization/Bgs/CriticalTwoBasisClockComponentEnergyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/critical_two_basis_clock_component_energy.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1902",
+      "title": "Explicit polynomial two-step native equal-offset pair-only norm gap",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_equal_offset_polynomial_norm_gap.md",
+      "dependencies": [
+        "BGS-TRACE-483",
+        "BGS-TRACE-1163",
+        "BGS-TRACE-1893"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_sixth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/audits/audit_native_equal_offset_polynomial_norm_gap.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/native_equal_offset_polar_Fourier_gap.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/verify_native_equal_offset_polar_Fourier_gap.py",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/NativeEqualOffsetPolarFourierGapFinite.lean",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/audits/audit_native_equal_offset_polar_Fourier_gap.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/native_equal_offset_three_clock_position_gap.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/verify_native_equal_offset_three_clock_position_gap.py",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/holonomy/NativeEqualOffsetThreeClockPositionGapFinite.lean",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/audits/audit_native_equal_offset_three_clock_position_gap.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_equal_offset_polynomial_norm_gap.py",
+        "computations/verification/verify_native_equal_offset_polar_Fourier_gap.py",
+        "computations/verification/verify_native_equal_offset_three_clock_position_gap.py"
+      ],
+      "boundary": "For unchanged literal map and all sufficiently large odd N, actual two-copy traceless same-offset compression has ||A²||≤1−10^-219 N^-22 via exact Weyl phases, three chronological generators and weighted Wiener jet absorption, without effective transcendence. Nonuniform-in-Heisenberg sense; not a full tensor or canonical BGS gap. Improved exact same-offset native norm gap ||A²||≤1−10^-200 N^-6 using long polar Fourier extraction with uniform analytic strip bound, independently reviewed; still not Heisenberg. Further sharp three-step norm gap ||A³||≤1−10^-200 N^-4 using exact backward dominant stripe, native pure-position coefficient separation and one long polar Fourier average. A genuine different three-step monitor, still far too weak for Heisenberg-time events.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeEqualOffsetPolynomialGapFinite.lean",
+        "formalization/Bgs/NativeEqualOffsetPolarFourierGapFinite.lean",
+        "formalization/Bgs/NativeEqualOffsetThreeClockPositionGapFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_equal_offset_polar_Fourier_gap.md",
+        "mathematics/fixed-map/native_equal_offset_three_clock_position_gap.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1903",
+      "title": "Actual balanced physical phase-probe connected cumulants and signed local tightness",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_balanced_probe_cumulants.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-434",
+        "BGS-TRACE-1893",
+        "BGS-TRACE-1896"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_sixth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/audits/audit_native_balanced_probe_cumulants.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/replay.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/native_contrast_smallball_void.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/check_contrast_smallball.py",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/NativeContrastSmallballFinite.lean",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/general/independent_smallball_void_audit.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/smallball_replay.txt",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/general/independent_balanced_probe_audit.md",
+        "evidence/research/hilbert_sixth_wave_20261228/originals/fifth-wave/spectral/native_balanced_probe_cumulants.final.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_balanced_probe.py",
+        "computations/verification/check_contrast_smallball.py"
+      ],
+      "boundary": "Actual two-probe signed local contrast, exact balanced connected partition and Eulerian wire bounds, every fixed-order origin-average conditional cumulant evaluated (not unconditional joint cumulants), covariance limit and unconditional negative-Sobolev tightness. Exact UI equivalence for count powers vs contrast moments, disconnected fourth-moment obstruction and nonnative flat-prefix countercontrols. No unweighted native count UI or limiting Laplace functional evaluation. Uniform small-ball bound on actual nonempty-window balanced contrast and one-common-origin union-void readout without count UI; no evaluation of the void limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeBalancedProbeFinite.lean",
+        "formalization/Bgs/NativeContrastSmallballFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_contrast_smallball_void.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1904",
+      "title": "Rank-free all fixed-order raw native cancellation for marked monomial networks",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/fine_gcd_all_order_native_marked_network_cancellation.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1862",
+        "BGS-TRACE-1897",
+        "BGS-TRACE-1898",
+        "BGS-TRACE-1899",
+        "BGS-TRACE-1901"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_sixth_wave_all_order_20261228/MANIFEST.json",
+        "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/root/fine_gcd_replay.txt",
+        "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/root/fine_gcd_lean_replay.txt",
+        "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/coherent/fine_gcd_all_order_independent_audit.md",
+        "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/coherent/check_fine_gcd_independent.py",
+        "evidence/research/hilbert_sixth_wave_all_order_20261228/originals/sixth-wave/coherent/fine_gcd_independent_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_fine_gcd_all_order_native_marked_network.py"
+      ],
+      "boundary": "Unconditional actual raw signed selected affine monomial network O(log^{2s−2}(2N)/N) at every fixed order s with nonzero columns and bounded integer monomial coefficients, arbitrary row rank/dates/offsets and extra affine constraints; no disjoint basis or physical carrier equation required. Fine N/logN gcd clock components, conditional subgroup energy, and exact primitive orbit partition fusion. No zero-column/unmarked sector, arbitrary offset unions, or full BGS result.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/FineGcdAllOrderMarkedNetworkFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
