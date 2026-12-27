@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1695 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1777.**
-Доказано в заявленном объёме: 1622; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
+**1699 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1781.**
+Доказано в заявленном объёме: 1626; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1781](mathematics/fixed-map/elementary-abelian-deck-circuit-inverse.md) | Exact binary relation orbit fibres, anchored linear metric criterion and uniform physical quantum response inverse for elementary abelian deck signs | proved |
+| [BGS-TRACE-1780](mathematics/fixed-map/native-single-moment-metric-inverse.md) | Native single complete first one-step adjoint moment linear metric inverse at literal physical coupling | proved |
+| [BGS-TRACE-1779](mathematics/fixed-map/native-symbolic-prime-finite-budget.md) | Finite symbolic prime Frobenius coefficient uniqueness budget and all-Gauss-place improvement | proved |
+| [BGS-TRACE-1778](mathematics/fixed-map/native-two-moment-cubic-inverse.md) | Native two-moment fixed-physical linear inverse and exact single-moment algebraic projective identification | proved |
 | [BGS-TRACE-1777](mathematics/fixed-map/native-three-moment-linear-inverse.md) | Exact three-moment native parity orbit inverse and linear full-adjoint affine matching | proved |
 | [BGS-TRACE-1776](mathematics/fixed-map/optimal-deleted-winding-large-sieve-obstruction.md) | Optimal finite deleted Fourier comparator and common-native spectral-field power obstruction (both nonnative) | proved |
 | [BGS-TRACE-1775](mathematics/fixed-map/native-unshadowed-odd-winding-operator-obstruction.md) | Actual anchored odd Fourier operator obstruction after rational, arbitrary-word and old-blank coherent deletion | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-1764](mathematics/fixed-map/native-effective-profile-clock-floor.md) | Effective literal native signed-charge phase separation and arbitrary relative-profile finite-clock Cesaro floor | proved |
 | [BGS-TRACE-1763](mathematics/fixed-map/native-arbitrary-mask-twist-gauge.md) | Exact arbitrary narrow-mask residual gauges and missing coherent winding signs in native all-twist singular data | proved |
 | [BGS-TRACE-1762](mathematics/fixed-map/native-unmeasured-marginal-escape-and-surgery-bandwidth.md) | Actual unmeasured marginal escape and macroscopic Weyl bandwidth of commuting pin surgery | proved |
-| [BGS-TRACE-1761](mathematics/fixed-map/native-nearby-analytic-pinned-surgery.md) | Deck-covariant nearby analytic surgery defeats pinned Sine2 and canonical plateau inference from absolute conditional channels | proved |
-| [BGS-TRACE-1760](mathematics/fixed-map/native-compatible-pin-locking-and-frame-obstruction.md) | Actual two-ended compatible pin locking, central-word reduction and complete-channel sample-count obstruction | proved |
-| [BGS-TRACE-1753](mathematics/fixed-map/heisenberg-adaptive-kinetic-block.md) | Adaptive kinetic block enlarges actual strong Heisenberg Haar and growing-genus window | proved |
-| [BGS-TRACE-1752](mathematics/fixed-map/adjacent-genus-individual-recovery.md) | Positive adjacent-genus Haar recurrence and individual growing genus relative recovery | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

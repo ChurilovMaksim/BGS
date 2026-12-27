@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "e91bcb3f17cb0c9cb39ad8fa373dde79d3b0e5398112d19da27a5bddcd28c99b",
+  "registry_sha256": "90e22d4d4baaa6d4d190abb1dbeb3082d70fc36e4db7cf9fdee7fc2c1378053c",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1695,
-    "claim_sources": 1454,
-    "claims_with_prose_locator": 1548,
+    "claims": 1699,
+    "claim_sources": 1458,
+    "claims_with_prose_locator": 1552,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1690,
+    "claims_with_either_locator": 1694,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 1971,
-    "topic_paths_without_direct_registered_claim": 528
+    "maintained_topic_paths": 1976,
+    "topic_paths_without_direct_registered_claim": 529
   },
   "claims": [
     {
@@ -35040,6 +35040,10 @@
           "line": 91955
         },
         {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 92398
+        },
+        {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
           "line": 376
         }
@@ -65579,6 +65583,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 91470
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 92398
         }
       ],
       "primary_source_locators": [],
@@ -67495,6 +67503,168 @@
       ],
       "registered_boundary": "Exact three complete one-step moments recover centered same-support algebraic scores modulo H at any common nonzero algebraic beta=N tau, including vanishing parity blocks, via LW analytic identity and ideal parity invariants degrees 1-3. Uniform linear quantitative score inverse at small fixed physical tau requires all three reference nontrivial parity amplitudes >=kappa and bounded support mass M; explicit 21 C_inv M² e_*<=1/2 absorbs exact probe remainder without assuming H-equivariance or small N tau. dist_2<=2 C_inv |tau|^-3 eps. Calibrated score/finite-response error gives canonical root/add o(N^-5/2)/o(N^-3), W1 transfer o(N^-2). Actual four-point affine selectors and mixed complete operator slot recover full adjoint norm <=C_adj eps from the same three full moments, with C_adj=2+2sqrt2/(kappa|tau|)+16 C_inv/(kappa|tau|³); calibrated full-adjoint root/add o(N^-3/2)/o(N^-2) and W1 transfer o(N^-1). These require actual one-step data, not inferred from Heisenberg conditional estimates. No pinned spectral limit.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1778",
+      "state": "proved",
+      "title": "Native two-moment fixed-physical linear inverse and exact single-moment algebraic projective identification",
+      "source": "mathematics/fixed-map/native-two-moment-cubic-inverse.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 92392
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 92807
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-826",
+        "BGS-TRACE-1609",
+        "BGS-TRACE-1740",
+        "BGS-TRACE-1770",
+        "BGS-TRACE-1777"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/neumann_native_inverse_followup_20261227/README.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-two-moment-cubic-inverse.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-exact-inverse.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-two-single-moment-gibbs.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_two_moment_cubic.py",
+        "computations/verification/verify_neumann_two_moment_cubic_independent.py",
+        "computations/verification/verify_neumann_single_moment_exact.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoMomentCubicFinite.lean"
+      ],
+      "registered_boundary": "Native centered 32-carrier same-support scores, common bare, every N=41^n. Exact first two complete one-step tensors determine algebraic scores modulo half deck at arbitrary nonzero common algebraic beta by LW; the actual native cubic first-entry witness, including N=41 modulo alias gate, selects the compatible parity sign product. Quantitative fixed small physical tau linear score and full-adjoint affine matching from first two complete tensors under native amplitude, mass and explicit precision gates; calibrated full-adjoint root/add/W1 precisions o(N^-3/2), o(N^-2), o(N^-1). A separate exact singleton algebraic companion extracts J1/J2 from first and projected second analytic derivatives of one complete adjoint moment and uses the same cubic witness. Exact singleton is not numerical singleton inversion; no actual Heisenberg-to-pin transfer or pinned limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1779",
+      "state": "proved",
+      "title": "Finite symbolic prime Frobenius coefficient uniqueness budget and all-Gauss-place improvement",
+      "source": "mathematics/fixed-map/native-symbolic-prime-finite-budget.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 92477
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1772"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_native_inverse_followup_20261227/README.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-symbolic-prime-finite-budget-alt.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_symbolic_prime_finite_budget.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SymbolicPrimeFiniteBudgetArithmetic.lean"
+      ],
+      "registered_boundary": "Fixed N,m; exact common symbolic deformation and known labels, discriminant-cleared admissible integral coefficient class with explicit bounded B. Product of good primes >(2B)^(field degree) suffices for one chosen Gauss place per prime; >2B suffices when every Gauss place is reduced and the fixed pin splitting field is unramified as proved via separable-residue Hensel. Exact finite uniqueness, not numerical modular reconstruction or a practical/optimal Heisenberg-band budget. Archimedean error has no modular continuity. No pinned spectral limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1780",
+      "state": "proved",
+      "title": "Native single complete first one-step adjoint moment linear metric inverse at literal physical coupling",
+      "source": "mathematics/fixed-map/native-single-moment-metric-inverse.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 92530
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-826",
+        "BGS-TRACE-1609",
+        "BGS-TRACE-1740",
+        "BGS-TRACE-1770",
+        "BGS-TRACE-1777",
+        "BGS-TRACE-1778"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_native_inverse_followup_20261227/README.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-inverse.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-gibbs.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_singleton_metric.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSingletonMetricArithmetic.lean"
+      ],
+      "registered_boundary": "Actual native centered fixed 32-carrier common bare, literal tau=10^-80, high tower N=41^n>=10^40, bounded centered Hermitian comparison mass <=10, no algebraicity. Single complete normalized-HS adjoint operator error eps<=10^-246. Explicit uniform-N dist(h,Hg)<=2*10^51|tau|^-2 eps from low-probe covariance extraction, triangular complex Laurent inverse and cubic sign gate. Calibration and coefficient Duhamel only: root/add/W1 precision o(N^-5/2), o(N^-3), o(N^-2). No direct full-adjoint individual-atom recovery from one mixture; no stronger two-moment rates, no numerical derivative, no native BGS proof or Heisenberg-to-pin transfer.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1781",
+      "state": "proved",
+      "title": "Exact binary relation orbit fibres, anchored linear metric criterion and uniform physical quantum response inverse for elementary abelian deck signs",
+      "source": "mathematics/fixed-map/elementary-abelian-deck-circuit-inverse.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 92638
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-1740",
+        "BGS-TRACE-1770",
+        "BGS-TRACE-1777"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "evidence": [
+        "evidence/research/neumann_native_inverse_followup_20261227/README.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse-gibbs.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/elementary-abelian-deck-source-attribution.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_elementary_abelian_deck_circuit.py",
+        "computations/verification/verify_neumann_elementary_abelian_deck_circuit_independent.py",
+        "computations/verification/verify_neumann_elementary_abelian_metric.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ElementaryAbelianDeckCircuitFinite.lean"
+      ],
+      "registered_boundary": "Real orthogonal sign blocks H=F2^d, active set C, K character relation kernel and K_{<=D} span of weight<=D relations: ideal moment fibre has 2^(dim K-dim K_{<=D}) deck orbits. Cubic full-support and universal sparse d+1 sharp separating degree already known. Anchored linear ideal inverse requires full relation generation and each inactive permitted character sum of <=D-1 active characters; explicit constants and necessary local quadratic inactive obstruction. If inactive character outside active span, actual analytic one-step moment families all even along that perturbation, so no anchored linear inverse, an explicit stabilizer obstruction. Given actual uniform signed input one-step law and common bare, exact algebraic comparison gives ideal identities via qualitative LW; metric small fixed physical tau gives uniform-N linear inverse under stated amplitude, character and perturbation gates (all wrapped Weyl words controlled). Abstract phase dimension q, fibre n=N^q, natural Heisenberg m~n: calibrated coefficient Duhamel gives sqrt O(N n^(3/2) eps), additive O(N n^2 eps), unfolded W1 O(N n eps). No generic invariant-degree novelty, no direct full-adjoint individual-atom recovery, no rank>d native cover assertion and no Heisenberg-to-pin transfer or pinned limit.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -68859,6 +69029,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-FM-016"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/elementary-abelian-deck-circuit-inverse.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1781"
       ]
     },
     {
@@ -70676,11 +70855,36 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native-single-moment-exact-inverse.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native-single-moment-metric-inverse.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1780"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native-spectral-power-comparator.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native-symbolic-prime-finite-budget.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1779"
+      ]
     },
     {
       "source": "mathematics/fixed-map/native-symbolic-prime-orbit-frobenius.md",
@@ -70705,6 +70909,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1777"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native-two-moment-cubic-inverse.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1778"
       ]
     },
     {

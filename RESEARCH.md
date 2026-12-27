@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Native two-/single-moment inverse and finite symbolic prime budget:** TRACE-1778–1781 sharpen complete one-step native identification and calibrated stability, and quantify exact bounded symbolic coefficient uniqueness. These require actual one-step or exact symbolic input; no pinned scalar limit follows.
+
+
 **Exact native inverse and signed winding deletion:** TRACE-1770–1777 establish calibrated fixed-support one-step identification and metric precision, exact rare prime-orbit projective and symbolic extraction, beta-general circular Gibbs transport, arbitrary-calendar/disjoint-block signed deletion, an actual odd operator obstruction, and nonnative exact Fourier/spectral-field comparators. No pinned scalar limit follows.
 
 

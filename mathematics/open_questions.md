@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Actual pin inputs remain open:** The stronger native one-step exact and metric inverse conditions in TRACE-1778 and TRACE-1780 are not inferred from Heisenberg-time conditional moments. TRACE-1779 gives only an exact fixed-N, fixed-return finite symbolic uniqueness budget, not numerical prime reconstruction or Heisenberg-band feasibility.
+
+
 **Pinned inverse and coherent residual boundary:** The exact calibrated one-step, prime-atom and symbolic marked inputs of TRACE-1770–1772 have not been obtained from current weak-kick Heisenberg moment error; TRACE-1773 transfers but does not evaluate Gibbs residual; TRACE-1774–1776 eliminate controlled coherent libraries while whole odd operator decay is impossible and deleted Fourier/spectral-field information alone cannot imply the scalar pin limit.
 
 

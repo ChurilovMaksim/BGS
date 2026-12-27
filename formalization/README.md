@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[NativeTwoMomentCubicFinite](Bgs/NativeTwoMomentCubicFinite.lean), [SymbolicPrimeFiniteBudgetArithmetic](Bgs/SymbolicPrimeFiniteBudgetArithmetic.lean), [NativeSingletonMetricArithmetic](Bgs/NativeSingletonMetricArithmetic.lean) provide constituent exact finite carrier, divisibility and numerical threshold gates, not full formalizations of the analytic inverse or algebraic norm argument.
+
+
 [ArbitraryCalendarTubeArithmetic](Bgs/ArbitraryCalendarTubeArithmetic.lean), [ArbitraryWordOptimalWindingFinite](Bgs/ArbitraryWordOptimalWindingFinite.lean), [NativeFixedPhysicalCouplingInverseFinite](Bgs/NativeFixedPhysicalCouplingInverseFinite.lean), [NativeSeparatedOneStepLinearFinite](Bgs/NativeSeparatedOneStepLinearFinite.lean), [PrimeOrbitGibbsTransportFinite](Bgs/PrimeOrbitGibbsTransportFinite.lean), [SpectralPowerComparatorFinite](Bgs/SpectralPowerComparatorFinite.lean), [ThreeMomentLinearInverseArithmetic](Bgs/ThreeMomentLinearInverseArithmetic.lean), [UnshadowedOddWindingFinite](Bgs/UnshadowedOddWindingFinite.lean) provide constituent finite Newton/physical-time arithmetic, prime orbit/Walsh count, transport sweep, narrow-word arrangement/seam, parity Fourier and spectral power exponent identities. They are partial finite kernels, not full formalizations of native inverse, analytic compression, Galois theory, or BGS.
 
 
