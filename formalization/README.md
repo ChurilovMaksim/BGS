@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+28 December sixteenth wave: complete displacement joint phase and adaptive signed response, static bare comb witness, native weighted Dyson, mixed-sign collective logarithmic gap, asynchronous signed incidence atom monitor gap. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December fifteenth wave: native equal-clock approximate piecewise affine pair deletion and half-density coverage, arithmetic radical retained W6 signed nonvanishing, sign-distinct fuzzy calendars, coarse short-window obstruction, overlapping subset collective atom gap. Native full signed target remains open; see exact scope in claims registry.
 
 
