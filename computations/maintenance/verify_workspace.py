@@ -76,6 +76,8 @@ HILBERT_STANDALONE_CHECKS = frozenset({
     'replay_clean_high_power',
     'replay_counting_staircase',
     'replay_primitive_log_clark',
+    'check_resonant_transport',
+    'verify_multirank_pin',
 })
 
 

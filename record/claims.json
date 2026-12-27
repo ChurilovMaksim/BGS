@@ -53460,6 +53460,260 @@
       "proof_dependencies": [
         "mathematics/fixed-map/information_rigidity_count_profile.md"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1881",
+      "title": "Actual common-calendar Plancherel, almost-full active signed carries and primitive tails",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/common_calendar_plancherel_and_length_weighted_tails.md",
+      "dependencies": [
+        "BGS-TRACE-1774",
+        "BGS-TRACE-1863",
+        "BGS-TRACE-1870",
+        "BGS-TRACE-1871",
+        "BGS-TRACE-1872",
+        "BGS-TRACE-1876",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1312"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_second_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/coherent/audit_common_calendar_plancherel.md",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/carry/lean_stdout.txt",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/carry/replay_stdout.json",
+        "evidence/research/hilbert_second_wave_20261228/final-reviewed/1881-audit_common_calendar_plancherel.md",
+        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/check_common_calendar_plancherel.py"
+      ],
+      "boundary": "Common exact projected return per compatible calendar yields unnormalized Plancherel Lp control and full-alphabet e=.97 through 3.75N; global primitive distinct-ground L2 transfer; total-long-tenure signed Boolean patterns with stated cutoff, and folded same-orbit rate in stated scope. No generic dense no-blank cancellation or full scalar limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/CommonCalendarPlancherelFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1882",
+      "title": "Native equal-sum relative weak mixing and uniform independently-clocked diffuse aperture loss",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_relative_weak_mixing_equal_sum_joinings.md",
+      "dependencies": [
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1812",
+        "BGS-TRACE-1817",
+        "BGS-TRACE-1819",
+        "BGS-TRACE-1878"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_second_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_second_wave_20261228/originals/audits/audit_relative_weak_mixing_equal_sum_joinings.md",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/holonomy/verified_receipt.txt",
+        "evidence/research/hilbert_second_wave_20261228/final-reviewed/1882-audit_diffuse_linear_aperture_and_independent_clock_loss.md",
+        "evidence/research/hilbert_second_wave_20261228/final-reviewed/1882-audit_relative_weak_mixing_equal_sum_joinings.md",
+        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_relative_joining.py"
+      ],
+      "boundary": "Canonical conditional-independent equal-sum joining and higher relative products totally ergodic by product measure class and Hopf; invariant absolutely continuous joinings unique within this class, arbitrary singular joinings not ruled out. Uniform projected linear small balls and actual selected TRACE1817 packet response for noncommon logarithmic clocks, not any near-vector or all tensor gap.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-PP-1990"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRelativeJoiningFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_diffuse_linear_aperture_and_independent_clock_loss.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1883",
+      "title": "Physical W6 saturation front and sharp extremal information barrier",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/w6_saturation_extremal_information_barrier.md",
+      "dependencies": [
+        "BGS-TRACE-632",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1223",
+        "BGS-TRACE-1237",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1879"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_second_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/holonomy/audit_w6_saturation_extremal_information_barrier.md",
+        "evidence/research/hilbert_second_wave_20261228/originals/holonomy/audit_w6_large_fields_and_saturation.md",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/coherent/lean_receipt.txt",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/coherent/numerical_receipt.txt",
+        "evidence/research/hilbert_second_wave_20261228/originals/coherent/saturation_front_receipt.txt",
+        "evidence/research/hilbert_second_wave_20261228/final-reviewed/1883-audit_w6_saturation_extremal_information_barrier.md",
+        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_cluster_extremal.py",
+        "computations/verification/verify_actual_w6_saturation_front.py"
+      ],
+      "boundary": "Sharp N²/log²N Planck log and N/log N canonical upper scales under the protected pressure-prefix, constructively saturated by nonnative rephasing preserving stated matched/numerical W6 data. Native real large-field and saturated orbit product asymptotics precisely scoped, not spectral count asymptotics or phase-accurate product. No preservation of physical distinct-orbit phases by comparison.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/W6ClusterExtremalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/actual_w6_large_counting_fields.md",
+        "mathematics/fixed-map/actual_w6_saturation_front.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1884",
+      "title": "Literal rank-budget obstruction and necessary divergent bare transport for Sine limit",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_rank_budget_transport.md",
+      "dependencies": [
+        "BGS-TRACE-834",
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1550",
+        "BGS-TRACE-1600",
+        "BGS-TRACE-1864",
+        "BGS-TRACE-1867",
+        "BGS-TRACE-1877",
+        "BGS-TRACE-1880"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_second_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/general/independent_rank_audit.md",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/spectral/replay.txt",
+        "evidence/research/hilbert_second_wave_20261228/originals/general/independent_N41_audit.md",
+        "evidence/research/hilbert_second_wave_20261228/originals/general/independent_N41_replay.txt",
+        "evidence/research/hilbert_second_wave_20261228/originals/general/independent_single_exterior_audit.md",
+        "evidence/research/hilbert_second_wave_20261228/final-reviewed/1884-independent_rank_audit.md",
+        "evidence/research/hilbert_second_wave_20261228/final-reviewed/1884-ResonantBareCountFinite.lean",
+        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/native_rank_budget.py",
+        "computations/verification/check_resonant_transport.py",
+        "computations/verification/literal_N41_clark.py"
+      ],
+      "boundary": "Literal N=41^33 finite rank 0..3 void/count discrepancy lower bounds using exact common-seam transport; any fixed rank weak Sine limit forces diverging truncated bare matching cost in iterated limit. Exact physical N=41 calibration, full odd noncyclic pin transfer, one-exterior-field UI equivalence conditional on annealed weak Sine, negative filtered-vs-count UI example. No simultaneous rate or asymptotic failure claimed.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-SOSH-2000",
+        "EXT-LYONS-2014-DPP-NA",
+        "EXT-MCSWIGGEN-2021-UNITARY-HCIZ"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRankBudgetFinite.lean",
+        "formalization/Bgs/ResonantBareCountFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/single_exterior_field.md",
+        "mathematics/fixed-map/noncyclic_all_odd.md",
+        "mathematics/fixed-map/literal_N41_clark.md",
+        "mathematics/fixed-map/filtered_vs_count_ui.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1885",
+      "title": "Universal overcrowded bandlimited determinantal Jacobi law and expanding Palm void halo",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/jacobi_overcrowding_halo.md",
+      "dependencies": [
+        "BGS-TRACE-1880"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_second_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/spectral/independent_jacobi_audit.md",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/general/replay.txt",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/general/lean-replay.txt",
+        "evidence/research/hilbert_second_wave_20261228/originals/general/profile-lean.txt",
+        "evidence/research/hilbert_second_wave_20261228/originals/general/profile-replay.txt",
+        "evidence/research/hilbert_second_wave_20261228/final-reviewed/1885-independent_jacobi_audit.md",
+        "evidence/research/hilbert_second_wave_20261228/final-reviewed/1885-verify_orbital_moments.py",
+        "evidence/research/hilbert_second_wave_20261228/final-reviewed/1885-orbital-replay.txt",
+        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_overcrowding_halo.py",
+        "computations/verification/verify_sine_count_profile.py",
+        "computations/verification/verify_orbital_moments.py"
+      ],
+      "boundary": "Conditional exactly k points in any fixed bounded interval of any nonzero stationary compact-band DPP approach flat Jacobi in total variation as k→∞; Sine sharp relative overcrowding asymptotic including shrinking windows under stated bounds and conditional empty expanding halo. Uniform count-profile rate for rough compact symbols and nonbandlimited negative control, finite-dimensional Haar moment/Gram proof. No native convergence or simultaneous native N,k limit.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-SOSH-2000",
+        "EXT-MCSWIGGEN-2021-UNITARY-HCIZ",
+        "EXT-COLLINS-SNIADY-2004-UNITARY-WG"
+      ],
+      "formalization": [
+        "formalization/Bgs/OvercrowdingHaloFinite.lean",
+        "formalization/Bgs/CountProfileFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/bandlimited_dpp_count_profile.md",
+        "mathematics/fixed-map/nonbandlimited_halo_counterexample.md",
+        "mathematics/fixed-map/robust_hamming_horizon.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1886",
+      "title": "Quantitative pin de-annealing for growing weighted projection-phase dimension",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/quantitative_multirank_pin.md",
+      "dependencies": [
+        "BGS-TRACE-1877"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_second_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_second_wave_20261228/originals/audits/audit_quantitative_multirank_pin.md",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/general/independent_rank_audit.md",
+        "evidence/research/hilbert_second_wave_20261228/originals/second-wave/root/replay.txt",
+        "evidence/research/hilbert_second_wave_20261228/final-reviewed/1886-audit_quantitative_multirank_pin_final.md",
+        "evidence/research/hilbert_second_wave_20261228/final-reviewed/1886-independent_rank_audit.md",
+        "evidence/research/hilbert_second_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_multirank_pin.py"
+      ],
+      "boundary": "Any fixed or growing product of projection phases, common zero pin with arbitrary conditional apertures: exact rank-weighted transport and Haar simplex budget bound M^{r+2} ≤ 4 K^r r! product ranks times spatial annealed squared-test error. Full tent alternative, conditional growing-r regime; metric sharp-power and low-rank degenerate countermodel. No actual native annealed error or pair UI estimate.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-SOSH-2000"
+      ],
+      "formalization": [
+        "formalization/Bgs/MultirankPinFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

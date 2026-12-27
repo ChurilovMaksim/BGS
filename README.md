@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1795 registered claims; latest TRACE: BGS-TRACE-1880.**
-Proved at stated scope: 1724; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**1801 registered claims; latest TRACE: BGS-TRACE-1886.**
+Proved at stated scope: 1730; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1886](mathematics/fixed-map/quantitative_multirank_pin.md) | Quantitative pin de-annealing for growing weighted projection-phase dimension | proved |
+| [BGS-TRACE-1885](mathematics/fixed-map/jacobi_overcrowding_halo.md) | Universal overcrowded bandlimited determinantal Jacobi law and expanding Palm void halo | proved |
+| [BGS-TRACE-1884](mathematics/fixed-map/native_rank_budget_transport.md) | Literal rank-budget obstruction and necessary divergent bare transport for Sine limit | proved |
+| [BGS-TRACE-1883](mathematics/fixed-map/w6_saturation_extremal_information_barrier.md) | Physical W6 saturation front and sharp extremal information barrier | proved |
+| [BGS-TRACE-1882](mathematics/fixed-map/native_relative_weak_mixing_equal_sum_joinings.md) | Native equal-sum relative weak mixing and uniform independently-clocked diffuse aperture loss | proved |
+| [BGS-TRACE-1881](mathematics/fixed-map/common_calendar_plancherel_and_length_weighted_tails.md) | Actual common-calendar Plancherel, almost-full active signed carries and primitive tails | proved |
 | [BGS-TRACE-1880](mathematics/fixed-map/information_rigidity.md) | Random-origin information rigidity and sharp finite-spectrum coding horizon | proved |
 | [BGS-TRACE-1879](mathematics/fixed-map/actual_w6_factorial_lattice.md) | Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover | proved |
 | [BGS-TRACE-1878](mathematics/fixed-map/native_product_continuous_centralizer_and_mixed_graph_exclusion.md) | Native continuous product factors, nonlinear graph exclusion and entropy smoothing | proved |
@@ -138,12 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1870](mathematics/fixed-map/native_topological_entropy_clustered_winding_cancellation.md) | Sharp topological entropy of centered carry intervals and signed physical cancellation | proved |
 | [BGS-TRACE-1869](mathematics/fixed-map/native_regularized_clark_mean_transfer.md) | Dimension-free regularized Clark mean and exact physical Krylov transfer | proved |
 | [BGS-TRACE-1868](mathematics/fixed-map/literal-primitive-log-and-clark-transfer.md) | Literal primitive-ground one-copy Planck logarithm and matched L²/L⁴ sectors | proved |
-| [BGS-TRACE-1867](mathematics/fixed-map/literal-counting-staircase-transport.md) | Counting-staircase equivalence for native bare-hierarchy growing matching and Planck log | proved |
-| [BGS-TRACE-1866](mathematics/fixed-map/native_bandlimited_winding_highpass.md) | Bandlimited winding highpass across a positive density clock | verification-pending |
-| [BGS-TRACE-1865](mathematics/fixed-map/winding_variance_critical_harmonic_interpolation.md) | Exact centered spectral winding variance and sharp critical harmonic interpolation | proved |
-| [BGS-TRACE-1864](mathematics/fixed-map/matched_wasserstein_critical_prefix_transport.md) | Sharp critical harmonic matched transport and finite native n=33 cap | proved |
-| [BGS-TRACE-1863](mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md) | Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks | proved |
-| [BGS-TRACE-1862](mathematics/fixed-map/native_critical_sparse_carry_signed_entropy.md) | Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

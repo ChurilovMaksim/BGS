@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+28 December second wave: actual rooted near-full calendar cancellation, native diffuse joining rigidity, sharp W6 information barrier, literal rank-budget transport and necessary bare divergence, conditional Jacobi and Palm halo, growing projection-phase extraction. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December relay: source recovery and new scoped folded-rank, Clark pin, native product factors, W6 lattice and information-rigidity results. Full signed native BGS remains open; see the registry and evidence for exact pending/verified boundaries.
 
 

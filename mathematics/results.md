@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December second wave: actual rooted near-full calendar cancellation, native diffuse joining rigidity, sharp W6 information barrier, literal rank-budget transport and necessary bare divergence, conditional Jacobi and Palm halo, growing projection-phase extraction. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December relay: source recovery and new scoped folded-rank, Clark pin, native product factors, W6 lattice and information-rigidity results. Full signed native BGS remains open; see the registry and evidence for exact pending/verified boundaries.
 
 
@@ -1143,7 +1146,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1795 registered claims: 1724 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1801 registered claims: 1730 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1310,7 +1313,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1685 claims)
+### TRACE family (1691 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2999,5 +3002,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1878` | **PROVED** | Native continuous product factors, nonlinear graph exclusion and entropy smoothing |
 | `BGS-TRACE-1879` | **PROVED** | Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover |
 | `BGS-TRACE-1880` | **PROVED** | Random-origin information rigidity and sharp finite-spectrum coding horizon |
+| `BGS-TRACE-1881` | **PROVED** | Actual common-calendar Plancherel, almost-full active signed carries and primitive tails |
+| `BGS-TRACE-1882` | **PROVED** | Native equal-sum relative weak mixing and uniform independently-clocked diffuse aperture loss |
+| `BGS-TRACE-1883` | **PROVED** | Physical W6 saturation front and sharp extremal information barrier |
+| `BGS-TRACE-1884` | **PROVED** | Literal rank-budget obstruction and necessary divergent bare transport for Sine limit |
+| `BGS-TRACE-1885` | **PROVED** | Universal overcrowded bandlimited determinantal Jacobi law and expanding Palm void halo |
+| `BGS-TRACE-1886` | **PROVED** | Quantitative pin de-annealing for growing weighted projection-phase dimension |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
