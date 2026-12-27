@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "f5a89f5ad94e9d812d45345b3c5760fc19fdf9b5",
+  "source_blob_sha": "8801ca0376e50221fa297ed940e8a3f1d524911b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -63242,6 +63242,365 @@
       "receipt_counts": {
         "evidence": 3,
         "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1800",
+      "title": "Actual fixed-physical large-strength layer-cake Fourier escape and direct complete conditioned Haar gap transfer",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal tau=10^-80, beta=N tau→∞, fixed balanced degree r with 1024r tau<10^-3. Flattened adaptive anisotropic Fourier weight; true collective Taylor cutoff with ordinary and weighted error ≤2^-J, no positivity assumed on matrix amplitudes. Layer-cake unconditional weighted near-contraction and strict exterior mass loss, exact S/G/U triangularization with exterior rate q=e^-R/(4N), broad radius R=1024r tau N. Actual finite monitored broad-band norm loss 1/2 at t transfers directly via triangular resolvent to true weighted powers C_{r,tau} t rho^m, rate ~1/t; exact equivariant compatible trace with N^{2r} prefactor, full-cover individual deck 2→2 with N² prefactor conditional on all moving translated masks d→Td. Existing TRACE1317 true one-copy zero-centered monitor supplies polylog gain; no higher-copy broad or translated gap established, no zero-twist or Sine2 conclusion. Distinct from previous nuclear prefactors and finite-innovation geometry, not weak beta perturbation.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-neumann.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-large-beta-layer-cake-escape-deck.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_large_beta_layer_cake.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLargeBetaEscapeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1801",
+      "title": "Literal all-offset coherent broad total-label monitored strict logarithmic leakage at every nonzero algebraic strength",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual literal 32-mode mixed generator on N=41^n, any fixed balanced tensor degree r>=1 and broad adapted radius R=1024r tau N (tau=10^-80) or any fixed positive R/N with 9<=R and 8 sqrt(2) R<N; integer H>log_lambda(2R^2), 2H+1<T_N=5*41^(n-1). Full coherent extended moving-mask compression on every starting offset and complement of exact degree-r collective Haar invariants has strictly positive norm loss in 2H+1=O(log N) steps at every real nonzero algebraic s, including actual s=N tau. Finite small-s rank witness from isolated native signed carrier space-time characteristic at two consecutive dates, bare no-wrap exits, and collective Weyl Lie generation; algebraic exponential-polynomial Gram/Lindemann-Weierstrass transfers exact injectivity, not perturbative norm size, to algebraic pin. No dimension-uniform leakage size or effective useful metric bound, no inverse-power/half-gap or quantitative layer-cake readout, no coherent Heisenberg trace or BGS resolution. Explicit novelty credit TRACE1317 earlier quantitative one-copy, TRACE1259/1286 logarithmic quasimodes, TRACE659/1281 dephased gaps; not dephased Markov powers.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-alt.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-deck.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-monitor-exact-logarithmic-leakage-neumann.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_broad_monitor_exact_logarithmic_leakage.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BroadMonitorExactLeakageFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1802",
+      "title": "Harmonic Schur convolution gives actual all-permutation relative Heisenberg entries and individual genus recovery below degree exponent 1/6",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual weak triangular compatible deck law N=41^n, exact harmonic cumulative gauge corridor, X/log N→∞, all balanced matched distinct-index monomials at m≥aN. Central Casimir disjoint harmonic irreps, exact auxiliary Schur convolution with multiplicity dimλ/m factor, static Haar auxiliary degree r+d, compatible padded matching support ≤2d and Catalan ratio cost only O(d), uniform native relative error 2C Σ_d(N^49 e^-cXd)^d after full Wg leading normalization, all π including |π|=r−1. Individual genus condition (G+1)logN=o(X) independent of |π| and r; r=N^γ γ<1/6 with X=log²N, separate polynomial genus with δ<u under raw gauge inequalities. Simultaneous r=G power still γ<1/8. No repeated/signed cancellations, literal pin, fixed physical τ, all-entry strong trace norm, or BGS eigenphase conclusion.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-neumann.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-arithmetic.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-all-permutation-genus-deck.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_harmonic_schur_all_permutation.py",
+        "computations/verification/verify_neumann_native_harmonic_schur_repeated_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HarmonicSchurGenusFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1803",
+      "title": "Repeated-index Schur transfer, absolute signed diagram control, positive mixed coordinate factorial moments and joint logarithmic tails",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Same actual weak compatible law and raw harmonic gauge, X/log N→∞. All repeated index balanced monomials: deterministic minimal-mismatch original completion with per-base ≤(r+d)^{4d} augmented preimages, exact zero harmonic terms d<multiset defect D, unmatched Haar zero and absolute e^-cXD. Relative error normalized by positive matched absolute Haar diagram mass (or explicitly synthetic minimal-defect comparison for unmatched), signed finite combinations only absolute genus mass denominator, not canceled expectation. Positive repeated modulus mixed moments total k≤r: E∏(N|V_ab|²)^m_ab=∏m_ab! [1+O(k²/N+N^49 e^-cX)], shared rows/columns allowed, all locations; fixed distinct coordinate cells joint independent Exp in squared moduli; growing-cell joint log tails log P(Z_j≥t_j all)=−(1+o(1))Σt_j when Σ t_j≤(1−η)r and Σ1/t_j+lε_N→0, positive multivariate tilt. No relative tail probability ratio, phase law, native fixed τ or BGS eigenphase law.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-arithmetic.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-schur-repeated-diagram-deck.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_harmonic_schur_repeated.py",
+        "computations/verification/verify_neumann_native_harmonic_schur_repeated_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HarmonicSchurRepeatedFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1804",
+      "title": "Sharp actual even-winding commutator-anchor gap and two-primitive coercivity on every exact native Floquet eigenspace",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal tau=10^-80, N=41^n, actual one-copy Q and W_l. (B−I)Z²=2Z²: positive h-chord Fejér localization to four L-fixed half-torsion masks, disjoint full cut images, first-exit weighted recovery of fixed phased anchor defects, both modulus scalars and nonzero primitive trace exclude nonzero torsion. Sharp phase-uniform joint gap c/log N for even commutator anchors; reversible P_i^TP_i and P_iP_i^T overlap graph gaps c/log²N on all meanzero actual diagonal functions. Exact stationary companion graph→Casimir (bounded rates and total offdiag cN from native prior IPR), exact root coefficient norm 4r², two primitive loops alone coerce complete degree-r exact zero-charge complement at c_r/log N, no tight frame or bad-column estimates. Pure nonzero-charge companion shifted root norm and unequal-charge graph cut establish same two-gate gap on every nonzero exact charge. No arbitrary near-charge interval, broad monitored gap, fixed Heisenberg Haar, or pinned BGS.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-even-winding-commutator-anchor-deck.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-even-winding-commutator-anchor-neumann.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-two-primitive-stationary-collective-gap-deck.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-two-primitive-stationary-pure-charge-neumann.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-pure-charge-two-primitive-gap-deck.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_even_stationary_charge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeEvenWindingGapFinite.lean",
+        "formalization/Bgs/NativePrimitiveCollectiveChargeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1805",
+      "title": "Quantitative joint native compatible matrix-entry rectangle law and fixed-cell projective complex Gaussian convergence",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual weak triangular compatible law on N=41^n, exact harmonic gauge corridor, r→∞, X/logN→∞, m≥aN. Distinct listed l cells can share arbitrary rows/columns. K=min(r,floor(c_a X/(4 log C_*))), D=floor(K/l), tau_N=C_a N^49 exp(-c_a X) C_*^K. Actual-to-Haar factorial moments transferred by positive product polynomial coefficient bounds, exact Haar block density and relative Gaussian conditioning. Absolute rectangle error O(l^(3/2)/sqrt(K)+l^3/N+tau_N), l^3/K→0; relative rectangle ratio when sum positive endpoint gap divided by each Exp interval probability→0 and (l²+sum lower endpoints)²/N→0. All open/closed endpoint conventions. Upper/lower rare mixed orthants and polynomial l exponent<1/24 possible. Fixed-cell complex companion is common auxiliary independent scalar twirl and actual projective relative phases/moduli only; full cell matching at Haar identity, balanced moments preserved. No raw global phase, finite-law TV to continuous, all-N²-cell limit, literal fixed tau, unaveraged pin, or eigenangle BGS result.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-joint-matrix-entry-cdf-arithmetic.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-joint-matrix-entry-cdf-neumann.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-harmonic-projective-complex-entry-clt-arithmetic.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-joint-cdf-unbalanced-dense.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_harmonic_joint_matrix_entry_cdf.py",
+        "computations/verification/verify_neumann_native_harmonic_joint_matrix_entry_cdf_independent.py",
+        "computations/verification/verify_neumann_native_harmonic_projective_complex_entry.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HarmonicJointEntryCDFFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1806",
+      "title": "Actual broad monitored tensor survivor marginal flatness and conditional reduction of all moving two-copy gaps to zero center",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Literal fixed physical tau=10^-80, N=41^n, degree two (Part A analogous fixed r with fixed strict cutoff buffer), actual real T-track centers, physical total-label hard moving masks. Unconditional rectangular sqrt reduced-density HS Lipschitz and one-copy phase-uniform joint gap/weighted first-exit control give each one-leg unnormalized trace marginal middle-time mean squared deficiency <=C log²N (D/m+m^-2+eta), eta=polylog-arbitrarily-small + inverse power, D actual projection loss. For each fixed normalized deficiency threshold and fixed survival floor, only O(log²N) anomalous dates; adaptive low-rank leg marginals negligible on average. Arbitrary orthogonal subprojections allowed in Part A. Conditional Part B: if actual zero-centered degree-2 complementary hard half-gap at polylog t0 is established, finite-winding Fejer and exact entangled total Husimi convolution give phase-uniform collective joint gap c/(t0+log N). Both |F| and |F*| near Haar Sym/Alt algebra tested by block-normalized trace identity and actual nonzero basis anchor means, padded gate yields all real true-track whole-mask complement C exp(-cm/(t0+logN)^2), exact Haar scalar-algebra lane and nonzero offset extinction. Together with 1800 this reduces actual full-cover compatible all-deck Haar-2 to zero-centered only. No zero-centered high-sector quantitative gap or nonpair closure proved, no individual pinned trace, local law or BGS universality. Independent exact quantum convolution finite checks separate from analytic proof; no full Lean formalization.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-arithmetic.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-and-moving-gap-reduction-alt.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-broad-survivor-marginals-moving-neumann.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_broad_survivor_moving_reduction.py",
+        "computations/verification/verify_neumann_native_broad_survivor_marginals_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BroadSurvivorMovingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1807",
+      "title": "Centered actual fixed-winding eigenbasis spreading, sharp inverse participation and coherent distinct-pair exchange suppression",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Actual fixed physical holonomy W_l for each fixed integer l, true principal mean m_l. Center operator V=W_l−m_l I before positive row/column spectral measure. Fixed finite-clock QE arbitrary high logarithmic threshold exception sets O_p(N/(log N)^p) and centered mixing/positive Fejér, all entries of V in good rows/columns ≤sqrt(eta) for every fixed eta. Exact normalized IPR→|m_l|⁴, nonzero l strictly <1. Exact Parseval frame of pairwise row products gives coherent exchange kernel on distinct good output pairs norm ≤sqrt(2eta), no dimension factor. No growing winding or shrinking tolerance rate, no near-charge closure or product-of-probabilities claim.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-eigenbasis-spreading-deck.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-holonomy-centered-spreading-neumann.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_even_stationary_charge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePrimitiveCollectiveChargeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1808",
+      "title": "Scalar-safe full-cover unequal-slot harmonic compatible channels and chosen matrix gauge raw complex Gaussian trace and fixed-entry laws",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Explicit chosen matrix representative B_m(x)W_Jh with fixed ordinary integer Weyls, exact bare M_N and fixed h representative; full integral Fourier transfer directly ordinary U(N) mixed rho_{p,q}, all scalar phases inside, no projective reduction. Weak triangular harmonic cumulative-gauge corridor r≤o(N^1/6), p+q≤2r, p≠q. Rectangular harmonic gap ≥lambda_*(p+q)/4 and charge-preserving polar recursion, actual operator expectation norm≤C exp[-cβ²|p−q|(m−1)] including all compatible h,m. If X/logN→∞ and r→∞, fixed normalized complex entries jointly iid circular Gaussian and ordinary trace circular Gaussian for m≥aN in precisely this chosen gauge, no auxiliary twirl. Deterministic scalar representative changes harmless; arbitrary point-dependent scalar physical convention explicitly excluded. No literal fixed tau, pinned unaveraged BGS or full phase-canonical law.",
+      "evidence": [
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/README.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-unbalanced-harmonic-chosen-gauge-neumann.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-unbalanced-harmonic-chosen-gauge-complex-law-arithmetic.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-native-joint-cdf-unbalanced-dense.md",
+        "evidence/research/neumann_fixed_physical_schur_followup_20261227/audit-unbalanced-harmonic-chosen-gauge-exterior.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_unbalanced_harmonic_chosen_gauge.py",
+        "computations/verification/verify_neumann_native_unbalanced_harmonic_exact_affine_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/UnbalancedHarmonicFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [

@@ -690,3 +690,13 @@ import Bgs.SecondClockProtectedParityFinite
 import Bgs.LegacyDifferenceCover
 
 import Bgs.LegacyAuditRareClockArithmetic
+
+import Bgs.BroadMonitorExactLeakageFinite
+import Bgs.BroadSurvivorMovingFinite
+import Bgs.HarmonicJointEntryCDFFinite
+import Bgs.HarmonicSchurGenusFinite
+import Bgs.HarmonicSchurRepeatedFinite
+import Bgs.NativeEvenWindingGapFinite
+import Bgs.NativeLargeBetaEscapeFinite
+import Bgs.NativePrimitiveCollectiveChargeFinite
+import Bgs.UnbalancedHarmonicFinite

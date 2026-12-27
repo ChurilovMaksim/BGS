@@ -1,0 +1,70 @@
+{
+  "freeze_approved": false,
+  "note": "Exact analytic PASS even, stationary and pure source each by root and deck; finite exact rational and kernel-only Lean controls. Existing Caputo–Liggett–Richthammer direct use (arXiv:0906.1238v4 Thm1.1 p4 independently re-opened, DOI10.1090/S0894-0347-10-00659-4); metadata add direct use/closure, no new leaf. Root chooses integration head separately from current main-target freeze.",
+  "claims": [
+    {
+      "id": "1804",
+      "proof": "native-even-winding-commutator-anchor-gap.md",
+      "title": "Sharp actual even-winding commutator-anchor gap and two-primitive coercivity on every exact native Floquet eigenspace",
+      "dependencies": [
+        "522",
+        "1005",
+        "1290",
+        "1293",
+        "1296",
+        "1298",
+        "1317",
+        "1551",
+        "1613",
+        "1700",
+        "1703"
+      ],
+      "boundary": "Literal tau=10^-80, N=41^n, actual one-copy Q and W_l. (B−I)Z²=2Z²: positive h-chord Fejér localization to four L-fixed half-torsion masks, disjoint full cut images, first-exit weighted recovery of fixed phased anchor defects, both modulus scalars and nonzero primitive trace exclude nonzero torsion. Sharp phase-uniform joint gap c/log N for even commutator anchors; reversible P_i^TP_i and P_iP_i^T overlap graph gaps c/log²N on all meanzero actual diagonal functions. Exact stationary companion graph→Casimir (bounded rates and total offdiag cN from native prior IPR), exact root coefficient norm 4r², two primitive loops alone coerce complete degree-r exact zero-charge complement at c_r/log N, no tight frame or bad-column estimates. Pure nonzero-charge companion shifted root norm and unequal-charge graph cut establish same two-gate gap on every nonzero exact charge. No arbitrary near-charge interval, broad monitored gap, fixed Heisenberg Haar, or pinned BGS.",
+      "evidence": [
+        "audit-native-even-winding-commutator-anchor-deck.md",
+        "audit-native-even-winding-commutator-anchor-neumann.md",
+        "audit-native-two-primitive-stationary-collective-gap-deck.md",
+        "audit-native-two-primitive-stationary-pure-charge-neumann.md",
+        "audit-native-pure-charge-two-primitive-gap-deck.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-even-stationary-charge-replay.py",
+          "dest": "verify_neumann_even_stationary_charge.py"
+        }
+      ],
+      "lean": [
+        "NativeEvenWindingGapFinite",
+        "NativePrimitiveCollectiveChargeFinite"
+      ],
+      "companions": [
+        {
+          "file": "native-two-primitive-stationary-collective-gap.md",
+          "dest": "native-two-primitive-stationary-collective-gap.md",
+          "scope": "True all fixed degree exact zero-charge complement, two primitive loops only; collective root energy + overlap graph + weighted interchange/Casimir, includes repeated and swap sectors; no near-cluster claim."
+        },
+        {
+          "file": "native-pure-charge-two-primitive-gap.md",
+          "dest": "native-pure-charge-two-primitive-gap.md",
+          "scope": "True pure nonzero-charge exact eigenspace lower bound c_r/log N via centered root estimate and unequal-coordinate-charge graph cut; no sum over nearby charges."
+        }
+      ],
+      "external_dependencies": [
+        "EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010"
+      ]
+    }
+  ],
+  "sha256": {
+    "NativeEvenWindingGapFinite.lean": "3095d28353d31cb98cfae5a6522be56a1d07a48664194547cb8154ce852c165e",
+    "NativePrimitiveCollectiveChargeFinite.lean": "4f479a7231dc287b285a317cfa4e481b543e0a43605c439b48cd6eaee5186ad3",
+    "audit-native-even-winding-commutator-anchor-deck.md": "5f5504b18de18793f8dc64971bf8f78102da6ce927937f21de3a7a6025fcb278",
+    "audit-native-even-winding-commutator-anchor-neumann.md": "2f33493e7edcbcfd371be9e29e3b048e4966f1f6141129b5e20aefb93e8fc80a",
+    "audit-native-pure-charge-two-primitive-gap-deck.md": "f30f1d04529b704ccc7a2fce6dd79b4f80782b018f6aff5a09feff71b124096e",
+    "audit-native-two-primitive-stationary-collective-gap-deck.md": "b19de5b8ccc054cd2e4b338f6279c2dab89014806101743ad7dc57df88016031",
+    "audit-native-two-primitive-stationary-pure-charge-neumann.md": "54043e319d4e76405c9477ef3cb3c333c11349513f389136efe264e1e999ac32",
+    "native-even-stationary-charge-replay.py": "a4320cb4b7aa2a5c4bf7304a849bb97feffe40ea880e59f6741fa556e5634314",
+    "native-even-winding-commutator-anchor-gap.md": "e1e17f802e438a5ad5a1df7d374962534578c9dec6cb23d19604dafb4e8dd321",
+    "native-pure-charge-two-primitive-gap.md": "f159d59109672ce7475c5d74b557a2a1ded65ce747c3f642eaef2a3ece20d617",
+    "native-two-primitive-stationary-collective-gap.md": "7c4b493c23779b5435a97ff3413aa9b0ed61cec6736fdbb98f8054f5d4e7bd91"
+  }
+}
