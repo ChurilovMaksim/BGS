@@ -6,7 +6,7 @@ Status: exact project proof with independent internal v2 audit. Scope is simplic
 
 ## 1. Analytic translated model and fixed residue species
 
-Use the real-Jacobi gauge and normalized matrix T=(200A_real-180I)/eta from the independently reviewed bounded input retained at ../archive/history/2026/spectral_extension_20261006/cluster_source.md. Put Q=q^7, pi=Q-1, and v_pi(pi)=1. Then v_pi(5)=4*5^(e-1). Write
+Use the real-Jacobi gauge and normalized matrix T=(200A_real-180I)/eta from the independently reviewed bounded input retained at ../../archive/history/2026/spectral_extension_20261006/cluster_source.md. Put Q=q^7, pi=Q-1, and v_pi(pi)=1. Then v_pi(5)=4*5^(e-1). Write
 
     d_s=5^(s+1)-1  (s>=0).
 
@@ -139,13 +139,13 @@ The base of this Lipschitz induction is the integral local eigenvalue function w
 
 Thus the off-diagonal interval-weight invariant and the diagonal separation property are proved together. In particular the improvement in H_(s+1) comes from the representation with R=s+1, not from restriction of a naked H_s estimate.
 
-## 5. Termination and statement still requiring audit
+## 5. Termination (historical candidate stage, superseded by the v2 review below)
 
 Starting with35 distinct residue species, successively fix all e-1 base-five digits of each copy index. At each step the five spectral discs are disjoint, the complement is invertible, and the Schur contractions count the roots in that disc. After e-1 levels each disc contains exactly one simple root. There are35*5^(e-1)=7*5^e roots in total. This would prove simplicity of A_(7*5^e) for every e>=1.
 
 The r=e-1 parameter domain is only used to obtain the final scalar root; there is no further nontrivial digit comparison. Exact zero physical boundaries remove walks and do not weaken any estimate.
 
-The argument must still pass independent review, especially the weighted walk/detour estimate, analytic coefficient bounds after spectral centering, and covariance of the iterated diagonal root. No uniform theorem is accepted solely from the displayed exponents. The earlier N175 proof remains independently valid without this extension.
+At the original candidate stage the argument still required independent review, especially the weighted walk/detour estimate, analytic coefficient bounds after spectral centering, and covariance of the iterated diagonal root. No uniform theorem is accepted solely from the displayed exponents. The earlier N175 proof remains independently valid without this extension.
 
 ## Review boundary
 

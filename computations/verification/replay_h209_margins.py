@@ -11,6 +11,9 @@ if not __debug__:
 
 import hashlib
 import json
+import shutil
+import subprocess
+import tempfile
 import sys
 from fractions import Fraction as F
 from math import ceil, factorial
@@ -108,7 +111,27 @@ def check(directory):
                 abel_gap_gt="3.29e-10", signed_gap_gt="3.30e-10")
 
 
+def regenerate_and_check():
+    # The general verification runner invokes each maintained script
+    # without arguments. Generate the coefficient matrices in a private
+    # temporary directory; never overwrite the archived receipt.
+    source = DATA.parent
+    with tempfile.TemporaryDirectory(prefix="h209-margins-") as tmp:
+        work = Path(tmp)
+        shutil.copy2(source / "coefficients.py", work / "coefficients.py")
+        subprocess.run([sys.executable, "-B", str(work / "coefficients.py")],
+                       cwd=work, check=True, stdout=subprocess.DEVNULL)
+        regenerated = work / "data"
+        for name in ("bounds.json", "digits.json", "error_budget.json"):
+            assert (regenerated / name).read_bytes() == (DATA / name).read_bytes(), name
+        return check(regenerated)
+
+
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit("Supply the regenerated matrix directory")
-    print(json.dumps(check(Path(sys.argv[1])),indent=2))
+    if len(sys.argv) == 1:
+        result = regenerate_and_check()
+    elif len(sys.argv) == 2:
+        result = check(Path(sys.argv[1]))
+    else:
+        raise SystemExit("Supply at most one regenerated matrix directory")
+    print(json.dumps(result, indent=2))

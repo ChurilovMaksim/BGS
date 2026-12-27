@@ -215,8 +215,7 @@ $$
 \le Ct+CtN^6(\rho+\varepsilon^2).
 $$
 
-This expression denotes the chosen extension if the final point leaves
-its chart. On a centered-second-trace exit with no large jump it is at
+This expression denotes the chosen bounded nonnegative extension if the final point leaves its chart; on the discarded off-chart paths its arbitrary bounded values do not enter the retained local comparison beyond their exit probability. On a centered-second-trace exit with no large jump it is at
 least $N^2q_*^2$. Include (7) and the large-jump event to obtain
 
 $$

@@ -1,0 +1,1213 @@
+{
+  "schema": "bgs-legacy-review-source-snapshots-v1",
+  "scope": "Exact direct source bytes and claim contract at review. Does not certify external or transitive mathematical inputs. A change flags re-review, not falsity.",
+  "contract_fields": [
+    "id",
+    "title",
+    "state",
+    "source",
+    "boundary",
+    "dependencies",
+    "proof_dependencies",
+    "external_dependencies"
+  ],
+  "claims": {
+    "BGS-CAYLEY-001": {
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "contract_sha256": "9341963a07b6e241390063b962b4be3e5b45fca815488b3eb7d8d57438aa78a7",
+      "direct_source_sha256": {
+        "mathematics/cayley-arithmetic/fourth_moment_reduction.md": "8311ff49ebd3781abde0b3ad07a0c64699530f1a25932f4f19d85f24d9f6fe31"
+      }
+    },
+    "BGS-CAYLEY-002": {
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "contract_sha256": "53e8e401d32b871ae779e62a4e385b313fc27f81c30252d60640e6b2eaa58557",
+      "direct_source_sha256": {
+        "mathematics/cayley-arithmetic/cayley_additive_energy.md": "8542e7956430f35acfee86896d4acd09f053f3fe85a4d3bf624da15c51e294f9"
+      }
+    },
+    "BGS-CAYLEY-003": {
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "contract_sha256": "41e6fbd79f60d0d70605a78abf83e7af4cf992aac36351182b244e8005f7b1dc",
+      "direct_source_sha256": {
+        "mathematics/cayley-arithmetic/cayley_direct_energy.md": "ecfb59e8f307152b1d0fd1b4d7ecf7826d0c0d1f012e432b93681645d322e8f8"
+      }
+    },
+    "BGS-CAYLEY-004": {
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "contract_sha256": "0645d121e68f7f43e67bd8147ec3cfc8bac5aa86cbe2b1ca74f61842eddf467a",
+      "direct_source_sha256": {
+        "mathematics/cayley-arithmetic/cayley_curve_uniform.md": "e7a8e4dcbc6314aa76377f4b97c570505c16c2cceb864dba48aabdedd3634b22"
+      }
+    },
+    "BGS-FM-002": {
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "contract_sha256": "8559d1bfb923a32db0907ee9fb1953cdd5269f320806021612dca10705dd84e1",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/fixed_model_pell_crossover.md": "091148fdbc243c6bad2bf0ffa415492484c8b31eee4380cd72672e136caacdcf",
+        "mathematics/returns/smooth_recurrence_and_compensation.md": "772bfc483e79ceac9d286846acff96ec4d4643fe15882fd85c5e89de593ea89f",
+        "supplement/fixed_map/design-return/finite_symbol_normal_form.md": "4755c29fbe10971421923a45ac0c01893bfb21bc780aacb534cc8cf2a960af27",
+        "supplement/fixed_map/design-return/sparse_orbit_theorem.md": "15f349fc41eb18b6f2435aa9c97d72b15a43e5fbb1166537a37e228bfc5403e9"
+      }
+    },
+    "BGS-FM-003": {
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "contract_sha256": "e9612b6ef8f8c40131ad99511b2b32cda4c7d1cf79df66fd341118b3ae24da09",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/fixed_map_moment_control_and_transfer.md": "9aed47c7353e19b29ba7f4e2d1a80b5b0d176eeff4b0f31d7a23435f8a515c31"
+      }
+    },
+    "BGS-FM-004": {
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "contract_sha256": "3fbe249a2bf872c49de638e99ae9df4fcb2cfa6e6dd797c325e33758ccdbdb77",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/three_orientation_resolvent_barrier.md": "487dfbdbac2470f6a6e230650b0dc0592ede99f5e61bb460206d77fe22859260"
+      }
+    },
+    "BGS-RES-006": {
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "contract_sha256": "2a219721f4c2ae008447905b5036bee62639a1938596b7049d67832a9ef8e40b",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/fixed_map_resolvent_frontier.md": "1f543ac9ada32fc44235ea2612f7ecdbc36ed3d9374bc1ebd789df1a33bb9424"
+      }
+    },
+    "BGS-RES-007": {
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "contract_sha256": "1101a6b0d326824e12948a7071e4eeaee159b5c4de8621c3e9ae4973f6b7fcd6",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/fixed_map_resolvent_frontier.md": "1f543ac9ada32fc44235ea2612f7ecdbc36ed3d9374bc1ebd789df1a33bb9424"
+      }
+    },
+    "BGS-TRACE-001": {
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "contract_sha256": "61acc96dfcf39db2444aaecd73cdc92651c4d2ddbf95b25befa10fcf3ef99de5",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb"
+      }
+    },
+    "BGS-TRACE-002": {
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "contract_sha256": "44bd6aca0f8fd0459ddb2d2fbaa412b1cf7989c6659b97f5ffbe6527465334c8",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb"
+      }
+    },
+    "BGS-TRACE-003": {
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "contract_sha256": "02db43d91c0b6bb7424f3fa1ae2f2568e679ddbf2ce92fef1b04f6d8cf9d3d8f",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb"
+      }
+    },
+    "BGS-TRACE-004": {
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "contract_sha256": "eec78db9d88375ea212b3ab5b8078df0295b683fe61af5f7dfe777b727fbd256",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/bandlimited_correlation_extension.md": "1b1143c9d76c1a529bf78a2f6c37b478119cf5a9fdacc43319ee58750ae761e8"
+      }
+    },
+    "BGS-FM-005": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "045b4f88d3fd2f0dd4b47efbe1d83f8a2232ab9e79b89a00b7e0399d6f329f23",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/frozen_kick_rank_boundary.md": "71539822752e0b88026650d23dc1285c4dd48a7c040c272fc1d6e19e2b1d9b84"
+      }
+    },
+    "BGS-FM-006": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "06cba8cc7f70dd3a22b9042c37e80405a9b0827e075ac94a15319f15efec9747",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/nonlinear_bracket_pressure.md": "d5fe29446b601ec9941ebc246839228294b3a019f137c602711828ef52d504ce"
+      }
+    },
+    "BGS-FM-007": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "8e76252f6e30dcc7ed7babca10347bc0641d7af51c3ecc0c298696ba39fc38b2",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/frozen_seven_cut_reduction.md": "dc4c6e964205517dbbe39c46cfe0f132b97f918c66dfe21d5811944a69237d81"
+      }
+    },
+    "BGS-FM-008": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "3174f6cddda4f9eb27f39a74cefc635566900aab02620c2db6de22c92b8a4110",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640"
+      }
+    },
+    "BGS-FM-009": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "7a181dd6b477a63a4445e19f91b04f4e60a07cd2450a436b75c906834b99474e",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/frozen_common_antireversor_certificate.md": "90eee177925163a9554a5a2a881e345b5d41d9b5a8abe7b48abd84edebcfc284"
+      }
+    },
+    "BGS-FM-010": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "21e647d5d2925d3eb491ac4849a1ff5aba1f11ba9adb001542c325488184648b",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/frozen_arithmetic_trace_rigidity.md": "a281edb919cdc2b2efa677dfb7568c5a52ce2a7b2599b0331e0d7c9f3fa44c47",
+        "mathematics/fixed-map/uniform_trace_square_transcendence.md": "83ba76de1cd036a1ca978bc5d4c99fbcbd2e2237727d599b8a1319987ade9286"
+      }
+    },
+    "BGS-FM-011": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "cc3830ba240e2cedb8d4250810be2a1858ca88fb42b325ab5b6e8d327a18fdc0",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/frozen_effective_gap_floor.md": "b4fee80f3b3fb3ed1bf34b7d858846c6d538551e00f3c06a3de1092c05474422"
+      }
+    },
+    "BGS-FORMAL-001": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "a7debd244e8c9b1089916ed16b8f0332fc500701addbfe12a55ead7eb4da8d6a",
+      "direct_source_sha256": {
+        "formalization/README.md": "2171b44baff2a2d6b0e0fd133378f94c4dfa3d8cffb54cb21eae8f3a9a633bb4"
+      },
+      "reviewed_source_successions": [
+        {
+          "previous_sha256": "2fccfca76c2039b5e748abb7d7a90d60b217319b2cfb00aee7975592794349e7",
+          "path": "formalization/README.md",
+          "reason": "Root review of additive third/fourth audit documentation; historical counts and prior scope unchanged, new modules explicitly await exact-head CI. No new axiom census."
+        },
+        {
+          "previous_sha256": "e020247011e2ee9f5bb2acd2c7d83c18d48defb8b7649623157848473656c07a",
+          "path": "formalization/README.md",
+          "reason": "Add only new narrow TRACE084 arithmetic scope, exact-head CI required; no new overall module census."
+        }
+      ]
+    },
+    "BGS-RES-001": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "e13756919a1f43f6b23a19ef92e3040a9483323025fae28ec90e0304e145a701",
+      "direct_source_sha256": {
+        "mathematics/resonance-cohomology/fourier_line_resonance_coercivity.md": "a62c91ec7cd945162406ef4f7f306cd9167e59f8722042934c75536ddbf37d0b"
+      }
+    },
+    "BGS-RES-002": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "76b59000665fdcab556f7bd44e6df6c7ac2a44e8113844afb86884b41eb175fb",
+      "direct_source_sha256": {
+        "mathematics/resonance-cohomology/local_jet_resonance_obstruction.md": "7180747e992253bff51a1f98d2790b0987cb874c3d4b789ead83d660773b5f8b"
+      }
+    },
+    "BGS-RES-004": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "0bd903669dc77fe09c9f2352745682d108faf83b1108c7ce760202e94bf718fc",
+      "direct_source_sha256": {
+        "mathematics/resonance-cohomology/finite_orbit_resonance_rigidity.md": "85fa6da53381f8facdd496f999207db1c77710d8f7e4a51ee3b5b974473de7c5"
+      }
+    },
+    "BGS-RES-005": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "8d2734eaa5a44a064ce01cb4f28e340b29fa0be31f21f615570e26f2a176ce12",
+      "direct_source_sha256": {
+        "mathematics/resonance-cohomology/frozen_full_lag_resonance.md": "201e7abb2867e4ae320e4302572165881879886d254e00d941a5718fda2fdf97"
+      }
+    },
+    "BGS-RET-001": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "0045b0cba555bc2f29cd81883d57bb98d0eff2c3dcea7625d20a9420aac56525",
+      "direct_source_sha256": {
+        "mathematics/pell/pell_harmonic_returns.md": "095333e5f0b4aed560add1e871bd1ca6d4876bb2d247b553710b4e1774a294a9"
+      }
+    },
+    "BGS-RET-002": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "251eb7245fb0ae962a916c47a70cc0c4682cfe0f17345ecad8ba9c9cb0a08fa3",
+      "direct_source_sha256": {
+        "mathematics/pell/pell_harmonic_transition.md": "5303c2df4804290e7d0df68b4cabb34fc79b7529bdcb0fe0f8f1771ca761276e"
+      }
+    },
+    "BGS-TRACE-006": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "b694a21b260e64d2bda6793610b911a9d3ab7accb78a57e5371757c9d64981d0",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/clustered_abel_window_boundary.md": "14295d0323f1033d69fa92829c73d2ded300d5d6dac92a2dd9410081d583b952"
+      }
+    },
+    "BGS-TRACE-007": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "8131a397f080765d8a1e4ecc75d025a0010a8345f872e6014081b42709127c86",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/fixed_map_resolvent_frontier.md": "1f543ac9ada32fc44235ea2612f7ecdbc36ed3d9374bc1ebd789df1a33bb9424"
+      }
+    },
+    "BGS-TRACE-008": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "55cef7ba40affa035d844c9f54961f0c11bc9fd304ff5c19c0992eb5c61751d5",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/two_clock_gram_falsifier.md": "d27eaa88344bd79afcf4b810f4326b1a08adc311109e940b9425af358e29a58b"
+      }
+    },
+    "BGS-CUE-001": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "a575ad207e91e9d791fa9613d733dd357a29b71f767f1232cfc17464d84d7056",
+      "direct_source_sha256": {
+        "mathematics/spectral-obstructions/cue_singular_energy.md": "0adcb29dbab25e129807dd2c82fc237c00d469653e45b55c4e61bc6293bcb8a6"
+      }
+    },
+    "BGS-FLOW-001": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "cc69297be25ec96c87f7610a0fd919e94a5cf7dc109f9af234dca2867aad3599",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/coboundary_spectral_flow_bound.md": "8bca0cfae53353ab4fbe4fcf5fc911eaf6f39effbe5f7c1c9db6241cd3711c38"
+      }
+    },
+    "BGS-FLOW-002": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "af6a04ee1d6090c702a0ad620c1b9efa275fac1b9ce17d65038d119d5e9103a1",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/coboundary_spectral_flow_bound.md": "8bca0cfae53353ab4fbe4fcf5fc911eaf6f39effbe5f7c1c9db6241cd3711c38"
+      }
+    },
+    "BGS-FLOW-003": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "e1086f96ea7938ad604216a0208c2c6b866e469e6d16b3058bb1401afbfdf5c0",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/quadratic_coboundary_noise.md": "eefb48fbe8e76734573a325c471018cbe5d53bafc87c8dcc63d2ce23fd7e9bdc"
+      }
+    },
+    "BGS-FLOW-004": {
+      "receipt": "record/audits/legacy_batch2_20261227/review_receipt.json",
+      "contract_sha256": "58d37593ee2c08677a41e1987bb09aa1ce9a2e31fd3322bdcd79cf10e559a66d",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/quadratic_noise_coupling.md": "647617f04ee2db8ce711d5785477dbe0dafba00d04bc026899bfec31195bcc79"
+      }
+    },
+    "BGS-FM-001": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "d5cfc41baec07cb71118c409a50d2288d85d3da68a5b3baea380dbf1de088e89",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/fixed_model_symmetry_theorem.md": "2a1997cddef8099eeadc4195f192cbaa5ba72ff6a773513a10274321f7c8eb50"
+      }
+    },
+    "BGS-LOOP-001": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "6bc401f8f3eb96fdd698a50c2fc66d6c263298f57ab98864862f41f7fe7028d2",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/fixed_map_resolvent_frontier.md": "1f543ac9ada32fc44235ea2612f7ecdbc36ed3d9374bc1ebd789df1a33bb9424"
+      }
+    },
+    "BGS-FM-012": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "0cb08cc0a09e231aea6b54829c34185167a0a08cb5e3d19791d155788f9f8eeb",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/frozen_periodic_point_annihilator.md": "5c5286915c5f764a26f923b0f37e6992b07ad959a0f57ed00bf65146a35a1e91"
+      }
+    },
+    "BGS-FLOW-005": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "a9237d2899e3bacb1c77ca4e450d7292d096236fb81d91d205931763ff968be8",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/quadratic_noise_reversibility.md": "195952e92c046a766d646b1625e7eaeaf51bae13ebd783032425baaa46a2f3d2"
+      }
+    },
+    "BGS-FLOW-006": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "397af26fb20b54cfc3f26a89b609ca2697e4fb42295420a4d28abbe566ac4d90",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/quadratic_noise_trace_fluctuations.md": "cebe049c93ed6eda517c994c3e296eccceecb8e28169f226b6591291e4852c58"
+      }
+    },
+    "BGS-FLOW-007": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "d06a751e6efeb317030e3325115202c81b4b9c3314933223e81c87aa96cc3649",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/quadratic_noise_clock_limit.md": "30ec09bac22b555c0da9fd58dce5cf2f2c2c9ed7d66dcf6f9b9025bca230c2b7"
+      }
+    },
+    "BGS-FM-013": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "214c1ca75a1ba3a89ab9cc422cff26eeae41208480e0c0b819491e4a116fde9c",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/fixed_time_wavepacket_trace_bound.md": "51685bfcbce66e121257bdf921c601431ad0d9d4a7551898a47896f1556adc3c"
+      }
+    },
+    "BGS-FLOW-008": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "1735d0dce1756f2110329275e19f6b9e394a8ab6a64ffc9dfa81de9b1b4a7403",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/coboundary_fourth_order_drift.md": "6b5b764d01914bbe0a3efbcd4839a412ab61e412502ae26a642f4a3e8bf936d1"
+      }
+    },
+    "BGS-FLOW-009": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "4e4583fb39cecfbce1fec6169a43eb8e5a935b1ff68994c4b508b6a6a137d6e8",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/coboundary_mobius_diffusion.md": "4d35753e7af44bc4bd319353e3d86bf22feb2b585df87856013ab5c77e15841e"
+      }
+    },
+    "BGS-FLOW-010": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "de6f902d473520dd34cc7e924f63fb6b8b9524d11e1d1d836c760170234db6ef",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/coboundary_joint_limit.md": "85b00c934788ac97b78c30bc418cd5ea1af11ce3a3fbd18536bcfcc1a3e66245"
+      }
+    },
+    "BGS-FLOW-011": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "c4f1b932e776641a94ef2b7b720acf05df3fdf4335ae40ac4a4c61ae305d382c",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/coboundary_polynomial_limit.md": "98138d74bac900368bab0ef6e482ffb21b51a1618535f95670ab397027733911"
+      }
+    },
+    "BGS-FM-014": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "5ab246f11aa7506bdca30b4dc3fbf02a9cc2a2460a2e8f6283121835c2402b56",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/frozen_phase_finite_type.md": "56984fe7d3ec79c2474c4d37dc8822ea80cb939a9d8f2af91be78ffea606fd90"
+      }
+    },
+    "BGS-FM-015": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "3f20adebdc222c0f7edb595164a8bb494210c65cc3e0df8b4ed7652494e7349e",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/frozen_commutator_action.md": "a2c1d55e9a80e8d81d9c0322ffcbd072d1a68cf7e5c4e6ca34eda0f9f92b2703"
+      }
+    },
+    "BGS-TRACE-009": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "2aacc5c72fc9de0a22c6862c73ceb3029f56ccbad654acd67eb516d99b50a96d",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/prime_resonant_sector.md": "f45e0fc331d8aa515c7cc82d8909c358162aea0f4188927c821cc7897a4095f7"
+      }
+    },
+    "BGS-TRACE-010": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "e9774110abc2adbf6a6e0c09e7dd71d241f913c6bced227e24c32007332d95a5",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/signed_heisenberg_comparison.md": "1536f37b7cea040999f51d66dee543665bd731a577499711f360b412894ab169"
+      }
+    },
+    "BGS-TRACE-011": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "3eb9b252c448329b9d0f43b6d8cf06761ec2423d16f8e9439bcb175cc9864efa",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/resonant_cubic_density_control.md": "e4257d8895422fd1c9be0a41f28c607aac863fe8802dd36d7a50a9adb0c80616"
+      }
+    },
+    "BGS-TRACE-012": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "ea17c6c4773c118e4979e39f164caf182b7aa1d578c12e407b3bdfd8c8e7ba03",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/folded_quadratic_resonance_control.md": "7cad43c7638eec8cc41fc66d7624c04d44619e3f1d82c5d29a0200dc6fb6750d"
+      }
+    },
+    "BGS-FM-016": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "b3f276bc83d1cdd142b6e51fb4223ae4d93260facda1a0e1fdc1784f1667eddc",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/egorov_overlap_rigidity.md": "b2262805171fb4cde5c3971cc3bad4f735637da079d153cdbef4fd4cfecd2650"
+      }
+    },
+    "BGS-TRACE-013": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "5ddad94bcbde9d09ada351e6c66ddbd7fef7d200d9c688540b541cf85f9061a6",
+      "direct_source_sha256": {
+        "mathematics/spectral-obstructions/arithmetic_word_expansion_obstruction.md": "3ca4d526b6a5498414801b75cc5065dd4c834aec2809478fe5aab11a4a999da7"
+      }
+    },
+    "BGS-FLOW-012": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "7334457cecb4c1a7adf9a039bd098af74cbd21b15eea294d9bcf96f49c47fe91",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/coboundary_general_start.md": "a1827a51b718032cfa79b9664ef02dfe546c499974a89d8e69728c088e8eebfc"
+      }
+    },
+    "BGS-FLOW-013": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "14e5007677d95f69b3fd3721ff4a79d46d1a72acfc1d69adcf4183faa422b480",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/dyson_relaxation_obstruction.md": "0fb41afff9c9a09834166f220d90e5cf97a6151efa01ba1dab2eacf1e0eb4831"
+      }
+    },
+    "BGS-FM-017": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "555a89c52e4eb07c0c4f66d576f2b4f175a22a7927117a9bb6297020c9f93f39",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/frozen_mesoscopic_regularity.md": "878e8fa79f4eb5940d4f2352c385c8b8991c136f383bdaee8d14e310706592d9"
+      }
+    },
+    "BGS-FLOW-014": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "509042283ab33ded8494913415d68ede8533c2976c14fa8dd595ea5dda49b144",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/circular_dyson_actual_start.md": "148d2daf09c8d77f4580a0f6d17b304ed76dcdcb3f7475c7cf81442568d959f3"
+      }
+    },
+    "BGS-FLOW-015": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "355cd8483b9cb47a301c7d9d32e462735c875f06b1688e97d8ab956b267b581b",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/microscopic_noise_removal.md": "f90d7b5ce1d24a05947f74fb101f19c0f40fc02ce13868f00576a1700eb96dfd"
+      }
+    },
+    "BGS-FLOW-016": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "378d41329d6e5ea78d9252d404a6b10a26e918ce34cfb71f8840874210df6c41",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/local_moment_transport.md": "5905385206ecf163578c8bc09dffd93dff3ad55a5d4b54d12bdf667fed1b814c"
+      }
+    },
+    "BGS-FLOW-017": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "b959c75cf28a4b4c6ab9ae26d1441dea0c5b4cf3b3e73bca7ad99cbd75eec955",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/coboundary_all_order_limit.md": "ac59bc85917aa5414cf1d3b6498a08af9bd65464213042e6d8379e4a86b3176f"
+      }
+    },
+    "BGS-FLOW-018": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "2562fddaf65f9ca9439bec8eab4ed0468137e119673f789736f048bf9a6b2353",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/clock_structure_and_noise_scale.md": "5591065704ed58492cae4127f53c8e4631bd6b5620e5ced1f355fb3f2aec518d"
+      }
+    },
+    "BGS-FLOW-019": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "d2b92cbeb19e7755961e7d2717f36109f7fbba53d7c976253136c3903c569ff0",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/fixed_degree_heat_projection.md": "275f11bca9559cf91b887f42dbd1dc593d871ce29bc5e9787571bc1d3779abec"
+      }
+    },
+    "BGS-FLOW-020": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "5101b8158c2b1f7aaf86b2cede13168bacb68a2e482ca01eb6e98b884c888562",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/growing_degree_trace_projection.md": "cb1a8561f621554ef980e3e531b800d040d0146ba71b83a703148eb29f24c997"
+      }
+    },
+    "BGS-FLOW-021": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "595e155b064901f3bc1e39cf623be2f701b61f4eb711a9b008d082b837de7dbc",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/heisenberg_pair_heat_formula.md": "f51a26d8e16d4c814d6933ef00a8b424da8b3a2e3e31be893d3b86d1789a42b9"
+      }
+    },
+    "BGS-FM-018": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "bcb0bb792e161524f91249482be55bc2978c01ff03f665525e6bf88667db66f9",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/frozen_operator_transfer_coercivity.md": "59d6af2e05854f70914df91b4ac2f6fba8a980dc0ef88e5f7c9921011e250580"
+      }
+    },
+    "BGS-FM-019": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "ca2993fba21be8c7f1e6e1649a6c0f7f7eff817d4f6b2be3fc815f9b956ac176",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/collective_diffusion_gap.md": "dbf942487202f6656c9badef86a658c7ec41139068ac231aeb92b8fb2951d93a"
+      }
+    },
+    "BGS-FM-020": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "b7ee52f7d35f290e2e0aa6577a579db75919be215a94e15c68daa23202b380a9",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/original_channel_gap.md": "2b32d24cbb535e3ade283133b4dd0020a6a0a77a911701471641ad20f9dd5b0f"
+      }
+    },
+    "BGS-FM-021": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "48121d7e179e22eb35c183459ee941343b9311b9e38b8160a9dd1e5b03c64ab4",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/fixed_map_path_model.md": "d5365063f0967dabcac741a93c6f411d6402c913074944e1f9e383b2b5149b08",
+        "mathematics/fixed-map/four_branch_parametrix.md": "c696ebd39a52ca83205800a41fc30a9d570ebd3ed5dc96069f212948275600d7",
+        "mathematics/fixed-map/position_chain_mixing.md": "acc979a4a6b8e4036ab0f317ac8fbbef630b792a16e01c76c80b982ee9005e2d"
+      }
+    },
+    "BGS-FM-022": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "9d1ca486d4150b31af901446ab9cf13ec0b94f51cd7c9758ddff2bedc79dba34",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/fixed_map_path_model.md": "d5365063f0967dabcac741a93c6f411d6402c913074944e1f9e383b2b5149b08",
+        "mathematics/fixed-map/four_branch_parametrix.md": "c696ebd39a52ca83205800a41fc30a9d570ebd3ed5dc96069f212948275600d7",
+        "mathematics/fixed-map/reversed_path_decay.md": "c8fea232fdc36fed8d0c8ce9975025050179fca1f3d67e6ddf4d5fb4515ded47"
+      }
+    },
+    "BGS-FM-023": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "55d2465d485606382e214d0eb0ae90f35697d425255ed0eb2c8e1826764253fb",
+      "direct_source_sha256": {
+        "mathematics/spectral-obstructions/arithmetic_translation_exclusion.md": "c2d28b9b1b42946891a63d4994e999388f607d274779fbc206b01379e2415df9"
+      }
+    },
+    "BGS-BGS-001": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "5446984c59d4038356fa576f8b3d7cda8cd6d734546ca362c0a71d3fe53bfc18",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/fixed_map_resolvent_frontier.md": "1f543ac9ada32fc44235ea2612f7ecdbc36ed3d9374bc1ebd789df1a33bb9424"
+      }
+    },
+    "BGS-CAYLEY-005": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "7076bb9b0b4723ffb7c2057884786231f200b77e65c6716117d4cefdc742d706",
+      "direct_source_sha256": {
+        "mathematics/open_questions.md": "45993c7d547dd1cb81438689fd271c3f618189b983c069e08e492195f2aa8183"
+      }
+    },
+    "BGS-INFO-001": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "480aad70c58afa370460d9bf1d7f93cc18d17c3b631fec3175a9610834f901d0",
+      "direct_source_sha256": {
+        "mathematics/open_questions.md": "45993c7d547dd1cb81438689fd271c3f618189b983c069e08e492195f2aa8183"
+      }
+    },
+    "BGS-RES-003": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "9741d7f3a78ba171d00262d9ae9dbd9ed183ede373a9a2a002df061d2c828caa",
+      "direct_source_sha256": {
+        "mathematics/open_questions.md": "45993c7d547dd1cb81438689fd271c3f618189b983c069e08e492195f2aa8183"
+      }
+    },
+    "BGS-TRACE-005": {
+      "receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "contract_sha256": "d4a5d07034f38d14d786c45fc06bb6fa08fff4ebf1d866b59b084d391b0cbdf9",
+      "direct_source_sha256": {
+        "mathematics/open_questions.md": "45993c7d547dd1cb81438689fd271c3f618189b983c069e08e492195f2aa8183"
+      }
+    },
+    "BGS-FUP-001": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "bb635a14364d6d1981faa703cb0b8b4527322c8a2ade7de1d2b7e3a12eb8f668",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/offdiagonal_digit_fup.md": "fa520e97adc025878a7505712eb5c798d37d3e627755cc46a7b35c73c61d6112"
+      }
+    },
+    "BGS-TRACE-014": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "35a0f99bf39d719c2a2679e53bfc7c782f5b90d8178fa65184d5fbedfdc1066d",
+      "direct_source_sha256": {
+        "mathematics/spectral-obstructions/isospectral_clock_moment_control.md": "44034dbecd892b3ba815de008ca7222baf6f6ab9453d18f384371a0566a56e96"
+      }
+    },
+    "BGS-TRACE-015": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "0d2f0c59a4e398ae8486b060d2e5ebb7dad4bbac042b6e1793c350c0b6da8647",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/three_block_unmarking.md": "67a3a61ea0e7a4d9fb8752a33c1ee243ab4ebb33292b34a23a60575a1907938e"
+      }
+    },
+    "BGS-TRACE-016": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "efbad89763ee9deec2341a9ca73fab86a6bc00b83bac8c8b8ca514c4df56401f",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/four_block_unmarking.md": "12264fed73af30d3ee3561cc1424207bd35eb3aa746fd8a35905f45636e49812",
+        "mathematics/fixed-map/four_cut_rank_two_classification.md": "3a9022cc936489f29624b990d547cc8369917084dbeefebd73344d41c159e512"
+      }
+    },
+    "BGS-FORMAL-002": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "576d113f1b23072fc3a29242c0840f7133c97f72389889e03bb5cf74c9d2f7c6",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/four_cut_rank_two_classification.md": "3a9022cc936489f29624b990d547cc8369917084dbeefebd73344d41c159e512"
+      }
+    },
+    "BGS-FM-024": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "48ca414249f21b587bf42545f439246fe662b345f7a3e7208cce69c84e47bc3f",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/actual_first_seven_commutant.md": "2961216a2740e0ea893de9b7d1b3a213009ca9da62959ef8980266b68527ef00",
+        "mathematics/fixed-map/actual_seven_primary_commutant.md": "90bf35183cfa81efc3d7fb34f9491cd270254cb7499388d540b4d049626216d7",
+        "mathematics/fixed-map/ramified_first_seven_commutant.md": "1bcf92f75cb1a0c8f1d6e67c6a137915d7fc5a93cf8630ddb3ffd52d5ae50f36",
+        "mathematics/fixed-map/ramified_higher_seven_commutant.md": "bfdcce694fbd2955296cec34d4752b40e0589dc3214d4b8741720d90d90a0947"
+      }
+    },
+    "BGS-FORMAL-003": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "c869a8e0adda528e0abbc911333c280aef824771363f49ba18a8da91b43dd015",
+      "direct_source_sha256": {
+        "formalization/seven_primary_certificate.md": "b995035f3ebf82776df2cea9fe6f8e2c0dfb18321101bde3b5eacaf230240505"
+      }
+    },
+    "BGS-FM-025": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "6d4f0b980b4b00f5189ac2905f0efd08c8e31246e9156d276c111059b773dfb2",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/finite_seven_spectral_pivots.md": "c9ba7ca53e2fce46cadd96897f9eec4968332a2f59cc5586847e116c8be79a0c",
+        "mathematics/fixed-map/uniform_five_cluster_simplicity.md": "1666ef4beeb390166ae58eb30898dbf4ca5d6bff41c6cb09cf72805c0b416428"
+      }
+    },
+    "BGS-FM-026": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "93fe290e071bdaa7fdb8aafd9755013e17fecd2fb8bcf45676405aac3c16f55e",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/algebraic_time_rank_transfer.md": "2890bddc3a6a67814233014f070313fa9b0a7e24acbc3f68a403a2d2f416090a",
+        "mathematics/fixed-map/even_new_sector_first_jet.md": "ba95e0bfd9a4a3a8445339b9c8a47de11c1eb8f41b4905f062ebd81aa1ccb72a",
+        "mathematics/fixed-map/even_oldform_first_order_obstruction.md": "6690bb72f08274cbd7c9ca716180b37a808df7984bbeeeb2397f4af0b9450746",
+        "mathematics/fixed-map/even_oldform_second_jet.md": "8fcd15d1035033cbfc0dcedc8fd452523fcce2fd885e00f5a2687457de77cc7f",
+        "mathematics/fixed-map/finite_cat_first_jet.md": "b1a0f11ae239d01e700ecd96121930b2c44aa8b233d76d731557a780413270d8",
+        "mathematics/fixed-map/first_old_layer_classification.md": "8db8a0eb961dbf09699607ddb28c30d00aabd686394e37fbf9b2b778ab6694a1",
+        "mathematics/fixed-map/intermediate_return_operator.md": "3bee91759d5a64cbc06da47d599f94e5f6211a9eb0f09a9cc37697e2197f35b7",
+        "mathematics/fixed-map/literal_time_multiplicity_bounds.md": "9689ae2b75bf8106bc3d120dcb9af8d5e061f45ea5126ed4d748ffdac62c5921",
+        "mathematics/fixed-map/odd_newest_sector_first_jet.md": "fc1701d1376d523d7e9b1733e4c106ce2156b19de83b0bd7baa25c0bd6794d4a",
+        "mathematics/fixed-map/odd_oldform_second_jet.md": "c3d910e3954e30fcb8d719be5ccc50a4977ad6640ad39e30a58374c353fcefdd",
+        "mathematics/fixed-map/odd_sector_count_combination.md": "a2561034bec5bb343259f5a09bb0556a65f0fdf8fbe16166f06fb7160a7f1881",
+        "mathematics/fixed-map/oldform_tower_compression.md": "506064db5360f204360f54cb8598e61d5db50d9fa3d0589dc8fc289271a6eeb1",
+        "mathematics/fixed-map/residual125_uniform_splitting.md": "9efdd0257feae0d20c583e8ee94c0d8e1cee36c45d275cd4a5347a269c6b095a",
+        "mathematics/fixed-map/residual25_affine_dictionary.md": "7d6f04d7a81ae2b0a43f0d741fa16376ad23ac4c826b2b8f74fe91c8e5974826",
+        "mathematics/fixed-map/uniform_cat_multiplicity.md": "40149f85d3b1a93cfecdddc6fc4001967fd403f7dda89115c831dafdf5213571"
+      }
+    },
+    "BGS-FM-027": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "5cef3289d972c16ca87a2033fd37b4bdceb688a0bdab28f387eef3aa59e33da8",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/four_branch_parametrix.md": "c696ebd39a52ca83205800a41fc30a9d570ebd3ed5dc96069f212948275600d7",
+        "mathematics/fixed-map/onestep_charge_gap.md": "880efd145ccad9418213d6eed5450ad6783f7d24bce99713b830ee1d13c3ebe7",
+        "mathematics/trace-bridge/global_switch_transfer.md": "f0f1cd566879f073f1cef34c8d1a07c42bee1f4c59e1d0cf46fa7461006d6453",
+        "mathematics/trace-bridge/phase_trace_checkpoint.md": "dfb24323b3b095cc08348e5ac53b6f7c202f04c591f8fb74f22d43bf9dbcfea8"
+      }
+    },
+    "BGS-FM-028": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "2c1c423a56638358ab99325df6077ac5f92f18cadcb4bb28ee640c9b320f2040",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/actual_charge_radial_resolvent.md": "d76af5e9ad8cff4df4b015698c77d3d1ecebffe1103e5e09966d670f9aaedfd6",
+        "mathematics/fixed-map/actual_charge_radial_shell.md": "3c8b45d181880ad4b401a239bb312cec59fc951ed82a10dd101d4e6da923f522",
+        "mathematics/fixed-map/all_coordinate_translation.md": "c92fac39ba1ab771b7b939c05fe31d30685ea99185870d86a489b2ee60691830",
+        "mathematics/fixed-map/onestep_charge_gap.md": "880efd145ccad9418213d6eed5450ad6783f7d24bce99713b830ee1d13c3ebe7",
+        "mathematics/trace-bridge/phase_trace_checkpoint.md": "dfb24323b3b095cc08348e5ac53b6f7c202f04c591f8fb74f22d43bf9dbcfea8"
+      }
+    },
+    "BGS-FM-029": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "ec9310e729317cc35aa70aa96a37a40a08d84c2bc5b9b242e7d46c065858f6c5",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/literal_fixed_word_freeness.md": "931b62e8869349f8950c8f65dc2cfea92b12d42a6fdbaa69649399c937c610a0",
+        "mathematics/fixed-map/literal_growing_word_window.md": "4c497a406e51dd75cc0ca0b3b85100c3713c2013ae2d53b3d15e7ecceaf7222a",
+        "mathematics/fixed-map/literal_kick_phase_law.md": "64dddeceeaee9c8ef639f0d143572e50ed430596d73b9b4a5c311951a7c73230",
+        "mathematics/fixed-map/literal_strong_freeness_obstruction.md": "8eab771234f702cdf840497e49d7bf43c9fc1ab673818a75f31661bc99273729",
+        "mathematics/trace-bridge/phase_trace_checkpoint.md": "dfb24323b3b095cc08348e5ac53b6f7c202f04c591f8fb74f22d43bf9dbcfea8"
+      }
+    },
+    "BGS-FM-030": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "ad8ddb078e7575691d4ca21f2f0b4f15eab01ca7fdaa8978b33935b441dcdc6b",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/actual_body_coercivity_constants.md": "d3a0919ef50ed33349cd4b24629b8026eb896e848e8c58f6901107e686a9d0c8",
+        "mathematics/trace-bridge/bosonic_body_radial_translation.md": "9a061d64c39cc947e0060d20c96864a301b2fb88b53360cf1e5a44c9434bdcfb",
+        "mathematics/trace-bridge/global_bosonic_body_coercivity.md": "b6cf72d2d724e9b39b5726254a542dc417641ab96dd2f539f41b7fc5bbdb0b2e",
+        "mathematics/trace-bridge/matrix_block_body_coercivity.md": "8ff788d6194598606f1c88debe84fffc1571f6de1dfe090b1a7d95170b85eded",
+        "mathematics/trace-bridge/phase_trace_checkpoint.md": "dfb24323b3b095cc08348e5ac53b6f7c202f04c591f8fb74f22d43bf9dbcfea8",
+        "mathematics/trace-bridge/real_absorption_body_coercivity.md": "267761a7e1e1f0ba649c976987a2166bf898f72515d000cdc8f1e27a37a2fd4e"
+      }
+    },
+    "BGS-TRACE-024": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "4baf3e555d0b847c58d0f9dc09b78c8148f88eb12c22533e85c123bbac1f6571",
+      "direct_source_sha256": {
+        "evidence/wave2_checked_20261007/raw/actual_one_pinch/packet/actual_fixed_lag_overlap.md": "11c90c3dac599f63d6508685647db66ba78ebfb280955a61b29917daab7786cb",
+        "evidence/wave2_checked_20261007/raw/echo_generator/one_pinch_averaged_lemma.md": "8f4fa7f6988a78ed7a1d576e184761efd6674e8275806ce51918ab41ff92b6f8",
+        "mathematics/fixed-map/actual_one_pinch_disappearance.md": "d47d19e0ec663c10c07191c3077ffc2ea26ed357449502556383c4cfedf50c7d"
+      }
+    },
+    "BGS-FM-031": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "0d787898e213b1bfe80e2125f0df7338bc1d4ac8f50487efce9dcc85db73ac6f",
+      "direct_source_sha256": {
+        "evidence/wave2_checked_20261007/raw/centering/compact_stratum_centering.md": "e7ce0e1cfb780732481eb92d773339046c9ac481a29729f7904709e6cd62f205",
+        "mathematics/fixed-map/ordinary_compact_stratum_centering.md": "44261d34d1b5c7440fcb8b61c58e040c3bae521ab1e32647ef1601016b927173"
+      }
+    },
+    "BGS-TRACE-025": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "42b73068d73cb3ce035a30723326f5940086ae91ebf723f7b39f99cbd6ced017",
+      "direct_source_sha256": {
+        "evidence/wave2_checked_20261007/raw/rounding_review/audit.md": "b1bf015f17de60e67e4547734a145cf8e06c857cfc6e85ccb5637318d5da5453",
+        "evidence/wave2_checked_20261007/raw/rounding_sources/rounding_offcharge_upgrade.md": "d4bae7595a4a0787105c429384d82af70ef7f7968e4cda2f0c9e78635d637a92",
+        "evidence/wave2_checked_20261007/raw/rounding_sources/simple_spectrum_companion.md": "6f163c8e3c9acf0a01818443763986cc85aea2ababd44fbe701b646d7a28ce58",
+        "mathematics/fixed-map/rounding_simple_spectrum_endpoint_barriers.md": "814d6da2b7eb8d7268c81c876706d2b0719560746bf8dd91219286e05d787b89"
+      }
+    },
+    "BGS-TRACE-026": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "72f8e7d5d6cde5bd592f804e1ba21511d30e617d5d82d5563ad22262af42f0f2",
+      "direct_source_sha256": {
+        "evidence/wave2_checked_20261007/raw/hook_review/hook_tree_current_identity_v2.md": "1e1650468a3f4ec9ad3bfc1274cd0c79b54b22c5742a94708aedce2d6d098b59",
+        "mathematics/fixed-map/hook_tree_phase_current_reduction.md": "bb5af6aa9fbbbeb1aaa8641127bf509fee442d7414962eb7b6a9574f6dc28e98"
+      }
+    },
+    "BGS-TRACE-027": {
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "contract_sha256": "26015941b6abcb26bfae596ccb55d852519f35103f3fb295ed27f10f80677398",
+      "direct_source_sha256": {
+        "evidence/wave2_checked_20261007/raw/ward_covariance/input/weighted_coherence.md": "5b0de64a25485a305558e852deaabad705487deedd1db014a4f685f3638ec800",
+        "mathematics/fixed-map/four_branch_parametrix.md": "c696ebd39a52ca83205800a41fc30a9d570ebd3ed5dc96069f212948275600d7",
+        "mathematics/fixed-map/weighted_phase_coherence_covariance.md": "f416491de095ad15c8ef8918d706b81685edc967a06402b1c50f76012aeb60a0",
+        "mathematics/trace-bridge/actual_body_coercivity_constants.md": "d3a0919ef50ed33349cd4b24629b8026eb896e848e8c58f6901107e686a9d0c8",
+        "mathematics/trace-bridge/phase_ward_identity.md": "44e266680525d5799a16306473df211b152a0339a97f9f0c086e3ac3ee003ca9"
+      }
+    },
+    "BGS-TRACE-017": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "9e7bc4ef3f526ffd4accbfacd2363d541699066b9a41ca92c8aedadbb5d35cd5",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/factorial_wkb_reduction.md": "e8077db252da6c85e5bd44e468980981ad158a456c56efaba4fa4f31a90dd5ed",
+        "mathematics/fixed-map/four_branch_parametrix.md": "c696ebd39a52ca83205800a41fc30a9d570ebd3ed5dc96069f212948275600d7",
+        "mathematics/trace-bridge/heisenberg_trace_support.md": "a597ae7e94c4ca68e20aae6ab3f55019cb256c4304c37be6a81abcd924f15283",
+        "mathematics/trace-bridge/trace_to_local_statistics_bridge.md": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb"
+      }
+    },
+    "BGS-TRACE-018": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "d988e1b622fb8dffb66573bdf550e670d2b79905bc944dd491e77a72549d723f",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/four_branch_parametrix.md": "c696ebd39a52ca83205800a41fc30a9d570ebd3ed5dc96069f212948275600d7",
+        "mathematics/fixed-map/paired_character_identity.md": "f89c42ad4cc705543e6c897aadd9d113d970937da208014241c6ddf27c1f4a35",
+        "mathematics/fixed-map/phase_map_frostman.md": "11cffc496abab244cc392ab9973ae0ef1b66798361f085617399201c81ccdf5b",
+        "mathematics/fixed-map/winding_defect_locality.md": "19e7732c9eeb66d902f10191ab1277393b8d929948fe8868dfacbd3b7a2b510b"
+      }
+    },
+    "BGS-TRACE-019": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "6d40528a21c97dfb82225e38a26d72996e994d688b98c476e7ac48fa88fa91d2",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/exact_homoclinic_potential.md": "df1065b7f81512e6ec0f6060d50c3c59f1db2e3611a659a1fc4038446a976144",
+        "mathematics/fixed-map/physical_homoclinic_weights.md": "5a248478a3e8ec6e702b383cfde99186c623109a50765cb49a27534078a72243",
+        "mathematics/fixed-map/quantum_homoclinic_first_loop.md": "8094e23c13ce1947698ef200d087459e70cd5bbe48a9b405d486f7395689b079",
+        "mathematics/fixed-map/selected_weighted_coefficient.md": "12c9b87f03fec779d9ca5d3068ff29e1d5fa3f5746ea6662a12ea49d5b901a38",
+        "mathematics/fixed-map/stationary_cyclic_residual.md": "cee8448eb29386045639b4c6ffbc7088f135f618f127f0a39695676285e02c57",
+        "mathematics/fixed-map/weighted_periodic_equidistribution.md": "fcd2a0e67ef02b74faf31d8712c89a81f13269eea6779c44ff06b7976475ed60"
+      }
+    },
+    "BGS-TRACE-020": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "4ae95973c52afd43ab2de2aaebf5e50c4a97a6df5f8e0df6b0e9fbb7bfee2c2e",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/collective_occupation_hierarchy.md": "67042141b7b6e2f5852158a842eef4222915d265a531c4b9052f365c9b5197aa",
+        "mathematics/fixed-map/collective_projector_residual.md": "45c0b3d7186d0df97003d95bcc2902c6e844722502b85d62e2964a4193fd5ef3",
+        "mathematics/fixed-map/factorial_ordered_diagonal.md": "7f85d805f89f44330ddf3040ba55b85c90cbad521de450985587554e3a677724",
+        "mathematics/fixed-map/mixed_ordered_diagonal.md": "046cc9e1402a5242ca556472826bc8e38321783ce417221d13390af0f5d32afa",
+        "mathematics/fixed-map/ordered_diagonal_cyclic_trace.md": "6315570c49210bba8c0f7e6e1fcf53cbfd4e12fb662445b38e978dd8dfeca762",
+        "mathematics/fixed-map/quadratic_cycle_interface.md": "7d5e9553ebae52016a2f5a2b410aaf36208a2ad4a6df6ded042528031ed3b0c0",
+        "mathematics/fixed-map/quadratic_occupation_sector.md": "5cf028fa9af5d552ac2501831f5525d3532cdbc272a3c65f8796a9511d432276",
+        "mathematics/fixed-map/quadratic_slow_source.md": "9c556db648801450b43c6a035a93a3e69bf25306334904c1ee1a57fbe83149af",
+        "mathematics/fixed-map/quadratic_slow_source_signed.md": "0e9c9e6800b14dd5d89a362457e0d1397fc366f466df95bf790bb0442d406b9a"
+      }
+    },
+    "BGS-TRACE-021": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "656b8dcaa5a2936822846cbdda5c281fd10de47947d98ce67bf51b15a7006d6d",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/all_coordinate_translation.md": "c92fac39ba1ab771b7b939c05fe31d30685ea99185870d86a489b2ee60691830",
+        "mathematics/fixed-map/balanced_hamming_growth.md": "f7494ab836c0337cfd24b49674dba2fa9a275568e07f6384968777916581accf",
+        "mathematics/fixed-map/balanced_hamming_hierarchy.md": "e15bf3b25b46dab1ab839f9054b55c3b916d9e1fb7487577e1075a28557ab8ac",
+        "mathematics/fixed-map/fourier_half_radius_obstruction.md": "4a0b1d05d87e35096c32f51f8b1b49ada5fbc7d36018cd7b6720483683a5ebe5",
+        "mathematics/fixed-map/fractional_hamming_cancellation.md": "bff2ecfde870b6ba39a5401debb0577cb8211e0d93981643565d934548e0abc3",
+        "mathematics/fixed-map/low_switch_offcharge_family.md": "087b0603d8f3d9e14df54430252c4b86b3412d8429e3c20741d58ca05c3696c6",
+        "mathematics/fixed-map/macroscopic_coordinate_translation.md": "46aaf92a82f4900b6dcb38071612a58f27d73307f97bae030e320af99c8d5ee1",
+        "mathematics/fixed-map/rounding_gap_obstruction.md": "52b2cb9170c607b001e46fb24429c2e744ac186ddd6091255e176a1fb9c5f052",
+        "mathematics/fixed-map/symplectic_half_radius_obstruction.md": "a149c25f832c1330225296bfd0768261194585f8b6ec7d7c08e758799a498f12",
+        "mathematics/trace-bridge/checksum_free_residual.md": "7359f8419580237e20a80eaacd89f99b22ea1ca972ed4d3c547e247c9d12cbee",
+        "mathematics/trace-bridge/global_switch_transfer.md": "f0f1cd566879f073f1cef34c8d1a07c42bee1f4c59e1d0cf46fa7461006d6453",
+        "mathematics/trace-bridge/phase_trace_checkpoint.md": "dfb24323b3b095cc08348e5ac53b6f7c202f04c591f8fb74f22d43bf9dbcfea8"
+      }
+    },
+    "BGS-TRACE-022": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "ed2251d1ba4048262209955aecef3ed87b464174aa42d73c02bfe750de790569",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/balanced_pair_schur_reduction.md": "6eed83183d9d7b920d3b2c815ca308d6dd7ab8d5827f3ae67b8b431906ef1fd6",
+        "mathematics/trace-bridge/phase_trace_checkpoint.md": "dfb24323b3b095cc08348e5ac53b6f7c202f04c591f8fb74f22d43bf9dbcfea8"
+      }
+    },
+    "BGS-TRACE-023": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "ad4f95c3f9a9190d24b946d65c3dfbbae470d996466e13e458f6f7143d65d7f2",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/compact_phase_pair_identity.md": "4b821bd3c4d67e0f07b32982be8ec06a5e7592d8574aa34c99f67b382b2060f3",
+        "mathematics/trace-bridge/complex_microscopic_phase_source_bounds.md": "9fcf9168a6ff39c8df8e4c1f106e969ce3e1cb3cfac963b7d81d2e9990b52b76",
+        "mathematics/trace-bridge/phase_trace_checkpoint.md": "dfb24323b3b095cc08348e5ac53b6f7c202f04c591f8fb74f22d43bf9dbcfea8",
+        "mathematics/trace-bridge/uniform_phase_pair_abel_bound.md": "ecd82a74edfabb89f6cbf46054d76c52dd41e5eb2d5a9790771b16a7c033da3f"
+      }
+    },
+    "BGS-TRACE-028": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "4a460c435c11588dc3aecdc14ab0beee69a733135d12d311e9e3995e9afbdb7f",
+      "direct_source_sha256": {
+        "archive/evidence/wave3_checked_20261007/raw/right_overlap/authorized_exports/right_overlap_and_unmasked_insertions.md": "4c149ab775835c42f4bdb537c558252bf8e129c4b359ef30f6fe1a8578ed8f3e",
+        "archive/evidence/wave3_checked_20261007/raw/right_overlap/authorized_exports/transpose_reduction.md": "83425306c15e3b7b69626ccd53c46c8c077bfa13078d6314961fe6f95b61ee30",
+        "mathematics/fixed-map/actual_charge_radial_shell.md": "3c8b45d181880ad4b401a239bb312cec59fc951ed82a10dd101d4e6da923f522",
+        "mathematics/fixed-map/four_branch_parametrix.md": "c696ebd39a52ca83205800a41fc30a9d570ebd3ed5dc96069f212948275600d7",
+        "mathematics/fixed-map/right_frame_unmasked_pinch_hierarchy.md": "a2e561bc09573166c6ef31bb341106d40188f0c033102f48b3cb648ff3a8c904"
+      }
+    },
+    "BGS-TRACE-029": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "aca9eb45d16bd22347abae08f7fbcbca74feaf00d728970c6cf8f6a417e2dd00",
+      "direct_source_sha256": {
+        "archive/evidence/wave3_checked_20261007/raw/convex_review/author_snapshot/annealed_compact_pinch_stability.md": "e28c5dec22270066ff2069c5568bb4ba19040bd20f97873bc11c0140f13507e6",
+        "archive/evidence/wave3_checked_20261007/raw/convex_review/author_snapshot/conditional_convex_pinch_resummation.md": "1a324c8ef0963dded61b84dfde27736e96cd85f55271d2a3d6dcb97ef7a1a0b0",
+        "mathematics/fixed-map/convex_pinch_weak_noise_and_deconvolution.md": "85eb682407f0eaea26712ceada4cbd7efd6a6dedeee28bedcf606b63bf7ef8e9",
+        "mathematics/trace-bridge/global_switch_transfer.md": "f0f1cd566879f073f1cef34c8d1a07c42bee1f4c59e1d0cf46fa7461006d6453"
+      }
+    },
+    "BGS-TRACE-053": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "0ec398e8578e74f753d7d1e9ed71730a8460f7ccae23d4e5aa2b01cbef7dbd0f",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/max_entry_phase_channel.md": "07cf2f681d05eb62f54366f2553853edb7ae9ab92485fca9ae4c1e54225e6f13"
+      }
+    },
+    "BGS-TRACE-054": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "7d94dda35e93cc9e413ec7ba10c016e69723498ebd1f18baf76a277f94af567f",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/sharp_inner_jet.md": "a5eb11b5736061240bee966f6b1f4a14bbcbd28d3188cfa4212b277691529566"
+      }
+    },
+    "BGS-TRACE-055": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "c80f4b9b19d2bd1e64363b579df170a616eae2240b2f9be3254fdae61a15c3e4",
+      "direct_source_sha256": {
+        "archive/record/research_candidates/20261011/README.md": "302dc4e5a0b0968d97823008ffdb2b1af58ecedb2d55c432e4447ca9072dfd81",
+        "archive/record/research_checkpoint_20261008.md": "ce83fe0c375e653fb145f3b453c2453e994e3f1b583dd2f6f9f76a8af98936ee"
+      }
+    },
+    "BGS-TRACE-056": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "de9378f15676f2677fcad1fa0ad4692ad70eefcb4c9499303a061c1e2382a5a1",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/phase_channel_real_flow.md": "bf2475d42770b4924828e2a9dc5b00212d890b44d5af101b2f2ad029bd6253ad"
+      }
+    },
+    "BGS-TRACE-057": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "2f1025bf411150dd9f5b2bacd1dfe86fdb5c580617537905d4948e4ec277e764",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/source_covariance.md": "de5866737bad0bfac76de4448fb5dfcd8d8b21b9672ac6851a7521faf5c969d2"
+      }
+    },
+    "BGS-TRACE-058": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "dae3e2571a1115438315d83cd55225633d8161273973ff25cdf11d77c72b8f31",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/integrable_phase_absorption.md": "99a3373b10cc7459e2523d4d261a7d85f72931112b7b5cee039e7bf737c3694e",
+        "mathematics/trace-bridge/physical_source_transport.md": "f610bb47807f9c435330d56be1dc8e67baaea023c47dffbcabcbf1e0186ba741"
+      }
+    },
+    "BGS-TRACE-059": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "4f5a2b236b7eb162ed0ff59bfedb1e8d6a679288b7096a43331317539f93a0d3",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/physical_source_transport.md": "f610bb47807f9c435330d56be1dc8e67baaea023c47dffbcabcbf1e0186ba741"
+      }
+    },
+    "BGS-TRACE-060": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "7ffe6b9c2928f57228fdbcb06ce1f902c4b01c1eebd9530f4bfb2365fccd0c08",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/all_moment_delay_bootstrap.md": "16b7aaf537b1061c4ce84a80be926de4ceed172b6a15e56e9b722a94143ba6c9",
+        "mathematics/trace-bridge/conditional_clock_universality.md": "956a6a084c147da92e6370cb6cee702918258c497d5e6f2bd712a93a8399dd55",
+        "mathematics/trace-bridge/delay_bootstrap.md": "0106b68413ec712296788e213c5a703cee5e617f0994f54ec39b63da4bcd817a",
+        "mathematics/trace-bridge/fourth_delay_law.md": "24aaecfe007f52418027624644f3e392fb9298edff6009c4ae696a442991a5ac",
+        "mathematics/trace-bridge/full_depth_clock_measure.md": "4421d66cf20650e88c8c58f6ae7de35791a1a71897747e977db5a7450607ecbf"
+      }
+    },
+    "BGS-TRACE-061": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "779eab2f94776d90060e120f05caab78fb4fb085d54d93f1bddf66d5027c34b8",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/clock_basis_obstruction.md": "a98f0e0a5423d5d8ee2cab57557c2b9e7ac48f0b20e8edc124805328576ccba6",
+        "mathematics/trace-bridge/finite_stiefel_bounds.md": "f549c59b3c3f9cb52d350027962254aa58be57bc51c96ab09f464d0c60b9919a",
+        "mathematics/trace-bridge/fresh_phase_average.md": "fc44a95d4082a707a1cac963ffdc44af7e660ec7ed6f118076167119bc6dd9b4",
+        "mathematics/trace-bridge/stiefel_fluctuation.md": "acfc4cb709a6c3b4edf4c88141377dfb7b5111493b2ac4587f74df7b8abedefd"
+      }
+    },
+    "BGS-TRACE-062": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "b260fb49a80551f274503c545dc536baa94240320e839f442c99bfacc9e027df",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/arbitrary_clock_law.md": "6c482e5d3e050b3a1d3196706f620ed54230fadd0154d972d0afdec68dcb585c",
+        "mathematics/trace-bridge/flat_completion.md": "9c2ecaf7b1f90ee16701d8bb1df714c3749c11c326d9d2c5076c739c23b1ff52"
+      }
+    },
+    "BGS-TRACE-063": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "ea712fa672a82ba9613440ce8b993369117d55eee2442190fe8a9eccb702b899",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/nonlinear_coercivity.md": "6b1d1c7ba5a37841064d95bbe33ad7999740fffe352175a7ab9d986b2578dd86"
+      }
+    },
+    "BGS-TRACE-064": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "064e34d1bb21cb0476d0fe8788a74b922f02c29b2ea1602e6c1df26330349eea",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/compact_groups.md": "6e9e9cc022a5c35e42c767c1586f04a6b8a83bfac19cdd047688564c42a1d10d",
+        "mathematics/trace-bridge/torus_contraction.md": "74a3efeb8635e71e7dcf993ea1025fcc513e066be897c17fda5c38934aa1bb5d"
+      }
+    },
+    "BGS-TRACE-065": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "6e4b940f5e29a7341095ce3aeaf18903e951ae99a62f73794dd42d3d6e471845",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/active_intervals.md": "04d65c9bf989a0567e42c4dfcb1882d1108abdc614b4dfb3c47414763d240386",
+        "mathematics/trace-bridge/coherence_form_factor.md": "d925cf31b9c99db75771be53dd252afef4ae5890a760dcfe59e63be5beafe8e2",
+        "mathematics/trace-bridge/collision_resummation.md": "1ccbe59f44a409a38d915b3195ffbb04e939f9b82a29d9025e103c715798d7d8",
+        "mathematics/trace-bridge/deterministic_ramp.md": "69a767de69c78fa2c401c6faca49d35f3bdb153e71247a68d11b415e8d6f71f8",
+        "mathematics/trace-bridge/inactive_resummation.md": "0f4057319e2bfe64df41967388fb66512502a55cb72c681bb4bcd2bec460f5fd",
+        "mathematics/trace-bridge/occupation_rank_law.md": "1287f45cf48af43e655ab1d3f815f0966cccb585b6fa90629df397f5f84bfc9e",
+        "mathematics/trace-bridge/orbit_reorganization.md": "4ef59e9875159ecae30c8cf7e9d7d8d05ca89b9f68fdcd8a82890aba0ed95450",
+        "mathematics/trace-bridge/rank_defect_theorem.md": "ead4baab6f0eaf18a157cb27a6cf2f74d5d91d44624b11e1ce83c8efe5b75c6d"
+      }
+    },
+    "BGS-TRACE-066": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "c85af8fc07b36a77fd2628d498dcd634b3033a86834d55a587942a1cda81ed5e",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/previous_rank_results.md": "7c8f5e8fb6764f3248b82dfe3663e0b7ceec81953eddcb76fa359aa7cdc35c25"
+      }
+    },
+    "BGS-TRACE-067": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "1d8d5ff8a7315261e56b489cf186cdbadcca4a1521b0f20b831c1bfd8253d94c",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/jack_coefficient_theorem.md": "725767451b20a0bc37f2700686dd5a169f5baa38e5eb1683c99791216e90f3de"
+      }
+    },
+    "BGS-TRACE-068": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "ac35637754a15247729c726c5babf75e1be56dc51b5f5b4dccd2405bc45ec00e",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/heisenberg_form_factor.md": "c1f32b42f7d3245631f6eb6ca96ed64269d784a6e45bb7291c5517091f3042b5",
+        "mathematics/trace-bridge/phase_contraction.md": "57079f74a2eabe614659dcc4e3e1e1276d69479c593cbad1f456ca8927207659",
+        "mathematics/trace-bridge/quenched_local_law.md": "40bab2af09985b225397321f95fc8ed657bb34fcb2fe50f87ab98366b29092d1"
+      }
+    },
+    "BGS-TRACE-069": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "dae68a6ee0b7daf8411addd147a346007249ec01222a9f2463df1be163b02a2f",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/critical_cse_gaussian.md": "327409fd18f8d67e830b40509f9736e2489c9eba0a063c1364b0274d8d2e0961",
+        "mathematics/trace-bridge/exact_cumulants.md": "1f0c2f755ebdc9c541fc29a842de1289e14011b63628cf0de9a8106332331e56"
+      }
+    },
+    "BGS-TRACE-070": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "fa232155f4006e996276d1e1ff9ad596d40ae8d09d9f5765b951e1117e79b888",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/form_factor_curve.md": "63598a67ed25546d9fe4d4dcc29ffb69e0760f0e3de06e1005c9378e86fdc283"
+      }
+    },
+    "BGS-TRACE-071": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "af2ccfc6bdc5eda950b1778ad6e1704dbb228f1e03508b6571a3e567bc22e718",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/laplace_path_transport.md": "5d8e2a01a8b8d703dde89a4ea6994c37ba448065dadbfbaea8cb55918e733977"
+      }
+    },
+    "BGS-TRACE-072": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "1cadb6eff288c5732209fa2738bb8af49eb5052fab15e33e4553387661a4ecde",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/polar_wkb_quantization_stability.md": "e41d5348b61ecc6d69ff9dbfadcc9a6f0ce560dfeb45c5550b0692297a841aee",
+        "mathematics/spectral-obstructions/microscopic_rounding_control.md": "55480480a7914840160a8612d729a2abf1fc45af755a449997a53da9e8c638e9",
+        "mathematics/trace-bridge/deterministic_path_transport.md": "8242ffca07a805375cf114fb43b3b77ef5c98f5fca518c3571bd6a700ce2ec66",
+        "supplement/fixed_map/ergodic-transfer/ergodic_spectral_transfer.md": "28b76d0fb3a64d7875aaa568ef3817dadfd9b478d965561bb11edc587bf62cf8"
+      }
+    },
+    "BGS-TRACE-073": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "baffb505f4f7a5d7f1b96bc5c8bf28c1635ea24193e61ad68340b44da72f7c65",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/delay_bootstrap.md": "0106b68413ec712296788e213c5a703cee5e617f0994f54ec39b63da4bcd817a",
+        "mathematics/trace-bridge/schur_censoring_gap.md": "1c3dc47b89fb76e87101377846d7063e806cc4d5175fd83de040a6b338441901"
+      }
+    },
+    "BGS-TRACE-074": {
+      "receipt": "record/audits/legacy_batch5_20261227/review_receipt.json",
+      "contract_sha256": "a623f5a1096d4e303cf0abf1cc690c10f711fe570a17ea9349cab1d89ca15feb",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/unitary_two_step_obstruction.md": "9ce04832d804632591baf9037c9ca31e4e39dbb7bb041b47f783b55b58cb0253"
+      }
+    },
+    "BGS-TRACE-075": {
+      "receipt": "record/audits/legacy_batch6_20261227/review_receipt.json",
+      "contract_sha256": "d603c56238206f769d265f2abe218858a35b2b56d8f5766534584d25e762324e",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/two_step_restoring_drift.md": "7aa4843cf7b22b92e5aea38f1d08ee0a29948927226c2761f38a1b9bdeb80ab0"
+      }
+    },
+    "BGS-TRACE-076": {
+      "receipt": "record/audits/legacy_batch6_20261227/review_receipt.json",
+      "contract_sha256": "fd414784cbb2b4abda7ff481a500dd5b8ba5c5a20861f56cd69dc17418676f90",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/conditional_clock_universality.md": "956a6a084c147da92e6370cb6cee702918258c497d5e6f2bd712a93a8399dd55",
+        "mathematics/trace-bridge/full_depth_clock_measure.md": "4421d66cf20650e88c8c58f6ae7de35791a1a71897747e977db5a7450607ecbf",
+        "mathematics/trace-bridge/haar_feedback_clock_law.md": "cb4468a081f21703f477d3bf2cbd70e6f2f3ede8ae8cf0ca14f05a2bcc79fc2d"
+      }
+    },
+    "BGS-TRACE-077": {
+      "receipt": "record/audits/legacy_batch6_20261227/review_receipt.json",
+      "contract_sha256": "47d2dad61aeb679e05cfa8f3773096f9a0bd2faf01a3bbec5c76acc35f14b3a2",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/green_compression_gap.md": "644536b6ade18ff7beae65e738c588f5609fef2184ae237a2a7b21c23fa10ae0"
+      }
+    },
+    "BGS-TRACE-078": {
+      "receipt": "record/audits/legacy_batch6_20261227/review_receipt.json",
+      "contract_sha256": "aee3fc19bf344f69fe259a1291268ea9b6a0045722da6b00adde93cb3425f6a3",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/two_step_increment_variance.md": "a4401c2b5b759ddd9d6e0af6ce6ea53bf994e5df826ae33ad90c12c8e8e6d39f"
+      }
+    },
+    "BGS-TRACE-079": {
+      "receipt": "record/audits/legacy_batch6_20261227/review_receipt.json",
+      "contract_sha256": "f206bf7f6b2d99c2d89513e9e0b3cfa0e341602c2c4d1cf62c3f777c812fe801",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/two_step_stopped_concentration.md": "7a8439403df0f0cd4af8e7fe5321fe111a88efae4cb22ae24aa089cd358298c4"
+      }
+    },
+    "BGS-TRACE-080": {
+      "receipt": "record/audits/legacy_batch6_20261227/review_receipt.json",
+      "contract_sha256": "5e20966481a3cbad8f7a6a1b5972196cedc215810071cb626b4ff3b3dd625d9d",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/conditional_clock_universality.md": "956a6a084c147da92e6370cb6cee702918258c497d5e6f2bd712a93a8399dd55",
+        "mathematics/trace-bridge/full_depth_clock_measure.md": "4421d66cf20650e88c8c58f6ae7de35791a1a71897747e977db5a7450607ecbf",
+        "mathematics/trace-bridge/unconditional_feedback_flatness.md": "4922176ff669d4666b65d2380115948d3d3c0e6339f1d8db03c98db3775722df"
+      }
+    },
+    "BGS-TRACE-081": {
+      "receipt": "record/audits/legacy_batch6_20261227/review_receipt.json",
+      "contract_sha256": "1bf539a8fdd59ebc54ce1e45aa337d6db9cd0b65e8b6a5fdad9c4f7e9d66fa01",
+      "direct_source_sha256": {
+        "mathematics/spectral-obstructions/flat_spectrum_obstruction.md": "33cda26a263327c89dc943485b1dacc9e5e21ba0bd3cc767629864bc5689e53b"
+      }
+    },
+    "BGS-TRACE-082": {
+      "receipt": "record/audits/legacy_batch6_20261227/review_receipt.json",
+      "contract_sha256": "4433e1bbcd907075ab914b10d627688d1cd728b9a9b2228ce036f7bfe2f0cce0",
+      "direct_source_sha256": {
+        "mathematics/spectral-obstructions/coherence_memory_plateau.md": "b4bb5488ff9ab596952de9a3acfbd05118d3fc93e751e6a1c403ed3951fb3313"
+      }
+    },
+    "BGS-TRACE-083": {
+      "receipt": "record/audits/legacy_batch6_20261227/review_receipt.json",
+      "contract_sha256": "18961c805b4e9d29f5e25b91e7e562d88996c58cac1c463ba466b89ef959a17b",
+      "direct_source_sha256": {
+        "mathematics/spectral-obstructions/coherent_first_return_pulse.md": "fcc20d9a494c6f031758694bd1440de14797a9281dd4aea9b24d15702a1a0f17"
+      }
+    },
+    "BGS-TRACE-084": {
+      "receipt": "record/audits/legacy_batch6_20261227/review_receipt.json",
+      "contract_sha256": "de5bcf1eda78d2160e19fb28f3e8cd0ecf6cbd541140889fd22ad6d047b40f6f",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/resonant_mesoscopic_criterion.md": "c4b5259827e3dbcc677e3bd5c6d793f6f8f0fbc7e2a40bdc0eeb4b2929e745e3"
+      }
+    },
+    "BGS-TRACE-085": {
+      "receipt": "record/audits/legacy_batch6_20261227/review_receipt.json",
+      "contract_sha256": "ac6fd337b3042529fb0613aaada4b37533a0c02eb6709821e76feee4175306c9",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/root_lifting_sector_boundary.md": "955f8ad605f99afbd3a231fbe672247571caec71554ce05718ac7c95f922c17b"
+      }
+    },
+    "BGS-TRACE-086": {
+      "receipt": "record/audits/legacy_batch6_20261227/review_receipt.json",
+      "contract_sha256": "9c96402c5c9569116eb4508e0c513f446b7adca2275234db666054bbbdc36888",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/all_order_process_closure.md": "3533ab3950d26bc706d5d8772aef009e7ea69572f2eb4c9947ebc6190b9bfdbd"
+      }
+    },
+    "BGS-TRACE-087": {
+      "receipt": "record/audits/legacy_batch7_20261227/review_receipt.json",
+      "contract_sha256": "27877881a3382aec110eb91a88d83fa46b5ab048c275c5a8d4c1a4fbbb7a32ce",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/parameter_deaveraging.md": "f334b8223baeb264d185920ae2d15b15186b83ceecd47bd1c775874d06703b7f"
+      }
+    },
+    "BGS-TRACE-088": {
+      "receipt": "record/audits/legacy_batch7_20261227/review_receipt.json",
+      "contract_sha256": "2b50a35c7c8efb95ff29508112861715ff89e9af90828ee13fa1c6af84f5e453",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/equal_edge_occupation.md": "bdc365eba699147b6326566786380cf16fed07bf8c750b0027f3a7a09fbbae7e"
+      }
+    },
+    "BGS-TRACE-089": {
+      "receipt": "record/audits/legacy_batch7_20261227/review_receipt.json",
+      "contract_sha256": "318f7a4ede3f7694e96f3f089413a8228ea1cb60eceba299293c483045fa9ebd",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/collision_crossover.md": "ddbed5376c471488ff3929cd9377072620341957d807f31d6688bb774669977f"
+      }
+    },
+    "BGS-TRACE-090": {
+      "receipt": "record/audits/legacy_batch7_20261227/review_receipt.json",
+      "contract_sha256": "777138a6e049a3117565300e1952b2b810bdc186d5d1cc67835e363926397bf7",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/bounded_radial_ratios.md": "fd43c992aa69e62c6aba02d3a3017a790ad48e406cb2c3d10cdb5d40a8e06303"
+      }
+    },
+    "BGS-TRACE-091": {
+      "receipt": "record/audits/legacy_batch7_20261227/review_receipt.json",
+      "contract_sha256": "e3f47a836bf0140f31b79a4f5ff46cecbc39c62d5e9f4d151e7d4eb731a7cd37",
+      "direct_source_sha256": {
+        "mathematics/trace-bridge/hardy_spectral_remainder.md": "b0348248d72a57d06f99eafeafb5f5c30a8e65af4c8914f7e880081cfb6804f5"
+      }
+    },
+    "BGS-TRACE-092": {
+      "receipt": "record/audits/legacy_batch7_20261227/review_receipt.json",
+      "contract_sha256": "7a9161c6801b9d563c630a4cfda992f0b34de06037d0274fa0da001da5509f68",
+      "direct_source_sha256": {
+        "archive/record/reviews/abel_rigidity_20261016.md": "26e8f1d6a3a33f3057473bcf3bb7c988c69db142c43531f2706598040d9d2905",
+        "mathematics/trace-bridge/abel_clock_rigidity.md": "3ada9ca35cbc3a2a1feb06d9c0d22bdcf7e12a91c582c22795e3aed26305b271"
+      }
+    },
+    "BGS-TRACE-093": {
+      "receipt": "record/audits/legacy_batch7_20261227/review_receipt.json",
+      "contract_sha256": "982b5e885d5d629ecae06e8271edb5242b3fdeba3e6c90778cb2b6fcd8a832df",
+      "direct_source_sha256": {
+        "archive/record/reviews/gaussian_hessian_20261016.md": "b6da4505ef4ee3114e17857242f3b31046873921140c219a897c5fceab3d8c53",
+        "mathematics/trace-bridge/gaussian_equal_edge.md": "01b0accdafb492acbf76102fcd0f74d6a6326282a7838000d6b852d9e09ea743"
+      }
+    },
+    "BGS-TRACE-094": {
+      "receipt": "record/audits/legacy_batch7_20261227/review_receipt.json",
+      "contract_sha256": "59609a0488324124cc295af06a2c324c3fde91fb554f3fdb3d0a1935efb30b2a",
+      "direct_source_sha256": {
+        "archive/record/reviews/wick_poisson_20261016.md": "409a5c6765dd2a975ebebc1fc41d268e6798faa2c4709c3bd0588e73560a76ef",
+        "mathematics/trace-bridge/wick_collision_poisson.md": "4caa59a05bc50343aa6caa492b4cd1b136ceafd8c7a1aad5384166a4d038521a"
+      }
+    },
+    "BGS-TRACE-095": {
+      "receipt": "record/audits/legacy_batch7_20261227/review_receipt.json",
+      "contract_sha256": "a34714aac8e9463bc0939947fd5e86abfca49de8972c742f0f56bbe056407dda",
+      "direct_source_sha256": {
+        "archive/evidence/executions/20261019/chat-research/bgs_focus_20261016/deep_feedback_gaussian.md": "0e6fb9439878e0eb2e78c30e93c583ccec0aa67440a266fb3da5cd2ad6c18eac",
+        "archive/evidence/executions/20261019/chat-research/bgs_focus_20261017/dimension_uniform_feedback.md": "56196db6eda04fba68f5e720e679ba74f1983eea55358304c60101a4c9ffda55",
+        "mathematics/trace-bridge/phase_ensemble_continuation.md": "20c56ec4774e1c1c6990a30adbb70f4a1b47c55cc883aaf5a1ec9fc1663e9e19"
+      }
+    },
+    "BGS-TRACE-096": {
+      "receipt": "record/audits/legacy_batch7_20261227/review_receipt.json",
+      "contract_sha256": "67e6c4508817ee9b9a0bf735305913ef0fb5867bb44f81134381eea6150cd188",
+      "direct_source_sha256": {
+        "archive/evidence/executions/20261019/chat-research/bgs_focus_20261017/transmission_spectral_averaging.md": "32f545d6b1ecdf2ab02af1f00d576cce4e53ac42446857f3fb916488beb9d50a",
+        "mathematics/trace-bridge/phase_ensemble_continuation.md": "20c56ec4774e1c1c6990a30adbb70f4a1b47c55cc883aaf5a1ec9fc1663e9e19"
+      }
+    },
+    "BGS-TRACE-097": {
+      "receipt": "record/audits/legacy_batch7_20261227/review_receipt.json",
+      "contract_sha256": "5fad4b678dc927e7979d450586a1aed5ca1d47f07125ca0f0e0c045af6c5b730",
+      "direct_source_sha256": {
+        "archive/evidence/executions/20261019/chat-research/bgs_continue_20261017/tensor_path_current_limit.md": "8698f8e8f8dce122bde5fc7a1571d195b78dc92e1e44e338070241fc1e229667",
+        "archive/evidence/executions/20261019/chat-research/bgs_continue_20261017/uniform_heisenberg_path_current.md": "790bee316873e3d68adb6e124a60a964618e9ceb717c88404b3b63c0fab9882a",
+        "mathematics/trace-bridge/phase_ensemble_continuation.md": "20c56ec4774e1c1c6990a30adbb70f4a1b47c55cc883aaf5a1ec9fc1663e9e19"
+      }
+    },
+    "BGS-TRACE-098": {
+      "receipt": "record/audits/legacy_batch7_20261227/review_receipt.json",
+      "contract_sha256": "05b3d6f8fd19288159296450f1645da83403092627a6b4f328e22626b48bf50e",
+      "direct_source_sha256": {
+        "archive/evidence/executions/20261019/chat-research/bgs_attempt_20261018/secular_hierarchy_ru.md": "0359e1eae429d4461a172a4a1c33a0dfeba83c52ce9bd625cb983c20d262d031",
+        "mathematics/trace-bridge/phase_ensemble_continuation.md": "20c56ec4774e1c1c6990a30adbb70f4a1b47c55cc883aaf5a1ec9fc1663e9e19"
+      }
+    },
+    "BGS-TRACE-099": {
+      "receipt": "record/audits/legacy_batch7_20261227/review_receipt.json",
+      "contract_sha256": "6e6c97fde3899ebd7fa8fcdc93d2383f3aa75279b145560022c63a80e249c5cb",
+      "direct_source_sha256": {
+        "archive/evidence/executions/20261019/chat-research/bgs_boundary_20261018/generic_bilinear_window_ru.md": "fb2d6aa752eac78d1049c2dab7cfb427e842d9f95238fb811d64b243f3e3f6ae",
+        "archive/evidence/executions/20261019/chat-research/bgs_boundary_20261018/polynomial_trace_window_ru.md": "619f2c85d4aef7319f8ddda0dc1bdd3e20f077a9716c3408453c585fc575d620",
+        "mathematics/trace-bridge/phase_ensemble_continuation.md": "20c56ec4774e1c1c6990a30adbb70f4a1b47c55cc883aaf5a1ec9fc1663e9e19"
+      }
+    }
+  }
+}

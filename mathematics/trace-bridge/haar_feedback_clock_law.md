@@ -136,6 +136,23 @@ matrices, with scalar density \(e^{-|g|^2}/\pi\). Then
 X\stackrel{d}{=}G_0W^{-1/2},\qquad W=Y_0^*Y_0.                    \tag{9}
 \]
 \(W\) has density proportional to \(\det(W)^u e^{-\operatorname{Tr}W}\).
+For completeness, write the Gaussian QR decomposition of \(Y_0\) as
+\(Q_0R\), where \(R\) is upper triangular with positive real diagonal
+\(r_j\). Successive orthogonal projections of the complex Gaussian columns
+give the density of \(R\), proportional to
+\[
+ e^{-\operatorname{Tr}(R^*R)}
+ \prod_{j=1}^u r_j^{2(2u-j)+1}.
+\]
+At step \(j\), the residual Gaussian dimension is \(2u-j+1\) over
+\(\mathbb C\); its radial density gives the indicated power. The
+off-diagonal coefficients are independent standard complex Gaussians.
+The Hermitian Cholesky change \(W=R^*R\) has real Jacobian proportional to
+\(\prod_{j=1}^u r_j^{2(u-j)+1}\): separating the first row gives one
+diagonal derivative \(2r_1\) and \(u-1\) complex scalings by \(r_1\),
+then the Schur complement repeats the calculation. Dividing the two
+densities gives \(\prod_j r_j^{2u}=\det(W)^u\), as asserted.
+
 Changing \(G_0=XW^{1/2}\) contributes \(\det(W)^q\).
 The Hermitian gamma integral of \(W\) then gives
 \(\det(I+X^*X)^{-(2u+q)}\), exactly (2); its congruence Jacobian

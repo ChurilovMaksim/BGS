@@ -566,3 +566,25 @@ import Bgs.NativeTerminalFinite
 import Bgs.HistoricalProofKernels
 import Bgs.HistoricalWitnessBounds
 import Bgs.HistoricalQuartic
+
+import Bgs.CayleyGeneralAlgebra
+import Bgs.Fm002004Elementary
+import Bgs.TraceBridgeFinite
+import Bgs.LegacyAdjointResolventFinite
+
+import Bgs.Fm005007Algebra
+import Bgs.Fm008011Elementary
+import Bgs.ResonanceFiniteAudit
+import Bgs.CueFiniteAudit
+import Bgs.Flow001004Elementary
+
+import Bgs.Fm013Constants
+import Bgs.FlowFiniteAudit
+import Bgs.Flow009012Elementary
+import Bgs.FlowTransportFiniteAudit
+import Bgs.TraceFiniteAudit
+import Bgs.Flow017021Elementary
+import Bgs.Fm024027Elementary
+import Bgs.Trace024027Elementary
+
+import Bgs.LegacyTrace084Bound

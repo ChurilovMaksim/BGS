@@ -7,6 +7,50 @@ from wave2_integration_audit import check_prior_claims
 from wave3_checked_replay import source_bytes
 ROOT=Path(__file__).resolve().parents[2]
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+PROMOTED_REVIEW_IDS={'BGS-TRACE-024','BGS-FM-031','BGS-TRACE-025','BGS-TRACE-026','BGS-TRACE-027'}
+PROMOTED_REVIEW_FIELDS={'boundary','ledger_status','evidence','verifiers'}
+
+def check_promoted_reviews(root, prior, current, review_store):
+    """Exact later audit amendments, retaining the immutable promoted contracts.
+
+    Only the five named Wave2 rows and four explicit review/evidence fields
+    may differ. State, title, formalization and all other non-path fields
+    remain pinned; historical source hash and actual audit receipt required.
+    """
+    require(review_store.get('schema')=='bgs-wave2-promoted-claim-review-amendments-v1',
+            'promoted-review schema differs')
+    rows=review_store.get('amendments',[])
+    amended={r['id']:r for r in rows}
+    require(len(rows)==len(amended) and set(amended)==PROMOTED_REVIEW_IDS,
+            'promoted-review ID set differs')
+    for c in prior:
+        if c['id'] not in PROMOTED_REVIEW_IDS:continue
+        cid=c['id']; row=amended[cid];v=dict(current[cid]);old=dict(c)
+        digest=hashlib.sha256(json.dumps(c,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
+        require(row.get('historical_row_sha256')==digest and row.get('disposition'),
+                'promoted-review provenance differs: '+cid)
+        require(set(row.get('fields',{}))==PROMOTED_REVIEW_FIELDS,
+                'promoted-review field set differs: '+cid)
+        receipt=strict_json(safe_path(root,row['review']).read_bytes())
+        require(receipt.get('schema')=='bgs-legacy-proof-review-receipt-v1' and
+                any(r.get('id')==cid and r.get('independent_analytic_review')=='PASS_WITH_REGISTERED_SCOPE'
+                    for r in receipt.get('claims',[])), 'promoted-review missing scoped receipt: '+cid)
+        old.update(row['fields'])
+        if cid=='BGS-TRACE-024':
+            v.pop('follow_on_result',None);v.pop('remaining_obligation',None)
+            old.pop('remaining_obligation',None)
+        delta={k for k in set(v)|set(old) if v.get(k)!=old.get(k)}
+        require(delta<={'source','manuscript','proof_dependencies'},
+                'promoted-row non-path contract change: '+cid)
+        if 'source' in delta:
+            require(safe_path(root,v['source']).is_file(),'promoted-row source path missing: '+cid)
+        for k in ('manuscript','proof_dependencies'):
+            if k in delta:
+                for rel in v[k]:
+                    require(safe_path(root,rel).is_file(),'promoted-row path missing: '+cid+' '+rel)
+        for rel in v['evidence']+v['verifiers']:
+            require(safe_path(root,rel).is_file(),'promoted-review evidence path missing: '+cid+' '+rel)
+
 def run(root=ROOT):
     m=strict_json((root/'record/wave3_promotion_mapping.json').read_bytes());require(m['right_final_receipt_status']=='passed final sealed closure','right final seal missing')
     require(m['v1_candidate_snapshot_sha256']=='8f16d97d6b4db441b3f9cee3adfa5daff2aa062ae86976fdff1d9b46339a15a3','v1 lineage changed')
@@ -27,26 +71,12 @@ def run(root=ROOT):
     # governed wave2 epoch channel covers them with no new table: applying
     # check_prior_claims reuses its set guard (amendment IDs == approved 93),
     # its per-row SHA binding, and its disposition/review requirements.
-    # The 5 wave2-promoted rows are NOT in that channel (they are new rows,
-    # not sealed old rows); for them only path-field deltas are admitted,
-    # every new path must resolve to an existing file, and their content is
-    # independently pinned by the wave2 audit's phrase/card checks. Any
-    # state, title, ledger, evidence, or boundary delta still fails.
+    # The five promoted Wave2 rows have a separate, explicitly sealed
+    # later audit-amendment table; arbitrary non-path edits still fail.
     _epoch_for_wave3=strict_json((root/'record/claim_integration_epochs.json').read_bytes())
-    _promoted={'BGS-TRACE-024','BGS-FM-031','BGS-TRACE-025','BGS-TRACE-026','BGS-TRACE-027'}
-    check_prior_claims([c for c in prior if c['id'] not in _promoted],current,_epoch_for_wave3)
-    for c in prior:
-        if c['id'] not in _promoted:continue
-        v=dict(current[c['id']]);old=dict(c)
-        if c['id']=='BGS-TRACE-024':
-            v.pop('follow_on_result',None);v.pop('remaining_obligation',None);old.pop('remaining_obligation',None)
-        _delta={k for k in set(v)|set(old) if v.get(k)!=old.get(k)}
-        require(_delta<={'source','manuscript','proof_dependencies'},'promoted-row non-path contract change: '+c['id'])
-        for _k in ('source',):
-            if _k in _delta:require(safe_path(root,v[_k]).is_file(),'promoted-row source path missing: '+c['id'])
-        for _k in ('manuscript','proof_dependencies'):
-            if _k in _delta:
-                for _rel in v[_k]:require(safe_path(root,_rel).is_file(),'promoted-row path missing: '+c['id']+' '+_rel)
+    check_prior_claims([c for c in prior if c['id'] not in PROMOTED_REVIEW_IDS],current,_epoch_for_wave3)
+    review_store=strict_json((root/'record/wave2_promoted_claim_review_amendments.json').read_bytes())
+    check_promoted_reviews(root,prior,current,review_store)
     # The Wave3 promoted delta is immutable. Later claims belong to an
     # explicitly recorded follow-on epoch, never to the original Wave3 review.
     wave3_ids={'BGS-TRACE-028','BGS-TRACE-029'}

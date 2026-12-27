@@ -113,6 +113,9 @@ R=N^{-2}\sum_{H=\operatorname{Re}U^2,\operatorname{Im}U^2}
  (P_0H)\otimes(P_0H).
 $$
 
+For matrices, \(\operatorname{Re}A=(A+A^*)/2\) and \(\operatorname{Im}A=(A-A^*)/(2i)\) here denote the Hermitian real and imaginary parts, not entrywise real and imaginary parts.
+
+
 Here $P_0$ removes the trace. We have $\|D\|\le |m_2|/N$,
 $R\ge0$, $\operatorname{rank}R\le2$, and
 $\operatorname{Tr}_{\mathcal H_0}R=(1-|m_2|^2)/N$.

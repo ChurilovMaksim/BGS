@@ -233,7 +233,7 @@ single branch, after factoring e(S_r(x,y)/h), its leading amplitude is
 
     sum c_{kl}e(kx+l S_r,x) a0_r = c(x,S_r,x)a0_r=a1_r.
 
-Taylor's integral remainder and |e(i alpha)-1|<=|alpha| give a remainder
+Taylor's integral remainder and |exp(i alpha)-1|<=|alpha| give a remainder
 bounded by C h (|l|+l^2+|kl|) for each Fourier coefficient, uniformly in
 x,y,r. This uses globally bounded a0 and its first derivative, and bounded
 S_xx; these follow from the phase/amplitude gluing and compact charts.

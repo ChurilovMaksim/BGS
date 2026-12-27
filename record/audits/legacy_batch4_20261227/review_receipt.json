@@ -1,0 +1,206 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "18 specific scoped historical reviews, not certification of full dependency graph. Lean code consists of narrow new algebraic checks pending exact head CI. Sealed Wave2 wrappers preserved.",
+  "claims": [
+    {
+      "id": "BGS-FUP-001",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fup_trace014016_formal002.md",
+      "finite_replay": "computations/verification/replay_legacy_fup_trace014016_formal002.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Reconstructed digit complement, repunit obstruction and odd-base Cohen theorem hypotheses; exact 28,794 digit tests and 510 binary Gram rows. Scope is off-diagonal digit FUP, not a generic classical/quantum mixing theorem."
+    },
+    {
+      "id": "BGS-TRACE-014",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fup_trace014016_formal002.md",
+      "finite_replay": "computations/verification/replay_legacy_fup_trace014016_formal002.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Reconstructed Weyl dimension and exact longest-eigenvalue inequality; isospectral control remains a deliberately constructed comparison, no actual-map conclusion."
+    },
+    {
+      "id": "BGS-TRACE-015",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fup_trace014016_formal002.md",
+      "finite_replay": "computations/verification/replay_legacy_fup_trace014016_formal002.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent once-counted three-block proof including two-anchor arc alignment, rank budget and repeated-subword removal; exact finite word controls, not unrestricted reconnection."
+    },
+    {
+      "id": "BGS-TRACE-016",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fup_trace014016_formal002.md",
+      "finite_replay": "computations/verification/replay_legacy_fup_trace014016_formal002.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent signed four-block and explicit U/V/W local flip proof; direct word enumeration 3858 pair configurations, 560 directed matches, 650 triple configurations with none; inherited FM021 and bounded rank-two certificate, not unrestricted reconnection."
+    },
+    {
+      "id": "BGS-FORMAL-002",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fup_trace014016_formal002.md",
+      "finite_replay": "computations/verification/replay_legacy_fup_trace014016_formal002.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent verification of exact historical Lean file digest, native_decide predicate semantics, and direct cyclic-word enumeration; does not re-prove the analytic compression/lifting theorem in Lean."
+    },
+    {
+      "id": "BGS-FM-024",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fm024027_formal003.md",
+      "finite_replay": "computations/verification/replay_legacy_fm024027_formal003.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Fm024027Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent all odd N joint-commutant case split, residue and lift argument, exact 49 cubic entries at N=7 and arithmetic multiplicities; imported bounded Casoratian/jet inputs retain specific prior reviews. Lean multiplicity arithmetic only."
+    },
+    {
+      "id": "BGS-FORMAL-003",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fm024027_formal003.md",
+      "finite_replay": "computations/verification/replay_legacy_fm024027_formal003.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent 46-factor, GF5 array and source succession review; old byte hash 431e… differs from current namespace-only 6f2b…; archived 19-module and later 24-module build receipts are historical, not current aggregate count. Native evaluation only; generic Rabin semantics not formalized."
+    },
+    {
+      "id": "BGS-FM-025",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fm024027_formal003.md",
+      "finite_replay": "computations/verification/replay_legacy_fm024027_formal003.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Fm024027Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent v2 weighted-detour Schur induction and parameter/root margins, preserving v1 incompleteness; exact GF5 q-Lucas controls and interval arithmetic; no uniform U simplicity. Lean scalar valuation-cost identities only."
+    },
+    {
+      "id": "BGS-FM-026",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fm024027_formal003.md",
+      "finite_replay": "computations/verification/replay_legacy_fm024027_formal003.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Fm024027Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent literal-time transfer and disjoint oldform counting, corrected N35 attribution to FM025 rather than FM008. Exact count checks; individually source-bound eigenjet premises retained, Lean only finite arithmetic."
+    },
+    {
+      "id": "BGS-FM-027",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fm024027_formal003.md",
+      "finite_replay": "computations/verification/replay_legacy_fm024027_formal003.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent fixed-charge compact-limit and strict norm gap with inherited parametrix, Jensen equality and high-charge estimates; exact finite controls, not repeated-step Markov or Heisenberg-time estimate."
+    },
+    {
+      "id": "BGS-FM-028",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fm028031.md",
+      "finite_replay": "computations/verification/replay_legacy_fm028031.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact Weyl midpoint phases, zero-fibre/translation compact completion and radial/resolvent threshold proof; named source dependencies restored, one-step FM027 gap not a substitute for compact fixed-offset limits."
+    },
+    {
+      "id": "BGS-FM-029",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fm028031.md",
+      "finite_replay": "computations/verification/replay_legacy_fm028031.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent qualitative Hermite–Lindemann and quantitative Roy application, exact 584 derivative-polynomial controls and strong-freeness obstruction; only triple-log window. Explicit qualitative source added."
+    },
+    {
+      "id": "BGS-FM-030",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fm028031.md",
+      "finite_replay": "computations/verification/replay_legacy_fm028031.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent noncommuting scalar/block coercivity and real absorption, exact determinant identity including nonnormal block; complex absorption counterexample retained. No signed or full SUSY conclusion."
+    },
+    {
+      "id": "BGS-TRACE-024",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/trace024027.md",
+      "finite_replay": "computations/verification/replay_legacy_trace024027.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Trace024027Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent fixed-lag Schur mixed curvature and alias-safe stationary phase, finite-rank annealed deletion, exact Hessian/Schur at r=1..20; inherited parametrix; sealed wrapper pending wording is historical. Narrow Lean phase-margin constituent only, not full theorem."
+    },
+    {
+      "id": "BGS-FM-031",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/fm028031.md",
+      "finite_replay": "computations/verification/replay_legacy_fm028031.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent fixed-N source cutoff; TRACE023 compact-stratum completion is an inherited reviewed analytic premise and was not independently re-proved in this review."
+    },
+    {
+      "id": "BGS-TRACE-025",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/trace024027.md",
+      "finite_replay": "computations/verification/replay_legacy_trace024027.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent changed-family rounding and simple-spectrum barriers; restricted statement not a proof of literal map or arbitrary strategy; no new analytic premise inferred."
+    },
+    {
+      "id": "BGS-TRACE-026",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/trace024027.md",
+      "finite_replay": "computations/verification/replay_legacy_trace024027.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Trace024027Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent corrected v2 zero extension, BEST/periodic/dihedral/current and negative plateau; 259 rooted edge types and marked cycle controls. Narrow Lean subtraction only, not full tree or Abel theorem."
+    },
+    {
+      "id": "BGS-TRACE-027",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch4_20261227/trace024027.md",
+      "finite_replay": "computations/verification/replay_legacy_trace024027.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Trace024027Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent complete occupation covariance, marked collisions and exceptional m=2, upper-half slow-window and transpose curvature; exact polynomial normalization through m40. Lean alias and generator identities only; no full formal certificate."
+    }
+  ]
+}

@@ -112,7 +112,7 @@ and the exact external coefficient-separation mapping.
 
 The [finite first-order companion](finite_cat_first_jet.md) proves simple U
 at N=35,175. N=35 remains an independent mechanism for the previously certified
-FM-008 case; no duplicate claim is created. N=175 remains bounded. The two
+FM-025 bounded leading-minor case; no duplicate claim is created. N=175 remains bounded. The two
 finite general-return controls are not promoted into additional full-U cases.
 
 No full uniform U simplicity, quantitative gap, full complex scalar U

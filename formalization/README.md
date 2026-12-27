@@ -714,3 +714,65 @@ the changed-edge rank minor, the Cayley summation, the quadratic
 hyperbolic recurrence and the greedy sign construction. Each declaration
 states its own hypotheses. Analytic reductions and external results
 remain outside these formal proofs.
+
+### Foundational proof re-audit (27 December 2026)
+
+The four new modules cover only finite constituents:
+[CayleyGeneralAlgebra](Bgs/CayleyGeneralAlgebra.lean) (universal field
+identities and integer bookkeeping), [Fm002004Elementary](Bgs/Fm002004Elementary.lean)
+(quadratic inequalities, polynomial margins and variance),
+[TraceBridgeFinite](Bgs/TraceBridgeFinite.lean) (finite weighted cycle sums
+and discrepancy bounds), and [LegacyAdjointResolventFinite](Bgs/LegacyAdjointResolventFinite.lean)
+(scalar Poisson/resolvent denominator, ratio and leading coefficient).
+Compilation is checked by exact-head CI; no full analytical CLT, imported
+point-count theorem, Poisson summation, Schwartz limit, or BGS conclusion
+is thereby formalized. See the [independent per-claim audit](../record/audits/legacy_batch1_20261227/review_receipt.json).
+
+### Second independent historical audit (27 December 2026)
+
+Five additional partial modules record only constituent algebra:
+[Fm005007Algebra](Bgs/Fm005007Algebra.lean),
+[Fm008011Elementary](Bgs/Fm008011Elementary.lean),
+[ResonanceFiniteAudit](Bgs/ResonanceFiniteAudit.lean),
+[CueFiniteAudit](Bgs/CueFiniteAudit.lean), and
+[Flow001004Elementary](Bgs/Flow001004Elementary.lean).
+These do not formalize the imported pressure, transcendence, point process,
+stochastic path, or microscopic-limit theorems. The existing FORMAL-001
+counts in its original receipt are historical; see the
+[current scoped review](../record/audits/legacy_batch2_20261227/formalization_scope.md).
+Exact-head CI compilation is required for the new finite declarations.
+
+### Third independent historical audit (27 December 2026)
+
+Additional finite constituents:
+[Fm013Constants](Bgs/Fm013Constants.lean),
+[FlowFiniteAudit](Bgs/FlowFiniteAudit.lean),
+[Flow009012Elementary](Bgs/Flow009012Elementary.lean),
+[FlowTransportFiniteAudit](Bgs/FlowTransportFiniteAudit.lean),
+[Flow017021Elementary](Bgs/Flow017021Elementary.lean) and
+[TraceFiniteAudit](Bgs/TraceFiniteAudit.lean).
+They cover specific finite Gaussian, chart, variance, exponent, action
+and arithmetic inequalities, not the corresponding full asymptotic,
+probabilistic or analytic transfer theorem. See the
+[claim-specific audit record](../record/audits/legacy_batch3_20261227/review_receipt.json).
+Five foundational open statements were reviewed only for scope and
+remain open with no new certificate link.
+
+### Fourth independent historical audit (27 December 2026)
+
+New narrow modules [Fm024027Elementary](Bgs/Fm024027Elementary.lean)
+and [Trace024027Elementary](Bgs/Trace024027Elementary.lean) contain
+multiplicity, valuation-cost, phase-margin, alias and generator arithmetic
+only. The historical Wave2 contracts still carry no full Lean formalization;
+the three narrow TRACE constituents are recorded separately by the
+[review receipt](../record/audits/legacy_batch4_20261227/review_receipt.json).
+Exact-head CI is required to certify compilation. The historical SevenPrimary
+certificate is unchanged; its namespace-only [source succession](seven_primary_certificate_succession.md)
+must be distinguished from a fresh aggregate build.
+
+### Later historical review: exact TRACE-084 decimal correction
+
+[LegacyTrace084Bound](Bgs/LegacyTrace084Bound.lean) gives the exact
+rational envelope and compares both adjacent decimal bounds. This is a
+finite rational constituent, not a formalization of the analytic trace
+estimate or BGS. Exact-head compilation remains required.

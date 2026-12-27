@@ -47,7 +47,7 @@ Exact source uses:
 
 - Proposition 1.2 and ensuing paragraph, printed 14–16: bounded linear passage from two-sided Hölder potentials to cohomologous future potentials, with a weaker Hölder exponent.
 - Theorem 2.2, Proposition 3.2 and Theorem 3.5: mixing finite-state Ruelle theory, Gibbs cylinder bounds and unique equilibrium.
-- Proposition 4.10, printed 60: pressure derivative is equilibrium integration.
+- Proposition 4.10, printed 59: pressure derivative is equilibrium integration.
 - Theorem 5.5(ii) **and its proof**, printed 81–84: locally uniform exponential approximation of periodic partition sums by the leading pressure exponential. The bare theorem statement describes series convergence; the exponential bound used here is in the proof.
 - Appendix III.3, printed 227–230, especially 229: Hölder coding, unique coding off iterated boundaries, bounded fibres, and stable/unstable boundary invariance.
 - Appendix III.9–III.11, printed 239–240: the exact periodic multiplicity correction. It is considered explicitly in Section 6, not silently discarded.

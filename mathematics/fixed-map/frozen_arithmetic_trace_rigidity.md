@@ -11,7 +11,7 @@ The all-minor theorem `BGS-FM-008` and the common-reversor certificate
 
 ## Exact statement
 
-For the unchanged odd-dimensional frozen model
+For the unchanged odd-dimensional frozen model with odd \(N\ge3\),
 \(U_N=e^{i\tau NA_N}M_N\), \(\tau=10^{-80}\), and every \(m\ge1\),
 \[
  \boxed{\operatorname{Tr}U_N^m\ne0.}                         \tag{1}

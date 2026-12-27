@@ -14,7 +14,7 @@ and scope is [`record/claim_ledger.md`](record/claim_ledger.md).
 ## Registered claims
 
 Registry schema `bgs-claims-v1`; registry updated
-**2026-12-26**. **1589 registered claims.**
+**2026-12-27**. **1589 registered claims.**
 
 | Registered state | Claims |
 |---|---:|
@@ -101,7 +101,7 @@ rendered in full in the [claim registry](record/claim_registry.md).
 ## Corrections
 
 Errata registry schema `bgs-errata-v1`; updated
-**2026-12-19**; **69 registered entries**.
+**2026-12-27**; **71 registered entries**.
 The status authority for corrections is
 `record/retractions.md`; the generated reader-facing index
 is [`ERRATA.md`](ERRATA.md).

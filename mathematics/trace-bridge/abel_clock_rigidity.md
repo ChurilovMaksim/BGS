@@ -6,7 +6,7 @@
 review. The identities and quantitative theorem below are proved from their
 displayed assumptions. They concern arbitrary unitary spectra and stationary
 point processes, including multiplicities. They supply no estimate of the
-unchanged physical propagator's Abel energy. No external priority, BGS solution or analytic Lean certificate is claimed.
+unchanged physical propagator's Abel energy. No external priority or BGS solution is claimed. The later Mathlib ClockRigidity module formalizes the exact finite positive Abel decomposition and equality characterization; the quantitative square-root rigidity/transport and actual asymptotic estimate are not formalized.
 
 The clock minimum itself is prior: see `BGS-TRACE-007` and its Cohn--Kumar
 source. `BGS-TRACE-091` gives a different, Hardy-space positive remainder.
