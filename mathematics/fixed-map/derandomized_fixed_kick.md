@@ -45,12 +45,12 @@ Each section below names the statement and its status and points to the proof. W
 - **Theorem 2.** The N-average equals the ν-average F_m(η).
 - **Theorem 3 / Prop R.** Orbit form over G, with |k_ν|² ∈ {0, |V[4]|/D}.
 - The Bohr average groups exactly by equal action (phase 1, §6, first display). Already m=1 has a single supported point of unit weight and B_1=1, not 2. Under ND_m the value is B_m^sym; short orbits and reflection stabilizers can make it strictly smaller than 2m (ERR-069).
-- Pointwise self-averaging in a single N is **false**.
+- At fixed effective coupling a common pointwise limit fails exactly if two unit residues give distinct squared moduli; nonconstancy outside a discrete coupling set is certified for m=2,…,9. No such claim for the physical η=τN.
 - Proof: `phase1_trace_formula.md` §2–§7 (symmetry class §7). Lean: H_mX_m = D_mI and tables only (`Bgs.LineB.Derand`).
 
 ### <a id="claim-164"></a>BGS-TRACE-164: 2m law for general m (conditional on ND_m)
 - **Theorem 4.** Under ND_m, 0 ≤ 2m − B_m ≤ 224m²D_m^{−1/2}.
-- **Theorem 5.** At η = τN, the N-average over an explicit window performs the η-average. With τ = 10⁻⁸⁰ and crude constants, the window is non-empty only for m ≤ 6.
+- **Theorem 5.** At η = τN, the explicit finite-window bound compares the N-average with the Bohr mean under its gap and sampling hypotheses. The 2026-12-27 correction retains the squared amplitude error and both incomplete-block proportions. With τ = 10⁻⁸⁰, the reported small-error windows for m≤6 are numerical estimates until the gap lower bound and constants are certified; no equality or fixed-τ limit is inferred.
 - Phase 1, §6 reports numerical action clustering through m=9 (except m=6, where two non-dihedral torsion clusters are exact). The absolute numerical values in that table are finite comparisons, not a proof of ND_m for other times.
 - Proof: `phase1_trace_formula.md` §6, §8.
 
@@ -105,6 +105,7 @@ Each section below names the statement and its status and points to the proof. W
 
 ### <a id="claim-173"></a>BGS-TRACE-173: Theorem D_cert on η ∈ [1, 81.574] (proved; computer-assisted, directed rounding) [upgraded by the second reader, 2026-10-29]
 - For every η in the 93 contiguous intervals I covering [1, 81.57406988332305] and every odd m ≥ 5: |χ_m(η)| ≤ C'_I ρ'_I^{m−1}, together with the lower bound of TRACE-171. Here C'_I, ρ'_I are the **directed-rounding constants** of the independent rerun (per-interval table: `computations/verification/lineB/second_reader/logs/b1/b1_summary.json`): max_I ρ'_I = 0.999820 < 1, max_I C'_I = 1.43e+07 (C'_I = Σ_a C_{I,a}). The proved statement uses these constants, **not** the authors' float constants (C_I ≤ 3.64·10⁶, ρ_I from the IEEE-float grid), which are not themselves directed-rounding certified. For a ≠ 0, t9_cert.py reports ρ'_{I,a} = max(0.9, ·), so ρ'_I ≥ 0.9 on every interval (weaker than, and consistent with, the float values).
+- Independent 2026-12-27 archival recheck: all 372 subcases and exact union-of-ball coverage were checked, but Arb was unavailable for a fresh full run. The serialized raw per-interval numbers in three reused rows were rounded for display, and final binary conversion/summation can round to nearest. Use padded values ρ'_I=max(stored ρ_a)+10^-7 and C'_I=(Σ stored C_a)(1+10^-6) (under the recorded arithmetic accuracy premises, including vectorized NumPy exp in dropped-mass calculations), or a new fully outward serialization. Exact rational recombination gives padded maxima 0.99981979<0.999820 and 14296316.756115744<1.43e7, consistent with the historical global conservative envelope. This is a partial fresh audit, not a new 93-interval computational certificate. The threshold for 2mχ must be separate from the χ-only threshold.
 - Method: `phase4_parity_certificate.md` §1.3–§1.5.
 - Envelope fixes:
   - G1: the tilted Bessel truncation tail is now proved: ≤ 2y^{J+1}/(J+1)!·e^y per factor, at most 10⁻²⁰⁴ at η = 1 and 2.1·10⁻⁸⁶ at η = 81.6.
@@ -142,13 +143,13 @@ C_η is not explicit, and uniformity in η is not claimed.
 - Sources: `phase2_kernel_ramp_nd.md` §C5; `phase3_parity_decomposition.md` §3–§5; `phase4_parity_certificate.md` §2.3.
 
 ### <a id="claim-178"></a>BGS-TRACE-178: torsion-split identity F = F_gen + F_tor (proved, trivial; interpretation numerical)
-- `phase4_parity_certificate.md` §2.3.
+- Exact ordered-pair partition: the generic term contains pairs with both norm classes nonzero modulo p. The complementary “torsion” term also contains mixed pairs and is not necessarily nonnegative. It is not an independent pure torsion variance. The numerical interpretation is separate. See `phase4_parity_certificate.md` §2.3.
 
 ### <a id="claim-179"></a>BGS-TRACE-179: Conjecture R (refuted as stated, at η = 2; R_NSW split out as BGS-TRACE-210)
 - For 0 < η₀ ≤ η₁: max_{η∈[η₀,η₁]} |W̃^rest_m(η)| = o(m).
-- Evidence: for η ∈ [10, 400], |W̃^rest|/2m ≤ 0.11 (m = 7), 0.05 (m = 9), 0.018 (m = 11; −0.0175 at η = 400), 0.008 (m = 13; three η).
+- Historical numerical samples (not uniform over η): for sampled η ∈ [10, 400], |W̃^rest|/2m ≤ 0.11 (m = 7), 0.05 (m = 9), 0.018 (m = 11; −0.0175 at η = 400), 0.008 (m = 13; η=10,25,50 only).
 - Literature check: `phase4_parity_certificate.md` §2.1–§2.2.
-- *Line E annotation (2026-10-30; state unchanged, open):* see `resonant_residue_lineE.md`. The k1-kick analogue of R is violated on a finite range (BGS-TRACE-187, computer-assisted) and, conditionally on H∞, for all large m (BGS-TRACE-188). For the kick of this conjecture, |W̃rest_m(2)| > m is certified at m = 11 and 13 only (BGS-TRACE-195, computer-assisted; an m = 17 certificate is pending and nothing is claimed for it), and asymptotic failure along 3 ∤ m holds only conditionally on H∞,7 (BGS-TRACE-196). R itself is not disproved.
+- *Line E annotation (2026-10-30; state unchanged, open):* see `resonant_residue_lineE.md`. The k1-kick analogue of R is violated on a finite range (BGS-TRACE-187, computer-assisted) and, conditionally on H∞, for all large m (BGS-TRACE-188). For the kick of this conjecture, |W̃rest_m(2)| > m is certified at m = 11 and 13 only (BGS-TRACE-195, computer-assisted; an m = 17 certificate is pending and nothing is claimed for it), and asymptotic failure along 3 ∤ m holds only conditionally on H∞,7 (BGS-TRACE-196). At that historical stage R itself had not been disproved; superseded by the following Line H annotation.
 - *Line H annotation (2026-10-30; state changed open → refuted):* see [`lineH_49state_certificate.md`](lineH_49state_certificate.md). For this conjecture's kick (the Line B diagonal kick f_B) at η = 2, BGS-TRACE-209 (computer-assisted, on BGS-TRACE-207 and 208; independent referee audit, ACCEPT AFTER FIXES) gives W̃rest_m(2)/m ≥ 1.4·10⁴ for every odd m ≥ 47 with 3 ∤ m. So for every compact η-range containing 2 the maximum is not o(m), and R as stated is false. R_NSW, originally part of this entry, is registered separately as BGS-TRACE-210 (below). Not covered: odd m with 3 ∤ m in {17, 19, 23, 25, 29, 31, 35, 37, 41, 43} (m = 11, 13 are BGS-TRACE-195), every m with 3 | m, η ≠ 2, and s = +1; R restricted to compact ranges avoiding 2 is open and not registered separately. This is not a statement about BGS (BGS-BGS-001) and not progress on BGS-TRACE-148. The "R itself is not disproved" of the Line E annotation describes the state before Line H.
 
 ### <a id="claim-210"></a>BGS-TRACE-210: Conjecture R_NSW (open; split from BGS-TRACE-179 on 2026-10-30)

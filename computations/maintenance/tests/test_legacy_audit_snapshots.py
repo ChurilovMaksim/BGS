@@ -48,3 +48,12 @@ class LegacyAuditSnapshotTests(unittest.TestCase):
             self.assertEqual(coverage(root)["changed_state_requires_review"],[cid])
             sp.unlink()
             self.assertEqual(coverage(root)["missing_current_source_snapshot"],[cid])
+            # Numeric batch order, not lexical order, determines succession.
+            for batch,state in [(9,"verification-pending"),(11,"proved")]:
+                folder2=root/f"record/audits/legacy_batch{batch}_test"
+                folder2.mkdir()
+                newrow=dict(row,registered_state=state,independent_analytic_review="PASS_WITH_REGISTERED_SCOPE" if batch==11 else "STATUS_ONLY_VERIFICATION_PENDING")
+                (folder2/"review_receipt.json").write_text(json.dumps({"schema":"bgs-legacy-proof-review-receipt-v1","base":"test","claims":[newrow]}))
+            latest=coverage(root)
+            self.assertEqual(latest["reviewed_registered_states"],{"proved":1})
+            self.assertEqual(latest["complete_scoped_proof_reviews"],1)

@@ -4,7 +4,7 @@
 
 **Later work (Line H, 30 October 2026).** For the Line B kick f_B at η = 2, BGS-TRACE-209 (computer-assisted, refereed) gives W̃rest_m(2)/m ≥ 1.4·10⁴ for every odd m ≥ 47 with 3 ∤ m, on the lifted space of BGS-TRACE-197 ([lineH_49state_certificate.md](lineH_49state_certificate.md)). Conjecture R (BGS-TRACE-179) as stated is therefore refuted (registered state `refuted`; R_NSW, formerly part of 179, is the open BGS-TRACE-210). BGS-TRACE-196 stays conditional as stated; its conclusion for s = −1 holds on the lifted space. Statements below that R is not disproved describe the state before Line H.
 
-**Later work (Line F, 30 October 2026).** The conclusion of BGS-TRACE-188 (k1, η = 2) is established unconditionally (computer-assisted) by BGS-TRACE-199 on a different, explicit lifted space ([lifted_transfer_lineF.md](lifted_transfer_lineF.md)); H∞ as stated here is not proved and 188 stays conditional. BGS-TRACE-187 is extended to every odd m ≥ 15 at η = 2 by BGS-TRACE-199. BGS-TRACE-196 stays conditional and BGS-TRACE-179 stays open.
+**Later work (Line F, 30 October 2026).** The conclusion of BGS-TRACE-188 (k1, η = 2) is established unconditionally (computer-assisted) by BGS-TRACE-199 on a different, explicit lifted space ([lifted_transfer_lineF.md](lifted_transfer_lineF.md)); H∞ as stated here is not proved and 188 stays conditional. BGS-TRACE-187 is extended to every odd m ≥ 15 at η = 2 by BGS-TRACE-199. BGS-TRACE-196 stays conditional and BGS-TRACE-179 was subsequently refuted in its stated diagonal-kick scope by the independently certified TRACE-209; no literal full-map conclusion follows.
 
 **Inputs** (cited, not re-claimed):
 - BGS-TRACE-163: Theorem 1, Lemma Q, Theorem 3 and Proposition R.
@@ -152,7 +152,7 @@ where:
 - c_a = (1/8)Σ_{b∈Z/8} e((κb² − ab)/8);
 - (𝓛_aφ)(s) = Σ_{|n|≤L} ĝ(n) e(cn²/2 + an/8) e(cns) φ((s+n)/λ), acting on the Hardy space H²(D_ρ).
 
-The operators do not depend on m. m enters only through the factor (1−λ^{−m}), through c_a (via κ, i.e. m mod 8), and at finite N through c ↦ c(1+4/N).
+The operators do not depend on m. m enters only through the factor (1−λ^{−m}), through c_a (via κ; the m mod 8 pattern was checked only over the stated finite range), and at finite N through c ↦ c(1+4/N).
 
 **Proof.**
 1. *Quadratic form.*
@@ -264,7 +264,7 @@ Further notes:
 **Hypothesis H∞.** On some Banach space of functions analytic on a domain U ⊃ D_ρ, the full-alphabet operator 𝓛_4^{(∞)} (all n ∈ Z) satisfies:
 - it is quasi-compact, with an isolated simple eigenvalue μ∞, |μ∞| > λ^{1/4};
 - the rest of the spectra of 𝓛_a^{(∞)} lies in a smaller disc;
-- the trace formula holds.
+- the relevant actual trace formula holds and admits the spectral trace remainder: Tr L₄^m=μ∞^m+O(r^m) and the other sector traces are O(r^m) for some r<|μ∞|. This may follow from a suitable trace-class/summable spectral expansion, but is not a consequence of quasi-compactness by itself.
 
 **Statement.** Under H∞, F_m(η) ≥ C(|μ∞|²λ^{−1/2})^m for all large odd m (using h_m < λ^{m/2}/2). Hence **the k1-kick analogue of Conjecture R fails at η = 2.** This is *not* TRACE-179 itself.
 
@@ -481,13 +481,13 @@ Results (η = 2, Line B diagonal kick f_B; `step2/cert_class.jsonl`; lower bound
 
 **Hypothesis H∞,7(s), for a sign s ∈ {+1, −1}** [R4]. Let 𝓛_{b,s}^{(∞)} be the full-alphabet (all n ∈ Z) 49-state operators of E12 for f_B at η = 2, a = 7 and this s. (By the Lemma in §10.2 they do not depend on m.) On some Banach space of functions on U × Z/49, with U ⊃ D_ρ, the following hold:
 - these operators are quasi-compact;
-- the trace formula of E12 holds;
+- the trace formula of E12 holds with a genuine trace-spectral expansion: Tr L_{b₀,s}^m=μ_s^m+O(r^m), all other sector traces O(r^m), for r<|μ_s|. These are explicit additional requirements, not implied by quasi-compactness alone;
 - one sector b₀ has an isolated simple eigenvalue μ_s with |μ_s| > λ^{1/4};
 - all other spectrum of the s-family (all sectors b) lies in a strictly smaller disc;
 - the eigenvalue has a non-vanishing coefficient. This is automatic: |c_b| = ½, and the multiplicity is 1.
 
 **Statement.** If H∞,7(s) holds for at least one s, then for odd m → ∞ with 3 ∤ m:
-- |Z_m(ν_{7,s})| ≍ |μ_s|^m for every such s (using |c_b| = ½, multiplicity 1 and 1 − λ^{−m} → 1);
+- |Z_m(ν_{7,s})| ∼ (1/2)|μ_s|^m for every such s (using |c_b| = ½, multiplicity 1 and 1 − λ^{−m} → 1);
 - F_m(2) ≥ C·max_s (|μ_s|²/λ^{1/2})^m, the max over the signs s for which H∞,7(s) holds (F ≥ |Z|²/φ(2h) and h_m < λ^{m/2}/2);
 - W̃rest_m(2)/m → ∞.
 

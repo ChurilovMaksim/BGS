@@ -33,9 +33,9 @@ at their recorded paths; identical bytes can have different provenance.
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1508 |
+| proved | 1513 |
 | refuted | 1 |
-| verification-pending | 14 |
+| verification-pending | 9 |
 
 “Proved” reports the project registry at its stated scope, not external refereeing.
 No state is inferred for an unregistered note. Read its proof and the full ledger.
@@ -1822,11 +1822,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Точное соответствие с диагональным беспорядком Коши при S²=I](../mathematics/trace-bridge/phase_cayley_cauchy_transfer.md) | `BGS-TRACE-104` (proved) |
 | [Direct real-flow transport of absorbed scalar sources](../mathematics/trace-bridge/phase_channel_real_flow.md) | `BGS-TRACE-056` (proved) |
 | [Sharp variance contraction under diagonal phases](../mathematics/trace-bridge/phase_contraction.md) | `BGS-TRACE-068` (proved) |
-| [Circular-phase ensembles: feedback, trace laws and signed clusters](../mathematics/trace-bridge/phase_ensemble_continuation.md) | `BGS-TRACE-095` (conditional); `BGS-TRACE-096` (proved); `BGS-TRACE-097` (conditional); `BGS-TRACE-098` (proved); `BGS-TRACE-099` (verification-pending); `BGS-TRACE-100` (verification-pending) |
+| [Circular-phase ensembles: feedback, trace laws and signed clusters](../mathematics/trace-bridge/phase_ensemble_continuation.md) | `BGS-TRACE-095` (conditional); `BGS-TRACE-096` (proved); `BGS-TRACE-097` (conditional); `BGS-TRACE-098` (proved); `BGS-TRACE-099` (proved); `BGS-TRACE-100` (proved) |
 | [Полная классификация графов четырёхпортового связного кластера](../mathematics/trace-bridge/phase_extremal_graphs.md) | Consult proof and full ledger |
-| [Конечное множество примитивов при любом фиксированном дефекте](../mathematics/trace-bridge/phase_neutral_primitives.md) | `BGS-TRACE-101` (verification-pending) |
-| [Совместная сумма всех кластеров дефекта не выше двух](../mathematics/trace-bridge/phase_quartic_cluster_sum.md) | `BGS-TRACE-103` (verification-pending) |
-| [Полный второй дефект и открытое четырёхпортовое ядро](../mathematics/trace-bridge/phase_second_defect.md) | `BGS-TRACE-102` (verification-pending) |
+| [Конечное множество примитивов при любом фиксированном дефекте](../mathematics/trace-bridge/phase_neutral_primitives.md) | `BGS-TRACE-101` (proved) |
+| [Совместная сумма всех кластеров дефекта не выше двух](../mathematics/trace-bridge/phase_quartic_cluster_sum.md) | `BGS-TRACE-103` (proved) |
+| [Полный второй дефект и открытое четырёхпортовое ядро](../mathematics/trace-bridge/phase_second_defect.md) | `BGS-TRACE-102` (proved) |
 | [Reviewed phase and signed-trace checkpoint](../mathematics/trace-bridge/phase_trace_checkpoint.md) | `BGS-FM-027` (proved); `BGS-FM-028` (proved); `BGS-FM-029` (proved); `BGS-FM-030` (proved); `BGS-TRACE-021` (proved); `BGS-TRACE-022` (proved); `BGS-TRACE-023` (proved) |
 | [Stationary phase diffusion and the exact absorbed overlap defect](../mathematics/trace-bridge/phase_ward_identity.md) | Consult proof and full ledger |
 | [From real spectral transport to the physical absorbed source](../mathematics/trace-bridge/physical_source_transport.md) | `BGS-TRACE-059` (proved) |

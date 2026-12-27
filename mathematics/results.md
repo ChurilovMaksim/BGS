@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1589 registered claims: 1508 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1589 registered claims: 1513 proved, 9 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1311,11 +1311,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-096` | **PROVED** | Exact transmission spectral averaging and bounded eigenvector ratio criterion |
 | `BGS-TRACE-097` | **CONDITIONAL** | Conditional full positive Heisenberg path-current limit |
 | `BGS-TRACE-098` | **PROVED** | Complete fixed-trace law and secular hierarchy for the symplectic phase ensemble |
-| `BGS-TRACE-099` | **VERIFICATION-PENDING** | Polynomial trace windows in the auxiliary bilinear phase ensembles |
-| `BGS-TRACE-100` | **VERIFICATION-PENDING** | Exact signed phase expansion and first two stable coefficient cancellations |
-| `BGS-TRACE-101` | **VERIFICATION-PENDING** | Neutral peeling and finite primitive schemes at every fixed defect |
-| `BGS-TRACE-102` | **VERIFICATION-PENDING** | Complete second-defect sector and full four-port open zero |
-| `BGS-TRACE-103` | **VERIFICATION-PENDING** | All local-defect-one-or-two clusters: quartic exponential resummation |
+| `BGS-TRACE-099` | **PROVED** | Polynomial trace windows in the auxiliary bilinear phase ensembles |
+| `BGS-TRACE-100` | **PROVED** | Exact signed phase expansion and first two stable coefficient cancellations |
+| `BGS-TRACE-101` | **PROVED** | Neutral peeling and finite primitive schemes at every fixed defect |
+| `BGS-TRACE-102` | **PROVED** | Complete second-defect sector and full four-port open zero |
+| `BGS-TRACE-103` | **PROVED** | All local-defect-one-or-two clusters: quartic exponential resummation |
 | `BGS-TRACE-104` | **PROVED** | Local Cayley comparison with diagonal Cauchy disorder for an involution |
 | `BGS-TRACE-105` | **PROVED** | Positive Cauchy projection self-duality with maximal matrix-law separation |
 | `BGS-TRACE-106` | **PROVED** | Uniform physical-kick trace decay, positive-square exponent 1/9 and scalar-distance limit |

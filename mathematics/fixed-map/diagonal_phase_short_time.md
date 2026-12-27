@@ -107,7 +107,7 @@ so the difference is \((9N-8)/N^2\). The bound of Theorem 1 is \(42/N\). The int
 
 Let \(p\) be an odd prime and let \(e(t)=\exp(2\pi i t/p)\). For integers \(r,s\) define
 \[
-S(r,s)=\sum_{n=1}^{p-1}e\bigl((rn+s n^{-1})/p\bigr).
+S(r,s)=\sum_{n=1}^{p-1}e\bigl(rn+s n^{-1}\bigr).
 \]
 **Lemma (Kloosterman).** If \(p\) divides neither \(r\) nor \(s\), then \(\lvert S(r,s)\rvert<3^{1/4}p^{3/4}\).
 

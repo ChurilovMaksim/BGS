@@ -100,7 +100,7 @@ The identity \(A+B+C+D=1\) is the expansion of \(\bigl((1-p^{-2})+p^{-2}\bigr)\b
 
 ## 4. Orders below thirty
 
-Section 3 of `BGS-TRACE-120` says that an odd prime \(p\) divides the order index \(m\) exactly when \(m\) is odd and \(p\mid u_m\), or \(m\) is even and \(p\mid v_m\). The recurrence \(u_{n+1}=u_n+2v_n\), \(v_{n+1}=u_n+v_n\), with \(u_0=1\) and \(v_0=0\), produces the witnesses
+Section 3 of `BGS-TRACE-120` says that for an odd prime \(p\), its order \(t(p)\) divides the index \(m\) exactly when \(m\) is odd and \(p\mid u_m\), or \(m\) is even and \(p\mid v_m\). The recurrence \(u_{n+1}=u_n+2v_n\), \(v_{n+1}=u_n+v_n\), with \(u_0=1\) and \(v_0=0\), produces the witnesses
 
 | \(p\) | \(t(p)\) | witness | class |
 |---|---:|---|---|
@@ -136,7 +136,7 @@ is at least \(1\cdot25-20=5\) when \(p\ge5\) and \(q\ge29\). If instead the smal
 85q-48(q+1)=37q-48\ge37\cdot17-48>0.
 \]
 
-The four products in which \(17\) is the larger prime are short by the orders of Section 4: \(\operatorname{lcm}(4,8)=8\) at \(N=51\), \(\operatorname{lcm}(6,8)=24\) at \(N=85\), \(\operatorname{lcm}(12,8)=24\) at \(N=187\), and \(\operatorname{lcm}(14,8)=56\) at \(N=221\).
+The five products in which \(17\) is the larger prime are short by the orders of Section 4: \(\operatorname{lcm}(4,8)=8\) at \(N=51\), \(\operatorname{lcm}(6,8)=24\) at \(N=85\), \(\operatorname{lcm}(3,8)=24\) at \(N=119\), \(\operatorname{lcm}(12,8)=24\) at \(N=187\), and \(\operatorname{lcm}(14,8)=56\) at \(N=221\).
 
 **Lemma C.** If \(p=3\) and \(q\) is short, and if \(g\ge2\), then the composite is short. Here \(T\le2s\le2(q+1)/3\), so \(12T\le8(q+1)\) and \(15q-8(q+1)=7q-8>0\).
 

@@ -6,7 +6,7 @@
 * **Proofs.** The proofs of 133, 134 and 135 are project proofs, given below. An independent internal referee audit (2026-10-29) found the mathematics sound and required write-up corrections, which are incorporated here. There is no external referee.
 * **Python.** `computations/verification/revival_closure_law.py` and `revival_half_period_parity.py` check the identities in floating point and the integer facts exactly. They also print Monte Carlo diagnostics for the limit theorem and the open laws.
 * **Lean.** `formalization/Bgs/RevivalClosureRational.lean` decides only finite integer facts: orders, \(\kappa\), Cayley–Hamilton, the Pell shape, the phase arithmetic of the closure formula at \(N=7\), two exhaustive norm-lemma boxes, and the half-period at \(61\) and \(101\). It does not formalize the operator identity, the trace or the analytic bound.
-* **Scope.** The explicit bound of 134 gives **no information at any computable dimension**: it is below \(1\) only from \(N\approx10^{191}\), at \(\lambda=1/4\). 134 is a limit theorem.
+* **Scope.** The explicit bound of 134 gives **no nontrivial information at the computationally accessible dimensions for the stated coupling scales**: it is below \(1\) only from \(N\approx10^{191}\), at \(\lambda=1/4\). 134 is a limit theorem.
 * `BGS-TRACE-005` and `BGS-BGS-001` remain **open**.
 
 Every statement is for the **position-diagonal kick** \(D_\varphi\) (the \(\ell=0\) rows of the sixteen-pair kick of `BGS-TRACE-126`), except the general-kick form of Theorem 1. It is not the full kick \(e^{i\eta A_N}\) and not the fixed kick.
@@ -21,8 +21,8 @@ Every statement is for the **position-diagonal kick** \(D_\varphi\) (the \(\ell=
 * The kick is \(D_\varphi=\operatorname{diag}\exp(i\eta f_\varphi(q))\), with \(f_\varphi(q)=\sum_r2|c_r|\cos(2\pi k_rq/N+\varphi_r+\alpha_r)\) over the seven diagonal pairs \(k_r\in\{1,2,5,6,7,8,9\}\) (\(K=9\)), and i.i.d. uniform phases.
   * \(\sigma_d=2\sum_r|c_r|^2=13203/32000\).
   * The full-kick energy \(\sigma=66033/160000\) of `BGS-TRACE-126` exceeds it by \(9/80000\): the rows \(\ell=\pm1\), \(9/160000\) each, as in `BGS-TRACE-129`.
-* Write \(w_r=2\eta|c_r|\), \(W=\sum_rw_r\), \(J=\prod_rJ_0(w_r)\), \(\rho=e^W-1\), \(\lambda_{\rm rev}=\eta^2t\sigma_d\).
-* Fourier coefficients: \(D=\sum_a\hat d(a)T(0,a)\), with \(\hat d(a)=\sum_{n\cdot k\equiv a}c(n)\), \(c(n)=\prod_ri^{n_r}J_{n_r}(w_r)e^{in_r(\varphi_r+\alpha_r)}\) and \(|c(n)|\le\prod_r(w_r/2)^{|n_r|}/|n_r|!\).
+* Write \(w_r=2\eta|c_r|\), \(W=\sum_r|w_r|\), \(J=\prod_rJ_0(w_r)\), \(\rho=e^W-1\), \(\lambda_{\rm rev}=\eta^2t\sigma_d\).
+* Fourier coefficients: \(D=\sum_a\hat d(a)T(0,a)\), with \(\hat d(a)=\sum_{n\cdot k\equiv a}c(n)\), \(c(n)=\prod_ri^{n_r}J_{n_r}(w_r)e^{in_r(\varphi_r+\alpha_r)}\) and \(|c(n)|\le\prod_r(|w_r|/2)^{|n_r|}/|n_r|!\).
 
 ## 2. Theorem 1 (BGS-TRACE-133): twisted closure formula
 
@@ -34,7 +34,7 @@ where
 * \(\Lambda_m=\{a\in(\mathbb Z/N)^m:\sum_ja_jS^je_2\equiv0\}\) and \(\beta(a)=-2\sum_{i<j}a_ia_jy_{j-i}\);
 * \(|\Lambda_m|=N^{m-2}\) for \(m\ge2\), and \(\Lambda_1=\{0\}\).
 
-At a scalar return \(S^m\equiv I\), we have \(M_N^m=cI\) with \(|c|=1\), and \(\operatorname{Tr}U^m=(\operatorname{Tr}M_N^m/N)\operatorname{Tr}(D_0\cdots D_{m-1})\). Deleting \(e_N(\beta)\) gives exactly the classical orbit sum \(N^{-2}\sum_z\prod_jD(q(S^jz))\). The general kick \(K=\sum_u\hat g(u)T(u)\) gives the same formula with \(\Lambda=\{u\in G^m:\sum S^ju_j\equiv0\}\) and phase \(e_N(2^{-1}\sum_{i<j}\omega(S^iu_i,S^ju_j))\).
+At a scalar return \(S^m\equiv I\), we have \(M_N^m=cI\) with \(|c|=1\), and \(\operatorname{Tr}U^m=(\operatorname{Tr}M_N^m/N)\operatorname{Tr}(D_0\cdots D_{m-1})\). After dividing the interaction trace by \(N\), deleting \(e_N(\beta)\) gives exactly the normalized classical orbit sum \(N^{-2}\sum_z\prod_jD(q(S^jz))\). The general kick \(K=\sum_u\hat g(u)T(u)\) gives the same formula with \(\Lambda=\{u\in G^m:\sum S^ju_j\equiv0\}\) and phase \(e_N(2^{-1}\sum_{i<j}\omega(S^iu_i,S^ju_j))\).
 
 *Proof.*
 1. \(D_j=\sum_a\hat d(a)T(av_j)\).
@@ -69,14 +69,14 @@ with \(K(x)=\prod_jM(x_j,x_{j+1})\) and \(V_r(x)=\sum_je_N(k_rx_j)\). This is th
 
 ## 4. Theorem 2 (BGS-TRACE-134): pointwise bound and the limit on the minimal-period sequence
 
-Let \(S^t\equiv I\pmod N\), \(N>2K=18\) and \(2\le A<N/2\). Then for every \(\varphi\),
+Let \(t=\operatorname{ord}_N(S)\), \(N>2K=18\) and \(2\le A<N/2\). Then for every \(\varphi\),
 \[
 \Bigl|\frac{\operatorname{Tr}U^t}{\operatorname{Tr}M_N^t}-\hat d(0)^t\Bigr|\le E_T+E_D+E_R,
 \]
 where
 * \(E_T=t\,\tau_Ae^{W(t-1)}\), with \(\tau_A=\sum_{d>A/K}W^d/d!\);
 * \(E_D=\sum_{s\ge s_0}\binom ts\rho^s\);
-* \(E_R=(1+w)^t-1\), with \(w=(G_A+1)^2\rho^3/(1-(G_A+1)\rho)\).
+* If \((G_A+1)\rho<1\), then \(E_R=(1+w)^t-1\), with \(w=(G_A+1)^2\rho^3/(1-(G_A+1)\rho)\). Otherwise set \(E_R=+\infty\) (the finite bound is not asserted).
 
 Moreover \(|\hat d(0)-J|\le W^3e^W/6\).
 
@@ -89,13 +89,13 @@ Moreover \(|\hat d(0)-J|\le W^3e^W/6\).
    * \(|\hat d(0)|\le1\).
 3. Configurations with a large entry give \(E_T\).
 4. Case 2 gives \(E_D\).
-5. Case 1: by Lemma 2 these are unions of runs, each with \(s\ge3\) entries and \(s-1\) internal gaps in \([0,G_A]\). Their total is at most \(\prod(1+w)-1\).
+5. Case 1: by Lemma 2 these are unions of runs, each with \(s\ge3\) entries and \(s-1\) internal gaps in \([0,G_A]\). The geometric sum over run lengths is valid only for \((G_A+1)\rho<1\); in this case their total is at most \((1+w)^t-1\). Otherwise the infinite upper bound is vacuous.
 6. Finally, \(n\cdot k\equiv0\) with \(1\le|n|_1\le2\) is impossible for \(N>18\), because the \(k_r\) are distinct. This gives the estimate for \(\hat d(0)\). ∎
 
-**Corollary.** Suppose \(N\to\infty\) with \(S^t\equiv I\), \(\eta^2t\to\theta\) and \(\log\kappa_N=o(\sqrt t)\), i.e. \(t=2\log_\lambda N+o(\sqrt t)\). Then \(\sup_\varphi|\operatorname{Tr}U^t/\operatorname{Tr}M_N^t-e^{-\theta\sigma_d/2}|\to0\). Hence \(\mathbb E|\operatorname{Tr}U^t|^2/N^2\to e^{-\lambda_{\rm rev}}\).
+**Corollary.** Suppose \(N\to\infty\) with \(t=\operatorname{ord}_N(S)\), \(\eta^2t\to\theta\) and \(\log\kappa_N=o(\sqrt t)\), i.e. \(t=2\log_\lambda N+o(\sqrt t)\). Then \(\sup_\varphi|\operatorname{Tr}U^t/\operatorname{Tr}M_N^t-e^{-\theta\sigma_d/2}|\to0\). Hence \(\mathbb E|\operatorname{Tr}U^t|^2/N^2\to e^{-\lambda_{\rm rev}}\).
 
 *Proof.* Take \(A=t^2\). Then:
-* \(W\asymp t^{-1/2}\);
+* \(W=O(t^{-1/2})\), so \((G_A+1)\rho=O(\log t/\sqrt t)<1\) eventually;
 * \(E_T\to0\);
 * \(g^*=O(\log\kappa+\log t)\), so \(E_D\le\sum(e(g^*+1)\rho)^s\to0\);
 * \(tw=O(t^{-1/2}\log^2t)\);
@@ -122,7 +122,7 @@ Monte Carlo at \(N=41,239,1189,8119\) shows \(\max_\varphi|R-\hat d(0)^t|\) at \
 
 ## 5. Theorem 3 (BGS-TRACE-135): half-period parity reduction
 
-Let \(N\) be an odd prime with \(t\) even. Then \(S^{t/2}\equiv-I\): in \(\mathrm{SL}_2(\mathbb F_p)\) an involution other than \(\pm I\) would have determinant \(-1\). Hence \(M_N^{t/2}=cP\), where \((P\psi)(x)=\psi(-x)\) and \(|c|=1\): \(M^{t/2}P\) commutes with all \(T(v)\), and Schur's lemma applies. That half-periods quantise to the parity is classical (Hannay–Berry 1980; Kurlberg–Rudnick). Consequently, exactly,
+Let \(N\) be an odd prime and \(t=\operatorname{ord}_N(S)\) be even. Then \(S^{t/2}\equiv-I\): in \(\mathrm{SL}_2(\mathbb F_p)\) an involution other than \(\pm I\) would have determinant \(-1\). Hence \(M_N^{t/2}=cP\), where \((P\psi)(x)=\psi(-x)\) and \(|c|=1\): \(M^{t/2}P\) commutes with all \(T(v)\), and Schur's lemma applies. That half-periods quantise to the parity is classical (Hannay–Berry 1980; Kurlberg–Rudnick). Consequently, exactly,
 \[
 \frac{\operatorname{Tr}U^t}{\operatorname{Tr}M_N^t}=N^{-1}\operatorname{Tr}(A\,PAP),\qquad A=D_0\cdots D_{t/2-1},\quad PD_jP=M^j(PDP)M^{-j}.
 \]

@@ -27,7 +27,7 @@ The fixed system really does supply its own averaging. Three findings, with hone
      where ν_N = N⁻¹ mod g′_m and α_n = Σ n_j λ^j ∈ Z[λ], λ = 3+2√2.
    - Consequence: the large-N limit is an explicit function Z_m(ν_N; η) of the residue N⁻¹ mod g′_m, with an explicit O(1/N) error.
 
-2. **Route (b), pointwise self-averaging in one N, is false [P].** |Tr U_N^m|² does not converge as N → ∞. Asymptotically it is a non-constant function of N⁻¹ mod g′_m. The correct derandomized statement is distributional.
+2. **Route (b), pointwise self-averaging in one N, can fail [P].** At fixed effective coupling the residue-wise limit exists; a common limit fails whenever two residue functions have distinct squared modulus. This is independently certified outside a discrete coupling set for m=2,…,9, not all m and not η=τN. The correct derandomized statement is distributional.
 
 3. **Routes (a) and (c) combined give the COE diagonal-approximation value for the fixed kick (conditional on ND_m; see [ref-fix] below).**
    - **Theorem 2 [P]:** the N-average equals avg over ν, i.e. F_m(η), a finite positive-definite trigonometric polynomial.
@@ -233,7 +233,25 @@ with K(ξ,ξ′) = avg_ν k_ν(ξ) conj(k_ν(ξ′)). K is positive semidefinite
 - Reduction mod D → (Z/g′)^× followed by inversion is a surjective homomorphism with equal fibres.
 - |Tr M^m| = 1 by Theorem 1(b). ∎
 
-**Corollary (route b is false) [P, non-constancy by finite floating-point computation with O(1) margin].** [ref-fix] Scope: m ≥ 2 (m = 1 has g′ = 2 and a pointwise limit). The statement holds for all η outside a discrete set: |Z(ν)|² − |Z(ν′)|² is a finite exponential sum in η. It is not established for the physical η = τN. For fixed η, |Tr U_N^m|² − |Z_m(N⁻¹ mod g′; η)|² → 0. So |Tr U_N^m|² has a limit along N → ∞ only if ν ↦ |Z_m(ν)|² is constant on units. It is not: for every m ≥ 2 checked, the normalized fourth moment over ν is M4 = avg_ν|Z|⁴/F² ∈ [1.05, 20.7], mostly 1.3–2.3 (logs/analyze_F_actual.log, crossover.log). A constant |Z| would give M4 = 1 and Var_ν|Z|² = 0, so the spread of |Z_m(ν)|² across ν is of order F_m itself. There is no pointwise RMT law at fixed η; the form factor is not self-averaging in a single N. The right statement is the distribution of Z_m(ν) over ν. Its fourth moment M4 = avg|Z|⁴/(avg|Z|²)² is close to 2, the complex-Gaussian value, at large η for m ≥ 5: the median over η ∈ [100, 1000] is 1.91–1.97 (logs/eta_stats.log) [N]. For m = 3 it is erratic, e.g. 4.62 at η = 1024.
+**Corollary (residue-dependent pointwise limits).** For fixed η and m,
+|Tr U_N^m|² − |Z_m(N⁻¹ mod g′;η)|² → 0 along admissible N. Consequently
+a common pointwise limit exists exactly when the finite residue functions
+have the same squared modulus at the specified η. At η=0 the limit is 1,
+and at m=1 the squared modulus is residue independent.
+
+For m=2,…,9 the following exact finite nonconstancy check replaces the
+earlier floating indication. The derivative at η=0 is determined by
+Z′(ν,0)=im Σ_k c_k e(−ν y′ k²/g′), where the c_k are the fixed rational
+complex Fourier coefficients. Comparing ν=1 and −1, Hermitian Fourier
+symmetry reduces the derivative difference to the imaginary part of
+Σ_{k>0}2 Re(c_k)(ζ^(−y′k²)−ζ^(+y′k²)), ζ=e(1/g′).
+The independent exact cyclotomic remainder check in the 2026-12-27 audit
+is nonzero for each m=2,…,9. Thus the two squared-modulus functions
+are distinct real analytic functions and coincide only on a discrete
+subset of η for those times. No extension to all m or η_N=τN is
+established. The fourth-moment variation at other sampled parameters is
+numerical, not a proof of self-averaging failure.
+
 
 **Numerics for Theorem 2 [N].** logs/n_average_fast_eta*_N*.log compare exact quantum |Tr U_N^m|² for N in [1001,1201) and [3001,3201), m ≤ 5, with |Z_m(N⁻¹ mod g′)|² on the same N. The per-N RMS error falls like 1/N, and the averages match F_m(η) within the finite-sample spread. See §10.
 
@@ -339,27 +357,46 @@ F_m(η) concentrates around B_m and Z is close to complex-Gaussian. This is the 
 
 ## 8. Theorem 5: the physical coupling η = τN [P]
 
-**Theorem 5.** Let η_N = τN and N ∈ 𝒩_X. Then
+**Theorem 5 (conditional finite-window error).** Let η_N = τN and let the
+nonempty sample 𝒩_X consist of the admissible N in (X,2X]. Use D = D_m and
+take X ≥ D with at least one complete contiguous block of D consecutive
+integers inside that interval. Let n be the total sample count, B the
+admissible sample count in the complete blocks, and L their total length.
+Then
 
   |avg_{N∈𝒩_X} |Tr U^diag_N^m|² − B_m| ≤ E₁ + E₂ + E₃ + E₄,
 
-with (C_f carries the factor (‖f′‖₂/(2√3))^{m−1} ≈ 8^{m−1} [ref-fix]):
-- E₁ = C_f m (1 + 2τX)^{m+2}/X · (2√D_eff + 1). This is Theorem 1(c), using s0(η) ≤ 1 + η‖f′‖₂/(2√3) and s2(η) ≤ C_f(1 + η)³, by Cauchy–Schwarz against Σn⁻² applied to g′ and g‴, and |Z_m(ν)| ≤ Σ_ξ|k_ν(ξ)| = √D_eff by Prop. R.
-- E₂ = 2τD_m·D_eff·m‖f‖_∞ (Riemann sum: η is frozen on blocks of D consecutive N). This uses |∂_η|Z|²| ≤ 2|Z|·m‖f‖∞Σ|k| ≤ 2m‖f‖∞D_eff, since Σ_ξ|k_ν(ξ)| = √D_eff.
-- E₃ = 2D_m·D_eff/X (incomplete blocks).
-- E₄ = 2D_eff/(τXδ_m) (Bohr error). Here δ_m is the smallest nonzero gap among {S(ξ) : ξ ∈ 𝒮}, and Σ|K| ≤ D_eff is used.
+where the valid nonnegative errors are
+- ε_X = πm sup_{η∈[τX,2τX]} [s2(η)s0(η)^(m−1)]/X,
+  and E₁ = 2√D_eff ε_X + ε_X². This follows from Theorem 1(c), including
+  the square of the amplitude error. In particular E₁ ≤
+  (2√D_eff+1)ε_X only when ε_X ≤ 1. The Sobolev estimates in the original
+  argument give ε_X ≤ C_{m,f}(1+2τX)^(m+2)/X, with the dependence on m
+  retained.
+- E₂ = 2τD_m D_eff m‖f‖∞. The derivative bound on |Z|² is
+  2m‖f‖∞D_eff; pairing the samples with the uniform interval within
+  one complete block has distance at most D.
+- E₃ = D_eff[(n−B)/n+(X−L)/X]. Indeed |Z|² and F lie in [0,D_eff],
+  and separately discarding incomplete-block samples and intervals costs
+  at most their omitted proportions times D_eff. This is O(DD_eff/X).
+- E₄ = 2D_eff/(τXδ_m), where δ_m is the smallest nonzero action gap
+  (or E₄=0 if all actions coincide). This follows from the exact integral
+  of the finite exponential sum and Σ|K|≤D_eff.
 
-*Proof.*
-- On each complete block of D consecutive admissible N, ν_N runs over every unit class equally often.
-- So the block average of |Z(ν_N; η_block)|² is exactly F_m(η_block).
-- Then sum the four errors above. ∎
+*Proof.* First use the amplitude estimate to compare each sample with the
+correct residue expression. A complete block contains each unit residue
+the same number of times. Apply the derivative bound to compare the
+sample mean on that block with the uniform η-integral there. Restore the
+discarded samples and intervals at the explicit endpoint cost, then
+evaluate the Bohr integral. The four errors above sum to the stated
+bound. ∎
 
 **Consequence for τ = 1e-80 (honest).** For fixed m:
 - E₁ → 0 needs X ≪ τ^{−(m+2)/(m+1)}, up to constants.
 - E₄ → 0 needs X ≫ D_eff/(τδ_m).
 - δ_m comes from the logs: 1.8, 8.2e-3, 1.8e-3, 8.6e-5, 4.2e-5, 2.0e-6, 2.5e-8, 2.8e-10 for m = 2..9. It shrinks roughly like the minimal spacing of ~D_eff/2m Poisson points.
 
-| m | log₁₀ lower end D_eff/(τδ_m) | log₁₀ upper end τ^{−(m+2)/(m+1)} | rigorous window |
+| m | log₁₀ lower end D_eff/(τδ_m) | log₁₀ upper end τ^{−(m+2)/(m+1)} | indicative window (numerical gap inputs) |
 |---|---|---|---|
 | 2 | 80.3 | 106.7 | yes |
 | 3 | 83.8 | 100.0 | yes |
@@ -370,7 +407,14 @@ with (C_f carries the factor (‖f′‖₂/(2√3))^{m−1} ≈ 8^{m−1} [ref-
 | 8 | 92.5 | 88.9 | no |
 | 9 | 95.8 | 88.0 | no |
 
-[ref-fix] So for m ≤ 6 the N-average of the *actual fixed-τ* diagonal model provably equals B_m (m = 6: the torsion-corrected 11.118) with explicit finite errors. Taking the best X in the window, the error is ≤ 1e-3 for m ≤ 5 (≤ 9e-4) and **≤ 0.15 at m = 6**; "o(1)" is meaningless at fixed τ. The constant C_f hides an m-dependence (‖f′‖₂/2√3)^{m−1} ≈ 8^{m−1}, coming from s0(η) ≤ 1 + η‖f′‖₂/(2√3) raised to the power m − 1. The *distinctness* of the S-classes (δ_m > 0) is certified exactly for m ≤ 8 by the referee's cyclotomic class computation. The numerical value of δ_m is a float with error ~1e-14 ≪ δ_m [ref23-fix]. For m ≥ 7 the window closes **with our bounds**. Both ends are loose:
+The tabulated estimates suggest a useful finite window for m≤6 with the
+crude constants, and not for m≥7. They do not establish equality at fixed τ
+or rigorous numerical error caps. In particular the reported caps 9e-4
+(m≤5) and 0.15 (m=6) require a directed lower enclosure for δ_m and an
+explicit certified C_{m,f} together with the squared/endpoint errors above.
+The cyclotomic proof of distinctness for m≤8 gives δ_m>0 (with precisely
+the corresponding certified classes), not its numerical decimal lower
+bound. The decimals from floating-point runs remain diagnostics. Both ends are loose:
 - the true upper end is about τ⁻² = 1e160, where η²m/N stops being small;
 - E₄ uses the crude Σ|K| ≤ D_eff.
 
@@ -474,5 +518,5 @@ How to read the table:
 ## 12. Assessment: route to a non-averaged result
 
 - **Within reach.** Proving ND′, the torsion-only coincidences, via the Galois action plus vanishing sums of roots of unity, would make Theorem 4 unconditional for all m with this f. Extending Theorem 1 to the l = ±1 modes would give the CUE value m. Both are concrete algebra.
-- **Hard but well posed.** Fixed-η decorrelation of arithmetically weighted Birkhoff sums over G ≅ Fix(T^m) [ref-fix]. (Phase 3 isolates its parity part exactly; see phase3/REPORT3.md.) This is the single missing ingredient for a law in which only N is averaged. A pointwise-in-N law is *false* (Corollary §5).
+- **Hard but well posed.** Fixed-η decorrelation of arithmetically weighted Birkhoff sums over G ≅ Fix(T^m) [ref-fix]. (Phase 3 isolates its parity part exactly; see phase3/REPORT3.md.) This is the single missing ingredient for a law in which only N is averaged. A common pointwise-in-N law fails in the checked fixed-η residue cases (Corollary §5), not for all m or at physical η_N.
 - **Beyond current methods.** Times of order the Heisenberg time. The Pell/norm structure makes the obstruction explicit: off-diagonal orbit-pair correlations are exactly the non-dihedral level coincidences of Birkhoff sums.
