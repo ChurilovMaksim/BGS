@@ -31,10 +31,10 @@ anywhere: every threshold (m₁, p₀(C), t_F, p₀ of N3) is effective, not com
 | §1 | BGS-TRACE-269 | M1: gcd(h_m, h_n) = h_gcd(m,n) (odd m, n); open conductors at distinct m = 3p disjoint (only 7 shared) | [P] + Lean | proved |
 | §1 | BGS-TRACE-270 | M2: positive-weight averaged H♮ ⇒ H♮ with δ/2 | [P] | proved |
 | §2 | BGS-TRACE-271 | M3: m = 3p ≥ 495, (±2,8): h_p included and open; Prop K2 floor ≥ c·1.13287^m, beats D7 by > 1.11238^m (no-go for positivity) | [P on CA] | proved |
-| §2 | BGS-TRACE-272 | M4a: the four P* families are disjoint (odd m) | [P] + Lean | proved |
+| §2 | BGS-TRACE-272 | M4a: the four P* families are disjoint (odd m≥3) | [P] + Lean | proved |
 | §2 | BGS-TRACE-273 | M4b: (±2,8) rule includes every d \| h, 1 < d ≤ √h, odd m ≥ 15 | [P on CA] | proved |
 | §2 | BGS-TRACE-274 | M4c: (±2,16) rule degenerates for m ≳ 85 | [N] | **open** |
-| §2 | BGS-TRACE-275 | M5: squares offset a cross deficit X only if d ≳ 4\|Z\|²/X; Prop K2 sharp within the quadratic relaxation | [P] | proved |
+| §2 | BGS-TRACE-275 | M5: quadratic floor bound yields a sufficient scale to absorb a cross deficit X when d ≳ 4\|Z\|²/X; Prop K2 sharp within the quadratic relaxation | [P] | proved |
 | §2 | BGS-TRACE-276 | M6: ±ρ pairing law at all levels (conditional on C1–C4) | [H] | **open** |
 | §1 | BGS-TRACE-277 | M7a: ord_c λ \| 3p; λ^p = 1 + 2h_pε^p; p = 2log_λ h_p + O(1); M7b literature as annotation | [P] + Lean | proved |
 | §3 | BGS-TRACE-278 | N0: reduction to binomial sums over ⟨λ mod q⟩; budget ε_F = η_F/(3A_k) independent of m | [P] | proved |
@@ -87,7 +87,7 @@ Notation: ε = 1 + √2 and λ = ε² = 3 + 2√2. For odd m, ε^{2m} − 1 = 2h
 
 ## 2. The frozen inclusion rule and positivity (BGS-TRACE-271..276)
 
-**M4a [P] (BGS-TRACE-272).**
+**M4a [P] (BGS-TRACE-272).** For odd m≥3 (m=1 gives coincident levels).
 - The congruences force gcd(h/d, h/d′) | 3, and 3 ∤ h_m (Lean `three_not_dvd_nsw`).
 - So (h/d)(h/d′) | h (Lean `coprime_core`), which gives d = d′ = √h and then h = 1, a contradiction.
 - Exact enumeration for m = 5…19 agrees.
@@ -98,7 +98,7 @@ Notation: ε = 1 + √2 and λ = ε² = 3 + 2√2. For odd m, ε^{2m} − 1 = 2h
 
 **M5 [P] (BGS-TRACE-275).**
 - Dev_d = 2Re(conj Z_ρ·S)/d + Σ|X_ν|².
-- With Cauchy–Schwarz, squares offset a cross deficit X only if d ≳ 4|Z_ρ|²/X.
+- For n_d>0 and |Z_ρ|>0, a fixed cross deficit X>0 implies a sharp square lower bound d²X²/(4|Z_ρ|²n_d). That lower envelope offsets X iff d²X≥4|Z_ρ|²n_d; d≥4|Z_ρ|²/X is sufficient since n_d≤d, not necessary for actual offset.
 - The minimum over S is Prop K2's per-level bound −n_d|Z_ρ|²/d². This is sharp within the quadratic relaxation.
 
 **M3 [P on Line F [CA]] (BGS-TRACE-271).**
@@ -114,7 +114,7 @@ levels.
 ## 3. Line N: reduction and Theorem W⁺ (BGS-TRACE-278..280)
 
 **N0 [P] (BGS-TRACE-278).**
-- The orbit average at a prime conductor is I_k + Σc_γS(γβ), where S is a binomial sum over H = ⟨λ mod q⟩. No quadratic phase survives.
+- The orbit average at a prime conductor is I_k + Σc_γS(γβ), where S is the normalized binomial sum |H|^{-1}Σ over H = ⟨λ mod q⟩. Imported moment inequalities for the raw sum are divided by |H| after taking roots. No quadratic phase survives.
 - The per-level threshold is ε_F = η_F/(3A_k) = 10^{−12.51} for (±2,8)V. It does not depend on m, for m ≥ m₁ (effective, not computed).
 
 **N1.1–N1.3 [P + P-cite] (BGS-TRACE-279).**
@@ -136,7 +136,7 @@ levels.
 **N2 [P-cite] (BGS-TRACE-281).**
 - Bourgain, JAMS 18 (2005), Theorem 1 / Corollary (1.21): non-isotropic sums use the complete-sum form with both a_i ≠ 0; isotropic
   sums use r = 1.
-- So Theorem W holds for prime q, 7q ≤ p^C and p ≥ p₀(C) = ε_F^{−1/δ(C)}. **p₀(C) is effective, constants not computed.**
+- So Theorem W holds for prime q, 7q ≤ p^C and p ≥ p₀(C), with the effective threshold chosen to absorb the theorem constant and the conversion q≤p^C. **p₀(C) is effective, constants not computed.**
 
 **Composite c ≤ p^C (open [H], BGS-TRACE-282).** Bourgain's finite-ring theorem (J. Anal. Math. 101, 2007) plausibly applies, but it was
 not read. Its closure condition is to verify its hypotheses for R = O/c.

@@ -55,6 +55,8 @@ E1–E8 applied verbatim; author original, the author v4 → v5 diff and the edi
 **Theorem R♯-mod v5 is BGS-TRACE-325 (conditional)**; it supersedes BGS-TRACE-299 (v4, still conditional, ledger "superseded").
 Frozen R′ (BGS-TRACE-206) is **not** refuted.
 
+**Independent correction (27 December 2026):** for the conditional v4/v5 assemblies, write L_p for the signed reverse-triangle lower bound on |1+X+Y|. The valid lower bound in B_p is max(0,L_p)²−1, not L_p²−1 unless L_p≥0 is established. A negative L_p may not be squared as a lower bound. The conclusion requires B_p≥κ>0 along the same infinite eligible prime subsequence, including the prime-h_p specialization. The original historical drafts remain byte-identical; this correction and the registry supersede their assembly formulas.
+
 * **Sources.** The N20 v2 and N21 v2 author packets and the referee reports lineN20, lineN21, lineN21b and lineN22 are in
   `evidence/executions/20261101/lineNgas/` (`N20/`, `N21/`, `referee/lineN2*/`), byte-identical to the box originals, with their SHA256
   manifests. Final referee: lineN22, GO after E1–E12 (E1–E8 in the draft, E9–E12 in the registry).
@@ -165,11 +167,11 @@ Frozen R′ (BGS-TRACE-206) is **not** refuted.
 | BGS-TRACE-303 | open | Line N hypothesis H5 (open): composite h_p - (a) mixed classes (R-mix) E_{mixed,d} F_p <= e^{o(p)} d^c r_2^p with c < 0.387 uniformly in d \| h_p; (b) the 2^omega - 2 cross lines; (c) partially isotropic points; or p in P = {h_p prime} |
 | BGS-TRACE-304 | open | Line N hypothesis H6 (open): inputs of Theorem C' - an explicit p0 and squarefreeness of h_p (or conductor-q^a weights) |
 | BGS-TRACE-305 | open | Line N hypothesis H7* (open): for included levels d not in {h_p} u {e h_p}, d < L_fl = h_p^{1+o(1)}: \|Lin_d\| <= eps_d \|Z_rho\|^2/h_p with sum eps_d <= kappa0, i.e. cross-correlation growth < T' = 1.42785; needed even for prime h_p |
-| BGS-TRACE-306 | open | Line N hypothesis H8 (open): deep wrap-around points of gap (a) at composite h_p - free if per-point weights are not d-amplified, otherwise need c < 1.1718 l0 / ln d (= 0.6647 l0 / log_lambda d) |
+| BGS-TRACE-306 | open | Line N hypothesis H8 (open): deep wrap-around points of gap (a) at composite h_p - free if per-point weights are not d-amplified, otherwise need c < 1.1717 l0 / ln d (= 0.6647 l0 / log_lambda d) |
 | BGS-TRACE-307 | proved | Line N H2 met [CA-fp]: core interaction constant delta_int^core <= 5.14476e-7 (c3_mid, closed F14.1; referee arb 5.1447502e-7) |
 | BGS-TRACE-308 | proved | Line N [CA-fp]: rhobar <= 0.28 by an eigen-solver-free residual certificate (N15 b_cp3) |
 | BGS-TRACE-309 | proved | Line N11 coding lemma [P]: the isotropic sum at q = h_p is coded by the gas, X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part), and \|1 + X_gas\| >= 2(1 + Re Lambda)^p e^{-p delta} - 1 given the model form |
-| BGS-TRACE-310 | proved | Line N [CA]: Re Lambda_lo >= 6.238e-4 (Re Lambda_lo' = 6.234e-4 after charges) |
+| BGS-TRACE-310 | proved | Line N [CA]: Re Lambda_lo >= 6.238e-4 (Re Lambda_lo' = 6.23397e-4 after charges (outward lower)) |
 | BGS-TRACE-311 | proved | Line N13 adapted norm [CA] (cond_H 21.103, Lip_H 167.213, Qtilde 0.45) and quadratic step bound N_H <= 1 + 1.01e-12 + 4260 t^2 for \|t\| <= 1/256 [CA]+[P] |
 | BGS-TRACE-312 | proved | Line N15 exact carry reduction [P]: \|e\| <= 15 (sharp \|e\| <= 14, 29 values, 633 reachable pair states) and the torus-mean identity [P] |
 | BGS-TRACE-313 | proved | Line N7/N8b Lemmas P, P' (all isotropic points at q = h_p, with the 4-fixed-point correction N8b-F3), P'_c, the classification and the weight amplification A_c [P] |

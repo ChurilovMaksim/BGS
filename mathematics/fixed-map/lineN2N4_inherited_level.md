@@ -60,28 +60,28 @@ Amended (state unchanged):
 for infinitely many m ∈ S⁺, m ≥ m₁ (BGS-TRACE-245), every family has Ω^F_m ≤ e^{o(m)}((1−δ)T_F)^m, then the open-range cross part is
 o(ξ_lo^m), H♮_mid holds and frozen R′ is false. Families (N2-F4): the upper bound |Z_ρ| ≤ Cμ_F^m with μ_F T_F ≤ ξ_lo (μ*·T = 2.458680
 < ξ_lo; μ_F ≤ 1.6677 for (±2,16), BGS-TRACE-253). Levels (N2-F3): the Weil range and composite levels below c_W p² by BGS-TRACE-245
-and the "open" definition of BGS-TRACE-246. Slow orbit: the β = 1 slow orbit of Theorem N3 (BGS-TRACE-283) contributes ≤ 1.0644^m (Lean `Bgs.LineN2.slow`), so it does not by itself falsify the hypothesis; see the Line N5 caveat in §3.
+and the "open" definition of BGS-TRACE-246. The sum defining Ω is over every actual open level d and each nonzero β at that level with its exact J3 weight W_{d,β}, not only primitive β. Closed primitive conductors are absorbed by 245, 7 separately, and d≥L by 238. An open primitive conductor lifting to an included open d is counted directly at d; σ(h)/h≥1. No extension of coprime TRACE228 inheritance to prime powers is used. Slow orbit: the β = 1 slow orbit of Theorem N3 (BGS-TRACE-283) contributes ≤ 1.0644^m (Lean `Bgs.LineN2.slow`), so it does not by itself falsify the hypothesis; see the Line N5 caveat in §3.
 
 ## 2. Theorem B, Theorem C, Proposition E (BGS-TRACE-288–290)
 A^p − 1 = h_p B, det B = −4; G_p = (1/h_p)Z²/Z² has index 4 in Fix(A^p) (Lean `idx3`, `idx5`; [N] p ≤ 47). L3 S4 at the composite
 level h_p (BGS-TRACE-266 widened) turns the class sum into Σ_{y∈G_p} W(y) Σ_F a_F Tr(J_F M_F(y)³). Theorem C bounds the G_p-average by
 Λ_{k′}·r₂(k) (geometric-mean split, Bowen-ball lemma, Hölder, Lemma O1); Λ must be the norm in the O1 space or transferred by Lemma I
-(N2-F1). Prop E: the Green kernel sums to 1/4 exactly (Lean `green_quarter`), so the carry automaton is finite; arb Collatz–Wielandt
+(N2-F1). Prop E: for v=(X²−6X+1)E the inverse is e_j=−Σ_k G(j+1−k)v_k with G(n)=λ^{−|n|}/(λ−λ^{-1}); the positive Green kernel sums to 1/4 exactly (Lean `green_quarter`), so the carry automaton is finite; arb Collatz–Wielandt
 bounds give r₂(4000) (table in 290; referee rerun).
 
 ## 3. Isotropic structure (BGS-TRACE-291–293, 297, 298)
-For prime q ∣ h_p split as 𝔮𝔮̄, isotropic β ∈ 𝔮 have τ_i = sℓ^i/q with ℓ = λ mod 𝔮̄ of order exactly p; the isotropic part is a line
-quadrature ((q−2)/q)(D_𝔮 + D_𝔮̄) with the same weight for ±ρ (C3 gives W(−ρ) = conj W(ρ)). The gauge lemma
+For prime q ∣ h_p split as 𝔮𝔮̄, isotropic β ∈ 𝔮 have τ_i = sℓ^i/q with ℓ = λ mod 𝔮̄ of order exactly p; when q∥h the isotropic part of the weighted amplitude is a line
+quadrature ((q−2)/q)(D_𝔮 + D_𝔮̄) with the same weight for ±ρ (C3 gives W(−ρ) = conj W(ρ)). If q²|h, the level-q weight is (q−1)/q², not (q−2)/q². For every odd divisor d the exact local J3 weight is d^{-2}Σ_{t∈T_d(ρ)} exp(2πi Nm(β)t^{-1}/d); the sign reversal t↦−t proves conjugation directly even for prime powers. The gauge lemma
 L_τT_σ = T_{λσ}L_{τ−κλσ}, L_τG_ν = G_{ν/λ}L_{τ+ν/λ} makes a product along a two-sided geometric twist a gauge conjugate of L_{t₀}^n,
 **up to a unimodular scalar** (N4-F1). No bound on the isotropic part is known (298): M6 does not cancel the dominant {4}×{4} terms, and
-one-parameter orbits of length p ≈ 2log q are beyond BGK/Bourgain and beyond the Lemma Q lag.
+the normalized/twisted mean bound is the target; the actual real cross carries the factor 2|Z_ρ|. One-parameter orbits of length p ≈ 2log q are beyond BGK/Bourgain and beyond the Lemma Q lag.
 
 Line N5 caveat (not registered; owner audit of PR #66, R1): Line N5 (`REPORT_N5_v2.md`, after the sign correction of N5 v1; N5 v2 refereed READY in lineN6) reports [P-sketch + N] that the 16D = 1 isotropic family at q = h_p has rate → μ*λ^{−1/6} = 1.42785 > T and a positive cross contribution ≈ 2.735^m > ξ_lo^m. If confirmed, the target of BGS-TRACE-298 and the Ω-hypothesis (287) fail along m = 3p, and Theorem A (286) gives nothing there. The small-m numerics (m ≤ 21) say nothing about large m.
 
 ## 4. Certified Λ and Theorem C′ (BGS-TRACE-294–296)
 Lemma I / I₁₆ transfers free-family bounds from the Line F spaces to the O1 spaces with p-independent constants. N4 certifies all four
 free-family radii in arb (8V: τ-cell scheme with the N3 extremal norm R, committed as `lineN3/logs/g_R_V_final.npy`; 8E, 16V, 16E:
-Schur tests). **I-1:** the 16V value is registered as 2.9413897, because f + π = 2.94138961 exceeds the author's 2.9413896. Theorem C′
+Schur tests). **I-1:** the 16V value is registered as 2.9413897, because f + π = 2.94138961 exceeds the author's 2.9413896. Theorem C′ bounds the weighted twisted amplitude; the actual signed cross term is obtained only after multiplication by 2|Z_ρ|. It
 is an implication **for p with h_p squarefree** (prime-power conductor weights are not registered); The numerical sieve excludes q < 3·10⁶ with q² ∣ h_p for p ≤ 10⁵. This does not give a sufficient unbounded sequence. The individual value h_5 = 41 is squarefree.
 
 ## 5. Not registered (notes only)

@@ -232,6 +232,7 @@ Note 1.4742 < ξ_lo/1.6677 = 1.4742995. The earlier constant 1.4743 was false (W
 m = 3p ∈ S⁺, the cross parts of all conductors c ∈ {q, 7q : q prime, q | h_m, q ≤ c_kp²}, including their inherited copies, sum to
 o(ξ_lo^m).
 * The constants are astronomically large (c_k ~ 10^{−800}, p₀ ~ 10^{800} in the toy basis). **Theorem W is asymptotic only.**
+* For arbitrary split prime powers, the absolute weight sum bound is $4^{\omega(d)}\tau(d)$, not $4^{\omega(d)}$ without a squarefree hypothesis. Locally at $d=q^a$, the Ramanujan sum minus at most one unit class vanishes for norm valuation below $a-1$; the level sum is bounded by $4(a+1)$. This is subexponential for $d\mid h_m$. Noncoprime lifts are bounded by their actual weights and primitive twist conductor, not by coprime inheritance.
 * Step 6 uses 1.6677·1.4742 = 2.458523 < ξ_lo and 1.9154753·1.28359 = 2.4586849 < ξ_lo.
 
 **Theorem K2′ (BGS-TRACE-246), conditional on (OP).** Frozen R′ ⇒ for all large m ∈ S⁺ (an infinite set, BGS-TRACE-235), some

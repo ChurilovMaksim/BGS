@@ -37,7 +37,7 @@ depends on a non-proved claim, except on BGS-TRACE-206 through its frozen defini
 | §2 | BGS-TRACE-248 | collision structure: α_v = 0 ⇔ (X² − 6X + 1) \| v; carries and Green's-function bound | [P] | proved |
 | §2 | BGS-TRACE-249 | Lemma O1 (word HS bound; τ assignment with j = 0 outermost; "+1" needed for E) | [P] | proved |
 | §2 | BGS-TRACE-250 | Theorem OP_abs: I_k ≤ C_pair·S_k, A_k ≤ C_pair·Π_j A(τ_j)² (no cancellation used) | [P] | proved |
-| §2 | BGS-TRACE-251 | four-family certificate: I_k^{1/2k} ≤ 1.26278 / 1.13642 / 1.39243 / 1.30276 < targets | [CA] | proved |
+| §2 | BGS-TRACE-251 | four-family certificate: I_k^{1/2k} ≤ 1.26278 / 1.13642 / 1.392431 / 1.30276 < targets | [CA] | proved |
 | §2 | BGS-TRACE-252 | T_k bound and constants c_W = 10^−25.62, q₀ = 10^13.2; non-vacuous from p ≈ 8.3·10²⁵ | [P + CA] | proved |
 | §5 | BGS-TRACE-253 | (±2,16) open range narrows to q < (1.6677²/ξ_lo)^{m(1+η)}, η ≤ (4.282 + o(1))/log(2p+1) | [P + CA] | proved |
 | §3 | BGS-TRACE-254 | Theorem U (level-h scalar L² unitarity); linked to C1 (BGS-TRACE-247), does not imply it | [P] | proved |
@@ -92,13 +92,13 @@ S_k = Σ_{α_v=0} Π_j ρ_j(v_j), ρ_j(d) = Σ_a|J_a||J_{a−d}|e^{τ_j(|a|+|a�
 No cancellation is used (Cauchy–Schwarz for the HS pairing).
 
 **Certificate [CA] (BGS-TRACE-251)** (`code/l3_op_cert.py`, `code/l4_const.py`, `logs/final_op_cert.jsonl`, `logs/final_constants.jsonl`):
-S_k ≤ S_box (exact arb enumeration over carries |e_j| ≤ 6) + Chernoff tail (t = 2, ≤ 2.5·10⁻¹⁴); Bessel values in arb with a factorial tail.
+S_k ≤ S_box (exact arb enumeration over carries |e_j| ≤ 6) + Chernoff tail (t = 2, ≤ 2.51·10⁻¹⁴); Bessel values in arb with a factorial tail.
 
 | family | k | ρ | β | I_k ≤ | I_k^{1/2k} ≤ | target | δ_OP = 1 − rate/target |
 |---|---|---|---|---|---|---|---|
 | (±2,8) V | 15 | 0.75 | 0.25 | 1095.97 | **1.26278** | 1.28359 | **0.0162** |
 | (±2,8) E | 14 | 0.20 | 0.30 | 35.90 | 1.13642 | 1.28359 | 0.115 |
-| (±2,16) V | 14 | 0.90 | 0.30 | 10608.6 | 1.39243 | 1.4742 | 0.055 |
+| (±2,16) V | 14 | 0.90 | 0.30 | 10608.6 | 1.392431 | 1.4742 | 0.055 |
 | (±2,16) E | 14 | 0.20 | 0.30 | 1645.2 | 1.30276 | 1.4742 | 0.116 |
 
 Rates at smaller k are not certified with these constants (e.g. (±2,8)V at k = 14: 1.2858 > target). The integrator reran the four final
@@ -131,11 +131,10 @@ conclusion holds anyway at the m covered there, so K2′ is not a refutation rou
 
 ## 5. (±2,16) narrowing (BGS-TRACE-253) [P + CA]
 
-With d ≤ |Z|/(2√m) and positivity absorption (Prop K2 with Λ₁₆ = log(1.6677²/ξ_lo) and the (±2,16) constant C ≤ 3.8·10⁻²⁵ in place of
+With d ≤ |Z|/(2√m) and positivity absorption (Prop K2 with Λ₁₆ = log(1.6677²/ξ_lo) and the (±2,16) explicit square constant S₁₆ = 2(2.273·10⁵)² in place of
 S_Z), the (±2,16) levels are absorbed for q ≥ (1.6677²/ξ_lo)^{m(1+η)}, η = η_m^{(16)} ≤ (0.4043/Λ₁₆ + 1)/log(2p+1) + O(log ℓ/m) =
 (4.282 + o(1))/log(2p+1). **Integration note:** 1.6677²/ξ_lo = 1.13118… and Λ₁₆ = 0.12326; the reports quote 1.1311 and 0.12319 (rounded
-down, which slightly understates the open range). The claim is registered in the exact form; 4.282 remains valid (0.4043/0.12326 + 1 =
-4.27999). For (±2,8) there is no narrowing (L_m = 1.4923^{m(1+η_m)}).
+down, which slightly understates the open range). The claim is registered in the exact form; 4.282 remains an asymptotic upper bound; the larger prefactor must be retained in the finite cutoff and does not change the leading coefficient. For (±2,8) there is no narrowing (L_m = 1.4923^{m(1+η_m)}).
 
 ## 6. L2: what has to be bounded (BGS-TRACE-255..258)
 
@@ -144,7 +143,7 @@ D_𝔮 := A(𝔮) − A_tot/q = (1/q)Σ_{β∈ℓ(𝔮)∖0}Ẑ_β; D_iso = D_�
 Theorem K1 (BGS-TRACE-237) the level contributes 2Re(conj Z_ρ·(D_iso − E_b/q)): averages over β, not per-β bounds.
 
 **H_mean (open, BGS-TRACE-256).** For some δ > 0 and infinitely many m ∈ S⁺: |D_iso(q) − E_b(q)/q| ≤ ((1−δ)·target)^m at every open prime
-level q, together with the analogue at open composite levels.
+level q, together with the analogue at every open composite level, for the actual weighted amplitude there, including each allowed inherited copy. This is an explicit hypothesis, not a bound on individual primitive units.
 
 **H_mean ⇒ frozen R′ refuted [P] (BGS-TRACE-257).** By Theorem K1, Prop K2 and Theorem W the open part of O♮ is then o(ξ_lo^m), so
 H♮_mid holds along these m and the proved implication of Theorem K (BGS-TRACE-240; see §1, standing inputs) refutes frozen R′. This is an implication; H_mean is not proved.
@@ -169,18 +168,18 @@ BGS-TRACE-247).
 = 1 + Σ_{α_v∈𝔮∖0}R(v) − |Z|²/q (exact collisions contribute 0 by Theorem U).
 
 **Prop A2 [P + CA] (BGS-TRACE-260).** Any phase-blind collision bound is ≥ Σ_uM(u)² ≥ G^{2m}/q, G = Σ_n|J_n(1.8)| = 2.3693986 [CA]; it
-certifies |D_𝔮| ≤ T^m only for q ≥ (G/T)^{2m} = 3.4074^m ((±2,8)) or 2.5832^m ((±2,16)). **L2-F1:** h_m ≈ ½·2.4142^m (so √h ≈ 1.5538^m); both
+does not certify |D_𝔮| ≤ T^m below a constant-factor threshold of order (G/T)^{2m} = 3.4074^m ((±2,8)) or 2.5832^m ((±2,16)). **L2-F1:** h_m ≈ ½·2.4142^m (so √h ≈ 1.5538^m); both
 thresholds exceed h_m itself, so no level dividing h_m qualifies.
 
 **Lemmas B1–B3 [P] (BGS-TRACE-261)** (stated for **split** q; for inert q the lattice has index q² and B2 gives ‖F‖_∞ ≤ q^{2/r}).
-B1: F ∈ Z^r, F(λ) ∈ 𝔮∖0 ⇒ q ≤ 1.4571·λ^{r−1}·‖F‖²_∞ ((λ/(λ−1))² = 1.45711). B2: Λ_𝔮 has index q, so it contains F ≠ 0 with ‖F‖_∞ ≤ q^{1/r}
+B1: F ∈ Z^r, F(λ) ∈ 𝔮∖0 ⇒ q ≤ 1.4572·λ^{r−1}·‖F‖²_∞ ((λ/(λ−1))² = 1.45711). B2: Λ_𝔮 has index q, so it contains F ≠ 0 with ‖F‖_∞ ≤ q^{1/r}
 (Minkowski); for q < L_m, r ≥ p: q^{1/r} < 3.3233^{1+η}. **L2-F2:** "height ≤ 4 sporadic collisions exist" needs 3.3233^{1+η} < 5, i.e.
 η < 0.340 (large p only); such F is genuinely sporadic: a nonzero F with ‖F‖_∞ ≤ 4 cannot vanish at λ (Cauchy root bound: roots have modulus
 < 5 < λ = 5.83). B3: summing over the prime ideals above h, Σ_𝔮 log N𝔮 (Coll^{abs}_𝔮 − exact) ≤ (1 + o(1))·m log λ·G^{2m}.
 
-**Disjointness [P] (BGS-TRACE-262).** The height argument excludes sporadic collisions only for q > 1.457·λ^{p−1}H² (growth λ^{m/3} =
+**Disjointness [P] (BGS-TRACE-262).** The height argument excludes sporadic collisions only for q > 1.4572·λ^{p−1}H² (growth λ^{m/3} =
 1.7996^m). (±2,8): 0.40030(1+η_m) < 0.58758 ⇔ η_m < 0.4678, true for all large p (η_m ≤ (2.010 + o(1))/log(2p+1)). (±2,16):
-η^{(16)} < 3.77 (exact Λ₁₆: 3.767), true **for all sufficiently large p** (L2-F3; the bound carries o(1) and O(log ℓ/m) terms). So for large p
+η^{(16)} < 3.766 (conservative sufficient cutoff from exact Λ₁₆), true **for all sufficiently large p** (L2-F3; the bound carries o(1) and O(log ℓ/m) terms). So for large p
 the height zone does not meet (c_W p², L_m); the height argument closes no part of the open range.
 
 ## 8. L3: the structural/recursive route (BGS-TRACE-263..268)
@@ -194,24 +193,23 @@ Errata L3-F1–F4 applied at integration (§6 of `L3/REPORT_L3.md`). Notation of
 **S2 [P] (BGS-TRACE-264, after L3-F1).** For an odd prime q ∥ h, M′ = 2h/q (even, ≡ 2 mod 4), aM′ + bq = 1: χ splits into a level-q and a
 level-M′ factor, the level-q factor is 1 on 𝔮 ∪ 𝔮̄, and A(𝔮) = Σ_z F̂(z)B̂_m(z/2h) with F = 1_𝔮 ⊗ ψ′ (characters indexed by O^∨).
 |F̂_{M′}| = 2/M′ on M′²/4 points, Σ|F̂_{M′}| = M′/2, so |A(𝔮)| ≤ h/q and |D_𝔮| ≤ h/q + |Z|/q ≤ 2h/q **when |Z| ≤ h** (true for m ≥ 495 by
-Prop K2's Z-bound, μ = 1.9155 < 1 + √2; case by case below). This gives |D_𝔮| ≤ T^m only for q ≳ (λ^{1/2}/T)^m = 1.8808^m, above
+Prop K2's Z-bound, μ = 1.9155 < 1 + √2; case by case below). This bound suffices for |D_𝔮| ≤ T^m only when q ≥ 2h/T^m, asymptotically of order (λ^{1/2}/T)^m = 1.8808^m, above
 L_m = 1.4923^{m(1+η_m)} once η_m < 0.578 (all large p).
 
-**S3 [P] (BGS-TRACE-265, after L3-F2).** h_{3p} = h_p(4h_p² + 3) (V_{3n} = V_n³ + 3V_n, V = 2h, odd n), gcd(h_p, K_p) | 3 with
-K_p = 4h_p² + 3; every prime of K_p other than **7 (rank 3)** has rank 3p (exceptions divide 2h_1 = 2 or 2h_3 = 14); 7 | K_p for p = 5…23.
+**S3 [P] (BGS-TRACE-265, after L3-F2).** For odd prime p, h_{3p} = h_p(4h_p² + 3) (V_{3n} = V_n³ + 3V_n, V = 2h, odd n), gcd(h_p, K_p) | 3 with
+K_p = 4h_p² + 3; every prime of K_p other than **7 (rank 3)** has rank 3p (exceptions divide 2h_1 = 2 or 2h_3 = 14); 7 | K_p for odd primes p ≠ 3; K_3=199.
 By S2 the phase has a factor at level K_p where λ^p ≢ 1, so the Gauss side does not fold to m = p (B_{3p} ≡ B_p^{∗3} only mod 2h_p).
 Lean checks the finite instances p = 5…23.
 
 **S4 [P given the Line G/I transfer law] + [N] (BGS-TRACE-266).** If r(q) = p the twists have period p, and the Line G/I transfer law
-(BGS-TRACE-203, 216) gives Ẑ^{(3p)}_β = c_{3p}·Tr_K[(I_K ⊗ ⟨1|)Π_β³(I_K ⊗ |0⟩)], Π_β the p-step twisted operator built with the m = 3p
-automaton constants. [N] error ≤ 1.7·10⁻¹³ at (5, 41) and (7, 239).
+(BGS-TRACE-203, 216) gives the exact full family transfer sum Σ_F a_F Tr(J_F Π_F(y)^3), where Π_F is the full p-step operator built with the m=3p constants. A finite Galerkin compression is only an approximation unless its separate trace error is bounded. [N] error ≤ 1.7·10⁻¹³ in finite projected checks at (5,41) and (7,239).
 
 **Lemma Q [P] (BGS-TRACE-267).** For absolutely convergent F(y) = Σ_γ c_γe(Tr γy) and a degree-1 prime 𝔮 | q:
 (1/q)Σ_{β∈ℓ(𝔮)}F(β/q) = Σ_{γ∈𝔮}c_γ. For F = f_k the isotropic-line mean block energy lies in [I_k − T_k(q), I_k + T_k(q)], with no Weil input
 and no upper limit on q. (The Remark on Hölder decoupling is [H], L3-F3.)
 
-**Lemma E [P] (BGS-TRACE-268).** For 0 < ε ≤ 1/16 and β ≠ 0 in O/q with dist(Tr(βλ^j)/q, Z) ≤ ε for k ≥ 3 consecutive j:
-λ^{k−1} ≤ 264ε²q if β is isotropic, and λ^{k−1} ≤ 264ε²q² for every β ≠ 0. At ε = 0.05: isotropic runs ≤ log_λ q + 0.76,
+**Lemma E [P] (BGS-TRACE-268).** For odd q, 0 < ε ≤ 1/16 and β ≠ 0 in O/q with dist(Tr(βλ^j)/q, Z) ≤ ε for k ≥ 3 consecutive j:
+λ^{k−1} ≤ 70ε²q if β is isotropic, and λ^{k−1} ≤ 70ε²q² for every β ≠ 0. At ε = 0.05: isotropic runs ≤ log_λ q + 0.76,
 others ≤ 2log_λ q + 0.76.
 
 None of S1–S4, Lemma Q, Lemma E closes the open range; H_mean (BGS-TRACE-256) stays open.

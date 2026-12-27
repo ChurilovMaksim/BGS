@@ -785,3 +785,7 @@ ramified-prime determinant calculation in TRACE-131, and the exact
 negative unguarded remainder in TRACE-134. These are narrow rational or
 integer proof constituents, not formalization of the operator asymptotics.
 Exact-head compilation is required.
+
+### Historical scalar guard (2026-12-27)
+
+`Bgs/LegacyAuditPositivePart.lean`: positive-part square bound, explicit negative-lower-bound falsifier, and real quadratic completion/offset counterexample (TRACE-275). It does not certify the complex transfer families or full conditional assembly. Exact CI build pending until verified.
