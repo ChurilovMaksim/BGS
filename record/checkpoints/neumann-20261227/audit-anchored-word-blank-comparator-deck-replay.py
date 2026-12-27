@@ -54,13 +54,13 @@ for p in (13,19,31):
     B|={(2*j,0) for j in range(p)}
     B|={(1,1),(mod-1,mod-1)}
     assert all(((-x)%mod,(-y)%mod) in B for x,y in B)
-    R0=set(product(range(mod),repeat=2))-B
+    R0=set(itertools.product(range(mod),repeat=2))-B
     M=len(R0);b=sum((-1)**x for x,y in R0)
     assert abs(b)<=len(B)
     cp=Q(K-2,M+b);cm=Q(K,M-b);c=(cp+cm)/2;d=(cp-cm)/2
     assert c*M+d*b==K-1 and c*b+d*M==-1
     f={a:(Q(1) if a==(0,0) else (c+d*(-1)**a[0] if a in R0 else Q(0)))
-       for a in product(range(mod),repeat=2)}
+       for a in itertools.product(range(mod),repeat=2)}
     fp={a:v*((-1)**a[0]) for a,v in f.items()}
     assert sum(f.values())==K and sum(fp.values())==0
     assert all(abs(v)==abs(fp[a]) for a,v in f.items())

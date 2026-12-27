@@ -317,6 +317,32 @@ def latex(text,key,pandoc):
  raw=raw.replace('t\\_0=N and t\\_\\{-m\\}=\\bar t\\_m','\\(t_0=N\\) and \\(t_{-m}=\\bar t_m\\)')
  raw=raw.replace('2(\\bar u\\_j\\ensuremath{-}\\bar u\\_l)=0','\\(2(\\bar u_j-\\bar u_l)=0\\)')
  raw=raw.replace('a fixed r\\_\\tau with','a fixed \\(r_\\tau\\) with')
+ raw=raw.replace('matrices A\\_t(x), V\\_x\\^{}\\{\\pm1\\}, M\\_N\\^{}\\{\\pm1\\}','matrices \\(A_t(x), V_x^{\\pm1}, M_N^{\\pm1}\\)')
+ raw=raw.replace('\\texttt{half-character-deck-rigidity.md}','\\nolinkurl{half-character-deck-rigidity.md}')
+ raw=raw.replace('\\texttt{unshadowed-odd-winding-operator-obstruction.md}','\\nolinkurl{unshadowed-odd-winding-operator-obstruction.md}')
+ raw=raw.replace('\\texttt{arbitrary-word-block-signed-union.md}','\\nolinkurl{arbitrary-word-block-signed-union.md}')
+ def move_inner_tag(m):
+  content=m.group(2);tags=re.findall(r'\\tag\{[^}]+\}',content)
+  if not tags:return m.group(0)
+  assert len(tags)==1
+  return '\\begin{'+m.group(1)+'}'+content.replace(tags[0],'').rstrip()+'\n \\end{'+m.group(1)+'}'+tags[0]
+ raw=re.sub(r'\\begin\{(split|aligned|alignedat|gathered|array)\}(.*?)\\end\{\1\}',move_inner_tag,raw,flags=re.S)
+ raw=raw.replace('\\textbar D\\_m\\textbar=\\ensuremath{\\lambda}\\textsuperscript{m+\\ensuremath{\\lambda}}\\{-m\\}\\ensuremath{-}2','\\(|D_m|=\\lambda^m+\\lambda^{-m}-2\\)')
+ raw=raw.replace('R\\_0=D\\_m\\B','\\(R_0=D_m\\setminus B\\)')
+ raw=raw.replace('Cm(\\ensuremath{\\lambda}\\textsuperscript{\\{-B\\_0\\}+\\ensuremath{\\Delta}}-1/2)','\\(Cm(\\lambda^{-B_0}+\\Delta^{-1/2})\\)')
+ raw=raw.replace('{[}2\\textsuperscript{j,2}\\{j+1\\})','\\([2^j,2^{j+1})\\)')
+ raw=raw.replace('Cm \\ensuremath{\\sum}\\_j Q\\_j\\ensuremath{{}^3}(\\ensuremath{\\lambda}\\textsuperscript{\\{-H\\_j\\}+\\ensuremath{\\Delta}}-1/2)','\\(Cm\\sum_j Q_j^3(\\lambda^{-H_j}+\\Delta^{-1/2})\\)')
+ raw=raw.replace('poly(m) exp(O(m/log\\ensuremath{{}^2}N))\\ensuremath{\\Delta}\\textsuperscript{-1/2=o(N}-D)','\\(\\operatorname{poly}(m)\\exp(O(m/\\log^2 N))\\Delta^{-1/2}=o(N^{-D})\\)')
+ raw=raw.replace('(8R\\_qr)\\textsuperscript{8\\ensuremath{\\cdot}8}(-B\\_0length/3)','\\((8R_{qr})^8\\,8^{-B_0\\mathrm{length}/3}\\)')
+ raw=raw.replace('Then U(B\\_0\\ensuremath{\\cup}S)','Then \\(U\\setminus(B_0\\cup S)\\)')
+ raw=raw.replace('\\textbar D\\_m\\B\\textbar','\\(|D_m\\setminus B|\\)')
+ raw=raw.replace('U\\B\\_0','\\(U\\setminus B_0\\)')
+ raw=raw.replace('S\\B\\_0','\\(S\\setminus B_0\\)')
+ raw=raw.replace('(N\\ensuremath{-}1)(\\ensuremath{\\lambda}\\textsuperscript{-j+\\ensuremath{\\lambda}}-(m\\ensuremath{-}j))/(1\\ensuremath{-}\\ensuremath{\\lambda}\\^{}-m)','\\((N-1)(\\lambda^{-j}+\\lambda^{-(m-j)})/(1-\\lambda^{-m})\\)')
+ raw=raw.replace("(8R')\\textsuperscript{8\\ensuremath{\\cdot}8}(-B\\_0length/3)","\\((8R')^8\\,8^{-B_0\\mathrm{length}/3}\\)")
+ raw=raw.replace('\\textbar\\textbar H\\_y\\ensuremath{-}Q\\textbar\\textbar\\ensuremath{\\le}\\textbar\\textbar H\\_y\\textsuperscript{(m+1)\\ensuremath{-}Q}(m+1)\\textbar\\textbar+\\textbar\\textbar H\\_y\\textsuperscript{m\\ensuremath{-}Q}m\\textbar\\textbar{}','\\(\\|H_y-Q\\|\\le\\|H_y^{m+1}-Q^{m+1}\\|+\\|H_y^m-Q^m\\|\\)')
+ raw=raw.replace('\\boxed{\n \\left|\\sum_{a\\in\\Gamma\\setminus\\{0\\}}\n          B(a)A_\\beta(k,a)\\chi_0(a)\\right|\n \\le C\\|B\\|_{\\mathcal A}N^2\n       [K(H+1)+1]^3 (m+H+1)^{12}\n       \\big(e^{-cH/(\\log N)^2}+m e^{-c_\\tau N}\\big).}','\\boxed{\\begin{gathered}\n \\left|\\sum_{a\\in\\Gamma\\setminus\\{0\\}}\n          B(a)A_\\beta(k,a)\\chi_0(a)\\right|\n \\le C\\|B\\|_{\\mathcal A}N^2\n       [K(H+1)+1]^3 (m+H+1)^{12}\\\\\n       \\qquad\\cdot\\big(e^{-cH/(\\log N)^2}+m e^{-c_\\tau N}\\big).\n\\end{gathered}}')
+ raw=raw.replace('V_+^T=U^T,\\quad\n \\|V_+-U\\|_{\\rm op}=O(L/N),\\quad\n \\max_{1\\le m\\le H_N}|q_m(V_+)-q_m(U)|=O(H_N^2L^2/N^2),\\quad\n {\\cal V}_N(V_+)\\ge cL .\n\\tag{4}','\\begin{gathered}\n V_+^T=U^T,\\quad \\|V_+-U\\|_{\\rm op}=O(L/N),\\\\\n \\max_{1\\le m\\le H_N}|q_m(V_+)-q_m(U)|=O(H_N^2L^2/N^2),\\quad\n {\\cal V}_N(V_+)\\ge cL .\n\\end{gathered}\n\\tag{4}')
  return '\n\\begingroup\n\\setlength{\\emergencystretch}{6em}\n'+raw.rstrip()+'\n\\endgroup\n'
 
 def main():
