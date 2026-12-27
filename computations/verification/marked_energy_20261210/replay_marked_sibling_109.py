@@ -7,7 +7,7 @@ from fractions import Fraction as Q
 from pathlib import Path
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument("--verification-dir",type=Path,default=Path(__file__).parent)
+    parser.add_argument("--verification-dir",type=Path,default=Path(__file__).resolve().parents[1])
     args=parser.parse_args();d=args.verification_dir
     names=['heis_physical_sibling_109_replay_20261203.py',
            'heis_physical_first_four_ternary_layers_109_replay_20261203.py']

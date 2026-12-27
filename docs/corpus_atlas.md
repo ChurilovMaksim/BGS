@@ -33,9 +33,9 @@ at their recorded paths; identical bytes can have different provenance.
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1513 |
+| proved | 1517 |
 | refuted | 1 |
-| verification-pending | 9 |
+| verification-pending | 5 |
 
 “Proved” reports the project registry at its stated scope, not external refereeing.
 No state is inferred for an unregistered note. Read its proof and the full ledger.
@@ -76,14 +76,14 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-time contact inputs for the alignment proof](../mathematics/fixed-map/archive_continuation/contacts/README.md) | Consult proof and full ledger |
 | [Earlier fixed-map routes: signed classes, return obstructions, and arithmetic](../mathematics/fixed-map/archive_continuation/earlier_routes/README.md) | Consult proof and full ledger |
 | [Effective separation of noncoincident eigenvalues](../mathematics/fixed-map/archive_continuation/effective_gaps/README.md) | `BGS-TRACE-361` (verification-pending) |
-| [Exact splitting on powers of seven](../mathematics/fixed-map/archive_continuation/exact_splitting/README.md) | `BGS-TRACE-360` (verification-pending) |
-| [Coherent histories on a separated torsion grid](../mathematics/fixed-map/archive_continuation/histories/README.md) | `BGS-TRACE-357` (verification-pending) |
+| [Exact splitting on powers of seven](../mathematics/fixed-map/archive_continuation/exact_splitting/README.md) | `BGS-TRACE-360` (proved) |
+| [Coherent histories on a separated torsion grid](../mathematics/fixed-map/archive_continuation/histories/README.md) | `BGS-TRACE-357` (proved) |
 | [What weak Sine₂ convergence would force](../mathematics/fixed-map/archive_continuation/pair_implications/README.md) | `BGS-TRACE-365` (proved) |
 | [Finite Pell witnesses and necessary spectral tests](../mathematics/fixed-map/archive_continuation/pell/README.md) | `BGS-TRACE-362` (proved); `BGS-TRACE-363` (proved) |
 | [BGS-F: полная независимая математическая задача](../mathematics/fixed-map/archive_continuation/pell/problem.md) | Consult proof and full ledger |
-| [Multiplicative rank of a selected spectrum at powers of seven](../mathematics/fixed-map/archive_continuation/relation_rank/README.md) | `BGS-TRACE-359` (verification-pending) |
+| [Multiplicative rank of a selected spectrum at powers of seven](../mathematics/fixed-map/archive_continuation/relation_rank/README.md) | `BGS-TRACE-359` (proved) |
 | [Microscopic precision and exact pair-test stability](../mathematics/fixed-map/archive_continuation/resolution_precision/README.md) | `BGS-TRACE-364` (proved) |
-| [One-step transport between exact torsion sectors](../mathematics/fixed-map/archive_continuation/torsion_transport/README.md) | `BGS-TRACE-358` (verification-pending) |
+| [One-step transport between exact torsion sectors](../mathematics/fixed-map/archive_continuation/torsion_transport/README.md) | `BGS-TRACE-358` (proved) |
 | [Powers of seven: finite witnesses and changed-coupling results](../mathematics/fixed-map/archive_continuation/weak_kick/README.md) | Consult proof and full ledger |
 | [Charge-balance counting refinement and exact new-sector size](../mathematics/fixed-map/balanced_hamming_growth.md) | Consult proof and full ledger |
 | [Exponentially negligible balanced coordinate-Hamming hierarchy](../mathematics/fixed-map/balanced_hamming_hierarchy.md) | Consult proof and full ledger |
