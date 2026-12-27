@@ -12,6 +12,22 @@ def sha(x):return hashlib.sha256(x).hexdigest()
 def dump(x):return json.dumps(x,ensure_ascii=False,indent=2)+'\n'
 def load(p):return json.loads(Path(p).read_text())
 def dep(i):return i if i.startswith('BGS-') else 'BGS-TRACE-'+i
+def render_latex(old,raw,key,pandoc):
+ # Display-only: raw source's math delimiters are respected. Disable optional
+ # Pandoc superscript/subscript/footnote syntax via pinned local wrapper.
+ raw=raw.replace('$ (1-r)^2+4r\\sin^2(\\pi x/N)$',r'\((1-r)^2+4r\sin^2(\pi x/N)\)')
+ # Shield plain mathematical underscores and star superscript/subscript in
+ # prose from Markdown emphasis parsing; keep true inline/display TeX and
+ # backtick code spans untouched. Original raw source remains identical.
+ toks=re.split(r'(\\\[.*?\\\]|\\\(.*?\\\)|\$\$.*?\$\$|\$[^$\n]+?\$|`[^`]*`)',raw,flags=re.S)
+ for i in range(0,len(toks),2):
+  toks[i]=re.sub(r'(?<!\\)_',r'\\_',toks[i]);toks[i]=re.sub(r'(?<=[_^])\*',r'\\*',toks[i])
+ raw=''.join(toks)
+ s=old.latex(raw,key,pandoc)
+ for u,tex in {'γ':r'\ensuremath{\gamma}','Ω':r'\ensuremath{\Omega}','∫':r'\ensuremath{\int}','ι':r'\ensuremath{\iota}','ℓ':r'\ensuremath{\ell}','⋮':r'\ensuremath{\vdots}','⋆':r'\ensuremath{\star}','ℝ':r'\ensuremath{\mathbb R}','ℂ':r'\ensuremath{\mathbb C}','ℤ':r'\ensuremath{\mathbb Z}','∥':r'\ensuremath{\|}','≍':r'\ensuremath{\asymp}','⊕':r'\ensuremath{\oplus}','ℋ':r'\ensuremath{\mathcal H}','ℒ':r'\ensuremath{\mathcal L}'}.items():s=s.replace(u,tex)
+ s=re.sub(r'([a-f0-9]{64})',r'\\nolinkurl{\1}',s)
+ s=re.sub(r'\\texttt\{([A-Za-z0-9_\\/.-]+\.md)\}',lambda q:'\\nolinkurl{'+q.group(1).replace(r'\_','_')+'}',s)
+ return s
 def main():
  ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--root',required=True,type=Path);ap.add_argument('--manifest',required=True,type=Path);ap.add_argument('--pandoc',required=True);ap.add_argument('--apply',action='store_true');a=ap.parse_args()
  manifest=a.manifest.resolve();w=manifest.parent;v=load(manifest);spec=v['claims'];ids={dep(x['id']) for x in spec};assert len(ids)==len(spec) and sorted(int(x['id']) for x in spec)==list(range(1782,1782+len(spec)))
@@ -20,7 +36,7 @@ def main():
  for f,h in v['sha256'].items():assert sha((w/f).read_bytes())==h,f
  rp=w/RENDERER;assert sha(rp.read_bytes())==RENDERER_SHA
  modspec=importlib.util.spec_from_file_location('preserved_integration_renderer',rp);old=importlib.util.module_from_spec(modspec);modspec.loader.exec_module(old)
- assert all(f in v['sha256'] for x in spec for f in [x['proof'],*(q['file'] for q in x.get('companions',[])),*x['evidence'],*(q['file'] for q in x['verifiers']),*(q+'.lean' for q in x['lean'])])
+ assert all(f in v['sha256'] for x in spec for f in [x.get('source_file',x['proof']),*(q['file'] for q in x.get('companions',[])),*x['evidence'],*(q['file'] for q in x['verifiers']),*(q+'.lean' for q in x['lean'])])
  root=a.root.resolve();os.chdir(root)
  def git(*args):return subprocess.check_output(['git',*args]).decode().strip()
  assert git('rev-parse','HEAD')==BASE and git('rev-parse','HEAD^{tree}')==TREE
@@ -31,7 +47,7 @@ def main():
  def edit(p,s):assert str(p) not in writes;writes[str(p)]=s
  def addnew(p,s):assert not Path(p).exists(),p;edit(p,s);newpaths.add(str(p))
  for x in spec:
-  cid=x['id'];f=x['proof'];p=M/f;raw=(w/f).read_text();text=old.header(raw,cid);addnew(p,text);ct.append(str(p));append_tex.append((cid,text))
+  cid=x['id'];f=x['proof'];p=M/f;raw=(w/x.get('source_file',f)).read_text();text=old.header(raw,cid);addnew(p,text);ct.append(str(p));append_tex.append((cid,text))
   for z in x.get('companions',[]):
    p2=M/z['dest'];text2=old.header((w/z['file']).read_text(),cid,z['scope']);addnew(p2,text2);ct.append(str(p2));append_tex.append((cid+'-companion-'+Path(z['dest']).stem,text2))
   ds=list(map(dep,x['dependencies']));assert set(ds)<=set(by)|ids
@@ -76,7 +92,7 @@ def main():
  ev+=['','## Scope of formalization','Lean modules below are finite arithmetic/exact identity gates, not formalizations of native analytic transfer, stationary phase, Baire, distributional Fourier limits or spectral laws.','',*['- `'+f+'`' for f in sorted(leans)],'', 'Original relative-gap companion is archived byte-for-byte, with portable explicit one-sentence §4 bounded-TV revision diff. No changes §§1–3. Earlier source audit receipts explicitly qualify the revision.']
  addnew(E/'README.md','\n'.join(ev)+'\n')
  s=Path(TEX).read_text()
- for key,text in append_tex:s+=old.latex(text,key,a.pandoc)
+ for key,text in append_tex:s+=render_latex(old,text,key,a.pandoc)
  edit(TEX,s)
  r['updated']=D;r['claims'].extend(rows);edit('record/claims.json',dump(r))
  epoch=load('record/claim_integration_epochs.json')
