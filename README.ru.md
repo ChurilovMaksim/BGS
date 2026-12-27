@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1681 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1753.**
-Доказано в заявленном объёме: 1600; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
+**1687 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1765.**
+Доказано в заявленном объёме: 1606; на проверке: 14; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1765](mathematics/fixed-map/native-projective-character-heisenberg-rank-obstruction.md) | Actual native projective bounded-charge Heisenberg time Gram and uniform dephasing obstruction | proved |
+| [BGS-TRACE-1764](mathematics/fixed-map/native-effective-profile-clock-floor.md) | Effective literal native signed-charge phase separation and arbitrary relative-profile finite-clock Cesaro floor | proved |
+| [BGS-TRACE-1763](mathematics/fixed-map/native-arbitrary-mask-twist-gauge.md) | Exact arbitrary narrow-mask residual gauges and missing coherent winding signs in native all-twist singular data | proved |
+| [BGS-TRACE-1762](mathematics/fixed-map/native-unmeasured-marginal-escape-and-surgery-bandwidth.md) | Actual unmeasured marginal escape and macroscopic Weyl bandwidth of commuting pin surgery | proved |
+| [BGS-TRACE-1761](mathematics/fixed-map/native-nearby-analytic-pinned-surgery.md) | Deck-covariant nearby analytic surgery defeats pinned Sine2 and canonical plateau inference from absolute conditional channels | proved |
+| [BGS-TRACE-1760](mathematics/fixed-map/native-compatible-pin-locking-and-frame-obstruction.md) | Actual two-ended compatible pin locking, central-word reduction and complete-channel sample-count obstruction | proved |
 | [BGS-TRACE-1753](mathematics/fixed-map/heisenberg-adaptive-kinetic-block.md) | Adaptive kinetic block enlarges actual strong Heisenberg Haar and growing-genus window | proved |
 | [BGS-TRACE-1752](mathematics/fixed-map/adjacent-genus-individual-recovery.md) | Positive adjacent-genus Haar recurrence and individual growing genus relative recovery | proved |
 | [BGS-TRACE-1751](mathematics/fixed-map/heisenberg-strong-growing-genus.md) | Exponentially accurate complete raw growing-degree Haar and relative growing-genus at native Heisenberg clock | proved |
@@ -138,12 +144,6 @@ $$
 | [BGS-TRACE-1742](mathematics/fixed-map/ordered-gap-projective-rigidity.md) | Native ordered-gap two-transitivity, irreducibility and projective inverse rigidity | proved |
 | [BGS-TRACE-1741](mathematics/fixed-map/single-root-projective-rigidity.md) | Native projective secular rigidity from a single algebraically scaled common root | proved |
 | [BGS-TRACE-1740](mathematics/fixed-map/half-character-deck-rigidity.md) | Native half-character exact full conditional-law nonidentifiability and algebraic canonical separation | proved |
-| [BGS-TRACE-1734](mathematics/fixed-map/critical-normalized-trace-concentration.md) | Uniform critical normalized complex trace concentration on the actual compatible fibre | proved |
-| [BGS-TRACE-1733](mathematics/fixed-map/growing-degree-critical-effective-law.md) | Actual critical Heisenberg effective law for growing balanced degree | proved |
-| [BGS-TRACE-1732](mathematics/fixed-map/critical-two-copy-norm-profile.md) | Exact native critical Heisenberg full two-copy Haar operator-norm profile | proved |
-| [BGS-TRACE-1731](mathematics/fixed-map/critical-window-effective-channel.md) | Exact noncommuting homogenized critical effective full conditional channel | proved |
-| [BGS-TRACE-1730](mathematics/fixed-map/growing-genus-polynomial-resolvent.md) | Actual same-deck growing-degree weak-kick moments and polynomial-clock relative growing-genus Weingarten transfer | proved |
-| [BGS-TRACE-1722](mathematics/fixed-map/sharp-weak-haar-threshold.md) | Sharp necessary and sufficient conditional Haar-2 Heisenberg threshold and weak/strong norm separation | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

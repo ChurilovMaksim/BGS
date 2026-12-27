@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[ArbitraryMaskTwistGaugeFinite](Bgs/ArbitraryMaskTwistGaugeFinite.lean), [MarginalEscapeFinite](Bgs/MarginalEscapeFinite.lean), [NativeEffectiveProfileArithmetic](Bgs/NativeEffectiveProfileArithmetic.lean), [NearbySurgeryFinite](Bgs/NearbySurgeryFinite.lean), [NearbySurgerySpikeFinite](Bgs/NearbySurgerySpikeFinite.lean), [PinLockingFinite](Bgs/PinLockingFinite.lean), [ProjectiveCharacterClockFinite](Bgs/ProjectiveCharacterClockFinite.lean) verify elementary finite geometric, Weyl gauge, arithmetic, projection-loss, Cartesian interpolation and clock identities. They are narrow finite kernels, not formal proofs of the analytic cocycle estimates, external effective theorem, or BGS.
+
+
 `GrowingDegreeGapArithmetic`, `HeisenbergStrongGrowingGenusFinite` and `AdjacentGenusPositiveOperator` verify finite Casimir/exponent and general positive-operator coefficient bounds; not full analytic transfer proof.
 
 

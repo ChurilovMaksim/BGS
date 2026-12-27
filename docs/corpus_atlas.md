@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1946 maintained proof notes; 10 topic views; 1681 core claim IDs.**
+**1955 maintained proof notes; 10 topic views; 1687 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1600 |
+| proved | 1606 |
 | refuted | 1 |
 | verification-pending | 14 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1744 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1753 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -129,6 +129,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete critical-clock signed profile of the literal fixed-map trace](../mathematics/fixed-map/complete_critical_clock_profile.md) | `BGS-TRACE-1158` (proved) |
 | [A complete six-digit winding cover for every periodic displacement](../mathematics/fixed-map/complete_six_digit_winding_coverage_20261202.md) | Consult proof and full ledger |
 | [A one-spacing void gap for dimensions with distinct prime factors](../mathematics/fixed-map/composite_one_spacing_void_20261130.md) | Consult proof and full ledger |
+| [Two exact obstructions to transferring conditional-compatible data to the pin](../mathematics/fixed-map/conditional-pin-transfer-obstructions.md) | Consult proof and full ledger |
 | [Conditional microscopic Sine-2 rigidity from a marked multiplier DPP](../mathematics/fixed-map/conditional_marked_multiplier_dpp_rigidity_plateau.md) | `BGS-TRACE-1553` (proved) |
 | [Short-orbit conditioned determinant cancellation](../mathematics/fixed-map/conditioned_pseudoorbit_cutoff_20261130.md) | Consult proof and full ledger |
 | [A fixed-width moving window recovers the local spectral radius and the adelic height](../mathematics/fixed-map/consecutive_form_factor_heights.md) | `BGS-TRACE-385` (proved) |
@@ -356,9 +357,17 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Unitary short-time form factor for a momentum-phase cat map](../mathematics/fixed-map/momentum_phase_cue.md) | `BGS-TRACE-140` (proved); `BGS-TRACE-141` (proved); `BGS-TRACE-142` (proved) |
 | [Signed cancellation across all majority alignments with multiple common runs](../mathematics/fixed-map/multiarc_majority_alignment_union.md) | Consult proof and full ledger |
 | [Explicit finite signed and undressed two-hop deficits at the actual first Pell return](../mathematics/fixed-map/n33_early_signed_and_undressed_deficit.md) | `BGS-TRACE-1107` (proved) |
+| [Arbitrary narrow-mask twist gauges and the exact missing coherent signs](../mathematics/fixed-map/native-arbitrary-mask-twist-gauge.md) | `BGS-TRACE-1763` (proved) |
+| [Pin locking at a true compatible mesh, and a complete-channel non-identifiability obstruction](../mathematics/fixed-map/native-compatible-pin-locking-and-frame-obstruction.md) | `BGS-TRACE-1760` (proved) |
 | [Complete relative algebraic nonrelation of the original projective phases to every individual combined Galois/boundary alternative](../mathematics/fixed-map/native-complete-relative-phase-independence.md) | `BGS-TRACE-1745` (proved) |
+| [Arbitrary differing-profile effective relative certificate](../mathematics/fixed-map/native-effective-arbitrary-cross-profile-extension.md) | Consult proof and full ledger |
+| [Effective finite-clock nonresonance for arbitrary native signed charges and cross-boundary profiles](../mathematics/fixed-map/native-effective-profile-clock-floor.md) | `BGS-TRACE-1764` (proved) |
 | [Full symmetric secular monodromy of the literal 41-primary tower via an isolated actual wall](../mathematics/fixed-map/native-full-symmetric-wall.md) | `BGS-TRACE-1743` (proved) |
+| [A fixed-strip, deck-equivariant nearby-cocycle obstruction to recovering the pinned microscopic law from absolute tensor channels](../mathematics/fixed-map/native-nearby-analytic-pinned-surgery.md) | `BGS-TRACE-1761` (proved) |
+| [Strengthening: force the canonical squared-tent plateau to fail (or diverge) under the analytic nearby surgery](../mathematics/fixed-map/native-nearby-surgery-canonical-spike.md) | Consult proof and full ledger |
+| [Actual native projective phase-character finite-clock rank and packing obstruction](../mathematics/fixed-map/native-projective-character-heisenberg-rank-obstruction.md) | `BGS-TRACE-1765` (proved) |
 | [Arbitrary signed-profile one-product inverse rigidity via native symmetric monodromy and permutahedra](../mathematics/fixed-map/native-same-profile-rigidity.md) | `BGS-TRACE-1744` (proved) |
+| [Actual native unmeasured marginal escape and the macroscopic Fourier bandwidth necessarily carried by a commuting pin surgery](../mathematics/fixed-map/native-unmeasured-marginal-escape-and-surgery-bandwidth.md) | `BGS-TRACE-1762` (proved) |
 | [Two finite signed spectral-kernel certificates at the literal Cartan return](../mathematics/fixed-map/native_41_marked_spectral_kernel.md) | `BGS-TRACE-978` (proved) |
 | [Literal 41-tower character scattering and failure of near oldform intertwining](../mathematics/fixed-map/native_41_tower_character_scattering_obstruction.md) | `BGS-TRACE-1064` (proved) |
 | [Global exact auxiliary cap rigidity up to a common scalar action, by a three-point homometry argument](../mathematics/fixed-map/native_K1_global_algebraic_unit_rephase_classification.md) | `BGS-TRACE-1241` (proved) |

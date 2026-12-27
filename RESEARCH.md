@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Actual pin barriers and positive operator control:** TRACE-1760–1765 give exact local pin locking, explicit covariant nonnative comparisons (including fixed-strip absolute-channel preservation), actual unmeasured marginal escape and necessary commuting-generator bandwidth, exact narrow-mask missing winding signs, effective native signed-charge late floors and an actual Heisenberg uniform-character rank obstruction. None is a fixed literal BGS proof or counterexample.
+
+
 **Strong Heisenberg growing-genus recovery:** TRACE-1750–1753 prove the homogenized growing-degree gap, actual full operator exponential Haar convergence via kinetic blocks, individual relative genus coefficient recovery after subtraction of lower orders, and wider adaptive growth window. Fixed physical and actual pinned law remain open.
 
 

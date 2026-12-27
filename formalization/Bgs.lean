@@ -615,3 +615,11 @@ import Bgs.NativeFullSymmetricWallFinite
 import Bgs.GrowingDegreeGapArithmetic
 import Bgs.HeisenbergStrongGrowingGenusFinite
 import Bgs.AdjacentGenusPositiveOperator
+
+import Bgs.ArbitraryMaskTwistGaugeFinite
+import Bgs.MarginalEscapeFinite
+import Bgs.NativeEffectiveProfileArithmetic
+import Bgs.NearbySurgeryFinite
+import Bgs.NearbySurgerySpikeFinite
+import Bgs.PinLockingFinite
+import Bgs.ProjectiveCharacterClockFinite
