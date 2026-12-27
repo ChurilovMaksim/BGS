@@ -1,0 +1,33 @@
+$ lean --version
+exit = 0
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+$ lean HardMonitorRadialBulkFinite.lean
+exit = 0
+'HardMonitorRadialBulk.exteriorBudget' depends on axioms: [propext, Quot.sound]
+'HardMonitorRadialBulk.killedShiftProfile' does not depend on any axioms
+'HardMonitorRadialBulk.initialMaskMatters' does not depend on any axioms
+'HardMonitorRadialBulk.slowFeedbackBudget' does not depend on any axioms
+'HardMonitorRadialBulk.factorTwoExact' does not depend on any axioms
+
+$ python3 check_hard_monitor_radial_bulk.py
+exit = 0
+{"arithmetic": "exact integer/Fraction", "exterior_log_budgets": 40201, "full_loss_form_tests": 764, "hard_masks": 124, "native_quantum_tower_simulated": false, "normalized_commutator_tests": 764, "overcomplete_frame_tests": 16, "status": "pass", "weighted_cycle_feedback_guard": "1/2^64 < 1/41^2; all 64 eigenvalue moduli >1/2"}
+
+$ python3 -O check_hard_monitor_radial_bulk.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_radial_bulk.py", line 10, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ python3 -OO check_hard_monitor_radial_bulk.py
+exit = 1
+Traceback (most recent call last):
+  File "check_hard_monitor_radial_bulk.py", line 10, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+813b6673026e44eb6ccafb71f945efdf17ef4a1500e8e259765cd422ccaae873  HardMonitorRadialBulkFinite.lean
+
+0f9ac2a97a8ac8559d40fe37ba3dccaa945f2ad2f0ac7e598cb53ad05e12854e  check_hard_monitor_radial_bulk.py

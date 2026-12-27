@@ -49853,6 +49853,167 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1822",
+      "title": "Actual effective operator-Schmidt delocalization with sharp exponential assigned Pell-cycle spacing",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-shadowed-schmidt-Pell-separation-refinement.md",
+      "dependencies": [
+        "BGS-TRACE-1814",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1613"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/README.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/audit-native-shadowed-schmidt-Pell-separation-arithmetic.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/audit-native-shadowed-schmidt-Pell-separation-neumann.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_shadowed_schmidt_pell_separation.py"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual traceless one-copy Q and fixed anchors. Uniform explicit dimension K subspace leakage η+N^{-κ/2}≥c K^{-3} λ^{-K/2}/logN, absorbing inverse power when K≤κlogN/(2logλ). Arbitrary finite spectator effective cutoff K=ceil(4/||sqrtρ||_op²) yields K^{3/2}D+N^{-κ/2}≥same lower bound; true finite rank K₀ gives D≥c K₀^{-9/2} λ^{-K₀/2}/logN in its range, substantial traceless factor by normalized projection. Refines TRACE1814 quadratic compression and uniform periodic shadowing: assigned same-cycle p/different p,q with p+q≤K Pell integer determinant×anisotropic norm gives gap cλ^{-K/2}, exact block polar; nonzero informative visit + true modulus norm drift yields δ≥c/(logN+K) without phase denominator or √K loss. Inverse-power D gives max Schmidt weight O(1/logN), o(log^-1) forces vanishing for substantial traceless weight. No exclusion of diffuse high-rank native modes or general higher-copy gap/pin.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeShadowedSchmidtPellFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1823",
+      "title": "Capped expansion clocks and a super-half-Ehrenfest pressure law for near-unit singular ranks of the actual hard monitor",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/hard-monitor-capped-pressure-rank.md",
+      "dependencies": [
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1315",
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1820"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/README.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-four-source-review.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-capped-pressure-audit.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-capped-plateau-spectral-review.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/capped-finite-verification.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_capped_pressure_rank.py"
+      ],
+      "boundary": "Actual N=41^n, tau=10^-80, complementary hard two-copy monitor; for each fixed 0<alpha<1/D2 and gamma>0, 0<=h<=alpha log_lambda N, N^-gamma<=epsilon<=1/[8(1+2h)], the count with squared singular value >=1-epsilon is of order N^4 lambda^(-h D2). Since D2<2 this covers some strictly super-half-Ehrenfest centered clocks, without an effective width or the endpoint. Exterior powers give only an upper algebraic count O_eta(N^(3+eta)) at radius exp(-c/log^2 N) and a long-time low-rank nuclear tail, not a fixed-radius matching count, a spectral gap or unmonitored pinned law.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/CappedPressureRankFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1824",
+      "title": "Algebraic radial bulk collapse, fixed-time Bernoulli singular law and nonnormality of the literal hard Green monitor",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/hard-monitor-radial-bulk.md",
+      "dependencies": [
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1315",
+        "BGS-TRACE-1603"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/README.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-four-source-review.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/radial-finite-and-lean-receipt.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_hard_monitor_radial_bulk.py"
+      ],
+      "boundary": "Literal zero-padded hard four-endpoint monitor D=PQP on dimension N^4, with fixed coupling. For each fixed T>=1 the empirical law of the singular values of D^T tends to a Bernoulli law with survivor mass p_T; on the retained space normalize the nonzero atom by area(G). Normalized Hilbert-Schmidt nonnormality has positive liminf. For fixed r>0 the algebraic count outside radius r has a power saving; for each fixed s>0 the count outside radius N^-s is only o(N^4), with no asserted rate. Removing the two exact permutation invariants changes counts by at most two. Not a fixed-time statement for growing T or an unmonitored BGS result.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/HardMonitorRadialBulkFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1825",
+      "title": "Simultaneous all-order rank approximation and a stopped fractal Weyl upper bound for the actual hard monitor",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md",
+      "dependencies": [
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1315",
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1823"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/README.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-four-source-review.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-smooth-stopped-audit.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_polynomial_singular_plateau.py"
+      ],
+      "boundary": "For every fixed epsilon>0 a logarithmic block of the actual hard monitor has one accuracy-independent approximant of rank q=O_epsilon(N^(3+epsilon)), with operator error O_A(N^-A) for all fixed A>0. For each fixed 0<r<1 there are at most 2q algebraic eigenvalues outside radius r at large tower levels. For t>=cN a rank <2q truncated SVD has nuclear remainder O_C(exp(-Ct)) for every fixed C>0. Upper counts only, not a matching algebraic lower bound, largest gap, same bound for inverse-polynomial radii or unmonitored signed trace.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/PolynomialSingularPlateauFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1826",
+      "title": "Complete positive polynomial singular plateau and Renyi pressure slope for the hard monitored map",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md",
+      "dependencies": [
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1312",
+        "BGS-TRACE-1315",
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1820",
+        "BGS-TRACE-1823",
+        "BGS-TRACE-1825"
+      ],
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "evidence": [
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/README.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-four-source-review.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-capped-plateau-spectral-review.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-smooth-stopped-audit.md",
+        "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_polynomial_singular_plateau.py"
+      ],
+      "boundary": "Actual complementary hard monitor A, fixed alpha<1/D2, L,gamma>0 and 0<=h<=alpha log_lambda N. Uniformly for N^-L<=s<=sqrt(1-N^-gamma), the singular count of A^(2h) is of order R_h=N^4 lambda^(-h D2). For C_h=(A^(2h))*A^(2h), positive fixed Schatten moments are of order R_h. The normalized covariance has Renyi entropy log R_h+O_q(1) for every fixed 0<q<=infinity, including von Neumann at q=1; the entropy slope recovers D2 when h tends to infinity. Not order-zero entropy, exact rank, an algebraic-eigenvalue lower bound, endpoint alpha=1/D2 or unmonitored universality.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/PolynomialSingularPlateauFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open:** the sparse exceptional component and its signed unmonitored pinned contribution are not controlled by the sharp pressure rank, fixed-time radial law, stopped upper bound, or entropy slope; no matching exterior eigenvalue lower bound follows.
+
+
 **Still open actual pin:** compatible scalar angular laws and logarithmic monitor singular ranks, even sharp at centered sub-Ehrenfest clocks, together with conditional Gibbs regularity do not furnish the broad two-copy polylog monitored half-gap or evaluate native microscopic law/canonical energy. No transfer from conditional to pinned scalar.
 
 

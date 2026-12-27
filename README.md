@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1739 registered claims; latest TRACE: BGS-TRACE-1821.**
-Proved at stated scope: 1666; verification pending: 6; conditional: 24; open: 42; refuted: 1.
+**1744 registered claims; latest TRACE: BGS-TRACE-1826.**
+Proved at stated scope: 1671; verification pending: 6; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1826](mathematics/fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md) | Complete positive polynomial singular plateau and Renyi pressure slope for the hard monitored map | proved |
+| [BGS-TRACE-1825](mathematics/fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md) | Simultaneous all-order rank approximation and a stopped fractal Weyl upper bound for the actual hard monitor | proved |
+| [BGS-TRACE-1824](mathematics/fixed-map/hard-monitor-radial-bulk.md) | Algebraic radial bulk collapse, fixed-time Bernoulli singular law and nonnormality of the literal hard Green monitor | proved |
+| [BGS-TRACE-1823](mathematics/fixed-map/hard-monitor-capped-pressure-rank.md) | Capped expansion clocks and a super-half-Ehrenfest pressure law for near-unit singular ranks of the actual hard monitor | proved |
+| [BGS-TRACE-1822](mathematics/fixed-map/native-shadowed-schmidt-Pell-separation-refinement.md) | Actual effective operator-Schmidt delocalization with sharp exponential assigned Pell-cycle spacing | proved |
 | [BGS-TRACE-1821](mathematics/fixed-map/gibbs-integral-affine-factor-conditional-regularity-revised.md) | Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances | proved |
 | [BGS-TRACE-1820](mathematics/fixed-map/native-hard-monitor-logarithmic-pressure-rank-law.md) | Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks | proved |
 | [BGS-TRACE-1819](mathematics/fixed-map/native-gibbs-homoclinic-conditional-frostman.md) | Uniform two-sided near-volume conditional ball bounds via homoclinic Gibbs translations and untrimmed native near-cubic coherent covariance | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1813](mathematics/fixed-map/native-bounded-schmidt-collective-joint-gap.md) | Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stabilization | proved |
 | [BGS-TRACE-1812](mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md) | Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law | proved |
 | [BGS-TRACE-1811](mathematics/fixed-map/native-projective-anchor-and-product-tensor-gap.md) | Actual phase-uniform projective one-copy anchor gap and product-tensor exclusion | proved |
-| [BGS-TRACE-1810](mathematics/fixed-map/native-pair-clock-window-commutator-cost.md) | Exact finite-log sine-window independent pair-clock coherence cost and leading classical nonpair obstruction | proved |
-| [BGS-TRACE-1809](mathematics/fixed-map/native-dyadic-sublattice-spectator-clock-intersection.md) | Actual dyadic torsion-cycle phase gaps, spectator uniformity and sharper independent subset-clock intersection pairing | proved |
-| [BGS-TRACE-1808](mathematics/fixed-map/native-unbalanced-harmonic-chosen-gauge-complex-law.md) | Scalar-safe full-cover unequal-slot harmonic compatible channels and chosen matrix gauge raw complex Gaussian trace and fixed-entry laws | proved |
-| [BGS-TRACE-1807](mathematics/fixed-map/native-holonomy-centered-eigenbasis-spreading.md) | Centered actual fixed-winding eigenbasis spreading, sharp inverse participation and coherent distinct-pair exchange suppression | proved |
-| [BGS-TRACE-1806](mathematics/fixed-map/native-broad-survivor-marginals-and-moving-gap-reduction.md) | Actual broad monitored tensor survivor marginal flatness and conditional reduction of all moving two-copy gaps to zero center | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
