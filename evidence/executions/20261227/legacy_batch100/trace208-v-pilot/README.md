@@ -1,0 +1,3 @@
+# TRACE208 V-sector resource and portability pilot
+
+Both original-builder pilot attempts were stopped by explicit memory limits before any certified contour. Partial NPY output is not authenticated. No mathematical counterexample and no V-sector certificate. [Resource report](TRACE208-V-resource-report.md), [portable wrapper](portable208/README.md), [independent streamed contour review](second-review/audit.md). Candidate streaming modifications preserve the original interval proof; small raw matrix equivalence smoke only, not a full-sized V replay. Further actual runs require exclusive memory coordination; existing four E certificates remain full fresh, original TRACE208 overall stays partial.

@@ -6,7 +6,7 @@ At the frozen historical snapshot ending in TRACE-1525, all 1589 claim entries h
 - Partial checks: 3 (not promoted to complete verification).
 - Status-only open/pending: 45.
 - Untouched or missing current direct-source snapshots: 0.
-- Compiled source-identical Lean constituent links: 722 across 586 reviewed claims (not full formalization).
+- Compiled source-identical Lean constituent links: 711 across 577 reviewed historical claims (not full formalization).
 
 The canonical original Heisenberg-scale BGS target remains open. The complete scope inventory must not be described as 1,589 proved theorems. New entries from other research branches are not part of this frozen historical count.
 

@@ -1,0 +1,11 @@
+pure unequal slots 1,0, N=2 derivative/charge PASS
+charge -1, N=3, slots=1,2, harmonic rank=21 exact polar/normality/covariance PASS
+charge 1, N=3, slots=2,1, harmonic rank=21 exact polar/normality/covariance PASS
+charge 2, N=2, slots=3,1, harmonic rank=5 exact polar/normality/covariance PASS
+charge 1, N=2, slots=3,2, harmonic rank=6 exact polar/normality/covariance PASS
+full arbitrary mixed-rep Fourier/fibre cases 40 max residual 6.314214111080452e-16 phase-sensitive unequal cases 32
+PASS: all finite unequal harmonic and scalar-safe chosen-gauge diagnostics.
+
+real	0m1.219s
+user	0m1.014s
+sys	0m0.205s
