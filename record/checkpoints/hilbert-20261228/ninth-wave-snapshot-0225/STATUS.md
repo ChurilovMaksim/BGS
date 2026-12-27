@@ -1,0 +1,1 @@
+Checkpoint 2026-12-28 02:25 EKB. Eighth wave TRACE1908–1911 final local verified tree 6418cf29; ninth-wave candidates in active independent audit, not registry claims. BGS and pinned limit remain open. No main merge implied.
