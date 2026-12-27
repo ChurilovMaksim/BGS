@@ -1,0 +1,257 @@
+{
+  "base": "1a21f2032439ce6a649c21abd5e480306ac7074a",
+  "tree": "6a198c81b5f2fee316872acd5df834f12309b919",
+  "destinations": {
+    "RESEARCH.md": "0783272880366945784a97e8b40c0a03ba05ef2af990cdcfaa4defcaf69f622d",
+    "computations/verification/verify_native_logarithmic_orbit_packing.py": "b19a95d8083da29676e7c2364682c6d70d2aedcc6fc18e086a3145f536b2ca07",
+    "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/README.md": "8dea034fdab647c1e500d05ad6ac09321c8e4bb8151dc98a5162b81127087b5b",
+    "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_logarithmic_orbit_packed_product_quasimodes.md": "f3765d428517d685f57a8d905a7761d7783a67dbbf6495bb4c30ac9929cb652b",
+    "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_native_logarithmic_orbit_packing_checkpoint.md": "4057880cf2ce62b837cc38d6c49ffbb54809588a85e88cdaa7285f195b7e5429",
+    "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_product_scale_and_disjoint_physical_colors.md": "c97fca9c4aeb930e9227d4ad80c59861aa1bc57a13849f31fe9e74415ccbc720",
+    "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/exact-render-only-repairs.py": "d7d83e98d946c647789edc54dc46f359431359dd0661c87cea886639df0df51b",
+    "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/frozen-1853.json": "cf9f8a35081dcd75ec94e4194b1b777261e8cd859e4a09742eb09b48ab8f6b20",
+    "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/orbit_packed_logarithmic_verification.md": "1747a0e5ce573482245c09f2083e5a1c4b2f32262614b748584bab43ca76725f",
+    "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/source-canonical-preflight-replay.json": "fc1e7860286bf68f2db6505fa9db989ae7108d0134a725f1b05804824282e61a",
+    "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/source-render-preflight-formulas.json": "210d183daaecd8af850f4c90fd9e2c3a000c8c95a8751a16cb80ab117c4ae77c",
+    "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/unbound-source-candidate-1853.json": "7acb16cbf96793b8b615eafe76b770ce41ab09a5f14caf9f849c0d6df1b578fb",
+    "evidence/source_metadata/registry_metadata_20261227_trace1853.json": "d10bb7f2cde0f2d1c540cfd0532de8635e77633dcf876699ca4e389774755a42",
+    "evidence/source_metadata/registry_metadata_20261227_trace1853.sha256": "f71aac9829f1c898b476bae79d5ea8b9089eede627f4e9b38cb0bff996b7eb41",
+    "formalization/Bgs.lean": "4e9cfbadfffcc2ea87894151aca013a5d77112ed18f0b90eb20a3508dd9a38a8",
+    "formalization/Bgs/OrbitPackedProductQuasimodesFinite.lean": "bec60cb9ebe3e08c4be27f961b17a36ee55a07db06ec6a70777e7b8362868399",
+    "formalization/README.md": "63fb032667ebb8d752d842521e671ec8918a7f640779083aaa303c7e84a63741",
+    "literature/metadata_audit.json": "4c09e05c279267d2c147f04f80ce309a43be8131f6c525bc714bc30c5d4e6cdf",
+    "manuscript/unified_sections/fixed_map_frontier.tex": "cafb925c7a2956c7bb921de66183f8fd9672b315500c428018a0288cf18a9ad3",
+    "mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md": "7b0431e4e46243baa38c3f9e624b06c1eb5750762dd138dec034d8a3ff41ccc2",
+    "mathematics/fixed-map/orbit_packed_sharp_pure_product_scale.md": "70367d38961709f3f1552756fe45092266ce11c704af45d99d1b07e58aa3aa66",
+    "mathematics/open_questions.md": "67b385fff9fe6f47e0c0a2348eaba395fb5d120f25b0bc16c8ea437e61043a7c",
+    "mathematics/results.md": "44a69658e205cb7cd838b0253cb216e383357d33fa532c78d9f3d87c10f6f555",
+    "record/audits/metadata_cache_refresh_20261227_trace1853/report.md": "193b496233faeda1048259ce3045f46f31d028a3932393cf03ebd6b9b9bd228e",
+    "record/claim_integration_epochs.json": "330447a3408fcbb77b4d57bcb3f437f41218c2bdbc94176ece8a949955e583e5",
+    "record/claim_ledger.md": "fff5d51c6427296a2e83131e0f51e6d1945a75df3676bbdf93362f2fd69c814e",
+    "record/claim_verification_inventory.json": "39c6dcb8577926ebe52be36e05904d3db4113e614e21937147e37a92ea83d930",
+    "record/claims.json": "9f5469a8216d2af457c0a4da8f2dccb65334efdf6ca019f24a9da93736a0134a",
+    "record/mathematics_topics.json": "6a1d2a16ecd759afbdfaca33c95f11e962d8c5a86ac11bedbbae15ac8f2a769b"
+  },
+  "external_impact": {
+    "EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-BIERSTONE-MILMAN-1988-STRATIFICATION": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-BJORKLUND-BYLEHN-2026": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-BONA-FLYNN-2009-HULTMAN": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-BOWEN-1970": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-BR-1975": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-BRESSAUD-LIVERANI-2002-MIXING": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-BROOKS-1941-COLORING": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-CHOI-2000-SELBERG-WINDOW": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-COELHO-PARRY-1990": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-DE-2001": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-DLMF-BESSEL-TAIL": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-DYATLOV-2019-REAL-FUP": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-DYDA-2012": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-EV-2015": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-FORD-2002-EXPLICIT-VMVT": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-KACHKOVSKIY-SAFAROV-2015": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-KALININ-2011": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-LECLERC-2026-FOURIER": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-MANE-1981": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-MELBOURNE-NICOL-2006": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-MELBOURNE-NICOL-2009-VECTOR-ASIP": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-NONNENMACHER-2010": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-PESIN-1977": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-PITTEL-2016": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-POPESCU-2023": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-PP-1990": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-RUELLE-1976-AXIOM-A-MIXING": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-RUELLE-1978": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-SIEGEL-MOSER-1971-HYPERBOLIC-NORMAL-FORM": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-SIEMASZKO-WOJTKOWSKI-2011": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-SIU-1969-FRISCH-NOETHERIAN": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-STANLEY-1981": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    },
+    "EXT-ZEHNDER-2019-TORUS-FP": {
+      "direct": [],
+      "transitive": [
+        "BGS-TRACE-1853"
+      ]
+    }
+  },
+  "formula_count": 186,
+  "dependencies": {
+    "BGS-TRACE-1853": 523
+  }
+}

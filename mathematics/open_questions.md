@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open:** The unrestricted two-copy joint gap, algebraic hard spectrum and unmonitored form factor are not supplied by this product-sector result.
+
+
 **Still open:** excluding fixed physical collision templates or constructing moving near-invariants does not determine the sharp two-copy gap of the true holonomy library, actual eigenvalue counts, or the long-time signed form factor.
 
 

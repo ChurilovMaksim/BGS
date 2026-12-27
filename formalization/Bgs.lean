@@ -756,3 +756,5 @@ import Bgs.AllPhaseCommutingProductsFinite
 import Bgs.MonomialNativePolarizationFinite
 import Bgs.MovingMonomialCollisionFinite
 import Bgs.OverlappingPairTwirlFinite
+
+import Bgs.OrbitPackedProductQuasimodesFinite

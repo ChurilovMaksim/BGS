@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Sharp all-phase orbit-packed native product quasimodes:** TRACE1853 constructs almost N^k-dimensional physically localized product-basis spaces at all prescribed phases for subcritical genuine winding libraries. A separate companion matches the logarithmic upper with the prior TRACE1811 lower on individual Haar-complementary products. No uniform lower on arbitrary entangled superpositions or hard eigenvalue count follows.
+
+
 **Native coherence and moving bases:** TRACE1849–1852 distinguish a genuine moment counterexample, physical holonomy exclusion of primitive collision templates, a quantitative obstruction for overlapping translation pairs, and true moving-basis quasimodes. The high-dimensional all-phase product construction has flat complete same-sign marginals before projection, but asserts no rate or native resonance count.
 
 
