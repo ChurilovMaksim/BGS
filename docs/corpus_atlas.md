@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1926 maintained proof notes; 10 topic views; 1663 core claim IDs.**
+**1929 maintained proof notes; 10 topic views; 1666 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1582 |
+| proved | 1585 |
 | refuted | 1 |
 | verification-pending | 14 |
 
@@ -42,10 +42,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1724 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1727 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
+| [Supplement: uniform weak-phase Haar-2 for all odd N, and finite literal levels 42–44](../mathematics/fixed-map/F10_weak_uniform_and_finite42_44.md) | `BGS-TRACE-1720` (proved) |
 | [Uniform complete conditional Haar-2 channel at Heisenberg clocks in a vanishing dimensionless kick corridor](../mathematics/fixed-map/F6_conditional_haar2_weak_complete.md) | `BGS-TRACE-1710` (proved) |
 | [Explicit full-cover Schur residual bounds for the finite Haar-2 review](../mathematics/fixed-map/F7_haar2_finite_schur_budget.md) | `BGS-TRACE-1711` (proved) |
 | [Finite uniform complete conditional Haar-2 through tower levels 34–41](../mathematics/fixed-map/F8_haar2_finite34_41.md) | `BGS-TRACE-1712` (proved) |
@@ -1720,6 +1721,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The singular spectrum of the sevenfold arithmetic oldspace](../mathematics/fixed-map/seven_oldspace_singular_spectrum.md) | Consult proof and full ledger |
 | [Shallow resonance angles are not controlled by exact native short scalar prefixes](../mathematics/fixed-map/shallow_resonance_exact_short_prefix_obstruction.md) | `BGS-TRACE-1065` (proved) |
 | [Shared return orders and time ordering at the literal kick](../mathematics/fixed-map/shared_return_orders_20261130.md) | Consult proof and full ledger |
+| [Sharp uniform Heisenberg threshold, coherent critical law, and a separation of two matrix norms](../mathematics/fixed-map/sharp-weak-haar-threshold.md) | `BGS-TRACE-1722` (proved) |
 | [A sharp universal finite-fiber threshold for consecutive equal-weight spectral intensities](../mathematics/fixed-map/sharp_finite_form_factor_recovery.md) | `BGS-TRACE-381` (proved) |
 | [A period-sensitive Fejér obstruction to the one-spacing void law](../mathematics/fixed-map/short_return_fejer_envelope_20261129.md) | Consult proof and full ledger |
 | [Which number fields admit logarithmic worst-case loss?](../mathematics/fixed-map/signature_refinement.md) | Consult proof and full ledger |
@@ -1750,6 +1752,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-step partition, transport and lift locality for the scalar torus kick](../mathematics/fixed-map/torus_fixed_step_localization.md) | Consult proof and full ledger |
 | [Totient weighting sharpens the log-free return bound](../mathematics/fixed-map/totient_weighted_return_20261130.md) | Consult proof and full ledger |
 | [Lower super-Heisenberg cutoffs for translated mixed covariances and a common self-window defect](../mathematics/fixed-map/translated_pair_covariance_lower_jackson_cutoff.md) | `BGS-TRACE-1155` (proved) |
+| [Diffusive-length four-leg observability and the full weak Heisenberg corridor in Hilbert–Schmidt operator norm](../mathematics/fixed-map/triangular-weak-haar-corridor.md) | `BGS-TRACE-1721` (proved) |
 | [A marked determinant for all true intensity-remainder wings](../mathematics/fixed-map/true_e_marked_determinant.md) | Consult proof and full ledger |
 | [Uniform bounded cat eigenspaces on N=7*5^e](../mathematics/fixed-map/uniform_cat_multiplicity.md) | Consult proof and full ledger |
 | [Uniform massive covariance and formal connected coefficients](../mathematics/fixed-map/uniform_cluster_lemma.md) | Consult proof and full ledger |

@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Sharp conditional threshold:** TRACE-1720–1722 establish all-odd small dimensionless kick mixing, diffusive triangular observability and an iff for canonical Heisenberg uniform compatible Haar-2 in HS operator norm. Strong norm can diverge even as weak norm tends to zero.
+
+
 **27 December recovery:** TRACE-1710–1712 independently establish same-return complete conditional Haar-2 on the actual common cover, including all compatible decks for literal n=34..41. TRACE-1713 gives one common original full-circle Gibbs Laplace witness >.8706 over n=1..33. Neither result implies fixed physical asymptotic mixing or the pinned spectral law.
 
 

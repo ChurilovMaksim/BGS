@@ -1,5 +1,13 @@
 # Claim ledger
 
+## 27 December 2026 — sharp conditional Haar-2 threshold and norm separation
+
+- **BGS-TRACE-1720 (proved within the stated scope):** [Uniform complete Haar-2 at fixed small dimensionless kick on all odd moduli; finite literal n42–44](../mathematics/fixed-map/F10_weak_uniform_and_finite42_44.md). All sufficiently large odd N, fixed 0<|beta|≤10^-12, same full-channel F6 trace-norm rate via relative Schur; all small subpower strengths. Separately literal N=41^n, 42≤n≤44, m≥5N/4, all compatible decks, complete trace-norm <10^-506. No fixed physical t asymptotic.
+- **BGS-TRACE-1721 (proved within the stated scope):** [Diffusive-length triangular four-leg observability and dimension-free whole-deck Haar-2 decay](../mathematics/fixed-map/triangular-weak-haar-corridor.md). Tower N=41^n, 0<|beta|≤10^-12, all m≥1 and compatible h, full HS operator norm ≤C exp(-c g_N(m−1)), g_N=beta²/(1+sqrt(N) beta²)^2. Strong trace norm retains N^4. All vanishing beta with N beta²→∞ at Heisenberg clocks in operator norm. No pinned assertion.
+- **BGS-TRACE-1722 (proved within the stated scope):** [Sharp necessary and sufficient conditional Haar-2 Heisenberg threshold and weak/strong norm separation](../mathematics/fixed-map/sharp-weak-haar-threshold.md). For every real |beta_N|≤10^-12 on 41 tower, uniform actual common-chart complete HS operator distance over h and 5N/4≤m≤7N/4 tends to zero iff X=N beta²→∞. Coherent resonance critical lower ≥exp(-18158767 b/32800000) at X→b via traceless A⊗I subspace; b=0 distance→1. Strong trace norm tends to zero superpolynomial if X/logN→∞ yet diverges polynomially when limsup X/logN<65600000/18158767, including 1≪X≪logN. No sharp strong constant match or pinned law.
+
+[Independent reviews and finite certificates](../evidence/research/neumann_sharp_haar_20261227/README.md). BGS-TRACE-005 and BGS-BGS-001 remain OPEN.
+
 ## 27 December 2026 — independently recovered finite deck moments and Gibbs witness
 
 - **BGS-TRACE-1710 (proved within the stated scope):** [Uniform complete same-return conditional Haar-2 at weak dimensionless kick and Heisenberg clocks](../mathematics/fixed-map/F6_conditional_haar2_weak_complete.md). Each compatible deck in the actual common N-fold chart, full balanced degree-two operator trace norm; N=41^n, 0<|beta|≤b log^-12(2N), bound C N^4 log^12(2N)/beta² exp(-c beta²(m-1)/log^12(2N)); includes beta=N^-a for 0<a<1/2 and m comparable to N. No equivalence to the literal pinned spectrum or fixed physical t.

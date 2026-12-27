@@ -1,5 +1,10 @@
 # Lean 4 formalization
 
+`F10WiderSchurFinite` checks explicit finite Taylor/Schur and n42–44 cleared arithmetic gates; no full analytic formalization.
+
+`TriangularWeakCorridorFinite` and `SharpWeakHaarFinite` certify finite taper, variance, Jensen and rank arithmetic; not analytic operator convergence.
+
+
 `F9HaarFiniteArithmetic`, `WeightedDiscriminantArcFinite`, `LiteralLongOrbitFinite`, and `FinitePanelGibbsLaplace` certify separate finite algebra and rational guards; the analytic full-cover moment estimates and Gibbs witness are not formalized end-to-end.
 
 

@@ -597,3 +597,8 @@ import Bgs.F9HaarFiniteArithmetic
 import Bgs.WeightedDiscriminantArcFinite
 import Bgs.FinitePanelGibbsLaplace
 import Bgs.LiteralLongOrbitFinite
+
+import Bgs.TriangularWeakCorridorFinite
+import Bgs.SharpWeakHaarFinite
+
+import Bgs.F10WiderSchurFinite
