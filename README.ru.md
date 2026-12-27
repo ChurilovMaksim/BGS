@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1772 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1854.**
-Доказано в заявленном объёме: 1699; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
+**1777 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1859.**
+Доказано в заявленном объёме: 1704; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1859](mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md) | All-horizon native moment bracket and the exact mesoscopic dimension-clock coefficient | proved |
+| [BGS-TRACE-1858](mathematics/fixed-map/hard-monitor-toeplitz-body-sharp-minimax.md) | The full normalized block Toeplitz moment body and sharp horizon-dependent native minimax order | proved |
+| [BGS-TRACE-1857](mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md) | Harmonic collapse of all short adjoint words on one buffered native subspace | proved |
+| [BGS-TRACE-1856](mathematics/fixed-map/hard-monitor-exact-logarithmic-power-dilations.md) | Exact joint power compressions to the logarithmic radial margin and true native defect registers | proved |
+| [BGS-TRACE-1855](mathematics/fixed-map/hard-monitor-simultaneous-power-compressions.md) | One spatial code for a native logarithmic window of positive powers | proved |
 | [BGS-TRACE-1854](mathematics/fixed-map/native_superlinear_winding_mesoscopic_all_phase_sieve.md) | Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation | proved |
 | [BGS-TRACE-1853](mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md) | Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity | proved |
 | [BGS-TRACE-1852](mathematics/fixed-map/native_all_phase_commuting_product_quasimodes.md) | All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-1846](mathematics/fixed-map/subheisenberg_prefix_radial_energy_equivalence.md) | Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant | proved |
 | [BGS-TRACE-1845](mathematics/fixed-map/recentered-endpoint-subgaussian-prefix-transfer.md) | Actual fixed-ray exponential diagonal tail and weak pre-Heisenberg harmonic-prefix criterion for positive marked transfer | proved |
 | [BGS-TRACE-1844](mathematics/fixed-map/sub-heisenberg-overcrowding-and-regularized-logdet.md) | Deterministic logarithmic overcrowding bound from disjoint pre-Heisenberg prefix and native positive regularized logarithmic determinant | proved |
-| [BGS-TRACE-1843](mathematics/fixed-map/sparse-eigenweights-ui-minimax.md) | Sparse spectral-amplitude minimax UI and conditional positive recentered single-ray transfer, with explicit parity endpoint holonomy | proved |
-| [BGS-TRACE-1842](mathematics/fixed-map/static-stationary-one-body-incidence.md) | Actual stationary partial-match incidence and centered stationary nuclear distance for all carriers | proved |
-| [BGS-TRACE-1841](mathematics/fixed-map/native-static-exterior-occupancy-trace-norm.md) | Actual native static-exterior radial resolvent and Gram trace-norm transfer and equivalent Palm occupancy test | proved |
-| [BGS-TRACE-1840](mathematics/fixed-map/hard-monitor-exact-matricial-ball-universality.md) | Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression | proved |
-| [BGS-TRACE-1839](mathematics/fixed-map/hard-monitor-numerical-range-scalar-compressions.md) | Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

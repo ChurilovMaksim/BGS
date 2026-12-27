@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open:** the unmonitored pinned form factor and matching algebraic resonance counts. A common finite-window moment code and harmonic reduction are not invariant target representations or identifications of complex eigenvalues.
+
+
 **Still open:** The unrestricted two-copy joint gap, algebraic hard spectrum and unmonitored form factor are not supplied by this product-sector result.
 
 

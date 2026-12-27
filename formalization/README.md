@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[HardMonitorAllHorizonFinite](Bgs/HardMonitorAllHorizonFinite.lean), [HardMonitorDefectRegistersFinite](Bgs/HardMonitorDefectRegistersFinite.lean), [HardMonitorExactPowerMomentsFinite](Bgs/HardMonitorExactPowerMomentsFinite.lean), [HardMonitorHarmonicMixedWordsFinite](Bgs/HardMonitorHarmonicMixedWordsFinite.lean), [HardMonitorPowerWindowFinite](Bgs/HardMonitorPowerWindowFinite.lean), [HardMonitorToeplitzMinimaxFinite](Bgs/HardMonitorToeplitzMinimaxFinite.lean) check finite constituents of TRACE1855–1859, not the native asymptotic propagation or the full analytical operator laws.
+
+
 [SuperlinearMesoscopicSieveFinite](Bgs/SuperlinearMesoscopicSieveFinite.lean) check finite constituents of TRACE1854, not full analytic operator proofs or the unmonitored BGS target.
 
 

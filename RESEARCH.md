@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Monitored operator moments:** TRACE1855–1859 treat actual positive powers and harmonic adjoint words, exact logarithmic power encodings with outgoing registers, and the full Toeplitz moment-body comparison with a sharp moving-rank horizon coefficient. These are not eigenvalue or unmonitored form-factor laws.
+
+
 **Native superlinear winding and same-vector tight-frame separation:** TRACE1854 gives a sharp all-phase logarithmic one-body and pure-product scale on a superlinear native loop library, via positive mesoscopic cells and exactly disjoint physical colors in all fixed degrees. The same vectors are strongly moved by a larger genuine near-one-design. The sharp matching lower is on individual products, not arbitrary superpositions.
 
 

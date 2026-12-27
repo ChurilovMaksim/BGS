@@ -760,3 +760,10 @@ import Bgs.OverlappingPairTwirlFinite
 import Bgs.OrbitPackedProductQuasimodesFinite
 
 import Bgs.SuperlinearMesoscopicSieveFinite
+
+import Bgs.HardMonitorAllHorizonFinite
+import Bgs.HardMonitorDefectRegistersFinite
+import Bgs.HardMonitorExactPowerMomentsFinite
+import Bgs.HardMonitorHarmonicMixedWordsFinite
+import Bgs.HardMonitorPowerWindowFinite
+import Bgs.HardMonitorToeplitzMinimaxFinite

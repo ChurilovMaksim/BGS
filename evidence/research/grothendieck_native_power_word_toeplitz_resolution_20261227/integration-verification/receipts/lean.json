@@ -1,0 +1,111 @@
+{
+  "checked_commit": "6a182f74b957597c7998d0a324e7baf61db8c17b",
+  "checked_tree": "6e6117a14b044d57910f6add52002fbcc4e07669",
+  "engine": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Compiles the six exact canonical finite modules independently using the pinned Lean standard distribution, ensures #print axioms for every declared theorem and no sorryAx; not a full Lake project build.",
+  "modules": [
+    {
+      "module": "HardMonitorAllHorizonFinite",
+      "canonical_sha256": "4670342004b2a7d5e0e8226c89633211f03b6d3363e87d0f07500606d7934153",
+      "theorems": [
+        "finiteObservation",
+        "sumWithTail",
+        "truncatedCrossing",
+        "guardedLag",
+        "terminalCannotMatch",
+        "normalizedErrorIdentity",
+        "simultaneousTailBudget",
+        "ceilBrackets",
+        "everyPathWithinCeiling",
+        "missingCoefficientForcesOne",
+        "threeTwoPrimal",
+        "threeTwoDual"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "f9e61374dd35312a2135925454714a8310fa16a2b88a7f6d2cef30f10012a21d",
+      "checked": true
+    },
+    {
+      "module": "HardMonitorDefectRegistersFinite",
+      "canonical_sha256": "2bf35f0a63cb3b97583ee385a9e155d0752deafcd5706a254ce37ea122b7b399",
+      "theorems": [
+        "offDiag",
+        "diagEntry",
+        "escapeEntry",
+        "nonnormalWitness"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "5f6b53aee3bf6a2604941eeca2561c5dcf586a706ecc30bd7a58b38996455b31",
+      "checked": true
+    },
+    {
+      "module": "HardMonitorExactPowerMomentsFinite",
+      "canonical_sha256": "c42be74437760b54820171897cd63862818d4a947eabc77370db8d696491bb98",
+      "theorems": [
+        "taperMiddle",
+        "taperEnds",
+        "correctedMoment",
+        "correctedBall",
+        "flatWindow",
+        "taperConstant"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "e760725d918f6660bc4806095c204cf04c6c645dc310eb8f083028e3c6f3100e",
+      "checked": true
+    },
+    {
+      "module": "HardMonitorHarmonicMixedWordsFinite",
+      "canonical_sha256": "39dfe5e1bb69cff71cb034abcf14ae4d0951272be77d3b242d5ba098296610fd",
+      "theorems": [
+        "chargeAppend",
+        "adjointCharge",
+        "prefixChargeFloor",
+        "guardWindow",
+        "guardedDate",
+        "errorGrowsByLength",
+        "prefixTreeSize",
+        "exactPerturbedWordTree",
+        "nonInvariantScalarLeak"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "bdfd194ca514ab9362eaa593576a6e9705a19705a6ac3c1d7c615c1409e7ec9b",
+      "checked": true
+    },
+    {
+      "module": "HardMonitorPowerWindowFinite",
+      "canonical_sha256": "579c86cb0df0ab79a981b7892442d9e04df4f64a2d3000b46d67e39c1291f16b",
+      "theorems": [
+        "bilinearDefectTelescopes",
+        "testedDate",
+        "noiseDate",
+        "sameOrbitBeforeFeedback",
+        "forwardPhase",
+        "gramLower",
+        "finiteFeedback"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "f9f914fb83bbaefc101995accae9490609a41523ff67861a04b7fb1d2e7ad2ef",
+      "checked": true
+    },
+    {
+      "module": "HardMonitorToeplitzMinimaxFinite",
+      "canonical_sha256": "203cf5d0fea59587adda3db13f8bdac5483b369acd0af04306559e7c87ad8044",
+      "theorems": [
+        "shiftedGramOffset",
+        "stationaryNull",
+        "exactCeilingCorridor",
+        "evenProductTime",
+        "sineMixLoss",
+        "telescopedObservation",
+        "lastTermsUniform",
+        "criticalRankIntersection",
+        "nonGeometricTwoLag"
+      ],
+      "returncode": 0,
+      "diagnostic_sha256": "230397d9ea76954ba96c5e1ecfb42b751adbc757a4e3473c59380f1bc9a744bc",
+      "checked": true
+    }
+  ],
+  "passed_modules": 6,
+  "total_theorems": 47
+}
