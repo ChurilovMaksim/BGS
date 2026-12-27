@@ -106,15 +106,43 @@ class SourcesTest(unittest.TestCase):
         (self.root / 'requirements.txt').write_text('numpy==1.2.3\n')
         (self.root / 'CMakeLists.txt').write_text('# fixture\n')
 
-    def run_fixture(self, *extra):
+    def run_fixture(self, *extra, standalone_checks=frozenset(), stderr=None):
         args = ['verify_workspace.py', '--build', str(self.root/'build'),
                 '--logs', str(self.root/'build/logs'), '--output', str(self.root/'build/result.json'),
                 '--only', 'fixture', *extra]
+        # The synthetic miniature source tree does not contain real Hilbert checks.
+        # Only this scoped test call substitutes its expected standalone inventory.
         with patch.object(runner, 'ROOT', self.root), patch.object(sys, 'argv', args), \
+             patch.object(runner, 'HILBERT_STANDALONE_CHECKS', standalone_checks), \
              patch.object(runner, 'package_versions', return_value={'numpy':'1.2.3'}), \
-             contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
+             contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(stderr if stderr is not None else io.StringIO()):
             runner.main()
         return json.loads((self.root/'build/result.json').read_text())
+
+    def test_missing_explicit_hilbert_standalone_verifier_is_rejected(self):
+        # Exercise the production inventory guard with the actual expected names.
+        # Regenerate the fixture manifest after deletion so provenance validation
+        # succeeds and the failure comes specifically from the inventory guard.
+        self.prepare_runner()
+        expected = runner.HILBERT_STANDALONE_CHECKS
+        self.assertTrue(expected)
+        verification_dir = self.root/'computations/verification'
+        for name in expected:
+            (verification_dir/(name+'.py')).write_text('pass\n')
+        path = self.manifest()
+        self.assertEqual(self.run_fixture('--archive-manifest', str(path),
+                                          standalone_checks=expected)['passed'], 1)
+        missing = sorted(expected)[0]
+        (verification_dir/(missing+'.py')).unlink()
+        path = self.manifest()
+        stderr = io.StringIO()
+        with self.assertRaises(SystemExit) as exc:
+            self.run_fixture('--archive-manifest', str(path),
+                             standalone_checks=expected, stderr=stderr)
+        self.assertEqual(exc.exception.code, 2)
+        self.assertIn('Missing explicit Hilbert standalone verifiers: '+missing,
+                      stderr.getvalue())
+        self.assertEqual(runner.HILBERT_STANDALONE_CHECKS, expected)
 
     def test_archive_runner_success_missing_manifest_and_during_run_mutation(self):
         self.prepare_runner()
