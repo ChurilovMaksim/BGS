@@ -1,0 +1,250 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "22 specific claims, not a certification of the full dependency graph or BGS. Lean link identifies draft constituent; exact head CI required.",
+  "claims": [
+    {
+      "id": "BGS-FM-005",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/fm005007.md",
+      "finite_replay": "computations/verification/verify_legacy_fm005007.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Fm005007Algebra.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent raw Jacobi and rank-bound proof review, 17325 exact raw Weyl row comparisons across 75 odd dimensions; Lean recurrence uniqueness and variance arithmetic only. No full spectral-rank or exponential theorem formalization."
+    },
+    {
+      "id": "BGS-FM-006",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/fm005007.md",
+      "finite_replay": "computations/verification/verify_legacy_fm005007.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Fm005007Algebra.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent pressure/Gibbs estimate and dual form audit, Parry–Pollicott primary locator rechecked; proof uses disjoint symbolic coding and periodic lifts. Exact Hessian/variance and Lean cone/form arithmetic only, Evertse primary source not freshly recovered."
+    },
+    {
+      "id": "BGS-FM-007",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/fm005007.md",
+      "finite_replay": "computations/verification/verify_legacy_fm005007.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Fm005007Algebra.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent seven cut and trace/phase-coupling review, exact cut squares and row coefficients; cyclic trace operator order made explicit. Lean finite cut constants only, logarithmic time estimates do not extend to Heisenberg time."
+    },
+    {
+      "id": "BGS-FM-008",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/fm008011.md",
+      "finite_replay": "computations/verification/verify_legacy_fm008011.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Fm008011Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent p-adic valuation, extremal minors and Lindemann–Weierstrass application; finite selected valuation checks and Lean balance/valuation arithmetic only, not full transcendence or minor theorem."
+    },
+    {
+      "id": "BGS-FM-009",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/fm008011.md",
+      "finite_replay": "computations/verification/verify_legacy_fm008011.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent reconstruction of both complete polynomial tables and all 2415+57 cyclotomic candidates; exact survivor and finite phase congruence checks. Existing narrow Lean trace/cube algebra does not prove full cyclotomic certificate."
+    },
+    {
+      "id": "BGS-FM-010",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/fm008011.md",
+      "finite_replay": "computations/verification/verify_legacy_fm008011.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Fm008011Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent Pell kernel, cyclotomic trace and algebraic-entry normalizer tests. Precise domain odd N>=3; N=1 is trivially scalar. Lean Pell/finite margin arithmetic only."
+    },
+    {
+      "id": "BGS-FM-011",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/fm008011.md",
+      "finite_replay": "computations/verification/verify_legacy_fm008011.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Fm008011Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent primary Roy bound, heights, denominators, discriminant-gap proof; explicit finite parameter margins. Lean small arithmetic only. Gap floor remains submicroscopic."
+    },
+    {
+      "id": "BGS-FORMAL-001",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/formalization_scope.md",
+      "finite_replay": null,
+      "finite_replay_status": "no_new_replay_for_this_claim",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Historical 29+39 module and 589 declaration figures not current. On audited main 91d25a6b there are 455 direct imports and 502 Lean source files; exact formalization CI job 160697419577 passed. No new whole-graph axiom census or full analytic proof claim."
+    },
+    {
+      "id": "BGS-RES-001",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/res001005.md",
+      "finite_replay": "computations/verification/replay_legacy_resonance.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/ResonanceFiniteAudit.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent Fourier-line coercivity, absolute Green–Kubo, Sobolev bridge and sharp multiplicative-box proof; 1728 exact signed orbit coefficients. Lean recurrence and reciprocal algebra only."
+    },
+    {
+      "id": "BGS-RES-002",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/res001005.md",
+      "finite_replay": "computations/verification/replay_legacy_resonance.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent finite local sextic bracket and monomial inversion replay plus substantial preexisting Lean local polynomial coverage. No torus-periodic counterexample or nonlinear global inference."
+    },
+    {
+      "id": "BGS-RES-004",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/res001005.md",
+      "finite_replay": null,
+      "finite_replay_status": "no_new_replay_for_this_claim",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent large-gap, Laurent common-factor and finite signed-orbit rigidity proof; separately reran existing 8 matrices, 2976 channels and 28520 cross-pattern check. Scope only finite-orbit symbols."
+    },
+    {
+      "id": "BGS-RES-005",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/res001005.md",
+      "finite_replay": "computations/verification/replay_legacy_resonance.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/ResonanceFiniteAudit.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent all-lag classical frozen-symbol cone, normal form, Parseval and perturbation proof; exact numerical rational margins and recurrence. Existing finite symbol replay separately rerun; no nonlinear or quantum transport claim."
+    },
+    {
+      "id": "BGS-RET-001",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/returns.md",
+      "finite_replay": "computations/verification/replay_legacy_returns.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent Bessel expansion, cyclic lattice, uniform all-order truncation, endpoint enumeration, proof and primary Demni formula rechecked. Exact independent signs, traces, chord diagrams and geometry. Fixed multiplicity, vanishing kick and sampled harmonics only."
+    },
+    {
+      "id": "BGS-RET-002",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/returns.md",
+      "finite_replay": "computations/verification/replay_legacy_returns.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent parity and unit restrictions, large-gap and pairings, phase-average L2 variance, graphon continuity and moment determinacy. Exact finite signs, geometric and combinatorial checks, no Lean for limit. Global compressed-law only."
+    },
+    {
+      "id": "BGS-TRACE-006",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/trace006008cue.md",
+      "finite_replay": "computations/verification/replay_legacy_abel_cue.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent clustered Abel lower bound and finite simple-spectrum falsifier proof with exact rational grouped positivity and floor spectra. Existing Lean finite kernel, not a theorem for frozen V."
+    },
+    {
+      "id": "BGS-TRACE-007",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/trace006008cue.md",
+      "finite_replay": "computations/verification/replay_legacy_abel_cue.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent Cohn–Kumar Theorem 1.2 hypotheses and universal sharp Abel floor, exact rational clock controls; preexisting Lean proves universal finite clock floor, not microscopic universality."
+    },
+    {
+      "id": "BGS-TRACE-008",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/trace006008cue.md",
+      "finite_replay": "computations/verification/replay_legacy_abel_cue.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent even/odd two-clock construction, Gram and Fourier residual checks; existing Lean covers even finite clock, not odd transcendence or limit. No actual map realization."
+    },
+    {
+      "id": "BGS-CUE-001",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/trace006008cue.md",
+      "finite_replay": "computations/verification/replay_legacy_abel_cue.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/CueFiniteAudit.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent primary Ben Arous–Bourgade gap intensity normalization, signed phase stability, ordered-pair/tail/centering and Levy coefficient audit. Exact finite arithmetic; Lean normalization/counting constants only, not point process theorem."
+    },
+    {
+      "id": "BGS-FLOW-001",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/flow001004.md",
+      "finite_replay": "computations/verification/replay_legacy_flow001004.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent spectral flow normal form, sharp example and exact noncommuting BCH through second order. No actual fixed-map small perturbation beyond stated regime."
+    },
+    {
+      "id": "BGS-FLOW-002",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/flow001004.md",
+      "finite_replay": "computations/verification/replay_legacy_flow001004.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact sine curvature at 20 rational phase pairs and absence of infinitesimal Dyson diffusion through second order; finite control and analytic proof remain distinct."
+    },
+    {
+      "id": "BGS-FLOW-003",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/flow001004.md",
+      "finite_replay": "computations/verification/replay_legacy_flow001004.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Flow001004Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent Wick covariance of 1412 entries incl degenerate spectra, permutation-pair Haar U(4) integral exact defect 33/8, generator and corrected drifts. Lean finite harmonic and Haar arithmetic only."
+    },
+    {
+      "id": "BGS-FLOW-004",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch2_20261227/flow001004.md",
+      "finite_replay": "computations/verification/replay_legacy_flow001004.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Flow001004Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent stochastic coupling, Gronwall/stopping, dilation and averaged count transfer; Hermitian real/imaginary parts explicit. Exact residual/root/moment constants and Lean arithmetic only, no SDE path theorem formalization."
+    }
+  ]
+}

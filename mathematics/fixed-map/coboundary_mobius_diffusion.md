@@ -124,7 +124,7 @@ are given in Section 4. Its spectral law modulo common rotation is unique.
 
 Fix $N$, start with $m_1=0$, and choose a threshold
 $q_0\in(2/5,1/2)$ such that $q_0^2$ is a regular value of $|m_2|^2$
-on the slice modulo rotation. Sard's theorem allows such a choice;
+on the smooth centered slice itself. Sard's theorem allows such a choice before passing to the quotient; the function is rotation-invariant, so this level also defines the quotient stopping rule;
 an empty level causes no exit. The spectra of $\Pi U_n^{\varepsilon}$,
 modulo common rotation and with time step $h=\varepsilon^4/2$, converge
 locally up to this exit to the spectral law of (6).

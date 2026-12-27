@@ -1,0 +1,151 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "13 specific claims, not a certification of the full dependency graph or BGS. Lean link identifies draft constituent; exact head CI required.",
+  "claims": [
+    {
+      "id": "BGS-CAYLEY-001",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch1_20261227/cayley.md",
+      "finite_replay": "computations/verification/verify_legacy_cayley_independent.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/CayleyGeneralAlgebra.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent coset counting, pair reconstruction, exact original-pair replay at 135 designs; additional Lean field identities and integer polynomial count only, no universal finite-field cardinality formalization."
+    },
+    {
+      "id": "BGS-CAYLEY-002",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch1_20261227/cayley.md",
+      "finite_replay": "computations/verification/verify_legacy_cayley_independent.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/CayleyGeneralAlgebra.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent Cayley energy reduction and resultant checks, original-pair replay; new Lean scalar field identities only, not the full additive-energy or uniform asymptotic theorem."
+    },
+    {
+      "id": "BGS-CAYLEY-003",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch1_20261227/cayley.md",
+      "finite_replay": null,
+      "finite_replay_status": "no_new_replay_for_this_claim",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent primary-source and fibre proof recheck of the previously improved coefficient 32. No further external theorem formalization."
+    },
+    {
+      "id": "BGS-CAYLEY-004",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch1_20261227/cayley.md",
+      "finite_replay": "computations/verification/verify_legacy_cayley_independent.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/CayleyGeneralAlgebra.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent primary Corvaja–Zannier hypothesis check and primitive curve geometry; exact 135-design replay, Lean algebra and explicit exceptional design only, not the imported point-count theorem."
+    },
+    {
+      "id": "BGS-FM-002",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch1_20261227/fm.md",
+      "finite_replay": "computations/verification/replay_legacy_fm002004_algebra.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Fm002004Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent fixed-order moment argument audit and explicit correction of the algebraic field norm description. Lean variance arithmetic only; no CLT formalization."
+    },
+    {
+      "id": "BGS-FM-003",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch1_20261227/fm.md",
+      "finite_replay": "computations/verification/replay_legacy_fm002004_algebra.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Fm002004Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent projection/Jensen proof, all-one-upper falsifier and spectral-flow review; sharpened RMS quadratic term by factor 1/2. Lean scalar factorization and quadratic bounds only."
+    },
+    {
+      "id": "BGS-FM-004",
+      "registered_state": "conditional",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch1_20261227/fm.md",
+      "finite_replay": "computations/verification/replay_legacy_fm002004_algebra.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/Fm002004Elementary.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent Gram and scalar differential comparison, filled omitted strict barrier derivative margins. Mixed-residual H3 remains unproved; Lean algebraic margins only."
+    },
+    {
+      "id": "BGS-RES-006",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch1_20261227/resolvent.md",
+      "finite_replay": "computations/verification/verify_legacy_resolvent_exact.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/LegacyAdjointResolventFinite.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent universal operator resolvent derivation, sign and leading coefficient audit; exact rational-complex matrix replay 12 cases, Lean scalar identities only. Prior float64 regression remains distinct."
+    },
+    {
+      "id": "BGS-RES-007",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch1_20261227/resolvent.md",
+      "finite_replay": null,
+      "finite_replay_status": "no_new_replay_for_this_claim",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent proof of complex-neighborhood uniform bound and Cauchy derivatives given the audited FM-007 coupling premise. No new model-specific claim."
+    },
+    {
+      "id": "BGS-TRACE-001",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch1_20261227/trace.md",
+      "finite_replay": "computations/verification/replay_legacy_trace_bridge_finite.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/TraceBridgeFinite.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent distinct-index inclusion-exclusion and all-k cycle representation check, exact group-ring replay through k=8. Lean cycle-form and finite weighted substitutions; grouping proof separate."
+    },
+    {
+      "id": "BGS-TRACE-002",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch1_20261227/trace.md",
+      "finite_replay": "computations/verification/replay_legacy_trace_bridge_finite.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/TraceBridgeFinite.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent Fourier normalization and anchored periodization audit, exact finite group-ring coefficient checks; Lean finite weighted replacement only, not Poisson summation or continuum Fourier argument."
+    },
+    {
+      "id": "BGS-TRACE-003",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch1_20261227/trace.md",
+      "finite_replay": "computations/verification/replay_legacy_trace_bridge_finite.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/TraceBridgeFinite.lean",
+      "lean_status": "exact_head_CI_required",
+      "scope": "Independent signed weighted difference and support count; linearity of averaging made explicit. Lean absolute finite triangle and cardinality, no actual microscopic discrepancy bound."
+    },
+    {
+      "id": "BGS-TRACE-004",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch1_20261227/trace.md",
+      "finite_replay": "computations/verification/replay_legacy_trace_bridge_finite.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent positive-measure Hölder occupation and Schwartz approximation proof review with exact finite occupation checks. Analytical extension and positivity not fully formalized."
+    }
+  ]
+}

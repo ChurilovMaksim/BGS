@@ -143,7 +143,7 @@ the line into unit intervals. For any $k$ tiles, Hölder bounds the expected
 product of their counts by the common stationary $k$th count moment.
 The sum of the suprema of a Schwartz test over these boxes is finite,
 and its tails tend uniformly to zero. Compact truncation proves the claim.
-The same argument, with moments of order $2k$ and higher, works in $L^2$.
+The same truncation and Schwartz-tail control, with moments of order $2k$ and higher, works in $L^2$; this is not strong joint convergence to an independently sampled limiting process.
 Terms using two different period copies of one circle label are absent on
 any fixed compact window once $N>2R$; for Schwartz tests their separations
 are at least $N$, and the same tail estimate removes them.

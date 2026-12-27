@@ -114,11 +114,11 @@ where \(\|B\|_2^2=N^{-1}\operatorname{Tr}B^*B\). There is an eigenphase matching
 \boxed{
 q_N
 \le
-\frac{|a|v_N(T)+a^2C^2(T-1)/N}{2\pi}.}
+\frac{|a|v_N(T)+a^2C^2(T-1)/(2N)}{2\pi}.}
 \tag{7}
 \]
 
-The proof follows the eigenphase flow \(U_s=e^{isaA/N}U\), replaces diagonal expectations by the time average in the instantaneous eigenbasis, controls the difference between \(A_{T,s}\) and \(A_T\) by telescoping powers, and integrates the velocity vector.
+The proof follows the eigenphase flow \(U_s=e^{isaA/N}U\), replaces diagonal expectations by the time average in the instantaneous eigenbasis, controls the difference between \(A_{T,s}\) and \(A_T\) by telescoping powers, and integrates the velocity vector. More precisely, for \(0\le s\le1\), telescoping gives \(\|U_s^j-U^j\|_{\mathrm{op}}\le js|a|C/N\), whence \(\|A_{T,s}-A_T\|_2\le s|a|C^2(T-1)/N\). Diagonal extraction is a normalized Hilbert--Schmidt contraction (at degeneracies use the eigenbasis of the restricted velocity). Integrating the RMS velocity by Minkowski yields (7), including the factor \(1/2\) from \(\int_0^1s\,ds\). The previous coefficient without this factor is also valid.
 
 Hence if \(T_N=\lfloor c\log N\rfloor\) and
 \(v_N(T_N)=O((\log N)^{-1/2})\),

@@ -210,7 +210,7 @@ from only fixed powers or an o(N) window without additional assumptions.
 
 ## 5. A precise RMT-comparison closure criterion
 
-Let `E_N` be any averaging functional appropriate to the deterministic quantum
+Let `E_N` be a linear averaging functional appropriate to the deterministic quantum
 system: for example an energy-window average, a parameter average, or an
 arithmetic design average.  Let `E_N^RMT` be the target random-matrix average
 in the matching symmetry class.

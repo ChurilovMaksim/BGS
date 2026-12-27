@@ -244,7 +244,7 @@ $\|a_j\|_{C^4}\le Ce^{Cm}\delta^{-10}$.
 Cyclicity of the trace applied to $\operatorname{Op}_N(b_j)$,
 equation (10) and the product estimate imply, for
 $\mathcal L_m(a)=N^{-1}\operatorname{Tr}(U_N^{-m}\operatorname{Op}_N(a))$,
-$|\mathcal L_m(a_jd_j)|\le C N^{-1}e^{Cm}\|a_j\|_{C^4}$.
+$|\mathcal L_m(a_jd_j)|\le C N^{-1}e^{Cm}\|a_j\|_{C^4}$. For the first product use $\operatorname{Op}_N(b_j\circ G^m)\operatorname{Op}_N(a_j)$, and for the second use $\operatorname{Op}_N(a_j)\operatorname{Op}_N(b_j)$; the order may be chosen because the classical symbols commute and both operator product errors are bounded by the stated product estimate. Substituting (10) into the first product gives $\operatorname{Tr}(\operatorname{Op}_N(b_j)U_N^{-m}\operatorname{Op}_N(a_j))$ up to the stated error. Cyclicity rotates its first factor to the end, which is exactly the trace of the second product with $U_N^{-m}$ on the left.
 The normalized Hilbert–Schmidt estimate
 $N^{-1}\operatorname{Tr}\operatorname{Op}_N(\chi)^*
 \operatorname{Op}_N(\chi)
