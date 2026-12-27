@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1730](fixed-map/growing-genus-polynomial-resolvent.md) proves polynomial-clock relative Weingarten coefficient transfer. [TRACE-1731](fixed-map/critical-window-effective-channel.md), [TRACE-1732](fixed-map/critical-two-copy-norm-profile.md), [TRACE-1733](fixed-map/growing-degree-critical-effective-law.md), [TRACE-1734](fixed-map/critical-normalized-trace-concentration.md) give the full critical effective operator, sharp norm and normalized trace laws.
+
+
 [TRACE-1720](fixed-map/F10_weak_uniform_and_finite42_44.md), [TRACE-1721](fixed-map/triangular-weak-haar-corridor.md), [TRACE-1722](fixed-map/sharp-weak-haar-threshold.md) give the sharp conditional threshold and a strict weak/strong norm separation; finite literal n42–44 extend the earlier verified corridor.
 
 
@@ -1077,7 +1080,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1666 registered claims: 1585 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1671 registered claims: 1590 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1244,7 +1247,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1556 claims)
+### TRACE family (1561 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2804,5 +2807,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1720` | **PROVED** | Uniform complete Haar-2 at fixed small dimensionless kick on all odd moduli; finite literal n42–44 |
 | `BGS-TRACE-1721` | **PROVED** | Diffusive-length triangular four-leg observability and dimension-free whole-deck Haar-2 decay |
 | `BGS-TRACE-1722` | **PROVED** | Sharp necessary and sufficient conditional Haar-2 Heisenberg threshold and weak/strong norm separation |
+| `BGS-TRACE-1730` | **PROVED** | Actual same-deck growing-degree weak-kick moments and polynomial-clock relative growing-genus Weingarten transfer |
+| `BGS-TRACE-1731` | **PROVED** | Exact noncommuting homogenized critical effective full conditional channel |
+| `BGS-TRACE-1732` | **PROVED** | Exact native critical Heisenberg full two-copy Haar operator-norm profile |
+| `BGS-TRACE-1733` | **PROVED** | Actual critical Heisenberg effective law for growing balanced degree |
+| `BGS-TRACE-1734` | **PROVED** | Uniform critical normalized complex trace concentration on the actual compatible fibre |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+`GrowingGenusFiniteExterior` and `CriticalTwoCopyProfileFiniteCore` verify finite algebra, coefficient and conductor margins, not the analytic operator laws.
+
+
 `F10WiderSchurFinite` checks explicit finite Taylor/Schur and n42–44 cleared arithmetic gates; no full analytic formalization.
 
 `TriangularWeakCorridorFinite` and `SharpWeakHaarFinite` certify finite taper, variance, Jensen and rank arithmetic; not analytic operator convergence.

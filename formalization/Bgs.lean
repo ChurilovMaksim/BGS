@@ -602,3 +602,8 @@ import Bgs.TriangularWeakCorridorFinite
 import Bgs.SharpWeakHaarFinite
 
 import Bgs.F10WiderSchurFinite
+
+import Bgs.GrowingGenusFiniteExterior
+import Bgs.CriticalTwoCopyProfileFiniteCore
+
+import Bgs.GrowingCriticalDegreeFinite

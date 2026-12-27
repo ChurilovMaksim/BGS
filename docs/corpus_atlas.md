@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1929 maintained proof notes; 10 topic views; 1666 core claim IDs.**
+**1935 maintained proof notes; 10 topic views; 1671 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1585 |
+| proved | 1590 |
 | refuted | 1 |
 | verification-pending | 14 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1727 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1733 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -135,6 +135,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Quartic coordinate return for the original fixed kick](../mathematics/fixed-map/coordinate_return_quartic.md) | `BGS-TRACE-108` (proved) |
 | [Corrected orbit determinant: sharp zero matching, pair statistics, and finite Jackson count polynomials](../mathematics/fixed-map/corrected_orbit_sharp_pair_and_jackson_L2.md) | `BGS-TRACE-1130` (proved) |
 | [Coupling scope: how to read the fixed-map results](../mathematics/fixed-map/coupling_scope_audit.md) | Consult proof and full ledger |
+| [Conditional normalized complex trace concentration throughout the critical band](../mathematics/fixed-map/critical-normalized-trace-concentration.md) | `BGS-TRACE-1734` (proved) |
+| [Exact critical Heisenberg two-copy norm profile governed by the physical conductor-one rate](../mathematics/fixed-map/critical-two-copy-norm-profile.md) | `BGS-TRACE-1732` (proved) |
+| [Actual full conditional operator law in the diffusive critical window](../mathematics/fixed-map/critical-window-effective-channel.md) | `BGS-TRACE-1731` (proved) |
 | [The critical \(N^{-5/3}\) scale excludes weak Sine₂ along every odd dimension sequence](../mathematics/fixed-map/critical_all_odd_transport_20261129.md) | Consult proof and full ledger |
 | [Bounded mean spectral transport prevents Sine₂ on every fixed prime-power tower](../mathematics/fixed-map/critical_prime_power_transport_20261129.md) | Consult proof and full ledger |
 | [Chinese product for the cat-map trace square](../mathematics/fixed-map/crt_composite_abel.md) | `BGS-TRACE-122` (proved) |
@@ -267,6 +270,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Portable exact repeated-character triangle rigidity for every prime p≥5](../mathematics/fixed-map/general_prime_triangle_repeat_rigidity.md) | `BGS-TRACE-1248` (proved) |
 | [Time-dependent analytic Hamiltonian kicks and explicit nonzero literal resonance](../mathematics/fixed-map/general_time_dependent_analytic_hamiltonian_kicks_and_nonzero_literal_resonance.md) | `BGS-TRACE-1329` (proved) |
 | [Global rotated-box trace representation and conditional contour tails](../mathematics/fixed-map/global_rotated_box_trace.md) | Consult proof and full ledger |
+| [Actual critical effective law at genuinely growing balanced degree](../mathematics/fixed-map/growing-degree-critical-effective-law.md) | `BGS-TRACE-1733` (proved) |
+| [Supplement: polynomial-clock raw growing-degree transfer from the relative Schur resolvent](../mathematics/fixed-map/growing-genus-polynomial-resolvent.md) | `BGS-TRACE-1730` (proved) |
+| [Same-deck growing-degree weak-kick moments and a controlled growing-genus Weingarten transfer](../mathematics/fixed-map/growing-genus-reconstruction.md) | Consult proof and full ledger |
 | [Growing neutral degree: exact evaluation cost and the actual logarithmic window](../mathematics/fixed-map/growing_degree_trace_projection.md) | `BGS-FLOW-020` (proved) |
 | [A genuine residual after disjoint Hamming and low-switch removal](../mathematics/fixed-map/hamming_low_switch_residual.md) | Consult proof and full ledger |
 | [Negative full signed window at 3^109, with the original fixed physical kick](../mathematics/fixed-map/heis_physical_first_four_ternary_layers_109_20261203.md) | Consult proof and full ledger |

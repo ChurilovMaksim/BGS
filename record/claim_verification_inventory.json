@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "bb44d8d6d469fda2874fdcde842842530eb8bf7e",
+  "source_blob_sha": "d11a0e07b2369826d7ce27be39c143e98eaa1983",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -53370,6 +53370,192 @@
         "evidence": 1,
         "verifiers": 2,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1730",
+      "title": "Actual same-deck growing-degree weak-kick moments and polynomial-clock relative growing-genus Weingarten transfer",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "All compatible h on actual common cover, odd N, r|beta|≤10^-12, raw relative resolvent and polynomial long-clock degree-r convergence. With beta=N^-a, r=N^alpha, alpha<min(a,2/3), genus cutoff G=r, sufficient m=N^(12+2a+3alpha+epsilon) for controlled relative-to-sign-free-leading Weingarten coefficients. Uses primary Nissim v2 all-genus bound; no Heisenberg Haar, geometric genus, or fixed literal asymptotic.",
+      "evidence": [
+        "evidence/research/neumann_critical_growing_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_growing_genus.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GrowingGenusFiniteExterior.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1731",
+      "title": "Exact noncommuting homogenized critical effective full conditional channel",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Tower 41^n, full balanced degree one/two same-return channel every compatible h, m~N and bounded N beta², operator comparison to exp(-m beta² bar H_N) D^m rho(W_Jh) with uniform o(1). Dimension-uniform exact lag-one memory, full Fourier diagonal and noncommuting block homogenization. No absolute trace-norm or pin claim.",
+      "evidence": [
+        "evidence/research/neumann_critical_growing_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_critical_rankone.py",
+        "computations/verification/verify_neumann_critical_two_copy_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalTwoCopyProfileFiniteCore.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1732",
+      "title": "Exact native critical Heisenberg full two-copy Haar operator-norm profile",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For every compatible h at m/N→a>0, N beta²→b finite, actual degree-one and degree-two norm distance from Haar tends exp(-a b lambda_*), lambda_* finite conductor-41 exact cosine polynomial, .06817116525962<lambda_*<.06817116529861. Uniform canonical band sup limit exp(-(5/4)b lambda_*). Ten optimizing residues. No pinned transfer.",
+      "evidence": [
+        "evidence/research/neumann_critical_growing_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_critical_two_copy.py",
+        "computations/verification/verify_neumann_critical_two_copy_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalTwoCopyProfileFiniteCore.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1733",
+      "title": "Actual critical Heisenberg effective law for growing balanced degree",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "For r=o(N^1/16), bounded N beta² and m~N, every compatible h, raw balanced degree-r conditional channel has uniform HS-operator effective noncommutative exponential comparison. Normalized trace-norm bulk controlled absolutely; no higher-degree Haar gap, absolute strong trace or relative genus expansion.",
+      "evidence": [
+        "evidence/research/neumann_critical_growing_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_critical_two_copy_independent.py",
+        "computations/verification/verify_neumann_growing_critical_degree.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalTwoCopyProfileFiniteCore.lean",
+        "formalization/Bgs/GrowingCriticalDegreeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1734",
+      "title": "Uniform critical normalized complex trace concentration on the actual compatible fibre",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "boundary": "Uniform h and m~N at bounded N beta², normalized complex trace is L²-close to coherent attenuation times explicit bare trace; at true bare resonance convergence in probability and all fixed L^q after scalar dephasing. Normalized only, not pinned or unnormalized moments.",
+      "evidence": [
+        "evidence/research/neumann_critical_growing_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_critical_rankone.py",
+        "computations/verification/verify_neumann_growing_critical_degree.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalTwoCopyProfileFiniteCore.lean",
+        "formalization/Bgs/GrowingCriticalDegreeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 1,
+        "verifiers": 2,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
