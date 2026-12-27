@@ -1,14 +1,14 @@
 {
   "schema": "bgs-legacy-lean-link-coverage-v1",
   "scope": "All registered Lean source links for current historical audit IDs, checked against actual local import closure of exact-head default Bgs build. Compilation of a linked module does not establish equivalence to or proof of whole registry claim. Pending/open or finite guards are not promoted by compilation.",
-  "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
-  "workflow_run": 52057631628,
-  "job_id": 160963174557,
+  "tested_head": "05fc3a42c6793373d7b7d1d3089d85f5f402bb38",
+  "workflow_run": 52063997403,
+  "job_id": 160984397670,
   "build_status": "success",
-  "reviewed_claims": 935,
+  "reviewed_claims": 1040,
   "linked_claims": 509,
   "compiled_linked_claims": 505,
-  "compiled_links": 590,
+  "compiled_links": 591,
   "all_links": 596,
   "rows": [
     {
@@ -2491,7 +2491,8 @@
     {
       "id": "BGS-TRACE-505",
       "file": "formalization/Bgs/LegacyAuditDyadicGuard.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "667f4060c190bdf2fd35fc0ab62149694fe1a6630de79458e9412b9ed5135816"
     },
     {
       "id": "BGS-TRACE-506",

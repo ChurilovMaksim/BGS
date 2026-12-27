@@ -32,7 +32,7 @@ with the cocycle sign set by D_vD_u=e_N(ω(v,u)/2)D_(v+u). Indeed conjugating D_
 
 ## 2. Uniform actual one-kick correlation at all chord scales
 
-The literal pure-kick Weyl spreading proof (bgs-literal-kick-weyl-spreading.md, §§1,2,4) supplies the following uniform estimate, independently of any long product. For any u modulo N with centered representative u_c,
+The following self-contained literal pure-kick Weyl spreading proof supplies the uniform estimate (3), independently of any long product. Its fixed-time plane-packet input is documented in [FM-013](fixed_time_wavepacket_trace_bound.md), and the actual kicked-plane Gram comparison is also used in [TRACE-942](physical_native_macroscopic_kick_gram.md). For any u modulo N with centered representative u_c,
 
     |Σ_v |κ(v)|² e_N(ω(v,u))|
        ≤ C_τ (1+|u_c|)^−η + C_τ/N,       η>0 fixed.                       (3)

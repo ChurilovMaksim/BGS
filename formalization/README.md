@@ -790,7 +790,7 @@ Exact-head compilation is required.
 
 `Bgs/LegacyAuditPositivePart.lean`: positive-part square bound, explicit negative-lower-bound falsifier, and real quadratic completion/offset counterexample (TRACE-275). It does not certify the complex transfer families or full conditional assembly. Exact-head Lean compilation passed for this constituent, with the [verified source-bound receipt](../record/audits/legacy_lean_ci_receipts_20261227.json).
 
-`Bgs/LegacyAuditDyadicGuard.lean`: exact integer margins for the clean dyadic Hilbert-block Schur estimate (TRACE-505), including the far-block prefactor and weight exponents. The real-variable Dyson/Schur proof is separate in the [supplemental independent review](../record/audits/legacy_batch37_20261227/trace505-precursor.md). New module awaiting exact-head compilation; no whole-claim Lean proof is asserted.
+`Bgs/LegacyAuditDyadicGuard.lean`: exact integer margins for the clean dyadic Hilbert-block Schur estimate (TRACE-505), including the far-block prefactor and weight exponents. The real-variable Dyson/Schur proof is separate in the [supplemental independent review](../record/audits/legacy_batch37_20261227/trace505-precursor.md). Exact-head compilation passed on 05fc3a42, [workflow 52063997403](https://github.com/ChurilovMaksim/BGS/actions/runs/52063997403); no whole-claim Lean proof is asserted.
 
 `Bgs/LegacyDifferenceCover.lean`: a general finite difference-cover injection proving the cardinal inequality used in the additive menu of TRACE-639. Pending exact-head Lean compilation. This does **not** prove the missing physical phase-shifter and matching-relay inputs, so TRACE-639 remains verification-pending.
 

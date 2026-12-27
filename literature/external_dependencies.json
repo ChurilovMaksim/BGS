@@ -1,6 +1,6 @@
 {
   "schema": "bgs-external-dependencies-v1",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "dependencies": [
     {
       "id": "EXT-BAB-2013",
@@ -2305,6 +2305,23 @@
         "record/audits/metadata_cache_refresh_20261227_legacy20/report.md"
       ],
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_legacy20.json#EXT-BOWEN-1970"
+    },
+    {
+      "id": "EXT-ZEHNDER-2019-TORUS-FP",
+      "authors": [
+        "Eduard Zehnder"
+      ],
+      "title": "The beginnings of symplectic topology in Bochum in the early eighties",
+      "identifier": "arXiv:1906.08618v2 [math.SG]",
+      "pinned_version": "11 November 2019, v2",
+      "locator": "Printed pp.12–13, section 1982 – Our proof [10], cup-length and forced-oscillation count; stronger nondegenerate claim separately on pp.13–14.",
+      "checked_on": "2026-12-27",
+      "dependency_role": "Torus Hamiltonian fixed-point existence",
+      "mapping": "The Hamiltonian torus fixed-point theorem yields at least 2n+1 fixed points without nondegeneracy. On the standard two-torus, the commutator of a translation with the Hamiltonian kick composition is Hamiltonian because Ham is normal under symplectic conjugation, and product/inverse preserve Ham. Time reparametrization gives a smooth periodic Hamiltonian. TRACE950 uses only existence of real fixed points, not nondegeneracy, oscillatory summability, return phases or quantum spectral estimates. Original result: C. C. Conley and E. Zehnder, Invent. Math. 73 (1983), 33–49, DOI 10.1007/BF01393824; original full text not retrieved; coauthor proof account directly checked.",
+      "project_sources": [
+        "mathematics/fixed-map/physical_native_native_coherent_joining.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_legacy63.json#EXT-ZEHNDER-2019-TORUS-FP"
     }
   ]
 }
