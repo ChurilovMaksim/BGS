@@ -46855,6 +46855,324 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1790",
+      "title": "Stable harmonic Laguerre characters, relative polynomial-square Gram, and scale-sensitive compatible trace small-ball",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-harmonic-laguerre-gram-small-ball.md",
+      "dependencies": [
+        "BGS-TRACE-1750",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-laguerre-gram-neumann.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-laguerre-gram-small-ball-deck.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-laguerre-gram-arithmetic.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-gauss-radau-sharpness-gibbs.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-radau-wasserstein-dense.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_harmonic_laguerre.py",
+        "computations/verification/verify_neumann_native_harmonic_laguerre_independent.py",
+        "computations/verification/verify_neumann_laguerre_gauss_radau_sharpness.py"
+      ],
+      "boundary": "Actual weak triangular compatible deck matrix law, N=41^n, exact cumulative-gauge raw corridor, r=o(N^1/6), X/log N→∞ and r→∞ for limits. Stable disjoint Bell graph exact character multiplicities; χ_Hd/d!=(-1)^d L_d(|Tr V|²), degree-sensitive actual harmonic rate |E L_d|≤Cq_N^d/d!, q_N=N²e^-c_aX. Uniform relative ordinary Laguerre polynomial-square Gram to degree r/2 and separate weighted absolute error. P(Z≤x)≤C(x+1/r) all x; c x≤P≤C x for 48/r≤x≤1. X=log²N gives every raw degree exponent γ<1/6. Companion exact finite Gauss–Radau endpoint moment-only floor 1/(k+1), no native atom claim. No ratio at x~1/r, fixed physical pin, local spectral law or complete analytic Lean claim.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/HarmonicLaguerreFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1791",
+      "title": "Positive kernel polynomial brackets give quantitative compatible trace CDF and relative small-ball law",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-harmonic-relative-cdf-trace-law.md",
+      "dependencies": [
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1790"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-relative-cdf-neumann.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-relative-cdf-trace-law-deck.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-relative-cdf-trace-law-arithmetic.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-harmonic-relative-cdf-wasserstein-deck.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-radau-wasserstein-dense.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_harmonic_relative_cdf.py",
+        "computations/verification/verify_neumann_native_harmonic_relative_cdf_independent.py"
+      ],
+      "boundary": "Actual weak triangular compatible trace squared modulus; r→∞, X/log N→∞, gauge corridor. Relative expectation every nonnegative polynomial degree≤r by Laguerre Hardy and half-line square factorization. Positive Fejer-cube convolution plus shifted square correction, global polynomial tail dominates outside interval. CDF error ≤C(e^-t sqrt(t/r)+1/r) up to b~r and exponential error after, global Kolmogorov O(r^-1/2), relative small-ball for rt→∞ with t≤1; relative upper tail through log r−ω with ω→∞. Companion W1 squared-radius and radius rates O(r^-1/2), radial only. X=log²N gives γ<1/6. No ratio at t~1/r, trace argument law, fixed physical pin or local spectral BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/HarmonicRelativeCDFFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1792",
+      "title": "Sharp algebraic-time Weyl-algebra normalizers and literal all-clock algebraic escape with primitive dephased Weyl intensity",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-all-clock-weyl-algebraic-escape.md",
+      "dependencies": [
+        "BGS-TRACE-826",
+        "BGS-TRACE-1164",
+        "BGS-TRACE-1516"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-all-clock-weyl-escape-neumann.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-laguerre-weyl-dense.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_all_clock_weyl_escape.py",
+        "computations/verification/verify_neumann_laguerre_weyl_dense_independent.py"
+      ],
+      "boundary": "Any odd N with algebraic Hermitian Weyl generator A and algebraic Weyl-covariant M, nonzero algebraic s: C-invariant additive-subgroup algebra normalized at one step iff modular support(A)⊂L∪L^perp; individual label normalization iff support in L^perp, exact deck divisibility for fixed nonalias support. Literal N=41^n, every nonzero signed integer clock m (including repeated cycles) and nonzero label w: isolated invariant-Q mod41 carrier u=(9,0) gives two unit-paired derivative supports, derivative at s=0 ≥b_m/(200N), exact projective nonalgebraicity of Weyl image and individual off-L leakage for every proper C-invariant L. General unit-pair derivative criterion gives actual traceless Weyl unistochastic primitive power (2N−2)ord(C^m), native O(N²) positivity exponent for dephased Markov powers; no invariant proper nonempty Weyl-coordinate subspace or arbitrary proper nontrivial Weyl subgroup. TRACE659's stronger quantitative one-step singular gap and TRACE1281's alternative R=0 spectral gap expressly credited. No finite uniform weight/mixing rate, no coherent power identity, no signed compact form factor, local law or literal BGS resolution.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllClockWeylEscapeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1793",
+      "title": "Simultaneous native p-half and all cyclotomic projective relative phase laws by distinct secular splitting fields",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-joint-all-p-galois-phase-independence.md",
+      "dependencies": [
+        "BGS-TRACE-826",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1743",
+        "BGS-TRACE-1745"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-p-galois-neumann.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-all-p-q-field-distinction-arithmetic.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_joint_alternatives.py",
+        "computations/verification/verify_neumann_native_joint_alternatives_independent.py"
+      ],
+      "boundary": "N=41^n, actual literal p-half/Galois alternatives J=2φ(N), exact combined frequency torus. Compositum field lemma with S_N/A_N and degree≤2 intersection; equal-field comparison of genuine adjacent wall discriminants and rank correspondence, cyclotomic residue injection and first nonzero extremal-minor momentum sign correction give pairwise distinct S_N factors. Every distinguished factor independent of all others jointly, exact product projective Haar Cesàro at fixed N. No q-half mutual independence or uniform late onset, no fixed Heisenberg/pinned law.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeJointPFieldFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1794",
+      "title": "Actual q-half Jacobi residue tower gives alternate-only secular branch and full original-relative joint phase independence",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-joint-all-qhalf-field-distinction.md",
+      "dependencies": [
+        "BGS-TRACE-826",
+        "BGS-TRACE-1005",
+        "BGS-TRACE-1743",
+        "BGS-TRACE-1745",
+        "BGS-TRACE-1793"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-all-p-q-field-distinction-arithmetic.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-all-qhalf-field-distinction-deck.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_joint_alternatives.py",
+        "computations/verification/verify_neumann_native_joint_alternatives_independent.py"
+      ],
+      "boundary": "Actual position half-character and combined Galois/momentum signs at every N=41^n. True open Jacobi, simple F41 base residues, derivative −2η mod η², Tate gluing with all native normalized gaps below e, selected degree4/5 pair has no rationally parallel native difference and no third rational-collinear alternative; real toric scale simple alternative-only local pair branch, verified extremal 5-adic minors. Original S_N field distinct from every q-half splitting field (degree≤N!), implying original projective torus independent of complete all 4φ(N)−1 alternatives' joint late closure. Does not assert all q-half factors are mutually independent, full q-half S_N, uniform finite-clock onset, or actual pin law.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeQHalfResidueFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1795",
+      "title": "Ordered late native alternative extremes, canonical ensemble concentration and nonlinear original-intensity estimator obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-joint-late-alternative-extremes.md",
+      "dependencies": [
+        "BGS-TRACE-1793",
+        "BGS-TRACE-1794",
+        "BGS-TRACE-1740"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-joint-late-extremes-estimator-arithmetic.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_joint_late_extremes.py"
+      ],
+      "boundary": "First fixed-N common integer Cesàro clock, then N→∞, literal s=Nτ. J=2φ(N) actual p-half/Galois projective factors iid intensity X=|Σ independent circular phases|²/N under joint late law. Uniform tilted two-dimensional Fourier local CLT gives moderate tails at log J+fixed t, Gumbel/Poisson extremes and ensemble mean CLT; positive canonical-offset energy concentrates by moments ≤r! and independent factors (not independent clocks). Full original-vs-all-alternative late closure gives exact L² optimal nonlinear estimator risk 1−1/N and best fixed-ε success limit 1−e^-2ε; continuous estimators actual Cesàro, arbitrary measurable estimators Haar-product law only. No uniform late onset, late canonical variance claim, Heisenberg or M=0.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeJointLateMomentFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1796",
+      "title": "Sharp entropy-scale conditional scalar Haar moment pin envelope and all-orders positive-moment sensitivity barrier",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-conditioned-moment-entropy-pin-envelope.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1760"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-conditioned-moment-entropy-neumann.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-conditioned-moment-entropy-pin-envelope-deck.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/schensted-linear-haar-moment-source-attribution.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-schensted-primary-leaf-exterior.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_conditioned_moment_entropy.py"
+      ],
+      "boundary": "Actual genuine affine compatible grid Δ_m=λ^m+λ^-m−2, unnormalized trace-square intensity, m/N→c. Haar rank a_{N,r}≤r!, relative a/r!→1 uniformly r≤CN by primary Schensted LDS count. Conditional scalar Haar upper at r≈Hm with log error o(N) gives pin upper HcN; under uniform canonical band gives at most 4H, not target 8/3. Sharp exact envelope inf_r(Δ a_r)^(1/r)/N→Hc and sup_r (bN)^r/a_r=e^(bN+o(N)); abstract tables/contamination show the entire approximate relative hierarchy cannot detect below entropy threshold. No actual fixed physical Haar estimates, no native realization counterexample; distinguish scalar hierarchy from complete superoperator topology.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-SCHENSTED-1961-LDS"
+      ],
+      "formalization": [
+        "formalization/Bgs/ConditionedMomentEntropyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1797",
+      "title": "Exact complete-channel trace-norm no-pin-gain for uniform and positively marked native compatible averages",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-complete-channel-absolute-pin-information-barrier.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1760",
+        "BGS-TRACE-1796"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-complete-channel-absolute-pin-neumann.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-complete-channel-absolute-pin-deck.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-weighted-complete-pin-method-deck.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_complete_channel_absolute_pin.py",
+        "computations/verification/verify_neumann_weighted_complete_pin.py"
+      ],
+      "boundary": "Actual complete balanced channels all degrees r and any clock/coupling, true invariant rank a_{N,r}; ordinary trace norm ≥HS²≥N^{2r}/Δ−a. Any correct absolute norm-to-scalar plus uniform atom positivity bound no better than N². Relative error exp(o(N)) at m/N→c forces limsup r logN/N≤Hc by normalized intensity moment monotonicity; isometric lower-degree reduction for absolute errors only. Positive marked companion any p*>0 forces resulting numerical pin bound ≥N a^(1/(2r)), impossible O(N) at any growing r; minimizes Σp²/p* exactly 2/(√Δ+1). Actual same-deck cyclic innovation enumeration for sparse exceptional calendars ℓ=o(m) gives subexponential cluster size, fixed-physical β derivative sufficient test admits only reference. Does not exclude scalar signed cancellation, signed arbitrary marks, genuine matrix locking by interference, or fixed-degree marked improvement.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/ConditionedCompletePinFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1798",
+      "title": "Fixed physical hidden arithmetic-cover spectral obstructions with trivial commuting affine centralizer",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/fixed-physical-arithmetic-cover-obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-120",
+        "BGS-TRACE-1481"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-fixed-physical-cover-dense.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-fixed-physical-arithmetic-cover-deck.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_fixed_physical_arithmetic_cover.py",
+        "computations/verification/verify_neumann_fixed_physical_cover_dense_independent.py"
+      ],
+      "boundary": "Changed genuinely nonlinear fixed real trigonometric-polynomial Hamiltonians on same two-dimensional checkerboard cat S at tau=10^-80. For p-imprimitive symbol g(p x), exact coprime CRT reduction U_{pL}=M_{p,r}⊗V_L up to scalar; with p=41 and gcd(41,L)=1 all complete eigenphase multiplicities≥8. On p²|N an inversion-even imprimitive symbol has exact abelian Weyl deck char blocks of rank N/p²; odd bare order pairs opposite orbit spectra, hence mass ≥1−1/41² duplicated on whole 41^n dimension tower (n=1 stronger bare factor). Same fixed bounded continuous singleton test defect >0.24 vs Sine2, collision atom/positive Abel lower ≥7/2 CRT or ≥(1−41^-2)/2 tower, not compact canonical weight. Explicit asymmetric fixed single kick on CRT dims and fixed three-gate primitive-joint-support conjugate on primary tower: rigorous Anosov at literal τ, trivial commuting affine centralizer including determinant−1, fixed-point derivative trace>6 excludes C¹ affine conjugacy. Exact hidden quantum symmetry remains; not symmetry-resolved spectral claim, not unchanged native primitive kick, not Heisenberg/pinned BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/FixedPhysicalArithmeticCoverFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1799",
+      "title": "Actual fixed physical second-clock coherent Walsh parity projection and dimension-tower oscillation",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-second-clock-protected-parity-oscillation.md",
+      "dependencies": [
+        "BGS-TRACE-487",
+        "BGS-TRACE-610",
+        "BGS-TRACE-1784"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution.",
+      "evidence": [
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/README.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-second-clock-protected-parity-gibbs.md",
+        "evidence/research/neumann_native_radial_arithmetic_followup_20261227/audit-native-second-clock-protected-parity-exterior.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_second_clock_protected_parity.py"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual four compatible odd-comb fibre representatives with exact common prescribed gauge. All 32 two-step lifted sectors color (j mod2,i mod2), protected S00 squared energy differs from .5(1−cos(4tau N)) by <10^-69+O(N^-1), S10 squared energy <10^-138+O(N^-1), actual sparse-tower S00 oscillation width >9e-6 via Chebyshev omega width with no digit normality. True coherent Walsh projection of complex traces; independent fibre rephase forbidden. Two other colors unprotected, no conclusion on individual raw Tr U² energy, Heisenberg, pin BGS, unweighted local law or canonical signed cancellation.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/SecondClockProtectedParityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

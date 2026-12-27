@@ -498,3 +498,7 @@ truth of every mathematical dependency.
 ## Elementary abelian deck sign circuit inverse: prior context
 
 Domokos (2017), [arXiv:1602.06597v1](https://arxiv.org/abs/1602.06597v1), doi:10.1090/proc/13534, Thms 2.1, 3.10; Domokos (2023), [arXiv:2202.07002v3](https://arxiv.org/abs/2202.07002v3), doi:10.1112/blms.12722, Thm 1.3, Cor 9.2; Bandeira et al. (2023), [arXiv:1712.10163v4](https://arxiv.org/abs/1712.10163v4), doi:10.1016/j.acha.2023.06.001, Thm 4.1 and §4.3.3; Cahill, Iverson and Mixon (2024), [arXiv:2305.17241v3](https://arxiv.org/abs/2305.17241v3), doi:10.1016/j.acha.2024.101669, Thm 21. These prior results contextualize separating monomials, generic bispectrum/list recovery and the stabilizer obstruction, not load-bearing new imported proof identities. See [exact source qualification](elementary_abelian_deck_sources_20261227.md).
+
+## Finite longest decreasing subsequence counting for linear-degree Haar moments
+
+C. Schensted (1961), *Longest Increasing and Decreasing Subsequences*, Canadian Journal of Mathematics 13, 179–191, doi:10.4153/CJM-1961-015-3; [primary publisher PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0008414X00013146). Part I Lemma 3 (p.182) and Theorems 2–3 (pp.188–189) directly supply the finite distinct-permutation/tableau shape and LDS count for the reviewed TRACE1796 linear-degree Haar factorial comparison. No asymptotic longest-subsequence result is imported; see [scoped primary-source review](schensted-linear-haar-moment-source-attribution.md).

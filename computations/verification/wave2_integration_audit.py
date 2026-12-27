@@ -128,7 +128,8 @@ def check_external_epoch(root, epoch):
              'EXT-KUIJLAARS-MINA-DIAZ-2019',
              'EXT-COTLAR-COMEZ-2006',
              'EXT-SIEMASZKO-WOJTKOWSKI-2011',
-             'EXT-NISSIM-2026-WEINGARTEN'}
+             'EXT-NISSIM-2026-WEINGARTEN',
+             'EXT-SCHENSTED-1961-LDS'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')

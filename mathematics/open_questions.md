@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open actual pin:** stronger compatible conditional weak-strength radial trace results, arithmetic phase distinctions, finite clock and exact channel information barriers do not evaluate native fixed-strength microscopic law or canonical energy. No transfer from conditional to pinned scalar.
+
+
 **Still open actual pin:** stronger compatible conditional weak-strength results, fixed first-clock spectral differences, signed relative-gap criteria and generic fixed continuous observation rate obstructions do not evaluate native fixed-strength microscopic law or canonical energy. No transfer from conditional to pinned scalar.
 
 

@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1790](fixed-map/native-harmonic-laguerre-gram-small-ball.md) Stable harmonic Laguerre characters, relative polynomial-square Gram, and scale-sensitive compatible trace small-ball; [TRACE-1791](fixed-map/native-harmonic-relative-cdf-trace-law.md) Positive kernel polynomial brackets give quantitative compatible trace CDF and relative small-ball law; [TRACE-1792](fixed-map/native-all-clock-weyl-algebraic-escape.md) Sharp algebraic-time Weyl-algebra normalizers and literal all-clock algebraic escape with primitive dephased Weyl intensity; [TRACE-1793](fixed-map/native-joint-all-p-galois-phase-independence.md) Simultaneous native p-half and all cyclotomic projective relative phase laws by distinct secular splitting fields; [TRACE-1794](fixed-map/native-joint-all-qhalf-field-distinction.md) Actual q-half Jacobi residue tower gives alternate-only secular branch and full original-relative joint phase independence; [TRACE-1795](fixed-map/native-joint-late-alternative-extremes.md) Ordered late native alternative extremes, canonical ensemble concentration and nonlinear original-intensity estimator obstruction; [TRACE-1796](fixed-map/native-conditioned-moment-entropy-pin-envelope.md) Sharp entropy-scale conditional scalar Haar moment pin envelope and all-orders positive-moment sensitivity barrier; [TRACE-1797](fixed-map/native-complete-channel-absolute-pin-information-barrier.md) Exact complete-channel trace-norm no-pin-gain for uniform and positively marked native compatible averages; [TRACE-1798](fixed-map/fixed-physical-arithmetic-cover-obstruction.md) Fixed physical hidden arithmetic-cover spectral obstructions with trivial commuting affine centralizer; [TRACE-1799](fixed-map/native-second-clock-protected-parity-oscillation.md) Actual fixed physical second-clock coherent Walsh parity projection and dimension-tower oscillation. All within stated scopes.
+
+
 [TRACE-1782](fixed-map/heisenberg-commutator-adaptive-corridor.md) Collective-commutator real block splitting enlarges actual compatible Heisenberg degree and genus corridor; [TRACE-1783](fixed-map/heisenberg-harmonic-kinetic-degree-corridor.md) Exact harmonic Bell reduction and degree-proportional native kinetic gap give stronger compatible moment/genus corridor; [TRACE-1784](fixed-map/native-first-clock-half-character-microscopic-separation.md) Actual fixed first-clock arithmetic energy separation and projective unfolded Wasserstein gap among half-character pins; [TRACE-1785](fixed-map/native-signed-gap-poisson-localization.md) Exact signed relative determinant-phase boundary primitive and localized weighted scalar parity target for actual half pins; [TRACE-1786](fixed-map/fixed-laplace-generic-rate-obstruction.md) Baire-generic fixed Laplace rate obstruction, weak diffuse reference and regularity-sensitive smooth extension; [TRACE-1787](fixed-map/heisenberg-harmonic-commutator-gauge-corridor.md) Cumulative arithmetic pair-discrepancy collective gauge improves actual harmonic Heisenberg corridor; [TRACE-1788](fixed-map/heisenberg-harmonic-relative-trace-moderate-deviations.md) Harmonic partial Bell multiplicity trace-norm refinement, relative factorial trace moments and moderate deviations; [TRACE-1789](fixed-map/native-harmonic-shallow-entry-genus-corridor.md) Bell insertion degree filtration gives dimension-sharp relative native shallow permutation entries and genus recovery. All within stated scopes.
 
 
@@ -1098,7 +1101,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1707 registered claims: 1634 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1717 registered claims: 1644 proved, 6 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1265,7 +1268,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1597 claims)
+### TRACE family (1607 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2866,5 +2869,15 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1787` | **PROVED** | Cumulative arithmetic pair-discrepancy collective gauge improves actual harmonic Heisenberg corridor |
 | `BGS-TRACE-1788` | **PROVED** | Harmonic partial Bell multiplicity trace-norm refinement, relative factorial trace moments and moderate deviations |
 | `BGS-TRACE-1789` | **PROVED** | Bell insertion degree filtration gives dimension-sharp relative native shallow permutation entries and genus recovery |
+| `BGS-TRACE-1790` | **PROVED** | Stable harmonic Laguerre characters, relative polynomial-square Gram, and scale-sensitive compatible trace small-ball |
+| `BGS-TRACE-1791` | **PROVED** | Positive kernel polynomial brackets give quantitative compatible trace CDF and relative small-ball law |
+| `BGS-TRACE-1792` | **PROVED** | Sharp algebraic-time Weyl-algebra normalizers and literal all-clock algebraic escape with primitive dephased Weyl intensity |
+| `BGS-TRACE-1793` | **PROVED** | Simultaneous native p-half and all cyclotomic projective relative phase laws by distinct secular splitting fields |
+| `BGS-TRACE-1794` | **PROVED** | Actual q-half Jacobi residue tower gives alternate-only secular branch and full original-relative joint phase independence |
+| `BGS-TRACE-1795` | **PROVED** | Ordered late native alternative extremes, canonical ensemble concentration and nonlinear original-intensity estimator obstruction |
+| `BGS-TRACE-1796` | **PROVED** | Sharp entropy-scale conditional scalar Haar moment pin envelope and all-orders positive-moment sensitivity barrier |
+| `BGS-TRACE-1797` | **PROVED** | Exact complete-channel trace-norm no-pin-gain for uniform and positively marked native compatible averages |
+| `BGS-TRACE-1798` | **PROVED** | Fixed physical hidden arithmetic-cover spectral obstructions with trivial commuting affine centralizer |
+| `BGS-TRACE-1799` | **PROVED** | Actual fixed physical second-clock coherent Walsh parity projection and dimension-tower oscillation |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

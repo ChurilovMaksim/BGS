@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[ConditionedCompletePinFinite](Bgs/ConditionedCompletePinFinite.lean), [ConditionedMomentEntropyFinite](Bgs/ConditionedMomentEntropyFinite.lean), [FixedPhysicalArithmeticCoverFinite](Bgs/FixedPhysicalArithmeticCoverFinite.lean), [HarmonicLaguerreFinite](Bgs/HarmonicLaguerreFinite.lean), [HarmonicRelativeCDFFinite](Bgs/HarmonicRelativeCDFFinite.lean), [NativeAllClockWeylEscapeFinite](Bgs/NativeAllClockWeylEscapeFinite.lean), [NativeJointLateMomentFinite](Bgs/NativeJointLateMomentFinite.lean), [NativeJointPFieldFinite](Bgs/NativeJointPFieldFinite.lean), [NativeQHalfResidueFinite](Bgs/NativeQHalfResidueFinite.lean), [SecondClockProtectedParityFinite](Bgs/SecondClockProtectedParityFinite.lean) are finite arithmetic and exact identity gates only, not full formalizations of analytic results.
+
+
 [FirstClockHalfCharacterFinite](Bgs/FirstClockHalfCharacterFinite.lean), [FixedLaplaceCoherentMarksFinite](Bgs/FixedLaplaceCoherentMarksFinite.lean), [GaugeTraceOneSixthFinite](Bgs/GaugeTraceOneSixthFinite.lean), [HarmonicGaugeFinite](Bgs/HarmonicGaugeFinite.lean), [HarmonicShallowEntryFinite](Bgs/HarmonicShallowEntryFinite.lean), [HeisenbergCollectiveCommutatorFinite](Bgs/HeisenbergCollectiveCommutatorFinite.lean), [HeisenbergHarmonicKineticFinite](Bgs/HeisenbergHarmonicKineticFinite.lean), [HeisenbergRelativeTraceFinite](Bgs/HeisenbergRelativeTraceFinite.lean), [SignedGapPoissonFinite](Bgs/SignedGapPoissonFinite.lean) are finite arithmetic and exact identity gates only, not full formalizations of analytic results.
 
 
