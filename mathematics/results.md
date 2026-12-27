@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December twentysecond wave: general paired common-flow Egorov, native subpoly alphabet, bare weak Cayley stability, optimal linear iid phase transport, all-polynomial mixed signed and raw congruence monitor deletion. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December twentyfirst wave: actual all-polynomial iterative quantum echo and squeezed paired residual gap, cyclotomic retained signed seam, exact bare 41-adic cluster process and varying-coupling all-factorial window. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1206,7 +1209,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1907 registered claims: 1836 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1912 registered claims: 1841 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1373,7 +1376,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1797 claims)
+### TRACE family (1802 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3174,5 +3177,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1990` | **PROVED** | Actual full balanced and unbalanced affine subgroup gap at every fixed polynomial spacing |
 | `BGS-TRACE-1991` | **PROVED** | General fixed-order cyclotomic structural displacement total seam and exact retained nonvanishing |
 | `BGS-TRACE-1992` | **PROVED** | Actual bare vanishing-coupling all-fixed factorial window and explicit 41-adic cluster process |
+| `BGS-TRACE-1993` | **PROVED** | General paired common-flow Egorov improved relative-scale error and native subpolynomial phase alphabet |
+| `BGS-TRACE-1994` | **PROVED** | Actual summed Cayley cut bare weak cluster stability at enlarged vanishing-coupling corridor |
+| `BGS-TRACE-1995` | **PROVED** | Actual independent generator-phase optimal linear factorial and canonical conditional transport rate |
+| `BGS-TRACE-1996` | **PROVED** | Actual full polynomial arithmetic subgroup signed mixed affine gap for independent sign classes |
+| `BGS-TRACE-1997` | **PROVED** | Actual arithmetic signed incidence staggered raw congruence calendar deletion |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -76,6 +76,7 @@ HILBERT_STANDALONE_CHECKS = frozenset({
     'replay_clean_high_power',
     'replay_counting_staircase',
     'replay_primitive_log_clark',
+    'verify_native_independent_generator_phase_optimal_linear_factorial_rate',
     'verify_native_general_cyclotomic_displacement_total_seam_and_exact_nonvanishing',
     'verify_native_antiperiodic_displacement_total_seam_and_exact_nonvanishing',
     'verify_native_independent_generator_phase_all_order_log_transport',
