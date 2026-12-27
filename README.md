@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1781 registered claims; latest TRACE: BGS-TRACE-1863.**
-Proved at stated scope: 1711; verification pending: 3; conditional: 24; open: 42; refuted: 1.
+**1795 registered claims; latest TRACE: BGS-TRACE-1880.**
+Proved at stated scope: 1724; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1880](mathematics/fixed-map/information_rigidity.md) | Random-origin information rigidity and sharp finite-spectrum coding horizon | proved |
+| [BGS-TRACE-1879](mathematics/fixed-map/actual_w6_factorial_lattice.md) | Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover | proved |
+| [BGS-TRACE-1878](mathematics/fixed-map/native_product_continuous_centralizer_and_mixed_graph_exclusion.md) | Native continuous product factors, nonlinear graph exclusion and entropy smoothing | proved |
+| [BGS-TRACE-1877](mathematics/fixed-map/rank_one_pin.md) | Rank-one phase de-annealing, exact exterior floor count and pin transfer | proved |
+| [BGS-TRACE-1876](mathematics/fixed-map/folded_support_rank_entropy.md) | Folded hyperbolic support–rank entropy and actual geometric incidence | proved |
+| [BGS-TRACE-1872](mathematics/fixed-map/native_whole_geometric_primitive_pair_cluster_excision.md) | Whole geometric primitive pair excision via alignment quotient entropy | proved |
+| [BGS-TRACE-1871](mathematics/fixed-map/native_clean_twenty_three_exact_symbol_dyadic_contraction.md) | Actual native p23 clean Weyl contraction via exact symbol moments | proved |
+| [BGS-TRACE-1870](mathematics/fixed-map/native_topological_entropy_clustered_winding_cancellation.md) | Sharp topological entropy of centered carry intervals and signed physical cancellation | proved |
+| [BGS-TRACE-1869](mathematics/fixed-map/native_regularized_clark_mean_transfer.md) | Dimension-free regularized Clark mean and exact physical Krylov transfer | proved |
+| [BGS-TRACE-1868](mathematics/fixed-map/literal-primitive-log-and-clark-transfer.md) | Literal primitive-ground one-copy Planck logarithm and matched L²/L⁴ sectors | proved |
+| [BGS-TRACE-1867](mathematics/fixed-map/literal-counting-staircase-transport.md) | Counting-staircase equivalence for native bare-hierarchy growing matching and Planck log | proved |
+| [BGS-TRACE-1866](mathematics/fixed-map/native_bandlimited_winding_highpass.md) | Bandlimited winding highpass across a positive density clock | verification-pending |
+| [BGS-TRACE-1865](mathematics/fixed-map/winding_variance_critical_harmonic_interpolation.md) | Exact centered spectral winding variance and sharp critical harmonic interpolation | proved |
+| [BGS-TRACE-1864](mathematics/fixed-map/matched_wasserstein_critical_prefix_transport.md) | Sharp critical harmonic matched transport and finite native n=33 cap | proved |
 | [BGS-TRACE-1863](mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md) | Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks | proved |
 | [BGS-TRACE-1862](mathematics/fixed-map/native_critical_sparse_carry_signed_entropy.md) | Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor | proved |
-| [BGS-TRACE-1861](mathematics/fixed-map/native_mixed_conductor_polynomial_preimages.md) | Mixed-conductor arithmetic removal through sparse polynomial pullback at arbitrary prime support | proved |
-| [BGS-TRACE-1860](mathematics/fixed-map/native_sparse_lag_arithmetic_conditioning.md) | Actual short sparse-lag arithmetic conditioning and growing-width primary carry removal | proved |
-| [BGS-TRACE-1859](mathematics/fixed-map/hard-monitor-all-horizon-moment-resolution.md) | All-horizon native moment bracket and the exact mesoscopic dimension-clock coefficient | proved |
-| [BGS-TRACE-1858](mathematics/fixed-map/hard-monitor-toeplitz-body-sharp-minimax.md) | The full normalized block Toeplitz moment body and sharp horizon-dependent native minimax order | proved |
-| [BGS-TRACE-1857](mathematics/fixed-map/hard-monitor-harmonic-mixed-words.md) | Harmonic collapse of all short adjoint words on one buffered native subspace | proved |
-| [BGS-TRACE-1856](mathematics/fixed-map/hard-monitor-exact-logarithmic-power-dilations.md) | Exact joint power compressions to the logarithmic radial margin and true native defect registers | proved |
-| [BGS-TRACE-1855](mathematics/fixed-map/hard-monitor-simultaneous-power-compressions.md) | One spatial code for a native logarithmic window of positive powers | proved |
-| [BGS-TRACE-1854](mathematics/fixed-map/native_superlinear_winding_mesoscopic_all_phase_sieve.md) | Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation | proved |
-| [BGS-TRACE-1853](mathematics/fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md) | Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity | proved |
-| [BGS-TRACE-1852](mathematics/fixed-map/native_all_phase_commuting_product_quasimodes.md) | All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity | proved |
-| [BGS-TRACE-1851](mathematics/fixed-map/native_moving_monomial_collision_quasimodes.md) | Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace | proved |
-| [BGS-TRACE-1850](mathematics/fixed-map/native_overlapping_pair_twirl_coherence_witness.md) | Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges | proved |
-| [BGS-TRACE-1849](mathematics/fixed-map/monomial_obstruction_native_polarization_gap.md) | Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap | proved |
-| [BGS-TRACE-1848](mathematics/fixed-map/literal-finite-prefix-and-sharp-comparator-defect.md) | Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

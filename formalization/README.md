@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+28 December relay: source recovery and new scoped folded-rank, Clark pin, native product factors, W6 lattice and information-rigidity results. Full signed native BGS remains open; see the registry and evidence for exact pending/verified boundaries.
+
+
 [ClusteredCarryFinite](Bgs/ClusteredCarryFinite.lean), [ClusteredCarryFullPrefixFinite](Bgs/ClusteredCarryFullPrefixFinite.lean), [NativeArithmeticConditioningFinite](Bgs/NativeArithmeticConditioningFinite.lean), [NativeDenseSphereFinite](Bgs/NativeDenseSphereFinite.lean), [NativeMixedCarryFinite](Bgs/NativeMixedCarryFinite.lean) check finite constituents of TRACE1860–1863, not full native analytic or BGS proof.
 
 

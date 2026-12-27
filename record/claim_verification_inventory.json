@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "76d3f5dc6d7ec6a6592bcc0fa5957ccf023b59c7",
+  "source_blob_sha": "6db1fc50ec831456a41dec9d7e2ef7471c2a31f4",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -69237,6 +69237,560 @@
         "partial_lean_finite_steps_only"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1864",
+      "title": "Sharp critical harmonic matched transport and finite native n=33 cap",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS",
+      "boundary": "General unfolded N-angle arrays and circular reference count ≤ |I|+B, same mass-preserving matching: D_P²/N ≤ (558J+198B)W, mixed RMS/L1 bound, growing cutoff criterion under reference discrepancy and squared-bin constraints. Native tower gives bare B=8n+1; true single common-seam n=33 matching yields P_U/N<9500, finite cap only. Sharp logarithmic loss for cluster foil, bounded-mean bare comb transport not a Sine route. No actual growing-displacement tail established or BGS. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/independent-analytic-review.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/check_critical_prefix_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalPrefixTransportFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1865",
+      "title": "Exact centered spectral winding variance and sharp critical harmonic interpolation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS",
+      "boundary": "Arbitrary finite unitary including multiplicity: S2=2π²(V+1/12), exact centered staircase displacement law, P/N≤C min(V,√V(1+log(2+√V))); corresponding Abel root bound above clock floor. Weak harmonic prefix follows if S2=o((log N/loglog N)^2). Sharp small/large variance orders and nonnative nonconverse. Actual S2 premise unproved; no native microscopic law. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/coherence/winding_variance_finite_and_lean_receipt.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/independent-analytic-review.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/check_winding_variance_interpolation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/WindingVarianceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1866",
+      "title": "Bandlimited winding highpass across a positive density clock",
+      "state": "verification-pending",
+      "ledger_status": "VERIFICATION-PENDING: recovered/provisional or external mapping not yet fully reviewed",
+      "boundary": "For uniformly bounded positive f of mass N, prefix/Abel normalized square-root discrepancy relative density energies bounded by C(1+√Ψ(T_f)). Exact low-mode projection if 2∑_{m≤K}|p_m|≤(1−c)N gives tail-only T_K=∑_{m>K}|p_m|²/m². Native TRACE113 supplies logarithmic low-mode cap, not high-tail bound. Conditional sufficient weak-prefix criterion, no native limit. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/root/bandlimited_winding_receipt.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/final-append/root/highpass_winding_literature_context.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/final-append/spectral/audit_bandlimited_winding_highpass.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/final-append/independent-analytic-review.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/check_bandlimited_winding_highpass.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/BandlimitedWindingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1867",
+      "title": "Counting-staircase equivalence for native bare-hierarchy growing matching and Planck log",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS",
+      "boundary": "Exact signed staircase/quantile graph law arbitrary spectra; on bare 41^n hierarchy true CLT variance 28/5 and subGaussian tails, equivalence of growing matching-tail and centered staircase-tail criteria. Uniform fixed-p single-Planck-radius imaginary-log boundary reverse comparison; p>2 γ<p−1 Lp premise suffices for weak prefix. Native n=30 (13.057,13.624), n=31 (9.075,18.421), n=32 [0,207.112) finite P_U/N caps. Nonnative strong native-prefix determinant/eigenbasis occupancy comparator; no bound on actual growing tail. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/counting-staircase-replay.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/independent-analytic-review.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_counting_staircase.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CountingStaircaseGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1868",
+      "title": "Literal primitive-ground one-copy Planck logarithm and matched L²/L⁴ sectors",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS",
+      "boundary": "Literal fixed tau, N=41^n, actual W6 phases: O(1) L²/L⁴ deletion of proper repeats and transverse singletons; m sum primitive |α|²=1+O(e^(−cm)); selected exact matched moments logN+O(1) and 2log²N+O(logN), not whole moments. Weak-prefix suffices with primitive squared norm o((logN/loglogN)^2), growing tail with fourth o((logN/loglogN)^3). Actual sparse-lag distinct-geometry deletion O(1); nonnative rephase preserves full matched library and actual short traces but has much larger log norms. Rank-one/deep Krylov additive constant log norm transfer. No generic unmatched signed bounds, full W6 asymptotic or BGS. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/independent-analytic-review.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/audit_recovered_w6_and_clark.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_primitive_log_clark.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PrimitiveLogMatchedGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1869",
+      "title": "Dimension-free regularized Clark mean and exact physical Krylov transfer",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS",
+      "boundary": "Universal rank-one log ratio H^p bound, coefficient-square bound π²/2 (non-optimal), normalized harmonic/Abel square-root differences; genuine native logarithmic Krylov companion additive o(1). Uniform Clark mean deficit conditional criterion for regularized pinned weak/strong prefix, not boundary discriminant; matching native scalar window and exact uniform-seed Gram still permits nonnative large mean. No native mean upper, pin limit or BGS. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/independent-analytic-review.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/audit_recovered_w6_and_clark.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/fresh-supplements/1869/MANIFEST.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/check_regularized_clark_transfer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/RegularizedClarkTransferFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1870",
+      "title": "Sharp topological entropy of centered carry intervals and signed physical cancellation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Native L,tau,N=41^n. Exact full carry language count C λ^K incl all seam strata and matching one-window positive mass. Common total-jump cutoff .17N, exact rectangular no alias, global Parseval sqrt-cardinality, clean 1/120. Full alphabet active e<log120/(log120+H) through5N selected post-root l1, fixed macro alternative. Distinct primitive ground only rooted-mask fraction with e<1/2−10^-68/H. No full distributed complement or BGS. Recovered source provenance: explicitly reserved checkpoint ID.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/native_topological_cluster_entropy_finite_and_lean_receipt.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/audit_topological_entropy_clustered_winding.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_topological_cluster_entropy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTopologicalClusterFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1871",
+      "title": "Actual native p23 clean Weyl contraction via exact symbol moments",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Literal coupling and exact non-scalar no-alias clean aperture, removed norm ≤.01: Q23TQ23^-1≤1e−13, condition number (8R)^46, exact 32-term symbol and dyadic reverse factor 9. Native selected rooted clustered 94% active full through3.8N, strict pre-Heisenberg active fractions below .94439; binary97.5% through5N with distinct primitive ground cap. Full alphabet primitive cap separate, no generic dense complement or unprojected quantum contraction. p7/p20/p21 alternatives companions within same claim. Recovered source provenance: explicitly reserved checkpoint ID.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/pinned/clean-high-power-replay.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/pinned/clean-twenty-three-lean.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/audit/audit_clean_p23_exact_symbol_and_dyadic_reverse.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/native-clean-high-power-receipt.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/audit/native-clean-p21-replay.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/audit/native-clean-p21-lean.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/coherence/audit_clean_p21_type_separated_steps.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_clean_high_power.py",
+        "computations/verification/check_native_clean_high_power.py",
+        "computations/verification/check_native_clean_twenty_one.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CleanTwentyThreeFinite.lean",
+        "formalization/Bgs/NativeCleanHighPowerFinite.lean",
+        "formalization/Bgs/NativeCleanTwentyOneFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 3,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1872",
+      "title": "Whole geometric primitive pair excision via alignment quotient entropy",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Native whole ordered distinct least-period geometric pair with coefficient one if any eligible rooted alignment, arbitrary choice of a SINGLE eligible displacement-orbit label (not arbitrary pairwise marks). Exact relative-alignment conversion and extra repeated-hit multiplicity. One contiguous active arc near1/2 threshold; multi-arc loglog calendar near1/3 all clocks, near2/5 odd, (P−1)/(2P−1) least prime ≥P, strict margins. Counts and selected signed l1 through5N, true positive contrast. No generic distributed complement or BGS. Recovered source provenance: explicitly reserved checkpoint ID.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/coherence/whole_geometric_cluster_pairs_finite_and_lean_receipt.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/coherence/multi_arc_quotient_finite_and_lean_receipt.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/audit/audit_whole_geometric_primitive_pair_cluster_excision.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/audit/audit_relative_alignment_multi_arc_quotient_entropy.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/check_whole_geometric_cluster_pairs.py",
+        "computations/verification/check_multi_arc_quotient_entropy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/WholeGeometricPairsFinite.lean",
+        "formalization/Bgs/MultiArcQuotientFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1876",
+      "title": "Folded hyperbolic support–rank entropy and actual geometric incidence",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "General fixed d,r,s,M hyperbolic integral automorphism: log count of homogeneous folded support-constrained equations equals h(sum active edges minus integrated folded active-column rank) up to O((q+1)log(2m)). Actual scoped selected primitive-pair consequence and sharp arbitrary-assignment obstruction with predecessor bounds. Not an affine fibre uniform lower bound, unrestricted growing dimensions, or unmarked BGS.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/audit_folded_support_rank_entropy.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_self_audit_and_receipts.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_replay_stdout.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_lean_stdout.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_pressure_adversarial_stdout.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/check_folded_support_rank_entropy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FoldedSupportRankEntropyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1877",
+      "title": "Rank-one phase de-annealing, exact exterior floor count and pin transfer",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "General rank-one cyclic opening: uniform weak pin de-annealing from full ergodic stationary phase mixture, exact H2 covariance and floor/union-void formulas, quantitative bounded Laplace transfer, random-port extension and nonnative mean-only counterexample. Companion Haar-port density credited and conditional count-KL bridge; no native annealed estimate or individual scalar limit asserted.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/audit_rank_one_pin.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/independent_spectral_audit.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/replay.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/positive_replay.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/rank_one_pin_control.py",
+        "computations/verification/positive_canonical_control.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRankOnePhasePin.lean",
+        "formalization/Bgs/PositiveCanonicalPinKernel.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1878",
+      "title": "Native continuous product factors, nonlinear graph exclusion and entropy smoothing",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual native product area-preserving continuous intertwining factors of every fixed nonzero iterate are site injections and true integer time powers; mixed approximate graph power-scale exclusion with stated complexity, entropy smoothing and fixed-degree Fourier effects. Uses exact native maximal Fourier orbit and complex coefficient; no full tensor gap or pinned limit.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/audit_native_product_centralizer.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/independent_entropy_costed_toral_character_smoothing.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/audit_native_rational_subtorus_envelope.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/independent_native_rational_subtorus_envelope.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_product_centralizer.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeProductCentralizerFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1879",
+      "title": "Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Literal fixed-tau W6 all-distinct factorial trace product at every smoothing width a>0, even ultra-small; exact lattice/endpoint quasiperiodicity at stated growing frequency range and shrinking-window crossover constant. Keeps exact orbital phases, with controlled contractions; no full physical fixed-window count distribution.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/lean_4_33_1_receipt.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/numerical_receipt.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/holonomy/audit_actual_w6_factorial_lattice.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_actual_w6_factorial_lattice.py",
+        "computations/verification/verify_physical_lattice41.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6FactorialLattice.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1880",
+      "title": "Random-origin information rigidity and sharp finite-spectrum coding horizon",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For stationary uniform-origin circular spectra, coded relative entropy rigidity: exact quantitative finite-window void bounds, sharp deterministic binary coding horizon (existential lower-side arrays), count entropy criterion and local quadratic-log UI. Conditional weak Sine and canonical pair implications, not a native entropy bound; no full BGS result.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/independent_info_audit.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/replay.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/lean-replay.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/profile-replay.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_information_rigidity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/InformationRigidityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
     }
   ],
   "recovery_upgrade": {
@@ -69582,5 +70136,5 @@
     ],
     "warning": "Risk/SPoF labels on earlier entries are historical and not newly adjudicated; a Lean file link is not proof of the full claim. New rows are provisional. Structured evidence paths verify only that artifacts are registered, not that their conclusions are correct."
   },
-  "last_reconciled": "2026-12-27"
+  "last_reconciled": "2026-12-28"
 }

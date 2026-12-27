@@ -60,6 +60,29 @@ def replay_artifact_args(name: str, certificate_directory: Path) -> list[str]:
     return [option, str(certificate_directory / name)] if option else []
 
 
+# These exact reviewed handoff programs are executable top-level scripts:
+# they deliberately have no __main__ sentinel. Explicitly include them rather
+# than allowing the discovery heuristic to silently omit new scientific checks.
+HILBERT_STANDALONE_CHECKS = frozenset({
+    'check_bandlimited_winding_highpass',
+    'check_critical_prefix_transport',
+    'check_multi_arc_quotient_entropy',
+    'check_native_clean_high_power',
+    'check_native_clean_twenty_one',
+    'check_native_topological_cluster_entropy',
+    'check_regularized_clark_transfer',
+    'check_whole_geometric_cluster_pairs',
+    'check_winding_variance_interpolation',
+    'replay_clean_high_power',
+    'replay_counting_staircase',
+    'replay_primitive_log_clark',
+})
+
+
+def is_root_python_check(path: Path) -> bool:
+    return path.stem in HILBERT_STANDALONE_CHECKS or '__main__' in path.read_text(encoding='utf-8')
+
+
 MOMENTUM_REPLAY = 'momentum_phase_cue'
 MOMENTUM_STDOUT = Path('evidence/executions/20261029/momentum-phase-cue/python_stdout.json')
 
@@ -292,8 +315,12 @@ def main() -> None:
                    'fixed_harmonic_return_gas','general_cat_return_laws',
                    'hyperbolic_return_pressure','pell_resonance_lattice','pell_harmonic_returns',
                    'periodic_point_trace_comparison','phase_space_return_gas'}
-    for p in sorted((ROOT/'computations/verification').glob('*.py')):
-        if '__main__' not in p.read_text(encoding='utf-8'):continue
+    verification_dir=ROOT/'computations/verification'
+    missing_hilbert=sorted(n for n in HILBERT_STANDALONE_CHECKS if not (verification_dir/(n+'.py')).is_file())
+    if missing_hilbert:
+        parser.error('Missing explicit Hilbert standalone verifiers: '+', '.join(missing_hilbert))
+    for p in sorted(verification_dir.glob('*.py')):
+        if not is_root_python_check(p):continue
         if p.stem=='check_resonance_certificate':
             deferred_checker=p
             continue

@@ -1,0 +1,12 @@
+Lean 4.33.1 pinned local Mathlib; lake env lean BandlimitedWindingFinite.lean exit 0
+'BandlimitedWindingFinite.weighted_center_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BandlimitedWindingFinite.weighted_center_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BandlimitedWindingFinite.weighted_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BandlimitedWindingFinite.inverse_displacement_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Finite check, Python 3; exit 0. Optimized -O / -OO / PYTHONOPTIMIZE=1 correctly refused.
+N=41: partial T=0.52973794; P/N=0.25; |r1|=3.2015621
+N=1681: partial T=0.50507486; P/N=0.25; |r1|=20.5
+PASS rational staircase/density cases=640 repeat_cases=204 seam_lifts=454; smooth quantile Fourier cases=2
+
+Scope: algebra and finite interface, not continuum proof or native tail estimate.

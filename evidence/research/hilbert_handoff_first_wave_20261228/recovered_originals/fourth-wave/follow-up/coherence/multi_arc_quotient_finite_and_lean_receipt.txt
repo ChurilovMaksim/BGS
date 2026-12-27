@@ -1,0 +1,14 @@
+Finite all-divisor reconstruction, cycle budgets and seams; not the semiclassical proof
+1adb9c919defc60a8b818a5142f56cab40bf55986e559deff613493a1bda38c9  native_relative_alignment_multi_arc_quotient_entropy.md
+ca90a3e0cc640080e75b845f3c219620fdbd853a0f7fa9d745e1b3625e66518f  check_multi_arc_quotient_entropy.py
+22af4f239cbda6c34c2ed7a7268bcee063c724c4e1d7221479d8429a01e772a0  MultiArcQuotientFinite.lean
+{"actual_safe_difference_edges": 9216, "cyclic_all_divisor_budget_masks": 85132, "different_integer_sums_for_same_observed_words": 2261, "exact_common_zero_word_pairs": 2048, "exact_quotient_kernel_closures": 13287, "exact_unique_word_integer_sum_reconstructions": 13287, "half_open_seam_starts": 289, "quantum_asymptotic_simulated": false, "status": "pass"}
+optimized -O fails closed
+optimized -OO fails closed
+optimized env fails closed
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'MultiArcQuotient.timeDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultiArcQuotient.positiveFactorUnique' depends on axioms: [propext]
+'MultiArcQuotient.safeCut' depends on axioms: [propext, Quot.sound]
+'MultiArcQuotient.thresholdSamples' does not depend on any axioms
+'MultiArcQuotient.differenceSeam' depends on axioms: [propext, Classical.choice, Quot.sound]

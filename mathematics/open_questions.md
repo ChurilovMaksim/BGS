@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+28 December relay: source recovery and new scoped folded-rank, Clark pin, native product factors, W6 lattice and information-rigidity results. Full signed native BGS remains open; see the registry and evidence for exact pending/verified boundaries.
+
+
 **Still open:** The signed complementary dense winding mass, actual weak pre-Heisenberg harmonic prefix and full BGS form factor remain open.
 
 

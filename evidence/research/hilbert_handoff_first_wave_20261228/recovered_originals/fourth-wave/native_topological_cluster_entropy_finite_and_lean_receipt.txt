@@ -1,0 +1,16 @@
+Native topological carry / clustered cancellation: finite guards only, not a quantum nuclear simulation
+c2ff2ceb9cce551e4d2d891ad322237ad58cf07bbbfc2e02825c758a63668fc2  native_topological_entropy_clustered_winding_cancellation.md
+a0a47057323f60eeb12e157ab656be269bee192b579bd45d403ee4b103365363  check_native_topological_cluster_entropy.py
+7a6ff8572f02e563c8e71b1e53dd3df4c1a4d5cb0a85908fc9bdd9a6cda6f265  NativeTopologicalClusterFinite.lean
+{"cyclic_transition_masks": 65504, "exact_seam_normal_intersections": 22351, "exact_torus_fixed_points": 47308, "exact_weighted_block_rows": 40, "more_than_quarter_active_nonzero": 14083, "negative_seam_origins": 694, "one_active_interval_memberships": 14187, "periodic_counts_by_guard": [[0], [0, 7], [0, 8, 48], [0, 8, 47, 287], [0, 8, 48, 280, 1680], [0, 8, 48, 279, 1632, 9799]], "quantum_asymptotic_simulated": false, "status": "pass"}
+optimized -O fails closed
+optimized -OO fails closed
+optimized env fails closed
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'NativeTopologicalCluster.commonSeamDate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NativeTopologicalCluster.schurSlack' does not depend on any axioms
+'NativeTopologicalCluster.trimEight' depends on axioms: [propext, Quot.sound]
+'NativeTopologicalCluster.dyson' does not depend on any axioms
+'NativeTopologicalCluster.fiveClockGuard' does not depend on any axioms
+'NativeTopologicalCluster.highCarryWordMass' does not depend on any axioms
+'NativeTopologicalCluster.noAlias' depends on axioms: [propext, Quot.sound]
