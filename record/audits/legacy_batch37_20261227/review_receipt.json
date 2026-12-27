@@ -1,0 +1,25 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "Supplemental previously partial TRACE505 precursor review.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-505",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch37_20261227/trace505-precursor.md",
+      "supplemental_audits": [
+        "record/audits/legacy_batch29_20261227/trace501507.md"
+      ],
+      "finite_replay": "computations/verification/replay_legacy_trace505_precursor.py",
+      "finite_replay_status": "PASS",
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace501507_replay.py"
+      ],
+      "lean_constituent": "formalization/Bgs/LegacyAuditDyadicGuard.lean",
+      "lean_status": "source_added_pending_exact_ci",
+      "scope": "Actual long-arc four-sheet Choi dominance, earlier independent interface review plus fresh signed dyadic 1/8 clean-block contraction proof (\u00a7\u00a72\u20134) and rational margins. New Lean module covers integer Schur/exponent constants only; not yet compiled. No full arbitrary-pattern or canonical BGS theorem."
+    }
+  ]
+}

@@ -5,11 +5,11 @@
   "workflow_run": 52057631628,
   "job_id": 160963174557,
   "build_status": "success",
-  "reviewed_claims": 678,
-  "linked_claims": 378,
-  "compiled_linked_claims": 378,
-  "compiled_links": 460,
-  "all_links": 460,
+  "reviewed_claims": 739,
+  "linked_claims": 394,
+  "compiled_linked_claims": 393,
+  "compiled_links": 475,
+  "all_links": 477,
   "rows": [
     {
       "id": "BGS-CAYLEY-001",
@@ -350,8 +350,7 @@
     {
       "id": "BGS-FORMAL-001",
       "file": "formalization/Bgs.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "f5146b78c0daf73efc0c85a527fba8eaa6319aab89c7752432d3da172cef8251"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-FORMAL-002",
@@ -2490,6 +2489,11 @@
       "tested_source_sha256": "daa6364e5940820e5d2e19cc60edeebac8c6c45c71c2431edc917b8c7e5c570f"
     },
     {
+      "id": "BGS-TRACE-505",
+      "file": "formalization/Bgs/LegacyAuditDyadicGuard.lean",
+      "status": "REVALIDATION_NEEDED"
+    },
+    {
       "id": "BGS-TRACE-506",
       "file": "formalization/Bgs/GeneralDirichletSheetGuard.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
@@ -2770,6 +2774,102 @@
       "file": "formalization/Bgs/NativeFourFibreHomometryGuard.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
       "tested_source_sha256": "9b49862f6ec1cb46e278b6b0b327d3ee91e43730284a614b7f471a51a30932a9"
+    },
+    {
+      "id": "BGS-TRACE-621",
+      "file": "formalization/Bgs/NativeSignedSoftBinGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "a1775434f7037c8227857a64e96124a3097e7814da66863312b0df2abc3b8e04"
+    },
+    {
+      "id": "BGS-TRACE-626",
+      "file": "formalization/Bgs/NativeDensePhaseActionGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "1272c0349b8d9d688aff2446277d61646a804bcdf0e5e0989b0b229c1488f2be"
+    },
+    {
+      "id": "BGS-TRACE-635",
+      "file": "formalization/Bgs/NativeTransverseCriticalFlagGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "30deec58bfda29c8b291d844b206f54a3d479aa025c3c0af17ba20510453ddb2"
+    },
+    {
+      "id": "BGS-TRACE-651",
+      "file": "formalization/Bgs/NativeRawPrefixGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "319a2108a49e133d3f3a03564d6337bdd006d9ab75ae8bc45d8570d167a15b95"
+    },
+    {
+      "id": "BGS-TRACE-653",
+      "file": "formalization/Bgs/NativeFactorialBreakResidueGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "91837e14cbac0298932066d906fe9b6da2e8b33c3cd67129947e670f035788d8"
+    },
+    {
+      "id": "BGS-TRACE-658",
+      "file": "formalization/Bgs/NativeUncutTripleGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "ef9c023e326d475c4188d1d67fff60163c077cff7181f664a0302e4119da1f06"
+    },
+    {
+      "id": "BGS-TRACE-661",
+      "file": "formalization/Bgs/NativeShortBlockRankGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "f52e4106a08442aed2bc8bdf6862d3eb50204e182a303f3a0834ed7075ced182"
+    },
+    {
+      "id": "BGS-TRACE-665",
+      "file": "formalization/Bgs/NativeMultisetSectorGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "b243caddbba4253c37cbf7b08f837c58bb147c0e91fe05bb5e0eddb8356b5207"
+    },
+    {
+      "id": "BGS-TRACE-666",
+      "file": "formalization/Bgs/NativeSupplementaryRecoveryGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "d209da6350d9ed5862e02817b281db0f44f1c2d799575732e121e7d4c9042441"
+    },
+    {
+      "id": "BGS-TRACE-667",
+      "file": "formalization/Bgs/NativeGinibreMatchingGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "26d9833b0cf14848b99063d8908480da8294d76034f9ab7e717e33b5bd36f138"
+    },
+    {
+      "id": "BGS-TRACE-668",
+      "file": "formalization/Bgs/NativePositionBlockGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "9e35a8a51b9d8df1e975b25d491c7875ee9aceac8182b93c3d41116482e0afa4"
+    },
+    {
+      "id": "BGS-TRACE-671",
+      "file": "formalization/Bgs/NativeAdjacentCoherentGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "7d3c8a70382d6c67a6b53b67e63d73293687a28aee0e9ffccc4319dc548f0543"
+    },
+    {
+      "id": "BGS-TRACE-672",
+      "file": "formalization/Bgs/NativeBandDeficitGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "fc883a6afa1dad1f779d445b152b968ddeb023a079e33c6bd879b740a08c0d08"
+    },
+    {
+      "id": "BGS-TRACE-673",
+      "file": "formalization/Bgs/NativeRelativePlateauGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "99fef02b14ff43370c9a802e9275a7e3ba31a7d509033eedac53f0a21650cf91"
+    },
+    {
+      "id": "BGS-TRACE-674",
+      "file": "formalization/Bgs/NativeSevenProtectedTurn.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "83dc3265d5336c0465698d442a99f0e85a750995436afa886215e03b64e65135"
+    },
+    {
+      "id": "BGS-TRACE-675",
+      "file": "formalization/Bgs/NativeSevenCotangentSignsGuard.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "fb321b8135e66b769acfe17040385127df38fafd190dc990d4a8514e978b40b3"
     }
   ]
 }

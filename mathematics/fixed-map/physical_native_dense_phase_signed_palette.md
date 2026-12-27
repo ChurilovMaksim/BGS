@@ -2,6 +2,8 @@
 
 **BGS-TRACE-641**. Independently reviewed analytic source.
 
+> Independent 27 December audit: the advertised explicit disjoint near-linear palette is **verification-pending**. The local same-radius positive and negative factors survive review; §P3 depends on the currently missing multiplicity-tail estimate Y and explicitly does not give disjoint combinatorial masks. An [independent conditional packing repair](../../record/audits/legacy_batch36_20261227/trace641-conditional-repair.md) isolates the missing estimate. The smaller-regime disjointness and independent natural minimum-break theorem are not withdrawn.
+
 Working addendum to L = [physical_native_dense_phase_near_linear_signed_transfer.md](physical_native_dense_phase_near_linear_signed_transfer.md), Z = [physical_native_dense_phase_local_signed_transfer.md](physical_native_dense_phase_local_signed_transfer.md), X = [physical_native_dense_phase_maximal_runs.md](physical_native_dense_phase_maximal_runs.md). Uses the designated double-wall idea from the parent and the two-pair transpose observation of dense_phase_audit. **Not** a result about the unmasked total.
 
 ## P1. Removing the common rotation

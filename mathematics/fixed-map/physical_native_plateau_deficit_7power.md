@@ -88,7 +88,7 @@ For the literal kick Fourier l1 gives norm(A)<=
 `1+4/10+4/100+4/100+1/10=79/50<2`. Unitarity and the telescope give
 `|tr_N U^m-tr_N M^m| <= 2m tau N <= (7/2)tau N²` on this band.
 The exact weight sum is < (8/3)N. Consequently the weighted l2 trace
-norm changes by < `7 tau N^(5/2) <= 7/sqrt(1000)<7/300`. Since
+norm changes by < `7 tau N^(5/2) <= 7/sqrt(100000)<7/300`. Since
 `sqrt(2)+7/300 < 3/2`, the result follows. This proves an exact
 upper estimate for the actual physical raw traces (all included clocks,
 no phase average), via an operator-norm comparison, not numerical
