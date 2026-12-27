@@ -9,7 +9,7 @@ Let \(p=41\), \(N=p^{33}\), \(T=5p^{32}\), \(s=N10^{-80}\), \(U=e^{isA}M\), and 
 \]
 Every original kick retains all of its internal generator positions and dressings; only the discrete step boundaries must lie in \(D\). The marker counts changes of the bare cycle at these boundaries. Neither the entire physical trace nor other two-energy or switch decompositions are being evaluated.
 
-**Literal conclusions.** At \(k=13\), \(Z_2\) is in the complex disk centered at \(-1.184764307688974874727259\) of radius \(2\cdot10^{-22}\). Its contributions from changes that do or do not preserve the coarse phase class are in disks of the same radius centered at \(+0.092948977560330593592049\) and \(-1.277713285249305468319309\), respectively. At \(k=16\), \(|Z_3|<10^{-16}\) and \(\operatorname{Re}\sum_{j\ge4} Z_j>0.2014\). These are finite signed statements on the chosen union, not the unmarked original trace or any dimension limit.
+**Literal conclusions.** At \(k=13\), \(Z_2\) is in the complex disk centered at \(-1.184764307688974874727259\) of radius \(2\cdot10^{-22}\). Its contributions from phase-changing and phase-preserving switches are in disks of the same radius centered at \(+0.092948977560330593592049\) and \(-1.277713285249305468319309\), respectively. At \(k=16\), \(|Z_3|<10^{-16}\) and \(\operatorname{Re}\sum_{j\ge4} Z_j>0.2014\). These are finite signed statements on the chosen union, not the unmarked original trace or any dimension limit.
 
 ## 1. Exact two-switch leading coefficient
 

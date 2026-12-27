@@ -5171,3 +5171,180 @@ The [geometric verification](../mathematics/fixed-map/native_n33_independent_geo
 - **BGS-TRACE-757** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch44_20261227/trace753759.md); Coherent fine-bin matching and selected negative one-match sector −14/5, not full statistic.
 - **BGS-TRACE-758** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch44_20261227/trace753759.md); Critical-scale position anti-sparsity at actual kick and shifted symbol, no complete pair law.
 - **BGS-TRACE-759** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch44_20261227/trace753759.md); Exact word-hole determinant and three-site threshold, selected hole and literal site-word constraints.
+
+## 27 December 2026: forty-third independent proof re-audit
+
+- **BGS-TRACE-718** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch43_20261227/trace718724.md); Direct signed smooth actual Planck-graph tube union removal; restricted mask only.
+- **BGS-TRACE-719** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch43_20261227/trace718724.md); Microscopic open critical-root energy sufficient control of strict plateau under stated root conditions.
+- **BGS-TRACE-720** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch43_20261227/trace718724.md); Sharp unit-count modulus and open critical-budget characterization, repeated-point exact controls.
+- **BGS-TRACE-721** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch43_20261227/trace718724.md); Exact determinant and coarse annulus for literal critical roots, not complete microscopic law.
+- **BGS-TRACE-722** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch43_20261227/trace718724.md); Commuting comparator spectra one mean spacing apart with arbitrary closed limits, not native map.
+- **BGS-TRACE-723** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch43_20261227/trace718724.md); Fixed outer critical shell sufficient criterion for strict plateau deficit, not proved for all N.
+- **BGS-TRACE-724** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch43_20261227/trace718724.md); Positive open criteria fail to certify known finite literal seven-power deficits, not absence of signed deficit.
+
+## 27 December 2026: forty-fifth independent proof re-audit
+
+- **BGS-TRACE-746** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace746752.md); Exact three-harmonic zero configurations on resonant seven powers, selected modes.
+- **BGS-TRACE-747** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace746752.md); Coarse ordered packet mixing for literal map, not whole Heisenberg scalar.
+- **BGS-TRACE-748** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace746752.md); Matched bare-block sectors vanish in selected kicked primitive complement.
+- **BGS-TRACE-749** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace746752.md); Logarithmic coherent marked frame requires JK=o(N^.1), not only K.
+- **BGS-TRACE-750** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace746752.md); Full position-diagonal frame at literal kick, no unmarked trace law.
+- **BGS-TRACE-751** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace746752.md); Spatial tests of actual signed distinct-primitive complement; quantitative diagonal input from 433.
+- **BGS-TRACE-752** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace746752.md); Main cone frame/no-wrap valid also bounded R; optional asymptotic density and near-attainment require R_N→∞ as well as R_N=o(N).
+- **BGS-TRACE-767** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace767773.md); Fixed Gevrey actual crossed midpoint Ward localization, not all hard masks.
+- **BGS-TRACE-768** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace767773.md); Negative selected primitive AP-relinked family for fixed large aperture; no effective onset.
+- **BGS-TRACE-769** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace767773.md); Compensating selected disjoint gates in growing AP box.
+- **BGS-TRACE-770** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace767773.md); Exact intrinsic smooth cancellation for three-port relinking, local action/density and pressure errors.
+- **BGS-TRACE-771** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace767773.md); Actual disjoint hard apertures exhibit extensive compensation; full outside gate leading term uses prior ceiling.
+- **BGS-TRACE-772** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace767773.md); Canonical smooth weights for comparable three-port relinkings, no hard boundary conclusion.
+- **BGS-TRACE-773** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace767773.md); Canonical smooth umbrella for quantum-close gap ratios, not hard-inner cancellation.
+- **BGS-TRACE-774** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace774780.md); Complete hard local selected three-port class subextensive, actual real-h modulus companion.
+- **BGS-TRACE-775** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace774780.md); Hard endpoint oscillation and exterior signs at specified walls, exact rational certificate.
+- **BGS-TRACE-776** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace774780.md); Rounded radii literal negative last wall, local and scoped.
+- **BGS-TRACE-777** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace774780.md); Order-one signed thin shell on actual selected three-port pairs, descending shell.
+- **BGS-TRACE-778** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace774780.md); Global smooth odd-level action filter, distinct primitive pair localization; pressure-zero input.
+- **BGS-TRACE-779** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace774780.md); No projective spectral reflection at actual nonzero power outside seven, finite spectral pivot input.
+- **BGS-TRACE-780** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace774780.md); Exact finite-track relinking phase/stable-run endpoint cancellation only admitted common lifted zero-winding cycle and valid strip.
+- **BGS-TRACE-795** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace795801.md); Sufficient discriminant deficit for full canonical band, actual estimate open.
+- **BGS-TRACE-796** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace795801.md); Sufficient anchored/angular gap variance conditions for whole band, actual variance estimate open.
+- **BGS-TRACE-797** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace795801.md); Actual rank-resistant short-block bare replacement obstruction; surroundings are actual H powers, not arbitrary contractions.
+- **BGS-TRACE-798** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace795801.md); Physical rotation ramp and nonrotation meeting deficit, no sign of no-meeting sum.
+- **BGS-TRACE-799** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace795801.md); Exact selected native cyclic-code subtotal with eventual shifted cuts and canonical normalization.
+- **BGS-TRACE-800** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace795801.md); Saturated near-position displacement-code deletion only; no ordinary Hamming bound.
+- **BGS-TRACE-801** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch45_20261227/trace795801.md); Opposing selected exactly-one impulse sharp-code signed subtotals o(N), not o(1); no full residual sign.
+
+## 27 December 2026: forty-sixth independent proof re-audit
+
+- **BGS-TRACE-739** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch46_20261227/trace739745.md); Universal weighted Weyl defect bound for exactly ordered rank-three words, not arbitrary correlation.
+- **BGS-TRACE-740** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch46_20261227/trace739745.md); Weak Sine2 requires polynomial signed mass at critical winding blank; independently checked prior polynomial-Wiener input.
+- **BGS-TRACE-741** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch46_20261227/trace739745.md); Two-ended contraction and surviving singular values, physical winding block scope.
+- **BGS-TRACE-742** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch46_20261227/trace739745.md); Unconditional Bott commutator obstruction; spectral thinning conditional on stated Gibbs defect input.
+- **BGS-TRACE-743** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch46_20261227/trace739745.md); Finite six seven-power clocks n≤56, quadrature cancellation and controlled remainder; not 41-power original tower.
+- **BGS-TRACE-744** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch46_20261227/trace739745.md); Finite six seven-power clocks n≤59 third-order energy and quartic chronology, not arbitrary tower.
+- **BGS-TRACE-745** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch46_20261227/trace739745.md); Single literal kick signed orbit fourth Schatten moment, not full propagator long-time law.
+
+- **BGS-TRACE-639**: [new general finite difference-cover injection](audits/legacy_batch47_20261227/trace639-finite-lemma.md), Lean draft pending exact CI; no change to the pending physical proof.
+
+## 27 December 2026: forty-eighth independent proof re-audit
+
+- **BGS-TRACE-781** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch48_20261227/trace781787.md); Weighted short-arc Green contraction for exact reciprocal linear phase, specified arc conditions.
+- **BGS-TRACE-782** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch48_20261227/trace781787.md); No projective Weyl translation symmetry outside seven, analytic algebraic continuation and finite spectral pivots.
+- **BGS-TRACE-783** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch48_20261227/trace781787.md); Half-translation pressure midpoint separation after odd action filtering; not signed total.
+- **BGS-TRACE-784** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch48_20261227/trace781787.md); Higher-order flat action filters on fixed smooth clocks and averaged dimensions only.
+- **BGS-TRACE-785** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch48_20261227/trace781787.md); Positive action pressure cap b=(log N)V/W, not V, even auxiliary levels only.
+- **BGS-TRACE-786** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch48_20261227/trace781787.md); Opposite certified finite physical comparisons on literal 41-power tower n≤25, no asymptotic.
+- **BGS-TRACE-787** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch48_20261227/trace781787.md); Uniform mixed trace cancellation and high-return cyclic deletion with actual distinct short endpoint/full cyclic observable scopes.
+
+## 27 December 2026: forty-ninth independent proof re-audit
+
+- **BGS-TRACE-788** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch49_20261227/trace788794.md); Affine transversality with squeezed torus packets, specified physical charts.
+- **BGS-TRACE-789** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch49_20261227/trace788794.md); Complex coupling stability of long physical traces within registered analytic window.
+- **BGS-TRACE-790** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch49_20261227/trace788794.md); Macroscopic 41-primary commutant and transverse return cancellation, selected channel only.
+- **BGS-TRACE-791** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch49_20261227/trace788794.md); Signed short-imbalance limit and two exact compensating families, not total sign.
+- **BGS-TRACE-792** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch49_20261227/trace788794.md); Growing native virtual exchanges, initial order-preserved audit and supplemental U1–U7 finite unbalanced and T1–T6 positive triple complete; not unrestricted sum.
+- **BGS-TRACE-793** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch49_20261227/trace788794.md); All relative times of native pure three-cut reversal, fixed topology only.
+- **BGS-TRACE-794** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch49_20261227/trace788794.md); Fixed and growing cycle-local cancellation, supplemental exact descending Fubini, local pressure and active-cap unbalanced proof audited; not arbitrary relinking.
+
+## 27 December 2026: fiftieth independent proof re-audit
+
+- **BGS-TRACE-760** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace760766.md); Uniform critical-scale physical quasimode anti-sparsity, singular/diffuse quantile and trimmed-mass argument.
+- **BGS-TRACE-761** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace760766.md); Nuclear and HS monitored first-return stability within stated fixed clock.
+- **BGS-TRACE-762** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace760766.md); Heisenberg-band deletion of specified superlinear no-meeting root sector; finite high-precision checks not interval proof.
+- **BGS-TRACE-763** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace760766.md); Trace-class limit of complete single-step relative Weyl channel, not long-time unitary law.
+- **BGS-TRACE-764** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace760766.md); Signed macro reflected cutoff only; lifted absolute smaller scope.
+- **BGS-TRACE-765** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace760766.md); Corrected actual analytic band, finite jets plus actual packet domains, resolvents, graph heat trace and phase, not complete canonical law.
+- **BGS-TRACE-766** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace760766.md); Corrected periodic traces with fixed Weyl marks; exact marked vector/offzero all clocks via fixed-lag limits.
+- **BGS-TRACE-802** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace802808.md); Exact geometric exterior pressure and classical angle discrepancy, selected scope.
+- **BGS-TRACE-803** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace802808.md); Signed coarse sector escape at growing physical clock, fixed-lag and displacement interplay.
+- **BGS-TRACE-804** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace802808.md); Critical directed-sector profile of unmodified trace, not full residual.
+- **BGS-TRACE-805** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace802808.md); Three-letter time-direction asymmetry and reverse-passage selected deletion.
+- **BGS-TRACE-806** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace802808.md); Independent reconstruction of one-Abel n26–29 finite canonical excess and original double-Abel n30, exact rational guards; no asymptotic.
+- **BGS-TRACE-807** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace802808.md); Finite 41-adic Cayley spectral barriers; not full fixed-pin asymptotic.
+- **BGS-TRACE-808** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch50_20261227/trace802808.md); Finite actual n33 mixed/pure quartic Taylor defect, maintained check_mixed replay; higher degrees uncontrolled.
+
+## 27 December 2026: fifty-first independent proof re-audit
+
+- **BGS-TRACE-809** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch51_20261227/trace809815.md); Literal rare-trace reduction after Abel is trace-only, complete nonpairable scalar remains.
+- **BGS-TRACE-810** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch51_20261227/trace809815.md); Compensating all-order effective projected nonpairable depth families, not whole physical trace.
+- **BGS-TRACE-811** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch51_20261227/trace809815.md); Signed all-order projected nested Weyl-ball resummation, scope of effective words.
+- **BGS-TRACE-812** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch51_20261227/trace809815.md); Central formal z² resonant drift, not finite fixed-coupling estimate.
+- **BGS-TRACE-813** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch51_20261227/trace809815.md); Finite static Stark and unfolded gap-transport comparison at registered 41-adic windows.
+- **BGS-TRACE-814** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch51_20261227/trace809815.md); Actual selected all-order two-energy switching sector negative subsequence and local sign reversal, not total.
+- **BGS-TRACE-815** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch51_20261227/trace809815.md); Signed finite Mobius cutoff for entire two-energy subtotal at N=41^33, not ≥3-energy remainder.
+
+## 27 December 2026: fifty-second independent proof re-audit
+
+- **BGS-TRACE-816** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace816822.md); Positive selected three-energy switching subtotal at literal rare clocks, not full 3+ energy.
+- **BGS-TRACE-817** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace816822.md); Complete original fine-prefix trace and even-tower Bessel crossover, prescribed setting.
+- **BGS-TRACE-818** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace816822.md); Fixed coarsening boundary transfer only or exact weak-window growth, no arbitrary loss.
+- **BGS-TRACE-819** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace816822.md); Native multiport exact clock support and selected signed cancellation.
+- **BGS-TRACE-820** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace816822.md); Finite n2–32 literal disks and individual swap support, not aggregate.
+- **BGS-TRACE-821** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace816822.md); Exact selected dark-cycle compensation with prior proper-sector escape; not total scalar.
+- **BGS-TRACE-822** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace816822.md); Finite dressed switch estimates in native dark union. Header corrected: positive phase-changing, negative phase-preserving; opposed signs unchanged.
+- **BGS-TRACE-823** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace823829.md); Signed cutoff for high synchronous site contacts, original canonical band only as selected subset.
+- **BGS-TRACE-824** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace823829.md); Power-saving pruning of high synchronous-site contact shells.
+- **BGS-TRACE-825** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace823829.md); Literal full first rare-period return N=41^33, antecedent hard-band source essential.
+- **BGS-TRACE-826** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace823829.md); Late-clock Gaussian and shifted plateau in actual 41 tower, stated Jacobi and algebraic guards.
+- **BGS-TRACE-827** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace823829.md); Exact level-one geometric charge amplification; selected original clock sector.
+- **BGS-TRACE-828** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace823829.md); Single raw-action aliases and exact all-alias cancellation at registered original clocks.
+- **BGS-TRACE-829** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch52_20261227/trace823829.md); Finite N=41^33 excess short gaps from one Cartan return; exact native/CUE comparison, not asymptotic law.
+
+## 27 December 2026: fifty-third independent proof re-audit
+
+- **BGS-TRACE-844** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch53_20261227/trace844850.md); All-time individual classical Fourier dispersion; true quantum comparison only up to stated logarithmic clocks.
+- **BGS-TRACE-845** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch53_20261227/trace844850.md); High-scattering preservation of selected microscopic half-arc tests; zero atom unchanged and signed high residual unknown.
+- **BGS-TRACE-846** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch53_20261227/trace844850.md); Finite spectral empty-window/Green floors conditional on stated inputs, not asymptotic.
+- **BGS-TRACE-847** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch53_20261227/trace844850.md); Actual uncorrected orbit phase unitary response and feedback difference, not canonical total.
+- **BGS-TRACE-848** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch53_20261227/trace844850.md); Actual signed linearization/Hessian and resonance compensation; signed variation unresolved.
+- **BGS-TRACE-849** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch53_20261227/trace844850.md); Physical Schur-return diagonal and reverse-coordinate filtering, finite contour transfer and physical clock validated.
+- **BGS-TRACE-850** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch53_20261227/trace844850.md); Equal port occupation O(1), auxiliary phase-count tails and selected exponential compensation, not the physical whole sum.
+
+## 27 December 2026: fifty-fourth independent proof re-audit
+
+- **BGS-TRACE-837** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch54_20261227/trace837843.md); Growing literal Weyl reversals and exact local opposite sector, selected words.
+- **BGS-TRACE-838** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch54_20261227/trace837843.md); Near-full weighted geometric pressure with small signed trace; actual H1/WKB/FUP and weighted bridge hypotheses.
+- **BGS-TRACE-839** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch54_20261227/trace837843.md); Alternating shrinking-seam guards with positive absolute pressure, not signed full sum.
+- **BGS-TRACE-840** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch54_20261227/trace837843.md); Exact nonprotected seam crossing and schedule-uniform deletion, conditional analytical inputs.
+- **BGS-TRACE-841** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch54_20261227/trace837843.md); Exact smooth visit marks at shrinking seam, analytic local proof (no archive verifier).
+- **BGS-TRACE-842** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch54_20261227/trace837843.md); Strict signed pressure drop for rooted hard seam event, inherited weighted bridge; not entire trace.
+- **BGS-TRACE-843** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch54_20261227/trace837843.md); Actual smooth linked/interlaced Planck-pair vanishing bands; correct log(5.83)<1.7631, separate logΛ<1.763 and exponent −.038.
+
+## 27 December 2026: fifty-sixth independent proof re-audit
+
+- **BGS-TRACE-830** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch56_20261227/trace830836.md); Sharp Cartan packing and actual finite short-gap witnesses, finite bound only.
+- **BGS-TRACE-831** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch56_20261227/trace830836.md); Conditional two-return certificate for sign of full finite native canonical band, not an asymptotic claim.
+- **BGS-TRACE-832** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch56_20261227/trace830836.md); Grouped Cartan orbit bound for actual full first return N=41^33.
+- **BGS-TRACE-833** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch56_20261227/trace830836.md); Finite majority of actual sub-half-spacing gaps; table R=.7 corrected to .258216 exact difference.
+- **BGS-TRACE-834** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch56_20261227/trace830836.md); Full physical four-clock separation at literal N=41^33; supplementary audit rederived wide→short, common diagonal and short-transfer annexes, alternate finite geometric proof, all 45 archive invocations successful.
+- **BGS-TRACE-835** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch56_20261227/trace830836.md); Signed compensation of fixed and growing actual Weyl folds, specified mask classes.
+- **BGS-TRACE-836** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch56_20261227/trace830836.md); Disjoint negative optimized two-window sector, no unrestricted sign.
+
+## 27 December 2026: fifty-seventh independent proof re-audit
+
+- **BGS-TRACE-865** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch57_20261227/trace865871.md); Fixed h=3 and nearest grouped generator stationary-domain estimate, not arbitrary mask changes.
+- **BGS-TRACE-866** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch57_20261227/trace865871.md); Native macro-offset sparse successor obstruction, explicit displacement clock-word proof.
+- **BGS-TRACE-867** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch57_20261227/trace865871.md); Signed microscopic contact Gram and positive joint clock tests, not unrestricted scalar.
+- **BGS-TRACE-868** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch57_20261227/trace865871.md); Corrected scope: single protected isolated flip only circular relative lag distance ≥2; separated width-one strings h>4R unaffected. Selected nearest lag ±1 remains verification-pending. Generic flat-unitary pristine gain fails via exact circulant model; actual fixed-map counterexample not established. 872/874/875 explicitly exclude nearest.
+- **BGS-TRACE-869** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch57_20261227/trace865871.md); Strict negative duration-resolved selected nonrotation contact on macroscopic physical test.
+- **BGS-TRACE-870** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch57_20261227/trace865871.md); Native lower bound on unmarked no-meeting Abel subtotal, not full canonical statistic.
+- **BGS-TRACE-871** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch57_20261227/trace865871.md); Translated-triangle negative contact test, shifted t band 15–25 and physical m/N≥60/11−o(1).
+
+## 27 December 2026: fifty-eighth independent proof re-audit
+
+- **BGS-TRACE-858** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch58_20261227/trace858864.md); Exact signed cancellation for general fixed maximal edits with stated chart assumptions.
+- **BGS-TRACE-859** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch58_20261227/trace858864.md); Full fixed-order native two-lag overlap; separate two-row direct high-order companion explicitly audited.
+- **BGS-TRACE-860** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch58_20261227/trace858864.md); Single fixed rooted lone-pair template; exactly three distinct labels total, not three other labels.
+- **BGS-TRACE-861** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch58_20261227/trace858864.md); Large-order pure-row overlaps incl hidden flights, not arbitrary mixed rows.
+- **BGS-TRACE-862** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch58_20261227/trace858864.md); Full nearest two-lag exact-half cancellation at growing order; not a local selected nearest subchart estimate.
+- **BGS-TRACE-863** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch58_20261227/trace858864.md); Static mixed-domain cancellation for all generators with h≥4, not dynamic case.
+- **BGS-TRACE-864** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch58_20261227/trace858864.md); Standalone positive-tag compensation and negative duration-resolved nonrotation in tagged spectator.
+
+## 27 December 2026: fifty-ninth independent proof re-audit
+
+- **BGS-TRACE-851** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch59_20261227/trace851857.md); Large off-chord feedback for two near-full physical cavities, stated cavity contractions.
+- **BGS-TRACE-852** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch59_20261227/trace851857.md); Pointwise physical Schur rotations and resonant diagonal calibration with separate companions.
+- **BGS-TRACE-853** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch59_20261227/trace851857.md); Signed growing near-match physical returns with controlled complex defect fugacity.
+- **BGS-TRACE-854** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch59_20261227/trace851857.md); Fixed asynchronous edits plus maximal one-plus-two companion, fixed counts and restricted marks.
+- **BGS-TRACE-855** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch59_20261227/trace851857.md); Linear defect Schur-logarithm and replica/intensity companion, all-port cN/logN and macro rates with scopes; general marks equal occupation only.
+- **BGS-TRACE-856** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch59_20261227/trace851857.md); Balanced strict half-turn loops and collision dressing; general balanced multiset only, not unbalanced.
+- **BGS-TRACE-857** (PASS_WITH_REGISTERED_SCOPE): [independent review](audits/legacy_batch59_20261227/trace851857.md); Fixed-time native sharp port seam half-weight, typo A1≠A3 corrected; not full long-time law.

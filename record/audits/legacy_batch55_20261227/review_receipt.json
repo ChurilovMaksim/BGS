@@ -1,0 +1,59 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "Additional exact formalizable rare-clock arithmetic constituents, prior analytic scope preserved.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-672",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch55_20261227/rare-clock-arithmetic.md",
+      "supplemental_audits": [
+        "record/audits/legacy_batch38_20261227/trace669675.md"
+      ],
+      "finite_replay": "computations/verification/replay_legacy_rare_clock_arithmetic.py",
+      "finite_replay_status": "PASS",
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace669675_replay.py"
+      ],
+      "lean_constituent": "formalization/Bgs/LegacyAuditRareClockArithmetic.lean",
+      "lean_status": "source_added_pending_exact_ci",
+      "scope": "Previously independently reviewed analytical proof and new exact finite rational constituent; no whole-claim Lean assertion."
+    },
+    {
+      "id": "BGS-TRACE-806",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch55_20261227/rare-clock-arithmetic.md",
+      "supplemental_audits": [
+        "record/audits/legacy_batch50_20261227/trace802808.md"
+      ],
+      "finite_replay": "computations/verification/replay_legacy_rare_clock_arithmetic.py",
+      "finite_replay_status": "PASS",
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace802808_replay.py"
+      ],
+      "lean_constituent": "formalization/Bgs/LegacyAuditRareClockArithmetic.lean",
+      "lean_status": "source_added_pending_exact_ci",
+      "scope": "Previously independently reviewed analytical proof and new exact finite rational constituent; no whole-claim Lean assertion."
+    },
+    {
+      "id": "BGS-TRACE-822",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch55_20261227/rare-clock-arithmetic.md",
+      "supplemental_audits": [
+        "record/audits/legacy_batch52_20261227/trace816822.md"
+      ],
+      "finite_replay": "computations/verification/replay_legacy_rare_clock_arithmetic.py",
+      "finite_replay_status": "PASS",
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace816822_replay.py"
+      ],
+      "lean_constituent": "formalization/Bgs/LegacyAuditRareClockArithmetic.lean",
+      "lean_status": "source_added_pending_exact_ci",
+      "scope": "Previously independently reviewed analytical proof and new exact finite rational constituent; no whole-claim Lean assertion."
+    }
+  ]
+}
