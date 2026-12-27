@@ -1,0 +1,22 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "Re-adjudication of partial TRACE406 with directly reviewed Adler proof.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-406",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch79_20261227/trace406-primary-coding.md",
+      "finite_replay": "computations/verification/replay_legacy_trace403409_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/LegacyMarkovFibreCardinality.lean",
+      "lean_status": "pending_exact_head_compilation_finite_constituent",
+      "scope": "The independently reviewed Adler Markov-generator theorem and no-diamond fibre bound close the prior source premise on the literal structurally conjugate cat. Fixed-width local limit and scalar skewness only; no microscopic phase law.",
+      "supplemental_audits": [
+        "record/audits/legacy_batch20_20261227/trace403409.md"
+      ]
+    }
+  ]
+}

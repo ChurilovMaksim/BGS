@@ -797,3 +797,5 @@ Exact-head compilation is required.
 `Bgs/LegacyAuditRareClockArithmetic.lean`: source for the exact rare-clock sign orientation (TRACE822), positive denominator margin (TRACE672), four rational one-Abel guards and final weighted floor (TRACE806). Exact-head compilation passed on 237619bf, [workflow 52066833698](https://github.com/ChurilovMaksim/BGS/actions/runs/52066833698) (formalization job). The physical decomposition, unitary operator estimate, and complete BGS limit are not claimed formalized.
 
 `Bgs/LegacyBispectrumWeightedCharacter.lean`: TRACE-1165 finite convex-average character selection and quantitative real denominator/modulus inequalities. Pending exact-head compilation; the complex Fourier identities and full spectral inversion theorem are not claimed formalized.
+
+`Bgs/LegacyMarkovFibreCardinality.lean`: finite injective-endpoint cardinal bound used in the TRACE-406 Markov coding audit; pending exact-head compilation. The hyperbolic construction, expansivity, splicing and Livšic theorem are separate analytic inputs.

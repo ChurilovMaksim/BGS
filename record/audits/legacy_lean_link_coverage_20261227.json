@@ -5,11 +5,11 @@
   "workflow_run": 52066833698,
   "job_id": 160997969549,
   "build_status": "success",
-  "reviewed_claims": 1313,
+  "reviewed_claims": 1404,
   "linked_claims": 515,
   "compiled_linked_claims": 513,
   "compiled_links": 601,
-  "all_links": 603,
+  "all_links": 604,
   "rows": [
     {
       "id": "BGS-CAYLEY-001",
@@ -2072,6 +2072,11 @@
       "file": "formalization/Bgs/EdgeSkewCoefficient.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
       "tested_source_sha256": "d14bfa5becc3608936750ee11681ebcce517b487a3d99bc4632c2525bbb85033"
+    },
+    {
+      "id": "BGS-TRACE-406",
+      "file": "formalization/Bgs/LegacyMarkovFibreCardinality.lean",
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-408",

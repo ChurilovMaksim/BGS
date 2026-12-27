@@ -101,7 +101,7 @@ rendered in full in the [claim registry](record/claim_registry.md).
 ## Corrections
 
 Errata registry schema `bgs-errata-v1`; updated
-**2026-12-27**; **120 registered entries**.
+**2026-12-27**; **127 registered entries**.
 The status authority for corrections is
 `record/retractions.md`; the generated reader-facing index
 is [`ERRATA.md`](ERRATA.md).
@@ -113,7 +113,7 @@ Epoch record schema `bgs-follow-on-claim-epoch-v1`, base epoch
 It records 1486 follow-on claims adopted after
 wave 3 and 93 historical claim
 amendments admitted through the epoch amendment channel, and an
-external-dependency extension of 79 external IDs.
+external-dependency extension of 80 external IDs.
 
 ## Reading the status surfaces
 
