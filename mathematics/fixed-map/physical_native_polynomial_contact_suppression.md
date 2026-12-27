@@ -6,7 +6,7 @@
 
 For each pair of times i<l in a length-r block give any prespecified displacement set S_il⊂ℤ/N. An encounter is x_l−x_i∈S_il. Let E=Σ |S_il| be the number of potential time-pair/displacement tests. The active tests specify a consistent affine intersection pattern (flat), using all realized oriented gains. The rank j of the pattern is r+1 minus the number of connected components of its encounter graph on all r+1 time positions, isolated vertices included. Thus for exact revisits (S_il={0} for all pairs), j is exactly the number of repeated positions counted with multiplicity beyond first occurrence. A graph of rank j has at most 2j nonisolated positions; it need not have at most 2j edges.
 
-For an exact realized pattern Y let W_Y be the actual N×N kernel summed over paths whose full encounter pattern is Y, keeping external positions free as matrix indices. The following **sum of unnormalized Frobenius norms**, stronger than only cancellation after summing the patterns, is bounded for every J≥0:
+For an exact realized pattern Y let W_Y be the actual N×N kernel summed over paths whose full encounter pattern is Y, keeping external positions free as matrix indices. The following **sum of unnormalized Frobenius norms**, stronger than only cancellation after summing the patterns, is bounded for every nonnegative integer J:
 ~~~
  Σ_{rank Y>J} ||W_Y||_F
      ≤ C^r √N exp(β) β^(J+1)/(J+1)!,         β=2E/√N.               (1)

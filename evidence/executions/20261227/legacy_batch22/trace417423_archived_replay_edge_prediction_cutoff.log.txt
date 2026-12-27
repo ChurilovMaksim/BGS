@@ -1,0 +1,189 @@
+{
+  "arithmetic": "exact integer/fraction; rigorous Machin, atanh and square-root enclosures",
+  "bare_grid_versus_continuous_aliases": [
+    {
+      "N": 3,
+      "first_frequency_modN": 1,
+      "order": 4,
+      "second_turns": "-272"
+    },
+    {
+      "N": 5,
+      "first_frequency_modN": 1,
+      "order": 6,
+      "second_turns": "-5544"
+    },
+    {
+      "N": 7,
+      "first_frequency_modN": 1,
+      "order": 3,
+      "second_turns": "-20"
+    },
+    {
+      "N": 9,
+      "first_frequency_modN": 1,
+      "order": 12,
+      "second_turns": "-120742160"
+    },
+    {
+      "N": 13,
+      "first_frequency_modN": 1,
+      "order": 14,
+      "second_turns": "-2839624008"
+    },
+    {
+      "N": 17,
+      "first_frequency_modN": 1,
+      "order": 8,
+      "second_turns": "-55392"
+    },
+    {
+      "N": 23,
+      "first_frequency_modN": 1,
+      "order": 11,
+      "second_turns": "-8106292"
+    },
+    {
+      "N": 31,
+      "first_frequency_modN": 1,
+      "order": 15,
+      "second_turns": "-6940549700"
+    },
+    {
+      "N": 41,
+      "first_frequency_modN": 1,
+      "order": 5,
+      "second_turns": "-116"
+    },
+    {
+      "N": 65,
+      "first_frequency_modN": 1,
+      "order": 42,
+      "second_turns": "-1547851220320681292376574029816"
+    }
+  ],
+  "finite_nine_level_erasure": {
+    "erased_fraction": "1/3",
+    "ordered_score_words_through_degree_five": 363,
+    "prior": [
+      "1/2",
+      "1/3",
+      "1/6"
+    ]
+  },
+  "native_tent_exact_fourier_marginal_and_localization": [
+    {
+      "C0": 1,
+      "L": 1,
+      "N": 3,
+      "nonzero_position_offsets": 1,
+      "squared_error_guard_times_N": "17/6",
+      "total_integer_weight": 1
+    },
+    {
+      "C0": 6,
+      "L": 2,
+      "N": 7,
+      "nonzero_position_offsets": 5,
+      "squared_error_guard_times_N": "145/42",
+      "total_integer_weight": 36
+    },
+    {
+      "C0": 19,
+      "L": 3,
+      "N": 9,
+      "nonzero_position_offsets": 9,
+      "squared_error_guard_times_N": "179/38",
+      "total_integer_weight": 361
+    },
+    {
+      "C0": 44,
+      "L": 4,
+      "N": 17,
+      "nonzero_position_offsets": 13,
+      "squared_error_guard_times_N": "1697/374",
+      "total_integer_weight": 1936
+    },
+    {
+      "C0": 85,
+      "L": 5,
+      "N": 31,
+      "nonzero_position_offsets": 17,
+      "squared_error_guard_times_N": "4361/1054",
+      "total_integer_weight": 7225
+    },
+    {
+      "C0": 344,
+      "L": 8,
+      "N": 65,
+      "nonzero_position_offsets": 29,
+      "squared_error_guard_times_N": "26241/5590",
+      "total_integer_weight": 118336
+    },
+    {
+      "C0": 489,
+      "L": 9,
+      "N": 81,
+      "nonzero_position_offsets": 33,
+      "squared_error_guard_times_N": "1547/326",
+      "total_integer_weight": 239121
+    },
+    {
+      "C0": 2736,
+      "L": 16,
+      "N": 257,
+      "nonzero_position_offsets": 61,
+      "squared_error_guard_times_N": "416257/87894",
+      "total_integer_weight": 7485696
+    }
+  ],
+  "noncommuting_mse_test": {
+    "coupling_gap": "857/2304",
+    "eigenvalues": [
+      "13/16",
+      "3/16"
+    ],
+    "general_povm_risk": "541/1152",
+    "optimal": "25/256"
+  },
+  "perturbed_pressure_clock": {
+    "bare_exponent_h_star": {
+      "lower_units": 1762747174039086,
+      "unit": "10^-15",
+      "upper_units": 1762747174039087
+    },
+    "bare_variance_VB": {
+      "lower_units": 193312389851667546,
+      "unit": "10^-13",
+      "upper_units": 193312389851667547
+    },
+    "literal_center_coeff_minus_bare": {
+      "lower_units": 15553195977535,
+      "unit": "10^-170",
+      "upper_units": 15553195977536
+    },
+    "literal_h_star_minus_h": {
+      "lower_units": 96656194925833,
+      "unit": "10^-170",
+      "upper_units": 96656194925834
+    },
+    "literal_logN_for_width_one": {
+      "lower_units": 56668326451526,
+      "unit": "10^143",
+      "upper_units": 56668326451527
+    },
+    "literal_stretch_variance": {
+      "lower_units": 19331238985166,
+      "unit": "10^-169",
+      "upper_units": 19331238985167
+    },
+    "literal_width_over_sqrt_logN": {
+      "lower_units": 42007787314556,
+      "unit": "10^-92",
+      "upper_units": 42007787314557
+    }
+  },
+  "replay_sha256": "7d133a081192edecc0a4fd8ddb8b712743bce164156a5c336010be99379532a2",
+  "schema": "bgs-single-copy-gaussian-prediction-cutoff-v1",
+  "scope": "analytic Gibbs chaos, all-POVM asymptotics and the Gaussian shape are not finite simulations; literal onset requires enormous log N"
+}

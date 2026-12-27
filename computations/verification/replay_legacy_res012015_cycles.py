@@ -1,5 +1,7 @@
 if not __debug__:
     raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+if __name__ != '__main__':
+    raise RuntimeError('Run this independent replay as a script.')
 from collections import defaultdict
 from itertools import product
 import sympy as sp

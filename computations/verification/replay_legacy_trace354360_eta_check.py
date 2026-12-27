@@ -13,6 +13,8 @@ Output ../logs/eta_check.json.  Usage: python code/eta_check.py
 """
 if not __debug__:
     raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+if __name__ != '__main__':
+    raise RuntimeError('Run this independent replay as a script.')
 import itertools, json, pathlib, time
 from sympy import factorint, sqrt_mod, symbols, resultant, cyclotomic_poly, primerange
 

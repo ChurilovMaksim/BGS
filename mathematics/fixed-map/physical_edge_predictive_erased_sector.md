@@ -121,5 +121,10 @@ the resulting tracial observable model is exactly the pair
 \(p z+(1-p)\int g\) on \(\mathbb C\oplus L^\infty(dx)\); the pilot produces
 the flag, and subtracting \(\mu_f E_N\) leaves the \((0,f)\) component. This
 is a description in tracial moments/mean-square only, not a simultaneous
-diagonalization in operator norm. The finite-parameter experiment comparison
-and a genuine operator-norm obstruction are separate statements.
+diagonalization in operator norm. A genuine operator-norm obstruction is a separate statement.
+
+## Fixed finite deterministic label experiment
+
+For fixed indicator scores f_i of a finite measurable partition of the future point, let sigma_i^A and sigma_i^C be its subnormalized erased/nonerased preparations. The trace-norm estimate (8) of the cutoff proof gives sigma_i^A = pi_i sigma^A + o(1) in trace norm. By (3), compressing sigma_i^A and sigma_i^C to E_N and I-E_N respectively changes them by o(1) in trace norm (integrate the rank-one estimate with Cauchy--Schwarz). The POVM with effects E_N and (I-E_N)T_N(f_i)(I-E_N) returns an erasure or the revealed bin; the mean classification error on A^c is o(1) by (1) and boundedness. Conversely prepare the normalized common erased state upon erasure and the normalized bin-conditional nonerased state upon the revealed bin, with arbitrary preparation on null-probability bins. The total cq trace-distance error tends to zero since the finite subnormalized weights converge to p*pi_i and (1-p)*pi_i. Thus these two fixed-label experiments approximate one another.
+
+For the mutual information use data processing and the fixed-label conditional-entropy continuity bound. For two cq states rho,sigma at trace distance eps with d labels, their signed difference has positive and negative parts of trace eps, each cq; the common mixture obtained by adding the opposite part and dividing by 1+eps has two flag decompositions. Since 0<=S(X|Q)<=log d, concavity and the classical flag entropy bound give |S(X|Q)_rho-S(X|Q)_sigma| <= eps log d+(1+eps)h_2(eps/(1+eps)). This tends to zero for fixed d, independently of the quantum output dimension. The input prior is fixed, so mutual information also converges. This is not a statement for growing alphabets or arbitrary quantum inputs, nor does reconstruction of probability scores imply exact recovery of a separately randomized detector outcome.

@@ -3,6 +3,8 @@ Input Yc archived, s frozen to stored N12 binary64 values; no proprietary core d
 """
 if not __debug__:
     raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+if __name__ != '__main__':
+    raise RuntimeError('Run this independent replay as a script.')
 from fractions import Fraction as F
 from math import isqrt, factorial,comb
 from pathlib import Path

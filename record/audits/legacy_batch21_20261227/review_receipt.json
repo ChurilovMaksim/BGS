@@ -1,0 +1,25 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "Re-adoption after independent second review; preserves initial partial audit.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-361",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch21_20261227/trace361-second.md",
+      "finite_replay": "computations/verification/replay_legacy_trace361_second.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "For arbitrary odd N>=3, nonzero gaps only. Fully reviewed height, field discriminant, exponent basis and effective transcendence argument with imported Huang/Sert Theorem 5.1; the time-average conclusion applies only far beyond Heisenberg scale. The optional seven-power multiplicity corollary uses TRACE360. No microscopic spacing, universal simple spectrum, or full Lean proof.",
+      "supplemental_audits": [
+        "record/audits/legacy_batch19_20261227/trace361367.md"
+      ],
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace361367_replay.py"
+      ]
+    }
+  ]
+}

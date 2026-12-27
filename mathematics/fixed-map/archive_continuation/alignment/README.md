@@ -2,7 +2,7 @@
 
 **Registry:** BGS-TRACE-356.
 
-**Status:** supplementary analytic result from the 22 November packet, with the
+**Status:** independently re-adopted scoped analytic result after [fixed-time contact reconstruction](../contacts/contact_fixed_time_closure_20261227.md); supplementary result from the 22 November packet, with the
 fixed-time inputs and their verification boundary stated
 [separately](../contacts/README.md). It does not change the status of
 BGS-TRACE-005 or BGS-BGS-001. The [packet's full chapter](BGS_Alignment.tex)

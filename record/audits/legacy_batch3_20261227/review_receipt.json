@@ -45,8 +45,16 @@
       "finite_replay": "computations/verification/replay_legacy_flow005008.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/FlowFiniteAudit.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent reversible drift/control, Girsanov and stopping/Pinsker constants; finite scalar bounds only, no long-time deterministic claim."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent reversible drift/control, Girsanov and stopping/Pinsker constants; finite scalar bounds only, no long-time deterministic claim.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "b6aee0cf38af6268df4d5ff41fb00fab1c6f14f44c055d1bbb1815fe785313bb"
+      }
     },
     {
       "id": "BGS-FLOW-006",
@@ -56,8 +64,16 @@
       "finite_replay": "computations/verification/replay_legacy_flow005008.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/FlowFiniteAudit.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent fixed-harmonic OU convergence and variance, noncircular moment induction and exact radial/trace replay; Lean scalar variance only."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent fixed-harmonic OU convergence and variance, noncircular moment induction and exact radial/trace replay; Lean scalar variance only.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "b6aee0cf38af6268df4d5ff41fb00fab1c6f14f44c055d1bbb1815fe785313bb"
+      }
     },
     {
       "id": "BGS-FLOW-007",
@@ -78,8 +94,16 @@
       "finite_replay": "computations/verification/replay_legacy_loop_fm012013.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/Fm013Constants.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent packet overlap and fixed-clock Gaussian proof with exact periodized Poisson kernel identity; finite determinant and constants in Lean only, no Heisenberg limit."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent packet overlap and fixed-clock Gaussian proof with exact periodized Poisson kernel identity; finite determinant and constants in Lean only, no Heisenberg limit.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "cb8ae2c97bf312133e14382fb1b146648a4a11a3fba78ca5f5e27da076daf488"
+      }
     },
     {
       "id": "BGS-FLOW-008",
@@ -89,8 +113,16 @@
       "finite_replay": "computations/verification/replay_legacy_flow005008.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/FlowFiniteAudit.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent fixed-N fourth-order BCH, Wick and compensation drift/reversible limit; exact algebra and scalar time scaling only."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent fixed-N fourth-order BCH, Wick and compensation drift/reversible limit; exact algebra and scalar time scaling only.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "b6aee0cf38af6268df4d5ff41fb00fab1c6f14f44c055d1bbb1815fe785313bb"
+      }
     },
     {
       "id": "BGS-FLOW-009",
@@ -100,8 +132,16 @@
       "finite_replay": "computations/verification/replay_legacy_flow009012.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/Flow009012Elementary.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent centered slice quotient diffusion, Ito coefficients and exits; Sard applied on smooth slice before invariant quotient. Lean finite chart and budget inequalities only."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent centered slice quotient diffusion, Ito coefficients and exits; Sard applied on smooth slice before invariant quotient. Lean finite chart and budget inequalities only.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "fab0dd193e8ec4b8e58b2375759cd75c0184b334e815829965c2716233c6bcd0"
+      }
     },
     {
       "id": "BGS-FLOW-010",
@@ -111,8 +151,16 @@
       "finite_replay": "computations/verification/replay_legacy_flow009012.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/Flow009012Elementary.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent actual joint weak limit and fourth-Gaussian coefficient, explicit bounded off-chart extension; Lean degree/clock budget only."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent actual joint weak limit and fourth-Gaussian coefficient, explicit bounded off-chart extension; Lean degree/clock budget only.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "fab0dd193e8ec4b8e58b2375759cd75c0184b334e815829965c2716233c6bcd0"
+      }
     },
     {
       "id": "BGS-FLOW-011",
@@ -122,8 +170,16 @@
       "finite_replay": "computations/verification/replay_legacy_flow009012.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/Flow009012Elementary.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent dimension-uniform derivative and polynomial step-size mechanism; finite arithmetic schedule checks only."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent dimension-uniform derivative and polynomial step-size mechanism; finite arithmetic schedule checks only.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "fab0dd193e8ec4b8e58b2375759cd75c0184b334e815829965c2716233c6bcd0"
+      }
     },
     {
       "id": "BGS-FM-014",
@@ -166,8 +222,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace009013.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/TraceFiniteAudit.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent obstruction to simultaneous absolute hierarchy, exact balanced factorial crowding and finite scalar inequalities; correct signed scope."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent obstruction to simultaneous absolute hierarchy, exact balanced factorial crowding and finite scalar inequalities; correct signed scope.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "53403fc3e9fa16383ec4a1ad2b7c75aecf5d7a84f33cf828ddd444a8a7d07b29"
+      }
     },
     {
       "id": "BGS-TRACE-011",
@@ -177,8 +241,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace009013.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/TraceFiniteAudit.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent prime arithmetic and finite cubic lower bounds; exact p239 constituents only in Lean."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent prime arithmetic and finite cubic lower bounds; exact p239 constituents only in Lean.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "53403fc3e9fa16383ec4a1ad2b7c75aecf5d7a84f33cf828ddd444a8a7d07b29"
+      }
     },
     {
       "id": "BGS-TRACE-012",
@@ -188,8 +260,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace009013.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/TraceFiniteAudit.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent folded-quadratic and spectral crowding proof; finite scalar/prime constituents only, no general signed cancellation."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent folded-quadratic and spectral crowding proof; finite scalar/prime constituents only, no general signed cancellation.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "53403fc3e9fa16383ec4a1ad2b7c75aecf5d7a84f33cf828ddd444a8a7d07b29"
+      }
     },
     {
       "id": "BGS-FM-016",
@@ -210,8 +290,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace009013.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/TraceFiniteAudit.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent arithmetic expansion and uniform channel-gap scope, exact SL2 ranks; theorem uses even-parity sector of odd dimension, not odd parity. Lean finite scalar gap cases only."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent arithmetic expansion and uniform channel-gap scope, exact SL2 ranks; theorem uses even-parity sector of odd dimension, not odd parity. Lean finite scalar gap cases only.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "53403fc3e9fa16383ec4a1ad2b7c75aecf5d7a84f33cf828ddd444a8a7d07b29"
+      }
     },
     {
       "id": "BGS-FLOW-012",
@@ -221,8 +309,16 @@
       "finite_replay": "computations/verification/replay_legacy_flow009012.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/Flow009012Elementary.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent arbitrary bounded-trace initial transient and relaxation comparison; narrow finite exponents and bounds only, no deterministic removal."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent arbitrary bounded-trace initial transient and relaxation comparison; narrow finite exponents and bounds only, no deterministic removal.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "fab0dd193e8ec4b8e58b2375759cd75c0184b334e815829965c2716233c6bcd0"
+      }
     },
     {
       "id": "BGS-FLOW-013",
@@ -265,8 +361,16 @@
       "finite_replay": "computations/verification/replay_legacy_flow013016.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/FlowTransportFiniteAudit.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent flat jets, positive action defect, Casimir and entropy barriers; finite Casimir and scalar barriers only."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent flat jets, positive action defect, Casimir and entropy barriers; finite Casimir and scalar barriers only.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "189178ebf6415a422ccec982df9b72f8c0bbb70334a3d91b5dc9cc2726ce5de1"
+      }
     },
     {
       "id": "BGS-FLOW-016",
@@ -320,8 +424,16 @@
       "finite_replay": "computations/verification/replay_legacy_flow017021.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/Flow017021Elementary.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent growing stable neutral degree and exact cut-and-join class counts, log-rate and local pair heat-inverse obstruction; finite scalar arithmetic in Lean, not the full asymptotic proof."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent growing stable neutral degree and exact cut-and-join class counts, log-rate and local pair heat-inverse obstruction; finite scalar arithmetic in Lean, not the full asymptotic proof.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "4ab48430be36e236b9d2eceecc62b1a4b96f0a16ecc733b1c71aecfe13704078"
+      }
     },
     {
       "id": "BGS-FLOW-021",
@@ -331,8 +443,16 @@
       "finite_replay": "computations/verification/replay_legacy_flow017021.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/Flow017021Elementary.lean",
-      "lean_status": "exact_head_CI_required",
-      "scope": "Independent exact fixed-degree stable Heisenberg pair heat compensation, hook Gram, Wick coefficients and exponent normalization; actual-start superpolynomial smoothed mean only, not unsmoothed deterministic form-factor limit."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Independent exact fixed-degree stable Heisenberg pair heat compensation, hook Gram, Wick coefficients and exponent normalization; actual-start superpolynomial smoothed mean only, not unsmoothed deterministic form-factor limit.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "4ab48430be36e236b9d2eceecc62b1a4b96f0a16ecc733b1c71aecfe13704078"
+      }
     },
     {
       "id": "BGS-FM-018",

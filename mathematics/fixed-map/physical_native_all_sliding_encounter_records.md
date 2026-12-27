@@ -74,6 +74,8 @@ Choose \(q>\log4+a+d+1\), then choose \(k\) for (4). Since \(r\to\infty\), (7) i
 
 ## 4. A whole-record density consequence and its sharp scope
 
+In the density estimate (8), assume the horizon m is at least r. The general record-count bound (1) is unchanged.
+
 For a path retained by the all-good restriction, take exact equality encounters, or the same full global sets in every window. Fix \(1\le h\le r\), and divide the possible left endpoints \(0,\ldots,m-1\) into batches of \(r-h+1\) consecutive integers (the last batch may be shorter). All contacts of lag at most \(h\) whose left endpoint lies in any one batch starting at \(u\) belong to \([u,\min(m,u+r)]\), which fits into a length-\(r\) window if \(m\ge r\). That window's encounter graph has at most \(2J\) nonisolated vertices. Hence the number of vertices in the *entire* record with a partner at lag at most \(h\) is at most
 \[
  2J\left\lceil m/(r-h+1)\right\rceil.                                \tag{8}

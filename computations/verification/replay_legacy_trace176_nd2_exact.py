@@ -1,5 +1,7 @@
 if not __debug__:
     raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+if __name__ != '__main__':
+    raise RuntimeError('Run this independent replay as a script.')
 from sympy import Matrix,isprime,primitive_root
 from math import gcd,lcm
 from itertools import product

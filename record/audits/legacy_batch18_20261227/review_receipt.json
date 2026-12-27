@@ -34,8 +34,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace297303_replay.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/LegacyAuditPositivePart.lean",
-      "lean_status": "pending_exact_ci_build",
-      "scope": "Conditional v4 assembly repaired using max(0,L_p)^2; same subsequence must have B_p>=kappa. No unconditional result."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Conditional v4 assembly repaired using max(0,L_p)^2; same subsequence must have B_p>=kappa. No unconditional result.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "e32f9d6fe26757706765ba2b8fe91703f0fa52cd6385d1b4645eecc25deea842"
+      }
     },
     {
       "id": "BGS-TRACE-300",
@@ -211,7 +219,7 @@
       "finite_replay_status": "PASS",
       "lean_constituent": null,
       "lean_status": "no_new_lean_constituent",
-      "scope": "Exact Pell complementary factor properties, odd prime p\u22603 for 7 divisibility."
+      "scope": "Exact Pell complementary factor properties, odd prime p≠3 for 7 divisibility."
     },
     {
       "id": "BGS-TRACE-316",
@@ -320,8 +328,16 @@
       "finite_replay": "computations/verification/replay_legacy_trace318325_replay.py",
       "finite_replay_status": "PASS",
       "lean_constituent": "formalization/Bgs/LegacyAuditPositivePart.lean",
-      "lean_status": "pending_exact_ci_build",
-      "scope": "Conditional v5 assembly repaired via positive part and same-subsequence B_p margin; background interplay and additive budgets open."
+      "lean_status": "PASS_EXACT_COMPILED_CONSTITUENT_NOT_WHOLE_CLAIM",
+      "scope": "Conditional v5 assembly repaired via positive part and same-subsequence B_p margin; background interplay and additive budgets open.",
+      "lean_ci": {
+        "tested_head": "729cc8dddb079a4befa0193ef31cbf48204b5132",
+        "workflow_run": 52057631628,
+        "job_id": 160963174557,
+        "step": "Install Lean and compile all active finite formal certificates",
+        "conclusion": "success",
+        "source_sha256": "e32f9d6fe26757706765ba2b8fe91703f0fa52cd6385d1b4645eecc25deea842"
+      }
     }
   ]
 }
