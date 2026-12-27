@@ -1,0 +1,50 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": false,
+  "note": "Exact source and independent arithmetic analytic+finite PASS. Own finite replay and scoped Std-only Lean PASS; await root and second analytic audit before integration, no zero-centered gap proof.",
+  "claims": [
+    {
+      "id": "1806",
+      "proof": "native-broad-survivor-marginals-and-moving-gap-reduction.md",
+      "title": "Actual broad monitored tensor survivor marginal flatness and conditional reduction of all moving two-copy gaps to zero center",
+      "dependencies": [
+        "1293",
+        "1296",
+        "1317",
+        "1551",
+        "1603",
+        "1613",
+        "1700",
+        "1800"
+      ],
+      "boundary": "Literal fixed physical tau=10^-80, N=41^n, degree two (Part A analogous fixed r with fixed strict cutoff buffer), actual real T-track centers, physical total-label hard moving masks. Unconditional rectangular sqrt reduced-density HS Lipschitz and one-copy phase-uniform joint gap/weighted first-exit control give each one-leg unnormalized trace marginal middle-time mean squared deficiency <=C log²N (D/m+m^-2+eta), eta=polylog-arbitrarily-small + inverse power, D actual projection loss. For each fixed normalized deficiency threshold and fixed survival floor, only O(log²N) anomalous dates; adaptive low-rank leg marginals negligible on average. Arbitrary orthogonal subprojections allowed in Part A. Conditional Part B: if actual zero-centered degree-2 complementary hard half-gap at polylog t0 is established, finite-winding Fejer and exact entangled total Husimi convolution give phase-uniform collective joint gap c/(t0+log N). Both |F| and |F*| near Haar Sym/Alt algebra tested by block-normalized trace identity and actual nonzero basis anchor means, padded gate yields all real true-track whole-mask complement C exp(-cm/(t0+logN)^2), exact Haar scalar-algebra lane and nonzero offset extinction. Together with 1800 this reduces actual full-cover compatible all-deck Haar-2 to zero-centered only. No zero-centered high-sector quantitative gap or nonpair closure proved, no individual pinned trace, local law or BGS universality. Independent exact quantum convolution finite checks separate from analytic proof; no full Lean formalization.",
+      "evidence": [
+        "audit-native-broad-survivor-marginals-arithmetic.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-broad-survivor-moving-reduction-replay.py",
+          "dest": "verify_neumann_native_broad_survivor_moving_reduction.py"
+        },
+        {
+          "file": "audit-native-broad-survivor-marginals-arithmetic-replay.py",
+          "dest": "verify_neumann_native_broad_survivor_marginals_independent.py"
+        }
+      ],
+      "lean": [
+        "BroadSurvivorMovingFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    }
+  ],
+  "archival_evidence": {},
+  "sha256": {
+    "native-broad-survivor-marginals-and-moving-gap-reduction.md": "e488fd0e3e3bb0a5e1e03816d8fefef80ae2c69087992ec3940ff30e0de26b2c",
+    "audit-native-broad-survivor-marginals-arithmetic.md": "6fc8bec9de6d52f75874826504b65979bb3416c12a4d13cb8db6f8ccab08c3f2",
+    "native-broad-survivor-moving-reduction-replay.py": "c0887837cb7f983bf2ddbd6286af2d2af74c07ae7642f1b73134f8f04b13e1e8",
+    "audit-native-broad-survivor-marginals-arithmetic-replay.py": "94cbd22b28373bad6abf5714af7c71f9d9a2cb947830e35812387d45ec91a03b",
+    "BroadSurvivorMovingFinite.lean": "fb3234192f5d51351fb72c695ebc1a037b31773c7902396d1b42086540f9a680"
+  }
+}

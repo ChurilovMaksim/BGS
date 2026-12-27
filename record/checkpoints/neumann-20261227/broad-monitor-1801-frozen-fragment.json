@@ -1,0 +1,45 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": true,
+  "claims": [
+    {
+      "id": "1801",
+      "proof": "native-broad-monitor-exact-logarithmic-leakage.md",
+      "title": "Literal all-offset coherent broad total-label monitored strict logarithmic leakage at every nonzero algebraic strength",
+      "dependencies": [
+        "1792",
+        "1603",
+        "1800"
+      ],
+      "boundary": "Actual literal 32-mode mixed generator on N=41^n, any fixed balanced tensor degree r>=1 and broad adapted radius R=1024r tau N (tau=10^-80) or any fixed positive R/N with 9<=R and 8 sqrt(2) R<N; integer H>log_lambda(2R^2), 2H+1<T_N=5*41^(n-1). Full coherent extended moving-mask compression on every starting offset and complement of exact degree-r collective Haar invariants has strictly positive norm loss in 2H+1=O(log N) steps at every real nonzero algebraic s, including actual s=N tau. Finite small-s rank witness from isolated native signed carrier space-time characteristic at two consecutive dates, bare no-wrap exits, and collective Weyl Lie generation; algebraic exponential-polynomial Gram/Lindemann-Weierstrass transfers exact injectivity, not perturbative norm size, to algebraic pin. No dimension-uniform leakage size or effective useful metric bound, no inverse-power/half-gap or quantitative layer-cake readout, no coherent Heisenberg trace or BGS resolution. Explicit novelty credit TRACE1317 earlier quantitative one-copy, TRACE1259/1286 logarithmic quasimodes, TRACE659/1281 dephased gaps; not dephased Markov powers.",
+      "evidence": [
+        "audit-native-broad-monitor-exact-logarithmic-leakage-alt.md",
+        "audit-native-broad-monitor-exact-logarithmic-leakage-deck.md",
+        "audit-native-broad-monitor-exact-logarithmic-leakage-neumann.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-broad-monitor-exact-logarithmic-leakage-replay.py",
+          "dest": "verify_neumann_native_broad_monitor_exact_logarithmic_leakage.py"
+        }
+      ],
+      "lean": [
+        "BroadMonitorExactLeakageFinite"
+      ],
+      "companions": [],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ]
+    }
+  ],
+  "archival_evidence": {},
+  "sha256": {
+    "native-broad-monitor-exact-logarithmic-leakage.md": "0fdcc8041128ce7e6b0ad8d9b06df511d56c919241426c8b9bdddf4c05b6f145",
+    "audit-native-broad-monitor-exact-logarithmic-leakage-alt.md": "6f1b685e5af21ce40cd4ff4cd3164489408ec57dc2714309e193d0ca50da585c",
+    "audit-native-broad-monitor-exact-logarithmic-leakage-deck.md": "2b05b64e9bdd66c7e741624f5f5e48f1d3682f40671531ae2bc899de8470d1e5",
+    "audit-native-broad-monitor-exact-logarithmic-leakage-neumann.md": "fc4bdf1cc573f43f9285decacff969f6b006993780ceb740dc440b13756f77e0",
+    "native-broad-monitor-exact-logarithmic-leakage-replay.py": "2f372e3cb6eaa72c75aae64da4cde5a5cbda890c0e04d9db44e8a6d74935fa40",
+    "BroadMonitorExactLeakageFinite.lean": "faf55b657252da22b699d3cccedf43b483407d6ce74fcdb88ee9aedd5bbd7059"
+  }
+}
