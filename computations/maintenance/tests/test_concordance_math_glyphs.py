@@ -20,5 +20,10 @@ class ConcordanceMathGlyphs(unittest.TestCase):
                          r"\ensuremath{\theta}\ensuremath{\Theta}")
 
 
+    def test_uppercase_psi_and_nary_sum(self):
+        self.assertEqual(tex("Ψ∑"),
+                         r"\ensuremath{\Psi}\ensuremath{\sum}")
+
+
 if __name__ == "__main__":
     unittest.main()
