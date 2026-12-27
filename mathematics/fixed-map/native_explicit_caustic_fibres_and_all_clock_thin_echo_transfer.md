@@ -5,7 +5,7 @@
 ### Explicit gradient-fibre classification and the vertical-frequency caustic strip
 
 The finite-caustic graph recurrence argument above does not require knowing the individual gradient fibres. For the literal symbol one can further classify them exactly, giving a separate useful localization statement. Let $S=\Phi_\tau/\tau$ be the normalized actual mixed action and write $$g=A(q)+B(q)\cos(2\pi p-\alpha_0),\qquad
- B(q)=F(q)^2/25,\quad F(q)=\cos(7\pi q)\sin(\pi q).$$ Let $q_j$ denote the finitely many simple zeros of F. The only positive-dimensional fibres of $\nabla S$ are the vertical invariant lines $q=q_j$, each of constant gradient $(A'(q_j),0)$. Moreover for the true centered kick coefficients $c_{k,l}(K_N)$, where $l$ is the Fourier frequency dual to p, there are fixed positive $\eta,\eta'$ such that $$\sup_{|l|\ge R}|c_{k,l}(K_N)|
+ B(q)=F(q)^2/25,\quad F(q)=\cos(7\pi q)\sin(\pi q).$$ Let $q_j$ denote the finitely many simple zeros of F. The only connected positive-dimensional fibre components of $\nabla S$ are the vertical invariant lines $q=q_j$, each of constant gradient $(A'(q_j),0)$. Moreover for the true centered kick coefficients $c_{k,l}(K_N)$, where $l$ is the Fourier frequency dual to p, there are fixed positive $\eta,\eta'$ such that $$\sup_{|l|\ge R}|c_{k,l}(K_N)|
        \le C_\tau N^{-1/2}(R^{-\eta}+N^{-\eta'}),
                   \qquad 1\ll R\le N/2 .
  \label{eq:explicit-vertical-caustic-localization}$$ Thus the borderline $N^{-1/2}$ kick amplitudes are confined to arbitrarily slowly growing vertical-frequency strips.
