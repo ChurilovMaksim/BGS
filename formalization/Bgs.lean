@@ -602,3 +602,5 @@ import Bgs.LegacyBispectrumWeightedCharacter
 import Bgs.LegacyMarkovFibreCardinality
 import Bgs.LegacyHammingDomain
 import Bgs.LegacyCriticalSquarefree
+
+import Bgs.LegacyPhysicalMaskArithmetic

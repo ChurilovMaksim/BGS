@@ -2,13 +2,13 @@
 
 Registry: **BGS-TRACE-658**. Independently checked internally; no external refereeing.
 
-> Independent 27 December audit: the full physical positive compound-run crossover is **verification-pending**. The global entropy, square-root and critical-triple companion bounds and finite arithmetic controls were checked, but the required compound-run proof Q (actual local masses, uniqueness, continuous density, uniform growing profiles) is not available in the accessible source record. See the [independent audit](../../record/audits/legacy_batch38_20261227/trace655661.md). Do not infer the complete Poisson onset until this analytic input is supplied.
+> Independent 27 December audit restoration: the missing historical input has been replaced by a [complete reconstruction](physical_native_positive_compound_run_reconstruction.md), independently reviewed in the [second proof audit](../../record/audits/legacy_batch95_20261227/trace658-second-review.md). The earlier [partial disposition](../../record/audits/legacy_batch38_20261227/trace655661.md) is preserved for provenance. The proof is restored only in its registered scope; the canonical unmarked statistic remains open.
 
-12 December 2026. **Scoped project proof**, contingent on the strict global entropy gap G = **bgs_20261212_dense_phase_global_entropy_gap.md**, the square-root comparison D = **bgs_20261212_dense_phase_square_root_triples.md**, and Q, C there. This concerns the actual positive ensemble and its relative signed cancellation, not a relative formula for a signed main term.
+12 December 2026. **Scoped project proof**, contingent on the strict global entropy gap G = **bgs_20261212_dense_phase_global_entropy_gap.md**, the square-root comparison D = **bgs_20261212_dense_phase_square_root_triples.md**, and the critical-triple companion C, with all missing Q interfaces supplied by [physical_native_positive_compound_run_reconstruction.md](physical_native_positive_compound_run_reconstruction.md). For upper bounds on original minimal schedules the short-gap cutoff is 101J, while canonical terminal lower layouts have gaps at least 100J; fixed forest constants are enlarged accordingly. This concerns the actual positive ensemble and its relative signed cancellation, not a relative formula for a signed main term.
 
 ## P1. Statement
 
-Use \(T_k,U_k\) from Q on the literal fixed-coupling map at any fixed \(R>0\), odd \(N\to\infty,\ m\asymp N\). For real \(t>0\) put
+Let \(b(E)\) denote the minimum cyclic break count over perfect matchings of the labelled metric incidence matrix, with infinity when none exists. Let \(T_k=\sum_{b(E)=k}\overline{\beta(x)}\beta(y)\) and \(U_k=\sum_{b(E)=k}|\beta(x)\beta(y)|\), over all rooted ordered pairs. Use these on the literal fixed-coupling map at any fixed \(R>0\), odd \(N\to\infty,\ m\asymp N\). For real \(t>0\) put
 \[
  z=t\sqrt N/m,\qquad w=V_2 t^2/2,\qquad \mu=V_3 t^3/(3\sqrt N).
 \]

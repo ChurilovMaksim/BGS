@@ -2,8 +2,8 @@
 
 At the frozen historical snapshot ending in TRACE-1525, all 1589 claim entries have an explicit independent disposition.
 
-- Scoped analytic/refutation PASS: 1,531 (including conditional results in their stated domain and one verified refutation).
-- Partial checks: 13 (not promoted to complete verification).
+- Scoped analytic/refutation PASS: 1,534 (including conditional results in their stated domain and one verified refutation).
+- Partial checks: 10 (not promoted to complete verification).
 - Status-only open/pending: 45.
 - Untouched or missing current direct-source snapshots: 0.
 - Compiled source-identical Lean constituent links: 705 across 572 reviewed claims (not full formalization).
@@ -22,9 +22,10 @@ The canonical original Heisenberg-scale BGS target remains open. The complete sc
 - **BGS-TRACE-327**: Analytic telescoping/Gronwall and tail proof reviewed; required original spectral/anchor arrays unavailable. [Receipt](../legacy_batch19_20261227/review_receipt.json).
 - **BGS-TRACE-335**: Two-sided projection conversion algebra and archived 1350 coded/1560 jobs scalar bounds; no fresh raw Arb chain. [Receipt](../legacy_batch19_20261227/review_receipt.json).
 - **BGS-TRACE-340**: Partial original P2 source missing; exact factorization conditional on M, inherited KP constants. [Receipt](../legacy_batch19_20261227/review_receipt.json).
-- **BGS-TRACE-639**: Exact general finite cardinal injection for the conditional additive menu; missing physical phase module and relay remain pending. [Receipt](../legacy_batch47_20261227/review_receipt.json).
-- **BGS-TRACE-641**: Same-radius local opposite signs verified. Near-linear explicit disjoint combinatorial masks need absent first-schedule bad-mark estimate Y; conditional repair only. 644 independently derives its natural minimum-break signs without this palette. [Receipt](../legacy_batch36_20261227/review_receipt.json).
-- **BGS-TRACE-658**: Positive uncut natural triple crossover: essential compound-run source Q unavailable, actual V_z mass, uniqueness and growing profile not established by fixed/log results; pending complete proof. [Receipt](../legacy_batch38_20261227/review_receipt.json).
+
+## Independent restoration of three missing analytical modules
+
+TRACE-639, TRACE-641 and TRACE-658 have now been independently reconstructed and second-reviewed within their original narrow scopes. See [proof-restoration packet](../legacy_batch95_20261227/review_receipt.json). Finite guards and Lean constituents are not substitutes for the analytic proofs.
 
 ## Reproduction and evidence
 
