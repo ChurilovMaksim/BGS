@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1832 registered claims; latest TRACE: BGS-TRACE-1917.**
-Proved at stated scope: 1761; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**1839 registered claims; latest TRACE: BGS-TRACE-1924.**
+Proved at stated scope: 1768; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1924](mathematics/fixed-map/native_static_microscopic_energy_permutation_pair_gap.md) | Uniform static microscopic energy-permutation graph gap and varying relabeled histories | proved |
+| [BGS-TRACE-1923](mathematics/fixed-map/native_static_nonsingleton_partition_calendar_gap.md) | Actual static no-singleton equality partition calendar contraction and union deletion | proved |
+| [BGS-TRACE-1922](mathematics/fixed-map/native_collective_total_hop_high_high_trace_rank.md) | Actual collective total-hop near-peripheral rank and right singular delocalization | proved |
+| [BGS-TRACE-1921](mathematics/fixed-map/native_half_density_winding_reciprocal_barrier.md) | Actual half-density winding absolute mass and reciprocal-energy Wiener barrier | proved |
+| [BGS-TRACE-1920](mathematics/fixed-map/native_growing_carrier_quotient_phase_law.md) | Native majority-good growing physical signed clock carrier and quotient phase law | proved |
+| [BGS-TRACE-1919](mathematics/fixed-map/separated_weight_multishore_monitor_and_coarse_obstruction.md) | Separated multishore native monitor gap, varying sparse exact calendars and coarse-width obstruction | proved |
+| [BGS-TRACE-1918](mathematics/fixed-map/native_static_exterior_same_label_pair_gap.md) | Uniform native same-energy-label pair gap and static exterior signed repeat deletion | proved |
 | [BGS-TRACE-1917](mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md) | Uniform collective total-hop classical gap and native quantum near-survivor delocalization in both swap charts | proved |
 | [BGS-TRACE-1916](mathematics/fixed-map/rankfree_balanced_centralizer_coarse_coset.md) | Rank-free native cancellation for unrestricted balanced integral centralizer coefficients | proved |
 | [BGS-TRACE-1915](mathematics/fixed-map/native_power_weighted_phase_and_complex_winding_decoder.md) | Actual power-weighted root phase equidistribution and complex winding phase decoding | proved |
@@ -137,13 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1911](mathematics/fixed-map/actual_macroblock_pair_wire_heisenberg_deletion.md) | Heisenberg raw repeated macroblock equality patterns with arbitrary chronological crossings | proved |
 | [BGS-TRACE-1910](mathematics/fixed-map/native_generic_clock_winding_information.md) | Generic-clock native full winding intensity decoding and entropy | proved |
 | [BGS-TRACE-1909](mathematics/fixed-map/native_equal_offset_all_power_semiclassical_gap.md) | Heisenberg-relevant native equal-offset pair norm gap at critical 2/3 exponent | proved |
-| [BGS-TRACE-1908](mathematics/fixed-map/rankfree_sparse_large_coarse_coset_cancellation.md) | Rank-free sparse native network cancellation modulo arbitrary low-exponent coarse subgroups | proved |
-| [BGS-TRACE-1907](mathematics/fixed-map/native_equal_offset_backward_direct_stripe_gap.md) | Direct backward-stripe N^-2 two-step norm gap of native equal-offset pair transfer | proved |
-| [BGS-TRACE-1906](mathematics/fixed-map/rankfree_sparse_polynomial_native_network_cancellation.md) | Rank-free raw distinct-primitive cancellation for sparse Laurent-polynomial toral constraints | proved |
-| [BGS-TRACE-1905](mathematics/fixed-map/fine_gcd_rankfree_coarse_coset_cancellation.md) | Rank-free native raw coarse-coset cancellation with exact primitive distinctness | proved |
-| [BGS-TRACE-1904](mathematics/fixed-map/fine_gcd_all_order_native_marked_network_cancellation.md) | Rank-free all fixed-order raw native cancellation for marked monomial networks | proved |
-| [BGS-TRACE-1903](mathematics/fixed-map/native_balanced_probe_cumulants.md) | Actual balanced physical phase-probe connected cumulants and signed local tightness | proved |
-| [BGS-TRACE-1902](mathematics/fixed-map/native_equal_offset_polynomial_norm_gap.md) | Explicit polynomial two-step native equal-offset pair-only norm gap | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

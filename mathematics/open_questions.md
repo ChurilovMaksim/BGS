@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+28 December tenth wave: actual static complex-square signed gap, separated multishore and sparse varying monitors, no-singleton static partition switches, growing balanced physical clock carrier, half-density reciprocal barrier, and collective rank/delocalization. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December ninth wave: phase-robust arbitrary difference calendars, growing-clock winding decoder, independent two-probe variance of the actual native canonical band, power-weighted phase laws and balanced centralizer coarse cosets. Native full signed target remains open; see exact scope in claims registry.
 
 
