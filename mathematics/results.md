@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December seventh wave: rank-free coarse offset and sparse Laurent-network raw distinct-primitive cancellation, and explicit N^-2 native equal-offset pair norm gap. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December sixth wave addendum: rank-free all-order actual marked raw monomial-network cancellation, arbitrary independent clocks and distinct primitive strata. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1161,7 +1164,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1819 registered claims: 1748 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1822 registered claims: 1751 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1328,7 +1331,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1709 claims)
+### TRACE family (1712 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3041,5 +3044,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1902` | **PROVED** | Explicit polynomial two-step native equal-offset pair-only norm gap |
 | `BGS-TRACE-1903` | **PROVED** | Actual balanced physical phase-probe connected cumulants and signed local tightness |
 | `BGS-TRACE-1904` | **PROVED** | Rank-free all fixed-order raw native cancellation for marked monomial networks |
+| `BGS-TRACE-1905` | **PROVED** | Rank-free native raw coarse-coset cancellation with exact primitive distinctness |
+| `BGS-TRACE-1906` | **PROVED** | Rank-free raw distinct-primitive cancellation for sparse Laurent-polynomial toral constraints |
+| `BGS-TRACE-1907` | **PROVED** | Direct backward-stripe N^-2 two-step norm gap of native equal-offset pair transfer |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

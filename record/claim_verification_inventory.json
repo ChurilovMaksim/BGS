@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "f0c057821d9b79371d22fc54b54cb13789e15d71",
+  "source_blob_sha": "fae0a2590d3b6906f875bf8a23c7eaf1cc05ac4e",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -70768,6 +70768,117 @@
       ],
       "receipt_counts": {
         "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1905",
+      "title": "Rank-free native raw coarse-coset cancellation with exact primitive distinctness",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Extends rank-free all-order raw selected monomial networks to coarse affine cosets with exponentially many actual accessible offsets on admissible generic clock tuples with a nonempty hidden set, a feasible visible assignment, and no extra constraints restricting hidden slots. Visible isolated root exact exponential L1 under quotient Fourier; exact primitive distinct partitions preserve the bound. No arbitrary all-offset union or unmarked BGS.",
+      "evidence": [
+        "evidence/research/hilbert_seventh_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/coherent/rankfree_coarse_sparse_independent_audit.md",
+        "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/handoff/coarse-replay.txt",
+        "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/handoff/coarse-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_rankfree_coarse_coset.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/RankfreeCoarseCosetFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1906",
+      "title": "Rank-free raw distinct-primitive cancellation for sparse Laurent-polynomial toral constraints",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Rank-free arbitrary fixed-complexity integer Laurent block coefficients, one sub-N/logN log-determinant row per column, no block bases. Exact bounded-order conditional character energy, fine gcd counting and largest-gap fused pair determinant with unique collapsed lag imply O(log^{2s−2}N/N) raw marked cancellation including all genuine primitive equality strata. Fixed sparsity, nonzero column, determinant conditions essential; no unmarked BGS.",
+      "evidence": [
+        "evidence/research/hilbert_seventh_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/coherent/rankfree_coarse_sparse_independent_audit.md",
+        "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/coherent/coarse_sparse_independent_replay.txt",
+        "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/root/rankfree_sparse_polynomial_replay.txt",
+        "evidence/research/hilbert_seventh_wave_20261228/originals/seventh-wave/root/rankfree_sparse_polynomial_lean_replay.txt",
+        "evidence/research/hilbert_seventh_wave_20261228/originals/audits/audit_rankfree_sparse_polynomial_native_network_cancellation.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_rankfree_sparse_polynomial_native_network.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/RankfreeSparseNetworkFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1907",
+      "title": "Direct backward-stripe N^-2 two-step norm gap of native equal-offset pair transfer",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Exact actual native two-step same-coordinate-offset compression on two one-copy traceless factors, all sufficiently large odd N: norm≤1−10^-200 N^-2 by direct backward chronological stripes, rational coefficient separation, unimodular one-shore primitive reconstruction and weighted error absorption. No long Fourier extraction cost; sufficient decay at polynomially late N²logN scale, not Heisenberg-time gap or full spectral law.",
+      "evidence": [
+        "evidence/research/hilbert_seventh_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_seventh_wave_20261228/originals/audits/audit_native_equal_offset_backward_direct_stripe_gap.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_equal_offset_backward_direct_stripe_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeEqualOffsetBackwardDirectStripeGapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 2,
         "verifiers": 1,
         "formalization": 1
       },

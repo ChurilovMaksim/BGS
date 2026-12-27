@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1819 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1904.**
-Доказано в заявленном объёме: 1748; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1822 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1907.**
+Доказано в заявленном объёме: 1751; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1907](mathematics/fixed-map/native_equal_offset_backward_direct_stripe_gap.md) | Direct backward-stripe N^-2 two-step norm gap of native equal-offset pair transfer | proved |
+| [BGS-TRACE-1906](mathematics/fixed-map/rankfree_sparse_polynomial_native_network_cancellation.md) | Rank-free raw distinct-primitive cancellation for sparse Laurent-polynomial toral constraints | proved |
+| [BGS-TRACE-1905](mathematics/fixed-map/fine_gcd_rankfree_coarse_coset_cancellation.md) | Rank-free native raw coarse-coset cancellation with exact primitive distinctness | proved |
 | [BGS-TRACE-1904](mathematics/fixed-map/fine_gcd_all_order_native_marked_network_cancellation.md) | Rank-free all fixed-order raw native cancellation for marked monomial networks | proved |
 | [BGS-TRACE-1903](mathematics/fixed-map/native_balanced_probe_cumulants.md) | Actual balanced physical phase-probe connected cumulants and signed local tightness | proved |
 | [BGS-TRACE-1902](mathematics/fixed-map/native_equal_offset_polynomial_norm_gap.md) | Explicit polynomial two-step native equal-offset pair-only norm gap | proved |
@@ -141,9 +144,6 @@ $$
 | [BGS-TRACE-1894](mathematics/fixed-map/native_bare_action_low_modes_and_fractional_charge_instability.md) | Actual bare-action low-mode annihilation and fractional charge instability | proved |
 | [BGS-TRACE-1893](mathematics/fixed-map/ordered_kraus_wire_dense_repetition_cancellation.md) | Ordered Kraus-wire cancellation with causal and factorized noncausal masks | proved |
 | [BGS-TRACE-1892](mathematics/fixed-map/local_gibbs_shadow_packing.md) | Weighted local Gibbs shadow packing for every normalized mixing Hölder potential | proved |
-| [BGS-TRACE-1891](mathematics/fixed-map/digit_matching_evacuation.md) | Sharp conditional native valuation-digit matching cost and crowded-source evacuation | proved |
-| [BGS-TRACE-1890](mathematics/fixed-map/native_transport_profile_flux.md) | Exact native short-match profile, flux escape and protected first harmonic | proved |
-| [BGS-TRACE-1889](mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md) | Native relative K, unique entropy-maximal joining and strict dimension/collision gap | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

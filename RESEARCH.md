@@ -1,5 +1,8 @@
 # BGS research brief
 
+28 December seventh wave: rank-free coarse offset and sparse Laurent-network raw distinct-primitive cancellation, and explicit N^-2 native equal-offset pair norm gap. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December sixth wave addendum: rank-free all-order actual marked raw monomial-network cancellation, arbitrary independent clocks and distinct primitive strata. Native full signed target remains open; see exact scope in claims registry.
 
 

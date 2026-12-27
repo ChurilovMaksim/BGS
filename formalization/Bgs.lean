@@ -844,3 +844,7 @@ import Bgs.CriticalTwoBasisClockComponentEnergyFinite
 
 import Bgs.FineGcdAllOrderMarkedNetworkFinite
 import Bgs.NativeEqualOffsetThreeClockPositionGapFinite
+
+import Bgs.NativeEqualOffsetBackwardDirectStripeGapFinite
+import Bgs.RankfreeCoarseCosetFinite
+import Bgs.RankfreeSparseNetworkFinite
