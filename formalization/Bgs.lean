@@ -616,3 +616,7 @@ import Bgs.NativeUnequalChronologicalFinite
 import Bgs.Trace307ScalarStability
 
 import Bgs.Trace223NeumannDyadic
+
+import Bgs.Trace212QuadraticPhase
+
+import Bgs.Trace212CompositeGauss

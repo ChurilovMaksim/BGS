@@ -194,3 +194,7 @@ All four actual E0,E2,E4,E6 rest contours freshly rebuilt and certified |z|<1 at
 ### Fresh strict V2 contour (27 December 2026)
 
 Full fresh actual V2 (D=6762) reconstruction using resource-bounded streamed storage, exact original CA-fp Arb entry and operator premises; actual midpoint and radius both byte-identical to archive. Fresh 17 anchors (1–16 and 24), nonnormal product rounding and actual radii, strict p=24 contour R=1.45, F<0.871416<1; independent Fraction redecision and exact input/code/log SHA checks. All four E plus V2 now 5/8 freshly certified. V0,V4,V6 still pending; no full fresh TRACE208 promotion or new Line H theorem. [Complete independent V2 report](../../record/audits/legacy_batch101_20261227/trace208-v2-fresh.md).
+
+### Fresh strict V4 contour (27 December 2026)
+
+Full fresh actual V4 (D=6762) reconstruction using resource-bounded streamed storage, exact original CA-fp Arb entry and operator premises; actual midpoint and radius both byte-identical to archive. Fresh 21 anchors (1–20 and 24), nonnormal product rounding and actual radii, strict p=24 contour R=1.45, F<0.859534<1; independent Fraction redecision and exact input/code/log SHA checks. All four E plus V2 and V4 now 6/8 freshly certified. V0,V6 still pending; no full fresh TRACE208 promotion or new Line H theorem. [Complete independent V4 report](../../record/audits/legacy_batch103_20261227/trace208-v4-fresh.md).

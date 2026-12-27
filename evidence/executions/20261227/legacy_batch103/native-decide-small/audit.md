@@ -1,0 +1,9 @@
+# Small historical native_decide replacements
+
+Three full source files are proposed minimally changed copies, not extra competing modules; only import broadened from Std to Mathlib, closed numerical proofs replaced and #print axioms disclosure added. No repo edits.
+
+- DegreeZeroGuard, TRACE700/703, seven_calibration: exact rational 187432/114095, source physical_native_degree_zero_uniform_kick_crossover.md lines 375,408 and packet true complement line57. Replace native_decide with norm_num. Existing generic divisibility/adjugate/phase exponent proofs unchanged. Does not formalize actual finite-map complement.
+- ResonantInteriorGuard, TRACE704/705: exact rational one-date and diagonal two-date bareSeries values, physical_native_resonant_two_date_compensation.md lines 173,252 and central star weight 192/343 in physical_native_interior_central_star.md line43. Replace the two bareSeries native_decide with norm_num [bareSeries], and scalar_return_star_weight with norm_num. Existing clock_pair proof unchanged.
+- ActivationLawGuard, TRACE707/708: finite harmonic derivative margins 4.2−3.88=.32 and 39.2−31.4=7.8, physical_native_interior_activation_law.md lines266–269; two-circles source uses related 39.2 curvature. Replace native_decide with constructor <;> norm_num. Existing weights normalization theorem unchanged. Does not prove harmonic model or density asymptotics.
+
+Exact Python Fraction checks all six closed identities, exit0, optimized reject. These are simple modest rational expressions (largest integer denominator ~1e13), no expensive enumeration. norm_num provides proposed kernel arithmetic proof terms rather than Lean.ofReduceBool-backed native evaluation, but actual trust reduction is unverified until current compiler and new printed axioms pass. Local Lean/lake missing; UNCOMPILED. No heavy jobs, no repository edits.
