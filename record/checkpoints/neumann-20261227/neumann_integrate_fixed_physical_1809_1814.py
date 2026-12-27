@@ -18,12 +18,22 @@ def render_latex(old,raw,key,pandoc):
  # Exact render-only line break for the long independent endpoint-clock formula.
  raw=raw.replace('quantum analog S_{a,b}=U_N^{a_1}⊗U_N^{a_2}⊗overline{U_N^{b_1}}⊗overline{U_N^{b_2}}.',
       'quantum analog\n\n\\[S_{a,b}=U_N^{a_1}\\otimes U_N^{a_2}\\otimes\\overline{U_N^{b_1}}\\otimes\\overline{U_N^{b_2}}.\\]\n\n')
+ # Exact line break and combining-hat repair for new companions.
+ raw=raw.replace('≤C_D δ,\n  ||(R_l−I)M_j||','≤C_D δ,\n\n  ||(R_l−I)M_j||')
+ raw=raw.replace('Ŷ',r'\(\widehat Y\)')
  # Shield plain mathematical underscores and star superscript/subscript in
  # prose from Markdown emphasis parsing; keep true inline/display TeX and
  # backtick code spans untouched. Original raw source remains identical.
  toks=re.split(r'(\\\[.*?\\\]|\\\(.*?\\\)|\$\$.*?\$\$|\$[^$\n]+?\$|`[^`]*`)',raw,flags=re.S)
  for i in range(0,len(toks),2):
-  toks[i]=re.sub(r'(?<!\\)_',r'\\_',toks[i]);toks[i]=re.sub(r'(?<=[_^])\*',r'\\*',toks[i])
+  toks[i]=re.sub(r'(?<!\\)_',r'\\_',toks[i])
+  # Preserve only actual Markdown emphasis spans with an opening word boundary;
+  # plain adjacent adjoint stars (J*U, T* T, q*) are literal, not emphasis.
+  pieces=re.split(r'(\*\*[^*\n]+\*\*|(?<![\w*])\*(?![\s*])[^*\n]+?\*(?![\w*]))',toks[i])
+  for j in range(0,len(pieces),2):pieces[j]=re.sub(r'(?<!\\)\*',r'\\*',pieces[j])
+  toks[i]=''.join(pieces)
+  # The only bare TeX accent in new sharp-log proof is inside a plain equation.
+  toks[i]=toks[i].replace(r'\widetilde U',r'\(\widetilde U\)')
  raw=''.join(toks)
  s=old.latex(raw,key,pandoc)
  extras={'↓':r'\ensuremath{\downarrow}','⇒':r'\ensuremath{\Rightarrow}','Ψ':r'\ensuremath{\Psi}','Π':r'\ensuremath{\Pi}','∘':r'\ensuremath{\circ}','⟂':r'\ensuremath{\perp}','⋃':r'\ensuremath{\bigcup}','γ':r'\ensuremath{\gamma}','Ω':r'\ensuremath{\Omega}','∫':r'\ensuremath{\int}','ι':r'\ensuremath{\iota}','ℓ':r'\ensuremath{\ell}','⋮':r'\ensuremath{\vdots}','⋆':r'\ensuremath{\star}','ℝ':r'\ensuremath{\mathbb R}','ℂ':r'\ensuremath{\mathbb C}','ℤ':r'\ensuremath{\mathbb Z}','∥':r'\ensuremath{\|}','≍':r'\ensuremath{\asymp}','⊕':r'\ensuremath{\oplus}','ℋ':r'\ensuremath{\mathcal H}','ℒ':r'\ensuremath{\mathcal L}'}

@@ -1,0 +1,46 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": false,
+  "scope": "Approved mathematical scope of TRACE1821; reviewed exact inputs. Root to set exact base/final freeze and integrate separate branch; no remote or main writes by author. Concurrent signed-sum lower source in 1819 already credited.",
+  "claims": [
+    {
+      "id": "1821",
+      "proof": "gibbs-integral-affine-factor-conditional-regularity-revised.md",
+      "companions": [],
+      "title": "Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances",
+      "dependencies": [
+        "958",
+        "1293",
+        "1297",
+        "1307",
+        "1819"
+      ],
+      "external_dependencies": [],
+      "boundary": "General fixed Gibbs product on quadratic hyperbolic integral 2-torus, arbitrary fixed integral A,B acting coordinatewise on torus vectors, exact regular conditional of Bx given Ax. Projected rank d=rank(B|ker_R A)=rank[A;B]−rankA, choose integral V with AV=0 and rank BV=d, optimize active row γ=(2/H)Σ_{V_i≠0} oscψ_i. Homoclinic vertical translations preserve A exactly and pass the polynomial Gibbs RN bounds through disintegration on one full σ-set and all Borel sets; projected distinct shifts separated by algebraic norm. Upper all-center probability C r^{max(0,2d−γ)}; constructive alternative two-sided integer rounding using L^±n stable/unstable projections gives optimal height-M C/M full torus net and projected coset coverage. Lower c r^{2d+γ} times true mass of connected image component at every center there, including disconnected Smith kernel/image cosets without asserting positive/equal component weights; d=0 singleton trivial. Positive components full support and local upper/lower dimensions squeezed, no exact dimension or absolute continuity. Actual forward Hölder conjugacy bτ and Gaussian Gram Schur yield conditional positive coherent op cap C N^-bτ max(d−γ/2,0), trace one; for coordinate selections actual physical labels, general B only h^-1 of the conjugacy observable. Equal-shore relative independent joining over A, B=I_k, exact outgoing area-cell resolution yields Ω_N≤C N^{-k−bτ(d−γ/2)} I, trace one. No new long-time monitor, arbitrary higher-copy dynamics, near-eigenvalue, pin BGS, or priority claim for the concurrent signed-sum lower law (1819 companion f519230e), explicitly credited.",
+      "evidence": [
+        "audit-gibbs-integral-affine-factor-conditional-regularity-neumann.md",
+        "audit-gibbs-integral-affine-factor-conditional-regularity-dense.md",
+        "gibbs-integral-affine-factor-conditional-regularity-finite-receipt.md"
+      ],
+      "verifiers": [
+        {
+          "file": "gibbs-integral-affine-factor-conditional-regularity-replay.py",
+          "dest": "verify_neumann_gibbs_integral_affine_factor_conditional_regularity.py"
+        }
+      ],
+      "lean": [
+        "GibbsIntegralAffineFactorFinite"
+      ],
+      "gate_scope": "Exact revised ac64f57f root and Dense independent analytic PASS. Original eedd0d82 differs only three attribution/novelty passages (signed-sum lower law explicitly credited). Author exact replay PASS 5152 quadratic norm,3330 rounded two-ended nets,108 projected-rank integral vertical tuples,800 finite component/mass-budget checks; all three -O/-OO/PYTHONOPTIMIZE=1 negative controls fail closed. Lean4.33.1 Std-only PASS 8 declarations, standard axioms only, no sorry; narrow finite algebra, not analytical or disintegration formalization. Exact-head integrated CI and source preservation still mandatory."
+    }
+  ],
+  "exact_source_sha256": {
+    "gibbs-integral-affine-factor-conditional-regularity-revised.md": "ac64f57fd8b00bcff29ae686fc89b5ad399232ef119f3125e80aa2101c4307fb",
+    "audit-gibbs-integral-affine-factor-conditional-regularity-neumann.md": "ea6524541e43b9660bfaa6544961071446651e0f3796201a28db05f4f6d0de93",
+    "audit-gibbs-integral-affine-factor-conditional-regularity-dense.md": "a703a3f8f4e471e8cd22315363e9f89d425ed8b0bef07219db0650cd12334f1d",
+    "gibbs-integral-affine-factor-conditional-regularity-finite-receipt.md": "c8e510e6fa89cbab17685585202e8f5fe763a5a66a5357d123251a3196aa1c52",
+    "gibbs-integral-affine-factor-conditional-regularity-replay.py": "eeb37d64cae2d789f4ca7a050c9d7446ac78da41e2afabb82596981f190879dd",
+    "GibbsIntegralAffineFactorFinite.lean": "ddaee7f6394157165ee08e4f15c43366f829b576489226ec8bf75648a2e91364"
+  }
+}

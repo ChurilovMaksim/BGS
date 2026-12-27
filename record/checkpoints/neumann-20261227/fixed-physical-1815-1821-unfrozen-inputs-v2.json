@@ -1,0 +1,432 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "base_last_claim": "BGS-TRACE-1814",
+  "base_claim_count": 1732,
+  "base_external_count": 128,
+  "old_cache": "evidence/source_metadata/registry_metadata_20261227_trace1814.json",
+  "freeze_approved": false,
+  "note": "UNFROZEN review-only proposed TRACE1815–1821 overlay. Exact prior source hashes and independent finite/analytic evidence verified; parent must authorize exact base, manifest, and isolated local application after 1814 gate. No main/remote writes. Pell 1822 and other pending companion claims excluded.",
+  "source_fragment_sha256": {
+    "native-scalar-deck-1815-three-proofs-reviewed-final-plan.json": "b2d8d2683d6dce045cca09d6dd060cbe3d66ae9e28b1cd26bbb65809122b4426",
+    "native-leaf-porosity-1816-reviewed-fragment.json": "afc1aa616da63e2b58340e58f6812e8d826221aa43b4a1d9d70479e767d8732f",
+    "logarithmic-packet-filter-1817-frozen-fragment-v2.json": "0ab36713798d1848f52a0ae525770f338bc765d339fd719e7b8deaad07e989c3",
+    "native-sum-graph-cubic-rank-1818-reviewed-fragment.json": "6838da364524dab8f5f3710ab5e4772b3de679c9f722ffd1b59700c866eb1c0c",
+    "native-gibbs-conditional-frostman-1819-reviewed-final-plan.json": "e3e54e9267e53e6d004acb983503f44e5e73011bb2fb6cc07c58fcd2b6f6dbb4",
+    "native-pressure-rank-1820-reviewed-fragment-v2.json": "ec9473514c9634c82f1b65fe66a0bdfb298deb2ee74abf9d4a42a1ac8aa0f784",
+    "gibbs-integral-affine-factor-1821-reviewed-fragment.json": "276807661722a7dbe6ed72450bf67a05dbfce52974070dce65afa5920a251d9a"
+  },
+  "claims": [
+    {
+      "id": "1815",
+      "proof": "native-compatible-exact-scalar-deck-symmetry-revised.md",
+      "companions": [
+        {
+          "file": "native-compatible-angular-twirl-uniform-companion.md",
+          "dest": "native-compatible-angular-twirl-uniform-companion.md",
+          "scope": "All-m bounded conjugation-invariant angular-Lipschitz tests: uniform deck vs independent scalar Haar twirl O(L log(2N)/sqrtN) canonical, O(L/sqrtN) even. No radial Haar or pin conclusion."
+        },
+        {
+          "file": "native-compatible-charged-hilbert-schmidt-companion.md",
+          "dest": "native-compatible-charged-hilbert-schmidt-companion.md",
+          "scope": "All-m finite N arbitrary real strength, scalar-charge k nonzero homogeneous marked representation moments, optional scalar/conjugation-invariant bounded G; normalized HS upper C||G||∞p^{2v_p(k)} log²(2N)/N canonical, no logs even, Schatten via interpolation. No balanced/per-fibre full operator norm/pin law."
+        }
+      ],
+      "title": "Exact scalar-compatible deck covariance, actual generic-clock trace-phase equidistribution, angular twirl and charged representation HS comparison at fixed physical strength",
+      "dependencies": [
+        "496",
+        "502",
+        "522",
+        "1097",
+        "1330",
+        "1613",
+        "1745",
+        "1808"
+      ],
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "boundary": "Actual chosen ordinary integer-Weyl matrix return B_m(x)W_Jh, all real beta including literal N*tau. Exact scalar translation covariance and canonical-even parity sign, R^m mod41 order5 plus lift. Individual stabilizer K_m gives cyclic scalar order 41^(s_m−v(h))_+; conditional phase of nonzero trace invariant/relative against scalar-conjugation invariant events. Same coset projective spectrum laws; generic 5∤m one coset, exact equal projective spectrum laws across all h, but no selected pin. Uniform deck marking charge-k test bound O(p^(2v_p(k)) log²N/N) canonical, without logs even, all m. Generic scalar independent of starting x_0 and even-gauge W1 O(n/N); canonical weak circle convergence; LW nonzero trace every generic fibre at nonzero algebraic beta. Actual one-copy tightness uses TRACE1613 fixed Heisenberg band/clock corridor; no uniform integrability/radial law. Companion every bounded conjugation-invariant angular-Lipschitz test with constant L: actual uniform deck law vs independent scalar Haar twirl O(L log2N/sqrtN) canonical and O(L/sqrtN) even via weighted p-adic harmonics and squared-Fejer positive kernel. No arbitrary x-dependent phase gauge, pinned law, Haar gaps, BGS, total variation against continuous matrix law, or radial/projective Haar conclusion. Additional all-m/all-strength uniform marked deck ordinary homogeneous scalar-charge k nonzero representation moment: optional bounded scalar/conjugation-invariant G, normalized Hilbert--Schmidt expectation norm≤C||G||∞ p^(2v_p(k)) log²N/N canonical, without logs even, exact orthogonal Weyl-conjugate character projection and square-root coset gain. Normalized Schatten-r interpolation r≥2, defining representation ordinary op bound O(log²N/sqrtN) fixed charge±1. Generic m p∤k even exact HS factor1/N. No ordinary full op norm for arbitrary growing reps or balanced moment control.",
+      "evidence": [
+        "audit-native-scalar-deck-symmetry-angular-twirl-neumann.md",
+        "audit-native-scalar-deck-symmetry-angular-twirl-deck.md",
+        "audit-native-compatible-charged-hilbert-schmidt-neumann.md",
+        "audit-native-compatible-charged-hilbert-schmidt-deck.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-compatible-exact-scalar-deck-symmetry-replay.py",
+          "dest": "verify_neumann_native_compatible_scalar_deck_symmetry.py"
+        },
+        {
+          "file": "native-compatible-angular-twirl-replay.py",
+          "dest": "verify_neumann_native_compatible_angular_twirl.py"
+        },
+        {
+          "file": "native-compatible-charged-hilbert-schmidt-replay.py",
+          "dest": "verify_neumann_native_compatible_charged_hilbert_schmidt.py"
+        }
+      ],
+      "lean": [
+        "NativeScalarDeckSymmetryFinite",
+        "NativeChargedCosetFinite"
+      ],
+      "gate_scope": "Final reviewed-input fragment for future TRACE1815, separate from current frozen main. Exact main source and both companions independently analytic PASS root + Pinned, author finite replays fail-closed -OO and both scoped Lean guards PASS. Future exact base/remote merge approval and all integrated gates remain separate; this is not remote repo edit. Root independent exact primary+companion PASS. Author primary replay exact 4320 phase/alias,1800 stabilizer character,384 cyclotomic quadratic sums,1816 coset bounds,5 parity Fourier,150 numeric bare covariance,300 bare generic trace; -OO reject PASS. Author companion replay56 exact p-adic sums,12719 exact Fejer-square coefficients,11 numerical first moments; -OO reject PASS. Narrow primary finite Lean exact symplectic numerator and parity PASS, no sorryAx. Pinned independent main/angular PASS. No full analytic Lean proof. Pinned independent main/angular analytic PASS written receipt. Charged HS root analytic PASS, author replay385 group laws,539 projection cases,10 quadratic twirl,330088 coset support/Cauchy cases, -OO reject PASS, extra narrow Lean p-power exponents and finite congruence counts PASS no sorryAx. Charged HS exact independent Pinned analytic PASS. No remaining source-review blocker for this input fragment; future integrated source/format/verifier/Lean gates and parent freeze still required."
+    },
+    {
+      "id": "1816",
+      "proof": "native-nonpair-leaf-line-porosity-obstruction.md",
+      "title": "Actual nonpair equal-holonomy relation fails local stable and unstable line porosity, including specified paired-shift quotients",
+      "dependencies": [
+        "1259",
+        "1286",
+        "1293",
+        "1296",
+        "1317",
+        "1603",
+        "1812"
+      ],
+      "boundary": "Literal physical native Anosov F, hF=Lh, actual equal signed conjugacy sum S, four-distinct point. Actual smooth local stable or unstable arcs mapped by h^-1 of two opposite signed same-shore displacements; monotone arclength-sum reparam gives nonconstant Lipschitz rectifiable curve within arbitrarily small nonpair neighborhoods. Tangent segment uniformly o(r) distance at every small r defeats every fixed all-lines porosity constant. Specified linear paired-shift quotient kernel meets moving outgoing plane trivially, so survives either quotient. Entire S slices/projections containing curve and finite relaxed holonomy/broad-aperture classical survivor supersets only; no claim about state-dependent supports, all nonlinear/directional reductions, any actual Fourier gap failure or quantum mode. Cohen 2025 Theorem1.1 and §1.2, Dyatlov–Jézéquel and Jin–Zhang–Zhang primary sources comparison only, not invoked to prove obstruction.",
+      "evidence": [
+        "audit-native-nonpair-leaf-line-porosity-neumann.md",
+        "audit-native-nonpair-leaf-line-porosity-exterior.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-nonpair-leaf-line-porosity-replay.py",
+          "dest": "verify_neumann_native_nonpair_leaf_line_porosity.py"
+        }
+      ],
+      "lean": [
+        "NativeNonpairLeafPorosityFinite"
+      ],
+      "companions": [],
+      "external_dependencies": [],
+      "gate_scope": "Two exact independent analytic PASS on 29acd0a1; exact finite replay and Lean finite/elementary integer kernels pass. Context only: existing registry EXT-COHEN-2025-HIGHER-FUP (2025 Annals DOI10.4007/annals.2025.202.1.4, primary arXiv:2305.05022v2 §1.2 pp1–2 and Thm1.1) and EXT-JIN-ZHANG-ZHANG-2026-ANISOTROPIC-FUP (arXiv:2606.23160v1 Thms1.2,1.5,1.6); no new load-bearing external theorem or direct dependency use. Dyatlov–Jézéquel DOI10.1007/s00023-023-01309-x primary abstract & Thm1.1 only contextual failed hypotheses. Future batch root chooses exact base and freeze."
+    },
+    {
+      "id": "1817",
+      "proof": "native-logarithmic-nonpair-packet-filter-high-rank-quasimodes-final.md",
+      "title": "Actual logarithmic nonpair broad quasimodes and high-dimensional near-lossless singular sector with polynomial winding and Schmidt spread",
+      "dependencies": [
+        "847",
+        "1005",
+        "1259",
+        "1286",
+        "1293",
+        "1296",
+        "1306",
+        "1317",
+        "1603",
+        "1812",
+        "958",
+        "1307"
+      ],
+      "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary two-copy Q=Ad(U_N⊗U_N) and true holonomies R_l. Quantitative finite packet localization at physical radius N^-1/100 for signed dates ≤4 c logN via actual C^8 Weyl Egorov/Duhamel and AW comparison, explicit bi-Hölder self-return cap C λ^|m| r^(2α²), coherent product packet covariance of actual atomless same-sum ν with op≤N^-2, sine common phase 1 filter H=floor(c logN), proper Gaussian selection. Actual P(I−Π) complementary unit X has true common and broad residual O(1/logN), subcritical polynomial |l|∞≤N^a winding inverse-power defects (not full design), all individual one-leg trace-flatness, diffuse nonpair Husimi ν, full additive hyperplane Haar angle law plus noncommon independent date coefficients power-small through fixed c logN and pair arc cap O(1/logN); no microscopic phase law. Both opposite pair Schmidt rank ≥c N/log²N and entropy liminf/logN≥1, no exact same-sign quantum pair flatness of Gaussian pure sample. Actual uniform all-date physical exterior covariance power-small, free/monitored telescope gives norm→1 through full 2H. Positive compressed form H² clock + N^η sum growing-winding full residual squares + N^η L_m yields true linear complementary subspace rank≥N²/(2H) on which every vector common defect O(1/logN), growing winding square sum inverse-power and near-unit true broad survival at 2H; true singular values, not eigenvalues. No assertion diffuse measures all subspace vectors, no exact simultaneous four-distinct near-charge/hard-mask projection preserving rate, no superlogarithmic survival, no arbitrary collective gap, no pinned BGS law. TRACE1286 earlier localized log upper credited; new diffuse/high-rank/singular-sector combination.",
+      "evidence": [
+        "audit-native-logarithmic-nonpair-packet-filter-final-alt.md",
+        "audit-native-logarithmic-nonpair-packet-filter-final-deck.md",
+        "audit-native-logarithmic-nonpair-packet-filter-final-neumann.md",
+        "audit-native-logarithmic-nonpair-packet-filter-alt.md",
+        "audit-native-logarithmic-packet-filter-uniform-phase-and-purity-deck.md",
+        "audit-native-uniform-phase-purity-and-bilateral-entropy-neumann.md",
+        "audit-native-bilateral-conditional-entropy-gibbs.md",
+        "audit-native-bilateral-conditional-entropy-nearcubic-monitor-rank-alt.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-logarithmic-nonpair-packet-filter-final-replay.py",
+          "dest": "verify_neumann_native_logarithmic_nonpair_packet_filter.py"
+        },
+        {
+          "file": "audit-native-logarithmic-nonpair-gaussian-replay.py",
+          "dest": "verify_neumann_native_logarithmic_nonpair_gaussian_independent.py"
+        },
+        {
+          "file": "native-logarithmic-packet-filter-companions-replay.py",
+          "dest": "verify_neumann_native_logarithmic_packet_filter_companions.py"
+        }
+      ],
+      "lean": [
+        "NativeLogarithmicNonpairPacketFilterFinite",
+        "NativeLogarithmicPacketFilterCompanionsFinite"
+      ],
+      "companions": [
+        {
+          "file": "native-logarithmic-packet-filter-uniform-phase-and-purity-companion.md",
+          "dest": "native-logarithmic-packet-filter-uniform-phase-and-purity-companion.md",
+          "scope": "Uniform true sine filter F_z for every unit phase z; any invariant equal-total product-area self-joining (paired or nonpair) with same native cutoff estimates, affine joint angle Haar(A_z) weak comparison even z varying, phase-constrained joint subspace rank≥cN²/logN and at least that many near-zero singular values of PQP−zI (not eigen). Unfiltered packet covariance op≤N^-2 gives actual complementary near-unit monitor rank≥(1−o(1))N² at full 2H with growing subcritical free-date holonomy controls but no common phase condition. Atomless conditional incoming coherent purity q_N→0 direct dominated convergence; trim source cells with conditional op>sqrt q_N, lost mass≤sqrt q, op covariance≤sqrt q/N², actual joint/monitor ranks ω(N²/logN) per phase and ω(N²) unconstrained; fixed-mass trim threshold4q gives cN²/q unconstrained but not full diffuse limit. No polynomial q rate from atomlessness alone, no superlog clock or BGS."
+        },
+        {
+          "file": "native-bilateral-conditional-entropy-nearcubic-monitor-rank.md",
+          "dest": "native-bilateral-conditional-entropy-nearcubic-monitor-rank.md",
+          "scope": "Actual TRACE1293 equal-sum joining, positive relative entropy h_rel=2χ−hσ≥2χ−H*. Self-contained conditional information L1 via martingale uniform exponential tails, chain and finite-generator addition, exact bilateral shift distribution; boundary-good cylinder combinatorial cap at physical Gaussian radius N^-1/2+ε with h Hölder, actual TRACE958 Gaussian Gram Schur. Trim incoming mass o(1) preserving qualitative diffuse law and actual positive power estimates, covariance op≤Cβ N^-2-β for β<min(1,bτ(2χ−H*)/H*), numerical β=1−10^-69 by actual TRACE1307 entropy bound. Uniform phase linear near-common rank≥cβ N^{2+β}/logN and no-phase true almost-lossless 2H monitor singular rank≥cβ N^{2+β}; only fixed logarithmic clock, not near-phase eigenvalues, no untrimmed conditional rate or exact pure same-sign quantum flatness, no polylog extension/full BGS."
+        }
+      ],
+      "external_dependencies": [],
+      "gate_scope": ""
+    },
+    {
+      "id": "1818",
+      "proof": "native-haar-sum-graph-near-cubic-monitor-singular-rank.md",
+      "title": "Actual near-cubic and exact cubic logarithmic complementary monitored singular-rank bounds from invariant SUM-graph packet covariance",
+      "dependencies": [
+        "1259",
+        "1286",
+        "1290",
+        "1293",
+        "1296",
+        "1306",
+        "1307",
+        "1317",
+        "1603",
+        "1812",
+        "1817"
+      ],
+      "boundary": "Literal physical native actual ordinary balanced two-copy hard broad P radius2048 tau N, E Haar complement. Haar on linear 6D equal-SUM graph physical pushforward ball cap r^{6bτ}, actual Gaussian overlap dyadic Gram Schur gives Ω op≤C N^{-3bτ}; exact covariance and positive monitor loss+subcritical summed winding form give ≥c N^{3bτ} true almost-lossless singular values at actual fixed 2H~c log N, separately every common phase z a true subspace ≥cN^{3bτ}/logN with full clock defect O(1/logN). Stronger physical-free graph measure first 3 physical area independent, fourth exact h-SUM dependent, exact coherent Ω≤I_free/N³⊗I_last strengthens both to cubic and cubic/log, no Hölder loss. General fixed degree r exponents (2r−1)bτ or 2r−1 under explicit true hard signed-total mask fixed interior buffer and Haar inclusion; no growing rank, fourth area flatness, full both-shore pure quantum flatness, arbitrary near-unit singular upper, longer polylog/Ehrenfest gap, nonnormal eigenvalue count or pin BGS.",
+      "evidence": [
+        "audit-native-haar-sum-graph-near-cubic-monitor-singular-rank-neumann.md",
+        "audit-native-haar-sum-graph-near-cubic-monitor-singular-rank-deck.md",
+        "audit-native-physical-free-graph-exact-cubic-monitor-rank-neumann.md",
+        "audit-native-haar-sum-and-physical-free-monitor-rank-arithmetic.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-haar-free-graph-monitor-rank-replay.py",
+          "dest": "verify_neumann_native_sum_graph_monitor_rank.py"
+        }
+      ],
+      "lean": [
+        "NativeSumGraphMonitorRankFinite"
+      ],
+      "companions": [
+        {
+          "file": "native-physical-free-graph-exact-cubic-monitor-rank-companion.md",
+          "dest": "native-physical-free-graph-exact-cubic-monitor-rank-companion.md",
+          "scope": "Exact cubic improvement: first three physical area points independent, last endpoint determined by nonlinear conjugacy signed sum, equivariant invariant graph. Exact free-three coherent marginal I/N³ and pointwise last projection≤I, hence cap N^-3; same actual packet/monitor loss and phase sine forms yield ≥cN³ unfiltered rank and ≥cN³/logN joint phase rank, uniform z. General fixed balanced r exponent2r−1 with stated true mask buffer, no last-leg area flatness or >log."
+        }
+      ],
+      "external_dependencies": [],
+      "gate_scope": "Both exact proofs independent root/Deck/arithmetic PASS, cubic root+arithmetic PASS; shared author finite replay 81383 exact modular SUM records +12 rational tight frame covariances/annulus/rank arithmetic, Lean all 3 finite guards no axioms. Separate future source pack no actual 1814 base yet."
+    },
+    {
+      "id": "1819",
+      "proof": "native-gibbs-homoclinic-conditional-frostman.md",
+      "companions": [
+        {
+          "file": "native-gibbs-homoclinic-conditional-net-companion.md",
+          "dest": "native-gibbs-homoclinic-conditional-net-companion.md",
+          "scope": "Uniform lower conditional mass c r^{2(k−1)+2Σ oscψ_i/H} at all fibre centers via exact homoclinic covering net and Gibbs vertical translation comparability. Combined conditional bounds give full support and pointwise dimension squeeze; no exact dimension/AC/quantum-gap claim."
+        }
+      ],
+      "title": "Uniform two-sided near-volume conditional ball bounds via homoclinic Gibbs translations and untrimmed native near-cubic coherent covariance",
+      "dependencies": [
+        "1293",
+        "1297",
+        "1307",
+        "1817",
+        "1818"
+      ],
+      "external_dependencies": [],
+      "contextual_sources": [
+        {
+          "identity": "Kucherenko–Quas, Realization of Anosov diffeomorphisms on the torus (2025), JLMS 111 e70194",
+          "doi": "10.1112/jlms.70194",
+          "url": "https://arxiv.org/abs/2407.03184",
+          "scope": "Context only: standard homoclinic translation Gibbs RN cocycle (§2.1 eq1), regularity Lemma3. No new load-bearing theorem; source proof derives comparison from already deposited Gibbs Bowen bounds."
+        },
+        {
+          "identity": "Lind–Schmidt, Homoclinic points of algebraic Z^d-actions (1999), JAMS12(4) 953–980",
+          "doi": "10.1090/S0894-0347-99-00306-9",
+          "url": "https://sites.math.washington.edu/~lind/Papers/HomoclinicPoints.pdf",
+          "scope": "Context only: algebraic homoclinic points, exponential decay, specification; projector and quantitative separation explicitly proved."
+        },
+        {
+          "identity": "Denker–Gordin, Gibbs Measures for Fibred Systems (1999), Adv Math148 161–192",
+          "doi": "10.1006/aima.1999.1843",
+          "url": "https://doi.org/10.1006/aima.1999.1843",
+          "scope": "Related context only, fibrewise expanding systems distinct; no dependence or priority assertion."
+        }
+      ],
+      "boundary": "General fixed k≥2 signed additive factors of products of fixed Hölder Gibbs equilibria on quadratic hyperbolic L∈SL(2,Z) with irrational axes, H=log λ. Exact conditional measures over additive sum have uniformly all-center all-radius Frostman upper d_k=2(k−1)−2Σ_i oscψ_i/H>0, same full-measure t-set, no AC of convolution. Two-sided Gibbs translated Bowen-ball comparison implies polynomial height homoclinic RN via Lebesgue approximate kernel; vertical translations preserve exact sum, disintegration countable algebra, algebraic norm c/M separation, disjoint packing. Actual repeated geometric μ=h_*area and trace-zero coherent packet physical rounding, forward h Hölder bτ, actual Gaussian Gram Schur yield uniform op cap ||D_t,N||≤C N^-γ_k with γ_k=bτ[(k−1)−k oscψ/H], γ_2>1−10^-68, q_N same rate. Exact untrimmed covariance Ω_N≤C N^-k−γ_k I, trace one; k2 previously proven logarithmic monitor rank ≥c N^{2+γ_2}, phase-constrained ≥c N^{2+γ_2}/logN with original logarithmic-time positive filter estimates. No additional trimming or coarse conditioning, no conditional density/AC assumption, no priority claim for known Gibbs RN relation, no pin BGS, super-logarithmic persistence or near-eigenvalue count. Geometric companion exact adjugate homoclinic sublattice independent irrational rotations −√discriminant u, reduced Dirichlet denominator≥cM exact covering net of height O(M), conditional RN upper comparison yields lower c r^{2(k−1)+2Σ oscψ_i/H} at all fibre centers same full σ-measure set. Uniform two-sided near-volume exponents, full conditional support and local upper/lower dimensions squeezed, no exact dimension or absolute continuity claim. Lower bound remains if upper exponent nonpositive. No additional quantum-gap result from companion.",
+      "evidence": [
+        "native-gibbs-homoclinic-conditional-frostman-literature-note.md",
+        "audit-native-gibbs-homoclinic-conditional-frostman-neumann.md",
+        "audit-native-gibbs-homoclinic-conditional-frostman-arithmetic.md",
+        "audit-native-gibbs-homoclinic-conditional-frostman-deck.md",
+        "audit-native-gibbs-homoclinic-conditional-net-companion-arithmetic.md",
+        "audit-native-gibbs-homoclinic-conditional-net-dense.md",
+        "audit-native-gibbs-homoclinic-conditional-net-neumann.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-gibbs-homoclinic-conditional-frostman-replay.py",
+          "dest": "verify_neumann_native_gibbs_homoclinic_conditional_frostman.py"
+        },
+        {
+          "file": "native-gibbs-homoclinic-conditional-net-replay.py",
+          "dest": "verify_neumann_native_gibbs_homoclinic_conditional_net.py"
+        }
+      ],
+      "lean": [
+        "NativeHomoclinicConditionalFinite",
+        "NativeHomoclinicNetFinite"
+      ],
+      "gate_scope": "Final reviewed-input proposal for standalone TRACE1819: exact untrimmed uniform conditional Frostman + coherent op cap primary and exact uniform lower conditional mass companion. Primary root/arithmetic/Pinned analytic PASS, lower companion arithmetic/dense independent analytic PASS; both finite guards -OO reject + narrow Lean PASS. Contextual literature attribution separate from load-bearing proof. Future exact base and integrated formatting/verifier/Lean gates/parent freeze remain separate; no current main edits. All exact analytic root/arithmetic/deck PASS. Author replay PASS 24 exact projector/eigen identities,37632 exact quadratic norm separation,2000 signed vertical sums,800 finite conditioning comparability packing,2165 actual Haar-fibre coherent Gram rows, -OO reject PASS. Narrow Lean quadratic norm, exact signed vertical, finite norm nonzero PASS no sorryAx. Not full analytic or disintegration formalization. Literature note contextual, no declared priority. Lower companion exact arithmetic/dense analytic PASS; finite 2400 exact adjugate projection,364 exact reduced Dirichlet,364 numerical net,12 cover mass, -OO reject PASS; scoped Lean exact general adjugate-vector and finite discrim nonsquare PASS no sorryAx."
+    },
+    {
+      "id": "1820",
+      "proof": "native-hard-monitor-logarithmic-pressure-rank-law.md",
+      "title": "Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks",
+      "dependencies": [
+        "1259",
+        "1286",
+        "1293",
+        "1296",
+        "1307",
+        "1312",
+        "1317",
+        "1603",
+        "1812",
+        "1817",
+        "1818"
+      ],
+      "boundary": "Literal physical tau=10^-80, true ordinary balanced degree-two hard P radius 2048 tau N, E complement fixed permutation Haar, actual A=PQP. D2 exact TRACE1307 pressure; for fixed α*<min(bτ−1/2,logλ/(2logΛ_u)), uniformly integer 0≤h≤α*log_λN, some fixed γ*>0 gives count σ(A^{2h})≥1−N^-γ* of order Θ(N⁴ λ^-hD2). Lower via all-four independent physical area conditioned middle nonlinear total radius fixed×λ^-h, exact covariance I/(p_h N⁴), actual TRACE1312 arbitrary-order moving capped signed localization, true P projection and covariance spectral loss. Upper for any fixed threshold exponent γ>0 and any α1<bτ−1/2 via exact cumulative monitor squared loss, shift by Q^h preserving orthogonality, true TRACE1317 fixed positive nonlinear marker hard cutoff and transported subcritical Fourier op estimate, signed no-wrap geometry and TRACE1307 aperture trace. No phase/holonomy or flat marginal assumption on counted unrestricted singular vectors; no cubic upper at short c logN, no supercritical upper or eigenvalue/longer-time/pinned BGS law. Separate simple TRACE1259 radial lower explained. Actual fixed margins only. Separate approved companion extends only lower bound to β=.5+1e−160 via actual collision-conditioned signed graph Lyapunov good prefixes, trim positive area mass and genuine rounded-packet propagation; no upper extrapolation.",
+      "evidence": [
+        "audit-native-hard-monitor-logarithmic-pressure-rank-law-neumann.md",
+        "audit-native-hard-monitor-logarithmic-pressure-rank-law-dense.md",
+        "audit-native-hard-monitor-supercritical-collision-pressure-lower-alt.md",
+        "audit-native-hard-monitor-supercritical-collision-pressure-lower-neumann.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-hard-monitor-logarithmic-pressure-rank-replay.py",
+          "dest": "verify_neumann_native_hard_monitor_logarithmic_pressure_rank.py"
+        },
+        {
+          "file": "native-hard-monitor-supercritical-collision-pressure-lower-replay.py",
+          "dest": "verify_neumann_native_hard_monitor_supercritical_collision_pressure_lower.py"
+        }
+      ],
+      "lean": [
+        "NativeHardMonitorPressureRankFinite",
+        "NativeSupercriticalMonitorLowerFinite"
+      ],
+      "companions": [
+        {
+          "file": "native-hard-monitor-supercritical-collision-pressure-lower.md",
+          "dest": "native-hard-monitor-supercritical-collision-pressure-lower.md",
+          "scope": "Separate exact supercritical **lower only** extension: literal β=.5+1e−160, all integer h≤βlog_λN, true near-unit complementary singular rank≥c N⁴ λ^-hD2. Relative graph Lyapunov mean signed gaps >5e−159, good prefixes within collision window n_h=h+n0, trim only physical area tuples mass≥p_h/2. Transfer signed cumulative bounds to rounded centers, actual TRACE1312 arbitrary-order packet, same exact positive covariance rank. No matching upper, phase/winding, longer clock or pin."
+        }
+      ],
+      "external_dependencies": [],
+      "gate_scope": "Exact root+Dense primary review and exact root+F independent supercritical lower companion PASS; author finite+Lean guards distinct. Future source freeze only. No high-threshold proposed extension included."
+    },
+    {
+      "id": "1821",
+      "proof": "gibbs-integral-affine-factor-conditional-regularity-revised.md",
+      "companions": [],
+      "title": "Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances",
+      "dependencies": [
+        "958",
+        "1293",
+        "1297",
+        "1307",
+        "1819"
+      ],
+      "external_dependencies": [],
+      "boundary": "General fixed Gibbs product on quadratic hyperbolic integral 2-torus, arbitrary fixed integral A,B acting coordinatewise on torus vectors, exact regular conditional of Bx given Ax. Projected rank d=rank(B|ker_R A)=rank[A;B]−rankA, choose integral V with AV=0 and rank BV=d, optimize active row γ=(2/H)Σ_{V_i≠0} oscψ_i. Homoclinic vertical translations preserve A exactly and pass the polynomial Gibbs RN bounds through disintegration on one full σ-set and all Borel sets; projected distinct shifts separated by algebraic norm. Upper all-center probability C r^{max(0,2d−γ)}; constructive alternative two-sided integer rounding using L^±n stable/unstable projections gives optimal height-M C/M full torus net and projected coset coverage. Lower c r^{2d+γ} times true mass of connected image component at every center there, including disconnected Smith kernel/image cosets without asserting positive/equal component weights; d=0 singleton trivial. Positive components full support and local upper/lower dimensions squeezed, no exact dimension or absolute continuity. Actual forward Hölder conjugacy bτ and Gaussian Gram Schur yield conditional positive coherent op cap C N^-bτ max(d−γ/2,0), trace one; for coordinate selections actual physical labels, general B only h^-1 of the conjugacy observable. Equal-shore relative independent joining over A, B=I_k, exact outgoing area-cell resolution yields Ω_N≤C N^{-k−bτ(d−γ/2)} I, trace one. No new long-time monitor, arbitrary higher-copy dynamics, near-eigenvalue, pin BGS, or priority claim for the concurrent signed-sum lower law (1819 companion f519230e), explicitly credited.",
+      "evidence": [
+        "audit-gibbs-integral-affine-factor-conditional-regularity-neumann.md",
+        "audit-gibbs-integral-affine-factor-conditional-regularity-dense.md",
+        "gibbs-integral-affine-factor-conditional-regularity-finite-receipt.md"
+      ],
+      "verifiers": [
+        {
+          "file": "gibbs-integral-affine-factor-conditional-regularity-replay.py",
+          "dest": "verify_neumann_gibbs_integral_affine_factor_conditional_regularity.py"
+        }
+      ],
+      "lean": [
+        "GibbsIntegralAffineFactorFinite"
+      ],
+      "gate_scope": "Approved mathematical scope of TRACE1821; reviewed exact inputs. Root to set exact base/final freeze and integrate separate branch; no remote or main writes by author. Concurrent signed-sum lower source in 1819 already credited. Exact revised ac64f57f root and Dense independent analytic PASS. Original eedd0d82 differs only three attribution/novelty passages (signed-sum lower law explicitly credited). Author exact replay PASS 5152 quadratic norm,3330 rounded two-ended nets,108 projected-rank integral vertical tuples,800 finite component/mass-budget checks; all three -O/-OO/PYTHONOPTIMIZE=1 negative controls fail closed. Lean4.33.1 Std-only PASS 8 declarations, standard axioms only, no sorry; narrow finite algebra, not analytical or disintegration formalization. Exact-head integrated CI and source preservation still mandatory."
+    }
+  ],
+  "sha256": {
+    "native-compatible-exact-scalar-deck-symmetry-revised.md": "90b994dee28a68f725b8284568022d591927a2ab650ca8bac6804b0d0affb867",
+    "native-compatible-angular-twirl-uniform-companion.md": "864a7828d708e2a4c7c0673da92fdc7f7037b49a71ae9f4781a35dae9f86f725",
+    "audit-native-scalar-deck-symmetry-angular-twirl-neumann.md": "a9388c0da5118f0c3d4a6e50074c19dfd027667ebb2a0699212271ad00188e66",
+    "native-compatible-exact-scalar-deck-symmetry-replay.py": "7b038354c6eca8840772e559c6bb7801e2281f93a317ab0da15be22a2ddead20",
+    "NativeScalarDeckSymmetryFinite.lean": "059367918d343e19ec74f85c5a5804d31ed188f1ed3afd0891bfd3b7ff8db5f7",
+    "native-compatible-angular-twirl-replay.py": "ec5cab5e7fb433d0d01d56637f07c16804a1fbb4f5fee132b605f7ab14bcf193",
+    "audit-native-scalar-deck-symmetry-angular-twirl-deck.md": "ccff4eadd06db8e12c68df2a2102b3a81152a4a7537144288db70f1286936d4b",
+    "native-compatible-charged-hilbert-schmidt-companion.md": "a34a57ba28cfb6d65f6019922b87c06d5627f82599e4082cd7a6f9b33d15e3f6",
+    "audit-native-compatible-charged-hilbert-schmidt-neumann.md": "f80139a8062e9d70a284e817af112b7b9793a2a90feb89f5cff0e3a25f5974d2",
+    "native-compatible-charged-hilbert-schmidt-replay.py": "3513d19a7a173e616689378d1407bee6f70fdf0ffbbe666ad0cbe6d5c9e8523e",
+    "NativeChargedCosetFinite.lean": "6936f5012ff0f704339e349d2c0ef1d62e157e84682cfd75f9ff1a4889ad4bd1",
+    "audit-native-compatible-charged-hilbert-schmidt-deck.md": "18b825866f9242d854aca23bcf228930bfd67576f700afa8b993558c6046278a",
+    "native-nonpair-leaf-line-porosity-obstruction.md": "29acd0a1a6e5d67bb9b823227bec4a25dd87220f6e1564c25cdfb75617f9f102",
+    "audit-native-nonpair-leaf-line-porosity-neumann.md": "464be33db86dc8694aeea1f39d4b70dfc6de5565bd8e11da28e298da31dbef72",
+    "audit-native-nonpair-leaf-line-porosity-exterior.md": "3876090da3c47e0fedbd01c148cea4a786f75264071530aea09ee5072d8048d6",
+    "native-nonpair-leaf-line-porosity-replay.py": "d66981652dbe7e31f33031786ea908d4ae97206c6c27460a891c2d4e286d1aea",
+    "NativeNonpairLeafPorosityFinite.lean": "d3bebc1928dde879e301cafdb03ebe5437d13b3a3320c419e7f725ece8e748dd",
+    "native-logarithmic-nonpair-packet-filter-high-rank-quasimodes-final.md": "56d221550059732a8681c9869295509c31aef70613b15af22c82d8cabce3a9b2",
+    "audit-native-logarithmic-nonpair-packet-filter-final-alt.md": "52a4cb2814c4bff6034fabe0468c65aecf1d6748f8e8662e50856e0f1f2766b3",
+    "audit-native-logarithmic-nonpair-packet-filter-final-deck.md": "9cda9af0d6dd8fa34af6c9a8d2ec6acf75a24b4f284fe21c3bdc715ff37f01b8",
+    "audit-native-logarithmic-nonpair-packet-filter-final-neumann.md": "7e81edc2576e6092259beeedc9739a2eabca79e341ab582cd977db58be65b767",
+    "audit-native-logarithmic-nonpair-packet-filter-alt.md": "9b5e5456f8fe7294fdec847cb021770181dbf62ee85e588f8efdcb56a1bb7a82",
+    "audit-native-logarithmic-packet-filter-uniform-phase-and-purity-deck.md": "ccda630aee651fde74d3a54ee2a8a873ae5295a58c0332e4798e60d32f9a1919",
+    "audit-native-uniform-phase-purity-and-bilateral-entropy-neumann.md": "c969d10a875850f3158d6124c9730e15041d25e11899bf1c848f692ab254771d",
+    "audit-native-bilateral-conditional-entropy-gibbs.md": "7bacc0b71ee576175a271e48bd721ab97d2bc7ab548174388368e072813f62df",
+    "native-logarithmic-nonpair-packet-filter-final-replay.py": "f9abd298d63a1704a70d24c56535054ebc9615d41e27da29254c1a0dffc62532",
+    "audit-native-logarithmic-nonpair-gaussian-replay.py": "62f6dfc8775da5511dcebb87d8ff65ad4cc1cba52c87702ad8487089eda06ff1",
+    "native-logarithmic-packet-filter-companions-replay.py": "6b4be70759ac9726c11dbf1e38334f209bf8278d8eeab6d27bd8f7e76aaf249a",
+    "NativeLogarithmicNonpairPacketFilterFinite.lean": "d17c19917bbf554f2fce7ee2b3eab44e2c530ef1771a9bea3a7f2f072faf7eca",
+    "NativeLogarithmicPacketFilterCompanionsFinite.lean": "011c165f8ee524405e875bf3357b312edae06bf9592ab3ba5c6a38c6575dd37b",
+    "native-logarithmic-packet-filter-uniform-phase-and-purity-companion.md": "75e68f06cb87d3922c4f45c47eaa7c43020127c56379bf02f3fbf6d18093a264",
+    "native-bilateral-conditional-entropy-nearcubic-monitor-rank.md": "c1269ecaea884695df2ae47c273fd3079da5516ed9aa16fd2baeb109c68555f9",
+    "native-haar-sum-graph-near-cubic-monitor-singular-rank.md": "fd159a5d487e049fa5a25257b993c9f7501f0f264fd844f51adc6b2981910a3b",
+    "native-physical-free-graph-exact-cubic-monitor-rank-companion.md": "b8884cce953f8678377be352c0a8dfe122cd630934a1b46460f91f32b8982840",
+    "audit-native-haar-sum-graph-near-cubic-monitor-singular-rank-neumann.md": "b3869a6f79c8cfe488b4b6acd2ac158d2971da3cfc73eb20957c7e537a8fa34d",
+    "audit-native-haar-sum-graph-near-cubic-monitor-singular-rank-deck.md": "badf34e5a41887b6c79bbef22d757f1f55e1789cc196eb536883c97fba1c10c4",
+    "audit-native-physical-free-graph-exact-cubic-monitor-rank-neumann.md": "6246790b0a4de0b387999f720000247d3c2c0284102c15ab456960501820a844",
+    "audit-native-haar-sum-and-physical-free-monitor-rank-arithmetic.md": "f1fed23b0347cc18d54fc8d31b13e13a945a8d4114fc825026159ebbe7299a67",
+    "native-haar-free-graph-monitor-rank-replay.py": "e3d654736f63ab35f68e7abe0ae83fd079c57e4e8c92f5a5bd10dc14c9f00ac2",
+    "NativeSumGraphMonitorRankFinite.lean": "cc48143f6de5bda42d48591ce4bf2d221e874fb6b5bb611ec91a689f2b2a126e",
+    "native-gibbs-homoclinic-conditional-frostman.md": "495c1475037856230b6768678f3ad514a64d21d4aecaae2278f75706edeb55c3",
+    "native-gibbs-homoclinic-conditional-frostman-literature-note.md": "fdd629bc49ddac63922c6d23d3a25522d7017ea0d6243cfdd5e6bbee70fe5512",
+    "audit-native-gibbs-homoclinic-conditional-frostman-neumann.md": "312f016a15264e6fe656ad684ccc4db2ac4603ef3cfcec654166e6dd2aaf7ddc",
+    "audit-native-gibbs-homoclinic-conditional-frostman-arithmetic.md": "066d84a315a1472500107645caadc037e699a850b8d0d2466f81bbbe06d7870b",
+    "audit-native-gibbs-homoclinic-conditional-frostman-deck.md": "54ad223eb2510872c5fed6cad09593caa20372bc8468201d86101d75f4b06953",
+    "native-gibbs-homoclinic-conditional-frostman-replay.py": "f16f54793fd4e515302fe8046e48e6b2b52ede0e320fc248e8ce9a0fc80e5238",
+    "NativeHomoclinicConditionalFinite.lean": "f3d03379f78aa57a28fead0a4f3781f33ea1a738d98b79ba1aa4e490b5214354",
+    "native-gibbs-homoclinic-conditional-net-companion.md": "f519230e520132dc3caf5c6d0e544b1a24473cd7d7cd5c2948eba5d064cff37c",
+    "audit-native-gibbs-homoclinic-conditional-net-companion-arithmetic.md": "0780a50af9f378a9e5105d1eef44195453f7e6b2d60b53c97546ecd3b83695da",
+    "audit-native-gibbs-homoclinic-conditional-net-dense.md": "95d9107a65ad934ac18bb5ecf36bce70f23b5ac018d5c0660c1a875683d037d9",
+    "native-gibbs-homoclinic-conditional-net-replay.py": "db4ca523968e4b958c7688432a99229d75cd4556d30bfbdab8c7e0b8e523e2ce",
+    "NativeHomoclinicNetFinite.lean": "83401f823b0f7d0c9b5f6bee2d6fb2f872a3764259d22a93b9bde7d522ae754e",
+    "native-hard-monitor-logarithmic-pressure-rank-law.md": "ffd6793f908125a7142b16b673dfab8d58760f0b97acb11e266f64f455fe2faf",
+    "audit-native-hard-monitor-logarithmic-pressure-rank-law-neumann.md": "2d8ea21c25888f22f0aee29c754d0156cb6a96b6f738bf608b1e5ca61943e7b2",
+    "audit-native-hard-monitor-logarithmic-pressure-rank-law-dense.md": "410985f812af81431b3a3ee659473e74b6aa57b44b8c5b6899c02cb74c946baa",
+    "native-hard-monitor-logarithmic-pressure-rank-replay.py": "55a103656734efd29d41696e8499a492d26a9606ffc8f548cd5b9da80c635c29",
+    "NativeHardMonitorPressureRankFinite.lean": "f53362febc78baa488f142d8bb87a2dc83220504598ad268c2c7c5b81562b8d8",
+    "native-hard-monitor-supercritical-collision-pressure-lower.md": "50d9aa447674db4f74c10984d79eca43c036966f4250349f71aa58c05a67ebf7",
+    "audit-native-hard-monitor-supercritical-collision-pressure-lower-alt.md": "2c0f00ae8315c87b538b0400add53488ec9d1dd4fb147689b5c0fd65215c8581",
+    "audit-native-hard-monitor-supercritical-collision-pressure-lower-neumann.md": "05b43d28c473772fede1e9f9ea63ff0016048af39921f6bebc2374e091b1fa74",
+    "native-hard-monitor-supercritical-collision-pressure-lower-replay.py": "9bd80c11fe5b67f5bf41b645174ffc112056ef6c10064c3b8136402cd619fcd2",
+    "NativeSupercriticalMonitorLowerFinite.lean": "6445169feac5259ff4e37845d0413bd46c307c823ca38a45d453fb1ace333265",
+    "gibbs-integral-affine-factor-conditional-regularity-revised.md": "ac64f57fd8b00bcff29ae686fc89b5ad399232ef119f3125e80aa2101c4307fb",
+    "audit-gibbs-integral-affine-factor-conditional-regularity-neumann.md": "ea6524541e43b9660bfaa6544961071446651e0f3796201a28db05f4f6d0de93",
+    "audit-gibbs-integral-affine-factor-conditional-regularity-dense.md": "a703a3f8f4e471e8cd22315363e9f89d425ed8b0bef07219db0650cd12334f1d",
+    "gibbs-integral-affine-factor-conditional-regularity-finite-receipt.md": "c8e510e6fa89cbab17685585202e8f5fe763a5a66a5357d123251a3196aa1c52",
+    "gibbs-integral-affine-factor-conditional-regularity-replay.py": "eeb37d64cae2d789f4ca7a050c9d7446ac78da41e2afabb82596981f190879dd",
+    "GibbsIntegralAffineFactorFinite.lean": "ddaee7f6394157165ee08e4f15c43366f829b576489226ec8bf75648a2e91364",
+    "audit-native-bilateral-conditional-entropy-nearcubic-monitor-rank-alt.md": "d1f12e80385f0c77f5e1f3eb4ecf189b623d865d18e9321a42f2d9f08832b5c3",
+    "audit-native-gibbs-homoclinic-conditional-net-neumann.md": "4d895a05ff24607a99cd3f086d3a92314a4bba8ff5e79d92948428d2adab04d2"
+  },
+  "archival_evidence": {},
+  "direct_application_reviews": {
+    "EXT-POPESCU-2023": "Exact new direct use TRACE1815 only (Theorem 3.2 and Corollary 3.2; qualitative Lindemann–Weierstrass): compatible rational endpoints give algebraic spectral frequencies and coefficients after removing any deterministic bare scalar. At generic 5∤m, T^m−I invertible implies bare |Tr|²=1 by adjoint Weyl permutation, so the collected exponential polynomial is not identically zero. Distinct algebraic exponentials remain linearly independent over algebraic numbers at every common nonzero algebraic beta; generic trace never vanishes. No quantitative trace lower bound or pin asymptotic. Independent exact proof receipts accompany this application."
+  }
+}

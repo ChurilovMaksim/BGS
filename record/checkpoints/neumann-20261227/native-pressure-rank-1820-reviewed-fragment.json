@@ -1,0 +1,49 @@
+{
+  "base_commit": null,
+  "base_tree": null,
+  "freeze_approved": false,
+  "note": "Exact root and Dense independent analytic PASS on ffd6793f; exact replay 456 signed no-wrap survivors +432 exact monitor losses/telescopes+7 rational conditional covariance checks, Lean finite integer guards compile no axioms. Future separate approved source freeze; optional additional supercritical lower companion awaits review, not included.",
+  "claims": [
+    {
+      "id": "1820",
+      "proof": "native-hard-monitor-logarithmic-pressure-rank-law.md",
+      "title": "Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks",
+      "dependencies": [
+        "1259",
+        "1286",
+        "1293",
+        "1296",
+        "1307",
+        "1312",
+        "1317",
+        "1603",
+        "1812",
+        "1817",
+        "1818"
+      ],
+      "boundary": "Literal physical tau=10^-80, true ordinary balanced degree-two hard P radius 2048 tau N, E complement fixed permutation Haar, actual A=PQP. D2 exact TRACE1307 pressure; for fixed α*<min(bτ−1/2,logλ/(2logΛ_u)), uniformly integer 0≤h≤α*log_λN, some fixed γ*>0 gives count σ(A^{2h})≥1−N^-γ* of order Θ(N⁴ λ^-hD2). Lower via all-four independent physical area conditioned middle nonlinear total radius fixed×λ^-h, exact covariance I/(p_h N⁴), actual TRACE1312 arbitrary-order moving capped signed localization, true P projection and covariance spectral loss. Upper for any fixed threshold exponent γ>0 and any α1<bτ−1/2 via exact cumulative monitor squared loss, shift by Q^h preserving orthogonality, true TRACE1317 fixed positive nonlinear marker hard cutoff and transported subcritical Fourier op estimate, signed no-wrap geometry and TRACE1307 aperture trace. No phase/holonomy or flat marginal assumption on counted unrestricted singular vectors; no cubic upper at short c logN, no supercritical upper or eigenvalue/longer-time/pinned BGS law. Separate simple TRACE1259 radial lower explained. Actual fixed margins only.",
+      "evidence": [
+        "audit-native-hard-monitor-logarithmic-pressure-rank-law-neumann.md",
+        "audit-native-hard-monitor-logarithmic-pressure-rank-law-dense.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-hard-monitor-logarithmic-pressure-rank-replay.py",
+          "dest": "verify_neumann_native_hard_monitor_logarithmic_pressure_rank.py"
+        }
+      ],
+      "lean": [
+        "NativeHardMonitorPressureRankFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    }
+  ],
+  "sha256": {
+    "native-hard-monitor-logarithmic-pressure-rank-law.md": "ffd6793f908125a7142b16b673dfab8d58760f0b97acb11e266f64f455fe2faf",
+    "audit-native-hard-monitor-logarithmic-pressure-rank-law-neumann.md": "2d8ea21c25888f22f0aee29c754d0156cb6a96b6f738bf608b1e5ca61943e7b2",
+    "audit-native-hard-monitor-logarithmic-pressure-rank-law-dense.md": "410985f812af81431b3a3ee659473e74b6aa57b44b8c5b6899c02cb74c946baa",
+    "native-hard-monitor-logarithmic-pressure-rank-replay.py": "55a103656734efd29d41696e8499a492d26a9606ffc8f548cd5b9da80c635c29",
+    "NativeHardMonitorPressureRankFinite.lean": "f53362febc78baa488f142d8bb87a2dc83220504598ad268c2c7c5b81562b8d8"
+  }
+}
