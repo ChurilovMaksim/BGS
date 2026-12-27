@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1861 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1946.**
-Доказано в заявленном объёме: 1790; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1869 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1954.**
+Доказано в заявленном объёме: 1798; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1954](mathematics/fixed-map/native_weak_rank_port_anneal_exact_retention.md) | Exact weak rank-port phase annealing retention of the native deterministic intensity | proved |
+| [BGS-TRACE-1953](mathematics/fixed-map/native_generator_phase_diffuse_super_planck_local_rigidity.md) | Actual diffuse super-Planck generator-diagonal local spectral rigidity | proved |
+| [BGS-TRACE-1952](mathematics/fixed-map/native_static_exterior_rounding_barrier_and_phase_family_rigidity.md) | Nearby simple unitary static-exterior Planck barrier and exact generator-phase family rigidity | proved |
+| [BGS-TRACE-1951](mathematics/fixed-map/native_affine_symmetric_half_orbit_absolute_trace_deletion.md) | Actual unweighted W6 absolute deletion of affine symmetric half-orbit roots | proved |
+| [BGS-TRACE-1950](mathematics/fixed-map/native_primitive_reroot_displacement_entropy_threshold.md) | Actual primitive equal-clock reroot displacement entropy threshold and diagonal Fourier profile | proved |
+| [BGS-TRACE-1949](mathematics/fixed-map/native_repeated_mark_trace_power_calendar_mass.md) | Actual native repeated-mark joint trace-power Gaussian law and collective calendar Fourier mass | proved |
+| [BGS-TRACE-1948](mathematics/fixed-map/native_fuzzy_affine_monitor_signed_defect_polynomial.md) | Actual fixed-order fuzzy affine monitor signed defect polynomial and low-violation deletion | proved |
+| [BGS-TRACE-1947](mathematics/fixed-map/conditioned_mark_pin_obstruction_companion.md) | Conditioned marked scalar pin non-identifiability under affine and sparse phase laws | proved |
 | [BGS-TRACE-1946](mathematics/fixed-map/native_planck_spectral_rounding_robust_marked_design_barrier.md) | Planck spectral rounding robustness barrier for fixed-pin inference from marked designs | proved |
 | [BGS-TRACE-1945](mathematics/fixed-map/marked_gaussian_raw_mass_sign_distinct_pin_information_obstruction.md) | Information-theoretic obstruction to deterministic pin inference from marked Gaussian and raw mass data | proved |
 | [BGS-TRACE-1944](mathematics/fixed-map/native_sign_distinct_activity_dephasing_polynomial.md) | Actual deterministic sign-distinct activity dephasing polynomial and low-activity coefficient suppression | proved |
@@ -136,14 +144,6 @@ $$
 | [BGS-TRACE-1941](mathematics/fixed-map/native_sparse_affine_conditioned_collective_design.md) | Sparse affine conditioned collective moment law with exact fiber probability penalty | proved |
 | [BGS-TRACE-1940](mathematics/fixed-map/native_sparse_minorized_collective_design.md) | Sparse variable minorized actual collective phase-marked design and deterministic windows | proved |
 | [BGS-TRACE-1939](mathematics/fixed-map/native_uniform_affine_collective_calendar_and_linearly_conditioned_design.md) | Uniform arbitrary affine collective total-hop calendars and linearly conditioned marked Gaussian design | proved |
-| [BGS-TRACE-1938](mathematics/fixed-map/native_raw_sign_distinct_macroblock_reduction.md) | Actual deterministic raw canonical reduction to sign-distinct nonzero macroscopic offset records | proved |
-| [BGS-TRACE-1937](mathematics/fixed-map/static_all_distinct_character_collision_resolvent_localization.md) | Exact character collision-resolvent log-determinant localization for static all-distinct signed trace | proved |
-| [BGS-TRACE-1936](mathematics/fixed-map/native_one_copy_balanced_block_calendar_boundary.md) | General one-copy balanced cyclic-shift static boundary and sublinear seam law | proved |
-| [BGS-TRACE-1935](mathematics/fixed-map/native_signed_balanced_collision_calendar_total_variation.md) | Full date-resolved signed balanced static rare-collision calendar ℓ1 law | proved |
-| [BGS-TRACE-1934](mathematics/fixed-map/native_raw_offset_record_positive_signed_mass_law.md) | Actual raw offset-record positive versus signed square mass at Heisenberg scale | proved |
-| [BGS-TRACE-1933](mathematics/fixed-map/native_unbalanced_collective_hop_gap_marked_gaussian.md) | Actual unbalanced collective exact-hop constant gap and marked complex Gaussian trace limit | proved |
-| [BGS-TRACE-1932](mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md) | Actual exact collective all-fixed-order logarithmic norm gap and balanced unitary-moment mixing | proved |
-| [BGS-TRACE-1931](mathematics/fixed-map/native_collective_total_hop_logarithmic_distance_drift.md) | Actual collective total-hop complementary logarithmic norm gap and positive same-record trace | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

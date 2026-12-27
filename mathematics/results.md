@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December fourteenth wave: native equal-clock primitive reroot entropy, true symmetric half-orbit absolute deletion, exact generator-phase local rigidity, repeated-mark trace-power calendar mass and affine fuzzy calendars. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December thirteenth wave: actual uniform affine collective calendars and linearly conditioned designs, sparse minorized and sparse-affine marks, one-endpoint static and raw total-calendar reduction, deterministic dephasing. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1182,7 +1185,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1861 registered claims: 1790 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1869 registered claims: 1798 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1349,7 +1352,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1751 claims)
+### TRACE family (1759 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3104,5 +3107,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1944` | **PROVED** | Actual deterministic sign-distinct activity dephasing polynomial and low-activity coefficient suppression |
 | `BGS-TRACE-1945` | **PROVED** | Information-theoretic obstruction to deterministic pin inference from marked Gaussian and raw mass data |
 | `BGS-TRACE-1946` | **PROVED** | Planck spectral rounding robustness barrier for fixed-pin inference from marked designs |
+| `BGS-TRACE-1947` | **PROVED** | Conditioned marked scalar pin non-identifiability under affine and sparse phase laws |
+| `BGS-TRACE-1948` | **PROVED** | Actual fixed-order fuzzy affine monitor signed defect polynomial and low-violation deletion |
+| `BGS-TRACE-1949` | **PROVED** | Actual native repeated-mark joint trace-power Gaussian law and collective calendar Fourier mass |
+| `BGS-TRACE-1950` | **PROVED** | Actual primitive equal-clock reroot displacement entropy threshold and diagonal Fourier profile |
+| `BGS-TRACE-1951` | **PROVED** | Actual unweighted W6 absolute deletion of affine symmetric half-orbit roots |
+| `BGS-TRACE-1952` | **PROVED** | Nearby simple unitary static-exterior Planck barrier and exact generator-phase family rigidity |
+| `BGS-TRACE-1953` | **PROVED** | Actual diffuse super-Planck generator-diagonal local spectral rigidity |
+| `BGS-TRACE-1954` | **PROVED** | Exact weak rank-port phase annealing retention of the native deterministic intensity |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
