@@ -1,5 +1,35 @@
 # BGS research brief
 
+TRACE1860–1863 establish genuine primary and mixed conductor removal, entire-prefix sparse signed deletion with sharp positive entropy, and exponential-cardinality clustered positive-density signed removal on literal fixed-coupling clocks, including explicitly bounded distinct-primitive ground masks. No generic dense signed cancellation, native weak harmonic upper, or BGS resolution.
+
+
+**Monitored operator moments:** TRACE1855–1859 treat actual positive powers and harmonic adjoint words, exact logarithmic power encodings with outgoing registers, and the full Toeplitz moment-body comparison with a sharp moving-rank horizon coefficient. These are not eigenvalue or unmonitored form-factor laws.
+
+
+**Native superlinear winding and same-vector tight-frame separation:** TRACE1854 gives a sharp all-phase logarithmic one-body and pure-product scale on a superlinear native loop library, via positive mesoscopic cells and exactly disjoint physical colors in all fixed degrees. The same vectors are strongly moved by a larger genuine near-one-design. The sharp matching lower is on individual products, not arbitrary superpositions.
+
+
+**Sharp all-phase orbit-packed native product quasimodes:** TRACE1853 constructs almost N^k-dimensional physically localized product-basis spaces at all prescribed phases for subcritical genuine winding libraries. A separate companion matches the logarithmic upper with the prior TRACE1811 lower on individual Haar-complementary products. No uniform lower on arbitrary entangled superpositions or hard eigenvalue count follows.
+
+
+**Native coherence and moving bases:** TRACE1849–1852 distinguish a genuine moment counterexample, physical holonomy exclusion of primitive collision templates, a quantitative obstruction for overlapping translation pairs, and true moving-basis quasimodes. The high-dimensional all-phase product construction has flat complete same-sign marginals before projection, but asserts no rate or native resonance count.
+
+
+**Static one-body and signed-ray criteria:** TRACE1841–1848 give operator-level exterior transfer, stationary incidence, sparse amplitude UI, explicit parity endpoint holonomy, exact harmonic-prefix domination and radial equivalence/extremizers. The literal finite prefix is controlled through level 25, but neither an asymptotic native weak prefix nor microscopic canonical cancellation has been shown.
+
+
+**Monitored shifted thresholds and spatial compression:** TRACE1836–1840 give sharp two-sided shifted singular counts and interior/exterior crossover laws, a directional Hermitian edge, and exact one-step matrix-ball universality of sharp order. They do not imply complex eigenvalue lower counts or a pinned unmonitored trace.
+
+
+**Monitored spectrum at shrinking scales:** TRACE1832–1835 give strictly subcubic upper ranks in a shrinking algebraic annulus and at a squared-logarithmic power, including a properly shifted Parry-word companion. Separate shifted singular counts distinguish fixed interior radius from logarithmic resolution on the unit circle. They do not determine the unmonitored pinned trace.
+
+
+**Complementary dual-port and marked-readout laws:** TRACE1827–1831 give exact static-port hard-count reciprocity, carrier averages and delay overlap, a carefully delimited analytic pin comparator, a fixed-word monitored law and an actual sparse nonzero-twist Weyl-marked interpolation. They do not determine the unmonitored pinned trace.
+
+
+**Complementary monitored laws:** TRACE1822–1826 distinguish assigned-cycle Pell separation, a strict capped-clock near-unit rank law, fixed-time Bernoulli bulk, a stopped positive-rank upper bound, and the polynomial singular plateau/entropy slope. They do not determine the unmonitored pinned trace.
+
+
 **Fixed-strength scalar symmetries, logarithmic monitor rank and conditional Gibbs regularity:** TRACE-1815, TRACE-1816, TRACE-1817, TRACE-1818, TRACE-1819, TRACE-1820, TRACE-1821 establish compatible scalar symmetries, actual logarithmic diffuse quasimodes and near-unit singular-rank law, and uniform conditional Gibbs regularity. No unconditional higher-copy Heisenberg Haar or pinned scalar asymptotic.
 
 

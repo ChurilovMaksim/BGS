@@ -1,5 +1,35 @@
 # Lean 4 formalization
 
+[ClusteredCarryFinite](Bgs/ClusteredCarryFinite.lean), [ClusteredCarryFullPrefixFinite](Bgs/ClusteredCarryFullPrefixFinite.lean), [NativeArithmeticConditioningFinite](Bgs/NativeArithmeticConditioningFinite.lean), [NativeDenseSphereFinite](Bgs/NativeDenseSphereFinite.lean), [NativeMixedCarryFinite](Bgs/NativeMixedCarryFinite.lean) check finite constituents of TRACE1860–1863, not full native analytic or BGS proof.
+
+
+[HardMonitorAllHorizonFinite](Bgs/HardMonitorAllHorizonFinite.lean), [HardMonitorDefectRegistersFinite](Bgs/HardMonitorDefectRegistersFinite.lean), [HardMonitorExactPowerMomentsFinite](Bgs/HardMonitorExactPowerMomentsFinite.lean), [HardMonitorHarmonicMixedWordsFinite](Bgs/HardMonitorHarmonicMixedWordsFinite.lean), [HardMonitorPowerWindowFinite](Bgs/HardMonitorPowerWindowFinite.lean), [HardMonitorToeplitzMinimaxFinite](Bgs/HardMonitorToeplitzMinimaxFinite.lean) check finite constituents of TRACE1855–1859, not the native asymptotic propagation or the full analytical operator laws.
+
+
+[SuperlinearMesoscopicSieveFinite](Bgs/SuperlinearMesoscopicSieveFinite.lean) check finite constituents of TRACE1854, not full analytic operator proofs or the unmonitored BGS target.
+
+
+[OrbitPackedProductQuasimodesFinite](Bgs/OrbitPackedProductQuasimodesFinite.lean) check finite constituents of TRACE1853, not full analytic operator proofs or the unmonitored BGS target.
+
+
+[AllPhaseCommutingProductsFinite](Bgs/AllPhaseCommutingProductsFinite.lean), [MonomialNativePolarizationFinite](Bgs/MonomialNativePolarizationFinite.lean), [MovingMonomialCollisionFinite](Bgs/MovingMonomialCollisionFinite.lean), [OverlappingPairTwirlFinite](Bgs/OverlappingPairTwirlFinite.lean) check finite constituents of TRACE1849–1852, not full analytic operator proofs or the unmonitored BGS target.
+
+
+[ActualEndpointPrefixGuard](Bgs/ActualEndpointPrefixGuard.lean), [NativeHolonomyParityGuard](Bgs/NativeHolonomyParityGuard.lean), [PrefixAbelEnergyFinite](Bgs/PrefixAbelEnergyFinite.lean), [StaticExteriorOccupancyGuard](Bgs/StaticExteriorOccupancyGuard.lean) check finite constituents of TRACE1841–1848, not full analytic operator proofs or the unmonitored BGS target.
+
+
+[HardMonitorColoredEdgeFinite](Bgs/HardMonitorColoredEdgeFinite.lean), [HardMonitorExteriorClockFinite](Bgs/HardMonitorExteriorClockFinite.lean), [HardMonitorMatricialBallFinite](Bgs/HardMonitorMatricialBallFinite.lean), [HardMonitorNumericalRangeFinite](Bgs/HardMonitorNumericalRangeFinite.lean), [HardMonitorRobinClockFinite](Bgs/HardMonitorRobinClockFinite.lean) check finite constituents of TRACE1836–1840, not the native asymptotic propagation or the full analytical operator laws.
+
+
+[HardMonitorInteriorResolutionFinite](Bgs/HardMonitorInteriorResolutionFinite.lean), [HardMonitorUnitEdgeFinite](Bgs/HardMonitorUnitEdgeFinite.lean), [ParryWordTaperedFinite](Bgs/ParryWordTaperedFinite.lean), [StrictSubcubicInverseLogSquaredFinite](Bgs/StrictSubcubicInverseLogSquaredFinite.lean), [TimeTaperedSingularRankFinite](Bgs/TimeTaperedSingularRankFinite.lean) check finite constituents of TRACE1832–1835; the analytic operator and propagation proofs and the unmonitored BGS target are not fully formalized.
+
+
+[DualPortCarrier](Bgs/DualPortCarrier.lean), [DualPortLocalTransport](Bgs/DualPortLocalTransport.lean), [HardMonitorJordanMixtureFinite](Bgs/HardMonitorJordanMixtureFinite.lean), [PinnedCompatibleInterpolation](Bgs/PinnedCompatibleInterpolation.lean), [RecenteredMarkedInterpolation](Bgs/RecenteredMarkedInterpolation.lean) check finite constituents of TRACE1827–1831, not full analytic operator proofs or the unmonitored BGS target.
+
+
+[CappedPressureRankFinite](Bgs/CappedPressureRankFinite.lean), [HardMonitorRadialBulkFinite](Bgs/HardMonitorRadialBulkFinite.lean), [NativeShadowedSchmidtPellFinite](Bgs/NativeShadowedSchmidtPellFinite.lean), [PolynomialSingularPlateauFinite](Bgs/PolynomialSingularPlateauFinite.lean) check finite constituents of TRACE1822–1826. The analytic claims and unmonitored BGS target are not fully formalized.
+
+
 [GibbsIntegralAffineFactorFinite](Bgs/GibbsIntegralAffineFactorFinite.lean), [NativeChargedCosetFinite](Bgs/NativeChargedCosetFinite.lean), [NativeHardMonitorPressureRankFinite](Bgs/NativeHardMonitorPressureRankFinite.lean), [NativeHomoclinicConditionalFinite](Bgs/NativeHomoclinicConditionalFinite.lean), [NativeHomoclinicNetFinite](Bgs/NativeHomoclinicNetFinite.lean), [NativeLogarithmicNonpairPacketFilterFinite](Bgs/NativeLogarithmicNonpairPacketFilterFinite.lean), [NativeLogarithmicPacketFilterCompanionsFinite](Bgs/NativeLogarithmicPacketFilterCompanionsFinite.lean), [NativeNonpairLeafPorosityFinite](Bgs/NativeNonpairLeafPorosityFinite.lean), [NativeScalarDeckSymmetryFinite](Bgs/NativeScalarDeckSymmetryFinite.lean), [NativeSumGraphMonitorRankFinite](Bgs/NativeSumGraphMonitorRankFinite.lean), [NativeSupercriticalMonitorLowerFinite](Bgs/NativeSupercriticalMonitorLowerFinite.lean) are finite arithmetic and exact identity gates only, not full formalizations of analytic results.
 
 

@@ -36,6 +36,28 @@ def external_amendments(root):
             'malformed external epoch amendment store')
     return store['amendments']
 
+def reviewed_dr_operator_successor(root, identifier, predecessor, successor):
+    """The one exact 2026-12-27 reviewed scalar-to-operator use extension.
+
+    Not a general exception: the complete v1 predecessor, complete successor,
+    and independent review bytes must match. This preserves the historic
+    scalar source and every other sealed contract. The separately selected
+    bibliographic metadata cache must itself validate the active successor.
+    """
+    if identifier != 'EXT-DR-2009':
+        return False
+    digest = lambda value: hashlib.sha256(json.dumps(
+        value, sort_keys=True, separators=(',', ':'), ensure_ascii=False
+    ).encode()).hexdigest()
+    receipt = root / 'record/audits/hilbert_handoff_20261227/audit_EXT_DR_2009_exact_565_574_reconciliation.md'
+    return (
+        digest(predecessor) == 'e4b0b3e4a05477a81f6cde92ce4ed23c6bb8fd06f3cb91a56cdbd5a7d5bb03bf'
+        and digest(successor) == '899f9bcc80f32fb5f46216c8cc0c6cb93311493b0c1bdf8f4769118cb199601c'
+        and receipt.is_file()
+        and sha(receipt) == 'a018f75d5a67b780b31b2d28e732b2da9c752d1e52c0f63423df6e9a92d8809d'
+    )
+
+
 def check_external_epoch(root, epoch):
     """Preserve the sealed 39-row leaf while admitting explicitly reviewed later sources.
 
@@ -174,7 +196,16 @@ def check_external_epoch(root, epoch):
         for (amended_id,field),new_value in amended.items():
             if amended_id==identifier:
                 expected[field]=new_value
-        require(contract(active[identifier])==expected,
+        actual=contract(active[identifier])
+        # Once the new direct applications are registered, rollback to the
+        # scalar-only record is itself a contract error. Sealed scratch
+        # fixtures without a live claim registry retain the original path.
+        live_claims=root/'record/claims.json'
+        operator_use=(identifier=='EXT-DR-2009' and live_claims.is_file() and
+                      any(c.get('id') in {'BGS-TRACE-1856','BGS-TRACE-1859'}
+                          for c in strict_json(live_claims.read_bytes())['claims']))
+        successor=reviewed_dr_operator_successor(root, identifier, expected, actual)
+        require(successor if operator_use else (actual==expected or successor),
                 'historical external contract changed: '+identifier)
     return len(old),len(allowed)
 

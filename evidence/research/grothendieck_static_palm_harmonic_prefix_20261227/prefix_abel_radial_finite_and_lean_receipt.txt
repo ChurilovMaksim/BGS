@@ -1,0 +1,36 @@
+$ lean --version
+exit = 0
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+$ lean PrefixAbelEnergyFinite.lean
+exit = 0
+'PrefixAbelEnergy.fejerFloor' depends on axioms: [propext, Quot.sound]
+'PrefixAbelEnergy.mainClockWeight' depends on axioms: [propext, Quot.sound]
+'PrefixAbelEnergy.triangleWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixAbelEnergy.detRankOneTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixAbelEnergy.equalMassDivides' does not depend on any axioms
+
+$ python3 check_prefix_abel_radial_extremizers.py
+exit = 0
+{"exact_all_NK_simple_clock_fixtures": 464, "exact_carrier_window_majorants": 395, "exact_clock_upper_equalities": 220, "exact_gaussian_rational_fejer_identities": 30, "exact_geometric_two_sided_clock_tests": 928, "exact_rational_cauchy_gram_and_lower_tests": 90, "max_floating_residual": 0.0, "native_asymptotic_simulated": false, "negative_weight_cardinality_guard": true, "separate_floating_abel_logdet_checks": 60, "short_cutoff_nonconverse": true, "status": "pass"}
+
+$ python3 -O check_prefix_abel_radial_extremizers.py
+exit = 1
+Traceback (most recent call last):
+  File "check_prefix_abel_radial_extremizers.py", line 4, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ python3 -OO check_prefix_abel_radial_extremizers.py
+exit = 1
+Traceback (most recent call last):
+  File "check_prefix_abel_radial_extremizers.py", line 4, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ PYTHONOPTIMIZE=1 python3 check_prefix_abel_radial_extremizers.py
+exit = 1
+Traceback (most recent call last):
+  File "check_prefix_abel_radial_extremizers.py", line 4, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.

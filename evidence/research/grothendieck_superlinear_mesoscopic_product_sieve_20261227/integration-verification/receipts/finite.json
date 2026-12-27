@@ -1,0 +1,35 @@
+{
+  "checked_commit": "9600d0c323a8890540f3c47a1acf5759392defc5",
+  "checked_tree": "ab8e2a27389628cda60104dd256bd3da8d0e70dd",
+  "base_for_overlay": "1be034b54e9148160eedb1d67ab3bd0207e9ffe9",
+  "scope": "published exact finite/numerical diagnostic scripts, not analytic theorem or full repo CI",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "scripts": [
+    {
+      "path": "computations/verification/verify_native_superlinear_mesoscopic_sieve.py",
+      "source_sha256": "f70b6409820447b331cc9afced518c53a7d3104020386df5b27659c172090c5b",
+      "canonical_sha256": "76fa87d2f324a5b73095aa7bbd827fcb53c6cad4d954639ec3675bb6ffd9a968",
+      "checks": [
+        {
+          "mode": "normal",
+          "returncode": 0,
+          "output_sha256": "3d287c61a20ecebdbc682a1cd34453e4806d66bd57fc532f1b28de59f841c331",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "returncode": 1,
+          "output_sha256": "5a38cb1e64f907da4636b490d1482de26b4b9c3fb523c0e83d4f04a8cac67357",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "returncode": 1,
+          "output_sha256": "5a38cb1e64f907da4636b490d1482de26b4b9c3fb523c0e83d4f04a8cac67357",
+          "pass_check": true
+        }
+      ]
+    }
+  ],
+  "passed": 3
+}

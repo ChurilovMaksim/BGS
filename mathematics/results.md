@@ -1,5 +1,35 @@
 # Theorem families and their limits
 
+[TRACE-1860](fixed-map/native_sparse_lag_arithmetic_conditioning.md) Actual short sparse-lag arithmetic conditioning and growing-width primary carry removal; [TRACE-1861](fixed-map/native_mixed_conductor_polynomial_preimages.md) Mixed-conductor arithmetic removal through sparse polynomial pullback at arbitrary prime support; [TRACE-1862](fixed-map/native_critical_sparse_carry_signed_entropy.md) Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor; [TRACE-1863](fixed-map/native_positive_density_clustered_carry_cancellation.md) Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks. All within stated scopes.
+
+
+[TRACE-1855](fixed-map/hard-monitor-simultaneous-power-compressions.md) One spatial code for a native logarithmic window of positive powers; [TRACE-1856](fixed-map/hard-monitor-exact-logarithmic-power-dilations.md) Exact joint power compressions to the logarithmic radial margin and true native defect registers; [TRACE-1857](fixed-map/hard-monitor-harmonic-mixed-words.md) Harmonic collapse of all short adjoint words on one buffered native subspace; [TRACE-1858](fixed-map/hard-monitor-toeplitz-body-sharp-minimax.md) The full normalized block Toeplitz moment body and sharp horizon-dependent native minimax order; [TRACE-1859](fixed-map/hard-monitor-all-horizon-moment-resolution.md) All-horizon native moment bracket and the exact mesoscopic dimension-clock coefficient. All within their stated scopes.
+
+
+[TRACE-1854](fixed-map/native_superlinear_winding_mesoscopic_all_phase_sieve.md) Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation. All within their stated scopes.
+
+
+[TRACE-1853](fixed-map/native_all_phase_logarithmic_orbit_packed_product_quasimodes.md) Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity. All within their stated scopes.
+
+
+[TRACE-1849](fixed-map/monomial_obstruction_native_polarization_gap.md) Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap; [TRACE-1850](fixed-map/native_overlapping_pair_twirl_coherence_witness.md) Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges; [TRACE-1851](fixed-map/native_moving_monomial_collision_quasimodes.md) Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace; [TRACE-1852](fixed-map/native_all_phase_commuting_product_quasimodes.md) All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity. All within their stated scopes.
+
+
+[TRACE-1841](fixed-map/native-static-exterior-occupancy-trace-norm.md) Actual native static-exterior radial resolvent and Gram trace-norm transfer and equivalent Palm occupancy test; [TRACE-1842](fixed-map/static-stationary-one-body-incidence.md) Actual stationary partial-match incidence and centered stationary nuclear distance for all carriers; [TRACE-1843](fixed-map/sparse-eigenweights-ui-minimax.md) Sparse spectral-amplitude minimax UI and conditional positive recentered single-ray transfer, with explicit parity endpoint holonomy; [TRACE-1844](fixed-map/sub-heisenberg-overcrowding-and-regularized-logdet.md) Deterministic logarithmic overcrowding bound from disjoint pre-Heisenberg prefix and native positive regularized logarithmic determinant; [TRACE-1845](fixed-map/recentered-endpoint-subgaussian-prefix-transfer.md) Actual fixed-ray exponential diagonal tail and weak pre-Heisenberg harmonic-prefix criterion for positive marked transfer; [TRACE-1846](fixed-map/subheisenberg_prefix_radial_energy_equivalence.md) Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant; [TRACE-1847](fixed-map/cauchy_schur_exact_radial_extremizers.md) Sharp all-radius Abel extremizers by a Cauchy determinant and Schwarz prefixes; [TRACE-1848](fixed-map/literal-finite-prefix-and-sharp-comparator-defect.md) Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction. All within their stated scopes.
+
+
+[TRACE-1836](fixed-map/hard-monitor-unit-edge-colored-sharp-rank.md) Sharp unit-circle shifted singular count without logarithmic prefactor loss by coloring native histories; [TRACE-1837](fixed-map/hard-monitor-uniform-jordan-clock-robin-crossover.md) Phase-uniform interior Jordan-clock count and oscillatory, critical and evanescent Robin crossover; [TRACE-1838](fixed-map/hard-monitor-two-sided-clock-exterior-floor.md) Full compact annular Jordan clock and exterior resolvent-floor counting transition; [TRACE-1839](fixed-map/hard-monitor-numerical-range-scalar-compressions.md) Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions; [TRACE-1840](fixed-map/hard-monitor-exact-matricial-ball-universality.md) Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression. All within their stated scopes.
+
+
+[TRACE-1832](fixed-map/hard-monitor-strict-subcubic-inverse-log-squared.md) Strictly subcubic algebraic count in an inverse-log-squared annulus of the actual hard Green monitor; [TRACE-1833](fixed-map/hard-monitor-time-tapered-strict-subcubic-singular-rank.md) Strictly subcubic singular-rank approximation after a squared-logarithmic time, with a Parry-word transfer application; [TRACE-1834](fixed-map/hard-monitor-interior-polynomial-pseudospectral-count.md) Two-sided polynomial-resolution pseudospectral count at fixed interior radius for the literal hard monitor; [TRACE-1835](fixed-map/hard-monitor-unit-edge-logarithmic-resolution.md) Unit-circle logarithmic-resolution pseudospectral exponent for the actual hard monitor. All within their stated scopes.
+
+
+[TRACE-1827](fixed-map/dual-port-carrier-hard-counts.md) Exact dual-port hard-count reciprocity, Haar-carrier transfer and sharp adjoint pinned obstruction; [TRACE-1828](fixed-map/optional-dual-port-transport-speeds.md) Exact local Lipschitz transport cost and pinned inverse-speed overlap sum rule; [TRACE-1829](fixed-map/pinned-compatible-surgery.md) Exact compatible-grid analytic comparison with prescribed pin levels and stable regularity-controlled one-step reconstruction; [TRACE-1830](fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md) Actual complete fixed-word tracial law, Jordan run mixture and collision-pressure shifted singular tails; [TRACE-1831](fixed-map/recentered-native-marked-return-interpolation.md) Actual stable logarithmic nonzero-twist interpolation of native Heisenberg marked returns. All within their stated scopes.
+
+
+[TRACE-1822](fixed-map/native-shadowed-schmidt-Pell-separation-refinement.md) Actual effective operator-Schmidt delocalization with sharp exponential assigned Pell-cycle spacing; [TRACE-1823](fixed-map/hard-monitor-capped-pressure-rank.md) Capped expansion clocks and a super-half-Ehrenfest pressure law for near-unit singular ranks of the actual hard monitor; [TRACE-1824](fixed-map/hard-monitor-radial-bulk.md) Algebraic radial bulk collapse, fixed-time Bernoulli singular law and nonnormality of the literal hard Green monitor; [TRACE-1825](fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md) Simultaneous all-order rank approximation and a stopped fractal Weyl upper bound for the actual hard monitor; [TRACE-1826](fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md) Complete positive polynomial singular plateau and Renyi pressure slope for the hard monitored map. All within their stated scopes.
+
+
 [TRACE-1815](fixed-map/native-compatible-exact-scalar-deck-symmetry-revised.md) Exact scalar-compatible deck covariance, actual generic-clock trace-phase equidistribution, angular twirl and charged representation HS comparison at fixed physical strength; [TRACE-1816](fixed-map/native-nonpair-leaf-line-porosity-obstruction.md) Actual nonpair equal-holonomy relation fails local stable and unstable line porosity, including specified paired-shift quotients; [TRACE-1817](fixed-map/native-logarithmic-nonpair-packet-filter-high-rank-quasimodes-final.md) Actual logarithmic nonpair broad quasimodes and high-dimensional near-lossless singular sector with polynomial winding and Schmidt spread; [TRACE-1818](fixed-map/native-haar-sum-graph-near-cubic-monitor-singular-rank.md) Actual near-cubic and exact cubic logarithmic complementary monitored singular-rank bounds from invariant SUM-graph packet covariance; [TRACE-1819](fixed-map/native-gibbs-homoclinic-conditional-frostman.md) Uniform two-sided near-volume conditional ball bounds via homoclinic Gibbs translations and untrimmed native near-cubic coherent covariance; [TRACE-1820](fixed-map/native-hard-monitor-logarithmic-pressure-rank-law.md) Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks; [TRACE-1821](fixed-map/gibbs-integral-affine-factor-conditional-regularity-revised.md) Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances. All within stated scopes.
 
 
@@ -1110,7 +1140,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1739 registered claims: 1669 proved, 3 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1781 registered claims: 1711 proved, 3 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1277,7 +1307,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1629 claims)
+### TRACE family (1671 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2910,5 +2940,47 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1819` | **PROVED** | Uniform two-sided near-volume conditional ball bounds via homoclinic Gibbs translations and untrimmed native near-cubic coherent covariance |
 | `BGS-TRACE-1820` | **PROVED** | Sharp actual near-unit singular-rank pressure law for complementary hard broad monitor at centered sub-Ehrenfest logarithmic clocks |
 | `BGS-TRACE-1821` | **PROVED** | Rank-sensitive two-sided conditional Gibbs regularity for arbitrary integral affine factors and projected coherent covariances |
+| `BGS-TRACE-1822` | **PROVED** | Actual effective operator-Schmidt delocalization with sharp exponential assigned Pell-cycle spacing |
+| `BGS-TRACE-1823` | **PROVED** | Capped expansion clocks and a super-half-Ehrenfest pressure law for near-unit singular ranks of the actual hard monitor |
+| `BGS-TRACE-1824` | **PROVED** | Algebraic radial bulk collapse, fixed-time Bernoulli singular law and nonnormality of the literal hard Green monitor |
+| `BGS-TRACE-1825` | **PROVED** | Simultaneous all-order rank approximation and a stopped fractal Weyl upper bound for the actual hard monitor |
+| `BGS-TRACE-1826` | **PROVED** | Complete positive polynomial singular plateau and Renyi pressure slope for the hard monitored map |
+| `BGS-TRACE-1827` | **PROVED** | Exact dual-port hard-count reciprocity, Haar-carrier transfer and sharp adjoint pinned obstruction |
+| `BGS-TRACE-1828` | **PROVED** | Exact local Lipschitz transport cost and pinned inverse-speed overlap sum rule |
+| `BGS-TRACE-1829` | **PROVED** | Exact compatible-grid analytic comparison with prescribed pin levels and stable regularity-controlled one-step reconstruction |
+| `BGS-TRACE-1830` | **PROVED** | Actual complete fixed-word tracial law, Jordan run mixture and collision-pressure shifted singular tails |
+| `BGS-TRACE-1831` | **PROVED** | Actual stable logarithmic nonzero-twist interpolation of native Heisenberg marked returns |
+| `BGS-TRACE-1832` | **PROVED** | Strictly subcubic algebraic count in an inverse-log-squared annulus of the actual hard Green monitor |
+| `BGS-TRACE-1833` | **PROVED** | Strictly subcubic singular-rank approximation after a squared-logarithmic time, with a Parry-word transfer application |
+| `BGS-TRACE-1834` | **PROVED** | Two-sided polynomial-resolution pseudospectral count at fixed interior radius for the literal hard monitor |
+| `BGS-TRACE-1835` | **PROVED** | Unit-circle logarithmic-resolution pseudospectral exponent for the actual hard monitor |
+| `BGS-TRACE-1836` | **PROVED** | Sharp unit-circle shifted singular count without logarithmic prefactor loss by coloring native histories |
+| `BGS-TRACE-1837` | **PROVED** | Phase-uniform interior Jordan-clock count and oscillatory, critical and evanescent Robin crossover |
+| `BGS-TRACE-1838` | **PROVED** | Full compact annular Jordan clock and exterior resolvent-floor counting transition |
+| `BGS-TRACE-1839` | **PROVED** | Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions |
+| `BGS-TRACE-1840` | **PROVED** | Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression |
+| `BGS-TRACE-1841` | **PROVED** | Actual native static-exterior radial resolvent and Gram trace-norm transfer and equivalent Palm occupancy test |
+| `BGS-TRACE-1842` | **PROVED** | Actual stationary partial-match incidence and centered stationary nuclear distance for all carriers |
+| `BGS-TRACE-1843` | **PROVED** | Sparse spectral-amplitude minimax UI and conditional positive recentered single-ray transfer, with explicit parity endpoint holonomy |
+| `BGS-TRACE-1844` | **PROVED** | Deterministic logarithmic overcrowding bound from disjoint pre-Heisenberg prefix and native positive regularized logarithmic determinant |
+| `BGS-TRACE-1845` | **PROVED** | Actual fixed-ray exponential diagonal tail and weak pre-Heisenberg harmonic-prefix criterion for positive marked transfer |
+| `BGS-TRACE-1846` | **PROVED** | Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant |
+| `BGS-TRACE-1847` | **PROVED** | Sharp all-radius Abel extremizers by a Cauchy determinant and Schwarz prefixes |
+| `BGS-TRACE-1848` | **PROVED** | Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction |
+| `BGS-TRACE-1849` | **PROVED** | Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap |
+| `BGS-TRACE-1850` | **PROVED** | Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges |
+| `BGS-TRACE-1851` | **PROVED** | Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace |
+| `BGS-TRACE-1852` | **PROVED** | All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity |
+| `BGS-TRACE-1853` | **PROVED** | Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity |
+| `BGS-TRACE-1854` | **PROVED** | Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation |
+| `BGS-TRACE-1855` | **PROVED** | One spatial code for a native logarithmic window of positive powers |
+| `BGS-TRACE-1856` | **PROVED** | Exact joint power compressions to the logarithmic radial margin and true native defect registers |
+| `BGS-TRACE-1857` | **PROVED** | Harmonic collapse of all short adjoint words on one buffered native subspace |
+| `BGS-TRACE-1858` | **PROVED** | The full normalized block Toeplitz moment body and sharp horizon-dependent native minimax order |
+| `BGS-TRACE-1859` | **PROVED** | All-horizon native moment bracket and the exact mesoscopic dimension-clock coefficient |
+| `BGS-TRACE-1860` | **PROVED** | Actual short sparse-lag arithmetic conditioning and growing-width primary carry removal |
+| `BGS-TRACE-1861` | **PROVED** | Mixed-conductor arithmetic removal through sparse polynomial pullback at arbitrary prime support |
+| `BGS-TRACE-1862` | **PROVED** | Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor |
+| `BGS-TRACE-1863` | **PROVED** | Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

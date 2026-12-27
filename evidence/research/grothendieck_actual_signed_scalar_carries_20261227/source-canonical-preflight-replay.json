@@ -1,0 +1,180 @@
+{
+  "scope": "Exact source candidate and canonical verifier only; no target commit certification",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "finite": [
+    {
+      "dest": "verify_native_arithmetic_conditioning.py",
+      "file": "check_native_arithmetic_conditioning.py",
+      "raw_sha256": "35095a0cbb685e5d6dc27c426acbb6a9ad236d35a96848502024755065750d56",
+      "canonical_sha256": "64ce69810bfaae8ba68f3b7492087097cefebcbce7be7a611f36dd52e1359cda",
+      "args": [],
+      "checks": [
+        {
+          "mode": "normal",
+          "retcode": 0,
+          "output_sha256": "d477db9e97ca2cb746cc9d98bc98393cc0283f8adbc11ed784379c37064dba70",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "retcode": 1,
+          "output_sha256": "8f4550a9ca429e23de15f7c1df2da38523fe795bee5a768a04d20065ccdee41e",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "retcode": 1,
+          "output_sha256": "8f4550a9ca429e23de15f7c1df2da38523fe795bee5a768a04d20065ccdee41e",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "dest": "verify_native_mixed_and_signed_carry.py",
+      "file": "check_native_mixed_and_signed_carry.py",
+      "raw_sha256": "f6da65b879136d04b2400c8df1cdcf590400d4dee2545872ccc0ad51a20446d1",
+      "canonical_sha256": "50827cda2ffbe1a0baa1fafe94e9f42c15ef27181ae74a129086238013ce6c97",
+      "args": [],
+      "checks": [
+        {
+          "mode": "normal",
+          "retcode": 0,
+          "output_sha256": "1a6f28a34b0160d0a62719a5f6ca90a9702ebcd163a3762093ab7715a764ad30",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "retcode": 1,
+          "output_sha256": "6b60f569e2a1d8d50ba829255c95bc58e936324219151e1a4ccff72b4d23f262",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "retcode": 1,
+          "output_sha256": "6b60f569e2a1d8d50ba829255c95bc58e936324219151e1a4ccff72b4d23f262",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "dest": "verify_native_dense_sphere_and_fejer.py",
+      "file": "check_native_dense_sphere_and_fejer.py",
+      "raw_sha256": "c897ba4478de28e73874049202e1509a40bed2c6de59eca27f0ede48b1dd1209",
+      "canonical_sha256": "6054bd0dff1349f7ea45b127872b753ffe6c130693ff188d78b26b6949d24700",
+      "args": [],
+      "checks": [
+        {
+          "mode": "normal",
+          "retcode": 0,
+          "output_sha256": "d2620d22681ee2db9576cff081618d10e32376d3dd70727cc1f1518dad78d4c5",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "retcode": 1,
+          "output_sha256": "f6656357e4398c4a00e3bd7c5e5918f0e244663611383b40d6a18da4efabb37b",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "retcode": 1,
+          "output_sha256": "f6656357e4398c4a00e3bd7c5e5918f0e244663611383b40d6a18da4efabb37b",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "dest": "verify_native_positive_density_clustered_carry.py",
+      "file": "replay_clustered_carry_cancellation.py",
+      "raw_sha256": "e37a2196e94c04a9c17eeb115387b455f79b984aecb90e71fc92be20946d2850",
+      "canonical_sha256": "9f32e7134605d8349b2d07f1026d80c56eb2104533c1b1d6fec48470762f1466",
+      "args": [],
+      "checks": [
+        {
+          "mode": "normal",
+          "retcode": 0,
+          "output_sha256": "b3f70aeb4d028fc296323773e57c9bb2c477d30951cf58ee4cf821ff9e81d883",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "retcode": 1,
+          "output_sha256": "e9a471bf876b1c1b511723ebe1fb03c6b27177ede8d496058ce8dd0141d66e28",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "retcode": 1,
+          "output_sha256": "e9a471bf876b1c1b511723ebe1fb03c6b27177ede8d496058ce8dd0141d66e28",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "dest": "verify_native_clustered_full_prefix.py",
+      "file": "replay_clustered_full_prefix.py",
+      "raw_sha256": "67f125313d8ad8cbc9c018b2335191928fd9f8a25af227cbb5481fae2beb282d",
+      "canonical_sha256": "d5bd64be1b259af13f754392e15b2c02d9c08aec19304734367aaee4e1190281",
+      "args": [],
+      "checks": [
+        {
+          "mode": "normal",
+          "retcode": 0,
+          "output_sha256": "c9cea29495a50196dff0f7de2418c75018f9ccfe3719e50ec7a52157536233b8",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "retcode": 1,
+          "output_sha256": "35964b070d76a3151c5067e6beedf9092c1892af244958595a37dfb2c3aee151",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "retcode": 1,
+          "output_sha256": "35964b070d76a3151c5067e6beedf9092c1892af244958595a37dfb2c3aee151",
+          "pass_check": true
+        }
+      ]
+    }
+  ],
+  "lean_modules": [
+    {
+      "module": "ClusteredCarryFinite",
+      "sha256": "c0e754be7a38fb3391e4505d04d73e723dfeab4a713bc7786de5a5c273f1facf",
+      "log_sha256": "901ea24e89320c576c9cc30aa71a9718fb7f984ba6e9c72c170f8c435fd71b19",
+      "retcode": 0,
+      "pass_check": true
+    },
+    {
+      "module": "ClusteredCarryFullPrefixFinite",
+      "sha256": "869374d06120edf4366f92e3840c678d34a4c6d1aae9341a9a69426fc09803a8",
+      "log_sha256": "47f5d9a77ca1f6a7a41d69c47b7a7112ae349b283dfcb342bcd6a15210febb71",
+      "retcode": 0,
+      "pass_check": true
+    },
+    {
+      "module": "NativeArithmeticConditioningFinite",
+      "sha256": "e7bd88a399a2938fe78fe1de4252b5fd4099dcfcce0d84dd689b46d4f893371b",
+      "log_sha256": "b0491282658e82b114cbb946df7ad9482d9d1c952473a02d4770e943268c987d",
+      "retcode": 0,
+      "pass_check": true
+    },
+    {
+      "module": "NativeDenseSphereFinite",
+      "sha256": "48ca1a0d683c1aa132da14ff6adb55be451bcd8a2e40c9ecfbb4514c071c3f87",
+      "log_sha256": "6eb7bc42878b98f22a2d34b2551fe071a2bb5dac2adbd658d6c6321a636aff26",
+      "retcode": 0,
+      "pass_check": true
+    },
+    {
+      "module": "NativeMixedCarryFinite",
+      "sha256": "f680460e5c5f64358bce5b55c20b70864e3e7b649d9fdd316c122fd6e524d88b",
+      "log_sha256": "f9ee3d2a882f4bc21dd8ab9bc6def3f7ca0996ca07de750f98c2cd4fc146a584",
+      "retcode": 0,
+      "pass_check": true
+    }
+  ],
+  "pass": true
+}

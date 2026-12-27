@@ -1,0 +1,196 @@
+{
+  "protocol": "bgs-native-colored-jordan-clock-and-numerical-range-1836-1840",
+  "base_commit": "9141e5d96d9fbd53d4d546af2b4e06157319ab82",
+  "base_tree": "7b1d90dbe008a47158928fd6be16cd6fa84efef6",
+  "base_count": 1753,
+  "base_external": 128,
+  "old_cache": "evidence/source_metadata/registry_metadata_20261227_trace1835.json",
+  "previous_last": "BGS-TRACE-1835",
+  "source_formula_counts": [
+    151,
+    202,
+    142,
+    145,
+    121
+  ],
+  "sha256": {
+    "audit_colored_two_sided_jordan_clock.md": "4b4d4f99316af1c94bea578113d49c1be1a8493957eb7aca4cdefa6c864dcfa0",
+    "prior_work_jordan_clock.md": "8db1a7bceefea36c59ec4a1fe8d5e31a016a5d85b411b645a87768768f7be8a0",
+    "audit_exterior_floor.md": "6019ed9de46c0e8ecc45b922ae5fa377e2327e19125a79ae4b11a101f643bbc4",
+    "audit_quadrature_scalar_compressions.md": "3f7e4db70d18caae0194784af3a95dedb9626fef8cddbcd5bc0473870fe2ce45",
+    "audit_exact_matricial_ball.md": "0d96aa21824aa9ae37a49cf6011e78df47172c481e4e5ad25ccdde03584e1bf7",
+    "hard_monitor_unit_edge_colored_sharp_rank.md": "c309ddb4780d267cd5ab3770af613c68bde3f9319ba8ba8f960b7f8809a756fc",
+    "check_hard_monitor_colored_edge.py": "4c1a0ce867a78f96ce741679fc6e9055e4556a87ca2debb4cb9cfe5ca5eb336d",
+    "HardMonitorColoredEdgeFinite.lean": "a1b20bc867874273f62701a956debb35bac2ee2faf740e1a30eb1c89a3663a9b",
+    "colored_edge_finite_and_lean_receipt.txt": "1ec65ac8421be6631d821bc2f6fd6cd2c7a347e86db1b2859ac30644a10a3b92",
+    "hard_monitor_uniform_jordan_clock_robin_crossover.md": "7067318977d776b98be1626db2f9df3db6190ee762dd1f09a2d803df73714818",
+    "check_hard_monitor_robin_clock.py": "6ef96247ec3a9c83458ba0acbd0264df0d37f2adc6fcca725aa9936d4e9e3d08",
+    "HardMonitorRobinClockFinite.lean": "a6b602d03385f1660b115450e79792d6eb568034f4523eed6b51b9509904bff2",
+    "robin_clock_finite_and_lean_receipt.txt": "299d99f2e414579f41fd4b92104b41972d9be2b99ab5eed5b1bde4438699a784",
+    "hard_monitor_two_sided_clock_exterior_floor.md": "867c1a94b209ea441b707d419ecb92c1feabd87a78e082bcdd41c8103ea77af9",
+    "check_hard_monitor_exterior_clock.py": "88393f6cbd872bab256938cf10d9e1fa50893580df9982fff5ea1243e00d0508",
+    "HardMonitorExteriorClockFinite.lean": "723fbd50d7da670bed43af597480f9d393ec44f4bbb50c197ea969a165a1335d",
+    "exterior_clock_finite_and_lean_receipt.txt": "451766520e49dd485ed39030cea2233fee854e94b55dfeb02741b64560940b97",
+    "hard_monitor_numerical_range_scalar_compressions.md": "f762eb29ab84d293440769e12e5f058bfe0f0baa61e1a92ac78dcc9a8aaddbe3",
+    "check_numerical_range_scalar_compressions.py": "9fad0b401511603f2924150670299d7aaf4d78e89b76d047140363592b60031c",
+    "HardMonitorNumericalRangeFinite.lean": "134f051b4e5fc75a3fc29f1e4828afc441c4f08f1fb02060c66b89487499959a",
+    "numerical-range_finite_verification.md": "420580fe2294d664192e3b74d2eb28948243bf4f304a3a7c0a552e6478e759e2",
+    "hard_monitor_exact_matricial_ball_universality.md": "3d054699b48363d7700534c872ae4ac38f114da36d52e96655354e57c58db8d9",
+    "check_exact_matricial_ball_universality.py": "0e3078e0d2229c178e7192ba97a7dac9c8d384f3244ef41607bddae7178c2218",
+    "HardMonitorMatricialBallFinite.lean": "ad2e6e4751abdc2c917b286ca0f55f72a0ec0f23c49bc4a117d57952495fc1e3",
+    "matricial-ball_finite_verification.md": "d54e9f229259c9b08050d923d36470e45fd2274c53affd99f9524f159c11ca08"
+  },
+  "claims": [
+    {
+      "id": "1836",
+      "title": "Sharp unit-circle shifted singular count without logarithmic prefactor loss by coloring native histories",
+      "source_file": "hard_monitor_unit_edge_colored_sharp_rank.md",
+      "proof": "hard-monitor-unit-edge-colored-sharp-rank.md",
+      "dependencies": [
+        "1307",
+        "1825",
+        "1834",
+        "1835"
+      ],
+      "boundary": "Actual hard monitored four-endpoint operator at fixed coupling. For every fixed sufficiently large b, uniformly over |z|=1, the count of singular values of D-zI at most b/log N is comparable by constants to N^(4-pi*c/(2b)), c=(log lambda)D2/2. Bounded-degree phase-space coloring removes the log-squared lower prefactor from TRACE1835. No limiting prefactor, complex eigenvalue lower bound, or unmonitored form-factor law.",
+      "evidence": [
+        "colored_edge_finite_and_lean_receipt.txt",
+        "audit_colored_two_sided_jordan_clock.md",
+        "prior_work_jordan_clock.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_hard_monitor_colored_edge.py",
+          "dest": "verify_grothendieck_hard_monitor_colored_edge.py"
+        }
+      ],
+      "lean": [
+        "HardMonitorColoredEdgeFinite"
+      ],
+      "external_dependencies": [],
+      "companions": [],
+      "float_diagnostics": false,
+      "gate_scope": "Source-level review checks the delayed true exit, finite-lag coloring, protected early/late matrix elements, full subspace synthesis cost, and minmax. Integer/rational controls and Lean cover finite constituents."
+    },
+    {
+      "id": "1837",
+      "title": "Phase-uniform interior Jordan-clock count and oscillatory, critical and evanescent Robin crossover",
+      "source_file": "hard_monitor_uniform_jordan_clock_robin_crossover.md",
+      "proof": "hard-monitor-uniform-jordan-clock-robin-crossover.md",
+      "dependencies": [
+        "1834",
+        "1835",
+        "1836"
+      ],
+      "boundary": "Uniformly on each fixed r0<=|z|<=1, r0>0, and a sufficiently short logarithmic clock T, the actual shifted singular count at the least singular value of the length-T Jordan shift minus |z|I is comparable to N^4 exp(-cT). For |z|=exp(-alpha/log N), alpha>=0, threshold b/log N with fixed b>0, and strict interior calibrated time t(alpha,b)<a, the count is comparable to N^(4-c*t(alpha,b)); oscillatory, critical and evanescent branches are stated in the proof. Not a Jordan normal form, a uniform result near zero, or an algebraic resonance count.",
+      "evidence": [
+        "robin_clock_finite_and_lean_receipt.txt",
+        "audit_colored_two_sided_jordan_clock.md",
+        "prior_work_jordan_clock.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_hard_monitor_robin_clock.py",
+          "dest": "verify_grothendieck_hard_monitor_robin_clock.py"
+        }
+      ],
+      "lean": [
+        "HardMonitorRobinClockFinite"
+      ],
+      "external_dependencies": [],
+      "companions": [],
+      "float_diagnostics": true,
+      "gate_scope": "Independent audit checks the positive finite ground vector, exact linear transition, both adjacent-time inequalities, threshold equality and bounded real-clock rounding. Numerical/tactical Lean checks do not prove native pressure."
+    },
+    {
+      "id": "1838",
+      "title": "Full compact annular Jordan clock and exterior resolvent-floor counting transition",
+      "source_file": "hard_monitor_two_sided_clock_exterior_floor.md",
+      "proof": "hard-monitor-two-sided-clock-exterior-floor.md",
+      "dependencies": [
+        "1835",
+        "1836",
+        "1837"
+      ],
+      "boundary": "Same calibrated two-sided shifted singular count on each fixed compact annulus 0<r0<=|z|<=r1 through and beyond the unit circle, in a short log clock. At fixed r>1 the window r-1+b/(log N)^2 gives N^(4-pi*c*sqrt(r/(2*(r-1)*b))) up to constants when its calibrated time is strictly within the corridor. With |z|=exp(-alpha/log N)>1 and fixed alpha<0, b>|alpha| uses the quadrant-II atan2 clock, while 0<b<=|alpha| gives zero at b/log N. The contraction floor can have equality; no general spectral exclusion at the exact floor, no eigenvalue count or unmonitored result.",
+      "evidence": [
+        "exterior_clock_finite_and_lean_receipt.txt",
+        "audit_colored_two_sided_jordan_clock.md",
+        "audit_exterior_floor.md",
+        "prior_work_jordan_clock.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_hard_monitor_exterior_clock.py",
+          "dest": "verify_grothendieck_hard_monitor_exterior_clock.py"
+        }
+      ],
+      "lean": [
+        "HardMonitorExteriorClockFinite"
+      ],
+      "external_dependencies": [],
+      "companions": [],
+      "float_diagnostics": true,
+      "gate_scope": "Two independent readers check the absolute inverse-cubed gap, bounded but nonnegligible mixed errors, fixed integer padding, and the signs of principal minors at both roundings. Exact rational and floating controls are distinguished."
+    },
+    {
+      "id": "1839",
+      "title": "Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions",
+      "source_file": "hard_monitor_numerical_range_scalar_compressions.md",
+      "proof": "hard-monitor-numerical-range-scalar-compressions.md",
+      "dependencies": [
+        "1307",
+        "1603",
+        "1825",
+        "1834",
+        "1836"
+      ],
+      "boundary": "For every phase zeta, the count of real eigenvalues of Re(conj(zeta)D) at least cos(pi/(T+1)) is comparable to N^4 exp(-cT) in the short-clock corridor. At y=1-b/(log N)^2 and pi/sqrt(2b)<a it is comparable to N^(4-pi*c/sqrt(2b)). After arbitrary subspace deletions of sufficiently small comparable size the full closed disk of radius y persists in the numerical range; every boundary point has exact maximal scalar-compression rank of that order. Compression means SDS=wS, not an invariant space, and the counted eigenvalues belong to the Hermitian part, not to D.",
+      "evidence": [
+        "numerical-range_finite_verification.md",
+        "audit_quadrature_scalar_compressions.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_numerical_range_scalar_compressions.py",
+          "dest": "verify_grothendieck_numerical_range_scalar_compressions.py"
+        }
+      ],
+      "lean": [
+        "HardMonitorNumericalRangeFinite"
+      ],
+      "external_dependencies": [],
+      "companions": [],
+      "float_diagnostics": true,
+      "gate_scope": "Independent proof review verifies both Dirichlet endpoints, actual last-date overlap, exact phase, numerical range convexity, threshold-inclusive minmax and the deletion budget. Dense complex tests and exact rational/Lean kernels complement the analytic argument."
+    },
+    {
+      "id": "1840",
+      "title": "Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression",
+      "source_file": "hard_monitor_exact_matricial_ball_universality.md",
+      "proof": "hard-monitor-exact-matricial-ball-universality.md",
+      "dependencies": [
+        "1839"
+      ],
+      "boundary": "At either directionally calibrated radius y of TRACE1839, every k-by-k complex target of norm at most y is an exact one-step spatial compression V*DV for all k up to a sufficiently small fixed multiple of its edge multiplicity M. This still holds after arbitrary subspace deletion and arbitrary-magnitude additive perturbation of ranks at most small multiples of M. The maximal universal size is comparable to M. For every phase the inclusive count changes by at most rank R; the minimum unrestricted perturbation rank making that directional support strictly below y equals its count, and if contractivity is required the cost is between that count and twice it. Not dynamics, powers, an invariant copy, or an eigenvalue law for D.",
+      "evidence": [
+        "matricial-ball_finite_verification.md",
+        "audit_exact_matricial_ball.md"
+      ],
+      "verifiers": [
+        {
+          "file": "check_exact_matricial_ball_universality.py",
+          "dest": "verify_grothendieck_exact_matricial_ball_universality.py"
+        }
+      ],
+      "lean": [
+        "HardMonitorMatricialBallFinite"
+      ],
+      "external_dependencies": [],
+      "companions": [],
+      "float_diagnostics": true,
+      "gate_scope": "Independent review verifies defect-rank-minimal finite dilation, nested spatial compression and the closed/strict spectral intervals. Finite tests separate one-step compression from iteration."
+    }
+  ],
+  "scope": "Five independently reviewed notes on shifted singular, directional Hermitian and spatial compression laws. Finite model, higher-rank numerical geometry and dilation have established prior art; no new load-bearing external source. The multi-time companion is excluded."
+}
