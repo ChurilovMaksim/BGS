@@ -1,0 +1,213 @@
+{
+  "base_commit": "57de5e067f29bbdf054693fab5e3f5634b399a37",
+  "base_tree": "8da266772975575620e205275f4ecd427f5f3564",
+  "freeze_approved": false,
+  "claims": [
+    {
+      "id": "1782",
+      "proof": "heisenberg-commutator-adaptive-corridor.md",
+      "title": "Collective-commutator real block splitting enlarges actual compatible Heisenberg degree and genus corridor",
+      "dependencies": [
+        "1750",
+        "1751",
+        "1752",
+        "1753"
+      ],
+      "boundary": "Actual balanced degree r, N=41^n, weak triangular beta real, X=N beta²→∞, X r^7=o(sqrt N), X r^5(1+n)^2=o(sqrt N). Collective Weyl Lie differential commutator O(r), positive generator commutator O(r³), exact contractive chronological splitting, arithmetic adaptive length and true weighted kinetic tiling imply prior exponential compatible moment, dimension-weighted trace norm and relative individual genus bounds with (r+G)log N=o(X). Simultaneous r=G=N^gamma for gamma<1/16. No fixed physical tau or unaveraged pin, no sharpness.",
+      "evidence": [
+        "audit-heisenberg-commutator-adaptive-corridor-deck.md",
+        "audit-heisenberg-commutator-adaptive-gibbs.md",
+        "audit-harmonic-kinetic-commutator-dense.md"
+      ],
+      "verifiers": [
+        {
+          "file": "heisenberg-commutator-adaptive-replay.py",
+          "dest": "verify_neumann_heisenberg_collective_commutator.py"
+        },
+        {
+          "file": "audit-heisenberg-commutator-adaptive-corridor-replay.py",
+          "dest": "verify_neumann_heisenberg_collective_commutator_independent.py"
+        }
+      ],
+      "lean": [
+        "HeisenbergCollectiveCommutatorFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    },
+    {
+      "id": "1783",
+      "proof": "heisenberg-harmonic-kinetic-degree-corridor.md",
+      "title": "Exact harmonic Bell reduction and degree-proportional native kinetic gap give stronger compatible moment/genus corridor",
+      "dependencies": [
+        "1750",
+        "1751",
+        "1752",
+        "1753",
+        "1782"
+      ],
+      "boundary": "Actual full compatible deck weighted Fourier cover of weak triangular real beta, X=N beta²→∞, Xr^4=o(sqrt N), Xr³(1+n)^2=o(sqrt N). Isometric polar reduction of overlapping Bell insertions to lower degrees, harmonic kernel gap ≥c d and degree-dependent time j_d=ceil(C*/(beta²d)), true full-cover tiling and exact deck-first all-column trace give C exp[-c beta² d(m−1)] on harmonic d and C exp[-c beta²(m−1)] full degree r. Relative individual genus with (r+G)log N=o(X) admits simultaneous gamma<1/10. No classification or orthogonality of overlaps assumed; no fixed-strength pin conclusion.",
+      "evidence": [
+        "audit-heisenberg-harmonic-kinetic-degree-corridor-deck.md",
+        "audit-harmonic-kinetic-commutator-dense.md"
+      ],
+      "verifiers": [
+        {
+          "file": "heisenberg-harmonic-kinetic-replay.py",
+          "dest": "verify_neumann_heisenberg_harmonic_kinetic.py"
+        }
+      ],
+      "lean": [
+        "HeisenbergHarmonicKineticFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    },
+    {
+      "id": "1784",
+      "proof": "native-first-clock-half-character-microscopic-separation.md",
+      "title": "Actual fixed first-clock arithmetic energy separation and projective unfolded Wasserstein gap among half-character pins",
+      "dependencies": [
+        "510",
+        "610",
+        "1740"
+      ],
+      "boundary": "Literal tau=10^-80, v=pi tau/125. Four protected stationary sectors share exact signed character amplitudes; for sufficiently large odd N group energy difference >21000v, actual cross-color subtotal >10900v, rotation-optimized unfolded W1 >28tau despite identical complete deck data. On N=41^n first-clock pin and cross-color energy oscillation width >v/20000 via Chebyshev repelling fixed points; no digit normality. First clock only, not differing limiting local laws or Heisenberg scalar parity result.",
+      "evidence": [
+        "audit-native-first-clock-half-character-gibbs.md",
+        "audit-native-first-clock-half-character-exterior.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-first-clock-half-character-replay.py",
+          "dest": "verify_neumann_first_clock_half_character.py"
+        }
+      ],
+      "lean": [
+        "FirstClockHalfCharacterFinite"
+      ],
+      "companions": [],
+      "external_dependencies": []
+    },
+    {
+      "id": "1785",
+      "proof": "native-signed-gap-poisson-localization.md",
+      "title": "Exact signed relative determinant-phase boundary primitive and localized weighted scalar parity target for actual half pins",
+      "dependencies": [
+        "522",
+        "651",
+        "918",
+        "1044",
+        "1254",
+        "1296",
+        "1613",
+        "1700",
+        "1701",
+        "1702",
+        "1740",
+        "1774",
+        "1775"
+      ],
+      "boundary": "Literal fixed physical tau at N=41^n. Alternative Weyl-Fejer/Hölder proof of previously available simultaneous all-half-pin short prefix (TRACE918 already implies coarse arc cap B_N=N/log N). Signed gap difference primitive includes zero/antipodal atoms exactly, radial relative determinant phase is positive Poisson smoothing of odd primitive. Signed localized pairing tail O_A(R^-1+B_N/R²), radius R≫sqrt(N/log N); one-direction local count-to-radial absolute transfer via odd-tail derivative, and almost-boundary BV L1 transfer at a_N=N^-2. Full companion exact squared-tent Fourier kernel and alias O(N^-1), Stieltjes and determinant identities, generic radius R≫sqrt N; selected-before-smoothing variant only probability/uniform TV weights. No bound making actual relative counts or localized phase vanish, no individual microscopic tightness, weighted parity cancellation or 8/3 limit.",
+      "evidence": [
+        "audit-native-signed-gap-poisson-localization-deck.md",
+        "audit-weighted-scalar-parity-relative-gap-exterior.md",
+        "audit-weighted-scalar-parity-revised-dense.md"
+      ],
+      "verifiers": [
+        {
+          "file": "native-signed-gap-poisson-localization-replay.py",
+          "dest": "verify_neumann_signed_gap_poisson_localization.py"
+        },
+        {
+          "file": "weighted-scalar-parity-relative-gap-phase-replay.py",
+          "dest": "verify_neumann_weighted_relative_gap_phase.py"
+        }
+      ],
+      "lean": [
+        "SignedGapPoissonFinite"
+      ],
+      "companions": [
+        {
+          "file": "weighted-scalar-parity-relative-gap-phase-revised.md",
+          "dest": "weighted-scalar-parity-relative-gap-phase.md",
+          "scope": "Exact scalar kernel, Stieltjes and determinant phase companion prerequisite; §4 selected-before-smoothing requires probability or uniformly bounded-TV weights, explicit original/revision receipts archived. No scalar cancellation."
+        }
+      ],
+      "external_dependencies": []
+    },
+    {
+      "id": "1786",
+      "proof": "fixed-laplace-generic-rate-obstruction.md",
+      "title": "Baire-generic fixed Laplace rate obstruction, weak diffuse reference and regularity-sensitive smooth extension",
+      "dependencies": [
+        "1587"
+      ],
+      "boundary": "Any deterministic N-point arrays uniformly rooted on circumference N, fixed compact nonnegative positive-interior envelope, comparison Sine or local-TV-to-Sine. For countably specified rates→0, residual positive continuous fixed parameters fail each by unbounded limsup normalized discrepancy, including every power N^-c; synchronization of arbitrarily high Fourier marks vs diffuse independent marks, strict two-label gap, Baire. Applies actual native deterministic spectrum and established growing circular Gibbs comparison. Companion weak-diffuse finite comparison with accessible two-label weak limit; separate fixed C^m/C∞ result only rates faster than exp(-cN) for every c, via bounded exponential frequency and normalized second difference. No failure of weak Sine itself, no ordinary exponential/polynomial obstruction for smooth tests, no named observable or native orbit cancellation.",
+      "evidence": [
+        "audit-fixed-laplace-generic-rate-neumann.md",
+        "audit-fixed-laplace-rate-obstruction-exterior.md"
+      ],
+      "verifiers": [
+        {
+          "file": "fixed-laplace-generic-rate-replay.py",
+          "dest": "verify_neumann_fixed_laplace_rate_obstruction.py"
+        },
+        {
+          "file": "audit-fixed-laplace-smooth-exterior-replay.py",
+          "dest": "verify_neumann_fixed_laplace_smooth_independent.py"
+        }
+      ],
+      "lean": [
+        "FixedLaplaceCoherentMarksFinite"
+      ],
+      "companions": [
+        {
+          "file": "fixed-laplace-rate-obstruction-extensions.md",
+          "dest": "fixed-laplace-rate-obstruction-extensions.md",
+          "scope": "Weak diffuse reference and fixed smooth super-exponential rate extension, under their separate hypotheses; analytic scope and independent counterexample boundary in receipt."
+        }
+      ],
+      "external_dependencies": []
+    }
+  ],
+  "archival_evidence": {
+    "weighted-scalar-parity-relative-gap-phase.md": "weighted-scalar-parity-relative-gap-phase.original.md",
+    "weighted-scalar-parity-relative-gap-phase-revision-portable.diff": "weighted-scalar-parity-relative-gap-phase-revision.diff"
+  },
+  "sha256": {
+    "FirstClockHalfCharacterFinite.lean": "3c64d6abebc8b2e799960df87798482ae6682c095c141e4aa80fe3f8b66d71f3",
+    "FixedLaplaceCoherentMarksFinite.lean": "74895c469a510df967391167c83c6f3833426b806b3fdf43073ea4152615a357",
+    "HeisenbergCollectiveCommutatorFinite.lean": "b4fa99a3524e8a5fb55878c9a9a57c67c06bd3f5217261170f127f3927761478",
+    "HeisenbergHarmonicKineticFinite.lean": "8ddd556f3ce65f11a904dfccfc31da2b28515a88a3f5c08c0a0d3894683fc404",
+    "SignedGapPoissonFinite.lean": "845149b19fbd6c795baa43053e3d0f74ade76fbc89e8fe349bf8c8911d99d533",
+    "audit-fixed-laplace-generic-rate-neumann.md": "381cc09bfc0979606831808818973d3354b7cc1178e6fef3039f9ea6e6e402d8",
+    "audit-fixed-laplace-rate-obstruction-exterior.md": "aba4450f753f974b60262bea082a5b5b00e8e32e625eaf1d5b62ce10358de5f9",
+    "audit-fixed-laplace-smooth-exterior-replay.py": "bc8ccffdec770ee421a2e035a6602b773b9d03805e8762ab7144727d83924ff6",
+    "audit-harmonic-kinetic-commutator-dense.md": "389cdd2c8e484e4e3efd6470effcfb6d1bd08d6154345d6ad3d9de097086ecd8",
+    "audit-heisenberg-commutator-adaptive-corridor-deck.md": "742d0c22bc42dd8db65c0b18c8df0de7f49936b683a04929567857da2244b5ae",
+    "audit-heisenberg-commutator-adaptive-corridor-replay.py": "e2eac072b14084dd6feaf8f453ed2b13583f4c2f3476e70a64267cf6f58751cc",
+    "audit-heisenberg-commutator-adaptive-gibbs.md": "d09b2a0d56e4feb2f3d189f04c93ea6c81e35fb1eb0862ddae7d6f2054d52297",
+    "audit-heisenberg-harmonic-kinetic-degree-corridor-deck.md": "3444bbeceb233ba5eb8206a9f4a5c819021fa6698ac553b8fb79b5454e8dc2ba",
+    "audit-native-first-clock-half-character-exterior.md": "05600d6e18ab40e4fe49df2d716fa89a2f44f18c2be766593a7e95e8f124dda6",
+    "audit-native-first-clock-half-character-gibbs.md": "44b83d5edb344893f898941b79d74efee80c4e405b7d36487b444df401524376",
+    "audit-native-signed-gap-poisson-localization-deck.md": "f95e3d33bdbe4cb23091f235ef3a5c557badeee28d4b1291bb8eb3b0bb59418f",
+    "audit-weighted-scalar-parity-relative-gap-exterior.md": "ff0d2387c9627c4e17fef82db90705fd71e1a9d4b358779be6c6e662cad9fe33",
+    "audit-weighted-scalar-parity-revised-dense.md": "599652dea94ea58a838e16ed77b68ca95728bff80363d8cd416e27d3a9f54b31",
+    "fixed-laplace-generic-rate-obstruction.md": "99c2d547c3cfb6a823e272e5cdbe73966fd21780e69e5f538e0ec62a0cc18b11",
+    "fixed-laplace-generic-rate-replay.py": "0e29356fb386f22af8f08e97fccf6dc0d5b6dc1cd5a48dd756b0bf9163475620",
+    "fixed-laplace-rate-obstruction-extensions.md": "135057c9344105b99b69b6c90e8fd1c3578946809983bafb22e9aee754a43894",
+    "heisenberg-commutator-adaptive-corridor.md": "79c112c818673c1d8b20be35c5de0bde610d78e74bfcfbd4ac0a771eced95cea",
+    "heisenberg-commutator-adaptive-replay.py": "53e13089d11efd84d7bfc903476c2a5ad6d70321a8d13d67e1609eee2b55874e",
+    "heisenberg-harmonic-kinetic-degree-corridor.md": "238256ecb6795880f7139dce8a17d03ecc4653a11245308e3fa342f5e635e211",
+    "heisenberg-harmonic-kinetic-replay.py": "6023d606f028e596c6951116cb94c93cc6ba52ff4275521058d6e2aa1a0a429e",
+    "native-first-clock-half-character-microscopic-separation.md": "96711ce3709b5ec603d0b3a0e1f06ed9289200e19d4e86876bf1d1016a11a730",
+    "native-first-clock-half-character-replay.py": "cb7f7b3172a6da4883e0c7c6c0d2c1d8ac0f6a2ec3ae7d874a86b57dcddb3815",
+    "native-signed-gap-poisson-localization-replay.py": "d934b6c796c8d7a61d4fe21b76486ba54fe62af1b742fce94c1e23f472a6a101",
+    "native-signed-gap-poisson-localization.md": "fd096222efdde656dc442b0799cdaaf31fae3ca78b4bc1e852f48659dea4f480",
+    "weighted-scalar-parity-relative-gap-phase-replay.py": "c916b9f0d304b94e344a3eca03e6168102eb6edfd7c20b72e82106d2552737c0",
+    "weighted-scalar-parity-relative-gap-phase-revised.md": "32d5a0642299b55fd9918710b025039fae89de416d9788a0b9c7ad6a6eeeba15",
+    "weighted-scalar-parity-relative-gap-phase-revision-portable.diff": "6e32f20f1db745c9b5a17e5244af9cc8654d918a0c30935b4445ae6fe09c5980",
+    "weighted-scalar-parity-relative-gap-phase.md": "871e6a8dc4b6347af1edbf648e7dac9180b79038f1e8cd4e2416ccbb0af07f86"
+  }
+}
