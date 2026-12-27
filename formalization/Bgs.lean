@@ -606,3 +606,9 @@ import Bgs.LegacyCriticalSquarefree
 import Bgs.LegacyPhysicalMaskArithmetic
 
 import Bgs.LegacyCertificateArithmetic
+
+import Bgs.NativeCentralTemporalFinite
+
+import Bgs.NativeShortClockSupertraceFinite
+
+import Bgs.NativeUnequalChronologicalFinite

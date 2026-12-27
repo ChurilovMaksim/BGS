@@ -1065,7 +1065,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1589 registered claims: 1519 proved, 3 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1611 registered claims: 1541 proved, 3 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1232,7 +1232,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1479 claims)
+### TRACE family (1501 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2715,5 +2715,27 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1523` | **PROVED** | All legal logarithmic-track translated two-source relinkings including exchanged endpoints |
 | `BGS-TRACE-1524` | **PROVED** | Native infinite terminal mark density and entire translated field on ordinary periodic support |
 | `BGS-TRACE-1525` | **PROVED** | Sharp polynomial nuclear norm and exact compatible Bloch gap readout |
+| `BGS-TRACE-1526` | **PROVED** | Shrinking actual physical-defect contour at the exact zero bare residual |
+| `BGS-TRACE-1527` | **PROVED** | Affine-compatible real translated deck-character bounds on the full displacement torus |
+| `BGS-TRACE-1528` | **PROVED** | Physical temporal-defect translated quartet cancellation beyond exact track matching |
+| `BGS-TRACE-1529` | **PROVED** | Native subcritical coherent obstruction and high-winding necessity for tensor holonomy gap |
+| `BGS-TRACE-1530` | **PROVED** | General topological nonpair obstruction for simultaneous structural and physical parallelograms |
+| `BGS-TRACE-1531` | **PROVED** | Full physical near-Planck localization of the translated four-distinct residual |
+| `BGS-TRACE-1532` | **PROVED** | Uniform unweighted small-ball count for actual double parallelograms |
+| `BGS-TRACE-1533` | **PROVED** | Full actual unequal-clock scalar near-Planck physical matching |
+| `BGS-TRACE-1534` | **PROVED** | Signed bounded nonzero-time relative cycles and near-physical mask compatibility |
+| `BGS-TRACE-1535` | **PROVED** | Uniform all-class physical small-ball, weighted prescribed charge pairs and Weyl lag correlation |
+| `BGS-TRACE-1536` | **PROVED** | Chronological all-Bloch collective Weyl trace comparison |
+| `BGS-TRACE-1537` | **PROVED** | Exact translated winding-blank contraction and central charge-library deletion |
+| `BGS-TRACE-1538` | **PROVED** | Actual physical Planck opposite-pair Gaussian test of the near-quartet residual |
+| `BGS-TRACE-1539` | **PROVED** | Finite full-marginal jet with sixth-order corrected literal trace representation |
+| `BGS-TRACE-1540` | **PROVED** | Exact corrected short-clock determinant-cancelled supertrace |
+| `BGS-TRACE-1541` | **PROVED** | Full physical scalar near-Planck localization at arbitrarily short diverging clocks |
+| `BGS-TRACE-1542` | **PROVED** | Exact stationary matching phase reproduction and exponential separately coherent saddle mass |
+| `BGS-TRACE-1543` | **PROVED** | Higher-corrected physical near mask: all translated low-support and small-entropy high-support charge libraries |
+| `BGS-TRACE-1544` | **PROVED** | Exact neutral bounded time-cycle normalization to zero-gap relinking |
+| `BGS-TRACE-1545` | **PROVED** | Arbitrary nonzero-time relative cycles by independent edge pulses and signed stable-area bands |
+| `BGS-TRACE-1546` | **PROVED** | Entire logarithmic winding-blank central charge energy by a positive Wiener union |
+| `BGS-TRACE-1547` | **PROVED** | Actual full-Bloch fourth moment by chronological fibre incompressibility |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
