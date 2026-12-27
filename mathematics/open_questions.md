@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+**Still open:** excluding fixed physical collision templates or constructing moving near-invariants does not determine the sharp two-copy gap of the true holonomy library, actual eigenvalue counts, or the long-time signed form factor.
+
+
 **Still open:** the native pre-Heisenberg harmonic energy O(N) or o(Nlog N), actual Palm UI and the long-clock signed canonical/one-body BGS law are not supplied by these scoped criteria.
 
 

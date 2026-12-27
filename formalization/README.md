@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+[AllPhaseCommutingProductsFinite](Bgs/AllPhaseCommutingProductsFinite.lean), [MonomialNativePolarizationFinite](Bgs/MonomialNativePolarizationFinite.lean), [MovingMonomialCollisionFinite](Bgs/MovingMonomialCollisionFinite.lean), [OverlappingPairTwirlFinite](Bgs/OverlappingPairTwirlFinite.lean) check finite constituents of TRACE1849–1852, not full analytic operator proofs or the unmonitored BGS target.
+
+
 [ActualEndpointPrefixGuard](Bgs/ActualEndpointPrefixGuard.lean), [NativeHolonomyParityGuard](Bgs/NativeHolonomyParityGuard.lean), [PrefixAbelEnergyFinite](Bgs/PrefixAbelEnergyFinite.lean), [StaticExteriorOccupancyGuard](Bgs/StaticExteriorOccupancyGuard.lean) check finite constituents of TRACE1841–1848, not full analytic operator proofs or the unmonitored BGS target.
 
 

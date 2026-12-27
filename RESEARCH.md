@@ -1,5 +1,8 @@
 # BGS research brief
 
+**Native coherence and moving bases:** TRACE1849–1852 distinguish a genuine moment counterexample, physical holonomy exclusion of primitive collision templates, a quantitative obstruction for overlapping translation pairs, and true moving-basis quasimodes. The high-dimensional all-phase product construction has flat complete same-sign marginals before projection, but asserts no rate or native resonance count.
+
+
 **Static one-body and signed-ray criteria:** TRACE1841–1848 give operator-level exterior transfer, stationary incidence, sparse amplitude UI, explicit parity endpoint holonomy, exact harmonic-prefix domination and radial equivalence/extremizers. The literal finite prefix is controlled through level 25, but neither an asymptotic native weak prefix nor microscopic canonical cancellation has been shown.
 
 

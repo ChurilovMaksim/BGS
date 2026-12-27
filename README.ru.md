@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1766 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1848.**
-Доказано в заявленном объёме: 1693; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
+**1770 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1852.**
+Доказано в заявленном объёме: 1697; на проверке: 6; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1852](mathematics/fixed-map/native_all_phase_commuting_product_quasimodes.md) | All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity | proved |
+| [BGS-TRACE-1851](mathematics/fixed-map/native_moving_monomial_collision_quasimodes.md) | Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace | proved |
+| [BGS-TRACE-1850](mathematics/fixed-map/native_overlapping_pair_twirl_coherence_witness.md) | Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges | proved |
+| [BGS-TRACE-1849](mathematics/fixed-map/monomial_obstruction_native_polarization_gap.md) | Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap | proved |
 | [BGS-TRACE-1848](mathematics/fixed-map/literal-finite-prefix-and-sharp-comparator-defect.md) | Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction | proved |
 | [BGS-TRACE-1847](mathematics/fixed-map/cauchy_schur_exact_radial_extremizers.md) | Sharp all-radius Abel extremizers by a Cauchy determinant and Schwarz prefixes | proved |
 | [BGS-TRACE-1846](mathematics/fixed-map/subheisenberg_prefix_radial_energy_equivalence.md) | Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-1839](mathematics/fixed-map/hard-monitor-numerical-range-scalar-compressions.md) | Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions | proved |
 | [BGS-TRACE-1838](mathematics/fixed-map/hard-monitor-two-sided-clock-exterior-floor.md) | Full compact annular Jordan clock and exterior resolvent-floor counting transition | proved |
 | [BGS-TRACE-1837](mathematics/fixed-map/hard-monitor-uniform-jordan-clock-robin-crossover.md) | Phase-uniform interior Jordan-clock count and oscillatory, critical and evanescent Robin crossover | proved |
-| [BGS-TRACE-1836](mathematics/fixed-map/hard-monitor-unit-edge-colored-sharp-rank.md) | Sharp unit-circle shifted singular count without logarithmic prefactor loss by coloring native histories | proved |
-| [BGS-TRACE-1835](mathematics/fixed-map/hard-monitor-unit-edge-logarithmic-resolution.md) | Unit-circle logarithmic-resolution pseudospectral exponent for the actual hard monitor | proved |
-| [BGS-TRACE-1834](mathematics/fixed-map/hard-monitor-interior-polynomial-pseudospectral-count.md) | Two-sided polynomial-resolution pseudospectral count at fixed interior radius for the literal hard monitor | proved |
-| [BGS-TRACE-1833](mathematics/fixed-map/hard-monitor-time-tapered-strict-subcubic-singular-rank.md) | Strictly subcubic singular-rank approximation after a squared-logarithmic time, with a Parry-word transfer application | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

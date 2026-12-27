@@ -1,0 +1,146 @@
+{
+  "scope": "Exact source candidate and canonical verifier only; no target commit certification",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "finite": [
+    {
+      "dest": "verify_monomial_native_polarization.py",
+      "file": "check_monomial_native_polarization.py",
+      "raw_sha256": "1e51fc011fd805973cd41a2b4d859280f3c995fadf595fcb7392a8f592d6d0c7",
+      "canonical_sha256": "70e4630dc01f05e88860f5c1cd0b3a4cddb7179c67356e5895108a133311fa28",
+      "args": [],
+      "checks": [
+        {
+          "mode": "normal",
+          "retcode": 0,
+          "output_sha256": "fe6382cb093c3a1bb78815e62517108a6f1ce0851172506c2b8f72d8bccd4c4a",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "retcode": 1,
+          "output_sha256": "5b9636cc26b5863289283a08ca3abfd96e2146a788841e47c2ecd31ab80f7a7c",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "retcode": 1,
+          "output_sha256": "5b9636cc26b5863289283a08ca3abfd96e2146a788841e47c2ecd31ab80f7a7c",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "dest": "verify_native_overlapping_pair_twirl.py",
+      "file": "check_native_overlapping_pair_twirl.py",
+      "raw_sha256": "7f49e682d0e25380ee15c22831f78e8115c49f99aa628a738689d4d1de76600c",
+      "canonical_sha256": "d88cdf7400c171a7336336e5c6f88f15c9a69293f239864766b93edac3410e21",
+      "args": [],
+      "checks": [
+        {
+          "mode": "normal",
+          "retcode": 0,
+          "output_sha256": "81cdf78c07bd632fa77895a37b450feec2fa7e2dec4d7361bd3864dc091905fa",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "retcode": 1,
+          "output_sha256": "8dac89ed2d616130c42557d1722e98973e09b11916d3b301a8d7b6c758afd3dd",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "retcode": 1,
+          "output_sha256": "8dac89ed2d616130c42557d1722e98973e09b11916d3b301a8d7b6c758afd3dd",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "dest": "verify_native_moving_monomial_collision.py",
+      "file": "check_native_moving_monomial_collision.py",
+      "raw_sha256": "23ce278b1bbcf6d46b58ee58be73c1a0007c20a684299a598d3d78ae4ff5b48c",
+      "canonical_sha256": "3bb3a6cf412a393618a6c0cfb800f504561092b187e28847943be9505c582507",
+      "args": [],
+      "checks": [
+        {
+          "mode": "normal",
+          "retcode": 0,
+          "output_sha256": "4f0e2b12848b1f1341b5b208d2f097acbc7f20ed917d663f61ba3d96b54a766d",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "retcode": 1,
+          "output_sha256": "822511b1479c9171810d95416a1e1c3e73e18295909c187e025d9a52f77920f7",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "retcode": 1,
+          "output_sha256": "822511b1479c9171810d95416a1e1c3e73e18295909c187e025d9a52f77920f7",
+          "pass_check": true
+        }
+      ]
+    },
+    {
+      "dest": "verify_native_all_phase_commuting_products.py",
+      "file": "check_native_all_phase_commuting_products.py",
+      "raw_sha256": "e6f9dc89af9e252d2a54c6dbf26c0b768645689059ace66c06165690b8476746",
+      "canonical_sha256": "40ba1867df5bbf7aaad1e596784b9f4577dd10acc39d4be50a92fefd6136d7f3",
+      "args": [],
+      "checks": [
+        {
+          "mode": "normal",
+          "retcode": 0,
+          "output_sha256": "3c4bfe0f92687f6d6154fe5616d967b13da008a9e76fbe9685e10842fd4b89f9",
+          "pass_check": true
+        },
+        {
+          "mode": "-O",
+          "retcode": 1,
+          "output_sha256": "44e380fe404501befb56941381e0cf832ec116d02d53bb267b83ecf833b1af2b",
+          "pass_check": true
+        },
+        {
+          "mode": "-OO",
+          "retcode": 1,
+          "output_sha256": "44e380fe404501befb56941381e0cf832ec116d02d53bb267b83ecf833b1af2b",
+          "pass_check": true
+        }
+      ]
+    }
+  ],
+  "lean_modules": [
+    {
+      "module": "AllPhaseCommutingProductsFinite",
+      "sha256": "9a3de47a4bd4349275782cab45cbca0733a50511ad31621e29d663615e9d166d",
+      "log_sha256": "4e067004c8cf41874791bedd0e9315baec2e5f98ee7637617fd060f1c625798f",
+      "retcode": 0,
+      "pass_check": true
+    },
+    {
+      "module": "MonomialNativePolarizationFinite",
+      "sha256": "432f11024df6b4f0b481230ec4e274249e1ca3e35aaf649bba338140ee14da56",
+      "log_sha256": "3d740a072168121bfae51384cf18a76ed4d00e337ad220c19d79412fdb089099",
+      "retcode": 0,
+      "pass_check": true
+    },
+    {
+      "module": "MovingMonomialCollisionFinite",
+      "sha256": "8cc2ad6ef10d3a9789eafe7a7a849540e60ba928257927d7b816e2e572ec0b27",
+      "log_sha256": "337796d44d39601e041805e9389e83f8d2a17730786f5ae8cbddafe2e1136a7b",
+      "retcode": 0,
+      "pass_check": true
+    },
+    {
+      "module": "OverlappingPairTwirlFinite",
+      "sha256": "182dca619341f17d19db56b397ff0aad7eb5174c90e2bae76cd9f466690098d2",
+      "log_sha256": "05391bead7d0ae1e4629fe2ab9a4d0d78ebabbe9efef1bf9bb5eacbc63d4829a",
+      "retcode": 0,
+      "pass_check": true
+    }
+  ],
+  "pass": true
+}
