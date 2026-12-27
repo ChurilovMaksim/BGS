@@ -33,7 +33,7 @@ For the nonautonomous classical map \(F_{\boldsymbol a}=\tau_{a_r}F\tau_{a_{r-1}
 \]
 This follows from compactness of the analytic finite derivative witness and the elementary one-dimensional divided-difference sublevel estimate. Consequently the good incoming cutoff \(\chi_d\) has fixed-order spatial derivative bounds polynomial in \(d^{-1}\) (macro parameter derivatives also polynomial in \(c_0^{-1}\)), and the sparse affine-lattice bad input term has norm \(O(d^{\gamma_r/2})+O_M(N^{-M}d^{-C_M})\) exactly as in the one-step proof. This estimate uses only within-coset differences, not the coset origin.
 
-Use the exact finite mixed-phase/Poisson construction in the audited all-fixed-power split FIO theorem \(\texttt{/agent_notes/bgs_20261224_native_all_fixed_power_split_mixing_fio_renewal.md}\), §§1–5, now with translations. For every fixed lift/alias/Poisson choice the phase in variables \(\mathbf x=(z_1,\ldots,z_r,v_1,\ldots,v_{r-1})\) is
+Use the exact finite mixed-phase/Poisson construction in the audited all-fixed-power split FIO theorem [TRACE-1178](native_all_fixed_powers_split_mixing_and_renewal.md), §§1–5, now with translations. For every fixed lift/alias/Poisson choice the phase in variables \(\mathbf x=(z_1,\ldots,z_r,v_1,\ldots,v_{r-1})\) is
 \[
 \begin{split}
  \Phi_{\boldsymbol a}(v,w,\mathbf x)

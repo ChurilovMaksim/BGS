@@ -6,7 +6,7 @@ On native traceless Hilbert–Schmidt space for the original fixed-τ map, one m
     ||M_{N,m} ... M_{N,1}|| <= C_b b^m.
 This strengthens the previous static spectral-radius result to arbitrary nonautonomous products. For one native step at every date and no center translations (or preassigned exact native translated model as separately described), it gives exact signed recurrence deletion for arbitrary time-dependent bounded-degree graph-color partitions. Scalar subtotal is 0 or 1 according to the actual all-zero displacement word's event membership, not automatically 1 for time-dependent labels. No full signed diffuse remainder or full canonical BGS value.
 
-Inputs: audited affine high-input compactness (all fixed r, arbitrary center translations from /agent_notes/bgs_20261224_native_high_all_fixed_lag_innovation_twirl_deletion.md), existing ordinary graph compactness mechanism (/agent_notes/bgs_20261224_native_diffuse_arithmetic_edge_innovation_deletion.md), and weighted Fourier contraction q=e^(-0.0003)+10^-66<1 of the literal classical forward map on nonzero Fourier modes. We only need qualitative high-input mixing, not its polynomial rate.
+Inputs: audited affine high-input compactness (all fixed r, arbitrary center translations from [TRACE-1193](native_high_fixed_lag_innovation_twirl_deletion.md)), existing ordinary graph compactness mechanism ([TRACE-1185](native_diffuse_arithmetic_edge_innovation_deletion.md)), and weighted Fourier contraction q=e^(-0.0003)+10^-66<1 of the literal classical forward map on nonzero Fourier modes. We only need qualitative high-input mixing, not its polynomial rate.
 
 ## 1. Uniform family of classical compact perturbations
 

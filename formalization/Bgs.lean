@@ -598,3 +598,4 @@ import Bgs.LegacyAuditDyadicGuard
 import Bgs.LegacyDifferenceCover
 
 import Bgs.LegacyAuditRareClockArithmetic
+import Bgs.LegacyBispectrumWeightedCharacter

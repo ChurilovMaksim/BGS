@@ -58,7 +58,7 @@ possibly harmless unit constants. Here z=(X,Y) real, amplitudes have fixed compa
 
 For each fixed phase family (5) and any v,v' in centered box, write Δq=v'_q−v_q, Δp=v'_p−v_p. Then
  G=∇_zΦ(v',z)−∇_zΦ(v,z)
-   =∫_{v_q}^{v'_q} D²S_β(z+r d)d dr + Δp(−1,1).
+   =∫_{v_q}^{v'_q} [D²S_β(z+r d) d] dr + Δp(−1,1).
 Taking dot product with d and (2) yields |d·G|≥c_*|Δq|. Upper Hessian bound then gives |Δp|≤C(|G|+|Δq|), hence
             |G|≥c'_h |v'−v|.
 All higher spatial derivatives of G have upper bounds C_{h,j}|v'−v| from the smooth globally extended phases on compact endpoint box. This is true even if one phase evaluation leaves its amplitude chart between v,v'—the global branch extension in §2 is essential. No local doubled center graph or assumption on caustic-free Ad(U^h).
