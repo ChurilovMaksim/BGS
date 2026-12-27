@@ -1,0 +1,12 @@
+PASS: 353220 exact native multiplicities; 52 finite congruence pair identities; 60305 CRT-local coupling checks; 8 exact infinite separation coefficients; 90 exact origin-averaged factorial interval controls; 375 interpolation/eligibility controls.
+Finite/rational tests only: no numerical proof of actual eigenphase matching, DCT, fixed-coupling BGS or full asymptotic transfer.
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/twentieth-wave/spectral/check_native_bare_all_fixed_local_factorial_window.py", line 2, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+PASS optimized guard -O rejects
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/twentieth-wave/spectral/check_native_bare_all_fixed_local_factorial_window.py", line 2, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+PASS optimized guard -OO rejects

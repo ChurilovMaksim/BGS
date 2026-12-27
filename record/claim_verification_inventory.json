@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "a42a986493207dd1f6608a481c822cdbd7a90b9b",
+  "source_blob_sha": "a759696811eb448b2d7a02a63f6fdbf6e5d94045",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -73923,6 +73923,193 @@
       ],
       "formalization": [
         "formalization/Bgs/NativeIndependentGeneratorPhaseAllOrderLogTransportFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1988",
+      "title": "Actual all-fixed-polynomial arithmetic subgroup unbalanced gap from iterated exact quantum echo",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual arithmetic divisor h≤N^β for any fixed β<1: exact integer-label star algebra Sobolev transport, bounded-depth iterated translated-generator differences, calibrated finite commutator word and nonconstant stripe recover actual signed-class charge balance at any fixed order. Uniform strict unbalanced gap with arbitrary scalar-commutator spectator; balanced near-survivor pairing support only here, no full deterministic pin.",
+      "evidence": [
+        "evidence/research/hilbert_twentyfirst_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/iterative-lean-replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/iterative-replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/independent_polynomial_spacing_iterated_echo_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_polynomial_spacing_iterated_echo.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PolynomialSpacingIteratedEchoFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1989",
+      "title": "Actual supercritical stable squeezed pairing subgroup gap and two-thirds echo endpoint",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual full stable balanced/unbalanced subgroup gap beyond coherent square-root scale: finite-torus CV plane Gaussian frame and exact bump embedding, high second carrier, exact unimodular paired squeezed coherent frame, individual chart drift. Initial h=o(N^(3/5)), adaptive exact iterated echo endpoint h=o(N^(2/3)); uniform arbitrary projective spectator and exact compatible gauge phase-conditioned Gaussian. No arbitrary broad contiguous or fixed pin claim.",
+      "evidence": [
+        "evidence/research/hilbert_twentyfirst_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/handoff/supercritical-pair-lean-replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/handoff/supercritical-pair-replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/independent_supercritical_squeezed_pair_gap_audit.md",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/holonomy/audit_native_supercritical_arithmetic_subgroup_squeezed_pair_gap_and_second_carrier.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_supercritical_arithmetic_subgroup_squeezed_pair_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SupercriticalArithmeticSqueezedPairFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1990",
+      "title": "Actual full balanced and unbalanced affine subgroup gap at every fixed polynomial spacing",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual balanced log² complementary and full unbalanced strict affine gap uniformly for every fixed divisor exponent β<1, with arbitrary scalar-commutator spectators. Exact physical outgoing/incoming transpose sine sign, paired residual leading relative cubic cancellation and scaled Fourier l1 gain, error N^-2σ^-2 integrated M^-2; squeezed coordinate frames enable M=N^α any positive α<min(2/3,1−β). Combines exact iterated charge support, stable low cube, signed log-distance drift and all-compatible-low-digit exact allowed cocycle-conditioned Gaussian. Residual high-word entropy remains exponential, no deterministic single pin or full BGS.",
+      "evidence": [
+        "evidence/research/hilbert_twentyfirst_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/paired-sine-lean-replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/paired-sine-replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/carry/independent_paired_sine_residual_all_polynomial_gap_audit.md",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/holonomy/audit_native_paired_sine_residual_and_all_polynomial_balanced_subgroup_gap.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_paired_sine_residual_polynomial_balanced_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PairedSineResidualFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1991",
+      "title": "General fixed-order cyclotomic structural displacement total seam and exact retained nonvanishing",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual fixed k≥2 cyclotomic subgroup ker P_k(L^h) for m=kh in declared literal margins, exact h-return twist mean, total-sum cut seam broad monitor, center kernel and true permutation centralizer pedestal k. Exact primitive distinct-geometric removal by W17 all-character imprimitive mask and geometric reroot fiber, bare perfect quadratic pairing and radical, integer witness 41^{2min(n,b)}−k+exp-small nonzero for every fixed k incl resonances, actual finite nonzero via qualitative Lindemann-Weierstrass. No sign/quantitative lower or unrestricted broad trace estimate.",
+      "evidence": [
+        "evidence/research/hilbert_twentyfirst_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/general/general_cyclotomic_total_seam_lean_replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/general/general_cyclotomic_total_seam_replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/holonomy/audit_native_general_cyclotomic_displacement_total_seam_and_exact_nonvanishing.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_general_cyclotomic_displacement_total_seam_and_exact_nonvanishing.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGeneralCyclotomicDisplacementTotalSeamFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-1992",
+      "title": "Actual bare vanishing-coupling all-fixed factorial window and explicit 41-adic cluster process",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual 41-adic bare common-origin limiting cluster process exact Haar 41-adic multiplicity valuation and independent uniform shift, all fixed factorial moments by dominated convergence, explicit void and coincident/separated pair coefficients; actual varying physical coupling with u=N²|t|=N^{o(1)} preserves every fixed local factorial moment (k≥3 also u≤N^η, η<1/k; pair/canonical u=o(N^1/3)). No fixed literal tau or growing-order claim.",
+      "evidence": [
+        "evidence/research/hilbert_twentyfirst_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/spectral/native_bare_all_fixed_local_factorial_window_lean_replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/spectral/native_bare_all_fixed_local_factorial_window_replay.txt",
+        "evidence/research/hilbert_twentyfirst_wave_20261228/originals/twentyfirst-packet/general/independent_linear_and_native_bare_factorial_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_bare_all_fixed_local_factorial_window.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBareAllFixedLocalFactorialWindowFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 4,

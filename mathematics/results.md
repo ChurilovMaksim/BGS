@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December twentyfirst wave: actual all-polynomial iterative quantum echo and squeezed paired residual gap, cyclotomic retained signed seam, exact bare 41-adic cluster process and varying-coupling all-factorial window. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December twentieth wave: optimal linear local/global transport, actual anti-periodic retained seam, critical subgroup echo, all-order generator-phase log transport. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1203,7 +1206,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1902 registered claims: 1831 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1907 registered claims: 1836 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1370,7 +1373,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1792 claims)
+### TRACE family (1797 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3166,5 +3169,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1985` | **PROVED** | Actual anti-periodic structural displacement subgroup broad total swap seam and retained algebraic nonvanishing |
 | `BGS-TRACE-1986` | **PROVED** | Critical arithmetic subgroup unbalanced gap from exact translated-kick high-frequency quantum echo |
 | `BGS-TRACE-1987` | **PROVED** | Actual independent generator-phase all-fixed Schatten displacement log transport |
+| `BGS-TRACE-1988` | **PROVED** | Actual all-fixed-polynomial arithmetic subgroup unbalanced gap from iterated exact quantum echo |
+| `BGS-TRACE-1989` | **PROVED** | Actual supercritical stable squeezed pairing subgroup gap and two-thirds echo endpoint |
+| `BGS-TRACE-1990` | **PROVED** | Actual full balanced and unbalanced affine subgroup gap at every fixed polynomial spacing |
+| `BGS-TRACE-1991` | **PROVED** | General fixed-order cyclotomic structural displacement total seam and exact retained nonvanishing |
+| `BGS-TRACE-1992` | **PROVED** | Actual bare vanishing-coupling all-fixed factorial window and explicit 41-adic cluster process |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

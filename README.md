@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1902 registered claims; latest TRACE: BGS-TRACE-1987.**
-Proved at stated scope: 1831; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**1907 registered claims; latest TRACE: BGS-TRACE-1992.**
+Proved at stated scope: 1836; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-1992](mathematics/fixed-map/native_bare_all_fixed_local_factorial_window.md) | Actual bare vanishing-coupling all-fixed factorial window and explicit 41-adic cluster process | proved |
+| [BGS-TRACE-1991](mathematics/fixed-map/native_general_cyclotomic_displacement_total_seam_and_exact_nonvanishing.md) | General fixed-order cyclotomic structural displacement total seam and exact retained nonvanishing | proved |
+| [BGS-TRACE-1990](mathematics/fixed-map/native_paired_sine_residual_and_all_polynomial_balanced_subgroup_gap.md) | Actual full balanced and unbalanced affine subgroup gap at every fixed polynomial spacing | proved |
+| [BGS-TRACE-1989](mathematics/fixed-map/native_supercritical_arithmetic_subgroup_squeezed_pair_gap_and_second_carrier.md) | Actual supercritical stable squeezed pairing subgroup gap and two-thirds echo endpoint | proved |
+| [BGS-TRACE-1988](mathematics/fixed-map/native_polynomial_spacing_unbalanced_affine_gap_iterated_quantum_echo.md) | Actual all-fixed-polynomial arithmetic subgroup unbalanced gap from iterated exact quantum echo | proved |
 | [BGS-TRACE-1987](mathematics/fixed-map/native_independent_generator_phase_all_order_log_transport.md) | Actual independent generator-phase all-fixed Schatten displacement log transport | proved |
 | [BGS-TRACE-1986](mathematics/fixed-map/native_critical_arithmetic_subgroup_unbalanced_gap_quantum_echo.md) | Critical arithmetic subgroup unbalanced gap from exact translated-kick high-frequency quantum echo | proved |
 | [BGS-TRACE-1985](mathematics/fixed-map/native_antiperiodic_displacement_total_seam_and_exact_nonvanishing.md) | Actual anti-periodic structural displacement subgroup broad total swap seam and retained algebraic nonvanishing | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1979](mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md) | Actual polynomial-index arithmetic subgroup affine monitor design in prescribed digit cosets | proved |
 | [BGS-TRACE-1978](mathematics/fixed-map/native_quantitative_logarithmic_generator_phase_weak_transfer.md) | Explicit logarithmic generator-phase weak transfer from native energy diagonal arc escape | proved |
 | [BGS-TRACE-1977](mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md) | Sharp cubic microscopic crowding moment criterion for canonical stability under RMS eigenphase transport | proved |
-| [BGS-TRACE-1976](mathematics/fixed-map/native_uniform_gauge_cocycle_phase_and_exact_phase_conditioned_complex_gaussian.md) | Actual exact gauge cocycle phase uniformity and complex Gaussian conditional on any phase subset | proved |
-| [BGS-TRACE-1975](mathematics/fixed-map/native_stable_actual_affine_gap_arbitrary_bare_spectator_and_joint_decoupling.md) | Stable actual affine collective gap and joint decoupling with arbitrary projective bare spectators | proved |
-| [BGS-TRACE-1974](mathematics/fixed-map/native_prime_power_unique_center_and_signed_static_difference_seam.md) | Exact 41-adic proper-period unique-center static signed Sym/Alt difference seam | proved |
-| [BGS-TRACE-1973](mathematics/fixed-map/native_bare_super_planck_canonical_stability.md) | Actual 41-adic bare super-Planck canonical stability at polynomially enlarged vanishing coupling | proved |
-| [BGS-TRACE-1972](mathematics/fixed-map/native_proper_period_displacement_exact_cyclic_difference_fold.md) | Actual proper-period W6 displacement subgroup exact cyclic difference fold | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
