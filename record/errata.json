@@ -910,6 +910,27 @@
       "disposition": "Compare the genuine individual displacement coefficients with their first-order values, then apply the exact translation factor; do not compare an absolute O(tau^2) flow error against an arbitrarily small fixed separation.",
       "downstream": "Uniform macro transition caps at each fixed positive threshold and selected jump deletions unchanged.",
       "authority": "record/audits/legacy_batch84_20261227/trace13341340.md"
+    },
+    {
+      "id": "ERR-128",
+      "title": "TRACE1350/1351 subtheorem dependency and TRACE1354 optimized verifier convention",
+      "disposition": "The observation gap/Markov mixing argument of TRACE1350 is independent of TRACE1351, but the cyclic-word diagonal imports its all-energy uniform overlap. TRACE1351 derives its overlap from TRACE1348, so no dependency cycle is needed. Maintained full_b3 fails closed on optimized Python; its ordinary registered test and Sidon normal/optimized checks pass.",
+      "downstream": "The cyclic diagonal remains valid using explicit earlier geometric and now ordered subtheorem inputs; no false optimized arithmetic receipt.",
+      "authority": "record/audits/legacy_batch85_20261227/trace13481354.md"
+    },
+    {
+      "id": "ERR-129",
+      "title": "TRACE1358 variable marker lengths in placement count",
+      "disposition": "When lengths are arbitrary the placement count is m^(3k), rather than m^(2k). For fixed lengths the original m^(2k) holds. The stronger polynomial combinatorial factor is absorbed by the free high-rank logarithmic threshold constant.",
+      "downstream": "The stated high-rank deletion and fixed-length disjoint loop hierarchy are unchanged.",
+      "authority": "record/audits/legacy_batch85_20261227/trace13551361.md"
+    },
+    {
+      "id": "ERR-130",
+      "title": "TRACE1377 positive Hamming Gram only on physical dephasing domain",
+      "disposition": "Restrict 0<w<=1 and second derivative to m>=2. For w>1, two words ab and ba with vector (1,-1) give 2-2w^2<0, with zero coherent sum. This is an exact counterexample outside the physical domain.",
+      "downstream": "Actual uses w in [0,1] and Heisenberg clocks m>=2, so no native result fails.",
+      "authority": "record/audits/legacy_batch86_20261227/trace13761382.md"
     }
   ]
 }

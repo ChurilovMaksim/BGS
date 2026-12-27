@@ -4,7 +4,7 @@
 
 ## Uniform kick-eigenbasis delocalization at critical energies
 
-The preceding finite-intersection result also permits removal of the critical-energy exclusions from the qualitative transition statement. The additional ingredient is the absence of atomic semiclassical measures on the two critical vertical rails, including eigenenergies approaching their critical values on the lattice scale.
+The [finite-intersection result in TRACE1348](native_actual_kick_eigenbasis_transition_delocalization_and_common_parameter_barrier.md) also permits removal of the critical-energy exclusions from the qualitative transition statement. The additional ingredient is the absence of atomic semiclassical measures on the two critical vertical rails, including eigenenergies approaching their critical values on the lattice scale.
 
 ::: theorem
 For the literal kick generator $A_N$ and bare cat $M_N$, in any orthonormal $A_N$-eigenbasis $(\psi_i)$, $$\max_{i,j}|\langle\psi_i,M_N\psi_j\rangle|\longrightarrow0.$$ This is a qualitative uniform statement over all energies, not a uniform polynomial rate or a cancellation of coherent occupation amplitudes.

@@ -799,3 +799,5 @@ Exact-head compilation is required.
 `Bgs/LegacyBispectrumWeightedCharacter.lean`: TRACE-1165 finite convex-average character selection and quantitative real denominator/modulus inequalities. Pending exact-head compilation; the complex Fourier identities and full spectral inversion theorem are not claimed formalized.
 
 `Bgs/LegacyMarkovFibreCardinality.lean`: finite injective-endpoint cardinal bound used in the TRACE-406 Markov coding audit; pending exact-head compilation. The hyperbolic construction, expansivity, splicing and Livšic theorem are separate analytic inputs.
+
+`Bgs/LegacyHammingDomain.lean`: TRACE-1377 exact two-word quadratic sign on and beyond the physical dephasing domain; pending exact-head compilation. It is a finite constituent and counterexample, not the full occupation theorem.

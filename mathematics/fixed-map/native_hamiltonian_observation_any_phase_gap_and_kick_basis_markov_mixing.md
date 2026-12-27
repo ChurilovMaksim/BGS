@@ -78,7 +78,7 @@ This is a polylogarithmic power-mixing theorem for the actual kick-basis stochas
                  \quad j_{m+1}=j_1 .$$ An ordered length-$m$ word $\mathbf j$ of least cyclic period $d(\mathbf j)\mid m$ possesses precisely $d(\mathbf j)$ distinct cyclic rotations. Each has the same product amplitude and occupation sum as the original word. Thus the complete ordered-pair subtotal in the squared trace where the second word is a cyclic rotation of the first is exactly the positive, parameter-independent quantity $${\cal D}_N(m)=\sum_{\mathbf j}d(\mathbf j)|W_{\mathbf j}|^2 .$$ This counts every actual pair once, including words with repeated periods.
 
 By the actual kick-eigenbasis Markov power mixing proved above, $$\operatorname{Tr}P^m
-           =1+O\bigl(N2^{-\lfloor m/(C_0\log^2N)\rfloor}\bigr).$$ By the uniform overlap theorem including the critical rails, $\rho_N=\max_{ij}P_{ij}\to0$. If $d\mid m$ and $d<m$, words of period dividing $d$ are repetitions of $d$-letter words, so $$\sum_{\mathbf j:d(\mathbf j)\mid d}|W_{\mathbf j}|^2
+           =1+O\bigl(N2^{-\lfloor m/(C_0\log^2N)\rfloor}\bigr).$$ By the [uniform overlap theorem including the critical rails (TRACE1351)](native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap.md), $\rho_N=\max_{ij}P_{ij}\to0$. If $d\mid m$ and $d<m$, words of period dividing $d$ are repetitions of $d$-letter words, so $$\sum_{\mathbf j:d(\mathbf j)\mid d}|W_{\mathbf j}|^2
   =\sum_{j_1,\ldots,j_d}\left(\prod_{\ell=1}^dP_{j_\ell,j_{\ell+1}}\right)^{m/d}
   \le \rho_N^{m-d}\operatorname{Tr}P^d
   \le N\rho_N^{m/2}.$$ The last bound uses $d\le m/2$ and stochasticity. As the full squared-amplitude sum is exactly $\operatorname{Tr}P^m$, it follows that $$0\le m\operatorname{Tr}P^m-{\cal D}_N(m)

@@ -5,11 +5,11 @@
   "workflow_run": 52066833698,
   "job_id": 160997969549,
   "build_status": "success",
-  "reviewed_claims": 1404,
-  "linked_claims": 515,
+  "reviewed_claims": 1460,
+  "linked_claims": 516,
   "compiled_linked_claims": 513,
   "compiled_links": 601,
-  "all_links": 604,
+  "all_links": 605,
   "rows": [
     {
       "id": "BGS-CAYLEY-001",
@@ -872,6 +872,11 @@
       "file": "formalization/Bgs/RevivalClosureRational.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
       "tested_source_sha256": "b998a4fedd22be668705719e5d5663c33540476591b772258eea45c83d16467f"
+    },
+    {
+      "id": "BGS-TRACE-1377",
+      "file": "formalization/Bgs/LegacyHammingDomain.lean",
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-140",

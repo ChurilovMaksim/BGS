@@ -600,3 +600,4 @@ import Bgs.LegacyDifferenceCover
 import Bgs.LegacyAuditRareClockArithmetic
 import Bgs.LegacyBispectrumWeightedCharacter
 import Bgs.LegacyMarkovFibreCardinality
+import Bgs.LegacyHammingDomain

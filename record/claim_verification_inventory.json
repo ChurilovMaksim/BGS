@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "5908487e487f764334837978fdb1c9bad5c05d69",
+  "source_blob_sha": "b173d68faf7463da63fe7709a12c5e76a1dec2c6",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -54734,800 +54734,244 @@
       "id": "BGS-TRACE-1341",
       "title": "Actual almost-unmarked modular innovation channel attenuation and reducing-copy trace",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "At any real mark w in [1/2,1), the full matched/unmarked convex interpolation has uniform complementary norm rate exp(-c(1-w)m/log^2 N). Its exact left multiplication reducing copy is a one-copy physical translation-averaged zero-modular-innovation kick; uniform fixed strength diagonal gap gives complementary norm rate exp(-c(1-w)m) there, and complex Cauchy yields complete signed deletion of paths with a sufficiently small fixed positive fraction of active modular innovations in the uncompressed second trace. Uniform fixed Schatten p norm of J controls arbitrary placement of sufficiently many marks and yields an exact compensated finite-degree Poisson interpolation polynomial with nonnegative coefficients and uniform vanishing tail; finitely many distinct positive critical-strength sample evaluations would recover V_N, but these evaluations and unmarked BGS remain open.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "At any real mark w in [1/2,1), the full matched/unmarked convex interpolation has uniform complementary norm rate exp(-c(1-w)m/log^2 N). Its exact left multiplication reducing copy is a one-copy physical translation-averaged zero-modular-innovation kick; uniform fixed strength diagonal gap gives complementary norm rate exp(-c(1-w)m) there, and complex Cauchy yields complete signed deletion of paths with a sufficiently small fixed positive fraction of active modular innovations in the uncompressed second trace. Uniform fixed Schatten p norm of J controls arbitrary placement of sufficiently many marks and yields an exact compensated finite-degree Poisson interpolation polynomial with nonnegative coefficients and uniform vanishing tail; finitely many distinct positive critical-strength sample evaluations would recover V_N, but these evaluations and unmarked BGS remain open. Independent 2026-12-27 review: Almost-unmarked modular innovation attenuation and reducing-copy trace in stated window.",
       "evidence": [
-        "evidence/research/native_modular_innovation_attenuation_and_reducing_copy_trace/README.md"
+        "evidence/research/native_modular_innovation_attenuation_and_reducing_copy_trace/README.md",
+        "record/audits/legacy_batch85_20261227/trace13411347.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13411347_check.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13411347_check.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Almost-unmarked modular innovation attenuation and reducing-copy trace in stated window."
     },
     {
       "id": "BGS-TRACE-1342",
       "title": "Critical modular weak-mark spectral geometry and exact occupancy or Abel transfer estimates",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "At compensated critical strength the true marked traceless roots are all radially within o(1/N) of the circle, lie within o(1/N) of the true spectrum, preserve separated cluster algebraic counts, and admit one global angular coupling with restricted local squared cost O(N^-2 M^(1-2/p)). Unconditional relative local count errors O(M_*^(1-2/p)). Exact occupancy-based coefficients and separately centered Abel response bounds give conditional single-mark trace transfer; shifted canonical weight cannot replace centered Abel mass even for globally Haar simple spectra. No local O(N) absolute bound inferred.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "At compensated critical strength the true marked traceless roots are all radially within o(1/N) of the circle, lie within o(1/N) of the true spectrum, preserve separated cluster algebraic counts, and admit one global angular coupling with restricted local squared cost O(N^-2 M^(1-2/p)). Unconditional relative local count errors O(M_*^(1-2/p)). Exact occupancy-based coefficients and separately centered Abel response bounds give conditional single-mark trace transfer; shifted canonical weight cannot replace centered Abel mass even for globally Haar simple spectra. No local O(N) absolute bound inferred. Independent 2026-12-27 review: Critical weak-mark geometry and conditional occupancy/Abel transfer only.",
       "evidence": [
-        "evidence/research/native_critical_modular_mark_spectral_geometry_and_occupancy_abel_transfer/README.md"
+        "evidence/research/native_critical_modular_mark_spectral_geometry_and_occupancy_abel_transfer/README.md",
+        "record/audits/legacy_batch85_20261227/trace13411347.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13411347_check.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13411347_check.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Critical weak-mark geometry and conditional occupancy/Abel transfer only."
     },
     {
       "id": "BGS-TRACE-1343",
       "title": "Displacement caustics and sharp classical Schatten threshold for the literal zero-innovation mark",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For smooth periodic real displacement the classical Fourier sequence is never square summable, with logarithmic lower for nonzero sign-changing Jacobian. General anisotropic collapse exponent S/k yields a systematic obstruction; for the literal actual equilibrium line classical l^p holds exactly p>3, and finite quantum Schatten p below three has polynomial divergence at Planck scales, cubic endpoint at least logarithmic, both surviving the stated growing-band removal. No uniform quantum upper p>3 from the classical theorem, no unmarked trace sign inferred.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For smooth periodic real displacement the classical Fourier sequence is never square summable, with logarithmic lower for nonzero sign-changing Jacobian. General anisotropic collapse exponent S/k yields a systematic obstruction; for the literal actual equilibrium line classical l^p holds exactly p>3, and finite quantum Schatten p below three has polynomial divergence at Planck scales, cubic endpoint at least logarithmic, both surviving the stated growing-band removal. No uniform quantum upper p>3 from the classical theorem, no unmarked trace sign inferred. Independent 2026-12-27 review: Literal displacement caustics and sharp classical Schatten threshold, convention sign does not alter magnitudes.",
       "evidence": [
-        "evidence/research/native_displacement_caustics_sharp_classical_schatten_threshold/README.md"
+        "evidence/research/native_displacement_caustics_sharp_classical_schatten_threshold/README.md",
+        "record/audits/legacy_batch85_20261227/trace13411347.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13411347_check.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13411347_check.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
         "independent_review",
-        "external_theorem"
+        "external_theorem",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Literal displacement caustics and sharp classical Schatten threshold, convention sign does not alter magnitudes."
     },
     {
       "id": "BGS-TRACE-1344",
       "title": "Complete critical modular innovation mark removal by kick caustics and invariant joining geometry",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "On the actual fixed map the true kick mixed-action Hessian has rank >=1 everywhere and determinant not identically zero, giving uniform p_max=O(1/N) and polynomial kick IPR gain, hence all two-or-more modular marks disappear at critical strength. The finitely many caustic detunings produce analytic echo graphs with a fixed point and no recurrence under cat conjugacy; invariance of all-clock unitary Husimi joinings excludes their mass. Complete one-marker trace is uniformly o(N) for all integer clocks. Thus the original full canonical statistic equals one compensated critical weak-mark readout plus o(1) unconditionally, uniformly bounded complex strength. The marked readout itself is NOT evaluated and 8/3 remains open. Portable theorem under exact analytic short-kick and conjugate Anosov hypotheses.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "On the actual fixed map the true kick mixed-action Hessian has rank >=1 everywhere and determinant not identically zero, giving uniform p_max=O(1/N) and polynomial kick IPR gain, hence all two-or-more modular marks disappear at critical strength. The finitely many caustic detunings produce analytic echo graphs with a fixed point and no recurrence under cat conjugacy; invariance of all-clock unitary Husimi joinings excludes their mass. Complete one-marker trace is uniformly o(N) for all integer clocks. Thus the original full canonical statistic equals one compensated critical weak-mark readout plus o(1) unconditionally, uniformly bounded complex strength. The marked readout itself is NOT evaluated and 8/3 remains open. Portable theorem under exact analytic short-kick and conjugate Anosov hypotheses. Independent 2026-12-27 review: Unconditional critical first-marker removal by kick caustics and invariant joining; compensated unmarked response still open.",
       "evidence": [
-        "evidence/research/native_complete_critical_modular_mark_removal_common_caustic_joining/README.md"
+        "evidence/research/native_complete_critical_modular_mark_removal_common_caustic_joining/README.md",
+        "record/audits/legacy_batch85_20261227/trace13411347.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13411347_check.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13411347_check.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Unconditional critical first-marker removal by kick caustics and invariant joining; compensated unmarked response still open."
     },
     {
       "id": "BGS-TRACE-1345",
       "title": "Sharp finite quantum Schatten threshold and portable Planck codimension collapse",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "Exact literal quantum zero-innovation marker has Schatten p power order N^((3-p)/2) for 2<=p<3, cubic power order log N, and uniform bounded Schatten p for every p>3. The sharp finite threshold matches the earlier classical threshold, and the known native HS squared order sqrt N is credited. A portable codimension-k Planck WKB lemma gives scale-uniform anisotropic lower under explicit WKB accuracy and phase geometry assumptions. Chronological 2, 3 and >=4 markers have trace bounds sqrt N, log N and O(1). No signed unmarked conclusion.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Exact literal quantum zero-innovation marker has Schatten p power order N^((3-p)/2) for 2<=p<3, cubic power order log N, and uniform bounded Schatten p for every p>3. The sharp finite threshold matches the earlier classical threshold, and the known native HS squared order sqrt N is credited. A portable codimension-k Planck WKB lemma gives scale-uniform anisotropic lower under explicit WKB accuracy and phase geometry assumptions. Chronological 2, 3 and >=4 markers have trace bounds sqrt N, log N and O(1). No signed unmarked conclusion. Independent 2026-12-27 review: Sharp finite quantum Schatten threshold and portable Planck codimension collapse.",
       "evidence": [
-        "evidence/research/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse/README.md"
+        "evidence/research/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse/README.md",
+        "record/audits/legacy_batch85_20261227/trace13411347.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13411347_check.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13411347_check.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Sharp finite quantum Schatten threshold and portable Planck codimension collapse."
     },
     {
       "id": "BGS-TRACE-1346",
       "title": "Exact mixed-action caustic classification and independent all-clock thin echo mechanism",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For the literal action only the exact invariant vertical lines are positive-dimensional gradient fibers; all borderline kick amplitudes localized to slowly growing vertical frequency strips. Exact all-clock thin echo commutant delocalization supplies an independent first-marker removal route. Uniform per-clock compensated critical trace equivalence and stable approximate-commuting joining argument. No evaluation of the surviving unmarked temporal diagonal mass.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the literal action only the exact invariant vertical lines are positive-dimensional gradient fibers; all borderline kick amplitudes localized to slowly growing vertical frequency strips. Exact all-clock thin echo commutant delocalization supplies an independent first-marker removal route. Uniform per-clock compensated critical trace equivalence and stable approximate-commuting joining argument. No evaluation of the surviving unmarked temporal diagonal mass. Independent 2026-12-27 review: Exact connected positive-dimensional gradient fibre components and independent thin echo.",
       "evidence": [
-        "evidence/research/native_explicit_caustic_fibres_and_all_clock_thin_echo_transfer/README.md"
+        "evidence/research/native_explicit_caustic_fibres_and_all_clock_thin_echo_transfer/README.md",
+        "record/audits/legacy_batch85_20261227/trace13411347.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13411347_check.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13411347_check.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exact connected positive-dimensional gradient fibre components and independent thin echo."
     },
     {
       "id": "BGS-TRACE-1347",
       "title": "Two-way nonnative spectral comparison under vanishing eigenangle perturbations",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "Keeping the exact original finite eigenbasis, deterministic simple-spectrum nonnative angle changes O(log N/N) can force the complete canonical weighted value to converge to 8/3; a distinct O(1/N) arithmetic rounding comparison forces liminf above 21 using true Pell clocks. Both preserve fixed-time Egorov and bounded words of total o(N/log N) length. Thus leading short-time structure and even unchanged eigenvectors do not settle the literal full Heisenberg statistic. Neither family replaces the fixed original map.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Keeping the exact original finite eigenbasis, deterministic simple-spectrum nonnative angle changes O(log N/N) can force the complete canonical weighted value to converge to 8/3; a distinct O(1/N) arithmetic rounding comparison forces liminf above 21 using true Pell clocks. Both preserve fixed-time Egorov and bounded words of total o(N/log N) length. Thus leading short-time structure and even unchanged eigenvectors do not settle the literal full Heisenberg statistic. Neither family replaces the fixed original map. Independent 2026-12-27 review: Nonnative same-eigenvector jitter/rounding spectral comparison with exact floor, no literal implication.",
       "evidence": [
-        "evidence/research/native_two_way_canonical_spectral_jitter_rounding_obstruction/README.md"
+        "evidence/research/native_two_way_canonical_spectral_jitter_rounding_obstruction/README.md",
+        "record/audits/legacy_batch85_20261227/trace13411347.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13411347_check.txt"
       ],
       "verifiers": [
-        "computations/maintenance/tests/test_native_caustic_rational_certificate.py"
+        "computations/maintenance/tests/test_native_caustic_rational_certificate.py",
+        "computations/verification/replay_legacy_trace13411347_check.py"
       ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review",
-        "exact_finite_arithmetic_replay"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1348",
-      "title": "Polynomial transition delocalization in the literal kick-generator eigenbasis",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For the literal generator eigenbasis, the true bare cat transition probabilities have uniform polynomially vanishing row cap outside a polynomially small exceptional energy population, global normalized moments O(N^-c_r), and hence complete incoherent closed paths Tr P^m=O(N^(1-c)) uniformly m>=2. The joint energy transition law is absolutely continuous. All-energy Laurent level finiteness removes the earlier algebraic exceptions (critical source energies still excluded); finite-energy trapped classical sets are finite periodic orbits, and exact critical-image separation excludes isolated critical-to-critical energy transfer. Exact common-parameter finite-N anti-concentration and potential occupation frequency crowding delimit averaging; coherent equal-frequency cross terms and the literal full V_N remain open.",
-      "evidence": [
-        "evidence/research/native_actual_kick_eigenbasis_transition_delocalization_and_common_parameter_barrier/README.md"
-      ],
-      "verifiers": [
-        "computations/maintenance/tests/test_native_kick_critical_image_certificate.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review",
-        "exact_finite_arithmetic_replay"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1349",
-      "title": "Independent phase equal-occupation factorial estimate in the actual kick basis",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "In the auxiliary independently phased D(z)M instance using the exact literal kick-generator eigenbasis, all equal-occupation coherent groups together have canonical weighted normalized intensity O(1), from rank-one Haar spectral averaging and full local factorial bounds E(n_I)_k≤(N|I|/2π)^k. Any arbitrary fixed unitary matrix satisfies the auxiliary bound; the project-specific link is the exact occupation Parseval. The common single parameter may have extra frequency collisions and the literal unaveraged τ value is not controlled; no limit of the independent-phase statistic or historical priority is asserted.",
-      "evidence": [
-        "evidence/research/native_independent_phase_equal_occupation_factorial_spectral_bound/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1350",
-      "title": "Unrestricted native all-phase Hamiltonian-observation gap and complete kick-basis Markov mixing",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For every traceless matrix, every unit-circle phase, the actual Q-phase defect plus Hamiltonian commutator has norm at least c/log N of its norm. Exact chord cutoff and clean compression separate the diagonal from finite invariant off-diagonal delay exceptions; a true single-copy finite periodic soft monitor contracts in O(log N). In any exact generator eigenbasis the literal bare-cat transition P has eigenvalue modulus gap >=c/log^2N and ordinary power contraction in O(log^2N), so Tr P^m=1+O(N exp(-cm/log^2N)) throughout Heisenberg bands. Complete cyclic rotations of the true generator-basis words therefore give m+o(1) uniformly in Heisenberg bands, and canonical subtotal 4 independently of coupling; signed distinct-cycle interference still needs -4/3 for CUE. This is not the complete coherent occupation group or literal unmarked form factor.",
-      "evidence": [
-        "evidence/research/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review",
-        "external_theorem"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1351",
-      "title": "Actual critical-rail overlap and classical energy conditional transition compact singular gap",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "All actual generator eigenbasis transition entries tend to zero uniformly, including critical-source energies, via exact localized IMS and rescaled rail semiclassics plus all-level algebraic finite intersections and isolated critical-image separation. Separately, the classical energy conditional operator for a and a composed with the cat is compact on the energy pushforward L2 and has strict singular gap on the mean-zero subspace, controlling critical and regular energy fibers uniformly. This classical singular gap is not a quantum P one-step singular gap; neither statement computes coherent occupations or literal V_N.",
-      "evidence": [
-        "evidence/research/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1352",
-      "title": "Actual kick-basis irreversibility and complete reversed-cycle cancellation",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "At the literal generator the exact classical cubic asymmetric moment tends to 9/50000000, preventing generator-preserving antiunitary reversal for sufficiently large N. The symmetrized reverse transition and complex reversed-edge transfer have norm at most 1-c/log^2 N; after exact removal of rotation overlaps and repeated words the complete signed reversed cyclic relation is o(1) uniformly m>=C log^3 N, all common phases. It contributes zero to canonical V; the distinct nonreversed remainder is not evaluated.",
-      "evidence": [
-        "evidence/research/native_kick_basis_irreversibility_and_complete_reversed_cycle_cancellation/README.md"
-      ],
-      "verifiers": [
-        "computations/maintenance/tests/test_native_kick_irreversible_moment.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review",
-        "exact_finite_arithmetic_replay"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1353",
-      "title": "Complete once-counted cancellation of growing long oriented segment rewirings",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For m comparable to N, the full once-counted union of true noncyclic nonreversed pairs formed by reordering up to the maximum possible K=floor(m/(B log^3 N)) oriented intact segments of length at least ceil(B log^3 N), with a genuine changed successor label at every cut, has signed subtotal O_D(N^-D) uniformly at every common phase. Repeated and ambiguous source words are included. Additionally at any single fixed relative cyclic alignment the complete once-counted union of uninterrupted matching runs of H=ceil(C_D log^3 N) positions has signed subtotal 1+O_D(N^-D), even with arbitrary unmatched tails and unequal occupations. Union over different alignments and arbitrary dense short-segment rearrangements remain open.",
-      "evidence": [
-        "evidence/research/native_long_oriented_segment_rewiring_signed_cancellation/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1354",
-      "title": "Exact two- and three-occupation additive rigidity of the literal 41-power generator",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For every N=41^n, n>=1, sums of any two or three generator eigenenergies agree only for identical unordered multisets including multiplicity. Corresponding degree-two and degree-three scalar-time Cesaro averages equal independent torus Haar averages. No general affine rational independence, growing-degree occupation estimate, finite-time quantitative phase averaging or literal phase conclusion is implied.",
-      "evidence": [
-        "evidence/research/native_generator_all_41_power_two_occupation_rigidity/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_kick_sidon.py",
-        "computations/verification/replay_native_kick_full_b3.py",
-        "computations/maintenance/tests/test_native_kick_additive_rigidity_certificate.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 3,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review",
-        "exact_finite_arithmetic_replay"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1355",
-      "title": "Exact rational-inner coherent return law for the independent-phase comparison",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "In the auxiliary independently phased actual kick-basis unitary, the complete coherent equal-occupation intensity is the exact sum of degree distributions of powers of the rational-inner first-return functions. For irreducible stochastic P each distribution has mass one and exact mean k(N-1), from generic radial Blaschke degree N-1. This is a general finite-unitary identity with no direct common phase, Heisenberg shape, or literal unmarked inference.",
-      "evidence": [
-        "evidence/research/native_independent_phase_coherent_rational_inner_first_return/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1356",
-      "title": "Actual kick-basis spectral arc escape and complete critical dephasing removal",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "Uniform shrinking-arc escape for all regular energy rows of the actual generator basis, including the literal map, yields all-start temporal averaged transition trace o(N), squared Frobenius norm o(N). Complete positive cyclic marker gap expansion and uniform factorial tail prove compensated physical A-basis critical dephasing response equals V_N+o(1) uniformly for bounded complex gamma and, quantitatively, all |gamma| up to (1-eta) log(1/epsilon_N)/b, with epsilon_N the normalized temporal trace/Frobenius defect tending to zero. No full-strength extrapolation or original V evaluation.",
-      "evidence": [
-        "evidence/research/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1357",
-      "title": "Complete all-alignment near-rotation Hamming union",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For clocks m comparable to N and a sufficiently small fixed c, the full actual once-counted union of ordered pairs within Hamming distance floor(c m/log^2 N) in some relative cyclic alignment has signed subtotal m plus a superpolynomial error. Removing exact rotations leaves zero asymptotic signed subtotal. This covers any scattered mismatch pattern in that range and every real common phase. Arbitrary dense mismatches remain open.",
-      "evidence": [
-        "evidence/research/native_kick_basis_complete_near_rotation_hamming_union/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1358",
-      "title": "Cross-alignment rank deletion, disjoint loop hierarchy and exact coarse-exit feedback",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "Exact native overlap rank provides signed repeated-position suppression for arbitrary free gaps. All fixed disjoint long matching-block intersections flatten to a product of the actual spectral trace loops of the permutation of source and target cyclic orders; complete fixed-k disjoint marker sums have a positive squared symmetric-polynomial expression and k=2 centered Fejer mass. One-side-disjoint genuine exit-marker intersections vanish at superpolynomial accuracy; the low-rank opposite-order overlap with coarse exit retains the actual shortened-clock squared trace without the immediate-exit correction. These are exact or controlled signed topology formulas, not once-counted unrestricted cross-offset union or a closed phase-specific spectral hierarchy.",
-      "evidence": [
-        "evidence/research/native_kick_basis_cross_alignment_overlap_rank_loop_hierarchy/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1359",
-      "title": "Arbitrary-degree generator relation congruences and discrete branch phase symmetry",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "Every exact integral linear relation among literal generator eigenenergies at N=41^n, n>=2, has each base branch coefficient aggregate divisible by 41. The affine assertion also holds at n=1. Consequently exact equal-degree occupation sums up to degree 40 have identical base histograms; at arbitrary degree the scalar-time mean is invariant under independent 41st-root phases on each base branch. This does not establish full affine independence, higher prefix histograms, or a literal fixed coupling spectral average.",
-      "evidence": [
-        "evidence/research/native_generator_arbitrary_degree_base_histogram_congruences/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_kick_base_histogram_rank.py",
-        "computations/maintenance/tests/test_native_kick_histogram_rank_certificate.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 2,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review",
-        "exact_finite_arithmetic_replay"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1360",
-      "title": "Explicit spectral-arc escape and growing conditional dephasing corridor",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For L=logloglog N and the literal map, except energy row fraction O(exp(-c sqrt L)), Floquet spectral arc probability on |I|<=c/L is O(L^-1/2). Uniform long-clock averaged transition normalized trace and Frobenius squared defect are O(L^-1/4); the compensated actual conditional dephasing equivalence holds for |gamma|<=c log L. No extrapolation to full dephasing nor evaluation of literal V_N.",
-      "evidence": [
-        "evidence/research/native_quantitative_kick_arc_escape_growing_dephasing_corridor/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review",
-        "external_theorem"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1361",
-      "title": "Generic joint-energy Poisson bracket separation and quantum exceptional operator-norm excision",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For the actual symbol pair a and b=a composed with the bare cat, the generic complex Laurent fibre has exactly 1296 distinct transverse points with pairwise distinct Poisson bracket values. Exact mod1009 elimination has squarefree degree1296 and determinant143; elementary uniform degree bound lifts this to characteristic zero. In the actual kick-eigenbasis Markov matrix, the physical critical energy rows/columns and all additional algebraic exception sets can be excised in operator norm by uniform conditional mass and Schur estimates, leaving regular transverse bracket-separated cells. No full quantum one-step singular gap is asserted.",
-      "evidence": [
-        "evidence/research/native_joint_energy_poisson_bracket_separation_and_quantum_norm_excision/README.md"
-      ],
-      "verifiers": [
-        "computations/verification/replay_native_joint_energy_bracket_separation.py",
-        "computations/maintenance/tests/test_native_joint_energy_bracket_certificate.py"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 2,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review",
-        "exact_finite_arithmetic_replay"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1362",
-      "title": "Actual fixed cross-coupling Hamiltonian observation gap and twisted Markov energy cancellation",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For the two actual fixed couplings tau and 2 tau, the full rectangular unitary adjoint Q_s X=U_N(2tau) X U_N(tau)^* has unrestricted all-phase observation gap c_s/log N including the scalar sector. Consequently the twisted actual incoherent energy characteristic Tr(Z_s P)^m is O(N exp(-c_s m/log^2 N)) uniformly Heisenberg bands at the literal frequency s=tau. The actual unique maximum has no cross-coupling partner at date 2, the entire analytic ambiguity relation is finite, and one-body monitor removes it. No uniform s approaching zero, coherent trace, or original V evaluation.",
-      "evidence": [
-        "evidence/research/native_cross_coupling_hamiltonian_observation_gap_twisted_markov_dephasing/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review",
-        "external_theorem"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1363",
-      "title": "Uniform one-step actual kick-basis Markov singular gap by normalized quantum commutators",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For the literal generator and bare cat, in every exact generator eigenbasis the actual stochastic matrix P=|Mprime|^2 has uniform one-step centered singular norm rho<1, with N-independent gap; no WKB assumptions. All incoherent Heisenberg traces are 1+O(N rho^m). Exact conditional dephasing at arbitrary fixed noise has uniform two-step contraction, and the full maximal long-oriented segment rewiring cancellation improves to minimum H=C logN with O(N/logN) genuine cuts; fixed-alignment match and disjoint loop estimates improve accordingly. These are native quantum theorems, not a spectral gap or complete unmarked form factor of U.",
-      "evidence": [
-        "evidence/research/native_uniform_kick_basis_markov_singular_gap_normalized_commutators/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1364",
-      "title": "Uniform actual incoherent energy characteristic and microscopic Gaussian local limit",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For the literal generator, the full actual incoherent closed-path energy characteristic has a uniformly isolated tilted eigenvalue near zero with Gaussian decay and uniformly bounded positive N-dependent asymptotic variance. The exact scalar short-kick trace cap and uniform P singular gap give exponential high-frequency decay across the entire |lambda|<=tau N band. Standardized Gaussian CLT and smoothed microscopic local Gaussian law, including sharp-order O(N^-3/2) mass in width 1/N and matching wider interval lower bounds, follow for m comparable to N. The analogous arbitrary-endpoint open-bridge law holds uniformly for lengths ell>=C log^3 N through bN, with microscopic width-1/N mass of sharp order 1/(N sqrt ell). Moreover an arbitrary fixed collection of disjoint coherent shared blocks with microscopic energy tests has exact leading product of bridge Gaussian factors times the actual topology loop trace; genuine exit mismatch cancels the leading term. This is the actual incoherent energy distribution, not signed distinct-pair interference or a literal full V evaluation.",
-      "evidence": [
-        "evidence/research/native_incoherent_closed_path_gaussian_and_microscopic_energy_local_limit/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1365",
-      "title": "Coherent cross-parametric marked decoherence at separated couplings",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For distinct couplings with lambda=N(t1-t0) in the literal short-frequency band, the actual rectangular signed trace has complete fixed relative alignment matching-run union negligible whenever H min(lambda^2,1) exceeds a sufficiently large multiple of logN, with arbitrary unmatched tails and unequal occupations. All-offset near-rotation union also vanishes for separated frequencies and the stated Hamming aperture. The exact same-coupling scalar survives; the phase-dephasing scale is larger than elementary literal microscopic stability and no analytic continuation to unmarked equal-coupling statistics is justified.",
-      "evidence": [
-        "evidence/research/native_cross_parametric_coherent_marked_run_and_near_rotation_decoherence/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1366",
-      "title": "Uniform polynomial actual generator-basis overlap and positive-density near-rotation cancellation",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "Every exact actual kick eigenbasis overlap probability has max P_ij<=C N^-c, including all critical rails. The two rescaled rail regimes, exact tail inverse and compact nonzero p-velocity averaging supply a uniform polynomial rather than density-one rate. Together with the one-step uniform singular gap this proves complete once-counted near-rotation signed cancellation up to alpha m arbitrary unequal positions for some fixed positive alpha, and exact fixed-alignment matching and long rewiring at logarithmic segment lengths. Dense arbitrary distinct nonrotation paths remain open.",
-      "evidence": [
-        "evidence/research/native_uniform_polynomial_kick_eigenbasis_overlap_critical_rails/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1367",
-      "title": "Uniform Abel determinant comparison for arbitrary vanishing conditional dephasing",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For every vanishing real conditional dephasing strength (w_N approaching one), the actual centered compressed Abel transfer has a uniform strict gap on the unit circle, and its centered log determinant is o(N). Exact determinant ratio plus smooth canonical weights yields uncompensated normalized trace comparison o(1) between dephased F(w_N) and w_N Q. It cannot be divided by the exponentially small compensation factor and does not evaluate V_N.",
-      "evidence": [
-        "evidence/research/native_uniform_Abel_conditional_dephasing_determinant_comparison/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1368",
-      "title": "Exact full symmetric Galois group and projective Floquet torus law at N=1681",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "At the actual fixed dimension 41^2=1681, four exact split-prime Frobenius witnesses establish transitivity, primitivity, a prime 1583-cycle with at least three fixed points and an odd element. Jordan theorem gives full S_N over the cyclotomic coefficient field. Therefore only the total trace linear relation remains, all equal-size occupation sums differ, and the previous finite Galois criterion yields the literal Floquet infinite-time determinant-one Haar orbit at this dimension. No uniformity, unbounded tower or effective Heisenberg-time onset follows.",
-      "evidence": [
-        "evidence/research/native_finite_1681_galois_projective_torus/README.md"
-      ],
-      "verifiers": [
-        "evidence/research/native_finite_1681_galois_projective_torus/verify_n1681_galois.cpp"
-      ],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
@@ -55535,801 +54979,1858 @@
         "exact_identity",
         "independent_review",
         "exact_finite_arithmetic_replay",
-        "external_theorem"
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Nonnative same-eigenvector jitter/rounding spectral comparison with exact floor, no literal implication."
+    },
+    {
+      "id": "BGS-TRACE-1348",
+      "title": "Polynomial transition delocalization in the literal kick-generator eigenbasis",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the literal generator eigenbasis, the true bare cat transition probabilities have uniform polynomially vanishing row cap outside a polynomially small exceptional energy population, global normalized moments O(N^-c_r), and hence complete incoherent closed paths Tr P^m=O(N^(1-c)) uniformly m>=2. The joint energy transition law is absolutely continuous. All-energy Laurent level finiteness removes the earlier algebraic exceptions (critical source energies still excluded); finite-energy trapped classical sets are finite periodic orbits, and exact critical-image separation excludes isolated critical-to-critical energy transfer. Exact common-parameter finite-N anti-concentration and potential occupation frequency crowding delimit averaging; coherent equal-frequency cross terms and the literal full V_N remain open. Independent 2026-12-27 review: Polynomial transition delocalization literal kick eigenbasis, selected exclusions.",
+      "evidence": [
+        "evidence/research/native_actual_kick_eigenbasis_transition_delocalization_and_common_parameter_barrier/README.md",
+        "record/audits/legacy_batch85_20261227/trace13481354.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13481354_replay.txt"
+      ],
+      "verifiers": [
+        "computations/maintenance/tests/test_native_kick_critical_image_certificate.py",
+        "computations/verification/replay_legacy_trace13481354_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Polynomial transition delocalization literal kick eigenbasis, selected exclusions."
+    },
+    {
+      "id": "BGS-TRACE-1349",
+      "title": "Independent phase equal-occupation factorial estimate in the actual kick basis",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "In the auxiliary independently phased D(z)M instance using the exact literal kick-generator eigenbasis, all equal-occupation coherent groups together have canonical weighted normalized intensity O(1), from rank-one Haar spectral averaging and full local factorial bounds E(n_I)_k≤(N|I|/2π)^k. Any arbitrary fixed unitary matrix satisfies the auxiliary bound; the project-specific link is the exact occupation Parseval. The common single parameter may have extra frequency collisions and the literal unaveraged τ value is not controlled; no limit of the independent-phase statistic or historical priority is asserted. Independent 2026-12-27 review: Independent phase equal-occupation factorial estimate in actual basis, auxiliary phase law.",
+      "evidence": [
+        "evidence/research/native_independent_phase_equal_occupation_factorial_spectral_bound/README.md",
+        "record/audits/legacy_batch85_20261227/trace13481354.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13481354_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13481354_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Independent phase equal-occupation factorial estimate in actual basis, auxiliary phase law."
+    },
+    {
+      "id": "BGS-TRACE-1350",
+      "title": "Unrestricted native all-phase Hamiltonian-observation gap and complete kick-basis Markov mixing",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For every traceless matrix, every unit-circle phase, the actual Q-phase defect plus Hamiltonian commutator has norm at least c/log N of its norm. Exact chord cutoff and clean compression separate the diagonal from finite invariant off-diagonal delay exceptions; a true single-copy finite periodic soft monitor contracts in O(log N). In any exact generator eigenbasis the literal bare-cat transition P has eigenvalue modulus gap >=c/log^2N and ordinary power contraction in O(log^2N), so Tr P^m=1+O(N exp(-cm/log^2N)) throughout Heisenberg bands. Complete cyclic rotations of the true generator-basis words therefore give m+o(1) uniformly in Heisenberg bands, and canonical subtotal 4 independently of coupling; signed distinct-cycle interference still needs -4/3 for CUE. This is not the complete coherent occupation group or literal unmarked form factor. Independent 2026-12-27 review: Unrestricted observation gap and Markov mixing independently of 1351; cyclic diagonal uses 1351 uniform overlap, explicit subtheorem order.",
+      "evidence": [
+        "evidence/research/native_hamiltonian_observation_any_phase_gap_and_kick_basis_markov_mixing/README.md",
+        "record/audits/legacy_batch85_20261227/trace13481354.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13481354_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13481354_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Unrestricted observation gap and Markov mixing independently of 1351; cyclic diagonal uses 1351 uniform overlap, explicit subtheorem order."
+    },
+    {
+      "id": "BGS-TRACE-1351",
+      "title": "Actual critical-rail overlap and classical energy conditional transition compact singular gap",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "All actual generator eigenbasis transition entries tend to zero uniformly, including critical-source energies, via exact localized IMS and rescaled rail semiclassics plus all-level algebraic finite intersections and isolated critical-image separation. Separately, the classical energy conditional operator for a and a composed with the cat is compact on the energy pushforward L2 and has strict singular gap on the mean-zero subspace, controlling critical and regular energy fibers uniformly. This classical singular gap is not a quantum P one-step singular gap; neither statement computes coherent occupations or literal V_N. Independent 2026-12-27 review: Uniform all-energy critical-rail overlap and classical conditional compact singular gap; no quantum one-step gap from classical alone.",
+      "evidence": [
+        "evidence/research/native_all_energy_kick_eigenbasis_overlap_and_classical_energy_singular_gap/README.md",
+        "record/audits/legacy_batch85_20261227/trace13481354.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13481354_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13481354_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Uniform all-energy critical-rail overlap and classical conditional compact singular gap; no quantum one-step gap from classical alone."
+    },
+    {
+      "id": "BGS-TRACE-1352",
+      "title": "Actual kick-basis irreversibility and complete reversed-cycle cancellation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "At the literal generator the exact classical cubic asymmetric moment tends to 9/50000000, preventing generator-preserving antiunitary reversal for sufficiently large N. The symmetrized reverse transition and complex reversed-edge transfer have norm at most 1-c/log^2 N; after exact removal of rotation overlaps and repeated words the complete signed reversed cyclic relation is o(1) uniformly m>=C log^3 N, all common phases. It contributes zero to canonical V; the distinct nonreversed remainder is not evaluated. Independent 2026-12-27 review: Kick-basis irreversibility and reversed-cycle cancellation only.",
+      "evidence": [
+        "evidence/research/native_kick_basis_irreversibility_and_complete_reversed_cycle_cancellation/README.md",
+        "record/audits/legacy_batch85_20261227/trace13481354.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13481354_replay.txt"
+      ],
+      "verifiers": [
+        "computations/maintenance/tests/test_native_kick_irreversible_moment.py",
+        "computations/verification/replay_legacy_trace13481354_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Kick-basis irreversibility and reversed-cycle cancellation only."
+    },
+    {
+      "id": "BGS-TRACE-1353",
+      "title": "Complete once-counted cancellation of growing long oriented segment rewirings",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For m comparable to N, the full once-counted union of true noncyclic nonreversed pairs formed by reordering up to the maximum possible K=floor(m/(B log^3 N)) oriented intact segments of length at least ceil(B log^3 N), with a genuine changed successor label at every cut, has signed subtotal O_D(N^-D) uniformly at every common phase. Repeated and ambiguous source words are included. Additionally at any single fixed relative cyclic alignment the complete once-counted union of uninterrupted matching runs of H=ceil(C_D log^3 N) positions has signed subtotal 1+O_D(N^-D), even with arbitrary unmatched tails and unequal occupations. Union over different alignments and arbitrary dense short-segment rearrangements remain open. Independent 2026-12-27 review: Complete selected once-counted growing long oriented segment rewirings.",
+      "evidence": [
+        "evidence/research/native_long_oriented_segment_rewiring_signed_cancellation/README.md",
+        "record/audits/legacy_batch85_20261227/trace13481354.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13481354_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13481354_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Complete selected once-counted growing long oriented segment rewirings."
+    },
+    {
+      "id": "BGS-TRACE-1354",
+      "title": "Exact two- and three-occupation additive rigidity of the literal 41-power generator",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For every N=41^n, n>=1, sums of any two or three generator eigenenergies agree only for identical unordered multisets including multiplicity. Corresponding degree-two and degree-three scalar-time Cesaro averages equal independent torus Haar averages. No general affine rational independence, growing-degree occupation estimate, finite-time quantitative phase averaging or literal phase conclusion is implied. Independent 2026-12-27 review: Exact degree2/3 additive rigidity, base Sidon/actual first joins; optimized full_b3 intentionally fails closed.",
+      "evidence": [
+        "evidence/research/native_generator_all_41_power_two_occupation_rigidity/README.md",
+        "record/audits/legacy_batch85_20261227/trace13481354.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13481354_replay.txt",
+        "record/audits/legacy_batch85_20261227/trace13481354_sidon.json"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_kick_sidon.py",
+        "computations/verification/replay_native_kick_full_b3.py",
+        "computations/maintenance/tests/test_native_kick_additive_rigidity_certificate.py",
+        "computations/verification/replay_legacy_trace13481354_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 4,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exact degree2/3 additive rigidity, base Sidon/actual first joins; optimized full_b3 intentionally fails closed."
+    },
+    {
+      "id": "BGS-TRACE-1355",
+      "title": "Exact rational-inner coherent return law for the independent-phase comparison",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "In the auxiliary independently phased actual kick-basis unitary, the complete coherent equal-occupation intensity is the exact sum of degree distributions of powers of the rational-inner first-return functions. For irreducible stochastic P each distribution has mass one and exact mean k(N-1), from generic radial Blaschke degree N-1. This is a general finite-unitary identity with no direct common phase, Heisenberg shape, or literal unmarked inference. Independent 2026-12-27 review: Exact rational inner comparison coherent return law for independent phases, not native.",
+      "evidence": [
+        "evidence/research/native_independent_phase_coherent_rational_inner_first_return/README.md",
+        "record/audits/legacy_batch85_20261227/trace13551361.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13551361_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13551361_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exact rational inner comparison coherent return law for independent phases, not native."
+    },
+    {
+      "id": "BGS-TRACE-1356",
+      "title": "Actual kick-basis spectral arc escape and complete critical dephasing removal",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Uniform shrinking-arc escape for all regular energy rows of the actual generator basis, including the literal map, yields all-start temporal averaged transition trace o(N), squared Frobenius norm o(N). Complete positive cyclic marker gap expansion and uniform factorial tail prove compensated physical A-basis critical dephasing response equals V_N+o(1) uniformly for bounded complex gamma and, quantitatively, all |gamma| up to (1-eta) log(1/epsilon_N)/b, with epsilon_N the normalized temporal trace/Frobenius defect tending to zero. No full-strength extrapolation or original V evaluation. Independent 2026-12-27 review: Actual arc escape and critical dephasing removal in stated class.",
+      "evidence": [
+        "evidence/research/native_kick_basis_spectral_arc_escape_and_complete_critical_dephasing_removal/README.md",
+        "record/audits/legacy_batch85_20261227/trace13551361.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13551361_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13551361_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Actual arc escape and critical dephasing removal in stated class."
+    },
+    {
+      "id": "BGS-TRACE-1357",
+      "title": "Complete all-alignment near-rotation Hamming union",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For clocks m comparable to N and a sufficiently small fixed c, the full actual once-counted union of ordered pairs within Hamming distance floor(c m/log^2 N) in some relative cyclic alignment has signed subtotal m plus a superpolynomial error. Removing exact rotations leaves zero asymptotic signed subtotal. This covers any scattered mismatch pattern in that range and every real common phase. Arbitrary dense mismatches remain open. Independent 2026-12-27 review: Complete all-alignment near-rotation Hamming union, not unrestricted.",
+      "evidence": [
+        "evidence/research/native_kick_basis_complete_near_rotation_hamming_union/README.md",
+        "record/audits/legacy_batch85_20261227/trace13551361.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13551361_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13551361_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Complete all-alignment near-rotation Hamming union, not unrestricted."
+    },
+    {
+      "id": "BGS-TRACE-1358",
+      "title": "Cross-alignment rank deletion, disjoint loop hierarchy and exact coarse-exit feedback",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Exact native overlap rank provides signed repeated-position suppression for arbitrary free gaps. All fixed disjoint long matching-block intersections flatten to a product of the actual spectral trace loops of the permutation of source and target cyclic orders; complete fixed-k disjoint marker sums have a positive squared symmetric-polynomial expression and k=2 centered Fejer mass. One-side-disjoint genuine exit-marker intersections vanish at superpolynomial accuracy; the low-rank opposite-order overlap with coarse exit retains the actual shortened-clock squared trace without the immediate-exit correction. These are exact or controlled signed topology formulas, not once-counted unrestricted cross-offset union or a closed phase-specific spectral hierarchy. Independent 2026-12-27 review: Cross-alignment rank and disjoint loop coarse feedback, variable-length count m^(3k); no unrestricted union.",
+      "evidence": [
+        "evidence/research/native_kick_basis_cross_alignment_overlap_rank_loop_hierarchy/README.md",
+        "record/audits/legacy_batch85_20261227/trace13551361.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13551361_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13551361_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Cross-alignment rank and disjoint loop coarse feedback, variable-length count m^(3k); no unrestricted union."
+    },
+    {
+      "id": "BGS-TRACE-1359",
+      "title": "Arbitrary-degree generator relation congruences and discrete branch phase symmetry",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Every exact integral linear relation among literal generator eigenenergies at N=41^n, n>=2, has each base branch coefficient aggregate divisible by 41. The affine assertion also holds at n=1. Consequently exact equal-degree occupation sums up to degree 40 have identical base histograms; at arbitrary degree the scalar-time mean is invariant under independent 41st-root phases on each base branch. This does not establish full affine independence, higher prefix histograms, or a literal fixed coupling spectral average. Independent 2026-12-27 review: Arbitrary-degree relation congruences and exact discrete branch symmetry, registered direct-uniformizer tests PASS.",
+      "evidence": [
+        "evidence/research/native_generator_arbitrary_degree_base_histogram_congruences/README.md",
+        "record/audits/legacy_batch85_20261227/trace13551361.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13551361_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_kick_base_histogram_rank.py",
+        "computations/maintenance/tests/test_native_kick_histogram_rank_certificate.py",
+        "computations/verification/replay_legacy_trace13551361_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 3,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Arbitrary-degree relation congruences and exact discrete branch symmetry, registered direct-uniformizer tests PASS."
+    },
+    {
+      "id": "BGS-TRACE-1360",
+      "title": "Explicit spectral-arc escape and growing conditional dephasing corridor",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For L=logloglog N and the literal map, except energy row fraction O(exp(-c sqrt L)), Floquet spectral arc probability on |I|<=c/L is O(L^-1/2). Uniform long-clock averaged transition normalized trace and Frobenius squared defect are O(L^-1/4); the compensated actual conditional dephasing equivalence holds for |gamma|<=c log L. No extrapolation to full dephasing nor evaluation of literal V_N. Independent 2026-12-27 review: Explicit spectral arc escape and growing conditional dephasing corridor.",
+      "evidence": [
+        "evidence/research/native_quantitative_kick_arc_escape_growing_dephasing_corridor/README.md",
+        "record/audits/legacy_batch85_20261227/trace13551361.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13551361_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13551361_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Explicit spectral arc escape and growing conditional dephasing corridor."
+    },
+    {
+      "id": "BGS-TRACE-1361",
+      "title": "Generic joint-energy Poisson bracket separation and quantum exceptional operator-norm excision",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the actual symbol pair a and b=a composed with the bare cat, the generic complex Laurent fibre has exactly 1296 distinct transverse points with pairwise distinct Poisson bracket values. Exact mod1009 elimination has squarefree degree1296 and determinant143; elementary uniform degree bound lifts this to characteristic zero. In the actual kick-eigenbasis Markov matrix, the physical critical energy rows/columns and all additional algebraic exception sets can be excised in operator norm by uniform conditional mass and Schur estimates, leaving regular transverse bracket-separated cells. No full quantum one-step singular gap is asserted. Independent 2026-12-27 review: Generic joint-energy Poisson bracket separation and quantum exceptional norm excision; modular elimination certified rank/degree.",
+      "evidence": [
+        "evidence/research/native_joint_energy_poisson_bracket_separation_and_quantum_norm_excision/README.md",
+        "record/audits/legacy_batch85_20261227/trace13551361.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13551361_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_native_joint_energy_bracket_separation.py",
+        "computations/maintenance/tests/test_native_joint_energy_bracket_certificate.py",
+        "computations/verification/replay_legacy_trace13551361_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 3,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Generic joint-energy Poisson bracket separation and quantum exceptional norm excision; modular elimination certified rank/degree."
+    },
+    {
+      "id": "BGS-TRACE-1362",
+      "title": "Actual fixed cross-coupling Hamiltonian observation gap and twisted Markov energy cancellation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the two actual fixed couplings tau and 2 tau, the full rectangular unitary adjoint Q_s X=U_N(2tau) X U_N(tau)^* has unrestricted all-phase observation gap c_s/log N including the scalar sector. Consequently the twisted actual incoherent energy characteristic Tr(Z_s P)^m is O(N exp(-c_s m/log^2 N)) uniformly Heisenberg bands at the literal frequency s=tau. The actual unique maximum has no cross-coupling partner at date 2, the entire analytic ambiguity relation is finite, and one-body monitor removes it. No uniform s approaching zero, coherent trace, or original V evaluation. Independent 2026-12-27 review: Fixed cross-coupling observation gap and twisted Markov energy cancellation.",
+      "evidence": [
+        "evidence/research/native_cross_coupling_hamiltonian_observation_gap_twisted_markov_dephasing/README.md",
+        "record/audits/legacy_batch85_20261227/trace13621368.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13621368_check.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13621368_check.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Fixed cross-coupling observation gap and twisted Markov energy cancellation."
+    },
+    {
+      "id": "BGS-TRACE-1363",
+      "title": "Uniform one-step actual kick-basis Markov singular gap by normalized quantum commutators",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the literal generator and bare cat, in every exact generator eigenbasis the actual stochastic matrix P=|Mprime|^2 has uniform one-step centered singular norm rho<1, with N-independent gap; no WKB assumptions. All incoherent Heisenberg traces are 1+O(N rho^m). Exact conditional dephasing at arbitrary fixed noise has uniform two-step contraction, and the full maximal long-oriented segment rewiring cancellation improves to minimum H=C logN with O(N/logN) genuine cuts; fixed-alignment match and disjoint loop estimates improve accordingly. These are native quantum theorems, not a spectral gap or complete unmarked form factor of U. Independent 2026-12-27 review: Actual one-step kick basis Markov singular gap using normalized commutators and true branch excision, not merely p_max.",
+      "evidence": [
+        "evidence/research/native_uniform_kick_basis_markov_singular_gap_normalized_commutators/README.md",
+        "record/audits/legacy_batch85_20261227/trace13621368.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13621368_check.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13621368_check.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Actual one-step kick basis Markov singular gap using normalized commutators and true branch excision, not merely p_max."
+    },
+    {
+      "id": "BGS-TRACE-1364",
+      "title": "Uniform actual incoherent energy characteristic and microscopic Gaussian local limit",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the literal generator, the full actual incoherent closed-path energy characteristic has a uniformly isolated tilted eigenvalue near zero with Gaussian decay and uniformly bounded positive N-dependent asymptotic variance. The exact scalar short-kick trace cap and uniform P singular gap give exponential high-frequency decay across the entire |lambda|<=tau N band. Standardized Gaussian CLT and smoothed microscopic local Gaussian law, including sharp-order O(N^-3/2) mass in width 1/N and matching wider interval lower bounds, follow for m comparable to N. The analogous arbitrary-endpoint open-bridge law holds uniformly for lengths ell>=C log^3 N through bN, with microscopic width-1/N mass of sharp order 1/(N sqrt ell). Moreover an arbitrary fixed collection of disjoint coherent shared blocks with microscopic energy tests has exact leading product of bridge Gaussian factors times the actual topology loop trace; genuine exit mismatch cancels the leading term. This is the actual incoherent energy distribution, not signed distinct-pair interference or a literal full V evaluation. Independent 2026-12-27 review: Incoherent energy characteristic and microscopic Gaussian LLT, fixed shared-block scope.",
+      "evidence": [
+        "evidence/research/native_incoherent_closed_path_gaussian_and_microscopic_energy_local_limit/README.md",
+        "record/audits/legacy_batch85_20261227/trace13621368.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13621368_check.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13621368_check.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Incoherent energy characteristic and microscopic Gaussian LLT, fixed shared-block scope."
+    },
+    {
+      "id": "BGS-TRACE-1365",
+      "title": "Coherent cross-parametric marked decoherence at separated couplings",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For distinct couplings with lambda=N(t1-t0) in the literal short-frequency band, the actual rectangular signed trace has complete fixed relative alignment matching-run union negligible whenever H min(lambda^2,1) exceeds a sufficiently large multiple of logN, with arbitrary unmatched tails and unequal occupations. All-offset near-rotation union also vanishes for separated frequencies and the stated Hamming aperture. The exact same-coupling scalar survives; the phase-dephasing scale is larger than elementary literal microscopic stability and no analytic continuation to unmarked equal-coupling statistics is justified. Independent 2026-12-27 review: Coherent cross-parametric marked decoherence separated couplings.",
+      "evidence": [
+        "evidence/research/native_cross_parametric_coherent_marked_run_and_near_rotation_decoherence/README.md",
+        "record/audits/legacy_batch85_20261227/trace13621368.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13621368_check.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13621368_check.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Coherent cross-parametric marked decoherence separated couplings."
+    },
+    {
+      "id": "BGS-TRACE-1366",
+      "title": "Uniform polynomial actual generator-basis overlap and positive-density near-rotation cancellation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Every exact actual kick eigenbasis overlap probability has max P_ij<=C N^-c, including all critical rails. The two rescaled rail regimes, exact tail inverse and compact nonzero p-velocity averaging supply a uniform polynomial rather than density-one rate. Together with the one-step uniform singular gap this proves complete once-counted near-rotation signed cancellation up to alpha m arbitrary unequal positions for some fixed positive alpha, and exact fixed-alignment matching and long rewiring at logarithmic segment lengths. Dense arbitrary distinct nonrotation paths remain open. Independent 2026-12-27 review: Polynomial generator-basis overlap and selected positive-density near rotation.",
+      "evidence": [
+        "evidence/research/native_uniform_polynomial_kick_eigenbasis_overlap_critical_rails/README.md",
+        "record/audits/legacy_batch85_20261227/trace13621368.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13621368_check.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13621368_check.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Polynomial generator-basis overlap and selected positive-density near rotation."
+    },
+    {
+      "id": "BGS-TRACE-1367",
+      "title": "Uniform Abel determinant comparison for arbitrary vanishing conditional dephasing",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For every vanishing real conditional dephasing strength (w_N approaching one), the actual centered compressed Abel transfer has a uniform strict gap on the unit circle, and its centered log determinant is o(N). Exact determinant ratio plus smooth canonical weights yields uncompensated normalized trace comparison o(1) between dephased F(w_N) and w_N Q. It cannot be divided by the exponentially small compensation factor and does not evaluate V_N. Independent 2026-12-27 review: Uncompensated Abel determinant comparison for arbitrary vanishing conditional dephasing.",
+      "evidence": [
+        "evidence/research/native_uniform_Abel_conditional_dephasing_determinant_comparison/README.md",
+        "record/audits/legacy_batch85_20261227/trace13621368.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13621368_check.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13621368_check.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Uncompensated Abel determinant comparison for arbitrary vanishing conditional dephasing."
+    },
+    {
+      "id": "BGS-TRACE-1368",
+      "title": "Exact full symmetric Galois group and projective Floquet torus law at N=1681",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "At the actual fixed dimension 41^2=1681, four exact split-prime Frobenius witnesses establish transitivity, primitivity, a prime 1583-cycle with at least three fixed points and an odd element. Jordan theorem gives full S_N over the cyclotomic coefficient field. Therefore only the total trace linear relation remains, all equal-size occupation sums differ, and the previous finite Galois criterion yields the literal Floquet infinite-time determinant-one Haar orbit at this dimension. No uniformity, unbounded tower or effective Heisenberg-time onset follows. Independent 2026-12-27 review: Exact finite Galois S1681 and projective Floquet torus law; no tower generalization.",
+      "evidence": [
+        "evidence/research/native_finite_1681_galois_projective_torus/README.md",
+        "record/audits/legacy_batch85_20261227/trace13621368.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13621368_check.txt"
+      ],
+      "verifiers": [
+        "evidence/research/native_finite_1681_galois_projective_torus/verify_n1681_galois.cpp",
+        "computations/verification/replay_legacy_trace13621368_check.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 2,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "exact_finite_arithmetic_replay",
+        "external_theorem",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exact finite Galois S1681 and projective Floquet torus law; no tower generalization."
     },
     {
       "id": "BGS-TRACE-1369",
       "title": "Structural p-adic residue-rank obstruction and conditional global Galois partition lifting",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For N=41^n, n>=3, deep actual prefix cluster sums vanish through the single characteristic-41 precision, giving residue column rank at most N-N/1681, and sharper analytic cyclic averaging bounds force a macroscopic deficit at any fixed number of 41-adic digits as n grows. This is an approximate residue obstruction, not exact energy equality. Separately, a transitive native Galois group whose Sylow 41 orbit partition indicators span the Frattini first-moment quotient would lift the histogram congruence to full rational affine independence by augmentation-ideal nilpotence. The native all-level transitivity and spanning hypotheses remain unproved.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For N=41^n, n>=3, deep actual prefix cluster sums vanish through the single characteristic-41 precision, giving residue column rank at most N-N/1681, and sharper analytic cyclic averaging bounds force a macroscopic deficit at any fixed number of 41-adic digits as n grows. This is an approximate residue obstruction, not exact energy equality. Separately, a transitive native Galois group whose Sylow 41 orbit partition indicators span the Frattini first-moment quotient would lift the histogram congruence to full rational affine independence by augmentation-ideal nilpotence. The native all-level transitivity and spanning hypotheses remain unproved. Independent 2026-12-27 review: Structural residue-rank obstruction and conditional global Galois lifting, not exact affinity.",
       "evidence": [
-        "evidence/research/native_residue_rank_obstruction_and_global_galois_partition_lift/README.md"
+        "evidence/research/native_residue_rank_obstruction_and_global_galois_partition_lift/README.md",
+        "record/audits/legacy_batch85_20261227/trace13691375.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13691375_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13691375_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Structural residue-rank obstruction and conditional global Galois lifting, not exact affinity."
     },
     {
       "id": "BGS-TRACE-1370",
       "title": "Actual incoherent uniform occupation Poisson law and exponential occupation mismatch",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For actual squared-amplitude closed paths at m comparable to N, the visit counts of any fixed set of distinct labels have uniform joint independent Poisson(m/N) asymptotics. The empirical occupation histogram converges to the same Poisson law; two independent incoherent closed paths have a positive linear number of differing occupancy labels except with probability exp(-c N/log^2 N). Exact equal-occupation pairs are exponentially rare for this incoherent product measure. This fact alone does not bound the signed coherent pair amplitude sum or establish the original full limit.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For actual squared-amplitude closed paths at m comparable to N, the visit counts of any fixed set of distinct labels have uniform joint independent Poisson(m/N) asymptotics. The empirical occupation histogram converges to the same Poisson law; two independent incoherent closed paths have a positive linear number of differing occupancy labels except with probability exp(-c N/log^2 N). Exact equal-occupation pairs are exponentially rare for this incoherent product measure. This fact alone does not bound the signed coherent pair amplitude sum or establish the original full limit. Independent 2026-12-27 review: Positive incoherent uniform occupation Poisson/mismatch probabilities, not signed.",
       "evidence": [
-        "evidence/research/native_incoherent_closed_path_uniform_Poisson_occupation_and_exponential_mismatch/README.md"
+        "evidence/research/native_incoherent_closed_path_uniform_Poisson_occupation_and_exponential_mismatch/README.md",
+        "record/audits/legacy_batch85_20261227/trace13691375.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13691375_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13691375_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Positive incoherent uniform occupation Poisson/mismatch probabilities, not signed."
     },
     {
       "id": "BGS-TRACE-1371",
       "title": "Complete growing-order synchronized multiset coherent transfer and dense modular single-cycle cancellation",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "The actual arbitrary cycle tensor mismatch norm is at most pmax^(moved/4), a dimension-free estimate. For k<=N^eps, the exact all-multiset-matched k-copy compression has only the k! permutation invariant sector and uniform singular contraction on its complement; its complete coherent signed synchronized plateau is k!+O(exp(-cN)), even allowing a fixed positive fraction of missed synchronized columns. For the original two single length-m cycles with m=kH, cyclic row boundary wiring has invariant trace k; a full once-counted union across H relative offsets of arbitrary independent column permutations with positive-density exceptional columns has signed subtotal m plus superpolynomial error. Subtracting rotations deletes all distinct members of this dense modular rearrangement class at the literal phase. For odd m=2L+1 a staggered two-row variant yields m+O(N^-1) at the literal coupling, completing two-block dense swapping cancellation on every clock (normalized canonical o(1) at any real coupling). Arbitrary asynchronous global occupation matching remains open.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "The actual arbitrary cycle tensor mismatch norm is at most pmax^(moved/4), a dimension-free estimate. For k<=N^eps, the exact all-multiset-matched k-copy compression has only the k! permutation invariant sector and uniform singular contraction on its complement; its complete coherent signed synchronized plateau is k!+O(exp(-cN)), even allowing a fixed positive fraction of missed synchronized columns. For the original two single length-m cycles with m=kH, cyclic row boundary wiring has invariant trace k; a full once-counted union across H relative offsets of arbitrary independent column permutations with positive-density exceptional columns has signed subtotal m plus superpolynomial error. Subtracting rotations deletes all distinct members of this dense modular rearrangement class at the literal phase. For odd m=2L+1 a staggered two-row variant yields m+O(N^-1) at the literal coupling, completing two-block dense swapping cancellation on every clock (normalized canonical o(1) at any real coupling). Arbitrary asynchronous global occupation matching remains open. Independent 2026-12-27 review: Growing synchronized multiset coherent transfer/dense modular single cycles; direct literal odd-clock bound.",
       "evidence": [
-        "evidence/research/native_higher_tensor_synchronized_multiset_and_dense_modular_rewiring_union/README.md"
+        "evidence/research/native_higher_tensor_synchronized_multiset_and_dense_modular_rewiring_union/README.md",
+        "record/audits/legacy_batch85_20261227/trace13691375.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13691375_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13691375_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Growing synchronized multiset coherent transfer/dense modular single cycles; direct literal odd-clock bound."
     },
     {
       "id": "BGS-TRACE-1372",
       "title": "All-clock arbitrary growing-order staggered dense column rearrangement cancellation and boundary feedback",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For every m on a fixed positive Heisenberg band, growing row degree k<=N^eps above a fixed threshold, a deterministic bounded irregular gap list with controlled translates permits full once-counted true two-single-cycle signed cancellation for arbitrary independent body column permutations and a fixed positive fraction of exceptional columns. Complete subtotal m+O(k^5/N)+superpolynomial, uniformly arbitrary common real coupling and no m divisibility requirement. Exact fixed arbitrary row-gap descriptor leading feedback is the sum over conjugators of products of literal shortened trace factors with parity-refined O(k^5/N²) error. This is a dense staggered modular sector, not all global occupations or original complete V.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For every m on a fixed positive Heisenberg band, growing row degree k<=N^eps above a fixed threshold, a deterministic bounded irregular gap list with controlled translates permits full once-counted true two-single-cycle signed cancellation for arbitrary independent body column permutations and a fixed positive fraction of exceptional columns. Complete subtotal m+O(k^5/N)+superpolynomial, uniformly arbitrary common real coupling and no m divisibility requirement. Exact fixed arbitrary row-gap descriptor leading feedback is the sum over conjugators of products of literal shortened trace factors with parity-refined O(k^5/N²) error. This is a dense staggered modular sector, not all global occupations or original complete V. Independent 2026-12-27 review: All-clock growing staggered rearrangement cancellation and selected boundary feedback.",
       "evidence": [
-        "evidence/research/native_all_clock_growing_order_staggered_dense_column_union/README.md"
+        "evidence/research/native_all_clock_growing_order_staggered_dense_column_union/README.md",
+        "record/audits/legacy_batch85_20261227/trace13691375.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13691375_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13691375_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "All-clock growing staggered rearrangement cancellation and selected boundary feedback."
     },
     {
       "id": "BGS-TRACE-1373",
       "title": "Signed coherent midpoint energy microscopic local limit in shrinking dephasing corridor",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For the entire actual signed paired trace with mismatch factor w^H and midpoint total energy, two symmetric coupling shifts give exact characteristic via rectangular adjoint and dephasing. For delta=1-w²>=N^-alpha, alpha<1/3, at Heisenberg m the centered trace has a Gaussian Fourier scaling and smoothed microscopic local Gaussian law, with variance uniformly between c delta and C/delta and variance-scaled Feshbach cubic O(sigma² |lambda|³/delta). This is a signed test-function law, not a probability assertion, and shrinking dephasing remains stronger than critical undephased regime.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the entire actual signed paired trace with mismatch factor w^H and midpoint total energy, two symmetric coupling shifts give exact characteristic via rectangular adjoint and dephasing. For delta=1-w²>=N^-alpha, alpha<1/3, at Heisenberg m the centered trace has a Gaussian Fourier scaling and smoothed microscopic local Gaussian law, with variance uniformly between c delta and C/delta and variance-scaled Feshbach cubic O(sigma² |lambda|³/delta). This is a signed test-function law, not a probability assertion, and shrinking dephasing remains stronger than critical undephased regime. Independent 2026-12-27 review: Signed coherent midpoint energy LLT restricted shrinking dephasing corridor.",
       "evidence": [
-        "evidence/research/native_dephased_coherent_midpoint_energy_signed_microscopic_local_limit/README.md"
+        "evidence/research/native_dephased_coherent_midpoint_energy_signed_microscopic_local_limit/README.md",
+        "record/audits/legacy_batch85_20261227/trace13691375.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13691375_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13691375_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Signed coherent midpoint energy LLT restricted shrinking dephasing corridor."
     },
     {
       "id": "BGS-TRACE-1374",
       "title": "Exact combinatorial coverage boundary of modular tests for global occupations",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "Under the actual incoherent closed source law a typical occupation vector has exp[(1-o(1))m log N] distinct global rearrangements. Every union of contiguous row descriptors of width k<=N^eps, with free fraction beta and bad-column fraction alpha, has at most exp[(beta+alpha+eps+o(1))m log N] target words per source. For beta+alpha+eps<1, the covered fraction is exponentially tiny by cardinality. This is a combinatorial obstruction to coverage, not a signed-mass estimate, and intermediate permutation routing does not telescope amplitudes without uncontrolled intermediate factors.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Under the actual incoherent closed source law a typical occupation vector has exp[(1-o(1))m log N] distinct global rearrangements. Every union of contiguous row descriptors of width k<=N^eps, with free fraction beta and bad-column fraction alpha, has at most exp[(beta+alpha+eps+o(1))m log N] target words per source. For beta+alpha+eps<1, the covered fraction is exponentially tiny by cardinality. This is a combinatorial obstruction to coverage, not a signed-mass estimate, and intermediate permutation routing does not telescope amplitudes without uncontrolled intermediate factors. Independent 2026-12-27 review: Exact combinatorial coverage boundary, no full occupation invariance.",
       "evidence": [
-        "evidence/research/native_global_occupation_modular_coverage_combinatorial_barrier/README.md"
+        "evidence/research/native_global_occupation_modular_coverage_combinatorial_barrier/README.md",
+        "record/audits/legacy_batch85_20261227/trace13691375.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13691375_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13691375_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exact combinatorial coverage boundary, no full occupation invariance."
     },
     {
       "id": "BGS-TRACE-1375",
       "title": "Positive exact-energy projection and microscopic concentration of dephased coherent paths",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "The exact total-energy-equal part of the complete dephased coherent statistic defines a nonnegative measure via the tensor Hamming Gram. Common-coupling Cesaro projection eliminates all distinct total frequencies; uniform signed midpoint local limit yields its true positive microscopic interval cap C/(N sqrt(m delta)) in delta>=N^-alpha, alpha<1/3, and total mass 1+o(1). Integrable Fourier difference tests yield g(0)+o(1). Exact energy classes may be larger than occupation classes, and this result is not at w=1.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "The exact total-energy-equal part of the complete dephased coherent statistic defines a nonnegative measure via the tensor Hamming Gram. Common-coupling Cesaro projection eliminates all distinct total frequencies; uniform signed midpoint local limit yields its true positive microscopic interval cap C/(N sqrt(m delta)) in delta>=N^-alpha, alpha<1/3, and total mass 1+o(1). Integrable Fourier difference tests yield g(0)+o(1). Exact energy classes may be larger than occupation classes, and this result is not at w=1. Independent 2026-12-27 review: Positive exact-energy projection/microscopic concentration dephased paths only.",
       "evidence": [
-        "evidence/research/native_dephased_exact_energy_coherent_positive_frequency_projection/README.md"
+        "evidence/research/native_dephased_exact_energy_coherent_positive_frequency_projection/README.md",
+        "record/audits/legacy_batch85_20261227/trace13691375.md",
+        "evidence/executions/20261227/legacy_batch85/replay_legacy_trace13691375_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13691375_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Positive exact-energy projection/microscopic concentration dephased paths only."
     },
     {
       "id": "BGS-TRACE-1376",
       "title": "Full-frequency diagonal Poisson susceptibility comparison and mesoscopic classical density",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For a unitary Q and a diagonal projection with uniform centered compression gap, the actual dephased diagonal-observable susceptibility at every phase and width is dimension-free comparable to the true unmarked weighted Poisson gap density, including widths at or below 1/N. For the native generator observable the actual unmarked Poisson density converges uniformly to the classical Green-Kubo spectral density whenever epsilon log N tends to infinity, by Fejer/Jackson averaging and logarithmic Egorov. Improved all-width bounds on the signed midpoint variance follow, but no microscopic unweighted gap or original V evaluation.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For a unitary Q and a diagonal projection with uniform centered compression gap, the actual dephased diagonal-observable susceptibility at every phase and width is dimension-free comparable to the true unmarked weighted Poisson gap density, including widths at or below 1/N. For the native generator observable the actual unmarked Poisson density converges uniformly to the classical Green-Kubo spectral density whenever epsilon log N tends to infinity, by Fejer/Jackson averaging and logarithmic Egorov. Improved all-width bounds on the signed midpoint variance follow, but no microscopic unweighted gap or original V evaluation. Independent 2026-12-27 review: Full-frequency diagonal Poisson susceptibility and mesoscopic classical density, actual one-step gap as input.",
       "evidence": [
-        "evidence/research/native_full_frequency_poisson_susceptibility_unmarked_diagonal_bridge/README.md"
+        "evidence/research/native_full_frequency_poisson_susceptibility_unmarked_diagonal_bridge/README.md",
+        "record/audits/legacy_batch86_20261227/trace13761382.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13761382_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13761382_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Full-frequency diagonal Poisson susceptibility and mesoscopic classical density, actual one-step gap as input."
     },
     {
       "id": "BGS-TRACE-1377",
       "title": "Exact occupation endpoint derivatives and sharp dephasing information barrier",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For each actual occupation class, the Hamming Gram has an exact constant-vector eigenvalue and positive coefficient representation after compensation, cyclic invariance yields exact first endpoint derivative and second derivative lag variance formula. Two explicit nonnative comparisons show that all strong dephasing data, positivity and cyclic invariance alone cannot determine the unmarked value even at order N in one clock; a supertiny amplitude-tensor perturbation of a typical actual class preserves strong dephased observables to superpolynomial errors while changing the literal endpoint by order N. Those comparisons do not preserve one-step unitary path factorization and do not refute native BGS.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "The positive Hamming Gram comparison is restricted to 0≤w≤1; second derivative requires m≥2. For each actual occupation class, the Hamming Gram has an exact constant-vector eigenvalue and positive coefficient representation after compensation, cyclic invariance yields exact first endpoint derivative and second derivative lag variance formula. Two explicit nonnative comparisons show that all strong dephasing data, positivity and cyclic invariance alone cannot determine the unmarked value even at order N in one clock; a supertiny amplitude-tensor perturbation of a typical actual class preserves strong dephased observables to superpolynomial errors while changing the literal endpoint by order N. Those comparisons do not preserve one-step unitary path factorization and do not refute native BGS. Independent 2026-12-27 review: Exact occupation endpoint derivatives for m≥2 and Hamming positive Gram only 0≤w≤1; explicit counterexample beyond.",
       "evidence": [
-        "evidence/research/native_endpoint_occupation_derivatives_and_dephasing_information_barrier/README.md"
+        "evidence/research/native_endpoint_occupation_derivatives_and_dephasing_information_barrier/README.md",
+        "record/audits/legacy_batch86_20261227/trace13761382.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13761382_replay.txt"
       ],
-      "verifiers": [],
-      "formalization": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13761382_replay.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LegacyHammingDomain.lean"
+      ],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control",
+        "lean_formalization"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exact occupation endpoint derivatives for m≥2 and Hamming positive Gram only 0≤w≤1; explicit counterexample beyond."
     },
     {
       "id": "BGS-TRACE-1378",
       "title": "Deterministic low-support deletion and near-terminal Schur reveal localization",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For actual literal trace all rooted words using at most N^beta distinct labels, beta small relative to uniform polynomial entry exponent, have absolute total amplitude superexponentially small. For the independent-phase comparison, orthogonal reveal-order Schur moment increments before the final o(N) reveal steps contribute superpolynomially little at m comparable to N by the exact support-inclusion ratio. This localizes the complete comparator to near-terminal compression without evaluating the terminal law or implying literal phase averaging.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For actual literal trace all rooted words using at most N^beta distinct labels, beta small relative to uniform polynomial entry exponent, have absolute total amplitude superexponentially small. For the independent-phase comparison, orthogonal reveal-order Schur moment increments before the final o(N) reveal steps contribute superpolynomially little at m comparable to N by the exact support-inclusion ratio. This localizes the complete comparator to near-terminal compression without evaluating the terminal law or implying literal phase averaging. Independent 2026-12-27 review: Deterministic low-support deletion and near-terminal Schur reveal localization, not general occupancy bound.",
       "evidence": [
-        "evidence/research/native_low_support_deterministic_deletion_near_terminal_Schur_localization/README.md"
+        "evidence/research/native_low_support_deterministic_deletion_near_terminal_Schur_localization/README.md",
+        "record/audits/legacy_batch86_20261227/trace13761382.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13761382_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13761382_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Deterministic low-support deletion and near-terminal Schur reveal localization, not general occupancy bound."
     },
     {
       "id": "BGS-TRACE-1379",
       "title": "Actual unitary cyclic-path factorization global gauge rigidity",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For the actual unitary M with uniform stochastic gap and polynomial entry cap, another arbitrary unitary V whose length-m rooted cyclic amplitude tensor is close in ordinary l2, m comparable to N, must be close to a scalar diagonal-gauge conjugate of M. The mixed Schur matrix has a single near-unit pole; after bootstrap of V stochastic gap the normalized Hilbert-Schmidt gauge error is O(sqrt((eta^2+N q^m)/m)) for sufficiently small eta=o(1/logN). Consequently near-native supertiny non-factorized endpoint perturbation from preceding comparison cannot be realized by any common unitary step; even eta=o(N^-3/2) controls literal normalized canonical trace difference. No theorem that dephased data determines this l2 overlap.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the actual unitary M with uniform stochastic gap and polynomial entry cap, another arbitrary unitary V whose length-m rooted cyclic amplitude tensor is close in ordinary l2, m comparable to N, must be close to a scalar diagonal-gauge conjugate of M. The mixed Schur matrix has a single near-unit pole; after bootstrap of V stochastic gap the normalized Hilbert-Schmidt gauge error is O(sqrt((eta^2+N q^m)/m)) for sufficiently small eta=o(1/logN). Consequently near-native supertiny non-factorized endpoint perturbation from preceding comparison cannot be realized by any common unitary step; even eta=o(N^-3/2) controls literal normalized canonical trace difference. No theorem that dephased data determines this l2 overlap. Independent 2026-12-27 review: Actual cyclic amplitude tensor L² closeness and factorization gauge rigidity; not inferred from dephased data.",
       "evidence": [
-        "evidence/research/native_unitary_path_amplitude_factorization_global_gauge_rigidity/README.md"
+        "evidence/research/native_unitary_path_amplitude_factorization_global_gauge_rigidity/README.md",
+        "record/audits/legacy_batch86_20261227/trace13761382.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13761382_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13761382_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Actual cyclic amplitude tensor L² closeness and factorization gauge rigidity; not inferred from dephased data."
     },
     {
       "id": "BGS-TRACE-1380",
       "title": "Logarithmic aggregate spectral-arc escape and stronger actual temporal marker corridor",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For the literal generator the positive energy-bin majorant and short logarithmic Egorov plus actual classical mixing yield exponentially small normalized diagonal return mass up to c logN, and Fejer plus two-endpoint spectral Cauchy yields uniform all-start long-block normalized trace and squared Frobenius defect O(1/logN), without excluding critical rows. The complete compensated dephasing equivalence holds up to gamma <=(1-eta) loglogN/b (fixed eta>0) and uncompensated Abel log determinant improves with the same aggregate scale. This does not evaluate the original unmarked canonical statistic.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the literal generator the positive energy-bin majorant and short logarithmic Egorov plus actual classical mixing yield exponentially small normalized diagonal return mass up to c logN, and Fejer plus two-endpoint spectral Cauchy yields uniform all-start long-block normalized trace and squared Frobenius defect O(1/logN), without excluding critical rows. The complete compensated dephasing equivalence holds up to gamma <=(1-eta) loglogN/b (fixed eta>0) and uncompensated Abel log determinant improves with the same aggregate scale. This does not evaluate the original unmarked canonical statistic. Independent 2026-12-27 review: Logarithmic aggregate arc escape and actual temporal marker corridor only.",
       "evidence": [
-        "evidence/research/native_quantitative_all_clock_energy_diagonal_arc_escape_logarithmic_marker_rate/README.md"
+        "evidence/research/native_quantitative_all_clock_energy_diagonal_arc_escape_logarithmic_marker_rate/README.md",
+        "record/audits/legacy_batch86_20261227/trace13761382.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13761382_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13761382_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
         "independent_review",
-        "external_theorem"
+        "external_theorem",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Logarithmic aggregate arc escape and actual temporal marker corridor only."
     },
     {
       "id": "BGS-TRACE-1381",
       "title": "Stable near-diagonal detector frame and exact unweighted Poisson reconstruction",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For the native adjoint unitary with a uniform centered diagonal contraction, small Haar-conjugate involution rotations of the generator basis preserve the gap and yield an exact isotropic detector frame with off-diagonal weight comparable to 1/N. The exact compressed dephased Schur inverse reconstructs the full unweighted Poisson trace and every Heisenberg Fourier coefficient, without an individual eigenvector-overlap bound. Critical uniform compressed response accuracy o(1/N) is sufficient but not proved. This is a readout identity, not an evaluation.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the native adjoint unitary with a uniform centered diagonal contraction, small Haar-conjugate involution rotations of the generator basis preserve the gap and yield an exact isotropic detector frame with off-diagonal weight comparable to 1/N. The exact compressed dephased Schur inverse reconstructs the full unweighted Poisson trace and every Heisenberg Fourier coefficient, without an individual eigenvector-overlap bound. Critical uniform compressed response accuracy o(1/N) is sufficient but not proved. This is a readout identity, not an evaluation. Independent 2026-12-27 review: Stable near-diagonal detector frame and unweighted Poisson reconstruction under stated assumptions.",
       "evidence": [
-        "evidence/research/native_stable_near_diagonal_detector_frame_unweighted_poisson_reconstruction/README.md"
+        "evidence/research/native_stable_near_diagonal_detector_frame_unweighted_poisson_reconstruction/README.md",
+        "record/audits/legacy_batch86_20261227/trace13761382.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13761382_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13761382_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Stable near-diagonal detector frame and unweighted Poisson reconstruction under stated assumptions."
     },
     {
       "id": "BGS-TRACE-1382",
       "title": "Transverse Hamiltonian flow mixing and exact native mesoscopic energy susceptibility",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For the literal original map, every fixed smooth centered observable equilibrates conditionally in the generator eigenbasis at rate Ce^{-c|h|}+CN^{-eta} through a fixed logarithmic clock band. The full actual dephased smooth-energy covariance susceptibility converges uniformly in frequency to the classical density whenever epsilon log N tends to infinity, including complex cross-susceptibilities, and literal signed midpoint variance tends to the positive certified Green–Kubo value 1650797/4000000 within 1.3e-40. No critical Heisenberg-scale extrapolation or unweighted canonical trace evaluation.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the literal original map, every fixed smooth centered observable equilibrates conditionally in the generator eigenbasis at rate Ce^{-c|h|}+CN^{-eta} through a fixed logarithmic clock band. The full actual dephased smooth-energy covariance susceptibility converges uniformly in frequency to the classical density whenever epsilon log N tends to infinity, including complex cross-susceptibilities, and literal signed midpoint variance tends to the positive certified Green–Kubo value 1650797/4000000 within 1.3e-40. No critical Heisenberg-scale extrapolation or unweighted canonical trace evaluation. Independent 2026-12-27 review: Transverse Hamiltonian mixing and exact mesoscopic susceptibility epsilon log N→∞; direct singular-gap input.",
       "evidence": [
-        "evidence/research/native_transverse_generator_flow_mixing_exact_mesoscopic_susceptibility/README.md"
+        "evidence/research/native_transverse_generator_flow_mixing_exact_mesoscopic_susceptibility/README.md",
+        "record/audits/legacy_batch86_20261227/trace13761382.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13761382_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13761382_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
         "independent_review",
-        "external_theorem"
+        "external_theorem",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Transverse Hamiltonian mixing and exact mesoscopic susceptibility epsilon log N→∞; direct singular-gap input."
     },
     {
       "id": "BGS-TRACE-1383",
       "title": "Gaussian factorized path overlap and unitary tangent gauge metric",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For a uniformly gapped unitary step and every bounded Hermitian left tangent, the full rooted factorized path tensors have an exact mixed Schur transfer and a uniform local Gaussian pole with variance equal to the squared residual after scalar and diagonal-gauge tangent removal. The variance is uniformly comparable to the true quotient distance; a tangent commuting with the unitary is orthogonal to diagonal-gauge directions. This is a factorized overlap law, not the coherent scalar sum.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For a uniformly gapped unitary step and every bounded Hermitian left tangent, the full rooted factorized path tensors have an exact mixed Schur transfer and a uniform local Gaussian pole with variance equal to the squared residual after scalar and diagonal-gauge tangent removal. The variance is uniformly comparable to the true quotient distance; a tangent commuting with the unitary is orthogonal to diagonal-gauge directions. This is a factorized overlap law, not the coherent scalar sum. Independent 2026-12-27 review: Gaussian factorized overlap and unitary tangent gauge metric, scoped variance control.",
       "evidence": [
-        "evidence/research/native_factorized_path_overlap_gaussian_tangent_gauge_metric/README.md"
+        "evidence/research/native_factorized_path_overlap_gaussian_tangent_gauge_metric/README.md",
+        "record/audits/legacy_batch86_20261227/trace13831389.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13831389_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13831389_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1384",
-      "title": "Unitary-factorized neighboring spectral comparison with the same signed dephased Gaussian data",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For any unitary neighbor with operator error d=o(delta), the full signed dephased midpoint microscopic local limit is stable with relative variance error O(d/delta); in the shrinking corridor delta>=N^-alpha, alpha<1/3, the exact same-eigenvector nonnative jitter and Pell-rounding neighbors have identical standardized signed LLT data but different unmarked canonical values. The physical unitary at the literal pin is not replaced, and this is not a native counterexample.",
-      "evidence": [
-        "evidence/research/native_factorizable_neighbor_signed_dephased_gaussian_information_boundary/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1385",
-      "title": "Global equal-occupation logarithmic shared-block deletion with unrestricted remainder",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For any fixed two collections of mutually separated source and target length-L blocks, L>=C_A log N, the once-counted signed global equal-occupation subtotal with a matched block and genuinely changed exits is O(N^-A), allowing arbitrary remaining words and even O(N/log N) preassigned starts. For a single fixed source block the union extends to every target offset including overlaps with the same superpolynomial suppression. This does not control the union over every source start, arbitrary no-shared-long-block paths, unequal occupations, or the literal unmarked statistic.",
-      "evidence": [
-        "evidence/research/native_global_occupation_shared_block_removal_all_target_offsets/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1386",
-      "title": "Variance-scaled Gaussian phase metric and actual logarithmic Fourier correspondence",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "The exact factorized mixed-transfer tangent expansion has uniform cubic remainder proportional to the centered variance, so for actual spectral projection of rank r<=N/2 the factorized overlap attenuation at Heisenberg m is exp(-Theta(r s²)) even for rank one. The native logarithmic temporal diagonal return yields the full uniform Haar variance metric for every bounded real trigonometric spectral function of growing degree <=c log N. This is a true spectral-tangent overlap metric, not unweighted microscopic form factor.",
-      "evidence": [
-        "evidence/research/native_variance_scaled_spectral_tangent_logarithmic_fourier_metric/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
-        "formalization": 0
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1387",
-      "title": "Exact pair and triple eigenphase nonresonance at the actual algebraic Floquet pin",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For every N=41^n and every nonzero real algebraic t, including the literal t=N tau, the entire degree-two and degree-three multiset product spectra of the actual Floquet operator are simple, with every ratio of distinct products transcendental. Integer-clock Cesaro moments through degree six are exactly N, 2N²−N and 6N³−9N²+4N, also along any fixed-step arithmetic progression. This is a genuine literal spectral nonresonance theorem, not any quantitative separation or a Heisenberg asymptotic.",
-      "evidence": [
-        "evidence/research/native_actual_floquet_pair_triple_product_nonresonance/README.md"
-      ],
-      "verifiers": [],
-      "formalization": [],
-      "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
         "independent_review",
-        "external_theorem"
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Gaussian factorized overlap and unitary tangent gauge metric, scoped variance control."
+    },
+    {
+      "id": "BGS-TRACE-1384",
+      "title": "Unitary-factorized neighboring spectral comparison with the same signed dephased Gaussian data",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For any unitary neighbor with operator error d=o(delta), the full signed dephased midpoint microscopic local limit is stable with relative variance error O(d/delta); in the shrinking corridor delta>=N^-alpha, alpha<1/3, the exact same-eigenvector nonnative jitter and Pell-rounding neighbors have identical standardized signed LLT data but different unmarked canonical values. The physical unitary at the literal pin is not replaced, and this is not a native counterexample. Independent 2026-12-27 review: Nonnative same signed dephased Gaussian spectral comparison, same-eigenvector jitter/rounding input.",
+      "evidence": [
+        "evidence/research/native_factorizable_neighbor_signed_dephased_gaussian_information_boundary/README.md",
+        "record/audits/legacy_batch86_20261227/trace13831389.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13831389_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13831389_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Nonnative same signed dephased Gaussian spectral comparison, same-eigenvector jitter/rounding input."
+    },
+    {
+      "id": "BGS-TRACE-1385",
+      "title": "Global equal-occupation logarithmic shared-block deletion with unrestricted remainder",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For any fixed two collections of mutually separated source and target length-L blocks, L>=C_A log N, the once-counted signed global equal-occupation subtotal with a matched block and genuinely changed exits is O(N^-A), allowing arbitrary remaining words and even O(N/log N) preassigned starts. For a single fixed source block the union extends to every target offset including overlaps with the same superpolynomial suppression. This does not control the union over every source start, arbitrary no-shared-long-block paths, unequal occupations, or the literal unmarked statistic. Independent 2026-12-27 review: Global equal-occupation shared-block deletion, unrestricted remainder retained.",
+      "evidence": [
+        "evidence/research/native_global_occupation_shared_block_removal_all_target_offsets/README.md",
+        "record/audits/legacy_batch86_20261227/trace13831389.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13831389_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13831389_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Global equal-occupation shared-block deletion, unrestricted remainder retained."
+    },
+    {
+      "id": "BGS-TRACE-1386",
+      "title": "Variance-scaled Gaussian phase metric and actual logarithmic Fourier correspondence",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "The exact factorized mixed-transfer tangent expansion has uniform cubic remainder proportional to the centered variance, so for actual spectral projection of rank r<=N/2 the factorized overlap attenuation at Heisenberg m is exp(-Theta(r s²)) even for rank one. The native logarithmic temporal diagonal return yields the full uniform Haar variance metric for every bounded real trigonometric spectral function of growing degree <=c log N. This is a true spectral-tangent overlap metric, not unweighted microscopic form factor. Independent 2026-12-27 review: Variance-scaled Gaussian metric and actual logarithmic Fourier correspondence, no full spectral law.",
+      "evidence": [
+        "evidence/research/native_variance_scaled_spectral_tangent_logarithmic_fourier_metric/README.md",
+        "record/audits/legacy_batch86_20261227/trace13831389.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13831389_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13831389_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Variance-scaled Gaussian metric and actual logarithmic Fourier correspondence, no full spectral law."
+    },
+    {
+      "id": "BGS-TRACE-1387",
+      "title": "Exact pair and triple eigenphase nonresonance at the actual algebraic Floquet pin",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For every N=41^n and every nonzero real algebraic t, including the literal t=N tau, the entire degree-two and degree-three multiset product spectra of the actual Floquet operator are simple, with every ratio of distinct products transcendental. Integer-clock Cesaro moments through degree six are exactly N, 2N²−N and 6N³−9N²+4N, also along any fixed-step arithmetic progression. This is a genuine literal spectral nonresonance theorem, not any quantitative separation or a Heisenberg asymptotic. Independent 2026-12-27 review: Exact pair/triple eigenphase nonresonance at algebraic pin, Lindemann-Weierstrass qualitative only.",
+      "evidence": [
+        "evidence/research/native_actual_floquet_pair_triple_product_nonresonance/README.md",
+        "record/audits/legacy_batch86_20261227/trace13831389.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13831389_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13831389_replay.py"
+      ],
+      "formalization": [],
+      "receipt_counts": {
+        "evidence": 3,
+        "verifiers": 1,
+        "formalization": 0
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "external_theorem",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exact pair/triple eigenphase nonresonance at algebraic pin, Lindemann-Weierstrass qualitative only."
     },
     {
       "id": "BGS-TRACE-1388",
       "title": "All-energy angular Husimi spectral escape and portable critical-curve extension",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For the literal original map, uniformly over every exact generator eigenstate, every shrinking Floquet spectral arc has mass tending to zero, including any isolated critical point that could be periodic. The two-scale positive angular Husimi blow-up and Planck-core exclusion extend to rank-one critical curves under explicit linear direction-separation hypotheses, and the same projection-norm uncertainty applies to generator packets of width o(1/N). No polynomial rate or unweighted microscopic gap law.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the literal original map, uniformly over every exact generator eigenstate, every shrinking Floquet spectral arc has mass tending to zero, including any isolated critical point that could be periodic. The two-scale positive angular Husimi blow-up and Planck-core exclusion extend to rank-one critical curves under explicit linear direction-separation hypotheses, and the same projection-norm uncertainty applies to generator packets of width o(1/N). No polynomial rate or unweighted microscopic gap law. Independent 2026-12-27 review: All-energy Husimi angular escape and portable critical curve with fixed-clock coherent inputs.",
       "evidence": [
-        "evidence/research/native_all_energy_critical_angular_husimi_blowup_spectral_arc_escape/README.md"
+        "evidence/research/native_all_energy_critical_angular_husimi_blowup_spectral_arc_escape/README.md",
+        "record/audits/legacy_batch86_20261227/trace13831389.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13831389_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13831389_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "All-energy Husimi angular escape and portable critical curve with fixed-clock coherent inputs."
     },
     {
       "id": "BGS-TRACE-1389",
       "title": "Microscopic generator-window quantum uncertainty at every fixed multiple of inverse dimension",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For the literal map and any fixed C, the product norm of each generator spectral projection into an interval of radius C/N and each Floquet spectral projection into an arbitrary shrinking angular interval tends to zero uniformly in both centers. Bounded generator-flow residual replaces exact invariance; no rate or extension to a specified growing C_N is asserted. This is a genuine two-observable microscopic spectral uncertainty, not a local unweighted Floquet pair law.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For the literal map and any fixed C, the product norm of each generator spectral projection into an interval of radius C/N and each Floquet spectral projection into an arbitrary shrinking angular interval tends to zero uniformly in both centers. Bounded generator-flow residual replaces exact invariance; no rate or extension to a specified growing C_N is asserted. This is a genuine two-observable microscopic spectral uncertainty, not a local unweighted Floquet pair law. Independent 2026-12-27 review: Microscopic generator-window quantum uncertainty at any fixed inverse-dimension multiple; classical graph transform not growing quantum Egorov.",
       "evidence": [
-        "evidence/research/native_microscopic_energy_window_quantum_uncertainty/README.md"
+        "evidence/research/native_microscopic_energy_window_quantum_uncertainty/README.md",
+        "record/audits/legacy_batch86_20261227/trace13831389.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13831389_replay.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13831389_replay.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Microscopic generator-window quantum uncertainty at any fixed inverse-dimension multiple; classical graph transform not growing quantum Egorov."
     },
     {
       "id": "BGS-TRACE-1390",
       "title": "Exact compound-Poisson factorized overlap for microscopic spectral packets",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For every bounded actual spectral Hermitian tangent supported on a shrinking Floquet arc, uniform generator row arc escape implies relative gauge-variance asymptotics and the exact fixed-small-complex-parameter leading mixed-transfer log equals tr_N(e^{-isH}−I)+O(epsilon_N q_H |s|²). A rank-one projection gives the literal factorized word Poisson response exp[t(e^{-is}−1)] at m/N→t. This is a microscopic spectral-packet overlap, not the coherent scalar trace.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For every bounded actual spectral Hermitian tangent supported on a shrinking Floquet arc, uniform generator row arc escape implies relative gauge-variance asymptotics and the exact fixed-small-complex-parameter leading mixed-transfer log equals tr_N(e^{-isH}−I)+O(epsilon_N q_H |s|²). A rank-one projection gives the literal factorized word Poisson response exp[t(e^{-is}−1)] at m/N→t. This is a microscopic spectral-packet overlap, not the coherent scalar trace. Independent 2026-12-27 review: Exact compound-Poisson factorized overlap for localized microscopic packets.",
       "evidence": [
-        "evidence/research/native_microscopic_spectral_packet_compound_poisson_overlap/README.md"
+        "evidence/research/native_microscopic_spectral_packet_compound_poisson_overlap/README.md",
+        "record/audits/legacy_batch86_20261227/trace13901396.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13901396_check.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13901396_check.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exact compound-Poisson factorized overlap for localized microscopic packets."
     },
     {
       "id": "BGS-TRACE-1391",
       "title": "Exponential equal-edge Eulerian rewirings and forced internal coherent compensation",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For every Heisenberg clock m/N→s>0, the actual nonrotational directed-edge-equal coherent sector grows at least exp((Phi(s)−o(1))N), Phi(s)=E_Poisson(s)log((D−1)!)>0 with D=0 assigned zero. Equal directed edge occupations preserve physical complex path amplitude exactly at every coupling. Last-exit Euler circuits and negligible repeated parallel-edge divisor imply the full signed different-edge complement is negative exponential, already within global equal occupations after exact Fourier projection; the edge-diagonal-weighted occupation classes exhibit corresponding exponential relative cancellation. No sign or limit of their compensated full trace is implied.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For every Heisenberg clock m/N→s>0, the actual nonrotational directed-edge-equal coherent sector grows at least exp((Phi(s)−o(1))N), Phi(s)=E_Poisson(s)log((D−1)!)>0 with D=0 assigned zero. Equal directed edge occupations preserve physical complex path amplitude exactly at every coupling. Last-exit Euler circuits and negligible repeated parallel-edge divisor imply the full signed different-edge complement is negative exponential, already within global equal occupations after exact Fourier projection; the edge-diagonal-weighted occupation classes exhibit corresponding exponential relative cancellation. No sign or limit of their compensated full trace is implied. Independent 2026-12-27 review: Exponential equal-edge Eulerian rewiring and forced internal compensation, restricted relation.",
       "evidence": [
-        "evidence/research/native_eulerian_equal_edge_exponential_forced_coherent_compensation/README.md"
+        "evidence/research/native_eulerian_equal_edge_exponential_forced_coherent_compensation/README.md",
+        "record/audits/legacy_batch86_20261227/trace13901396.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13901396_check.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13901396_check.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Exponential equal-edge Eulerian rewiring and forced internal compensation, restricted relation."
     },
     {
       "id": "BGS-TRACE-1392",
       "title": "Fixed-order endpoint-contact topology and canonical global-occupation suppression",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For each fixed topology of matched logarithmic blocks with nonoverlapping internal edges, allowing endpoints in contact, exact coarse-exit cancellation leaves only endpoints contacting at least one circle. Complete signed global equal-occupation canonical topology subtotal is O(N^{-d/2}) for d double contacts; singly-contact sectors are bounded and the single-loop case has explicit nonzero normalized limit. Includes all roots and gap compositions for that topology; not all overlaps or unequal occupations and not a once-counted full union.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For each fixed topology of matched logarithmic blocks with nonoverlapping internal edges, allowing endpoints in contact, exact coarse-exit cancellation leaves only endpoints contacting at least one circle. Complete signed global equal-occupation canonical topology subtotal is O(N^{-d/2}) for d double contacts; singly-contact sectors are bounded and the single-loop case has explicit nonzero normalized limit. Includes all roots and gap compositions for that topology; not all overlaps or unequal occupations and not a once-counted full union. Independent 2026-12-27 review: Fixed-order endpoint-contact topology and canonical global-occupation suppression, v=1 complex projection included.",
       "evidence": [
-        "evidence/research/native_fixed_order_contact_topology_global_occupation_canonical_suppression/README.md"
+        "evidence/research/native_fixed_order_contact_topology_global_occupation_canonical_suppression/README.md",
+        "record/audits/legacy_batch86_20261227/trace13901396.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13901396_check.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13901396_check.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Fixed-order endpoint-contact topology and canonical global-occupation suppression, v=1 complex projection included."
     },
     {
       "id": "BGS-TRACE-1393",
       "title": "Growing block-occupation localized Eulerian exponential compensation with fixed endpoints",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For any fixed alpha<min(c0,1/2), K approximately N^alpha predetermined contiguous edge blocks at Heisenberg clocks admit exponentially many nonrotational Eulerian reconnections preserving each individual block edge multiset and fixed endpoints. The positive same-block-edge subtotal is at least exp(c N^{1−2alpha}), while the complete per-block-occupation-equal but block-edge-different signed complement is negative of at least the same exponential scale. Independent phase marks are exact Fourier projectors on arrival occupations, not modified physical claims. This is localized compulsory compensation, not evaluation of full canonical statistic.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For any fixed alpha<min(c0,1/2), K approximately N^alpha predetermined contiguous edge blocks at Heisenberg clocks admit exponentially many nonrotational Eulerian reconnections preserving each individual block edge multiset and fixed endpoints. The positive same-block-edge subtotal is at least exp(c N^{1−2alpha}), while the complete per-block-occupation-equal but block-edge-different signed complement is negative of at least the same exponential scale. Independent phase marks are exact Fourier projectors on arrival occupations, not modified physical claims. This is localized compulsory compensation, not evaluation of full canonical statistic. Independent 2026-12-27 review: Growing localized block-occupation Eulerian compensation at fixed endpoints, Jensen in selected class.",
       "evidence": [
-        "evidence/research/native_growing_block_occupation_localized_eulerian_cancellation/README.md"
+        "evidence/research/native_growing_block_occupation_localized_eulerian_cancellation/README.md",
+        "record/audits/legacy_batch86_20261227/trace13901396.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13901396_check.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13901396_check.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Growing localized block-occupation Eulerian compensation at fixed endpoints, Jensen in selected class."
     },
     {
       "id": "BGS-TRACE-1394",
       "title": "Constructive exponential compensation inside a negligible once-counted long-block relation",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For every Heisenberg clock and fixed A>0 the literal factorized paths have an explicitly defined transpose-symmetric and once-counted relation made from local interlaced switches of intact logarithmic blocks in K approximately sqrt(N)/log N groups. Its COMPLETE signed sum is O(N^-A) uniformly at every real coupling by exact endpoint row-orthogonality and product telescoping, independently of the unitarity bound on the full trace. Inside this same relation the positive exact directed-edge-equal part is at least exp(c_A sqrt(N)/log N), and the differing-edge complement is at most minus the corresponding exponential. This is a constructive compensating topology, not coverage of unrestricted full residual.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For every Heisenberg clock and fixed A>0 the literal factorized paths have an explicitly defined transpose-symmetric and once-counted relation made from local interlaced switches of intact logarithmic blocks in K approximately sqrt(N)/log N groups. Its COMPLETE signed sum is O(N^-A) uniformly at every real coupling by exact endpoint row-orthogonality and product telescoping, independently of the unitarity bound on the full trace. Inside this same relation the positive exact directed-edge-equal part is at least exp(c_A sqrt(N)/log N), and the differing-edge complement is at most minus the corresponding exponential. This is a constructive compensating topology, not coverage of unrestricted full residual. Independent 2026-12-27 review: Constructive exponential compensation in separately negligible once-counted long-block relation, not complete sum.",
       "evidence": [
-        "evidence/research/native_explicit_local_endpoint_product_eulerian_compensation/README.md"
+        "evidence/research/native_explicit_local_endpoint_product_eulerian_compensation/README.md",
+        "record/audits/legacy_batch86_20261227/trace13901396.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13901396_check.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13901396_check.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Constructive exponential compensation in separately negligible once-counted long-block relation, not complete sum."
     },
     {
       "id": "BGS-TRACE-1395",
       "title": "Global chord-switch rank mechanism for near-extensive explicit coherent compensation",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "Inside the actual previously proved once-counted maximal long-oriented rewiring relation (minimum segment C log N), the exact positive directed-edge-equal sector has magnitude at least exp(c N/log² N); its complete distinct-edge complement is negative of the same exponential scale while the total of this relation is O(N^-D) uniformly every Heisenberg clock and common phase. A self-contained binary crossing-matrix circuit-nullity identity, high rank of actual block-end chord matching, and exponentially many nonsingular principal chord subsets identify the compensating topology. Along m/N→s the explicit liminf scaled log positive is at least (log 2)s²/(4C²). This does not control dense short-segment families outside the relation or full unmarked V.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "Inside the actual previously proved once-counted maximal long-oriented rewiring relation (minimum segment C log N), the exact positive directed-edge-equal sector has magnitude at least exp(c N/log² N); its complete distinct-edge complement is negative of the same exponential scale while the total of this relation is O(N^-D) uniformly every Heisenberg clock and common phase. A self-contained binary crossing-matrix circuit-nullity identity, high rank of actual block-end chord matching, and exponentially many nonsingular principal chord subsets identify the compensating topology. Along m/N→s the explicit liminf scaled log positive is at least (log 2)s²/(4C²). This does not control dense short-segment families outside the relation or full unmarked V. Independent 2026-12-27 review: Global chord-switch rank construction near-extensive coherent compensation in selected relation.",
       "evidence": [
-        "evidence/research/native_global_chord_switch_extensive_long_rewire_compensation/README.md"
+        "evidence/research/native_global_chord_switch_extensive_long_rewire_compensation/README.md",
+        "record/audits/legacy_batch86_20261227/trace13901396.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13901396_check.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13901396_check.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Global chord-switch rank construction near-extensive coherent compensation in selected relation."
     },
     {
       "id": "BGS-TRACE-1396",
       "title": "Integral chord determinant and dense once-counted fixed-system signed cancellation",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For any fixed disjoint positional potential chord system, the integer skew crossing matrix has each principal determinant zero or one, exactly the single-cycle criterion, so actual signed switched path weights resum into a finite determinant. At every physical Heisenberg clock, its complete nonempty admissible subset sum decays exponentially even with arbitrarily short segments; genuine mismatch makes fixed-system rooted targets distinct by first divergence. All positional chord certificates through at most κm/log m chords also decay exponentially across all systems, but across systems once-counting is not asserted. This is native sign cancellation, not evaluation of all permutations or full unmarked V.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "boundary": "For any fixed disjoint positional potential chord system, the integer skew crossing matrix has each principal determinant zero or one, exactly the single-cycle criterion, so actual signed switched path weights resum into a finite determinant. At every physical Heisenberg clock, its complete nonempty admissible subset sum decays exponentially even with arbitrarily short segments; genuine mismatch makes fixed-system rooted targets distinct by first divergence. All positional chord certificates through at most κm/log m chords also decay exponentially across all systems, but across systems once-counting is not asserted. This is native sign cancellation, not evaluation of all permutations or full unmarked V. Independent 2026-12-27 review: Integral chord determinant and dense once-counted fixed-system signed cancellation, exact field jump kernel and tensor scope.",
       "evidence": [
-        "evidence/research/native_integer_chord_determinant_dense_fixed_system_compensation/README.md"
+        "evidence/research/native_integer_chord_determinant_dense_fixed_system_compensation/README.md",
+        "record/audits/legacy_batch86_20261227/trace13901396.md",
+        "evidence/executions/20261227/legacy_batch86/replay_legacy_trace13901396_check.txt"
       ],
-      "verifiers": [],
+      "verifiers": [
+        "computations/verification/replay_legacy_trace13901396_check.py"
+      ],
       "formalization": [],
       "receipt_counts": {
-        "evidence": 1,
-        "verifiers": 0,
+        "evidence": 3,
+        "verifiers": 1,
         "formalization": 0
       },
       "methods": [
         "analytic_proof",
         "exact_identity",
-        "independent_review"
+        "independent_review",
+        "finite_control"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
       "other_weaknesses": [
         "scoped_not_full_bgs"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "ledger_claimed_methods": [
+        "independent_review"
+      ],
+      "spof_detail": "Integral chord determinant and dense once-counted fixed-system signed cancellation, exact field jump kernel and tensor scope."
     },
     {
       "id": "BGS-TRACE-1397",
