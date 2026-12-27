@@ -50,7 +50,7 @@ ESCAPES = {
     "≈": r"\ensuremath{\approx}", "∼": r"\ensuremath{\sim}",
     "×": r"\ensuremath{\times}", "±": r"\ensuremath{\pm}", "√": r"\ensuremath{\surd}",
     "¹": r"\textsuperscript{1}", "²": r"\textsuperscript{2}",
-    "³": r"\textsuperscript{3}", "⁴": r"\textsuperscript{4}",
+    "³": r"\textsuperscript{3}", "⁴": r"\textsuperscript{4}", "⁶": r"\textsuperscript{6}", "⁸": r"\textsuperscript{8}",
     "₂": r"\ensuremath{{}_2}", "ℓ": r"\ensuremath{\ell}",
 }
 # Latin accents are available in the text font. Use math glyphs for
