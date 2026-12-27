@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**1611 registered nodes; 5265 direct prerequisite edges.**
+**1611 registered nodes; 5266 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -310,7 +310,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-209](../mathematics/fixed-map/lineH_49state_certificate.md) | proved | `BGS-TRACE-165`, `BGS-TRACE-170`, `BGS-TRACE-207`, `BGS-TRACE-208` | None registered | 2 |
 | [BGS-TRACE-210](../mathematics/fixed-map/derandomized_fixed_kick.md) | open | `BGS-TRACE-170`, `BGS-TRACE-177`, `BGS-TRACE-209` | None registered | 1 |
 | [BGS-TRACE-211](../mathematics/fixed-map/lineI_rprime_reduction.md) | proved | None registered | None registered | 0 |
-| [BGS-TRACE-212](../mathematics/fixed-map/lineI_rprime_reduction.md) | proved | `BGS-TRACE-183` | None registered | 14 |
+| [BGS-TRACE-212](../mathematics/fixed-map/lineI_rprime_reduction.md) | proved | `BGS-TRACE-183` | None registered | 15 |
 | [BGS-TRACE-213](../mathematics/fixed-map/lineI_rprime_reduction.md) | proved | `BGS-TRACE-206` | None registered | 13 |
 | [BGS-TRACE-214](../mathematics/fixed-map/lineI_rprime_reduction.md) | proved | None registered | None registered | 0 |
 | [BGS-TRACE-215](../mathematics/fixed-map/lineI_rprime_reduction.md) | proved | `BGS-TRACE-197`, `BGS-TRACE-203`, `BGS-TRACE-212`, `BGS-TRACE-216` | `EXT-RS-1962` | 1 |
@@ -352,7 +352,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-251](../mathematics/fixed-map/lineL_op_open_range.md) | proved | `BGS-TRACE-248`, `BGS-TRACE-250` | None registered | 6 |
 | [BGS-TRACE-252](../mathematics/fixed-map/lineL_op_open_range.md) | proved | `BGS-TRACE-243`, `BGS-TRACE-250`, `BGS-TRACE-251` | None registered | 9 |
 | [BGS-TRACE-253](../mathematics/fixed-map/lineL_op_open_range.md) | proved | `BGS-TRACE-226`, `BGS-TRACE-227`, `BGS-TRACE-238`, `BGS-TRACE-252` | None registered | 2 |
-| [BGS-TRACE-254](../mathematics/fixed-map/lineL_op_open_range.md) | proved | `BGS-TRACE-206`, `BGS-TRACE-248` | None registered | 2 |
+| [BGS-TRACE-254](../mathematics/fixed-map/lineL_op_open_range.md) | proved | `BGS-TRACE-206`, `BGS-TRACE-212`, `BGS-TRACE-248` | None registered | 2 |
 | [BGS-TRACE-255](../mathematics/fixed-map/lineL_op_open_range.md) | proved | `BGS-TRACE-237` | None registered | 8 |
 | [BGS-TRACE-256](../mathematics/fixed-map/lineL_op_open_range.md) | open | `BGS-TRACE-237`, `BGS-TRACE-255` | None registered | 0 |
 | [BGS-TRACE-257](../mathematics/fixed-map/lineL_op_open_range.md) | proved | `BGS-TRACE-197`, `BGS-TRACE-212`, `BGS-TRACE-213`, `BGS-TRACE-225`, `BGS-TRACE-226`, `BGS-TRACE-227`, `BGS-TRACE-228`, `BGS-TRACE-235`, `BGS-TRACE-237`, `BGS-TRACE-238`, `BGS-TRACE-241`, `BGS-TRACE-245`, `BGS-TRACE-255` | None registered | 0 |

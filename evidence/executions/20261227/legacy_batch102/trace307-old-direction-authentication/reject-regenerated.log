@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/tmp/legacy-307-authentication/check_old_directions.py", line 53, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/legacy-307-authentication/check_old_directions.py", line 20, in main
+    raise RuntimeError('old vector archive not authenticated by historical size and SHA256; refuse substitute')
+RuntimeError: old vector archive not authenticated by historical size and SHA256; refuse substitute

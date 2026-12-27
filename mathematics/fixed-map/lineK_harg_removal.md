@@ -101,8 +101,8 @@ on arg ξ is needed.**
 
 No density is claimed in the rational case.
 
-**Corollary K3 (BGS-TRACE-236).** Assume Theorem J/J3 (BGS-TRACE-225, 227, 231; Lemma L16 accepted in the Line J audit, DELTA3
-§D3.3). Then, for each unit p₀, frozen R′ ⇒ φ⁻¹O♮_m ≤ −0.99K_j·1.0184224^m + 4m + o(m) on an infinite set of m = 3p.
+**Corollary K3 (BGS-TRACE-236).** Use Theorem J (BGS-TRACE-225), the certified comparison (BGS-TRACE-227), and **only the proved inequalities (1) and (2) of Theorem J3** (BGS-TRACE-231; Lemma L16 accepted in the Line J audit, DELTA3
+§D3.3). The required infinitude of S⁺ is independently established in BGS-TRACE-235, without H_arg. Neither the conditional J3 refutation nor H♮ is used as a premise of the dichotomy. Then, for each unit p₀, frozen R′ ⇒ φ⁻¹O♮_m ≤ −0.99K_j·1.0184224^m + 4m + o(m) on an infinite set of m = 3p.
 
 Integration wording (referee): *S⁺ ⊂ {3p} is infinite unconditionally (H_arg removed). Hence frozen R′ is false under H♮ alone.
 Unconditionally, frozen R′ forces exponential cancellation of D7 by the conductor ∉ {1, 7} parts on an infinite set of m = 3p.* The dichotomy
