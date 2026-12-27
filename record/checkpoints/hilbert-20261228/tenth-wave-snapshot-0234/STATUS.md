@@ -1,0 +1,1 @@
+Checkpoint 2026-12-28 ~02:34 EKB. New native static same-label pair uniform gap and multi-shore separated-monitor/coarse counterexample candidates preserved, independent audits ongoing. Ninth 1912–1917 local 27/27 and registry pass; PDF presentation repair in progress. Pinned BGS and full unmarked static trace OPEN.
