@@ -46462,6 +46462,136 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ]
+    },
+    {
+      "id": "BGS-TRACE-1778",
+      "title": "Native two-moment fixed-physical linear inverse and exact single-moment algebraic projective identification",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-two-moment-cubic-inverse.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-826",
+        "BGS-TRACE-1609",
+        "BGS-TRACE-1740",
+        "BGS-TRACE-1770",
+        "BGS-TRACE-1777"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped inverse or symbolic prime coefficient uniqueness proof. Finite replays and Lean verify only listed constituent finite identities and numerical gates; no literal BGS conclusion.",
+      "evidence": [
+        "evidence/research/neumann_native_inverse_followup_20261227/README.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-two-moment-cubic-inverse.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-exact-inverse.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-two-single-moment-gibbs.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_two_moment_cubic.py",
+        "computations/verification/verify_neumann_two_moment_cubic_independent.py",
+        "computations/verification/verify_neumann_single_moment_exact.py"
+      ],
+      "boundary": "Native centered 32-carrier same-support scores, common bare, every N=41^n. Exact first two complete one-step tensors determine algebraic scores modulo half deck at arbitrary nonzero common algebraic beta by LW; the actual native cubic first-entry witness, including N=41 modulo alias gate, selects the compatible parity sign product. Quantitative fixed small physical tau linear score and full-adjoint affine matching from first two complete tensors under native amplitude, mass and explicit precision gates; calibrated full-adjoint root/add/W1 precisions o(N^-3/2), o(N^-2), o(N^-1). A separate exact singleton algebraic companion extracts J1/J2 from first and projected second analytic derivatives of one complete adjoint moment and uses the same cubic witness. Exact singleton is not numerical singleton inversion; no actual Heisenberg-to-pin transfer or pinned limit.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoMomentCubicFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1779",
+      "title": "Finite symbolic prime Frobenius coefficient uniqueness budget and all-Gauss-place improvement",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-symbolic-prime-finite-budget.md",
+      "dependencies": [
+        "BGS-TRACE-1772"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped inverse or symbolic prime coefficient uniqueness proof. Finite replays and Lean verify only listed constituent finite identities and numerical gates; no literal BGS conclusion.",
+      "evidence": [
+        "evidence/research/neumann_native_inverse_followup_20261227/README.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-symbolic-prime-finite-budget-alt.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_symbolic_prime_finite_budget.py"
+      ],
+      "boundary": "Fixed N,m; exact common symbolic deformation and known labels, discriminant-cleared admissible integral coefficient class with explicit bounded B. Product of good primes >(2B)^(field degree) suffices for one chosen Gauss place per prime; >2B suffices when every Gauss place is reduced and the fixed pin splitting field is unramified as proved via separable-residue Hensel. Exact finite uniqueness, not numerical modular reconstruction or a practical/optimal Heisenberg-band budget. Archimedean error has no modular continuity. No pinned spectral limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/SymbolicPrimeFiniteBudgetArithmetic.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1780",
+      "title": "Native single complete first one-step adjoint moment linear metric inverse at literal physical coupling",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/native-single-moment-metric-inverse.md",
+      "dependencies": [
+        "BGS-TRACE-826",
+        "BGS-TRACE-1609",
+        "BGS-TRACE-1740",
+        "BGS-TRACE-1770",
+        "BGS-TRACE-1777",
+        "BGS-TRACE-1778"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped inverse or symbolic prime coefficient uniqueness proof. Finite replays and Lean verify only listed constituent finite identities and numerical gates; no literal BGS conclusion.",
+      "evidence": [
+        "evidence/research/neumann_native_inverse_followup_20261227/README.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-inverse.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-native-single-moment-metric-gibbs.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_native_singleton_metric.py"
+      ],
+      "boundary": "Actual native centered fixed 32-carrier common bare, literal tau=10^-80, high tower N=41^n>=10^40, bounded centered Hermitian comparison mass <=10, no algebraicity. Single complete normalized-HS adjoint operator error eps<=10^-246. Explicit uniform-N dist(h,Hg)<=2*10^51|tau|^-2 eps from low-probe covariance extraction, triangular complex Laurent inverse and cubic sign gate. Calibration and coefficient Duhamel only: root/add/W1 precision o(N^-5/2), o(N^-3), o(N^-2). No direct full-adjoint individual-atom recovery from one mixture; no stronger two-moment rates, no numerical derivative, no native BGS proof or Heisenberg-to-pin transfer.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeSingletonMetricArithmetic.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1781",
+      "title": "Exact binary relation orbit fibres, anchored linear metric criterion and uniform physical quantum response inverse for elementary abelian deck signs",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "source": "mathematics/fixed-map/elementary-abelian-deck-circuit-inverse.md",
+      "dependencies": [
+        "BGS-TRACE-522",
+        "BGS-TRACE-1740",
+        "BGS-TRACE-1770",
+        "BGS-TRACE-1777"
+      ],
+      "dependency_scope": "Independent mathematical review of exact scoped inverse or symbolic prime coefficient uniqueness proof. Finite replays and Lean verify only listed constituent finite identities and numerical gates; no literal BGS conclusion.",
+      "evidence": [
+        "evidence/research/neumann_native_inverse_followup_20261227/README.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/audit-elementary-abelian-deck-circuit-inverse-gibbs.md",
+        "evidence/research/neumann_native_inverse_followup_20261227/elementary-abelian-deck-source-attribution.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_elementary_abelian_deck_circuit.py",
+        "computations/verification/verify_neumann_elementary_abelian_deck_circuit_independent.py",
+        "computations/verification/verify_neumann_elementary_abelian_metric.py"
+      ],
+      "boundary": "Real orthogonal sign blocks H=F2^d, active set C, K character relation kernel and K_{<=D} span of weight<=D relations: ideal moment fibre has 2^(dim K-dim K_{<=D}) deck orbits. Cubic full-support and universal sparse d+1 sharp separating degree already known. Anchored linear ideal inverse requires full relation generation and each inactive permitted character sum of <=D-1 active characters; explicit constants and necessary local quadratic inactive obstruction. If inactive character outside active span, actual analytic one-step moment families all even along that perturbation, so no anchored linear inverse, an explicit stabilizer obstruction. Given actual uniform signed input one-step law and common bare, exact algebraic comparison gives ideal identities via qualitative LW; metric small fixed physical tau gives uniform-N linear inverse under stated amplitude, character and perturbation gates (all wrapped Weyl words controlled). Abstract phase dimension q, fibre n=N^q, natural Heisenberg m~n: calibrated coefficient Duhamel gives sqrt O(N n^(3/2) eps), additive O(N n^2 eps), unfolded W1 O(N n eps). No generic invariant-degree novelty, no direct full-adjoint individual-atom recovery, no rank>d native cover assertion and no Heisenberg-to-pin transfer or pinned limit.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-POPESCU-2023"
+      ],
+      "formalization": [
+        "formalization/Bgs/ElementaryAbelianDeckCircuitFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

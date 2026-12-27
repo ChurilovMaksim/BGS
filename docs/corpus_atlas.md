@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**1971 maintained proof notes; 10 topic views; 1695 core claim IDs.**
+**1976 maintained proof notes; 10 topic views; 1699 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1622 |
+| proved | 1626 |
 | refuted | 1 |
 | verification-pending | 6 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1769 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 1774 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -174,6 +174,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A low-trace obstruction to prescribed-time Dyson relaxation](../mathematics/fixed-map/dyson_relaxation_obstruction.md) | `BGS-FLOW-013` (proved) |
 | [Actual early Pell two-hop and signed Hamiltonian echo certificates](../mathematics/fixed-map/early_pell_native_twohop_and_echo_bounds.md) | `BGS-TRACE-1066` (proved) |
 | [Egorov overlap rigidity and separation from affine quantizations](../mathematics/fixed-map/egorov_overlap_rigidity.md) | `BGS-FM-016` (proved) |
+| [Binary relation circuits, exact orbit fibres, and stable quantum one-step inverses for elementary abelian deck signs](../mathematics/fixed-map/elementary-abelian-deck-circuit-inverse.md) | `BGS-TRACE-1781` (proved) |
 | [Exact spectral hierarchy and a quantitative stability window at dimensions \(11^k\)](../mathematics/fixed-map/eleven_power_clock_20261129.md) | Consult proof and full ledger |
 | [Joint endpoint-only overlaps: an exact one-clock shift](../mathematics/fixed-map/endpoint_only_joint_clock_shift.md) | Consult proof and full ledger |
 | [Exact and asymptotic obstructions to a CRT tensor for the fixed kick](../mathematics/fixed-map/even_crt_nonfactorization_20261129.md) | Consult proof and full ledger |
@@ -377,10 +378,14 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual native projective phase-character finite-clock rank and packing obstruction](../mathematics/fixed-map/native-projective-character-heisenberg-rank-obstruction.md) | `BGS-TRACE-1765` (proved) |
 | [Arbitrary signed-profile one-product inverse rigidity via native symmetric monodromy and permutahedra](../mathematics/fixed-map/native-same-profile-rigidity.md) | `BGS-TRACE-1744` (proved) |
 | [Linear-accuracy refinement of calibrated fixed-time inversion at separated native atoms](../mathematics/fixed-map/native-separated-one-step-linear-inverse.md) | Consult proof and full ledger |
+| [Single complete one-step adjoint moment exact native inverse at algebraic coupling](../mathematics/fixed-map/native-single-moment-exact-inverse.md) | Consult proof and full ledger |
+| [Single complete one-step adjoint moment: a linear metric inverse at fixed literal physical coupling on the native tower](../mathematics/fixed-map/native-single-moment-metric-inverse.md) | `BGS-TRACE-1780` (proved) |
 | [Arbitrarily precise near-native spectral powers with incompatible canonical energies and exactly the same spectral field](../mathematics/fixed-map/native-spectral-power-comparator.md) | Consult proof and full ledger |
+| [Finite characteristic-zero uniqueness budget for the symbolic prime pin congruences, and why numerical approximation does not reduce modulo p](../mathematics/fixed-map/native-symbolic-prime-finite-budget.md) | `BGS-TRACE-1779` (proved) |
 | [Symbolic prime-orbit Frobenius extraction of individually calibrated native pin trace intensities](../mathematics/fixed-map/native-symbolic-prime-orbit-frobenius.md) | `BGS-TRACE-1772` (proved) |
 | [Linear three-moment full-adjoint matching from the native low-probe affine tetrahedron](../mathematics/fixed-map/native-three-moment-full-adjoint-inverse.md) | Consult proof and full ledger |
 | [Three-moment calibrated score inversion: exact algebraic rigidity and linear metric stability at fixed physical coupling](../mathematics/fixed-map/native-three-moment-linear-inverse.md) | `BGS-TRACE-1777` (proved) |
+| [Two complete one-step moments suffice for the actual native score: a cubic carrier parity witness and linear fixed-physical-time inverse](../mathematics/fixed-map/native-two-moment-cubic-inverse.md) | `BGS-TRACE-1778` (proved) |
 | [Actual native unmeasured marginal escape and the macroscopic Fourier bandwidth necessarily carried by a commuting pin surgery](../mathematics/fixed-map/native-unmeasured-marginal-escape-and-surgery-bandwidth.md) | `BGS-TRACE-1762` (proved) |
 | [Actual unshadowed odd-winding operator survives with macroscopic norm at canonical clocks](../mathematics/fixed-map/native-unshadowed-odd-winding-operator-obstruction.md) | `BGS-TRACE-1775` (proved) |
 | [Two finite signed spectral-kernel certificates at the literal Cartan return](../mathematics/fixed-map/native_41_marked_spectral_kernel.md) | `BGS-TRACE-978` (proved) |

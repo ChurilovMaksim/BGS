@@ -660,3 +660,8 @@ import Bgs.PrimeOrbitGibbsTransportFinite
 import Bgs.SpectralPowerComparatorFinite
 import Bgs.ThreeMomentLinearInverseArithmetic
 import Bgs.UnshadowedOddWindingFinite
+
+import Bgs.NativeTwoMomentCubicFinite
+import Bgs.SymbolicPrimeFiniteBudgetArithmetic
+import Bgs.NativeSingletonMetricArithmetic
+import Bgs.ElementaryAbelianDeckCircuitFinite
