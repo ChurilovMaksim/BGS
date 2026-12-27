@@ -56677,6 +56677,261 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1967",
+      "title": "Actual closed one-axis Weyl gauge translated-kick bridge and radial Gaussian law",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_closed_weyl_gauge_translated_kick_bridge.md",
+      "dependencies": [
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1940",
+        "BGS-TRACE-1941",
+        "BGS-TRACE-1949"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_seventeenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/carry/gauge-replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/carry/gauge-lean-replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/carry/independent_closed_weyl_gauge_bridge_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_closed_weyl_gauge_bridge.py"
+      ],
+      "boundary": "Exact actual translated literal kick gauge path, scalar phase and endpoint telescope, two-step Haar controllability over every odd modulus, affine surjective fixed sparse anchor constraints; all radial Gaussian moments of original translated-kick trace, exact anti-concentration near deterministic zero path. No deterministic unshifted pin transfer.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/ClosedWeylGaugeBridgeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1968",
+      "title": "Actual mixed native-bare affine strict gap and full complex Gaussian closed gauge bridge",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_mixed_actual_bare_affine_gap_and_closed_gauge_complex_gaussian.md",
+      "dependencies": [
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1933",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1940",
+        "BGS-TRACE-1941",
+        "BGS-TRACE-1964",
+        "BGS-TRACE-1967"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_seventeenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/carry/mixed-gauge-replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/carry/mixed-gauge-lean-replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/root/independent_mixed_actual_bare_and_phase_robust_review.md",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/handoff/phase-robust-gauge-replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/handoff/phase-robust-gauge-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_mixed_actual_bare_gauge_gaussian.py",
+        "computations/verification/verify_native_closed_gauge_bridge_full_complex_gaussian_phase_robust.py"
+      ],
+      "boundary": "Two independent mechanisms for actual closed translated literal kicks: actual nonlinear commutator on mixed actual/bare observed legs removes commuting bare translations and proves strict full unbalanced affine triple gap, yielding arbitrary affine fibre mixed trace cancellation. Independent block conditioning on exact gauge anchors plus balanced coefficient squared Haar norm and nontrivial central-weight irrep dimension≥N gives unbalanced moment suppression even arbitrary segment-local scalar phase, full genuine bridge circular complex Gaussian. Still not fixed unmarked U^m.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/MixedActualBareGaugeGaussianFinite.lean",
+        "formalization/Bgs/ClosedGaugeBridgeFullComplexGaussianFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_closed_gauge_bridge_full_complex_gaussian_phase_robust_segments.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1969",
+      "title": "Actual uniform complete-displacement affinity entropy floor and exceptional phase support",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_uniform_complete_displacement_affinity_entropy_and_phase_exceptional_support.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1894",
+        "BGS-TRACE-1921",
+        "BGS-TRACE-1950",
+        "BGS-TRACE-1956",
+        "BGS-TRACE-1962"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_seventeenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/handoff/uniform-affinity-replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/handoff/uniform-affinity-lean-replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/general/independent_overlap_abel_superplanck_and_displacement_localization_audits.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_uniform_complete_displacement_affinity_entropy.py"
+      ],
+      "boundary": "Exact complete displacement distinct primitive-root common-base fiber uniform arithmetic count, invariant quadratic annihilator shortest lattice vector, true Haar Hölder average and Jensen lower affinity floor exp[(H−rχ_H/2)m]; sharp square-counting conditional angular grid excess and exception cardinality, arbitrary data-selected libraries down to entropy threshold rχ_H−2H and weighted signed feedback. No conversion to raw full scalar pin.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/UniformCompleteDisplacementAffinityEntropyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1970",
+      "title": "Exact native eigenvector intensity Gram positive Abel bridge and robust rare-cluster obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_eigenvector_intensity_overlap_positive_abel_bridge.md",
+      "dependencies": [
+        "BGS-TRACE-1447",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1451",
+        "BGS-TRACE-1946",
+        "BGS-TRACE-1952",
+        "BGS-TRACE-1953",
+        "BGS-TRACE-1959",
+        "BGS-TRACE-1963"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_seventeenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/holonomy/overlap_abel_lean_replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/holonomy/overlap_abel_replay.json",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/holonomy/super_planck_overlap_lean_replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/holonomy/super_planck_overlap_replay.json",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/coherent/independent_gram_abel_and_super_planck_overlap_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_eigenvector_overlap_abel.py",
+        "computations/verification/verify_native_super_planck_weighted_overlap_obstruction.py"
+      ],
+      "boundary": "Exact normalized adjoint eigenoperator generator-diagonal mass C_ab, positive Fourier actual long-time diagonal return (not stochastic powers), normalized central Abel equivalence to weighted microscopic mass O(1), implying actual positive microscopic pair tightness by diagonal Cauchy. Non-native nearby simple super-Planck rounded comparators preserve stable gap and qualitative high-rank micro diffusion yet weighted micro mass and canonical trace diverge, rare clusters give empty common-origin weak law despite intensity one. Genuine fixed phase-family condition and actual bound open.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeEigenvectorOverlapAbelFinite.lean",
+        "formalization/Bgs/NativeSuperPlanckWeightedOverlapObstructionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_super_planck_rounding_weighted_overlap_obstruction.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-1971",
+      "title": "Actual arbitrary weighted soft marker nuclear bound and low-defect canonical deletion",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_arbitrary_weighted_soft_marker_nuclear_deletion.md",
+      "dependencies": [
+        "BGS-TRACE-1948",
+        "BGS-TRACE-1955",
+        "BGS-TRACE-1960",
+        "BGS-TRACE-1964",
+        "BGS-TRACE-1965",
+        "BGS-TRACE-1966"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_seventeenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/coherent/arbitrary_weighted_soft_marker_nuclear_deletion_replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/coherent/arbitrary_weighted_soft_marker_nuclear_deletion_lean_replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/carry/independent_weighted_soft_marker_nuclear_deletion_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_arbitrary_weighted_soft_marker_nuclear_deletion.py"
+      ],
+      "boundary": "Actual arbitrary commuting coordinate refinements and arbitrary modular weighted affine success masks with signed row witness containment, soft Schatten nuclear bound at near-unit complex radius preserving no invariant subspace assumption. Low-defect coefficient l1 deletion radius Θ(G) with canonical o(1) bound, exact modular row derivation including nonunit multipliers. Full exp loss when singleton or sufficiently nonzero witness; no unrestricted dense no-mark residual.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/ArbitraryWeightedSoftMarkerNuclearDeletionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1972",
+      "title": "Actual proper-period W6 displacement subgroup exact cyclic difference fold",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_proper_period_displacement_exact_cyclic_difference_fold.md",
+      "dependencies": [
+        "BGS-TRACE-1242",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1763",
+        "BGS-TRACE-1901",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-1964",
+        "BGS-TRACE-1966"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_seventeenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/general/proper_period_difference_fold_replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/general/proper_period_difference_fold_lean_replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/holonomy/audit_native_proper_period_displacement_exact_cyclic_difference_fold.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_proper_period_displacement_exact_cyclic_difference_fold.py"
+      ],
+      "boundary": "True subgroup W6 energy for m=kh and fixed k≥2, exact compatible annihilator twist selection and unique integer-cut cyclic difference path fold, actual broad O(τN) adapted Green aperture, cyclic swap seam and zero total differences, quantified cut error. Narrow monitored signed subfamilies negligible; broad difference union retains unresolved actual nonstationary sector, not same-sign or independent clock averaging.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeProperPeriodDisplacementCyclicFoldFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-1973",
+      "title": "Actual 41-adic bare super-Planck canonical stability at polynomially enlarged vanishing coupling",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_bare_super_planck_canonical_stability.md",
+      "dependencies": [
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1952",
+        "BGS-TRACE-1953",
+        "BGS-TRACE-1961"
+      ],
+      "dependency_scope": "Exact mathematical statements at named hypotheses and independently reviewed scopes; finite and Lean checks cover constituents only; no full native BGS.",
+      "evidence": [
+        "evidence/research/hilbert_seventeenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/spectral/native_bare_super_planck_canonical_replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/spectral/native_bare_super_planck_canonical_lean_replay.txt",
+        "evidence/research/hilbert_seventeenth_wave_20261228/originals/seventeenth-packet/holonomy/audit_native_bare_super_planck_canonical_stability.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_bare_super_planck_canonical_stability.py"
+      ],
+      "boundary": "Genuine native vanishing-coupling arithmetic corridor on odd 41-adic tower: exact split Fourier Weyl orbit overlap and coboundary norm/HS commutator bounds, simultaneous max/RMS eigenangle match, bare cubic multiplicity, good-bad kernel derivative estimate yields V_N(U(t_N))=V_N(M_N)+o(1) for N²|t_N|=o((N²/logN)^(1/7)), bare limit exceeds 8/3. Uniform in this physical vanishing range only, not fixed literal coupling.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeBareSuperPlanckCanonicalFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -1,5 +1,8 @@
 # Open mathematical obligations
 
+28 December seventeenth wave: actual closed translated literal kick bridge and mixed actual-bare gap, complete displacement affinity floor, weighted Gram Abel and rare-cluster comparator, arbitrary weighted soft deletion, exact proper-period cyclic fold, arithmetic bare stability at enlarged vanishing coupling. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December sixteenth wave: complete displacement joint phase and adaptive signed response, static bare comb witness, native weighted Dyson, mixed-sign collective logarithmic gap, asynchronous signed incidence atom monitor gap. Native full signed target remains open; see exact scope in claims registry.
 
 

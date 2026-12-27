@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1881 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1966.**
-Доказано в заявленном объёме: 1810; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1888 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1973.**
+Доказано в заявленном объёме: 1817; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-1973](mathematics/fixed-map/native_bare_super_planck_canonical_stability.md) | Actual 41-adic bare super-Planck canonical stability at polynomially enlarged vanishing coupling | proved |
+| [BGS-TRACE-1972](mathematics/fixed-map/native_proper_period_displacement_exact_cyclic_difference_fold.md) | Actual proper-period W6 displacement subgroup exact cyclic difference fold | proved |
+| [BGS-TRACE-1971](mathematics/fixed-map/native_arbitrary_weighted_soft_marker_nuclear_deletion.md) | Actual arbitrary weighted soft marker nuclear bound and low-defect canonical deletion | proved |
+| [BGS-TRACE-1970](mathematics/fixed-map/native_eigenvector_intensity_overlap_positive_abel_bridge.md) | Exact native eigenvector intensity Gram positive Abel bridge and robust rare-cluster obstruction | proved |
+| [BGS-TRACE-1969](mathematics/fixed-map/native_uniform_complete_displacement_affinity_entropy_and_phase_exceptional_support.md) | Actual uniform complete-displacement affinity entropy floor and exceptional phase support | proved |
+| [BGS-TRACE-1968](mathematics/fixed-map/native_mixed_actual_bare_affine_gap_and_closed_gauge_complex_gaussian.md) | Actual mixed native-bare affine strict gap and full complex Gaussian closed gauge bridge | proved |
+| [BGS-TRACE-1967](mathematics/fixed-map/native_closed_weyl_gauge_translated_kick_bridge.md) | Actual closed one-axis Weyl gauge translated-kick bridge and radial Gaussian law | proved |
 | [BGS-TRACE-1966](mathematics/fixed-map/native_signed_incidence_atom_overlap_and_staggered_monitor_gap.md) | Native signed incidence atom overlap and staggered collective monitor gap | proved |
 | [BGS-TRACE-1965](mathematics/fixed-map/native_asynchronous_subset_monitor_window_gap.md) | Native asynchronous overlapping subset monitor windows and fuzzy signed calendar gap | proved |
 | [BGS-TRACE-1964](mathematics/fixed-map/native_uniform_mixed_sign_affine_collective_calendar_gap.md) | Uniform native mixed-sign collective affine logarithmic gap | proved |
@@ -137,13 +144,6 @@ $$
 | [BGS-TRACE-1960](mathematics/fixed-map/native_overlapping_subset_collective_monitor_atom_gap.md) | Uniform simultaneous overlapping-subset collective affine monitor gap via exact membership atom invariant angle | proved |
 | [BGS-TRACE-1959](mathematics/fixed-map/native_diffuse_phase_dephasing_rate_limit.md) | Quantitative limits of native diffuse phase dephasing from microscopic diffusion and covariance budgets | proved |
 | [BGS-TRACE-1958](mathematics/fixed-map/native_w6_arithmetic_radical_and_retained_signed_cross_nonvanishing.md) | Actual W6 radical coherent autocorrelation and retained distinct-geometric signed cross nonvanishing | proved |
-| [BGS-TRACE-1957](mathematics/fixed-map/native_coarse_affine_ehrenfest_window_obstruction.md) | Native coarse affine Ehrenfest-window near-survival on full permutation complement | proved |
-| [BGS-TRACE-1956](mathematics/fixed-map/native_equal_clock_approximate_piecewise_affine_partner_deletion.md) | Actual equal-clock approximate piecewise affine partner absolute deletion and half-density template coverage | proved |
-| [BGS-TRACE-1955](mathematics/fixed-map/native_sign_distinct_collective_total_hamming_ball_deletion.md) | Exact native sign-distinct collective fuzzy Hamming-ball deletion with explicit invariant coefficient | proved |
-| [BGS-TRACE-1954](mathematics/fixed-map/native_weak_rank_port_anneal_exact_retention.md) | Exact weak rank-port phase annealing retention of the native deterministic intensity | proved |
-| [BGS-TRACE-1953](mathematics/fixed-map/native_generator_phase_diffuse_super_planck_local_rigidity.md) | Actual diffuse super-Planck generator-diagonal local spectral rigidity | proved |
-| [BGS-TRACE-1952](mathematics/fixed-map/native_static_exterior_rounding_barrier_and_phase_family_rigidity.md) | Nearby simple unitary static-exterior Planck barrier and exact generator-phase family rigidity | proved |
-| [BGS-TRACE-1951](mathematics/fixed-map/native_affine_symmetric_half_orbit_absolute_trace_deletion.md) | Actual unweighted W6 absolute deletion of affine symmetric half-orbit roots | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
