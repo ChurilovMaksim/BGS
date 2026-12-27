@@ -862,3 +862,13 @@ import Bgs.NativeCollectiveTotalHopDelocalizationFinite
 import Bgs.NativeTwoProbeVarianceFinite
 import Bgs.PhaseRobustDifferenceFinite
 import Bgs.PowerWeightedPhaseDecoderFinite
+
+import Bgs.GrowingCarrierPhaseFinite
+import Bgs.HalfDensityReciprocalFinite
+import Bgs.MultishoreMonitorCoarseFinite
+import Bgs.NativeCollectiveTotalHopHighHighRankFinite
+import Bgs.NativeStaticExteriorSameLabelFinite
+import Bgs.NativeStaticMicroscopicPermutationFinite
+import Bgs.NativeStaticPartitionCalendarFinite
+import Bgs.NativeStaticVaryingMicroscopicPermutationFinite
+import Bgs.VaryingWeightSparseCalendarFinite

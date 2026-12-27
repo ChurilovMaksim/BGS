@@ -76,6 +76,7 @@ HILBERT_STANDALONE_CHECKS = frozenset({
     'replay_clean_high_power',
     'replay_counting_staircase',
     'replay_primitive_log_clark',
+    'verify_growing_carrier_phase_law',
     'verify_growing_calendar_winding',
     'check_actual_macroblock_pair_wire',
     'check_rankfree_sparse_polynomial_native_network',

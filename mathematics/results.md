@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+28 December tenth wave: actual static complex-square signed gap, separated multishore and sparse varying monitors, no-singleton static partition switches, growing balanced physical clock carrier, half-density reciprocal barrier, and collective rank/delocalization. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December ninth wave: phase-robust arbitrary difference calendars, growing-clock winding decoder, independent two-probe variance of the actual native canonical band, power-weighted phase laws and balanced centralizer coarse cosets. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1170,7 +1173,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1832 registered claims: 1761 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1839 registered claims: 1768 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1337,7 +1340,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1722 claims)
+### TRACE family (1729 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3063,5 +3066,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1915` | **PROVED** | Actual power-weighted root phase equidistribution and complex winding phase decoding |
 | `BGS-TRACE-1916` | **PROVED** | Rank-free native cancellation for unrestricted balanced integral centralizer coefficients |
 | `BGS-TRACE-1917` | **PROVED** | Uniform collective total-hop classical gap and native quantum near-survivor delocalization in both swap charts |
+| `BGS-TRACE-1918` | **PROVED** | Uniform native same-energy-label pair gap and static exterior signed repeat deletion |
+| `BGS-TRACE-1919` | **PROVED** | Separated multishore native monitor gap, varying sparse exact calendars and coarse-width obstruction |
+| `BGS-TRACE-1920` | **PROVED** | Native majority-good growing physical signed clock carrier and quotient phase law |
+| `BGS-TRACE-1921` | **PROVED** | Actual half-density winding absolute mass and reciprocal-energy Wiener barrier |
+| `BGS-TRACE-1922` | **PROVED** | Actual collective total-hop near-peripheral rank and right singular delocalization |
+| `BGS-TRACE-1923` | **PROVED** | Actual static no-singleton equality partition calendar contraction and union deletion |
+| `BGS-TRACE-1924` | **PROVED** | Uniform static microscopic energy-permutation graph gap and varying relabeled histories |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

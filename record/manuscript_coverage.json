@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "2f6f4c1268ddd3b5e1e49975bd0db9ff8e8632d15098e78cb6351a5c26f8d1ca",
+  "registry_sha256": "23a875b4fe74f7e3b7430b987b2993f7e4cb861a5c1bdf1ddb2907f474e6810b",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1832,
-    "claim_sources": 1591,
-    "claims_with_prose_locator": 1688,
+    "claims": 1839,
+    "claim_sources": 1598,
+    "claims_with_prose_locator": 1695,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1827,
+    "claims_with_either_locator": 1834,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2190,
-    "topic_paths_without_direct_registered_claim": 610
+    "maintained_topic_paths": 2199,
+    "topic_paths_without_direct_registered_claim": 612
   },
   "claims": [
     {
@@ -2084,6 +2084,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 105097
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105817
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105867
         }
       ],
       "primary_source_locators": [],
@@ -78197,6 +78205,309 @@
       ],
       "registered_boundary": "Actual collective total-hop commutant monitor (contains neutral and swap). Weighted tangent span and dyadic annular classical uniform L² gap despite coincidence; for any alpha<2/3 near-survivor ordinary and swap-twisted low-Weyl mass ≤C(log N sqrt(loss)+N^{-gamma}). No quantum gap on high-high complement, no broad physical aperture or positive unmarked trace estimate.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1918",
+      "state": "proved",
+      "title": "Uniform native same-energy-label pair gap and static exterior signed repeat deletion",
+      "source": "mathematics/fixed-map/native_static_exterior_same_label_pair_gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105615
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1095",
+        "BGS-TRACE-1363",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1452",
+        "BGS-TRACE-1893",
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1911"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_tenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/handoff/static-same-label-replay.txt",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/handoff/static-same-label-lean-replay.txt",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/holonomy/audit_native_static_exterior_same_label_pair_gap.md",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/spectral/independent_static_same_label_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_static_exterior_same_label_pair_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticExteriorSameLabelFinite.lean"
+      ],
+      "registered_boundary": "Actual static exterior complex entrywise square of S0 has uniform strict two-step norm gap, via native generator-basis stochastic gap, semiclassical area marginals, delay regular singleton and opposite Hamiltonian flow. Heisenberg marked full generator-label repeated macroblocks signed exp-small despite absolute repeated-half mass tending to one. No unmarked static trace or pinned BGS conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1919",
+      "state": "proved",
+      "title": "Separated multishore native monitor gap, varying sparse exact calendars and coarse-width obstruction",
+      "source": "mathematics/fixed-map/separated_weight_multishore_monitor_and_coarse_obstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105659
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105710
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1907",
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1911",
+        "BGS-TRACE-1912"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_tenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/general/independent_multishore_coarse_audit.md",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/general/independent_varying_weight_calendar_audit.md",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/carry/multishore-replay.txt",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/carry/multishore-lean-replay.txt",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/carry/varying-replay.txt",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/carry/varying-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/check_multishore_monitor_coarse_obstruction.py",
+        "computations/verification/check_varying_weight_sparse_calendar.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MultishoreMonitorCoarseFinite.lean",
+        "formalization/Bgs/VaryingWeightSparseCalendarFinite.lean"
+      ],
+      "registered_boundary": "Uniform N^{-2/3} exact multi-shore observation gap for 3≤r≤6 with separated initial integer weights and later independently varying nonzero weights in explicit finite bounds. Arbitrary narrower projections, exact all-distinct full block-record selection and disjoint good triples amid free/coarse times. Native logarithmically growing coarse band counterexample to any fixed two-step polynomial gap; no long-window or unrestricted unmarked claim.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1920",
+      "state": "proved",
+      "title": "Native majority-good growing physical signed clock carrier and quotient phase law",
+      "source": "mathematics/fixed-map/native_growing_carrier_quotient_phase_law.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105732
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1901",
+        "BGS-TRACE-1910",
+        "BGS-TRACE-1913",
+        "BGS-TRACE-1915"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_tenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/general/independent_growing_carrier_phase_audit.md",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/coherent/growing_carrier_phase_replay.txt",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/coherent/growing_carrier_phase_lean_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_growing_carrier_phase_law.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GrowingCarrierPhaseFinite.lean"
+      ],
+      "registered_boundary": "Actual balanced growing signed carrier s≤N^{1−epsilon}, majority of good slots by conditional pair probability and all-other gcd budgets. Condition all bad images and quotient; uniform good-slot mixed moments, native complex winding, charge product and geometric phase masks. Original affine offset library exp(cNs) deletion on majority-good tuples. Exceptional tuples, equal-time pair, actual fixed pin and full signed trace unresolved.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1921",
+      "state": "proved",
+      "title": "Actual half-density winding absolute mass and reciprocal-energy Wiener barrier",
+      "source": "mathematics/fixed-map/native_half_density_winding_reciprocal_barrier.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105811
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-006",
+        "BGS-TRACE-625",
+        "BGS-TRACE-1132",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1910",
+        "BGS-TRACE-1913",
+        "BGS-TRACE-1915"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_tenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/holonomy/audit_native_half_density_winding_reciprocal_barrier.md",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/general/half_density_decoder_replay.txt",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/general/half_density_reciprocal_lean_replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_half_density_decoder.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HalfDensityReciprocalFinite.lean"
+      ],
+      "registered_boundary": "Native nonzero-temperature Gibbs translation stabilizer trivial; supported Hellinger and q=1 decoder preserves near-total raw half-density absolute mass in counting L1, with exact pressure P>chi/2. Actual reciprocal square-root energy weights require exponential Wiener cost; obstruction even positive-fraction absolute mass. No inference to unweighted coherent fixed pin.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1922",
+      "state": "proved",
+      "title": "Actual collective total-hop near-peripheral rank and right singular delocalization",
+      "source": "mathematics/fixed-map/native_collective_total_hop_high_high_trace_rank.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105875
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-483",
+        "BGS-TRACE-1909",
+        "BGS-TRACE-1917"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_tenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/carry/independent_collective_high_high_rank_audit.md",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/coherent/high_high_trace_rank_independent_audit.md",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/holonomy/high_high_rank_replay_stdout.json",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/holonomy/high_high_rank_lean_stdout.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_collective_total_hop_high_high_trace_rank.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCollectiveTotalHopHighHighRankFinite.lean"
+      ],
+      "registered_boundary": "Exact total-hop P+ rank N³ and Frobenius squared O(N²) give quadratic rank near-unit singular/eigenvalue sector, and invariant Schur subspace mean two-step loss controls ordinary and swap-twisted low-Weyl mass. Right near-lossless singular vectors controlled; no full high-high gap or trace estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1923",
+      "state": "proved",
+      "title": "Actual static no-singleton equality partition calendar contraction and union deletion",
+      "source": "mathematics/fixed-map/native_static_nonsingleton_partition_calendar_gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105906
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1095",
+        "BGS-TRACE-1363",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1452",
+        "BGS-TRACE-1893",
+        "BGS-TRACE-1911",
+        "BGS-TRACE-1918"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_tenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/spectral/static_calendar_replay.txt",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/handoff/independent_static_nonsingleton_calendar_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_static_nonsingleton_calendar.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticPartitionCalendarFinite.lean"
+      ],
+      "registered_boundary": "Actual signed static S0 replicas unconditionally suppress switches between distinct exact no-singleton equality partitions by O(sqrt(p_N)), higher multiplicity and same-sign runs contract; all opposite-sign pairs are protected. Union with high-switch or extensive nonbalanced dates negligible at Heisenberg clocks, including actual one-copy chronological blocks with arbitrary free seams/open calendar. No singleton-containing or full unmarked result.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1924",
+      "state": "proved",
+      "title": "Uniform static microscopic energy-permutation graph gap and varying relabeled histories",
+      "source": "mathematics/fixed-map/native_static_microscopic_energy_permutation_pair_gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105982
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 106026
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1095",
+        "BGS-TRACE-1363",
+        "BGS-TRACE-1366",
+        "BGS-TRACE-1450",
+        "BGS-TRACE-1452",
+        "BGS-TRACE-1911",
+        "BGS-TRACE-1918"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_tenth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/carry/independent_static_microscopic_permutation_audit.md",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/handoff/static-permutation-replay.txt",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/handoff/static-permutation-lean-replay.txt",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/handoff/static-varying-permutation-replay.txt",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/handoff/static-varying-permutation-lean-replay.txt",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/root/independent_varying_static_graph_review.md",
+        "evidence/research/hilbert_tenth_wave_20261228/originals/tenth-wave/spectral/independent_microscopic_permutation_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_static_microscopic_energy_permutation_pair_gap.py",
+        "computations/verification/verify_native_static_varying_microscopic_permutation_gap.py",
+        "computations/verification/check_microscopic_permutation_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStaticMicroscopicPermutationFinite.lean",
+        "formalization/Bgs/NativeStaticVaryingMicroscopicPermutationFinite.lean"
+      ],
+      "registered_boundary": "Uniform families of generator permutations with tight empirical N-scale energy displacement (including bounded cyclic rank shifts in sorted energy labels). Independently varying successive same-orientation actual graph pair two-step norm gap under the uniform tightness condition via area marginals and approximate opposite invariance; static exterior transfer and marked microscopic relabeling with free seams. No arbitrary permutation or full unmarked trace conclusion.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -83278,6 +83589,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_collective_total_hop_high_high_trace_rank.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1922"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md",
       "topics": [
         "fixed-map"
@@ -84819,6 +85139,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_growing_carrier_quotient_phase_law.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1920"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_growing_charge_block_hard_aperture.md",
       "topics": [
         "fixed-map"
@@ -84904,6 +85233,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1494"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_half_density_winding_reciprocal_barrier.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1921"
       ]
     },
     {
@@ -86950,12 +87288,39 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_static_exterior_same_label_pair_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1918"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_static_exterior_unistochastic_mixing.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1452"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_static_microscopic_energy_permutation_pair_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1924"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_static_nonsingleton_partition_calendar_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1923"
       ]
     },
     {
@@ -86966,6 +87331,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1506"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_static_varying_microscopic_permutation_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_strict_Shannon_collision_gap_and_typical_aperture_rank.md",
@@ -95069,6 +95441,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/separated_weight_multishore_monitor_and_coarse_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1919"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/seven_oldspace_singular_spectrum.md",
       "topics": [
         "fixed-map"
@@ -95481,6 +95862,13 @@
     },
     {
       "source": "mathematics/fixed-map/uniform_trace_square_transcendence.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/varying_weight_sparse_observation_calendar_companion.md",
       "topics": [
         "fixed-map"
       ],
