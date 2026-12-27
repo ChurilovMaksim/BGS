@@ -1,0 +1,58 @@
+{
+  "pilot_code_sha256": "1b3ce9463359f697b548bdbd4c7bf1054cbbd27b302cb7c1592589d54248b740",
+  "stream_builder_code_sha256": "fee6c8809a298106fe53a5504b85b402e83015e7b8ed17fb87532d2ef133a558",
+  "transformed_builder_sha256": "27169955feff906f93ec3af2f6f78fdd0490cee212aa82420a494899f3acec86",
+  "loader_sha256": "20f6450cc28d28b5bb2e20ad4ba2db3bb5d870553247a71ac94082b62cd391d3",
+  "execution_log_sha256": {
+    "build.log": "7c8e6bfd22024f3deb5610412c0665e6e400756e5ccfc6e4b45aac1b5b23672f",
+    "certificate.log": "d1ebdb31766a876c6985d8ac2b97cb91269e6e8646ab5eb633de3258362cc171"
+  },
+  "proof_code_sha256": {
+    "rest_anchors.py": "f3effcff641c7a54fceaefd5630419923f1e00eba36ce9472b05712e25abdd33",
+    "rest_dyadic.py": "3307e2b9aa1a7774f026edd475966544278b29ecfefbf2a0f3a404d95acfc2e8",
+    "dom_anchored.py": "dd4801f07fe1df53de4dbaee63471c551afde9b432ff1989538f8050272b4ff3"
+  },
+  "builder_source_sha256": {
+    "cert49_build.py": "2b5d693fe60da8f56e5e5e78dcf9a08bbbd84dd649212055831971b7bb363610",
+    "ghat_arb.py": "09b4e8ac1bbd58f23b95adde761302bd75c5211822dd003321acb1d99a1649c5",
+    "lawlib.py": "73b49942dd94d625f54e5d0a0739c05da375579c5a397bf6638af6857be0bc9e"
+  },
+  "actual_inputs_sha256": {
+    ".json": "cebbf40f66dea8d1d9b9a2c508d5faf01436f3fe5246ff9f3c2fcee129414e1b",
+    "_b2_mid.npy": "3cfbcc3a271e76a517e12ba7071a48816a858ef0111e4d072622d8718a219d18",
+    "_b2_rad.npy": "61f80451c096d6f8a22b10f9c682f001463425084bbd874e1909eb95dcbaa86f"
+  },
+  "pre_certificate_input_hashes_sha256": "8536c5989f12235ea18db9aa529e17675a1c944b11b541f02bef9cd90f278433",
+  "builder_argv": [
+    "/workspace/scratch/c12a6acdc42e/v208-stream-pilot/source/load_builder.py",
+    "V",
+    "-1",
+    "2",
+    "0.85",
+    "30",
+    "3.5",
+    "150",
+    "40",
+    "2",
+    "/workspace/scratch/c12a6acdc42e/v208-stream-pilot/raw/prodV2",
+    "128",
+    "24"
+  ],
+  "certificate_argv": [
+    "/tmp/legacy-spectrum-fast/portable208/rest_anchors.py",
+    "/workspace/scratch/c12a6acdc42e/v208-stream-pilot/raw/prodV2",
+    "2",
+    "1.45",
+    "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,24",
+    "/workspace/scratch/c12a6acdc42e/v208-stream-pilot/V2_fresh.json"
+  ],
+  "result_sha256": "50112734f715ed280bc280c9afedd05b138e36ae06149e00f5febecdcea1377f",
+  "resource_guard": {
+    "threads": 2,
+    "stream_builder": true,
+    "min_available_mib": 4096.0,
+    "max_child_rss_mib": 1400.0,
+    "max_builder_rss_mib": 1900.0,
+    "timeout": 1200.0
+  }
+}

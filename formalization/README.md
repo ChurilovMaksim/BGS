@@ -812,3 +812,11 @@ projection estimates, historical input identity, and full true functional
 are outside this module. Local Lean was unavailable when the module was
 prepared; only a successful exact-source CI build establishes its
 compilation status.
+
+### TRACE-223/225 generic Neumann and dyadic norm certificates
+`Bgs.Trace223NeumannDyadic` states generic normed-ring addition-chain,
+noncommutative product error, geometric block inverse and perturbative
+resolvent estimates under explicit norm and supplied inverse premises.
+It does not formalize the matrix entry Arb arithmetic, BLAS implementation,
+inverse existence, spectral contour homotopy, or Line J sign table.
+Local Lean was unavailable; exact-head compilation is pending.
