@@ -1,5 +1,8 @@
 # Lean 4 formalization
 
+`GrowingDegreeGapArithmetic`, `HeisenbergStrongGrowingGenusFinite` and `AdjacentGenusPositiveOperator` verify finite Casimir/exponent and general positive-operator coefficient bounds; not full analytic transfer proof.
+
+
 `HalfCharacterDeckFinite`, `OrderedGapWallFinite` and `NativeFullSymmetricWallFinite` verify finite native residue, character, signed support and isolated-wall arithmetic. Full monodromy, resultant specialization and analytic gluing remain mathematical proofs.
 
 

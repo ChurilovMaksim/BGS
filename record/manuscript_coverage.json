@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "d2c8896458b3d59eed8a8ae6ca1b673ab254eb85ad2f8005c8a158402ab99bba",
+  "registry_sha256": "3c8eba160dc2235e200a41f7462de6de6df1d271125e3b1bce8f30d12bf6cb88",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1677,
-    "claim_sources": 1436,
-    "claims_with_prose_locator": 1531,
+    "claims": 1681,
+    "claim_sources": 1440,
+    "claims_with_prose_locator": 1535,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1674,
+    "claims_with_either_locator": 1678,
     "claims_without_either_locator": 3,
-    "maintained_topic_paths": 1941,
-    "topic_paths_without_direct_registered_claim": 516
+    "maintained_topic_paths": 1946,
+    "topic_paths_without_direct_registered_claim": 517
   },
   "claims": [
     {
@@ -21915,6 +21915,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 89944
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 90701
         },
         {
           "tex": "unified_sections/editorial_fixed_map_early.tex",
@@ -63012,6 +63016,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 89518
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 90576
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 90701
         }
       ],
       "primary_source_locators": [],
@@ -63243,6 +63255,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 89944
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 90663
         }
       ],
       "primary_source_locators": [],
@@ -63700,6 +63716,18 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 89265
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 90684
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 90701
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 90774
         }
       ],
       "primary_source_locators": [],
@@ -64108,6 +64136,155 @@
       ],
       "registered_boundary": "At N=41^n in native certificate range and every nonzero algebraic strength, ratio of any alternate integer charge-product to any nonconstant original integer charge-product is transcendental for every one nontrivial combined Galois/half-boundary choice, including differing profiles. Full native projective Haar late orbit closure is independent of alternative own projective closure; no simultaneous many-alternative or quantitative Heisenberg claim.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1750",
+      "state": "proved",
+      "title": "Sharp growing balanced-degree homogenized gap via Bell monogamy and self-contained Casimir",
+      "source": "mathematics/fixed-map/growing-degree-sharp-haar-gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 90441
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1731",
+        "BGS-TRACE-1732",
+        "BGS-TRACE-1733"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_growing_degree_gap.py",
+        "computations/verification/verify_neumann_growing_degree_gap_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/GrowingDegreeGapArithmetic.lean"
+      ],
+      "registered_boundary": "All native balanced degree r with specified range; weighted exact Bell projector overlaps and full Weyl Casimir floor, homogenized complement gap at least lambda_*−Cr²N^-1/6 and exact upper from traceless one-slot lane. Self-contained lexical-weight proof of Casimir floor in companion. Critical r=o(N^1/16) profile and weak Heisenberg Haar if X=N beta²→∞, Xr²=o(N^1/8); not relative entry/strong claim alone.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1751",
+      "state": "proved",
+      "title": "Exponentially accurate complete raw growing-degree Haar and relative growing-genus at native Heisenberg clock",
+      "source": "mathematics/fixed-map/heisenberg-strong-growing-genus.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 90586
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1710",
+        "BGS-TRACE-1711",
+        "BGS-TRACE-1712",
+        "BGS-TRACE-1730",
+        "BGS-TRACE-1731",
+        "BGS-TRACE-1733",
+        "BGS-TRACE-1750"
+      ],
+      "external_dependencies": [
+        "EXT-NISSIM-2026-WEINGARTEN"
+      ],
+      "evidence": [
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_heisenberg_strong_genus.py",
+        "computations/verification/verify_neumann_adaptive_genus_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HeisenbergStrongGrowingGenusFinite.lean"
+      ],
+      "registered_boundary": "Actual every-compatible-deck raw balanced moment at m comparable to N, X=N beta²→∞, Xr⁴=o(N^1/4), operator distance ≤C exp(-c beta²(m−1)), strong unnormalized trace ≤N^{2r} times rate. With (r+G)logN=o(X) relative growing genus Weingarten tail/entry transfer in triangular weak physical kick, including polynomial r,G; not fixed physical tau or pin.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1752",
+      "state": "proved",
+      "title": "Positive adjacent-genus Haar recurrence and individual growing genus relative recovery",
+      "source": "mathematics/fixed-map/adjacent-genus-individual-recovery.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 90711
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1730",
+        "BGS-TRACE-1751"
+      ],
+      "external_dependencies": [
+        "EXT-NISSIM-2026-WEINGARTEN"
+      ],
+      "evidence": [
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_adjacent_genus.py",
+        "computations/verification/verify_neumann_adaptive_genus_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AdjacentGenusPositiveOperator.lean"
+      ],
+      "registered_boundary": "Nissim v2 first-excess positive transfer K gives adjacent p_{g+1}≤C r³ p_g; p_G>0 for r≥2. After subtracting exact lower orders, relative recovery of the individual growing genus-G coefficient with error x/(1−x)+epsilon N^{2r−1+2G}→0 in strong Heisenberg corridor. General positive-operator Lean kernel conditional on exact graph factorization.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-1753",
+      "state": "proved",
+      "title": "Adaptive kinetic block enlarges actual strong Heisenberg Haar and growing-genus window",
+      "source": "mathematics/fixed-map/heisenberg-adaptive-kinetic-block.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 90782
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1712",
+        "BGS-TRACE-1733",
+        "BGS-TRACE-1750",
+        "BGS-TRACE-1751",
+        "BGS-TRACE-1752"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_strong_heisenberg_genus_20261227/README.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_neumann_adaptive_genus_independent.py",
+        "computations/verification/verify_neumann_heisenberg_strong_genus.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HeisenbergStrongGrowingGenusFinite.lean"
+      ],
+      "registered_boundary": "Adaptive arc length L between H=sqrt(N)max(r⁴,r²(1+n)²) and U=N/(Xr⁴) valid if X→∞, Xr⁸=o(sqrt N), Xr⁶(1+n)²=o(sqrt N). Same exponential raw strong Haar and individual growing genus when (r+G)logN=o(X); r,G polynomial N^gamma for gamma<1/18 admissible. Still no pin/fixed physical asymptotic.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -64512,6 +64689,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/adjacent-genus-individual-recovery.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1752"
+      ]
     },
     {
       "source": "mathematics/fixed-map/algebraic_power_characteristic_rigidity.md",
@@ -66276,12 +66462,28 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/growing-degree-casimir-lexical-selfcontained.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/growing-degree-critical-effective-law.md",
       "topics": [
         "fixed-map"
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1733"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/growing-degree-sharp-haar-gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1750"
       ]
     },
     {
@@ -66347,6 +66549,24 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/heisenberg-adaptive-kinetic-block.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1753"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/heisenberg-strong-growing-genus.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-1751"
+      ]
     },
     {
       "source": "mathematics/fixed-map/heisenberg_observation_frame_microscopic_counting_criterion.md",

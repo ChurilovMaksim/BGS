@@ -1,5 +1,8 @@
 # Theorem families and their limits
 
+[TRACE-1750](fixed-map/growing-degree-sharp-haar-gap.md), [TRACE-1751](fixed-map/heisenberg-strong-growing-genus.md), [TRACE-1752](fixed-map/adjacent-genus-individual-recovery.md), [TRACE-1753](fixed-map/heisenberg-adaptive-kinetic-block.md) recover genuine relative growing genus at Heisenberg clocks in the triangular weak-kick corridor, not at fixed physical τ.
+
+
 [TRACE-1740](fixed-map/half-character-deck-rigidity.md), [TRACE-1741](fixed-map/single-root-projective-rigidity.md), [TRACE-1742](fixed-map/ordered-gap-projective-rigidity.md), [TRACE-1743](fixed-map/native-full-symmetric-wall.md), [TRACE-1744](fixed-map/native-same-profile-rigidity.md), [TRACE-1745](fixed-map/native-complete-relative-phase-independence.md) give exact structural native spectral rigidity and relative phase nonrelation. No fixed physical asymptotic inference.
 
 
@@ -1083,7 +1086,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1677 registered claims: 1596 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1681 registered claims: 1600 proved, 14 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1250,7 +1253,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1567 claims)
+### TRACE family (1571 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -2821,5 +2824,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1743` | **PROVED** | Full symmetric native secular monodromy from an isolated 41-adic actual wall |
 | `BGS-TRACE-1744` | **PROVED** | Arbitrary same signed charge-profile inverse spectral rigidity |
 | `BGS-TRACE-1745` | **PROVED** | Complete relative projective phase nonrelation to each combined Galois/half-character alternative |
+| `BGS-TRACE-1750` | **PROVED** | Sharp growing balanced-degree homogenized gap via Bell monogamy and self-contained Casimir |
+| `BGS-TRACE-1751` | **PROVED** | Exponentially accurate complete raw growing-degree Haar and relative growing-genus at native Heisenberg clock |
+| `BGS-TRACE-1752` | **PROVED** | Positive adjacent-genus Haar recurrence and individual growing genus relative recovery |
+| `BGS-TRACE-1753` | **PROVED** | Adaptive kinetic block enlarges actual strong Heisenberg Haar and growing-genus window |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

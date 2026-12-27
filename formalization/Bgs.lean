@@ -611,3 +611,7 @@ import Bgs.GrowingCriticalDegreeFinite
 import Bgs.HalfCharacterDeckFinite
 import Bgs.OrderedGapWallFinite
 import Bgs.NativeFullSymmetricWallFinite
+
+import Bgs.GrowingDegreeGapArithmetic
+import Bgs.HeisenbergStrongGrowingGenusFinite
+import Bgs.AdjacentGenusPositiveOperator
