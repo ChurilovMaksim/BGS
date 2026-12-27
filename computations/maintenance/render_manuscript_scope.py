@@ -44,7 +44,7 @@ ESCAPES = {
     "#": r"\#", "%": r"\%", "&": r"\&", "_": r"\_\allowbreak{}",
     "^": r"\textasciicircum{}", "~": r"\textasciitilde{}",
     "–": "--", "—": "---", "−": r"\ensuremath{-}", "≤": r"\ensuremath{\le}",
-    "≥": r"\ensuremath{\ge}", "≫": r"\ensuremath{\gg}",
+    "≥": r"\ensuremath{\ge}", "≫": r"\ensuremath{\gg}", "≪": r"\ensuremath{\ll}", "⊗": r"\ensuremath{\otimes}",
     "→": r"\ensuremath{\to}", "∞": r"\ensuremath{\infty}",
     "∈": r"\ensuremath{\in}", "∤": r"\ensuremath{\nmid}",
     "≈": r"\ensuremath{\approx}", "∼": r"\ensuremath{\sim}",
