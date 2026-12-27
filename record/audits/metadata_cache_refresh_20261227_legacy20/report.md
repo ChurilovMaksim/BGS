@@ -1,0 +1,3 @@
+# External dependency review (27 December 2026)
+
+TRACE357–360 now explicitly depend on Lindemann–Weierstrass for exact algebraic-time specialization; the archived analytic proofs and independent second audits check the uses. TRACE366,375,376 gain their actual direct internal prerequisites. For TRACE406, bounded-to-one Markov coding must be attributed to Bowen. Identified DOI 10.2307/2373370 and published metadata; exact original theorem text/locator was not independently accessible, so application is marked partial. Bowen 1978, *On Axiom A Diffeomorphisms*, Thm 28 and Prop 30 are identified by later research; no original page proof is claimed. All earlier metadata observations are kept; graph coverage recomputed.

@@ -1,0 +1,791 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "69 historical scoped audits; TRACE334 absent ERR-065; contested archive claims remain pending second review.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-326",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch19_20261227/trace326332.md",
+      "finite_replay": "computations/verification/replay_legacy_trace326332_boxsum.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact outward disk redecision including all-G tail summation; original chain arrays unavailable, partial full replay."
+    },
+    {
+      "id": "BGS-TRACE-327",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch19_20261227/trace326332.md",
+      "finite_replay": "computations/verification/replay_legacy_trace326332_boxsum.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Analytic telescoping/Gronwall and tail proof reviewed; required original spectral/anchor arrays unavailable."
+    },
+    {
+      "id": "BGS-TRACE-328",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace326332.md",
+      "finite_replay": "computations/verification/replay_legacy_trace326332_q_bounds.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Actual Galerkin pole certified lower modulus, rational scalar bounds Rem and K0 preserved."
+    },
+    {
+      "id": "BGS-TRACE-329",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace326332.md",
+      "finite_replay": "computations/verification/replay_legacy_trace326332_arithmetic.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Finite n<=10^10 lower shadowing bound; no asymptotic impossibility with arbitrary prefactors."
+    },
+    {
+      "id": "BGS-TRACE-330",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace326332.md",
+      "finite_replay": "computations/verification/replay_legacy_trace326332_carries.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact epsilon and lambda finite carry graphs and renewal lemma; no all-n obstruction inferred from finite shadowing."
+    },
+    {
+      "id": "BGS-TRACE-331",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace326332.md",
+      "finite_replay": "computations/verification/replay_legacy_trace326332_shell_exact.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent complete 20434 class enumeration and scalar shell sums; inherited core boxes not freshly reconstructed."
+    },
+    {
+      "id": "BGS-TRACE-332",
+      "registered_state": "conditional",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace326332.md",
+      "finite_replay": "computations/verification/replay_legacy_trace326332_arithmetic.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Conditional KP arithmetic verified with charged lower 6.23397e-4; span/background normalization and per-site assumptions required."
+    },
+    {
+      "id": "BGS-TRACE-333",
+      "registered_state": "conditional",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace333339.md",
+      "finite_replay": "computations/verification/replay_legacy_trace333339_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Rate-only conditional crossover envelopes; not H1 alone or actual signed positivity, model-background charges matter."
+    },
+    {
+      "id": "BGS-TRACE-335",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch19_20261227/trace333339.md",
+      "finite_replay": "computations/verification/replay_legacy_trace333339_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Two-sided projection conversion algebra and archived 1350 coded/1560 jobs scalar bounds; no fresh raw Arb chain."
+    },
+    {
+      "id": "BGS-TRACE-336",
+      "registered_state": "open",
+      "independent_analytic_review": "STATUS_ONLY_OPEN_NOT_PROVED",
+      "audit": "record/audits/legacy_batch19_20261227/trace333339.md",
+      "finite_replay": null,
+      "finite_replay_status": "not_applicable_open",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "H1 remains open in the stated joint gas and alias sense."
+    },
+    {
+      "id": "BGS-TRACE-337",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace333339.md",
+      "finite_replay": "computations/verification/replay_legacy_trace333339_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact all-class span arithmetic and structural proof."
+    },
+    {
+      "id": "BGS-TRACE-338",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace333339.md",
+      "finite_replay": "computations/verification/replay_legacy_trace333339_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact shell digit-gap, 14987 archived spans and coded labels checked."
+    },
+    {
+      "id": "BGS-TRACE-339",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace333339.md",
+      "finite_replay": "computations/verification/replay_legacy_trace333339_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Three span defect witnesses and strict rational log margins verified."
+    },
+    {
+      "id": "BGS-TRACE-340",
+      "registered_state": "conditional",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch19_20261227/trace340346.md",
+      "finite_replay": "computations/verification/replay_legacy_trace340346_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Partial original P2 source missing; exact factorization conditional on M, inherited KP constants."
+    },
+    {
+      "id": "BGS-TRACE-341",
+      "registered_state": "conditional",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace340346.md",
+      "finite_replay": "computations/verification/replay_legacy_trace340346_crossover_rerun.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Conditional scalar crossover rerun identical; model/background normalization and M remain open."
+    },
+    {
+      "id": "BGS-TRACE-342",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace340346.md",
+      "finite_replay": "computations/verification/replay_legacy_trace340346_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact split divisor count and stronger factorial tail estimate."
+    },
+    {
+      "id": "BGS-TRACE-343",
+      "registered_state": "conditional",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace340346.md",
+      "finite_replay": "computations/verification/replay_legacy_trace340346_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Corrected head/tail norm conversion; 8V threshold 28424695 rescued by stronger split bound; 8E safe 4000, old 3934 unsupported."
+    },
+    {
+      "id": "BGS-TRACE-344",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace340346.md",
+      "finite_replay": "computations/verification/replay_legacy_trace340346_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact coprimality and complementary factor arithmetic with stated exceptional prime."
+    },
+    {
+      "id": "BGS-TRACE-345",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace340346.md",
+      "finite_replay": "computations/verification/replay_legacy_trace340346_prime_trial.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact trial division all 18 factors, hp primality and norm/period checks."
+    },
+    {
+      "id": "BGS-TRACE-346",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace340346.md",
+      "finite_replay": "computations/verification/replay_legacy_trace340346_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "One isolated eigenvalue modulus interval; only lower bound on spectral radius, not global upper."
+    },
+    {
+      "id": "BGS-TRACE-347",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace347353.md",
+      "finite_replay": "computations/verification/replay_legacy_trace347353_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Finite vertex obstruction scope; integer cutoff 1402 vs eligible prime 1409; no infinite prime H7 closure."
+    },
+    {
+      "id": "BGS-TRACE-348",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace347353.md",
+      "finite_replay": "computations/verification/replay_legacy_trace347353_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact gcd and divisor arithmetic in stated Pell setting."
+    },
+    {
+      "id": "BGS-TRACE-349",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace347353.md",
+      "finite_replay": "computations/verification/replay_legacy_trace347353_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent prime-order residue and sufficient condition controls."
+    },
+    {
+      "id": "BGS-TRACE-350",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace347353.md",
+      "finite_replay": "computations/verification/replay_legacy_trace347353_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Odd prime p required for least-factor result; composite index counterexample does not refute scoped theorem."
+    },
+    {
+      "id": "BGS-TRACE-351",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace347353.md",
+      "finite_replay": "computations/verification/replay_legacy_trace347353_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact arithmetic finite enumeration, scope as registered."
+    },
+    {
+      "id": "BGS-TRACE-352",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace347353.md",
+      "finite_replay": "computations/verification/replay_legacy_trace347353_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent ideal arithmetic and exact class/weight partition, split coprime odd hypotheses."
+    },
+    {
+      "id": "BGS-TRACE-353",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace347353.md",
+      "finite_replay": "computations/verification/replay_legacy_trace347353_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact minimal-height Dijkstra enumeration and signed polynomial estimates, no prime-power extension."
+    },
+    {
+      "id": "BGS-TRACE-354",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace354360.md",
+      "finite_replay": "computations/verification/replay_legacy_trace354360_eta_check.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact norm/kernel/index and resultant checks; geometric sum not cyclotomic for composite n."
+    },
+    {
+      "id": "BGS-TRACE-355",
+      "registered_state": "conditional",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace354360.md",
+      "finite_replay": "computations/verification/replay_legacy_trace354360_h5b_corrected.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Conditional cross-line sufficiency c>=0.058 survives corrected charged scalar, not actual H5 closure."
+    },
+    {
+      "id": "BGS-TRACE-356",
+      "registered_state": "verification-pending",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch19_20261227/trace354360.md",
+      "finite_replay": "computations/verification/replay_legacy_trace354360_symbol_bounds.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Alignment conditional architecture checked; contacts/WKB and summable branch input remain unclosed."
+    },
+    {
+      "id": "BGS-TRACE-357",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace354360.md",
+      "finite_replay": "computations/verification/replay_legacy_trace354360_symbol_bounds.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Two independent source proof reconstructions; exact Fourier symbol, 114 selector checks and 63720 adjacent residue/edge tests. Neither long-time unmarked nor scalar BGS conclusion.",
+      "supplemental_audits": [
+        "record/audits/legacy_batch19_20261227/trace357358-second.md"
+      ],
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace357358_second.py"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-358",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace354360.md",
+      "finite_replay": "computations/verification/replay_legacy_trace354360_symbol_bounds.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Two independent source proof reconstructions; exact Fourier symbol, 114 selector checks and 63720 adjacent residue/edge tests. Neither long-time unmarked nor scalar BGS conclusion.",
+      "supplemental_audits": [
+        "record/audits/legacy_batch19_20261227/trace357358-second.md"
+      ],
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace357358_second.py"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-359",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace354360.md",
+      "finite_replay": "computations/verification/replay_legacy_trace354360_symbol_bounds.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Two independent source proof reviews, exact 4104 Hensel lifts/108 second-order triples/1176 deep-block checks; exact seven-power statement only.",
+      "supplemental_audits": [
+        "record/audits/legacy_batch19_20261227/trace359360-second.md"
+      ],
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace359360_second.py"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-360",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace354360.md",
+      "finite_replay": "computations/verification/replay_legacy_trace354360_symbol_bounds.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Two independent source proof reviews, exact 4104 Hensel lifts/108 second-order triples/1176 deep-block checks; exact seven-power statement only.",
+      "supplemental_audits": [
+        "record/audits/legacy_batch19_20261227/trace359360-second.md"
+      ],
+      "supplemental_replays": [
+        "computations/verification/replay_legacy_trace359360_second.py"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-361",
+      "registered_state": "verification-pending",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch19_20261227/trace361367.md",
+      "finite_replay": "computations/verification/replay_legacy_trace361367_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Analytic height/genus bound reviewed with Huang/Sert imported theorem; not adopted from finite N49 checks alone."
+    },
+    {
+      "id": "BGS-TRACE-362",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace361367.md",
+      "finite_replay": "computations/verification/replay_legacy_trace361367_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Raw rational grid strict bound >6121/250000, finite only."
+    },
+    {
+      "id": "BGS-TRACE-363",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace361367.md",
+      "finite_replay": "computations/verification/replay_legacy_trace361367_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact regenerated h209 edge and loss margin; dense powering inherited not fresh."
+    },
+    {
+      "id": "BGS-TRACE-364",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace361367.md",
+      "finite_replay": "computations/verification/replay_legacy_trace361367_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent resolution precision argument in stated regime; no literal limiting pair law."
+    },
+    {
+      "id": "BGS-TRACE-365",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace361367.md",
+      "finite_replay": "computations/verification/replay_legacy_trace361367_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent pair implication and exact sparse configurations with specified scope."
+    },
+    {
+      "id": "BGS-TRACE-366",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace361367.md",
+      "finite_replay": "computations/verification/replay_legacy_trace361367_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Sparse factorial transfer conditional on required polar WKB TRACE017 and fixed-order law."
+    },
+    {
+      "id": "BGS-TRACE-367",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace361367.md",
+      "finite_replay": "computations/verification/replay_legacy_trace361367_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact orbit variance and 28 pinned windows, greater loss margin verified."
+    },
+    {
+      "id": "BGS-TRACE-368",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace368374.md",
+      "finite_replay": "computations/verification/replay_legacy_trace368374_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Pinned Abel resolvent comparison and asymptotic proof in stated scopes, no raw scalar consequence."
+    },
+    {
+      "id": "BGS-TRACE-369",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace368374.md",
+      "finite_replay": "computations/verification/replay_legacy_trace368374_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent native primitive edge normalization arithmetic, finite controls."
+    },
+    {
+      "id": "BGS-TRACE-370",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace368374.md",
+      "finite_replay": "computations/verification/replay_legacy_trace368374_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact pressure replay and continuous operator argument, conditions preserved."
+    },
+    {
+      "id": "BGS-TRACE-371",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace368374.md",
+      "finite_replay": "computations/verification/replay_legacy_trace368374_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Native edge area/category dichotomy scoped, exact arithmetic controls."
+    },
+    {
+      "id": "BGS-TRACE-372",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace368374.md",
+      "finite_replay": "computations/verification/replay_legacy_trace368374_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Default verifier path repaired, all three strict signs independently rerun; finite marked energy only."
+    },
+    {
+      "id": "BGS-TRACE-373",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace368374.md",
+      "finite_replay": "computations/verification/replay_legacy_trace368374_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Stable low-mark readout; arbitrary charge atom requires nonzero normalization, original j=1 valid."
+    },
+    {
+      "id": "BGS-TRACE-374",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace368374.md",
+      "finite_replay": "computations/verification/replay_legacy_trace368374_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Sparse marked Heisenberg quantum rate, exact conditions and replays."
+    },
+    {
+      "id": "BGS-TRACE-375",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace375381.md",
+      "finite_replay": "computations/verification/replay_legacy_trace375381_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Conditional long-window covariance/log-free dephasing proof; TRACE372 direct input."
+    },
+    {
+      "id": "BGS-TRACE-376",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace375381.md",
+      "finite_replay": "computations/verification/replay_legacy_trace375381_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact bare Pell clock ranks and literal symbol bound FM001; finite plateau not asymptotic BGS."
+    },
+    {
+      "id": "BGS-TRACE-377",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace375381.md",
+      "finite_replay": "computations/verification/replay_legacy_trace375381_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Matched-Palm finite Gaussian void >.53 and strict numerical certificate."
+    },
+    {
+      "id": "BGS-TRACE-378",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace375381.md",
+      "finite_replay": "computations/verification/replay_legacy_trace375381_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "All 43 dimensions, 105 exact Frobenius witnesses plus raw Weyl/Newton audit; scope dimension list."
+    },
+    {
+      "id": "BGS-TRACE-379",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace375381.md",
+      "finite_replay": "computations/verification/replay_legacy_trace375381_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Original centered contact proof and finite native guards."
+    },
+    {
+      "id": "BGS-TRACE-380",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace375381.md",
+      "finite_replay": "computations/verification/replay_legacy_trace375381_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact mask Gamma interval and 30 finite susceptibility guards, not unmarked universal limit."
+    },
+    {
+      "id": "BGS-TRACE-381",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace375381.md",
+      "finite_replay": "computations/verification/replay_legacy_trace375381_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Sharp finite form-factor recovery, 352032 finite-field checks and primary algebraic sources."
+    },
+    {
+      "id": "BGS-TRACE-382",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace382388.md",
+      "finite_replay": "computations/verification/replay_legacy_trace382388_combinatorics_independent.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact B3 adjacency/star and homometry checks, conditional rank transfer."
+    },
+    {
+      "id": "BGS-TRACE-383",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace382388.md",
+      "finite_replay": "computations/verification/replay_legacy_trace382388_combinatorics_independent.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact frozen Heisenberg polynomial rigidity and scoped transcendence."
+    },
+    {
+      "id": "BGS-TRACE-384",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace382388.md",
+      "finite_replay": "computations/verification/replay_legacy_trace382388_gauss_independent.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact Gauss fibres and inverse/antisymmetry comparisons; native resolved energy only."
+    },
+    {
+      "id": "BGS-TRACE-385",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace382388.md",
+      "finite_replay": "computations/verification/replay_legacy_trace382388_combinatorics_independent.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact consecutive-height combinatorics, finite scope."
+    },
+    {
+      "id": "BGS-TRACE-386",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace382388.md",
+      "finite_replay": "computations/verification/replay_legacy_trace382388_combinatorics_independent.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact unique intensity readout on stated class, not general spectral determination."
+    },
+    {
+      "id": "BGS-TRACE-387",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace382388.md",
+      "finite_replay": "computations/verification/replay_legacy_trace382388_gauss_independent.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact 52 Pell period sign classification, physical finite boundary."
+    },
+    {
+      "id": "BGS-TRACE-388",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace382388.md",
+      "finite_replay": "computations/verification/replay_legacy_trace382388_gauss_independent.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent marked return rigidity including 6105 shifts, 110 denominators and jets."
+    },
+    {
+      "id": "BGS-TRACE-389",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace389395.md",
+      "finite_replay": "computations/verification/replay_legacy_trace389395_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact bounded-trace witness and Bessel rational guards."
+    },
+    {
+      "id": "BGS-TRACE-390",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace389395.md",
+      "finite_replay": "computations/verification/replay_legacy_trace389395_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent coherent Bragg capacity, finite rearrangement controls."
+    },
+    {
+      "id": "BGS-TRACE-391",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace389395.md",
+      "finite_replay": "computations/verification/replay_legacy_trace389395_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Exact coherent Bragg attainment within stated construction."
+    },
+    {
+      "id": "BGS-TRACE-392",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace389395.md",
+      "finite_replay": "computations/verification/replay_legacy_trace389395_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent zero-frequency coherent Bragg criterion and signed finite tent norms."
+    },
+    {
+      "id": "BGS-TRACE-393",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace389395.md",
+      "finite_replay": "computations/verification/replay_legacy_trace389395_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Observable spectrum at logarithmic scale, external thermodynamic inputs scoped."
+    },
+    {
+      "id": "BGS-TRACE-394",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace389395.md",
+      "finite_replay": "computations/verification/replay_legacy_trace389395_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent joint edge law using inherited estimates, not eigenphase law."
+    },
+    {
+      "id": "BGS-TRACE-395",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch19_20261227/trace389395.md",
+      "finite_replay": "computations/verification/replay_legacy_trace389395_replay.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": null,
+      "lean_status": "no_new_lean_constituent",
+      "scope": "Independent exact Fourier assembly/variance and pressure interface on stated assumptions."
+    }
+  ]
+}

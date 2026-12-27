@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "exact_offset_distribution_controls": 484,
+  "finite_numerical_nested_pinch": [
+    {
+      "N": 12,
+      "channels": 3,
+      "scale": 0.001,
+      "max_final_HS": 0.037319533984344955,
+      "max_commutation_roundoff": 1.606834397587452e-16,
+      "common_pinch_max_op_bound_violation": 1.2213958783271775e-15,
+      "independently_tested_tilt_directions": 12
+    },
+    {
+      "N": 24,
+      "channels": 4,
+      "scale": 0.001,
+      "max_final_HS": 0.04263787018170042,
+      "max_commutation_roundoff": 1.6874098687059042e-16,
+      "common_pinch_max_op_bound_violation": 4.21949194704494e-15,
+      "independently_tested_tilt_directions": 12
+    },
+    {
+      "N": 36,
+      "channels": 4,
+      "scale": 0.0001,
+      "max_final_HS": 0.017440513700367175,
+      "max_commutation_roundoff": 2.756916963004653e-16,
+      "common_pinch_max_op_bound_violation": 3.996865374482583e-15,
+      "independently_tested_tilt_directions": 12
+    },
+    {
+      "N": 48,
+      "channels": 5,
+      "scale": 5e-05,
+      "max_final_HS": 0.013409343336467733,
+      "max_commutation_roundoff": 2.786886027488441e-16,
+      "common_pinch_max_op_bound_violation": 4.679102642265191e-15,
+      "independently_tested_tilt_directions": 12
+    }
+  ],
+  "self_sha256": "4cdffcf47525f93ddd7dba887ef41d829beb3c31a452af3326b86bf7939ca1b7",
+  "scope": "Synthetic finite matrices; no nonlinear quantum asymptotic is tested."
+}

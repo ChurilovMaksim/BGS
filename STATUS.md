@@ -18,8 +18,8 @@ Registry schema `bgs-claims-v1`; registry updated
 
 | Registered state | Claims |
 |---|---:|
-| proved | 1513 |
-| verification-pending | 9 |
+| proved | 1517 |
+| verification-pending | 5 |
 | conditional | 24 |
 | open | 42 |
 | refuted | 1 |
@@ -44,8 +44,8 @@ external refereeing. The complete per-claim surface is the generated
 | LOOP | 0 | 0 | 1 | 0 | 0 | 1 |
 | RES | 22 | 0 | 0 | 1 | 0 | 23 |
 | RET | 3 | 0 | 1 | 0 | 0 | 4 |
-| TRACE | 1411 | 9 | 20 | 38 | 1 | 1479 |
-| **Total** | 1513 | 9 | 24 | 42 | 1 | **1589** |
+| TRACE | 1415 | 5 | 20 | 38 | 1 | 1479 |
+| **Total** | 1517 | 5 | 24 | 42 | 1 | **1589** |
 
 ## Open programme obligations
 
@@ -101,7 +101,7 @@ rendered in full in the [claim registry](record/claim_registry.md).
 ## Corrections
 
 Errata registry schema `bgs-errata-v1`; updated
-**2026-12-27**; **96 registered entries**.
+**2026-12-27**; **102 registered entries**.
 The status authority for corrections is
 `record/retractions.md`; the generated reader-facing index
 is [`ERRATA.md`](ERRATA.md).
@@ -113,7 +113,7 @@ Epoch record schema `bgs-follow-on-claim-epoch-v1`, base epoch
 It records 1486 follow-on claims adopted after
 wave 3 and 93 historical claim
 amendments admitted through the epoch amendment channel, and an
-external-dependency extension of 77 external IDs.
+external-dependency extension of 78 external IDs.
 
 ## Reading the status surfaces
 

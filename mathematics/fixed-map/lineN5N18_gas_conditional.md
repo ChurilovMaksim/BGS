@@ -215,3 +215,7 @@ Thus 0.7375 rounds down. For \(\ell=\lceil\log_\lambda d\rceil+O(1)\),
 The second strict inequality absorbs this loss for \(d\le1.588^p\)
 while keeping LR intact. This is a rate calculation. The required
 uniform window estimate and its constants remain pending.
+
+## Independent follow-up (27 December 2026)
+
+The finite shadowing bound TRACE329 for n≤10^10 does not exclude all asymptotic unrestricted rate estimates with arbitrary prefactors; TRACE330 retains its exact graph and renewal identities, not an infinite-time impossibility derived from that finite interval. TRACE328 uses the actual Galerkin eigenvalue pole rather than its rounded stored approximation; the lower modulus bound with the certificate radius gives Rem<0.001591 and K0<56.78. TRACE332–333 require the applicable span/normalization conditions and background interaction budget, not H1 alone; rate-only crossovers are not actual positivity thresholds. The charged activity lower input is 6.23397e-4. Fresh scalar checks are recorded separately from raw archived chain arrays, which were unavailable for complete TRACE326–327 reconstruction.
