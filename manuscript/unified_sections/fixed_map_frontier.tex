@@ -89128,9 +89128,11 @@ Use \(N\ge3\) odd (in particular \(N=41^n\)); \(T=\left(\begin{smallmatrix}3&2\\
 \] It is projectively defined in this specified cover gauge. All observables below are balanced, insensitive to multiplying an entire \(V\) by a scalar phase; a further varying conjugacy change of gauge is not silently allowed.
 
 For \(r\ge1\) set \(\rho_r(V)=(\operatorname{Ad}V)^{\otimes r}\), equivalently \(V^{\otimes r}\otimes\bar V^{\otimes r}\) on \(N^{2r}\) dimensions, and let \(P_{N,r}\) be the Haar-orthogonal projection onto its invariants. Write \(\mathcal M_{m,h,r}=\mathbb E_{x\mid h}\rho_r(V_{m,h}(x))\). There are absolute \(c,C>0\) such that, if \(0<r|\beta|\le10^{-12}\), the quantities \[
- \eta=\frac{c\beta^2}{r^2N^{12}},\qquad M=C N^{2r},\qquad
- \epsilon_{\rm raw}=M\exp\{CM\log(4/\eta)-\eta(m-1)/2\},\qquad
+\begin{gathered}
+ \eta=\frac{c\beta^2}{r^2N^{12}},\qquad M=C N^{2r},\\
+ \epsilon_{\rm raw}=M\exp\{CM\log(4/\eta)-\eta(m-1)/2\},\\
  \epsilon_{\rm cl}=M e^{-\eta(m-1)}
+\end{gathered}
 \] give the following bounds (enlarge the absolute constants or decrease \(c\) as needed).
 
 \textbf{A. Every-deck all-degree character transfer.} For any nontrivial unitary irreducible representation \(\sigma\) occurring in \(\rho_r\), \[
@@ -89203,7 +89205,7 @@ For \(1\le r\le N\) let \(S_\pi\) be the permutation operators of the \(r\) tens
  \mathbb E_{\rm Haar}\prod_{j=1}^r U_{i_j k_j}\,\overline{U_{i'_j k'_j}}
    =\sum_{\sigma,\tau}\mathbf1_{\sigma(i)=i'}\mathbf1_{\tau(k)=k'}
                                      \operatorname{Wg}_N(\sigma^{-1}\tau).
-\] See Collins--Śniady for the integration formula and Gram interpretation, and Collins--Matsumoto for the signed Weingarten path expansion. An unaffected increasing-genus tail is now available from \href{https://arxiv.org/pdf/2502.15892}{Ron Nissim, \emph{Sharp estimates for large \(N\) Weingarten functions}, arXiv:2502.15892v2, 6 Jan 2026}, equation (1.4) and Lemma 3.18. In its notation \(p_g(\pi)=|\mathcal P(\pi,|\pi|+2g)|\) is the number of specified Weingarten-graph paths; \(p_0(\pi)=|\mathrm{Moeb}(\pi)|\ge1\), the product of Catalan numbers for the cycles, and for all \(g\ge0\) \[
+\] See Collins--\'{S}niady for the integration formula and Gram interpretation, and Collins--Matsumoto for the signed Weingarten path expansion. An unaffected increasing-genus tail is now available from \href{https://arxiv.org/pdf/2502.15892}{Ron Nissim, \emph{Sharp estimates for large \(N\) Weingarten functions}, arXiv:2502.15892v2, 6 Jan 2026}, equation (1.4) and Lemma 3.18. In its notation \(p_g(\pi)=|\mathcal P(\pi,|\pi|+2g)|\) is the number of specified Weingarten-graph paths; \(p_0(\pi)=|\mathrm{Moeb}(\pi)|\ge1\), the product of Catalan numbers for the cycles, and for all \(g\ge0\) \[
  \begin{split}
  (-1)^{|\pi|} N^{r+|\pi|}\operatorname{Wg}_N(\pi)
               &=\sum_{g=0}^\infty p_g(\pi)N^{-2g},\\
@@ -89243,7 +89245,12 @@ There is a direct nonnative counterexample to an inference from any fixed degree
 
 \subsection{6. Sources, required audits, and remaining task}\label{bgs-trace-1730-companion-sources-required-audits-and-remaining-task}
 
-Pinned native inputs (the common accessible snapshot is 55fa9da5d3592569ece1ffceb689dc223926c411): - \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md}{TRACE-522: equivariant cover and compatible trace identity}, \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/physical_native_bloch_tensor_quantitative_mixing.md}{TRACE-529: general-degree relative Schur proof}, \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/physical_bloch_polynomial_lie_coercivity.md}{TRACE-528: degree-uniform polynomial Lie coercivity}. The degree-uniform gap here is inherited with a changed (unprojected) fibre count, not a new improved polynomial Lie estimate. - \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md}{TRACE-1613: exact every-deck trace and sector transport at degree one}. Its fixed literal strength is different from the small \(\beta\) regime here. \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/hyperbolic_weyl_wrapped_strip_polylog_escape.md}{TRACE-550: neutral two-copy polylog gap} does not supply an all-degree replacement for (2). - \href{https://arxiv.org/abs/math-ph/0402073}{Collins--Śniady, \emph{Integration with respect to the Haar measure on unitary, orthogonal and symplectic group}}; \href{https://arxiv.org/abs/1701.04493}{Collins--Matsumoto, \emph{Weingarten calculus via orthogonality relations: new applications}}; \href{https://arxiv.org/pdf/2502.15892}{Nissim (2026), Lemma 3.18}, reviewed for the exact uniform all-genus geometric bound. No claim that these classical external results are new BGS mathematics.
+Pinned native inputs (the common accessible snapshot is 55fa9da5d3592569\allowbreak{}ece1ffceb689dc22\allowbreak{}3926c411):
+\begin{itemize}
+\item \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md}{TRACE-522: equivariant cover and compatible trace identity}, \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/physical_native_bloch_tensor_quantitative_mixing.md}{TRACE-529: general-degree relative Schur proof}, \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/physical_bloch_polynomial_lie_coercivity.md}{TRACE-528: degree-uniform polynomial Lie coercivity}. The degree-uniform gap here is inherited with a changed (unprojected) fibre count, not a new improved polynomial Lie estimate.
+\item \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md}{TRACE-1613: exact every-deck trace and sector transport at degree one}. Its fixed literal strength is different from the small \(\beta\) regime here. \href{https://github.com/ChurilovMaksim/BGS/blob/55fa9da5d3592569ece1ffceb689dc223926c411/mathematics/fixed-map/hyperbolic_weyl_wrapped_strip_polylog_escape.md}{TRACE-550: neutral two-copy polylog gap} does not supply an all-degree replacement for (2).
+\item \href{https://arxiv.org/abs/math-ph/0402073}{Collins--\'{S}niady, \emph{Integration with respect to the Haar measure on unitary, orthogonal and symplectic group}}; \href{https://arxiv.org/abs/1701.04493}{Collins--Matsumoto, \emph{Weingarten calculus via orthogonality relations: new applications}}; \href{https://arxiv.org/pdf/2502.15892}{Nissim (2026), Lemma 3.18}, reviewed for the exact uniform all-genus geometric bound. No claim that these classical external results are new BGS mathematics.
+\end{itemize}
 
 Suggested finite guards (not reported as run in the current draft): use random nonnormal cyclic block matrices with unequal sector dimensions and several root-of-unity deck phases to replay the identity in §3, including orbit lengths not dividing \(m\). Test a noncommuting constant insertion against the generic resolvent norm estimate, avoiding the false power-trace step. Compare exact Haar degree-two and degree-three Wg entries from rational Gram inverses with the first monotone path coefficients, verifying signs and \(N^{-r-|\pi|}\) normalization. Suggested narrow Lean kernels: geometric tail (5), equal orbit cyclic trace under finite sums, positivity and reproduction of the abstract mixture in §5. These guards would not certify the analytic inherited Schur theorem or actual fixed-strength asymptotics.
 
@@ -89257,7 +89264,7 @@ Suggested finite guards (not reported as run in the current draft): use random n
 
 \textbf{Registry:} BGS-TRACE-1730. Scoped analytic result; independent mathematical review and finite certificates; mandatory exact-head checks remain pending.
 
-\textbf{Scope and supersession.} This is a strengthening of §3(B) and the raw-clock example in \texttt{growing-genus-reconstruction.md} (SHA-256 d893af8829c508a86cbf111d4856eacf9e1a3578ecfea962a1eaef8bdba78531). The generic trace-class/nonnormal resolvent lemma there was correct but paid an exponentially large burn-in. Here the \emph{specific native weak-kick relative Schur argument} gives a polynomial resolvent and removes that burn-in. It is not a degree-uniform logarithmic gap, not fixed literal coupling on the infinite tower, and not a Heisenberg-time growing-genus proof. It uses precisely the unprojected cover, true compatible endpoint Weyl, Fourier weights, native coefficients and spectral inclusion established in that draft. This is a separate approximate-eigenvector proof, not an inference that spectral radius alone bounds an inserted trace.
+\textbf{Scope and supersession.} This is a strengthening of §3(B) and the raw-clock example in \texttt{growing-genus-reconstruction.md} (SHA-256 d893af8829c508a8\allowbreak{}6cbf111d4856eacf\allowbreak{}9e1a3578ecfea962\allowbreak{}a1eaef8bdba78531). The generic trace-class/nonnormal resolvent lemma there was correct but paid an exponentially large burn-in. Here the \emph{specific native weak-kick relative Schur argument} gives a polynomial resolvent and removes that burn-in. It is not a degree-uniform logarithmic gap, not fixed literal coupling on the infinite tower, and not a Heisenberg-time growing-genus proof. It uses precisely the unprojected cover, true compatible endpoint Weyl, Fourier weights, native coefficients and spectral inclusion established in that draft. This is a separate approximate-eigenvector proof, not an inference that spectral radius alone bounds an inserted trace.
 
 Let \(N\ge3\) odd, \(r\ge1\), \(0<r|\beta|\le10^{-12}\), and let \(A_{\rm comp}\) be the Fourier-weighted unprojected degree-\(r\) transfer \(L_\beta=e^{i\beta K}L_0\) restricted to the orthogonal complement of the \textbf{constant} Haar invariants. Write \(P_0,Q=I-P_0\) for the base-constant and nonconstant projections, \(D=L_0|_{P_0}\), \(G=8r\). All norms of base constants agree with ordinary fibre HS norms. Let \(C_L\ge1\) be an absolute constant for the polynomial Lie estimate, including the native coefficient conversion, \[
        \|g-P_{N,r}g\|\le C_LrN^6\|Kg\|_{L^2}.
@@ -89543,8 +89550,8 @@ The constant is explicit and native. Put \(\sigma_g^2=1650797/4000000\) (TRACE16
  &+41000\cos(22\pi/41)+400\cos(24\pi/41)
  +100\cos(26\pi/41)+400\cos(30\pi/41)\\
  &+1800\cos(32\pi/41)+400\cos(34\pi/41)
- +100\cos(36\pi/41)+1976\cos(38\pi/41)
- +100\cos(40\pi/41).
+ +100\cos(36\pi/41)\\
+ &+1976\cos(38\pi/41)+100\cos(40\pi/41).
 \end{split}
 \] Then \(\rho_*=C_0/S\) and \[
  \lambda_*=\sigma_g^2(1-\rho_*),\qquad
@@ -89564,13 +89571,13 @@ For clarity the effective positive generator on constants is \[
 \] where the second term is zero unless \(u,v\) are the genuine two native positive-lag pairs. The ordinary unreduced Weyls satisfy \(C_v^*=C_{-v}\) and \(C_v C_{-v}=C_{-v}C_v\), since the collective Weyl is normal. The two paired signs are conjugate, so replacing their products by these real parts is exact in the sum. Specifically only \(\pm(1,-1)\to\pm(1,1)\) occur; each endpoint's \(|g_v|=1/400\), each \(\Re\overline{g_v}g_u=-.28/400^2\). Thus every actual coefficient \(c_v\) is \emph{strictly positive}, including the affected upper endpoints which have \(c_v=.22/400^2\). By the actual covariance arithmetic \(\sum_v c_v=\sigma_g^2/2=:c_*\), independent of N and of r. No signed mixed Fourier matrix is replaced by its absolute value in (3).
 
 The companion critical semigroup theorem is: \[
- \boxed{\quad
+ \boxed{\begin{gathered}
  {\cal M}_{h,m}
-   = e^{-m\beta^2\bar G_N}\ D^m\mathscr R_r(W_{Jh}) + E,\qquad
-       \|E\|_{2\to2}=o(1),
- \quad \bar G_N=\frac1{P_n}\sum_{j=0}^{P_n-1}D^{-j} G D^j,\quad
+   = e^{-m\beta^2\bar G_N}\ D^m\mathscr R_r(W_{Jh}) + E,\\
+       \|E\|_{2\to2}=o(1),\\
+ \bar G_N=\frac1{P_n}\sum_{j=0}^{P_n-1}D^{-j} G D^j,\quad
  P_n=5p^{n-1}.
-       \quad}                                               \tag{4}
+\end{gathered}}                                               \tag{4}
 \] The error is uniform on the range stated in §1. We record the proof details of the analytic interface here to make explicit which effective model is used. On actual constant data \(x_j=P{\cal T}^jP\), ordinary L² unitarity gives \(\|x_j\|\le1\) even though the full Fourier weight is anisotropic. In block notation \(A=P{\cal T}P=D-\tfrac12\beta^2PK^2PD+O(\beta^3)\), \(B=P{\cal T}Q=i\beta PK{\cal L}_0Q+O(\beta^2)\), \(C=Q{\cal T}P=i\beta QKPD+O(\beta^2)\), \(F=Q{\cal T}Q=Q{\cal L}_0Q+O(\beta)\), \(\|F\|<q_0<1\). Eliminating Q in the exact power recurrence gives \[
   x_{j+1}=A x_j+B\sum_{\ell=0}^{j-1}F^\ell C x_{j-1-\ell}.
 \] The norm expansions replacing \(BF^\ell C\) by \(-\beta^2PK{\cal L}_0^{\ell+1}KPD\) have a summable \(O(|\beta|^3(\ell+1)q_0^{\max(\ell-1,0)})\) bound: two endpoint perturbations cost \(O(\beta^3 q_0^\ell)\), and a telescoping \(F^\ell-(Q{\cal L}_0 Q)^\ell\) costs \(O(|\beta|\ell q_0^{\ell-1})\) times \(\beta^2\). Among the exact native \textbf{integer base-frequency} returns, only \(\ell=0\) survives. Also \(x_j-Dx_{j-1}=O(\beta^2)\) uniformly since all memory norm terms are \(O(\beta^2)\). Thus for \(j\ge1\), \[
@@ -89601,9 +89608,11 @@ Use standard modular-half Weyl phases only for algebra (ordinary midpoint phase 
 \] At \(s\ge2\) the ordinary complete coset-linear bound in the long-orbit packet gives \(|r_N(a)|\le2/P_{\lfloor s/2\rfloor}\le.4\): at least one of A,B is a unit, both must be units for a stationary unit root, at most two simple roots. Positivity of every \(c_v\) is used when averaging this bound. At \(s=1\), it reduces to an exact 1680-case weighted five-date table.
 
 To give the arithmetic in integers, write \(g_{b,l}=(a_{b,l}+i d_{b,l})/4000\), and define \(h_v=2\cdot4000^2 c_v\). The exact native formulas are: \[
- (a_{b,0},d_{b,0})=
- (2000\,1_{|b|=7}+100R_b-400\,1_{b=0},\ 5(R_{b+1}-R_{b-1})),
- \quad(a_{b,l},d_{b,l})=(-3(-1)^bR_b,-4l(-1)^bR_b)
+\begin{aligned}
+ (a_{b,0},d_{b,0})&=
+ (2000\,1_{|b|=7}+100R_b-400\,1_{b=0},\ 5(R_{b+1}-R_{b-1})),\\
+ (a_{b,l},d_{b,l})&=(-3(-1)^bR_b,-4l(-1)^bR_b)
+\end{aligned}
 \] for \(l=\pm1\), with \(R_0=4,R_{\pm1}=2,R_{\pm6}=R_{\pm8}=-1,R_{\pm7}=-2\), zero elsewhere. Then \(h_v=a_v^2+d_v^2\), corrected by \(2(a_v a_u+d_v d_u)\) at the two upper endpoints \(Tu=v\). These yield integer \(h_v>0\), sum \(6603188\), total five-date weight \(S=33015940\). For each \(a=(a_1,a_2)\bmod41\), compute integer weights at residues \(d=\min([T^jv,a]\bmod41,-[T^jv,a]\bmod41)\), \(0\le d\le20\). Thus \(r_N(a)=S^{-1}\sum_d H_d(a)\cos(2\pi d/41)\) for labels of conductor one (with a denoting its primitive reduction).
 
 The rational enumeration in the replay certifies: at \(a=(19,0)\), \(r\in(.8348,.8349)\); every nonzero \(a\) outside the ten-point orbit \(\{\pm T^j(19,0):0\le j<5\}\) has \(r<.786\). On that orbit equality is exact by reindexing full periods and cosine evenness. Exact residue histogram at \((19,0)\) is precisely the coefficients of \(C_0\) in §1. To obtain rigorous intervals, bound \(\cos x\) for \(0\le x\le\pi\) from above and below by alternating Taylor truncations through degrees 16 and 14, respectively; choose rational \(\pi_-,\pi_+\) separately in terms according to sign to bracket the coefficients. Their brackets can be certified by the Machin identity and alternating series as in the earlier finite replay. All weighted sums are rational since each \(H_d(a)>0\) or zero. Thus both the identity of the maximizer and the comparison to all higher conductors are certified without a rounded numerical maximization. Directed rational intervals additionally give \(.068171<\lambda_*<.068172\) for the exact rate, and the reported next-orbit upper is below .786. It follows for every tower n that \(\max_{a\ne0}r_N(a)=\rho_*\), and the one-body gap \(\lambda_*\) is \textbf{exactly} attained by the Weyls of conductor one at that orbit. This is independent of the total phase parameter \(\beta\), the deck and the time.
