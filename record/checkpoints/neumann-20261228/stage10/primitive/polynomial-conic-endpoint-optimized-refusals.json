@@ -1,0 +1,26 @@
+[
+  {
+    "env": {},
+    "error": "RuntimeError: Run without -O, -OO or PYTHONOPTIMIZE.",
+    "exit": 1,
+    "opts": [
+      "-O"
+    ]
+  },
+  {
+    "env": {},
+    "error": "RuntimeError: Run without -O, -OO or PYTHONOPTIMIZE.",
+    "exit": 1,
+    "opts": [
+      "-OO"
+    ]
+  },
+  {
+    "env": {
+      "PYTHONOPTIMIZE": "1"
+    },
+    "error": "RuntimeError: Run without -O, -OO or PYTHONOPTIMIZE.",
+    "exit": 1,
+    "opts": []
+  }
+]

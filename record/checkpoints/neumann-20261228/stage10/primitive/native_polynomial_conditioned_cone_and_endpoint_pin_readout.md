@@ -1,0 +1,43 @@
+# A polynomially conditioned physical conic norm and the $N/\log N$ sampling endpoint
+
+We keep the genuine ordinary Weyl transfer $Q=\operatorname{Ad}U_N$ from 21969cae, $N=41^n$, $\tau=10^{-80}$, and omit just its reducing scalar $W_0$. Write $v=(k,c)$ in centered representatives, $u=k+c/\sqrt2$, $s=k-c/\sqrt2$, $M=\max(|u|,|s|)=|k|+|c|/\sqrt2$. Write $S$ for the stable cone $|s|\ge2|u|$, $U$ for the unstable cone $|s|\le |u|/2$, and $O$ for their complement. (The zero label is excluded.) Define the **polynomial** weight
+\[
+        b(v)=\begin{cases}(1+M)^{24}&v\in S,\\1&v\in O,\\(1+M)^{-24}&v\in U.\end{cases}
+\]
+For any coordinate mask $P$ contained in $0<M\le N/100$, the actual unitarily based signed operator satisfies, with $b$ acting by coordinate multiplication,
+\[
+                       \|b P Q P b^{-1}\|_{2\to2}\le1/4                 \tag{1}
+\]
+for sufficiently large $N$. The same is true with two different submasks on opposite sides since the diagonal weights commute with projections. This is a genuine Hilbert-space norm estimate on the complete coherent transfer, **not** an estimate of the sum of absolute masses down every fully resolved history. The earlier finite conic $\ell^1$ estimate a87fca6c used a different, quasipolynomially conditioned weight to control that stronger absolute history sum. No such stronger bound is inferred from (1).
+
+## Proof of the operator estimate
+
+Partition the nonzero centered ball into shells $g^j/2\le M<g^{j+1}/2$, $g=11/10$, and the three cones. Let $T=\left(\begin{smallmatrix}3&2\\4&3\end{smallmatrix}\right)$, $\lambda=3+2\sqrt2$. A source/destination pair of shell-cone blocks is good if it contains **at least one** centered pair $a_0,d_0$ with $M(d_0-Ta_0)\le M(a_0)/10$ as ordinary real coordinates. Keep the *complete original* $P_j Q P_i$ on such a block, including its non-core coefficients. Its unweighted operator norm is at most one by unitarity, not entrywise positivity. The good pairs have $0.07 M(a_0)< M(d_0)<6M(a_0)$; consequently at most 180 good shell-cone neighbors in either direction suffice (for fixed input shell the radial ratio to cover is at most $6g/.07$, and the inverse ratio is the same; $g^{50}>6g/.07$, with room for two endpoint shells and three cone types).
+
+On good stable-to-stable blocks $M(d_0)\le(\lambda^{-1}+.1)M(a_0)<.28M(a_0)$, so for *every* pair $a,d$ in those two blocks $M(d)<.34 M(a)$ since $g^2=1.21$. As $M(a)\ge1/\sqrt2$, $(1+M(d))/(1+M(a))<3/4$. Stable to neutral or unstable costs at most $(1+M(a))^{-24}$. Neutral inputs go to unstable at a good witness since $|u|>M/2$, $|u'|>(\lambda/2-.1)M$ and $|s'|<(\lambda^{-1}+.1)M$. On the whole block $M(d)>2M(a)$ even after losing $g^2$. Unstable inputs stay unstable, with whole-block growth $M(d)>4M(a)$. These comparisons show on each good block that $\sup_d b(d)\sup_a b(a)^{-1}\le(3/4)^{24}$. The scalar matrix of these block norm bounds has row and column sums at most $180(3/4)^{24}<.19$. Block Schur (apply the scalar matrix to the vector of block norms of an input) bounds the total good operator by $.19$.
+
+For bad pairs, use the actual bare-before-kick commutator series with each insertion increasing lifted $M$ by at most 9, as in a87fca6c (3). An order-$l$ history contributing to a bad block necessarily has $l\ge1$, $M(a)\le90l$, $M(d)\le550l$. Without wrapping the first bound follows from $M(d-Ta)\le9l$ and failure of the good-block witness; the second from $M(Ta)<6M(a)$. If wrapping occurs then $9l\ge N/\sqrt2-6N/100-N/100>N/2$, and $M(a),M(d)\le N/100<l$. Here “wrapping” means the *net final lift* differs by a full period; an intermediate wrap with the same final lift is already included in the unwrapped argument.
+
+Even the worst weight amplification on an order-$l$ bad history is at most $40^{24l}$. Here is the point that avoids an incorrect $550^{48l}$ loss. In an unwrapped unstable-to-stable transition, $2(\lambda M-9l)\le\lambda^{-1}M/2+9l$ gives $M(a)<2.35l$ and $M(d)<9.3l$, so $(1+M(a))(1+M(d))\le[(1+2.35)(1+9.3)]^l<40^l$. Unstable to neutral gives $M(a)<4.8l$ by using $|s'|>|u'|/2$; unstable to unstable can amplify only if $M(d)<M(a)$, forcing $M(a)<1.9l$. For neutral to stable use $2(\lambda M/2-9l)\le\lambda^{-1}M+9l$, whence $M(a)<4.8l$ and $M(d)<10l$. For stable to stable amplification requires $M(a)<9l/(1-\lambda^{-1})<11l$ and then $M(d)<11l$. Other cases do not amplify. In the wrapped case both sizes are at most $l$ and $(1+l)^2\le4^l$. These bounds prove the stated weight cap in all cases.
+
+For fixed input, the absolute mass of the order-$l$ unweighted physical column is bounded by $(2000\tau)^l\binom{l+\lceil16M(a)\rceil+1}{l}$ by a87fca6c (3); restricting to bad outputs permits $M(a)\le90l$. The corresponding row bound is at most the same expression with $M(d)\le550l$: take the adjoint, whose inverse kick is first at $d$ (the earlier input bound already allowed the larger initial size $6M(d)$), followed by an exact bare inverse permutation. Equivalently the bare-free commutator generator has symmetric entry moduli in the orthonormal Weyl basis. Thus after weights both row and column sums of all bad entries are at most $\sum_{l\ge1}(10^8\tau\cdot40^{24})^l<10^{-20}$. This estimate is on the *true* bad block union, which has no core witness anywhere in it, so no false contraction under entrywise masking of a signed unitary is used. Combining the good block and bad Schur estimates proves (1).
+
+## Quantitative low-ball stationary mass, and endpoint at the whole pin
+
+Fix a small $\kappa_0>0$, say $1/50$, and $0<\kappa\le\kappa_0$, $R=N^\kappa$. For the projector $P_R$ onto $0<M\le R$ and $1\le j\le J=\lfloor c\log N\rfloor$, with $c>0$ **independent of** $\kappa$, the nested boxes $R 8^j$ stay below $N/100$. The one-edge outward loss is $\exp(-c'R)$ after polynomial dimension factors by 21969cae (3); for each fixed $\kappa>0$ this is eventually smaller than every inverse polynomial, with the dimension threshold allowed to depend on $\kappa$. Telescoping between the true unitaries and these increasing compressions, then applying (1) inside, gives
+\[
+       \|P_R Q^j P_R\|\le \min\{1,(1+R)^{48}4^{-j}+O_A(N^{-A})\}.       \tag{2}
+\]
+The final return is to the *same ball*, not necessarily the same frequency. Both endpoint weight factors are bounded by $(1+R)^{24}$ there. A normalized Fejér filter of length $J$ at any phase, using also the negative lags by adjunction, therefore proves
+\[
+   \|P_R E_Q(I)P_R\|\le C\frac{1+\log R}{\log N},\qquad
+      |I|\le c_1/\log N.                                                \tag{3}
+\]
+Indeed only $O(1+\log R)$ initial lags of (2) need the bound 1; the later geometric sum is uniformly bounded. All constants in (3) can be taken independent of this fixed $\kappa\le\kappa_0$; the dimension threshold need not be. Equivalently (3) bounds the *whole mass* in that ball of each unit vector in the spectral arc, by the equality of norms of the reciprocal projection sandwiches.
+
+For a unit stationary vector $f$ write $a_s=|\langle W_s,f\rangle|^2$. From 21969cae (1), $\max_{s\ne0}a_s\le C/\log N$, with an absolute-in-$\kappa$ constant (fix the earlier proof's cutoff once). Thus the low nonzero fourth mass is at most $C(1+\kappa\log N)/(\log N)^2$. In the high sector $M(s)>R$, the actual **arbitrary sparse-subspace** statement of TRACE1509 bounds the sum of the $\lfloor N^{\gamma_\kappa/2}\rfloor$ largest $a_s$ there by $C_\kappa/\log N$ for some $\gamma_\kappa>0$ (use centered Euclidean threshold $\kappa/2$). The squares of these top entries sum to $O_\kappa((\log N)^{-2})$; smaller entries are individually $O_\kappa(N^{-\gamma_\kappa/2}/\log N)$ and have total mass at most 1. Therefore
+\[
+ \limsup_{N=41^n\to\infty} (\log N)\sup_{\|f\|=1,\,Qf=f}
+                  \sum_{s\ne0}|\langle W_s,f\rangle|^4\le C\kappa.
+\]
+Letting $\kappa\downarrow0$ *after* the limsup proves a uniform $o(1/\log N)$ bound, in particular for every $f=U^m$ at once. Thus (2) of 21969cae improves to **vanishing absolute mean-square error at $K=\lceil N/\log N\rceil$ fresh Weyl tags per clock**, for arbitrary bounded clock weights on any translated band of length $O(N)$. The maximal estimate there also gives convergence in probability uniformly over all subintervals and bounded-variation readouts on that horizon. No explicit rate for this little-oh, no automatic almost-sure assertion at the endpoint, and no asymptotic evaluation of the estimated pinned $V_N$ are implied. This conclusion concerns actual checked Weyl echoes of $U^m$; the mask may vary with the clock. It neither rules out near-unit poles of the complete clean transfer nor turns this coherent norm bound into total variation down every resolved offset history.
