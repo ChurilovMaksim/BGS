@@ -1,0 +1,202 @@
+{
+  "schema": "BGS research packet metadata; not the claim ledger or a CI receipt",
+  "base_revision": "438ecf4bc3327c28d70726da1d167acd656d549a",
+  "claim_ids": "unassigned; registrars alone allocate IDs",
+  "status": "Frozen research inputs. Formal scope listed per candidate. Do not infer repository publication, exact-head CI or complete formalization.",
+  "candidates": [
+    {
+      "candidate_key": "nyquist-inverse-cost",
+      "title": "Nyquist inverse cost controls factorial loads and is rigid toward the clock",
+      "source": {
+        "path": "spectral/nyquist_inverse_cost_crowding_and_clock_stability.md",
+        "sha256": "e33f9a5987847c406382b85c26fedc48864afe543e8a0220aee5709dcc735f13"
+      },
+      "direct_internal_premises": [
+        "critical_clock_nonisolation_and_secular_energy.md, Eq. (A): exact finite normalization of interpolation cost and Gram inverse."
+      ],
+      "context_not_imported": [
+        "Bufetov and general Sine-beta Paley–Wiener excess are NOT imported for this deterministic theorem."
+      ],
+      "direct_external_leaves": [],
+      "claim": "For any distinct circular nodes and strictly positive weights, bounded normalized inverse trace cost gives uniform integrability of every local factorial moment. Cost approaching its minimum forces clock convergence and its form-factor comb.",
+      "exclusions": "No fixed-native bound on this cost, no assertion about arbitrary discontinuous factorial statistics (only continuous compactly supported tests or continuity sets).",
+      "formal_scope": "Kernel-checked finite inequalities/constant and budget conditions only; divided-difference, process convergence and diffraction arguments remain analytical.",
+      "author_numerics_and_lean": [
+        {
+          "path": "spectral/verify_operational_excess_and_nyquist_stability.py",
+          "sha256": "acadd1ce5b1887c6e76d1e348114e3389ffcbb13bc64e61396a9936c94f82418"
+        },
+        {
+          "path": "spectral/verify_operational_excess_and_nyquist_stability.log",
+          "sha256": "0b32fd3c24d2364bb5f2f1c003bf43c5010cd55a62bb643b22c8818870dc194c"
+        },
+        {
+          "path": "spectral/NyquistInverseCostFinite.lean",
+          "sha256": "771eda976a3965d60770642db453d1ece04d7fc7544ef3f2644c6749a35a1e82"
+        },
+        {
+          "path": "spectral/NyquistInverseCostFinite.log",
+          "sha256": "903c150f1e95306ac8fdf1311827303de7ae3efec10333d65bf029b3907d4c43"
+        }
+      ],
+      "independent_analytical_review": [
+        {
+          "path": "inverse/nyquist_inverse_cost_crowding_independent_audit.md",
+          "sha256": "7127fdf1122575c5ad6e9f71e6b49d2b30461f1ccfbfb2b781e75da8bdbe64e1"
+        }
+      ],
+      "independent_numerical_replay": [
+        {
+          "path": "inverse/verify_nyquist_occupancy_inverse_audit.py",
+          "sha256": "d49a9ed6059ec8e8bfb4478d5a336feed26f777b913f5ce2f8188d7e1cf26620"
+        }
+      ]
+    },
+    {
+      "candidate_key": "polynomial-slope-native-all-date-poisson",
+      "title": "Growing slopes with arbitrary thinnings on the actual native positive resolved history",
+      "source": {
+        "path": "spectral/native_polynomial_slope_space_time_poisson.md",
+        "sha256": "9e15258aa5b347de3886a029e3683f276003ff4d452335e8b6875257135d5b03"
+      },
+      "direct_internal_premises": [
+        "coherent/native_heisenberg_all_date_moving_line_poisson.md (SHA f1eb69111b5da83f4a8b973a7e5a513ab77d943d9738028ba3937e4f4ad6d3d6): actual rank-one closed Markov loop, cyclic guard cut, fixed-lag transport and physical kick nondegeneracy.",
+        "TRACE1287 §§3,5 actual symbol/Egorov and smooth kick/actual fixed-mode indicator (TRACE1177 native rail coefficients as antecedent).",
+        "TRACE2049 §1 actual canonical physical difference coordinate, Weyl reset kernel and N-uniform singular gap on constants complement."
+      ],
+      "context_not_imported": [],
+      "direct_external_leaves": [],
+      "claim": "At fixed physical coupling, all odd N→∞ and m/N→s, up to b primitive affine lines with normals of polynomial height and arbitrary marked deterministic subsets have the actual marked Poisson limit with their first intensity; diverging full normals give independent colors with Lebesgue space-time marks.",
+      "exclusions": "Positive complete squared resolved traceless-Weyl histories only, not unmarked native eigenphases, freely powered trace, full signed BGS asymptotics or general nonprimitive cosets.",
+      "formal_scope": "Kernel-checked finite admissible-power, determinant, no-wrap and cyclic bookkeeping only; one-step Egorov, oscillation and Poisson convergence independently audited analytically.",
+      "author_numerics_and_lean": [
+        {
+          "path": "spectral/verify_polynomial_slope_poisson_independent.py",
+          "sha256": "426fbd8377dc89f6588fbb3055bc32021c03d2801afc832d075e7b82e8be20ce"
+        },
+        {
+          "path": "spectral/verify_polynomial_slope_poisson_independent.log",
+          "sha256": "94f9cce3d3bb2adcc41c50897744747cc417e11e9f10c0a32cf92839cdf8589f"
+        },
+        {
+          "path": "spectral/PolynomialSlopePoissonFinite.lean",
+          "sha256": "0265467c61cbd360abe9ae6e9b799396cf79ee7223937c20dc0f6c6e3809a215"
+        },
+        {
+          "path": "spectral/PolynomialSlopePoissonFinite.log",
+          "sha256": "a79b0d4b8549e34bb64a66049007d043e2ea2a1b3ad2ae240746d92d256b7ad0"
+        }
+      ],
+      "independent_analytical_review": [
+        {
+          "path": "coherent/independent_polynomial_slope_space_time_poisson_audit.md",
+          "sha256": "f15c0d519f39fe7d532da35bcf4897620ce05c0a0cf8a36230129d3a65021fdd"
+        }
+      ],
+      "independent_numerical_replay": [],
+      "independent_numeric_status": "Independent author of the proof review has been asked for a separate source-specific finite stress. The included 426fbd83 verifier, although originally independently written for the finite-slope input, IS by the growing-slope author. Do not silently count it as a different author for the extension."
+    },
+    {
+      "candidate_key": "odd-unweighted-secular-peaks",
+      "title": "Exact finite odd inverse and two-crystal instability of the unweighted secular peaks",
+      "source": {
+        "path": "spectral/odd_unweighted_peak_inverse_and_two_crystal_instability.md",
+        "sha256": "3a7c58584986be9650c4ca8bc80b62d8d6c5012ec8fbf4f053795041714070a6"
+      },
+      "direct_internal_premises": [
+        "Elementary self-inversive dephasing/strict log curvature, proved in source; original canonical sampled-tent normalization.",
+        "FM-008 only for actual 41-power simple-native applicability of the finite inverse."
+      ],
+      "context_not_imported": [
+        "The general curvature-weighted Sine peak theorem uses a different measurement and is not an input."
+      ],
+      "direct_external_leaves": [],
+      "claim": "Odd simple finite lists are reconstructed from unweighted peaks with sharp coefficient inverse norm N. Even lists have the full one-real-constant admissibility interval. Explicit same-dimension nonnative crystal constructions share limiting canonical energy and clock-peaks but have different microscopic root laws.",
+      "exclusions": "Finite inverse applies to actual simple native matrices; the instability witnesses are general comparison spectra, neither native nor Sine. Equal limiting scalar in the simpler example, not exact equality at each dimension.",
+      "formal_scope": "Kernel-checked central frequency parity, alternating sign and explicit energy bracket only. Inverse/crystal/process proofs are analytical.",
+      "author_numerics_and_lean": [
+        {
+          "path": "spectral/verify_odd_peak_crystal_instability.py",
+          "sha256": "caad149e02a179aae0de7f2f427a11b1df7d5fa98167613fdb5f6e540fee2fa3"
+        },
+        {
+          "path": "spectral/verify_odd_peak_crystal_instability.log",
+          "sha256": "7073dc3a81d76860bff88fad731816c807ac933407b3065488b5da6a6cab93a0"
+        },
+        {
+          "path": "spectral/OddPeakCrystalFinite.lean",
+          "sha256": "4ad728a69bcab4932a860de0fc097e04820f553863bd66988ddb26aa45e7a9da"
+        },
+        {
+          "path": "spectral/OddPeakCrystalFinite.log",
+          "sha256": "6dbc75446ed083494a9f8e26bc8cfba1a13a85a1827cbbc9839f3946410691d2"
+        }
+      ],
+      "independent_analytical_review": [
+        {
+          "path": "inverse/odd_unweighted_crystal_independent_audit.md",
+          "sha256": "e6ff18637d0fbd4529a2bcc37aa21c2c22446bfb1cb4fb8740f5797444df9754"
+        }
+      ],
+      "independent_numerical_replay": [
+        {
+          "path": "inverse/verify_unweighted_peak_crystal_independent.py",
+          "sha256": "36efcba8d8dabc0d96bdd7935eca8de1806891d87453eb23e3121553f41e05df"
+        }
+      ]
+    },
+    {
+      "candidate_key": "exact-trace-packets-cubic-phase",
+      "title": "Exact Heisenberg trace packets and superpolynomial signed canonical-band ambiguity",
+      "source": {
+        "path": "spectral/exact_trace_packet_cubic_phase_ambiguity.md",
+        "sha256": "7c3ab9040e29c17f24e0e7bcbebf5fb6af36cc5195dfab933436bec58e488670"
+      },
+      "direct_internal_premises": [
+        "Odd-unweighted-secular-peaks companion §§1–3 for peak localization, root/Palm clock mixtures and elementary dephasing.",
+        "Canonical sampled one-sided squared tent: same normalized finite V_N as base project; exact Chebyshev–Newton expansion and Möbius mean independently derived here."
+      ],
+      "context_not_imported": [
+        "The non-Sine comparison uses only the defining sine Fourier-Gram triple factorial density. It does not import Sine Paley–Wiener or CUE sampling."
+      ],
+      "direct_external_leaves": [],
+      "claim": "Two deterministic comparison spectra at every sufficiently large odd N (including 41^n) have the same determinant, an exactly zero common trace prefix N/2−O(log²N), exact V_N=8/3, and raw complex trace differences O_A(N^(−A)) throughout the entire canonical band, yet their stationary root laws differ by an explicit bounded Palm gap witness. Both peak sets are within O(1/N) unfolded of one clock.",
+      "exclusions": "Not a Sine-vs-nonSine ambiguity at genuine native data; both limits are non-Sine, and other Heisenberg bands need not agree. Superpolynomial raw-trace agreement, not exact equality of each band trace.",
+      "formal_scope": "Kernel-checked (Lean 4.33.1 Std) exact frequency exclusion/coverage, prefix, parity and cleared energy/gap constants; formal Chebyshev series, analytic shape tuning and point-process convergence remain mathematical proofs plus independent checks.",
+      "author_numerics_and_lean": [
+        {
+          "path": "spectral/verify_cubic_trace_packet_and_calibration.py",
+          "sha256": "0e70f4410847ba4afcde91af118efacbc48c68c5bbba864a3c9cb93e292ff92c"
+        },
+        {
+          "path": "spectral/verify_cubic_trace_packet_and_calibration.log",
+          "sha256": "37fa34776023edc7d9be8feefed025f088601878ccc513670608524ce9578e61"
+        },
+        {
+          "path": "spectral/ExactSecularCubicPacketFinite.lean",
+          "sha256": "f66473fa596c70449e5f0a6545f5f6dd922b35bd77fc966722352cf7cd9aea4f"
+        },
+        {
+          "path": "spectral/ExactSecularCubicPacketFinite.log",
+          "sha256": "7b68cb8d9ce5747b20cd2b337abb7dd2ef733482b799e679449bea63b379f90f"
+        }
+      ],
+      "independent_analytical_review": [
+        {
+          "path": "audit/review-cubic-trace-packet-comparator.md",
+          "sha256": "630044ff08d6bfd19b56cfadcf562c42ef2f50ad9952374f745223b59019b9f4"
+        }
+      ],
+      "independent_numerical_replay": [
+        {
+          "path": "audit/verify_cubic_trace_packet_independent.py",
+          "sha256": "3b3d7d9c36f20e3a9b0c6125e18b5ec0b90ca90977d03a6d9a334a7166e143d4"
+        },
+        {
+          "path": "audit/cubic-trace-packet-independent.txt",
+          "sha256": "5593486eed50c397a6893d7a27067ca807cfce8a7561499e1404dd2eea002995"
+        }
+      ]
+    }
+  ]
+}
