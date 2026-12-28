@@ -1,5 +1,7 @@
 # Uniform polynomial count of exceptional quantum observations by localized return
 
+**Registry:** BGS-TRACE-2015. Scoped mathematical and finite verification; integrated exact-head checks remain required.
+
 **Scope.** This gives a power saving in the relative number of exceptional singular values of the actual chronological observation, including all Weyl frequencies. The alphabet and tensor degrees may grow with the dimension. The proof does not estimate a single nonidentity word's separation from the identity. It uses positive localized trace overlaps, classical mixing, and ordinary native Weyl calculus. It does not claim that every exceptional vector is a physical permutation or charge-paired.
 
 ## Theorem

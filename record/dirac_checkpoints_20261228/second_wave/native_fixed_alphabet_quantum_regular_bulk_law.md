@@ -1,5 +1,7 @@
 # Actual fixed-alphabet quantum bulk and the regular representation of the classical observation group
 
+**Registry:** BGS-TRACE-2010. Scoped mathematical and finite verification; integrated exact-head checks remain required.
+
 **Scope.** This is a fixed-alphabet quantum *spectral measure* theorem for the literal observations, not a norm gap on every exceptional vector. The exact balanced moment identification at fixed matching cosets applies to every admissible fixed odd \(K\ge3\), before any assumption of a classical gap. For sufficiently large fixed \(K\), the actual bulk gap is uniform over all cosets and affine labels, even if the cosets drift. No freeness or group presentation is assumed. The law concerns the actual observations of [TRACE-2001](native_fixed_residual_alphabet_discrete_group_barriers_and_conditional_gap_criterion.md), not the single deterministic unmarked word.
 
 ## 1. Statement
@@ -8,9 +10,9 @@ Fix \(K\) and odd \(N\to\infty\) with \(K\mid N\). For \(j=0,1,2\), let \(V_{j,N
 
 For fixed \(p,q\ge0\), \(p+q\ge1\), put \(d_N=N^{p+q}\), \(R_{p,q}(V)=V^{\otimes p}\otimes\bar V^{\otimes q}\). For each \(c=(c_0,c_1,c_2)\bmod K\) define the chronological observation projections in one comparison frame and their positive average:
 \[
- Q_{j,N}=K^{-1}\sum_{a=0}^{K-1}e_K(-c_ja)R_{p,q}(V_{j,N}^{a}),\qquad
- T_N=\tfrac13(Q_{0,N}+Q_{1,N}+Q_{2,N}),\qquad
- S_N=Q_{2,N}Q_{1,N}Q_{0,N}.
+ \begin{aligned}Q_{j,N}&=K^{-1}\sum_{a=0}^{K-1}e_K(-c_ja)R_{p,q}(V_{j,N}^{a}),\\
+ T_N&=\tfrac13(Q_{0,N}+Q_{1,N}+Q_{2,N}),\qquad
+ S_N=Q_{2,N}Q_{1,N}Q_{0,N}.\end{aligned}
 \]
 Thus \(S_N\) has the true two-step survival singular values (moving back the deterministic chronological unitaries leaves singular values unchanged). Define the group-side \(Q_{j,\Gamma},T_\Gamma,S_\Gamma\) by the same formulas with \(\lambda_\xi(g_j(\xi))\) in place of \(R_{p,q}(V_{j,N})\). When \(c=0\) the group average is \(\lambda_\xi(\mu_\xi)\), for \(\mu_\xi=(3K)^{-1}\sum_{j,a}\delta_{g_j(\xi)^a}\). All the group and finite-dimensional cyclic averages are orthogonal projections.
 
@@ -60,9 +62,9 @@ This is a fixed-word statement, not a trace estimate uniform in word length.
 
 If \(F=\mathrm{id}\) and \(\xi_N=\xi\) exactly, then \(F_N=\mathrm{id}\). By (3), the two primitive Weyl matrices \(X,Z\) have normalized HS commutators with \(C_N\) of size \(O_w(N^{-2})\). Write \(C_N=\sum_{\ell\bmod N} b_\ell W_\ell\) in the orthonormal one-body Weyls. Conjugation by each primitive Weyl is the corresponding coordinate character; thus
 \[
- \|[X,C_N]\|_{2,N}^2+\|[Z,C_N]\|_{2,N}^2
-  =\sum_\ell4\bigl(\sin^2(\pi\ell_1/N)+\sin^2(\pi\ell_2/N)\bigr)|b_\ell|^2
-  \ge 4\sin^2(\pi/N)\bigl(1-|\tau_N(C_N)|^2\bigr).                 \tag{6}
+ \begin{aligned}\|[X,C_N]\|_{2,N}^2+\|[Z,C_N]\|_{2,N}^2
+  &=\sum_\ell4\bigl(\sin^2(\pi\ell_1/N)+\sin^2(\pi\ell_2/N)\bigr)|b_\ell|^2\\
+  &\ge 4\sin^2(\pi/N)\bigl(1-|\tau_N(C_N)|^2\bigr).\end{aligned}\tag{6}
 \]
 The last step uses \(\sum |b_\ell|^2=1\) by unitarity, and \(b_0=\tau_N(C_N)\). The left side is \(O_w(N^{-4})\), so \(1-|\tau_N(C_N)|^2=O_w(N^{-2})\). An unspecified scalar relation phase may survive; no one-body tracial word identity is claimed. In balanced degree its phase cancels exactly, since for every word,
 \[
