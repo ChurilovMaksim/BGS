@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1919 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2004.**
-Доказано в заявленном объёме: 1848; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1924 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2009.**
+Доказано в заявленном объёме: 1853; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2009](mathematics/fixed-map/native_fixed_gap_fourth_moment_square_root_cayley_pair_window.md) | Native fixed-gap fourth-moment arithmetic reaches the square-root Cayley pair window | proved |
+| [BGS-TRACE-2008](mathematics/fixed-map/optimal_rank_one_doublet_susceptibility.md) | Optimal rank-one spectral doublet susceptibility and sharp Sine-two Palm scaling | proved |
+| [BGS-TRACE-2007](mathematics/fixed-map/native_blind_interval_signed_raw_graph_phase_loss.md) | Native unread-interval signed raw graph deletion and near-complete record phase blindness | proved |
+| [BGS-TRACE-2006](mathematics/fixed-map/native_short_closed_echo_full_local_pair_profile.md) | One short native closed conjugation echo reads the complete moving local pair profile | proved |
+| [BGS-TRACE-2005](mathematics/fixed-map/native_finite_alphabet_stable_classical_pair_gap.md) | Stable actual classical finite-alphabet observation gap and quantum low-Weyl exclusion | proved |
 | [BGS-TRACE-2004](mathematics/fixed-map/native_depth_rank_deletion_uniform_factorial_cayley_window.md) | Nearest-tooth depth-rank deletion enlarges the actual all-fixed-order Cayley factorial cluster window | proved |
 | [BGS-TRACE-2003](mathematics/fixed-map/native_weighted_stretched_log_filtered_echo_and_joint_scaled_bridge_design.md) | Explicit stretched-log weighted affine gap and joint independent Gaussian traces of genuinely scaled native bridges | proved |
 | [BGS-TRACE-2002](mathematics/fixed-map/native_explicit_stretched_log_signed_row_raw_congruence_deletion.md) | Explicit stretched-log signed mixed affine gap and near-full-logarithmic raw congruence-calendar deletion | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-1996](mathematics/fixed-map/native_full_polynomial_arithmetic_subgroup_signed_mixed_affine_gap.md) | Actual full polynomial arithmetic subgroup signed mixed affine gap for independent sign classes | proved |
 | [BGS-TRACE-1995](mathematics/fixed-map/native_independent_generator_phase_optimal_linear_factorial_rate.md) | Actual independent generator-phase optimal linear factorial and canonical conditional transport rate | proved |
 | [BGS-TRACE-1994](mathematics/fixed-map/native_bare_summed_cayley_cut_weak_cluster_stability.md) | Actual summed Cayley cut bare weak cluster stability at enlarged vanishing-coupling corridor | proved |
-| [BGS-TRACE-1993](mathematics/fixed-map/general_paired_common_flow_egorov_and_subpolynomial_native_alphabet.md) | General paired common-flow Egorov improved relative-scale error and native subpolynomial phase alphabet | proved |
-| [BGS-TRACE-1992](mathematics/fixed-map/native_bare_all_fixed_local_factorial_window.md) | Actual bare vanishing-coupling all-fixed factorial window and explicit 41-adic cluster process | proved |
-| [BGS-TRACE-1991](mathematics/fixed-map/native_general_cyclotomic_displacement_total_seam_and_exact_nonvanishing.md) | General fixed-order cyclotomic structural displacement total seam and exact retained nonvanishing | proved |
-| [BGS-TRACE-1990](mathematics/fixed-map/native_paired_sine_residual_and_all_polynomial_balanced_subgroup_gap.md) | Actual full balanced and unbalanced affine subgroup gap at every fixed polynomial spacing | proved |
-| [BGS-TRACE-1989](mathematics/fixed-map/native_supercritical_arithmetic_subgroup_squeezed_pair_gap_and_second_carrier.md) | Actual supercritical stable squeezed pairing subgroup gap and two-thirds echo endpoint | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

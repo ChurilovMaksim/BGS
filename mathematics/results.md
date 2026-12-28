@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+28 December Dirac first wave: Stable actual classical finite-alphabet observation gap and quantum low-Weyl exclusion; One short native closed conjugation echo reads the complete moving local pair profile; Native unread-interval signed raw graph deletion and near-complete record phase blindness; Optimal rank-one spectral doublet susceptibility and sharp Sine-two Palm scaling; Native fixed-gap fourth-moment arithmetic reaches the square-root Cayley pair window. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
 28 December twentyfourth wave: fixed-K discrete obstructions and individual Fourier elimination, explicit signed raw congruence monitors, joint weighted Gaussian bridge design and the depth-rank all-fixed-order factorial corridor. Native full signed target remains open; see exact scope in claims registry.
 
 
@@ -1215,7 +1217,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1919 registered claims: 1848 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1924 registered claims: 1853 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1382,7 +1384,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1809 claims)
+### TRACE family (1814 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3195,5 +3197,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2002` | **PROVED** | Explicit stretched-log signed mixed affine gap and near-full-logarithmic raw congruence-calendar deletion |
 | `BGS-TRACE-2003` | **PROVED** | Explicit stretched-log weighted affine gap and joint independent Gaussian traces of genuinely scaled native bridges |
 | `BGS-TRACE-2004` | **PROVED** | Nearest-tooth depth-rank deletion enlarges the actual all-fixed-order Cayley factorial cluster window |
+| `BGS-TRACE-2005` | **PROVED** | Stable actual classical finite-alphabet observation gap and quantum low-Weyl exclusion |
+| `BGS-TRACE-2006` | **PROVED** | One short native closed conjugation echo reads the complete moving local pair profile |
+| `BGS-TRACE-2007` | **PROVED** | Native unread-interval signed raw graph deletion and near-complete record phase blindness |
+| `BGS-TRACE-2008` | **PROVED** | Optimal rank-one spectral doublet susceptibility and sharp Sine-two Palm scaling |
+| `BGS-TRACE-2009` | **PROVED** | Native fixed-gap fourth-moment arithmetic reaches the square-root Cayley pair window |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
