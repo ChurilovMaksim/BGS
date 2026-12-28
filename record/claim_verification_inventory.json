@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "d4b6c9e77b263c6a2fc5c0f27ff20500f18acf38",
+  "source_blob_sha": "a245f4c3f423c292f01f08d3bbc814eb423248f1",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -8465,7 +8465,8 @@
         "analytic_proof",
         "author_check",
         "independent_review",
-        "finite_control"
+        "finite_control",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -8475,24 +8476,27 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 4,
         "verifiers": 2,
-        "formalization": 0
+        "formalization": 1
       },
       "evidence": [
         "evidence/executions/20261021/spectral-final/receipt.json",
         "record/audits/legacy_batch9_20261227/trace111116.md",
-        "evidence/executions/20261227/legacy_batch9/replay_legacy_trace111116.txt"
+        "evidence/executions/20261227/legacy_batch9/replay_legacy_trace111116.txt",
+        "record/audits/legacy_batch109_20261228/trace111-lean-draft.md"
       ],
       "verifiers": [
         "computations/verification/weighted_trace_hessian_checks.py",
         "computations/verification/replay_legacy_trace111116.py"
       ],
-      "formalization": [],
-      "ledger_status": "ANALYTIC AUTHOR PROOF + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "formalization": [
+        "formalization/Bgs/Trace111WeightedCurvature.lean"
+      ],
+      "ledger_status": "ANALYTIC AUTHOR PROOF + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27); ADDITIONAL CONSTITUENT LEAN DRAFT PENDING CI",
       "boundary": "Original parameter curve at t=0 and shrinking times on odd Pell dimensions; all weighted times and cross terms included. S_N(tau), H_diag and BGS remain open. Independent 2026-12-27 review: Independent Pell weighted curvature and repeated-time Hessian, t=0 and shrinking Pell interval only; explicit fixed-map model source.",
       "spof": "single_reviewer_author_check_only",
-      "spof_detail": "Independent scoped proof audit and separate finite controls. Independent Pell weighted curvature and repeated-time Hessian, t=0 and shrinking Pell interval only; explicit fixed-map model source.",
+      "spof_detail": "Independent mathematical proof and finite controls; additional narrow Lean source pending exact CI; entire analytic chain not formalized.",
       "other_weaknesses": [
         "no_finite_or_exact_control_layer",
         "single_verifier_implementation_only"
@@ -8506,7 +8510,8 @@
         "analytic_proof",
         "author_check",
         "independent_review",
-        "finite_control"
+        "finite_control",
+        "lean_formalization"
       ],
       "ledger_claimed_methods": [
         "analytic_proof",
@@ -8516,24 +8521,27 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 4,
         "verifiers": 2,
-        "formalization": 0
+        "formalization": 1
       },
       "evidence": [
         "evidence/executions/20261022/trace-closure/receipt.json",
         "record/audits/legacy_batch9_20261227/trace111116.md",
-        "evidence/executions/20261227/legacy_batch9/replay_legacy_trace111116.txt"
+        "evidence/executions/20261227/legacy_batch9/replay_legacy_trace111116.txt",
+        "record/audits/legacy_batch109_20261228/trace112-lean-draft.md"
       ],
       "verifiers": [
         "computations/verification/trace_closure_checks.py",
         "computations/verification/replay_legacy_trace111116.py"
       ],
-      "formalization": [],
-      "ledger_status": "ANALYTIC PROOF + ADVERSARIAL AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "formalization": [
+        "formalization/Bgs/Trace112WeightedTransfer.lean"
+      ],
+      "ledger_status": "ANALYTIC PROOF + ADVERSARIAL AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27); ADDITIONAL CONSTITUENT LEAN DRAFT PENDING CI",
       "boundary": "Density discrepancy <= epsilon_R m theta^(m-1) <= 8e-53 for every positive classical iterate of the actual fixed map. Quantum normalized trace <= C exp(Km) N^(-1/5), useful on a short logarithmic window; global spectral matching O(1/log N), not a microscopic law. Independent 2026-12-27 review: Independent uniform displacement density and short logarithmic quantum comparison; finite Pell modular kernel controls.",
       "spof": "single_reviewer_author_check_only",
-      "spof_detail": "Independent scoped proof audit and separate finite controls. Independent uniform displacement density and short logarithmic quantum comparison; finite Pell modular kernel controls.",
+      "spof_detail": "Independent mathematical proof and finite controls; additional narrow Lean source pending exact CI; entire analytic chain not formalized.",
       "other_weaknesses": [
         "no_finite_or_exact_control_layer",
         "single_verifier_implementation_only"
@@ -11245,7 +11253,7 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 8,
         "verifiers": 14,
         "formalization": 1
       },
@@ -11255,7 +11263,9 @@
         "evidence/executions/20261227/legacy_batch12/replay_legacy_trace170176.txt",
         "record/audits/legacy_batch96_20261227/trace173-fresh.md",
         "evidence/executions/20261227/legacy_batch96/trace173/README.md",
-        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt"
+        "evidence/executions/20261227/legacy_batch96/receipt_replay.txt",
+        "record/audits/legacy_batch109_20261228/trace173-complete.md",
+        "evidence/executions/20261228/legacy_batch109/trace173-complete/checkpoint_redecision.log"
       ],
       "verifiers": [
         "computations/verification/lineB/phase4/certify3.py",
@@ -11276,10 +11286,10 @@
       "formalization": [
         "formalization/Bgs/LineBPhase4.lean"
       ],
-      "ledger_status": "COMPUTER-ASSISTED PROOF: INDEPENDENT DIRECTED-ROUNDING RE-CERTIFICATION OF ALL 93/93 INTERVALS (REFEREE t9_cert.py, UNMODIFIED; ARB BALL ENVELOPES, NEXTAFTER OUTWARD ROUNDING, ARB OUTSIDE-BOX AND LATTICE TAIL; RUN AND CHECKED BY THE SECOND READER 2026-10-29; BLOCKER B1 CLOSED) + ANALYTIC FRAMEWORK BGS-TRACE-171/172; THE AUTHORS' SHARPER IEEE-FLOAT CONSTANTS (G1/G2 FIXED; ALL 93/93 INTERVALS RE-CERTIFIED WITH THE FIXED ENVELOPES (SAME FLOAT METHOD, RERUN 2026-10-29); LIBM <= 4 ULP HYPOTHESIS) ARE NOT COVERED BY THE DIRECTED-ROUNDING PROOF; PARTIAL INDEPENDENT HISTORICAL RE-AUDIT (fresh full certificate run outstanding); FRESH TARGETED CERTIFICATE SUPPLEMENT (2026-12-27)",
-      "boundary": "For every eta in [1, 81.57406988] (93 closed intervals I with shared endpoints) and every odd m >= 5: 1 - m sigma^2 eta^2/2 <= chi_m(eta) and |chi_m(eta)| <= C'_I rho'_I^{m-1} with the directed-rounding constants of the second-reader run (computations/verification/lineB/second_reader/logs/b1/b1_summary.json): rho'_I in [0.90000, 0.99982], C'_I <= 1.43e+07. The authors' sharper table (rho_I in [0.853, 0.99986], C_I <= 3.64e6; IEEE float with a-priori bound SAFE = 1 + 1e-9, libm exp/log <= 4 ulp) is a float certificate only and is not part of the proved statement. The upper bound is < 1 only for m >= m+(eta) (directed-rounding constants: about 1.2e+05 at eta = 1, 1e2-1e3 for most eta >= 15, at most 1.2e+05); it says nothing at m <= 13 nor, for eta <= 10, at the NSW-prime m of BGS-TRACE-168. eta in (81.6, 100] is not certified. Hypotheses of the directed-rounding proof: IEEE-754 binary64 round-to-nearest (outward rounding by nextafter; sparse mat-vec by the a-priori bound for nonnegative sums), python-flint/arb enclosures, and libm exp accurate to relative 1e-6 in the dropped-coefficient mass (a term <= 1e-29). Fresh 2026-12-27 certificate review partial; raw per-interval printed constants require conservative padding (rho+1e−7, C×1.000001) or outward serialization. Global rounded envelope within padded maxima under documented arithmetic assumptions; independent full Arb rerun outstanding. Independent 2026-12-27 review: Partial fresh archival certification audit: 372 stored subcases and exact 2232 ball envelopes, safe padded global maxima; no fresh complete Arb run, raw serialized numbers not literal outward bounds; explicit arithmetic assumptions and distinct threshold for 2mχ. Fresh audit supplement: Fresh directed-rounding Arb checks of both archived extreme intervals and hardened max-rho check; all strict padded bounds survive. Entire 93-interval fresh run remains outstanding; no full CA/Lean promotion.",
+      "ledger_status": "COMPUTER-ASSISTED PROOF: INDEPENDENT DIRECTED-ROUNDING RE-CERTIFICATION OF ALL 93/93 INTERVALS (REFEREE t9_cert.py, UNMODIFIED; ARB BALL ENVELOPES, NEXTAFTER OUTWARD ROUNDING, ARB OUTSIDE-BOX AND LATTICE TAIL; RUN AND CHECKED BY THE SECOND READER 2026-10-29; BLOCKER B1 CLOSED) + ANALYTIC FRAMEWORK BGS-TRACE-171/172; THE AUTHORS' SHARPER IEEE-FLOAT CONSTANTS (G1/G2 FIXED; ALL 93/93 INTERVALS RE-CERTIFIED WITH THE FIXED ENVELOPES (SAME FLOAT METHOD, RERUN 2026-10-29); LIBM <= 4 ULP HYPOTHESIS) ARE NOT COVERED BY THE DIRECTED-ROUNDING PROOF; COMPLETE FRESH INDEPENDENT HISTORICAL RE-CERTIFICATION (2026-12-28; 93/93 intervals, 372/372 subcases; original arithmetic premises)",
+      "boundary": "For every eta in [1, 81.57406988] (93 closed intervals I with shared endpoints) and every odd m >= 5: 1 - m sigma^2 eta^2/2 <= chi_m(eta) and |chi_m(eta)| <= C'_I rho'_I^{m-1} with the directed-rounding constants of the second-reader run (computations/verification/lineB/second_reader/logs/b1/b1_summary.json): rho'_I in [0.90000, 0.99982], C'_I <= 1.43e+07. The authors' sharper table (rho_I in [0.853, 0.99986], C_I <= 3.64e6; IEEE float with a-priori bound SAFE = 1 + 1e-9, libm exp/log <= 4 ulp) is a float certificate only and is not part of the proved statement. The upper bound is < 1 only for m >= m+(eta) (directed-rounding constants: about 1.2e+05 at eta = 1, 1e2-1e3 for most eta >= 15, at most 1.2e+05); it says nothing at m <= 13 nor, for eta <= 10, at the NSW-prime m of BGS-TRACE-168. eta in (81.6, 100] is not certified. Hypotheses of the directed-rounding proof: IEEE-754 binary64 round-to-nearest (outward rounding by nextafter; sparse mat-vec by the a-priori bound for nonnegative sums), python-flint/arb enclosures, and libm exp accurate to relative 1e-6 in the dropped-coefficient mass (a term <= 1e-29). Fresh 2026-12-27 certificate review partial; raw per-interval printed constants require conservative padding (rho+1e−7, C×1.000001) or outward serialization. Global rounded envelope within padded maxima under documented arithmetic assumptions; independent full Arb rerun outstanding. Independent 2026-12-27 review: Partial fresh archival certification audit: 372 stored subcases and exact 2232 ball envelopes, safe padded global maxima; no fresh complete Arb run, raw serialized numbers not literal outward bounds; explicit arithmetic assumptions and distinct threshold for 2mχ. Fresh audit supplement: Fresh directed-rounding Arb checks of both archived extreme intervals and hardened max-rho check; all strict padded bounds survive. Entire 93-interval fresh run remains outstanding; no full CA/Lean promotion. Update 2026-12-28: the formerly outstanding full fresh computer-assisted run is completed; all 93 intervals and 372 subcases pass exact independent redecision, rho <= 0.9998197909970698 and C <= 14296316.75616885. Original conservative certified bounds and declared arithmetic premises retained. No full analytic Lean or literal BGS closure.",
       "spof": "unformalized_analytic_chain",
-      "spof_detail": "Fresh directed-rounding Arb checks of both archived extreme intervals and hardened max-rho check; all strict padded bounds survive. Entire 93-interval fresh run remains outstanding; no full CA/Lean promotion.",
+      "spof_detail": "Complete fresh CA-fp/Arb 93/93 intervals re-certification; explicit original model assumptions. Not whole Lean.",
       "other_weaknesses": [
         "fresh_full_Arb_matrix_replay_outstanding"
       ],
@@ -68509,12 +68519,14 @@
       "id": "BGS-TRACE-1809",
       "title": "Actual dyadic torsion-cycle phase gaps, spectator uniformity and sharper independent subset-clock intersection pairing",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Literal tau, N=41^n, any fixed M=2^s with M tau≤10^-8. Positive sublattice Fejér norm localization to S_M, exact cut images in disjoint destination torsion balls, true Q piece cycle, weighted first exit phased markers, finite cyclic DFT of both positive moduli, primitive nonzero-trace elimination of nonzero dyadic phases. Phase-uniform c_M/log N extends to arbitrary finite spectator unitary by spectral decomposition. Given supplied s fixed local subset-clock approximate eigenconditions with intersection exactly one opposite-sign pair, TRACE1298 extraction + spectator yields scalar distance O(log N*(primitive collective defects + supplied clock defects + N^-β)), no common frame or independent Q_A condition. Degree2 selected pair clock and total clock excludes complementary candidate at c/log. Does not infer a subset clock from arbitrary near-total cluster, no arbitrary growing M or near-total gap/pin law.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-dyadic-sublattice-spectator-clock-intersection-arithmetic.md",
-        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-dyadic-sublattice-spectator-clock-intersection-deck.md"
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-dyadic-sublattice-spectator-clock-intersection-deck.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_dyadic_sublattice_intersection.py"
@@ -68523,7 +68535,7 @@
         "formalization/Bgs/NativeDyadicClockIntersectionFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 5,
         "verifiers": 1,
         "formalization": 1
       },
@@ -68541,18 +68553,21 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1810",
       "title": "Exact finite-log sine-window independent pair-clock coherence cost and leading classical nonpair obstruction",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Actual fixed tau, degree two, any true opposite-sign pair A. Exact sine-taper Fourier phase windows J, integrated unit norm and μ_J=4sin²(π/2(J+1)) pair residual, homogeneous actual s=1 intersection pairing estimate. Integrated collective projection defect cost exact Σ_l,j a_j²||((R^A_{B^-jl})*R_l^A−I)X||² from covariance, no growing-l symbol approximation. Necessarily ≥c/log²N at J=C logN for complementary common near-modes with global defects o(1/log), using projected one-copy scalar/traceless gap; no upper proved. Actual leading classical TRACE1293 nonpaired joining κ has no fixed half-torsion pair difference by marginal ergodicity/translation Fourier exclusion, sine-square averaged independent pair character cost positive in classical ordered limit. Not arbitrary quantum near-charge gap, no quantum realization asserted by this source, no product-of-probabilities claim or pinned law.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-pair-clock-window-dense.md",
-        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-pair-clock-window-commutator-cost-arithmetic.md"
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-pair-clock-window-commutator-cost-arithmetic.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_pair_clock_window.py"
@@ -68561,7 +68576,7 @@
         "formalization/Bgs/NativePairClockWindowFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 5,
         "verifiers": 1,
         "formalization": 1
       },
@@ -68579,18 +68594,21 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1811",
       "title": "Actual phase-uniform projective one-copy anchor gap and product-tensor exclusion",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary fixed-holonomy Q,R_(7,0),R_(0,1). On traceless one-copy HS, independent arbitrary scalar phases ζ,α1,α2 have uniform summed residual ≥c/log N. Exact covariance and finite fixed-word multiplication force the phases near four sign characters; positive left/right matrix moduli and nonzero normalized native traces exclude every nontrivial sign. For fixed r, normalized pure product operator tensors have distance to scalar tensor line O_r(log N times actual collective clock-and-anchor residual), hence Haar-complementary product tensors exhibit logarithmic joint gap. Near-product variant includes explicit norm perturbation error. No arbitrary entangled near-charge, collective all-sector or pin conclusion; fixed strength constants only.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-projective-anchor-and-product-tensor-gap-arithmetic.md",
-        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-projective-anchor-and-product-tensor-gap-gibbs.md"
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-projective-anchor-and-product-tensor-gap-gibbs.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_projective_anchor_product.py",
@@ -68600,7 +68618,7 @@
         "formalization/Bgs/NativeProjectiveAnchorFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 5,
         "verifiers": 2,
         "formalization": 1
       },
@@ -68618,13 +68636,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1812",
       "title": "Actual quantum realization of atomless nonpair joining with full diffuse near-zero Floquet charge law",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary two-copy Q=Ad(U_N⊗U_N) and true holonomies R_l. Exact auxiliary unitaries V_N on H_N⊗H_N realize every invariant self-joining of product physical area with equal conjugacy total as a normalized vector X_N=vec(V_N)/N satisfying qualitative common-clock and all fixed-winding defects→0, exact same-sign pair densities I/N² and one-leg I/N. For distinguished actual atomless relatively-independent conditional same-sum joining of TRACE1293, every noncommon independent integer endpoint shift sends its Husimi limit off original total-zero support by conditional atomlessness and finite torus fibers. Exact product Egorov plus PSD coherent cutoff separation implies full Floquet eigenangle coordinate distribution Haar on theta1+theta2−theta3−theta4=0. All repeated labels and shrinking individual pair matchings mass→0; project/normalize into actual four-distinct NONZERO charge common phase window width w_N→0 preserving all limits and exact orthogonality to full stationary eigenspace. Separate physical true broad P0 complementary normalized projection also retains all qualitative limits and near-clock residual; not simultaneous exact spectral-and-mask intersection. Product TRACE1442 tower proof has no stage-rate; no o(log^-C N) defects, no full N-dependent polynomial frame or polylog contraction conclusion. V_N auxiliary, not literal powers or spectral functions, no pinned BGS law. Separate exact uniform growing-window companion: positive pair-window coherence cost on actual diffuse qualitative nonpair near-modes for ANY J_N→∞, via fixed-k clock shift and true pair conjugation, also separately projected charge/broad modes; no residual-rate or polylog gap inference.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
@@ -68633,7 +68652,11 @@
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-polynomial-schmidt-companion-alt.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-polynomial-schmidt-neumann.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-uniform-window-cost-alt.md",
-        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-uniform-window-cost-exterior.md"
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-realized-nonpair-uniform-window-cost-exterior.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log",
+        "mathematics/fixed-map/native-realized-nonpair-uniform-window-cost-obstruction.md",
+        "mathematics/fixed-map/native-realized-nonpair-polynomial-schmidt-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_quantum_nonpair_joining.py",
@@ -68646,7 +68669,7 @@
         "formalization/Bgs/NativeUniformPairWindowFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 11,
         "verifiers": 3,
         "formalization": 3
       },
@@ -68664,13 +68687,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1813",
       "title": "Actual bounded operator-Schmidt-rank collective joint gap by finite character-cycle stabilization",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary two-copy balanced clock/anchor action. For fixed operator Schmidt bound K and true unit Haar-complementary vector, summed joint residual at arbitrary unit clock phase and fixed unphased anchors is at least c_K/log^4 N by reduced square-root spectral cut, finite-dimensional approximate commuting character stabilization, exact periodic torsion model and actual true moving Weyl aperture escape. Separate exact periodic-cycle companion strengthens to c_K/log^2 N by exactly periodic left/right positive moduli, phase-uniform native one-copy gap and primitive nonzero normalized trace test, without moving-tube telescope. Constants depend on fixed K. Does not imply rank restriction or a full gap for arbitrary entangled near-charge clusters. No all-deck or pinned BGS inference. Stronger separately audited quadratic compression companion yields sharp c_D/log N uniform fixed-dimensional traceless subspace leakage and actual fixed-r joint defect for bounded one-factor rank and positive traceless weight, including all single-factor bounded-rank Haar-complementary vectors. Optimal order in rank-at-most-D sense by rank-one examples, no growing full gap.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
@@ -68678,7 +68702,11 @@
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-periodic-cycle-gibbs.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-sharp-logarithmic-companion-arithmetic.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-sharp-logarithmic-deck.md",
-        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-sharp-log-and-quantitative-schmidt-neumann.md"
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-sharp-log-and-quantitative-schmidt-neumann.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log",
+        "mathematics/fixed-map/native-bounded-schmidt-sharp-logarithmic-companion.md",
+        "mathematics/fixed-map/native-bounded-schmidt-periodic-cycle-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_bounded_schmidt_collective_gap.py",
@@ -68689,7 +68717,7 @@
         "formalization/Bgs/NativeQuadraticCompressionFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 10,
         "verifiers": 2,
         "formalization": 2
       },
@@ -68707,13 +68735,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1814",
       "title": "Actual inverse-power near-mode operator-Schmidt delocalization with explicit growing-rank stability",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Literal physical tau, N=41^n, actual traceless one-copy Q and primitive holonomies tensored by arbitrary finite spectator unitaries; summed joint defect D, sigma=op norm of reduced square root, K=ceil(4/sigma^2). Uniform explicit K^{3/2}D+N^{-gamma} >= c K^{-7} lambda^{-10K}/log^2 N by finite character polar/Hall stabilization, exact periodic-cycle rounding, and both moduli trace test. For D=O(N^{-a}) largest reduced eigenvalue <=C_a/log N. On true complementary balanced two-copy vectors remove scalar factor sectors using one-copy gap, then for either opposite-sign pairing or side Schmidt operator density entropy >=loglog N-O_a(1), exact rank at least c_a log N. No arbitrary entangled near-cluster monitored gap, no rate of qualitative nonpair realization, no pin BGS. Separate exact companion improves fixed subspace leakage to η+N^{-κ/2}≥c K^{-3}λ^{-3K}/log N for every nonzero traceless subspace dim≤K, uniform constants; η≥c′ K^{-3}λ^{-3K}/logN for K≤κlogN/(12logλ). Arbitrary finite spectator effective cutoff K=ceil(4/||sqrtρ||_op²) yields K^{3/2}D+N^{-κ/2}≥same lower bound; true finite rank K₀ leakage c K₀^{-9/2}λ^{-3K₀}/logN in its range, fixed positive traceless weight included by normalized projection. Quadratic compression internal error, Hall matching, uniform periodic hyperbolic pseudo-orbit Green inverse and favorable cycle date averaged positive moduli; no growing physical holonomy words. D=o(log^-1 N) forces maximal Schmidt weight→0 for substantial traceless factor, inverse-power D forces O(1/logN) with entropy floor. Does not preclude diffuse high-rank genuine modes or yield arbitrary higher-copy joint/monitored gap or pin.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
@@ -68721,7 +68750,10 @@
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quantitative-schmidt-delocalization-inverse-power-arithmetic.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quadratic-shadowed-schmidt-delocalization-deck.md",
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-quadratic-shadowed-schmidt-delocalization-neumann.md",
-        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-quadratic-quantitative-dense.md"
+        "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/audit-native-bounded-schmidt-quadratic-quantitative-dense.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log",
+        "mathematics/fixed-map/native-quadratic-shadowed-schmidt-delocalization.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_quantitative_schmidt_delocalization.py",
@@ -68732,7 +68764,7 @@
         "formalization/Bgs/NativeQuadraticShadowSchmidtFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 9,
         "verifiers": 2,
         "formalization": 2
       },
@@ -68750,20 +68782,25 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1815",
       "title": "Exact scalar-compatible deck covariance, actual generic-clock trace-phase equidistribution, angular twirl and charged representation HS comparison at fixed physical strength",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Actual chosen ordinary integer-Weyl matrix return B_m(x)W_Jh, all real beta including literal N*tau. Exact scalar translation covariance and canonical-even parity sign, R^m mod41 order5 plus lift. Individual stabilizer K_m gives cyclic scalar order 41^(s_m−v(h))_+; conditional phase of nonzero trace invariant/relative against scalar-conjugation invariant events. Same coset projective spectrum laws; generic 5∤m one coset, exact equal projective spectrum laws across all h, but no selected pin. Uniform deck marking charge-k test bound O(p^(2v_p(k)) log²N/N) canonical, without logs even, all m. Generic scalar independent of starting x_0 and even-gauge W1 O(n/N); canonical weak circle convergence; LW nonzero trace every generic fibre at nonzero algebraic beta. Actual one-copy tightness uses TRACE1613 fixed Heisenberg band/clock corridor; no uniform integrability/radial law. Companion every bounded conjugation-invariant angular-Lipschitz test with constant L: actual uniform deck law vs independent scalar Haar twirl O(L log2N/sqrtN) canonical and O(L/sqrtN) even via weighted p-adic harmonics and squared-Fejer positive kernel. No arbitrary x-dependent phase gauge, pinned law, Haar gaps, BGS, total variation against continuous matrix law, or radial/projective Haar conclusion. Additional all-m/all-strength uniform marked deck ordinary homogeneous scalar-charge k nonzero representation moment: optional bounded scalar/conjugation-invariant G, normalized Hilbert--Schmidt expectation norm≤C||G||∞ p^(2v_p(k)) log²N/N canonical, without logs even, exact orthogonal Weyl-conjugate character projection and square-root coset gain. Normalized Schatten-r interpolation r≥2, defining representation ordinary op bound O(log²N/sqrtN) fixed charge±1. Generic m p∤k even exact HS factor1/N. No ordinary full op norm for arbitrary growing reps or balanced moment control.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-scalar-deck-symmetry-angular-twirl-neumann.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-scalar-deck-symmetry-angular-twirl-deck.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-compatible-charged-hilbert-schmidt-neumann.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-compatible-charged-hilbert-schmidt-deck.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-compatible-charged-hilbert-schmidt-deck.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log",
+        "mathematics/fixed-map/native-compatible-charged-hilbert-schmidt-companion.md",
+        "mathematics/fixed-map/native-compatible-angular-twirl-uniform-companion.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_compatible_scalar_deck_symmetry.py",
@@ -68775,7 +68812,7 @@
         "formalization/Bgs/NativeChargedCosetFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 9,
         "verifiers": 3,
         "formalization": 2
       },
@@ -68793,18 +68830,21 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1816",
       "title": "Actual nonpair equal-holonomy relation fails local stable and unstable line porosity, including specified paired-shift quotients",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Literal physical native Anosov F, hF=Lh, actual equal signed conjugacy sum S, four-distinct point. Actual smooth local stable or unstable arcs mapped by h^-1 of two opposite signed same-shore displacements; monotone arclength-sum reparam gives nonconstant Lipschitz rectifiable curve within arbitrarily small nonpair neighborhoods. Tangent segment uniformly o(r) distance at every small r defeats every fixed all-lines porosity constant. Specified linear paired-shift quotient kernel meets moving outgoing plane trivially, so survives either quotient. Entire S slices/projections containing curve and finite relaxed holonomy/broad-aperture classical survivor supersets only; no claim about state-dependent supports, all nonlinear/directional reductions, any actual Fourier gap failure or quantum mode. Cohen 2025 Theorem1.1 and §1.2, Dyatlov–Jézéquel and Jin–Zhang–Zhang primary sources comparison only, not invoked to prove obstruction.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-nonpair-leaf-line-porosity-neumann.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-nonpair-leaf-line-porosity-exterior.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-nonpair-leaf-line-porosity-exterior.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_nonpair_leaf_line_porosity.py"
@@ -68813,7 +68853,7 @@
         "formalization/Bgs/NativeNonpairLeafPorosityFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 5,
         "verifiers": 1,
         "formalization": 1
       },
@@ -68830,13 +68870,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1817",
       "title": "Actual logarithmic nonpair broad quasimodes and high-dimensional near-lossless singular sector with polynomial winding and Schmidt spread",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Literal physical tau=10^-80, N=41^n, actual ordinary two-copy Q=Ad(U_N⊗U_N) and true holonomies R_l. Quantitative finite packet localization at physical radius N^-1/100 for signed dates ≤4 c logN via actual C^8 Weyl Egorov/Duhamel and AW comparison, explicit bi-Hölder self-return cap C λ^|m| r^(2α²), coherent product packet covariance of actual atomless same-sum ν with op≤N^-2, sine common phase 1 filter H=floor(c logN), proper Gaussian selection. Actual P(I−Π) complementary unit X has true common and broad residual O(1/logN), subcritical polynomial |l|∞≤N^a winding inverse-power defects (not full design), all individual one-leg trace-flatness, diffuse nonpair Husimi ν, full additive hyperplane Haar angle law plus noncommon independent date coefficients power-small through fixed c logN and pair arc cap O(1/logN); no microscopic phase law. Both opposite pair Schmidt rank ≥c N/log²N and entropy liminf/logN≥1, no exact same-sign quantum pair flatness of Gaussian pure sample. Actual uniform all-date physical exterior covariance power-small, free/monitored telescope gives norm→1 through full 2H. Positive compressed form H² clock + N^η sum growing-winding full residual squares + N^η L_m yields true linear complementary subspace rank≥N²/(2H) on which every vector common defect O(1/logN), growing winding square sum inverse-power and near-unit true broad survival at 2H; true singular values, not eigenvalues. No assertion diffuse measures all subspace vectors, no exact simultaneous four-distinct near-charge/hard-mask projection preserving rate, no superlogarithmic survival, no arbitrary collective gap, no pinned BGS law. TRACE1286 earlier localized log upper credited; new diffuse/high-rank/singular-sector combination.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/README.md",
@@ -68847,7 +68888,11 @@
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-logarithmic-packet-filter-uniform-phase-and-purity-deck.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-uniform-phase-purity-and-bilateral-entropy-neumann.md",
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-bilateral-conditional-entropy-gibbs.md",
-        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-bilateral-conditional-entropy-nearcubic-monitor-rank-alt.md"
+        "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-bilateral-conditional-entropy-nearcubic-monitor-rank-alt.md",
+        "record/audits/legacy_batch109_20261228/trace18091817.md",
+        "evidence/executions/20261228/legacy_batch109/trace1809-1817/logs/independent.log",
+        "mathematics/fixed-map/native-logarithmic-packet-filter-uniform-phase-and-purity-companion.md",
+        "mathematics/fixed-map/native-bilateral-conditional-entropy-nearcubic-monitor-rank.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_logarithmic_nonpair_packet_filter.py",
@@ -68859,7 +68904,7 @@
         "formalization/Bgs/NativeLogarithmicPacketFilterCompanionsFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 9,
+        "evidence": 13,
         "verifiers": 3,
         "formalization": 2
       },
@@ -68876,7 +68921,8 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1818",
@@ -69647,13 +69693,15 @@
       "id": "BGS-TRACE-1836",
       "title": "Sharp unit-circle shifted singular count without logarithmic prefactor loss by coloring native histories",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Actual hard monitored four-endpoint operator at fixed coupling. For every fixed sufficiently large b, uniformly over |z|=1, the count of singular values of D-zI at most b/log N is comparable by constants to N^(4-pi*c/(2b)), c=(log lambda)D2/2. Bounded-degree phase-space coloring removes the log-squared lower prefactor from TRACE1835. No limiting prefactor, complex eigenvalue lower bound, or unmonitored form-factor law.",
       "evidence": [
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/colored_edge_finite_and_lean_receipt.txt",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_colored_two_sided_jordan_clock.md",
-        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md"
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_colored_edge.py"
@@ -69662,7 +69710,7 @@
         "formalization/Bgs/HardMonitorColoredEdgeFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 6,
         "verifiers": 1,
         "formalization": 1
       },
@@ -69679,19 +69727,22 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1837",
       "title": "Phase-uniform interior Jordan-clock count and oscillatory, critical and evanescent Robin crossover",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Uniformly on each fixed r0<=|z|<=1, r0>0, and a sufficiently short logarithmic clock T, the actual shifted singular count at the least singular value of the length-T Jordan shift minus |z|I is comparable to N^4 exp(-cT). For |z|=exp(-alpha/log N), alpha>=0, threshold b/log N with fixed b>0, and strict interior calibrated time t(alpha,b)<a, the count is comparable to N^(4-c*t(alpha,b)); oscillatory, critical and evanescent branches are stated in the proof. Not a Jordan normal form, a uniform result near zero, or an algebraic resonance count.",
       "evidence": [
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/robin_clock_finite_and_lean_receipt.txt",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_colored_two_sided_jordan_clock.md",
-        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md"
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_robin_clock.py"
@@ -69700,7 +69751,7 @@
         "formalization/Bgs/HardMonitorRobinClockFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 6,
         "verifiers": 1,
         "formalization": 1
       },
@@ -69718,26 +69769,70 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1838",
       "title": "Full compact annular Jordan clock and exterior resolvent-floor counting transition",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Same calibrated two-sided shifted singular count on each fixed compact annulus 0<r0<=|z|<=r1 through and beyond the unit circle, in a short log clock. At fixed r>1 the window r-1+b/(log N)^2 gives N^(4-pi*c*sqrt(r/(2*(r-1)*b))) up to constants when its calibrated time is strictly within the corridor. With |z|=exp(-alpha/log N)>1 and fixed alpha<0, b>|alpha| uses the quadrant-II atan2 clock, while 0<b<=|alpha| gives zero at b/log N. The contraction floor can have equality; no general spectral exclusion at the exact floor, no eigenvalue count or unmonitored result.",
       "evidence": [
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/exterior_clock_finite_and_lean_receipt.txt",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_colored_two_sided_jordan_clock.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_exterior_floor.md",
-        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md"
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/prior_work_jordan_clock.md",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_exterior_clock.py"
       ],
       "formalization": [
         "formalization/Bgs/HardMonitorExteriorClockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control",
+        "float_numerics"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
+    },
+    {
+      "id": "BGS-TRACE-1839",
+      "title": "Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "boundary": "For every phase zeta, the count of real eigenvalues of Re(conj(zeta)D) at least cos(pi/(T+1)) is comparable to N^4 exp(-cT) in the short-clock corridor. At y=1-b/(log N)^2 and pi/sqrt(2b)<a it is comparable to N^(4-pi*c/sqrt(2b)). After arbitrary subspace deletions of sufficiently small comparable size the full closed disk of radius y persists in the numerical range; every boundary point has exact maximal scalar-compression rank of that order. Compression means SDS=wS, not an invariant space, and the counted eigenvalues belong to the Hermitian part, not to D.",
+      "evidence": [
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/numerical-range_finite_verification.md",
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_quadrature_scalar_compressions.md",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_grothendieck_numerical_range_scalar_compressions.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/HardMonitorNumericalRangeFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 5,
@@ -69758,56 +69853,21 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1839",
-      "title": "Sharp directional Hermitian edge, deletion-resistant numerical range and exact scalar compressions",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For every phase zeta, the count of real eigenvalues of Re(conj(zeta)D) at least cos(pi/(T+1)) is comparable to N^4 exp(-cT) in the short-clock corridor. At y=1-b/(log N)^2 and pi/sqrt(2b)<a it is comparable to N^(4-pi*c/sqrt(2b)). After arbitrary subspace deletions of sufficiently small comparable size the full closed disk of radius y persists in the numerical range; every boundary point has exact maximal scalar-compression rank of that order. Compression means SDS=wS, not an invariant space, and the counted eigenvalues belong to the Hermitian part, not to D.",
-      "evidence": [
-        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
-        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/numerical-range_finite_verification.md",
-        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_quadrature_scalar_compressions.md"
-      ],
-      "verifiers": [
-        "computations/verification/verify_grothendieck_numerical_range_scalar_compressions.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/HardMonitorNumericalRangeFinite.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 3,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review",
-        "lean_formalization",
-        "finite_control",
-        "float_numerics"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs",
-        "partial_lean_finite_steps_only"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1840",
       "title": "Full spatial matrix-ball universality and optimal directional finite-rank resilience of the monitored compression",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "At either directionally calibrated radius y of TRACE1839, every k-by-k complex target of norm at most y is an exact one-step spatial compression V*DV for all k up to a sufficiently small fixed multiple of its edge multiplicity M. This still holds after arbitrary subspace deletion and arbitrary-magnitude additive perturbation of ranks at most small multiples of M. The maximal universal size is comparable to M. For every phase the inclusive count changes by at most rank R; the minimum unrestricted perturbation rank making that directional support strictly below y equals its count, and if contractivity is required the cost is between that count and twice it. Not dynamics, powers, an invariant copy, or an eigenvalue law for D.",
       "evidence": [
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/README.md",
         "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/matricial-ball_finite_verification.md",
-        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_exact_matricial_ball.md"
+        "evidence/research/grothendieck_colored_jordan_clock_and_matrix_range_20261227/audit_exact_matricial_ball.md",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_exact_matricial_ball_universality.py"
@@ -69816,7 +69876,7 @@
         "formalization/Bgs/HardMonitorMatricialBallFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 5,
         "verifiers": 1,
         "formalization": 1
       },
@@ -69834,19 +69894,22 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1841",
       "title": "Actual native static-exterior radial resolvent and Gram trace-norm transfer and equivalent Palm occupancy test",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "All carriers and real radial h<=1/2 exact rank≤2d normalized resolvent comparison and trace-norm Grams; native O(sqrt(h+1/logN)) normalized error. Fixed pin ordinary unnormalized one-body partial trace including scalar E_I gives equivalent UI and rank-o(N) nonconcentration. No actually established UI, sharp local-count bound, or native form factor. Dependency attribution clarified: the uniform centered quantum diagonal compression is supplied by TRACE1363, not the separate classical TRACE1351. This is premise/citation review only, not a full fresh audit of this result.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-static-occupancy-stationary-sparse-holonomy.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-replay.txt",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_static_exterior_occupancy.py"
@@ -69855,7 +69918,7 @@
         "formalization/Bgs/StaticExteriorOccupancyGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 6,
         "verifiers": 1,
         "formalization": 1
       },
@@ -69872,19 +69935,22 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1842",
       "title": "Actual stationary partial-match incidence and centered stationary nuclear distance for all carriers",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Native simple eigenphases produce partial injective matching for any carrier; uniform one-body stationary marginal operator discrepancy ≤2sqrt(epsilon_N)+C epsilon_N+1/N=o(1) from individual TRACE1388, not aggregate rate. At eta=1 exact stationary nuclear distance 2||H_c||_1, and positive nonstationary marginal UI equivalence. No actual UI, no individual epsilon_N rate and no claims for all near-resonance pairs.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-static-occupancy-stationary-sparse-holonomy.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-replay.txt",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_static_exterior_occupancy.py"
@@ -69893,7 +69959,7 @@
         "formalization/Bgs/StaticExteriorOccupancyGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 6,
         "verifiers": 1,
         "formalization": 1
       },
@@ -69910,13 +69976,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1843",
       "title": "Sparse spectral-amplitude minimax UI and conditional positive recentered single-ray transfer, with explicit parity endpoint holonomy",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Deterministic Palm UI iff quadratic-bin UI iff every bounded mean-square-vanishing spectral amplitude has vanishing canonical norm iff sparse signed amplitudes do. Distinct 1829 comparator pins opposite UI even with bounded total collision cap and static inputs. Explicit two-ended actual parity-ray geometry, compensated operator limits, fixed-cutoff semiclassical action/QE, exact signed sinc² aggregate gain and parity damping constants, with corrected ordinary coefficients. Conditional single-ray positive transfer on native UI only. Prior TRACE369/374 and earlier full-pair endpoint work credited; no first general endpoint or QE result, no microscopic trace error or actual UI/BGS.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
@@ -69925,7 +69992,11 @@
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/holonomy-finite-replay.txt",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/holonomy-lean-replay.txt",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/holonomy-provenance.md"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/holonomy-provenance.md",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log",
+        "mathematics/fixed-map/recentered-single-ray-occupancy.md",
+        "mathematics/fixed-map/recentered-holonomy-symbol-and-qe.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_static_exterior_occupancy.py",
@@ -69936,7 +70007,7 @@
         "formalization/Bgs/NativeHolonomyParityGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 11,
         "verifiers": 2,
         "formalization": 2
       },
@@ -69953,20 +70024,23 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1844",
       "title": "Deterministic logarithmic overcrowding bound from disjoint pre-Heisenberg prefix and native positive regularized logarithmic determinant",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Exact dyadic inequality Σ n_B² log₂⁺(n_B/128) ≤4096 Σ_{m<N/4}|p_m|²/m; order-N prefix sufficient for Palm UI, not necessary even with bounded bin occupancies. Native trace log of interior full adjoint and centered static exterior additive O(N/logN); isolated tiny gap need not force large regularized energy. Boundary discriminant route credited TRACE795; no actual native prefix/negative logdet upper.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-static-occupancy-stationary-sparse-holonomy.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_pinned_prefix_energy.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/subheisenberg-replay.txt",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt",
+        "record/audits/legacy_batch109_20261228/trace18361844.md",
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_subheisenberg_energy.py"
@@ -69975,6 +70049,87 @@
         "formalization/Bgs/StaticExteriorOccupancyGuard.lean"
       ],
       "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
+    },
+    {
+      "id": "BGS-TRACE-1845",
+      "title": "Actual fixed-ray exponential diagonal tail and weak pre-Heisenberg harmonic-prefix criterion for positive marked transfer",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "boundary": "Literal fixed j and parity p: exp(c log N |diagonal error|²) averaged over actual eigenbasis bounded using two finite logarithmic cutoffs, positive frame and Gibbs pressure; conditional root-energy error O(sqrt((1+P_N/N)/logN)), weak P_N=o(NlogN) suffices and is not UI. Prior TRACE915 row-load and TRACE1042 smooth subprincipal UI credited; no actual weak-prefix estimate, signed band limit, independent rays, nor growing-label tail. Separate 1848 finite calibration only, not part of this theorem.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_pinned_subgaussian_prefix.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-replay.txt",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_endpoint_prefix.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ActualEndpointPrefixGuard.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
+    },
+    {
+      "id": "BGS-TRACE-1846",
+      "title": "Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "boundary": "For arbitrary spectra including multiplicities, E_theta comparable to N+P_K at fixed K/N>0; every K≤N bound with log(1+N/K) × (N²/K+P_K) sharp even for simple vanishing-prefix comparators. At real native carrier W antiunitarily conjugation symmetric, determinant positive and relative O(1/logN) against universal order-N floor. Native bounded prefix criterion necessary/sufficient for radial determinant size, sufficient not necessary for UI; missing upper remains.",
+      "evidence": [
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_prefix_radial_cauchy_schur.md",
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
+      ],
+      "verifiers": [
+        "computations/verification/verify_prefix_abel_radial_extremizers.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PrefixAbelEnergyFinite.lean"
+      ],
+      "receipt_counts": {
         "evidence": 5,
         "verifiers": 1,
         "formalization": 1
@@ -69992,93 +70147,21 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1845",
-      "title": "Actual fixed-ray exponential diagonal tail and weak pre-Heisenberg harmonic-prefix criterion for positive marked transfer",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "Literal fixed j and parity p: exp(c log N |diagonal error|²) averaged over actual eigenbasis bounded using two finite logarithmic cutoffs, positive frame and Gibbs pressure; conditional root-energy error O(sqrt((1+P_N/N)/logN)), weak P_N=o(NlogN) suffices and is not UI. Prior TRACE915 row-load and TRACE1042 smooth subprincipal UI credited; no actual weak-prefix estimate, signed band limit, independent rays, nor growing-label tail. Separate 1848 finite calibration only, not part of this theorem.",
-      "evidence": [
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_pinned_subgaussian_prefix.md",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-replay.txt",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt"
-      ],
-      "verifiers": [
-        "computations/verification/verify_native_endpoint_prefix.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/ActualEndpointPrefixGuard.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 4,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review",
-        "lean_formalization",
-        "finite_control"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs",
-        "partial_lean_finite_steps_only"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1846",
-      "title": "Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "For arbitrary spectra including multiplicities, E_theta comparable to N+P_K at fixed K/N>0; every K≤N bound with log(1+N/K) × (N²/K+P_K) sharp even for simple vanishing-prefix comparators. At real native carrier W antiunitarily conjugation symmetric, determinant positive and relative O(1/logN) against universal order-N floor. Native bounded prefix criterion necessary/sufficient for radial determinant size, sufficient not necessary for UI; missing upper remains.",
-      "evidence": [
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_prefix_radial_cauchy_schur.md",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt"
-      ],
-      "verifiers": [
-        "computations/verification/verify_prefix_abel_radial_extremizers.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/PrefixAbelEnergyFinite.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 3,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review",
-        "lean_formalization",
-        "finite_control"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs",
-        "partial_lean_finite_steps_only"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1847",
       "title": "Sharp all-radius Abel extremizers by a Cauchy determinant and Schwarz prefixes",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Exact weighted support q lower energy E≥L_q, and finite vanishing-prefix upper E≤L_K, equality even one radius iff equally weighted regular clock. Additional L_q≥L_N only for q≤N, automatic integer multiplicity (not arbitrary positive real masses). Simple comparison supremum when divisibility, strict inequality when nondivision without uniform gap. Classical Cohn-Kumar universal optimality credited background only; self-contained Cauchy/Schur proof. Native universal radial lower floor, not actual missing upper or BGS. Ordinary integer-weight N-point lower floor and regular-clock equality already follow by integrating TRACE-007 and TRACE-1138; TRACE-1219 explicitly credits those antecedents. The added scope is the weighted q-atom version, self-contained finite Cauchy proof, exact zero-prefix upper extremizer/equality and simplicity/divisibility analysis, with native static transfer as in TRACE-1548.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_prefix_radial_cauchy_schur.md",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_prefix_abel_radial_extremizers.py"
@@ -70087,7 +70170,7 @@
         "formalization/Bgs/PrefixAbelEnergyFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 5,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70104,19 +70187,22 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1848",
       "title": "Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Literal n<=24: 12.2<P/N<14.1; n=25 bound <264 from exact bare multiplicities and intrinsic unwrapped phase transport, fixed coupling only finite scope, not extrapolated. Exact bare τ=0 full tower harmonic/radial constants; separately the same determinant-prefix-compatible nonnative 1829 surgery has P_N/(NlogN)→b/2. No native weak-prefix proof; finite n=33 different transport context TRACE1600 only.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-finite-native-prefix.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-replay.txt",
-        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt"
+        "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_endpoint_prefix.py"
@@ -70125,7 +70211,7 @@
         "formalization/Bgs/ActualEndpointPrefixGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 6,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70142,20 +70228,23 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1849",
       "title": "Genuine unitary-moment top-mode obstruction and fixed primitive-polarization native holonomy gap",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "A genuine monomial/Haar ensemble has an exact one-copy Haar moment, a rank-three two-copy moment with a unique, highly delocalized, slow complementary mode and no Heisenberg decay. It is not the native map. The actual two winding tests exclude every integral primitive polarization template of size at most N^beta, beta<1, with no arbitrary-basis, full-spectrum, or unmonitored implication. Historical TRACE1290 already noted the equal-index obstruction in isolation.",
       "evidence": [
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/monomial_native_finite_verification.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
-        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_monomial_native_polarization.py"
@@ -70164,7 +70253,7 @@
         "formalization/Bgs/MonomialNativePolarizationFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 7,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70181,20 +70270,23 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1850",
       "title": "Quantitative native coherence obstruction for two intersecting pair translations and partial matching of dephasing-soft edges",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For any four-leg density and any two nontrivial finite physical displacement subgroups, the sum of two true fixed-winding deficits, one-leg loss and the two overlapping pair-twirl trace losses is at least (tau/3000)^2/24 eventually. Soft edges form a matching; all finite stabilizer collision templates, even noncyclic, and incoherent sectors are excluded from jointly vanishing tests. Actual TRACE1812 complementary qualitative modes obstruct a dephasing bridge; no fixed-rate gap follows.",
       "evidence": [
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/overlapping_pair_twirl_verification.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
-        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_overlapping_pair_twirl.py"
@@ -70203,7 +70295,7 @@
         "formalization/Bgs/OverlappingPairTwirlFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 7,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70220,20 +70312,23 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1851",
       "title": "Actual moving monomial bases, all-fixed-degree Haar-subtracted collision quasimodes and a large column subspace",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "A single moving one-body basis gives genuine tracial monomial dynamics and diagonal sampling for every fixed continuous observable. Its Haar-subtracted collision template is a qualitative quasimode and in degree two nearly lies in the true broad range; fixed-degree Haar weight N/binom(N+k-1,k). The column-phase family gives nearly linear multiplicity with no explicit decay clock. No four-distinct or same-sign Haar law for the collision template and no monitored eigenvalue asserted.",
       "evidence": [
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/moving_monomial_collision_verification.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
-        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_moving_monomial_collision.py"
@@ -70242,7 +70337,7 @@
         "formalization/Bgs/MovingMonomialCollisionFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 7,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70259,20 +70354,23 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1852",
       "title": "All-phase commuting product quasimodes with exact flat complete same-sign marginals and almost quadratic hard-complementary capacity",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "At divisible Rokhlin height h tending to infinity arbitrarily slowly, every sampled phase has exactly N^k/h-N^(k-1) orthogonal actual unitary products with exact universal Haar orthogonality and exact flat complete same-sign marginals. They approximate any moving phase and have direct-pair independent area Husimi law. In degree two a positive spectral cutoff transfers almost N^2/b(N) true hard-complementary directions for every prescribed b(N) tending to infinity. Only o(1) defects; projected arbitrary superpositions need not stay products or flat, and no algebraic eigenvalues follow.",
       "evidence": [
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/README.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/all_phase_commuting_products_verification.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/prior_credit_and_elementary_monomial_facts.md",
         "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_pressure_1849_1852.md",
-        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md"
+        "evidence/research/grothendieck_moving_polarization_coherence_20261227/audit_four_native_coherence_candidates.md",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_all_phase_commuting_products.py"
@@ -70281,7 +70379,7 @@
         "formalization/Bgs/AllPhaseCommutingProductsFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 7,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70298,20 +70396,24 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1853",
       "title": "Sharp native all-phase logarithmic one-body and pure-product quasimode scale with almost maximal diagonal-product capacity",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For fixed k, every phase, epsilon>0 and winding exponent alpha below b_tau minus one half, an at least N^(k-epsilon)-dimensional Haar-complementary space has a basis of k traceless products, whole-space temporal residual O(1/log N), and polynomially small uniform winding defect. The sharp matching lower at each phase is known on individual products, not arbitrary superpositions. True broad-aperture transfer only for k=2, with no eigenvalue count, flat or unitary factors, unrestricted two-copy lower or unmonitored law.",
       "evidence": [
         "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/README.md",
         "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/orbit_packed_logarithmic_verification.md",
         "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_logarithmic_orbit_packed_product_quasimodes.md",
         "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_native_logarithmic_orbit_packing_checkpoint.md",
-        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_product_scale_and_disjoint_physical_colors.md"
+        "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_product_scale_and_disjoint_physical_colors.md",
+        "record/audits/legacy_batch109_20261228/trace18451853.md",
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log",
+        "mathematics/fixed-map/orbit_packed_sharp_pure_product_scale.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_logarithmic_orbit_packing.py"
@@ -70320,7 +70422,7 @@
         "formalization/Bgs/OrbitPackedProductQuasimodesFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70337,20 +70439,24 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1854",
       "title": "Sharp native all-phase pure-product scale on superlinear winding libraries and a same-vector tight-frame separation",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For any fixed winding exponent below 1+epsilon_0 from TRACE1313, each prescribed phase has polynomially many native mixed-cell directions with whole-space temporal residual O(1/log N), polynomial winding defect, and true degree-two broad hard transfer. Every fixed balanced degree has a product-basis space of mutually disjoint traceless physical colors, with the prior logarithmic lower only on individual products. The same spaces have mean squared winding defect at least 2-o(1) for the actual larger near-one-design library. No general two-copy or entangled lower, algebraic resonances, flat unitary factors or unmonitored form factor.",
       "evidence": [
         "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/README.md",
         "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/superlinear_mesoscopic_verification.md",
         "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/audit_superlinear_winding_mesoscopic_all_phase_sieve.md",
         "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/audit_product_scale_and_disjoint_physical_colors.md",
-        "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/audit_superlinear_sieve_and_product_sector.md"
+        "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/audit_superlinear_sieve_and_product_sector.md",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
+        "mathematics/fixed-map/sharp_product_sector_orthogonal_physical_cells.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_superlinear_mesoscopic_sieve.py"
@@ -70359,7 +70465,7 @@
         "formalization/Bgs/SuperlinearMesoscopicSieveFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70376,19 +70482,22 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1855",
       "title": "One spatial code for a native logarithmic window of positive powers",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For each fixed short clock 0<alpha<a, m=floor(alpha log N), ell=floor(3m/4), p=floor(m/8), multiplicity M at least a constant times N^(4-c alpha). Each target contraction with (p+1)k<=M has a single code for its actual positive powers through p, with explicit sine autocorrelation filter and polynomially small error. For fixed strict norm bound rho<1 and k<=M, one code has unfiltered polynomial accuracy. Not an invariant copy, mixed-word theorem, unitary target at unweighted fractional horizon, or statement about the spectrum or unmonitored form factor.",
       "evidence": [
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/simultaneous-power_finite_verification.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_simultaneous_power_compressions.md",
-        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/prior_work_exact_power_compressions.md"
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/prior_work_exact_power_compressions.md",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_simultaneous_power_compressions.py"
@@ -70397,7 +70506,7 @@
         "formalization/Bgs/HardMonitorPowerWindowFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 6,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70415,13 +70524,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1856",
       "title": "Exact joint power compressions to the logarithmic radial margin and true native defect registers",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "At the TRACE1855 clock and full k<=M, one code per target gives exact actual powers through p for every norm at most exp(-20/ell); all contractions admit exact positive sine-calibrated moments. A scalar phase test proves a radial obstruction of the same inverse-logarithmic order at that capacity, not a sharp radial constant. A separate complete proof extracts mutually orthogonal outgoing native registers on the same code, approximately isometrically transporting finite Schaeffer histories in ambient norm. No invariance, equality of mixed target words, eigenvalues, or unmonitored law.",
       "evidence": [
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
@@ -70430,7 +70540,10 @@
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/true_defect_registers_verification.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_true_native_defect_registers.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/prior_work_exact_power_compressions.md",
-        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md"
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
+        "mathematics/fixed-map/hard-monitor-true-defect-registers.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_exact_power_moments.py",
@@ -70441,7 +70554,7 @@
         "formalization/Bgs/HardMonitorDefectRegistersFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 10,
         "verifiers": 2,
         "formalization": 2
       },
@@ -70459,18 +70572,21 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1857",
       "title": "Harmonic collapse of all short adjoint words on one buffered native subspace",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "On a native subspace of dimension ell*M all adjoint words of length <=p and equal signed displacement differ in ambient norm by a polynomially small error, simultaneously, and are near-isometric there. Exact positive/negative moments of each radial-margin target can be realized on one code, with mixed words approximating the harmonic displacement moment, not the generally different product word in B,B*. Exact sine-calibration covers unrestricted contraction norms. This is not target *-homomorphism, invariance, or an eigenvalue statement.",
       "evidence": [
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/harmonic_mixed_words_verification.md",
-        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_harmonic_mixed_words.md"
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_harmonic_mixed_words.md",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_harmonic_mixed_words.py"
@@ -70479,7 +70595,7 @@
         "formalization/Bgs/HardMonitorHarmonicMixedWordsFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 5,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70497,19 +70613,22 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1858",
       "title": "The full normalized block Toeplitz moment body and sharp horizon-dependent native minimax order",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For 1<=h<=p and k<=K comparable at its top to N^(4-c alpha), every normalized positive matrix Toeplitz moment history admits exact geometric and exact sine-calibrated realization by one physical isometry. The native spatial range is contained in the full moment body. Their Hausdorff distance in the maximum operator norm is Theta((h/log N)^2) uniformly for k in a fixed top fraction of K, with an upper bound for all k<=K. These tuples need not be matrix powers. Neither native algebraic resonances nor a convexity assertion for the native range follow.",
       "evidence": [
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/toeplitz_body_minimax_verification.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_toeplitz_body_sharp_minimax.md",
-        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md"
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_toeplitz_body_minimax.py"
@@ -70518,7 +70637,7 @@
         "formalization/Bgs/HardMonitorToeplitzMinimaxFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 6,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70536,20 +70655,23 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1859",
       "title": "All-horizon native moment bracket and the exact mesoscopic dimension-clock coefficient",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For t=log(N^4/k)/c in the strict short corridor t0<=t<=a-prime log N, at every finite h the full Toeplitz-body to native-range Hausdorff distance is bracketed, up to power-small native error, by finite scalar trigonometric extrema with degrees t+O(1) and t-O(1). Uniformly for t tending to infinity and h=o(t), its leading term is (pi^2/2)(h/t)^2, including fixed h=1 and moving multiplicity k. For h>=t+C the distance is 1 up to power-small error. No exact transition profile for fixed intermediate h/t, native nilpotence, eigenvalue law or unmonitored form factor.",
       "evidence": [
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/all_horizon_moment_resolution_verification.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_all_horizon_pinned_independent.md",
-        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_all_horizon_moment_resolution.md"
+        "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_all_horizon_moment_resolution.md",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_all_horizon_moment_resolution.py"
@@ -70558,7 +70680,7 @@
         "formalization/Bgs/HardMonitorAllHorizonFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 7,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70576,18 +70698,22 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1860",
       "title": "Actual short sparse-lag arithmetic conditioning and growing-width primary carry removal",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For unchanged literal N=41^n, all positive m and full G_m[41^infinity], fixed coefficient mass B and span ≤eps_B m: nonzero polynomial primary preimage union has exponentially small true rooted product mass and exact conditional full-Bloch mean difference. Growing full-period lag budgets with finite kernel price, and short-span rank-two map count, give O(exp(-g m/(2B))) under explicit B≤kappa N² and logarithmic count budgets, near-linear short-span coefficient growth. Prior TRACE680 primary lifting and support cap TRACE1154 credited; extra high-order preimages, not only primary-grid. No general prime-to-41 or dense signed cancellation, native scalar upper or BGS.",
       "evidence": [
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/README.md",
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_late_native_scalar_carry_and_primitive_log.md",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_arithmetic_conditioning_finite_and_lean_receipt.txt"
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_arithmetic_conditioning_finite_and_lean_receipt.txt",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
+        "mathematics/fixed-map/native_growing_relation_width_and_carry_suppression.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_arithmetic_conditioning.py"
@@ -70596,7 +70722,7 @@
         "formalization/Bgs/NativeArithmeticConditioningFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 6,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70613,18 +70739,21 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1861",
       "title": "Mixed-conductor arithmetic removal through sparse polynomial pullback at arbitrary prime support",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For actual G_m, finite lag list l1 budget B, test nonzero outputs of toral order ≤Q and total finite-kernel price K: true positive rooted mass ≤ C K exp(Cm/N²)[(1+80exp(-gτ floor(m/t)/B))^t−1], t=2J, 5^J>3Q². Explicit conductor/kernel tradeoffs include fixed-B log-width and Q≤exp(c m/log m), also arbitrary prime support and 5∤m. Old P=1 bounded-denominator block count credited; no subgroup conditioning of mixed order set, no high-order complement or actual native weak-prefix upper.",
       "evidence": [
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/README.md",
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_late_native_scalar_carry_and_primitive_log.md",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_mixed_and_signed_carry_finite_and_lean_receipt.txt"
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_mixed_and_signed_carry_finite_and_lean_receipt.txt",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_mixed_and_signed_carry.py"
@@ -70633,7 +70762,7 @@
         "formalization/Bgs/NativeMixedCarryFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 5,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70650,20 +70779,24 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1862",
       "title": "Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Actual full rooted W6 ordinary carry σ up to γm/log(2N), γ≤.001, all m≤2N: after-inner-sign total O(N^(-1/γ)); same true termwise harmonic mass log ∼γD N loglogN/log N on m<DN, D≤2, also 5∤m. Every cyclic binary v=(1,-1) word realized, including boundary; support counts between binomial and 80^k binomial. Prior signed low-support kernel and earlier compact-band Hellinger lower credited. Full invariant-fibre Parseval gives typical relative exp[-(1/2-o(1)) k log(m/k)] in m/log N≪k≪m, not absolute dense deletion. After specified actual removals Abel floor forces extensive signed residual and Fejér gives some m<(1+ω)N+1 with residual ≥(ω/(1+ω)-o(1))N, not necessarily m<N/4. Unit-bounded masks only after x sum, not arbitrary base-root masks. Dense remainder, native weak prefix and BGS open.",
       "evidence": [
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/README.md",
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_late_native_scalar_carry_and_primitive_log.md",
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_full_prefix_sparse_dense_survival.md",
         "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_mixed_and_signed_carry_finite_and_lean_receipt.txt",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_dense_sphere_finite_and_lean_receipt.txt"
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/native_dense_sphere_finite_and_lean_receipt.txt",
+        "record/audits/legacy_batch109_20261228/trace18541862.md",
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
+        "mathematics/fixed-map/native_full_prefix_sparse_and_dense_sphere_cancellation.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_mixed_and_signed_carry.py",
@@ -70672,50 +70805,6 @@
       "formalization": [
         "formalization/Bgs/NativeMixedCarryFinite.lean",
         "formalization/Bgs/NativeDenseSphereFinite.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 5,
-        "verifiers": 2,
-        "formalization": 2
-      },
-      "methods": [
-        "analytic_proof",
-        "exact_identity",
-        "independent_review",
-        "lean_formalization",
-        "finite_control"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs",
-        "partial_lean_finite_steps_only"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1863",
-      "title": "Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
-      "boundary": "Literal fixed coupling and exact common original chronological cut J=floor(N/25), delta=e^(-.71N): strong total-jump Dyson weight, TRACE741 fixed 3+3 trim on verified bigger aperture, common-cut all-Bloch Parseval gives sqrt(s) cutoff error for clustered carry family size s≤(q+1)(m+1)^(2q) A0^K. Actual after-root l1 signed exp(-cm) on macroscopically many active slots: full alphabet 12% and binary 70% for m≤2N including distinct-primitive ground selected root masks; full 30% strict pre-Heisenberg rooted only, 19% primitive-ground yes; q≤.005m/log(2N). Polynomial clock capped active entropy gives exp(-c min(m,N)); all cases have genuine exponential positive W mass, fixed positive density on macroscopic bands including 5∤m. Prior signed long-blank union, low support and small-cut three-edge trim explicitly credited. Selected primitive contribution fractional root-mask /m², not whole geometric pair on one eligible root. No generic dense or unequal-period correlation, arbitrary root masks, native weak prefix or BGS. Whole selected strict prefix after reducing interval budget to rho_A has O_A(N^-A), or single rho(N)=1/(200 loglog(3N)) gives exp[-c log N loglog N]; nonempty only m≥log(2N)/rho, macro positive-density subclass persists. At 30% rooted only, 19% primitive as above.",
-      "evidence": [
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/README.md",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_positive_density_clustered_carry_cancellation.md",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_positive_density_clustered_carries.md",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-carry-replay.txt",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-carry-lean.txt",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-full-prefix-replay.txt",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-full-prefix-lean.txt",
-        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_clustered_carry_full_prefix_corollary.md"
-      ],
-      "verifiers": [
-        "computations/verification/verify_native_positive_density_clustered_carry.py",
-        "computations/verification/verify_native_clustered_full_prefix.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/ClusteredCarryFinite.lean",
-        "formalization/Bgs/ClusteredCarryFullPrefixFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 8,
@@ -70735,20 +70824,71 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
+    },
+    {
+      "id": "BGS-TRACE-1863",
+      "title": "Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "boundary": "Literal fixed coupling and exact common original chronological cut J=floor(N/25), delta=e^(-.71N): strong total-jump Dyson weight, TRACE741 fixed 3+3 trim on verified bigger aperture, common-cut all-Bloch Parseval gives sqrt(s) cutoff error for clustered carry family size s≤(q+1)(m+1)^(2q) A0^K. Actual after-root l1 signed exp(-cm) on macroscopically many active slots: full alphabet 12% and binary 70% for m≤2N including distinct-primitive ground selected root masks; full 30% strict pre-Heisenberg rooted only, 19% primitive-ground yes; q≤.005m/log(2N). Polynomial clock capped active entropy gives exp(-c min(m,N)); all cases have genuine exponential positive W mass, fixed positive density on macroscopic bands including 5∤m. Prior signed long-blank union, low support and small-cut three-edge trim explicitly credited. Selected primitive contribution fractional root-mask /m², not whole geometric pair on one eligible root. No generic dense or unequal-period correlation, arbitrary root masks, native weak prefix or BGS. Whole selected strict prefix after reducing interval budget to rho_A has O_A(N^-A), or single rho(N)=1/(200 loglog(3N)) gives exp[-c log N loglog N]; nonempty only m≥log(2N)/rho, macro positive-density subclass persists. At 30% rooted only, 19% primitive as above.",
+      "evidence": [
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/README.md",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_positive_density_clustered_carry_cancellation.md",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_positive_density_clustered_carries.md",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-carry-replay.txt",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-carry-lean.txt",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-full-prefix-replay.txt",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/clustered-full-prefix-lean.txt",
+        "evidence/research/grothendieck_actual_signed_scalar_carries_20261227/audit_clustered_carry_full_prefix_corollary.md",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
+        "mathematics/fixed-map/clustered_carry_full_prefix_corollary.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_positive_density_clustered_carry.py",
+        "computations/verification/verify_native_clustered_full_prefix.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ClusteredCarryFinite.lean",
+        "formalization/Bgs/ClusteredCarryFullPrefixFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 11,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "exact_identity",
+        "independent_review",
+        "lean_formalization",
+        "finite_control"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1864",
       "title": "Sharp critical harmonic matched transport and finite native n=33 cap",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "General unfolded N-angle arrays and circular reference count ≤ |I|+B, same mass-preserving matching: D_P²/N ≤ (558J+198B)W, mixed RMS/L1 bound, growing cutoff criterion under reference discrepancy and squared-bin constraints. Native tower gives bare B=8n+1; true single common-seam n=33 matching yields P_U/N<9500, finite cap only. Sharp logarithmic loss for cluster foil, bounded-mean bare comb transport not a Sine route. No actual growing-displacement tail established or BGS. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/independent-analytic-review.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/check_critical_prefix_transport.py"
@@ -70757,7 +70897,7 @@
         "formalization/Bgs/CriticalPrefixTransportFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 7,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70773,13 +70913,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1865",
       "title": "Exact centered spectral winding variance and sharp critical harmonic interpolation",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Arbitrary finite unitary including multiplicity: S2=2π²(V+1/12), exact centered staircase displacement law, P/N≤C min(V,√V(1+log(2+√V))); corresponding Abel root bound above clock floor. Weak harmonic prefix follows if S2=o((log N/loglog N)^2). Sharp small/large variance orders and nonnative nonconverse. Actual S2 premise unproved; no native microscopic law. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
@@ -70787,7 +70928,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/coherence/winding_variance_finite_and_lean_receipt.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/independent-analytic-review.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/check_winding_variance_interpolation.py"
@@ -70796,7 +70939,7 @@
         "formalization/Bgs/WindingVarianceFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70812,13 +70955,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1866",
       "title": "Bandlimited winding highpass across a positive density clock",
       "state": "verification-pending",
-      "ledger_status": "VERIFICATION-PENDING: recovered/provisional or external mapping not yet fully reviewed",
+      "ledger_status": "VERIFICATION-PENDING: recovered/provisional or external mapping not yet fully reviewed; INDEPENDENT REVIEW OF CONDITIONAL IMPLICATION ONLY (2026-12-28); NATIVE HIGH-TAIL PREMISE PENDING",
       "boundary": "For uniformly bounded positive f of mass N, prefix/Abel normalized square-root discrepancy relative density energies bounded by C(1+√Ψ(T_f)). Exact low-mode projection if 2∑_{m≤K}|p_m|≤(1−c)N gives tail-only T_K=∑_{m>K}|p_m|²/m². Native TRACE113 supplies logarithmic low-mode cap, not high-tail bound. Conditional sufficient weak-prefix criterion, no native limit. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
@@ -70827,7 +70971,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/final-append/root/highpass_winding_literature_context.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/final-append/spectral/audit_bandlimited_winding_highpass.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/final-append/independent-analytic-review.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/check_bandlimited_winding_highpass.py"
@@ -70836,14 +70982,15 @@
         "formalization/Bgs/BandlimitedWindingFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 9,
         "verifiers": 1,
         "formalization": 1
       },
       "methods": [
         "analytic_proof",
         "finite_control",
-        "lean_formalization"
+        "lean_formalization",
+        "independent_review"
       ],
       "unevidenced": false,
       "spof": "unformalized_analytic_chain",
@@ -70851,13 +70998,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+      "risk_reassessment": "PARTIAL_NATIVE_PREMISE_PENDING",
+      "spof_detail": "Conditional implication checked, native high-tail bound unproved; no promotion."
     },
     {
       "id": "BGS-TRACE-1867",
       "title": "Counting-staircase equivalence for native bare-hierarchy growing matching and Planck log",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Exact signed staircase/quantile graph law arbitrary spectra; on bare 41^n hierarchy true CLT variance 28/5 and subGaussian tails, equivalence of growing matching-tail and centered staircase-tail criteria. Uniform fixed-p single-Planck-radius imaginary-log boundary reverse comparison; p>2 γ<p−1 Lp premise suffices for weak prefix. Native n=30 (13.057,13.624), n=31 (9.075,18.421), n=32 [0,207.112) finite P_U/N caps. Nonnative strong native-prefix determinant/eigenbasis occupancy comparator; no bound on actual growing tail. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
@@ -70865,7 +71013,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/counting-staircase-replay.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/independent-analytic-review.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/replay_counting_staircase.py"
@@ -70874,7 +71024,7 @@
         "formalization/Bgs/CountingStaircaseGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70890,13 +71040,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1868",
       "title": "Literal primitive-ground one-copy Planck logarithm and matched L²/L⁴ sectors",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Literal fixed tau, N=41^n, actual W6 phases: O(1) L²/L⁴ deletion of proper repeats and transverse singletons; m sum primitive |α|²=1+O(e^(−cm)); selected exact matched moments logN+O(1) and 2log²N+O(logN), not whole moments. Weak-prefix suffices with primitive squared norm o((logN/loglogN)^2), growing tail with fourth o((logN/loglogN)^3). Actual sparse-lag distinct-geometry deletion O(1); nonnative rephase preserves full matched library and actual short traces but has much larger log norms. Rank-one/deep Krylov additive constant log norm transfer. No generic unmatched signed bounds, full W6 asymptotic or BGS. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
@@ -70904,7 +71055,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/independent-analytic-review.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/audit_recovered_w6_and_clark.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/replay_primitive_log_clark.py"
@@ -70913,7 +71066,7 @@
         "formalization/Bgs/PrimitiveLogMatchedGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70929,13 +71082,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1869",
       "title": "Dimension-free regularized Clark mean and exact physical Krylov transfer",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; RECOVERED PROVENANCE AND FRESH CONSTITUENT CHECKS; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Universal rank-one log ratio H^p bound, coefficient-square bound π²/2 (non-optimal), normalized harmonic/Abel square-root differences; genuine native logarithmic Krylov companion additive o(1). Uniform Clark mean deficit conditional criterion for regularized pinned weak/strong prefix, not boundary discriminant; matching native scalar window and exact uniform-seed Gram still permits nonnative large mean. No native mean upper, pin limit or BGS. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
@@ -70944,13 +71098,56 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/follow-up/pinned/pinned-staircase-w6-final-evidence.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/audit_recovered_w6_and_clark.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/fresh-supplements/1869/MANIFEST.json",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/check_regularized_clark_transfer.py"
       ],
       "formalization": [
         "formalization/Bgs/RegularizedClarkTransferFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
+    },
+    {
+      "id": "BGS-TRACE-1870",
+      "title": "Sharp topological entropy of centered carry intervals and signed physical cancellation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "boundary": "Native L,tau,N=41^n. Exact full carry language count C λ^K incl all seam strata and matching one-window positive mass. Common total-jump cutoff .17N, exact rectangular no alias, global Parseval sqrt-cardinality, clean 1/120. Full alphabet active e<log120/(log120+H) through5N selected post-root l1, fixed macro alternative. Distinct primitive ground only rooted-mask fraction with e<1/2−10^-68/H. No full distributed complement or BGS. Recovered source provenance: explicitly reserved checkpoint ID.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/native_topological_cluster_entropy_finite_and_lean_receipt.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/audit_topological_entropy_clustered_winding.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_topological_cluster_entropy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTopologicalClusterFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 7,
@@ -70969,51 +71166,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
-    },
-    {
-      "id": "BGS-TRACE-1870",
-      "title": "Sharp topological entropy of centered carry intervals and signed physical cancellation",
-      "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
-      "boundary": "Native L,tau,N=41^n. Exact full carry language count C λ^K incl all seam strata and matching one-window positive mass. Common total-jump cutoff .17N, exact rectangular no alias, global Parseval sqrt-cardinality, clean 1/120. Full alphabet active e<log120/(log120+H) through5N selected post-root l1, fixed macro alternative. Distinct primitive ground only rooted-mask fraction with e<1/2−10^-68/H. No full distributed complement or BGS. Recovered source provenance: explicitly reserved checkpoint ID.",
-      "evidence": [
-        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
-        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
-        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/native_topological_cluster_entropy_finite_and_lean_receipt.txt",
-        "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/audit_topological_entropy_clustered_winding.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
-      ],
-      "verifiers": [
-        "computations/verification/check_native_topological_cluster_entropy.py"
-      ],
-      "formalization": [
-        "formalization/Bgs/NativeTopologicalClusterFinite.lean"
-      ],
-      "receipt_counts": {
-        "evidence": 5,
-        "verifiers": 1,
-        "formalization": 1
-      },
-      "methods": [
-        "analytic_proof",
-        "finite_control",
-        "lean_formalization",
-        "independent_review"
-      ],
-      "unevidenced": false,
-      "spof": "unformalized_analytic_chain",
-      "other_weaknesses": [
-        "scoped_not_full_bgs",
-        "partial_lean_finite_steps_only"
-      ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1871",
       "title": "Actual native p23 clean Weyl contraction via exact symbol moments",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Literal coupling and exact non-scalar no-alias clean aperture, removed norm ≤.01: Q23TQ23^-1≤1e−13, condition number (8R)^46, exact 32-term symbol and dyadic reverse factor 9. Native selected rooted clustered 94% active full through3.8N, strict pre-Heisenberg active fractions below .94439; binary97.5% through5N with distinct primitive ground cap. Full alphabet primitive cap separate, no generic dense complement or unprojected quantum contraction. p7/p20/p21 alternatives companions within same claim. Recovered source provenance: explicitly reserved checkpoint ID.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
@@ -71025,7 +71185,12 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/audit/native-clean-p21-replay.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/audit/native-clean-p21-lean.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/coherence/audit_clean_p21_type_separated_steps.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
+        "mathematics/fixed-map/native_clean_type_sensitive_schur_alternate.md",
+        "mathematics/fixed-map/native_clean_twenty_one_type_separated_schur.md",
+        "mathematics/fixed-map/native_clean_seven_power_contraction.md"
       ],
       "verifiers": [
         "computations/verification/replay_clean_high_power.py",
@@ -71038,7 +71203,7 @@
         "formalization/Bgs/NativeCleanTwentyOneFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 10,
+        "evidence": 15,
         "verifiers": 3,
         "formalization": 3
       },
@@ -71054,13 +71219,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1872",
       "title": "Whole geometric primitive pair excision via alignment quotient entropy",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Native whole ordered distinct least-period geometric pair with coefficient one if any eligible rooted alignment, arbitrary choice of a SINGLE eligible displacement-orbit label (not arbitrary pairwise marks). Exact relative-alignment conversion and extra repeated-hit multiplicity. One contiguous active arc near1/2 threshold; multi-arc loglog calendar near1/3 all clocks, near2/5 odd, (P−1)/(2P−1) least prime ≥P, strict margins. Counts and selected signed l1 through5N, true positive contrast. No generic distributed complement or BGS. Recovered source provenance: explicitly reserved checkpoint ID.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
@@ -71069,7 +71235,10 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/coherence/multi_arc_quotient_finite_and_lean_receipt.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/audit/audit_whole_geometric_primitive_pair_cluster_excision.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/fourth-wave/follow-up/audit/audit_relative_alignment_multi_arc_quotient_entropy.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18631872.md",
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
+        "mathematics/fixed-map/native_relative_alignment_multi_arc_quotient_entropy.md"
       ],
       "verifiers": [
         "computations/verification/check_whole_geometric_cluster_pairs.py",
@@ -71080,7 +71249,7 @@
         "formalization/Bgs/MultiArcQuotientFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 10,
         "verifiers": 2,
         "formalization": 2
       },
@@ -71096,13 +71265,14 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1876",
       "title": "Folded hyperbolic support–rank entropy and actual geometric incidence",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "General fixed d,r,s,M hyperbolic integral automorphism: log count of homogeneous folded support-constrained equations equals h(sum active edges minus integrated folded active-column rank) up to O((q+1)log(2m)). Actual scoped selected primitive-pair consequence and sharp arbitrary-assignment obstruction with predecessor bounds. Not an affine fibre uniform lower bound, unrestricted growing dimensions, or unmarked BGS.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/audit_folded_support_rank_entropy.md",
@@ -71110,7 +71280,9 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_replay_stdout.json",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_lean_stdout.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_pressure_adversarial_stdout.json",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18761880.md",
+        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/check_folded_support_rank_entropy.py"
@@ -71119,7 +71291,7 @@
         "formalization/Bgs/FoldedSupportRankEntropyFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -71135,20 +71307,26 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1877",
       "title": "Rank-one phase de-annealing, exact exterior floor count and pin transfer",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "General rank-one cyclic opening: uniform weak pin de-annealing from full ergodic stationary phase mixture, exact H2 covariance and floor/union-void formulas, quantitative bounded Laplace transfer, random-port extension and nonnative mean-only counterexample. Companion Haar-port density credited and conditional count-KL bridge; no native annealed estimate or individual scalar limit asserted.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/audit_rank_one_pin.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/independent_spectral_audit.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/replay.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/positive_replay.txt",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18761880.md",
+        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log",
+        "mathematics/fixed-map/positive_canonical_pin.md",
+        "mathematics/fixed-map/haar_port_appendix.md",
+        "mathematics/fixed-map/annealed_pair_bridge.md"
       ],
       "verifiers": [
         "computations/verification/rank_one_pin_control.py",
@@ -71159,7 +71337,7 @@
         "formalization/Bgs/PositiveCanonicalPinKernel.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 10,
         "verifiers": 2,
         "formalization": 2
       },
@@ -71175,20 +71353,25 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1878",
       "title": "Native continuous product factors, nonlinear graph exclusion and entropy smoothing",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Actual native product area-preserving continuous intertwining factors of every fixed nonzero iterate are site injections and true integer time powers; mixed approximate graph power-scale exclusion with stated complexity, entropy smoothing and fixed-degree Fourier effects. Uses exact native maximal Fourier orbit and complex coefficient; no full tensor gap or pinned limit.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/audit_native_product_centralizer.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/independent_entropy_costed_toral_character_smoothing.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/audit_native_rational_subtorus_envelope.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/independent_native_rational_subtorus_envelope.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18761880.md",
+        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log",
+        "mathematics/fixed-map/native_rational_subtorus_envelope.md",
+        "mathematics/fixed-map/entropy_costed_toral_character_smoothing.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_product_centralizer.py"
@@ -71197,7 +71380,7 @@
         "formalization/Bgs/NativeProductCentralizerFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 9,
         "verifiers": 1,
         "formalization": 1
       },
@@ -71213,19 +71396,22 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1879",
       "title": "Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Literal fixed-tau W6 all-distinct factorial trace product at every smoothing width a>0, even ultra-small; exact lattice/endpoint quasiperiodicity at stated growing frequency range and shrinking-window crossover constant. Keeps exact orbital phases, with controlled contractions; no full physical fixed-window count distribution.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/lean_4_33_1_receipt.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/numerical_receipt.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/holonomy/audit_actual_w6_factorial_lattice.md",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18761880.md",
+        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log"
       ],
       "verifiers": [
         "computations/verification/verify_actual_w6_factorial_lattice.py",
@@ -71235,7 +71421,7 @@
         "formalization/Bgs/NativeW6FactorialLattice.lean"
       ],
       "receipt_counts": {
-        "evidence": 4,
+        "evidence": 6,
         "verifiers": 2,
         "formalization": 1
       },
@@ -71251,20 +71437,24 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     },
     {
       "id": "BGS-TRACE-1880",
       "title": "Random-origin information rigidity and sharp finite-spectrum coding horizon",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For stationary uniform-origin circular spectra, coded relative entropy rigidity: exact quantitative finite-window void bounds, sharp deterministic binary coding horizon (existential lower-side arrays), count entropy criterion and local quadratic-log UI. Conditional weak Sine and canonical pair implications, not a native entropy bound; no full BGS result.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/independent_info_audit.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/replay.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/lean-replay.txt",
         "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/profile-replay.txt",
-        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
+        "record/audits/legacy_batch109_20261228/trace18761880.md",
+        "evidence/executions/20261228/legacy_batch109/trace1876-1880/logs/independent.log",
+        "mathematics/fixed-map/information_rigidity_count_profile.md"
       ],
       "verifiers": [
         "computations/verification/verify_information_rigidity.py"
@@ -71273,7 +71463,7 @@
         "formalization/Bgs/InformationRigidityFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -71289,7 +71479,8 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_28_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent proof and finite controls within exact scope; no whole-theorem Lean claim."
     }
   ],
   "recovery_upgrade": {

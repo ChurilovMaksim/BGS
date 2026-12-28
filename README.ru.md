@@ -6,7 +6,7 @@
 [![Проверки](https://github.com/ChurilovMaksim/BGS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ChurilovMaksim/BGS/actions/workflows/ci.yml)
 [![Рукопись](https://img.shields.io/badge/research-manuscript-blue)](manuscript/README.md)
 
-[English](README.md) · [Научная рукопись](manuscript/README.md) · [Самостоятельная монография](manuscript/monograph/BGS_standalone_edition.pdf) · [Результаты](RESULTS.md) · [Реестр утверждений](record/claim_registry.md) · [Открытые задачи](mathematics/open_questions.md) · [Атлас корпуса](docs/corpus_atlas.md)
+[English](README.md) · [Научная рукопись](manuscript/README.md) · [Самостоятельная монография](manuscript/monograph/BGS_standalone_edition.pdf) · [Результаты](RESULTS.md) · [Реестр утверждений](record/claim_registry.md) · [Открытые задачи](mathematics/open_questions.md) · [Атлас корпуса](docs/corpus_atlas.md) · [Независимый аудит](record/audits/legacy_historical_audit_20261228.md)
 
 ## О чём гипотеза
 

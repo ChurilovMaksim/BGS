@@ -1,0 +1,5 @@
+# TRACE-173 complete fresh computer-assisted reproduction
+
+All 93 intervals and all four subcases per interval (372 total) regenerated, exact scalar redecision and authenticated package completeness passed. Conservative global upward bounds rho <= 0.9998197909970698 < 0.999820 and C <= 14296316.75616885 < 14300000. This closes the fresh run gap identified in the earlier independent partial audit. Original certified parameter scope and arithmetic assumptions retained; the sharper authors' float-only values are not promoted. Fresh hardened directed Arb envelopes and explicit outward guards, ordinary sparse binary64 model and coordinate-enclosure assumptions are retained. Not an all-Arb dense matrix calculation, whole-theorem Lean proof, or literal BGS closure. Original check scripts, independent exact redecision, 92 interval journal/logs plus trial index 0, 93 result files and full reproducer archived. Optimized verification fails closed. Full package manifest SHA-256 43df661d0d99510eaf424df538c0ef02a8e7e97559f8478820acccaf552a5daf.
+
+Package: [trace173-complete](../../../evidence/executions/20261228/legacy_batch109/trace173-complete/REPRODUCE.md).

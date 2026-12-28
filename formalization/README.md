@@ -956,3 +956,7 @@ resolvent estimates under explicit norm and supplied inverse premises.
 It does not formalize the matrix entry Arb arithmetic, BLAS implementation,
 inverse existence, spectral contour homotopy, or Line J sign table.
 Local Lean was unavailable; exact-head compilation is pending.
+
+[Trace111WeightedCurvature](Bgs/Trace111WeightedCurvature.lean) is a reviewed constituent formalization draft for TRACE111; exact-head compilation pending, no full analytic result claimed.
+
+[Trace112WeightedTransfer](Bgs/Trace112WeightedTransfer.lean) is a reviewed constituent formalization draft for TRACE112; exact-head compilation pending, no full analytic result claimed.

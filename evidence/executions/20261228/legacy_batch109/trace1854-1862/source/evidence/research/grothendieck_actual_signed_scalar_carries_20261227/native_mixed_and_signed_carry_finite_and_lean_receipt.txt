@@ -1,0 +1,36 @@
+$ lean --version
+exit = 0
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+$ lean NativeMixedCarryFinite.lean
+exit = 0
+'NativeMixedCarry.transfer' depends on axioms: [propext]
+'NativeMixedCarry.chartSeam' does not depend on any axioms
+'NativeMixedCarry.sparseRankTwo' does not depend on any axioms
+'NativeMixedCarry.nonzeroWord' does not depend on any axioms
+'NativeMixedCarry.lowerSeam' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ python3 check_native_mixed_and_signed_carry.py
+exit = 0
+{"exact_centered_binary_words": 16382, "exact_centered_chart_sites": 196610, "exact_holder_products": 60, "exact_mixed_denominator_points": 16196, "exact_negative_seam_periods": 13, "exact_non_native_inner_cancellation_controls": 68, "exact_window_injection_checks": 48588, "physical_asymptotic_simulated": false, "status": "pass"}
+
+$ python3 -O check_native_mixed_and_signed_carry.py
+exit = 1
+Traceback (most recent call last):
+  File "check_native_mixed_and_signed_carry.py", line 3, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ python3 -OO check_native_mixed_and_signed_carry.py
+exit = 1
+Traceback (most recent call last):
+  File "check_native_mixed_and_signed_carry.py", line 3, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+$ PYTHONOPTIMIZE=1 python3 check_native_mixed_and_signed_carry.py
+exit = 1
+Traceback (most recent call last):
+  File "check_native_mixed_and_signed_carry.py", line 3, in <module>
+    raise RuntimeError("Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.")
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.

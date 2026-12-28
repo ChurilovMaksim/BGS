@@ -1,0 +1,54 @@
+{
+  "scope": "Fresh nonhistorical constituent finite guards for provisional TRACE1869: radial rational inequality and two root-energy transfers, 6390/500 exact, 100 floating Herglotz/resolvent fixtures, not analytic H^p or native log law formalization or historical receipt. Original checkpoint unchanged.",
+  "inputs": {
+    "RegularizedClarkTransferFinite.lean": "9dffc432dfefe03311d6f5704e2434efa5e8bf00a00f49b35c0691fb0d91454d",
+    "check_regularized_clark_transfer.py": "280dd4378795f2cb153b25bd60580e4adab66581f6d3b0e096935afa41b81aa0"
+  },
+  "replays": [
+    {
+      "command": [
+        "/workspace/shared/hilbert/carry/toolchain/bin/lean",
+        "RegularizedClarkTransferFinite.lean"
+      ],
+      "receipt": "fresh-0.txt",
+      "receipt_sha256": "18f4d86eec2133fdc1c4fe59f92cdbce9f0629233da65c506cea987445b9af2c",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "check_regularized_clark_transfer.py"
+      ],
+      "receipt": "fresh-1.txt",
+      "receipt_sha256": "10a156551067b3f783331591f9d939d1707e751c0406e54b9f1bea706c422ff8",
+      "exit": 0,
+      "status": "PASS"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-O",
+        "check_regularized_clark_transfer.py"
+      ],
+      "receipt": "fresh-2.txt",
+      "receipt_sha256": "c126028e912ce0c801c8f77965a6b74b92a74bb1890aad4348b4ef7730e62f08",
+      "exit": 1,
+      "status": "PASS"
+    },
+    {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "-OO",
+        "check_regularized_clark_transfer.py"
+      ],
+      "receipt": "fresh-3.txt",
+      "receipt_sha256": "c126028e912ce0c801c8f77965a6b74b92a74bb1890aad4348b4ef7730e62f08",
+      "exit": 1,
+      "status": "PASS"
+    }
+  ]
+}

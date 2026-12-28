@@ -826,3 +826,7 @@ import Bgs.Trace374DiagonalTransfer
 import Bgs.Trace370OrbitEnergy
 
 import Bgs.Trace393GibbsTransport
+
+import Bgs.Trace111WeightedCurvature
+
+import Bgs.Trace112WeightedTransfer

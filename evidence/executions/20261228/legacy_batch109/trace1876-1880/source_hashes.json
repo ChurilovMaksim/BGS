@@ -1,0 +1,364 @@
+{
+  "BGS-TRACE-1876": {
+    "claim": {
+      "id": "BGS-TRACE-1876",
+      "title": "Folded hyperbolic support\u2013rank entropy and actual geometric incidence",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/folded_support_rank_entropy.md",
+      "dependencies": [
+        "BGS-TRACE-1870",
+        "BGS-TRACE-1871",
+        "BGS-TRACE-1872"
+      ],
+      "dependency_scope": "Exact mathematical statements at their declared hypotheses; finite and Lean kernels check only constituent identities. Recovered 1864\u20131869 IDs are provisional mapping, not resurrection of unavailable local commit. Pending antecedents of a companion are not silently assumed as proved.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/audit_folded_support_rank_entropy.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_self_audit_and_receipts.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_replay_stdout.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_lean_stdout.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_pressure_adversarial_stdout.json",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/check_folded_support_rank_entropy.py"
+      ],
+      "boundary": "General fixed d,r,s,M hyperbolic integral automorphism: log count of homogeneous folded support-constrained equations equals h(sum active edges minus integrated folded active-column rank) up to O((q+1)log(2m)). Actual scoped selected primitive-pair consequence and sharp arbitrary-assignment obstruction with predecessor bounds. Not an affine fibre uniform lower bound, unrestricted growing dimensions, or unmarked BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/FoldedSupportRankEntropyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    "contract_sha256": "c5c76438113fa3b4104919e93591aeb2db7f8a0799517988e6eaa19867eebc65",
+    "files": {
+      "mathematics/fixed-map/folded_support_rank_entropy.md": "b5cd84dc682f578014a584cd038b56f49bbb430d264727818f061cf3fdc85ae5",
+      "computations/verification/check_folded_support_rank_entropy.py": "96fd4a0eedc08782998680c36888dd92a64ad727cacdf68305a934615c794264",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/audit_folded_support_rank_entropy.md": "67b527b1222c063c9c2362db4374b6492f679acf69f9b26b2bb37c4e24a88e7c",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_self_audit_and_receipts.md": "e4646732e152d66924d1590bc1ada92c523e8ed235fa86c84c51ba080349313e",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_replay_stdout.json": "5ec68e6772bfe9a1a1b25c22f5c207692901b14cbe9a25f272f8217a1d8b9664",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_lean_stdout.txt": "45c91008b3c1d895811b404fcd32957c74e7dee23dde93b5aebec9830aa22a93",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/folded_rank_pressure_adversarial_stdout.json": "069b6eb37ac07e6994d945b37fe798c1c5ad2649aa77db14d86f8c1b5fb93899",
+      "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json": "50afaf4759084d65050d89ea7804fb3a8ba2ab19514c71106de76f84f85495da",
+      "formalization/Bgs/FoldedSupportRankEntropyFinite.lean": "86ca2cfbbff5659f7b6ff52d2e78b3866173e82d896a4174c4298765f90e2e55"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1870": {
+        "source": "mathematics/fixed-map/native_topological_entropy_clustered_winding_cancellation.md",
+        "sha256": "c02990dc30bf247b79cf03a99558210c57983818f6ff3e58e4f376724bb5bf04"
+      },
+      "BGS-TRACE-1871": {
+        "source": "mathematics/fixed-map/native_clean_twenty_three_exact_symbol_dyadic_contraction.md",
+        "sha256": "2295a8be2e16b0ac116a187e4d9ba4dc9e34d2d15665c9c7127cb164ac6baf84"
+      },
+      "BGS-TRACE-1872": {
+        "source": "mathematics/fixed-map/native_whole_geometric_primitive_pair_cluster_excision.md",
+        "sha256": "d4929f42411c8523cf38fc6981cc34b2301e136ee2026830bb2e370552e8f06e"
+      }
+    }
+  },
+  "BGS-TRACE-1877": {
+    "claim": {
+      "id": "BGS-TRACE-1877",
+      "title": "Rank-one phase de-annealing, exact exterior floor count and pin transfer",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/rank_one_pin.md",
+      "dependencies": [
+        "BGS-TRACE-1115",
+        "BGS-TRACE-1563",
+        "BGS-TRACE-1599",
+        "BGS-TRACE-1827",
+        "BGS-TRACE-1880"
+      ],
+      "dependency_scope": "Exact mathematical statements at their declared hypotheses; finite and Lean kernels check only constituent identities. Recovered 1864\u20131869 IDs are provisional mapping, not resurrection of unavailable local commit. Pending antecedents of a companion are not silently assumed as proved.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/audit_rank_one_pin.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/independent_spectral_audit.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/replay.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/positive_replay.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/rank_one_pin_control.py",
+        "computations/verification/positive_canonical_control.py"
+      ],
+      "boundary": "General rank-one cyclic opening: uniform weak pin de-annealing from full ergodic stationary phase mixture, exact H2 covariance and floor/union-void formulas, quantitative bounded Laplace transfer, random-port extension and nonnative mean-only counterexample. Companion Haar-port density credited and conditional count-KL bridge; no native annealed estimate or individual scalar limit asserted.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-SOSH-2000"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRankOnePhasePin.lean",
+        "formalization/Bgs/PositiveCanonicalPinKernel.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/haar_port_appendix.md",
+        "mathematics/fixed-map/annealed_pair_bridge.md",
+        "mathematics/fixed-map/positive_canonical_pin.md"
+      ]
+    },
+    "contract_sha256": "5431ffa1fb5b0ed09775a06e39d8ca610b72ca6aad2c97098ff8f055e74b4167",
+    "files": {
+      "mathematics/fixed-map/rank_one_pin.md": "888bcf03d1c295cccc89f042240f408d4e1ecd8e1541f5407b00184d5224050e",
+      "mathematics/fixed-map/haar_port_appendix.md": "ad21be43358ed3213c46ad7a544c60dc0533af5cdb66361a481cda51b852fe3a",
+      "mathematics/fixed-map/annealed_pair_bridge.md": "fc9ae7f5fcbf62be1a066435774bd69b91d7754bdf955a1dd05a27808eb7f6eb",
+      "mathematics/fixed-map/positive_canonical_pin.md": "0038c8737e7b58b8958f7cfff37cd68ccc1f33ac8a2d24e06541f05238fbac26",
+      "computations/verification/rank_one_pin_control.py": "5e1b5498ff8024a9336384edf881f678fa30d35e8a73797cce71f1c793b4c65c",
+      "computations/verification/positive_canonical_control.py": "4fa589d03e4f1be6df3beef1568cb0973209f8cab83433e01c175b0b4d2bfb37",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/audit_rank_one_pin.md": "116a036cdee01c5cba42e09dba472836cf4645abb52ac544c6cb6b159bb93c64",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/independent_spectral_audit.md": "45e581c9a0bb89ec1467505135fdcf21c8b48b19cdfc19c904e27fcfcb0fb5c9",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/replay.txt": "0a41f461481eee0ba85ae1545be2aa532aef6f284fba5ced13cc4ec13a8acff1",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/positive_replay.txt": "c4533d47a6cbb497de917fa9088566cad10349f6b9acf7a1f61bb7d790acfa30",
+      "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json": "50afaf4759084d65050d89ea7804fb3a8ba2ab19514c71106de76f84f85495da",
+      "formalization/Bgs/NativeRankOnePhasePin.lean": "0076e42c93cb2e44704556eb24c053385f876229c11ee372691a4dee9a851eef",
+      "formalization/Bgs/PositiveCanonicalPinKernel.lean": "0099476f9fdf097e326e57112ab7cf2dc09bdb0302429875579a9cbfc67df838"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1115": {
+        "source": "mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md",
+        "sha256": "802775d9f21d4b92e83917d5422ec264c197bfe4c8158826a4bc85fbfd291661"
+      },
+      "BGS-TRACE-1563": {
+        "source": "mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md",
+        "sha256": "c900ded23e87435517d39f26e2026f2de9b9d6e7690ddd18cb97f68300f88954"
+      },
+      "BGS-TRACE-1599": {
+        "source": "mathematics/fixed-map/native_flat_clark_first_return_survival.md",
+        "sha256": "7b57b2b17bc55edbf609ffeca9b1b1d0ed44378d6dab0fd37451c67fe1cb14a4"
+      },
+      "BGS-TRACE-1827": {
+        "source": "mathematics/fixed-map/dual-port-carrier-hard-counts.md",
+        "sha256": "28ebf3936c460827a89aaa87dceb87da51e6327f8cfe5d5191109898ef63d511"
+      },
+      "BGS-TRACE-1880": {
+        "source": "mathematics/fixed-map/information_rigidity.md",
+        "sha256": "e5e54dbf16c107bd1cde9befa330ef962e2664dff3b9798a83c8388c8c1b4fc4"
+      }
+    }
+  },
+  "BGS-TRACE-1878": {
+    "claim": {
+      "id": "BGS-TRACE-1878",
+      "title": "Native continuous product factors, nonlinear graph exclusion and entropy smoothing",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_product_continuous_centralizer_and_mixed_graph_exclusion.md",
+      "dependencies": [
+        "BGS-TRACE-1293",
+        "BGS-TRACE-1296",
+        "BGS-TRACE-1307",
+        "BGS-TRACE-1812",
+        "BGS-TRACE-1850"
+      ],
+      "dependency_scope": "Exact mathematical statements at their declared hypotheses; finite and Lean kernels check only constituent identities. Recovered 1864\u20131869 IDs are provisional mapping, not resurrection of unavailable local commit. Pending antecedents of a companion are not silently assumed as proved.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/audit_native_product_centralizer.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/independent_entropy_costed_toral_character_smoothing.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/audit_native_rational_subtorus_envelope.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/independent_native_rational_subtorus_envelope.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_product_centralizer.py"
+      ],
+      "boundary": "Actual native product area-preserving continuous intertwining factors of every fixed nonzero iterate are site injections and true integer time powers; mixed approximate graph power-scale exclusion with stated complexity, entropy smoothing and fixed-degree Fourier effects. Uses exact native maximal Fourier orbit and complex coefficient; no full tensor gap or pinned limit.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-PP-1990",
+        "EXT-WALTERS-1975-BERNOULLI"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeProductCentralizerFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/entropy_costed_toral_character_smoothing.md",
+        "mathematics/fixed-map/native_rational_subtorus_envelope.md"
+      ]
+    },
+    "contract_sha256": "6973f5b4efbb463f1d3c1501e061cfd83ec29a049fc9386e1beb00292df47dae",
+    "files": {
+      "mathematics/fixed-map/native_product_continuous_centralizer_and_mixed_graph_exclusion.md": "e1d3c734356d9f9b7dbc2b7f54c75ebf14b70019a6beeaecfe2afc2b414c8dca",
+      "mathematics/fixed-map/entropy_costed_toral_character_smoothing.md": "ebbc0694893076d38a31ef082ce70045b8778010d0290f40128dbebe3c9bd22b",
+      "mathematics/fixed-map/native_rational_subtorus_envelope.md": "2c0efd120fc773456a1c6264a6602ad9bf5839bb7423e6a388aa29c6717f2cf7",
+      "computations/verification/verify_native_product_centralizer.py": "36fa959ee8c0fa536604bdd1a306f7c40328b1c4ea62a884caccc12af9ee9978",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/audit_native_product_centralizer.md": "edd08288daa7a78da9238cf0c6d77e6907a7e27a5fc0a98dad3126a8ab0d4dff",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/independent_entropy_costed_toral_character_smoothing.md": "6a7914b613a423be553e5a34ad057df38e7ffcc21c7b43e7342ae58ae78320cb",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/audit_native_rational_subtorus_envelope.md": "508bd2518294b938c031514f5a32e8851684a23a416c3db4ce5b666b06f8abe1",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/audits/independent_native_rational_subtorus_envelope.md": "a8a38c51a3ef071b5937afa3ead42dbbff899d120f9492d83b93e1950986c226",
+      "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json": "50afaf4759084d65050d89ea7804fb3a8ba2ab19514c71106de76f84f85495da",
+      "formalization/Bgs/NativeProductCentralizerFinite.lean": "c2f0cdc89759b469f7d7d8a9497c3d2c1bc48aee4be9ae58b60f293a39bbf6ae"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1293": {
+        "source": "mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md",
+        "sha256": "f19528a4651d3dd0bb391a62da48edc7c2aa9eb1a10ec67eeef62c930bf1d581"
+      },
+      "BGS-TRACE-1296": {
+        "source": "mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md",
+        "sha256": "ddec053e1ef75d3bd79e9baf94024b67cc945a9cb0b9f86b5946dcecd8e7b9c1"
+      },
+      "BGS-TRACE-1307": {
+        "source": "mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md",
+        "sha256": "cf445532e31d4162870368c927ec525a514a2732bb5761e71e481023f8477d42"
+      },
+      "BGS-TRACE-1812": {
+        "source": "mathematics/fixed-map/native-quantum-nonpair-joining-near-charge-realization.md",
+        "sha256": "1ea87af1389112a8cbffca14ac3a03ea67f1dae90ed77023d4d4784cf539124a"
+      },
+      "BGS-TRACE-1850": {
+        "source": "mathematics/fixed-map/native_overlapping_pair_twirl_coherence_witness.md",
+        "sha256": "d793ceca16b81111a2fb62c243acad4488a2283264c44431a53d2e6d8e44279b"
+      }
+    },
+    "extra_direct_sources": {
+      "mathematics/fixed-map/physical_three_clock_hybrid_resonances.md": "f386e9e6590900128f61e8ea274fbc3dbf82569375742f789f189a3e8995b42b",
+      "mathematics/fixed-map/rational_correspondence_rigidity_20261202.md": "968a9a859265592683b2115ad3237426a1b7ed922e35688e365659e07e3db82b",
+      "mathematics/fixed-map/physical_native_all_frequency_uniform_first_response_and_peak_orbit_20261208.md": "8573de8a9b43f5c7bdb9cc192fd5b3720b1befc77a7666b6ff209aeb524838a0",
+      "mathematics/fixed-map/physical_primitive_diagonal_phase_modulus_joint_20261208.md": "7310988e622304dd985a4b3a34e87a22a69143586b23a72f7424ba53b84c23c8"
+    }
+  },
+  "BGS-TRACE-1879": {
+    "claim": {
+      "id": "BGS-TRACE-1879",
+      "title": "Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/actual_w6_factorial_lattice.md",
+      "dependencies": [
+        "BGS-TRACE-1134",
+        "BGS-TRACE-1208",
+        "BGS-TRACE-1229",
+        "BGS-TRACE-1237",
+        "BGS-TRACE-1249"
+      ],
+      "dependency_scope": "Exact mathematical statements at their declared hypotheses; finite and Lean kernels check only constituent identities. Recovered 1864\u20131869 IDs are provisional mapping, not resurrection of unavailable local commit. Pending antecedents of a companion are not silently assumed as proved.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/lean_4_33_1_receipt.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/numerical_receipt.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/holonomy/audit_actual_w6_factorial_lattice.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_actual_w6_factorial_lattice.py",
+        "computations/verification/verify_physical_lattice41.py"
+      ],
+      "boundary": "Literal fixed-tau W6 all-distinct factorial trace product at every smoothing width a>0, even ultra-small; exact lattice/endpoint quasiperiodicity at stated growing frequency range and shrinking-window crossover constant. Keeps exact orbital phases, with controlled contractions; no full physical fixed-window count distribution.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeW6FactorialLattice.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    "contract_sha256": "a0e1e452fdbf9148f290f5c7aa8107d8b65f340fad38328d28e41d00d9223525",
+    "files": {
+      "mathematics/fixed-map/actual_w6_factorial_lattice.md": "cb5282e175f3bd6e370160a6e6bd7cd8211c3ef5168a411532f885537244946e",
+      "computations/verification/verify_actual_w6_factorial_lattice.py": "d20ffcec04d0d5fc805ff0414a232302c2c60795b824df3708f251f34ee8daa3",
+      "computations/verification/verify_physical_lattice41.py": "d474b4585d07258c853de0a0721425be217047b9cf8a64c67ec7cf25fe720783",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/lean_4_33_1_receipt.txt": "b88a49a76eb6f63009bcd71398d9f7e0d2f417b7ccd2dee8db6cc6a3a77a23ac",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/coherent/numerical_receipt.txt": "c3b85bc1910b0c4f6bff4db26deb37019ffb0394b7cff2f39eeaf015e8d78727",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/holonomy/audit_actual_w6_factorial_lattice.md": "3c0f14636b9a289b32a5382d5f0dc0c0e0a3d08517ae3822922c3cb854089224",
+      "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json": "50afaf4759084d65050d89ea7804fb3a8ba2ab19514c71106de76f84f85495da",
+      "formalization/Bgs/NativeW6FactorialLattice.lean": "8363f7a22231a6e6c62399abdc755d9d86dee2cc831462d4e6f48a541d772ef7"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-1134": {
+        "source": "mathematics/fixed-map/native_primitive_orbit_wick_factorial_product.md",
+        "sha256": "86408d4ce28202e87d9fe53ef57a7eb98f0e8498064ca0bc3caa4f184f47d102"
+      },
+      "BGS-TRACE-1208": {
+        "source": "mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md",
+        "sha256": "f57b814dfb504ca62f68ec5881837c707a10b7ba8d05ffc86d372012a47ea51b"
+      },
+      "BGS-TRACE-1229": {
+        "source": "mathematics/fixed-map/native_cross_tower_signed_primitive_covariance.md",
+        "sha256": "c0db1451454a44fa99a655d2c571430bb586edf3fb082ecf42c5fc3e5ca4a1dc"
+      },
+      "BGS-TRACE-1237": {
+        "source": "mathematics/fixed-map/native_exact_pure_primitive_zero_divisor_sharp_count.md",
+        "sha256": "5efba34f36e8ed1fe5875327ada6f12ad39e281c30d98cd63ba86a26bc00b01e"
+      },
+      "BGS-TRACE-1249": {
+        "source": "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md",
+        "sha256": "c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4"
+      }
+    }
+  },
+  "BGS-TRACE-1880": {
+    "claim": {
+      "id": "BGS-TRACE-1880",
+      "title": "Random-origin information rigidity and sharp finite-spectrum coding horizon",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/information_rigidity.md",
+      "dependencies": [
+        "BGS-TRACE-365",
+        "BGS-TRACE-1004",
+        "BGS-TRACE-1587"
+      ],
+      "dependency_scope": "Exact mathematical statements at their declared hypotheses; finite and Lean kernels check only constituent identities. Recovered 1864\u20131869 IDs are provisional mapping, not resurrection of unavailable local commit. Pending antecedents of a companion are not silently assumed as proved.",
+      "evidence": [
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/independent_info_audit.md",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/replay.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/lean-replay.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/profile-replay.txt",
+        "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_information_rigidity.py"
+      ],
+      "boundary": "For stationary uniform-origin circular spectra, coded relative entropy rigidity: exact quantitative finite-window void bounds, sharp deterministic binary coding horizon (existential lower-side arrays), count entropy criterion and local quadratic-log UI. Conditional weak Sine and canonical pair implications, not a native entropy bound; no full BGS result.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-SOSH-2000",
+        "EXT-LYONS-2014-DPP-NA",
+        "EXT-ALGOET-COVER-1988-BREIMAN-AEP",
+        "EXT-MCSWIGGEN-2021-UNITARY-HCIZ"
+      ],
+      "formalization": [
+        "formalization/Bgs/InformationRigidityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/information_rigidity_count_profile.md"
+      ]
+    },
+    "contract_sha256": "394b855cba1a5f5a62a2631d558b723ee702ea31dc9bf61d14065aed13c52571",
+    "files": {
+      "mathematics/fixed-map/information_rigidity.md": "e5e54dbf16c107bd1cde9befa330ef962e2664dff3b9798a83c8388c8c1b4fc4",
+      "mathematics/fixed-map/information_rigidity_count_profile.md": "b08af10d2993234408ab69169c379ef5a4b3945c4751c9959b7717b5bcf4af2f",
+      "computations/verification/verify_information_rigidity.py": "52cdb01bea317d4ae0758ad64262449dce0d6f8b6401025fab74abd3fc367658",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/spectral/independent_info_audit.md": "1a2e3eb9011a632988912c52d079f9f00fd0ccf5b70ce59e9f35b17e85ec5a76",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/replay.txt": "64a6065cf2da92694d5a743b904cff28354fbf943637f20f73256605a72e9ee6",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/lean-replay.txt": "210a6876ff809aa70ddda1be03c5df28a09b2bbae15b932c181922fa963a21a1",
+      "evidence/research/hilbert_handoff_first_wave_20261228/hilbert_originals/general/profile-replay.txt": "565f1ffce800a5208361cf535f06cc56844673b78986bc708522342e01137f7f",
+      "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json": "50afaf4759084d65050d89ea7804fb3a8ba2ab19514c71106de76f84f85495da",
+      "formalization/Bgs/InformationRigidityFinite.lean": "5f473438610c72f08f87d2ce92f10ab42dd046c800df6cb5b28adf5214921098"
+    },
+    "dependency_sources": {
+      "BGS-TRACE-365": {
+        "source": "mathematics/fixed-map/archive_continuation/pair_implications/README.md",
+        "sha256": "c16baddad7b9d9dda599d07687ec5cf9b5694b90e9bec97fc73e186ea8b2ae77"
+      },
+      "BGS-TRACE-1004": {
+        "source": "mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md",
+        "sha256": "1935d5fd1a4b14ce74964b45f68d35fda75d8b40d5537ca67cb85c275f27fefd"
+      },
+      "BGS-TRACE-1587": {
+        "source": "mathematics/fixed-map/native_growing_gibbs_tv_quantization_sparse_refresh.md",
+        "sha256": "eaaae055c2520ec7a9bb511a17800921f601b4597c6d35776e9d85576efb776a"
+      }
+    }
+  }
+}
