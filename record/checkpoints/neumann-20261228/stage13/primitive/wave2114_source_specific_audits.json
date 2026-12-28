@@ -1,0 +1,115 @@
+{
+  "frozen_bundle": "two distinct immutable mathematical proofs + mandatory prior-input correction; same-PR exact-head CI still required",
+  "independent_finite": "default invocation of 8e7070b3 executes BOTH source-specific modes; individual exploratory scripts that do not fail closed are not required and should NOT be promoted",
+  "local_imports": "All author + independent public Python programs are standalone, no local imports. 219 author NumPy/SciPy, b102 author stdlib; strict independent NumPy + stdlib. Lean both Std.",
+  "proposed_registry": "2114",
+  "recorder": "Shared file hashes re-read at collection time.",
+  "shared_evidence": [
+    {
+      "path": "primitive/subcritical_weyl_readout_prior_inputs.md",
+      "sha256": "c4b3f14c14b88fd6cbfb3e98bf33e5fa792de522ccb3038b4347e00e56db1b44"
+    },
+    {
+      "path": "coherent/independent_subcritical_and_endpoint_weyl_readout_audit.md",
+      "sha256": "d20c88558712992f7cf600c1d976b00a9665ae375c67c5f11c5146220bc0c75d"
+    },
+    {
+      "path": "inverse/strict_subcritical_and_conic_public_replay_binding.md",
+      "sha256": "27946f6c13b2adf44a9ef241710a4b799296bd5782f9e248dc54e6fd1401d922"
+    },
+    {
+      "path": "inverse/verify_full_unbiased_sampling_and_conic_endpoint_independent.py",
+      "sha256": "8e7070b38e6a006315913624df2148b2afc9033f10ee0404c6da852038a34f87"
+    },
+    {
+      "path": "inverse/full-sampling-cone-independent.txt",
+      "sha256": "6a7e393e830470cd9681d41be13b83df4ef28726f5d819a72396250563065013"
+    },
+    {
+      "path": "inverse/full-sampling-cone-optimized-refusals.txt",
+      "sha256": "bc905695439c8b6d724bc6883ccd9958a247e1be4e45ec47f1924be33fa47706"
+    }
+  ],
+  "sources": {
+    "21969": {
+      "context": [
+        "TRACE1535 (echo applications)"
+      ],
+      "dependencies": [
+        "TRACE1506",
+        "TRACE1509",
+        "coherent/a87fca6c (absolute low conic estimate)",
+        "inverse/892b74f2 (affine correlated-frame variant)"
+      ],
+      "evidence": [
+        {
+          "path": "primitive/verify_native_subcritical_weyl_readout.py",
+          "sha256": "5354ff17fc41411c4f6ef2c6b2effcade09a19f2701eadcbb53cc87bac0b654b"
+        },
+        {
+          "path": "primitive/subcritical-weyl-readout-replay.json",
+          "sha256": "26ce86165f3e1a71c7ef6d1607a06c5f9c85c4373e3ea0f590e77692c6922d60"
+        },
+        {
+          "path": "primitive/subcritical-weyl-readout-optimized-refusals.json",
+          "sha256": "b0bdde2b9c347d7d08ce94832fe97476a8a64756c5be4f445c21bf3a56be8a73"
+        },
+        {
+          "path": "primitive/NativeSubcriticalWeylReadoutFinite.lean",
+          "sha256": "fa3320b808fb74b5bc1fb2a41852edadf15d2d9386b1b97417174d10fb0a1c22"
+        },
+        {
+          "path": "inverse/subcritical_weyl_unbiased_readout_independent_audit.md",
+          "sha256": "a10ce369da257e203f95e774e50ca8fb477f6490158f18a92122914d2533d065"
+        }
+      ],
+      "proof": {
+        "path": "primitive/native_subcritical_unbiased_weyl_readout_of_whole_pin.md",
+        "sha256": "21969caecd0e260120e794051a1dde7074a984d84373b9ebe932a6c058d6e0ff"
+      },
+      "scope": "Unbiased finite Weyl echo readout of whole unknown pin; clock independent tags, MSE and maximal almost-sure consistency below endpoint, no pointwise theta-zero or BGS value."
+    },
+    "b102": {
+      "context": [
+        "TRACE1099 (older low-ball energy estimate also suffices for endpoint; not the explicit new linear-sized, one-step conic metric)"
+      ],
+      "dependencies": [
+        "21969cae sampling/short corridor",
+        "coherent/a87fca6c (actual order-l row/column series)",
+        "TRACE1506",
+        "TRACE1509 (sparse high fourth-mass result)"
+      ],
+      "evidence": [
+        {
+          "path": "primitive/verify_native_polynomial_conic_endpoint.py",
+          "sha256": "cfc9a4fce3bdf2e08ab4f85591925651e1f65297001888092cda1493551f1bf2"
+        },
+        {
+          "path": "primitive/polynomial-conic-endpoint-replay.json",
+          "sha256": "0504690f57932fd34e9c5669e031f8546dd53ab93fed78aa35ff87782c4a5758"
+        },
+        {
+          "path": "primitive/polynomial-conic-endpoint-optimized-refusals.json",
+          "sha256": "c04ff34c3c9db031fec5c30d67d29e0c33517086acda748286d4a2d66005d4b8"
+        },
+        {
+          "path": "primitive/NativePolynomialConicEndpointFinite.lean",
+          "sha256": "15cf295fbb234b7b63fd00ace8d52dc99653fa7941fd5f5c41f1e6399ed1fde8"
+        },
+        {
+          "path": "inverse/polynomial_conic_operator_endpoint_independent_audit.md",
+          "sha256": "97fa405a3997a264bd8c70719183d14a410396dc7ddb0f196608c670995e1be2"
+        },
+        {
+          "path": "audit/review-polynomial-conic-endpoint-readout.md",
+          "sha256": "58fe634bc51e4f14372889b39026c878702f1b4cde155fb2b3e93f1b340c943d"
+        }
+      ],
+      "proof": {
+        "path": "primitive/native_polynomial_conditioned_cone_and_endpoint_pin_readout.md",
+        "sha256": "b102752b6b4721fcc07f6049464d01a3ab440d8b1cd4072c514d4775feb0121b"
+      },
+      "scope": "Signed operator norm at most 1/4 at linear centered cutoff in a polynomially conditioned conic metric; little-o fourth mass, in-probability fresh N/logN tag estimation, no rate / no almost-sure endpoint / no closed V_N."
+    }
+  }
+}
