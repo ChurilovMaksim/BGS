@@ -1,0 +1,667 @@
+{
+  "2163": {
+    "title": "Actual ultra-rare relative homoclinic gas and whole permutation Hellinger decoding with pooled critical Poisson",
+    "scope": "Relative dilute positive one-pair mass o(1/r), true once-counted positive soft matching, deterministic MAP permutations and lags TV-close to iid latent aligned pair comparison at log r=o(m); pooled marked critical law, not signed pair statistic.",
+    "proofs": [
+      {
+        "path": "carry/native_w6_ultrarare_relative_marked_homoclinic_gas.md",
+        "sha256": "2834eef9bdaf488940b4327710c11e2c07ec615f7e216b62e8aaac1de83f6287"
+      },
+      {
+        "path": "native/native_true_matching_cycle_hellinger_decoding_and_pooled_poisson_gumbel.md",
+        "sha256": "418971f2f0846a63c20d85335ebd44211243f14b97c6be1ddf9c691d8fa62e94"
+      }
+    ],
+    "audits": [
+      {
+        "path": "native/audit_2834eef9_cf8362ef_rare_and_extensive_pressure.md",
+        "sha256": "98e8c8916f9c8a9c09d93942e7ebed33938746c13114be3ef508b041843b65d6"
+      },
+      {
+        "path": "carry/audit_418971f2_matching_cycle_hellinger.md",
+        "sha256": "cf07aa8292fbe30f683dac2ee1a4604f39fc2f34b73bc8f63b70b724a5dd5527"
+      },
+      {
+        "path": "spectral/audit_pooled_matching_cycle_decoding.md",
+        "sha256": "8c4fea70c6b97edca8b1a42bbd2c7026448529b43c3cb4b2d97921e02b7cbbd8"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "carry/verify_w6_ultrarare_relative.py",
+        "sha256": "ff4d7645f10825c66aed30312819bc9bba6ce36267af21c563e9d7ec6dbacf7d"
+      },
+      {
+        "path": "native/verify_native_hellinger_cycles_and_pooled_decoding.py",
+        "sha256": "b2009c620bfbfe0c39e1af7bf22281f9ffb623afde7d9c2734beedddde829c27"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "carry/NativeW6UltraRareRelativeFinite.lean",
+        "sha256": "9493ccb17301b3d0bd9ff2035338056e232ba16e7683a110bb8cfc5dedab2546"
+      },
+      {
+        "path": "native/NativeMatchingHellingerCyclesFinite.lean",
+        "sha256": "6bba16b33469a141a16e5880e755eaf53393c6a41723dbd86f79ceeb17985d79"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "carry/ultrarare_relative_finite.json",
+        "sha256": "4d77cd13550d7589e281f69e3c1a6bafc469b05ba5853599e63cf646f184fed7"
+      },
+      {
+        "path": "carry/ultrarare_relative_lean.log",
+        "sha256": "eea00f2a4203a3eac04ad7260cf1caca3d441bed4e405814e953e91c1cb0e3fa"
+      },
+      {
+        "path": "native/hellinger_cycle_finite.json",
+        "sha256": "2b96b1e618ae438dd4fcfbd513981b8cb042a021b4b5c48a4a7390ce58b8d0e2"
+      },
+      {
+        "path": "native/hellinger_cycle_lean.log",
+        "sha256": "e8e23016fd7fd96987ef878bf5b3bd79f0d8182a1a3c19865d9dda319aab8e76"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-1227",
+      "BGS-TRACE-1249",
+      "BGS-TRACE-2156",
+      "BGS-TRACE-2159",
+      "BGS-TRACE-2162"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true
+  },
+  "2164": {
+    "title": "Explicit compatible-return rectangle Sine2 and whole winding tuple double-exponential clock",
+    "scope": "Genuine rooted compatible Bloch ensemble arbitrary moving rectangles, whole winding tuple QE with true determinant Gram complement; exceptional true pin same clock may collapse. Not original one-step/Heisenberg.",
+    "proofs": [
+      {
+        "path": "spectral/native_explicit_shrinking_rectangles_with_same_clock_collapsed_pin.md",
+        "sha256": "5176d703e6dfcba0c02912bff1a32b9bfd03d219b0f9f5dcfd172c71b78dd728"
+      },
+      {
+        "path": "spectral/native_whole_winding_tuple_double_exponential_compatible_sine2.md",
+        "sha256": "e03ef005c4f02ea38a7272a7267de6f6835eff58e902ab466bd52788500fa26e"
+      }
+    ],
+    "audits": [
+      {
+        "path": "root/audit_double_exponential_compatible_rectangles.md",
+        "sha256": "a56dd45e9df7f8aef110dbae259dcc50602275df881ff90359d702d301b29a77"
+      },
+      {
+        "path": "native/audit_5176d703_e03ef005_rectangles_and_tuple_escape.md",
+        "sha256": "3daf17ff0052d03a3880d9db7401c679ff893963ce4144617f1f99984620b42b"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "spectral/verify_whole_winding_tuple.py",
+        "sha256": "fab407620a5459aae99ec7d04be4cae74911b18bf5a4839c49311d1a6bdebb32"
+      },
+      {
+        "path": "spectral/verify_explicit_compatible_rectangles.py",
+        "sha256": "cf8939d0a1fd31773f5a367d2484d806cbaae845b97ab821c9f6d21df7b968f9"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "spectral/WholeWindingTupleFinite.lean",
+        "sha256": "5d0efbcf6960aea7e5050a25d8e2e92accdd08af4041f0df8141ede4c49bfd43"
+      },
+      {
+        "path": "spectral/ExplicitCompatibleRectanglesFinite.lean",
+        "sha256": "ee04f85bb86aa240406118d5a4bffee27009dc1893fab9e32fdcc35e5b85a7cf"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "spectral/whole_winding_tuple_finite.json",
+        "sha256": "347968e7c0f0b314797ac9cd6b58949db3f2fa330821f137aae84f21b9b7e337"
+      },
+      {
+        "path": "spectral/whole_winding_tuple_replay.log",
+        "sha256": "d7323d364a75a9f061eddc62c73c1e24d1f9828b8f45ee700354e00d7f2a3773"
+      },
+      {
+        "path": "spectral/explicit_compatible_rectangles_finite.json",
+        "sha256": "540844a7e794190a9b30bf61fffe937f3d6906602c85a83dc2fb5c0a0073806b"
+      },
+      {
+        "path": "spectral/explicit_compatible_rectangles_replay.log",
+        "sha256": "fd395a18e3ce1747e478cd8c9a39684a06c2af2b72f2ae79b674e8bdcdd77b90"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-530",
+      "BGS-TRACE-537",
+      "BGS-TRACE-567",
+      "BGS-TRACE-1249",
+      "BGS-TRACE-1257",
+      "BGS-TRACE-1290",
+      "BGS-TRACE-2132",
+      "BGS-TRACE-2148",
+      "BGS-TRACE-2157"
+    ],
+    "externals": [
+      "EXT-BPR-QE"
+    ],
+    "attribution": [],
+    "ready": true
+  },
+  "2165": {
+    "title": "All harmonic physical winding refinement and chronological transfer; true whole-spectrum CUE coupling",
+    "scope": "Dimension-controlled polylog degree gap and normalized class tests, whole compatible spectra coupling after smoothing at double-exponentially late clocks, not unsmoothed TV or actual fixed pin.",
+    "proofs": [
+      {
+        "path": "spectral/native_all_harmonic_polylog_winding_and_chronological_transfer.md",
+        "sha256": "a246d19e559614d1913ac60c1373fd2310c5d4e08949cc0234cfd66773b1c5de"
+      },
+      {
+        "path": "spectral/native_whole_spectrum_cue_coupling_stretched_resolution.md",
+        "sha256": "f024263fdfb101ad5abf6085c8145fc436d6b0432669ce4bdcb0436b451675f1"
+      }
+    ],
+    "audits": [
+      {
+        "path": "root/audit_all_harmonic_whole_spectrum.md",
+        "sha256": "078394613035e691be4c92a4b1976fd970f08c245141777b28a8276ca4be6bf8"
+      },
+      {
+        "path": "verify/audit_all_harmonic_and_whole_spectrum.md",
+        "sha256": "0901627fd56c2462f3ab882eb9a80e426eb080f7268eaf25757bd8f3bd874a9b"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "spectral/verify_all_harmonic_whole_spectrum.py",
+        "sha256": "7716afdd57476a8e03e388cdf951a7c3b49232bcd112412720b60b7b32228f21"
+      },
+      {
+        "path": "verify/check_independent_projective_kernel_refinement.py",
+        "sha256": "1cf3325235195b8d5dbadb41445f4c8ad3939fea92feb445a943f8a78b81c9ee"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "spectral/AllHarmonicWholeSpectrumFinite.lean",
+        "sha256": "324a610b40ce27fdb60cd1dce70de93f717d3aa104f61702173f87681028edc9"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "spectral/all_harmonic_whole_spectrum_finite.json",
+        "sha256": "f0b89938de6d0e24cf5e95f97159c5d6e4eb51e3225e4ebd986df6f55acafc7b"
+      },
+      {
+        "path": "spectral/all_harmonic_whole_spectrum_replay.log",
+        "sha256": "b66e9d385b16013e01b3517164c2611353065f58d864eecaff77855ac3f7c26b"
+      },
+      {
+        "path": "verify/audit-projective-finite.log",
+        "sha256": "9d5cdc405825bf011588e3c30b442bdeb497c53b732226ea543e8050b39b8617"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2132",
+      "BGS-TRACE-2148",
+      "BGS-TRACE-2157",
+      "BGS-TRACE-2164"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true
+  },
+  "2166": {
+    "title": "Actual adaptive zero-twist classical charge histories and fixed-instrument spectral-window KS entropy rate",
+    "scope": "True Lüders coherent record, arbitrary bounded events and adaptive query schedule inside logarithmic corridor, one continuous classical area trajectory, shrinking spectral windows |I|logN→∞, both Shannon/von Neumann increments; not arbitrary Kraus or fine eigenstate entropy.",
+    "proofs": [
+      {
+        "path": "verify/native_zero_twist_adaptive_classical_charge_histories.md",
+        "sha256": "2d4da90de31bf0157291092ca26fc446faaddb8af5b7148cd62105dc511217e0"
+      },
+      {
+        "path": "verify/native_zero_twist_spectral_window_classical_entropy_rate.md",
+        "sha256": "dcc4c6620321ac240a963875e819b67c2e6442bcc23ca2cf7a6466014fae981b"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/audit_matrix_marked_windows_and_classical_entropy_rate.md",
+        "sha256": "757838bae81b30a9182ec05de5ad580213c50b8a24710c068ce1341ad8379e89"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "verify/verify_adaptive_charge_histories.py",
+        "sha256": "2b4df5fb3256acb614453f7f7e47d8843b4ce25eeddf1344a30f75167a658d0d"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "verify/NativeAdaptiveChargeHistoryFinite.lean",
+        "sha256": "a70f849f66a3a9a2c2ff8cc5e3e0c525e91ba029dda7c2b9e660aa26b7666b2b"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "verify/history-finite.log",
+        "sha256": "7e9b9e5c3dff23e8b480c164dc1e56e2b7a70f3782a7d882bf0ee04c4c0a9135"
+      },
+      {
+        "path": "verify/history-lean.log",
+        "sha256": "f5202f8086884dee6b0cdb026357f195e8cb7eb10f166e8717688f9203f8863b"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-1076",
+      "BGS-TRACE-1308",
+      "BGS-TRACE-2154"
+    ],
+    "externals": [
+      "EXT-AUDENAERT-2007"
+    ],
+    "attribution": [],
+    "ready": true
+  },
+  "2167": {
+    "title": "True zero-twist signed matrix-marked words and shrinking Floquet crossed-product trace factorization",
+    "scope": "Arbitrary matrix-valued contractions and growing word length within explicit logarithmic net/partial clock corridor, true signed partial trace and actual spectral window, not Heisenberg or arbitrary clocks.",
+    "proofs": [
+      {
+        "path": "verify/native_zero_twist_matrix_marked_crossed_product_windows.md",
+        "sha256": "40b2e13103dfe3e57026bc1f99dd5f7e5b3e159216898ba607928d31b98cf6ef"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/audit_matrix_marked_windows_and_classical_entropy_rate.md",
+        "sha256": "757838bae81b30a9182ec05de5ad580213c50b8a24710c068ce1341ad8379e89"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "verify/verify_matrix_marked_windows.py",
+        "sha256": "1877e3f58452ca546930a693620c690d750f5c243247aa20b68ac6563d871833"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "verify/NativeMatrixMarkedWindowsFinite.lean",
+        "sha256": "de54b995340a572b1c45d4d6f2c19ae613fc1aae22c6e8f3fe896af9a781a351"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "verify/marked-finite.log",
+        "sha256": "5cde101fa30383d140948bd4320ae5894c421b995cca03ef993efb5a5ff3dbca"
+      },
+      {
+        "path": "verify/marked-lean.log",
+        "sha256": "f23578689062e54ea3cd88c05c29a2067469ae512b4a948cb437d7e331e30563"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-1308",
+      "BGS-TRACE-2154",
+      "BGS-TRACE-2166"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true
+  },
+  "2168": {
+    "title": "True all-order signed Laguerre matching symbol, turning cone and diffusive central profiles",
+    "scope": "All original clocks and log r=o(m), per-binomial absolute error, first negative q/x→1/4 conditional x→∞, both-sign law, x=o(r) central Gaussian for diverging x and bounded-x standing waves incl nodes; no first-order pair statistic.",
+    "proofs": [
+      {
+        "path": "native/native_all_order_signed_matching_symbol_and_true_laguerre_turning_cone.md",
+        "sha256": "ce000c736c816fe9d4dc5510f394677cf1fb3ebc9777e4622c753ddf01331606"
+      },
+      {
+        "path": "carry/native_signed_w6_strata_central_gaussian_and_moving_node_profiles.md",
+        "sha256": "be41f53c3538d0af091af4d239f2d0bcdefd2c364bdbb6fa0629d499eab030a2"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/audit_subexponential_signed_laguerre_turning_cone.md",
+        "sha256": "2de11f708216cdd041a9d854a5fff670adc10c16efe0421b2955bc65e34dac28"
+      },
+      {
+        "path": "carry/audit_ce000c73_all_order_turning_cone.md",
+        "sha256": "b225d27e7c684dee19e3ff5941f8f51b5ac659ff8894ef64951f931215b08b99"
+      },
+      {
+        "path": "native/audit_be41f53c_signed_central_profiles.md",
+        "sha256": "d04a4a48b274b7a4c1931388a86057ef9de3e85b2758a25ab8bb242e77287499"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "native/verify_native_all_order_turning_cone.py",
+        "sha256": "fc4966848a68937effd2a21c7576459b817662caf1d79b01150a9b63abdb1bc7"
+      },
+      {
+        "path": "carry/verify_w6_signed_central_profiles.py",
+        "sha256": "41fc4ce1215eb63fb126f85c4b7ff977bb48d1df8de741f8709391e349eeecfb"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "native/NativeAllOrderTurningConeFinite.lean",
+        "sha256": "acc9ba86967c5e24fd6c8c5d6e61c9a5af3ddb6c475d86995e6a403636edacd9"
+      },
+      {
+        "path": "carry/NativeW6SignedCentralProfilesFinite.lean",
+        "sha256": "c3f57641fb0b97692257a77f389784b99639fa6b9e3393e67e1b139e21076c8c"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "native/turning_cone_finite.json",
+        "sha256": "3499b849fb77a08d5a75e0bfc04cdacb8f0ffff2ce81014dd8c350199871aaf5"
+      },
+      {
+        "path": "native/turning_cone_lean.log",
+        "sha256": "447e1fe1e3a23567e56863bc96e9c5998c073a656d0fdf78df0c3c2774cbff9f"
+      },
+      {
+        "path": "carry/signed_central_profiles_finite.json",
+        "sha256": "f3677c702940826fc4f1b8da778bb128845632a3630e8cc99102b6836a58012f"
+      },
+      {
+        "path": "carry/signed_central_profiles_lean.log",
+        "sha256": "549229f75f9ccd813cdcb998e900045fae81b9f8f50574752400621be512ed82"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-632",
+      "BGS-TRACE-1227",
+      "BGS-TRACE-1249",
+      "BGS-TRACE-2159",
+      "BGS-TRACE-2160"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true
+  },
+  "2169": {
+    "title": "True multiclock signed Laguerre coefficient and complete sign-tagged variation product law",
+    "scope": "All distinct actual clocks in one logarithmic consecutive block and k log(2+R)=o(N), extra cross-clock shared counts exponentially suppressed at product binomial scale, complete signed-strata variation product in TV; no independence of actual trace magnitudes or eigenangles.",
+    "proofs": [
+      {
+        "path": "root/native_multiclock_signed_laguerre_factorization.md",
+        "sha256": "0440199711507933b154bf350dcb3606082faba661fcddf3a910a6aec84ab5de"
+      },
+      {
+        "path": "root/native_multiclock_signed_variation_product_law.md",
+        "sha256": "d7573030afa002421e790248613b1619f99477e121a64f32b9fde7748d252ead"
+      }
+    ],
+    "audits": [
+      {
+        "path": "native/audit_04401997_joint_multiclock_signed_symbol.md",
+        "sha256": "e1e1f26e85bd129e2bbd3ef3dd87eee55b310ea6a5ca0782a335a8a83ca5a137"
+      },
+      {
+        "path": "native/audit_d7573030_multiclock_variation_product.md",
+        "sha256": "f87d99e5a20315befda7be04357bd14a7f467d92b6b1f36f01a2d5d7c17f5c0a"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "root/verify_multiclock_signed_laguerre.py",
+        "sha256": "cdc2e118be942079fbb504dda9a2cc5b8bf14574c1e6e7af8f3df4b322ebc9fe"
+      },
+      {
+        "path": "root/verify_multiclock_signed_variation.py",
+        "sha256": "833a84cab376b4b7b400a92fd469349d9e3bdcfbbe1e5833c2f94f5b17c26712"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "root/NativeMulticlockSignedLaguerreFinite.lean",
+        "sha256": "32379a63818f5da552d47be12bce305732144c03649882622d5ac38ae730dd58"
+      },
+      {
+        "path": "root/NativeMulticlockSignedVariationFinite.lean",
+        "sha256": "dd834ef4b754e7db01c9ad50d6c2e49a10eba9d1a9db87eb9ada59fcd6eddf53"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "root/multiclock_laguerre_finite.log",
+        "sha256": "ecbf9e06603b1f98ff85282c01b22d9a70c5dad3975b7262b75b2c354c8d9366"
+      },
+      {
+        "path": "root/multiclock_laguerre_lean.log",
+        "sha256": "97b7663c4437393cd2d0923b0d73822553fe469a08c1c327a72da60987e3523e"
+      },
+      {
+        "path": "root/multiclock_variation_finite.log",
+        "sha256": "f122ca2bb2b472b63ae0cae72fd2a062fd2f5644146ab36335f4832a54ddcb6d"
+      },
+      {
+        "path": "root/multiclock_variation_lean.log",
+        "sha256": "e51c0645da4ae1d62af9c5c022447359ff1bdd3a00ea18bf36133946f62663a7"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-632",
+      "BGS-TRACE-1227",
+      "BGS-TRACE-1249",
+      "BGS-TRACE-2159",
+      "BGS-TRACE-2160",
+      "BGS-TRACE-2168"
+    ],
+    "externals": [],
+    "attribution": [],
+    "ready": true
+  },
+  "2170": {
+    "title": "General hyperbolic toral cold excursion pressure and transverse response",
+    "scope": "Any fixed-dimensional hyperbolic toral automorphism and Hölder Gibbs potential, normalized moduli incl native true W6; low-temperature pressure and uniform finite-volume correction, actual transverse response and compound-Poisson log moment at extensive activity, no signed spectral theorem.",
+    "proofs": [
+      {
+        "path": "carry/native_hyperbolic_toral_excursion_pressure_and_transverse_response.md",
+        "sha256": "cf8362ef3191aa71b1853edbc467675b1ee3a3a0a1bb27f540e06ad3a5470193"
+      }
+    ],
+    "audits": [
+      {
+        "path": "root/audit_hyperbolic_excursion_pressure.md",
+        "sha256": "d0454c297719d51c67b8887e306097531eee661f0390c661878d68917f85fa15"
+      },
+      {
+        "path": "native/audit_2834eef9_cf8362ef_rare_and_extensive_pressure.md",
+        "sha256": "98e8c8916f9c8a9c09d93942e7ebed33938746c13114be3ef508b041843b65d6"
+      },
+      {
+        "path": "carry/source_contract_ruelle_1976_zeta_basic_sets.md",
+        "sha256": "06040d9299582565f9a99a501a25bf89efb5e0afaf787223dce84aa38f94f793"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "carry/verify_w6_excursion_pressure.py",
+        "sha256": "e21527a6cd45f8fb97418338a75af315a7dba19ee9b08f960d25deb4080f84b0"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "carry/NativeW6ExcursionPressureFinite.lean",
+        "sha256": "ffe40126be124fb76290d311e0d59a80342f6d1340c8607d5a11f0af54be62ae"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "carry/excursion_pressure_finite.json",
+        "sha256": "0545c25fa04c70675a185bdbb30d8c48ce465d1b6a3f5ae56568d00a8f3fd50b"
+      },
+      {
+        "path": "carry/excursion_pressure_lean.log",
+        "sha256": "7a0daf9069d056e29905323e76e9903b2893a6c8505a4f234b678d515a6dfc8b"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-1221",
+      "BGS-TRACE-1227",
+      "BGS-TRACE-1249",
+      "BGS-TRACE-2156",
+      "BGS-TRACE-2162",
+      "BGS-TRACE-2163"
+    ],
+    "externals": [
+      "EXT-RUELLE-1976-GENERALIZED-ZETA",
+      "EXT-PP-1990"
+    ],
+    "attribution": [],
+    "ready": true
+  },
+  "2171": {
+    "title": "One shared compatible twist and independent complete projective CUE tower, inherited power laws and extreme multiplet shapes",
+    "scope": "True common compatible twist and same return clock for all distinct sufficiently large 41-adic levels through M, projective entire spectral-array coupling, inherited versus fresh grids and full-shape jointly marked extreme Poisson for fixed multiplet orders. No individual pin or Heisenberg claim; origins separate only when necessary.",
+    "proofs": [
+      {
+        "path": "spectral/native_single_twist_all_level_independent_whole_cue_spectra.md",
+        "sha256": "fad43f2bf3f9312b79fc73948bd30b650b2688a79363e0bbf28be8510cfff4e6"
+      },
+      {
+        "path": "spectral/native_inherited_return_grids_sine_superposition_and_poisson_power_laws.md",
+        "sha256": "0931de623b1629cead1e4db177dad402106557956f4e5dbbe881f3bccad9bbce"
+      },
+      {
+        "path": "spectral/native_single_twist_all_multiplet_extreme_poisson_shapes.md",
+        "sha256": "32ddddd4e2f142f318cc10ae4fecc95493d64f066c996cd21550227ded689199"
+      }
+    ],
+    "audits": [
+      {
+        "path": "verify/audit_joint_tower_single_twist_fad43f2b.md",
+        "sha256": "37ef6fcf3e1e417ce109f40e7598de935f4efdaca5279b4438832da0138c3713"
+      },
+      {
+        "path": "native/audit_0931de62_inherited_vs_fresh_return_grids.md",
+        "sha256": "db3ef85c50a1cff07a585bcd6bd3b3fdcdbea1ebe8dddd2f7308e21b7698e746"
+      },
+      {
+        "path": "verify/audit_joint_multiscale_poisson_multiplet_32ddddd4.md",
+        "sha256": "296de3fc8d737bb18ef929a4a7c166f86b8e04683d7aea9d41bf24194a455463"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "spectral/verify_joint_tower_power_laws.py",
+        "sha256": "8798754ee7572300a2e946e75cfd8ccc18089e85e23c8612af272e54eb656e4b"
+      },
+      {
+        "path": "spectral/verify_multiplet_extreme_shapes.py",
+        "sha256": "9b7b0d87d4721f80a5777e71e0c562ed3c0f0886a1a48d5145f42464cabcfef6"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "spectral/JointTowerPowerLawsFinite.lean",
+        "sha256": "5786dece1258bb40aa25de6aff4195ba4088543d8760c9286eb68653709a0bed"
+      },
+      {
+        "path": "spectral/MultipletExtremeShapesFinite.lean",
+        "sha256": "2843bb9eb116ae27201cbe57a6ed0cca76611699ac975bfe887ccd7fe4cf980f"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "spectral/joint_tower_power_laws_finite.json",
+        "sha256": "bdb98b95873c30431c92e0ae5278fa40208327b4acfd94689ff4c0f57b3137b2"
+      },
+      {
+        "path": "spectral/joint_tower_power_laws_replay.log",
+        "sha256": "851b3595deeef83f41c2de1616bdc5f645f1533100af9ff8d50517f9dd7c8e07"
+      },
+      {
+        "path": "spectral/multiplet_extreme_shapes_finite.json",
+        "sha256": "49cbee368d5fccfdb72d1f883c464b7e7e7adbaadf51fdffdd651dda8cbe9d8a"
+      },
+      {
+        "path": "spectral/multiplet_extreme_shapes_replay.log",
+        "sha256": "dadf26694aeffa1a21f664546137944f58f2f300740d607d59923d67e65fa019"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-9",
+      "BGS-TRACE-530",
+      "BGS-TRACE-537",
+      "BGS-TRACE-567",
+      "BGS-TRACE-1249",
+      "BGS-TRACE-2132",
+      "BGS-TRACE-2157",
+      "BGS-TRACE-2164",
+      "BGS-TRACE-2165"
+    ],
+    "externals": [
+      "EXT-BPR-QE",
+      "EXT-RAINS-2003"
+    ],
+    "attribution": [],
+    "ready": true
+  },
+  "2172": {
+    "title": "Actual zero-twist arbitrarily-late charge occupancy and non-resetting hidden-clock conditional entropy",
+    "scope": "True U_N or covered permutation sector, arbitrary late offset temporal mean with tracial source, single maximal anchored near-full projection; arbitrary many fresh hidden-time increments in unital evolving protocol and arbitrary spectator reference, not pointwise late-time or shared-clock assertion.",
+    "proofs": [
+      {
+        "path": "verify/native_zero_twist_all_time_charge_occupancy.md",
+        "sha256": "a7a417004896ec96555f178ad0ad8842e43d1f4d12504045512b0407fdaa6721"
+      }
+    ],
+    "audits": [
+      {
+        "path": "spectral/audit_all_time_charge_occupancy.md",
+        "sha256": "9db144d11705a31172a2e44664296c3b3200d99d54751baf123aca0070566fc6"
+      },
+      {
+        "path": "root/source_contract_occupancy_ergodic_minentropy.md",
+        "sha256": "62e05b0da4794fcac2072b91018a16bfccc8e5bfde0777e6b4ae3813a89edd10"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "verify/verify_all_time_charge_occupancy.py",
+        "sha256": "c0b270cfe389dd6f2b0c8098baf88c27b59d88220359afa723faccb875c6e871"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "verify/NativeAllTimeChargeOccupancyFinite.lean",
+        "sha256": "3418d0b4eea5fd62d8d877d5bcf6a09576bdf7ee608ecc4f8ea03472d2b99137"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "verify/occupancy-finite.log",
+        "sha256": "336c540ced6850912289c546b93b24b1eabe41feb99d24d313a520ee0838a75b"
+      },
+      {
+        "path": "verify/occupancy-lean.log",
+        "sha256": "5c3ce00b18cc77f71f784e60826cfdb1ab8251292d5bfd37bcda2f982bffdb57"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-1308",
+      "BGS-TRACE-2154",
+      "BGS-TRACE-2166",
+      "BGS-TRACE-2167"
+    ],
+    "externals": [
+      "EXT-JUNGE-XU-2007",
+      "EXT-KRS-2009"
+    ],
+    "attribution": [],
+    "ready": true
+  }
+}
