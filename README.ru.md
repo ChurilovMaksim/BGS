@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1930 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2015.**
-Доказано в заявленном объёме: 1859; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1935 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2020.**
+Доказано в заявленном объёме: 1864; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2020](mathematics/fixed-map/native_parabola_sixth_rank_moment_cayley_window.md) | Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order | proved |
+| [BGS-TRACE-2019](mathematics/fixed-map/native_reversible_memory_distributed_patch_signed_deletion.md) | Reversible-register signed deletion for distributed short successes in literal folded chronology | proved |
+| [BGS-TRACE-2018](mathematics/fixed-map/native_fixed_threshold_spectral_thinning_and_inverse_obstructions.md) | Fixed-resolution one-state spectral thinning, identifying weak criterion and sharp inverse obstructions | proved |
+| [BGS-TRACE-2017](mathematics/fixed-map/native_sparse_closed_window_scrambling_uniform_deterministic_completion.md) | Power cancellation from one short closed native random window under arbitrary deterministic completion | proved |
+| [BGS-TRACE-2016](mathematics/fixed-map/native_sparse_caustic_rank_third_factorial_cayley_window.md) | Three-direction sparse caustic ranks transfer the native third factorial law up to the square-root exponent | proved |
 | [BGS-TRACE-2015](mathematics/fixed-map/native_fixed_alphabet_polynomial_quantum_outlier_count.md) | Polynomial saving for actual quantum observation outlier dimension at fixed or growing alphabet and tensor degree | proved |
 | [BGS-TRACE-2014](mathematics/fixed-map/optimal_positive_rank_multiplicity_susceptibility.md) | Optimal positive-rank susceptibility at every fixed spectral multiplicity | proved |
 | [BGS-TRACE-2013](mathematics/fixed-map/fixed_phase_doublet_susceptibility.md) | Exact predetermined phase doublet susceptibility and cyclic-port phase-mean obstruction | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-2007](mathematics/fixed-map/native_blind_interval_signed_raw_graph_phase_loss.md) | Native unread-interval signed raw graph deletion and near-complete record phase blindness | proved |
 | [BGS-TRACE-2006](mathematics/fixed-map/native_short_closed_echo_full_local_pair_profile.md) | One short native closed conjugation echo reads the complete moving local pair profile | proved |
 | [BGS-TRACE-2005](mathematics/fixed-map/native_finite_alphabet_stable_classical_pair_gap.md) | Stable actual classical finite-alphabet observation gap and quantum low-Weyl exclusion | proved |
-| [BGS-TRACE-2004](mathematics/fixed-map/native_depth_rank_deletion_uniform_factorial_cayley_window.md) | Nearest-tooth depth-rank deletion enlarges the actual all-fixed-order Cayley factorial cluster window | proved |
-| [BGS-TRACE-2003](mathematics/fixed-map/native_weighted_stretched_log_filtered_echo_and_joint_scaled_bridge_design.md) | Explicit stretched-log weighted affine gap and joint independent Gaussian traces of genuinely scaled native bridges | proved |
-| [BGS-TRACE-2002](mathematics/fixed-map/native_explicit_stretched_log_signed_row_raw_congruence_deletion.md) | Explicit stretched-log signed mixed affine gap and near-full-logarithmic raw congruence-calendar deletion | proved |
-| [BGS-TRACE-2001](mathematics/fixed-map/native_fixed_residual_alphabet_discrete_group_barriers_and_conditional_gap_criterion.md) | Fixed residual-alphabet discrete obstructions and conditional gap criterion; actual elimination of every nonconstant individual Fourier character | proved |
-| [BGS-TRACE-2000](mathematics/fixed-map/native_explicit_stretched_log_alphabet_filtered_growing_echo_design.md) | Actual explicit stretched-log residual arithmetic alphabet via filtered growing quantum echo | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
