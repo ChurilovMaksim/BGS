@@ -1,0 +1,102 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2074",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_closed_history_sparse_date_total_variation_and_cylinder_escape.md": "2c81940f443298fd65b3eccd200e87e9538595c3f9d58974107c39d881628b03"
+  },
+  "replays": [
+    {
+      "id": "2074",
+      "source": "formalization/Bgs/NativeClosedHistorySparseDateFinite.lean",
+      "sha256": "ead288c50645bac894c11f64aa80e33922b9302a0fd0b90fb0d3eb8edd3cd61e",
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 0.76,
+      "finite_scope": "Standalone with warning-as-error under the pinned compiler; not a formalization of the entire analytic result."
+    },
+    {
+      "id": "2074",
+      "source": "computations/verification/verify_independent_sparse_history_gram.py",
+      "sha256": "5d72bfd0ac4525ba85057b57573d71ef5007fb1de1eebc77a44084ca5e4dd95e",
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "1ecdadd03f06e753c5458c556cf1a23b19a8e991138142b833fdbfee87439d7e",
+          "output_bytes": 244
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 2.62,
+      "stdout": "{\"exact_nonprimitive_order_three_exponent_elements\": 12, \"exact_odd_shift_modulation_Gram_matrix_elements\": 5220, \"method\": \"direct vector-index shifts and exact cyclotomic reductions; no native gap or asymptotic simulation\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "id": "2074",
+      "source": "computations/verification/verify_native_closed_history_sparse_date.py",
+      "sha256": "c4b5251ef6beae43e539ca9d7f9e1b2d96fd4a9b6cc7a2dbc8d52fe1625229bb",
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "6396ae88b238163e6a665d5766c91da03215b1cb962e0554651871ca17058d35",
+          "output_bytes": 840
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.84,
+      "stdout": "{\n  \"actual_and_stress_calendar_identities\": 148,\n  \"boundary\": \"Finite identities only; native dimension 3 at 120 digits for U, direct calendar checks use double. No asymptotic gap, Heisenberg pin or empirical fit certified.\",\n  \"distance_one_cross_controls\": 17021,\n  \"exact_cyclotomic_annihilators\": 1610,\n  \"exact_pairing_amplitudes\": 6004,\n  \"native_tau_and_declared_comparator\": {\n    \"0.157\": {\n      \"distance_to_bare\": \"0.54654815\"\n    },\n    \"1.0e-80\": {\n      \"distance_to_bare\": \"3.50035936e-80\"\n    }\n  },\n  \"relative_nonzero_weight_errors_r2\": {\n    \"5\": 0.04166666666666807,\n    \"7\": 0.02083333333333459,\n    \"9\": 0.01250000000000151,\n    \"15\": 0.00446428571428692,\n    \"21\": 0.0022727272727283143,\n    \"41\": 0.0005952380952392033,\n    \"81\": 0.00015243902439210366,\n    \"123\": 6.610259122319384e-05\n  },\n  \"status\": \"PASS\"\n}\n"
+    }
+  ]
+}

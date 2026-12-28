@@ -1,0 +1,102 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2079",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_two_shore_local_character_coherence_rigidity.md": "333472fad619639b6109d85c5453b0cc151edcdba0272842f36a13945d817c1e"
+  },
+  "replays": [
+    {
+      "id": "2079",
+      "source": "formalization/Bgs/NativeTwoShoreLocalCoherenceFinite.lean",
+      "sha256": "fbb9903a97c1f36f64854f2f780eb86920163b55ab0130a46a8bc06aaecec6f7",
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 0.65,
+      "finite_scope": "Standalone with warning-as-error under the pinned compiler; not a formalization of the entire analytic result."
+    },
+    {
+      "id": "2079",
+      "source": "computations/verification/verify_native_two_shore_local_coherence.py",
+      "sha256": "14d0b704fbb39b1bd0f3662b08ff8c4e16629b264609a74bb764b6a68a4f5f0e",
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "f94f4802c37ba642efa13ffbf630dd704fb2f355a73f25f32793bdff4eeb1806",
+          "output_bytes": 500
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.77,
+      "stdout": "{\n  \"boundary\": \"Exact finite Fourier/support and numerical slice, dyadic, and disjoint-collar controls only. Does not verify Hamiltonian group closure, scaled Egorov or the asymptotic pin.\",\n  \"checks\": {\n    \"date_covers\": 65534,\n    \"dyadic_bounds\": 2984,\n    \"finite_character_slices\": 18,\n    \"joint_collar_bounds\": 2048,\n    \"mesh_nonoverlaps\": 576,\n    \"normalized_projection\": 32,\n    \"partial_trace_slices\": 18,\n    \"pure_affinities\": 9,\n    \"slice_lipschitz\": 288\n  },\n  \"status\": \"PASS\"\n}\n"
+    },
+    {
+      "id": "2079",
+      "source": "computations/verification/verify_two_shore_independent.py",
+      "sha256": "4849664e29d655499ec7c391629da892d638462484d33ffb642a9161000e5f1e",
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "bdd77f58e4aec251a85aa6b4ddfaf07706adac7eb4d2ab5b76e63509b4a05ad4",
+          "output_bytes": 835
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 2.81,
+      "stdout": "{\"checks\": {\"actual_weyl_characters\": 706, \"capture_dyadic_plateau\": 1377, \"cyclic_separated_shift\": 320, \"dual_spectral_trace_bound\": 96, \"dyadic_ramp_uniform_not_shell_count\": 4267, \"group_fourier_equals_slice\": 102, \"mixed_hellinger_bound\": 102, \"mixed_success_trace_distance\": 6, \"nonhermitian_reduced_intertwiner\": 27, \"nonhermitian_trace_contraction\": 27, \"nonzero_alias_is_diagonal\": 12, \"one_matching_joint_collar_bound\": 5456, \"opposite_degree_trace\": 96, \"pure_hellinger_equality\": 34, \"pure_success_trace_distance\": 2, \"retained_vertex_covers_good_edges\": 8188, \"seam_negative_control\": 12, \"summed_egorov_error_arithmetic\": 17}, \"negative_controls\": [\"seam\", \"large_shift_alias\", \"optimized_interpreter\"], \"pass\": true, \"scope\": \"finite kernels only; no native asymptotic, Hamiltonian closure, or unthinned norm asserted\"}\n"
+    }
+  ]
+}

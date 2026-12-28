@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2009 registered claims; latest TRACE: BGS-TRACE-2072.**
-Proved at stated scope: 1938; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2016 registered claims; latest TRACE: BGS-TRACE-2079.**
+Proved at stated scope: 1945; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,13 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2079](mathematics/fixed-map/registration_trace_2079.md) | Two-shore local coherence rigidity: a full native macroscopic law and constant coherent gap for perforated apertures | proved |
+| [BGS-TRACE-2078](mathematics/fixed-map/registration_trace_2078.md) | Sparse inverse-secular programming at three temperatures with the entire Heisenberg band preserved | proved |
+| [BGS-TRACE-2077](mathematics/fixed-map/registration_trace_2077.md) | Native common-mark critical perturbation law and the exact gauge-quotient metric | proved |
+| [BGS-TRACE-2076](mathematics/fixed-map/registration_trace_2076.md) | The full peak-curvature inverse problem and two ordinary Clark weight lists | proved |
+| [BGS-TRACE-2075](mathematics/fixed-map/registration_trace_2075.md) | The missing coordinate for ordered even-dimensional reciprocal secular amplitudes | proved |
+| [BGS-TRACE-2074](mathematics/fixed-map/registration_trace_2074.md) | Sharp microscopic joint equidistribution of sparse dates in genuine closed exact-character histories | proved |
+| [BGS-TRACE-2073](mathematics/fixed-map/registration_trace_2073.md) | Cyclic physical force codes: a stabilizer law for the primitive signed mass that escapes square-energy detection | proved |
 | [BGS-TRACE-2072](mathematics/fixed-map/odd_secular_inverse_coordinate_diffeomorphism.md) | Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge | proved |
 | [BGS-TRACE-2071](mathematics/fixed-map/inverse_secular_alternating_blocks_and_sharp_renyi.md) | Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport | proved |
 | [BGS-TRACE-2070](mathematics/fixed-map/deterministic_reciprocal_gamma_diffuse_rigidity_all_shapes.md) | All fixed reciprocal-Gamma shape parameters: diffuse-limit rigidity and pure atomicity below shape one, with finite reference separation | proved |
@@ -137,13 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2066](mathematics/fixed-map/native_imprimitive_force_profile_complete_deletion.md) | Complete signed deletion of imprimitive actual clean liftable force profiles, including primitive offsets | proved |
 | [BGS-TRACE-2065](mathematics/fixed-map/native_regular_action_extensive_prouhet_phase_resonance.md) | Actual source-typical extensive Prouhet near-energy-resonant occupation profiles at Heisenberg clocks | proved |
 | [BGS-TRACE-2064](mathematics/fixed-map/native_complete_clean_force_signed_cancellation.md) | Complete native clean liftable physical force profile signed cancellation and full far square-energy suppression | proved |
-| [BGS-TRACE-2063](mathematics/fixed-map/native_dense_temporal_repetition_signed_deletion.md) | Uniform actual dense temporal repeated-offset signed deletion, shifted near cosets, and interlaced pair-only record classes | proved |
-| [BGS-TRACE-2062](mathematics/fixed-map/native_full_padic_trace_divided_power_obstruction.md) | Exact full native normalized 41-adic trace ideals, divided-power coefficient congruences and cyclic time-depth refinement | proved |
-| [BGS-TRACE-2061](mathematics/fixed-map/native_coupled_autocorrelation_superplanck_obstruction.md) | Near-native operator completions with entire signed-history autocorrelation stability yet incompatible canonical limits | proved |
-| [BGS-TRACE-2060](mathematics/fixed-map/native_full_vector_closed_history_logarithmic_design.md) | Logarithmic-clock balanced design for exact native closed full-vector Weyl histories and multiple gauge anchors | proved |
-| [BGS-TRACE-2059](mathematics/fixed-map/native_fixed_integer_weight_one_axis_gap_candidate.md) | Uniform native one-axis quantum exact-character gap for arbitrary fixed nonzero integer weights | proved |
-| [BGS-TRACE-2058](mathematics/fixed-map/native_mixed_one_axis_character_gap_candidate.md) | Actual mixed-tape-sign one-axis constant quantum gap via literal second-jet phase splitting | proved |
-| [BGS-TRACE-2057](mathematics/fixed-map/native_full_character_history_signed_autocorrelation.md) | Actual complete signed history autocorrelations and exponential absolute mass cancellation on Heisenberg windows | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

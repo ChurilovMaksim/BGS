@@ -61907,6 +61907,251 @@
       "proof_dependencies": [
         "mathematics/fixed-map/odd_secular_inverse_jacobian_bridge_tangent.md"
       ]
+    },
+    {
+      "id": "BGS-TRACE-2073",
+      "title": "Cyclic physical force codes: a stabilizer law for the primitive signed mass that escapes square-energy detection",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2073.md",
+      "dependencies": [
+        "BGS-TRACE-2053",
+        "BGS-TRACE-2057",
+        "BGS-TRACE-2059",
+        "BGS-TRACE-2063",
+        "BGS-TRACE-2064",
+        "BGS-TRACE-2066"
+      ],
+      "dependency_scope": "The fixed-degree signed trace and one-axis weighted projection gaps of TRACE2053/2057/2059, chronological fold TRACE2063, closed-gauge force pushforward TRACE2064 and clean liftable force reduction TRACE2066 are applied exactly in their native fixed-physical scopes. Earlier displacement and mark comparisons are not premises.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2073_independent_cyclic_force_codes_analytic_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2073_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_2073_independent_force_code_two_seam.py",
+        "computations/verification/verify_native_cyclic_force_codes_finite.py"
+      ],
+      "boundary": "At fixed physical coupling and m in a compact Heisenberg band, affine cyclic force codes with fixed block size/filters have signed clean subtotal |J| times the zero-target indicator and primitive subtotal (|J|−1) times that indicator up to exponentially small error, although nonzero code square energy is exponentially small. Under uniform closed-gauge marks the primitive field tends in law and all fixed moments to Exp(1)−1. No control of the unrestricted primitive residual at the deterministic mark.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeCyclicForceCodesFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_cyclic_force_codes_primitive_coherence.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2074",
+      "title": "Sharp microscopic joint equidistribution of sparse dates in genuine closed exact-character histories",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2074.md",
+      "dependencies": [
+        "BGS-TRACE-2049",
+        "BGS-TRACE-2057"
+      ],
+      "dependency_scope": "TRACE2049 supplies the uniform exact-character contraction in the actual doubled balanced degree; TRACE2057 supplies genuine chronological histories and the native permutation tensors. Character Gram counts and the sparse-date comparison are derived here. The TRACE2048 sign convention is a harmless coordinate relabel, not a further gap.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2074_independent_sparse_history_review.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2074_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_independent_sparse_history_gram.py",
+        "computations/verification/verify_native_closed_history_sparse_date.py"
+      ],
+      "boundary": "For fixed balanced degree, squared closed physical complementary-history amplitudes on q cyclic dates have total-variation distance from product-uniform at most C_r(q/N² + D³q θ^(L−2) + D²θ^(m−1)) under the stated normalization. Sharp order-N² horizon obstruction already at r=1, with cylinder escape bounds. Neither decorrelation of unmarked eigenphases nor coherent ungated loss is asserted.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeClosedHistorySparseDateFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_closed_history_sparse_date_total_variation_and_cylinder_escape.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2075",
+      "title": "The missing coordinate for ordered even-dimensional reciprocal secular amplitudes",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2075.md",
+      "dependencies": [
+        "BGS-TRACE-2071"
+      ],
+      "dependency_scope": "TRACE2071 supplies strict positive adjacent-edge representation/odd-block positivity. Lagrange interpolation, rank-one circle determinant identity, Jacobian and reference law are finite derivations. The odd inverse theorem TRACE2072 is contrast only; the fixed native tower is odd.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2075_even_inverse_core_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2075_even_christoffel_volume_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2075_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_even_secular_phase_inverse.py"
+      ],
+      "boundary": "In ordered simple even dimension, inverse root amplitudes plus alternating angular gap sum are global analytic coordinates: the amplitude-only fibres are full open intervals. The explicit two-parity log-volume equals the square of (m−1)! times the trace of the inverse Toeplitz moment matrix, with sharp equality at two interlacing regular clocks; iid uniform angles induce the stated reference density only. No even-dimensional native law or uniform metric inverse bound follows.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/EvenSecularAlternatingPhaseFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/even_inverse_secular_alternating_phase_coordinate.md",
+        "mathematics/fixed-map/even_christoffel_volume_jacobian.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2076",
+      "title": "The full peak-curvature inverse problem and two ordinary Clark weight lists",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2076.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1115"
+      ],
+      "dependency_scope": "The finite curvature and ordinary Clark reconstruction is proved for any ordered simple circular spectrum in the note. FM008 supplies simplicity only for its literal native specialization. TRACE1115 enters only for the optional two native cyclic position seeds, not the intrinsic curvature or inverse theorem.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2076_review-secular-peak-two-clark-inverse.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2076_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_clark_peak_independent.py",
+        "computations/verification/verify_peak_curvature_clark_inverse.py"
+      ],
+      "boundary": "For any finite ordered simple circular spectrum modulo common phase, inverse peak curvatures with normalization n/(4K_i) parametrize the entire open probability simplex. For fixed nonzero rank-one phase the two positive ordinary Clark lists determine the marked pair up to unitary equivalence and phase; finite error and isometry estimates are scoped to their stated norms. No native microscopic curvature or mark distribution.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/PeakCurvatureClarkInverseFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/secular_peak_curvature_and_two_clark_weight_inverse.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2077",
+      "title": "Native common-mark critical perturbation law and the exact gauge-quotient metric",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2077.md",
+      "dependencies": [
+        "BGS-TRACE-1967",
+        "BGS-TRACE-2053"
+      ],
+      "dependency_scope": "TRACE2053 supplies the uniform balanced fixed-degree native one-axis complementary gap. Its primitive, order-N alphabet uses the convention of TRACE1967 for exclusion of unbalanced charges. TRACE2061 is the subcritical predecessor, not an additional quantitative premise.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2077_review-native-common-mark-critical.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2077_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_critical_and_quartic_independent.py",
+        "computations/verification/verify_native_common_mark_critical_perturbation_metric.py"
+      ],
+      "boundary": "For the actual scalar-marked maps U and U exp(i εD), fixed moments in the critical regime approach a proper Gaussian pair with cross-covariance exp(−u), with u the subsequential limit of m ε²γ. The positive form γ has exactly the diagonal conjugation tangent nullspace; supercritical independence needs the stated uniform nondegeneracy and time conditions. It is not a deterministic unmarked trace, original pin or BGS limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeCommonMarkPerturbationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_common_mark_critical_perturbation_metric.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2078",
+      "title": "Sparse inverse-secular programming at three temperatures with the entire Heisenberg band preserved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2078.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-FM-013",
+        "BGS-TRACE-2068"
+      ],
+      "dependency_scope": "Self-contained sparse sign-preserving comparison on a macroscopically equidistributed simple baseline; only FM008 and FM013 for the native baseline. TRACE2068 supplies reciprocal-exponential entropy concentration at shape one. TRACE2069–2072 are comparison or converse context, not a prior realization theorem.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2078_sparse_surgery_independent_inverse_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2078_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sparse_secular_programming.py",
+        "computations/verification/verify_sparse_surgery_independent_inverse.py"
+      ],
+      "boundary": "For any simple macroscopically uniform baseline, a single nonnative determinant-preserving sparse spectral completion keeps bounded unfolded window laws and the complete fixed Heisenberg-band energies within o(1), while prescribing different inverse-Gamma source limits at shapes >1, =1 and <1. Counts, sub-Planck refinements and weak-Sine assumptions have exactly their stated conditions. This does not evaluate native inverse weights or the physical signed statistic.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/SparseSecularProgrammingFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/three-temperature-sparse-secular-surgery.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2079",
+      "title": "Two-shore local coherence rigidity: a full native macroscopic law and constant coherent gap for perforated apertures",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2079.md",
+      "dependencies": [
+        "BGS-TRACE-1287",
+        "BGS-TRACE-2040",
+        "BGS-TRACE-2047",
+        "BGS-TRACE-2049"
+      ],
+      "dependency_scope": "TRACE2040 supplies Hamiltonian closure and stratum classification, TRACE2047 excludes a finite angular invariant, TRACE2049 supplies the actual ordinary/scaled Egorov pair calculus and bounded-label comparison, TRACE1287 the fixed Weyl/Husimi physical total chord. TRACE2054 is context only.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2079_coherence_two_shore_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2079_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_two_shore_local_coherence.py",
+        "computations/verification/verify_two_shore_independent.py"
+      ],
+      "boundary": "If every fixed nonzero local coherence offset vanishes on the two actual shores, their macroscopic total-label laws both differ weakly by o(1) from t δ₀+(1−t) area at fixed balanced degree. This yields a uniform inverse and a constant coherent gap for the stated finitely separated perforated apertures. It is not a uniform gap for arbitrary unthinned broad masks or an all-endpoint product law.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeTwoShoreLocalCoherenceFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_two_shore_local_character_coherence_rigidity.md"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

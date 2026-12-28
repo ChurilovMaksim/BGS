@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+Seven reviewed claims add physical cyclic force-code subtotals, closed-history sparse-date equidistribution, even inverse secular geometry, peak-curvature/Clark coordinates, a common-mark perturbation metric, sparse nonnative three-regime programming, and native two-shore local-coherence rigidity. Native claims concern precisely their stated observables; comparison spectra, randomized marks and reference laws do not select the original unmarked process. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 28 December Dirac inverse-secular coordinate wave: Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport; Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
 
 28 December Dirac deterministic reciprocal-weight rigidity wave: Universal diffuse-limit rotation-orbit rigidity and uniform finite-observable separation for deterministic reciprocal-exponential measures; All fixed reciprocal-Gamma shape parameters: diffuse-limit rigidity and pure atomicity below shape one, with finite reference separation. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
@@ -1253,7 +1255,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2009 registered claims: 1938 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2016 registered claims: 1945 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1420,7 +1422,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1899 claims)
+### TRACE family (1906 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3323,5 +3325,12 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2070` | **PROVED** | All fixed reciprocal-Gamma shape parameters: diffuse-limit rigidity and pure atomicity below shape one, with finite reference separation |
 | `BGS-TRACE-2071` | **PROVED** | Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport |
 | `BGS-TRACE-2072` | **PROVED** | Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge |
+| `BGS-TRACE-2073` | **PROVED** | Cyclic physical force codes: a stabilizer law for the primitive signed mass that escapes square-energy detection |
+| `BGS-TRACE-2074` | **PROVED** | Sharp microscopic joint equidistribution of sparse dates in genuine closed exact-character histories |
+| `BGS-TRACE-2075` | **PROVED** | The missing coordinate for ordered even-dimensional reciprocal secular amplitudes |
+| `BGS-TRACE-2076` | **PROVED** | The full peak-curvature inverse problem and two ordinary Clark weight lists |
+| `BGS-TRACE-2077` | **PROVED** | Native common-mark critical perturbation law and the exact gauge-quotient metric |
+| `BGS-TRACE-2078` | **PROVED** | Sparse inverse-secular programming at three temperatures with the entire Heisenberg band preserved |
+| `BGS-TRACE-2079` | **PROVED** | Two-shore local coherence rigidity: a full native macroscopic law and constant coherent gap for perforated apertures |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
