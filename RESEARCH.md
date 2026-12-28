@@ -1,5 +1,7 @@
 # BGS research brief
 
+Seven reviewed claims add physical cyclic force-code subtotals, closed-history sparse-date equidistribution, even inverse secular geometry, peak-curvature/Clark coordinates, a common-mark perturbation metric, sparse nonnative three-regime programming, and native two-shore local-coherence rigidity. Native claims concern precisely their stated observables; comparison spectra, randomized marks and reference laws do not select the original unmarked process. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 28 December Dirac inverse-secular coordinate wave: Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport; Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
 
 28 December Dirac deterministic reciprocal-weight rigidity wave: Universal diffuse-limit rotation-orbit rigidity and uniform finite-observable separation for deterministic reciprocal-exponential measures; All fixed reciprocal-Gamma shape parameters: diffuse-limit rigidity and pure atomicity below shape one, with finite reference separation. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.

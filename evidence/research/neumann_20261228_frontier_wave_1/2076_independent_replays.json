@@ -1,0 +1,102 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2076",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/secular_peak_curvature_and_two_clark_weight_inverse.md": "9c571272cd6d8057740a7f56cae8cc17f84a5dd214e7c6ae7950f9d6c2e80f01"
+  },
+  "replays": [
+    {
+      "id": "2076",
+      "source": "formalization/Bgs/PeakCurvatureClarkInverseFinite.lean",
+      "sha256": "21e220a6f4da07cb408954f8d817b83f5bab9f03c704371b0cdb59951100399e",
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 2.98,
+      "finite_scope": "Standalone with warning-as-error under the pinned compiler; not a formalization of the entire analytic result."
+    },
+    {
+      "id": "2076",
+      "source": "computations/verification/verify_clark_peak_independent.py",
+      "sha256": "29332002eb47647f54659dc13b64fbd1d183d2570cb69180b547796063d34d62",
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "2a03fcb50e119062e82c9edf19174bb8d0f26b13667762c9f0099026988cb9b6",
+          "output_bytes": 161
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "2a03fcb50e119062e82c9edf19174bb8d0f26b13667762c9f0099026988cb9b6",
+          "output_bytes": 161
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "2a03fcb50e119062e82c9edf19174bb8d0f26b13667762c9f0099026988cb9b6",
+          "output_bytes": 161
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "2a03fcb50e119062e82c9edf19174bb8d0f26b13667762c9f0099026988cb9b6",
+          "output_bytes": 161
+        }
+      ],
+      "seconds": 5.25,
+      "stdout": "PASS 150 direct rank-one unitary spectra at N=2,3,4,5,8, including negative cot(phi/2), 50 peak/finite-inverse comparisons and ten closed two-node calibrations.\n"
+    },
+    {
+      "id": "2076",
+      "source": "computations/verification/verify_peak_curvature_clark_inverse.py",
+      "sha256": "9412dafa94a66619a1cb51bb8f964834e66d4d61596d509cc6a294cbbff84765",
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "155458ef3e2cae817a31eb5f14af76be3b52f4e3756aacb13549b6d107360dab",
+          "output_bytes": 292
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 5.59,
+      "stdout": "{\"even_rectangle_negatives\": 3, \"exact_gram_entries\": 6490, \"exact_interlacing_cases\": 55, \"exact_score_identities\": 330, \"largest_secant_to_bound_ratio\": 0.5671244402538305, \"max_reconstruction_error\": 3.3439917501709715e-13, \"numerical_checks\": 420, \"numerical_pairs\": 84, \"peak_tests\": 7}\n"
+    }
+  ]
+}

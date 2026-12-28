@@ -1,0 +1,102 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2077",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_common_mark_critical_perturbation_metric.md": "c76076798773bb9e69f2c73ad2c1abe661e4c5e7a2d45eb717ef550d22b309fa"
+  },
+  "replays": [
+    {
+      "id": "2077",
+      "source": "formalization/Bgs/NativeCommonMarkPerturbationFinite.lean",
+      "sha256": "51499bf56fd72a1154b226ac6346b5ec99d9b635033e792fabecd63068ff25d2",
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 2.42,
+      "finite_scope": "Standalone with warning-as-error under the pinned compiler; not a formalization of the entire analytic result."
+    },
+    {
+      "id": "2077",
+      "source": "computations/verification/verify_critical_and_quartic_independent.py",
+      "sha256": "d6318bc2e61a566bd798304b5b059b294258fd341b24ea55aa5009f89a4a314b",
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "615f34af39774386f75e230806caea1645eea788aa42afdacefacbae12da3aeb",
+          "output_bytes": 244
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "615f34af39774386f75e230806caea1645eea788aa42afdacefacbae12da3aeb",
+          "output_bytes": 244
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "615f34af39774386f75e230806caea1645eea788aa42afdacefacbae12da3aeb",
+          "output_bytes": 244
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "615f34af39774386f75e230806caea1645eea788aa42afdacefacbae12da3aeb",
+          "output_bytes": 244
+        }
+      ],
+      "seconds": 4.91,
+      "stdout": "PASS 40 mixed second-order generator assignments at N=3,5, r=1,2 (maximum diagonal error 2.22e-16); 20 direct common-mark checks; 8 quartic BCH/gauge checks; all 40 sign patterns and exact 4-index contraction matches. Finite illustration only.\n"
+    },
+    {
+      "id": "2077",
+      "source": "computations/verification/verify_native_common_mark_critical_perturbation_metric.py",
+      "sha256": "8c1c4e2d4882c3379368b5e889d03cf9b7560c8c8eedf23d1c133a25a0164476",
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "afd6ea2e4962a68196fe2c376f7d3a25ea66d7fba4a2874fd16fa8e9d9eb7686",
+          "output_bytes": 290
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 2.99,
+      "stdout": "PASS effective diagonal cases=80, gauge/commuting=16, unbalanced charges=16, independent spectra=8\nmax exact-diagonal residual=3.9e-16; max N*offdiag=0.922158; max N*generator error=0.691618\nFinite seeded QR tests only; actual fixed-degree gap is inherited TRACE2053, not proved by replay.\n"
+    }
+  ]
+}

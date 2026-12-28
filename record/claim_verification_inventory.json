@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "04c56d034fbbd9385eca474d0bdf5dabc63e1540",
+  "source_blob_sha": "50dac1429eddf42e6a04a23887bf8d17e5100d1b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -78972,6 +78972,279 @@
         "partial_lean_finite_steps_only"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2073",
+      "title": "Cyclic physical force codes: a stabilizer law for the primitive signed mass that escapes square-energy detection",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "At fixed physical coupling and m in a compact Heisenberg band, affine cyclic force codes with fixed block size/filters have signed clean subtotal |J| times the zero-target indicator and primitive subtotal (|J|−1) times that indicator up to exponentially small error, although nonzero code square energy is exponentially small. Under uniform closed-gauge marks the primitive field tends in law and all fixed moments to Exp(1)−1. No control of the unrestricted primitive residual at the deterministic mark.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2073_independent_cyclic_force_codes_analytic_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2073_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_2073_independent_force_code_two_seam.py",
+        "computations/verification/verify_native_cyclic_force_codes_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCyclicForceCodesFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2074",
+      "title": "Sharp microscopic joint equidistribution of sparse dates in genuine closed exact-character histories",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "For fixed balanced degree, squared closed physical complementary-history amplitudes on q cyclic dates have total-variation distance from product-uniform at most C_r(q/N² + D³q θ^(L−2) + D²θ^(m−1)) under the stated normalization. Sharp order-N² horizon obstruction already at r=1, with cylinder escape bounds. Neither decorrelation of unmarked eigenphases nor coherent ungated loss is asserted.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2074_independent_sparse_history_review.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2074_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_independent_sparse_history_gram.py",
+        "computations/verification/verify_native_closed_history_sparse_date.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeClosedHistorySparseDateFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2075",
+      "title": "The missing coordinate for ordered even-dimensional reciprocal secular amplitudes",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "In ordered simple even dimension, inverse root amplitudes plus alternating angular gap sum are global analytic coordinates: the amplitude-only fibres are full open intervals. The explicit two-parity log-volume equals the square of (m−1)! times the trace of the inverse Toeplitz moment matrix, with sharp equality at two interlacing regular clocks; iid uniform angles induce the stated reference density only. No even-dimensional native law or uniform metric inverse bound follows.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2075_even_inverse_core_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2075_even_christoffel_volume_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2075_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_even_secular_phase_inverse.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/EvenSecularAlternatingPhaseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2076",
+      "title": "The full peak-curvature inverse problem and two ordinary Clark weight lists",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "For any finite ordered simple circular spectrum modulo common phase, inverse peak curvatures with normalization n/(4K_i) parametrize the entire open probability simplex. For fixed nonzero rank-one phase the two positive ordinary Clark lists determine the marked pair up to unitary equivalence and phase; finite error and isometry estimates are scoped to their stated norms. No native microscopic curvature or mark distribution.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2076_review-secular-peak-two-clark-inverse.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2076_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_clark_peak_independent.py",
+        "computations/verification/verify_peak_curvature_clark_inverse.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PeakCurvatureClarkInverseFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2077",
+      "title": "Native common-mark critical perturbation law and the exact gauge-quotient metric",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "For the actual scalar-marked maps U and U exp(i εD), fixed moments in the critical regime approach a proper Gaussian pair with cross-covariance exp(−u), with u the subsequential limit of m ε²γ. The positive form γ has exactly the diagonal conjugation tangent nullspace; supercritical independence needs the stated uniform nondegeneracy and time conditions. It is not a deterministic unmarked trace, original pin or BGS limit.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2077_review-native-common-mark-critical.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2077_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_critical_and_quartic_independent.py",
+        "computations/verification/verify_native_common_mark_critical_perturbation_metric.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCommonMarkPerturbationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2078",
+      "title": "Sparse inverse-secular programming at three temperatures with the entire Heisenberg band preserved",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "For any simple macroscopically uniform baseline, a single nonnative determinant-preserving sparse spectral completion keeps bounded unfolded window laws and the complete fixed Heisenberg-band energies within o(1), while prescribing different inverse-Gamma source limits at shapes >1, =1 and <1. Counts, sub-Planck refinements and weak-Sine assumptions have exactly their stated conditions. This does not evaluate native inverse weights or the physical signed statistic.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2078_sparse_surgery_independent_inverse_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2078_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sparse_secular_programming.py",
+        "computations/verification/verify_sparse_surgery_independent_inverse.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/SparseSecularProgrammingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2079",
+      "title": "Two-shore local coherence rigidity: a full native macroscopic law and constant coherent gap for perforated apertures",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "If every fixed nonzero local coherence offset vanishes on the two actual shores, their macroscopic total-label laws both differ weakly by o(1) from t δ₀+(1−t) area at fixed balanced degree. This yields a uniform inverse and a constant coherent gap for the stated finitely separated perforated apertures. It is not a uniform gap for arbitrary unthinned broad masks or an all-endpoint product law.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_1/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/2079_coherence_two_shore_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_1/2079_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_1/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_two_shore_local_coherence.py",
+        "computations/verification/verify_two_shore_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoShoreLocalCoherenceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
     }
   ],
   "recovery_upgrade": {

@@ -1,0 +1,102 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2073",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_cyclic_force_codes_primitive_coherence.md": "767f32f589ff0fe776650f87dbb66f1b16146c51deaacf3f8e043e1a131beb26"
+  },
+  "replays": [
+    {
+      "id": "2073",
+      "source": "formalization/Bgs/NativeCyclicForceCodesFinite.lean",
+      "sha256": "e8921865c718fe3ba7d677c2c8176dfdf2ee8c97cfa867b0cba0678121a83f24",
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 1.23,
+      "finite_scope": "Standalone with warning-as-error under the pinned compiler; not a formalization of the entire analytic result."
+    },
+    {
+      "id": "2073",
+      "source": "computations/verification/verify_2073_independent_force_code_two_seam.py",
+      "sha256": "d22c4f1a7328901a96c4ff8c58e05d9cd4d289976b3c3aed334b247d72b39012",
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "2ec24a38af3740a27afacae3d7a76960fcded706c8e9583bd5eccc5d6eab9d7b",
+          "output_bytes": 283
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.35,
+      "stdout": "{\n  \"boundary\": \"Random unitary finite chronology/combinatorial replay, not verification of the imported asymptotic quantum gap.\",\n  \"checks\": {\n    \"all_affine_square_targets\": 182,\n    \"binary_cyclic_stabilizers\": 501,\n    \"noncommuting_twisted_seam\": 64\n  },\n  \"status\": \"PASS\"\n}\n"
+    },
+    {
+      "id": "2073",
+      "source": "computations/verification/verify_native_cyclic_force_codes_finite.py",
+      "sha256": "6d7fb9627e925faa6c8db4b572e7ec66f60e6f71f3095ca9433b0610c89b755c",
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "3ed2eefe2278b9a0c583a89553da68692c2f0b004945fecb0a20ef883d7913c3",
+          "output_bytes": 1295
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 4.16,
+      "stdout": "{\"cases\": [{\"alphabet\": 3, \"force_kernel\": 1, \"groupsize\": 27, \"m\": 3, \"unitary_denominator\": 54}, {\"alphabet\": 3, \"force_kernel\": 9, \"groupsize\": 81, \"m\": 4, \"unitary_denominator\": 54}, {\"alphabet\": 3, \"force_kernel\": 1, \"groupsize\": 729, \"m\": 6, \"unitary_denominator\": 54}], \"check_counts\": {\"actual_nonreal_autocorrelation_orientation\": 3, \"actual_seam_permutation_trace\": 8, \"all_mark_imprimitive_mobius\": 837, \"all_target_code_Fourier_and_doubled_trace\": 3024, \"boolean_exact_totient_atoms\": 22, \"calibrated_exact_unitary\": 3, \"closed_gauge_intensity_sign\": 837, \"composite_primitive_offset_imprimitive_force\": 1, \"doubled_exact_singleton_weight_classes\": 29880, \"exact_circulant_fold_columns\": 23220, \"exact_full_force_parseval\": 3, \"force_commutation_all_tested_words\": 9504, \"no_zero_column_hypothesis\": 29880, \"nonunit_weight_control\": 1, \"odd_composite_filter_force_commutation\": 13122, \"permutation_seam_vs_filter_stabilizer\": 29880, \"reject_omitted_kernel_cross_terms\": 8, \"true_force_fibre_kernel\": 3, \"true_two_colour_trace_and_hermitian\": 837, \"zero_syndrome_exact_membership\": 3024}, \"exact_ring\": \"Eisenstein integers (common denominators omitted only on both sides)\", \"scope\": \"finite algebra and negative controls only; no native asymptotic or peer review\", \"status\": \"PASS\"}\n"
+    }
+  ]
+}

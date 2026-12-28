@@ -1090,3 +1090,11 @@ import Bgs.InverseSecularAlternatingFinite
 import Bgs.PositiveEdgeLocalizationFinite
 import Bgs.ReversibleReciprocalTransportFinite
 import Bgs.OddSecularInverseCoordinatesFinite
+
+import Bgs.EvenSecularAlternatingPhaseFinite
+import Bgs.NativeClosedHistorySparseDateFinite
+import Bgs.NativeCommonMarkPerturbationFinite
+import Bgs.NativeCyclicForceCodesFinite
+import Bgs.NativeTwoShoreLocalCoherenceFinite
+import Bgs.PeakCurvatureClarkInverseFinite
+import Bgs.SparseSecularProgrammingFinite
