@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "99482e384da568590b5c5c27c59a564098eda11c",
+  "source_blob_sha": "7c3548d26c4fa9c1b757eefd74f2fa773c40dc75",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -81202,6 +81202,98 @@
         "evidence": 12,
         "verifiers": 8,
         "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2125",
+      "title": "Near-critical first-moment holonomy designs for an open class of small band-limited hyperbolic torus perturbations",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "Fix a positive-expanding hyperbolic integral cat congruent to the identity modulo two, finite symmetric Fourier support and any fixed K>1. A coefficient threshold depending on all three gives the claimed bounded-test winding covariance, one-copy traceless Hilbert–Schmidt contraction and near-full compatible first-moment designs through all odd dimensions. The unperturbed cat is included; the result neither gives a threshold uniform as K decreases to one nor evaluates the original canonical form factor.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_11/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_11/reviews/spectral/independent_general_small_bandlimited_designs_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_11/reviews/inverse/general_bandlimited_hyperbolic_cat_design_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_11/reviews/audit/review-general-hyperbolic-torus-designs.md",
+        "evidence/research/neumann_20261228_frontier_wave_11/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_11/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_11/2125_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_11/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_general_small_bandlimited_hyperbolic_torus_designs.py",
+        "computations/verification/verify_general_small_bandlimited_designs_independent.py",
+        "computations/verification/verify_general_odd_composite_hyperbolic_quantization_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGeneralSmallBandlimitedHyperbolicDesignsFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2126",
+      "title": "Phase-uniform two-positive holonomy contraction and polynomial-rank balanced expansion at the literal coupling",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "At the actual nonzero physical coupling, arbitrary scalar rephasings of the true unbalanced two-positive operators still leave a uniform contraction, including on a reusable clustered logarithmic sample. In the balanced channel every equal-rank pair of projections up to a fixed positive power of N loses a uniform fraction of mass. This is a genuine small-rank four-leg estimate, not a gap on all four-leg modes, not a full unitary two-design, and not an evaluation of the canonical form factor. The literal Fourier separation and projective gaps have quantitative small-coupling margins for the stated fixed model, not an effective physical dimension of onset.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_11/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_11/reviews/inverse/projective_two_positive_holonomy_gap_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_11/reviews/spectral/independent_projective_two_positive_native_gap_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_11/reviews/inverse/balanced_holonomy_polynomial_smallset_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_11/reviews/primitive/independent_balanced_holonomy_small_rank_and_reflection_margins_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_11/reviews/spectral/independent_literal_anchor_gap_margins_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_11/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_11/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_11/2126_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_11/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_projective_positive_pair_holonomy.py",
+        "computations/verification/verify_two_positive_projective_holonomy_gap_independent.py",
+        "computations/verification/verify_projective_two_positive_native_gap_independent.py",
+        "computations/verification/verify_balanced_holonomy_polynomial_rank_small_set.py",
+        "computations/verification/verify_polynomial_rank_balanced_smallset_independent.py",
+        "computations/verification/verify_independent_balanced_holonomy_small_rank_tubes.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePositivePairProjectiveAnchorFinite.lean",
+        "formalization/Bgs/NativeBalancedHolonomySparseExpansionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 10,
+        "verifiers": 6,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",

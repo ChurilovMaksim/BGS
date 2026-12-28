@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2061 registered claims; latest TRACE: BGS-TRACE-2124.**
-Proved at stated scope: 1990; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2063 registered claims; latest TRACE: BGS-TRACE-2126.**
+Proved at stated scope: 1992; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2126](mathematics/fixed-map/registration_trace_2126.md) | Phase-uniform two-positive holonomy contraction and polynomial-rank balanced expansion at the literal coupling | proved |
+| [BGS-TRACE-2125](mathematics/fixed-map/registration_trace_2125.md) | Near-critical first-moment holonomy designs for an open class of small band-limited hyperbolic torus perturbations | proved |
 | [BGS-TRACE-2124](mathematics/fixed-map/registration_trace_2124.md) | Sharp and tapered growing scalar moments of actual windings and compatible returns | proved |
 | [BGS-TRACE-2123](mathematics/fixed-map/registration_trace_2123.md) | Chronological physical winding codes and first-moment design conditional on the suffix | proved |
 | [BGS-TRACE-2122](mathematics/fixed-map/registration_trace_2122.md) | Hilbert–Schmidt mixing and a logarithmic library of true near-critical winding loops | proved |
@@ -142,8 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2113](mathematics/fixed-map/registration_trace_2113.md) | Positive Weyl readouts of the full pin, critical bias and the spectral diagonal | proved |
 | [BGS-TRACE-2112](mathematics/fixed-map/registration_trace_2112.md) | The all-winding stationary-root representation and its cyclic diagonal | proved |
 | [BGS-TRACE-2111](mathematics/fixed-map/registration_trace_2111.md) | An exact two-hole secant resummation for the complete canonical observable | proved |
-| [BGS-TRACE-2110](mathematics/fixed-map/registration_trace_2110.md) | The full liftable force transfer retains the physical pair-gap spectrum in four deck sectors | proved |
-| [BGS-TRACE-2109](mathematics/fixed-map/registration_trace_2109.md) | The zero-force native record reduces to the diagonal, with at most one unresolved offset per exact force | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
