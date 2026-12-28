@@ -1,5 +1,7 @@
 # Diffuse-limit rigidity of deterministic inverse-exponential spectral weights and a finite critical-chaos separation
 
+**Registry:** BGS-TRACE-2069. Scoped mathematical and finite verification; integrated exact-head checks remain required.
+
 **BGS-TRACE-2069 candidate.** This is an unconditional theorem about normalized inverse-exponential weights on any deterministic triangular array of circle locations. Its native application is to the *unchanged* simple Floquet spectrum and the actual reciprocal secular derivative weights from TRACE-2068. It forbids transferring the macroscopic reversed CUE/critical-GMC law to that spectrum by randomizing only a cyclic vector and a common origin, regardless of the unknown native entropy. It is not a disproof of microscopic BGS.
 
 For each index \(n\), let \(p_i>0\), \(1\le i\le d_n\), be deterministic with \(\sum_i p_i=1\), and let \(z_i\in\mathbb S^1\) be deterministic (distinctness is not necessary for the general theorem). Define

@@ -1084,3 +1084,5 @@ import Bgs.NativeRegularActionProuhetFinite
 import Bgs.NativeImprimitiveForceProfileCompleteDeletionFinite
 import Bgs.FixedShapeSharpPrefixFinite
 import Bgs.NativeCmvAuxiliaryFinite
+import Bgs.InverseExponentialDiffuseRigidityFinite
+import Bgs.ReciprocalGammaRigidityFinite

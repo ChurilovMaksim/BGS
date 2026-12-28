@@ -61712,6 +61712,81 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2069",
+      "title": "Universal diffuse-limit rotation-orbit rigidity and uniform finite-observable separation for deterministic reciprocal-exponential measures",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/deterministic_inverse_exponential_diffuse_rotation_orbit_gap.md",
+      "dependencies": [
+        "BGS-TRACE-2068",
+        "BGS-FM-008"
+      ],
+      "dependency_scope": "Self-contained deterministic weighted probability and finite-observable theorem; exact external theorem supplies only properties of the random circular-beta/GMC reference, not a microscopic law or estimate for the actual fixed map. Inherited exact duality and simple-spectrum scopes retained.",
+      "evidence": [
+        "evidence/research/dirac_resume_2069_gmc_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-independent-review.md",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-python-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-lean-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-verify_2069_independent_quantum-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-verify_2069_fundamental_finite-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_inverse_exponential_diffuse_rigidity_finite.py",
+        "computations/verification/verify_2069_independent_quantum.py",
+        "computations/verification/verify_2069_fundamental_finite.py"
+      ],
+      "boundary": "Arbitrary deterministic positive arrays and circle sites (repetitions allowed) with iid reciprocal rate-one exponential weights and uniform common rotation. Bounded Shannon entropy implies every subsequential weak measure-law limit has an atom a.s.; divergent entropy gives concentration on deterministic entropy-weighted measure and any diffuse subsequential law is random rotation of one deterministic shape. Uniform fixed finite three-observable separation vs each diffuse target random measure with nondegenerate |m1|² (large H variance gap, bounded H atom/Fejér-square gap). In particular no deterministic simple spectral sequence with Haar cyclic observer and common rotation reproduces normalized critical CUE/GMC reverse law; actual 41 tower included. No bound on native H or microscopic V_N / local BGS; not a disproof.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC"
+      ],
+      "formalization": [
+        "formalization/Bgs/InverseExponentialDiffuseRigidityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2070",
+      "title": "All fixed reciprocal-Gamma shape parameters: diffuse-limit rigidity and pure atomicity below shape one, with finite reference separation",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/deterministic_reciprocal_gamma_diffuse_rigidity_all_shapes.md",
+      "dependencies": [
+        "BGS-TRACE-2068",
+        "BGS-TRACE-2069"
+      ],
+      "dependency_scope": "Self-contained deterministic weighted probability and finite-observable theorem; exact external theorem supplies only properties of the random circular-beta/GMC reference, not a microscopic law or estimate for the actual fixed map. Inherited exact duality and simple-spectrum scopes retained.",
+      "evidence": [
+        "evidence/research/dirac_resume_2069_gmc_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-independent-review.md",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-python-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-lean-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-verify_2070_independent_quantum-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-verify_2070_fundamental_gamma-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-verify_2070_pure_atomic_independent_quantum-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_reciprocal_gamma_rigidity_finite.py",
+        "computations/verification/verify_2070_independent_quantum.py",
+        "computations/verification/verify_2070_fundamental_gamma.py",
+        "computations/verification/verify_2070_pure_atomic_independent_quantum.py"
+      ],
+      "boundary": "For any fixed Gamma shape a>1 and arbitrary deterministic arrays, maximal input weight vanishing gives deterministic weighted-measure concentration (uniform by finite mean truncation); otherwise tight denominator and input max establish atom a.s. on subsequences. For 0<a<1, scale A=(sum p_i^a)^{1/a}; reciprocal-Gamma power tails give uniform max/denominator control and small labeled mass ≤C s^{1-a}; finite-K concentration and closed-set limits prove every weak law limit is pure atomic a.s., incl repeated sites. Uniform fixed-observable separation vs diffuse reference with nondegenerate |m1|² for a≥1; single Fejér-square observable vs any diffuse reference for a<1. β=2a≥2 reversed circular-beta normalized subcritical/critical GMC reference excluded for deterministic support + symmetric Dirichlet weights/rotation; β<2 atomic reference compatible, not identified/excluded. No BGS microscopic disproof or native trace estimate.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC",
+        "EXT-BERTACCO-2023-SUBCRITICAL-GMC"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReciprocalGammaRigidityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

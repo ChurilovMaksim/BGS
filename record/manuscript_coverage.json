@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "fa7f92f5d7e6f62fe75432bd0f5c4502c6a66fe2fdf78d93e2978c215e84ff3d",
+  "registry_sha256": "cf075cd1bb3570e76cefe17d9aa063997343c848e13ff543cc359f08346bfdd2",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2005,
-    "claim_sources": 1764,
-    "claims_with_prose_locator": 1864,
+    "claims": 2007,
+    "claim_sources": 1766,
+    "claims_with_prose_locator": 1866,
     "claims_with_primary_source_breadcrumb": 724,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2000,
+    "claims_with_either_locator": 2002,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2402,
+    "maintained_topic_paths": 2404,
     "topic_paths_without_direct_registered_claim": 649
   },
   "claims": [
@@ -2372,6 +2372,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 131131
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131360
         },
         {
           "tex": "unified_sections/actual_seven_primary_commutant.tex",
@@ -90454,6 +90458,26 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 131113
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131152
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131269
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131364
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131405
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131718
         }
       ],
       "primary_source_locators": [],
@@ -90479,6 +90503,161 @@
         "formalization/Bgs/NativeCmvAuxiliaryFinite.lean"
       ],
       "registered_boundary": "For actual odd-N fixed literal map, every fixed auxiliary Haar-vector Verblunsky prefix scaled sqrt(N) converges to independent proper complex Gaussians via fixed-clock traces even with repeated spectral labels. For arbitrary deterministic distinct spectra positive weights, exact all-k inverse secular derivative dual weights and Toeplitz complement, full complex reversal with correct terminal phase (known Killip–Nenciu reversal explicitly credited); if Shannon entropy of normalized inverse squared derivatives diverges, reciprocal exponential tails concentrate on deterministic entropy-weighted spectral measure under bounded fixed test arrays. With positive limiting fixed Gram, every fixed terminal nonboundary window follows the dual limit. Clock contrasts CUE; no native entropy/barycenter/bulk law, no V_N or BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2069",
+      "state": "proved",
+      "title": "Universal diffuse-limit rotation-orbit rigidity and uniform finite-observable separation for deterministic reciprocal-exponential measures",
+      "source": "mathematics/fixed-map/deterministic_inverse_exponential_diffuse_rotation_orbit_gap.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131146
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131148
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131171
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131188
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131247
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131290
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131357
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131431
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131436
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131470
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131558
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131706
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131724
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2068",
+        "BGS-FM-008"
+      ],
+      "external_dependencies": [
+        "EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC"
+      ],
+      "evidence": [
+        "evidence/research/dirac_resume_2069_gmc_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-independent-review.md",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-python-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-lean-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-verify_2069_independent_quantum-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-verify_2069_fundamental_finite-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_inverse_exponential_diffuse_rigidity_finite.py",
+        "computations/verification/verify_2069_independent_quantum.py",
+        "computations/verification/verify_2069_fundamental_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/InverseExponentialDiffuseRigidityFinite.lean"
+      ],
+      "registered_boundary": "Arbitrary deterministic positive arrays and circle sites (repetitions allowed) with iid reciprocal rate-one exponential weights and uniform common rotation. Bounded Shannon entropy implies every subsequential weak measure-law limit has an atom a.s.; divergent entropy gives concentration on deterministic entropy-weighted measure and any diffuse subsequential law is random rotation of one deterministic shape. Uniform fixed finite three-observable separation vs each diffuse target random measure with nondegenerate |m1|² (large H variance gap, bounded H atom/Fejér-square gap). In particular no deterministic simple spectral sequence with Haar cyclic observer and common rotation reproduces normalized critical CUE/GMC reverse law; actual 41 tower included. No bound on native H or microscopic V_N / local BGS; not a disproof.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2070",
+      "state": "proved",
+      "title": "All fixed reciprocal-Gamma shape parameters: diffuse-limit rigidity and pure atomicity below shape one, with finite reference separation",
+      "source": "mathematics/fixed-map/deterministic_reciprocal_gamma_diffuse_rigidity_all_shapes.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131429
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131431
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131497
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131565
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131678
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131714
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2068",
+        "BGS-TRACE-2069"
+      ],
+      "external_dependencies": [
+        "EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC",
+        "EXT-BERTACCO-2023-SUBCRITICAL-GMC"
+      ],
+      "evidence": [
+        "evidence/research/dirac_resume_2069_gmc_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-independent-review.md",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-python-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-lean-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-verify_2070_independent_quantum-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-verify_2070_fundamental_gamma-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-verify_2070_pure_atomic_independent_quantum-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_reciprocal_gamma_rigidity_finite.py",
+        "computations/verification/verify_2070_independent_quantum.py",
+        "computations/verification/verify_2070_fundamental_gamma.py",
+        "computations/verification/verify_2070_pure_atomic_independent_quantum.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReciprocalGammaRigidityFinite.lean"
+      ],
+      "registered_boundary": "For any fixed Gamma shape a>1 and arbitrary deterministic arrays, maximal input weight vanishing gives deterministic weighted-measure concentration (uniform by finite mean truncation); otherwise tight denominator and input max establish atom a.s. on subsequences. For 0<a<1, scale A=(sum p_i^a)^{1/a}; reciprocal-Gamma power tails give uniform max/denominator control and small labeled mass ≤C s^{1-a}; finite-K concentration and closed-set limits prove every weak law limit is pure atomic a.s., incl repeated sites. Uniform fixed-observable separation vs diffuse reference with nondegenerate |m1|² for a≥1; single Fejér-square observable vs any diffuse reference for a<1. β=2a≥2 reversed circular-beta normalized subcritical/critical GMC reference excluded for deterministic support + symmetric Dirichlet weights/rotation; β<2 atomic reference compatible, not identified/excluded. No BGS microscopic disproof or native trace estimate.",
       "closure_condition": null
     }
   ],
@@ -91880,6 +92059,24 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/deterministic_inverse_exponential_diffuse_rotation_orbit_gap.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2069"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/deterministic_reciprocal_gamma_diffuse_rigidity_all_shapes.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2070"
+      ]
     },
     {
       "source": "mathematics/fixed-map/diagonal_joining_bare_arithmetic_escape_and_same_map_barrier.md",

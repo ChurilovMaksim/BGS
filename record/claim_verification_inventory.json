@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "6e1dce9b439b3ec764902123fba5be4e8e2b9f17",
+  "source_blob_sha": "fb5dadd64a6cb9eb94554c95d7f5b0500c5d30af",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -78773,6 +78773,90 @@
       "receipt_counts": {
         "evidence": 5,
         "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2069",
+      "title": "Universal diffuse-limit rotation-orbit rigidity and uniform finite-observable separation for deterministic reciprocal-exponential measures",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Arbitrary deterministic positive arrays and circle sites (repetitions allowed) with iid reciprocal rate-one exponential weights and uniform common rotation. Bounded Shannon entropy implies every subsequential weak measure-law limit has an atom a.s.; divergent entropy gives concentration on deterministic entropy-weighted measure and any diffuse subsequential law is random rotation of one deterministic shape. Uniform fixed finite three-observable separation vs each diffuse target random measure with nondegenerate |m1|² (large H variance gap, bounded H atom/Fejér-square gap). In particular no deterministic simple spectral sequence with Haar cyclic observer and common rotation reproduces normalized critical CUE/GMC reverse law; actual 41 tower included. No bound on native H or microscopic V_N / local BGS; not a disproof.",
+      "evidence": [
+        "evidence/research/dirac_resume_2069_gmc_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-independent-review.md",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-python-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-lean-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-verify_2069_independent_quantum-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2069-verify_2069_fundamental_finite-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_inverse_exponential_diffuse_rigidity_finite.py",
+        "computations/verification/verify_2069_independent_quantum.py",
+        "computations/verification/verify_2069_fundamental_finite.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/InverseExponentialDiffuseRigidityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2070",
+      "title": "All fixed reciprocal-Gamma shape parameters: diffuse-limit rigidity and pure atomicity below shape one, with finite reference separation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For any fixed Gamma shape a>1 and arbitrary deterministic arrays, maximal input weight vanishing gives deterministic weighted-measure concentration (uniform by finite mean truncation); otherwise tight denominator and input max establish atom a.s. on subsequences. For 0<a<1, scale A=(sum p_i^a)^{1/a}; reciprocal-Gamma power tails give uniform max/denominator control and small labeled mass ≤C s^{1-a}; finite-K concentration and closed-set limits prove every weak law limit is pure atomic a.s., incl repeated sites. Uniform fixed-observable separation vs diffuse reference with nondegenerate |m1|² for a≥1; single Fejér-square observable vs any diffuse reference for a<1. β=2a≥2 reversed circular-beta normalized subcritical/critical GMC reference excluded for deterministic support + symmetric Dirichlet weights/rotation; β<2 atomic reference compatible, not identified/excluded. No BGS microscopic disproof or native trace estimate.",
+      "evidence": [
+        "evidence/research/dirac_resume_2069_gmc_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-independent-review.md",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-python-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-lean-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-verify_2070_independent_quantum-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-verify_2070_fundamental_gamma-replay.txt",
+        "evidence/research/dirac_resume_2069_gmc_20261228/bgs-trace-2070-verify_2070_pure_atomic_independent_quantum-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_reciprocal_gamma_rigidity_finite.py",
+        "computations/verification/verify_2070_independent_quantum.py",
+        "computations/verification/verify_2070_fundamental_gamma.py",
+        "computations/verification/verify_2070_pure_atomic_independent_quantum.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReciprocalGammaRigidityFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 4,
         "formalization": 1
       },
       "methods": [

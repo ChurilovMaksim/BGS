@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2402 maintained proof notes; 10 topic views; 2005 core claim IDs.**
+**2404 maintained proof notes; 10 topic views; 2007 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1934 |
+| proved | 1936 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2200 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2202 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -179,6 +179,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Phase 2: arithmetic kernel, exact ramp, coincidence theory, moments (final; referee fixes applied 2026-10-29)](../mathematics/fixed-map/derandomized_fixed_kick/phase2_kernel_ramp_nd.md) | Consult proof and full ledger |
 | [Phase 3: fixed-η off-diagonal W_m(η), parity symmetry breaking, primality certificates](../mathematics/fixed-map/derandomized_fixed_kick/phase3_parity_decomposition.md) | Consult proof and full ledger |
 | [Phase 4 report: rigorous parity term, Conjecture R, torsion](../mathematics/fixed-map/derandomized_fixed_kick/phase4_parity_certificate.md) | Consult proof and full ledger |
+| [Diffuse-limit rigidity of deterministic inverse-exponential spectral weights and a finite critical-chaos separation](../mathematics/fixed-map/deterministic_inverse_exponential_diffuse_rotation_orbit_gap.md) | `BGS-TRACE-2069` (proved) |
+| [Diffuse-limit rigidity and atomicity for deterministic normalized reciprocal-Gamma weights](../mathematics/fixed-map/deterministic_reciprocal_gamma_diffuse_rigidity_all_shapes.md) | `BGS-TRACE-2070` (proved) |
 | [Diagonal joining: exact bare arithmetic escape and a same-classical-map obstruction](../mathematics/fixed-map/diagonal_joining_bare_arithmetic_escape_and_same_map_barrier.md) | `BGS-TRACE-1101` (proved) |
 | [Diagonal random-phase form factor at times one, two and three](../mathematics/fixed-map/diagonal_phase_form_factor.md) | `BGS-TRACE-127` (proved) |
 | [Short-time limits of the diagonal-phase form factor](../mathematics/fixed-map/diagonal_phase_short_time.md) | `BGS-TRACE-128` (proved) |

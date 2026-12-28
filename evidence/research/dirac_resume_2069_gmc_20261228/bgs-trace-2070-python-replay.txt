@@ -1,0 +1,11 @@
+Command: python -B computations/verification/verify_reciprocal_gamma_rigidity_finite.py
+Source SHA256: f38d722f9f671bd171dbf6e450de150eb3b8a3fc582bcb9025a72281bed0c32c
+Python: 3.12.16
+Exit: 0
+PASS exact reciprocal-Gamma power, variance, atom kernels: 2500 branches [1112, 1388]
+PASS finite Gamma tail bound checks: 1610
+PASS finite heavy-tail stress: [(0.1, 33, 'uniform', 0.975), (0.1, 33, 'skew', 0.9406), (0.1, 257, 'uniform', 0.9656), (0.1, 257, 'skew', 0.9781), (0.1, 4097, 'uniform', 0.9844), (0.1, 4097, 'skew', 0.9812), (0.5, 33, 'uniform', 0.9656), (0.5, 33, 'skew', 0.9563), (0.5, 257, 'uniform', 0.9719), (0.5, 257, 'skew', 0.9938), (0.5, 4097, 'uniform', 0.9781), (0.5, 4097, 'skew', 0.975), (0.9, 33, 'uniform', 0.9844), (0.9, 33, 'skew', 1.0), (0.9, 257, 'uniform', 0.9875), (0.9, 257, 'skew', 0.9969), (0.9, 4097, 'uniform', 0.9906), (0.9, 4097, 'skew', 0.9938)]
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

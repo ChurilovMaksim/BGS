@@ -2801,6 +2801,44 @@
       "source_url": "https://arxiv.org/abs/1606.03557v1",
       "checked_on": "2026-12-28",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_dirac_seventh_wave.json#EXT-TIKHOMIROV-2018-COVARIANCE"
+    },
+    {
+      "id": "EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC",
+      "title": "On the circle, Gaussian multiplicative chaos and Beta ensembles match exactly",
+      "authors": [
+        "Reda Chhaibi",
+        "Joseph Najnudel"
+      ],
+      "identifier": "arXiv:1904.00578v3; DOI:10.4171/JEMS/1700",
+      "pinned_version": "Author arXiv v3 revised 20 February 2025, 65-page PDF; J. Eur. Math. Soc. 28 (2026), no. 1, pp. 1–77; published online 7 November 2025.",
+      "locator": "arXiv v3 §1.2 Eq. (1.1.2), (1.1.5), printed p.3, projective limit p.4; §1.3 field covariance Eq. (1.2.1)–(1.2.2), printed pp.4–5; Main Theorem 2.1 printed pp.6–7; Corollaries 2.3–2.5 printed pp.8–10 (β=2 non-atomic, first Fourier coefficient).",
+      "dependency_role": "Defines and identifies the ascending/reversed circular β reference measure with normalized circular GMC for β≥2, independent Beta Verblunsky parameters, critical non-atomicity and atomic supercritical reference distinction.",
+      "mapping": "TRACE2069 uses only the β=2 limiting reversed CUE reference, which is diffuse and has X=|m1|² uniform on [0,1] and variance 1/12. TRACE2070 uses β≥2 reference with |m1|²~Beta(1,β/2) and positive variance; subcritical non-atomicity additionally follows from EXT-BERTACCO-2023-SUBCRITICAL-GMC. For β<2 the reference is atomic by Cor.2.4 and no GMC identification or exclusion is claimed. The deterministic inverse-exponential/Gamma probability bounds are self-contained; external theorem supplies only properties of the random reference, not a local law or approximation for the literal fixed map.",
+      "project_sources": [
+        "mathematics/fixed-map/deterministic_inverse_exponential_diffuse_rotation_orbit_gap.md",
+        "mathematics/fixed-map/deterministic_reciprocal_gamma_diffuse_rigidity_all_shapes.md"
+      ],
+      "source_url": "https://arxiv.org/abs/1904.00578v3",
+      "checked_on": "2026-12-28",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_dirac_resume_2069_2070_gmc.json#EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC"
+    },
+    {
+      "id": "EXT-BERTACCO-2023-SUBCRITICAL-GMC",
+      "title": "Multifractal analysis of Gaussian multiplicative chaos and applications",
+      "authors": [
+        "Federico Bertacco"
+      ],
+      "identifier": "arXiv:2206.06982v2; DOI:10.1214/22-EJP893",
+      "pinned_version": "Author arXiv v2 revised 5 January 2023, 33-page PDF; Electronic Journal of Probability 28 (2023), paper no. 2, pp. 1–36, journal metadata on arXiv.",
+      "locator": "Author arXiv v2, printed p.7, Eq. (2.5), Proposition 2.4 (subcritical q-moment bound), Proposition 2.5 (local modulus).",
+      "dependency_role": "Uniform subcritical GMC ball q-moment upper bound with multifractal exponent ξ(q); used for elementary dyadic proof that circular subcritical reference has no atoms.",
+      "mapping": "TRACE2070: on compact local angular charts C–N boundary field divided by √2 has log-covariance coefficient one plus continuous bounded remainder, d=1, and rescaled coupling g=√(4/β)<√2 for β>2. Bertacco Prop.2.4 gives E[M(B(x,r))^q] ≤ C r^ξ(q) for 1<q<2/g² close enough to one, with ξ(q)=(1+g²/2)q−g²q²/2>1. A dyadic union bound and Markov/Borel–Cantelli bound the maximal small-arc masses by a vanishing power; finite cover and positive-mass normalization preserve non-atomicity. This is only a fact about the random subcritical GMC comparison, not native deterministic spectrum.",
+      "project_sources": [
+        "mathematics/fixed-map/deterministic_reciprocal_gamma_diffuse_rigidity_all_shapes.md"
+      ],
+      "source_url": "https://arxiv.org/abs/2206.06982v2",
+      "checked_on": "2026-12-28",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_dirac_resume_2069_2070_gmc.json#EXT-BERTACCO-2023-SUBCRITICAL-GMC"
     }
   ]
 }

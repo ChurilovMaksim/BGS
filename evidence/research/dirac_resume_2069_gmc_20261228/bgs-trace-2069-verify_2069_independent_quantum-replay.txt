@@ -1,0 +1,17 @@
+Command: python -B computations/verification/verify_2069_independent_quantum.py
+Source SHA256: 7bbdfdcb22e6a3b2fb862f60a94564ff4029ad8e4aab3ed691e1c5bbdad62e76
+Python: 3.12.16
+Exit: 0
+PASS 1458 exact rational Fejér-square formulas and repeated-node largest-atom bounds.
+Bounded-entropy adverse p_max=0.8197, n=256, H=1.471: tail 0.084 <= theoretical 0.453, atom observed 1.000, lower 0.412
+Divergent entropy with p_max=1/2, n=256, H=3.464: empirical mean square 0.1676, median heavy normalized weight 0.1624
+Bounded-entropy adverse p_max=0.8798, n=4096, H=1.367: tail 0.070 <= theoretical 0.446, atom observed 1.000, lower 0.418
+Divergent entropy with p_max=1/2, n=4096, H=4.852: empirical mean square 0.1181, median heavy normalized weight 0.1227
+Bounded-entropy adverse p_max=0.9098, n=65536, H=1.303: tail 0.055 <= theoretical 0.442, atom observed 1.000, lower 0.422
+Divergent entropy with p_max=1/2, n=65536, H=6.238: empirical mean square 0.1115, median heavy normalized weight 0.0980
+Counterexample checks: high entropy alone permits an atomic limit, fixed shape/diffuse reference with zero variance is not excluded.
+Scope: finite controls of stated identities/extreme regimes, not empirical certification of asymptotic separation.
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

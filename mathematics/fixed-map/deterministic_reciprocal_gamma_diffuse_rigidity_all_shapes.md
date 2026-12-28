@@ -1,5 +1,7 @@
 # Diffuse-limit rigidity and atomicity for deterministic normalized reciprocal-Gamma weights
 
+**Registry:** BGS-TRACE-2070. Scoped mathematical and finite verification; integrated exact-head checks remain required.
+
 **BGS-TRACE-2070 candidate, companion to TRACE-2069.** The law of auxiliary random cyclic-vector weights can be considered for any positive shape parameter, including the real, complex and quaternionic Dirichlet shapes \(1/2,1,2\). This result classifies the possibility of diffuse subsequential laws before making any claim about spectral universality. It extends TRACE-2069's critical shape \(a=1\) dichotomy to the finite-mean shapes \(a>1\) and to the strictly heavy-tailed shapes \(0<a<1\), where all subsequential limits are purely atomic. These are general deterministic-array results; no new microscopic BGS claim is made.
 
 For each array let \(p_i>0\), \(\sum_i p_i=1\), and \(z_i\in\mathbb S^1\) be deterministic. Let \(G_i\) be independent rate-one Gamma variables of a fixed shape \(a>0\), with density \(x^{a-1}e^{-x}/\Gamma(a)\) on \(x>0\). Set
