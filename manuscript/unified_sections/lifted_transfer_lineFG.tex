@@ -38,6 +38,19 @@ The bounds of BGS-TRACE-199 hold for \(f_7=0.9\cos2\pi\cdot7q\) at \(\eta=2\) fo
 For the full-alphabet \(k1\) kick, \(\lvert\tilde W^{\mathrm{rest}}_m\rvert>m\) for every odd \(m\ge m_1(\eta)\) with \(m_1=31,19,15,31,35\) at \(\eta=1.25,1.5,1.75,2.25,2.5\); e.g.\ \(\lvert\mu^*\rvert\in[1.708750,1.710751]\) and \(F_{31}/2m\ge2.927\) at \(\eta=1.25\).
 \end{theorem}
 
+\paragraph{Fresh grid recertification and improved thresholds.}
+For each of the five registered couplings the eight actual lifted matrices were rebuilt with directed entry radii. All forty original contours and forty tighter contours pass; each leading local disc has radius \(10^{-6}\). The original modulus brackets and all stated thresholds are preserved. Independent directed scalar reassembly uses the individual sector radii in the trace remainder, and gives the following sufficient odd-clock thresholds:
+\[
+\begin{array}{c|rrrrr}
+\eta&1.25&1.5&1.75&2.25&2.5\\\hline
+m_1\ \text{(original)}&31&19&15&31&35\\
+m_1\ \text{(new)}&31&17&15&17&23\\
+|\widetilde W^{\rm rest}_{m_1}|/m_1\ \text{(strict lower)}&
+2.07272&1.46199&6.14317&7.15583&44.78145
+\end{array}
+\]
+The lower exponential bound is increasing along subsequent odd clocks, since each rest radius is smaller than the certified leading modulus and the positive growth factor meets the two-step monotonicity inequality. Thus the new thresholds are valid for all subsequent odd clocks at the indicated grid points, not necessarily optimal. The same CA-fp numerical model applies; no interpolation in \(\eta\), result between samples, or claim about the Line B kick or original pinned map follows.
+
 \begin{remark}[Open items of Line F, BGS-TRACE-202]
 Float spectra give \(\lvert\mu^*(\eta)\rvert>\lambda^{1/4}\) for \(\eta\in(0.951,3.212)\) (not certified). For \(f_B\) the lift reduces the infinite-alphabet part of \(H_{\infty,7}\) to a finite certificate of about 24\,000 dimensions per operator, which was not run here (it is run for \(s=-1\) in Section~\ref{sec:lineH-49state}, BGS-TRACE-208); float values \(\lvert\mu\rvert=1.8839,1.8968\), next cluster \(1.27\)--\(1.30\), stable under two discretisations.
 \end{remark}

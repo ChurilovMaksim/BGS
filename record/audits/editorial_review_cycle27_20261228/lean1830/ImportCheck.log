@@ -1,0 +1,40 @@
+Bgs.JordanRunMixture.stationary_run_weight.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsFiniteMeasure μ] (I : ℤ → Set Ω) (hI : ∀ (a : ℤ), MeasurableSet (I a))
+  (hstationary : ∀ (a : ℤ) (n : ℕ), μ.real (Bgs.JordanRunMixture.runEvent I a n) = Bgs.JordanRunMixture.survival μ I n)
+  (n : ℕ) :
+  Bgs.JordanRunMixture.runWeight (Bgs.JordanRunMixture.survival μ I) n =
+    μ.real (Bgs.JordanRunMixture.runEvent I 0 n \ (I (-1) ∪ I ↑(n + 1)))
+Bgs.JordanRunMixture.full_weighted_run_hasSum (p : ℕ → ℝ) (C r : ℝ) (hr0 : 0 ≤ r) (hr1 : r < 1)
+  (hp0 : ∀ (n : ℕ), 0 ≤ p n) (hmono : ∀ (n : ℕ), p (n + 1) ≤ p n)
+  (hw : ∀ (n : ℕ), 0 ≤ Bgs.JordanRunMixture.runWeight p n) (hupper : ∀ (n : ℕ), p n ≤ C * r ^ n) (T : ℕ) :
+  HasSum (fun j => ↑(j + 1 - T) * Bgs.JordanRunMixture.runWeight p j) (p T)
+Bgs.JordanRunMixture.stationary_mixture_normalization.{u_1} {Ω : Type u_1} [MeasurableSpace Ω]
+  (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsFiniteMeasure μ] (I : ℤ → Set Ω) (hprob : μ.real Set.univ = 1)
+  (hI : ∀ (a : ℤ), MeasurableSet (I a))
+  (hstationary : ∀ (a : ℤ) (n : ℕ), μ.real (Bgs.JordanRunMixture.runEvent I a n) = Bgs.JordanRunMixture.survival μ I n)
+  (C r : ℝ) (hr0 : 0 ≤ r) (hr1 : r < 1) (hupper : ∀ (n : ℕ), Bgs.JordanRunMixture.survival μ I n ≤ C * r ^ n) :
+  0 ≤ 1 - Bgs.JordanRunMixture.survival μ I 0 ∧
+    (∀ (j : ℕ), 0 ≤ Bgs.JordanRunMixture.runWeight (Bgs.JordanRunMixture.survival μ I) j) ∧
+      1 - Bgs.JordanRunMixture.survival μ I 0 +
+          ∑' (j : ℕ), (↑j + 1) * Bgs.JordanRunMixture.runWeight (Bgs.JordanRunMixture.survival μ I) j =
+        1
+Bgs.JordanRunMixture.delta_geometric_comparable (p : ℕ → ℝ) (c C r : ℝ) (hc : 0 < c) (hr0 : 0 < r) (hr1 : r < 1)
+  (hw : ∀ (n : ℕ), 0 ≤ Bgs.JordanRunMixture.runWeight p n) (hlo : ∀ (n : ℕ), c * r ^ n ≤ p n)
+  (hhi : ∀ (n : ℕ), p n ≤ C * r ^ n) :
+  ∃ a, 0 < a ∧ ∀ (T : ℕ), a * r ^ T ≤ Bgs.JordanRunMixture.delta p T ∧ Bgs.JordanRunMixture.delta p T ≤ C * r ^ T
+Bgs.JordanRunMixture.word_diagonal_count (l : ℕ) (s : List ℤ) :
+  Bgs.JordanRunMixture.wordDiagonalCount l s =
+    if HardMonitorJordanMixture.net s = 0 then l - Bgs.JordanRunMixture.wordRange s else 0
+Bgs.JordanRunMixture.stationary_word_mixture.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsFiniteMeasure μ] (I : ℤ → Set Ω) (hI : ∀ (a : ℤ), MeasurableSet (I a))
+  (hstationary : ∀ (a : ℤ) (n : ℕ), μ.real (Bgs.JordanRunMixture.runEvent I a n) = Bgs.JordanRunMixture.survival μ I n)
+  (C r : ℝ) (hr0 : 0 ≤ r) (hr1 : r < 1) (hupper : ∀ (n : ℕ), Bgs.JordanRunMixture.survival μ I n ≤ C * r ^ n)
+  (s : List ℤ) :
+  HasSum
+    (fun j =>
+      ↑(Bgs.JordanRunMixture.wordDiagonalCount (j + 1) s) *
+        Bgs.JordanRunMixture.runWeight (Bgs.JordanRunMixture.survival μ I) j)
+    (if HardMonitorJordanMixture.net s = 0 then Bgs.JordanRunMixture.survival μ I (Bgs.JordanRunMixture.wordRange s)
+    else 0)
+'Bgs.JordanRunMixture.stationary_word_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

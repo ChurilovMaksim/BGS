@@ -103815,62 +103815,161 @@ The alias estimate therefore gives (3) with the smaller coefficient. This weight
 \section{The complete fixed-word law, Jordan run mixture, and pressure tails of shifted singular values}\label{bgs-1830-the-complete-fixed-word-law-jordan-run-mixture-and-pressure-tails-of-shifted-singular-values}
 
 % Historical integration metadata: mandatory exact-head checks remain pending.
-\textbf{Registry:} BGS-TRACE-1830. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
+\textbf{Registry:} BGS-TRACE-1830. Scoped analytic proof with independent mathematical review; finite controls and Lean kernels address constituent identities only.
 
-\textbf{Object and scope.} Let \(N=41^n\), \(\tau=10^{-80}\), \(Q=(\mathrm{Ad}\,U_N)^{\otimes2}\), \(P=P_G\) the native hard broad ordinary total-residue aperture with half-width \(2048\tau N\) in the two eigen-coordinates, and \(D=PQP\) padded by zero in the full Hilbert space of dimension \(d=N^4\) (TRACE-1603). The scalar shift here is exactly \(D-zI_d\). It is \textbf{not} the unmonitored pinned form factor. Results concern fixed words and limiting probability distributions; neither a smallest-singular-value asymptotic at \(N\)-dependent resolution nor Haar phase universality follows.
+Let \(N=41^n\), \(\tau=10^{-80}\), \(Q=(\operatorname{Ad}U_N)^{\otimes2}\), and let \(P=P_G\) be the native hard broad ordinary total-residue aperture with half-width \(2048\tau N\) in the two eigen-coordinates. By TRACE1603 the operator is \(D=PQP\), padded by zero in the full Hilbert space of dimension \(d=N^4\). Throughout, the scalar shift means \(D-zI_d\), not the unmonitored pinned form factor. The results concern fixed words and limiting probability distributions, not smallest-singular-value asymptotics at resolution depending on \(N\), or Haar phase universality.
 
-\subsection{1. Statement}\label{bgs-1830-statement}
+\subsection{Statement}\label{bgs-1830-statement}
 
-Use the four independent, area-uniform physical endpoints \(x\) on \(X=(\mathbb T^2)^4\), the actual product map \(F_4\), the fixed Weyl orientation \(v(x)\) of the signed ordinary physical total, and the stationary binary process \(I_j=\mathbf1_{G/N}(v(F_4^jx))\). For \(T\ge0\), put \(p_T=\Pr(I_0=\cdots=I_T=1)\), \(a_0=p_0=\mathrm{area}(G/N)>0\), \(c=H D_2/2>0\), \(H=\log(3+2\sqrt2)\), with \(D_2\) the actual structural signed collision exponent of TRACE-1307. The notation \(G/N\) means the same fixed physical polygon at each tower level. Then \[p_T\asymp_\tau e^{-cT},\qquad
-  w_\ell:=p_{\ell-1}-2p_\ell+p_{\ell+1}\ge0\quad(\ell\ge1).
-\tag{1}\] Let \(J_\ell e_i=e_{i+1}\) for \(1\le i<\ell\), \(J_\ell e_\ell=0\). For every noncommutative \(*\)-polynomial \(f\) with complex coefficients in a variable and its adjoint, \[\lim_{n\to\infty}d^{-1}{\rm Tr}\,f(D,D^*)
-  =(1-p_0)f(0,0)+\sum_{\ell=1}^{\infty}w_\ell\,{\rm Tr}\,f(J_\ell,J_\ell^*).
-\tag{2}\] The block traces on the right are \textbf{unnormalized} and \(\sum\ell w_\ell=p_0\). This is a limiting tracial law, not a simultaneous block diagonalization of the finite physical compression.
+Let \(x\) consist of four independent area-uniform physical endpoints on \(X=(\mathbb T^2)^4\), let \(F_4\) be the actual product map and \(v(x)\) the signed ordinary physical total in the fixed Weyl orientation. The stationary binary process is
+\[
+ I_j=\mathbf1_{G/N}(v(F_4^jx)),\qquad
+ p_T=\Pr(I_0=\cdots=I_T=1),\quad T\ge0.
+\]
+The physical polygon denoted by \(G/N\) is fixed at every tower level. Put \(a_0=p_0=\operatorname{area}(G/N)>0\),
+\(H=\log(3+2\sqrt2)\), and \(c=HD_2/2>0\), with \(D_2\) the actual signed structural collision exponent of TRACE1307. Then
+\[
+ p_T\asymp_\tau e^{-cT},\qquad
+ w_\ell:=p_{\ell-1}-2p_\ell+p_{\ell+1}\ge0\quad(\ell\ge1).
+ \tag{1}
+\]
+Let \(J_\ell e_i=e_{i+1}\) for \(1\le i<\ell\) and \(J_\ell e_\ell=0\). For every noncommutative \(*\)-polynomial \(f\) in a variable and its adjoint with complex coefficients,
+\[
+ \lim_{n\to\infty}d^{-1}\operatorname{Tr}f(D,D^*)
+ =(1-p_0)f(0,0)+\sum_{\ell=1}^\infty w_\ell
+                 \operatorname{Tr}f(J_\ell,J_\ell^*).
+ \tag{2}
+\]
+The traces of individual blocks on the right are unnormalized; \(\sum_{\ell\ge1}\ell w_\ell=p_0\). This is a limiting tracial law, not a simultaneous block diagonalization of the finite physical compression.
 
-For every fixed \(z\in\mathbb C\), the empirical singular-value probability of \(D-zI_d\) converges weakly to the measure \[\nu_z=(1-p_0)\delta_{|z|}
-       +\sum_{\ell\ge1} w_\ell
-           \sum_{j=1}^{\ell}\delta_{\sigma_j(J_\ell-zI_\ell)}.     \tag{3}\] The law depends only on \(r=|z|\). For \(0<r<1\) and sufficiently small \(x>0\), \[\nu_z([0,x])\asymp_{r,\tau}
-           x^{\,c/|\log r|}.
-\tag{4}\] At \(r=1\) it instead has the exponential small-value tail \[\nu_z([0,x])\asymp_\tau \exp[-\pi c/(2x)].
-\tag{5}\] For \(r>1\) there is the deterministic gap \(r-1\); for \(r=0\) the law is the Bernoulli singular law \((1-p_1)\delta_0+p_1\delta_1\). Bounds (4),(5) hold for the limiting measure even at its atoms. The finite \(N\) count fraction at a \textbf{fixed} \(x\) converges to the displayed CDF at its continuity points. Uniform comparison constants also bound its iterated liminf/limsup at discontinuities as explained below. Nothing here gives (4) or (5) uniformly for \(x=x_N\downarrow0\).
+For every fixed \(z\in\mathbb C\), the empirical singular-value probability of \(D-zI_d\) converges weakly to
+\[
+ \nu_z=(1-p_0)\delta_{|z|}
+   +\sum_{\ell\ge1} w_\ell\sum_{j=1}^{\ell}
+           \delta_{\sigma_j(J_\ell-zI_\ell)} .
+ \tag{3}
+\]
+This law depends only on \(r=|z|\). For fixed \(0<r<1\) and sufficiently small \(x>0\),
+\[
+ \nu_z([0,x])\asymp_{r,\tau}x^{c/|\log r|}.
+ \tag{4}
+\]
+At \(r=1\) the small-value tail instead satisfies
+\[
+ \nu_z([0,x])\asymp_\tau\exp[-\pi c/(2x)].
+ \tag{5}
+\]
+For \(r>1\) there is the deterministic gap \(r-1\), and at \(r=0\) the limiting singular law is Bernoulli, \((1-p_1)\delta_0+p_1\delta_1\). Bounds (4),(5) hold for the limiting measure even at its atoms. At every fixed continuity point \(x\) the finite-\(N\) count fraction converges to the CDF; for fixed sufficiently small positive \(x\) in the regimes of (4),(5), the same comparison constants (up to fixed factors) also bound its iterated liminf and limsup at discontinuities, as shown below. No estimate uniform for \(x=x_N\downarrow0\) is asserted here.
 
-The exact self-commutator \(C_D=D^*D-DD^*\) has empirical eigenvalue law \[(p_1-p_2)(\delta_{-1}+\delta_{+1})
-     +\bigl(1-2(p_1-p_2)\bigr)\delta_0,\qquad p_1>p_2.
-\tag{6}\] In particular \(\|C_D\|_{\rm op}\to1\), \(d^{-1}\|C_D\|_{\rm HS}^2\to2(p_1-p_2)>0\). This three-point law separates coherent nonnormality from ordinary spectral collapse.
+The empirical eigenvalue law of the exact self-commutator \(C_D=D^*D-DD^*\) converges weakly as \(N\to\infty\) to
+\[
+ (p_1-p_2)(\delta_{-1}+\delta_{+1})
+ +\bigl(1-2(p_1-p_2)\bigr)\delta_0,\qquad p_1>p_2 .
+ \tag{6}
+\]
+In particular \(\|C_D\|_{\rm op}\to1\) and
+\(d^{-1}\|C_D\|_{\rm HS}^2\to2(p_1-p_2)>0\).
+This three-point limit separates nonnormality from ordinary spectral collapse; it does not claim that the finite self-commutator has only three eigenvalues.
 
-\subsection{2. Two-sided physical survival and the exact fixed-word trace}\label{bgs-1830-two-sided-physical-survival-and-the-exact-fixed-word-trace}
+\subsection{Two-sided physical survival and the exact fixed-word trace}\label{bgs-1830-two-sided-physical-survival-and-the-exact-fixed-word-trace}
 
-First prove the exponential rate for \(p_T\). Let \(gF=Lg\) be the actual coherent orientation's structural conjugacy and \(u(x)=\sum_i\pm g(x_i)\), with the fixed physical coordinate identification left implicit. At each date the physical signed total differs from its structural signed total in the native \(*\)-norm by \(<104\tau\), by the four copies of the TRACE-1259 §4 bound \(26\tau\). Applying the fixed \(J\)-rotation and passing to the \(u,s\) diamond costs at most a factor two (\(\max(|k_1+k_2/\sqrt2|,|k_1-k_2/\sqrt2|)\le2\max(|k_1|,|k_2|/\sqrt2)\)). Hence there is a strictly positive fixed margin on both sides at the literal aperture. If the ordinary total stays in the aperture from 0 to \(T\), the structural total has a small unique lift satisfying the linear recurrence at all those dates. This follows since both adjacent lifts and their one-step image are too small to differ by a nonzero lattice vector after subtraction (TRACE-1315). At the middle date \(h=\lfloor T/2\rfloor\) the structural stable and unstable coordinates are both \(O(\lambda^{-h})\), from the left and right endpoints respectively. Conversely, if the structural total at \(h\) is at most \(c_0\lambda^{-\lceil T/2\rceil}\) for sufficiently small fixed \(c_0>0\), its linear iterates stay in a fixed ball strictly inside the physical aperture minus the four-leg displacement margin, at \emph{every} date 0 through \(T\). By invariance, the tuple at the middle date has product physical area. The two-sided collision estimate of TRACE-1307 for its structural pushforward is comparable to the ball radius raised to \(D_2\). The upper and lower middle balls therefore yield (1), with constants adjusted at bounded \(T\). This uses the nonlinear structural Gibbs collision law, not a Haar assumption for \(g_*\mathrm{area}\).
+First prove the exponential survival rate. Let \(gF=L_{\rm lin}g\) be the actual coherent orientation's structural conjugacy, and \(u(x)=\sum_i\pm g(x_i)\) the signed structural total, in the fixed physical coordinate identification. At every date the physical and structural totals differ in the native adapted norm by less than \(104\tau\), from the four-endpoint use of TRACE1259, \S4, with one-leg bound \(26\tau\). The fixed \(J\)-rotation and passage to the \(u,s\) diamond cost at most a factor two,
+\[
+ \max\left(\left|k_1+\frac{k_2}{\sqrt2}\right|,
+           \left|k_1-\frac{k_2}{\sqrt2}\right|\right)
+ \le2\max\left(|k_1|,\frac{|k_2|}{\sqrt2}\right).
+\]
+Thus the literal aperture has a strictly positive fixed margin on both sides. If the ordinary total remains inside it from 0 to \(T\), the structural total admits small unique real lifts and obeys the exact linear recurrence at these dates: adjacent lifts and their one-step images are too small to differ by a nonzero integer lattice vector (TRACE1315). At the middle date \(h=\lfloor T/2\rfloor\), the stable and unstable coordinates are both \(O(\lambda^{-h})\) from the left and right endpoints, respectively. Conversely a middle structural total of norm at most \(c_0\lambda^{-\lceil T/2\rceil}\) for sufficiently small fixed \(c_0>0\) has all its linear iterates in a fixed ball strictly within the physical aperture minus the four-leg displacement margin, at every date 0 through \(T\). By invariance, the tuple at the middle date has product physical area. TRACE1307's two-sided structural signed collision estimate is comparable to radius raised to \(D_2\). The balls at these two radii, differing by at most fixed factors (including the odd-clock rounding), prove (1), adjusting constants for bounded \(T\). This uses the actual structural Gibbs collision law rather than a Haar assumption on \(g_*\mathrm{area}\).
 
-Consider a nonempty word \(W\) in \(D,D^*\), with powers and adjoints read in their physical order, \textbf{right-most first}. Each \(D\) gives a step \(+1\), each \(D^*\) a step \(-1\); let \(h_0=0,h_1,\ldots,h_m\) be the resulting integer walk, \(s=h_m\), \(L=\max h_i-\min h_i\). Its visited dates are exactly the contiguous integer interval \([\min h_i,\max h_i]\), even when it backtracks.
+Consider a nonempty word \(W\) in \(D,D^*\), read in physical order, right-most first. Each \(D\) contributes a step \(+1\) and each \(D^*\) a step \(-1\). Let \(h_0=0,h_1,\ldots,h_m\) be the resulting integer walk, \(s=h_m\) its displacement, and \(L=\max_i h_i-\min_i h_i\) its range (not the native linear map \(L_{\rm lin}\)). The visited dates form the contiguous interval \([\min h_i,\max h_i]\) even with backtracking.
 
-Use the actual product coherent frame \(\Gamma_x\) at \(N^8\) centers, \(w=N^{-4}\), \(\sum w|\Gamma_x\rangle\langle\Gamma_x|=I\). For each \textbf{fixed} word remove the centers for which the physical total at one of its finitely many signed dates is within width \(\delta>0\) of the aperture boundary. The excluded fraction has limsup \(O_W(\delta)\): the unrounded tuples are independently uniform in area at each date, their ordinary signed total is uniform, the polygonal collar has area \(O(\delta)\), and a uniform grid cell follows its true orbit within \(O_W(1/N)\). Away from this collar, TRACE-1312's balanced ordinary total functional calculus plus fixed-buffer arbitrarily high positive packet localization applies also to \(I-P\) on interior centers, using its fixed smooth positive majorant. Thus telescoping along this \textbf{fixed actual sequence of contractions}, a surviving packet satisfies \(W\Gamma_x=Q^s\Gamma_x+o(1)\), whereas at the first missed sampled date \(W\Gamma_x=o(1)\) after the rest of the word. At all visits the free state is \(Q^{h_j}\Gamma_x\), irrespective of backtracking; initial and terminal masks are included.
+Use the actual product coherent frame \(\Gamma_x\) at \(N^8\) centers with weight \(w=N^{-4}\), so
+\(\sum_x w|\Gamma_x\rangle\langle\Gamma_x|=I\).
+For a fixed word remove centers whose physical total is within distance \(\delta>0\) of the aperture boundary at any of the finitely many visited signed dates. The excluded grid fraction has limsup \(O_W(\delta)\): the unrounded independent area tuples remain uniformly distributed at each date; their ordinary signed total is uniform, the polygonal collar has area \(O(\delta)\), and a uniform grid cell follows its true orbit within \(O_W(N^{-1})\) at fixed dates. Away from this collar, TRACE1312's balanced ordinary total functional calculus and fixed-buffer arbitrary fixed-order positive packet localization control exterior leakage; the same reasoning controls \(I-P\) on interior centers via its fixed smooth positive majorant. Telescoping the fixed sequence of actual contractions gives \(W\Gamma_x=Q^s\Gamma_x+o(1)\) for a surviving packet; at the first missed sampled date, the packet is \(o(1)\) and remains so under later contractions. At every visit the freely propagated comparison state is \(Q^{h_j}\Gamma_x\), irrespective of backtracking, with both initial and terminal masks included.
 
-If \(s=0\), the normalized trace thus tends to \(p_L\), by stationarity and then \(\delta\downarrow0\). If \(s\ne0\), the fixed point set of \(F_4^s\) is finite: the map is conjugate to \(L^{\times4}\), and \(|\det(L^s-I)|\ne0\) for the single hyperbolic matrix. To avoid a notational collision between that matrix and the previous integer range \(L\), the matrix is here simply the native linear toral automorphism. The sets \(\{d(F_4^sx,x)\le t\}\) have product area tending to zero as \(t\downarrow0\), and their grid fractions satisfy the same limsup after a fixed slight enlargement by uniform continuity. Outside this set the overlap \(\langle\Gamma_x,Q^s\Gamma_x\rangle=o_t(1)\) as \(N\to\infty\), uniformly: apply the exact frame identity to the overlap and split at a \(t/3\)-neighborhood of \(x\); on the nearby portion the free evolved positive Husimi mass tends to zero, on the complement the initial mass tends to zero, and apply Cauchy--Schwarz to both terms. Let first \(N\to\infty\), then both fixed buffers tend to zero. This proves the word rule \[\lim d^{-1}{\rm Tr}\,W=\begin{cases}p_L,&s=0,\\0,&s\ne0.\end{cases}
-\tag{7}\] For the empty word the limit is 1. No control of a growing word, a periodic trace over long orbits, or long-time phase cancellation is assumed.
+If \(s=0\), normalized trace converges to \(p_L\), by exact frame resolution, stationarity of the contiguous sampled interval, and send \(\delta\downarrow0\) after the tower limit. If \(s\ne0\), the fixed point set of \(F_4^s\) is finite since \(F_4\) is conjugate to \(L_{\rm lin}^{\times4}\) and \(\det(L_{\rm lin}^s-I)\ne0\) in the hyperbolic case. The product area of \(\{d(F_4^sx,x)\le t\}\) tends to zero as \(t\downarrow0\), and its grid fractions have the same limsup after a fixed slight enlargement by uniform continuity. Outside this set,
+\(\langle\Gamma_x,Q^s\Gamma_x\rangle=o_t(1)\)
+uniformly as \(N\to\infty\): apply the exact frame to the overlap and split into a \(t/3\)-neighborhood of the initial center and its complement. In the nearby part the evolved positive Husimi mass tends to zero, while in the complement the initial mass tends to zero. Cauchy--Schwarz bounds both overlap contributions. Take \(N\to\infty\) first, then the fixed buffers to zero. The word rule is
+\[
+ \lim d^{-1}\operatorname{Tr}W=
+ \begin{cases}
+ p_L,&s=0,\\
+ 0,&s\ne0.
+ \end{cases}\tag{7}
+\]
+The empty word has limit 1. No growing-word estimate, periodic trace over long orbits, or long-time phase cancellation is used.
 
-\subsection{3. Reconstruction from stationary finite runs}\label{bgs-1830-reconstruction-from-stationary-finite-runs}
+\subsection{Reconstruction from stationary finite runs}\label{bgs-1830-reconstruction-from-stationary-finite-runs}
 
-In the two-sided stationary process, \(w_\ell\) is the probability of the event \(I_{-1}=0,\ I_0=\cdots=I_{\ell-1}=1,\ I_\ell=0\) by inclusion-exclusion. Almost surely there is no one-sided infinite run containing a fixed site, by (1). Set \(\Delta_\ell=\sum_{j\ge\ell}w_j=p_{\ell-1}-p_\ell\); the sum telescopes. Each finite run of length \(j\) contains \((j-T)_+\) starting positions for \(T+1\) consecutive ones, so \[\sum_{j\ge1}(j-T)_+w_j=p_T \qquad(T\ge0).
-\tag{8}\] This also follows by summing the telescoping \(\Delta_\ell\) twice and (1). Thus \(w_\ell\ge0\), \(\Delta_\ell\) decreases, and \(\sum \ell w_\ell=p_0\). Moreover \[\Delta_\ell\asymp_\tau e^{-c\ell}.             \tag{9}\] For the upper bound use \(\Delta_\ell\le p_{\ell-1}\). If \(C_1e^{-cT}\le p_T\le C_2 e^{-cT}\), choose fixed \(M\) so large that \(p_{\ell+M}\le C_1e^{-c(\ell-1)}/2\) for all \(\ell\). Then \((M+1)\Delta_\ell\ge p_{\ell-1}-p_{\ell+M}\ge C_1e^{-c(\ell-1)}/2\). In particular \(\Delta_2=p_1-p_2>0\). We do not infer \(w_\ell\asymp e^{-c\ell}\) individually.
+By inclusion--exclusion and stationarity, \(w_\ell\) is the probability of
+\(I_{-1}=0,\ I_0=\cdots=I_{\ell-1}=1,\ I_\ell=0\).
+Almost surely a fixed site is not in a one-sided infinite run, by (1) both forward and backward. Set
+\(\Delta_\ell=\sum_{j\ge\ell}w_j=p_{\ell-1}-p_\ell\),
+where the equality telescopes since \(p_T\to0\). A finite run of length \(j\) has \((j-T)_+\) possible starts of \(T+1\) consecutive ones, so
+\[
+ \sum_{j\ge1}(j-T)_+w_j=p_T,\qquad T\ge0.\tag{8}
+\]
+The same identity follows directly from two telescoping sums and (1). Consequently \(w_\ell\ge0\), \(\Delta_\ell\) decreases, and \(\sum\ell w_\ell=p_0\). Moreover
+\[
+ \Delta_\ell\asymp_\tau e^{-c\ell}.\tag{9}
+\]
+Indeed \(\Delta_\ell\le p_{\ell-1}\). If \(C_1e^{-cT}\le p_T\le C_2e^{-cT}\), choose fixed integer \(M_0\) so large that \(p_{\ell+M_0}\le C_1 e^{-c(\ell-1)}/2\) for every \(\ell\). Monotonicity gives
+\[
+ (M_0+1)\Delta_\ell
+ \ge p_{\ell-1}-p_{\ell+M_0}\ge \tfrac12C_1 e^{-c(\ell-1)}.
+\]
+Thus \(\Delta_2=p_1-p_2>0\). No pointwise lower comparison \(w_\ell\asymp e^{-c\ell}\) is inferred; some individual run-length weights may vanish.
 
-For the nilpotent shift \(J_\ell\), the exact trace of a nonempty word with walk \((h_i)\) is zero if \(s\ne0\). If \(s=0\) it is the number of initial basis sites for which every intermediate translated site remains between 1 and \(\ell\), namely \((\ell-L)_+\). Consequently (8) reproduces (7) for every nonempty word. The exterior atom of weight \(1-p_0\) and the total remaining weight \(\sum \ell w_\ell=p_0\) also reproduce the empty word. This proves (2). It yields (3) by applying it to each fixed power of \((D-zI)^*(D-zI)\) and polynomial approximation of continuous functions of the squared singular values on the fixed compact interval \([0,(1+|z|)^2]\). A diagonal phase gauge maps each \(J_\ell-zI\), up to a scalar phase and unitary equivalence, to \(J_\ell-rI\).
+For a nonempty word in the nilpotent shift \(J_\ell\) and its adjoint with walk \((h_i)\), the trace vanishes if \(s\ne0\). If \(s=0\), it counts initial basis sites for which all translated sites remain in \(\{1,\ldots,\ell\}\), exactly \((\ell-L)_+\). Hence (8) reproduces (7) for every nonempty word. For the empty word, the exterior weight \(1-p_0\) and the total run weight \(\sum\ell w_\ell=p_0\) sum to one. This proves (2) for every fixed polynomial. Its infinite weighted trace sum is absolutely convergent since the block shifts are contractions and \(\sum\ell w_\ell<\infty\).
 
-For (6), the block \(J_\ell^*J_\ell-J_\ell J_\ell^*\) has eigenvalues \(+1,-1\) once each and zeros otherwise if \(\ell\ge2\); for \(\ell=1\) it is zero. Its total positive and negative weight is separately \(\Delta_2\). Equation (2) and compact self-adjoint moment determination give the claimed law. The norm is at most one since it is the difference of two positive contractions; the positive limiting mass at 1 gives the matching norm lower bound.
+Apply (2) to each fixed power of \((D-zI)^*(D-zI)\) and approximate continuous functions of squared singular values by polynomials on \([0,(1+|z|)^2]\); this gives (3). A diagonal phase gauge transforms \(J_\ell-zI\), up to a scalar phase and unitary equivalence, to \(J_\ell-rI\).
 
-\subsection{4. Small singular values of the genuine scalar shift}\label{bgs-1830-small-singular-values-of-the-genuine-scalar-shift}
+For the commutator limit (6), the block \(J_\ell^*J_\ell-J_\ell J_\ell^*\) has eigenvalues \(+1,-1\) once each and zero otherwise when \(\ell\ge2\); for \(\ell=1\) it is zero. The total weights at both nonzero values are thus \(\Delta_2\). Applying (2) and compact self-adjoint moment determination gives (6) as a weak limit. At each finite \(N\), \(C_D\) is the difference of two positive contractions, hence \(\|C_D\|\le1\); the positive limiting mass at 1 gives the matching limit inferior for the norm.
 
-For \(0<r<1\), \(J_\ell-rI\) is invertible, with inverse \(-\sum_{j=0}^{\ell-1}r^{-j-1}J_\ell^j\). Its norm is between \(r^{-\ell}\) (one corner entry) and \(r^{-\ell}/(1-r)\) (sum of norms). Hence \[(1-r)r^\ell\le \sigma_{\min}(J_\ell-rI)\le r^\ell.\] At most one singular value lies below \(1-r\): completing the missing last edge gives a cyclic unitary \(U_\ell\), a rank-one change. On the codimension-one subspace where \(J_\ell\) and \(U_\ell\) agree, \(\|(J_\ell-rI)v\|\ge(1-r)\|v\|\). For \(x<\min(r,1-r)\) there is no exterior-atom contribution. Summing by block length, upper and lower CDF bounds are respectively tails \(\Delta_m\) with \(m=\log(1/x)/|\log r|+O_r(1)\), using floors, ceilings or strict inequalities as appropriate. By (9) this proves (4), with phase-independent constants for fixed \(r\).
+\subsection{Small singular values of the genuine scalar shift}\label{bgs-1830-small-singular-values-of-the-genuine-scalar-shift}
 
-For \(r=1\) the ascending singular values of the \(\ell\)-block are exactly \[s_{\ell,j}=2\sin\!\left(\frac{(2j-1)\pi}{4\ell+2}\right),
-          \qquad 1\le j\le\ell .\] Indeed the squared matrix has diagonal \(2,\ldots,2,1\) and off-diagonals \(-1\); in the characteristic polynomial with \(x=2-2\cos\theta\), its determinant at \(L-xI\) is \(U_\ell(\cos\theta)-U_{\ell-1}(\cos\theta)=\cos((2\ell+1)\theta/2)/\cos(\theta/2)\), with \(U_k\) the second-kind Chebyshev polynomials. This gives the \(\ell\) roots in \(0<\theta<\pi\), also for \(\ell=1\). If \(0<x<1/2\), the condition \(s_{\ell,j}\le x\) is just \[\ell\ge m_j(x)=\left\lceil
-           \frac{(2j-1)\pi}{4\arcsin(x/2)}-\frac12\right\rceil .\] For these small \(x\), \(m_j(x)\ge j\), so no truncation of \(j\) is missing. All terms are nonnegative and may be summed in either order. The CDF is exactly \(\sum_{j\ge1}\Delta_{m_j(x)}\). By (9) its first term gives a lower bound and the geometric sum of all terms gives an upper bound comparable to \(\exp[-\pi c/(4\arcsin(x/2))]\). Finally \(1/(4\arcsin(x/2))=1/(2x)+O(x)\). This proves (5) including all nonminimal small singular values, not just the first one.
+For \(0<r<1\), each shifted block is invertible, with
+\[
+ (J_\ell-rI)^{-1}=-\sum_{j=0}^{\ell-1}r^{-j-1}J_\ell^j.
+\]
+The inverse norm is at least \(r^{-\ell}\) by its corner entry and at most \(r^{-\ell}/(1-r)\) by summing the norms. Therefore
+\[
+ (1-r)r^\ell\le\sigma_{\min}(J_\ell-rI)\le r^\ell.
+\]
+At most one singular value lies strictly below \(1-r\), since completing the missing last edge gives a cyclic unitary \(U_\ell\), a rank-one change. On the codimension-one subspace where \(J_\ell\) and \(U_\ell\) agree, \(\|(J_\ell-rI)v\|=\|(U_\ell-rI)v\|\ge(1-r)\|v\|\); the singular min--max principle gives the asserted count. For \(x<\min(r,1-r)\), the exterior atom contributes nothing. Summing by length, upper and lower CDF bounds are tails \(\Delta_m\) with \(m=\log(1/x)/|\log r|+O_r(1)\), by necessary and sufficient length thresholds respectively. Integer floors, ceilings and strict inequalities change these thresholds by bounded additive amounts. Equation (9) proves (4), with phase-independent constants for fixed \(r\).
 
-At any fixed discontinuity \(x\), weak convergence brackets the finite CDF's liminf/limsup between \(\nu_z([0,x))\) and \(\nu_z([0,x])\). Strict versions of the length tests above replace a weak floor or ceiling by at most one for each \(j\), so both bounds obey the same comparisons including (5) up to fixed constants. Merely changing \(x\) by a fixed multiplicative factor would \emph{not} preserve a multiplicative comparison for (5). For \(r>1\), the gap is immediate from the reverse triangle inequality. For \(r=0\) direct use of the shifts gives the stated Bernoulli law.
+At \(r=1\) the ascending singular values of an \(\ell\)-block are exactly
+\[
+ s_{\ell,j}=2\sin\left(\frac{(2j-1)\pi}{4\ell+2}\right),
+ \qquad 1\le j\le\ell.
+\]
+The squared matrix has diagonal \(2,\ldots,2,1\) and off-diagonals \(-1\). In its characteristic polynomial set \(y=2-2\cos\theta\); the determinant of the Gram matrix minus \(yI\) equals
+\[
+ U_\ell(\cos\theta)-U_{\ell-1}(\cos\theta)
+ =\frac{\cos((2\ell+1)\theta/2)}{\cos(\theta/2)},
+\]
+where \(U_k\) are the second-kind Chebyshev polynomials. The equality follows from the tridiagonal determinant recurrence (initial determinants 1 and \(1-y\)), or the standard sine formula for \(U_k\). It has the \(\ell\) roots in \(0<\theta<\pi\) corresponding to the displayed singular values, including \(\ell=1\).
 
-\textbf{Retained and complementary spaces.} The complement of \(P\) is a reducing zero block. On the retained space, remove its \((1-p_0)\delta_r\) term from (3) and divide the rest by \(p_0\); similarly for (2) and (6). The finite ratios converge because the per-residue multiplicity is \(N^2\) and the ordinary aperture has boundary of area zero. The two fixed permutation modes form a reducing block of rank two and do not affect any normalized limit. We make no unchanged-law claim for a positive-codimension representation block without verifying its own Weyl measures.
+For \(0<x<1/2\), the condition \(s_{\ell,j}\le x\) is equivalent to
+\[
+ \ell\ge m_j(x)=\left\lceil
+ \frac{(2j-1)\pi}{4\arcsin(x/2)}-\frac12\right\rceil .
+\]
+In this range \(m_j(x)\ge j\), so the restriction \(j\le\ell\) is already enforced. All terms are nonnegative; since the exterior atom at one does not contribute, the CDF is exactly \(\sum_{j\ge1}\Delta_{m_j(x)}\). Put \(a(x)=\pi/(4\arcsin(x/2))\). Then \((2j-1)a(x)-1/2\le m_j(x)<(2j-1)a(x)+1/2\). By (9) the \(j=1\) term gives a lower bound comparable to \(e^{-c a(x)}\); the upper sum is at most a fixed multiple of
+\[
+ e^{-c a(x)}\sum_{j\ge0} e^{-2jc a(x)}
+ =\frac{e^{-c a(x)}}{1-e^{-2ca(x)}}.
+\]
+The denominator stays away from zero as \(x\downarrow0\). Since
+\(1/(4\arcsin(x/2))=1/(2x)+O(x)\), we have
+\(e^{-c a(x)}=e^{-\pi c/(2x)}e^{O(cx)}\).
+This proves (5) up to constants independent of small \(x\), including every nonminimal small singular value rather than just the smallest in each block.
 
-\textbf{Interpretation.} The ordinary algebraic resonance bulk can collapse while all interior points of the disk have positive normalized mass of approximate singular solutions at every fixed accuracy. A boundary shift has a sharply different tail scale. Both regimes here are driven by the \emph{native structural collision pressure}, not an independent mask assumption. Classical escape does not identify individual eigenvalues, and the fixed weak limits do not control accuracy coupled to the tower. Finite tests of shift arithmetic and words, and any Lean compilation, certify only their explicitly finite algebraic kernels.
+For fixed \(x\ge0\), weak convergence brackets the finite CDF's liminf and limsup between \(\nu_z([0,x))\) and \(\nu_z([0,x])\), respectively. In the regimes of (4),(5) and for sufficiently small positive \(x\), strict versions of the length tests change weak floor or ceiling thresholds by at most one for each counted branch (or bounded additive amounts in the interior case). Thus both brackets have the same comparisons with constants, including at atoms. In particular replacing \(x\) by a fixed multiple would not preserve a multiplicative comparison in (5); it is the bounded shift of the run-length threshold that does. None of these statements controls a threshold tending to zero with \(N\). For \(r>1\) the deterministic gap follows from the reverse triangle inequality and \(\|D\|\le1\). At \(r=0\), counting the unit singular values of each \(J_\ell\) using (8) gives the stated Bernoulli limit.
+
+\textbf{Retained and complementary spaces.} The complement of \(P\) is a reducing zero block. On the retained space, remove the \((1-p_0)\delta_r\) term of (3) and divide the rest by \(p_0\); likewise remove the corresponding exterior contribution to (2) or (6) before renormalizing. Finite rank ratios converge because per-residue multiplicity is \(N^2\) and the ordinary aperture boundary has area zero. The two fixed permutation modes form a reducing rank-two block and do not affect normalized limits. No invariance of the limiting law for an arbitrary positive-codimension representation block is asserted without its own Weyl measure.
+
+\textbf{Interpretation and scope.} Ordinary algebraic resonance bulk can collapse while all interior points of the disk have positive normalized mass of approximate singular solutions at any fixed accuracy. The unit-radius shift has a distinct exponential small-value scale. Both regimes depend on the actual structural collision pressure, not independence of masks. Classical escape does not identify individual eigenvalues and fixed weak limits do not control accuracy coupled to the tower. Finite word/shift controls and Lean kernels address constituent finite algebraic steps, not the analytic native tracial or BGS law. The separate kernel-checked measurable-event and series layer proves the stationary run-weight inclusion--exclusion, positivity, normalization, geometric tail transfer and exact word-mixture identities under the stated stationarity and decay assumptions. It does not construct the native semiclassical trace limit or prove the shifted singular-value asymptotics.
 \endgroup
 
 \begingroup
@@ -103909,6 +104008,13 @@ Consider the period-one curve \(F(\xi)=B_m(R^{-k}\xi e_1)\) in the \textbf{cover
   \textbf{Canonical consequence.} With \(w(t)=16(1-4|t-3/2|)_+^2\), the native statistic satisfies \[V_N=\frac1{N^2}\sum_{m\in I_N} w(m/N)\sum_{0<|j|\le64s}c_{j,m,N}\,\big|\operatorname{Tr}(V_{m,h_j}(x_j)W_{Jh_j}^*)\big|^2 + O\big(N(e^{-cN}+4^{-s})\big).\tag{3}\] Here using normalized \(Z\) makes the outer sum cost \(O(N)\), not \(O(1)\). Choose \(s=\lceil3\log N/\log4\rceil\) for \(O(N^{-2})\) error. This gives an unconditional actual equivalence at fixed physical strength: \(V_N\to8/3\) iff this explicit signed marked statistic tends to \(8/3\). It also allows replacing all normalized marked point intensities by approximations with uniform error \(o(1/N)\), without changing the limit. The bounded \(\ell^1\) condition controls data errors, not sensitivity to perturbations of the sample \emph{positions}.
 \end{enumerate}
 
+\paragraph{Shorter stencil at the same accuracy.}
+Keep the geometry, analytic approximation, carrier and first and last Fejér factors of (1). Replace only \(L_1\) by \(L_1'=\lfloor d/(6s)\rfloor\), writing \(c_j'\) for the corresponding weights. The total half-width is bounded by
+\[
+ L_0+sL_1'+N\le (11/48)d+N.
+\]
+For \(48(N+1)\le d\), the support of both carriers remains at distance at least \(d/4\) from \(d\mathbb Z\); the exact annihilation of observables of degree less than \(d/16\) persists. The \(F_N\) factor still removes every nonzero sample at physical zero, and the sampled absolute mass is at most \(d/L_0\le32\). Since \(d\ge42s\), one has \(L_1'\ge d/(7s)\). For \(|j|>7s\), the Dirichlet ratio is at most \(7s/(2|j|)<1/2\), so the omitted absolute mass is at most \(32\,4^{-s}\). The same separate matrix and scalar interpolation estimate yields (2) with \(0<|j|\le7s\) and \(c_j'\), reducing the sufficient row count from \(128s\) to \(14s\) with the same approximation error and coefficient budget. The eventual uniform condition \(q>128N\) ensures that these rows are distinct and off physical zero. The same replacement is valid in (3); original weights and their separate companion statements remain valid. This is a more economical deterministic readout, not a cancellation estimate or position-stability theorem.
+
 \subsection{What the readout does and does not access}\label{bgs-1831-what-the-readout-does-and-does-not-access}
 
 The matrix samples are not the projectively invariant unmarked eigenvalues of \(V_{m,h_j}(x_j)\); one must retain the actual endpoint Weyl insertion, or supply the marked scalar \(|\operatorname{Tr}(V_{m,h_j}W_{Jh_j}^*)|^2=\operatorname{Tr}(\operatorname{Ad}V_{m,h_j}\operatorname{Ad}W_{Jh_j}^*)\). A complete conditional channel averaged over a deck is still not an individual row at \(x_j\), and an average of unmarked Haar-like scalar moments is not this signed localized stencil. Absence of such information in currently scoped TRACE-1613 / TRACE-1760 / TRACE-1796 does not prove that no future dynamical estimates can supply it. The logarithmic stencil is a coherent, well-conditioned positive \emph{reconstruction theorem}, not a proof that its signed sum has the CUE value. In particular no random noise, parameter averaging, new cocycle, Sine\(_2\) conclusion or new estimate for cancellation of the literal marked rows is being substituted.
@@ -103936,12 +104042,12 @@ At the \emph{actual} positive \(\tau=10^{-80}\) the same test is quantitatively 
 % Historical integration metadata: mandatory exact-head checks remain pending.
 \textbf{Registry:} BGS-TRACE-1832. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
 
-\textbf{Research candidate for independent audit.} This is an upper bound on the algebraic spectrum of a specified monitored finite tensor map. It is not a fixed-radius subcubic count, a lower bound for eigenvalues, an orthogonal decomposition into eigenvectors, or a bound on the unmonitored BGS statistic.
+This is an upper bound on the algebraic spectrum of a specified monitored finite tensor map. It is not a fixed-radius subcubic count, a lower bound for eigenvalues, an orthogonal decomposition into eigenvectors, or a bound on the unmonitored BGS statistic.
 
 \subsection{Result}\label{bgs-1832-result}
 
-Let \(D=PQP\) on the retained physical four-endpoint space or its reducing rank-two permutation complement, with \(N=41^n\), \(\tau=10^{-80}\), the actual broad ordinary total-residue aperture of TRACE-1603 and \(Q=(\operatorname{Ad} U_N)^{\otimes2}\). Put \(L=\log N\), \(\lambda=3+2\sqrt2\) and let \(D_2\) be the actual collision dimension. There are constants \(c_0,C>0\) such that at every sufficiently large tower level the number of eigenvalues, counted with algebraic multiplicity, in \[|z|\ge 1-c_0/(\log N)^2\] is at most \(C N^{4-(1/2+10^{-160})D_2}\le C N^{3-10^{-161}}\). In particular for every integer \(t\ge1\), \[|\operatorname{Tr}D^t|
- \le C N^{3-10^{-161}}+N^4\exp[-c_0t/(\log N)^2].\] The complete \textbf{monitored} trace is strictly subcubic already for \(t\ge C'(\log N)^3\) with sufficiently large fixed \(C'\). The constants are not effective claims about accessible tower levels. The smooth-monitor estimate in a fixed disk gives an almost-cubic, not strictly subcubic, upper bound at that larger annular width.
+Let \(D=PQP\) on the retained physical four-endpoint space or the orthogonal complement of its reducing two-dimensional permutation subspace, with \(N=41^n\), \(\tau=10^{-80}\), the actual broad ordinary total-residue aperture of TRACE-1603 and \(Q=(\operatorname{Ad} U_N)^{\otimes2}\). Put \(L=\log N\), \(\lambda=3+2\sqrt2\) and let \(D_2\) be the actual collision dimension. There are constants \(c_0,C>0\) such that at every sufficiently large tower level the number of eigenvalues, counted with algebraic multiplicity, in \[|z|\ge 1-c_0/(\log N)^2\] is at most \(C N^{4-(1/2+10^{-160})D_2}\le C N^{3-10^{-161}}\). In particular for every integer \(t\ge1\), \[|\operatorname{Tr}D^t|
+ \le C N^{3-10^{-161}}+N^4\exp[-c_0t/(\log N)^2].\] The complete \textbf{monitored} trace is strictly subcubic already for \(t\ge C'(\log N)^3\) with sufficiently large fixed \(C'\). The constants are not effective claims about accessible tower levels. The smooth-monitor estimate outside a fixed-radius disk gives an almost-cubic, not strictly subcubic, upper bound at that larger annular width.
 
 \subsection{1. Both unitary directions from the literal algebraic projection}\label{bgs-1832-both-unitary-directions-from-the-literal-algebraic-projection}
 
@@ -103972,7 +104078,7 @@ For arbitrary rectangular matrices \(X,Y\) of identical size, \[\|\sqrt{XX^*}-\s
 Purify \(\Gamma\) as the unit vector \(\Phi=\mathrm{vec}(J)/\sqrt M\) on the four-leg system and its conjugate auxiliary copy. Reshape \(\Phi\) as a matrix \(X_i\) from all other factors (including the auxiliary) into the chosen physical leg \(i\). Thus \(X_iX_i^*=\rho_i\), its genuine one-leg density. For \(R_v\), use the transformed purification \((R_v\otimes I)\Phi\); for the temporal direction use \((Q\otimes\overline Q)\Phi=\mathrm{vec}(QJQ^*)/\sqrt M\), \emph{not} \((Q\otimes I)\Phi\). Each transformed physical unitary is exactly tensorwise, with the appropriate conjugate unitaries on the incoming legs. If \(Y_i\) is its reshaping, \(Y_iY_i^*=U_i\rho_i U_i^*\), where \(U_i\) is the corresponding actual one-copy unitary in that direction. The Hilbert--Schmidt distances of \(X_i,Y_i\) are the original purification distances (5) or (6). Equation (7) now gives for all three actual tests \[\|U_i\sqrt{\rho_i}U_i^*-\sqrt{\rho_i}\|_{\rm HS}
          \le C(\sqrt\delta+N^{-b}).                                 \tag{8}\] This avoids the extra square root from passing through a trace-norm perturbation and a generic square-root bound.
 
-Apply the previously proved phase-uniform one-copy gap at phase one, exactly as in TRACE-1318, to the traceless component of \(\sqrt{\rho_i}\). The loss of this genuine gap estimate is \(C\log N\) in the Hilbert--Schmidt norm. Let \(c_i=\operatorname{Tr}\sqrt{\rho_i}/\sqrt N\in[0,1]\). The scalar/traceless orthogonal decomposition and (8) imply \[\|\sqrt{\rho_i}-c_i I/\sqrt N\|_{\rm HS}
+Apply the previously proved phase-uniform one-copy gap of TRACE-1316 at phase one, exactly as in TRACE-1318, to the traceless component of \(\sqrt{\rho_i}\). The loss of this genuine gap estimate is \(C\log N\) in the Hilbert--Schmidt norm. Let \(c_i=\operatorname{Tr}\sqrt{\rho_i}/\sqrt N\in[0,1]\). The scalar/traceless orthogonal decomposition and (8) imply \[\|\sqrt{\rho_i}-c_i I/\sqrt N\|_{\rm HS}
        \le C L(\sqrt\delta+N^{-b}).\] Also \(\|\sqrt{\rho_i}-I/\sqrt N\|_{\rm HS}^2=2(1-c_i)\le2(1-c_i^2)\), and applying the product trace inequality to the squared densities loses no dimension. Thus \[\|\rho_i-I/N\|_1\le C L\sqrt\delta+o(1).          \tag{9}\] Ordinary rather than normalized Hilbert--Schmidt is used consistently; the gap is homogeneous and its normalization cancels.
 
 \subsection{4. Positive retained mass at the super-half collision clock}\label{bgs-1832-positive-retained-mass-at-the-super-half-collision-clock}
@@ -103980,7 +104086,7 @@ Apply the previously proved phase-uniform one-copy gap at phase one, exactly as 
 Set \(\zeta=10^{-160}\), \(T=\lfloor(1/2+\zeta)\log_\lambda N\rfloor\). TRACE-1318 proves from its actual entropy gap and Gibbs estimates that on each signed ordinary grid all but inverse-power fraction of the single-leg centers have every signed prefix through \(T\) within \((1/2-\mu_*)L\) for some fixed \(\mu_*>0\). By the exact tensor frame, the \(i\)-th Husimi marginal of \(\mu_\Gamma\) is the true Husimi law of \(\rho_i\). A grid indicator has positive anti-Wick norm at most one, so (9) implies that the probability under \(\mu_\Gamma\) of any leg failing the good-prefix condition is at most \(C L\sqrt\delta+o(1)\). Ordinary area-good fractions alone would not justify discarding those points conditionally.
 
 Among the remaining all-good centers that exit the ordinary enlarged buffer at some date through \([-T,T]\), the true hard packet estimates apply all the way to their selected signed exit. Apply (2) again to this subset to bound its total probability by \(C(1+T)^2\delta+o(1)\). Every remaining center is structurally confined to \(Y\le C\lambda^{-T}\) by the same small-lift geometry. Therefore \[\mu_\Gamma(Y\le C\lambda^{-T})
- \ge 1-C_1 L\sqrt\delta-C_2L^2\delta-o(1).                         \tag{10}\] Choose a single small \(c_0>0\) so that \(C_1\sqrt{c_0}+C_2 c_0<1/4\). For all \(\delta\le c_0/L^2\), the right side is at least \(1/2\) eventually. Since \(\Gamma\le I/M\), this probability is bounded above by \((N^4/M)\) times the unweighted grid fraction in the ball. The established signed collision pressure and TRACE-1318 grid-to-area comparison give that fraction \(O(\lambda^{-T D_2})\); the structural Hölder error \(N^{-b_\tau}\) is smaller than the radius. Thus \(M\le C N^{4-(1/2+\zeta)D_2}\). The quoted strict saving follows from \(D_2>2-10^{-244}\). On the reducing Haar complement nothing in the argument changes; if one instead counts all retained algebraic eigenvalues, the two exact unit modes are included. Trace follows by summing algebraic eigenvalue powers in Schur form, with no sign assumption on the summands, and using the contraction and \(1-\delta\le e^{-\delta}\).
+ \ge 1-C_1 L\sqrt\delta-C_2L^2\delta-o(1).                         \tag{10}\] Choose a single small \(c_0>0\) so that \(C_1\sqrt{c_0}+C_2 c_0<1/4\). For all \(\delta\le c_0/L^2\), the right side is at least \(1/2\) eventually. Since \(\Gamma\le I/M\), this probability is bounded above by \((N^4/M)\) times the unweighted grid fraction in the ball. The established signed collision pressure and TRACE-1318 grid-to-area comparison give that fraction \(O(\lambda^{-T D_2})\); the structural Hölder error \(N^{-b_\tau}\) is smaller than the radius. Thus \(M\le C N^{4-(1/2+\zeta)D_2}\). The quoted strict saving follows from \(D_2>2-10^{-244}\). On the reducing Haar complement nothing in the argument changes; if one instead counts all retained algebraic eigenvalues, the two exact unit modes are included. Take \(\delta=c_0/L^2\). Schur triangularization identifies the trace of every positive integer power with the sum of algebraic eigenvalue powers, even for defective matrices. The near-unit eigenvalues contribute at most \(M\) by contraction; the rest contribute at most \(N^4(1-\delta)^t\le N^4e^{-\delta t}\). In particular, the strictly subcubic bound holds when \(t\ge C'L^3\) with \(c_0C'\ge1+10^{-161}\). This directly counts the invariant subspace; no conversion of a singular approximation into an eigenvalue lower bound is involved.
 
 \subsection{Provenance and guardrails}\label{bgs-1832-provenance-and-guardrails}
 

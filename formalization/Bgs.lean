@@ -745,6 +745,7 @@ import Bgs.FinitePlateauEntropy
 import Bgs.DualPortCarrier
 import Bgs.DualPortLocalTransport
 import Bgs.HardMonitorJordanMixtureFinite
+import Bgs.JordanRunMixture
 import Bgs.PinnedCompatibleInterpolation
 import Bgs.RecenteredMarkedInterpolation
 

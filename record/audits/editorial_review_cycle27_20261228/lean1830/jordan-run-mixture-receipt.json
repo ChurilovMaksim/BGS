@@ -1,0 +1,240 @@
+{
+  "baseline": "cf9d67f2d6f2a23c767c15856a78349f76ad9b34",
+  "public_baseline_equivalent": "dbdd7cd05bfdd63f0b8b09578957643b070e9f2e",
+  "tree": "940b19738c93c6ad5f024b411784535f53e90240",
+  "new_path": "formalization/Bgs/JordanRunMixture.lean",
+  "new_sha256": "ebfd17fb4183912221adaa29c90c4a64e4b02ceb82f1b5a38bd003a3e4893be5",
+  "new_bytes": 20416,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "195436292e359bb468c4ebea7712beb8f919b1697e61934a57fab4a39e73e747",
+  "required_root_import": "import Bgs.JordanRunMixture",
+  "existing_formalization_path": "formalization/Bgs/HardMonitorJordanMixtureFinite.lean",
+  "existing_formalization_sha256": "1973e12bbed29430fe3a9bf63129e7780290a8998b8e51b0aa7055695a6a5853",
+  "existing_formalization_module": "Bgs.HardMonitorJordanMixtureFinite",
+  "claim": "BGS-TRACE-1830",
+  "claim_entry_sha256": "03440543b9134d1065832eefb6c0e555d9871684129ba6e0eea5e0874bbab20b",
+  "math_source": "mathematics/fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md",
+  "math_source_sha256": "4e926f4616b04530ba296a7c72c8e565cd6343cd9cbcc7153cdb0e55540ac7ed",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.MeasureTheory.Measure.Real": {
+      "source_path": "Mathlib/MeasureTheory/Measure/Real.lean",
+      "source_sha256": "7d06d0c77149faa765d606313411b90123606131e436acdaa4eeed1cdc9ebb59",
+      "local_compiled_olean_sha256": "f9511bdf6ff1c25ea909091c3af6821a5160c1ee9861edd180a54415ea549dbc"
+    },
+    "Mathlib.Analysis.SpecificLimits.Normed": {
+      "source_path": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+      "source_sha256": "113aaf52a8970f3d5731b3bef38b5eb29be69585d68fdd5fc22f4868fa9f35e6",
+      "local_compiled_olean_sha256": "7721c1f83b2b69fa12ded16b3b3b428f04ac73a9084099e24201dea2b790cd8d"
+    },
+    "Mathlib.Topology.Algebra.InfiniteSum.Real": {
+      "source_path": "Mathlib/Topology/Algebra/InfiniteSum/Real.lean",
+      "source_sha256": "6849675a27b274283af3ba584d636ebf0ee749010677c5965dce2f12651db481",
+      "local_compiled_olean_sha256": "3f9547a5449f59698b0fe7ea48b2b1284027c3294991ca2d8ca824c5bedb7f79"
+    },
+    "Mathlib.Topology.Algebra.InfiniteSum.NatInt": {
+      "source_path": "Mathlib/Topology/Algebra/InfiniteSum/NatInt.lean",
+      "source_sha256": "baf24e8f1910d71dc46896e12aeb8b0eab33bcfddd67c12c102faeb6b17f28db",
+      "local_compiled_olean_sha256": "7dc71e36b5f283c2a340d91bb53829105e4e3374370dcd8b263ce82c0f7447f2"
+    },
+    "Mathlib.Data.Int.Interval": {
+      "source_path": "Mathlib/Data/Int/Interval.lean",
+      "source_sha256": "aa48ad0047fc178dbd4c51ff9485392c85e1ed139b66e886897e22b1af80a8e6",
+      "local_compiled_olean_sha256": "cf06763daae6fbb73e018ae3dec2f54993839746d802330b2e04807c31d0bbce"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6",
+      "local_compiled_olean_sha256": "f87d414cd6ee07958edb9eb1ccb405173ee00e2df9dbbbffdb526a485c92d322"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e",
+      "local_compiled_olean_sha256": "0d6d9cfc5fb5f47b125e7a85bb0126257337c279edd7a735f4c5aaf810e38061"
+    }
+  },
+  "baseline_project_config": {
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1"
+  },
+  "compiler_version": "Lean 4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "compiler_exit": 0,
+  "theorem_statement_sha256": {
+    "runEvent_left": "509bea41ddeeea501a7cadf6e6c803b8646c753a73ea1b696c74909dd1b13615",
+    "runEvent_measurable": "4f135efabdb01f07e19ba5d1133de462685eda15c48d308a7542bf8931af36c2",
+    "weight_difference": "e4fd6b5e7f5d3163d5316a238a6309ef74df876b82189d314144cd8b5e42fec7",
+    "stationary_run_weight": "fb28ade5c430a944cf0b9a68cc49ea2c0342390c137ec801256ef8549a5686df",
+    "stationary_survival_nonneg": "ae92ab539701f117bc527422f93dfb29c67e5d25c9aa3191784e0223af3fdf3c",
+    "stationary_survival_decreasing": "22f0c389e365a223514dcaad647752aa605fdb7cc075f43b574d7d66e7942d56",
+    "stationary_weight_nonneg": "fbe3f8e4dac56d6733ff7a4b624d9574375024b10ac89135d7e6075f2cf62191",
+    "delta_sum_range": "6263d6d905c300b3bda28bdeb0bf9759fbf6f0b8a5bda3995e9d2b4790ce2e17",
+    "weight_sum_range": "539d2e43d05afce4cc06c3e8f14d5b9b74a72cf7d248a32d0d1a88de834e895a",
+    "weighted_run_sum_range": "5339d62a69c45da844a9f4a38eaf030a13c78aea33138a22c9f9de5b70ddd18a",
+    "exponential_terminal_limits": "3a2f1591638056569bb10bb43d21a45dfbbd2c6dc2fa6031c2548169eba09226",
+    "run_weight_hasSum": "dd337f1f5b7643724f660d9cb77b8ea97e90ebe42988cc2e3652f1fe38e3022a",
+    "weighted_run_hasSum": "30693ed9a3713ad9220953c10511023202acfbeb138e4f74c88ddc4db67ba5b1",
+    "full_weighted_run_hasSum": "08133441765fb04cfd98287c74716d18558807ec898f3af419d01e39c469d0be",
+    "stationary_run_sums": "3bc1a0ab3aeb5e36759a9bc8a2c141e988e22c6a7e4616bedc335f26f6a601da",
+    "stationary_mixture_normalization": "51a8a1c48bc85743cce3c64af26607dedf69a5bf98dd65656a7b9f99abf8ea89",
+    "delta_antitone": "1249776d878f4c2bcbd75a9375a694954f9880ad1d54470dc26da1da4e662413",
+    "delta_geometric_comparable": "14f50e06c1fdf3b4da247e117a5b5991a11d67fb1c8392a2d17f422b4bb3c557",
+    "delta_two_positive": "241837190b4c6284dc553e9190c06c608e950df6488dc5b2d722359c36147556",
+    "excursion_contains_zero": "6e6ffd3072b17381c927c0c069ffc22e3f9bfca79448fd9e94fed665d34c150c",
+    "unit_walk_visits_interval": "89126d33b55ef8ddeccfc43c99807d13f39d9a36e4071a506a0a49e4dec8d8b5",
+    "word_diagonal_count": "2a962dcb41aea897b9824c98ade3c6d79dac9793cfb8a67eb2ae8ef1ca11eded",
+    "word_mixture_hasSum": "e6cc4f9099f2d0b4d426d5770d595b97928d2b83add6bcd528e2a7fdf9790b85",
+    "stationary_word_mixture": "c0d4484e9fd7ee15c1304a40bb8e505ea04cef6f377af79074d5ef00b99f757d"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.JordanRunMixture.runEvent_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.runEvent_measurable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.weight_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.stationary_survival_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.stationary_survival_decreasing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.stationary_run_weight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.stationary_weight_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.delta_sum_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.weight_sum_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.weighted_run_sum_range": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.exponential_terminal_limits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.run_weight_hasSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.weighted_run_hasSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.full_weighted_run_hasSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.stationary_run_sums": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.stationary_mixture_normalization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.delta_antitone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.delta_geometric_comparable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.delta_two_positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.excursion_contains_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.unit_walk_visits_interval": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.word_diagonal_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.word_mixture_hasSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.JordanRunMixture.stationary_word_mixture": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "existing_dependency_axioms": {
+    "HardMonitorJordanMixture.pathFormula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HardMonitorJordanMixture.diagonalIff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HardMonitorJordanMixture.triDetAtZero": []
+  },
+  "import_axioms": {
+    "Bgs.JordanRunMixture.stationary_word_mixture": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "compiled_local_olean_sha256": "bda04231e07c16e0dfdad842a048c90cfe055ea5dcf067e214b936ea25bf65ba",
+  "scope": "24 exact scalar/stationary finite-and-conditional constituents. Native fixed-word limit, actual pressure, shifted spectral tails/commutator and BGS remain outside this proof.",
+  "source_addition_patch_sha256": "f1b67eb08f66b455e246f76b62fa497cfc8290d0f6a0d9d2ee409f1005fa31cc",
+  "compiler_log_sha256": "63cf7327c50b523efdd8154e36853c917917bf5d8ca045e279f49c9e11220c4b",
+  "dependency_log_sha256": "2b2974d2bc16aaa43400d6c43d9451eaccec745b01116760ba735020e754159b",
+  "import_check_source_sha256": "c31fda6d98275ddebeee1acaa797f257b92b317bcae25b88a6b7a072b88c77c8",
+  "import_check_log_sha256": "5c95f327db330e3a1923686c85aa13f524a0d3858d3a7cac48382359349a050b",
+  "named_constituent_mapping_sha256": "e2340c3dcca27817df5e389f0e34afc1676c36a1609dd7e1b3b6262955aba623",
+  "independent_replay_script_sha256": "21e3b1c4a2e348dfde2eae6a3bdba6f8bed6f89d50f4a308d681b8e17e17073d",
+  "independent_replay_log_sha256": "165ba679a476e9a0fdd3bfdcd3e8def69f1991e1d33a3a90054bf51e42d75ef5"
+}

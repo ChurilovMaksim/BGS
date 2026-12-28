@@ -2,11 +2,11 @@
 
 **Registry:** BGS-TRACE-1832. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
 
-**Research candidate for independent audit.** This is an upper bound on the algebraic spectrum of a specified monitored finite tensor map. It is not a fixed-radius subcubic count, a lower bound for eigenvalues, an orthogonal decomposition into eigenvectors, or a bound on the unmonitored BGS statistic.
+This is an upper bound on the algebraic spectrum of a specified monitored finite tensor map. It is not a fixed-radius subcubic count, a lower bound for eigenvalues, an orthogonal decomposition into eigenvectors, or a bound on the unmonitored BGS statistic.
 
 ## Result
 
-Let \(D=PQP\) on the retained physical four-endpoint space or its reducing rank-two permutation complement, with \(N=41^n\), \(\tau=10^{-80}\), the actual broad ordinary total-residue aperture of TRACE-1603 and \(Q=(\operatorname{Ad} U_N)^{\otimes2}\). Put \(L=\log N\), \(\lambda=3+2\sqrt2\) and let \(D_2\) be the actual collision dimension. There are constants \(c_0,C>0\) such that at every sufficiently large tower level the number of eigenvalues, counted with algebraic multiplicity, in
+Let \(D=PQP\) on the retained physical four-endpoint space or the orthogonal complement of its reducing two-dimensional permutation subspace, with \(N=41^n\), \(\tau=10^{-80}\), the actual broad ordinary total-residue aperture of TRACE-1603 and \(Q=(\operatorname{Ad} U_N)^{\otimes2}\). Put \(L=\log N\), \(\lambda=3+2\sqrt2\) and let \(D_2\) be the actual collision dimension. There are constants \(c_0,C>0\) such that at every sufficiently large tower level the number of eigenvalues, counted with algebraic multiplicity, in
 \[
   |z|\ge 1-c_0/(\log N)^2
 \]
@@ -15,7 +15,7 @@ is at most \(C N^{4-(1/2+10^{-160})D_2}\le C N^{3-10^{-161}}\). In particular fo
  |\operatorname{Tr}D^t|
  \le C N^{3-10^{-161}}+N^4\exp[-c_0t/(\log N)^2].
 \]
-The complete **monitored** trace is strictly subcubic already for \(t\ge C'(\log N)^3\) with sufficiently large fixed \(C'\). The constants are not effective claims about accessible tower levels. The smooth-monitor estimate in a fixed disk gives an almost-cubic, not strictly subcubic, upper bound at that larger annular width.
+The complete **monitored** trace is strictly subcubic already for \(t\ge C'(\log N)^3\) with sufficiently large fixed \(C'\). The constants are not effective claims about accessible tower levels. The smooth-monitor estimate outside a fixed-radius disk gives an almost-cubic, not strictly subcubic, upper bound at that larger annular width.
 
 ## 1. Both unitary directions from the literal algebraic projection
 
@@ -90,7 +90,7 @@ Purify \(\Gamma\) as the unit vector \(\Phi=\mathrm{vec}(J)/\sqrt M\) on the fou
 \]
 This avoids the extra square root from passing through a trace-norm perturbation and a generic square-root bound.
 
-Apply the previously proved phase-uniform one-copy gap at phase one, exactly as in TRACE-1318, to the traceless component of \(\sqrt{\rho_i}\). The loss of this genuine gap estimate is \(C\log N\) in the Hilbert–Schmidt norm. Let \(c_i=\operatorname{Tr}\sqrt{\rho_i}/\sqrt N\in[0,1]\). The scalar/traceless orthogonal decomposition and (8) imply
+Apply the previously proved phase-uniform one-copy gap of TRACE-1316 at phase one, exactly as in TRACE-1318, to the traceless component of \(\sqrt{\rho_i}\). The loss of this genuine gap estimate is \(C\log N\) in the Hilbert–Schmidt norm. Let \(c_i=\operatorname{Tr}\sqrt{\rho_i}/\sqrt N\in[0,1]\). The scalar/traceless orthogonal decomposition and (8) imply
 \[
  \|\sqrt{\rho_i}-c_i I/\sqrt N\|_{\rm HS}
        \le C L(\sqrt\delta+N^{-b}).
@@ -110,7 +110,7 @@ Among the remaining all-good centers that exit the ordinary enlarged buffer at s
  \mu_\Gamma(Y\le C\lambda^{-T})
  \ge 1-C_1 L\sqrt\delta-C_2L^2\delta-o(1).                         \tag{10}
 \]
-Choose a single small \(c_0>0\) so that \(C_1\sqrt{c_0}+C_2 c_0<1/4\). For all \(\delta\le c_0/L^2\), the right side is at least \(1/2\) eventually. Since \(\Gamma\le I/M\), this probability is bounded above by \((N^4/M)\) times the unweighted grid fraction in the ball. The established signed collision pressure and TRACE-1318 grid-to-area comparison give that fraction \(O(\lambda^{-T D_2})\); the structural Hölder error \(N^{-b_\tau}\) is smaller than the radius. Thus \(M\le C N^{4-(1/2+\zeta)D_2}\). The quoted strict saving follows from \(D_2>2-10^{-244}\). On the reducing Haar complement nothing in the argument changes; if one instead counts all retained algebraic eigenvalues, the two exact unit modes are included. Trace follows by summing algebraic eigenvalue powers in Schur form, with no sign assumption on the summands, and using the contraction and \(1-\delta\le e^{-\delta}\).
+Choose a single small \(c_0>0\) so that \(C_1\sqrt{c_0}+C_2 c_0<1/4\). For all \(\delta\le c_0/L^2\), the right side is at least \(1/2\) eventually. Since \(\Gamma\le I/M\), this probability is bounded above by \((N^4/M)\) times the unweighted grid fraction in the ball. The established signed collision pressure and TRACE-1318 grid-to-area comparison give that fraction \(O(\lambda^{-T D_2})\); the structural Hölder error \(N^{-b_\tau}\) is smaller than the radius. Thus \(M\le C N^{4-(1/2+\zeta)D_2}\). The quoted strict saving follows from \(D_2>2-10^{-244}\). On the reducing Haar complement nothing in the argument changes; if one instead counts all retained algebraic eigenvalues, the two exact unit modes are included. Take \(\delta=c_0/L^2\). Schur triangularization identifies the trace of every positive integer power with the sum of algebraic eigenvalue powers, even for defective matrices. The near-unit eigenvalues contribute at most \(M\) by contraction; the rest contribute at most \(N^4(1-\delta)^t\le N^4e^{-\delta t}\). In particular, the strictly subcubic bound holds when \(t\ge C'L^3\) with \(c_0C'\ge1+10^{-161}\). This directly counts the invariant subspace; no conversion of a singular approximation into an eigenvalue lower bound is involved.
 
 ## Provenance and guardrails
 
