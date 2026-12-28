@@ -79,8 +79,29 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 })
 
 
+# Independently executed bounded, claim-linked top-level controls (review 2026-12-28).
+# Keep this explicit: other top-level programs may be library fragments or heavy
+# generators and must not enter default CI solely from lexical heuristics.
+REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'native_all_rank_tail_transfer_exact',
+    'native_all_vertical_midpoint_exact',
+    'native_caustic_echo_arithmetic_exact',
+    'native_far_generic_green_exact',
+    'native_fine_block_residue_exact',
+    'native_four_cycle_spline_cutoff_exact',
+    'native_near_block_noise_kinetic_exact',
+    'native_principal_caustic_slopes_exact',
+    'native_uncharged_full_cue_limit',
+    'native_uncharged_hall_littlewood_exact',
+    'native_vertical_caustic_fejer_exact',
+    'verify_native_green_optimal_lie',
+})
+
+
 def is_root_python_check(path: Path) -> bool:
-    return path.stem in HILBERT_STANDALONE_CHECKS or '__main__' in path.read_text(encoding='utf-8')
+    return (path.stem in HILBERT_STANDALONE_CHECKS
+            or path.stem in REVIEWED_ROOT_STANDALONE_CHECKS
+            or '__main__' in path.read_text(encoding='utf-8'))
 
 
 MOMENTUM_REPLAY = 'momentum_phase_cue'
@@ -328,6 +349,9 @@ def main() -> None:
     missing_hilbert=sorted(n for n in HILBERT_STANDALONE_CHECKS if not (verification_dir/(n+'.py')).is_file())
     if missing_hilbert:
         parser.error('Missing explicit Hilbert standalone verifiers: '+', '.join(missing_hilbert))
+    missing_reviewed=sorted(n for n in REVIEWED_ROOT_STANDALONE_CHECKS if not (verification_dir/(n+'.py')).is_file())
+    if missing_reviewed:
+        parser.error('Missing explicit reviewed root standalone verifiers: '+', '.join(missing_reviewed))
     for p in sorted(verification_dir.glob('*.py')):
         if not is_root_python_check(p):continue
         if p.stem=='check_resonance_certificate':
@@ -358,6 +382,10 @@ def main() -> None:
             # Full optional runs are archived separately, not silently launched
             # under the ordinary requirements or substituted for other gates.
             cmd+=['--list']
+        elif p.stem=='legacy_receipt_replay':
+            # No selectors merely prints help with exit zero. Validate the
+            # complete archived replay selection without executing the raw jobs.
+            cmd+=['--all','--list']
         elif p.stem=='pell_floquet_regression':
             cmd+=['--cpp',str(args.build/'pell_pair_orthogonality')]
         elif p.stem in {'actual_algebra_check', 'actual_factor_check', 'actual_field_check', 'actual_casoratian_check'}:

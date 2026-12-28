@@ -62,6 +62,21 @@ records independent rational controls and exact old #602 disclosures. This
 does not reconstruct missing historical vectors or prove the full H2/H4
 certificate.
 
+The [complete historical printed-axiom census](../record/audits/editorial_review_cycle7_20261228/lean_census/review.md)
+for exact #603 records 3,748 print events (3,747 distinct names): 976
+without disclosed axioms, 2,733 with ordinary foundational lists (including
+8 raw short-name `choice` records), and 39 with native-decision trust. No
+unexpected printed axiom names occurred. The 1,425 lexically identified
+theorem/lemma declarations without individually matched prints are not
+thereby axiom-free. The old cycle-five parser missed one wrapped FM009
+print; the [exact #602 comparison addendum](../record/audits/editorial_review_cycle7_20261228/lean_census/comparison_602.json)
+corrects the historical classification (48 printed, three built theorem
+names without individual prints, nine statement definitions across the
+60 link occurrences). This is not a full environment-level trust audit. The
+[TRACE672/673 disclosure pilot](../record/audits/editorial_review_cycle7_20261228/native_guard_disclosure_draft.json)
+adds thirteen named print commands without changing the existing proofs; its
+actual compiler output is pending.
+
 For example, `NativeGreenSurvivalFinite.lean` contains six named elementary
 identities: integral cat-map inversion, squared-loss telescoping, loss
 ordering, exact equality in a monotone norm chain, a scalar square

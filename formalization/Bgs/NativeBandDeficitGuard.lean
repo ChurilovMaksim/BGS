@@ -24,3 +24,10 @@ theorem finite_bare_three_shell_bound :
       16*(7/(6*294)+1/115248) + 8/343 + 16/343^2 < 16/9 := by native_decide
 
 end Bgs.NativeBandDeficitGuard
+
+-- Explicit native-decision trust disclosure; no theorem or proof changed.
+#print axioms Bgs.NativeBandDeficitGuard.bare_bound_at_first_certified_dimension
+#print axioms Bgs.NativeBandDeficitGuard.clipped_threshold_arithmetic
+#print axioms Bgs.NativeBandDeficitGuard.last_certified_exponent
+#print axioms Bgs.NativeBandDeficitGuard.finite_chronological_cutoff
+#print axioms Bgs.NativeBandDeficitGuard.finite_bare_three_shell_bound

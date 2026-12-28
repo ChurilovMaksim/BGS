@@ -1,0 +1,38 @@
+{
+  "base": "5a5f00d2be7b18657c29c823f2ba27ffdbf480cb",
+  "modules": [
+    {
+      "claim": "BGS-TRACE-672",
+      "source": "formalization/Bgs/NativeBandDeficitGuard.lean",
+      "old_sha256": "fc883a6afa1dad1f779d445b152b968ddeb023a079e33c6bd879b740a08c0d08",
+      "new_sha256": "f6d3312b26622f12944be9eed9ae5a7b40fd50de19a5ffa882db215a5c018d2d",
+      "disclosure_names": [
+        "Bgs.NativeBandDeficitGuard.bare_bound_at_first_certified_dimension",
+        "Bgs.NativeBandDeficitGuard.clipped_threshold_arithmetic",
+        "Bgs.NativeBandDeficitGuard.last_certified_exponent",
+        "Bgs.NativeBandDeficitGuard.finite_chronological_cutoff",
+        "Bgs.NativeBandDeficitGuard.finite_bare_three_shell_bound"
+      ],
+      "status": "PENDING_EXACT_HEAD_CI",
+      "scope": "Only append print commands; native_decide proof body unchanged. No inference of full analytic theorem or axiom list before actual compiler output."
+    },
+    {
+      "claim": "BGS-TRACE-673",
+      "source": "formalization/Bgs/NativeRelativePlateauGuard.lean",
+      "old_sha256": "99fef02b14ff43370c9a802e9275a7e3ba31a7d509033eedac53f0a21650cf91",
+      "new_sha256": "64886d085f036777274bed920f87847c7cc5ce85321e734cb2b169f29da7baeb",
+      "disclosure_names": [
+        "Bgs.NativeRelativePlateauGuard.relative_finite_lower",
+        "Bgs.NativeRelativePlateauGuard.finite_sign_threshold",
+        "Bgs.NativeRelativePlateauGuard.absolute_baseline",
+        "Bgs.NativeRelativePlateauGuard.finite_edge_excess",
+        "Bgs.NativeRelativePlateauGuard.explicit_clip_tail",
+        "Bgs.NativeRelativePlateauGuard.center_threshold",
+        "Bgs.NativeRelativePlateauGuard.side_threshold",
+        "Bgs.NativeRelativePlateauGuard.chronological_threshold"
+      ],
+      "status": "PENDING_EXACT_HEAD_CI",
+      "scope": "Only append print commands; native_decide proof body unchanged. No inference of full analytic theorem or axiom list before actual compiler output."
+    }
+  ]
+}

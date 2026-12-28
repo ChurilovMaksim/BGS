@@ -39527,7 +39527,7 @@ Assign one label to each equality-graph component, plus any isolated outgoing ve
 \]
 The dimension factors occur only for the variables from which the other amplitude is independent. The component-label assignments inject into the observed sequence in each respective word, since each component has a vertex on both sides. In that word they impose exactly $r_s$ or $r_t$ repeated positions. Choose the earliest occurrence of each component in a chronological lift as its free representative. Among the repeated positions at most $k+1$ per word can be at the initial observed vertex or follow a gap of length larger than one, because the observed-plus-isolate set is a union of at most $k$ cyclic intervals. Thus every other forced repeated slot costs at most $\rho_N$ under $P$. Dropping the closing transition and using stochasticity at unconstrained steps, the source squared sum is $\le N\rho_N^{(r_s-k-1)_+}$ and likewise the target. This proves the asserted bound.
 
-For two distinct offsets, each position in a common source overlap has two distinct target images, creating equality components with at least two target vertices. At least $L$ distinct target vertices (the injective image under one offset) lie in such components; their total repeated-side rank is at least $L/2$. This holds also for short cyclic offset differences and overlapping repeated strings. The number of $k$ placement families is at most $m^{2k}\le N^{4k}$ for large $N$ in the band. With $\rho_N\le1/2$, the high-rank bound beats this count geometrically when $A$ is large. This does not bound low-rank families with redundant or short-overlap comparisons.
+For two distinct offsets, each position in a common source overlap has two distinct target images, creating equality components with at least two target vertices. At least $L$ distinct target vertices (the injective image under one offset) lie in such components; their total repeated-side rank is at least $L/2$. This holds also for short cyclic offset differences and overlapping repeated strings. The number of $k$ placement families is at most $m^{3k}\le N^{6k}$ (or $m^{2k}$ when all lengths are prescribed) for large $N$ in the band. With $\rho_N\le1/2$, the high-rank bound beats this count geometrically when $A$ is large. This does not bound low-rank families with redundant or short-overlap comparisons.
 \end{proof}
 
 \begin{proposition}[Opposite-order one-vertex overlap]\label{prop:native-kick-basis-overlap-feedback}
@@ -39640,7 +39640,7 @@ The overlap rank estimate also handles families disjoint in only one word. In th
 On the fixed band let $KH\le m$, $H\ge BK\log^3N$, $L=\lceil AK\log N\rceil\ll H$ with sufficiently large fixed $A,B$. An exit marker requires equality of a specified forward $H$-letter interval in the two words and different immediately succeeding labels. For any family of $1\le k\le K$ such markers whose intervals are pairwise vertex-disjoint in the source (or pairwise disjoint in the target), the signed intersection is negligible, even if the other word's marker intervals overlap arbitrarily. Summed absolutely over all such families the bound is $O_D(N^{-D})$, for appropriate fixed constants. In particular the complete once-counted union of a predetermined list of at most $K$ exit markers with pairwise disjoint source intervals is $O_D(N^{-D})$. This does not cover unrestricted doubly overlapping families of all offsets.
 \end{proposition}
 \begin{proof}
-Consider source-disjoint intervals without loss of generality. There are at most $m^{2k}\le N^{4k}$ marker families of size $k$. If two target intervals overlap in at least $L$ positions, their distinct offsets create at least $L/2$ repeated source rank. Proposition~\ref{prop:native-kick-basis-overlap-rank} bounds the signed intersection by
+Consider source-disjoint intervals without loss of generality. There are at most $m^{3k}\le N^{6k}$ marker families of size $k$ when lengths vary (and at most $m^{2k}$ for prescribed lengths). In the present fixed-$H$ application the latter bound also suffices. If two target intervals overlap in at least $L$ positions, their distinct offsets create at least $L/2$ repeated source rank. Proposition~\ref{prop:native-kick-basis-overlap-rank} bounds the signed intersection by
 \[
  N^{k+1}\rho_N^{(L/2-k-1)_+/2},
 \]
@@ -41786,7 +41786,7 @@ At Heisenberg width the last bounds improve the crude variance comparability by 
 \label{sec:occupation-endpoint-derivative-barrier}
 We next record exact native endpoint identities, followed by two explicitly nonnative comparisons isolating a limitation of dephasing information. Neither comparison is claimed to preserve a unitary single-step path factorization.
 
-Fix one global occupation vector \(C=(C_a)_{a=1}^N\), \(\sum_aC_a=m\), and denote its \(D_C=m!/\prod C_a!\) distinct rooted words by \(\mathcal C\). Write \(A_C=\sum_{i\in\mathcal C}W_i\) for their actual bare coherent sum. Define
+For integer \(m\ge1\), fix one global occupation vector \(C=(C_a)_{a=1}^N\), \(\sum_aC_a=m\), and denote its \(D_C=m!/\prod C_a!\) distinct rooted words by \(\mathcal C\). Write \(A_C=\sum_{i\in\mathcal C}W_i\) for their actual bare coherent sum. Define
 \[
  f_C(w)=\sum_{i,j\in\mathcal C}w^{d_{\rm Ham}(i,j)}W_i\overline{W_j},
  \qquad
@@ -41804,7 +41804,7 @@ the left side is independent of \(r\), and summing \(r\) counts \(C_a\) visits f
  g_C'(0)=\frac{\sum_a C_a^2}{m}|A_C|^2,\qquad
  f_C'(1)=\left(m-\frac{\sum_a C_a^2}{m}\right)|A_C|^2.
 \end{equation}
-The second-order information already depends on genuine coherent open segments. Indeed let
+For \(m\ge2\), the second-order information already depends on genuine coherent open segments. Indeed let
 \(B_C(h;a,b)=\sum_{i\in\mathcal C:i_0=a,\ i_h=b}W_i\)
 for \(1\le h<m\); this is the occupation coefficient of the product of the two corresponding matrix elements of the powers \(h\) and \(m-h\) of the formally phase-marked propagator. The identity
 \(\sum_{h=1}^{m-1}B_C(h;a,b)=C_a(C_b-\delta_{ab})A_C/m\)
@@ -44163,7 +44163,7 @@ Only the dimension at the selected trace cut matters. The total lifetime of the 
 by bounding each earliest incoming distance by the sum of its temporal incoming distances. Count all possible comparison memories, before selecting an equality-expansion term. Each lives for at most the distance between \(r+1\) and \(\pi(r)\), hence their total lifetime is at most \(m+\sum|d_r|\) as well. There is consequently one cyclic cut at which the number of pending labels and all potential memories is at most \(2(1+h_{\rm abs})\). Choose this cut for every term; the cyclic trace can start there and intermediate dimensions do not enter its trace-norm bound. Taking the trace costs at most \(N^{2(1+h_{\rm abs})}\). Summing the at most \(2^m\) equality terms proves \eqref{eq:mixed-queue-individual}.
 
 Finally the number of signed displacement lists with sum of absolute displacements at most \(\lfloor m\overline H\rfloor\) is at most
-\(2^m{m\lfloor\overline H\rfloor\choose m}\leq(2e\overline H)^m\).
+\(2^m{\lfloor m\overline H\rfloor\choose m}\leq(2e\overline H)^m\).
 This overcounts the single-cycle permutations and respects the chosen tie convention. The logarithm of the resulting all-certificate bound is at most
 \[
  2(1+\overline H)\log N+m\log2+m\log(2e\overline H)
@@ -58047,10 +58047,10 @@ other exceeds $L$. Circular radial comparability, using
 $|Cu|_{\rm cent}\ge|u|/8$ and cone margin $.01|u|$,
 forces both endpoint sizes to be less than $9L<R$ and
 the input size to exceed $L/9$. Thus the ordinary representatives
-do not wrap, both weights are the emph{unclipped} $f$, and
+do not wrap, both weights are the \emph{unclipped} $f$, and
 the strict bare drop with cone margin gives
 $d_{vu}\le-.9\alpha L/9=-\alpha L/10$.
-Use the Cauchy Schur multiplier with the emph{negative}
+Use the Cauchy Schur multiplier with the \emph{negative}
 threshold $a=-\alpha L/10$. It agrees exactly with
 $e^{d_{vu}}$ on those near-cone cross entries and has
 matrix multiplier norm at most $e^{-\alpha L/10}$.
@@ -98384,139 +98384,108 @@ These facts do not say an arbitrary original canonical energy has nonvanishing l
 % Historical integration metadata: mandatory exact-head checks remain pending.
 \textbf{Registry:} BGS-TRACE-1796. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
 
-\textbf{An exact conditional positive tightness criterion and sharp information barrier, not a proof of the required moment estimates.} This result concerns the actual compatible-deck grid cardinality of the native model at Heisenberg clocks. It identifies exactly what a pointwise upper bound could follow from absolute scalar Haar moment data alone, and why even the entire exponentially precise \emph{approximate relative moment hierarchy} cannot determine an individual BGS-scale pin value beneath that entropy threshold. Counterexamples are explicitly abstract contamination/finite tables, not new realizations of the native trigonometric dynamics. No nonlinear dynamical cancellation or Haar approximation at fixed physical \ensuremath{\tau} is proved.
+\textbf{An exact conditional positive tightness criterion and sharp information barrier, not a proof of the required moment estimates.} This result concerns the actual compatible-deck grid cardinality of the native model at Heisenberg clocks. It identifies exactly what a pointwise upper bound could follow from absolute scalar Haar moment data alone, and why even exponentially precise approximate relative moment data of all degrees cannot determine an individual BGS-scale pin value beneath that entropy threshold at the precision specified below. The counterexamples are abstract contamination measures or finite tables, not new realizations of the native trigonometric dynamics. No nonlinear dynamical cancellation or Haar approximation at fixed physical $\tau$ is proved.
 
 \subsection{1. True compatible grid and normalization}\label{bgs-1796-true-compatible-grid-and-normalization}
 
-In the notation of TRACE522/1613 and the full-cover conditional moment formula, m\ensuremath{\ge}1, R the native integral cat on the physical characteristic torus, expanding eigenvalue \ensuremath{\lambda}=3+2\ensuremath{\surd}2, H=log \ensuremath{\lambda}. For any compatible deck h, its affine fibre has exactly
+In the notation of TRACE522/1613 and the full-cover conditional moment formula, let $m\ge1$, $R$ be the native integral cat on the physical characteristic torus, $\lambda=3+2\sqrt2$ its expanding eigenvalue, and $H=\log\lambda$. For any compatible deck $h$, its affine fibre has exactly
 
-\begin{verbatim}
-Delta_m=|det(R^m-I)|=lambda^m+lambda^(-m)-2.
-\end{verbatim}
+\[\Delta_m=|\det(R^m-I)|=\lambda^m+\lambda^{-m}-2.\]
 
 The observed return matrix at characteristic \(x\) is the actual unitary \(V_{m,h}(x)=B_m(x)W_{Jh}\); use the genuine uniform average of \(\Delta_m\) points. Thus with \textbf{unnormalized matrix trace} put
 \[X_{m,h}(x)=|\operatorname{Tr}V_{m,h}(x)|^2\in[0,N^2],\qquad
 M_{N,r}(m,h)=\Delta_m^{-1}\sum_x X_{m,h}(x)^r.\]
-On \(h=0\), \(x=0\) is one genuine point with weight \(\Delta_m^{-1}\), and \(X_{m,0}(0)=|\operatorname{Tr}U_N^m|^2\). At \(m/N\to c>0\), \(\log\Delta_m=Hm+o(1)\) and \(\log\Delta_m/N\to Hc\). These statements require no mixing hypothesis and apply at literal \(\tau=10^{-80}\).
+On \(h=0\), \(x=0\) is one genuine point with weight \(\Delta_m^{-1}\), and \(X_{m,0}(0)=|\operatorname{Tr}U_N^m|^2\). At \(m/N\to c>0\), \(\log\Delta_m=Hm+o(1)\) and \(\log\Delta_m/N\to Hc\). These statements require no mixing hypothesis and apply at literal \(\tau=10^{-80}\). All subsequent $N\to\infty$ statements for the native model are along its prescribed dimensional tower, with the clock scaling stipulated in the respective estimate.
 
-For Haar V\ensuremath{\in}U(N), define a\_\{N,r\}=E\_Haar \textbar Tr V\textbar\^{}\{2r\}, r\ensuremath{\ge}1 (so the ordinary Haar trace-square mean is 1, \textbf{not N}). The standard character/Schur--Weyl formula, already used in the project for balanced moment commutant rank, gives
+For Haar $V\in U(N)$, define $a_{N,r}=\mathbb E_{\mathrm{Haar}}|\operatorname{Tr}V|^{2r}$, $r\ge1$ (so the ordinary Haar trace-square mean is $1$, not $N$). The standard character/Schur--Weyl formula, already used in the project for balanced moment commutant rank, gives
 
-\begin{verbatim}
-a_{N,r}=sum_{lambda|-r, ell(lambda)<=N} (f^lambda)^2 <= r!,                    (1)
-\end{verbatim}
+\[a_{N,r}=\sum_{\lambda\vdash r,\,\ell(\lambda)\le N}(f^\lambda)^2\le r!,\tag{1}\]
 
-and equality if r\ensuremath{\le}N. Here f\^{}\ensuremath{\lambda} is the number of standard tableaux of shape \ensuremath{\lambda} (dimension of the associated symmetric group representation). The sum over all partitions is r!, for instance by the regular representation or the permutation-to-tableau-pair correspondence. Equivalently a\_\{N,r\} is the trace of the Haar projection on End((C\^{}N)\^{}\{\ensuremath{\otimes}r\}), as in the actual conditional channels. No division by N\^{}r or N\^{}\{2r\} occurs in M\_\{N,r\} or a\_\{N,r\}; the physical target post-Heisenberg pin intensity is of order N, not order one.
+and equality if $r\le N$. Here $f^\lambda$ is the number of standard tableaux of shape $\lambda$ (dimension of the associated symmetric group representation). The sum over all partitions is $r!$, for instance by the regular representation or the permutation-to-tableau-pair correspondence. Equivalently $a_{N,r}$ is the trace of the Haar projection on $\operatorname{End}((\mathbb C^N)^{\otimes r})$, as in the actual conditional channels. No division by $N^r$ or $N^{2r}$ occurs in $M_{N,r}$ or $a_{N,r}$; the Heisenberg-scale reference intensity for the physical pin has order $N$, not order one. This reference scaling is not an already established bound for the individual actual pin.
 
-For every fixed C\textgreater0, the following uniform strengthening holds through \textbf{linear} degree r\ensuremath{\le}CN:
+For every fixed $C>0$, the following uniform strengthening holds through linear degree $r\le CN$:
 
-\begin{verbatim}
-a_{N,r}/r! = 1-O_C(exp(-N log N+O_C(N))).                (2)
-\end{verbatim}
+\[a_{N,r}/r!=1-O_C\bigl(\exp(-N\log N+O_C(N))\bigr).\tag{2}\]
 
-For the proof use the actual Robinson--Schensted count in C. Schensted, \emph{Longest increasing and decreasing subsequences}, Canadian J. Math. 13 (1961), 179--191, \href{https://doi.org/10.4153/CJM-1961-015-3}{doi:10.4153/CJM-1961-015-3}, \href{https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0008414X00013146}{primary PDF}, Lemma 3 and Theorems 2--3, printed pp.182,188--189: under the uniform permutation of r letters the tableau shape \ensuremath{\lambda} has probability (f\^{}\ensuremath{\lambda})\ensuremath{{}^2}/r!, and its number of rows equals the length of the longest decreasing subsequence. Hence the missing fraction in (1) is the probability of a decreasing subsequence of length N+1. If r\ensuremath{\le}N it is zero; otherwise for each fixed choice of N+1 positions the relative order is uniform among (N+1)! orders, so union bound gives
+For the proof use the actual Robinson--Schensted count in C. Schensted, \emph{Longest increasing and decreasing subsequences}, Canadian J. Math. 13 (1961), 179--191, \href{https://doi.org/10.4153/CJM-1961-015-3}{doi:10.4153/CJM-1961-015-3}, \href{https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0008414X00013146}{primary PDF}, Lemma 3 and Theorems 2--3, printed pp.182,188--189: under the uniform permutation of $r$ letters the tableau shape $\lambda$ has probability $(f^\lambda)^2/r!$, and its number of rows equals the length of the longest decreasing subsequence. Hence the missing fraction in (1) is the probability of a decreasing subsequence of length $N+1$. If $r\le N$ it is zero; otherwise for each fixed choice of $N+1$ positions the relative order is uniform among $(N+1)!$ orders, so the union bound gives
 
-\begin{verbatim}
-0<=1-a_{N,r}/r!<=binom(r,N+1)/(N+1)!.
-\end{verbatim}
+\[0\le1-a_{N,r}/r!\le\frac{\binom r{N+1}}{(N+1)!}.\]
 
-For r\ensuremath{\le}CN use binom(r,N+1)\ensuremath{\le}2\^{}r\ensuremath{\le}exp(C log 2 \ensuremath{\cdot}N) and (N+1)!\ensuremath{\ge}exp(N log N\ensuremath{-}O(N)), proving (2). The exact classical combinatorial source above, not a random-matrix asymptotic heuristic, is used only for this linear-degree relative comparison. The upper bound and the pointwise implication below need only (1).
+For $r\le CN$ use $\binom r{N+1}\le2^r\le\exp(C\log2\cdot N)$ and $(N+1)!\ge\exp(N\log N-O(N))$, proving (2). The exact classical combinatorial source above, not a random-matrix asymptotic heuristic, is used only for this linear-degree relative comparison. The upper bound and the pointwise implication below need only (1).
 
 \subsection{2. A linear-degree conditional moment bound yields actual O(N) pin tightness, and its optimal constant}\label{bgs-1796-a-linear-degree-conditional-moment-bound-yields-actual-on-pin-tightness-and-its-optimal-constant}
 
 Every power moment directly bounds any designated point because the genuine grid average is nonnegative:
 
-\begin{verbatim}
-X_{m,0}(0)^r <= Delta_m M_{N,r}(m,0).                          (3)
-\end{verbatim}
+\[X_{m,0}(0)^r\le\Delta_m M_{N,r}(m,0).\tag{3}\]
 
-Assume m/N\ensuremath{\to}c\textgreater0 and r\_N/N\ensuremath{\to}\ensuremath{\gamma}\textgreater0. Suppose only the scalar conditional moment upper bound
+Assume $m/N\to c>0$ and $r_N/N\to\gamma>0$. Suppose only the scalar conditional moment upper bound
 
-\begin{verbatim}
-M_{N,r_N}(m,0) <= a_{N,r_N} exp(o(N)).                     (4)
-\end{verbatim}
+\[M_{N,r_N}(m,0)\le a_{N,r_N}\exp(o(N)).\tag{4}\]
 
-For example a relative error tending to zero, or a full complete compatible channel trace-norm error small compared with a\_\{N,r\_N\}, would suffice. Use (1), (3) and Stirling log(r!)=r log r\ensuremath{-}r+O(log r). After taking r-th roots and dividing by N this gives the true physical bound
+For example a relative scalar error tending to zero would suffice. A full complete compatible-channel trace-norm error small compared with $a_{N,r_N}$ would also be formally sufficient through the trace inequality; however, the following complete-channel obstruction (TRACE1797) rules out this latter method at linear degree for the genuine unmarked channels. This does not rule out (4) by a scalar argument. Use (1), (3) and Stirling's formula $\log(r!)=r\log r-r+O(\log r)$. After taking $r$-th roots and dividing by $N$, the conditional conclusion for the true physical bound is
 
-\begin{verbatim}
-limsup_N |Tr U_N^m|^2/N <= gamma exp(Hc/gamma-1).                  (5)
-\end{verbatim}
+\[\limsup_{N\to\infty}\frac{|\operatorname{Tr}U_N^m|^2}{N}\le\gamma\exp(Hc/\gamma-1).\tag{5}\]
 
-The right-side function of \ensuremath{\gamma} has log derivative 1/\ensuremath{\gamma}\ensuremath{-}Hc/\ensuremath{\gamma}\ensuremath{{}^2}, so its unique minimum for \ensuremath{\gamma}\textgreater0 is at \ensuremath{\gamma}=Hc, value Hc. In particular with r\_N the nearest integer to Hm, a Haar-scale linear-degree absolute scalar upper estimate already gives
+The right-side function of $\gamma$ has logarithmic derivative $1/\gamma-Hc/\gamma^2$, so its unique minimum for $\gamma>0$ is at $\gamma=Hc$, with value $Hc$. In particular with $r_N$ the nearest integer to $Hm$, a Haar-scale linear-degree absolute scalar upper estimate as in (4) gives
 
-\begin{verbatim}
-limsup_N |Tr U_N^m|^2/N <= Hc.                             (6)
-\end{verbatim}
+\[\limsup_{N\to\infty}\frac{|\operatorname{Tr}U_N^m|^2}{N}\le Hc.\tag{6}\]
 
-This mechanism is available entirely at fixed physical \ensuremath{\tau} if the moment estimate is established there, and uses the actual grid mass, not synthetic conditional laws. It does \textbf{not} show (4) at that strength. In the presently proved weak-growing degree corridor r=o(N), the cardinality argument is inadequate to prove O(N) pointwise control even with exact Haar moments: write \ensuremath{\gamma}\_N=r/N\ensuremath{\to}0. For r\ensuremath{\to}\ensuremath{\infty} the bound (\ensuremath{\Delta}\_m r!)\^{}(1/r)/N is \ensuremath{\gamma}\_N exp((Hc+o(1))/\ensuremath{\gamma}\_N\ensuremath{-}1+O(log r/r)), which tends to infinity since 1/\ensuremath{\gamma}\_N dominates log(1/\ensuremath{\gamma}\_N); if r stays bounded the same conclusion is immediate from \ensuremath{\Delta}\_m exponential. Thus sublinear moment order does not suffice for this particular absolute-envelope method. This is a limitation of that method, not a contradiction to any low-degree moment proof.
+This mechanism is available entirely at fixed physical $\tau$ if the moment estimate is established there, and uses the actual grid mass, not synthetic conditional laws. It does not show (4) at that strength. In the presently proved weak-growing degree corridor $r=o(N)$, the cardinality argument is inadequate to prove $O(N)$ pointwise control even with exact Haar moments: write $\gamma_N=r/N\to0$. For $r\to\infty$ the bound $(\Delta_m r!)^{1/r}/N$ is $\gamma_N\exp((Hc+o(1))/\gamma_N-1+O(\log r/r))$, which tends to infinity since $1/\gamma_N$ dominates $\log(1/\gamma_N)$; if $r$ stays bounded the same conclusion is immediate from exponential $\Delta_m$. Since $r\le N$ eventually, (1) is exactly $a_{N,r}=r!$ there. Thus sublinear moment order does not suffice for this particular absolute-envelope method. This is a limitation of that method, not a contradiction to any low-degree moment proof.
 
-Uniformly for the actual canonical clock band m/N\ensuremath{\in}{[}5/4,7/4{]}, suppose (4) holds at each r\_m nearest Hm, with log relative upper error o(N) uniformly in m. Uniform Stirling and \ensuremath{\Delta}\_m formula give X\_\{m,0\}(0)\ensuremath{\le}(H m/N+o(1))N uniformly. The actual canonical weight w(z)=16(1\ensuremath{-}4\textbar z\ensuremath{-}3/2\textbar)\_+\ensuremath{{}^2} is nonnegative and continuous, and hence
+Uniformly for the actual canonical clock band $m/N\in[5/4,7/4]$, suppose (4) holds at each $r_m$ nearest $Hm$, with log relative upper error $o(N)$ uniformly in $m$. Uniform Stirling and the $\Delta_m$ formula give $X_{m,0}(0)\le(Hm/N+o(1))N$ uniformly. The actual canonical weight $w(z)=16(1-4|z-3/2|)_+^2$ is nonnegative and continuous, and hence
 
-\begin{verbatim}
-limsup_N N^-2 sum_m w(m/N)|Tr U_N^m|^2
-   <= H int z w(z) dz = 4H.                                (7)
-\end{verbatim}
+\[\limsup_{N\to\infty}N^{-2}\sum_m w(m/N)|\operatorname{Tr}U_N^m|^2\le H\int zw(z)\,dz=4H.\tag{7}\]
 
-Indeed \ensuremath{\int}w=8/3, its center is 3/2 by symmetry, so \ensuremath{\int}zw=4; Riemann sums uniform on the compact band. This proves conditional boundedness of the genuine canonical energy, a useful positive tightness conclusion. It does not evaluate the signed canonical limit 8/3, establish the microscopic gap process, or imply the full Gibbs residual vanishes. It is an upper bound; both the actual linear-degree moments at fixed strength and the actual target asymptotic remain open.
+Indeed $\int w=8/3$, its center is $3/2$ by symmetry, so $\int zw=4$; Riemann sums are uniform on the compact band. This proves conditional boundedness of the genuine canonical energy, a useful positive tightness conclusion. It does not evaluate the full nonnegative canonical statistic at its proposed limit $8/3$, establish the microscopic gap process, or imply the full Gibbs residual vanishes. It is an upper bound; both the actual linear-degree scalar moments at fixed strength and the actual target asymptotic remain open.
 
 \subsection{3. Sharpness even for the entire relative moment hierarchy}\label{bgs-1796-sharpness-even-for-the-entire-relative-moment-hierarchy}
 
-For fixed b\textgreater0 define the Haar scalar moment visibility of an outlier x\_N=bN by
+For fixed $b>0$ define the Haar scalar moment visibility of an outlier $x_N=bN$ by
 
-\begin{verbatim}
-S_N(b)=sup_{integer r>=1} (bN)^r/a_{N,r}.
-\end{verbatim}
+\[S_N(b)=\sup_{r\in\mathbb N,\,r\ge1}(bN)^r/a_{N,r}.\]
 
 We show the exact exponential scale
 
-\begin{verbatim}
-log S_N(b)=bN+o(N).                                       (8)
-\end{verbatim}
+\[\log S_N(b)=bN+o(N).\tag{8}\]
 
-Lower: take r nearest bN. By a\_\{N,r\}\ensuremath{\le}r! and Stirling,
+For the lower bound take $r$ nearest $bN$. By $a_{N,r}\le r!$ and Stirling,
 
-\begin{verbatim}
-log[(bN)^r/a_{N,r}]>=r log(bN)-log(r!)=bN+o(N).
-\end{verbatim}
+\[\log[(bN)^r/a_{N,r}]\ge r\log(bN)-\log(r!)=bN+o(N).\]
 
-Upper across \textbf{all} r, not merely r=O(N): choose a fixed B\textgreater e b (Euler's e, not the deck size) and r\_0=ceil(BN). Uniform (2) gives a\_\{N,r\_0\}\^{}\{1/r\_0\}\textasciitilde BN/e\textgreater bN. By monotonicity of L\^{}p norms of the nonnegative Haar trace intensity, for every r\ensuremath{\ge}r\_0 one has (bN)\^{}r/a\_\{N,r\}\ensuremath{\le}1 for sufficiently large N. For 1\ensuremath{\le}r\ensuremath{\le}r\_0, (2) gives a\_\{N,r\}\ensuremath{\ge}r!/2 uniformly, so the ratio is \ensuremath{\le}2(bN)\^{}r/r!\ensuremath{\le}2e\^{}\{bN\}, using the positive exponential series. This proves (8) with explicit upper 2e\^{}\{bN\}. In particular the linear order near bN is the strongest scalar-moment detector of such an outlier at the exponential scale; taking arbitrarily high moment orders does not improve the exponent.
+For the upper bound across all $r$, not merely $r=O(N)$, choose a fixed $B>eb$ (Euler's $e$, not the deck size) and $r_0=\lceil BN\rceil$. Uniform (2) gives $a_{N,r_0}^{1/r_0}\sim BN/e>bN$ for sufficiently large $N$. By monotonicity of $L^p$ norms of the nonnegative Haar trace intensity, for every $r\ge r_0$ one has $(bN)^r/a_{N,r}\le1$ for sufficiently large $N$. For $1\le r\le r_0$, (2) gives $a_{N,r}\ge r!/2$ uniformly, so the ratio is at most $2(bN)^r/r!\le2e^{bN}$, using the positive exponential series. This proves (8) with explicit upper bound $2e^{bN}$. In particular the linear order near $bN$ attains the strongest scalar-moment detection exponent; taking arbitrarily high moment orders does not improve that exponent.
 
 The optimal pure-moment envelope of an individual grid point if all upper moments are bounded by their exact Haar values is
 
-\begin{verbatim}
-E_{N,m}=inf_{r>=1}(Delta_m a_{N,r})^{1/r}.
-\end{verbatim}
+\[E_{N,m}=\inf_{r\ge1}(\Delta_m a_{N,r})^{1/r}.\]
 
-By (3) this is a universal upper bound. From the argument for (6) it has limsup E\_\{N,m\}/N\ensuremath{\le}Hc. Conversely, for any b\textless Hc, (8) yields (bN)\^{}r/a\_\{N,r\}\ensuremath{\le}\ensuremath{\Delta}\_m for every r\ensuremath{\ge}1 and all sufficiently large N. Thus E\_\{N,m\}\ensuremath{\ge}bN eventually. Sending b\ensuremath{\uparrow}Hc proves the sharp asymptotic
+By (3) this is a universal upper bound under those moment constraints. From the argument for (6) it has $\limsup E_{N,m}/N\le Hc$. Conversely, for any $0<b<Hc$, (8) yields $(bN)^r/a_{N,r}\le\Delta_m$ for every $r\ge1$ and all sufficiently large $N$. Thus $E_{N,m}\ge bN$ eventually. Sending $b\uparrow Hc$ proves the sharp asymptotic
 
-\begin{verbatim}
-E_{N,m}/N -> Hc.                                          (9)
-\end{verbatim}
+\[E_{N,m}/N\longrightarrow Hc.\tag{9}\]
 
-This envelope cannot, from these numerical constraints alone, be improved for unstructured uniform finite tables of \ensuremath{\Delta}\_m many actual unitary matrices. In fact assign the distinguished point any unitary of squared ordinary trace bN and every other point a trace-zero unitary. The actual finite point weights are \ensuremath{\Delta}\_m\^{}\{-1\}. This table meets every Haar upper moment exactly as an inequality whenever b\textless Hc, by the preceding estimate. Existence of a unitary with prescribed trace modulus \ensuremath{\surd}(bN)\ensuremath{\in}{[}0,N{]} follows from continuity: diagonal phases can move from the regular N-clock (sum zero) to the identity (sum N), and modulus takes every intermediate value. This is an abstract table satisfying only the absolute moment upper bounds; it does not purport to arise from the native cocycle or to reproduce its lower moments. It proves sharpness of the moment-only envelope (9), not failure of native mixing.
+This envelope cannot, from these numerical constraints alone, be improved for unstructured uniform finite tables of $\Delta_m$ many unitary matrices. In fact assign the distinguished point any unitary of squared ordinary trace $bN$ and every other point a trace-zero unitary. The finite point weights are $\Delta_m^{-1}$. This table meets every Haar upper moment as an inequality whenever $0<b<Hc$ and $N$ is sufficiently large, by the preceding estimate. Existence of a unitary with prescribed trace modulus $\sqrt{bN}\in[0,N]$ follows from continuity: diagonal phases can move from the regular $N$-clock (sum zero, for $N\ge2$) to the identity (sum $N$), and modulus takes every intermediate value. This is an abstract table satisfying only the absolute moment upper bounds; it does not purport to arise from the native cocycle or to reproduce its lower moments. It proves asymptotic sharpness of the moment-only envelope (9), not failure of native mixing.
 
-A stronger \textbf{relative moment invisibility} comparison shows why even extremely precise approximate full scalar moment data cannot identify a BGS-scale pin value below the entropy threshold. Consider the abstract measure
+A stronger relative moment invisibility comparison shows why even extremely precise approximate full scalar moment data cannot identify a BGS-scale pin value beneath the entropy threshold at the following precision. Consider the abstract measure
 
-\begin{verbatim}
-nu_b=(1-Delta_m^{-1}) Haar + Delta_m^{-1} delta_{V_b},
-\end{verbatim}
+\[\nu_b=(1-\Delta_m^{-1})\operatorname{Haar}+\Delta_m^{-1}\delta_{V_b},\]
 
-with \textbar Tr V\_b\textbar\ensuremath{{}^2}=bN. This is a mathematical contamination comparison with the same distinguished atom weight as the actual grid, not a claim of a uniformly finite compatible sample or a physical perturbation. For every integer r\ensuremath{\ge}1,
+with $|\operatorname{Tr}V_b|^2=bN$. This is a mathematical contamination comparison with the same distinguished atom weight as the actual grid, not a claim of a uniformly finite compatible sample or a physical perturbation. For every integer $r\ge1$,
 
-\begin{verbatim}
-|E_{nu_b}|Tr V|^{2r}/a_{N,r}-1|
-   =Delta_m^{-1}|(bN)^r/a_{N,r}-1|
-   <=Delta_m^{-1}(S_N(b)+1).
-\end{verbatim}
+\[\begin{aligned}
+\left|\frac{\mathbb E_{\nu_b}|\operatorname{Tr}V|^{2r}}{a_{N,r}}-1\right|
+&=\Delta_m^{-1}\left|\frac{(bN)^r}{a_{N,r}}-1\right|\\
+&\le\Delta_m^{-1}(S_N(b)+1).
+\end{aligned}\]
 
-If b\textgreater0 fixed, the supremum of the absolute deviations has exponential scale exp((b\ensuremath{-}Hc)N+o(N)): use r\ensuremath{\approx}bN to make the ratio exponentially large by the lower half of (8), and use the simultaneous upper for all r. Therefore for b\textless Hc the entire relative moment hierarchy, \textbf{with no moment-order cutoff}, differs from Haar by at most exp(\ensuremath{-}(Hc\ensuremath{-}b)N+o(N)), despite the designated atom having trace-square of order N. When b\textgreater Hc this atom would be detected by r\ensuremath{\approx}bN. At the critical scale bN\ensuremath{\approx}Hm the finer polynomial prefactors matter; no strict critical assertion beyond (9) is needed here.
+For fixed $b>0$, the supremum over all moment orders of these absolute relative deviations has exponential scale $\exp((b-Hc)N+o(N))$: use $r\approx bN$ to make the ratio exponentially large by the lower half of (8), and use the simultaneous upper bound for all $r$. Therefore for $b<Hc$ the entire relative moment hierarchy, with no moment-order cutoff, differs from Haar by at most $\exp(-(Hc-b)N+o(N))$, despite the designated atom having trace-square of order $N$. When $b>Hc$ this atom would be detected by $r\approx bN$. At the critical scale $bN\approx Hm$ the finer polynomial prefactors matter; no strict critical assertion beyond (9) is needed here.
 
-Even without introducing a continuous reference mixture, two abstract uniform \ensuremath{\Delta}\_m-point tables identical at \ensuremath{\Delta}\_m\ensuremath{-}1 sites and differing at the distinguished site between trace-squares bN and b'N have relative scalar moment differences bounded uniformly over all r\ensuremath{\ge}1 by \ensuremath{\Delta}\_m\^{}\{-1\}(S\_N(b)+S\_N(b')), exponentially small if max(b,b')\textless Hc. This holds irrespective of the other points. Thus an exponentially accurate relative \emph{comparison} of aggregate moment hierarchies at this precision is blind to such a change unless additional genuine geometric/analytic information connecting the designated point to the other samples is used. It is an information sensitivity example, not construction of two native maps with these differences. Exact all-moment equality at a finite level is not asserted.
+Even without introducing a continuous reference mixture, two abstract uniform $\Delta_m$-point tables identical at $\Delta_m-1$ sites and differing at the distinguished site between trace-squares $bN$ and $b'N$, with fixed $b,b'>0$, have scalar moment differences relative to the Haar values bounded uniformly over all $r\ge1$ by $\Delta_m^{-1}(S_N(b)+S_N(b'))$, exponentially small if $\max(b,b')<Hc$. This holds irrespective of the other points; it is normalization by the reference $a_{N,r}$, not by the possibly tiny moment of either table. Thus a relative comparison of aggregate moment hierarchies using this reference at the stated exponential precision is blind to such a change unless additional genuine geometric or analytic information connecting the designated point to the other samples is used. It is an information sensitivity example, not construction of two native maps with these differences. Exact all-moment equality at a finite level, or indistinguishability at arbitrarily finer exponential precision, is not asserted.
 
 \subsection{4. Distinguish scalar high moments from complete tensor-channel topology}\label{bgs-1796-distinguish-scalar-high-moments-from-complete-tensor-channel-topology}
 
-For two uniform tables differing in one matrix at a single site, the complete balanced degree-r operator means differ in operator norm by \ensuremath{\le}2/\ensuremath{\Delta}\_m for every r (each representation is unitary). In ordinary superoperator trace norm the corresponding elementary bound is \ensuremath{\le}2N\^{}\{2r\}/\ensuremath{\Delta}\_m because the HS representation dimension is N\^{}\{2r\}. Thus mere weak complete-channel convergence at polynomial precision, even growing r, does not see a single atom. Strong trace-norm absolute errors at high degree may be much more informative and are a different topology from scalar \textbf{relative} moments. Our sharp entropy-scale statement concerns only nonnegative absolute trace powers with their actual normalization; it does not assert the same sharpness for all possible coherent marked tensor observations. The physical Fourier and holonomy data of the actual compatible grid could in principle bridge the gap, but (8)--(9) show that such extra structure is necessary to infer the precise pinned limit from approximate aggregate Haar moments alone.
+For two uniform tables differing in one matrix at a single site, the complete balanced degree-$r$ operator means differ in operator norm by at most $2/\Delta_m$ for every $r$ (each representation is unitary). In ordinary superoperator trace norm the corresponding elementary bound is $2N^{2r}/\Delta_m$ because the Hilbert--Schmidt representation dimension is $N^{2r}$. Thus mere weak complete-channel convergence at polynomial precision, even for growing $r$, does not see a single atom at $m\asymp N$. Strong trace-norm absolute errors at high degree may be much more informative and are a different topology from scalar relative moments. Our sharp entropy-scale statement concerns only nonnegative absolute trace powers with their actual normalization; it does not assert the same sharpness for all possible coherent marked tensor observations. The physical Fourier and holonomy data of the actual compatible grid could in principle bridge the gap, but (8)--(9) show that such extra structure or more precise scalar information is necessary to infer the precise pinned limit from aggregate Haar moments at the relative precision considered here.
 
-The only new external proof input for the linear-r relative comparison is the classical Schensted counting theorem cited with exact locators above; the Haar character/commutant identity is already established in project higher-moment theory. All other estimates are elementary finite positivity, factorial and Stirling inequalities, and L\^{}p monotonicity. No claim to new general probability/representation machinery. The actual fixed physical conditional bridge gap, scalar signed pin cancellation and microscopic universality remain open.
+The only new external proof input for the linear-$r$ relative comparison is the classical Schensted counting theorem cited with exact locators above; the Haar character/commutant identity is already established in project higher-moment theory. All other estimates are elementary finite positivity, factorial and Stirling inequalities, and $L^p$ monotonicity. No claim to new general probability or representation machinery is made. The source proof is \texttt{native-conditioned-moment-entropy-pin-envelope.md}. The actual fixed physical conditional bridge gap, scalar signed pin cancellation and microscopic universality remain open.
 \endgroup
 
 \begingroup
@@ -98526,138 +98495,137 @@ The only new external proof input for the linear-r relative comparison is the cl
 % Historical integration metadata: mandatory exact-head checks remain pending.
 \textbf{Registry:} BGS-TRACE-1797. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
 
-\textbf{Exact finite-dimensional incompatibility for the actual uniform compatible grid.} This is a direct synthesis of the true per-deck cardinality, the complete-channel frame potential (TRACE1760), and scalar point positivity. It excludes a particular strategy for obtaining even positive pin tightness from complete conditional Haar trace-norm mixing, not scalar signed trace cancellation, marked channels, phase-sensitive geometric information, or BGS itself. No weak-strength assumption, comparison model, or actual moment asymptotic is needed.
+\textbf{Exact finite-dimensional incompatibility for the actual uniform compatible grid.} This is a direct synthesis of the true per-deck cardinality, the complete-channel frame potential (TRACE1760), and scalar point positivity. It excludes a particular strategy for obtaining even positive pin tightness from complete conditional Haar trace-norm mixing, not scalar signed trace cancellation, more informative marked or phase-sensitive geometric readouts, or BGS itself. No weak-strength assumption, comparison model, or actual moment asymptotic is needed.
 
 \subsection{1. Exact no-gain theorem at every degree and clock}\label{bgs-1797-exact-no-gain-theorem-at-every-degree-and-clock}
 
-Fix actual N, m, any compatible deck h and the \ensuremath{\Delta}\_m genuine return unitaries V\_x=B\_m(x)W\_\{Jh\} on that uniform fibre; \ensuremath{\Delta}\_m=\ensuremath{\lambda}\^{}m+\ensuremath{\lambda}\^{}(\ensuremath{-}m)\ensuremath{-}2 with \ensuremath{\lambda}=3+2\ensuremath{\surd}2. In balanced degree r \ensuremath{\ge}1 (no restriction r\ensuremath{\le}N) write on the normalized-HS representation space K\_r=End((C\^{}N)\^{}\{\ensuremath{\otimes}r\}), dimension d=N\^{}\{2r\},
+Fix actual $N$, a positive integer clock $m\ge1$, any compatible deck $h$ and the $\Delta_m$ genuine return unitaries $V_x=B_m(x)W_{Jh}$ on that uniform fibre; $\Delta_m=\lambda^m+\lambda^{-m}-2$ with $\lambda=3+2\sqrt2$. In balanced degree $r\ge1$ (no restriction $r\le N$) write on the normalized Hilbert--Schmidt representation space $K_r=\operatorname{End}((\mathbb C^N)^{\otimes r})$, of dimension $N^{2r}$,
 
-\begin{verbatim}
-R_r(V)=Ad(V^{tensorr}),
-Phi_r=Delta_m^(-1)sum_x R_r(V_x),
-prod_r=E_Haar R_r(V),
-a_{N,r}=Tr prod_r=E_Haar |Tr V|^{2r}.
-\end{verbatim}
+\[\begin{aligned}
+R_r(V)&=\operatorname{Ad}(V^{\otimes r}),\\
+\Phi_r&=\Delta_m^{-1}\sum_xR_r(V_x),\\
+\Pi_r&=\mathbb E_{\mathrm{Haar}}R_r(V),\\
+a_{N,r}&=\operatorname{Tr}\Pi_r=\mathbb E_{\mathrm{Haar}}|\operatorname{Tr}V|^{2r}.
+\end{aligned}\]
 
-All superoperator traces and Schatten norms here are ordinary unnormalized operator quantities on K\_r; the inner product normalization does not change eigenvalues or singular values. The conditional scalar trace-power moment is exactly M\_r=Tr \ensuremath{\Phi}\_r=\ensuremath{\Delta}\_m\^{}(-1)\ensuremath{\sum}\_x \textbar Tr V\_x\textbar\^{}\{2r\}\ensuremath{\ge}0. Each R\_r(V\_x) fixes Haar invariant vectors pointwise and their orthogonal complement is reducing by unitarity, so \ensuremath{\Phi}\_r\ensuremath{\Pi}\_r=\ensuremath{\Pi}\_r\ensuremath{\Phi}\_r=\ensuremath{\Pi}\_r. Hence \ensuremath{\Phi}\_r\ensuremath{-}\ensuremath{\Pi}\_r is zero on Haar invariant space and an average of unitaries on its complement, with
+All superoperator traces and Schatten norms here are ordinary unnormalized operator quantities on $K_r$; the inner product normalization does not change eigenvalues or singular values. The conditional scalar trace-power moment is exactly $M_r=\operatorname{Tr}\Phi_r=\Delta_m^{-1}\sum_x|\operatorname{Tr}V_x|^{2r}\ge0$. Each $R_r(V_x)$ fixes Haar invariant vectors pointwise and their orthogonal complement is reducing by unitarity, so $\Phi_r\Pi_r=\Pi_r\Phi_r=\Pi_r$. Hence $\Phi_r-\Pi_r$ is zero on Haar invariant space and is an average of unitaries on its complement, with
 
-\begin{verbatim}
-||Phi_r-prod_r||_{op}<=1.                                      (1)
-\end{verbatim}
+\[\|\Phi_r-\Pi_r\|_{\mathrm{op}}\le1.\tag{1}\]
 
 The full frame-potential identity is exact:
 
-\begin{verbatim}
-||Phi_r-prod_r||_{HS}^2
-   =Delta_m^(-2)sum_{x,y}|Tr(V_x^*V_y)|^{2r}-a_{N,r}
-   >= N^{2r}/Delta_m-a_{N,r}.                               (2)
-\end{verbatim}
+\[\begin{aligned}
+\|\Phi_r-\Pi_r\|_{\mathrm{HS}}^2
+&=\Delta_m^{-2}\sum_{x,y}|\operatorname{Tr}(V_x^*V_y)|^{2r}-a_{N,r}\\
+&\ge N^{2r}/\Delta_m-a_{N,r}.
+\end{aligned}\tag{2}\]
 
-Indeed the Hilbert-space representation is balanced conjugation, so trace of its unitary matrix on K\_r is \textbar Tr V\textbar\^{}\{2r\}; subtracting the orthogonal Haar block removes exactly rank a\_\{N,r\}. Every pair term is nonnegative, and the \ensuremath{\Delta}\_m diagonal entries each contribute N\^{}\{2r\}. This generalizes TRACE1760's r\ensuremath{\le}N writing with rank r! to the true Haar rank at every r. By (1), each singular value s lies in {[}0,1{]}, so s\ensuremath{\ge}s\ensuremath{{}^2}, and therefore
+Indeed the Hilbert-space representation is balanced conjugation, so the trace of its unitary matrix on $K_r$ is $|\operatorname{Tr}V|^{2r}$; subtracting the orthogonal Haar block removes exactly rank $a_{N,r}$. Every pair term is nonnegative, and the $\Delta_m$ diagonal entries each contribute $N^{2r}$. This generalizes TRACE1760's $r\le N$ writing with rank $r!$ to the true Haar rank at every $r$. By (1), each singular value $s$ lies in $[0,1]$, so $s\ge s^2$, and therefore
 
-\begin{verbatim}
-t_r:=||Phi_r-prod_r||_1 >= ||Phi_r-prod_r||_{HS}^2
-                    >= N^{2r}/Delta_m-a_{N,r}.              (3)
-\end{verbatim}
+\[t_r:=\|\Phi_r-\Pi_r\|_1\ge\|\Phi_r-\Pi_r\|_{\mathrm{HS}}^2\ge N^{2r}/\Delta_m-a_{N,r}.\tag{3}\]
 
-In particular, for \textbf{any correct upper estimate} t\_r\ensuremath{\le}E\_r with E\_r\ensuremath{\ge}0 we have the exact deterministic constraint
+In particular, for any correct upper estimate $t_r\le E_r$ with $E_r\ge0$ we have the exact deterministic constraint
 
-\begin{verbatim}
-Delta_m(a_{N,r}+E_r) >= N^{2r}.                              (4)
-\end{verbatim}
+\[\Delta_m(a_{N,r}+E_r)\ge N^{2r}.\tag{4}\]
 
-Now consider the common absolute-moment pin strategy at h=0, where x=0 is one genuine sample point V\_0=U\_N\^{}m. A complete-channel trace-norm bound would imply M\_r\ensuremath{\le}a\_\{N,r\}+E\_r (using duality of trace with identity) and scalar positivity on the grid would give
+Now consider the common absolute-moment pin strategy at $h=0$, where $x=0$ is one genuine sample point $V_0=U_N^m$. A complete-channel trace-norm bound would imply $M_r\le a_{N,r}+E_r$ (using duality of trace with identity) and scalar positivity on the grid would give
 
-\begin{verbatim}
-|Tr U_N^m|^2 <= [ Delta_m(a_{N,r}+E_r) ]^{1/r}.               (5)
-\end{verbatim}
+\[|\operatorname{Tr}U_N^m|^2\le[\Delta_m(a_{N,r}+E_r)]^{1/r}.\tag{5}\]
 
-But (4) says its right side is at least N\ensuremath{{}^2}, \textbf{the trivial physical unitary upper bound}, for every r, m, N and any achievable norm error E\_r. Thus there is no nontrivial pointwise absolute trace bound obtainable by combining a complete Haar-channel trace-norm upper estimate with the single atom's uniform-grid positivity and ordinary trace duality alone. This is an exact \emph{method obstruction}, even if one somehow knew the true complete trace-norm error t\_r rather than a loose upper bound. It does not imply the complete channel is useless for other tests, nor say the scalar trace M\_r is necessarily large: M\_r can be much smaller than a\_\{N,r\}+t\_r due signed spectral cancellation of \ensuremath{\Phi}\_r\ensuremath{-}\ensuremath{\Pi}\_r, which (5) ignores. If one manages to estimate the scalar signed trace directly, the sharper entropy pin envelope of the companion theorem becomes relevant.
+But (4) says its right side is at least $N^2$, the trivial physical unitary upper bound, for every $r\ge1$, $m\ge1$, $N$ and any achievable norm upper error $E_r$. Thus there is no nontrivial pointwise absolute trace bound obtainable by combining a complete Haar-channel trace-norm upper estimate with the single atom's uniform-grid positivity and ordinary trace duality alone. This is an exact method obstruction, even if one knew the true complete trace-norm error $t_r$ rather than a loose upper bound. It does not imply that the complete channel is useless for other tests, nor that the scalar trace $M_r$ is necessarily large: $M_r$ can be much smaller than $a_{N,r}+t_r$ because the signed scalar trace error $\operatorname{Tr}(\Phi_r-\Pi_r)$ need not saturate the trace-norm estimate, which (5) ignores. If one manages to estimate this scalar signed trace directly, the sharper entropy pin envelope of the preceding theorem becomes relevant.
 
-A corresponding identity for general positive weights \(p_x\) is \(t_r\ge N^{2r}\sum_x p_x^2-a_{N,r}\); at a designated point \(x_*\), trace duality and positivity give
+For general nonnegative normalized weights $p_x$ the corresponding frame-potential lower bound is $t_r\ge N^{2r}\sum_xp_x^2-a_{N,r}$; at a designated point $x_*$ with $p_{x_*}>0$, trace duality and positivity give
 \[X_*\le[(a_{N,r}+E_r)/p_{x_*}]^{1/r}.\]
-Uniform weights make the lower factor exactly \(N^{2r}\). For nonuniform weights the lower bound is instead \(N^{2r}\sum_x p_x^2/p_{x_*}\); it need not equal or exceed \(N^{2r}\). This theorem is explicitly about the actual uniform compatible fibres, not an impossibility of all special positive marks. A geometric mark increasing the pin weight or a direct scalar/phase-specific estimate can avoid this exact obstruction, but must be proved separately on the native dynamics.
+Uniform weights make the lower factor exactly $N^{2r}$. For nonuniform weights the lower bound inside the $r$-th root is instead $N^{2r}\sum_xp_x^2/p_{x_*}$; it need not equal or exceed $N^{2r}$. The exact $N^2$ obstruction above is explicitly about the actual uniform compatible fibres, not an impossibility of every special positive mark. Advantageous marks may reduce that numerical bound below $N^2$; the following companion nevertheless rules out $O(N)$ pin tightness at growing degree for any normalized nonnegative weighting of this complete-channel trace-duality method. A more informative readout or a direct scalar/phase-specific estimate must be proved separately on the native dynamics.
 
 \subsection{2. Strong relative complete Haar designs at linear degree are impossible on Heisenberg-size compatible grids}\label{bgs-1797-strong-relative-complete-haar-designs-at-linear-degree-are-impossible-on-heisenberg-size-compatible-grids}
 
-The exact Haar rank a\_\{N,r\} satisfies 1\ensuremath{\le}a\_\{N,r\}\ensuremath{\le}r! by Schur--Weyl character count. Moreover a\_\{N,r\}/N\^{}\{2r\}=E\_Haar{[}(\textbar Tr V\textbar\ensuremath{{}^2}/N\ensuremath{{}^2})\^{}r{]} is nonincreasing in integer r, as its base scalar lies in {[}0,1{]}. Thus N\^{}\{2r\}/a\_\{N,r\} is nondecreasing in r.
+The exact Haar rank $a_{N,r}$ satisfies $1\le a_{N,r}\le r!$ by Schur--Weyl character count. Moreover $a_{N,r}/N^{2r}=\mathbb E_{\mathrm{Haar}}[(|\operatorname{Tr}V|^2/N^2)^r]$ is nonincreasing in integer $r$, as its base scalar lies in $[0,1]$. Thus $N^{2r}/a_{N,r}$ is nondecreasing in $r$.
 
-Let m/N\ensuremath{\to}c\textgreater0, H=log \ensuremath{\lambda}. For r\_N/N\ensuremath{\to}\ensuremath{\gamma}\textgreater0, Stirling gives
+Let $m/N\to c>0$, $H=\log\lambda$. For $r_N/N\to\gamma>0$, Stirling gives
 
-\begin{verbatim}
-log[N^{2r_N}/(Delta_m a_{N,r_N})]
-   >= gamma N log N - O_{gamma,c}(N) -> +infinity.                      (6)
-\end{verbatim}
+\[\log\frac{N^{2r_N}}{\Delta_m a_{N,r_N}}\ge r_N\log N-O_{\gamma,c}(N)=(\gamma+o(1))N\log N\longrightarrow+\infty.\tag{6}\]
 
-Consequently (3) implies t\_\{r\_N\}/a\_\{N,r\_N\}\ensuremath{\to}\ensuremath{\infty}, with at least this exponential lower scale minus one. In particular neither absolute trace-norm convergence nor even relative trace-norm error bounded by any fixed multiple of the Haar rank is possible at linear degree, for \textbf{any} collection of \ensuremath{\Delta}\_m return unitaries, actual or otherwise. This sharp obstruction is stronger than an HS lower bound alone because (1) converts HS squared into trace norm. It is an entropy/dimension fact, not a limitation of the weak-kick perturbation method. No claim is made that the scalar trace moments at those degrees cannot match Haar.
+The $O(N)$ remainder here is relative to $r_N\log N$, not necessarily to $\gamma N\log N$ under the sole ratio convergence assumption. Consequently (3) implies $t_{r_N}/a_{N,r_N}\to\infty$, with at least this exponential lower scale minus one. In particular neither absolute trace-norm convergence nor even relative trace-norm error bounded by any fixed multiple of the Haar rank is possible at linear degree, for any collection of $\Delta_m$ return unitaries, actual or otherwise. This obstruction is stronger in the stated trace-norm scaling than an unsquared Hilbert--Schmidt lower bound alone because (1) converts Hilbert--Schmidt squared into trace norm. It is an entropy/dimension fact, not a limitation of the weak-kick perturbation method. No claim is made that the scalar trace moments at those degrees cannot match Haar.
 
-For absolute trace-norm error there is also a direct exact lower-degree check. For d\ensuremath{\le}r the isometric embedding J:K\_d\ensuremath{\to}K\_r, J(X)=X\ensuremath{\otimes}I\^{}\{\ensuremath{\otimes}(r\ensuremath{-}d)\} in normalized HS, intertwines every balanced representation and thus the actual mean and Haar mean for the same return law. Consequently J* (\ensuremath{\Phi}\_r\ensuremath{-}\ensuremath{\Pi}\_r) J=\ensuremath{\Phi}\_d\ensuremath{-}\ensuremath{\Pi}\_d, and trace norm decreases under this compression. Absolute trace-norm convergence at arbitrary growing r implies convergence at every d\ensuremath{\le}r, in particular any linear degree d=ceil(\ensuremath{\gamma}N) if present, which is impossible by (6). This argument cannot be used to infer relative Haar-rank error at lower degree, because the two Haar ranks differ. The exact monotonicity below handles that stronger topology-appropriate question.
+For absolute trace-norm error there is also a direct exact lower-degree check. For $d\le r$ the isometric embedding $J:K_d\to K_r$, $J(X)=X\otimes I^{\otimes(r-d)}$ in normalized Hilbert--Schmidt inner product, intertwines every balanced representation and thus the actual mean and Haar mean for the same return law. Consequently $J^*(\Phi_r-\Pi_r)J=\Phi_d-\Pi_d$, and trace norm decreases under this compression. Absolute trace-norm convergence at arbitrary growing $r$ implies convergence at every $d\le r$, in particular any linear degree $d=\lceil\gamma N\rceil$ if present throughout the subsequence considered, which is impossible by (6). This argument cannot be used to infer relative Haar-rank error at lower degree, because the two Haar ranks differ. The exact monotonicity below handles the stronger topology-appropriate question.
 
-More generally suppose at a sequence r\_N the relative error t\_\{r\_N\}/a\_\{N,r\_N\} is at most exp(o(N)). Then (3) gives
+More generally suppose at a sequence $r_N$ the relative error $t_{r_N}/a_{N,r_N}$ is at most $\exp(o(N))$. Then (3) gives
 
-\begin{verbatim}
-N^{2r_N}/a_{N,r_N} <= Delta_m(1+t_{r_N}/a_{N,r_N}),
-log[N^{2r_N}/a_{N,r_N}] <= Hc N+o(N).                   (7)
-\end{verbatim}
+\[\begin{aligned}
+N^{2r_N}/a_{N,r_N}&\le\Delta_m(1+t_{r_N}/a_{N,r_N}),\\
+\log[N^{2r_N}/a_{N,r_N}]&\le HcN+o(N).
+\end{aligned}\tag{7}\]
 
-For every fixed \ensuremath{\delta}\textgreater0 take k\_N=ceil((Hc+\ensuremath{\delta})N/log N). Since a\_\{N,k\_N\}\ensuremath{\le}k\_N!,
+For every fixed $\delta>0$ take $k_N=\lceil(Hc+\delta)N/\log N\rceil$. Since $a_{N,k_N}\le k_N!$,
 
-\begin{verbatim}
-log[N^{2k_N}/a_{N,k_N}]
-   >= 2 k_N log N-log(k_N!)
-   = (Hc+delta)N+o(N).
-\end{verbatim}
+\[\log[N^{2k_N}/a_{N,k_N}]\ge2k_N\log N-\log(k_N!)=(Hc+\delta)N+o(N).\]
 
-If r\_N\ensuremath{\ge}k\_N on a subsequence, monotonicity of N\^{}\{2r\}/a\_\{N,r\} contradicts (7), regardless of whether r\_N is very large. Hence a necessary sample-size bound is
+If $r_N\ge k_N$ on a subsequence, monotonicity of $N^{2r}/a_{N,r}$ contradicts (7), regardless of whether $r_N$ is very large. Hence a necessary sample-size bound is
 
-\begin{verbatim}
-limsup (r_N log N/N) <= Hc.                              (8)
-\end{verbatim}
+\[\limsup_{N\to\infty}\frac{r_N\log N}{N}\le Hc.\tag{8}\]
 
-This applies to absolute t\_r\ensuremath{\to}0 as a special case and also to subexponentially large relative errors. It is a necessary condition, not a design construction inside that range. The existing conditional growing-genus window uses much smaller r and is compatible with (8).
+This applies to absolute $t_{r_N}\to0$ as a special case and also to subexponentially large relative errors. It is a necessary condition, not a design construction inside that range. The existing conditional growing-genus window uses much smaller $r$ and is compatible with (8).
 
 \subsection{3. Relation to the scalar entropy envelope and actual missing property}\label{bgs-1797-relation-to-the-scalar-entropy-envelope-and-actual-missing-property}
 
-The companion \nolinkurl{native-conditioned-moment-entropy-pin-envelope.md} proves a different deterministic implication. If one obtains the \textbf{scalar} upper M\_r\ensuremath{\le}a\_\{N,r\}exp(o(N)) at r\ensuremath{\approx}Hm\ensuremath{\sim}HcN, then plain atom positivity gives \textbar Tr U\_N\^{}m\textbar\ensuremath{{}^2}/N\ensuremath{\le}Hc+o(1), and uniformity across the canonical band yields genuine positive energy boundedness \ensuremath{\le}4H. The preceding theorem shows that such scalar linear-degree control cannot be obtained by a complete-channel trace-norm approximation to Haar at relative error exp(o(N)) on the same uniform compatible grid: that complete approximation itself is geometrically impossible by (6)--(8). Even if supplied at allowable smaller degree, the naive trace duality bound (5) is vacuous exactly, not just asymptotically.
+The preceding entropy-envelope theorem (TRACE1796) proves a different deterministic implication. If one obtains the scalar upper $M_r\le a_{N,r}\exp(o(N))$ at $r\approx Hm\sim HcN$, then plain atom positivity gives $|\operatorname{Tr}U_N^m|^2/N\le Hc+o(1)$, and uniformity across the canonical band yields genuine positive energy boundedness at most $4H$. The preceding theorem shows that such scalar linear-degree control cannot be obtained by a complete-channel trace-norm approximation to Haar at relative error $\exp(o(N))$ on the same uniform compatible grid: that complete approximation itself is geometrically impossible by (6)--(8). Even if supplied at allowable smaller degree, the naive trace duality bound (5) is vacuous exactly, not just asymptotically.
 
-Consequently a credible analytic route to the pinned canonical observable must use more than complete conditional Haar-channel trace-norm contraction plus absolute moment atom readout. It may use a truly scalar trace argument exploiting cancellations invisible to complete norm, nonuniform phase-sensitive marked/conditional comparisons tied to the pin, or independent direct native spectral estimates. Neither this obstruction nor the entropy companion identifies such cancellations or the actual canonical limit 8/3. In particular they are compatible with the real possibility that complete conditional weak-operator Haar convergence holds and the pin obeys BGS despite absolute norm barriers; the matrix norm topology and the scalar spectral readout are genuinely different.
+Consequently a credible analytic route to the pinned canonical observable must use more than complete conditional Haar-channel trace-norm contraction plus absolute moment atom readout. It may use a truly scalar trace argument exploiting cancellations invisible to complete norm, more informative phase-sensitive marked/conditional comparisons tied to the pin, or independent direct native spectral estimates. Neither this obstruction nor the entropy companion identifies such cancellations or the actual canonical limit $8/3$. In particular they are compatible with the possibility that complete conditional weak-operator Haar convergence holds and the pin obeys BGS despite absolute norm barriers; the matrix norm topology and the scalar spectral readout are genuinely different. The two asymptotic obstructions here concern $m/N\to c>0$, whereas the finite identities hold at each actual positive integer $m$.
 
-Inputs are only the exact true compatible-return fibre and balanced representations (TRACE522/1613), finite uniform frame potential (TRACE1760), already established Haar commutant rank identity and elementary inequalities. No new external theorem or probability model is invoked. Scope valid at literal fixed coupling and all other couplings because no kick approximation enters; conclusion is a rigorous method limitation, not failure of native universality.
+Inputs are only the exact true compatible-return fibre and balanced representations (TRACE522/1613), finite uniform frame potential (TRACE1760), already established Haar commutant rank identity and elementary inequalities. No new external theorem or probability model is invoked. The source proof is \BgsSource{mathematics/fixed-map/native-complete-channel-absolute-pin-information-barrier.md}{complete-channel argument}. Scope is valid at literal fixed coupling and all other couplings because no kick approximation enters; conclusion is a rigorous method limitation, not failure of native universality.
 \endgroup
 
 \begingroup
 \setlength{\emergencystretch}{6em}
 \section{Positive marked complete-channel no-gain at growing degree, and native orbit-cluster entropy}\label{bgs-1797-companion-native-weighted-complete-pin-method-obstruction-positive-marked-complete-channel-no-gain-at-growing-degree-and-native-orbit-cluster-entropy}
 
-\textbf{Companion to BGS-TRACE-1797.} All nonnegative marks growing-degree no-gain; geometric collision-to-pin optimization and actual same-deck sparse-calendar cyclic innovation entropy obstruction. Not arbitrary signed marks or lower bound on actual matrix distance.
+\textbf{Companion to BGS-TRACE-1797.} A method obstruction for all nonnegative marks at growing degree, geometric collision-to-pin optimization, and the native same-deck sparse-calendar cyclic innovation entropy obstruction. This does not concern arbitrary signed marks or give a lower bound on the actual matrix distance.
 
-\textbf{Theorem.} For any finite family of actual compatible return unitaries \(V_x\in U(N)\) (any clock, any physical strength), any nonnegative normalized marks \(p_x\) with a designated pin \(p_*>0\), and any positive balanced degree \(r\), let \[\Phi=\sum_x p_x\,\operatorname{Ad}(V_x^{\otimes r}),\qquad
+\textbf{Theorem.} For any finite family of actual compatible return unitaries \(V_x\in U(N)\) (any clock for which the returns are defined, any physical strength), any nonnegative normalized marks \(p_x\) with a designated pin \(p_*>0\), and any positive balanced degree \(r\), let
+\[\Phi=\sum_x p_x\,\operatorname{Ad}(V_x^{\otimes r}),\qquad
  \Pi=\int_{U(N)}\operatorname{Ad}(V^{\otimes r})\,dV,\qquad
- a=a_{N,r}=\operatorname{Tr}\Pi .\] The complete superoperator trace norm is unnormalized. For any correct upper bound \(E\ge\|\Phi-\Pi\|_1\), the numerical pin upper bound produced by trace duality and atom positivity, \[|\operatorname{Tr}V_*|^2\le B:=((a+E)/p_*)^{1/r},\] necessarily satisfies \[\boxed{B\ge N\,a_{N,r}^{1/(2r)}.}                         \tag{1}\] Hence \textbf{no growing integer degree \(r=r_N\to\infty\) can yield an \(O(N)\) positive pinned intensity upper bound by any nonnegative weighting of a complete-channel trace-norm estimate}. This includes arbitrary marks concentrated on a cluster, not just uniform sampling. It does not rule out fixed degree with advantageous marks, actual scalar estimates, or a more informative nonlinear operator readout.
+ a=a_{N,r}=\operatorname{Tr}\Pi .\]
+The complete superoperator trace norm is unnormalized. For any correct upper bound \(E\ge\|\Phi-\Pi\|_1\), the numerical pin upper bound produced by trace duality and atom positivity,
+\[|\operatorname{Tr}V_*|^2\le B:=((a+E)/p_*)^{1/r},\]
+necessarily satisfies
+\[\boxed{B\ge N\,a_{N,r}^{1/(2r)}.}\tag{1}\]
+Hence as $N\to\infty$, no growing integer degree $r=r_N\to\infty$ can yield an $O(N)$ positive pinned intensity upper bound by any nonnegative weighting of this complete-channel trace-norm estimate and scalar atom readout. This includes arbitrary marks concentrated on a cluster, not just uniform sampling. It does not rule out fixed degree with advantageous marks, actual scalar estimates, or a more informative nonlinear operator readout. In particular (1) bounds the numerical certificate $B$ from below, not the actual trace-square from below.
 
-\emph{Proof.} The actual balanced representation is unitary and fixes Haar invariants pointwise. Thus \(\Phi-\Pi\) acts by zero on the invariant space, and contracts on its orthogonal complement. Its singular values lie in \([0,1]\), giving \[E\ge\|\Phi-\Pi\|_1\ge\|\Phi-\Pi\|_{\rm HS}^2
+\emph{Proof.} The actual balanced representation is unitary and fixes Haar invariants pointwise. Thus $\Phi-\Pi$ acts by zero on the invariant space, and contracts on its orthogonal complement. Its singular values lie in $[0,1]$, giving
+\[E\ge\|\Phi-\Pi\|_1\ge\|\Phi-\Pi\|_{\rm HS}^2
   =\sum_{x,y}p_xp_y|\operatorname{Tr}(V_x^*V_y)|^{2r}-a
-  \ge N^{2r}\sum_x p_x^2-a .\] Every pair contributes nonnegatively. Consequently \(a+E\ge\max(a,N^{2r}p_*^2)\). Dividing by \(p_*>0\) and applying the geometric-mean lower bound to the maximum proves (1).
+  \ge N^{2r}\sum_x p_x^2-a .\]
+Every pair contributes nonnegatively. Consequently $a+E\ge\max(a,N^{2r}p_*^2)$. Dividing by $p_*>0$ and applying the geometric-mean lower bound to the maximum proves (1).
 
-For \(r\le N\), Schur--Weyl gives \(a=r!\) exactly, so the ratio in (1) is at least \((r/e)^{1/2}\) by the elementary factorial bound. For \(r>N\), the sequence \(a_{N,r}^{1/r}=(\mathbb E_{\rm Haar}|\operatorname{Tr}V|^{2r})^{1/r}\) is nondecreasing by the probability-space \(L^p\) inequality. Evaluating at degree \(N\) yields \((N/e)^{1/2}\) as the lower ratio in (1). Thus all growing degrees, including degrees much larger than \(N^2\), are excluded. The same proof holds without a bound on the number of mark atoms.
+For $r\le N$, Schur--Weyl gives $a=r!$ exactly, so the ratio $B/N$ in (1) is at least $(r/e)^{1/2}$ by the elementary factorial bound. For $r>N$, the sequence $a_{N,r}^{1/r}=(\mathbb E_{\rm Haar}|\operatorname{Tr}V|^{2r})^{1/r}$ is nondecreasing by the probability-space $L^p$ inequality. Evaluating at degree $N$ yields $(N/e)^{1/2}$ as the lower ratio in (1). Thus for any simultaneous sequence $N\to\infty$, $r_N\to\infty$, the bound $B/N\ge(\min(r_N,N)/e)^{1/2}$ diverges, including when degrees are much larger than $N^2$. The same proof holds without a bound on the number of mark atoms.
 
-If exactly \(\Delta\ge2\) atoms are permitted (zero weights allowed), the minimal possible order-two collision-to-pin ratio is \[\min_{p} {\sum_xp_x^2\over p_*}={2\over\sqrt\Delta+1}.
-                                                              \tag{2}\] Indeed for fixed pin weight \(p=p_*\), Cauchy--Schwarz minimizes the other squares at equal weights \((1-p)/(\Delta-1)\). The ratio becomes \((\Delta p+p^{-1}-2)/(\Delta-1)\), minimized by \(p=\Delta^{-1/2}\) from arithmetic-geometric mean or differentiation. Equality is attained by these weights. Uniform weights have ratio one, so (2) quantifies the \emph{possible} entropy gain in this particular frame term, while (1) proves that no choice makes the combined Haar-rank and frame terms sufficient at growing degree. This formula does not assert that the actual off-diagonal frame potential also reaches its diagonal lower bound. At \(\Delta=1\) the ratio is one, also the continuous value of (2).
+If exactly $\Delta\ge2$ atoms are permitted (zero weights allowed), the minimal possible order-two collision-to-pin ratio is
+\[\min_p\frac{\sum_xp_x^2}{p_*}=\frac{2}{\sqrt\Delta+1}.\tag{2}\]
+Indeed for fixed pin weight $p=p_*$, Cauchy--Schwarz minimizes the other squares at equal weights $(1-p)/(\Delta-1)$. The ratio becomes $(\Delta p+p^{-1}-2)/(\Delta-1)$, minimized by $p=\Delta^{-1/2}$ from the arithmetic-geometric mean inequality or differentiation. Equality is attained by these weights. Uniform weights have ratio one, so (2) quantifies the possible entropy gain in this particular frame term, while (1) proves that no choice makes the combined Haar-rank and frame terms sufficient for $O(N)$ tightness at growing degree. This formula does not assert that the actual off-diagonal frame potential also reaches its diagonal lower bound. At $\Delta=1$ the ratio is one, also the continuous value of (2).
 
-The finite frame-potential identity is classical (see the already used Gross--Audenaert--Eisert and Roberts--Yoshida attribution in F11); the new conclusion is the optimization over the actual \emph{designated pin weight} in the trace-duality bound. No claim is made that the generic frame-potential identity itself is new.
+The finite frame-potential identity is classical (see the already used Gross--Audenaert--Eisert and Roberts--Yoshida attribution in F11); the new conclusion is the optimization over the actual designated pin weight in the trace-duality bound. No claim is made that the generic frame-potential identity itself is new.
 
 \subsection{Native orbit-cluster entropy and the limitation of geometric locking}\label{bgs-1797-companion-native-weighted-complete-pin-method-obstruction-native-orbit-cluster-entropy-and-the-limitation-of-geometric-locking}
 
-We now specialize to the genuine same-deck affine fibre of the native cat in F11. Let \(R_0=T^T\), \(\lambda=3+2\sqrt2\), \(H=\log\lambda\), and \[\mathcal F_h=\{x\in\mathbb T^2:(R_0^m-I)x=h/N\pmod{\mathbb Z^2}\}.\] Each fibre has exactly \(\Delta_m=\lambda^m+\lambda^{-m}-2\) points. For a fixed genuine reference \(x_*\in\mathcal F_h\) and another point \(x\), the difference \(y=x-x_*\) belongs to \(\mathrm{Fix}(R_0^m)\) exactly. Choose centered representatives \(y_j\in[-1/2,1/2)^2\) of \(R_0^jy\), \(0\le j<m\), extended periodically. Define \(n_j=y_{j+1}-R_0y_j\in\mathbb Z^2\). Then \(\|n_j\|_\infty\le(1+\|R_0\|_\infty)/2=4\), so there are at most 81 possible innovations including zero, independent of \(N,m,h\). Each cyclic array of innovations determines at most one \(y_0\), because iteration gives \[(I-R_0^m)y_0=\sum_{j=0}^{m-1}R_0^{m-1-j}n_j\] and the matrix on the left is invertible over \(\mathbb R\). For fixed \(0<\delta<1/8\), a zero innovation is forced whenever both \(\|y_j\|_\infty,\|y_{j+1}\|_\infty\le\delta\), since then \(\|n_j\|_\infty\le8\delta<1\).
+We now specialize to the genuine same-deck affine fibre of the native cat in F11. Let $m\ge1$, $R_0=T^T$, $\lambda=3+2\sqrt2$, $H=\log\lambda$, and
+\[\mathcal F_h=\{x\in\mathbb T^2:(R_0^m-I)x=h/N\pmod{\mathbb Z^2}\}.\]
+Each fibre has exactly $\Delta_m=\lambda^m+\lambda^{-m}-2$ points. For a fixed genuine reference $x_*\in\mathcal F_h$ and another point $x$, the difference $y=x-x_*$ belongs to $\mathrm{Fix}(R_0^m)$ exactly. Choose centered representatives $y_j\in[-1/2,1/2)^2$ of $R_0^jy$, $0\le j<m$, extended periodically. Define $n_j=y_{j+1}-R_0y_j\in\mathbb Z^2$. Then $\|n_j\|_\infty\le(1+\|R_0\|_\infty)/2=4$, so there are at most $81$ possible innovations including zero, independent of $N,m,h$. Each cyclic array of innovations determines at most one $y_0$, because iteration gives
+\[(I-R_0^m)y_0=\sum_{j=0}^{m-1}R_0^{m-1-j}n_j\]
+and the matrix on the left is invertible over $\mathbb R$. For fixed $0<\delta<1/8$, a zero innovation is forced whenever both $\|y_j\|_\infty,\|y_{j+1}\|_\infty\le\delta$, since then $\|n_j\|_\infty\le8\delta<1$.
 
-It follows that the number of members of the genuine same-deck fibre that differ from \(x_*\) by more than \(\delta\) at at most \(\ell\) dates is bounded by \[K_{m,\ell}\le\sum_{j=0}^{\min(2\ell,m)}{m\choose j}80^j.      \tag{3}\] The count is independent of the reference and the deck. For \(\ell=o(m)\), \(\log K_{m,\ell}=o(m)\): use \(\binom mj\le(em/j)^j\) and monotonicity of \(j\log(80em/j)\) for \(0<j\le m\), with the case \(\ell=0\) giving \(K=1\). At Heisenberg \(m\asymp N\), any such cluster has uniform-fibre mass at most \(\exp(-Hm+o(N))\). Thus even if every return in this cluster were proved to have pin-sized positive intensity, the entropy factor in the linear-degree positive moment method changes from \(Hm\) only to \(Hm-o(N)\), not to \(o(N)\). This is an exact count of the actual native grid, not a surrogate distribution.
+It follows that the number of members of the genuine same-deck fibre that differ from $x_*$ by more than $\delta$ at at most $\ell$ dates is bounded by
+\[K_{m,\ell}\le\sum_{j=0}^{\min(2\ell,m)}\binom mj80^j.\tag{3}\]
+The count is independent of the reference and the deck. For $\ell=o(m)$ as $m\to\infty$, $\log K_{m,\ell}=o(m)$: use $\binom mj\le(em/j)^j$ and monotonicity of $j\log(80em/j)$ for $0<j\le m$, with the case $\ell=0$ giving $K_{m,0}=1$. At Heisenberg clocks $m\asymp N$, any such cluster has uniform-fibre mass at most $\exp(-Hm+o(N))$. Thus even if every return in this cluster were proved to have a comparable pin-sized positive intensity, the entropy factor in the linear-degree positive moment method changes from $Hm$ by at most $o(N)$ through the cluster multiplicity, not to $o(N)$. This is an exact count bound on the actual native grid, not a surrogate distribution or proof of intensity locking.
 
-There is also a direct all-strength exclusion for the ordinary Duhamel \emph{sufficient locking test}. In the true full-cover same-deck variable, F11 §1 telescopes real unitary factors to \[\|B_m(x)W_{Jh}-B_m(x_*)W_{Jh}\|
- \le C|\beta|\sum_{j=0}^{m-1}\|y_j\|_\infty .\] Every nontrivial \(y\) has some separated date with \(\|y_j\|_\infty>\delta\) by the \(\ell=0\) case of (3). Therefore for fixed physical \(\tau>0\), \(\beta=N\tau\to\infty\), the test \(|\beta|\sum_j\|y_j\|_\infty=o(1)\) permits only the reference itself, eventually. To lock positive intensity at scale \(O(N)\) by this operator Duhamel method alone would require the even stronger \(O(N^{-1/2})\) closeness of the two unitaries (using the trace difference at most \(N\|V-W\|\)), or control of their scalar traces by another mechanism. This test's failure is \textbf{not} a lower bound on the actual matrix difference: long noncommutative products can exhibit cancellations, and no global impossibility of native pin locking is claimed. In the triangular weak corridor F11 allows genuine polynomial-mesh clusters and a central-word reduction, but at fixed \(\tau\) this derivative certificate cannot supply exponentially many matched returns.
+There is also a direct exclusion for the ordinary Duhamel \emph{sufficient locking test} at fixed nonzero physical coupling. In the true full-cover same-deck variable, F11 \S1 telescopes real unitary factors to
+\[\|B_m(x)W_{Jh}-B_m(x_*)W_{Jh}\|
+ \le C|\beta|\sum_{j=0}^{m-1}\|y_j\|_\infty .\]
+Every nontrivial $y$ has some separated date with $\|y_j\|_\infty>\delta$ by the $\ell=0$ case of (3). Therefore for fixed physical $\tau>0$, $\beta=N\tau\to\infty$, the test $|\beta|\sum_j\|y_j\|_\infty=o(1)$ permits only the reference itself, eventually. For a reference trace of order $\sqrt N$, certifying an $O(\sqrt N)$ trace difference through the elementary upper bound $|\operatorname{Tr}(V-W)|\le N\|V-W\|$ alone calls for an operator-norm upper certificate of order $O(N^{-1/2})$; to certify a squared-intensity difference $o(N)$ when the reference trace is $O(\sqrt N)$, the corresponding sufficient scale is $o(N^{-1/2})$. This smaller operator upper certificate is not a necessary condition on the actual matrices or on scalar trace agreement. The failure of the Duhamel test is not a lower bound on the actual matrix difference: long noncommutative products can exhibit cancellations, and no global impossibility of native pin locking is claimed. In the triangular weak corridor F11 allows genuine polynomial-mesh clusters and a central-word reduction, but at fixed $\tau$ this derivative certificate cannot supply exponentially many matched returns.
 
-For comparison, earlier F11's two-ended radius \(\kappa\lambda^{-m/2}\) has at most \(C(1+\kappa)^2\) actual same-deck points by uniform compatible mesh separation, and the changing middle word has length \(O(\log(\kappa)+\log N)\) if its discarded tail is made inverse-power small. For subexponential \(\kappa=e^{o(m)}\), this likewise yields only subexponential mass gain. The general cyclic innovation estimate (3) does not assume a single middle excursion or proximity at the initial date; it permits arbitrary sparse exceptional calendars. A genuine exponential-scale entropy reduction would require a positive density of separated dates, or another readout using actual noncommutative cancellation. Neither follows from near-identity outer-word locking or a geometric derivative upper estimate alone.
+For comparison, earlier F11's two-ended radius $\kappa\lambda^{-m/2}$ has at most $C(1+\kappa)^2$ actual same-deck points by uniform compatible mesh separation, and the changing middle word has length $O(\log\kappa+\log N)$ if its discarded tail is made inverse-power small in the stated regime. For subexponential $\kappa=e^{o(m)}$, this likewise yields only subexponential mass gain. The cyclic innovation estimate (3) does not assume a single middle excursion or proximity at the initial date; it permits arbitrary sparse exceptional calendars. An exponential-scale entropy reduction by increasing the cardinality of such geometrically defined clusters would require allowing a positive-density exceptional calendar (at least along a subsequence), or another readout using actual noncommutative cancellation. Neither follows from near-identity outer-word locking or a geometric derivative upper estimate alone.
 
-This companion uses the actual same-closing-deck orbit geometry; it does not identify all physical characteristics in an initial twist neighborhood with one deck. The general weighting obstruction (1) is independent of that restriction.
+This companion uses the actual same-closing-deck orbit geometry; it does not identify all physical characteristics in an initial twist neighborhood with one deck. The general weighting obstruction (1) is independent of that restriction. The source proof is \texttt{native-weighted-complete-pin-method-obstruction.md}.
 \endgroup
 
 \begingroup

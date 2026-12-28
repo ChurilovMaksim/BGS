@@ -35,3 +35,13 @@ theorem chronological_threshold :
     let r : Rat := 57/10000
     (7 : Rat)^92/10^80 < r ∧ 12*r+(70/3)*r^2 < 7/100 := by native_decide
 end Bgs.NativeRelativePlateauGuard
+
+-- Explicit native-decision trust disclosure; no theorem or proof changed.
+#print axioms Bgs.NativeRelativePlateauGuard.relative_finite_lower
+#print axioms Bgs.NativeRelativePlateauGuard.finite_sign_threshold
+#print axioms Bgs.NativeRelativePlateauGuard.absolute_baseline
+#print axioms Bgs.NativeRelativePlateauGuard.finite_edge_excess
+#print axioms Bgs.NativeRelativePlateauGuard.explicit_clip_tail
+#print axioms Bgs.NativeRelativePlateauGuard.center_threshold
+#print axioms Bgs.NativeRelativePlateauGuard.side_threshold
+#print axioms Bgs.NativeRelativePlateauGuard.chronological_threshold

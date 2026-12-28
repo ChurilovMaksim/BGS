@@ -35,7 +35,11 @@ the SymPy Python arithmetic backend while preserving explicit Flint/Arb
 calculations. The [first lane](../record/audits/editorial_review_cycle5_20261228/replay_lane/review.md)
 and [remaining lane](../record/audits/editorial_review_cycle6_20261228/replay_remaining/review.md)
 record the actual successful run scopes. Finite replays, archival scalar
-redecisions, and full independently proved analytical results are different.
+redecisions, and full independently proved analytical results are different. The
+[reviewed root discovery audit](../record/audits/editorial_review_cycle7_20261228/workspace_route/review.md)
+adds twelve specifically executed bounded entrypoints to the maintained root
+verifier and replaces a help-only historical metadata invocation by explicit
+selection validation.
 
 ## Languages and scientific roles
 

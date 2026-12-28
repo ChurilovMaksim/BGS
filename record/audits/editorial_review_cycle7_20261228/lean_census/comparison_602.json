@@ -1,0 +1,129 @@
+{
+  "source_module_added": [
+    "formalization/Bgs/NativeCanonicalBandStatement.lean"
+  ],
+  "source_module_removed": [],
+  "source_module_changed": [
+    {
+      "source": "formalization/Bgs.lean",
+      "old_sha256": "22fae9acf712fe1818c4997d3b87c0500c04deacd73f44605c803b8ca22dc7a2",
+      "new_sha256": "bb8cfa21214a49620ca0ca3351a69cb330438f6abcb5b1f5870a4afe382e3d98"
+    }
+  ],
+  "old_head": "e64aee05132ff07b22a37e147d5c731850d3122d",
+  "old_log_sha256": "839a1c4e84962d04b60057083ab986689b05d07c1bf4b1a60584c77473f211d6",
+  "old_print_count": 3741,
+  "new_print_count": 3748,
+  "old_unique_names": 3740,
+  "old_wrapped_events": 55,
+  "old_trust": {
+    "ordinary_foundations": 2718,
+    "no_axioms_disclosed": 976,
+    "native_decide_trust": 39,
+    "ordinary_choice_raw_short_name_requires_context": 8
+  },
+  "old_prints_removed": [],
+  "new_prints_added": [
+    [
+      "formalization/Bgs/NativeCanonicalBandStatement.lean",
+      151,
+      "Bgs.NativeCanonicalBandStatement.weight_zero_left",
+      [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    ],
+    [
+      "formalization/Bgs/NativeCanonicalBandStatement.lean",
+      152,
+      "Bgs.NativeCanonicalBandStatement.weight_zero_right",
+      [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    ],
+    [
+      "formalization/Bgs/NativeCanonicalBandStatement.lean",
+      153,
+      "Bgs.NativeCanonicalBandStatement.cueBand_eq_weight_sum",
+      [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    ],
+    [
+      "formalization/Bgs/NativeCanonicalBandStatement.lean",
+      154,
+      "Bgs.NativeCanonicalBandStatement.weight_continuous",
+      [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    ],
+    [
+      "formalization/Bgs/NativeCanonicalBandStatement.lean",
+      155,
+      "Bgs.NativeCanonicalBandStatement.weight_left",
+      [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    ],
+    [
+      "formalization/Bgs/NativeCanonicalBandStatement.lean",
+      156,
+      "Bgs.NativeCanonicalBandStatement.weight_right",
+      [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    ],
+    [
+      "formalization/Bgs/NativeCanonicalBandStatement.lean",
+      157,
+      "Bgs.NativeCanonicalBandStatement.weight_integral",
+      [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    ]
+  ],
+  "cycle5_addendum": {
+    "reason": "Old parser required axiom list on a single line. It missed wrapped FM009 trace-cube disclosure, now found without changing old immutable file.",
+    "previous_additional_printed": 21,
+    "corrected_additional_printed": 22,
+    "previous_additional_unprinted": 4,
+    "corrected_additional_unprinted": 3,
+    "still_unprinted": [
+      "Bgs.Fm009CubeArith.S_cube_sub_one",
+      "Bgs.Fm009CubeArith.det_S_cube_sub_one",
+      "Bgs.Fm009CubeArith.det_unit_of_coprime"
+    ],
+    "exact_rectifying_print": {
+      "log_start": 1145,
+      "log_end": 1147,
+      "raw_lines": [
+        "2026-12-28T03:56:11.9351038Z info: Bgs/Fm009TraceObstruction.lean:90:0: 'Bgs.Fm009TraceObstruction.trace_cube_eq_zero_of_common_reversor' depends on axioms: [propext,",
+        "2026-12-28T03:56:11.9411016Z  Classical.choice,",
+        "2026-12-28T03:56:11.9411250Z  Quot.sound]"
+      ],
+      "source": "formalization/Bgs/Fm009TraceObstruction.lean",
+      "print_line": 90,
+      "print_column": 0,
+      "name": "Bgs.Fm009TraceObstruction.trace_cube_eq_zero_of_common_reversor",
+      "axioms_raw": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "trust_class": "ordinary_foundations"
+    }
+  }
+}

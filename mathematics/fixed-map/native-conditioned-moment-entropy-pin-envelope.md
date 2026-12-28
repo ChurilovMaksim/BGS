@@ -2,7 +2,7 @@
 
 **Registry:** BGS-TRACE-1796. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
 
-**An exact conditional positive tightness criterion and sharp information barrier, not a proof of the required moment estimates.** This result concerns the actual compatible-deck grid cardinality of the native model at Heisenberg clocks. It identifies exactly what a pointwise upper bound could follow from absolute scalar Haar moment data alone, and why even the entire exponentially precise *approximate relative moment hierarchy* cannot determine an individual BGS-scale pin value beneath that entropy threshold. Counterexamples are explicitly abstract contamination/finite tables, not new realizations of the native trigonometric dynamics. No nonlinear dynamical cancellation or Haar approximation at fixed physical τ is proved.
+**An exact conditional positive tightness criterion and sharp information barrier, not a proof of the required moment estimates.** This result concerns the actual compatible-deck grid cardinality of the native model at Heisenberg clocks. It identifies exactly what a pointwise upper bound could follow from absolute scalar Haar moment data alone, and why even the entire exponentially precise *approximate relative moment hierarchy* cannot determine an individual BGS-scale pin value beneath that entropy threshold at the precision specified below. Counterexamples are explicitly abstract contamination/finite tables, not new realizations of the native trigonometric dynamics. No nonlinear dynamical cancellation or Haar approximation at fixed physical τ is proved.
 
 ## 1. True compatible grid and normalization
 
@@ -16,7 +16,7 @@ For Haar V∈U(N), define a_{N,r}=E_Haar |Tr V|^{2r}, r≥1 (so the ordinary Haa
 
     a_{N,r}=Σ_{λ⊢r, ℓ(λ)≤N} (f^λ)² ≤ r!,                    (1)
 
-and equality if r≤N. Here f^λ is the number of standard tableaux of shape λ (dimension of the associated symmetric group representation). The sum over all partitions is r!, for instance by the regular representation or the permutation-to-tableau-pair correspondence. Equivalently a_{N,r} is the trace of the Haar projection on End((C^N)^{⊗r}), as in the actual conditional channels. No division by N^r or N^{2r} occurs in M_{N,r} or a_{N,r}; the physical target post-Heisenberg pin intensity is of order N, not order one.
+and equality if r≤N. Here f^λ is the number of standard tableaux of shape λ (dimension of the associated symmetric group representation). The sum over all partitions is r!, for instance by the regular representation or the permutation-to-tableau-pair correspondence. Equivalently a_{N,r} is the trace of the Haar projection on End((C^N)^{⊗r}), as in the actual conditional channels. No division by N^r or N^{2r} occurs in M_{N,r} or a_{N,r}; the post-Heisenberg reference scale and desired native pin tightness are of order N, not order one; this is not yet a bound on the actual individual pin.
 
 For every fixed C>0, the following uniform strengthening holds through **linear** degree r≤CN:
 
@@ -38,7 +38,7 @@ Assume m/N→c>0 and r_N/N→γ>0. Suppose only the scalar conditional moment up
 
     M_{N,r_N}(m,0) ≤ a_{N,r_N} exp(o(N)).                     (4)
 
-For example a relative error tending to zero, or a full complete compatible channel trace-norm error small compared with a_{N,r_N}, would suffice. Use (1), (3) and Stirling log(r!)=r log r−r+O(log r). After taking r-th roots and dividing by N this gives the true physical bound
+For example scalar relative error tending to zero would suffice. A full complete compatible channel trace-norm error small compared with a_{N,r_N} would formally imply (4), but TRACE1797 excludes this complete-channel route at linear degree on the uniform grid. The scalar estimate (4) itself is not excluded. Use (1), (3) and Stirling log(r!)=r log r−r+O(log r). After taking r-th roots and dividing by N this gives the true physical bound
 
     limsup_N |Tr U_N^m|²/N ≤ γ exp(Hc/γ−1).                  (5)
 
@@ -53,7 +53,7 @@ Uniformly for the actual canonical clock band m/N∈[5/4,7/4], suppose (4) holds
     limsup_N N^-2 Σ_m w(m/N)|Tr U_N^m|²
        ≤ H ∫ z w(z) dz = 4H.                                (7)
 
-Indeed ∫w=8/3, its center is 3/2 by symmetry, so ∫zw=4; Riemann sums uniform on the compact band. This proves conditional boundedness of the genuine canonical energy, a useful positive tightness conclusion. It does not evaluate the signed canonical limit 8/3, establish the microscopic gap process, or imply the full Gibbs residual vanishes. It is an upper bound; both the actual linear-degree moments at fixed strength and the actual target asymptotic remain open.
+Indeed ∫w=8/3, its center is 3/2 by symmetry, so ∫zw=4; Riemann sums uniform on the compact band. This proves conditional boundedness of the genuine canonical energy, a useful positive tightness conclusion. It does not evaluate the canonical limit 8/3, including the unresolved signed interference, establish the microscopic gap process, or imply the full Gibbs residual vanishes. It is an upper bound; both the actual linear-degree moments at fixed strength and the actual target asymptotic remain open.
 
 ## 3. Sharpness even for the entire relative moment hierarchy
 
@@ -93,7 +93,7 @@ with |Tr V_b|²=bN. This is a mathematical contamination comparison with the sam
 
 If b>0 fixed, the supremum of the absolute deviations has exponential scale exp((b−Hc)N+o(N)): use r≈bN to make the ratio exponentially large by the lower half of (8), and use the simultaneous upper for all r. Therefore for b<Hc the entire relative moment hierarchy, **with no moment-order cutoff**, differs from Haar by at most exp(−(Hc−b)N+o(N)), despite the designated atom having trace-square of order N. When b>Hc this atom would be detected by r≈bN. At the critical scale bN≈Hm the finer polynomial prefactors matter; no strict critical assertion beyond (9) is needed here.
 
-Even without introducing a continuous reference mixture, two abstract uniform Δ_m-point tables identical at Δ_m−1 sites and differing at the distinguished site between trace-squares bN and b'N have relative scalar moment differences bounded uniformly over all r≥1 by Δ_m^{-1}(S_N(b)+S_N(b')), exponentially small if max(b,b')<Hc. This holds irrespective of the other points. Thus an exponentially accurate relative *comparison* of aggregate moment hierarchies at this precision is blind to such a change unless additional genuine geometric/analytic information connecting the designated point to the other samples is used. It is an information sensitivity example, not construction of two native maps with these differences. Exact all-moment equality at a finite level is not asserted.
+Even without introducing a continuous reference mixture, two abstract uniform Δ_m-point tables identical at Δ_m−1 sites and differing at the distinguished site between trace-squares bN and b'N have scalar moment differences divided by the Haar reference a_{N,r} bounded uniformly over all r≥1 by Δ_m^{-1}(S_N(b)+S_N(b')), exponentially small if max(b,b')<Hc. This holds irrespective of the other points. Thus an exponentially accurate relative *comparison* of aggregate moment hierarchies at this precision is blind to such a change unless additional genuine geometric/analytic information connecting the designated point to the other samples is used. It is an information sensitivity example, not construction of two native maps with these differences. Exact all-moment equality at a finite level is not asserted.
 
 ## 4. Distinguish scalar high moments from complete tensor-channel topology
 

@@ -106,7 +106,7 @@ class SourcesTest(unittest.TestCase):
         (self.root / 'requirements.txt').write_text('numpy==1.2.3\n')
         (self.root / 'CMakeLists.txt').write_text('# fixture\n')
 
-    def run_fixture(self, *extra, standalone_checks=frozenset(), stderr=None):
+    def run_fixture(self, *extra, standalone_checks=frozenset(), reviewed_checks=frozenset(), stderr=None):
         args = ['verify_workspace.py', '--build', str(self.root/'build'),
                 '--logs', str(self.root/'build/logs'), '--output', str(self.root/'build/result.json'),
                 '--only', 'fixture', *extra]
@@ -114,6 +114,7 @@ class SourcesTest(unittest.TestCase):
         # Only this scoped test call substitutes its expected standalone inventory.
         with patch.object(runner, 'ROOT', self.root), patch.object(sys, 'argv', args), \
              patch.object(runner, 'HILBERT_STANDALONE_CHECKS', standalone_checks), \
+             patch.object(runner, 'REVIEWED_ROOT_STANDALONE_CHECKS', reviewed_checks), \
              patch.object(runner, 'package_versions', return_value={'numpy':'1.2.3'}), \
              contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(stderr if stderr is not None else io.StringIO()):
             runner.main()
@@ -143,6 +144,29 @@ class SourcesTest(unittest.TestCase):
         self.assertIn('Missing explicit Hilbert standalone verifiers: '+missing,
                       stderr.getvalue())
         self.assertEqual(runner.HILBERT_STANDALONE_CHECKS, expected)
+
+    def test_missing_reviewed_root_standalone_and_receipt_route(self):
+        self.prepare_runner()
+        vd = self.root/'computations/verification'
+        expected = runner.REVIEWED_ROOT_STANDALONE_CHECKS
+        self.assertTrue(expected)
+        for name in expected:
+            (vd/(name+'.py')).write_text('pass\n')
+        (vd/'legacy_receipt_replay.py').write_text(
+            'import sys\nif __name__ == "__main__":\n'
+            '    if sys.argv[1:] != ["--all", "--list"]: raise SystemExit(1)\n')
+        path = self.manifest()
+        result = self.run_fixture('--archive-manifest', str(path), '--only',
+                                  'legacy_receipt_replay', reviewed_checks=expected)
+        self.assertEqual(result['passed'], 2)
+        row = next(r for r in result['checks'] if r['name']=='legacy_receipt_replay')
+        self.assertEqual(row['command'][-2:], ['--all','--list'])
+        missing = sorted(expected)[0]; (vd/(missing+'.py')).unlink()
+        path = self.manifest(); stderr = io.StringIO()
+        with self.assertRaises(SystemExit) as exc:
+            self.run_fixture('--archive-manifest', str(path), reviewed_checks=expected, stderr=stderr)
+        self.assertEqual(exc.exception.code, 2)
+        self.assertIn('Missing explicit reviewed root standalone verifiers: '+missing, stderr.getvalue())
 
     def test_archive_runner_success_missing_manifest_and_during_run_mutation(self):
         self.prepare_runner()
