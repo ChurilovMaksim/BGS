@@ -1,0 +1,33 @@
+Bgs.SchurAnnulus.two_sided_unitary_defect.{u_1, u_2} {α : Type u_1} {β : Type u_2} [Fintype α] [Fintype β]
+  [DecidableEq α] [DecidableEq β] (U : Matrix (α ⊕ β) (α ⊕ β) ℂ) (hU : U.conjTranspose * U = 1)
+  (hU' : U * U.conjTranspose = 1) (δ : ℝ) (_hd0 : 0 ≤ δ) (hd1 : δ ≤ 1)
+  (hdiag : ∀ (i : α), 1 - δ ≤ ‖Bgs.SchurAnnulus.inside U i i‖) :
+  Bgs.SchurAnnulus.hsSq (Bgs.SchurAnnulus.outward U) ≤ 2 * ↑(Fintype.card α) * δ ∧
+    Bgs.SchurAnnulus.hsSq (Bgs.SchurAnnulus.inward U) ≤ 2 * ↑(Fintype.card α) * δ
+Bgs.SchurAnnulus.projection_conjugation_defect.{u_3} {ι : Type u_3} [Fintype ι] [DecidableEq ι] (Q J : Matrix ι ι ℂ)
+  (hq : Q.conjTranspose * Q = 1) (hj : J.conjTranspose = J) (hjj : J * J = J) :
+  Bgs.SchurAnnulus.hsSq (Q * J * Q.conjTranspose - J) = 2 * (J.trace.re - Bgs.SchurAnnulus.hsSq (J * Q * J))
+Bgs.SchurAnnulus.coordinate_temporal_defect.{u_1, u_2} {α : Type u_1} {β : Type u_2} [Fintype α] [Fintype β]
+  [DecidableEq α] [DecidableEq β] (U : Matrix (α ⊕ β) (α ⊕ β) ℂ) (hU : U.conjTranspose * U = 1)
+  (hU' : U * U.conjTranspose = 1) (δ : ℝ) (hd0 : 0 ≤ δ) (hd1 : δ ≤ 1)
+  (hdiag : ∀ (i : α), 1 - δ ≤ ‖Bgs.SchurAnnulus.inside U i i‖) (hM : 0 < Fintype.card α) :
+  Bgs.SchurAnnulus.hsSq
+        (U * Bgs.SchurAnnulus.coordinateProjection * U.conjTranspose - Bgs.SchurAnnulus.coordinateProjection) /
+      ↑(Fintype.card α) ≤
+    4 * δ
+Bgs.SchurAnnulus.triangular_roots.{u_3} {ι : Type u_3} [Fintype ι] [LinearOrder ι] (A : Matrix ι ι ℂ)
+  (ha : A.BlockTriangular id) : A.charpoly.roots = Multiset.map (fun i => A i i) Finset.univ.val
+Bgs.SchurAnnulus.similarity_annulus_count.{u_3} {ι : Type u_3} [Fintype ι] [LinearOrder ι] (V W A : Matrix ι ι ℂ)
+  (hWV : W * V = 1) (δ : ℝ) :
+  Bgs.SchurAnnulus.algebraicAnnulusCount (V * A * W) δ = Bgs.SchurAnnulus.algebraicAnnulusCount A δ
+Bgs.SchurAnnulus.algebraic_trace_tail.{u_3} {ι : Type u_3} [Fintype ι] [LinearOrder ι] (A V W : Matrix ι ι ℂ)
+  (hVW : V * W = 1) (hWV : W * V = 1) (htri : (V * A * W).BlockTriangular id) (hunit : ∀ (i : ι), ‖(V * A * W) i i‖ ≤ 1)
+  (δ : ℝ) (hd : δ ≤ 1) (t : ℕ) :
+  ‖(A ^ t).trace‖ ≤ ↑(Bgs.SchurAnnulus.algebraicAnnulusCount A δ) + ↑(Fintype.card ι) * Real.exp (-δ * ↑t)
+Bgs.SchurAnnulus.count_to_log_cubed_trace.{u_3} {ι : Type u_3} [Fintype ι] [LinearOrder ι] (A V W : Matrix ι ι ℂ)
+  (hVW : V * W = 1) (hWV : W * V = 1) (htri : (V * A * W).BlockTriangular id) (hunit : ∀ (i : ι), ‖(V * A * W) i i‖ ≤ 1)
+  (N C c₀ ε : ℝ) (hN : 1 < N) (t : ℕ) (hd : c₀ / Real.log N ^ 2 ≤ 1) (hsize : ↑(Fintype.card ι) ≤ N ^ 4)
+  (hcount : ↑(Bgs.SchurAnnulus.algebraicAnnulusCount A (c₀ / Real.log N ^ 2)) ≤ C * N ^ (3 - ε))
+  (ht : (1 + ε) * Real.log N ^ 3 ≤ c₀ * ↑t) : ‖(A ^ t).trace‖ ≤ (C + 1) * N ^ (3 - ε)
+'Bgs.SchurAnnulus.count_to_log_cubed_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

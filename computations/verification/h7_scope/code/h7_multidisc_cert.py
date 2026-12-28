@@ -82,7 +82,13 @@ def _fact_tail(z: arb, m: int) -> arb:
     for k in range(m, m + 40):
         term *= z / (k + 1)
         s += term
-    return s
+    # Terms through m+40 were added. The first omitted term is m+41;
+    # all subsequent term ratios are at most z/(m+42).
+    q = z / (m + 42)
+    if not (q < 1):
+        raise RuntimeError("factorial tail ratio")
+    rem = term * z / (m + 41) / (1 - q)
+    return s + rem
 
 
 def mode_pieces(K: int, N: int) -> tuple[arb, arb]:

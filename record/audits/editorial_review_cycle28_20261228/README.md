@@ -1,0 +1,5 @@
+# Editorial cycle 28
+Independent TRACE346 finite H7 long-period and level-seven recertification and correction of the omitted positive factorial tail (old rounded one-step cap retained). TRACE185–187 fresh nine finite-alphabet Hardy certificates and finite physical windows; TRACE195 fresh m11 only. TRACE1832 28 named complex-matrix/analytic conditional Lean constituents; TRACE1833 and Parry companion independent scope and proof review. No native pinned BGS completion or full analytic formalization.
+Shared H7 report-source rebind: reviewed exact diff, only corrected one-step tail decimal plus explanation. Arithmetic claims TRACE344/345 unchanged; TRACE347 conditional scope unaffected. No changes to historical raw logs.
+Three-pass full 3223-page PDF build passed; visually reviewed changed pages 2535, 2539, 2540, 2799, 2826. Layout and equations correct; prior printed internal provenance digests in TRACE1832 will be cleaned separately in a subsequent editorial pass.
+Visible receipt/script copies normalize trailing whitespace only where needed; exact source evidence is preserved in compressed original or portable source manifests.
