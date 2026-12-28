@@ -65083,6 +65083,204 @@
         "mathematics/fixed-map/native_polylog_holonomy_transfer_mixing_effective_curvature_variance.md"
       ],
       "boundary": "Unconditional uniform log²-time true Hölder one-adjoint mixing; v_N≥c/(R²L³), explicit ultrafine radial growth threshold R²L⁸; conditional for higher representations, no universal spectral gap. The physical adjoint result is unconditional at its specified polylogarithmic clock. The stated higher-representation version requires its own spectral input."
+    },
+    {
+      "id": "BGS-TRACE-2149",
+      "title": "All fixed and slowly growing shore W6 common-slab reachable flags and exclusion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2149.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133",
+        "BGS-TRACE-2139",
+        "BGS-TRACE-2141",
+        "BGS-TRACE-2142",
+        "BGS-TRACE-2144",
+        "BGS-TRACE-2145"
+      ],
+      "dependency_scope": "The signed common-slab estimate uses the actual reachable flag, two-body contraction, hard calendaring, transfer and physical FUP in the listed rows. Its growing-order companion proves uniform constants, including the tree charge resolution and whole-score Plancherel convention of TRACE2144. K log(2K)=o(log N) is a quantified hypothesis, not a diagonal sequence of fixed-K theorems.",
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2149/audit_86114f1b_4fc44cd1_w6_reachable_and_growing_shores.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_shore_reachable_flag.py",
+        "computations/verification/verify_growing_shore_w6.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllShoreReachableFlagFinite.lean",
+        "formalization/Bgs/NativeGrowingShoreTransferFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_all_fixed_shore_w6_reachable_flag_and_coincidence_exclusion.md",
+        "mathematics/fixed-map/native_growing_shore_w6_uniform_half_log_window.md"
+      ],
+      "boundary": "Actual one-common-shore FUP and exact root coincidence exclusion for fixed arity; growing K log K=o(log N) with stated uniform symbol and clock hypotheses, not arbitrary arity."
+    },
+    {
+      "id": "BGS-TRACE-2150",
+      "title": "Recovered actual high-rank structural charge blocks and true logarithmic-clock transport",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2150.md",
+      "dependencies": [
+        "BGS-TRACE-1076",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-1878",
+        "BGS-TRACE-2126"
+      ],
+      "dependency_scope": "The rank-independent charge blocks recover the predecessor v2 result, adapting the argument of TRACE2126 only before its rank-dependent majorization. The genuine coherent frame, normalized all-twist approximation and reflection-deficit estimate are from TRACE1076/1253/1308/1878. The earlier long-rectangle statement TRACE1305 is historical comparison, not the simultaneous decomposition asserted here.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2150/review-structural-high-rank-charge-blocks.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_high_rank_structural_charge_blocks.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStructuralChargeBlocksFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_high_rank_structural_charge_blocks_and_true_log_clock_transport_v2.md"
+      ],
+      "boundary": "Actual transported charge sectors in near-invariant two-leg equal-rank pair; exact recovered prior-agent v2, not arbitrary eigenvector statistics."
+    },
+    {
+      "id": "BGS-TRACE-2151",
+      "title": "Actual entangled charge one-leg readout and arbitrary fixed-detector postmeasurement uncertainty",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2151.md",
+      "dependencies": [
+        "BGS-TRACE-2135",
+        "BGS-TRACE-2136",
+        "BGS-TRACE-2140",
+        "BGS-TRACE-2150"
+      ],
+      "dependency_scope": "The arbitrary-POVM two-way floor used directly is the original e47738cc of TRACE2136 (from TRACE2135); TRACE2140 gives its volume comparison. The actual entangled source is the recovered structural block of TRACE2150. The independent fixed apparatus measures only one leg; a referee who learns the winding afterwards may decode using that classical information.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2151/audit_one_leg_readout_and_postmeasurement.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_entangled_charge_local_readout.py",
+        "computations/verification/verify_postmeasurement_uncertainty.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeEntangledChargeReadoutFinite.lean",
+        "formalization/Bgs/NativePostmeasurementUncertaintyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_entangled_charge_local_readout.md",
+        "mathematics/fixed-map/native_postmeasurement_information_uncertainty.md",
+        "mathematics/fixed-map/native_mixed_encodings_postmeasurement_transfer.md"
+      ],
+      "boundary": "One-leg local readout and tracial mixed ensemble postmeasurement tasks, no claim of simultaneous Bell readout."
+    },
+    {
+      "id": "BGS-TRACE-2152",
+      "title": "Extensive all-copy entropy for arbitrarily correlated true winding and soft local ensembles",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2152.md",
+      "dependencies": [
+        "BGS-TRACE-2135",
+        "BGS-TRACE-2140",
+        "BGS-TRACE-2151"
+      ],
+      "dependency_scope": "The state-weighted finite entropy bounds for two orthonormal bases and for two arbitrary POVMs are known results of Coles and Piani (2014), Theorem 2, Theorem 5 and Lemma 6, registered as EXT-CP-2014. The actual two-way winding floor and postmeasurement result come from TRACE2135/2140/2151. The transfer to arbitrary copy number uses a common detector posterior and independent input letters, not independence of the winding labels.",
+      "external_dependencies": [
+        "EXT-CP-2014"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2152/audit_all_copy_entropy.md",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2152/audit_mixed_entropy_code_and_charge_packets.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_correlated_tensor_entropy.py",
+        "computations/verification/verify_mixed_tensor_entropy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCorrelatedTensorEntropyFinite.lean",
+        "formalization/Bgs/NativeMixedTensorEntropyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_correlated_windings_extensive_measurement_entropy.md",
+        "mathematics/fixed-map/native_correlated_mixed_tensor_entropy.md"
+      ],
+      "boundary": "Arbitrary copies and winding correlations, independent input letters with tracial local averages, arbitrary detector and conditional memory; soft prior excess explicitly subtracted."
+    },
+    {
+      "id": "BGS-TRACE-2153",
+      "title": "Independent winding decoding strong converse and actual Heisenberg compatible-code readout",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2153.md",
+      "dependencies": [
+        "BGS-TRACE-2123",
+        "BGS-TRACE-2135",
+        "BGS-TRACE-2140",
+        "BGS-TRACE-2151",
+        "BGS-TRACE-2152"
+      ],
+      "dependency_scope": "The independent winding converse uses the actual mixed-encoding transfer in TRACE2151; its Hamming budget and residual memory are explicit. The physical Heisenberg compatible-code transfer uses the original (nonzero-cylinder) alignment/Jacobian estimate of TRACE2123 and the measured floors in TRACE2135/2140/2151/2152. It does not evaluate the scalar spectral form factor.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2153/audit_mixed_entropy_code_and_charge_packets.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_winding_hamming_strong_converse.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWindingHammingFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_independent_winding_block_decoding_strong_converse.md",
+        "mathematics/fixed-map/native_actual_compatible_code_readout_and_fourth_moment_leakage.md"
+      ],
+      "boundary": "Independent winding block strong converse incl residual bounded memory and Hamming threshold; actual Heisenberg compatible return code with first-cylinder conditioning, not general joint spectral convergence."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

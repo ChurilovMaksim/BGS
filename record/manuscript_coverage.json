@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "8300dcafd897e32e8cddd4478b63c0b626b28aca6e833338972d55f5b64ccbd9",
+  "registry_sha256": "f765e2d98fdf68a7a760f84f10accc8bc05e8c98db020ed0abb0eb96df356f53",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -66,6 +66,7 @@
     "manuscript/unified_sections/winding_w6_2135_2140.tex",
     "manuscript/unified_sections/w6_itinerary_networks_2141_2144.tex",
     "manuscript/unified_sections/coupled_w6_curvature_2145_2148.tex",
+    "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -133,15 +134,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2085,
-    "claim_sources": 1844,
-    "claims_with_prose_locator": 1944,
+    "claims": 2090,
+    "claim_sources": 1849,
+    "claims_with_prose_locator": 1949,
     "claims_with_primary_source_breadcrumb": 743,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2080,
+    "claims_with_either_locator": 2085,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2600,
-    "topic_paths_without_direct_registered_claim": 767
+    "maintained_topic_paths": 2615,
+    "topic_paths_without_direct_registered_claim": 777
   },
   "claims": [
     {
@@ -82870,6 +82871,10 @@
         {
           "tex": "unified_sections/coupled_w6_curvature_2145_2148.tex",
           "line": 86
+        },
+        {
+          "tex": "unified_sections/charge_blocks_entropy_2149_2153.tex",
+          "line": 69
         }
       ],
       "primary_source_locators": [],
@@ -94857,6 +94862,239 @@
       ],
       "registered_boundary": "Unconditional uniform log²-time true Hölder one-adjoint mixing; v_N≥c/(R²L³), explicit ultrafine radial growth threshold R²L⁸; conditional for higher representations, no universal spectral gap. The physical adjoint result is unconditional at its specified polylogarithmic clock. The stated higher-representation version requires its own spectral input.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2149",
+      "state": "proved",
+      "title": "All fixed and slowly growing shore W6 common-slab reachable flags and exclusion",
+      "source": "mathematics/fixed-map/registration_trace_2149.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/charge_blocks_entropy_2149_2153.tex",
+          "line": 7
+        },
+        {
+          "tex": "unified_sections/charge_blocks_entropy_2149_2153.tex",
+          "line": 77
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133",
+        "BGS-TRACE-2139",
+        "BGS-TRACE-2141",
+        "BGS-TRACE-2142",
+        "BGS-TRACE-2144",
+        "BGS-TRACE-2145"
+      ],
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2149/audit_86114f1b_4fc44cd1_w6_reachable_and_growing_shores.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_shore_reachable_flag.py",
+        "computations/verification/verify_growing_shore_w6.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllShoreReachableFlagFinite.lean",
+        "formalization/Bgs/NativeGrowingShoreTransferFinite.lean"
+      ],
+      "registered_boundary": "Actual one-common-shore FUP and exact root coincidence exclusion for fixed arity; growing K log K=o(log N) with stated uniform symbol and clock hypotheses, not arbitrary arity.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2150",
+      "state": "proved",
+      "title": "Recovered actual high-rank structural charge blocks and true logarithmic-clock transport",
+      "source": "mathematics/fixed-map/registration_trace_2150.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/charge_blocks_entropy_2149_2153.tex",
+          "line": 134
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1076",
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-1878",
+        "BGS-TRACE-2126"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2150/review-structural-high-rank-charge-blocks.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_high_rank_structural_charge_blocks.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStructuralChargeBlocksFinite.lean"
+      ],
+      "registered_boundary": "Actual transported charge sectors in near-invariant two-leg equal-rank pair; exact recovered prior-agent v2, not arbitrary eigenvector statistics.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2151",
+      "state": "proved",
+      "title": "Actual entangled charge one-leg readout and arbitrary fixed-detector postmeasurement uncertainty",
+      "source": "mathematics/fixed-map/registration_trace_2151.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/charge_blocks_entropy_2149_2153.tex",
+          "line": 237
+        },
+        {
+          "tex": "unified_sections/charge_blocks_entropy_2149_2153.tex",
+          "line": 272
+        },
+        {
+          "tex": "unified_sections/charge_blocks_entropy_2149_2153.tex",
+          "line": 304
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2135",
+        "BGS-TRACE-2136",
+        "BGS-TRACE-2140",
+        "BGS-TRACE-2150"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2151/audit_one_leg_readout_and_postmeasurement.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_entangled_charge_local_readout.py",
+        "computations/verification/verify_postmeasurement_uncertainty.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeEntangledChargeReadoutFinite.lean",
+        "formalization/Bgs/NativePostmeasurementUncertaintyFinite.lean"
+      ],
+      "registered_boundary": "One-leg local readout and tracial mixed ensemble postmeasurement tasks, no claim of simultaneous Bell readout.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2152",
+      "state": "proved",
+      "title": "Extensive all-copy entropy for arbitrarily correlated true winding and soft local ensembles",
+      "source": "mathematics/fixed-map/registration_trace_2152.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/charge_blocks_entropy_2149_2153.tex",
+          "line": 338
+        },
+        {
+          "tex": "unified_sections/charge_blocks_entropy_2149_2153.tex",
+          "line": 372
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2135",
+        "BGS-TRACE-2140",
+        "BGS-TRACE-2151"
+      ],
+      "external_dependencies": [
+        "EXT-CP-2014"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2152/audit_all_copy_entropy.md",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2152/audit_mixed_entropy_code_and_charge_packets.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_correlated_tensor_entropy.py",
+        "computations/verification/verify_mixed_tensor_entropy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCorrelatedTensorEntropyFinite.lean",
+        "formalization/Bgs/NativeMixedTensorEntropyFinite.lean"
+      ],
+      "registered_boundary": "Arbitrary copies and winding correlations, independent input letters with tracial local averages, arbitrary detector and conditional memory; soft prior excess explicitly subtracted.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2153",
+      "state": "proved",
+      "title": "Independent winding decoding strong converse and actual Heisenberg compatible-code readout",
+      "source": "mathematics/fixed-map/registration_trace_2153.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/charge_blocks_entropy_2149_2153.tex",
+          "line": 405
+        },
+        {
+          "tex": "unified_sections/charge_blocks_entropy_2149_2153.tex",
+          "line": 445
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2123",
+        "BGS-TRACE-2135",
+        "BGS-TRACE-2140",
+        "BGS-TRACE-2151",
+        "BGS-TRACE-2152"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2153/audit_mixed_entropy_code_and_charge_packets.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_winding_hamming_strong_converse.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWindingHammingFinite.lean"
+      ],
+      "registered_boundary": "Independent winding block strong converse incl residual bounded memory and Hamming threshold; actual Heisenberg compatible return code with first-cylinder conditioning, not general joint spectral convergence.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -99455,6 +99693,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_actual_compatible_code_readout_and_fourth_moment_leakage.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_actual_double_ehrenfest_high_singular_rank.md",
       "topics": [
         "fixed-map"
@@ -99778,6 +100023,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1178"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_all_fixed_shore_w6_reachable_flag_and_coincidence_exclusion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_all_level_projective_independence_late_haar_plateau.md",
@@ -100949,7 +101201,21 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_correlated_mixed_tensor_entropy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_correlated_sparse_itinerary_distinct_orbit_escape.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_correlated_windings_extensive_measurement_entropy.md",
       "topics": [
         "fixed-map"
       ],
@@ -101434,6 +101700,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1112"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_entangled_charge_local_readout.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_equal_clock_approximate_piecewise_affine_partner_deletion.md",
@@ -102888,6 +103161,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_growing_shore_w6_uniform_half_log_window.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_growing_short_primitive_insertion_library_shore.md",
       "topics": [
         "fixed-map"
@@ -103099,6 +103379,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_high_rank_structural_charge_blocks_and_true_log_clock_transport_v2.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_high_tensor_short_bridge_obstruction.md",
       "topics": [
         "fixed-map"
@@ -103264,6 +103551,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1349"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_independent_winding_block_decoding_strong_converse.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_integer_chord_determinant_dense_fixed_system_compensation.md",
@@ -103884,6 +104178,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1861"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_mixed_encodings_postmeasurement_transfer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_mixed_fold_cusp_geometry.md",
@@ -104612,6 +104913,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1268"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_postmeasurement_information_uncertainty.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_povm_linear_risk_transfer.md",
@@ -114837,6 +115145,51 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2148"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2149.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2149"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2150.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2150"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2151.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2151"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2152.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2152"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2153.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2153"
       ]
     },
     {

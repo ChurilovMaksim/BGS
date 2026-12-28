@@ -159,7 +159,7 @@ def check_external_epoch(root, epoch):
              'EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC',
              'EXT-BERTACCO-2023-SUBCRITICAL-GMC',
              'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS',
-             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS'}
+             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS', 'EXT-CP-2014'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -184,6 +184,10 @@ def check_external_epoch(root, epoch):
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted permutation repair contract differs: '+key)
+    # Exact finite state-dependent bases and POVMs input, appended after prior contracts.
+    rec={name:value for name,value in active['EXT-CP-2014'].items() if name!='metadata_audit'}
+    raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+    require(hashlib.sha256(raw).hexdigest()=='5e63edf75301ddac2c00851c0b7389167ce72ed12175021d98d0d64f1a20aac1','newly admitted finite entropy contract differs: EXT-CP-2014')
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

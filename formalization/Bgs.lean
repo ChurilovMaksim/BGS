@@ -1207,3 +1207,12 @@ import Bgs.NativeCovariantCurvatureRectanglesFinite
 import Bgs.NativeFloquetCovariantWindowsFinite
 import Bgs.NativeCurvatureBrownianFinite
 import Bgs.NativeStableEffectiveCurvatureFinite
+
+import Bgs.NativeAllShoreReachableFlagFinite
+import Bgs.NativeGrowingShoreTransferFinite
+import Bgs.NativeStructuralChargeBlocksFinite
+import Bgs.NativeEntangledChargeReadoutFinite
+import Bgs.NativePostmeasurementUncertaintyFinite
+import Bgs.NativeCorrelatedTensorEntropyFinite
+import Bgs.NativeMixedTensorEntropyFinite
+import Bgs.NativeWindingHammingFinite

@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2085 registered claims: 2014 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2090 registered claims: 2019 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1975 claims)
+### TRACE family (1980 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3425,5 +3425,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2146` | **PROVED** | Recovered actual long-leaf Floquet covariant spectral windows and quantitative contractible curvature |
 | `BGS-TRACE-2147` | **PROVED** | Non-Radon curvature, intrinsic Brownian log-resolution law and stable local Casimir energy |
 | `BGS-TRACE-2148` | **PROVED** | Actual polylogarithmic one-adjoint future transfer mixing and effective curvature fluctuation mass |
+| `BGS-TRACE-2149` | **PROVED** | All fixed and slowly growing shore W6 common-slab reachable flags and exclusion |
+| `BGS-TRACE-2150` | **PROVED** | Recovered actual high-rank structural charge blocks and true logarithmic-clock transport |
+| `BGS-TRACE-2151` | **PROVED** | Actual entangled charge one-leg readout and arbitrary fixed-detector postmeasurement uncertainty |
+| `BGS-TRACE-2152` | **PROVED** | Extensive all-copy entropy for arbitrarily correlated true winding and soft local ensembles |
+| `BGS-TRACE-2153` | **PROVED** | Independent winding decoding strong converse and actual Heisenberg compatible-code readout |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
