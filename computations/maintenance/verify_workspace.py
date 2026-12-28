@@ -561,6 +561,13 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_native_high_rank_structural_charge_blocks',
     'verify_postmeasurement_uncertainty',
     'verify_winding_hamming_strong_converse',
+    # Reviewed TRACE2154--2157 standalone verifiers.
+    'verify_activation_separation_independent',
+    'verify_coherent_charge_schmidt_budget',
+    'verify_explicit_compatible_rectangles',
+    'verify_native_homoclinic_activation',
+    'verify_permutation_sector_charge',
+    'verify_uniform_charge_windows',
 })
 
 

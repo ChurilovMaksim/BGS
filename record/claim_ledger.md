@@ -1,5 +1,14 @@
 # Claim ledger
 
+## 2026-12-29: charge windows, Schmidt budgets, W6 activation and a compatible spectral ensemble
+
+- **BGS-TRACE-2154 (proved):** [Uniform actual charge filaments, true zero-twist spectral windows and permutation-sector spectator transfer](../mathematics/fixed-map/registration_trace_2154.md). Operator localization of near-full charge blocks; actual U and U tensor powers, k=o(sqrt N) permutation-sector tracial TV, arbitrary finite spectator, no fine eigenstate assertion.
+- **BGS-TRACE-2155 (proved):** [Actual coherent charge Schmidt budget, flat Fourier masks and all-superposition pieces](../mathematics/fixed-map/registration_trace_2155.md). Near-full structural charge resolution with prescribed localized cells, quantitative uniform Schmidt bounds for every vector inside retained pieces, not across unrelated cells.
+- **BGS-TRACE-2156 (proved):** [Exact homoclinic activation threshold for absolute W6 synchronization](../mathematics/fixed-map/registration_trace_2156.md). Sharp fixed physical pair synchronization at K~log m/Delta with actual moduli; attribution to related thermodynamic literature, no signed pair trace or BGS assertion.
+- **BGS-TRACE-2157 (proved):** [Explicit compatible-return Sine2 at a very late quantitative stabilizer-rounding clock](../mathematics/fixed-map/registration_trace_2157.md). Genuine compatible Bloch-return ensemble, not fixed pin or Heisenberg; explicit triple-log criterion and quantitative semialgebraic elimination.
+
+Four scoped results: zero-twist charge windows and spectator sectors, coherent Schmidt budgets, the absolute W6 homoclinic activation threshold, and an explicit very late compatible-return Sine₂ law. The single original microscopic ensemble and the signed W6 residual remain open.
+
 ## 2026-12-29: common-slab W6, charge blocks and operational readout bounds
 
 - **BGS-TRACE-2149 (proved):** [All fixed and slowly growing shore W6 common-slab reachable flags and exclusion](../mathematics/fixed-map/registration_trace_2149.md). Actual one-common-shore FUP and exact root coincidence exclusion for fixed arity; growing K log K=o(log N) with stated uniform symbol and clock hypotheses, not arbitrary arity.

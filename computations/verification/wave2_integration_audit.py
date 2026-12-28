@@ -159,7 +159,7 @@ def check_external_epoch(root, epoch):
              'EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC',
              'EXT-BERTACCO-2023-SUBCRITICAL-GMC',
              'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS',
-             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS', 'EXT-CP-2014'}
+             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS', 'EXT-CP-2014', 'EXT-HLW-2006', 'EXT-BPR-QE'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -188,6 +188,11 @@ def check_external_epoch(root, epoch):
     rec={name:value for name,value in active['EXT-CP-2014'].items() if name!='metadata_audit'}
     raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
     require(hashlib.sha256(raw).hexdigest()=='5e63edf75301ddac2c00851c0b7389167ce72ed12175021d98d0d64f1a20aac1','newly admitted finite entropy contract differs: EXT-CP-2014')
+    # Two independent reviewed contracts, never substituted for a physical estimate.
+    for key,wanted in {'EXT-HLW-2006': 'c6ead2d423d1ca0a3820e65840a12107de343727fe94ae82cddae20a64a2e061', 'EXT-BPR-QE': 'ab199c6d72edb759d2192c26f2d84ba4c6baeb6173a8f06c7cb3ba6d87c5c7c7'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted concentration or elimination contract differs: '+key)
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

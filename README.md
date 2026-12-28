@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2090 registered claims; latest TRACE: BGS-TRACE-2153.**
-Proved at stated scope: 2019; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2094 registered claims; latest TRACE: BGS-TRACE-2157.**
+Proved at stated scope: 2023; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2157](mathematics/fixed-map/registration_trace_2157.md) | Explicit compatible-return Sine2 at a very late quantitative stabilizer-rounding clock | proved |
+| [BGS-TRACE-2156](mathematics/fixed-map/registration_trace_2156.md) | Exact homoclinic activation threshold for absolute W6 synchronization | proved |
+| [BGS-TRACE-2155](mathematics/fixed-map/registration_trace_2155.md) | Actual coherent charge Schmidt budget, flat Fourier masks and all-superposition pieces | proved |
+| [BGS-TRACE-2154](mathematics/fixed-map/registration_trace_2154.md) | Uniform actual charge filaments, true zero-twist spectral windows and permutation-sector spectator transfer | proved |
 | [BGS-TRACE-2153](mathematics/fixed-map/registration_trace_2153.md) | Independent winding decoding strong converse and actual Heisenberg compatible-code readout | proved |
 | [BGS-TRACE-2152](mathematics/fixed-map/registration_trace_2152.md) | Extensive all-copy entropy for arbitrarily correlated true winding and soft local ensembles | proved |
 | [BGS-TRACE-2151](mathematics/fixed-map/registration_trace_2151.md) | Actual entangled charge one-leg readout and arbitrary fixed-detector postmeasurement uncertainty | proved |
@@ -140,10 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2144](mathematics/fixed-map/registration_trace_2144.md) | All-shore sparse geometric networks and exact charge-resolved double forests | proved |
 | [BGS-TRACE-2143](mathematics/fixed-map/registration_trace_2143.md) | Complete literal W6 ordered logarithmic-block defect calendars | proved |
 | [BGS-TRACE-2142](mathematics/fixed-map/registration_trace_2142.md) | Exact absorption or transparent rank-N packet dichotomy for arbitrary compact finite-alphabet subshifts | proved |
-| [BGS-TRACE-2141](mathematics/fixed-map/registration_trace_2141.md) | Moderate absorption and full Plancherel escape of correlated actual W6 itineraries, including distinct geometric pairs | proved |
-| [BGS-TRACE-2140](mathematics/fixed-map/registration_trace_2140.md) | Scale-free size-biased outcome-volume dispersion and giant-tail crossover | proved |
-| [BGS-TRACE-2139](mathematics/fixed-map/registration_trace_2139.md) | Hard geometric and positive empirical occupation colors in complete literal W6 imbalance histograms | proved |
-| [BGS-TRACE-2138](mathematics/fixed-map/registration_trace_2138.md) | Nonnative quantitative proper-group escape with Heisenberg-lived complementary balanced modes | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2090 registered claims: 2019 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2094 registered claims: 2023 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1980 claims)
+### TRACE family (1984 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3430,5 +3430,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2151` | **PROVED** | Actual entangled charge one-leg readout and arbitrary fixed-detector postmeasurement uncertainty |
 | `BGS-TRACE-2152` | **PROVED** | Extensive all-copy entropy for arbitrarily correlated true winding and soft local ensembles |
 | `BGS-TRACE-2153` | **PROVED** | Independent winding decoding strong converse and actual Heisenberg compatible-code readout |
+| `BGS-TRACE-2154` | **PROVED** | Uniform actual charge filaments, true zero-twist spectral windows and permutation-sector spectator transfer |
+| `BGS-TRACE-2155` | **PROVED** | Actual coherent charge Schmidt budget, flat Fourier masks and all-superposition pieces |
+| `BGS-TRACE-2156` | **PROVED** | Exact homoclinic activation threshold for absolute W6 synchronization |
+| `BGS-TRACE-2157` | **PROVED** | Explicit compatible-return Sine2 at a very late quantitative stabilizer-rounding clock |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

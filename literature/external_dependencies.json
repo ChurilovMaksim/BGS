@@ -2957,6 +2957,48 @@
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2149_2153.json#EXT-CP-2014",
       "dependency_role": "State-dependent finite measurement uncertainty for two bases and two arbitrary POVMs.",
       "source_url": "https://arxiv.org/pdf/1307.4265"
+    },
+    {
+      "id": "EXT-HLW-2006",
+      "authors": [
+        "Patrick Hayden",
+        "Debbie W. Leung",
+        "Andreas Winter"
+      ],
+      "title": "Aspects of generic entanglement",
+      "identifier": "arXiv:quant-ph/0407049v2; DOI:10.1007/s00220-006-1535-6",
+      "pinned_version": "arXiv v2, 10 June 2005; Communications in Mathematical Physics 265 (2006), 95–117",
+      "locator": "arXiv v2 PDF p.5, Lemma III.1(1), sphere concentration about the mean (not the median).",
+      "checked_on": "2026-12-29",
+      "mapping": "Take the uniform Euclidean sphere of the finite complex subspace and its Lipschitz observable; invoke only the mean-concentration inequality, not any theorem asserting this physical decomposition or concentration over unspecified output cells.",
+      "project_sources": [
+        "mathematics/fixed-map/native_coherent_charge_all_superposition_subspaces.md",
+        "evidence/research/grothendieck_2154_2157_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2154_2157.json#EXT-HLW-2006",
+      "dependency_role": "Spherical concentration at the mean only.",
+      "source_url": "https://arxiv.org/pdf/quant-ph/0407049"
+    },
+    {
+      "id": "EXT-BPR-QE",
+      "authors": [
+        "Saugata Basu",
+        "Richard Pollack",
+        "Marie-Françoise Roy"
+      ],
+      "title": "Algorithms in Real Algebraic Geometry",
+      "identifier": "DOI:10.1007/3-540-33099-2; Algorithms and Computation in Mathematics 10",
+      "pinned_version": "Second edition (2006), Springer; author restatement in S. Basu, Algorithms in Real Algebraic Geometry: A Survey, September 2014 PDF",
+      "locator": "Chapter 14 of the 2006 book; explicit degrees and output coefficient bit-size in S. Basu, Survey, §2.5.2 Theorem 2.27, printed pp.16–17 (book is reference [25]).",
+      "checked_on": "2026-12-29",
+      "mapping": "Use the previously established quantifier elimination coefficient and degree bounds only for the fixed four-block real stabilizer predicate. The proof uses no algebraicity of the physical holonomies and does not provide a new elimination algorithm or a Heisenberg-time gap.",
+      "project_sources": [
+        "mathematics/fixed-map/native_explicit_triple_log_compatible_sine2_via_stabilizer_rounding_corrected.md",
+        "evidence/research/grothendieck_2154_2157_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2154_2157.json#EXT-BPR-QE",
+      "dependency_role": "Established quantitative elimination bound in the stabilizer rounding step.",
+      "source_url": "https://www.math.purdue.edu/~sbasu/raag_survey2011_final-sep4-2014.pdf"
     }
   ]
 }
