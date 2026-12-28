@@ -1,0 +1,41 @@
+{
+  "baseline": "73a75ddababcae948e38cbb0d360a1f41a3ef6da",
+  "tree": "7fd9524745ae3aeea814b759dd8dc4d4167754d6",
+  "path": "formalization/Bgs/PairKeyFourthMoment.lean",
+  "old_sha256": "5100abe4f11b5524991fe556914ad4946f03d92cdeececbf8596245d4cea654f",
+  "new_sha256": "c743d5a153d11f835176a15ef408b60dc711aa3a757805b43711761b034b22a0",
+  "patch_sha256": "c1cb3beb536feaeb9baeca13de7788ce275fe79ea162d602d54ea9b49437c95f",
+  "claim": "BGS-CAYLEY-001",
+  "claim_entry_sha256": "b620927d4a9d802a3161f7c8de9f478b595eed9ed1ba8c89c4577192a6c52fb1",
+  "math_source": "mathematics/cayley-arithmetic/fourth_moment_reduction.md",
+  "math_source_sha256": "8311ff49ebd3781abde0b3ad07a0c64699530f1a25932f4f19d85f24d9f6fe31",
+  "boundary": "Finite-field reduction; not a microscopic spectral theorem. Finite-certificate coverage: the receipt verdict PASS is corpus-level; at (461,23) original_pair_vs_explicit_key, direct_vs_fast_distribution and twist_collapse are NOT_RUN_AT_THIS_SIZE (q_values_checked [1] only), and at (199,11) the first two are likewise NOT_RUN_AT_THIS_SIZE; the Python regression anchors only (23,11) and (53,13) and its corpus check verifies file presence and JSON parsing only. Independent 2026-12-27 review: Independent coset counting, pair reconstruction, exact original-pair replay at 135 designs; additional Lean field identities and integer polynomial count only, no universal finite-field cardinality formalization.",
+  "unchanged_public_theorem_statements": {
+    "diagonal_multiplicity": "aa2b3480abde952e0f1d1116a7c9e30fc6c73d594747ee3c1cac5cf45434e27d",
+    "off_diagonal_keys_injective": "adad15f79d94a7becc93ad453ea3c71ec402eab8940f8b71a6ec8b2c83a1ef23",
+    "coupled_constraint_count": "0dd792335658946fa2d359ad56fc73c459c731d7f5a552759cee05a7f77db4c8"
+  },
+  "new_kernel_proofs": [
+    "coupled_constraint_count"
+  ],
+  "compiler": "Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)",
+  "compiler_command": "lean -t 0 -M 3500 -j 1 PairCountFinal.lean",
+  "compiler_exit": 0,
+  "compiler_log_sha256": "a7857e208bfc0e417460eb67ff416b618c5b2edd03215d489d9bbe8cf160dc6c",
+  "actual_axioms_by_declaration": {
+    "Bgs.PairKeyFourthMoment.diagonal_multiplicity": [],
+    "Bgs.PairKeyFourthMoment.off_diagonal_keys_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PairKeyFourthMoment.coupled_constraint_count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "independent_replay_script_sha256": "885fa63199f81ff7c6d7f6b69e1404c825a1c1ab48d59b3e796db68cba255876",
+  "independent_replay_log_sha256": "0a5c7b9648ff74a056cec974ba0b6f80ab14e6cbd969c63f8adb24eecfee7f59",
+  "scope": "Exact original finite p=53,a=10,K=13 design, diagonal/2550 offdiag key distribution, exact coupled four-variable count 423879. All three original public propositions and prior proof text/definitions byte-identical; last native site eliminated in module, no new axiom. No general finite-field count at all designs or asymptotic theorem."
+}

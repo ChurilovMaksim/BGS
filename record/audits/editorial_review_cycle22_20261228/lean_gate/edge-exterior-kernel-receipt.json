@@ -1,0 +1,48 @@
+{
+  "baseline": "1383d15bb27e81e9190535b1a83c40e33c1af8a3",
+  "tree": "9477194610b0ba2f2219cd19343b79af45b4dfbb",
+  "path": "formalization/Bgs/EdgeFunctionalCalculusArithmetic.lean",
+  "old_sha256": "7d61277c19109aa454caca640e0437a2fad135e428bc40efff9696ba019fc242",
+  "new_sha256": "1e792d2eaa96e54083c0feb9daa7d9a49e2dfc0afecdbd35d3eb7693ef24f5e6",
+  "patch_sha256": "f8d10e582d0a95871043e56450d4164a9b95c7197160e2e995e83b3706843c8d",
+  "compiler_version": "Lean 4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "compiler_command": "LEAN_PATH=<source-exact rebuilt deps> lean -t 0 -M 3400 -j1 EdgeFunctionalCalculusArithmetic.lean",
+  "compiler_exit": 0,
+  "compiler_log_sha256": "07a2ce5195889ab8b593d744f94ab08f4787ce53f345fe6fe100733fd48ea545",
+  "claim": "BGS-TRACE-414",
+  "claim_entry_sha256": "7623d914f75ba2c1d5150f9b852be37b7bafdef3772015acf18a7d678e34d852",
+  "math_source": "mathematics/fixed-map/physical_edge_period_two_rank.md",
+  "math_source_sha256": "a6dbef8daaf39787d6821b0c31baaa8591b4bc062e0d1f31d6ae5e7ce3bc105e",
+  "unchanged_public_theorem_statements": {
+    "pell_norm": "5555c40147ad80301340506acf766ba4e14264697fb4f94052d626383c184e37",
+    "native_full_phase": "af96aa52b4bb85d94d3877c515d858cbefaaa7ace667523f07d9304c35171921",
+    "scaled_exterior": "8c693e9fe29640d2206bd4e6976c3caf33cc39f272ccca6625854cfc48e9ab7c",
+    "inverse_residual_certificate": "cdf8cd42f0d4d893b351e86c389fcbf6bb40d5601276debb52fc77b81ddc9b5a",
+    "determinant_guards": "00d4b7a838fd0ad63ef3e6e9294ef0f13ccfbbd2de32affa02fce5952553c79e"
+  },
+  "all_original_definitions_and_other_proofs_byte_identical": true,
+  "actual_axioms_by_declaration": {
+    "Bgs.EdgeFunctionalCalculusArithmetic.pell_norm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.EdgeFunctionalCalculusArithmetic.native_full_phase": [
+      "propext"
+    ],
+    "Bgs.EdgeFunctionalCalculusArithmetic.scaled_exterior": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Bgs.EdgeFunctionalCalculusArithmetic.inverse_residual_certificate": [],
+    "Bgs.EdgeFunctionalCalculusArithmetic.determinant_guards": []
+  },
+  "imported_project_dependency": {
+    "path": "formalization/Bgs/PrimitiveEdgeFourierVariance.lean",
+    "source_sha256": "85ed4a153ba026bb4b49f6ca2feccb02a9c47177dbc53d1d2cf7ab041a24df9a",
+    "compiled_dependency_olean_sha256": "47536301325808d0d2b694c435d99faa12503cae8523d677daac4f83032847de"
+  },
+  "independent_replay_script_sha256": "209d16027f710b89f0ab4252e5b81b9f1c78bd587d17b2c870705e2f6d17c0ca",
+  "independent_replay_log_sha256": "289be945ee47a4c6d76717a5258d9631385c51ec91fa12e5104d35b6f6b5145a",
+  "scope": "Exact signed-subset determinant for finite eight-row radical integer arithmetic. No hyperbolic continuation, physical probability limit, analytic perturbation or BGS theorem newly formalized."
+}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle23_20261228/science/check_hankel.py", line 65, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle23_20261228/science/check_hankel.py", line 46, in main
+    req(qform(hmat(d,5),v)==F(-52793,6300)<0,'strict quartic witness')
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle23_20261228/science/check_hankel.py", line 8, in req
+    if not v:raise ArithmeticError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: strict quartic witness

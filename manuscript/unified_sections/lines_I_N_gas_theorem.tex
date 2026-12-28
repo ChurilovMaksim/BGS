@@ -23,6 +23,15 @@ The reduction rests on the relative phase split \(Z_m(\nu_0+\delta)=Z_m(\nu_0)\h
 \subsection{Lines J and J3: the level-7 coefficient}
 \label{sec:lines-I-N-lineJ}
 The leading \(d=7\) coefficient is exact: class \(1{:}3\) cancels between \(\rho=(2,8)\) and \((-2,8)\), while classes \(2{:}1\) and \(0{:}1\) survive (BGS-TRACE-221, proved). An antiunitary sector map relates the \((\pm2,8)\) twisted sector operators for every twist (BGS-TRACE-222), and the top orbit is certified: \(\lvert\mu_{2:1}\rvert\in[1.28359503,1.28359524]\) and \(\lvert\xi\rvert\ge2.4586893>\sqrt\lambda\) (BGS-TRACE-223, proved).
+An independent single-rank local-inverse contour recertification of the six dominant representative sectors gives radius \(10^{-8}\) discs, with maximum extension perturbation product less than \(0.660718\). In particular the common modulus enclosures are
+\[
+ |\mu_{2:1}|\in[1.28359512,1.28359515],\quad
+ |\mu_{0:1}|\in[1.26243062,1.26243065],
+\]
+\[
+ |\mu_{1:3}|\in[1.28371428,1.28371431].
+\]
+These finite certificates use the same actual operator parameters, existing analytic operator extension and tail bounds, and the classical IEEE non-Strassen complex BLAS error model with directed scalar arithmetic. The original outer count certificates remain in force; this refinement is not a new outer count or an asymptotic spectral statement.
 \paragraph{The sign window.}
 If \(0<\theta_{\rm lo}\le\theta\le\theta_{\rm up}\le\pi\), then among
 any \(\lceil 2\pi/\theta_{\rm lo}\rceil\) consecutive integers \(k\)
@@ -71,6 +80,25 @@ without weakening any printed threshold. This is still only the
 specified frozen level-seven statistic under the original CA-fp
 model and inherited operator bounds, not control of other levels
 or a refutation of the full frozen law.
+
+\paragraph{Independent downstream refinement.}
+Using the tightened six dominant discs and the previously certified rest
+radii, a fresh exact rational reassembly of all 28 residue windows preserves
+the historical \(M_0(j),M_1(j),K_j\) conclusions. Two independent phase
+calculations (directed ball arithmetic and rational arctangent estimates)
+give \(\theta\in[1.1306888935,1.1310423387]\), with
+\(c_{\mathrm{win}}>0.8443094434\); the window still has six terms.
+On the original \(M_0(j)\) range a uniform lower coefficient
+\(K\ge0.08945\) and growth factor \(1.0184225\) are admissible with the
+tightened certified inputs. With the original \(K_j\), the supplemental
+thresholds for absolute magnitude at least one in each sign window are
+\(M_1(45)=381\) and \(M_1(69)=405\), each one residue period earlier
+than its historical counterpart. These are statements about sign-bearing
+members of each six-term window, not about every individual clock.
+The independent reassembly retains the original verified numerical
+and analytic premises (including the non-Strassen binary64 model);
+it does not rebuild every matrix, control other levels, or refute
+the frozen \(R'\).
 
 Line J3 adds the lifted trace formula for \(\rho=(\pm2,16)\) (BGS-TRACE-226), shows that its \(d=7\) part is at most \(1\%\) of the main term for \(m\ge243\) (BGS-TRACE-227), proves the inheritance identity \(W_{ce,e\beta'}=(n_e/e^2)W_{c,\beta'}\) for coprime odd \(c,e\) with \(ce\mid h_m\) (BGS-TRACE-228), the prime-level complete-sum bound (BGS-TRACE-229) and the criterion \(q\mid h_m\iff\operatorname{ord}_q(\lambda)\mid m\) (BGS-TRACE-230); all are proved. Theorem J3 (BGS-TRACE-231) is \emph{conditional}: frozen \(R'\) is false along \(m=3p\) under the open hypotheses \(H^\natural\) (BGS-TRACE-232) and \(H_{\arg}\) (BGS-TRACE-233).
 

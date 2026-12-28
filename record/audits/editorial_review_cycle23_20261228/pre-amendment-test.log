@@ -1,0 +1,17 @@
+.....E....................................
+======================================================================
+ERROR: test_historical_claim_amendments_are_exact_and_explicit (computations.maintenance.tests.test_external_epoch_preservation.ExternalEpochPreservation.test_historical_claim_amendments_are_exact_and_explicit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/computations/maintenance/tests/test_external_epoch_preservation.py", line 122, in test_historical_claim_amendments_are_exact_and_explicit
+    check_prior_claims(previous,current,epoch)
+  File "/tmp/bgs-audit-integrate/computations/verification/wave2_integration_audit.py", line 256, in check_prior_claims
+    require(current.get(old['id'])==expected,
+  File "/tmp/bgs-audit-integrate/computations/verification/wave2_checked_replay.py", line 30, in require
+    raise RuntimeError(message)
+RuntimeError: old claim contract changed outside reviewed amendment: BGS-FORMAL-002
+
+----------------------------------------------------------------------
+Ran 42 tests in 3.109s
+
+FAILED (errors=1)

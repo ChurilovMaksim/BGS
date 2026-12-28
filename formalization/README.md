@@ -91,6 +91,18 @@ completes the exact finite nonzero-level orbit partition in the original code.
 All six TorusLevelSets propositions now have only ordinary kernel axioms
 or are axiom-free; the remaining native-evaluation sites are in other modules.
 
+The [cycle-twenty coupled PairKey count](../record/audits/editorial_review_cycle20_20261228/lean_gate/pair-count-coset-kernel-receipt.json)
+replaces the remaining native evaluation of the exact 423,879 fourth-moment
+finite count with structural key permutation and grouped coset arithmetic.
+All three original public statements retain their finite scope; none
+now uses native evaluation.
+
+The [cycle-twenty-one EdgeMixed finite sum](../record/audits/editorial_review_cycle21_20261228/lean_gate/edge-mixed-sparse-kernel-receipt.json)
+replaces the compiled evaluator through exact original HashMap-to-fold
+conversion, sparse inverse-coordinate reduction and grouped integer rows.
+The mixed sum has only ordinary logical axioms and the exact sign check
+is axiom-free; the holomorphic pressure transfer is outside the module.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)
@@ -429,7 +441,11 @@ checks two-point convexity and elementary ordered-pair identities.
 
 [EdgeFunctionalCalculusArithmetic](Bgs/EdgeFunctionalCalculusArithmetic.lean)
 and [FactorialEchoTransferGuard](Bgs/FactorialEchoTransferGuard.lean)
-provide the finite rank certificate and finite transport inequalities.
+provide the finite rank certificate and finite transport inequalities. The exact
+eight-row determinant `scaled_exterior` is proved by a staged signed-subset
+kernel certificate with only `propext` and `Quot.sound`; no compiler evaluation
+is needed for this declaration. The native dynamical analysis and probability
+limit are not formalized.
 
 [EdgeFunctionalDilationGuard](Bgs/EdgeFunctionalDilationGuard.lean)
 checks finite isometry defect and Pell grid divisibility identities.
@@ -724,7 +740,7 @@ imports Mathlib, which this project does not vendor as in-repo sources (`lake-ma
 | `CayleyEnergy.lean` | generic/exceptional finite mixed Cayley energies, including the `K=23` non-uniformity witness |
 | `CueLoopKernels.lean` | integer positive-part cubic identity and cleared-denominator elimination; analytic hypotheses and limits are not formalized |
 | `SevenPrimary.lean` | FORMAL-003: 22 executable GF(5) array predicates, 7 products and 46 factor occurrences; native-evaluation trust, generic Rabin/array interpretation and actual commutant theorem unformalized |
-| `FourCutKernel.lean` | bounded rank-two four-cut predicates: 3858/560 pair cases, 650/0 oriented triples; m=4 exclusions; native-evaluation trust for full ranges, no abstract or analytic reduction formalized |
+| `FourCutKernel.lean` | bounded rank-two four-cut predicates: 3858/560 pair cases, 650/0 oriented triples; m=4 exclusions; oriented triple range now has a structural kernel proof (ordinary axioms), pair range retains native-evaluation trust; no abstract or analytic reduction formalized |
 | `FibonacciRatioSmall.lean` | exact residual Lucas/Fibonacci ratio range `1..12`; not a formalization of Carmichael's theorem |
 | `GeneralHyperbolicParity.lean` | finite Boolean/parity and explicit hyperbolic-period kernels; not the full character-theoretic spectral theorem |
 | `HistoricalMobiusDegenerateFiber.lean` | concrete finite falsifier for the retracted Möbius route |

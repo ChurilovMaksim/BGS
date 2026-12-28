@@ -1,0 +1,726 @@
+{
+  "baseline": "72f4837d8e58ba7e4d7da92866009c8c654e52fc",
+  "tree": "e4080807154e915ebadd1797cca11f7c06d769e3",
+  "sources": [
+    {
+      "path": "computations/verification/lineF/logs/certE_eta2.json",
+      "sha256": "c7e9ae15688116c4d3b18d4d2e67bf4272274a853a53e55b9108bfa29150270b"
+    },
+    {
+      "path": "computations/verification/lineF/logs/certV_eta2_a0.json",
+      "sha256": "96bc499dedb04931d2af594ec8bc8b36f99fe51ad20b1fa6c970e2d441c60c75"
+    },
+    {
+      "path": "computations/verification/lineF/logs/certV_eta2_a2.json",
+      "sha256": "f0f23be61b33803f517db52fc762324eded5a5f9060d5c198e5ae7d5ae05e418"
+    },
+    {
+      "path": "computations/verification/lineF/logs/certV_eta2_a4.json",
+      "sha256": "b8d8d2ebf78fe68d4d46a90a8bf42f00a917b2cb6c083b05c7aa762eb7e963a5"
+    },
+    {
+      "path": "computations/verification/lineF/logs/certV_eta2_a4_tight.json",
+      "sha256": "c77348b666be93769dc02b940d3bfa357d5c593fac27a550868c2362b2795db1"
+    },
+    {
+      "path": "computations/verification/lineF/logs/certV_eta2_a6.json",
+      "sha256": "b0eda74e542485201ca44d8097cb1e66ad11eedebf03104ddc159c7d3d4ff459"
+    },
+    {
+      "path": "computations/verification/lineF/logs/safe_table.md",
+      "sha256": "d24188890ae80fe300a96e7556c22bf98ec15399157b8c757c308827d44c8d40"
+    },
+    {
+      "path": "computations/verification/lineJ/code/assemble_v2.py",
+      "sha256": "32bb75be953a878f958113397df625ac0454772c3cb2807afc85dd38a1018856"
+    },
+    {
+      "path": "computations/verification/lineJ/code/exact_B.py",
+      "sha256": "20abf5e683b18c0b7fe5325135243476df8448aab0f4a29e48e3a61e236ce72f"
+    },
+    {
+      "path": "computations/verification/lineJ/code/sectors_exact.py",
+      "sha256": "d25d8124dcf0c0e730bdd94a124b5847369705fd7d84ad38a585232f653c16b1"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/E_-2_s0.json",
+      "sha256": "ca8077fc15f84c290352dea1d0cabdff089671956b5432bc7f2e351803c9da0c"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/E_-2_s2.json",
+      "sha256": "d37aceb24e321f80288a391a0937acb6ddadafac6a4f92f492e0f0e29a3ed934"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/E_-2_s4.json",
+      "sha256": "666dc2bf9e51a4918f5c786871b8b7bd50dfedfc1e943b10816f6931fbe690a0"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/E_-2_s6.json",
+      "sha256": "beff9bdd82675099eeeb684a8101dae10900d30af0e37be46824814308a3bfb8"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/E_2_s0.json",
+      "sha256": "cf0a55d2eecefd72456b39b470d382e80830ec44529f77636830d1988a16dbde"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/E_2_s2.json",
+      "sha256": "b7a532d4f3cee7ca14381bd3229e12bea1f5e2deaec62f8c294f02fb0c9997d6"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/E_2_s4.json",
+      "sha256": "d57294a5be9485231b23c3195bbaf7ff6207749c093063f7767a21439517fae9"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/E_2_s6.json",
+      "sha256": "e5cfe6e013baf1642c6c4d149476894fdcf8938da53c37816e9c0245646dc7df"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/V_-2_s0.json",
+      "sha256": "f12033bc3693e7fe81b5d4adf229689c971683819b193f6faa1b5e872d2d0566"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/V_-2_s2.json",
+      "sha256": "2234dcb838d2c9984cc0f496c42515fd535bd9c2f20e6f523b11e6fd28bf7c3c"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/V_-2_s4.json",
+      "sha256": "194610e79b4121e63f6e6fe845ac18c503d8ac0301cea748a0840ad464ab29ae"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/V_-2_s6.json",
+      "sha256": "9835758a42db604d99f6d27439e0f41100bdda505770c6c16a95fc9dc048693d"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/V_2_s0.json",
+      "sha256": "556646da1665b94776ddaf86150cbbf5511708f1f380b2138c3af18cdb4745c6"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/V_2_s2.json",
+      "sha256": "1ff0542658e13026703b48dd9ba9e19615674ecdaac1ee9a279488628fe04f2f"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/V_2_s4.json",
+      "sha256": "6e4335b8000ac196dd9e0006765570eac4af9b1c2ef2781bb69032aab77ee1f5"
+    },
+    {
+      "path": "computations/verification/lineJ/data/cert/V_2_s6.json",
+      "sha256": "09a7b4876d90558ecb3cd898950dd2870fb4eed346f49f2a7e45eea7aa40083e"
+    },
+    {
+      "path": "computations/verification/lineJ/logs/assemble_v2.json",
+      "sha256": "c35fd838b2c1be53f2bbcf59f6585ba79e69c6399dd1cb9a0cc07f54bd7058cc"
+    },
+    {
+      "path": "computations/verification/lineJ/logs/exact_B.json",
+      "sha256": "6590bc01173f5598d16a4a9fc967529469e49962d2006b8bc6dc0cc511281420"
+    },
+    {
+      "path": "computations/verification/lineJ/logs/sectors_exact.json",
+      "sha256": "aff4384ff0e26c220d54e0e1d45c10da1bb65227a0b55cd97f8431e1ec0cd4bc"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s0_b0_rest.json",
+      "sha256": "8955a4d85bb85d1f1109e11616af1f02df8f2455db31831b1f04bf3553b52066"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s0_b1_rest.json",
+      "sha256": "1593ee0ee1371d44b828b5cee7ba52b90d5d597267652f8a891204bc141d7e81"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s0_b2_rest.json",
+      "sha256": "4ec99a18ee3122f577b1c4eb99e933f91ac5ce815ba9ea84bdf83bccf77bb2a8"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s0_b3_rest.json",
+      "sha256": "3f09ef8994763e8f545f13652f61409a3198803daef18a6edde2fa49890ad715"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s0_b4_rest.json",
+      "sha256": "a288d84cff64ba465dcbb53813fef1b06a839dafb9a1aa809a164a92887a734c"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s0_b5_rest.json",
+      "sha256": "295748445f84883468e53e9c0f570c36b99c5a1295bce3e01c4104cc3c0c4d8a"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s0_b6_rest.json",
+      "sha256": "c6a9cba56d82c5ba6272c63bcbd5d5f033c132af84cdb9513e1938ae3d5bdce6"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s0_b7_rest.json",
+      "sha256": "a6d7b89f7a3014ed5db0b7feb2e2cf1ec34ad2b6927a4e0560019d67d889c31b"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s2_b0_rest.json",
+      "sha256": "11b51f89f6d3cc5803285eeb4f248abce0c81fe34db872f7014fc597cfccd0ad"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s2_b1_rest.json",
+      "sha256": "aaf4e1eb139e756cc0b9f39937f1bf0680b0b234edeb9fb7c4e894d4f2f0f799"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s2_b2_rest.json",
+      "sha256": "2a409f1d642472cb2dcfc5665d8f98e5b7b49f518a645c5f1135878eba0cffe7"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s2_b3_rest.json",
+      "sha256": "1c2d14929dba0ca70fff6c6941add4e56f8b592689f9c0ce2eb187f0006eaf12"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s2_b4_rest.json",
+      "sha256": "26601bc7c80a0eff74953a12802ba8a8f98cc134f4755a79daa2850fe0269014"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s2_b5_rest.json",
+      "sha256": "0f1039f05a30b7fe8f231a926820a20f5567ee189fb9e1e56d89b6b7f3a38d63"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s2_b6_rest.json",
+      "sha256": "755d5ed6dd65d7bc4527cfb8a40a536f8e0ef3f751701dcbc6344f0a5d2f68e8"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s2_b7_rest.json",
+      "sha256": "e0aeca5372a1188905c771000c9e56ca6c605b605c28b8c01faf53b211558cbc"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s4_b0_rest.json",
+      "sha256": "887c082aa25f9edd0dce5f48c3d15883ab676260b51a989d22e22d26d64b6656"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s4_b1_rest.json",
+      "sha256": "8dbe3986b433b61103d6e209939c2e3eebc624e17a0db8a0f2097dd70af25e9b"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s4_b2_rest.json",
+      "sha256": "7a613df72ee68a990e755a258ac3e2f73d65df17b21b8580d9347c26a2f539a3"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s4_b3_rest.json",
+      "sha256": "85c225b090ea87f7276d57d52d64ba27064d7556b450831ca8fe3959205de539"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s4_b4_rest.json",
+      "sha256": "eceac93d8c11aba7387dd3e026a0216e6a9ba6f3924b04186d96d4bbb45744e0"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s4_b5_rest.json",
+      "sha256": "9c1cca631d92d679afdd29d98e5c04bb8742d9c905e59ee18b94d5814db9a2b9"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s4_b6_rest.json",
+      "sha256": "1bafc2519d012b6c977a86ad69fbbba746d93212b1df29936ccfe3e2478af266"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s4_b7_rest.json",
+      "sha256": "d1612494a74eca625cccac976e951b592e5c7f54cf101a8391a5fef735c3116f"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s6_b0_rest.json",
+      "sha256": "4b0da43e5c2e66cc05e81acbd2ced6ae1988e627eceae0dcdf3afebe04e8771f"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s6_b1_rest.json",
+      "sha256": "d323d51b3175bde9687ca81bccb05b797bb940f2d35c9637138b33db49b7bcc7"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s6_b2_rest.json",
+      "sha256": "c21c4fc29c4bc91da4fe422f80fe670efb58bd3748015df30e3916a1a3648457"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s6_b3_rest.json",
+      "sha256": "0ab0dd5f957e829d9bf91e848313d56561a1d137b0a3710b0cdd71e9d090a86c"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s6_b4_rest.json",
+      "sha256": "d6d5eba5e47b700b0a84e349eed0778fc2526eab81ed82582d317331303c25aa"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s6_b5_rest.json",
+      "sha256": "1c59314d5b10f4d267509bc5f7ec795633ca056ddf017922f45f011579400fa8"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s6_b6_rest.json",
+      "sha256": "9aaabec35ba5f62e240c0dabd949aadfce6cb0a91e3a876800e4ac261dc52690"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_-2_s6_b7_rest.json",
+      "sha256": "6a6b1dee5a0a852f9c2bc43f01ffc5559979a13ded8bc05a30718d6c34e346c5"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s0_b0_rest.json",
+      "sha256": "0b90eb5426cf933e2bba645ae3987e5b7dc1ce62001a7f0707eaea2bc04456eb"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s0_b1_rest.json",
+      "sha256": "9d93cef006b445cc8f2cca69ce85196f24d535931d8d2e13c0654c1d84aa0820"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s0_b2_rest.json",
+      "sha256": "a2eb9002e996c7380d47a9d50d417035169798cb5214012c3b4a3ea663e26878"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s0_b3_rest.json",
+      "sha256": "95f5323ae5567707a0629e909c96a2aa1d948fe9b459bcf7f015fc83244b43e6"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s0_b4_rest.json",
+      "sha256": "76b90731bfef055185a0f90ee9528fdcafc4638e31e0159d75ff894725a361b9"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s0_b5_rest.json",
+      "sha256": "8d0a15e2f56f618409ce2ea3ddd13e41ad80e9133403666174810c756b4b2082"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s0_b6_rest.json",
+      "sha256": "4c54169b3e546c7290422a7596b136256747db8ef827d135e3a77ef441446f4a"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s0_b7_rest.json",
+      "sha256": "9b8bf4d94d3f1d09eccab640e06c0f739f0307bf991bf7f297d32c21346bbe5e"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s2_b0_rest.json",
+      "sha256": "f1b4f966d855f8040c0d66d8372bb6c7d93eebfaf1de03767909d16e5857b3b1"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s2_b1_rest.json",
+      "sha256": "cf5e97f2925c5f45295e67f19a226c81314b60bec798b2731f351d2109342b3b"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s2_b2_rest.json",
+      "sha256": "926f9bab4bcec91933277dd7c2186e2410d107cc09598fb7f4f829ee57ad0a83"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s2_b3_rest.json",
+      "sha256": "d0259875c4bb0be65228d62ba08d22c52d91f5688c3c183e534db56c1749384e"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s2_b4_rest.json",
+      "sha256": "bfe299a88d48c08055103b1999d9dc02572dcf23a782856e64388316fc16db51"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s2_b5_rest.json",
+      "sha256": "d12d9621cea89ca502a2326daa0a8cb07407d3621146e5ecd0a888d763eff617"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s2_b6_rest.json",
+      "sha256": "0e3916aa04cfc11f41f57c6af2a0268263be5b87339648a8f0a2f820cbf66c37"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s2_b7_rest.json",
+      "sha256": "312cdb1657dc65ebc13bdfc639b6584dfc3d94d28c4058f718c1643731a63fb2"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s4_b0_rest.json",
+      "sha256": "97d3ea84cadd9cb2dee3e682d5bd821dd760db532993918aededed06b5b1c98c"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s4_b1_rest.json",
+      "sha256": "61ba8d177d2cd6a346a1dd6c9d0452e85ca643fec3ae2ac999507c2686af68bb"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s4_b2_rest.json",
+      "sha256": "9ac1a29856e88f4d16709238963ce8431d08073972434704a5a17c034c5cb063"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s4_b3_rest.json",
+      "sha256": "f37edff1c754b001135c981336dbfa952687bcac6bc973e59f5e769ce87ba1dc"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s4_b4_rest.json",
+      "sha256": "502220331596a4a63f839027524e2a18378f85b6668bb67f79ef3b1e716bdbfa"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s4_b5_rest.json",
+      "sha256": "cbbde19a09d0d0f0c3c5d99db1fca5c504d2e35b02e1000438987636019c51f1"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s4_b6_rest.json",
+      "sha256": "0280cf1451b375083d75353bcb9a06caddeb93295f17df5235bd3854e938a497"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s4_b7_rest.json",
+      "sha256": "327a390971922811dc7c9ad9dc343758016b1c8f154446e357d394976d3a4c28"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s6_b0_rest.json",
+      "sha256": "34c06af1ec9b17862cfe336ffca180ac472ca96fae1f47bcf3d039e34bd8a281"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s6_b1_rest.json",
+      "sha256": "cebb5e62c6c41896aef54022028f6fbc8fb195311e3945b55defc59d510b3906"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s6_b2_rest.json",
+      "sha256": "279af018bb702ec4a15a95432345914393e862c8ca68452493caf637ea6fb9f4"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s6_b3_rest.json",
+      "sha256": "ccb94e3b048c5448592ab29ac76a500e35947c2b375892fc933ef95210dc8832"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s6_b4_rest.json",
+      "sha256": "188f9e5a678760de068575f12e7615dbf69e66f2173fb48a216aeea682b349f4"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s6_b5_rest.json",
+      "sha256": "17ba1ab13005b12302fab285d999bf6e0bbf7af95ca79a31a37c2d6ab0a06d1b"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s6_b6_rest.json",
+      "sha256": "322ea1099d063fdae0bbd1a50ff2715bbfe6313dc9f0bd2a0194adf1f5760861"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_E_2_s6_b7_rest.json",
+      "sha256": "a2efb9462fbef517e996520c3a105745946a462b759934e5f98cdd115dcd5089"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s0_b0_rest.json",
+      "sha256": "4338781032f9d61dbf65fd713d55452c9c830e90a3e5c21a1c84cd09fa07f95f"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s0_b2_rest.json",
+      "sha256": "4681130da95cd9c935e36892dbd88981c8a8053549c0dac75a01d180c83a8f2e"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s0_b3_rest.json",
+      "sha256": "ee8cbb3b03c8c4ca7511874ea1863a794e3027572a0188501f8ffc18edecd8e3"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s0_b4_rest.json",
+      "sha256": "10248e6a9c7d9d0934d723279776240e8f5a865d817a2c89bbb61dfbab53bda0"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s0_b5_rest.json",
+      "sha256": "571dad36cf8254d963b42c90ec380a908e6e361ccb98be5cee5322171a315428"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s0_b6_rest.json",
+      "sha256": "9659e7c2c4405bf95b0ae627cd2746b2ac142f7c9f48ee189401874662472129"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s0_b7_rest.json",
+      "sha256": "0ba6dbe0a786be82d376ad89e22690b4062dc7baac633932690ce7ca51429c06"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s2_b1_rest.json",
+      "sha256": "7b20e3f2b5ac13c84128480f42bf14c9d432d3adebdecdfd81317fb26c746996"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s2_b2_rest.json",
+      "sha256": "8ee6042fb2e73b34d5dc5362cb8d60bfda68f3493ef38e2144b1f3d570cce9e3"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s2_b3_rest.json",
+      "sha256": "2bddd90d419ec8f087d24c3f288e35704b4b1f61e037e11f7da4de091cbab6fb"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s2_b4_rest.json",
+      "sha256": "5d919f063114c47038befa51929abd10e93e6e540cf017df09b580102427d7a6"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s2_b5_rest.json",
+      "sha256": "5c66724b4025b0e129165b9d57d20ca2f73eb4548aac6f1266237bd9a20dcea4"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s2_b6_rest.json",
+      "sha256": "0eba3f62bee0c0d3b603fce6f60ab83cdc50d3dc6a2e419e52709afee6be1904"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s2_b7_rest.json",
+      "sha256": "6d8fd4328c25d8318a787016dc4b56cfde19f1cff548b8fedbc6c3ef70c35111"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s4_b0_rest.json",
+      "sha256": "ff45b0fc91201692a9eeb9226defee6c334c0b339a85544b09f950d8eed74199"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s4_b1_rest.json",
+      "sha256": "72d80dc25de4a74491d81dd9296c51f040b0fd6375b1fb5776ed74a0cdfb85bb"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s4_b3_rest.json",
+      "sha256": "1a3d05a9949cce4dfcabfc87d655018519b1d66fe3bbe2adddf51891e007f83a"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s4_b4_rest.json",
+      "sha256": "0dbab692b2fbb13145a164a9c2a4ee8cd8f0c8a4e08dd079eae3580a7987894e"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s4_b5_rest.json",
+      "sha256": "0e711843c0510e13c39830f4329048c4825ab3015924906484e1abb1009a8bf2"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s4_b6_rest.json",
+      "sha256": "53a0233e76a8858280997b2d2f77737faff7e9632dd01a61811abc6d5fc82763"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s4_b7_rest.json",
+      "sha256": "7b4443cf58e5a204f23bf57dd4577c1d53d3fa6c5628b9585b76cac643ba294b"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s6_b0_rest.json",
+      "sha256": "0266b2d65a951c1f42709bc61df3aa8ef1359f932d704131a2b7165237cd6563"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s6_b1_rest.json",
+      "sha256": "c06f23b03c00a67701a2ac6769477bbdead0af72aa77989b1abca1b1933a5d18"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s6_b2_rest.json",
+      "sha256": "0d1a2fc7a347818a56c6296d6785203d3e1083cf2adbf64a4823233345e6cf49"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s6_b3_rest.json",
+      "sha256": "98a210165bb7cc47fa64d8cebc471024321a86a5922151b28b1826c296f93e7a"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s6_b4_rest.json",
+      "sha256": "a1ecabd38a0b97b9c1bd007ffc530ebf8cc68c44e45a64a04c9d9c9644a073ae"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s6_b5_rest.json",
+      "sha256": "66a5b3168069152a2aff3bb8a0bfba271e14d6a8f73d3895e6a2ff60dfb78144"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s6_b6_rest.json",
+      "sha256": "368cc3173624f750c79aa24b6420dcb7e62f4fc48a4344529d790d586bffd6eb"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_-2_s6_b7_rest.json",
+      "sha256": "f1f7a3be50b6251efdb32eac26094ca29c238c9160ddd7d34614a6cae163b66b"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s0_b0_rest.json",
+      "sha256": "cf153296df068918e7c31ed8657d8345a4d5f4c1763f73509b1f73f2ea696755"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s0_b1_rest.json",
+      "sha256": "948e3464aab18450d9ab127c3a8fc658282c2205fd22b098a8578e230cb3587c"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s0_b3_rest.json",
+      "sha256": "925590624e94378d71b639df043467f770edd917123b33bc27e19ca2afe4ef9d"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s0_b4_rest.json",
+      "sha256": "afa948613efcb38212b922d866b55db127bf5fcf3dbb52dde7252be8b42c5d20"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s0_b5_rest.json",
+      "sha256": "6244b685f5fb865c3c4252fc419f2dae1cbb8af4694b15762abedd877f779a04"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s0_b6_rest.json",
+      "sha256": "e57c75983feb394c0b1c970cb52ca8a391b265f79f6d1082326bb8db494e7e0b"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s0_b7_rest.json",
+      "sha256": "09db3150fa0a6dd8011fb80ece3b2ff475c37ba0f7e7cb45f0dc53a6140f9528"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s2_b0_rest.json",
+      "sha256": "a6fbdec06f8b771b83f0a86b704e702ff4758b3b831cd78109db0e5460b9eab8"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s2_b1_rest.json",
+      "sha256": "c47fddccb8058648e5ef50436fd13e9999875fcf6684ae87d2e069783ca1d8af"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s2_b2_rest.json",
+      "sha256": "6d87a63de6b54c56c50360d8b136f920133bd94529e06508704b361c0cd029c5"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s2_b3_rest.json",
+      "sha256": "73c4d0dcac3f294322679697cd39e5c2b912822ff9076e9fc7aa67d17ba4d13a"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s2_b4_rest.json",
+      "sha256": "62425ac70a8181c5e2d6936ed6929474984e922c930e3a00ba0589a4894ba192"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s2_b5_rest.json",
+      "sha256": "0cf76877090e49a53a9fc88fc4d4f864f126574959a832d5c7a38f9b6058b6ba"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s2_b6_rest.json",
+      "sha256": "f1cfde7271e330d36e1159c4b57a3ef2bd75bdd3c8ea7e0ffa092c2411ece0e5"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s2_b7_rest.json",
+      "sha256": "2f012892d4b0c10860b2a7cd61e9279a8fd395a0bf871fe48f5b0154cab3b324"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s4_b0_rest.json",
+      "sha256": "c4fe525532ade9d0413e9864527abe1b7d66c4a24aac4ae813701c80eaeb11cd"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s4_b2_rest.json",
+      "sha256": "948a61682d32b437bb68fe550be3e7b9c26763b9847c306c018de9f4463e245d"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s4_b3_rest.json",
+      "sha256": "5844879c67ad1f0bc72a6df7d56595206706784f616f1ae7dfd2b60fc276b6cc"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s4_b4_rest.json",
+      "sha256": "e77a47dfb13bffb7eb19c476fa888b8f1a3c7321e35c94818b7e59da300d68b9"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s4_b5_rest.json",
+      "sha256": "51411ad934e502c6ca3b3d935ddfb56050d8cfd5e919edef183ff79f5e6f49cb"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s4_b6_rest.json",
+      "sha256": "80e1ba0e88ef331d11a927597e59b4ae547f03f1800591c489a0f838ed3605e2"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s4_b7_rest.json",
+      "sha256": "06b20b1f425b45d5a714b755ab3a56672f16458736c75e3ad35c71f7c489d94f"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s6_b1_rest.json",
+      "sha256": "9f6c36723276709f2a6762bd2e011978e3c03501c86fddfdf61ea99853506373"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s6_b2_rest.json",
+      "sha256": "522d54f7bc7054561adbea4d40adb97c2f993dea859ffa616b3ed4e58107c718"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s6_b3_rest.json",
+      "sha256": "f3c71fb6f7a4b98bf657e5dfe020d06777599f2dbfadd700756f23648fb4ff39"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s6_b4_rest.json",
+      "sha256": "3c0290bb2aa30d741856c4d5140a813ada5521086aa1a6f025458c38555092e8"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s6_b5_rest.json",
+      "sha256": "02fb2771d2fb8bf05bb18f7affca58744cb32dfd768a50eff32f73a916c21b07"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s6_b6_rest.json",
+      "sha256": "1699833c96eab79d490fba0248f9ecc41527a333ba952fa20f74ea8b7fb3710c"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/actual_trace223_V_2_s6_b7_rest.json",
+      "sha256": "ec4827c4cd3640bed0441ba5220df5c69b1d3a11e5603a248c71606c5e84b4ee"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/E_-2_s0-9eb592b395f2.json",
+      "sha256": "9eb592b395f2b1f5ca79ed008e9e8e8b2ffa669bb998664221fbbac7f89d48f3"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/E_-2_s2-a8dc53c4f23a.json",
+      "sha256": "a8dc53c4f23ae76a0391c469582de486efc1a9a98737c17e7dc3b5903190e569"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/E_-2_s4-a0eb0cc2f6a4.json",
+      "sha256": "a0eb0cc2f6a4a99fec7091d3ba5cd0eb55124d9523d307282a3c5ed7e73001d7"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/E_-2_s6-c1993eebfb5d.json",
+      "sha256": "c1993eebfb5d83048c1d9856d07401cc5881078a37a6ec9bf61977989e1cc1d5"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/E_2_s0-64b8af180560.json",
+      "sha256": "64b8af18056061c0d2154e44de1bc45f29bfb275298a5d2c7736c010da2dc3ab"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/E_2_s2-2c92c1c2a470.json",
+      "sha256": "2c92c1c2a4703a57c50c768fe9a3ffb4a47fcda9cb62df058e7e67bda894f9c6"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/E_2_s4-95f419aa6bf2.json",
+      "sha256": "95f419aa6bf22e09a26233b784d1c03f72459fb29385b33d4ef8422ba6714bb0"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/E_2_s6-9dc132af35b9.json",
+      "sha256": "9dc132af35b9806c0b840720c6028b8a0f509aa92614caed586ecc5cd14a6773"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/V_-2_s0-421bf82397be.json",
+      "sha256": "421bf82397be149e3db70928adfff1162b338ecd6f573c9afc00dfdbce4ff3da"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/V_-2_s2-70efdc3a2773.json",
+      "sha256": "70efdc3a277306fe37e17cc4b49af2fff663ff0d8d6c21d5972053665a1fab6f"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/V_-2_s4-acc7d9b1461a.json",
+      "sha256": "acc7d9b1461aa24fec6c6f9d0bf07a0f9e0a48509cd98237d26fe9af5c711d4b"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/V_-2_s6-7135b00ffc17.json",
+      "sha256": "7135b00ffc170b68ee6630197c2219ed17457ed47fdfb12e5cee8b0706a1061f"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/V_2_s0-7760f5a7dca9.json",
+      "sha256": "7760f5a7dca9dca877d4e9af2c2bd8ae44aafa461a2e3f2dd20082e250d58711"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/V_2_s2-1882f2ac8493.json",
+      "sha256": "1882f2ac84937150266b5cb5748834fb954ab47175867f5f18344bd7fecaf0cb"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/V_2_s4-7c8f00d8e561.json",
+      "sha256": "7c8f00d8e5617604c1b98ab0d54ed9c79898bac7360e89add6eeef4561e72ba6"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/build_metadata/V_2_s6-6376619b579f.json",
+      "sha256": "6376619b579fbc615c152eb2ce3830e8290cc9eaf338f52c5b975dc4b0ddfc8d"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/tightened_existing.json",
+      "sha256": "ad956071b8d54c13706b99a891721c6b23ed151d260ea5222d8612ba9fbc9152"
+    },
+    {
+      "path": "evidence/executions/20261227/legacy_batch99/spectrum-progress/trace223_full_manifest.json",
+      "sha256": "7ce674f5cadca05fd8e6a774dfb2c9a9294559736fb4127a103ef94f8fb591bc"
+    },
+    {
+      "path": "mathematics/fixed-map/lineJ_d7_twisted_coefficient.md",
+      "sha256": "5f621b74af654114e06ee0025c98438d3ea113df9525db205ea2fa65de1332d3"
+    },
+    {
+      "path": "record/audits/editorial_review_cycle22_20261228/trace223/full-evidence.tar.gz",
+      "sha256": "fe41093d3d2b76dd552d1cc6eac9b8127a2f210af28e49e7cee679865ccd9126"
+    },
+    {
+      "path": "record/audits/editorial_review_cycle22_20261228/trace223/tight-common-intervals.json",
+      "sha256": "ba3fb8e72f68a0a102e543a16d5489831d1ef1868d6443b9ee876a0a7ccab226"
+    },
+    {
+      "path": "record/claims.json",
+      "sha256": "b8ffe19f9948e47cc047a74e5ffe571ba33f6544c4eac66ad1f6a805c86a07f4"
+    }
+  ],
+  "tight_disc_archive_members": [
+    {
+      "tracked_archive_member": "./normal-V_-2_s0_b1_disc-1e-8.json",
+      "sha256": "3347d980b6b2e8621c4ad18054c357f815888e611ea3ea1d7df5ff2948850d01"
+    },
+    {
+      "tracked_archive_member": "./normal-V_-2_s2_b0_disc-1e-8.json",
+      "sha256": "91bebedd201ab59cabd1d340a98f3114070aa5c2e9f635cd057d103fd0334c8b"
+    },
+    {
+      "tracked_archive_member": "./normal-V_-2_s4_b2_disc-1e-8.json",
+      "sha256": "4518b253e79a3d32aa136729865d473a1a1bfc550f0c5ed31122dc9fbc799451"
+    },
+    {
+      "tracked_archive_member": "./normal-V_2_s0_b2_disc-1e-8.json",
+      "sha256": "2db9de5f2c6f4090777aea52c9f5e3c3edaf2f70cc2835e889c987baedda2352"
+    },
+    {
+      "tracked_archive_member": "./normal-V_2_s4_b1_disc-1e-8.json",
+      "sha256": "63d4c0fa88e2659119ef91bfb9001896693aada9d4a01ba3e104eae3c6462760"
+    },
+    {
+      "tracked_archive_member": "./normal-V_2_s6_b0_disc-1e-8.json",
+      "sha256": "e9b181427896722e5e999d3b318f304160fb0b555089da44f75449dfaaeaa8b7"
+    }
+  ],
+  "tight_disc_SHA256SUMS_sha256": "ba8f3f79d78a329bbdc2ab7ef066b1674fa95463bb65fcbad73c7ffc2a9f8cd7",
+  "public_equivalent": "f0d47bd80972c1c29cbc50febaca86871d05db1a"
+}

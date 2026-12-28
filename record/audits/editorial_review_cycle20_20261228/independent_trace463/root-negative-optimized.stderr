@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle20_20261228/independent_trace463/independent_crt.py", line 77, in <module>
+    ck(all((x-y)%p==0 for x,y in zip(H,expected)),f'CRT residue mismatch p={p} P={P} q={q} w={w} v={v}')
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle20_20261228/independent_trace463/independent_crt.py", line 11, in ck
+    if not v: raise ArithmeticError(m)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: CRT residue mismatch p=5 P=5 q=3 w=(1, 0, 1, 1) v=(0, 0, 0, 2)
