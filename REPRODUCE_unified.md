@@ -69,8 +69,8 @@ and [scientific review](record/spectral_research/spectral_final_integration.md).
 Run the scientific-registry, repository and bibliographic metadata audits first.
 Also run render_claim_registry.py --check, render_errata.py --check and
 render_research_views.py --check from computations/maintenance/.
-[The current audit](archive/record/repository_reconciliation_20261020.md) records
-actual execution scope. Dated integration checkers pin their original source
+[The 20 October reconciliation audit](archive/record/repository_reconciliation_20261020.md) records
+execution scope at that historical snapshot. Dated integration checkers pin their original source
 and manuscript hashes; they are not perpetual gates for later revisions.
 
 The canonical editable publication entry point is `manuscript/BGS_unified.tex`. Current registered status is in `record/claims.json` and its generated view; the dated narrative is `record/claim_ledger.md`; the consolidation audit is `record/final_consolidation_audit_20260906.md`.
@@ -89,9 +89,10 @@ python3 computations/verification/circular_dyson_relaxation.py \
 This checks finite normalizations, geometry and prior kernel conventions;
 it is not a Brownian simulation or an asymptotic BGS certificate.
 
-The finite-orbit section has a maintained mathematical source and a generated
-TeX view. Validate it with
-`python computations/maintenance/sync_finite_orbit_section.py --check`.
+The finite-orbit section has a maintained mathematical source and a
+hand-edited TeX-canonical exposition. The legacy command
+`python computations/maintenance/sync_finite_orbit_section.py --check`
+now confirms only the protective SKIP; it does not check equivalence.
 The 22 September proof, audit, source-level Lean kernels and exact finite
 regressions are indexed in `archive/record/integration_20260922.md`.
 
@@ -318,29 +319,30 @@ Build every active Lean module with the version pinned in
 (cd formalization && lake build)
 ```
 
-The six return-law TeX sections are generated from their Markdown proof
-sources. The current generated chapters use Pandoc 3.1.3. Install that
-version for byte-for-byte regeneration, edit those proof sources, then synchronize:
+The six return-law sections, the fixed-map frontier and the finite-orbit
+resonance section are now hand-edited TeX-canonical exposition. Do not
+regenerate them from Markdown: the legacy synchronizers refuse write mode
+to preserve the theorem environments. Reconcile changed mathematical
+statements and hypotheses manually against their proof sources. The
+[generated-source policy](record/generated_sources.json) distinguishes
+these curated TeX files from genuinely generated surfaces.
+
+Use the current CI pin, Pandoc 3.12.1; the legacy return-law synchronizer
+checks that version even in check mode. The 6 October repaired-source build
+with Pandoc 2.17.1.1 and the earlier 3.1.3 renderer are historical. Before
+building, mirror the current CI commands:
 
 ```sh
-python computations/maintenance/sync_return_sections.py
 python computations/maintenance/sync_return_sections.py --check
-```
-
-The fixed-map frontier and finite-orbit resonance sections have separate
-generated TeX views. The 6 October repaired-source build also passed all three
-synchronization checks with Pandoc 2.17.1.1; the fixed-map renderer normalizes
-its narrowly identified table-footer difference from 3.1.3. Pandoc 3.1.11.1
-changes additional heading/anchor output and is not byte-compatible with
-these generated views. A check failure with that version is not evidence
-that the mathematical source changed: use a verified compatible version
-rather than overwriting the generated chapters solely to silence the check.
-Check all three generator families before building:
-
-```sh
 python computations/maintenance/sync_finite_orbit_section.py --check
 python computations/maintenance/sync_fixed_map_section.py --check
+python computations/maintenance/audit_manuscript_references.py --check --strict-labels
 ```
+
+The three legacy synchronization checks report SKIP for the protected
+sections, not a proof of Markdown/TeX agreement. The reference audit checks
+the included TeX source closure, citations and cross-references, not theorem
+validity.
 
 Other included manuscript sections are directly maintained TeX. Build the
 canonical manuscript with pdfLaTeX without writing a generated PDF into the
@@ -378,8 +380,9 @@ microscopic BGS/GOE/COE/GUE universality remains open, and finite certificates
 or obstruction results are not promoted to that theorem.
 
 The machine-readable scientific state is split deliberately:
-`record/claim_ledger.md` controls status,
-`record/claims.json` supplies stable IDs and cross-layer links,
+`record/claims.json` controls registered status and supplies stable IDs and
+cross-layer links; `record/claim_ledger.md` is the dated narrative and does
+not override the registry,
 `literature/external_dependencies.json` pins load-bearing external theorem
 locators, and `environment/runtime-manifest.json` describes the intended
 execution environment. A scientific release should preserve all four.

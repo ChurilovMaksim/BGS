@@ -423,6 +423,27 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_neumann_laguerre_weyl_dense_independent',
     'verify_neumann_native_unbalanced_harmonic_exact_affine_independent',
     'verify_neumann_native_broad_survivor_moving_reduction',
+    # Twelfth bounded review tranche (critical physical cover, finite clock weights and harmonic controls).
+    'replay_native_canonical_high_site_contacts',
+    'replay_native_coordinate_rigidity',
+    'replay_native_rank3_tied_terminal_screen_physical',
+    'replay_native_shadow_monodromy',
+    'replay_native_split_orbit_kloosterman',
+    'replay_native_uniform_force_shadowing',
+    'replay_relinked_grid_partner_prime_masks',
+    'verify_41power_two_clock_weights',
+    'verify_dimension_window_pressure_cap',
+    'verify_growing_native_exterior_sine',
+    'verify_native_all_degree_lie_frame',
+    'verify_native_neutral_one_step_axis',
+    'verify_neumann_fixed_physical_arithmetic_cover',
+    'verify_neumann_fixed_physical_cover_dense_independent',
+    'verify_neumann_gibbs_integral_affine_factor_conditional_regularity',
+    'verify_neumann_heisenberg_harmonic_gauge',
+    'verify_neumann_heisenberg_harmonic_kinetic',
+    'verify_neumann_native_compatible_scalar_deck_symmetry',
+    'verify_neumann_native_harmonic_relative_cdf_independent',
+    'verify_neumann_three_moment_linear',
 })
 
 

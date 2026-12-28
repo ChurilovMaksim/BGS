@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle18_20261228/independent_trace1611/independent_primary_axis.py", line 87, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle18_20261228/independent_trace1611/independent_primary_axis.py", line 58, in main
+    need(actual==(n<=47 or (args.bad_aperture and n==48)),'literal neutral aperture exact threshold')
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle18_20261228/independent_trace1611/independent_primary_axis.py", line 9, in need
+    if not x:raise ArithmeticError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: literal neutral aperture exact threshold

@@ -81,6 +81,11 @@ replaces one native evaluation by two explicit eigen-linear forms modulo 199.
 All six original propositions are retained; two other finite count propositions
 still have their disclosed native evaluation trust boundary.
 
+The [cycle-eighteen finite nonzero level count](../record/audits/editorial_review_cycle18_20261228/lean_gate/torus-level-count-kernel-receipt.json)
+replaces another native evaluation by the exact linear-form bijection and product
+level count modulo 199. All six propositions remain unchanged; the orbit count
+still has its disclosed native trust boundary.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)

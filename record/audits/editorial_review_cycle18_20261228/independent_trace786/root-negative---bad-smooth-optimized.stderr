@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle18_20261228/independent_trace786/independent_two_weights.py", line 93, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle18_20261228/independent_trace786/independent_two_weights.py", line 84, in main
+    need(smooth<(Q(1,10) if args.bad_smooth and n==25 else Q(1,3)),'smooth strict finite upper')
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle18_20261228/independent_trace786/independent_two_weights.py", line 9, in need
+    if not b:raise ArithmeticError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: smooth strict finite upper

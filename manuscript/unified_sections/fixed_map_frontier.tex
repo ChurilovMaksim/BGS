@@ -101150,178 +101150,182 @@ This follows from the unit-coefficient Gauss evaluation and exact character orth
 \setlength{\emergencystretch}{6em}
 \section{Actual equal-holonomy nonpair set fails stable and unstable line porosity, including paired-shift quotients}\label{bgs-1816-actual-equal-holonomy-nonpair-set-fails-stable-and-unstable-line-porosity-including-paired-shift-quotients}
 
-% Historical integration metadata: mandatory exact-head checks remain pending.
 \textbf{Registry:} BGS-TRACE-1816. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
 
-\textbf{Native geometric obstruction, not a quantum counterexample or a bound on the broad monitored gap.} Fixed physical literal tau, actual area-preserving Anosov F on T\ensuremath{{}^2} and its structural conjugacy hF=Lh to the actual hyperbolic integral L, as in TRACE1259/1293/1296. Its actual balanced r=2 zero-total-holonomy classical relation is
-
-\begin{verbatim}
-S = { (x1,x2,y1,y2) : h(x1)+h(x2)-h(y1)-h(y2)=0 in T^2 }.
-\end{verbatim}
-
-It is invariant under F\ensuremath{\times}4. Both primitive holonomy symbols and every integer-loop symbol equal 1 on S, by the true holonomy symbol formula TRACE1296. TRACE1293 supplies a genuine invariant nonpair joining on S with four-distinct endpoints almost surely; TRACE1812 realizes it by actual quantum qualitative common near-modes. The question here is whether the entire S (or iteration-survivor supersets of S) has line porosity on actual stable or unstable coordinates after removing the paired diagonals. It does not. This does \textbf{not} preclude a finer, state-dependent or genuinely quantum FUP, nor a polylogarithmic native gap.
+\textbf{Native geometric obstruction, not a quantum counterexample or a bound on the broad monitored gap.}
+Fix the literal physical coupling \(\tau\), the actual area-preserving Anosov map \(F\) on \(\mathbb T^2\), and its structural conjugacy \(hF=Lh\) to the actual hyperbolic integral \(L\), as in TRACE1259/1293/1296. Its actual balanced \(r=2\) zero-total-holonomy classical relation is
+\[
+S=\{(x_1,x_2,y_1,y_2):h(x_1)+h(x_2)-h(y_1)-h(y_2)=0\ \text{in }\mathbb T^2\}.
+\]
+It is invariant under \(F^{\times4}\). Both primitive holonomy symbols and every integer-loop symbol equal \(1\) on \(S\), by the holonomy symbol formula TRACE1296. TRACE1293 supplies an invariant nonpair joining on \(S\) with four-distinct endpoints almost surely; TRACE1812 realizes it by actual quantum qualitative common near-modes. The question is whether the entire \(S\) (or iteration-survivor supersets of \(S\)) has line porosity on actual stable or unstable coordinates after removing the paired diagonals. It does not. This does not preclude a finer, state-dependent or genuinely quantum FUP, nor a polylogarithmic native gap.
 
 \subsection{1. Stable and unstable actual leaf slices away from all coincidences}\label{bgs-1816-stable-and-unstable-actual-leaf-slices-away-from-all-coincidences}
 
-Take any point z=(x1,x2,y1,y2) in S with four distinct coordinates. Such points exist by TRACE1293 (or begin with any three generic conjugacy coordinates and choose the fourth by the exact equation). Choose four disjoint open physical disks around those coordinates, so a sufficiently small product neighborhood V of z is separated positively from every coordinate coincidence. Fix either stable or unstable direction, with real eigenvector v of L in that direction. On a sufficiently small signed interval around t=0 define an exact curve in S by
+Take any point \(z=(x_1,x_2,y_1,y_2)\in S\) with four distinct coordinates. Such points exist by TRACE1293, or by beginning with three generic conjugacy coordinates and choosing the fourth by the exact equation. Choose four disjoint open physical disks around those coordinates, so a sufficiently small product neighborhood \(V\) of \(z\) is separated positively from every coordinate coincidence. Fix either stable or unstable direction, with real eigenvector \(v\) of \(L\) in that direction. On a sufficiently small signed interval about \(t=0\) define the curve
+\begin{equation*}
+\begin{aligned}
+x_1(t)&=h^{-1}(h(x_1)+tv),&
+x_2(t)&=h^{-1}(h(x_2)-tv),\\
+y_1(t)&=y_1,& y_2(t)&=y_2.
+\end{aligned}
+\tag{1}
+\end{equation*}
+The torus additions are exact and the two signed variations cancel, so \(S\) contains the whole curve. Continuity and small \(t\) keep it in \(V\), uniformly away from the paired loci. Crucially this is also a curve in the actual local product stable leaf, or in the actual local product unstable leaf if \(v\) is unstable. Indeed for stable \(v\) the \(L^j\)-distance between the corresponding original and shifted conjugacy coordinate tends to zero as \(j\to+\infty\), and is uniformly small at all \(j\ge0\) when \(|t|\) is small. Uniform continuity of \(h^{-1}\) and conjugacy give the analogous smallness for \(F\) at all forward dates. The local stable manifold characterization therefore places the shifted points on the true local \(C^1\) stable arcs, rather than a different recurrent branch of the global stable leaf. Use negative dates for the unstable case. This uses only the native Anosov/structural stability input of TRACE1259, not smoothness of \(h\).
 
-\begin{verbatim}
-x1(t)=h^{-1}(h(x1)+t v),
-x2(t)=h^{-1}(h(x2)-t v),
-y1(t)=y1, y2(t)=y2.                                          (1)
-\end{verbatim}
+Choose one-dimensional oriented arclength coordinates on all four actual local arcs, with origins at the original points. In each of the first two arcs the path is continuous and injective for \(t\) in a small interval, since there is no wrap along the small line and \(h^{-1}\) is a homeomorphism. Its arclength coordinate is strictly monotone. Reverse either orientation if necessary and restrict \(t\) to a nondegenerate compact subinterval, so that the first two coordinate functions \(a(t),b(t)\) are both strictly increasing and continuous. The incoming coordinates are constant. The sum \(s(t)=a(t)+b(t)\) is a continuous strictly increasing parameter. Reparametrizing by \(s\) gives the exact curve
+\begin{equation*}
+c(s)=(A(s),B(s),0,0),\qquad A(s)+B(s)=s. \tag{2}
+\end{equation*}
+Both reparametrized functions are increasing; if \(s'<s\), each nonnegative increment \(A(s)-A(s')\), \(B(s)-B(s')\) is at most \(s-s'\). Thus each is \(1\)-Lipschitz. This is a nonconstant Lipschitz rectifiable curve in actual product leaf coordinates, not merely a line in a potentially singular \(h\)-chart. At all common interior differentiability points of \(A,B\) (almost every \(s\), by the one-dimensional Lipschitz differentiation theorem), \(A',B'\ge0\) and \(A'+B'=1\), so \(|c'|\ge1/\sqrt2\). In the original oriented stable coordinates, the signs may change but the same norm bound holds.
 
-Torus addition is exact; the two signed variations cancel, so S contains the whole curve. Continuity and small t keep it in V, uniformly away from the paired loci. Crucially this is also a curve in the \textbf{actual local product stable leaf}, or actual local product unstable leaf if v is unstable. Indeed for stable v the L\^{}j distance between the corresponding original and shifted h-coordinate tends to zero as j\ensuremath{\to}+infinity, and is uniformly small at all j\ensuremath{\ge}0 when \textbar t\textbar{} is sufficiently small. Uniform continuity of h\^{}\{-1\}, and conjugacy, give the analogous smallness for F at all forward dates. The local stable manifold characterization therefore places the shifted points on the true local C\^{}1 stable arcs, rather than a different recurrent branch of the global stable leaf. Use negative dates for the unstable case. This uses only the native Anosov/structural stability input already in TRACE1259, not smoothness of h.
-
-Choose one-dimensional oriented arclength coordinates on all four actual local arcs, with origins at the original points. In each of the first two arcs the path is continuous and injective for t in a small interval (no torus wrap along the small line and h\^{}\{-1\} is a homeomorphism). Its arclength coordinate is strictly monotone. Reverse either orientation if necessary and restrict t to a nondegenerate compact subinterval, so the first two coordinate functions a(t),b(t) are both strictly increasing and continuous. The incoming coordinates are constant. The sum s(t)=a(t)+b(t) is a continuous strictly increasing parameter. Reparametrize by s, obtaining an exact curve
-
-\begin{verbatim}
-c(s)=(A(s),B(s),0,0),    A(s)+B(s)=s.                         (2)
-\end{verbatim}
-
-Both reparametrized functions are increasing; for s'\textless s, each nonnegative increment A(s)-A(s'), B(s)-B(s') is at most s-s'. Thus each is 1-Lipschitz. This is a nonconstant Lipschitz rectifiable curve in actual product leaf coordinates; it is not merely a line in a potentially singular h-chart. At all common differentiability points of A and B in the interior (almost every s, the elementary one-dimensional Lipschitz differentiation theorem), derivatives are nonnegative and A'+B'=1, so \textbar c'\textbar\ensuremath{\ge}1/sqrt2. In standard oriented stable coordinates prior to reversing either orientation the signs may change, and the same norm bound holds.
-
-The local conclusions hold inside every sufficiently small product neighborhood of any four-distinct S point, for each direction separately. They do not assert that a particular measure on S, or a particular native quantum state, has full support along one of these curves.
+The local conclusions hold inside every sufficiently small product neighborhood of any four-distinct \(S\) point, for each direction separately. They do not assert that a particular measure on \(S\), or a particular native quantum state, has full support along one of these curves.
 
 \subsection{2. Failure of Euclidean line porosity at arbitrarily small scales}\label{bgs-1816-failure-of-euclidean-line-porosity-at-arbitrarily-small-scales}
 
-Write E for a coordinate version of the chosen local leaf slice (or any superset), containing c from (2). Let s0 be an interior differentiability point with derivative w=c'(s0)\ensuremath{\ne}0. Differentiability implies
+Let \(E\) be a coordinate version of the chosen local leaf slice (or any superset), containing \(c\) from (2). Take an interior differentiability point \(s_0\) with derivative \(w=c'(s_0)\ne0\). Differentiability implies
+\begin{equation*}
+\sup_{|u|\le r/(2|w|)}
+|c(s_0+u)-c(s_0)-uw|=o(r),\qquad r\to0. \tag{3}
+\end{equation*}
+Indeed the definition of derivative bounds the error by \(\varepsilon|u|\) for all sufficiently small \(u\), not just for a sequence; the supremum is at most \(\varepsilon r/(2|w|)\). Consider the centered Euclidean tangent segment
+\[
+I_r=\{c(s_0)+uw: |u|\le r/(2|w|)\}
+\]
+of exact length \(r\). For each point of \(I_r\) the corresponding curve point \(c(s_0+u)\) lies in \(E\) at distance \(o(r)\), uniformly on the segment. Given any fixed porosity constant \(\nu>0\), for all sufficiently small \(r\), every radius-\(\nu r\) open ball centered on \(I_r\) intersects \(E\). Consequently \(E\) fails \(\nu\)-line-porosity at every sufficiently small scale. In a bounded coordinate chart the segment stays inside the chart for small \(r\). The conclusion persists under any \(C^1\) coordinate diffeomorphism of the leaf: composition with the Lipschitz curve is locally Lipschitz and carries a nonzero derivative to a nonzero derivative. In particular changing from arclength to ordinary smooth local coordinates does not restore line porosity.
 
-\begin{verbatim}
-sup_{|u|<=r/(2|w|)} |c(s0+u)-c(s0)-uw| = o(r),  r->0.         (3)
-\end{verbatim}
-
-Indeed the definition of derivative bounds the error by epsilon \textbar u\textbar{} for every sufficiently small u, not just for a sequence; the supremum obeys epsilon r/(2\textbar w\textbar). Consider the centered Euclidean tangent segment I\_r=\{c(s0)+uw: \textbar u\textbar\ensuremath{\le}r/(2\textbar w\textbar)\} of exact length r. For each p\ensuremath{\in}I\_r the corresponding curve point c(s0+u) belongs to E and lies at distance o(r) uniformly on the segment. Given ANY fixed porosity constant nu\textgreater0, for every sufficiently small r every radius-nu*r open ball with center on I\_r intersects E. Consequently E fails nu-line-porosity at every sufficiently small r. In a bounded coordinate chart the segment stays inside the chart for small r. The conclusion persists under any C\^{}1 coordinate diffeomorphism of the leaf (composition of a Lipschitz curve with a locally C\^{}1 map is Lipschitz, and its nonzero derivative is sent to a nonzero derivative); in particular changing from arclength to ordinary smooth local coordinates does not restore line porosity.
-
-The same conclusion holds for any coordinate projection of a larger trapped/survivor set that restricts to an injective smooth local chart of the selected product leaf, since it contains this same projected curve. A fixed sufficiently small collar excising all coordinate coincidences does not help: V and its compact subcurve already have positive distance to those loci. All finite intersections of relaxed total-holonomy constraints along any signed time dates contain S, by invariance and exact symbol values. Moreover the actual ordinary broad total aperture of TRACE1603 contains S with fixed strict classical buffer, by the uniform near-identity h displacement in TRACE1259/1286/1317; sum four displacements (cf.~TRACE1812 §7). Hence finite monitored classical survivor supersets under this aperture also fail this direct line-porosity check after restricting to the chosen local product stable or unstable leaf. No operator-symbol propagation estimate at growing dates is asserted here.
+The same conclusion holds for any coordinate projection of a larger trapped/survivor set that restricts to an injective smooth local chart of the selected product leaf, since its image contains this projected curve. A fixed sufficiently small collar excising all coordinate coincidences does not help: \(V\) and its compact subcurve already have positive distance to those loci. All finite intersections of relaxed total-holonomy constraints along any signed time dates contain \(S\), by invariance and exact symbol values. Moreover the actual ordinary broad total aperture of TRACE1603 contains \(S\) with a fixed strict classical buffer, by the uniform near-identity \(h\)-displacement of TRACE1259/1286/1317; sum four displacements (cf.\ TRACE1812, Section 7). Finite monitored classical survivor supersets under this aperture therefore fail this direct line-porosity check after restriction to the chosen local product stable or unstable leaf. No operator-symbol propagation estimate at growing dates is asserted.
 
 \subsection{3. Quotient by paired common-shift directions does not automatically repair the obstruction}\label{bgs-1816-quotient-by-paired-common-shift-directions-does-not-automatically-repair-the-obstruction}
 
-In the above local product leaf coordinates let E\_out=R\ensuremath{{}^2}\ensuremath{\times}\{0\}\ensuremath{{}^2}. The curve has variable coordinates only in E\_out. Consider either formal opposite-sign paired common-shift subspace
-
-\begin{verbatim}
-D_id={(a,b,a,b):a,b real},  D_swap={(a,b,b,a):a,b real}.
-\end{verbatim}
-
-Both intersect E\_out trivially. The quotient map R\ensuremath{{}^4}\ensuremath{\to}R\ensuremath{{}^4}/D (or any linear realization of that quotient in R\ensuremath{{}^2}) is therefore injective on E\_out, and its derivative is bounded below there by a fixed positive singular value. Thus the quotient image of (2) is still a nonconstant Lipschitz curve with nonzero derivative at almost every parameter (including one fixed interior point). Apply (3) after the quotient: these quotient images still fail nu-line-porosity for every fixed nu at every sufficiently small scale. The same proof applies to quotient by just common four-leg shift, or to any linear projection whose kernel meets E\_out trivially. More generally a local C\^{}1 projection whose differential is injective on E\_out along the compact curve has this property. This is a statement about these specified coordinate projections, not a claim that all nonlinear symplectic reductions or all possible directional FUP hypotheses fail. The two paired-shift subspaces use consistent local arclength orientations; reversing one or any leg only conjugates the formula by signs and leaves injectivity on E\_out intact.
+In the local product leaf coordinates put \(E_{\mathrm{out}}=\mathbb R^2\times\{0\}^2\). The curve varies only in \(E_{\mathrm{out}}\). Consider either formal opposite-sign paired common-shift subspace
+\[
+D_{\mathrm{id}}=\{(a,b,a,b):a,b\in\mathbb R\},\qquad
+D_{\mathrm{swap}}=\{(a,b,b,a):a,b\in\mathbb R\}.
+\]
+Both meet \(E_{\mathrm{out}}\) only at \(0\). More explicitly, on the outgoing plane with Euclidean norm, the orthogonal projection to either paired-shift orthogonal complement sends \((a,b,0,0)\) to a vector of squared norm \((a^2+b^2)/2\); for the common four-leg shift the squared norm equals \(a^2+b^2-(a+b)^2/4\ge(a^2+b^2)/2\). Thus a normalized arclength-sum tangent of squared norm at least \(1/2\) has quotient squared norm at least \(1/4\). The quotient map \(\mathbb R^4\to\mathbb R^4/D\), or any linear realization of that quotient in \(\mathbb R^2\), is thus injective on \(E_{\mathrm{out}}\), with a fixed positive lower singular value there. The quotient image of (2) is still a nonconstant Lipschitz curve with nonzero derivative at almost every parameter (including one fixed interior point). Applying (3) after quotienting proves that these images still fail \(\nu\)-line-porosity for every fixed \(\nu\) at every sufficiently small scale. The same proof applies to quotient by just common four-leg shift, or to any linear projection whose kernel meets \(E_{\mathrm{out}}\) trivially. More generally a local \(C^1\) projection with differential injective on \(E_{\mathrm{out}}\) along the compact curve has this property. This concerns these specified coordinate projections, not all nonlinear symplectic reductions or all directional FUP hypotheses. The two paired-shift subspaces use consistent local arclength orientations; reversing one or any leg only conjugates the formulas by signs and leaves injectivity on \(E_{\mathrm{out}}\) intact.
 
 \subsection{4. Primary source check and exact limit of the inference}\label{bgs-1816-primary-source-check-and-exact-limit-of-the-inference}
 
-Alex Cohen, \emph{Fractal uncertainty in higher dimensions}, Annals of Mathematics 202 (2025), 265--307, publisher https://annals.math.princeton.edu/2025/202-1/p04 ; primary preprint arXiv:2305.05022v2, 5 Oct 2024, pp.1--2, precise §1.2 definition and Theorem 1.1 at https://arxiv.org/pdf/2305.05022v2 . Theorem 1.1 assumes ball porosity of one spatial set from h to 1 and line porosity of the other (frequency-scaled) set from 1 to h\^{}-1, with a uniform porosity constant; it obtains a power-saving Fourier uncertainty bound. Scaling the frequency set by h converts its hypothesis to uniform line porosity over the same shrinking spatial scales. The current proof gives exact counterexamples to this \textbf{geometric hypothesis} for full native S slices on both sides. Since a single tangent-segment violation at any fixed sufficiently small r lies inside the shrinking scale range eventually, no uniform constants over semiclassical scales follow. It does not deny the theorem's conclusion for more selective sets or non-Fourier propagators. Cohen's published argument is not used as a load-bearing lemma of our geometric proof.
+Alex Cohen, \emph{Fractal uncertainty in higher dimensions}, Annals of Mathematics 202 (2025), 265--307, \url{https://annals.math.princeton.edu/2025/202-1/p04}; primary preprint arXiv:2305.05022v2, 5 October 2024, pp.\ 1--2, Section 1.2 and Theorem 1.1 at \url{https://arxiv.org/pdf/2305.05022v2}. The theorem assumes ball porosity of one spatial set from \(h\) to \(1\) and line porosity of the other (frequency-scaled) set from \(1\) to \(h^{-1}\), with a uniform porosity constant; it obtains a power-saving Fourier uncertainty bound. Here the symbol \(h\) in the theorem's scale interval denotes the semiclassical parameter, not the conjugacy of this section. Scaling the frequency set by that parameter converts its hypothesis to uniform line porosity over the same shrinking spatial scales. The current proof gives exact counterexamples to this geometric hypothesis for full native \(S\) slices on both sides. Since a single tangent-segment violation at any fixed sufficiently small \(r\) lies inside the shrinking scale range eventually, no uniform constants over semiclassical scales follow. This does not deny the theorem's conclusion for more selective sets or non-Fourier propagators. Cohen's published proof is not used as a load-bearing lemma of our geometric argument.
 
-Dyatlov and Jézéquel, \emph{Semiclassical Measures for Higher-Dimensional Quantum Cat Maps}, Annales Henri Poincaré 25 (2024), 1545--1605, DOI 10.1007/s00023-023-01309-x, https://link.springer.com/article/10.1007/s00023-023-01309-x , abstract and Theorem 1.1: the uniform full-support theorem relies on unique simple dominant eigenvalue and irreducible rational characteristic polynomial. The direct four-arm signed product of our same L has repeated expanding eigenvalues and reducible characteristic polynomial, and the actual F is nonlinear. Those hypotheses cannot be inherited by tensorization. Jin, A. Zhang and H. Zhang, arXiv:2606.23160v1, \emph{Anisotropic 2D FUP and quantum open baker's map}, 22 June 2026, https://arxiv.org/html/2606.23160v1 , Theorems 1.2, 1.5, 1.6 require specific Bedford--McMullen alphabet/anisotropic hypotheses in two dimensions; we do not claim a counterexample to these or any restricted-direction anisotropic theorem. The actual four-arm geometry above directly excludes the undifferentiated all-lines assumption; it does not check every anisotropic directional condition.
+Dyatlov and Jézéquel, \emph{Semiclassical Measures for Higher-Dimensional Quantum Cat Maps}, Annales Henri Poincaré 25 (2024), 1545--1605, DOI \url{https://doi.org/10.1007/s00023-023-01309-x}, abstract and Theorem 1.1: the hypotheses include a unique simple dominant eigenvalue and irreducible rational characteristic polynomial. The direct four-arm signed product of our same \(L\) has repeated expanding eigenvalues and reducible characteristic polynomial, and the actual \(F\) is nonlinear. Those hypotheses cannot be inherited by tensorization. Jin, A.\ Zhang and H.\ Zhang, \emph{Anisotropic 2D FUP and quantum open baker's map}, arXiv:2606.23160v1, 22 June 2026, \url{https://arxiv.org/html/2606.23160v1}, Theorems 1.2, 1.5, 1.6 require specific Bedford--McMullen alphabet/anisotropy hypotheses in two dimensions; we do not claim a counterexample to these or any restricted-direction anisotropic theorem. The actual four-arm geometry directly excludes the undifferentiated all-lines assumption; it does not check every anisotropic directional condition.
 
-\textbf{Boundary.} The proof is entirely on actual classical leaf geometry and uses only fixed conjugacy and Anosov manifolds. TRACE1812's nonpaired quantum qualitative realization independently explains why excluding every nonpaired point by fixed-symbol positivity would be false. But the geometric curve need not carry the specific joining, and no quantum wavefunction concentration on that curve with a quantitative defect follows. A successful direct native FUP would need additional quantitative, state-dependent exclusions, a different operator/nonlinear phase mechanism, or a genuinely proved transverse reduction that removes these actual rectifiable subcurves without forcing an unproved pair-clock localization. No growing-frame estimate, polylog monitored half-gap, fixed-tau microscopic limit or BGS resolution is claimed.
+\textbf{Boundary.} The proof is entirely on actual classical leaf geometry and uses only fixed conjugacy and Anosov manifolds. TRACE1812's nonpaired quantum qualitative realization independently explains why excluding every nonpaired point by fixed-symbol positivity would be false. But the geometric curve need not carry the specific joining, and no quantum wavefunction concentration on that curve with a quantitative defect follows. A successful direct native FUP would need additional quantitative, state-dependent exclusions, a different operator/nonlinear phase mechanism, or a genuinely proved transverse reduction that removes these actual rectifiable subcurves without forcing an unproved pair-clock localization. No growing-frame estimate, polylogarithmic monitored half-gap, fixed-\(\tau\) microscopic limit or BGS resolution is claimed.
+
 \endgroup
 
 \begingroup
 \setlength{\emergencystretch}{6em}
 \section{Actual logarithmic nonpair broad quasimodes with diffuse angle marginals and polynomial operator-Schmidt rank}\label{bgs-1817-actual-logarithmic-nonpair-broad-quasimodes-with-diffuse-angle-marginals-and-polynomial-operator-schmidt-rank}
 
-% Historical integration metadata: mandatory exact-head checks remain pending.
 \textbf{Registry:} BGS-TRACE-1817. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
 
-\textbf{Candidate new quantitative upper construction at the literal fixed physical map, not a higher-copy gap or pin law.} On N=41\^{}n, tau=10\^{}-80, actual physical U\_N, actual fixed integer holonomies W\_l(0), and actual balanced degree-two Q=Ad(U\_N\ensuremath{\otimes}U\_N), use the atomless equal-sum invariant joining \ensuremath{\nu} of TRACE1293 and the fixed physical broad P mask of TRACE1603. The route realization result \nolinkurl{native-quantum-nonpair-joining-near-charge-realization.md} SHA7ec1ecb2\ldots{} realizes \ensuremath{\nu} with exact same-sign quantum marginals but gives no rate. Its signed-route polynomial rank companion SHA7e6c6024\ldots{} strengthens the rank but still no rate. Here a different construction --- finite sine filter of the exact quantum propagation of a Gaussian packet ensemble drawn from \ensuremath{\nu} --- gives \textbf{joint residual O(1/log N), one-leg quantum marginals flat, polynomial effective operator-Schmidt rank, positive nonpair Husimi limit, and actual true hard broad complementary quasimode at common phase 1}. It does NOT give exact/trace-flat same-sign pair quantum marginals for the selected pure state, or an exact simultaneous near-charge and broad projection preserving the rate. It does not show o(1/log N) total defects, and is consistent with a polylogarithmic broad half-gap. No fixed-pinned BGS law.
+\textbf{Quantitative construction at the literal fixed physical map, not a higher-copy gap or pin law.} On \(N=41^n\), \(\tau=10^{-80}\), with actual physical \(U_N\), actual fixed integer holonomies \(W_l(0)\), and balanced degree-two \(Q=\operatorname{Ad}(U_N\otimes U_N)\), use the atomless equal-sum invariant joining \(\nu\) of TRACE1293 and the fixed physical broad \(P\) mask of TRACE1603. The preceding route realization result realizes \(\nu\) with exact same-sign quantum marginals but gives no rate. Its signed-route polynomial-rank companion strengthens the rank but still gives no rate. Here a different construction, a finite sine filter of the exact quantum propagation of a Gaussian packet ensemble drawn from \(\nu\), gives joint residual \(O(1/\log N)\), flat one-leg quantum marginals in the limit, polynomial effective operator-Schmidt rank, positive nonpair Husimi limit, and a true hard broad complementary quasimode at common phase \(1\). It does not give exact or trace-flat same-sign pair quantum marginals for the selected pure state, or an exact simultaneous near-charge and broad projection preserving the rate. It does not show \(o(1/\log N)\) total defects, and is consistent with a polylogarithmic broad half-gap. No fixed-pinned BGS law follows.
 
 \subsection{1. Statement}\label{bgs-1817-statement}
 
-Let Q=U\_N\ensuremath{\otimes}U\_N\ensuremath{\otimes}overline U\_N\ensuremath{\otimes}overline U\_N in the vectorized physical space of four endpoints (ordinary unit-vector Hilbert norm); R\_l=W\_l\ensuremath{\otimes}W\_l\ensuremath{\otimes}overline W\_l\ensuremath{\otimes}overline W\_l. P is the hard projection onto true ordinary Weyl total labels in the zero-centered broad adapted ball G of radius 2048 tau N, and \ensuremath{\Pi} the Haar-invariant projection onto span\{I,Swap\} in the vectorized convention. There exist deterministic unit vectors X\_N\ensuremath{\perp}\ensuremath{\Pi}, P X\_N=X\_N, constants c,C,\ensuremath{\gamma}\textgreater0, such that
+In the vectorized physical space of four endpoints with ordinary Hilbert norm put
+\[
+Q=U_N\otimes U_N\otimes\bar U_N\otimes\bar U_N,\qquad
+R_l=W_l\otimes W_l\otimes\bar W_l\otimes\bar W_l,
+\]
+where \(W_l=W_l(0)\). Let \(P\) be the hard projection onto true ordinary Weyl total labels in the zero-centered broad adapted ball \(G\) of radius \(2048\tau N\); \(\Pi\) is the Haar-invariant projection onto \(\operatorname{span}\{I,\mathrm{Swap}\}\) in the vectorized convention. There exist deterministic unit vectors \(X_N\perp\operatorname{ran}\Pi\), \(PX_N=X_N\), and constants \(c,C,\gamma>0\), such that
+\begin{equation*}
+\begin{aligned}
+\|(Q-I)X_N\|&\le C/\log N,\qquad
+\|(PQP-I)X_N\|\le C/\log N,\\
+\sup_{|l|_\infty\le N^a}\|(R_l-I)X_N\|&\le C N^{-\gamma}
+\quad\text{for some fixed }a>0.
+\end{aligned}\tag{1}
+\end{equation*}
+In addition, for the actual broad compression \(A=PQP|_E\) with \(E=\operatorname{ran}P\cap(\operatorname{ran}\Pi)^\perp\),
+\begin{equation*}
+\sup_{0\le d\le2H}\|A^dX_N-Q^dX_N\|=O(N^{-\gamma}),\qquad
+\inf_{0\le d\le2H}\|A^dX_N\|=1-o(1),\tag{1a}
+\end{equation*}
+where \(H=\lfloor c\log N\rfloor\) (constants can be decreased). Every single physical endpoint marginal of \(X_N\) tends in trace norm to \(I/N\). Its full four-endpoint Husimi probability converges to the actual atomless invariant \(\nu\), which has same-sign pair area-product classical marginals and four-distinct endpoints almost surely. In either opposite-sign pairing \(A\mid C\) into two one-copy adjoint operator spaces, the pre-broad-projection Gaussian-filtered unit vector has largest operator-Schmidt density eigenvalue at most \(C(\log N)^2/N\). The vector \(X_N\) itself differs from that vector by \(O(N^{-\gamma})\), hence for any rank-\(k\) subspace in either pair factor the selected marginal mass is bounded by
+\begin{equation*}
+Ck(\log N)^2/N+O(N^{-\gamma}).\tag{2}
+\end{equation*}
+Consequently its exact Schmidt rank is at least \(cN/(\log N)^2\); the entropy divided by \(\log N\) has lower limit at least \(1\); all but \(o(1)\) of the mass is outside any subspace of rank \(o(N/(\log N)^2)\). No comparable inverse-power largest-eigenvalue bound at the \(N^{-1}\) scale is claimed after the broad projection, although (2) with \(k=1\) remains a vanishing power bound.
 
-\begin{verbatim}
-||(Q-I)X_N|| <= C/log N,
-||(PQP-I)X_N|| <= C/log N,
-sup_{|l|_infinity<=N^a} ||(R_l-I)X_N|| <= C N^-gamma for some fixed a>0,     (1)
-\end{verbatim}
+There is also a logarithmic Fourier window of width \(J_N=\lfloor c\log N\rfloor\) in each of the four individual Floquet date indices. For every tuple \(a_1,a_2,b_1,b_2\) with \(|a_i|,|b_i|\le J_N\) and not all equal, the corresponding angle distribution of \(X_N\) has Fourier coefficient \(O(N^{-\gamma})\). In particular all fixed coefficients tend to those of Haar on the additive zero hyperplane (the all-equal fixed dates have value tending to \(1\) by (1)); each individual paired-clock phase law has arc cap \(O(1/\log N)\), uniformly on arcs of width \(O(1/\log N)\). This is only this explicit logarithmic Fourier window, not a microscopic-angle quantitative law. Repeated-label and exact stationary mass tend to zero, but projection away from these exact charges is not asserted to preserve (1). The Haar projection \(\Pi\) itself was removed at inverse-power cost.
 
-In addition, for the actual broad compression A=PQP restricted to E=ran P\ensuremath{\cap}\ensuremath{\Pi}\^{}\ensuremath{\perp},
-
-\begin{verbatim}
-sup_{0<=d<=2H} ||A^d X_N-Q^d X_N|| = O(N^-gamma),
-inf_{0<=d<=2H} ||A^d X_N|| = 1-o(1),                                  (1a)
-\end{verbatim}
-
-where H=floor(c log N) (all constants can be decreased). Every single physical endpoint marginal of X\_N tends in trace norm to I/N. Its full four-endpoint Husimi probability converges to the actual atomless invariant \ensuremath{\nu}, which has same-sign pair area-product classical marginals and all four endpoints distinct almost surely. In either opposite-sign pairing A\textbar C into two one-copy adjoint operator spaces, the pre-broad-projection Gaussian-filtered unit vector has largest operator-Schmidt density eigenvalue \ensuremath{\le}C(log N)\ensuremath{{}^2}/N; X\_N itself differs from that vector by O(N\^{}-\ensuremath{\gamma}), hence for any rank-k subspace in either pair factor the selected marginal mass is bounded by
-
-\begin{verbatim}
-C k(log N)^2/N + O(N^-gamma).                                (2)
-\end{verbatim}
-
-Consequently actual exact Schmidt rank\ensuremath{\ge}c N/(log N)\ensuremath{{}^2}, entropy liminf/log N\ensuremath{\ge}1, and all but o(1) mass outside any rank o(N/(log N)\ensuremath{{}^2}). No comparable inverse-power \emph{largest} eigenvalue bound at the N\^{}-1 scale is claimed after the broad projection, although (2) with k=1 remains a vanishing power bound.
-
-There is also a logarithmic Fourier window of width J\_N=floor(c log N) in each of the four individual Floquet date indices: for every tuple a\_1,a\_2,b\_1,b\_2 with \textbar a\_i\textbar,\textbar b\_i\textbar\ensuremath{\le}J\_N which is \textbf{not all equal}, the corresponding angle distribution of X\_N has Fourier coefficient O(N\^{}-\ensuremath{\gamma}). In particular all fixed coefficients tend to those of Haar on the additive zero hyperplane (the all-equal fixed dates have value\ensuremath{\to}1 by (1)); each individual paired-clock phase law has arc cap O(1/log N) uniformly arcs of width O(1/log N). This is only this explicit logarithmic Fourier window, not a microscopic-angle quantitative law. Repeated-label and exact stationary mass tend zero, but projection away from these exact charges is not asserted to preserve (1). The Haar projection \ensuremath{\Pi} itself was removed at inverse-power cost.
-
-There is a separate \textbf{linear high-dimensional near-lossless subspace} S\_N\ensuremath{\subset}ran P\ensuremath{\cap}\ensuremath{\Pi}\^{}\ensuremath{\perp}, dim S\_N\ensuremath{\ge}c N\ensuremath{{}^2}/log N, on which every unit vector V satisfies
-
-\begin{verbatim}
-||(Q-I)V||<=C/log N,
-sum_{|l|_infinity<=N^a}||(R_l-I)V||^2<=C N^-gamma,
-||(PQP)^{2H}V||^2>=1-C N^-gamma.                               (2a)
-\end{verbatim}
-
-Here a\textgreater0 may be chosen smaller than in any earlier individual estimate. Thus at least c N\ensuremath{{}^2}/log N singular values of the genuine complementary monitor at clock 2H are \ensuremath{\ge}1\ensuremath{-}C N\^{}-\ensuremath{\gamma}. It does NOT assert every vector of S\_N has the particular diffuse Husimi limit or flat marginals; the individually selected X\_N does. Both (1a) and (2a) use the positive quantitative time-uniform covariance leakage estimate, not the weaker residual telescope alone. They give almost lossless complementary survival at a fixed positive multiple of log N and rule out any half-time o(log N). This is consistent with desired stronger half-gap at some polylogarithmic time, and does not imply it fails. TRACE1286 already gave actual localized nonpair logarithmic pseudospectra; the new features here are the full diffuse actual invariant joining, all one-leg flat quantum densities, polynomial operator-Schmidt spread, and high-dimensional near-lossless singular rank at the same logarithmic scale.
+There is a separate linear high-dimensional near-lossless subspace \(S_N\subset E\), of dimension at least \(cN^2/\log N\), on which every unit vector \(V\) satisfies
+\begin{equation*}
+\begin{aligned}
+\|(Q-I)V\|&\le C/\log N,\\
+\sum_{|l|_\infty\le N^a}\|(R_l-I)V\|^2&\le C N^{-\gamma},\\
+\|(PQP)^{2H}V\|^2&\ge1-CN^{-\gamma}.
+\end{aligned}\tag{2a}
+\end{equation*}
+Here \(a>0\) may be smaller than in any earlier individual estimate. Thus at least \(cN^2/\log N\) singular values of the genuine complementary monitor at clock \(2H\) are at least \(1-CN^{-\gamma}\). It is not asserted that every vector of \(S_N\) has the particular diffuse Husimi limit or flat marginals; the individually selected \(X_N\) does. Both (1a) and (2a) use the positive quantitative time-uniform covariance leakage estimate, not the weaker residual telescope alone. They give almost lossless complementary survival at a fixed positive multiple of \(\log N\) and rule out any half-time \(o(\log N)\). This is consistent with a stronger half-gap at some polylogarithmic time, and does not imply it fails. TRACE1286 already gave actual localized nonpair logarithmic pseudospectra. The new features here are the full diffuse actual invariant joining, all one-leg flat quantum densities in the limit, polynomial operator-Schmidt spread, and high-dimensional near-lossless singular rank at the same logarithmic scale.
 
 \subsection{2. Explicit fixed small logarithmic cutoff scale and true quantum packet localization}\label{bgs-1817-explicit-fixed-small-logarithmic-cutoff-scale-and-true-quantum-packet-localization}
 
-We spell out the rate estimates so no quantitative tower or Egorov is assumed beyond the established finite-symbol physical calculus. Let F be the literal smooth invertible physical map in state orientation, with hF=Lh and near-identity structural conjugacy h. Both h,h\^{}-1 have a fixed Hölder exponent \ensuremath{\alpha}\textgreater0 and bounded Hölder constants, as proved in TRACE1306 (two-ended hyperbolic argument). Decrease \ensuremath{\alpha} if necessary so \ensuremath{\alpha}\ensuremath{\le}1. Let \ensuremath{\Lambda}\ensuremath{\ge}2 bound both signed Lipschitz constants of F. The true normalized Gaussian coherent grid \ensuremath{\psi}\_w, w\ensuremath{\in}N\^{}-1 mesh, has coherent resolution N\^{}-1\ensuremath{\sum}\_w \textbar \ensuremath{\psi}\_w\textgreater\textless \ensuremath{\psi}\_w\textbar=I and centered ambiguity squared moment O(N) in Weyl lattice labels, hence physical coherent localization second moment O(N\^{}-1). These are actual finite frame inputs of TRACE1296, not an independent semiclassical approximation.
+We specify the rate estimates so that no quantitative tower or Egorov is assumed beyond the established finite-symbol physical calculus. Let \(F\) be the literal smooth invertible physical map in state orientation, with \(hF=Lh\) and near-identity structural conjugacy \(h\). Both \(h,h^{-1}\) have a fixed Hölder exponent \(\alpha>0\) and bounded Hölder constants, as proved in TRACE1306. Decrease \(\alpha\) if necessary so that \(\alpha\le1\). Let \(\Lambda\ge2\) bound both signed Lipschitz constants of \(F\). The true normalized Gaussian coherent grid \(\psi_w\), with \(w\) in the \(N^{-1}\)-mesh, has coherent resolution
+\[
+N^{-1}\sum_w |\psi_w\rangle\langle\psi_w|=I
+\]
+and centered ambiguity squared moment \(O(N)\) in Weyl lattice labels, hence physical coherent localization second moment \(O(N^{-1})\). These are actual finite frame inputs of TRACE1296, not an independent semiclassical approximation.
 
-Use the native fixed-symbol operator Egorov estimate with a fixed derivative order, for concreteness C\^{}8 (the explicit uniform seminorm proof in \nolinkurl{physical_adaptive_coordinate_pairs_2026-12-04.md} §1; registered TRACE847 fixed-symbol signed Egorov/derivative iteration and TRACE1306 logarithmic physical Egorov provide the same established calculus): for both signs one step error \ensuremath{\le}C N\^{}-2 \textbar\textbar f\textbar\textbar\_\{C\^{}8\}. To recall why this uniform symbol seminorm holds: the actual fixed finite Hamiltonian Weyl commutator uses the odd sine coefficient, whose N-scaled difference from the classical linear term is bounded by C N\^{}-2 \textbar u\textbar\ensuremath{{}^3}\textbar v\textbar\ensuremath{{}^3}. Summing fixed u support and absolute Fourier (1+\textbar v\textbar)\^{}3 weighted by C\^{}8 norm gives operator error. Duhamel along fixed smooth kick and exact bare ordinary Weyl covariance yield the one-step estimate on the actual physical model with fixed constants. Iterating unitary telescope and C\^{}8 pullback bound A\_8\ensuremath{\ge}2 for F and inverse gives error \ensuremath{\le}C N\^{}-2 \textbar j\textbar{} A\_8\^{}\{\textbar j\textbar\} \textbar\textbar f\textbar\textbar\_\{C\^{}8\}. Also actual anti-Wick/Weyl comparison \ensuremath{\le}C N\^{}-1/2 \textbar\textbar f\textbar\textbar\_\{C\^{}8\}, by the Fourier coherent covariance estimate in TRACE1306 with weighted (1+\textbar v\textbar)\^{}2 summability. These estimates apply to N-dependent smooth cutoffs by their displayed seminorms, not an unrestricted growing-time Egorov theorem.
+Use the native fixed-symbol operator Egorov estimate with fixed derivative order \(C^8\); the explicit uniform seminorm proof in \nolinkurl{physical_adaptive_coordinate_pairs_2026-12-04.md}, Section 1, and registered TRACE847 signed Egorov/derivative iteration and TRACE1306 logarithmic physical Egorov supply the calculus. For both signs the one-step error is at most \(CN^{-2}\|f\|_{C^8}\). The actual fixed finite Hamiltonian Weyl commutator uses the odd sine coefficient, whose \(N\)-scaled difference from the classical linear term is bounded by \(CN^{-2}|u|^3|v|^3\). Summing over fixed \(u\)-support and absolute Fourier coefficients weighted by \((1+|v|)^3\), controlled by the \(C^8\) norm, yields the operator error. Duhamel along the fixed smooth kick and exact bare ordinary Weyl covariance yield the one-step estimate on the actual physical model with fixed constants. Iterating the unitary telescope with a \(C^8\) pullback bound \(A_8\ge2\) for \(F\) and its inverse gives an error at most
+\[
+CN^{-2}|j|A_8^{|j|}\|f\|_{C^8}.
+\]
+The actual anti-Wick/Weyl comparison is at most \(CN^{-1/2}\|f\|_{C^8}\) by the Fourier coherent covariance estimate in TRACE1306 with weighted \((1+|v|)^2\) summability. These estimates apply to \(N\)-dependent smooth cutoffs by their displayed seminorms, not an unrestricted growing-time Egorov theorem.
 
-Fix exponent \ensuremath{\delta}=1/100 and physical radius r\_N=N\^{}-\ensuremath{\delta}. Choose a fixed c\textgreater0 so small that throughout \textbar j\textbar\ensuremath{\le}4c log N+4, A\_8\^{}\{\textbar j\textbar\} and \ensuremath{\Lambda}\^{}\{\textbar j\textbar\} are \ensuremath{\le}C N\^{}\{1/10\}, and \ensuremath{\lambda}\^{}\{\textbar j\textbar\}\ensuremath{\le}C N\^{}\{\ensuremath{\delta}\ensuremath{\alpha}\ensuremath{{}^2}/2\}, where \ensuremath{\lambda}=3+2\ensuremath{\surd}2. This is possible since all constants \ensuremath{\alpha},A\_8,\ensuremath{\Lambda},\ensuremath{\lambda} are fixed independent of N, and we may choose c arbitrarily small. Let H=floor(c log N)\ensuremath{\ge}2 for large N. We shall use packet dates \textbar j\textbar\ensuremath{\le}4H+4. For any grid point w and such signed j, choose smooth cutoff \ensuremath{\chi} centered at F\^{}j w, equal one in physical ball radius r\_N/2, zero outside radius r\_N, 0\ensuremath{\le}\ensuremath{\chi}\ensuremath{\le}1, derivative bound \textbar\textbar \ensuremath{\chi}\textbar\textbar\_\{C\^{}8\}\ensuremath{\le}C r\_N\^{}-8 uniformly in center by fixed chart bump and periodization (balls eventually within injectivity radius). Product anti-Wick positivity and the two calculus estimates give
+Fix \(\delta=1/100\) and the physical radius \(r_N=N^{-\delta}\). Choose fixed \(c>0\) so small that throughout \(|j|\le4c\log N+4\),
+\[
+A_8^{|j|},\,\Lambda^{|j|}\le CN^{1/10},
+\qquad \lambda^{|j|}\le CN^{\delta\alpha^2/2},
+\qquad \lambda=3+2\sqrt2.
+\]
+This is possible since \(\alpha,A_8,\Lambda,\lambda\) are fixed independent of \(N\), and \(c\) can be arbitrarily small. Let \(H=\lfloor c\log N\rfloor\ge2\) for large \(N\); packet dates satisfy \(|j|\le4H+4\). For any grid point \(w\) and such signed \(j\), choose smooth \(\chi\) centered at \(F^jw\), equal to one on the physical ball of radius \(r_N/2\), zero outside radius \(r_N\), \(0\le\chi\le1\), and \(\|\chi\|_{C^8}\le Cr_N^{-8}\) uniformly in the center by a fixed chart bump and periodization (balls eventually within the injectivity radius). Product anti-Wick positivity and the two calculus estimates yield
+\begin{equation*}
+\langle U_N^j\psi_w,A_N(\chi)U_N^j\psi_w\rangle
+=\langle\psi_w,A_N(\chi\circ F^j)\psi_w\rangle+O(N^{-\kappa_0}),\tag{3}
+\end{equation*}
+for fixed \(\kappa_0>0\), uniformly over all selected dates and centers. Indeed the anti-Wick/Weyl errors are at most \(C N^{-1/2}A_8^{|j|}r_N^{-8}=O(N^{-1/2+1/10+8\delta})\); Egorov costs at most \(CN^{-2}\log N\,A_8^{|j|}r_N^{-8}\). Both are inverse powers. The Lipschitz constant of \(\chi\circ F^j\) is at most \(Cr_N^{-1}\Lambda^{|j|}\); its expectation on \(\psi_w\) differs from its value one at \(w\) by at most that times \(O(N^{-1/2})\) by the coherent physical second moment. Thus the left side of (3) is at least \(1-CN^{-\kappa_0}\) uniformly, reducing the exponent if necessary. This gives true evolved packet Husimi mass at least \(1-CN^{-\kappa_0}\) within radius \(r_N\) about \(F^jw\), for all dates in the corridor, with no assertion that the evolved wavefunction remains Gaussian. Incoming conjugate packets obey the exact conjugate comparison in the same physical time direction. If \(z\) is a physical point rounded to its nearest grid point \(w\) in a fixed equal-area mesh partition, then \(F^jw\) differs from \(F^jz\) by at most \(C\Lambda^{|j|}/N\ll r_N\). Enlarge the radius by a fixed factor to use the exact classical point \(z\). All cutoff margins below use fixed multiples of \(r_N\) and permit this negligible shift.
 
-\begin{verbatim}
-<U_N^j psi_w, A_N(chi) U_N^j psi_w>
-            =<psi_w,A_N(chi o F^j)psi_w>+O(N^-kappa_0)           (3)
-\end{verbatim}
-
-for some fixed \ensuremath{\kappa}\_0\textgreater0 uniformly over all selected dates and centers. Indeed AW/Weyl errors \ensuremath{\le}C N\^{}-1/2 A\_8\^{}\{\textbar j\textbar\}r\_N\^{}-8 = O(N\^{}(-1/2+1/10+8\ensuremath{\delta})), and Egorov cost \ensuremath{\le}C N\^{}-2 log N A\_8\^{}\{\textbar j\textbar\}r\_N\^{}-8, both inverse powers. The Lipschitz constant of \ensuremath{\chi}\ensuremath{\circ}F\^{}j \ensuremath{\le}C r\_N\^{}-1 \ensuremath{\Lambda}\^{}\{\textbar j\textbar\}; its expectation on \ensuremath{\psi}\_w differs from value one at w by at most that times O(N\^{}-1/2) by coherent physical second moment. Thus (3) is \ensuremath{\ge}1\ensuremath{-}C N\^{}-\ensuremath{\kappa}\_0 (reduce exponent), uniformly. This gives true evolved packet Husimi mass \ensuremath{\ge}1\ensuremath{-}C N\^{}-\ensuremath{\kappa}\_0 in radius r\_N around F\^{}j w, for all \textbar j\textbar{} in corridor, with no assertion that evolved wavefunction remains Gaussian. Incoming conjugate packet obeys exactly conjugate comparison in the same physical time direction. If z is any physical point rounded to nearest grid w in a fixed equal-area mesh partition, F\^{}j w differs from F\^{}j z by \ensuremath{\le}C\ensuremath{\Lambda}\^{}\{\textbar j\textbar\}/N\ensuremath{\ll}r\_N. Therefore we may enlarge radius by a fixed factor to use the exact classical point z rather than rounded w. All cutoff margins below use fixed multiples of r\_N and allow this negligible shift.
-
-For fixed smooth or fixed Hölder f on physical torus, the coherent analysis isometry and positive packet localization give
-
-\begin{verbatim}
-||(A_N(f)-f(F^j z))psi_{z,j}||^2
-     <= omega_f(C r_N)^2+4||f||infinity^2 O(N^-kappa_0),                   (4)
-\end{verbatim}
-
-where \ensuremath{\psi}\_\{z,j\}=U\_N\^{}j \ensuremath{\psi}\_\{w(z)\} and \ensuremath{\omega}\_f its modulus of continuity. Each fixed smooth or Hölder f therefore has uniform inverse-power scalar error on these packets. If centers of two such packets are separated by \textgreater C\_0 r\_N (choose C\_0 sufficiently large for cutoff supports), the overlap is inverse-power small: insert an AW positive effect localizing one packet, with complementary expectation O(N\^{}-\ensuremath{\kappa}\_0) on it and small expectation O(N\^{}-\ensuremath{\kappa}\_0) on the other by disjoint supports. Positive effect and complement Cauchy--Schwarz bounds the two inner-product terms by O(N\^{}-\ensuremath{\kappa}\_0/2). Equation (4) then gives the same inverse-power bound, possibly decreased exponent, for \textless \ensuremath{\psi}\_\{z,k\},A\_N(f)\ensuremath{\psi}\_\{z,j\}\textgreater{} for each fixed smooth f.~We apply this also to any fixed tensor product of physical smooth packet multipliers, bounding other factors by their sup norms. For one-leg partial trace of product rank-one packets, or any larger partial trace with at least one traced spectator, the trace norm is bounded by the product of traced spectator overlaps, since retained product rank-one has trace norm one. These are positive localization arguments, not assumed disjointness of quantum path supports.
+For fixed smooth or fixed Hölder \(f\) on the physical torus, the coherent analysis isometry and positive packet localization give
+\begin{equation*}
+\|(A_N(f)-f(F^jz))\psi_{z,j}\|^2
+\le\omega_f(Cr_N)^2+4\|f\|_\infty^2 O(N^{-\kappa_0}), \tag{4}
+\end{equation*}
+where \(\psi_{z,j}=U_N^j\psi_{w(z)}\) and \(\omega_f\) is the modulus of continuity. Each fixed smooth or Hölder \(f\) therefore has uniform inverse-power scalar error on these packets. If centers of two such packets are separated by more than \(C_0r_N\) with \(C_0\) sufficiently large for cutoff supports, the overlap is inverse-power small: insert an anti-Wick positive effect localizing one packet, with complementary expectation \(O(N^{-\kappa_0})\) on it and small expectation \(O(N^{-\kappa_0})\) on the other by disjoint supports. Positive effect and complement Cauchy--Schwarz bound the two inner-product terms by \(O(N^{-\kappa_0/2})\). Equation (4) then gives the same inverse-power bound, possibly with smaller exponent, for \(\langle\psi_{z,k},A_N(f)\psi_{z,j}\rangle\) for each fixed smooth \(f\). Apply this also to any fixed tensor product of physical smooth packet multipliers, bounding other factors by their sup norms. For a one-leg partial trace of product rank-one packets, or any larger partial trace with at least one traced spectator, the trace norm is bounded by the product of traced spectator overlaps, since the retained product rank-one operator has trace norm one. These are positive localization arguments, not assumed disjointness of quantum path supports.
 
 \subsection{3. Quantitative short self-return cap and cross-time coherent cancellation}\label{bgs-1817-quantitative-short-self-return-cap-and-cross-time-coherent-cancellation}
 
-Uniformly for integer 1\ensuremath{\le}\textbar m\textbar\ensuremath{\le}4H+4, the area of physical points with d(F\^{}m z,z)\ensuremath{\le}C\_0 r\_N is at most
+Uniformly for integers \(1\le|m|\le4H+4\), the area of physical points with \(d(F^mz,z)\le C_0r_N\) is at most
+\begin{equation*}
+C\lambda^{|m|}r_N^{2\alpha^2}=O(N^{-\kappa_1}) \tag{5}
+\end{equation*}
+for fixed \(\kappa_1>0\), by choice of \(c\). Indeed \(h\) transports this set to torus points \(x\) of cyclic distance \(\|(L^m-I)x\|\le Cr_N^\alpha\) from zero. The integral matrix \(L^m-I\) has nonzero determinant of magnitude \(\lambda^{|m|}+\lambda^{-|m|}-2\le C\lambda^{|m|}\) for the actual hyperbolic \(L\) and every nonzero \(m\). Its real inverse norm is uniformly bounded because \(\lambda^m-1,\lambda^{-m}-1\) are separated from zero for nonzero signed \(m\), with fixed diagonalization. For each such \(x\), choose the nearest integer to \((L^m-I)\) of a real lift and invert to obtain a periodic point \(y\) in the kernel of this torus endomorphism at distance at most \(Cr_N^\alpha\) from \(x\). There are exactly \(|\det(L^m-I)|\) such points by the finite torus covering of the nondegenerate integer matrix. Since \(\mu=h_*\mathrm{area}\) and \(h^{-1}\) is \(\alpha\)-Hölder, \(\mu(B(y,s))\le Cs^{2\alpha}\): its preimage lies in the physical ball of radius \(Cs^\alpha\) about \(h^{-1}y\), of area \(O(s^{2\alpha})\). Sum this ball cap over all periodic points to prove (5). For any distinct selected times \(j,k\), closeness of their two physical centers has measure bounded by (5) with \(m=j-k\), by area invariance (signed shifts allowed). This bound applies to each endpoint sampled under \(\nu\) since every individual marginal is area; no spatial independence of \(\nu\) or smooth density on its singular four-arm support is needed. It also applies to rounded grid centers by the negligible rounding shift bound of Section 2.
 
-\begin{verbatim}
-C lambda^{|m|} r_N^{2alpha^2} = O(N^-kappa_1)                          (5)
-\end{verbatim}
+Let \(\Psi_j(z)=Q^j\Psi_0(z)\) be the four-leg product vector, where \(\Psi_0(z)\) tensors true rounded coherent vectors on the outgoing arms and conjugate rounded vectors on incoming arms. For \(z\) distributed by \(\nu\) define the positive trace-one mixed packet law
+\[
+\Omega_N=\int|\Psi_0(z)\rangle\langle\Psi_0(z)|\,d\nu(z).
+\]
+Rounding into equal-area cells gives exactly uniform discrete product grid marginal on each same-sign pair (by the same-sign marginal \(\mathrm{area}\otimes\mathrm{area}\) of \(\nu\)), and on each physical endpoint. Thus the corresponding quantum marginals of \(\Omega_N\) equal \(I/N^2\) and \(I/N\) by actual Gaussian resolution; outgoing and incoming conjugate cases are identical. Since \(\Omega_N\) integrates positive product rank-one matrices with each pointwise right-shore projection \(\le I\),
+\begin{equation*}
+0\le\Omega_N\le(I_{\mathrm{out}}/N^2)\otimes I_{\mathrm{in}},
+\qquad \|\Omega_N\|\le N^{-2}. \tag{6}
+\end{equation*}
+Every three-endpoint marginal, having a complete same-sign pair and one additional rank-one physical factor, is bounded by \(I/N^2\) in operator norm for the same reason. Every opposite-sign pair marginal is bounded by \(I/N\) (use either retained single-leg uniform marginal and bound the other projection by \(I\)). These are exact positive bounds before filtering. The same marginal bounds hold after \(Q^j\) conjugation, which is an exact product unitary of four legs, and every single-leg marginal remains exactly \(I/N\) after that conjugation.
 
-for some fixed \ensuremath{\kappa}\_1\textgreater0, by the choice of c.~Proof: h transports this set into torus points x with cyclic distance \textbar\textbar(L\^{}m\ensuremath{-}I)x\textbar\textbar\ensuremath{\le}C r\_N\^{}\ensuremath{\alpha}. The integral matrix L\^{}m\ensuremath{-}I has nonzero determinant of magnitude \ensuremath{\lambda}\^{}\{\textbar m\textbar\}+\ensuremath{\lambda}\^{}\{\ensuremath{-}\textbar m\textbar\}\ensuremath{-}2\ensuremath{\le}C\ensuremath{\lambda}\^{}\{\textbar m\textbar\} for the actual hyperbolic L and every nonzero m; its real inverse norm uniformly bounded since eigenvalues \ensuremath{\lambda}\^{}m\ensuremath{-}1,\ensuremath{\lambda}\^{}\{-m\}\ensuremath{-}1 separated from zero for nonzero signed m and diagonalization fixed. For any such x choose nearest integer to (L\^{}m\ensuremath{-}I) of a real lift, invert to obtain a periodic point y in the kernel of this torus endomorphism with distance \ensuremath{\le}C r\_N\^{}\ensuremath{\alpha} from x. There are exactly \textbar det(L\^{}m\ensuremath{-}I)\textbar{} such points by the finite torus covering of the nondegenerate integer matrix. Since \ensuremath{\mu}=h\_*area and h\^{}-1 Hölder \ensuremath{\alpha}, \ensuremath{\mu}(B(y,s))\ensuremath{\le}C s\^{}\{2\ensuremath{\alpha}\}: its preimage lies in physical ball radius C s\^{}\ensuremath{\alpha} about h\^{}-1 y, whose area is O(s\^{}\{2\ensuremath{\alpha}\}). Sum the ball cap over all periodic points to prove (5). For any two distinct selected times j,k, the closeness of their two physical centers has measure bounded by (5) with m=j\ensuremath{-}k, by area invariance (signed shifts allowed). This bound is valid for physical endpoints sampled under \ensuremath{\nu} because every individual marginal is area; no spatial independence of \ensuremath{\nu} or smooth density on its singular four-arm support is needed. It also applies when two endpoints correspond to rounded grid centers, by the negligible rounding shift bound in §2.
-
-Let \ensuremath{\Psi}\_j(z) denote the four-leg product vector Q\^{}j \ensuremath{\Psi}\_0(z), where \ensuremath{\Psi}\_0(z) is tensor of true rounded coherent vector on each outgoing and conjugate rounded vector on each incoming. For z distributed by \ensuremath{\nu}, define the positive trace-one mixed packet law
-
-\begin{verbatim}
-Omega_N=int |Psi_0(z)><Psi_0(z)| dnu(z).
-\end{verbatim}
-
-Rounding partition into equal-area cells gives exactly uniform discrete product grid marginal on each same-sign pair (because \ensuremath{\nu} same-sign marginals m\ensuremath{\otimes}m), and on each physical endpoint. Thus corresponding quantum marginals of \ensuremath{\Omega}\_N equal I/N\ensuremath{{}^2} and I/N by actual Gaussian resolution; outgoing and incoming conjugate cases identical. As \ensuremath{\Omega}\_N is an integral of positive product rank-one matrices, pointwise right-shore projection\ensuremath{\le}I, hence
-
-\begin{verbatim}
-0<=Omega_N<=(I_out/N^2)tensorI_in,    ||Omega_N||<=N^-2.               (6)
-\end{verbatim}
-
-Every three-endpoint marginal, having a complete same-sign pair and one additional rank-one physical factor, is bounded by I/N\ensuremath{{}^2} in operator norm for the same reason. Every opposite-sign pair marginal is bounded by I/N (use either retained single-leg uniform marginal and bound the other projection by I). These are exact positive bounds before filtering. The same marginal bounds hold after Q\^{}j conjugation, which is an exact product unitary of four legs, and every single-leg marginal remains exactly I/N under Q\^{}j.
-
-For every j\ensuremath{\ne}k in 0,\ldots,H (or signed times in the longer corridor), (3)--(5) show for each fixed smooth tensor test O (including identity)
-
-\begin{verbatim}
-|int <Psi_k(z), O Psi_j(z)> dnu(z)| <= C_O N^-kappa,               (7)
-\end{verbatim}
-
-for some fixed \ensuremath{\kappa}\textgreater0 after reducing exponents (constant depends on fixed smooth test). Choose any one endpoint and use packet overlap or scalar test away from its exceptional return set; bound the exceptional probabilities by (5), and other factors by their sup norms. For diagonal j=k, the fixed tensor expectation differs by O\_O(N\^{}-\ensuremath{\kappa}) from the classical product test evaluated at F\^{}\{\ensuremath{\times}4 j\}z, by (4); invariance of \ensuremath{\nu} gives integral exactly its original test expectation. The same cross estimate in trace norm after tracing all but any one (or any same-sign pair) follows by choosing one spectator endpoint and bounding its overlap:
-
-\begin{verbatim}
-||int Tr_{retained complement} |Psi_j(z)><Psi_k(z)| dnu||_1
-                                  <=C N^-kappa, j!=k .        (8)
-\end{verbatim}
-
-No cancellation of complex Fourier phases, mixing of the singular \ensuremath{\nu}, or unproved off-diagonal stationary phase is used, only positive localization and explicit return cap. This replaces any need for quantitative Rokhlin towers or disjoint packet route coloring at H\textasciitilde log N.
+For \(j\ne k\) in \(0,\ldots,H\) (or signed times in the longer corridor), (3)--(5) show for each fixed smooth tensor test \(O\), including identity,
+\begin{equation*}
+\left|\int\langle\Psi_k(z),O\Psi_j(z)\rangle\,d\nu(z)\right|
+\le C_O N^{-\kappa}, \tag{7}
+\end{equation*}
+for fixed \(\kappa>0\) after reducing exponents (constant depends on the fixed smooth test). Choose any one endpoint and use packet overlap or scalar test away from its exceptional return set; bound exceptional probabilities by (5) and the other factors by their sup norms. For diagonal \(j=k\), the fixed tensor expectation differs by \(O_O(N^{-\kappa})\) from the classical product test at \((F^{\times4})^jz\), by (4); invariance of \(\nu\) gives the integral of the original test. The same cross estimate in trace norm after tracing all but any one (or any same-sign pair) follows by choosing one spectator endpoint and bounding its overlap:
+\begin{equation*}
+\left\|\int\operatorname{Tr}_{\mathrm{retained\ complement}}
+|\Psi_j(z)\rangle\langle\Psi_k(z)|\,d\nu(z)\right\|_1
+\le CN^{-\kappa},\qquad j\ne k. \tag{8}
+\end{equation*}
+No cancellation of complex Fourier phases, mixing of the singular \(\nu\), or unproved off-diagonal stationary phase is used, only positive localization and explicit return cap. This replaces any need for quantitative Rokhlin towers or disjoint packet route coloring at \(H\asymp\log N\).
 
 \subsection{4. True sine filter at common phase 1 and Gaussian pure selection}\label{bgs-1817-true-sine-filter-at-common-phase-1-and-gaussian-pure-selection}
 

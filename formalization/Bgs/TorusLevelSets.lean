@@ -60,9 +60,6 @@ theorem action_generator_exact_order : orderCheck = true := by
 def nonzeroLevelsUniform : Bool :=
   (List.range (p - 1)).all fun i => (level (i + 1)).length == p - 1
 
-theorem nonzero_level_cardinality : nonzeroLevelsUniform = true := by
-  native_decide
-
 theorem zero_cone_cardinality : (level 0).length = 2 * p - 2 := by
   decide +kernel
 
@@ -335,6 +332,191 @@ theorem nonzero_level_action_free : freeAction = true := by
   have h : j+1 < K := by unfold K at *; omega
   have he := fixed_nonzero_impossible (j+1) x (by omega) h ha hb hn
   simpa using he
+
+private def linearMap (x : Nat × Nat) : Nat × Nat := (form 61 x, form 137 x)
+private theorem linearMap_injective (x y : Nat × Nat)
+    (hx1 : x.1 < p) (hx2 : x.2 < p) (hy1 : y.1 < p) (hy2 : y.2 < p)
+    (h : linearMap x = linearMap y) : x=y := by
+  obtain ⟨a,b⟩ := x
+  obtain ⟨c,d⟩ := y
+  have h1 := congrArg Prod.fst h
+  have h2 := congrArg Prod.snd h
+  unfold linearMap form p at *
+  dsimp only at *
+  apply Prod.ext <;> omega
+
+private theorem factorQ (x : Nat × Nat) :
+    Q x.1 x.2 = ((linearMap x).1*(linearMap x).2)%p := by
+  obtain ⟨a,b⟩ := x
+  unfold Q linearMap form p
+  dsimp only
+  rw [Nat.mod_mul_mod,Nat.mul_mod_mod]
+  have h : (a+61*b)*(a+137*b) =
+      199*(41*b*b)+(a*a+198*a*b+198*b*b) := by grind
+  rw [h,Nat.mul_add_mod]
+
+private theorem grid_nodup :
+    ((List.range p).flatMap fun a => (List.range p).map fun b => (a,b)).Nodup := by
+  rw [List.nodup_iff_pairwise_ne,List.pairwise_flatMap]
+  refine ⟨?_,?_⟩
+  · intro a _
+    rw [List.pairwise_map]
+    apply List.Pairwise.imp _ List.nodup_range
+    intro x y h he
+    exact h (congrArg Prod.snd he)
+  · apply List.Pairwise.imp _ List.nodup_range
+    intro a b hab x hx y hy he
+    obtain ⟨c,_,rfl⟩ := List.mem_map.mp hx
+    obtain ⟨d,_,rfl⟩ := List.mem_map.mp hy
+    exact hab (congrArg Prod.fst he)
+
+private theorem vectors_nodup : vectors.Nodup := grid_nodup.filter _
+
+private theorem vectors_of_bounds (x : Nat × Nat) (h1 : x.1 < p)
+    (h2 : x.2 < p) (hn : x ≠ (0,0)) : x ∈ vectors := by
+  obtain ⟨a,b⟩ := x
+  apply List.mem_filter.mpr
+  refine ⟨List.mem_flatMap.mpr ⟨a,List.mem_range.mpr h1,
+    List.mem_map.mpr ⟨b,List.mem_range.mpr h2,rfl⟩⟩,?_⟩
+  by_cases ha : a=0
+  · by_cases hb : b=0
+    · exact False.elim (hn (Prod.ext ha hb))
+    · simp [ha,hb]
+  · simp [ha]
+
+private theorem linearMap_image (x : Nat × Nat) (hx : x ∈ vectors) :
+    linearMap x ∈ vectors := by
+  obtain ⟨h1,h2,hn⟩ := vector_bounds x hx
+  apply vectors_of_bounds _ (form_lt 61 x) (form_lt 137 x)
+  intro he
+  have h0 : linearMap (0,0) = (0,0) := by decide
+  exact hn (linearMap_injective x (0,0) h1 h2 (by decide) (by decide) (he.trans h0.symm))
+
+private theorem linearMap_nodup : (vectors.map linearMap).Nodup := by
+  rw [List.nodup_iff_pairwise_ne,List.pairwise_map]
+  apply List.Pairwise.imp_of_mem _ vectors_nodup
+  intro x y hx hy hn he
+  obtain ⟨hx1,hx2,_⟩ := vector_bounds x hx
+  obtain ⟨hy1,hy2,_⟩ := vector_bounds y hy
+  exact hn (linearMap_injective x y hx1 hx2 hy1 hy2 he)
+
+private theorem perm_of_nodup_subset_length {l r : List (Nat × Nat)}
+    (hl : l.Nodup) (hr : r.Nodup) (hs : l ⊆ r) (he : l.length = r.length) :
+    List.Perm l r := by
+  apply (List.perm_ext_iff_of_nodup hl hr).mpr
+  intro x
+  refine ⟨fun h => hs h, ?_⟩
+  intro hx
+  apply Decidable.byContradiction
+  intro hnx
+  have hn : (x::l).Nodup := List.nodup_cons.mpr ⟨hnx,hl⟩
+  have hsub : x::l ⊆ r := by
+    intro a ha
+    exact (List.mem_cons.mp ha).elim (fun h => h ▸ hx) (fun h => hs h)
+  have hh := hn.length_le_of_subset hsub
+  simp at hh
+  omega
+
+private theorem linearMap_perm : List.Perm (vectors.map linearMap) vectors := by
+  apply perm_of_nodup_subset_length linearMap_nodup vectors_nodup _ (List.length_map _)
+  intro x hx
+  obtain ⟨y,hy,rfl⟩ := List.mem_map.mp hx
+  exact linearMap_image y hy
+
+private def prodLevel (q : Nat) : List (Nat × Nat) :=
+  vectors.filter fun x => (x.1*x.2)%p == q
+
+private theorem level_reduction (q : Nat) : (level q).length = (prodLevel q).length := by
+  have h := (linearMap_perm.filter (fun x => (x.1*x.2)%p == q)).length_eq
+  rw [List.filter_map,List.length_map] at h
+  simp only [Function.comp_def, ← factorQ] at h
+  exact h
+
+private def inverse (a : Nat) : Nat := (a^(p-2))%p
+private def checkInverse : Bool :=
+  (List.range (p-1)).all fun i => (((i+1)*inverse (i+1))%p == 1)
+private theorem inverse_guard : checkInverse = true := by decide +kernel
+private theorem inverse_correct (a : Nat) (ha0 : 0 < a) (ha : a < p) :
+    (a*inverse a)%p = 1 := by
+  have hm : a-1 ∈ List.range (p-1) := List.mem_range.mpr (by omega)
+  have h := List.all_eq_true.mp inverse_guard (a-1) hm
+  have he : a-1+1 = a := by omega
+  rw [he] at h
+  exact beq_iff_eq.mp h
+
+private theorem unique_product (a b q : Nat) (ha0 : 0 < a) (ha : a < p)
+    (hb : b < p) (hq : q < p) : (a*b)%p = q ↔ b = (inverse a*q)%p := by
+  have h := inverse_correct a ha0 ha
+  constructor
+  · intro he
+    calc
+      b = b%p := (Nat.mod_eq_of_lt hb).symm
+      _ = (((a*inverse a)%p)*b)%p := by rw [h,Nat.one_mul]
+      _ = (inverse a*((a*b)%p))%p := by
+        rw [Nat.mod_mul_mod,Nat.mul_mod_mod]
+        ac_rfl
+      _ = _ := by rw [he]
+  · intro he
+    rw [he,Nat.mul_mod_mod,← Nat.mul_assoc,← Nat.mod_mul_mod,h,Nat.one_mul,Nat.mod_eq_of_lt hq]
+
+private def productRowCount (a q : Nat) : Nat :=
+  ((List.range p).filter fun b => (a*b)%p == q).length
+
+private theorem drop_nonzero_guard (q : Nat) (hq : q ≠ 0) (x : Nat × Nat) :
+    (((x.1*x.2)%p == q) && !(x.1==0 && x.2==0)) = ((x.1*x.2)%p == q) := by
+  obtain ⟨a,b⟩ := x
+  by_cases ha : a=0
+  · by_cases hb : b=0
+    · simp [ha,hb,Ne.symm hq]
+    · simp [ha,hb]
+  · simp [ha]
+
+private theorem product_count_rows (q : Nat) (hq : q ≠ 0) :
+    (prodLevel q).length = ((List.range p).map fun a => productRowCount a q).sum := by
+  unfold prodLevel vectors
+  rw [List.filter_filter]
+  have h : (fun x : Nat × Nat => ((x.1*x.2)%p == q) && !(x.1==0 && x.2==0)) =
+      (fun x : Nat × Nat => ((x.1*x.2)%p == q)) :=
+    funext (drop_nonzero_guard q hq)
+  rw [h,List.filter_flatMap,List.length_flatMap]
+  simp only [List.filter_map,List.length_map,Function.comp_def,productRowCount]
+
+private theorem product_row_count (a q : Nat) (ha : a < p) (hq0 : q ≠ 0) (hq : q < p) :
+    productRowCount a q = if a=0 then 0 else 1 := by
+  by_cases h : a=0
+  · simp [productRowCount,h,Ne.symm hq0]
+  · rw [if_neg h]
+    have ha0 : 0 < a := by omega
+    have hf (b : Nat) (hb : b ∈ List.range p) :
+        ((a*b)%p == q) = (b == (inverse a*q)%p) := by
+      rw [Bool.eq_iff_iff]
+      simp only [beq_iff_eq]
+      exact unique_product a b q ha0 ha (List.mem_range.mp hb) hq
+    unfold productRowCount
+    rw [List.filter_congr hf,List.filter_beq,List.length_replicate,List.count_range]
+    simp [Nat.mod_lt _ (by decide : 0 < p)]
+
+private theorem prodLevel_count (q : Nat) (hq0 : q ≠ 0) (hq : q < p) :
+    (prodLevel q).length = p-1 := by
+  rw [product_count_rows q hq0]
+  have hm : (List.range p).map (fun a => productRowCount a q) =
+      (List.range p).map (fun a => if a=0 then 0 else 1) :=
+    List.map_congr_left (fun a ha => product_row_count a q (List.mem_range.mp ha) hq0 hq)
+  rw [hm]
+  decide +kernel
+
+private theorem nonzero_level_length (q : Nat) (hq0 : q ≠ 0) (hq : q < p) :
+    (level q).length = p-1 := by
+  rw [level_reduction]
+  exact prodLevel_count q hq0 hq
+
+theorem nonzero_level_cardinality : nonzeroLevelsUniform = true := by
+  unfold nonzeroLevelsUniform
+  apply List.all_eq_true.mpr
+  intro i hi
+  have hi' := List.mem_range.mp hi
+  apply beq_iff_eq.mpr
+  exact nonzero_level_length (i+1) (by omega) (by omega)
 
 #print axioms nonzero_level_cardinality
 #print axioms zero_cone_cardinality
