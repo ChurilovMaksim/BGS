@@ -1,0 +1,18 @@
+{
+  "PYTHONOPTIMIZE=1": {
+    "error": "RuntimeError: No optimized execution; all explicit scientific checks are mandatory.",
+    "return_code": 1
+  },
+  "PYTHONOPTIMIZE=2": {
+    "error": "RuntimeError: No optimized execution; all explicit scientific checks are mandatory.",
+    "return_code": 1
+  },
+  "python -O": {
+    "error": "RuntimeError: No optimized execution; all explicit scientific checks are mandatory.",
+    "return_code": 1
+  },
+  "python -OO": {
+    "error": "RuntimeError: No optimized execution; all explicit scientific checks are mandatory.",
+    "return_code": 1
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "counterexamples": [
+    "Two permitted innovations can produce force exactly 8 centered units; narrower aperture is false.",
+    "Arbitrary starting memory fails the hard first mask, so L0 != JC even in true bare case.",
+    "Nonnormal nilpotent index-two roots can move as sqrt(error); no fast linear perturbation claim."
+  ],
+  "exact_double_innovation_guards": 142525,
+  "integer_multi_edge_signed_lift": [
+    {
+      "multi_innovation_edges": 1805,
+      "n": 19,
+      "signed_int_random_probes": 5,
+      "wraps": 8535
+    },
+    {
+      "multi_innovation_edges": 2645,
+      "n": 23,
+      "signed_int_random_probes": 5,
+      "wraps": 12535
+    },
+    {
+      "multi_innovation_edges": 3645,
+      "n": 27,
+      "signed_int_random_probes": 5,
+      "wraps": 17305
+    },
+    {
+      "multi_innovation_edges": 8405,
+      "n": 41,
+      "signed_int_random_probes": 5,
+      "wraps": 40025
+    },
+    {
+      "multi_innovation_edges": 12005,
+      "n": 49,
+      "signed_int_random_probes": 5,
+      "wraps": 57230
+    }
+  ],
+  "result": "PASS",
+  "reviewed_source_sha256": "0499fd0837f0a418a1da945ac9b7522260938764051b22de122fccb8ae8c126d",
+  "scope": "Finite native/quasi-band checks only, no empirical claim about N beyond the literal asymptotic threshold.",
+  "true_signed_physical": [
+    {
+      "dimension": [
+        9,
+        18
+      ],
+      "literal_or_stress_tail": "2.46825e-80",
+      "n": 3,
+      "native_resolvent_and_split_tests": 10,
+      "raw_kept_pair_paths": 768,
+      "t": "1e-80"
+    },
+    {
+      "dimension": [
+        25,
+        100
+      ],
+      "literal_or_stress_tail": "4.04227e-80",
+      "n": 5,
+      "native_resolvent_and_split_tests": 10,
+      "raw_kept_pair_paths": 780,
+      "t": "1e-80"
+    },
+    {
+      "dimension": [
+        9,
+        18
+      ],
+      "literal_or_stress_tail": "0.00768061",
+      "n": 3,
+      "native_resolvent_and_split_tests": 10,
+      "raw_kept_pair_paths": 768,
+      "t": ".0031"
+    },
+    {
+      "dimension": [
+        25,
+        100
+      ],
+      "literal_or_stress_tail": "0.00687336",
+      "n": 5,
+      "native_resolvent_and_split_tests": 10,
+      "raw_kept_pair_paths": 780,
+      "t": ".0017"
+    }
+  ]
+}

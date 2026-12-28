@@ -1,0 +1,182 @@
+{
+  "base": "438ecf4bc3327c28d70726da1d167acd656d549a",
+  "2101_corrected_separate_source": {
+    "source": {
+      "path": "audit/native-near-period-union-scale-and-energy-companion-corrected.md",
+      "sha256": "1157a107b50e268dace1ecbf81335a276879234995689c4ec3204a59cc0fa99d"
+    },
+    "author_replay_log": [
+      {
+        "path": "audit/verify_near_period_union_scale.py",
+        "sha256": "19866de34c855cb93f91bdb95e57a6662a9ccefa7553212faccf98904c67f1d7"
+      },
+      {
+        "path": "audit/near-period-union-scale.txt",
+        "sha256": "ba7d65a791214e016b0dafa9696b0345c29f54bcbec671cb16355c04bac67975"
+      }
+    ],
+    "lean_finite": {
+      "path": "audit/NearPeriodScaleFinite.lean",
+      "sha256": "3b92d111f8552fe699729fbf94f611c4352b3661671dfa2db15e1ebcc7d317ba"
+    },
+    "author_import_helpers": [],
+    "independent_review_replay_log": [
+      {
+        "path": "spectral/near_period_tolerance_independent_audit.md",
+        "sha256": "fe836db8b254d79e2f02ded01766e70a0714c28d9d2ff0bbb73a6c37ad8b2d79"
+      },
+      {
+        "path": "spectral/verify_fold_scale_and_weyl_cone_independent.py",
+        "sha256": "81f7e2f5d0b4369530d921dfd0df562a017ea048c2ab2372ca3d936fef6e91fb"
+      },
+      {
+        "path": "spectral/verify_fold_scale_and_weyl_cone_independent.log",
+        "sha256": "038364a24b7686deedf9b2fc73d8814fb5b116b4184a024c1b17cfaaa69d0745"
+      }
+    ],
+    "direct_sources": [
+      "536519fa"
+    ],
+    "scope": "Fixed tolerance square all clocks; arithmetic-budget once-counted signed all-period tubes, not deduced on rare clocks from their counting density. Initial 114daf preserved but NOT publication source."
+  },
+  "reviewed_unallocated": [
+    {
+      "source": {
+        "path": "audit/native-enhanced-gauge-four-physical-outliers.md",
+        "sha256": "28f3e4868e69ca7d7403257ab2a043ff85295dccbedc2f40c7305766f57ef84d"
+      },
+      "author_replay_log": [
+        {
+          "path": "audit/verify_lit_gauge_outliers_and_order.py",
+          "sha256": "77b73aa902079ce839e82e3e395ddd7d9c294b8e14046c7433e863747489c374"
+        },
+        {
+          "path": "audit/lit-gauge-outliers-and-order.txt",
+          "sha256": "c14b689cdea7fc3b6015ee62871fafb2e21ae800f248c3c227f0810225bd1f4a"
+        }
+      ],
+      "lean_finite": {
+        "path": "audit/EnhancedGaugeOutliersFinite.lean",
+        "sha256": "8d2306af0d9234730eadf156aea12df2430da691b992d7d5709d892fa379695f"
+      },
+      "author_import_helpers": [],
+      "independent_review_replay_log": [
+        {
+          "path": "primitive/independent_four_enhanced_native_outliers_review.md",
+          "sha256": "38d4bf55460c70a8a4a21903b5553ced265eb7403bb85a61d7724741e22f4386"
+        },
+        {
+          "path": "primitive/verify_independent_four_enhanced_native_outliers.py",
+          "sha256": "2eac3010c09d2a8b6c61d0c2ac63a7d16457202647caa574df02b501d898b291"
+        },
+        {
+          "path": "primitive/independent-four-enhanced-native-outliers.json",
+          "sha256": "bb0a657b0f0ee811147a8a8cedfee7b6ba4fed90887e546d405cc1ca6e69bf73"
+        }
+      ],
+      "direct_sources": [
+        "d16f2bd7",
+        "4d3fee97",
+        "FM021",
+        "four_branch_parametrix.md"
+      ],
+      "scope": "Four outliers in measured-code perturbation direction space at fixed physical \u03c4, not U eigenphases."
+    },
+    {
+      "source": {
+        "path": "audit/native-position-chain-resolved-oscillatory-heisenberg-ramp.md",
+        "sha256": "f2f5443dafc10817838fa36c78dd3b38edf8e1abb5d1d735f9819702669f6022"
+      },
+      "author_replay_log": [
+        {
+          "path": "audit/verify_oscillatory_position_ramp.py",
+          "sha256": "dda04d06d0e182ea7c6ca61d1587cfb7c6554d2db820a191f1f05f0d0a476ac9"
+        },
+        {
+          "path": "audit/oscillatory-position-ramp.txt",
+          "sha256": "bc648b4a7cf382718ece9891b00784ce4aa18ccba78ebaebbcfd690518fcdbcc"
+        }
+      ],
+      "lean_finite": {
+        "path": "audit/OscillatoryPositionRampFinite.lean",
+        "sha256": "fd06cdd7ac47913f5cd358a99da8f22c70d94202c5fe9f1bb8034f068505e21a"
+      },
+      "author_import_helpers": [
+        {
+          "path": "audit/verify_lit_gauge_outliers_and_order.py",
+          "sha256": "77b73aa902079ce839e82e3e395ddd7d9c294b8e14046c7433e863747489c374"
+        }
+      ],
+      "independent_review_replay_log": [
+        {
+          "path": "inverse/oscillatory_physical_position_ramp_independent_audit.md",
+          "sha256": "75eac0ec7122db25400aedd5c74d1287a9952a3075bd5b10bccf1e6eb666825e"
+        },
+        {
+          "path": "inverse/verify_position_chain_oscillatory_ramp_independent.py",
+          "sha256": "86b3ffafe6f978874e91f0b016193f3856831ebaf7cd431d332ebac758a74b03"
+        },
+        {
+          "path": "inverse/oscillatory_position_ramp_independent.log",
+          "sha256": "2923f20922a0bef699578aca91ebb100366b33400d5ca95787d59d004bbdbd58"
+        }
+      ],
+      "direct_sources": [
+        "28f3e486",
+        "FM021"
+      ],
+      "scope": "Actual centered position-chain eigenpair and original positive rotation correction, not the full return or an eigenvalue statement about U."
+    },
+    {
+      "source": {
+        "path": "audit/native-signed-one-contact-clean-primitive-heisenberg-oscillation.md",
+        "sha256": "6d9cc9b87563d149cb854d2c97e5712a4e618cba777861bcedf524d345269a05"
+      },
+      "author_replay_log": [
+        {
+          "path": "audit/verify_single_defect_physical_rate.py",
+          "sha256": "396a6f1eb8745a9d612f1abb00615597834acd6ec89a64d6630394afff7f30fb"
+        },
+        {
+          "path": "audit/single-defect-physical-rate.txt",
+          "sha256": "8fcd8ecfb6026d9e66c681b08cbb71d8f900d8a8407dfe8bd5901b08239d9528"
+        }
+      ],
+      "lean_finite": {
+        "path": "audit/SingleDefectPhysicalRateFinite.lean",
+        "sha256": "822dba710b863b0efad619295f1b5c71c78c40c3037987f3ab661208464351be"
+      },
+      "author_import_helpers": [
+        {
+          "path": "audit/verify_lit_gauge_outliers_and_order.py",
+          "sha256": "77b73aa902079ce839e82e3e395ddd7d9c294b8e14046c7433e863747489c374"
+        },
+        {
+          "path": "audit/verify_sparse_position_relation.py",
+          "sha256": "538b506712e36f2f1bec9850a3d009129f9bf520b14506a711ff5836543ddbf8"
+        }
+      ],
+      "independent_review_replay_log": [
+        {
+          "path": "inverse/one_contact_signed_readout_independent_audit.md",
+          "sha256": "90c6e0152146a907f291196020ef234432e42305f4025599e6127385e4f2453f"
+        },
+        {
+          "path": "inverse/verify_one_contact_signed_readout_independent.py",
+          "sha256": "5e17003993b97fcc1567328ee4f3394d30c6cb28d9317117bb58e039b3e2deb5"
+        },
+        {
+          "path": "inverse/one_contact_signed_readout_independent.log",
+          "sha256": "dd43a952f83feaccc85a875e2edf93d0e6f587a4cc24a517ba300770fe89dbbc"
+        }
+      ],
+      "direct_sources": [
+        "f2f5443d",
+        "28f3e486",
+        "FM001",
+        "TRACE2064"
+      ],
+      "scope": "Actual smooth even weighted single-difference physical path sum; clean force, pair primitive/nonrotation, one component word may be imprimitive; strictly not a complete-fibre or global V_N bound."
+    }
+  ]
+}

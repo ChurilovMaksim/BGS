@@ -1,0 +1,18 @@
+{
+  "PYTHONOPTIMIZE=1": {
+    "error": "RuntimeError: Optimized mode is forbidden: scientific checks must run normally.",
+    "return_code": 1
+  },
+  "PYTHONOPTIMIZE=2": {
+    "error": "RuntimeError: Optimized mode is forbidden: scientific checks must run normally.",
+    "return_code": 1
+  },
+  "python -O": {
+    "error": "RuntimeError: Optimized mode is forbidden: scientific checks must run normally.",
+    "return_code": 1
+  },
+  "python -OO": {
+    "error": "RuntimeError: Optimized mode is forbidden: scientific checks must run normally.",
+    "return_code": 1
+  }
+}
