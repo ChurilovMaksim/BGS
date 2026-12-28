@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+Uniform ordinary winding boxes of the actual physical holonomies give a bounded-test covariance estimate and a full traceless Hilbert–Schmidt channel gap. A reusable logarithmic library of true loops yields independent products reconstructing the full signed canonical sum by a shared-pulse echo without evaluating it. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 The native spectral-gap statistic has an unavoidable two-sign contribution on a hypothetical plateau and a stable short-clock majorant obstruction. Separately, the full compatible trace energy is asymptotically uniform on near-critical localized twist rectangles. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Three results give genuine high-moment savings and tilted tails across all compatible boundary characters, and quantitative actual Heisenberg-clock mixing for a growing low-digit physical quantum channel. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
@@ -1269,7 +1271,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2057 registered claims: 1986 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2059 registered claims: 1988 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1436,7 +1438,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1947 claims)
+### TRACE family (1949 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3387,5 +3389,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2118` | **PROVED** | Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register |
 | `BGS-TRACE-2119` | **PROVED** | Signed variation of the native eigenphase statistic and the cost of stable short-clock majorization |
 | `BGS-TRACE-2120` | **PROVED** | The true compatible scalar energy is equidistributed on near-critical balanced Bloch rectangles |
+| `BGS-TRACE-2121` | **PROVED** | Deterministic bounded-matrix depolarization in near-critical ordinary winding boxes of the native holonomies |
+| `BGS-TRACE-2122` | **PROVED** | Hilbert–Schmidt mixing and a logarithmic library of true near-critical winding loops |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
