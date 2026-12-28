@@ -91,6 +91,12 @@ completes the exact finite nonzero-level orbit partition in the original code.
 All six TorusLevelSets propositions now have only ordinary kernel axioms
 or are axiom-free; the remaining native-evaluation sites are in other modules.
 
+The [cycle-twenty coupled PairKey count](../record/audits/editorial_review_cycle20_20261228/lean_gate/pair-count-coset-kernel-receipt.json)
+replaces the remaining native evaluation of the exact 423,879 fourth-moment
+finite count with structural key permutation and grouped coset arithmetic.
+All three original public statements retain their finite scope; none
+now uses native evaluation.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)

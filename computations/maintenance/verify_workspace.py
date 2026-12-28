@@ -464,6 +464,15 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_neumann_triangular_haar',
     'verify_neumann_unshadowed_odd_winding',
     'verify_neumann_weighted_relative_gap_phase',
+    'replay_mixed_clock_exact_seams',
+    'replay_native_cyclic_direct_windows',
+    'replay_native_raw_chord_boolean_blocks',
+    'replay_native_raw_chord_interval_exchange',
+    'replay_prime_extreme',
+    'verify_neumann_native_all_clock_weyl_escape',
+    'verify_neumann_native_harmonic_laguerre',
+    'verify_neumann_native_harmonic_laguerre_independent',
+    'verify_neumann_native_shallow_entry_genus',
 })
 
 

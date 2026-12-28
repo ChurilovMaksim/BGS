@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle20_20261228/independent_trace461/independent_prime.py", line 37, in <module>
+    h=cyclic_hist(S,p);occ[S]=[(i,w) for i,w in enumerate(h) if w];cycles+=1
+      ^^^^^^^^^^^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle20_20261228/independent_trace461/independent_prime.py", line 25, in cyclic_hist
+    ck(sum(H)==factorial(m),'rooted cycle multiplicity')
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle20_20261228/independent_trace461/independent_prime.py", line 10, in ck
+    if not x:raise ArithmeticError(m)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: rooted cycle multiplicity

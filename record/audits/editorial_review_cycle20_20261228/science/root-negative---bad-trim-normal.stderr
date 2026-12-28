@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle20_20261228/science/independent_affine_and_trim.py", line 68, in <module>
+    if mode=="sqrt":require((d*largest)**2<=q,"improved sqrt cap")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle20_20261228/science/independent_affine_and_trim.py", line 12, in require
+    raise ArithmeticError(msg)
+ArithmeticError: improved sqrt cap

@@ -101520,123 +101520,126 @@ This is a genuine high-rank actual quantitative broad near-unit singular sector 
 \setlength{\emergencystretch}{6em}
 \section{Uniform-phase diffuse packet quasimodes and superquadratic logarithmic survival by conditional purity}\label{bgs-1817-companion-native-logarithmic-packet-filter-uniform-phase-and-purity-companion-uniform-phase-diffuse-packet-quasimodes-and-superquadratic-logarithmic-survival-by-conditional-purity}
 
-\textbf{Companion to BGS-TRACE-1817.} Uniform true sine filter F\_z for every unit phase z; any invariant equal-total product-area self-joining (paired or nonpair) with same native cutoff estimates, affine joint angle Haar(A\_z) weak comparison even z varying, phase-constrained joint subspace rank\ensuremath{\ge}cN\ensuremath{{}^2}/logN and at least that many near-zero singular values of PQP\ensuremath{-}zI (not eigen). Unfiltered packet covariance op\ensuremath{\le}N\^{}-2 gives actual complementary near-unit monitor rank\ensuremath{\ge}(1\ensuremath{-}o(1))N\ensuremath{{}^2} at full 2H with growing subcritical free-date holonomy controls but no common phase condition. Atomless conditional incoming coherent purity q\_N\ensuremath{\to}0 direct dominated convergence; trim source cells with conditional op\textgreater sqrt q\_N, lost mass\ensuremath{\le}sqrt q, op covariance\ensuremath{\le}sqrt q/N\ensuremath{{}^2}, actual joint/monitor ranks \ensuremath{\omega}(N\ensuremath{{}^2}/logN) per phase and \ensuremath{\omega}(N\ensuremath{{}^2}) unconstrained; fixed-mass trim threshold4q gives cN\ensuremath{{}^2}/q unconstrained but not full diffuse limit. No polynomial q rate from atomlessness alone, no superlog clock or BGS.
+\textbf{Companion to BGS-TRACE-1817.}
+The true sine filter \(F_z\) is uniform for every unit phase \(z\), and works for any invariant equal-total product-area self-joining (paired or nonpair) with the same native cutoff estimates. Affine joint angle probabilities approach Haar on \(A_z\) weakly, even for varying \(z\). The phase-constrained joint subspace has rank at least \(cN^2/\log N\), with at least that many near-zero singular values of \(PQP-zI\), not necessarily eigenvalues. The unfiltered packet covariance bound \(N^{-2}\) gives actual complementary near-unit monitor rank at least \((1-o(1))N^2\) at full \(2H\), with growing subcritical free-date holonomy controls but without a common phase condition. Atomless conditional incoming coherent purity gives \(q_N\to0\) by dominated convergence. Trimming source cells with conditional operator norm \(>\sqrt{q_N}\) loses mass at most \(\sqrt{q_N}\), improves the covariance cap to \(\sqrt{q_N}/N^2\), and improves actual joint and monitor ranks to \(\omega(N^2/\log N)\) per phase and \(\omega(N^2)\) unconstrained. Fixed-mass trimming at threshold \(4q_N\) gives \(cN^2/q_N\) unconstrained, not the full diffuse limit. No polynomial \(q_N\) rate from atomlessness alone, no superlogarithmic clock or BGS result.
 
-\textbf{Separate companion to exact TRACE1817 source} \nolinkurl{native-logarithmic-nonpair-packet-filter-high-rank-quasimodes-final.md} SHA256 \texttt{\nolinkurl{56d221550059732a8681c9869295509c31aef70613b15af22c82d8cabce3a9b2}}. Preserve that source unchanged. Here are three direct improvements: every unit common phase with uniform constants, the same packet construction for any invariant product-area self-joining supported on equal conjugacy total, and larger actual near-lossless singular rank by avoiding phase filter and/or trimming the incoming conditional packet purity. All concern actual fixed physical tau and true broad complementary compression at a fixed positive multiple of log N. No polynomially longer survival, lower gap, full growing one-design frame, or pinned BGS law.
+This is a separate companion to the exact logarithmic packet-filter proof in TRACE1817. Its three direct improvements are every unit common phase with uniform constants, the same packet construction for any invariant product-area self-joining supported on equal conjugacy total, and larger near-lossless singular rank by avoiding phase filtering and/or trimming incoming conditional packet purity. All concern actual fixed physical \(\tau\) and true broad complementary compression at a fixed positive multiple of \(\log N\). No polynomially longer survival, lower gap, full growing one-design frame, or pinned BGS law follows.
 
 \subsection{1. Uniform common phase and any invariant equal-total self-joining}\label{bgs-1817-companion-native-logarithmic-packet-filter-uniform-phase-and-purity-companion-uniform-common-phase-and-any-invariant-equal-total-self-joining}
 
-Let the notations Q,R\_l,P,\ensuremath{\Pi}, H=floor(c log N), packet law \ensuremath{\Omega}\_N, and all quantitative fixed-log estimates be those of TRACE1817. Replace its sine filter F\_0(Q)=\ensuremath{\sum}\_\{j=0\}\^{}\{H\ensuremath{-}1\}a\_j Q\^{}j by
+Use \(Q,R_l,P,\Pi,H=\lfloor c\log N\rfloor\), packet law \(\Omega_N\), and the quantitative fixed-log estimates of TRACE1817. Replace its sine filter \(F_0(Q)=\sum_{j=0}^{H-1}a_jQ^j\) by
+\[
+F_z(Q)=\sum_{j=0}^{H-1}a_jz^{-j}Q^j,\qquad |z|=1.
+\]
+This external scalar label selects an auxiliary vector window; it is not a rephasing of fixed physical \(U_N\) or \(W_l\). Every covariance comparison used in TRACE1817, Sections 3--7, is uniform in \(z\), since \(\sum |a_jz^{-j}|^2=1\), \(\sum |a_jz^{-j}|\le\sqrt H\), diagonal \(j=k\) products have phase modulus one, and off-diagonal estimates bound absolute integrals. In particular \(\|F_z\|\le\sqrt H\). Reindexing \((Q-z)F_z\) yields coefficient \(z^{-j}(a_j-a_{j+1})\) of \(Q^{j+1}\), \(j=-1,\ldots,H-1\), with \(a_{-1}=a_H=0\). Its squared coefficient sum remains precisely
+\(\mu_H=4\sin^2(\pi/(2(H+1)))\), independent of \(z\).
+All clock-error estimates accordingly use \(\|(Q-z)Y\|^2\) instead of \(\|(Q-I)Y\|^2\), with exactly the same constants.
 
-\begin{verbatim}
-F_z(Q)=sum_{j=0}^{H-1}a_j z^{-j} Q^j,     |z|=1.
-\end{verbatim}
+Moreover the packet proof used the classical joining \(J\) only via four-endpoint actual simultaneous \(F\)-invariance, same-sign pair marginals \(m\otimes m\), equal conjugacy-sum support, and consequently each individual area marginal. It did not use conditional atomlessness in any of the log-time Egorov, self-return, filter, Gaussian concentration, projection or spectral overlap estimates. Thus fix any self-joining \(J\) of \(m\otimes m\) on \(M=(\mathbb T^2)^2\) for \(G=F\times F\) supported on the equal conjugacy-total relation. Its four-arm physical law serves identically, even for a paired classical graph. In particular classical pairing alone does not force spectral pairing. The atomless distinctness of the special TRACE1293 joining remains valid and supplies the actual nonpair conclusion when that \(J\) is chosen.
 
-This is an external scalar label selecting an auxiliary vector window, not any rephasing of fixed physical U\_N or W\_l. Every covariance comparison used in TRACE1817's §§3--7 is uniform in z, because \ensuremath{\sum}\textbar a\_j z\^{}\{-j\}\textbar\ensuremath{{}^2}=1, \ensuremath{\sum}\textbar a\_j z\^{}\{-j\}\textbar\ensuremath{\le}\ensuremath{\surd}H, diagonal j=k products have phase modulus one, and off-diagonal estimates bound absolute integrals. In particular \textbar\textbar F\_z\textbar\textbar\ensuremath{\le}\ensuremath{\surd}H. Reindexing (Q\ensuremath{-}z)F\_z yields coefficient z\^{}\{-j\}(a\_j\ensuremath{-}a\_\{j+1\}) of Q\^{}\{j+1\}, j=\ensuremath{-}1,\ldots,H\ensuremath{-}1, with a\_\{\ensuremath{-}1\}=a\_H=0. Its squared coefficient sum remains precisely \ensuremath{\mu}\_H=4sin\ensuremath{{}^2}(\ensuremath{\pi}/(2(H+1))), independent of z. All clock-error estimates accordingly use \textbar\textbar(Q\ensuremath{-}z)Y\textbar\textbar\ensuremath{{}^2} in place of \textbar\textbar(Q\ensuremath{-}I)Y\textbar\textbar\ensuremath{{}^2}, with exactly the same constants.
+For every \(|z|=1\) there exist selected deterministic unit vectors \(X_{N,z}\in E=\operatorname{ran}P\cap(\operatorname{ran}\Pi)^\perp\) with true common and broad quasimode defects
+\[
+\|(Q-z)X_{N,z}\|,\ \|(PQP-z)X_{N,z}\|\le C/\log N,
+\]
+uniform subcritical \(|l|_\infty\le N^a\) winding/date residuals of TRACE1817, all-date hard survival up to \(2H\), high operator-Schmidt rank bound (2) there, and individual physical one-leg trace-flatness. Constants in all quantitative estimates are uniform in \(z\). For each fixed continuous Husimi test, convergence to \(J\) holds uniformly in \(z\) because the cross-term, diagonal and quadratic variance estimates were uniform in \(z\), and deterministic sample selection uses their uniform probability bounds for each \(z\) separately. No simultaneous random sample across an uncountable set is asserted.
 
-Moreover the packet proof used the classical joining J only via four-endpoint actual simultaneous F-invariance, same-sign pair marginals m\ensuremath{\otimes}m, equal conjugacy-sum support, and consequently each individual area marginal. It did not use conditional atomlessness in any of the log-time Egorov, self-return, filter, Gaussian concentration, projection or spectral overlap estimates. Thus fix ANY self-joining J of m\ensuremath{\otimes}m on M=(T\ensuremath{{}^2})\^{}2 for G=F\ensuremath{\times}F supported on the equal conjugacy-total relation; its four-arm physical law serves identically, even if J is a paired classical graph. In particular classical pairing alone does not force spectral pairing. The atomless distinctness of the special TRACE1293 joining remains valid and supplies the actual nonpair conclusion when that J is chosen.
+For the eigenangle coordinate probability of the selected vector, noncommon independent-date Fourier coefficients through the fixed \(c\log N\) window have the same inverse-power bound by absolute overlaps. A fixed all-equal date \(k\) has overlap with \(Q^k\) equal to \(z^k+O_k(1/\log N)\) by the signed unitary telescope. The normalized Haar law of the affine three-torus
+\[
+A_z=\{\exp(i(\theta_1+\theta_2-\theta_3-\theta_4))=z\}
+\]
+has precisely these limiting Fourier coefficients: zero off the diagonal date tuples and \(z^k\) on a diagonal date \(k\). Therefore for every fixed continuous four-angle test the difference of selected-vector expectation and Haar-\(A_z\) expectation tends to zero uniformly in \(z\), by uniform trigonometric approximation. This handles \(z\) varying with \(N\) without implying a single global quantum eigenangle law for \(U_N\). Pair phase arc caps and four-distinct near-pair mass bounds remain as in TRACE1817. Even a paired classical Husimi limit may now carry diffuse affine spectral angle probability.
 
-Thus for every \textbar z\textbar=1 there exist selected deterministic unit vectors X\_\{N,z\}\ensuremath{\in}ran P\ensuremath{\cap}\ensuremath{\Pi}\^{}\ensuremath{\perp} with true common and broad quasimode defects \textbar\textbar(Q\ensuremath{-}z)X\textbar\textbar, \textbar\textbar(PQP\ensuremath{-}z)X\textbar\textbar\ensuremath{\le}C/log N, uniform subcritical \textbar l\textbar\ensuremath{\le}N\^{}a/date residuals of TRACE1817, all-date hard survival up to 2H, high operator-Schmidt rank bound (2) there, and individual physical one-leg trace-flatness. Constants in all quantitative estimates uniform z. For each fixed continuous Husimi test, convergence to J holds uniformly z because the cross-term, diagonal and quadratic variance estimates were uniform in z, and deterministic sample selection uses their uniform probability bounds (for each z separately); no simultaneous random sample across an uncountable set asserted.
+The covariance projected to \(E\) has operator cap \(H/N^2\) and trace \(1+o(1)\) uniformly in \(z\). The positive combined form in TRACE1817, Section 7, works with \(H^2(Q-z)^*(Q-z)|_E\). Thus for every unit phase \(z\), uniformly, there is a linear \(S_{N,z}\subset E\) of dimension at least \(cN^2/\log N\) on which every unit vector has common phase defect at most \(C/\log N\), growing subcritical holonomies' squared sum inverse power, and monitor at \(2H\) near-isometric, as in TRACE1817. In particular at least \(cN^2/\log N\) singular values of \(PQP-zI_E\) are at most \(C/\log N\), by min--max on that subspace and compression not increasing the full phase residual. These are near-zero singular values, not necessarily near-\(z\) eigenvalues of the nonnormal compression. Distinct phase subspaces need not be orthogonal or coherently summable; their ranks are not added across phases.
 
-For the eigenangle coordinate probability of the selected vector, noncommon independent date tuple Fourier coefficients through the fixed c log N window have the same inverse-power bound by absolute overlaps. A fixed all-equal date k has overlap with Q\^{}k equal to z\^{}k+O\_k(1/log N), by signed unitary telescope. The normalized Haar law of the affine three-torus
+\subsection{2. Unfiltered positive packet covariance improves pure survival rank to \(N^2\)}\label{bgs-1817-companion-native-logarithmic-packet-filter-uniform-phase-and-purity-companion-unfiltered-positive-packet-covariance-improves-pure-survival-rank-to-nuxb2}
 
-\begin{verbatim}
-A_z={exp(i(theta_1+theta_2-theta_3-theta_4))=z}
-\end{verbatim}
+With no common-clock phase requirement, use the unfiltered ensemble \(Z\) of covariance \(\Omega_N\) in TRACE1817, Section 3 (or the same for any \(J\) above). Before sine filtering, the exact cap is \(\|\Omega_N\|\le N^{-2}\), not \(H/N^2\), and trace one. All positive exterior and subcritical shifted holonomy estimates from TRACE1817 were for every true packet \(\Psi_j(w)\) in the selected corridor. Thus directly for the unfiltered \(Z\),
+\[
+\begin{aligned}
+\mathbb E\|(I-P)Q^dZ\|^2&\le CN^{-\kappa},
+&&0\le d\le2H,\\
+\mathbb E\|(R_l-I)Q^dZ\|^2&\le CN^{-p_0},
+&&0\le d\le2H,\quad |l|_\infty\le N^a .
+\end{aligned}
+\]
+Also \(\mathbb E\|\Pi Z\|^2\le2/N^2\) by exact rank-two Haar. Let \(J_E=P(I-\Pi)\), \(x=J_E Z\) and \(\Omega^c=J_E\Omega_NJ_E\). Then \(\operatorname{tr}\Omega^c=1+o(1)\), \(\|\Omega^c\|\le N^{-2}\), and projection-difference expected squared norm is at most \(CN^{-\kappa}\) (decrease the fixed exponent). All displayed estimates hold on \(x\) up to the same positive error by unitary \(Q^d\) and pair operator norms at most two. Write \(A=PQP|_E\). The true projected/free trajectory telescope gives
+\[
+\mathbb E\|A^{2H}x-Q^{2H}x\|^2
+\le 2H\sum_{d=1}^{2H}\mathbb E\|(I-P)Q^dx\|^2
+\le CH^2N^{-\kappa}.
+\]
+It follows that
+\[
+\operatorname{tr}([I_E-(A^{2H})^*A^{2H}]\Omega^c)
+\le 2(\mathbb E\|x\|^2)^{1/2}
+(\mathbb E\|A^{2H}x-Q^{2H}x\|^2)^{1/2},
+\]
+which is inverse-power small.
 
-has precisely these limiting Fourier coefficients: zero off the diagonal date tuples and z\^{}k on diagonal date k. Therefore for every fixed continuous four-angle test the difference of selected-vector expectation and Haar(A\_z) expectation tends to zero uniformly z, via uniform trigonometric approximation. This handles z varying with N, without implying a single global quantum eigenangle law for U\_N. Pair phase arc caps and four-distinct near-pair mass bounds remain as in TRACE1817. Even a paired classical Husimi limit may now carry diffuse affine spectral angle probability.
+Choose further sufficiently small fixed \(a>0\), \(2a<\min(\kappa,p_0)/4\) sufficing, and fixed \(\eta>0\) small enough thereafter. Form the positive operator on \(E\)
+\begin{equation*}
+\begin{aligned}
+B_{\mathrm{un}}&=N^\eta[I_E-(A^{2H})^*A^{2H}]\\
+&\quad+N^\eta\sum_{d=0}^{2H}\sum_{|l|_\infty\le N^a}
+ ((R_l-I)Q^d)^*((R_l-I)Q^d)|_E .
+\end{aligned}\tag{1}
+\end{equation*}
+The last restriction means compression of positive squared residual forms on full physical space. Then \(\operatorname{tr}(B_{\mathrm{un}}\Omega^c)=o(1)\) by the displayed estimates, since powers of \(H\) are harmless. Let \(E_{\mathrm{good}}\) be the spectral subspace \(B_{\mathrm{un}}\le1\); positivity gives retained trace \(1-o(1)\), and the covariance operator cap gives \(\dim E_{\mathrm{good}}\ge(1-o(1))N^2\). Every unit \(V\) in this actual linear subspace has
+\[
+\|A^{2H}V\|^2\ge1-N^{-\eta},\qquad
+\sum_{0\le d\le2H}\sum_{|l|_\infty\le N^a}\|(R_l-I)Q^dV\|^2\le N^{-\eta}.
+\]
+Thus at least \((1-o(1))N^2\) actual complementary broad singular values are at least \(\sqrt{1-N^{-\eta}}\) at the same clock \(2H\). There is no common-clock eigenphase residual condition on these vectors (contrast Section 1). Norms at earlier monitored dates are no smaller than final norm by contraction. In fact exact per-step orthogonality of projected loss gives
+\[
+\sum_{d<2H}\|QA^dV-A^{d+1}V\|^2=1-\|A^{2H}V\|^2\le N^{-\eta}.
+\]
+Comparing to free \(Q^dV\) by the ordinary unitary telescope and Cauchy--Schwarz yields \(\sup_{d\le2H}\|A^dV-Q^dV\|\le\sqrt{2H}\,N^{-\eta/2}\). The small subcritical residuals also transfer to actual monitored trajectory at each date (up to reduced inverse power; not summing every such residual unless exponents permit). No diffuse measure characterization of every vector in this large subspace is asserted.
 
-The covariance projected to E=ran P\ensuremath{\cap}\ensuremath{\Pi}\^{}\ensuremath{\perp} has operator cap H/N\ensuremath{{}^2} and trace1+o(1) uniformly z, and the positive combined form in TRACE1817 §7 works with H\ensuremath{{}^2}(Q\ensuremath{-}z)*(Q\ensuremath{-}z)\textbar\_E. It follows for every unit phase z, uniformly, there is a linear S\_\{N,z\}\ensuremath{\subset}E of dimension \ensuremath{\ge}c N\ensuremath{{}^2}/log N on which every vector (unit normalized) has common phase defect \ensuremath{\le}C/log N, growing subcritical holonomies' squared sum inverse power, and monitor at 2H near-isometric, as in TRACE1817. In particular at least c N\ensuremath{{}^2}/log N singular values of (PQP\ensuremath{-}z I\_E) are at most C/log N, by min-max on that subspace and compression not increasing the full phase residual. These are near-zero singular values, NOT necessarily near-z eigenvalues of the nonnormal compression. Distinct phase subspaces need not be orthogonal or coherently summable. We do not add their ranks across phases.
+\subsection{3. Atomless conditional fibres improve covariance cap beyond \(N^{-2}\)}\label{bgs-1817-companion-native-logarithmic-packet-filter-uniform-phase-and-purity-companion-atomless-conditional-fibres-improve-covariance-cap-beyond-n-2}
 
-\subsection{2. Unfiltered positive packet covariance improves pure survival rank to N\ensuremath{{}^2}}\label{bgs-1817-companion-native-logarithmic-packet-filter-uniform-phase-and-purity-companion-unfiltered-positive-packet-covariance-improves-pure-survival-rank-to-nuxb2}
+For the distinguished joining of TRACE1293 let \(\mu=h_*\mathrm{area}\), \(\mu\otimes\mu=\int\kappa_t\,d\sigma(t)\) over \(t=x_1+x_2\), and \(\sigma=\mu*\mu\). In linear coordinates \(\nu_h=\int\kappa_t\otimes\kappa_t\,d\sigma(t)\) on outgoing and incoming shores, then push physically by \(h^{-1}\). For \(\sigma\)-almost every \(t\), \(\kappa_t\) is atomless as proved in TRACE1293 by strict relative entropy obstruction to a finite conditional extension. The physical incoming pair coherent packet at \(y\) after rounding has unit vector \(\Psi_{\mathrm{in},N}(y)\) on its same-sign pair space (with conjugation, which changes no absolute overlap). Define its conditional mixture
+\[
+D_{t,N}=\int|\Psi_{\mathrm{in},N}(y)\rangle
+ \langle\Psi_{\mathrm{in},N}(y)|\,d\kappa_t(y)
+\]
+with physical rounding understood. For each such \(t\),
+\[
+\operatorname{tr}(D_{t,N}^2)
+=\iint|\langle\Psi_{\mathrm{in},N}(y),\Psi_{\mathrm{in},N}(y')\rangle|^2
+\,d\kappa_t(y)d\kappa_t(y')\longrightarrow0.
+\]
+Indeed for \(y\ne y'\) on the additive fibre their physical pairs differ on at least one leg by a fixed positive distance; after rounding the true initial coherent packet overlap tends to zero by actual Gaussian ambiguity localization (or Section 2 of TRACE1817 at \(j=0\) and positive disjoint cutoffs). The diagonal \(y=y'\) has \(\kappa_t\otimes\kappa_t\) mass zero. Dominated convergence applies to the bounded integrand; measurable \(t\) versions follow from the finite grid coefficient values in each \(N\). Thus \(\|D_{t,N}\|\le\sqrt{\operatorname{tr}(D_{t,N}^2)}\to0\) pointwise almost everywhere and
+\begin{equation*}
+q_N=\int\|D_{t,N}\|\,d\sigma(t)\longrightarrow0,\qquad
+0<q_N\le1. \tag{2}
+\end{equation*}
+This is qualitative conditional purity, no claimed quantitative fractal dimension or polynomial \(q_N\) rate.
 
-For no common-clock phase requirement, use the unfiltered ensemble Z of covariance \ensuremath{\Omega}\_N in TRACE1817 §3 (or the same for any J above). Before sine filtering, exact cap is \textbar\textbar \ensuremath{\Omega}\_N\textbar\textbar\ensuremath{\le}N\^{}-2 (not H/N\ensuremath{{}^2}), trace one. All positive exterior and subcritical shifted holonomy estimates from TRACE1817 were for every true packet \ensuremath{\Psi}\_j(z) in the selected corridor. Thus directly for the unfiltered Z,
+Group \(\Omega_N\) by rounded outgoing pair cell \(w\). Its probability \(p_w\) is exactly \(1/N^4\) by the same-sign area-product marginal and equal-area physical rounding. Given actual outgoing pair \(x\), incoming conditional law is \(\kappa_{s(h(x))}\) by conditional independence in \(\nu_h\). Thus given rounded cell \(w\), the incoming coherent density \(D_{w,N}\) is the average of \(D_{t,N}\) over the conditional outgoing points in that cell. By convexity of operator norm,
+\begin{equation*}
+\sum_w p_w\|D_{w,N}\|\le q_N,\qquad
+\Omega_N=\sum_w p_w|\Psi_{\mathrm{out},w}\rangle
+ \langle\Psi_{\mathrm{out},w}|\otimes D_{w,N}.\tag{3}
+\end{equation*}
+Trim cells with \(\|D_{w,N}\|>\sqrt{q_N}\), discarding entire four-arm packet mass associated with those outgoing cells. Their mass is at most \(\sqrt{q_N}\) by Markov. Let \(\Omega_N^\sharp\) be the resulting positive subprobability covariance, with \(0\le\Omega_N^\sharp\le\Omega_N\) and trace at least \(1-\sqrt{q_N}\). Each retained \(D_{w,N}\le\sqrt{q_N}I\), and
+\(\sum_w p_w|\Psi_{\mathrm{out},w}\rangle\langle\Psi_{\mathrm{out},w}|=I_{\mathrm{out}}/N^2\) exactly. Consequently
+\begin{equation*}
+\|\Omega_N^\sharp\|\le\sqrt{q_N}/N^2. \tag{4}
+\end{equation*}
+The construction is physical rounding followed by selecting source cells, not conditioning quantum superpositions by arbitrary partial trace. It acts on the classical packet mixture before quantization filter.
 
-\begin{verbatim}
-E||(I-P)Q^d Z||^2 <= C N^-kappa,      0<=d<=2H,
-E||(R_l-I)Q^d Z||^2 <= C N^-p0,  0<=d<=2H, |l|_infinity<=N^a.
-\end{verbatim}
-
-Also E\textbar\textbar \ensuremath{\Pi}Z\textbar\textbar\ensuremath{{}^2}\ensuremath{\le}2/N\ensuremath{{}^2} by exact rank-two Haar. Let J\_E=P(I\ensuremath{-}\ensuremath{\Pi}), x=J\_E Z, \ensuremath{\Omega}\^{}c=J\_E \ensuremath{\Omega}\_N J\_E. Then trace \ensuremath{\Omega}\^{}c=1+o(1), \textbar\textbar \ensuremath{\Omega}\^{}c\textbar\textbar\ensuremath{\le}N\^{}-2, projection difference expected squared norm\ensuremath{\le}C N\^{}-\ensuremath{\kappa} (decrease fixed exponent). All displayed estimates hold on x up to same positive error by unitary Q\^{}d and pair operator norms\ensuremath{\le}2. Write A=PQP on E. True projected/free trajectory telescope gives
-
-\begin{verbatim}
-E||A^{2H}x-Q^{2H}x||^2 <= 2H *sum_{d=1}^{2H} E||(I-P)Q^d x||^2
-                         <=C H^2 N^-kappa,
-\end{verbatim}
-
-hence
-
-\[\begin{aligned}
-\operatorname{tr}((I_E-(A^{2H})^*A^{2H})\Omega^c)
- &\le 2(\mathbb E\|x\|^2)^{1/2}\\
- &\qquad\cdot(\mathbb E\|A^{2H}x-Q^{2H}x\|^2)^{1/2},
-\end{aligned}\]
-
-inverse-power small.
-
-Choose a further sufficiently small fixed a\textgreater0 (2a\textless min(\ensuremath{\kappa},p0)/4 suffices) and fixed \ensuremath{\eta}\textgreater0 small enough after this choice. Form the positive operator on E
-
-\begin{verbatim}
-B_un=N^eta [I_E-(A^{2H})*A^{2H}]
-      +N^eta sum_{d=0}^{2H} sum_{|l|_infinity<=N^a}
-              ((R_l-I)Q^d)*((R_l-I)Q^d)|_E .             (1)
-\end{verbatim}
-
-The last restriction means compression of positive squared residual forms on full physical space. Then tr(B\_un \ensuremath{\Omega}\^{}c)=o(1) by the displayed estimates (powers of H harmless). Let E\_good be spectral projection B\_un\ensuremath{\le}1; positivity gives retained trace1\ensuremath{-}o(1), and covariance operator cap gives dim E\_good\ensuremath{\ge}(1\ensuremath{-}o(1))N\ensuremath{{}^2}. Every unit V in this actual linear subspace has
-
-\begin{verbatim}
-||A^{2H}V||^2>=1-N^-eta,
-sum_{d<=2H,|l|<=N^a} ||(R_l-I)Q^d V||^2<=N^-eta.
-\end{verbatim}
-
-Thus at least (1\ensuremath{-}o(1))N\ensuremath{{}^2} actual complementary broad singular values are \ensuremath{\ge}sqrt(1\ensuremath{-}N\^{}-\ensuremath{\eta}) at the same clock 2H. No common clock eigenphase residual condition on these vectors (contrast §1). Norms at earlier monitored dates no smaller than final norm by contraction. In fact exact per-step orthogonality of projected loss gives \ensuremath{\sum}\_\{d\textless2H\}\textbar\textbar Q A\^{}d V\ensuremath{-}A\^{}\{d+1\}V\textbar\textbar\ensuremath{{}^2}=1\ensuremath{-}\textbar\textbar A\^{}\{2H\}V\textbar\textbar\ensuremath{{}^2}\ensuremath{\le}N\^{}-\ensuremath{\eta}. Comparing to free Q\^{}d V by ordinary unitary telescope and Cauchy yields sup\_\{d\ensuremath{\le}2H\}\textbar\textbar A\^{}d V\ensuremath{-}Q\^{}d V\textbar\textbar\ensuremath{\le}\ensuremath{\surd}(2H)N\^{}-\ensuremath{\eta}/2, so the small subcritical residuals also transfer to actual monitored trajectory at each date (up to reduced inverse power; not summing every such residual unless exponents permit). No diffuse measure characterization of every vector in this large subspace.
-
-\subsection{3. Atomless conditional fibres improve covariance cap beyond N\^{}-2}\label{bgs-1817-companion-native-logarithmic-packet-filter-uniform-phase-and-purity-companion-atomless-conditional-fibres-improve-covariance-cap-beyond-n-2}
-
-For the distinguished joining of TRACE1293, let \ensuremath{\mu}=h\_*area and \ensuremath{\mu}\ensuremath{\otimes}\ensuremath{\mu}=\ensuremath{\int}\ensuremath{\kappa}\_t d\ensuremath{\sigma}(t) over t=x\_1+x\_2, \ensuremath{\sigma}=\ensuremath{\mu}*\ensuremath{\mu}. In linear coordinates \ensuremath{\nu}\_h=\ensuremath{\int}\ensuremath{\kappa}\_t\ensuremath{\otimes}\ensuremath{\kappa}\_t d\ensuremath{\sigma}(t) on outgoing/incoming shores, then push physically by h\^{}-1. For \ensuremath{\sigma}-a.e. t, \ensuremath{\kappa}\_t atomless as proved in TRACE1293 by strict relative entropy obstruction to a finite conditional extension. The physical incoming pair coherent packet at y after rounding has unit vector \ensuremath{\Psi}\_\{in,N\}(y) on its same-sign pair space (with conjugation, which changes no absolute overlap). Define its conditional mixture D\_\{t,N\}=\ensuremath{\int} \textbar \ensuremath{\Psi}\_\{in,N\}(y)\textgreater\textless \ensuremath{\Psi}\_\{in,N\}(y)\textbar d\ensuremath{\kappa}\_t(y) with physical rounding understood. For each such t,
-
-\begin{verbatim}
-tr(D_{t,N}^2)=intint |<Psi_{in,N}(y),Psi_{in,N}(y')>|^2 dkappa_t(y)dkappa_t(y') ->0.
-\end{verbatim}
-
-Indeed for y\ensuremath{\ne}y' on the additive fibre their physical pairs differ on at least one leg by a fixed positive distance; after rounding the true initial coherent packet overlap tends zero by actual Gaussian ambiguity localization (or §2 of TRACE1817 at j=0 and positive disjoint cutoffs). The diagonal y=y' has \ensuremath{\kappa}\_t\ensuremath{\otimes}\ensuremath{\kappa}\_t mass zero. Dominated convergence applies to the bounded integrand; measurable t versions follow directly from the finite grid coefficient values in each N. Thus \textbar\textbar D\_\{t,N\}\textbar\textbar\ensuremath{\le}sqrt(tr D\_\{t,N\}\ensuremath{{}^2})\ensuremath{\to}0 pointwise a.e. and
-
-\begin{verbatim}
-q_N=int ||D_{t,N}|| dsigma(t) ->0,     0<q_N<=1 .                (2)
-\end{verbatim}
-
-This is qualitative conditional purity, no claimed quantitative fractal dimension or polynomial q rate.
-
-Group \ensuremath{\Omega}\_N by rounded outgoing pair cell w. Its probability p\_w is exactly 1/N\ensuremath{{}^4} by same-sign area product marginal and equal-area physical rounding. Given actual outgoing pair x, incoming conditional law is \ensuremath{\kappa}\_\{s(h(x))\} by conditional independence in \ensuremath{\nu}\_h. Thus given rounded cell w, the incoming coherent density D\_\{w,N\} is the average of D\_\{t,N\} over the conditional outgoing points in that cell. By convexity of operator norm,
-
-\begin{verbatim}
-sum_w p_w ||D_{w,N}|| <= q_N,
-Omega_N=sum_w p_w |Psi_{out,w}><Psi_{out,w}|tensorD_{w,N} .             (3)
-\end{verbatim}
-
-Trim cells with \textbar\textbar D\_\{w,N\}\textbar\textbar\textgreater sqrt(q\_N), discarding entire four-arm packet mass associated with those outgoing cells. Their mass at most sqrt q\_N by Markov. Let \ensuremath{\Omega}\_N\^{}sharp be the resulting positive subprobariance covariance, clearly 0\ensuremath{\le}\ensuremath{\Omega}\_N\^{}sharp\ensuremath{\le}\ensuremath{\Omega}\_N, trace\ensuremath{\ge}1\ensuremath{-}sqrt q\_N. Because each retained D\_\{w,N\}\ensuremath{\le}sqrt q\_N I, and \ensuremath{\sum}\_w p\_w \textbar \ensuremath{\Psi}\_out,w\textgreater\textless \ensuremath{\Psi}\_out,w\textbar=I\_out/N\ensuremath{{}^2} exactly,
-
-\begin{verbatim}
-||Omega_N^sharp|| <= sqrt(q_N)/N^2 .                            (4)
-\end{verbatim}
-
-The construction is physical rounding followed by selecting source cells, not conditioning quantum superpositions by arbitrary partial trace. In particular it acts on the classical packet mixture before quantization filter.
-
-All positive exterior, Haar, subcritical holonomy and free-time expected squared-error bounds on the retained packet law remain bounded by the previous values since it is a subprobability dominated by \ensuremath{\nu}. Cross-time estimates (absolute integrated integrand bound) likewise unchanged. Diagonal physical test expectations differ from \ensuremath{\nu} by at most \textbar\textbar test\textbar\textbar\ensuremath{\infty} sqrt q\_N uniformly in simultaneous dates by original \ensuremath{\nu} invariance and total removed mass; same-sign and one-leg \emph{mean} quantum marginals change in trace norm by at most removed mass, using positivity/contraction. Normalization of filtered trace remains 1+o(1) (diagonal trace retained and cross integrals power-small). All single-leg variance bounds unchanged or improved by positivity. Thus both selected-vector and linear subspace proofs apply after this trim, with covariance cap improved by sqrt q\_N; no rate for removed mass is needed, since all residual/exterior estimates use only upper bounds on positive functions, not invariance of the trimmed measure itself. The selected vectors can retain the same diffuse J=\ensuremath{\nu} weak limit and rank conclusions, while the actual true broad subspaces have strengthened dimension:
-
+All positive exterior, Haar, subcritical holonomy and free-time expected squared-error bounds on the retained packet law remain bounded by previous values since it is a subprobability dominated by \(\nu\). Cross-time estimates (absolute integrated integrand bound) likewise remain unchanged. Diagonal physical test expectations differ from \(\nu\) by at most \(\|\mathrm{test}\|_\infty\sqrt{q_N}\) uniformly in simultaneous dates by original \(\nu\)-invariance and total removed mass. Same-sign and one-leg mean quantum marginals change in trace norm by at most removed mass, using positivity/contraction. Normalization of filtered trace remains \(1+o(1)\) (diagonal trace retained and cross integrals power-small). All single-leg variance bounds remain unchanged or improve by positivity. Thus both selected-vector and linear subspace proofs apply after this trim with covariance cap improved by \(\sqrt{q_N}\); no rate for removed mass is needed, since all residual/exterior estimates use only upper bounds on positive functions, not invariance of the trimmed measure itself. The selected vectors can retain the same diffuse \(J=\nu\) weak limit and rank conclusions, while the actual true broad subspaces have strengthened dimension:
 \begin{itemize}
-\tightlist
-\item
-  phase-constrained statement of §1 using F\_z \ensuremath{\Omega}\_N\^{}sharp F\_z*: dim S\_\{N,z\}\ensuremath{\ge}c N\ensuremath{{}^2}/(H sqrt q\_N)=\ensuremath{\omega}(N\ensuremath{{}^2}/log N), uniformly in every phase z, same actual residual and monitor bounds;
-\item
-  phase-unconstrained §2 using \ensuremath{\Omega}\_N\^{}sharp directly: at least c N\ensuremath{{}^2}/sqrt q\_N=\ensuremath{\omega}(N\ensuremath{{}^2}) complementary near-unit singular values at full 2H, uniform true subcritical windings and survival as above.
+\item Phase-constrained statement of Section 1 using \(F_z\Omega_N^\sharp F_z^*\):
+\(\dim S_{N,z}\ge cN^2/(H\sqrt{q_N})=\omega(N^2/\log N)\), uniformly in every phase \(z\), with the same actual residual and monitor bounds.
+\item Phase-unconstrained Section 2 using \(\Omega_N^\sharp\) directly: at least \(cN^2/\sqrt{q_N}=\omega(N^2)\) complementary near-unit singular values at full \(2H\), with uniform true subcritical windings and survival as above.
 \end{itemize}
-
-For unconstrained rank alone one can alternatively trim at threshold 4 q\_N, retaining mass\ensuremath{\ge}3/4 and cap 4 q\_N/N\ensuremath{{}^2}, giving rank\ensuremath{\ge}c N\ensuremath{{}^2}/q\_N with no claim to recover the full \ensuremath{\nu} weak limit after this fixed-mass trim. All statements remain consistent with actual finite-space dimension and previous long-time subcubic upper bounds (our times are only fixed log multiples). In particular no polynomial q\_N estimate is inferred from conditional atomlessness alone: the only proof of (2) is dominated convergence of conditional coherent purity, whose rate is unquantified. Further quantitative control of conditional concentration would be a distinct geometric/entropy input, not a consequence of the present qualitative disintegration argument.
+For unconstrained rank alone one can alternatively trim at threshold \(4q_N\), retaining mass at least \(3/4\) and cap \(4q_N/N^2\), giving rank at least \(cN^2/q_N\) without claiming to recover the full \(\nu\) weak limit after this fixed-mass trim. All statements are consistent with actual finite-space dimension and previous long-time subcubic upper bounds (the times here are only fixed log multiples). In particular no polynomial \(q_N\) estimate is inferred from conditional atomlessness alone. The proof of (2) is dominated convergence of conditional coherent purity, whose rate is unquantified. Further quantitative control of conditional concentration would be a distinct geometric/entropy input, not a consequence of this qualitative disintegration argument.
 
 \subsection{4. Verification scope}\label{bgs-1817-companion-native-logarithmic-packet-filter-uniform-phase-and-purity-companion-verification-scope}
 
-This companion only changes filter phase and positive covariance caps, preserving exact previously audited TRACE1817. Finite tests should verify phase coefficient index, affine torus Fourier annihilator, PSD trace/rank dimension bounds with retained subprob covariance, and scalar convex/Markov trimming arithmetic. No full proof of the original classical atomless disintegration, the packet calculus, native long-time mixing, or fixed pinned BGS is claimed by finite tests. Standard finite Gaussian sign/moment proof and exact ordinary Weyl operator facts remain the same internal dependencies; no new load-bearing external reference.
+This companion changes only filter phase and positive covariance caps, preserving exact previously audited TRACE1817. Finite tests concern phase coefficient index, affine torus Fourier annihilator, PSD trace/rank dimension bounds with retained subprobability covariance, and scalar convex/Markov trimming arithmetic. No full proof of the original classical atomless disintegration, packet calculus, native long-time mixing, or fixed pinned BGS is claimed by finite tests. Standard finite Gaussian sign/moment proof and exact ordinary Weyl operator facts remain the same internal dependencies; no new load-bearing external reference.
+
 \endgroup
 
 \begingroup
@@ -102436,156 +102439,382 @@ This gains a genuinely super-half-Ehrenfest \textbf{lower} singular-rank interva
 \section{Two-sided conditional regularity for arbitrary integral affine factors of quadratic-torus Gibbs products}\label{bgs-1821-two-sided-conditional-regularity-for-arbitrary-integral-affine-factors-of-quadratic-torus-gibbs-products}
 
 % Historical integration metadata: mandatory exact-head checks remain pending.
-\textbf{Registry:} BGS-TRACE-1821. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
+% Historical reviewed primary source SHA256 495c1475037856230b6768678f3ad514a64d21d4aecaae2278f75706edeb55c3.
+% Historical reviewed signed-sum companion SHA256 f519230e520132dc3caf5c6d0e544b1a24473cd7d7cd5c2948eba5d064cff37c.
+\textbf{Registry:} BGS-TRACE-1821. Scoped proof with independent mathematical review; finite controls and Lean kernels concern only constituent identities.
 
-\textbf{Candidate general theorem, independent review required.} Retain exact independently reviewed \nolinkurl{native-gibbs-homoclinic-conditional-frostman.md}, SHA256 \texttt{\nolinkurl{495c1475037856230b6768678f3ad514a64d21d4aecaae2278f75706edeb55c3}}, §§2--3 homoclinic translate comparison. We extend its single signed-sum upper Frostman bound to \textbf{every integral matrix factor and every integral projected observable}, with both upper and lower bounds on balls of each actual connected image component. The extra lower bound uses a constructive optimal-scale homoclinic net, not implied by packing alone. Independently, the concurrent signed-sum companion \nolinkurl{native-gibbs-homoclinic-conditional-net-companion.md} (SHA256 \texttt{\nolinkurl{f519230e520132dc3caf5c6d0e544b1a24473cd7d7cd5c2948eba5d064cff37c}}) proves the earlier-on-disk signed-sum lower law using an adjugate rotation grid and reduced-denominator Dirichlet argument. We credit that special-case result; §4 below gives an alternative two-sided rounding proof of the net, then the arbitrary projected factor and component-weighted extension. The novelty is the arbitrary A,B rank-sensitive and disconnected-image theory, not priority for the signed-sum lower law. This is general scalar Gibbs geometry even at singular factor laws; an actual higher-shore coherent-covariance cap follows, but not a proof of long-time monitored decay, pin universality, or a full BGS result.
+The homoclinic translate comparison in Sections 2--3 of the
+\BgsSource{mathematics/fixed-map/native-gibbs-homoclinic-conditional-frostman.md}{signed-sum conditional Frostman theorem}
+extends from a single signed sum to arbitrary fixed integral matrix factors
+and integral projected observables acting coordinatewise on torus vectors.
+Both upper and lower ball bounds hold on the actual connected image
+components. The lower bound uses a constructive optimal-scale homoclinic
+net and does not follow from packing alone. The independently established
+\BgsSource{mathematics/fixed-map/native-gibbs-homoclinic-conditional-net-companion.md}{signed-sum lower-bound companion}
+already proves the special-case lower law using an adjugate rotation
+grid and a reduced-denominator Dirichlet argument; Section~4 below gives
+an alternative two-sided rounding proof of the net and the arbitrary
+projected factor/component-weighted extension. The distinct contribution
+here is rank-sensitive regularity for general \(A,B\), including
+disconnected images, not priority for the signed-sum lower law.
+This is scalar Gibbs geometry even for singular factor laws, with an
+actual higher-shore coherent-covariance cap as a consequence. It does not
+prove long-time monitored decay, pin universality or the full BGS result.
 
 \subsection{1. Statement; rank, active oscillation cost and disconnected components}\label{bgs-1821-statement-rank-active-oscillation-cost-and-disconnected-components}
 
-Let L\ensuremath{\in}SL(2,Z) be hyperbolic, eigenvalues \ensuremath{\lambda}\textgreater1, \ensuremath{\lambda}\^{}-1\textgreater0, H=log \ensuremath{\lambda}; irrational stable/unstable eigenspaces. Use arbitrary fixed translation-invariant torus norms in each product (equivalent to sup norms). Let \ensuremath{\mu}\_i be fixed invariant Gibbs probabilities of real Hölder potentials \ensuremath{\psi}\_i for L, i=1,\ldots,k. Assume uniform two-sided fixed-radius Gibbs bounds as in the quoted input (in particular actual native geometric Gibbs \ensuremath{\mu}\_i=h\_*area satisfies them). Write \ensuremath{\Delta}\_i=osc \ensuremath{\psi}\_i\ensuremath{\ge}0, \ensuremath{\mu}=\ensuremath{\otimes}\_i \ensuremath{\mu}\_i. Fix any integral matrices A\ensuremath{\in}Z\^{}\{a\ensuremath{\times}k\}, B\ensuremath{\in}Z\^{}\{b\ensuremath{\times}k\}; they act on k torus vectors coordinatewise, hence define torus homomorphisms T\_A,T\_B. Affine constants added to either map only translate the resulting conditioning/observable, so we suppress them. The case a=0 (no conditioning) is allowed, as is B with zero rows.
+Let \(L\in\operatorname{SL}(2,\mathbb Z)\) be hyperbolic with positive
+eigenvalues \(\lambda>1\) and \(\lambda^{-1}>0\), and put \(H=\log\lambda\).
+Its stable and unstable eigenspaces are irrational. Use arbitrary fixed
+translation-invariant torus norms on each product, equivalent to sup
+norms. Let \(\mu_i\), \(i=1,\ldots,k\), be fixed invariant Gibbs
+probabilities of real Hölder potentials \(\psi_i\) for \(L\). Assume uniform
+two-sided fixed-radius Gibbs bounds as in the signed-sum theorem (in
+particular the actual native geometric Gibbs probabilities
+\(\mu_i=h_*\mathrm{area}\) satisfy them). Write
+\(\Delta_i=\operatorname{osc}\psi_i\ge0\),
+\(\mu=\bigotimes_i\mu_i\).
+Fix integral matrices \(A\in\mathbb Z^{a\times k}\) and
+\(B\in\mathbb Z^{b\times k}\), acting coordinatewise on \(k\) torus vectors
+and defining torus homomorphisms \(T_A,T_B\). Affine constants added to
+either map only translate the conditioning or observable, and are
+suppressed. The case \(a=0\) (no conditioning) is allowed, as is \(B\)
+with zero rows.
 
-Put \ensuremath{\sigma}=(T\_A)\_*\ensuremath{\mu}, \ensuremath{\kappa}\_t the true regular conditional probabilities on T\_A\^{}\{-1\}(t), and \ensuremath{\eta}\_t=(T\_B)\_*\ensuremath{\kappa}\_t. Here t ranges over the image of T\_A, for \ensuremath{\sigma}-almost all t. Write K=ker\_R A and
+Put \(\sigma=(T_A)_*\mu\), let \(\kappa_t\) be the true regular
+conditional probabilities on \(T_A^{-1}(t)\), and put
+\(\eta_t=(T_B)_*\kappa_t\), for \(\sigma\)-almost all \(t\) in the
+image of \(T_A\). Write \(K=\ker_{\mathbb R}A\) and
+\[
+ d=\operatorname{rank}_{\mathbb R}(B|_K)
+   =\operatorname{rank}_{\mathbb R}\begin{bmatrix}A\\B\end{bmatrix}
+      -\operatorname{rank}_{\mathbb R}A. \tag{1}
+\]
+Suppose \(d\ge1\). Choose any integral \(k\times d\) matrix \(V\) such that
+\(AV=0\) and \(C=BV\) has rank \(d\). Such a matrix exists by row reduction
+over \(\mathbb Q\): the images of a rational basis of \(K\) span \(B(K)\);
+choose \(d\) columns with independent images and clear their denominators
+separately. Define the active row set
+\(I(V)=\{i:\operatorname{row}_i(V)\ne0\}\) and
+\[
+ \gamma=\frac{2}{H}\sum_{i\in I(V)}\Delta_i. \tag{2}
+\]
+One may optimize the choice of \(V\), for instance by using a small
+support of variables. All constants below may depend on the fixed map,
+potentials, matrices and \(V\), not on \(t\), radius or center.
 
-\begin{verbatim}
-d=rank_R(B|_K)=rank_R [A;B]-rank_R A.                         (1)
-\end{verbatim}
+Let \(G_0\) be the identity component of \(\ker T_A\), and
+\(D=T_B(G_0)\), a connected torus subgroup of \((\mathbb T^2)^b\) of real
+dimension \(2d\). The full image of \(T_A^{-1}(t)\) under \(T_B\) is a
+finite disjoint union of cosets \(D_{t,j}\) of \(D\), some of which may
+have \(\eta_t\)-mass zero. For \(\sigma\)-almost every \(t\), simultaneously
+for every \(x\in(\mathbb T^2)^b\) and \(0<r\le1\),
+\[
+ \eta_t\{y:\operatorname{dist}(y,x)\le r\}
+      \le C r^{\max(0,2d-\gamma)}. \tag{3}
+\]
+For each image coset \(D_{t,j}\) and every \(x\in D_{t,j}\),
+simultaneously,
+\[
+ \eta_t\{y:\operatorname{dist}(y,x)\le r\}
+      \ge c r^{2d+\gamma}\eta_t(D_{t,j}). \tag{4}
+\]
+Thus every positive-mass component has full conditional support and
+two-sided near-dimension bounds. When \(\gamma<2d\), (3) in particular
+excludes atoms. For a ball centered on a positive-mass component and
+smaller than its fixed separation from the other components, the local
+lower and upper dimension inequalities lie in
+\([2d-\gamma,2d+\gamma]\); existence of a local dimension is not claimed.
+When \(2d\le\gamma\) the upper bound is trivial, but the lower bound
+still holds. For \(d=0\) the image is finite; (3) is the trivial
+probability bound and (4) holds on each singleton with exponent zero and
+\(c=1\), without translation. We do not assert positive, let alone
+equal, mass for all disconnected fibre/image components. Rational torsion
+translates need not preserve the class of a singular Gibbs measure.
 
-Suppose d\ensuremath{\ge}1. Choose any integral k\ensuremath{\times}d matrix V such that AV=0 and C=BV has rank d.~Such a V exists: row reduction over Q provides a rational basis of K, the image of which spans B(K); choose d columns with independent images and clear denominators separately. Define active row set I(V)=\{i: row\_i(V)\ensuremath{\ne}0\} and
-
-\begin{verbatim}
-gamma=(2/H) sum_{iinI(V)} Delta_i.                                     (2)
-\end{verbatim}
-
-The choice of V can be optimized, in particular permitting a small support of variables. Below all constants may depend on fixed L, potentials, matrices and V, not on t, radius or center.
-
-Let G\_0 denote the identity component of ker T\_A and D=T\_B(G\_0), a connected torus subgroup of (T\ensuremath{{}^2})\^{}b of real torus dimension 2d. The full image of T\_A\^{}\{-1\}(t) under T\_B is a finite disjoint union of cosets of D, denoted D\_\{t,j\}; some of them can have \ensuremath{\eta}\_t mass zero. For \ensuremath{\sigma}-almost every t simultaneously every x\ensuremath{\in}(T\ensuremath{{}^2})\^{}b, 0\textless r\ensuremath{\le}1,
-
-\begin{verbatim}
-eta_t{dist(y,x)<=r} <= C r^{max(0,2d-gamma)}.                       (3)
-\end{verbatim}
-
-For each image coset D\_\{t,j\} and every x\ensuremath{\in}D\_\{t,j\}, simultaneously,
-
-\begin{verbatim}
-eta_t{dist(y,x)<=r} >= c r^{2d+gamma} eta_t(D_{t,j}).                 (4)
-\end{verbatim}
-
-Thus every positive-mass component has full conditional support with two-sided near-dimension bounds. When \ensuremath{\gamma}\textless2d, (3) in particular excludes atoms. For a ball centered on a particular positive-mass component and smaller than its fixed separation from the other components, these bounds give local lower/upper dimension inequalities in the interval {[}2d\ensuremath{-}\ensuremath{\gamma},2d+\ensuremath{\gamma}{]}, with no assertion that local dimension exists. The upper bound is meaningful only if \ensuremath{\gamma}\textless2d, but the lower holds always. In case d=0 the image is finite; (3) is the trivial probability bound and (4) holds with exponent 0 and c=1 on each singleton, no translation required. We do not assert positive mass, let alone equal mass, for all disconnected fibre/image components. Rational torsion translates need not preserve a singular Gibbs measure's class.
-
-If A has primitive row lattice in the usual equivalent sense that ker T\_A is connected (nonzero Smith invariant factors all one), then there is just one image coset and its mass is one, making (4) a genuine uniform lower conditional ball estimate over the entire image. The same conclusion holds whenever T\_B collapses the disconnected components to one coset, even without that primitivity.
+If \(A\) has primitive row lattice, equivalently \(\ker T_A\) is connected
+(all nonzero Smith invariant factors are one), then there is just one
+image coset and its mass is one. In this case (4) gives a uniform lower
+conditional ball estimate over the entire image. The same conclusion
+holds if \(T_B\) identifies the disconnected components into one coset,
+even without primitivity.
 
 \subsection{2. Homoclinic translate class and simultaneous conditional comparison}\label{bgs-1821-homoclinic-translate-class-and-simultaneous-conditional-comparison}
 
-Let \ensuremath{\Pi}\_s,\ensuremath{\Pi}\_u be real stable/unstable projections; z\_m=\ensuremath{\Pi}\_s m mod Z\ensuremath{{}^2} for m\ensuremath{\in}Z\ensuremath{{}^2}, also represented by \ensuremath{-}\ensuremath{\Pi}\_u m. Because \ensuremath{\Pi}\_s,\ensuremath{\Pi}\_u commute with L, using different genuine lifts for positive/negative dates yields d(L\^{}j z\_m,0)\ensuremath{\le}C \textbar m\textbar{} \ensuremath{\lambda}\^{}\{\ensuremath{-}\textbar j\textbar\}. In particular z is an additive homomorphism on the integer lattice.
+Let \(\Pi_s,\Pi_u\) be the real stable and unstable projections and
+\(z_m=\Pi_s m\bmod\mathbb Z^2\), \(m\in\mathbb Z^2\), also represented by
+\(-\Pi_u m\). As both projections commute with \(L\), the different lifts
+for positive and negative dates give
+\(\operatorname{dist}(L^j z_m,0)\le C|m|\lambda^{-|j|}\).
+In particular \(m\mapsto z_m\) is an additive homomorphism.
 
-For a fixed Hölder \ensuremath{\psi} of oscillation \ensuremath{\Delta}, the sum of uniform orbit differences is bounded by
+For a fixed Hölder potential \(\psi\) of oscillation \(\Delta\), the sum of
+uniform orbit differences obeys
+\[
+ \sum_{j\in\mathbb Z}\sup_x
+   |\psi(x+L^j z_m)-\psi(x)|
+      \le \frac{2\Delta}{H}\log(1+|m|)+C_\psi. \tag{5}
+\]
+Indeed, bound the terms by \(\Delta\) up to
+\(|j|\le\left\lceil H^{-1}\log(C_0(1+|m|))\right\rceil\), then use
+the geometric Hölder tail. Gibbs pressure cancels in the ratio of two
+translated two-sided Bowen-ball estimates, giving comparison constants
+\(C_G^2\) times the exponential of the left-hand side of (5). The
+comparison passes to the actual measures by integrating a continuous
+nonnegative test against translated ball masses divided by the ball's
+Lebesgue volume, and using the shrinking translated Bowen balls of fixed
+shape as an approximate identity. This argument requires no density or
+regularity assumption on \(\mu\) and is given in the signed-sum theorem,
+Sections 2--3. Thus for every \(m\),
+\[
+ K_m^{-1}\mu_i\le (T_{z_m})_*\mu_i\le K_m\mu_i,\qquad
+ K_m\le C_i(1+|m|)^{2\Delta_i/H}. \tag{6}
+\]
+Choose \(d\) integer vectors \(m_1,\ldots,m_d\in\mathbb Z^2\) of sup norm
+at most \(M\), and set \(n_i=\sum_j V_{ij}m_j\in\mathbb Z^2\).
+The vertical product translation \(w_i=z_{n_i}\) preserves \(T_A\)
+exactly, since
+\(\sum_i A_{\ell i}z_{n_i}=z_{\sum_i A_{\ell i}n_i}=0\).
+For an inactive row \(n_i=0\) the cost is exactly one; for active rows
+\(|n_i|\le C_V M\). Multiplying (6) over the fixed product gives comparison
+with \(\mu\) by a common factor \(K_M\le C(1+M)^\gamma\), independently
+of the choices of \(m_j\).
 
-\begin{verbatim}
-sum_{jinZ} sup_x |psi(x+L^j z_m)-psi(x)|
-  <= (2Delta/H) log(1+|m|)+C_psi .                                 (5)
-\end{verbatim}
+Pass to conditional measures using their identical pushforward
+\(\sigma\) and disintegration uniqueness: the conditional law of translated
+\(\mu\) is the translated \(\kappa_t\). For each Borel test set the
+inequality on every factor subset implies the same inequalities against
+\(\kappa_t\) for almost every \(t\). Remove null sets for a countable
+generating algebra and the countably many integer tuples simultaneously.
+Extend on this common full-measure set to all Borel sets by monotone
+class, then push forward by \(T_B\). The resulting conclusion, on one
+full \(\sigma\)-set and simultaneously for all these integer choices, is
+\[
+ \begin{gathered}
+  K_M^{-1}\eta_t\le (T_{u_m})_*\eta_t\le K_M\eta_t,\\
+  (u_m)_\ell=z_{\sum_j C_{\ell j}m_j}.
+ \end{gathered} \tag{7}
+\]
+These translations lie in \(D\), preserve each image coset, and their
+inverses satisfy the same inequalities. Neither bound therefore needs a
+measurability selection over centers or radii.
 
-Indeed bound terms by \ensuremath{\Delta} up to \textbar j\textbar\ensuremath{\le}ceil(H\^{}\ensuremath{-}1 log(C\_0(1+\textbar m\textbar))) and then by the geometric Hölder tail. The Gibbs pressure cancels in the ratio of two translated two-sided Bowen-ball estimates, giving comparison constants C\_G\ensuremath{{}^2} times exp(the left side of (5)). The comparison passes to the actual measures by integrating a continuous nonnegative test against the translated ball masses divided by the ball's Lebesgue volume and using the shrinking fixed-shape translated Bowen balls as an approximate identity. This argument, with no density or regularity assumption on \ensuremath{\mu}, is given in full in the cited preceding theorem §§2--3. Thus for every m,
-
-\begin{verbatim}
-K_m^-1 mu_i <= (T_{z_m})_* mu_i <= K_m mu_i,
-K_m<= C_i (1+|m|)^{2Delta_i/H}.                                  (6)
-\end{verbatim}
-
-Choose d integer vectors m\_1,\ldots,m\_d\ensuremath{\in}Z\ensuremath{{}^2} each of sup norm\ensuremath{\le}M and set n\_i=\ensuremath{\sum}\_j V\_\{ij\}m\_j\ensuremath{\in}Z\ensuremath{{}^2}. The vertical product translation by w\_i=z\_\{n\_i\} preserves T\_A \emph{exactly}, since \ensuremath{\sum}\_i A\_\{li\}z\_\{n\_i\}=z\_\{\ensuremath{\sum}\_i A\_\{li\}n\_i\}=0. For inactive rows n\_i=0 the cost is exactly one, while for active rows \textbar n\_i\textbar\ensuremath{\le}C\_V M. Multiplying (6) on the fixed product yields comparison with \ensuremath{\mu} by a common factor K\_M\ensuremath{\le}C(1+M)\^{}\ensuremath{\gamma}, independent of choices of m\_j.
-
-Pass to conditional measures using their identical pushforward \ensuremath{\sigma} and disintegration uniqueness: the conditional law of translated \ensuremath{\mu} is the translated \ensuremath{\kappa}\_t. On each Borel test set the inequality on any factor subset implies the same inequalities against \ensuremath{\kappa}\_t for almost every t. Remove null sets for a countable generating algebra and the countably many integer tuples simultaneously; extend on this common full-measure set to all Borel sets by monotone class. Push forward by T\_B. The final conclusion is, on one full \ensuremath{\sigma}-set and simultaneously for all integer choices above,
-
-\begin{verbatim}
-K_M^-1 eta_t <= (T_{u_m})_*eta_t <= K_M eta_t,
-(u_m)_l = z_{sum_j C_{lj}m_j}.                               (7)
-\end{verbatim}
-
-These translations lie in D, preserve each image coset, and their inverses satisfy the same inequalities. Thus no measurability selection over centers or radii will enter either bound.
-
-For completeness the component assertion follows by Smith normal form of A: domain/codomain unimodular integer transformations reduce the map to diagonal nonzero entries s\_1,\ldots,s\_r and zero entries. Each diagonal coordinate equation s\_i x\_i=t\_i on a 2-torus has s\_i\ensuremath{{}^2} choices (when t is in the image), and the rest are free tori. Hence each nonempty fibre is a translate of the compact kernel with finitely many connected components and its identity component is the image modulo the lattice of K\ensuremath{\otimes}R\ensuremath{{}^2}. T\_B of that component is connected, with real tangent image B(K)\ensuremath{\otimes}R\ensuremath{{}^2}, hence dimension 2d; the images of the other components are translates, identical or disjoint. The integer C=BV maps (T\ensuremath{{}^2})\^{}d onto D: its columns span B(K), so its image is a connected torus of the same Lie algebra, or simply every desired real vector of B(K)\ensuremath{\otimes}R\ensuremath{{}^2} is the image of a real vector in R\^{}\{2d\} and can be reduced modulo integers. This proves the claimed rank and support statements without assuming A saturated or B injective on the whole fibre.
+For completeness, the component assertion follows from Smith normal
+form of \(A\). Domain and codomain unimodular integer transformations
+reduce the map to diagonal nonzero entries \(s_1,\ldots,s_r\) and zero
+entries. Each diagonal equation \(s_i x_i=t_i\) on the two-torus has
+\(s_i^2\) choices when \(t\) belongs to the image, and the remaining
+coordinates are free tori. Each nonempty fibre is consequently a
+translate of the compact kernel with finitely many connected components;
+its identity component is the image modulo the lattice of
+\(K\otimes\mathbb R^2\). Its image under \(T_B\) is connected, with real
+tangent image \(B(K)\otimes\mathbb R^2\), hence has dimension \(2d\).
+Images of other components are translates, identical or disjoint.
+The integer matrix \(C=BV\) maps \((\mathbb T^2)^d\) onto \(D\): its
+columns span \(B(K)\), so its image has the same Lie algebra as \(D\).
+Equivalently, every real vector in \(B(K)\otimes\mathbb R^2\) is the image
+of a real vector in \(\mathbb R^{2d}\), and one may reduce modulo integers.
+No saturation of \(A\) or injectivity of \(B\) on the whole fibre is
+assumed.
 
 \subsection{3. Uniform upper bound: projected homoclinic packing}\label{bgs-1821-uniform-upper-bound-projected-homoclinic-packing}
 
-Let \ensuremath{\Pi}\_s have entries in Q(\ensuremath{\lambda}), a real quadratic field. Its algebraic conjugate is \ensuremath{\Pi}\_u. Fix a positive clearing integer q such that q \ensuremath{\Pi}\_s has algebraic-integer entries. The map m\ensuremath{\mapsto}z\_m is injective: if \ensuremath{\Pi}\_s m is integral it lies on the irrational stable line, so is zero; m then lies on the irrational unstable line and is an integer vector, so m=0. For nonzero m of sup norm\ensuremath{\le}C M, choose nearest integer vector v to \ensuremath{\Pi}\_s m. Some coordinate \ensuremath{\alpha} of \ensuremath{\Pi}\_s m\ensuremath{-}v is nonzero. Number q\ensuremath{\alpha} is a nonzero algebraic integer with nonzero integral norm, so
+The entries of \(\Pi_s\) lie in the real quadratic field
+\(\mathbb Q(\lambda)\), and its algebraic conjugate is \(\Pi_u\).
+Choose a positive integer \(q\) such that \(q\Pi_s\) has
+algebraic-integer entries. The map \(m\mapsto z_m\) is injective: if
+\(\Pi_s m\) is integral, its membership in the irrational stable line
+forces it to be zero. Then \(m\) is an integer vector on the irrational
+unstable line, so \(m=0\). For nonzero \(m\) with sup norm at most \(CM\),
+choose a nearest integer vector \(v\) to \(\Pi_s m\). Some coordinate
+\(\alpha\) of \(\Pi_s m-v\) is nonzero. Since \(q\alpha\) is a nonzero
+algebraic integer, its integral norm is nonzero, and
+\[
+ |\alpha|\ge \frac{1}{q^2|\alpha'|}
+                  \ge \frac{c}{1+M}, \tag{8}
+\]
+where its conjugate \(\alpha'\) is the corresponding coordinate of
+\(\Pi_u m-v\), of size \(O(1+M)\). Thus
+\(\operatorname{dist}(z_m,0)\ge c/(1+M)\); the same proof applies to
+differences.
 
-\begin{verbatim}
-|alpha| >= 1/(q^2|alpha'|) >= c/(1+M),                                 (8)
-\end{verbatim}
-
-because its conjugate \ensuremath{\alpha}' is the corresponding coordinate of \ensuremath{\Pi}\_u m\ensuremath{-}v, O(1+M). Thus d(z\_m,0)\ensuremath{\ge}c/(1+M). The same proof applies to differences.
-
-C has independent columns, so distinct tuples (m\_j) and (m'\_j) produce at least one nonzero integer vector \ensuremath{\sum}\_j C\_\{lj\}(m\_j\ensuremath{-}m'\_j). Its size is O\_C(M), hence their B-shifts u\_m are at distance\ensuremath{\ge}c\_C/(1+M) by (8). There are exactly (2M+1)\^{}\{2d\} tuples, all distinct shifts in D. They yield disjoint translates of radius r balls when 2r\textless c\_C/(1+M). By (7), every translated ball has \ensuremath{\eta}\_t mass\ensuremath{\ge}K\_M\^{}-1 times its original mass. The probability budget gives
-
-\begin{verbatim}
-eta_t(ball) <= C (1+M)^gamma/(2M+1)^{2d}.                          (9)
-\end{verbatim}
-
-Taking M=floor(c\_1/r) with a fixed sufficiently small c\_1\textgreater0 gives (3) when 2d\textgreater \ensuremath{\gamma}, after enlarging the constant for any initial moderate r. When 2d\ensuremath{\le}\ensuremath{\gamma} use the trivial bound \ensuremath{\eta}\_t(ball)\ensuremath{\le}1. This holds even for balls not centered in the image, and no continuity of conditional density was assumed.
+As \(C\) has independent columns, distinct tuples
+\((m_j),(m'_j)\) produce a nonzero vector
+\(\sum_j C_{\ell j}(m_j-m'_j)\) for at least one \(\ell\).
+It has size \(O_C(M)\), so (8) separates the corresponding shifts
+\(u_m\) by at least \(c_C/(1+M)\). There are exactly
+\((2M+1)^{2d}\) such tuples, giving distinct shifts in \(D\). The translates
+of a radius-\(r\) ball are disjoint when \(2r<c_C/(1+M)\).
+By (7) each translated ball has mass at least \(K_M^{-1}\) times the
+original mass, so the probability budget gives
+\[
+ \eta_t(\mathrm{ball})\le
+      \frac{C(1+M)^\gamma}{(2M+1)^{2d}}. \tag{9}
+\]
+Choose \(M=\lfloor c_1/r\rfloor\) with fixed sufficiently small
+\(c_1>0\). This proves (3) when \(2d>\gamma\), after enlarging the
+constant for moderate \(r\). When \(2d\le\gamma\), use the trivial bound
+\(\eta_t(\mathrm{ball})\le1\). Centers need not lie in the image, and no
+continuity of a conditional density is assumed.
 
 \subsection{4. Alternative optimal homoclinic covering net and uniform lower bound}\label{bgs-1821-alternative-optimal-homoclinic-covering-net-and-uniform-lower-bound}
 
-Unlike a separation estimate, the following elementary self-similar construction gives \textbf{covering}. For an arbitrary real lift x of a torus point choose \textbar\textbar x\textbar\textbar\ensuremath{\infty}\ensuremath{\le}1/2. For integer n\ensuremath{\ge}0 round coordinates independently and set
+Unlike separation, the following self-similar construction proves
+covering. For an arbitrary real lift \(x\) of a torus point choose
+\(\|x\|_\infty\le1/2\). For integer \(n\ge0\), round coordinates
+independently and put
+\[
+ \begin{aligned}
+  a_s&=\operatorname{round}(L^{-n}\Pi_s x), & m_s&=L^n a_s,\\
+  a_u&=\operatorname{round}(-L^n\Pi_u x), & m_u&=L^{-n}a_u .
+ \end{aligned} \tag{10}
+\]
+Both \(m_s,m_u\) are integral since \(L\in\operatorname{SL}(2,\mathbb Z)\).
+Let \(e_s=a_s-L^{-n}\Pi_s x\) and \(e_u=a_u+L^n\Pi_u x\); their sup norms
+are at most \(1/2\). Then
+\[
+ \begin{aligned}
+  m_s&=\Pi_s x+L^n e_s,\\
+  m_u&=-\Pi_u x+L^{-n}e_u.
+ \end{aligned} \tag{11}
+\]
+Since \(\|L^{\pm n}\|_\infty\le C\lambda^n\), the sum \(m=m_s+m_u\)
+has \(\|m\|_\infty\le C_0\lambda^n\). Using the stable lift of \(z_{m_s}\)
+and unstable lift of \(z_{m_u}\), we obtain
+\[
+ \Pi_s m_s-\Pi_u m_u-x
+      =\lambda^{-n}(\Pi_s e_s-\Pi_u e_u), \tag{12}
+\]
+so \(\operatorname{dist}(z_m,x\bmod1)\le C_1\lambda^{-n}\).
+For every \(M\ge C_0\) take
+\(n=\lfloor\log(M/C_0)/H\rfloor\), giving
+\(\|m\|_\infty\le M\) and
+\(\operatorname{dist}(z_m,x)\le C_1\lambda C_0/M\).
+Enlarge constants for bounded \(M\). The height-\(M\) homoclinic set is
+therefore a \(C_2/M\)-net on the full torus, not merely separated. Both
+signs of time and exact integral unimodularity matter; no equidistribution
+or lattice covering theorem is assumed.
 
-\begin{verbatim}
-a_s = round(L^-n Pi_s x),  m_s = L^n a_s,
-a_u = round(-L^n Pi_u x), m_u = L^-n a_u .                    (10)
-\end{verbatim}
-
-Both m\_s,m\_u integral because L\ensuremath{\in}SL(2,Z). Let e\_s=a\_s\ensuremath{-}L\^{}\ensuremath{-}n \ensuremath{\Pi}\_s x and e\_u=a\_u+L\^{}n \ensuremath{\Pi}\_u x have sup norms\ensuremath{\le}1/2. Then
-
-\begin{verbatim}
-m_s=Pi_s x+L^n e_s,
-m_u=-Pi_u x+L^-n e_u.                                        (11)
-\end{verbatim}
-
-Since \textbar\textbar L\^{}\ensuremath{\pm}n\textbar\textbar\ensuremath{\infty}\ensuremath{\le}C \ensuremath{\lambda}\^{}n, m=m\_s+m\_u has \textbar\textbar m\textbar\textbar\ensuremath{\infty}\ensuremath{\le}C\_0 \ensuremath{\lambda}\^{}n.~Using the stable lift of z\_\{m\_s\} and the unstable lift of z\_\{m\_u\},
-
-\begin{verbatim}
-Pi_s m_s-Pi_u m_u-x
-  = lambda^-n(Pi_s e_s-Pi_u e_u),                                 (12)
-\end{verbatim}
-
-hence d(z\_m,x mod1)\ensuremath{\le}C\_1 \ensuremath{\lambda}\^{}\ensuremath{-}n.~In particular for every M\ensuremath{\ge}C\_0 take n=floor(log(M/C\_0)/H), so \textbar\textbar m\textbar\textbar\ensuremath{\infty}\ensuremath{\le}M and d(z\_m,x)\ensuremath{\le}C\_1 \ensuremath{\lambda} C\_0/M. Enlarge constants for bounded M. This proves the height-M homoclinic translation set is a C\_2/M net on the full torus, not merely separated. Both signs of time and exact integral unimodularity matter; this avoids any assumed equidistribution or lattice covering theorem.
-
-Take product d-fold nets and their image under the fixed continuous Lipschitz torus homomorphism C. As C maps onto D, the u\_m of (7) form a C\_3/M net on D, with at most (2M+1)\^{}\{2d\} points. Let x\ensuremath{\in}D\_\{t,j\}, and r\textgreater0 small. Choose M=ceil(C\_4/r) with C\_4\textgreater C\_3; the balls of radius r centered at x+u\_m cover D\_\{t,j\}. Their masses are at most K\_M \ensuremath{\eta}\_t(ball(x,r)) by (7). No disjointness is needed for lower bound, and the same inequality applies to closed balls in ambient torus. Thus
-
-\begin{verbatim}
-eta_t(D_{t,j}) <= (2M+1)^{2d} K_M eta_t(ball(x,r))
-             <= C (1+M)^{2d+gamma} eta_t(ball(x,r)).                (13)
-\end{verbatim}
-
-Rearrange and enlarge constants for moderate r to prove (4). This also gives full support on every component of positive mass. It does not force any mass on components absent in the conditional law. Disconnected component masses may depend arbitrarily on t subject to the actual underlying law. All radius/center statements are simultaneous by (7).
+Take \(d\)-fold product nets and their image under the fixed Lipschitz
+torus homomorphism \(C\). Since \(C\) maps onto \(D\), the \(u_m\) of (7)
+form a \(C_3/M\)-net on \(D\), with at most \((2M+1)^{2d}\) points.
+For \(x\in D_{t,j}\) and small \(r>0\), choose
+\(M=\lceil C_4/r\rceil\) with \(C_4>C_3\). Balls of radius \(r\) centered
+at \(x+u_m\) cover \(D_{t,j}\); each mass is at most
+\(K_M\eta_t(\mathrm{ball}(x,r))\) by (7). Disjointness is not required
+for the lower bound, and the same inequalities apply to closed ambient
+balls. Thus
+\[
+ \begin{aligned}
+  \eta_t(D_{t,j})
+    &\le (2M+1)^{2d} K_M\,\eta_t(\mathrm{ball}(x,r))\\
+    &\le C(1+M)^{2d+\gamma}\eta_t(\mathrm{ball}(x,r)).
+ \end{aligned} \tag{13}
+\]
+Rearrange and enlarge constants for moderate \(r\) to prove (4).
+This also gives full support on every component with positive mass, but
+forces no mass on an absent component. Component masses depend on \(t\)
+according to the underlying conditional law. All radius and center
+statements hold simultaneously by (7).
 
 \subsection{5. Coherent covariance caps for arbitrary rank deficits on actual Gibbs products}\label{bgs-1821-coherent-covariance-caps-for-arbitrary-rank-deficits-on-actual-gibbs-products}
 
-For the actual native conjugacy \ensuremath{\mu}\_i=\ensuremath{\mu}\_*=h\_*m\_area and fixed k, \ensuremath{\Delta}\_i=osc\ensuremath{\psi}\ensuremath{\le}6\ensuremath{\cdot}10\^{}-70 at literal \ensuremath{\tau}=10\^{}-80, H\textgreater1, and forward Hölder exponent b\_\ensuremath{\tau}=1/(1+10\^{}-70) from TRACE1307. To avoid a false physical identification under general linear B: if B selects individual coordinate indices, apply the following to their genuine physical coordinates h\^{}-1 x\_i. For a general integral B, the bound instead applies to packets centered at h\^{}-1(T\_B x)\_l in the conjugacy observable, not necessarily a simple actual combination of physical position coordinates.
+For the actual native conjugacy, \(\mu_i=\mu_*=h_*m_{\mathrm{area}}\)
+and \(k\) fixed, we have
+\(\Delta_i=\operatorname{osc}\psi\le6\cdot10^{-70}\)
+at literal \(\tau=10^{-80}\), \(H>1\), and forward Hölder exponent
+\(b_\tau=(1+10^{-70})^{-1}\) from the
+\BgsSource{mathematics/fixed-map/native_signed_additive_collision_pressure_and_subcubic_aperture_rank.md}{signed-additive collision pressure theorem}.
+For a coordinate selection \(B\), the following applies to the genuine
+physical coordinates \(h^{-1}x_i\). For general integral \(B\) it applies
+instead to packets centered at \(h^{-1}(T_B x)_\ell\) in the conjugacy
+observable, not necessarily a linear integral combination of physical
+position coordinates.
 
-Let the B-observable have b rows; denote its physical center tuple w\_i=h\^{}-1 y\_i, where y=(T\_B x). Give each rounded coordinate the actual normalized periodized Gaussian Weyl coherent vector, conjugated as appropriate. For t in the common full-measure set the conditional operator D\_\{t,N\}\^{}\{(B)\} is the mixture of the corresponding normalized product packet projectors under \ensuremath{\eta}\_t. The forward Hölder inequality on h and (3), for \ensuremath{\gamma}\textless2d, imply uniformly over every physical center tuple and every small r,
+Let \(B\) have \(b\) rows, and denote the associated physical center
+tuple by \(w_\ell=h^{-1}y_\ell\), where \(y=T_B x\). Assign each rounded
+coordinate its actual normalized periodized Gaussian Weyl coherent vector,
+conjugated where appropriate. For \(t\) in the common full-measure set,
+the conditional operator \(D_{t,N}^{(B)}\) is the mixture of the
+corresponding normalized product packet projectors under \(\eta_t\).
+Forward Hölder continuity of \(h\) and (3) give, for \(\gamma<2d\),
+uniformly over physical center tuples and small \(r\),
+\[
+ \eta_t\{y:\max_\ell\operatorname{dist}(h^{-1}y_\ell,w_\ell)\le r\}
+       \le C r^{b_\tau(2d-\gamma)}. \tag{14}
+\]
+The actual uniform Gaussian overlap estimates (TRACE1297, TRACE958)
+and rounding by \(O(1/N)\) give an absolute inner-product bound
+\(C\exp(-cN\max_\ell\operatorname{dist}(w_\ell,w'_\ell)^2)\).
+Integration by layer-cake using (14) bounds each row and column of the
+exact complex Gram kernel by \(CN^{-b_\tau(d-\gamma/2)}\):
+indeed, the integral over \(0<u<1\) of
+\(C[(-\log u)/(cN)]^{b_\tau(2d-\gamma)/2}\) is a fixed finite gamma
+integral times this power. The synthesis operator \(J_t\) satisfies
+\(D_{t,N}^{(B)}=J_tJ_t^*\) with Gram kernel \(J_t^*J_t\). Their norms
+agree, so the Schur test yields
+\[
+ \|D_{t,N}^{(B)}\|_{\mathrm{op}}\le CN^{-b_\tau(d-\gamma/2)},\qquad
+ \operatorname{tr}D_{t,N}^{(B)}=1. \tag{15}
+\]
+For \(\gamma\ge2d\) or \(d=0\), the conclusion with exponent zero is
+trivial. In particular, for coordinate selections this result addresses
+all integral linear constraints on the actual Gibbs-conjugate labels
+jointly, not a linear integral equation on the physical coordinates.
+It is an upper bound on a positive covariance operator, not a pure-state
+or eigenvalue result. The lower estimate (4) complements it on the
+classical factor; no converse quantum overlap statement is needed.
 
-\begin{verbatim}
-eta_t{max_l dist(h^-1 y_l,w_l)<=r} <= C r^{b_tau(2d-gamma)}.          (14)
-\end{verbatim}
-
-The actual uniform Gaussian packet overlap (TRACE1297/958) and rounding O(1/N) give an absolute inner-product bound C exp(\ensuremath{-}cN max\_l dist(w\_l,w'\_l)\^{}2). Integrating by layer-cake with (14) bounds either row or column of the exact complex Gram kernel by C N\^{}\{-b\_\ensuremath{\tau}(d\ensuremath{-}\ensuremath{\gamma}/2)\}; indeed integrate C{[}(\ensuremath{-}log u)/(cN){]}\^{}\{b\_\ensuremath{\tau}(2d\ensuremath{-}\ensuremath{\gamma})/2\} for 0\textless u\textless1, a fixed finite gamma integral. The synthesis operator J\_t has D\_\{t,N\}\^{}\{(B)\}=J\_t J\_t*, with Gram kernel J\_t*J\_t; their norms agree, and the elementary Schur test yields
-
-\begin{verbatim}
-||D_{t,N}^{(B)}||_op <= C N^{-b_tau(d-gamma/2)},    tr D_{t,N}^{(B)}=1.    (15)
-\end{verbatim}
-
-The conclusion is trivial with exponent 0 if \ensuremath{\gamma}\ensuremath{\ge}2d or d=0. In particular for coordinate selections this addresses all integral linear constraints on the actual Gibbs-conjugate labels jointly; it does not assert that physical coordinates themselves satisfy a linear integral equation. It is an upper bound on the positive covariance operator, not a pure-state or eigenvalue result. The lower estimate (4) complements it at the classical factor level; no converse quantum overlap statement is needed.
-
-Now for a general equal-shore relative independent joining of two k-arm copies over T\_A (same A, both law \ensuremath{\mu}\_*\^{}\{\ensuremath{\otimes}k\}), let \ensuremath{\nu}\_h=\ensuremath{\int}\ensuremath{\kappa}\_t\ensuremath{\otimes}\ensuremath{\kappa}\_t d\ensuremath{\sigma}(t) and physical pushforward by h\^{}-1 on each leg. For B=I\_k we have d=k\ensuremath{-}rank A; choose any full-rank integral kernel basis columns V and active cost \ensuremath{\gamma} as in (2). Both shores have exact product area as their physical classical marginal. Group the exact outgoing packet labels by rounded area cells and condition on an outgoing cell; the conditional incoming mixture of D\_\{t,N\}\^{}\{(I\_k)\} is \ensuremath{\le}C N\^{}-b\_\ensuremath{\tau}(d\ensuremath{-}\ensuremath{\gamma}/2) I. The original outgoing probability weights are exactly N\^{}\{-2k\}, and the product coherent resolution of identity gives
-
-\begin{verbatim}
-0<=Omega_N <= C N^{-k-b_tau(d-gamma/2)} I,    tr Omega_N=1.                  (16)
-\end{verbatim}
-
-This yields genuinely uniform (untrimmed) covariance rank scaling at least the reciprocal operator cap. In particular a single independent sum constraint A, rank A=1 and k fixed with k\ensuremath{-}1\textgreater \ensuremath{\gamma}/2, gives near exponent 2k\ensuremath{-}1 at literal \ensuremath{\tau}. More generally the exponent is controlled by the integer affine rank deficit, with a tiny potential-oscillation cost on the active rows. The covariance identity is valid for this exact joining, not for arbitrary quantum states with the same marginals. Obtaining corresponding actual multiple-copy long-time monitor quasimodes or a quantitative higher-copy gap requires separate dynamical inputs; none inferred here from scalar geometry or positive covariance. The previous packet argument at k=2, with its actual logarithmic cutoff, may simply substitute its improved covariance cap.
+For two \(k\)-arm copies with the same \(A\) and law
+\(\mu_*^{\otimes k}\), consider their equal-shore relatively independent
+joining over \(T_A\),
+\(\nu_h=\int\kappa_t\otimes\kappa_t\,d\sigma(t)\),
+physically pushed forward by \(h^{-1}\) on each leg.
+With \(B=I_k\), \(d=k-\operatorname{rank}A\); choose full-rank integral
+kernel-basis columns \(V\) and active cost \(\gamma\) as in (2).
+Both shores have exact product area as their physical classical marginal.
+Group the actual outgoing packet labels by rounded area cells and
+condition on an outgoing cell. The conditional incoming mixture of
+\(D_{t,N}^{(I_k)}\) is bounded above by \(CN^{-b_\tau(d-\gamma/2)}I\).
+The outgoing probability weights are exactly \(N^{-2k}\), and the
+product coherent resolution of identity gives
+\[
+ 0\le\Omega_N\le CN^{-k-b_\tau(d-\gamma/2)} I,\qquad
+       \operatorname{tr}\Omega_N=1. \tag{16}
+\]
+This is an untrimmed uniform covariance rank lower scale of at least the
+reciprocal operator cap. For a single independent sum constraint \(A\)
+of rank one and fixed \(k\) with \(k-1>\gamma/2\), the exponent is near
+\(2k-1\) at literal \(\tau\). In general it is governed by the integer
+affine rank deficit with a small potential-oscillation cost on the active
+rows. The covariance identity holds for this exact joining, not for
+arbitrary quantum states sharing its marginals. Actual multiple-copy
+long-time monitor quasimodes or a quantitative higher-copy gap need
+separate dynamical inputs; neither is inferred here from scalar geometry
+or positive covariance. The earlier \(k=2\) packet construction with its
+actual logarithmic cutoff may substitute the improved covariance cap.
 
 \subsection{6. Scope and supplied finite checks}\label{bgs-1821-scope-and-supplied-finite-checks}
 
-This proof derives (i) arbitrary integral rank-sensitive projection/conditioning with an optimizable active Gibbs cost, and (ii) an elementary lower conditional ball law via optimal-scale homoclinic net covering. For the single signed-sum special case, feature (ii) is already established in the separately credited concurrent signed-sum companion; the rounding net and arbitrary matrix-image/component-weighted extension are the distinct additions here. Both work for general products of Gibbs measures on quadratic hyperbolic integral tori, without assuming absolute continuity of factor or conditional measures, and with honest disconnected-component weights. Exact dynamic input is only the prior two-sided Gibbs homoclinic comparison, standard finite-dimensional integer algebra/Smith normal form and the elementary algebraic norm. The actual covariance corollary adds only existing forward Hölder/periodized Gaussian overlap/frame identities at literal \ensuremath{\tau}. Finite checks should verify the integral relation AV=0, rank of BV, the quadratic norm, exact rounded construction (10)--(12), disconnected factor examples and packing/covering mass budget. No Lean formalization of Gibbs/disintegration or actual physical dynamics is claimed.
+This proof derives arbitrary integral rank-sensitive
+projection/conditioning with an optimizable active Gibbs cost, and an
+elementary lower conditional ball law via optimal-scale homoclinic net
+covering. The latter for a single signed sum was already established in
+the separately credited signed-sum companion. The distinct additions here
+are the rounding net and the arbitrary matrix-image/component-weighted
+extension. Both apply to general products of Gibbs measures on quadratic
+hyperbolic integral tori, without assuming absolute continuity of factor
+or conditional measures and with the actual disconnected-component
+weights. Exact dynamical input is the earlier two-sided Gibbs
+homoclinic comparison; the remaining scalar ingredients are finite
+dimensional integer algebra, Smith normal form and the elementary
+algebraic norm. The actual covariance corollary uses only the existing
+forward Hölder, periodized Gaussian overlap and frame identities at
+literal \(\tau\). Finite checks concern the integral relation \(AV=0\),
+rank of \(BV\), quadratic norm, exact rounded construction (10)--(12),
+disconnected factor examples and the packing/covering mass budget.
+No Lean formalization of Gibbs theory, disintegration or actual physical
+dynamics is claimed.
 \endgroup
 
 \begingroup

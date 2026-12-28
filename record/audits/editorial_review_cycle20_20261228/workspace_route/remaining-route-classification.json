@@ -1,0 +1,97 @@
+{
+  "prior_unclassified": 11,
+  "reviewed_new": [
+    "replay_mixed_clock_exact_seams",
+    "replay_native_cyclic_direct_windows",
+    "replay_native_raw_chord_boolean_blocks",
+    "replay_native_raw_chord_interval_exchange",
+    "replay_prime_extreme",
+    "verify_neumann_native_all_clock_weyl_escape",
+    "verify_neumann_native_harmonic_laguerre",
+    "verify_neumann_native_harmonic_laguerre_independent",
+    "verify_neumann_native_shallow_entry_genus"
+  ],
+  "remaining_unclassified": [],
+  "remaining_count": 0,
+  "baseline_discovered": 1443,
+  "patched_discovered": 1452,
+  "known_routes_priors": {
+    "native_joint_action_directed_intervals": "import and directed() call from discovered replay_native_pinned_joint_phase_law.py:14,53",
+    "replay_native_joint_action_collocation": "import and alternate()/calc() calls from discovered replay_native_pinned_joint_phase_law.py:15,39 and replay_native_joint_clock_exhaustion.py:9,35",
+    "replay_native_41_n33_wide_to_short_J100_certificate_20261218": "CI alias r=computations/verification, .github/workflows/ci.yml:129,131",
+    "replay_native_J100_Woff_linear_regular_grade5_20261218": "CI alias .github/workflows/ci.yml:129,134",
+    "replay_native_J100_full_four_clock_sign_from_audited_caps_20261218": "CI alias .github/workflows/ci.yml:129,137\u2013138",
+    "replay_native_n33_cue_plateau_tail": "CI alias .github/workflows/ci.yml:129,140",
+    "replay_native_balanced_area_entropy": "unittest test_native_balanced_area_entropy.py:8,13\u201316; CI unittest discovery",
+    "replay_native_critical_hard_box_colors": "unittest test_native_critical_hard_box_colors.py:8,13\u201316; CI unittest discovery",
+    "replay_native_joint_energy_bracket_separation": "unittest test_native_joint_energy_bracket_certificate.py:9\u201314; CI unittest discovery"
+  },
+  "known_transitive_cycle11": [
+    "replay_native_41_dark_cycle_census",
+    "replay_native_41_dark_three_switch_undressed",
+    "replay_native_41_dark_two_switch_certified",
+    "replay_native_41_dark_two_switch_leading"
+  ],
+  "deferred_manual_count": 2,
+  "deferred_manual_routes": [
+    {
+      "root": "replay_composite_crt",
+      "classification": "manual archival heavy exhaustive route; independently recertified exact same finite outputs in cycle20 separate package",
+      "claim": "BGS-TRACE-463",
+      "source_sha256": "ae2884d5aa9cbb15ac7896dfbdf074891057ad840e484061d426283fc04b4e6d",
+      "documented_receipt": "evidence/executions/20261211/native-coherent-arithmetic/replay_composite_crt.txt",
+      "receipt_sha256": "8b295bf971c9dec984db5e151b0c14f9210d68a3aa8b08ceb851efd54e658880",
+      "raw_permutation_iterations_per_largest_fixture": 3458028024,
+      "largest_fixtures": 2,
+      "raw_iterations_at_least": 6916056048,
+      "reason": "N=245, five labels anchored at 0, raw 244P4 assignments per each of two k5 patterns; cannot justify ordinary watchdog route without substituting altered script. Exact alternate recertification retained separately; original untouched and not freshly rerun."
+    },
+    {
+      "root": "replay_native_41_n33_caustic_cubic_real_test_budget_20261218",
+      "classification": "known manual descriptor-incomplete parameterized route, not ordinary default",
+      "claim": "BGS-TRACE-834",
+      "source_sha256": "a1f76870b6c25e582d07d5dbb9954d1ad343223514e94991e7258c236ef7d2ab",
+      "documented_receipt": "evidence/research/20261218_native_41_n33_full_four_clock/receipt.json",
+      "receipt_sha256": "3044d0692653c593ddd9f0165f443abd6826df522e18006a9ac5ab48745f18b1",
+      "README": "evidence/research/20261218_native_41_n33_full_four_clock/README.md",
+      "README_sha256": "0f454f1d31df3e39bdbd9578a5dec5ff2e16fd5f5529568e2c1dc35e08ac5353",
+      "source_default": {
+        "job": "cubic",
+        "mode": "sin",
+        "Hmax": 100,
+        "kind": "all"
+      },
+      "documented_jobs": [
+        "100 all any reg",
+        "100 all any cubic",
+        "100 all any regAKK",
+        "100 all any causticAKK"
+      ],
+      "historical_job_stdout_sha256": {
+        "reg": "00d0efd09aca146975e85f69544c2c3eca97125150e8cef59ab3cbcc8d9cb9b7",
+        "cubic": "c7eed3397cf45b9900b5cf9a198987423dec75e019767e4d8a701b14375175b0",
+        "regAKK": "e0b33cca34ffccbfe8de357a4df5601d7f16b7fbf2724cb7c4b1553a7fa6734d",
+        "causticAKK": "cc78055e0485b4cb8221b607f373027a2054762bd6d80b3794d41d4fb0f5e9ff"
+      },
+      "reason": "Current no-argument root executor triggers one cubic/sin branch, not the four explicit arbitrary-contraction jobs required by README; a root-only PASS would be false coverage. No claim raw four-job replay completed.",
+      "verified_archived_job_logs": {
+        "reg": {
+          "path": "evidence/executions/20261227/legacy_batch56/trace830836_archived_any_reg.log.txt",
+          "sha256": "00d0efd09aca146975e85f69544c2c3eca97125150e8cef59ab3cbcc8d9cb9b7"
+        },
+        "cubic": {
+          "path": "evidence/executions/20261227/legacy_batch56/trace830836_archived_any_cubic.log.txt",
+          "sha256": "c7eed3397cf45b9900b5cf9a198987423dec75e019767e4d8a701b14375175b0"
+        },
+        "regAKK": {
+          "path": "evidence/executions/20261227/legacy_batch56/trace830836_archived_any_regAKK.log.txt",
+          "sha256": "e0b33cca34ffccbfe8de357a4df5601d7f16b7fbf2724cb7c4b1553a7fa6734d"
+        },
+        "causticAKK": {
+          "path": "evidence/executions/20261227/legacy_batch56/trace830836_archived_any_causticAKK.log.txt",
+          "sha256": "cc78055e0485b4cb8221b607f373027a2054762bd6d80b3794d41d4fb0f5e9ff"
+        }
+      }
+    }
+  ]
+}
