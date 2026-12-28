@@ -1,0 +1,105 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2108",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_full_pin_nonlinear_polynomial_force_calendars_and_logarithmic_misses.md": "2c2798b7fd46a2f279016873904f7a1091329ab4a7b17c63f4a52f6468f0c3a5"
+  },
+  "replays": [
+    {
+      "id": "2108",
+      "source": "computations/verification/verify_native_full_pin_polynomial_calendars.py",
+      "sha256": "da0c22b51d05d1e2de6e7bbccff0903eb1a4430236ae75f962ad71f610c845f9",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "99f85eb5aed9269db3c74147a8f7d6e232e0af375111efe29ceb9d48930f9c1b",
+          "output_bytes": 1208
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.72,
+      "stdout": "{\"checks\": {\"actual_raw_common_coordinate_trace_and_exact_scalar_subtraction\": 51, \"arbitrary_small_insertion_cannot_exit_outward_envelope_in_either_orientation\": 2100, \"complete_S_middle_F_sector_exact_cardinality_not_a_triangle_subset\": 1513, \"conditional_directed_internal_successor_envelope_with_wildcard\": 236, \"counterexample_to_counting_predecessors_by_forward_alphabet\": 1, \"each_actual_cyclic_phase_word_occurs_once_under_projectors\": 9837, \"each_first_F_sector_coherent_trace_checks_genuine_nonpositive_contributions\": 955, \"entire_quantum_complement_reconstructed_by_true_marked_runs\": 51, \"full_true_fibres_of_state_dependent_calendar_require_kernel_saturation\": 8, \"genuinely_complex_sectors_do_not_permit_unsigned_subset_shortcuts\": 1, \"translate_preserves_each_named_miss_not_just_number\": 2602, \"true_adjoint_Weyl_unitarity\": 3, \"true_cyclic_force_kernel_freely_determined_by_two_inputs\": 4, \"true_endpoint_vs_length_and_high_projection_tariff_strict\": 1, \"vertical_tail_exponent_and_true_envelope_below_outer\": 1}, \"scope\": \"complete genuine finite physical phase sector enumeration, directed calendars, true fibres, and constants, not an asymptotic proof by enumeration\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "id": "2108",
+      "source": "formalization/Bgs/NativePolynomialForceCalendarFinite.lean",
+      "sha256": "d5f340b202792db5c0a216dad5da395f78a8bddf5459108fca638161448afcea",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 0.77,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2108",
+      "source": "computations/verification/verify_complete_calendar_independent.py",
+      "sha256": "7e90f4fa75307d5d5acae5d2fdc37a372e9032890cf359f3b1cff07280a7fd60",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "f1f7e75d071a17a49147c4e7c56e4e522664ad3b5d582b540c85aecc764e0968",
+          "output_bytes": 226
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "f1f7e75d071a17a49147c4e7c56e4e522664ad3b5d582b540c85aecc764e0968",
+          "output_bytes": 226
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "f1f7e75d071a17a49147c4e7c56e4e522664ad3b5d582b540c85aecc764e0968",
+          "output_bytes": 226
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "f1f7e75d071a17a49147c4e7c56e4e522664ad3b5d582b540c85aecc764e0968",
+          "output_bytes": 226
+        }
+      ],
+      "seconds": 0.73,
+      "stdout": "PASS coherent disjoint projector partitions / signed trace contractions: (1508, 3016) ; kernel-translated nonlinear state calendars / genuine missing lifts before saturation: (20, 419) ; exact three-frequency exponent slacks.\n"
+    }
+  ]
+}

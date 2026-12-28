@@ -1,0 +1,105 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2109",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_zero_force_full_position_tv_and_single_offset_selection.md": "0f82d9ae38e8b67a80ec4543e3e3c385bfe5682aeaf55ecd471b132f9bcc9545"
+  },
+  "replays": [
+    {
+      "id": "2109",
+      "source": "computations/verification/verify_native_raw_ward_and_zero_force_independent_paths.py",
+      "sha256": "da5b1816dc74919bdcef49da796c2eea709dfcde8e5ca44fbbfa3664090cb81a",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "78f3d17c93bacf46af08700b01a23bde9616d81579f6aec0d6db40f3f6837e29",
+          "output_bytes": 1058
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 3.14,
+      "stdout": "{\"high_force_2099\": {\"conditional_low_high_split_with_true_unitary_exterior\": 1080, \"fixed_outside_four_incident_physical_Parseval\": 360, \"flat_limit_Ward_frequency_with_actual_four_shift\": 240, \"full_and_partial_record_entropy_exponents\": 523, \"full_reported_lattice_lazy_vs_independent_fourier\": 1080, \"ordinary_true_midpoint_symbol_is_hermitian\": 5, \"true_residue_quantization_alias_negative_control\": 627}, \"scope\": \"native finite matrix, exact chart leading rails, subgroup and counting checks; no asymptotic convergence inferred\", \"zero_force_projective\": {\"exact_rational_actual_time_HJ_remainder_slack\": 1, \"full_positive_identical_path_record\": 6, \"identical_path_can_be_stationary_negative_control\": 6, \"integrated_conditional_true_fibre_and_TV_contraction\": 166, \"marginal_positive_cycle_only_pays_six_entries_not_full_cycle\": 720, \"no_wrap_nonzero_homogeneous_phase_excursions\": 50968, \"physical_HJ_original_both_raw_rails\": 1, \"physical_branch_simultaneous_two_mode_alias_exclusion\": 33824, \"physical_chart_side_four_Fourier_nonzero_modes\": 2}}\n"
+    },
+    {
+      "id": "2109",
+      "source": "formalization/Bgs/NativeZeroForcePositionFinite.lean",
+      "sha256": "ffeef3b662c5cd47998d89638ae7c82ba75dec6d0cfdf788751ff476f8b26545",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "'BGS.NativeZeroForcePositionFinite.terminal_rail_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeZeroForcePositionFinite.terminal_direction_rank' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeZeroForcePositionFinite.reverse_force' depends on axioms: [propext, Quot.sound]\n'BGS.NativeZeroForcePositionFinite.forward_force' depends on axioms: [propext, Quot.sound]\n'BGS.NativeZeroForcePositionFinite.two_small_cannot_cover' depends on axioms: [propext, Quot.sound]\n'BGS.NativeZeroForcePositionFinite.literal_hj_error' does not depend on any axioms\n",
+      "seconds": 1.14,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2109",
+      "source": "computations/verification/verify_zero_fibre_and_force_clt_independent.py",
+      "sha256": "5cd9105002d53b7df13e29b2d56e829f26b46ebaf876a09c376491c19ed5a2a0",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "0d17ae4908dc44365d26986d244ca05fc0c3ee597cc21723e1d8ebf74c70257a",
+          "output_bytes": 301
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "0d17ae4908dc44365d26986d244ca05fc0c3ee597cc21723e1d8ebf74c70257a",
+          "output_bytes": 301
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "0d17ae4908dc44365d26986d244ca05fc0c3ee597cc21723e1d8ebf74c70257a",
+          "output_bytes": 301
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "0d17ae4908dc44365d26986d244ca05fc0c3ee597cc21723e1d8ebf74c70257a",
+          "output_bytes": 301
+        }
+      ],
+      "seconds": 2.35,
+      "stdout": "PASS 216 separated true cyclic vs three oriented stationary covariances, including nonzero cross channels; 459 cyclic dependency neighborhoods; regeneration. Two actual symbol HJ coefficients, 305242 image-sheet phase exclusions; 922 nonzero homogeneous lattice orbits, longest subthreshold streak 2.\n"
+    }
+  ]
+}

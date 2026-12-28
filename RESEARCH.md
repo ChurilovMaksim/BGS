@@ -1,5 +1,7 @@
 # BGS research brief
 
+Five results concern the original unmarked fixed operator: the full hard-clean pair-gap spectrum, globally compensated nonstationary defect patterns and a periodic-root action representation, the polynomial force floor, complete nonlinear-calendar fibres, and the zero-force raw record. The stationary distinct-root interaction and the remaining high-complexity signed contribution are not evaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Eight reviewed rows preserve actual finite native color comparisons, sector-specific signed physical records, structural comparison examples and explicitly marked analytic fields. The finite n=33 native separation, selected signed totals and common-gauge fields do not evaluate the original unmarked asymptotic. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Eight scope-specific results connect true native signed force statistics, bounded finite spectral-flow readouts, computable sine color targets, curvature and inverse-cost bounds, and positive closed-history moving-line Poisson laws. The finite n=32 native bit separation and the positive marked closed-history limits are not an asymptotic result about the unmarked eigenangles. The original BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
