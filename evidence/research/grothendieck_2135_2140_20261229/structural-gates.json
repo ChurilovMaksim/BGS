@@ -1,0 +1,385 @@
+{
+  "source_commit": "8ec3122720dfa592e65c0b2190b8360bf32c1be5",
+  "source_tree": "466545b558832ec6c4af9d5b13308a48913eb5a7",
+  "scope": "Thirteen historical structural gates, eight deterministic render checks and seven additional dispatch/source/test/presentation gates. Hosted CI and analytic proof are separate.",
+  "checks": [
+    {
+      "name": "scientific",
+      "command": [
+        "python",
+        "computations/verification/scientific_registry_audit.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "ecea33cfe8467977e793865b73dfde513494d3eb2fb19ee8689a88859454e762",
+      "seconds": 4.6
+    },
+    {
+      "name": "metadata",
+      "command": [
+        "python",
+        "computations/verification/bibliographic_metadata_audit.py",
+        "--self-test"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "54254bb54a2e7a42d81b46b42e2dd5181111922747080c1a8575082967c200c1",
+      "seconds": 2.3
+    },
+    {
+      "name": "history",
+      "command": [
+        "python",
+        "computations/verification/legacy_audit_coverage.py",
+        "--check-reviewed"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "176286e7b1fb93f018932f25334c0bafca962bf84109cd02135f0603a95c8b1d",
+      "seconds": 0.8
+    },
+    {
+      "name": "frozen",
+      "command": [
+        "python",
+        "computations/maintenance/frozen_packets.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "523b8ca7883c579fb76a765f0a22490e38e05d7d5cf4ae76d1bc7265741347b3",
+      "seconds": 0.2
+    },
+    {
+      "name": "frozen-compile",
+      "command": [
+        "python",
+        "computations/maintenance/frozen_packets.py",
+        "--compile-check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "8a3f4d5425a62689a8e0719343cefe5974b55394445586439b6276caff7a576d",
+      "seconds": 4.2
+    },
+    {
+      "name": "structure",
+      "command": [
+        "python",
+        "computations/verification/repository_audit.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "197d1403b25a79462793357cd5700c87217b146eb72d193c7bf74f810018461c",
+      "seconds": 7.0
+    },
+    {
+      "name": "text",
+      "command": [
+        "python",
+        "computations/verification/text_control_audit.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "1a42505db00fd87b236024ac4a4552838336183bf3a8474b65c43ce47017b0d0",
+      "seconds": 6.6
+    },
+    {
+      "name": "wave2",
+      "command": [
+        "python",
+        "computations/verification/wave2_integration_audit.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "eef774eb68021bb74a83253a38c962ec18e5ed2c622ce08a1b239fe50ee19db4",
+      "seconds": 0.2
+    },
+    {
+      "name": "wave3",
+      "command": [
+        "python",
+        "computations/verification/wave3_integration_audit.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "2a134ffb5d28863e3096706c5e4b9c50b4443842222a13131accaae1db6303e0",
+      "seconds": 0.1
+    },
+    {
+      "name": "assertion",
+      "command": [
+        "python",
+        "computations/maintenance/assertion_policy.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "86b7692d1575dc81f05107ac7d8c7b56e4edfb0d17e13e9ffe00cb3de3c9cc2c",
+      "seconds": 138.1
+    },
+    {
+      "name": "external-negative",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "computations/maintenance/tests",
+        "-p",
+        "test_external_epoch_preservation.py",
+        "-q"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "f31a3829b0e2b843f88e267e34e2da98e26ea493f38e175c8d1d83e8f2b76bfa",
+      "seconds": 0.5
+    },
+    {
+      "name": "lean-serial-tests",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "computations/maintenance/tests",
+        "-p",
+        "test_lean_serial_prebuild.py",
+        "-q"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "b3779c50532b2e847ba9cede0579d3310e1344725592af59c2a53ed7baca8dce",
+      "seconds": 0.1
+    },
+    {
+      "name": "lean-source-graph-tests",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "computations/maintenance/tests",
+        "-p",
+        "test_lean_source_graph.py",
+        "-q"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "e5f830f0967cc733ea647daef08415ea0127c13758e9c7fd654c174f8cd13d8d",
+      "seconds": 0.1
+    },
+    {
+      "name": "render_bibliography",
+      "command": [
+        "python",
+        "computations/maintenance/render_bibliography.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "ea588207ecb962b9313dfaaeb55bbf2b12d7a3439a73d8891c798b7e64fbaeed",
+      "seconds": 0.0
+    },
+    {
+      "name": "render_claim_registry",
+      "command": [
+        "python",
+        "computations/maintenance/render_claim_registry.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "ca57b079e313b85e314f167b8b2784cc10aadcdf7ec672b35a78d9065ad3dc5a",
+      "seconds": 0.1
+    },
+    {
+      "name": "render_errata",
+      "command": [
+        "python",
+        "computations/maintenance/render_errata.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "4c0cee0495ac114569d0dc29c4b2d2ffec590d0b532696fa296de85e50e96efc",
+      "seconds": 0.0
+    },
+    {
+      "name": "render_research_views",
+      "command": [
+        "python",
+        "computations/maintenance/render_research_views.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "77d8f3f326c3a4c06c05f9e6a853324a9dc2cdf600821ce85a2ab0f3638e6683",
+      "seconds": 0.5
+    },
+    {
+      "name": "render_status",
+      "command": [
+        "python",
+        "computations/maintenance/render_status.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "c13d82bc335c4b8ca33961a4e133fd64824209af734e8257b816d8e74bce78b0",
+      "seconds": 5.5
+    },
+    {
+      "name": "render_results",
+      "command": [
+        "python",
+        "computations/maintenance/render_results.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "a91233605418c179587c5f70dd78809b14cc1585911359a16e9be8fc834ad7dc",
+      "seconds": 2.1
+    },
+    {
+      "name": "render_manuscript_scope",
+      "command": [
+        "python",
+        "computations/maintenance/render_manuscript_scope.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "4c5cc39e0a255e33ebf02fa54e41ebbb4f669da62175898ff360af37bd7b5a26",
+      "seconds": 12.6
+    },
+    {
+      "name": "render_appendix_a",
+      "command": [
+        "python",
+        "computations/maintenance/render_appendix_a.py",
+        "--check"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "4ce73b828e9d4f920320281eb177240ed42317a4dceb16adfe5c45147ba23599",
+      "seconds": 9.9
+    },
+    {
+      "name": "strict-manuscript-source",
+      "command": [
+        "python",
+        "computations/maintenance/audit_manuscript_references.py",
+        "--check",
+        "--strict-labels"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "b6e4171ab9e4ebbe8e8ac4a43baa3735ad88642574149fd01dd850d9844c1646",
+      "seconds": 2.9
+    },
+    {
+      "name": "winding_w6_manuscript_scope",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "computations/maintenance/tests",
+        "-p",
+        "test_winding_w6_manuscript_scope.py",
+        "-q"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "7b2a27cb05fa856cc7d6f32239366ece90b0604e25421cb1e0d205ce1b16cb7f",
+      "seconds": 0.1
+    },
+    {
+      "name": "grothendieck_winding_w6_dispatch",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "computations/maintenance/tests",
+        "-p",
+        "test_grothendieck_winding_w6_dispatch.py",
+        "-q"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "d0894e6920edba00b814e770be360ca504e5e74f9a8c38354f11e90e5e4ed3a9",
+      "seconds": 0.2
+    },
+    {
+      "name": "grothendieck_recovery_dispatch",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "computations/maintenance/tests",
+        "-p",
+        "test_grothendieck_recovery_dispatch.py",
+        "-q"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "eff22cafde0d690e779a1e076b618d78d63d9547adc04ec80b95769806226b70",
+      "seconds": 0.1
+    },
+    {
+      "name": "workspace_sources",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "computations/maintenance/tests",
+        "-p",
+        "test_workspace_sources.py",
+        "-q"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "e6d08ddc1ee83d553a4ce268c00ae5e696f46e212ac8a1e64d03d9aa387d495a",
+      "seconds": 1.4
+    },
+    {
+      "name": "reviewed_root_workspace_coverage",
+      "command": [
+        "python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "computations/maintenance/tests",
+        "-p",
+        "test_reviewed_root_workspace_coverage.py",
+        "-q"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "2da7b77cf537e020216d5ad925542bdca24d0868c8d988ad663eb5ca467b8a59",
+      "seconds": 2.8
+    },
+    {
+      "name": "exact-full-source-pandoc-format",
+      "command": [
+        "python",
+        "evidence/research/grothendieck_2135_2140_20261229/replay_canonical_render.py"
+      ],
+      "exit": 0,
+      "status": "PASS",
+      "output_sha256": "73180601ec4c86218c873d8cd23a6034b1f25809977d5d87cb6df247ae91a7fb",
+      "seconds": 0.8
+    }
+  ]
+}
