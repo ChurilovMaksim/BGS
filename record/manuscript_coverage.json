@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "29c80d23cb42e12615067ecf8eb548cc0cb83568cbdae6d4a138043dd5b6c369",
+  "registry_sha256": "04faa60961e9f303023303fcecf142e1dd3957dc31bbc886ae7e18ca7d60ca10",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -63,6 +63,7 @@
     "manuscript/unified_sections/ch13_tomography_and_discrimination.tex",
     "manuscript/unified_sections/spectral_resolution.tex",
     "manuscript/unified_sections/fixed_map_frontier.tex",
+    "manuscript/unified_sections/winding_w6_2135_2140.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -130,15 +131,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2071,
-    "claim_sources": 1830,
-    "claims_with_prose_locator": 1930,
+    "claims": 2077,
+    "claim_sources": 1836,
+    "claims_with_prose_locator": 1936,
     "claims_with_primary_source_breadcrumb": 743,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2066,
+    "claims_with_either_locator": 2072,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2565,
-    "topic_paths_without_direct_registered_claim": 746
+    "maintained_topic_paths": 2578,
+    "topic_paths_without_direct_registered_claim": 753
   },
   "claims": [
     {
@@ -53623,6 +53624,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 84661
+        },
+        {
+          "tex": "unified_sections/winding_w6_2135_2140.tex",
+          "line": 239
         }
       ],
       "primary_source_locators": [
@@ -67465,6 +67470,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 66248
+        },
+        {
+          "tex": "unified_sections/winding_w6_2135_2140.tex",
+          "line": 206
         }
       ],
       "primary_source_locators": [
@@ -93903,6 +93912,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 138223
+        },
+        {
+          "tex": "unified_sections/winding_w6_2135_2140.tex",
+          "line": 202
         }
       ],
       "primary_source_locators": [],
@@ -94143,6 +94156,267 @@
         "formalization/Bgs/NativeBufferedEncounterFinite.lean"
       ],
       "registered_boundary": "For every fixed sufficiently small physical radius delta on a positive proportional clock corridor, the entire literal signed W6 ordered pair sum equals, up to N^2 exp(-c_delta m/log^3 N), its symmetric buffered mutual-encounter part. The weight is one for minimum all-relative-date distance at most delta/100, zero for distance at least delta, unspecified in the transition; proper repeats and independent shore characters are allowed. A diagonal shrinking radius has no prescribed rate. The rerooted unmarked Palm witness has a reciprocal multiplicity, not a bounded-cost or sharp-indicator conclusion. The signed near-encounter interaction itself remains open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2135",
+      "state": "proved",
+      "title": "Inverse-polylogarithmic entropy production for arbitrary ragged projective routing",
+      "source": "mathematics/fixed-map/registration_trace_2135.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/winding_w6_2135_2140.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/winding_w6_2135_2140.tex",
+          "line": 7
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-2122",
+        "BGS-TRACE-2124",
+        "BGS-TRACE-2132"
+      ],
+      "external_dependencies": [
+        "EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2135_2140_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2135_2140_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2135_2140_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2135/audit_ragged_bidirectional.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_ragged_collision.py",
+        "computations/verification/verify_ragged_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRaggedCollisionFinite.lean"
+      ],
+      "registered_boundary": "Actual broad winding tower, arbitrary input/output fixed decompositions with at least one balanced marginal; no two-copy gap. Uniform in outcomes and ranks on the native 41-power tower at fixed coupling; the averaged per-label collision deficit, not the entropy of an averaged table.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2136",
+      "state": "proved",
+      "title": "Arbitrary soft POVMs: dimension-free repair and linear collision-risk transfer",
+      "source": "mathematics/fixed-map/registration_trace_2136.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/winding_w6_2135_2140.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/winding_w6_2135_2140.tex",
+          "line": 52
+        },
+        {
+          "tex": "unified_sections/winding_w6_2135_2140.tex",
+          "line": 136
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2135"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2135_2140_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2135_2140_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2135_2140_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2136/audit_soft_measurements_e477.md",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2136/audit_native_povm.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_povm_linear_risk_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePovmLinearRiskFinite.lean"
+      ],
+      "registered_boundary": "General finite matrix repair and actual winding same-exponent native POVM floor. Uniform input/output alphabets, no claim of joint measurement or four-leg gap. Projectors keep the original Hilbert space and labels, can be zero, and are independent of winding labels.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2137",
+      "state": "proved",
+      "title": "Every-logarithmic-arc positive recurrence and bounded physical Palm disintegration",
+      "source": "mathematics/fixed-map/registration_trace_2137.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/winding_w6_2135_2140.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/winding_w6_2135_2140.tex",
+          "line": 165
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133",
+        "BGS-TRACE-2134"
+      ],
+      "external_dependencies": [
+        "EXT-DJN-2022",
+        "EXT-PP-1990",
+        "EXT-RUELLE-1978",
+        "EXT-MANE-1981"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2135_2140_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2135_2140_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2135_2140_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2137/audit_logarithmic_arc_recurrence.md",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2137/audit_ba7c_log_arc_palm.md",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2137/audit_native_logarithmic_arc_palm.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_log_arc_palm.py",
+        "computations/verification/verify_bounded_palm_independent.py",
+        "computations/verification/verify_palm_logarc_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLogArcPalmFinite.lean"
+      ],
+      "registered_boundary": "Literal W6 masks retain +4 geometric diagonal and bounded Palm cost for distinct nonradical residual; short logarithmic order sharp only for diagonal; −4/3 remains open. The physical resolution and fixed regions precede the large-N limit. The bounded Palm statement uses date-pair multiplicity, not coincident-date visits.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2138",
+      "state": "proved",
+      "title": "Nonnative quantitative proper-group escape with Heisenberg-lived complementary balanced modes",
+      "source": "mathematics/fixed-map/registration_trace_2138.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/winding_w6_2135_2140.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/winding_w6_2135_2140.tex",
+          "line": 268
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2128",
+        "BGS-TRACE-2129",
+        "BGS-TRACE-2132"
+      ],
+      "external_dependencies": [
+        "EXT-ETINGOF-2026-COMPACT"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2135_2140_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2135_2140_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2135_2140_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2138/audit_universal_countermodel.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_universal_escape_heisenberg_countermodel.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/UniversalEscapeHeisenbergCountermodelFinite.lean"
+      ],
+      "registered_boundary": "Explicit product-Haar plus rank-one rotation law; every proper projective subgroup has quantitative op escape; exact two complementary eigenvalues and Heisenberg profiles; no native BGS counterexample. The law is a genuinely nonnative product-Haar comparator with a dilute rank-one kick, not a feature of the fixed deterministic map.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2139",
+      "state": "proved",
+      "title": "Hard geometric and positive empirical occupation colors in complete literal W6 imbalance histograms",
+      "source": "mathematics/fixed-map/registration_trace_2139.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/winding_w6_2135_2140.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/winding_w6_2135_2140.tex",
+          "line": 333
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1212",
+        "BGS-TRACE-1213",
+        "BGS-TRACE-1214",
+        "BGS-TRACE-1217",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-2115",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133"
+      ],
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2135_2140_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2135_2140_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2135_2140_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2139/audit_663cad8f_coloured_primitive_wedge.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hard_coloured_occupation_wedge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHardColouredOccupationWedgeFinite.lean"
+      ],
+      "registered_boundary": "Both long singleton shores have extensive genuine visit support; hard locally maximal colors exact, empirical threshold buffered; all common repetitions retained; no evaluation of complementary correction. The statement is on the original 41-power tower, full triangular primitive histogram, two singleton shores, and buffered empirical coloring; the remaining signed term is open.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2140",
+      "state": "proved",
+      "title": "Scale-free size-biased outcome-volume dispersion and giant-tail crossover",
+      "source": "mathematics/fixed-map/registration_trace_2140.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/winding_w6_2135_2140.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/winding_w6_2135_2140.tex",
+          "line": 460
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2122",
+        "BGS-TRACE-2124",
+        "BGS-TRACE-2136"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2135_2140_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2135_2140_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2135_2140_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2140/audit_outcome_volume_dispersion.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_outcome_volume_dispersion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOutcomeVolumeDispersionFinite.lean"
+      ],
+      "registered_boundary": "General one-copy HS contraction theorem for arbitrary POVMs; native unconditional scale-free floor plus same-exponent generic balance. No full balanced gap. The comparison uses size-biased marginal volumes and does not by itself control balanced equal-rank routing.",
       "closure_condition": null
     }
   ],
@@ -99349,6 +99623,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_arbitrary_povm_bidirectional_entropy_floor.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_arbitrary_weighted_soft_marker_nuclear_deletion.md",
       "topics": [
         "fixed-map"
@@ -102189,6 +102470,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_hard_coloured_w6_empirical_occupation_wedge.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_hard_fejer_n30.md",
       "topics": [
         "fixed-map"
@@ -102840,6 +103128,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_logarithmic_arc_recurrence_bounded_palm_interference.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_logarithmic_block_energy_observability_quantum_union_gaussian_noise.md",
       "topics": [
         "fixed-map"
@@ -103443,6 +103738,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_outcome_volume_dispersion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_outer_kick_response.md",
       "topics": [
         "fixed-map"
@@ -103782,6 +104084,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_povm_linear_risk_transfer.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_power_weighted_phase_and_complex_winding_decoder.md",
       "topics": [
         "fixed-map"
@@ -104114,6 +104423,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1900"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_ragged_bidirectional_block_collision.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_random_relative_color_matching_anova.md",
@@ -113861,6 +114177,60 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/registration_trace_2135.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2135"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2136.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2136"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2137.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2137"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2138.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2138"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2139.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2139"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2140.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2140"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md",
       "topics": [
         "fixed-map"
@@ -114524,6 +114894,13 @@
     },
     {
       "source": "mathematics/fixed-map/uniform_trace_square_transcendence.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/universal_group_escape_heisenberg_four_leg_countermodel.md",
       "topics": [
         "fixed-map"
       ],

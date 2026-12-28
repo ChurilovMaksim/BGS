@@ -160,12 +160,39 @@ def inline_trace_numbers(tex: str) -> set[int]:
     return numbers
 
 
+WINDING_W6_TEX = "manuscript/unified_sections/winding_w6_2135_2140.tex"
+WINDING_W6_RANGE = frozenset(range(2135, 2141))
+
+
+def winding_w6_anchors(root: Path) -> set[int]:
+    """The reviewed six-row continuation must genuinely follow the old chapter."""
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "maintenance"))
+    from tex_source_graph import literal_input_names
+    master = root / "manuscript/BGS_unified.tex"
+    primary = FRONTIER_TEX.removeprefix("manuscript/")
+    continuation = WINDING_W6_TEX.removeprefix("manuscript/")
+    if not master.is_file() or not (root / WINDING_W6_TEX).is_file():
+        fail("missing literal winding-W6 continuation")
+    links = literal_input_names(master.read_text(encoding="utf-8"), master)
+    if (links.count(primary) != 1 or links.count(continuation) != 1
+            or links.index(continuation) != links.index(primary) + 1):
+        fail("winding-W6 continuation must be included exactly once after the fixed-map frontier")
+    return inline_trace_numbers((root / WINDING_W6_TEX).read_text(encoding="utf-8"))
+
+
 def audit_recent_frontier(claims: dict[str, dict]) -> None:
     numbers = inline_trace_numbers((ROOT / FRONTIER_TEX).read_text(encoding="utf-8"))
+    winding_numbers = None
     for cid, row in claims.items():
         if not cid.startswith("BGS-TRACE-") or row["state"] != "proved":
             continue
         i = int(cid.rsplit("-", 1)[1])
+        if i in WINDING_W6_RANGE:
+            if winding_numbers is None:
+                winding_numbers = winding_w6_anchors(ROOT)
+            if WINDING_W6_TEX not in row["manuscript"] or i not in winding_numbers:
+                fail(f"{cid}: reviewed winding-W6 chapter lacks its own inline manuscript anchor")
+            continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")
 

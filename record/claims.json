@@ -64489,6 +64489,241 @@
         "mathematics/fixed-map/native_full_w6_buffered_mutual_encounter_signed_localization.md"
       ],
       "boundary": "For every fixed sufficiently small physical radius delta on a positive proportional clock corridor, the entire literal signed W6 ordered pair sum equals, up to N^2 exp(-c_delta m/log^3 N), its symmetric buffered mutual-encounter part. The weight is one for minimum all-relative-date distance at most delta/100, zero for distance at least delta, unspecified in the transition; proper repeats and independent shore characters are allowed. A diagonal shrinking radius has no prescribed rate. The rerooted unmarked Palm witness has a reciprocal multiplicity, not a bounded-cost or sharp-indicator conclusion. The signed near-encounter interaction itself remains open."
+    },
+    {
+      "id": "BGS-TRACE-2135",
+      "title": "Inverse-polylogarithmic entropy production for arbitrary ragged projective routing",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2135.md",
+      "dependencies": [
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-2122",
+        "BGS-TRACE-2124",
+        "BGS-TRACE-2132"
+      ],
+      "dependency_scope": "Uses the actual fixed winding, measured all-base marginals and torsion control in TRACE1253/1308/2122/2124/2132. Becker–Mosheiff supplies polynomial normalized-Hamming repair for two nearly commuting permutations; this is not a two-copy channel estimate.",
+      "external_dependencies": [
+        "EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2135_2140_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2135_2140_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2135_2140_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2135/audit_ragged_bidirectional.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_ragged_collision.py",
+        "computations/verification/verify_ragged_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRaggedCollisionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/winding_w6_2135_2140.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_ragged_bidirectional_block_collision.md"
+      ],
+      "boundary": "Actual broad winding tower, arbitrary input/output fixed decompositions with at least one balanced marginal; no two-copy gap. Uniform in outcomes and ranks on the native 41-power tower at fixed coupling; the averaged per-label collision deficit, not the entropy of an averaged table."
+    },
+    {
+      "id": "BGS-TRACE-2136",
+      "title": "Arbitrary soft POVMs: dimension-free repair and linear collision-risk transfer",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2136.md",
+      "dependencies": [
+        "BGS-TRACE-2135"
+      ],
+      "dependency_scope": "Top-N eigencolumn selection and polar completion are proved here in the original dimensions. The second full note proves a linear rare-event decoder comparison, so the native result inherits the ragged projective exponent in TRACE2135. De la Salle’s independent POVM orthogonalization theorem is context and is not assumed.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2135_2140_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2135_2140_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2135_2140_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2136/audit_soft_measurements_e477.md",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2136/audit_native_povm.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_povm_linear_risk_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePovmLinearRiskFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/winding_w6_2135_2140.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_arbitrary_povm_bidirectional_entropy_floor.md",
+        "mathematics/fixed-map/native_povm_linear_risk_transfer.md"
+      ],
+      "boundary": "General finite matrix repair and actual winding same-exponent native POVM floor. Uniform input/output alphabets, no claim of joint measurement or four-leg gap. Projectors keep the original Hilbert space and labels, can be zero, and are independent of winding labels."
+    },
+    {
+      "id": "BGS-TRACE-2137",
+      "title": "Every-logarithmic-arc positive recurrence and bounded physical Palm disintegration",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2137.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133",
+        "BGS-TRACE-2134"
+      ],
+      "dependency_scope": "Uses true signed-shore estimates of TRACE2130/2133/2134, positive W6 weight transfer, and the Gibbs cylinder estimate (4.1) and norm-uniform periodic theorem (T) in weighted_periodic_equidistribution.md, also linked by TRACE1249. The original radical/diagonal decomposition is precisely TRACE1958. The rerooted nonradical test is averaged, not naively kept fixed.",
+      "external_dependencies": [
+        "EXT-DJN-2022",
+        "EXT-PP-1990",
+        "EXT-RUELLE-1978",
+        "EXT-MANE-1981"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2135_2140_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2135_2140_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2135_2140_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2137/audit_logarithmic_arc_recurrence.md",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2137/audit_ba7c_log_arc_palm.md",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2137/audit_native_logarithmic_arc_palm.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_log_arc_palm.py",
+        "computations/verification/verify_bounded_palm_independent.py",
+        "computations/verification/verify_palm_logarc_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLogArcPalmFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/winding_w6_2135_2140.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_logarithmic_arc_recurrence_bounded_palm_interference.md",
+        "mathematics/fixed-map/weighted_periodic_equidistribution.md"
+      ],
+      "boundary": "Literal W6 masks retain +4 geometric diagonal and bounded Palm cost for distinct nonradical residual; short logarithmic order sharp only for diagonal; −4/3 remains open. The physical resolution and fixed regions precede the large-N limit. The bounded Palm statement uses date-pair multiplicity, not coincident-date visits."
+    },
+    {
+      "id": "BGS-TRACE-2138",
+      "title": "Nonnative quantitative proper-group escape with Heisenberg-lived complementary balanced modes",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2138.md",
+      "dependencies": [
+        "BGS-TRACE-2128",
+        "BGS-TRACE-2129",
+        "BGS-TRACE-2132"
+      ],
+      "dependency_scope": "This explicitly different product-Haar plus dilute rank-one unitary model compares against TRACE2128/2129/2132; no comparison theorem to the physical map is assumed. The subgroup argument uses the connected compact structure input and the stated elementary isotypic decomposition.",
+      "external_dependencies": [
+        "EXT-ETINGOF-2026-COMPACT"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2135_2140_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2135_2140_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2135_2140_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2138/audit_universal_countermodel.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_universal_escape_heisenberg_countermodel.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/UniversalEscapeHeisenbergCountermodelFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/winding_w6_2135_2140.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/universal_group_escape_heisenberg_four_leg_countermodel.md"
+      ],
+      "boundary": "Explicit product-Haar plus rank-one rotation law; every proper projective subgroup has quantitative op escape; exact two complementary eigenvalues and Heisenberg profiles; no native BGS counterexample. The law is a genuinely nonnative product-Haar comparator with a dilute rank-one kick, not a feature of the fixed deterministic map."
+    },
+    {
+      "id": "BGS-TRACE-2139",
+      "title": "Hard geometric and positive empirical occupation colors in complete literal W6 imbalance histograms",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2139.md",
+      "dependencies": [
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1212",
+        "BGS-TRACE-1213",
+        "BGS-TRACE-1214",
+        "BGS-TRACE-1217",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-2115",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133"
+      ],
+      "dependency_scope": "Uses the true triangular Fredholm, independently twisted singleton factors, exact hard-locally-maximal shore cancellation in TRACE2133, and corrected transfer from the listed rows. Includes repeated common primitive multiplicities; empirical predicates are exact positive buffered resolutions, not unweighted discontinuous thresholds.",
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2135_2140_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2135_2140_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2135_2140_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2139/audit_663cad8f_coloured_primitive_wedge.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_hard_coloured_occupation_wedge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHardColouredOccupationWedgeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/winding_w6_2135_2140.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_hard_coloured_w6_empirical_occupation_wedge.md"
+      ],
+      "boundary": "Both long singleton shores have extensive genuine visit support; hard locally maximal colors exact, empirical threshold buffered; all common repetitions retained; no evaluation of complementary correction. The statement is on the original 41-power tower, full triangular primitive histogram, two singleton shores, and buffered empirical coloring; the remaining signed term is open."
+    },
+    {
+      "id": "BGS-TRACE-2140",
+      "title": "Scale-free size-biased outcome-volume dispersion and giant-tail crossover",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2140.md",
+      "dependencies": [
+        "BGS-TRACE-2122",
+        "BGS-TRACE-2124",
+        "BGS-TRACE-2136"
+      ],
+      "dependency_scope": "The volume-dispersion comparison itself is finite-dimensional for every channel with the stated traceless Hilbert–Schmidt operator contraction. Native broad-box specialization takes the uniform gap from TRACE2122/2124 and combines the rare balanced regime with the two-direction repair of TRACE2136.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2135_2140_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2135_2140_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2135_2140_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2135_2140_20261229/audits/2140/audit_outcome_volume_dispersion.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_outcome_volume_dispersion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOutcomeVolumeDispersionFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/winding_w6_2135_2140.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_outcome_volume_dispersion.md"
+      ],
+      "boundary": "General one-copy HS contraction theorem for arbitrary POVMs; native unconditional scale-free floor plus same-exponent generic balance. No full balanced gap. The comparison uses size-biased marginal volumes and does not by itself control balanced equal-rank routing."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

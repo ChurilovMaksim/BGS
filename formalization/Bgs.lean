@@ -1187,3 +1187,10 @@ import Bgs.NativeW6FixedTrajectoryOpenFinite
 import Bgs.NativeHardIsolatingPlateauFinite
 import Bgs.NativeDirectDampedHardShoreFinite
 import Bgs.NativeBufferedEncounterFinite
+
+import Bgs.NativeRaggedCollisionFinite
+import Bgs.NativePovmLinearRiskFinite
+import Bgs.NativeLogArcPalmFinite
+import Bgs.UniversalEscapeHeisenbergCountermodelFinite
+import Bgs.NativeHardColouredOccupationWedgeFinite
+import Bgs.NativeOutcomeVolumeDispersionFinite
