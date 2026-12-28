@@ -1,0 +1,7 @@
+# Root review of the finite cusp certificate
+
+The independent checker is connected to the exact registered mixed-phase source by the preserved source hashes. The analytic input remains the source's `F=100S/τ=V+v²(cos φ+E)` normalization, divisibility through the simple real rails, and C⁴ error bound on E. The checker recomputes every interval operation and global bisection; it does not rerun the analytic mixed-eikonal proof.
+
+I checked the normalization and geometric implications separately. At a nonrail point, det Hess F=v²j and the adjugate columns are v k and l. At j=0, their first derivatives of det Hess F are v³ k·∇j and v² l·∇j; at a joint zero the second derivative along v k is v⁴(k·∇)²j. The phase-error margins are well below the preserved classification thresholds (even the sinφ-factored exclusion margin 10⁻²⁷). The two charts cover θ modulo 2π and c∈[-1,1]; the Newton seed boxes are strictly interior in t,c. At each enclosed zero k≠0 and Fφ≠0, so the two signs are distinct nonrail lifts. The verified pairwise image gaps in ∇_(θ,φ)F units convert to a gap >πτ/1000 in ∇_(q,p)S units. This is finite caustic geometry, and it does not establish a uniform amplitude estimate at a rail or the unmarked BGS limit.
+
+The exact finite result provides an independent certificate for the existing TRACE1032 scope; it neither promotes TRACE1033 nor changes claim status. All tests are reproducible from the archived seed file, the independent script, and the original source assumptions.

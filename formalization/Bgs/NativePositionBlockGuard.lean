@@ -32,3 +32,10 @@ theorem internal_exponential_threshold :
     1 * 20000 > 17500 := by decide
 
 end Bgs.NativePositionBlockGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativePositionBlockGuard.squareSum_le
+#print axioms Bgs.NativePositionBlockGuard.block_decomposition
+#print axioms Bgs.NativePositionBlockGuard.within_equal_occupation
+#print axioms Bgs.NativePositionBlockGuard.internal_exponential_threshold

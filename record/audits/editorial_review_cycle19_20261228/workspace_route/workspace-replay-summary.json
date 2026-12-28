@@ -1,0 +1,946 @@
+{
+  "producer": "computations/maintenance/verify_workspace.py",
+  "scope": "Executable Python/C++ coverage with sequential certificate replays and environment/source fingerprints; not a complete proof audit. Lean and TeX are separate.",
+  "input_commit": null,
+  "upstream_commit": null,
+  "source_mode": "archive",
+  "archive_manifest_sha256": "f155c312a49fc8c6f8ddf796ce36b2cf39f9e75ddd03f9574b40c1a6bc28ca5d",
+  "source_validation_error": null,
+  "git_status_before": null,
+  "git_status_after": null,
+  "allow_dirty": false,
+  "toolchain": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "python_parent_optimization_level": 0,
+    "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "packages": {
+      "numpy": "2.3.5",
+      "sympy": "1.14.0",
+      "mpmath": "1.3.0",
+      "matplotlib": "3.10.8",
+      "scipy": "1.17.0"
+    },
+    "git": "git version 2.56.1",
+    "cmake": null,
+    "cxx": "c++ (Debian 14.2.0-19) 14.2.0",
+    "node": "v24.24.0",
+    "pandoc": "pandoc 3.1.11.1",
+    "pdflatex": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+    "lean": null,
+    "lake": null,
+    "runner_image": {
+      "ImageOS": null,
+      "ImageVersion": null,
+      "RUNNER_OS": null,
+      "RUNNER_ARCH": null
+    },
+    "thread_settings": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "installed_distributions": [
+      [
+        "PyJWT",
+        "2.13.0"
+      ],
+      [
+        "PyMuPDF",
+        "1.26.6"
+      ],
+      [
+        "PyYAML",
+        "6.0.3"
+      ],
+      [
+        "Pygments",
+        "2.21.0"
+      ],
+      [
+        "aiohappyeyeballs",
+        "2.7.1"
+      ],
+      [
+        "aiohttp",
+        "3.14.5"
+      ],
+      [
+        "aiosignal",
+        "1.4.0"
+      ],
+      [
+        "annotated-doc",
+        "0.0.5"
+      ],
+      [
+        "annotated-types",
+        "0.8.0"
+      ],
+      [
+        "anyio",
+        "4.14.2"
+      ],
+      [
+        "anytree",
+        "2.13.0"
+      ],
+      [
+        "asttokens",
+        "3.0.2"
+      ],
+      [
+        "attrs",
+        "26.1.0"
+      ],
+      [
+        "build123d",
+        "0.10.0"
+      ],
+      [
+        "cadquery",
+        "2.7.0"
+      ],
+      [
+        "cadquery-ocp",
+        "7.8.1.1.post1"
+      ],
+      [
+        "casadi",
+        "3.8.2"
+      ],
+      [
+        "certifi",
+        "2026.10.19"
+      ],
+      [
+        "cffi",
+        "2.1.1"
+      ],
+      [
+        "charset-normalizer",
+        "3.5.3"
+      ],
+      [
+        "click",
+        "8.4.2"
+      ],
+      [
+        "contourpy",
+        "1.3.3"
+      ],
+      [
+        "cryptography",
+        "50.0.0"
+      ],
+      [
+        "cycler",
+        "0.12.1"
+      ],
+      [
+        "et_xmlfile",
+        "2.0.0"
+      ],
+      [
+        "executing",
+        "2.3.0"
+      ],
+      [
+        "ezdxf",
+        "1.4.5"
+      ],
+      [
+        "fastapi",
+        "0.141.1"
+      ],
+      [
+        "fonttools",
+        "4.61.1"
+      ],
+      [
+        "frozenlist",
+        "1.8.0"
+      ],
+      [
+        "greenlet",
+        "3.5.5"
+      ],
+      [
+        "h11",
+        "0.16.0"
+      ],
+      [
+        "httpcore",
+        "1.0.9"
+      ],
+      [
+        "httpx",
+        "0.28.1"
+      ],
+      [
+        "httpx-sse",
+        "0.4.3"
+      ],
+      [
+        "idna",
+        "3.18"
+      ],
+      [
+        "ipython",
+        "9.19.1"
+      ],
+      [
+        "ipython_pygments_lexers",
+        "1.1.1"
+      ],
+      [
+        "jedi",
+        "0.20.1"
+      ],
+      [
+        "joblib",
+        "1.5.3"
+      ],
+      [
+        "jsonschema",
+        "4.26.0"
+      ],
+      [
+        "jsonschema-specifications",
+        "2025.9.1"
+      ],
+      [
+        "kiwisolver",
+        "1.4.9"
+      ],
+      [
+        "lib3mf",
+        "2.5.0"
+      ],
+      [
+        "lxml",
+        "6.1.1"
+      ],
+      [
+        "matplotlib",
+        "3.10.8"
+      ],
+      [
+        "matplotlib-inline",
+        "0.2.2"
+      ],
+      [
+        "mcp",
+        "1.29.0"
+      ],
+      [
+        "more-itertools",
+        "11.2.1"
+      ],
+      [
+        "mpmath",
+        "1.3.0"
+      ],
+      [
+        "msgpack",
+        "1.2.4"
+      ],
+      [
+        "multidict",
+        "7.2.1"
+      ],
+      [
+        "multimethod",
+        "1.12"
+      ],
+      [
+        "nlopt",
+        "2.11.0"
+      ],
+      [
+        "numpy",
+        "2.3.5"
+      ],
+      [
+        "ocp_gordon",
+        "0.1.18"
+      ],
+      [
+        "ocpsvg",
+        "0.5.0"
+      ],
+      [
+        "openpyxl",
+        "3.1.5"
+      ],
+      [
+        "packaging",
+        "26.4"
+      ],
+      [
+        "pandas",
+        "2.2.3"
+      ],
+      [
+        "parso",
+        "0.8.7"
+      ],
+      [
+        "path",
+        "17.1.1"
+      ],
+      [
+        "pdf2image",
+        "1.17.0"
+      ],
+      [
+        "pdfminer.six",
+        "20251230"
+      ],
+      [
+        "pdfplumber",
+        "0.11.9"
+      ],
+      [
+        "pexpect",
+        "4.9.0"
+      ],
+      [
+        "pillow",
+        "13.0.0"
+      ],
+      [
+        "pip",
+        "26.3"
+      ],
+      [
+        "playwright",
+        "1.62.0"
+      ],
+      [
+        "prompt_toolkit",
+        "3.0.53"
+      ],
+      [
+        "propcache",
+        "0.5.4"
+      ],
+      [
+        "psutil",
+        "7.2.2"
+      ],
+      [
+        "ptyprocess",
+        "0.7.0"
+      ],
+      [
+        "pure_eval",
+        "0.2.4"
+      ],
+      [
+        "pyarrow",
+        "25.0.1"
+      ],
+      [
+        "pycparser",
+        "3.0"
+      ],
+      [
+        "pydantic",
+        "2.13.4"
+      ],
+      [
+        "pydantic-settings",
+        "2.15.0"
+      ],
+      [
+        "pydantic_core",
+        "2.46.4"
+      ],
+      [
+        "pyee",
+        "13.0.1"
+      ],
+      [
+        "pyhumps",
+        "3.8.0"
+      ],
+      [
+        "pyparsing",
+        "3.3.2"
+      ],
+      [
+        "pypdf",
+        "6.21.4"
+      ],
+      [
+        "pypdfium2",
+        "5.13.0"
+      ],
+      [
+        "python-dateutil",
+        "4.0.0"
+      ],
+      [
+        "python-docx",
+        "1.2.0"
+      ],
+      [
+        "python-dotenv",
+        "1.2.2"
+      ],
+      [
+        "python-multipart",
+        "0.0.32"
+      ],
+      [
+        "python-pptx",
+        "1.0.2"
+      ],
+      [
+        "pytz",
+        "2026.6"
+      ],
+      [
+        "referencing",
+        "0.37.0"
+      ],
+      [
+        "reportlab",
+        "4.4.10"
+      ],
+      [
+        "rpds-py",
+        "2026.6.3"
+      ],
+      [
+        "runtype",
+        "0.5.3"
+      ],
+      [
+        "scikit-learn",
+        "1.8.0"
+      ],
+      [
+        "scipy",
+        "1.17.0"
+      ],
+      [
+        "seaborn",
+        "0.13.2"
+      ],
+      [
+        "setuptools",
+        "84.2.1"
+      ],
+      [
+        "sse-starlette",
+        "3.4.8"
+      ],
+      [
+        "stack-data",
+        "0.6.3"
+      ],
+      [
+        "starlette",
+        "1.6.0"
+      ],
+      [
+        "svgelements",
+        "1.9.6"
+      ],
+      [
+        "svgpathtools",
+        "1.8.0"
+      ],
+      [
+        "svgwrite",
+        "1.4.3"
+      ],
+      [
+        "sympy",
+        "1.14.0"
+      ],
+      [
+        "threadpoolctl",
+        "3.6.0"
+      ],
+      [
+        "traitlets",
+        "5.16.1"
+      ],
+      [
+        "trame",
+        "4.0.0"
+      ],
+      [
+        "trame-client",
+        "4.1.4"
+      ],
+      [
+        "trame-common",
+        "1.3.0"
+      ],
+      [
+        "trame-components",
+        "2.5.0"
+      ],
+      [
+        "trame-server",
+        "4.1.3"
+      ],
+      [
+        "trame-vtk",
+        "2.11.17"
+      ],
+      [
+        "trame-vuetify",
+        "3.3.0"
+      ],
+      [
+        "trianglesolver",
+        "1.2"
+      ],
+      [
+        "typing-inspection",
+        "0.4.3"
+      ],
+      [
+        "typing_extensions",
+        "4.16.0"
+      ],
+      [
+        "tzdata",
+        "2026.6"
+      ],
+      [
+        "uv",
+        "0.13.15"
+      ],
+      [
+        "uvicorn",
+        "0.52.1"
+      ],
+      [
+        "vtk",
+        "9.3.1"
+      ],
+      [
+        "wcwidth",
+        "0.9.5"
+      ],
+      [
+        "webcolors",
+        "24.8.0"
+      ],
+      [
+        "websockets",
+        "16.0"
+      ],
+      [
+        "wheel",
+        "0.48.0"
+      ],
+      [
+        "wslink",
+        "2.6.0"
+      ],
+      [
+        "xlrd",
+        "2.0.1"
+      ],
+      [
+        "xlsxwriter",
+        "3.3.5"
+      ],
+      [
+        "yarl",
+        "1.25.1"
+      ],
+      [
+        "zstandard",
+        "0.25.0"
+      ]
+    ],
+    "boost_lib_version": null,
+    "boost_probe": {
+      "command": [
+        "c++",
+        "-dM",
+        "-E",
+        "-x",
+        "c++",
+        "-"
+      ],
+      "include": null,
+      "environment": {
+        "CPATH": null,
+        "CPLUS_INCLUDE_PATH": null,
+        "C_INCLUDE_PATH": null
+      },
+      "version": null,
+      "error": "<stdin>:1:10: fatal error: boost/version.hpp: No such file or directory\ncompilation terminated.\n"
+    },
+    "requirements_sha256": "921ce31d490adf67593d00a6e92df271c9ebedd5bc26a3bf5aa6697dc8ff4ba0",
+    "cmake_lists_sha256": "155dbfcdc32fc275357416906cbd6ca9e482a328560fd0d72c7f9d30a5c61237",
+    "verify_workspace_sha256": "3ef382905e0cc2cf6471f9fc9761113cc1683f72f43b6c3f076ad09209da94a6"
+  },
+  "source_tree_sha256_before": "b5bb7b368ad1794d166676fda8cd0e87db0136bb2f6eb76b85c8266d900dd623",
+  "source_tree_sha256_after": "b5bb7b368ad1794d166676fda8cd0e87db0136bb2f6eb76b85c8266d900dd623",
+  "source_tree_unchanged": true,
+  "python": "3.12.16",
+  "python_parent_optimization_level": 0,
+  "certificate_directory": "/workspace/shared/bgs-editor-v0-cycle19/workspace-logs/certificates-cffpm3ra",
+  "progress_receipt": "/workspace/shared/bgs-editor-v0-cycle19/workspace-logs/certificates-cffpm3ra/workspace_progress.jsonl",
+  "progress_receipt_sha256": "e36f78b5d2f393733451f9ec7b30a2ebb7c49b9d34e61f187f969356d1963a5f",
+  "progress_receipt_scope": "Partial/completed check and source events only; final receipt and process exit remain mandatory.",
+  "selection": [
+    "replay_general_cat_exact_bins",
+    "replay_native_anchored_short_overlap_physical",
+    "replay_native_block_ward_pell_fibers",
+    "replay_native_high_charge_power",
+    "replay_uniform_marker_high_contact_power_tail",
+    "verify_native_superlinear_mesoscopic_sieve",
+    "verify_neumann_growing_genus",
+    "verify_neumann_heisenberg_relative_trace",
+    "verify_neumann_native_gibbs_homoclinic_conditional_frostman",
+    "verify_neumann_native_harmonic_joint_matrix_entry_cdf",
+    "verify_neumann_native_harmonic_relative_cdf",
+    "verify_neumann_native_harmonic_schur_all_permutation",
+    "verify_neumann_native_logarithmic_nonpair_gaussian_independent",
+    "verify_neumann_native_unbalanced_harmonic_chosen_gauge",
+    "verify_neumann_nearby_surgery",
+    "verify_neumann_sharp_haar_threshold",
+    "verify_neumann_signed_gap_poisson_localization",
+    "verify_neumann_triangular_haar",
+    "verify_neumann_unshadowed_odd_winding",
+    "verify_neumann_weighted_relative_gap_phase"
+  ],
+  "python_assertions": "Child PYTHONOPTIMIZE=0; verifier assert statements enabled.",
+  "cpp_build_provenance": "Prebuilt executable hashes are recorded; this runner does not establish source-to-binary correspondence.",
+  "passed": 20,
+  "total": 20,
+  "repository_mutation_policy": "Generated verifier outputs stay below --logs; committed evidence is not rewritten.",
+  "checks": [
+    {
+      "name": "replay_general_cat_exact_bins",
+      "source": "computations/verification/replay_general_cat_exact_bins.py",
+      "sha256": "54edbc1eaac358a00b695b1848e1191ad276200705fc2eeabd63be7aedbdf9f2",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/replay_general_cat_exact_bins.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 1.679,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "b138cec584f438eef6404cc6d7f8fcfd6f95a54794a09c6c71860a3c5df8e6b1"
+    },
+    {
+      "name": "replay_native_anchored_short_overlap_physical",
+      "source": "computations/verification/replay_native_anchored_short_overlap_physical.py",
+      "sha256": "2c2c59b25cf6159cb81df0e706bedd778bc3577412c48740b101ae7cd0c59d2d",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/replay_native_anchored_short_overlap_physical.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 11.04,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "a390f23ab437824be201cad5973e7ab81f1f9673fea97e8ca741a145ed8ffedf"
+    },
+    {
+      "name": "replay_native_block_ward_pell_fibers",
+      "source": "computations/verification/replay_native_block_ward_pell_fibers.py",
+      "sha256": "899e5c17de11a21a9ca1cde5d1a4a7f4c86498d60fb3922e98feb3bd9682a0db",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/replay_native_block_ward_pell_fibers.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 2.544,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "ade12dfea1bbbbbf8b3121f9918b45784607d4a18ced339276a93039320538b3"
+    },
+    {
+      "name": "replay_native_high_charge_power",
+      "source": "computations/verification/replay_native_high_charge_power.py",
+      "sha256": "6e6c8f882049b1942426ac9961cba1ccb392a2c1e9e8551b14669efb6c1fa863",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/replay_native_high_charge_power.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 2.014,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "fc6ef5029fd8b2e47ef94f1425ca8cd6f6e435834d0e5e8ec8e7b8232cf07d3f"
+    },
+    {
+      "name": "replay_uniform_marker_high_contact_power_tail",
+      "source": "computations/verification/replay_uniform_marker_high_contact_power_tail.py",
+      "sha256": "dd2b5244a63b01d59bf7692701c2d1aca4ad48694ce15c7c78dd86a081ba383b",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/replay_uniform_marker_high_contact_power_tail.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 1.329,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "f95f98f77c5e2923e6f8f08754af5d84150b365bcd0e169bd6b9c26864a50f0a"
+    },
+    {
+      "name": "verify_native_superlinear_mesoscopic_sieve",
+      "source": "computations/verification/verify_native_superlinear_mesoscopic_sieve.py",
+      "sha256": "76fa87d2f324a5b73095aa7bbd827fcb53c6cad4d954639ec3675bb6ffd9a968",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_native_superlinear_mesoscopic_sieve.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 0.284,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "3d287c61a20ecebdbc682a1cd34453e4806d66bd57fc532f1b28de59f841c331"
+    },
+    {
+      "name": "verify_neumann_growing_genus",
+      "source": "computations/verification/verify_neumann_growing_genus.py",
+      "sha256": "c0fb22a85d933ce5967e2ddbcd6aab255aaf1d601ebba086a431fbde453431ad",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_growing_genus.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 0.783,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "842d08f1e2d15f6fbcf5f9831674df1a011dbb5c9db7df8827e945b4d63a9b70"
+    },
+    {
+      "name": "verify_neumann_heisenberg_relative_trace",
+      "source": "computations/verification/verify_neumann_heisenberg_relative_trace.py",
+      "sha256": "447b3e5c74c973210aaa4d666ad83bd6b513c947dbff7666da049f7c5a18f344",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_heisenberg_relative_trace.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 2.148,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "72fe8a3302d37b6b1c733d9e96ca7d4070c9ed55048296459cb2376ea052d521"
+    },
+    {
+      "name": "verify_neumann_native_gibbs_homoclinic_conditional_frostman",
+      "source": "computations/verification/verify_neumann_native_gibbs_homoclinic_conditional_frostman.py",
+      "sha256": "06fac4a5e0659a461e75c14e4db023ed7005d2e30bf2ee74db6db7df74a77e00",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_native_gibbs_homoclinic_conditional_frostman.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 4.736,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "fe5d40c4d8a23c855e55f2dbe7fd19c57ae4a04537f2e7c4f7983037991fdd8d"
+    },
+    {
+      "name": "verify_neumann_native_harmonic_joint_matrix_entry_cdf",
+      "source": "computations/verification/verify_neumann_native_harmonic_joint_matrix_entry_cdf.py",
+      "sha256": "b492c23a6a257c6f62d2cc57b184b544c44da35f508dc7a32eb3b6ee6262c18d",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_native_harmonic_joint_matrix_entry_cdf.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 0.341,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "30a9a9011ba0c104c80e667926e5bc51880c579224dc017f933834b24b4cd44a"
+    },
+    {
+      "name": "verify_neumann_native_harmonic_relative_cdf",
+      "source": "computations/verification/verify_neumann_native_harmonic_relative_cdf.py",
+      "sha256": "b2d3ded33d0e4f4e8b7e5c3c393533eed2c6071a0653040424a492026695558d",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_native_harmonic_relative_cdf.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 1.773,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "10164c4e5b553a828b1f14905036baab7a68727798fae72679b70c379c3c46b3"
+    },
+    {
+      "name": "verify_neumann_native_harmonic_schur_all_permutation",
+      "source": "computations/verification/verify_neumann_native_harmonic_schur_all_permutation.py",
+      "sha256": "934064114f43bea4ac30ea95c0772c795f2aea4a9eda121edc957b9723c3e15a",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_native_harmonic_schur_all_permutation.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 2.705,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "220b6ae98dae2a601527f28d4d7eefcbbfde961b70102c9f4936fcac62afffde"
+    },
+    {
+      "name": "verify_neumann_native_logarithmic_nonpair_gaussian_independent",
+      "source": "computations/verification/verify_neumann_native_logarithmic_nonpair_gaussian_independent.py",
+      "sha256": "aebb3062edbf6cddd6f0fe68cace65bc12f19db64d240c6b2780cebfb3443298",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_native_logarithmic_nonpair_gaussian_independent.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 0.253,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "1883471fbae762f2e0d428d87be7554adceeec6bec00a77ecec745c26a7042d4"
+    },
+    {
+      "name": "verify_neumann_native_unbalanced_harmonic_chosen_gauge",
+      "source": "computations/verification/verify_neumann_native_unbalanced_harmonic_chosen_gauge.py",
+      "sha256": "dc83992beccaba8f4a53222ad2c41b2d216c9fe6e7a126b05136c015b8cccad7",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_native_unbalanced_harmonic_chosen_gauge.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 1.159,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "fc80f90c35d8c930843c378c4be59dbe844027fe7319ad90d29abeccadddf9ec"
+    },
+    {
+      "name": "verify_neumann_nearby_surgery",
+      "source": "computations/verification/verify_neumann_nearby_surgery.py",
+      "sha256": "cc6efabf376045c8dc9649878d7c9123baacc651b19bcb4f5f9736edb15d8b5b",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_nearby_surgery.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 1.94,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "10db4aa6f029a81879bd20dd1fb74cf2e49d70179326180c2e67a5302ac1c28d"
+    },
+    {
+      "name": "verify_neumann_sharp_haar_threshold",
+      "source": "computations/verification/verify_neumann_sharp_haar_threshold.py",
+      "sha256": "298b4fd9d578752485a82e2b946fdcb46e10a129a5306842d24fca402daecbb8",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_sharp_haar_threshold.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 0.386,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "bac180811925a33c0e51b9c93d5bcd41d50e2b51e9791c01ec1abd189a9d4f8e"
+    },
+    {
+      "name": "verify_neumann_signed_gap_poisson_localization",
+      "source": "computations/verification/verify_neumann_signed_gap_poisson_localization.py",
+      "sha256": "211e0c0b9553ce12231fe07170bb38e94281ba57da66d7179759d3160e312643",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_signed_gap_poisson_localization.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 4.662,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "98bd53fdbf1d75ccab2e07d7405ee81c46b487c0ad8734603ca13b54e4ee885d"
+    },
+    {
+      "name": "verify_neumann_triangular_haar",
+      "source": "computations/verification/verify_neumann_triangular_haar.py",
+      "sha256": "87e8e7565cf0a2c3a8a9b82de03475df410e30fc111b569a512f529569bf790d",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_triangular_haar.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 1.292,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "9a0f108072d21bcafc31735108660e6ad1b128d354bb27c60ef38a79e1e20af8"
+    },
+    {
+      "name": "verify_neumann_unshadowed_odd_winding",
+      "source": "computations/verification/verify_neumann_unshadowed_odd_winding.py",
+      "sha256": "f68224d476a57b646b08e26a72a3f40a2c1e4fc633c240715581498e974d51f5",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_unshadowed_odd_winding.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 2.842,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "c0496d9c75d7bbacc0a93ec090d2281a255f7bb73cd1494cf1e3ecad41c9b2b2"
+    },
+    {
+      "name": "verify_neumann_weighted_relative_gap_phase",
+      "source": "computations/verification/verify_neumann_weighted_relative_gap_phase.py",
+      "sha256": "4c21e3ee6ee8a3162c7ef2ae0b6ba45b249a890f0df04070dab068f759d66f82",
+      "source_unchanged": true,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/workspace/shared/bgs-editor-v0-cycle19-tree/computations/verification/verify_neumann_weighted_relative_gap_phase.py"
+      ],
+      "exit_code": 0,
+      "execution_status": "passed",
+      "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+      "seconds": 4.438,
+      "declared_wall_timeout_seconds": 360,
+      "log_sha256": "6e2dbda3bc74e06da7879db30567bd54da1caa504413ac69c51771fe022316d8"
+    }
+  ]
+}

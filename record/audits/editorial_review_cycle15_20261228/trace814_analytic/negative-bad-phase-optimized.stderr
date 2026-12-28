@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle15_20261228/trace814_analytic/independent_isolated_port.py", line 205, in <module>
+    main()
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle15_20261228/trace814_analytic/independent_isolated_port.py", line 194, in main
+    rows=[top_digit_check(mark,n,args.bad_phase) for n in (2,4,6,8)]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle15_20261228/trace814_analytic/independent_isolated_port.py", line 166, in top_digit_check
+    require((actual-center-(1 if not bad_phase else -1)*5*Q*z*f)%(5*N)==0,"exact top-digit linear phase")
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle15_20261228/trace814_analytic/independent_isolated_port.py", line 17, in require
+    raise ArithmeticError(msg)
+ArithmeticError: exact top-digit linear phase

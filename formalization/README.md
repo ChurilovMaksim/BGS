@@ -32,12 +32,65 @@ failed on scoped documentation comments and the order of addition in a
 trace equality. The [repair receipt](../record/audits/editorial_review_cycle12_20261228/lean_gate/trace-partition-kernel-fix-receipt.json)
 preserves all thirteen theorem statements. Five exact prerequisite modules
 and both partition-enumeration propositions compiled locally with the
-pinned toolchain; the complete repaired bridge still requires the
-mandatory hosted compilation gate.
+pinned toolchain. The complete repaired source subsequently passed the
+[exact hosted #609 job](https://github.com/ChurilovMaksim/BGS/actions/runs/52253682733/job/161590971903)
+at head `d6d34a4e57c311d5c9509fe6bd56be735fce5906`; all 9,412 Lake jobs
+completed, and the eight public theorem prints contain only the ordinary
+three axioms. The [source-bound receipt](../record/audits/editorial_review_cycle13_20261228/lean_gate/ci609_repaired_pass.json)
+does not discharge the explicit trace-list equality assumption.
 
 A lexical scan of the reachable source found no active `sorry` or
 `admit` tokens. The 19 intentionally excluded draft files contain 203
 uncommented `sorry` occurrences and are not part of the build.
+At the later exact source snapshot `d6d34a4e57c311d5c9509fe6bd56be735fce5906`, the [actual Lean header-parser comparison](../record/audits/editorial_review_cycle13_20261228/lean_graph/review.md)
+identified 706 reachable source modules (705 leaves plus root) and 817
+direct local import edges. Twenty public-import edges omitted by the
+old static scanners are now retained; the reachable module set did not
+change. This checks source reachability, not compiled theorem validity.
+
+The [complete printed-axiom census of the exact #609 build](../record/audits/editorial_review_cycle14_20261228/lean_census/review.md)
+reconciles all 3,859 source print occurrences: 3,858 unique declarations,
+1,006 axiom-free, 2,815 ordinary-only, and 37 native-dependent. Of 644
+linked files, 144 have no individual print in that build. This is
+precise historical evidence for what was printed, not proof equivalence
+for the 990 claim-file links or an exhaustive compiled-environment audit.
+
+The subsequent [cycle-fourteen finite replacements](../record/audits/editorial_review_cycle14_20261228/lean_gate/combined-review.md)
+remove three native evaluations without changing the existing theorem
+statements. Both exact source files compiled on pinned Lean; the full
+repository CI remains a separate gate. A further 178 named prints in
+34 linked files were appended without altering any proof body and
+[locally compiled](../record/audits/editorial_review_cycle14_20261228/lean_disclosures/summary.json).
+These finite checks do not formalize the full analytic claims.
+
+The [cycle-fifteen Pell key multiplicity proof](../record/audits/editorial_review_cycle15_20261228/lean_gate/pell-review.md)
+replaces the remaining three native evaluations in that file using
+exact residue buckets and a general multiplicity identity. All eight
+original propositions are unchanged; actual independent compilation
+passed with ordinary axioms only for the three replacements. The finite
+trust improvement does not discharge the analytical FLOW023/024 claims.
+
+The [cycle-sixteen finite pair-key proof](../record/audits/editorial_review_cycle16_20261228/lean_gate/pair-inverse-only-receipt.json)
+replaces one additional native evaluation with explicit algebraic inversion,
+finite row certificates and original sorting correctness. All three
+public propositions are unchanged; the distinct coupled count retains
+its disclosed native trust. This remains a finite design certificate.
+
+The [cycle-seventeen torus freeness proof](../record/audits/editorial_review_cycle17_20261228/lean_gate/torus-free-action-kernel-receipt.json)
+replaces one native evaluation by two explicit eigen-linear forms modulo 199.
+All six original propositions are retained; two other finite count propositions
+still have their disclosed native evaluation trust boundary.
+
+The [cycle-eighteen finite nonzero level count](../record/audits/editorial_review_cycle18_20261228/lean_gate/torus-level-count-kernel-receipt.json)
+replaces another native evaluation by the exact linear-form bijection and product
+level count modulo 199. All six propositions remain unchanged; the orbit count
+still has its disclosed native trust boundary.
+
+The [cycle-nineteen torus orbit-count proof](../record/audits/editorial_review_cycle19_20261228/lean_gate/torus-orbit-count-kernel-receipt.json)
+completes the exact finite nonzero-level orbit partition in the original code.
+All six TorusLevelSets propositions now have only ordinary kernel axioms
+or are axiom-free; the remaining native-evaluation sites are in other modules.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)

@@ -1,0 +1,39 @@
+{
+  "baseline": "4c0352d3b10bb36a9dfb7c0c12e2f37e094b490e",
+  "tree": "8ece536ef92157354e0013618517be242e45ec3f",
+  "path": "formalization/Bgs/PairKeyFourthMoment.lean",
+  "old_sha256": "5565e4cb94917bac889feaf5459c46ba06939bbb547b33c124c542efb33c58f8",
+  "new_sha256": "5100abe4f11b5524991fe556914ad4946f03d92cdeececbf8596245d4cea654f",
+  "patch_sha256": "76f2cfd5859098a98b8b3ad729c71255f8db6d849cd323fcece51c90e9623f94",
+  "claim": "BGS-CAYLEY-001",
+  "claim_entry_sha256": "b620927d4a9d802a3161f7c8de9f478b595eed9ed1ba8c89c4577192a6c52fb1",
+  "math_source": "mathematics/cayley-arithmetic/fourth_moment_reduction.md",
+  "math_source_sha256": "8311ff49ebd3781abde0b3ad07a0c64699530f1a25932f4f19d85f24d9f6fe31",
+  "boundary": "Finite-field reduction; not a microscopic spectral theorem. Finite-certificate coverage: the receipt verdict PASS is corpus-level; at (461,23) original_pair_vs_explicit_key, direct_vs_fast_distribution and twist_collapse are NOT_RUN_AT_THIS_SIZE (q_values_checked [1] only), and at (199,11) the first two are likewise NOT_RUN_AT_THIS_SIZE; the Python regression anchors only (23,11) and (53,13) and its corpus check verifies file presence and JSON parsing only. Independent 2026-12-27 review: Independent coset counting, pair reconstruction, exact original-pair replay at 135 designs; additional Lean field identities and integer polynomial count only, no universal finite-field cardinality formalization.",
+  "unchanged_public_theorem_statements": {
+    "diagonal_multiplicity": "aa2b3480abde952e0f1d1116a7c9e30fc6c73d594747ee3c1cac5cf45434e27d",
+    "off_diagonal_keys_injective": "adad15f79d94a7becc93ad453ea3c71ec402eab8940f8b71a6ec8b2c83a1ef23",
+    "coupled_constraint_count": "0dd792335658946fa2d359ad56fc73c459c731d7f5a552759cee05a7f77db4c8"
+  },
+  "new_kernel_proofs": [
+    "off_diagonal_keys_injective"
+  ],
+  "compiler": "Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)",
+  "compiler_command": "lean -t 0 -M 2700 -j 1 PairInverse.lean",
+  "compiler_exit": 0,
+  "compiler_log_sha256": "3b6f7f9e4fc3ac15f1a5bed2805c8a667f53d5233224ad35377f9b81c2de2711",
+  "actual_axioms_by_declaration": {
+    "Bgs.PairKeyFourthMoment.diagonal_multiplicity": [],
+    "Bgs.PairKeyFourthMoment.off_diagonal_keys_injective": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PairKeyFourthMoment.coupled_constraint_count": [
+      "coupled_constraint_count._native.native_decide.ax_1_1"
+    ]
+  },
+  "replay_script_sha256": "b2e38aaf0119107a73629b4aee592bc3c2ccfcc7ff08001e6ba7b5681f5eb695",
+  "replay_log_sha256": "3e12066d3efddef91d5285a9f88e3a8464162bc5e47da949ddf0db93364472e9",
+  "scope": "exact finite p=53,a=10,K=13 design only, original public statements and definitions preserved; not a general symbolic or asymptotic theorem."
+}

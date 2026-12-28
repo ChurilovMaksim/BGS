@@ -28,3 +28,13 @@ theorem clearedTransferPowers :
 theorem logCoefficientNumerator : (2 : Nat)*363=726 := by decide
 
 end Bgs.NativeApGrowingGateGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativeApGrowingGateGuard.gatesDisjoint
+#print axioms Bgs.NativeApGrowingGateGuard.dGateDenominator
+#print axioms Bgs.NativeApGrowingGateGuard.vGateDenominator
+#print axioms Bgs.NativeApGrowingGateGuard.coneExpansionMargin
+#print axioms Bgs.NativeApGrowingGateGuard.squaredContractionMargins
+#print axioms Bgs.NativeApGrowingGateGuard.clearedTransferPowers
+#print axioms Bgs.NativeApGrowingGateGuard.logCoefficientNumerator

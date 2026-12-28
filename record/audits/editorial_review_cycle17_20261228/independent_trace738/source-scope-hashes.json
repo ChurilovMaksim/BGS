@@ -1,0 +1,50 @@
+{
+  "baseline": "5944754a6318abc0552b36a0a671fcb12a4dc868",
+  "tree": "c7469bef0b165ecb6d11f225743a7e0219bdb71e",
+  "claim": {
+    "id": "BGS-TRACE-738",
+    "title": "Hard terminal and interior charge screens at Heisenberg times",
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/physical_native_terminal_charge_screen.md",
+    "dependencies": [
+      "BGS-TRACE-443",
+      "BGS-TRACE-733",
+      "BGS-TRACE-734",
+      "BGS-TRACE-735",
+      "BGS-TRACE-711"
+    ],
+    "external_dependencies": [],
+    "evidence": [
+      "evidence/research/20261214_terminal_defect/README.md",
+      "record/audits/legacy_batch40_20261227/trace732738.md",
+      "evidence/executions/20261227/legacy_batch40/replay_legacy_trace732738_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_native_rank3_high_charge_screen_exact.py",
+      "computations/verification/replay_native_rank3_terminal_ttstar_exact.py",
+      "computations/verification/replay_native_rank3_tied_terminal_screen_physical.py",
+      "computations/verification/replay_legacy_trace732738_replay.py"
+    ],
+    "formalization": [
+      "formalization/Bgs/NativeTerminalDefectGuard.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "For the actual rank-three insertion, exclude simultaneously arbitrary terminal and active interior net-charge lists of sizes O(N^(1-delta)) and O(N^(1/2-delta)), respectively, at power-small weighted amplitude cost for sufficiently short logarithmic spans and fixed 0<delta<1/2. This does not evaluate the retained signed sum or the unmarked variance. Independent 2026-12-27 review: Hard terminal and interior charge screens with specified rank-three and balanced release controls."
+  },
+  "source_sha256": {
+    "computations/verification/replay_legacy_trace732738_replay.py": "24bda801ccab3eb7d7dd14161a3c77dab473a2a7d7a0f672b4be5dbb18b4c670",
+    "computations/verification/replay_native_rank3_high_charge_screen_exact.py": "457b633dad35daa251895b4b85856b04a9f5ed44eee639a2e60e6ef945df8b4c",
+    "computations/verification/replay_native_rank3_terminal_ttstar_exact.py": "fb830acc8204d42055ddf4ce32fb57f5f731a26ed393b03e2cf1bfce435ec333",
+    "computations/verification/replay_native_rank3_tied_terminal_screen_physical.py": "7a83e46020f48e4a9d0f49b90cd44cb5df8af2cc1cbc3e70d1bbe9b7160d65b0",
+    "mathematics/fixed-map/physical_native_cyclic_short_return_removal.md": "65a1e082d5f9fd699b46a6c3a83e3d75679e0dcd4f6494d6fd19b45109273a3e",
+    "mathematics/fixed-map/physical_native_identified_path_kernel.md": "d377361da5f79bece194dac0c71bba034f0b59dbd3c0ac339c4d986b932308ac",
+    "mathematics/fixed-map/physical_native_identified_path_operator.md": "f323112e3aeb315bbaffbac571d3d0e79007dec5d9adde62ae839b9f28878fbf",
+    "mathematics/fixed-map/physical_native_midpoint_physical_tests.md": "c23302bff6d992bae22d06a2a93cef3ddbbe64b19f4aa57127b4c706ba44dcde",
+    "mathematics/fixed-map/physical_native_rank_three_single_clump.md": "19f2c50a66487e73c2edcd8f5db07866bec249cab4ee2f65149329e1b30ca0f6",
+    "mathematics/fixed-map/physical_native_terminal_charge_screen.md": "a4a84c6f009352dfcc385a4007f5129375c4c63be132775e3b82d0d538401db2",
+    "record/claims.json": "5c0aecf561a05723177f615994fc1410058475d4c0a9f68b0be5c90daf41c92e"
+  }
+}

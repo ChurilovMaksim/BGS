@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle16_20261228/trace672_analytic/independent_dyadic_interfaces.py", line 151, in <module>
+    main()
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle16_20261228/trace672_analytic/independent_dyadic_interfaces.py", line 147, in main
+    "ordered_abel_matrix_checks":ordered_abel_checks(args.bad_abel)},indent=2))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle16_20261228/trace672_analytic/independent_dyadic_interfaces.py", line 134, in ordered_abel_checks
+    require(lhs==rhs,"ordered Abel telescoping exact matrix equality")
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle16_20261228/trace672_analytic/independent_dyadic_interfaces.py", line 17, in require
+    if not condition:raise ArithmeticError(msg)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: ordered Abel telescoping exact matrix equality

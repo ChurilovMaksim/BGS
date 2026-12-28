@@ -1,0 +1,43 @@
+{
+  "baseline": "8e2c7f8ef1e021b3dfdb912319690ffcb94857c8",
+  "public": "e256e90a7e7f51636e4241f674b94662fb00de6b",
+  "tree": "d45426055b8d6d7c1283a7c2cb579efda2540fb5",
+  "claim": {
+    "id": "BGS-TRACE-809",
+    "title": "Literal 41-adic rare traces reduced to the complete nonpairable block scalar",
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/physical_native_41_n33_T22_pairable_reduction.md",
+    "dependencies": [
+      "BGS-TRACE-672",
+      "BGS-TRACE-786",
+      "BGS-TRACE-806",
+      "BGS-TRACE-808"
+    ],
+    "external_dependencies": [],
+    "evidence": [
+      "evidence/research/20261216_native_T22_pairable_reduction/README.md",
+      "record/audits/legacy_batch51_20261227/trace809815.md",
+      "evidence/executions/20261227/legacy_batch51/replay_legacy_trace809815_independent.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_native_41_n33_T22_pairable_reduction.py",
+      "computations/verification/replay_legacy_trace809815_independent.py"
+    ],
+    "formalization": [],
+    "manuscript": [],
+    "boundary": "On the original centered zero-character 41-adic map at N=41^33 and literal s=N*10^-80, the phase-unwound normalized trace at m=kT for k=11,12,13,14 differs by less than 0.00033 from the sum of an explicit free-unitary Brownian moment and the complete nonpairable closed-word scalar of the pure-linear T22 block model. A unitary comparison costs less than 0.00023; all pairable Weyl words counted once contribute the known moment to within 0.0001. Exact signed time-sum pruning extends to the residual termwise by matching inclusion-exclusion. The nonpairable scalar is not bounded, so no finite actual form-factor or asymptotic comparison is concluded. Independent 2026-12-27 review: Literal rare-trace reduction after Abel is trace-only, complete nonpairable scalar remains."
+  },
+  "source_sha256": {
+    "computations/verification/positive_time_spike.py": "293220a90f59acb8e004c23834720b72fea2e417ac6b5eacfffea2fce7b94e35",
+    "computations/verification/replay_legacy_trace809815_independent.py": "d336225d415945b9d083def27375b59085ef9d998eb1d577d1efa125999d32a3",
+    "computations/verification/replay_native_41_n33_T22_pairable_reduction.py": "68367f944747684ba657c792eb08a1ef21bb18780dd186818714bcb6a08060e8",
+    "mathematics/fixed-map/physical_native_41_n33_T22_pairable_reduction.md": "20b9998bd4a7fdd42c44930c1a766028a6c85da4bf53438313c5f0840b838005",
+    "mathematics/fixed-map/physical_native_41_n33_common_diagonal_certificate.md": "db1996024d0fe7b2e85a3b28de5ccda7b499354b08fef5507ae9b05aed1b9942",
+    "mathematics/fixed-map/physical_native_41_n33_quartic_chronology_defect.md": "cac45f97801c437d2000a483df42beb5757efa8d56a6397969ea61aba94c8a22",
+    "mathematics/fixed-map/physical_native_41power_double_abel.md": "9ee7fdf37ee76e5f61427aa7eb0be2d8f96462f42cd65b2b5c6928bc8850735e",
+    "mathematics/fixed-map/physical_native_41power_two_clock_weights.md": "26bb793343e876d0a85a98e013316f2ded0b726ad572212023a31690db358af0",
+    "mathematics/fixed-map/physical_native_plateau_deficit_7power.md": "746344ec3ca6067b1bb4bbb15024053619134192611898140c9caa3a05307df9",
+    "record/claims.json": "2f4b173aa3136721c2a21f47a48a11403977dd08f9cf122cb826bfff06299a4a"
+  }
+}

@@ -48,3 +48,9 @@ theorem signedTentDominates (xs : List (Int × Int)) (M : Int)
   simpa [tentAttains, Int.neg_mul] using signedBounds xs M h
 
 end Bgs.DualPortLocalTransport
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.DualPortLocalTransport.signedBounds
+#print axioms Bgs.DualPortLocalTransport.tentAttains
+#print axioms Bgs.DualPortLocalTransport.signedTentDominates

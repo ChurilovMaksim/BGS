@@ -1,0 +1,47 @@
+{
+  "baseline": "8e2c7f8ef1e021b3dfdb912319690ffcb94857c8",
+  "public": "e256e90a7e7f51636e4241f674b94662fb00de6b",
+  "tree": "d45426055b8d6d7c1283a7c2cb579efda2540fb5",
+  "claim": {
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "id": "BGS-TRACE-544",
+    "title": "Exact unramified pinned inverse kick fiber and a distinct unitary profile in every admissible dimension",
+    "source": "mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md",
+    "dependencies": [
+      "BGS-FM-008",
+      "BGS-TRACE-382"
+    ],
+    "external_dependencies": [
+      "EXT-POPESCU-2023"
+    ],
+    "evidence": [
+      "evidence/executions/20261211/native-pinned-isospectral/README.md",
+      "record/audits/legacy_batch31_20261227/trace543549.md",
+      "evidence/executions/20261227/legacy_batch31/replay_legacy_trace543549_independent_guards.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_native_pinned_kick_isospectral.py",
+      "computations/verification/replay_native_inverse_literal_three.py",
+      "computations/verification/replay_native_kick_cubic_skew.py",
+      "computations/verification/replay_legacy_trace543549_independent_guards.py"
+    ],
+    "formalization": [],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "Actual fixed spectrum, arbitrary nonzero algebraic time, odd dimensions not divisible by seven. The alternate unitary profile is in the generator eigenbasis, not the native position basis or another real algebraic scalar kick. Exact isospectrality does not imply any spacing law. Independent 2026-12-27 review: Exact inverse N! fibre via algebraic rank and LW; admissible dimensions only."
+  },
+  "source_sha256": {
+    "computations/verification/replay_legacy_trace543549_independent_guards.py": "98c2e306c4cbdc8064d65e03da5898ab32b8d2649b504ba297347976e6f995ad",
+    "computations/verification/replay_native_inverse_literal_three.py": "4e35bdd748fa509f2e8129ca7885412c882fb5a08274e4e875f37112c6ac7b15",
+    "computations/verification/replay_native_kick_cubic_skew.py": "37f43ad9d5e76c22cf8ef43b3808798a2acc70eaa3f53ea23d0d30e73e9fa137",
+    "computations/verification/replay_native_pinned_kick_isospectral.py": "9270471a45ea423066d5842b1fb8e4539efc25e8388a6af7ce98c92d34a54c66",
+    "mathematics/fixed-map/fixed_map_resolvent_frontier.md": "1f543ac9ada32fc44235ea2612f7ecdbc36ed3d9374bc1ebd789df1a33bb9424",
+    "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+    "mathematics/fixed-map/frozen_kick_rank_boundary.md": "71539822752e0b88026650d23dc1285c4dd48a7c040c272fc1d6e19e2b1d9b84",
+    "mathematics/fixed-map/frozen_transcendence_rank_transfer.md": "d96a1d515453c37b6c6c065d4fc8604259fff319b149a61a40d49fc7f65bbff1",
+    "mathematics/fixed-map/physical_native_pinned_isospectral_kick_branches.md": "fc01c699116e09a5a0b1d2a4c5f2708bf1dcd6cda8d51994384745dd54e98c90",
+    "record/claims.json": "2f4b173aa3136721c2a21f47a48a11403977dd08f9cf122cb826bfff06299a4a"
+  }
+}

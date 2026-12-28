@@ -1,0 +1,51 @@
+{
+  "baseline": "9572d6c8449dc9badd0605bc8e80108fc8098eb3",
+  "tree": "24e6bcddd8dca540123ba2c643ccdfa107887c4e",
+  "tested_failed_hosted_head": "590eac6dc659753808d9e300bc09e9ab3db1b62f",
+  "failed_job": 161571790183,
+  "path": "formalization/Bgs/TracePartitionBridge.lean",
+  "old_sha256": "2823814ec6415ae35978353c1901d7b547002938ec5388fdf814912440622e5a",
+  "candidate_sha256": "ce77d210576061ec0364afc11a4614adfaefa944d55caadad1ea5b3be64564cf",
+  "patch_sha256": "2c5f8e726531ae5ec1ce94b714c941b6689939701fc4c5151aeee598867f413d",
+  "unchanged_theorem_statements": {
+    "partitions_two": "6d85aeb392d03a75138793a5c664cb450b32aebab149ebd75f18d4c8bfc6baec",
+    "partitions_three": "dfd0ab6af59477c8fd29c0e397cceb1737612fde7ffb7f6a494d27ebdd61f40f",
+    "block_single": "32dd16fa6304e166d0ac80f0a8501ca8e15fe5643fd0435fd05ad1acb6cbcbad",
+    "block_pair": "228ec4e52da812d8f0e735eaa05130045a4fe8966e8049355504bbf48da853f8",
+    "block_triple": "e587b5f9b728465f5bf4b4e8cf1ef82710810943e2332bd384038a6b61726c60",
+    "DU_two_expand": "596dba57fbd4a0308230ef753d889c470e19cc3607a3f01d16160691bc2f27d6",
+    "DU_three_expand": "e93e0996359289c702392c03a262090336987e02fd2a110a0d486e1466bc4386",
+    "distinct_zero": "d137e9eca6097825ce51034e89a79f95bc5bff816e2c20cf87ac9ecba0296e85",
+    "distinct_one": "d82dc9c179e7f5b49f03043f7668d54b8e75051cc259d0d8e79fb5568ed47a82",
+    "distinct_two_expand": "a7dc61d36a51df12b3aa4cd8745e0bb55245365e12f010480c2029416093f61b",
+    "distinct_three_expand": "5753335818fcfe75718774bd5f635dbb23a526f98b913d721e47cdc73be2f1ac",
+    "DU_two_eq_distinctSum": "6d98d8381ba3fbc99cd8c1ac3b5f20fa8f675599f59f5eba1e3fecb2e8787df5",
+    "DU_three_eq_distinctSum": "26b02ace3c7c3887aa3fe7faba192cdb01e3557cb6c2c255af359750eca91f42"
+  },
+  "claim": "BGS-TRACE-001",
+  "claim_entry_sha256": "ffe3710b81f1212c75002880a111e6c4d8a4f460c64b6952d8556394acf3bfec",
+  "math_source": "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
+  "math_source_sha256": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb",
+  "scope": "syntax and exact integer commutativity repair only; original finite matrix trace htrace assumptions preserved; no BGS closure or unconditional native spectral representation",
+  "compiler_status": "actual exact imported PartOnly partitions_two/three compiler PASS and all five exact dependencies PASS; full candidate kernel-fix module timed out exit124 after 250s; no compiler diagnostic, no olean, full hosted CI not yet verified",
+  "diagnostics": [
+    "doc comment before scoped set_option syntax at lines20/28",
+    "ordered addition in traceZ m1+m0 vs m0+m1 at line118",
+    "unnecessary <;> warning line61",
+    "unused simp argument Fintype.card_fun line102"
+  ],
+  "partial_compiler": {
+    "source_sha256": "cc84ed25886ced69d687921905c16695bef864163c1b6d926daeb6e3defde19b",
+    "log_sha256": "5a17f0022146d2a2e7e52277a0939c4359ee5a878c12aacbb5daf6157986f7c3",
+    "exit": 0,
+    "scope": "exact partitions_two / partitions_three with repaired scoped docs and decide +kernel, actual baseline TraceStatement dependency"
+  },
+  "full_local_attempt": {
+    "candidate_sha256": "ce77d210576061ec0364afc11a4614adfaefa944d55caadad1ea5b3be64564cf",
+    "compiler_command": "lean -M 3000 -j 1 -o Bgs/TracePartitionBridge.olean Bgs/TracePartitionBridge.lean (timeout 250s)",
+    "exit": 124,
+    "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "output_bytes": 0,
+    "olean_exists": false
+  }
+}

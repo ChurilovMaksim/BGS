@@ -1,0 +1,30 @@
+{
+  "pr": 609,
+  "head": "d6d34a4e57c311d5c9509fe6bd56be735fce5906",
+  "base": "07345afd1d4d5aaf0ce7027748ce959f77780819",
+  "tree": "4f647279871de1d3636fafba8ab8de44445178ec",
+  "tested_merge": "3c811570c11721d628acdc8e866dfc481adc62f9",
+  "job": 161590971903,
+  "run": 52253682733,
+  "job_conclusion": "success",
+  "source_sha256": "ce77d210576061ec0364afc11a4614adfaefa944d55caadad1ea5b3be64564cf",
+  "total_build_jobs": 9412,
+  "scope": "Exact hosted build of complete production module, 8 publicly printed theorem axioms ordinary; private declarations compiled but not individually printed in hosted log. Explicit phase-list trace assumption retained; no unconditional spectral representation or BGS limit.",
+  "log_excerpt": [
+    "2026-12-28T08:08:38.6117826Z HEAD is now at 3c811570 Merge d6d34a4e57c311d5c9509fe6bd56be735fce5906 into 07345afd1d4d5aaf0ce7027748ce959f77780819",
+    "2026-12-28T08:08:38.6277143Z [command]/usr/bin/git log -1 --format=%H",
+    "2026-12-28T08:25:43.4459805Z ⚠ [9397/9412] Built Bgs.TracePartitionBridge (9.8s)",
+    "2026-12-28T08:25:43.4499126Z info: Bgs/TracePartitionBridge.lean:139:6: Try this:",
+    "2026-12-28T08:25:43.4619257Z warning: Bgs/TracePartitionBridge.lean:139:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice",
+    "2026-12-28T08:25:43.4679448Z info: Bgs/TracePartitionBridge.lean:157:0: 'Bgs.TracePartitionBridge.partitions_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-28T08:25:43.4709357Z info: Bgs/TracePartitionBridge.lean:158:0: 'Bgs.TracePartitionBridge.partitions_three' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-28T08:25:43.4719195Z info: Bgs/TracePartitionBridge.lean:159:0: 'Bgs.TracePartitionBridge.DU_two_expand' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-28T08:25:43.4749186Z info: Bgs/TracePartitionBridge.lean:160:0: 'Bgs.TracePartitionBridge.DU_three_expand' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-28T08:25:43.4779522Z info: Bgs/TracePartitionBridge.lean:161:0: 'Bgs.TracePartitionBridge.distinct_two_expand' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-28T08:25:43.4799549Z info: Bgs/TracePartitionBridge.lean:162:0: 'Bgs.TracePartitionBridge.distinct_three_expand' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-28T08:25:43.4849528Z info: Bgs/TracePartitionBridge.lean:163:0: 'Bgs.TracePartitionBridge.DU_two_eq_distinctSum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-28T08:25:43.4869275Z info: Bgs/TracePartitionBridge.lean:164:0: 'Bgs.TracePartitionBridge.DU_three_eq_distinctSum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "2026-12-28T08:26:51.7407183Z ✔ [9411/9412] Built Bgs (5.8s)",
+    "2026-12-28T08:26:51.7883577Z Build completed successfully (9412 jobs)."
+  ]
+}

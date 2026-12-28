@@ -124,3 +124,22 @@ theorem intermediate_guards :
   decide
 
 end BGS.Draft.ConditionalHaar2
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms BGS.Draft.ConditionalHaar2.stationary_quadratic_discriminant
+#print axioms BGS.Draft.ConditionalHaar2.collision_polynomial_factor
+#print axioms BGS.Draft.ConditionalHaar2.pair_inverse_product_identity
+#print axioms BGS.Draft.ConditionalHaar2.detector_eliminate
+#print axioms BGS.Draft.ConditionalHaar2.inverse_expansion_remainder
+#print axioms BGS.Draft.ConditionalHaar2.trace_six_recurrence_first_row
+#print axioms BGS.Draft.ConditionalHaar2.trace_six_recurrence_second_row
+#print axioms BGS.Draft.ConditionalHaar2.split_seed
+#print axioms BGS.Draft.ConditionalHaar2.split_five_order_lift
+#print axioms BGS.Draft.ConditionalHaar2.split_orbit_mod41
+#print axioms BGS.Draft.ConditionalHaar2.high_margin
+#print axioms BGS.Draft.ConditionalHaar2.mixed_margin
+#print axioms BGS.Draft.ConditionalHaar2.uniform_lower_margin
+#print axioms BGS.Draft.ConditionalHaar2.n34_guard
+#print axioms BGS.Draft.ConditionalHaar2.n41_guard
+#print axioms BGS.Draft.ConditionalHaar2.intermediate_guards

@@ -1,0 +1,44 @@
+{
+  "baseline": "4c0352d3b10bb36a9dfb7c0c12e2f37e094b490e",
+  "public": "aa62cce4a115f7f43b94f868591af91ce1002a58",
+  "tree": "8ece536ef92157354e0013618517be242e45ec3f",
+  "claim": {
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "external_dependencies": [
+      "EXT-POPESCU-2023"
+    ],
+    "evidence": [
+      "evidence/executions/20261210/native-coordinate-symmetry-rigidity/README.md",
+      "record/audits/legacy_batch27_20261227/trace452458.md",
+      "evidence/executions/20261227/legacy_batch27/replay_legacy_trace452458_independent_guards.txt"
+    ],
+    "formalization": [
+      "formalization/Bgs/NativeCoordinateRigidityGuard.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "id": "BGS-TRACE-457",
+    "title": "Algebraic trace injectivity and exact row-transversal rank of the physical fixed kick",
+    "source": "mathematics/fixed-map/physical_native_algebraic_diagonal_trace_injectivity.md",
+    "dependencies": [
+      "BGS-FM-005",
+      "BGS-FM-008"
+    ],
+    "verifiers": [
+      "computations/verification/replay_native_diagonal_trace_injectivity.py",
+      "computations/verification/replay_legacy_trace452458_independent_guards.py"
+    ],
+    "boundary": "All odd N, any nonzero real algebraic scaled coupling: every one-per-row subset has algebraic-linear rank exactly the number of distinct eigenvalues of the frozen generator. For 7\u2224N (and separately certified simple cases) the native diagonal trace is injective for all algebraic masks and arbitrary scalar isospectral rotations force identity. No numerical stability, spectral-gap estimate or BGS value. Independent 2026-12-27 review: All odd dimensions row-transversal rank exact, no quantitative separation."
+  },
+  "source_sha256": {
+    "computations/verification/replay_legacy_trace452458_independent_guards.py": "1bd04b00fe32a37434b07b6a579e24faa2226a0db9ce84173d8971b4c4f44df7",
+    "computations/verification/replay_native_diagonal_trace_injectivity.py": "6bc8d72ce07cf3c22484ffa1c0faa1a3fd8389b3500091465c5bc15970da0a85",
+    "mathematics/fixed-map/fixed_map_resolvent_frontier.md": "1f543ac9ada32fc44235ea2612f7ecdbc36ed3d9374bc1ebd789df1a33bb9424",
+    "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+    "mathematics/fixed-map/frozen_kick_rank_boundary.md": "71539822752e0b88026650d23dc1285c4dd48a7c040c272fc1d6e19e2b1d9b84",
+    "mathematics/fixed-map/physical_native_algebraic_diagonal_trace_injectivity.md": "abce47a217165a1de0a9213971e1bafce93d9587c51b9794ea7843f61c914f91",
+    "record/claims.json": "2f4b173aa3136721c2a21f47a48a11403977dd08f9cf122cb826bfff06299a4a"
+  }
+}

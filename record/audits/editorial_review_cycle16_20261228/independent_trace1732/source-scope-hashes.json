@@ -1,0 +1,46 @@
+{
+  "baseline": "4c0352d3b10bb36a9dfb7c0c12e2f37e094b490e",
+  "public": "aa62cce4a115f7f43b94f868591af91ce1002a58",
+  "tree": "8ece536ef92157354e0013618517be242e45ec3f",
+  "claim": {
+    "id": "BGS-TRACE-1732",
+    "title": "Exact native critical Heisenberg full two-copy Haar operator-norm profile",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+    "source": "mathematics/fixed-map/critical-two-copy-norm-profile.md",
+    "dependencies": [
+      "BGS-TRACE-1609",
+      "BGS-TRACE-1721",
+      "BGS-TRACE-1722",
+      "BGS-TRACE-1731"
+    ],
+    "dependency_scope": "Independent mathematical review of precisely scoped analytic proof and finite replay; Lean checks finite constituent identities and arithmetic, not the analytic theorem.",
+    "evidence": [
+      "evidence/research/neumann_critical_growing_20261227/README.md",
+      "record/audits/legacy_batch108_20261228/trace17211734.md",
+      "evidence/executions/20261228/legacy_batch108/trace1721-1734/independent_exact.log"
+    ],
+    "verifiers": [
+      "computations/verification/verify_neumann_critical_two_copy.py",
+      "computations/verification/verify_neumann_critical_two_copy_independent.py"
+    ],
+    "boundary": "For every compatible h at m/N\u2192a>0, N beta\u00b2\u2192b finite, actual degree-one and degree-two norm distance from Haar tends exp(-a b lambda_*), lambda_* finite conductor-41 exact cosine polynomial, .06817116525962<lambda_*<.06817116529861. Uniform canonical band sup limit exp(-(5/4)b lambda_*). Ten optimizing residues. No pinned transfer.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/CriticalTwoCopyProfileFiniteCore.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  "source_sha256": {
+    "computations/verification/verify_neumann_critical_two_copy.py": "fd80ac329cfa1ab5f8d0f249d46409c83f101f690de0c341ce7cf371e7f87c0f",
+    "computations/verification/verify_neumann_critical_two_copy_independent.py": "fabc1957a89d2673eb31b8f1c86b371a0bf6dfd1e1d158f0f25823fe8761af3d",
+    "mathematics/fixed-map/critical-two-copy-norm-profile.md": "fcbccfe4943ff770447a9f265eede139b5be04904d9faca583033c0d3707d162",
+    "mathematics/fixed-map/critical-window-effective-channel.md": "131d4ee55debf1ac2b6086c939c27f27f25fe62e758f983b1017161cc92dfd23",
+    "mathematics/fixed-map/native_coherent_magnetic_deck_factor_finite_floor.md": "8cdf2cd4fa82b5fbf438277738dc674251f0d152be4ea37528c79f7340570ef5",
+    "mathematics/fixed-map/sharp-weak-haar-threshold.md": "80801819efab9c3764fff05ad6ae66501ca4f04359d197354c78259168c86d52",
+    "mathematics/fixed-map/triangular-weak-haar-corridor.md": "be11c799a11b714391e0c4bbbe2ac9071bae15af66b41f5c8bfd4ecdf6685bde",
+    "record/claims.json": "2f4b173aa3136721c2a21f47a48a11403977dd08f9cf122cb826bfff06299a4a"
+  }
+}

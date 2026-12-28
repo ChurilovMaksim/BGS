@@ -1,0 +1,45 @@
+{
+  "baseline": "38085828ee93d071bfcbce21436b2eaa0853af6c",
+  "tree": "0479c4921ce8134b70f961166f45d600ef3b129d",
+  "claim": {
+    "id": "BGS-TRACE-1611",
+    "title": "Sharp finite native neutral one-step deficit and primary-axis observations",
+    "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+    "source": "mathematics/fixed-map/native_actual_neutral_one_step_sharp_literal_band.md",
+    "dependencies": [
+      "BGS-TRACE-1606",
+      "BGS-TRACE-1604",
+      "BGS-TRACE-1605",
+      "BGS-TRACE-540",
+      "BGS-TRACE-541"
+    ],
+    "dependency_scope": "Independent internal analytic audit and finite guards; native unproved hypotheses and nonnative constructions distinguished. Lean covers only displayed finite algebra kernels. Independent historical audit explicitly records already-used proof sources: BGS-TRACE-540, BGS-TRACE-541.",
+    "evidence": [
+      "evidence/research/native_green_observability_and_delay/README.md",
+      "record/audits/legacy_batch108_20261228/trace16031611.md",
+      "evidence/executions/20261228/legacy_batch108/trace1603-1611/independent_exact.log"
+    ],
+    "verifiers": [
+      "computations/verification/verify_native_neutral_one_step_axis.py"
+    ],
+    "boundary": "Actual finite n\u226447 neutral aperture one-step deficit of matching tau-square scale, quantitative primary-axis Lie control, not an infinite-tower or pair-statistic bound.",
+    "state": "proved",
+    "external_dependencies": [],
+    "formalization": [
+      "formalization/Bgs/NativeGreenSurvivalFinite.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ]
+  },
+  "source_sha256": {
+    "computations/verification/verify_native_neutral_one_step_axis.py": "18a60d8525abe44059cb629f226fdba2b6f2f450b21120b1173c54c8ca934f26",
+    "mathematics/fixed-map/native_actual_log_clock_no_lossless_high_survivor.md": "2e3ccbb7f687f4051de55c2895ef90dce689edaafe6cce1d3bb09a54ca9fd8ff",
+    "mathematics/fixed-map/native_actual_neutral_one_step_sharp_literal_band.md": "b87aed779d0b7d97da3b29b6b2f5b16e3f60178b22278a8c19e6a68d5db5f2ff",
+    "mathematics/fixed-map/native_all_degree_logarithmic_digit_lie_frame.md": "4285207f5e874ee15e1be241164cf43919b079a4ed8d61f3e57e4f97036633e9",
+    "mathematics/fixed-map/native_polylog_short_clock_lie_frame.md": "5667e4bcdb6450c3c86859ad471482c76f38bedab663faf1cc92abd4375e2471",
+    "mathematics/fixed-map/physical_native_fgr_independent_coordinate_verification.md": "0c459af3de23dea32720539a578a453766a2978d0a6d8eb3ef9c66408dc6bc76",
+    "mathematics/fixed-map/physical_native_fgr_sharp_axis_poincare.md": "c8499f9e3fae19e1b6ac532003123c3bb9f694042477507aa1a7bd81c97fa823",
+    "record/claims.json": "68799182c1fee00923812de4dca0acb72e4555855e6881f934375f88c53e873c"
+  }
+}

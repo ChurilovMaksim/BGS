@@ -31,3 +31,16 @@ theorem stableCorePhaseCleared : (4 : Nat)*25=100 := by decide
 theorem stableCollarConeCleared : (2 : Nat)*8=16 := by decide
 
 end Bgs.NativeFreeTimeApertureGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativeFreeTimeApertureGuard.freeMiddleTranslation
+#print axioms Bgs.NativeFreeTimeApertureGuard.freeLastTranslation
+#print axioms Bgs.NativeFreeTimeApertureGuard.freeInverseMiddle
+#print axioms Bgs.NativeFreeTimeApertureGuard.fourthTentMomentCleared
+#print axioms Bgs.NativeFreeTimeApertureGuard.fourthMassDenominatorCleared
+#print axioms Bgs.NativeFreeTimeApertureGuard.smoothBandRates
+#print axioms Bgs.NativeFreeTimeApertureGuard.hardBandRates
+#print axioms Bgs.NativeFreeTimeApertureGuard.logarithmicFactorCleared
+#print axioms Bgs.NativeFreeTimeApertureGuard.stableCorePhaseCleared
+#print axioms Bgs.NativeFreeTimeApertureGuard.stableCollarConeCleared

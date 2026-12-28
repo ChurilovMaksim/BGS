@@ -70,7 +70,7 @@ The **other** exact telescope, comparing Q^jX to actual monitored trajectory, ha
     ||Q^d X−v_d|| ≤ ∑_{j=1}^d ||(I−P)Q v_{j−1}||
                   ≤ sqrt(2d N^-γ),   0≤d≤2h,
 
-by writing Qv−PvQ and propagating with the unitary Q. Hence ||(I−P)Q^d X||≤C sqrt(h N^-γ) through the block, since v_d∈P. Middle vectors Y=Q^h X are unit and preserve all orthogonality exactly, not monitored normalization inside an unknown singular basis. In particular for every |j|≤h, ||(I−P)Q^j Y||≤C sqrt(hN^-γ) uniformly unit vectors of Q^h S. No assumption on phase, one-leg density, collective frame, or Holonomy RMS.
+by writing Qv−PQv and propagating with the unitary Q. Hence ||(I−P)Q^d X||≤C sqrt(h N^-γ) through the block, since v_d∈P. Middle vectors Y=Q^h X are unit and preserve all orthogonality exactly, not monitored normalization inside an unknown singular basis. In particular for every |j|≤h, ||(I−P)Q^j Y||≤C sqrt(hN^-γ) uniformly unit vectors of Q^h S. No assumption on phase, one-leg density, collective frame, or Holonomy RMS.
 
 ### Fixed nonlinear marker applied to the TRUE hard mask
 

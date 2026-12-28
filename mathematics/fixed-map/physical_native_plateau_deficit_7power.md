@@ -227,6 +227,19 @@ expectation is 16 B_N(1)/N^3.
 
 ### Early levels: affine closure on the full band
 
+For every finite unitary, the adjoint operator on all N-by-N matrices
+is unitarily equivalent to U tensor conjugate(U); its m-th trace is
+exactly |Tr U^m|². In the orthonormal modular Weyl basis, a commutator
+with a raw mark changes a single Weyl label by that mark and has
+coefficient of modulus at most twice its symbol coefficient. Moving
+the bare actions across the marks transports their labels by exact
+Egorov. Thus each ordered commutator term is supported on one affine
+label shift composed with the bare L^m action: a diagonal term in the
+adjoint trace requires (L^m−I)v=b for the corresponding transported
+sum b. The image and kernel statements above imply that this has
+either zero or d_m² solutions. No averaging of the physical phases
+is used.
+
 Expand the actual m-step adjoint trace in Weyl commutators with
 C=2.302>2 sum |g_c|. Ordered times 0<=t_1<=...<=t_k<m with kick
 slot floor(t_i) realize each Taylor denominator as the product of
@@ -239,8 +252,12 @@ at least 3d_m/49 (its 7-content is at most one). In the band,
 m>=d_m, so the allowed length is at most 50m/d_m. For d_m<=7
 the trivial bound m suffices. Each root contribution is bounded
 by the product of twice the absolute Weyl coefficients. Integration
-over the first k−1 times and summation over k>=1 consequently
-give
+over the first k−1 times uses simplex volume m^(k−1)/(k−1)!.
+The conditional allowed last-time length is <=50m/d_m uniformly in
+those times; allowing the full final slot intervals only enlarges
+this bound. The degree-k total divided by N² is therefore bounded
+by 50 d_m X^k/((k−1)! N²). The exact finite-time series is absolutely
+convergent, and summation over k>=1 consequently gives
     |Tr_HS Ad(U)^m−Tr_HS Ad(M)^m|/N^2 <= 50 d_m X exp(X)/N^2,
     X=C m tau N.
 The phase-free convention is not needed for this absolute bound:
@@ -283,7 +300,14 @@ Hilbert–Schmidt space has absolute row sums at most
     R(J)=1+(2n+1)(J−1)/N.
 Indeed d_d=1+sum_r (6*7^(r−1)) 1_{T_r|d}, and in each row the
 positive and negative distances divisible by T_r total at most
-(J−1)/T_r. Thus sum_m |tr_N(X M^m)|^2<=R(J)||X||_2^2 for fixed X.
+(J−1)/T_r: at location j they number floor(j/T_r)+floor((J−1−j)/T_r).
+The absolute row sum is thus bounded by the diagonal term 1 plus
+(2n+1)(J−1)/N. The Gram is Hermitian positive semidefinite, and its
+operator norm is bounded by the maximum absolute row sum (or the
+Schur bound using the same column sums). The synthesis map from scalar coefficients to the family {M^-m}
+has squared operator norm equal to the Gram operator norm. Applying
+its adjoint in the normalized Hilbert–Schmidt inner product therefore gives sum_m |tr_N(X M^m)|²<=R(J)||X||_2². This inequality
+allows X to be arbitrary; no commutation with M is needed.
 
 Let the canonical integer band start at u and have M_c clocks.
 Write D for the least power of two >=M_c. Split P_m−I into the
@@ -291,7 +315,14 @@ common anchor P_u−I and binary increments from u to m. For level
 L=2^j the kth right cell
     [(2k+1)L,min((2k+2)L,M_c))
 relative to u has constant increment P_{u+(2k+1)L}−P_{u+2kL};
-the other cells have zero increment at that level. In each nonempty
+the other cells have zero increment at that level. Explicitly, for
+a relative index r=m−u use its binary expansion: for every nonzero
+bit of size L=2^j the increment joins the successive truncations
+2L floor(r/(2L)) and 2L floor(r/(2L))+L. In decreasing bit order these
+intervals tile [0,r] without overlap, so their increments telescope
+exactly to P_m−P_u. Each nonzero bit selects precisely the stated
+right cell, and every level L<D has at most D/(2L) nonempty right
+cells. In each nonempty
 cell I use the maximum w_I of the continuous weight between its first
 and last sampled clocks. The weighted trace norm of a level is at
 most Delta(L) sqrt(sum_I w_I R(|I|)), by the local frame and the

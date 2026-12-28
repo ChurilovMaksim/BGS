@@ -1,6 +1,6 @@
 # Sharper bounded Schmidt-rank gap by exact stabilized character cycles
 
-**Companion to BGS-TRACE-1813.** For fixed operator-Schmidt K, sharp actual c_K/log^2 joint gap from exact finite character cycles, periodic left/right positive moduli, phase-uniform native one-copy gap by cyclic DFT, and primitive nonzero normalized trace; no rank-growing gap.
+**Companion to BGS-TRACE-1813.** For fixed operator-Schmidt K, sharper actual c_K/log^2 joint gap from exact finite character cycles, periodic left/right positive moduli, phase-uniform native one-copy gap by cyclic DFT, and primitive nonzero normalized trace; no rank-growing gap.
 
 **Separate companion, primary source unchanged.** Use the exact finite-dimensional approximate invariant subspace reduction and exact torsion-character cycle stabilization in `native-bounded-schmidt-collective-joint-gap.md`, SHA `a50e2a310ef3ca7af417a3e3743676887d4c5ee77efd6f9041c6a7b22e208cc6`, §§1–2. In the actual fixed physical tau=10^-80, N=41^n, for every fixed operator Schmidt bound K and unit X∈K_1⊗K_1 of Schmidt rank≤K orthogonal to Haar invariants, improve the primary actual joint residual lower bound to
 

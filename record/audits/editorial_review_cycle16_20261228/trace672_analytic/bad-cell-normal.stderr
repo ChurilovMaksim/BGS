@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle16_20261228/trace672_analytic/independent_dyadic_interfaces.py", line 151, in <module>
+    main()
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle16_20261228/trace672_analytic/independent_dyadic_interfaces.py", line 146, in main
+    "dyadic_clock_partition_checks":check_cells(args.bad_cell),
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle16_20261228/trace672_analytic/independent_dyadic_interfaces.py", line 83, in check_cells
+    cells_for_clock(r,M,bad)
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle16_20261228/trace672_analytic/independent_dyadic_interfaces.py", line 66, in cells_for_clock
+    require(hi<=r<right_hi and hi-lo==L,"right-cell containment")
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle16_20261228/trace672_analytic/independent_dyadic_interfaces.py", line 17, in require
+    if not condition:raise ArithmeticError(msg)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: right-cell containment

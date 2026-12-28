@@ -1,0 +1,42 @@
+{
+  "progress_sha256": "9e1a5122a57c1c5f565ab726bdf6ffea1a8f0519700079eec54f8260b41a3236",
+  "completion_order": [
+    "replay_cayley_spectral_barriers",
+    "replay_native_diagonal_trace_injectivity",
+    "actual_casoratian_check"
+  ],
+  "final_order": [
+    "actual_casoratian_check",
+    "replay_cayley_spectral_barriers",
+    "replay_native_diagonal_trace_injectivity"
+  ],
+  "actual_producer_row": {
+    "name": "actual_casoratian_check",
+    "source": "computations/verification/actual_casoratian_check.py",
+    "sha256": "cc9b69e3e6f68997fb8c2eb89f07fd2a11de50cc8bf43a2c1fcb10d969b80c23",
+    "source_unchanged": true,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/workspace/shared/bgs-editor-v0-cycle16-progress-tree/computations/verification/actual_casoratian_check.py",
+      "--output",
+      "/workspace/shared/bgs-editor-v0-cycle16-progress/final/workspace-logs/actual_commutant"
+    ],
+    "exit_code": 0,
+    "execution_status": "passed",
+    "executable_sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796",
+    "seconds": 13.111,
+    "declared_wall_timeout_seconds": 360,
+    "log_sha256": "a0edc1be04378999348ab62427940a57179dd50a9229c652c9af73800b754267",
+    "declared_output_artifacts": [
+      {
+        "path": "/workspace/shared/bgs-editor-v0-cycle16-progress/final/workspace-logs/actual_commutant/actual_casoratian_results.json",
+        "bytes": 98,
+        "sha256": "1526ff2ebd1c2a4f7a9d30fbea0b3a8e1e8495d2674ab8d25cac379285f69fb9"
+      }
+    ],
+    "output_artifact_error": null
+  },
+  "source_tree_sha256": "2ad2c0890755e9490ba3c606bec4637177b6bde6d22cd4609225b1525c2c4077",
+  "valid": true,
+  "final_receipt_scope": "Partial/completed check and source events only; final receipt and process exit remain mandatory."
+}

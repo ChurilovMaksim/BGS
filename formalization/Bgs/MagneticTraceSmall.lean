@@ -61,7 +61,44 @@ theorem first_closed_anchor : closedCanonical 1 = [0,0,4,2,2,4,0] := by decide +
 theorem trace1 : canonical 1 = closedCanonical 1 := by decide +kernel
 theorem trace2 : canonical 2 = closedCanonical 2 := by decide +kernel
 theorem trace3 : canonical 3 = closedCanonical 3 := by decide +kernel
-theorem trace4 : canonical 4 = closedCanonical 4 := by native_decide
+/-- Evaluate each one of the seven exact coefficients once, rather than
+    recomputing the full histogram inside the canonical normalization. -/
+private theorem coefficient_sum_four_0 :
+    (states 4).foldl (fun a s => a + coefficient s (Int.ofNat 0)) 0 = 58 := by
+  decide +kernel
+
+private theorem coefficient_sum_four_1 :
+    (states 4).foldl (fun a s => a + coefficient s (Int.ofNat 1)) 0 = 6 := by
+  decide +kernel
+
+private theorem coefficient_sum_four_2 :
+    (states 4).foldl (fun a s => a + coefficient s (Int.ofNat 2)) 0 = -16 := by
+  decide +kernel
+
+private theorem coefficient_sum_four_3 :
+    (states 4).foldl (fun a s => a + coefficient s (Int.ofNat 3)) 0 = -18 := by
+  decide +kernel
+
+private theorem coefficient_sum_four_4 :
+    (states 4).foldl (fun a s => a + coefficient s (Int.ofNat 4)) 0 = -18 := by
+  decide +kernel
+
+private theorem coefficient_sum_four_5 :
+    (states 4).foldl (fun a s => a + coefficient s (Int.ofNat 5)) 0 = -16 := by
+  decide +kernel
+
+private theorem coefficient_sum_four_6 :
+    (states 4).foldl (fun a s => a + coefficient s (Int.ofNat 6)) 0 = 6 := by
+  decide +kernel
+
+private theorem histogram_four_exact : histogram 4 = [58,6,-16,-18,-18,-16,6] := by
+  unfold histogram
+  rw [show List.range 7 = [0,1,2,3,4,5,6] by decide]
+  simp only [List.map_cons, List.map_nil, coefficient_sum_four_0, coefficient_sum_four_1, coefficient_sum_four_2, coefficient_sum_four_3, coefficient_sum_four_4, coefficient_sum_four_5, coefficient_sum_four_6]
+
+theorem trace4 : canonical 4 = closedCanonical 4 := by
+  rw [canonical, histogram_four_exact]
+  decide +kernel
 #print axioms first_closed_anchor
 #print axioms trace1
 #print axioms trace2

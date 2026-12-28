@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle15_20261228/trace814_analytic/independent_isolated_port.py", line 205, in <module>
+    main()
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle15_20261228/trace814_analytic/independent_isolated_port.py", line 183, in main
+    mark,isolated=mod_p_isolation(marks,2 if args.bad_port else 1)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle15_20261228/trace814_analytic/independent_isolated_port.py", line 126, in mod_p_isolation
+    require(len(incidence)==1,"one both-row/column isolated mark")
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle15_20261228/trace814_analytic/independent_isolated_port.py", line 17, in require
+    raise ArithmeticError(msg)
+ArithmeticError: one both-row/column isolated mark

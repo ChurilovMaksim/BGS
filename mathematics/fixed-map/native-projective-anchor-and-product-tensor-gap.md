@@ -57,7 +57,7 @@ For any single tested unitary S on K, if ||S^{⊗r}X−ξ X||=e, exact product i
 
     Re(barξ ∏_j <A_j,S A_j>)=1−e²/2.
 
-When e²≤2 each factor modulus is ≥1−e²/2 since all other moduli≤1. Choose its phase θ_j=arg <A_j,S A_j> (any phase if zero), then ||S A_j−θ_jA_j||²=2−2|<A_j,S A_j>|≤e². For e²>2 the optimal phase always gives squared distance≤2≤e², same conclusion. Apply separately for Q and the two anchors to every factor, with no phase additivity assumption across tests. By (2), ||P_sc^⊥ A_j||≤C log N D uniformly j. Let I_1=I/√N. The product scalar line ℂ I_1^{⊗r} is contained in Π_r, and
+When e²≤2 each factor modulus is ≥1−e²/2 since all other moduli≤1. Choose its unit scalar phase θ_j=<A_j,S A_j>/|<A_j,S A_j>| when nonzero (inner product linear in the second argument), and any unit scalar if zero, then ||S A_j−θ_jA_j||²=2−2|<A_j,S A_j>|≤e². For e²>2 the optimal phase always gives squared distance≤2≤e², same conclusion. Apply separately for Q and the two anchors to every factor, with no phase additivity assumption across tests. By (2), ||P_sc^⊥ A_j||≤C log N D uniformly j. Let I_1=I/√N. The product scalar line ℂ I_1^{⊗r} is contained in Π_r, and
 
     ||(I−P_{I_1^{⊗r}})X||²=1−∏_{j=1}^r |<I_1,A_j>|²
                          ≤Σ_j ||P_sc^⊥ A_j||² .

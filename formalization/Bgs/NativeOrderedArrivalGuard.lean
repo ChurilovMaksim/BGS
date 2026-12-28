@@ -30,3 +30,13 @@ theorem positive_uniform_clock_slack (γ : Rat) (h : γ < 1/30) :
     1/2-2*γ > 13/30 ∧ 6*γ < 1/5 ∧ 12*γ < 2/5 := by grind
 
 end Bgs.NativeOrderedArrivalGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativeOrderedArrivalGuard.model_derivative_constants
+#print axioms Bgs.NativeOrderedArrivalGuard.lower_high_count_rank
+#print axioms Bgs.NativeOrderedArrivalGuard.pinned_rank_identity
+#print axioms Bgs.NativeOrderedArrivalGuard.fixed_site_hole_label
+#print axioms Bgs.NativeOrderedArrivalGuard.core_area_balance
+#print axioms Bgs.NativeOrderedArrivalGuard.separated_side_strip_margin
+#print axioms Bgs.NativeOrderedArrivalGuard.positive_uniform_clock_slack

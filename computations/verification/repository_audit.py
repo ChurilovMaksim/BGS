@@ -11,6 +11,8 @@ WORKFLOWS = ROOT / ".github" / "workflows"
 MAINTENANCE = ROOT / "computations" / "maintenance"
 sys.path.insert(0,str(MAINTENANCE))
 from tex_source_graph import reachable_tex_paths, literal_input_names
+from lean_source_graph import (LeanSourceError, active_lean_paths,
+                               require_all_project_modules, reject_explicit_admissions)
 
 LEGACY_MANUSCRIPT = {
     "arithmetic_cat_map_moments.tex", "arithmetic_cat_map_moments.pdf",
@@ -276,24 +278,12 @@ def check_cpp_coverage() -> None:
 
 
 def check_lean_coverage() -> None:
-    root = ROOT / "formalization"
-    expected = {"Bgs." + ".".join(p.relative_to(root / "Bgs").with_suffix("").parts)
-                for p in (root / "Bgs").rglob("*.lean")}
-    visited = set()
-    pending = ["Bgs"]
-    while pending:
-        module = pending.pop()
-        if module in visited:
-            continue
-        source = root.joinpath(*module.split(".")).with_suffix(".lean")
-        if not source.is_file():
-            fail("missing active Lean import: " + module)
-        visited.add(module)
-        pending.extend(re.findall(r"^import\s+(Bgs(?:\.[A-Za-z0-9_]+)*)\s*$",
-                                  source.read_text(encoding="utf-8"), re.M))
-    missing = sorted(expected - visited)
-    if missing:
-        fail("Bgs.lean does not reach active module(s): " + ", ".join(missing))
+    try:
+        active = active_lean_paths(ROOT)
+        require_all_project_modules(ROOT, active)
+        reject_explicit_admissions(active)
+    except LeanSourceError as exc:
+        fail(str(exc))
 
 
 def check_bilingual_readmes() -> None:

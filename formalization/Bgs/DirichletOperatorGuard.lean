@@ -6,3 +6,8 @@ theorem short_lag_gap (k m : Int) (hk : k=4*m) (hm : 0 ≤ m) :
   2*m ≤ k := by omega
 -- Integer clock margins only, not the physical fibre operator proof.
 end Bgs.DirichletOperatorGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.DirichletOperatorGuard.common_period_bulk
+#print axioms Bgs.DirichletOperatorGuard.short_lag_gap

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/shared/bgs-editor-root-cycle19/independent_gaussian_wick.py", line 70, in <module>
+    require(eC==tr(mm(meanA,meanA))[0]+(1 if wrong else 0),"Wick opposite marginal C")
+  File "/workspace/shared/bgs-editor-root-cycle19/independent_gaussian_wick.py", line 10, in require
+    raise ArithmeticError(msg)
+ArithmeticError: Wick opposite marginal C

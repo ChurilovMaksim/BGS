@@ -7,3 +7,8 @@ theorem strict_negative_complement (q p : Int) (h : q < 3*p) :
     0 < 24*p-8*q := by omega
 -- Integer margins only, not the physical aliases or limiting signed sum.
 end Bgs.TranslatedRampGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.TranslatedRampGuard.long_segment_margin
+#print axioms Bgs.TranslatedRampGuard.strict_negative_complement

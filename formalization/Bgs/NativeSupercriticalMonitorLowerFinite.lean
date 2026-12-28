@@ -39,3 +39,11 @@ theorem positive_rank_budget (cap rank mass : Nat)
   · omega
 
 end NativeSupercriticalMonitorLowerFinite
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms NativeSupercriticalMonitorLowerFinite.exact_margin
+#print axioms NativeSupercriticalMonitorLowerFinite.conditioning_forward_prefix
+#print axioms NativeSupercriticalMonitorLowerFinite.conditioning_inverse_prefix
+#print axioms NativeSupercriticalMonitorLowerFinite.half_retained
+#print axioms NativeSupercriticalMonitorLowerFinite.positive_rank_budget

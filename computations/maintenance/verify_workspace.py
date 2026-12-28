@@ -6,7 +6,7 @@ Both certificate replays run after their respective producers have completed.
 """
 from __future__ import annotations
 import argparse
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import importlib.metadata
 import json
@@ -16,6 +16,7 @@ from pathlib import Path
 import platform
 import re
 import shlex
+import signal
 import stat
 import subprocess
 import sys
@@ -117,6 +118,61 @@ CHECK_TIMEOUT_SECONDS = {'research_checkpoint_replay': 900}
 
 def check_timeout_seconds(name):
     return CHECK_TIMEOUT_SECONDS.get(name, 360)
+
+
+def run_bounded_command(cmd, *, cwd, env, stream, timeout):
+    """Preserve the exit contract; on POSIX kill the verifier's process group.
+
+    subprocess.run(timeout=...) kills the direct child only. A verifier may
+    dispatch other subprocesses; if it times out, those ordinary descendants
+    must not continue writing artifacts or consuming the next worker's budget.
+    Detached sessions are outside this watchdog's scope. Non-POSIX execution
+    retains the prior direct-child behavior.
+    """
+    kwargs = dict(cwd=cwd, env=env, stdout=stream, stderr=subprocess.STDOUT)
+    if os.name != 'posix':
+        try:
+            return subprocess.run(cmd, **kwargs, timeout=timeout).returncode
+        except subprocess.TimeoutExpired:
+            return 124
+    with subprocess.Popen(cmd, **kwargs, start_new_session=True) as proc:
+        try:
+            return proc.wait(timeout=timeout)
+        except subprocess.TimeoutExpired:
+            try:
+                os.killpg(proc.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                # The entire group exited between timeout and kill.
+                pass
+            finally:
+                proc.wait()
+            return 124
+
+
+def progress_event(stream, event, **fields):
+    """Append one parseable receipt record; never imply whole-run success."""
+    stream.write(json.dumps({'event': event, **fields}, ensure_ascii=False) + '\n')
+    stream.flush()
+
+
+def collect_checks(items, check, workers, progress):
+    """Immediate completion receipts, deterministic original order in final data."""
+    rows = [None] * len(items)
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = {pool.submit(check, item): i for i, item in enumerate(items)}
+        for future in as_completed(futures):
+            i = futures[future]
+            try:
+                row = future.result()
+            except Exception as exc:
+                progress_event(progress, 'runner_error', index=i, name=items[i][0],
+                               error_type=type(exc).__name__, detail=str(exc))
+                raise
+            rows[i] = row
+            progress_event(progress, 'check_completed', index=i, row=row)
+    if any(row is None for row in rows):
+        raise RuntimeError('Missing verifier completion receipt')
+    return rows
 
 
 def replay_artifact_args(name: str, certificate_directory: Path) -> list[str]:
@@ -262,6 +318,152 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'replay_native_physical_two_windows',
     'replay_native_planck_deck_window_geometry',
     'replay_native_rank3_terminal_ttstar_exact',
+    # Seventh bounded review tranche (exact cusp geometry and finite clock controls).
+    'native_mixed_fold_cusp_interval_exact',
+    'native_two_kick_cusp_exact',
+    'replay_edge_clock_capacity',
+    'replay_edge_copy_clock',
+    'replay_histogram_independent',
+    'replay_native_41_flat_full_residue_zak',
+    'replay_native_41_full_prefix_slope_census',
+    'replay_native_41_n33_central_second_drift',
+    'replay_native_41_n33_two_energy_signed_cutoff',
+    'replay_native_identified_path_twist',
+    'replay_native_mirror_pair_quartic_alias',
+    'replay_native_physical_far_log_clocks',
+    'replay_native_reversal_crossover_exact',
+    'replay_rotation_residual',
+    'replay_sharp_force_geometry',
+    'verify_neumann_haar_finite_42_44',
+    'verify_neumann_native_harmonic_projective_complex_entry',
+    'verify_neumann_spectral_power_comparator',
+    'verify_neumann_symbolic_prime_finite_budget',
+    'verify_neumann_two_moment_cubic',
+    # Eighth bounded review tranche (finite arithmetic and geometric controls).
+    'original_channel_gap',
+    'replay_7power_protected_fold_saddles',
+    'replay_native_41_coarsened_prefix_regular_pencil',
+    'replay_native_41_flat_full_residue_hadamard',
+    'replay_native_41_full_prefix_rank_two_secular',
+    'replay_native_41_refined_dark_sector_census',
+    'replay_native_41_three_energy_six_isolated_prefix_classes',
+    'replay_native_full_position_frame',
+    'replay_native_gibbs_stopping_control',
+    'replay_native_rank3_balanced_weyl_defect_exact',
+    'replay_native_prime_phase_rigidity',
+    'replay_native_physical_plateau_far_sign',
+    'replay_native_physical_plateau_unsigned_barrier',
+    'replay_native_plateau_inverse_packets',
+    'replay_native_common_dipole_ward',
+    'replay_split_collision_small',
+    'verify_neumann_adjacent_genus',
+    'verify_neumann_elementary_abelian_deck_circuit',
+    'verify_neumann_fixed_laplace_rate_obstruction',
+    'verify_neumann_fixed_laplace_smooth_independent',
+    # Ninth bounded review tranche (native finite pair, trace and window controls).
+    'replay_native_41_all_order_two_energy_switching',
+    'replay_native_41_multiport_two_rail_prefix',
+    'replay_native_41_n33_T22_pairable_reduction',
+    'replay_native_41_n33_two_energy_onsite_sign',
+    'replay_native_inverse_literal_three',
+    'replay_native_deck_rare_packet_guard',
+    'replay_native_open_weyl_cone',
+    'replay_native_physical_plateau_comoving_blocks',
+    'replay_native_physical_plateau_open_matched',
+    'replay_native_physical_plateau_signed_transport',
+    'replay_native_relative_plateau_excess',
+    'replay_native_reverse_crossover_matrix',
+    'replay_native_split_orbit_meanvalue_coefficients',
+    'replay_native_split_orbit_rational_carriers',
+    'replay_native_uncentered_deck_aperture_exact',
+    'replay_native_weak_kick_signed_gauss',
+    'replay_rare_scalar_cartan',
+    'verify_affine_squeezed_packets',
+    'verify_native_arithmetic_conditioning',
+    'verify_neumann_dyadic_sublattice_intersection',
+    # Tenth bounded review tranche (plateau, native algebraic and effective-profile controls).
+    'replay_bounded_offset_words',
+    'replay_cayley_spectral_barriers',
+    'replay_literal_shadow_alias',
+    'replay_native_41_three_energy_exact_prefix_SU3',
+    'replay_native_7power_primitive_twirl',
+    'replay_native_diagonal_trace_injectivity',
+    'replay_native_plateau_deficit_7power',
+    'replay_native_shadow_alias_partition',
+    'verify_neumann_arbitrary_calendar_tubes',
+    'verify_neumann_arbitrary_mask_twist_gauge',
+    'verify_neumann_arbitrary_mask_twist_gauge_independent',
+    'verify_neumann_circular_gibbs_transport',
+    'verify_neumann_conditional_pin_transfer',
+    'verify_neumann_critical_two_copy',
+    'verify_neumann_elementary_abelian_metric',
+    'verify_neumann_growing_degree_gap',
+    'verify_neumann_growing_degree_gap_independent',
+    'verify_neumann_heisenberg_collective_commutator_independent',
+    'verify_neumann_laguerre_gauss_radau_sharpness',
+    'verify_neumann_native_quantitative_schmidt_delocalization',
+    # Eleventh bounded review tranche (charge, window, and harmonic controls).
+    'replay_native_rank3_high_charge_screen_exact',
+    'replay_native_pinned_fine_anchored',
+    'replay_native_raw_chord_free_gap',
+    'replay_prime_power_patterns',
+    'replay_prime_unit_slices',
+    'replay_two_particle_pencil',
+    'verify_mixed_trace_and_return_deletion',
+    'verify_native_logarithmic_orbit_packing',
+    'verify_native_subheisenberg_energy',
+    'verify_neumann_native_compatible_angular_twirl',
+    'verify_neumann_native_effective_profile',
+    'verify_neumann_native_hard_monitor_logarithmic_pressure_rank',
+    'verify_neumann_native_joint_late_extremes',
+    'verify_neumann_prime_clock_projective',
+    'verify_neumann_projective_clock_rank',
+    'verify_neumann_weighted_complete_pin',
+    'verify_neumann_native_harmonic_schur_repeated',
+    'verify_neumann_laguerre_weyl_dense_independent',
+    'verify_neumann_native_unbalanced_harmonic_exact_affine_independent',
+    'verify_neumann_native_broad_survivor_moving_reduction',
+    # Twelfth bounded review tranche (critical physical cover, finite clock weights and harmonic controls).
+    'replay_native_canonical_high_site_contacts',
+    'replay_native_coordinate_rigidity',
+    'replay_native_rank3_tied_terminal_screen_physical',
+    'replay_native_shadow_monodromy',
+    'replay_native_split_orbit_kloosterman',
+    'replay_native_uniform_force_shadowing',
+    'replay_relinked_grid_partner_prime_masks',
+    'verify_41power_two_clock_weights',
+    'verify_dimension_window_pressure_cap',
+    'verify_growing_native_exterior_sine',
+    'verify_native_all_degree_lie_frame',
+    'verify_native_neutral_one_step_axis',
+    'verify_neumann_fixed_physical_arithmetic_cover',
+    'verify_neumann_fixed_physical_cover_dense_independent',
+    'verify_neumann_gibbs_integral_affine_factor_conditional_regularity',
+    'verify_neumann_heisenberg_harmonic_gauge',
+    'verify_neumann_heisenberg_harmonic_kinetic',
+    'verify_neumann_native_compatible_scalar_deck_symmetry',
+    'verify_neumann_native_harmonic_relative_cdf_independent',
+    'verify_neumann_three_moment_linear',
+    'replay_general_cat_exact_bins',
+    'replay_native_anchored_short_overlap_physical',
+    'replay_native_block_ward_pell_fibers',
+    'replay_native_high_charge_power',
+    'replay_uniform_marker_high_contact_power_tail',
+    'verify_native_superlinear_mesoscopic_sieve',
+    'verify_neumann_growing_genus',
+    'verify_neumann_heisenberg_relative_trace',
+    'verify_neumann_native_gibbs_homoclinic_conditional_frostman',
+    'verify_neumann_native_harmonic_joint_matrix_entry_cdf',
+    'verify_neumann_native_harmonic_relative_cdf',
+    'verify_neumann_native_harmonic_schur_all_permutation',
+    'verify_neumann_native_logarithmic_nonpair_gaussian_independent',
+    'verify_neumann_native_unbalanced_harmonic_chosen_gauge',
+    'verify_neumann_nearby_surgery',
+    'verify_neumann_sharp_haar_threshold',
+    'verify_neumann_signed_gap_poisson_localization',
+    'verify_neumann_triangular_haar',
+    'verify_neumann_unshadowed_odd_winding',
+    'verify_neumann_weighted_relative_gap_phase',
 })
 
 
@@ -659,9 +861,8 @@ def main() -> None:
                 stream.write(output_error+'\n');code=125
             else:
                 try:
-                    code=subprocess.run(cmd,cwd=ROOT,env=env,stdout=stream,
-                                        stderr=subprocess.STDOUT,timeout=check_timeout_seconds(name)).returncode
-                except subprocess.TimeoutExpired:code=124
+                    code=run_bounded_command(cmd,cwd=ROOT,env=env,stream=stream,
+                                             timeout=check_timeout_seconds(name))
                 except OSError as exc:
                     stream.write(str(exc)+'\n');code=127
                 # Preserve the producer's nonzero/timeout status. Only a would-be
@@ -698,20 +899,28 @@ def main() -> None:
         print(name,code,flush=True)
         if code:print(log.read_text(errors='replace')[-4000:],flush=True)
         return row
-    with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        rows=list(pool.map(check,items))
-    if not args.only and (deferred_checker is None or not extremal_producer):
-        raise SystemExit('A required certificate producer/checker is missing.')
-    if not args.only:
-        cmd=[sys.executable,str(deferred_checker),str(resonance_certificate),
-             '--output',str(certificate_directory/'resonance_certificate_replay.json')]
-        rows.append(dependent_replay(('check_resonance_certificate',cmd,deferred_checker),
-                                     'resonance_nondegeneracy_certificate',resonance_certificate,
-                                     rows,check,args.logs))
-        source=ROOT/'computations/cpp/extremal_resonance_replay.cpp'
-        rows.append(dependent_replay(('extremal_independent_replay',
-                           [str(args.build/'extremal_resonance_replay'),str(extremal_replay)],source),
-                           'extremal_resonance',extremal_replay,rows,check,args.logs))
+    progress_path = certificate_directory / 'workspace_progress.jsonl'
+    with progress_path.open('x', encoding='utf-8') as progress:
+        progress_event(progress, 'run_started', input_commit=input_commit,
+                       source_tree_sha256=source_tree_sha256_before,
+                       selection=args.only or 'complete Python/C++ surface',
+                       workers=args.workers, checks=[item[0] for item in items])
+        rows=collect_checks(items,check,args.workers,progress)
+        if not args.only and (deferred_checker is None or not extremal_producer):
+            progress_event(progress, 'runner_error', detail='A required certificate producer/checker is missing.')
+            raise SystemExit('A required certificate producer/checker is missing.')
+        if not args.only:
+            cmd=[sys.executable,str(deferred_checker),str(resonance_certificate),
+                 '--output',str(certificate_directory/'resonance_certificate_replay.json')]
+            rows.append(dependent_replay(('check_resonance_certificate',cmd,deferred_checker),
+                                         'resonance_nondegeneracy_certificate',resonance_certificate,
+                                         rows,check,args.logs))
+            progress_event(progress, 'check_completed', index=len(rows)-1, row=rows[-1])
+            source=ROOT/'computations/cpp/extremal_resonance_replay.cpp'
+            rows.append(dependent_replay(('extremal_independent_replay',
+                               [str(args.build/'extremal_resonance_replay'),str(extremal_replay)],source),
+                               'extremal_resonance',extremal_replay,rows,check,args.logs))
+            progress_event(progress, 'check_completed', index=len(rows)-1, row=rows[-1])
     source_error=None
     try:
         source_manifest_after=validate(ROOT,expected) if archive_mode else source_manifest()
@@ -729,6 +938,12 @@ def main() -> None:
     if archive_mode and (not args.archive_manifest.is_file() or sha256(args.archive_manifest)!=archive_manifest_hash):
         source_tree_unchanged=False
         source_error='Archive manifest changed during execution'
+    with progress_path.open('a', encoding='utf-8') as progress:
+        progress_event(progress, 'checks_finished', source_tree_unchanged=source_tree_unchanged,
+                       source_validation_error=source_error, git_status_after=final_status,
+                       passed=sum(r['exit_code']==0 for r in rows), total=len(rows),
+                       checks_and_source_pass=(source_tree_unchanged and (args.allow_dirty or not final_status)
+                                       and all(r['exit_code']==0 for r in rows)))
     data={'producer':'computations/maintenance/verify_workspace.py',
           'scope':'Executable Python/C++ coverage with sequential certificate replays and environment/source fingerprints; not a complete proof audit. Lean and TeX are separate.',
           'input_commit':input_commit,
@@ -747,6 +962,9 @@ def main() -> None:
           'python':platform.python_version(),
           'python_parent_optimization_level':sys.flags.optimize,'checks':rows,
           'certificate_directory':str(certificate_directory),
+          'progress_receipt':str(progress_path),
+          'progress_receipt_sha256':sha256(progress_path),
+          'progress_receipt_scope':'Partial/completed check and source events only; final receipt and process exit remain mandatory.',
           'selection':args.only or 'complete Python/C++ surface',
           'python_assertions':'Child PYTHONOPTIMIZE=0; verifier assert statements enabled.',
           'cpp_build_provenance':'Prebuilt executable hashes are recorded; this runner does not establish source-to-binary correspondence.',

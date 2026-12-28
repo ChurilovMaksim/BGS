@@ -37,3 +37,12 @@ theorem cyclic_cut_rank (q len rank : Int)
     q ≤ 2*rank := by omega
 
 end Bgs.NativeCyclicLocalRepeatGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativeCyclicLocalRepeatGuard.rank_three_clumps
+#print axioms Bgs.NativeCyclicLocalRepeatGuard.rank_four_clumps
+#print axioms Bgs.NativeCyclicLocalRepeatGuard.rank_five_clumps
+#print axioms Bgs.NativeCyclicLocalRepeatGuard.one_clump_extra_anchors
+#print axioms Bgs.NativeCyclicLocalRepeatGuard.single_mark_band_balance
+#print axioms Bgs.NativeCyclicLocalRepeatGuard.cyclic_cut_rank

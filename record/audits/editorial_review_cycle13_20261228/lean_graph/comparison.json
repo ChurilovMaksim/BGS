@@ -1,0 +1,3759 @@
+{
+  "scope": "literal project import headers; not compiler elaboration, proof validity, or an axiom census",
+  "source_count": 706,
+  "direct_local_edges": 817,
+  "official_headers_sha256": "1b566e2912944c52c9836d6f75750ab5153bb3e7938921af110cda0450efee83",
+  "static_matches_official": true,
+  "native_lexical_census": {
+    "modules": 705,
+    "native": {
+      "Bgs/CayleyEnergy.lean": 2,
+      "Bgs/EdgeFunctionalCalculusArithmetic.lean": 1,
+      "Bgs/EdgeMixedVariance.lean": 1,
+      "Bgs/FourCutKernel.lean": 2,
+      "Bgs/MagneticTraceSmall.lean": 1,
+      "Bgs/PairKeyFourthMoment.lean": 2,
+      "Bgs/PellCoboundary.lean": 3,
+      "Bgs/SevenPrimary.lean": 22,
+      "Bgs/TorusLevelSets.lean": 3
+    }
+  },
+  "source_headers": {
+    "formalization/Bgs.lean": {
+      "sha256": "195436292e359bb468c4ebea7712beb8f919b1697e61934a57fab4a39e73e747",
+      "direct_local_imports": [
+        "Bgs.ActivationLawGuard",
+        "Bgs.ActiveRankDefect",
+        "Bgs.ActualEndpointPrefixGuard",
+        "Bgs.AdjacentAlignmentAlgebra",
+        "Bgs.AdjacentEndpointGuard",
+        "Bgs.AdjacentGenusPositiveOperator",
+        "Bgs.AllCoordinatePeriodFinite",
+        "Bgs.AllDimensionsChirpArith",
+        "Bgs.AllPhaseCommutingProductsFinite",
+        "Bgs.AllPrimeVoidRounding",
+        "Bgs.AllTimeTranslationArithmetic",
+        "Bgs.AnalyticLabelPartition",
+        "Bgs.AnalyticOrbitKernels",
+        "Bgs.ArbitraryCalendarTubeArithmetic",
+        "Bgs.ArbitraryMaskTwistGaugeFinite",
+        "Bgs.ArbitraryWeylTubeFiniteRoot",
+        "Bgs.ArbitraryWordOptimalWindingFinite",
+        "Bgs.BalancedSeamTelescope",
+        "Bgs.BandlimitedWindingFinite",
+        "Bgs.BinaryShiftGapGuard",
+        "Bgs.BraggAttainment",
+        "Bgs.BraggCapacity",
+        "Bgs.BraggHarmonicMoments",
+        "Bgs.BroadMonitorExactLeakageFinite",
+        "Bgs.BroadSurvivorMovingFinite",
+        "Bgs.CapSublevelPrinciple",
+        "Bgs.CappedPressureRankFinite",
+        "Bgs.CayleyCurveEnergy",
+        "Bgs.CayleyEnergy",
+        "Bgs.CayleyGeneralAlgebra",
+        "Bgs.CenteredBeamBoundaryGuard",
+        "Bgs.CentralMarkGuard",
+        "Bgs.CircularDensitySelectionFinite",
+        "Bgs.CircularGreenPhaseFinite",
+        "Bgs.CleanTwentyThreeFinite",
+        "Bgs.ClusteredCarryFinite",
+        "Bgs.ClusteredCarryFullPrefixFinite",
+        "Bgs.CoherenceBudget",
+        "Bgs.CompleteDenseSpinGuard",
+        "Bgs.ConditionedCompletePinFinite",
+        "Bgs.ConditionedMomentEntropyFinite",
+        "Bgs.CoordinateWindingShadowGuard",
+        "Bgs.CountingStaircaseGuard",
+        "Bgs.CriticalHardBoxColor",
+        "Bgs.CriticalPhasePathGuard",
+        "Bgs.CriticalPrefixTransportFinite",
+        "Bgs.CriticalTwoCopyProfileFiniteCore",
+        "Bgs.CrtCompositeRational",
+        "Bgs.CueFiniteAudit",
+        "Bgs.CueLoopKernels",
+        "Bgs.CyclicInsertionFrameGuard",
+        "Bgs.DegreeZeroGuard",
+        "Bgs.DiagonalPhaseFormFactorRational",
+        "Bgs.DiagonalPhaseShortTimeRational",
+        "Bgs.DimensionWindowPressureCap",
+        "Bgs.DirichletArcEchoGuard",
+        "Bgs.DirichletBoundaryResponseGuard",
+        "Bgs.DirichletOperatorGuard",
+        "Bgs.DlrDensityMixtureFinite",
+        "Bgs.DualPortCarrier",
+        "Bgs.DualPortLocalTransport",
+        "Bgs.EdgeClockCapacity",
+        "Bgs.EdgeCompressionCrossoverGuard",
+        "Bgs.EdgeCopyClock",
+        "Bgs.EdgeFunctionalCalculusArithmetic",
+        "Bgs.EdgeFunctionalDilationGuard",
+        "Bgs.EdgeMixedVariance",
+        "Bgs.EdgePhaseWindowGuard",
+        "Bgs.EdgePredictionCutoff",
+        "Bgs.EdgePredictiveErasureSector",
+        "Bgs.EdgePressurePeriodicGuard",
+        "Bgs.EdgeScalarQuantileGuard",
+        "Bgs.EdgeSharedErasure",
+        "Bgs.EdgeSineVariance",
+        "Bgs.EdgeSkewCoefficient",
+        "Bgs.ElementaryAbelianDeckCircuitFinite",
+        "Bgs.ElevenPowerClockRounding",
+        "Bgs.EvenCRTMidpointArithmetic",
+        "Bgs.EvenPellGroupedCertificateArithmetic",
+        "Bgs.EvenPellNormCongruence",
+        "Bgs.EvenPellVoidArithmetic",
+        "Bgs.ExplicitProbeFieldRadius20261211",
+        "Bgs.ExplicitProbeOddDeck20261211",
+        "Bgs.F10WiderSchurFinite",
+        "Bgs.F9HaarFiniteArithmetic",
+        "Bgs.FactorialEchoTransferGuard",
+        "Bgs.FarContourFinite",
+        "Bgs.FejerAllOddVoidRounding",
+        "Bgs.FibonacciRatioSmall",
+        "Bgs.FinitePanelGibbsLaplace",
+        "Bgs.FinitePoissonHeightRounding",
+        "Bgs.FiniteTwoDirectionLossBudget",
+        "Bgs.FirstClockHalfCharacterFinite",
+        "Bgs.FixedLaplaceCoherentMarksFinite",
+        "Bgs.FixedPhysicalArithmeticCoverFinite",
+        "Bgs.Flow001004Elementary",
+        "Bgs.Flow009012Elementary",
+        "Bgs.Flow017021Elementary",
+        "Bgs.FlowFiniteAudit",
+        "Bgs.FlowTransportFiniteAudit",
+        "Bgs.Fm001Exact",
+        "Bgs.Fm001Statement",
+        "Bgs.Fm002004Elementary",
+        "Bgs.Fm005007Algebra",
+        "Bgs.Fm008011Elementary",
+        "Bgs.Fm009CubeArith",
+        "Bgs.Fm009TraceObstruction",
+        "Bgs.Fm013Constants",
+        "Bgs.Fm021Statement",
+        "Bgs.Fm024027Elementary",
+        "Bgs.Fm026Counts",
+        "Bgs.FoldedSupportRankEntropyFinite",
+        "Bgs.FormFactorReadoutStar",
+        "Bgs.FormFactorWindowKernel",
+        "Bgs.ForwardBalancedTwoTwoNumerals20261211",
+        "Bgs.FourCutKernel",
+        "Bgs.FourSheetPrincipalGuard",
+        "Bgs.FreeDurationEntropy",
+        "Bgs.FrozenWeylCovariance",
+        "Bgs.FullClockConsistencyGuard",
+        "Bgs.GaugeTraceOneSixthFinite",
+        "Bgs.GeneralCatExactBinGuard",
+        "Bgs.GeneralDirichletSheetGuard",
+        "Bgs.GeneralHyperbolicParity",
+        "Bgs.GeneralMarkedGapGuard",
+        "Bgs.GibbsIntegralAffineFactorFinite",
+        "Bgs.GreenHankelCertificate",
+        "Bgs.GrowingCriticalDegreeFinite",
+        "Bgs.GrowingDegreeGapArithmetic",
+        "Bgs.GrowingGenusFiniteExterior",
+        "Bgs.H5CeilingArith",
+        "Bgs.H6LemmaW",
+        "Bgs.H7KpArith",
+        "Bgs.HalfCharacterDeckFinite",
+        "Bgs.HardMonitorAllHorizonFinite",
+        "Bgs.HardMonitorColoredEdgeFinite",
+        "Bgs.HardMonitorDefectRegistersFinite",
+        "Bgs.HardMonitorExactPowerMomentsFinite",
+        "Bgs.HardMonitorExteriorClockFinite",
+        "Bgs.HardMonitorHarmonicMixedWordsFinite",
+        "Bgs.HardMonitorInteriorResolutionFinite",
+        "Bgs.HardMonitorJordanMixtureFinite",
+        "Bgs.HardMonitorMatricialBallFinite",
+        "Bgs.HardMonitorNumericalRangeFinite",
+        "Bgs.HardMonitorPowerWindowFinite",
+        "Bgs.HardMonitorRadialBulkFinite",
+        "Bgs.HardMonitorRobinClockFinite",
+        "Bgs.HardMonitorToeplitzMinimaxFinite",
+        "Bgs.HardMonitorUnitEdgeFinite",
+        "Bgs.HarmonicGaugeFinite",
+        "Bgs.HarmonicJointEntryCDFFinite",
+        "Bgs.HarmonicLaguerreFinite",
+        "Bgs.HarmonicRelativeCDFFinite",
+        "Bgs.HarmonicSchurGenusFinite",
+        "Bgs.HarmonicSchurRepeatedFinite",
+        "Bgs.HarmonicShallowEntryFinite",
+        "Bgs.HeisenbergArcAlgebra",
+        "Bgs.HeisenbergCollectiveCommutatorFinite",
+        "Bgs.HeisenbergDegreeSeparation",
+        "Bgs.HeisenbergHarmonicKineticFinite",
+        "Bgs.HeisenbergRelativeTraceFinite",
+        "Bgs.HeisenbergStrongGrowingGenusFinite",
+        "Bgs.HistoricalMobiusDegenerateFiber",
+        "Bgs.HistoricalProofKernels",
+        "Bgs.HistoricalQuartic",
+        "Bgs.HistoricalWitnessBounds",
+        "Bgs.HyperbolicDiagonalFormFactor",
+        "Bgs.HyperbolicShortTime",
+        "Bgs.HyperbolicWeylGeneralRoutingGuard",
+        "Bgs.HyperbolicWeylMeanSandwichGuard",
+        "Bgs.HyperbolicWeylSubHeisenbergEscapeGuard",
+        "Bgs.HyperbolicWeylWrappedStripGuard",
+        "Bgs.IndexSevenPellArithmetic",
+        "Bgs.IndexTwoCompanionArithmetic",
+        "Bgs.InertBandTwoRounding",
+        "Bgs.InformationRigidityFinite",
+        "Bgs.IntegralDeckCycleArithmetic",
+        "Bgs.IntertwinerWeylArithmetic",
+        "Bgs.InvariantDeckParity",
+        "Bgs.KickBlindRational",
+        "Bgs.KickGaloisAffine",
+        "Bgs.KickKroneckerCubic",
+        "Bgs.LegacyAdjointResolventFinite",
+        "Bgs.LegacyAuditCounterexamples",
+        "Bgs.LegacyAuditDyadicGuard",
+        "Bgs.LegacyAuditPositivePart",
+        "Bgs.LegacyAuditRareClockArithmetic",
+        "Bgs.LegacyBispectrumWeightedCharacter",
+        "Bgs.LegacyCertificateArithmetic",
+        "Bgs.LegacyCriticalSquarefree",
+        "Bgs.LegacyDifferenceCover",
+        "Bgs.LegacyHammingDomain",
+        "Bgs.LegacyMarkovFibreCardinality",
+        "Bgs.LegacyPhysicalMaskArithmetic",
+        "Bgs.LegacyTrace084Bound",
+        "Bgs.LemmaSArith",
+        "Bgs.LineBDerand",
+        "Bgs.LineBExpand",
+        "Bgs.LineBGauss",
+        "Bgs.LineBHfib",
+        "Bgs.LineBNAverage",
+        "Bgs.LineBNAverageBridge",
+        "Bgs.LineBNAverageM1",
+        "Bgs.LineBNAverageUnits",
+        "Bgs.LineBPhase2",
+        "Bgs.LineBPhase3",
+        "Bgs.LineBPhase4",
+        "Bgs.LineBTorsionSplit",
+        "Bgs.LineBTraceFormula",
+        "Bgs.LineBTraceM1",
+        "Bgs.LineBTsum",
+        "Bgs.LineCDFTStar",
+        "Bgs.LineCEncounter",
+        "Bgs.LineD149Props",
+        "Bgs.LineDBridge",
+        "Bgs.LineDCerts",
+        "Bgs.LineDCoeff",
+        "Bgs.LineDCoeffBridge",
+        "Bgs.LineDCoeffReality",
+        "Bgs.LineDDefs",
+        "Bgs.LineDDmBridge",
+        "Bgs.LineDOrbitPair",
+        "Bgs.LineDOrbitPairFull",
+        "Bgs.LineDParity",
+        "Bgs.LineDParityBridge",
+        "Bgs.LineDPhaseLemma",
+        "Bgs.LineDStrongKick",
+        "Bgs.LineDStrongKickBridge",
+        "Bgs.LineDStrongKickConc",
+        "Bgs.LineE",
+        "Bgs.LineEResonance",
+        "Bgs.LineF",
+        "Bgs.LineG",
+        "Bgs.LineGDilution",
+        "Bgs.LineH",
+        "Bgs.LineI",
+        "Bgs.LineI213Disjoint",
+        "Bgs.LineIAliasing",
+        "Bgs.LineIArith",
+        "Bgs.LineIHorocycle",
+        "Bgs.LineIHorocycleSummable",
+        "Bgs.LineIMoebius",
+        "Bgs.LineIMoebiusSummable",
+        "Bgs.LineIMonomial",
+        "Bgs.LineIPhaseSplit",
+        "Bgs.LineIReduction",
+        "Bgs.LineIRegroup",
+        "Bgs.LineIRegroupSummable",
+        "Bgs.LineISummable",
+        "Bgs.LineJ3GaussSquare",
+        "Bgs.LineJ3PrimeLevel",
+        "Bgs.LineJArith",
+        "Bgs.LineJSectorConj",
+        "Bgs.LineKFinite",
+        "Bgs.LineL2Decomp",
+        "Bgs.LineL3Quadrature",
+        "Bgs.LineLCollision",
+        "Bgs.LineLCollisionForm",
+        "Bgs.LineLConst",
+        "Bgs.LineLLineOrth",
+        "Bgs.LineM3Const",
+        "Bgs.LineMArith",
+        "Bgs.LineMInclusion",
+        "Bgs.LineN10Arith",
+        "Bgs.LineN11Arith",
+        "Bgs.LineN12Arith",
+        "Bgs.LineN13Arith",
+        "Bgs.LineN14Arith",
+        "Bgs.LineN15Arith",
+        "Bgs.LineN16Arith",
+        "Bgs.LineN20Arith",
+        "Bgs.LineN20TailArith",
+        "Bgs.LineN21Arith",
+        "Bgs.LineN2Arith",
+        "Bgs.LineN3Arith",
+        "Bgs.LineN3Order",
+        "Bgs.LineN3SignConj",
+        "Bgs.LineN3SignConjComposite",
+        "Bgs.LineN4Arith",
+        "Bgs.LineN4Gauge",
+        "Bgs.LineN4GaugeTwist",
+        "Bgs.LineN5Arith",
+        "Bgs.LineN6Arith",
+        "Bgs.LineN7Arith",
+        "Bgs.LineN8Arith",
+        "Bgs.LineNArith",
+        "Bgs.LineNSpanArith",
+        "Bgs.LiteralLongOrbitFinite",
+        "Bgs.LocalPhasePrecisionGuard",
+        "Bgs.LocalityKernels",
+        "Bgs.LogTrackBareFinite",
+        "Bgs.MagneticTraceSmall",
+        "Bgs.MarginalEscapeFinite",
+        "Bgs.MarkedCollisionBins",
+        "Bgs.MarkedReturnGridRigidity",
+        "Bgs.Mathlib",
+        "Bgs.MaxRadialStationaryFinite",
+        "Bgs.MesoscopicPhaseVelocityGuard",
+        "Bgs.MidpointHolonomyGuard",
+        "Bgs.MixedCycleEntropy",
+        "Bgs.MixedFejerStochasticFinite",
+        "Bgs.MomentumPhaseCue",
+        "Bgs.MonomialNativePolarizationFinite",
+        "Bgs.MovingApertureExcursionFinite",
+        "Bgs.MovingMonomialCollisionFinite",
+        "Bgs.MultiArcQuotientFinite",
+        "Bgs.Native41PowerFiniteWindow",
+        "Bgs.NativeAdjacentCoherentGuard",
+        "Bgs.NativeAlgebraicParameterRigidityGuard",
+        "Bgs.NativeAllClockWeylEscapeFinite",
+        "Bgs.NativeAllPowerWeylStabilizerGuard",
+        "Bgs.NativeAllTimesThreeCutGuard",
+        "Bgs.NativeAnchoredContactGuard",
+        "Bgs.NativeAnisotropicForceGuard",
+        "Bgs.NativeApGrowingGateGuard",
+        "Bgs.NativeApRelinkGuard",
+        "Bgs.NativeArithmeticConditioningFinite",
+        "Bgs.NativeBalancedCycleGuard",
+        "Bgs.NativeBalancedMomentsGuard",
+        "Bgs.NativeBandDeficitGuard",
+        "Bgs.NativeBandTailsGuard",
+        "Bgs.NativeBareComplementTransportGuard",
+        "Bgs.NativeBlochMomentGuard",
+        "Bgs.NativeBlockWardGuard",
+        "Bgs.NativeBoundedSchmidtFinite",
+        "Bgs.NativeBridgeAndClockFinite",
+        "Bgs.NativeBridgeDlrVoidFinite",
+        "Bgs.NativeBridgeDppFinite",
+        "Bgs.NativeCanonicalBandStatement",
+        "Bgs.NativeCanonicalComparableRelinkingGuard",
+        "Bgs.NativeCanonicalThreePortAllRatiosGuard",
+        "Bgs.NativeCatLatticeIndependence",
+        "Bgs.NativeCentralTemporalFinite",
+        "Bgs.NativeChargeHistogramGuard",
+        "Bgs.NativeChargedCosetFinite",
+        "Bgs.NativeCleanHighPowerFinite",
+        "Bgs.NativeCleanTwentyOneFinite",
+        "Bgs.NativeCoarseBinPartition",
+        "Bgs.NativeComovingPlateauGuard",
+        "Bgs.NativeConditionalProductSums",
+        "Bgs.NativeConstrainedGreenArcGuard",
+        "Bgs.NativeContactForestGuard",
+        "Bgs.NativeContourDiameterFinite",
+        "Bgs.NativeCoordinateRigidityGuard",
+        "Bgs.NativeCouplingTracePerturbation",
+        "Bgs.NativeCriticalShellGuard",
+        "Bgs.NativeCriticalShortGapGuard",
+        "Bgs.NativeCyclicLocalRepeatGuard",
+        "Bgs.NativeCyclotomicDephasingSharpnessGuard",
+        "Bgs.NativeDensePhaseActionGuard",
+        "Bgs.NativeDensePositionMaskGuard",
+        "Bgs.NativeDenseSphereFinite",
+        "Bgs.NativeDihedralResonance",
+        "Bgs.NativeDiscriminantBandGuard",
+        "Bgs.NativeDisjointRenewalGuard",
+        "Bgs.NativeDressedCombGuard",
+        "Bgs.NativeDyadicClockIntersectionFinite",
+        "Bgs.NativeEffectiveProfileArithmetic",
+        "Bgs.NativeEvenChargeGuard",
+        "Bgs.NativeEvenWindingGapFinite",
+        "Bgs.NativeExactFiniteRelinkingPhaseGuard",
+        "Bgs.NativeFGRGraphGuard",
+        "Bgs.NativeFGRHyperbolicFourierUncertaintyGuard",
+        "Bgs.NativeFGRIndependentBudgetGuard",
+        "Bgs.NativeFGRPhaseAlignmentGuard",
+        "Bgs.NativeFGRRelativeWindowGuard",
+        "Bgs.NativeFGRSharpAxisGuard",
+        "Bgs.NativeFGRTwistedResolventGuard",
+        "Bgs.NativeFactorialBreakResidueGuard",
+        "Bgs.NativeFarClockScaleGuard",
+        "Bgs.NativeFarPlateauGuard",
+        "Bgs.NativeFinitePackingPower",
+        "Bgs.NativeFirstEnergyNearMeshGuard",
+        "Bgs.NativeFirstReturnWardGuard",
+        "Bgs.NativeFirstShellSchurGuard",
+        "Bgs.NativeFirstUnequalShellGuard",
+        "Bgs.NativeFixedPhysicalCouplingInverseFinite",
+        "Bgs.NativeFourFibreHomometryGuard",
+        "Bgs.NativeFourSheetLaw",
+        "Bgs.NativeFreeTimeApertureGuard",
+        "Bgs.NativeFullHardThreePortGuard",
+        "Bgs.NativeFullPositionFrameGuard",
+        "Bgs.NativeFullSymmetricWallFinite",
+        "Bgs.NativeGaborAbsolute",
+        "Bgs.NativeGaborShadowGuard",
+        "Bgs.NativeGaussIntegralGuard",
+        "Bgs.NativeGeoPlanckTubeGuard",
+        "Bgs.NativeGinibreMatchingGuard",
+        "Bgs.NativeGlobalOddLevelShiftGuard",
+        "Bgs.NativeGreenSurvivalFinite",
+        "Bgs.NativeGridPartnerMargins",
+        "Bgs.NativeHalfTranslationPressureGuard",
+        "Bgs.NativeHardLastWallIntegerGuard",
+        "Bgs.NativeHardMonitorPressureRankFinite",
+        "Bgs.NativeHardThinShellOrderOneGuard",
+        "Bgs.NativeHardThreePortFixedRadiusGuard",
+        "Bgs.NativeHeisenbergWeakBondGuard",
+        "Bgs.NativeHighChargePowerGuard",
+        "Bgs.NativeHighOrderFlatActionGuard",
+        "Bgs.NativeHistogramJointSaddleGuard",
+        "Bgs.NativeHolonomyParityGuard",
+        "Bgs.NativeHomoclinicConditionalFinite",
+        "Bgs.NativeHomoclinicNetFinite",
+        "Bgs.NativeIdentifiedPathSchurGuard",
+        "Bgs.NativeInterleavedWindingGuard",
+        "Bgs.NativeIntrinsicCellGuard",
+        "Bgs.NativeJointLateMomentFinite",
+        "Bgs.NativeJointPFieldFinite",
+        "Bgs.NativeLacunaryContactGuard",
+        "Bgs.NativeLargeBetaEscapeFinite",
+        "Bgs.NativeLiteralJointPhaseLatticeGuard",
+        "Bgs.NativeLiteralShellCalibrationGuard",
+        "Bgs.NativeLiteralTraceSupportRecurrenceGuard",
+        "Bgs.NativeLogEnergyShortBridgePortFinite",
+        "Bgs.NativeLogarithmicNonpairPacketFilterFinite",
+        "Bgs.NativeLogarithmicPacketFilterCompanionsFinite",
+        "Bgs.NativeLongClockGaussianGuard",
+        "Bgs.NativeMacroscopicCoarseCommutantGuard",
+        "Bgs.NativeMarkedLogFrameGuard",
+        "Bgs.NativeMarkedWordGramGuard",
+        "Bgs.NativeMatchedLoopFactorization",
+        "Bgs.NativeMaximalDisjointGuard",
+        "Bgs.NativeMixedCarryFinite",
+        "Bgs.NativeMixedClockSeamGuard",
+        "Bgs.NativeMixedReturnFiniteGuard",
+        "Bgs.NativeMultiHoleShellGuard",
+        "Bgs.NativeMultisetSectorGuard",
+        "Bgs.NativeNoUnitChargeGuard",
+        "Bgs.NativeNonpairLeafPorosityFinite",
+        "Bgs.NativeNormalFormFiniteKernels",
+        "Bgs.NativeOccupationRampGuard",
+        "Bgs.NativeOffsetGrading",
+        "Bgs.NativeOpenSpectrumGuard",
+        "Bgs.NativeOrderedArrivalGuard",
+        "Bgs.NativeOrderedAverageGapGuard",
+        "Bgs.NativeOrderedCoarsePacketGuard",
+        "Bgs.NativePairClockWindowFinite",
+        "Bgs.NativePartialCubicGuard",
+        "Bgs.NativePartialQuadratureGuard",
+        "Bgs.NativePellAuxiliaryLifting",
+        "Bgs.NativePeriodicConvolutionL1",
+        "Bgs.NativePinnedAllPowerReflectionGuard",
+        "Bgs.NativePinnedArbitraryTripleGuard",
+        "Bgs.NativePinnedCayleyPairGuard",
+        "Bgs.NativePinnedCorrectedTraceGuard",
+        "Bgs.NativePinnedCriticalSparsityGuard",
+        "Bgs.NativePinnedFermionicProfileGuard",
+        "Bgs.NativePinnedFineAnchoredGuard",
+        "Bgs.NativePinnedKilledConeGuard",
+        "Bgs.NativePinnedMonitoredStabilityGuard",
+        "Bgs.NativePinnedOpenSlabGuard",
+        "Bgs.NativePinnedRelativeChannelGuard",
+        "Bgs.NativePinnedRelativeDeckGuard",
+        "Bgs.NativePinnedReturnChannelGuard",
+        "Bgs.NativePinnedSharpSlabGuard",
+        "Bgs.NativePinnedSingletonWordHoleGuard",
+        "Bgs.NativePinnedThreeChartGuard",
+        "Bgs.NativePlateauLogInverseGuard",
+        "Bgs.NativePlateauTransportGuard",
+        "Bgs.NativePositionBlockGuard",
+        "Bgs.NativePositionEntropyGuard",
+        "Bgs.NativePrimeExtremeGuard",
+        "Bgs.NativePrimitiveCollectiveChargeFinite",
+        "Bgs.NativePrincipalArcResetGuard",
+        "Bgs.NativeProductCentralizerFinite",
+        "Bgs.NativeProjectiveAnchorFinite",
+        "Bgs.NativeProtectedLiftDensityGuard",
+        "Bgs.NativeProtectedMixedTraceGuard",
+        "Bgs.NativeQHalfResidueFinite",
+        "Bgs.NativeQuadraticCompressionFinite",
+        "Bgs.NativeQuadraticQuarticGuard",
+        "Bgs.NativeQuadraticShadowSchmidtFinite",
+        "Bgs.NativeQuantitativeSchmidtFinite",
+        "Bgs.NativeQuantumNonpairJoiningFinite",
+        "Bgs.NativeRadialParityGuard",
+        "Bgs.NativeRankOnePhasePin",
+        "Bgs.NativeRawPrefixGuard",
+        "Bgs.NativeRecurrenceUnionCombinatorics",
+        "Bgs.NativeRecurrentMeshMomentGuard",
+        "Bgs.NativeRelativePlateauGuard",
+        "Bgs.NativeResolventTransportGuard",
+        "Bgs.NativeReturnBandGuard",
+        "Bgs.NativeReturnConvolutionGuard",
+        "Bgs.NativeReversalCoincidenceGuard",
+        "Bgs.NativeReverseCrossoverGuard",
+        "Bgs.NativeRotationMeetingGuard",
+        "Bgs.NativeRoughPositivePacketGuard",
+        "Bgs.NativeScalarDeckSymmetryFinite",
+        "Bgs.NativeSecondClockDephasingGuard",
+        "Bgs.NativeSecondClockFiltrationGuard",
+        "Bgs.NativeSeparatedOneStepLinearFinite",
+        "Bgs.NativeSevenCodeGrammar",
+        "Bgs.NativeSevenCotangentSignsGuard",
+        "Bgs.NativeSevenProtectedTurn",
+        "Bgs.NativeSevenReflectionReduction",
+        "Bgs.NativeShadowMonodromyGuard",
+        "Bgs.NativeShadowedSchmidtPellFinite",
+        "Bgs.NativeSharpItineraryGuard",
+        "Bgs.NativeShortBlockRankGuard",
+        "Bgs.NativeShortClockSupertraceFinite",
+        "Bgs.NativeShortImbalanceSignedSectorGuard",
+        "Bgs.NativeShortLinkSectionGuard",
+        "Bgs.NativeSignedSoftBinGuard",
+        "Bgs.NativeSingletonMetricArithmetic",
+        "Bgs.NativeSlidingContactGuard",
+        "Bgs.NativeSplitOrbitEchoGuard",
+        "Bgs.NativeSqueezedAffinePacketGuard",
+        "Bgs.NativeStaticPhaseAveragingFinite",
+        "Bgs.NativeStrongDeckBlochGuard",
+        "Bgs.NativeSubleadingResonance",
+        "Bgs.NativeSumGraphMonitorRankFinite",
+        "Bgs.NativeSupercriticalMonitorLowerFinite",
+        "Bgs.NativeSupplementaryRecoveryGuard",
+        "Bgs.NativeTerminalDefectGuard",
+        "Bgs.NativeTerminalFinite",
+        "Bgs.NativeThirdClockCubicGuard",
+        "Bgs.NativeThirdClockQuartetGuard",
+        "Bgs.NativeThreeClockTorusExhaustionGuard",
+        "Bgs.NativeTopologicalClusterFinite",
+        "Bgs.NativeTowerChargeCarry",
+        "Bgs.NativeTowerValuationSeparation",
+        "Bgs.NativeTransverseCriticalFlagGuard",
+        "Bgs.NativeTrianglePrimaryRigidity",
+        "Bgs.NativeTwoColorLogBudgetFinite",
+        "Bgs.NativeTwoGeneratorGapGuard",
+        "Bgs.NativeTwoMomentCubicFinite",
+        "Bgs.NativeUncenteredDeckGuard",
+        "Bgs.NativeUncutTripleGuard",
+        "Bgs.NativeUnequalChronologicalFinite",
+        "Bgs.NativeUniformPairWindowFinite",
+        "Bgs.NativeUniqueDeckRelift",
+        "Bgs.NativeUnmarkedDeckGuard",
+        "Bgs.NativeVarianceBandGuard",
+        "Bgs.NativeVirtualExchangeGuard",
+        "Bgs.NativeW6FactorialLattice",
+        "Bgs.NativeWardResidualGuard",
+        "Bgs.NativeWeylColumnMorseGuard",
+        "Bgs.NativeWeylCrossConeGuard",
+        "Bgs.NearbySurgeryFinite",
+        "Bgs.NearbySurgerySpikeFinite",
+        "Bgs.NegativePellTorusGrid",
+        "Bgs.NonpairPolynomialSchmidtFinite",
+        "Bgs.OddModulusRational",
+        "Bgs.OldspaceOutliers",
+        "Bgs.OrbitOrthogonalRational",
+        "Bgs.OrbitPackedProductQuasimodesFinite",
+        "Bgs.OrderLadderRational",
+        "Bgs.OrderTrichotomyRational",
+        "Bgs.OrderedGapWallFinite",
+        "Bgs.OverlappingPairTwirlFinite",
+        "Bgs.PairKeyFourthMoment",
+        "Bgs.PairKeySecondMoment",
+        "Bgs.ParametricEigenphaseTransportGuard",
+        "Bgs.ParryWordTaperedFinite",
+        "Bgs.PellAntipodalSourceArithmetic",
+        "Bgs.PellBoundaryGauss",
+        "Bgs.PellCoboundary",
+        "Bgs.PellCohomology",
+        "Bgs.PellEchoWeights",
+        "Bgs.PellFourierKernel",
+        "Bgs.PellGapPlateau",
+        "Bgs.PellMarkedResponse",
+        "Bgs.PellModuliArith",
+        "Bgs.PellOnsetRounding",
+        "Bgs.PellPhaseFiniteAverages",
+        "Bgs.PellSphericalTransfer",
+        "Bgs.PellWindowWitness",
+        "Bgs.PhaseChannelJetKernels",
+        "Bgs.PhaseFormFactorRational",
+        "Bgs.PhaseFrameWitness",
+        "Bgs.PhysicalLineShapeGuard",
+        "Bgs.PhysicalParametricEchoGuard",
+        "Bgs.PinLockingFinite",
+        "Bgs.PinnedAbelPellWindow",
+        "Bgs.PinnedCompatibleInterpolation",
+        "Bgs.PlateauSignedBarrierGuard",
+        "Bgs.PointwiseHolderMeagre",
+        "Bgs.PolynomialLieCoercivityGuard",
+        "Bgs.PolynomialSingularPlateauFinite",
+        "Bgs.PositionShadowCodeGuard",
+        "Bgs.PositiveCanonicalPinKernel",
+        "Bgs.PositiveTimeRational",
+        "Bgs.PrefixAbelEnergyFinite",
+        "Bgs.PrimeOrbitGibbsTransportFinite",
+        "Bgs.PrimePowerMonodromyFinite",
+        "Bgs.PrimitiveEdgeDiscount",
+        "Bgs.PrimitiveEdgeFixedJet",
+        "Bgs.PrimitiveEdgeFourierVariance",
+        "Bgs.PrimitiveLogMatchedGuard",
+        "Bgs.ProjectiveCharacterClockFinite",
+        "Bgs.PulseMeshGuard",
+        "Bgs.RecenteredMarkedInterpolation",
+        "Bgs.RegularizedClarkTransferFinite",
+        "Bgs.ResolvedTraceSampling",
+        "Bgs.ResonanceFiniteAudit",
+        "Bgs.ResonanceMarginConst",
+        "Bgs.ResonantInteriorGuard",
+        "Bgs.RetTowerGeometry",
+        "Bgs.ReturnVoidRounding",
+        "Bgs.RevivalClosureRational",
+        "Bgs.RobustAbelDlrPhaseFinite",
+        "Bgs.ScalarReturnBesselRational",
+        "Bgs.SecondClockProtectedParityFinite",
+        "Bgs.SevenPrimary",
+        "Bgs.ShadowTrack",
+        "Bgs.SharpWeakHaarFinite",
+        "Bgs.SignedGapPoissonFinite",
+        "Bgs.SignedSourceResolutionGuard",
+        "Bgs.SingleStateReadoutGuard",
+        "Bgs.SixteenPhaseSymmetryRational",
+        "Bgs.SlidingWeightStability",
+        "Bgs.SparsePairTransfer",
+        "Bgs.SpectralHeightBudget",
+        "Bgs.SpectralPowerComparatorFinite",
+        "Bgs.SplitLineFejerGuard",
+        "Bgs.SquarefreeProductRational",
+        "Bgs.StaticExteriorOccupancyGuard",
+        "Bgs.StrictSubcubicInverseLogSquaredFinite",
+        "Bgs.SuccessorCrowdingRounding",
+        "Bgs.SuperlinearMesoscopicSieveFinite",
+        "Bgs.SymbolicPrimeFiniteBudgetArithmetic",
+        "Bgs.ThreeMomentLinearInverseArithmetic",
+        "Bgs.TimeTaperedSingularRankFinite",
+        "Bgs.ToralDiscountRationalityGuard",
+        "Bgs.TorusDimensionBound",
+        "Bgs.TorusLevelSets",
+        "Bgs.TorusScaleLaw",
+        "Bgs.Trace024027Elementary",
+        "Bgs.Trace106PositiveSquare",
+        "Bgs.Trace111WeightedCurvature",
+        "Bgs.Trace112WeightedTransfer",
+        "Bgs.Trace212CompositeGauss",
+        "Bgs.Trace212QuadraticPhase",
+        "Bgs.Trace223NeumannDyadic",
+        "Bgs.Trace307ScalarStability",
+        "Bgs.Trace307WindowStability",
+        "Bgs.Trace370OrbitEnergy",
+        "Bgs.Trace374DiagonalTransfer",
+        "Bgs.Trace393GibbsTransport",
+        "Bgs.TraceBridgeFinite",
+        "Bgs.TraceFiniteAudit",
+        "Bgs.TracePartitionBridge",
+        "Bgs.TraceRevivalDeficit",
+        "Bgs.TraceStatement",
+        "Bgs.TraceToeplitzAlgebra",
+        "Bgs.TranslatedRampGuard",
+        "Bgs.TriangularWeakCorridorFinite",
+        "Bgs.TwoEndClockMixingGuard",
+        "Bgs.UnbalancedHarmonicFinite",
+        "Bgs.UniformOrbitOverlapRational",
+        "Bgs.UnitaryNbScalarCoeff",
+        "Bgs.UnshadowedOddWindingFinite",
+        "Bgs.WeightedConvolutionGuard",
+        "Bgs.WeightedDiscriminantArcFinite",
+        "Bgs.WeylCoarseGuard",
+        "Bgs.WeylDirichletScatteringGuard",
+        "Bgs.WholeGeometricPairsFinite",
+        "Bgs.WindingVarianceFinite"
+      ]
+    },
+    "formalization/Bgs/ActivationLawGuard.lean": {
+      "sha256": "6f41fb4bdb6349bbd28592bccfbb0b6093b4d0e66f9c7a7d960a5cb958fd7807",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ActiveRankDefect.lean": {
+      "sha256": "2112ed38a67174fe9c755fcd03e33bb9ae43b4ef7eb676e92afff6eb55c3889b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ActualEndpointPrefixGuard.lean": {
+      "sha256": "fc3da8f58a989e49a617afd647b58675510c403b43923930f3bcff35671a528c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/AdjacentAlignmentAlgebra.lean": {
+      "sha256": "16ae53ca57d3d6f5c465628e6106adaf48e59cf31868cb94e9c20e038085549f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/AdjacentEndpointGuard.lean": {
+      "sha256": "795fdf9782fc007f183cc9445cbd01dac4e2ab3644d19b1c689f49f58b0c0fb5",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/AdjacentGenusPositiveOperator.lean": {
+      "sha256": "e4daea9c8806ffe191e6032d5dd5897d8fc736537e94f6d11c2eccad5ff54868",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/AllCoordinatePeriodFinite.lean": {
+      "sha256": "68754959dcbbb0a50100d6f50cc34f4f251d73465a793e45917fb38c66e91786",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/AllDimensionsChirpArith.lean": {
+      "sha256": "b22cb792119f344682d97bf2551e08ce23ad63c022bf1e48c7a524f1a94af64d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/AllPhaseCommutingProductsFinite.lean": {
+      "sha256": "9a3de47a4bd4349275782cab45cbca0733a50511ad31621e29d663615e9d166d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/AllPrimeVoidRounding.lean": {
+      "sha256": "cb77d9834df87de9c4ca80e913283ca9dc94856a7df512eb192428f9addebd59",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/AllTimeTranslationArithmetic.lean": {
+      "sha256": "29d236bc6adbe71f8e5d683c69aee9d08bc6e668baefad8cab42ddb4c21b2273",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/AnalyticLabelPartition.lean": {
+      "sha256": "2cc02b9f56c8ca746adfb7ba806ddb0fd9764dac3ac6d57b77692587b91113f7",
+      "direct_local_imports": [
+        "Bgs.NativeSignedSoftBinGuard"
+      ]
+    },
+    "formalization/Bgs/AnalyticOrbitKernels.lean": {
+      "sha256": "2d4b292a7b9c0835229a88c61555bf20a092250cb94233086cbadaf97ce3a047",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ArbitraryCalendarTubeArithmetic.lean": {
+      "sha256": "abec792b51009b0c39a52109f4d34d6f47360d60ade1ee5b199b26eb9d026c41",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ArbitraryMaskTwistGaugeFinite.lean": {
+      "sha256": "c2855e9752ae7e0d9f826b32f171b630fa26774a1aa6b83acb73832d36ac9279",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ArbitraryWeylTubeFiniteRoot.lean": {
+      "sha256": "09aa741ea4363047156afb0edc78465ea3c512fcbb8eefbb22cd6aeeaf281472",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ArbitraryWordOptimalWindingFinite.lean": {
+      "sha256": "5322fbb00270f5f02b47b9b674d35618f7c35e79152672b55d183140af3d9f8c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/BalancedSeamTelescope.lean": {
+      "sha256": "d7a876419b2e53a8bac451639f55ad4112a53d5ad62ba969f780912ecc5a7d39",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/BandlimitedWindingFinite.lean": {
+      "sha256": "c3a80faa1b7167beba653435f74c419de8fd6ff690eb695e7e912b34243c7968",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/BinaryShiftGapGuard.lean": {
+      "sha256": "2dfcab620d258aab03fac67c827458233b3168ea37c3a2bb20e396d20701a4ea",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/BraggAttainment.lean": {
+      "sha256": "29f9ed63c81ba513c21efc00ad84a5e38c018fb2b8da16d4e28aa51bfae5d7fd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/BraggCapacity.lean": {
+      "sha256": "9d9eacaefa406033f876d5517298f3aae57d037ac549fa13f3ba42a600e4a42e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/BraggHarmonicMoments.lean": {
+      "sha256": "6242aea891c72024f087ff3896f33b645625ba2e3ebac7eed6c52f0d82f1ffa9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/BroadMonitorExactLeakageFinite.lean": {
+      "sha256": "faf55b657252da22b699d3cccedf43b483407d6ce74fcdb88ee9aedd5bbd7059",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/BroadSurvivorMovingFinite.lean": {
+      "sha256": "fb3234192f5d51351fb72c695ebc1a037b31773c7902396d1b42086540f9a680",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CapSublevelPrinciple.lean": {
+      "sha256": "c3eabe2062c827562c9abfff0689cf1e674a4c040a9715eda17f54e2bfb1a065",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CappedPressureRankFinite.lean": {
+      "sha256": "8b94dce1c5ed984221ef36c3b9d7bfa3ff2f0a18879100edde473cdb84ff72b7",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CayleyCurveEnergy.lean": {
+      "sha256": "aa923d43133556934503cb6574d7e519448b56b35f165e8887493a7709eb365f",
+      "direct_local_imports": [
+        "Bgs.CayleyEnergy"
+      ]
+    },
+    "formalization/Bgs/CayleyEnergy.lean": {
+      "sha256": "12f0710a1f2064db739f7a095dc95e0071ec251c59728dc1d680a9e0b4284653",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CayleyGeneralAlgebra.lean": {
+      "sha256": "d97193fd11725a82d66145be0c172c5297b3f9b8442d2fdf9f6785d4931e5024",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CenteredBeamBoundaryGuard.lean": {
+      "sha256": "4f8e26c71c630a5db50230c350091077f2d97dc2f8b7bc3b5a12747e27cf2fe6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CentralMarkGuard.lean": {
+      "sha256": "037d0909a3334ea435dd4efce3882a8845f8be0e30ea59b6f8933ff4da7ac49c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CircularDensitySelectionFinite.lean": {
+      "sha256": "60de2a63cdf2aa9c66e6ac7dae59899b0abb7f3cb136df8dba1413c66c6a9636",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CircularGreenPhaseFinite.lean": {
+      "sha256": "75148b2492ac062456cb74ab0b9e4bf599089e5bc74edd8e70c40c7910c058b9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CleanTwentyThreeFinite.lean": {
+      "sha256": "78d2cbe68e13bd7124edfb3c811e6049d0e81d4ceb86e29364d5dc1c17cc0f32",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ClusteredCarryFinite.lean": {
+      "sha256": "c0e754be7a38fb3391e4505d04d73e723dfeab4a713bc7786de5a5c273f1facf",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ClusteredCarryFullPrefixFinite.lean": {
+      "sha256": "869374d06120edf4366f92e3840c678d34a4c6d1aae9341a9a69426fc09803a8",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CoherenceBudget.lean": {
+      "sha256": "fda9a41e6fc3e29ed82f2852723e1cf361d465d6e616b49c9a69ea47e0e8c5b7",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CompleteDenseSpinGuard.lean": {
+      "sha256": "991edfd91b23ca79146f088d445150f4f4d6d433b49d29c14956b9d4359453a5",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ConditionedCompletePinFinite.lean": {
+      "sha256": "5cf53172b4d3fa46cd692a073f86bf1eb1315b7e067fa690c6bb762a65d9bd6e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ConditionedMomentEntropyFinite.lean": {
+      "sha256": "616d23140df973c418e5a116d84ccc141f05ffe31077855f39a569b917a6d1cd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CoordinateWindingShadowGuard.lean": {
+      "sha256": "4971fdeac0b690847dc77ff488e95d82ead492dd16b61ace260900bd7cef20b7",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CountingStaircaseGuard.lean": {
+      "sha256": "37dd06e7dc57dd142c964ae948881ff4a490647973213e75f27c1986aa309f85",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CriticalHardBoxColor.lean": {
+      "sha256": "1f106983c04632b6df51b6b19b5917ff7b00b1b67e6451144e24e891655d07b0",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CriticalPhasePathGuard.lean": {
+      "sha256": "2946d6150fe9532574db31c9d2c46a778f3f28f49b14505e65a6de2746bebeda",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CriticalPrefixTransportFinite.lean": {
+      "sha256": "1de7c39f2725f791013068d0dca140c30a3ab3c45f14df02ac3ac812f6acbd26",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CriticalTwoCopyProfileFiniteCore.lean": {
+      "sha256": "c4ee9866dcc2484e93a31dc7528f17efec468b12187470ce41bfaf7ad518e35d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CrtCompositeRational.lean": {
+      "sha256": "e4f4a60f23b7831e83ec971b45725402793ee9a074d466dea3b1be9aff52dcc0",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CueFiniteAudit.lean": {
+      "sha256": "37bc25c5d113eb416f53bca9bde3021a5a7d04872f494d23f113d95618d43c29",
+      "direct_local_imports": [
+        "Bgs.Mathlib.TwoClock"
+      ]
+    },
+    "formalization/Bgs/CueLoopKernels.lean": {
+      "sha256": "3909a4a9992f604a78fad2ea993a69438c65ecac600909f15e41a244ee7783fd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/CyclicInsertionFrameGuard.lean": {
+      "sha256": "a5d1cd52b487ccf2a0f1630642af6612ae9b38be785e736a00fa57657256df4f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/DegreeZeroGuard.lean": {
+      "sha256": "47815945ffcffcf836f9f6808b5a15882b54965e739c332a8e90ba1ec6519fd1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/DiagonalPhaseFormFactorRational.lean": {
+      "sha256": "0581e82ed5aeb6717badb910e69de6aca92c68196a04b03143a61d184763f754",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/DiagonalPhaseShortTimeRational.lean": {
+      "sha256": "7eac6988963a2ad382204908f81ffa4d019a4392a945424fa7ead445112e1699",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/DimensionWindowPressureCap.lean": {
+      "sha256": "acb412ad5af836e9bb49ff6f080dbe2a3b583f4934a6f536810e9b9a4ef669b1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/DirichletArcEchoGuard.lean": {
+      "sha256": "74019754d3c21e328a8cf56738c0ce008f601e9c3e05e9539021ebde075dd589",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/DirichletBoundaryResponseGuard.lean": {
+      "sha256": "c167ba68732b64c21ec184e2120c984e686e2ec9ae32bf68a7a8050e5b5a5e57",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/DirichletOperatorGuard.lean": {
+      "sha256": "77ec2743b498b77a4cb7974cb1cc0358c8ec43ada1838879de9e8a2738d06dca",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/DlrDensityMixtureFinite.lean": {
+      "sha256": "4af862a0118ee91b57475c623f39d55131ba85cdb59ed2fbc382c77f4ccf6316",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/DualPortCarrier.lean": {
+      "sha256": "3ae73cddcf9e65dec1fed01464175e73071bf4d35ddbd571d17028820ac58c43",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/DualPortLocalTransport.lean": {
+      "sha256": "a19f03257abae7b6ed0a59272a7eaad6e37a29be11d2586bc29def1247969243",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EdgeClockCapacity.lean": {
+      "sha256": "7cf3c3f0a46c7af7131ea8865adc270e66bf092ca1a3a63fee27eb55b86b8e82",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EdgeCompressionCrossoverGuard.lean": {
+      "sha256": "489f8afdb800388d4ba3b8967b9f1fd2233f68b74eb06b31d19f0e086f20992c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EdgeCopyClock.lean": {
+      "sha256": "e844ad619bcdd225bc6b17fb0704d551aa3acb635237be95517ffcec844f567d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EdgeFunctionalCalculusArithmetic.lean": {
+      "sha256": "7d61277c19109aa454caca640e0437a2fad135e428bc40efff9696ba019fc242",
+      "direct_local_imports": [
+        "Bgs.PrimitiveEdgeFourierVariance"
+      ]
+    },
+    "formalization/Bgs/EdgeFunctionalDilationGuard.lean": {
+      "sha256": "47491ad35b58908b0b6a362a428140820cee56cfd4c3552e8d27be5bd559a57d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EdgeMixedVariance.lean": {
+      "sha256": "37b54edb041acaa733d8019580ec85c5d593ffe6cfcc56946ccec27b1e29ddd0",
+      "direct_local_imports": [
+        "Bgs.PrimitiveEdgeFourierVariance"
+      ]
+    },
+    "formalization/Bgs/EdgePhaseWindowGuard.lean": {
+      "sha256": "2726434090a117b6753619b5fc2e3bda54f673a397029db5cfe2f7dbf4e67ccb",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EdgePredictionCutoff.lean": {
+      "sha256": "910cf6c1a598f6323a7734e274b0798b852ffd0bc59c5d61326abea00952266e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EdgePredictiveErasureSector.lean": {
+      "sha256": "f5dbb53af222bd785e96342bb107d5113d7f17c8e0b9801b772f4303c29bda29",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EdgePressurePeriodicGuard.lean": {
+      "sha256": "817ced883deeb48042a5b119cc417a6799e3c7ddc92ba1121fbaa13a9193d699",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EdgeScalarQuantileGuard.lean": {
+      "sha256": "3f4c3ef4eb3547463e5532e4a38cfc9873b2589145e3d6317b530c974f036ab7",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EdgeSharedErasure.lean": {
+      "sha256": "f5a1b54189c587e219836e674ca46e62fe6c12fee216dd20bcd8140783d06199",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EdgeSineVariance.lean": {
+      "sha256": "d8f51adf844794aec8af57c5caea584953b42ecf6a24b80e09395275d670ac11",
+      "direct_local_imports": [
+        "Bgs.PrimitiveEdgeFourierVariance"
+      ]
+    },
+    "formalization/Bgs/EdgeSkewCoefficient.lean": {
+      "sha256": "d14bfa5becc3608936750ee11681ebcce517b487a3d99bc4632c2525bbb85033",
+      "direct_local_imports": [
+        "Bgs.PrimitiveEdgeFourierVariance"
+      ]
+    },
+    "formalization/Bgs/ElementaryAbelianDeckCircuitFinite.lean": {
+      "sha256": "0f0d4e16ef89112b8b320dad608420842e316b0e8d604634989605ff519768bd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ElevenPowerClockRounding.lean": {
+      "sha256": "75f6da850515b63b1f2f7a95d57b89ca5f52614438a30073753b7d5d1bcc69b9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EvenCRTMidpointArithmetic.lean": {
+      "sha256": "0770fdc399240e0e0bb2bb8541cd17153867692d1b214f22c780a64d5963cae1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EvenPellGroupedCertificateArithmetic.lean": {
+      "sha256": "42eafa682c1623f1b0652cb70dd179aef9deee7848300652eaac1d87f8b99044",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EvenPellNormCongruence.lean": {
+      "sha256": "8a497e35d565ac6fb721f213363da6585817ac4291e2dc561137e06ec94c55f1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/EvenPellVoidArithmetic.lean": {
+      "sha256": "df4f982545b79ec8012a5114af852bc80d31eace2c44379f238a7779dd06c2bc",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ExplicitProbeFieldRadius20261211.lean": {
+      "sha256": "1bf4b5f460a7d42f4076a1ce2e3fae4affb00bef12ee74b0b77dae46f8076136",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ExplicitProbeOddDeck20261211.lean": {
+      "sha256": "1cbb74182e2f70a222335cfdfa6dfb4f04376eef7a62bc7b2de96bb3ffb81be2",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/F10WiderSchurFinite.lean": {
+      "sha256": "943627c54e89db55fcadf9f3717e09ad6b5458e9d9f329cebe848013544aabba",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/F9HaarFiniteArithmetic.lean": {
+      "sha256": "b39c077d0d08ddfaa86ee04d8d4ad17f2efda2ac896c1ed51f9f41cbc3f694a4",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FactorialEchoTransferGuard.lean": {
+      "sha256": "aa43364adbdc0e9b71b40a318cc12bfd74f0ea888befe2a7085d4dee72419f40",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FarContourFinite.lean": {
+      "sha256": "cc93446597433873ce595990de8ecfc3075ebef47f3bf499def7e5591fa97e58",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FejerAllOddVoidRounding.lean": {
+      "sha256": "0e7229562f71d741a116b460ceacdf51ed62cd0c3ec9a38bdd89e1d53605b8cf",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FibonacciRatioSmall.lean": {
+      "sha256": "44cdb2fe83b9b5c37d0237366d73c22aa5899b9455312d2e340221e0e253ce91",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FinitePanelGibbsLaplace.lean": {
+      "sha256": "371e4683decaa4147b3878cd68961c2d7d8aac4f3cefe04caaa2d31457a94faa",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FinitePoissonHeightRounding.lean": {
+      "sha256": "ece4d22c908f8fd30af71dfb36efacfd8ff6a7ac1fbe8580b852158637353840",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FiniteTwoDirectionLossBudget.lean": {
+      "sha256": "af8c6b02d8bc65ffe26f2007e19f08b6fd8a42c669ab65a42183f57887a10e0a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FirstClockHalfCharacterFinite.lean": {
+      "sha256": "3c64d6abebc8b2e799960df87798482ae6682c095c141e4aa80fe3f8b66d71f3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FixedLaplaceCoherentMarksFinite.lean": {
+      "sha256": "74895c469a510df967391167c83c6f3833426b806b3fdf43073ea4152615a357",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FixedPhysicalArithmeticCoverFinite.lean": {
+      "sha256": "a2729802ce902e4eb0d4a078d86a2b9648d4f52681f9b84b55022b28b28f1a28",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Flow001004Elementary.lean": {
+      "sha256": "c005ab80543154405d9b030b53674918170092d997413fbc7eed426f1fee17c4",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Flow009012Elementary.lean": {
+      "sha256": "fab0dd193e8ec4b8e58b2375759cd75c0184b334e815829965c2716233c6bcd0",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Flow017021Elementary.lean": {
+      "sha256": "4ab48430be36e236b9d2eceecc62b1a4b96f0a16ecc733b1c71aecfe13704078",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FlowFiniteAudit.lean": {
+      "sha256": "b6aee0cf38af6268df4d5ff41fb00fab1c6f14f44c055d1bbb1815fe785313bb",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FlowTransportFiniteAudit.lean": {
+      "sha256": "189178ebf6415a422ccec982df9b72f8c0bbb70334a3d91b5dc9cc2726ce5de1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Fm001Exact.lean": {
+      "sha256": "24bbd4f40a007303ec90f9fc7714751469b52725950454761c9391ddc1e1c561",
+      "direct_local_imports": [
+        "Bgs.Fm001Statement"
+      ]
+    },
+    "formalization/Bgs/Fm001Statement.lean": {
+      "sha256": "66e2eff2d9db21e48a61a9cf918dd633d82cb1b98b8ef69c0e82bb3e5ddc65d8",
+      "direct_local_imports": [
+        "Bgs.TraceStatement"
+      ]
+    },
+    "formalization/Bgs/Fm002004Elementary.lean": {
+      "sha256": "60807662e796c5d18e41806940bae38fb91fee507b10863ada2c2597be25b7f6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Fm005007Algebra.lean": {
+      "sha256": "c5c77543481cc9a97ee40feacbdf274bd405aebaa0b13bcfb345be7159061e4e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Fm008011Elementary.lean": {
+      "sha256": "9c83f6b1930a2624596d50fc883430bff05c0773770d3b78164a7e2405911324",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Fm009CubeArith.lean": {
+      "sha256": "949d475db1fa1bc95890cccd7bc397a88d2066acba1704c05202e784d57f2857",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Fm009TraceObstruction.lean": {
+      "sha256": "32501a79e5d0af42f975874df01cec4410a98c50c271b94e1155448f98759ca8",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Fm013Constants.lean": {
+      "sha256": "cb8ae2c97bf312133e14382fb1b146648a4a11a3fba78ca5f5e27da076daf488",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Fm021Statement.lean": {
+      "sha256": "a596f4a483e9fa7563ec2b4ceda53a935aedbb3e5459855dceae3653420b1fad",
+      "direct_local_imports": [
+        "Bgs.TraceStatement"
+      ]
+    },
+    "formalization/Bgs/Fm024027Elementary.lean": {
+      "sha256": "bccd61bbbd29d078762322ad0b57dd4dd18b6b1ed3895c49cb921c2d8d161883",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Fm026Counts.lean": {
+      "sha256": "dfa73f89c275602d2b7de4ec48ee3696f2b67b76b07012f64b59e5b444f31b48",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FoldedSupportRankEntropyFinite.lean": {
+      "sha256": "86ca2cfbbff5659f7b6ff52d2e78b3866173e82d896a4174c4298765f90e2e55",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FormFactorReadoutStar.lean": {
+      "sha256": "5122e514d7ee8ff407112be92d21182ad311e634b2314781c29f7714517f5643",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FormFactorWindowKernel.lean": {
+      "sha256": "689f15825e367f364571ecc25c51aea7646a71de59a2b22919daa6d9255e34ea",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ForwardBalancedTwoTwoNumerals20261211.lean": {
+      "sha256": "98ee2b4e32747dc46e3ea7cef0eaf2de5764eb2d12edbc3bd58942b20dba3263",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FourCutKernel.lean": {
+      "sha256": "242c4ca40e839fbb2f298f70d1b7b3233607f2ef7c1d759f9cb8303eb8cf8429",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FourSheetPrincipalGuard.lean": {
+      "sha256": "daa6364e5940820e5d2e19cc60edeebac8c6c45c71c2431edc917b8c7e5c570f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FreeDurationEntropy.lean": {
+      "sha256": "378f69f6e0c8bcd78664bffcc6c8b36651b8921d0075775fe34f2c8ab13af457",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FrozenWeylCovariance.lean": {
+      "sha256": "e4ae4e893af2316957b7ec892332845e2adc9a265b25a46928149890c4da0c4b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/FullClockConsistencyGuard.lean": {
+      "sha256": "8af915d86617891f2fc50c024ab2afe4268d74ec097ce740f71adf47547590ab",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/GaugeTraceOneSixthFinite.lean": {
+      "sha256": "aa8d05fd7adfaa9bc97dcb39925e8a999a6ee881e8cadbe21e5f2d3c17093398",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/GeneralCatExactBinGuard.lean": {
+      "sha256": "126782587691c5e81421fcbab9eb7078f9507fb629340780ad919536f0cefbab",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/GeneralDirichletSheetGuard.lean": {
+      "sha256": "f1f01fb0ffa37e16911f4474eeefb23c8051aef6d9fa456c955ca365354a4e6b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/GeneralHyperbolicParity.lean": {
+      "sha256": "d82a66380987239fda2b03d511015e125518340aa580d36b1f712996773e9c9b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/GeneralMarkedGapGuard.lean": {
+      "sha256": "1aadb15aad6c37585f32727d87a21caf87fac74692aa3e3e8315eaf970869815",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/GibbsIntegralAffineFactorFinite.lean": {
+      "sha256": "ddaee7f6394157165ee08e4f15c43366f829b576489226ec8bf75648a2e91364",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/GreenHankelCertificate.lean": {
+      "sha256": "17441c08ad777b98ed0be07bf4e56ce31ac4c723ff5fefead9f07dd6d4122f1e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/GrowingCriticalDegreeFinite.lean": {
+      "sha256": "9d03109a49bdba346fd84530dfa77d9f6c334511ff0180b45f68a1d60a4c66ab",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/GrowingDegreeGapArithmetic.lean": {
+      "sha256": "153467fc30429232e424e4779f246e198b6a16bd276323f6fddc112612c55b8c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/GrowingGenusFiniteExterior.lean": {
+      "sha256": "65116b7d29320893be68823c3890e664d28d8ffe1e77feafa22d4f14dee2fb58",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/H5CeilingArith.lean": {
+      "sha256": "67bbd85e414070d9d3e5cbb2fbfdd17e790ba0c154e79fef1d7a9ecd55b506db",
+      "direct_local_imports": [
+        "Bgs.H6LemmaW"
+      ]
+    },
+    "formalization/Bgs/H6LemmaW.lean": {
+      "sha256": "ed2e2da9ecef6d176e02ee7af36591b4d5a6c116c6630fb817d1301a43f7508b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/H7KpArith.lean": {
+      "sha256": "1699957796bd1cf123e2703e742be5fbec9cc122dcbc11488ae337f9b54a9d5f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HalfCharacterDeckFinite.lean": {
+      "sha256": "4d30f1c478ed7ba5fff56f03c6318381dcd35982ebedfb259da99614bed38163",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorAllHorizonFinite.lean": {
+      "sha256": "4670342004b2a7d5e0e8226c89633211f03b6d3363e87d0f07500606d7934153",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorColoredEdgeFinite.lean": {
+      "sha256": "a1b20bc867874273f62701a956debb35bac2ee2faf740e1a30eb1c89a3663a9b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorDefectRegistersFinite.lean": {
+      "sha256": "2bf35f0a63cb3b97583ee385a9e155d0752deafcd5706a254ce37ea122b7b399",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorExactPowerMomentsFinite.lean": {
+      "sha256": "c42be74437760b54820171897cd63862818d4a947eabc77370db8d696491bb98",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorExteriorClockFinite.lean": {
+      "sha256": "723fbd50d7da670bed43af597480f9d393ec44f4bbb50c197ea969a165a1335d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorHarmonicMixedWordsFinite.lean": {
+      "sha256": "39dfe5e1bb69cff71cb034abcf14ae4d0951272be77d3b242d5ba098296610fd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorInteriorResolutionFinite.lean": {
+      "sha256": "74585520a433d2911ab613e36d5e6016e5323b74bcfe28a3c48fe459b04535bc",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorJordanMixtureFinite.lean": {
+      "sha256": "1973e12bbed29430fe3a9bf63129e7780290a8998b8e51b0aa7055695a6a5853",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorMatricialBallFinite.lean": {
+      "sha256": "ad2e6e4751abdc2c917b286ca0f55f72a0ec0f23c49bc4a117d57952495fc1e3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorNumericalRangeFinite.lean": {
+      "sha256": "134f051b4e5fc75a3fc29f1e4828afc441c4f08f1fb02060c66b89487499959a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorPowerWindowFinite.lean": {
+      "sha256": "579c86cb0df0ab79a981b7892442d9e04df4f64a2d3000b46d67e39c1291f16b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorRadialBulkFinite.lean": {
+      "sha256": "813b6673026e44eb6ccafb71f945efdf17ef4a1500e8e259765cd422ccaae873",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorRobinClockFinite.lean": {
+      "sha256": "a6b602d03385f1660b115450e79792d6eb568034f4523eed6b51b9509904bff2",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorToeplitzMinimaxFinite.lean": {
+      "sha256": "203cf5d0fea59587adda3db13f8bdac5483b369acd0af04306559e7c87ad8044",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HardMonitorUnitEdgeFinite.lean": {
+      "sha256": "dac731832ba25d9bf91f1970a99bf812124a2d44f5cb64a42e3d79b64b7f8c7b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HarmonicGaugeFinite.lean": {
+      "sha256": "7dc7352e97c0af2c758e1798372e41c7bd47fbaf0a05aab9c6b27e366ce4190d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HarmonicJointEntryCDFFinite.lean": {
+      "sha256": "9d9e6e761e7e8477b630444111788244313acae96b6ed18231f1d660b9c406c1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HarmonicLaguerreFinite.lean": {
+      "sha256": "b11130a55a99b923f5faf979b8701dd33b9ac4309acbfc6183767ebdef2a67a9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HarmonicRelativeCDFFinite.lean": {
+      "sha256": "93c504e12569864a53a8e24e34c694fa02332540e3491cec79bfae6d0b158e19",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HarmonicSchurGenusFinite.lean": {
+      "sha256": "9ca80f1d6b51af3c4bcd287cee2516e656acffa54e8b4b4f079847644adcb795",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HarmonicSchurRepeatedFinite.lean": {
+      "sha256": "3ef2d66878e407d16d198e3871092f3ddc2cac64484b815a14e1bd6226896d10",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HarmonicShallowEntryFinite.lean": {
+      "sha256": "a46336d8bc507f92df0deb30ed9f87a2a4a9336561149c070d667402380e0c11",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HeisenbergArcAlgebra.lean": {
+      "sha256": "6bb9b774132b1deaff3acda97de554190ab6daddab3a5c0f17718610bdb24ccf",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HeisenbergCollectiveCommutatorFinite.lean": {
+      "sha256": "b4fa99a3524e8a5fb55878c9a9a57c67c06bd3f5217261170f127f3927761478",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HeisenbergDegreeSeparation.lean": {
+      "sha256": "9e6393615659ea372f234ccde66d2c4e2a0bec6bcad5199402a8c39a4cf1fd88",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HeisenbergHarmonicKineticFinite.lean": {
+      "sha256": "8ddd556f3ce65f11a904dfccfc31da2b28515a88a3f5c08c0a0d3894683fc404",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HeisenbergRelativeTraceFinite.lean": {
+      "sha256": "76e5c6bf328094a29e2b435d16a867603796ac840dd1afa2bcdcf8cd934284be",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HeisenbergStrongGrowingGenusFinite.lean": {
+      "sha256": "708d4e8664b8866da4beba1ed355ea00b02cedd3515d76caf2fb252780b80e70",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HistoricalMobiusDegenerateFiber.lean": {
+      "sha256": "031f9bc8e3c4af6fee01e3e7c33fc1bf9f45f647ccdefcc0152835ee55a1fc87",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HistoricalProofKernels.lean": {
+      "sha256": "c67ea8d7cd2a9c648efb363bc77c39e5137278d49c8ed1b4e0f01adebadbc4d3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HistoricalQuartic.lean": {
+      "sha256": "1a1ac4279eb6fdc738294462bbf8606faf0b2e4892e26e90062bfff33cba60ec",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HistoricalWitnessBounds.lean": {
+      "sha256": "1000abba3b9771988465812fc5d77f1e54c35b490d414501007a2ee7c272030d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HyperbolicDiagonalFormFactor.lean": {
+      "sha256": "d0a94ec54cae0b383ba4f9e7e4f527ecae79efc6a109afea61c27aee5f9e11ce",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HyperbolicShortTime.lean": {
+      "sha256": "137cb514be66ad0446af0a6d6976b4af0fe125fa5e8f9e4afc8f4f4654da56f7",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HyperbolicWeylGeneralRoutingGuard.lean": {
+      "sha256": "f356123c1f702f8a63775abc56fbb3a70d851cd7d4dfbb8dd2205a9f020a10ce",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HyperbolicWeylMeanSandwichGuard.lean": {
+      "sha256": "08a63055e9f12597f244989304855fc4b830533639138fca451fa16ef7691a7f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HyperbolicWeylSubHeisenbergEscapeGuard.lean": {
+      "sha256": "67d4168b5033bd7c294156bf55bce21b3282366fc11235c92001847374b4cfb1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/HyperbolicWeylWrappedStripGuard.lean": {
+      "sha256": "f3cebf5683a5c60259f929fee61a7beef3a35506ac6ea38ded3f4aaacbaee37d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/IndexSevenPellArithmetic.lean": {
+      "sha256": "99c219f04136a2161565633956672ca2897704e2595c084062ffc553c3d36d3c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/IndexTwoCompanionArithmetic.lean": {
+      "sha256": "786533d9486821156b904d649119faf6860f56274253e64ab1f0b253ffebee29",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/InertBandTwoRounding.lean": {
+      "sha256": "665e0619a72a2b83f8e13f7b2348d59a71901f5ccf88806452ce1046efc0d799",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/InformationRigidityFinite.lean": {
+      "sha256": "5f473438610c72f08f87d2ce92f10ab42dd046c800df6cb5b28adf5214921098",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/IntegralDeckCycleArithmetic.lean": {
+      "sha256": "968d19a5569a753d9fcda3efd5851987537e5273d9f8d44e2956273851bbee73",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/IntertwinerWeylArithmetic.lean": {
+      "sha256": "1c195648ffcc89290cd0cbb0a9fa49484ca7b35829e4f0bdbdfd092a7b6d8ab0",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/InvariantDeckParity.lean": {
+      "sha256": "0ff60fafb4ff24cb673817519aa5179ddbae6d836c36853243ea74a8e40191d1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/KickBlindRational.lean": {
+      "sha256": "50da131c1acb060c549b45e0f1443fcb92163e2210c3494ef16fecd583b89c98",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/KickGaloisAffine.lean": {
+      "sha256": "e22b4bc4ce2977d40dd615cf19b6d9de58fbb6baf6055e3544cb489775678dd9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/KickKroneckerCubic.lean": {
+      "sha256": "31b0fb7d193df1a077cc44b6a496b8889598730d7b28c15c1f3f6e0033e62925",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LegacyAdjointResolventFinite.lean": {
+      "sha256": "ca4ac601d3a980d792554f872ed05e8c8bf31dff70fc1c86f3bbcf807e19de6e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LegacyAuditCounterexamples.lean": {
+      "sha256": "837ff1d8a2da8f7a0b214742a201b6befad3fcfa3164f6da5c7277fe84dd62f6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LegacyAuditDyadicGuard.lean": {
+      "sha256": "667f4060c190bdf2fd35fc0ab62149694fe1a6630de79458e9412b9ed5135816",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LegacyAuditPositivePart.lean": {
+      "sha256": "e32f9d6fe26757706765ba2b8fe91703f0fa52cd6385d1b4645eecc25deea842",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LegacyAuditRareClockArithmetic.lean": {
+      "sha256": "c73a6908e7b05b224e99ee9b2618413b9f7055fb27d37f37b1f6dc9f92653bae",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LegacyBispectrumWeightedCharacter.lean": {
+      "sha256": "88daa264f45d39a25054657c8d90cdce7bab26320cd8b2e6f7b8aa5b44c4d793",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LegacyCertificateArithmetic.lean": {
+      "sha256": "416c8260e0d126ce574faa2d69bbca5796a11ac77d7257d5c8d7029ade5055a2",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LegacyCriticalSquarefree.lean": {
+      "sha256": "bd3b8923ac44c5c9c66a73cd8e73904cd20d39a86eb3c0e095144ec85f7de440",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LegacyDifferenceCover.lean": {
+      "sha256": "c8c1a31d450f4e2d6e2788ae0a9c9caefc05344979307ef548af96268f980d70",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LegacyHammingDomain.lean": {
+      "sha256": "caa2fedd5dfcc0d155de8a91dbcfae332629aebb7c63deca1ad8aaaf7b60fb5d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LegacyMarkovFibreCardinality.lean": {
+      "sha256": "001bdca59d2d5714425f06419b0912fb580d2e62a58648ea9814aa3fee4d6b1f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LegacyPhysicalMaskArithmetic.lean": {
+      "sha256": "22e01e4fb5cb8b3bc5ab938cbe56bf28836eb7792c4ec82164b5feffbc324ad9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LegacyTrace084Bound.lean": {
+      "sha256": "b5a161e2821e58a9b068736f4b1d8ff5d09ac2ba9fd55d6d20d5ec0517c4a35a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LemmaSArith.lean": {
+      "sha256": "9f49a7f1c655ddf46ccea2a07eff67b8a122fc41f6c8505c3b01241998dab898",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineBDerand.lean": {
+      "sha256": "777c9f46a390c73a3ba3bbbbeeacf0bed416c9c6d16df9e88126ff269dfc3206",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineBExpand.lean": {
+      "sha256": "b96abc429781a8caaf9917b1c3b950bed543a1ab31c38b868a6cb4d7d0579431",
+      "direct_local_imports": [
+        "Bgs.LineBGauss"
+      ]
+    },
+    "formalization/Bgs/LineBGauss.lean": {
+      "sha256": "3b6ca5480da734750188c0b8ca7200fe9f5267e7706ea6e961f87743cf5f0305",
+      "direct_local_imports": [
+        "Bgs.LineBTraceFormula"
+      ]
+    },
+    "formalization/Bgs/LineBHfib.lean": {
+      "sha256": "66d0582bb9e2a49729a074b612ddbaad1e49fc678302c102ff2a47edbea4ee46",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineBNAverage.lean": {
+      "sha256": "ab210a03f6474c7cef0e731a88009871b385682bd7516e032310f3f9b5534e08",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineBNAverageBridge.lean": {
+      "sha256": "5dd5b4f3da2d74d5a4cedb9299ae50adbddcdd92f22c01b3dbf083437dee3140",
+      "direct_local_imports": [
+        "Bgs.LineBNAverage",
+        "Bgs.LineBTsum"
+      ]
+    },
+    "formalization/Bgs/LineBNAverageM1.lean": {
+      "sha256": "133016c796f3516ae20a303c51057eafd4bd438a5651f8171a677954206b5c18",
+      "direct_local_imports": [
+        "Bgs.LineBNAverageBridge",
+        "Bgs.LineBTraceM1"
+      ]
+    },
+    "formalization/Bgs/LineBNAverageUnits.lean": {
+      "sha256": "51ec815a15502104a87c31c93a5e55020e7c0da0d42669ec1d61e692fff195c4",
+      "direct_local_imports": [
+        "Bgs.LineBNAverageBridge",
+        "Bgs.LineBNAverageM1"
+      ]
+    },
+    "formalization/Bgs/LineBPhase2.lean": {
+      "sha256": "a7680761db2be9b55a7c350c85b265cbfab4f243cc62f7d2f29af56f3158d062",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineBPhase3.lean": {
+      "sha256": "4191d8378bf09ec1f7e1a5da885b919a06cf90ff82118af794559723a17b35fd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineBPhase4.lean": {
+      "sha256": "15a4e5a53b33960644770881e93b8e0c43cc003cfbc28ba51172593b51f1a2f6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineBTorsionSplit.lean": {
+      "sha256": "70e04fd247c2aee887ac9856accd40e824162c531c14c76e93700b08989eddac",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineBTraceFormula.lean": {
+      "sha256": "12959e34801de796d01068fa3ad3d931fdb0e211e0f7090936f018702bbf3ad2",
+      "direct_local_imports": [
+        "Bgs.LineBDerand",
+        "Bgs.LineDDefs"
+      ]
+    },
+    "formalization/Bgs/LineBTraceM1.lean": {
+      "sha256": "2b95925c5ef727f3261f8d394a70a3c8db46a2ccc5d6f829e76ca275f6600795",
+      "direct_local_imports": [
+        "Bgs.LineBTsum"
+      ]
+    },
+    "formalization/Bgs/LineBTsum.lean": {
+      "sha256": "5e303aa8a0a999d49e7081bb9bf8b8cfad8813a3e41e1aafadbb0a1f83cb600f",
+      "direct_local_imports": [
+        "Bgs.LineBExpand"
+      ]
+    },
+    "formalization/Bgs/LineCDFTStar.lean": {
+      "sha256": "a0cadd1eca5c069892cd48d6d0f46877e2105b0d1618743ff7e0b7c44b3d5af0",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineCEncounter.lean": {
+      "sha256": "8dc58dbdbcb2ecadeaa2386916ec6f8b31b44cba2f427fadd4b63fac6b0f0440",
+      "direct_local_imports": [
+        "Bgs.LineCEncounterAut",
+        "Bgs.LineCEncounterCoeffHyp",
+        "Bgs.LineCEncounterDefs",
+        "Bgs.LineCEncounterExact11",
+        "Bgs.LineCEncounterExact13",
+        "Bgs.LineCEncounterExact7",
+        "Bgs.LineCEncounterFig8",
+        "Bgs.LineCEncounterRank"
+      ]
+    },
+    "formalization/Bgs/LineCEncounterAut.lean": {
+      "sha256": "2f2875de55bc1b9b0c3d502a1647cb3e01c5edd691e0122ce0d34b9274a6cf58",
+      "direct_local_imports": [
+        "Bgs.LineCEncounterDefs"
+      ]
+    },
+    "formalization/Bgs/LineCEncounterCoeffHyp.lean": {
+      "sha256": "b03bb13904952375b949ec13e90d26fcb9baeadcacf7291ae2cc0ce39e2f9bdb",
+      "direct_local_imports": [
+        "Bgs.LineCEncounterDefs"
+      ]
+    },
+    "formalization/Bgs/LineCEncounterDefs.lean": {
+      "sha256": "5c34d9fca8eb458ce2e99921f6ba7b8820d3a610e978a6c023ac615752b22c1a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineCEncounterExact11.lean": {
+      "sha256": "952edc037a0ff1e2c8509c497ec5ce2b78fb359fc28ea0754f0bf08187831d54",
+      "direct_local_imports": [
+        "Bgs.LineCEncounterDefs"
+      ]
+    },
+    "formalization/Bgs/LineCEncounterExact13.lean": {
+      "sha256": "9fcdf228e6c736eb8c26832b2498ee51b858a29aa1eac4cf070ea5692962a458",
+      "direct_local_imports": [
+        "Bgs.LineCEncounterDefs"
+      ]
+    },
+    "formalization/Bgs/LineCEncounterExact7.lean": {
+      "sha256": "e8257ea752adba0f742d8f36baa41070af4ccca0219ebad8fbe4b535a6f6b8a6",
+      "direct_local_imports": [
+        "Bgs.LineCEncounterDefs"
+      ]
+    },
+    "formalization/Bgs/LineCEncounterFig8.lean": {
+      "sha256": "a03b2053065e6e445e0dc041028d2e8868d01dbce36df1cacec47a61c105e477",
+      "direct_local_imports": [
+        "Bgs.LineCEncounterDefs"
+      ]
+    },
+    "formalization/Bgs/LineCEncounterRank.lean": {
+      "sha256": "64f0ce6fc5d8643c636c99f88675482487166f4aa6e347b78e5d5644447d1d5e",
+      "direct_local_imports": [
+        "Bgs.LineCEncounterDefs"
+      ]
+    },
+    "formalization/Bgs/LineD149Props.lean": {
+      "sha256": "aed776f058c9f58d7067eaa20c253cd8283d36e07cedcea6980f13b0e15764fd",
+      "direct_local_imports": [
+        "Bgs.LineDPhaseLemma"
+      ]
+    },
+    "formalization/Bgs/LineDBridge.lean": {
+      "sha256": "8dd2f7671460f3ec53066a5099d1a7d4d107a738c3f7582799f17f0316b28ede",
+      "direct_local_imports": [
+        "Bgs.LineDOrbitPair"
+      ]
+    },
+    "formalization/Bgs/LineDCerts.lean": {
+      "sha256": "aa5178c27bba54d6c3091845ff7f0a2bfc27fd91f4a6a3a455896962da3aae8f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineDCoeff.lean": {
+      "sha256": "7d0a29a1c0d49d45d72dd8bc78fff8504c67b08a6de7b5d8c50117c640dc5308",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineDCoeffBridge.lean": {
+      "sha256": "88a9373dbe3cc6b1f61da516a494916af25dbe563dd67052dae4c8f7c0d649f1",
+      "direct_local_imports": [
+        "Bgs.LineDCoeff",
+        "Bgs.LineDStrongKickBridge"
+      ]
+    },
+    "formalization/Bgs/LineDCoeffReality.lean": {
+      "sha256": "9fb383503a447b8f8566dc7c1e6c10fcb7a66283fa6137cc88655dc4f430a761",
+      "direct_local_imports": [
+        "Bgs.LineDCoeffBridge"
+      ]
+    },
+    "formalization/Bgs/LineDDefs.lean": {
+      "sha256": "588d7e730b695c028c515d0ded62deeacd9d1b3e84a582122731352c5064cd0e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineDDmBridge.lean": {
+      "sha256": "94ddee2a5e2e1e1dee721bd743276cc5a36fb4412ab552365d086ae3faadb5a3",
+      "direct_local_imports": [
+        "Bgs.LineBTraceFormula",
+        "Bgs.LineDOrbitPairFull"
+      ]
+    },
+    "formalization/Bgs/LineDOrbitPair.lean": {
+      "sha256": "7fd8077048e87d3d660579a891da01688ab6a4d0fffd4ce7e62c6ff349fe353f",
+      "direct_local_imports": [
+        "Bgs.LineDDefs",
+        "Bgs.LineDParity"
+      ]
+    },
+    "formalization/Bgs/LineDOrbitPairFull.lean": {
+      "sha256": "7522690716f120db340c1f09d83ac2b489291ab4655889de4d94f79e42996cfe",
+      "direct_local_imports": [
+        "Bgs.LineDOrbitPair",
+        "Bgs.LineDParity"
+      ]
+    },
+    "formalization/Bgs/LineDParity.lean": {
+      "sha256": "b46294c0e451732d4e8b884be25ce74d909c1fc099e683bbf95b82bcae915750",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineDParityBridge.lean": {
+      "sha256": "9c07f13b80533bc606e7327e90ee0e6ceef07a6c5bdcc43246e27f351c4f0948",
+      "direct_local_imports": [
+        "Bgs.LineDParity",
+        "Bgs.LineDStrongKickBridge"
+      ]
+    },
+    "formalization/Bgs/LineDPhaseLemma.lean": {
+      "sha256": "f64f0726cae2f5ffccb1e3eaf44023b8dc3adaa27344bc8b52c225941b3ee819",
+      "direct_local_imports": [
+        "Bgs.LineDBridge",
+        "Bgs.LineDDmBridge"
+      ]
+    },
+    "formalization/Bgs/LineDStrongKick.lean": {
+      "sha256": "63b22116ad7fd9f4423aeef59707762d7f3007821b94de77cb7d91b259f89c0d",
+      "direct_local_imports": [
+        "Bgs.LineDOrbitPair"
+      ]
+    },
+    "formalization/Bgs/LineDStrongKickBridge.lean": {
+      "sha256": "4eefbd3c3c0bc680a5e95f62b49d1fad496004ce246a2f4392fc6331c887fe51",
+      "direct_local_imports": [
+        "Bgs.LineDOrbitPairFull",
+        "Bgs.LineDParity",
+        "Bgs.LineDStrongKick"
+      ]
+    },
+    "formalization/Bgs/LineDStrongKickConc.lean": {
+      "sha256": "673d6b8f683e189ee99023b1a1b2b4200f0173fd0ca3ac15c3528559306e174f",
+      "direct_local_imports": [
+        "Bgs.LineDStrongKickBridge"
+      ]
+    },
+    "formalization/Bgs/LineE.lean": {
+      "sha256": "b93fd7e1b52232e8432e806b9ba255c6081a55d5d3c5910bb7f024c577c1e84d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineEResonance.lean": {
+      "sha256": "61aa16283011f74f4a1f220e3cdb4b174401aee80c0793fcb297024c36633dba",
+      "direct_local_imports": [
+        "Bgs.LineE"
+      ]
+    },
+    "formalization/Bgs/LineF.lean": {
+      "sha256": "0e31f0f9fe484a327d8cf3650032f5a81f7ce4255883209de753d7a202bb5498",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineG.lean": {
+      "sha256": "d42e31bb4bb70a5fc4c73cd7177b0d7853eb7971863089704acadb3e1d0044ce",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineGDilution.lean": {
+      "sha256": "450e59e7de24805881ff5478fff30e0b92e11a4d403b23e96fdb4f73b3082ed3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineH.lean": {
+      "sha256": "0cb813c54098a817764e7ae4e58e41c5215189b467fb7b6e201da905d57bca97",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineI.lean": {
+      "sha256": "335c8d53ffa4278f93336e5a2ffd6b052b641e90accde40898435f9215ac8d46",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineI213Disjoint.lean": {
+      "sha256": "ad5334aeb2240ff9efeda602d8659b40499056c9280afd660574832eea579a00",
+      "direct_local_imports": [
+        "Bgs.LineIReduction"
+      ]
+    },
+    "formalization/Bgs/LineIAliasing.lean": {
+      "sha256": "6bcb0b9b91eb463ec84f5352e8464238efc10b63a7d00db7581709b883810b7d",
+      "direct_local_imports": [
+        "Bgs.LineIPhaseSplit"
+      ]
+    },
+    "formalization/Bgs/LineIArith.lean": {
+      "sha256": "ba88a153bd1d4657fd005ec937959827a8293eb5aedaa05f91a5770ee75a8a3c",
+      "direct_local_imports": [
+        "Bgs.LineG"
+      ]
+    },
+    "formalization/Bgs/LineIHorocycle.lean": {
+      "sha256": "64e8bff5f20a5140916895f6dd885033388db358b1e0e4b897d028b374c75442",
+      "direct_local_imports": [
+        "Bgs.LineIAliasing",
+        "Bgs.LineISummable"
+      ]
+    },
+    "formalization/Bgs/LineIHorocycleSummable.lean": {
+      "sha256": "589862c8758cf344155eee54c15ba7e55aef86bdd947b58bc73bcb0031a20a3a",
+      "direct_local_imports": [
+        "Bgs.LineIHorocycle",
+        "Bgs.LineIRegroupSummable"
+      ]
+    },
+    "formalization/Bgs/LineIMoebius.lean": {
+      "sha256": "dc4e4990bb1d18916921ab47ca2dafd1ca90da42fba8135839d2b1970d75413f",
+      "direct_local_imports": [
+        "Bgs.LineIAliasing"
+      ]
+    },
+    "formalization/Bgs/LineIMoebiusSummable.lean": {
+      "sha256": "10648cf801b82b2cd1f926c7fbec3d119cae808062d2dc8d693ee0c7e5b00b1e",
+      "direct_local_imports": [
+        "Bgs.LineIMoebius",
+        "Bgs.LineISummable"
+      ]
+    },
+    "formalization/Bgs/LineIMonomial.lean": {
+      "sha256": "3b0aaf45e5f2d9a40c44e719427007b730330b6af178a9a42267da6bff873d9f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineIPhaseSplit.lean": {
+      "sha256": "166e9a0878eb3a33eab9554e1441cd4e6c2eb4744bfc95f098d3f1aa7c4d2658",
+      "direct_local_imports": [
+        "Bgs.LineN4Gauge"
+      ]
+    },
+    "formalization/Bgs/LineIReduction.lean": {
+      "sha256": "e880fb40fb5f71d2ad1ab70b4cd749f965132fcb3af776c2d9f300b3c61b7e62",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineIRegroup.lean": {
+      "sha256": "eefcd828cc51024852a8355521fd4cd9e23c487f4fb0faace3ce250d77cd6f0d",
+      "direct_local_imports": [
+        "Bgs.LineIMoebius"
+      ]
+    },
+    "formalization/Bgs/LineIRegroupSummable.lean": {
+      "sha256": "0ad80e369b03d5b6810e3ceb1c3921373183d2e3e9bc1554dc6087ff8ff18261",
+      "direct_local_imports": [
+        "Bgs.LineIMoebiusSummable",
+        "Bgs.LineIRegroup"
+      ]
+    },
+    "formalization/Bgs/LineISummable.lean": {
+      "sha256": "562f6aadc4612013e49add2a3f3da8a274548339a7211dde72e4f80efec2c517",
+      "direct_local_imports": [
+        "Bgs.LineIAliasing"
+      ]
+    },
+    "formalization/Bgs/LineJ3GaussSquare.lean": {
+      "sha256": "770dd07c1affc3d8f77708754c09a612c008b45e7ade30cae48849c91e0fc21c",
+      "direct_local_imports": [
+        "Bgs.LineJ3PrimeLevel"
+      ]
+    },
+    "formalization/Bgs/LineJ3PrimeLevel.lean": {
+      "sha256": "5f6853b1507eae1c7da90ad1be68c51ed07bb52346c1859ec43a6bfff6a15a1f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineJArith.lean": {
+      "sha256": "bc8dde3583ed7311b1eb0e05a6571593975f2f82e605fa65cd3ebf7407ee2969",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineJSectorConj.lean": {
+      "sha256": "9e31f9fba58c7ade98c46be8f4be8fa304f1ca4b2dff9a69cf9a9c985973c6ef",
+      "direct_local_imports": [
+        "Bgs.LineIAliasing"
+      ]
+    },
+    "formalization/Bgs/LineKFinite.lean": {
+      "sha256": "e1aa06d8da82e1cf4d988e21bd7a3928e7c13f7822a91a154226538b78ba7ff7",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineL2Decomp.lean": {
+      "sha256": "cba26f713f5426db398787abc349b41c156bc35b7016ab41fbecc8bc7f0c1605",
+      "direct_local_imports": [
+        "Bgs.LineLCollisionForm"
+      ]
+    },
+    "formalization/Bgs/LineL3Quadrature.lean": {
+      "sha256": "85f7b8772374b824d61efdcc139fc8471d001e46e85963bc0d796a2d4c69ac1a",
+      "direct_local_imports": [
+        "Bgs.LineLLineOrth"
+      ]
+    },
+    "formalization/Bgs/LineLCollision.lean": {
+      "sha256": "9cc0e8f51f1ffa994b548f2dd4879d0ea5b8e6a72f0c37ba682d1de7c41b4285",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineLCollisionForm.lean": {
+      "sha256": "6789487958fc19212f96ed979c209916d1c5132c90cccbbb557cd7ae7f0eae8d",
+      "direct_local_imports": [
+        "Bgs.LineLLineOrth"
+      ]
+    },
+    "formalization/Bgs/LineLConst.lean": {
+      "sha256": "1597056d36a56acba8868096a1c52628170ff4f8173fc215f3212ace5815163c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineLLineOrth.lean": {
+      "sha256": "85c2d8d313878ea216d6d0ed609a23ace0b0992db32116d731a6221c1e03112a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineM3Const.lean": {
+      "sha256": "84443b636b2761f06c9a9f26f2b43424d8fee16cb6225894f4af706228e450cb",
+      "direct_local_imports": [
+        "Bgs.LineN16Arith"
+      ]
+    },
+    "formalization/Bgs/LineMArith.lean": {
+      "sha256": "71c1853ee6b84af3ee3adc6ed571c0658f1ff59bb94ac5014329dc2cd0724fbb",
+      "direct_local_imports": [
+        "Bgs.LineIArith"
+      ]
+    },
+    "formalization/Bgs/LineMInclusion.lean": {
+      "sha256": "5590e84f4995a5d669cae419e34db20f8b2774261c6d20fd75255ea34b16712e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN10Arith.lean": {
+      "sha256": "979bf8f2583f4f781f1618b11614181b01919069b2a18f3d785d3684b59eb39e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN11Arith.lean": {
+      "sha256": "eef1c373fa46bf47703f3b2335851cfc4c6e5a95e83dc4a6c49dce5f551e5c05",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN12Arith.lean": {
+      "sha256": "8f65cb7e62dee908382044fa77c60f26092ef5f9648242b728a94e099e302a29",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN13Arith.lean": {
+      "sha256": "641c8deab6238ba5d4280589a8c44332f3c8487edbab59a82cd8970c890fd0cd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN14Arith.lean": {
+      "sha256": "00ec4e486e67c347cd1e8a64ce2fe878bf89530734c44459ee4328cd237fa190",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN15Arith.lean": {
+      "sha256": "933366374dff3ae0b9db4196340cbcf4f8824d6aafe355ddb951d9d24eb0320d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN16Arith.lean": {
+      "sha256": "1e9d3e0e4a9cb82fc32e2fb28cce7e8de903ca7b4e821a003fcf110be3eecc90",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN20Arith.lean": {
+      "sha256": "3236353bb633e21049c60798d41dc612b107537a4d14e826e62ce05738f4fdf5",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN20TailArith.lean": {
+      "sha256": "87825848120d4ae92ee5574ab909c9fa370b617c801c626df632e41d59c11534",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN21Arith.lean": {
+      "sha256": "a820478eb7884d6400e8003868b311d5112c7777efbe94dffa1294760874762e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN2Arith.lean": {
+      "sha256": "8d75e09d10b65680228a3bfbacab423cf427804bd48fa8ab7d50aeb609272ee7",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN3Arith.lean": {
+      "sha256": "c63d59e4c8c42b80a24920987a225e3f467d49976d7cdf7d6a28b45857f06258",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN3Order.lean": {
+      "sha256": "5df6fcde31fcefec3d5807a9738f8621fcfac8e90e166ea6c3c87213afc31b1d",
+      "direct_local_imports": [
+        "Bgs.LineMArith"
+      ]
+    },
+    "formalization/Bgs/LineN3SignConj.lean": {
+      "sha256": "a81b8328a2fa9722c75c4eff3dfe7107775c5ac5a0635778a058fc8ca4d5d224",
+      "direct_local_imports": [
+        "Bgs.LineJ3PrimeLevel"
+      ]
+    },
+    "formalization/Bgs/LineN3SignConjComposite.lean": {
+      "sha256": "f85c41e921c338f85182cd5f8dcd9a152fe39f3b1717991f242dcf4208b8b013",
+      "direct_local_imports": [
+        "Bgs.LineN3SignConj"
+      ]
+    },
+    "formalization/Bgs/LineN4Arith.lean": {
+      "sha256": "547a3af580595948c6cde0456d0e28e0df39290b8ed9ec6384021b69f9cd74fa",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN4Gauge.lean": {
+      "sha256": "b27af9228975faa67a446f43ae055cff59ff692d4f9d5d78f1958aa67d624909",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN4GaugeTwist.lean": {
+      "sha256": "d1861afd3a02385dd11218e20dc7904ffa95bdd900a05174e513b40c8ed48b94",
+      "direct_local_imports": [
+        "Bgs.LineN4Gauge"
+      ]
+    },
+    "formalization/Bgs/LineN5Arith.lean": {
+      "sha256": "f79b0857667d1daeef7033a62f2881aced0b70ead6d4bc106618c7db2450aa97",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN6Arith.lean": {
+      "sha256": "7cd16b5c568b6acf8a3aaea35436393ad5882589082947ea745b35c5d7d7418f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN7Arith.lean": {
+      "sha256": "1f60a1eea728f4d84c7c951d738c0ff5206432bb48578ad14c25042d733dfc1d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineN8Arith.lean": {
+      "sha256": "ffc67ef6a878d4e7131f4de9d8ecdb9a7574b3ffeab09846c99f8716138fbebd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineNArith.lean": {
+      "sha256": "d8e3c3f10d67abf8360578bb82892db8ef6df7d8838f11c3ee203005a85c3263",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LineNSpanArith.lean": {
+      "sha256": "a1d5a6a2db9e7a2bccf0d5b1aff960797b93c64b122f3594c0935dc698fc357d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LiteralLongOrbitFinite.lean": {
+      "sha256": "ed9f585d6c2e46b6d1c8c25da399b01dc7571f52b57ff12a59be8c611911c007",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LocalPhasePrecisionGuard.lean": {
+      "sha256": "c722597dcb3440dbae1873fcce61db19f252e8ceb61ce81e6a8bf2eece680ca6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LocalityKernels.lean": {
+      "sha256": "294118d057b36b84da28230bbde31851cef9b89a8bf5ba2a6966a0d4f62665be",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/LogTrackBareFinite.lean": {
+      "sha256": "773d94158572c2d48a921c41ce8b71ccac6c3cb77b3813daaf431c6dcbd7baca",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MagneticTraceSmall.lean": {
+      "sha256": "cbecae6202df821ec2b0d88cb78641e49b9b64a85c4b2294b5aebfc48f740974",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MarginalEscapeFinite.lean": {
+      "sha256": "919f467d9ed1e748ec457a12ada16606b9ed76d85025f7fd074b9b7d5700431c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MarkedCollisionBins.lean": {
+      "sha256": "de7facaf9c3a0c964785eba6408b89976a069ced7273496c6cbdb4bead623329",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MarkedReturnGridRigidity.lean": {
+      "sha256": "aff64e505d10f2ac46c6b9d59867613f7a2081fe02ae54f1d98e4cb853bfe1d8",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib.lean": {
+      "sha256": "1e5c65247452fd79cb186224c88b4d83a7d12c382e8b58a0ea3c04dc09dc1d90",
+      "direct_local_imports": [
+        "Bgs.Mathlib.AbelPoisson",
+        "Bgs.Mathlib.AbsorptionBound",
+        "Bgs.Mathlib.CatMap",
+        "Bgs.Mathlib.ClockCharacter",
+        "Bgs.Mathlib.ClockFloor",
+        "Bgs.Mathlib.ClockRigidity",
+        "Bgs.Mathlib.CoherenceMemory",
+        "Bgs.Mathlib.CueReference",
+        "Bgs.Mathlib.DeletedClock",
+        "Bgs.Mathlib.DigitFUP",
+        "Bgs.Mathlib.DigitFUPBinary",
+        "Bgs.Mathlib.ExactCumulants",
+        "Bgs.Mathlib.FirstReturnPulse",
+        "Bgs.Mathlib.FlatChirp",
+        "Bgs.Mathlib.FlatPerturb",
+        "Bgs.Mathlib.FlatTensor",
+        "Bgs.Mathlib.FormFactorCurve",
+        "Bgs.Mathlib.FreshPhaseAverage",
+        "Bgs.Mathlib.HardyClock",
+        "Bgs.Mathlib.HardyIdentity",
+        "Bgs.Mathlib.HardyRigidity",
+        "Bgs.Mathlib.HyperbolicEigenline",
+        "Bgs.Mathlib.LocalJetObstruction",
+        "Bgs.Mathlib.MultiradiusRigidity",
+        "Bgs.Mathlib.PairSumFactorization",
+        "Bgs.Mathlib.PeriodicPoints",
+        "Bgs.Mathlib.PhaseChannel",
+        "Bgs.Mathlib.PureLoss",
+        "Bgs.Mathlib.QuadraticResponse",
+        "Bgs.Mathlib.RadialTail",
+        "Bgs.Mathlib.ResonanceComb",
+        "Bgs.Mathlib.SineKernel",
+        "Bgs.Mathlib.TraceMobius",
+        "Bgs.Mathlib.TraceMobiusGeneral",
+        "Bgs.Mathlib.TraceReconstruction",
+        "Bgs.Mathlib.TwoClock",
+        "Bgs.Mathlib.TwoStepObstruction",
+        "Bgs.Mathlib.TwoStepVariance",
+        "Bgs.Mathlib.UniformCluster"
+      ]
+    },
+    "formalization/Bgs/Mathlib/AbelPoisson.lean": {
+      "sha256": "c783009914bf27460f505a43519d346d59ffc4784744eb5db25ebc844ef2ab0f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/AbsorptionBound.lean": {
+      "sha256": "5b6884e7997163ce7ea37818c59284bd7ef363836daf6202630be4ca725bf109",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/CatMap.lean": {
+      "sha256": "1225be59b263bb346829fa4d6a739bd1a359ffac54735550bdf10b20b5d0b3bb",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/ClockCharacter.lean": {
+      "sha256": "b095231f2fac388cb0c933ebb525d3f9ac23de0359a96eb5894b191d62321f6a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/ClockFloor.lean": {
+      "sha256": "1a5ccba272f2d03c22d574b8b3a8fcef4f4bd75bc8e76c601aac348b93baa704",
+      "direct_local_imports": [
+        "Bgs.Mathlib.AbelPoisson"
+      ]
+    },
+    "formalization/Bgs/Mathlib/ClockRigidity.lean": {
+      "sha256": "001e28f56d277db66d010de406f2181bdc3fe01c7b2bccfaa78beffc0afc2cca",
+      "direct_local_imports": [
+        "Bgs.Mathlib.ClockFloor"
+      ]
+    },
+    "formalization/Bgs/Mathlib/CoherenceMemory.lean": {
+      "sha256": "d456374bd0dafbf2d69f0a0e2847b6d73aa4f64925440277dbcb857fb62457d4",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/CueReference.lean": {
+      "sha256": "9670ec7052a0bd6d530d1bd7bd5ba9e1007a348cdb700bde1b51b6b8475bc81a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/DeletedClock.lean": {
+      "sha256": "da509d0386342a0cb5a8299e698dd96662b98fbc7bdd5c8431a4ff8bf0beb083",
+      "direct_local_imports": [
+        "Bgs.Mathlib.AbelPoisson",
+        "Bgs.Mathlib.ClockRigidity"
+      ]
+    },
+    "formalization/Bgs/Mathlib/DigitFUP.lean": {
+      "sha256": "0227aba02b0dc8a0fab8da00d5cc825c24d81eda20c77869a69bf6ba84dbe2f1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/DigitFUPBinary.lean": {
+      "sha256": "c80e7decb07f1ea0f3304da5cae739010a34b3fa8552501a8e3f1f9b3c2d4872",
+      "direct_local_imports": [
+        "Bgs.Mathlib.DigitFUP"
+      ]
+    },
+    "formalization/Bgs/Mathlib/ExactCumulants.lean": {
+      "sha256": "110d937677b7b936c7e3f48f7eace222e3516e5aec9118dd2ef7b03d7418f22f",
+      "direct_local_imports": [
+        "Bgs.Mathlib.FormFactorCurve"
+      ]
+    },
+    "formalization/Bgs/Mathlib/FirstReturnPulse.lean": {
+      "sha256": "147b8fe4dc9fc4bdb71052090158583969fecdfb1b7d04a322d59fcfe68a8209",
+      "direct_local_imports": [
+        "Bgs.Mathlib.FlatTensor"
+      ]
+    },
+    "formalization/Bgs/Mathlib/FlatChirp.lean": {
+      "sha256": "72af290b58c0d20d068fbeb0d31ce4a19740a72207082374d6cbb55682535ee0",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/FlatPerturb.lean": {
+      "sha256": "8a8e3de42cbf56c123b9880c50be404fa34a9a3701c6cdcb8820d4c809378074",
+      "direct_local_imports": [
+        "Bgs.Mathlib.FlatTensor"
+      ]
+    },
+    "formalization/Bgs/Mathlib/FlatTensor.lean": {
+      "sha256": "e422d54e2cab23d16e0ee0f509bf25ec3fe747c395009689c4bdc73ff89b3731",
+      "direct_local_imports": [
+        "Bgs.Mathlib.FlatChirp"
+      ]
+    },
+    "formalization/Bgs/Mathlib/FormFactorCurve.lean": {
+      "sha256": "7a52ce6d319d9c8acabfe2113026b1be331729b2374de6ed9d761adc3d504fb6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/FreshPhaseAverage.lean": {
+      "sha256": "60a0d901c121961e557c574c32631fc69c8e1c73b4bac118daae32f845f323fb",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/HardyClock.lean": {
+      "sha256": "96215989a0e4a7c1a6f46a26691f4bf21ff80a1d4b4c88e538c80faa2e553bf2",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/HardyIdentity.lean": {
+      "sha256": "cd197432772d13ff2e3b1d2f88d7d188a6105cd91e5f395533711c05bc447ead",
+      "direct_local_imports": [
+        "Bgs.Mathlib.HardyClock"
+      ]
+    },
+    "formalization/Bgs/Mathlib/HardyRigidity.lean": {
+      "sha256": "72a299fba8cbd629be52d7b761d927a6b0e7e077ad4ac766680b56bdaef3ee0a",
+      "direct_local_imports": [
+        "Bgs.Mathlib.ClockRigidity",
+        "Bgs.Mathlib.HardyIdentity"
+      ]
+    },
+    "formalization/Bgs/Mathlib/HyperbolicEigenline.lean": {
+      "sha256": "58be99a44055bcf13c16f19286b79bb3858727f57592c6a916506effbdfccc59",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/LocalJetObstruction.lean": {
+      "sha256": "2e4d5e761fcf0d85c4399c58fa85e664c37464d341a250000b2c62442d4d1268",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/MultiradiusRigidity.lean": {
+      "sha256": "0dcca9d6bcc9d9914c22fa3355629c4b275af6f531cc3e9a3112636f5abae741",
+      "direct_local_imports": [
+        "Bgs.Mathlib.DigitFUP"
+      ]
+    },
+    "formalization/Bgs/Mathlib/PairSumFactorization.lean": {
+      "sha256": "73da706144c6a8069caf0e479eff12276b5954f6c7f9ae846bb8af5df53b1dd9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/PeriodicPoints.lean": {
+      "sha256": "299221bfc1aab75c29070f0077bde3f17612f9c8afd96436816b46564486a00e",
+      "direct_local_imports": [
+        "Bgs.Mathlib.CatMap"
+      ]
+    },
+    "formalization/Bgs/Mathlib/PhaseChannel.lean": {
+      "sha256": "fcdd22487dd55c2ffbdfe6d542d6181ef0c02018de96bd779030a835fa497ee1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/PureLoss.lean": {
+      "sha256": "9d0d2a9ad86ed71204ebaeb67264c6265c74a3cbbe9f5f2ce05bdaead7467c5e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/QuadraticResponse.lean": {
+      "sha256": "52323c10136de45df938af547f2dc01ac894a0f8cfbfe12d3cc0b5c226d21050",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/RadialTail.lean": {
+      "sha256": "01f8fc91bd8c9543f6360856245975cfa25f97de08bd94a26356b5f1e486d4fb",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/ResonanceComb.lean": {
+      "sha256": "e137a256470b58deab4b5808fcd74fab367006624a44b4e513dd3935df947041",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/SineKernel.lean": {
+      "sha256": "2d64b6f91665782ca010b4927a8b355622f36b6026e6d6ac003b37a937c3587c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/TraceMobius.lean": {
+      "sha256": "fb198b6a2a45e0ae12483a4e36e3ad01e3c98de1a77f1b6171e8e80b90d0ebfb",
+      "direct_local_imports": [
+        "Bgs.Mathlib.TwoClock"
+      ]
+    },
+    "formalization/Bgs/Mathlib/TraceMobiusGeneral.lean": {
+      "sha256": "9da65389b3f8b6aeeff3e763a5285287b1307ba5b844593c553c24c4e0637f19",
+      "direct_local_imports": [
+        "Bgs.Mathlib.TraceMobius"
+      ]
+    },
+    "formalization/Bgs/Mathlib/TraceReconstruction.lean": {
+      "sha256": "4da97ed7ac30cf61445c1453ce4ef6389d4f226f0e6a618a1875fd9f50fcffe9",
+      "direct_local_imports": [
+        "Bgs.Mathlib.AbelPoisson"
+      ]
+    },
+    "formalization/Bgs/Mathlib/TwoClock.lean": {
+      "sha256": "648366d8bdffbbba375d5407d722fc565e1dbc1143bd2046c2ff0587fe54bf31",
+      "direct_local_imports": [
+        "Bgs.Mathlib.AbelPoisson",
+        "Bgs.Mathlib.CueReference"
+      ]
+    },
+    "formalization/Bgs/Mathlib/TwoStepObstruction.lean": {
+      "sha256": "942848533c7bddb7ed7482b385040f164e9656e6b382042e6ce2a944b9bef7fe",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/TwoStepVariance.lean": {
+      "sha256": "0b8ed6972b54732bb8a21e30053bfb376a9537cc9820fe4f1c2aaff95a7c6b84",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Mathlib/UniformCluster.lean": {
+      "sha256": "401e4dd3de78397e36daa87b0ba05de9a229c2d9b963ce77ca3c279e6245c313",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MaxRadialStationaryFinite.lean": {
+      "sha256": "db211908fd3b13c2e4fd6f643930f859d847e4490ff54274bf132b6a2b8018a6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MesoscopicPhaseVelocityGuard.lean": {
+      "sha256": "9af99722f70e26a57fa046e2602e3e2964843226439288f783d75d11ba8ae31a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MidpointHolonomyGuard.lean": {
+      "sha256": "8026ca8ca844bda6496ab9cb7bbf8988c5a58b039cc1bc446ba8cba6d61adbc0",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MixedCycleEntropy.lean": {
+      "sha256": "160e5420b8fe75e7b627e89bd943044523b452318efbc79c101d7834367a5050",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MixedFejerStochasticFinite.lean": {
+      "sha256": "9116e6d2a04fa706c8ac8851e4d96b810805646d4e3e264c488742c9509c5986",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MomentumPhaseCue.lean": {
+      "sha256": "f194d7aee56743d037b03510bb9668b613faa94e5f725f2fd71b96571c9cb410",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MonomialNativePolarizationFinite.lean": {
+      "sha256": "432f11024df6b4f0b481230ec4e274249e1ca3e35aaf649bba338140ee14da56",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MovingApertureExcursionFinite.lean": {
+      "sha256": "eaff11e7feaa6e082ac511f5fde41ff219ff5fc228d48ea66f3fd4270f3b51b0",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MovingMonomialCollisionFinite.lean": {
+      "sha256": "8cc2ad6ef10d3a9789eafe7a7a849540e60ba928257927d7b816e2e572ec0b27",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/MultiArcQuotientFinite.lean": {
+      "sha256": "22af4f239cbda6c34c2ed7a7268bcee063c724c4e1d7221479d8429a01e772a0",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Native41PowerFiniteWindow.lean": {
+      "sha256": "238f93b2bf2e8acf346b91adca63bd890cb1a819f98223de381005d7c6467739",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeAdjacentCoherentGuard.lean": {
+      "sha256": "672c27a5d19164fda37e920e39848a9d026031a1272b72ebdb9ba182f93fccba",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeAlgebraicParameterRigidityGuard.lean": {
+      "sha256": "ed3080f8953a26b84b421ef2a251bf61f55227f872d3931fa486260675f86bd5",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeAllClockWeylEscapeFinite.lean": {
+      "sha256": "a66f44654052f593f4836df121fb2986712eb8dd908f91ca8d943ff9333c1803",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeAllPowerWeylStabilizerGuard.lean": {
+      "sha256": "b9ee349d17ced59e49039e62722108ab979326688ab17d738bdfa07925982815",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeAllTimesThreeCutGuard.lean": {
+      "sha256": "574165aa2becd8d9a7bba9dc63bdb7a14f4f557ee6a7ff164f7b89266dadec7e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeAnchoredContactGuard.lean": {
+      "sha256": "7da30b1ae3bec2e07d7c72bb1879eefc8d9b56c6920ca6394a6116d86dcecb13",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeAnisotropicForceGuard.lean": {
+      "sha256": "ed67729823658be04e35e816a8215fcb6eb07f144e74b855a0f907742971a37d",
+      "direct_local_imports": [
+        "Bgs.PrimitiveEdgeFourierVariance"
+      ]
+    },
+    "formalization/Bgs/NativeApGrowingGateGuard.lean": {
+      "sha256": "ee7674dfecc0d8084d35913ca3b88632a67c29febb9dfd69c4fd147c218252b6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeApRelinkGuard.lean": {
+      "sha256": "608d18937ad5092f3b5bb93045aa6c790ba445eaec2b99c62a6f5daf5c570d7e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeArithmeticConditioningFinite.lean": {
+      "sha256": "e7bd88a399a2938fe78fe1de4252b5fd4099dcfcce0d84dd689b46d4f893371b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeBalancedCycleGuard.lean": {
+      "sha256": "896e75d5e102498b9581be19bb2edcd845fa2c01a65c48d5494004912751bf08",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeBalancedMomentsGuard.lean": {
+      "sha256": "1ddb5f9f1e478c01e6d3915b5c96dbf1698eb2f00c40dbbf226f0ae6b83fd6cf",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeBandDeficitGuard.lean": {
+      "sha256": "d7fd23ba4a9bd8cd329c6b3fe0438db87b0123b01c94f142fff09aca49c4ae4c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeBandTailsGuard.lean": {
+      "sha256": "85e030615bed9133b8b7d22afa8e06cff51d217e4e95f96dc14077e089f7c168",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeBareComplementTransportGuard.lean": {
+      "sha256": "a0bf3e03571e1e24129df4f1e23cc0232051017abe031226297aba40bd102f34",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeBlochMomentGuard.lean": {
+      "sha256": "17916d98955b99b772659eacda760b9f6fefd04f9ea5766a19447d2bf0c56336",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeBlockWardGuard.lean": {
+      "sha256": "12e6b1df60598342fade93805e674137d8041ff769db1f1fc04bdab069673fec",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeBoundedSchmidtFinite.lean": {
+      "sha256": "2dad7540760c21893b33ac264f3ba8e4184106fce989b8faf876cbeb9ab688bf",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeBridgeAndClockFinite.lean": {
+      "sha256": "7750a2fbd065146c05fa9c65ff6fd3b319aebdf43a2076fdd5fbe68cd9686d24",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeBridgeDlrVoidFinite.lean": {
+      "sha256": "5f7ce2531c818211aad43e2cb742f7a1deeb5daebb877bb7bad7e5bcda9a5a0a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeBridgeDppFinite.lean": {
+      "sha256": "0d7ceb208338131ad6c3ff5365e403610c4f0f35e37fc7079c647c23dc8724cd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeCanonicalBandStatement.lean": {
+      "sha256": "3426b7967b024f17565b5fde7c4a50709d301cd573c93508f5aa4f9a2af0e3e1",
+      "direct_local_imports": [
+        "Bgs.TraceStatement"
+      ]
+    },
+    "formalization/Bgs/NativeCanonicalComparableRelinkingGuard.lean": {
+      "sha256": "cd9a4281ebb51a5d46c433937cd7bcf91bce2197e514dea5eacfa6bf50e6823d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeCanonicalThreePortAllRatiosGuard.lean": {
+      "sha256": "a7add60c5cedc14e0acdd90c9afad9e72938dd4273326a4ae02d8bcbca971167",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeCatLatticeIndependence.lean": {
+      "sha256": "3f5410e1e952376f20367b1f9c478e01d244ee8a2fd146c486b60d0a9d7daa74",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeCentralTemporalFinite.lean": {
+      "sha256": "c0af49a60d0bfca8793239a7a1459c01ef1083b5f5aecb7b0ada70e851da851c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeChargeHistogramGuard.lean": {
+      "sha256": "ae4f0d90c91c590294a48d2c6fdd563116e4d866cc844c371447d0b3b760c6b5",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeChargedCosetFinite.lean": {
+      "sha256": "6936f5012ff0f704339e349d2c0ef1d62e157e84682cfd75f9ff1a4889ad4bd1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeCleanHighPowerFinite.lean": {
+      "sha256": "0f371633e205c5ed175b8d1e0d68276bd0cd09e2a7465c379e609c35017089a1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeCleanTwentyOneFinite.lean": {
+      "sha256": "acbc10138433e6305b9a66664e73d487a40fa386b32505ab73036109e3b8b6c1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeCoarseBinPartition.lean": {
+      "sha256": "bff89ea43660461150c40717eca9975d107b03317795c24bba240ea9aa0bea20",
+      "direct_local_imports": [
+        "Bgs.AnalyticLabelPartition"
+      ]
+    },
+    "formalization/Bgs/NativeComovingPlateauGuard.lean": {
+      "sha256": "b4a0dec51d1d3b4b02705ecc886667ce32c3e359c82a0e85e1efa3296e0c5357",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeConditionalProductSums.lean": {
+      "sha256": "fee2ef4c83d721a1cdb6d51b47ad212aff89ac19e5f0dd1b0b14191a8770e857",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeConstrainedGreenArcGuard.lean": {
+      "sha256": "6438c45abe3bfe418f9dab581114a6f1ab246c9cf5c57f3595e32b84b3e6ecaf",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeContactForestGuard.lean": {
+      "sha256": "c73359d9b6cfc8b77229513ea291c5eb88172df4ad58a9496f9ba671890d22d3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeContourDiameterFinite.lean": {
+      "sha256": "597df124302e4491bf89f13d1321e8a8dd7c9588b798f8c2b7abb7903601aa1c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeCoordinateRigidityGuard.lean": {
+      "sha256": "eb08e858e0c8bb8111ed258ac67ad78aa8a8f52af7686f3a3327faa9c663d3d9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeCouplingTracePerturbation.lean": {
+      "sha256": "a63084a1d7d0de5e17f2334d6468e846576866ba556b18f0ff4f648cfc819a69",
+      "direct_local_imports": [
+        "Bgs.Mathlib.FlatPerturb"
+      ]
+    },
+    "formalization/Bgs/NativeCriticalShellGuard.lean": {
+      "sha256": "36198b84a23dee67c8991d54eacd4ca5728b61d4589b5c2db9a9d4ee02b1843b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeCriticalShortGapGuard.lean": {
+      "sha256": "bde9138e024b14aa805c85b6c3e50941c82074e6e5fcccd0a2fbfd261d17f98d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeCyclicLocalRepeatGuard.lean": {
+      "sha256": "372de76abb0153c6824298e37522b27f2825c24cc4a1ab77ef43f51d4e718b9e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeCyclotomicDephasingSharpnessGuard.lean": {
+      "sha256": "1ed596e98aa0fe9e6a5ee6fc0843c65cccfc45013b74e97ca9274471e3aff009",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeDensePhaseActionGuard.lean": {
+      "sha256": "1272c0349b8d9d688aff2446277d61646a804bcdf0e5e0989b0b229c1488f2be",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeDensePositionMaskGuard.lean": {
+      "sha256": "3e08ca789ff44a5316892a322685316b03116929091bbab58929be6edd7b8b95",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeDenseSphereFinite.lean": {
+      "sha256": "48ca1a0d683c1aa132da14ff6adb55be451bcd8a2e40c9ecfbb4514c071c3f87",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeDihedralResonance.lean": {
+      "sha256": "f9088c39c60ee1c4d9e79dab1a405b77dd7f5f102a7a865fff0d6ddad28d5b91",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeDiscriminantBandGuard.lean": {
+      "sha256": "390d53b5ce44213661cc7da29c1b0fc29f6d96726de1169bd048dfcda3b88fcf",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeDisjointRenewalGuard.lean": {
+      "sha256": "5ed16a25e0a720b6c729852bf342a66ad030fb563eefa8be12b89d23a3eaa891",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeDressedCombGuard.lean": {
+      "sha256": "70d02ac49b8398b371b68c1d551ccc69d7d52f834f81076668a3e273e5498c78",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeDyadicClockIntersectionFinite.lean": {
+      "sha256": "59cda28d67e0135dc19b1f786d8224931879801571372a82749e73167ada6515",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeEffectiveProfileArithmetic.lean": {
+      "sha256": "76dd830be4c7cba0cc48ba2503332252cbaabd7b84c77b7f36b80b464f4c261a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeEvenChargeGuard.lean": {
+      "sha256": "de0f9f97b1bdfea71cc1febf97dda2818963edbb5944b91e55af1acfeb7fc6b9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeEvenWindingGapFinite.lean": {
+      "sha256": "3095d28353d31cb98cfae5a6522be56a1d07a48664194547cb8154ce852c165e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeExactFiniteRelinkingPhaseGuard.lean": {
+      "sha256": "eddeb88242701de66aeb9ddeeeb3182c36a936fd9158b90ebd5b12e1f66c5e33",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFGRGraphGuard.lean": {
+      "sha256": "76e046aed65d37b2834eb454b9b8d359cac6ba7cad8d87309d25e5a5a9362ae6",
+      "direct_local_imports": [
+        "Bgs.PrimitiveEdgeFourierVariance"
+      ]
+    },
+    "formalization/Bgs/NativeFGRHyperbolicFourierUncertaintyGuard.lean": {
+      "sha256": "fb3fd6b61696e2ec1375b901f1a7912ab8d7e08102a650540f51629f7856f489",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFGRIndependentBudgetGuard.lean": {
+      "sha256": "5a8b8aad45c9e8f5a695a031c770688c03c7d67f69836f2160ce1c323abdd8a5",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFGRPhaseAlignmentGuard.lean": {
+      "sha256": "2890204fbc8d1afadbfa251564c560919ac94dda8345bf66d3a52a73620ad3b6",
+      "direct_local_imports": [
+        "Bgs.PrimitiveEdgeFourierVariance"
+      ]
+    },
+    "formalization/Bgs/NativeFGRRelativeWindowGuard.lean": {
+      "sha256": "03b5eebb90967356d41b8282026f49d21ec5ef8b9cb4aed7a55426b4842a9455",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFGRSharpAxisGuard.lean": {
+      "sha256": "086422dfc7f8a52f2852f29c8c729af4687bed8d19899cae3557eeb8aef14e47",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFGRTwistedResolventGuard.lean": {
+      "sha256": "23a0e9ec1ad2978817ad01d0008bd8b5d19c1d9518499dffa57954ac6c5e8609",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFactorialBreakResidueGuard.lean": {
+      "sha256": "91837e14cbac0298932066d906fe9b6da2e8b33c3cd67129947e670f035788d8",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFarClockScaleGuard.lean": {
+      "sha256": "c42cb9e11792e236ded76f4be5cc9681a57fe9e8d18684aad190a7b52615df37",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFarPlateauGuard.lean": {
+      "sha256": "11bb64c50b50812e7a2810be8d1b86165f7161dc93b6f6c5973b1ca8c4e731ce",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFinitePackingPower.lean": {
+      "sha256": "5c8474d9458075503362e320d2a58134c412361b125b4e35e14d298fdd0c2951",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFirstEnergyNearMeshGuard.lean": {
+      "sha256": "29190f42526ea5ffd775e06505bc756c908fe8e04cfa77992c1fbadcbe73977d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFirstReturnWardGuard.lean": {
+      "sha256": "f8072249dbe4b7745500acf9da033c1e099f1a32e23c0050b3e6e21f92c423ab",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFirstShellSchurGuard.lean": {
+      "sha256": "edff3a56cff34929a115c3ce250db659a14d27f461d524657b7088a9859d7726",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFirstUnequalShellGuard.lean": {
+      "sha256": "cf6a4ab88a74c0d8f41e647e1476b0d4623252ebf5d12e999ffee6b024eef94e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFixedPhysicalCouplingInverseFinite.lean": {
+      "sha256": "de647c80aa4c27684a6fa87dc9d2058cfd1330013194381f007664e0c0c6b206",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFourFibreHomometryGuard.lean": {
+      "sha256": "9b49862f6ec1cb46e278b6b0b327d3ee91e43730284a614b7f471a51a30932a9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFourSheetLaw.lean": {
+      "sha256": "e0421a9a5a00660c983cc8b00e3066dfeb5b5fdfb321186ac8c28ead6d107971",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFreeTimeApertureGuard.lean": {
+      "sha256": "b1311589be3dde2adca301d3b0f9db7def82195436f32a5311ed7e8e060e8bc7",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFullHardThreePortGuard.lean": {
+      "sha256": "b9b344f078dbde3515e17fa015ce6e5d0a4da329bfa34e9eaa1be75845ab4f7a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFullPositionFrameGuard.lean": {
+      "sha256": "6f9549311d23117cad5441bb16381abe79432513de3306daa6fb38c0313b2175",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeFullSymmetricWallFinite.lean": {
+      "sha256": "34fb48c1a99cfbd21275389c12093c58d7ec7ca246f08114fc5409770a99fa5a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeGaborAbsolute.lean": {
+      "sha256": "b35715b02a2d46628b7c7af29357762a04913f1f4087ac09fb3da75b4d74ce3a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeGaborShadowGuard.lean": {
+      "sha256": "d05487fb9d2188b2436092e14a729aa272d8ec213f1058a817433fd5a2bff633",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeGaussIntegralGuard.lean": {
+      "sha256": "d8d0ed19375f9cc4884357d3aa9134c76634bca4010267968cf512d8c52605b4",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeGeoPlanckTubeGuard.lean": {
+      "sha256": "548d7b53d8a9f1a1f69b4cf30346fe149755df64d6dd897dd8b5f649f9a924f0",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeGinibreMatchingGuard.lean": {
+      "sha256": "622611cde6bdc647de8774677a4e01c3858b649f1da800f703c31902c091133e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeGlobalOddLevelShiftGuard.lean": {
+      "sha256": "a08485572da369beee09dd581651c2b2f13fb2a5adcf0073651507702a97814e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeGreenSurvivalFinite.lean": {
+      "sha256": "8b65b570f7520429c23f358feedc259d0258676735f041649583669397233088",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeGridPartnerMargins.lean": {
+      "sha256": "728ccd5cacc7e928e196a641ecc4c671ab46d626b2de736ff107d5ffdd89ea66",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeHalfTranslationPressureGuard.lean": {
+      "sha256": "c5f511c3608ab7233530cd85fde48b1ce4b38587f44461f86a5ca2bb113ffbae",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeHardLastWallIntegerGuard.lean": {
+      "sha256": "8dc7b664ef217043ad9ff053af7d1bde5bd9dbd96afa0e97bb78697a8ade891c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeHardMonitorPressureRankFinite.lean": {
+      "sha256": "f53362febc78baa488f142d8bb87a2dc83220504598ad268c2c7c5b81562b8d8",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeHardThinShellOrderOneGuard.lean": {
+      "sha256": "67119db1cba100b253e052745babc1211cf593548565ccdd35c667d6097581da",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeHardThreePortFixedRadiusGuard.lean": {
+      "sha256": "0f6517d04da9777761dc034fc017f3eaaaf1f395fa7bc8f755abbdf435eb31bf",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeHeisenbergWeakBondGuard.lean": {
+      "sha256": "2830e5149fb2225d34ee57c4c6b2724c083a2e911b85de610d098da971bc6e44",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeHighChargePowerGuard.lean": {
+      "sha256": "e0e3a9c11eb266827421d2c0a3c6d0c727125aa5925b8ebefa8a6fcce47e5898",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeHighOrderFlatActionGuard.lean": {
+      "sha256": "c5bf641eed71e1647f2d4dc561fe46f45e4ebd50739e62f99680d3b6773b49e6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeHistogramJointSaddleGuard.lean": {
+      "sha256": "6134bbb4da4df068a3d679c7e91afbcf49ab1c23f710d79193186a99e024d9a6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeHolonomyParityGuard.lean": {
+      "sha256": "1f4f72923e570d4bb76044ae1d4a1164f0814b135aca55c00042962d49fc7510",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeHomoclinicConditionalFinite.lean": {
+      "sha256": "f3d03379f78aa57a28fead0a4f3781f33ea1a738d98b79ba1aa4e490b5214354",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeHomoclinicNetFinite.lean": {
+      "sha256": "83401f823b0f7d0c9b5f6bee2d6fb2f872a3764259d22a93b9bde7d522ae754e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeIdentifiedPathSchurGuard.lean": {
+      "sha256": "b6e26fa25e0af0726f4516c079d28d95a73bc45932880cc6e0cb52117cf94d9e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeInterleavedWindingGuard.lean": {
+      "sha256": "2344f8f97a2a7308c8cd881a7fdee2edbf58ffb0ecca94267484831c66762fdc",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeIntrinsicCellGuard.lean": {
+      "sha256": "21471899610f16f4727d57b690fcff56a038ceb9ba2d1108a3978982be4cac11",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeJointLateMomentFinite.lean": {
+      "sha256": "3e6a420ed18f37d3c96879430b590cbb8fb6c8d9c4ec49e709b938f8330dd381",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeJointPFieldFinite.lean": {
+      "sha256": "926320e350ea9ee4ddd899aef888c5999854fedceae93a64567814f64533b873",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeLacunaryContactGuard.lean": {
+      "sha256": "5bfcd88e12f652c0c36fb908c3abcac464ac032324445217a7c7b98e5bcc82c9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeLargeBetaEscapeFinite.lean": {
+      "sha256": "d13c7a01063d4e54383f6715a3fa9138686dd838bd5f709a1a8c357c0aa0fc48",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeLiteralJointPhaseLatticeGuard.lean": {
+      "sha256": "e52227d8ccb48c6b97ac4ad8a1393562faa6e31d6cd22b24f9e1893304b090ba",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeLiteralShellCalibrationGuard.lean": {
+      "sha256": "c79471ff50edbdfca74351a271a810c0ccc92116f6fcc95f3ccb5aa3caa09720",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeLiteralTraceSupportRecurrenceGuard.lean": {
+      "sha256": "9d04358b53e454686f6d0f9977e5702e2b866c2b010aa9d6864b81261d90218d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean": {
+      "sha256": "df2e317fef3430b7e7a3cbca447109eed7a92316bee9b8c32cd0fcd11b04f810",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeLogarithmicNonpairPacketFilterFinite.lean": {
+      "sha256": "d17c19917bbf554f2fce7ee2b3eab44e2c530ef1771a9bea3a7f2f072faf7eca",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeLogarithmicPacketFilterCompanionsFinite.lean": {
+      "sha256": "011c165f8ee524405e875bf3357b312edae06bf9592ab3ba5c6a38c6575dd37b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeLongClockGaussianGuard.lean": {
+      "sha256": "df6bf479f89f6c30279b4c4e4e521088e5b78da10bd30958e1ced190baa5b603",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeMacroscopicCoarseCommutantGuard.lean": {
+      "sha256": "1ea0cf1e3e0abb9505a5c7e695aef641fc9970e2f51cb4bfd2fa8bfae498b05b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeMarkedLogFrameGuard.lean": {
+      "sha256": "5478e33f63390f542bd5ba446fa82cf6dd82cc6eb47c5c178572d96f5a241adc",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeMarkedWordGramGuard.lean": {
+      "sha256": "b9405930f49e5505f45214c61fde5ad9ad3146f3d1745a5e700d3feaa1cbccc3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeMatchedLoopFactorization.lean": {
+      "sha256": "24f2dd25cf52e0bbdacd334037a49db27db5cac63ca7ed003fcd76ee55725eb6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeMaximalDisjointGuard.lean": {
+      "sha256": "22c7a14da60ebd3df9f26bb346cd138ee0344bc55a08b9662973a3001f91ce10",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeMixedCarryFinite.lean": {
+      "sha256": "f680460e5c5f64358bce5b55c20b70864e3e7b649d9fdd316c122fd6e524d88b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeMixedClockSeamGuard.lean": {
+      "sha256": "70da17dafe4339c59e9af66a496d24a57d4bd23c5807536a4c12fb72604bedac",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeMixedReturnFiniteGuard.lean": {
+      "sha256": "e29645156f5f9b936db5abff6a7b5e8fa7073a356b68f58c90b6f8ffbb6a0178",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeMultiHoleShellGuard.lean": {
+      "sha256": "8b2f215ff2bfafb55d289c50a1bbbbb090f00b264ac7d684d8227dee10c0b7a3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeMultisetSectorGuard.lean": {
+      "sha256": "f8ddb1327853762ae65da18568e89157d341ac6cb52c540ed348f70cfd077a8f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeNoUnitChargeGuard.lean": {
+      "sha256": "9411ef04f0b0a866bc47161ad0c9a81ce3da63b048b0de48f30e6d3c65abd84b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeNonpairLeafPorosityFinite.lean": {
+      "sha256": "d3bebc1928dde879e301cafdb03ebe5437d13b3a3320c419e7f725ece8e748dd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeNormalFormFiniteKernels.lean": {
+      "sha256": "2da962995e17ab6e50e158e0fea48c30ab3aea36097d5ebe3cba1755af8ca108",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeOccupationRampGuard.lean": {
+      "sha256": "881ff30f03188a92ae7400de50f0c5fe4d2f6ebcf814860645d2cb7a094d06ee",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeOffsetGrading.lean": {
+      "sha256": "6b835739dfe95487c3fea5a6de588089737323c67b0a2f1bf001e3b8dcda04b1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeOpenSpectrumGuard.lean": {
+      "sha256": "b09f7b6c8fcc68005f3fec49bca2657866c3320dbec27ad2b5821de554789669",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeOrderedArrivalGuard.lean": {
+      "sha256": "46543cffc24fe82bae151250ee977a3a1e7c34952f94462ae167dc12dbf9aa4a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeOrderedAverageGapGuard.lean": {
+      "sha256": "764a61f58f0403139901af4a8890c172d64666b2916bbc8f9b2438458117af72",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeOrderedCoarsePacketGuard.lean": {
+      "sha256": "969267b1d4bf003ad4f572b86a3221c18a94dd9ced8f009a1b81dfa7f72a1745",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePairClockWindowFinite.lean": {
+      "sha256": "da62d2b44e4e8a8ebce1e4f0d7bd53273fe4814bc7c8a64b60fe3d28018953f3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePartialCubicGuard.lean": {
+      "sha256": "0f2b35da31cd91c05e0bbb046ff897915d62e751d8f4a6db0bf36d4ba61945cb",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePartialQuadratureGuard.lean": {
+      "sha256": "fdd5e521001e3cb77310c134733cbfbca4fc36ff2f71754b7ff4235129c2956a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePellAuxiliaryLifting.lean": {
+      "sha256": "259c6e14466be4e85538063e7ca3071ce46ac5a85af09b023e3080f67778edba",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePeriodicConvolutionL1.lean": {
+      "sha256": "ea78b9fc8ef8d485470b30b2a2ecb905575336f9e5c39cec587b6efe01237b82",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedAllPowerReflectionGuard.lean": {
+      "sha256": "6d7557b839c24ab291f5836c4fde76782aea6adfc4b7644a66d74714d957b983",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedArbitraryTripleGuard.lean": {
+      "sha256": "8adfcdf821660e840660fb14e66bea4042b9bf3c5e08aa00a47dbd58bef3b9b3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedCayleyPairGuard.lean": {
+      "sha256": "79e4c1ef773a38ba9e5ed41c05f18a7cbba90b6da120fe5de5481f3b9c7ab85c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedCorrectedTraceGuard.lean": {
+      "sha256": "55f1d1eb21c5de749c80bdb3deb24323dbf65aebde41f5233f90027bca9cadc6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedCriticalSparsityGuard.lean": {
+      "sha256": "8390dff78f0282f85aeeabfab4d14464274092cdee1f568f12de40c73bd52b1e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedFermionicProfileGuard.lean": {
+      "sha256": "4ee0f07554fdc7d9928499ad05b5126f50712175f54fd365b571cd63e2702262",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedFineAnchoredGuard.lean": {
+      "sha256": "679e1b55a1b84376e9861f9c9087c8ddfa0a0c84254f4c360663a0a2416e646a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedKilledConeGuard.lean": {
+      "sha256": "f821aecc51ffcf79bca98b5f51936ca1d258705fff11c217c48116ce70345e70",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedMonitoredStabilityGuard.lean": {
+      "sha256": "259cfc07bd7b61745597c76d320aa42740aa5cd01d08982673728a13722b7ec6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedOpenSlabGuard.lean": {
+      "sha256": "13ce30dc8ab33e4d8fbf8be7b7569594db582501419451cae078fd4f262e7fa0",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedRelativeChannelGuard.lean": {
+      "sha256": "b6e8a87f244955bbc9a25a0f476550b3b5760c2bcb28d2dd7df5e553c411088a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedRelativeDeckGuard.lean": {
+      "sha256": "963a6e4c93036da0cd2ed5534b2a0d8c4c3243551699e164fbbead62daafd7aa",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedReturnChannelGuard.lean": {
+      "sha256": "8ff8eba8b1b546f812d2636bc3128720c136984413bd3b98c7701e053f346243",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedSharpSlabGuard.lean": {
+      "sha256": "be004065ebad3acd23f0f6f89bd52e060d061831b9134bee356e5c2ea3aaf3a8",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedSingletonWordHoleGuard.lean": {
+      "sha256": "192d1d7de37582ea3e28f1e4ca6bf8727308a5987d2690cffdaf7036d133fab8",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePinnedThreeChartGuard.lean": {
+      "sha256": "d1675ee7072ba35d5d4429bef653b2231f7f997616fbda6b9fd4b6fe338d6a91",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePlateauLogInverseGuard.lean": {
+      "sha256": "224da0963984d80c5eb22f10cc2cef5ba81f6dcce6afac2521474b7cfabb9485",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePlateauTransportGuard.lean": {
+      "sha256": "9f1a544c8cbbc3f5b7eda74bd6798af70689f169b5396c601ffaf5d408f018d5",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePositionBlockGuard.lean": {
+      "sha256": "9e35a8a51b9d8df1e975b25d491c7875ee9aceac8182b93c3d41116482e0afa4",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePositionEntropyGuard.lean": {
+      "sha256": "606a47bff851189aecf4d0ce427758768d41b3d604c9bbe04366f15d8c0e18d6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePrimeExtremeGuard.lean": {
+      "sha256": "6e668e04d32bfa4cef18f632a2d57a295c3eeecd0ff6de7466c67062475cbc17",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePrimitiveCollectiveChargeFinite.lean": {
+      "sha256": "4f479a7231dc287b285a317cfa4e481b543e0a43605c439b48cd6eaee5186ad3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativePrincipalArcResetGuard.lean": {
+      "sha256": "589ab980c451887a50fef262330c78dc6ecab493da6bc5e92c899651ed8e30b5",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeProductCentralizerFinite.lean": {
+      "sha256": "c2f0cdc89759b469f7d7d8a9497c3d2c1bc48aee4be9ae58b60f293a39bbf6ae",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeProjectiveAnchorFinite.lean": {
+      "sha256": "51db355ec10622806c5a32c2bf89e08535524f88d6d41444384fc11e03cfd349",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeProtectedLiftDensityGuard.lean": {
+      "sha256": "f1ab404f7c643ad462ee19a10d4e8340898605ea2990e70dc43d1d77a0dfd30d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeProtectedMixedTraceGuard.lean": {
+      "sha256": "befa45bfcb84790146db09af94606b47352146cc1f820c38e4472582b596f4db",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeQHalfResidueFinite.lean": {
+      "sha256": "996b8de5973a55a73c06d3839293b63618b8ba1b3c27bf5968693502a6d2405f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeQuadraticCompressionFinite.lean": {
+      "sha256": "9703f8e11bbbf260ccbf20d41503ffc1dd2e4c6f5a0349c69dd0150e8354f6b8",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeQuadraticQuarticGuard.lean": {
+      "sha256": "adf0d31b906b51e7cf202432311136aa5bc60f5b709fd947d79747c2d2cefdcf",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeQuadraticShadowSchmidtFinite.lean": {
+      "sha256": "ff722447820ae814753a34429f84ea7f7df76fde546b079ab12b3955bdccaa20",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeQuantitativeSchmidtFinite.lean": {
+      "sha256": "faa7afe14e4df5b40451509f6f4167b837d4b4a2bfb1b6badb4c246c4678223c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeQuantumNonpairJoiningFinite.lean": {
+      "sha256": "c2bfe6e39b097aaacdae4b8f5b8234f91e208ddc793395d4448b13f9221f70b8",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeRadialParityGuard.lean": {
+      "sha256": "665a83e6333736cba48a0870497dc24189474f6173473c08a8cfc904e7a39847",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeRankOnePhasePin.lean": {
+      "sha256": "0076e42c93cb2e44704556eb24c053385f876229c11ee372691a4dee9a851eef",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeRawPrefixGuard.lean": {
+      "sha256": "319a2108a49e133d3f3a03564d6337bdd006d9ab75ae8bc45d8570d167a15b95",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeRecurrenceUnionCombinatorics.lean": {
+      "sha256": "7dc62c826620778450669b3e9f707cfba0c1e5cb192f84a30e570fe227b41cfd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeRecurrentMeshMomentGuard.lean": {
+      "sha256": "f2a0fb31ab13c19b434fbff4be38be9990431f15ac830dbeaef418625f5a0fdc",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeRelativePlateauGuard.lean": {
+      "sha256": "7f5730aa8ef4bc00852036cf447a9a70bf8b9324fb73326c3d722bd976abf03c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeResolventTransportGuard.lean": {
+      "sha256": "323a6d63ebc57b6870310f8d4541a24fe9a9346f87bfce7362788b39f3354649",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeReturnBandGuard.lean": {
+      "sha256": "bc081a490d1ff0f8141f6a773de4c7e376d463caa40ee4ae3065d691df9ead05",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeReturnConvolutionGuard.lean": {
+      "sha256": "e6763250277a5fd000bf2c1d9b081526e5eda57dfd336e176b71ee700eb0c241",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeReversalCoincidenceGuard.lean": {
+      "sha256": "bf43a6e69a08e67a857bd4b6bede5cce2d694cfa9cde7433e7d2c7c36f66a86e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeReverseCrossoverGuard.lean": {
+      "sha256": "de79e89193df375db3aa97d7cb319cd2671a783be897e15cf82d0be4a512fdc2",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeRotationMeetingGuard.lean": {
+      "sha256": "cddb98bfba67a706e7f3d49dd18ee3e1f807fe28419cac4f01d9f4dad3e642b7",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeRoughPositivePacketGuard.lean": {
+      "sha256": "9464dadbdabb27434883fce70a3c8e0d3237816aa102ced2ce9c7f73281aa929",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeScalarDeckSymmetryFinite.lean": {
+      "sha256": "059367918d343e19ec74f85c5a5804d31ed188f1ed3afd0891bfd3b7ff8db5f7",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSecondClockDephasingGuard.lean": {
+      "sha256": "391e8c1887d4f68f4574b2ace1dda757f40e6290fd1efafab74a53956e5d314c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSecondClockFiltrationGuard.lean": {
+      "sha256": "9d6b246b9b2771335d5cd34c724581db09aa5128eeefd3d3a41c19934a8c4edd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSeparatedOneStepLinearFinite.lean": {
+      "sha256": "786c93cb1f5e271dafdcf97e20a9a0a79c231c647f2a2e47a7b774bc022e9928",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSevenCodeGrammar.lean": {
+      "sha256": "4bc7567b1c5d34b3008468e8b0838f564e1e756ed3f3877f649c3fd147dbd708",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSevenCotangentSignsGuard.lean": {
+      "sha256": "169f21080742440142dcbf95e471d579ab11b122e7411153865ffff276b16935",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSevenProtectedTurn.lean": {
+      "sha256": "f1d41328182697ae321c707560093a6ce4c772efbe3034ed1763ae766a974194",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSevenReflectionReduction.lean": {
+      "sha256": "30260c02f3ace986c8d9d588efd2cf78626deb612d5475026b54720e80e68a85",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeShadowMonodromyGuard.lean": {
+      "sha256": "b4d0281e9b7c50eebfb56c51c320292fbe23acca131b5e7f6532ef4df941ac63",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeShadowedSchmidtPellFinite.lean": {
+      "sha256": "80e6e01823fd2259b871fa772009d94791cc6a830476f09bd6753a545f5fdb94",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSharpItineraryGuard.lean": {
+      "sha256": "4ab17a32d3a1e419d39111a058b19b68dfddcbba4114ebb895564219d5f8abc1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeShortBlockRankGuard.lean": {
+      "sha256": "f52e4106a08442aed2bc8bdf6862d3eb50204e182a303f3a0834ed7075ced182",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeShortClockSupertraceFinite.lean": {
+      "sha256": "b41243f5a120b6f6412d8e7bed9467b34c4a5de7e9c1fd5fe94c6894bfa47e89",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeShortImbalanceSignedSectorGuard.lean": {
+      "sha256": "fe6c9153f90e75d6ced2062db685c1a08b67b7aa8f1c69ae4fe209e0242ee942",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeShortLinkSectionGuard.lean": {
+      "sha256": "b40e76abe5d96d6c26d913dc6889a129fad9e0d9c60be280dc48b626bd861c0a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSignedSoftBinGuard.lean": {
+      "sha256": "a1775434f7037c8227857a64e96124a3097e7814da66863312b0df2abc3b8e04",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSingletonMetricArithmetic.lean": {
+      "sha256": "747ab7886e5025c8a81d4d8f8c388989b25c4cad0d094fb52487a729841d1a61",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSlidingContactGuard.lean": {
+      "sha256": "84ffdbc5d639c7bd229e0b93620ef5a37f1e7e79169e1b9d1c2113454b9b6633",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSplitOrbitEchoGuard.lean": {
+      "sha256": "1def0a52fbd9a9658e8f4b93b58afa08297a7eae48831a2b83800a5917c2d71e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSqueezedAffinePacketGuard.lean": {
+      "sha256": "79f23c8c4457ffb0905b539c3bc37f306e9d3c030093e81231c363b7a6ae69fd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeStaticPhaseAveragingFinite.lean": {
+      "sha256": "197772d4fb379bf8f84f9141cb70d59553d6478825f4d152229f564819014296",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeStrongDeckBlochGuard.lean": {
+      "sha256": "cfc78fe551b545d0d4dc85ab8b9c2c2419f731a93da2a36afdb9d4102cb5c584",
+      "direct_local_imports": [
+        "Bgs.PrimitiveEdgeFourierVariance"
+      ]
+    },
+    "formalization/Bgs/NativeSubleadingResonance.lean": {
+      "sha256": "34fb139bf993433033a3a7ec7f691a1d2be2602e3b536e100e4f980d1313cbc0",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSumGraphMonitorRankFinite.lean": {
+      "sha256": "cc48143f6de5bda42d48591ce4bf2d221e874fb6b5bb611ec91a689f2b2a126e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSupercriticalMonitorLowerFinite.lean": {
+      "sha256": "6445169feac5259ff4e37845d0413bd46c307c823ca38a45d453fb1ace333265",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeSupplementaryRecoveryGuard.lean": {
+      "sha256": "d209da6350d9ed5862e02817b281db0f44f1c2d799575732e121e7d4c9042441",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeTerminalDefectGuard.lean": {
+      "sha256": "60164eb9c5d5a32a871b4413b51a2cc06602fe3dcc7907feedd4727e71b1e36b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeTerminalFinite.lean": {
+      "sha256": "40797375b92c663385cc51049f939c11307952bf241e78733c662092a3051037",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeThirdClockCubicGuard.lean": {
+      "sha256": "e8b0b5ad005ba13d0ab74a917c5c600d91e6e979a9b622849559f0b57dd33689",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeThirdClockQuartetGuard.lean": {
+      "sha256": "05443f48e58c9007dd00eb8bf638a88df4b9a37628bd49f83232a216e3f780d4",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeThreeClockTorusExhaustionGuard.lean": {
+      "sha256": "497b13452070296ef72938b0f4d4f2c127a8ed54b086a07077fea80a2e5112f5",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeTopologicalClusterFinite.lean": {
+      "sha256": "7a6ff8572f02e563c8e71b1e53dd3df4c1a4d5cb0a85908fc9bdd9a6cda6f265",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeTowerChargeCarry.lean": {
+      "sha256": "f85995396b0740122dbf112c7a4409771a67b62475086fdab3373e66e9085ede",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeTowerValuationSeparation.lean": {
+      "sha256": "743e5a9f4c4122fcbbefc847a9709825aba83a76d5c0dac41889bfb6f48771d9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeTransverseCriticalFlagGuard.lean": {
+      "sha256": "30deec58bfda29c8b291d844b206f54a3d479aa025c3c0af17ba20510453ddb2",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeTrianglePrimaryRigidity.lean": {
+      "sha256": "3f370851752e24fd6398e40073479cc7d59d872ecfd0cc88484f6e351ac73c70",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean": {
+      "sha256": "7ae4692ef1dc2bf74f37c3749f4f92588eb6ebb80649d92c78831cb26094f8d6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeTwoGeneratorGapGuard.lean": {
+      "sha256": "1d840b0748cb0da42a37eecddd17960524525e31ff408228c05dd021d130c5b9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeTwoMomentCubicFinite.lean": {
+      "sha256": "bf357728c061781a8a1a0c251203b5b7ed0fbc7e848593b17d7eba68f2c19f13",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeUncenteredDeckGuard.lean": {
+      "sha256": "ded71d55385c3d869adf736e8b78a472f2bc149e784378811b8ac6083aaf79dd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeUncutTripleGuard.lean": {
+      "sha256": "ef9c023e326d475c4188d1d67fff60163c077cff7181f664a0302e4119da1f06",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeUnequalChronologicalFinite.lean": {
+      "sha256": "a8cf1bd95fa67672ba7817ab8a015c75d788e9397917cc10f9cda614503c1eee",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeUniformPairWindowFinite.lean": {
+      "sha256": "8ab38964cddf64e5b9f21ab46e46031a27e5a4a0f0f65ad2a94e7b8fe3a75235",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeUniqueDeckRelift.lean": {
+      "sha256": "ff39c2edc43ff4c354d6f92b86b5e6a9496643d792112d1db319cc93513c24f1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeUnmarkedDeckGuard.lean": {
+      "sha256": "73aec67c0467c972fdd15f71c86c0e515eb365da82f722e91dcf782369d8ab62",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeVarianceBandGuard.lean": {
+      "sha256": "4f5babb335e10019de7bd45768b7a8cb4103b9f8e56076aaa555b4bd2a701feb",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeVirtualExchangeGuard.lean": {
+      "sha256": "6313026cfbe0b51d67418ac5b75c631926d659949ad069f60fa9edf68ed69785",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeW6FactorialLattice.lean": {
+      "sha256": "8363f7a22231a6e6c62399abdc755d9d86dee2cc831462d4e6f48a541d772ef7",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeWardResidualGuard.lean": {
+      "sha256": "3d8694c68f053b4d5dac89e754234ced4227fe66731085e01e26cf64e6035264",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeWeylColumnMorseGuard.lean": {
+      "sha256": "85b51220fb503ac3a4f4ee5e61f9f78ca327b474dc1985641228c7ac56665366",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NativeWeylCrossConeGuard.lean": {
+      "sha256": "e765cc161d7e52f25f5b2f98774ce23a7355c9a0204c9379f90088a27f55b521",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NearbySurgeryFinite.lean": {
+      "sha256": "e4a244c87bed28cb3a98f5e03edee89d749c9b6e75697488c65a6a8c9ec01f6a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NearbySurgerySpikeFinite.lean": {
+      "sha256": "caf68305894d1051b186b74e582b2a288980c8fa80dde1fbcba2423d11ee14d3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NegativePellTorusGrid.lean": {
+      "sha256": "f195bde6f7cd752da65d33b45ef01f7f1c5b346b5567aee0029c27d54dd56a6d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/NonpairPolynomialSchmidtFinite.lean": {
+      "sha256": "45dab5510a1d111f01c99ea47b9413bf539c5696a4a1d4f38ed0862da337ddea",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/OddModulusRational.lean": {
+      "sha256": "541e253a9738bf1a874a1ea726763a2c19392383658d9a9717ff3dc5203ff60c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/OldspaceOutliers.lean": {
+      "sha256": "739350ccca11f0dbc704e95d1a9b0a75dbf4c3f1fbf2b67d2fc05719c1bcbd19",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/OrbitOrthogonalRational.lean": {
+      "sha256": "f2e2b276e2d565f3e4dd20360075958ef4cd39639bb3b2ac72819cc6ae60fc7e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/OrbitPackedProductQuasimodesFinite.lean": {
+      "sha256": "bec60cb9ebe3e08c4be27f961b17a36ee55a07db06ec6a70777e7b8362868399",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/OrderLadderRational.lean": {
+      "sha256": "e7beab3c970c20c51dcb636ef559888be02f03ae4271d435039a7c898f64f322",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/OrderTrichotomyRational.lean": {
+      "sha256": "7dad64672c9d4d8e8f9b059d09d08d726f491a011cd78765fac4632d1210ba2c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/OrderedGapWallFinite.lean": {
+      "sha256": "df7734f3229e14c6052f4d7c92aa1c461ee2b49cf66fb32fc7ab9fe2395b9f81",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/OverlappingPairTwirlFinite.lean": {
+      "sha256": "182dca619341f17d19db56b397ff0aad7eb5174c90e2bae76cd9f466690098d2",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PairKeyFourthMoment.lean": {
+      "sha256": "5565e4cb94917bac889feaf5459c46ba06939bbb547b33c124c542efb33c58f8",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PairKeySecondMoment.lean": {
+      "sha256": "dc430178fdee42230a37ec1b07fce0f86b558a6de3d2631be874406502f3327b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ParametricEigenphaseTransportGuard.lean": {
+      "sha256": "b51a09d0a156f1264f2278bfb03fda5fed97acdce9976781c41b184bb5190274",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ParryWordTaperedFinite.lean": {
+      "sha256": "fbcc4cd56278b836df7f2bc3d3ff84550e3a28937bb0a90da33612bbde5a7ffe",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PellAntipodalSourceArithmetic.lean": {
+      "sha256": "b08902c0ad87d888ac93ace8fbb46f7ba6a6d0127b33162d9dee6a58e06886cf",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PellBoundaryGauss.lean": {
+      "sha256": "800f3d4d7c83a838a817b1cd6f0d0602829241f960cd8bc8cea51b5512136a22",
+      "direct_local_imports": [
+        "Bgs.PellMarkedResponse"
+      ]
+    },
+    "formalization/Bgs/PellCoboundary.lean": {
+      "sha256": "520852e4339048ce33128fd6db5c962c04bd2f1748894f32b7b8e9a7f70dcc89",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PellCohomology.lean": {
+      "sha256": "3d6566209c81f6a97ee6a626d83a1b520b48ab42b9fa35a365c959bcebf0902b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PellEchoWeights.lean": {
+      "sha256": "2a0317c58ac325e77cd56856471e6d5f1bfaccb355709c152ac66cad96b26789",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PellFourierKernel.lean": {
+      "sha256": "235628888ca32dfd8873ebcb42986f7e180b139dda1efafcf03edca52610fbd8",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PellGapPlateau.lean": {
+      "sha256": "0587c58e8dc98d72336751a0beab34c9d8603578553ca936f8b88fc48845000a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PellMarkedResponse.lean": {
+      "sha256": "2db3b4234afad0fe306811c298d23e1130296224681a7079eca61e02c3958f93",
+      "direct_local_imports": [
+        "Bgs.PrimitiveEdgeFourierVariance"
+      ]
+    },
+    "formalization/Bgs/PellModuliArith.lean": {
+      "sha256": "971f8531a8356a6f61caacd7c1c9a091fa35ef22b57926642315425b7cdcab50",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PellOnsetRounding.lean": {
+      "sha256": "a27e3c616cb1a5156981a4956e265d41fc9c0d23ab5c960717043513d1914f07",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PellPhaseFiniteAverages.lean": {
+      "sha256": "5f5a8a1e8fad7862f509592ddf78e565eb36eed359a2d32a01c9b094d61a7e83",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PellSphericalTransfer.lean": {
+      "sha256": "9174d1bcda365f1b5df1ba0ef45e3c71106e35d03d02c6194a37e5e03aa293f3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PellWindowWitness.lean": {
+      "sha256": "53847b7437de0b303d87ce2bb3a7cbf04fc814998e7842008e669c5a1e7291d3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PhaseChannelJetKernels.lean": {
+      "sha256": "0a37fc0dde7ef25b6592b9d45e79be09a205ce7d54254911611f589f20c100d5",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PhaseFormFactorRational.lean": {
+      "sha256": "b9d7f50657d4e3b01a40a58d90b139d74bef4717d5115e39afa6bca331322a2f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PhaseFrameWitness.lean": {
+      "sha256": "23c3d9faee74efea51ec9748c03c3570aa8d0d0df53a50bd019891da12f4c69b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PhysicalLineShapeGuard.lean": {
+      "sha256": "7ad8d0bfa2e3bf7552560b599e94db7e2d21d300b3817f3b1b8496732054af91",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PhysicalParametricEchoGuard.lean": {
+      "sha256": "5ffa8a67d17d65e3d29a2dff00c0401bcfc30d1f34b1c1287903e7437ea65a09",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PinLockingFinite.lean": {
+      "sha256": "b5cbb59a5452b0963284d4d7adb4c88c3a3b0d38a7d476768f4945da0b2b41c9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PinnedAbelPellWindow.lean": {
+      "sha256": "389e901d8d4905fdf20f281de29f4b5991605c3c48ae3ccc8009e15af35e6760",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PinnedCompatibleInterpolation.lean": {
+      "sha256": "6fde01696c24893d92b5fce1b36794465ec16ae3b19d7a50d36d5d1d9cfb9aa5",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PlateauSignedBarrierGuard.lean": {
+      "sha256": "c827a78d5bf2b5b32217ab900c9819efa8f95e09589672675f92b904feb40200",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PointwiseHolderMeagre.lean": {
+      "sha256": "d81c9ec69e987cc8c672643aaaf0bdc9231c8d352922aea254ee242a1d6ffd4a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PolynomialLieCoercivityGuard.lean": {
+      "sha256": "d8ee4ca49bb095d57288c0be1030ebb94cc08913ade617a2a5da7effa0a3d3da",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PolynomialSingularPlateauFinite.lean": {
+      "sha256": "6760229e0061b51326cd25e842361bdb406284dcb430c405853b8c83d1349deb",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PositionShadowCodeGuard.lean": {
+      "sha256": "c4ee02bbc15bd7673752a06700cf725c24aec783af96579a99ec13c7e66f3200",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PositiveCanonicalPinKernel.lean": {
+      "sha256": "0099476f9fdf097e326e57112ab7cf2dc09bdb0302429875579a9cbfc67df838",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PositiveTimeRational.lean": {
+      "sha256": "dc05b03f1b2183564ccd507f7cc5885b1afd7965bf9877cb1bc02dd3e9a7891f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PrefixAbelEnergyFinite.lean": {
+      "sha256": "a78ae46dfee5f6e63146d931110f64b83d747ce5a5013840e436084115c0cc57",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PrimeOrbitGibbsTransportFinite.lean": {
+      "sha256": "8d40a943042f556755785559c7acf4e8cee61a5296ad6201986c311be1049377",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PrimePowerMonodromyFinite.lean": {
+      "sha256": "3f5a1f9c7a2330da980306cba6b8a60622ab295aca1a8a432e870111c03b1e48",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PrimitiveEdgeDiscount.lean": {
+      "sha256": "bcd536f5a16b835b79863a3d07c59390a0b314e1d3cdbf76493a25087702a3eb",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PrimitiveEdgeFixedJet.lean": {
+      "sha256": "ede9952303c1897909e4ba111b973d14b7abef2626ed2029d2b0935b97bbd0e6",
+      "direct_local_imports": [
+        "Bgs.PrimitiveEdgeFourierVariance"
+      ]
+    },
+    "formalization/Bgs/PrimitiveEdgeFourierVariance.lean": {
+      "sha256": "85ed4a153ba026bb4b49f6ca2feccb02a9c47177dbc53d1d2cf7ab041a24df9a",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PrimitiveLogMatchedGuard.lean": {
+      "sha256": "53628f2b960fc0f194e77f6133a674561b38a48b5b598d97a7831809ddca5a6c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ProjectiveCharacterClockFinite.lean": {
+      "sha256": "4c29b37e2970bc9074a1c041b16c121b6b91e15a84f2e518c4bf35d830fb04fb",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/PulseMeshGuard.lean": {
+      "sha256": "99a330a9bedcb25addb96345cef867b1cb0a269aacdccaf1dd2473da2c1b0c38",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/RecenteredMarkedInterpolation.lean": {
+      "sha256": "d8f8ed87799f659417e449c27eccd7e24c1582770822c29b5bcdf01da7eb854f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/RegularizedClarkTransferFinite.lean": {
+      "sha256": "51f91d1ef5e897d646d08032c9dbb1aed00bb2f207a029a74f861aef084f01f3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ResolvedTraceSampling.lean": {
+      "sha256": "ea7e7f67905e9953a2ccc83679687355dbba54d0eb7104812040a537deb0df43",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ResonanceFiniteAudit.lean": {
+      "sha256": "22acc2e881a58f3db422c4362627146b3db1a8b586529bc13b6adb3ee471e5ae",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ResonanceMarginConst.lean": {
+      "sha256": "1edb5108436d8de2152a67e2429a51b6be4adfe52b3140d072bbcb4516525eb9",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ResonantInteriorGuard.lean": {
+      "sha256": "c2d7e77f9b3e74db0686a67b795018469854f7eceb9097d08bfe1e832ce2f640",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/RetTowerGeometry.lean": {
+      "sha256": "597d0beb3bfbff4396c222a008766eb051a758349a3b80bc3e62eb6fbbf6d19e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ReturnVoidRounding.lean": {
+      "sha256": "648ed8ea40f905ac92b1bdfb20cf36cd48ad7fac42e0f7c10959c34b860c5529",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/RevivalClosureRational.lean": {
+      "sha256": "b998a4fedd22be668705719e5d5663c33540476591b772258eea45c83d16467f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/RobustAbelDlrPhaseFinite.lean": {
+      "sha256": "314fac45ccd6571a213711786ec9839bbc2f919ecf7a583e74741aa418aab37e",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ScalarReturnBesselRational.lean": {
+      "sha256": "9b065b589d033df51996c71d7befcab644f785efbba05b9d837556aa4c102684",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SecondClockProtectedParityFinite.lean": {
+      "sha256": "fefbb92e0ce5f24441ce208f5d74c2284d7cf62f286dcf4b9c1411b33f4e7c29",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SevenPrimary.lean": {
+      "sha256": "6f2be83b437cd9962a0c44b7c1316ad9b13ba402cc2a9b4737da22ee64341acc",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ShadowTrack.lean": {
+      "sha256": "7300a6f3acf67b3515fa52a05bafe08669965e5c039b273e3795c3feceadb465",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SharpWeakHaarFinite.lean": {
+      "sha256": "7f57ac7ee101991eab83cfc3fba822040e56b59aa1ec7f39d227b9afeb65b278",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SignedGapPoissonFinite.lean": {
+      "sha256": "845149b19fbd6c795baa43053e3d0f74ade76fbc89e8fe349bf8c8911d99d533",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SignedSourceResolutionGuard.lean": {
+      "sha256": "005ea873b07dd4c7fc8ebd2c23a0801a84714972dfb67f715bdd3b70966081a8",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SingleStateReadoutGuard.lean": {
+      "sha256": "0ae09b162ed31373905e22f86f7e7c99c31011fa6dcde397d4b0fe581f3eded2",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SixteenPhaseSymmetryRational.lean": {
+      "sha256": "6ffc3d6e27a599e8a4f3d44f23fa7d496cf1194ee8ebc217a85d48110578872b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SlidingWeightStability.lean": {
+      "sha256": "95a599fe3a65676a57f775b811d059d1e8195b9cbfb7e1750c4d57f1f9c4ea0d",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SparsePairTransfer.lean": {
+      "sha256": "4ab0e6467bbc710c696d3466cc9a035d1c38e16b5e0f7af8a409e7069aa6e836",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SpectralHeightBudget.lean": {
+      "sha256": "f3fff18ed773c7ae488e71f0ce695ac570add999bbff66e5b052a8076131b993",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SpectralPowerComparatorFinite.lean": {
+      "sha256": "31011e1ed73ce45b6c4d9f38d81a59135b0c557f13422c2967cda173443c050b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SplitLineFejerGuard.lean": {
+      "sha256": "babf5b42696d3953072af9645a077e05c62955c8fe3c8ba5bbe6f3b03d647669",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SquarefreeProductRational.lean": {
+      "sha256": "c4d113b4c0c4dae3fa5713501cdc016b8dba045a4324c56e2d7bff97d618b126",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/StaticExteriorOccupancyGuard.lean": {
+      "sha256": "8b3360a88ba0fe830be2532a1f7d4a165a27a51c2c2663c03d3ebda78b748a55",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/StrictSubcubicInverseLogSquaredFinite.lean": {
+      "sha256": "bc6cc1ac918baa344fa8234996b26ca1616132621ce161e04ffbe639713e2cc5",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SuccessorCrowdingRounding.lean": {
+      "sha256": "f5c852e82e46fb4eb24dbfa6d8131a086f0503020db4862bf6b3ce9bafb21543",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SuperlinearMesoscopicSieveFinite.lean": {
+      "sha256": "3b596ee1d5a34ae752e49e017dd2fbbe67c2fa7616e6c657c7e39f2a858422a6",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/SymbolicPrimeFiniteBudgetArithmetic.lean": {
+      "sha256": "77d839ca880e8c0ce49e74ff2a0467ee4bcf0dc82070eb48c3a68f0095b1c722",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ThreeMomentLinearInverseArithmetic.lean": {
+      "sha256": "093c9e42ad60f069b60f0a9b2832cd57376a6b40a97f4d92bc56b2878f0b343f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/TimeTaperedSingularRankFinite.lean": {
+      "sha256": "ee8b696c5a6dd1b1c0bececcadd5123a678fe0e644088a0836af4b7bf83b590c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/ToralDiscountRationalityGuard.lean": {
+      "sha256": "86c6d3882962fec0b99e41121851224d70a0cc505dae471281ddc6aec7621d77",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/TorusDimensionBound.lean": {
+      "sha256": "4d2fde90102e315a3e405872f38783aa4c228c68cd4ece55df79ae0470df9f26",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/TorusLevelSets.lean": {
+      "sha256": "7183de50c13c49cd28bc5135f872423d29ff43d9513856ca37f0eabc64933174",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/TorusScaleLaw.lean": {
+      "sha256": "b15d352ede01c1dd726a481e202aa87d81ef9384216f693508cbbc84e20e6a4c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Trace024027Elementary.lean": {
+      "sha256": "a88ba20f7d6fd4059a0688fa9b85ae6e4e5cc7b49fa31f4d7d5fb0fb2c5ae5d1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Trace106PositiveSquare.lean": {
+      "sha256": "88cbbe1668a6d7ef6c029a90031514d1beee0aedd8af815c984c6166368de1d3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Trace111WeightedCurvature.lean": {
+      "sha256": "28b7079b28dd1bb3c0acd3b9f47d9a1b4c458cbe10188d184a7f210341a09aab",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Trace112WeightedTransfer.lean": {
+      "sha256": "7c9c850ce2e1fe07de1d48811f5a9ad4af85d9c066c2b19ac36513efc5961497",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Trace212CompositeGauss.lean": {
+      "sha256": "21c38c1c5b2ec3f4e1a1dfe2fae05b465f33e13a1663aacc26c4fa88eb41dd5c",
+      "direct_local_imports": [
+        "Bgs.LineGDilution"
+      ]
+    },
+    "formalization/Bgs/Trace212QuadraticPhase.lean": {
+      "sha256": "6714e537d060cd3279595a8604158feb720abc7cbcee482ae42a530b6b0509c3",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Trace223NeumannDyadic.lean": {
+      "sha256": "c84ebc08ee449bf6020c323f002cf9574dd3ffa572bcae3b64667ee4681b5067",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Trace307ScalarStability.lean": {
+      "sha256": "9c28c2f5e4c668ca950520e384aacbcdc8c120656ad9fb2ed47c727afa8e2415",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Trace307WindowStability.lean": {
+      "sha256": "4792975d381f2f18a800acd34138a7de2b713fc6f59706f72df6dc067260edd1",
+      "direct_local_imports": [
+        "Bgs.Trace307ScalarStability"
+      ]
+    },
+    "formalization/Bgs/Trace370OrbitEnergy.lean": {
+      "sha256": "c8d4db5f36a3ab4d421b26fcbf02c571074e0656db1e53350a962fa47f3d13de",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/Trace374DiagonalTransfer.lean": {
+      "sha256": "6071296987e914ed0e427982cb3e894bb022372e93e9b8518c6efa049576f540",
+      "direct_local_imports": [
+        "Bgs.Mathlib.TwoStepVariance"
+      ]
+    },
+    "formalization/Bgs/Trace393GibbsTransport.lean": {
+      "sha256": "f839c43701904546c861ab2cf263da97f7645ecc6ff16d590043ed9e7ef469bd",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/TraceBridgeFinite.lean": {
+      "sha256": "f43691e3287cd49e4c623c6ebf11bbd5db1e8f36fa459663763397ed06df61c1",
+      "direct_local_imports": [
+        "Bgs.Mathlib.TraceMobiusGeneral"
+      ]
+    },
+    "formalization/Bgs/TraceFiniteAudit.lean": {
+      "sha256": "53403fc3e9fa16383ec4a1ad2b7c75aecf5d7a84f33cf828ddd444a8a7d07b29",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/TracePartitionBridge.lean": {
+      "sha256": "ce77d210576061ec0364afc11a4614adfaefa944d55caadad1ea5b3be64564cf",
+      "direct_local_imports": [
+        "Bgs.Mathlib.TraceMobius",
+        "Bgs.TraceStatement"
+      ]
+    },
+    "formalization/Bgs/TraceRevivalDeficit.lean": {
+      "sha256": "7f2a27f88b47b43032c11d1c7c5bc43850bdfb687adb18eed44ea43773134d4b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/TraceStatement.lean": {
+      "sha256": "b4eb7178c1d54d224daeb87a64aa002afb377fcd881935d11ddf0ab093abaad4",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/TraceToeplitzAlgebra.lean": {
+      "sha256": "e1ff58a6c980cbc569600acbc86c5f51564e3ad791a9580b3f838782f01e59a1",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/TranslatedRampGuard.lean": {
+      "sha256": "a50cd52e960e04bec189bd905f2e4e9f26b84324992df5ac96b2295bfb7ef551",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/TriangularWeakCorridorFinite.lean": {
+      "sha256": "5a9a11af93a35faca1dd464c1f6824ea8fcbe6e4d7a08ba26a95a2ff899a016c",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/TwoEndClockMixingGuard.lean": {
+      "sha256": "bfedee3bea02c158b678a59f315353b14ce402d6f6b57a274a75b235bf446c58",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/UnbalancedHarmonicFinite.lean": {
+      "sha256": "ea565c5c07cad1ea94e94c50e8aabbfb10f08545de3e6e9116b74b41edd361b5",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/UniformOrbitOverlapRational.lean": {
+      "sha256": "1ad3c9be2e6b51faa8c5baeb4f89c3c104c13f5025a36e9118bb813c6e761a64",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/UnitaryNbScalarCoeff.lean": {
+      "sha256": "007b75570fe241376da6a1c012a001c8f3b455e621b38b5ba7cdadf6b7c808f7",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/UnshadowedOddWindingFinite.lean": {
+      "sha256": "befd7c63bc1e295986004236f1960c68ac1c77a9a0eb616e366a296586374042",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/WeightedConvolutionGuard.lean": {
+      "sha256": "66ae3e289b7bf00c5c56c1c7275baf82aa5bb216a44daadf94fb5758308ee500",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/WeightedDiscriminantArcFinite.lean": {
+      "sha256": "7d9a60d1d1db782763c499a38650830bda425d76fa538dcb7c85650d039dfe8f",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/WeylCoarseGuard.lean": {
+      "sha256": "03fb72ea4f1febabc86c5c1ffe2720a74de3195f84278ea2f9d1aab8fcb6c53b",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/WeylDirichletScatteringGuard.lean": {
+      "sha256": "6d03cd466478c2895f9e96a58408490579dd1d75de62a91c126484a584047d83",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/WholeGeometricPairsFinite.lean": {
+      "sha256": "484502efc3ccfc9607b3258d925cf47564ddecb052f640480b770d2cc7ab01cc",
+      "direct_local_imports": []
+    },
+    "formalization/Bgs/WindingVarianceFinite.lean": {
+      "sha256": "e9c15f03d0a9d3113988187e9d7cae9d3c654ed4a09b2a3ec7bd8a7421e381ec",
+      "direct_local_imports": []
+    }
+  }
+}

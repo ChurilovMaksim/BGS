@@ -126,3 +126,14 @@ theorem literal_levels_42_43_44 : guard 42 ∧ guard 43 ∧ guard 44 := by
 
 end BGS.Draft.F10Finite
 
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms BGS.Draft.F10Finite.exp_and_neumann_gates
+#print axioms BGS.Draft.F10Finite.widened_radial_gate
+#print axioms BGS.Draft.F10Finite.widened_residual_gate
+#print axioms BGS.Draft.F10Finite.b_squared_gate
+#print axioms BGS.Draft.F10Finite.transport_gate
+#print axioms BGS.Draft.F10Finite.singleton_gate
+#print axioms BGS.Draft.F10Finite.arithmetic_margin
+#print axioms BGS.Draft.F10Finite.literal_levels_42_43_44

@@ -1,0 +1,54 @@
+2026-12-28T10:10:12.7878645Z
+2026-12-28T10:10:12.7878859Z ======================================================================
+2026-12-28T10:10:12.7880257Z ERROR: test_historical_claim_amendments_are_exact_and_explicit (test_external_epoch_preservation.ExternalEpochPreservation.test_historical_claim_amendments_are_exact_and_explicit)
+2026-12-28T10:10:12.7881729Z ----------------------------------------------------------------------
+2026-12-28T10:10:12.7882294Z Traceback (most recent call last):
+2026-12-28T10:10:12.7891264Z   File "/home/runner/work/BGS/BGS/computations/maintenance/tests/test_external_epoch_preservation.py", line 122, in test_historical_claim_amendments_are_exact_and_explicit
+2026-12-28T10:10:12.7892615Z     check_prior_claims(previous,current,epoch)
+2026-12-28T10:10:12.7893149Z     ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-28T10:10:12.7894150Z   File "/home/runner/work/BGS/BGS/computations/verification/wave2_integration_audit.py", line 256, in check_prior_claims
+2026-12-28T10:10:12.7895062Z     require(current.get(old['id'])==expected,
+2026-12-28T10:10:12.7895518Z     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-28T10:10:12.7896127Z             'old claim contract changed outside reviewed amendment: '+old['id'])
+2026-12-28T10:10:12.7896807Z             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-28T10:10:12.7897721Z   File "/home/runner/work/BGS/BGS/computations/verification/wave2_checked_replay.py", line 30, in require
+2026-12-28T10:10:12.7898852Z     raise RuntimeError(message)
+2026-12-28T10:10:12.7899500Z RuntimeError: old claim contract changed outside reviewed amendment: BGS-CAYLEY-002
+2026-12-28T10:10:12.7900080Z
+2026-12-28T10:10:12.7900273Z ======================================================================
+2026-12-28T10:10:12.7901171Z FAIL: test_nested_lean_import_closure (test_registry_nodes.RegistryNodesTests.test_nested_lean_import_closure)
+2026-12-28T10:10:12.7902197Z ----------------------------------------------------------------------
+2026-12-28T10:10:12.7902751Z Traceback (most recent call last):
+2026-12-28T10:10:12.7903651Z   File "/home/runner/work/BGS/BGS/computations/verification/repository_audit.py", line 282, in check_lean_coverage
+2026-12-28T10:10:12.7904584Z     active = active_lean_paths(ROOT)
+2026-12-28T10:10:12.7905462Z   File "/home/runner/work/BGS/BGS/computations/maintenance/lean_source_graph.py", line 139, in active_lean_paths
+2026-12-28T10:10:12.7906325Z     visit("Bgs")
+2026-12-28T10:10:12.7906639Z     ~~~~~^^^^^^^
+2026-12-28T10:10:12.7907323Z   File "/home/runner/work/BGS/BGS/computations/maintenance/lean_source_graph.py", line 135, in visit
+2026-12-28T10:10:12.7908111Z     visit(dependency)
+2026-12-28T10:10:12.7908605Z     ~~~~~^^^^^^^^^^^^
+2026-12-28T10:10:12.7909319Z   File "/home/runner/work/BGS/BGS/computations/maintenance/lean_source_graph.py", line 135, in visit
+2026-12-28T10:10:12.7910127Z     visit(dependency)
+2026-12-28T10:10:12.7910464Z     ~~~~~^^^^^^^^^^^^
+2026-12-28T10:10:12.7911157Z   File "/home/runner/work/BGS/BGS/computations/maintenance/lean_source_graph.py", line 131, in visit
+2026-12-28T10:10:12.7912223Z     raise LeanSourceError(f"missing or out-of-tree active Lean import: {module}")
+2026-12-28T10:10:12.7913219Z lean_source_graph.LeanSourceError: missing or out-of-tree active Lean import: Bgs.Mathlib.Example
+2026-12-28T10:10:12.7913857Z
+2026-12-28T10:10:12.7914154Z During handling of the above exception, another exception occurred:
+2026-12-28T10:10:12.7914619Z
+2026-12-28T10:10:12.7914965Z RuntimeError: missing or out-of-tree active Lean import: Bgs.Mathlib.Example
+2026-12-28T10:10:12.7915491Z
+2026-12-28T10:10:12.7915783Z During handling of the above exception, another exception occurred:
+2026-12-28T10:10:12.7916236Z
+2026-12-28T10:10:12.7916395Z Traceback (most recent call last):
+2026-12-28T10:10:12.7917915Z   File "/home/runner/work/BGS/BGS/computations/maintenance/tests/test_registry_nodes.py", line 141, in test_nested_lean_import_closure
+2026-12-28T10:10:12.7919290Z     with self.assertRaisesRegex(RuntimeError, 'missing active Lean import'):
+2026-12-28T10:10:12.7920020Z          ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-28T10:10:12.7921027Z AssertionError: "missing active Lean import" does not match "missing or out-of-tree active Lean import: Bgs.Mathlib.Example"
+2026-12-28T10:10:12.7921861Z
+2026-12-28T10:10:12.7922098Z ----------------------------------------------------------------------
+2026-12-28T10:10:12.7922622Z Ran 404 tests in 1891.285s
+2026-12-28T10:10:12.7922854Z
+2026-12-28T10:10:12.7923010Z FAILED (failures=1, errors=1)
+2026-12-28T10:10:12.9883732Z ##[error]Process completed with exit code 1.
+2026-12-28T10:10:13.0450786Z ##[group]Run actions/upload-artifact@v4

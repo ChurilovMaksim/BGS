@@ -1,0 +1,55 @@
+{
+  "baseline": "410bfb772edc758a1e7651ee3fb3d9e64cdbc14d",
+  "tree": "7f8c29560d7d1513217572726c80ca0e87583009",
+  "path": "formalization/Bgs/CayleyEnergy.lean",
+  "old_sha256": "12f0710a1f2064db739f7a095dc95e0071ec251c59728dc1d680a9e0b4284653",
+  "new_sha256": "4d977fb30401941395b96d21150fa4def3076b1fa1ffe4d5a3e31c7b934295bc",
+  "patch_sha256": "7ab0b74c0dbf76a0266d674dcb00ff5bec29ce708803dafef37f37d3f8426b42",
+  "claim": "BGS-CAYLEY-002",
+  "claim_entry_sha256": "a8023d4520a4b9e020e33d4cbf97fee16ca5b377d45c95f68c4906502ed726ea",
+  "math_source": "mathematics/cayley-arithmetic/cayley_additive_energy.md",
+  "math_source_sha256": "8542e7956430f35acfee86896d4acd09f053f3fe85a4d3bf624da15c51e294f9",
+  "boundary": "Reduces the mixed layer to additive energy; does not close the centered pointwise target. Formalization coverage is finite design instances only: formalization/Bgs/CayleyEnergy.lean proves the collision energies at the five explicit designs (199,11,139), (67,11,64), (521,13,101), (53,13,10) and (461,23,23); 19 of its 21 theorems (all checks at the four designs with K = 11 and K = 13, and the K = 23 generator, pair-count and forced-baseline checks) are kernel-checked by decide +kernel, while the K = 23 collision energy and its excess comparison still use native_decide; it states no general (for all K) reduction of the mixed layer to additive energy and no uniform cutoff theorem in K. Independent 2026-12-27 review: Independent Cayley energy reduction and resultant checks, original-pair replay; new Lean scalar field identities only, not the full additive-energy or uniform asymptotic theorem.",
+  "unchanged_public_theorem_statements": {
+    "k11_generic_generator": "d91e446512e6fd03c39f6ac66b5702585e7b5ccbff7409325115abfab82c02da",
+    "k11_generic_pair_count": "7bbdbff680ce54e2c40d144808ebcbb5c59b766313c444ec81929f6a6b1d04cf",
+    "k11_generic_energy": "63de3beb7980c4dd81d051c65be809298f57f29d85a930a3e28d264948ca7a8e",
+    "k11_generic_is_forced": "17c30505f2c354893487586b6cc329469381c6a5955c85d2ee447c478cdc0cb5",
+    "k11_exceptional_generator": "a1cc6e7d729ae9940f45d1467561b0dbe31156aedf90df1e09e32272a762036f",
+    "k11_exceptional_pair_count": "4d20937b3cf8d0bd66a2da47d68f332d086a6eff56038d64a72cbd2a7cf1b53b",
+    "k11_exceptional_energy": "ccec58da9bc9631ca896fbe7e5c8bdea7577fa22ad6d8cc185cc254ad6287715",
+    "k11_exceptional_has_excess": "315b0d40559dc3061dc2e3cc557207581a72737133204fa6ab86004101c60670",
+    "k13_generic_generator": "cf70c2fdb90f1dbfc66a82cec3ca53d161e53200d445eaacceea8ccd6c4f0f97",
+    "k13_generic_pair_count": "541f833028dc2310aa8c1f54bfb68fd22dbf956ee709b4b6d251119db6aabbbf",
+    "k13_generic_energy": "21a8464627db987fbf623eb5dc565629368e9cc048b5c6275a1b8f26d65d84eb",
+    "k13_generic_is_forced": "353935bd089c150a5ca01df53b323ede4ce525049c056d2a4e385a4afc97f6aa",
+    "k13_exceptional_generator": "e8c82e28a4c0722f6d55a5aa9629329abf429e4390b83f777b6818fac4b25b17",
+    "k13_exceptional_pair_count": "668f0ae128873cb6cd8982813528f9bd2bb49957b844a18ad095cd15ec0abd85",
+    "k13_exceptional_energy": "20cc440de97ffb8528378f2f9195c2b465930af3c8fb65be7b1d7c3a6a7379c8",
+    "k13_exceptional_has_excess": "7e608ab0a60ba326f77f65106dc143e09939d491a386f3cb1cd9ee8b91838301",
+    "k23_generator": "1b0be604bdfb2f776453bf94254373334a323f8e83cf22d1c71b5ea06c628b71",
+    "k23_pair_count": "8d286e04cdcc3432a9a92d9c4d7b96695ca4453055ea9db30c7a3a6d259bac64",
+    "k23_forced_baseline": "dd5f20551b9d155e702d2564ba91dd11a475d319dc2bce6f6d74a45b0fb63139",
+    "k23_energy": "36e5c141dd31e06df8c8f4960d0eaa5cc175568a892d51b04007cb5ff0eaab95",
+    "k23_has_excess": "683d740973fc391fb60f2d7be0ff8c92d1ee38bd0ee8eca4919676fdebb41146"
+  },
+  "new_kernel_proofs": [
+    "k23_energy",
+    "k23_has_excess"
+  ],
+  "simplified_existing_kernel_comparisons": [
+    "k11_generic_is_forced",
+    "k11_exceptional_has_excess",
+    "k13_generic_is_forced",
+    "k13_exceptional_has_excess"
+  ],
+  "compiler": "Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)",
+  "compiler_command": "lean -t 0 -M 2600 -j 1 CayleyFinal.lean",
+  "compiler_exit": 0,
+  "compiler_log_sha256": "5eab38e0ad6376ee8e43b95a239c4eb4ae089f2f947480aadcb0a4ef8d25a1c0",
+  "actual_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "scope": "exact finite K=23 design at N=461,a=23, 462 pairs, energy1190>forced902; no uniform K/asymptotic/general bound. All original public propositions unchanged; exact original definitions byte-identical; four redundant original comparisons now move to already proved energies without new trust."
+}

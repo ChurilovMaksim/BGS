@@ -1,0 +1,10 @@
+# Cycle14: three more nonfrozen native proofs eliminated by structured kernel arguments
+
+Baseline local `410bfb772edc758a1e7651ee3fb3d9e64cdbc14d`, tree `7f8c29560d7d1513217572726c80ca0e87583009`, public counterpart `f4327987d24eb72647a5802abf0e4aeb4d598125`. Two independent exact patch files; each complete candidate file actually compiled on pinned official Lean 4.33.1 without errors/warnings. The frozen SevenPrimary certificate and its source/hash seals remain untouched. No shared checkout modifications or PR by the subagent.
+
+* CAYLEY009 MagneticTraceSmall: exact `trace4 : canonical 4 = closedCanonical 4` now proved by seven separately computed kernel histogram coefficients and exact cyclic normalization. It uses [propext] only. Exact original source definitions and all older proofs preserved.
+* CAYLEY002 CayleyEnergy: exact `k23_energy` and `k23_has_excess` proved through the original modular pair-key list, verified bounded residue count blocks, symbolic count/fold identity and finite sum. Both use [propext, Quot.sound] only. All 21 original public statements unchanged; four redundant old comparisons simplified to reuse earlier exact energies and all remain axiom-free. Final clean file recompiled.
+
+Independent exact Python replays normal/-O both match. Failure attempts excluded: naive K23 candidate killed137; optimized whole-list permutation exceeded the kernel memory bound; initial bounded-block composition exceeded default recursion depth. Neither failed source nor artificial trust is proposed. Actual clean final proofs compiled.
+
+Exact source-scope receipt for the immutable baseline plus these two exact candidate source files shows 706 active sources lexical PASS and native token count 37→34, of which 22 unchanged frozen SevenPrimary and 12 remaining nonfrozen. This is a lexical candidate count, not a full environment census or a verified hosted merge. All newly proved statements are finite constituent arithmetic only, no strengthening of the associated analytic claims and no BGS closure.

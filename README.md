@@ -43,7 +43,7 @@ V_N=\frac{1}{N^2}\sum_{m\ge1}w(m/N)|\mathrm{Tr}\,U_N^m|^2
 \longrightarrow\frac{8}{3}.
 $$
 
-The selected linear contribution has limit $4$; the remaining signed subtotal would have to tend to $-4/3$. Neither the full $V_N$ limit nor the stronger all-order factorial trace comparison is proved. A weak Sine₂ law is a separate assertion, with its own uniform-integrability requirements.
+The selected linear contribution has limit $4$; the remaining signed subtotal would have to tend to $-4/3$. Neither the full $V_N$ limit nor the stronger all-order factorial trace comparison is proved. Weak convergence of the local point process to Sine₂ is a separate assertion; passing from it to unbounded pair statistics requires additional control of local count tails (for example, uniform integrability of squared local counts).
 
 ![CUE ramp, plateau and the required signed correction](assets/figures/trace_ramp_plateau.svg)
 

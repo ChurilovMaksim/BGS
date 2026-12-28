@@ -84,3 +84,13 @@ theorem periodFiveExample :
     (catPow 5 (1,0)).1 % 41 = 1 ∧ (catPow 5 (1,0)).2 % 41 = 0 := by decide
 
 end Bgs.ShadowTrack
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.ShadowTrack.shortCongruence
+#print axioms Bgs.ShadowTrack.unwrappedShadow
+#print axioms Bgs.ShadowTrack.physicalEntryGauge
+#print axioms Bgs.ShadowTrack.chainTelescope
+#print axioms Bgs.ShadowTrack.signedIE_once
+#print axioms Bgs.ShadowTrack.signedDifference
+#print axioms Bgs.ShadowTrack.periodFiveExample

@@ -36,3 +36,9 @@ theorem gap_budget (r unit rho err potential diag : Int)
 
 end BGS.GrowingDegreeGap
 
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms BGS.GrowingDegreeGap.prefix_sum_ge_count
+#print axioms BGS.GrowingDegreeGap.balanced_casimir_numerator_floor
+#print axioms BGS.GrowingDegreeGap.gap_budget

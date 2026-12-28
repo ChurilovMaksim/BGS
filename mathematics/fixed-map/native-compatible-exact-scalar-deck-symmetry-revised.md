@@ -18,7 +18,7 @@ These are unreduced integer label identities. As in TRACE522/1808 define
   B_m(x)=B(x) B(Rx)⋯ B(R^{m-1}x),
   V_h(x)=B_m(x) W_{Jh},    x∈F_h={(R^m−I)x=h/N in T²}.              (2)
 
-F_h is finite nonempty because det(R^m−I)≠0; conditional law uniform over F_h. The h label is modulo N, with its integer representative to be specified (an integer change contributes only a deterministic scalar). All identities are in this ordinary periodic cover chart, where π_{Nx}(E_v)=e(v·x)W_v. The exact native algebra relation identifies (2) as an actual implementing unitary of the corresponding physical return; global scalar is fixed by the written formula, not by the adjoint automorphism alone.
+F_h is finite nonempty because det(R^m−I)≠0; conditional law uniform over F_h. The h label is modulo N, with its integer representative to be specified (an integer change by a multiple of N contributes only a deterministic scalar). All identities are in this ordinary periodic cover chart, where π_{Nx}(E_v)=e(v·x)W_v. The exact native algebra relation identifies (2) as an actual implementing unitary of the corresponding physical return; global scalar is fixed by the written formula, not by the adjoint automorphism alone.
 
 From -σ(Ja,v)=a·v we get A(x+a/N)=W_Ja A(x) W_Ja*. Exact T J R=J gives M_N W_{JRa} M_N*=W_Ja; hence
 
@@ -52,7 +52,7 @@ Write s_m=min(n,v_p(b_m)), allowing value n when b_m≡0 modN. The bare power ar
   D_m = p^{s_m} C_m mod N when s_m<n, with C_m invertible mod p,
   R^m+I invertible mod N for every m.                              (6)
 
-For verification, eigenvalues of R mod41 are 3±2√2=37,10 (√2=17 mod41); each has exact order5, so no eigenvalue −1 occurs, and R^m−I is invertible when 5∤m. In this case b_m modp cannot vanish, since then R^m would be scalar ±I, in its odd order-5 cyclic group implying R^m=I. Direct T^5−I=41 [[82,58],[116,82]], R transpose; quotient determinant37 mod41 nonzero and b_5/41=29 a unit. The elementary binomial lifting (I+pC)^{p}=I+p²C' with C'≡C modp and its iterates, then raising to j prime-to-p, prove R^{5j}−I=41^{1+v_p(j)}C_j with C_j invertible modp and reduced off-diagonal entries proportional to the nonzero ones of initial C. This gives valuation of b_m exactly as in (6). In particular kernel K_m=ker(D_m modN)=p^{n-s_m}(Z/N)² and image H_m=p^{s_m}(Z/N)², including s_m=0,n endpoints.
+For verification, eigenvalues of R mod41 are 3±2√2=37,10 (√2=17 mod41); each has exact order5, so no eigenvalue −1 occurs, and R^m−I is invertible when 5∤m. In this case b_m modp cannot vanish, since then R^m would be scalar ±I, in its odd order-5 cyclic group implying R^m=I. Direct T^5−I=41 [[82,58],[116,82]], R transpose; quotient determinant37 mod41 nonzero and b_5/41=29 a unit. The elementary binomial lifting (I+pC)^{p}=I+p²C' with C'≡C modp and its iterates, then raising to the prime-to-p part of j, prove R^{5j}−I=41^{1+v_p(j)}C_j with C_j invertible modp and reduced off-diagonal entries proportional to the nonzero ones of initial C. This gives valuation of b_m exactly as in (6). In particular kernel K_m=ker(D_m modN)=p^{n-s_m}(Z/N)² and image H_m=p^{s_m}(Z/N)², including s_m=0,n endpoints.
 
 For a∈K_m, u=a+Nb with b an even integer vector (R^m−I even and N odd). Formula (1) then gives W_Ju=W_Ja exactly; moreover (4) scalar reduces to e_N(σ(a,h)) since the remaining terms multiples of N after dividing by2. Thus in either fixed gauge,
 

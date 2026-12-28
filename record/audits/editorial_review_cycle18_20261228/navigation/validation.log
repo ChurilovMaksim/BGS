@@ -1,0 +1,22 @@
+BASELINE 38085828ee93d071bfcbce21436b2eaa0853af6c
+Current checkout (read-only): 38085828ee93d071bfcbce21436b2eaa0853af6c
+Current Pandoc:
+pandoc 3.1.11.1
+Synchronizers (read-only):
+sync_return_sections:
+status=1
+sync_finite_orbit_section:
+SKIP finite-orbit source synchronization: TARGET hand-edited since Pass 1; TeX is source of truth
+status=0
+sync_fixed_map_section:
+SKIP fixed-map source synchronization: TARGET hand-edited since Pass 1/2; TeX is source of truth
+status=0
+Apply check:
+PASS
+Diff content:
+ README.md               |    2 +-
+ README.ru.md            |    2 +-
+ REPRODUCE_unified.md    |   57 +++++++++++++++++++++++++----------------------
+ docs/reader_guide.en.md |    2 +-
+ docs/reader_guide.ru.md |    2 +-
+ 5 files changed, 34 insertions(+), 31 deletions(-)

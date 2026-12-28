@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle18_20261228/independent_trace786/independent_two_weights.py", line 93, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle18_20261228/independent_trace786/independent_two_weights.py", line 73, in main
+    need(canon>(22 if args.bad_canonical and n==25 else 20),'canonical strict finite lower')
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle18_20261228/independent_trace786/independent_two_weights.py", line 9, in need
+    if not b:raise ArithmeticError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: canonical strict finite lower

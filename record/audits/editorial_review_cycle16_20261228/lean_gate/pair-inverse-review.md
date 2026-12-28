@@ -1,0 +1,16 @@
+# CAYLEY001 exact finite off-diagonal pair-key certificate
+
+Baseline local `4c0352d3b10bb36a9dfb7c0c12e2f37e094b490e`, tree `8ece536ef92157354e0013618517be242e45ec3f`. Candidate `PairInverse.lean` preserves all 3 original public propositions and all original definitions exactly; it adds an explicit Std import and private proof helpers. One original native proof is replaced, with the coupled constraint proof intentionally unchanged.
+
+The key map is u=x/y, v=(x−1)/(y−1) modulo 53. For distinct x,y∈{2,...,52}, the inverse is y=(1−v)/(u−v) and x=u*y. The candidate writes the inverse using strictly nonnegative Nat modular arithmetic and exactly the original minv Fermat power, not an alternative assumed inverse. Each of the 51 row certificates checks this inverse identity for every off-diagonal column (the diagonal case is explicitly skipped). These exact finite certificates are assembled into `recover_key` for every member of the original allOffDiagonal list. No exhaustive insertion sort or unconstrained global duplicate comparison is evaluated by the kernel.
+
+The source list is proved nodup structurally: allPairs is a flatMap over distinct coordinates with per-row filterMap that retains the first coordinate, ensuring distinct pairs within and across rows. Filtering off-diagonal preserves nodup. The inverse identity makes the key map injective on this actual source list, so its map is nodup.
+
+The original insertion-sort implementation is proved to preserve permutations and produce a pairwise lexicographically ordered list. The original strictlySorted Boolean follows by structural recursion from pairwise order and nodup. Thus the exact pre-existing proposition `strictlySorted (sortPairs (allOffDiagonal.map keyOf)) = true` is kernel-checked, rather than replacing it by a weaker or unrelated proposition.
+
+Full pinned Lean compile exit0: no errors/warnings. New theorem axioms [propext, Classical.choice, Quot.sound]; diagonal theorem remains axiom-free; the coupled constraint theorem still uses its original explicitly disclosed native_decide generated axiom. Scope stays at p=53,a=10,K=13.
+
+Independent Python uses extended modular inverse (pow(x,-1,p)) rather than the Lean exponent. It checks all 2550 off-diagonal inverse identities and exact image; 51 diagonal copies, all other multiplicities 1; original 2601² four-variable count exactly 423879, key-reduced count also 423879. It additionally checks all four coset classes and row cardinalities. Normal/-O output matches. This is corroboration, not a substitute for the Lean result.
+
+## Pending second theorem
+The coupled count remains native in this verified patch. A structural route was built and independently checked in parts: modular factorization keyCross for every p,q, exact original countV4 as a key-list count, permutation invariance, Cartesian grid and diagonal subtraction, and summing row counts. These isolated proof blocks compiled successfully; one attempted monolithic combined draft exited137 (memory) and is not promoted. The draft and exact partial logs are separate from active patch. It would be appropriate to split core source declarations and proof modules cleanly, with import closure verification and exact theorem statement preservation, or further reduce proof size in a subsequent cycle. No universal finite-field or asymptotic BGS claim follows.

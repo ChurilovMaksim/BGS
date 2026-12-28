@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle17_20261228/independent_trace757/independent_finite_type.py", line 84, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle17_20261228/independent_trace757/independent_finite_type.py", line 81, in main
+    poly=sub(det,scale(tr,threshold**2));leaves,nodes=certify(poly)
+                                                      ^^^^^^^^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle17_20261228/independent_trace757/independent_finite_type.py", line 68, in certify
+    need(left[-1]>0,'actual rational midpoint disproves proposed bound')
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle17_20261228/independent_trace757/independent_finite_type.py", line 8, in need
+    if not x:raise ArithmeticError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: actual rational midpoint disproves proposed bound

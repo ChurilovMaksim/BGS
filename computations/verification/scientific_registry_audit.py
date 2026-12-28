@@ -57,77 +57,17 @@ def require_path(rel: str, *, allow_build: bool = False) -> None:
     if not path.exists():
         fail(f"registered path does not exist: {rel}")
 
-# Read only the import header, skipping nested Lean block comments and
-# line comments. This is a structural check for the project's conventional
-# Bgs module names, not a substitute for Lean elaboration.
-LEAN_IMPORT_MODULE = re.compile(r"Bgs(?:\.[A-Za-z0-9_]+)*")
+# The literal import grammar is shared with the repository and results audits.
+sys.path.insert(0, str(ROOT / "computations" / "maintenance"))
+from lean_source_graph import LeanSourceError, active_lean_paths as shared_lean_paths
 
-def lean_local_imports(text: str) -> set[str]:
-    # Mask comments without letting a commented-out import enter the graph.
-    # The token scanner takes delimiters before non-whitespace tokens.
-    result = []
-    depth = 0
-    i = 0
-    while i < len(text):
-        if text.startswith("/-", i):
-            depth += 1
-            result.append(" ")
-            i += 2
-        elif depth and text.startswith("-/", i):
-            depth -= 1
-            result.append(" ")
-            i += 2
-        elif depth:
-            if text[i] == "\n":
-                result.append("\n")
-            i += 1
-        elif text.startswith("--", i):
-            j = text.find("\n", i)
-            i = len(text) if j < 0 else j
-        elif text[i] == '"':
-            result.append(" ")
-            i += 1
-            while i < len(text):
-                if text[i] == "\\":
-                    i += 2
-                elif text[i] == '"':
-                    i += 1
-                    break
-                else:
-                    if text[i] == "\n":
-                        result.append("\n")
-                    i += 1
-        else:
-            result.append(text[i])
-            i += 1
-    if depth:
-        fail("unterminated Lean block comment in active import source")
-    imports = set()
-    for line in "".join(result).splitlines():
-        # Current project style uses one module per line, but support several.
-        match = re.match(r"^\s*import\s+(.+)$", line)
-        if match:
-            imports.update(name for name in match[1].split()
-                           if LEAN_IMPORT_MODULE.fullmatch(name))
-    return imports
 
 def active_lean_paths(root: Path) -> set[Path]:
-    base = (root / "formalization").resolve()
-    pending = ["Bgs"]
-    visited = set()
-    paths = set()
-    while pending:
-        module = pending.pop()
-        if module in visited:
-            continue
-        source = base.joinpath(*module.split(".")).with_suffix(".lean")
-        resolved = source.resolve()
-        if not resolved.is_relative_to(base) or not resolved.is_file():
-            fail(f"missing or out-of-tree active Lean import: {module}")
-        visited.add(module)
-        paths.add(resolved)
-        pending.extend(lean_local_imports(source.read_text(encoding="utf-8")))
-    return paths
+    try:
+        return shared_lean_paths(root)
+    except LeanSourceError as exc:
+        fail(str(exc))
+
 
 def require_lean_path(rel: str, active: set[Path], cid: str) -> None:
     if (not isinstance(rel, str) or not rel.startswith("formalization/")
