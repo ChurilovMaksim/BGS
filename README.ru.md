@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1998 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2061.**
-Доказано в заявленном объёме: 1927; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2003 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2066.**
+Доказано в заявленном объёме: 1932; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2066](mathematics/fixed-map/native_imprimitive_force_profile_complete_deletion.md) | Complete signed deletion of imprimitive actual clean liftable force profiles, including primitive offsets | proved |
+| [BGS-TRACE-2065](mathematics/fixed-map/native_regular_action_extensive_prouhet_phase_resonance.md) | Actual source-typical extensive Prouhet near-energy-resonant occupation profiles at Heisenberg clocks | proved |
+| [BGS-TRACE-2064](mathematics/fixed-map/native_complete_clean_force_signed_cancellation.md) | Complete native clean liftable physical force profile signed cancellation and full far square-energy suppression | proved |
+| [BGS-TRACE-2063](mathematics/fixed-map/native_dense_temporal_repetition_signed_deletion.md) | Uniform actual dense temporal repeated-offset signed deletion, shifted near cosets, and interlaced pair-only record classes | proved |
+| [BGS-TRACE-2062](mathematics/fixed-map/native_full_padic_trace_divided_power_obstruction.md) | Exact full native normalized 41-adic trace ideals, divided-power coefficient congruences and cyclic time-depth refinement | proved |
 | [BGS-TRACE-2061](mathematics/fixed-map/native_coupled_autocorrelation_superplanck_obstruction.md) | Near-native operator completions with entire signed-history autocorrelation stability yet incompatible canonical limits | proved |
 | [BGS-TRACE-2060](mathematics/fixed-map/native_full_vector_closed_history_logarithmic_design.md) | Logarithmic-clock balanced design for exact native closed full-vector Weyl histories and multiple gauge anchors | proved |
 | [BGS-TRACE-2059](mathematics/fixed-map/native_fixed_integer_weight_one_axis_gap_candidate.md) | Uniform native one-axis quantum exact-character gap for arbitrary fixed nonzero integer weights | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-2053](mathematics/fixed-map/native_one_axis_quantum_character_uniform_gap_and_logarithmic_bridge.md) | Uniform actual one-axis exact-character quantum gap and scalar logarithmic closed-history design | proved |
 | [BGS-TRACE-2052](mathematics/fixed-map/native_mixed_tape_exact_character_uniform_quantum_gap.md) | Constant actual mixed-tape-sign exact-character gap by independent shore Hamiltonian groups | proved |
 | [BGS-TRACE-2051](mathematics/fixed-map/native_unavoidable_distinct_charge_heisenberg_near_resonances.md) | Unavoidable all-distinct nonstationary charge crowds and absolute Heisenberg-window obstruction | proved |
-| [BGS-TRACE-2050](mathematics/fixed-map/native_all_tower_joint_full_secular_disjointness.md) | Full direct product of secular symmetric groups and collective splitting-field disjointness for arbitrary algebraic coupling profiles | proved |
-| [BGS-TRACE-2049](mathematics/fixed-map/native_all_degree_quantum_exact_character_permutation_complement_gap.md) | Uniform positive one-step native exact-character quantum gap on the full permutation complement by sublinear chord angular transport | proved |
-| [BGS-TRACE-2048](mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md) | Uniform one-step actual balanced quantum exact-total-character logarithmic gap on the full permutation complement | proved |
-| [BGS-TRACE-2047](mathematics/fixed-map/native_classical_all_degree_total_character_uniform_gap.md) | Uniform classical all-order total-character gap for the two actual translation groups by blow-up and compact averaging | proved |
-| [BGS-TRACE-2046](mathematics/fixed-map/native_adjacent_binary_polylog_closed_mark_design.md) | True exact-closure native polylogarithmic balanced quantum design using adjacent binary marks | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

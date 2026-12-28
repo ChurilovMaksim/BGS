@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+28 December Dirac exact signed-action wave: Exact full native normalized 41-adic trace ideals, divided-power coefficient congruences and cyclic time-depth refinement; Uniform actual dense temporal repeated-offset signed deletion, shifted near cosets, and interlaced pair-only record classes; Complete native clean liftable physical force profile signed cancellation and full far square-energy suppression; Actual source-typical extensive Prouhet near-energy-resonant occupation profiles at Heisenberg clocks; Complete signed deletion of imprimitive actual clean liftable force profiles, including primitive offsets. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
 28 December Dirac 2061 successor wave: Near-native operator completions with entire signed-history autocorrelation stability yet incompatible canonical limits. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
 
 28 December Dirac fifth resumed wave: Constant actual augmented residual-alphabet quantum gap and quadratic-logarithmic exact closed pulse, with weighted polynomial three-observer upgrade; Actual complete signed history autocorrelations and exponential absolute mass cancellation on Heisenberg windows; Actual mixed-tape-sign one-axis constant quantum gap via literal second-jet phase splitting; Uniform native one-axis quantum exact-character gap for arbitrary fixed nonzero integer weights; Logarithmic-clock balanced design for exact native closed full-vector Weyl histories and multiple gauge anchors. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
@@ -1245,7 +1247,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1998 registered claims: 1927 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2003 registered claims: 1932 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1412,7 +1414,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1888 claims)
+### TRACE family (1893 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3304,5 +3306,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2059` | **PROVED** | Uniform native one-axis quantum exact-character gap for arbitrary fixed nonzero integer weights |
 | `BGS-TRACE-2060` | **PROVED** | Logarithmic-clock balanced design for exact native closed full-vector Weyl histories and multiple gauge anchors |
 | `BGS-TRACE-2061` | **PROVED** | Near-native operator completions with entire signed-history autocorrelation stability yet incompatible canonical limits |
+| `BGS-TRACE-2062` | **PROVED** | Exact full native normalized 41-adic trace ideals, divided-power coefficient congruences and cyclic time-depth refinement |
+| `BGS-TRACE-2063` | **PROVED** | Uniform actual dense temporal repeated-offset signed deletion, shifted near cosets, and interlaced pair-only record classes |
+| `BGS-TRACE-2064` | **PROVED** | Complete native clean liftable physical force profile signed cancellation and full far square-energy suppression |
+| `BGS-TRACE-2065` | **PROVED** | Actual source-typical extensive Prouhet near-energy-resonant occupation profiles at Heisenberg clocks |
+| `BGS-TRACE-2066` | **PROVED** | Complete signed deletion of imprimitive actual clean liftable force profiles, including primitive offsets |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

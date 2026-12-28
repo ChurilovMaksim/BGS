@@ -128885,3 +128885,1517 @@ This separates a new genuinely stable component of the deterministic program fro
 \par
 \endgroup
 \endgroup
+
+% Dirac proof source SHA256: 9dfd7bc2cfc44b26988cb5961f4190619717a2c4d4308a29f7b6fae83c974be5
+\begingroup
+\setlength{\emergencystretch}{6em}
+% Full proof SHA256: 9dfd7bc2cfc44b26988cb5961f4190619717a2c4d4308a29f7b6fae83c974be5
+\section{BGS-TRACE-2062: Exact full 41-adic normalized trace arithmetic at the literal
+native coupling, and its archimedean
+obstruction}\label{dirac-BGS-TRACE-2062-0-bgs-trace-2062:exact-full-41-adic-normalized-trace-arithmetic-at-the-literal-native-coupling-and-its-archimedean-obstruction}
+
+\textbf{BGS-TRACE-2062, candidate: precise additional native arithmetic
+and an information obstruction, not a BGS solution.} Let
+\(p=41,N=p^n,\tau=10^{-80}\), and \(U_N=e^{iN\tau A_N}M_N\) be the
+actual native zero-characteristic frozen map. Work with the exact native
+split bare coordinates of TRACE-1458/1998. Remove the common bare phase
+and conjugate by the actual fixed metaplectic coordinate change: in this
+representation \[
+           M_N\ \widehat{=}\ P_\lambda,\qquad
+           \lambda\in(\mathbb Z/p^n)^\times,\quad
+           \operatorname{ord}(\lambda)=5p^{n-1}.
+\] As usual the hat denotes phase removal and unitary equivalence; the
+scalar cancels from \(\operatorname{Tr}U^m\operatorname{Tr}U^{-m}\). We
+use raw modular-half Weyls in these split coordinates, so all their
+entries and multiplication phases belong to \(\mathbb Q(i,\zeta_N)\)
+with integral coefficients at every prime above \(p\). The fixed
+physical \(A=A_N\) is a centered finite Weyl sum whose coefficients have
+denominators prime to \(41\) (FM-001, TRACE-1973); exact metaplectic
+covariance does not change this integrality. By TRACE-1998 §1 all its
+nonzero carriers have \textbf{both} split Weyl coordinates units modulo
+\(41\). Throughout, the ordinary complex exponential and the \(p\)-adic
+exponential are two evaluations of the same formal power series with
+algebraic coefficients, not an asserted identification of their
+transcendental values. Fix any local completion \(K\) of
+\(\mathbb Q(i,\zeta_N)\) at \(p\), write \(\mathcal O\) for its
+valuation ring, and normalize \(\nu_p(p)=1\).
+
+For every integer \(m\), let \[
+         d_m=\min\{n,\nu_p(\lambda^m-1)\},
+\] where the valuation truncated at \(n\) is well defined by the modular
+power, \(d_0=n\). For \(5\nmid m\), \(d_m=0\); for \(5\mid m\ne0\),
+\(d_m=\min(n,1+\nu_p(m/5))\) by the actual split order/LTE. The latter
+follows since the order modulo \(p\) is 5 and \(\lambda^5-1\) has
+valuation one when \(n\ge2\), with the usual binomial step increasing
+the increment valuation by one per power of \(p\).
+
+Define the \textbf{entire full normalized formal trace} \[
+       F_m(z)=p^{-d_m}\operatorname{Tr}\big[(e^{izA}P_\lambda)^m\big]
+               =\sum_{j\ge0} f_{m,j}\frac{z^j}{j!},\qquad m\in\mathbb Z.
+\] We prove the following exact claims.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  For every integer \(m\) and every \(j\ge0\), \(f_{m,j}\in\mathcal O\),
+  and \(f_{m,0}=1\). For \(d_m\ge1\) the native centered unit-shift
+  support gives \(f_{m,1}=0\). There is no restriction to a selected
+  calendar, root, Fourier mask, or short clock.
+\item
+  At the literal algebraic coupling \(s=N\tau\), the local \(p\)-adic
+  evaluations converge and satisfy \[
+   \begin{split}
+   F_m^{(p)}(s)&\in1+p^n\mathcal O \quad(\text{all }m),\\
+   F_m^{(p)}(s)&\in1+p^{2n}\mathcal O \quad(d_m\ge1).
+   \end{split}                                                         \tag{1}
+  \] In particular the normalized complete trace intensity
+  \(F_m^{(p)}(s)F_{-m}^{(p)}(s)\) is in the same congruence classes.
+  Equivalently the \(p\)-adic trace has \textbf{exact} valuation \(d_m\)
+  for every integer clock after bare-phase removal. This is an all-clock
+  statement at the native literal parameter, with genuine \(p\)-adic
+  evaluation, not the previously proved \emph{complex}
+  shrinking-coupling bare-cluster corridor.
+\item
+  More generally, if any centered Hermitian Weyl generator \(A'\) has
+  coefficients congruent to those of \(A\) modulo \(p^J\mathcal O\),
+  \(J\ge0\), then the corresponding divided-power coefficients satisfy
+  \[
+     f'_{m,j}-f_{m,j}\in p^J\mathcal O \quad \text{every }m,j,\qquad
+     F_m'{}^{(p)}(s)-F_m^{(p)}(s)\in p^{J+n}\mathcal O
+                      \quad \text{every }m.                         \tag{2}
+  \] The complete intensity coefficient sequences, and their local
+  evaluations, satisfy the corresponding congruences as well. The entire
+  local characteristic polynomial of \(e^{isA'}P_\lambda\) agrees with
+  that for \(A\) coefficientwise modulo \(p^{J+n}\mathcal O\); both
+  determinants agree exactly.
+\end{enumerate}
+
+Neither the native \(p\)-adic congruences (1), nor arbitrarily precise
+full congruence information (2) combined with the robust fixed-degree
+common-mark information of TRACE-2061, suffices by itself for the
+\textbf{complex} canonical asymptotic. We give explicit comparison
+families with (2) at arbitrarily prescribed precisions \(J=J_N\), while
+their complex canonical energies have incompatible limits. This is a
+single-prime, full divided-power arithmetic obstruction; it does not
+contradict the earlier finite many-good-prime symbolic reconstruction
+with an explicit bounded height class (TRACE-1779). In particular it
+leaves open a method using the exact native sparse coefficients, all
+coefficient identities, and simultaneous archimedean height/action
+estimates.
+
+\subsection{1. Exact p-adic trace ideal for the entire Weyl
+order}\label{dirac-BGS-TRACE-2062-0-bgs-trace-2062:exact-p-adic-trace-ideal-for-the-entire-weyl-order}
+
+Use modulation-first raw Weyls \[
+       D_{a,b}f(x)=e_N(a(x+2^{-1}b))\,f(x+b),
+       \qquad e_N(v)=\zeta_N^v,\qquad
+       P_\lambda f(x)=f(\lambda^{-1}x).
+\] Here \(2^{-1}\) is the inverse modulo \(N\); multiplication phases
+are powers of \(\zeta_N\), hence units in \(\mathcal O\). The normalized
+trace labels in these coordinates may be exchanged relative to the
+original shift-first convention without changing the displayed formula.
+The \(\mathcal O\)-span \(\mathscr W=\sum_{a,b}\mathcal O\,D_{a,b}\) is
+a complete finite free \(\mathcal O\)-algebra (the \(N^2\) ordinary
+Weyls are linearly independent over the number field and local
+completion by exact finite Fourier orthogonality). \(P_\lambda\)
+normalizes it by exact label scaling; this follows directly from the
+permutation formula, not a semiclassical covariance.
+
+For arbitrary raw label \((a,b)\) the trace of \(D_{a,b}P_\lambda^m\) is
+supported on diagonal entries satisfying \[
+                 (\lambda^m-1)x=b\bmod p^n.
+\] If no solution it vanishes. Otherwise the solutions are
+\(x=x_0+p^{n-d_m}t\), \(t\bmod p^{d_m}\). Summing their diagonal phases
+gives \[
+ \operatorname{Tr}(D_{a,b}P_\lambda^m)
+    =e_N(a(x_0+2^{-1}b))
+                 \sum_{t\bmod p^{d_m}} e_{p^{d_m}}(at).
+\] Thus the trace vanishes unless both \(a,b\) are divisible by
+\(p^{d_m}\); when both are divisible it is \textbf{exactly} \(p^{d_m}\)
+times a root of unity. This includes \(m=0\) and full bare periods,
+where \(d_m=n\) and only the zero label survives. For the zero Weyl
+label the trace is precisely \(p^{d_m}\). In particular the linear
+functional \[
+       T_m:\mathscr W\to\mathcal O,\qquad
+       T_m(X)=p^{-d_m}\operatorname{Tr}(XP_\lambda^m)
+\] is integral on the \textbf{entire} order, with \(T_m(I)=1\) and
+\(T_m(p^J\mathscr W)\subset p^J\mathcal O\), uniformly over all clocks.
+This is the exact split arithmetic input.
+
+\subsection{2. Formal divided powers, specialization and
+determinant}\label{dirac-BGS-TRACE-2062-0-bgs-trace-2062:formal-divided-powers-specialization-and-determinant}
+
+For \(m>0\), remove the final \(P_\lambda^m\) factor: \[
+      (e^{izA}P_\lambda)^m P_\lambda^{-m}
+         =\prod_{\ell=0}^{m-1} e^{iz A_\ell},\qquad
+           A_\ell=P_\lambda^\ell A P_\lambda^{-\ell}.
+\] Every \(A_\ell\in\mathscr W\). For negative \(m\) the inverse
+\(P_\lambda^{-1}e^{-izA}\) gives the same kind of finite product of
+rotated negative generators. At \(m=0\) it is the identity. Its \(j\)-th
+formal derivative at \(z=0\) lies in \(\mathscr W\): summing
+noncommutative products of \((i A_\ell)^{j_\ell}\) (or their negative
+counterparts) over \(\sum_\ell j_\ell=j\), each coefficient is the
+ordinary integer multinomial \({j!}/{\prod j_\ell!}\). Hence \(T_m\) of
+this coefficient lies in \(\mathcal O\); this is exactly \(f_{m,j}\).
+The first derivative is a sum of conjugated native nonzero unit-carrier
+Weyls with their actual coefficients. Bare dilation preserves unity of
+both split coordinates. If \(d_m\ge1\), every term is killed by \(T_m\),
+so \(f_{m,1}=0\). The \(m=0\) case is immediate.
+
+If \(A'-A\in p^J\mathscr W\), the two generators and every conjugate
+coincide modulo that ideal. The previous explicit integer polynomials in
+the finitely many operators thus coincide modulo \(p^J\mathscr W\) for
+all derivative orders and every finite clock, simultaneously with no
+clock-dependent factor. Applying the full normalized trace gives the
+first assertion of (2). The same holds for products of such
+divided-power series: the coefficient of order j in the product is the
+sum with integer binomial weights. In particular it applies to the
+actual formal intensity \(F_m(z)F_{-m}(z)\), which at real z is the
+original complex intensity divided by \(p^{2d_m}\) when the exponential
+is evaluated complexly.
+
+Now \(\nu_p(s)=n\) because \(\tau\) is a \(p\)-adic unit. The elementary
+factorial valuation bound
+\(\nu_p(j!)=\sum_{r\ge1}\lfloor j/p^r\rfloor\le (j-1)/(p-1)\) for
+positive j shows that \(s^j/j!\) has valuation at least \(jn-(j-1)/40\),
+tending to \(+\infty\). For each \(j\ge1\) this valuation is at least
+\(n\); for \(j\ge2\) it is at least \(2n\) (j=2 has no denominator
+factor, and \(j\ge3\) the bound suffices). Thus the local exponential
+and all divided-power series converge in the finite-dimensional complete
+local order. Finite products preserve their formal identities. Their
+constant coefficient is 1, and when \(d_m\ge1\) the first derivative
+vanishes. This proves (1), exact valuation \(d_m\), and the evaluated
+congruence (2). The complete local intensity has the same congruences
+since both normalized factors belong to \(1+p^n\mathcal O\), hence are
+integral units. No factor grows with \(m\), even if \(m\) itself is
+enormous or has very large p-power divisibility.
+
+The matrix \(e^{isA'}-e^{isA}\) in the local completion lies in
+\(p^{J+n}\mathscr W\), by the same coefficient differences of the power
+series themselves. Multiplying by \(P_\lambda\) gives entrywise
+congruence modulo \(p^{J+n}\mathcal O\) of the actual local matrices.
+Every characteristic-polynomial coefficient is an integer polynomial of
+matrix entries (principal minor sums), giving the claimed entire local
+spectral determinant congruence. Their local determinants are exactly
+\(\det P_\lambda\) by \(\operatorname{Tr}A'=\operatorname{Tr}A=0\) and
+\(\det e^B=e^{\operatorname{Tr} B}\) wherever the matrix exponential
+converges; the same formal algebraic identity also holds complexly. This
+last identity follows for a matrix via triangularization over the
+algebraic closure, or directly as a formal power-series identity. Thus
+removing/restoring the same actual bare scalar phase changes neither the
+relative determinant equality nor the complex or local trace intensity.
+
+\subsection{3. Exact-arithmetic information barrier even with a
+same-support
+deformation}\label{dirac-BGS-TRACE-2062-0-bgs-trace-2062:exact-arithmetic-information-barrier-even-with-a-same-support-deformation}
+
+The ring \(p^J\mathbb Z_{(p)}\) is dense in the ordinary real line: for
+example choose positive integers \(q\equiv1\bmod p\) tending to infinity
+and pick the numerator \(p^J k\) nearest to \(qx\); then
+\(p^J k/q\to x\) and its local valuation is at least \(J\). This holds
+for every finite \(J\), however large. Every rational denominator used
+is prime to \(p\).
+
+Given \textbf{any} sequence of positive precisions \(J_N\), choose
+integers \(q_N\equiv1\bmod p^{J_N}\) so large that \(q_N^{-1}\) is much
+smaller than every desired Archimedean error scale, e.g.~\(e^{-N}\). Set
+\(A'_N=q_N^{-1}A_N\). This is centered Hermitian, the exact same finite
+raw Weyl support, and differs by an element of \(p^{J_N}\mathscr W\),
+since \(q_N^{-1}-1\in p^{J_N}\mathbb Z_{(p)}\). Thus (2) holds at those
+prescribed depths on every normalized full formal trace and every
+integer local clock, including characteristic-polynomial congruences.
+Yet its complex free step \(e^{iN\tau A_N/q_N}M_N\) has
+\(\|e^{iN\tau A_N/q_N}M_N-M_N\|\le C N|\tau|/q_N\). This is far inside
+the bare transfer window of TRACE-1998/1973; its complex canonical
+statistic and all fixed factorial windows are the arithmetic
+bare-cluster law (canonical scalar strictly greater than \(8/3\),
+TRACE-1977). In particular the p-adic data (1)--(2) alone cannot
+establish the desired complex universality limit within this
+same-support class. The scalar is rational but no longer the prescribed
+literal coefficient scale, and this vanishing-strength deformation need
+not retain the fixed-degree norm gaps of the native actual map.
+
+\subsection{4. Simultaneous arbitrarily deep p-adic arithmetic and full
+history stability with incompatible complex
+residues}\label{dirac-BGS-TRACE-2062-0-bgs-trace-2062:simultaneous-arbitrarily-deep-p-adic-arithmetic-and-full-history-stability-with-incompatible-complex-residues}
+
+A stronger comparison also retains the \textbf{robust} information of
+TRACE-2061, including actual common-mark joint moments,
+counting-\(\ell^2\) closeness of full histories/correlations, short
+trace prefix accuracy, every fixed-degree character gap and the exact
+native determinant. This time one must allow additional Weyl carriers:
+we make no assertion that the full sparse native support permits
+arbitrary small complex changes with independently prescribed spectral
+shifts.
+
+Fix \(\tfrac12<\alpha<1\), \(0<\beta<(2\alpha-1)/3\), and any integer
+precision schedule \(J_N\ge1\). Take the high/low same-eigenbasis
+generic determinant-corrected comparison matrices
+\(B_N^{\rm high},B_N^{\rm low}\) of TRACE-2061, in the same
+phase-removed split physical representation. Both have determinant
+\(\det P_\lambda\). For either matrix \(B_N\),
+\(B_NP_\lambda^{-1}\in{\rm SU}(N)\). At fixed N there exists a traceless
+Hermitian matrix \(H_N\) with \(e^{isH_N}=B_NP_\lambda^{-1}\):
+diagonalize the unitary, choose real angles, and shift one angle by an
+integer multiple of \(2\pi\) so the sum of all angles is zero
+(determinant one); divide by \(s\ne0\). No uniform bound on \(H_N\) is
+needed.
+
+For odd N each nonzero raw Weyl label pairs with a different negative
+label, and \(D_v^*=D_{-v}\). The matrices \(D_v+D_{-v}\) and
+\(i(D_v-D_{-v})\) for one representative per opposite pair form a real
+basis of traceless Hermitian matrices in the split complex
+representation. Their coefficients are integral in every local Weyl
+order. Expand \(H_N-A_N\) in this finite basis. Approximate each real
+coefficient by an element of \(p^{J_N}\mathbb Z_{(p)}\), arbitrarily
+closely over the reals as above. The resulting additional generator
+yields a traceless Hermitian \(A'_N\) in the algebraic raw Weyl order,
+\(A'_N-A_N\in p^{J_N}\mathscr W\) at every prime above p, and at the
+same time \(\|A'_N-H_N\|\) arbitrarily small. For real s, the exact
+unitary Duhamel bound gives \[
+       \|e^{isA'_N}P_\lambda-B_N\|
+          \le |s|\|A'_N-H_N\|\le \eta_N ,
+\] where we can prescribe \(\eta_N\le e^{-N}\) and also any smaller
+N-specific tolerance controlling the simple eigenbasis neighborhoods of
+the finite comparison spectrum. Restoring the original common phase and
+inverse metaplectic conjugation gives comparators of the actual complex
+form \(U'_N=e^{isA'_N}M_N\) with algebraic centered generators, exact
+native bare step and determinant; the primed generator notation after
+restoring coordinates means the corresponding exact conjugate. No exact
+native eigenbasis or generic balanced angular independence is asserted
+for these new comparison matrices. They can however be made simple, and
+their eigenbasis arbitrarily close to that of the original TRACE-2061
+comparators, by taking \(\eta_N\) below the minimum positive finite
+eigenvalue separation with a suitable margin; this is ordinary
+continuity of isolated finite spectral projections.
+
+The operator-norm rates to the native \(U_N\) are unchanged from
+TRACE-2061: \(O(N^{-\alpha})\) and \(O(\log N/N)\). Exact cyclic marked
+words using the \textbf{same actual} physical scalar Weyl modulation
+satisfy the deterministic bound \[
+ \big|\operatorname{Tr}Y_{U'}(a)-\operatorname{Tr}Y_{B}(a)\big|
+                   \le Nm\eta_N
+\] for every sequence \(a\), by unitary product telescope, including the
+unmarked sequence. Since every trace magnitude is at most \(N\), this
+preserves all fixed-degree mixed complex moments of these marks with the
+native traces at positive proportional Heisenberg clocks (errors bounded
+by a fixed-degree polynomial in N times \(\eta_N\)); it likewise
+preserves the coupled full-history/correlation counting-\(\ell^2\)
+comparisons by the exact Fourier Parseval identities TRACE-2061 (4). It
+preserves the \(m\le N^\beta\) prefix sup error \(o(1)\). The scalar
+trace changes by at most \(Nm\eta_N\), so the canonical energies change
+by at most \[
+  N^{-2}\sum_{m\asymp N} w(m/N)\,2N^2m\eta_N=O(N^2\eta_N)=o(1).
+\] Hence one such algebraic-generator comparison family still satisfies
+\(\mathcal V_N(U'_{\rm high})\ge c N^{1-\alpha}\to\infty\), while the
+other satisfies \(\mathcal V_N(U'_{\rm low})\to8/3\). All separate
+fixed-degree norm gaps are stable by the original operator-norm
+perturbation estimate TRACE-2061. Both families share (2) with the
+actual native generator at \textbf{arbitrarily prescribed} \(41\)-adic
+depth \(J_N\), for all normalized formal derivative orders, all integer
+local clocks and the full local characteristic polynomial.
+
+This is not a counterexample to the literal sparse native map, nor to a
+putative proof from its exact coefficients or exact archimedean action
+identities. The dense generator freedom and unrestricted rational
+prime-to-\(41\) denominators are essential to this simultaneous
+comparator construction; no height bound uniform in \(N\) was imposed.
+It proves that even complete normalized \(41\)-adic modular
+trace/determinant information at arbitrarily high prescribed precision,
+together with the previously proved robust common-mark and all
+fixed-degree gap information, does not by itself determine boundedness
+of the complex canonical statistic. A successful arithmetic attack on
+the actual signed residual must exploit additional height-controlled,
+exact sparse native archimedean structure or a stronger signed readout
+than these modular congruences plus counting-\(\ell^2\) array stability.
+
+\textbf{Predecessors and validation boundary.} TRACE-1458/1998 supply
+split cyclic dilation and unit split Weyl carriers; FM-001/1973 supply
+the actual centered p-integral Weyl coefficients. TRACE-1778/1779
+address exact symbolic coefficient-only reduction at good primes, finite
+many-prime height reconstruction, and discontinuity of reducing
+numerical approximations; they do not supply this full normalized split
+trace-ideal/convergence theorem at the bad ramified tower prime itself
+or the simultaneous algebraic-generator common-mark counterexample.
+TRACE-2061 supplies the incompatible complex comparators and history
+stability; TRACE-1998/1977 supply bare complex comparison in §3. Only
+elementary finite Weyl character algebra, p-adic factorial bounds,
+integral power-series products and real density of prime-to-p rationals
+are new inputs. Finite exact checks and Lean can verify trace ideal,
+divisibility and coefficient congruence kernels, not establish the
+fixed-map complex BGS asymptotic.
+\endgroup
+
+% Dirac proof source SHA256: b63c04f5f5223ccbcb371895343cfb9f282714bab2fb75517ef49e3560f5f21e
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2062}
+% Full proof SHA256: b63c04f5f5223ccbcb371895343cfb9f282714bab2fb75517ef49e3560f5f21e
+\subsection{TRACE-2062 companion: Clock-depth refinement of the full 41-adic normalized trace via
+cyclic divided-power
+compositions}\label{dirac-BGS-TRACE-2062-1-bgs-trace-2062-cyclic:clock-depth-refinement-of-the-full-41-adic-normalized-trace-via-cyclic-divided-power-compositions}
+
+\textbf{Companion candidate to TRACE-2062.} Retain that theorem's split
+raw Weyl order \(\mathscr W\), bare \(P_\lambda\), \(N=41^n\), local
+completion \(K\), normalized integral trace functionals \(T_m\), actual
+centered integral generator \(A\), and \(s=N10^{-80}\). For every
+nonzero integer clock \(m\) let \(h_m=\nu_p(|m|)\), and let \[
+  p^{-d_m}\operatorname{Tr}[(e^{izA}P_\lambda)^m]
+       = \sum_{j\ge0}f_{m,j}z^j/j!
+\] be the same entire normalized formal trace of TRACE-2062. We prove \[
+  f_{m,j}\in p^{\max(0,h_m-\nu_p(j))}\mathcal O
+                 \qquad(m\ne0,\ j\ge1).                             \tag{1}
+\] If \(A'-A\in p^J\mathscr W\) with the same bare step, then the
+coefficient differences have the additional depth \(J\). At the literal
+\textbf{local \(p\)-adic} evaluation, \[
+ \begin{aligned}
+  F_m^{(p)}(s)-1 &\in p^{n+h_m}\mathcal O & &(m\ne0),\\
+  F_m^{(p)}(s)-1 &\in p^{2n+h_m}\mathcal O & &(d_m\ge1,\ m\ne0),\\
+  F_m'{}^{(p)}(s)-F_m^{(p)}(s)&\in p^{J+n+h_m}\mathcal O &&(m\ne0).
+ \end{aligned}                                                          \tag{2}
+\] When both generators kill the first derivative for these clocks
+(e.g.~the scaled actual same support comparison), the difference also
+has \(J+2n+h_m\) depth if \(d_m\ge1\). These same clock-depth
+congruences for the complete normalized trace intensity
+\(F_m^{(p)}(s)F_{-m}^{(p)}(s)\) follow by multiplication of integral
+units. No restriction on m relative to N is used; in particular this
+improves at high-primary clocks on the full Heisenberg band. This is
+congruence of the local value, not of its complex exponential
+evaluation.
+
+\textbf{Proof.} Write \(M=|m|\ge1\). For positive m the \(j\)-th formal
+derivative of the unnormalized trace is \[
+    \sum_{j_1+\cdots+j_M=j}
+       \binom{j}{j_1,\ldots,j_M}
+               \operatorname{Tr}\big[(iA)^{j_1} P_\lambda\cdots
+                                      (iA)^{j_M} P_\lambda\big].
+\] For negative m use the same sum with factors
+\(P_\lambda^{-1}(-iA)^{j_t}\). Each normalized summand after
+multiplication by \(p^{-d_m}\) is in \(\mathcal O\), by the Weyl-order
+trace ideal of TRACE-2062 §1 and exact bare covariance. The identical
+holds for A', and their termwise differences are in \(p^J\mathcal O\) by
+integer polynomial congruence; indeed powers of A' and A are congruent
+in \(\mathscr W\), and moving all bare factors to the right retains that
+congruence. This reasoning does not replace the noncommuting products by
+a commutative model, and does not divide by a possible small
+matrix-entry coefficient.
+
+The cyclic group of order M rotates the composition
+\((j_1,\ldots,j_M)\). Its orbit consists of equal normalized summands,
+because the multinomial is rotation-invariant and the conventional
+matrix trace is cyclic. If the orbit length is \(L\mid M\), the
+composition consists of \(M/L\) repetitions of its first period-\(L\)
+block. Therefore \(M/L\) divides \(j\), and \[
+                 \nu_p(L)\ge \max(0,\nu_p(M)-\nu_p(j)).
+\] Every orbit's total contribution is an integer \(L\) times its
+integral normalized summand, proving (1), and the identical termwise
+comparison gives (1) with extra J for differences. This holds for all
+\(j\ge1\) (j=0 left separately), including a normally enormous number of
+compositions. There is no sum of absolute complex amplitudes here.
+
+For positive \(j\), set \(v=\nu_p(j)\). Since \(p^v\le j\) and
+\(p^v\ge1+(p-1)v\), we have \(v\le(j-1)/(p-1)\). Also
+\(\nu_p(j!)\le(j-1)/(p-1)\) as usual. Thus \[
+ \nu_p(f_{m,j}s^j/j!)\ge h_m+jn-\nu_p(j!)-\nu_p(j)
+                  \ge h_m+jn-2(j-1)/(p-1).
+\] For \(j\ge1\) the final expression is at least \(h_m+n\) because \(p=41\)
+and \(n\ge1\); for \(j\ge3\) it is at least \(h_m+2n\) (since
+\((j-2)n\ge2(j-1)/40\)), and for j=2 the direct factorial/clock terms
+vanish because \(p\ne2\). If the first coefficient vanishes, as when
+\(d_m\ge1\) for the actual unit-shift generator, this gives the stronger
+depth. The series converges already by TRACE-2062 §2, so the closed
+local ideals contain the sum. Applying the same argument to the
+differences yields (2) with the extra J. Negative clocks have the same d
+and h, and all F factors are integral units, giving the complete
+intensity corollary.
+
+This arithmetic refinement does not imply a complex signed bound. The
+arbitrarily deep p-congruent comparison generators of TRACE-2062 satisfy
+the refined constraints, with prescribed J and same-support
+first-derivative information if one uses the scalar deformation. Thus
+the improvement factors attached to deep modular clock recurrence do not
+overcome the lack of a controlled cross-field or bounded-height
+archimedean readout. No modification of the actual physical model is
+made in proving (1)--(2); only the separate obstruction uses
+comparators. No full BGS result or positive-tightness result follows.
+\endgroup
+
+% Dirac proof source SHA256: 0fd81fda2c1bc67ce74e85eb790bdd5ca7bc04e41a1f6161be58806dd02259a7
+\begingroup
+\setlength{\emergencystretch}{6em}
+% Full maintained proof source SHA256: 0fd81fda2c1bc67ce74e85eb790bdd5ca7bc04e41a1f6161be58806dd02259a7
+\begingroup
+\setlength{\emergencystretch}{5em}
+\section{Complete signed deletion of dense repeated offset histories,
+including growing repetition
+counts}\label{dirac-BGS-TRACE-2063-0-trace2063-complete-signed-deletion-of-dense-repeated-offset-histories-including-growing-repetition-counts}
+
+\textbf{BGS-TRACE-2063 candidate.} Use the actual literal
+odd-dimensional native \(U_N=e^{iN10^{-80}A_N}M_N\), its primitive
+scalar modulation \(Z\) as in TRACE-2053, and the actual single-body
+closed path amplitudes and signed offset autocorrelation
+\(C_m^{\rm sb}(d)\) of TRACE-2057 (12)--(15). All traces below are
+ordinary. No randomness is added to the physical period. Fix
+\(0<a<b<\infty\) and all integer clocks \(aN\le m\le bN\). Write
+\(m=rp\), with arbitrary integers \(r\ge2,p\ge1\), \textbf{not
+necessarily fixed}. Write \(d_{i,j}=d_{ip+j}\) for
+\(0\le i<r,\ 0\le j<p\).
+
+At each folded date \(j\) choose any deterministic shifts
+\(b_{i,j}\in\mathbb Z/N\) and arbitrary subset
+\(J_j\subset\mathbb Z/N\). Call that date good when \[
+             (d_{0,j},\ldots,d_{r-1,j})
+      =(x+b_{0,j},\ldots,x+b_{r-1,j})\quad\text{for some }x\in J_j .       \tag{1}
+\] The choices may depend on \(N,m,r,j\) arbitrarily. In particular (1)
+is a broad affine coset with an arbitrary trimmed set of possible common
+labels, not a prescribed single exact character history. There exist
+fixed \(0<\delta<1/2\), \(c>0\), and \(N_0\), independent of every such
+choice and of \(r,p,m\), such that \[
+\boxed{\begin{aligned}
+ &\sum_{\substack{d\in(\mathbb Z/N)^m:\
+       \#\{j:\text{date }j\text{ not good}\}\le\lfloor\delta p\rfloor}}
+       C_m^{\rm sb}(d)\\
+ &\qquad=\mathbf1_{\{d=0\text{ satisfies the condition}\}}+O(e^{-c m}).
+\end{aligned}}                                                               \tag{2}
+\] The sum is once counted, with the original full phases. In particular
+the entire \(N^p\)-size library of exact repeated offset words evaluates
+to \(1+O(e^{-cm})\). This does \textbf{not} follow by summing the
+pointwise estimate TRACE-2057: for fixed \(r\), its error factor
+\(N^p\vartheta_1^m\) need not tend to zero.
+
+Taking \(b_{i,j}=0\), \(J_j=\mathbb Z/N\) and requiring all dates good,
+one obtains a further once-counted consequence across \textbf{all}
+proper periods: \[
+\boxed{\quad
+  \sum_{d:\,\text{minimal cyclic period of }d<m} C_m^{\rm sb}(d)
+                    =1+O(e^{-c' m}).\quad}                            \tag{3}
+\] Here every word, including the zero word, occurs once and no union of
+overlapping signed sums has been treated as positive. Hence the complete
+primitive-period offset words carry \[
+  \sum_{d:\,\text{minimal cyclic period of }d=m} C_m^{\rm sb}(d)
+             =|\operatorname{Tr}U_N^m|^2-1+O(e^{-c'm}).              \tag{4}
+\] With the project's prescribed weight \(w\), their full canonical
+signed subtotal is \(V_N(U_N)-8/(3N)+o(1/N)\). This is an exponential
+deletion of a genuinely dense temporally correlated coherent family, not
+an evaluation of the remaining primitive family.
+
+\subsection{1. Exact chronological folding and the cyclic
+scalar/traceless sector
+rule}\label{dirac-BGS-TRACE-2063-0-trace2063-exact-chronological-folding-and-the-cyclic-scalartraceless-sector-rule}
+
+Identify \(\mathcal K=\operatorname{End}(\mathbb C^N)\) with
+\(\mathbb C^N\otimes\overline{\mathbb C^N}\), carrying the normalized
+Hilbert--Schmidt structure. Let \(Q=\operatorname{Ad} U_N\), and \(P_c\)
+be the actual rank-\(N\) one-axis affine projection for
+\(\operatorname{Ad} Z\) with character \(e_N(c)\). Use precisely the
+single-body offset sign of TRACE-2057 (14): \[
+ C_m^{\rm sb}(d)=\operatorname{Tr}_{\mathcal K}
+                 \big(P_{-d_0}Q\cdots P_{-d_{m-1}}Q\big).        \tag{5}
+\] This identity uses the two actual one-body trace factors and the
+conjugate representation on the second endpoint. It is not a partial
+antiunitary conjugation of one adjoint tape. In particular \(P_c\) is
+the same projector as in the actual TRACE-2053 and 2059 one-axis gap
+theorems.
+
+Let \(B_i=\prod_{j=0}^{p-1}(P_{-d_{i,j}}Q)\) in the displayed order, and
+let \(S_r\) be the cyclic left shift on \(\mathcal K^{\otimes r}\):
+\(S_r(v_0\otimes\cdots\otimes v_{r-1})=v_1\otimes\cdots\otimes v_{r-1}\otimes v_0\).
+For any matrices \(B_i\) on \(\mathcal K\), direct contraction of the
+standard tensor basis gives \[
+       \operatorname{Tr}(B_0\cdots B_{r-1})
+       =\operatorname{Tr}\big(S_r(B_0\otimes\cdots\otimes B_{r-1})\big).
+                                                                    \tag{6}
+\] For sets \(E_j\subset(\mathbb Z/N)^r\) define their exact orthogonal
+folded projectors \[
+     R_j(E_j)=\sum_{c\in E_j}\bigotimes_{i=0}^{r-1}P_{-c_i},\qquad
+     Q_r=Q^{\otimes r}.
+\] All summands here are orthogonal; no estimate on the norm of an
+arbitrary union of character blocks is assumed. By multilinearity of
+(6), the \textbf{complete coherent sum} with each folded tuple required
+to be in its prescribed \(E_j\) is exactly \[
+      \sum_{d:\ (d_{i,j})_i\in E_j\ \forall j} C_m^{\rm sb}(d)
+        =\operatorname{Tr}\left[S_r\prod_{j=0}^{p-1}(R_j(E_j)Q_r)\right].
+                                                                    \tag{7}
+\] There is no intermediate free seam or phase averaging.
+
+Put \(\mathcal K_0=\mathbb C I\), \(\mathcal K_*=\{I\}^{\perp}\). The
+decomposition into the \(2^r\) sectors
+\(\mathcal H_T=\bigotimes_i\mathcal K_{\epsilon_i}\),
+\(T\subset\{0,\ldots,r-1\}\) the positions of \(*\), is orthogonal and
+reducing for every \(R_j(E_j)\) and \(Q_r\). The seam sends
+\(\mathcal H_T\) to the cyclically shifted sector \(\mathcal H_{T-1}\).
+A diagonal trace from a sector is therefore zero unless \(T=T-1\), which
+by transitivity means either \(T=\varnothing\) or
+\(T=\{0,\ldots,r-1\}\). The scalar trace is exactly one if every \(E_j\)
+contains the zero tuple, and zero otherwise. The only possible remainder
+is thus the trace on \[
+                         \mathcal H_*=\mathcal K_*^{\otimes r}.
+                                                                    \tag{8}
+\] There is \textbf{no factor \(2^r\)} from sector enumeration, and no
+use of a growing-degree spectral gap.
+
+\subsection{2. Tensorized fixed two-tape exact-character
+gap}\label{dirac-BGS-TRACE-2063-0-trace2063-tensorized-fixed-two-tape-exact-character-gap}
+
+Use the constants \(0<\vartheta_1,\vartheta_2<1\) of TRACE-2053 in
+degree one, and TRACE-2059 in exactly two distinct weight classes
+\(+1,-1\), one adjoint tape per class, respectively. Their stated
+matching invariant spaces are the scalar line and the two-tape scalar
+tensor line; in particular the two-tape gap holds on
+\(\mathcal K_*\otimes\mathcal K_*\). Increase either constant if
+necessary to make it strictly positive. These fixed choices do not
+depend on \(r\).
+
+When \(E_j\) is the good set of (1), every pair of its positions obeys
+the fixed affine relation \[
+                      c_i-c_l=b_{i,j}-b_{l,j}.
+\] Partition the \(r\) tapes into \(s=\lfloor r/2\rfloor\) disjoint
+pairs, with one unrestricted spectator if \(r\) is odd. The good
+projector \(R_j\) is a subprojection of the tensor product of these
+\(s\) exact two-tape weighted character projections (with the overall
+minus sign from (5)) and the unrestricted spectator. Each such
+subprojection identity follows directly by expanding the pair projector
+in the commuting one-axis character projections on its two tapes. The
+pair projectors and good projectors reduce (8); in particular no
+alternative invariant span or repeated weight class is used. It follows
+that on (8), \[
+             \|R_{j'} Q_r R_j\|\le \vartheta_2^s
+               \quad \text{if both }j,j'\text{ are good-set projectors}.
+                                                                    \tag{9}
+\] Indeed insert the larger tensor product projections on both sides.
+The resulting operator is the tensor product of \(s\) independent
+two-tape exact blocks bounded by \(\vartheta_2\) and at most one unitary
+spectator. Multiplying by the endpoint subprojections cannot enlarge its
+norm. This is a genuine tensor operator norm identity, requiring no
+asymptotic independence of the physical tapes.
+
+For a prescribed defect schedule \(D\subset\{0,\ldots,p-1\}\), use the
+good projector at each \(j\notin D\) and its exact complement \(I-R_j\)
+at each \(j\in D\). In (7) all these projectors reduce (8). There are at
+least \(p-1-2|D|\) internal adjacent edges having both good projectors;
+ignore the possible seam edge. By (9), submultiplicativity of the
+internal product (insert each repeated projection once, using
+idempotence), and contractivity of all other blocks, the modulus of its
+trace on (8) is at most \[
+           N^{2r}\vartheta_2^{s\max\{0,p-1-2|D|\}} .              \tag{10}
+\] The unitary seam preserves (8) and cannot increase the operator norm.
+We use the ambient bound \(N^{2r}\) for the trace rank in (10); in the
+all-good case it can be replaced by \(N^{r+1}\), since there are at most
+\(N\) allowed tuples at the first date, each tensor projection has rank
+\(N^r\), and the trace of the product with the seam has rank at most
+that of its first projection. For the unshifted exact repeated sets the
+seam itself commutes with \(R_0\), so trace cyclicity and insertion of
+\(R_0\) at the terminal end give all \(p\) gap edges and the sharper
+bound \(N^{r+1}\vartheta_2^{sp}\). We do not assume seam commutation for
+the arbitrary shifted or trimmed sets.
+
+Every exact schedule gives a disjoint set of calendars. Accordingly its
+scalar contribution is one precisely when it contains the zero history,
+and summing over schedules with \(|D|\le\delta p\) gives precisely the
+scalar in (2). For \(0<\delta<1/2\) the elementary binomial entropy
+bound \[
+    \sum_{j=0}^{\lfloor\delta p\rfloor}{p\choose j}\le e^{pH(\delta)},
+       \qquad H(t)=-t\log t-(1-t)\log(1-t),                         \tag{11}
+\] follows by expanding \((t+(1-t))^p\) and using that each selected
+Bernoulli weight is at least \(t^{tp}(1-t)^{(1-t)p}\). Thus the sum of
+all remainders in (10) is bounded by \[
+      N^{2r}\exp\{pH(\delta)-\lambda_2 s(p-1-2\delta p)\},
+                 \qquad \lambda_2=-\log\vartheta_2>0.             \tag{12}
+\] The formula with a possibly negative exponent factor remains an upper
+bound by contractivity.
+
+\subsection{3. Large repetition counts: exact free-date completion
+before
+counting}\label{dirac-BGS-TRACE-2063-0-trace2063-large-repetition-counts-exact-free-date-completion-before-counting}
+
+For each schedule \(D\), expand every bad projector as \(I-R_j\). This
+is an exact inclusion--exclusion with at most \(2^{|D|}\) terms, not an
+absolute count of all its unconstrained character labels. Each resulting
+term constrains at least \(p-|D|\) folded dates to their prescribed good
+sets; other dates are wholly unrestricted. For every constrained folded
+date there are at most \(N\) tuple choices, so at most \(N^p\) choices
+in total. After fixing them, return to the original one-tape chronology
+(5) or (7). Sum the completely free character labels by \(\sum_cP_c=I\)
+\textbf{before} estimating the trace. In particular at least \(m-r|D|\)
+physical dates have prescribed one-axis character projections; at least
+\(m-2r|D|\) directed edges of the original cyclic time calendar join two
+such dates. Consecutive prescribed projections on such an edge yield the
+actual degree-one gap \(\vartheta_1\) on \(\mathcal K_*\) from
+TRACE-2053. Every unrestricted intervening factor costs at most one (a
+unitary step). To use all eligible cyclic edges, rotate the trace to
+begin at a prescribed projection, close it by a copy of that projection,
+and use its rank at most \(N\). Since \(\delta<1/2\), such a projection
+always exists. The scalar term is retained exactly according to its
+membership; the non-scalar trace for this choice is bounded by
+\(N\vartheta_1^{m-2r|D|}\).
+
+Consequently for a given schedule its complete signed remainder has
+bound \[
+               2^{|D|}N^{p+1}\vartheta_1^{m-2r|D|}.               \tag{13}
+\] The scalar contributions in this expansion obey ordinary
+inclusion--exclusion and equal the original exact schedule's scalar
+membership. The full sum over defect schedules thus has remainder at
+most \[
+    N^{p+1}\exp\{p[H(\delta)+\delta\log2]
+                 -\lambda_1(1-2\delta)m\},\qquad
+                   \lambda_1=-\log\vartheta_1>0.                 \tag{14}
+\] This proof matters for large \(r\): simply counting all arbitrary
+labels at the bad folded dates would cost up to \(N^{r|D|}\) and would
+not give a dimension-uniform defect fraction. The free-date sum is
+coherent and exact.
+
+\subsection{4. Uniform choice of constants and full divisor
+union}\label{dirac-BGS-TRACE-2063-0-trace2063-uniform-choice-of-constants-and-full-divisor-union}
+
+Choose a fixed \(\delta\in(0,1/8)\) small enough that
+\(H(\delta)<\lambda_2(1-2\delta)/4\). Then choose \(C>0\) sufficiently
+large that \(1/C<\lambda_1(1-2\delta)/4\). For \(r\le C\log(2N)\),
+\(p=m/r\to\infty\) uniformly and \(s\ge r/3\). For all sufficiently
+large \(N\), \(p-1-2\delta p\ge (3/4)(1-2\delta)p\). In (12), because
+\(s\ge1\), \(pH(\delta)\le \lambda_2(1-2\delta)sp/4\). Thus its
+logarithm is at most \[
+             2r\log N-\tfrac12\lambda_2(1-2\delta)sp
+          \le O_C((\log N)^2)-\tfrac16\lambda_2(1-2\delta)m .
+\] Since \(m\ge aN\), this is uniformly \(-c_2m\) for some \(c_2>0\).
+For \(r>C\log(2N)\), \(p\log N\le m/C\); moreover
+\(p[H(\delta)+\delta\log2]=O(m/\log N)=o(m)\) and \(\log N=o(m)\)
+uniformly. Formula (14) is then bounded by \(e^{-c_1m}\) for some
+\(c_1>0\). The minimum of the two constants proves (2). In the second
+range \(p\) may be one or bounded; the argument remains valid. No
+growing-degree application of TRACE-2059 occurred.
+
+For (3) let \(A_m(q)\) be the sum of \(C_m^{\rm sb}(d)\) over words with
+period dividing \(q\), \(q\mid m\). Exact repetition uses \(r=m/q\);
+hence all proper divisors \(q<m\) satisfy \(A_m(q)=1+O(e^{-cm})\)
+uniformly by the preceding proof (with zero defects). Define \(B_m(q)\)
+by the corresponding exact minimal cyclic period (necessarily a divisor
+of \(m\)). Finite partitioning gives \(A_m(q)=\sum_{t\mid q}B_m(t)\)
+exactly even for complex signed weights. Arithmetic Möbius inversion
+yields \[
+     B_m(m)=A_m(m)+\sum_{\substack{q\mid m\\q<m}}\mu(m/q)A_m(q)
+             =A_m(m)-1+O(m e^{-cm}).
+\] Indeed \(\sum_{q\mid m}\mu(m/q)=0\) for \(m>1\). This proves (3) and
+(4) using the exact full coherent identity TRACE-2057 (13). Summing on
+the prescribed canonical band with its \(N^{-2}\) factor gives (4)'s
+stated canonical consequence by \(N^{-1}\sum_m w(m/N)\to8/3\). Neither
+distinct near-period events for different divisors nor their signed
+union is asserted: they no longer form the product constraints used in
+(7) or the exact divisor lattice.
+
+\subsection{5. Fixed number of tapes: arbitrary weighted affine
+relations}\label{dirac-BGS-TRACE-2063-0-trace2063-fixed-number-of-tapes-arbitrary-weighted-affine-relations}
+
+A broader fixed-\(r\) version of (7) is worth recording. Fix distinct
+nonzero integral weights \(a_0,\ldots,a_{r-1}\), independent of \(N\).
+Allow any deterministic sets \(E_j\) contained in prescribed affine
+hyperplanes \[
+                         \sum_i a_i c_i=h_j\pmod N.              \tag{15}
+\] No bound on the number, diameter or other geometry of these allowed
+tuples is imposed. Each \(R_j(E_j)\) is a subprojection of the exact
+one-axis weighted character projector of TRACE-2059, of character
+\(-h_j\) in convention (5). The fixed distinct weights ensure that each
+weight class has only one tape; the full invariant space in that theorem
+is exactly \((\mathbb CI)^{\otimes r}\). In particular all these
+subprojections, regardless of which zero tuple they include, preserve
+the invariant scalar and its orthogonal complement. Thus every internal
+edge has norm at most a fixed \(\vartheta_a<1\) on the latter
+complement. The seam leaves the scalar and complement invariant; no seam
+commutation with \(R_j\) is needed. The rank of \(R_j\) is at most
+\(C_aN^{2r-1}\): fix \(r-1\) labels and the remaining nonzero weight has
+at most \(\gcd(a_i,N)\le |a_i|\) possible solutions for its label, and
+each individual tensor projector has rank \(N^r\). The trace in (7)
+consequently equals zero or one according to membership of the zero
+history, plus an error of modulus at most \[
+                     C_a N^{2r-1}\vartheta_a^{p-1}.                \tag{16}
+\] All statements uniform in the chosen sets and affine targets follow,
+even when some weight is not a unit modulo \(N\). One also has the same
+small-defect-density variant as in (10)--(12), using the complement of
+each allowed set at the exceptional dates and a sufficiently small fixed
+defect fraction depending on these fixed weights. No growing-weight gap
+has been invoked. (16) gives actual coherent deletion of broad linear
+temporal dependencies more general than repeats, but does not estimate
+an arbitrary nonlinear relation on the folded tuples.
+
+\textbf{Dependencies and boundary.} TRACE-2057 supplies the original
+signed one-body autocorrelation identity, TRACE-2053 its constant exact
+one-axis gap, and TRACE-2059 its fixed two-tape distinct-weight and
+arbitrary fixed-weight gap. TRACE-1949 evaluates a different time
+relation: repeated auxiliary \emph{marks} constrain the \textbf{sum} of
+offset characters after folding and give a power-trace Gaussian main
+term \(r\). Repeated \emph{offsets} in this note instead constrain
+differences and give scalar main term one. TRACE-1893 \S{}4 already deletes
+exact repetitions of count at least three, with the stronger
+absolute-after-inner-trace bound. The TRACE-1909 repeated-half companion
+already deletes count two with a stretched-exponential error of order
+\(N^3e^{-cN^{1/3}}\), using its former all-power cutoff gap. TRACE-1934
+\S{}3 handles imprimitive square energies rather than their unweighted
+signed first power. Thus the exact imprimitive deletion itself is not
+new; the present results give the uniform exponential rate including
+count two, and considerably extend the masks to arbitrary
+shifted/trimmed cosets, a fixed defect density and more general
+fixed-weight affine relations. The present cycle seam and tensorization
+exploit the actual native fixed-constant gaps and retain the original
+chronological path sum, not a marked surrogate. They permit repeated
+offset families of entropy \((m/r)\log N\), beyond the pointwise library
+bound of TRACE-2057, and all imprimitive periods jointly. The generic
+primitive offset histories, original broad physical near-mask, canonical
+value \(V_N\to8/3\), signed geometric \(-4/3\) complement and full
+microscopic Sine-two remain unevaluated. No identification of this
+imprimitive sector with a geometric repeated periodic orbit sector is
+made.
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: d48daec8271024b482309a7489c863ff5d39ec6e92c76493cf1e1ba6ceb1c748
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2063}
+% Full maintained proof source SHA256: d48daec8271024b482309a7489c863ff5d39ec6e92c76493cf1e1ba6ceb1c748
+\begingroup
+\setlength{\emergencystretch}{5em}
+\section{Dense interlaced pair-only record deletion at every macroscopic
+clock}\label{dirac-BGS-TRACE-2063-1-trace2063-pair-only-dense-interlaced-pair-only-record-deletion-at-every-macroscopic-clock}
+
+\textbf{Companion candidate to TRACE-2063; resolves the paired-record
+regime left by TRACE-1893 (3)--(7) for sufficiently long block records.}
+Keep exactly the actual native one-body signed offset histories and
+scalar one-axis projectors of the primary statement. Fix a positive band
+\(aN\le m\le bN\) and \(0<\epsilon\le1\). Split the original
+chronological clock, with no change of origin, as \(m=kd+r_0\),
+\(k=\lfloor m/d\rfloor\), \(0\le r_0<d\), \(2\le k\). Take an arbitrary
+deterministic block length \[
+                  C_\epsilon\log(2N)\le d\le m/2 .
+\] There is no divisibility assumption on \(m\), and the remainder is
+wholly unconditioned.
+
+For the first \(k\) length-\(d\) offset words define decoded records \[
+          w_i=(d_{id+j}-b_{i,j})_{0\le j<d}\in(\mathbb Z/N)^d,
+                  \quad 0\le i<k,
+\] where all \(b_{i,j}\) are arbitrary preset residue shifts. Let
+\(\rho(\gamma)\) be the exact equality partition of these decoded
+records in a full original offset history \(\gamma\in(\mathbb Z/N)^m\).
+Set \(J(\pi)=\sum_{B\in\pi,\ |B|\ge2}|B|\): this counts \textbf{every}
+block record belonging to a repeated class, including classes of size
+exactly two. Then for any complex test \(|f(\pi)|\le1\) on partitions
+(possibly depending on \(N,m\)) supported where \(J(\pi)\ge\epsilon k\),
+\[
+ \boxed{\quad
+   \sum_\gamma f(\rho(\gamma)) C_m^{\rm sb}(\gamma)
+       = f(\rho(0))+O(e^{-c_\epsilon m}).\quad}                   \tag{1}
+\] Here \(\rho(0)\) is the equality partition of the actual zero offset
+history after the same preset shifts, not necessarily the one-class
+partition. The error is uniform over all allowed deterministic shifts,
+block lengths, tests and macroscopic clocks for sufficiently large odd
+\(N\).
+
+In particular a completely interlaced doubleton partition contributes
+only its explicitly known scalar membership plus an exponentially small
+error, whether required by equality alone or by exact inequality of
+every different class. The same holds for any selected union of exact
+patterns with positive repeated-record density, counted once. This
+allows \((N^d)^{k/2}\) different paired assignments. TRACE-1893 allowed
+arbitrary interlaced triple-and-higher record patterns but required
+excess \(\sum_B(|B|-2)_+\); that statistic is zero for doubletons, so
+its general wire bound does not imply (1). We use the actual fixed
+two-tape distinct-weight gap TRACE-2059, not a phase-blind Kraus norm
+hypothesis.
+
+\subsection{1. Simultaneous all-record folding with one original
+chronological
+seam}\label{dirac-BGS-TRACE-2063-1-trace2063-pair-only-simultaneous-all-record-folding-with-one-original-chronological-seam}
+
+For the unmarked remainder put \(L=Q^{r_0}\) on the one-copy adjoint
+space \(\mathcal K\), also when \(r_0=0\). For a prescribed record
+\(w_i\) at block \(i\), let \[
+              B_i(w_i)=\prod_{j=0}^{d-1}(P_{-(w_{i,j}+b_{i,j})}Q).
+\] By TRACE-2057 (14) and free projector completeness, summing the
+unrestricted last \(r_0\) offsets gives the trace of
+\(B_0(w_0)\cdots B_{k-1}(w_{k-1})L\). Apply the trace--tensor identity
+(6) in the primary statement with \(k+1\) factors, including \(L\). The
+single cyclic seam permutes these physical tapes in their
+\textbf{original} time order, even after regrouping tensor coordinates
+into the classes of a chosen partition \(\pi\). A permutation of tensor
+coordinates is unitary; the resulting conjugate of the original seam is
+still one transitive cycle.
+
+Let \(S(\pi)\) denote the fully signed sum with the equalities
+prescribed by \(\pi\) (distinct classes may choose the same decoded
+record). At each class \(B\) of size \(r\) independently sum over its
+entire common decoded record. On its \(r\) tapes this yields the
+operator \[
+  \begin{aligned} M_B&=\sum_{w\in(\mathbb Z/N)^d}\bigotimes_{i\in B}B_i(w)
+        =\prod_{j=0}^{d-1}(R_{B,j}Q^{\otimes r}),\\
+  R_{B,j}&=\sum_{x\bmod N}\bigotimes_{i\in B}P_{-(x+b_{i,j})}.\end{aligned}
+                                                                    \tag{2}
+\] For a singleton this is exactly \(Q^d\). The equality in (2) is a
+direct finite expansion with all within-class copies at a given block
+date sharing the same exact label; the labels at different dates remain
+free. Tensor products over classes followed by the regrouped seam and
+the remainder give \textbf{exactly} \(S(\pi)\), without cross-class
+approximation.
+
+Every \(M_B\) and \(L\), prior to the seam, preserves each tape's
+scalar/traceless flag. The single transitive seam thus excludes from the
+ordinary trace every sector except the all-scalar and the all-traceless.
+This is the sector argument of TRACE-2063 \S{}1 extended to any conjugate
+of the cyclic tape permutation. In particular there is no exponentially
+growing sum over flag sectors. The scalar term is
+\(1_{\{\pi\preceq\rho(0)\}}\), where \(\preceq\) is refinement. On the
+all-traceless sector, for each class pair up disjoint tapes as in
+TRACE-2063 \S{}2. For every internal block edge the subprojection onto
+exact common shifted labels is bounded by the tensor product of its
+fixed two-tape affine character blocks of weights \(+1,-1\). The actual
+TRACE-2059 constant \(\vartheta_2<1\) is independent of every class size
+and affine choice. Hence \[
+      \|M_B|_{\mathcal K_*^{\otimes |B|}}\|
+             \le\vartheta_2^{(d-1)\lfloor |B|/2\rfloor}.           \tag{3}
+\] There is no gap claim for an arbitrary growing-degree tensor
+projection. The only seam is terminal; no extra last-to-first
+contraction is counted in (3).
+
+Taking the tensor product across all classes, and the unitary free
+remainder, then multiplying by the unitary seam and taking the trace on
+the all-traceless sector gives \[
+ \big|S(\pi)-1_{\{\pi\preceq\rho(0)\}}\big|
+      \le N^{2(k+1)}\vartheta_2^{(d-1)\sum_{B\in\pi}\lfloor |B|/2\rfloor}
+      \le N^{2(k+1)}\vartheta_2^{(d-1)J(\pi)/3}.                 \tag{4}
+\] The rank bound is simply the dimension of all \(k+1\) adjoint tapes;
+since \(d\) is at least logarithmic, this is a manageable cost. For the
+last inequality use \(\lfloor r/2\rfloor\ge r/3\) for all integers
+\(r\ge2\), and both sides contribute zero at singletons. This is why the
+argument gains at each pair rather than only at a third occurrence: the
+coupled two-tape gap is used before the chronological seam, not the
+one-tape Kraus-register norm alone.
+
+\subsection{2. Arbitrary exact pattern tests, with overlaps paid
+once}\label{dirac-BGS-TRACE-2063-1-trace2063-pair-only-arbitrary-exact-pattern-tests-with-overlaps-paid-once}
+
+Write \(T(\pi)\) for the actual signed sum with exact decoded equality
+partition \(\pi\). Then \(S(\pi)=\sum_{\rho\succeq\pi}T(\rho)\) exactly.
+Work with the centered quantities by subtracting the scalar pattern
+membership from each. A merger of classes cannot decrease \(J\), since
+already repeated block records remain repeated. The finite
+partition-lattice Möbius inversion of TRACE-1893 \S{}2 therefore gives, for
+every \(\pi\) with \(J(\pi)\ge\epsilon k\), \[
+ |T(\pi)-1_{\{\pi=\rho(0)\}}|
+       \le k! N^{2(k+1)}\vartheta_2^{(d-1)\epsilon k/3}.
+\] Indeed the total absolute Möbius coefficients over coarsenings of a
+partition with \(s\) classes equals \(s!\le k!\), by the familiar
+permutation-cycle count. There are at most \(k^k\) partitions. Summing
+against the completely arbitrary bounded function \(f\) in (1) now
+bounds the full centered error by \[
+     k^{2k}N^{2(k+1)}\vartheta_2^{(d-1)\epsilon k/3}.             \tag{5}
+\] This is the justified signed union, not the triangle sum of
+individual offset histories.
+
+Let \(\lambda_2=-\log\vartheta_2>0\). For \(k\ge2\),
+\(2(k+1)\log N\le3k\log N\). Also \(k\le m\le bN\), so
+\(2k\log k=O_b(k\log(2N))\). Choose \(C_\epsilon\) large enough,
+depending only on the fixed constants, that those two costs together are
+at most \(\lambda_2(d-1)\epsilon k/6\). Since \(dk>m-d\ge m/2\) and
+\(d-1\ge d/2\) for large \(N\), (5) is bounded by
+\(\exp[-\lambda_2\epsilon m/24]\). This proves (1).
+
+\subsection{3. Prescribed near-class constraints without a transitive
+approximate
+relation}\label{dirac-BGS-TRACE-2063-1-trace2063-pair-only-prescribed-near-class-constraints-without-a-transitive-approximate-relation}
+
+A second direct variant of (4) allows an arbitrary deterministic
+partition \(\pi\) with \(J(\pi)\ge\epsilon k\). For each nonsingleton
+class \(B\) require, at all but \(\lfloor\delta d\rfloor\) of its folded
+dates, that its original label tuple belong to any prescribed shifted
+common-label set of the form (1) in the primary statement, possibly
+trimmed to an arbitrary subset of common labels. Defects and label
+choices within different classes are independently unrestricted; all
+singleton classes and the final remainder stay free. Do not define an
+approximate equality partition of all observed records, and do not infer
+a union over overlapping such choices.
+
+For each class, sum its defect schedules as in TRACE-2063 \S{}2, now
+\textbf{before} the tensor trace: the product norm on the all-traceless
+class space has bound \[
+      \exp[dH(\delta)]\,
+       \vartheta_2^{\lfloor |B|/2\rfloor(d-1-2\delta d)}
+                        \quad (|B|\ge2).
+\] This follows directly by summing the algebraic products of exact good
+and complement projectors, with the same adjacent-edge loss. The trace
+is taken only after forming the independent tensor product of all class
+sums. Choose the fixed \(\delta\) from the primary proof, or smaller;
+for large \(d\), this bound is at most
+\(\exp[-c_0 d\lfloor |B|/2\rfloor]\) with fixed \(c_0>0\): use
+\(H(\delta)<\lambda_2(1-2\delta)/4\) and
+\(d-1-2\delta d\ge3(1-2\delta)d/4\). Then the full signed trace, after
+subtracting one precisely if the zero history obeys all class
+conditions, has absolute error at most \[
+             N^{2(k+1)}\exp[-(c_0/3)dJ(\pi)] .
+\] Increasing \(C_\epsilon\) gives \(O(e^{-c_\epsilon' m})\). This
+covers arbitrary interlaced classes, growing class sizes and a positive
+fixed defect fraction, without counting arbitrary unconstrained labels
+or employing a growing-degree gap.
+
+\textbf{Boundary.} TRACE-1893 already proved its general one-tape
+Kraus-register excess theorem for arbitrary relabelings, including
+reversals. The present coupled-fold argument substantially extends its
+paired-record coverage for long blocks and coordinatewise preset shifts;
+it does not claim that broader relabeling scope, an arbitrary ordering
+within a block, or the same exponential rate for bounded block lengths.
+The result is a genuine complete coherent signed deletion at every
+macroscopic clock even when all classes are doubletons, and includes all
+once-counted equality-pattern unions described in (1). It does not show
+that the remaining signed primitive histories satisfy any such
+repetition pattern, evaluate their full sum, or solve the fixed-map BGS
+conjecture. The TRACE-2061 microscopic comparators are not used in this
+proof.
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: eeab552faae619c92b17bda5f618a503b6b413d508d7698487e6267e33ccbb9a
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2064}
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section[Complete clean physical force profiles]{\raggedright Complete clean physical force profiles carry unavoidable coherent signed cancellation}\label{dirac-BGS-TRACE-2064-0-dirac-clean-force-complete-clean-physical-force-profiles-carry-unavoidable-coherent-signed-cancellation}
+
+\textbf{TRACE-2064 candidate.} Use the literal odd-dimensional native
+\(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), the primitive coordinate
+modulation \(Z_N\) of TRACE-2057, and its actual rank-one position
+projectors \(E_j\). For \(m\asymp N\) let
+\(f_m(\gamma)=\operatorname{Tr}(E_{\gamma_0}U_N\cdots E_{\gamma_{m-1}}U_N)\)
+and \(C_m(d)=\sum_\gamma f_m(\gamma)\overline{f_m(\gamma+d)}\) be the
+complete single-body signed histories of TRACE-2057 (12). The whole pair
+trace is \(\sum_d C_m(d)=|\operatorname{Tr}U_N^m|^2\). The new result
+groups this \textbf{entire} signed family into exact native
+quadratic-action force profiles, sums every fibre of that action map,
+then eliminates the complete geometric far set and nonliftable deck set
+in square energy as well as in signed total. The surviving clean force
+classes must still cancel exponentially in relative terms. The absolute
+signed native residue is not evaluated.
+
+\subsection{1. Complete cyclic force pushforward and its true
+action-gauge
+dual}\label{dirac-BGS-TRACE-2064-0-dirac-clean-force-complete-cyclic-force-pushforward-and-its-true-action-gauge-dual}
+
+On the exact cyclic word group \(G=(\mathbb Z/N)^m\) set
+\(L=6I-S-S^{-1}\), where \(S\) shifts cyclically by one date. Use
+\(d=y-x\) as offset, so \(Ld\) is the physical bare force of
+TRACE-476/484 up to the common sign if their notation uses \(x-y\). All
+clean thresholds and nonzero deck tests are sign-invariant. Define for
+\textbf{every} \(r\in G\) \[
+ B_m(r)=\sum_{d:Ld=r} C_m(d),\qquad
+ \sum_r B_m(r)=|\operatorname{Tr}U_N^m|^2 .                         \tag{1}
+\] Empty fibres contribute zero. This sums over every microscopic
+difference calendar with the same exact sequence of force residues, not
+just one representative, and over every initial path at each of those
+offsets. It is the true force profile of the unmodified matrix path
+product. The homogenous recurrence \(d_{j+1}=6d_j-d_{j-1}\) over
+\(\mathbb Z/N\) shows \(K:=|\ker L|\le N^2\) and all nonempty fibres
+have exactly K elements. This holds for composite odd N without dividing
+by any residue; it is also TRACE-476 §2. Write \(e_N(t)=e^{2\pi it/N}\)
+and use unnormalized finite Fourier with sign plus. Directly from (1),
+\(L^T=L\), and the exact single-body Fourier identity of TRACE-2057, \[
+ \widehat B_m(v)=\sum_r B_m(r)e_N(v\cdot r)
+     =\left|\operatorname{Tr}(Z_N^{-(Lv)_0}U_N\cdots Z_N^{-(Lv)_{m-1}}U_N)\right|^2.       \tag{2}
+\] The minus sign follows from the chosen offset \(d\) in \(C_m\);
+reversing both conventions or the chronological indexing leaves every
+conclusion unchanged.
+
+There is an exact physical action interpretation of (2) without treating
+the marks as independent at each clock. Use the actual bare covariance
+label \(T\) of TRACE-1967, and \(Z_N=W_b\) for the primitive one-axis
+label b; \((b,Tb)\) is a basis over every odd modulus and \(T^2=6T-I\).
+A cyclic gauge \(a_j=x_j b+y_j Tb\) has step \(a_{j+1}=Ta_j+h_j b\)
+exactly when \[
+ x_j=y_{j+1}-6y_j,\qquad h_j=y_{j+2}-6y_{j+1}+y_j=-(Ly)_{j+1}.       \tag{3}
+\] Indices are cyclic. Every cyclic y gives such a closed gauge, and
+every such gauge has this representation. Thus the set of allowable
+marked sequences in (2) is precisely the set of cyclic closed gauges,
+allowing the initial gauge to range freely, since \(\operatorname{im}L\)
+is invariant under cyclic shifts and minus. In the chronological step
+convention of TRACE-1967 the exact moving Weyl identity turns a marked
+step into a translated literal kick followed by M, times a fixed Weyl
+scalar. Over the closed gauge the end conjugators coincide, so the trace
+differs from that true time-dependent translated-kick trace by just the
+unit scalar. In intensity (2) this scalar disappears exactly. There is
+\textbf{no replacement of the physical generator}: at each gauge the
+generator is the original \(A_N\) conjugated by the corresponding Weyl
+translation. The unmarked word is still the pin \(v=0\) and its
+intensity is (1), not an average of (2).
+
+\subsection{2. Square energy of the complete force profiles from the
+exact
+gaps}\label{dirac-BGS-TRACE-2064-0-dirac-clean-force-square-energy-of-the-complete-force-profiles-from-the-exact-gaps}
+
+Let \(\vartheta_j<1\) be the actual degree-j one-axis constant character
+gap of TRACE-2053, which gives the all-calendar estimate of TRACE-2057.
+At single-body degree one each complete coefficient satisfies \[
+ |C_m(d)-\mathbf 1_{d=0}|\le N\vartheta_1^m.
+\] Summing over a whole force fibre gives uniformly for every r \[
+              |B_m(r)-\mathbf1_{r=0}|\le K N\vartheta_1^m\le N^3\vartheta_1^m .       \tag{4}
+\] For every v the fourth power of the marked trace in (2) has exact
+Fourier coefficients over the \textbf{unrestricted mark group} obtained
+at balanced degree two by inserting the individual one-axis character
+projections at all m dates. Their support ranks are \(N^3\) and the
+reducing permutation invariant subspace has dimension two. Cyclic
+closure adds the final edge, so every such coefficient differs from
+\(2\mathbf1_{d=0}\) by at most \(N^3\vartheta_2^m\) (the degree-two
+version of TRACE-2057 (15)--(17), not a new unmarked estimate). Finite
+group orthogonality says \((\operatorname{im}L)^\perp=\ker L^T=\ker L\);
+indeed \(e_N(b\cdot Lv)\) is identically one in v exactly when
+\(L^Tb=0\). Uniform v maps to uniform \(Lv\) on the image, with exact
+constant fibre multiplicity K. Consequently the mean of this fourth
+power over the image equals the sum of its unrestricted Fourier
+coefficients over \(\ker L\). Parseval in (2), normalized uniform
+probability on v, therefore gives \[
+       \boxed{\quad\sum_r |B_m(r)|^2=2+O(K N^3\vartheta_2^m),\qquad
+           \sum_{r\ne0}|B_m(r)|^2=1+o(1).\quad}                   \tag{5}
+\] The latter follows from (4). All errors are uniform across any fixed
+positive proportional m band, and the same statements hold at
+\(m/\log N\to\infty\). These are exact complete force-class square
+energies, not assuming statistical independence of the marks conditioned
+on cyclic closure. In particular no supports of individual offset
+amplitudes have been inferred from their small aggregated values.
+
+\subsection{3. Native local action screening survives complete partial
+Parseval}\label{dirac-BGS-TRACE-2064-0-dirac-clean-force-native-local-action-screening-survives-complete-partial-parseval}
+
+Take the literal threshold \(\delta=10^{-75}\), \(s=1/36\) and
+\(\eta>\delta/50\) of TRACE-476 (1)--(3), with \(p_N=e^{-\eta N}\). An r
+coordinate is clean when \(|r_i|_N<\delta N\) in least absolute residue;
+put \(\mathcal R_m^0=\{r: r\text{ clean at every date}\}\). The exact
+native coefficient bounds checked there are \(H(k,l)=|bk+dl|+|l|\le36\)
+(here b,d are the bare kernel entries, not the Weyl carrier of §1),
+\(\sum|c_{kl}|\le52\), with physical coupling \(\tau=10^{-80}\). They
+apply to the actual same two physical colors of the present pair. The
+existing TRACE-476 full joint finite Ward inclusion--exclusion gives
+directly \[
+ \left|\sum_{r\notin\mathcal R_m^0}B_m(r)\right|
+    \le N^2[(1+p_N)^m-1]=o(1)                                    \tag{6}
+\] for m proportional to N. This is its single all-clean difference
+estimate, \textbf{not} a sum of individual absolute path weights or an
+inference from (4). The hypothesis that both colors have the same actual
+cat and kicks is satisfied here; the force-only profile is exactly the
+one defined by (1).
+
+We strengthen (6) to a full counting-measure square-energy estimate over
+the \emph{exact}, not censored, force profiles. Fix one date i. For h
+with \(|h|_N\ge\delta N\), and any \(v\) on the other \(m-1\) dates let
+\[
+       G_{i,h}(v)=\sum_{r:r_i=h} B_m(r)
+                                 e_N\left(\sum_{j\ne i}v_jr_j\right).          \tag{7}
+\] The character multiplier in (7) is exactly a product of
+time-dependent diagonal site characters on the positive path and its
+conjugate on the negative path, since r=Ld. It has modulus one and
+depends only on the differences; it is invariant under translating both
+position labels at the named date by the same increment. Apply the
+fixed-insertion-history one-bin identity TRACE-476 §1 at S=\{i\}, with
+the Fourier test on all other force coordinates left in place. Expand
+only the at most four incident physical kicks (two edges in each color);
+all other edges and the extra inserted site characters are unitary and
+are not expanded. For each fixed ordered insertion history the common
+translation at i still kills every local bin except its one predicted
+force h by exact finite character orthogonality. In that surviving bin
+its tested contribution equals the unrestricted trace of those touched
+Weyl words and remaining unitary factors, product of two traces of
+modulus at most N each, independent of any other force values. Distinct
+local h use disjoint insertion histories. This is the original Ward
+orthogonality with an additional difference-only Fourier character,
+which cannot change the bin selection. The requirement
+\(|h|_N\ge\delta N\) costs \(p_N\) in the tilted coefficient estimate
+(TRACE-476 (3) at one named bad time). Therefore for every fixed v, \[
+       \sum_{h:|h|_N\ge\delta N}|G_{i,h}(v)|\le N^2 p_N .                         \tag{8}
+\] In particular the weaker individual bound \(N^2p_N\) is uniform even
+with all other \(m-1\) frequencies arbitrary. Taking square sums over h at
+fixed v costs at most \(N^4p_N^2\) by (8); if one instead uses just the
+individual bound, the loss is at most an extra N. The stronger estimate
+uses that the added character of the other force coordinates is fixed at
+this v independently of h and the histories really partition by their
+one predicted bin. Now use normalized Parseval on the other \(m-1\)
+coordinates of r at each fixed h: (7) is their full unnormalized finite
+Fourier transform. Summing over bad h and then over the possible bad
+dates gives \[
+ \boxed{\quad
+ \sum_{r\notin\mathcal R_m^0}|B_m(r)|^2
+    \le\sum_{i=0}^{m-1}\sum_{h\,\mathrm{bad}}\mathbb E_v|G_{i,h}(v)|^2
+    \le mN^4e^{-2\eta N}.\quad}                                  \tag{9}
+\] Thus there is no spurious \(N^m\) factor from resolving all other
+force values. It is an energy estimate on the actual \textbf{full} array
+of force-fibre sums. It does not assert absolute suppression of the
+fully resolved far array in \(\ell^1\), which (9) alone could not give.
+
+\subsection{4. The fully liftable clean subset still carries the
+exponential absolute
+mass}\label{dirac-BGS-TRACE-2064-0-dirac-clean-force-the-fully-liftable-clean-subset-still-carries-the-exponential-absolute-mass}
+
+For odd N and the literal bare cat the deck obstruction of TRACE-484 §1
+is determined by the force profile alone (the formula there is
+\(N^{-1}\sum_j 3^{m-j}r_j\bmod h_m\), with \(h_m=\gcd(4,3^m-1)\); our
+common sign of r may reverse it). Division is legal modulo \(h_m\) since
+N is odd. For r outside the image of L one can set this test arbitrarily
+because \(B_m(r)=0\). Write
+\(\mathcal R_m=\{r\in\mathcal R_m^0:\bar\kappa(r)=0\}\). This is
+precisely the all-clean periodic-shadow force set with a periodic
+phase-space lift, and includes zero. TRACE-485 §2 proves that the true
+nonzero deck obstruction requires an alias in the regrouped raw
+insertion histories, and bounds the complete jointly censored profiles
+with that obstruction by \[
+ E_{N,m}=N^2m e^{-2.39N}(1+2 e^{-\delta N/50})^{m-1}.
+\] In its proof the same bound holds with an extra difference-only force
+character \(e_N(v\cdot r)\) on the original histories: the factor is a
+product of actual unitary diagonal site characters since r=Ld, invariant
+under every common-site translation. Thus it preserves the one-bin
+orthogonality and raw alias condition; in the fixed-history trace
+product it changes only unitary factors. The exact local resummation
+charges the same raw anomaly magnitudes, and the untouched physical
+edges stay unitary. This is the simpler force-character case of the
+character-testing mechanism of TRACE-485 §3 (there the more complicated
+shadow character also required real translated kick symbols). No
+unproved assertion about individual clean shadow amplitudes is used. It
+follows uniformly in every v, including v=0, that \[
+ \left|\sum_{r\in\mathcal R_m^0\setminus\mathcal R_m}B_m(r)e_N(v\cdot r)\right|\le E_{N,m}.
+\] Normalized Parseval on the full r group gives square energy at most
+\(E_{N,m}^2\) on the excluded clean nonliftable profiles. Equations
+(6),(9) and the last bound show \[
+ \sum_{r\in\mathcal R_m}B_m(r)=|\operatorname{Tr}U_N^m|^2+o(1),\qquad
+ \sum_{r\in\mathcal R_m\setminus\{0\}}|B_m(r)|^2=1+o(1).               \tag{10}
+\] The errors are uniform on the original canonical band; in particular
+this is a full geometric clean and liftable mask, not a phase-averaged
+or sparsely selected collection.
+
+Combine (10) with the uniform bound (4) on every nonzero force profile.
+For all sufficiently large N and every \(m\asymp N\) in the canonical
+band, \[
+ \sum_{r\in\mathcal R_m\setminus\{0\}} |B_m(r)|\ge \frac1{2N^3}\vartheta_1^{-m},\qquad
+ \#\{r\in\mathcal R_m\setminus\{0\}: B_m(r)\ne0\}\ge\frac1{2N^6}\vartheta_1^{-2m}.        \tag{11}
+\] The elementary inequalities are square mass at most maximum modulus
+times absolute mass, or at most its square times support size. With the
+original nonnegative canonical weight \(w(t)=16(1-4|t-3/2|)_+^2\), put
+\[
+ \begin{split}
+ \mathcal A_N^{\rm force}&=N^{-2}\sum_m w(m/N)\sum_{r\in\mathcal R_m\setminus\{0\}}|B_m(r)|,\\
+ \mathcal S_N^{\rm force}&=N^{-2}\sum_m w(m/N)\sum_{r\in\mathcal R_m\setminus\{0\}} B_m(r).
+ \end{split}
+\] Using (4),(10), \(\int w=8/3\), and the interior subband
+\(11/8\le m/N\le13/8\) where \(w\ge4\) and there are \(\asymp N\)
+clocks, we obtain \[
+ \begin{split}
+ \mathcal S_N^{\rm force}&=V_N(U_N)-8/(3N)+o(1/N),\\
+ \mathcal A_N^{\rm force}&\ge c N^{-4}\vartheta_1^{-11N/8},\\
+ |\mathcal S_N^{\rm force}|/\mathcal A_N^{\rm force}&\le C N^5\vartheta_1^{11N/8}\to0 .
+ \end{split}                                                       \tag{12}
+\] The last uses only \(V_N(U_N)\le\sum_m w(m/N)=O(N)\). This
+exponential relative cancellation concerns the \textbf{entire surviving
+exact physical action-force lattice}, after summing all difference
+offsets in each fibre of the cyclic action map, eliminating the full far
+force/event union and nonliftable classes, and retaining the native
+unmodified pair trace. It is not established by deleting a chosen
+low-entropy library or by replacing the pin by the mean in (2).
+
+\textbf{Scope.} TRACE-476 already proved action force screening and
+TRACE-484/485 the deck obstruction and cut error; those are not new
+here. TRACE-2057 already proves dense coherent cancellation before the
+force pushforward. The new conclusions are the cyclic exact action/gauge
+force regrouping with full square energy (5), local Ward tests with
+complete partial Parseval (8)--(9), and consequent exponential actual
+absolute mass remaining in the full clean liftable force array
+(10)--(12). The exact zero force contribution here is 1+o(1), not the
+geometric cyclic same-orbit ramp m. No claim follows that any individual
+coordinate path or exact offset is clean, that the clean array's
+absolute sum is controlled, or that its remaining signed value is the
+required BGS plateau. The missing mechanism is an absolute
+phase-sensitive evaluation of (10) over the complete dense nonzero-force
+family, even after this exact action screening; neither the all-calendar
+gaps nor the force-family square-energy estimates determine that sum.
+
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: 50f0b2ea9ef8ba02786faabf20cc4f3b77f451b74ced89849f755856b31fda37
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2065}
+% TRACE-2065 complete proof source SHA-256: 1c7612986bfc62b17e0f55ba24c74f07c8a46234caf243f5ae6ac19c666f20a7
+\begingroup
+\setlength{\emergencystretch}{5em}
+\section{Exponentially many extensively unequal native occupation profiles with arbitrarily small genuine action-phase differences}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:exponentially-many-extensively-unequal-native-occupation-profiles-with-arbitrarily-small-genuine-action-phase-differences}
+
+\textbf{Provisional TRACE2065.} Let \(N=41^n\), \(U_N=e^{iN\tau A_N}M_N\) be the original passive unitary, \(\tau=10^{-80}\), and write \(a_i\) for the exact eigenvalues of its generator \(A_N\). In an exact generator eigenbasis write \(M'_{ij}\) for the actual metaplectic matrix, \(P_{ij}=|M'_{ij}|^2\), and give a rooted cyclic word \(\mathbf i=(i_1,\ldots,i_m)\), \(i_{m+1}=i_1\), its exact stripped amplitude \(W_{\mathbf i}=\prod_{t=1}^m M'_{i_t i_{t+1}}\), occupation vector \(C_i(\mathbf i)\) and energy \(E(C)=\sum_i C_i a_i\). Thus the physical scalar trace is exactly \[
+ \operatorname{Tr}U_N^m=\sum_{\mathbf i}W_{\mathbf i}e^{iN\tau E(C(\mathbf i))}.
+\] Take every clock in a fixed positive Heisenberg band \(aN\le m\le bN\). For every fixed integer \(r\ge3\) there exists \(c_r>0\) such that, with probability at least \(1-\exp(-c_r N/\log^2N)\) in the \textbf{actual normalized nonnegative cyclic source-square law} \(|W_{\mathbf i}|^2/\operatorname{Tr}P^m\), a source occupation vector admits at least \(\exp(c_r N)\) distinct target occupation vectors of the \emph{same} clock having all the following properties simultaneously:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+
+\item
+  Each target differs from the source at at least \(c_r N\) label coordinates, and can be realized by changing at least \(c_r N\) dates of the original rooted word. Each target has exactly the same empirical visit-count histogram (number of labels of each occupancy), hence exactly the same number of rooted permutations of its multiset as the source. All of these words have nonzero actual individual amplitudes.
+\item
+  All energy gaps \(E(C')-E(C)\) have one strict common sign and magnitude between \(c_r N^{1-r}\) and \(C_r N^{1-r}\). Consequently every one of their actual stripped occupation phase ratios obeys \[
+   c'_r N^{2-r}\le\left|e^{iN\tau(E(C')-E(C))}-1\right|
+                      \le C'_r N^{2-r}.                              \tag{1}
+  \] In particular for any prescribed fixed \(A,B>0\), choose a fixed integer \(r>A+B+2\). Then for all integers \(|k|\le N^A\) the corresponding physical occupation phase ratios at harmonic \(k\) differ from one by \(O(N^{-B})\), simultaneously throughout this exponential target family.
+\item
+  There is a larger hypercube of \(2^K\) distinct profiles, \(K\ge c_r N\), containing the source and those extensively changed targets. On its whole span the \textbf{literal} diagonal occupation-phase operator, at every integer harmonic \(|k|\le N^A\), is within \(O_r(N^{A+2-r})\) in operator norm of the same scalar phase at the original source. This statement remains true on the rooted-word space restricted to all words of any of these profiles, with the true multiplicities. It is not a statement about the norm of the sum of their amplitudes.
+\end{enumerate}
+
+This identifies a concrete dense unequal-occupation sector where even the high polynomial harmonics of the true generator action provide no oscillatory separation. The sector is not merely a list of hypothetical frequencies: it applies uniformly to a high-probability source under the literal cyclic square law. It does \textbf{not} give a positive lower bound on the target incoherent probability, a bound or sign on the coherent subtotal, or a new estimate for the actual canonical \(V_N\). The complex chronological products \(W\) are essential for any deletion of this sector; exact energy inequality, joint arithmetic nonrelation, or oscillation of marginal generator phase profiles do not evaluate it.
+
+\subsection{1. Exact generator labels on a regular action lattice}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:exact-generator-labels-on-a-regular-action-lattice}
+
+Use the actual regular action-lattice construction of TRACE1439 and its stated application in \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_nonpolynomial_action_and_all_polynomial_kick_phase_harmonics.md}{TRACE1453, polynomial kick-phase harmonics}, including the nonpolynomiality theorem there. On a regular action component its analytic inverse energy \(e(I)\) is not a polynomial on any open interval. Thus for every fixed \(r\), \(e^{(r)}\) is nonidentically zero. Choose nested compact positive-length action intervals \(J\Subset J_1\) inside the same regular chart with \(|e^{(r)}|\ge d_r>0\) and constant sign on \(J_1\), and \(|e'|\ge d_0>0\) there because the action is inverse to regular energy with finite nonzero period. Shrinking \(J_1\) if necessary gives the bounds on an open enlargement. The normal form supplies approximate normalized eigenmodes at the action points \(I_j=(j+\zeta)/N\) with corrected energies \(f_N(I_j)\), where \(f_N=e+O(N^{-1})\) in every fixed required derivative norm and the residual is \(O_M(N^{-M})\) for any prescribed fixed order \(M\) by constructing the symbol expansion sufficiently far. A spectral phase shift bounded independently of \(N\) in this lattice is immaterial. Choose \(M>r+2\). For each of these labels the spectral theorem supplies at least one exact eigenenergy \(a_{j,N}\) within \(O(N^{-M})\) of \(f_N(I_j)\) (the approximate mode norm is bounded below). The corrected energies have spacing \(\ge d_0/(2N)\) by the fixed derivative control. Hence these small intervals are disjoint, and the chosen actual eigenvalues correspond to distinct exact generator labels. This argument inside one component does not assume global absence of clusters between different components. Each chosen \(a_{j,N}\) has the stated uniform approximation, and only this fixed action chart is used in the sequel. The generator is simple for these dimensions by FM-008; fixing its actual eigenbasis or choosing different unimodular eigenvector phases does not change \(P\) or its cyclic amplitudes.
+
+\subsection{2. A signed finite difference on a fixed block of actual eigenvalues}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:a-signed-finite-difference-on-a-fixed-block-of-actual-eigenvalues}
+
+Put \(d=2^r\) and for \(0\le u<d\) set \[
+ q_u=(-1)^{r-\operatorname{popcount}(u)}\in\{-1,1\}.
+\] The sum of these signs is zero and each sign occurs \(d/2\) times. For an action block of \(d\) consecutive lattice sites starting at \(j\), the exact energy difference of the two occupation patterns is \[
+ D_{j,N}=\sum_{u=0}^{d-1}q_u a_{j+u,N} .                              \tag{2}
+\] For any smooth function \(f\) and shift operator \(T_h f(x)=f(x+h)\) the corresponding combination is exactly \(\prod_{l=0}^{r-1}(T_{2^l/N}-I)f(I_j)\). Indeed expanding the product selects every binary subset once with the displayed sign. Iterating the fundamental theorem of calculus this equals \[
+ \int_0^{1/N}\int_0^{2/N}\cdots\int_0^{2^{r-1}/N}
+   f^{(r)}(I_j+t_1+\cdots+t_r)\,dt_r\cdots dt_1 .                    \tag{3}
+\] The integration points lie between the first and last points of the block. Applied to \(f_N\) and using uniform convergence of the derivative on \(J_1\), its sign is fixed for all sufficiently large \(N\); its absolute value is between fixed positive multiples of \(2^{r(r-1)/2}N^{-r}\). The error \(O(dN^{-M})\) when replacing \(f_N(I_j+u/N)\) by the actual eigenvalues is smaller than the lower bound. Therefore \textbf{each exact} difference \(D_{j,N}\) has one common strict sign and \[
+              c_r N^{-r}\le |D_{j,N}|\le C_r N^{-r}.                \tag{4}
+\] There are no exact energy collisions with the source in this construction, even when individual chosen labels' arithmetic branch positions are unknown. This is the real action-lattice effect, not a p-adic approximation or a statistical averaging of the physical coupling. For every fixed \(r\) the interval and constants are allowed to depend on \(r\); no claim is made for growing \(r\).
+
+\subsection{3. Strong-law number of available blocks in the actual cyclic path law}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:strong-law-number-of-available-blocks-in-the-actual-cyclic-path-law}
+
+Partition the consecutive action sites contained in \(J\) into disjoint consecutive blocks of length \(d\), omitting fewer than \(d\) sites at the end. There are \(L_N\asymp_r N\) blocks. On each, let \(q^-\) be the zero-one occupancy pattern equal to one at negative signs of \(q\) and zero at positive signs; let \(q^+\) be the complementary pattern. A block is eligible at a source if its actual occupation vector there is exactly \(q^-\). Disjoint action blocks consist of distinct actual generator labels by §1.
+
+For \(s=m/N\in[a,b]\), TRACE1370, \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_incoherent_closed_path_uniform_Poisson_occupation_and_exponential_mismatch.md}{uniform Poisson occupation law}, proves the joint occupation law of each fixed finite set of distinct selected labels tends, uniformly in labels and clocks, to independent Poisson(\(s\)) variables under both stationary open and actual cyclic square-law paths. Thus the probability of eligibility of each of our fixed-size blocks differs from \[
+                 p_r(s)=e^{-sd}s^{d/2}                              \tag{5}
+\] by \(o(1)\) uniformly, and \(\inf_{s\in[a,b]}p_r(s)>0\). In particular the stationary open-path expected number of eligible blocks is at least \(2c_r N\) for an appropriate \(c_r>0\).
+
+For completeness the exponential tail follows by exactly the coupling estimate in the proof of TRACE1370, without assuming independence of the block indicators. The transition matrix \(P\) has the native uniform centered singular gap used there; for \(L=\lceil C\log N\rceil\), any two \(L\)-step rows have total variation distance at most \(1/4\). Coupling successive blocks of \(L\) dates by maximal endpoint coupling and their correct conditional bridges gives expected future Hamming difference \(O(L)\). Changing a single word date changes two source counts, hence can change at most two eligible-block indicators because the action blocks are disjoint. The Doob martingale for the eligible-block count along the stationary chain has increments bounded by \(C L\), by the same future-coupling bound. Azuma consequently shows the probability of fewer than \(c_r N\) eligible blocks is at most \(\exp(-c'_r N/\log^2N)\) for the stationary open path. As in that proof the exact cyclic density relative to the stationary open law is \(N P_{i_m i_1}/\operatorname{Tr}P^m\le 2N\) for large \(N\), with zero mass if the open path has zero mass. Transfer the event with this factor, reducing the exponential constant. Uniformity in the positive macroscopic clock band is preserved. Thus \(K\ge c_r N\) eligible blocks with the claimed probability.
+
+\subsection{4. A large hypercube of different actual profiles with the same histogram and same-sign energies}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:a-large-hypercube-of-actual-different-histograms-and-same-sign-energies}
+
+At each eligible block replace \(q^-\) by \(q^+\) independently, or leave it unchanged. No other occupation changes. Every choice produces a distinct nonnegative integer occupation vector with total \(m\); both patterns have exactly \(d/2\) zeros and \(d/2\) ones. Therefore their global empirical count histograms and all factorials in \(\prod_i C_i!\) give identical products; equivalently the exact number \(m!/\prod_i C_i!\) of rooted words is unchanged. The new words need not be hypothetical: there is a specific map of the source word changing the visited negative labels to the positive labels, for example use the bijection \(u\mapsto u\mathbin{\mathrm{xor}}1\), which reverses the popcount parity, at the unique date of each negative label in a flipped block. Every other date is left unchanged. This changes exactly \(d/2\) dates per flip and all \(d\) corresponding occupation coordinates. Every entry of \(M'\) is nonzero by the total-square-minor nonvanishing theorem FM-008 (also explicitly invoked in \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_lacunary_tower_full_energy_algebraic_independence.md}{TRACE1295 §3}). Thus every one of these words, and every rooted ordering with the new histogram, has nonzero actual individual amplitude. No assertion is made for the sum within an occupation class.
+
+For a subset \(S\) of the eligible blocks the exact energy gap is the sum of \(D_{j,N}\) over \(j\in S\). By (4) they all have one strict sign, so for \(|S|\in[K/3,2K/3]\) and \(K\asymp N\) it has magnitude comparable to \(N^{1-r}\) uniformly. The number of such subsets is at least \(\exp(c'' N)\) by the binomial coefficient bound (for instance the central binomial coefficient is at least \(2^K/(K+1)\)); each changes linearly many dates and occupation labels. Since \(r\ge3\), the physical angle \(N\tau(E(C')-E(C))\) tends uniformly to zero with magnitude comparable to \(N^{2-r}\). The elementary chord bounds on \([-1,1]\) prove (1). For all subsets, including the empty subset, the maximum absolute difference is at most \(C_r N^{1-r}\). By \(|e^{ix}-1|\le |x|\), the harmonic phase operator on the entire profile span differs from the scalar at the source by at most \(C_r|k|N^{2-r}\), because it is a diagonal unitary. Passing to every rooted word of those profiles merely repeats entries and leaves this exact operator-norm bound unchanged. This establishes all claims.
+
+As an optional counting consequence, the typical-source bound \(\sum_i C_i^2\le N\sqrt{\log N}\) with probability \(1-O((\log N)^{-1/2})\) from TRACE1374 (via the uniform second Poisson factorial moment) is preserved exactly by the flips, since the empirical histogram is unchanged. On the intersection event every target has at least \(\exp((1-o(1))m\log N)\) rooted reorderings by \(\log(C_i!)\le C_i^2\) and the elementary factorial lower bound. This is only an unweighted count, not a target-square probability or a signed subtotal estimate.
+
+\subsection{5. Exact implication and remaining coherent issue}\label{dirac-BGS-TRACE-2065-0-bgs-trace-2065:exact-implication-and-remaining-coherent-issue}
+
+TRACE1453 and TRACE1457 establish marginal harmonic cancellation of the literal generator eigenphase distribution. TRACE1354 and TRACE1359 give exact low-order occupation arithmetic and higher-degree congruences, and TRACE1374 excludes coverage of typical equal occupations by certain local modular descriptor libraries. Those conclusions coexist with this new explicit action-lattice family: the exponentially numerous extensively different target profiles have nonzero, but arbitrarily high polynomially small, physical phase gaps, are present for typical \emph{actual} source words, and cannot be individually separated by oscillation of that scalar phase factor. They can still have very small target mass or cancel under the actual metaplectic products. The unresolved Heisenberg estimate is control of the signed sum of \(W_{\mathbf i}\overline{W_{\mathbf j}}\) over the physical occupation sectors, including these dense near-resonant classes: the approximate scalar phase identity on a normalized Hilbert space cannot be summed over the coherent word family at its enormous cardinality. A termwise replacement error \(O(N^{-B})\) is not summable against an uncontrolled exponentially large absolute amplitude subtotal. No such replacement or signed evaluation is made here, and no implication for the pinned canonical \(8/3\) or the geometric \(-4/3\) residue is asserted.
+\par
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: 05f2f253c54b254321239fd46def7a139179da67e818e3c483d8648b40d085e1
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2066}
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section[Complete imprimitive clean-force deletion]{\raggedright Complete signed deletion of imprimitive clean liftable physical force profiles}\label{dirac-BGS-TRACE-2066-0-dirac-primitive-force-complete-signed-deletion-of-imprimitive-clean-liftable-physical-force-profiles}
+
+\textbf{TRACE-2066 candidate (synthesis of TRACE-2063 and TRACE-2064).}
+Keep the literal odd-dimensional native \(U_N=e^{iN10^{-80}A_N}M_N\),
+the exact single-body signed offset correlations \(C_m(d)\) from
+TRACE-2057 (12)--(15), the complete cyclic physical force map
+\(L=6I-S-S^{-1}\) and \(B_m(r)=\sum_{d:Ld=r} C_m(d)\) from TRACE-2064,
+with \(S\) the cyclic time shift on \(G=(\mathbb Z/N)^m\). The whole
+signed pair trace is the exact sum of \(B_m(r)\) over G. Fix any
+proportional clock band \(0<a\le m/N\le b<\infty\). Let
+\(\mathcal R_m^0\) be the all-sites-clean force profiles at the literal
+threshold \(\delta=10^{-75}\), and \(\mathcal R_m\subset\mathcal R_m^0\)
+the liftable ones (zero deck obstruction of TRACE-484/485), as in
+TRACE-2064 §4. Empty force fibres have zero score. A force profile has
+minimal cyclic period \(\operatorname{per}(r)\mid m\).
+
+There is \(c>0\) such that, uniformly on this band and for
+\textbf{every} proper divisor \(p\mid m\), \(p<m\), \[
+ \boxed{\quad\sum_{\substack{r\in\mathcal R_m\\ S^p r=r}}B_m(r)=1+O(e^{-cm}).\quad}                 \tag{1}
+\] In particular the once-counted full imprimitive family is
+exponentially evaluated: \[
+ \begin{split}
+ \sum_{\substack{r\in\mathcal R_m\\ \operatorname{per}(r)<m}} B_m(r)&=1+O(e^{-c' m}),\\
+ \sum_{\substack{r\in\mathcal R_m\setminus\{0\}\\ \operatorname{per}(r)<m}}B_m(r)&=O(e^{-c'm}),\\
+ \sum_{\substack{r\in\mathcal R_m\\\operatorname{per}(r)=m}}B_m(r)&=|\operatorname{Tr}U_N^m|^2-1+O(e^{-c'm}).
+ \end{split}                                                          \tag{2}
+\] This is the actual full signed lattice of \emph{force} values, each
+summed over \textbf{all} microscopic difference offsets in its affine
+fibre, and all clean and liftable classes are kept in the definition. It
+is not a deletion of just temporally repeated offsets; an imprimitive
+force can have primitive offsets. It is not a selected-library estimate,
+an independent marked ensemble or a square-energy deletion.
+
+For the canonical nonnegative weight \(w(t)=16(1-4|t-3/2|)_+^2\), the
+surviving full primitive clean liftable force subtotal is therefore
+exactly \[
+ N^{-2}\sum_m w(m/N)\sum_{\substack{r\in\mathcal R_m\\\operatorname{per}(r)=m}}B_m(r)
+                        =V_N(U_N)-\frac{8}{3N}+o(N^{-1}).             \tag{3}
+\] No value or boundedness of the remaining native scalar is claimed.
+
+\subsection{1. Periodicity of the force is an affine periodicity problem
+for the
+offset}\label{dirac-BGS-TRACE-2066-0-dirac-primitive-force-periodicity-of-the-force-is-an-affine-periodicity-problem-for-the-offset}
+
+Since L commutes with the cyclic shift, for each divisor p we have the
+exact equivalence \[
+ S^p Ld=Ld\quad\Longleftrightarrow\quad h=(S^p-I)d\in\ker L.          \tag{4}
+\] There are at most \(N^2\) possibilities for h: the recurrence
+\(d_{j+1}=6d_j-d_{j-1}\) determines a zero-force word from its first two
+coordinates, over any odd composite modulus. This is the same kernel
+bound as TRACE-476 §2 and TRACE-2064 §1. For a fixed admissible h the
+solution set of \((S^p-I)d=h\) is one entire affine coset
+\(d^0+\ker(S^p-I)\); an inadmissible h has no solution. Distinct h yield
+disjoint offset sets. Here \(\ker(S^p-I)\) consists of precisely the
+p-periodic offset words, since \(p\mid m\). Thus if \(m=kp\), then at
+each date \(j=0,\ldots,p-1\) across the k tape blocks, the labels form
+\((x+d^0_{0,j},\ldots,x+d^0_{k-1,j})\) with arbitrary independent common
+x. This is exactly the no-defect shifted good-set case (1)--(2) of
+TRACE-2063, with \(J_j=\mathbb Z/N\) and deterministic shifts given by
+\(d^0\). Its uniform estimate for every repetition count \(k\ge2\)
+(possibly growing) says that the complete signed sum of \(C_m\) on this
+coset equals one if it contains the zero offset, zero otherwise, plus
+\(O(e^{-c_0m})\). This last error is not multiplied by the coset
+cardinality \(N^p\); the exact chronology theorem TRACE-2063 already
+evaluated that full coherent coset. The coset contains zero exactly for
+\(h=0\), which always has solutions. Summing over the at most \(N^2\)
+distinct h, we obtain the unrestricted exact force-period sum \[
+  A_m(p):=\sum_{r:S^p r=r} B_m(r)
+            =1+O(N^2 e^{-c_0m})=1+O(e^{-c_1m})\quad(p<m),           \tag{5}
+\] with \(c_1>0\) because \(m\ge aN\). No replacement of
+force-periodicity by offset-periodicity was used: (4) includes all
+translated fibres with nonzero h, even when the underlying offsets have
+least period m.
+
+\subsection{2. Uniform full Ward screening against any force
+character}\label{dirac-BGS-TRACE-2066-0-dirac-primitive-force-uniform-full-ward-screening-against-any-force-character}
+
+It remains to pass from (5) to the stipulated all-clean and liftable
+restriction, without inferring monotonicity of a signed sum. For
+\(v\in G\) put \(\chi_v(r)=e_N(v\cdot r)\) with
+\(e_N(t)=e^{2\pi it/N}\). We first prove the following complete jointly
+far estimate, with the same literal constants \(p_N=e^{-\eta N}\),
+\(\eta>\delta/50\) of TRACE-476 (1)--(3): \[
+ \boxed{\quad\sup_{v\in G}\left|\sum_{r\notin\mathcal R_m^0}B_m(r)\chi_v(r)\right|
+                      \le N^2[(1+p_N)^m-1].\quad}                 \tag{6}
+\] TRACE-476's unweighted all-clean difference is the v=0 case. The
+extension to every v (not merely a finite list or bounded Fourier
+frequency) must be checked at the multi-site level. Write \(d=y-x\) for
+the physical position differences, \(r=Ld\); the opposite simultaneous
+sign convention in TRACE-476 only changes the sign of the force. Then \[
+ \chi_v(r)=e_N((L^Tv)\cdot d)
+            =\prod_j e_N(-(L^Tv)_j x_j)e_N((L^Tv)_j y_j).
+\] Thus the extra weight is a product of conjugate unitary diagonal site
+characters on the two original physical words, invariant under an
+arbitrary simultaneous translation of both colors at \textbf{any}
+collection of sites.
+
+For each nonempty required bad-date set \(I\subset\{0,\ldots,m-1\}\),
+repeat the fixed-insertion-history identity of TRACE-476 §1, expanding
+only the genuine kick factors on the colored edges incident to I (at
+most \(2|I|\) edges per color). All untouched factors remain the actual
+unitary \(U_N\) factors, with any inserted site diagonals themselves
+unitary. A fixed ordered history of these touched expansions, after
+extracting its scalar coefficient, is a product of actual Weyl unitaries
+and bare cat matrices at the touched edges. Its exact common-translation
+character at each named date depends on that one history and the force
+residue, as in TRACE-476 (2). The added \(\chi_v\) is invariant under
+every such simultaneous translation and hence changes none of these
+force-bin selection equations, including when two selected dates are
+adjacent or an edge touches two dates. Orthogonality in all named
+translations kills \textbf{every} prescribed I-tuple of force values
+except the one predicted tuple. In that surviving I-tuple the weighted
+score of this history equals its unrestricted weighted score, since all
+other I-tuples vanish; this is the unrestricted product of two traces
+with unitary site characters and unitary edge factors, of modulus at
+most \(N^2\). No norm estimate on an individual coordinate path or any
+partial union of nonselected force values is needed.
+
+If all predicted residues in I are bad, their centered absolute
+magnitudes sum to at least \(\delta N|I|\). The total insertion weight
+\(H(k,l)=|bk+dl|+|l|\) of this touched history is at least that sum,
+exactly as TRACE-476 (3): the endpoint portions on an incident edge use
+its two complementary frequency contributions, never counting either
+twice. The native checked values \(s=1/36\), \(\delta=10^{-75}\),
+\(\tau=10^{-80}\), \(H\le36\) and \(\sum_{k,l}|c_{kl}|\le52\) yield the
+same tilted absolute coefficient sum \(p_N^{|I|}\) over all histories
+with those bad predictions. This bound is unaffected by v because the
+added character occurs only in the unrestricted tested trace, not in the
+expansion coefficients or its force selection predicate. Summing once
+over these distinct histories therefore gives \[
+ \left|\sum_{r:\,|r_i|_N\ge\delta N\ \forall i\in I} B_m(r)\chi_v(r)\right|
+                                  \le N^2p_N^{|I|}.                  \tag{7}
+\] Every force profile with any bad date belongs to the exact union of
+the named-date events. The elementary signed inclusion--exclusion of
+their indicators, (7), and the binomial sum give (6). In particular this
+is a full union proved coherently, not a triangle estimate on all fully
+resolved force profiles. The bound is \(O(e^{-c_2m})\) uniformly for
+\(aN\le m\le bN\), since \(N^2[(1+p_N)^m-1]\le 2N^2mp_N\) for large N.
+Neither the number of force character values nor any indicator of period
+occurs in the error exponent.
+
+For the clean but nonliftable profiles we have the exact uniform
+force-character test established in TRACE-2064 §4 using TRACE-485's raw
+alias selection: \[
+ \sup_{v\in G}\left|\sum_{r\in\mathcal R_m^0\setminus\mathcal R_m}
+                 B_m(r)\chi_v(r)\right|\le E_{N,m},\qquad
+ E_{N,m}=N^2m e^{-2.39N}(1+2e^{-\delta N/50})^{m-1}.               \tag{8}
+\] Its extra character is exactly the same unitary difference-only site
+test; the deck-nonzero condition forces a raw wrap in the local
+insertion resummation, and no coefficient weight changes under the
+character. It too is \(O(e^{-c_3m})\) uniformly on the fixed band. This
+force-profile result does not rely on multiplying the number of separate
+classical shadow centres by E, nor on an individual-centre absolute
+estimate.
+
+\subsection{3. Exact subgroup masks, divisor inversion, and full native
+residual}\label{dirac-BGS-TRACE-2066-0-dirac-primitive-force-exact-subgroup-masks-divisor-inversion-and-full-native-residual}
+
+For each p put \(H_p=\{r:S^p r=r\}\), a subgroup of G. Finite character
+orthogonality gives \[
+       \mathbf1_{H_p}(r)=\frac1{|H_p^\perp|}\sum_{v\in H_p^\perp}\chi_v(r),             \tag{9}
+\] where \(H_p^\perp\) is its character annihilator under the standard
+finite pairing. This uses the finite abelian group, not a vector space
+over a field. In particular the normalized Fourier \(\ell^1\) cost is
+exactly one, independent of p and N. Multiplying the \emph{fully signed}
+far array in (6) by this subgroup indicator and using (9) is just an
+average of its uniformly bounded tested totals. The same applies to the
+clean nonliftable array (8). Thus for every divisor p, including p=m, \[
+ \left|\sum_{r\in H_p} B_m(r)-\sum_{r\in H_p\cap\mathcal R_m}B_m(r)\right|
+                  \le N^2[(1+p_N)^m-1]+E_{N,m}=O(e^{-c_4m}).        \tag{10}
+\] For all proper p, (5) and (10) imply (1). For p=m the complete sum on
+the left before screening is \(|\operatorname{Tr}U_N^m|^2\) by finite
+fibre partitioning, so (10) also strengthens the complete clean liftable
+signed subtraction to the stated exponential error.
+
+Let \(A_m^{\rm good}(p)=\sum_{r\in H_p\cap\mathcal R_m}B_m(r)\). At
+fixed m the same exact clean/liftable condition is used for every
+divisor. Minimal period gives a disjoint partition of each \(H_p\),
+therefore signed arithmetic Möbius inversion is legitimate with no
+positivity assumption. The exact primitive clean liftable sum is \[
+ \sum_{q\mid m}\mu(m/q)A_m^{\rm good}(q)
+              =A_m^{\rm good}(m)-1+O(m e^{-cm}),                  \tag{11}
+\] since \(m>1\) and the proper-divisor Möbius coefficients sum to \(-1\).
+Absorbing the polynomial divisor factor into a smaller positive
+constant, the full imprimitive clean liftable sum is one plus the
+exponential error. The zero profile is clean and liftable (its deck
+obstruction is zero by TRACE-484), and has
+\(B_m(0)=1+O(N^3\vartheta_1^m)\) by TRACE-2064 (4). Subtracting this
+gives the second line of (2). Equations (10)--(11) give its third line.
+Finally the weighted Riemann sum \(N^{-1}\sum_m w(m/N)\to8/3\) proves
+(3) without assuming a limit or upper bound of order one for the unknown
+native canonical energy.
+
+\textbf{Scientific boundary.} TRACE-2063 provides the full shifted
+temporal-coset signed estimate (including growing repetition counts),
+whereas TRACE-2064 supplies the complete physical force pushforward,
+deck test and counting-square-energy result. The new steps are (4)--(5),
+the multi-site uniform force-character Ward test (6)--(7) and its use
+with the norm-one exact subgroup mask (9). They eliminate all
+imprimitive force profiles in the actual all-clean liftable action
+lattice, embracing nonperiodic offsets as well, and subtract their exact
+full signed scalar contribution. The signed smallness of the nonzero
+imprimitive sector says nothing about its absolute or square-energy
+content. In particular the full nonzero clean force square mass in
+TRACE-2064 is not transferred by this proof to the primitive force
+sector. The surviving complete primitive physical force sum is still
+unknown; this neither evaluates the geometric \(-4/3\) residue nor proves
+the pin's Heisenberg tightness, canonical plateau 8/3 or BGS
+universality.
+
+\endgroup
+\endgroup

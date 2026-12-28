@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "8c95cc704e701e8318be232448e2bf070edb9ba3",
+  "source_blob_sha": "7402286ef16f98c230c0f6240d7c1b064fff725a",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -78487,6 +78487,213 @@
         "evidence": 7,
         "verifiers": 3,
         "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2062",
+      "title": "Exact full native normalized 41-adic trace ideals, divided-power coefficient congruences and cyclic time-depth refinement",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "All integer clocks on native 41 tower: exact split-bare normalized p-adic trace ideals and all integral divided-power Taylor coefficients, local p-adic exponential valuation and congruences, strengthened by clock-depth via cyclic composition orbits. Arbitrarily deep same-support or dense algebraic coefficient congruence comparators can retain robust data but differ in complex behavior. p-adic analytic function is not complex trace evaluation; no archimedean Heisenberg estimate.",
+      "evidence": [
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2062-independent-review.md",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2062-python-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2062-lean-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2062-NativePadicCyclicTraceFinite-lean-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2062-verify_native_padic_cyclic_divided_power_refinement-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2062-verify_2062_cyclic_refinement_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_padic_trace_ideals.py",
+        "computations/verification/verify_native_padic_cyclic_divided_power_refinement.py",
+        "computations/verification/verify_2062_cyclic_refinement_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullPadicTraceFinite.lean",
+        "formalization/Bgs/NativePadicCyclicTraceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 3,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2063",
+      "title": "Uniform actual dense temporal repeated-offset signed deletion, shifted near cosets, and interlaced pair-only record classes",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Every divisor repetition count, original signed offset autocorrelation: exponential error for complete imprimitive union by exact tensor fold and seam, uniform actual weighted gap, large repetition free-date completion and divisor Möbius. New beyond prior r>=3 absolute-after-inner-trace, repeated r=2 stretched exp and imprimitive square results: exp(-cm) r=2, all-r signed union, arbitrary shifted/trimmed cosets and near patterns, interlaced pair-only long records with positive repeated density via partition Möbius and log block length. Does not delete generic primitive calendars or evaluate full V_N.",
+      "evidence": [
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-independent-review.md",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-python-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-lean-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-NativeInterlacedPairOnlyFinite-lean-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-verify_native_interlaced_pair_only_long_records-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-independent_fold_audit-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-independent_interlaced_record_audit-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_dense_temporal_repetition.py",
+        "computations/verification/verify_native_interlaced_pair_only_long_records.py",
+        "computations/verification/independent_fold_audit.py",
+        "computations/verification/independent_interlaced_record_audit.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDenseTemporalRepetitionFinite.lean",
+        "formalization/Bgs/NativeInterlacedPairOnlyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 4,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2064",
+      "title": "Complete native clean liftable physical force profile signed cancellation and full far square-energy suppression",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Sum every offset fibre r=(6I−S−S^{-1})d exactly, actual closed gauge dual; normalized Parseval and all-calendar gaps give square mass 2 and nonzero mass 1. Complete far-profile square energy mN^4 e^{-2ηN}, signed far union and nonliftable clean force-only tests. Full remaining clean liftable force profile ℓ¹ exponential, true scalar signed sum relative cancellation, no individual C support or residual absolute value / BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2064-independent-review.md",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2064-python-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2064-lean-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2064-independent_2064_cyclotomic_ward-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2064-verify_2064_fundamental_force_fibres-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_complete_clean_force_signed_cancellation.py",
+        "computations/verification/independent_2064_cyclotomic_ward.py",
+        "computations/verification/verify_2064_fundamental_force_fibres.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCompleteCleanForceSignedCancellationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2065",
+      "title": "Actual source-typical extensive Prouhet near-energy-resonant occupation profiles at Heisenberg clocks",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "True regular generator action lattice, typical actual square-law source occupations (Poisson/Azuma cyclic), exp(cN) distinct extensive target occupation profiles preserving the exact empirical occupation histogram, reordered word count, same-sign strict nonzero energy gaps arbitrarily small polynomial literal phase errors. Actual native matrix entries are nonzero, but no target summed amplitude/mass lower, spectral law or signed full V_N evaluation. Phase-energy-only deletion insufficient.",
+      "evidence": [
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2065-independent-review.md",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2065-python-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2065-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_regular_action_prouhet.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeRegularActionProuhetFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2066",
+      "title": "Complete signed deletion of imprimitive actual clean liftable force profiles, including primitive offsets",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Exact periodic force subgroup lifted to at most N² affine periodic offset fibres; true full native multi-site Ward uniform under force characters; normalized subgroup Fourier ℓ¹=1; same-mask Möbius yields entire nonzero imprimitive clean liftable signed force contribution O(exp(-cm)) uniformly Heisenberg even with primitive offsets. Remaining exact primitive clean liftable signed force gives native |Tr U^m|²−1 plus exp-small error, V_N−8/(3N) after weights. No absolute evaluation of primitive sum, no primitive ℓ² bound or BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2066-independent-review.md",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2066-python-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2066-lean-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2066-verify_2066_independent_arithmetic-replay.txt",
+        "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2066-verify_2066_independent_quantum-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_imprimitive_force_profile_complete_deletion.py",
+        "computations/verification/verify_2066_independent_arithmetic.py",
+        "computations/verification/verify_2066_independent_quantum.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeImprimitiveForceProfileCompleteDeletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 1
       },
       "methods": [
         "analytic_proof",
