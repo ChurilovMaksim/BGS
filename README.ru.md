@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2055 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2118.**
-Доказано в заявленном объёме: 1984; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2057 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2120.**
+Доказано в заявленном объёме: 1986; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2120](mathematics/fixed-map/registration_trace_2120.md) | The true compatible scalar energy is equidistributed on near-critical balanced Bloch rectangles | proved |
+| [BGS-TRACE-2119](mathematics/fixed-map/registration_trace_2119.md) | Signed variation of the native eigenphase statistic and the cost of stable short-clock majorization | proved |
 | [BGS-TRACE-2118](mathematics/fixed-map/registration_trace_2118.md) | Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register | proved |
 | [BGS-TRACE-2117](mathematics/fixed-map/registration_trace_2117.md) | A growing-order scalar moment ratio and tilted extreme tails for complete compatible returns | proved |
 | [BGS-TRACE-2116](mathematics/fixed-map/registration_trace_2116.md) | Power savings for the full compatible fourth and higher scalar moments at every Heisenberg clock | proved |
@@ -142,8 +144,6 @@ $$
 | [BGS-TRACE-2107](mathematics/fixed-map/registration_trace_2107.md) | A polynomial force floor for the unmarked native pin, strengthened through nine physical height levels | proved |
 | [BGS-TRACE-2106](mathematics/fixed-map/registration_trace_2106.md) | Full-pin stationary defect elimination and a genuine periodic-root action representation | proved |
 | [BGS-TRACE-2105](mathematics/fixed-map/registration_trace_2105.md) | The unmarked hard clean-force transfer retains the entire physical pair-gap spectrum | proved |
-| [BGS-TRACE-2104](mathematics/fixed-map/registration_trace_2104.md) | Physical common-mark Gaussian analytic fields, sparse gauge anchors and the classical parameter metric | proved |
-| [BGS-TRACE-2103](mathematics/fixed-map/registration_trace_2103.md) | Closed-gauge low-rank perturbations and the signed occupation-amplitude analytic field | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

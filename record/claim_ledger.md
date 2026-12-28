@@ -1,5 +1,12 @@
 # Claim ledger
 
+## 2026-12-28: Signed spectral-gap variation and near-critical compatible scalar energy (TRACE2119–2120)
+
+- **BGS-TRACE-2119 (proved in the stated scope):** [Signed variation of the native eigenphase statistic and the cost of stable short-clock majorization](../mathematics/fixed-map/registration_trace_2119.md). For every physical circle spectrum the variation has a lower certificate T_N≥8. On any subsequence with the still-unproved plateau V_N→8/3, both off-label sign magnitudes are at least 8/3−o(1). A real L-Lipschitz majorant required only on the off-label gaps costs at least cN/(1+L)−C; L=o(N) cannot give a bounded one-sided certificate. The even two-crystal comparison concerns sharpness, not the native sequence.
+- **BGS-TRACE-2120 (proved in the stated scope):** [The true compatible scalar energy is equidistributed on near-critical balanced Bloch rectangles](../mathematics/fixed-map/registration_trace_2120.md). For each Heisenberg clock m comparable to N at the literal coupling, the complete compatible scalar trace energy averaged with the product of two Fejér kernels of order q=floor(λ^(m/2)/(100 N^K)), K=1+10^(−62), is 1+O(N^(−ε₀)), ε₀=10^(−65), uniformly in the center. All sharp axis-parallel rectangles with both qh_i→∞ have conditional energy tending uniformly to 1. This controls the scalar and fixed marked entries, not the full matrix operator norm, the single zero-character trace, the unmarked plateau, or Sine₂.
+
+The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 ## 2026-12-28: Compatible scalar moment power savings and growing tilted ladder, with quantitative physical quantum digit channels (TRACE2116–2118)
 
 - **BGS-TRACE-2116 (proved in the stated scope):** [Power savings for the full compatible fourth and higher scalar moments at every Heisenberg clock](../mathematics/fixed-map/registration_trace_2116.md). At every clock m comparable to N the complete average over compatible boundary characters saves a fixed positive power in every fixed scalar moment of order 2r, r>1, compared with N^(2r−2). This does not give a bounded fourth moment, Haar statistics, or the trace on the single zero-character fibre.

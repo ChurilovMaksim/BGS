@@ -1,5 +1,7 @@
 # BGS research brief
 
+The native spectral-gap statistic has an unavoidable two-sign contribution on a hypothetical plateau and a stable short-clock majorant obstruction. Separately, the full compatible trace energy is asymptotically uniform on near-critical localized twist rectangles. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Three results give genuine high-moment savings and tilted tails across all compatible boundary characters, and quantitative actual Heisenberg-clock mixing for a growing low-digit physical quantum channel. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Six results concern the original unmarked quantum operator: the liftable gap transfer, canonical two-hole resummation, full-winding stationary diagonal, positive and unbiased Weyl measurements, and the two-shore extensive-singleton residual. The complete stationary orbit interference and the literal signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.

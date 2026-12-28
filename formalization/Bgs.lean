@@ -1157,3 +1157,6 @@ import Bgs.LowDigitHeisenbergTransportFinite
 import Bgs.NativeCompatibleScalarMomentPowerFinite
 import Bgs.NativeGrowingScalarMomentLadderFinite
 import Bgs.PolynomialDigitNeutralSieveFinite
+
+import Bgs.NativeAdaptiveRelativeBlochApertureFinite
+import Bgs.NativeCanonicalSignedGapBarrierFinite

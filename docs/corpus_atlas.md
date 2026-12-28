@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2523 maintained proof notes; 10 topic views; 2055 core claim IDs.**
+**2527 maintained proof notes; 10 topic views; 2057 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1984 |
+| proved | 1986 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2321 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2325 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -561,6 +561,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Universal fixed-twist linear readout obstructions for actual Weyl aliases and finite periodic words](../mathematics/fixed-map/native_actual_weyl_alias_and_word_marker_readout_obstructions.md) | `BGS-TRACE-1310` (proved) |
 | [Actual signed principal-phase responses under arbitrary adaptive complete-displacement angular masks](../mathematics/fixed-map/native_adaptive_displacement_phase_signed_response.md) | Consult proof and full ledger |
 | [Adaptive physical Green near-unit count and arbitrary-accuracy long-power rank](../mathematics/fixed-map/native_adaptive_physical_green_multiplicity_and_singular_rank.md) | `BGS-TRACE-1315` (proved) |
+| [The true compatible scalar energy is equidistributed on near-critical balanced packets](../mathematics/fixed-map/native_adaptive_relative_bloch_aperture_near_critical_local_energy.md) | Consult proof and full ledger |
 | [Adaptive high-chord quantitative affine mixing and signed fixed-lag moving-bin deletion](../mathematics/fixed-map/native_adaptive_threshold_quantitative_affine_and_innovation.md) | `BGS-TRACE-1467` (proved) |
 | [Polylogarithmic exact native closed-pulse designs using an adjacent binary mark](../mathematics/fixed-map/native_adjacent_binary_polylog_closed_mark_design.md) | `BGS-TRACE-2046` (proved) |
 | [Constant quantum gap for adjacent-offset observers and quadratic-logarithmic exact closed pulses](../mathematics/fixed-map/native_adjacent_offset_constant_gap_and_quadratic_log_pulse.md) | `BGS-TRACE-2056` (proved) |
@@ -652,6 +653,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A fixed Wiener-cost obstruction to replacing the exact broad difference seam by independent narrow affine or positive soft cutoffs](../mathematics/fixed-map/native_broad_difference_plateau_wiener_cost_barrier.md) | `BGS-TRACE-1983` (proved) |
 | [Explicit nonpair period-four trapped orbit and polynomial-rank broad Green quasimodes outside the microscopic channel](../mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md) | `BGS-TRACE-1286` (proved) |
 | [The native canonical kick tangent is nonzero at nonzero algebraic coupling](../mathematics/fixed-map/native_canonical_kick_tangent.md) | `BGS-TRACE-969` (proved) |
+| [Signed mass of the full physical eigenphase sum, and failure of stable short-clock majorization](../mathematics/fixed-map/native_canonical_signed_gap_mass_and_short_clock_majorant_barrier.md) | Consult proof and full ledger |
 | [The same mixed Cayley transport through every super-inverse-dimension coupling scale](../mathematics/fixed-map/native_causal_cayley_bridge_across_coupling_jets.md) | Consult proof and full ledger |
 | [Principal caustic packet: exact arithmetic and sparse echo exclusions](../mathematics/fixed-map/native_caustic_echo_arithmetic_exclusions.md) | `BGS-TRACE-1030` (proved) |
 | [Native exclusion of exact commutant concentration in a polynomially small centered Weyl ball](../mathematics/fixed-map/native_centered_weyl_low_band_escape.md) | `BGS-TRACE-1099` (proved) |
@@ -2271,6 +2273,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2116: Power savings for the full compatible fourth and higher scalar moments at every Heisenberg clock](../mathematics/fixed-map/registration_trace_2116.md) | `BGS-TRACE-2116` (proved) |
 | [BGS-TRACE-2117: A growing-order scalar moment ratio and tilted extreme tails for complete compatible returns](../mathematics/fixed-map/registration_trace_2117.md) | `BGS-TRACE-2117` (proved) |
 | [BGS-TRACE-2118: Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register](../mathematics/fixed-map/registration_trace_2118.md) | `BGS-TRACE-2118` (proved) |
+| [BGS-TRACE-2119: Signed variation of the native eigenphase statistic and the cost of stable short-clock majorization](../mathematics/fixed-map/registration_trace_2119.md) | `BGS-TRACE-2119` (proved) |
+| [BGS-TRACE-2120: The true compatible scalar energy is equidistributed on near-critical balanced Bloch rectangles](../mathematics/fixed-map/registration_trace_2120.md) | `BGS-TRACE-2120` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

@@ -1,0 +1,91 @@
+{
+  "sources": [
+    {
+      "claim": "BGS-TRACE-2119",
+      "proof": {
+        "path": "mathematics/fixed-map/native_canonical_signed_gap_mass_and_short_clock_majorant_barrier.md",
+        "sha256": "fc02557f7b4cf49afd5ed78175214daa73f12c45c83aaa564f16726fd76f4d56"
+      },
+      "author": "coherent_gap",
+      "author_numerical": {
+        "path": "computations/verification/verify_canonical_signed_gap_barrier.py",
+        "sha256": "f27b59b879cb9aa72a27202cc6defff96c268cbec93fe93069425633ea858a88"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_gap_signed_variation_majorant_independent.py",
+          "sha256": "0bdf807e9ada6da1a890a6aee7b1d8566c62e3d25bf805b763d9fd4913f35f32",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "computations/verification/verify_signed_gap_majorant_independent.py",
+          "sha256": "28a83d5d026a9a1cc5f9744287ca9237e00f0fe4148ea55162f9b027b4ab8dfd",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_8/reviews/inverse/gap_sign_majorant_barrier_independent_audit.md",
+          "sha256": "3848df4e5cf36d3893e653e3f0730d5c35c6a588b7ee4d36e044c2dded2a7f98",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_8/reviews/spectral/independent_complete_gap_sign_and_majorant_audit.md",
+          "sha256": "525d2b6a1e67218ab1e2187e4e03fcd7b43f586fad5324093140b739da47a115",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeCanonicalSignedGapBarrierFinite.lean",
+        "sha256": "5a61a8960db28df18cf9c08ecc846a2e45b5208c220fae91dfc923c389cee58d"
+      },
+      "scope": "For every physical circle spectrum the variation has a lower certificate T_N≥8. On any subsequence with the still-unproved plateau V_N→8/3, both off-label sign magnitudes are at least 8/3−o(1). A real L-Lipschitz majorant required only on the off-label gaps costs at least cN/(1+L)−C; L=o(N) cannot give a bounded one-sided certificate. The even two-crystal comparison concerns sharpness, not the native sequence.",
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2120",
+      "proof": {
+        "path": "mathematics/fixed-map/native_adaptive_relative_bloch_aperture_near_critical_local_energy.md",
+        "sha256": "e97f243a5bf54932746cd446a958c2c6214421cbd820f0fc1571b1b6e3b65e71"
+      },
+      "author": "primitive_force",
+      "author_numerical": {
+        "path": "computations/verification/verify_native_adaptive_relative_bloch_aperture.py",
+        "sha256": "12a28924d2f82efb61d813d0d065ad2b1697269404df50cc972d242492be3bd7"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_independent_critical_relative_bloch_aperture.py",
+          "sha256": "220c8ba153dd4ab1e6289ca58f1c28e24f9ba007d87200870d1c90a5e8a90d72",
+          "reviewer": "coherent_gap"
+        },
+        {
+          "path": "computations/verification/verify_adaptive_aperture_independent.py",
+          "sha256": "7c6347c5271c915352bc71504461ba9de614e50d77f43842a527f30c5945c8ba",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_8/reviews/coherent/independent_critical_relative_bloch_aperture_audit.md",
+          "sha256": "162674f9ecf44104f1529281b1b8eaa5c8ade548f66564a28e2df27b58b3573d",
+          "reviewer": "coherent_gap"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_8/reviews/spectral/independent_near_critical_aperture_audit.md",
+          "sha256": "59af2b213e3f82ed6490893adfc0b706146743be6323474059d1fa8d43e385c8",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeAdaptiveRelativeBlochApertureFinite.lean",
+        "sha256": "f705b34115f1fce76c45dbc59d4b3144f5cb28dc2558d9995b925e948807cde1"
+      },
+      "scope": "For each Heisenberg clock m comparable to N at the literal coupling, the complete compatible scalar trace energy averaged with the product of two Fejér kernels of order q=floor(λ^(m/2)/(100 N^K)), K=1+10^(−62), is 1+O(N^(−ε₀)), ε₀=10^(−65), uniformly in the center. All sharp axis-parallel rectangles with both qh_i→∞ have conditional energy tending uniformly to 1. This controls the scalar and fixed marked entries, not the full matrix operator norm, the single zero-character trace, the unmarked plateau, or Sine₂.",
+      "external_identities_added": []
+    }
+  ],
+  "total_distinct_python": 6,
+  "total_distinct_lean": 2,
+  "proof_scope": "Exact finite kernels are not formalization of the asymptotic analytical statements."
+}

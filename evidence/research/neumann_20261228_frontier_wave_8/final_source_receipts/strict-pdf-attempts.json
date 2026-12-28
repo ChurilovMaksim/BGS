@@ -1,0 +1,29 @@
+{
+  "tree": "c03f86ed2a5b3464cbe1a29d1844e846e8c9154c",
+  "initial_timeout": {
+    "name": "strict-full",
+    "status": "FAIL",
+    "exit": 1,
+    "seconds": 239.9,
+    "output_sha256": "c44e47074791a8abe2c440b82307365e2ecfa51b9a35eca464635f51d830d09d",
+    "args": [
+      "bash",
+      "-c",
+      "source \"$1\"; exec python computations/maintenance/build_unified_manuscript.py --engine pdflatex --output-dir \"$2\"",
+      "build",
+      "/workspace/scratch/cc682add259f/bgs-handoff/setuptex.sh",
+      "/workspace/scratch/cc682add259f/bgs-handoff/w8b-receipts/monograph"
+    ]
+  },
+  "retry": {
+    "name": "strict-full-retry2",
+    "tree": "c03f86ed2a5b3464cbe1a29d1844e846e8c9154c",
+    "exit": 0,
+    "status": "PASS",
+    "seconds": 164.1,
+    "output_sha256": "94eb7a026a409385656a3aeaed2d0780dfaeb49e78efbc619004847b45909101",
+    "actual_command": "unchanged official computations/maintenance/build_unified_manuscript.py --engine pdflatex",
+    "prior_attempt": "Default 90-second limit exceeded during pass 3; both previous logs and this occurrence are preserved. This retry waited for the other exact local gates to finish."
+  },
+  "outcome": "PASS on an entirely fresh official three-pass run; no source or gate modification"
+}
