@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1817 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1880.**
-Доказано в заявленном объёме: 1746; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1997 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2060.**
+Доказано в заявленном объёме: 1926; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
-| [BGS-TRACE-1880](mathematics/fixed-map/information_rigidity.md) | Random-origin information rigidity and sharp finite-spectrum coding horizon | proved |
-| [BGS-TRACE-1879](mathematics/fixed-map/actual_w6_factorial_lattice.md) | Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover | proved |
-| [BGS-TRACE-1878](mathematics/fixed-map/native_product_continuous_centralizer_and_mixed_graph_exclusion.md) | Native continuous product factors, nonlinear graph exclusion and entropy smoothing | proved |
-| [BGS-TRACE-1877](mathematics/fixed-map/rank_one_pin.md) | Rank-one phase de-annealing, exact exterior floor count and pin transfer | proved |
-| [BGS-TRACE-1876](mathematics/fixed-map/folded_support_rank_entropy.md) | Folded hyperbolic support–rank entropy and actual geometric incidence | proved |
-| [BGS-TRACE-1872](mathematics/fixed-map/native_whole_geometric_primitive_pair_cluster_excision.md) | Whole geometric primitive pair excision via alignment quotient entropy | proved |
-| [BGS-TRACE-1871](mathematics/fixed-map/native_clean_twenty_three_exact_symbol_dyadic_contraction.md) | Actual native p23 clean Weyl contraction via exact symbol moments | proved |
-| [BGS-TRACE-1870](mathematics/fixed-map/native_topological_entropy_clustered_winding_cancellation.md) | Sharp topological entropy of centered carry intervals and signed physical cancellation | proved |
-| [BGS-TRACE-1869](mathematics/fixed-map/native_regularized_clark_mean_transfer.md) | Dimension-free regularized Clark mean and exact physical Krylov transfer | proved |
-| [BGS-TRACE-1868](mathematics/fixed-map/literal-primitive-log-and-clark-transfer.md) | Literal primitive-ground one-copy Planck logarithm and matched L²/L⁴ sectors | proved |
-| [BGS-TRACE-1867](mathematics/fixed-map/literal-counting-staircase-transport.md) | Counting-staircase equivalence for native bare-hierarchy growing matching and Planck log | proved |
-| [BGS-TRACE-1866](mathematics/fixed-map/native_bandlimited_winding_highpass.md) | Bandlimited winding highpass across a positive density clock | verification-pending |
-| [BGS-TRACE-1865](mathematics/fixed-map/winding_variance_critical_harmonic_interpolation.md) | Exact centered spectral winding variance and sharp critical harmonic interpolation | proved |
-| [BGS-TRACE-1864](mathematics/fixed-map/matched_wasserstein_critical_prefix_transport.md) | Sharp critical harmonic matched transport and finite native n=33 cap | proved |
-| [BGS-TRACE-1863](mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md) | Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks | proved |
-| [BGS-TRACE-1862](mathematics/fixed-map/native_critical_sparse_carry_signed_entropy.md) | Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor | proved |
+| [BGS-TRACE-2060](mathematics/fixed-map/native_full_vector_closed_history_logarithmic_design.md) | Logarithmic-clock balanced design for exact native closed full-vector Weyl histories and multiple gauge anchors | proved |
+| [BGS-TRACE-2059](mathematics/fixed-map/native_fixed_integer_weight_one_axis_gap_candidate.md) | Uniform native one-axis quantum exact-character gap for arbitrary fixed nonzero integer weights | proved |
+| [BGS-TRACE-2058](mathematics/fixed-map/native_mixed_one_axis_character_gap_candidate.md) | Actual mixed-tape-sign one-axis constant quantum gap via literal second-jet phase splitting | proved |
+| [BGS-TRACE-2057](mathematics/fixed-map/native_full_character_history_signed_autocorrelation.md) | Actual complete signed history autocorrelations and exponential absolute mass cancellation on Heisenberg windows | proved |
+| [BGS-TRACE-2056](mathematics/fixed-map/native_adjacent_offset_constant_gap_and_quadratic_log_pulse.md) | Constant actual augmented residual-alphabet quantum gap and quadratic-logarithmic exact closed pulse, with weighted polynomial three-observer upgrade | proved |
+| [BGS-TRACE-2055](mathematics/fixed-map/general_symplectic_torus_exact_character_gap.md) | General symplectic torus exact-character quantum gap criterion in arbitrary fixed dimension with explicit Fourier anchor families | proved |
+| [BGS-TRACE-2054](mathematics/fixed-map/native_bounded_cardinality_coherent_character_macro_pairing.md) | Bounded-cardinality coherent character unions: all-degree macroscopic pairing support and arbitrarily many exact unit rescue directions | proved |
+| [BGS-TRACE-2053](mathematics/fixed-map/native_one_axis_quantum_character_uniform_gap_and_logarithmic_bridge.md) | Uniform actual one-axis exact-character quantum gap and scalar logarithmic closed-history design | proved |
+| [BGS-TRACE-2052](mathematics/fixed-map/native_mixed_tape_exact_character_uniform_quantum_gap.md) | Constant actual mixed-tape-sign exact-character gap by independent shore Hamiltonian groups | proved |
+| [BGS-TRACE-2051](mathematics/fixed-map/native_unavoidable_distinct_charge_heisenberg_near_resonances.md) | Unavoidable all-distinct nonstationary charge crowds and absolute Heisenberg-window obstruction | proved |
+| [BGS-TRACE-2050](mathematics/fixed-map/native_all_tower_joint_full_secular_disjointness.md) | Full direct product of secular symmetric groups and collective splitting-field disjointness for arbitrary algebraic coupling profiles | proved |
+| [BGS-TRACE-2049](mathematics/fixed-map/native_all_degree_quantum_exact_character_permutation_complement_gap.md) | Uniform positive one-step native exact-character quantum gap on the full permutation complement by sublinear chord angular transport | proved |
+| [BGS-TRACE-2048](mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md) | Uniform one-step actual balanced quantum exact-total-character logarithmic gap on the full permutation complement | proved |
+| [BGS-TRACE-2047](mathematics/fixed-map/native_classical_all_degree_total_character_uniform_gap.md) | Uniform classical all-order total-character gap for the two actual translation groups by blow-up and compact averaging | proved |
+| [BGS-TRACE-2046](mathematics/fixed-map/native_adjacent_binary_polylog_closed_mark_design.md) | True exact-closure native polylogarithmic balanced quantum design using adjacent binary marks | proved |
+| [BGS-TRACE-2045](mathematics/fixed-map/native_all_tower_joint_projective_charge_independence.md) | Exact joint mixed charge-degree orbit formula and an alternative all-level projective independence proof | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

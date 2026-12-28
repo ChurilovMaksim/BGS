@@ -1,6 +1,6 @@
 {
   "schema": "bgs-external-dependencies-v1",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "dependencies": [
     {
       "id": "EXT-BAB-2013",
@@ -574,6 +574,16 @@
           "mapping": "Pinned arXiv:math/0002099v4, §1 Theorem 2 and (1.28), printed p.10 (zero-based PDF index 9), for joint count Fredholm PGF and Bernoulli decomposition; §1 (1.36), p.13 (index 12), with Janossy interpretation p.14 (index 13). For bounded I the sine Fourier projection compression is trace class; ||K_I||<1 by compact support vs bandlimitation, allowing J=K_I(I-K_I)^{-1}; pointwise positive Gram comparison and strict positivity are internal. §3 Theorem 7 p.40 (index 39) proves translation mixing, hence ergodicity for the time-a map. No native convergence, concentration or UI is inferred.",
           "locator": "arXiv:math/0002099v4 §1 Theorem 2/(1.28), p.10; (1.36), p.13, interpretation p.14; §3 Theorem 7, p.40.",
           "checked_on": "2026-12-27"
+        },
+        {
+          "role": "Fredholm and Janossy reference for conditional overcrowding and Palm halo",
+          "project_sources": [
+            "mathematics/fixed-map/jacobi_overcrowding_halo.md",
+            "mathematics/fixed-map/quantitative_multirank_pin.md",
+            "mathematics/fixed-map/native_rank_budget_transport.md"
+          ],
+          "mapping": "Use Fredholm count PGF and Janossy inclusion-exclusion (1.38), as well as (1.36), for the reference Schur-complement kernel; no proof of Palm independence for native spectrum imported. Negative control further uses Fredholm block Fischer, proved via finite compression. The multirank reference uses only bounded stationary Laplace/Fredholm test and the known ergodic example.",
+          "checked_on": "2026-12-28"
         }
       ]
     },
@@ -2669,6 +2679,128 @@
       ],
       "checked_on": "2026-12-27",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_legacy96.json#EXT-UELTSCHI-2004-KP"
+    },
+    {
+      "id": "EXT-COLLINS-SNIADY-2004-UNITARY-WG",
+      "title": "Integration with respect to the Haar measure on unitary, orthogonal and symplectic group",
+      "authors": [
+        "Benoît Collins",
+        "Piotr Śniady"
+      ],
+      "identifier": "arXiv:math-ph/0402073v1; DOI:10.1007/s00220-006-1554-3",
+      "pinned_version": "Author arXiv v1, 26 February 2004, 26-page PDF; published Commun. Math. Phys. 264 (2006), 773–795.",
+      "locator": "§2.2, Proposition 2.2 and 2.3 (printed p.4, PDF index 3), equations (7)–(10); Corollary 2.4 and equation (11) (printed p.5, index 4); §2.3 Corollary 2.7 (printed p.7, index 6).",
+      "dependency_role": "Exact fixed-order unitary entry integration and Gram inverse for orbital trace moments.",
+      "mapping": "For centered real bounded diagonal arrays X,Y, expand (Tr XUYU*)^r at each fixed r and use (11); the cycles give ordinary trace products for pairings of row and column indices. The equivalent permutation Gram inverse has entries k^{#cycles(pi^-1 tau)} before inversion, since it is the Gram of permutation operators with the ordinary tensor trace (derived from Prop. 2.2/2.3). For fixed r, divide by k^r and use the finite-size inverse expansion. Nonzero centered terms have no singleton cycles; even-degree leading terms are equal pairing permutations and odd moments are o(1). Uniform bounded-array orbital Gaussian characteristic asymptotic is proved internally by moments + compactness. No growing-r uniform asymptotic, deterministic native convergence, HCIZ large-parameter result, or unproved statistical independence imported.",
+      "project_sources": [
+        "mathematics/fixed-map/jacobi_overcrowding_halo.md"
+      ],
+      "source_url": "https://arxiv.org/abs/math-ph/0402073v1",
+      "checked_on": "2026-12-27",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_hilbert_second_wave.json#EXT-COLLINS-SNIADY-2004-UNITARY-WG"
+    },
+    {
+      "id": "EXT-BOWEN-1975-GIBBS-ANOSOV",
+      "authors": [
+        "Rufus Bowen"
+      ],
+      "title": "Equilibrium States and the Ergodic Theory of Anosov Diffeomorphisms",
+      "identifier": "DOI:10.1007/BFb0081279 (first edition); DOI:10.1007/978-3-540-77695-6 (corrected 2008 edition)",
+      "pinned_version": "Lecture Notes in Mathematics, vol. 470, Springer-Verlag, 1975, first edition. Publisher 2008 edition is retyped/corrected by Jean-René Chazottes, foreword by David Ruelle; used only to corroborate chapter locations.",
+      "locator": "First edition, chapter 'Gibbs measures', pp. 4–44 (publisher chapter DOI 10.1007/BFb0081281). Corresponding corrected-edition chapter locations verified in publisher contents: ch. 1 'Gibbs Measures', pp. 3–27; ch. 3 'Axiom a Diffeomorphisms', pp. 45–59; ch. 4 'Ergodic Theory of Axiom a Diffeomorphisms', pp. 61–73. Exact original printed theorem/page text unavailable behind publisher subscription wall during this check; no unverified exact theorem-number claim.",
+      "dependency_role": "Primary standard reference for pre-existing finite Markov coding, Hölder Gibbs estimates and equilibrium framework. The bounded-to-one coding is already a registered input EXT-BOWEN-1970, and fixed Hölder Gibbs/relative mixing already used in TRACE1296 and the local Gibbs shadow packing companion; no new longest-match theorem imported.",
+      "mapping": "Apply the established finite mixing Markov code to the native linear toral automorphism and the fixed normalized Hölder potential −ψ and doubled potential −2ψ. Exact positive Gibbs cylinder weights, relative separated-block mixing and pressure transfer are the standard inherited inputs; the periodic-prefix bridge, exact carry-free upper/lower comparisons, distinct-primitive rare-event deletion, pair second moment and conditional-phase Fourier argument are proved within TRACE1888. No assumption of independent phases or any universal eigenvalue process. The local Gibbs packing and block-cost companions use the same normalized Gibbs cylinder and equilibrium uniqueness input as established EXT-PP-1990 and EXT-BOWEN-1970; the positive cohomology and weighted recurrence arguments are internal.",
+      "project_sources": [
+        "mathematics/fixed-map/native_conditional_phase_and_sharp_shadow_front.md",
+        "mathematics/fixed-map/local_gibbs_shadow_packing.md",
+        "mathematics/fixed-map/normalized_gibbs_uniform_block_cost.md",
+        "mathematics/fixed-map/positive_cohomology_and_shadow_weights.md"
+      ],
+      "checked_on": "2026-12-27",
+      "source_url": "https://link.springer.com/book/10.1007/BFb0081279",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_hilbert_third_wave.json#EXT-BOWEN-1975-GIBBS-ANOSOV"
+    },
+    {
+      "id": "EXT-LEDRAPPIER-YOUNG-1985-DIMENSION",
+      "authors": [
+        "François Ledrappier",
+        "Lai-Sang Young"
+      ],
+      "title": "The metric entropy of diffeomorphisms. Part II. Relations between entropy, exponents and dimension",
+      "identifier": "DOI:10.2307/1971329; Annals of Mathematics 122(3) (1985), 540–574",
+      "pinned_version": "Author-hosted scan of the published 1985 journal article, 36-page PDF including bibliographic cover.",
+      "locator": "§7.4, Theorem C' (printed pp.544–545, PDF pages 6–7); Corollary E' and inverse-time exponent identification (printed pp.545–546, PDF pages 7–8).",
+      "dependency_role": "Entropy–unstable/stable pointwise dimension identity for ergodic hyperbolic measures with a single distinct exponent per sign.",
+      "mapping": "For a C² compact-manifold diffeomorphism and an ergodic invariant probability with only distinct Lyapunov exponents +b and -b, Theorem C' yields h=b d^u; applying it to the inverse with h unchanged gives h=b d^s. For the native linear product b=log(3+2√2); for the physical analytic product b=χ follows on a full joining-measure set from each area marginal and the block diagonal derivative. Together with EXT-BARREIRA-PESIN-SCHMELING-1999 this gives the exact pointwise dimension 2h/b. For the mixing convolution take the smooth linear cat, b=H. No regularity of h, full support dimension, collision-dimension equality, or quantum spectral implication is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native_diffuse_joining_exact_dimensions.md",
+        "mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md",
+        "mathematics/fixed-map/native_literal_entropy_dimension_deficit.md",
+        "mathematics/fixed-map/native_strict_Shannon_collision_gap_and_typical_aperture_rank.md"
+      ],
+      "checked_on": "2026-12-28",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_hilbert_third_wave.json#EXT-LEDRAPPIER-YOUNG-1985-DIMENSION",
+      "source_url": "https://math.nyu.edu/~lsy/papers/metric-entropy-part2.pdf"
+    },
+    {
+      "id": "EXT-BARREIRA-PESIN-SCHMELING-1999",
+      "authors": [
+        "Luis Barreira",
+        "Yakov Pesin",
+        "Jörg Schmeling"
+      ],
+      "title": "Dimension and product structure of hyperbolic measures",
+      "identifier": "DOI:10.2307/121072; Annals of Mathematics 149(3) (1999), 755–783",
+      "pinned_version": "Author-hosted scan of the published 1999 journal article, 30-page PDF including bibliographic cover.",
+      "locator": "§3 Main Theorem, hypotheses (printed p.761, PDF page 8), part 2 exact dimensionality and d=d^s+d^u (printed p.762, PDF page 9).",
+      "dependency_role": "Exact dimensionality and stable-plus-unstable pointwise dimension for compactly supported hyperbolic ergodic invariant measures.",
+      "mapping": "Apply the Main Theorem part 2 to the ergodic canonical additive relative-product joining on the smooth compact linear product torus, and to its physical pushback on the smooth compact actual kicked-cat product. The previously established relative weak mixing supplies ergodicity; every physical coordinate has area marginal and hence the block diagonal product derivative has exponents ±χ on a full joining-measure set. The same applies componentwise to any ergodic admissible joined law and to the mixing convolution on the linear cat. Combine with Ledrappier–Young Theorem C' for d=2h/b. The exact dimension is of the measure, not of its full support or collision probability; the separate typical-aperture rank only uses almost-everywhere local mass after trimming.",
+      "project_sources": [
+        "mathematics/fixed-map/native_diffuse_joining_exact_dimensions.md",
+        "mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md",
+        "mathematics/fixed-map/native_literal_entropy_dimension_deficit.md",
+        "mathematics/fixed-map/native_strict_Shannon_collision_gap_and_typical_aperture_rank.md"
+      ],
+      "checked_on": "2026-12-28",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_hilbert_third_wave.json#EXT-BARREIRA-PESIN-SCHMELING-1999",
+      "source_url": "https://yakovpesin.com/papers/BPS-Annals.pdf"
+    },
+    {
+      "id": "EXT-ZEILBERGER-ZUDILIN-2020-PI-IRRATIONALITY",
+      "title": "The irrationality measure of π is at most 7.103205334137…",
+      "authors": [
+        "Doron Zeilberger",
+        "Wadim Zudilin"
+      ],
+      "identifier": "arXiv:1912.06345v2; DOI:10.2140/moscow.2020.9.407",
+      "pinned_version": "Author arXiv v2, submitted 8 January 2020, corrected Lemma 2; 13-page PDF; published Moscow J. Comb. Number Th. 9 (2020), 407–419.",
+      "locator": "Introduction, printed/arXiv p. 1 (definition of irrationality exponent); Part II, Propositions 1–2 on printed p. 12 and conclusion “World record” on p. 13, final displayed bound 7.10320533413700172750577342281….",
+      "dependency_role": "Published strict upper exponent bound μ(π)<7.11 for rational approximations to π, applied at one fixed protected spectral action.",
+      "mapping": "The protected one-step input supplies exp(-i(11/10)τ 41^n); put α=11τ/(20π). A rational approximation p/q to α yields a rational approximation (11τ/20)q/p to π with denominator O(q) and comparable approximation error. Hence μ(α)≤μ(π)<7.11; choosing a strictly larger exponent 7.2 absorbs fixed constants and denominator reductions. For all sufficiently large n and all integers k, |α-k/41^n|≥41^{-7.2n}. If every j in [n,ceil(7.2n)] had distance to its nearest integer ≤1/43, the integer recurrence k_{j+1}=41 k_j would yield |α-k_n/41^n|≤41^{-ceil(7.2n)}/43, contrary to that bound. The protected trace then gives the stated sparse unconditional transport obstruction. No normality of π, positive-density subsequence, equidistribution, microscopic Sine₂, or actual W1 divergence is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/protected_trace_transport.md"
+      ],
+      "source_url": "https://arxiv.org/abs/1912.06345v2",
+      "checked_on": "2026-12-27",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_hilbert_third_wave.json#EXT-ZEILBERGER-ZUDILIN-2020-PI-IRRATIONALITY"
+    },
+    {
+      "id": "EXT-TIKHOMIROV-2018-COVARIANCE",
+      "title": "Sample Covariance Matrices of Heavy-Tailed Distributions",
+      "authors": [
+        "Konstantin Tikhomirov"
+      ],
+      "identifier": "arXiv:1606.03557v1; DOI:10.1093/imrn/rnx067",
+      "pinned_version": "Author arXiv v1 submitted 11 June 2016, 29-page PDF; published International Mathematics Research Notices 2018, issue 20, pp. 6254–6289, online 21 April 2017.",
+      "locator": "Author arXiv:1606.03557v1, printed p. 3, Corollary 2, p>4 isotropic centered real vector, sample number at least twice dimension; probability at least 1−1/n.",
+      "dependency_role": "Two-sided ordinary sample covariance concentration for independent real isotropic vectors with uniformly bounded sixth directional moment and separately controlled maximum sample norm.",
+      "mapping": "In TRACE-2035 native-pulse companion pad each fixed projected spectral window to q=O(N/H), realify with independent fourth-root scalar and whiten deterministic covariance to dimension d=2q. Fixed balanced degree 1 through 4 moments imply sixth directional moment bounded and max whitened norm squared O(q) simultaneously with failure O(H²/N) by fourth central Haar beta tail. Take r=Rq with fixed large R≥4. Corollary 2 gives sample covariance operator error at most C(max norm²/r+sqrt(d/r))≤1/4 except probability 1/d per window. Union over O(H) windows and undo whitening/auxiliary phases yields actual complex local frame bounds; first Borel-Cantelli on N=41^n. No claim about identical-column shared pulse, adapted windows, microscopic law or CUE spectrum.",
+      "project_sources": [
+        "mathematics/fixed-map/native_closed_pulse_krylov_upper_covariance.md"
+      ],
+      "source_url": "https://arxiv.org/abs/1606.03557v1",
+      "checked_on": "2026-12-28",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_dirac_seventh_wave.json#EXT-TIKHOMIROV-2018-COVARIANCE"
     }
   ]
 }

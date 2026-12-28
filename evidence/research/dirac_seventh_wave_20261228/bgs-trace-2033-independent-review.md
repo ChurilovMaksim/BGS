@@ -1,0 +1,5 @@
+# BGS-TRACE-2033 scoped independent mathematical review
+
+Three independent exact scoped PASS reviews of bd29a1e4b0e5dbe685d70a42f32006d6047ff65db690dd3521f325de8a13aad0. Verified all-odd TRACE433/1914 coarse arc count, 2011 tower-only, fourth-root small-ball p=3/256, elementary contraction+bounded differences orientation, 4N+1 coarse configurations, one-sided local frame without upper premise, growing-power Fejer leakage, Rayleigh/noise, quantile cut and global matching. Independent 230-center finite dense repeated/seam count sandwiches, min Gram .17864; exact four-phase fourth moments. Separately 153 dense rotated signed windows, N<=6 fourth-phase exhaustive, matrix assembly residual <=8.2e-14, repeated columns fail; third review 27 exact direction moments, 64 dependent-column obstructions and 1143 kernels. Author 2720 four-phase samples, 60 exact contractions, 36 tied circular clusters. Lean finite filter/frame kernels only.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.

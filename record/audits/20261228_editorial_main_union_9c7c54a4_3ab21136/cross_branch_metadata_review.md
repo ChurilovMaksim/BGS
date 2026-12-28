@@ -1,0 +1,8 @@
+# Historical editorial and research metadata reconciliation, 28 December 2026
+
+Common base 07345afd1d4d5aaf0ce7027748ce959f77780819, reviewed main 9c7c54a43b251887029d496f8463efc62351fb90, exact research 3ab21136400b039e5aa6f641d582063870252222 (tree e4394972d7976a11df28513f452b0b75265eb230). Main changed 20 per-source non-impact records, research changed 7, with no overlapping non-impact mutation. All 139 contract records and their accepted source fields are retained and exact direct/transitive claim-ID closures recomputed. The new cache preserves the parent main supplemental editorial census and cycle10 impact fields byte-for-field. In addition the full 23-record supplemental-review provenance dictionary from the main and base cache is retained as a dictionary: the prior active research cache listed only its exact 23 keys. The parent research cache and all historical review artifacts remain byte-identical. This is a restoration of already reviewed provenance, not a fresh source observation.
+
+- Retained parent reviewed source: record/audits/editorial_review_cycle10_20261228/bibliographic_impact.json; exact immutable cache evidence/source_metadata/registry_metadata_20261228_editorial_cycles10.json; SHA-256 abb1a12fe5e11128ef2e0892f7256cf9890491cc361a14ee5f64b9fcb92f28e2.
+- Retained parent reviewed source: evidence/research/dirac_resume_last_wave_20261228/metadata_reconciliation.md; exact immutable cache evidence/source_metadata/registry_metadata_20261228_dirac_resume_last_wave.json; SHA-256 d575823d68942a31b79bba0799c40953063098adf3375bb8ef6b60b226da3c22.
+
+This semantic integration does not itself constitute proof review or integrated CI/Lean/manuscript certification.

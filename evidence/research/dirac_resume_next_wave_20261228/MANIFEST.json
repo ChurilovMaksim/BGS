@@ -1,0 +1,101 @@
+{
+  "schema": "bgs-dirac-scoped-packet-v1",
+  "base_commit": "2da4b2067cd81a5704d917cf44cc598848bfad33",
+  "date": "2026-12-28",
+  "claim_ids": [
+    "BGS-TRACE-2046",
+    "BGS-TRACE-2047",
+    "BGS-TRACE-2048"
+  ],
+  "scope": "New mathematical notes + scoped independent analytic/finite kernel checks, full BGS and full integrated CI separately",
+  "files": [
+    {
+      "path": "computations/verification/verify_2047_independent_angular_lift.py",
+      "sha256": "6077db4f66fa87ac5e757cfe7c7b2cf4254e556440006465dc24da9de5b3d2ff"
+    },
+    {
+      "path": "computations/verification/verify_native_binary_closed_design.py",
+      "sha256": "38abe20eff1df44f0587fc784adf90dbc73343dd49bba8bf3d1cd2f68eda4979"
+    },
+    {
+      "path": "computations/verification/verify_native_classical_total_character_gap.py",
+      "sha256": "ad4c8ab849e32c21962ece216394171b44808754e528cfdee9f495a599ec26ed"
+    },
+    {
+      "path": "computations/verification/verify_native_exact_total_character_gap.py",
+      "sha256": "20961243785d59aaf61bb89deb5d921eea59771b0c04396a6fd948e5c2fafa1b"
+    },
+    {
+      "path": "evidence/research/dirac_resume_next_wave_20261228/README.md",
+      "sha256": "27ea48c8d572cc9985dacbd2a14e3a9d9f16bc2c520b2ab296cac45d67c90c45"
+    },
+    {
+      "path": "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2046-independent-review.md",
+      "sha256": "f4868930f4c2be5d55dcb2b00e85fe61b25ee30a24aa8d90b61a10713740962e"
+    },
+    {
+      "path": "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2046-lean-replay.txt",
+      "sha256": "77264ba2b3a2e9d69ee7fdb8266359b498b9669b277be713544be7c6d6096fbc"
+    },
+    {
+      "path": "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2046-python-replay.txt",
+      "sha256": "9f7837e0eb048438c17f6d6e44bca0dab2d793a6033b60c6c51d9b7a0b3ebbb8"
+    },
+    {
+      "path": "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2047-independent-review.md",
+      "sha256": "d8d6e8fdc4f927db3f0ccf9c61c1c414eb63b76ea53c7bbce76fe2715647ecab"
+    },
+    {
+      "path": "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2047-lean-replay.txt",
+      "sha256": "0e6a18af5533e925082f1c3aa0bcd012b84e67ff2dbf5404969ab0ada478d872"
+    },
+    {
+      "path": "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2047-python-replay.txt",
+      "sha256": "a167c00ace29287ba02dbf70f16635cdbd54c44ab256e16bb125520bb61e5f22"
+    },
+    {
+      "path": "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2047-verify_2047_independent_angular_lift-replay.txt",
+      "sha256": "55668db29c4242fe374b0f565a91ad9de45b879d3db340c1bfad1dad9a0fd110"
+    },
+    {
+      "path": "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2048-independent-review.md",
+      "sha256": "351688eafa76535ec15aa9373f5b3605e0ffc23655b8c42b1f93e3159a715a8a"
+    },
+    {
+      "path": "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2048-lean-replay.txt",
+      "sha256": "ae6b854efa5be61764fcfc8f0e4824a6867c2da6a8e3f54c94d1c9068f51f05a"
+    },
+    {
+      "path": "evidence/research/dirac_resume_next_wave_20261228/bgs-trace-2048-python-replay.txt",
+      "sha256": "5a1010734025c3997915783abb0e63fdd216fc51371754adda9f5d86ecd5c77e"
+    },
+    {
+      "path": "evidence/research/dirac_resume_next_wave_20261228/metadata_reconciliation.md",
+      "sha256": "3387e3797b4e70aef90d09feb3849ff4ec73e9d26b03d38a458af122af783679"
+    },
+    {
+      "path": "formalization/Bgs/NativeBinaryClosureFinite.lean",
+      "sha256": "2a13fe2404c0361c35e8c467c6c00b06f64c785c14bc27b17b8e02348a5fec3c"
+    },
+    {
+      "path": "formalization/Bgs/NativeClassicalTotalCharacterGapFinite.lean",
+      "sha256": "2fa9523a4f8142b300aa034306ce50b0def34b036527a90adba5765c12ec9601"
+    },
+    {
+      "path": "formalization/Bgs/NativeExactTotalCharacterGapFinite.lean",
+      "sha256": "1052c2ef25ca4bafe12115c9be592d3a4dbf84852311de4730dc74915b001b2f"
+    },
+    {
+      "path": "mathematics/fixed-map/native_adjacent_binary_polylog_closed_mark_design.md",
+      "sha256": "f5bb9820a4bb9a4532f8e45447147765832681879ecbc145a8dc6d861fcf1e4a"
+    },
+    {
+      "path": "mathematics/fixed-map/native_classical_all_degree_total_character_uniform_gap.md",
+      "sha256": "bb3ebf658875ee569a55f943e8e4dc30e3bacdc49d59e123b1d74c766f4fde9c"
+    },
+    {
+      "path": "mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md",
+      "sha256": "9d5a30451f9de9ec36319e4d3b90fb3d7ee917c4b1498f9837ec7db2374bd4ee"
+    }
+  ]
+}

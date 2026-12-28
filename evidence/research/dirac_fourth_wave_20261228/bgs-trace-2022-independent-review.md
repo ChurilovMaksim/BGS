@@ -1,0 +1,5 @@
+# BGS-TRACE-2022 scoped independent mathematical review
+
+PASS independent on SHA d4960680… . Each U_j−S_j is exact failed patch path sum, ordinary register monomial trajectory unchanged. Multilinear coefficients exact each failure set; radius ρ_j=λ_j/4 gives patch norm ≤1−λ_j/2 and vector contour bound D²e^-G/2. Orthogonality weighted squared bound D⁴e^-G; for L≤R, use e^{2L}≤e^{3R}e^{-L} and product ∏(1+ρ_j)≤e^{G/4}, exponent −3G/8+3R/2≤−G/4. Individual Fourier Cauchy and own f_S Wiener norm before summing weights; e^L≤e^{3R}e^{-2L}, Σρ_j²≤G/16 gives −7G/16+3R≤−3G/16. Integer cost grouping valid for weighted/integer cost, homogeneous failure count special case. Full 16-term IE costs factor16 in norm/variation, no incorrect square factor. Independent BigInt 16384 paths, 128 nonzero failure vectors, exact weighted Parseval for 128 sign nodes, 3645 heterogeneous bounds. Common coarser histogram automatically neutral only zero-difference; general nonzero masks require explicit constant increment. No unrestricted complement.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.

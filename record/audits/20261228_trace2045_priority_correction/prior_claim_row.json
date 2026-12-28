@@ -1,0 +1,34 @@
+{
+  "id": "BGS-TRACE-2045",
+  "title": "Joint full-tower projective spectral charge independence across arbitrary distinct tower dimensions",
+  "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+  "source": "mathematics/fixed-map/native_all_tower_joint_projective_charge_independence.md",
+  "dependencies": [
+    "BGS-TRACE-1005",
+    "BGS-TRACE-1295",
+    "BGS-TRACE-1743",
+    "BGS-FM-008"
+  ],
+  "dependency_scope": "Exact registered native dependencies and fixed-scope proof; no transfer to the unrestricted BGS law beyond the stated theorem.",
+  "evidence": [
+    "evidence/research/dirac_resume_wave_20261228/MANIFEST.json",
+    "evidence/research/dirac_resume_wave_20261228/bgs-trace-2045-independent-review.md",
+    "evidence/research/dirac_resume_wave_20261228/bgs-trace-2045-python-replay.txt",
+    "evidence/research/dirac_resume_wave_20261228/bgs-trace-2045-lean-replay.txt",
+    "evidence/research/dirac_resume_wave_20261228/bgs-trace-2045-independent_2045_orbit_check-replay.txt"
+  ],
+  "verifiers": [
+    "computations/verification/verify_all_tower_joint_projective_charge_independence.py",
+    "computations/verification/independent_2045_orbit_check.py"
+  ],
+  "boundary": "On every finite bundle of distinct tower dimensions, all joint algebraic spectral charge relations are blockwise constant, no lacunarity or degree restriction. Joint alternating-factor isolation and exact mixed-degree orbit count with sign-subgroup factor; full product for blocks with repeat entries. Late fixed-dimensional common-clock projective Haar only; no uniform onset, canonical limit, or BGS.",
+  "state": "proved",
+  "external_dependencies": [],
+  "formalization": [
+    "formalization/Bgs/AllTowerJointChargeFinite.lean"
+  ],
+  "manuscript": [
+    "manuscript/unified_sections/fixed_map_frontier.tex"
+  ],
+  "proof_dependencies": []
+}

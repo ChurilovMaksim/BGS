@@ -506,3 +506,11 @@ C. Schensted (1961), *Longest Increasing and Decreasing Subsequences*, Canadian 
 ### Conditional cluster expansion
 
 Daniel Ueltschi, *Cluster expansions and correlation functions*, Moscow Mathematical Journal 4 (2004), 511–522, [arXiv:math-ph/0304003v3](https://arxiv.org/abs/math-ph/0304003v3), Theorem 1 and equations (3), (4). The [primary-source application review](ueltschi_2004_cluster_expansion_sources_20261227.md) specifies the conditional model boundary.
+
+## Native relative entropy, exact dimensions, Gibbs coding and protected arithmetic transport (28 December 2026)
+
+- F. Ledrappier and L.-S. Young (1985), *The metric entropy of diffeomorphisms. Part II*, doi:10.2307/1971329, Theorem C′ and Corollary E′; L. Barreira, Y. Pesin, J. Schmeling (1999), *Dimension and product structure of hyperbolic measures*, doi:10.2307/121072, Main Theorem §3 part 2. These supply the exact two-sign exponent dimension formula in TRACE1889.
+- D. Zeilberger and W. Zudilin (2020), doi:10.2140/moscow.2020.9.407, arXiv:1912.06345v2. The strict irrationality exponent upper bound yields proportional exponent-block visits for the actual protected action in TRACE1890, not normality or digit equidistribution.
+- R. Bowen (1975), *Equilibrium States and the Ergodic Theory of Anosov Diffeomorphisms*, LNM 470, doi:10.1007/BFb0081279. Publisher identity/chapter range verified, original full theorem text not independently reached; the mathematical Gibbs/coding input in TRACE1888 and TRACE1892 is inherited from reviewed EXT-PP-1990, EXT-BOWEN-1970, and the internal source chain.
+
+See the exact scoped external dependency registry and archived independent third-wave audits.

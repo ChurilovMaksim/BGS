@@ -1,0 +1,11 @@
+Command: python -B computations/verification/verify_krylov_audit.py
+Source SHA256: 73cd9e5cd324d4be64f04c3eacced4bc0d912b8d7e8fe97ff1149a5c1b429355
+Python: 3.12.16
+Exit: 0
+PASS N=21, r=9, clocks=6, full nonorthogonal signed Gram, repeats/seam, smin²=1.301, two matched error/delta ratios=0.0854,0.122.
+PASS N=27, r=11, clocks=7, full nonorthogonal signed Gram, repeats/seam, smin²=1.393, two matched error/delta ratios=0.0835,0.0574.
+PASS N=33, r=12, clocks=9, full nonorthogonal signed Gram, repeats/seam, smin²=2.050, two matched error/delta ratios=0.037,0.0521.
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

@@ -1,0 +1,23 @@
+Fifth-wave coherent exact source and finite validation
+4fe570d3f9b0f2913d3b6e119f6d26adcc644aa381355f74bc77cbe7c4aa8ec8  native_conditional_gcd_energy_and_four_slot_clock_cancellation.md
+d4af2f73b029f2504a989dda1e9836ad3bca111aa78fb5531f64eef41f637ba8  verify_native_gcd_four_slot.py
+27320c9454f3db1028fe2101dc8d696940f6cdbe3376374ee5377e517c8096c8  NativeConditionalGcdFourSlotFinite.lean
+exact native repeated-digit/word-injection cases 47571
+actual root subgroup intersection/conditional character product 1 2 32 4
+actual root subgroup intersection/conditional character product 2 3 1568 4
+actual root subgroup intersection/conditional character product 2 4 1152 32
+locked zero-sum counts 16 681 472 209 high gcd 53
+locked zero-sum counts 32 2345 1988 357 high gcd 111
+locked zero-sum counts 64 8673 8104 569 high gcd 215
+monomial affine row same-geometric collision bound passed
+PASS exact repetition entropy, conditional subgroup character identity, carrier locking count and absolute collision correction.
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Bgs.NativeConditionalGcdFourSlotFinite.repeatedCarryWord' depends on axioms: [propext]
+'Bgs.NativeConditionalGcdFourSlotFinite.nonzeroCarryRepeats' depends on axioms: [propext]
+'Bgs.NativeConditionalGcdFourSlotFinite.conditionalDeviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeConditionalGcdFourSlotFinite.conditionalPairProduct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeConditionalGcdFourSlotFinite.balancedCollisionClock' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeConditionalGcdFourSlotFinite.unbalancedCollisionClock' depends on axioms: [propext, Quot.sound]
+PASS (both tool exit statuses 0)

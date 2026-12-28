@@ -1,0 +1,40 @@
+{
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "records": [
+    {
+      "path": "computations/verification/verify_fine_gcd_all_order_native_marked_network.py",
+      "sha256": "6c880de35a8437206bb32b7cd9f15356e6974c596c2450b9158c03abe2e08c3c",
+      "mode": "normal",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout_sha256": "24e8bfcc996b481534f5b3bbc9d54705b2e3693dec146ae535388dcd35e768d4"
+    },
+    {
+      "path": "computations/verification/verify_fine_gcd_all_order_native_marked_network.py",
+      "sha256": "6c880de35a8437206bb32b7cd9f15356e6974c596c2450b9158c03abe2e08c3c",
+      "mode": "O",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout_sha256": "b86ea2fc7738b35d7b5e97877420ac3467cc02c5cdbbd0802f7d47bcbcb03033"
+    },
+    {
+      "path": "computations/verification/verify_fine_gcd_all_order_native_marked_network.py",
+      "sha256": "6c880de35a8437206bb32b7cd9f15356e6974c596c2450b9158c03abe2e08c3c",
+      "mode": "OO",
+      "exit": 1,
+      "pass_expected": true,
+      "stdout_sha256": "b86ea2fc7738b35d7b5e97877420ac3467cc02c5cdbbd0802f7d47bcbcb03033"
+    },
+    {
+      "path": "formalization/Bgs/FineGcdAllOrderMarkedNetworkFinite.lean",
+      "sha256": "257619ef692936232444e0fbe0b00bce71ee0f644ccb96942ef2dec1ee9e4331",
+      "mode": "lean",
+      "exit": 0,
+      "pass_expected": true,
+      "stdout_sha256": "54080e68c95f223533a1d657b0537831b09d17f2568c3efce166eff88a8d5bbf"
+    }
+  ],
+  "skipped": [],
+  "scope": "New canonical entries only, independent proof review remains separate; not full integrated remote CI."
+}

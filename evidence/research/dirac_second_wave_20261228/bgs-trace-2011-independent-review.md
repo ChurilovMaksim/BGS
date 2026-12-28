@@ -1,0 +1,5 @@
+# BGS-TRACE-2011 scoped independent mathematical review
+
+PASS by independent analytic reviewers. Exact periodized first intensity and frozen weight sum N bound discarded origins b/R; fixed cutoff polynomial moments have uniform degree-2m native twirl error superpoly, Haar simplex moments O_m(1/N), disjoint origin probability except O(b/N) even with multiplicities. Borel-Cantelli on exponential tower for countable tests, next moments give UI, moment determinacy via gamma tails; cutoff then released, dense continuum extension by exact first mass. Factorial/multiplicity safety, Laplace uniqueness and tightness no microscopic density needed. Companion empirical weights use same exact covariance O(1/N); almost sure law Exp(1), vanishing threshold discards o(N), union over bad labels under common origin bounds local TV even discontinuous tests. Prior TRACE434 exponential-marking identification and TRACE1115 native exact visibility credited; new threshold and preparation scope only. No fixed map spectral law evaluation.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.
