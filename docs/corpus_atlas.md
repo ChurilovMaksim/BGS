@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2315 maintained proof notes; 10 topic views; 1935 core claim IDs.**
+**2317 maintained proof notes; 10 topic views; 1937 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1864 |
+| proved | 1866 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2113 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2115 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -419,6 +419,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Sharp critical harmonic transport from a sparse-discrepancy reference, and the actual level $41^{33}$](../mathematics/fixed-map/matched_wasserstein_critical_prefix_transport.md) | `BGS-TRACE-1864` (proved) |
 | [Exact signed deletion with a long common block and arbitrarily edited complement](../mathematics/fixed-map/maximal_common_arc_dense_edits.md) | Consult proof and full ledger |
 | [The maximally supported signed sector is sensitive to phases even when its complete Fourier power is known](../mathematics/fixed-map/maximal_simple_disjoint_phase_witness.md) | `BGS-TRACE-466` (proved) |
+| [Maximal zero-prefix spectral calibration: four canonical clocks and a stable hard spacing obstruction](../mathematics/fixed-map/maximal_zero_prefix_four_clock_calibration_and_gap_obstruction.md) | `BGS-TRACE-2021` (proved) |
 | [A mesoscopic Toeplitz–Hankel transition for the fixed kicked cat](../mathematics/fixed-map/mesoscopic_kick_toeplitz_hankel_20261208.md) | Consult proof and full ledger |
 | [Exact microscopic noise defect and barriers to deterministic transfer](../mathematics/fixed-map/microscopic_noise_removal.md) | `BGS-FLOW-015` (proved) |
 | [Microscopic stability obstruction: fixed-block mixing and every-lag deletion do not bound the full unmarked Heisenberg moments](../mathematics/fixed-map/microscopic_rounding_fixed_block_deletion_obstruction.md) | `BGS-TRACE-1207` (proved) |
@@ -1057,6 +1058,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Structural p-adic residue-rank obstruction and conditional global Galois partition lifting](../mathematics/fixed-map/native_residue_rank_obstruction_and_global_galois_partition_lift.md) | `BGS-TRACE-1369` (proved) |
 | [Exact alignment cancellation and bounded cutoff smoothing](../mathematics/fixed-map/native_restart_fusion_and_clock_smoothing.md) | `BGS-TRACE-1019` (proved) |
 | [Reversible-memory exact signed deletion with many distributed short patches](../mathematics/fixed-map/native_reversible_memory_distributed_patch_signed_deletion.md) | `BGS-TRACE-2019` (proved) |
+| [Arbitrary sparse failure-location tests for reversible-memory native short patches](../mathematics/fixed-map/native_reversible_memory_sparse_failure_locations.md) | `BGS-TRACE-2022` (proved) |
 | [Sharp cubic count-moment threshold for deterministic RMS canonical spectral transfer, and a larger actual bare vanishing-coupling window](../mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md) | `BGS-TRACE-1977` (proved) |
 | [Absolute suppression of same-colour microscopic square energy](../mathematics/fixed-map/native_same_color_poisson_square_suppression.md) | `BGS-TRACE-1119` (proved) |
 | [Same-sign sparse winding families: analytic independent-date marked transfer](../mathematics/fixed-map/native_same_sign_sparse_winding_independent_dates.md) | `BGS-TRACE-1140` (proved) |

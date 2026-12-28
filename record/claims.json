@@ -58579,6 +58579,68 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2021",
+      "title": "Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/maximal_zero_prefix_four_clock_calibration_and_gap_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-364",
+        "BGS-TRACE-2018"
+      ],
+      "dependency_scope": "Classical Newton reciprocity/half-prefix and project-local imported October20 selfinverse_countermechanism credited explicitly (no unverified estimate used). Direct sparse self-inversive polynomial and bounded Wiener log argument. Standard Saraceno–Monastra §II (4)–(7) prior; not a new load-bearing external theorem.",
+      "evidence": [
+        "evidence/research/dirac_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_fourth_wave_20261228/bgs-trace-2021-independent-review.md",
+        "evidence/research/dirac_fourth_wave_20261228/bgs-trace-2021-python-replay.txt",
+        "evidence/research/dirac_fourth_wave_20261228/bgs-trace-2021-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_maximal_zero_prefix_four_clock_calibration.py"
+      ],
+      "boundary": "For every odd N≥9 with maximal zero trace prefix m<d=(N−1)/2, exact four-clock canonical V polynomial, determinant-one calibrated simple passive family with exact V=8/3, hard gap. Entire near-flat class with sum |c_j| for j<d→0 and limsup V<8 has uniform positive gap; finite N≥41, V≤3 and near-flat sum≤10^-9 implies gap>0.09. Thus simultaneous native weak Sine₂ and V→8/3 requires eventually non-negligible early secular coefficient mass. No actual assertion of near-flat condition, no literal fixed-map counterexample or BGS proof.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/MaximalZeroPrefixFourClockFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2022",
+      "title": "Heterogeneous sparse failure-location variation for actual reversible-register signed patches",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_reversible_memory_sparse_failure_locations.md",
+      "dependencies": [
+        "BGS-TRACE-1964",
+        "BGS-TRACE-2002",
+        "BGS-TRACE-2007",
+        "BGS-TRACE-2019"
+      ],
+      "dependency_scope": "Actual neutral-success reversible-memory patch operators from TRACE2019, nested row gap and full-residue strict sign-distinct sieve. Exact failure coefficient polynomial, Hilbert-valued torus orthogonality and weighted Cauchy; per-failure Fourier mask only for state-independent success selection and neutral increments.",
+      "evidence": [
+        "evidence/research/dirac_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_fourth_wave_20261228/bgs-trace-2022-independent-review.md",
+        "evidence/research/dirac_fourth_wave_20261228/bgs-trace-2022-python-replay.txt",
+        "evidence/research/dirac_fourth_wave_20261228/bgs-trace-2022-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_reversible_memory_sparse_failure_locations.py"
+      ],
+      "boundary": "Heterogeneous disjoint success patches of local losses λ_j and total G yield exponential signed l1 variation of exact low-cost failure-location vectors for L(S)≤G/12, arbitrary tests of retained failure locations and per-mask occupation Fourier-Wiener choice in stated scope. Three-date patch regime with J≲Bδ/log(1/δ) failures, no long run hypothesis. Neutral memory essential, not arbitrary unmatched complement, no unmarked scalar or BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/ReversibleMemorySparseFailureFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "5ffc8d7c4c2278b8ba8683ff3db67fc056bd33b1",
+  "source_blob_sha": "5c7e052a7593dea57eeaca414371f8345aa39176",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -75183,6 +75183,80 @@
         "partial_lean_finite_steps_only"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_THIRD_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2021",
+      "title": "Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For every odd N≥9 with maximal zero trace prefix m<d=(N−1)/2, exact four-clock canonical V polynomial, determinant-one calibrated simple passive family with exact V=8/3, hard gap. Entire near-flat class with sum |c_j| for j<d→0 and limsup V<8 has uniform positive gap; finite N≥41, V≤3 and near-flat sum≤10^-9 implies gap>0.09. Thus simultaneous native weak Sine₂ and V→8/3 requires eventually non-negligible early secular coefficient mass. No actual assertion of near-flat condition, no literal fixed-map counterexample or BGS proof.",
+      "evidence": [
+        "evidence/research/dirac_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_fourth_wave_20261228/bgs-trace-2021-independent-review.md",
+        "evidence/research/dirac_fourth_wave_20261228/bgs-trace-2021-python-replay.txt",
+        "evidence/research/dirac_fourth_wave_20261228/bgs-trace-2021-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_maximal_zero_prefix_four_clock_calibration.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MaximalZeroPrefixFourClockFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_FOURTH_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2022",
+      "title": "Heterogeneous sparse failure-location variation for actual reversible-register signed patches",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Heterogeneous disjoint success patches of local losses λ_j and total G yield exponential signed l1 variation of exact low-cost failure-location vectors for L(S)≤G/12, arbitrary tests of retained failure locations and per-mask occupation Fourier-Wiener choice in stated scope. Three-date patch regime with J≲Bδ/log(1/δ) failures, no long run hypothesis. Neutral memory essential, not arbitrary unmatched complement, no unmarked scalar or BGS.",
+      "evidence": [
+        "evidence/research/dirac_fourth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_fourth_wave_20261228/bgs-trace-2022-independent-review.md",
+        "evidence/research/dirac_fourth_wave_20261228/bgs-trace-2022-python-replay.txt",
+        "evidence/research/dirac_fourth_wave_20261228/bgs-trace-2022-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_reversible_memory_sparse_failure_locations.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReversibleMemorySparseFailureFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_FOURTH_REVIEW"
     }
   ],
   "recovery_upgrade": {
