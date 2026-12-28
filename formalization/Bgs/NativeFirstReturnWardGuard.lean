@@ -62,3 +62,10 @@ theorem negativeScoreBound (xs : List (Rat × Rat)) (B : Rat)
     grind
 
 end Bgs.NativeFirstReturnWardGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativeFirstReturnWardGuard.remainder_lower_factor
+#print axioms Bgs.NativeFirstReturnWardGuard.remainder_upper_factor
+#print axioms Bgs.NativeFirstReturnWardGuard.positiveScoreBound
+#print axioms Bgs.NativeFirstReturnWardGuard.negativeScoreBound

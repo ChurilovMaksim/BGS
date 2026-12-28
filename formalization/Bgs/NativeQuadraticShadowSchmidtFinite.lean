@@ -46,3 +46,12 @@ theorem absorption_margin (x y : Nat) (h : 12*x ≤ y) :
     4*(3*x) ≤ y := by omega
 
 end NativeQuadraticShadowSchmidtFinite
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms NativeQuadraticShadowSchmidtFinite.corrected_first_coordinate
+#print axioms NativeQuadraticShadowSchmidtFinite.corrected_second_coordinate
+#print axioms NativeQuadraticShadowSchmidtFinite.hall_mass
+#print axioms NativeQuadraticShadowSchmidtFinite.fixed_matrix_guard
+#print axioms NativeQuadraticShadowSchmidtFinite.exponential_cost
+#print axioms NativeQuadraticShadowSchmidtFinite.absorption_margin

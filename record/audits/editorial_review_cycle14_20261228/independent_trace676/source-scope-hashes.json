@@ -1,0 +1,43 @@
+{
+  "baseline": "410bfb772edc758a1e7651ee3fb3d9e64cdbc14d",
+  "public": "f4327987d24eb72647a5802abf0e4aeb4d598125",
+  "tree": "7f8c29560d7d1513217572726c80ca0e87583009",
+  "claim": {
+    "id": "BGS-TRACE-676",
+    "title": "Full-symbol averaged phase law in the protected seven-power residue",
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/physical_native_7power_protected_fold.md",
+    "dependencies": [
+      "BGS-TRACE-674"
+    ],
+    "external_dependencies": [],
+    "evidence": [
+      "evidence/research/20261214_seven_protected_fold/README.md",
+      "record/audits/legacy_batch39_20261227/trace676682.md",
+      "evidence/executions/20261227/legacy_batch39/replay_legacy_trace676682_independent_guards.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_7power_protected_fold_density.py",
+      "computations/verification/replay_7power_protected_fold_saddles.py",
+      "computations/verification/replay_7power_protected_fold_grid.py",
+      "computations/verification/replay_legacy_trace676682_independent_guards.py"
+    ],
+    "formalization": [
+      "formalization/Bgs/NativeProtectedLiftDensityGuard.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "On the c=4 mod 7 primitive residue sector, the full-symbol averaged return at fixed nonzero coupling contributes phase measure (39/392) times the unit atom plus (9/392) times Haar as a subprobability of all states. A finite abelian Weyl readout is exact for each truncated protected projection at the actual return; cancellation of the unweighted physical traces is not asserted. Independent 2026-12-27 review: Full symbol averaged protected 7-power residue only; exact finite coercivity."
+  },
+  "source_sha256": {
+    "computations/verification/replay_7power_protected_fold_density.py": "2926bd22b56faace4c1464d8a3f78015d8686e25f36094a95abe24e4fbaa5d52",
+    "computations/verification/replay_7power_protected_fold_grid.py": "03684e51e19b6787992c68080c7f4699421e9893bc6f479820471f46aa6ae9f7",
+    "computations/verification/replay_7power_protected_fold_saddles.py": "dd91240013d1f462b9bededb76dedd2dc075083d0344d1567960b75704780cce",
+    "computations/verification/replay_legacy_trace676682_independent_guards.py": "3eebf1f45310d0f97571dd5cd1e3961bd1fddd3bc3720eb99303adf3bf3a02fb",
+    "mathematics/fixed-map/physical_native_7power_protected_fold.md": "0a54e309022aab26adbac82285c6dedcaa7950676ffa2b6a4ecd3dd0ba92141b",
+    "mathematics/fixed-map/physical_native_7power_protected_turn.md": "eb55ce918b68234acf93e845fa961cb16e7ef8737762c8f5a50c861159658e65",
+    "record/claims.json": "248e26210c09959fa4c2f2c746905a69d73b558b14160125e8a7211d33eb6975"
+  }
+}

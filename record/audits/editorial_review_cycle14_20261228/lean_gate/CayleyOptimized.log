@@ -1,0 +1,45 @@
+CayleyOptimized.lean:139:49: error: unsolved goals
+N K a t : Nat
+⊢ (List.filter (fun uv => keyDifference N uv.fst uv.snd == t) (admissiblePairs N K a)).length =
+    (List.filter (fun x => x == t) (List.map (fun uv => keyDifference N uv.fst uv.snd) (admissiblePairs N K a))).length
+CayleyOptimized.lean:140:53: warning: This simp argument is unused:
+  List.countP_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [countAt, keyList, List.count_eq_countP, List.countP_eq_length_filter, Function.comp_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CayleyOptimized.lean:141:34: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [countAt, keyList, List.count_eq_countP, List.countP_map, List.countP_eq_length_filter]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CayleyOptimized.lean:166:2: error: (kernel) excessive memory consumption detected
+CayleyOptimized.lean:174:2: warning: exponent 459 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+CayleyOptimized.lean:174:2: error: maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+CayleyOptimized.lean:180:2: error: (kernel) excessive memory consumption detected
+'Bgs.CayleyEnergy.k11_generic_energy' does not depend on any axioms
+'Bgs.CayleyEnergy.k11_exceptional_energy' does not depend on any axioms
+'Bgs.CayleyEnergy.k13_generic_energy' does not depend on any axioms
+'Bgs.CayleyEnergy.k13_exceptional_energy' does not depend on any axioms
+'Bgs.CayleyEnergy.k23_energy' depends on axioms: [propext, sorryAx]
+'Bgs.CayleyEnergy.k23_has_excess' depends on axioms: [propext, sorryAx]
+'Bgs.CayleyEnergy.k11_generic_generator' does not depend on any axioms
+'Bgs.CayleyEnergy.k11_generic_pair_count' does not depend on any axioms
+'Bgs.CayleyEnergy.k11_generic_is_forced' does not depend on any axioms
+'Bgs.CayleyEnergy.k11_exceptional_generator' does not depend on any axioms
+'Bgs.CayleyEnergy.k11_exceptional_pair_count' does not depend on any axioms
+'Bgs.CayleyEnergy.k11_exceptional_has_excess' does not depend on any axioms
+'Bgs.CayleyEnergy.k13_generic_generator' does not depend on any axioms
+'Bgs.CayleyEnergy.k13_generic_pair_count' does not depend on any axioms
+'Bgs.CayleyEnergy.k13_generic_is_forced' does not depend on any axioms
+'Bgs.CayleyEnergy.k13_exceptional_generator' does not depend on any axioms
+'Bgs.CayleyEnergy.k13_exceptional_pair_count' does not depend on any axioms
+'Bgs.CayleyEnergy.k13_exceptional_has_excess' does not depend on any axioms
+'Bgs.CayleyEnergy.k23_generator' does not depend on any axioms
+'Bgs.CayleyEnergy.k23_pair_count' does not depend on any axioms
+'Bgs.CayleyEnergy.k23_forced_baseline' does not depend on any axioms

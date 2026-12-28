@@ -1,0 +1,32 @@
+{
+  "baseline": "410bfb772edc758a1e7651ee3fb3d9e64cdbc14d",
+  "tree": "7f8c29560d7d1513217572726c80ca0e87583009",
+  "path": "formalization/Bgs/MagneticTraceSmall.lean",
+  "old_sha256": "cbecae6202df821ec2b0d88cb78641e49b9b64a85c4b2294b5aebfc48f740974",
+  "new_sha256": "326a3f8de54216c91e6c2957b9663e367c1b88ee016832a14f06f452ca94d129",
+  "patch_sha256": "9a09be9b89ddf75efc992ebdc9432cc8370c68f7b3cbb421a72cb48b2c312995",
+  "claim": "BGS-CAYLEY-009",
+  "claim_entry_sha256": "af4ce17bd1cb708ddfd3f44ac2fdd7351850d3684b4ab06d4bc6d82c25560d41",
+  "math_source": "mathematics/spectral-obstructions/magnetic_quotient_semicircle.md",
+  "math_source_sha256": "ab5d8d7d7bd6e73614727483285d97e22993a0de65c696b0509020c830117669",
+  "boundary": "Global empirical spectral measure of a compressed observable only; not microscopic BGS statistics of a quantum propagator. Prime subgroup orders K=o(log p); the source's Section 9 proves this regime is incompatible with the orders of any one fixed hyperbolic integral cat map. Priority not established. Formalization coverage is finite certificates only: formalization/Bgs/MagneticTraceSmall.lean proves the exact affine-word trace histograms at p=7, K=3 through fourth order; it is not a formalization of the global semicircle theorem. Independent 2026-12-27 review: Exact affine magnetic-word moments through order four and analytic global semicircle argument; a.s. subsequence on common product space, not BGS.",
+  "statement": "theorem trace4 : canonical 4 = closedCanonical 4",
+  "statement_sha256": "56c230f31fe33c2d73bace2243b4573d73f338151e4fced62e682be5a1a708c8",
+  "compiler": "Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)",
+  "compiler_command": "lean -t 0 -M 2800 -j 1 MagneticCandidate.lean",
+  "compiler_exit": 0,
+  "compiler_log_sha256": "a2b97f28b0c169757e28fff999c99b7bcf420d5840b73f02477a6c57977f66ae",
+  "actual_axioms": [
+    "propext"
+  ],
+  "histogram": [
+    58,
+    6,
+    -16,
+    -18,
+    -18,
+    -16,
+    6
+  ],
+  "scope": "exact finite fourth-order affine histogram at p=7,K=3; no global analytic semicircle or spectral universality theorem. Other original declarations/definitions byte-identical."
+}

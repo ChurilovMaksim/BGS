@@ -27,3 +27,9 @@ theorem midpoint_parity (m Q : Int) :
     (m+2*Q+1)/2-1=(m+1)/2-1+Q := by omega
 
 end Bgs.WeylCoarseGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.WeylCoarseGuard.annihilator
+#print axioms Bgs.WeylCoarseGuard.coarse_isotropic
+#print axioms Bgs.WeylCoarseGuard.midpoint_parity

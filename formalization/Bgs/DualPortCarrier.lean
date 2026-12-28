@@ -31,3 +31,9 @@ example : (List.range 10).map (fun k => closedCount k 2 - exteriorCount k 8)
     = [1,1,1,0,0,0,0,0,0,1] := by decide
 
 end Bgs.DualPortCarrier
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.DualPortCarrier.classifiedDeficit
+#print axioms Bgs.DualPortCarrier.exceptionalCellLength
+#print axioms Bgs.DualPortCarrier.halfTouched

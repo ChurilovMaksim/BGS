@@ -28,3 +28,12 @@ theorem example_raw_corridor :
        82*2 < 175 ∧ 27*8 < 5*50 := by decide
 
 end HarmonicSchurGenusFinite
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms HarmonicSchurGenusFinite.support_count
+#print axioms HarmonicSchurGenusFinite.two_matching_cost
+#print axioms HarmonicSchurGenusFinite.length_recovery
+#print axioms HarmonicSchurGenusFinite.exponent_cost
+#print axioms HarmonicSchurGenusFinite.catalog_cost
+#print axioms HarmonicSchurGenusFinite.example_raw_corridor

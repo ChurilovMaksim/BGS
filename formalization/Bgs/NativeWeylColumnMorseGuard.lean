@@ -40,3 +40,11 @@ theorem one_column_balance (N c d : Rat) (hN : N ≠ 0) (hc : c ≠ 0) (hd : d �
     d^4/((c^4/N)*(N*d/c^2)) = d^3/c^2 := by grind
 
 end Bgs.NativeWeylColumnMorseGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativeWeylColumnMorseGuard.literal_harmonics
+#print axioms Bgs.NativeWeylColumnMorseGuard.crest_and_hessian_constants
+#print axioms Bgs.NativeWeylColumnMorseGuard.ordinary_weyl_phase
+#print axioms Bgs.NativeWeylColumnMorseGuard.bare_shift_expansion
+#print axioms Bgs.NativeWeylColumnMorseGuard.one_column_balance

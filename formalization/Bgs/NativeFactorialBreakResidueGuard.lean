@@ -28,3 +28,9 @@ theorem dimerTrimer_residue (n2 n3 : Nat) :
   omega
 
 end Bgs.NativeFactorialBreakResidueGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativeFactorialBreakResidueGuard.rank_eq_defect_plus_twice_cycles
+#print axioms Bgs.NativeFactorialBreakResidueGuard.break_residue_iff_even_evenLengthCycles
+#print axioms Bgs.NativeFactorialBreakResidueGuard.dimerTrimer_residue

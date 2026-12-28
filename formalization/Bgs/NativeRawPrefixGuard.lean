@@ -49,3 +49,9 @@ theorem integralCarry (q p : Int) :
   constructor <;> simp [forward, backward] <;> omega
 
 end Bgs.NativeRawPrefixGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativeRawPrefixGuard.fourDecay_tailSum
+#print axioms Bgs.NativeRawPrefixGuard.lastPulseDominates
+#print axioms Bgs.NativeRawPrefixGuard.integralCarry

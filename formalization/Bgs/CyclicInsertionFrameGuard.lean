@@ -14,3 +14,9 @@ theorem local_barrier_weight
     3*(2*base+2*part)+10*base ≤ 10*(2*base+part) := by omega
 
 end Bgs.CyclicInsertionFrameGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.CyclicInsertionFrameGuard.central_compression_rate
+#print axioms Bgs.CyclicInsertionFrameGuard.complete_plateau_deck_rate
+#print axioms Bgs.CyclicInsertionFrameGuard.local_barrier_weight

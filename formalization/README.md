@@ -48,6 +48,21 @@ direct local import edges. Twenty public-import edges omitted by the
 old static scanners are now retained; the reachable module set did not
 change. This checks source reachability, not compiled theorem validity.
 
+The [complete printed-axiom census of the exact #609 build](../record/audits/editorial_review_cycle14_20261228/lean_census/review.md)
+reconciles all 3,859 source print occurrences: 3,858 unique declarations,
+1,006 axiom-free, 2,815 ordinary-only, and 37 native-dependent. Of 644
+linked files, 144 have no individual print in that build. This is
+precise historical evidence for what was printed, not proof equivalence
+for the 990 claim-file links or an exhaustive compiled-environment audit.
+
+The subsequent [cycle-fourteen finite replacements](../record/audits/editorial_review_cycle14_20261228/lean_gate/combined-review.md)
+remove three native evaluations without changing the existing theorem
+statements. Both exact source files compiled on pinned Lean; the full
+repository CI remains a separate gate. A further 178 named prints in
+34 linked files were appended without altering any proof body and
+[locally compiled](../record/audits/editorial_review_cycle14_20261228/lean_disclosures/summary.json).
+These finite checks do not formalize the full analytic claims.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)

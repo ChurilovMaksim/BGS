@@ -15,3 +15,10 @@ theorem dyadic_lag_loss (e : Rat) :
     (1-2*e)-1+e = -e := by grind
 
 end Bgs.NativeGeoPlanckTubeGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativeGeoPlanckTubeGuard.two_tube_overlap
+#print axioms Bgs.NativeGeoPlanckTubeGuard.three_tube_overlap
+#print axioms Bgs.NativeGeoPlanckTubeGuard.packet_normalization
+#print axioms Bgs.NativeGeoPlanckTubeGuard.dyadic_lag_loss

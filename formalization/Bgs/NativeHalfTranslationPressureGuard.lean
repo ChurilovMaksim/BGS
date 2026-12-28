@@ -41,3 +41,12 @@ theorem nonHalfSeparation :
     (21 : Int)^2 * 8 < 9 * 20^2 ∧ 9 * 10^2 < 11^2 * 8 := by decide
 
 end Bgs.NativeHalfTranslationPressureGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativeHalfTranslationPressureGuard.protectedHessians
+#print axioms Bgs.NativeHalfTranslationPressureGuard.firstRate
+#print axioms Bgs.NativeHalfTranslationPressureGuard.secondRate
+#print axioms Bgs.NativeHalfTranslationPressureGuard.thirdRate
+#print axioms Bgs.NativeHalfTranslationPressureGuard.catFourthMod8
+#print axioms Bgs.NativeHalfTranslationPressureGuard.nonHalfSeparation

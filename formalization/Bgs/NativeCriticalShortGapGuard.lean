@@ -25,3 +25,11 @@ theorem medium_shell_factor (l : Rat) :
     l^2-(161/2)*l+40=(l-1/2)*(l-80) := by grind
 
 end Bgs.NativeCriticalShortGapGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativeCriticalShortGapGuard.medium_chord_constant
+#print axioms Bgs.NativeCriticalShortGapGuard.short_gap_integral_constant
+#print axioms Bgs.NativeCriticalShortGapGuard.medium_shell_pointwise_constant
+#print axioms Bgs.NativeCriticalShortGapGuard.medium_chord_factor
+#print axioms Bgs.NativeCriticalShortGapGuard.medium_shell_factor

@@ -28,3 +28,12 @@ theorem mixed_exponent_cost (n d : Nat) : n^(43*d)*n^(4*d)*n^(2*d)=n^(49*d) := b
   omega
 
 end HarmonicSchurRepeatedFinite
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms HarmonicSchurRepeatedFinite.discrepancy_preserved
+#print axioms HarmonicSchurRepeatedFinite.defect_lower
+#print axioms HarmonicSchurRepeatedFinite.completion_support
+#print axioms HarmonicSchurRepeatedFinite.tilt_degree_cap
+#print axioms HarmonicSchurRepeatedFinite.pair_cost
+#print axioms HarmonicSchurRepeatedFinite.mixed_exponent_cost

@@ -26,3 +26,12 @@ theorem canonicalThirdMomentExact :
 theorem symmetricLargeBoxLower : (4 : Nat)*1000*32<363*397 := by decide
 
 end Bgs.NativeApRelinkGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativeApRelinkGuard.triangleAndRibbons
+#print axioms Bgs.NativeApRelinkGuard.forwardMiddleTranslation
+#print axioms Bgs.NativeApRelinkGuard.forwardLastTranslation
+#print axioms Bgs.NativeApRelinkGuard.inverseTranslations
+#print axioms Bgs.NativeApRelinkGuard.canonicalThirdMomentExact
+#print axioms Bgs.NativeApRelinkGuard.symmetricLargeBoxLower

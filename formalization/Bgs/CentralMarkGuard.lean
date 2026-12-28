@@ -21,3 +21,9 @@ theorem centered_return_star (N b m : Nat)
     7*m=12*N ∧ m+1=2*b+1 := by omega
 
 end Bgs.CentralMarkGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.CentralMarkGuard.crossed_gap_partition
+#print axioms Bgs.CentralMarkGuard.odd_central_clock
+#print axioms Bgs.CentralMarkGuard.centered_return_star

@@ -39,3 +39,14 @@ theorem inverse_power_margin (k x : Nat) (h : 2*k ≤ x) :
     k ≤ x-k := by omega
 
 end NativeShadowedSchmidtPellFinite
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms NativeShadowedSchmidtPellFinite.pell_step
+#print axioms NativeShadowedSchmidtPellFinite.pell_factor
+#print axioms NativeShadowedSchmidtPellFinite.composed_x
+#print axioms NativeShadowedSchmidtPellFinite.composed_y
+#print axioms NativeShadowedSchmidtPellFinite.assigned_cycle_budget
+#print axioms NativeShadowedSchmidtPellFinite.nonzero_norm
+#print axioms NativeShadowedSchmidtPellFinite.noalias_integer
+#print axioms NativeShadowedSchmidtPellFinite.inverse_power_margin

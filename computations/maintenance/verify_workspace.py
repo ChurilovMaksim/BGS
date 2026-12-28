@@ -283,6 +283,27 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_neumann_spectral_power_comparator',
     'verify_neumann_symbolic_prime_finite_budget',
     'verify_neumann_two_moment_cubic',
+    # Eighth bounded review tranche (finite arithmetic and geometric controls).
+    'original_channel_gap',
+    'replay_7power_protected_fold_saddles',
+    'replay_native_41_coarsened_prefix_regular_pencil',
+    'replay_native_41_flat_full_residue_hadamard',
+    'replay_native_41_full_prefix_rank_two_secular',
+    'replay_native_41_refined_dark_sector_census',
+    'replay_native_41_three_energy_six_isolated_prefix_classes',
+    'replay_native_full_position_frame',
+    'replay_native_gibbs_stopping_control',
+    'replay_native_rank3_balanced_weyl_defect_exact',
+    'replay_native_prime_phase_rigidity',
+    'replay_native_physical_plateau_far_sign',
+    'replay_native_physical_plateau_unsigned_barrier',
+    'replay_native_plateau_inverse_packets',
+    'replay_native_common_dipole_ward',
+    'replay_split_collision_small',
+    'verify_neumann_adjacent_genus',
+    'verify_neumann_elementary_abelian_deck_circuit',
+    'verify_neumann_fixed_laplace_rate_obstruction',
+    'verify_neumann_fixed_laplace_smooth_independent',
 })
 
 

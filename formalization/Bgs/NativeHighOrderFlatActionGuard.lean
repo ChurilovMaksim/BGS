@@ -21,3 +21,9 @@ theorem threeThirdOrder :
     lanes coefficients33 10 3 [0,1,2] 6 =
       [[19683,0,0,0,0,0],[19683,0,0,0,0,0],[19683,0,0,0,0,0]] := by decide
 end Bgs.NativeHighOrderFlatActionGuard
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.NativeHighOrderFlatActionGuard.twoSecondOrder
+#print axioms Bgs.NativeHighOrderFlatActionGuard.threeSecondOrder
+#print axioms Bgs.NativeHighOrderFlatActionGuard.threeThirdOrder

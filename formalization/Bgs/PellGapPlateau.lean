@@ -45,3 +45,20 @@ theorem rank_triple_check : (ranks.map fall3).sum =
   42547328489384828976175684368571626094626265431458305892508782775530020955158669641310337133308902428994312063052976 := by decide
 
 end Bgs.PellGapPlateau
+
+-- Named axiom disclosures for the existing finite proofs; no proposition changes.
+set_option pp.fullNames true
+#print axioms Bgs.PellGapPlateau.dimension
+#print axioms Bgs.PellGapPlateau.raw_mod_eight
+#print axioms Bgs.PellGapPlateau.narrow_clock
+#print axioms Bgs.PellGapPlateau.hit_width_bound
+#print axioms Bgs.PellGapPlateau.smallest_rank_bound
+#print axioms Bgs.PellGapPlateau.largest_proper_kernel
+#print axioms Bgs.PellGapPlateau.kernel_mass
+#print axioms Bgs.PellGapPlateau.exact_count
+#print axioms Bgs.PellGapPlateau.divisors_complete
+#print axioms Bgs.PellGapPlateau.cycle_fixed_masses
+#print axioms Bgs.PellGapPlateau.total_rank
+#print axioms Bgs.PellGapPlateau.minimum_rank
+#print axioms Bgs.PellGapPlateau.rank_pair_check
+#print axioms Bgs.PellGapPlateau.rank_triple_check

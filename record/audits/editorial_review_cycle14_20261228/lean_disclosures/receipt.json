@@ -1,0 +1,2842 @@
+{
+  "scope": "exact existing source bytes as prefix; only axiom disclosure commands added; proof bodies and propositions unchanged",
+  "rows": [
+    {
+      "path": "formalization/Bgs/F9HaarFiniteArithmetic.lean",
+      "claim_file_links": [
+        "BGS-TRACE-1710",
+        "BGS-TRACE-1711",
+        "BGS-TRACE-1712",
+        "BGS-TRACE-1720"
+      ],
+      "old_sha256": "b39c077d0d08ddfaa86ee04d8d4ad17f2efda2ac896c1ed51f9f41cbc3f694a4",
+      "candidate_sha256": "6dd4a5b66e40d485c593a8fe2d3024b0c541abf8fddf05c12cc2a820be02714b",
+      "original_prefix_exact": true,
+      "log_sha256": "7d9e10bc5aaa6e1c75c02a4ee42d1d49e07c82ca2271fba5926fca32f73a91e1",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "BGS.Draft.ConditionalHaar2.stationary_quadratic_discriminant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.Draft.ConditionalHaar2.collision_polynomial_factor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.Draft.ConditionalHaar2.pair_inverse_product_identity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.Draft.ConditionalHaar2.detector_eliminate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.Draft.ConditionalHaar2.inverse_expansion_remainder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.Draft.ConditionalHaar2.trace_six_recurrence_first_row": [],
+        "BGS.Draft.ConditionalHaar2.trace_six_recurrence_second_row": [],
+        "BGS.Draft.ConditionalHaar2.split_seed": [],
+        "BGS.Draft.ConditionalHaar2.split_five_order_lift": [],
+        "BGS.Draft.ConditionalHaar2.split_orbit_mod41": [],
+        "BGS.Draft.ConditionalHaar2.high_margin": [],
+        "BGS.Draft.ConditionalHaar2.mixed_margin": [],
+        "BGS.Draft.ConditionalHaar2.uniform_lower_margin": [],
+        "BGS.Draft.ConditionalHaar2.n34_guard": [],
+        "BGS.Draft.ConditionalHaar2.n41_guard": [],
+        "BGS.Draft.ConditionalHaar2.intermediate_guards": []
+      },
+      "expected_names": [
+        "BGS.Draft.ConditionalHaar2.collision_polynomial_factor",
+        "BGS.Draft.ConditionalHaar2.detector_eliminate",
+        "BGS.Draft.ConditionalHaar2.high_margin",
+        "BGS.Draft.ConditionalHaar2.intermediate_guards",
+        "BGS.Draft.ConditionalHaar2.inverse_expansion_remainder",
+        "BGS.Draft.ConditionalHaar2.mixed_margin",
+        "BGS.Draft.ConditionalHaar2.n34_guard",
+        "BGS.Draft.ConditionalHaar2.n41_guard",
+        "BGS.Draft.ConditionalHaar2.pair_inverse_product_identity",
+        "BGS.Draft.ConditionalHaar2.split_five_order_lift",
+        "BGS.Draft.ConditionalHaar2.split_orbit_mod41",
+        "BGS.Draft.ConditionalHaar2.split_seed",
+        "BGS.Draft.ConditionalHaar2.stationary_quadratic_discriminant",
+        "BGS.Draft.ConditionalHaar2.trace_six_recurrence_first_row",
+        "BGS.Draft.ConditionalHaar2.trace_six_recurrence_second_row",
+        "BGS.Draft.ConditionalHaar2.uniform_lower_margin"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/WeylCoarseGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-701",
+        "BGS-TRACE-702",
+        "BGS-TRACE-703"
+      ],
+      "old_sha256": "03fb72ea4f1febabc86c5c1ffe2720a74de3195f84278ea2f9d1aab8fcb6c53b",
+      "candidate_sha256": "b126d82f654acaf435f958110d6dba6183f5158df8c00f4fe38616a6674605d6",
+      "original_prefix_exact": true,
+      "log_sha256": "ddb226c72bb72d193f852f4cc102acc979e964570a02258ab87ed70c82452dae",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.WeylCoarseGuard.annihilator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.WeylCoarseGuard.coarse_isotropic": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.WeylCoarseGuard.midpoint_parity": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.WeylCoarseGuard.annihilator",
+        "Bgs.WeylCoarseGuard.coarse_isotropic",
+        "Bgs.WeylCoarseGuard.midpoint_parity"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeAnchoredContactGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-736",
+        "BGS-TRACE-737"
+      ],
+      "old_sha256": "7da30b1ae3bec2e07d7c72bb1879eefc8d9b56c6920ca6394a6116d86dcecb13",
+      "candidate_sha256": "2c5cab028fb19454d82b65f11abc4b29350e93229d8b39d0c8fec4d0d2b5397b",
+      "original_prefix_exact": true,
+      "log_sha256": "fecc569203bd45fb57a1b3ee16faf7e8b0047b2502709e8e5d2ea7e19a4f7eeb",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.AnchoredContact.anchored_margin": [
+          "Bgs.AnchoredContact.anchored_margin"
+        ],
+        "Bgs.AnchoredContact.tied_margin": [
+          "Bgs.AnchoredContact.tied_margin"
+        ],
+        "Bgs.AnchoredContact.pair_only_budget": [
+          "Bgs.AnchoredContact.pair_only_budget"
+        ],
+        "Bgs.AnchoredContact.distinct_endpoint_budget": [
+          "Bgs.AnchoredContact.distinct_endpoint_budget"
+        ],
+        "Bgs.AnchoredContact.zero_image_successor": [
+          "Bgs.AnchoredContact.zero_image_successor"
+        ],
+        "Bgs.AnchoredContact.mirror_jacobi": [
+          "Bgs.AnchoredContact.mirror_jacobi"
+        ],
+        "Bgs.AnchoredContact.mirror_adjugate": [
+          "Bgs.AnchoredContact.mirror_adjugate"
+        ],
+        "Bgs.AnchoredContact.quartic_positive": [
+          "sorryAx",
+          "Bgs.AnchoredContact.quartic_positive"
+        ],
+        "Bgs.AnchoredContact.alternating_tail": [
+          "Bgs.AnchoredContact.alternating_tail"
+        ]
+      },
+      "expected_names": [
+        "Bgs.AnchoredContact.alternating_tail",
+        "Bgs.AnchoredContact.anchored_margin",
+        "Bgs.AnchoredContact.distinct_endpoint_budget",
+        "Bgs.AnchoredContact.mirror_adjugate",
+        "Bgs.AnchoredContact.mirror_jacobi",
+        "Bgs.AnchoredContact.pair_only_budget",
+        "Bgs.AnchoredContact.quartic_positive",
+        "Bgs.AnchoredContact.tied_margin",
+        "Bgs.AnchoredContact.zero_image_successor"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeCyclicLocalRepeatGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-732",
+        "BGS-TRACE-733"
+      ],
+      "old_sha256": "372de76abb0153c6824298e37522b27f2825c24cc4a1ab77ef43f51d4e718b9e",
+      "candidate_sha256": "8265ce079f5c6c1eb31826a3cea4a690acf0e3e532cb00584e71f36e07fd9369",
+      "original_prefix_exact": true,
+      "log_sha256": "08dddc923dc88699f1b05d7a126d34414730166eb8ae7ac3bc60d950f95ac2f7",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativeCyclicLocalRepeatGuard.rank_three_clumps": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCyclicLocalRepeatGuard.rank_four_clumps": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCyclicLocalRepeatGuard.rank_five_clumps": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCyclicLocalRepeatGuard.one_clump_extra_anchors": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCyclicLocalRepeatGuard.single_mark_band_balance": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCyclicLocalRepeatGuard.cyclic_cut_rank": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativeCyclicLocalRepeatGuard.cyclic_cut_rank",
+        "Bgs.NativeCyclicLocalRepeatGuard.one_clump_extra_anchors",
+        "Bgs.NativeCyclicLocalRepeatGuard.rank_five_clumps",
+        "Bgs.NativeCyclicLocalRepeatGuard.rank_four_clumps",
+        "Bgs.NativeCyclicLocalRepeatGuard.rank_three_clumps",
+        "Bgs.NativeCyclicLocalRepeatGuard.single_mark_band_balance"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeFreeTimeApertureGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-770",
+        "BGS-TRACE-771"
+      ],
+      "old_sha256": "b1311589be3dde2adca301d3b0f9db7def82195436f32a5311ed7e8e060e8bc7",
+      "candidate_sha256": "82b860b95f5eb0ab8cdcc5ca7c13fd3818529e19d4bcc01e59c3f68163797d06",
+      "original_prefix_exact": true,
+      "log_sha256": "3e76f329186a656d78a5db273b4d3df47989f6242dc6a8ca140d072d2bee807e",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativeFreeTimeApertureGuard.freeMiddleTranslation": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeFreeTimeApertureGuard.freeLastTranslation": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeFreeTimeApertureGuard.freeInverseMiddle": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeFreeTimeApertureGuard.fourthTentMomentCleared": [],
+        "Bgs.NativeFreeTimeApertureGuard.fourthMassDenominatorCleared": [],
+        "Bgs.NativeFreeTimeApertureGuard.smoothBandRates": [],
+        "Bgs.NativeFreeTimeApertureGuard.hardBandRates": [],
+        "Bgs.NativeFreeTimeApertureGuard.logarithmicFactorCleared": [],
+        "Bgs.NativeFreeTimeApertureGuard.stableCorePhaseCleared": [],
+        "Bgs.NativeFreeTimeApertureGuard.stableCollarConeCleared": []
+      },
+      "expected_names": [
+        "Bgs.NativeFreeTimeApertureGuard.fourthMassDenominatorCleared",
+        "Bgs.NativeFreeTimeApertureGuard.fourthTentMomentCleared",
+        "Bgs.NativeFreeTimeApertureGuard.freeInverseMiddle",
+        "Bgs.NativeFreeTimeApertureGuard.freeLastTranslation",
+        "Bgs.NativeFreeTimeApertureGuard.freeMiddleTranslation",
+        "Bgs.NativeFreeTimeApertureGuard.hardBandRates",
+        "Bgs.NativeFreeTimeApertureGuard.logarithmicFactorCleared",
+        "Bgs.NativeFreeTimeApertureGuard.smoothBandRates",
+        "Bgs.NativeFreeTimeApertureGuard.stableCollarConeCleared",
+        "Bgs.NativeFreeTimeApertureGuard.stableCorePhaseCleared"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeGeoPlanckTubeGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-717",
+        "BGS-TRACE-718"
+      ],
+      "old_sha256": "548d7b53d8a9f1a1f69b4cf30346fe149755df64d6dd897dd8b5f649f9a924f0",
+      "candidate_sha256": "5aadb7ae24269b33378d03def5fbe60c66de166d513c9bd607d808c97e049bc0",
+      "original_prefix_exact": true,
+      "log_sha256": "c133692e8e86365fea0eac7b0955bef73f018e4747bbdcddb3a1f3a5c566f214",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativeGeoPlanckTubeGuard.two_tube_overlap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeGeoPlanckTubeGuard.three_tube_overlap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeGeoPlanckTubeGuard.packet_normalization": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeGeoPlanckTubeGuard.dyadic_lag_loss": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativeGeoPlanckTubeGuard.dyadic_lag_loss",
+        "Bgs.NativeGeoPlanckTubeGuard.packet_normalization",
+        "Bgs.NativeGeoPlanckTubeGuard.three_tube_overlap",
+        "Bgs.NativeGeoPlanckTubeGuard.two_tube_overlap"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeIdentifiedPathSchurGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-734",
+        "BGS-TRACE-735"
+      ],
+      "old_sha256": "b6e26fa25e0af0726f4516c079d28d95a73bc45932880cc6e0cb52117cf94d9e",
+      "candidate_sha256": "9a9862c029d27bbad35061052b2472a1d2e65890d846af221ec8e8ba361e36a9",
+      "original_prefix_exact": true,
+      "log_sha256": "9c96f0fa60566a4afebbea8109284eb606469bb70bcd3387a86043bb35c5649f",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.IdentifiedPathSchur.degree_le_power": [
+          "Bgs.IdentifiedPathSchur.degree_le_power"
+        ],
+        "Bgs.IdentifiedPathSchur.diagonal_product": [
+          "Bgs.IdentifiedPathSchur.diagonal_product"
+        ],
+        "Bgs.IdentifiedPathSchur.path_bound_of_incidence": [
+          "Bgs.IdentifiedPathSchur.path_bound_of_incidence"
+        ],
+        "Bgs.IdentifiedPathSchur.active_count_le_twice_rank": [
+          "Bgs.IdentifiedPathSchur.active_count_le_twice_rank"
+        ],
+        "Bgs.IdentifiedPathSchur.rank_three_active_count": [
+          "Bgs.IdentifiedPathSchur.rank_three_active_count"
+        ],
+        "Bgs.IdentifiedPathSchur.two_clump_half_power": [
+          "Bgs.IdentifiedPathSchur.two_clump_half_power"
+        ]
+      },
+      "expected_names": [
+        "Bgs.IdentifiedPathSchur.active_count_le_twice_rank",
+        "Bgs.IdentifiedPathSchur.degree_le_power",
+        "Bgs.IdentifiedPathSchur.diagonal_product",
+        "Bgs.IdentifiedPathSchur.path_bound_of_incidence",
+        "Bgs.IdentifiedPathSchur.rank_three_active_count",
+        "Bgs.IdentifiedPathSchur.two_clump_half_power"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeOrderedArrivalGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-730",
+        "BGS-TRACE-731"
+      ],
+      "old_sha256": "46543cffc24fe82bae151250ee977a3a1e7c34952f94462ae167dc12dbf9aa4a",
+      "candidate_sha256": "7aa3ea60ed3d862610ca6b399b0659a3f966bac3c49e95c35b62285fb115122b",
+      "original_prefix_exact": true,
+      "log_sha256": "e21da34946b56af1de3bc9e81d1eaa6db7bf9e3b7a230aad5d6ffbb4d379a096",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativeOrderedArrivalGuard.model_derivative_constants": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeOrderedArrivalGuard.lower_high_count_rank": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeOrderedArrivalGuard.pinned_rank_identity": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeOrderedArrivalGuard.fixed_site_hole_label": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeOrderedArrivalGuard.core_area_balance": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeOrderedArrivalGuard.separated_side_strip_margin": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeOrderedArrivalGuard.positive_uniform_clock_slack": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativeOrderedArrivalGuard.core_area_balance",
+        "Bgs.NativeOrderedArrivalGuard.fixed_site_hole_label",
+        "Bgs.NativeOrderedArrivalGuard.lower_high_count_rank",
+        "Bgs.NativeOrderedArrivalGuard.model_derivative_constants",
+        "Bgs.NativeOrderedArrivalGuard.pinned_rank_identity",
+        "Bgs.NativeOrderedArrivalGuard.positive_uniform_clock_slack",
+        "Bgs.NativeOrderedArrivalGuard.separated_side_strip_margin"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedCorrectedTraceGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-765",
+        "BGS-TRACE-766"
+      ],
+      "old_sha256": "55f1d1eb21c5de749c80bdb3deb24323dbf65aebde41f5233f90027bca9cadc6",
+      "candidate_sha256": "971dfebac02eec6049dcff8514d4891ac7aa503d4a7538b259dd37d98a70f001",
+      "original_prefix_exact": true,
+      "log_sha256": "37fecbbe29185980173db531dfd3755232b7b06d6c06b2ff9fc5c7097ee4257e",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedCorrectedTraceGuard.removeOverlap": [
+          "Bgs.NativePinnedCorrectedTraceGuard.removeOverlap"
+        ],
+        "Bgs.NativePinnedCorrectedTraceGuard.orderedMark": [
+          "Bgs.NativePinnedCorrectedTraceGuard.orderedMark"
+        ],
+        "Bgs.NativePinnedCorrectedTraceGuard.factorTwoControls": [
+          "Bgs.NativePinnedCorrectedTraceGuard.factorTwoControls"
+        ],
+        "Bgs.NativePinnedCorrectedTraceGuard.jetDegree": [
+          "Bgs.NativePinnedCorrectedTraceGuard.jetDegree"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedCorrectedTraceGuard.factorTwoControls",
+        "Bgs.NativePinnedCorrectedTraceGuard.jetDegree",
+        "Bgs.NativePinnedCorrectedTraceGuard.orderedMark",
+        "Bgs.NativePinnedCorrectedTraceGuard.removeOverlap"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeTerminalDefectGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-738",
+        "BGS-TRACE-739"
+      ],
+      "old_sha256": "60164eb9c5d5a32a871b4413b51a2cc06602fe3dcc7907feedd4727e71b1e36b",
+      "candidate_sha256": "25e2179ef6e406cef142fbb6ca6ce03693268edee207b9732c41c7c5669b1a3f",
+      "original_prefix_exact": true,
+      "log_sha256": "0b39e21a11fc5f0f0af384f9af48337ca0429afb3348e9c0b06075fe55d830c5",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.TerminalDefect.incidence_response": [
+          "Bgs.TerminalDefect.incidence_response"
+        ],
+        "Bgs.TerminalDefect.separated_gradient": [
+          "Bgs.TerminalDefect.separated_gradient"
+        ],
+        "Bgs.TerminalDefect.terminal_hs_exponent": [
+          "Bgs.TerminalDefect.terminal_hs_exponent"
+        ],
+        "Bgs.TerminalDefect.tied_normalization": [
+          "Bgs.TerminalDefect.tied_normalization"
+        ],
+        "Bgs.TerminalDefect.distinct_normalization": [
+          "Bgs.TerminalDefect.distinct_normalization"
+        ],
+        "Bgs.TerminalDefect.list_exponent": [
+          "Bgs.TerminalDefect.list_exponent"
+        ],
+        "Bgs.TerminalDefect.affine_shift": [
+          "Bgs.TerminalDefect.affine_shift"
+        ],
+        "Bgs.TerminalDefect.modular_egorov": [
+          "sorryAx",
+          "Bgs.TerminalDefect.modular_egorov"
+        ],
+        "Bgs.TerminalDefect.weyl_cocycle": [
+          "Bgs.TerminalDefect.weyl_cocycle"
+        ],
+        "Bgs.TerminalDefect.star_sums": [
+          "Bgs.TerminalDefect.star_sums._proof_1_1"
+        ],
+        "Bgs.TerminalDefect.mirror_example": [
+          "sorryAx",
+          "Bgs.TerminalDefect.mirror_example"
+        ]
+      },
+      "expected_names": [
+        "Bgs.TerminalDefect.affine_shift",
+        "Bgs.TerminalDefect.distinct_normalization",
+        "Bgs.TerminalDefect.incidence_response",
+        "Bgs.TerminalDefect.list_exponent",
+        "Bgs.TerminalDefect.mirror_example",
+        "Bgs.TerminalDefect.modular_egorov",
+        "Bgs.TerminalDefect.separated_gradient",
+        "Bgs.TerminalDefect.star_sums",
+        "Bgs.TerminalDefect.terminal_hs_exponent",
+        "Bgs.TerminalDefect.tied_normalization",
+        "Bgs.TerminalDefect.weyl_cocycle"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeWeylColumnMorseGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-728",
+        "BGS-TRACE-729"
+      ],
+      "old_sha256": "85b51220fb503ac3a4f4ee5e61f9f78ca327b474dc1985641228c7ac56665366",
+      "candidate_sha256": "c2a34734a2e1f078ff2f8f483386c567c4b39bad9971365fac277a2bc400fda7",
+      "original_prefix_exact": true,
+      "log_sha256": "b81b3381d3843e828a7ca164c5519289e881de6c1c92a851eb63ede7e560a4cc",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativeWeylColumnMorseGuard.literal_harmonics": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeWeylColumnMorseGuard.crest_and_hessian_constants": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeWeylColumnMorseGuard.ordinary_weyl_phase": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeWeylColumnMorseGuard.bare_shift_expansion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeWeylColumnMorseGuard.one_column_balance": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativeWeylColumnMorseGuard.bare_shift_expansion",
+        "Bgs.NativeWeylColumnMorseGuard.crest_and_hessian_constants",
+        "Bgs.NativeWeylColumnMorseGuard.literal_harmonics",
+        "Bgs.NativeWeylColumnMorseGuard.one_column_balance",
+        "Bgs.NativeWeylColumnMorseGuard.ordinary_weyl_phase"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/ShadowTrack.lean",
+      "claim_file_links": [
+        "BGS-TRACE-1701",
+        "BGS-TRACE-1702"
+      ],
+      "old_sha256": "7300a6f3acf67b3515fa52a05bafe08669965e5c039b273e3795c3feceadb465",
+      "candidate_sha256": "f730b4069197657f6e86edc75b5bf401a7d37ec401c07acae404f3f45194680d",
+      "original_prefix_exact": true,
+      "log_sha256": "7adcbd43e2772850212381fe8d7b28e2bccfd5078fef7c925ae4fe211dd5c7d0",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.ShadowTrack.shortCongruence": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.ShadowTrack.unwrappedShadow": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.ShadowTrack.physicalEntryGauge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.ShadowTrack.chainTelescope": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.ShadowTrack.signedIE_once": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.ShadowTrack.signedDifference": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.ShadowTrack.periodFiveExample": []
+      },
+      "expected_names": [
+        "Bgs.ShadowTrack.chainTelescope",
+        "Bgs.ShadowTrack.periodFiveExample",
+        "Bgs.ShadowTrack.physicalEntryGauge",
+        "Bgs.ShadowTrack.shortCongruence",
+        "Bgs.ShadowTrack.signedDifference",
+        "Bgs.ShadowTrack.signedIE_once",
+        "Bgs.ShadowTrack.unwrappedShadow"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/AdjacentEndpointGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-692"
+      ],
+      "old_sha256": "795fdf9782fc007f183cc9445cbd01dac4e2ab3644d19b1c689f49f58b0c0fb5",
+      "candidate_sha256": "e5c4fdbb44fbbd44935d341a5f15c3b59d8f3403e784eeda176ed33f3519fb7b",
+      "original_prefix_exact": true,
+      "log_sha256": "2d0eca32bacc5859838dac7d16ccebba8778bb7b2280cd24922aa68faf86c194",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.AdjacentEndpointGuard.exact_endpoint_transport": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.AdjacentEndpointGuard.inverse_chord_determinant": []
+      },
+      "expected_names": [
+        "Bgs.AdjacentEndpointGuard.exact_endpoint_transport",
+        "Bgs.AdjacentEndpointGuard.inverse_chord_determinant"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/CentralMarkGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-706"
+      ],
+      "old_sha256": "037d0909a3334ea435dd4efce3882a8845f8be0e30ea59b6f8933ff4da7ac49c",
+      "candidate_sha256": "0e41db6bf9829a24803bc3f78402b0c137948dfaf0ef69aaea40eaabbaf005f5",
+      "original_prefix_exact": true,
+      "log_sha256": "6e4f7760a305a2a52f932ac9b97f55c6c9e8a12eb48960538c3f031f4100cd97",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.CentralMarkGuard.crossed_gap_partition": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.CentralMarkGuard.odd_central_clock": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.CentralMarkGuard.centered_return_star": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.CentralMarkGuard.centered_return_star",
+        "Bgs.CentralMarkGuard.crossed_gap_partition",
+        "Bgs.CentralMarkGuard.odd_central_clock"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/CyclicInsertionFrameGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-690"
+      ],
+      "old_sha256": "a5d1cd52b487ccf2a0f1630642af6612ae9b38be785e736a00fa57657256df4f",
+      "candidate_sha256": "8520630610f50bfa3155e7f4728d5393b8eb435a1ed5d7fd23fe29117af9ac6e",
+      "original_prefix_exact": true,
+      "log_sha256": "81c885f56caff348bf6a245a393ae157a7063dcaeb07a97d39c426071652abb2",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.CyclicInsertionFrameGuard.central_compression_rate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.CyclicInsertionFrameGuard.complete_plateau_deck_rate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.CyclicInsertionFrameGuard.local_barrier_weight": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.CyclicInsertionFrameGuard.central_compression_rate",
+        "Bgs.CyclicInsertionFrameGuard.complete_plateau_deck_rate",
+        "Bgs.CyclicInsertionFrameGuard.local_barrier_weight"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/DimensionWindowPressureCap.lean",
+      "claim_file_links": [
+        "BGS-TRACE-785"
+      ],
+      "old_sha256": "acb412ad5af836e9bb49ff6f080dbe2a3b583f4934a6f536810e9b9a4ef669b1",
+      "candidate_sha256": "04a5b5a15dd629686b9f86606bef811c7260b93770d2115f499343a13c4b19f4",
+      "original_prefix_exact": true,
+      "log_sha256": "e3065ccedc48166213eae816a42edcc54e5fb7348c203f0095aecc5c194236a6",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.DimensionWindowPressureCap.fejer_block_weight": [
+          "BGS.DimensionWindowPressureCap.fejer_block_weight"
+        ],
+        "BGS.DimensionWindowPressureCap.odd_window_span": [
+          "BGS.DimensionWindowPressureCap.odd_window_span"
+        ],
+        "BGS.DimensionWindowPressureCap.reverse_taper": [
+          "BGS.DimensionWindowPressureCap.reverse_taper._proof_1_1"
+        ],
+        "BGS.DimensionWindowPressureCap.reverse_interior": [
+          "BGS.DimensionWindowPressureCap.reverse_interior"
+        ]
+      },
+      "expected_names": [
+        "BGS.DimensionWindowPressureCap.fejer_block_weight",
+        "BGS.DimensionWindowPressureCap.odd_window_span",
+        "BGS.DimensionWindowPressureCap.reverse_interior",
+        "BGS.DimensionWindowPressureCap.reverse_taper"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/DirichletOperatorGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-696"
+      ],
+      "old_sha256": "77ec2743b498b77a4cb7974cb1cc0358c8ec43ada1838879de9e8a2738d06dca",
+      "candidate_sha256": "e037110b573edbcf6d2fc98b0e21d1565dd5f3a33d60050a4891c529e318431f",
+      "original_prefix_exact": true,
+      "log_sha256": "130591ad37b1ebe93243e12bcdbc2fbf7c81f6624a33cca3b46894d8b9d03d4d",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.DirichletOperatorGuard.common_period_bulk": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.DirichletOperatorGuard.short_lag_gap": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.DirichletOperatorGuard.common_period_bulk",
+        "Bgs.DirichletOperatorGuard.short_lag_gap"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/DualPortCarrier.lean",
+      "claim_file_links": [
+        "BGS-TRACE-1827"
+      ],
+      "old_sha256": "3ae73cddcf9e65dec1fed01464175e73071bf4d35ddbd571d17028820ac58c43",
+      "candidate_sha256": "2d570b47d04ca8aa3f3ff8fbb69e2e1da61e4eb451a0ae4665026c43977006e6",
+      "original_prefix_exact": true,
+      "log_sha256": "bf3e763ad3e93945e7b46a1b079f9f5d689650d7f83358370239330269c28daa",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.DualPortCarrier.classifiedDeficit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.DualPortCarrier.exceptionalCellLength": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.DualPortCarrier.halfTouched": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.DualPortCarrier.classifiedDeficit",
+        "Bgs.DualPortCarrier.exceptionalCellLength",
+        "Bgs.DualPortCarrier.halfTouched"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/DualPortLocalTransport.lean",
+      "claim_file_links": [
+        "BGS-TRACE-1828"
+      ],
+      "old_sha256": "a19f03257abae7b6ed0a59272a7eaad6e37a29be11d2586bc29def1247969243",
+      "candidate_sha256": "137d2e91c9dc28956b4f36af15ebedffa7b523572534a46cb29f27d18d62fa78",
+      "original_prefix_exact": true,
+      "log_sha256": "3c56fd650bfbbae317dc2f8f8f350459387d199f84dacd8bde43ec60b649ab0b",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.DualPortLocalTransport.signedBounds": [
+          "propext"
+        ],
+        "Bgs.DualPortLocalTransport.tentAttains": [
+          "propext"
+        ],
+        "Bgs.DualPortLocalTransport.signedTentDominates": [
+          "propext"
+        ]
+      },
+      "expected_names": [
+        "Bgs.DualPortLocalTransport.signedBounds",
+        "Bgs.DualPortLocalTransport.signedTentDominates",
+        "Bgs.DualPortLocalTransport.tentAttains"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/F10WiderSchurFinite.lean",
+      "claim_file_links": [
+        "BGS-TRACE-1720"
+      ],
+      "old_sha256": "943627c54e89db55fcadf9f3717e09ad6b5458e9d9f329cebe848013544aabba",
+      "candidate_sha256": "61933a6e6e5809aa8eeb05b0115f6dd1eedb1e06b1cdd4015fbe36aace557345",
+      "original_prefix_exact": true,
+      "log_sha256": "aa55230647b48472fc60aa67dfb4bac8496dcfbc6892735187ab49dd2b3dab45",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "BGS.Draft.F10Finite.exp_and_neumann_gates": [],
+        "BGS.Draft.F10Finite.widened_radial_gate": [],
+        "BGS.Draft.F10Finite.widened_residual_gate": [],
+        "BGS.Draft.F10Finite.b_squared_gate": [],
+        "BGS.Draft.F10Finite.transport_gate": [],
+        "BGS.Draft.F10Finite.singleton_gate": [],
+        "BGS.Draft.F10Finite.arithmetic_margin": [],
+        "BGS.Draft.F10Finite.literal_levels_42_43_44": []
+      },
+      "expected_names": [
+        "BGS.Draft.F10Finite.arithmetic_margin",
+        "BGS.Draft.F10Finite.b_squared_gate",
+        "BGS.Draft.F10Finite.exp_and_neumann_gates",
+        "BGS.Draft.F10Finite.literal_levels_42_43_44",
+        "BGS.Draft.F10Finite.singleton_gate",
+        "BGS.Draft.F10Finite.transport_gate",
+        "BGS.Draft.F10Finite.widened_radial_gate",
+        "BGS.Draft.F10Finite.widened_residual_gate"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/FullClockConsistencyGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-689"
+      ],
+      "old_sha256": "8af915d86617891f2fc50c024ab2afe4268d74ec097ce740f71adf47547590ab",
+      "candidate_sha256": "8a3ec97dead28cd9231fa81be9c0bd9c65ba44af2b3d72450eb918185d706f9e",
+      "original_prefix_exact": true,
+      "log_sha256": "e383022b48d7dcee6cd22d73d4492ceeb0f77c1596d4b9eabb505c2f36cf1af4",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.FullClockConsistencyGuard.full_centered_grid_weight": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.FullClockConsistencyGuard.clock_fejer_band_weight": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.FullClockConsistencyGuard.clock_fejer_band_weight",
+        "Bgs.FullClockConsistencyGuard.full_centered_grid_weight"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/GrowingDegreeGapArithmetic.lean",
+      "claim_file_links": [
+        "BGS-TRACE-1750"
+      ],
+      "old_sha256": "153467fc30429232e424e4779f246e198b6a16bd276323f6fddc112612c55b8c",
+      "candidate_sha256": "2dacb6be605720609802fc126fa7fe862e833c3542781e5f4bc61d0f0d884bbd",
+      "original_prefix_exact": true,
+      "log_sha256": "31652bc8033ab05526d629f6649a375d293ca7a511297a25f9c9e18162f9b38e",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "BGS.GrowingDegreeGap.prefix_sum_ge_count": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.GrowingDegreeGap.balanced_casimir_numerator_floor": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.GrowingDegreeGap.gap_budget": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "BGS.GrowingDegreeGap.balanced_casimir_numerator_floor",
+        "BGS.GrowingDegreeGap.gap_budget",
+        "BGS.GrowingDegreeGap.prefix_sum_ge_count"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/HarmonicSchurGenusFinite.lean",
+      "claim_file_links": [
+        "BGS-TRACE-1802"
+      ],
+      "old_sha256": "9ca80f1d6b51af3c4bcd287cee2516e656acffa54e8b4b4f079847644adcb795",
+      "candidate_sha256": "4a0f3b25a248baab4d33d583fa598cd38f5f2e322d6d4c710ef0150b7cd9e572",
+      "original_prefix_exact": true,
+      "log_sha256": "4824e625ee5fb336c1c8fbaf1f6984874cb37c16d4d48896ebac2f3b8561e5fd",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "HarmonicSchurGenusFinite.support_count": [
+          "propext",
+          "Quot.sound"
+        ],
+        "HarmonicSchurGenusFinite.two_matching_cost": [
+          "propext",
+          "Quot.sound"
+        ],
+        "HarmonicSchurGenusFinite.length_recovery": [
+          "propext",
+          "Quot.sound"
+        ],
+        "HarmonicSchurGenusFinite.exponent_cost": [
+          "propext",
+          "Quot.sound"
+        ],
+        "HarmonicSchurGenusFinite.catalog_cost": [
+          "propext",
+          "Quot.sound"
+        ],
+        "HarmonicSchurGenusFinite.example_raw_corridor": []
+      },
+      "expected_names": [
+        "HarmonicSchurGenusFinite.catalog_cost",
+        "HarmonicSchurGenusFinite.example_raw_corridor",
+        "HarmonicSchurGenusFinite.exponent_cost",
+        "HarmonicSchurGenusFinite.length_recovery",
+        "HarmonicSchurGenusFinite.support_count",
+        "HarmonicSchurGenusFinite.two_matching_cost"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/HarmonicSchurRepeatedFinite.lean",
+      "claim_file_links": [
+        "BGS-TRACE-1803"
+      ],
+      "old_sha256": "3ef2d66878e407d16d198e3871092f3ddc2cac64484b815a14e1bd6226896d10",
+      "candidate_sha256": "de73d93cb4a6b14a2d31aa8c67f6029bfc98b3f6d711ceddd4eb39c3dfe364a4",
+      "original_prefix_exact": true,
+      "log_sha256": "552a3455edf9bac6635d3e2214271d772be0a0d05414e3fb4cc8ad7d5a58906f",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "HarmonicSchurRepeatedFinite.discrepancy_preserved": [
+          "propext",
+          "Quot.sound"
+        ],
+        "HarmonicSchurRepeatedFinite.defect_lower": [
+          "propext",
+          "Quot.sound"
+        ],
+        "HarmonicSchurRepeatedFinite.completion_support": [
+          "propext",
+          "Quot.sound"
+        ],
+        "HarmonicSchurRepeatedFinite.tilt_degree_cap": [
+          "propext",
+          "Quot.sound"
+        ],
+        "HarmonicSchurRepeatedFinite.pair_cost": [
+          "propext",
+          "Quot.sound"
+        ],
+        "HarmonicSchurRepeatedFinite.mixed_exponent_cost": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "HarmonicSchurRepeatedFinite.completion_support",
+        "HarmonicSchurRepeatedFinite.defect_lower",
+        "HarmonicSchurRepeatedFinite.discrepancy_preserved",
+        "HarmonicSchurRepeatedFinite.mixed_exponent_cost",
+        "HarmonicSchurRepeatedFinite.pair_cost",
+        "HarmonicSchurRepeatedFinite.tilt_degree_cap"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/Native41PowerFiniteWindow.lean",
+      "claim_file_links": [
+        "BGS-TRACE-786"
+      ],
+      "old_sha256": "238f93b2bf2e8acf346b91adca63bd890cb1a819f98223de381005d7c6467739",
+      "candidate_sha256": "71247b89c99667cfdf89437b398f3b9cbb943b01b98bdb8fe865659ad63c33e7",
+      "original_prefix_exact": true,
+      "log_sha256": "c2d6cae5eb24f42936cc9f944957e8bb36eae1a9a98ca99e47b0d87bc958a2c9",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.Native41PowerFiniteWindow.determinant_lift": [
+          "BGS.Native41PowerFiniteWindow.determinant_lift"
+        ],
+        "BGS.Native41PowerFiniteWindow.canonical_clock_sum": [
+          "BGS.Native41PowerFiniteWindow.canonical_clock_sum"
+        ],
+        "BGS.Native41PowerFiniteWindow.canonical_gap_cleared": [
+          "BGS.Native41PowerFiniteWindow.canonical_gap_cleared"
+        ],
+        "BGS.Native41PowerFiniteWindow.last_level_small_enough": [
+          "BGS.Native41PowerFiniteWindow.last_level_small_enough"
+        ],
+        "BGS.Native41PowerFiniteWindow.smooth_tax_cleared": [
+          "BGS.Native41PowerFiniteWindow.smooth_tax_cleared"
+        ],
+        "BGS.Native41PowerFiniteWindow.smooth_gap_cleared": [
+          "BGS.Native41PowerFiniteWindow.smooth_gap_cleared"
+        ]
+      },
+      "expected_names": [
+        "BGS.Native41PowerFiniteWindow.canonical_clock_sum",
+        "BGS.Native41PowerFiniteWindow.canonical_gap_cleared",
+        "BGS.Native41PowerFiniteWindow.determinant_lift",
+        "BGS.Native41PowerFiniteWindow.last_level_small_enough",
+        "BGS.Native41PowerFiniteWindow.smooth_gap_cleared",
+        "BGS.Native41PowerFiniteWindow.smooth_tax_cleared"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeAllTimesThreeCutGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-793"
+      ],
+      "old_sha256": "574165aa2becd8d9a7bba9dc63bdb7a14f4f557ee6a7ff164f7b89266dadec7e",
+      "candidate_sha256": "7449d233cd3d0c8b6e84a08a8c7a3e20eb93a2457721948fe51b88aeaed688cf",
+      "original_prefix_exact": true,
+      "log_sha256": "14992c90afee258e009b64619bdf24d57b0e3c8b10d136c5370afe79e987c53f",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.NativeAllTimesThreeCutGuard.shortOffsetsCannotBeLongGap": [
+          "BGS.NativeAllTimesThreeCutGuard.shortOffsetsCannotBeLongGap._proof_1_1"
+        ],
+        "BGS.NativeAllTimesThreeCutGuard.oneShortPhasePower": [
+          "BGS.NativeAllTimesThreeCutGuard.oneShortPhasePower"
+        ],
+        "BGS.NativeAllTimesThreeCutGuard.oneShortDensityPower": [
+          "BGS.NativeAllTimesThreeCutGuard.oneShortDensityPower"
+        ],
+        "BGS.NativeAllTimesThreeCutGuard.twoShortAbsolutePower": [
+          "BGS.NativeAllTimesThreeCutGuard.twoShortAbsolutePower"
+        ]
+      },
+      "expected_names": [
+        "BGS.NativeAllTimesThreeCutGuard.oneShortDensityPower",
+        "BGS.NativeAllTimesThreeCutGuard.oneShortPhasePower",
+        "BGS.NativeAllTimesThreeCutGuard.shortOffsetsCannotBeLongGap",
+        "BGS.NativeAllTimesThreeCutGuard.twoShortAbsolutePower"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeApGrowingGateGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-769"
+      ],
+      "old_sha256": "ee7674dfecc0d8084d35913ca3b88632a67c29febb9dfd69c4fd147c218252b6",
+      "candidate_sha256": "b86d04fedc6f00e5011645b1cd37cd9b4a282493bcd19bb7ea9f6dd9382423fc",
+      "original_prefix_exact": true,
+      "log_sha256": "63febcb6a5d29d6d217fb0cfaa6dfbd52d6b53e8db1f5e85d19cc81281fc143e",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativeApGrowingGateGuard.gatesDisjoint": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeApGrowingGateGuard.dGateDenominator": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeApGrowingGateGuard.vGateDenominator": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeApGrowingGateGuard.coneExpansionMargin": [],
+        "Bgs.NativeApGrowingGateGuard.squaredContractionMargins": [],
+        "Bgs.NativeApGrowingGateGuard.clearedTransferPowers": [],
+        "Bgs.NativeApGrowingGateGuard.logCoefficientNumerator": []
+      },
+      "expected_names": [
+        "Bgs.NativeApGrowingGateGuard.clearedTransferPowers",
+        "Bgs.NativeApGrowingGateGuard.coneExpansionMargin",
+        "Bgs.NativeApGrowingGateGuard.dGateDenominator",
+        "Bgs.NativeApGrowingGateGuard.gatesDisjoint",
+        "Bgs.NativeApGrowingGateGuard.logCoefficientNumerator",
+        "Bgs.NativeApGrowingGateGuard.squaredContractionMargins",
+        "Bgs.NativeApGrowingGateGuard.vGateDenominator"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeApRelinkGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-768"
+      ],
+      "old_sha256": "608d18937ad5092f3b5bb93045aa6c790ba445eaec2b99c62a6f5daf5c570d7e",
+      "candidate_sha256": "96f7b2ed967b4ec3900c857e6407879ac0c5ea0985a47bb9bed32faacf2626dc",
+      "original_prefix_exact": true,
+      "log_sha256": "d242a0133bf8198b23c8e8adea3ef071473dad237c7c770ae7e082b9468b15ce",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativeApRelinkGuard.triangleAndRibbons": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeApRelinkGuard.forwardMiddleTranslation": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeApRelinkGuard.forwardLastTranslation": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeApRelinkGuard.inverseTranslations": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeApRelinkGuard.canonicalThirdMomentExact": [],
+        "Bgs.NativeApRelinkGuard.symmetricLargeBoxLower": []
+      },
+      "expected_names": [
+        "Bgs.NativeApRelinkGuard.canonicalThirdMomentExact",
+        "Bgs.NativeApRelinkGuard.forwardLastTranslation",
+        "Bgs.NativeApRelinkGuard.forwardMiddleTranslation",
+        "Bgs.NativeApRelinkGuard.inverseTranslations",
+        "Bgs.NativeApRelinkGuard.symmetricLargeBoxLower",
+        "Bgs.NativeApRelinkGuard.triangleAndRibbons"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeBalancedCycleGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-794"
+      ],
+      "old_sha256": "896e75d5e102498b9581be19bb2edcd845fa2c01a65c48d5494004912751bf08",
+      "candidate_sha256": "7738ec9e6e056aeb1753fc69acf4ebdf68976d7566107bb3eea237079e9ecae8",
+      "original_prefix_exact": true,
+      "log_sha256": "40fd084cf058b926d6a3194eaa046114425e44e2dd0d0f164d3babb6b244a88c",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.NativeBalancedCycleGuard.twoIndependentSlides": [
+          "BGS.NativeBalancedCycleGuard.twoIndependentSlides"
+        ],
+        "BGS.NativeBalancedCycleGuard.preservedClockOffset": [
+          "BGS.NativeBalancedCycleGuard.preservedClockOffset"
+        ],
+        "BGS.NativeBalancedCycleGuard.fullBalancedTriplesHaveRows": [
+          "BGS.NativeBalancedCycleGuard.fullBalancedTriplesHaveRows"
+        ],
+        "BGS.NativeBalancedCycleGuard.anchorDefect": [
+          "BGS.NativeBalancedCycleGuard.anchorDefect"
+        ]
+      },
+      "expected_names": [
+        "BGS.NativeBalancedCycleGuard.anchorDefect",
+        "BGS.NativeBalancedCycleGuard.fullBalancedTriplesHaveRows",
+        "BGS.NativeBalancedCycleGuard.preservedClockOffset",
+        "BGS.NativeBalancedCycleGuard.twoIndependentSlides"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeCriticalShortGapGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-726"
+      ],
+      "old_sha256": "bde9138e024b14aa805c85b6c3e50941c82074e6e5fcccd0a2fbfd261d17f98d",
+      "candidate_sha256": "d6636b599f2dc36a10ae47cf37724ad715950cd33cbd1c8366f352b85e38bde2",
+      "original_prefix_exact": true,
+      "log_sha256": "6c7f99e10d167898ddb7626c6bdada95ae474e22ce59d35a344d8688fc72555b",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativeCriticalShortGapGuard.medium_chord_constant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCriticalShortGapGuard.short_gap_integral_constant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCriticalShortGapGuard.medium_shell_pointwise_constant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCriticalShortGapGuard.medium_chord_factor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeCriticalShortGapGuard.medium_shell_factor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativeCriticalShortGapGuard.medium_chord_constant",
+        "Bgs.NativeCriticalShortGapGuard.medium_chord_factor",
+        "Bgs.NativeCriticalShortGapGuard.medium_shell_factor",
+        "Bgs.NativeCriticalShortGapGuard.medium_shell_pointwise_constant",
+        "Bgs.NativeCriticalShortGapGuard.short_gap_integral_constant"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeDensePositionMaskGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-751"
+      ],
+      "old_sha256": "3e08ca789ff44a5316892a322685316b03116929091bbab58929be6edd7b8b95",
+      "candidate_sha256": "230a61b669759cfecc9d689b502e0d0086300973bd636ed692e83f24c2ec9602",
+      "original_prefix_exact": true,
+      "log_sha256": "f65df70c4201d01c849881f8378940b78bc4e60ed4666b5140dd06eba9f49287",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativeDensePositionMaskGuard.gramFactor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Bgs.NativeDensePositionMaskGuard.gram",
+          "Bgs.NativeDensePositionMaskGuard.gramFactor"
+        ],
+        "Bgs.NativeDensePositionMaskGuard.gramPSD": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Bgs.NativeDensePositionMaskGuard.gram",
+          "Bgs.NativeDensePositionMaskGuard.gramPSD"
+        ],
+        "Bgs.NativeDensePositionMaskGuard.gramMass": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Bgs.NativeDensePositionMaskGuard.gram",
+          "Bgs.NativeDensePositionMaskGuard.gramMass"
+        ],
+        "Bgs.NativeDensePositionMaskGuard.localBound": [
+          "sorryAx",
+          "Bgs.NativeDensePositionMaskGuard.localBound"
+        ],
+        "Bgs.NativeDensePositionMaskGuard.sameCell": [
+          "propext",
+          "Quot.sound",
+          "Bgs.NativeDensePositionMaskGuard.gram",
+          "Bgs.NativeDensePositionMaskGuard.sameCell"
+        ],
+        "Bgs.NativeDensePositionMaskGuard.binCovariance": [
+          "sorryAx",
+          "Bgs.NativeDensePositionMaskGuard.binCovariance"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativeDensePositionMaskGuard.binCovariance",
+        "Bgs.NativeDensePositionMaskGuard.gramFactor",
+        "Bgs.NativeDensePositionMaskGuard.gramMass",
+        "Bgs.NativeDensePositionMaskGuard.gramPSD",
+        "Bgs.NativeDensePositionMaskGuard.localBound",
+        "Bgs.NativeDensePositionMaskGuard.sameCell"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeDiscriminantBandGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-795"
+      ],
+      "old_sha256": "390d53b5ce44213661cc7da29c1b0fc29f6d96726de1169bd048dfcda3b88fcf",
+      "candidate_sha256": "6a105760704f2b4f35399ed41a6cf7513f3d55e975237a4720bd4dbbe549d065",
+      "original_prefix_exact": true,
+      "log_sha256": "6405b70e2464dc78f56ea27c01abdc82eb237bed3a2219386503716164c737c0",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.NativeDiscriminantBandGuard.weightedCentralJump": [
+          "BGS.NativeDiscriminantBandGuard.weightedCentralJump"
+        ],
+        "BGS.NativeDiscriminantBandGuard.totalVariation": [
+          "BGS.NativeDiscriminantBandGuard.totalVariation"
+        ],
+        "BGS.NativeDiscriminantBandGuard.exactCUEThreshold": [
+          "BGS.NativeDiscriminantBandGuard.exactCUEThreshold"
+        ],
+        "BGS.NativeDiscriminantBandGuard.orderedPairDefect": [
+          "BGS.NativeDiscriminantBandGuard.orderedPairDefect"
+        ]
+      },
+      "expected_names": [
+        "BGS.NativeDiscriminantBandGuard.exactCUEThreshold",
+        "BGS.NativeDiscriminantBandGuard.orderedPairDefect",
+        "BGS.NativeDiscriminantBandGuard.totalVariation",
+        "BGS.NativeDiscriminantBandGuard.weightedCentralJump"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeFactorialBreakResidueGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-653"
+      ],
+      "old_sha256": "91837e14cbac0298932066d906fe9b6da2e8b33c3cd67129947e670f035788d8",
+      "candidate_sha256": "24b940949d5d9084d559ca600b0495aa242298bd3f19efd54b13afc9a57db222",
+      "original_prefix_exact": true,
+      "log_sha256": "ad612d96a1372cd517e84a67138e0e9438c145e0e9cb65f8a2e4b38f1ab56866",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativeFactorialBreakResidueGuard.rank_eq_defect_plus_twice_cycles": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeFactorialBreakResidueGuard.break_residue_iff_even_evenLengthCycles": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeFactorialBreakResidueGuard.dimerTrimer_residue": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativeFactorialBreakResidueGuard.break_residue_iff_even_evenLengthCycles",
+        "Bgs.NativeFactorialBreakResidueGuard.dimerTrimer_residue",
+        "Bgs.NativeFactorialBreakResidueGuard.rank_eq_defect_plus_twice_cycles"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeFirstReturnWardGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-727"
+      ],
+      "old_sha256": "f8072249dbe4b7745500acf9da033c1e099f1a32e23c0050b3e6e21f92c423ab",
+      "candidate_sha256": "6c0fb315c9f72d950956250cfb2895d47168a77e71b39e3e7426bcdae4818bb0",
+      "original_prefix_exact": true,
+      "log_sha256": "33e34f7dcbf03dd95704bd70ddce697030464b02d3ff549ac773a6d3c9b5d995",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativeFirstReturnWardGuard.remainder_lower_factor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeFirstReturnWardGuard.remainder_upper_factor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeFirstReturnWardGuard.positiveScoreBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeFirstReturnWardGuard.negativeScoreBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativeFirstReturnWardGuard.negativeScoreBound",
+        "Bgs.NativeFirstReturnWardGuard.positiveScoreBound",
+        "Bgs.NativeFirstReturnWardGuard.remainder_lower_factor",
+        "Bgs.NativeFirstReturnWardGuard.remainder_upper_factor"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeFullPositionFrameGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-750"
+      ],
+      "old_sha256": "6f9549311d23117cad5441bb16381abe79432513de3306daa6fb38c0313b2175",
+      "candidate_sha256": "2dd4b003ecca2798f992607085b93e9a6691b5dc91cc66944bf31f21837dce52",
+      "original_prefix_exact": true,
+      "log_sha256": "a7c42266199e4bac97bf16233716c3cec5d108cf559e53f187fee41db86f4d8f",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativeFullPositionFrameGuard.symmetricSchur": [
+          "sorryAx",
+          "Bgs.NativeFullPositionFrameGuard.symmetricSchur"
+        ],
+        "Bgs.NativeFullPositionFrameGuard.lagSumExact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Bgs.NativeFullPositionFrameGuard.lagSumExact"
+        ],
+        "Bgs.NativeFullPositionFrameGuard.lagSumBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Bgs.NativeFullPositionFrameGuard.lagSumBound"
+        ],
+        "Bgs.NativeFullPositionFrameGuard.rowBudget": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Bgs.NativeFullPositionFrameGuard.rowBudget"
+        ],
+        "Bgs.NativeFullPositionFrameGuard.blockFrame": [
+          "sorryAx",
+          "Bgs.NativeFullPositionFrameGuard.blockFrame"
+        ],
+        "Bgs.NativeFullPositionFrameGuard.centeredReadout": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Bgs.NativeFullPositionFrameGuard.centeredReadout"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativeFullPositionFrameGuard.blockFrame",
+        "Bgs.NativeFullPositionFrameGuard.centeredReadout",
+        "Bgs.NativeFullPositionFrameGuard.lagSumBound",
+        "Bgs.NativeFullPositionFrameGuard.lagSumExact",
+        "Bgs.NativeFullPositionFrameGuard.rowBudget",
+        "Bgs.NativeFullPositionFrameGuard.symmetricSchur"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeHalfTranslationPressureGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-783"
+      ],
+      "old_sha256": "c5f511c3608ab7233530cd85fde48b1ce4b38587f44461f86a5ca2bb113ffbae",
+      "candidate_sha256": "63b231015fa99eeeed875a4d7d765eda6231a04afd393f4a68ab83680d489e7e",
+      "original_prefix_exact": true,
+      "log_sha256": "50cf5fabdb5a508e979fd615ba935aefb98186f7545f4318cfdb9dd322160d3c",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativeHalfTranslationPressureGuard.protectedHessians": [],
+        "Bgs.NativeHalfTranslationPressureGuard.firstRate": [],
+        "Bgs.NativeHalfTranslationPressureGuard.secondRate": [],
+        "Bgs.NativeHalfTranslationPressureGuard.thirdRate": [],
+        "Bgs.NativeHalfTranslationPressureGuard.catFourthMod8": [],
+        "Bgs.NativeHalfTranslationPressureGuard.nonHalfSeparation": []
+      },
+      "expected_names": [
+        "Bgs.NativeHalfTranslationPressureGuard.catFourthMod8",
+        "Bgs.NativeHalfTranslationPressureGuard.firstRate",
+        "Bgs.NativeHalfTranslationPressureGuard.nonHalfSeparation",
+        "Bgs.NativeHalfTranslationPressureGuard.protectedHessians",
+        "Bgs.NativeHalfTranslationPressureGuard.secondRate",
+        "Bgs.NativeHalfTranslationPressureGuard.thirdRate"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeHighOrderFlatActionGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-784"
+      ],
+      "old_sha256": "c5bf641eed71e1647f2d4dc561fe46f45e4ebd50739e62f99680d3b6773b49e6",
+      "candidate_sha256": "8a2dbd6500cb3cd068f6b0655096174bbf085e1346a307903d9e62c05321d4c9",
+      "original_prefix_exact": true,
+      "log_sha256": "3e4d177987d06b7ebce48891ba137a0f488461af5b402c6c165eb71d1b4f3ecd",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativeHighOrderFlatActionGuard.twoSecondOrder": [
+          "propext"
+        ],
+        "Bgs.NativeHighOrderFlatActionGuard.threeSecondOrder": [
+          "propext"
+        ],
+        "Bgs.NativeHighOrderFlatActionGuard.threeThirdOrder": [
+          "propext"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativeHighOrderFlatActionGuard.threeSecondOrder",
+        "Bgs.NativeHighOrderFlatActionGuard.threeThirdOrder",
+        "Bgs.NativeHighOrderFlatActionGuard.twoSecondOrder"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeLongClockGaussianGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-789"
+      ],
+      "old_sha256": "df6bf479f89f6c30279b4c4e4e521088e5b78da10bd30958e1ced190baa5b603",
+      "candidate_sha256": "7e1d8120c62d7b087ea4211ffdf73d80be75e3c1c4430da5f7ea7deef25ce2e1",
+      "original_prefix_exact": true,
+      "log_sha256": "edf9caf7515a85ecd3829d4656c29603ed8805761551afd55946a21b28e20ba6",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.NativeLongClockGaussianGuard.blockSquareBudget": [],
+        "BGS.NativeLongClockGaussianGuard.ceilWidthBudget": [
+          "BGS.NativeLongClockGaussianGuard.ceilWidthBudget"
+        ],
+        "BGS.NativeLongClockGaussianGuard.remainderRatio": [
+          "BGS.NativeLongClockGaussianGuard.remainderRatio"
+        ]
+      },
+      "expected_names": [
+        "BGS.NativeLongClockGaussianGuard.blockSquareBudget",
+        "BGS.NativeLongClockGaussianGuard.ceilWidthBudget",
+        "BGS.NativeLongClockGaussianGuard.remainderRatio"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeMacroscopicCoarseCommutantGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-790"
+      ],
+      "old_sha256": "1ea0cf1e3e0abb9505a5c7e695aef641fc9970e2f51cb4bfd2fa8bfae498b05b",
+      "candidate_sha256": "3d77f313ed45c7e6c451296e30de66a00b4f8a1862836d7fd909c808a414bd28",
+      "original_prefix_exact": true,
+      "log_sha256": "2db94d82710f90faa1915d8725c19b96d652fa3cf8997ebf3d5e1daec6460e18",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.NativeMacroscopicCoarseCommutantGuard.horizontal": [
+          "BGS.NativeMacroscopicCoarseCommutantGuard.fifth",
+          "BGS.NativeMacroscopicCoarseCommutantGuard.horizontal"
+        ],
+        "BGS.NativeMacroscopicCoarseCommutantGuard.vertical": [
+          "BGS.NativeMacroscopicCoarseCommutantGuard.fifth",
+          "BGS.NativeMacroscopicCoarseCommutantGuard.vertical"
+        ],
+        "BGS.NativeMacroscopicCoarseCommutantGuard.taylored": [
+          "BGS.NativeMacroscopicCoarseCommutantGuard.taylored"
+        ],
+        "BGS.NativeMacroscopicCoarseCommutantGuard.nonzeroGrid": [
+          "BGS.NativeMacroscopicCoarseCommutantGuard.nonzeroGrid"
+        ]
+      },
+      "expected_names": [
+        "BGS.NativeMacroscopicCoarseCommutantGuard.horizontal",
+        "BGS.NativeMacroscopicCoarseCommutantGuard.nonzeroGrid",
+        "BGS.NativeMacroscopicCoarseCommutantGuard.taylored",
+        "BGS.NativeMacroscopicCoarseCommutantGuard.vertical"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeMixedReturnFiniteGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-787"
+      ],
+      "old_sha256": "e29645156f5f9b936db5abff6a7b5e8fa7073a356b68f58c90b6f8ffbb6a0178",
+      "candidate_sha256": "87f43524e48d551fb949005fb0d1a0250b1f29c8d420d5e8ca96a34b0e74b138",
+      "original_prefix_exact": true,
+      "log_sha256": "ce438eba8de91164ca8cb25635658a953f7e4f91443847b9009aa5dbb980ec8d",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.NativeMixedReturnFiniteGuard.external_center": [
+          "BGS.NativeMixedReturnFiniteGuard.external_center"
+        ],
+        "BGS.NativeMixedReturnFiniteGuard.stable_shear_numerator": [
+          "BGS.NativeMixedReturnFiniteGuard.stable_shear_numerator"
+        ],
+        "BGS.NativeMixedReturnFiniteGuard.unstable_wrap_clearing": [
+          "BGS.NativeMixedReturnFiniteGuard.unstable_wrap_clearing"
+        ],
+        "BGS.NativeMixedReturnFiniteGuard.long_middle_nonnegative": [
+          "BGS.NativeMixedReturnFiniteGuard.long_middle_nonnegative"
+        ]
+      },
+      "expected_names": [
+        "BGS.NativeMixedReturnFiniteGuard.external_center",
+        "BGS.NativeMixedReturnFiniteGuard.long_middle_nonnegative",
+        "BGS.NativeMixedReturnFiniteGuard.stable_shear_numerator",
+        "BGS.NativeMixedReturnFiniteGuard.unstable_wrap_clearing"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePartialCubicGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-744"
+      ],
+      "old_sha256": "0f2b35da31cd91c05e0bbb046ff897915d62e751d8f4a6db0bf36d4ba61945cb",
+      "candidate_sha256": "22e18727fa5fd2e05e45941cadf3e053c92a17f0707629861d4a9d42d434982f",
+      "original_prefix_exact": true,
+      "log_sha256": "a3dbfea3b6a1d932ed1d77804069c31b80752d2577b6c158be1ebc156cff33c7",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePartialCubic.literal_endpoint": [
+          "sorryAx",
+          "Bgs.NativePartialCubic.literal_endpoint"
+        ],
+        "Bgs.NativePartialCubic.endpoint_budgets": [
+          "sorryAx",
+          "Bgs.NativePartialCubic.endpoint_budgets"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePartialCubic.endpoint_budgets",
+        "Bgs.NativePartialCubic.literal_endpoint"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePartialQuadratureGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-743"
+      ],
+      "old_sha256": "fdd5e521001e3cb77310c134733cbfbca4fc36ff2f71754b7ff4235129c2956a",
+      "candidate_sha256": "76883b21c078464568d6823947d1a42c5fbce5880bfcb3a2bdcc015a58d7b122",
+      "original_prefix_exact": true,
+      "log_sha256": "5ca032a56de1bad82d3b6c6eeedc4680c437e269b97103f6def90ceb076df55a",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePartialQuadrature.literal_endpoint": [
+          "Bgs.NativePartialQuadrature.literal_endpoint"
+        ],
+        "Bgs.NativePartialQuadrature.certified_error_budget": [
+          "sorryAx",
+          "Bgs.NativePartialQuadrature.certified_error_budget"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePartialQuadrature.certified_error_budget",
+        "Bgs.NativePartialQuadrature.literal_endpoint"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedArbitraryTripleGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-756"
+      ],
+      "old_sha256": "8adfcdf821660e840660fb14e66bea4042b9bf3c5e08aa00a47dbd58bef3b9b3",
+      "candidate_sha256": "458704b17a46742795565235eb3bf1910c46a242872771e042fe01dfc9dae803",
+      "original_prefix_exact": true,
+      "log_sha256": "6584ca8f3476474e52508824f365a513e189826c6d5ec412fbd43100ab63101b",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedArbitraryTripleGuard.digitStable": [
+          "Bgs.NativePinnedArbitraryTripleGuard.digitStable"
+        ],
+        "Bgs.NativePinnedArbitraryTripleGuard.commonShift": [
+          "Bgs.NativePinnedArbitraryTripleGuard.commonShift"
+        ],
+        "Bgs.NativePinnedArbitraryTripleGuard.tripleShift": [
+          "sorryAx",
+          "Bgs.NativePinnedArbitraryTripleGuard.tripleShift"
+        ],
+        "Bgs.NativePinnedArbitraryTripleGuard.oneSeam": [
+          "Bgs.NativePinnedArbitraryTripleGuard.oneSeam"
+        ],
+        "Bgs.NativePinnedArbitraryTripleGuard.distinctDates": [
+          "Bgs.NativePinnedArbitraryTripleGuard.distinctDates"
+        ],
+        "Bgs.NativePinnedArbitraryTripleGuard.cyclicCover": [
+          "sorryAx",
+          "Bgs.NativePinnedArbitraryTripleGuard.cyclicCover"
+        ],
+        "Bgs.NativePinnedArbitraryTripleGuard.exponentMargin": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Bgs.NativePinnedArbitraryTripleGuard.exponentMargin"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedArbitraryTripleGuard.commonShift",
+        "Bgs.NativePinnedArbitraryTripleGuard.cyclicCover",
+        "Bgs.NativePinnedArbitraryTripleGuard.digitStable",
+        "Bgs.NativePinnedArbitraryTripleGuard.distinctDates",
+        "Bgs.NativePinnedArbitraryTripleGuard.exponentMargin",
+        "Bgs.NativePinnedArbitraryTripleGuard.oneSeam",
+        "Bgs.NativePinnedArbitraryTripleGuard.tripleShift"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedCayleyPairGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-753"
+      ],
+      "old_sha256": "79e4c1ef773a38ba9e5ed41c05f18a7cbba90b6da120fe5de5481f3b9c7ab85c",
+      "candidate_sha256": "0a92aec6b6702e3a584be70ed56cb004fb6350600f3f959f84f02f9b0d3c3102",
+      "original_prefix_exact": true,
+      "log_sha256": "fdac9c85956f8d2e4cbba9598546c21a06266232ca8423c178712b79af982759",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedCayleyPairGuard.leftDefect": [
+          "Bgs.NativePinnedCayleyPairGuard.leftDefect"
+        ],
+        "Bgs.NativePinnedCayleyPairGuard.correctedSquare": [
+          "sorryAx",
+          "Bgs.NativePinnedCayleyPairGuard.correctedSquare"
+        ],
+        "Bgs.NativePinnedCayleyPairGuard.correctedError": [
+          "sorryAx",
+          "Bgs.NativePinnedCayleyPairGuard.correctedError"
+        ],
+        "Bgs.NativePinnedCayleyPairGuard.compensated": [
+          "Bgs.NativePinnedCayleyPairGuard.compensated"
+        ],
+        "Bgs.NativePinnedCayleyPairGuard.recover": [
+          "sorryAx",
+          "Bgs.NativePinnedCayleyPairGuard.recover"
+        ],
+        "Bgs.NativePinnedCayleyPairGuard.sumFactor": [
+          "Bgs.NativePinnedCayleyPairGuard.sumFactor"
+        ],
+        "Bgs.NativePinnedCayleyPairGuard.sumResolvent": [
+          "sorryAx",
+          "Bgs.NativePinnedCayleyPairGuard.sumResolvent"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedCayleyPairGuard.compensated",
+        "Bgs.NativePinnedCayleyPairGuard.correctedError",
+        "Bgs.NativePinnedCayleyPairGuard.correctedSquare",
+        "Bgs.NativePinnedCayleyPairGuard.leftDefect",
+        "Bgs.NativePinnedCayleyPairGuard.recover",
+        "Bgs.NativePinnedCayleyPairGuard.sumFactor",
+        "Bgs.NativePinnedCayleyPairGuard.sumResolvent"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedCriticalSparsityGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-758"
+      ],
+      "old_sha256": "8390dff78f0282f85aeeabfab4d14464274092cdee1f568f12de40c73bd52b1e",
+      "candidate_sha256": "a0c36d3603fbb30f1db7d2c9305f322dd60125b7ab6fb3d2734470e0b6da1654",
+      "original_prefix_exact": true,
+      "log_sha256": "2ca553dd9e6a42b9acfab4c44ef48de511633fde4c65b9c4dc63644d254b25df",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedCriticalSparsityGuard.deck": [
+          "sorryAx",
+          "Bgs.NativePinnedCriticalSparsityGuard.deck"
+        ],
+        "Bgs.NativePinnedCriticalSparsityGuard.topFormula": [
+          "sorryAx",
+          "Bgs.NativePinnedCriticalSparsityGuard.topFormula"
+        ],
+        "Bgs.NativePinnedCriticalSparsityGuard.positive": [
+          "Bgs.NativePinnedCriticalSparsityGuard.positive",
+          "Bgs.NativePinnedCriticalSparsityGuard.state._f"
+        ],
+        "Bgs.NativePinnedCriticalSparsityGuard.strict": [
+          "sorryAx",
+          "Bgs.NativePinnedCriticalSparsityGuard.strict"
+        ],
+        "Bgs.NativePinnedCriticalSparsityGuard.strictTop": [
+          "sorryAx",
+          "Bgs.NativePinnedCriticalSparsityGuard.strictTop"
+        ],
+        "Bgs.NativePinnedCriticalSparsityGuard.shearedTop": [
+          "sorryAx",
+          "Bgs.NativePinnedCriticalSparsityGuard.shearedTop"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedCriticalSparsityGuard.deck",
+        "Bgs.NativePinnedCriticalSparsityGuard.positive",
+        "Bgs.NativePinnedCriticalSparsityGuard.shearedTop",
+        "Bgs.NativePinnedCriticalSparsityGuard.strict",
+        "Bgs.NativePinnedCriticalSparsityGuard.strictTop",
+        "Bgs.NativePinnedCriticalSparsityGuard.topFormula"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedFermionicProfileGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-754"
+      ],
+      "old_sha256": "4ee0f07554fdc7d9928499ad05b5126f50712175f54fd365b571cd63e2702262",
+      "candidate_sha256": "b3a1c282752c925b4e764ea537f090a18bf72ef1fa76687e46aa5bff4476e059",
+      "original_prefix_exact": true,
+      "log_sha256": "2f539d1c426d94c0f68b62ecbbde24d5711e0e2db972a5442f29916603f3bf39",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedFermionicProfileGuard.signedComplement": [
+          "sorryAx",
+          "Bgs.NativePinnedFermionicProfileGuard.signedComplement"
+        ],
+        "Bgs.NativePinnedFermionicProfileGuard.centeredComplement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Bgs.NativePinnedFermionicProfileGuard.centeredComplement"
+        ],
+        "Bgs.NativePinnedFermionicProfileGuard.markedAffine": [
+          "Bgs.NativePinnedFermionicProfileGuard.marked",
+          "Bgs.NativePinnedFermionicProfileGuard.markedAffine"
+        ],
+        "Bgs.NativePinnedFermionicProfileGuard.markedConstant": [
+          "Bgs.NativePinnedFermionicProfileGuard.marked",
+          "Bgs.NativePinnedFermionicProfileGuard.markedConstant"
+        ],
+        "Bgs.NativePinnedFermionicProfileGuard.reciprocalIff": [
+          "sorryAx",
+          "Bgs.NativePinnedFermionicProfileGuard.reciprocalIff"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedFermionicProfileGuard.centeredComplement",
+        "Bgs.NativePinnedFermionicProfileGuard.markedAffine",
+        "Bgs.NativePinnedFermionicProfileGuard.markedConstant",
+        "Bgs.NativePinnedFermionicProfileGuard.reciprocalIff",
+        "Bgs.NativePinnedFermionicProfileGuard.signedComplement"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedKilledConeGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-762"
+      ],
+      "old_sha256": "f821aecc51ffcf79bca98b5f51936ca1d258705fff11c217c48116ce70345e70",
+      "candidate_sha256": "cef023efd9cd577b024d7c0e447699ec1936fe2f17fc0e7d7b675533248accff",
+      "original_prefix_exact": true,
+      "log_sha256": "40627a2d75bc925d043e6c84d187c34a06e43e78c4186305e4a3da5ff218f855",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedKilledConeGuard.transferPow_succ_right": [
+          "Bgs.NativePinnedKilledConeGuard.transferPow_succ_right",
+          "Bgs.NativePinnedKilledConeGuard.transferPow._f"
+        ],
+        "Bgs.NativePinnedKilledConeGuard.wholeStepIntertwine": [
+          "Bgs.NativePinnedKilledConeGuard.wholeStepIntertwine"
+        ],
+        "Bgs.NativePinnedKilledConeGuard.outputCap": [
+          "Bgs.NativePinnedKilledConeGuard.outputCap"
+        ],
+        "Bgs.NativePinnedKilledConeGuard.inputCap": [
+          "Bgs.NativePinnedKilledConeGuard.inputCap"
+        ],
+        "Bgs.NativePinnedKilledConeGuard.wholeStepPower": [
+          "Bgs.NativePinnedKilledConeGuard.wholeStepPower",
+          "Bgs.NativePinnedKilledConeGuard.transferPow._f"
+        ],
+        "Bgs.NativePinnedKilledConeGuard.endCaps": [
+          "sorryAx",
+          "Bgs.NativePinnedKilledConeGuard.endCaps"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedKilledConeGuard.endCaps",
+        "Bgs.NativePinnedKilledConeGuard.inputCap",
+        "Bgs.NativePinnedKilledConeGuard.outputCap",
+        "Bgs.NativePinnedKilledConeGuard.transferPow_succ_right",
+        "Bgs.NativePinnedKilledConeGuard.wholeStepIntertwine",
+        "Bgs.NativePinnedKilledConeGuard.wholeStepPower"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedMonitoredStabilityGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-761"
+      ],
+      "old_sha256": "259cfc07bd7b61745597c76d320aa42740aa5cd01d08982673728a13722b7ec6",
+      "candidate_sha256": "6e0c3aa408bffddb4354ac7596b5d13caf36d0680050a64a22a4adbb0586474f",
+      "original_prefix_exact": true,
+      "log_sha256": "74e73fff8a03449134b7eb05b4639836502a334ac986107f5aacfa92b7a26031",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedMonitoredStabilityGuard.defect": [
+          "sorryAx",
+          "Bgs.NativePinnedMonitoredStabilityGuard.defect"
+        ],
+        "Bgs.NativePinnedMonitoredStabilityGuard.comparison": [
+          "Bgs.NativePinnedMonitoredStabilityGuard.comparison"
+        ],
+        "Bgs.NativePinnedMonitoredStabilityGuard.difference": [
+          "sorryAx",
+          "Bgs.NativePinnedMonitoredStabilityGuard.difference"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedMonitoredStabilityGuard.comparison",
+        "Bgs.NativePinnedMonitoredStabilityGuard.defect",
+        "Bgs.NativePinnedMonitoredStabilityGuard.difference"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedOpenSlabGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-756"
+      ],
+      "old_sha256": "13ce30dc8ab33e4d8fbf8be7b7569594db582501419451cae078fd4f262e7fa0",
+      "candidate_sha256": "e89dce7fa2b7483c9e983296929041bd6c16e1fda6c76078f2a0fbdb93115563",
+      "original_prefix_exact": true,
+      "log_sha256": "c6128f093fc4a868fa34bdc448cdae70822791976b8cf0a685c6c78be1a331e2",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedOpenSlabGuard.digitUnique": [
+          "Bgs.NativePinnedOpenSlabGuard.digitUnique"
+        ],
+        "Bgs.NativePinnedOpenSlabGuard.pivotStep": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Bgs.NativePinnedOpenSlabGuard.pivotStep"
+        ],
+        "Bgs.NativePinnedOpenSlabGuard.pivotLower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Bgs.NativePinnedOpenSlabGuard.pivotLower",
+          "Bgs.NativePinnedOpenSlabGuard.pivot._f"
+        ],
+        "Bgs.NativePinnedOpenSlabGuard.continuant": [
+          "sorryAx",
+          "Bgs.NativePinnedOpenSlabGuard.continuant"
+        ],
+        "Bgs.NativePinnedOpenSlabGuard.minorLower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Bgs.NativePinnedOpenSlabGuard.minorLower",
+          "Bgs.NativePinnedOpenSlabGuard.minor._f"
+        ],
+        "Bgs.NativePinnedOpenSlabGuard.amplitudeMargin": [
+          "sorryAx",
+          "Bgs.NativePinnedOpenSlabGuard.amplitudeMargin"
+        ],
+        "Bgs.NativePinnedOpenSlabGuard.escapeLoss": [
+          "sorryAx",
+          "Bgs.NativePinnedOpenSlabGuard.escapeLoss"
+        ],
+        "Bgs.NativePinnedOpenSlabGuard.compatible": [
+          "Bgs.NativePinnedOpenSlabGuard.compatible"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedOpenSlabGuard.amplitudeMargin",
+        "Bgs.NativePinnedOpenSlabGuard.compatible",
+        "Bgs.NativePinnedOpenSlabGuard.continuant",
+        "Bgs.NativePinnedOpenSlabGuard.digitUnique",
+        "Bgs.NativePinnedOpenSlabGuard.escapeLoss",
+        "Bgs.NativePinnedOpenSlabGuard.minorLower",
+        "Bgs.NativePinnedOpenSlabGuard.pivotLower",
+        "Bgs.NativePinnedOpenSlabGuard.pivotStep"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedRelativeChannelGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-763"
+      ],
+      "old_sha256": "b6e8a87f244955bbc9a25a0f476550b3b5760c2bcb28d2dd7df5e553c411088a",
+      "candidate_sha256": "b1e9c0cef4506e8abcc4dae72bd5331f6ac41787d22c4ea578905645b57a6b0a",
+      "original_prefix_exact": true,
+      "log_sha256": "90d166fcbf921027aa0a9bec7cd21bd5933e2b1ba58ffa76c8df99ac6d55e182",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedRelativeChannelGuard.cancelsHalf": [
+          "Bgs.NativePinnedRelativeChannelGuard.cancelsHalf"
+        ],
+        "Bgs.NativePinnedRelativeChannelGuard.doublesPhase": [
+          "sorryAx",
+          "Bgs.NativePinnedRelativeChannelGuard.doublesPhase"
+        ],
+        "Bgs.NativePinnedRelativeChannelGuard.reflectedSourceUnique": [
+          "Bgs.NativePinnedRelativeChannelGuard.reflectedSourceUnique"
+        ],
+        "Bgs.NativePinnedRelativeChannelGuard.reflectedForce": [
+          "Bgs.NativePinnedRelativeChannelGuard.reflectedForce"
+        ],
+        "Bgs.NativePinnedRelativeChannelGuard.firstHorizontal": [
+          "Bgs.NativePinnedRelativeChannelGuard.firstHorizontal"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedRelativeChannelGuard.cancelsHalf",
+        "Bgs.NativePinnedRelativeChannelGuard.doublesPhase",
+        "Bgs.NativePinnedRelativeChannelGuard.firstHorizontal",
+        "Bgs.NativePinnedRelativeChannelGuard.reflectedForce",
+        "Bgs.NativePinnedRelativeChannelGuard.reflectedSourceUnique"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedRelativeDeckGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-764"
+      ],
+      "old_sha256": "963a6e4c93036da0cd2ed5534b2a0d8c4c3243551699e164fbbead62daafd7aa",
+      "candidate_sha256": "395cb06be7db5f3538bb6df49969c4e64aa9bdce17360ce9b328710cf7462c1f",
+      "original_prefix_exact": true,
+      "log_sha256": "f106665a32c60819f3ed98f5edbf1dcfe00746bc16ce69d165bb44e6d909af1c",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedRelativeDeckGuard.rebase": [
+          "sorryAx",
+          "Bgs.NativePinnedRelativeDeckGuard.rebase"
+        ],
+        "Bgs.NativePinnedRelativeDeckGuard.transposeDrift": [
+          "Bgs.NativePinnedRelativeDeckGuard.transposeDrift"
+        ],
+        "Bgs.NativePinnedRelativeDeckGuard.relativeCharacter": [
+          "Bgs.NativePinnedRelativeDeckGuard.relativeCharacter"
+        ],
+        "Bgs.NativePinnedRelativeDeckGuard.evenOffset": [
+          "Bgs.NativePinnedRelativeDeckGuard.evenOffset"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedRelativeDeckGuard.evenOffset",
+        "Bgs.NativePinnedRelativeDeckGuard.rebase",
+        "Bgs.NativePinnedRelativeDeckGuard.relativeCharacter",
+        "Bgs.NativePinnedRelativeDeckGuard.transposeDrift"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedReturnChannelGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-755"
+      ],
+      "old_sha256": "8ff8eba8b1b546f812d2636bc3128720c136984413bd3b98c7701e053f346243",
+      "candidate_sha256": "ce64fccebdc00911852ce6d080fe848021ddb163a5a6b1a82830f6d0b873e436",
+      "original_prefix_exact": true,
+      "log_sha256": "15badb023a7f6218dfb5efc23581fc62b42172ca19769cee53d95fc7b013340a",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedReturnChannelGuard.powerDifference": [
+          "sorryAx",
+          "Bgs.NativePinnedReturnChannelGuard.powerDifference"
+        ],
+        "Bgs.NativePinnedReturnChannelGuard.firstReturns": [
+          "sorryAx",
+          "Bgs.NativePinnedReturnChannelGuard.firstReturns"
+        ],
+        "Bgs.NativePinnedReturnChannelGuard.rootedSlots": [
+          "Bgs.NativePinnedReturnChannelGuard.rootedSlots",
+          "Bgs.NativePinnedReturnChannelGuard.choices._f"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedReturnChannelGuard.firstReturns",
+        "Bgs.NativePinnedReturnChannelGuard.powerDifference",
+        "Bgs.NativePinnedReturnChannelGuard.rootedSlots"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedSharpSlabGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-756"
+      ],
+      "old_sha256": "be004065ebad3acd23f0f6f89bd52e060d061831b9134bee356e5c2ea3aaf3a8",
+      "candidate_sha256": "5a4ebd0de9da99fbdd1c2a699c57c5c646093e0659b62edadf9cfa3523b99723",
+      "original_prefix_exact": true,
+      "log_sha256": "ec2feafd6a83570e69de748e96cc164bbbad1cb9469544d8dc4a322d17a47231",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedSharpSlabGuard.pivotAndRow": [
+          "sorryAx",
+          "Bgs.NativePinnedSharpSlabGuard.pivotAndRow"
+        ],
+        "Bgs.NativePinnedSharpSlabGuard.squaredCosts": [
+          "sorryAx",
+          "Bgs.NativePinnedSharpSlabGuard.squaredCosts"
+        ],
+        "Bgs.NativePinnedSharpSlabGuard.entropyMargin": [
+          "sorryAx",
+          "Bgs.NativePinnedSharpSlabGuard.entropyMargin"
+        ],
+        "Bgs.NativePinnedSharpSlabGuard.binaryMargins": [
+          "sorryAx",
+          "Bgs.NativePinnedSharpSlabGuard.binaryMargins"
+        ],
+        "Bgs.NativePinnedSharpSlabGuard.noTriple": [
+          "sorryAx",
+          "Bgs.NativePinnedSharpSlabGuard.noTriple"
+        ],
+        "Bgs.NativePinnedSharpSlabGuard.runBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound",
+          "Bgs.NativePinnedSharpSlabGuard.runBound",
+          "Bgs.NativePinnedSharpSlabGuard.run._f"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedSharpSlabGuard.binaryMargins",
+        "Bgs.NativePinnedSharpSlabGuard.entropyMargin",
+        "Bgs.NativePinnedSharpSlabGuard.noTriple",
+        "Bgs.NativePinnedSharpSlabGuard.pivotAndRow",
+        "Bgs.NativePinnedSharpSlabGuard.runBound",
+        "Bgs.NativePinnedSharpSlabGuard.squaredCosts"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedSingletonWordHoleGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-759"
+      ],
+      "old_sha256": "192d1d7de37582ea3e28f1e4ca6bf8727308a5987d2690cffdaf7036d133fab8",
+      "candidate_sha256": "035b7a7ea5398ff645fb4a43984d1e0f5e2b095debab4fffc56598bdcc97ccc1",
+      "original_prefix_exact": true,
+      "log_sha256": "b6d0b5f562d8a6aab21c08a099d0128eb06780d291df98dc67260b9cca6d5c47",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedSingletonWordHoleGuard.directedUpdate": [
+          "sorryAx",
+          "Bgs.NativePinnedSingletonWordHoleGuard.directedUpdate"
+        ],
+        "Bgs.NativePinnedSingletonWordHoleGuard.edgeHole": [
+          "sorryAx",
+          "Bgs.NativePinnedSingletonWordHoleGuard.edgeHole"
+        ],
+        "Bgs.NativePinnedSingletonWordHoleGuard.cyclicRooting": [
+          "sorryAx",
+          "Bgs.NativePinnedSingletonWordHoleGuard.cyclicRooting"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedSingletonWordHoleGuard.cyclicRooting",
+        "Bgs.NativePinnedSingletonWordHoleGuard.directedUpdate",
+        "Bgs.NativePinnedSingletonWordHoleGuard.edgeHole"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePinnedThreeChartGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-760"
+      ],
+      "old_sha256": "d1675ee7072ba35d5d4429bef653b2231f7f997616fbda6b9fd4b6fe338d6a91",
+      "candidate_sha256": "2504a884fdcba6d3a64ac12b8350237597910c2eeb1f6a1ce707862aacddfa03",
+      "original_prefix_exact": true,
+      "log_sha256": "e6757decf332a45d3aaefdd1d68c6d705995ed9288c499012665e49e875b67a7",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.NativePinnedThreeChartGuard.neighborOrthogonality": [
+          "sorryAx",
+          "Bgs.NativePinnedThreeChartGuard.neighborOrthogonality"
+        ],
+        "Bgs.NativePinnedThreeChartGuard.shortGaps": [
+          "sorryAx",
+          "Bgs.NativePinnedThreeChartGuard.shortGaps"
+        ],
+        "Bgs.NativePinnedThreeChartGuard.shortRepetition": [
+          "sorryAx",
+          "Bgs.NativePinnedThreeChartGuard.shortRepetition"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativePinnedThreeChartGuard.neighborOrthogonality",
+        "Bgs.NativePinnedThreeChartGuard.shortGaps",
+        "Bgs.NativePinnedThreeChartGuard.shortRepetition"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativePositionBlockGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-668"
+      ],
+      "old_sha256": "9e35a8a51b9d8df1e975b25d491c7875ee9aceac8182b93c3d41116482e0afa4",
+      "candidate_sha256": "0b8d1a451ad107eea34cd88a3943fee7a50b05cabff7cd789f262a466fa63c5b",
+      "original_prefix_exact": true,
+      "log_sha256": "aa3ed2466e6748f6ae662c5c74387add2bb471e8bf7bdeabe43cc30f6411a714",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativePositionBlockGuard.squareSum_le": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativePositionBlockGuard.block_decomposition": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativePositionBlockGuard.within_equal_occupation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativePositionBlockGuard.internal_exponential_threshold": []
+      },
+      "expected_names": [
+        "Bgs.NativePositionBlockGuard.block_decomposition",
+        "Bgs.NativePositionBlockGuard.internal_exponential_threshold",
+        "Bgs.NativePositionBlockGuard.squareSum_le",
+        "Bgs.NativePositionBlockGuard.within_equal_occupation"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeQuadraticShadowSchmidtFinite.lean",
+      "claim_file_links": [
+        "BGS-TRACE-1814"
+      ],
+      "old_sha256": "ff722447820ae814753a34429f84ea7f7df76fde546b079ab12b3955bdccaa20",
+      "candidate_sha256": "2f0b73ae8e4b8c6566afc00ad32ca26b5085047de2e1ddc7b13296eabeb4b084",
+      "original_prefix_exact": true,
+      "log_sha256": "e0a3175bd7c0b7add2d21b4cbd701965e0ea4d946f65467163db9780eafb550f",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "NativeQuadraticShadowSchmidtFinite.corrected_first_coordinate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "NativeQuadraticShadowSchmidtFinite.corrected_second_coordinate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "NativeQuadraticShadowSchmidtFinite.hall_mass": [
+          "propext",
+          "Quot.sound"
+        ],
+        "NativeQuadraticShadowSchmidtFinite.fixed_matrix_guard": [],
+        "NativeQuadraticShadowSchmidtFinite.exponential_cost": [
+          "propext",
+          "Quot.sound"
+        ],
+        "NativeQuadraticShadowSchmidtFinite.absorption_margin": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "NativeQuadraticShadowSchmidtFinite.absorption_margin",
+        "NativeQuadraticShadowSchmidtFinite.corrected_first_coordinate",
+        "NativeQuadraticShadowSchmidtFinite.corrected_second_coordinate",
+        "NativeQuadraticShadowSchmidtFinite.exponential_cost",
+        "NativeQuadraticShadowSchmidtFinite.fixed_matrix_guard",
+        "NativeQuadraticShadowSchmidtFinite.hall_mass"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeRawPrefixGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-651"
+      ],
+      "old_sha256": "319a2108a49e133d3f3a03564d6337bdd006d9ab75ae8bc45d8570d167a15b95",
+      "candidate_sha256": "8e4b0b76c2a40fa087cfd7c30de2932fc9e84f124bbde201c10e005a7011482b",
+      "original_prefix_exact": true,
+      "log_sha256": "fc1ba8eb963a90dfdd18b40165a9d1bc03c39dcba4d3aef906fe4216ed3f4eef",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.NativeRawPrefixGuard.fourDecay_tailSum": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeRawPrefixGuard.lastPulseDominates": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeRawPrefixGuard.integralCarry": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.NativeRawPrefixGuard.fourDecay_tailSum",
+        "Bgs.NativeRawPrefixGuard.integralCarry",
+        "Bgs.NativeRawPrefixGuard.lastPulseDominates"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeRotationMeetingGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-798"
+      ],
+      "old_sha256": "cddb98bfba67a706e7f3d49dd18ee3e1f807fe28419cac4f01d9f4dad3e642b7",
+      "candidate_sha256": "d1687e99e6dab6079f5f50450aeeab5ab339f188375b7277191a06ceb92ae18c",
+      "original_prefix_exact": true,
+      "log_sha256": "bebbcdd74b8ea6721593652a8e6c72bc61faa73c2afd98dba8740dbb3c4dfc17",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.NativeRotationMeetingGuard.translationDefect": [
+          "BGS.NativeRotationMeetingGuard.translationDefect"
+        ],
+        "BGS.NativeRotationMeetingGuard.truncatedExpLower": [
+          "BGS.NativeRotationMeetingGuard.truncatedExpLower"
+        ],
+        "BGS.NativeRotationMeetingGuard.compactGapNumerator": [
+          "BGS.NativeRotationMeetingGuard.compactGapNumerator"
+        ],
+        "BGS.NativeRotationMeetingGuard.abelGapNumerator": [
+          "BGS.NativeRotationMeetingGuard.abelGapNumerator"
+        ],
+        "BGS.NativeRotationMeetingGuard.separatedSineBandwidth": [
+          "BGS.NativeRotationMeetingGuard.separatedSineBandwidth"
+        ]
+      },
+      "expected_names": [
+        "BGS.NativeRotationMeetingGuard.abelGapNumerator",
+        "BGS.NativeRotationMeetingGuard.compactGapNumerator",
+        "BGS.NativeRotationMeetingGuard.separatedSineBandwidth",
+        "BGS.NativeRotationMeetingGuard.translationDefect",
+        "BGS.NativeRotationMeetingGuard.truncatedExpLower"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeRoughPositivePacketGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-742"
+      ],
+      "old_sha256": "9464dadbdabb27434883fce70a3c8e0d3237816aa102ced2ce9c7f73281aa929",
+      "candidate_sha256": "6369b5ec92987230f72fa9d2121e481f9267f1258550afa884609fa81532443c",
+      "original_prefix_exact": true,
+      "log_sha256": "1c3023675eb6d7cd031d9692e1766505b6adaa9c62186662bedb5e9739711752",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.RoughPositivePacket.perron": [
+          "Bgs.RoughPositivePacket.mul",
+          "Bgs.RoughPositivePacket.perron",
+          "Bgs.RoughPositivePacket.w2"
+        ],
+        "Bgs.RoughPositivePacket.seam_cross": [
+          "Bgs.RoughPositivePacket.seam_cross"
+        ],
+        "Bgs.RoughPositivePacket.bernoulli_covariance": [
+          "sorryAx",
+          "Bgs.RoughPositivePacket.bernoulli_covariance"
+        ]
+      },
+      "expected_names": [
+        "Bgs.RoughPositivePacket.bernoulli_covariance",
+        "Bgs.RoughPositivePacket.perron",
+        "Bgs.RoughPositivePacket.seam_cross"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeSevenCodeGrammar.lean",
+      "claim_file_links": [
+        "BGS-TRACE-800"
+      ],
+      "old_sha256": "4bc7567b1c5d34b3008468e8b0838f564e1e756ed3f3877f649c3fd147dbd708",
+      "candidate_sha256": "66d22679918d1e58a9de6bedb1558a34bc07094d7eb2351575cf2d708d3d022d",
+      "original_prefix_exact": true,
+      "log_sha256": "59a21d6d0e48ac8400f6adb26523b2e4880e29da219656dc9838df94f89c8bb7",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.NativeSevenCodeGrammar.tripleNextLocal": [
+          "BGS.NativeSevenCodeGrammar.LeftStep",
+          "BGS.NativeSevenCodeGrammar.tripleNextLocal"
+        ],
+        "BGS.NativeSevenCodeGrammar.tripleNext": [
+          "BGS.NativeSevenCodeGrammar.LeftStep",
+          "BGS.NativeSevenCodeGrammar.tripleNext"
+        ],
+        "BGS.NativeSevenCodeGrammar.triplePrevLocal": [
+          "BGS.NativeSevenCodeGrammar.LeftStep",
+          "BGS.NativeSevenCodeGrammar.triplePrevLocal"
+        ],
+        "BGS.NativeSevenCodeGrammar.triplePrev": [
+          "BGS.NativeSevenCodeGrammar.LeftStep",
+          "BGS.NativeSevenCodeGrammar.triplePrev"
+        ],
+        "BGS.NativeSevenCodeGrammar.anchoredBilateral": [
+          "BGS.NativeSevenCodeGrammar.LeftStep",
+          "BGS.NativeSevenCodeGrammar.anchoredBilateral"
+        ],
+        "BGS.NativeSevenCodeGrammar.mixedAnchors": [
+          "sorryAx",
+          "BGS.NativeSevenCodeGrammar.mixedAnchors"
+        ],
+        "BGS.NativeSevenCodeGrammar.mixedIsThreePeriodic": [
+          "sorryAx",
+          "BGS.NativeSevenCodeGrammar.mixedIsThreePeriodic"
+        ],
+        "BGS.NativeSevenCodeGrammar.noMixed": [
+          "sorryAx",
+          "BGS.NativeSevenCodeGrammar.noMixed"
+        ],
+        "BGS.NativeSevenCodeGrammar.classify": [
+          "sorryAx",
+          "BGS.NativeSevenCodeGrammar.classify"
+        ]
+      },
+      "expected_names": [
+        "BGS.NativeSevenCodeGrammar.anchoredBilateral",
+        "BGS.NativeSevenCodeGrammar.classify",
+        "BGS.NativeSevenCodeGrammar.mixedAnchors",
+        "BGS.NativeSevenCodeGrammar.mixedIsThreePeriodic",
+        "BGS.NativeSevenCodeGrammar.noMixed",
+        "BGS.NativeSevenCodeGrammar.tripleNext",
+        "BGS.NativeSevenCodeGrammar.tripleNextLocal",
+        "BGS.NativeSevenCodeGrammar.triplePrev",
+        "BGS.NativeSevenCodeGrammar.triplePrevLocal"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeShadowedSchmidtPellFinite.lean",
+      "claim_file_links": [
+        "BGS-TRACE-1822"
+      ],
+      "old_sha256": "80e6e01823fd2259b871fa772009d94791cc6a830476f09bd6753a545f5fdb94",
+      "candidate_sha256": "40ea9a9ff638eda52760544089d4b0f03b2fca783be046f904da7220dfdddf0c",
+      "original_prefix_exact": true,
+      "log_sha256": "ba5e5eead3635d5e83a2f8347cbb490c6db1e0ba3280d49b9d2e545e3c1cbcfb",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "NativeShadowedSchmidtPellFinite.pell_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "NativeShadowedSchmidtPellFinite.pell_factor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "NativeShadowedSchmidtPellFinite.composed_x": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "NativeShadowedSchmidtPellFinite.composed_y": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "NativeShadowedSchmidtPellFinite.assigned_cycle_budget": [
+          "propext",
+          "Quot.sound"
+        ],
+        "NativeShadowedSchmidtPellFinite.nonzero_norm": [
+          "propext",
+          "Quot.sound"
+        ],
+        "NativeShadowedSchmidtPellFinite.noalias_integer": [
+          "propext",
+          "Quot.sound"
+        ],
+        "NativeShadowedSchmidtPellFinite.inverse_power_margin": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "NativeShadowedSchmidtPellFinite.assigned_cycle_budget",
+        "NativeShadowedSchmidtPellFinite.composed_x",
+        "NativeShadowedSchmidtPellFinite.composed_y",
+        "NativeShadowedSchmidtPellFinite.inverse_power_margin",
+        "NativeShadowedSchmidtPellFinite.noalias_integer",
+        "NativeShadowedSchmidtPellFinite.nonzero_norm",
+        "NativeShadowedSchmidtPellFinite.pell_factor",
+        "NativeShadowedSchmidtPellFinite.pell_step"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeShortImbalanceSignedSectorGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-791"
+      ],
+      "old_sha256": "fe6c9153f90e75d6ced2062db685c1a08b67b7aa8f1c69ae4fe209e0242ee942",
+      "candidate_sha256": "faa20b547861142bbc1b4c6d124fccbaf38dd157d41b81434c356624c097a8c4",
+      "original_prefix_exact": true,
+      "log_sha256": "23eb761c748de3612a71c756432eea9f1e24f40b4cd09df2d09c8b142bfd0855",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.NativeShortImbalanceSignedSectorGuard.fixedSectorExceedsCUECorrection": [
+          "BGS.NativeShortImbalanceSignedSectorGuard.fixedSectorExceedsCUECorrection"
+        ],
+        "BGS.NativeShortImbalanceSignedSectorGuard.conditionalExteriorPositive": [
+          "BGS.NativeShortImbalanceSignedSectorGuard.conditionalExteriorPositive"
+        ],
+        "BGS.NativeShortImbalanceSignedSectorGuard.jointExteriorThreshold": [
+          "BGS.NativeShortImbalanceSignedSectorGuard.jointExteriorThreshold"
+        ]
+      },
+      "expected_names": [
+        "BGS.NativeShortImbalanceSignedSectorGuard.conditionalExteriorPositive",
+        "BGS.NativeShortImbalanceSignedSectorGuard.fixedSectorExceedsCUECorrection",
+        "BGS.NativeShortImbalanceSignedSectorGuard.jointExteriorThreshold"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeSqueezedAffinePacketGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-788"
+      ],
+      "old_sha256": "79f23c8c4457ffb0905b539c3bc37f306e9d3c030093e81231c363b7a6ae69fd",
+      "candidate_sha256": "d0741dc30722526eeb9eb7b70f33d80bda5d2fb64ebb321cc279f6879d0bb81c",
+      "original_prefix_exact": true,
+      "log_sha256": "007a56b1ab7abc32ca5bbc2733bcc8d086d335435857347c1132cb715ab54d84",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.NativeSqueezedAffinePacketGuard.alias_phase": [
+          "BGS.NativeSqueezedAffinePacketGuard.alias_phase"
+        ],
+        "BGS.NativeSqueezedAffinePacketGuard.alias_sign_difference_even": [
+          "BGS.NativeSqueezedAffinePacketGuard.alias_sign_difference_even"
+        ],
+        "BGS.NativeSqueezedAffinePacketGuard.affine_recentering_mod_two": [
+          "BGS.NativeSqueezedAffinePacketGuard.affine_recentering_mod_two",
+          "BGS.NativeSqueezedAffinePacketGuard.recenteringCheck"
+        ]
+      },
+      "expected_names": [
+        "BGS.NativeSqueezedAffinePacketGuard.affine_recentering_mod_two",
+        "BGS.NativeSqueezedAffinePacketGuard.alias_phase",
+        "BGS.NativeSqueezedAffinePacketGuard.alias_sign_difference_even"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeSupercriticalMonitorLowerFinite.lean",
+      "claim_file_links": [
+        "BGS-TRACE-1820"
+      ],
+      "old_sha256": "6445169feac5259ff4e37845d0413bd46c307c823ca38a45d453fb1ace333265",
+      "candidate_sha256": "2829c75d1ab4474a07f59d5e209eb944a61b5d558b35292a63c68751b4c5a88a",
+      "original_prefix_exact": true,
+      "log_sha256": "eed6adce19e70af93ebfad4034e7eed2c8bfa3d027423858b662ace9dcbb6566",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "NativeSupercriticalMonitorLowerFinite.exact_margin": [],
+        "NativeSupercriticalMonitorLowerFinite.conditioning_forward_prefix": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "NativeSupercriticalMonitorLowerFinite.conditioning_inverse_prefix": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "NativeSupercriticalMonitorLowerFinite.half_retained": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "NativeSupercriticalMonitorLowerFinite.positive_rank_budget": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "NativeSupercriticalMonitorLowerFinite.conditioning_forward_prefix",
+        "NativeSupercriticalMonitorLowerFinite.conditioning_inverse_prefix",
+        "NativeSupercriticalMonitorLowerFinite.exact_margin",
+        "NativeSupercriticalMonitorLowerFinite.half_retained",
+        "NativeSupercriticalMonitorLowerFinite.positive_rank_budget"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeUncenteredDeckGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-741"
+      ],
+      "old_sha256": "ded71d55385c3d869adf736e8b78a472f2bc149e784378811b8ac6083aaf79dd",
+      "candidate_sha256": "45d8bbb0017f5bc2febbc02f3960ed04713d70d89b803672490da09f81be9f20",
+      "original_prefix_exact": true,
+      "log_sha256": "8198b5b020c1df6059ba57ff4bff51c1c337718ed40c97d5a5ed0ea993fd8d42",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.UncenteredDeck.coordinate_change": [
+          "Bgs.UncenteredDeck.coordinate_change",
+          "Bgs.UncenteredDeck.dualCat"
+        ],
+        "Bgs.UncenteredDeck.uncentered_step": [
+          "Bgs.UncenteredDeck.mul",
+          "Bgs.UncenteredDeck.uncentered_step"
+        ],
+        "Bgs.UncenteredDeck.edge_gauge": [
+          "sorryAx",
+          "Bgs.UncenteredDeck.edge_gauge"
+        ],
+        "Bgs.UncenteredDeck.zero_small_multiple": [
+          "Bgs.UncenteredDeck.zero_small_multiple"
+        ]
+      },
+      "expected_names": [
+        "Bgs.UncenteredDeck.coordinate_change",
+        "Bgs.UncenteredDeck.edge_gauge",
+        "Bgs.UncenteredDeck.uncentered_step",
+        "Bgs.UncenteredDeck.zero_small_multiple"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeUnmarkedDeckGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-740"
+      ],
+      "old_sha256": "73aec67c0467c972fdd15f71c86c0e515eb365da82f722e91dcf782369d8ab62",
+      "candidate_sha256": "bc7db1ad1ad8fdaf9f2728a7352fe3e6d0eb67af39cc145db2239b54297325f9",
+      "original_prefix_exact": true,
+      "log_sha256": "1287a9dd24db1ca8876707a71e6dc3d029b07c8fffc08c561e9863b660d5de1b",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "Bgs.UnmarkedDeck.deficit": [
+          "Bgs.UnmarkedDeck.deficit"
+        ],
+        "Bgs.UnmarkedDeck.correlation": [
+          "sorryAx",
+          "Bgs.UnmarkedDeck.correlation"
+        ],
+        "Bgs.UnmarkedDeck.chart": [
+          "Bgs.UnmarkedDeck.chart"
+        ],
+        "Bgs.UnmarkedDeck.growing_square": [
+          "sorryAx",
+          "Bgs.UnmarkedDeck.growing_square"
+        ],
+        "Bgs.UnmarkedDeck.annulus_budget": [
+          "Bgs.UnmarkedDeck.annulus_budget"
+        ],
+        "Bgs.UnmarkedDeck.packet_exponent": [
+          "Bgs.UnmarkedDeck.packet_exponent"
+        ]
+      },
+      "expected_names": [
+        "Bgs.UnmarkedDeck.annulus_budget",
+        "Bgs.UnmarkedDeck.chart",
+        "Bgs.UnmarkedDeck.correlation",
+        "Bgs.UnmarkedDeck.deficit",
+        "Bgs.UnmarkedDeck.growing_square",
+        "Bgs.UnmarkedDeck.packet_exponent"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeVarianceBandGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-796"
+      ],
+      "old_sha256": "4f5babb335e10019de7bd45768b7a8cb4103b9f8e56076aaa555b4bd2a701feb",
+      "candidate_sha256": "cd764c32da94af7670e96f40dec94e186a3da879190698136b643ba242777221",
+      "original_prefix_exact": true,
+      "log_sha256": "209e417c1b834acb180c554cdf60741d141af27a92dcdb211a18c52c6b2a41df",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.NativeVarianceBandGuard.derivativeVariation": [
+          "BGS.NativeVarianceBandGuard.derivativeVariation"
+        ],
+        "BGS.NativeVarianceBandGuard.mergedVariation": [
+          "BGS.NativeVarianceBandGuard.mergedVariation"
+        ],
+        "BGS.NativeVarianceBandGuard.orderedHalfBudget": [
+          "BGS.NativeVarianceBandGuard.orderedHalfBudget"
+        ],
+        "BGS.NativeVarianceBandGuard.noTangentCost": [
+          "BGS.NativeVarianceBandGuard.noTangentCost"
+        ]
+      },
+      "expected_names": [
+        "BGS.NativeVarianceBandGuard.derivativeVariation",
+        "BGS.NativeVarianceBandGuard.mergedVariation",
+        "BGS.NativeVarianceBandGuard.noTangentCost",
+        "BGS.NativeVarianceBandGuard.orderedHalfBudget"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeVirtualExchangeGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-792"
+      ],
+      "old_sha256": "6313026cfbe0b51d67418ac5b75c631926d659949ad069f60fa9edf68ed69785",
+      "candidate_sha256": "e4d0e398a0fb3b34bf6a7880bd115925801bf0ba0c913f9e46a7417cd837fd76",
+      "original_prefix_exact": true,
+      "log_sha256": "2c527a9cc3e7f8fa8448345721bf125e86a8f9487cc91b89054b4c09a129909f",
+      "exit": 1,
+      "verified": false,
+      "prints": {
+        "BGS.NativeVirtualExchangeGuard.signedTwoCellExponent": [
+          "BGS.NativeVirtualExchangeGuard.signedTwoCellExponent"
+        ],
+        "BGS.NativeVirtualExchangeGuard.maximumRankCost": [
+          "BGS.NativeVirtualExchangeGuard.maximumRankCost"
+        ],
+        "BGS.NativeVirtualExchangeGuard.physicalErrorMargin": [
+          "BGS.NativeVirtualExchangeGuard.physicalErrorMargin"
+        ],
+        "BGS.NativeVirtualExchangeGuard.reciprocalMultiplierFloor": [
+          "BGS.NativeVirtualExchangeGuard.reciprocalMultiplierFloor"
+        ],
+        "BGS.NativeVirtualExchangeGuard.twoCycleCoboundary": [
+          "BGS.NativeVirtualExchangeGuard.twoCycleCoboundary"
+        ],
+        "BGS.NativeVirtualExchangeGuard.threeCycleCoboundary": [
+          "BGS.NativeVirtualExchangeGuard.threeCycleCoboundary"
+        ]
+      },
+      "expected_names": [
+        "BGS.NativeVirtualExchangeGuard.maximumRankCost",
+        "BGS.NativeVirtualExchangeGuard.physicalErrorMargin",
+        "BGS.NativeVirtualExchangeGuard.reciprocalMultiplierFloor",
+        "BGS.NativeVirtualExchangeGuard.signedTwoCellExponent",
+        "BGS.NativeVirtualExchangeGuard.threeCycleCoboundary",
+        "BGS.NativeVirtualExchangeGuard.twoCycleCoboundary"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeWeylCrossConeGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-752"
+      ],
+      "old_sha256": "e765cc161d7e52f25f5b2f98774ce23a7355c9a0204c9379f90088a27f55b521",
+      "candidate_sha256": "d5db6a50469e868d373d849e53521e9e019ac7cef69f9e25f0f789a6c76b1b24",
+      "original_prefix_exact": true,
+      "log_sha256": "68c22ba4e5768f9ca96c5bbb65570de416407c264626fc442325c186e036e7f6",
+      "exit": 1,
+      "verified": false,
+      "prints": {},
+      "expected_names": [
+        "Bgs.NativeWeylCrossConeGuard.backwardStart",
+        "Bgs.NativeWeylCrossConeGuard.backwardStep",
+        "Bgs.NativeWeylCrossConeGuard.centeredUnique",
+        "Bgs.NativeWeylCrossConeGuard.countDensity",
+        "Bgs.NativeWeylCrossConeGuard.countEstimate",
+        "Bgs.NativeWeylCrossConeGuard.disjoint",
+        "Bgs.NativeWeylCrossConeGuard.enters",
+        "Bgs.NativeWeylCrossConeGuard.forcingMargins",
+        "Bgs.NativeWeylCrossConeGuard.geometricMargins",
+        "Bgs.NativeWeylCrossConeGuard.horizontalInside",
+        "Bgs.NativeWeylCrossConeGuard.linearCover",
+        "Bgs.NativeWeylCrossConeGuard.noBackwardReturn",
+        "Bgs.NativeWeylCrossConeGuard.noForwardReturn",
+        "Bgs.NativeWeylCrossConeGuard.noWrap",
+        "Bgs.NativeWeylCrossConeGuard.radiusBound",
+        "Bgs.NativeWeylCrossConeGuard.shellBound",
+        "Bgs.NativeWeylCrossConeGuard.shellBudget",
+        "Bgs.NativeWeylCrossConeGuard.shellExact",
+        "Bgs.NativeWeylCrossConeGuard.stays",
+        "Bgs.NativeWeylCrossConeGuard.verticalInside",
+        "Bgs.NativeWeylCrossConeGuard.widerCover",
+        "Bgs.NativeWeylCrossConeGuard.widerFirstReturn",
+        "Bgs.NativeWeylCrossConeGuard.widerMargins",
+        "Bgs.NativeWeylCrossConeGuard.widerNoBackwardReturn",
+        "Bgs.NativeWeylCrossConeGuard.widerNoForwardReturn"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/PellGapPlateau.lean",
+      "claim_file_links": [
+        "BGS-TRACE-376"
+      ],
+      "old_sha256": "0587c58e8dc98d72336751a0beab34c9d8603578553ca936f8b88fc48845000a",
+      "candidate_sha256": "6ee8f8f8248acebf105ef59b873b70be5efefe34d811538bd3c2d7e2f8c6a1bb",
+      "original_prefix_exact": true,
+      "log_sha256": "3c735ca505252df0ff397c04abe28a0f473267ad64c7f9bc18fa8c7b2e9393ac",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.PellGapPlateau.dimension": [],
+        "Bgs.PellGapPlateau.raw_mod_eight": [],
+        "Bgs.PellGapPlateau.narrow_clock": [],
+        "Bgs.PellGapPlateau.hit_width_bound": [],
+        "Bgs.PellGapPlateau.smallest_rank_bound": [],
+        "Bgs.PellGapPlateau.largest_proper_kernel": [],
+        "Bgs.PellGapPlateau.kernel_mass": [],
+        "Bgs.PellGapPlateau.exact_count": [],
+        "Bgs.PellGapPlateau.divisors_complete": [],
+        "Bgs.PellGapPlateau.cycle_fixed_masses": [],
+        "Bgs.PellGapPlateau.total_rank": [],
+        "Bgs.PellGapPlateau.minimum_rank": [],
+        "Bgs.PellGapPlateau.rank_pair_check": [],
+        "Bgs.PellGapPlateau.rank_triple_check": []
+      },
+      "expected_names": [
+        "Bgs.PellGapPlateau.cycle_fixed_masses",
+        "Bgs.PellGapPlateau.dimension",
+        "Bgs.PellGapPlateau.divisors_complete",
+        "Bgs.PellGapPlateau.exact_count",
+        "Bgs.PellGapPlateau.hit_width_bound",
+        "Bgs.PellGapPlateau.kernel_mass",
+        "Bgs.PellGapPlateau.largest_proper_kernel",
+        "Bgs.PellGapPlateau.minimum_rank",
+        "Bgs.PellGapPlateau.narrow_clock",
+        "Bgs.PellGapPlateau.rank_pair_check",
+        "Bgs.PellGapPlateau.rank_triple_check",
+        "Bgs.PellGapPlateau.raw_mod_eight",
+        "Bgs.PellGapPlateau.smallest_rank_bound",
+        "Bgs.PellGapPlateau.total_rank"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/PulseMeshGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-711"
+      ],
+      "old_sha256": "99a330a9bedcb25addb96345cef867b1cb0a269aacdccaf1dd2473da2c1b0c38",
+      "candidate_sha256": "6217b9467dc5b6ba4a7a3f5d5f32e3102949b290e0747f85ce2b4bc5e63fb090",
+      "original_prefix_exact": true,
+      "log_sha256": "c21c4eead2fe250812a722e01d69f290ab2747880c2ae073e0c777ccbae10159",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.PulseMeshGuard.mixed_quadratic": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.PulseMeshGuard.inverse_mesh_first": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.PulseMeshGuard.inverse_mesh_second": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.PulseMeshGuard.inverse_mesh_first",
+        "Bgs.PulseMeshGuard.inverse_mesh_second",
+        "Bgs.PulseMeshGuard.mixed_quadratic"
+      ]
+    },
+    {
+      "path": "formalization/Bgs/TranslatedRampGuard.lean",
+      "claim_file_links": [
+        "BGS-TRACE-695"
+      ],
+      "old_sha256": "a50cd52e960e04bec189bd905f2e4e9f26b84324992df5ac96b2295bfb7ef551",
+      "candidate_sha256": "773604160d6efd5406b18557d3d1f99abf733f647dc62ee42e7451568dbf8aa6",
+      "original_prefix_exact": true,
+      "log_sha256": "6949861250805c12ef377d041fb8de71c1097612e1f55dae6e90d82456b57884",
+      "exit": 0,
+      "verified": true,
+      "prints": {
+        "Bgs.TranslatedRampGuard.long_segment_margin": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.TranslatedRampGuard.strict_negative_complement": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "expected_names": [
+        "Bgs.TranslatedRampGuard.long_segment_margin",
+        "Bgs.TranslatedRampGuard.strict_negative_complement"
+      ]
+    }
+  ]
+}
