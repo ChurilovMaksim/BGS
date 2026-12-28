@@ -560,6 +560,14 @@ def audit_governance_surface() -> None:
         require_path(rel)
 
 def main() -> int:
+    # Reject undeclared external sources before the expensive registry checks.
+    # This is the same sealed-epoch gate used by the integration replay;
+    # the independent bibliographic metadata audit remains mandatory.
+    from wave2_integration_audit import check_external_epoch
+    try:
+        check_external_epoch(ROOT, load(ROOT / "record" / "claim_integration_epochs.json"))
+    except (RuntimeError, ValueError, KeyError, TypeError) as exc:
+        fail(f"external dependency epoch: {exc}")
     claims, claim_ids = audit_claims()
     audit_recent_frontier(claims)
     audit_ledger_consistency(claim_ids)

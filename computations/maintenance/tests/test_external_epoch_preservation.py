@@ -247,6 +247,17 @@ class ExternalEpochPreservation(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError,'.'):
                 check_external_epoch(root,epoch)
 
+    def test_scientific_registry_rejects_bad_epoch_before_expensive_audit(self):
+        from unittest.mock import patch
+        import scientific_registry_audit as audit
+        with patch.object(audit, 'load', return_value={}), \
+             patch('wave2_integration_audit.check_external_epoch',
+                   side_effect=RuntimeError('undeclared external dependency')), \
+             patch.object(audit, 'audit_claims') as expensive:
+            with self.assertRaisesRegex(SystemExit, 'external dependency epoch'):
+                audit.main()
+            expensive.assert_not_called()
+
 
 if __name__=='__main__':
     unittest.main()
