@@ -1,0 +1,222 @@
+{
+  "claim": "BGS-TRACE-2118",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "With the higher digits maximally mixed, the true reduced channel mixes at typical Heisenberg clocks. The polynomial register size is for the mean-square estimate with input fixed before averaging (and for the smooth Hilbert–Schmidt mean), not a polynomial-dimensional diamond bound. Individual-clock diamond convergence follows for K³=o(log N); the smooth mean allows K=o(log N). No unweighted scalar limit follows.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/physical_heisenberg_low_digit_quantum_channel_and_all_coset_mixing.md",
+      "sha256": "fa8f118d38f33252f55c356018a0b91e5c1c12220c035038fbf9060ef3f84ef6"
+    },
+    {
+      "path": "mathematics/fixed-map/physical_polynomial_digit_channel_by_neutral_cone_large_sieve.md",
+      "sha256": "31ac09511d1a2636145b3509877808c6c323a4699160aa65e02b32d85b150147"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_physical_low_digit_channel_and_cosets_strict.py",
+      "sha256": "47492291d7a174665ec9c6e57936a50bfd7a794096421d2b27905f6acd320ad4",
+      "local_module_sha256": {
+        "computations/verification/verify_positive_weyl_full_pin_frame.py": "af84d1685c37b44cb74cfaaeb3df85ffcd64ba396e16c7e3c7f99911d8adc205"
+      },
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: signed channel/eigenframe/ancilla controls 205 ; complete adaptive-coset/finite Parseval guards 46416 ; verified full-dimension, classical identity, and sharp square-root dimension boundaries\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "962894546e62b485b995f448951e4c7870f3c15410a29f9e858d4637c6cf5073",
+          "output_bytes": 198
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_independent_heisenberg_low_digit_channel.py",
+      "sha256": "ad2b5da6621600aaf272d2795ea0ae64c80a5d8f2d0a16a8f8eb6425c10a66d8",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"checks\": {\n    \"all_ancilla_schatten_bound_on_rank_one_inputs\": 150,\n    \"all_cosets_one_common_low_digit_variation\": 1276,\n    \"digit_matrix_unit_in_no_carry_weyl_span\": 34,\n    \"mixed_env_partial_trace_exact_supermatrix_column\": 136,\n    \"physical_weyl_parseval_normalization\": 8,\n    \"postclock_adaptive_supremum\": 4,\n    \"scalar_removed_on_both_sides\": 8,\n    \"translated_fejer_polarized_measure_sign_exact\": 9,\n    \"two_sided_tracefree_compression\": 8\n  },\n  \"scope\": \"Finite native physical digit channels and all N=9 subgroup effects, not a spectral pin bound.\"\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "af397fb65da2ae5a60f2f4f3d4a95329fe90d97842958588aaebcc89755a8a2d",
+          "output_bytes": 576
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/LowDigitHeisenbergTransportFinite.lean",
+      "sha256": "06590c2d5414c2471719162d8c567ae3f0790e9550bbbf417cf07ae44f8a9081",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 75320,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "computations/verification/verify_polynomial_digit_time_sieve.py",
+      "sha256": "bc1de752d042eae99afc2bcc0320fa4bdba9b57f90c82b7ee51fbefc8817fbc9",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: 243 noncommuting spectral projection/time unitary sieves; worst observed ratio 2.6010735; 6 adaptive-input guards; 5656693 true digit carrier/conic and reference tests\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "dbe1dde72d1e1e4b29f1e6a48f2ee8261091c1bc5c6bf2814ce63473e8bcacfe",
+          "output_bytes": 174
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_independent_rank_free_operator_sieve.py",
+      "sha256": "ade3b0d486c4c0455ed2548e727a79449d37a78c1f671e44da286699b28838c9",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"checks\": {\n    \"adjoint_synthesis_exact_rank_free\": 108,\n    \"finite_all_arc_sieve_not_entrywise\": 108,\n    \"neutral_physical_line_has_exact_unit_endpoint_weights\": 146,\n    \"nonpositive_de_la_Vallee_Poussin_reproduces_each_channel\": 144,\n    \"supremum_inside_clock_average_is_not_allowed\": 3,\n    \"true_shifted_time_operator_unitary_conjugacy\": 72,\n    \"untouched_reference_hilbert_bound\": 9,\n    \"vector_Cauchy_uses_absolute_kernel\": 144\n  },\n  \"scope\": \"Finite rank-free synthesis, actual neutral line arithmetic, and correlated-reference controls\"\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "1a6c23a6c44bc91536ddce5710d906d801caa29d5445523e03f66dc36bada6d8",
+          "output_bytes": 559
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/PolynomialDigitNeutralSieveFinite.lean",
+      "sha256": "16dc35dc5ec58b06dfd7ebf8ca18c3ce4a8f61b954ff40f9443a37f1821c51af",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 61928,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

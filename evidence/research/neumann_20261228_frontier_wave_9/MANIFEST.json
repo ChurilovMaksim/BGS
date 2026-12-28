@@ -1,0 +1,221 @@
+{
+  "schema": "bgs-reviewed-evidence-manifest-v1",
+  "base_commit": "39844366e27c7fe54a6dc8ea79860e6d67e745b9",
+  "base_tree": "7567b30d20a860bdbce5755962ed359e0756f963",
+  "approved_freeze_sha256": "389bf86e196b6c6212177672a8dd946440e7ce9d6675ebeb249a95cc25dc4d64",
+  "claim_ids": [
+    "BGS-TRACE-2121",
+    "BGS-TRACE-2122"
+  ],
+  "canonical_append_sha256": "b565718c2cb9b2df677db91378cb74a53525d721fab005849a23f1d42f72acdb",
+  "files": [
+    {
+      "path": "computations/verification/verify_holonomy_hs_gap_and_sparse_library_independent.py",
+      "sha256": "51a0262767a980c9ed6fef2f44a9f08996b9acc968c3abc8c6eeed1c9cb6f2cb"
+    },
+    {
+      "path": "computations/verification/verify_hs_expander_independent.py",
+      "sha256": "002370cc9bc7dbabf5cb97e7ca0ccded895024000ce5b7b58bf9cb1eed96368d"
+    },
+    {
+      "path": "computations/verification/verify_independent_near_critical_holonomy_box.py",
+      "sha256": "a61763fdb99e2a50cd9d8d2f4270eb92808d2cdd54ee325f6c3493ada6f71a04"
+    },
+    {
+      "path": "computations/verification/verify_near_critical_holonomy_hs_gap_and_log_library.py",
+      "sha256": "89862c95e3fd5a9337f4f2276d327c3265b85e75dd1c52dddb7aac0a15dd6164"
+    },
+    {
+      "path": "computations/verification/verify_near_critical_holonomy_independent.py",
+      "sha256": "39bad40352a6036b6986c93217f183fabcba26ec4cdbc2848da81af23f759b5c"
+    },
+    {
+      "path": "computations/verification/verify_near_critical_ordinary_holonomy_box_depolarization.py",
+      "sha256": "f42b117ea8f29a62055e607245e0fd6c33a88a14ed14ffaab3c36382643654ac"
+    },
+    {
+      "path": "computations/verification/verify_uniform_holonomy_box_dual_twirl_independent.py",
+      "sha256": "ef923a10e7d53a4d5c483fc82c5854d764718201db9c81e02b024b2281c266bf"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/2121_independent_replays.json",
+      "sha256": "3b07d4a2dc134d1121f210ed1bca5c4b377c6aee8bfbaa1999c023f338284c01"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/2122_independent_replays.json",
+      "sha256": "58b2846077945228ef21f3e896bf3646b1b2c4e03d0921862f883b8909f4ecd6"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/README.md",
+      "sha256": "193575d7a39be3d78b1f9a7e61dd11e13d394085c8d0ba26b8b0935b5193948e"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/canonical_append_layout.json",
+      "sha256": "bb5d538780ed9e8e985c31ece2f8c25e4fb92d6c3b13aa27558d27de785ac2f1"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/canonical_render_sources.json",
+      "sha256": "8ccd29728d5ad32df4b3c3aafb5a19ebcc8ca439b9dacbc0ffde847fabdad1b6"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/inverse/holonomy_hs_gap_sparse_library_independent_audit.md",
+      "sha256": "2bacc322f5c5b654a87db063eb17f1d38660f154ed844768535d4ed3e58c0d6c"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/inverse/near_critical_holonomy_box_depolarizing_independent_audit.md",
+      "sha256": "bb03e87f582e230203effdc078ec05ffb2c3bf7712626b9710d31741e26fe078"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/primitive/independent_near_critical_holonomy_box_depolarization_audit.md",
+      "sha256": "48c7abc5ef7106fe74e4fa817c0f8bab5ad7d7ae07d1cc01e3ca74a92d0e13e5"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/spectral/independent_near_critical_holonomy_depolarization_audit.md",
+      "sha256": "8fb77f767762df20128aa6ed2f3fe0e7a2aac64597de2d92458b52d79ef4574d"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/spectral/independent_near_critical_holonomy_hs_gap_audit.md",
+      "sha256": "cc902c72d47279e375b42de77d7231e96b3f1dfcb841c44e8213c48726bc58e7"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/source_specific_gate_bindings.json",
+      "sha256": "65336efdeaa1372242fdd3ccecde5d45e5e8a0f2be6013cd7b08752567d5c1bf"
+    },
+    {
+      "path": "formalization/Bgs/NativeHolonomyHSGapLogLibraryFinite.lean",
+      "sha256": "1c2687a88390bcbc94c614f4c49121bdaa6e2cec0c689d0ba51dcb7752312cc0"
+    },
+    {
+      "path": "formalization/Bgs/NativeNearCriticalHolonomyBoxDepolarizationFinite.lean",
+      "sha256": "94debf27b0e32173992893f873993c3317ac6d1aac8c17e40b2a6316bb978325"
+    },
+    {
+      "path": "mathematics/fixed-map/native_near_critical_holonomy_hilbert_schmidt_gap_and_logarithmic_library.md",
+      "sha256": "d77a9a9c1063892580ca8617be4d5bf9a48b6b7a910a22d60e172acd16b2e921"
+    },
+    {
+      "path": "mathematics/fixed-map/native_near_critical_ordinary_holonomy_box_depolarization.md",
+      "sha256": "409f03747bedd6a9a13d096e0895624daf9028fd14eecca5827eb1de69f16578"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2121.md",
+      "sha256": "0de2870845ae4dc69151e7a9a9f117130e9e43192b61b6dc11859186ccbf06fc"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2122.md",
+      "sha256": "a3e1083b7e61503c3c05aed5f404deb10cbd578210afca0848d95308f89e4257"
+    }
+  ],
+  "independent_reviews": [
+    {
+      "claims": [
+        "BGS-TRACE-2121"
+      ],
+      "reviewer_id": "inverse_native",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_near_critical_ordinary_holonomy_box_depolarization.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/inverse/near_critical_holonomy_box_depolarizing_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2121"
+      ],
+      "reviewer_id": "primitive_force",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_near_critical_ordinary_holonomy_box_depolarization.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/primitive/independent_near_critical_holonomy_box_depolarization_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2121"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_near_critical_ordinary_holonomy_box_depolarization.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/spectral/independent_near_critical_holonomy_depolarization_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2121"
+      ],
+      "reviewer_id": "handoff_independent_integration",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "presentation",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_near_critical_ordinary_holonomy_box_depolarization.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/2121_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2122"
+      ],
+      "reviewer_id": "inverse_native",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_near_critical_holonomy_hilbert_schmidt_gap_and_logarithmic_library.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/inverse/holonomy_hs_gap_sparse_library_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2122"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_near_critical_holonomy_hilbert_schmidt_gap_and_logarithmic_library.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/reviews/spectral/independent_near_critical_holonomy_hs_gap_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2122"
+      ],
+      "reviewer_id": "handoff_independent_integration",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "presentation",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_near_critical_holonomy_hilbert_schmidt_gap_and_logarithmic_library.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_9/2122_independent_replays.json",
+      "result": "PASS"
+    }
+  ],
+  "scope": "The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged."
+}

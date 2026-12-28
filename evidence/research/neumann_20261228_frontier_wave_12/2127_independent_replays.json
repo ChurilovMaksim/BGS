@@ -1,0 +1,119 @@
+{
+  "claim": "BGS-TRACE-2127",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "After fixing the suffix of a true compatible winding code of almost full exponential entropy, factored complex phases on the independent prefix give arbitrary inverse powers for signed two-positive return operators and their ordinary trace witnesses. Fully joint phase choices instead obey a fixed inverse-power operator bound by forward/backward density mixing; tracing can cost N^2. Neither result evaluates the single zero-twist return, asserts a balanced unitary two-design, nor proves the BGS limit.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_geometric_code_same_positive_signed_trace_dephasing.md",
+      "sha256": "ae93b1c76d04ccb4203d288151dc1ecf0e6f5a41139b8189a35927809cdd1cdf"
+    },
+    {
+      "path": "mathematics/fixed-map/native_geometric_code_joint_phase_two_positive_two_sided_purity_dephasing.md",
+      "sha256": "15909bbde6b44355f5d46ce8454732fd4f67a07c9ca48fa7a8e7e4ce27cddc0d"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_geometric_code_positive_signed_and_joint_purity.py",
+      "sha256": "bc9cbaa30360ff67f4a98fdb5e9a656c117383a1ab2bae3044ae8f546d94c656",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"actual_two_clock_positive_operator_norm\": 0.1513800494538901, \"checks\": {\"actual_bare_common_gauge_reference\": 1, \"actual_bare_ordinary_half_metaplectic_covariance\": 9, \"actual_conditional_same_code_two_distinct_clock_injectivity\": 1, \"actual_same_positive_factorized_signed_two_clock_mean\": 1, \"actual_two_clock_compatible_integer_deck\": 162, \"adjoint_same_equal_rank_expansion_and_purity\": 72, \"arbitrary_joint_phase_two_independent_halves_exact_second_moment\": 24, \"chronological_pure_bare_same_positive_product_phase\": 81, \"direct_actual_chart_kick_linearization_tail\": 1, \"literal_finite_generator_absolute_cap\": 1, \"literal_nonzero_coupling_charted_return_unitary_with_certified_tail\": 162, \"ordinary_signed_product_trace_dimension_price\": 1, \"phase_uniform_bare_two_positive_prefix_blocks\": 2, \"resolved_literal_actual_nonzero_tau_two_clock_return\": 162, \"trace_one_density_purity_recursion_nonselfadjoint\": 72, \"true_balanced_integer_winding_code\": 81, \"true_operator_two_clock_prefix_replacement_and_no_phase_reweight_cost\": 1, \"two_sided_forward_backward_density_HS_trace_pairing\": 72}, \"max_actual_two_clock_prefix_error\": 2.256670609878021e-06, \"scope\": \"Literal nonzero-tau finite physical two-clock compatible code with rigorous kick Taylor error and exact Weyl phases; independent finite purity algebra. No asymptotic extrapolation or fixed-pin value.\", \"sources\": [\"ae93b1c76d04ccb4203d288151dc1ecf0e6f5a41139b8189a35927809cdd1cdf\", \"15909bbde6b44355f5d46ce8454732fd4f67a07c9ca48fa7a8e7e4ce27cddc0d\"]}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "a965abf58dec2cd8f7378a6effd1e5d4b7c0ce37b854f364cfd89d3278efa9d2",
+          "output_bytes": 1520
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_independent_geometric_positive_code_pulses.py",
+      "sha256": "d894c3c5b9ada7421c62d7f8068eb7d7a6f2940e8081c20a62a87fc47f9e28eb",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_literal_N41_infinite_loop_product_chronological_operator_error\": 48, \"arbitrary_joint_after_all_labels_versus_factorized_property\": 3, \"distinct_common_tuples_in_both_literal_odd_even_twist_return_quotients\": 6, \"exact_genuine_chronological_two_leaf_cross_phase_cancellation\": 48, \"exact_trace_and_Swap_are_different_same_positive_contractions\": 81, \"factorized_phase_prefix_uses_chronological_left_order\": 3, \"negative_reversing_Weyl_order_has_macroscopic_phase_in_genuine_code\": 1, \"two_sided_forward_backward_actual_probability_not_mean_amplitude\": 3, \"two_unequal_fixed_physical_charts_do_not_change_either_separate_trace\": 81}, \"max_genuine_chronological_bare_op_error_N41\": \"2.98339439903236e-5\", \"scope\": \"Genuine literal N41 two-leaf physical products with nonzero tau certified by Duhamel; odd/even quotient injection; independent noncommuting projected code prefix, conditional trace/swap and joint-phase split. Not an asymptotic integral or pin evaluation.\", \"sources\": {\"native_geometric_code_joint_phase_two_positive_two_sided_purity_dephasing.md\": \"15909bbde6b44355f5d46ce8454732fd4f67a07c9ca48fa7a8e7e4ce27cddc0d\", \"native_geometric_code_same_positive_signed_trace_dephasing.md\": \"ae93b1c76d04ccb4203d288151dc1ecf0e6f5a41139b8189a35927809cdd1cdf\"}}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "922dbb99ef706a9093ad9f388e84f50d05812f52ec327f9ef64b26b24f38a2dc",
+          "output_bytes": 1284
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeGeometricCodeTwoPositiveFinite.lean",
+      "sha256": "0174e11ee6c09e5a5605fa59b6f68e42e4180dae94a5a5866e43121a44231c8b",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 148992,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

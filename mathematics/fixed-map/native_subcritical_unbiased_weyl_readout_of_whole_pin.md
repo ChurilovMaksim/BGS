@@ -1,0 +1,49 @@
+# The whole actual pinned trace from subcritical, clock-dependent Weyl readouts
+
+Let $N=41^n\to\infty$, $U=e^{iN10^{-80}A_N}M_N$ be the literal zero-characteristic operator, $Q=\mathrm{Ad}\,U$ in normalized Hilbert--Schmidt space, and $W_s$ the ordinary Weyl basis, $s\in\Gamma_N=(\mathbb Z/N)^2$. Define $u_s(m)=\operatorname{tr}_N(W_s^*U^m)$, $c_v(m)=\operatorname{tr}_N(W_v^*U^mW_vU^{-m})$, for *any* integer clock. In particular $E_0(w)=\sum_m w_m|u_0(m)|^2$ is the **original unmasked pin**; the usual positive tent weights give $V_N$. Only the choice of which exact $c_v(m)$ to read is random. No physical kick, gauge, spectrum, or clock origin is randomized.
+
+**Actual nonidentity bound.** There is $C_\tau$ such that for every sufficiently large tower level
+\[
+ \max_{s\ne0}\|\Pi_{\mathrm{Fix}\,Q}W_s\|_{2,\mathrm{norm}}^2\le C_\tau/\log N,
+ \qquad \sup_{m\in\mathbb Z}\sum_{s\ne0}|u_s(m)|^4\le C_\tau/\log N.               \tag{1}
+\]
+The first bound in fact holds uniformly on individual adjoint eigenphases and, up to constants, on shrinking arcs of angular radius $c_\tau/\log N$. There is *no* such all-clock bound on $|u_0(m)|$; scalar contact is removed only in (1), not in the estimated readout.
+
+**Critical and below-critical complete readout.** In any translated interval of $D\le C_0N$ clocks, draw $K$ uniform Weyl labels $v_{mj}$ per clock, independently across different clocks and draws. Record the *genuine* real quantities $\Re c_{v_{mj}}(m)$, without division by an unknown transition amplitude. Then
+\[
+  \widehat E_0(w)=\sum_m w_m\,K^{-1}\sum_{j=1}^K \Re c_{v_{mj}}(m),\qquad
+  \mathbb E\widehat E_0(w)=E_0(w),\quad
+  \mathbb E|\widehat E_0(w)-E_0(w)|^2\le \frac{C_\tau}{K\log N}\sum_m|w_m|^2.       \tag{2}
+\]
+The estimator may have either sign; the tag coefficients themselves are nonnegative for nonnegative weights. It has no $8/3$ bias to subtract. At $K\asymp N$ the root-mean-square error for bounded weights is $O((\log N)^{-1/2})$. More strongly, for any fixed $0<\alpha<1$, $K=\lceil N/(\log N)^\alpha\rceil=o(N)$ gives rms $O((\log N)^{-(1-\alpha)/2})$. At this subcritical size the actual signed error tends to zero **almost surely along the whole tower**, simultaneously for all subintervals in the horizon and all clock weights with uniformly bounded sup norm and total variation. The random label choices do not have to be independent between tower levels. The same captures the *clock-indexed* full canonical measure against all those test functions, not its uncomputed limiting measure. This is $K$ physical tags **per clock** and $DK$ evaluations; the union of all distinct spatial tags need not have size $O(N)$. This is distinct from the critical *common positive Fourier mask* excess $8/3$ of the separate positive Weyl-frame result 892b74f2, and it does not evaluate these physical long-time observations from short-time data alone.
+
+## Proof of (1): genuine all-frequency stationary overlaps, not just fixed smooth labels
+
+Use centered $s=(k,c)$, $M(s)=|k|+|c|/\sqrt2$. Off the zero label, use the actual finite one-step conic column (2) of *A polynomial force floor for the full, unmodified native Heisenberg return* (a87fca6c): for small centered frequencies and physical $Q$, the sum of absolute low output entries weighted by $b(\beta)/b(\alpha)$ is at most a fixed $\rho<1$. The positive $b$ is its finite stable/neutral/unstable weight. We need that inequality only when $M(\alpha),M(\beta)\le N^{1/10}$, so $|k|,|k'|\le N/64$, $|c|,|c'|\le2N^{1/10}=o(N)$; in its proof the vertical size in (2) is any $H=o(N)$, not the much smaller threshold subsequently needed for its all-force excursion sum. No finite-to-classical substitution is made here.
+
+Fix any sufficiently small $0<\kappa<1/50$ for which TRACE1509 applies (Euclidean and centered $M$ cutoff constants can be absorbed by decreasing its exponent). For $0<M(s)\le N^\kappa$ define $B_j=8^jN^\kappa$, $P_j$ the projector onto $0<M\le B_j$. Take $J=\lfloor c\log N\rfloor$ with $c>0$ small enough that $B_J\le N^{1/10}$. For consecutive cutoffs the actual escaping matrix obeys
+\[
+   \|(I-P_{j+1}) Q P_j\|\le e^{-c' N^\kappa}.                         \tag{3}
+\]
+Indeed the scalar is exactly reducing. For $M(\alpha)\le B_j$ the lifted bare image has size at most $6B_j$. Every Lie insertion shifts by at most 9 in $M$. Centering can only decrease this norm; so leaving $B_{j+1}$ takes at least $2B_j/9$ insertions. The genuine bound (3) of a87fca6c bounds total order-$l$ column mass by $(2000\tau)^l\binom{l+\lceil16M(\alpha)\rceil+1}{l}$; on the relevant tail the upper index divided by $l$ is bounded by an absolute constant, and $2000\tau$ is microscopic. Summing its geometric tail and allowing any polynomial row/dimension factor gives (3) uniformly. Telescoping between true unitaries and orthogonal compressions up to $j\le J$ therefore changes the vector by at most $J e^{-c'N^\kappa}$. In the retained term the weighted column contraction applies at every step to the unrestricted intermediate label sum inside the nested boxes. In the $(s,s)$ entry the terminal and initial weights are the *same*, so there is no growing endpoint factor. Thus
+\[
+    |\langle W_s,Q^jW_s\rangle|\le\rho^j+J e^{-c'N^\kappa},\qquad 1\le j\le J.       \tag{4}
+\]
+Negative lags are its complex conjugate. For $M(s)>N^\kappa$ use directly the mixed ordinary high-Weyl row estimate in **TRACE1509**, with a possibly smaller exponent threshold such as $\kappa/2$ and positive $c,\gamma$ depending on it. This gives $|\langle W_s,Q^jW_s\rangle|\le C N^{-\gamma}$ for $1\le j\le\lfloor c\log N\rfloor$. Use the smaller of the two logarithmic horizons in (4) and here. Positivity of the unit-mass-at-its-center Fejér kernel $|J^{-1}\sum_{j=0}^{J-1}e^{ij(\omega-\theta)}|^2$ then bounds every corresponding atom, and up to an absolute factor the arc of radius $1/J$, by $C/J$: its nonconstant Fourier coefficients are bounded by $1/J$, while the finite return sum in either case has bounded absolute total. Taking $\theta=0$ gives the first assertion. Every $U^m$ is a unit vector fixed by $Q$, hence $|u_s(m)|^2\le\|\Pi_{\mathrm{Fix}\,Q}W_s\|^2$; Parseval $\sum_s|u_s(m)|^2=1$ gives the fourth-mass estimate. This diagonal consequence does not claim uniform mixing of the entire high-dimensional commutant.
+
+## Sampling the physical readout and tail bounds
+
+The exact Weyl expansion gives $c_v(m)=\sum_s|u_s(m)|^2e_N(\pm[v,s])$, where either consistent sign convention works. Orthogonality under uniform $v$ gives $\mathbb E\,c_v(m)=|u_0(m)|^2$ and $\mathbb E|c_v(m)-|u_0(m)|^2|^2=\sum_{s\ne0}|u_s(m)|^4$. Passing to real part cannot increase variance. Also $|c_v(m)|\le1$ either by its physical trace or the probability Fourier expansion. Independence across clocks and tags proves (2), including complex bounded $w$ by orthogonality of centered independent real random variables.
+
+For the simultaneously valid tower statement, order all draws in clock order and center the bounded real readouts, each divided by $K$. Their absolute bound is $2/K$ and their total variance $S^2\le C D/(K\log N)$. The elementary exponential-supermartingale maximal bound gives
+\[
+ \mathbb P\left(\max_{I'\text{ subinterval}}|\widehat E_0(1_{I'})-E_0(1_{I'})|>t\right)
+ \le 2\exp\left[-c\,\frac{t^2}{S^2+t/K}\right] .                     \tag{5}
+\]
+For completeness a bounded centered increment $Y$, $|Y|\le B$, satisfies $\mathbb E e^{aY}\le\exp[a^2\mathbb E Y^2/(2(1-aB/3))]$ for $0<a<3/B$ by the scalar exponential series ($l!\ge2\cdot3^{l-2}$ for $l\ge2$). Multiply the normalized exponentials as one traverses the list, use the first crossing of a cumulative sum and repeat for negative sign. Each interval difference is bounded by twice the largest absolute prefix; optimizing $a$ and absorbing constants gives (5). For any fixed $t>0$ and the subcritical choice in (2), the right side is at most $2\exp[-c_t n^{1-\alpha}]$, summable in $n$. Apply the first Borel--Cantelli lemma for a countable set $t\downarrow0$, then ordinary summation by parts for all bounded-variation weights at once. For example $t_n=A(\log n)^{1/2}n^{-(1-\alpha)/2}$ gives almost-sure error $O(t_n)$ for $A$ sufficiently large. None of these probabilities refers to possible randomness of the literal $V_N$.
+
+## Relation to critical affine box frames
+
+One may instead independently draw at each clock an orientation $B\in SL_2(\mathbb Z/N)$ and a uniform tag translation $t\in\Gamma_N$ for the genuine Fejér mask $D_B$ of 892b74f2. Average its translates by $\pm t$ to keep a real readout with nonnegative tag weights. The exact Fourier multiplier is $k_B(s)\cos(2\pi[t,s]/N)$ with $k_B(0)=1$. Conditional on $B$ the mean over the translate is exactly $|u_0(m)|^2$; its variance is bounded by $\sum_{s\ne0} k_B(s)^2 |u_s(m)|^4$ (real-part contraction of complex character orthogonality). For $Q=p^j<N/2$ the exact order average of 892b74f2 gives $\mathbb E_Bk_B(s)^2\le\mathbb E_Bk_B(s)\le Q^{-2}$ on nonzero $s$. Thus independent affine box choices across dates give (2)'s variance bound with $K=Q^2$ using $O(Q^2)$ tags per clock. In this block-correlated version the bound per clock is only $2$, not $2/K$, so (5) with its stronger $t/K$ tail and the summable almost-sure assertion are **not inferred** for one such box per clock. Likewise (2) cannot be asserted for a single global draw reused at all clocks: its second moment involves squares of the already summed $E_s$; all those energies are nonnegative and covariance does not cancel by clock independence.
+
+**Boundary at the fixed pin.** This is a quantitative phase-sensitive readout, unbiased all the way down to subcritical sample size and valid with no spectral crowding or trace bound premise. It is not a cheap algorithm for computing a late $c_v(m)$, not an asymptotic evaluation of the resulting sample average, and not a proof of $V_N\to8/3$ or of BGS.

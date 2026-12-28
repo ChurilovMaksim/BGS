@@ -1,0 +1,205 @@
+{
+  "claim": "BGS-TRACE-2121",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "Uniform counting in the entire winding square of radius R=floor(b_N N^K), K=1+10^(−62), for b_N→∞ of at most polynomial growth, gives asymptotically isotropic ordinary trace covariances for all bounded physical matrix tests. Its conjugation channel tends to the scalar depolarizer from operator norm to normalized trace norm. At fixed positive inflation the fraction of true windings almost commuting with both elementary Weyls is at most C(s+1/N)². No diamond norm, Hilbert–Schmidt Gram norm, single-twist trace, or microscopic BGS limit follows.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_near_critical_ordinary_holonomy_box_depolarization.md",
+      "sha256": "409f03747bedd6a9a13d096e0895624daf9028fd14eecca5827eb1de69f16578"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_near_critical_ordinary_holonomy_box_depolarization.py",
+      "sha256": "f42b117ea8f29a62055e607245e0fd6c33a88a14ed14ffaab3c36382643654ac",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_elementary_Weyl_two_generator_defect_identity\": 12, \"actual_finite_Weyl_central_anti_concentration_with_lit_perturb_margin\": 24, \"actual_nonzero_literal_winding_box_rigorous_covariance_and_channel_cap\": 4, \"complete_centered_Weyl_trace_covariance_mixed_matrices\": 48, \"even_native_period_grid_cardinal_exact\": 35, \"explicit_literal_stable_and_unstable_entire_operator_perturbation\": 1, \"fractional_chart_Dirichlet_twist_operator_against_dense_Weyl_mark\": 12, \"full_raw_Box_depolarization_closed_map_and_ordinary_test\": 4, \"genuine_physical_finite_Fourier_generator_norm_cap\": 1, \"integer_box_to_full_physical_window_bijection\": 4235, \"native_midpoint_stable_unstable_real_lift_both_signs\": 4235, \"negative_conjugating_the_wrong_cross_rail\": 12, \"negative_missing_normalized_matrix_trace\": 4, \"negative_one_rail_not_a_full_winding_box\": 4, \"negative_using_an_unrotated_scalar_midpoint_grid\": 3850, \"two_discrete_Dirichlet_Lebesgue_bounds\": 12, \"two_sided_Weyl_Paseval_signed_order_including_nonreal_factor\": 12}, \"scope\": \"Signed native midpoint and all-contraction frame controls; explicit Duhamel transfers exact bare single-box designs to literal physical finite levels. Not a finite numerical proof of the asymptotic or canonical value.\", \"source_sha256\": \"409f03747bedd6a9a13d096e0895624daf9028fd14eecca5827eb1de69f16578\", \"true_nonzero_literal_tau_finite_comparisons\": {\"15\": {\"literal_Sinf_to_normalized_S1_error\": 1.4e-75, \"literal_uniform_covariance_error\": 3.15e-73, \"max_actual_loop_op_error_from_its_phased_bare_Weyl\": 7e-76, \"radius\": 7}, \"41\": {\"literal_Sinf_to_normalized_S1_error\": 4e-75, \"literal_uniform_covariance_error\": 6.724e-72, \"max_actual_loop_op_error_from_its_phased_bare_Weyl\": 2e-75, \"radius\": 20}, \"5\": {\"literal_Sinf_to_normalized_S1_error\": 4e-76, \"literal_uniform_covariance_error\": 1e-74, \"max_actual_loop_op_error_from_its_phased_bare_Weyl\": 2e-76, \"radius\": 2}, \"9\": {\"literal_Sinf_to_normalized_S1_error\": 8e-76, \"literal_uniform_covariance_error\": 6.48e-74, \"max_actual_loop_op_error_from_its_phased_bare_Weyl\": 4e-76, \"radius\": 4}}}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "cb7dbf6bfb51734ac11630d0d9cb88cda2c5ab2bae2a36c234793b0343368c49",
+          "output_bytes": 2091
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_uniform_holonomy_box_dual_twirl_independent.py",
+      "sha256": "ef923a10e7d53a4d5c483fc82c5854d764718201db9c81e02b024b2281c266bf",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: independent complex dual-twirl and near-central frequency guards 1782 ; balanced true finite shift and grid reciprocity 490 ; fractional diagonal corridor norm checks 20 ; no scalar-pin inference\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "800867f60c47e683856d681b6be54cecb671e598d94e23e3e456efa14d438115",
+          "output_bytes": 202
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_independent_near_critical_holonomy_box.py",
+      "sha256": "a61763fdb99e2a50cd9d8d2f4270eb92808d2cdd54ee325f6c3493ada6f71a04",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"checks\": {\n    \"actual_elementary_two_commutator_mass_formula\": 12,\n    \"actual_parallelogram_winding_cardinality\": 52,\n    \"anti_centrality_from_coordinate_mass_bound\": 84,\n    \"crossed_normalized_twirl_orientation_not_adjoint_swap\": 60,\n    \"entropy_based_lower_horizon_cannot_reach_K\": 1,\n    \"even_middle_chart_exact_lattice_area\": 15,\n    \"exact_closed_box_inverse_integer_labels\": 5252,\n    \"fractional_interpolation_exact_physical_conjugations\": 25,\n    \"literal_prior_pressure_coefficient_interval\": 1,\n    \"logarithmic_1D_Dirichlet_tariff\": 25,\n    \"middle_shift_is_complete_compatible_twist\": 5252,\n    \"normalized_cross_fiber_HS_invariant\": 25,\n    \"operator_norm_tariff_l1_not_HS_dimension\": 25,\n    \"true_composite_Weyl_twirl\": 4,\n    \"true_unitary_holonomy_comparator_mass\": 12\n  },\n  \"scope\": \"Finite algebra and exact lattice chart guards of 409f; no actual scalar spectral limit asserted\"\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "4321abd21e273f2ee382b6d34a7e6a0a7581088e745a98dcbbe574ebf36ce3f0",
+          "output_bytes": 913
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_near_critical_holonomy_independent.py",
+      "sha256": "39bad40352a6036b6986c93217f183fabcba26ec4cdbc2848da81af23f759b5c",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"HS_scalar_mark_is_exact_under_fractional_modulation\": 60, \"actual_centered_two_one_phase_label_cardinality\": 49, \"actual_fractional_operator_multiplier_is_conjugation_sum\": 60, \"actual_inverse_maps_all_small_chart_twists_to_integers\": 3, \"actual_midpoint_inverse_integer\": 3, \"closed_inclusive_original_winding_square_exact_count\": 23, \"exact_balanced_midpoint_determinant_and_involution\": 3, \"fractional_Dirichlet_finite_modulation_inverse_DFT\": 30, \"genuine_centered_weyl_reps\": 6, \"literal_entropy_corridor_nondestructive_200_digit_margin\": 1, \"mixed_trace_frame_to_twirl_exact_Parseval_and_normalization\": 90, \"negative_polarization_wrong_matrix_order_detected\": 1, \"no_N_squared_loss_when_averaging_contraction_tests\": 90, \"nontrivial_even_period_axis_and_oblique_boxes\": 1, \"ordinary_board_scalar_orthogonality\": 5, \"sharp_count_area_endpoint_correction\": 23, \"true_complete_periodic_twist_grid\": 3, \"true_unitary_commutator_real_split\": 90, \"two_generator_and_one_generator_anti_concentration_controls\": 49, \"whole_true_parallelogram_has_no_missing_or_extra_twists\": 23}, \"exact_oblique_periodic_boxes\": 23, \"max_finite_Dirichlet_L1_over_log\": 0.9301843775854121, \"scope\": \"Exact midpoint compatible grids, ordinary finite Weyl matrices and algebraic channel tests, no simulation of near-critical asymptotic or fixed-twist plateau.\", \"source_sha256\": \"409f03747bedd6a9a13d096e0895624daf9028fd14eecca5827eb1de69f16578\", \"wrong_twirl_matrix_order_rejected\": 90}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "3d35fad25f93c0fb2367cd606fcd9d6e1e57fcb12d22b632ce2d9dc64dc8fbf9",
+          "output_bytes": 1480
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeNearCriticalHolonomyBoxDepolarizationFinite.lean",
+      "sha256": "94debf27b0e32173992893f873993c3317ac6d1aac8c17e40b2a6316bb978325",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 198296,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

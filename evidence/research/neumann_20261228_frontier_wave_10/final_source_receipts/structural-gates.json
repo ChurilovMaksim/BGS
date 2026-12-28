@@ -1,0 +1,183 @@
+{
+  "tree": "930b2fb2fd8a884ac029d76c948a61129d2efe5c",
+  "gate_checks": [
+    {
+      "name": "scientific",
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 11.1,
+      "output_sha256": "56d7dca4b6c00bbbe8fb2f0b6d0ef78ab6abbc701a16174c7300f762cf607b2c",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "computations/verification/scientific_registry_audit.py"
+      ]
+    },
+    {
+      "name": "metadata",
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 5.1,
+      "output_sha256": "6d6e50283c0d73d1ab84bbdfc0992e90d07815a4bb094fc198e1b06d692536d9",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "computations/verification/bibliographic_metadata_audit.py",
+        "--self-test"
+      ]
+    },
+    {
+      "name": "history",
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 2.0,
+      "output_sha256": "b37a8c7a58438413213d2d5f14209359273d6163585dee0f6e75665af6a19c8a",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "computations/verification/legacy_audit_coverage.py",
+        "--check-reviewed"
+      ]
+    },
+    {
+      "name": "frozen",
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.1,
+      "output_sha256": "523b8ca7883c579fb76a765f0a22490e38e05d7d5cf4ae76d1bc7265741347b3",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "computations/maintenance/frozen_packets.py",
+        "--check"
+      ]
+    },
+    {
+      "name": "frozen-compile",
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 9.2,
+      "output_sha256": "8a3f4d5425a62689a8e0719343cefe5974b55394445586439b6276caff7a576d",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "computations/maintenance/frozen_packets.py",
+        "--compile-check"
+      ]
+    },
+    {
+      "name": "structure",
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 15.5,
+      "output_sha256": "197d1403b25a79462793357cd5700c87217b146eb72d193c7bf74f810018461c",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "computations/verification/repository_audit.py"
+      ]
+    },
+    {
+      "name": "text",
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 13.7,
+      "output_sha256": "1a42505db00fd87b236024ac4a4552838336183bf3a8474b65c43ce47017b0d0",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "computations/verification/text_control_audit.py"
+      ]
+    },
+    {
+      "name": "wave2",
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.3,
+      "output_sha256": "eef774eb68021bb74a83253a38c962ec18e5ed2c622ce08a1b239fe50ee19db4",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "computations/verification/wave2_integration_audit.py"
+      ]
+    },
+    {
+      "name": "wave3",
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.2,
+      "output_sha256": "2a134ffb5d28863e3096706c5e4b9c50b4443842222a13131accaae1db6303e0",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "computations/verification/wave3_integration_audit.py"
+      ]
+    },
+    {
+      "name": "assertion",
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 188.4,
+      "output_sha256": "86b7692d1575dc81f05107ac7d8c7b56e4edfb0d17e13e9ffe00cb3de3c9cc2c",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "computations/maintenance/assertion_policy.py"
+      ]
+    },
+    {
+      "name": "external-negative",
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.5,
+      "output_sha256": "6d29fe43fe2fb042ce9ffa606974373e9204c12e992331698b28eef71f908881",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "computations/maintenance/tests",
+        "-p",
+        "test_external_epoch_preservation.py",
+        "-q"
+      ]
+    },
+    {
+      "name": "lean-serial-tests",
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.2,
+      "output_sha256": "6dc0abd5548e777337942045dd87fe0cb25e4e783fa83c0ba54130e2a22b64c1",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "computations/maintenance/tests",
+        "-p",
+        "test_lean_serial_prebuild.py",
+        "-q"
+      ]
+    },
+    {
+      "name": "lean-source-graph-tests",
+      "status": "PASS",
+      "exit": 0,
+      "seconds": 0.4,
+      "output_sha256": "2aff980532417b7ff605df25ce7accc56eabaa393ace5c095639a8aadad07f00",
+      "args": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "computations/maintenance/tests",
+        "-p",
+        "test_lean_source_graph.py",
+        "-q"
+      ]
+    }
+  ],
+  "deterministic_renderers": [
+    "render_bibliography",
+    "render_claim_registry",
+    "render_errata",
+    "render_research_views",
+    "render_status",
+    "render_results",
+    "render_manuscript_scope",
+    "render_appendix_a"
+  ]
+}

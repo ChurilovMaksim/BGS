@@ -1,0 +1,164 @@
+{
+  "claim": "BGS-TRACE-2110",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "For the complete clean-and-liftable transfer, the slow spectrum consists up to exponential error of three positive copies and one negative copy of the physical pair-gap multiset. The rooted trace has an exact deck normalization. This does not evaluate the pair gaps or the canonical limit.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_liftable_force_monodromy_peripheral_spectrum.md",
+      "sha256": "4d9dca3e51a0f4a8ca41fe488db166a804fce1d5674dd173f4456c17041a2613"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_full_liftable_force_monodromy.py",
+      "sha256": "e254c822cb8afab0c0f2b1ae9c76e16d1d0e5f83d4b3c79c2074a132ab2602d1",
+      "local_module_sha256": {
+        "computations/verification/verify_clean_force_transfer_spectral_equivalence.py": "3c03a1b9f7c1a0fca96979d5cbf76c57efb2f8f7e7b7a57de664ebd572d2fdb9"
+      },
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"exact_register_words_states_and_uncentered_negative\": [\n    36827,\n    645912,\n    20338\n  ],\n  \"finite_hidden_predecessor_cocycle_checks_wraps_ambiguous_origins\": [\n    420000,\n    99459,\n    751\n  ],\n  \"result\": \"PASS\",\n  \"reviewed_source_sha256\": \"4d9dca3e51a0f4a8ca41fe488db166a804fce1d5674dd173f4456c17041a2613\",\n  \"scope\": \"Cyclic/finite/result-specific exact checks and deliberately moderate-coupling stress; not an asymptotic verification by simulation.\",\n  \"true_and_control_N_tau_cutoff_raw_position_pairs_slow_fast_dimensions\": [\n    [\n      3,\n      \"1e-80\",\n      0,\n      768,\n      36,\n      72\n    ],\n    [\n      3,\n      \".031\",\n      1,\n      4026,\n      36,\n      72\n    ],\n    [\n      5,\n      \".014\",\n      1,\n      14830,\n      100,\n      400\n    ]\n  ]\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "5777f93afb745a2683cd0256fb00a838de6dfc492e92f02fe41e6a20da1087ee",
+          "output_bytes": 782
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_liftable_force_monodromy_independent.py",
+      "sha256": "fb2d04955fb291a7705b262e9daa947ff2b5c92b987a309f65521d4c40ea38b2",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS hidden predecessor deck-gauge: (95481, 0, 24000) (910823, 79202, 24000) ; 4200 exact 4-register cyclic counts and reverse/sign tests.\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "6646cb473007a6fea16a5864b9d86bff82bfcc16feb7a4b5db1384d592d6a9f1",
+          "output_bytes": 139
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "6646cb473007a6fea16a5864b9d86bff82bfcc16feb7a4b5db1384d592d6a9f1",
+          "output_bytes": 139
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "6646cb473007a6fea16a5864b9d86bff82bfcc16feb7a4b5db1384d592d6a9f1",
+          "output_bytes": 139
+        },
+        {
+          "mode": "env-1",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "6646cb473007a6fea16a5864b9d86bff82bfcc16feb7a4b5db1384d592d6a9f1",
+          "output_bytes": 139
+        },
+        {
+          "mode": "env-2",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "6646cb473007a6fea16a5864b9d86bff82bfcc16feb7a4b5db1384d592d6a9f1",
+          "output_bytes": 139
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_independent_liftable_deck_spectral_gauge.py",
+      "sha256": "d401c844ec6bb4a05f0ac4f2a06383469ab1a323e74c9743cff34e06e85e501d",
+      "local_module_sha256": {
+        "computations/verification/verify_independent_complete_clean_spectrum_intertwining.py": "d5d8933129b60a568ce0de5c59e0ca769a9933cebc3a94b6185e3deddd241abc"
+      },
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_all_position_paths_vs_four_sheet_liftable_memory_trace\": 13, \"actual_centered_force_before_mod_four_not_naive_residue\": 6725, \"actual_deck_vanishes_independent_of_orientation_even_and_odd\": 1763, \"explicit_actual_clean_nonliftable_pair_rejected\": 84352, \"full_sparse_signed_four_sheet_intertwiner_and_square_identity\": 1, \"full_sparse_wrong_orientation_sensitive_slow_projection\": 1, \"genuinely_distinct_permitted_predecessors_tested\": 1188, \"synthetic_valid_support_residue_well_defined\": 153, \"three_positive_one_negative_physical_gap_copies\": 1, \"true_four_register_change_of_coordinates_and_sign\": 12800, \"universal_divide_by_four_is_a_wrong_odd_clock\": 7, \"unstored_horizontal_lift_has_unique_mod_four_innovation_even_near_alias\": 640, \"wrong_first_invalid_memory_removal_fails_after_gauging\": 1}, \"scope\": \"complete genuine deck-screened signed traces, exact four-sheet geometric reindex, two-edge sparse intertwining and wrong odd normalization; no replacement for large-N spectral proof\", \"status\": \"PASS\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "7e249275ecb1f0091dd427ffb08f24f0bc1d903e8f7aa1a7d94b75fc292add52",
+          "output_bytes": 1035
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeLiftableForceMonodromyFinite.lean",
+      "sha256": "fbedd55c5548ae5baa405f4cb2af7260c4a19d77cfc4b015bf148b64d49032fc",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 268512,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

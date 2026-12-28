@@ -1,0 +1,160 @@
+{
+  "claim": "BGS-TRACE-2122",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "The ordinary winding conjugation channel contracts the entire traceless Hilbert–Schmidt space. A reusable O(log N) library of distinct true windings yields, with high probability, a contraction by 1/2. Independent products from a successful library approximate a complete first-moment unitary design and reconstruct the full physical signed clock sum by a shared-pulse echo with polynomially small error. They do not determine its value or give a tensor 2-design, a single-loop law, or the unmarked BGS limit.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_near_critical_holonomy_hilbert_schmidt_gap_and_logarithmic_library.md",
+      "sha256": "d77a9a9c1063892580ca8617be4d5bf9a48b6b7a910a22d60e172acd16b2e921"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_near_critical_holonomy_hs_gap_and_log_library.py",
+      "sha256": "89862c95e3fd5a9337f4f2276d327c3265b85e75dd1c52dddb7aac0a15dd6164",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"all_actual_mod41_bare_adjoint_eigenvalues_vs_finite_exact_bound\": 1, \"certified_literal_nonzero_41_loop_library_norm_strictly_less_than_016\": 1, \"exact_two_sided_dyadic_rank_Schur_sum_not_logN\": 280, \"full_test_library_projection_ranks_normalized_once\": 65, \"genuine_41_box_parabola_is_in_full_centered_tower\": 1, \"independent_singleton_matrix_cancellation_with_noncommuting_operators\": 180, \"integer_Gauss_differencing_all_nonzero_offsets\": 40, \"literal_holonomy_quantum_kick_derivative_bound\": 1, \"negative_weak_normalized_trace_norm_alone_can_hide_an_exact_invariant\": 54, \"positive_intertwiner_caps_unequal_ranks\": 65, \"shared_pulse_exact_echo_vs_scalar_error\": 24, \"short_last_rank_block_uses_actual_prior_eigenvalues\": 10, \"singleton_free_trace_words_exact_integer_counts\": 4, \"true_superoperator_vs_Choi_reshuffle_through_fixed_interleavers\": 24, \"truncated_partial_isometry_r_dimensional_Weyl_parseval_genuine_nonorthogonal_subspaces\": 325}, \"scope\": \"Projection testing, dimension-free rank dyadics, independent draws, complete first-moment Choi control and an explicit literal finite 41-dimensional library. Not an asymptotic numerical proof or evaluation of V_N.\", \"source_sha256\": \"d77a9a9c1063892580ca8617be4d5bf9a48b6b7a910a22d60e172acd16b2e921\", \"true_literal_41_dim_library\": {\"bare_exact_singular_norm\": \"1/sqrt(41)\", \"certified_true_literal_norm_strict_bound\": \"4/25\", \"floating_check_of_bare_norm\": 0.15617376188861, \"integer_box_radius\": 20, \"literal_HS_channel_additive_error_bound\": \"1/250000000000000000000000000000000000000000000000000000000000000000000000000\", \"size_distinct_windings\": 41}}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "f7bc6bf5cff16a458309254a7eb5274505b45526f4156067d08493ee7538c472",
+          "output_bytes": 1630
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_holonomy_hs_gap_and_sparse_library_independent.py",
+      "sha256": "51a0262767a980c9ed6fef2f44a9f08996b9acc968c3abc8c6eeed1c9cb6f2cb",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: independent unequal-rank overlapping-projection tests 1880 ; dyadic rank Schur cases 771 ; singleton-free and no-replacement counters 20 ; complete Choi/interleaving/ancilla controls 16\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "8527eecc8807f72c0b2f7a0cc964bcab819353723e037534fc4e2976417c55b4",
+          "output_bytes": 192
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_hs_expander_independent.py",
+      "sha256": "002370cc9bc7dbabf5cb97e7ca0ccded895024000ce5b7b58bf9cb1eed96368d",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"Choi_superoperator_realignment_Frobenius_and_norm\": 12, \"all_independent_interleaved_products_channel_contraction\": 12, \"all_rank_partial_isometry_op_and_HS_normalization\": 3079, \"complete_same_pulse_signed_echo_for_both_clock_directions\": 72, \"dimension_free_min_kernel_Schur_constant\": 234, \"direct_independent_matrix_sum_power_equals_surviving_words\": 5, \"dyadic_scalar_two_shore_contraction\": 234, \"exact_trace_moment_word_count_upper\": 5, \"explicit_logarithmic_sample_exponent_margin\": 1, \"index_dyadic_previous_block_HS_budget\": 39, \"layer_cake_smaller_projection_rank_monotonicity\": 2484, \"literal_finite_covariance_tolerance_by_complete_Weyl_distribution\": 12, \"rank_r_complete_Weyl_parseval_projection_test\": 97, \"singleton_expectation_in_noncommutative_order_exact_zero\": 44890, \"true_projection_trace_and_CP_cap\": 97, \"two_sided_Schmidt_support_diamond_rank_and_trace_norm\": 12}, \"max_finite_dyadic_kernel_over_sqrt_eps\": 7.897665940288703, \"scope\": \"Independent exact and numerical finite checks of universal algebraic lifting, true finite Weyl controls and actual same-pulse product identities; no numeric extrapolation for the literal fixed pin.\", \"source_sha256\": \"d77a9a9c1063892580ca8617be4d5bf9a48b6b7a910a22d60e172acd16b2e921\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "9ce851756ee456b08d959f952e033746b8b130be16f1f1b17e21f3451c893717",
+          "output_bytes": 1260
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeHolonomyHSGapLogLibraryFinite.lean",
+      "sha256": "1c2687a88390bcbc94c614f4c49121bdaa6e2cec0c689d0ba51dcb7752312cc0",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 166384,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
