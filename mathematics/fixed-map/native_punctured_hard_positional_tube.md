@@ -161,3 +161,8 @@ at all three levels. The exact phase-one atoms are removed in both
 measurements. This comparison requires no change of coupling or
 quantization, but it supplies no result for an infinite subsequence,
 the mixed signed terminal, or the canonical \(V_N\).
+
+
+## Sharpened finite estimates
+
+At the same three literal levels, the punctured unsigned positional mass divided by $N$ exceeds $16.3987,16.3987,16.3552$ respectively. The fixed-dimension integer Cesaro mass lies strictly between $2.610141066707$ and $2.610141066708$. The exact phase-one atoms are exhausted by balanced pairings using TRACE1005, not a conjectured absence of arithmetic relations. See the [complete refinement and its reproducible directed arithmetic](native_finite_transport_refinement_through32.md).

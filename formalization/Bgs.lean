@@ -846,3 +846,5 @@ import Bgs.StaticExterior
 import Bgs.PrefixCauchy
 
 import Bgs.CharacterCutoff
+
+import Bgs.NativeDefectClock

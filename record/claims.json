@@ -31599,7 +31599,8 @@
         "evidence/research/native_punctured_hard_positional_tube/README.md",
         "evidence/research/native_punctured_hard_positional_tube/expected.jsonl",
         "record/audits/legacy_batch68_20261227/trace991997.md",
-        "evidence/executions/20261227/legacy_batch68/replay_legacy_trace991997_independent.txt"
+        "evidence/executions/20261227/legacy_batch68/replay_legacy_trace991997_independent.txt",
+        "record/audits/editorial_review_cycle35_20261228/native_finite/README.md"
       ],
       "verifiers": [
         "computations/verification/replay_native_punctured_hard_positional_tube.py",
@@ -31609,9 +31610,10 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "At the literal fixed strength, three selected levels n=30,31,32 have T times circular W1 from the bare spectrum below 1.345e-9, 3.53e-7, 9.65e-5 respectively. This supplies finite scalar harmonic lower bounds, not recurrence at an infinite set of levels. Independent 2026-12-27 review: One-seam multicut angular transport finite n30/31/32.",
+      "boundary": "At the literal fixed strength, three selected levels n=30,31,32 have T times circular W1 from the bare spectrum below 1.345e-9, 3.53e-7, 9.65e-5 respectively. This supplies finite scalar harmonic lower bounds, not recurrence at an infinite set of levels. Independent 2026-12-27 review: One-seam multicut angular transport finite n30/31/32. Fresh directed refinement: TW1 < 1.342828675e-9, 3.52572374e-7, 9.62706720e-5 respectively, retaining the exact complete finite raw lower comparisons.",
       "proof_dependencies": [
-        "mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md"
+        "mathematics/fixed-map/native_multicut_fixed_angular_transport_through32.md",
+        "mathematics/fixed-map/native_finite_transport_refinement_through32.md"
       ]
     },
     {
@@ -31622,6 +31624,7 @@
       "source": "mathematics/fixed-map/native_punctured_hard_positional_tube.md",
       "dependencies": [
         "BGS-FM-001",
+        "BGS-TRACE-1005",
         "BGS-TRACE-807",
         "BGS-TRACE-826",
         "BGS-TRACE-997"
@@ -31632,7 +31635,8 @@
         "evidence/research/native_punctured_hard_positional_tube/README.md",
         "evidence/research/native_punctured_hard_positional_tube/expected.jsonl",
         "record/audits/legacy_batch68_20261227/trace9981004.md",
-        "evidence/executions/20261227/legacy_batch68/replay_legacy_trace9981004_replay.txt"
+        "evidence/executions/20261227/legacy_batch68/replay_legacy_trace9981004_replay.txt",
+        "record/audits/editorial_review_cycle35_20261228/native_finite/README.md"
       ],
       "verifiers": [
         "computations/verification/replay_native_punctured_hard_positional_tube.py",
@@ -31642,7 +31646,10 @@
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
-      "boundary": "For n=30,31,32 at the literal fixed strength, mass divided by N of the positional hard tube punctured at the exact phase 1 exceeds 15.977, 15.976, 15.7825 respectively, while the same level's integer Cesaro mean is below 2.612. This is an unsigned D/Q positional spectral mass at three finite levels. No estimate for primitive F, the mixed terminal X, the full signed residual, the canonical comparison or an asymptotic subsequence is claimed. Independent 2026-12-27 review: Finite unsigned punctured positional hard-tube discrepancy on three levels."
+      "boundary": "For n=30,31,32 at the literal fixed strength, mass divided by N of the positional hard tube punctured at the exact phase 1 exceeds 15.977, 15.976, 15.7825 respectively, while the same level's integer Cesaro mean is below 2.612. This is an unsigned D/Q positional spectral mass at three finite levels. No estimate for primitive F, the mixed terminal X, the full signed residual, the canonical comparison or an asymptotic subsequence is claimed. Independent 2026-12-27 review: Finite unsigned punctured positional hard-tube discrepancy on three levels. Fresh strictly finite unsigned punctured positional mass/N > 16.3987, 16.3987, 16.3552 respectively; fixed-level integer Cesaro strictly in (2.610141066707,2.610141066708), with the exact stationary identification from TRACE1005.",
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_finite_transport_refinement_through32.md"
+      ]
     },
     {
       "id": "BGS-TRACE-999",
@@ -32088,19 +32095,23 @@
         "evidence/research/native_finite_microscopic_through32/expected.json",
         "evidence/research/native_finite_microscopic_through32/A2000_expected.json",
         "record/audits/legacy_batch69_20261227/trace10121018.md",
-        "evidence/executions/20261227/legacy_batch69/replay_legacy_trace10121018_independent.txt"
+        "evidence/executions/20261227/legacy_batch69/replay_legacy_trace10121018_independent.txt",
+        "record/audits/editorial_review_cycle35_20261228/native_finite/README.md"
       ],
       "verifiers": [
         "computations/verification/replay_native_finite_microscopic_through32.py",
         "computations/verification/replay_native_finite_microscopic_A2000_appendix.py",
         "computations/verification/replay_legacy_trace10121018_independent.py"
       ],
-      "boundary": "At the literal original zero-character fixed strength tau=10^-80 and exactly N=41^30, 41^31, 41^32, ordered distinct actual eigenlabels with nonzero circular radian gap at most 0.1/N satisfy 6.1329N < E_0.1 < 7.598802N. Separately, with the original unweighted canonical squared tent and no contact-length cutoff, the selected signed sum with at least two returns and at least one actual nonzero near spectral contact of angular gap strictly below 10^6/N exceeds 1.20, 1.20, 0.62, respectively. Neither the sign at the tiny cutoff, monotonicity in the cutoff, n=33, a tower estimate, nor the BGS limit is proved. At the independently tested shorter radius 2000/N (and the same three dimensions, original tent, true near-word selection and absence of a contact-length cutoff), the signed selected multiple-return subtotal exceeds 0.61, 0.61, 0.03, respectively. This is a separate cutoff bound, not an interpolation or a monotonicity statement. Independent 2026-12-27 review: Finite actual microscopic tiny count and two distinct selected radii, certified A2000 lower bounds.",
+      "boundary": "At the literal original zero-character fixed strength tau=10^-80 and exactly N=41^30, 41^31, 41^32, ordered distinct actual eigenlabels with nonzero circular radian gap at most 0.1/N satisfy 6.1329N < E_0.1 < 7.598802N. Separately, with the original unweighted canonical squared tent and no contact-length cutoff, the selected signed sum with at least two returns and at least one actual nonzero near spectral contact of angular gap strictly below 10^6/N exceeds 1.20, 1.20, 0.62, respectively. Neither the sign at the tiny cutoff, monotonicity in the cutoff, n=33, a tower estimate, nor the BGS limit is proved. At the independently tested shorter radius 2000/N (and the same three dimensions, original tent, true near-word selection and absence of a contact-length cutoff), the signed selected multiple-return subtotal exceeds 0.61, 0.61, 0.03, respectively. This is a separate cutoff bound, not an interpolation or a monotonicity statement. Independent 2026-12-27 review: Finite actual microscopic tiny count and two distinct selected radii, certified A2000 lower bounds. Fresh refined tiny count/N intervals (6.82926,7.400000001), (6.82926,7.400001), (6.6105,7.416); complete raw V_N lower >21.74011,21.73752,21.45230, and selected nonlinear 10^6/N band >1.2235,1.2209,0.9356, respectively. All remain finite; no tiny signed or limit claim.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_finite_transport_refinement_through32.md"
       ]
     },
     {
@@ -54108,7 +54119,8 @@
         "evidence/research/grothendieck_native_logarithmic_orbit_packing_20261227/audit_product_scale_and_disjoint_physical_colors.md",
         "record/audits/legacy_batch109_20261228/trace18451853.md",
         "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log",
-        "mathematics/fixed-map/orbit_packed_sharp_pure_product_scale.md"
+        "mathematics/fixed-map/orbit_packed_sharp_pure_product_scale.md",
+        "record/audits/editorial_review_cycle35_20261228/fm1853_1856/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_logarithmic_orbit_packing.py"
@@ -54150,7 +54162,8 @@
         "evidence/research/grothendieck_superlinear_mesoscopic_product_sieve_20261227/audit_superlinear_sieve_and_product_sector.md",
         "record/audits/legacy_batch109_20261228/trace18541862.md",
         "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
-        "mathematics/fixed-map/sharp_product_sector_orthogonal_physical_cells.md"
+        "mathematics/fixed-map/sharp_product_sector_orthogonal_physical_cells.md",
+        "record/audits/editorial_review_cycle35_20261228/fm1853_1856/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_superlinear_mesoscopic_sieve.py"
@@ -54174,14 +54187,16 @@
         "BGS-TRACE-1603",
         "BGS-TRACE-1836"
       ],
-      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate. Additional finite Hilbert-space moment/Gram/defect constituents, not the native asymptotic theorem.",
       "evidence": [
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/simultaneous-power_finite_verification.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/audit_simultaneous_power_compressions.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/prior_work_exact_power_compressions.md",
         "record/audits/legacy_batch109_20261228/trace18541862.md",
-        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
+        "record/audits/editorial_review_cycle35_20261228/fm1853_1856/RECEIPT.md",
+        "record/audits/editorial_review_cycle35_20261228/lean1853_1856/recovery-receipt.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_simultaneous_power_compressions.py"
@@ -54190,7 +54205,8 @@
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
-        "formalization/Bgs/HardMonitorPowerWindowFinite.lean"
+        "formalization/Bgs/HardMonitorPowerWindowFinite.lean",
+        "formalization/Bgs/NativeDefectClock.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
@@ -54208,7 +54224,7 @@
         "BGS-TRACE-1839",
         "BGS-TRACE-1855"
       ],
-      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate. Independent review includes exact separate companion proof(s): mathematics/fixed-map/hard-monitor-true-defect-registers.md. Stronger statements within the companion retain their own assumptions; registry boundary not expanded by this locator.",
+      "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate. Independent review includes exact separate companion proof(s): mathematics/fixed-map/hard-monitor-true-defect-registers.md. Stronger statements within the companion retain their own assumptions; registry boundary not expanded by this locator. Additional finite Hilbert-space moment/Gram/defect constituents, not the native asymptotic theorem or the Fejer–Riesz/Brouwer selection.",
       "evidence": [
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/README.md",
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/exact_power_moments_finite_and_lean_receipt.txt",
@@ -54219,7 +54235,9 @@
         "evidence/research/grothendieck_native_power_word_toeplitz_resolution_20261227/operator_factorization_prior_and_finite_fixedpoint.md",
         "record/audits/legacy_batch109_20261228/trace18541862.md",
         "evidence/executions/20261228/legacy_batch109/trace1854-1862/logs/independent.log",
-        "mathematics/fixed-map/hard-monitor-true-defect-registers.md"
+        "mathematics/fixed-map/hard-monitor-true-defect-registers.md",
+        "record/audits/editorial_review_cycle35_20261228/fm1853_1856/RECEIPT.md",
+        "record/audits/editorial_review_cycle35_20261228/lean1853_1856/recovery-receipt.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_exact_power_moments.py",
@@ -54232,7 +54250,8 @@
       ],
       "formalization": [
         "formalization/Bgs/HardMonitorExactPowerMomentsFinite.lean",
-        "formalization/Bgs/HardMonitorDefectRegistersFinite.lean"
+        "formalization/Bgs/HardMonitorDefectRegistersFinite.lean",
+        "formalization/Bgs/NativeDefectClock.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
