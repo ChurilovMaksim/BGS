@@ -17,22 +17,22 @@ open scoped BigOperators
 
 namespace Bgs.TracePartitionBridge
 
-/-- Finite partition enumeration, checked without a native oracle. -/
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 2000000 in
+/-- Finite partition enumeration, checked without a native oracle. -/
 theorem partitions_two :
     TraceStatement.partitionsOf 2 =
       { {{0}, {1}}, {{0, 1}} } := by
-  decide
+  decide +kernel
 
-/-- All five partitions of three labels, checked by finite enumeration. -/
 set_option maxRecDepth 4096 in
 set_option maxHeartbeats 2000000 in
+/-- All five partitions of three labels, checked by finite enumeration. -/
 theorem partitions_three :
     TraceStatement.partitionsOf 3 =
       { {{0}, {1}, {2}}, {{0, 1}, {2}}, {{0, 2}, {1}},
         {{1, 2}, {0}}, {{0, 1, 2}} } := by
-  decide
+  decide +kernel
 
 private noncomputable def blockTerm {k : ℕ} (N : ℕ)
     (m : Fin k → ℤ) (B : Finset (Fin k)) : ℂ :=
@@ -58,7 +58,7 @@ private theorem block_triple {k : ℕ} (N : ℕ) (m : Fin k → ℤ)
   rw [blockTerm, Finset.card_insert_of_notMem hi, Finset.card_pair hjl,
     Finset.sum_insert hi, Finset.sum_insert hj, Finset.sum_singleton]
   norm_num
-  <;> rw [add_assoc]
+  rw [add_assoc]
 
 /-- Exact order-two expansion of the actual partition expression. -/
 theorem DU_two_expand (N : ℕ) (m : Fin 2 → ℤ) :
@@ -99,7 +99,7 @@ private theorem distinct_zero {N : ℕ} (x : Fin N → ℝ) (m : Fin 0 → ℤ) 
   have hinj : ∀ j : Fin 0 → Fin N, Function.Injective j := by
     intro j a
     exact Fin.elim0 a
-  simp [Bgs.Mathlib.distinctSum, hinj, Fintype.card_fun]
+  simp [Bgs.Mathlib.distinctSum, hinj]
 
 private theorem distinct_one {N : ℕ} (x : Fin N → ℝ) (m : Fin 1 → ℤ) :
     Bgs.Mathlib.distinctSum x m = Bgs.Mathlib.traceZ x (m 0) := by
@@ -115,7 +115,12 @@ theorem distinct_two_expand {N : ℕ} (x : Fin N → ℝ) (m : Fin 2 → ℤ) :
         Bgs.Mathlib.traceZ x (m 0 + m 1) := by
   have h := Bgs.Mathlib.distinct_sum_cons (k := 1) x (m 0) (Fin.tail m)
   rw [Fin.cons_self_tail] at h
-  simpa [distinct_one, Fin.sum_univ_one, Fin.tail, add_comm] using h
+  have h' : Bgs.Mathlib.distinctSum x m =
+      Bgs.Mathlib.traceZ x (m 0) * Bgs.Mathlib.traceZ x (m 1) -
+        Bgs.Mathlib.traceZ x (m 1 + m 0) := by
+    simpa [distinct_one, Fin.sum_univ_one, Fin.tail] using h
+  rw [add_comm (m 1) (m 0)] at h'
+  exact h'
 
 /-- Order-three expansion of the arbitrary-order distinctSum. -/
 theorem distinct_three_expand {N : ℕ} (x : Fin N → ℝ) (m : Fin 3 → ℤ) :

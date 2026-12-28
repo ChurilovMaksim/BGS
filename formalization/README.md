@@ -27,8 +27,13 @@ connects the actual `TraceStatement.DU` to the existing injective-index
 the matrix power traces with those of the phase list. It does not assert
 that spectral representation, arbitrary-order identification, or a BGS
 limit. The accompanying exact finite Gaussian-integer replay checks its
-combinatorial signs and indexing; Lean compilation remains a separate
-required gate.
+combinatorial signs and indexing. The exact [#609 Lean job](https://github.com/ChurilovMaksim/BGS/actions/runs/52247702886/job/161571790183)
+failed on scoped documentation comments and the order of addition in a
+trace equality. The [repair receipt](../record/audits/editorial_review_cycle12_20261228/lean_gate/trace-partition-kernel-fix-receipt.json)
+preserves all thirteen theorem statements. Five exact prerequisite modules
+and both partition-enumeration propositions compiled locally with the
+pinned toolchain; the complete repaired bridge still requires the
+mandatory hosted compilation gate.
 
 A lexical scan of the reachable source found no active `sorry` or
 `admit` tokens. The 19 intentionally excluded draft files contain 203

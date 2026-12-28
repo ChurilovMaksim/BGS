@@ -1,0 +1,46 @@
+{
+  "baseline": "9572d6c8449dc9badd0605bc8e80108fc8098eb3",
+  "compiler": "Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "command": "lean -M 3000 -j 1 -o <module>.olean <module>.lean using exact pinned Mathlib cache, sequential",
+  "local_dependencies": [
+    {
+      "module": "Bgs.Mathlib.CueReference",
+      "source_sha256": "9670ec7052a0bd6d530d1bd7bd5ba9e1007a348cdb700bde1b51b6b8475bc81a",
+      "log_sha256": "cd8ea7eb3d141825bf62c9e4abb719f17a297bb517bb3463d0e1310c45280b7f",
+      "olean_sha256": "bd74ccc238be80c44b8ad2a7a55e7b8bcf9678926d0a7605c2b70ff594ab094b",
+      "actual_compiler_exit": 0
+    },
+    {
+      "module": "Bgs.Mathlib.AbelPoisson",
+      "source_sha256": "c783009914bf27460f505a43519d346d59ffc4784744eb5db25ebc844ef2ab0f",
+      "log_sha256": "7c64282593d4894d890390a5124599f0d87b069a8bc13cfbe59b941a07573bde",
+      "olean_sha256": "2fd652ea28edb0713b1dbd573bbeaea48ceb1c32a68048454926b3652e5f5d5b",
+      "actual_compiler_exit": 0
+    },
+    {
+      "module": "Bgs.Mathlib.TwoClock",
+      "source_sha256": "648366d8bdffbbba375d5407d722fc565e1dbc1143bd2046c2ff0587fe54bf31",
+      "log_sha256": "47e5e4f1d37f22fb84e3fb374100b40120cf3afeeed9e70a53839d31d7b09804",
+      "olean_sha256": "fd496e3fc5ccf85fe98bb1bb4618b09954878a5ea265184216813868767fca3e",
+      "actual_compiler_exit": 0
+    },
+    {
+      "module": "Bgs.Mathlib.TraceMobius",
+      "source_sha256": "fb198b6a2a45e0ae12483a4e36e3ad01e3c98de1a77f1b6171e8e80b90d0ebfb",
+      "log_sha256": "f128bc2da21a6504ecff59b43ad8c14fc0d2a3f78a09b9f032af385c0ad8891b",
+      "olean_sha256": "e2b1d89da25e36f4572fdf6708703cbdffc39fea2275ba562468fbdc29108a0f",
+      "actual_compiler_exit": 0
+    },
+    {
+      "module": "Bgs.TraceStatement",
+      "source_sha256": "b4eb7178c1d54d224daeb87a64aa002afb377fcd881935d11ddf0ab093abaad4",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "ed98689e55b5e945a909ebbb17e0536b1d53e37a9b5b9a50a89c2e9777a69bf1",
+      "actual_compiler_exit": 0
+    }
+  ],
+  "bridge_compiler_exit": 124,
+  "bridge_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope": "actual source-based compilation of five exact dependencies; repaired complete bridge was not locally compiled within 220s timeout. No claim of full BGS or complete axiom census."
+}

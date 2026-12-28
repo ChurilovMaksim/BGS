@@ -24,6 +24,11 @@ import shutil
 import subprocess
 import time
 
+try:
+    from .tex_source_graph import reachable_tex_paths
+except ImportError:
+    from tex_source_graph import reachable_tex_paths
+
 ROOT=Path(__file__).resolve().parents[2]
 MANUSCRIPT=ROOT/'manuscript'
 
@@ -53,42 +58,14 @@ def page_count_from_log(text: str) -> int | None:
     return count if count > 0 else None
 
 def inputs(root: Path = ROOT) -> dict[str,str]:
-    root=root.resolve();manuscript=root/'manuscript'
-    master=manuscript/'BGS_unified.tex'
-    found:set[Path]=set()
-    def visit(p:Path)->None:
-        resolved=p.resolve()
-        if resolved!=p:
-            raise ValueError(f'Unsafe or aliased TeX input: {p}')
-        p=resolved
-        if p in found:return
-        if not p.is_relative_to(manuscript.resolve()):
-            raise ValueError(f'Nonlocal TeX input: {p}')
-        if not p.is_file():
-            raise ValueError(f'Missing TeX input: {p}')
-        found.add(p)
+    root=root.resolve()
+    found=reachable_tex_paths(root)
+    for p in found:
         text=p.read_text(encoding='utf-8')
         if re.search(r'\b(?:sqrt|exp|log|sin|cos|[A-Za-z])\([A-Z]{2}\.[A-Za-z0-9]+\)',text):
             raise ValueError(f'Spurious equation prefix inside a function evaluation: {p}')
         if p.name in ('pell_blocks.tex','floquet.tex'):
             _validate_inherited_core(p.name,text,str(p.relative_to(root)))
-        # This is a restricted literal-source graph, not a universal TeX parser.
-        # Remove comments (even backslash parity before %) before scanning,
-        # support braced input/include with whitespace, and reject dynamic or
-        # unbraced forms rather than silently certifying incomplete inputs.
-        source = re.sub(r'(?<!\\)(?:\\\\)*%[^\n]*', '', text)
-        for match in re.finditer(r'(?<!\\)(?:\\\\)*\\(?:input|include)(?![A-Za-z@])',source):
-            arg = re.match(r'\s*\{([^{}]+)\}', source[match.end():])
-            if arg is None:
-                raise ValueError(f'Unsupported nonliteral TeX input/include: {p}')
-            rel = arg[1].strip()
-            if (re.fullmatch(r'[A-Za-z0-9_./-]+',rel) is None
-                    or any(part in ('','.','..') for part in rel.split('/'))):
-                raise ValueError(f'Unsupported or unsafe TeX input/include path: {rel!r}')
-            q=manuscript/rel
-            if not q.suffix:q=q.with_suffix('.tex')
-            visit(q)
-    visit(master)
 
     # The canonical Floquet core may be split into sequential source parts.
     # Preserve the old fail-closed mathematical token/artifact gate by checking

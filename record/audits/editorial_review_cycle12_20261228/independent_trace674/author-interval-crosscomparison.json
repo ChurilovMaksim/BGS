@@ -1,0 +1,62 @@
+{
+  "author_exact_source_sha256": "a45767453e47a64a8fbeb70090057ba49b2609ebad0e406ad52f315a1094c063",
+  "author_stdout_sha256": "9dca7c18a4c7f38727f0a73245835b0a0dde0f403c69e781fbd8dc8ac2477bbf",
+  "author_stdout": "intervals for protected primitive j=99: [mpi('-0.27041663617977525600245607023207628552', '-0.27041663617977525600245607023207252432'), mpi('-0.27025699813462711962688608945655320719', '-0.27025699813462711962688608945654982252')] ([-0.0007051985735845592040816224639981167005634, -0.0007051985735845592040816224639969185661914] + [-0.004995889050790943432749764463151462727548, -0.004995889050790943432749764463150252802968]*j)\nGershgorin spectrum enclosure (-0.277,-0.264) passed\n",
+  "comparisons": [
+    {
+      "name": "diagonal1",
+      "author_mpmath_interval": [
+        "-0.27041663617977525600245607023207628552",
+        "-0.27041663617977525600245607023207252432"
+      ],
+      "independent_fixed_integer_interval": [
+        "-540833272359550512004912142357/2000000000000000000000000000000",
+        "-540833272359550512004912138573/2000000000000000000000000000000"
+      ],
+      "author_contained_in_independent": true
+    },
+    {
+      "name": "diagonal2",
+      "author_mpmath_interval": [
+        "-0.27025699813462711962688608945655320719",
+        "-0.27025699813462711962688608945654982252"
+      ],
+      "independent_fixed_integer_interval": [
+        "-13512849906731355981344304521923/50000000000000000000000000000000",
+        "-5405139962692542392537721769513/20000000000000000000000000000000"
+      ],
+      "author_contained_in_independent": true
+    },
+    {
+      "name": "off_real",
+      "author_mpmath_interval": [
+        "-0.0007051985735845592040816224639981167005634",
+        "-0.0007051985735845592040816224639969185661914"
+      ],
+      "independent_fixed_integer_interval": [
+        "-70519857358455920408162345309/100000000000000000000000000000000",
+        "-2820794294338236816326485899/4000000000000000000000000000000"
+      ],
+      "author_contained_in_independent": true
+    },
+    {
+      "name": "off_imag",
+      "author_mpmath_interval": [
+        "-0.004995889050790943432749764463151462727548",
+        "-0.004995889050790943432749764463150252802968"
+      ],
+      "independent_fixed_integer_interval": [
+        "-499588905079094343274976545237/100000000000000000000000000000000",
+        "-124897226269773585818744086853/25000000000000000000000000000000"
+      ],
+      "author_contained_in_independent": true
+    }
+  ],
+  "source_hashes": {
+    "mathematics/fixed-map/physical_native_7power_protected_turn.md": "eb55ce918b68234acf93e845fa961cb16e7ef8737762c8f5a50c861159658e65",
+    "mathematics/fixed-map/physical_native_7power_protected_second_order.md": "3cf1c4b789d98c5280d31ae3e2d7ee8027f812ffd4d9d1db36e7a6536abc51e7",
+    "computations/verification/certify_7power_protected_second_order.py": "a45767453e47a64a8fbeb70090057ba49b2609ebad0e406ad52f315a1094c063",
+    "computations/verification/native_7power_twirl_curvature.py": "77b20befb299f50fdd6c82aae8468f921ddc13873d8bbaa452b8580056915e5e",
+    "record/claims.json": "d56ea3923507cdfbaf1a12a211c6659eb33b208a165dfe3672abf4cc08c9d964"
+  }
+}
