@@ -307,6 +307,39 @@ def audit_graph(claims: dict[str, dict]) -> None:
     for node in sorted(ids):
         dfs(node)
 
+def audit_nonproved_dependency_edges(claims: dict[str, dict]) -> None:
+    """Require explicit adjudication of every proved-to-nonproved edge.
+
+    This metadata check does not prove that the declared scope is correct.
+    """
+    data = load(ROOT / "record/reviewed_nonproved_dependencies.json")
+    if data.get("schema") != "bgs-reviewed-nonproved-dependency-v1" or not data.get("scope"):
+        fail("nonproved dependency review schema/scope invalid")
+    observed = {(row["id"], dep): claims[dep]["state"]
+                for row in claims.values() if row["state"] == "proved"
+                for dep in row.get("dependencies", [])
+                if claims[dep]["state"] != "proved"}
+    reviewed = {}
+    allowed = {"definition_only", "context_only", "discharged_or_proved_constituent"}
+    for row in data.get("edges", []):
+        edge = (row.get("claim"), row.get("dependency"))
+        if edge in reviewed:
+            fail(f"duplicate nonproved dependency review: {edge}")
+        if row.get("classification") not in allowed or not isinstance(row.get("scope"), str) or not row["scope"].strip():
+            fail(f"missing explicit nonproved dependency classification/scope: {edge}")
+        review = row.get("review")
+        if not isinstance(review, str):
+            fail(f"missing nonproved dependency review source: {edge}")
+        source = (ROOT / review).resolve()
+        if not source.is_relative_to(ROOT.resolve()) or not source.is_file():
+            fail(f"missing or unsafe nonproved dependency review source: {edge}")
+        reviewed[edge] = row.get("dependency_state")
+    if reviewed != observed:
+        missing = sorted(observed.keys() - reviewed.keys())
+        stale = sorted(reviewed.keys() - observed.keys())
+        changed = sorted(k for k in observed.keys() & reviewed.keys() if observed[k] != reviewed[k])
+        fail(f"nonproved dependency edges need scoped review: missing={missing}, stale={stale}, changed={changed}")
+
 def audit_papers(claims_by_id: dict[str, dict], claim_ids: set[str], external_ids: set[str]) -> None:
     if not PAPERS.is_dir():
         fail("papers/ is missing")
@@ -537,6 +570,7 @@ def main() -> int:
     audit_ledger_consistency(claim_ids)
     external_ids = audit_external(claims)
     audit_graph(claims)
+    audit_nonproved_dependency_edges(claims)
     audit_papers(claims, claim_ids, external_ids)
     audit_python_pins()
     audit_generated_and_environment()

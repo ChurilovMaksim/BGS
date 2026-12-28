@@ -1,0 +1,299 @@
+{
+  "revision": "ed4fa845d001aa4544bfd17ae31258e7d6db4a27",
+  "external_records": [
+    {
+      "id": "EXT-BAB-2013",
+      "authors": [
+        "Gérard Ben Arous",
+        "Paul Bourgade"
+      ],
+      "title": "Extreme gaps between eigenvalues of random matrices",
+      "identifier": "DOI:10.1214/11-AOP710; arXiv:1010.1294",
+      "pinned_version": "Annals of Probability 41 (2013), 2648–2681; author-hosted published PDF",
+      "locator": "Theorem 1.1, printed pp. 2650–2651",
+      "checked_on": "2026-09-25",
+      "mapping": "For Haar CUE(N), consecutive circular eigenangle gaps scaled by N^(4/3), with angular location in an interior arc, converge to a marked Poisson process. Integrating over angle gives gap intensity u^2 du/(24 pi). Seam and all-pair singular-tail reductions are proved separately in the project; no theorem about the fixed deterministic map is supplied by this source.",
+      "project_sources": [
+        "mathematics/spectral-obstructions/cue_singular_energy.md",
+        "literature/cue_singular_energy_sources.md",
+        "record/claim_ledger.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-BAB-2013"
+    },
+    {
+      "id": "EXT-VM-2015",
+      "authors": [
+        "I. Vyugin",
+        "S. Makarychev"
+      ],
+      "title": "Solutions of polynomial equation over F_p and new bounds of additive energy",
+      "identifier": "arXiv:1504.01354v2",
+      "pinned_version": "v2 (24 Sep 2015)",
+      "locator": "Theorem 2",
+      "checked_on": "2026-09-04",
+      "mapping": "Applied to the displayed absolutely irreducible subgroup curve after the project's degree and size-range checks.",
+      "project_sources": [
+        "mathematics/cayley-arithmetic/cayley_direct_energy.md",
+        "literature/bibliography.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-VM-2015"
+    },
+    {
+      "id": "EXT-VINOGRADOV-1937",
+      "authors": [
+        "I. M. Vinogradov"
+      ],
+      "title": "The Method of Trigonometrical Sums in the Theory of Numbers (equidistribution of (p gamma) mod 1 over the primes, Chapter XI; first announced in Dokl. Akad. Nauk SSSR 15 (1937))",
+      "identifier": "Interscience, London-New York, 1954 (English transl. K. F. Roth, A. Davenport); original announcement Dokl. Akad. Nauk SSSR 15 (1937), 291-294 (Russian); no DOI",
+      "pinned_version": "The Method of Trigonometrical Sums in the Theory of Numbers, Interscience 1954, Chapter XI (as cited in Kuipers-Niederreiter, Uniform Distribution of Sequences, Wiley 1974, Chapter 1 Section 2 Notes: Vinogradov [3, 4; 5, Chapter 11])",
+      "locator": "Statement: for irrational gamma, sum_{p <= x} e(p gamma) = o(pi(x)), equivalently (p_n gamma) is u.d. mod 1. Located through Kuipers-Niederreiter Ch. 1 Sec. 2 Notes (text read) and Davenport GTM 74 2nd ed. Sections 25-26 (contents page); the primary text (Doklady note, Chapter XI of the book) was not read and no page is pinned. Iwaniec-Kowalski Theorem 13.6 is only the minor-arc estimate and is not cited as the full statement",
+      "checked_on": "2026-10-31",
+      "dependency_role": "load-bearing external theorem",
+      "mapping": "Applied with gamma = H alpha + k/56 (H != 0, k mod 56, alpha = 3 arg xi_2:1/2 pi irrational under H_arg, BGS-TRACE-233) to get sum_{p <= x, p == p0 mod 56} e(p H alpha) = o(pi(x)), hence equidistribution of (p alpha) over p == p0 (mod 56) with EXT-DAVENPORT-1980 and EXT-WEYL-1916; this makes S+ infinite of relative density 0.18001 in BGS-TRACE-231.",
+      "project_sources": [
+        "mathematics/fixed-map/lineJ_d7_twisted_coefficient.md",
+        "literature/lineJ_sources_20261031.md",
+        "mathematics/fixed-map/lineK_harg_removal.md",
+        "literature/lineK_sources_20261031.md"
+      ],
+      "additional_uses": [
+        {
+          "claim": "BGS-TRACE-235",
+          "source": "mathematics/fixed-map/lineK_harg_removal.md",
+          "scope": "Theorem K3 irrational case (Line K): the same application as in BGS-TRACE-231 (u.d. of (p alpha) over p == p0 mod 56), now as one branch of an unconditional case split on arg xi/2 pi; H_arg (BGS-TRACE-233) is not assumed."
+        }
+      ]
+    },
+    {
+      "id": "EXT-WEYL-1916",
+      "authors": [
+        "Hermann Weyl"
+      ],
+      "title": "Ueber die Gleichverteilung von Zahlen mod. Eins",
+      "identifier": "DOI:10.1007/BF01475864",
+      "pinned_version": "Mathematische Annalen 77 (1916), 313-352",
+      "locator": "Weyl criterion: a sequence (x_n) is u.d. mod 1 iff (1/N) sum_{n <= N} e(H x_n) -> 0 for every integer H != 0; textbook form Kuipers-Niederreiter, Uniform Distribution of Sequences (1974), Chapter 1, Theorem 2.1 (text read; KN attribute it to Weyl [2, 4], [4] = this paper). The primary 1916 text was not read; the page of the criterion within pp. 313-352 is not pinned",
+      "checked_on": "2026-10-31",
+      "dependency_role": "load-bearing external theorem",
+      "mapping": "Applied to the subsequence of primes p == p0 (mod 56) (counting measure normalised by #{p <= x, p == p0}) with x_p = p alpha, alpha = 3 arg xi_2:1/2 pi, to pass from the exponential-sum bound (EXT-VINOGRADOV-1937) to equidistribution and hence to the density arccos(0.84431)/pi = 0.18001 of S+ in BGS-TRACE-231.",
+      "project_sources": [
+        "mathematics/fixed-map/lineJ_d7_twisted_coefficient.md",
+        "literature/lineJ_sources_20261031.md",
+        "mathematics/fixed-map/lineK_harg_removal.md",
+        "literature/lineK_sources_20261031.md"
+      ],
+      "additional_uses": [
+        {
+          "claim": "BGS-TRACE-235",
+          "source": "mathematics/fixed-map/lineK_harg_removal.md",
+          "scope": "Theorem K3 irrational case (Line K): Weyl criterion for the primes p == p0 (mod 56), as in BGS-TRACE-231."
+        }
+      ]
+    },
+    {
+      "id": "EXT-DAVENPORT-1980",
+      "authors": [
+        "Harold Davenport"
+      ],
+      "title": "Multiplicative Number Theory (second edition, revised by Hugh L. Montgomery)",
+      "identifier": "DOI:10.1007/978-1-4757-5927-3",
+      "pinned_version": "Graduate Texts in Mathematics 74, Springer, New York, 2nd ed. 1980",
+      "locator": "Sections 20 and 22, 'The prime number theorem for arithmetic progressions (I), (II)' (pp. 121-125 and 132-134 per the publisher contents page): pi(x; q, a) ~ pi(x)/phi(q) for (a, q) = 1. Section 1 (Dirichlet) gives only infinitude and is not sufficient for the density. Primary text not read; locator from the publisher contents page",
+      "checked_on": "2026-10-31",
+      "dependency_role": "load-bearing external theorem",
+      "mapping": "Applied with q = 56 and (p0, 56) = 1: #{p <= x : p == p0 mod 56} ~ pi(x)/24, so the normalisation in the equidistribution step of BGS-TRACE-231 is by a positive proportion of all primes and the o(pi(x)) of EXT-VINOGRADOV-1937 suffices.",
+      "project_sources": [
+        "mathematics/fixed-map/lineJ_d7_twisted_coefficient.md",
+        "literature/lineJ_sources_20261031.md",
+        "mathematics/fixed-map/lineK_harg_removal.md",
+        "literature/lineK_sources_20261031.md"
+      ],
+      "additional_uses": [
+        {
+          "claim": "BGS-TRACE-235",
+          "source": "mathematics/fixed-map/lineK_harg_removal.md",
+          "scope": "Theorem K3 irrational case (Line K): normalisation #{p <= x : p == p0 mod 56} ~ pi(x)/24, as in BGS-TRACE-231."
+        }
+      ]
+    }
+  ],
+  "direct_claims": [
+    {
+      "id": "BGS-CAYLEY-003",
+      "title": "Direct K^(8/3) Cayley energy bound in the explicit subgroup-size range",
+      "state": "proved",
+      "ledger_status": "PROVED WITHIN SCOPE (2026-12-26). External Theorem 2 (pinned v2), fiber proof with singular pair removed, Lean summation and exact direct replays. Coefficient improved from 34 to 32.; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "source": "mathematics/cayley-arithmetic/cayley_direct_energy.md",
+      "dependencies": [
+        "BGS-CAYLEY-002"
+      ],
+      "external_dependencies": [
+        "EXT-VM-2015"
+      ],
+      "evidence": [
+        "evidence/executions/20261226/historical/proofs.log",
+        "evidence/executions/20261226/historical/cayley.log",
+        "record/audits/legacy_batch1_20261227/cayley.md"
+      ],
+      "verifiers": [
+        "computations/verification/cayley_energy_curve_regression.py",
+        "computations/cpp/cayley_direct_energy_verifier.cpp"
+      ],
+      "formalization": [
+        "formalization/Bgs/HistoricalProofKernels.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/ch02_arithmetic_core.tex"
+      ],
+      "boundary": "For 100 < K < p^(3/4)/3, E_+(A) < 32 K^(8/3), and mixed variance < 128 p K^(8/3), using EXT-VM-2015. The centered K^(2+o(1)) target is open. Independent 2026-12-27 review: Independent primary-source and fibre proof recheck of the previously improved coefficient 32. No further external theorem formalization."
+    },
+    {
+      "id": "BGS-CUE-001",
+      "title": "Stable singular pair energy in Haar CUE and weak-local obstruction",
+      "state": "proved",
+      "ledger_status": "PROJECT DEDUCTION + CHECKED BEN AROUS–BOURGADE THEOREM 1.1 + AUTHOR CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "source": "mathematics/spectral-obstructions/cue_singular_energy.md",
+      "dependencies": [],
+      "external_dependencies": [
+        "EXT-BAB-2013"
+      ],
+      "evidence": [
+        "record/audits/legacy_batch2_20261227/trace006008cue.md",
+        "evidence/executions/20261227/legacy_batch2/replay_legacy_abel_cue.txt"
+      ],
+      "verifiers": [
+        "computations/verification/cue_singular_energy.py",
+        "computations/verification/replay_legacy_abel_cue.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CueFiniteAudit.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Haar U(N) only: stable limit for inverse chord powers 3/2<p<3 and exact p=2 mean. Weak local limits do not control unregularized pair energy. No transfer to the maintained deterministic map, and novelty/priority is unestablished. Independent 2026-12-27 review: Independent primary Ben Arous–Bourgade gap intensity normalization, signed phase stability, ordered-pair/tail/centering and Levy coefficient audit. Exact finite arithmetic; Lean normalization/counting constants only, not point process theorem."
+    },
+    {
+      "id": "BGS-TRACE-231",
+      "title": "Line J3 Theorem J3 (conditional): frozen R' is false along m = 3p under H-natural and H_arg; unconditionally, if R' holds the conductor-not-in-{1,7} parts must cancel the d = 7 term exponentially on S+",
+      "source": "mathematics/fixed-map/lineJ_d7_twisted_coefficient.md",
+      "dependencies": [
+        "BGS-TRACE-206",
+        "BGS-TRACE-212",
+        "BGS-TRACE-213",
+        "BGS-TRACE-225",
+        "BGS-TRACE-227",
+        "BGS-TRACE-228",
+        "BGS-TRACE-230",
+        "BGS-TRACE-232",
+        "BGS-TRACE-235"
+      ],
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, m == 3 (mod 6) (so 7 | h_m), frozen definition of BGS-TRACE-206. m = 3p, p prime, m >= 495 (= max M0(j) over j in 3(Z/56)^*), so j = m mod 168 in 3(Z/56)^* and 7 || h_m. S+ = {m = 3p : cos(arg(B_j xi^m)) >= 0.84431} (inside the window arc of BGS-TRACE-225, 0.84431 > c_win). O-natural_m = sum of the cross parts over (rho in P*, included d, beta of conductor not in {1, 7}) (prime(-power) levels of rank p or 3p, their inherited copies, mixed 7c parts). (1) [P] Identity (BGS-TRACE-212, 213, 228): W'_m = W'_A + phi^-1 [A_m X7_m + X16_m + Q_m + O-natural_m], X7 = d = 7 cross part of (+-2,8), X16 = d = 7 part of (+-2,16) with inherited copies, Q_m >= 0, A_m >= 1. (2) [CA] On S+: X7_m >= (K_j/2) xi_lo^m (BGS-TRACE-225), |X16_m| <= 0.01 (K_min/2) xi_lo^m (BGS-TRACE-227), W'_A >= -4m; hence W'_m >= -4m + 0.99 K_j 1.0184224^m + phi^-1 O-natural_m on S+. (3) [P, external theorems] Under H_arg (BGS-TRACE-233), S+ is infinite, with relative density arccos(0.84431)/pi = 0.18001 among primes p == p0 (mod 56), p >= 167 (Vinogradov's theorem on sum_{p<=x} e(p gamma) = o(pi(x)) for irrational gamma, EXT-VINOGRADOV-1937; prime number theorem in arithmetic progressions, EXT-DAVENPORT-1980; Weyl criterion, EXT-WEYL-1916). [CA] arg xi/2 pi in [0.88797591, 0.88797627] is not a rational with denominator < 1339 (rat_excl.py, outward rounded). Corollary (referee wording): frozen R' (BGS-TRACE-206) is false along m = 3p under H-natural (BGS-TRACE-232) and H_arg (BGS-TRACE-233); unconditionally, if R' holds, the conductor-not-in-{1,7} parts must cancel the d = 7 term exponentially on S+: R' implies phi^-1 O-natural_m <= -0.99 K_j 1.0184^m + 4m + o(m) along S+ (S+ infinite under H_arg). A conditional implication: H-natural and H_arg are open, and BGS-TRACE-206 is NOT refuted. Line K annotation (2026-10-31; state unchanged, conditional): S+ is infinite unconditionally by Theorem K3 (BGS-TRACE-235; H_arg removed by a case split, not proved), so the conclusion of this claim holds under H-natural (BGS-TRACE-232) alone, and the dichotomy holds on an infinite S+ unconditionally (Corollary K3, BGS-TRACE-236). The dependency on H_arg (BGS-TRACE-233) is replaced by BGS-TRACE-235. BGS-TRACE-206 is NOT refuted. Independent 2026-12-27 review: Independent conditional reduction keeping pre-φ numerator and no square double count, raw positive coefficient margin used; H_arg/H_rest separate.",
+      "state": "conditional",
+      "ledger_status": "CONDITIONAL PROJECT THEOREM (ON THE OPEN HYPOTHESES H-NATURAL, BGS-TRACE-232, AND H_ARG, BGS-TRACE-233): PAPER PROOF OF THE IMPLICATION + COMPUTER-ASSISTED INPUTS (BGS-TRACE-225, 227; rat_excl.py) + EXTERNAL THEOREMS (EXT-VINOGRADOV-1937, EXT-DAVENPORT-1980, EXT-WEYL-1916; CITATION CHECKED AT INTEGRATION) + REFEREE RECOMPUTATION (ref_rat.py; density 0.18001); HYPOTHESES BGS-TRACE-232, 233 OPEN + INDEPENDENT REFEREE AUDIT (computations/verification/lineJ/referee/REPORT.md; first round ACCEPT AFTER FIXES F1-F11, DELTA2 DF8-DF10, J3 review J3-F1-F8, DELTA3 READY TO INTEGRATE; fixes applied); LINE K (2026-10-31): H_ARG NO LONGER NEEDED (S+ INFINITE BY BGS-TRACE-235); CONDITIONAL ON H-NATURAL (BGS-TRACE-232) ONLY; STATE UNCHANGED (CONDITIONAL); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "external_dependencies": [
+        "EXT-VINOGRADOV-1937",
+        "EXT-DAVENPORT-1980",
+        "EXT-WEYL-1916"
+      ],
+      "evidence": [
+        "evidence/executions/20261031/lineJ/receipt.json",
+        "evidence/executions/20261031/lineK/receipt.json",
+        "record/audits/legacy_batch14_20261227/trace227233.md",
+        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace227233.txt"
+      ],
+      "verifiers": [
+        "computations/verification/lineJ/J3/code/rat_excl.py",
+        "computations/verification/lineJ/J3/code/assemble16.py",
+        "computations/verification/lineJ/code/assemble_v2.py",
+        "computations/verification/lineJ/referee/j3/ref/ref_rat.py",
+        "computations/verification/lineJ/integration_checks/lineJ_arith_checks.py",
+        "computations/verification/replay_legacy_trace227233.py"
+      ],
+      "formalization": [],
+      "manuscript": [],
+      "closure_condition": "H-natural (BGS-TRACE-232) is proved; S+ is infinite by BGS-TRACE-235 (Line K, unconditional), so frozen R' (BGS-TRACE-206) is then false along m = 3p. The unconditional dichotomy (R' forces phi^-1 O-natural_m <= -0.99 K_j 1.0184^m + 4m + o(m) along S+) holds as stated, on an infinite S+ (BGS-TRACE-236). Earlier form (Line J): H-natural and H_arg (BGS-TRACE-233) are proved (or S+ is shown infinite and H-natural holds on it); Line K supplies 'S+ infinite'."
+    },
+    {
+      "id": "BGS-TRACE-235",
+      "title": "Line K Theorem K3: S+ contains infinitely many m = 3p with p == p0 (mod 56) for every unit p0 mod 56, unconditionally (H_arg removed)",
+      "source": "mathematics/fixed-map/lineK_harg_removal.md",
+      "dependencies": [
+        "BGS-TRACE-223",
+        "BGS-TRACE-225",
+        "BGS-TRACE-234"
+      ],
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231 (S+, O-natural_m, K_j, xi, xi_lo = 2.4586893). For every p0 in (Z/56)^*, S+ = {m = 3p : cos(arg B_j + m arg xi) >= 0.84431} contains infinitely many m = 3p with p == p0 (mod 56). No hypothesis on arg xi. Proof by a case split on an undecided fact (it does not say which case holds). Irrational arg xi/2 pi: equidistribution over p == p0 (mod 56) (EXT-VINOGRADOV-1937, EXT-DAVENPORT-1980, EXT-WEYL-1916; the Line J3 argument, density 0.18001). Rational a/b in lowest terms: b >= 1339 (J3 rat_excl.py, certified outward-rounded enclosure [0.88797591, 0.88797627] of arg xi/2 pi; Lean no_small_denominator); b' = b/gcd(3,b) >= 447, a' = 3a/gcd(3,b), gcd(a', b') = 1; p == p0 (56) and p == v (b') are compatible iff v == p0 (mod g'), the joint class is a unit iff gcd(v, b') = 1, so by Dirichlet (EXT-DIRICHLET-1837) every v in V(b', p0 mod g') is hit by infinitely many primes p == p0 (56); a' V(b', r) = V(b', a'r) as sets, so by Lemma K3 (BGS-TRACE-234, every unit class) the phases a'v/b' meet every closed arc of length A, in particular the arc cos(arg B_j + 2 pi x) >= 0.84431; the exceptional b' in {504, 560, 616, 840} give b in {1512, 560, 1680, 616, 1848, 2520}, none with a fraction in the enclosure (exact; Lean exceptions_excluded); B_j is constant on the class (j = 3p mod 168) and m >= M0(j) for large p. No density is claimed in the rational case. H_arg (BGS-TRACE-233) is bypassed, not proved. Independent 2026-12-27 review: Independent rational/irrational phase argument, CRT unit classes, normalized gaps <A and widened denominator exclusion; exact scope.",
+      "state": "proved",
+      "ledger_status": "PAPER PROOF (CASE SPLIT) + COMPUTER-ASSISTED INPUTS (J3 rat_excl.py; BGS-TRACE-234) + EXTERNAL THEOREMS (EXT-DIRICHLET-1837, EXT-VINOGRADOV-1937, EXT-DAVENPORT-1980, EXT-WEYL-1916) + LEAN FINITE CHECKS (Bgs.LineKFinite: no_small_denominator, exceptions_excluded, bprime_ge) + REFEREE (CRT, PHASE SET IDENTITY, EXCEPTIONS RECHECKED IN EXACT FRACTIONS) + INDEPENDENT REFEREE AUDIT (computations/verification/lineK/referee/REPORT.md; first round ACCEPT AFTER FIXES, DELTA READY TO INTEGRATE (K2 after W-F1, W-F2), DELTA2 READY (K2 after W-F7, applied at integration); fixes applied); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "external_dependencies": [
+        "EXT-DIRICHLET-1837",
+        "EXT-VINOGRADOV-1937",
+        "EXT-DAVENPORT-1980",
+        "EXT-WEYL-1916"
+      ],
+      "evidence": [
+        "evidence/executions/20261031/lineK/receipt.json",
+        "record/audits/legacy_batch14_20261227/trace234240.md",
+        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace234240.txt"
+      ],
+      "verifiers": [
+        "computations/verification/lineK/code/k3_harg.py",
+        "computations/verification/lineJ/J3/code/rat_excl.py",
+        "computations/verification/lineK/referee/ref/ref_rat_excl.py",
+        "computations/verification/lineK/integration_checks/lineK_checks.py",
+        "computations/verification/replay_legacy_trace234240.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LineKFinite.lean"
+      ],
+      "manuscript": []
+    }
+  ],
+  "registered_transitive_dependents_including_cycles": {
+    "BGS-CAYLEY-003": [
+      "BGS-CAYLEY-005"
+    ],
+    "BGS-CUE-001": [],
+    "BGS-TRACE-231": [
+      "BGS-TRACE-236",
+      "BGS-TRACE-240"
+    ],
+    "BGS-TRACE-235": [
+      "BGS-TRACE-231",
+      "BGS-TRACE-236",
+      "BGS-TRACE-239",
+      "BGS-TRACE-240",
+      "BGS-TRACE-245",
+      "BGS-TRACE-246",
+      "BGS-TRACE-257",
+      "BGS-TRACE-258",
+      "BGS-TRACE-270",
+      "BGS-TRACE-271",
+      "BGS-TRACE-278",
+      "BGS-TRACE-279",
+      "BGS-TRACE-280",
+      "BGS-TRACE-281",
+      "BGS-TRACE-282",
+      "BGS-TRACE-284",
+      "BGS-TRACE-286",
+      "BGS-TRACE-287",
+      "BGS-TRACE-299",
+      "BGS-TRACE-305",
+      "BGS-TRACE-325",
+      "BGS-TRACE-347"
+    ]
+  },
+  "source_sha256": {
+    "mathematics/spectral-obstructions/cue_singular_energy.md": "0adcb29dbab25e129807dd2c82fc237c00d469653e45b55c4e61bc6293bcb8a6",
+    "mathematics/cayley-arithmetic/cayley_direct_energy.md": "ecfb59e8f307152b1d0fd1b4d7ecf7826d0c0d1f012e432b93681645d322e8f8",
+    "mathematics/fixed-map/lineJ_d7_twisted_coefficient.md": "5f621b74af654114e06ee0025c98438d3ea113df9525db205ea2fa65de1332d3",
+    "mathematics/fixed-map/lineK_harg_removal.md": "69f16ee519d43691fd67652303118e9b5abc032eb2be3f9f8a681a1b61e20491",
+    "literature/lineJ_sources_20261031.md": "30c2b35435df0d19282351023d013153a4036a949f6e77f2fa76de29eaaf3970",
+    "literature/lineK_sources_20261031.md": "9b688febaffcec7c0a7f2f2ca20d1b9b7497d97478bf39aa660dc00a33d4dfea",
+    "literature/cue_singular_energy_sources.md": "9c008d13f2d555b23c698e947e62b71327e641925cb03cdbfb47ef5bff3bf71e",
+    "formalization/Bgs/HistoricalProofKernels.lean": "c67ea8d7cd2a9c648efb363bc77c39e5137278d49c8ed1b4e0f01adebadbc4d3"
+  },
+  "registry_sha256": "3a88d8a4482acb2275b842a8eda0322c8a75ce23873abe6e2a1fa2dda5d18225",
+  "external_registry_sha256": "61529d146c6265e98fb3f0c9b6d6058db839b6e106add535d2e67869f0570223"
+}

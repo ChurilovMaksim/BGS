@@ -1,0 +1,256 @@
+{
+  "revision": "ed4fa845d001aa4544bfd17ae31258e7d6db4a27",
+  "external_records": [
+    {
+      "id": "EXT-FAURE-2007",
+      "authors": [
+        "Frédéric Faure"
+      ],
+      "title": "Semi-classical formula beyond the Ehrenfest time in quantum chaos. (I) Trace formula",
+      "identifier": "arXiv:nlin/0610004",
+      "pinned_version": "v2; Ann. Inst. Fourier 57 (2007), 2525–2599",
+      "locator": "Section 2.2.2; Section 3.2 / Proposition 4; Proposition 11, (68)–(69); Theorem 12",
+      "checked_on": "2026-09-29",
+      "mapping": "Conditional plane fixed-time input. Even-N torus theorem is not directly applicable to odd project dimensions. Exact parity repair is recorded; full source-to-model identification remains conditional. As of 4 October, bounded fixed-time traces are proved independently by the odd-N packet/frame argument; the sharper action-phase adaptation here remains conditional.",
+      "project_sources": [
+        "mathematics/fixed-map/quadratic_noise_fixed_time_input.md",
+        "literature/quadratic_noise_sources_20260929.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-FAURE-2007"
+    },
+    {
+      "id": "EXT-COHEN-2025",
+      "authors": [
+        "Alex Cohen"
+      ],
+      "title": "Fractal uncertainty for discrete two-dimensional Cantor sets",
+      "identifier": "DOI:10.2140/apde.2025.18.743; arXiv:2206.14131v3",
+      "pinned_version": "v3 (5 October 2024); Analysis & PDE 18 (2025), 743-772",
+      "locator": "Theorem 2, printed p. 3; sharpness in Section 5.2 inspected, even-base failure derived internally",
+      "checked_on": "2026-09-30",
+      "mapping": "Both alphabets equal A_M={(r,s):r!=s}; both iterates have side N=M^k and unitary 2D Fourier normalization 1/N. Project geometry excludes orthogonal full affine torus lines for odd M, and derives exact norm 1 at every scale internally for even M>=4 by an explicit supported unit vector. Binary norm is derived internally. Ideal digit model only; no actual doubled-map FUP or nonlinear coordinate-distortion hypothesis is supplied.",
+      "project_sources": [
+        "mathematics/fixed-map/offdiagonal_digit_fup.md",
+        "literature/heisenberg_note_sources.md",
+        "record/heisenberg_note_review_20260930.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-COHEN-2025"
+    },
+    {
+      "id": "EXT-LEMOINE-2025",
+      "authors": [
+        "Thibaut Lemoine"
+      ],
+      "title": "Almost flat highest weights and application to Wilson loops on compact surfaces",
+      "identifier": "arXiv:2303.11286; https://arxiv.org/pdf/2303.11286",
+      "pinned_version": "arXiv:2303.11286v3 (26 May 2025); exact version PDF retrieved and hashed 6 October 2026; historical title-page date 27 May",
+      "locator": "Section 1.2, printed p.3; Section 2, equations (17)--(18), printed p.10",
+      "checked_on": "2026-10-05",
+      "mapping": "Prior normalized unitary Casimir and character heat multiplier. Project generator is half the normalized Laplacian; highest weight (r,0,...,-r) decays at r(r+N-1)/N. Full Brownian fundamental and determinant rate 1/2; traceless determinant rate zero, fundamental (1-N^-2)/2. Charge-zero characters unchanged. Re-derived analytically in D18--D19; no Yang--Mills asymptotic or deterministic BGS import.",
+      "project_sources": [
+        "mathematics/fixed-map/microscopic_noise_removal.md",
+        "literature/noise_removal_sources_20261005.md",
+        "record/noise_removal_program_20261005.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-LEMOINE-2025"
+    },
+    {
+      "id": "EXT-EHL-2018",
+      "authors": [
+        "Matthias Erbar",
+        "Martin Huesmann",
+        "Thomas Leblé"
+      ],
+      "title": "The one-dimensional log-gas free energy has a unique minimiser",
+      "identifier": "arXiv:1812.06929; https://arxiv.org/pdf/1812.06929",
+      "pinned_version": "arXiv:1812.06929v1 (17 December 2018); exact version PDF retrieved and hashed 6 October 2026; historical title-page date 18 December",
+      "locator": "Theorem 1 and Corollary 1.1, printed p.2; Definition 2.9, equation (2.17), and Definition 2.10, equation (2.18), printed p.7",
+      "checked_on": "2026-10-05",
+      "mapping": "Source definition of specific relative entropy to unit-intensity Poisson and prior uniqueness of Sine_beta as the free-energy minimizer at intensity one. The project separately proves infinite entropy of every raw finite deterministic periodic spectral field. The source does not supply minimizing property for the actual map, finite-entropy near-minimality of those raw fields or an entropy upper bound for a weak limit.",
+      "project_sources": [
+        "mathematics/fixed-map/microscopic_noise_removal.md",
+        "literature/noise_removal_sources_20261005.md",
+        "record/noise_removal_program_20261005.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-EHL-2018"
+    },
+    {
+      "id": "EXT-GHANMI-2017",
+      "authors": [
+        "Allal Ghanmi"
+      ],
+      "title": "Mehler's formulas for the univariate complex Hermite polynomials and applications",
+      "identifier": "arXiv:1707.06969v1; DOI:10.1002/mma.4545",
+      "pinned_version": "arXiv v1, 21 July 2017, five-page primary PDF; inspected 5 October 2026",
+      "locator": "Generating function (2.4), printed p.2; Theorem 4.1 and (4.5), printed p.4",
+      "checked_on": "2026-10-05",
+      "mapping": "Prior complex Hermite/Mehler identity, credited without world-priority claim. H^[m]_(a,b)=m^(a+b)H^(1/m)_(a,b); substitute source nu=1/m and u=v=rm, 0<r<1, giving factor (1-r^2)^-1 and exponent 2r|z|^2/[m(1+r)]. FLOW-020 also reconstructs this positive-real specialization via a Gaussian kernel and Parseval. No larger complex parameter range, growing Haar CLT or deterministic universality imported. Journal metadata only corroborated; no uninspected PDF byte hash.",
+      "project_sources": [
+        "mathematics/fixed-map/growing_degree_trace_projection.md",
+        "literature/growing_degree_sources_20261005.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-GHANMI-2017"
+    }
+  ],
+  "direct_claims": [
+    {
+      "id": "BGS-FUP-001",
+      "title": "Parity classification of Fourier FUP for ideal off-diagonal digit alphabets",
+      "state": "proved",
+      "ledger_status": "PROJECT PROOF + AUTHOR CHECK + EXTERNAL-THEOREM + EXACT ALGEBRA AND FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "source": "mathematics/fixed-map/offdiagonal_digit_fup.md",
+      "dependencies": [],
+      "external_dependencies": [
+        "EXT-COHEN-2025"
+      ],
+      "evidence": [
+        "archive/evidence/20260930/heisenberg_note_checks.json",
+        "archive/evidence/20260930/heisenberg_note_manifest.json",
+        "record/audits/legacy_batch4_20261227/fup_trace014016_formal002.md",
+        "evidence/executions/20261227/legacy_batch4/replay_legacy_fup_trace014016_formal002.txt"
+      ],
+      "verifiers": [
+        "computations/verification/heisenberg_note_audit.py",
+        "computations/verification/replay_legacy_fup_trace014016_formal002.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/Mathlib/DigitFUP.lean",
+        "formalization/Bgs/Mathlib/DigitFUPBinary.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Ideal isotropic digit sets only: odd bases and M=2 pass; even M>=4 have exact norm 1 at every scale by a supported discrete unit vector. Binary norm sqrt(2/N). Prior Cohen criterion; no exponent extracted for base 7, nonlinear distortion theorem or actual-map coding. Independent 2026-12-27 review: Reconstructed digit complement, repunit obstruction and odd-base Cohen theorem hypotheses; exact 28,794 digit tests and 510 binary Gram rows. Scope is off-diagonal digit FUP, not a generic classical/quantum mixing theorem."
+    },
+    {
+      "id": "BGS-FLOW-015",
+      "title": "Exact microscopic noise defect, flat heat jets and scoped stationarity, inversion and entropy boundaries",
+      "state": "proved",
+      "ledger_status": "PROJECT PROOF + STANDARD EXTERNAL INPUTS + INDEPENDENT INTERNAL CHECK OF NEW IMPLICATIONS + EXACT AND FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "source": "mathematics/fixed-map/microscopic_noise_removal.md",
+      "dependencies": [
+        "BGS-TRACE-001",
+        "BGS-FLOW-007",
+        "BGS-FLOW-014",
+        "BGS-FM-013"
+      ],
+      "external_dependencies": [
+        "EXT-LEMOINE-2025",
+        "EXT-EHL-2018"
+      ],
+      "evidence": [
+        "archive/evidence/executions/20261005/noise-removal/manifest.json",
+        "archive/evidence/executions/20261005/noise-removal/checks.json",
+        "record/audits/legacy_batch3_20261227/flow013016.md",
+        "evidence/executions/20261227/legacy_batch3/replay_legacy_flow013016.txt"
+      ],
+      "verifiers": [
+        "computations/verification/microscopic_noise_removal.py",
+        "computations/verification/replay_legacy_flow013016.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FlowTransportFiniteAudit.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual weak local Sine_2 equivalent to signed integrated noise-defect vanishing given prior FLOW-014; this vanishing remains OPEN. Narrow separated-window tests have all initial heat derivatives zero but perturbed-clock positive limiting defect, with every positive trace nonzero. Bounded actual starting traces exclude unscaled full-class stationarity, not normalized microscopic loops. Standard character modes obstruct uniform global heat inversion, not inversion for one local test. Every raw finite periodic deterministic spectral field has infinite Poisson specific entropy, but weak limits may have finite entropy. No unbounded factorial-moment transfer, actual Heisenberg cancellation, full BGS, external referee, analytic Lean or priority certification. Independent 2026-12-27 review: Independent flat jets, positive action defect, Casimir and entropy barriers; finite Casimir and scalar barriers only."
+    },
+    {
+      "id": "BGS-FLOW-020",
+      "title": "Growing neutral degree, actual logarithmic projection rate and fixed local pair heat-inverse obstruction",
+      "state": "proved",
+      "ledger_status": "PROJECT PROOF + PRIOR STABLE HAAR MOMENTS AND MEHLER IDENTITY + INDEPENDENT INTERNAL CHECK OF NEW IMPLICATIONS + EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "source": "mathematics/fixed-map/growing_degree_trace_projection.md",
+      "dependencies": [
+        "BGS-FLOW-019",
+        "BGS-FLOW-015",
+        "BGS-FM-013",
+        "BGS-FM-007"
+      ],
+      "external_dependencies": [
+        "EXT-DE-2001",
+        "EXT-GHANMI-2017"
+      ],
+      "boundary": "Exact neutral Wick basis and evaluation kernel, stable 2Q<=N. G8 newly derives |p_j(U_N)|<=C exp(alpha |j|) for the unchanged odd-N family by fixed-order packet uniformity; no effective constants. Actual Q=floor(gamma log N) compact local projections have O(N^-1/4) CUE error uniformly at all heat times; no quantitative Schwartz rate. A separate uniform trace K through Q gives a log-squared range, not established for the actual map. Universal evaluation cost >=exp(c sqrt(Q)) and exact blindness of every sublinear projection to one fixed Schwartz pair test. Top-degree decay interval q+-q(q-1)/N, with attained endpoints, yields inverse cost >=exp[a(1-b)Nt] for that particular local test in Haar L2 only. Actual J_N,w(U_N), complete complementary evaluation, Heisenberg signed cancellation and deterministic BGS remain OPEN. No external referee, analytic Lean or world-priority certificate. Independent 2026-12-27 review: Independent growing stable neutral degree and exact cut-and-join class counts, log-rate and local pair heat-inverse obstruction; finite scalar arithmetic in Lean, not the full asymptotic proof.",
+      "evidence": [
+        "archive/evidence/executions/20261005/degree-growth/manifest.json",
+        "archive/evidence/executions/20261005/degree-growth/checks.json",
+        "archive/record/growing_degree_review_20261005.md",
+        "record/audits/legacy_batch3_20261227/flow017021.md",
+        "evidence/executions/20261227/legacy_batch3/replay_legacy_flow017021.txt"
+      ],
+      "verifiers": [
+        "computations/verification/growing_degree_trace_projection.py",
+        "computations/verification/replay_legacy_flow017021.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/Flow017021Elementary.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "state": "proved",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "id": "BGS-TRACE-492",
+      "title": "Dimension-first joint odd trace law and sequential Gaussian limit for the explicit probe",
+      "source": "mathematics/fixed-map/explicit_probe_odd_trace_gaussian_20261211.md",
+      "dependencies": [
+        "BGS-TRACE-443",
+        "BGS-TRACE-491"
+      ],
+      "external_dependencies": [
+        "EXT-FAURE-2007"
+      ],
+      "evidence": [
+        "evidence/executions/20261211/analytic-probe-comparison/README.md",
+        "record/audits/legacy_batch29_20261227/trace487493.md",
+        "evidence/executions/20261227/legacy_batch29/replay_legacy_trace487493_independent_guards.txt"
+      ],
+      "verifiers": [
+        "computations/verification/explicit_probe_odd_orbit_replay_20261211.py",
+        "computations/verification/replay_legacy_trace487493_independent_guards.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Actual quantization of the altered analytic probe, with odd torus deck factors retained, yields independent primitive phase coordinates for finitely many fixed clocks after dimension averaging. A subsequent long-clock limit gives Gaussians. No uniformity at Heisenberg time or assertion at original pinned coupling. Independent 2026-12-27 review: Altered-probe torus/sequential Gaussian law with direct plane-sector Faure input and stationary derivation."
+    }
+  ],
+  "registered_transitive_dependents_including_cycles": {
+    "BGS-FUP-001": [],
+    "BGS-FLOW-015": [
+      "BGS-FLOW-018",
+      "BGS-FLOW-019",
+      "BGS-FLOW-020",
+      "BGS-FLOW-021",
+      "BGS-TRACE-071",
+      "BGS-TRACE-072"
+    ],
+    "BGS-FLOW-020": [
+      "BGS-FLOW-021"
+    ],
+    "BGS-TRACE-492": [
+      "BGS-TRACE-493",
+      "BGS-TRACE-494"
+    ]
+  },
+  "source_sha256": {
+    "mathematics/fixed-map/explicit_probe_odd_trace_gaussian_20261211.md": "333cbc57f466a973677d43b03c5c3d8ee6bd0464114914f56b6d2880b345fe2e",
+    "mathematics/fixed-map/explicit_probe_primitive_actions_20261211.md": "9edda8eb8bfd5fdf1bb216b3b634db7c2db514f0b48c635bb6893b1e720539f7",
+    "mathematics/spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md": "ec642c6527ba0de1a6cc916172962f7a16345872b36a7f7188cab0d61949d73f",
+    "mathematics/fixed-map/offdiagonal_digit_fup.md": "fa520e97adc025878a7505712eb5c798d37d3e627755cc46a7b35c73c61d6112",
+    "mathematics/fixed-map/microscopic_noise_removal.md": "f90d7b5ce1d24a05947f74fb101f19c0f40fc02ce13868f00576a1700eb96dfd",
+    "mathematics/fixed-map/growing_degree_trace_projection.md": "cb1a8561f621554ef980e3e531b800d040d0146ba71b83a703148eb29f24c997",
+    "mathematics/fixed-map/quadratic_noise_fixed_time_input.md": "1810cd5ad31103699c64108448cc9171798960c8b6282dc507dd6b3193c4b9db",
+    "literature/quadratic_noise_sources_20260929.md": "b7316db250a57551c9cb02cb7cb1bfe04473c07b91ef23f8c0fa2caf671acb37",
+    "literature/noise_removal_sources_20261005.md": "b22c233f8aa03f9b3d3a95ee1a913477e937c677ebbbcaaa02f401b87bc7a10a",
+    "literature/growing_degree_sources_20261005.md": "b5bba8bd879508f6709261911cd4937c5ba58b322d1c1be4c65cd669558bd4b9",
+    "literature/heisenberg_note_sources.md": "be4957699b0f2fac5508e4889dc9c86431e09e736b0badae30ff40f9efd32171"
+  },
+  "registry_sha256": "3a88d8a4482acb2275b842a8eda0322c8a75ce23873abe6e2a1fa2dda5d18225",
+  "external_registry_sha256": "61529d146c6265e98fb3f0c9b6d6058db839b6e106add535d2e67869f0570223"
+}

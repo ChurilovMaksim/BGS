@@ -31,7 +31,7 @@ jobs:
           git ls-files -s > "$RUNNER_TEMP/research-snapshot/tree-index.txt"
           git for-each-ref --format='%(objectname) %(refname)' > "$RUNNER_TEMP/research-snapshot/refs.txt"
           cd "$RUNNER_TEMP/research-snapshot"
-          sha256sum BGS.bundle BGS-source.tar.gz tree-index.txt > SHA256SUMS
+          sha256sum BGS.bundle BGS-source.tar.gz tree-index.txt HEAD.txt refs.txt > SHA256SUMS
       - uses: actions/upload-artifact@v4
         with:
           name: private-research-source-${{ github.sha }}

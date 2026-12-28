@@ -571,6 +571,7 @@ import Bgs.HistoricalQuartic
 import Bgs.CayleyGeneralAlgebra
 import Bgs.Fm002004Elementary
 import Bgs.TraceBridgeFinite
+import Bgs.TracePartitionBridge
 import Bgs.LegacyAdjointResolventFinite
 
 import Bgs.Fm005007Algebra

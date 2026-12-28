@@ -35,7 +35,7 @@ and uniformly when 48/r≤x≤1,
 \[
                    c x\le\mathbb P_{h,m}(Z\le x)\le C x .                   \tag{5}
 \]
-The lower constant may be small; no claim of ratio→1 or the sharp transition constant at x~1/r. For X=(log N)^2, r=⌊N^γ⌋ for any fixed γ<1/6 meets the hypotheses, giving genuine polynomial small-ball control of actual compatible trace magnitude alongside the already proved moderate-deviation upper tail up to degree r. This is a trace-statistic statement, not an eigenangle level repulsion theorem.
+The lower constant may be small; no claim of ratio→1 or the sharp transition constant at x~1/r. For X=(log N)^2, r=⌊N^γ⌋ for any fixed 0<γ<1/6 meets the hypotheses, giving genuine polynomial small-ball control of actual compatible trace magnitude alongside the already proved moderate-deviation upper tail up to degree r. This is a trace-statistic statement, not an eigenangle level repulsion theorem.
 
 ## 2. Exact alternating matching graph and stable group isomorphism
 

@@ -1,0 +1,166 @@
+{
+  "schema": "bgs-reviewed-nonproved-dependency-v1",
+  "scope": "Explicit reviewed edges from proved claims to nonproved claims; only the named definition, context, discharged premise or proved constituent is used. This is a dependency interpretation record, not mathematical proof or status promotion. New or changed edges require explicit scoped review.",
+  "edges": [
+    {
+      "claim": "BGS-TRACE-076",
+      "dependency": "BGS-TRACE-060",
+      "dependency_state": "conditional",
+      "classification": "discharged_or_proved_constituent",
+      "scope": "discharged. Haar feedback source §4 eq14 gives P(A_m(K)^c) ≤ N³(2N)^(-K(1−1/m))→0 for fixed K>3; eq15 conditional intersection uniformly in deterministic initial U, integrate independent Haar initial law. §5 relative entropy D_N=O(logN) uses K fixed through limsup, then K→∞; no assertion of single prescribed-K survival in O(logN) class. Sections 1–3 independent. Scope remains random feedback, not literal physical deterministic spectral law.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-077",
+      "dependency": "BGS-TRACE-073",
+      "dependency_state": "conditional",
+      "classification": "discharged_or_proved_constituent",
+      "scope": "unconditional local ingredients only. Green source header and §§2–4 import C3 mean, C4 centered noise, C5 norm when δ≤1/4, C6 smooth potential. They are proved local lemmas of 073, not the all-time-flatness conclusion C7/C9. Stop before failing entry guard, retain first crossing via full next-state inverse estimate; probability unconditional on stopped prefix only; no claim of reaching final depth. Registry records premise discharge.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-080",
+      "dependency": "BGS-TRACE-060",
+      "dependency_state": "conditional",
+      "classification": "discharged_or_proved_constituent",
+      "scope": "discharged by F1 flatness with matching m=ceil(ell^(4+κ)), κ_clock=3+κ in source §10; sum P(A_m^c) and intersection probability. Deterministic-start bound ||P−J||≤1/100 and max intensity≤C0/N, uniform ports, fresh phases required. No future conditioning.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-080",
+      "dependency": "BGS-TRACE-073",
+      "dependency_state": "conditional",
+      "classification": "discharged_or_proved_constituent",
+      "scope": "C9 only for additional reversal corollary §11, explicit startup ||B_N||op→0 (FM022 for actual odd-N map). C9's A_m intersect bound combined with F1's P(A_m^c) and threshold N^(1/p)ρ_R<g_R/2. Core F1 and clocks do not require reversal startup.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-213",
+      "dependency": "BGS-TRACE-206",
+      "dependency_state": "open",
+      "classification": "definition_only",
+      "scope": "definition only. lineI_rprime_reduction.md §4 exact partition inserts frozen Res_m, disjointness proof, sufficient implication from E'',T'',D each o(m). None asserted. No use of W'_m=o(m).",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-225",
+      "dependency": "BGS-TRACE-206",
+      "dependency_state": "open",
+      "classification": "definition_only",
+      "scope": "definition only. lineJ_d7_twisted_coefficient.md §4 fixed included level d=7 and D7 cross/square expansion, finite spectral enclosures, six-sample window. Does not infer whole W' convergence; remaining levels uncontrolled.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-228",
+      "dependency": "BGS-TRACE-206",
+      "dependency_state": "open",
+      "classification": "definition_only",
+      "scope": "definition only. Same note §6 CRT inheritance identity of weights, coprime odd c,e and ce|h_m. No asymptotic mean assertion.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-236",
+      "dependency": "BGS-TRACE-231",
+      "dependency_state": "conditional",
+      "classification": "discharged_or_proved_constituent",
+      "scope": "uses proved subparts J3(1),(2) only; H_arg removed for infinitude by 235's irrational/rational case split, not proved. J3 common-numerator inequality gives W'≥−4m + positive term + φ⁻¹O♮ on S⁺. Algebra: if frozen R' then W'=o(m), hence O♮ normalized must compensate exponentially there. Refutation IF H♮ holds is implication, H♮ open. Source phrase \"Assume Theorem J/J3\" ambiguous in isolation, but exact registry boundary and displayed steps explicitly restrict to (1),(2). Recommend source/registry dependency_scope clarify no use of conditional J3 conclusion, keep common numerator in any cancellation estimate.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-237",
+      "dependency": "BGS-TRACE-206",
+      "dependency_state": "open",
+      "classification": "definition_only",
+      "scope": "definition only. lineK_harg_removal.md §3 prime split q∥h, exact word grouping and isotropic sum identity. q≠7 and 2 square modulo q. No assumption W'_m=o(m).",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-238",
+      "dependency": "BGS-TRACE-206",
+      "dependency_state": "open",
+      "classification": "definition_only",
+      "scope": "definition only. Same §4 inclusion from |Zρ|/d and positivity floor Dev≥−n_d |Zρ|²/d²; sufficiently large levels absorbed by numerical scale using standing proved spectral inputs. Not sign of entire remainder.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-254",
+      "dependency": "BGS-TRACE-206",
+      "dependency_state": "open",
+      "classification": "definition_only",
+      "scope": "phase/model definition only. lineL_op_open_range.md §3 autocorrelation cancellation for exact/mod-h collision by Bessel identity. Explicitly does not imply C1 or control individual levels. Separate dependency hygiene: source caveat says phase congruence taken as given [N] in referee; exact congruence independently proved by TRACE212 §2–3, also used explicitly in TRACE263. Recommend adding 212 direct dependency and updating caveat to distinguish referee did not rederive versus current independently audited congruence. Not use of open R'; no new proof premise thereby identified.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-263",
+      "dependency": "BGS-TRACE-206",
+      "dependency_state": "open",
+      "classification": "definition_only",
+      "scope": "definition only. Same §8 S1 uses proved 212 norm congruence and exact product Jacobi–Anger; complex weighted walk, Fourier modulus one. No R' conclusion.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-266",
+      "dependency": "BGS-TRACE-206",
+      "dependency_state": "open",
+      "classification": "definition_only",
+      "scope": "definition only. Same §8 S4 exact full operator family transfer with period p and established transfer law 203/216. Finite Galerkin approximation not exact; corrected registry scope retains full operator. No W'_m limit.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-272",
+      "dependency": "BGS-TRACE-206",
+      "dependency_state": "open",
+      "classification": "definition_only",
+      "scope": "definition only. lineMN_conductor_structure.md §2 M4a arithmetic disjoint primary families, gcd conditions, finite exact controls. No mean-law premise.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-273",
+      "dependency": "BGS-TRACE-206",
+      "dependency_state": "open",
+      "classification": "definition_only",
+      "scope": "definition only. §2 M4b uses standing Line F lower bound to show inclusion for ±2,8 all eligible levels m≥15; ±2,16 remains open. Not asymptotic R'.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-275",
+      "dependency": "BGS-TRACE-206",
+      "dependency_state": "open",
+      "classification": "definition_only",
+      "scope": "definition only. §2 M5 expand Dev with cross deficit and squared modulus, Cauchy lower floor; sufficient conservative scale, not actual full sign.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-316",
+      "dependency": "BGS-TRACE-206",
+      "dependency_state": "open",
+      "classification": "definition_only",
+      "scope": "definition only. lineN5N18_gas_conditional.md registration and N17b CRT count at h=8119, φ/units arithmetic; exclusion of nonunits is definition. No asymptotic import.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-317",
+      "dependency": "BGS-TRACE-206",
+      "dependency_state": "open",
+      "classification": "definition_only",
+      "scope": "definition only. N17b level bookkeeping uses exact TRACE213 partition and nonnegative actual square weights to show NR≥−RMT≥−4m and per-level floor. No mean-limit assumption.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-347",
+      "dependency": "BGS-TRACE-305",
+      "dependency_state": "open",
+      "classification": "context_only",
+      "scope": "target context. REPORT_H7_SCOPE.md §4 finite vertex obstruction concerns sufficient per-orbit reading only; aggregate H7* remains open, neither proved nor refuted. No implication of untruncated operator or all conductors.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    },
+    {
+      "claim": "BGS-TRACE-347",
+      "dependency": "BGS-TRACE-325",
+      "dependency_state": "conditional",
+      "classification": "context_only",
+      "scope": "conditional theorem context. §4 notes finite p=19,29 witnesses cannot establish or refute hypotheses required on infinite p≥p_thr; even robust p1≥1409. Not acceptance of H0/H1/H5–H8 or corrected B_p>0 same infinite subsequence. No use of pending TRACE320/324.",
+      "review": "record/audits/legacy_batch102_20261227/dependency-status-audit.md"
+    }
+  ]
+}

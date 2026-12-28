@@ -7,7 +7,7 @@ Separate corollary of the already reviewed `native-harmonic-relative-cdf-trace-l
    W_1(\mathcal L(Z),\mathcal L(E))=O(r^{-1/2}),\qquad
    W_1(\mathcal L(|\operatorname{Tr}V|),\mathcal L(\sqrt E))=O(r^{-1/2}).
 \]
-The second comparator has density 2u e^{-u²} for u≥0; this is a **radial** complex-Gaussian comparator, not a result about the complex trace argument or its joint law. For X=(log N)^2, r=⌊N^γ⌋, every γ<1/6 is allowed. No fixed physical τ, literal pin, or eigenphase process law is inferred.
+The second comparator has density 2u e^{-u²} for u≥0; this is a **radial** complex-Gaussian comparator, not a result about the complex trace argument or its joint law. For X=(log N)^2, r=⌊N^γ⌋, every 0<γ<1/6 is allowed. No fixed physical τ, literal pin, or eigenphase process law is inferred.
 
 **Proof.** For real one-dimensional probability measures with finite first moments, W1 equals the integral of the absolute CDF difference. One can verify directly by the monotone quantile coupling: for each threshold t, the two events that the coupled variables lie below t are nested, so their indicator discrepancy probability is the CDF difference in absolute value; integrate over t by the pointwise absolute-distance indicator representation. Every coupling has discrepancy probability at least the CDF difference, giving optimality. Here Z is bounded by N², and E has finite first moment.
 
@@ -16,7 +16,7 @@ Put T=2 log r, eventually 1≤T≤b in the CDF theorem. Its bound gives
  \int_0^T|F_Z(t)-F_E(t)|dt
  \le C r^{-1/2}\int_0^\infty e^{-t}\sqrt t\,dt+ C T/r=O(r^{-1/2}).
 \]
-For the tails choose k=floor T, eventually 2≤k≤r. The prior relative factorial moment bound yields M_k=E Z^k≤2k!. Markov, integration, and Stirling's bound k!≤C√k(k/e)^k give
+For the tails choose k=floor T, eventually 2≤k≤r. The prior relative factorial moment bound yields \(M_k=\mathbb E[Z^k]\le 2k!\). Markov, integration, and Stirling's bound k!≤C√k(k/e)^k give
 \[
  \begin{split}
  \int_T^\infty \Pr(Z>t)dt

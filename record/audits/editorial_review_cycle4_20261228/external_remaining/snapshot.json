@@ -1,0 +1,249 @@
+{
+  "revision": "ed4fa845d001aa4544bfd17ae31258e7d6db4a27",
+  "external_records": [
+    {
+      "id": "EXT-BH-2026",
+      "authors": [
+        "Paul Bourgade",
+        "Jiaoyang Huang"
+      ],
+      "title": "Loop Equations Characterize Random Matrix Statistics",
+      "identifier": "arXiv:2607.07617",
+      "pinned_version": "v2",
+      "locator": "Theorem 1.9",
+      "checked_on": "2026-09-22",
+      "mapping": "Used only for the loop-hierarchy characterization/convergence implication. The approximate mixed loop equations for the maintained deterministic model remain a project hypothesis.",
+      "project_sources": [
+        "mathematics/fixed-map/fixed_map_resolvent_frontier.md",
+        "record/claim_ledger.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-BH-2026"
+    },
+    {
+      "id": "EXT-BLV-2009",
+      "authors": [
+        "Andrea Bandini",
+        "Ignazio Longhi",
+        "Stefano Vigni"
+      ],
+      "title": "Torsion points on elliptic curves over function fields and a theorem of Igusa",
+      "identifier": "DOI:10.1016/j.exmath.2008.06.001; arXiv:0804.1425v2",
+      "pinned_version": "arXiv v2 / Expositiones Mathematicae 27 (2009)",
+      "locator": "Theorems 1.3-1.4 and Lemma 4.1",
+      "checked_on": "2026-09-20",
+      "mapping": "Supplies arithmetic openness/irreducibility input in the corrected elliptic off/off route after project-specific non-isotriviality and singular-support checks.",
+      "project_sources": [
+        "mathematics/cayley-arithmetic/offoff_elliptic_spike_theorem.md",
+        "literature/bibliography.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-BLV-2009"
+    },
+    {
+      "id": "EXT-IK-2004",
+      "authors": [
+        "Henryk Iwaniec",
+        "Emmanuel Kowalski"
+      ],
+      "title": "Analytic Number Theory",
+      "identifier": "DOI:10.1090/coll/053",
+      "pinned_version": "AMS Colloquium Publications 53 (2004)",
+      "locator": "Theorem 17.1 (Bombieri-Vinogradov)",
+      "checked_on": "2026-09-04",
+      "mapping": "Used only for the stated dyadic averaged split-design prime-counting arguments; no pointwise PNT for a varying modulus is assumed.",
+      "project_sources": [
+        "mathematics/cayley-arithmetic/cayley_jacobi_trace_average.md",
+        "literature/bibliography.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-IK-2004"
+    },
+    {
+      "id": "EXT-KT-2009",
+      "authors": [
+        "Makoto Katori",
+        "Hideki Tanemura"
+      ],
+      "title": "Non-Equilibrium Dynamics of Dyson's Model with an Infinite Number of Particles",
+      "identifier": "arXiv:0812.4108v3; DOI:10.1007/s00220-009-0912-3",
+      "pinned_version": "v3, 19 June 2009",
+      "locator": "(1.1), (1.5)-(1.7), pp.1,4; Theorem 2.2, p.7; Section 4.3, pp.20-21",
+      "checked_on": "2026-10-05",
+      "mapping": "Prior integer-lattice Dyson relaxation kernel and sine attraction, credited as known. Source Brownian spatial time is project Nt/(4 pi^2); transpose the equal-time kernel and shift the uniform lattice phase. FLOW-018 independently derives the finite circular limit, without importing line truncation topology or a new infinite SDE construction.",
+      "project_sources": [
+        "mathematics/fixed-map/clock_structure_and_noise_scale.md",
+        "literature/critical_noise_sources_20261005.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-KT-2009"
+    },
+    {
+      "id": "EXT-HUANG-SERT-2022",
+      "authors": [
+        "Cheng-Chao Huang"
+      ],
+      "title": "Explicit Bounds for Linear Forms in the Exponentials of Algebraic Numbers",
+      "identifier": "arXiv:2112.05004; ISSAC 2022",
+      "pinned_version": "arXiv:2112.05004 PDF observed 24 November 2026 (ISSAC 2022)",
+      "locator": "Theorem 5.1, quoting Sert Theorem 3",
+      "checked_on": "2026-11-24",
+      "mapping": "The gap note bounds the nonzero moment determinant by expressing it as a polynomial in exponentials of Q-linearly independent algebraic elements. Sert supplies a lower bound only after the field, degree and height estimates are established. Project application remains verification-pending.",
+      "project_sources": [
+        "mathematics/fixed-map/archive_continuation/effective_gaps/README.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261124_bgs_f.json#EXT-HUANG-SERT-2022"
+    }
+  ],
+  "direct_claims": [
+    {
+      "id": "BGS-BGS-001",
+      "title": "Fixed-strength microscopic BGS universality for the maintained frozen map",
+      "state": "open",
+      "ledger_status": "OPEN",
+      "source": "mathematics/fixed-map/fixed_map_resolvent_frontier.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-002",
+        "BGS-FM-003",
+        "BGS-FM-004",
+        "BGS-LOOP-001",
+        "BGS-TRACE-004",
+        "BGS-TRACE-005"
+      ],
+      "external_dependencies": [
+        "EXT-BH-2026"
+      ],
+      "evidence": [],
+      "verifiers": [],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "No current theorem supplies the model-specific Heisenberg-scale signed cancellation for the full spectrum of the prescribed odd-dimensional propagator. The exclusion of selected inherited symmetries does not by itself prove the CUE local law.",
+      "closure_condition": "Prove weak convergence of the uniform-origin microscopic process for the full prescribed odd-dimensional spectrum to Sine2. The all-order TRACE-005 comparison to Haar U(N), with the stated test class, is a sufficient route; a mixed-resolvent approach must be justified by an appropriate implication."
+    },
+    {
+      "id": "BGS-LOOP-001",
+      "title": "Full mixed loop hierarchy implies target compact anchored correlations",
+      "state": "conditional",
+      "ledger_status": "EXACT + EXTERNAL-THEOREM; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "source": "mathematics/fixed-map/fixed_map_resolvent_frontier.md",
+      "dependencies": [
+        "BGS-TRACE-002",
+        "BGS-FM-007"
+      ],
+      "external_dependencies": [
+        "EXT-BH-2026"
+      ],
+      "evidence": [
+        "supplement/fixed_map/README.md",
+        "supplement/fixed_map/resolvent-flow/loop_test_reductions.md",
+        "archive/record/loop_test_reductions_review_20261006.md",
+        "archive/evidence/loop_reductions_20261006/provenance.json",
+        "record/audits/legacy_batch3_20261227/loop-fm012013.md",
+        "evidence/executions/20261227/legacy_batch3/replay_legacy_loop_fm012013.txt"
+      ],
+      "verifiers": [
+        "computations/verification/loop_test_reductions.py",
+        "computations/maintenance/tests/test_loop_test_reductions.py",
+        "computations/verification/replay_legacy_loop_fm012013.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/CueLoopKernels.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "boundary": "Single-anchor/all-order and countably dense mixed tests suffice for the whole-space compact-uniform hypothesis. FM-007 is used only for actual logarithmic short-leg deletion, O(N^(-1/40) log N) with the original denominator, not for external characterization. Actual anchors, long-long signed residual and full hierarchy remain open. Formalization coverage is integer kernels only: formalization/Bgs/CueLoopKernels.lean proves cleared-denominator cubic identities (cubic_below_dimension, cubic_positive_part, eliminate_cubic); it does not formalize trace expectations, real/complex analysis, or BGS. Independent 2026-12-27 review: Independent mixed-loop sufficiency, normalization, signed residual and compactness; original Bourgade–Huang theorem and hypotheses checked. Actual mixed residual premise remains conditional.",
+      "closure_condition": "The whole-space compact-uniform hypothesis holds beyond the single-anchor/ all-order and countably dense mixed tests: actual anchors, the long-long signed residual and the full hierarchy are established. FM-007's role remains actual logarithmic short-leg deletion, O(N^(−1/40) log N) with the original denominator, not external characterization."
+    },
+    {
+      "id": "BGS-FLOW-018",
+      "title": "Exact clock covariance, sharp signed pair relaxation and all-order critical noise law",
+      "state": "proved",
+      "ledger_status": "PROJECT PROOF + PRIOR CLOCK KERNEL + INDEPENDENT INTERNAL CHECK OF NEW IMPLICATIONS + FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "source": "mathematics/fixed-map/clock_structure_and_noise_scale.md",
+      "dependencies": [
+        "BGS-FLOW-007",
+        "BGS-FLOW-015",
+        "BGS-FLOW-016",
+        "BGS-FLOW-017",
+        "BGS-TRACE-007"
+      ],
+      "external_dependencies": [
+        "EXT-FORRESTER-1996",
+        "EXT-KT-2009"
+      ],
+      "boundary": "Odd-N Brownian clock start. Exact Fourier second moment, equal positive/negative mesh masses, uniform signed pair CUE bound 8/(Nt)^2 for Nt>=1; sharp joint leading measure delta_1+delta_-1-2delta_0 when Nt->infty,t->0. All fixed critical factorial/moment limits, synchronous ordered-lift matching robustness and small-noise clock preservation iff Nt->0. Original uncentered-chain annealed critical corollary retains 1/N<=t->0,t^2 log N->0 and one superpolynomial step sequence; no critical quenched or sub-1/N chain theorem. Exact noisy-clock Abel sign and coefficient, no time monotonicity. No actual frozen-map clock matching, actual signed-defect estimate, full BGS or priority certificate. Independent 2026-12-27 review: Independent exact odd-clock circular Brownian covariance and signed pair/critical noise law, 52 exact mesh mass identities; stochastic clock scope only.",
+      "evidence": [
+        "archive/evidence/executions/20261005/critical-noise/manifest.json",
+        "archive/evidence/executions/20261005/critical-noise/checks.json",
+        "archive/record/critical_noise_review_20261005.md",
+        "record/audits/legacy_batch3_20261227/flow017021.md",
+        "evidence/executions/20261227/legacy_batch3/replay_legacy_flow017021.txt"
+      ],
+      "verifiers": [
+        "computations/verification/clock_structure_and_heat_projection.py",
+        "computations/verification/replay_legacy_flow017021.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-361",
+      "title": "Explicit nonzero-gap floor for the exact kicked family",
+      "state": "proved",
+      "ledger_status": "TWO INDEPENDENT SCOPED ANALYTIC PROOF RECONSTRUCTIONS (2026-12-27) + EXACT FINITE REPLAYS; IMPORTED HUANG/SERT THEOREM REVIEWED; HISTORICAL PENDING STATUS RETAINED IN EPOCH; NO FULL LEAN PROOF",
+      "source": "mathematics/fixed-map/archive_continuation/effective_gaps/README.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-TRACE-360"
+      ],
+      "external_dependencies": [
+        "EXT-HUANG-SERT-2022"
+      ],
+      "evidence": [
+        "evidence/executions/20261124/bgs_f_november/README.md",
+        "evidence/executions/20261226/historical/november.log",
+        "record/audits/legacy_batch19_20261227/trace361367.md",
+        "evidence/executions/20261227/legacy_batch19/replay_legacy_trace361367_replay.txt",
+        "record/audits/legacy_batch21_20261227/trace361-second.md",
+        "evidence/executions/20261227/legacy_batch21/replay_legacy_trace361_second.txt"
+      ],
+      "verifiers": [
+        "computations/verification/bgs_f_november/effective_gaps/check_intervals.py",
+        "computations/verification/bgs_f_november/effective_gaps/check_matrix.py",
+        "computations/verification/replay_legacy_trace361367_replay.py",
+        "computations/verification/replay_legacy_trace361_second.py"
+      ],
+      "formalization": [],
+      "manuscript": [
+        "manuscript/unified_sections/november_fixed_map_continuation.tex"
+      ],
+      "boundary": "For arbitrary odd N>=3, nonzero gaps only. Fully reviewed height, field discriminant, exponent basis and effective transcendence argument with imported Huang/Sert Theorem 5.1; the time-average conclusion applies only far beyond Heisenberg scale. The optional seven-power multiplicity corollary uses TRACE360. No microscopic spacing, universal simple spectrum, or full Lean proof.",
+      "proof_dependencies": [
+        "mathematics/fixed-map/archive_continuation/effective_gaps/BGS_Effective_Gaps.tex"
+      ],
+      "review_provenance": "Two separate all-N source proofs re-reviewed, primary imported theorem hypotheses checked, independent exact 143808 raw kernel/Egorov identities and N49 intervals reproduced. Finite controls do not constitute proof of the all-N bound."
+    }
+  ],
+  "registered_transitive_dependents_including_cycles": {
+    "BGS-BGS-001": [],
+    "BGS-LOOP-001": [
+      "BGS-BGS-001"
+    ],
+    "BGS-FLOW-018": [],
+    "BGS-TRACE-361": []
+  },
+  "source_sha256": {
+    "mathematics/fixed-map/clock_structure_and_noise_scale.md": "5591065704ed58492cae4127f53c8e4631bd6b5620e5ced1f355fb3f2aec518d",
+    "mathematics/fixed-map/archive_continuation/effective_gaps/README.md": "0a1f3f8fff943fec4d39e9a88d735bd42eb53566d63e9eb8c77f23f42eca31bd",
+    "mathematics/fixed-map/archive_continuation/effective_gaps/BGS_Effective_Gaps.tex": "5778988a2ce50ecd21f2c14841199561a92804abfe1fc70e15c787ebfad79543",
+    "mathematics/cayley-arithmetic/offoff_elliptic_spike_theorem.md": "68a62e3a64c4984122b6459c507bb21b30b710c8f57495ddf8e8136c85aeed2e",
+    "mathematics/cayley-arithmetic/cayley_jacobi_trace_average.md": "70e13838fd69626e34f80cef7e2ac7c27ad99f6a9494acc1198240c2396b1d18",
+    "mathematics/fixed-map/fixed_map_resolvent_frontier.md": "1f543ac9ada32fc44235ea2612f7ecdbc36ed3d9374bc1ebd789df1a33bb9424",
+    "supplement/fixed_map/resolvent-flow/loop_bridge.md": "6b39a41725859ceb751a834cb139c1d54fadb297525e6abfa959e14d700b2a2f",
+    "literature/critical_noise_sources_20261005.md": "e046ca4b7e0d82fa0800c4919cd41673267b273cd6f48fec6d140a5decfda201"
+  },
+  "registry_sha256": "3a88d8a4482acb2275b842a8eda0322c8a75ce23873abe6e2a1fa2dda5d18225",
+  "external_registry_sha256": "61529d146c6265e98fb3f0c9b6d6058db839b6e106add535d2e67869f0570223"
+}

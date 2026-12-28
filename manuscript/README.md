@@ -13,12 +13,12 @@ The full current PDF is stored as verified exact byte parts because the Git conn
 
 Reconstruct the identical PDF with `python computations/maintenance/manuscript_pdf_parts.py --output BGS_unified_current.pdf` from the repository root.
 
-- [BGS_unified.pdf.part01](artifacts/20261228_editorial/BGS_unified.pdf.part01) — 9500000 bytes.
-- [BGS_unified.pdf.part02](artifacts/20261228_editorial/BGS_unified.pdf.part02) — 9405174 bytes.
+- [BGS_unified.pdf.part01](artifacts/20261228_editorial_cycle4/BGS_unified.pdf.part01) — 9500000 bytes.
+- [BGS_unified.pdf.part02](artifacts/20261228_editorial_cycle4/BGS_unified.pdf.part02) — 9415783 bytes.
 
 **3211 pages**; verified typesetting build on 2026-12-28 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
 
-SHA-256: `840ce59a273f0b2c42c519122719540aba48efcf26d3140ee88d790ba30f3caa`.
+SHA-256: `c66e57490eabdcd31093c826a7fe2b450839a562d356c4db85a93483bc5fe399`.
 
 The recorded TeX input hashes match the checked-in source.
 

@@ -18,6 +18,15 @@ plateau normalization and tent integral are included for review; this new
 module requires its own successful exact-head Lean compilation. The previous
 job below does not certify this new source.
 
+A second proposed [partition trace bridge](Bgs/TracePartitionBridge.lean)
+connects the actual `TraceStatement.DU` to the existing injective-index
+`distinctSum` at orders two and three, assuming an explicit equality of
+the matrix power traces with those of the phase list. It does not assert
+that spectral representation, arbitrary-order identification, or a BGS
+limit. The accompanying exact finite Gaussian-integer replay checks its
+combinatorial signs and indexing; Lean compilation remains a separate
+required gate.
+
 A lexical scan of the reachable source found no active `sorry` or
 `admit` tokens. The 19 intentionally excluded draft files contain 203
 uncommented `sorry` occurrences and are not part of the build.

@@ -96587,79 +96587,451 @@ Explicit range: for r=\ensuremath{\lfloor}N\^{}\ensuremath{\gamma}\ensuremath{\r
 % Historical integration metadata: mandatory exact-head checks remain pending.
 \textbf{Registry:} BGS-TRACE-1790. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
 
-\textbf{Candidate new analytic theorem, for independent review.} Retain the actual weak triangular strength \ensuremath{\beta}, arithmetic N=41\^{}n, full compatible deck matrix law and the degree-sensitive harmonic rate of \nolinkurl{heisenberg-harmonic-commutator-gauge-corridor.md}, final SHA \nolinkurl{500fe11039be45daa18c45b0777322fd8dcd9d61781ddf8f4553535729d906d3}, or the weaker harmonic kinetic source. The latter is not required separately when the stronger gauge corridor applies. The partial matching row was already shown surjective and used for relative trace norms in \nolinkurl{heisenberg-harmonic-relative-trace-moderate-deviations.md}, SHA \nolinkurl{3f312d4f664b89136a245f7e271340217647b1d96e0437d048f35151526f9096}. Here an exact alternating-component contraction estimate and uniform block Gram bound upgrade that row to a group isomorphism in a stable growing-degree range. This yields degree-weighted Laguerre polynomial expectation bounds, relative polynomial-square Gram, and two-sided small-ball comparison at scale 1/r in \textbf{trace squared modulus}, complementing the compatible moderate upper tail. No fixed physical \ensuremath{\tau}, literal pin, local eigenphase law, or exact small-tail ratio claimed.
+% Historical source heading: Candidate new analytic theorem, for independent review.
+% Source revision SHA256 for heisenberg-harmonic-commutator-gauge-corridor.md:
+% 500fe11039be45daa18c45b0777322fd8dcd9d61781ddf8f4553535729d906d3.
+% Source revision SHA256 for heisenberg-harmonic-relative-trace-moderate-deviations.md:
+% 3f312d4f664b89136a245f7e271340217647b1d96e0437d048f35151526f9096.
+\textbf{Standing hypotheses.} Retain the actual weak triangular
+strength \(\beta\), arithmetic \(N=41^n\), full compatible deck matrix
+law and the degree-sensitive harmonic rate of
+\BgsSource{mathematics/fixed-map/heisenberg-harmonic-commutator-gauge-corridor.md}{the gauge-corridor theorem},
+or the weaker harmonic kinetic source. The latter is not required
+separately when the stronger gauge corridor applies. The partial
+matching row was already shown surjective and used for relative trace
+norms in
+\BgsSource{mathematics/fixed-map/heisenberg-harmonic-relative-trace-moderate-deviations.md}{the relative trace moderate-deviation theorem}.
+Here an exact alternating-component contraction estimate and uniform
+block Gram bound upgrade that row to a group isomorphism in a stable
+growing-degree range. This yields degree-weighted Laguerre polynomial
+expectation bounds, relative polynomial-square Gram, and two-sided
+small-ball comparison at scale \(1/r\) in \textbf{trace squared
+modulus}, complementing the compatible moderate upper tail.
+No fixed physical \(\tau\), literal pin, local eigenphase law, or
+exact small-tail ratio claimed.
 
 \subsection{1. Statement}\label{bgs-1790-statement}
 
-Put s=\ensuremath{\beta}\ensuremath{{}^2}, X=Ns, r\ensuremath{\ge}2 integral, and use the exact gauge raw corridor \[X\to\infty,\qquad s r^2 M_N(H_N)\to0,
- \quad H_N=\sqrt N\max(r^2,r(1+n)^2),\] with the four-term envelope M\_N of the gauge theorem. This implies r=o(N\^{}\{1/6\}). Assume additionally X/log N\ensuremath{\to}\ensuremath{\infty} and r\ensuremath{\to}\ensuremath{\infty} for the vanishing-error/small-ball statements. For every fixed a\textgreater0, all clocks m\ensuremath{\ge}aN and compatible h, write V for the actual sampled return endpoint, Z=\textbar Tr V\textbar\ensuremath{{}^2}, q\_N=N\ensuremath{{}^2} e\^{}\{-c\_a X\}, with c\_a\textgreater0 as in the actual harmonic rate. Let L\_d(x)=\ensuremath{\sum}\_\{j=0\}\^{}d(-1)\^{}j binom(d,j)x\^{}j/j! denote ordinary Laguerre polynomials, orthonormal against e\^{}\{-x\}dx on {[}0,\ensuremath{\infty}). Then, uniformly all 1\ensuremath{\le}d\ensuremath{\le}r, \[|\mathbb E_{h,m} L_d(Z)|\le C\frac{q_N^d}{d!}.          \tag{1}\] For every complex polynomial p of degree at most k, 1\ensuremath{\le}k\ensuremath{\le}r/2, \[\boxed{\left|\mathbb E_{h,m}|p(Z)|^2-\int_0^\infty|p(x)|^2e^{-x}dx\right|
-       \le C(e^{C' k q_N}-1)\int_0^\infty|p(x)|^2e^{-x}dx .}                \tag{2}\] Thus in the orthonormal Laguerre basis to degree k, the positive moment Gram matrix of Z tends to identity in \textbf{operator norm uniformly at k\ensuremath{\le}r/2}, rather than just entrywise moment matching. There is also the weighted-polynomial estimate, for 2k+1\ensuremath{\le}r, \[\left|\mathbb E Z|p(Z)|^2-\int_0^\infty x|p(x)|^2e^{-x}dx\right|
-       \le C k(e^{C' k q_N}-1)\int_0^\infty|p(x)|^2e^{-x}dx .                \tag{3}\] This last bound is an absolute error relative to the unweighted polynomial norm, not a weighted relative estimate for arbitrary p.
+Put \(s=\beta^2\), \(X=Ns\), \(r\ge2\) integral, and use the exact
+gauge raw corridor
+\[
+ X\to\infty,\qquad s r^2 M_N(H_N)\to0,
+ \quad H_N=\sqrt N\max(r^2,r(1+n)^2),
+\]
+with the four-term envelope \(M_N\) of the gauge theorem.
+This implies \(r=o(N^{1/6})\).
+Assume additionally \(X/\log N\to\infty\) and \(r\to\infty\)
+for the vanishing-error/small-ball statements.
+For every fixed \(a>0\), all clocks \(m\ge aN\) and compatible
+\(h\), write \(V\) for the actual sampled return endpoint,
+\(Z=|\operatorname{Tr}V|^2\), \(q_N=N^2e^{-c_a X}\), with
+\(c_a>0\) as in the actual harmonic rate.
+Let \(L_d(x)=\sum_{j=0}^d(-1)^j\binom dj x^j/j!\) denote ordinary
+Laguerre polynomials, orthonormal against \(e^{-x}\,dx\)
+on \([0,\infty)\).
+Then, uniformly for all \(1\le d\le r\),
+\[
+ |\mathbb E_{h,m} L_d(Z)|\le C\frac{q_N^d}{d!}.          \tag{1}
+\]
+For every complex polynomial \(p\) of degree at most \(k\),
+\(1\le k\le r/2\),
+\[
+ \boxed{\left|\mathbb E_{h,m}|p(Z)|^2-\int_0^\infty|p(x)|^2e^{-x}dx\right|
+       \le C(e^{C' k q_N}-1)\int_0^\infty|p(x)|^2e^{-x}dx .}                \tag{2}
+\]
+Thus in the orthonormal Laguerre basis to degree \(k\), the positive
+moment Gram matrix of \(Z\) tends to identity in \textbf{operator
+norm uniformly at \(k\le r/2\)}, rather than just entrywise moment
+matching. There is also the weighted-polynomial estimate, for
+\(2k+1\le r\),
+\[
+ \left|\mathbb E Z|p(Z)|^2-\int_0^\infty x|p(x)|^2e^{-x}dx\right|
+       \le C k(e^{C' k q_N}-1)\int_0^\infty|p(x)|^2e^{-x}dx .                \tag{3}
+\]
+This last bound is an absolute error relative to the unweighted
+polynomial norm, not a weighted relative estimate for arbitrary \(p\).
 
-There exist fixed positive constants c,C, independent of all dimension, h,m,x parameters, such that eventually, uniformly every x\ensuremath{\ge}0, \[\mathbb P_{h,m}(Z\le x)\le C(x+1/r),                          \tag{4}\] and uniformly when 48/r\ensuremath{\le}x\ensuremath{\le}1, \[c x\le\mathbb P_{h,m}(Z\le x)\le C x .                   \tag{5}\] The lower constant may be small; no claim of ratio\ensuremath{\to}1 or the sharp transition constant at x\textasciitilde1/r. For X=(log N)\^{}2, r=\ensuremath{\lfloor}N\^{}\ensuremath{\gamma}\ensuremath{\rfloor} for any fixed \ensuremath{\gamma}\textless1/6 meets the hypotheses, giving genuine polynomial small-ball control of actual compatible trace magnitude alongside the already proved moderate-deviation upper tail up to degree r. This is a trace-statistic statement, not an eigenangle level repulsion theorem.
+There exist fixed positive constants \(c,C\), independent of all
+dimension, \(h,m,x\) parameters, such that eventually, uniformly
+for every \(x\ge0\),
+\[
+ \mathbb P_{h,m}(Z\le x)\le C(x+1/r),                          \tag{4}
+\]
+and uniformly when \(48/r\le x\le1\),
+\[
+ c x\le\mathbb P_{h,m}(Z\le x)\le C x .                   \tag{5}
+\]
+The lower constant may be small; no claim of ratio tending to one
+or the sharp transition constant at \(x\sim1/r\).
+For \(X=(\log N)^2\), \(r=\lfloor N^\gamma\rfloor\) with fixed
+\(0<\gamma<1/6\) meets the hypotheses, giving genuine polynomial
+small-ball control of actual compatible trace magnitude alongside the
+already proved moderate-deviation upper tail up to degree \(r\).
+This is a trace-statistic statement, not an eigenangle level repulsion
+theorem.
 
 \subsection{2. Exact alternating matching graph and stable group isomorphism}\label{bgs-1790-exact-alternating-matching-graph-and-stable-group-isomorphism}
 
-Write H=C\^{}N, K\_j=H\^{}\{\ensuremath{\otimes}j\}\ensuremath{\otimes}bar H\^{}\{\ensuremath{\otimes}j\}, H\_j its harmonic intersection of kernels of all normalized one-Bell contractions as in the audited harmonic source; H\_0=K\_0 trivial. For fixed r, a partial matching P of r\ensuremath{-}d disjoint left/right pairs defines the isometric group intertwiner E\_P:K\_d\ensuremath{\to}K\_r inserting \ensuremath{\Omega}=N\^{}-1/2\ensuremath{\sum}\_a e\_a\ensuremath{\otimes}bar e\_a at each pair, in natural ordering of the remaining left and right slots. There are M\_\{r,d\}=binom(r,d)\^{}2(r\ensuremath{-}d)! such matchings. The row of their restrictions to H\_d across all d is surjective, by the already proved induction K\_r=H\_r+\ensuremath{\sum}\_\{ij\}E\_\{ij\}K\_\{r\ensuremath{-}1\}. Composed disjoint insertions agree exactly independently of order; every partial matching occurs once in the row. This is the upper multiplicity count of the previous trace theorem. We prove that here the row is \emph{also injective}.
+Write \(H=\mathbb C^N\),
+\(\mathcal K_j=H^{\otimes j}\otimes\overline H^{\otimes j}\),
+\(\mathcal H_j\) its harmonic intersection of kernels of all
+normalized one-Bell contractions as in the audited harmonic source;
+\(\mathcal H_0=\mathcal K_0\) trivial.
+For fixed \(r\), a partial matching \(P\) of \(r-d\) disjoint
+left/right pairs defines the isometric group intertwiner
+\(E_P:\mathcal K_d\to\mathcal K_r\) inserting
+\(\Omega=N^{-1/2}\sum_a e_a\otimes\overline e_a\) at each pair,
+in natural ordering of the remaining left and right slots.
+There are \(M_{r,d}=\binom rd^2(r-d)!\) such matchings.
+The row of their restrictions to \(\mathcal H_d\) across all \(d\)
+is surjective, by the already proved induction
+\(\mathcal K_r=\mathcal H_r+\sum_{ij}E_{ij}\mathcal K_{r-1}\).
+Composed disjoint insertions agree exactly independently of order;
+every partial matching occurs once in the row.
+This is the upper multiplicity count of the previous trace theorem.
+We prove that here the row is \emph{also injective}.
 
-Consider the cross map E\_P\^{}* E\_Q:K\_e\ensuremath{\to}K\_d where P size r\ensuremath{-}d, Q size r\ensuremath{-}e, and project on harmonic input and output. Draw the bipartite graph on r left and r right sites with one colored edge for every P pair and another color for every Q pair, including parallel edges when they agree. Each vertex has at most one edge of each color; its components are alternating closed cycles (including two parallel edges), alternating paths, and isolated vertices. Equivalently, on product basis indices the paired Bell edges each impose equality of the adjacent labels and contribute coefficient N\^{}-1/2; the remaining labels are the free input indices for Q and free output indices for P. This explicitly determines every matrix entry by summing consistent label assignments over internal vertices. There is no implicit noncommuting chart product in this graph calculation.
+Consider the cross map \(E_P^* E_Q:\mathcal K_e\to\mathcal K_d\)
+where \(P\) has size \(r-d\), \(Q\) has size \(r-e\), and project
+on harmonic input and output.
+Draw the bipartite graph on \(r\) left and \(r\) right sites with
+one colored edge for every \(P\) pair and another color for every
+\(Q\) pair, including parallel edges when they agree.
+Each vertex has at most one edge of each color; its components are
+alternating closed cycles (including two parallel edges), alternating
+paths, and isolated vertices.
+Equivalently, on product basis indices the paired Bell edges each
+impose equality of the adjacent labels and contribute coefficient
+\(N^{-1/2}\); the remaining labels are the free input indices for
+\(Q\) and free output indices for \(P\).
+This explicitly determines every matrix entry by summing consistent
+label assignments over internal vertices.
+There is no implicit noncommuting chart product in this graph calculation.
 
 \begin{itemize}
 \tightlist
 \item
-  A closed component has no free endpoints, contributes a sum over one unconstrained common label, hence factor N in addition to its edge normalization factors. Its length is even, with equally many edges of each color. A common P=Q edge is a two-parallel-edge cycle contributing N and two factors N\^{}-1/2, i.e.~coefficient one.
+  A closed component has no free endpoints, contributes a sum over
+  one unconstrained common label, hence factor \(N\) in addition to
+  its edge normalization factors.
+  Its length is even, with equally many edges of each color.
+  A common \(P=Q\) edge is a two-parallel-edge cycle contributing
+  \(N\) and two factors \(N^{-1/2}\), i.e.~coefficient one.
 \item
-  A nontrivial path has endpoints unpaired in exactly one of P,Q. These are free output slots (unpaired in P) or free input slots (unpaired in Q). If both endpoints are unpaired in Q, the path imposes an equality between two free input labels, one left one right since path length is odd (starts and finishes with P edges). This is an unnormalized Bell contraction on two input free slots. Its restriction to H\_e vanishes, independently of all other disjoint path constraints, by the defining normalized-contraction kernels. If both endpoints are unpaired in P, the adjoint case gives an unnormalized Bell insertion on two free output slots, orthogonal to H\_d.~Consequently any such same-type-free-endpoint path makes the harmonic cross map zero. These statements hold for entangled input/output by linearity of the disjoint coordinate contraction sums; no product state assumption.
+  A nontrivial path has endpoints unpaired in exactly one of \(P,Q\).
+  These are free output slots (unpaired in \(P\)) or free input slots
+  (unpaired in \(Q\)).
+  If both endpoints are unpaired in \(Q\), the path imposes an
+  equality between two free input labels, one left one right since
+  path length is odd (starts and finishes with \(P\) edges).
+  This is an unnormalized Bell contraction on two input free slots.
+  Its restriction to \(\mathcal H_e\) vanishes, independently of
+  all other disjoint path constraints, by the defining
+  normalized-contraction kernels.
+  If both endpoints are unpaired in \(P\), the adjoint case gives
+  an unnormalized Bell insertion on two free output slots, orthogonal
+  to \(\mathcal H_d\).
+  Consequently any such same-type-free-endpoint path makes the
+  harmonic cross map zero.
+  These statements hold for entangled input/output by linearity of
+  the disjoint coordinate contraction sums; no product state assumption.
 \item
-  If a path connects a P-free endpoint to a Q-free endpoint, its length is even (starts with one color and ends with the other), so the endpoints are of the same left/right type and their free labels must agree. Each such path transports one free label, with no free internal index sum. An isolated vertex is simply the identity on the common input/output free label. If every path is of this non-killing type, there must be exactly as many free input as free output labels: d=e. All free maps then form a unitary permutation of the left free slots and separately of the right free slots. Such permutations preserve H\_d, since its contraction set contains all left/right pairs.
+  If a path connects a \(P\)-free endpoint to a \(Q\)-free endpoint,
+  its length is even (starts with one color and ends with the other),
+  so the endpoints are of the same left/right type and their free
+  labels must agree.
+  Each such path transports one free label, with no free internal
+  index sum. An isolated vertex is simply the identity on the common
+  input/output free label.
+  If every path is of this non-killing type, there must be exactly as
+  many free input as free output labels: \(d=e\).
+  All free maps then form a unitary permutation of the left free
+  slots and separately of the right free slots.
+  Such permutations preserve \(\mathcal H_d\), since its contraction
+  set contains all left/right pairs.
 \end{itemize}
 
-Therefore if d\ensuremath{\ne}e the harmonic cross map is exactly zero. For d=e, write b=r-d and C(P,Q) for the number of alternating closed cycle components. For the non-killing diagram, the total normalization from both Bell insertions is N\^{}\{-b\}, while its C(P,Q) internal free sums give N\^{}\{C(P,Q)\}. Thus the harmonic cross map is exactly N\^{}\{-\ensuremath{\ell}\} times a unitary free-slot permutation restricted to H\_d, where \[\ell=b-C(P,Q) .                                       \tag{6}\] For a killing diagram its cross map is zero. When P=Q every cycle is a parallel pair, \ensuremath{\ell}=0, map identity. When P\ensuremath{\ne}Q and non-killing, \ensuremath{\ell}\ensuremath{\ge}1. This proves both the stated exact normalization and the cross-degree orthogonality.
+Therefore if \(d\ne e\) the harmonic cross map is exactly zero.
+For \(d=e\), write \(b=r-d\) and \(C(P,Q)\) for the number of
+alternating closed cycle components.
+For the non-killing diagram, the total normalization from both Bell
+insertions is \(N^{-b}\), while its \(C(P,Q)\) internal free sums
+give \(N^{C(P,Q)}\).
+Thus the harmonic cross map is exactly \(N^{-\ell}\) times a
+unitary free-slot permutation restricted to \(\mathcal H_d\), where
+\[
+ \ell=b-C(P,Q) .                                       \tag{6}
+\]
+For a killing diagram its cross map is zero.
+When \(P=Q\) every cycle is a parallel pair, \(\ell=0\), map identity.
+When \(P\ne Q\) and non-killing, \(\ell\ge1\).
+This proves both the stated exact normalization and the cross-degree
+orthogonality.
 
-We now bound uniformly the off-diagonal row sum of the same-degree insertion Gram. Fix P. In a non-killing diagram decompose the b edges of P by components. A closed component with k\ensuremath{\ge}2 P edges contributes deficit k\ensuremath{-}1 in (6), and changes k P edges, which is at most 2(k\ensuremath{-}1). A nontrivial path with k\ensuremath{\ge}1 P edges has equally many Q edges, contributes deficit k and changes k P edges. Every common parallel edge contributes zero deficit and no changed edge. Hence the number of changed P pairs is at most 2\ensuremath{\ell}. If exactly j P edges change, Q has exactly j new edges (both matchings have cardinality b) and the remaining b\ensuremath{-}j edges equal P. Choosing removed edges costs at most r\^{}j, choosing new ordered endpoint pairs costs at most r\^{}\{2j\}; distinctness constraints can only reduce the count. Summing over 1\ensuremath{\le}j\ensuremath{\le}2\ensuremath{\ell} bounds the number at any deficit \ensuremath{\ell}\ensuremath{\ge}1 by \[(2\ell)r^{6\ell}\le(4r^6)^\ell .                     \tag{7}\] This count deliberately overestimates orderings of the new edges, but is sufficient at our exact degree scaling. It is finite and uniform even if some H\_d is zero.
+We now bound uniformly the off-diagonal row sum of the same-degree
+insertion Gram. Fix \(P\).
+In a non-killing diagram decompose the \(b\) edges of \(P\) by components.
+A closed component with \(k\ge2\) \(P\) edges contributes deficit
+\(k-1\) in (6), and changes \(k\) \(P\) edges, which is at most
+\(2(k-1)\).
+A nontrivial path with \(k\ge1\) \(P\) edges has equally many \(Q\)
+edges, contributes deficit \(k\) and changes \(k\) \(P\) edges.
+Every common parallel edge contributes zero deficit and no changed
+edge. Hence the number of changed \(P\) pairs is at most \(2\ell\).
+If exactly \(j\) \(P\) edges change, \(Q\) has exactly \(j\)
+new edges (both matchings have cardinality \(b\)) and the remaining
+\(b-j\) edges equal \(P\).
+Choosing removed edges costs at most \(r^j\), choosing new ordered
+endpoint pairs costs at most \(r^{2j}\); distinctness constraints can
+only reduce the count.
+Summing over \(1\le j\le2\ell\) bounds the number at any deficit
+\(\ell\ge1\) by
+\[
+ (2\ell)r^{6\ell}\le(4r^6)^\ell .                     \tag{7}
+\]
+This count deliberately overestimates orderings of the new edges,
+but is sufficient at our exact degree scaling.
+It is finite and uniform even if some \(\mathcal H_d\) is zero.
 
-Let G\_d be the block Gram of the row E\_P restricted to H\_d over all P of a fixed size. Its diagonal blocks are identity. The off-diagonal blocks have the norm just proved, zero for killing diagrams and N\^{}\{-\ensuremath{\ell}\} otherwise. By (7), the row sum of off-diagonal block norms is bounded by \[\sum_{\ell\ge1}(4r^6/N)^\ell=o(1) .                   \tag{8}\] The column sum is the same bound since the Gram is selfadjoint. The elementary block Schur inequality (apply scalar row/column sum estimate to component norms) gives \textbar\textbar G\_d\ensuremath{-}I\textbar\textbar\ensuremath{\le}this bound, uniformly d.~Because r=o(N\^{}\{1/6\}), eventually 4r\^{}6/N\ensuremath{\to}0 and G\_d is positive definite with all eigenvalues near one. Hence the row is injective on the same-degree copies of H\_d; by cross-degree orthogonality it is injective on their full direct sum across d.~Its already proved surjectivity now gives a group isomorphism. Its polar is a unitary group intertwiner; there is no need to identify the individual irreducible constituents of H\_d.~In particular for every j\ensuremath{\le}r (same bounds with j in place of r), the degree-j character identity is exactly \[\operatorname{Tr}_{\mathcal K_j}\rho_j(U)=|\operatorname{Tr}U|^{2j}
-                 =\sum_{d=0}^j \binom jd^2(j-d)!\,\chi_{\mathcal H_d}(U).  \tag{9}\] Here \ensuremath{\chi}\_\{H\_d\} is the trace of the degree-d restricted group action. This exact identity applies to every unitary U, not just Haar. The stable-range proof is self-contained and does not rely on representation-theoretic multiplicity classification. It also reproduces Haar invariant rank j! when positive harmonic levels have no Haar invariants.
+Let \(G_d\) be the block Gram of the row \(E_P\) restricted to
+\(\mathcal H_d\) over all \(P\) of a fixed size.
+Its diagonal blocks are identity.
+The off-diagonal blocks have the norm just proved, zero for killing
+diagrams and \(N^{-\ell}\) otherwise.
+By (7), the row sum of off-diagonal block norms is bounded by
+\[
+ \sum_{\ell\ge1}(4r^6/N)^\ell=o(1) .                   \tag{8}
+\]
+The column sum is the same bound since the Gram is selfadjoint.
+The elementary block Schur inequality (apply scalar row/column sum
+estimate to component norms) gives \(\|G_d-I\|\) bounded by this
+quantity, uniformly in \(d\).
+Because \(r=o(N^{1/6})\), eventually \(4r^6/N\to0\) and \(G_d\)
+is positive definite with all eigenvalues near one.
+Hence the row is injective on the same-degree copies of
+\(\mathcal H_d\); by cross-degree orthogonality it is injective on
+their full direct sum across \(d\).
+Its already proved surjectivity now gives a group isomorphism.
+Its polar is a unitary group intertwiner; there is no need to
+identify the individual irreducible constituents of \(\mathcal H_d\).
+In particular for every \(j\le r\) (same bounds with \(j\) in place
+of \(r\)), the degree-\(j\) character identity is exactly
+\[
+ \operatorname{Tr}_{\mathcal K_j}\rho_j(U)=|\operatorname{Tr}U|^{2j}
+                 =\sum_{d=0}^j \binom jd^2(j-d)!\,\chi_{\mathcal H_d}(U).  \tag{9}
+\]
+Here \(\chi_{\mathcal H_d}\) is the trace of the degree-\(d\)
+restricted group action.
+This exact identity applies to every unitary \(U\), not just Haar.
+The stable-range proof is self-contained and does not rely on
+representation-theoretic multiplicity classification.
+It also reproduces Haar invariant rank \(j!\) when positive
+harmonic levels have no Haar invariants.
 
 \subsection{3. Exact Laguerre characters and native exponential expectation}\label{bgs-1790-exact-laguerre-characters-and-native-exponential-expectation}
 
-Using binom(j,d)\^{}2(j-d)!/j!=binom(j,d)/d!, (9) gives for Z=\textbar Tr U\textbar\ensuremath{{}^2} \[Z^j/j!=\sum_{d=0}^j\binom jd\,\chi_{\mathcal H_d}(U)/d! .           \tag{10}\] Binomial inversion yields the exact polynomial identity throughout the stable range \[\frac{\chi_{\mathcal H_d}(U)}{d!}
-     =\sum_{j=0}^d(-1)^{d-j}\binom dj Z^j/j!=(-1)^d L_d(Z).                 \tag{11}\] The harmonic sector of the actual compatible moment has operator norm \ensuremath{\le}C exp{[}-c\ensuremath{\beta}\ensuremath{{}^2}d(m\ensuremath{-}1){]}, under the already audited gauge theorem. At m\ensuremath{\ge}aN, its ordinary internal trace is the expectation of \ensuremath{\chi}\_\{H\_d\}(V). Dimension bound dim H\_d\ensuremath{\le}N\^{}\{2d\} and (11) thus give (1). In particular L0=1 exactly. This is a different and substantially finer statement than relative raw monomial moments: the expectation decays with the Laguerre degree d even after rescaling its combinatorial coefficients.
+Using \(\binom jd^2(j-d)!/j!=\binom jd/d!\), (9) gives for
+\(Z=|\operatorname{Tr}U|^2\)
+\[
+ Z^j/j!=\sum_{d=0}^j\binom jd\,\chi_{\mathcal H_d}(U)/d! .           \tag{10}
+\]
+Binomial inversion yields the exact polynomial identity throughout
+the stable range
+\[
+ \frac{\chi_{\mathcal H_d}(U)}{d!}
+     =\sum_{j=0}^d(-1)^{d-j}\binom dj Z^j/j!=(-1)^d L_d(Z).                 \tag{11}
+\]
+The harmonic sector of the actual compatible moment has operator norm
+\(\le C\exp[-c\beta^2d(m-1)]\), under the already audited gauge theorem.
+At \(m\ge aN\), its ordinary internal trace is the expectation of
+\(\chi_{\mathcal H_d}(V)\).
+Dimension bound \(\dim\mathcal H_d\le N^{2d}\) and (11) thus give (1).
+In particular \(L_0=1\) exactly.
+This is a different and substantially finer statement than relative
+raw monomial moments: the expectation decays with the Laguerre degree
+\(d\) even after rescaling its combinatorial coefficients.
 
-For clarity the orthonormality and recurrence needed below follow from the explicit polynomials, without an external normalization convention. Rodrigues formula \(e^{-x}L_d(x)=\frac1{d!}\frac{d^d}{dx^d}(e^{-x}x^d)\) follows by expanding the derivative. Integrating against polynomials of degree less than d by parts d times gives zero (boundary at 0 vanishes from x\^{}d and its first d\ensuremath{-}1 derivatives, and at infinity from exponential). Integrating against L\_d itself gives 1, since its leading coefficient is (-1)\^{}d/d!, last derivative (-1)\^{}d, and \ensuremath{\int}\_0\ensuremath{\infty}x\^{}d e\^{}-x dx=d! by induction. Hence these L\_d are orthonormal. The exact multiplication recurrence, verified by expansion of the same binomial coefficients (or by orthogonality and leading and next coefficients), is \[x L_j=-(j+1)L_{j+1}+(2j+1)L_j-j L_{j-1},              \tag{12}\] with absent j=\ensuremath{-}1 term at j=0.
+For clarity the orthonormality and recurrence needed below follow
+from the explicit polynomials, without an external normalization
+convention. Rodrigues formula
+\(e^{-x}L_d(x)=\frac1{d!}\frac{d^d}{dx^d}(e^{-x}x^d)\)
+follows by expanding the derivative.
+Integrating against polynomials of degree less than \(d\) by parts
+\(d\) times gives zero (boundary at zero vanishes from \(x^d\) and
+its first \(d-1\) derivatives, and at infinity from exponential).
+Integrating against \(L_d\) itself gives one, since its leading
+coefficient is \((-1)^d/d!\), last derivative \((-1)^d\), and
+\(\int_0^\infty x^d e^{-x}\,dx=d!\) by induction.
+Hence these \(L_d\) are orthonormal.
+The exact multiplication recurrence, verified by expansion of the
+same binomial coefficients (or by orthogonality and leading and
+next coefficients), is
+\[
+ x L_j=-(j+1)L_{j+1}+(2j+1)L_j-j L_{j-1},              \tag{12}
+\]
+with absent \(j=-1\) term at \(j=0\).
 
 \subsection{4. Uniform relative polynomial-square moment Gram}\label{bgs-1790-uniform-relative-polynomial-square-moment-gram}
 
-Let \textbar\textbar p\textbar\textbar\_2 denote ordinary L\ensuremath{{}^2} against e\^{}-x dx. For a polynomial q of degree \ensuremath{\le}b, (12) and triangle inequality on the three orthonormal coefficient shifts give \textbar\textbar xq\textbar\textbar\_2\ensuremath{\le}4(b+1)\textbar\textbar q\textbar\textbar\_2. Iterating for deg p\ensuremath{\le}k gives \[\|x^j p\|_2\le[4(k+j)]^j\|p\|_2\quad(j\ge1).          \tag{13}\] This is not a bound of multiplication by x on the whole Hilbert space; it is a finite polynomial-degree estimate whose degree increases at each step. For complex p use Cauchy-Schwarz to get \ensuremath{\int}x\^{}j\textbar p\textbar\ensuremath{{}^2} e\^{}-x dx\ensuremath{\le}\textbar\textbar x\^{}j p\textbar\textbar\_2\textbar\textbar p\textbar\textbar\_2. Expand \textbar p\textbar\ensuremath{{}^2}=\ensuremath{\sum}\_\{d=0\}\^{}\{2k\} a\_d L\_d, so a0=\textbar\textbar p\textbar\textbar\ensuremath{{}^2}. Applying the explicit L\_d coefficients and (13), for d\ensuremath{\le}2k, \[|a_d|\le\|p\|_2^2\sum_{j=0}^d\binom dj[4(k+j)]^j/j!
-              \le\|p\|_2^2(C k)^d,\quad k\ge1 .                          \tag{14}\] Indeed k+j\ensuremath{\le}3k here; drop 1/j! and use (1+12k)\^{}d\ensuremath{\le}(13k)\^{}d.~By (1), the expectation of nonconstant terms is bounded by C\textbar\textbar p\textbar\textbar\ensuremath{{}^2}\ensuremath{\sum}\_\{d\ensuremath{\ge}1\}(Ckq\_N)\^{}d/d!=C\textbar\textbar p\textbar\textbar\ensuremath{{}^2}(e\^{}\{Ckq\_N\}\ensuremath{-}1), which proves (2). The bound is uniform over all polynomials including their N-dependent coefficients and complex values. In an orthonormal Laguerre basis it is precisely a Loewner upper/lower deviation of the actual moment Gram from identity, or equivalently its operator norm error. Since r=o(N\^{}\{1/6\}) and X/log N\ensuremath{\to}\ensuremath{\infty}, q\_N tends to zero faster than any power of N, so the uniform error vanishes.
+Let \(\|p\|_2\) denote ordinary \(L^2\) against \(e^{-x}\,dx\).
+For a polynomial \(q\) of degree \(\le b\), (12) and triangle
+inequality on the three orthonormal coefficient shifts give
+\(\|xq\|_2\le4(b+1)\|q\|_2\).
+Iterating for \(\deg p\le k\) gives
+\[
+ \|x^j p\|_2\le[4(k+j)]^j\|p\|_2\quad(j\ge1).          \tag{13}
+\]
+This is not a bound of multiplication by \(x\) on the whole Hilbert
+space; it is a finite polynomial-degree estimate whose degree
+increases at each step.
+For complex \(p\) use Cauchy-Schwarz to get
+\(\int x^j|p|^2e^{-x}\,dx\le\|x^jp\|_2\|p\|_2\).
+Expand \(|p|^2=\sum_{d=0}^{2k}a_dL_d\), so \(a_0=\|p\|_2^2\).
+Applying the explicit \(L_d\) coefficients and (13), for \(d\le2k\),
+\[
+ |a_d|\le\|p\|_2^2\sum_{j=0}^d\binom dj[4(k+j)]^j/j!
+              \le\|p\|_2^2(C k)^d,\quad k\ge1 .                          \tag{14}
+\]
+Indeed \(k+j\le3k\) here; drop \(1/j!\) and use
+\((1+12k)^d\le(13k)^d\).
+By (1), the expectation of nonconstant terms is bounded by
+\(C\|p\|_2^2\sum_{d\ge1}(Ckq_N)^d/d!
+=C\|p\|_2^2(e^{Ckq_N}-1)\), which proves (2).
+The bound is uniform over all polynomials including their
+\(N\)-dependent coefficients and complex values.
+In an orthonormal Laguerre basis it is precisely a Loewner upper/lower
+deviation of the actual moment Gram from identity, or equivalently
+its operator norm error.
+Since \(r=o(N^{1/6})\) and \(X/\log N\to\infty\),
+\(q_N\) tends to zero faster than any power of \(N\), so the
+uniform error vanishes.
 
-For the polynomial \(x|p|^2\) of degree 2k+1, its Laguerre coefficient of d\ensuremath{\le}2k+1 is bounded instead by \(Ck\|p\|_2^2(C'k)^d\), using \(x^{j+1}\) in (13) and \(k+j+1\le3k+2\le5k\) for \(k\ge1\). The constant term is exactly \(\int_0^\infty x|p(x)|^2e^{-x}\,dx\); apply (1) to the rest to prove (3). In particular the weighted absolute error is \(O(k^2q_N\|p\|_2^2)\) uniformly \(k\le(r-1)/2\) eventually. This may be smaller than a weighted scale \(1/k^2\) for polynomials with norm \(\sim1/k\), because \(r^3q_N\to0\). This observation is used explicitly, not an assumed relative weighted Gram estimate.
+For the polynomial \(x|p|^2\) of degree \(2k+1\), its Laguerre
+coefficient of degree \(d\le2k+1\) is bounded instead by
+\(Ck\|p\|_2^2(C'k)^d\), using \(x^{j+1}\) in (13) and
+\(k+j+1\le3k+2\le5k\) for \(k\ge1\).
+The constant term is exactly
+\(\int_0^\infty x|p(x)|^2e^{-x}\,dx\);
+apply (1) to the rest to prove (3).
+In particular the weighted absolute error is
+\(O(k^2q_N\|p\|_2^2)\) uniformly \(k\le(r-1)/2\) eventually.
+This may be smaller than a weighted scale \(1/k^2\) for polynomials
+with norm \(\sim1/k\), because \(r^3q_N\to0\).
+This observation is used explicitly, not an assumed relative
+weighted Gram estimate.
 
 \subsection{5. Upper small-ball and lower small-ball at scale 1/r}\label{bgs-1790-upper-small-ball-and-lower-small-ball-at-scale-1r}
 
-Let K=floor((r\ensuremath{-}1)/2), which tends to infinity. For 1\ensuremath{\le}k\ensuremath{\le}K all estimates (2),(3) apply. The elementary expansion of L\_j gives for x\ensuremath{\ge}0, j\ensuremath{\le}k, \[|L_j(x)|\le e^{kx},\qquad |L_j(x)-1|\le e^{kx}-1 .             \tag{15}\] Indeed binom(j,m)x\^{}m/m!\ensuremath{\le}(jx)\^{}m/(m!)\ensuremath{{}^2}\ensuremath{\le}(jx)\^{}m/m! and sum the exponential. The estimates include j=0. Use first the polynomial \[p_k(x)=\frac1{k+1}\sum_{j=0}^kL_j(x).\] It has \textbar\textbar p\_k\textbar\textbar\ensuremath{{}^2}=1/(k+1). On 0\ensuremath{\le}x\ensuremath{\le}1/(4k), (15) gives p\_k(x)\textgreater1/2 because e\^{}\{1/4\}\ensuremath{-}1\textless1/2. By (2), eventually uniformly all k, \[\Pr(Z\le1/(4k))\le\frac{4(1+o(1))}{k+1}.                 \tag{16}\] For an arbitrary x\ensuremath{\ge}0, if x\ensuremath{\le}1/(4K), use k=K and obtain O(1/r). If 1/(4K)\textless x\ensuremath{\le}1/8, take k=floor(1/(4x)), satisfying 1\ensuremath{\le}k\ensuremath{\le}K and x\ensuremath{\le}1/(4k), to get O(x), since k+1\textgreater1/(4x). If x\textgreater1/8, the trivial \ensuremath{\le}1\ensuremath{\le}8x suffices. This proves (4), including x=0 (no assumed exact nonzero trace or absolute continuity of the finite law).
+Let \(K=\lfloor(r-1)/2\rfloor\), which tends to infinity.
+For \(1\le k\le K\) all estimates (2),(3) apply.
+The elementary expansion of \(L_j\) gives for \(x\ge0\), \(j\le k\),
+\[
+ |L_j(x)|\le e^{kx},\qquad |L_j(x)-1|\le e^{kx}-1 .             \tag{15}
+\]
+Indeed \(\binom jm x^m/m!\le(jx)^m/(m!)^2\le(jx)^m/m!\)
+and sum the exponential. The estimates include \(j=0\).
+Use first the polynomial
+\[
+ p_k(x)=\frac1{k+1}\sum_{j=0}^kL_j(x).
+\]
+It has \(\|p_k\|_2^2=1/(k+1)\).
+On \(0\le x\le1/(4k)\), (15) gives \(p_k(x)>1/2\) because
+\(e^{1/4}-1<1/2\). By (2), eventually uniformly for all \(k\),
+\[
+ \Pr(Z\le1/(4k))\le\frac{4(1+o(1))}{k+1}.                 \tag{16}
+\]
+For an arbitrary \(x\ge0\), if \(x\le1/(4K)\), use \(k=K\)
+and obtain \(O(1/r)\).
+If \(1/(4K)<x\le1/8\), take \(k=\lfloor1/(4x)\rfloor\),
+satisfying \(1\le k\le K\) and \(x\le1/(4k)\), to get \(O(x)\),
+since \(k+1>1/(4x)\).
+If \(x>1/8\), the trivial bound \(\le1\le8x\) suffices.
+This proves (4), including \(x=0\) (no assumed exact nonzero trace
+or absolute continuity of the finite law).
 
-For a lower bound choose the triangular weights \[a_j=1-\frac{j}{k+1},\quad 0\le j\le k,\qquad
+For a lower bound choose the triangular weights
+\[
+ a_j=1-\frac{j}{k+1},\quad 0\le j\le k,\qquad
  S=\sum_{j=0}^k a_j=\frac{k+2}2,\quad
-                  u_k(x)=S^{-1}\sum_{j=0}^k a_j L_j(x).\] These are nonnegative weights summing after normalization to one. Exact Exp normalization and (12) give \[\begin{split}
+                  u_k(x)=S^{-1}\sum_{j=0}^k a_j L_j(x).
+\]
+These are nonnegative weights summing after normalization to one.
+Exact Exp normalization and (12) give
+\[\begin{split}
  \|u_k\|_2^2&=\frac{2(2k+3)}{3(k+1)(k+2)}\in[1/(k+1),\,4/(3(k+1))],\\
  \int_0^\infty x u_k(x)^2e^{-x}dx
  &= S^{-2}\sum_{j=0}^k(j+1)|a_j-a_{j+1}|^2
    =\frac{2}{(k+1)(k+2)},\qquad a_{k+1}=0 .
- \end{split}                                                               \tag{17}\] The middle Dirichlet form is simply the expansion of the symmetric tridiagonal matrix (12), with diagonal 2j+1 and offdiagonal \ensuremath{-}(j+1). The triangular weights have each increment 1/(k+1), giving the explicit formula. The two norms provide a polynomial-square \textbf{localized at zero} in the required mean-x sense.
+ \end{split}                                                               \tag{17}\]
+The middle Dirichlet form is simply the expansion of the symmetric
+tridiagonal matrix (12), with diagonal \(2j+1\) and offdiagonal
+\(-(j+1)\).
+The triangular weights have each increment \(1/(k+1)\), giving the
+explicit formula.
+The two norms provide a polynomial-square \textbf{localized at zero}
+in the required mean-\(x\) sense.
 
-By (2), eventually E u\_k(Z)\^{}2\ensuremath{\ge}3/{[}4(k+1){]} uniformly k\ensuremath{\le}K. By (3), the absolute error of the weighted expectation is O(k\ensuremath{{}^2} q\_N/(k+1))=O(k q\_N), which is o(1/{[}(k+1)(k+2){]}) since r\ensuremath{{}^3}q\_N\ensuremath{\to}0. Thus eventually \[\mathbb E Z u_k(Z)^2\le\frac3{(k+1)(k+2)}.              \tag{18}\] On Z\textgreater R\_k=12/(k+2) its contribution to unweighted u\_k\ensuremath{{}^2} expectation is at most R\_k\^{}-1 times (18), at most 1/{[}4(k+1){]}. Therefore at least 1/{[}2(k+1){]} of the unweighted polynomial-square expectation lies on Z\ensuremath{\le}R\_k. On this interval kZ\ensuremath{\le}12 and the positive normalized coefficients of u\_k plus (15) imply \textbar u\_k(Z)\textbar\ensuremath{\le}e\^{}\{12\}. Consequently \[\Pr(Z\le12/(k+2))\ge\frac{e^{-24}}{2(k+1)} .               \tag{19}\] For any 48/r\ensuremath{\le}x\ensuremath{\le}1, choose k=ceil(12/x). For all sufficiently large r, 12\ensuremath{\le}k\ensuremath{\le}r/4+1\ensuremath{\le}K and 12/(k+2)\ensuremath{\le}x. Also k+1\ensuremath{\le}12/x+2\ensuremath{\le}14/x, so (19) gives P(Z\ensuremath{\le}x)\ensuremath{\ge}e\^{}\{-24\}x/28. Together with (4) and x\ensuremath{\ge}48/r, this proves (5). All multiplicative constants are fixed and uniform in allowed h,m,x. The result gives no particular lower bound below the smaller threshold C/r and does not assert relative convergence of P(Z\ensuremath{\le}x)/x; finite sampling/density is not inferred.
+By (2), eventually \(\mathbb E u_k(Z)^2\ge3/[4(k+1)]\)
+uniformly \(k\le K\).
+By (3), the absolute error of the weighted expectation is
+\(O(k^2q_N/(k+1))=O(kq_N)\), which is \(o(1/[(k+1)(k+2)])\)
+since \(r^3q_N\to0\).
+Thus eventually
+\[
+ \mathbb E Z u_k(Z)^2\le\frac3{(k+1)(k+2)}.              \tag{18}
+\]
+On \(Z>R_k=12/(k+2)\) its contribution to unweighted \(u_k^2\)
+expectation is at most \(R_k^{-1}\) times (18),
+at most \(1/[4(k+1)]\).
+Therefore at least \(1/[2(k+1)]\) of the unweighted polynomial-square
+expectation lies on \(Z\le R_k\).
+On this interval \(kZ\le12\) and the positive normalized
+coefficients of \(u_k\) plus (15) imply \(|u_k(Z)|\le e^{12}\).
+Consequently
+\[
+ \Pr(Z\le12/(k+2))\ge\frac{e^{-24}}{2(k+1)} .               \tag{19}
+\]
+For any \(48/r\le x\le1\), choose \(k=\lceil12/x\rceil\).
+For all sufficiently large \(r\),
+\(12\le k\le r/4+1\le K\) and \(12/(k+2)\le x\).
+Also \(k+1\le12/x+2\le14/x\), so (19) gives
+\(\mathbb P(Z\le x)\ge e^{-24}x/28\).
+Together with (4) and \(x\ge48/r\), this proves (5).
+All multiplicative constants are fixed and uniform in allowed
+\(h,m,x\).
+The result gives no particular lower bound below the smaller threshold
+\(C/r\) and does not assert relative convergence of
+\(\mathbb P(Z\le x)/x\); finite sampling/density is not inferred.
 
 \subsection{6. Scope and verification targets}\label{bgs-1790-scope-and-verification-targets}
 
-The new stable group isomorphism strengthens the earlier surjective row trace bound using a support-local alternating-graph exact normalization and a simple r\^{}6/N Gram estimate; the exponent agrees with the raw gauge corridor but no sharp harmonic representation stable limit is asserted. The native input is the degree-sensitive actual conditional harmonic norm, not a synthetic independent Haar matrix law. The polynomial Gram and small-ball argument uses exact Laguerre characters with ordinary trace measure normalization. Suitable independent finite controls: explicitly realize partial matching insertion matrices and cross diagrams including same-type killing paths and d\ensuremath{\ne}e, check predicted Gram norm and exact character multiplicity for small stable N,r, verify Laguerre binomial inversion and recurrence, polynomial-square coefficient arithmetic and triangular norms, and finite probability controls where available. Lean may certify narrow arithmetic/Laguerre identities, not the full diagram proof, gauge dynamics or asymptotic native law. No literature priority asserted for ordinary Laguerre theory or familiar Bell tensor diagrams.
+The new stable group isomorphism strengthens the earlier surjective row
+trace bound using a support-local alternating-graph exact normalization
+and a simple \(r^6/N\) Gram estimate; the exponent agrees with the raw
+gauge corridor but no sharp harmonic representation stable limit is
+asserted.
+The native input is the degree-sensitive actual conditional harmonic
+norm, not a synthetic independent Haar matrix law.
+The polynomial Gram and small-ball argument uses exact Laguerre
+characters with ordinary trace measure normalization.
+Suitable independent finite controls: explicitly realize partial
+matching insertion matrices and cross diagrams including same-type
+killing paths and \(d\ne e\), check predicted Gram norm and exact
+character multiplicity for small stable \(N,r\), verify Laguerre
+binomial inversion and recurrence, polynomial-square coefficient
+arithmetic and triangular norms, and finite probability controls
+where available.
+Lean may certify narrow arithmetic/Laguerre identities, not the
+full diagram proof, gauge dynamics or asymptotic native law.
+No literature priority asserted for ordinary Laguerre theory or
+familiar Bell tensor diagrams.
 \endgroup
 
 \begingroup
 \setlength{\emergencystretch}{6em}
 \section{Exact Gauss--Radau obstruction to a better moment-only microscopic CDF or atom bound}\label{bgs-1790-companion-laguerre-gauss-radau-moment-sharpness-exact-gaussradau-obstruction-to-a-better-moment-only-microscopic-cdf-or-atom-bound}
 
-\textbf{Companion to BGS-TRACE-1790.} Classical endpoint Gauss--Radau quadrature with direct proof: sharp 1/(k+1) atom among exact degree-2k Exp moment matches, all nodes \ensuremath{\le}k(k+1), uniqueness and first missing order. Uniform moment-only approximation cannot improve o(1/r), including approximate no-atom/smoothed support. Artificial finite positive measure only; no actual native atom or native sharp rate.
+\textbf{Companion to BGS-TRACE-1790.} Classical endpoint Gauss--Radau quadrature with direct proof: sharp \(1/(k+1)\) atom among exact degree-\(2k\) Exp moment matches, all nodes \(\le k(k+1)\), uniqueness and first missing order. Uniform moment-only approximation cannot improve \(o(1/r)\), including approximate no-atom/smoothed support. Artificial finite positive measure only; no actual native atom or native sharp rate.
 
 \textbf{General finite positive-measure result.} This is an elementary sharpness attachment to the exact Laguerre character/relative polynomial-square Gram theorem \nolinkurl{native-harmonic-laguerre-gram-small-ball.md} SHA \nolinkurl{3959ac25ce5ed6810a2089b88b4a10e643493ca231e1f4904815aee56e26e01f}. It is not a claim that the actual native trace distribution has an atom, is the constructed quadrature, or has any particular CDF deviation at the physical pin. The mechanism is the classical endpoint Gauss--Radau quadrature, with a direct proof here, not a priority claim for quadrature or Christoffel theory.
 
@@ -96667,15 +97039,15 @@ Let \(\mu(dx)=e^{-x}1_{x\ge0}dx\) be the Exp(1) distribution and \(L_j(x)=\sum_{
  \quad(k\ge1).\] They have \(Q_k(0)=k+1\), \(p_k(0)=1\) and \(\int p_k^2d\mu=1/(k+1)\) by orthonormality.
 
 \textbf{Theorem.} Among all probability measures \(\nu\) on \([0,\infty)\) whose first \(2k\) moments agree exactly with Exp(1), \[\sup_\nu \nu(\{0\})=\frac1{k+1}.
- \tag{1}\] The supremum is attained by a positive measure on exactly \(k+1\) nodes, namely zero and the k distinct positive roots of \(Q_k\). All its nodes lie in \([0,k(k+1)]\). The measure is unique among those attaining (1). In particular uniform CDF approximation to the continuous Exp(1) law cannot have error \(o(1/r)\) solely from matching moments through degree \(r\): for every integer \(r\ge2\) take \(k=\lceil r/2\rceil\) in the construction and obtain Kolmogorov distance at least \(1/(k+1)\).
+ \tag{1}\] The supremum is attained by a positive measure on exactly \(k+1\) nodes, namely zero and the \(k\) distinct positive roots of \(Q_k\). All its nodes lie in \([0,k(k+1)]\). The measure is unique among those attaining (1). In particular uniform CDF approximation to the continuous Exp(1) law cannot have error \(o(1/r)\) solely from matching moments through degree \(r\): for every integer \(r\ge2\) take \(k=\lceil r/2\rceil\) in the construction and obtain Kolmogorov distance at least \(1/(k+1)\).
 
 \emph{Proof.} The immediate upper bound at exact moments is \[\nu(\{0\})\le\int p_k(x)^2\,d\nu(x)
              =\int p_k(x)^2d\mu(x)=1/(k+1),\] since \(p_k(0)=1\), the integrand is nonnegative, and its degree is \(2k\).
 
-For every polynomial f of degree \ensuremath{\le}k, orthonormal expansion and \(L_j(0)=1\) give the exact reproducing identity \[\int Q_k(x) f(x)d\mu(x)=f(0).\] Therefore \(Q_k\) is orthogonal against the positive measure \(x\,d\mu(x)\) to all polynomials of degree \textless k, by choosing \(f(x)=xg(x)\). Its degree is k with real coefficients. For completeness, if it had fewer than k sign-change roots in \((0,\infty)\), multiply it by the product of those distinct sign-change roots' linear factors. This has degree \textless k and makes the product of the two polynomials have a constant sign on \((0,\infty)\), nonzero except at finitely many points. Its integral against \(x d\mu\) is nonzero, contradicting orthogonality. Thus Q\_k has exactly k distinct roots in \((0,\infty)\) and all are simple. Its leading coefficient is \((-1)^k/k!\), next coefficient \((-1)^{k-1}(k+1)/(k-1)!\), using the highest two contributions of the explicit Laguerre list. Their sum by Viète is \(k(k+1)\). Because all roots are positive, each is at most that sum.
+For every polynomial \(f\) of degree \(\le k\), orthonormal expansion and \(L_j(0)=1\) give the exact reproducing identity \[\int Q_k(x) f(x)d\mu(x)=f(0).\] Therefore \(Q_k\) is orthogonal against the positive measure \(x\,d\mu(x)\) to all polynomials of degree \(<k\), by choosing \(f(x)=xg(x)\). Its degree is \(k\) with real coefficients. For completeness, if it had fewer than \(k\) sign-change roots in \((0,\infty)\), multiply it by the product of those distinct sign-change roots' linear factors. This has degree \(<k\) and makes the product of the two polynomials have a constant sign on \((0,\infty)\), nonzero except at finitely many points. Its integral against \(x d\mu\) is nonzero, contradicting orthogonality. Thus \(Q_k\) has exactly \(k\) distinct roots in \((0,\infty)\) and all are simple. Its leading coefficient is \((-1)^k/k!\), next coefficient \((-1)^{k-1}(k+1)/(k-1)!\), using the highest two contributions of the explicit Laguerre list. Their sum by Viète is \(k(k+1)\). Because all roots are positive, each is at most that sum.
 
-Set \(x_0=0\) and the other k nodes \(x_i\) to these roots. Let \(\ell_i\) be the Lagrange cardinal polynomials of degree k, and define \(w_i=\int \ell_i d\mu\). For any polynomial f of degree at most \(2k\), divide by \(x Q_k(x)\): \[f(x)=x Q_k(x) g(x)+R(x),\qquad \deg g<k,\quad \deg R\le k .\] The first term integrates to zero by the weighted orthogonality, and vanishes at every node. The remainder is exactly \(\sum_i R(x_i)\ell_i(x)\), so \[\int f\,d\mu=\sum_{i=0}^k w_i f(x_i).
- \tag{2}\] Apply (2) to \(f=\ell_i^2\) to obtain \(w_i=\int \ell_i^2d\mu>0\). Applying to f=1 gives total weight one. Thus \(\nu_k=\sum_i w_i\delta_{x_i}\) is an actual positive probability measure with the required moments. In particular \(\ell_0=Q_k/Q_k(0)=p_k\) and \(w_0=\int p_k^2d\mu=1/(k+1)\). This attains (1). Equality in the initial inequality forces any other maximizing measure to have support away from zero only at the roots of p\_k; its individual node weights are fixed by the degree-k Lagrange moments. Therefore the maximizer is unique. \(\square\)
+Set \(x_0=0\) and the other \(k\) nodes \(x_i\) to these roots. Let \(\ell_i\) be the Lagrange cardinal polynomials of degree \(k\), and define \(w_i=\int \ell_i d\mu\). For any polynomial \(f\) of degree at most \(2k\), divide by \(x Q_k(x)\): \[f(x)=x Q_k(x) g(x)+R(x),\qquad \deg g<k,\quad \deg R\le k .\] The first term integrates to zero by the weighted orthogonality, and vanishes at every node. The remainder is exactly \(\sum_i R(x_i)\ell_i(x)\), so \[\int f\,d\mu=\sum_{i=0}^k w_i f(x_i).
+ \tag{2}\] Apply (2) to \(f=\ell_i^2\) to obtain \(w_i=\int \ell_i^2d\mu>0\). Applying to \(f=1\) gives total weight one. Thus \(\nu_k=\sum_i w_i\delta_{x_i}\) is an actual positive probability measure with the required moments. In particular \(\ell_0=Q_k/Q_k(0)=p_k\) and \(w_0=\int p_k^2d\mu=1/(k+1)\). This attains (1). Equality in the initial inequality forces any other maximizing measure to have support away from zero only at the roots of \(p_k\); its individual node weights are fixed by the degree-\(k\) Lagrange moments. Therefore the maximizer is unique. \(\square\)
 
 As an optional exact check at the first missing order, the recurrence \[x L_j=-(j+1)L_{j+1}+(2j+1)L_j-j L_{j-1}\] implies \(\int x Q_k^2 d\mu=k+1\): in the tridiagonal quadratic form all consecutive equal coefficients cancel, leaving only the last Dirichlet term \(k+1\). On every quadrature node \(xQ_k^2=0\). Its leading coefficient is \(1/(k!)^2\) at degree \(2k+1\). Since all lower moments match exactly, \[\int x^{2k+1}d\mu-\int x^{2k+1}d\nu_k
    =(k+1)(k!)^2>0 .
@@ -96683,15 +97055,15 @@ As an optional exact check at the first missing order, the recurrence \[x L_j=-(
 
 \subsection{Approximate moment Gram, no-atom variant, and the actual trace support}\label{bgs-1790-companion-laguerre-gauss-radau-moment-sharpness-approximate-moment-gram-no-atom-variant-and-the-actual-trace-support}
 
-Let \(G_k(\nu)\) be the degree-k Laguerre polynomial-square moment Gram against a probability law \(\nu\) on \([0,\infty)\). If \(\|G_k-I\|\le\epsilon\), the same upper argument gives \[\nu(\{0\})\le (1+\epsilon)/(k+1).\] The constructed quadrature has \(G_k=I\) exactly. Thus even a \emph{perfect} relative Gram at degree k cannot improve the order of the atom estimate or the uniform CDF error without information beyond those moments. This applies to the moment-only scale in the previous Laguerre small-ball bound and any upcoming CDF estimate using solely the corresponding finitely many trace moments. It says nothing about optimal error for the particular native dynamics, whose extra structure may exclude these artificial extremizers.
+Let \(G_k(\nu)\) be the degree-\(k\) Laguerre polynomial-square moment Gram against a probability law \(\nu\) on \([0,\infty)\). If \(\|G_k-I\|\le\epsilon\), the same upper argument gives \[\nu(\{0\})\le (1+\epsilon)/(k+1).\] The constructed quadrature has \(G_k=I\) exactly. Thus even a \emph{perfect} relative Gram at degree \(k\) cannot improve the order of the atom estimate or the uniform CDF error without information beyond those moments. This applies to the moment-only scale in the previous Laguerre small-ball bound and any upcoming CDF estimate using solely the corresponding finitely many trace moments. It says nothing about optimal error for the particular native dynamics, whose extra structure may exclude these artificial extremizers.
 
-The same order obstruction persists under an approximate Gram premise even if one requires no atom at zero (or an absolutely continuous law). For fixed k translate each quadrature node by a positive \ensuremath{\delta}, choosing \ensuremath{\delta} smaller than the smallest positive node/4 and \(1/[8(k+1)]\). At x=2\ensuremath{\delta} exactly the translated zero node contributes, of weight \(1/(k+1)\), whereas \(1-e^{-2\delta}\le2\delta\). Mean-square Gram entries are polynomial moments, so as \ensuremath{\delta}\ensuremath{\to}0 the translated Gram tends to identity in operator norm in this fixed finite dimension. Thus for \textbf{any} strictly positive prescribed tolerance \ensuremath{\varepsilon} one may take \ensuremath{\delta} sufficiently small to satisfy that tolerance while retaining Kolmogorov error \ensuremath{\ge}\(1/[2(k+1)]\) and no atom at zero. If a continuous density is required, spread each translated point over a closed interval of radius \ensuremath{\delta}/4 by a smooth nonnegative normalized bump. The supports remain strictly positive, at x=2\ensuremath{\delta} the first cluster is wholly included and the other clusters excluded for sufficiently small \ensuremath{\delta}, and all finitely many moments converge to the original quadrature moments as \ensuremath{\delta}\ensuremath{\to}0. This variant need not match exact moments, which is not asserted.
+The same order obstruction persists under an approximate Gram premise even if one requires no atom at zero (or an absolutely continuous law). For fixed \(k\) translate each quadrature node by a positive \(\delta\), choosing \(\delta\) smaller than the smallest positive node/4 and \(1/[8(k+1)]\). At \(x=2\delta\) exactly the translated zero node contributes, of weight \(1/(k+1)\), whereas \(1-e^{-2\delta}\le2\delta\). Mean-square Gram entries are polynomial moments, so as \(\delta\to0\) the translated Gram tends to identity in operator norm in this fixed finite dimension. Thus for \textbf{any} strictly positive prescribed tolerance \(\varepsilon\) one may take \(\delta\) sufficiently small to satisfy that tolerance while retaining Kolmogorov error \(\ge1/[2(k+1)]\) and no atom at zero. If a continuous density is required, spread each translated point over a closed interval of radius \(\delta/4\) by a smooth nonnegative normalized bump. The supports remain strictly positive, at \(x=2\delta\) the first cluster is wholly included and the other clusters excluded for sufficiently small \(\delta\), and all finitely many moments converge to the original quadrature moments as \(\delta\to0\). This variant need not match exact moments, which is not asserted.
 
-In the trace application the actual squared modulus is bounded by \(N^2\). The exact quadrature support already lies in \([0,k(k+1)]\subset[0,N^2]\) throughout the growing-degree corridor \(k=o(N^{1/6})\) for large N. Translations and tiny spreads can remain in the same allowed support interval. Thus merely adding that deterministic support bound does not cure the moment-only CDF obstruction.
+In the trace application the actual squared modulus is bounded by \(N^2\). The exact quadrature support already lies in \([0,k(k+1)]\subset[0,N^2]\) throughout the growing-degree corridor \(k=o(N^{1/6})\) for large \(N\). Translations and tiny spreads can remain in the same allowed support interval. Thus merely adding that deterministic support bound does not cure the moment-only CDF obstruction.
 
 \subsection{Verification and novelty boundaries}\label{bgs-1790-companion-laguerre-gauss-radau-moment-sharpness-verification-and-novelty-boundaries}
 
-Classical Gauss--Radau, Christoffel functions and Laguerre polynomials are standard. This attachment is the explicit finite endpoint extremizer and exact order-sharpness interpretation in the actual paper's Laguerre-Gram setup; there is no assertion of novelty for the quadrature rule. The companion rational replay verifies the reproducing polynomial coefficients and weighted orthogonality, leading-root sum, exact integral polynomial-remainder identities through degree \(2k\), node-zero weight and the nonmatched moment (3), without computing approximate algebraic roots. The proof of positivity of all nodes/weights and existence for all k is the printed orthogonality/Euclidean-division argument, not a finite numerical inference. The current native result remains compatible with an exact nowhere-zero trace, and a stronger native CDF estimate might require additional dynamical or higher-moment inputs.
+Classical Gauss--Radau, Christoffel functions and Laguerre polynomials are standard. This attachment is the explicit finite endpoint extremizer and exact order-sharpness interpretation in the actual paper's Laguerre-Gram setup; there is no assertion of novelty for the quadrature rule. The companion rational replay verifies the reproducing polynomial coefficients and weighted orthogonality, leading-root sum, exact integral polynomial-remainder identities through degree \(2k\), node-zero weight and the nonmatched moment (3), without computing approximate algebraic roots. The proof of positivity of all nodes/weights and existence for all \(k\) is the printed orthogonality/Euclidean-division argument, not a finite numerical inference. The current native result remains compatible with an exact nowhere-zero trace, and a stronger native CDF estimate might require additional dynamical or higher-moment inputs.
 \endgroup
 
 \begingroup
@@ -96701,59 +97073,339 @@ Classical Gauss--Radau, Christoffel functions and Laguerre polynomials are stand
 % Historical integration metadata: mandatory exact-head checks remain pending.
 \textbf{Registry:} BGS-TRACE-1791. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
 
-\textbf{Standalone strengthening of the immutable \nolinkurl{native-harmonic-laguerre-gram-small-ball.md}}, SHA256 \nolinkurl{3959ac25ce5ed6810a2089b88b4a10e643493ca231e1f4904815aee56e26e01f}. Use its already established exact Laguerre harmonic character and uniform polynomial Gram estimates for the actual compatible-deck trace squared modulus in the cumulative-gauge weak triangular corridor. This note does not modify that source. The new ingredient is a self-contained positive trigonometric convolution bracket with a shifted-kernel correction whose first absolute moment has no logarithmic loss. After its cosine polynomial is extended by a controlled tail, relative expectations of nonnegative polynomials give a distributional bound. No assumed native trace density, random matrix substitution, fixed physical \ensuremath{\tau}, literal pin, or local eigenangle BGS result.
+\textbf{Standalone strengthening of the immutable \nolinkurl{native-harmonic-laguerre-gram-small-ball.md}}, SHA256 \nolinkurl{3959ac25ce5ed6810a2089b88b4a10e643493ca231e1f4904815aee56e26e01f}. Use its already established exact Laguerre harmonic character and uniform polynomial Gram estimates for the actual compatible-deck trace squared modulus in the cumulative-gauge weak triangular corridor. This note does not modify that source. The new ingredient is a self-contained positive trigonometric convolution bracket with a shifted-kernel correction whose first absolute moment has no logarithmic loss. After its cosine polynomial is extended by a controlled tail, relative expectations of nonnegative polynomials give a distributional bound. No assumed native trace density, random matrix substitution, fixed physical \(\tau\), literal pin, or local eigenangle BGS result.
 
 \subsection{1. Statements}\label{bgs-1791-statements}
 
-Keep N=41\^{}n, r\ensuremath{\to}\ensuremath{\infty} integral, X=N\ensuremath{\beta}\ensuremath{{}^2}, and the actual cumulative-gauge hypotheses of the stable Laguerre theorem (hence r=o(N\^{}\{1/6\})), additionally X/log N\ensuremath{\to}\ensuremath{\infty}. Denote the actual compatible endpoint squared trace modulus by Z=\textbar Tr V\textbar\ensuremath{{}^2}. For every fixed a\textgreater0, uniformly h and m\ensuremath{\ge}aN, and with fixed A\textgreater0 chosen sufficiently large below, there are constants C,c\textgreater0 independent of r,N,h,m,t such that with b=A floor(r/3), \[\boxed{\left|\Pr_{h,m}(Z\le t)-(1-e^{-t})\right|
- \le C\left(e^{-t}\sqrt{t/r}+\frac1r\right),\quad 0\le t\le b,}             \tag{1}\] and the left side is \ensuremath{\le}C e\^{}\{-cr\} for t\textgreater b. Constants may depend on the fixed clock lower bound a and on the fixed native score, but not on t or r. In particular \[\sup_{t\ge0,h,m\ge aN}|\Pr_{h,m}(Z\le t)-(1-e^{-t})|\le C r^{-1/2}.         \tag{2}\] For any t\_N with 0\textless t\_N\ensuremath{\le}1 and r t\_N\ensuremath{\to}\ensuremath{\infty}, the sharper \textbf{relative} small-ball conclusion holds uniformly: \[\frac{\Pr_{h,m}(Z\le t_N)}{1-e^{-t_N}}\longrightarrow1.             \tag{3}\] If 0\ensuremath{\le}t\_N\ensuremath{\le}log r\ensuremath{-}\ensuremath{\omega}\_N with \ensuremath{\omega}\_N\ensuremath{\to}\ensuremath{\infty} (whenever this interval is nonempty), then also the precise upper tail ratio \(\Pr_{h,m}(Z>t_N)/e^{-t_N}\to1\) uniformly. At the extreme small scale t\textasciitilde1/r we keep the earlier upper/small-ball estimates; no relative assertion there. Together with the already proved moment-tilt result, moderate log tails extend to thresholds polynomial in N. For X=(log N)\^{}2 and r=\ensuremath{\lfloor}N\^{}\ensuremath{\gamma}\ensuremath{\rfloor} every 0\textless \ensuremath{\gamma}\textless1/6 is allowed by the gauge theorem. Thus, for example, (3) includes relative tiny probabilities at t\_N=N\^{}\{-\ensuremath{\delta}\}, \ensuremath{\delta}\textless \ensuremath{\gamma}\textless1/6, in the actual \textbf{conditional trace} law. These are not assertions about the unaveraged native spectrum or canonical signed BGS remainder.
+Keep \(N=41^n\), \(r\to\infty\) integral, \(X=N\beta^2\), and the
+actual cumulative-gauge hypotheses of the stable Laguerre theorem
+(hence \(r=o(N^{1/6})\)), additionally \(X/\log N\to\infty\).
+Denote the actual compatible endpoint squared trace modulus by
+\(Z=|\operatorname{Tr}V|^2\). For every fixed \(a>0\), uniformly in
+\(h\) and \(m\ge aN\), and with fixed \(A>0\) chosen sufficiently
+large below, there are constants \(C,c>0\) independent of
+\(r,N,h,m,t\) such that with \(b=A\lfloor r/3\rfloor\),
+\[
+ \boxed{\left|\Pr_{h,m}(Z\le t)-(1-e^{-t})\right|
+ \le C\left(e^{-t}\sqrt{t/r}+\frac1r\right),\quad 0\le t\le b,}             \tag{1}
+\]
+and the left side is \(\le Ce^{-cr}\) for \(t>b\).
+Constants may depend on the fixed clock lower bound \(a\) and
+on the fixed native score, but not on \(t\) or \(r\).
+In particular
+\[
+ \sup_{t\ge0,h,m\ge aN}|\Pr_{h,m}(Z\le t)-(1-e^{-t})|\le C r^{-1/2}.         \tag{2}
+\]
+For any \(t_N\) with \(0<t_N\le1\) and \(rt_N\to\infty\), the
+sharper \textbf{relative} small-ball conclusion holds uniformly:
+\[
+ \frac{\Pr_{h,m}(Z\le t_N)}{1-e^{-t_N}}\longrightarrow1.             \tag{3}
+\]
+If \(0\le t_N\le\log r-\omega_N\) with \(\omega_N\to\infty\)
+(whenever this interval is nonempty), then also the precise upper tail
+ratio \(\Pr_{h,m}(Z>t_N)/e^{-t_N}\to1\) uniformly.
+At the extreme small scale \(t\sim1/r\) we keep the earlier
+upper/small-ball estimates; no relative assertion there. Together with
+the already proved moment-tilt result, moderate log tails extend to
+thresholds polynomial in \(N\). For \(X=(\log N)^2\) and
+\(r=\lfloor N^\gamma\rfloor\), every \(0<\gamma<1/6\) is allowed by the
+gauge theorem. Thus, for example, (3) includes relative tiny
+probabilities at \(t_N=N^{-\delta}\), \(\delta<\gamma<1/6\), in the
+actual \textbf{conditional trace} law. These are not assertions
+about the unaveraged native spectrum or canonical signed BGS remainder.
 
 \subsection{2. Relative expectation for every nonnegative polynomial of degree \ensuremath{\le}r}\label{bgs-1791-relative-expectation-for-every-nonnegative-polynomial-of-degree-r}
 
-Let P be the actual compatible law of Z and E the unit exponential distribution on {[}0,\ensuremath{\infty}), ordinary Lebesgue density e\^{}\{-x\}. In the stable Laguerre theorem, the actual degree-sensitive harmonic rate and exact character equation yield \(|\mathbb E_P L_d|\le C q^d/d!\) for 1\ensuremath{\le}d\ensuremath{\le}r, q=N\ensuremath{{}^2}e\^{}\{-c\_a X\}. Its polynomial-square bounds (2),(3), using ordinary Exp L\ensuremath{{}^2} norm, give uniformly for deg p\ensuremath{\le}k, \[\begin{split}
+Let \(P\) be the actual compatible law of \(Z\) and \(E\) the unit
+exponential distribution on \([0,\infty)\), ordinary Lebesgue density
+\(e^{-x}\). In the stable Laguerre theorem, the actual degree-sensitive
+harmonic rate and exact character equation yield
+\(|\mathbb E_P L_d|\le C q^d/d!\) for \(1\le d\le r\),
+\(q=N^2e^{-c_a X}\). Its polynomial-square bounds (2),(3), using
+ordinary Exp \(L^2\) norm, give uniformly for \(\deg p\le k\),
+\[\begin{split}
  |\mathbb E_P|p|^2-\mathbb E_E|p|^2|&\le C(e^{C' k q}-1)\mathbb E_E|p|^2,\\
  |\mathbb E_P x|p|^2-\mathbb E_E x|p|^2|&\le Ck(e^{C' k q}-1)\mathbb E_E|p|^2
  \quad(2k+1\le r).
- \end{split}\tag{4}\] Here the first requires 2k\ensuremath{\le}r, and polynomials of degree zero may use k=1 once r\ensuremath{\ge}3. q tends to zero faster than any inverse power of N by X/log N\ensuremath{\to}\ensuremath{\infty}.
+ \end{split}\tag{4}\]
+Here the first requires \(2k\le r\), and polynomials of degree zero may
+use \(k=1\) once \(r\ge3\). \(q\) tends to zero faster than any
+inverse power of \(N\) by \(X/\log N\to\infty\).
 
-The second line becomes a \textbf{relative weighted} norm estimate via a simple finite Laguerre Hardy bound. Write p=\ensuremath{\sum}\_\{j=0\}\^{}k a\_j L\_j, a\_\{k+1\}=0. The exact ordinary Laguerre tridiagonal multiplication identity (12) of the frozen proof gives \[\mathbb E_E x|p|^2=\sum_{j=0}^k(j+1)|a_j-a_{j+1}|^2 .                   \tag{5}\] For each j, write a\_j=\ensuremath{\sum}\_\{i=j\}\^{}k(a\_i\ensuremath{-}a\_\{i+1\}); weighted Cauchy-Schwarz bounds \[|a_j|^2\le\Big(\sum_{i=j}^k(i+1)^{-1}\Big)\mathbb E_E x|p|^2.\] Summing over j gives the exact factor \ensuremath{\sum}\_\{j=0\}\^{}k\ensuremath{\sum}\_\{i=j\}\^{}k1/(i+1)=k+1. Therefore \(\mathbb E_E|p|^2\le(k+1)\mathbb E_E x|p|^2\). Inserting in (4), for all degrees with 2k+1\ensuremath{\le}r, \[|\mathbb E_P x|p|^2-\mathbb E_E x|p|^2|
-           \le C k(k+1)(e^{C' kq}-1)\mathbb E_E x|p|^2.                  \tag{6}\] With r q\ensuremath{\to}0 this factor is O(r\ensuremath{{}^3}q). The first relative error in (4) is no larger. These estimates do not require P to have a density.
+The second line becomes a \textbf{relative weighted} norm estimate via
+a simple finite Laguerre Hardy bound. Write
+\(p=\sum_{j=0}^k a_j L_j\), \(a_{k+1}=0\).
+The exact ordinary Laguerre tridiagonal multiplication identity
+(12) of the frozen proof gives
+\[
+ \mathbb E_E x|p|^2=\sum_{j=0}^k(j+1)|a_j-a_{j+1}|^2 .                   \tag{5}
+\]
+For each \(j\), write \(a_j=\sum_{i=j}^k(a_i-a_{i+1})\);
+weighted Cauchy-Schwarz bounds
+\[
+ |a_j|^2\le\Big(\sum_{i=j}^k(i+1)^{-1}\Big)\mathbb E_E x|p|^2.
+\]
+Summing over \(j\) gives the exact factor
+\(\sum_{j=0}^k\sum_{i=j}^k1/(i+1)=k+1\).
+Therefore \(\mathbb E_E|p|^2\le(k+1)\mathbb E_E x|p|^2\).
+Inserting in (4), for all degrees with \(2k+1\le r\),
+\[
+ |\mathbb E_P x|p|^2-\mathbb E_E x|p|^2|
+           \le C k(k+1)(e^{C' kq}-1)\mathbb E_E x|p|^2.                  \tag{6}
+\]
+With \(rq\to0\) this factor is \(O(r^3q)\).
+The first relative error in (4) is no larger.
+These estimates do not require \(P\) to have a density.
 
-Every real polynomial g of degree n\ensuremath{\le}r nonnegative on {[}0,\ensuremath{\infty}) has a decomposition \[g(x)=|p(x)|^2+x|q_1(x)|^2,                          \tag{7}\] with complex coefficient polynomials of degrees \ensuremath{\le}floor(n/2) and \ensuremath{\le}floor((n\ensuremath{-}1)/2) respectively (the zero polynomial or constant case is immediate). Indeed G(t)=g(t\ensuremath{{}^2}) is a real polynomial nonnegative on the entire real line. Every real root has even multiplicity, the nonreal roots occur in conjugate pairs and its leading coefficient is positive. Factoring these finite roots yields a complex polynomial f with deg f=n and G(t)=\textbar f(t)\textbar\ensuremath{{}^2} on real t (select half the multiplicities of real roots, the upper-half-plane roots with their full multiplicities, and positive square root of the leading coefficient). Split f(t)=p(t\ensuremath{{}^2})+t q\_1(t\ensuremath{{}^2}); averaging \textbar f(t)\textbar\ensuremath{{}^2} and \textbar f(\ensuremath{-}t)\textbar\ensuremath{{}^2} cancels the cross term and yields (7), with the stated degree bounds. This is a polynomial identity on x\ensuremath{\ge}0. Apply both relative positive norm estimates from (4),(6) termwise. Thus for \textbf{every} nonnegative real polynomial g of degree\ensuremath{\le}r, including N-dependent coefficients, \[\boxed{|\mathbb E_P g-\mathbb E_E g|\le\varepsilon_N\mathbb E_E g,
-             \qquad \varepsilon_N=C r^3 q_N=o(r^{-B})\quad\text{each fixed }B>0.}  \tag{8}\] All integrals finite at finite N for P (Z\ensuremath{\le}N\ensuremath{{}^2}) and Exp. This is not a relative estimate for arbitrary signed polynomials: we will use positive majorants and positive differences.
+Every real polynomial \(g\) of degree \(n\le r\) nonnegative on
+\([0,\infty)\) has a decomposition
+\[
+ g(x)=|p(x)|^2+x|q_1(x)|^2,                          \tag{7}
+\]
+with complex coefficient polynomials of degrees
+\(\le\lfloor n/2\rfloor\) and \(\le\lfloor(n-1)/2\rfloor\) respectively
+(the zero polynomial or constant case is immediate).
+Indeed \(G(t)=g(t^2)\) is a real polynomial nonnegative on the
+entire real line. Every real root has even multiplicity, the
+nonreal roots occur in conjugate pairs and its leading coefficient
+is positive. Factoring these finite roots yields a complex polynomial
+\(f\) with \(\deg f=n\) and \(G(t)=|f(t)|^2\) on real \(t\)
+(select half the multiplicities of real roots, the upper-half-plane
+roots with their full multiplicities, and positive square root of
+the leading coefficient).
+Split \(f(t)=p(t^2)+tq_1(t^2)\); averaging \(|f(t)|^2\) and
+\(|f(-t)|^2\) cancels the cross term and yields (7), with the stated
+degree bounds. This is a polynomial identity on \(x\ge0\).
+Apply both relative positive norm estimates from (4),(6) termwise.
+Thus for \textbf{every} nonnegative real polynomial \(g\) of degree
+\(\le r\), including \(N\)-dependent coefficients,
+\[
+ \boxed{|\mathbb E_P g-\mathbb E_E g|\le\varepsilon_N\mathbb E_E g,
+             \qquad \varepsilon_N=C r^3 q_N=o(r^{-B})\quad\text{each fixed }B>0.}  \tag{8}
+\]
+All integrals finite at finite \(N\) for \(P\) (\(Z\le N^2\)) and Exp.
+This is not a relative estimate for arbitrary signed polynomials:
+we will use positive majorants and positive differences.
 
 \subsection{3. Self-contained bounded degree trigonometric brackets with localized error}\label{bgs-1791-self-contained-bounded-degree-trigonometric-brackets-with-localized-error}
 
-Take an integer K\ensuremath{\ge}2 and normalized measure d\ensuremath{\mu}=d\ensuremath{\theta}/(2\ensuremath{\pi}) on the circle. Let d(\ensuremath{\theta}) denote circular distance to zero in {[}0,\ensuremath{\pi}{]}. The Fejér polynomial is \[F_K(\theta)=K^{-1}|\sum_{j=0}^{K-1}e^{ij\theta}|^2 .          \tag{9}\] It is nonnegative, even, real trigonometric degree K\ensuremath{-}1, normalized integral one by orthogonality. Its elementary sine representation gives \[F_K(\theta)\le C K(1+K d(\theta))^{-2},\qquad
- F_K(\theta)\ge c K\ \text{if }d(\theta)\le1/K .                         \tag{10}\] For the upper bound use both F\ensuremath{\le}K and \textbar sin(\ensuremath{\theta}/2)\textbar\ensuremath{\ge}d(\ensuremath{\theta})/\ensuremath{\pi} on a principal representative, numerator \ensuremath{\le}1. For the lower use sin(y)\ensuremath{\ge}2y/\ensuremath{\pi} for y=Kd/2\ensuremath{\le}1/2, denominator sin(d/2)\ensuremath{\le}d/2 (at zero use continuity). In particular \ensuremath{\int}F\_K\ensuremath{{}^3}d\ensuremath{\mu}\ensuremath{\ge}cK\ensuremath{{}^2} from its lower value on an arc of length 2/K. The normalized even positive kernel \[J_K=F_K^3/\int F_K^3d\mu                                  \tag{11}\] has integral one, degree 3(K\ensuremath{-}1), and from (10) the pointwise upper bound C K(1+K d(\ensuremath{\theta}))\^{}\{-6\}. Hence for every \ensuremath{\delta}\ensuremath{\in}{[}0,\ensuremath{\pi}{]}, \[\int_{d(u)\ge\delta}J_K(u)d\mu(u)
-                            \le C(1+K\delta)^{-5}.                        \tag{12}\] Next use the even nonnegative polynomial \[B_K(\theta)=K^{-2}\{F_K(\theta)^2+F_K(\theta+\pi/K)^2
-                                  +F_K(\theta-\pi/K)^2\}.                \tag{13}\] It has degree\ensuremath{\le}2(K\ensuremath{-}1). There are fixed constants c,C\textgreater0 such that \[c(1+K d(\theta))^{-4}\le B_K(\theta)
-                                      \le C(1+K d(\theta))^{-4}.           \tag{14}\] For the upper bound apply (10) at all three arguments. If d(\ensuremath{\theta})\ensuremath{\ge}2\ensuremath{\pi}/K then the two shifted distances are at least d(\ensuremath{\theta})/2 by circular triangle inequality; otherwise B\ensuremath{\le}3 is sufficient after enlarging the universal constant. For the lower choose \ensuremath{\theta}\ensuremath{\in}{[}-\ensuremath{\pi},\ensuremath{\pi}{]}. The unshifted and +shifted summands have numerators sin\ensuremath{{}^4}(K\ensuremath{\theta}/2) and cos\ensuremath{{}^4}(K\ensuremath{\theta}/2) in the exact formula F\_K\ensuremath{{}^2}/K\ensuremath{{}^2}=sin\ensuremath{{}^4}(K\ensuremath{\theta}/2)/(K\ensuremath{{}^4} sin\ensuremath{{}^4}(\ensuremath{\theta}/2)); their denominator factors obey \textbar sin((\ensuremath{\theta}+shift)/2)\textbar\ensuremath{\le}(\textbar \ensuremath{\theta}\textbar+\ensuremath{\pi}/K)/2. Thus each is bounded below by the corresponding sine/cosine numerator times c(1+K\textbar \ensuremath{\theta}\textbar)\^{}\ensuremath{-}4, except removable denominator zeros where continuity gives the same inequality. Since sin\ensuremath{{}^4}+cos\ensuremath{{}^4}\ensuremath{\ge}1/2, the lower bound follows. This shifted correction avoids zeros of individual Fejér polynomials; both lower and upper estimates are needed. Integrating the pointwise upper bound gives \[\int B_K\,d\mu\le C/K,\qquad
-               \int d(\theta)B_K(\theta)d\mu\le C/K^2 .                   \tag{15}\] Both absolute moments are finite with the stated powers, unlike the first absolute moment of a single Fejér kernel.
+Take an integer \(K\ge2\) and normalized measure
+\(d\mu=d\theta/(2\pi)\) on the circle.
+Let \(d(\theta)\) denote circular distance to zero in \([0,\pi]\).
+The Fejér polynomial is
+\[
+ F_K(\theta)=K^{-1}|\sum_{j=0}^{K-1}e^{ij\theta}|^2 .          \tag{9}
+\]
+It is nonnegative, even, real trigonometric degree \(K-1\),
+normalized integral one by orthogonality.
+Its elementary sine representation gives
+\[
+ F_K(\theta)\le C K(1+K d(\theta))^{-2},\qquad
+ F_K(\theta)\ge c K\ \text{if }d(\theta)\le1/K .                         \tag{10}
+\]
+For the upper bound use both \(F\le K\) and
+\(|\sin(\theta/2)|\ge d(\theta)/\pi\) on a principal
+representative, numerator \(\le1\).
+For the lower use \(\sin y\ge2y/\pi\) for \(y=Kd/2\le1/2\),
+denominator \(\sin(d/2)\le d/2\) (at zero use continuity).
+In particular \(\int F_K^3\,d\mu\ge cK^2\) from its lower value
+on an arc of length \(2/K\).
+The normalized even positive kernel
+\[
+ J_K=F_K^3/\int F_K^3d\mu                                  \tag{11}
+\]
+has integral one, degree \(3(K-1)\), and from (10) the pointwise
+upper bound \(CK(1+Kd(\theta))^{-6}\).
+Hence for every \(\delta\in[0,\pi]\),
+\[
+ \int_{d(u)\ge\delta}J_K(u)d\mu(u)
+                            \le C(1+K\delta)^{-5}.                        \tag{12}
+\]
+Next use the even nonnegative polynomial
+\[
+ B_K(\theta)=K^{-2}\{F_K(\theta)^2+F_K(\theta+\pi/K)^2
+                                  +F_K(\theta-\pi/K)^2\}.                \tag{13}
+\]
+It has degree \(\le2(K-1)\).
+There are fixed constants \(c,C>0\) such that
+\[
+ c(1+K d(\theta))^{-4}\le B_K(\theta)
+                                      \le C(1+K d(\theta))^{-4}.           \tag{14}
+\]
+For the upper bound apply (10) at all three arguments.
+If \(d(\theta)\ge2\pi/K\) then the two shifted distances are at
+least \(d(\theta)/2\) by circular triangle inequality;
+otherwise \(B\le3\) is sufficient after enlarging the universal constant.
+For the lower choose \(\theta\in[-\pi,\pi]\). The unshifted and
+positively shifted summands have numerators \(\sin^4(K\theta/2)\)
+and \(\cos^4(K\theta/2)\) in the exact formula
+\(F_K^2/K^2=\sin^4(K\theta/2)/(K^4\sin^4(\theta/2))\);
+their denominator factors obey
+\(|\sin((\theta+\text{shift})/2)|\le(|\theta|+\pi/K)/2\).
+Thus each is bounded below by the corresponding sine/cosine numerator
+times \(c(1+K|\theta|)^{-4}\), except removable denominator zeros
+where continuity gives the same inequality.
+Since \(\sin^4+\cos^4\ge1/2\), the lower bound follows.
+This shifted correction avoids zeros of individual Fejér polynomials;
+both lower and upper estimates are needed.
+Integrating the pointwise upper bound gives
+\[
+ \int B_K\,d\mu\le C/K,\qquad
+               \int d(\theta)B_K(\theta)d\mu\le C/K^2 .                   \tag{15}
+\]
+Both absolute moments are finite with the stated powers, unlike the
+first absolute moment of a single Fejér kernel.
 
-For any \ensuremath{\theta}0\ensuremath{\in}{[}0,\ensuremath{\pi}{]}, let I(\ensuremath{\theta})=1\_\{d(\ensuremath{\theta})\ensuremath{\le}\ensuremath{\theta}0\} (closed arc, including singleton and whole circle). Let \ensuremath{\delta} be distance to its nearest endpoint \ensuremath{\pm}\ensuremath{\theta}0. Away from the endpoints I is constant under any displacement of circular size \textless \ensuremath{\delta}. Therefore \[|(I*J_K)(\theta)-I(\theta)|\le C(1+K\delta)^{-5},              \tag{16}\] where convolution is normalized by \ensuremath{\mu} and follows by (12). At the boundary the same bound follows from total mass one; for singleton arc the convolution is zero and only the singleton point requires that boundary bound, and for whole circle the difference is zero. By the lower estimate of (14), a fixed sufficiently large coefficient C\_B, independent of K,\ensuremath{\theta}0, gives pointwise brackets \[S^\pm(\theta)=(I*J_K)(\theta)\ \pm C_B\{B_K(\theta-\theta_0)+B_K(\theta+\theta_0)\},
-                    \qquad S^-\le I\le S^+ .                             \tag{17}\] These are even real trigonometric polynomials of degree D=3(K\ensuremath{-}1), uniformly bounded in supremum norm by an absolute C\_0 (since I*J\_K\ensuremath{\in}{[}0,1{]} and B\ensuremath{\le}3). Their exact nonnegative gap is 2C\_B times the sum of the two localized correction kernels. Equations (14),(15) provide both its mass and first absolute moment bounds around the two endpoints. The construction is elementary and no external Selberg/Vaaler approximation theorem or unstated endpoint assumptions are used.
+For any \(\theta_0\in[0,\pi]\), let
+\(I(\theta)=1_{\{d(\theta)\le\theta_0\}}\) (closed arc, including
+singleton and whole circle).
+Let \(\delta\) be distance to its nearest endpoint \(\pm\theta_0\).
+Away from the endpoints \(I\) is constant under any displacement
+of circular size \(<\delta\). Therefore
+\[
+ |(I*J_K)(\theta)-I(\theta)|\le C(1+K\delta)^{-5},              \tag{16}
+\]
+where convolution is normalized by \(\mu\) and follows by (12).
+At the boundary the same bound follows from total mass one; for
+singleton arc the convolution is zero and only the singleton point
+requires that boundary bound, and for whole circle the difference is zero.
+By the lower estimate of (14), a fixed sufficiently large coefficient
+\(C_B\), independent of \(K,\theta_0\), gives pointwise brackets
+\[
+ S^\pm(\theta)=(I*J_K)(\theta)\ \pm C_B\{B_K(\theta-\theta_0)+B_K(\theta+\theta_0)\},
+                    \qquad S^-\le I\le S^+ .                             \tag{17}
+\]
+These are even real trigonometric polynomials of degree
+\(D=3(K-1)\), uniformly bounded in supremum norm by an absolute
+\(C_0\) (since \(I*J_K\in[0,1]\) and \(B\le3\)).
+Their exact nonnegative gap is \(2C_B\) times the sum of the two
+localized correction kernels. Equations (14),(15) provide both its
+mass and first absolute moment bounds around the two endpoints.
+The construction is elementary and no external Selberg/Vaaler
+approximation theorem or unstated endpoint assumptions are used.
 
 \subsection{4. Cosine-to-polynomial map and controlled extension outside {[}0,b{]}}\label{bgs-1791-cosine-to-polynomial-map-and-controlled-extension-outside-0b}
 
-Choose K=floor(r/3), D=3(K\ensuremath{-}1)\ensuremath{\le}r eventually, b=A K with a fixed sufficiently large A (e.g.~any large A\ensuremath{\ge}100). For given 0\ensuremath{\le}t\ensuremath{\le}b choose \ensuremath{\theta}0=arccos(1\ensuremath{-}2t/b). On \ensuremath{\theta}\ensuremath{\in}{[}-\ensuremath{\pi},\ensuremath{\pi}{]}, x(\ensuremath{\theta})=b(1\ensuremath{-}cos\ensuremath{\theta})/2 lies in {[}0,b{]} and I(\ensuremath{\theta})=1\_\{x\ensuremath{\le}t\}. Since S\^{}\ensuremath{\pm} are even, they have real cosine coefficients \ensuremath{\alpha}\_j\^{}\ensuremath{\pm} with \textbar \ensuremath{\alpha}\_j\^{}\ensuremath{\pm}\textbar\ensuremath{\le}2C\_0. Define their corresponding real polynomials \[P^\pm(x)=\sum_{j=0}^D \alpha_j^\pm T_j(1-2x/b),             \tag{18}\] where T\_j(cos \ensuremath{\theta})=cos(j\ensuremath{\theta}) is the standard Chebyshev polynomial (recurrence T\_\{j+1\}=2yT\_j\ensuremath{-}T\_\{j-1\}). On {[}0,b{]} these bracket 1\_\{x\ensuremath{\le}t\} by (17). For x\ensuremath{\ge}b, elementary recurrence or the hyperbolic-cosine formula gives \textbar T\_j(y)\textbar\ensuremath{\le}(\textbar y\textbar+\ensuremath{\surd}(y\ensuremath{{}^2}\ensuremath{-}1))\^{}j on \textbar y\textbar\ensuremath{\ge}1; with y=1\ensuremath{-}2x/b we obtain \textbar T\_j(y)\textbar\ensuremath{\le}(4x/b)\^{}j. Thus both \textbar P\^{}\ensuremath{\pm}(x)\textbar\ensuremath{\le}C\_1(D+1)(4x/b)\^{}D for x\ensuremath{\ge}b. Set the nonnegative tail polynomial \[T(x)=C_1(D+1)(4x/b)^D,\qquad Q^+=P^++T,\quad Q^-=P^--T                 \tag{19}\] with C\_1 large enough for that domination. These have degree\ensuremath{\le}D. On {[}0,b{]} their bracket follows since T\ensuremath{\ge}0; outside b, Q\^{}+\ensuremath{\ge}0 and Q\^{}-\ensuremath{\le}0, exactly bracketing 1\_\{x\ensuremath{\le}t\}=0 for x\textgreater b. Hence on \textbf{all} {[}0,\ensuremath{\infty}), \[Q^-\le1_{x\le t}\le Q^+,qquad Q^+\ge0,\qquad Q^+-Q^-\ge0 .             \tag{20}\] No unresolved polynomial growth outside a compact approximation interval is hidden. In Exp expectation this tail costs exponentially little: \[\mathbb E_E T=C_1(D+1)(4/b)^D D!
-           \le C_1(D+1)(12/A)^D\le C e^{-cr}                             \tag{21}\] because D!\ensuremath{\le}D\^{}D, D\ensuremath{\le}3K, A\ensuremath{\ge}100, and D comparable to r eventually. On x\ensuremath{\ge}b the gap Q\^{}+\ensuremath{-}Q\^{}-\ensuremath{\le}4T by the domination of each \textbar P\^{}\ensuremath{\pm}\textbar, so its integral outside b is likewise negligible.
+Choose \(K=\lfloor r/3\rfloor\), \(D=3(K-1)\le r\) eventually,
+\(b=AK\) with a fixed sufficiently large \(A\) (e.g.~any large
+\(A\ge100\)).
+For given \(0\le t\le b\) choose \(\theta_0=\arccos(1-2t/b)\).
+On \(\theta\in[-\pi,\pi]\), \(x(\theta)=b(1-\cos\theta)/2\)
+lies in \([0,b]\) and \(I(\theta)=1_{\{x\le t\}}\).
+Since \(S^\pm\) are even, they have real cosine coefficients
+\(\alpha_j^\pm\) with \(|\alpha_j^\pm|\le2C_0\).
+Define their corresponding real polynomials
+\[
+ P^\pm(x)=\sum_{j=0}^D \alpha_j^\pm T_j(1-2x/b),             \tag{18}
+\]
+where \(T_j(\cos\theta)=\cos(j\theta)\) is the standard Chebyshev
+polynomial (recurrence \(T_{j+1}=2yT_j-T_{j-1}\)).
+On \([0,b]\) these bracket \(1_{\{x\le t\}}\) by (17).
+For \(x\ge b\), elementary recurrence or the hyperbolic-cosine
+formula gives \(|T_j(y)|\le(|y|+\sqrt{y^2-1})^j\)
+on \(|y|\ge1\); with \(y=1-2x/b\) we obtain
+\(|T_j(y)|\le(4x/b)^j\).
+Thus both \(|P^\pm(x)|\le C_1(D+1)(4x/b)^D\) for \(x\ge b\).
+Set the nonnegative tail polynomial
+\[
+ T(x)=C_1(D+1)(4x/b)^D,\qquad Q^+=P^++T,\quad Q^-=P^--T                 \tag{19}
+\]
+with \(C_1\) large enough for that domination.
+These have degree \(\le D\).
+On \([0,b]\) their bracket follows since \(T\ge0\);
+outside \(b\), \(Q^+\ge0\) and \(Q^-\le0\), exactly
+bracketing \(1_{\{x\le t\}}=0\) for \(x>b\).
+Hence on \textbf{all} \([0,\infty)\),
+\[
+ Q^-\le1_{x\le t}\le Q^+,\qquad Q^+\ge0,\qquad Q^+-Q^-\ge0 .             \tag{20}
+\]
+No unresolved polynomial growth outside a compact approximation
+interval is hidden. In Exp expectation this tail costs exponentially
+little:
+\[
+ \mathbb E_E T=C_1(D+1)(4/b)^D D!
+           \le C_1(D+1)(12/A)^D\le C e^{-cr}                             \tag{21}
+\]
+because \(D!\le D^D\), \(D\le3K\), \(A\ge100\), and \(D\)
+comparable to \(r\) eventually.
+On \(x\ge b\) the gap \(Q^+-Q^-\le4T\) by the domination of
+each \(|P^\pm|\), so its integral outside \(b\) is likewise negligible.
 
-The gap on {[}0,b{]} from (17) is precisely the localized trigonometric gap plus 2T. Change variables to \ensuremath{\theta} on the circle: for even f, \[\int_0^b f(\theta(x)) e^{-x}dx=2\pi\int_{-\pi}^\pi f(\theta) w(\theta)d\mu(\theta),
- \qquad w(\theta)=\frac b4 |\sin\theta|\exp[-b(1-\cos\theta)/2].           \tag{22}\] This weight is even, periodic, Lipschitz with constant C b. To verify, a.e. differentiate absolute sin and exponential. The first term \ensuremath{\le}b/4, second controlled by C b\ensuremath{{}^2} sin\ensuremath{{}^2}\ensuremath{\theta} e\^{}\{-x(\ensuremath{\theta})\}\ensuremath{\le}C b x(\ensuremath{\theta})e\^{}\{-x(\ensuremath{\theta})\}\ensuremath{\le}C' b since sin\ensuremath{{}^2}\ensuremath{\theta}\ensuremath{\le}2(1\ensuremath{-}cos\ensuremath{\theta})=4x(\ensuremath{\theta})/b. The continuous endpoint/zero cusps preserve the Lipschitz bound by integration along circular arcs. At each \ensuremath{\pm}\ensuremath{\theta}0 its value is (1/2)\ensuremath{\surd}(t(b\ensuremath{-}t))e\^{}\{-t\}\ensuremath{\le}C\ensuremath{\surd}(bt)e\^{}\{-t\}. Hence by (15), for either endpoint, \[\int B_K(\theta\mp\theta_0)w(\theta)d\mu(\theta)
-                  \le C\{\sqrt{bt}e^{-t}/K+b/K^2\}.                       \tag{23}\] Use w(\ensuremath{\theta})\ensuremath{\le}w(\ensuremath{\pm}\ensuremath{\theta}0)+Lip(w)d(\ensuremath{\theta}\ensuremath{\mp}\ensuremath{\theta}0). Combining (17),(21)--(23) with b=A K and K comparable to r proves the exact integral gap bound \[\Delta:=\mathbb E_E(Q^+-Q^-)
-                               \le C(e^{-t}\sqrt{t/r}+1/r) .              \tag{24}\] The sines at t=0 or t=b can vanish, which only helps. This estimate carries the weight's dependence on threshold t, not a supremum density that would lose the tiny-threshold relative rate.
+The gap on \([0,b]\) from (17) is precisely the localized
+trigonometric gap plus \(2T\).
+Change variables to \(\theta\) on the circle: for even \(f\),
+\[
+ \int_0^b f(\theta(x)) e^{-x}dx=2\pi\int_{-\pi}^\pi f(\theta) w(\theta)d\mu(\theta),
+ \qquad w(\theta)=\frac b4 |\sin\theta|\exp[-b(1-\cos\theta)/2].           \tag{22}
+\]
+This weight is even, periodic, Lipschitz with constant \(Cb\).
+To verify, a.e. differentiate absolute sine and exponential.
+The first term is \(\le b/4\), the second controlled by
+\(Cb^2\sin^2\theta\,e^{-x(\theta)}\le Cbx(\theta)e^{-x(\theta)}\le C'b\)
+since \(\sin^2\theta\le2(1-\cos\theta)=4x(\theta)/b\).
+The continuous endpoint/zero cusps preserve the Lipschitz bound
+by integration along circular arcs.
+At each \(\pm\theta_0\) its value is
+\(\tfrac12\sqrt{t(b-t)}e^{-t}\le C\sqrt{bt}e^{-t}\).
+Hence by (15), for either endpoint,
+\[
+ \int B_K(\theta\mp\theta_0)w(\theta)d\mu(\theta)
+                  \le C\{\sqrt{bt}e^{-t}/K+b/K^2\}.                       \tag{23}
+\]
+Use \(w(\theta)\le w(\pm\theta_0)+\operatorname{Lip}(w)
+d(\theta\mp\theta_0)\).
+Combining (17),(21)--(23) with \(b=AK\) and \(K\) comparable
+to \(r\) proves the exact integral gap bound
+\[
+ \Delta:=\mathbb E_E(Q^+-Q^-)
+                               \le C(e^{-t}\sqrt{t/r}+1/r) .              \tag{24}
+\]
+The sines at \(t=0\) or \(t=b\) can vanish, which only helps.
+This estimate carries the weight's dependence on threshold \(t\),
+not a supremum density that would lose the tiny-threshold relative rate.
 
 \subsection{5. CDF comparison, global error and relative ranges}\label{bgs-1791-cdf-comparison-global-error-and-relative-ranges}
 
-From (20), both Q\^{}+ and G=Q\^{}+\ensuremath{-}Q\^{}- are nonnegative polynomials of degree\ensuremath{\le}r, so (8) applies to both. Although Q\^{}- need not be nonnegative and may have large signed coefficients, Q\^{}-=Q\^{}+\ensuremath{-}G exactly. Let F\_E(t)=1\ensuremath{-}e\^{}\{-t\}. Under Exp, F\_E\ensuremath{\le}E\_E Q\^{}+\ensuremath{\le}F\_E+\ensuremath{\Delta} and E\_E G=\ensuremath{\Delta}. Consequently \[\begin{split}
+From (20), both \(Q^+\) and \(G=Q^+-Q^-\) are nonnegative
+polynomials of degree \(\le r\), so (8) applies to both.
+Although \(Q^-\) need not be nonnegative and may have large signed
+coefficients, \(Q^-=Q^+-G\) exactly.
+Let \(F_E(t)=1-e^{-t}\).
+Under Exp, \(F_E\le\mathbb E_E Q^+\le F_E+\Delta\) and
+\(\mathbb E_E G=\Delta\).
+Consequently
+\[\begin{split}
  F_P(t)&\le\mathbb E_P Q^+\le(1+\varepsilon_N)(F_E(t)+\Delta),\\
  F_P(t)&\ge\mathbb E_P Q^-\ge(1-\varepsilon_N)\mathbb E_E Q^+
                    -(1+\varepsilon_N)\Delta
           \ge F_E(t)-\Delta-\varepsilon_N[F_E(t)+2\Delta].
- \end{split}\tag{25}\] Since \ensuremath{\varepsilon}\_N=o(1/r) and \ensuremath{\Delta} uniformly bounded by (24), (25) proves (1). In particular the actual finite sample may have atoms at thresholds; the pointwise \textbf{closed-arc} bracketing applies even there, not only almost everywhere under a continuous measure.
+ \end{split}\tag{25}\]
+Since \(\varepsilon_N=o(1/r)\) and \(\Delta\) uniformly bounded
+by (24), (25) proves (1).
+In particular the actual finite sample may have atoms at thresholds;
+the pointwise \textbf{closed-arc} bracketing applies even there,
+not only almost everywhere under a continuous measure.
 
-For t\textgreater b=A K, use the previously proved uniform relative factorial moment M\_r\ensuremath{\le}2r! for large N (also follows from (8) applied to x\^{}r), and Markov. Since K\ensuremath{\ge}r/4 eventually and A\ensuremath{\ge}100, \[\Pr_P(Z>t)\le 2 r!/t^r\le2(r/b)^r\le C e^{-cr}.\] Exp has tail e\^{}\{-t\}\ensuremath{\le}e\^{}\{-b\}. The two CDF errors above b are thus exponentially small. For t\ensuremath{\le}b the factor e\^{}\{-t\}\ensuremath{\surd}t is bounded on {[}0,\ensuremath{\infty}), so (1) gives (2). For \(t\le1\), \(F_E(t)\ge(1-e^{-1})t\), hence the relative error in (3) is bounded by \(C[(rt)^{-1/2}+(rt)^{-1}]\to0\). For upper tails at \(t\le\log r-\omega_N\) with \(\omega_N\to\infty\), divide the CDF error in (1) by \(e^{-t}\): it is \(\le C[\sqrt{t/r}+e^t/r]\to0\). This proves both asserted relative ranges. The threshold \(t\sim1/r\) is not a relative asymptotic consequence of this approximation; the earlier two-sided small-ball comparison remains useful there.
+For \(t>b=AK\), use the previously proved uniform relative factorial
+moment \(M_r\le2r!\) for large \(N\) (also follows from (8) applied
+to \(x^r\)), and Markov.
+Since \(K\ge r/4\) eventually and \(A\ge100\),
+\[
+ \Pr_P(Z>t)\le 2 r!/t^r\le2(r/b)^r\le C e^{-cr}.
+\]
+Exp has tail \(e^{-t}\le e^{-b}\).
+The two CDF errors above \(b\) are thus exponentially small.
+For \(t\le b\) the factor \(e^{-t}\sqrt t\) is bounded on
+\([0,\infty)\), so (1) gives (2).
+For \(t\le1\), \(F_E(t)\ge(1-e^{-1})t\), hence the relative error
+in (3) is bounded by \(C[(rt)^{-1/2}+(rt)^{-1}]\to0\).
+For upper tails at \(t\le\log r-\omega_N\) with
+\(\omega_N\to\infty\), divide the CDF error in (1) by \(e^{-t}\):
+it is \(\le C[\sqrt{t/r}+e^t/r]\to0\).
+This proves both asserted relative ranges.
+The threshold \(t\sim1/r\) is not a relative asymptotic consequence
+of this approximation; the earlier two-sided small-ball comparison
+remains useful there.
 
 \textbf{Audit and control targets.} All added approximation kernels and their moment orders are proved directly, so no external Selberg/Vaaler theorem or hidden citation identity is required. Narrow finite tests can check the shifted correction's lower/upper decay on a circle grid, finite trigonometric bracket inclusion at arbitrary arc endpoints, Chebyshev extension bound and exact Exp polynomial tail integral, the finite Laguerre Hardy sum, and exact exponent/relative threshold arithmetic. The analytic kernel pointwise estimates, polynomial factorization, exact degree-sensitive dynamic source, and distribution limit are not claimed fully Lean-formalized by such checks. No external novelty claim for Fejér/Jackson kernels, one-sided trigonometric approximation, or the real-polynomial square factorization.
 \endgroup
@@ -96762,22 +97414,85 @@ For t\textgreater b=A K, use the previously proved uniform relative factorial mo
 \setlength{\emergencystretch}{6em}
 \section{Compatible squared-trace and trace-modulus Wasserstein rate}\label{bgs-1791-companion-native-harmonic-relative-cdf-wasserstein-companion-compatible-squared-trace-and-trace-modulus-wasserstein-rate}
 
-\textbf{Companion to BGS-TRACE-1791.} CDF threshold-weighted integral and factorial-moment tails give ordinary Wasserstein-1 O(r\^{}-1/2) for actual compatible squared trace vs Exp and modulus vs sqrt Exp; radial only. No fixed physical pin or complex argument law.
+\textbf{Companion to BGS-TRACE-1791.} CDF threshold-weighted integral
+and factorial-moment tails give ordinary Wasserstein-1
+\(O(r^{-1/2})\) for actual compatible squared trace versus Exp and
+modulus versus the square root of Exp; radial only.
+No fixed physical pin or complex argument law.
 
-Separate corollary of the already reviewed \nolinkurl{native-harmonic-relative-cdf-trace-law.md} SHA256 \texttt{\nolinkurl{9513c1bb53ec4a87cb31c1376430662c3cd25fe40842824c253e4dc40653e3aa}}; the source is unchanged. Same actual triangular weak gauge corridor and X/log N\ensuremath{\to}\ensuremath{\infty}, r\ensuremath{\to}\ensuremath{\infty}. Let Z=\textbar Tr V\textbar\ensuremath{{}^2} from the actual compatible endpoint law, and E an Exp(1) variable. Then, uniformly every compatible deck and m\ensuremath{\ge}aN, \[W_1(\mathcal L(Z),\mathcal L(E))=O(r^{-1/2}),\qquad
-   W_1(\mathcal L(|\operatorname{Tr}V|),\mathcal L(\sqrt E))=O(r^{-1/2}).\] The second comparator has density 2u e\^{}\{-u\ensuremath{{}^2}\} for u\ensuremath{\ge}0; this is a \textbf{radial} complex-Gaussian comparator, not a result about the complex trace argument or its joint law. For X=(log N)\^{}2, r=\ensuremath{\lfloor}N\^{}\ensuremath{\gamma}\ensuremath{\rfloor}, every \ensuremath{\gamma}\textless1/6 is allowed. No fixed physical \ensuremath{\tau}, literal pin, or eigenphase process law is inferred.
+% Historical source revision SHA256 for native-harmonic-relative-cdf-trace-law.md:
+% 9513c1bb53ec4a87cb31c1376430662c3cd25fe40842824c253e4dc40653e3aa.
+Separate corollary of the already reviewed
+\BgsSource{mathematics/fixed-map/native-harmonic-relative-cdf-trace-law.md}{compatible trace CDF theorem};
+the source is unchanged.
+Same actual triangular weak gauge corridor and
+\(X/\log N\to\infty\), \(r\to\infty\).
+Let \(Z=|\operatorname{Tr}V|^2\) from the actual compatible endpoint
+law, and \(E\) an Exp(1) variable. Then, uniformly in every compatible
+deck and \(m\ge aN\),
+\[
+ W_1(\mathcal L(Z),\mathcal L(E))=O(r^{-1/2}),\qquad
+   W_1(\mathcal L(|\operatorname{Tr}V|),\mathcal L(\sqrt E))=O(r^{-1/2}).
+\]
+The second comparator has density \(2u e^{-u^2}\) for \(u\ge0\);
+this is a \textbf{radial} complex-Gaussian comparator, not a result
+about the complex trace argument or its joint law.
+For \(X=(\log N)^2\), \(r=\lfloor N^\gamma\rfloor\), every fixed
+\(0<\gamma<1/6\) is allowed.
+No fixed physical \(\tau\), literal pin, or eigenphase process law is
+inferred.
 
-\textbf{Proof.} For real one-dimensional probability measures with finite first moments, W1 equals the integral of the absolute CDF difference. One can verify directly by the monotone quantile coupling: for each threshold t, the two events that the coupled variables lie below t are nested, so their indicator discrepancy probability is the CDF difference in absolute value; integrate over t by the pointwise absolute-distance indicator representation. Every coupling has discrepancy probability at least the CDF difference, giving optimality. Here Z is bounded by N\ensuremath{{}^2}, and E has finite first moment.
+\textbf{Proof.} For real one-dimensional probability measures with
+finite first moments, \(W_1\) equals the integral of the absolute
+CDF difference.
+One can verify directly by the monotone quantile coupling: for each
+threshold \(t\), the two events that the coupled variables lie below
+\(t\) are nested, so their indicator discrepancy probability is the
+CDF difference in absolute value; integrate over \(t\) by the
+pointwise absolute-distance indicator representation.
+Every coupling has discrepancy probability at least the CDF
+difference, giving optimality.
+Here \(Z\) is bounded by \(N^2\), and \(E\) has finite first moment.
 
-Put T=2 log r, eventually 1\ensuremath{\le}T\ensuremath{\le}b in the CDF theorem. Its bound gives \[\int_0^T|F_Z(t)-F_E(t)|dt
- \le C r^{-1/2}\int_0^\infty e^{-t}\sqrt t\,dt+ C T/r=O(r^{-1/2}).\] For the tails choose k=floor T, eventually 2\ensuremath{\le}k\ensuremath{\le}r. The prior relative factorial moment bound yields M\_k=E Z\^{}k\ensuremath{\le}2k!. Markov, integration, and Stirling's bound k!\ensuremath{\le}C\ensuremath{\surd}k(k/e)\^{}k give \[\begin{split}
+Put \(T=2\log r\), eventually \(1\le T\le b\) in the CDF theorem.
+Its bound gives
+\[
+ \int_0^T|F_Z(t)-F_E(t)|dt
+ \le C r^{-1/2}\int_0^\infty e^{-t}\sqrt t\,dt+ C T/r=O(r^{-1/2}).
+\]
+For the tails choose \(k=\lfloor T\rfloor\), eventually
+\(2\le k\le r\).
+The prior relative factorial moment bound yields
+\(M_k=\mathbb E Z^k\le2k!\).
+Markov, integration, and Stirling's bound
+\(k!\le C\sqrt k(k/e)^k\) give
+\[
+ \begin{split}
  \int_T^\infty \Pr(Z>t)dt
  &\le M_k T^{1-k}/(k-1)\\
  &\le C \frac{\sqrt{k}\,T}{k-1}(k/T)^k e^{-k}
  \le C\sqrt T\,e^{-T}=o(r^{-1/2}),
- \end{split}\] because k\ensuremath{\le}T\textless k+1 and T/(k\ensuremath{-}1) is bounded eventually. Exp's corresponding integral is e\^{}-T. This proves the first bound, uniformly in the chosen actual deck and clock. For the modulus, substitute t=u\ensuremath{{}^2} in the CDF integral; it becomes \ensuremath{\int}\_0\ensuremath{\infty} \textbar F\_Z(t)\ensuremath{-}F\_E(t)\textbar dt/(2\ensuremath{\surd}t). The part through T is bounded by \(C r^{-1/2}\int_0^\infty e^{-t}dt+C\sqrt T/r\), including the integrable singular power at zero. The remaining part is at most 1/(2\ensuremath{\surd}T) times the previous two tail integrals. This proves the second bound. The proof uses the sharper threshold-dependent CDF error, not merely its global uniform sup, in order to avoid a logarithmic loss. \ensuremath{\square}
+ \end{split}
+\]
+because \(k\le T<k+1\) and \(T/(k-1)\) is bounded eventually.
+Exp's corresponding integral is \(e^{-T}\).
+This proves the first bound, uniformly in the chosen actual deck and
+clock.
+For the modulus, substitute \(t=u^2\) in the CDF integral;
+it becomes \(\int_0^\infty|F_Z(t)-F_E(t)|\,dt/(2\sqrt t)\).
+The part through \(T\) is bounded by
+\(C r^{-1/2}\int_0^\infty e^{-t}dt+C\sqrt T/r\), including the
+integrable singular power at zero.
+The remaining part is at most \(1/(2\sqrt T)\) times the previous
+two tail integrals.
+This proves the second bound.
+The proof uses the sharper threshold-dependent CDF error, not merely
+its global uniform supremum, in order to avoid a logarithmic loss.
+\(\square\)
 
-No new approximation or dynamical assumption enters, and no separate finite spectral computation is claimed. Ordinary CDF/quantile and tail integral identities suffice for review.
+No new approximation or dynamical assumption enters, and no separate
+finite spectral computation is claimed. Ordinary CDF/quantile and tail
+integral identities suffice for review.
 \endgroup
 
 \begingroup
