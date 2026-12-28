@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2071 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2134.**
-Доказано в заявленном объёме: 2000; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2077 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2140.**
+Доказано в заявленном объёме: 2006; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2140](mathematics/fixed-map/registration_trace_2140.md) | Scale-free size-biased outcome-volume dispersion and giant-tail crossover | proved |
+| [BGS-TRACE-2139](mathematics/fixed-map/registration_trace_2139.md) | Hard geometric and positive empirical occupation colors in complete literal W6 imbalance histograms | proved |
+| [BGS-TRACE-2138](mathematics/fixed-map/registration_trace_2138.md) | Nonnative quantitative proper-group escape with Heisenberg-lived complementary balanced modes | proved |
+| [BGS-TRACE-2137](mathematics/fixed-map/registration_trace_2137.md) | Every-logarithmic-arc positive recurrence and bounded physical Palm disintegration | proved |
+| [BGS-TRACE-2136](mathematics/fixed-map/registration_trace_2136.md) | Arbitrary soft POVMs: dimension-free repair and linear collision-risk transfer | proved |
+| [BGS-TRACE-2135](mathematics/fixed-map/registration_trace_2135.md) | Inverse-polylogarithmic entropy production for arbitrary ragged projective routing | proved |
 | [BGS-TRACE-2134](mathematics/fixed-map/registration_trace_2134.md) | Buffered mutual-encounter localization of the complete literal signed W6 pair sum | proved |
 | [BGS-TRACE-2133](mathematics/fixed-map/registration_trace_2133.md) | Exponential cancellation of a fixed hard locally maximal shore in the literal signed W6 sum | proved |
 | [BGS-TRACE-2132](mathematics/fixed-map/registration_trace_2132.md) | Quantitative escape of the native winding ensemble from all proper closed projective subgroups | proved |
@@ -138,12 +144,6 @@ $$
 | [BGS-TRACE-2127](mathematics/fixed-map/registration_trace_2127.md) | Signed two-positive return dephasing on actual compatible winding codes at one or two clocks | proved |
 | [BGS-TRACE-2126](mathematics/fixed-map/registration_trace_2126.md) | Phase-uniform two-positive holonomy contraction and polynomial-rank balanced expansion at the literal coupling | proved |
 | [BGS-TRACE-2125](mathematics/fixed-map/registration_trace_2125.md) | Near-critical first-moment holonomy designs for an open class of small band-limited hyperbolic torus perturbations | proved |
-| [BGS-TRACE-2124](mathematics/fixed-map/registration_trace_2124.md) | Sharp and tapered growing scalar moments of actual windings and compatible returns | proved |
-| [BGS-TRACE-2123](mathematics/fixed-map/registration_trace_2123.md) | Chronological physical winding codes and first-moment design conditional on the suffix | proved |
-| [BGS-TRACE-2122](mathematics/fixed-map/registration_trace_2122.md) | Hilbert–Schmidt mixing and a logarithmic library of true near-critical winding loops | proved |
-| [BGS-TRACE-2121](mathematics/fixed-map/registration_trace_2121.md) | Deterministic bounded-matrix depolarization in near-critical ordinary winding boxes of the native holonomies | proved |
-| [BGS-TRACE-2120](mathematics/fixed-map/registration_trace_2120.md) | The true compatible scalar energy is equidistributed on near-critical balanced Bloch rectangles | proved |
-| [BGS-TRACE-2119](mathematics/fixed-map/registration_trace_2119.md) | Signed variation of the native eigenphase statistic and the cost of stable short-clock majorization | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

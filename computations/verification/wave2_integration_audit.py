@@ -159,7 +159,7 @@ def check_external_epoch(root, epoch):
              'EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC',
              'EXT-BERTACCO-2023-SUBCRITICAL-GMC',
              'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS',
-             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE'}
+             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -179,6 +179,11 @@ def check_external_epoch(root, epoch):
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted compact-group contract differs: '+key)
+    # Full reviewed contract of the new two-permutation input (all prior guards remain).
+    for key, wanted in {'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS': '19922c61f6091dbad061443cecaf873d6a0d61f9d0dc21c0d3468598ceefd599'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted permutation repair contract differs: '+key)
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

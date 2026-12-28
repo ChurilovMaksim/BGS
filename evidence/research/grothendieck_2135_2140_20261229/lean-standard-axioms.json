@@ -1,0 +1,277 @@
+{
+  "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "method": "Compile exact source bytes followed by per-public-declaration #print axioms in a separate empty directory. All finite models only.",
+  "modules": [
+    {
+      "path": "formalization/Bgs/NativeRaggedCollisionFinite.lean",
+      "sha256": "0df693b23ff6073def57b07fdaec2e2e32f8b72878465871900973e982d28899",
+      "declarations": {
+        "BGS.NativeRaggedCollisionFinite.uniqueMajority": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeRaggedCollisionFinite.unmarkedMassPaid": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeRaggedCollisionFinite.aggregatePaid": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeRaggedCollisionFinite.rankDifference": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeRaggedCollisionFinite.dummyCount": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeRaggedCollisionFinite.dummyCountMatched": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeRaggedCollisionFinite.balanceGreedyCrossing": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeRaggedCollisionFinite.polarMassBudget": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeRaggedCollisionFinite.correctedMovedVolume": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeRaggedCollisionFinite.nearbyUnequal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativePovmLinearRiskFinite.lean",
+      "sha256": "1201c348bf70fcd171ad4f0895098f1b072973fbb9d5ab675bc6fcb5477a5ce7",
+      "declarations": {
+        "BGS.NativePovmLinearRiskFinite.selectedLossFromScore": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativePovmLinearRiskFinite.scaledPolarSquare": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativePovmLinearRiskFinite.amplitudeFromSelectedOverlap": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativePovmLinearRiskFinite.rowSquareLoss": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativePovmLinearRiskFinite.linearRisk72": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativePovmLinearRiskFinite.mapRiskConstant": [],
+        "BGS.NativePovmLinearRiskFinite.directionalRiskBudget": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativePovmLinearRiskFinite.strictMatchingAtTie": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativePovmLinearRiskFinite.jointSuccessUnion": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeLogArcPalmFinite.lean",
+      "sha256": "34db9622b6446d97b5737b354f382691bbb9c4c88f8868c23a63d5d5de0fa942",
+      "declarations": {
+        "Bgs.NativeLogArcPalm.whole_tile_coverage": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeLogArcPalm.arc_floor_transfer": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeLogArcPalm.palm_cross_multiplier": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeLogArcPalm.rectangular_multiplier": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeLogArcPalm.positive_denominator": [],
+        "Bgs.NativeLogArcPalm.clips_disjoint": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeLogArcPalm.outside_hit": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeLogArcPalm.missed_inner": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeLogArcPalm.diagonal_cost": [],
+        "Bgs.NativeLogArcPalm.centered_zero_square": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/UniversalEscapeHeisenbergCountermodelFinite.lean",
+      "sha256": "75947a3a1ac983f310f2cdc04988861937b80e8d0b7c116e532b7c4c4830733f",
+      "declarations": {
+        "Bgs.UniversalEscapeHeisenbergCountermodelFinite.controlledPlaquette": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.UniversalEscapeHeisenbergCountermodelFinite.fixedPointDefectZero": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.UniversalEscapeHeisenbergCountermodelFinite.rankOneRotationPhase": [],
+        "Bgs.UniversalEscapeHeisenbergCountermodelFinite.signSectorCountPos": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.UniversalEscapeHeisenbergCountermodelFinite.signSectorCountNeg": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.UniversalEscapeHeisenbergCountermodelFinite.centeredNormPos": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.UniversalEscapeHeisenbergCountermodelFinite.centeredNormNeg": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.UniversalEscapeHeisenbergCountermodelFinite.localDefectFactor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.UniversalEscapeHeisenbergCountermodelFinite.rescaledRatePos": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.UniversalEscapeHeisenbergCountermodelFinite.rescaledRateNeg": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.UniversalEscapeHeisenbergCountermodelFinite.blockRelabelBudget": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeHardColouredOccupationWedgeFinite.lean",
+      "sha256": "779c4e86f0c178ca4a80e0ec74dc0b46630d679d18bd522b6ccaa7225a8b5104",
+      "declarations": {
+        "Bgs.NativeHardColouredOccupationWedgeFinite.conditionalBlockTree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeHardColouredOccupationWedgeFinite.goodPositiveRequiresActualVisit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeHardColouredOccupationWedgeFinite.innerGuaranteesGood": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeHardColouredOccupationWedgeFinite.colouredQuadraticRemainder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeHardColouredOccupationWedgeFinite.signedComplement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeHardColouredOccupationWedgeFinite.inverseSquareBad": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeHardColouredOccupationWedgeFinite.balanceLoadBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.NativeHardColouredOccupationWedgeFinite.projectedDeficit": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.NativeHardColouredOccupationWedgeFinite.strictLogOnsetQuarter": []
+      }
+    },
+    {
+      "path": "formalization/Bgs/NativeOutcomeVolumeDispersionFinite.lean",
+      "sha256": "6e6c7ac693b58bc71fb5087f1c85e9cbbd69fe218d56069260eee50ce81c4354",
+      "declarations": {
+        "BGS.NativeOutcomeVolumeDispersionFinite.noRedrawTwo": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.NativeOutcomeVolumeDispersionFinite.noRedrawEndpoints": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.NativeOutcomeVolumeDispersionFinite.crossMassPaid": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeOutcomeVolumeDispersionFinite.disagreement": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeOutcomeVolumeDispersionFinite.varianceEnvelopeOrdered": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "BGS.NativeOutcomeVolumeDispersionFinite.mixtureAccounting": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeOutcomeVolumeDispersionFinite.giantWeight": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeOutcomeVolumeDispersionFinite.crossGiantSize": [
+          "propext",
+          "Quot.sound"
+        ],
+        "BGS.NativeOutcomeVolumeDispersionFinite.shellTailBound": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    }
+  ],
+  "total_public_kernels": 58
+}

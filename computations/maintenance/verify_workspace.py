@@ -532,6 +532,12 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_native_direct_damped_fup_hard_shore',
     'verify_native_universal_projective_escape',
     'verify_universal_projective_group_escape_independent',
+    # Reviewed TRACE2135--2140 standalone checks.
+    'verify_native_ragged_collision',
+    'verify_outcome_volume_dispersion',
+    'verify_palm_logarc_independent',
+    'verify_povm_linear_risk_independent',
+    'verify_ragged_independent',
 })
 
 

@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2071 registered claims: 2000 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2077 registered claims: 2006 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1961 claims)
+### TRACE family (1967 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3411,5 +3411,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2132` | **PROVED** | Quantitative escape of the native winding ensemble from all proper closed projective subgroups |
 | `BGS-TRACE-2133` | **PROVED** | Exponential cancellation of a fixed hard locally maximal shore in the literal signed W6 sum |
 | `BGS-TRACE-2134` | **PROVED** | Buffered mutual-encounter localization of the complete literal signed W6 pair sum |
+| `BGS-TRACE-2135` | **PROVED** | Inverse-polylogarithmic entropy production for arbitrary ragged projective routing |
+| `BGS-TRACE-2136` | **PROVED** | Arbitrary soft POVMs: dimension-free repair and linear collision-risk transfer |
+| `BGS-TRACE-2137` | **PROVED** | Every-logarithmic-arc positive recurrence and bounded physical Palm disintegration |
+| `BGS-TRACE-2138` | **PROVED** | Nonnative quantitative proper-group escape with Heisenberg-lived complementary balanced modes |
+| `BGS-TRACE-2139` | **PROVED** | Hard geometric and positive empirical occupation colors in complete literal W6 imbalance histograms |
+| `BGS-TRACE-2140` | **PROVED** | Scale-free size-biased outcome-volume dispersion and giant-tail crossover |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
