@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "80e93d944c2b5e26b6a5bc5686a5bf0dfba505cae14dbbf8e8c808d7ac7fb754",
+  "registry_sha256": "612fce37725fd921bf7a058d5ce15fb1ed369bf2207d938db872551e53b0fcf9",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 1915,
-    "claim_sources": 1674,
-    "claims_with_prose_locator": 1771,
+    "claims": 1919,
+    "claim_sources": 1678,
+    "claims_with_prose_locator": 1775,
     "claims_with_primary_source_breadcrumb": 683,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1910,
+    "claims_with_either_locator": 1914,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2290,
-    "topic_paths_without_direct_registered_claim": 627
+    "maintained_topic_paths": 2295,
+    "topic_paths_without_direct_registered_claim": 628
   },
   "claims": [
     {
@@ -81675,7 +81675,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 111165
+          "line": 111169
         }
       ],
       "primary_source_locators": [],
@@ -81702,6 +81702,177 @@
         "formalization/Bgs/NativeExplicitStretchedLogAlphabetFilteredGrowingEchoFinite.lean"
       ],
       "registered_boundary": "Explicit actual 41-adic residual alphabet K=41^{ceil((log N)^γ/log 41)} for every fixed γ∈(1/2,1), growing iterated exact quantum echo with analytic-strip quantified remainder and integer cosine conjugation Fourier filtering to a fixed nonconstant native stripe, K^{2+o(1)} word length. Quantitative actual balanced/unbalanced subpower gap 1−K^-10, Heisenberg conditional marked/gauge Gaussian with stated sparse affine constraint budget. No fixed alphabet or deterministic high-word deconditioning.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2001",
+      "state": "proved",
+      "title": "Fixed residual-alphabet discrete obstructions and conditional gap criterion; actual elimination of every nonconstant individual Fourier character",
+      "source": "mathematics/fixed-map/native_fixed_residual_alphabet_discrete_group_barriers_and_conditional_gap_criterion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 111244
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 111290
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1917",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-1979",
+        "BGS-TRACE-1988",
+        "BGS-TRACE-1990",
+        "BGS-TRACE-1993",
+        "BGS-TRACE-2000"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twentyfourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfourth_wave_20261228/originals/twentyfourth-packet/handoff/fixed-K-discrete-replay.txt",
+        "evidence/research/hilbert_twentyfourth_wave_20261228/originals/twentyfourth-packet/handoff/fixed-K-discrete-lean-replay.txt",
+        "evidence/research/hilbert_twentyfourth_wave_20261228/originals/twentyfourth-packet/reviews/independent_fixed_K_discrete_criterion_and_fourier_elimination_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_fixed_K_discrete_alias_echo_barrier_and_fourier_elimination.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FixedKDiscreteAliasFourierEliminationFinite.lean"
+      ],
+      "registered_boundary": "Fixed residual K: exact finite/continuous average alias surplus at least 1/3, initial exact projector states can have product Haar limit, and existing bounded-order product echo cannot calibrate. Three explicit sufficient inputs for a discrete gap; only the stretch input follows at sufficiently large fixed K. Actual nonlinear observation changes every nonconstant individual Fourier character for all integer K>=3. No gap for Fourier superpositions, pairing-support theorem, or deterministic pin.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2002",
+      "state": "proved",
+      "title": "Explicit stretched-log signed mixed affine gap and near-full-logarithmic raw congruence-calendar deletion",
+      "source": "mathematics/fixed-map/native_explicit_stretched_log_signed_row_raw_congruence_deletion.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 111323
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1964",
+        "BGS-TRACE-1966",
+        "BGS-TRACE-1996",
+        "BGS-TRACE-1997",
+        "BGS-TRACE-2000"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twentyfourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfourth_wave_20261228/originals/twentyfourth-packet/general/explicit_signed_row_raw_replay.txt",
+        "evidence/research/hilbert_twentyfourth_wave_20261228/originals/twentyfourth-packet/general/explicit_signed_row_raw_lean_replay.txt",
+        "evidence/research/hilbert_twentyfourth_wave_20261228/originals/twentyfourth-packet/reviews/independent_explicit_stretched_log_signed_row_raw_congruence_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_explicit_stretched_log_signed_row_raw_congruence_deletion.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeExplicitStretchedLogSignedRowRawCongruenceFinite.lean"
+      ],
+      "registered_boundary": "For explicit stretched-log residual K, the signed mixed-space complement norm is at most 1-K^-10 with sign-specific exact invariants and allowed spectators. Disjoint covering windows give G*=sum 1/(L+K^10), of size N^{1-o(1)} for order-N bounded windows. Original full-residue inclusion-exclusion and bounded center weights persist. Each single congruence center contains h^d exact row-label arrays, near-full in logarithmic size only; no unrestricted K^d union or canonical fixed-pin transfer.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2003",
+      "state": "proved",
+      "title": "Explicit stretched-log weighted affine gap and joint independent Gaussian traces of genuinely scaled native bridges",
+      "source": "mathematics/fixed-map/native_weighted_stretched_log_filtered_echo_and_joint_scaled_bridge_design.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 111371
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1967",
+        "BGS-TRACE-1968",
+        "BGS-TRACE-1976",
+        "BGS-TRACE-1982",
+        "BGS-TRACE-1988",
+        "BGS-TRACE-1990",
+        "BGS-TRACE-1993",
+        "BGS-TRACE-1999",
+        "BGS-TRACE-2000"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twentyfourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfourth_wave_20261228/originals/twentyfourth-packet/carry/weighted-filter-replay.txt",
+        "evidence/research/hilbert_twentyfourth_wave_20261228/originals/twentyfourth-packet/carry/weighted-filter-lean-replay.txt",
+        "evidence/research/hilbert_twentyfourth_wave_20261228/originals/twentyfourth-packet/reviews/independent_weighted_stretched_log_filter_joint_scaled_bridge_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_weighted_stretched_log_filtered_echo.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/WeightedStretchedLogFilterFinite.lean"
+      ],
+      "registered_boundary": "At explicit stretched-log residual K and fixed nonzero integer weights, exact nonunit effective-harmonic filtering forces charge balance separately for each weight. Common-clock distinct scaled traces from one random base mark word converge jointly to independent standard complex Gaussians under the proved sparse base-anchor and base-phase conditioning. Exact Weyl phase scales quadratically in weight. No surjectivity of scaled nonunit constraints, growing weights, different-clock assertion or deterministic zero-word deconditioning.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2004",
+      "state": "proved",
+      "title": "Nearest-tooth depth-rank deletion enlarges the actual all-fixed-order Cayley factorial cluster window",
+      "source": "mathematics/fixed-map/native_depth_rank_deletion_uniform_factorial_cayley_window.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 111433
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1458",
+        "BGS-TRACE-1973",
+        "BGS-TRACE-1977",
+        "BGS-TRACE-1980",
+        "BGS-TRACE-1984",
+        "BGS-TRACE-1992",
+        "BGS-TRACE-1994",
+        "BGS-TRACE-1998"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/hilbert_twentyfourth_wave_20261228/MANIFEST.json",
+        "evidence/research/hilbert_twentyfourth_wave_20261228/originals/twentyfourth-packet/spectral/native_depth_rank_deletion_uniform_factorial_cayley_replay.txt",
+        "evidence/research/hilbert_twentyfourth_wave_20261228/originals/twentyfourth-packet/spectral/native_depth_rank_deletion_uniform_factorial_cayley_lean_replay.txt",
+        "evidence/research/hilbert_twentyfourth_wave_20261228/originals/twentyfourth-packet/reviews/independent_depth_rank_deletion_uniform_factorial_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/check_native_depth_rank_deletion_uniform_factorial_cayley_window.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeDepthRankDeletionUniformFactorialFinite.lean"
+      ],
+      "registered_boundary": "For the actual N=41^n tower and u=N^2|t|, deleting one nearest tooth per depth costs rank at most 16(n+1); far weighted Hilbert-Schmidt and already summed cut-inertia bounds imply the arithmetic bare factorial law at every fixed order k>=2 for u=o(N^{1/3+1/(6k)}/log N), and the bare canonical pair value in its k=2 window. All fixed factorial orders separately for limsup log(1+b_N)/log N<=1/3. No growing-order or fixed nonzero coupling result.",
       "closure_condition": null
     }
   ],
@@ -87445,6 +87616,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_depth_rank_deletion_uniform_factorial_cayley_window.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2004"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_deterministic_coupling_angle_pin_criterion.md",
       "topics": [
         "fixed-map"
@@ -87867,6 +88047,15 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_explicit_stretched_log_signed_row_raw_congruence_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2002"
+      ]
+    },
+    {
       "source": "mathematics/fixed-map/native_factorizable_neighbor_signed_dephased_gaussian_information_boundary.md",
       "topics": [
         "fixed-map"
@@ -88054,6 +88243,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_fixed_K_actual_discrete_observation_eliminates_individual_fourier_characters.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_fixed_aperture_primitive_insertion_shore_removal.md",
       "topics": [
         "fixed-map"
@@ -88096,6 +88292,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1265"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_fixed_residual_alphabet_discrete_group_barriers_and_conditional_gap_criterion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2001"
       ]
     },
     {
@@ -91921,6 +92126,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1954"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_weighted_stretched_log_filtered_echo_and_joint_scaled_bridge_design.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2003"
       ]
     },
     {

@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1915 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2000.**
-Доказано в заявленном объёме: 1844; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1919 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2004.**
+Доказано в заявленном объёме: 1848; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2004](mathematics/fixed-map/native_depth_rank_deletion_uniform_factorial_cayley_window.md) | Nearest-tooth depth-rank deletion enlarges the actual all-fixed-order Cayley factorial cluster window | proved |
+| [BGS-TRACE-2003](mathematics/fixed-map/native_weighted_stretched_log_filtered_echo_and_joint_scaled_bridge_design.md) | Explicit stretched-log weighted affine gap and joint independent Gaussian traces of genuinely scaled native bridges | proved |
+| [BGS-TRACE-2002](mathematics/fixed-map/native_explicit_stretched_log_signed_row_raw_congruence_deletion.md) | Explicit stretched-log signed mixed affine gap and near-full-logarithmic raw congruence-calendar deletion | proved |
+| [BGS-TRACE-2001](mathematics/fixed-map/native_fixed_residual_alphabet_discrete_group_barriers_and_conditional_gap_criterion.md) | Fixed residual-alphabet discrete obstructions and conditional gap criterion; actual elimination of every nonconstant individual Fourier character | proved |
 | [BGS-TRACE-2000](mathematics/fixed-map/native_explicit_stretched_log_alphabet_filtered_growing_echo_design.md) | Actual explicit stretched-log residual arithmetic alphabet via filtered growing quantum echo | proved |
 | [BGS-TRACE-1999](mathematics/fixed-map/native_arbitrary_integer_weight_polynomial_affine_gap_harmonic_kernel_isolation.md) | Actual arbitrary fixed integer-weight polynomial arithmetic affine gap via exact harmonic kernel isolation | proved |
 | [BGS-TRACE-1998](mathematics/fixed-map/native_bare_depth_resolved_cayley_factorial_canonical_window.md) | Actual depth-resolved Cayley factorial and canonical window sharpened by uniform cubic p-adic stationary phase | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-1991](mathematics/fixed-map/native_general_cyclotomic_displacement_total_seam_and_exact_nonvanishing.md) | General fixed-order cyclotomic structural displacement total seam and exact retained nonvanishing | proved |
 | [BGS-TRACE-1990](mathematics/fixed-map/native_paired_sine_residual_and_all_polynomial_balanced_subgroup_gap.md) | Actual full balanced and unbalanced affine subgroup gap at every fixed polynomial spacing | proved |
 | [BGS-TRACE-1989](mathematics/fixed-map/native_supercritical_arithmetic_subgroup_squeezed_pair_gap_and_second_carrier.md) | Actual supercritical stable squeezed pairing subgroup gap and two-thirds echo endpoint | proved |
-| [BGS-TRACE-1988](mathematics/fixed-map/native_polynomial_spacing_unbalanced_affine_gap_iterated_quantum_echo.md) | Actual all-fixed-polynomial arithmetic subgroup unbalanced gap from iterated exact quantum echo | proved |
-| [BGS-TRACE-1987](mathematics/fixed-map/native_independent_generator_phase_all_order_log_transport.md) | Actual independent generator-phase all-fixed Schatten displacement log transport | proved |
-| [BGS-TRACE-1986](mathematics/fixed-map/native_critical_arithmetic_subgroup_unbalanced_gap_quantum_echo.md) | Critical arithmetic subgroup unbalanced gap from exact translated-kick high-frequency quantum echo | proved |
-| [BGS-TRACE-1985](mathematics/fixed-map/native_antiperiodic_displacement_total_seam_and_exact_nonvanishing.md) | Actual anti-periodic structural displacement subgroup broad total swap seam and retained algebraic nonvanishing | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

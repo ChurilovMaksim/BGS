@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2290 maintained proof notes; 10 topic views; 1915 core claim IDs.**
+**2295 maintained proof notes; 10 topic views; 1919 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1844 |
+| proved | 1848 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2088 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2093 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -673,6 +673,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Mesoscopic density removes the low and high clocks of the actual primitive Gibbs reference](../mathematics/fixed-map/native_density_conditional_primitive_compact_clock_resampling.md) | `BGS-TRACE-1581` (proved) |
 | [Signed coherent midpoint energy microscopic local limit in shrinking dephasing corridor](../mathematics/fixed-map/native_dephased_coherent_midpoint_energy_signed_microscopic_local_limit.md) | `BGS-TRACE-1373` (proved) |
 | [Positive exact-energy projection and microscopic concentration of dephased coherent paths](../mathematics/fixed-map/native_dephased_exact_energy_coherent_positive_frequency_projection.md) | `BGS-TRACE-1375` (proved) |
+| [Depth-rank deletion further improves the actual native all-fixed-order Cayley window](../mathematics/fixed-map/native_depth_rank_deletion_uniform_factorial_cayley_window.md) | `BGS-TRACE-2004` (proved) |
 | [Deterministic coupling-angle criterion for the positive microscopic pin](../mathematics/fixed-map/native_deterministic_coupling_angle_pin_criterion.md) | `BGS-TRACE-1556` (proved) |
 | [Actual different-clock scalar sewing and exponential far-residual deletion](../mathematics/fixed-map/native_different_clock_scalar_far_residual_contour_deletion.md) | `BGS-TRACE-1520` (proved) |
 | [Complete native signed deletion of frequent relative-displacement innovations by compact marked-edge spectral transfer](../mathematics/fixed-map/native_diffuse_arithmetic_edge_innovation_deletion.md) | `BGS-TRACE-1185` (proved) |
@@ -722,6 +723,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Explicit iterated-logarithmic growing-lag signed recurrence for native affine and vertex families](../mathematics/fixed-map/native_explicit_growing_lag_signed_recurrence.md) | `BGS-TRACE-1473` (proved) |
 | [Constructive exponential compensation inside a negligible once-counted long-block relation](../mathematics/fixed-map/native_explicit_local_endpoint_product_eulerian_compensation.md) | `BGS-TRACE-1394` (proved) |
 | [Explicit stretched-logarithmic residual alphabet on the actual 41-power tower: growing quantum echoes with a fixed-frequency filter](../mathematics/fixed-map/native_explicit_stretched_log_alphabet_filtered_growing_echo_design.md) | `BGS-TRACE-2000` (proved) |
+| [Explicit subpolynomial signed-row monitors and actual near-full-logarithmic arithmetic raw calendar deletion](../mathematics/fixed-map/native_explicit_stretched_log_signed_row_raw_congruence_deletion.md) | `BGS-TRACE-2002` (proved) |
 | [Unitary-factorized neighboring spectral comparison with the same signed dephased Gaussian data](../mathematics/fixed-map/native_factorizable_neighbor_signed_dephased_gaussian_information_boundary.md) | `BGS-TRACE-1384` (proved) |
 | [Gaussian factorized path overlap and unitary tangent gauge metric](../mathematics/fixed-map/native_factorized_path_overlap_gaussian_tangent_gauge_metric.md) | `BGS-TRACE-1383` (proved) |
 | [Additive grade-offset entropy cancellation in true far dictionaries](../mathematics/fixed-map/native_far_additive_offset_entropy_cancellation.md) | `BGS-TRACE-1052` (proved) |
@@ -743,11 +745,13 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual finite nonlinear positive word subtotal at the fixed micro radius 2000/N](../mathematics/fixed-map/native_finite_microscopic_positive_A2000_appendix.md) | Consult proof and full ledger |
 | [Native finite scalar erasure sign through level 29: proof and exact replay](../mathematics/fixed-map/native_finite_scalar_erasure_flux_through29.md) | `BGS-TRACE-980` (proved) |
 | [Fixed-five native paired returns and the first-mark renewal](../mathematics/fixed-map/native_five_first_paired_return.md) | `BGS-TRACE-986` (proved) |
+| [Actual fixed-K discrete observation: every nonconstant individual Fourier character changes under the genuine native nonlinear map](../mathematics/fixed-map/native_fixed_K_actual_discrete_observation_eliminates_individual_fourier_characters.md) | Consult proof and full ledger |
 | [Fixed-aperture primitive insertion: linearly large unsigned mass, vanishing actual signed band](../mathematics/fixed-map/native_fixed_aperture_primitive_insertion_shore_removal.md) | `BGS-TRACE-1139` (proved) |
 | [Fixed-block relative deck uniformity and rare-noise trace stability](../mathematics/fixed-map/native_fixed_block_relative_deck_uniformity.md) | `BGS-TRACE-1043` (proved) |
 | [Actual fixed finite-memory polar unitary preserving full canonical and Abel statistics](../mathematics/fixed-map/native_fixed_memory_static_polar_transfer.md) | `BGS-TRACE-1451` (proved) |
 | [Fixed-order endpoint-contact topology and canonical global-occupation suppression](../mathematics/fixed-map/native_fixed_order_contact_topology_global_occupation_canonical_suppression.md) | `BGS-TRACE-1392` (proved) |
 | [Actual logarithmic two-end monitored escape at a nonpair fixed quadruple](../mathematics/fixed-map/native_fixed_quadruple_local_monitored_logarithmic_escape.md) | `BGS-TRACE-1265` (proved) |
+| [Fixed residual alphabet: exact discrete-grid obstructions to continuous-group deconditioning and a conditional native gap criterion](../mathematics/fixed-map/native_fixed_residual_alphabet_discrete_group_barriers_and_conditional_gap_criterion.md) | `BGS-TRACE-2001` (proved) |
 | [Macroscopic loss of fixed-depth Weyl color return](../mathematics/fixed-map/native_fixed_torsion_weyl_echo.md) | `BGS-TRACE-1020` (proved) |
 | [Direct fixed-band uniform gap, including a one-step singular gap at exact total zero](../mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md) | `BGS-TRACE-1283` (proved) |
 | [Fixed-word free Haar limits for the literal and bare maps (BGS-TRACE-993)](../mathematics/fixed-map/native_fixed_word_free_haar.md) | `BGS-TRACE-993` (proved) |
@@ -1178,6 +1182,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Positive relative Poisson transport at the weak physical noise width](../mathematics/fixed-map/native_weak_gaussian_positive_poisson_relative_good_pair_transport.md) | `BGS-TRACE-1415` (proved) |
 | [Native weak-rail cut stability in microscopic Poisson-square norm](../mathematics/fixed-map/native_weak_rail_cut_poisson_square_stability.md) | `BGS-TRACE-1060` (proved) |
 | [Exact weak rank-port phase annealing retains the literal fixed pin](../mathematics/fixed-map/native_weak_rank_port_anneal_exact_retention.md) | `BGS-TRACE-1954` (proved) |
+| [Explicit stretched-log subgroup design for arbitrary fixed integer weights and joint scaled literal-kick bridges](../mathematics/fixed-map/native_weighted_stretched_log_filtered_echo_and_joint_scaled_bridge_design.md) | `BGS-TRACE-2003` (proved) |
 | [Sharp native arrival Gram and compressed first-return energy](../mathematics/fixed-map/native_weyl_arrival_schatten_return.md) | `BGS-TRACE-977` (proved) |
 | [All-or-nothing deletion of genuine geometric primitive pairs: multiple alignments, exact quotient fibers, and the half-clock threshold](../mathematics/fixed-map/native_whole_geometric_primitive_pair_cluster_excision.md) | `BGS-TRACE-1872` (proved) |
 | [Wide close marks do not see the native different-eigenvalue words](../mathematics/fixed-map/native_wide_eigenword_entropy.md) | `BGS-TRACE-976` (proved) |
