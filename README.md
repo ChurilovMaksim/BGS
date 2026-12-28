@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2094 registered claims; latest TRACE: BGS-TRACE-2157.**
-Proved at stated scope: 2023; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2099 registered claims; latest TRACE: BGS-TRACE-2162.**
+Proved at stated scope: 2028; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2162](mathematics/fixed-map/registration_trace_2162.md) | Actual critical homoclinic gas: finite gapped ground shapes and centered marked Poisson limit | proved |
+| [BGS-TRACE-2161](mathematics/fixed-map/registration_trace_2161.md) | Actual fixed synchronization network activation barrier equals weighted min-cut times homoclinic energy | proved |
+| [BGS-TRACE-2160](mathematics/fixed-map/registration_trace_2160.md) | Actual signed all-multiplicity orbit strata have a universal Laguerre normal form and density-one both-sign entropy law | proved |
+| [BGS-TRACE-2159](mathematics/fixed-map/registration_trace_2159.md) | Actual growing all-order geometric permutation matching and unconditional negative unmatched saturation | proved |
+| [BGS-TRACE-2158](mathematics/fixed-map/registration_trace_2158.md) | Chronological block-switching actual joint slab absorption and exact geometric coincidences | proved |
 | [BGS-TRACE-2157](mathematics/fixed-map/registration_trace_2157.md) | Explicit compatible-return Sine2 at a very late quantitative stabilizer-rounding clock | proved |
 | [BGS-TRACE-2156](mathematics/fixed-map/registration_trace_2156.md) | Exact homoclinic activation threshold for absolute W6 synchronization | proved |
 | [BGS-TRACE-2155](mathematics/fixed-map/registration_trace_2155.md) | Actual coherent charge Schmidt budget, flat Fourier masks and all-superposition pieces | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2149](mathematics/fixed-map/registration_trace_2149.md) | All fixed and slowly growing shore W6 common-slab reachable flags and exclusion | proved |
 | [BGS-TRACE-2148](mathematics/fixed-map/registration_trace_2148.md) | Actual polylogarithmic one-adjoint future transfer mixing and effective curvature fluctuation mass | proved |
 | [BGS-TRACE-2147](mathematics/fixed-map/registration_trace_2147.md) | Non-Radon curvature, intrinsic Brownian log-resolution law and stable local Casimir energy | proved |
-| [BGS-TRACE-2146](mathematics/fixed-map/registration_trace_2146.md) | Recovered actual long-leaf Floquet covariant spectral windows and quantitative contractible curvature | proved |
-| [BGS-TRACE-2145](mathematics/fixed-map/registration_trace_2145.md) | Nonseparable two-body actual W6 slab FUP and exact Bell obstruction | proved |
-| [BGS-TRACE-2144](mathematics/fixed-map/registration_trace_2144.md) | All-shore sparse geometric networks and exact charge-resolved double forests | proved |
-| [BGS-TRACE-2143](mathematics/fixed-map/registration_trace_2143.md) | Complete literal W6 ordered logarithmic-block defect calendars | proved |
-| [BGS-TRACE-2142](mathematics/fixed-map/registration_trace_2142.md) | Exact absorption or transparent rank-N packet dichotomy for arbitrary compact finite-alphabet subshifts | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

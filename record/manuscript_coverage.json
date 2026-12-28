@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "bf5d16a632b1c9fd1e1de0357a651db13e768cdf8f21c45b16b7262289eb2e90",
+  "registry_sha256": "7c3ffa02252d39c87a656414e80c593661bbed39f0635cfdcc062b085fcb379d",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -68,6 +68,7 @@
     "manuscript/unified_sections/coupled_w6_curvature_2145_2148.tex",
     "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex",
     "manuscript/unified_sections/charge_schmidt_activation_compatible_2154_2157.tex",
+    "manuscript/unified_sections/switching_matching_activation_2158_2162.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -135,15 +136,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2094,
-    "claim_sources": 1853,
-    "claims_with_prose_locator": 1953,
+    "claims": 2099,
+    "claim_sources": 1858,
+    "claims_with_prose_locator": 1958,
     "claims_with_primary_source_breadcrumb": 743,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2089,
+    "claims_with_either_locator": 2094,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2628,
-    "topic_paths_without_direct_registered_claim": 786
+    "maintained_topic_paths": 2640,
+    "topic_paths_without_direct_registered_claim": 793
   },
   "claims": [
     {
@@ -95287,6 +95288,224 @@
       ],
       "registered_boundary": "Genuine compatible Bloch-return ensemble, not fixed pin or Heisenberg; explicit triple-log criterion and quantitative semialgebraic elimination.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2158",
+      "state": "proved",
+      "title": "Chronological block-switching actual joint slab absorption and exact geometric coincidences",
+      "source": "mathematics/fixed-map/registration_trace_2158.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/switching_matching_activation_2158_2162.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/switching_matching_activation_2158_2162.tex",
+          "line": 7
+        },
+        {
+          "tex": "unified_sections/switching_matching_activation_2158_2162.tex",
+          "line": 55
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133",
+        "BGS-TRACE-2139",
+        "BGS-TRACE-2141",
+        "BGS-TRACE-2142",
+        "BGS-TRACE-2144",
+        "BGS-TRACE-2145",
+        "BGS-TRACE-2149"
+      ],
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2158/audit_b24987fb_block_switching_joint_slab.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_block_switching_slab.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBlockSwitchingFinite.lean"
+      ],
+      "registered_boundary": "Good full logarithmic blocks may switch distinguished leg, positive clock density and uniform growing arity; actual chronological Hilbert-fibre W6 contraction and retimed repeated groups, not rapid unrestricted switching.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2159",
+      "state": "proved",
+      "title": "Actual growing all-order geometric permutation matching and unconditional negative unmatched saturation",
+      "source": "mathematics/fixed-map/registration_trace_2159.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/switching_matching_activation_2158_2162.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/switching_matching_activation_2158_2162.tex",
+          "line": 62
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1134",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2156"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2159/audit_all_order_permutation_cooling_negative_saturation.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2159/audit_1543a088_permutation_cooling_negative.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_permutation_matching_cooling.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePermutationMatchingCoolingFinite.lean"
+      ],
+      "registered_boundary": "True root-orbit multiset hard sector log r=o(m), sharp leading positive Boolean cooling log(mr)/Delta; complete signed unmatched negative for r≥(e+δ)N²/m only, no pair implication.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2160",
+      "state": "proved",
+      "title": "Actual signed all-multiplicity orbit strata have a universal Laguerre normal form and density-one both-sign entropy law",
+      "source": "mathematics/fixed-map/registration_trace_2160.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/switching_matching_activation_2158_2162.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/switching_matching_activation_2158_2162.tex",
+          "line": 131
+        },
+        {
+          "tex": "unified_sections/switching_matching_activation_2158_2162.tex",
+          "line": 187
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2159",
+        "BGS-TRACE-632"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2160/audit_a7468416_signed_laguerre_strata.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2160/audit_density_one_signed_entropy.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_signed_laguerre_hierarchy.py",
+        "computations/verification/verify_native_signed_strata_entropy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSignedLaguerreFinite.lean",
+        "formalization/Bgs/NativeSignedStrataEntropyFinite.lean"
+      ],
+      "registered_boundary": "Exact shared multiplicity, once counted, all j uniformly at r=o(m) and small linear fraction; formula in true trace magnitude (not proof of pair form factor), absolute Wick-normalized exponentially small error. At N/logN=o(r), r=o(N), actual density-one clocks uniformly in all logarithmic windows, both signs locally attain binomial entropy in each four-layer block; no descent to pair.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2161",
+      "state": "proved",
+      "title": "Actual fixed synchronization network activation barrier equals weighted min-cut times homoclinic energy",
+      "source": "mathematics/fixed-map/registration_trace_2161.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/switching_matching_activation_2158_2162.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/switching_matching_activation_2158_2162.tex",
+          "line": 248
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2156",
+        "BGS-TRACE-2159"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2161/audit_graph_mincut_activation.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2161/audit_graph_mincut_final_sha_addendum.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2161/audit_connected_graph_mincut_activation.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_graph_mincut_activation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGraphMincutActivationFinite.lean"
+      ],
+      "registered_boundary": "Fixed finite connected graph common symmetric sensor; true p-th order relative diagonal normalization even exponentially small, common geometric orbit all-offset Boolean, no growing degree or signed trace inference.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2162",
+      "state": "proved",
+      "title": "Actual critical homoclinic gas: finite gapped ground shapes and centered marked Poisson limit",
+      "source": "mathematics/fixed-map/registration_trace_2162.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/switching_matching_activation_2158_2162.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/switching_matching_activation_2158_2162.tex",
+          "line": 300
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2156"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2162/audit_ab159e0c_critical_poisson_gumbel.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2162/audit_critical_homoclinic_gas.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_critical_poisson.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6CriticalPoissonFinite.lean"
+      ],
+      "registered_boundary": "One aligned positive W6 root pair, true physical Hölder potential, logarithmic/loglog Laplace activity center and Poisson time circle, subsequential types, no signed moment law.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -96059,6 +96278,13 @@
     },
     {
       "source": "mathematics/fixed-map/bandlimited_dpp_count_profile.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/block_switching_offset_clarification.md",
       "topics": [
         "fixed-map"
       ],
@@ -100766,6 +100992,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_block_switching_joint_slab_absorption.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_block_winding_residue_equidistribution.md",
       "topics": [
         "fixed-map"
@@ -101378,6 +101611,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1483"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_connected_graph_mincut_activation_and_true_orbit_synchrony_corrected.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_connected_group_and_full_irreducible_normalizer_escape.md",
@@ -106116,6 +106356,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_signed_laguerre_matched_multiplicity_hierarchy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_signed_short_dephasing_limit.md",
       "topics": [
         "fixed-map"
@@ -106719,6 +106966,20 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_true_all_order_permutation_matching_cooling_and_negative_unmatched_saturation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_true_density_one_signed_orbit_strata_entropy_spectrum.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_true_no_common_near_rotation.md",
       "topics": [
         "fixed-map"
@@ -107144,6 +107405,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1958"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_w6_critical_homoclinic_poisson_gumbel_law.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_w6_exact_scalar_pressure_matched_factorization.md",
@@ -115481,6 +115749,51 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2157"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2158.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2158"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2159.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2159"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2160.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2160"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2161.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2161"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2162.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2162"
       ]
     },
     {

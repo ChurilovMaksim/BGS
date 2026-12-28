@@ -1,0 +1,124 @@
+"""Exact format replay, including the scoped entropy companion and offset clarification."""
+from pathlib import Path
+import hashlib,json,re,subprocess
+if not __debug__:
+ raise RuntimeError("Run with assertions enabled.")
+E=Path(__file__).resolve().parent
+R=E.parents[2]
+J=json.loads((E/'MANIFEST.json').read_text())['assets']
+F='manuscript/unified_sections/switching_matching_activation_2158_2162.tex'
+base=b''
+
+def h(x):return hashlib.sha256(x if isinstance(x,bytes) else x.encode()).hexdigest()
+suffix=r'''
+% Complete chronological switching, matching and activation results after TRACE2157.
+\begingroup\sloppy\setlength{\emergencystretch}{5em}
+\newcommand{\GrothDisplay}[2]{\par\begingroup\smallskip\noindent\makebox[\linewidth][c]{\sbox0{\(\displaystyle #1\)}\ifdim\wd0>.90\linewidth\resizebox{.90\linewidth}{!}{\usebox0}\else\usebox0\fi\hspace{.5em}#2}\par\smallskip\endgroup}
+'''
+def literal_notation(word):
+ # Preserve grouping in historical plain-text formulas; never infer where an
+ # unbraced power ends. Display mathematics already has explicit TeX.
+ greek=dict(zip('ΔΣΨβγδεηθκλμνπρστφψωℓ',('Delta','Sigma','Psi','beta','gamma','delta','varepsilon','eta','theta','kappa','lambda','mu','nu','pi','rho','sigma','tau','phi','psi','omega','ell')))
+ greek['ξ']='xi'
+ op={'→':r'\to','∂':r'\partial','∈':r'\in','−':'-','√':r'\surd','∞':r'\infty','∧':r'\wedge','∫':r'\int','≈':r'\approx','≍':r'\asymp','≠':r'\ne','≥':r'\ge','≤':r'\le','≪':r'\ll','≫':r'\gg','⊕':r'\oplus','⊗':r'\otimes','⟨':r'\langle','⟩':r'\rangle','′':r'{}^{\prime}','²':'{}^2','³':'{}^3','·':r'\cdot','±':r'\pm','…':r'\ldots','×':r'\times'}
+ markers='_^^ξΔΣΨβγδεηθκλμνπρστφψωℓ→∂∈−√∞∧∫≈≍≠≥≤≪≫⊕⊗⟨⟩′²³±'
+ if not any(c in markers for c in word) or '.md' in word or word.startswith(('http','www.')) or '\\' in word or '`' in word:return None
+ escaped={'{':r'\{','}':r'\}','_':r'\_','^':r'\textasciicircum{}','%':r'\%','#':r'\#','&':r'\&','~':r'\textasciitilde{}','<':r'\textless{}','>':r'\textgreater{}','|':r'\textbar{}'}
+ # Render only unambiguous single-letter variables/subscripts as conventional math.
+ m=re.fullmatch(r'([A-Za-zΔΣΨβγδεηθκλμνπρστφψωℓ])([′\']?)(?:_([A-Za-z0-9*]+))?',word)
+ if m:
+  a,prime,sub=m.groups();a=('\\'+greek[a]+' ') if a in greek else a
+  return r'\('+a+("'" if prime else '')+('_{'+sub+'}' if sub else '')+r'\)'
+ out=[]
+ for c in word:
+  if c in greek:out.append(r'\ensuremath{'+chr(92)+greek[c]+'}')
+  elif c in op:out.append(r'\ensuremath{'+op[c]+'}')
+  elif c=='⃗':
+   if not out:raise ValueError('vector mark lost its base')
+   v=out.pop();out.append(r'\ensuremath{\vec{\text{'+v+'}}}')
+  else:out.append(escaped.get(c,c))
+ return r'{\normalfont '+''.join(out)+'}'
+
+records=[]
+args=['pandoc','-f','markdown+tex_math_single_backslash+tex_math_dollars-auto_identifiers','-t','json']
+for k,g in J.items():
+ for f in g['proofs']:
+  s=(R/f['path']).read_bytes();assert h(s)==f['sha256']
+  safe=re.sub(rb'\(\*+\)',lambda m:m[0].replace(b'*',br'\*'),s) # Prose-only labels (*)/(**) in these six exact inputs.
+  if f['sha256'].startswith('a7468416'):
+   for phrase in (br'L_q(x)=\sum_{k=0}^q {q\choose k}(-x)^k/k!',br'C r^{3/2}\max_\gamma|z_\gamma|/\sqrt A \le1'):
+    assert safe.count(phrase)==1;safe=safe.replace(phrase,b'$'+phrase+b'$')
+  safe=safe.replace(br'Its finite trace $ \operatorname{Tr}',br'Its finite trace $\operatorname{Tr}')
+  safe=safe.replace(br'The (O(\log N))-edge',br'The $O(\log N)$-edge')
+  # These seven frozen inputs occasionally use plain-text mathematics in prose.
+  # Protect code spans and all already-delimited formulae before targeted repairs.
+  quoted = re.compile(r'(`[^`\n]*`|\$\$.*?\$\$|\\\[.*?\\\]|\\\(.*?\\\)|(?<!\\)\$(?:\\.|[^$])*?(?<!\\)\$)',re.S)
+  chunks=quoted.split(safe.decode())
+  controls={
+   '2^{M_N}':r'2^{M_N}', 'O(e^{-c3m})':r'O(e^{-c_3m})', 'η,c3>0':r'\eta,c_3>0',
+   'c_*>0':r'c_*>0', 'm_i≥AN':r'm_i\ge AN','m≥AN':r'm\ge AN','ηm':r'\eta m',
+   '1−ε':r'1-\epsilon','v−2':r'v-2','−4/3':r'-4/3','i∈S':r'i\in S','j∈T':r'j\in T',
+   'r≥3':r'r\ge3','ℓ²':r'\ell^2','≥2':r'\ge2','≥1':r'\ge1',
+  }
+  corrections={}
+  for pos in range(0,len(chunks),2):
+   c=chunks[pos]
+   for plain,formula in (controls.items() if not corrections and k not in ('2158','2159','2160','2161','2162') else []): c=c.replace(plain,'$'+formula+'$')
+   c=c.replace('reducing c5 and','reducing $c_5$ and')
+   chunks[pos]=c
+  # Exact raw tokens are replaced by unique placeholders before parsing so
+  # Pandoc cannot silently eat formula underscores, carets or closing stars.
+  historical={}
+  def reserve(m):
+   y=m[0];pre=post=''
+   while y.startswith('*'):pre+='*';y=y[1:]
+   while y.endswith('**'):post='**'+post;y=y[:-2]
+   while y and y[-1] in '.,:;!':post=y[-1]+post;y=y[:-1]
+   expr=literal_notation(y)
+   if expr is None:return m[0]
+   key='BGSRAWEXACT'+str(len(historical))+'TOKEN';assert key not in safe.decode()
+   historical[key]=[y,expr];return pre+key+post
+  if k in ('2158','2159','2160','2161','2162'):
+   for pos in range(0,len(chunks),2):chunks[pos]=re.sub(r'[^\s]+',reserve,chunks[pos])
+  safe=''.join(chunks).encode()
+  tree=json.loads(subprocess.check_output(args,input=safe));math=[]
+  def walk(p):
+   if isinstance(p,list):
+    for x in p:walk(x)
+   elif isinstance(p,dict):
+    if p.get('t')=='Math':math.append(p['c'])
+    for v in p.values():walk(v)
+  walk(tree);tex=subprocess.check_output(['pandoc','-f','json','-t','latex','--wrap=none','--shift-heading-level-by=1'],input=json.dumps(tree).encode()).decode()
+  def breakcode(m):
+   literal=m[1].replace(r'\_', '_');return r'\nolinkurl{'+literal+'}' if len(literal)>34 and re.fullmatch(r'[A-Za-z0-9_./-]+',literal) else m[0]
+  tex=re.sub(r'\\\(\\textit\{([A-Za-z0-9_]+)\}\\\)',lambda m:r'\nolinkurl{'+m[1]+'}',tex)
+  tex=re.sub(r'\\texttt\{([^{}]*)\}',breakcode,tex)
+  tex=tex.replace('Sine₂',r'Sine\ensuremath{_{2}}').replace('…',r'\ldots{}')
+  tex=tex.replace('≤',r'\ensuremath{\le}').replace('²',r'\textsuperscript{2}')
+  tex=tex.replace(r'h\^{}\{-1\}',r'\(h^{-1}\)')
+  tex=re.sub(r'(?<![A-Za-z])([MwBcm])\\_([Npi*])(?![A-Za-z])',lambda m:r'\('+m[1]+'_'+m[2]+r'\)',tex)
+  for short in ('f','D','J'):
+   tex=re.sub(r'(?<![A-Za-z])'+short+r'\\_N(?![A-Za-z])',lambda _:r'\('+short+r'_N\)',tex)
+  tex=re.sub(r'\\label\{[^}]*\}','',tex)
+  tex=tex.replace(r'{q\choose k}',r'\binom{q}{k}').replace(r'{r\choose j}',r'\binom{r}{j}')
+  def display(m):
+   body=m[1].strip().replace(r'\begin{split}',r'\begin{aligned}').replace(r'\end{split}',r'\end{aligned}')
+   tags=re.findall(r'\\tag\{([^}]+)\}',body)
+   assert len(tags)<=1,tags
+   body=re.sub(r'\\tag\{([^}]+)\}','',body)
+   if r'\\' in body and not r'\begin{' in body:body=r'\begin{gathered}'+body+r'\end{gathered}'
+   return '\n'+r'\GrothDisplay{'+body+'}{'+('('+tags[0]+')' if tags else '')+'}\n'
+  tex=re.sub(r'\\\[(.*?)\\\]',display,tex,flags=re.S)
+  for key,(original,typeset) in historical.items():
+   assert tex.count(key)==1,(key,original)
+   tex=tex.replace(key,typeset)
+  tex='\n'.join(line.rstrip() for line in tex.split('\n'))
+  suffix+='\n% '+f['sha256']+'\n'+r'\noindent\textbf{BGS-TRACE-'+k+r'.} \BgsSource{'+f['path']+r'}{Proof source.}\par'+'\n'+tex+'\n'
+  records.append(dict(row=k,source=f['path'],source_sha256=h(s),pandoc_math_asts=len(math),literal_math_tokens=len(historical),literal_tokens_sha256=h(json.dumps(list(historical.values()),ensure_ascii=False)),pandoc_math_sha256=h(json.dumps(math,ensure_ascii=False)),render_sha256=h(tex)))
+
+suffix+='\\endgroup\n'
+expected={'base_sha256':h(base),'append_sha256':h(suffix),'render':records}
+assert (R/F).read_bytes()==suffix.encode(), "Canonical full proof section bytes diverged."
+assert json.loads((E/'canonical_render.json').read_text())==expected
+assert len(records)==7 and len(set(v['row'] for v in records))==5
+print('PASS: seven complete proof notes for five claims, '+str(sum(r['pandoc_math_asts'] for r in records))+' delimited formula bodies and '+str(sum(r['literal_math_tokens'] for r in records))+' unambiguously source-bound plaintext notation tokens; canonical source and receipt match.')
