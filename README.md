@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2059 registered claims; latest TRACE: BGS-TRACE-2122.**
-Proved at stated scope: 1988; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2061 registered claims; latest TRACE: BGS-TRACE-2124.**
+Proved at stated scope: 1990; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2124](mathematics/fixed-map/registration_trace_2124.md) | Sharp and tapered growing scalar moments of actual windings and compatible returns | proved |
+| [BGS-TRACE-2123](mathematics/fixed-map/registration_trace_2123.md) | Chronological physical winding codes and first-moment design conditional on the suffix | proved |
 | [BGS-TRACE-2122](mathematics/fixed-map/registration_trace_2122.md) | Hilbert–Schmidt mixing and a logarithmic library of true near-critical winding loops | proved |
 | [BGS-TRACE-2121](mathematics/fixed-map/registration_trace_2121.md) | Deterministic bounded-matrix depolarization in near-critical ordinary winding boxes of the native holonomies | proved |
 | [BGS-TRACE-2120](mathematics/fixed-map/registration_trace_2120.md) | The true compatible scalar energy is equidistributed on near-critical balanced Bloch rectangles | proved |
@@ -142,8 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2111](mathematics/fixed-map/registration_trace_2111.md) | An exact two-hole secant resummation for the complete canonical observable | proved |
 | [BGS-TRACE-2110](mathematics/fixed-map/registration_trace_2110.md) | The full liftable force transfer retains the physical pair-gap spectrum in four deck sectors | proved |
 | [BGS-TRACE-2109](mathematics/fixed-map/registration_trace_2109.md) | The zero-force native record reduces to the diagonal, with at most one unresolved offset per exact force | proved |
-| [BGS-TRACE-2108](mathematics/fixed-map/registration_trace_2108.md) | Adaptive polynomial force calendars with logarithmically many misses on complete native force fibres | proved |
-| [BGS-TRACE-2107](mathematics/fixed-map/registration_trace_2107.md) | A polynomial force floor for the unmarked native pin, strengthened through nine physical height levels | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

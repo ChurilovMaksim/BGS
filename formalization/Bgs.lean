@@ -1163,3 +1163,9 @@ import Bgs.NativeCanonicalSignedGapBarrierFinite
 
 import Bgs.NativeHolonomyHSGapLogLibraryFinite
 import Bgs.NativeNearCriticalHolonomyBoxDepolarizationFinite
+
+import Bgs.LocalWindingTaperFinite
+import Bgs.NativeGeometricMultipulseHolonomyFinite
+import Bgs.NativeMultipulsePrefixConditionalDesignFinite
+import Bgs.NativeSharpWindingMomentLadderFinite
+import Bgs.NearFullCompatibleScalarLadderFinite

@@ -1,0 +1,310 @@
+{
+  "claim": "BGS-TRACE-2123",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "At logarithmically separated dates the true single-winding loop approximates the chronological product. Integer label tuples inject into actual compatible twists at Heisenberg clocks with almost full exponential entropy. Even after an arbitrary suffix is fixed, widening only the first logarithmically many spacings gives a complete first-moment design to arbitrary inverse-polynomial precision even at almost full exponential entropy. No higher unitary design or zero-twist evaluation follows.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_geometric_multipulse_holonomy_coding_and_conditional_channel.md",
+      "sha256": "1d143f1f149823af39a39b68b18d1be70621e918ec65875c641c0127bfd50ceb"
+    },
+    {
+      "path": "mathematics/fixed-map/native_geometric_multipulse_prefix_conditional_full_design.md",
+      "sha256": "a1ee16f7e2a623c550066cbdd981fbe6b9aea5d0fb47f66e7ffc9780013d0860"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_native_geometric_multipulse_holonomy.py",
+      "sha256": "6f43a01a653010a37629e78b6b64fe8cd53f08f72e9dd9ced45df27cff43ce60",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"checks\": {\n    \"actual_holonomy_unitarity\": 9,\n    \"actual_middle_twist_closes_exact_integer\": 27,\n    \"actual_single_geometric_winding_vs_ordered_boosted_pulses\": 9,\n    \"actual_unwrapped_shifted_hermitian_kick\": 6646,\n    \"conditional_history_error_not_accumulating\": 5,\n    \"conditional_realizations_norm_one_not_mean_norm\": 5,\n    \"finite_physical_midpoint_identity_all_scalar_phases_even_odd\": 27,\n    \"full_compatible_code_injective_actual_annihilator\": 4,\n    \"large_spacing_actual_error_decreases\": 3,\n    \"stable_line_true_mixed_base_modulus_finite\": 27,\n    \"true_ordinary_bare_covariance\": 16,\n    \"wrong_reversed_noncommuting_pulse_order_rejected\": 6\n  },\n  \"scope\": \"Finite true native mixed fractional charts, geometric unwrapped windings, exact code injection and conditional channel; no fixed-pin limit asserted.\"\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "6d877ed582d19261e55975057af3a58f63f73a443b2482f57aab84f60a71328f",
+          "output_bytes": 837
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_actual_multipulse_coding_independent.py",
+      "sha256": "5997929daad6e767c94f74361736732afa400a025cf841672089ed46db5ea98e",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: independent exact finite code/compatibility fixtures 23540 ; mixed right-append base product tests 216 ; conditional orientation and nonaccumulating channel controls 4 ; fractional gauge phase tests 12\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "c5ccace0d98508331cac90fb0a7cfd5c7202ba43844a6a7b1fbd5e69c3d57219",
+          "output_bytes": 208
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_geometric_multipulse_coding_independent.py",
+      "sha256": "9f0a41992be982abb70a3bf425a24ade57a319617f325dde9ea0bc0db816ebb7",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"code_cases\": [\n    {\n      \"R\": 1,\n      \"m\": 27,\n      \"s\": 3,\n      \"words\": 729\n    },\n    {\n      \"R\": 1,\n      \"m\": 28,\n      \"s\": 3,\n      \"words\": 729\n    },\n    {\n      \"R\": 2,\n      \"m\": 24,\n      \"s\": 2,\n      \"words\": 625\n    },\n    {\n      \"R\": 2,\n      \"m\": 25,\n      \"s\": 2,\n      \"words\": 625\n    },\n    {\n      \"R\": 2,\n      \"m\": 35,\n      \"s\": 3,\n      \"words\": 15625\n    },\n    {\n      \"R\": 2,\n      \"m\": 36,\n      \"s\": 3,\n      \"words\": 15625\n    },\n    {\n      \"R\": 3,\n      \"m\": 29,\n      \"s\": 2,\n      \"words\": 2401\n    },\n    {\n      \"R\": 3,\n      \"m\": 30,\n      \"s\": 2,\n      \"words\": 2401\n    }\n  ],\n  \"conditional_channel_controls\": [\n    {\n      \"defect\": 0.00013185971343760222,\n      \"eps\": 0.007,\n      \"k\": 2,\n      \"words\": 81\n    },\n    {\n      \"defect\": 0.000582668237343685,\n      \"eps\": 0.031,\n      \"k\": 2,\n      \"words\": 81\n    },\n    {\n      \"defect\": 7.385524040047689e-07,\n      \"eps\": 0.007,\n      \"k\": 3,\n      \"words\": 729\n    },\n    {\n      \"defect\": 4.7708730497717574e-06,\n      \"eps\": 0.031,\n      \"k\": 3,\n      \"words\": 729\n    }\n  ],\n  \"exact_code_words\": 38760,\n  \"exact_seam_triples\": 2940,\n  \"finite_native_relative_steps\": 84,\n  \"max_ordered_product_error\": 1.9662655199903406e-14,\n  \"max_scaled_mixed_defect\": 1165.6239733379064,\n  \"scope\": \"exact Pell/quotient/phase guards; stress-coupling native chart mixed derivatives and ordered recursion, abstract history-dependent depolarizer countercontrol; not high tensor gap or pin\",\n  \"source_sha256\": \"1d143f1f149823af39a39b68b18d1be70621e918ec65875c641c0127bfd50ceb\",\n  \"status\": \"PASS\"\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "a2fe912921d96007ef55b53e5da3e0bc80778245c4f1be9a753cd3e532f647fb",
+          "output_bytes": 1598
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeGeometricMultipulseHolonomyFinite.lean",
+      "sha256": "04156b8309a4a2be1050b4d989c3d487ee43300398024aacf57bb8724f017cae",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 149200,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "computations/verification/verify_native_multipulse_prefix_conditional_design.py",
+      "sha256": "36eda13f3c5e4890ae778c3d0bc674673e64f1b7bb27833049337db81aa132c8",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"checks\": {\n    \"actual_history_dependent_conditional_HS_channel\": 18,\n    \"actual_suffix_may_differ_order_one_from_naive_replacement\": 18,\n    \"actual_variable_gap_complete_compatible_injection\": 3,\n    \"conditional_all_matrix_bilinear_covariance\": 18,\n    \"conditional_suffix_cylinders_equal_exact_size\": 3,\n    \"exact_conditional_ideal_first_design_for_each_suffix\": 18,\n    \"full_code_entropy_with_prefix_precision\": 15,\n    \"full_unnormalized_Gram_amplification\": 18,\n    \"only_log_squared_extra_span\": 15,\n    \"prefix_only_operator_error_no_suffix_length\": 18,\n    \"total_widened_gap_exact_overhead\": 15\n  },\n  \"scope\": \"Finite exact suffix conditioning and variable-gap codes; no high-order design or spectral pin.\"\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "180bd38d580d54f26861b9de808af283e901f8dd02015fde2340dee1f2340530",
+          "output_bytes": 729
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_prefix_multipulse_conditional_design_independent.py",
+      "sha256": "d8a03d105f52b651d96dfc747348a8082948744daa93afb959472a26c83703c0",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: independent actual-shaped conditional full design with exact rough suffix and finite widened-prefix guards 39\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "a0eed9b343ddbb27d5ad1edb37167e7a27497c4bf3473c598c97b6d3d6eec735",
+          "output_bytes": 116
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_prefix_and_sharp_code_companions_independent_release.py",
+      "sha256": "56451b8c6aa0bd5cc889b83e4a74d221ef95f1c9798a5ee22bd49c2f067428fa",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"ladder\": {\n    \"budget\": [\n      {\n        \"D\": 1,\n        \"fraction\": 0.735840428312933,\n        \"m_parity\": 0,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 3.8426468187556533\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.735840428312933,\n        \"m_parity\": 1,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 3.8426468187556533\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.7072641009998094,\n        \"m_parity\": 0,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.258337730654837\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.7072641009998094,\n        \"m_parity\": 1,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.258337730654837\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.6334626295911336,\n        \"m_parity\": 0,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 5.331904694429251\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.6334626295911336,\n        \"m_parity\": 1,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 5.331904694429251\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9011531706822683,\n        \"m_parity\": 0,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 4.294153823179852\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9011531706822683,\n        \"m_parity\": 1,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 4.294153823179852\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.8838786690078478,\n        \"m_parity\": 0,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.044601439160517\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.8838786690078478,\n        \"m_parity\": 1,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.044601439160517\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.8408936881442443,\n        \"m_parity\": 0,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 6.9119766619047045\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.8408936881442443,\n        \"m_parity\": 1,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 6.9119766619047045\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9689800467916821,\n        \"m_parity\": 0,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 4.300588975565725\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9689800467916821,\n        \"m_parity\": 1,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 4.300588975565725\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9621200110621836,\n        \"m_parity\": 0,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 5.251660494988842\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9621200110621836,\n        \"m_parity\": 1,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 5.251660494988842\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.946210280679084,\n        \"m_parity\": 0,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 7.457376623259296\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.946210280679084,\n        \"m_parity\": 1,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 7.457376623259296\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9909836433122924,\n        \"m_parity\": 0,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 4.1592310248834705\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9909836433122924,\n        \"m_parity\": 1,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 4.1592310248834705\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9887180199851038,\n        \"m_parity\": 0,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 5.2043594686139265\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9887180199851038,\n        \"m_parity\": 1,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 5.2043594686139265\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.9835461949999645,\n        \"m_parity\": 0,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 7.5901141230172335\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.9835461949999645,\n        \"m_parity\": 1,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 7.5901141230172335\n      }\n    ],\n    \"exact_membership_candidates\": 212137,\n    \"geometry_cases\": [\n      {\n        \"Dm\": 1152,\n        \"m\": 4,\n        \"selected\": 25,\n        \"signed_date\": -3\n      },\n      {\n        \"Dm\": 1152,\n        \"m\": 4,\n        \"selected\": 25,\n        \"signed_date\": 0\n      },\n      {\n        \"Dm\": 1152,\n        \"m\": 4,\n        \"selected\": 25,\n        \"signed_date\": 2\n      },\n      {\n        \"Dm\": 6724,\n        \"m\": 5,\n        \"selected\": 25,\n        \"signed_date\": -3\n      },\n      {\n        \"Dm\": 6724,\n        \"m\": 5,\n        \"selected\": 25,\n        \"signed_date\": 0\n      },\n      {\n        \"Dm\": 6724,\n        \"m\": 5,\n        \"selected\": 25,\n        \"signed_date\": 2\n      }\n    ],\n    \"scope\": \"exact finite compatible parallelogram membership & normalization, arithmetic guard and relative/tilted conditional averaging; no actual large-N scalar evaluation from finite stress\",\n    \"source_sha256\": \"d6c163927f9e69a914b082784ab7945402fdd352441e50ac10545191d7ca69a3\",\n    \"status\": \"PASS\",\n    \"tilt_controls\": [\n      {\n        \"incorrect_unweighted_conditional_tilt\": 0.44841269841269843,\n        \"r\": 1,\n        \"true_tilt\": 0.8496240601503758\n      },\n      {\n        \"incorrect_unweighted_conditional_tilt\": 0.4926448286320898,\n        \"r\": 2,\n        \"true_tilt\": 0.982458793285952\n      },\n      {\n        \"incorrect_unweighted_conditional_tilt\": 0.4989581855349382,\n        \"r\": 3,\n        \"true_tilt\": 0.99774072449186\n      },\n      {\n        \"incorrect_unweighted_conditional_tilt\": 0.499977853715158,\n        \"r\": 5,\n        \"true_tilt\": 0.9999549502445616\n      }\n    ]\n  },\n  \"prefix\": {\n    \"budget\": [\n      {\n        \"D\": 1,\n        \"fraction\": 0.6737287578663839,\n        \"m_parity\": 0,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.746165897488005\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.6737287578663839,\n        \"m_parity\": 1,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.746165897488005\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.6737287578663839,\n        \"m_parity\": 0,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.746165897488005\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.6737287578663839,\n        \"m_parity\": 1,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.746165897488005\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.6737287578663839,\n        \"m_parity\": 0,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.746165897488005\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.6737287578663839,\n        \"m_parity\": 1,\n        \"n\": 16,\n        \"scaled_entropy_deficit\": 4.746165897488005\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.866006471717492,\n        \"m_parity\": 0,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.821014449600284\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.866006471717492,\n        \"m_parity\": 1,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.821014449600284\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.866006471717492,\n        \"m_parity\": 0,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.821014449600284\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.866006471717492,\n        \"m_parity\": 1,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.821014449600284\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.866006471717492,\n        \"m_parity\": 0,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.821014449600284\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.866006471717492,\n        \"m_parity\": 1,\n        \"n\": 64,\n        \"scaled_entropy_deficit\": 5.821014449600284\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9555421288422689,\n        \"m_parity\": 0,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 6.163614409540509\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9555421288422689,\n        \"m_parity\": 1,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 6.163614409540509\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9555421288422689,\n        \"m_parity\": 0,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 6.163614409540509\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9555421288422689,\n        \"m_parity\": 1,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 6.163614409540509\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.9555421288422689,\n        \"m_parity\": 0,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 6.163614409540509\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.9555421288422689,\n        \"m_parity\": 1,\n        \"n\": 256,\n        \"scaled_entropy_deficit\": 6.163614409540509\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9866378751749013,\n        \"m_parity\": 0,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 6.16392696694059\n      },\n      {\n        \"D\": 1,\n        \"fraction\": 0.9866378751749013,\n        \"m_parity\": 1,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 6.16392696694059\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9866378751749013,\n        \"m_parity\": 0,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 6.16392696694059\n      },\n      {\n        \"D\": 3,\n        \"fraction\": 0.9866378751749013,\n        \"m_parity\": 1,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 6.16392696694059\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.9866378751749013,\n        \"m_parity\": 0,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 6.16392696694059\n      },\n      {\n        \"D\": 8,\n        \"fraction\": 0.9866378751749013,\n        \"m_parity\": 1,\n        \"n\": 1024,\n        \"scaled_entropy_deficit\": 6.16392696694059\n      }\n    ],\n    \"channel_controls\": [\n      {\n        \"channel\": 2.310417245351393e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 6.659456616552709e-16,\n        \"k\": 1,\n        \"suffix\": 0,\n        \"words\": 9\n      },\n      {\n        \"channel\": 0.0030234525112494137,\n        \"epsilon\": 0.012,\n        \"gram\": 0.0066359210926206415,\n        \"k\": 1,\n        \"suffix\": 0,\n        \"words\": 9\n      },\n      {\n        \"channel\": 3.070288769278313e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 6.314123068996014e-16,\n        \"k\": 1,\n        \"suffix\": 1,\n        \"words\": 9\n      },\n      {\n        \"channel\": 0.0033361182304530107,\n        \"epsilon\": 0.012,\n        \"gram\": 0.007320776324725833,\n        \"k\": 1,\n        \"suffix\": 1,\n        \"words\": 9\n      },\n      {\n        \"channel\": 5.066010082527696e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 8.919539017133817e-16,\n        \"k\": 1,\n        \"suffix\": 2,\n        \"words\": 9\n      },\n      {\n        \"channel\": 0.0031439624563890365,\n        \"epsilon\": 0.012,\n        \"gram\": 0.006671009678175587,\n        \"k\": 1,\n        \"suffix\": 2,\n        \"words\": 9\n      },\n      {\n        \"channel\": 3.6800422376976737e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 6.570742013972835e-16,\n        \"k\": 1,\n        \"suffix\": 3,\n        \"words\": 9\n      },\n      {\n        \"channel\": 0.00293364900745057,\n        \"epsilon\": 0.012,\n        \"gram\": 0.007313329454191698,\n        \"k\": 1,\n        \"suffix\": 3,\n        \"words\": 9\n      },\n      {\n        \"channel\": 3.7064289201616667e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 8.210591475154684e-16,\n        \"k\": 1,\n        \"suffix\": 4,\n        \"words\": 9\n      },\n      {\n        \"channel\": 0.003207078733710166,\n        \"epsilon\": 0.012,\n        \"gram\": 0.007129238075785879,\n        \"k\": 1,\n        \"suffix\": 4,\n        \"words\": 9\n      },\n      {\n        \"channel\": 9.694562616846991e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 7.392827725296301e-16,\n        \"k\": 2,\n        \"suffix\": 0,\n        \"words\": 81\n      },\n      {\n        \"channel\": 0.0009099134139293584,\n        \"epsilon\": 0.012,\n        \"gram\": 0.0017179445158934136,\n        \"k\": 2,\n        \"suffix\": 0,\n        \"words\": 81\n      },\n      {\n        \"channel\": 6.904334562936432e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 7.621631899839774e-16,\n        \"k\": 2,\n        \"suffix\": 1,\n        \"words\": 81\n      },\n      {\n        \"channel\": 0.0009610447245507024,\n        \"epsilon\": 0.012,\n        \"gram\": 0.0019851331830502833,\n        \"k\": 2,\n        \"suffix\": 1,\n        \"words\": 81\n      },\n      {\n        \"channel\": 6.736385223789858e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 7.367322244204425e-16,\n        \"k\": 2,\n        \"suffix\": 2,\n        \"words\": 81\n      },\n      {\n        \"channel\": 0.0009509477436847082,\n        \"epsilon\": 0.012,\n        \"gram\": 0.002042400480586701,\n        \"k\": 2,\n        \"suffix\": 2,\n        \"words\": 81\n      },\n      {\n        \"channel\": 8.229976599899679e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 6.308018181238521e-16,\n        \"k\": 2,\n        \"suffix\": 3,\n        \"words\": 81\n      },\n      {\n        \"channel\": 0.0009044256358063807,\n        \"epsilon\": 0.012,\n        \"gram\": 0.0017688676652749947,\n        \"k\": 2,\n        \"suffix\": 3,\n        \"words\": 81\n      },\n      {\n        \"channel\": 4.4115871014448504e-16,\n        \"epsilon\": 0.0,\n        \"gram\": 1.0464813106536972e-15,\n        \"k\": 2,\n        \"suffix\": 4,\n        \"words\": 81\n      },\n      {\n        \"channel\": 0.0009353471949223056,\n        \"epsilon\": 0.012,\n        \"gram\": 0.001884786902355494,\n        \"k\": 2,\n        \"suffix\": 4,\n        \"words\": 81\n      }\n    ],\n    \"conditional_channel_words\": 900,\n    \"exact_cylinders\": [\n      {\n        \"cylinders\": 729,\n        \"k\": 1,\n        \"m\": 33,\n        \"size\": 9,\n        \"words\": 6561\n      },\n      {\n        \"cylinders\": 729,\n        \"k\": 1,\n        \"m\": 34,\n        \"size\": 9,\n        \"words\": 6561\n      },\n      {\n        \"cylinders\": 81,\n        \"k\": 2,\n        \"m\": 36,\n        \"size\": 81,\n        \"words\": 6561\n      },\n      {\n        \"cylinders\": 81,\n        \"k\": 2,\n        \"m\": 37,\n        \"size\": 81,\n        \"words\": 6561\n      },\n      {\n        \"cylinders\": 81,\n        \"k\": 2,\n        \"m\": 39,\n        \"size\": 81,\n        \"words\": 6561\n      },\n      {\n        \"cylinders\": 81,\n        \"k\": 2,\n        \"m\": 40,\n        \"size\": 81,\n        \"words\": 6561\n      }\n    ],\n    \"exact_prefix_words\": 39366,\n    \"scope\": \"exact coding/cylinder counts; finite abstract actual-order conditional channel with suffix dependence; not high-r conclusion\",\n    \"source_sha256\": \"a1ee16f7e2a623c550066cbdd981fbe6b9aea5d0fb47f66e7ffc9780013d0860\",\n    \"status\": \"PASS\"\n  }\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "7237d39756c413e7e76ff19031a3437c06333388b2ad8ac3e3538c79b51de6f5",
+          "output_bytes": 14295
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeMultipulsePrefixConditionalDesignFinite.lean",
+      "sha256": "08066f611672798afdd95a169a05376c0220d7a2436210401195e8f478539273",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 63368,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
