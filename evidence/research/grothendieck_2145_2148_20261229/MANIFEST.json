@@ -1,0 +1,265 @@
+{
+  "origin": "Grothendieck 2026-12-29 reviewed research checkpoints and exact 2141–2148 handoff (this packet 2145–2148) 9456e87fa1e9da8cc019ac1622d52d55376340d4c3ea4ee2697ca805a1abc8e2",
+  "base_tree": "42e87c333551d6b06a092e5abe3e33e624086e54",
+  "assets": {
+    "2145": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_coupled_two_body_w6_slab_fup_and_bell_obstruction.md",
+          "sha256": "cf52fd9b504827cc83beec6d32460113ba8296e06c7885ccd4377d88a1b81a29"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/audits/2145/audit_cf52fd9b_coupled_slab_fup.md",
+          "sha256": "5bed10b1a681d82dfdd478431ae575c5f109c793d768486bd6ec7255e4e9def2"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_coupled_slab_fup_bell.py",
+          "sha256": "350943b3722346c98874dae9893374857ccfb531112b1fe61fec5727e6862704"
+        },
+        {
+          "path": "computations/verification/verify_coupled_slab_independent.py",
+          "sha256": "507429e3d156c29117834f6e99bbc2e0bddb9ac63b124b149106099f6b16fe00"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeCoupledSlabBellFinite.lean",
+          "sha256": "a23a0909c35a98e34ef00bf5cf3d06750ee318a65b1c70b6eae779be24120352"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/original_receipts/2145/coupled_slab_bell_finite.json",
+          "sha256": "2955626687483c1a20896c71f0fe6f10f67fa3738a2c2404c256549271cf3731"
+        },
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/original_receipts/2145/coupled_slab_bell_lean.log",
+          "sha256": "88d47f1ef6ab6fdab31d652503dab936cbd274299a7e75b48910bc0875304c9a"
+        },
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/original_receipts/2145/coupled_slab_independent.log",
+          "sha256": "7bdda62d41227a8b7278604b63ca7365105f79869c4cad5591d9c781f57d9be3"
+        }
+      ]
+    },
+    "2146": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_long_leaf_floquet_compatibility_and_covariant_spectral_windows.md",
+          "sha256": "e9a4ea260edfc160faf51954c6a690922e801aa21c04c9c43b571a3bb9d04338"
+        },
+        {
+          "path": "mathematics/fixed-map/native_noncentral_rectangles_and_quantitative_covariant_curvature.md",
+          "sha256": "b4b0e3b93bbeb9d508931bb1bbc973069a0056581c6d229d6b69b94bdb8faf41"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/audits/2146/independent_long_leaf_floquet_and_covariant_windows_audit.md",
+          "sha256": "e899693c912078fa1e3f16bfd568fe60e980e2190552a1ac0c3a433120a0a7d7"
+        },
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/audits/2146/independent_native_floquet_covariant_windows_audit.md",
+          "sha256": "2c3d6f3be1f7ba6b93f0a2b04f43c3036a1d3c234e09abf6a602a551197ada26"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_native_covariant_curvature_rectangles.py",
+          "sha256": "044d0e2018b4e85cd8d935299dace5b401c4942ff50f5c84741862719b8240f7"
+        },
+        {
+          "path": "computations/verification/verify_native_floquet_covariant_windows.py",
+          "sha256": "9712a2c06ce710c62e993b28a14748969d99d452c9e0d5c2045d70699cf76e9b"
+        },
+        {
+          "path": "computations/verification/verify_native_floquet_windows_independent.py",
+          "sha256": "591bbdf4b74a0b5219fdfd32dcbe4614c08af013305840c815c2e18d46b94c6a"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeCovariantCurvatureRectanglesFinite.lean",
+          "sha256": "61fd3783714bd48dccd3e331e7892f991f99b99d79526539136e848a8510a299"
+        },
+        {
+          "path": "formalization/Bgs/NativeFloquetCovariantWindowsFinite.lean",
+          "sha256": "a5e572ef525fc7c4dc0f5a4a1ac44d795f2b3c84f50026a4835b3e1b1d6032bb"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/original_receipts/2146/native-covariant-curvature-rectangles-replay.json",
+          "sha256": "276509a5d85692feab2f312c8aaeebeea04d530d7f14eb606ba32d4aa3948b9d"
+        },
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/original_receipts/2146/native-floquet-covariant-windows-replay.json",
+          "sha256": "767177253900581d4392aa8cf03f72ceb72096549ca9fc23435883752cf4e503"
+        }
+      ]
+    },
+    "2147": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_nonmeasure_curvature_and_infinite_variation.md",
+          "sha256": "1f0706bad12ae1be729b0eb96654b5bd0158d6b0b59da00ca5c8a2a7119a9a26"
+        },
+        {
+          "path": "mathematics/fixed-map/native_brownian_log_resolution_projective_curvature.md",
+          "sha256": "ba5c830ccc0efb5f4dad7ab94355f025014fe92b3a0e63a3a08202cda6276dcf"
+        },
+        {
+          "path": "mathematics/fixed-map/native_stable_local_curvature_casimir_coercivity.md",
+          "sha256": "c49034de7367db24dcff2bd0774ccce7f373dfa5886ca78d063441ea9bda534b"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/audits/2147/audit_1f0706ba_native_curvature_nonmeasure.md",
+          "sha256": "9ff31b590137aa31750be2d86439828c01b327e721f9046d8adde69e7639cd8f"
+        },
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/audits/2147/audit_ba5c830c_brownian_log_curvature.md",
+          "sha256": "1cd7acc396d529a3e6dcebf6c78f759035d52d6916dfd1f036b56163596ad7ec"
+        },
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/audits/2147/audit_brownian_curvature.md",
+          "sha256": "dfa01fe6139b5ae2dfbf00ae502164f7bad70864e8d37fe919db07d4ebe9ca86"
+        },
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/audits/2147/audit_c49034de_d8951978_curvature_and_holonomy.md",
+          "sha256": "3f1a80bb4bfef1dec8b7df5c1cfe57f757689d3bd9261bfa03b6c56a423ea89c"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_curvature_nonmeasure_brownian.py",
+          "sha256": "fb7ba37badac9fb7891952aa0c510d7ec0779a82429e122ff67862410e2710a1",
+          "path_origin": "evidence/research/grothendieck_2145_2148_20261229/original_path_sources/verify_curvature_nonmeasure_brownian.py",
+          "path_origin_sha256": "b6f3fbee610f08242570705fc5b3a15709c51212744ebab951dd366325e9dbc5",
+          "proof_bindings": [
+            {
+              "name": "native_nonmeasure_curvature_and_infinite_variation.md",
+              "sha256": "1f0706bad12ae1be729b0eb96654b5bd0158d6b0b59da00ca5c8a2a7119a9a26"
+            },
+            {
+              "name": "native_brownian_log_resolution_projective_curvature.md",
+              "sha256": "ba5c830ccc0efb5f4dad7ab94355f025014fe92b3a0e63a3a08202cda6276dcf"
+            }
+          ],
+          "note": "Original contiguous calculations unmodified; resolve moved canonical proof notes from the repository root and reject nonmatching SHA256."
+        },
+        {
+          "path": "computations/verification/verify_stable_effective_curvature.py",
+          "sha256": "1996827e296cf8e5dd36679cb661db0f987076feacb082b11ae195a171bea5f1",
+          "path_origin": "evidence/research/grothendieck_2145_2148_20261229/original_path_sources/verify_stable_effective_curvature.py",
+          "path_origin_sha256": "ae77ce9ba21cbc3c2a1838c1e3596784f7808530d69a526dbfdc13e9b636b91d",
+          "proof_bindings": [
+            {
+              "name": "native_stable_local_curvature_casimir_coercivity.md",
+              "sha256": "c49034de7367db24dcff2bd0774ccce7f373dfa5886ca78d063441ea9bda534b"
+            },
+            {
+              "name": "native_polylog_holonomy_transfer_mixing_effective_curvature_variance.md",
+              "sha256": "d8951978f5d8c7dcd4244ad1d28d4c5985cbc1e825bbea317217744f45716914"
+            }
+          ],
+          "note": "Original contiguous calculations unmodified; resolve moved canonical proof notes from the repository root and reject nonmatching SHA256."
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeCurvatureBrownianFinite.lean",
+          "sha256": "8aa198ec553d6b6a90eda13c4dd570e1010e80ea784d9cd27d21528e685e3df0"
+        },
+        {
+          "path": "formalization/Bgs/NativeStableEffectiveCurvatureFinite.lean",
+          "sha256": "02bfb2a36ad311bd4ac60b6aca66f7d86499722933d16cf846bf3f49892b5309"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/original_receipts/2147/curvature_brownian_finite.json",
+          "sha256": "6ffc4ed90757b3c1070efa77648aa5b192483b1dbd358caf08400614dd4f811f"
+        },
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/original_receipts/2147/curvature_brownian_replay.log",
+          "sha256": "116dccba5bbc48a86e8bfa01aa478559f9ad532d57b2b55788052bb985539a87"
+        },
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/original_receipts/2147/stable_effective_curvature_finite.json",
+          "sha256": "6837f988ade476472465f61d2ef84399e7bfa98093397fc952fad4764d245d65"
+        },
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/original_receipts/2147/stable_effective_curvature_replay.log",
+          "sha256": "20bea87e93b65788d36d1dc63e1d21b179f46aaae463248e8d8ad7f349330d80"
+        }
+      ]
+    },
+    "2148": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_polylog_holonomy_transfer_mixing_effective_curvature_variance.md",
+          "sha256": "d8951978f5d8c7dcd4244ad1d28d4c5985cbc1e825bbea317217744f45716914"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/audits/2148/audit_c49034de_d8951978_curvature_and_holonomy.md",
+          "sha256": "3f1a80bb4bfef1dec8b7df5c1cfe57f757689d3bd9261bfa03b6c56a423ea89c"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_stable_effective_curvature.py",
+          "sha256": "1996827e296cf8e5dd36679cb661db0f987076feacb082b11ae195a171bea5f1",
+          "path_origin": "evidence/research/grothendieck_2145_2148_20261229/original_path_sources/verify_stable_effective_curvature.py",
+          "path_origin_sha256": "ae77ce9ba21cbc3c2a1838c1e3596784f7808530d69a526dbfdc13e9b636b91d",
+          "proof_bindings": [
+            {
+              "name": "native_stable_local_curvature_casimir_coercivity.md",
+              "sha256": "c49034de7367db24dcff2bd0774ccce7f373dfa5886ca78d063441ea9bda534b"
+            },
+            {
+              "name": "native_polylog_holonomy_transfer_mixing_effective_curvature_variance.md",
+              "sha256": "d8951978f5d8c7dcd4244ad1d28d4c5985cbc1e825bbea317217744f45716914"
+            }
+          ],
+          "note": "Original contiguous calculations unmodified; resolve moved canonical proof notes from the repository root and reject nonmatching SHA256."
+        },
+        {
+          "path": "computations/verification/verify_actual_literal_twist_derivatives.py",
+          "sha256": "f7c84e322a2934bb9883a64cfbbea40bd5ad0d2a3d7da6c6a299887b4a0c66d4",
+          "source_sha256": "ba46573102a550f02b1e61cccb83a8f2af983984bc4b6b6e73ee27dcf59edd2c",
+          "original_source": "evidence/research/grothendieck_2145_2148_20261229/original_guarded_sources/verify_actual_literal_twist_derivatives.py",
+          "note": "Exact original archived; only insert repository fail-closed assertion preamble before imports. All calculations unchanged."
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeStableEffectiveCurvatureFinite.lean",
+          "sha256": "02bfb2a36ad311bd4ac60b6aca66f7d86499722933d16cf846bf3f49892b5309"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/original_receipts/2148/stable_effective_curvature_finite.json",
+          "sha256": "6837f988ade476472465f61d2ef84399e7bfa98093397fc952fad4764d245d65"
+        },
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/original_receipts/2148/stable_effective_curvature_replay.log",
+          "sha256": "20bea87e93b65788d36d1dc63e1d21b179f46aaae463248e8d8ad7f349330d80"
+        },
+        {
+          "path": "evidence/research/grothendieck_2145_2148_20261229/original_receipts/2148/actual_literal_twist_derivatives.json",
+          "sha256": "60ddd33029d57e3f13c0147a0fc9fdb1dbbdb54037ad9d79b4c2347a788cd0fb"
+        }
+      ]
+    }
+  },
+  "scope": "Native coupled W6 and curvature results with scoped independent checks; no complete microscopic law proved."
+}

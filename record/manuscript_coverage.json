@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "4d189cba61b77d6bf56ee5514bb6458168c8be3288dbd06cd835dcfd2f58f3b4",
+  "registry_sha256": "8300dcafd897e32e8cddd4478b63c0b626b28aca6e833338972d55f5b64ccbd9",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -65,6 +65,7 @@
     "manuscript/unified_sections/fixed_map_frontier.tex",
     "manuscript/unified_sections/winding_w6_2135_2140.tex",
     "manuscript/unified_sections/w6_itinerary_networks_2141_2144.tex",
+    "manuscript/unified_sections/coupled_w6_curvature_2145_2148.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -132,15 +133,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2081,
-    "claim_sources": 1840,
-    "claims_with_prose_locator": 1940,
+    "claims": 2085,
+    "claim_sources": 1844,
+    "claims_with_prose_locator": 1944,
     "claims_with_primary_source_breadcrumb": 743,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2076,
+    "claims_with_either_locator": 2080,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2589,
-    "topic_paths_without_direct_registered_claim": 760
+    "maintained_topic_paths": 2600,
+    "topic_paths_without_direct_registered_claim": 767
   },
   "claims": [
     {
@@ -63110,6 +63111,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 47932
+        },
+        {
+          "tex": "unified_sections/coupled_w6_curvature_2145_2148.tex",
+          "line": 46
         }
       ],
       "primary_source_locators": [
@@ -82861,6 +82866,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 113285
+        },
+        {
+          "tex": "unified_sections/coupled_w6_curvature_2145_2148.tex",
+          "line": 86
         }
       ],
       "primary_source_locators": [],
@@ -94647,6 +94656,207 @@
       ],
       "registered_boundary": "Complete signed all-order actual root tuple sums; no isolated word-network vertices; arbitrary quotient order and exact geometric and arithmetic equivalence patterns with all repeats; independent full-deck character mechanism. Not eigenvalue factorial-moment law. The underlying word relation has no isolated free shore; ranks and degree obey the explicit estimates in the three notes. Distinct geometric and radical patterns use their actual quotients, not independent random phases.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2145",
+      "state": "proved",
+      "title": "Nonseparable two-body actual W6 slab FUP and exact Bell obstruction",
+      "source": "mathematics/fixed-map/registration_trace_2145.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/coupled_w6_curvature_2145_2148.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/coupled_w6_curvature_2145_2148.tex",
+          "line": 7
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133",
+        "BGS-TRACE-2139",
+        "BGS-TRACE-2141",
+        "BGS-TRACE-2142"
+      ],
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2145_2148_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2145_2148_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2145_2148_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2145/audit_cf52fd9b_coupled_slab_fup.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_coupled_slab_fup_bell.py",
+        "computations/verification/verify_coupled_slab_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCoupledSlabBellFinite.lean"
+      ],
+      "registered_boundary": "Common first-leg slab at bounded gaps; general joint analytic symbols on M×M; hard locally maximal invariant sets with one proper projection, full literal signed and distinct/radical sectors. Bell counterexample to arbitrary product holes; no full-projection deletion. The Bell obstruction is a legitimate counterexample to the proposed abstract unrestricted joint-hole inference only.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2146",
+      "state": "proved",
+      "title": "Recovered actual long-leaf Floquet covariant spectral windows and quantitative contractible curvature",
+      "source": "mathematics/fixed-map/registration_trace_2146.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/coupled_w6_curvature_2145_2148.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/coupled_w6_curvature_2145_2148.tex",
+          "line": 98
+        },
+        {
+          "tex": "unified_sections/coupled_w6_curvature_2145_2148.tex",
+          "line": 221
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-2122",
+        "BGS-TRACE-2124",
+        "BGS-TRACE-2129",
+        "BGS-TRACE-2131",
+        "BGS-TRACE-2132"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2145_2148_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2145_2148_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2145_2148_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2146/independent_long_leaf_floquet_and_covariant_windows_audit.md",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2146/independent_native_floquet_covariant_windows_audit.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_covariant_curvature_rectangles.py",
+        "computations/verification/verify_native_floquet_covariant_windows.py",
+        "computations/verification/verify_native_floquet_windows_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCovariantCurvatureRectanglesFinite.lean",
+        "formalization/Bgs/NativeFloquetCovariantWindowsFinite.lean"
+      ],
+      "registered_boundary": "Prior exact Neumann stage25 sources; actual generators, same-section spectral filtering, genuine noncentral rectangles and curvature distribution lower in one-adjoint. No full balanced gap or BGS. The rectangular mass and spectral-window estimates are on the projective one-adjoint system and do not give a four-leg gap.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2147",
+      "state": "proved",
+      "title": "Non-Radon curvature, intrinsic Brownian log-resolution law and stable local Casimir energy",
+      "source": "mathematics/fixed-map/registration_trace_2147.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/coupled_w6_curvature_2145_2148.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/coupled_w6_curvature_2145_2148.tex",
+          "line": 293
+        },
+        {
+          "tex": "unified_sections/coupled_w6_curvature_2145_2148.tex",
+          "line": 357
+        },
+        {
+          "tex": "unified_sections/coupled_w6_curvature_2145_2148.tex",
+          "line": 435
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1257",
+        "BGS-TRACE-1522",
+        "BGS-TRACE-2131",
+        "BGS-TRACE-2146"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2145_2148_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2145_2148_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2145_2148_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2145_2148_20261229/exact-path-rebind.md",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2147/audit_1f0706ba_native_curvature_nonmeasure.md",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2147/audit_ba5c830c_brownian_log_curvature.md",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2147/audit_brownian_curvature.md",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2147/audit_c49034de_d8951978_curvature_and_holonomy.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_curvature_nonmeasure_brownian.py",
+        "computations/verification/verify_stable_effective_curvature.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCurvatureBrownianFinite.lean",
+        "formalization/Bgs/NativeStableEffectiveCurvatureFinite.lean"
+      ],
+      "registered_boundary": "Actual fixed-N native stable/unstable adjoint curvature, all nontrivial balanced representations; √log growth, Gaussian/Brownian and local direction nonmeasure, exact intrinsic Casimir. No uniform large-N full gap. Dimension is fixed before sending the smoothing aperture to zero; uniform large-N or every balanced-degree estimates are not inferred.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2148",
+      "state": "proved",
+      "title": "Actual polylogarithmic one-adjoint future transfer mixing and effective curvature fluctuation mass",
+      "source": "mathematics/fixed-map/registration_trace_2148.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/coupled_w6_curvature_2145_2148.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/coupled_w6_curvature_2145_2148.tex",
+          "line": 478
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1257",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-1309",
+        "BGS-TRACE-1522",
+        "BGS-TRACE-2121",
+        "BGS-TRACE-2122",
+        "BGS-TRACE-2124",
+        "BGS-TRACE-2132",
+        "BGS-TRACE-2146",
+        "BGS-TRACE-2147"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2145_2148_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2145_2148_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2145_2148_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2145_2148_20261229/exact-path-rebind.md",
+        "evidence/research/grothendieck_2145_2148_20261229/audits/2148/audit_c49034de_d8951978_curvature_and_holonomy.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_stable_effective_curvature.py",
+        "computations/verification/verify_actual_literal_twist_derivatives.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStableEffectiveCurvatureFinite.lean"
+      ],
+      "registered_boundary": "Unconditional uniform log²-time true Hölder one-adjoint mixing; v_N≥c/(R²L³), explicit ultrafine radial growth threshold R²L⁸; conditional for higher representations, no universal spectral gap. The physical adjoint result is unconditional at its specified polylogarithmic clock. The stated higher-representation version requires its own spectral input.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -100209,6 +100419,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_brownian_log_resolution_projective_curvature.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_canonical_kick_tangent.md",
       "topics": [
         "fixed-map"
@@ -100746,6 +100963,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-2061"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_coupled_two_body_w6_slab_fup_and_bell_obstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_critical_all_coordinate_periods_paired_cancellation.md",
@@ -103452,6 +103676,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_long_leaf_floquet_compatibility_and_covariant_spectral_windows.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_long_oriented_segment_rewiring_signed_cancellation.md",
       "topics": [
         "fixed-map"
@@ -103923,6 +104154,20 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_noncentral_rectangles_and_quantitative_covariant_curvature.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_nonmeasure_curvature_and_infinite_variation.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_nonpolynomial_action_and_all_polynomial_kick_phase_harmonics.md",
       "topics": [
         "fixed-map"
@@ -104179,6 +104424,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-974"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_polylog_holonomy_transfer_mixing_effective_curvature_variance.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_polylog_short_clock_lie_frame.md",
@@ -105485,6 +105737,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_stable_arithmetic_subgroup_squeezed_echo_endpoint_two_thirds.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_stable_local_curvature_casimir_coercivity.md",
       "topics": [
         "fixed-map"
       ],
@@ -114542,6 +114801,42 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2144"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2145.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2145"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2146.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2146"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2147.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2147"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2148.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2148"
       ]
     },
     {

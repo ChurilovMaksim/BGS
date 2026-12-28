@@ -1201,3 +1201,9 @@ import Bgs.NativeSubshiftTransparentSplitFinite
 import Bgs.NativeW6OrderedDefectCalendarFinite
 import Bgs.NativeSparseForestAllOrderFinite
 import Bgs.NativeChargeDoubleForestFinite
+
+import Bgs.NativeCoupledSlabBellFinite
+import Bgs.NativeCovariantCurvatureRectanglesFinite
+import Bgs.NativeFloquetCovariantWindowsFinite
+import Bgs.NativeCurvatureBrownianFinite
+import Bgs.NativeStableEffectiveCurvatureFinite

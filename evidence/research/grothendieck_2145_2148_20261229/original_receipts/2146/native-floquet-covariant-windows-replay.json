@@ -1,0 +1,36 @@
+{
+  "native_covariance": {
+    "max_error": 1.6447742189791252e-15,
+    "relative_covariances": 168
+  },
+  "pushforwards": 2646,
+  "rough_rectangle": [
+    {
+      "n": 128,
+      "scaled_fiber_norm": 1.3601237359115659,
+      "weak_magnitude": 0.14061997128985265,
+      "weak_rectangle_error": 0.00019369468014855172
+    },
+    {
+      "n": 256,
+      "scaled_fiber_norm": 1.3388782103781882,
+      "weak_magnitude": 0.14064186243650875,
+      "weak_rectangle_error": 4.3682921914572324e-05
+    },
+    {
+      "n": 512,
+      "scaled_fiber_norm": 1.328700939500456,
+      "weak_magnitude": 0.14064558154690945,
+      "weak_rectangle_error": 9.185258702631916e-06
+    }
+  ],
+  "scope": "finite exact kernel pushforward, true relative native chart covariance stress, sinc/dilation finite guards, rough noncommuting connection weak rectangle (toy, not native curvature lower bound)",
+  "source_sha256": "e9a4ea260edfc160faf51954c6a690922e801aa21c04c9c43b571a3bb9d04338",
+  "spectral": {
+    "dilation_tests": 700,
+    "max_dilation_excess": 0.0,
+    "max_integral_error": 8.948912011419452e-08,
+    "sinc_checks": 60
+  },
+  "status": "PASS"
+}
