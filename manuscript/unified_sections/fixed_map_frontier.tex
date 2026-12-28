@@ -131939,3 +131939,446 @@ use only elementary Gamma density integrals, independent
 summation/truncation, the compactness of the circle and the usual weak
 convergence of probability measures.
 \endgroup
+
+% Dirac proof source SHA256: ec40cd348d1d9d75ddbafe6c4f738287cf1c5b298021c7a6bb8c13ca56606511
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Adjacent transport and sharp concentration of inverse secular derivatives}
+\label{dirac-BGS-TRACE-2071-0-trace2071-inverse-secular-adjacent-transport}
+\textbf{BGS-TRACE-2071.} Let $N\ge3$ distinct points $z_j=e^{it_j}$ be ordered cyclically, and set
+\[
+ P(z)=\prod_{j=1}^N(z-z_j),\qquad a_j=|P'(z_j)|^{-1},\qquad
+ p_j=\frac{a_j^2}{\sum_k a_k^2}.
+\]
+These are the deterministic, unmarked reciprocal secular weights of TRACE-2068, before the independent factors of TRACE-2069/2070. The conclusions apply in particular to the literal zero-characteristic $U_N=e^{iN10^{-80}A_N}M_N$ on $N=41^n$, $n\ge1$, by native simplicity (FM-008). No twist, random seed, variation of the coupling or added time average is used.
+
+\subsection{Neighbor triangle and purity}
+For three consecutive lifted angles $x<y<z<x+2\pi$ let $u=y-x$, $v=z-y$, $C(s)=2\sin(s/2)$ and $h(t)$ be the product of inverse chord distances from $e^{it}$ to all nodes exterior to this triple. The interval $[x,z]$ contains no exterior node. Thus
+\[
+ (\log h)''(t)=\tfrac14\sum_{k\text{ exterior}}\csc^2((t-t_k)/2)\ge0,
+\]
+so $h$ is positive convex (identically one when $N=3$). The three amplitudes are $h(x)/(C(u)C(u+v))$, $h(y)/(C(u)C(v))$, and $h(z)/(C(v)C(u+v))$. The linear chord bound for $h(y)$ gives
+\[
+ a_y\le \frac{vC(u+v)}{(u+v)C(v)}a_x+
+            \frac{uC(u+v)}{(u+v)C(u)}a_z<a_x+a_z,
+\]
+since $C(s)/s$ is strictly decreasing on $(0,2\pi)$ by differentiation. Cyclic wrap uses the same lifted arc. Consequently
+\[
+ \max(p_{j-1},p_{j+1})>p_j/4,\qquad p_{j-1}+p_{j+1}>p_j/2,
+ \qquad \max_jp_j<2/3 .
+\]
+Choose a maximum $A=a_j$ and its neighbors $B,C$. They are the sides of a nondegenerate triangle. Heron's factorization shows that $(A^2+B^2+C^2)^2-2(A^4+B^4+C^4)$ equals
+\[
+ (A+B+C)(-A+B+C)(A-B+C)(A+B-C)>0.
+\]
+Starting with these three amplitudes, write $S$ for the sum of the squares and $T$ for the sum of their squares (the fourth powers of amplitudes). Adding any remaining squared amplitude $s\le A^2\le S$ increases $S^2-2T$ by $s(2S-s)\ge0$. This proves $\sum_j p_j^2<1/2$. For $N=2$ the two amplitudes are equal, and $p=(1/2,1/2)$ exactly; $N=1$ is excluded.
+
+\subsection{Every odd cyclic block, and exact adjacent transport}
+For any block of $2l+1\le N$ consecutive nodes, without repetitions,
+\begin{equation}
+ \sum_{r=0}^{2l}(-1)^r a_{i+r}>0.
+ \label{dirac-BGS-TRACE-2071-0-eq:trace2071-block}
+\end{equation}
+The case $l=0$ is immediate. Lift the block to an arc of width less than $2\pi$, including the case of the entire odd cycle by cutting at the remaining gap. Choose the representative $y$ of each exterior point so that $0<t-y<2\pi$ on the whole arc. The inverse chord is a positive mixture of real exponentials:
+\[
+ \frac{1}{2\sin((t-y)/2)}=
+ \int_{\mathbb R}\frac{e^{(t-y)s}}{1+e^{2\pi s}}\,ds.
+\]
+Indeed put $v=e^{2\pi s}$ and use the beta integral and reflection formula at $(t-y)/(2\pi)\in(0,1)$ (NIST DLMF 5.12.3, 5.12.1, 5.5.3). Multiply these representations. Each individual node integral is finite, so the finite alternating sum may be integrated. It suffices to prove \eqref{dirac-BGS-TRACE-2071-0-eq:trace2071-block} with all exterior factors replaced by $e^{st}$, for every real $s$; an empty exterior corresponds to $s=0$.
+
+Choose $t_0$ so that the arc is contained in $(t_0-\pi,t_0+\pi)$ and set $X_j=\tan((t_j-t_0)/2)$ on the block. The variables increase, and each chord has length $2|X_j-X_k|/\sqrt{(1+X_j^2)(1+X_k^2)}$. The alternating sum is the order-$2l$ ordinary divided difference of
+\[
+ F(X)=(1+X^2)^{(2l-1)/2} e^{2s\arctan X},
+\]
+times $2^{-2l}e^{st_0}\prod_k\sqrt{1+X_k^2}>0$, because the denominator $\prod_{k\ne j}(X_j-X_k)$ has exactly the required alternating signs. Put $n=2l$ and $b=2s$. Directly,
+\begin{equation}
+ F^{(n)}(X)=\left[\prod_{r=1}^l\big(b^2+(2r-1)^2\big)\right]
+ (1+X^2)^{-(n+1)/2}e^{b\arctan X}>0.
+ \label{dirac-BGS-TRACE-2071-0-eq:trace2071-derivative}
+\end{equation}
+To verify this, differentiate $(1+X^2)F'=((n-1)X+b)F$ exactly $n$ times. The terms in $F^{(n-1)}$ cancel and $(1+X^2)(F^{(n)})'=(-(n+1)X+b)F^{(n)}$. The multiplicative constant $F^{(n)}(0)$ is a monic polynomial of degree $n$ in $b$, since $\arctan'(0)=1$. At $b=\pm i(2r-1)$, $1\le r\le l$, the original $F$ is a polynomial of degree at most $n-1$: its factors $(1+iX)^{(n-1)/2+b/(2i)}$ and $(1-iX)^{(n-1)/2-b/(2i)}$ have nonnegative integer exponents adding to $n-1$. These $n$ roots establish \eqref{dirac-BGS-TRACE-2071-0-eq:trace2071-derivative}. The divided difference is $F^{(n)}(\xi)/n!$ at an interior $\xi$ (apply Rolle's theorem to $F$ minus its interpolation polynomial); this is strictly positive. Integrating gives \eqref{dirac-BGS-TRACE-2071-0-eq:trace2071-block}.
+
+For odd $N$, define the weight $b_i$ of edge $(i,i+1)$ to be half the alternating sum over the full $N$-node block starting at $i+1$ and ending at $i$. It is strictly positive. Cancellation gives $a_i=b_{i-1}+b_i$. Uniqueness follows because a homogeneous solution would alternate on an odd cycle. On even $N$ the full alternating total is zero instead. Indeed $1/P'(z_j)$ equals a common unit complex factor times $(-1)^j a_j e^{-i(N-2)t_j/2}$ by factoring each chord into its sine and phase. The Lagrange coefficient identity $\sum_j z_j^k/P'(z_j)=0$ holds for $0\le k\le N-2$; take $k=(N-2)/2$. For even $N\ge4$ a positive edge representation again exists: start with $b_0=h$ and recursively put $b_i=a_i-b_{i-1}$. The zero total gives periodicity. The odd indices impose strict upper bounds on $h$ and the even ones strict lower bounds. The difference of any upper and any lower bound is an odd consecutive alternating sum (over the complementary cyclic arc if necessary). By \eqref{dirac-BGS-TRACE-2071-0-eq:trace2071-block} it is positive, so take $h$ strictly between them.
+
+The amplitude distribution $a_i/\sum a_j$ is thus the law of a uniformly chosen endpoint of an edge sampled proportionally to $b_i$. For every independent set $I$ in the cyclic graph, each edge incident to $I$ meets its complement, so $\sum_{i\in I}a_i\le\sum_{j\notin I}a_j$. Also $a_i^2\le2(b_{i-1}^2+b_i^2)$ and the incident edges are counted at most once across vertices of $I$. Each contributes its squared edge weight to the squared amplitude of its endpoint outside $I$. Therefore
+\[
+ \sum_{i\in I}p_i\le 2/3
+\]
+(strict for $N\ge3$, by positive cross terms outside $I$). This bound holds no matter how many mutually nonadjacent nodes are selected.
+
+\subsection{Sharp concentration at all positive R\'enyi orders}
+For fixed $N\ge3$ the sharp suprema over simple circular spectra are
+\begin{equation}
+ \sup\sum_j p_j^q=
+ \begin{cases}
+ 2^{1-q},&1<q\le2,\\
+ (2/3)^q+2(1/6)^q,&q\ge2.
+ \end{cases}
+ \label{dirac-BGS-TRACE-2071-0-eq:trace2071-renyi}
+\end{equation}
+For every $0<q\le2$ the sharp infimum of R\'enyi entropy $H_q$ is $\log 2$, including Shannon at $q=1$, by R\'enyi monotonicity and the sharpness examples below. For $q>2$, \eqref{dirac-BGS-TRACE-2071-0-eq:trace2071-renyi} gives the sharp entropy infimum as minus the logarithm of its right-hand side divided by $q-1$. The sharp maximum-atom supremum is $2/3$.
+
+To prove the second line, scale the maximum amplitude to one. If its normalized mass is at most $1/2$, the $q$-sum is at most $2^{1-q}$. Otherwise the sum $v$ of all other scaled squared amplitudes satisfies $1/2<v<1$. Set $R=(1+\sqrt{2v-1})/2$, so $v=R^2+(1-R)^2$. For each of the two neighboring amplitudes $x$, the neighbor triangle implies $x^2+(1-x)^2\le v$, hence $x\le R$. Every non-neighbor has square at most $v-1/2\le R^2$ because the neighbors consume at least $1/2$. Thus the vector of the other squares is majorized by $(R^2,(1-R)^2,0,\ldots)$: it has total $v$, largest entry at most $R^2$, and $R^2\ge v/2$. By convexity, the normalized $q$-sum is bounded by that of
+\[
+ (x_1,x_2,x_3)=\frac{(1,R^2,(1-R)^2)}{1+v}.
+\]
+For this triple the first power sum is one and the second is $1/2$ by the degenerate triangle identity. Hence its elementary symmetric coefficients are $e_1=1$, $e_2=1/4$. The last is $e_3=t^2/[8(1-t)^3]$ with $t=R(1-R)\in[0,1/4]$, increasing in $t$. For $1/2<R<1$, the three $x_i$ are distinct positive roots of $L(X)=X^3-X^2+X/4-e_3$. Thus
+\[
+ \frac{d}{d e_3}\sum_i x_i^q
+ = q\sum_i\frac{x_i^{q-1}}{L'(x_i)}
+ =q[x_1,x_2,x_3]\,X^{q-1}.
+\]
+The second divided difference is positive for $q>2$ and zero at $q=2$. By continuity the maximum occurs at $R=1/2$, giving $(2/3,1/6,1/6)$. The endpoint $R=1$ gives $(1/2,1/2,0)$ and therefore also covers the bound when the largest mass is at most $1/2$.
+
+At every fixed $N\ge3$ take three consecutive nodes $e^{-i\epsilon},1,e^{i\epsilon}$; keep any others fixed away from the triple and each other. Their exterior chord product has a common limit, so their amplitudes are asymptotic to one common constant times $\epsilon^{-2}(1/2,1,1/2)$; all remaining amplitudes stay bounded. The weights converge to $(1/6,2/3,1/6,0,\ldots)$, showing sharpness for $q\ge2$ and for the independent-set squared bound (select the central node). Coalescing just two nodes gives $(1/2,1/2,0,\ldots)$, sharp for the amplitude independent-set bound and for the entropy infimum at $0<q\le2$. At $N=2$ the pair is exact for every configuration instead.
+
+\paragraph{Limit of the result.} Bounded source entropy $H(p)\le C$ forces $p_j\ge e^{-C}$ at some label and $p>e^{-C}/4$ at an immediate neighbor. Their angular separation tends to zero in the macroscopically equidistributed native tower, but no unfolded separation, entropy divergence, or microscopic law follows. Even simple equidistributed deterministic comparators allow $H(p)\to\log 2$: move one point in each configuration arbitrarily close to a neighbor, choosing its positive gap small enough to approximate the fixed-$N$ two-point entropy limit within $1/N$. This alters only one point out of $N$. The independent random reciprocal marks need not preserve these constraints. Neither the canonical $8/3$ plateau nor weak Sine$_2$ is proved here.
+\endgroup
+
+% Dirac proof source SHA256: 3064c251f3311b48c926982e2b617d175597e3e9984a106cfb3b0f0e21a67e28
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2071}
+\paragraph{Bracketing cardinal functions and a regular-gap entropy obstruction.}
+For a simple circular interpolation array of $M\ge2$ nodes with monic polynomial $P$, put $L_j(u)=P(u)/((u-z_j)P'(z_j))$ at a new unit-circle point $u$. Its inverse-derivative amplitude in $(z-u)P(z)$ is $|P(u)|^{-1}$. The amplitudes at the old sites divided by this one are exactly $|L_j(u)|$. Thus, if $L,R$ are the two nodes bracketing $u$ on its open arc,
+\[
+ |L_L(u)|+|L_R(u)|>1,\qquad \sum_j|L_j(u)|^2>1/2,
+ \qquad p_*=(1+\textstyle\sum_j|L_j(u)|^2)^{-1}.
+\]
+At an existing interpolation site the square sum is one. The lower bound $1/2$ is sharp at each fixed $M\ge2$ by placing the two bracketing sites symmetrically next to $u$ in the triple collision, with all others kept away.
+
+Even an everywhere Planck-separated and quasiuniform array need not have divergent source entropy. Take $M=N-1$ equally spaced clock nodes and append $u=e^{2\pi it/M}$, with fixed $0<t<1$. Its secular polynomial is $(z^M-1)(z-u)$. The inserted amplitude is $(2|\sin\pi t|)^{-1}$ and the old amplitudes are $(2M|\sin(\pi(j-t)/M)|)^{-1}$. Since $L_j(u)=M^{-1}\sum_{k=0}^{M-1}(u/z_j)^k$, finite Fourier orthogonality gives $\sum_j|L_j(u)|^2=1$ exactly. Consequently
+\[
+ p_*=\tfrac12,\qquad p_j=\frac{\sin^2(\pi t)}{2M^2\sin^2(\pi(j-t)/M)}.
+\]
+Writing $d_j=\operatorname{dist}(j-t,M\mathbb Z)$ yields $p_j\le C_t(1+d_j)^{-2}$ by the lower chord inequality. At most two indices lie in each successive unit-distance band, so $\sum_j-p_j\log p_j=O_t(1)$ by summability of $k^{-2}\log(1+k)$ and monotonicity of $-x\log x$ for $0<x<e^{-1}$. At $t=1/2$ all unfolded gaps range from $N/(2M)$ to $N/M$. A bounded observation window under uniform origin meets the defect with probability $O(1/N)$; otherwise its spacing is $N/M\to1$. Therefore the weak local limit is the rigid unit clock. For all sufficiently large $N$ no clock multiple $M,2M$ lies in $[5N/4,7N/4]$, so the full trace is exactly $u^m$ there and $V_N=(8/3+o(1))/N$. The degree-$N$ clock has the same limiting local field and $V_N=0$, but instead $H=\log N$. These are nonnative comparators, not evidence against the literal Floquet claim.
+\endgroup
+
+% Dirac proof source SHA256: 55776cdc7111996757809679bacbb5f5a99d17237810e270d7db8020686e2d25
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Microscopic positive-edge localization and sharp reversible
+reciprocal-derivative
+transport}\label{dirac-BGS-TRACE-2071-2-trace2071-microscopic-edge-transport-microscopic-positive-edge-localization-and-sharp-reversible-reciprocal-derivative-transport}
+
+\textbf{Companion to BGS-TRACE-2071.} This is an exact deterministic
+theorem for odd simple circular spectra, hence in particular for the
+actual native simple tower \(N=41^n\) (FM-008). The input is the
+positive edge representation of TRACE2071 and the full exact Lagrange
+coefficient identities. No averaging, operator comparison, microscopic
+occupancy bound or entropy divergence assumption is used.
+
+For odd \(N\ge3\), let \(t_1<\cdots<t_N<t_1+2\pi\) be the actual ordered
+angle lifts of a simple unitary spectrum, \(z_i=e^{it_i}\), and
+\(P(z)=\prod_i(z-z_i)\). Normalize inverse derivative amplitudes by \[
+ a_i=\frac{|P'(z_i)|^{-1}}{\big(\sum_j |P'(z_j)|^{-2}\big)^{1/2}},
+ \qquad p_i=a_i^2,\qquad \sum_i a_i^2=1 .
+\] By TRACE2071 there are unique strictly positive cyclic edge
+amplitudes \(b_i\) with \(a_i=b_{i-1}+b_i\), where \(b_i\) connects
+labels \(i,i+1\). Extend \(t_{i+N}=t_i+2\pi\) and \(b_{i+N}=b_i\). Put
+\(g_i=t_{i+1}-t_i>0\).
+
+\textbf{Theorem.} With universal constants, e.g. \[
+ c=\frac{\log 4}{32\pi},\qquad C=12\pi,
+\] one has the microscopic bound \[
+ \boxed{\quad b_i\le C e^{-c N g_i}\quad}
+ \tag{1}
+\] for every edge of every such spectrum. In particular for every
+\(0<\delta\le1\), if a label has \(p_j\ge\delta\), one of its
+\emph{actual adjacent} neighbors \(j'\) satisfies both \[
+ p_{j'}\ge\delta/4,\qquad
+ N g_{\{j,j'\}}\le c^{-1}\log(2C/\sqrt\delta),
+ \tag{2}
+\] where the gap in (2) is the corresponding forward cyclic edge length,
+including the wraparound edge. Thus if along the literal native tower
+the source Shannon entropy \(H_N=\sum_i p_i\log(1/p_i)\) is bounded by
+\(H_0\), there is an actual adjacent pair with both normalized
+reciprocal derivative masses at least \(e^{-H_0}/4\), and their unfolded
+gap (turn units \(Ng/(2\pi)\)) is bounded by the fixed constant
+\((2\pi c)^{-1}(\log(2C)+H_0/2)\). This strengthens the previously
+available adjacency conclusion from a merely vanishing angular gap to a
+bounded \textbf{unfolded} gap. It gives no lower bound on that gap, no
+positive fraction of such pairs and no native entropy asymptotic or BGS
+conclusion.
+
+\subsection{1. The signed edge function has an exact half-integer
+Fourier
+gap}\label{dirac-BGS-TRACE-2071-2-trace2071-microscopic-edge-transport-the-signed-edge-function-has-an-exact-half-integer-fourier-gap}
+
+For every integer \(k=0,\ldots,N-2\), finite Lagrange interpolation
+gives \[
+ \sum_{j=1}^N \frac{z_j^k}{P'(z_j)}=0 .
+ \tag{3}
+\] Indeed the left side is the coefficient of degree \(N-1\) in the
+interpolation polynomial of z\^{}k, which has smaller degree. On the
+chosen lifts, the factorization \[
+ z_j-z_l=2i e^{i(t_j+t_l)/2}\sin((t_j-t_l)/2)
+\] has alternating product sign \((-1)^{N-j}\) (negative factors are
+precisely \(l>j\)). Summing the exponents over \(l\ne j\), the phase of
+\(P'(z_j)\) is a common unit scalar times \((-1)^j\exp(i(N-2)t_j/2)\);
+all magnitudes give \(a_j\) up to their common normalization. Thus (3)
+is exactly \[
+ \sum_j (-1)^j a_j e^{i\ell t_j}=0,
+ \qquad
+ \ell=k-(N-2)/2,\quad k=0,\ldots,N-2 .
+ \tag{4}
+\] For odd N these \(\ell\) are the nonzero half-integer frequencies in
+the symmetric band \(|\ell|\le(N-2)/2\).
+
+Define a piecewise constant real signed edge function on the lifted line
+by \[
+ B(t)=(-1)^i b_i,\qquad t_i\le t<t_{i+1},\quad i\in\mathbb Z .
+\] Because N is odd, \(B(t+2\pi)=-B(t)\) exactly. Its jump at \(t_i\) is
+\((-1)^i b_i-(-1)^{i-1}b_{i-1}=(-1)^i a_i\). For any \(\ell\) in (4),
+integration by parts on an interval of length \(2\pi\) whose endpoints
+are not jumps therefore gives \[
+ 0=\sum_{\text{one period}}(-1)^i a_i e^{i\ell t_i}
+     =-i\ell\int_{\text{one period}} B(t)e^{i\ell t}\,dt .
+ \tag{5}
+\] The product \(B(t)e^{i\ell t}\) is periodic, since both factors
+change sign across \(2\pi\); the same is true of the jump evaluation
+signs times \(e^{i\ell t_i}\). Hence changing the cut does not change
+the integral or the sum, and the integration by parts has no boundary
+term. Equation (4) supplies the vanishing sum on the chosen original
+lift, and therefore on any period. Since \(\ell\ne0\), all the
+corresponding Fourier integrals in (5) vanish. The same holds for any
+finite linear combination of these half-frequency exponentials, with
+arbitrary centering. Also \(|B|\le1\), since
+\(b_i\le\min(a_i,a_{i+1})\le1\).
+
+\subsection{2. A positive bandlimited probe of one complete
+gap}\label{dirac-BGS-TRACE-2071-2-trace2071-microscopic-edge-transport-a-positive-bandlimited-probe-of-one-complete-gap}
+
+Fix a gap \(g=g_i\) and its real midpoint \(t_*=(t_i+t_{i+1})/2\). It
+has \(0<g<2\pi\). For \(L\ge2\) and \(m\ge1\) integers put \[
+ K(x)=\left(\frac{\sin(Lx/2)}{L\sin(x/2)}\right)^{2m}.
+\] It is a nonnegative real trigonometric polynomial, \(0\le K\le1\),
+with integer frequencies bounded in magnitude by \(m(L-1)\) (write the
+base ratio as the average of L symmetric exponentials, which may have
+half-integer frequencies if L is even, and raise to the even power). Its
+value at zero is one. If \(m(L-1)\le(N-3)/2\), the real probe
+\(\cos(x/2)K(x)\) fits the half-integer band in (5). In the centered cut
+\(-\pi<x\le\pi\) it is nonnegative, and \(B(t_*+x)\) is the constant
+\((-1)^i b_i\) throughout \(|x|<g/2\). Equation (5) therefore implies \[
+ b_i\int_{|x|<g/2}\cos(x/2)K(x)\,dx
+   \le \int_{g/2\le |x|\le\pi} K(x)\,dx ,
+ \tag{6}
+\] where we used \(|B|\le1\) and \(|\cos(x/2)|\le1\) outside. All
+integrations are ordinary Lebesgue integrals; jump endpoints have no
+effect.
+
+Choose specifically \[
+ L=\lceil 4\pi/g\rceil,\qquad
+ m=\left\lfloor\frac{N-3}{2(L-1)}\right\rfloor.
+ \tag{7}
+\] If \(Ng\ge32\pi\), then necessarily \(N\ge6\), \(L\ge3\), and because
+\(L-1<4\pi/g\) and \(N-3\ge N/2\), one has \[
+ m\ge Ng/(16\pi)-1\ge Ng/(32\pi)\ge1.
+\] Thus the required band inclusion holds. Moreover
+\(4\pi\le Lg<4\pi+g<6\pi\).
+
+On the tiny inner interval \(|x|\le1/(Lm)\), one has
+\(|Lx/2|\le1/(2m)\). The elementary sine Taylor inequality for that
+range gives \(\sin(Lx/2)/(Lx/2)\ge1-1/(24m^2)\); because
+\(0<\sin(x/2)/(x/2)\le1\), the chord ratio is at least this much.
+Bernoulli's inequality yields
+\(K(x)\ge(1-1/(24m^2))^{2m}\ge1-1/(12m)\ge11/12\). Also
+\(|x|\le1/(Lm)\le1/2\) so \(\cos(x/2)\ge\cos(1/4)>1/2\). The interval is
+inside the gap since \(Lg\ge4\pi\). Consequently \[
+ \int_{|x|<g/2}\cos(x/2)K(x)\,dx \ge 1/(2Lm).
+ \tag{8}
+\] This deliberately loose constant is uniform.
+
+On the opposite region \(g/2\le|x|\le\pi\), the elementary lower bound
+\(|\sin(x/2)|\ge|x|/\pi\) gives \[
+ \begin{split}
+ \int_{g/2\le|x|\le\pi}K(x)\,dx
+ &\le2(\pi/L)^{2m}\int_{g/2}^\infty x^{-2m}\,dx\\
+ &=\frac{g}{2m-1}\left(\frac{2\pi}{Lg}\right)^{2m}
+ \le\frac{g}{2m-1}\,4^{-m}.
+ \end{split}
+ \tag{9}
+\] The integrated power tail is essential here: using just a pointwise
+kernel bound on a full period would incur an extra N factor and produce
+only a logarithmically growing unfolded gap.
+
+Combine (6), (8), (9) and \(Lg<6\pi\), \(m/(2m-1)\le1\): \[
+ b_i\le \frac{2 L m g}{2m-1}4^{-m}
+       \le 12\pi\,4^{-m}
+       \le 12\pi\,\exp\!\left(-\frac{\log4}{32\pi}Ng\right).
+\] When \(Ng<32\pi\) the same estimate follows from the trivial
+\(b_i\le1\), since its right hand side is at least \(12\pi/4>1\). This
+proves (1) at all odd dimensions covered, without a hidden minimum-N
+assumption.
+
+\subsection{3. Native consequence and exact
+boundary}\label{dirac-BGS-TRACE-2071-2-trace2071-microscopic-edge-transport-native-consequence-and-exact-boundary}
+
+Since \(a_j=b_{j-1}+b_j\), at least one incident edge has
+\(b_i\ge a_j/2=\sqrt{p_j}/2\). Its other endpoint has amplitude
+\(a_{j'}\ge b_i\); hence \(p_{j'}\ge p_j/4\). Equation (1) then gives
+precisely (2). If \(H_N\le H_0\), use \(H_N\ge\log(1/\max_jp_j)\) to
+choose such a j with \(p_j\ge e^{-H_0}\). This proves the claimed actual
+heavy pair within bounded unfolded distance. More generally (1) gives
+the individual weighted gap inequality \[
+ p_j\le 2C^2\big(e^{-2cNg_{j-1}}+e^{-2cNg_j}\big).
+\] This remains a bound on inverse-secular-derivative concentration in
+terms of actual neighboring spacings, not a bound on the unweighted
+number or distribution of microscopic gaps. In particular arbitrarily
+small nonzero gaps are fully compatible with it. It is not a new
+form-factor estimate, a proof of entropic diffuseness or a microscopic
+universality discriminator. No nonnative replacement or extra native
+trace assumption is used in this lemma.
+
+\subsection{4. Sharp globally weighted reversible adjacent
+transport}\label{dirac-BGS-TRACE-2071-2-trace2071-microscopic-edge-transport-sharp-globally-weighted-reversible-adjacent-transport}
+
+Under the preceding notation, \(a_i=b_{i-1}+b_i\) and
+\(\sum_i a_i^2=1\), \(p_i=a_i^2\), with all \(b_i>0\). Define edge
+masses \[
+ w_i=b_i\min(a_i,a_{i+1}).
+\] There is a symmetric probability measure \(\gamma\) on ordered label
+pairs, supported on equal and adjacent labels, with \[
+ \gamma(i,i+1)=\gamma(i+1,i)=w_i,\qquad
+ \gamma(i,i)=p_i-w_{i-1}-w_i,
+ \tag{10}
+\] and all other entries zero. The diagonal is nonnegative because
+\(w_i\le b_i a_i\), \(w_{i-1}\le b_{i-1}a_i\), so the row sum is exactly
+\(p_i\). Symmetry gives both marginals equal to \(p\); this is a
+reversible one-step coupling of the original deterministic
+reciprocal-derivative probability weights.
+
+\textbf{Sharp off-diagonal bound.} Write \[
+ S=\sum_i b_i^2,\quad T=\sum_i b_i b_{i+1},\quad
+ M=\sum_i b_i\min(b_{i-1},b_{i+1}).
+\] Then \(\sum_i w_i=S+M\) and \(2(S+T)=1\) by normalization. At each
+vertex i choose the neighboring b of greater value, breaking ties
+arbitrarily. Let \(n_e\in\{0,1,2\}\) count how many of the endpoints
+choose a given edge \(e=(i,i+1)\). Each vertex's smaller-neighbor
+contribution appears in \(M\), so \(M=\sum_e(2-n_e)b_i b_{i+1}\) and \[
+ 2T-3M=\sum_e(3n_e-4)b_i b_{i+1}\le S.
+\] Only mutual-choice edges \(n_e=2\) have a positive summand; they form
+a matching since each vertex chooses at most one neighboring edge. Each
+such summand is \(2b_i b_{i+1}\le b_i^2+b_{i+1}^2\), and their sum is at
+most \(S\). All others are nonpositive. Thus \(S+3M\ge2T\), whence \[
+ \boxed{\quad\mathbb P_\gamma(i\ne j)=2(S+M)\ge2/3.\quad}
+ \tag{11}
+\] This is sharp: the fixed-dimensional symmetric three-node cluster of
+TRACE2071 has limiting \(p=(1/6,2/3,1/6,0,\ldots)\) up to cyclic order.
+For any coupling of this probability measure to itself supported on
+equal/adjacent labels (indeed even without the support restriction), a
+label with mass \(p_{\max}>1/2\) can leave with off-diagonal row mass at
+most \(1-p_{\max}\), by the other column marginals. The total
+off-diagonal mass is then at most \(2(1-p_{\max})\), tending to \(2/3\)
+along the cluster family. The construction above is therefore uniformly
+sharp, not an optimality assertion for each individual finite spectrum.
+
+\textbf{Actual microscopic displacement.} By (1),
+\(b_i\le C e^{-c N g_i}\) for the angle gap \(g_i\), and \(a_i\le1\) so
+\(w_i\le b_i\). Also \(w_i\le p_i\). Thus \[
+ c\sum_i w_i N g_i
+ \le \sum_i w_i\log(1/w_i)+(\log C)\sum_i w_i
+ \le H(p)+1/e+\tfrac12\log C .
+\] For the last inequality write
+\(w_i\log(1/w_i)=w_i\log(1/p_i)+w_i\log(p_i/w_i)\le p_i\log(1/p_i)+p_i/e\),
+using \(x\log(1/x)\le1/e\) on \(0<x\le1\) with \(x=w_i/p_i\). Since
+\(\sum_i w_i\le1/2\), the logarithmic constant follows. If displacement
+equals the forward cyclic edge length of an adjacent pair in either
+direction and zero on the diagonal, the coupling's mean displacement in
+unfolded radian units is exactly \(2\sum_i w_i N g_i\), bounded by \[
+ \boxed{\quad
+ \mathbb E_\gamma(N\,\mathrm{gap})\le
+ \frac2c\left(H(p)+\frac1e+\frac12\log C\right).
+ \quad}
+ \tag{12}
+\] In particular along the actual odd simple native tower, bounded
+inverse-derivative entropy forces the entire reversible off-diagonal
+\(p\)-weighted displacement law to be tight at the unfolded scale, with
+total off-diagonal probability at least \(2/3\). Markov's inequality
+controls its tail uniformly. This is stronger than existence of a single
+heavy nearby pair, but does not estimate \emph{unweighted} local level
+counts or actual entropy, and does not prove or disprove BGS. In the
+native application no randomization of the spectrum is introduced;
+\(\gamma\) is a mathematical probability measure on its deterministic
+ordered labels.
+\endgroup
+
+% Dirac proof source SHA256: 55ece19ddf315fe33cb2938ab2cbd83d53c913264c1e7ab434d0b4214ae8f989
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{The complete odd circular inverse problem and its volume law}
+\label{dirac-BGS-TRACE-2072-0-trace2072-odd-inverse-secular-coordinate-geometry}
+\textbf{BGS-TRACE-2072.} Let $N=2m+1\ge3$. Fix the positive cyclic labeling of a simple circular spectrum and quotient by common rotation, so that
+\[
+ \Omega=\{0=t_1<t_2<\cdots<t_N<2\pi\},\qquad
+ z_j=e^{it_j},\qquad P(z)=\prod_j(z-z_j).
+\]
+Define $A_j=|P'(z_j)|^{-1}/\sum_l|P'(z_l)|^{-1}$. On the edge simplex $\mathcal E=\{B_i>0,\ \sum_i B_i=1/2\}$, let $(LB)_i=B_{i-1}+B_i$ cyclically. The operator $L$ is invertible for odd $N$, since a cyclically alternating nullvector must vanish. Thus $\mathcal A=L\mathcal E$ is an open convex simplex in the sum-one hyperplane. Each $B_i$ is half the complete alternating sum of $A$ starting at $i+1$. Every odd contiguous alternating block in $\mathcal A$ is positive: its sum is the sum of its two boundary edge weights, twice one edge for a full block.
+
+\paragraph{Inverse theorem.} The map $\Omega\to\mathcal A$, $t\mapsto A$, is a real analytic diffeomorphism. Accordingly a positive ordered vector $p$ of sum one is a squared reciprocal secular derivative distribution if and only if $A_j=\sqrt{p_j}/\sum_l\sqrt{p_l}$ belongs to $\mathcal A$. All admissible vectors have exactly one realizing simple spectrum modulo common rotation for the stipulated cyclic labeling. This applies at every $N=41^n$, $n\ge1$, to the unmarked original $U_N=e^{iN10^{-80}A_N}M_N$ by the native simplicity input FM-008. The theorem does not evaluate these weights on the tower.
+
+\subsection{Local inverse and absence of interior boundary values}
+Let $C(t)$ be the real $(N-1)$-column of $\cos(\omega t),\sin(\omega t)$ for $\omega=1/2,3/2,\ldots,(N-2)/2$. The actual node amplitudes obey
+\begin{equation}
+ \sum_{j=1}^N (-1)^j A_j C(t_j)=0.
+ \label{dirac-BGS-TRACE-2072-0-eq:trace2072-moments}
+\end{equation}
+Indeed $1/P'(z_j)$ equals a common unit phase times $(-1)^j |P'(z_j)|^{-1} e^{-i(N-2)t_j/2}$ by factoring its chords. Now $\sum_j z_j^k/P'(z_j)=0$ for $0\le k\le N-2$ by comparing leading Lagrange coefficients. This gives \eqref{dirac-BGS-TRACE-2072-0-eq:trace2072-moments}. Any $s\le N-1$ distinct columns $C(t_j)$ are independent: replace each real pair of rows by its two complex exponential rows. Their sorted frequencies are all consecutive half-integers from $-(N-2)/2$ to $(N-2)/2$. Multiplying column $j$ by $e^{i(N-2)t_j/2}$ leaves ordinary Vandermonde powers $0,\ldots,N-2$, with a nonzero $s$-row initial minor. In particular the signed coefficient kernel for $N$ distinct nodes has dimension one.
+
+The map $t\mapsto A$ is analytic and takes values in $\mathcal A$ by TRACE-2071. For fixed $t_1=0$, consider \eqref{dirac-BGS-TRACE-2072-0-eq:trace2072-moments} as $N-1$ equations for the other angles, with normalized $A$ free. The angle Jacobian has columns $(-1)^jA_j C'(t_j)$ for $2\le j\le N$. Differentiation maps each frequency pair by a fixed invertible rotation and scaling by $\omega$. All the displayed columns are therefore independent by the Vandermonde computation. The analytic implicit function theorem supplies a local inverse. Any positive normalized solution on its recovered distinct nodes must be their actual $A$, by the one-dimensional kernel, so this is inversion in both directions.
+
+Suppose a sequence of configurations has amplitudes tending to an interior $A\in\mathcal A$. Pass to a subsequence in the closed gap simplex. If a collision occurs, there are $s\le N-1$ distinct limiting sites. Cut at a gap having positive limiting length, cyclically relabel, and rotate the first site after it to zero. Then the closing gap stays positive, all coincident clusters are contiguous, and \eqref{dirac-BGS-TRACE-2072-0-eq:trace2072-moments} holds for these coordinates as well. In the limit each cluster contributes its signed amplitude total multiplying a single column. Independence forces all cluster totals to vanish. Some cluster has odd size because $N$ is odd; its alternating total, up to sign, is a strictly positive boundary-edge sum in $\mathcal A$. This contradiction proves that the preimage sequence has an interior convergent subsequence. It also proves properness by applying the same argument over any compact target subset.
+
+The nonempty image is open by the local inverse and relatively closed by properness. Thus the connected target is the entire image. A proper local diffeomorphism is a covering here: fibers are compact discrete, hence finite; small disjoint inverse neighborhoods exhaust all preimages over a sufficiently small target neighborhood by properness. The connected domain and convex simply connected target give one sheet. The analytic local inverses patch globally.
+
+There is a separate degree calibration. For uniform $A$, let $w_j=(-1)^j e^{it_j/2}$. The odd power sums of these unit-modulus points vanish through order $N-2$ by \eqref{dirac-BGS-TRACE-2072-0-eq:trace2072-moments}. Newton identities imply that all those odd elementary symmetric functions vanish, since each Newton summand uses either an odd power sum or an earlier odd elementary coefficient. The unit-circle identity $e_{N-k}=e_N\overline{e_k}$ then kills all even coefficients $e_2,\ldots,e_{N-1}$. The monic polynomial of the $w_j$ has only leading and constant terms, so they form a rotated regular $N$-clock. Squaring preserves that clock since $N$ is odd. Conversely the clock has constant amplitudes. The uniform target fiber is thus a singleton, independently fixing the sheet count of the proper local inverse.
+\endgroup
+
+% Dirac proof source SHA256: c858528ac241b04c308d7ea9a0a5b65866bff1321de0c47447a980b9305bd53e
+\begingroup
+\setlength{\emergencystretch}{6em}
+\subsection{The exact global Jacobian}
+Write $M_j=(-1)^j C(t_j)$, $M=[M_2,\ldots,M_N]$ and $a=(A_2,\ldots,A_N)^{\mathsf T}$. Equation \eqref{dirac-BGS-TRACE-2072-0-eq:trace2072-moments} gives $M_1=-Ma/A_1$. For $F=\sum_jM_jA_j$ on the affine probability hyperplane, and $t=(t_2,\ldots,t_N)$ in tail coordinates,
+\[
+ D_aF=M(I+a\mathbf1^{\mathsf T}/A_1),\qquad
+ D_tF=R M\operatorname{diag}(a),\qquad
+ C_N:=\det R=\prod_{r=1}^m(r-1/2)^2.
+\]
+Here $R$ differentiates the frequency row pairs. The rank-one determinant formula gives $\det(D_aF)=\det(M)/A_1$. Thus implicit differentiation proves
+\begin{equation}
+ |\det D_t a|=C_N\prod_{i=1}^N A_i.
+ \label{dirac-BGS-TRACE-2072-1-eq:trace2072-jacobian}
+\end{equation}
+The gap variables $g_j=t_{j+1}-t_j$, $1\le j<N$, have unit triangular Jacobian. The full determinant of the odd-dimensional $L=I+\text{cyclic shift}$ is 2. In total-sum and tail coordinates its sum multiplier is 2, hence the induced affine tail determinant is 1. Therefore $|\det D_g B_{\rm tail}|=C_N\prod A_i$. With ordinary coordinate measure rather than hypersurface measure, the two volume identities are
+\begin{align*}
+ \int_{g_j>0,\ \sum_{j<N}g_j<2\pi}\prod_i A_i\, dg
+ &=\frac{2^{-(N-1)}}{(N-1)!\,C_N},\\
+ \int_{\mathcal E}\frac{dB_{\rm tail}}{\prod_i (B_{i-1}+B_i)}
+ &=\frac{(2\pi)^{N-1} C_N}{(N-1)!}
+ =\frac{\pi^{2m}}{4^m}\binom{2m}{m}.
+\end{align*}
+For log ratios $l_j=\log(A_j/A_1)$, $j\ge2$, the normalized exponential tail map has determinant $\prod_i A_i$, by applying the rank-one formula to $\operatorname{diag}(a)-aa^{\mathsf T}$. Hence $|\det D_t l|=C_N$ exactly. The admissible log region is unbounded (coalesce a pair relative to an outside node), yet its Euclidean volume is $C_N(2\pi)^{N-1}/(N-1)!$. Taking log ratios of $A_i^r/\sum A_k^r$, $r>0$, multiplies this Jacobian by $r^{N-1}$.
+
+\subsection{A finite hyperbolic-secant bridge for independent uniform phases}
+This is an exact reference law, not an ensemble replacing the physical map. Take $N$ independent Haar circle points, rotate one prespecified original label to zero and order the remaining points in the positive direction. Their tail angle density is $(N-1)!/(2\pi)^{N-1}$ on $\Omega$. By \eqref{dirac-BGS-TRACE-2072-1-eq:trace2072-jacobian} their $B$-density on $\mathcal E$ is proportional to $\prod_j(B_{j-1}+B_j)^{-1}$ with the preceding normalization. Equivalently their admissible log ratios $l$ are uniform in the indicated finite-volume region.
+
+Let $x_1=0$, $x_j=\log(B_j/B_1)$ for $j\ge2$, and write $c=\sum B=1/2$. Then $B_j=c e^{x_j}/\sum_l e^{x_l}$. The tail Jacobian is $\prod_j B_j/c$, by taking the determinant of $\operatorname{diag}(B_{\rm tail})-B_{\rm tail}B_{\rm tail}^{\mathsf T}/c$. Each edge sum is $2\sqrt{B_{j-1}B_j}\cosh((x_j-x_{j-1})/2)$, so after cancellation the tail $x$-density is proportional to
+\[
+ \prod_{j=1}^N k(x_j-x_{j-1}),\qquad k(s)=\frac1{2\cosh(s/2)},\qquad x_0=x_N.
+\]
+In other words, take $N$ independent increments of density $f=k/\pi$, condition their sum to be zero by density disintegration, and integrate the resulting cyclic bridge starting at $x_1=0$. The density in the $N-1$ free increments is $\prod_j f(s_j)/f^{*N}(0)$ with $s_N=-\sum_{j<N}s_j$; the normalizing convolution is strictly positive and finite. The normalized exponentials of the bridge give exactly the edge law above.
+
+For an independent normalization check, substitution $u=e^s$ and Euler beta/reflection with $a=1/2-i\xi$ give $\widehat k(\xi)=\pi/\cosh(\pi\xi)$ for the Fourier phase $e^{-i\xi s}$. Thus $k^{*N}(0)=\pi^{N-2}\mathrm{B}(1/2,N/2)/2$ by Fourier inversion and the substitution $v=\tanh(\pi\xi)$. The unnormalized edge-simplex integral equals $k^{*N}(0)/c$. At $N=2m+1$ and $c=1/2$ this gives precisely the second volume formula above.
+
+\subsection{Microscopic tangent conditioning at the clock, not a global metric bound}
+Take mean-zero angular tangents modulo rotation at the regular clock, and put $q_j=N\,\delta t_j/(2\pi)$ and $h_j=2N\,\delta B_j$. The clock cotangents have zero sum, so logarithmic differentiation, including the zero mean of the logarithmic derivatives over all rows, gives
+\[
+ N\delta A_j=\tfrac12\sum_{l\ne j}\cot(\pi(j-l)/N)\,\delta t_l
+ =\tfrac12(h_{j-1}+h_j).
+\]
+The unhalved cotangent convolution has Fourier symbol $c_k=-i(N-2k)$ at $1\le k<N$ for the convention $e^{-2\pi ikj/N}$. Indeed $c_0=0$ and multiplying $i(z+1)/(z-1)$ by $z^{-1}-1$ gives $-i(1+z^{-1})$. Summing at the nonidentity $N$th roots gives $c_1=-i(N-2)$ and $c_k-c_{k-1}=2i$ for $2\le k<N$. Consequently the absolute Fourier multiplier from $h$ to the unfolded $q$ is $\sin(\pi x/2)/(\pi x)$, $x=|1-2k/N|$. Its range lies in $[1/\pi,1/2]$. Parseval gives
+\[
+ \pi^{-1}\|h\|_2\le \|q\|_2\le \tfrac12\|h\|_2,
+\]
+uniformly over odd dimensions at this one tangent. It does not bound the inverse globally. Even dimensions differ: at $N=4$, the antipodal rectangle $\{1,-1,e^{it},-e^{it}\}$ has constant derivative modulus $2|1-e^{2it}|$ at every root. Varying $0<t<\pi/2$ keeps normalized amplitudes fixed with inequivalent spectra. No even-dimensional inversion, physical inverse-amplitude law, deterministic Heisenberg plateau, or weak Sine$_2$ follows here.
+\endgroup

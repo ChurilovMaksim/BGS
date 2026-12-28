@@ -1,5 +1,7 @@
 # BGS research brief
 
+28 December Dirac inverse-secular coordinate wave: Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport; Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
 28 December Dirac deterministic reciprocal-weight rigidity wave: Universal diffuse-limit rotation-orbit rigidity and uniform finite-observable separation for deterministic reciprocal-exponential measures; All fixed reciprocal-Gamma shape parameters: diffuse-limit rigidity and pure atomicity below shape one, with finite reference separation. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
 
 28 December Dirac deterministic OPUC wave: Sharp half-prefix identifiability of rotated fixed spectral shapes and exact OPUC filtration obstruction; Native fixed-prefix Verblunsky Gaussian limit and deterministic inverse-secular entropy concentration with full complex mirror duality. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.

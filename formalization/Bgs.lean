@@ -1086,3 +1086,7 @@ import Bgs.FixedShapeSharpPrefixFinite
 import Bgs.NativeCmvAuxiliaryFinite
 import Bgs.InverseExponentialDiffuseRigidityFinite
 import Bgs.ReciprocalGammaRigidityFinite
+import Bgs.InverseSecularAlternatingFinite
+import Bgs.PositiveEdgeLocalizationFinite
+import Bgs.ReversibleReciprocalTransportFinite
+import Bgs.OddSecularInverseCoordinatesFinite

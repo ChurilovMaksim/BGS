@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "978ef2682cf28ec29a079622bd5b681bd0548d77549107156b454ee29b7e6088",
+  "registry_sha256": "744aee57c4ccac9c864868b6506a72b720f020b069a486fbc53eb538f40c48cb",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2007,
-    "claim_sources": 1766,
-    "claims_with_prose_locator": 1866,
+    "claims": 2009,
+    "claim_sources": 1768,
+    "claims_with_prose_locator": 1868,
     "claims_with_primary_source_breadcrumb": 731,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2002,
+    "claims_with_either_locator": 2004,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2404,
-    "topic_paths_without_direct_registered_claim": 649
+    "maintained_topic_paths": 2409,
+    "topic_paths_without_direct_registered_claim": 652
   },
   "claims": [
     {
@@ -2376,6 +2376,18 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 131544
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131953
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132066
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132318
         },
         {
           "tex": "unified_sections/actual_seven_primary_commutant.tex",
@@ -90525,6 +90537,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 131902
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131953
         }
       ],
       "primary_source_locators": [],
@@ -90612,6 +90628,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 131908
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131953
         }
       ],
       "primary_source_locators": [],
@@ -90705,6 +90725,205 @@
         "formalization/Bgs/ReciprocalGammaRigidityFinite.lean"
       ],
       "registered_boundary": "For any fixed Gamma shape a>1 and arbitrary deterministic arrays, maximal input weight vanishing gives deterministic weighted-measure concentration (uniform by finite mean truncation); otherwise tight denominator and input max establish atom a.s. on subsequences. For 0<a<1, scale A=(sum p_i^a)^{1/a}; reciprocal-Gamma power tails give uniform max/denominator control and small labeled mass ≤C s^{1-a}; finite-K concentration and closed-set limits prove every weak law limit is pure atomic a.s., incl repeated sites. Uniform fixed-observable separation vs diffuse reference with nondegenerate |m1|² for a≥1; single Fejér-square observable vs any diffuse reference for a<1. β=2a≥2 reversed circular-beta normalized subcritical/critical GMC reference excluded for deterministic support + symmetric Dirichlet weights/rotation; β<2 atomic reference compatible, not identified/excluded. No BGS microscopic disproof or native trace estimate.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2071",
+      "state": "proved",
+      "title": "Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport",
+      "source": "mathematics/fixed-map/inverse_secular_alternating_blocks_and_sharp_renyi.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131947
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131948
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131980
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131987
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131997
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131999
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132001
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132017
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132019
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132041
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132062
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132064
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132106
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132150
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132215
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132234
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132328
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-FM-013",
+        "BGS-TRACE-2068"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_inverse_secular_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-independent-review.md",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-python-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-lean-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-PositiveEdgeLocalizationFinite-lean-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-ReversibleReciprocalTransportFinite-lean-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_2071_fundamental-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_2071_independent_quantum-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_inverse_secular_clock_addendum-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_native_positive_edge_microscopic_gap_finite-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_edge_localization_independent_spectral-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_reciprocal_derivative_reversible_microscopic_transport-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_inverse_secular_alternating_finite.py",
+        "computations/verification/verify_2071_fundamental.py",
+        "computations/verification/verify_2071_independent_quantum.py",
+        "computations/verification/verify_inverse_secular_clock_addendum.py",
+        "computations/verification/verify_native_positive_edge_microscopic_gap_finite.py",
+        "computations/verification/verify_edge_localization_independent_spectral.py",
+        "computations/verification/verify_reciprocal_derivative_reversible_microscopic_transport.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/InverseSecularAlternatingFinite.lean",
+        "formalization/Bgs/PositiveEdgeLocalizationFinite.lean",
+        "formalization/Bgs/ReversibleReciprocalTransportFinite.lean"
+      ],
+      "registered_boundary": "For every simple circle spectrum in positive cyclic order, reciprocal amplitudes satisfy strictly positive odd consecutive alternating sums, positive adjacent edge representation (unique for odd N; one-dimensional interval for even), even full alternating balance; sharp pmax≤2/3, purity≤1/2, sharp Rényi power sums for every q>0 with limits by two/three-node coalescence; sharp independent-set p mass ≤2/3. Cardinal interpolation adjacent lower bound and exact quasiuniform clock-plus-midpoint comparator (bounded H and canonical V→0, explicitly nonnative). Actual odd N bandlimited localization of positive edges b_i≤12π exp(−log4·N g_i/(32π)), comparable heavy neighboring pair, exact reversible p-weighted neighbor transport with sharp transition mass≥2/3 and entropy-weighted unfolded expected distance O(H+1). Native simple 41-tower applicability, no native H growth, unweighted local law, V_N or BGS.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2072",
+      "state": "proved",
+      "title": "Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge",
+      "source": "mathematics/fixed-map/odd_secular_inverse_coordinate_diffeomorphism.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132310
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132311
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132324
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132326
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132328
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132330
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132334
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132341
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132350
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 132363
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-2071"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_inverse_secular_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-independent-review.md",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-python-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-lean-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_fundamental-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_independent_quantum-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_bridge_fundamental-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_logratio_fundamental-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_companion_independent_quantum-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_odd_secular_inverse_coordinates_finite.py",
+        "computations/verification/verify_2072_fundamental.py",
+        "computations/verification/verify_2072_independent_quantum.py",
+        "computations/verification/verify_2072_bridge_fundamental.py",
+        "computations/verification/verify_2072_logratio_fundamental.py",
+        "computations/verification/verify_2072_companion_independent_quantum.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OddSecularInverseCoordinatesFinite.lean"
+      ],
+      "registered_boundary": "Every fixed odd N≥3 labelled ordered simple circular spectrum up to common rotation is analytically diffeomorphic to the open positive adjacent-edge simplex of normalized reciprocal derivative amplitudes, equivalently normalized squared amplitudes. Signed half-integer Vandermonde equations give local inverse and boundary-cluster properness; global bijection by covering/clock calibration. Exact absolute Jacobian C_N product A_j in normalized amplitude/edge charts, constant C_N in log ratios, finite log-region volume; exact iid uniform-circle reference induced by hyperbolic-secant increment bridge and projective normalization, independently evaluated via convolution. Uniform microscopic tangent singular values [1/pi,1/2] at clock ONLY (not global metric bound); even rectangle noninjectivity. Actual simple odd 41 tower covered but no law of native coordinate sequence, entropy divergence, gap distribution, canonical V_N or BGS.",
       "closure_condition": null
     }
   ],
@@ -93755,6 +93974,22 @@
     },
     {
       "source": "mathematics/fixed-map/intermediate_return_operator.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/inverse_secular_alternating_blocks_and_sharp_renyi.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2071"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/inverse_secular_interpolation_and_clock_comparator.md",
       "topics": [
         "fixed-map"
       ],
@@ -100261,6 +100496,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_reciprocal_positive_edge_microscopic_transport.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_reference_product_aspect_cancellation_coboundary_criterion.md",
       "topics": [
         "fixed-map"
@@ -102082,6 +102324,22 @@
     },
     {
       "source": "mathematics/fixed-map/odd_sector_count_combination.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/odd_secular_inverse_coordinate_diffeomorphism.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2072"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/odd_secular_inverse_jacobian_bridge_tangent.md",
       "topics": [
         "fixed-map"
       ],

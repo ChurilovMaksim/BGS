@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+28 December Dirac inverse-secular coordinate wave: Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport; Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
 28 December Dirac deterministic reciprocal-weight rigidity wave: Universal diffuse-limit rotation-orbit rigidity and uniform finite-observable separation for deterministic reciprocal-exponential measures; All fixed reciprocal-Gamma shape parameters: diffuse-limit rigidity and pure atomicity below shape one, with finite reference separation. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
 
 28 December Dirac deterministic OPUC wave: Sharp half-prefix identifiability of rotated fixed spectral shapes and exact OPUC filtration obstruction; Native fixed-prefix Verblunsky Gaussian limit and deterministic inverse-secular entropy concentration with full complex mirror duality. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
@@ -1251,7 +1253,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2007 registered claims: 1936 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2009 registered claims: 1938 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1418,7 +1420,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1897 claims)
+### TRACE family (1899 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3319,5 +3321,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2068` | **PROVED** | Native fixed-prefix Verblunsky Gaussian limit and deterministic inverse-secular entropy concentration with full complex mirror duality |
 | `BGS-TRACE-2069` | **PROVED** | Universal diffuse-limit rotation-orbit rigidity and uniform finite-observable separation for deterministic reciprocal-exponential measures |
 | `BGS-TRACE-2070` | **PROVED** | All fixed reciprocal-Gamma shape parameters: diffuse-limit rigidity and pure atomicity below shape one, with finite reference separation |
+| `BGS-TRACE-2071` | **PROVED** | Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport |
+| `BGS-TRACE-2072` | **PROVED** | Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

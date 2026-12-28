@@ -61815,6 +61815,98 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2071",
+      "title": "Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/inverse_secular_alternating_blocks_and_sharp_renyi.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-FM-013",
+        "BGS-TRACE-2068"
+      ],
+      "dependency_scope": "General finite simple circle spectra; actual native simplicity and fixed-clock/macroscopic statements only through exact inherited FM008/FM013. Explicit finite kernels and classical identities, no stochastic replacement or native microscopic law.",
+      "evidence": [
+        "evidence/research/dirac_inverse_secular_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-independent-review.md",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-python-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-lean-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-PositiveEdgeLocalizationFinite-lean-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-ReversibleReciprocalTransportFinite-lean-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_2071_fundamental-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_2071_independent_quantum-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_inverse_secular_clock_addendum-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_native_positive_edge_microscopic_gap_finite-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_edge_localization_independent_spectral-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_reciprocal_derivative_reversible_microscopic_transport-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_inverse_secular_alternating_finite.py",
+        "computations/verification/verify_2071_fundamental.py",
+        "computations/verification/verify_2071_independent_quantum.py",
+        "computations/verification/verify_inverse_secular_clock_addendum.py",
+        "computations/verification/verify_native_positive_edge_microscopic_gap_finite.py",
+        "computations/verification/verify_edge_localization_independent_spectral.py",
+        "computations/verification/verify_reciprocal_derivative_reversible_microscopic_transport.py"
+      ],
+      "boundary": "For every simple circle spectrum in positive cyclic order, reciprocal amplitudes satisfy strictly positive odd consecutive alternating sums, positive adjacent edge representation (unique for odd N; one-dimensional interval for even), even full alternating balance; sharp pmax≤2/3, purity≤1/2, sharp Rényi power sums for every q>0 with limits by two/three-node coalescence; sharp independent-set p mass ≤2/3. Cardinal interpolation adjacent lower bound and exact quasiuniform clock-plus-midpoint comparator (bounded H and canonical V→0, explicitly nonnative). Actual odd N bandlimited localization of positive edges b_i≤12π exp(−log4·N g_i/(32π)), comparable heavy neighboring pair, exact reversible p-weighted neighbor transport with sharp transition mass≥2/3 and entropy-weighted unfolded expected distance O(H+1). Native simple 41-tower applicability, no native H growth, unweighted local law, V_N or BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/InverseSecularAlternatingFinite.lean",
+        "formalization/Bgs/PositiveEdgeLocalizationFinite.lean",
+        "formalization/Bgs/ReversibleReciprocalTransportFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/inverse_secular_interpolation_and_clock_comparator.md",
+        "mathematics/fixed-map/native_reciprocal_positive_edge_microscopic_transport.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2072",
+      "title": "Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/odd_secular_inverse_coordinate_diffeomorphism.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-2071"
+      ],
+      "dependency_scope": "General finite simple circle spectra; actual native simplicity and fixed-clock/macroscopic statements only through exact inherited FM008/FM013. Explicit finite kernels and classical identities, no stochastic replacement or native microscopic law.",
+      "evidence": [
+        "evidence/research/dirac_inverse_secular_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-independent-review.md",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-python-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-lean-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_fundamental-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_independent_quantum-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_bridge_fundamental-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_logratio_fundamental-replay.txt",
+        "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_companion_independent_quantum-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_odd_secular_inverse_coordinates_finite.py",
+        "computations/verification/verify_2072_fundamental.py",
+        "computations/verification/verify_2072_independent_quantum.py",
+        "computations/verification/verify_2072_bridge_fundamental.py",
+        "computations/verification/verify_2072_logratio_fundamental.py",
+        "computations/verification/verify_2072_companion_independent_quantum.py"
+      ],
+      "boundary": "Every fixed odd N≥3 labelled ordered simple circular spectrum up to common rotation is analytically diffeomorphic to the open positive adjacent-edge simplex of normalized reciprocal derivative amplitudes, equivalently normalized squared amplitudes. Signed half-integer Vandermonde equations give local inverse and boundary-cluster properness; global bijection by covering/clock calibration. Exact absolute Jacobian C_N product A_j in normalized amplitude/edge charts, constant C_N in log ratios, finite log-region volume; exact iid uniform-circle reference induced by hyperbolic-secant increment bridge and projective normalization, independently evaluated via convolution. Uniform microscopic tangent singular values [1/pi,1/2] at clock ONLY (not global metric bound); even rectangle noninjectivity. Actual simple odd 41 tower covered but no law of native coordinate sequence, entropy divergence, gap distribution, canonical V_N or BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/OddSecularInverseCoordinatesFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/odd_secular_inverse_jacobian_bridge_tangent.md"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

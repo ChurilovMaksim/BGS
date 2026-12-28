@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2404 maintained proof notes; 10 topic views; 2007 core claim IDs.**
+**2409 maintained proof notes; 10 topic views; 2009 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1936 |
+| proved | 1938 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2202 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2207 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -376,6 +376,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact sector transfer under integral intertwiners](../mathematics/fixed-map/integral_intertwiner_sector_transfer_20261129.md) | Consult proof and full ledger |
 | [Phase-averaged form factor and classical symmetry defects](../mathematics/fixed-map/interaction_phase_form_factor.md) | `BGS-TRACE-126` (proved) |
 | [Intermediate-old-layer rotated returns: exact operator and obstruction](../mathematics/fixed-map/intermediate_return_operator.md) | Consult proof and full ledger |
+| [Strict alternating-block positivity, adjacent-edge transport and sharp Renyi bounds for the actual inverse secular derivatives](../mathematics/fixed-map/inverse_secular_alternating_blocks_and_sharp_renyi.md) | `BGS-TRACE-2071` (proved) |
+| [Sharp bracketing-cardinal inequality and a regular-gap entropy obstruction](../mathematics/fixed-map/inverse_secular_interpolation_and_clock_comparator.md) | Consult proof and full ledger |
 | [Signed spectral cycles of isolated one-clock overlaps](../mathematics/fixed-map/isolated_signed_spectral_cycles.md) | Consult proof and full ledger |
 | [Isolated transverse shared edges at Heisenberg time](../mathematics/fixed-map/isolated_transverse_shared_edges.md) | Consult proof and full ledger |
 | [Universal conditional Jacobi law and expanding empty halo for overcrowded bandlimited determinantal processes](../mathematics/fixed-map/jacobi_overcrowding_halo.md) | `BGS-TRACE-1885` (proved) |
@@ -1106,6 +1108,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual raw offset-record ℓ² mass law: positive mass one and balanced real/imaginary energy outside the exact zero record](../mathematics/fixed-map/native_raw_offset_record_positive_signed_mass_law.md) | `BGS-TRACE-1934` (proved) |
 | [Native raw signed-reversal macroblock classification and canonical sign-distinct reduction](../mathematics/fixed-map/native_raw_sign_distinct_macroblock_reduction.md) | `BGS-TRACE-1938` (proved) |
 | [Geometrically weighted first exit and a logarithmic padded gate for every real moving one-copy Weyl aperture](../mathematics/fixed-map/native_real_moving_aperture_excursion_loss.md) | `BGS-TRACE-1700` (proved) |
+| [Microscopic positive-edge localization and sharp reversible reciprocal-derivative transport](../mathematics/fixed-map/native_reciprocal_positive_edge_microscopic_transport.md) | Consult proof and full ledger |
 | [Exact fixed-joining reference cancellation coboundary criterion](../mathematics/fixed-map/native_reference_product_aspect_cancellation_coboundary_criterion.md) | `BGS-TRACE-1436` (proved) |
 | [Exponentially many extensively unequal native occupation profiles with arbitrarily small genuine action-phase differences](../mathematics/fixed-map/native_regular_action_extensive_prouhet_phase_resonance.md) | `BGS-TRACE-2065` (proved) |
 | [Regular microscopic energy-bin count and complete once-counted hybrid near-rotation union](../mathematics/fixed-map/native_regular_planck_energy_count_hybrid_near_rotation_union.md) | `BGS-TRACE-1406` (proved) |
@@ -1313,6 +1316,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Second-order splitting of the deepest odd-depth core](../mathematics/fixed-map/odd_oldform_second_jet.md) | Consult proof and full ledger |
 | [The local and nearest-neighbor limits on every odd prime tower](../mathematics/fixed-map/odd_prime_tower_local_law_20261130.md) | Consult proof and full ledger |
 | [Combining the odd newest sector and residual-125 core](../mathematics/fixed-map/odd_sector_count_combination.md) | Consult proof and full ledger |
+| [Complete inverse theorem for the cyclically ordered inverse secular amplitudes in every odd dimension](../mathematics/fixed-map/odd_secular_inverse_coordinate_diffeomorphism.md) | `BGS-TRACE-2072` (proved) |
+| [Exact Jacobian, independent uniform-phase bridge, and uniform microscopic tangent conditioning](../mathematics/fixed-map/odd_secular_inverse_jacobian_bridge_tangent.md) | Consult proof and full ledger |
 | [Off-diagonal digit alphabets: an exact parity classification](../mathematics/fixed-map/offdiagonal_digit_fup.md) | `BGS-FUP-001` (proved) |
 | [Strategy note: the signed off-diagonal sum](../mathematics/fixed-map/offdiagonal_strategy.md) | Consult proof and full ledger |
 | [The complete oldform tower and its zero first-order blocks](../mathematics/fixed-map/oldform_tower_compression.md) | Consult proof and full ledger |
