@@ -1,0 +1,164 @@
+{
+  "claim": "BGS-TRACE-2129",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "Two actual native winding anchors detect an integral topological obstruction to arbitrary nontrivial product factorizations and their partial swaps. A larger physical winding scale amplifies the obstruction to a lower bound for the number of singular discrepancies. Operator norm, singular-rank and normalized Hilbert–Schmidt conclusions are distinct. These results rule out the stated tensor-product mechanisms, not all high-rank balanced modes or the canonical BGS conjecture.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_two_anchor_bott_obstruction_to_all_partial_tensor_swaps.md",
+      "sha256": "9224132a45b2a28dd3c65619a08b23ef4de617719321d18db1aeddf524e21563"
+    },
+    {
+      "path": "mathematics/fixed-map/native_amplified_bott_flux_rank_escape_for_true_tensor_factors.md",
+      "sha256": "8b82c014d41a1404e0bdd76dd7737a8f37fe85281e5cefd5d699f2b9481bf112"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_native_bott_factor_rank_and_clutching.py",
+      "sha256": "0307c24bc3015d94f813ecc4a4e04cadd9c96247ccf2002bd9a31d4248b990d0",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"actual_literal_huge_level\": {\"N\": \"41^40\", \"equal_factor_side\": \"41^20\", \"integer_Bott_flux\": \"90083891478210464751514923032400\", \"operator_index_gaussian_or_asymptotic_bound_not_needed_at_this_finite_level\": true, \"rigorously_certified_macroscopic_bad_directions_some_sliding_label_at_least\": \"225209728695526161878787307581\"}, \"checks\": {\"Hermitian_Cayley_rank_cumulative_law_all_internal_cuts\": 6279, \"certified_literal_41_to_40_many_direction_flux_without_asymptotic_onset\": 1, \"dual_Bloch_determinant_line_two_edge_turns_and_ordering_cover\": 16, \"explicit_literal_nonzero_coupling_high_flux_index_via_all_fibre_short_leaf_exact_Duhamel\": 3159, \"integrated_angle_transfer_no_cut_continuity_assumption\": 69, \"joint_integer_determinant_precondition\": 378, \"native_radix_carry_exception_set_exact_size\": 4, \"negative_individual_commutator_determinants_not_necessarily_one\": 9, \"nontrivial_factor_Bott_residue_and_degree_two_cover\": 3160, \"op_norm_local_subalgebra_conditional_expectation_swapping_correct_first_factor\": 24, \"partial_swap_full_projective_HS_schmidt_and_flat_projective_phase\": 24, \"robust_all_factor_commutator_lifts_with_majority_and_branch_outliers\": 378, \"true_prime_power_unit_index_and_balanced_gcd_area_lattice\": 3160, \"unit_flux_exact_product_index_divisibility_despite_reciprocal_factor_scalars\": 78, \"unordered_partial_swap_normalizer_det_product_character\": 12}, \"scope\": \"Actual nonzero tau, exact integer lattice, Cayley rank/majority and unordered tensor algebra, normalized partial-swap HS vs op. Not a fixed-winding spectral-statistics computation.\", \"sources\": {\"native_amplified_bott_flux_rank_escape_for_true_tensor_factors.md\": \"8b82c014d41a1404e0bdd76dd7737a8f37fe85281e5cefd5d699f2b9481bf112\", \"native_two_anchor_bott_obstruction_to_all_partial_tensor_swaps.md\": \"9224132a45b2a28dd3c65619a08b23ef4de617719321d18db1aeddf524e21563\", \"native_unordered_tensor_normalizer_and_bloch_clutching_obstruction.md\": \"f3d06918b81465c845cfc17861a41b438b77bcc7b0de0dd2862f1557fd0f3720\"}}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "5d005fb879bf38dbda7d35a843fc48b65a0461b7975b27fbf317cdbbe3b6d5ab",
+          "output_bytes": 2013
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_independent_native_bott_flux_rank_escape.py",
+      "sha256": "3cfa543cb78fbef21a89edfe94f1abb16b64151a44d0f8601ced127828774634",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"counts\": {\"all_threshold_rank_interlacing\": 2640, \"angle_sum_integrated_count_bound\": 96, \"bare_physical_weyl_commutator_exact\": 64, \"cayley_rank_resolvent_identity\": 96, \"determinant_one_cut_sum_integral\": 420, \"exact_majority_real_sum_no_wrap\": 200896, \"exact_product_swap_fixed\": 24, \"exact_tensor_divisibility_with_exceptions\": 66, \"exceptional_pair_count_3q\": 66, \"half_divisor_amplified_flux_exact\": 5, \"majority_anchor_common_real_lift\": 66, \"outside_small_arc_exception_cap\": 96, \"quarter_power_winding_coordinates\": 5, \"sliding_triple_interior_fraction\": 10, \"true_normalized_partial_swap_defect\": 48, \"two_copy_partial_swap_true_schmidt_purity\": 48}, \"exact_proof_sha256\": [\"9224132a45b2a28dd3c65619a08b23ef4de617719321d18db1aeddf524e21563\", \"8b82c014d41a1404e0bdd76dd7737a8f37fe85281e5cefd5d699f2b9481bf112\"], \"scope\": \"bare physical finite Weyl phases; exact rational majority lifts and determinant; finite arbitrary unitary rank/Cayley and Schmidt swap fixtures, not a numerical native asymptotic\"}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "9b89805957494b510425135d5c46504dd8dac4bce5f9d67a0bd76289651f5a8e",
+          "output_bytes": 1014
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_native_bott_rank_independent.py",
+      "sha256": "2c905f54f33ea533ada030eaa66908b902e28ea61bf082997e8a7b0bff2bfe0f",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": true,
+      "stdout": "PASS independent exact tensor angle grids 770 of which genuine majority case 186 ; Cayley rank perturbations 180\nPASS actual tower integer flux labels 33 sliding triples 33 radix carry/cocycle 9 ; operator-Schmidt swap checks 60 Fejer exact multipliers 2074\nAll scoped checks only: no numerical extrapolation of nonzero-tau mesoscopic homotopy or balanced full gap\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "22fd6fe06301fc917b407d9f98184794b3e0d1ffe9d082abad925b4403f31577",
+          "output_bytes": 365
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeBottTensorFluxRankFinite.lean",
+      "sha256": "6688f55b80fffcd8b2a7f6a6a6ad8d288c132afcb3c23e835b456b66a4580106",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 133808,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

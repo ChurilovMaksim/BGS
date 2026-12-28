@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2549 maintained proof notes; 10 topic views; 2065 core claim IDs.**
+**2556 maintained proof notes; 10 topic views; 2068 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1994 |
+| proved | 1997 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2347 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2354 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -604,6 +604,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [All transverse shifts in the seven fixed carrier windows of eight vertical rails](../mathematics/fixed-map/native_all_vertical_carrier_windows_c4_reduction.md) | `BGS-TRACE-1031` (proved) |
 | [Full-winding continuum stationary roots of the literal torus return](../mathematics/fixed-map/native_all_winding_poisson_stationary_roots_and_cyclic_diagonal.md) | Consult proof and full ledger |
 | [Amenable coupling jets give complete strong convergence; free moments can still have unbounded outlier count](../mathematics/fixed-map/native_amenable_jet_strong_norm_limit.md) | `BGS-TRACE-2032` (proved) |
+| [Amplified native winding flux forces many bad singular directions for every tensor splitting](../mathematics/fixed-map/native_amplified_bott_flux_rank_escape_for_true_tensor_factors.md) | Consult proof and full ledger |
 | [Analytic joint-track sewing and full hard-aperture cancellation of macroscopic primitive insertion loops](../mathematics/fixed-map/native_analytic_joint_track_gaussian_sewing.md) | `BGS-TRACE-1489` (proved) |
 | [Global C¹ cohomology from analytic homoclinic transition rigidity at the native map](../mathematics/fixed-map/native_analytic_rational_action_global_C1_cohomology.md) | `BGS-TRACE-1245` (proved) |
 | [Analytic local cohomology and full homoclinic transition-germ rigidity from the arithmetic action constraint](../mathematics/fixed-map/native_analytic_rational_action_local_cohomology.md) | `BGS-TRACE-1244` (proved) |
@@ -655,6 +656,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact logarithmic escape for the mixed-sign broad proper-period seam by arithmetic phase circulation](../mathematics/fixed-map/native_broad_difference_phase_circulation_escape.md) | `BGS-TRACE-2041` (proved) |
 | [A fixed Wiener-cost obstruction to replacing the exact broad difference seam by independent narrow affine or positive soft cutoffs](../mathematics/fixed-map/native_broad_difference_plateau_wiener_cost_barrier.md) | `BGS-TRACE-1983` (proved) |
 | [Explicit nonpair period-four trapped orbit and polynomial-rank broad Green quasimodes outside the microscopic channel](../mathematics/fixed-map/native_broad_green_nonpair_period4_micro_avoiding_pseudospectrum.md) | `BGS-TRACE-1286` (proved) |
+| [Actual whole-bundle long-leaf parallel sections from a near-extremal broad holonomy comparison](../mathematics/fixed-map/native_broad_holonomy_long_leaf_parallel_sections.md) | Consult proof and full ledger |
 | [The native canonical kick tangent is nonzero at nonzero algebraic coupling](../mathematics/fixed-map/native_canonical_kick_tangent.md) | `BGS-TRACE-969` (proved) |
 | [Signed mass of the full physical eigenphase sum, and failure of stable short-clock majorization](../mathematics/fixed-map/native_canonical_signed_gap_mass_and_short_clock_majorant_barrier.md) | Consult proof and full ledger |
 | [The same mixed Cayley transport through every super-inverse-dimension coupling scale](../mathematics/fixed-map/native_causal_cayley_bridge_across_coupling_jets.md) | Consult proof and full ledger |
@@ -798,6 +800,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual exact stationary quantum norm gap and occupancy-free near-pair classical rigidity](../mathematics/fixed-map/native_exact_stationary_collective_root_gap_and_quantitative_near_pair_rigidity.md) | `BGS-TRACE-1296` (proved) |
 | [A uniform one-step quantum norm gap for every exact total Weyl character](../mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md) | `BGS-TRACE-2048` (proved) |
 | [Exact-unitary logarithmic native quasimodes with positive nonpair mass and low entropy](../mathematics/fixed-map/native_exact_unitary_logarithmic_positive_nonpair_entropy.md) | Consult proof and full ledger |
+| [Complete signed deletion of extensively low-hit long primitive singleton shores in the literal W6 germ](../mathematics/fixed-map/native_exact_w6_analytic_low_hit_shore_deletion_v2.md) | Consult proof and full ledger |
 | [Exact native W6 primitive determinant product and evaluated all-degree matched ratio kernel](../mathematics/fixed-map/native_exact_w6_primitive_matched_determinant_ratio.md) | `BGS-TRACE-1208` (proved) |
 | [Exact mixed-action caustic classification and independent all-clock thin echo mechanism](../mathematics/fixed-map/native_explicit_caustic_fibres_and_all_clock_thin_echo_transfer.md) | `BGS-TRACE-1346` (proved) |
 | [Explicit iterated-logarithmic growing-lag signed recurrence for native affine and vertex families](../mathematics/fixed-map/native_explicit_growing_lag_signed_recurrence.md) | `BGS-TRACE-1473` (proved) |
@@ -1300,6 +1303,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native triangular W6 ratio: unrestricted double and higher unequal multiplicities; only short single-imbalance budget](../mathematics/fixed-map/native_triangular_unrestricted_double_imbalance_deletion.md) | `BGS-TRACE-1217` (proved) |
 | [Linear near-rotation neighborhoods in the true no-common dictionaries](../mathematics/fixed-map/native_true_no_common_near_rotation.md) | `BGS-TRACE-1041` (proved) |
 | [Terminally twisted paired returns and complete common-prefix removal](../mathematics/fixed-map/native_twisted_paired_returns.md) | `BGS-TRACE-988` (proved) |
+| [A unit of native Bott flux obstructs every moving tensor-product factor and its partial swap](../mathematics/fixed-map/native_two_anchor_bott_obstruction_to_all_partial_tensor_swaps.md) | Consult proof and full ledger |
 | [Exact same-endpoint two-color winding panels and the high-tensor bridge frame potential](../mathematics/fixed-map/native_two_color_winding_panel_high_frame.md) | `BGS-TRACE-1559` (proved) |
 | [Actual two-translation defect at typical long separations](../mathematics/fixed-map/native_two_defect_temporal_factorization.md) | `BGS-TRACE-1088` (proved) |
 | [Actual two-kick word: all 784 fold/cusp charts and nuclear charge gain](../mathematics/fixed-map/native_two_kick_cusp_and_nuclear.md) | `BGS-TRACE-1035` (proved) |
@@ -2297,6 +2301,9 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2126: Phase-uniform two-positive holonomy contraction and polynomial-rank balanced expansion at the literal coupling](../mathematics/fixed-map/registration_trace_2126.md) | `BGS-TRACE-2126` (proved) |
 | [BGS-TRACE-2127: Signed two-positive return dephasing on actual compatible winding codes at one or two clocks](../mathematics/fixed-map/registration_trace_2127.md) | `BGS-TRACE-2127` (proved) |
 | [BGS-TRACE-2128: High-rank balanced invariants in nonnative product-Haar and ordinary-Weyl countermodels](../mathematics/fixed-map/registration_trace_2128.md) | `BGS-TRACE-2128` (proved) |
+| [BGS-TRACE-2129: Native two-anchor Bott obstruction to arbitrary tensor factors and amplified singular-rank escape](../mathematics/fixed-map/registration_trace_2129.md) | `BGS-TRACE-2129` (proved) |
+| [BGS-TRACE-2130: Analytically marked complete signed deletion of low-hit long singleton shores in the literal W6 germ](../mathematics/fixed-map/registration_trace_2130.md) | `BGS-TRACE-2130` (proved) |
+| [BGS-TRACE-2131: Global long-leaf almost-parallel sections from a near-extremal native broad holonomy comparison](../mathematics/fixed-map/registration_trace_2131.md) | `BGS-TRACE-2131` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

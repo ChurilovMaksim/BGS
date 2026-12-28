@@ -1176,3 +1176,7 @@ import Bgs.NativePositivePairProjectiveAnchorFinite
 
 import Bgs.FourLegHighRankCountermodelsFinite
 import Bgs.NativeGeometricCodeTwoPositiveFinite
+
+import Bgs.NativeBottTensorFluxRankFinite
+import Bgs.NativeBroadLongLeafSectionFinite
+import Bgs.NativeW6AnalyticLowHitFinite
