@@ -220,6 +220,27 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_neumann_native_projective_anchor_product',
     'verify_neumann_native_projective_anchor_product_independent',
     'verify_neumann_pair_clock_window',
+    # Fifth bounded review tranche (including dark-cycle dependency routes).
+    'native_n33_signed_undressed_deficit_exact_replay',
+    'replay_block_shift_ward',
+    'replay_edge_shared_erasure',
+    'replay_native_41_coarse_prefix_modular_phase',
+    'replay_native_41_dark_cycle_literal_attenuation',
+    'replay_native_41_dark_three_switch_certified',
+    'replay_native_41_dark_two_switch_phase_split',
+    'replay_native_41_full_residue_literal_n32',
+    'replay_native_41_full_residue_near_swap_order',
+    'replay_native_41_full_residue_spin_quartic',
+    'replay_native_all_power_reflection_cubic',
+    'replay_native_first_shell_schur',
+    'replay_native_radial_parity_joint_independent',
+    'verify_blaschke_sharp_void',
+    'verify_cue_fourier_hard_reference',
+    'verify_long_clock_gaussian',
+    'verify_macroscopic_coarse_commutant',
+    'verify_neumann_native_nonpair_leaf_line_porosity',
+    'verify_neumann_native_second_clock_protected_parity',
+    'verify_neumann_native_sum_graph_monitor_rank',
 })
 
 

@@ -113,7 +113,7 @@ formal proof trust, not a proof of the analytic Heisenberg or BGS limit.
 
 The additional [TRACE599 finite contraction](../record/audits/editorial_review_cycle10_20261228/lean_gate/intrinsic-cell-kernel-receipt.json)
 was also compiled independently on the pinned Mathlib environment, using
-only ordinary axioms. The current lexical tally is 40 native-decision
+only ordinary axioms. The tenth-cycle lexical tally was 40 native-decision
 invocations in 11 modules, down from 110 at the beginning of this cycle;
 22 are in the deliberately hash-sealed SevenPrimary source. The [TRACE747
 lag proof draft](../record/audits/editorial_review_cycle10_20261228/lean_gate/ordered_coarse_draft/ordered-coarse-lag-note.md)
@@ -121,6 +121,27 @@ contains compiled finite constituents, not the still-unconverted original
 isolatedModes theorem. The strict source-warning draft continues to pass
 the 706-file exact cycle-start source census, not a full-library compiler
 audit.
+
+The [eleventh-cycle structured proof](../record/audits/editorial_review_cycle11_20261228/lean_gate/ordered-coarse-structured-review.md)
+now proves the original TRACE747 `isolatedModes` predicate without
+`native_decide`: signed integral frequency transport has an exact inverse,
+counts are invariant under injective transport, and an induction over dates
+reduces the original large comparison to finite lag counts in [-79,79].
+The exact theorem and its defining lists are unchanged. The actual pinned
+kernel accepted the full file with ordinary axioms only; the seed/forward/
+backward count lemmas are axiom-free. The [root compiler log](../record/audits/editorial_review_cycle11_20261228/lean_gate/root-structured-compiler.log)
+records the theorem and supporting declarations. It remains a finite
+constituent of TRACE747, not the analytic or growing-clock conclusion.
+
+The [same cycle's Fibonacci/Lucas finite residue proof](../record/audits/editorial_review_cycle11_20261228/lean_gate/fibonacci-structured-review.md)
+eliminates the two native evaluations in `FibonacciRatioSmall`.
+It proves the simultaneous sign symmetry of difference counts and the
+row decomposition of the exact energy; only the 12 positive rows require
+finite kernel checks, with the negative rows following by proof. The
+original energy 1112 and localization of multiplicity greater than two on
+indices 1,2,3 are exact as originally stated. The general CAYLEY011 result
+still depends on the classical primitive-divisor theorem and is not
+formalized by this finite residue calculation. The current lexical tally is 37 native-decision invocations in nine files (22 in the preserved hash-sealed SevenPrimary).
 
 For example, `NativeGreenSurvivalFinite.lean` contains six named elementary
 identities: integral cat-map inversion, squared-loss telescoping, loss

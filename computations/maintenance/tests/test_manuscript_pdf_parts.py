@@ -1,6 +1,6 @@
 import hashlib,json,subprocess,tempfile,unittest
 from pathlib import Path
-from computations.maintenance.manuscript_pdf_parts import verify_parts, verify_historical, record_historical, replace_index
+from computations.maintenance.manuscript_pdf_parts import verify_parts, verify_historical, record_historical, replace_index, publish_verified_parts
 class ExactPdfPartsTests(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory();self.root=Path(self.tmp.name);d=self.root/'manuscript/artifacts/x';d.mkdir(parents=True);self.parts=[]
@@ -90,5 +90,90 @@ class ExactPdfPartsTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'current receipt'):
             record_historical(self.root,history,second,'second')
         self.assertEqual(json.loads(index.read_text()),updated)
+
+    def _new_build(self):
+        master=self.root/'manuscript/BGS_unified.tex';master.write_text('synthetic TeX')
+        pdf=self.root/'verified.pdf';data=b'%PDF-new-complete-data%%EOF';pdf.write_bytes(data)
+        receipt=dict(status='PASS',sources_unchanged=True,forbidden_warnings=[],page_count=2,
+                     pdf_bytes=len(data),pdf_sha256=hashlib.sha256(data).hexdigest(),
+                     source_sha256={'manuscript/BGS_unified.tex':hashlib.sha256(master.read_bytes()).hexdigest()})
+        return pdf,receipt
+
+    def test_publisher_preserves_previous_direct_pdf(self):
+        pdf,record=self._new_build()
+        direct=self.root/'manuscript/BGS_unified.pdf';direct.write_bytes(b'old exact PDF')
+        old=dict(pdf_bytes=direct.stat().st_size,pdf_sha256=hashlib.sha256(direct.read_bytes()).hexdigest())
+        (self.root/'manuscript/current_snapshot.json').write_text(json.dumps(old))
+        result=publish_verified_parts(self.root,pdf,record,'cycle_new',part_bytes=8)
+        self.assertEqual(direct.read_bytes(),b'old exact PDF')
+        self.assertGreater(len(result['pdf_parts']),1)
+        self.assertEqual(verify_parts(self.root,result),(record['pdf_sha256'],record['pdf_bytes']))
+        self.assertEqual(json.loads((self.root/'manuscript/current_snapshot.json').read_text()),result)
+
+    def test_publisher_refuses_unindexed_current_before_writing(self):
+        pdf,record=self._new_build();self.rec.update(status='PASS',page_count=1)
+        current=self.root/'manuscript/current_snapshot.json';current.write_text(json.dumps(self.rec))
+        old=current.read_bytes()
+        with self.assertRaisesRegex(ValueError,'archive the exact current'):
+            publish_verified_parts(self.root,pdf,record,'cycle_new',part_bytes=8)
+        self.assertEqual(current.read_bytes(),old)
+        self.assertFalse((self.root/'manuscript/artifacts/cycle_new').exists())
+
+    def test_publisher_switches_only_after_exact_archived_previous(self):
+        pdf,record=self._new_build();self.rec.update(status='PASS',page_count=1)
+        current=self.root/'manuscript/current_snapshot.json';raw=json.dumps(self.rec).encode();current.write_bytes(raw)
+        def git(*args):
+            return subprocess.check_output(['git','-C',str(self.root),*args],stderr=subprocess.PIPE)
+        git('init','-q');git('add','manuscript')
+        git('-c','user.name=Test','-c','user.email=test@example.invalid','commit','-qm','snapshot')
+        commit=git('rev-parse','HEAD').decode().strip();tree=git('rev-parse','HEAD^{tree}').decode().strip()
+        row=dict(label='old',commit=commit,tree=tree,snapshot_receipt_sha256=hashlib.sha256(raw).hexdigest(),
+                 page_count=1,pdf_bytes=len(self.data),pdf_sha256=self.rec['pdf_sha256'],parts=self.parts)
+        hist=dict(schema='bgs-manuscript-artifact-history-v1',verified_public_branch_baseline=commit,snapshots=[row])
+        replace_index(self.root/'manuscript/artifact_history.json',hist)
+        result=publish_verified_parts(self.root,pdf,record,'cycle_new',part_bytes=8)
+        self.assertEqual(verify_parts(self.root,result),(record['pdf_sha256'],record['pdf_bytes']))
+        self.assertTrue(all((self.root/r['path']).exists() for r in self.parts))
+        for r in self.parts:(self.root/r['path']).unlink()
+        self.assertEqual(verify_historical(self.root,hist,commit),(self.rec['pdf_sha256'],len(self.data)))
+        self.assertEqual(json.loads(current.read_text()),result)
+
+    def test_publisher_rejects_stale_or_corrupt_without_new_receipt(self):
+        pdf,record=self._new_build()
+        master=self.root/'manuscript/BGS_unified.tex'
+        master.write_text('changed')
+        with self.assertRaisesRegex(ValueError,'stale or unsafe TeX'):
+            publish_verified_parts(self.root,pdf,record,'cycle_new')
+        master.write_text('synthetic TeX')
+        old=pdf.read_bytes();pdf.write_bytes(b'X'+old[1:])
+        with self.assertRaisesRegex(ValueError,'digest changed'):
+            publish_verified_parts(self.root,pdf,record,'cycle_new')
+        self.assertFalse((self.root/'manuscript/current_snapshot.json').exists())
+        self.assertFalse((self.root/'manuscript/artifacts/cycle_new').exists())
+        self.assertFalse(any((self.root/'manuscript/artifacts').glob('.bgs-new-*')))
+
+    def test_publisher_rejects_overwrite_and_unsafe_labels(self):
+        pdf,record=self._new_build();old=(self.root/self.parts[0]['path']).read_bytes()
+        with self.assertRaisesRegex(ValueError,'already exists'):
+            publish_verified_parts(self.root,pdf,record,'x')
+        for label in ('../escape','.hidden','bad/slash'):
+            with self.subTest(label=label),self.assertRaisesRegex(ValueError,'invalid artifact label'):
+                publish_verified_parts(self.root,pdf,record,label)
+        target=self.root/'manuscript/artifacts/alias';target.symlink_to(self.root/'manuscript/artifacts/x',target_is_directory=True)
+        with self.assertRaisesRegex(ValueError,'already exists'):
+            publish_verified_parts(self.root,pdf,record,'alias')
+        self.assertEqual((self.root/self.parts[0]['path']).read_bytes(),old)
+
+    def test_publisher_rejects_receipt_omitting_reachable_input(self):
+        pdf,record=self._new_build()
+        master=self.root/'manuscript/BGS_unified.tex'
+        master.write_text(r'\input{child}')
+        child=self.root/'manuscript/child.tex';child.write_text('substantive source')
+        record['source_sha256']['manuscript/BGS_unified.tex']=hashlib.sha256(master.read_bytes()).hexdigest()
+        with self.assertRaisesRegex(ValueError,'incomplete or stale reachable'):
+            publish_verified_parts(self.root,pdf,record,'cycle_new')
+        record['source_sha256']['manuscript/child.tex']=hashlib.sha256(child.read_bytes()).hexdigest()
+        result=publish_verified_parts(self.root,pdf,record,'cycle_new')
+        self.assertEqual(verify_parts(self.root,result),(record['pdf_sha256'],record['pdf_bytes']))
 
 if __name__=='__main__':unittest.main()

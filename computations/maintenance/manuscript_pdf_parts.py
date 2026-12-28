@@ -6,6 +6,7 @@ import io
 import json
 import os
 import re
+import shutil
 import subprocess
 import tempfile
 from pathlib import Path
@@ -157,6 +158,146 @@ def replace_index(path: Path, updated: dict) -> None:
     finally:
         if tmp is not None:
             tmp.unlink(missing_ok=True)
+
+
+def publish_verified_parts(root: Path, pdf: Path, record: dict, label: str | None = None,
+                           part_bytes: int = 9_500_000) -> dict:
+    """Serialize local publications; a crash leaves a deliberately blocking lock."""
+    root = root.resolve()
+    manuscript = root / 'manuscript'
+    if manuscript.resolve() != manuscript or not manuscript.is_dir():
+        raise ValueError('unsafe or missing manuscript directory')
+    lock = manuscript / '.publication-lock'
+    try:
+        lock.mkdir()  # atomic exclusive acquisition; no stale-lock bypass
+    except FileExistsError as exc:
+        raise ValueError('another manuscript publication is active or its lock remains') from exc
+    try:
+        return _publish_verified_parts_locked(root, pdf, record, label, part_bytes)
+    finally:
+        lock.rmdir()
+
+
+def _publish_verified_parts_locked(root: Path, pdf: Path, record: dict, label: str | None,
+                                    part_bytes: int) -> dict:
+    """Publish a verified build locally without overwriting any earlier PDF.
+
+    Existing chunked receipts must first be archived at an immutable indexed
+    Git commit. Publication never deletes previous active parts or directly
+    publishes a Git ref; pruning is a separately reviewed operation.
+    """
+    root = root.resolve()
+    pdf = pdf.resolve()
+    manuscript = root / 'manuscript'
+    receipt_path = manuscript / 'current_snapshot.json'
+    artifacts = manuscript / 'artifacts'
+    if manuscript.resolve() != manuscript or artifacts.resolve() != artifacts:
+        raise ValueError('unsafe manuscript/artifact symlink')
+    if pdf.is_relative_to(manuscript):
+        raise ValueError('publish from an out-of-tree verified build')
+    if (record.get('status') != 'PASS' or record.get('sources_unchanged') is not True
+            or record.get('forbidden_warnings') != []
+            or type(record.get('page_count')) is not int or record['page_count'] <= 0):
+        raise ValueError('successful verified typesetting receipt required')
+    source_hashes = record.get('source_sha256')
+    if not isinstance(source_hashes,dict) or 'manuscript/BGS_unified.tex' not in source_hashes:
+        raise ValueError('missing current TeX source hashes')
+    for rel, expected in source_hashes.items():
+        path = root / rel
+        if (path.resolve()!=path or not path.is_relative_to(manuscript) or not path.is_file()
+                or hashlib.sha256(path.read_bytes()).hexdigest()!=expected):
+            raise ValueError('stale or unsafe TeX source: '+rel)
+    # The receipt must cover the whole actual reachable graph, not merely
+    # a truthful subset containing the master file.
+    try:
+        from .build_unified_manuscript import inputs
+    except ImportError:
+        from build_unified_manuscript import inputs
+    if inputs(root)!=source_hashes:
+        raise ValueError('incomplete or stale reachable TeX source graph')
+    if type(part_bytes) is not int or part_bytes <= 0:
+        raise ValueError('part size must be positive')
+    if not pdf.is_file():
+        raise ValueError('missing verified PDF')
+    expected = record.get('pdf_sha256')
+    size = record.get('pdf_bytes')
+    if (not isinstance(expected,str) or re.fullmatch(r'[0-9a-f]{64}',expected) is None
+            or type(size) is not int or size<=0 or pdf.stat().st_size != size):
+        raise ValueError('invalid verified PDF digest or size')
+    if label is None:
+        date = record.get('edition_date','snapshot')
+        label = 'snapshot_'+str(date).replace('-','')+'_'+expected[:16]
+    if not isinstance(label,str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._-]{0,100}',label):
+        raise ValueError('invalid artifact label')
+    target = artifacts / label
+    if target.exists() or target.is_symlink():
+        raise ValueError('artifact label already exists; choose a fresh label')
+    # Authenticate the old current artifact and the exact archived receipt
+    # before switching the public receipt. Never overwrite the old direct PDF.
+    if receipt_path.is_symlink():
+        raise ValueError('unsafe current receipt symlink')
+    old_raw = receipt_path.read_bytes() if receipt_path.exists() else None
+    if old_raw is not None:
+        old = json.loads(old_raw)
+        if old.get('artifact_storage') == 'exact_byte_parts_v1':
+            verify_parts(root, old)
+            index_path = manuscript / 'artifact_history.json'
+            if not index_path.is_file() or index_path.is_symlink():
+                raise ValueError('archive the exact current snapshot before publishing another')
+            history = json.loads(index_path.read_text())
+            old_digest = hashlib.sha256(old_raw).hexdigest()
+            matches = [r for r in validate_history_index(history)
+                       if r.get('snapshot_receipt_sha256')==old_digest
+                       and r.get('pdf_parts',r.get('parts'))==old['pdf_parts']]
+            if len(matches)!=1:
+                raise ValueError('archive the exact current snapshot before publishing another')
+            verify_historical(root,history,matches[0]['commit'])
+        else:
+            direct=manuscript/'BGS_unified.pdf'
+            if (not direct.is_file() or direct.is_symlink()
+                    or direct.stat().st_size!=old.get('pdf_bytes')
+                    or hashlib.sha256(direct.read_bytes()).hexdigest()!=old.get('pdf_sha256')):
+                raise ValueError('previous direct PDF cannot be authenticated')
+    artifacts.mkdir(parents=True,exist_ok=True)
+    created = False
+    tmp = Path(tempfile.mkdtemp(prefix='.bgs-new-',dir=artifacts))
+    result = dict(record)
+    parts = []
+    aggregate=hashlib.sha256();total=0
+    try:
+        with pdf.open('rb') as stream:
+            for i in range(1,(size+part_bytes-1)//part_bytes+1):
+                data=stream.read(part_bytes)
+                if not data:
+                    raise ValueError('verified PDF truncated during publish')
+                name=f'BGS_unified.pdf.part{i:02d}'
+                (tmp/name).write_bytes(data)
+                h=hashlib.sha256(data).hexdigest()
+                aggregate.update(data);total+=len(data)
+                parts.append(dict(path=(target/name).relative_to(root).as_posix(),bytes=len(data),sha256=h))
+            if stream.read(1):
+                raise ValueError('verified PDF grew during publish')
+        if total!=size or aggregate.hexdigest()!=expected:
+            raise ValueError('verified PDF digest changed before publication')
+        # Refuse any concurrent change of the old receipt before switching.
+        current_raw=receipt_path.read_bytes() if receipt_path.exists() else None
+        if current_raw!=old_raw:
+            raise ValueError('current receipt changed during publication')
+        if target.exists() or target.is_symlink():
+            raise ValueError('artifact label already exists')
+        os.rename(tmp,target);created=True
+        result.update(artifact_storage='exact_byte_parts_v1',pdf_parts=parts)
+        verify_parts(root,result)
+        if inputs(root)!=source_hashes:
+            raise ValueError('reachable TeX source graph changed during publication')
+        replace_index(receipt_path,result)
+        created=False
+        return result
+    finally:
+        if tmp.exists():
+            shutil.rmtree(tmp)
+        if created:
+            shutil.rmtree(target)
 
 
 def main():

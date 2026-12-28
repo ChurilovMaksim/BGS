@@ -357,9 +357,15 @@ gates apply to both engines (no overfull boxes, no unresolved references or
 citations, no duplicate labels, unchanged inputs, parsed page count), and
 `build_manifest.json` records `engine_kind`. pdfLaTeX remains the CI engine.
 
-Generated PDFs stay in `build/`; the repository structural gate rejects PDFs
-in `manuscript/`. Distribute the built PDF separately. The maintained
-`--publish` switch is a legacy local export and does not publish to GitHub.
+The default build writes the PDF only to the chosen out-of-tree directory.
+The direct historical `manuscript/BGS_unified.pdf` is not overwritten.
+For a new living artifact, first preserve the exact current receipt in the
+[historical snapshot index](manuscript/README.md#exact-current-cycle-history-28-december-2026).
+Then run the verified build with `--publish --artifact-label NEW_LABEL` to
+store exact byte parts and the current receipt locally; refresh
+`render_status.py`. Prior parts remain until separately verified pruning.
+The local publish operation never updates a GitHub branch or deletes an
+older PDF.
 
 Important audit correction: the earlier recorded 93-page manuscript check was a successful build of the reconstructed 204-file consolidation corpus with the current master TeX. It was not a proof that the then-current clean Git checkout was self-contained; that checkout was missing several `\input` targets. The cleanup commit fixes that defect and the structural audit now fails whenever any canonical TeX input is absent.
 

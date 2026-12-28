@@ -9,22 +9,22 @@ Two editions serve different purposes:
 
 ## Checked-in PDF artifact
 
-The full current PDF is stored as verified exact byte parts because the Git connector has a request-size limit. The direct `BGS_unified.pdf` is the previous historical snapshot, not this build.
+The full current PDF is stored as verified exact byte parts for reproducible artifact transport. The direct `BGS_unified.pdf` is a historical snapshot, not this build.
 
 Reconstruct the identical PDF with `python computations/maintenance/manuscript_pdf_parts.py --output BGS_unified_current.pdf` from the repository root.
 
-- [BGS_unified.pdf.part01](artifacts/20261228_editorial_cycle10/BGS_unified.pdf.part01) — 9500000 bytes.
-- [BGS_unified.pdf.part02](artifacts/20261228_editorial_cycle10/BGS_unified.pdf.part02) — 9481898 bytes.
+- [BGS_unified.pdf.part01](artifacts/20261228_editorial_cycle11/BGS_unified.pdf.part01) — 9500000 bytes.
+- [BGS_unified.pdf.part02](artifacts/20261228_editorial_cycle11/BGS_unified.pdf.part02) — 9496599 bytes.
 
 **3215 pages**; verified typesetting build on 2026-12-28 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
 
-SHA-256: `8119e9afed47e7f54d3c30f0f3aeea125b291bd1680178d4cdeed951c6c448fe`.
+SHA-256: `734e16a0dadb82e917949e50f1bdfbf41e47df54284d1dbb4461515f7b20cc40`.
 
 The recorded TeX input hashes match the checked-in source.
 
 [Build receipt](current_snapshot.json). Typesetting verification does not certify mathematical truth.
 
-To publish a new verified snapshot, run the manuscript builder with `--publish`, then rerun `render_status.py`.
+To store a new verified snapshot, first archive the exact current receipt using the history procedure below; run the manuscript builder with `--publish --artifact-label NEW_LABEL`, then rerun `render_status.py`. The builder never overwrites the historical direct PDF or deletes prior byte parts.
 
 <!-- END GENERATED: manuscript snapshot (render_status.py) -->
 
@@ -60,13 +60,14 @@ python computations/maintenance/manuscript_pdf_parts.py --check-history
 | Editorial cycle 7 | 3213 | [GitHub: 8032e4f091](https://github.com/ChurilovMaksim/BGS/blob/8032e4f0914327e899f6d11f877c5002f508258b/manuscript/current_snapshot.json) |
 | Editorial cycle 8 | 3214 | [GitHub: 47035c43f7](https://github.com/ChurilovMaksim/BGS/blob/47035c43f70862bf280f7f3a7c0b776f3b8a012a/manuscript/current_snapshot.json) |
 | Editorial cycle 9 | 3215 | [GitHub: b45bedd9f5](https://github.com/ChurilovMaksim/BGS/blob/b45bedd9f5c9da95173ebce711b46840fcdaa937/manuscript/current_snapshot.json) |
+| Editorial cycle 10 | 3215 | [GitHub: 590eac6dc6](https://github.com/ChurilovMaksim/BGS/blob/590eac6dc659753808d9e300bc09e9ab3db1b62f/manuscript/current_snapshot.json) |
 
 For maintainers: fast-forward the archive branch to the verified published
 commit holding the old current PDF, then fetch it and run
 `--record-historical FULL_COMMIT --label LABEL` while that exact PDF is still
 current. This validates every old snapshot and records the new one atomically,
 without removing any files. Remove old parts only after the new typesetting
-receipt and exact current PDF have independently passed verification.
+receipt and exact current PDF have independently passed verification. The local publisher uses an exclusive publication lock; a crash may leave it in place. Do not remove a remaining lock until you have confirmed that no publisher is running and the current receipt and its exact parts are intact.
 
 
 ## 20 December 2026: native return statistics and finite spectral masks

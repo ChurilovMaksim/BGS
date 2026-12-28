@@ -1,0 +1,25 @@
+{
+  "baseline": "71785ccc2c249b7c6bd2644501d942fb7fe65dd4",
+  "tree": "4850f6f1ada9c1cccac6a387b8907bdb08b42c68",
+  "path": "formalization/Bgs/NativeOrderedCoarsePacketGuard.lean",
+  "old_sha256": "f0e45cd78d9c9954e279641034a1876b57e2c6242c194709434da35012501499",
+  "new_sha256": "969267b1d4bf003ad4f572b86a3221c18a94dd9ced8f009a1b81dfa7f72a1745",
+  "patch_sha256": "f6e02c607153876e428e57ea63626a4c072e0e6d4fd1cd24dc13755ea2264a35",
+  "exact_statement": "theorem isolatedModes : isolated = true",
+  "statement_sha256": "d928c1ad0b10d2f7f8baaa7a85412def9107620e5c284d27c1ec1e647dac3188",
+  "claim_id": "BGS-TRACE-747",
+  "claim_entry_sha256": "e81220b8276997920425405488bb0f3b7ab64a50388416e91b255ae7bee18d79",
+  "math_source": "mathematics/fixed-map/physical_native_ordered_coarse_packets.md",
+  "math_source_sha256": "624ed8df14afd34aadf7c7f0d0c3c778507e74a9906b6e6f6ff3bc638e2801a6",
+  "claim_boundary": "At the literal fixed coupling the original U has a power-decaying two-sided coarse Weyl pairing at every fixed lag j, and normalized ordered joint traces of coarse observables factorize through every fixed consecutive r<=80 when q=N^o(1). A fixed physical cluster against a long bare complement has power-decaying band energy on fixed odd prime sets. There is no uniform growing-r estimate or complete kicked Heisenberg comparison. Lean certifies finite arithmetic only. Independent 2026-12-27 review: Coarse ordered packet mixing for literal map, not whole Heisenberg scalar.",
+  "compiler": "Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)",
+  "compiler_command": "lean -t 0 -M 2200 -j 1 candidate.lean",
+  "compiler_exit": 0,
+  "compiler_log_sha256": "a7d215d0627e0d24d0ac0d3e94c11569b2e2324ba71b5828990207bad18fb159",
+  "actual_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "exact original isolatedModes finite arithmetic predicate now established via structured orbit/count proof; no analytic mixing, growing-r or Heisenberg BGS proof. Other original declarations preserved byte-for-byte."
+}
