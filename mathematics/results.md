@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2099 registered claims: 2028 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2104 registered claims: 2033 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1989 claims)
+### TRACE family (1994 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3439,5 +3439,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2160` | **PROVED** | Actual signed all-multiplicity orbit strata have a universal Laguerre normal form and density-one both-sign entropy law |
 | `BGS-TRACE-2161` | **PROVED** | Actual fixed synchronization network activation barrier equals weighted min-cut times homoclinic energy |
 | `BGS-TRACE-2162` | **PROVED** | Actual critical homoclinic gas: finite gapped ground shapes and centered marked Poisson limit |
+| `BGS-TRACE-2163` | **PROVED** | Actual ultra-rare relative homoclinic gas and whole permutation Hellinger decoding with pooled critical Poisson |
+| `BGS-TRACE-2164` | **PROVED** | Explicit compatible-return rectangle Sine2 and whole winding tuple double-exponential clock |
+| `BGS-TRACE-2165` | **PROVED** | All harmonic physical winding refinement and chronological transfer; true whole-spectrum CUE coupling |
+| `BGS-TRACE-2166` | **PROVED** | Actual adaptive zero-twist classical charge histories and fixed-instrument spectral-window KS entropy rate |
+| `BGS-TRACE-2167` | **PROVED** | True zero-twist signed matrix-marked words and shrinking Floquet crossed-product trace factorization |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

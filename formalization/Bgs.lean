@@ -1229,3 +1229,10 @@ import Bgs.NativeSignedLaguerreFinite
 import Bgs.NativeSignedStrataEntropyFinite
 import Bgs.NativeGraphMincutActivationFinite
 import Bgs.NativeW6CriticalPoissonFinite
+
+import Bgs.NativeW6UltraRareRelativeFinite
+import Bgs.NativeMatchingHellingerCyclesFinite
+import Bgs.WholeWindingTupleFinite
+import Bgs.AllHarmonicWholeSpectrumFinite
+import Bgs.NativeAdaptiveChargeHistoryFinite
+import Bgs.NativeMatrixMarkedWindowsFinite

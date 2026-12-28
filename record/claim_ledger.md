@@ -1,5 +1,15 @@
 # Claim ledger
 
+## 2026-12-29: rare marked matching, harmonic coupling, and signed and adaptive zero-twist histories
+
+- **BGS-TRACE-2163 (proved):** [Actual ultra-rare relative homoclinic gas and whole permutation Hellinger decoding with pooled critical Poisson](../mathematics/fixed-map/registration_trace_2163.md). Relative dilute positive one-pair mass o(1/r), true once-counted positive soft matching, deterministic MAP permutations and lags TV-close to iid latent aligned pair comparison at log r=o(m); pooled marked critical law, not signed pair statistic.
+- **BGS-TRACE-2164 (proved):** [Explicit compatible-return rectangle Sine2 and whole winding tuple double-exponential clock](../mathematics/fixed-map/registration_trace_2164.md). Genuine rooted compatible Bloch ensemble arbitrary moving rectangles, whole winding tuple QE with true determinant Gram complement; exceptional true pin same clock may collapse. Not original one-step/Heisenberg.
+- **BGS-TRACE-2165 (proved):** [All harmonic physical winding refinement and chronological transfer; true whole-spectrum CUE coupling](../mathematics/fixed-map/registration_trace_2165.md). Dimension-controlled polylog degree gap and normalized class tests, whole compatible spectra coupling after smoothing at double-exponentially late clocks, not unsmoothed TV or actual fixed pin.
+- **BGS-TRACE-2166 (proved):** [Actual adaptive zero-twist classical charge histories and fixed-instrument spectral-window KS entropy rate](../mathematics/fixed-map/registration_trace_2166.md). True Lüders coherent record, arbitrary bounded events and adaptive query schedule inside logarithmic corridor, one continuous classical area trajectory, shrinking spectral windows |I|logN→∞, both Shannon/von Neumann increments; not arbitrary Kraus or fine eigenstate entropy.
+- **BGS-TRACE-2167 (proved):** [True zero-twist signed matrix-marked words and shrinking Floquet crossed-product trace factorization](../mathematics/fixed-map/registration_trace_2167.md). Arbitrary matrix-valued contractions and growing word length within explicit logarithmic net/partial clock corridor, true signed partial trace and actual spectral window, not Heisenberg or arbitrary clocks.
+
+Five scoped results: ultra-dilute and pooled positive W6 matching, compatible rectangular and whole-tuple spectral laws, a quantitative all-harmonic compatible coupling, adaptive zero-twist records with an entropy rate, and matrix-marked histories. Fixed-operator microscopic BGS/Sine₂ is not inferred.
+
 ## 2026-12-29: switching, geometric matching, signed strata and aligned positive activation
 
 - **BGS-TRACE-2158 (proved):** [Chronological block-switching actual joint slab absorption and exact geometric coincidences](../mathematics/fixed-map/registration_trace_2158.md). Good full logarithmic blocks may switch distinguished leg, positive clock density and uniform growing arity; actual chronological Hilbert-fibre W6 contraction and retimed repeated groups, not rapid unrestricted switching.

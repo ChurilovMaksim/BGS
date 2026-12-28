@@ -575,6 +575,14 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_native_signed_strata_entropy',
     'verify_signed_laguerre_hierarchy',
     'verify_w6_critical_poisson',
+    # Reviewed TRACE2163--2167 standalone verifiers.
+    'check_independent_projective_kernel_refinement',
+    'verify_adaptive_charge_histories',
+    'verify_all_harmonic_whole_spectrum',
+    'verify_matrix_marked_windows',
+    'verify_native_hellinger_cycles_and_pooled_decoding',
+    'verify_w6_ultrarare_relative',
+    'verify_whole_winding_tuple',
 })
 
 

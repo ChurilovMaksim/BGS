@@ -1,5 +1,7 @@
 # BGS research brief
 
+Five scoped results: ultra-dilute and pooled positive W6 matching, compatible rectangular and whole-tuple spectral laws, a quantitative all-harmonic compatible coupling, adaptive zero-twist records with an entropy rate, and matrix-marked histories. Fixed-operator microscopic BGS/Sine₂ is not inferred.
+
 Five scoped results: chronological common-slab switching, geometric permutation matching, signed Laguerre strata and their density-one entropy, fixed-graph homoclinic min-cut, and an aligned positive-pair Poisson limit. Neither the signed pair residual nor the original BGS/Sine₂ limit is evaluated.
 
 Four scoped results: zero-twist charge windows and spectator sectors, coherent Schmidt budgets, the absolute W6 homoclinic activation threshold, and an explicit very late compatible-return Sine₂ law. The single original microscopic ensemble and the signed W6 residual remain open.

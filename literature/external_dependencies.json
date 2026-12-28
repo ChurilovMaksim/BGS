@@ -2999,6 +2999,44 @@
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2154_2157.json#EXT-BPR-QE",
       "dependency_role": "Established quantitative elimination bound in the stabilizer rounding step.",
       "source_url": "https://www.math.purdue.edu/~sbasu/raag_survey2011_final-sep4-2014.pdf"
+    },
+    {
+      "id": "EXT-ZHU-2004-BIRKHOFF",
+      "authors": [
+        "Qiji J. Zhu"
+      ],
+      "title": "A variational proof of Birkhoff’s theorem on doubly stochastic matrices",
+      "identifier": "DOI:10.7153/mia-07-34",
+      "pinned_version": "Mathematical Inequalities & Applications 7 (2004), no.3, 309–313; publisher PDF",
+      "locator": "Theorem 1.1 (Birkhoff), printed p.309.",
+      "checked_on": "2026-12-29",
+      "mapping": "The finite doubly stochastic matrix of squared eigenvector overlaps is a convex combination of permutation matrices; one permutation has cost at most the convex mean. The prior theorem is due to G. Birkhoff; this published source gives a proof. Provides no physical coupling, small cost or time estimate.",
+      "project_sources": [
+        "mathematics/fixed-map/native_whole_spectrum_cue_coupling_stretched_resolution.md",
+        "evidence/research/grothendieck_2163_2167_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2163_2167.json#EXT-ZHU-2004-BIRKHOFF",
+      "dependency_role": "Finite convex decomposition and choice of one permutation only.",
+      "source_url": "https://files.ele-math.com/articles/mia-07-34.pdf"
+    },
+    {
+      "id": "EXT-AUDENAERT-2007",
+      "authors": [
+        "Koenraad M. R. Audenaert"
+      ],
+      "title": "A sharp continuity estimate for the von Neumann entropy",
+      "identifier": "DOI:10.1088/1751-8113/40/28/S18; arXiv:quant-ph/0610146v1",
+      "pinned_version": "Journal of Physics A: Mathematical and Theoretical 40 (2007), 8127–8136; author preprint v1, 18 October 2006, entitled A Sharp Fannes-type Inequality for the von Neumann Entropy",
+      "locator": "Theorem 1, author preprint PDF p.2, Eq. (6).",
+      "checked_on": "2026-12-29",
+      "mapping": "For trace distance T=half the trace norm, the entropy difference is at most T log(d−1)+h(T); convert from bits to nats consistently. Applied only to finite reduced coherent records. This bound supplies neither the dynamical trace estimate nor positivity of a physical entropy rate.",
+      "project_sources": [
+        "mathematics/fixed-map/native_zero_twist_spectral_window_classical_entropy_rate.md",
+        "evidence/research/grothendieck_2163_2167_20261229/metadata_reconciliation.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261229_grothendieck_2163_2167.json#EXT-AUDENAERT-2007",
+      "dependency_role": "Finite sharp entropy continuity for record states only.",
+      "source_url": "https://arxiv.org/pdf/quant-ph/0610146"
     }
   ]
 }

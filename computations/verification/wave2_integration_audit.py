@@ -159,7 +159,7 @@ def check_external_epoch(root, epoch):
              'EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC',
              'EXT-BERTACCO-2023-SUBCRITICAL-GMC',
              'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS',
-             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS', 'EXT-CP-2014', 'EXT-HLW-2006', 'EXT-BPR-QE'}
+             'EXT-ETINGOF-2026-COMPACT', 'EXT-MILNE-2018-REDUCTIVE', 'EXT-BECKER-MOSHEIFF-2018-PERMUTATIONS', 'EXT-CP-2014', 'EXT-HLW-2006', 'EXT-BPR-QE', 'EXT-ZHU-2004-BIRKHOFF', 'EXT-AUDENAERT-2007'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
@@ -193,6 +193,11 @@ def check_external_epoch(root, epoch):
         rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
         raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
         require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted concentration or elimination contract differs: '+key)
+    # Two distinct finite source inputs; all earlier pinned fields remain active.
+    for key,wanted in {'EXT-ZHU-2004-BIRKHOFF': 'da7e65c6a63a1265c922b45a44d0a83b0c6c844582d10324db37d09287e959d5', 'EXT-AUDENAERT-2007': '22da76b38d847afc4f0c25b7ee8e9584151aaeb026a68ac6eaac5183e26b5439'}.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted matching or continuity contract differs: '+key)
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

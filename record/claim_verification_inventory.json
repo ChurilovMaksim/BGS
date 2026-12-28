@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "06b631aa4d7a5bfb36542c5709bf0e5d58bea0e9",
+  "source_blob_sha": "0a619c8ad4769581924299d1fd862036ffb43e71",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -82720,6 +82720,202 @@
       ],
       "receipt_counts": {
         "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2163",
+      "title": "Actual ultra-rare relative homoclinic gas and whole permutation Hellinger decoding with pooled critical Poisson",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Relative dilute positive one-pair mass o(1/r), true once-counted positive soft matching, deterministic MAP permutations and lags TV-close to iid latent aligned pair comparison at log r=o(m); pooled marked critical law, not signed pair statistic.",
+      "evidence": [
+        "evidence/research/grothendieck_2163_2167_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2163_2167_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2163_2167_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2163/audit_2834eef9_cf8362ef_rare_and_extensive_pressure.md",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2163/audit_418971f2_matching_cycle_hellinger.md",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2163/audit_pooled_matching_cycle_decoding.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_ultrarare_relative.py",
+        "computations/verification/verify_native_hellinger_cycles_and_pooled_decoding.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6UltraRareRelativeFinite.lean",
+        "formalization/Bgs/NativeMatchingHellingerCyclesFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2164",
+      "title": "Explicit compatible-return rectangle Sine2 and whole winding tuple double-exponential clock",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Genuine rooted compatible Bloch ensemble arbitrary moving rectangles, whole winding tuple QE with true determinant Gram complement; exceptional true pin same clock may collapse. Not original one-step/Heisenberg.",
+      "evidence": [
+        "evidence/research/grothendieck_2163_2167_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2163_2167_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2163_2167_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2163_2167_20261229/exact-path-rebind.md",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2164/audit_double_exponential_compatible_rectangles.md",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2164/audit_5176d703_e03ef005_rectangles_and_tuple_escape.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_whole_winding_tuple.py",
+        "computations/verification/verify_explicit_compatible_rectangles.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/WholeWindingTupleFinite.lean",
+        "formalization/Bgs/ExplicitCompatibleRectanglesFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2165",
+      "title": "All harmonic physical winding refinement and chronological transfer; true whole-spectrum CUE coupling",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Dimension-controlled polylog degree gap and normalized class tests, whole compatible spectra coupling after smoothing at double-exponentially late clocks, not unsmoothed TV or actual fixed pin.",
+      "evidence": [
+        "evidence/research/grothendieck_2163_2167_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2163_2167_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2163_2167_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2163_2167_20261229/exact-path-rebind.md",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2165/audit_all_harmonic_whole_spectrum.md",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2165/audit_all_harmonic_and_whole_spectrum.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_harmonic_whole_spectrum.py",
+        "computations/verification/check_independent_projective_kernel_refinement.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AllHarmonicWholeSpectrumFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2166",
+      "title": "Actual adaptive zero-twist classical charge histories and fixed-instrument spectral-window KS entropy rate",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "True Lüders coherent record, arbitrary bounded events and adaptive query schedule inside logarithmic corridor, one continuous classical area trajectory, shrinking spectral windows |I|logN→∞, both Shannon/von Neumann increments; not arbitrary Kraus or fine eigenstate entropy.",
+      "evidence": [
+        "evidence/research/grothendieck_2163_2167_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2163_2167_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2163_2167_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2166/audit_matrix_marked_windows_and_classical_entropy_rate.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_adaptive_charge_histories.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAdaptiveChargeHistoryFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2167",
+      "title": "True zero-twist signed matrix-marked words and shrinking Floquet crossed-product trace factorization",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Arbitrary matrix-valued contractions and growing word length within explicit logarithmic net/partial clock corridor, true signed partial trace and actual spectral window, not Heisenberg or arbitrary clocks.",
+      "evidence": [
+        "evidence/research/grothendieck_2163_2167_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2163_2167_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2163_2167_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2163_2167_20261229/audits/2167/audit_matrix_marked_windows_and_classical_entropy_rate.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_matrix_marked_windows.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeMatrixMarkedWindowsFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
         "verifiers": 1,
         "formalization": 1
       },
