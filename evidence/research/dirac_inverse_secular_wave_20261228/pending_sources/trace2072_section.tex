@@ -1,0 +1,71 @@
+\section{The complete odd circular inverse problem and its volume law}
+\label{trace2072-odd-inverse-secular-coordinate-geometry}
+\textbf{BGS-TRACE-2072.} Let $N=2m+1\ge3$. Fix the positive cyclic labeling of a simple circular spectrum and quotient by common rotation, so that
+\[
+ \Omega=\{0=t_1<t_2<\cdots<t_N<2\pi\},\qquad
+ z_j=e^{it_j},\qquad P(z)=\prod_j(z-z_j).
+\]
+Define $A_j=|P'(z_j)|^{-1}/\sum_l|P'(z_l)|^{-1}$. On the edge simplex $\mathcal E=\{B_i>0,\ \sum_i B_i=1/2\}$, let $(LB)_i=B_{i-1}+B_i$ cyclically. The operator $L$ is invertible for odd $N$, since a cyclically alternating nullvector must vanish. Thus $\mathcal A=L\mathcal E$ is an open convex simplex in the sum-one hyperplane. Each $B_i$ is half the complete alternating sum of $A$ starting at $i+1$. Every odd contiguous alternating block in $\mathcal A$ is positive: its sum is the sum of its two boundary edge weights, twice one edge for a full block.
+
+\paragraph{Inverse theorem.} The map $\Omega\to\mathcal A$, $t\mapsto A$, is a real analytic diffeomorphism. Accordingly a positive ordered vector $p$ of sum one is a squared reciprocal secular derivative distribution if and only if $A_j=\sqrt{p_j}/\sum_l\sqrt{p_l}$ belongs to $\mathcal A$. All admissible vectors have exactly one realizing simple spectrum modulo common rotation for the stipulated cyclic labeling. This applies at every $N=41^n$, $n\ge1$, to the unmarked original $U_N=e^{iN10^{-80}A_N}M_N$ by the native simplicity input FM-008. The theorem does not evaluate these weights on the tower.
+
+\subsection{Local inverse and absence of interior boundary values}
+Let $C(t)$ be the real $(N-1)$-column of $\cos(\omega t),\sin(\omega t)$ for $\omega=1/2,3/2,\ldots,(N-2)/2$. The actual node amplitudes obey
+\begin{equation}
+ \sum_{j=1}^N (-1)^j A_j C(t_j)=0.
+ \label{eq:trace2072-moments}
+\end{equation}
+Indeed $1/P'(z_j)$ equals a common unit phase times $(-1)^j |P'(z_j)|^{-1} e^{-i(N-2)t_j/2}$ by factoring its chords. Now $\sum_j z_j^k/P'(z_j)=0$ for $0\le k\le N-2$ by comparing leading Lagrange coefficients. This gives \eqref{eq:trace2072-moments}. Any $s\le N-1$ distinct columns $C(t_j)$ are independent: replace each real pair of rows by its two complex exponential rows. Their sorted frequencies are all consecutive half-integers from $-(N-2)/2$ to $(N-2)/2$. Multiplying column $j$ by $e^{i(N-2)t_j/2}$ leaves ordinary Vandermonde powers $0,\ldots,N-2$, with a nonzero $s$-row initial minor. In particular the signed coefficient kernel for $N$ distinct nodes has dimension one.
+
+The map $t\mapsto A$ is analytic and takes values in $\mathcal A$ by TRACE-2071. For fixed $t_1=0$, consider \eqref{eq:trace2072-moments} as $N-1$ equations for the other angles, with normalized $A$ free. The angle Jacobian has columns $(-1)^jA_j C'(t_j)$ for $2\le j\le N$. Differentiation maps each frequency pair by a fixed invertible rotation and scaling by $\omega$. All the displayed columns are therefore independent by the Vandermonde computation. The analytic implicit function theorem supplies a local inverse. Any positive normalized solution on its recovered distinct nodes must be their actual $A$, by the one-dimensional kernel, so this is inversion in both directions.
+
+Suppose a sequence of configurations has amplitudes tending to an interior $A\in\mathcal A$. Pass to a subsequence in the closed gap simplex. If a collision occurs, there are $s\le N-1$ distinct limiting sites. Cut at a gap having positive limiting length, cyclically relabel, and rotate the first site after it to zero. Then the closing gap stays positive, all coincident clusters are contiguous, and \eqref{eq:trace2072-moments} holds for these coordinates as well. In the limit each cluster contributes its signed amplitude total multiplying a single column. Independence forces all cluster totals to vanish. Some cluster has odd size because $N$ is odd; its alternating total, up to sign, is a strictly positive boundary-edge sum in $\mathcal A$. This contradiction proves that the preimage sequence has an interior convergent subsequence. It also proves properness by applying the same argument over any compact target subset.
+
+The nonempty image is open by the local inverse and relatively closed by properness. Thus the connected target is the entire image. A proper local diffeomorphism is a covering here: fibers are compact discrete, hence finite; small disjoint inverse neighborhoods exhaust all preimages over a sufficiently small target neighborhood by properness. The connected domain and convex simply connected target give one sheet. The analytic local inverses patch globally.
+
+There is a separate degree calibration. For uniform $A$, let $w_j=(-1)^j e^{it_j/2}$. The odd power sums of these unit-modulus points vanish through order $N-2$ by \eqref{eq:trace2072-moments}. Newton identities imply that all those odd elementary symmetric functions vanish, since each Newton summand uses either an odd power sum or an earlier odd elementary coefficient. The unit-circle identity $e_{N-k}=e_N\overline{e_k}$ then kills all even coefficients $e_2,\ldots,e_{N-1}$. The monic polynomial of the $w_j$ has only leading and constant terms, so they form a rotated regular $N$-clock. Squaring preserves that clock since $N$ is odd. Conversely the clock has constant amplitudes. The uniform target fiber is thus a singleton, independently fixing the sheet count of the proper local inverse.
+
+\subsection{The exact global Jacobian}
+Write $M_j=(-1)^j C(t_j)$, $M=[M_2,\ldots,M_N]$ and $a=(A_2,\ldots,A_N)^{\mathsf T}$. Equation \eqref{eq:trace2072-moments} gives $M_1=-Ma/A_1$. For $F=\sum_jM_jA_j$ on the affine probability hyperplane, and $t=(t_2,\ldots,t_N)$ in tail coordinates,
+\[
+ D_aF=M(I+a\mathbf1^{\mathsf T}/A_1),\qquad
+ D_tF=R M\operatorname{diag}(a),\qquad
+ C_N:=\det R=\prod_{r=1}^m(r-1/2)^2.
+\]
+Here $R$ differentiates the frequency row pairs. The rank-one determinant formula gives $\det(D_aF)=\det(M)/A_1$. Thus implicit differentiation proves
+\begin{equation}
+ |\det D_t a|=C_N\prod_{i=1}^N A_i.
+ \label{eq:trace2072-jacobian}
+\end{equation}
+The gap variables $g_j=t_{j+1}-t_j$, $1\le j<N$, have unit triangular Jacobian. The full determinant of the odd-dimensional $L=I+\text{cyclic shift}$ is 2. In total-sum and tail coordinates its sum multiplier is 2, hence the induced affine tail determinant is 1. Therefore $|\det D_g B_{\rm tail}|=C_N\prod A_i$. With ordinary coordinate measure rather than hypersurface measure, the two volume identities are
+\begin{align*}
+ \int_{g_j>0,\ \sum_{j<N}g_j<2\pi}\prod_i A_i\, dg
+ &=\frac{2^{-(N-1)}}{(N-1)!\,C_N},\\
+ \int_{\mathcal E}\frac{dB_{\rm tail}}{\prod_i (B_{i-1}+B_i)}
+ &=\frac{(2\pi)^{N-1} C_N}{(N-1)!}
+ =\frac{\pi^{2m}}{4^m}\binom{2m}{m}.
+\end{align*}
+For log ratios $l_j=\log(A_j/A_1)$, $j\ge2$, the normalized exponential tail map has determinant $\prod_i A_i$, by applying the rank-one formula to $\operatorname{diag}(a)-aa^{\mathsf T}$. Hence $|\det D_t l|=C_N$ exactly. The admissible log region is unbounded (coalesce a pair relative to an outside node), yet its Euclidean volume is $C_N(2\pi)^{N-1}/(N-1)!$. Taking log ratios of $A_i^r/\sum A_k^r$, $r>0$, multiplies this Jacobian by $r^{N-1}$.
+
+\subsection{A finite hyperbolic-secant bridge for independent uniform phases}
+This is an exact reference law, not an ensemble replacing the physical map. Take $N$ independent Haar circle points, rotate one prespecified original label to zero and order the remaining points in the positive direction. Their tail angle density is $(N-1)!/(2\pi)^{N-1}$ on $\Omega$. By \eqref{eq:trace2072-jacobian} their $B$-density on $\mathcal E$ is proportional to $\prod_j(B_{j-1}+B_j)^{-1}$ with the preceding normalization. Equivalently their admissible log ratios $l$ are uniform in the indicated finite-volume region.
+
+Let $x_1=0$, $x_j=\log(B_j/B_1)$ for $j\ge2$, and write $c=\sum B=1/2$. Then $B_j=c e^{x_j}/\sum_l e^{x_l}$. The tail Jacobian is $\prod_j B_j/c$, by taking the determinant of $\operatorname{diag}(B_{\rm tail})-B_{\rm tail}B_{\rm tail}^{\mathsf T}/c$. Each edge sum is $2\sqrt{B_{j-1}B_j}\cosh((x_j-x_{j-1})/2)$, so after cancellation the tail $x$-density is proportional to
+\[
+ \prod_{j=1}^N k(x_j-x_{j-1}),\qquad k(s)=\frac1{2\cosh(s/2)},\qquad x_0=x_N.
+\]
+In other words, take $N$ independent increments of density $f=k/\pi$, condition their sum to be zero by density disintegration, and integrate the resulting cyclic bridge starting at $x_1=0$. The density in the $N-1$ free increments is $\prod_j f(s_j)/f^{*N}(0)$ with $s_N=-\sum_{j<N}s_j$; the normalizing convolution is strictly positive and finite. The normalized exponentials of the bridge give exactly the edge law above.
+
+For an independent normalization check, substitution $u=e^s$ and Euler beta/reflection with $a=1/2-i\xi$ give $\widehat k(\xi)=\pi/\cosh(\pi\xi)$ for the Fourier phase $e^{-i\xi s}$. Thus $k^{*N}(0)=\pi^{N-2}\mathrm{B}(1/2,N/2)/2$ by Fourier inversion and the substitution $v=\tanh(\pi\xi)$. The unnormalized edge-simplex integral equals $k^{*N}(0)/c$. At $N=2m+1$ and $c=1/2$ this gives precisely the second volume formula above.
+
+\subsection{Microscopic tangent conditioning at the clock, not a global metric bound}
+Take mean-zero angular tangents modulo rotation at the regular clock, and put $q_j=N\,\delta t_j/(2\pi)$ and $h_j=2N\,\delta B_j$. The clock cotangents have zero sum, so logarithmic differentiation, including the zero mean of the logarithmic derivatives over all rows, gives
+\[
+ N\delta A_j=\tfrac12\sum_{l\ne j}\cot(\pi(j-l)/N)\,\delta t_l
+ =\tfrac12(h_{j-1}+h_j).
+\]
+The unhalved cotangent convolution has Fourier symbol $c_k=-i(N-2k)$ at $1\le k<N$ for the convention $e^{-2\pi ikj/N}$. Indeed $c_0=0$ and multiplying $i(z+1)/(z-1)$ by $z^{-1}-1$ gives $-i(1+z^{-1})$. Summing at the nonidentity $N$th roots gives $c_1=-i(N-2)$ and $c_k-c_{k-1}=2i$ for $2\le k<N$. Consequently the absolute Fourier multiplier from $h$ to the unfolded $q$ is $\sin(\pi x/2)/(\pi x)$, $x=|1-2k/N|$. Its range lies in $[1/\pi,1/2]$. Parseval gives
+\[
+ \pi^{-1}\|h\|_2\le \|q\|_2\le \tfrac12\|h\|_2,
+\]
+uniformly over odd dimensions at this one tangent. It does not bound the inverse globally. Even dimensions differ: at $N=4$, the antipodal rectangle $\{1,-1,e^{it},-e^{it}\}$ has constant derivative modulus $2|1-e^{2it}|$ at every root. Varying $0<t<\pi/2$ keeps normalized amplitudes fixed with inequivalent spectra. No even-dimensional inversion, physical inverse-amplitude law, deterministic Heisenberg plateau, or weak Sine$_2$ follows here.

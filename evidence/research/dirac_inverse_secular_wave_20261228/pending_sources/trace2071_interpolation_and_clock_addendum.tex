@@ -1,0 +1,13 @@
+\paragraph{Bracketing cardinal functions and a regular-gap entropy obstruction.}
+For a simple circular interpolation array of $M\ge2$ nodes with monic polynomial $P$, put $L_j(u)=P(u)/((u-z_j)P'(z_j))$ at a new unit-circle point $u$. Its inverse-derivative amplitude in $(z-u)P(z)$ is $|P(u)|^{-1}$. The amplitudes at the old sites divided by this one are exactly $|L_j(u)|$. Thus, if $L,R$ are the two nodes bracketing $u$ on its open arc,
+\[
+ |L_L(u)|+|L_R(u)|>1,\qquad \sum_j|L_j(u)|^2>1/2,
+ \qquad p_*=(1+\textstyle\sum_j|L_j(u)|^2)^{-1}.
+\]
+At an existing interpolation site the square sum is one. The lower bound $1/2$ is sharp at each fixed $M\ge2$ by placing the two bracketing sites symmetrically next to $u$ in the triple collision, with all others kept away.
+
+Even an everywhere Planck-separated and quasiuniform array need not have divergent source entropy. Take $M=N-1$ equally spaced clock nodes and append $u=e^{2\pi it/M}$, with fixed $0<t<1$. Its secular polynomial is $(z^M-1)(z-u)$. The inserted amplitude is $(2|\sin\pi t|)^{-1}$ and the old amplitudes are $(2M|\sin(\pi(j-t)/M)|)^{-1}$. Since $L_j(u)=M^{-1}\sum_{k=0}^{M-1}(u/z_j)^k$, finite Fourier orthogonality gives $\sum_j|L_j(u)|^2=1$ exactly. Consequently
+\[
+ p_*=\tfrac12,\qquad p_j=\frac{\sin^2(\pi t)}{2M^2\sin^2(\pi(j-t)/M)}.
+\]
+Writing $d_j=\operatorname{dist}(j-t,M\mathbb Z)$ yields $p_j\le C_t(1+d_j)^{-2}$ by the lower chord inequality. At most two indices lie in each successive unit-distance band, so $\sum_j-p_j\log p_j=O_t(1)$ by summability of $k^{-2}\log(1+k)$ and monotonicity of $-x\log x$ for $0<x<e^{-1}$. At $t=1/2$ all unfolded gaps range from $N/(2M)$ to $N/M$. A bounded observation window under uniform origin meets the defect with probability $O(1/N)$; otherwise its spacing is $N/M\to1$. Therefore the weak local limit is the rigid unit clock. For all sufficiently large $N$ no clock multiple $M,2M$ lies in $[5N/4,7N/4]$, so the full trace is exactly $u^m$ there and $V_N=(8/3+o(1))/N$. The degree-$N$ clock has the same limiting local field and $V_N=0$, but instead $H=\log N$. These are nonnative comparators, not evidence against the literal Floquet claim.
