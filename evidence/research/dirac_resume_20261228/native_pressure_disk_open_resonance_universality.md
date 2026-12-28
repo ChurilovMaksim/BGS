@@ -1,6 +1,6 @@
 # An unconditional DPP law for genuine interior resonances at the native pressure radius
 
-**Candidate.** Fix the literal zero-twist propagator $U_N=e^{iN\tau A_N}M_N$, $\tau=10^{-80}$, on $N=41^n$. Put $P=P_F(-\phi/2)>0$ for the half pressure of the actual classical map as in TRACE-632. Work first with a fixed number $d\ge1$ of ports from one native closed short preparation $E=Y_NV_N^0$ of TRACE-2011, and its true exterior $A=QU_NQ|_{\operatorname{ran}Q}$, $Q=I-EE^*$. Eigenvalues are counted algebraically, with no angular change and no radial projection. Define $R_P=e^{-P/2}$.
+**TRACE-2042 candidate.** Fix the literal zero-twist propagator $U_N=e^{iN\tau A_N}M_N$, $\tau=10^{-80}$, on $N=41^n$. Put $P=P_F(-\phi/2)>0$ for the half pressure of the actual classical map as in TRACE-632. Work first with a fixed number $d\ge1$ of ports from one native closed short preparation $E=Y_NV_N^0$ of TRACE-2011, and its true exterior $A=QU_NQ|_{\operatorname{ran}Q}$, $Q=I-EE^*$. Eigenvalues are counted algebraically, with no angular change and no radial projection. Define $R_P=e^{-P/2}$.
 
 **Unconditional interior law.** On the open disk $|z|<R_P$, the spectrum of the actual $A$ converges in law **over the preparation** to the restriction of the determinantal process on the unit disk with area kernel
 $$
@@ -21,6 +21,8 @@ $$
 At every $R_P<r<1$, this radius cannot be improved just with the native exponential short trace envelope and the same preparation moment comparison: simple deterministic passive spectra obeying that envelope, even every positive clock, can have a number of true compression poles inside $|z|<r$ tending to infinity in probability (rank one). This is an actual pole-count obstruction, not just a failure of a sufficient estimate. No assertion here evaluates the literal near-unit-circle law $\mathcal D_d$ of TRACE-2036 at radii $e^{-y/N}$.
 
 ## 1. Analytic return field and actual pressure estimate
+
+The native preparation distribution is exactly TRACE-2011, §1 (2): choose $1/2<\gamma<1$, $K=41^{\lceil(\log N)^\gamma/\log 41\rceil}$, and the length $\lceil K^{10}(\log N)^2\rceil=N^{o(1)}$ literal translated-kick product with uniform high marks $b_t=(N/K)u_t$ conditioned on exact native closure. This is the single draw $Y_N$, reused for every port in the frozen basis. Its fixed balanced-degree $j$ moment differs from the Haar projector in norm by $O_{j,A}(N^{-A})$ for each fixed $j,A$. All calculations concern $U_N$ as the unchanged passive unitary, not the spectrum of the drive used to prepare the ports.
 
 Write $q_m=N^{-1}\operatorname{Tr}U_N^m$. TRACE-632 §2, (C4), gives for $j_*=\lfloor(\log N)/P\rfloor$ the actual native estimate
 $$
@@ -114,7 +116,7 @@ $$
  (1-|z|^2)^{(d-1)/2}(1-|w|^2)^{(d-1)/2}
        \sum_{j=0}^{N-d-1}\frac{(j+d)!}{\pi j!(d-1)!}(z\bar w)^j .
 $$
-The series converges locally uniformly to (1), by the geometric binomial sum. Local diagonal boundedness and Hadamard's inequality dominate the compact Laplace expansion, giving the weak determinantal process. This identifies the determinant zeros of (8) on the entire disk as that classical reference, and therefore proves the true native restriction. For rank one this reference is the Bergman zero process. Its expected count in $|z|<r$ is finite, explicitly $d r^2/(1-r^2)$ (integrate the diagonal of (1)). We have not proved convergence of the *unbounded* deep-disk counts for the native design: exceptionally tiny normalized determinants would require a distinct uniform small-value estimate.
+The series converges locally uniformly to (1), by the geometric binomial sum. Local diagonal boundedness and Hadamard's inequality dominate the compact Laplace expansion, giving the weak determinantal process. This identifies the determinant zeros of (8) on the entire disk as that classical reference, and therefore proves the true native restriction. For rank one this reference is the Bergman zero process. The full Gaussian matrix determinant zero identification is prior work: Manjunath Krishnapur, *From random matrices to random analytic functions*, Ann. Probab. 37 (2009), 314--346, [Theorems 4--5](https://arxiv.org/abs/0711.1378). The argument here is an independent calibration from the already registered truncation density, not a novelty claim for that random analytic function or its kernel. Its expected count in $|z|<r$ is finite, explicitly $d r^2/(1-r^2)$ (integrate the diagonal of (1)). We have not proved convergence of the *unbounded* deep-disk counts for the native design: exceptionally tiny normalized determinants would require a distinct uniform small-value estimate.
 
 ## 5. Sharp pressure-only obstruction by true poles, not only a large mean
 
