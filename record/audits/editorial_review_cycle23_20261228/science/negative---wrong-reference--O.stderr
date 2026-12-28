@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle23_20261228/science/check_hankel.py", line 65, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle23_20261228/science/check_hankel.py", line 34, in main
+    req(b==independent,'sin/cos quotient crosscheck')
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle23_20261228/science/check_hankel.py", line 8, in req
+    if not v:raise ArithmeticError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: sin/cos quotient crosscheck

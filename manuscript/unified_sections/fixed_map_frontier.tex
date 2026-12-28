@@ -87462,8 +87462,6 @@ dynamics.
 
 \endgroup
 
-\paragraph{New scoped frontier result: \texttt{BGS-TRACE-1598}.}
-% Appended proof source SHA256: cc8b610efc15600734b861aec1d8c0aab40fcdf40973c2f64201f3de7368072b
 \begingroup\setlength{\emergencystretch}{3em}
 \section{A complete rational moment/sum-of-squares test for the circular
 spectral
@@ -87471,12 +87469,10 @@ phases}\label{bgs-trace-1598-a-complete-rational-momentsum-of-squares-test-for-t
 
 \textbf{Registry:} BGS-TRACE-1598.
 
-The full phase logarithmic convolution characterization in
-\path{circular_beta2_log_convolution_phase_stability.md} SHA256
-\texttt{8cf3fb69e8f96803\allowbreak 35d64d0b9d536f47\allowbreak eea293621e01ad50\allowbreak 8079e8e40199463c}
-admits a hierarchy consisting only of real Hankel positivity tests with
-\textbf{rational reference coefficients}; it is not only a collection of
-moment consequences. This is a characterization of the abstract
+The real logarithmic convolution characterization of
+\BgsSource{mathematics/fixed-map/circular_beta2_log_convolution_phase_stability.md}{TRACE-1597}
+admits a complete hierarchy of real Hankel positivity tests with
+\textbf{rational reference coefficients}, not merely separate moment consequences. This is a characterization of the abstract
 admissible material-density laws, not an unconditional moment bound for
 the actual BGS spectrum.
 
@@ -87486,8 +87482,12 @@ material subprobability \(\mu\) forward to \(\lambda\) by this map. Let
 probability. The scaled reference probability \(p(dt)\) of the real
 convolution criterion is even, has exponential moments for
 \(|s|<\pi/2\), and has moment generating function \(\tan s/s\) on this
-interval: its Fourier transform is \(\tanh\xi/\xi\) from the parent
-theorem, continued to the strip allowed by its exponential tail. Write
+interval. Indeed the real reference density in unscaled log coordinates has
+tail \(O(e^{-|x|})\) and Fourier transform
+\(2\tanh(\pi\xi/2)/(\pi\xi)\). The scaling \(t=2x/\pi\)
+gives transform \(\tanh\xi/\xi\) and tail \(O(e^{-\pi|t|/2})\).
+Analytic continuation to the strip of exponential integrability gives the
+stated moment generating function. Write
 \(c_j=\int t^j p(dt)\). All \(c_{2n+1}=0\), and \(c_{2n}=(2n)!b_n\) are
 positive rational numbers, determined by \[
  b_0=1,\qquad (2n+1)b_n=\sum_{k=0}^{n-1}b_k b_{n-1-k}\quad(n\ge1).
@@ -87497,7 +87497,7 @@ particular \(c_0=1,c_2=2/3,c_4=16/5,c_6=272/7\).
 \textbf{Theorem.} A positive material subprobability is Green-admissible
 if and only if all its absolute polynomial moments exist and the real
 numbers \[
- d_j=c_j-\sum_{k=0}^j {j\choose k}a_k c_{j-k}
+ d_j=c_j-\sum_{k=0}^j \binom{j}{k}a_k c_{j-k}
 \] have \((d_{i+j})_{0\le i,j\le n}\succeq0\) for every finite
 \(n\ge0\). Equivalently all quadratic forms with \textbf{rational}
 coefficients are nonnegative (after the variable scaling no irrational
@@ -102027,162 +102027,211 @@ The H\"older-Schur proof remains valid for the linear-Haar ensemble. The physica
 \section{Uniform conditional Frostman bounds on additive fibres of actual Gibbs measures by homoclinic translations; polynomial coherent covariance cap}\label{bgs-1819-uniform-conditional-frostman-bounds-on-additive-fibres-of-actual-gibbs-measures-by-homoclinic-translations-polynomial-coherent-covariance-cap}
 
 % Historical integration metadata: mandatory exact-head checks remain pending.
-\textbf{Registry:} BGS-TRACE-1819. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
+\textbf{Registry:} BGS-TRACE-1819. Scoped analytic proof with independent mathematical review; finite controls and Lean kernels address constituent identities only.
 
-\textbf{Candidate new theorem for independent review.} This is a geometric strengthening of TRACE1293's qualitative atomless conditional measures and of the recent conditional packet-purity argument in \nolinkurl{native-logarithmic-packet-filter-uniform-phase-and-purity-companion.md} (SHA 75e68f06\ldots, §3). It uses the actual geometric Gibbs equilibrium of the native linear conjugacy, \textbf{not Haar}, not absolute continuity of convolution and not Shannon entropy alone. The key device is uniform quasi-invariance of a Gibbs measure under finite-height homoclinic translations, obtained directly from its two-sided linear Bowen-box Gibbs bounds and Lebesgue approximate identity. Vertical joint translations preserve the \textbf{exact} additive factor, so the same bounded-Radon--Nikodym inequalities pass to the true conditional disintegrations. Separated algebraic homoclinic lattices then yield a uniform conditional Frostman exponent, and a Gram Schur bound yields a nearly optimal incoming-packet operator covariance cap without dropping any mass. This is a near-cubic logarithmic-time quasimode rank input, not a long-time pin or BGS universality theorem.
+This theorem strengthens the qualitative atomless conditional measure result of TRACE1293 and the conditional packet-purity argument in
+\BgsSource{mathematics/fixed-map/native-logarithmic-packet-filter-uniform-phase-and-purity-companion.md}{the uniform phase-filter companion}, \S3.
+% Historical source locator: SHA 75e68f06...
+It concerns the actual geometric Gibbs equilibrium of the native linear conjugacy, not Haar measure or a convolution density. Uniform quasi-invariance under finite-height homoclinic translations follows from two-sided linear Bowen-box Gibbs bounds and a Lebesgue approximate identity. Joint vertical translations preserve the exact additive factor, so the same Radon--Nikodym inequalities pass to the exact conditional probabilities. Separated algebraic homoclinic lattices yield a uniform conditional Frostman exponent; a Gram Schur bound then gives a nearly optimal incoming-packet covariance cap without removing mass. This provides a near-cubic logarithmic-time quasimode rank input, not a long-time pin or BGS universality theorem.
 
-\subsection{1. General theorem on a quadratic hyperbolic torus}\label{bgs-1819-general-theorem-on-a-quadratic-hyperbolic-torus}
+\subsection{General theorem on a quadratic hyperbolic torus}\label{bgs-1819-general-theorem-on-a-quadratic-hyperbolic-torus}
 
-Let L\ensuremath{\in}SL(2,Z) be hyperbolic with positive eigenvalues \ensuremath{\lambda}\textgreater1, \ensuremath{\lambda}\^{}-1 and irrational real eigenspaces, H=log \ensuremath{\lambda}. (The following proof works also if both eigenvalues negative by using their absolute values.) For each i=1,\ldots,k, k\ensuremath{\ge}2 fixed, let \ensuremath{\mu}\_i be a Gibbs equilibrium of a fixed real Hölder potential \ensuremath{\psi}\_i for L, with uniform fixed-radius Gibbs Bowen-ball bounds. These inputs hold for the actual native mixing linear cat and its geometric equilibrium \ensuremath{\mu}=h\_*area by TRACE1307 eq. (3). Write \ensuremath{\Delta}\_i=osc \ensuremath{\psi}\_i=max \ensuremath{\psi}\_i\ensuremath{-}min \ensuremath{\psi}\_i. Fix signs \ensuremath{\varepsilon}\_i\ensuremath{\in}\{\ensuremath{-}1,1\} and define additive factor S(x\_1,\ldots,x\_k)=\ensuremath{\sum}\_i \ensuremath{\varepsilon}\_i x\_i mod Z\ensuremath{{}^2}. Let \ensuremath{\sigma}=S\_*(\ensuremath{\otimes}\_i \ensuremath{\mu}\_i), and let \ensuremath{\kappa}\_t be the exact regular conditional probabilities on S\^{}-1(t). Let \ensuremath{\pi}\_free denote the projection to the first k\ensuremath{-}1 coordinates, which identifies each additive fibre with the full product torus (the last coordinate uniquely determined by t and the others). Use the maximum of individual torus distances. If
+Let \(L\in\mathrm{SL}(2,\mathbb Z)\) be hyperbolic with positive eigenvalues \(\lambda>1,\lambda^{-1}\) and irrational real eigenspaces, and put \(H=\log\lambda\). The proof also works for negative eigenvalues upon using their absolute values in the decay estimates. For each \(i=1,\ldots,k\), where \(k\ge2\) is fixed, let \(\mu_i\) be a Gibbs equilibrium of a fixed real Hölder potential \(\psi_i\) for \(L\), with uniform fixed-radius Gibbs Bowen-ball bounds. These inputs hold for the actual native mixing linear cat and its geometric equilibrium \(\mu=h_*\mathrm{area}\) by TRACE1307, equation (3). Write \(\Delta_i=\operatorname{osc}\psi_i=\max\psi_i-\min\psi_i\). Fix signs \(\varepsilon_i\in\{-1,1\}\) and define the additive factor
+\[
+ S(x_1,\ldots,x_k)=\sum_i\varepsilon_i x_i\pmod{\mathbb Z^2},
+ \qquad \sigma=S_*\left(\bigotimes_i\mu_i\right).
+\]
+Let \(\kappa_t\) be the exact regular conditional probabilities on \(S^{-1}(t)\). Projection \(\pi_{\mathrm{free}}\) to the first \(k-1\) coordinates identifies each additive fibre with a full product torus: the last coordinate is uniquely determined by \(t\) and the others. Use the maximum of individual torus distances. If
+\[
+ d_k=2(k-1)-\frac{2}{H}\sum_i\Delta_i>0,\tag{1}
+\]
+then for \(\sigma\)-almost every \(t\), simultaneously for every center \(z\in(\mathbb T^2)^{k-1}\) and every \(r>0\),
+\[
+ \kappa_t\{\operatorname{dist}_{\max}(\pi_{\mathrm{free}}x,z)\le r\}
+ \le C_k r^{d_k}.\tag{2}
+\]
+The constant may depend on the fixed map, potentials, equivalent norm, and \(k\), but not on \(t\). This uniform Frostman bound excludes atoms and slow conditional concentration; it requires neither absolute continuity nor a dimension assumption on \(\sigma\). The conditionals can remain singular. In the actual repeated native \(\mu\) of TRACE1293, \(k=2\) gives \(d_2=2-4\operatorname{osc}\psi/H\) with \(\psi=-\phi\), the geometric pressure-zero potential. The explicit estimate \(\|\phi-H\|_\alpha\le3\cdot10^{10}\tau\) of TRACE1307 at \(\tau=10^{-80}\) gives \(\Delta\le6\cdot10^{-70}\), so \(d_2\) is extremely close to 2. For fixed \(k\) identical measures the formula is \(d_k=2(k-1)-2k\Delta/H\).
 
-d\_k = 2(k\ensuremath{-}1)\ensuremath{-}(2/H) \ensuremath{\sum}\_i \ensuremath{\Delta}\_i \textgreater0, (1)
+\subsection{Explicit homoclinic translations with controlled Gibbs cost}\label{bgs-1819-explicit-homoclinic-translations-with-controlled-gibbs-cost}
 
-then for \ensuremath{\sigma}-a.e. t \textbf{simultaneously every center} z\ensuremath{\in}(T\ensuremath{{}^2})\^{}\{k\ensuremath{-}1\} and every r\textgreater0,
+Let \(\Pi_s,\Pi_u\) be the real stable and unstable projections of \(L\); for \(m\in\mathbb Z^2\) define \(z_m=\Pi_s m\pmod{\mathbb Z^2}\). Since \(\Pi_s+\Pi_u=I\), the point \(z_m\) is also represented by \(-\Pi_u m\). Its linear orbit distances satisfy
+\[
+ d(L^jz_m,0)\le C_L|m|\lambda^{-|j|},\qquad j\in\mathbb Z,\tag{3}
+\]
+using the stable lift forward and unstable lift backward. No single lift is required at every date. The point is exactly homoclinic, and \(z_{m+m'}=z_m+z_{m'}\pmod1\). For any one of the fixed potentials \(\psi\), set
+\[
+ D_\psi(m)=\sum_{j\in\mathbb Z}\sup_{x\in\mathbb T^2}
+ |\psi(x+L^j z_m)-\psi(x)|.\tag{4}
+\]
+For a fixed Hölder exponent \(\alpha>0\) and seminorm \(K\), the terms are at most \(\min\{\Delta,K(C_L|m|\lambda^{-|j|})^\alpha\}\). Choose the integer \(n_m=\lceil H^{-1}\log(C_0(1+|m|))\rceil\), with sufficiently large fixed \(C_0\). The terms \(|j|\le n_m\) sum to at most \((2n_m+1)\Delta\); outside this interval, (3) and Hölder continuity give a geometric tail bounded by a fixed constant \(C_{\psi,L}\), uniformly in \(m\). Hence
+\[
+ D_\psi(m)\le\frac{2\Delta}{H}\log(1+|m|)+C_{\psi,L}.\tag{5}
+\]
+The same \(D_\psi\) bounds \(m\) and \(-m\) by translation of the supremum variable. Thus the cost grows logarithmically in the integer index and depends on the potential oscillation rather than the full norm or entropy.
 
-\ensuremath{\kappa}\_t\{dist\_max(\ensuremath{\pi}\_free x,z)\ensuremath{\le}r\} \ensuremath{\le} C\_k r\^{}\{d\_k\}. (2)
+\subsection{Quasi-invariance from two-sided Gibbs Bowen balls without reference to a density}\label{bgs-1819-quasi-invariance-from-two-sided-gibbs-bowen-balls-without-reference-to-a-density}
 
-The constant may depend on the fixed map, potentials, equivalently chosen norm, and k, but \textbf{not t}. This uniform Frostman bound quantitatively excludes atoms and slow conditional concentration; it requires neither absolute continuity nor a dimension assumption on \ensuremath{\sigma}. The conditional measures can remain singular. In the actual repeated native \ensuremath{\mu} of TRACE1293, k=2, d\_2=2\ensuremath{-}4 osc\ensuremath{\psi}/H, with \ensuremath{\psi}=-\ensuremath{\phi} the geometric pressure-zero potential. TRACE1307's explicit native estimate \textbar\textbar \ensuremath{\phi}\ensuremath{-}H\textbar\textbar\_\ensuremath{\alpha}\ensuremath{\le}3\ensuremath{\cdot}10\^{}10 \ensuremath{\tau} at \ensuremath{\tau}=10\^{}-80 gives \ensuremath{\Delta}\ensuremath{\le}6\ensuremath{\cdot}10\^{}-70, so d\_2 extremely close to 2. Formula extends directly to fixed k identical \ensuremath{\mu} with d\_k=2(k\ensuremath{-}1)\ensuremath{-}2k\ensuremath{\Delta}/H.
+Fix a sufficiently small radius \(\delta\) of a translation-invariant adapted torus distance and define the two-sided Bowen sets
+\[
+ B_n(x)=\{y:d(L^j y,L^j x)<\delta,\ -n\le j\le n\}.
+\]
+By linearity on the torus, \(B_n(x)=x+B_n(0)\) exactly. With \(\delta\) sufficiently small, the centered lift differences are unique and satisfy the linear recurrence: their difference from the next linear image is integral of norm smaller than that of any nonzero lattice vector. The unstable component at \(+n\) and stable component at \(-n\) bound their initial components, giving diameter at most \(C\delta\lambda^{-n}\), as in TRACE1307. Lebesgue volume is strictly positive because \(B_n(0)\) contains a small ordinary ball of comparable radius. These are two-sided balls with diameters tending to zero, not one-sided balls retaining fixed stable width.
 
-\subsection{2. Explicit homoclinic translations with controlled Gibbs cost}\label{bgs-1819-explicit-homoclinic-translations-with-controlled-gibbs-cost}
+The Gibbs property for the measure \(\mu\) of potential \(\psi\) is uniform in \(x,n\) for the fixed \(\delta\):
+\[
+\begin{aligned}
+ C_G^{-1}\exp\!\left(\sum_{j=-n}^n\psi(L^jx)-(2n+1)P(\psi)\right)
+ &\le\mu(B_n(x))\\
+ &\le C_G\exp\!\left(\sum_{j=-n}^n\psi(L^jx)-(2n+1)P(\psi)\right).
+\end{aligned}\tag{6}
+\]
+The standard one-sided Gibbs property gives this by invariance, starting at \(L^{-n}x\) and using length \(2n+1\); constants are unchanged. TRACE1307 states precisely this form for the actual \(\mu\). Pressure cancels upon comparing translated centers. Equations (4) and (6) imply simultaneously for all \(x,n\),
+\[
+\begin{aligned}
+ C_G^{-2}e^{-D_\psi(m)}\mu(B_n(x))
+ &\le\mu(B_n(x+z_m))\\
+ &\le C_G^2 e^{D_\psi(m)}\mu(B_n(x)).
+\end{aligned}\tag{7}
+\]
 
-Let \ensuremath{\Pi}\_s,\ensuremath{\Pi}\_u be the real stable/unstable projections of L; for m\ensuremath{\in}Z\ensuremath{{}^2} define z\_m=\ensuremath{\Pi}\_s m mod Z\ensuremath{{}^2}. Since \ensuremath{\Pi}\_s+\ensuremath{\Pi}\_u=I, z\_m is also represented by \ensuremath{-}\ensuremath{\Pi}\_u m. Its linear orbit distances satisfy
+We derive measure comparison directly, without differentiating singular densities or invoking doubling. Write \(b_n=\operatorname{Leb}(B_n(0))\), using normalized Haar Lebesgue measure only as an integration kernel. For continuous \(f\ge0\), multiply (7) by \(f(x)/b_n\) and integrate with respect to Lebesgue measure. By Fubini, the term involving \(\mu(B_n(x))\) tends to \(\int f\,d\mu\): the inner normalized integral averages \(f\) over \(y-B_n(0)\) and tends uniformly to \(f(y)\) by the vanishing diameter and uniform continuity. The translated term similarly tends to \(\int f(y-z_m)\,d\mu(y)\). With \(T_z\) denoting translation, use \(\pm m\) (the same \(D_\psi\)) to obtain
+\[
+ K_m^{-1}\mu\le (T_{z_m})_*\mu\le K_m\mu,
+ \qquad K_m=C_G^2e^{D_\psi(m)}\le C(1+|m|)^{2\Delta/H}.\tag{8}
+\]
+The passage from nonnegative continuous tests to Borel measures follows by regularity on compact space. Thus each homoclinic translate and \(\mu\) are mutually absolutely continuous with bounded Radon--Nikodym derivatives; this is not a Haar density assertion. The Gibbs radius and \(C_G\) were fixed once, and (5) controls all \(m\), independently of the Bowen scale and center. This scalar argument uses no quantum holonomy approximation.
 
-d(L\^{}j z\_m,0) \ensuremath{\le} C\_L \textbar m\textbar{} \ensuremath{\lambda}\^{}\{-\textbar j\textbar\}, j\ensuremath{\in}Z, (3)
+\subsection{Separated homoclinic lattice and preservation of exact product-conditionals}\label{bgs-1819-separated-homoclinic-lattice-and-preservation-of-exact-product-conditionals}
 
-using stable lift forward and unstable lift backward. No guessed single lift at every date is used. It is an exact toral homoclinic point; z\_\{m+m'\}=z\_m+z\_m' mod1. Let \ensuremath{\psi} be any of the fixed potentials and set
+For uniform packing at integer height \(M\), since \(L\) is an integral \(2\times2\) hyperbolic matrix, its stable projector
+\(\Pi_s=(\lambda I-L)/(\lambda-\lambda^{-1})\) has entries in the fixed real quadratic number field \(\mathbb Q(\lambda)\). Its field conjugate under \(\lambda\leftrightarrow\lambda^{-1}\) is \(\Pi_u\). Fix a positive integer \(d\) clearing denominators so all entries of \(d\Pi_s\) are algebraic integers. If \(m,m'\) are distinct with \(|m|_\infty,|m'|_\infty\le M\), put \(v=m-m'\). If \(\Pi_s v\) were integral, it would be an integer vector on the irrational stable line, hence zero; then \(v\) would be an integer vector on the irrational unstable line, so \(v=0\), a contradiction. At least one coordinate of \(\Pi_s v-a\) is therefore nonzero for a nearest integer vector \(a\). For such coordinate \(\alpha\), the nonzero algebraic integer \(d\alpha\) satisfies \(|d^2\alpha\alpha'|\ge1\) by its field norm. The conjugate satisfies \(|\alpha'|\le C(1+M)\), since it is the corresponding coordinate of \(\Pi_u v-a\) and both \(v,a\) are \(O(M)\). Thus \(|\alpha|\ge c/(1+M)\). In a fixed equivalent torus norm this proves
+\[
+ d(z_m,z_{m'})\ge\frac{c_L}{1+M},\qquad
+ m\ne m',\quad |m|_\infty,|m'|_\infty\le M.\tag{9}
+\]
+All \((2M+1)^2\) height-\(M\) points are distinct and separated. The argument uses at least one nonzero coordinate and requires no equidistribution. For the actual cat the field is \(\mathbb Q(\sqrt2)\).
 
-D\_\ensuremath{\psi}(m) = \ensuremath{\sum}\_\{j\ensuremath{\in}Z\} sup\_\{x\ensuremath{\in}T\ensuremath{{}^2}\}\textbar \ensuremath{\psi}(x+L\^{}j z\_m)\ensuremath{-}\ensuremath{\psi}(x)\textbar{} . (4)
+For \(k\) variables take arbitrary \(m_1,\ldots,m_{k-1}\) with \(|m_i|_\infty\le M\) and define
+\(m_k=-\varepsilon_k\sum_{i<k}\varepsilon_i m_i\), so \(|m_k|=O_k(M)\) and \(\sum_i\varepsilon_i z_{m_i}=0\) exactly on the torus. The joint translation \(T_{\mathbf m}(x)_i=x_i+z_{m_i}\) therefore preserves \(S\) exactly. By product Radon--Nikodym bounds (or iterated nonnegative integration) the product measure \(\nu=\bigotimes_i\mu_i\) and its translate satisfy
+\[
+ K_M^{-1}\nu\le (T_{\mathbf m})_*\nu\le K_M\nu,
+ \qquad K_M=C_k(1+M)^{(2/H)\sum_i\Delta_i}.\tag{10}
+\]
+Both measures have the same factor \(\sigma\), since \(ST_{\mathbf m}=S\). Their conditional measures over \(\sigma\) can respectively be chosen as \(\kappa_t\) and \((T_{\mathbf m})_*\kappa_t\), by disintegration uniqueness. Apply (10) to the intersection of any Borel set of the total space with the inverse image of a Borel factor subset. Since the inequalities hold for every such factor subset, the corresponding conditional inequalities hold \(\sigma\)-almost everywhere for that total-space set. First use a countable generating algebra of Borel sets in the compact product torus, remove its countable union of null sets, then extend the measure inequalities by the monotone class theorem. The integer tuples \(\mathbf m\) are themselves countable; remove their countable union of null sets also. On one full \(\sigma\)-measure set, simultaneously for every such translation and every Borel set,
+\[
+ K_M^{-1}\kappa_t\le (T_{\mathbf m})_*\kappa_t\le K_M\kappa_t.\tag{11}
+\]
+This argument also works for singular \(\sigma\) and the native \(\mu*\mu\) is non-Haar. It assumes neither relative Gibbs specification nor passage from finite coarse conditioning to exact conditioning.
 
-For a fixed Hölder exponent \ensuremath{\alpha}\textgreater0 and seminorm K, the terms are at most min(\ensuremath{\Delta},K{[}C\_L \textbar m\textbar{} \ensuremath{\lambda}\^{}\{-\textbar j\textbar\}{]}\^{}\ensuremath{\alpha}). Choose integer n\_m=ceil(H\^{}-1 log(C\_0(1+\textbar m\textbar))) with C\_0 sufficiently large fixed. The terms \textbar j\textbar\ensuremath{\le}n\_m have sum\ensuremath{\le}(2n\_m+1)\ensuremath{\Delta}; outside this range (3) and Hölder give a tail bounded by a fixed geometric sum C\_\{psi,L\}, uniformly m. Hence
+Let \(A\) be a closed product-max ball of radius \(r\) in the first \(k-1\) coordinates. Its translates by \((z_{m_1},\ldots,z_{m_{k-1}})\) for all \(|m_i|_\infty\le M\) are pairwise disjoint when \(2r<c_L/(1+M)\), by (9) in at least one differing free coordinate. For every \(t\) of the common full-measure set, each translated ball has mass at least \(K_M^{-1}\) times that of the original by (11). Summing over the \((2M+1)^{2(k-1)}\) disjoint translates gives
+\[
+ \kappa_t(\pi_{\mathrm{free}}^{-1} A)
+ \le \frac{K_M}{(2M+1)^{2(k-1)}}\le C(1+M)^{-d_k}.
+\]
+Choose \(M\) as the integer floor of a fixed sufficiently small multiple of \(1/r\), so that disjointness holds and \(1+M\) is comparable to \(1/r\) for small \(r\). This proves (2); enlarge the constant for large \(r\). All centers and radii are simultaneously valid because (11) already holds for all Borel sets. This is stronger than averaged purity or atomlessness, without invoking a convergence-rate theorem for disintegration.
 
-D\_\ensuremath{\psi}(m) \ensuremath{\le} (2\ensuremath{\Delta}/H) log(1+\textbar m\textbar) + C\_\{psi,L\}. (5)
+\subsection{Actual rounded coherent packets, uniform covariance operator cap and no trim}\label{bgs-1819-actual-rounded-coherent-packets-uniform-covariance-operator-cap-and-no-trim}
 
-The same D bounds m and \ensuremath{-}m by translation of the supremum variable. In particular the cost grows only logarithmically in the integer index and depends on the potential \textbf{oscillation}, not its full entropy or norm.
+Specialize to the native \(L\), actual \(\mu=h_*\mathrm{area}\), potential \(\psi=-\phi\), and fixed \(k\). TRACE1293/1307 give the actual uniform Hölder exponent \(b=b_\tau=1/(1+10^{-70})\) for \(h\), and the Gibbs property already used. For \(y=(y_1,\ldots,y_k)\) sampled from \(\kappa_t\) in linear conjugacy coordinates, the physical positions are \(x_i=h^{-1}y_i\). Round each to the nearest equal-area grid center of spacing \(N^{-1}\), as in TRACE1817, with a fixed measurable tie convention. Let \(\Psi_{\mathrm{in},N}(y)\) be the tensor product of the actual normalized periodized Gaussian coherent vectors at these centers, conjugating the incoming representation when needed. Define
+\[
+ D_{t,N}=\int |\Psi_{\mathrm{in},N}(y)\rangle\langle\Psi_{\mathrm{in},N}(y)|\,d\kappa_t(y).
+\]
+This is the conditional packet covariance in the arithmetic companion for \(k=2\); it is positive, trace one, and measurable in \(t\) through finite grid cells.
 
-\subsection{3. Quasi-invariance from two-sided Gibbs Bowen balls without reference to a density}\label{bgs-1819-quasi-invariance-from-two-sided-gibbs-bowen-balls-without-reference-to-a-density}
+For fixed unrounded physical centers \(w_i\), the event \(\max_{i<k}d(x_i,w_i)\le r\) implies \(\max_{i<k}d(y_i,h(w_i))\le Cr^b\) by the actual forward Hölder estimate, without differentiating \(h^{-1}\). Equation (2) consequently yields for the same full-measure set and all \(w,r\),
+\[
+ \kappa_t\left\{\max_{i<k}d(h^{-1}y_i,w_i)\le r\right\}
+ \le Cr^{bd_k}.\tag{12}
+\]
+The actual covariance-preserving Weyl frame satisfies the uniform Gaussian overlap of TRACE1297,
+\( |\langle\psi_v,\psi_w\rangle|\le C\exp(-c|v-w|_N^2/N)\), in centered finite Weyl integer labels. Physical distance is equivalent to the label distance divided by \(N\). Rounding moves centers by \(O(N^{-1})\); the rounded distance is at least \(d-C/N\), and \((d-\delta)_+^2\ge d^2/2-\delta^2\). This gives a uniform physical-distance Gaussian bound after adjusting the constants, since \(\exp(CN\delta^2)\) stays bounded for \(\delta=O(N^{-1})\). The product overlap is bounded by \(C_k\exp(-c'N\max_{i<k}d(x_i,x_i')^2)\), since individual overlaps are at most one and conjugation preserves their moduli. A single physical free coordinate suffices for \(k=2\).
 
-Fix once a sufficiently small radius \ensuremath{\delta} of a translation-invariant adapted torus distance, and define two-sided Bowen sets
+Set \(w_i=h^{-1}y_i\) for each tuple in the kernel. From (12) and layer-cake integration, uniformly in \(t,y\),
+\[
+\begin{aligned}
+ \int |\langle\Psi_{\mathrm{in},N}(y),\Psi_{\mathrm{in},N}(y')\rangle|\,d\kappa_t(y')
+ &\le C_k\int\exp\!\left(-cN\max_{i<k}d(h^{-1}y_i,h^{-1}y_i')^2\right)d\kappa_t(y')\\
+ &\le C_k N^{-bd_k/2}.
+\end{aligned}\tag{13}
+\]
+Indeed, the Gaussian level sets \(u\in(0,1)\) have mass at most \(C[(-\log u)/(cN)]^{bd_k/2}\), by (12) also for large radii after enlarging the constant. Integration gives a finite fixed gamma integral independent of \(y,t,N\). The absolute kernel is symmetric, so the same bound holds in the other variable.
 
-B\_n(x)=\{y:d(L\^{}j y,L\^{}j x)\textless \ensuremath{\delta}, \ensuremath{-}n\ensuremath{\le}j\ensuremath{\le}n\}.
+The synthesis map \(J_t:L^2(\kappa_t)\to(\mathbb C^N)^{\otimes k}\) (with conjugate representation if needed), \(J_tf=\int\Psi_{\mathrm{in},N}(y)f(y)\,d\kappa_t(y)\), has \(\|J_t\|\le1\) by Cauchy--Schwarz. Moreover \(D_{t,N}=J_tJ_t^*\), and \(J_t^*J_t\) has the complex Gram kernel of packet inner products. Both have operator norm \(\|J_t\|^2\). Schur's bound on (13) gives
+\[
+ \|D_{t,N}\|\le C_kN^{-\gamma_k},\qquad
+ \gamma_k=\frac{bd_k}{2}=b\left[(k-1)-\frac{k\operatorname{osc}\psi}{H}\right].\tag{14}
+\]
+In particular \(\operatorname{Tr}D_{t,N}^2\le\|D_{t,N}\|\operatorname{Tr}D_{t,N}\le C_kN^{-\gamma_k}\), with no square-root purity loss. This is uniform in \(t\) outside the common null set for every \(N\), not just integrated over favorable fibres. For \(k=2\), \(\Delta\le6\cdot10^{-70}\), \(H>1\), and \(b=1/(1+10^{-70})\), so \(\gamma_2=b(1-2\Delta/H)>1-10^{-68}\). The exact \(q_N\) of the arithmetic companion satisfies \(q_N=\int\|D_{t,N}\|\,d\sigma\le CN^{-\gamma_2}\).
 
-By linearity on the torus, B\_n(x)=x+B\_n(0) exactly. With \ensuremath{\delta} fixed small enough uniqueness of centered lift differences each date implies diameter \ensuremath{\le}C\ensuremath{\delta} \ensuremath{\lambda}\^{}-n: the unstable component at +n and stable component at \ensuremath{-}n bound their initial components. The same geometry was used explicitly in TRACE1307. Lebesgue volume strictly positive because B\_n(0) contains a small ordinary ball of comparable radius. These are \textbf{two-sided} balls, with diameters tending to zero, not one-sided balls retaining fixed stable width.
+For the exact nonpair relatively independent joining \(\nu_h=\int\kappa_t\otimes\kappa_t\,d\sigma(t)\) of TRACE1293 (and its general identical-sign version for fixed \(k\)), pushed by \(h^{-1}\) on each shore, group the joint \(2k\)-leg rounded covariance \(\Omega_N\) by outgoing rounded product cell \(w\). The outgoing marginal is exactly physical product area, so every cell has \(p_w=N^{-2k}\), with outgoing product packet projector \(P_w\). Its incoming conditional covariance is a probability mixture of \(D_{t,N}\) over the actual outgoing signed sums. The exceptional \(\sigma\)-null set has zero mass even after conditioning on any cell of positive probability. Positivity and (14) give \(D_{w,N}\le C_kN^{-\gamma_k}I\) for every such cell, without discarding any. Exact product coherent resolution yields
+\[
+\begin{aligned}
+ \Omega_N &=\sum_w N^{-2k}P_w\otimes D_{w,N}\\
+ &\le C_kN^{-\gamma_k}\left(\sum_wN^{-2k}P_w\right)\otimes I
+ =C_kN^{-k-\gamma_k}I.
+\end{aligned}\tag{15}
+\]
+The trace remains exactly one; the original joining, marginals and invariance are unchanged. For \(k=2\) the cap \(CN^{-2-\gamma_2}\) improves the earlier qualitative trimmed bound in the logarithmic packet construction. Combine it with the already established positive squared-defect and filtered-trace estimates, retaining that construction's actual logarithmic-time cutoff. The unconstrained rank is at least \(cN^{2+\gamma_2}\), and the phase-constrained rank at least \(cN^{2+\gamma_2}/\log N\), using the same filter operator bound \(\|F_z\|\le\sqrt H\) (here \(H\) denotes the logarithmic filter length in that source). The packet-subspace proof and near-singular interpretation are in the separate companion; conditional geometry does not itself imply longer-time estimates or near-phase eigenvalues. There is no conclusion on a particular pinned spectral sample, a full supercritical growing-corridor joint gap, or BGS universality.
 
-The asserted Gibbs property for the measure \ensuremath{\mu} of potential \ensuremath{\psi} is uniform at every x,n, for this fixed \ensuremath{\delta}:
-
-C\_G\^{}-1 exp(\ensuremath{\sum}\_\{j=-n\}\^{}n \ensuremath{\psi}(L\^{}jx)\ensuremath{-}(2n+1)P(\ensuremath{\psi})) \ensuremath{\le} \ensuremath{\mu}(B\_n(x)) \ensuremath{\le} C\_G exp(\ensuremath{\sum}\_\{j=-n\}\^{}n \ensuremath{\psi}(L\^{}jx)\ensuremath{-}(2n+1)P(\ensuremath{\psi})). (6)
-
-For standard one-sided Gibbs property this follows by invariance and starting at L\^{}-n x with length2n+1; the constants unchanged by n or x. TRACE1307 states precisely this form for actual \ensuremath{\mu}. Pressure cancels when comparing translated centers. Equations (4),(6) give, simultaneously all x,n,
-
-C\_G\^{}-2 exp(-D\_\ensuremath{\psi}(m)) \ensuremath{\mu}(B\_n(x)) \ensuremath{\le} \ensuremath{\mu}(B\_n(x+z\_m)) \ensuremath{\le} C\_G\ensuremath{{}^2} exp(D\_\ensuremath{\psi}(m)) \ensuremath{\mu}(B\_n(x)). (7)
-
-We now derive actual measure comparison from these ball estimates; no differentiation of singular densities and no hidden doubling assumption. Write b\_n=Leb(B\_n(0)), using normalized Haar Lebesgue \textbf{only as an integration kernel}, not as \ensuremath{\mu}. For any continuous f\ensuremath{\ge}0, multiply (7) by f(x)/b\_n and integrate x with Lebesgue. By Fubini, the right expression for \ensuremath{\mu}(B\_n(x)) converges to \ensuremath{\int}f d\ensuremath{\mu}: its inner normalized integral is the average of f over y\ensuremath{-}B\_n(0), uniformly tending to f(y) by vanishing diameter and uniform continuity. Similarly the translated center expression converges to \ensuremath{\int}f(y\ensuremath{-}z\_m)d\ensuremath{\mu}(y). Hence for translation T\_z, its pushforward measures satisfy
-
-K\_m\^{}-1 \ensuremath{\mu} \ensuremath{\le} (T\_\{z\_m\})\_* \ensuremath{\mu} \ensuremath{\le} K\_m \ensuremath{\mu}, K\_m = C\_G\ensuremath{{}^2} exp(D\_\ensuremath{\psi}(m)) \ensuremath{\le} C(1+\textbar m\textbar)\^{}\{2\ensuremath{\Delta}/H\}. (8)
-
-Here use \ensuremath{\pm}m (same D), and the passage from continuous nonnegative test inequalities to Borel measures follows regularity on compact space. The statement says mutual absolute continuity with bounded Radon--Nikodym derivatives for every single homoclinic translation, not that \ensuremath{\mu} itself has a Haar density. The Gibbs radius and C\_G were fixed once, and (5) controls all m. Thus constants in (8) are uniformly polynomial in \textbar m\textbar{} as explicitly given, independent of B\_n scale and center. This argument is purely scalar, no quantum holonomy approximation.
-
-\subsection{4. Separated homoclinic lattice and preservation of exact product-conditionals}\label{bgs-1819-separated-homoclinic-lattice-and-preservation-of-exact-product-conditionals}
-
-We need a uniform packing estimate at height M. Since L is an integral 2\ensuremath{\times}2 hyperbolic matrix, stable projection \ensuremath{\Pi}\_s=(\ensuremath{\lambda} I\ensuremath{-}L)/(\ensuremath{\lambda}\ensuremath{-}\ensuremath{\lambda}\^{}-1) has entries in a fixed real quadratic number field K=Q(\ensuremath{\lambda}). Its conjugate under \ensuremath{\lambda}\ensuremath{\leftrightarrow}\ensuremath{\lambda}\^{}-1 is \ensuremath{\Pi}\_u. Choose fixed positive integer d clearing denominators so all d\ensuremath{\Pi}\_s entries are algebraic integers in K. (Any fixed rational denominators of the projector entries can be cleared; the eigenvalues are algebraic integers.) If m,m' are distinct with \textbar m\textbar\_\ensuremath{\infty},\textbar m'\textbar\_\ensuremath{\infty}\ensuremath{\le}M, put v=m\ensuremath{-}m'. If \ensuremath{\Pi}\_s v were integral, it would be an integer vector on the irrational stable line, hence zero. Then v lies on the irrational unstable line and is an integer vector, so v=0, contradiction. Thus at least one coordinate of \ensuremath{\Pi}\_s v\ensuremath{-}a is nonzero for the nearest integer vector a to \ensuremath{\Pi}\_s v. For such coordinate \ensuremath{\alpha}, d\ensuremath{\alpha} is a nonzero algebraic integer in K, so \textbar d\ensuremath{{}^2}\ensuremath{\alpha} \ensuremath{\alpha}'\textbar\ensuremath{\ge}1 by integer field norm. The conjugate satisfies \textbar \ensuremath{\alpha}'\textbar\ensuremath{\le}C(1+M), since it equals the corresponding coordinate of \ensuremath{\Pi}\_u v\ensuremath{-}a and both v and nearest integer a are O(M). Therefore \textbar \ensuremath{\alpha}\textbar\ensuremath{\ge}c/(1+M). With fixed equivalent torus norm, this proves
-
-d(z\_m,z\_m') \ensuremath{\ge} c\_L/(1+M), m\ensuremath{\ne}m', \textbar m\textbar\_\ensuremath{\infty},\textbar m'\textbar\_\ensuremath{\infty}\ensuremath{\le}M. (9)
-
-In particular all (2M+1)\ensuremath{{}^2} height-M points distinct and separated. This proof includes both coordinates (at least one necessarily has nonzero difference), and does not assume any Haar distribution of these points. For the actual cat K=Q(\ensuremath{\surd}2), the same elementary quadratic norm argument is exact.
-
-For k variables take arbitrary m\_1,\ldots,m\_\{k\ensuremath{-}1\} with \textbar m\_i\textbar\_\ensuremath{\infty}\ensuremath{\le}M and define integer m\_k = \ensuremath{-}\ensuremath{\varepsilon}\_k \ensuremath{\sum}\_\{i\textless k\}\ensuremath{\varepsilon}\_i m\_i, so \textbar m\_k\textbar=O\_k(M) and \ensuremath{\sum} \ensuremath{\varepsilon}\_i z\_\{m\_i\}=0 exactly on the torus by linearity of \ensuremath{\Pi}\_s. The product translation T\_\{mathbf m\}(x\_i)=x\_i+z\_\{m\_i\} therefore preserves S \textbf{exactly}, not just a finite aperture. Product measure \ensuremath{\nu}=\ensuremath{\otimes}\ensuremath{\mu}\_i and its translate compare by (8), using product Radon--Nikodym bounds (equivalently iterate nonnegative product integrations):
-
-K\_M\^{}-1 \ensuremath{\nu} \ensuremath{\le} (T\_\{mathbf m\})\_* \ensuremath{\nu} \ensuremath{\le} K\_M \ensuremath{\nu}, K\_M=C\_k(1+M)\^{}\{(2/H)\ensuremath{\sum}\_i \ensuremath{\Delta}\_i\}. (10)
-
-Both measures have the exact same factor \ensuremath{\sigma}, since S T\_\{mathbf m\}=S. Their conditional measures over \ensuremath{\sigma} may thus be respectively \ensuremath{\kappa}\_t and (T\_\{mathbf m\})\_*\ensuremath{\kappa}\_t, by disintegration uniqueness. Integrate (10) on any Borel factor subset and on any set of the total space; since it holds for every subset of factor, it follows that these conditional comparisons hold \ensuremath{\sigma}-a.e. for that set. To make the statement simultaneous for all Borel sets, first use a countable generating algebra of Borel sets in the compact product torus, remove the corresponding countable union of null sets, then extend the measure inequalities to all Borel sets by monotone class. Since the choices of integer tuples mathbf m are themselves countable, remove their countable union of null sets as well. Hence on \textbf{one full \ensuremath{\sigma}-measure set}, simultaneously all such translations and Borel sets,
-
-K\_M\^{}-1 \ensuremath{\kappa}\_t \ensuremath{\le} (T\_\{mathbf m\})\_*\ensuremath{\kappa}\_t \ensuremath{\le} K\_M \ensuremath{\kappa}\_t. (11)
-
-This works even if \ensuremath{\sigma} singular, and indeed the native \ensuremath{\mu}*\ensuremath{\mu} is non-Haar. It avoids any exchange of finite coarse conditioning with exact conditioning or assumption of relative Gibbs specification for the factor.
-
-Project to the first k\ensuremath{-}1 free coordinates of the fibre. Let A be a closed product-max ball of radius r centered arbitrarily. Its translates by ((z\_\{m\_1\},\ldots,z\_\{m\_\{k\ensuremath{-}1\}\})) for all \textbar m\_i\textbar\ensuremath{\infty}\ensuremath{\le}M are pairwise disjoint when 2r\textless c\_L/(1+M), by (9) in at least one differing free coordinate. For any t in the single full-measure set, each translated A has conditional mass at least K\_M\^{}-1 times that of A by (11) (use inverse translation if desired). Sum over the (2M+1)\^{}\{2(k\ensuremath{-}1)\} disjoint translates. Thus
-
-\ensuremath{\kappa}\_t(\ensuremath{\pi}\_free\^{}-1 A) \ensuremath{\le} K\_M/(2M+1)\^{}\{2(k\ensuremath{-}1)\} \ensuremath{\le} C (1+M)\^{}(-d\_k).
-
-Choose M a fixed small multiple of 1/r (integer floor, with sufficiently small coefficient), so disjointness holds and 1+M comparable to 1/r for all small r. This proves (2); enlarge constant for large r. All centers and radii at once are legitimate because conditional inequality (11) already valid for all Borel sets. The proof gives a uniform individual conditional Frostman bound stronger than averaged purity or atomlessness and no convergence rate theorem about disintegrations was assumed.
-
-\subsection{5. Actual rounded coherent packets, uniform covariance operator cap and no trim}\label{bgs-1819-actual-rounded-coherent-packets-uniform-covariance-operator-cap-and-no-trim}
-
-Specialize to the native L, actual \ensuremath{\mu}=h\_*area, potential \ensuremath{\psi}=-\ensuremath{\phi}, k fixed. TRACE1293/1307 give actual uniform Hölder exponent b=b\_\ensuremath{\tau}=1/(1+10\^{}-70) for h, and the geometric Gibbs property already used. Consider a conditional point y=(y\_1,\ldots,y\_k) sampled from \ensuremath{\kappa}\_t in linear conjugacy coordinates, and its physical positions x\_i=h\^{}-1 y\_i. Round each physical position to the nearest equal-area N\^{}-1 grid center as in TRACE1817 (ties any fixed measurable convention). Let \ensuremath{\Psi}\_\{in,N\}(y) be the tensor product of the actual normalized periodized Gaussian coherent vectors on those rounded centers, conjugated on incoming shore when needed, and D\_\{t,N\}=\ensuremath{\int} \textbar \ensuremath{\Psi}\_\{in,N\}(y)\textgreater\textless \ensuremath{\Psi}\_\{in,N\}(y)\textbar{} d\ensuremath{\kappa}\_t(y). This is exactly the conditional packet covariance used in the arithmetic companion (for k=2). It is positive trace one, measurable t through finite grid cells.
-
-For fixed unrounded physical center tuple w, the physical event max\_\{i\textless k\} d(x\_i,w\_i)\ensuremath{\le}r implies max\_\{i\textless k\} d(y\_i,h(w\_i))\ensuremath{\le}C r\^{}b by the actual \textbf{forward} Hölder inequality (not derivative of h\^{}-1). Equation (2) consequently gives, for the same full-measure t-set and every such w,r,
-
-\ensuremath{\kappa}\_t\{max\_\{i\textless k\} d(h\^{}-1 y\_i,w\_i)\ensuremath{\le}r\} \ensuremath{\le} C r\^{}\{b d\_k\}. (12)
-
-The actual covariance-preserving Weyl frame satisfies the uniform Gaussian overlap (TRACE1297 eq. \texttt{native-coherent-gaussian-overlap}), \textbar\textless \ensuremath{\psi}\_v,\ensuremath{\psi}\_w\textgreater\textbar\ensuremath{\le}C exp(-c \textbar v\ensuremath{-}w\textbar\_N\ensuremath{{}^2}/N) in finite centered Weyl integer labels. Physical distance is this label distance divided by N, up to fixed norm. Rounding moves a center by O(1/N), so adjusting fixed constants gives for arbitrary original physical center pairs \textbar overlap\textbar\ensuremath{\le}C exp(-c' N dist(physical,physical')\ensuremath{{}^2}): indeed rounded distance \ensuremath{\ge}d\ensuremath{-}C/N, and (d\ensuremath{-}\ensuremath{\delta})\_+\ensuremath{{}^2}\ensuremath{\ge}d\ensuremath{{}^2}/2\ensuremath{-}\ensuremath{\delta}\ensuremath{{}^2}; the resulting exp(CN\ensuremath{\delta}\ensuremath{{}^2}) bounded uniformly. Product overlap for k remains bounded by C\_k exp(-c' N max\_\{i\textless k\} dist(x\_i,x\_i')\ensuremath{{}^2}), since all factors individually\ensuremath{\le}1 and conjugation preserves absolute overlaps. A single physical coordinate suffices in k=2; use the maximum over free coordinates for general k.
-
-For each coherent center tuple y in the kernel, set w\_i=h\^{}-1 y\_i. By (12) and layer-cake (or summing dyadic Gaussian shells), uniformly t and y,
-
-\ensuremath{\int} \textbar\textless \ensuremath{\Psi}\_\{in,N\}(y),\ensuremath{\Psi}\_\{in,N\}(y')\textgreater\textbar{} d\ensuremath{\kappa}\_t(y') \ensuremath{\le} C\_k \ensuremath{\int} exp(-c N max\_\{i\textless k\} d(h\^{}-1 y\_i,h\^{}-1 y\_i')\ensuremath{{}^2}) d\ensuremath{\kappa}\_t(y') \ensuremath{\le} C\_k N\^{}\{-b d\_k/2\}. (13)
-
-For clarity, integrating the Gaussian via level sets u\ensuremath{\in}(0,1), (12) bounds each such set by C{[}(\ensuremath{-}log u)/(cN){]}\^{}\{b d\_k/2\}, also for large radii after constant enlargement. Its integral is a fixed finite gamma integral independent of y,t,N. Absolute kernel symmetric, so the same bound holds in the other variable.
-
-Define bounded synthesis map J\_t:L\ensuremath{{}^2}(\ensuremath{\kappa}\_t)\ensuremath{\to}(C\^{}N)\^{}\{\ensuremath{\otimes}k\} (conjugate representation if needed) by J\_t f=\ensuremath{\int} \ensuremath{\Psi}\_\{in,N\}(y) f(y)d\ensuremath{\kappa}\_t(y); \textbar\textbar J\_t\textbar\textbar\ensuremath{\le}1 by Cauchy. Then D\_\{t,N\}=J\_t J\_t*, while J\_t*J\_t has integral kernel the complex inner products of packets. Both have same op norm \textbar\textbar J\_t\textbar\textbar\ensuremath{{}^2}. The elementary Schur bound on the integral kernel (13) therefore gives the \textbf{operator} estimate
-
-\textbf{\textbar\textbar D\_\{t,N\}\textbar\textbar\ensuremath{\le}C\_k N\^{}\{-\ensuremath{\gamma}\_k\}, \ensuremath{\gamma}\_k=b d\_k/2=b{[}(k\ensuremath{-}1)\ensuremath{-}k osc\ensuremath{\psi}/H{]}.} (14)
-
-In particular Tr D\_\{t,N\}\ensuremath{{}^2}\ensuremath{\le}\textbar\textbar D\_\{t,N\}\textbar\textbar\ensuremath{\cdot}Tr D\_\{t,N\}\ensuremath{\le}C\_k N\^{}-\ensuremath{\gamma}\_k; no square-root purity loss. The estimate holds uniformly t outside the single null set, every N, not merely integrated on good t. For k=2, \ensuremath{\Delta}\ensuremath{\le}6\ensuremath{\cdot}10\^{}-70, H\textgreater1, b=1/(1+10\^{}-70), so \ensuremath{\gamma}\_2=b(1\ensuremath{-}2\ensuremath{\Delta}/H)\textgreater1\ensuremath{-}10\^{}-68, and the exact q\_N of the arithmetic companion obeys q\_N=\ensuremath{\int}\textbar\textbar D\_\{t,N\}\textbar\textbar d\ensuremath{\sigma}\ensuremath{\le}C N\^{}-\ensuremath{\gamma}\_2.
-
-We spell out the direct covariance corollary for the exact nonpair relatively independent joining \ensuremath{\nu}\_h=\ensuremath{\int}\ensuremath{\kappa}\_t\ensuremath{\otimes}\ensuremath{\kappa}\_t d\ensuremath{\sigma}(t) from TRACE1293 (general identical-sign version for k), pushed by h\^{}-1 on each shore. Group the joint four-leg (or 2k-leg) rounded covariance \ensuremath{\Omega}\_N by outgoing rounded product cell w. Since the outgoing marginal is exact physical product area, each cell has p\_w=N\^{}-2k and its outgoing product packet projector P\_w. Incoming conditional covariance given the outgoing cell is a probability mixture of D\_\{t,N\} at the actual outgoing signed sums; positivity and (14) give D\_\{w,N\}\ensuremath{\le}C\_k N\^{}-\ensuremath{\gamma}\_k I \textbf{for every cell} of nonzero probability (no bad-cell discard). Exact product coherent resolution then gives
-
-\ensuremath{\Omega}\_N=\ensuremath{\sum}\_w N\^{}-2k P\_w\ensuremath{\otimes}D\_\{w,N\} \ensuremath{\le}C\_k N\^{}-\ensuremath{\gamma}\_k (\ensuremath{\sum}\_w N\^{}-2k P\_w)\ensuremath{\otimes}I =C\_k N\^{}\{-k-\ensuremath{\gamma}\_k\} I . (15)
-
-Its trace remains exactly one; original joining, all marginals and invariance unchanged. For k=2 this is the cap C N\^{}\{-2\ensuremath{-}\ensuremath{\gamma}\_2\} needed by the previous truthful logarithmic packet construction, strictly better than its qualitative trimmed bound. Combining with the already proved positive squared-defect and filtered-trace estimates in that construction, replacing only the covariance cap and keeping their actual logarithmic-time cutoff, gives unconstrained rank at least c N\^{}\{2+\ensuremath{\gamma}\_2\}, and phase-constrained rank at least c N\^{}\{2+\ensuremath{\gamma}\_2\}/logN (provided the same F\_z operator bound of that source used). The exact packet subspace proof and near-singular interpretation remain in its own separate companion; this conditional geometry does not itself produce a longer-time operator estimate or prove any near-phase eigenvalues. In particular it says nothing about a particular pinned spectral sample, a full supercritical growing-corridor joint gap, or BGS universality.
-
-\textbf{Audit boundary.} Native inputs TRACE1307 actual Gibbs normalized Bowen property and near-constant potential; TRACE1293 actual conjugacy and precisely identified disintegration; TRACE1297 actual Gaussian coherent overlap. New conditional homoclinic translation proof is self-contained with the elementary quadratic integer norm and exact two-sided Gibbs estimates, no primary source beyond these needed inputs and no absolute continuity of \ensuremath{\sigma}. Finite tests can verify algebraic projection identities, quadratic norm separation, exact sum-preserving vertical translations, and disjoint-ball mass budget plus narrow Lean arithmetic. Not a Lean formalization of native Gibbs theory, disintegration, or coherent asymptotics. No external new theorem about conditional dimension invoked.
+\textbf{Proof and verification scope.} TRACE1307 supplies the actual normalized Bowen Gibbs property and near-constant potential, TRACE1293 the conjugacy and disintegration, TRACE1297 the Gaussian coherent overlap, and TRACE1817 the logarithmic packet estimates. The conditional translation proof uses the elementary quadratic integer norm and exact two-sided Gibbs estimates, without any convolution-density assumption or external conditional-dimension theorem. Finite controls and the narrow Lean kernels test constituent algebraic projection, norm separation, exact vertical translations and disjoint-ball mass-budget identities; they do not formalize the analytic Gibbs/disintegration argument or coherent asymptotics.
 \endgroup
 
 \begingroup
 \setlength{\emergencystretch}{6em}
 \section{Two-sided near-volume conditional ball bounds by explicit homoclinic covering nets}\label{bgs-1819-companion-native-gibbs-homoclinic-conditional-net-companion-two-sided-near-volume-conditional-ball-bounds-by-explicit-homoclinic-covering-nets}
 
-\textbf{Companion to BGS-TRACE-1819.} Uniform lower conditional mass c r\^{}\{2(k\ensuremath{-}1)+2\ensuremath{\sum} osc\ensuremath{\psi}\_i/H\} at all fibre centers via exact homoclinic covering net and Gibbs vertical translation comparability. Combined conditional bounds give full support and pointwise dimension squeeze; no exact dimension/AC/quantum-gap claim.
+\textbf{Companion to BGS-TRACE-1819.} Exact homoclinic covering nets and Gibbs vertical translation comparability give a uniform lower conditional mass bound at all fibre centers. In combination with
+\BgsSource{mathematics/fixed-map/native-gibbs-homoclinic-conditional-frostman.md}{the conditional Frostman theorem},
+the result implies full conditional support and quantitative pointwise dimension bounds. There is no exact-dimension, absolute-continuity or quantum-gap conclusion.
+% Historical principal source SHA256 495c1475037856230b6768678f3ad514a64d21d4aecaae2278f75706edeb55c3.
 
-\textbf{Geometric companion} to \nolinkurl{native-gibbs-homoclinic-conditional-frostman.md}, exact SHA256 \texttt{\nolinkurl{495c1475037856230b6768678f3ad514a64d21d4aecaae2278f75706edeb55c3}}. The primary proof gives uniform upper conditional Frostman by separated homoclinic translations. Here an explicit \emph{covering} net gives the converse lower mass bound. Both estimates hold for the exact conditionals on the same full-measure set of factor points, all centers at once. No new quantum spectral-gap implication asserted.
+\subsection{Statement}\label{bgs-1819-companion-native-gibbs-homoclinic-conditional-net-companion-statement}
 
-\subsection{1. Statement}\label{bgs-1819-companion-native-gibbs-homoclinic-conditional-net-companion-statement}
+Use the primary theorem's hyperbolic \(L\in\mathrm{SL}(2,\mathbb Z)\) with positive real eigenvalues \(\lambda>1,\lambda^{-1}\), irrational eigenspaces and \(H=\log\lambda\). For fixed \(k\ge2\) Gibbs measures \(\mu_i\), fixed Hölder potentials \(\psi_i\) of oscillations \(\Delta_i\), and signed sum factor \(S(x)=\sum_i\varepsilon_i x_i\) with exact conditional measures \(\kappa_t\), define
+\[
+ D_0=2(k-1),\qquad A=\frac{2}{H}\sum_i\Delta_i.
+\]
+Then for \(\sigma=S_*(\bigotimes_i\mu_i)\)-almost every \(t\), simultaneously every center \(z\) in the \(k-1\) free-coordinate product torus, and all \(0<r\le r_0\),
+\[
+ c r^{D_0+A}\le
+ \kappa_t\{\operatorname{dist}_{\max}(\pi_{\mathrm{free}}x,z)\le r\}
+ \le Cr^{D_0-A}\tag{1}
+\]
+when \(D_0>A\). Otherwise the same lower bound holds and the upper bound is merely trivial after constant adjustment. The primary proof gives the upper bound and conditional comparison of every vertical homoclinic shift. Here we prove the lower bound, with constants independent of \(t,z,r\) and on the same full-measure set. Every such conditional measure has full support on its exact additive fibre, and all pointwise lower and upper local dimensions lie between the two exponents when \(D_0>A\). There is no assertion of exact dimension or absolute continuity. For the actual native repeated Gibbs measure and \(k=2\), both exponents are extremely close to 2 by the explicit oscillation estimate. The theorem concerns exact additive-fibre geometry, not BGS or an additional quasimode conclusion.
 
-Use the primary's hyperbolic L\ensuremath{\in}SL(2,Z) with positive real eigenvalues \ensuremath{\lambda}\textgreater1, \ensuremath{\lambda}\^{}-1, irrational eigenspaces, H=log \ensuremath{\lambda}. For fixed k\ensuremath{\ge}2 Gibbs measures \ensuremath{\mu}\_i, fixed Hölder potentials \ensuremath{\psi}\_i of oscillations \ensuremath{\Delta}\_i, and signed sum factor S(x)=\ensuremath{\sum} \ensuremath{\varepsilon}\_i x\_i with exact conditional measures \ensuremath{\kappa}\_t, define
+\subsection{Height-\(M\) covering net of homoclinic points}\label{bgs-1819-companion-native-gibbs-homoclinic-conditional-net-companion-height-m-covering-net-of-homoclinic-points}
 
-D\_0=2(k\ensuremath{-}1), A=(2/H)\ensuremath{\sum}\_i \ensuremath{\Delta}\_i.
+Let \(q_0=\operatorname{Tr}L>2\) and \(\Delta=q_0^2-4>0\). The discriminant is nonsquare because \(q_0^2-r^2=4\) in integers with \(q_0\ge2, r\ge0\) forces \(q_0=2,r=0\). Put \(C=q_0I-2L\), an integer matrix. The characteristic relation \(L^2-q_0L+I=0\) gives \(C^2=\Delta I\), and \(\operatorname{Tr}C=0\), so \(\det C=-\Delta\) (its eigenvalues are \(\pm\sqrt\Delta\)). The stable projector is exactly
+\[
+ \Pi_s=\frac{\lambda I-L}{\lambda-\lambda^{-1}}=
+ \frac I2+\frac{C}{2\sqrt\Delta}.
+\]
+For \(u\in\mathbb Z^2\), define \(m=2\operatorname{adj}(C)u\); then \(m/2=\operatorname{adj}(C)u\) is integral and \(C\operatorname{adj}(C)=\det(C)I\), hence
+\[
+ z_m=\Pi_sm\pmod{\mathbb Z^2}=-\sqrt\Delta\,u\pmod{\mathbb Z^2}.\tag{2}
+\]
+Moreover \(|m|_\infty\le C_L|u|_\infty\). Thus the height-\(O(M)\) homoclinic family contains a product grid of independent circle rotations by the fixed irrational \(\alpha=\sqrt\Delta\). Only a covering net, not equidistribution, is needed.
 
-Then for \ensuremath{\sigma}=S\_*(\ensuremath{\otimes}\ensuremath{\mu}\_i)-almost every t, every center z in the k\ensuremath{-}1 free-coordinate product torus, and all 0\textless r\ensuremath{\le}r\_0,
+For integer \(M\ge2\), Dirichlet pigeonholing on the fractional parts \(\{j\alpha\}\), \(0\le j\le M\), gives \(1\le q\le M\) and integer \(p\) with \(|q\alpha-p|\le1/M\). Divide by the greatest common divisor to obtain coprime \(p',q'\), still with \(1\le q'\le M\) and \(|q'\alpha-p'|\le1/M\). For every such \(q'\ge1,p'\), \(|\Delta q'^2-p'^2|\) is a nonzero integer by irrationality. As \(|p'|\le\alpha q'+1\),
+\[
+ |q'\alpha-p'|=\frac{|\Delta q'^2-p'^2|}{|q'\alpha+p'|}
+ \ge\frac{c_\alpha}{q'}.\tag{3}
+\]
+The denominator is nonzero and \(|q'\alpha+p'|\le C_\alpha q'\). In particular the reduced denominator satisfies \(q'\ge c_\alpha M\), not merely the unreduced denominator. The points \(jp'/q'\pmod1\), \(0\le j<q'\), form the uniform \(q'\)-point circle grid; each corresponding \(j\alpha\) differs by at most \(j|\alpha-p'/q'|\le1/M\) on the circle. Every point is within \(1/(2q')\) of a grid point. Consequently \(\{j\alpha\pmod1:0\le j<M\}\) is a \(C_\alpha/M\)-net, and the same holds for \(-\alpha\). Apply this net independently in both coordinates in (2) and take products in the \(k-1\) free coordinates. There are at most \(M^{2(k-1)}\) product translations \((z_{m_1},\ldots,z_{m_{k-1}})\), all with \(|m_i|_\infty\le C_L M\), with maximum-distance net radius \(C_k/M\). Complete each by \(m_k=-\varepsilon_k\sum_{i<k}\varepsilon_i m_i\), still \(O_k(M)\), preserving the exact signed sum.
 
-\textbf{c r\^{}\{D\_0+A\} \ensuremath{\le} \ensuremath{\kappa}\_t\{dist\_max(\ensuremath{\pi}\_free x,z)\ensuremath{\le}r\} \ensuremath{\le} C r\^{}\{D\_0\ensuremath{-}A\}} (1)
+\subsection{Cover and conditional lower mass}\label{bgs-1819-companion-native-gibbs-homoclinic-conditional-net-companion-cover-and-conditional-lower-mass}
 
-when D\_0\textgreater A; otherwise the same lower bound holds and upper one is merely trivial after constant adjustment. The upper bound and conditional comparison of all vertical homoclinic shifts were proved in primary source; we prove lower bound here. Constants independent of t,z,r. In particular every conditional measure on this full \ensuremath{\sigma}-measure set has full support on its exact additive fibre, and all pointwise upper/lower local dimensions are squeezed between these two exponents (when D\_0\textgreater A), no assertion exact dimensions or absolute continuity. For the actual native Gibbs \ensuremath{\mu} and k=2, both exponents are extremely close to 2 with explicit oscillation bound as in the primary. This theorem concerns additive-fibre geometry under exact disintegration; no BGS or extra quasimode inference.
+On the single full \(\sigma\)-measure set from the primary proof, every vertical translation \(T_{\mathbf m}\) compares \(\kappa_t\) and its translate in both directions by a factor at most \(C_k(1+M)^A\) for \(|m_i|\le C_kM\), by equation (11) of that proof. Fixed height factors are absorbed into the constant. For arbitrary center \(z\) and radius \(r\), choose \(M=\lceil C'_k/r\rceil\) large enough that the net radius is at most \(r/2\), with \(M\) comparable to \(r^{-1}\). Net translates of the product-max ball \(B_r(z)\) cover the free-coordinate torus, since for any free point one can subtract \(z\) and choose a net vector within \(r\). The last coordinate is fixed by the same factor \(t\); thus the corresponding vertical translates cover the entire fibre. On the same full-measure set, use upper comparison for each translated ball and sum at most \(M^{D_0}\) terms:
+\[
+\begin{aligned}
+ 1&\le\sum_{\mathbf m\ \mathrm{in\ net}}
+ \kappa_t\bigl(T_{\mathbf m}(\pi_{\mathrm{free}}^{-1} B_r(z))\bigr)\\
+ &\le C M^{D_0+A}\kappa_t(\pi_{\mathrm{free}}^{-1} B_r(z)).
+\end{aligned}
+\]
+Hence \(\kappa_t(\pi_{\mathrm{free}}^{-1}B_r(z))\ge c M^{-(D_0+A)}\ge c' r^{D_0+A}\). Unlike the packing proof for the upper bound, no disjointness is required. The same full-measure set works for every center and radius because conditional comparison holds for all Borel sets simultaneously. This proves (1), so there are no nonempty relatively open zero-mass sets in a fibre. For each center the two log-ratio inequalities (division by \(\log r<0\)) give lower local dimension at least \(D_0-A\) and upper local dimension at most \(D_0+A\) when \(D_0>A\); the limits need not coincide, nor need the measure be smooth. The lower bound does not require \(A\) to be small, whereas a positive upper Frostman exponent requires \(D_0>A\).
 
-\subsection{2. Height-M covering net of homoclinic points}\label{bgs-1819-companion-native-gibbs-homoclinic-conditional-net-companion-height-m-covering-net-of-homoclinic-points}
-
-Let q\_0=tr L\textgreater2, \ensuremath{\Delta}=q\_0\ensuremath{{}^2}\ensuremath{-}4\textgreater0 (nonsquare, since otherwise q\_0\ensuremath{{}^2}\ensuremath{-}r\ensuremath{{}^2}=4 in integers implies r=0,q\_0=2). Put C=q\_0 I\ensuremath{-}2L, integer matrix. The characteristic relation L\ensuremath{{}^2}\ensuremath{-}q\_0 L+I=0 gives C\ensuremath{{}^2}=\ensuremath{\Delta} I, and tr C=0, hence det C=\ensuremath{-}\ensuremath{\Delta} (eigenvalues \ensuremath{\pm}\ensuremath{\surd}\ensuremath{\Delta}, or direct 2\ensuremath{\times}2 determinant). The stable projection is exactly
-
-\ensuremath{\Pi}\_s=(\ensuremath{\lambda} I\ensuremath{-}L)/(\ensuremath{\lambda}\ensuremath{-}\ensuremath{\lambda}\^{}-1)=I/2+C/(2\ensuremath{\surd}\ensuremath{\Delta}).
-
-For u\ensuremath{\in}Z\ensuremath{{}^2} define m=2 adj(C) u, where adj(C) is the integer adjugate. Then m/2=adj(C)u is integral and C adj(C)=det(C) I, hence
-
-z\_m=\ensuremath{\Pi}\_s m mod Z\ensuremath{{}^2} = \ensuremath{-}\ensuremath{\surd}\ensuremath{\Delta} u mod Z\ensuremath{{}^2} . (2)
-
-Moreover \textbar m\textbar\ensuremath{\infty} \ensuremath{\le}C\_L \textbar u\textbar\ensuremath{\infty}. Thus the family of height-O(M) homoclinic translations contains a product grid of independent circle rotations by the fixed irrational \ensuremath{\alpha}=\ensuremath{\surd}\ensuremath{\Delta}. This does not claim uniform distribution; we need only a covering net.
-
-Here is the quantitative elementary net bound. For M\ensuremath{\ge}2, Dirichlet pigeonhole on fractional parts \{j\ensuremath{\alpha}\}, 0\ensuremath{\le}j\ensuremath{\le}M gives 1\ensuremath{\le}q\ensuremath{\le}M and integer p with \textbar q\ensuremath{\alpha}\ensuremath{-}p\textbar\ensuremath{\le}1/M. Divide p,q by their greatest common divisor to get coprime p',q', still 1\ensuremath{\le}q'\ensuremath{\le}M and \textbar q'\ensuremath{\alpha}\ensuremath{-}p'\textbar\ensuremath{\le}1/M. For every integer q'\ensuremath{\ge}1 and p' with this small error, \textbar \ensuremath{\Delta} q'\^{}2\ensuremath{-}p'\^{}2\textbar{} is a nonzero integer (\ensuremath{\alpha} irrational). Because \textbar p'\textbar\ensuremath{\le}\ensuremath{\alpha} q'+1,
-
-\textbar q'\ensuremath{\alpha}\ensuremath{-}p'\textbar{} = \textbar \ensuremath{\Delta} q'\^{}2\ensuremath{-}p'\^{}2\textbar/\textbar q'\ensuremath{\alpha}+p'\textbar{} \ensuremath{\ge} c\_\ensuremath{\alpha}/q'. (3)
-
-For \ensuremath{\alpha}\textgreater0 and the stated small error denominator nonzero; the same bound follows from \textbar q'\ensuremath{\alpha}+p'\textbar\ensuremath{\le}C\_\ensuremath{\alpha} q'. Thus \textbf{reduced} q'\ensuremath{\ge}c\_\ensuremath{\alpha} M, not just unreduced q. The points j p'/q' mod1, j=0,\ldots,q'\ensuremath{-}1, are exactly the q'-uniform circle grid. Each j\ensuremath{\alpha} differs on the circle from the corresponding grid point by \ensuremath{\le}j\textbar \ensuremath{\alpha}\ensuremath{-}p'/q'\textbar\ensuremath{\le}1/M. Hence \{j\ensuremath{\alpha} mod1:0\ensuremath{\le}j\textless M\} is a C\_\ensuremath{\alpha}/M-net by nearest uniform grid point (distance at most 1/(2q')\ensuremath{\le}C/M). The same holds for \ensuremath{-}\ensuremath{\alpha}. Apply this independent net in both coordinates in (2), and take products for k\ensuremath{-}1 free coordinates. We obtain a net of max radius C\_k/M, with at most M\^{}\{2(k\ensuremath{-}1)\} translations ((z\_\{m\_1\},\ldots,z\_\{m\_\{k\ensuremath{-}1\}\})), all indices \textbar m\_i\textbar\ensuremath{\infty}\ensuremath{\le}C\_L M. Complete each with m\_k=\ensuremath{-}\ensuremath{\varepsilon}\_k \ensuremath{\sum}\_\{i\textless k\}\ensuremath{\varepsilon}\_i m\_i, still O\_k(M), preserving the exact signed sum.
-
-\subsection{3. Cover and conditional lower mass}\label{bgs-1819-companion-native-gibbs-homoclinic-conditional-net-companion-cover-and-conditional-lower-mass}
-
-On the single full \ensuremath{\sigma}-measure set from the primary proof, all exact countably indexed vertical joint translations T\_\{mathbf m\} compare \ensuremath{\kappa}\_t and their translate by factors \ensuremath{\le}C\_k(1+M)\^{}A in both directions for \textbar m\_i\textbar\ensuremath{\le}C\_k M. This is the primary equation (11), with the fixed C\_k height absorbed in constant. For an arbitrary center z and radius r, choose M=ceil(C'\_k/r) sufficiently large so the above net radius \ensuremath{\le}r/2, M comparable to r\^{}-1. The translates by the net of the product-max ball B\_r(z) cover the entire free-coordinate torus, and via the factor identification their corresponding exact vertical translates cover the whole fibre. To see the cover, any free point subtract z, choose a net vector within r, and hence lies in the shifted B\_r(z); last coordinate determined by the same t and automatically correct. For all t of the good set, use the upper measure comparison of each translated ball to the original ball, and sum over at most M\^{}\{D\_0\} translates:
-
-1 \ensuremath{\le} \ensuremath{\sum}\_\{mathbf m in net\} \ensuremath{\kappa}\_t(T\_\{mathbf m\}(\ensuremath{\pi}\_free\^{}-1 B\_r(z))) \ensuremath{\le} C M\^{}\{D\_0+A\} \ensuremath{\kappa}\_t(\ensuremath{\pi}\_free\^{}-1 B\_r(z)).
-
-Thus \ensuremath{\kappa}\_t(\ensuremath{\pi}\_free\^{}-1 B\_r(z))\ensuremath{\ge}c M\^{}\{-(D\_0+A)\}\ensuremath{\ge}c' r\^{}\{D\_0+A\}. There is no disjointness requirement for lower mass, unlike primary packing upper bound. The same full-measure set valid for all centers/radii because the conditional measure comparison already holds for all Borel sets simultaneously. This proves (1). In particular zero-mass open sets inside a fibre impossible. For each center, the two log-ratio inequalities yield lower local dimension liminf\ensuremath{\ge}D\_0\ensuremath{-}A and upper local dimension limsup\ensuremath{\le}D\_0+A, with no assertion the two limits coincide or measure smooth. The lower bound itself does not rely on A being small; positive upper exponent requires D\_0\textgreater A.
-
-\textbf{Audit boundary.} New mechanism only explicit independent-coordinate rotation sublattice from integer adjugate, reduced-denominator badly-approximable Dirichlet net, and exact conditional covering mass. Prior Gibbs quasi-invariance/disintegration/packing inherited from exact proof. Elementary arithmetic can verify projection identity and finite net diagnostics; no specialized new external theorem or absolute continuity. No further quantum, long-clock or pinned conclusion.
+\textbf{Proof and verification scope.} The additional mechanism is the explicit independent-coordinate rotation sublattice from the integer adjugate, the reduced-denominator Diophantine covering net, and exact conditional covering mass. Gibbs quasi-invariance, disintegration and packing come from the primary proof. Elementary arithmetic tests projection identities and finite net diagnostics, not absolute continuity or a new external dimension theorem. No further quantum, long-clock or pinned conclusion follows.
 \endgroup
 
 \begingroup

@@ -1,0 +1,44 @@
+{
+  "baseline": "72f4837d8e58ba7e4d7da92866009c8c654e52fc",
+  "tree": "e4080807154e915ebadd1797cca11f7c06d769e3",
+  "path": "formalization/Bgs/FourCutKernel.lean",
+  "old_sha256": "242c4ca40e839fbb2f298f70d1b7b3233607f2ef7c1d759f9cb8303eb8cf8429",
+  "new_sha256": "795bdb226daac70eb3733f3a7d0f2674ce10940301afdd759065d623cb0512e8",
+  "patch_sha256": "96252bdd4a38cfa2ae9d819617964021332057618728bf5998092a441eecd648",
+  "compiler_version": "Lean 4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "compiler_command": "lean -t 0 -M 3400 -j1 FourCutKernel.lean",
+  "compiler_runtime_seconds": 104.016,
+  "compiler_log_sha256": "234ecc932da2073c0fb52ebfe097b9ebddb75b18ff4775b31e9cb2bdf64559c9",
+  "claim": "BGS-FORMAL-002",
+  "claim_entry_sha256": "81d0bffdc58f7dd93bdd6117da5d76967e398d7996dace67cce2eb76fd9ae59c",
+  "math_source": "mathematics/fixed-map/four_cut_rank_two_classification.md",
+  "math_source_sha256": "3a9022cc936489f29624b990d547cc8369917084dbeefebd73344d41c159e512",
+  "unchanged_public_theorem_statements": {
+    "pairs_through_12": "9ee50f84326405a08a0d1d5f43e54627b2855def6dbfdeb235efb7c9bfece8ce",
+    "triples_through_10": "08a1740a8cb0744ed6876175880cbe3894e8049abdc7af6b4ac3dc2656f5b8e5",
+    "pair_m4_excluded": "35b800252ab6bc05ba0f97b89c15cf6d74246889492c47dd3750953d210610a0",
+    "triple_m4_excluded": "9921c359608a7f21dd75fec22ed1ebe45ecb8b4c84f163f72b5417106e38744b"
+  },
+  "all_original_definitions_and_other_proofs_byte_identical": true,
+  "actual_axioms_by_declaration": {
+    "Bgs.FourCutKernel.pairs_through_12": [
+      "propext",
+      "pairs_through_12._native.native_decide.ax_1_1"
+    ],
+    "Bgs.FourCutKernel.triples_through_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FourCutKernel.pair_m4_excluded": [
+      "propext"
+    ],
+    "Bgs.FourCutKernel.triple_m4_excluded": [
+      "propext"
+    ]
+  },
+  "imported_project_dependencies": [],
+  "independent_replay_script_sha256": "16b1c3d07392eec2b900bcde64a328ece1c4280ff3e2506d8adef57d10ad6cbc",
+  "independent_replay_log_sha256": "040334589ceba4e422dba01492f876063a7876c3db6e2b24101fbca6306bbf64",
+  "scope": "Exact original bounded finite oriented triple certificate, not abstract compression/lifting, word correspondence, analytic cancellation or BGS. Existing pair full-range proof retains generated native evaluator trust."
+}
