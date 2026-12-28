@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1964 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2027.**
-Доказано в заявленном объёме: 1893; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1969 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2032.**
+Доказано в заявленном объёме: 1898; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2032](mathematics/fixed-map/native_amenable_jet_strong_norm_limit.md) | Strong operator norm and spectral limits on every noncritical amenable coupling jet window | proved |
+| [BGS-TRACE-2031](mathematics/fixed-map/native_prepared_opening_energy_calibration.md) | True prepared open compression carries the entire anomalous pair energy: fixed apertures and Poisson depth doubling | proved |
+| [BGS-TRACE-2030](mathematics/fixed-map/native_block_global_factorial_crowding_alternative.md) | Sub-Heisenberg block data give a global factorial-crowding or all-spectrum recovery alternative | proved |
+| [BGS-TRACE-2029](mathematics/fixed-map/native_seven_letter_exact_imprimitivity.md) | Complete exact finite odd-alphabet two-observer classification: unique seven-letter imprimitivity and cyclotomic three-letter separation | proved |
+| [BGS-TRACE-2028](mathematics/fixed-map/native_fixed_cayley_marked_resolvents_and_pencil_ergodicity.md) | Actual nonperturbative Cayley pencil: two-sided marked resolvents, density-one eigenvector law and causal shrinking-coupling bridge | proved |
 | [BGS-TRACE-2027](mathematics/fixed-map/native_sparse_structural_packet_full_signed_factorial_transfer.md) | Sparse structural packets recover the full pinned signed scalar and all fixed factorial orders | proved |
 | [BGS-TRACE-2026](mathematics/fixed-map/native_subheisenberg_block_inertia_local_law.md) | Sub-Heisenberg block inertia recovers arbitrary microscopic common-origin weak law | proved |
 | [BGS-TRACE-2025](mathematics/fixed-map/native_marked_sine_fixed_aperture_clark_transport.md) | Reversible marked sine transport and signed pair-excess stability at a single moving finite-aperture boundary | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-2019](mathematics/fixed-map/native_reversible_memory_distributed_patch_signed_deletion.md) | Reversible-register signed deletion for distributed short successes in literal folded chronology | proved |
 | [BGS-TRACE-2018](mathematics/fixed-map/native_fixed_threshold_spectral_thinning_and_inverse_obstructions.md) | Fixed-resolution one-state spectral thinning, identifying weak criterion and sharp inverse obstructions | proved |
 | [BGS-TRACE-2017](mathematics/fixed-map/native_sparse_closed_window_scrambling_uniform_deterministic_completion.md) | Power cancellation from one short closed native random window under arbitrary deterministic completion | proved |
-| [BGS-TRACE-2016](mathematics/fixed-map/native_sparse_caustic_rank_third_factorial_cayley_window.md) | Three-direction sparse caustic ranks transfer the native third factorial law up to the square-root exponent | proved |
-| [BGS-TRACE-2015](mathematics/fixed-map/native_fixed_alphabet_polynomial_quantum_outlier_count.md) | Polynomial saving for actual quantum observation outlier dimension at fixed or growing alphabet and tensor degree | proved |
-| [BGS-TRACE-2014](mathematics/fixed-map/optimal_positive_rank_multiplicity_susceptibility.md) | Optimal positive-rank susceptibility at every fixed spectral multiplicity | proved |
-| [BGS-TRACE-2013](mathematics/fixed-map/fixed_phase_doublet_susceptibility.md) | Exact predetermined phase doublet susceptibility and cyclic-port phase-mean obstruction | proved |
-| [BGS-TRACE-2012](mathematics/fixed-map/native_blind_interval_pointwise_relative.md) | Uniform relative raw phase loss, Poisson rare-offset fields and full occupation census | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

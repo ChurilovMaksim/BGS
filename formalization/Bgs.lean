@@ -1027,3 +1027,9 @@ import Bgs.MarkedApertureClarkFinite
 import Bgs.BoundedRankPairExcessFinite
 import Bgs.NativeSubheisenbergBlockInertiaFinite
 import Bgs.StructuralPacketSignedFactorialFinite
+import Bgs.NativeCayleyMarkedResolventFinite
+import Bgs.NativeSevenLetterImprimitivityFinite
+import Bgs.NativeSmallAlphabetCyclotomicFinite
+import Bgs.NativeBlockGlobalFactorialAlternativeFinite
+import Bgs.PreparedOpeningEnergyFinite
+import Bgs.NativeAmenableJetStrongFinite
