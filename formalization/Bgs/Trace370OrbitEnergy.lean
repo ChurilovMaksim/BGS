@@ -16,6 +16,7 @@ theorem finite_orbit_energy {ι : Type*} (s : Finset ι) (c : ι → ℂ) :
     (∑ i ∈ s, ∑ j ∈ s, c i * (star (c j))) =
       (∑ i ∈ s, c i) * star (∑ j ∈ s, c j) := by
   simp only [star_sum, Finset.sum_mul, Finset.mul_sum]
+  exact Finset.sum_comm
 
 /-- The product of signed dual eigen-coordinates is invariant.
 Negative expanding eigenvalues are allowed. -/
