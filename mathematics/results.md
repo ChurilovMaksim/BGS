@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+Three results give genuine high-moment savings and tilted tails across all compatible boundary characters, and quantitative actual Heisenberg-clock mixing for a growing low-digit physical quantum channel. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Six results concern the original unmarked quantum operator: the liftable gap transfer, canonical two-hole resummation, full-winding stationary diagonal, positive and unbiased Weyl measurements, and the two-shore extensive-singleton residual. The complete stationary orbit interference and the literal signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Five results concern the original unmarked fixed operator: the full hard-clean pair-gap spectrum, globally compensated nonstationary defect patterns and a periodic-root action representation, the polynomial force floor, complete nonlinear-calendar fibres, and the zero-force raw record. The stationary distinct-root interaction and the remaining high-complexity signed contribution are not evaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
@@ -1265,7 +1267,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2052 registered claims: 1981 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2055 registered claims: 1984 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1432,7 +1434,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1942 claims)
+### TRACE family (1945 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3378,5 +3380,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2113` | **PROVED** | Positive Weyl readouts of the full pin, critical bias and the spectral diagonal |
 | `BGS-TRACE-2114` | **PROVED** | Unbiased subcritical Weyl readout and a polynomially conditioned conic endpoint |
 | `BGS-TRACE-2115` | **PROVED** | Extensive long singly-unmatched time on both shores of the literal W6 residual |
+| `BGS-TRACE-2116` | **PROVED** | Power savings for the full compatible fourth and higher scalar moments at every Heisenberg clock |
+| `BGS-TRACE-2117` | **PROVED** | A growing-order scalar moment ratio and tilted extreme tails for complete compatible returns |
+| `BGS-TRACE-2118` | **PROVED** | Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

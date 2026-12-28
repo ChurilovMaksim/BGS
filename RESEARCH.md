@@ -1,5 +1,7 @@
 # BGS research brief
 
+Three results give genuine high-moment savings and tilted tails across all compatible boundary characters, and quantitative actual Heisenberg-clock mixing for a growing low-digit physical quantum channel. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Six results concern the original unmarked quantum operator: the liftable gap transfer, canonical two-hole resummation, full-winding stationary diagonal, positive and unbiased Weyl measurements, and the two-shore extensive-singleton residual. The complete stationary orbit interference and the literal signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Five results concern the original unmarked fixed operator: the full hard-clean pair-gap spectrum, globally compensated nonstationary defect patterns and a periodic-root action representation, the polynomial force floor, complete nonlinear-calendar fibres, and the zero-force raw record. The stationary distinct-root interaction and the remaining high-complexity signed contribution are not evaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.

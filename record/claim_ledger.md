@@ -1,5 +1,13 @@
 # Claim ledger
 
+## 2026-12-28: Compatible scalar moment power savings and growing tilted ladder, with quantitative physical quantum digit channels (TRACE2116–2118)
+
+- **BGS-TRACE-2116 (proved in the stated scope):** [Power savings for the full compatible fourth and higher scalar moments at every Heisenberg clock](../mathematics/fixed-map/registration_trace_2116.md). At every clock m comparable to N the complete average over compatible boundary characters saves a fixed positive power in every fixed scalar moment of order 2r, r>1, compared with N^(2r−2). This does not give a bounded fourth moment, Haar statistics, or the trace on the single zero-character fibre.
+- **BGS-TRACE-2117 (proved in the stated scope):** [A growing-order scalar moment ratio and tilted extreme tails for complete compatible returns](../mathematics/fixed-map/registration_trace_2117.md). For true uniform compatible twists, at every admitted clock the successive normalized scalar moment ratio is at most exp(−c exp(−Ds) log N) uniformly over 1≤s≤c*log log N. This is a relative growing-order bound including the stated tilted tails, not Haar moments or the value of the individual untwisted return.
+- **BGS-TRACE-2118 (proved in the stated scope):** [Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register](../mathematics/fixed-map/registration_trace_2118.md). With the higher digits maximally mixed, the true reduced channel mixes at typical Heisenberg clocks. The polynomial register size is for the mean-square estimate with input fixed before averaging (and for the smooth Hilbert–Schmidt mean), not a polynomial-dimensional diamond bound. Individual-clock diamond convergence follows for K³=o(log N); the smooth mean allows K=o(log N). No unweighted scalar limit follows.
+
+The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 ## 2026-12-28: Native liftable transfer, stationary and extensive W6 structure, and readouts of the full pin (TRACE2110–2115)
 
 - **BGS-TRACE-2110 (proved in the stated scope):** [The full liftable force transfer retains the physical pair-gap spectrum in four deck sectors](../mathematics/fixed-map/registration_trace_2110.md). For the complete clean-and-liftable transfer, the slow spectrum consists up to exponential error of three positive copies and one negative copy of the physical pair-gap multiset. The rooted trace has an exact deck normalization. This does not evaluate the pair gaps or the canonical limit.

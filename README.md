@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2052 registered claims; latest TRACE: BGS-TRACE-2115.**
-Proved at stated scope: 1981; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2055 registered claims; latest TRACE: BGS-TRACE-2118.**
+Proved at stated scope: 1984; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2118](mathematics/fixed-map/registration_trace_2118.md) | Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register | proved |
+| [BGS-TRACE-2117](mathematics/fixed-map/registration_trace_2117.md) | A growing-order scalar moment ratio and tilted extreme tails for complete compatible returns | proved |
+| [BGS-TRACE-2116](mathematics/fixed-map/registration_trace_2116.md) | Power savings for the full compatible fourth and higher scalar moments at every Heisenberg clock | proved |
 | [BGS-TRACE-2115](mathematics/fixed-map/registration_trace_2115.md) | Extensive long singly-unmatched time on both shores of the literal W6 residual | proved |
 | [BGS-TRACE-2114](mathematics/fixed-map/registration_trace_2114.md) | Unbiased subcritical Weyl readout and a polynomially conditioned conic endpoint | proved |
 | [BGS-TRACE-2113](mathematics/fixed-map/registration_trace_2113.md) | Positive Weyl readouts of the full pin, critical bias and the spectral diagonal | proved |
@@ -141,9 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2105](mathematics/fixed-map/registration_trace_2105.md) | The unmarked hard clean-force transfer retains the entire physical pair-gap spectrum | proved |
 | [BGS-TRACE-2104](mathematics/fixed-map/registration_trace_2104.md) | Physical common-mark Gaussian analytic fields, sparse gauge anchors and the classical parameter metric | proved |
 | [BGS-TRACE-2103](mathematics/fixed-map/registration_trace_2103.md) | Closed-gauge low-rank perturbations and the signed occupation-amplitude analytic field | proved |
-| [BGS-TRACE-2102](mathematics/fixed-map/registration_trace_2102.md) | Finite odd unweighted peak inversion and exact trace-packet ambiguity for comparison spectra | proved |
-| [BGS-TRACE-2101](mathematics/fixed-map/registration_trace_2101.md) | Description length, innovations and coherent deletion in all-proper-period force tubes | proved |
-| [BGS-TRACE-2100](mathematics/fixed-map/registration_trace_2100.md) | Conditional compensation on genuine clean primitive occupations and five microscopic force residues | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
