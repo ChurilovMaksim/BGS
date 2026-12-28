@@ -58211,6 +58211,206 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2010",
+      "title": "Fixed-alphabet actual quantum observation bulk gap and regular-representation spectral laws",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_fixed_alphabet_quantum_regular_bulk_law.md",
+      "dependencies": [
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1996",
+        "BGS-TRACE-2001",
+        "BGS-TRACE-2005"
+      ],
+      "dependency_scope": "Uses finite-grid ordinary Weyl Egorov (no continuum quadrature), actual analytic observation group, stable centered classical gap and exact projection-loss comparison. Exact regular-representation joint moments require matching cosets and balanced degree.",
+      "evidence": [
+        "evidence/research/dirac_second_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2010-independent-review.md",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2010-python-replay.txt",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2010-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_fixed_alphabet_quantum_regular_bulk_law.py"
+      ],
+      "boundary": "At every sufficiently large fixed residual alphabet K, near-unit quantum observation/survival subspaces have o(normalized dimension) uniformly in allowed affine residues/cosets and fixed mixed degree. At exactly matching cosets, every fixed balanced-degree normalized joint *-moment equals the group regular-representation limit (including small fixed K, without strict bulk edge there). Drifting cosets only upper law. No full norm gap, high-frequency pairing or actual pinned BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeFixedAlphabetQuantumRegularBulkFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2011",
+      "title": "One short closed native pulse recovers the full common-origin weak point-process law almost surely",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md",
+      "dependencies": [
+        "BGS-TRACE-434",
+        "BGS-TRACE-1967",
+        "BGS-TRACE-2003",
+        "BGS-TRACE-2006"
+      ],
+      "dependency_scope": "Actual short closed balanced twirl, exponential-marking principle of TRACE434 credited (earlier phase-only preparation and in-probability). Fixed deterministic passive arrays and prespecified vectors; exact uniform-origin first intensity. No novel claim of the unthresholded exact visibility at native coordinates (TRACE1115).",
+      "evidence": [
+        "evidence/research/dirac_second_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2011-independent-review.md",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2011-python-replay.txt",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2011-lean-replay.txt",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2011-verify_thresholded_simple_spectrum_local_tv-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_short_closed_pulse_full_weak_spectral_law.py",
+        "computations/verification/verify_thresholded_simple_spectrum_local_tv.py"
+      ],
+      "boundary": "A single genuinely native closed subpower pulse on any fixed state gives almost-sure origin-averaged Laplace calibration for every prescribed deterministic spectrum, including coincident labels, without pair-count bounds. For simple arrays weighted empirical Exp law gives local TV retention under any vanishing threshold; no stable finite-precision recovery or uncountable data-dependent choice. Not evaluation of Sine-two or fixed native BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeShortClosedPulseWeakLawFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/thresholded_simple_spectrum_local_tv_addendum.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2012",
+      "title": "Uniform relative raw phase loss, Poisson rare-offset fields and full occupation census",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_blind_interval_pointwise_relative.md",
+      "dependencies": [
+        "BGS-TRACE-478",
+        "BGS-TRACE-483",
+        "BGS-TRACE-1934",
+        "BGS-TRACE-1964",
+        "BGS-TRACE-2002",
+        "BGS-TRACE-2007"
+      ],
+      "dependency_scope": "Exact traceless raw-record Kraus bi-completeness and mixed transfer gap, actual physical sparse displacement bound and uniform Frobenius blocks, stationary Born path law. Offset energy, not random added map perturbation or eigenvalue spacing.",
+      "evidence": [
+        "evidence/research/dirac_second_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2012-independent-review.md",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2012-python-replay.txt",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2012-lean-replay.txt",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2012-verify_blind_interval_all_label_census-replay.txt",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2012-census-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_blind_interval_pointwise_relative.py",
+        "computations/verification/verify_blind_interval_all_label_census.py"
+      ],
+      "boundary": "Relative per-visible-word phase and Born mass control even for arbitrarily rare visible words; at full resolution, all-date rare-offset marked point configurations converge in total variation to independent categorical/Poisson occupancy, uniformly over bounded varying deterministic target sets, with stated growing q window. Signed-square variation vanishes for this field. Raw offset energy only; not full word iid, full circular law, pinned V or spectral BGS. Companion: uniform fixed factorial collision moments and all-label histogram converge in polynomially weighted l1, in mean and a.s. on the tower, for arbitrary prescribed per-date relabeling; tagged-date/higher Palm profiles and signed bounded-Lipschitz census tests, not arbitrary census events.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/BlindIntervalPointwiseRelativeFinite.lean",
+        "formalization/Bgs/BlindIntervalAllLabelCensusFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_blind_interval_all_label_census.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2013",
+      "title": "Exact predetermined phase doublet susceptibility and cyclic-port phase-mean obstruction",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/fixed_phase_doublet_susceptibility.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-364",
+        "BGS-TRACE-1877",
+        "BGS-TRACE-2008"
+      ],
+      "dependency_scope": "Interlacing inverse and disjoint cyclic matching budgeted theorem; trace norm o(1) precision and phase Lipschitz bounds from earlier TRACE364/1877 explicitly prior. Original Sine law hypothesis only for reverse implication counterexample.",
+      "evidence": [
+        "evidence/research/dirac_second_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2013-independent-review.md",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2013-python-replay.txt",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2013-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_fixed_phase_doublet_susceptibility.py"
+      ],
+      "boundary": "For any prescribed phase s in (0,1), doublet optimum differs from one-budget optimum at min(s,1-s) by at most two sites, uniformly for each simple spectrum. Fixed-phase limit/minimax and sharp small-phase Sine statistics; cyclic adaptive ports yield conditional counterexample from fixed pin Sine to phased average via positive-width instability. No physical native port or converse to original de-annealing theorem claimed.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/FixedPhaseDoubletSusceptibilityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2014",
+      "title": "Optimal positive-rank susceptibility at every fixed spectral multiplicity",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/optimal_positive_rank_multiplicity_susceptibility.md",
+      "dependencies": [
+        "BGS-TRACE-2008"
+      ],
+      "dependency_scope": "General simple finite circle arrays, positive rank d−1 phase turns, grouped inverse rank-one from TRACE2008, stationary weak Sine determinantal Palm law. No native-only hypothesis.",
+      "evidence": [
+        "evidence/research/dirac_second_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2014-independent-review.md",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2014-python-replay.txt",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2014-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_optimal_positive_rank_multiplicity.py"
+      ],
+      "boundary": "Every fixed d≥2: exact optimum of distinct d-fold eigenvalue sites under optional positive phase budget/rank d−1 equals weighted disjoint cyclic d-block packing, with sharp minimax, weak-limit pressure and two-term Sine-two exponent 1−1/d², explicit determinant integral constants. Not mixed signs, exact phase budget, growing d, native physical perturbation or BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/OptimalPositiveRankMultiplicityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2015",
+      "title": "Polynomial saving for actual quantum observation outlier dimension at fixed or growing alphabet and tensor degree",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_fixed_alphabet_polynomial_quantum_outlier_count.md",
+      "dependencies": [
+        "BGS-TRACE-1932",
+        "BGS-TRACE-2005",
+        "BGS-TRACE-2010"
+      ],
+      "dependency_scope": "Uses only one-body signed sine/Duhamel Egorov at logarithmic word lengths with uniform smooth composition, stable discrete classical centered gap, ordinary Weyl trace/product calculus, exact factorization of normalized tensor traces and two-step loss minmax. No growing-tensor semiclassical approximation.",
+      "evidence": [
+        "evidence/research/dirac_second_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2015-independent-review.md",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2015-python-replay.txt",
+        "evidence/research/dirac_second_wave_20261228/bgs-trace-2015-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_polynomial_quantum_outlier_count.py"
+      ],
+      "boundary": "For all sufficiently large K|N (possibly growing) and arbitrary degrees with p+q≥2 (possibly growing), rank of near-unit actual observation and survival outliers is O(d_N N^-kappa) at stated fixed thresholds, degree one analogous weaker threshold; constants independent of p,q,K. Initial-range fraction vanishes for fixed or sufficiently slow K. No absolute rank-O(1), individual exclusion, full norm gap, high-frequency pairing or pinned V limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativePolynomialQuantumOutlierCountFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
