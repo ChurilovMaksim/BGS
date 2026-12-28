@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "a5c6d5b8f860279fe43540ff13450f2e4b596679",
+  "source_blob_sha": "c4549f69beba262b806998f538ccec0a42b0d109",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -76682,6 +76682,172 @@
         "partial_lean_finite_steps_only"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_SIXTH_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2033",
+      "title": "Unconditional polylogarithmic-clock recovery of the complete actual spectrum from independent physical probe states",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Unconditional finite-data representation of the literal spectrum at any prescribed inverse-polynomial unfolded precision, with independent native closed probes on 41^n or independent four-phase coordinate probes on all odd N. r=O(N/log N), unmarked clock cutoff O_T(log^2 N) and full cross-channel matrices O_T(N^2) data; general H tradeoff r=O(N/H), M=O_T(H log N). Event failure O(N) exp(-c r), summable any coupling; robust to stated inverse-poly matrix noise. No evaluated actual BGS statistic or asymptotic law.",
+      "evidence": [
+        "evidence/research/dirac_seventh_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-independent-review.md",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-python-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-lean-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-verify_polylog_audit-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-audit_2033_polylog_frame_independent-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-verify_polylog_frame_independent_cli-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_polylog_cross_block_spectrum.py",
+        "computations/verification/verify_polylog_audit.py",
+        "computations/verification/audit_2033_polylog_frame_independent.py",
+        "computations/verification/verify_polylog_frame_independent_cli.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePolylogCrossBlockSpectrumFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 4,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_SEVENTH_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2034",
+      "title": "Critical coupling jets: induced strong operator limits with phase-space observables",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "At every finite nonzero critical scale Nt^d tending to s, every fixed matrix Laurent polynomial in actual kick/cat and smooth quantized observables has strong norm limit supremum over induced fibers from top Hamiltonian jet characters; selfadjoint spectra Hausdorff to closed union. d=1 explicit cat-orbit weighted shift, higher jets retain extension cocycle. No growing words or microscopic/Heisenberg limit or fixed-strength strong law.",
+      "evidence": [
+        "evidence/research/dirac_seventh_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2034-independent-review.md",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2034-python-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2034-lean-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2034-audit_critical_induced_sections_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_critical_jet_induced_limit.py",
+        "computations/verification/audit_critical_induced_sections_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalJetInducedFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_SEVENTH_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2035",
+      "title": "Stable all-spectrum block Krylov recovery from logarithmic or sub-Ehrenfest clocks using physical phases or independent native closed probes",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For any predetermined H tending to infinity with H<=c log N, O(N/H) independent frozen physical inputs, passive clocks M=O(H), rM=O(N) and O(N^2/H) block entries reconstruct entire literal U up to unitary basis with stable polar and explicit noise bound, hence all unfolded eigenangles at prescribed precision. All odd N for independent four-phase coordinate states; 41^n for independent literal closed histories by new two-sided covariance. Passive U not randomized; no runtime saving or evaluated BGS limit, no shared-pulse upper frame inferred.",
+      "evidence": [
+        "evidence/research/dirac_seventh_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-independent-review.md",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-python-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-lean-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-NativeClosedPulseKrylovCovarianceFinite-lean-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-verify_krylov_audit-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-verify_native_closed_pulse_krylov_covariance-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-audit_native_krylov_covariance_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_short_clock_phase_krylov.py",
+        "computations/verification/verify_krylov_audit.py",
+        "computations/verification/verify_native_closed_pulse_krylov_covariance.py",
+        "computations/verification/audit_native_krylov_covariance_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeShortClockPhaseKrylovFinite.lean",
+        "formalization/Bgs/NativeClosedPulseKrylovCovarianceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 4,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_SEVENTH_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2036",
+      "title": "A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For arbitrary deterministic unitary and port, joint microscopic complex nonunitary radius-angle resonance law D1 iff exponential-marked Sine2, under the exact hypotheses; one native prepared port thus equivalent to literal pinned weak Sine2; combine with true open energy c1 to transfer the simultaneous scalar criterion. Macroscopic joint angle-width marginal and cyclicity alone provably insufficient (simple clustered true unitary dilation yields empty microscopic laws). No actual native D1 or canonical value established.",
+      "evidence": [
+        "evidence/research/dirac_seventh_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-independent-review.md",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-python-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-lean-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-audit_2036_resonances_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_reversible_one_port_complex_resonance_law.py",
+        "computations/verification/audit_2036_resonances_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReversibleOnePortResonanceFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_SEVENTH_REVIEW"
     }
   ],
   "recovery_upgrade": {

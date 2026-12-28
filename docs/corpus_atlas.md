@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2356 maintained proof notes; 10 topic views; 1969 core claim IDs.**
+**2362 maintained proof notes; 10 topic views; 1973 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1898 |
+| proved | 1902 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2154 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2160 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -627,6 +627,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual clean Weyl norm below $10^{-13}$ by exact symbol moments and type-sensitive dyadic geometry](../mathematics/fixed-map/native_clean_twenty_three_exact_symbol_dyadic_contraction.md) | `BGS-TRACE-1871` (proved) |
 | [Independent type-sensitive clean Schur check at p=20](../mathematics/fixed-map/native_clean_type_sensitive_schur_alternate.md) | Consult proof and full ledger |
 | [Actual closed translated-kick Weyl gauge bridge: full complex Gaussian and phase-robust independent segments](../mathematics/fixed-map/native_closed_gauge_bridge_full_complex_gaussian_phase_robust_segments.md) | Consult proof and full ledger |
+| [Two-sided local covariance for independent literal closed-pulse probes](../mathematics/fixed-map/native_closed_pulse_krylov_upper_covariance.md) | Consult proof and full ledger |
 | [Actual closed Weyl gauge bridges of translated literal kicks: conditioned radial Gaussian and small-translation exclusion](../mathematics/fixed-map/native_closed_weyl_gauge_translated_kick_bridge.md) | `BGS-TRACE-1967` (proved) |
 | [Actual coarse affine strips can preserve noninvariant states through growing short windows](../mathematics/fixed-map/native_coarse_affine_ehrenfest_window_obstruction.md) | `BGS-TRACE-1957` (proved) |
 | [Coherent finite high-harmonic word cancellation in the subcritical product regime](../mathematics/fixed-map/native_coherent_fixed_word_subcritical_harmonics.md) | `BGS-TRACE-1456` (proved) |
@@ -665,6 +666,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Complete natural critical phase-period partner library with matched order-N signs and paired o(1) cancellation](../mathematics/fixed-map/native_critical_all_coordinate_periods_paired_cancellation.md) | `BGS-TRACE-1497` (proved) |
 | [Critical square-root arithmetic subgroup: native unbalanced affine gap from an exact translated-kick quantum echo](../mathematics/fixed-map/native_critical_arithmetic_subgroup_unbalanced_gap_quantum_echo.md) | `BGS-TRACE-1986` (proved) |
 | [Actual native critical Jackson count-covariance defect recovers near-gap profile, including Pell-resolved signed increments and an explicit canonical divergence test](../mathematics/fixed-map/native_critical_jackson_defect_recovery_bridge.md) | `BGS-TRACE-1182` (proved) |
+| [The critical coupling jets: an explicit induced strong limit, including phase-space observables](../mathematics/fixed-map/native_critical_jet_induced_symbol_strong_limit.md) | `BGS-TRACE-2034` (proved) |
 | [Critical modular weak-mark spectral geometry and exact occupancy or Abel transfer estimates](../mathematics/fixed-map/native_critical_modular_mark_spectral_geometry_and_occupancy_abel_transfer.md) | `BGS-TRACE-1342` (proved) |
 | [Exact hard pairing cross transitions are microlocalized at the actual full diagonal](../mathematics/fixed-map/native_critical_pairing_cross_full_diagonal_localization.md) | `BGS-TRACE-1275` (proved) |
 | [Exact monitored critical pairing sectors at native Heisenberg clocks](../mathematics/fixed-map/native_critical_pairing_hard_chord_monitors_exact_trace.md) | `BGS-TRACE-1271` (proved) |
@@ -1004,6 +1006,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Planck-area marked primitive root frame, nonlinear independent-cycle sewing and coarse spatial correspondence](../mathematics/fixed-map/native_planck_area_root_frame_independent_cycle_sewing.md) | `BGS-TRACE-1493` (proved) |
 | [A genuine Planck-close unitary obstruction: robust marked designs do not determine the deterministic BGS pin](../mathematics/fixed-map/native_planck_spectral_rounding_robust_marked_design_barrier.md) | `BGS-TRACE-1946` (proved) |
 | [Uniform pointwise Planck-area signed periodic-root field from rectangular packet trace-class factorization](../mathematics/fixed-map/native_pointwise_planck_root_field.md) | `BGS-TRACE-1503` (proved) |
+| [Unconditional polylogarithmic-clock recovery of the complete native spectrum from independent physical probe states](../mathematics/fixed-map/native_polylog_cross_block_all_spectrum_recovery.md) | `BGS-TRACE-2033` (proved) |
 | [Canonical exterior transfer through enlarged sparse protected cubes](../mathematics/fixed-map/native_polylog_cube_exterior_transfer.md) | `BGS-TRACE-974` (proved) |
 | [A polylogarithmic Weyl Lie frame from bounded sums of logarithmic cat clocks](../mathematics/fixed-map/native_polylog_short_clock_lie_frame.md) | `BGS-TRACE-1604` (proved) |
 | [A polynomial commutant gap for the original Hamiltonian and Floquet operator](../mathematics/fixed-map/native_polynomial_commutant_gap.md) | `BGS-TRACE-1096` (proved) |
@@ -1085,6 +1088,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact alignment cancellation and bounded cutoff smoothing](../mathematics/fixed-map/native_restart_fusion_and_clock_smoothing.md) | `BGS-TRACE-1019` (proved) |
 | [Reversible-memory exact signed deletion with many distributed short patches](../mathematics/fixed-map/native_reversible_memory_distributed_patch_signed_deletion.md) | `BGS-TRACE-2019` (proved) |
 | [Arbitrary sparse failure-location tests for reversible-memory native short patches](../mathematics/fixed-map/native_reversible_memory_sparse_failure_locations.md) | `BGS-TRACE-2022` (proved) |
+| [One genuine nonunitary spectrum recognizes the pinned sine law](../mathematics/fixed-map/native_reversible_one_port_complex_resonance_law.md) | `BGS-TRACE-2036` (proved) |
 | [Sharp cubic count-moment threshold for deterministic RMS canonical spectral transfer, and a larger actual bare vanishing-coupling window](../mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md) | `BGS-TRACE-1977` (proved) |
 | [Absolute suppression of same-colour microscopic square energy](../mathematics/fixed-map/native_same_color_poisson_square_suppression.md) | `BGS-TRACE-1119` (proved) |
 | [Same-sign sparse winding families: analytic independent-date marked transfer](../mathematics/fixed-map/native_same_sign_sparse_winding_independent_dates.md) | `BGS-TRACE-1140` (proved) |
@@ -1104,6 +1108,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Sharp finite quantum Schatten threshold and portable Planck codimension collapse](../mathematics/fixed-map/native_sharp_quantum_innovation_schatten_threshold_and_portable_collapse.md) | `BGS-TRACE-1345` (proved) |
 | [Sharp native one-copy quantum expander gap and short-word canonical readout](../mathematics/fixed-map/native_sharp_two_anchor_quantum_expander_gap_and_canonical_readout.md) | `BGS-TRACE-1316` (proved) |
 | [Actual once-counted near-affine-rotation union across every time alignment and every spatial offset](../mathematics/fixed-map/native_sharper_affine_rotation_overlap_threshold.md) | `BGS-TRACE-1190` (proved) |
+| [Stable recovery of the complete fixed native spectrum at channel–time product of order the dimension](../mathematics/fixed-map/native_short_clock_phase_krylov_spectral_recovery.md) | `BGS-TRACE-2035` (proved) |
 | [Exact stationary matching phase reproduction and exponential separately coherent saddle mass](../mathematics/fixed-map/native_short_clock_scalar_exact_matching_stationary_reproduction.md) | `BGS-TRACE-1542` (proved) |
 | [One short native closed echo reads the full moving local pair profile](../mathematics/fixed-map/native_short_closed_echo_full_local_pair_profile.md) | `BGS-TRACE-2006` (proved) |
 | [A single short closed native pulse recovers the full common-origin weak law almost surely](../mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md) | `BGS-TRACE-2011` (proved) |
@@ -2113,6 +2118,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |
 | [Line G: a general resonance law for the fixed-kick cat map, dilution families, and a corrected conjecture R′](../mathematics/fixed-map/resonance_classification_lineG.md) | `BGS-TRACE-203` (proved); `BGS-TRACE-204` (proved); `BGS-TRACE-205` (open); `BGS-TRACE-206` (open) |
+| [Why even the correctly calibrated macroscopic angle-width law does not recognize sine](../mathematics/fixed-map/resonance_width_marginal_counterexample.md) | Consult proof and full ledger |
 | [Line E: resonant residues of the fixed-kick cat map. An exact transfer-operator law for giant traces, and what it says about Conjecture R](../mathematics/fixed-map/resonant_residue_lineE.md) | `BGS-TRACE-183` (proved); `BGS-TRACE-184` (proved); `BGS-TRACE-185` (proved); `BGS-TRACE-186` (proved); `BGS-TRACE-187` (proved); `BGS-TRACE-188` (conditional); `BGS-TRACE-189` (open); `BGS-TRACE-190` (open); `BGS-TRACE-191` (open); `BGS-TRACE-192` (open); `BGS-TRACE-193` (proved); `BGS-TRACE-194` (proved); `BGS-TRACE-195` (proved); `BGS-TRACE-196` (conditional) |
 | [A smoothing-free return bound for level-centered crowding](../mathematics/fixed-map/return_level_crowding_20261130.md) | Consult proof and full ledger |
 | [Reversed-coordinate-path decay at the fixed physical coupling](../mathematics/fixed-map/reversed_path_decay.md) | `BGS-FM-022` (proved) |

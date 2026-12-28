@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1969 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2032.**
-Доказано в заявленном объёме: 1898; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1973 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2036.**
+Доказано в заявленном объёме: 1902; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,10 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2036](mathematics/fixed-map/native_reversible_one_port_complex_resonance_law.md) | A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law | proved |
+| [BGS-TRACE-2035](mathematics/fixed-map/native_short_clock_phase_krylov_spectral_recovery.md) | Stable all-spectrum block Krylov recovery from logarithmic or sub-Ehrenfest clocks using physical phases or independent native closed probes | proved |
+| [BGS-TRACE-2034](mathematics/fixed-map/native_critical_jet_induced_symbol_strong_limit.md) | Critical coupling jets: induced strong operator limits with phase-space observables | proved |
+| [BGS-TRACE-2033](mathematics/fixed-map/native_polylog_cross_block_all_spectrum_recovery.md) | Unconditional polylogarithmic-clock recovery of the complete actual spectrum from independent physical probe states | proved |
 | [BGS-TRACE-2032](mathematics/fixed-map/native_amenable_jet_strong_norm_limit.md) | Strong operator norm and spectral limits on every noncritical amenable coupling jet window | proved |
 | [BGS-TRACE-2031](mathematics/fixed-map/native_prepared_opening_energy_calibration.md) | True prepared open compression carries the entire anomalous pair energy: fixed apertures and Poisson depth doubling | proved |
 | [BGS-TRACE-2030](mathematics/fixed-map/native_block_global_factorial_crowding_alternative.md) | Sub-Heisenberg block data give a global factorial-crowding or all-spectrum recovery alternative | proved |
@@ -140,10 +144,6 @@ $$
 | [BGS-TRACE-2023](mathematics/fixed-map/native_fixed_alphabet_two_observer_density.md) | Exact native two-observer finite-alphabet SU(N) density and shared-alphabet joint Haar at fixed distinct dimensions | proved |
 | [BGS-TRACE-2022](mathematics/fixed-map/native_reversible_memory_sparse_failure_locations.md) | Heterogeneous sparse failure-location variation for actual reversible-register signed patches | proved |
 | [BGS-TRACE-2021](mathematics/fixed-map/maximal_zero_prefix_four_clock_calibration_and_gap_obstruction.md) | Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction | proved |
-| [BGS-TRACE-2020](mathematics/fixed-map/native_parabola_sixth_rank_moment_cayley_window.md) | Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order | proved |
-| [BGS-TRACE-2019](mathematics/fixed-map/native_reversible_memory_distributed_patch_signed_deletion.md) | Reversible-register signed deletion for distributed short successes in literal folded chronology | proved |
-| [BGS-TRACE-2018](mathematics/fixed-map/native_fixed_threshold_spectral_thinning_and_inverse_obstructions.md) | Fixed-resolution one-state spectral thinning, identifying weak criterion and sharp inverse obstructions | proved |
-| [BGS-TRACE-2017](mathematics/fixed-map/native_sparse_closed_window_scrambling_uniform_deterministic_completion.md) | Power cancellation from one short closed native random window under arbitrary deterministic completion | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
