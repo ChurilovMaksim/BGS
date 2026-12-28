@@ -1,0 +1,9 @@
+# Independent analytic audit: nonfactorized multitime plateau Fourier dual obstruction
+
+**PASS** exact unchanged SHA256 53dbb584288c2de0776a1ca36c214559463aa45cac0412e011f4c4fb84aab557, method scope universal product inner/outer rules even with correlated full calendar cutoff, not realizable-path-only masks.
+
+For character chi(v)=exp(i theta), multiplying ell(chi) by exp(-i theta/2) gives cos(theta/2)-t exp(i(K-1/2)theta). For |theta|≤1/(2K), cos(theta/2)≥31/32 and second cosine≥7/8; squared modulus ≤1+t²−2t*(31/32)*(7/8)≤1−t since t≤1/200, hence modulus ≤1−t/2. For larger |theta|≤pi, nonnegative first cosine ≤cos(1/(4K))≤1−1/(48K²); plus t=1/(200K²) leaves ≤1−1/(400K²). Uniform exact character bound, no issue composite modulus.
+
+The tensor functional expansion is valid for arbitrary full functions on G^h; all terms containing Kv vanish by support rule, other terms have F=1 and coefficients sum to one. Each product character is tested by product of ell values, so the exact Fourier l1 lower bound follows without factorized mask. Approximate evaluation error bounded by epsilon times its total variation ≤epsilon(1+t)^h gives the stated positive-part lower bound only in its declared precision regime.
+
+Native adapted inner box includes ordinary radius2048 tau N; fixed small coordinate step v and first K exiting fixed outer radius R before centered wrap give bounded K independent of N and h. Universal plateau masks pay exponential full-calendar Fourier l1 cost; the argument does not require independence of their Fourier coefficients. Comparison to existing affine gaps is explicitly only a would-be absolute budget, not actual broad signed trace lower bound or applicability of the affine gap to individual unitary multipliers. Actual constrained dynamical paths need not fulfill the universal product plateau/support hypothesis, so trajectory-only cutoffs or cancellation are not ruled out. No corrections required.

@@ -1015,6 +1015,13 @@
       "disposition": "Equation (1) yields O(1) error for both corrected fields. The o(1) short-field replacement for r=o(N) requires exact long field. Far complement bound unchanged.",
       "downstream": "TRACE1542 uses pointwise local matching only; no dependent invalidation on #508 or separate #543 lane. No full BGS result.",
       "authority": "record/audits/legacy_batch97_20261227/trace15391541.md"
+    },
+    {
+      "id": "ERR-143",
+      "title": "TRACE1970 positive prefix sufficiency and late block correction",
+      "disposition": "For the positive overlap measure with nonnegative Fourier returns, a single O(N) prefix up to any fixed positive bN already implies the uniform weighted microscopic cap and full normalized Abel bound via the Fejér kernel. No separate tail assumption is needed; late blocks are uniformly O(N).",
+      "downstream": "Actual prefix bound remains open. No change to existing registered state, finite Lean scope, native pinned scalar or BGS.",
+      "authority": "record/audits/dirac_trace1970_prefix_fejer_correction_20261228.md"
     }
   ]
 }

@@ -1,0 +1,5 @@
+# BGS-TRACE-2019 scoped independent mathematical review
+
+PASS independent twice on corrected SHA. Swap order checked literal tr(Q^{b2} B_y Q^{b1} B_x) = tr[Swap(Q^{b1}⊗Q^{b2})(B_x⊗B_y)]. Forcing success restricts projector before same updates; invariant sectors direct-sum physical E_tV product, label-independent accepted monomial update tensor factor. No dimension factor for operator norm; vector partial trace D² summands, each ≤norm, exact weighted chronology final coordinates. Binomial threshold IE counts each path once, absolute bound D² binom(B,k) epsilon^k(1+epsilon)^(B−k); positive fraction short patches exponential. Full residue 16-term sign exclusion coordinate-refines preserving neutrality. Histogram initial zero and time-relabeled sequence corrected explicitly; no alias with modulus 2d+1. Fourier-Wiener only state-independent success masks. 3D nilpotent compressed-gap example invalidates arbitrary success-dependent phase. Independent exact 16384 paired histories incl sector partitions and signs verified. No full pin.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.

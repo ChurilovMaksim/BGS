@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1817 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1880.**
-Доказано в заявленном объёме: 1746; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1959 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2022.**
+Доказано в заявленном объёме: 1888; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
-| [BGS-TRACE-1880](mathematics/fixed-map/information_rigidity.md) | Random-origin information rigidity and sharp finite-spectrum coding horizon | proved |
-| [BGS-TRACE-1879](mathematics/fixed-map/actual_w6_factorial_lattice.md) | Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover | proved |
-| [BGS-TRACE-1878](mathematics/fixed-map/native_product_continuous_centralizer_and_mixed_graph_exclusion.md) | Native continuous product factors, nonlinear graph exclusion and entropy smoothing | proved |
-| [BGS-TRACE-1877](mathematics/fixed-map/rank_one_pin.md) | Rank-one phase de-annealing, exact exterior floor count and pin transfer | proved |
-| [BGS-TRACE-1876](mathematics/fixed-map/folded_support_rank_entropy.md) | Folded hyperbolic support–rank entropy and actual geometric incidence | proved |
-| [BGS-TRACE-1872](mathematics/fixed-map/native_whole_geometric_primitive_pair_cluster_excision.md) | Whole geometric primitive pair excision via alignment quotient entropy | proved |
-| [BGS-TRACE-1871](mathematics/fixed-map/native_clean_twenty_three_exact_symbol_dyadic_contraction.md) | Actual native p23 clean Weyl contraction via exact symbol moments | proved |
-| [BGS-TRACE-1870](mathematics/fixed-map/native_topological_entropy_clustered_winding_cancellation.md) | Sharp topological entropy of centered carry intervals and signed physical cancellation | proved |
-| [BGS-TRACE-1869](mathematics/fixed-map/native_regularized_clark_mean_transfer.md) | Dimension-free regularized Clark mean and exact physical Krylov transfer | proved |
-| [BGS-TRACE-1868](mathematics/fixed-map/literal-primitive-log-and-clark-transfer.md) | Literal primitive-ground one-copy Planck logarithm and matched L²/L⁴ sectors | proved |
-| [BGS-TRACE-1867](mathematics/fixed-map/literal-counting-staircase-transport.md) | Counting-staircase equivalence for native bare-hierarchy growing matching and Planck log | proved |
-| [BGS-TRACE-1866](mathematics/fixed-map/native_bandlimited_winding_highpass.md) | Bandlimited winding highpass across a positive density clock | verification-pending |
-| [BGS-TRACE-1865](mathematics/fixed-map/winding_variance_critical_harmonic_interpolation.md) | Exact centered spectral winding variance and sharp critical harmonic interpolation | proved |
-| [BGS-TRACE-1864](mathematics/fixed-map/matched_wasserstein_critical_prefix_transport.md) | Sharp critical harmonic matched transport and finite native n=33 cap | proved |
-| [BGS-TRACE-1863](mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md) | Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks | proved |
-| [BGS-TRACE-1862](mathematics/fixed-map/native_critical_sparse_carry_signed_entropy.md) | Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor | proved |
+| [BGS-TRACE-2022](mathematics/fixed-map/native_reversible_memory_sparse_failure_locations.md) | Heterogeneous sparse failure-location variation for actual reversible-register signed patches | proved |
+| [BGS-TRACE-2021](mathematics/fixed-map/maximal_zero_prefix_four_clock_calibration_and_gap_obstruction.md) | Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction | proved |
+| [BGS-TRACE-2020](mathematics/fixed-map/native_parabola_sixth_rank_moment_cayley_window.md) | Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order | proved |
+| [BGS-TRACE-2019](mathematics/fixed-map/native_reversible_memory_distributed_patch_signed_deletion.md) | Reversible-register signed deletion for distributed short successes in literal folded chronology | proved |
+| [BGS-TRACE-2018](mathematics/fixed-map/native_fixed_threshold_spectral_thinning_and_inverse_obstructions.md) | Fixed-resolution one-state spectral thinning, identifying weak criterion and sharp inverse obstructions | proved |
+| [BGS-TRACE-2017](mathematics/fixed-map/native_sparse_closed_window_scrambling_uniform_deterministic_completion.md) | Power cancellation from one short closed native random window under arbitrary deterministic completion | proved |
+| [BGS-TRACE-2016](mathematics/fixed-map/native_sparse_caustic_rank_third_factorial_cayley_window.md) | Three-direction sparse caustic ranks transfer the native third factorial law up to the square-root exponent | proved |
+| [BGS-TRACE-2015](mathematics/fixed-map/native_fixed_alphabet_polynomial_quantum_outlier_count.md) | Polynomial saving for actual quantum observation outlier dimension at fixed or growing alphabet and tensor degree | proved |
+| [BGS-TRACE-2014](mathematics/fixed-map/optimal_positive_rank_multiplicity_susceptibility.md) | Optimal positive-rank susceptibility at every fixed spectral multiplicity | proved |
+| [BGS-TRACE-2013](mathematics/fixed-map/fixed_phase_doublet_susceptibility.md) | Exact predetermined phase doublet susceptibility and cyclic-port phase-mean obstruction | proved |
+| [BGS-TRACE-2012](mathematics/fixed-map/native_blind_interval_pointwise_relative.md) | Uniform relative raw phase loss, Poisson rare-offset fields and full occupation census | proved |
+| [BGS-TRACE-2011](mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md) | One short closed native pulse recovers the full common-origin weak point-process law almost surely | proved |
+| [BGS-TRACE-2010](mathematics/fixed-map/native_fixed_alphabet_quantum_regular_bulk_law.md) | Fixed-alphabet actual quantum observation bulk gap and regular-representation spectral laws | proved |
+| [BGS-TRACE-2009](mathematics/fixed-map/native_fixed_gap_fourth_moment_square_root_cayley_pair_window.md) | Native fixed-gap fourth-moment arithmetic reaches the square-root Cayley pair window | proved |
+| [BGS-TRACE-2008](mathematics/fixed-map/optimal_rank_one_doublet_susceptibility.md) | Optimal rank-one spectral doublet susceptibility and sharp Sine-two Palm scaling | proved |
+| [BGS-TRACE-2007](mathematics/fixed-map/native_blind_interval_signed_raw_graph_phase_loss.md) | Native unread-interval signed raw graph deletion and near-complete record phase blindness | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

@@ -1,0 +1,18 @@
+f39adefeb3c015dca54c7c93c58748893dc0a0b805042f3c58b88fcdfae21a6f  native_balanced_probe_cumulants.md
+2797fb393d7354da4ed0beab4c69ac53c889ead1abc4eb08392b7244d52397c6  NativeBalancedProbeFinite.lean
+0c5efdf6d3efd0a2906cb17a2e747a354b3773e50939cb5121d5dfab87bed578  check_balanced_probe.py
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Bgs.NativeBalancedProbeFinite.repeatedCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeBalancedProbeFinite.lastInternal' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeBalancedProbeFinite.twoRowGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeBalancedProbeFinite.twoFixedRowGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeBalancedProbeFinite.contrastVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeBalancedProbeFinite.fourthDisconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeBalancedProbeFinite.permFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeBalancedProbeFinite.contrastRareCluster' depends on axioms: [propext, Classical.choice, Quot.sound]
+Connected partition counts: {1: 1, 2: 2, 3: 9, 4: 70, 5: 795}
+Three exact integer Hermitian fixtures: all connected cumulants, Gaussian single cycles, signed remainder bounds through order five passed.
+Exact Fourier quadratic permutation/suppression, two clustered/clock sizes, and rare-cluster contrast variance floors passed.
+Scaled pure annular kernel cumulant constants k=1..8 passed.
+All controls are algebraic or nonnative finite fixtures; no pinned BGS limit evaluated.
+Both checks exit:0

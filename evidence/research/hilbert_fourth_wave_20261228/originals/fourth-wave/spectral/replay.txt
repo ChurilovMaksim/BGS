@@ -1,0 +1,18 @@
+c309a67f624e18fd5fefa660d357325aae7810cf5931c8269f821fb7b08d716c  native_annular_clark_probe.md
+450971c1a2c61d68eeeeef4ea1156f365e0808aae618c2f46b772bad5d386855  source_scope_receipt.md
+912f68103e2ac0d199b26b6163111187c659b3bba5f0e2ae9e1d3cfda33a9f7b  NativeAnnularProbeKernel.lean
+185fcecab3dd88309d0d5d3f816fc10726fd25be5e656dd68537ec5395b6d716  check_annular_clark_probe.py
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Bgs.NativeAnnularProbeKernel.signedRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeAnnularProbeKernel.radialScalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeAnnularProbeKernel.gradientCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeAnnularProbeKernel.cayleyNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeAnnularProbeKernel.rateBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeAnnularProbeKernel.countShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Non-diagonal PSD and indefinite signed fourth-order bias fixtures passed.
+Exact Fourier-origin mean, positive/signed analytic gradients and dimension-free caps passed.
+Actual rank-one finite matrices: noncyclic spectators, repeated phases, signed endpoints, intervals through seam and common-phase clamp/Lipschitz passed.
+Blaschke Haar boundary, degree radial L² and Haar normalization guards passed.
+Annular rate balance exact: epsilon=L^-1/17, a=L^-4/17.
+No native determinant mean, canonical limit, or unweighted Sine₂ law is numerically tested.
+Both checks exit:0
