@@ -1,0 +1,105 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2093",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/computable_sine_color_intersection_fredholm_targets.md": "62786d6e35c21bad8489101b3ea0fa83a46205083f83901447f26347d42fd9d0"
+  },
+  "replays": [
+    {
+      "id": "2093",
+      "source": "computations/verification/verify_sine_color_fredholm_calibration.py",
+      "sha256": "7a1e764ee1e7a83cfd712ae01b98d61a6da240f73a309fad349195cecc48de35",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "57096fa97b6b09251a61ae61b5f1caaa91f3107a2f4b04c39991f93dd520aac1",
+          "output_bytes": 441
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "57096fa97b6b09251a61ae61b5f1caaa91f3107a2f4b04c39991f93dd520aac1",
+          "output_bytes": 441
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "57096fa97b6b09251a61ae61b5f1caaa91f3107a2f4b04c39991f93dd520aac1",
+          "output_bytes": 441
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "57096fa97b6b09251a61ae61b5f1caaa91f3107a2f4b04c39991f93dd520aac1",
+          "output_bytes": 441
+        }
+      ],
+      "seconds": 11.09,
+      "stdout": "{\"enumerated_point_configurations\": 158, \"exact_fredholm_characteristic_identities\": 42, \"exact_projection_tail_variance_identities\": 14, \"max_scaled_f_and_derivative_L2_squared\": [0.13805893495891625, 0.09347882693197603], \"scope\": \"finite controls, not infinite rate or native law\", \"smooth_tail_threshold_variance_controls\": 25, \"two_offset_gaussian_smoothed_DPP_integrals\": 4, \"worst_smoothed_probability_error\": 1.1213252548714081e-14}\n"
+    },
+    {
+      "id": "2093",
+      "source": "formalization/Bgs/SineColorFredholmCalibrationFinite.lean",
+      "sha256": "3aa2dffe9a8e77716f3278310369c4d23ae7a02b5efe51db1f8329da1137a2a5",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 1.35,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2093",
+      "source": "computations/verification/verify_sine_bit_fredholm_independent.py",
+      "sha256": "45ec4fa0f47f03dc93532ceb894fe723ce3e1ee674c00ef961fa3bb1e014ed56",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "9dd251128338cc71cd0b102c1c78842530ebf20c714afb4584ce03746c5d4fad",
+          "output_bytes": 425
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "9dd251128338cc71cd0b102c1c78842530ebf20c714afb4584ce03746c5d4fad",
+          "output_bytes": 425
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "9dd251128338cc71cd0b102c1c78842530ebf20c714afb4584ce03746c5d4fad",
+          "output_bytes": 425
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "9dd251128338cc71cd0b102c1c78842530ebf20c714afb4584ce03746c5d4fad",
+          "output_bytes": 425
+        }
+      ],
+      "seconds": 5.34,
+      "stdout": "{\"checks\": {\"DPP_all_spectral_projection_configurations\": 3, \"Fourier_tail_guard\": 9, \"far_variance_and_squared_drift_no_near_pole_moment\": 12, \"independent_remote_symmetric_mean_and_two_Sobolev_norms\": 12, \"two_offset_Gaussian_Fourier_Fredholm_box_target\": 3, \"unbiased_true_configuration_characteristic_vs_Fredholm\": 27}, \"scope\": \"finite projection DPP and continuous kernel constants, no finite native Sine convergence\"}\n"
+    }
+  ]
+}

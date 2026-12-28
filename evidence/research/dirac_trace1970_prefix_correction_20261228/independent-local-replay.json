@@ -1,0 +1,43 @@
+{
+  "scope": "TRACE-1970 predecessor erratum only; finite algebra and adverse controls; not a new registry claim, native prefix O(N), proof of analytic measure theorem, or integrated-head CI",
+  "date_utc": "2026-12-28",
+  "sha256": {
+    "verify_trace1970_fejer_prefix_correction.py": "20f6ebb931e292f3f22cfc5ec96e37842b39c0ee646e496d8a2942adbfcd552b",
+    "Trace1970FejerPrefixCorrectionFinite.lean": "e553612cfdbecce6aa14b062606c4bafcda7f6794e2388df9653e1e8efce53e2"
+  },
+  "normal_python": {
+    "exit_code": 0,
+    "stdout": {
+      "inclusive_half_band_weights": 131583,
+      "late_spike_and_negative_sign_controls": 8,
+      "prefix_budgets": 300,
+      "scope": "finite controls only; no native prefix estimate or Abel asymptotic proved",
+      "shifted_Fejer_coefficients": 5400,
+      "uniform_integer_blocks": 5400
+    },
+    "stderr": ""
+  },
+  "optimized_refusals": {
+    "-O": {
+      "exit_code": 1,
+      "stdout_empty": true,
+      "assertion_guard": true
+    },
+    "-OO": {
+      "exit_code": 1,
+      "stdout_empty": true,
+      "assertion_guard": true
+    },
+    "PYTHONOPTIMIZE=1": {
+      "exit_code": 1,
+      "stdout_empty": true,
+      "assertion_guard": true
+    }
+  },
+  "lean": {
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "exit_code": 0,
+    "stdout": "'Bgs.Trace1970FejerPrefixCorrectionFinite.halfBandWeight' depends on axioms: [propext, Quot.sound]\n'Bgs.Trace1970FejerPrefixCorrectionFinite.rawHalfBandBound' depends on axioms: [propext, Quot.sound]\n'Bgs.Trace1970FejerPrefixCorrectionFinite.triangularLeRaw' depends on axioms: [propext, Quot.sound]\n'Bgs.Trace1970FejerPrefixCorrectionFinite.triangularFilterLe' depends on axioms: [propext, Quot.sound]\n'Bgs.Trace1970FejerPrefixCorrectionFinite.shiftedHalfBlockBound' depends on axioms: [propext, Quot.sound]\n'Bgs.Trace1970FejerPrefixCorrectionFinite.lateSpikeControl' does not depend on any axioms\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,5 @@
+# BGS-TRACE-2026 scoped independent mathematical review
+
+Independent analytic/adversarial PASS final SHA f0f9de45e6f47c72f230400310e132cd4972e1ad9067c9c07ca8c0abd33ec96f: Q/r margin and fixed-moment transfer with polynomial coefficient bound, simultaneous <=4N+1 center index sets, right-inverse localized positive inertia and far filter O(N^-2), N^-1 threshold vs N^-5 input, origin strip mean and clipped BL coupling. 194 dense Hermitian compressions incl large negative weights/degeneracy and exact piecewise strips N=41,83 independently PASS. Final diagonal corollary independently checked j exponents and uniform N_j bounds/summability, M→infty and r/N→0, rM=N^{1+o(1)}. Primary Python 36 exact matrix/inertia checks, 30 beta moments, adversarial guards. Lean finite Rayleigh margin/convolution/clock lemmas. Fixed-isometry adversarial cyclic comparators exact equal block prefix and distinct microscopic void laws; no post-draw spectral uniformity. Context Main et al PRE 60 and Di Napoli et al NLAA 23 credited, not used as theorem.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.

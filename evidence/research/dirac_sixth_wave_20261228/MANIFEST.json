@@ -1,0 +1,227 @@
+{
+  "schema": "bgs-dirac-scoped-packet-v1",
+  "base_commit": "d4f004032889776da4ed59bf6c348cf1854909f2",
+  "date": "2026-12-28",
+  "claim_ids": [
+    "BGS-TRACE-2028",
+    "BGS-TRACE-2029",
+    "BGS-TRACE-2030",
+    "BGS-TRACE-2031",
+    "BGS-TRACE-2032"
+  ],
+  "scope": "New mathematical notes + scoped independent analytic/finite kernel checks, full BGS and full integrated CI separately",
+  "files": [
+    {
+      "path": "computations/verification/cayley_causal_word_audit.py",
+      "sha256": "8a9a5b58c640ddc2cdae1b86b0fbb80a67135d9c520e6325076ce9f350a0259a"
+    },
+    {
+      "path": "computations/verification/cayley_pencil_independent_countercheck.py",
+      "sha256": "8f7bea3d653b8e4fe3e6729fd1192ece461188cc862efc937d0c87097038ffd2"
+    },
+    {
+      "path": "computations/verification/verify_amenable_jet_strong_independent.py",
+      "sha256": "4eb5b668bffcfea3270afa6f6d28b76d7bfaf5ba42d6b1cbc9211e2508a3cc91"
+    },
+    {
+      "path": "computations/verification/verify_global_alternative_independent.py",
+      "sha256": "1e129f0a356965dc8d3199bceaa65c3a40424ee995574dabe307ecd978f69216"
+    },
+    {
+      "path": "computations/verification/verify_native_amenable_jet_strong_limit.py",
+      "sha256": "4519ad1e1962f9e54904ca9718934ba92b8c03857cd06a5c02fc4a0fe70c4a21"
+    },
+    {
+      "path": "computations/verification/verify_native_block_global_factorial_alternative.py",
+      "sha256": "97ec903eb6595e06d341740fb8d66bb4622a80773642605ea50891e55d2c73d4"
+    },
+    {
+      "path": "computations/verification/verify_native_cayley_marked_resolvents.py",
+      "sha256": "5f62abfd72bbceddaee5bb84969e8acd5f30c930df42e7c68d43bdc3671cc8c8"
+    },
+    {
+      "path": "computations/verification/verify_native_five_nine_two_observer.py",
+      "sha256": "70af0f45ebc4785dacc65b2e88a20dc4c07c7efebfc7e3197897b6a2e95244a3"
+    },
+    {
+      "path": "computations/verification/verify_native_seven_letter_obstruction.py",
+      "sha256": "67b742eabbdaf8411fb5c8d114b747b923b84f7c2206055ba0ed417226694376"
+    },
+    {
+      "path": "computations/verification/verify_native_three_letter_cyclotomic_density.py",
+      "sha256": "1d3947a9dbc5bb2f5b32e27dec867445ec8ecc77ae15420d7538349361780a16"
+    },
+    {
+      "path": "computations/verification/verify_opening_independent_numeric.py",
+      "sha256": "8e7f3b72da8de2d5e3dc061c0088a55d6340527b891e6a947ce9f4a8e2d10bef"
+    },
+    {
+      "path": "computations/verification/verify_prepared_opening_energy_calibration.py",
+      "sha256": "bb518afbbe0ea725be8af941d2e5f8694fc643e425146bf6a51c99fc69569338"
+    },
+    {
+      "path": "computations/verification/verify_small_alphabets_independent_numeric.py",
+      "sha256": "15541b743ad315c2bcf9a06f51033eeabc0daa837b079b120d4b87b0ad15b2f6"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/README.md",
+      "sha256": "cb0d3fb6c5fd258c3e0f0c2ad9a74b7e4f5d7002625ed5fff05611db749a7adc"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2028-cayley_causal_word_audit-replay.txt",
+      "sha256": "88684b6c7a5bdce6a15ab5d02eb13c8a284bee4d4a16e3b619146f7983d92f86"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2028-cayley_pencil_independent_countercheck-replay.txt",
+      "sha256": "dc19188120b3f850d9f3ffb72cd79b4022caf7053896b47da896e6a26cde2a17"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2028-independent-review.md",
+      "sha256": "8d8761abf1eab837175d896041bab3be7b00ee01c605f95a80f03ebe4e4e07ae"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2028-lean-replay.txt",
+      "sha256": "aed651712bab8e6be95b24ec901d6b5bfa03c3c75726c2d4f1510e00ba28d2e2"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2028-python-replay.txt",
+      "sha256": "f9bbff09f04bc4adec8160a843e5e938868c11f6273d75e17a539502e4958064"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-NativeSmallAlphabetCyclotomicFinite-lean-replay.txt",
+      "sha256": "612d38e66ef0edd1e35d14e6e42064b1ade9d91fc6b6dcd186368a8be44a27be"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-independent-review.md",
+      "sha256": "9ea7189b28d4e22ce4f0bb77dd60844989825dec2889a8180840c780dba137c3"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-lean-replay.txt",
+      "sha256": "c94f785aa36b796a313b5c480ee3acc34b207a9603aa4a4233ea4a11181172c7"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-python-replay.txt",
+      "sha256": "7e72045a4d3513641655be1fecb5afa2054420ff2d3642597aad7067e9d57034"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-verify_native_five_nine_two_observer-replay.txt",
+      "sha256": "b79a7ee95bc54938976dea0e3ce497cec2cdaea9a10a43d40b85d2dde1489012"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-verify_native_three_letter_cyclotomic_density-replay.txt",
+      "sha256": "85d4bde954a19d9009c57325791e1339c5ed7e391696844ba3c5805d63838e5d"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-verify_small_alphabets_independent_numeric-replay.txt",
+      "sha256": "6294835d9d9415c08ee967cee22a11425b734f9de66787d8672178ceb9130e7a"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2030-independent-review.md",
+      "sha256": "08b7c8904a3a958997a3f55cc93f55e2fa3404454bc2ea61a9ac77379f3e8252"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2030-lean-replay.txt",
+      "sha256": "69acccca4255d45e7819f5ce3b6de2f1713e32dd66f2410cc2616bbe4cfe0b68"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2030-python-replay.txt",
+      "sha256": "2bcd34e541c4c9dd85cb4c5f486990250f1d86b67bd347825cbf9a5cedbc89f8"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2030-verify_global_alternative_independent-replay.txt",
+      "sha256": "1f9329e49000e1115c3f98b22a1cf5fdaccaf46a033a4dafccd0fd91fa159209"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2031-independent-review.md",
+      "sha256": "51f37a65662d0e9f2f0ee6d65c37f1234d77fd1e557fce1280d2bc75f8f2c457"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2031-lean-replay.txt",
+      "sha256": "cb4eb1bab8be08adb641b240cee32ad431ec14178bbe458d933cd306c70aac6e"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2031-python-replay.txt",
+      "sha256": "13d7a91b10a6818641104097ccc8e518aa0f83396f93e8a329feaa576dc28adf"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2031-verify_opening_independent_numeric-replay.txt",
+      "sha256": "c8f946b5634d42b45a56db05a0c2047b9c2fbb9c80889ba90a8f7663f9a26d75"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2032-independent-review.md",
+      "sha256": "1d5511f1f1bba665374970afbb29e9404aee6b73be1a4452f8d18a3668c1e58e"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2032-lean-replay.txt",
+      "sha256": "86ad886c612461e5dd39fd9b4c85b9301be85aa12d3cda158d0c99026553f9f6"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2032-python-replay.txt",
+      "sha256": "d4a5fc1fab68d3829155a8dcce9e7ca8cf2818147183a6fdb3dcc0f1ce91530c"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2032-verify_amenable_jet_strong_independent-replay.txt",
+      "sha256": "728f541f7966edab6b236bf4d4cff05b1a0d7827092905ff0a48cef6afeec6f4"
+    },
+    {
+      "path": "evidence/research/dirac_sixth_wave_20261228/metadata_reconciliation.md",
+      "sha256": "78c037a11b62fe645319b0c63c6e6d383626f92b8b5ec72cc9b403a246061ae8"
+    },
+    {
+      "path": "formalization/Bgs/NativeAmenableJetStrongFinite.lean",
+      "sha256": "a77ae3d43c9d725f7c7d3f3489eb4a1df8734b73d89e18891994ddad95ab03a9"
+    },
+    {
+      "path": "formalization/Bgs/NativeBlockGlobalFactorialAlternativeFinite.lean",
+      "sha256": "ab2d4a55eaf63125ffabb00fd31d5dc301eed32a605f64f9614d67b355137f1c"
+    },
+    {
+      "path": "formalization/Bgs/NativeCayleyMarkedResolventFinite.lean",
+      "sha256": "6aec6e20c2fcf75c82f599f083cfbbb399f3b834a0c2f2f0f08e871c897e26d3"
+    },
+    {
+      "path": "formalization/Bgs/NativeSevenLetterImprimitivityFinite.lean",
+      "sha256": "58b37b4c6905cf10320335e684e7871127998e3eaf1a17241c62d77745b3b11a"
+    },
+    {
+      "path": "formalization/Bgs/NativeSmallAlphabetCyclotomicFinite.lean",
+      "sha256": "7d47a70a0a9e66ed3a46d630f08caa72c1b6d3e94609cecb1689ff55c48a03b6"
+    },
+    {
+      "path": "formalization/Bgs/PreparedOpeningEnergyFinite.lean",
+      "sha256": "947432e0d8c5a781c64cf6a469005f6612b9257393c325289187f668d195e20b"
+    },
+    {
+      "path": "mathematics/fixed-map/native_amenable_jet_strong_norm_limit.md",
+      "sha256": "238051541753e1ea95dd3f50dc7e99561d8886d2274d3199d9d79e15b9b18ed5"
+    },
+    {
+      "path": "mathematics/fixed-map/native_block_global_factorial_crowding_alternative.md",
+      "sha256": "78ad94fda2a31a7a14be678a7f02a72e0970abfd226e292b05a140c13f699142"
+    },
+    {
+      "path": "mathematics/fixed-map/native_causal_cayley_bridge_across_coupling_jets.md",
+      "sha256": "92867214cac5f1f919c18b22bce8d3e93af3c3959b5d1efea82a7b7189d20952"
+    },
+    {
+      "path": "mathematics/fixed-map/native_five_nine_two_observer_density.md",
+      "sha256": "20955407ed9e4de8fae27fa8ab7191b0d1e6095676068ec4389cfa471159e3e7"
+    },
+    {
+      "path": "mathematics/fixed-map/native_fixed_cayley_marked_resolvents_and_pencil_ergodicity.md",
+      "sha256": "2da9653fbad980bd71afa278e366987edadf2972441d04d8eca4d5077853e9ab"
+    },
+    {
+      "path": "mathematics/fixed-map/native_prepared_opening_energy_calibration.md",
+      "sha256": "9a0e577417fa51f612a88b84f11f9f35b75f56a343418e44f49a215f96062093"
+    },
+    {
+      "path": "mathematics/fixed-map/native_seven_letter_exact_imprimitivity.md",
+      "sha256": "72eaf8874ef958560edc3cd302c8c5e18a781ba3be1d0df1d089e0bd0ff25c0a"
+    },
+    {
+      "path": "mathematics/fixed-map/native_three_letter_cyclotomic_density.md",
+      "sha256": "cbd169f75ccfcc28fd4d92785988e3dbf5ed9315d731b167d9c15609e2eae27a"
+    }
+  ]
+}

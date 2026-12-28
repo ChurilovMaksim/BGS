@@ -1,0 +1,105 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2088",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/one_bit_native_absolute_secular_slope_tomography.md": "980ac01548b714864e6e2070dc0d7b4428074f273789a1952ae51419f488805c"
+  },
+  "replays": [
+    {
+      "id": "2088",
+      "source": "computations/verification/verify_one_bit_native_absolute_slope.py",
+      "sha256": "fee98237ae4581b9ea7a86eceb9615f18d9a8af9c3ced33f8cde12816e425d46",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "d71d217390b621de2f3a5510d1e082f18708e82ca6add2b3f3a7e6fc7ca4c9d6",
+          "output_bytes": 417
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "d71d217390b621de2f3a5510d1e082f18708e82ca6add2b3f3a7e6fc7ca4c9d6",
+          "output_bytes": 417
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "d71d217390b621de2f3a5510d1e082f18708e82ca6add2b3f3a7e6fc7ca4c9d6",
+          "output_bytes": 417
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "d71d217390b621de2f3a5510d1e082f18708e82ca6add2b3f3a7e6fc7ca4c9d6",
+          "output_bytes": 417
+        }
+      ],
+      "seconds": 14.51,
+      "stdout": "{\"disk_binary_to_Schur_comparisons\": 96, \"exact_Gaussian_rational_strip_inverses\": 72, \"exact_color_Fourier_coefficients_vs_crossing_polynomial\": 252, \"exact_scalar_threshold_guards\": 764, \"max_abs_Schur_error\": 3.2581783028960286e-15, \"scope\": \"finite only; no native sine limit asserted\", \"strict_spectra_and_weighted_ports\": 24, \"three_asymmetric_Cauchy_threshold_tests\": 72, \"two_sided_global_metric_tests\": 120}\n"
+    },
+    {
+      "id": "2088",
+      "source": "computations/verification/verify_one_bit_slope_independent.py",
+      "sha256": "1ab6874970cc3082412f6149ce2cddbf7e20f57dfb5da176df6383bf5b5fb1f0",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "58a5661c430b858736d557a05e7ff675aa60a0b4cd3e1723b73fbbb4345229c6",
+          "output_bytes": 128
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 1.23,
+      "stdout": "PASS 192 independent arc-integral inversions, 96 global H2 tests, fair one-point negative control; max inversion error=6.13e-15\n"
+    },
+    {
+      "id": "2088",
+      "source": "formalization/Bgs/OneBitSecularSlopeFinite.lean",
+      "sha256": "2772050edd9abc3ade3a915148f427d39e785174525cc3724c0ab0a4405f6d81",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 1.98,
+      "finite_scope": "Standalone with warning-as-error under the pinned compiler; not a formalization of the entire analytic result."
+    }
+  ]
+}

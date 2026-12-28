@@ -1,0 +1,5 @@
+# BGS-TRACE-2010 scoped independent mathematical review
+
+PASS independent. TRACE1932 §2 (8)–(10) actual individual finite-grid shift Egorov O(N^-2), alias tails; TRACE1996 actual low coset chronological conjugations. Nonidentity analytic limiting word has Haar-null fixed set; normalized tracial functional L² bounded by HS and support forced there by trace cyclicity and Egorov. Exact matching relators O(N^-2) two primitive Weyl commutators and Parseval gap sin²(pi/N) imply normalized trace modulus→1; phase cancels only balanced. Regular norm comparison by a mean-zero bump on finitely many disjoint translates of generic point avoids null fixed sets; exact finite-support Rayleigh quotient. Affine averages positive projections and normalized moments bounded by group returns. Markov t→∞ after N, minmax true two-step survival, starting range normalization at fixed K. No quantitative word-separation or full norm assertion.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.

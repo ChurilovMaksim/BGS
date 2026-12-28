@@ -1,0 +1,924 @@
+{
+  "schema": "bgs-reviewed-evidence-manifest-v1",
+  "base_commit": "8e2bb69ff02b5f11371e010f5ffac30df7d54d3b",
+  "base_tree": "7716ece56ee702c5701180ffe8d39fa707b003d1",
+  "approved_freeze_sha256": "d35b02a863c66d2e1d86f48af727a7036792498d2953864298173a80a399b007",
+  "claim_ids": [
+    "BGS-TRACE-2089",
+    "BGS-TRACE-2090",
+    "BGS-TRACE-2091",
+    "BGS-TRACE-2092",
+    "BGS-TRACE-2093",
+    "BGS-TRACE-2094",
+    "BGS-TRACE-2095",
+    "BGS-TRACE-2096"
+  ],
+  "canonical_append_sha256": "dcb41661cf0e9ceb1cd477a531ef335683020fd608528702b8435faab0fdd705",
+  "files": [
+    {
+      "path": "computations/verification/verify_cayley_spectral_flow_transport_independent.py",
+      "sha256": "956fa862cbac6ad2d739c4db154fda4a0603968a32777dea6bae9b7e177b284d"
+    },
+    {
+      "path": "computations/verification/verify_clark_companions_independent.py",
+      "sha256": "aeb23ec80ec4eac92f605e1dd5e98b167582fa9f20e416e1566ef0ab712db8ab"
+    },
+    {
+      "path": "computations/verification/verify_clark_transition_volume.py",
+      "sha256": "ef9409cfceaafbdf4eb847e5d2a9af924f03b0b46c367ac6aa78a966caac2324"
+    },
+    {
+      "path": "computations/verification/verify_discarded_rotation_partition_independent.py",
+      "sha256": "ddf462370c3f0ff5cb8b06176c58c9cf95219da35bc470619039ecae6436f169"
+    },
+    {
+      "path": "computations/verification/verify_finite_native_binary_slope_independent.py",
+      "sha256": "e8677de6e4be5132a38ca0bf5069a838f549871ee013c24617045135b6b69b7f"
+    },
+    {
+      "path": "computations/verification/verify_halo_full_record_independent.py",
+      "sha256": "d98ef2831af3a3e33a9b1a40c68b19adc8e9acc9916f2a8a66e088448e8ed4db"
+    },
+    {
+      "path": "computations/verification/verify_independent_all_degree_poisson.py",
+      "sha256": "d23f31fdd40a94c769cb431278f202ce0a5deb46a840d4a7c6f9ce1518c9a971"
+    },
+    {
+      "path": "computations/verification/verify_independent_dilute_records_and_cusps.py",
+      "sha256": "db80ec4ebbfaf436a8e0c2bd9e6f0f16c0a9666953a0fa1b7d1238f55bc5537b"
+    },
+    {
+      "path": "computations/verification/verify_independent_moving_tubes_and_saturation.py",
+      "sha256": "de135eb9db334b29df498a95034f0b8f2ca5ffbd0e1c4c6a2007eaac55d35b27"
+    },
+    {
+      "path": "computations/verification/verify_independent_polynomial_slope_space_time_poisson_standalone.py",
+      "sha256": "ba01c7546792cb0fe4bd9a9a995de2393b61af2955bfe925b9a198f897a66f25"
+    },
+    {
+      "path": "computations/verification/verify_literal_native_binary_slope_return.py",
+      "sha256": "0bb92350777c5317faf6ac93f2ce174b3ac83804ecfdbee7e0840c7ecfe2ba1f"
+    },
+    {
+      "path": "computations/verification/verify_moving_offset_library_fibres.py",
+      "sha256": "c92ffb38ba953e07049f1d68dc968a88223c2cde4dc672ff244d7a4a739bcc83"
+    },
+    {
+      "path": "computations/verification/verify_native_all_degree_heisenberg_moving_line_poisson.py",
+      "sha256": "199c7e205321861b26bbe7b363f0cabdd5079d1d62d740cd1975f4244cedd990"
+    },
+    {
+      "path": "computations/verification/verify_native_cayley_signed_transport.py",
+      "sha256": "0895b78a6aeb18e90cae34020eefd8906ca8a921f5b47e20240ae6b8df9bcadf"
+    },
+    {
+      "path": "computations/verification/verify_native_dilute_record_tv.py",
+      "sha256": "e7e78d2bc3134c9adc2e12c324855457daa5ca9576f70882f92f8421ea881a74"
+    },
+    {
+      "path": "computations/verification/verify_native_discarded_rotation_partition_finite.py",
+      "sha256": "5a74b1ae7294cff6d911ff930636622c16d0931baa7ce324cab3440389c2b479"
+    },
+    {
+      "path": "computations/verification/verify_native_heisenberg_moving_line_poisson.py",
+      "sha256": "3bc7f329f1c3cf11239e0e6167adb82c3d7c4135e70794900f5f5d0705d7e7f2"
+    },
+    {
+      "path": "computations/verification/verify_native_local_swap_phase_finite.py",
+      "sha256": "5aa696dc6458b90ee087efe197e491843d5e840f44b2f040a8f8f28404f9a56b"
+    },
+    {
+      "path": "computations/verification/verify_native_negative_force_hits_finite.py",
+      "sha256": "ac500b3a8c8cd64f65ff8ddadc4473d857d0e1d7fa5078db337a703531293040"
+    },
+    {
+      "path": "computations/verification/verify_native_peak_curvature_bulk.py",
+      "sha256": "0aba6db58fb24f1c613dbfb77f1d5e4a9da582764f69862b25c364434c9b87da"
+    },
+    {
+      "path": "computations/verification/verify_negative_force_hit_independent.py",
+      "sha256": "ffd188d799b7ce6e2b6a97f27502d2af73c42807d7cf246d8e1de0807cf82ea8"
+    },
+    {
+      "path": "computations/verification/verify_nyquist_occupancy_inverse_audit.py",
+      "sha256": "d49a9ed6059ec8e8bfb4478d5a336feed26f777b913f5ce2f8188d7e1cf26620"
+    },
+    {
+      "path": "computations/verification/verify_operational_excess_and_nyquist_stability.py",
+      "sha256": "acadd1ce5b1887c6e76d1e348114e3389ffcbb13bc64e61396a9936c94f82418"
+    },
+    {
+      "path": "computations/verification/verify_polynomial_slope_poisson_independent.py",
+      "sha256": "426fbd8377dc89f6588fbb3055bc32021c03d2801afc832d075e7b82e8be20ce"
+    },
+    {
+      "path": "computations/verification/verify_sine_bit_fredholm_independent.py",
+      "sha256": "45ec4fa0f47f03dc93532ceb894fe723ce3e1ee674c00ef961fa3bb1e014ed56"
+    },
+    {
+      "path": "computations/verification/verify_sine_color_fredholm_calibration.py",
+      "sha256": "7a1e764ee1e7a83cfd712ae01b98d61a6da240f73a309fad349195cecc48de35"
+    },
+    {
+      "path": "computations/verification/verify_syndetic_occupation_separated.py",
+      "sha256": "8e9ad8b8fee004787b1780274b44abe6448924f79c9f4ca0c93125df10bb2b62"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2089_independent_replays.json",
+      "sha256": "db54d597747a380c1181288d7e134f39f5b248e46bfed65275584b07cc2cc4ee"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2090_independent_replays.json",
+      "sha256": "036eb7f6201204a8579894fc6a40a18b806d34bcf7584c430aded96220d96d6f"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2091_independent_replays.json",
+      "sha256": "499d4822f8124c54eb56dac8616cbd8a0a966f172c7d0ed1cb851aa313b8ba8b"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2092_independent_replays.json",
+      "sha256": "a8d377a3c6d0e608b1b120032681ea5424a1d50ea58fb560c1637286d57c594b"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2093_independent_replays.json",
+      "sha256": "421f94453913213066cc9497c652cb2d3d2a246b98a0074bc81682cdc49a5f66"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2094_assertion_guard_rebinding.json",
+      "sha256": "d27afde3e6fdcbf011c259b448502ea859b277f7be026f474b0526e40c0c8362"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2094_independent_replays.json",
+      "sha256": "54553cc8975028435f8886e7d4e71579c42acc98b3741085fc572a0f851d9c13"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2095_independent_replays.json",
+      "sha256": "0465d24affa5e68fcc82cf71fb18d518a3b7709744cfbbf83f04d16e99435d85"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2096_independent_replays.json",
+      "sha256": "20acd3edc8f0931f2f8f018d281c47e8580fedb743d9d62136f0bf69a540afa2"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/README.md",
+      "sha256": "1dab2e4e94e8a82a4a0a2c825371042aaa818804c5d96b458f8dc404d82b7025"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json",
+      "sha256": "9aa1b34f81f999a5078df16e930ff6d0c6538ab7b41cda47f356aa78d7b2bd61"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/canonical_render_sources.json",
+      "sha256": "4970418c00d31bd84def86043c5cb8ff1120a7021df4863d36bc098cdaab6275"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/halo_conditional_force_independent_audit.md",
+      "sha256": "8a12a8b6d460adbc9432919b5239f5951b16dc368ef2e5dd7c1af982cea28f72"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_all_degree_poisson_audit.md",
+      "sha256": "c807eea24258d1e2c883f8a99f6b708f6a603007ea8d8769a83fe52a586d0567"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_complete_dilute_record_audit.md",
+      "sha256": "dc4ecbfb1a912d5f748cd903fa1dd23e3cf4028746f24ff62712a0576fd4c7bc"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_discarded_rotation_partition_audit.md",
+      "sha256": "23deadfdb4c3c62f4fea2d2b55f7e28b96d7b8a21ecff5eac0817fd6da2b05fc"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_moving_tubes_and_full_fibre_saturation.md",
+      "sha256": "6e1ea7cbdd6490031f580ea81c602494c70a0f9f1f9ca716fb5bce0a6dd7100c"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_polynomial_slope_space_time_poisson_audit.md",
+      "sha256": "f15c0d519f39fe7d532da35bcf4897620ce05c0a0cf8a36230129d3a65021fdd"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_syndetic_occupation_phase_compensation_review.md",
+      "sha256": "9032b9117c9f56d0bfafe7e545819d4c85e62f3dee54a916c6271e0718d889b0"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/literal_native_binary_slope_independent_audit.md",
+      "sha256": "6494eca594c54b85ca1deadc78099fa8f6f56a004ef1565fa205178a2c51c237"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/moving_line_poisson_independent_audit.md",
+      "sha256": "fa95353f07f8faa642ddd0274bab246e9ca180b2da4ac2afe285648e920d580d"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/native_cayley_spectral_flow_independent_audit.md",
+      "sha256": "8721af792b2720109e148645c881dc01da8c4159bfa93290d344069270620b02"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/nyquist_inverse_cost_crowding_independent_audit.md",
+      "sha256": "7127fdf1122575c5ad6e9f71e6b49d2b30461f1ccfbfb2b781e75da8bdbe64e1"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/ordinary_clark_companions_independent_audit.md",
+      "sha256": "f0910f2808907111bcc8f0ad6cffeeeda40446985658c55a71d23ec8a333d5fb"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/review-finite-native-binary-slope-sine.md",
+      "sha256": "198add0e149536191ee09bebebe85fb805c977c0d6fc2d76ad8dbb107974dfba"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/review-native-signed-cayley-flow-transport.md",
+      "sha256": "62b51bfc373c8c62dfe004813543721d375cde8e78b4b1c555eb0938a4b68c0b"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/review-negative-force-hit-process.md",
+      "sha256": "0fff126c93f1faa91a1e9698301a03f8ac2656c74a9d930b5b141a28166e6166"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/sine_color_fredholm_independent_audit.md",
+      "sha256": "4891a088dec9d52df708f9de171b622ec79746e805d0a55ee00ff40cc3f93973"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/source_specific_gate_bindings.json",
+      "sha256": "72f66cbc74b7e6c644e3857eac531e7e8a3b00f1c5c18030b994fd7acc748b5e"
+    },
+    {
+      "path": "formalization/Bgs/CayleySignedTransportFinite.lean",
+      "sha256": "f8bc7821a462b45d49b60117d2193110d4d554093284f21281d924fb8dd390b7"
+    },
+    {
+      "path": "formalization/Bgs/ClarkBulkAndVolumeFinite.lean",
+      "sha256": "8cd228313255f52165a1b6f9da9da0d3678765807d3d66e60bd625512cbe9702"
+    },
+    {
+      "path": "formalization/Bgs/DiluteRecordTVFinite.lean",
+      "sha256": "3fe1bc0b6d83b2c898499cadff7066d95efe8d9a8d64f57ae82f4ee5a5b23184"
+    },
+    {
+      "path": "formalization/Bgs/HaloRecordCompensationFinite.lean",
+      "sha256": "e818e03e476a24325d982ea72ca18e5c93e3411eb7407e816b8961583b4264a2"
+    },
+    {
+      "path": "formalization/Bgs/LiteralNativeColorReturnFinite.lean",
+      "sha256": "88d3c5def43486b237ad25ab4ab4484e37ff164046ee0fa0cd859957b03dabd3"
+    },
+    {
+      "path": "formalization/Bgs/MovingOffsetKernelSaturationFinite.lean",
+      "sha256": "0632fcddda34c45a4da2dce7438bed866516a8c28444b09ca0b0c4152a994696"
+    },
+    {
+      "path": "formalization/Bgs/NativeAllDegreeMovingLinePoissonFinite.lean",
+      "sha256": "ef33e570e9d576188c6e9fe1f6c2bd9ed1d68800e45f779775e4e9703c42e74e"
+    },
+    {
+      "path": "formalization/Bgs/NativeDiscardedRotationPartitionFinite.lean",
+      "sha256": "9605cd2f7adfd1be15d97912caac80c6908569e9db2fe225aede4e2b31347a0b"
+    },
+    {
+      "path": "formalization/Bgs/NativeMovingLinePoissonFinite.lean",
+      "sha256": "8909a1f71e687b3202ea8e19df60764907d5438e4ec95c3e55765f985c102352"
+    },
+    {
+      "path": "formalization/Bgs/NativeNegativeForceHitProcessFinite.lean",
+      "sha256": "40533d16d969ffc5e0d045f3ecf962adbca524442fa52b748039f389535f8c64"
+    },
+    {
+      "path": "formalization/Bgs/NyquistInverseCostFinite.lean",
+      "sha256": "771eda976a3965d60770642db453d1ece04d7fc7544ef3f2644c6749a35a1e82"
+    },
+    {
+      "path": "formalization/Bgs/PolynomialSlopePoissonFinite.lean",
+      "sha256": "0265467c61cbd360abe9ae6e9b799396cf79ee7223937c20dc0f6c6e3809a215"
+    },
+    {
+      "path": "formalization/Bgs/SineColorFredholmCalibrationFinite.lean",
+      "sha256": "3aa2dffe9a8e77716f3278310369c4d23ae7a02b5efe51db1f8329da1137a2a5"
+    },
+    {
+      "path": "formalization/Bgs/SyndeticOccupationSeparatedFinite.lean",
+      "sha256": "0ba628a5b5e2113df82707d31a375721a4f467e7b9092208271889f02f1a214f"
+    },
+    {
+      "path": "mathematics/fixed-map/computable_sine_color_intersection_fredholm_targets.md",
+      "sha256": "62786d6e35c21bad8489101b3ea0fa83a46205083f83901447f26347d42fd9d0"
+    },
+    {
+      "path": "mathematics/fixed-map/literal_native_binary_slope_return_against_sine.md",
+      "sha256": "b7abb1bd37ad6b7503ae69947fe51f6de35a7e4cff2537179e04f33b2efc50a1"
+    },
+    {
+      "path": "mathematics/fixed-map/literal_native_cayley_spectral_flow_transport_through32.md",
+      "sha256": "5b16fc5072e89848d19b748421dd0f5ef13a6804f7d3c65bef7412cbb48bcf73"
+    },
+    {
+      "path": "mathematics/fixed-map/native-complete-force-fibres-dilute-library-saturation.md",
+      "sha256": "66653055f066699850fbc6a0383ad2a93640463694a0f63a2344496060c57e03"
+    },
+    {
+      "path": "mathematics/fixed-map/native-full-dilute-discrepancy-record-total-variation.md",
+      "sha256": "d9230422b83c4e82f144a7c681350e5066ca046f1bcd05326154daba8bc45a73"
+    },
+    {
+      "path": "mathematics/fixed-map/native-microscopic-halo-conditional-force-cancellation.md",
+      "sha256": "c40d774bfd366474d096153a1418a61b4a874eb72820ffc58c1e00a07ef04c39"
+    },
+    {
+      "path": "mathematics/fixed-map/native-moving-offset-library-dilute-force-TV.md",
+      "sha256": "a2c82aa8bfed492845406cc8c4a117a2f45a4e760511afa560cfd385b3778e54"
+    },
+    {
+      "path": "mathematics/fixed-map/native-syndetic-occupation-separated-primitive-phase-compensation.md",
+      "sha256": "b07187312a8fb4eb96bb969e8493e68f0cf81b16bbad0bd364395a8643d8135f"
+    },
+    {
+      "path": "mathematics/fixed-map/native_all_divisor_discarded_primitive_rotation_partition.md",
+      "sha256": "54a4796cf77bb81aff6e15b7d6f1f85fae2915386da09d102a846e91da92acbf"
+    },
+    {
+      "path": "mathematics/fixed-map/native_all_fixed_degree_heisenberg_moving_line_poisson.md",
+      "sha256": "a84765bb8b375b43e2860da6c91e44c8139631ff52571f59ce2bf7892b49c45d"
+    },
+    {
+      "path": "mathematics/fixed-map/native_heisenberg_all_date_moving_line_poisson.md",
+      "sha256": "f1eb69111b5da83f4a8b973a7e5a513ab77d943d9738028ba3937e4f4ad6d3d6"
+    },
+    {
+      "path": "mathematics/fixed-map/native_negative_force_hit_process_and_microscopic_rotation_intensity.md",
+      "sha256": "c69162ae4ece6430d582fedc8aa45ae15ca834787cb63bed4d2c822dee5ace29"
+    },
+    {
+      "path": "mathematics/fixed-map/native_peak_curvature_bulk_balance_and_sharpness.md",
+      "sha256": "90ff467b0d8c00d5e0f5cb8e599b30ada20ae9fbe239a3c306e11fa7b8903841"
+    },
+    {
+      "path": "mathematics/fixed-map/native_polynomial_slope_space_time_poisson.md",
+      "sha256": "9e15258aa5b347de3886a029e3683f276003ff4d452335e8b6875257135d5b03"
+    },
+    {
+      "path": "mathematics/fixed-map/nyquist_inverse_cost_crowding_and_clock_stability.md",
+      "sha256": "e33f9a5987847c406382b85c26fedc48864afe543e8a0220aee5709dcc735f13"
+    },
+    {
+      "path": "mathematics/fixed-map/ordinary_clark_transition_volume_and_clock_symbol.md",
+      "sha256": "a7c586d0bdfbc437ff9652d2a48d612c09109ba981a28b49b929ccd15aee9839"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2089.md",
+      "sha256": "2c74205a78503874c6d50e5ba67d4013eb7b7c23b4b5ad9aa54aced19126d06a"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2090.md",
+      "sha256": "7a61abfc4ac81a8bfdd39814a68f6f469e8785b21b9edb4877b074df9a05f99e"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2091.md",
+      "sha256": "de3552b82da3ced9c0d7a81994756fcbd1a2d56e030485f48f03cdd98e89dd54"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2092.md",
+      "sha256": "2181a2360e3f46c2ea8340778d3ee6d7ea9e424c4d50cde2845766cd09dee096"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2093.md",
+      "sha256": "c78e32de58a1b3fd6bffe8ec9664e544be013319500a424725bfd20cac358bd2"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2094.md",
+      "sha256": "c99fb26cb1631f36684f2b645e2c5a7caeb4c8c6fe14bc5f988799dcf2678fb7"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2095.md",
+      "sha256": "68dbb56d6456bff60202ea08b7a505dee97205d698e730468eda65100c9a7621"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2096.md",
+      "sha256": "e1259fcae14c67659e47ea572f9a6c7f164f97f8cbc9faff7f89378a38cb83ad"
+    }
+  ],
+  "independent_reviews": [
+    {
+      "claims": [
+        "BGS-TRACE-2089"
+      ],
+      "reviewer_id": "primitive_force",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-syndetic-occupation-separated-primitive-phase-compensation.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_syndetic_occupation_phase_compensation_review.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2089"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-microscopic-halo-conditional-force-cancellation.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/halo_conditional_force_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2090"
+      ],
+      "reviewer_id": "primitive_force",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-full-dilute-discrepancy-record-total-variation.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_complete_dilute_record_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2090"
+      ],
+      "reviewer_id": "primitive_force",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-moving-offset-library-dilute-force-TV.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_moving_tubes_and_full_fibre_saturation.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2090"
+      ],
+      "reviewer_id": "primitive_force",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-complete-force-fibres-dilute-library-saturation.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_moving_tubes_and_full_fibre_saturation.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2091"
+      ],
+      "reviewer_id": "coherent_gap",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_all_divisor_discarded_primitive_rotation_partition.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_discarded_rotation_partition_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2091"
+      ],
+      "reviewer_id": "independent_frontier",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_negative_force_hit_process_and_microscopic_rotation_intensity.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/review-negative-force-hit-process.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2092"
+      ],
+      "reviewer_id": "independent_frontier",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/literal_native_binary_slope_return_against_sine.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/review-finite-native-binary-slope-sine.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2092"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/literal_native_binary_slope_return_against_sine.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/literal_native_binary_slope_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2092"
+      ],
+      "reviewer_id": "independent_frontier",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/literal_native_cayley_spectral_flow_transport_through32.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/review-native-signed-cayley-flow-transport.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2092"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/literal_native_cayley_spectral_flow_transport_through32.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/native_cayley_spectral_flow_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2093"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/computable_sine_color_intersection_fredholm_targets.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/sine_color_fredholm_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2094"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_peak_curvature_bulk_balance_and_sharpness.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/ordinary_clark_companions_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2094"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/ordinary_clark_transition_volume_and_clock_symbol.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/ordinary_clark_companions_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2095"
+      ],
+      "reviewer_id": "inverse_native",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/nyquist_inverse_cost_crowding_and_clock_stability.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/nyquist_inverse_cost_crowding_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2096"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_heisenberg_all_date_moving_line_poisson.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/moving_line_poisson_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2096"
+      ],
+      "reviewer_id": "primitive_force",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_all_fixed_degree_heisenberg_moving_line_poisson.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_all_degree_poisson_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2096"
+      ],
+      "reviewer_id": "coherent_gap",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_polynomial_slope_space_time_poisson.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_polynomial_slope_space_time_poisson_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2089"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-syndetic-occupation-separated-primitive-phase-compensation.md",
+        "mathematics/fixed-map/native-microscopic-halo-conditional-force-cancellation.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2089_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2090"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-full-dilute-discrepancy-record-total-variation.md",
+        "mathematics/fixed-map/native-moving-offset-library-dilute-force-TV.md",
+        "mathematics/fixed-map/native-complete-force-fibres-dilute-library-saturation.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2090_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2091"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_all_divisor_discarded_primitive_rotation_partition.md",
+        "mathematics/fixed-map/native_negative_force_hit_process_and_microscopic_rotation_intensity.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2091_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2092"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/literal_native_binary_slope_return_against_sine.md",
+        "mathematics/fixed-map/literal_native_cayley_spectral_flow_transport_through32.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2092_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2093"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/computable_sine_color_intersection_fredholm_targets.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2093_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2094"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_peak_curvature_bulk_balance_and_sharpness.md",
+        "mathematics/fixed-map/ordinary_clark_transition_volume_and_clock_symbol.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2094_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2095"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/nyquist_inverse_cost_crowding_and_clock_stability.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2095_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2096"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_heisenberg_all_date_moving_line_poisson.md",
+        "mathematics/fixed-map/native_all_fixed_degree_heisenberg_moving_line_poisson.md",
+        "mathematics/fixed-map/native_polynomial_slope_space_time_poisson.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/2096_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2089"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-syndetic-occupation-separated-primitive-phase-compensation.md",
+        "mathematics/fixed-map/native-microscopic-halo-conditional-force-cancellation.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2090"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-full-dilute-discrepancy-record-total-variation.md",
+        "mathematics/fixed-map/native-moving-offset-library-dilute-force-TV.md",
+        "mathematics/fixed-map/native-complete-force-fibres-dilute-library-saturation.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2091"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_all_divisor_discarded_primitive_rotation_partition.md",
+        "mathematics/fixed-map/native_negative_force_hit_process_and_microscopic_rotation_intensity.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2092"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/literal_native_binary_slope_return_against_sine.md",
+        "mathematics/fixed-map/literal_native_cayley_spectral_flow_transport_through32.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2093"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/computable_sine_color_intersection_fredholm_targets.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2094"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_peak_curvature_bulk_balance_and_sharpness.md",
+        "mathematics/fixed-map/ordinary_clark_transition_volume_and_clock_symbol.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2095"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/nyquist_inverse_cost_crowding_and_clock_stability.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2096"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_heisenberg_all_date_moving_line_poisson.md",
+        "mathematics/fixed-map/native_all_fixed_degree_heisenberg_moving_line_poisson.md",
+        "mathematics/fixed-map/native_polynomial_slope_space_time_poisson.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_3/canonical_append_layout.json",
+      "result": "PASS"
+    }
+  ],
+  "scope": "The finite n=32 native bit separation and the positive marked closed-history limits are not an asymptotic result about the unmarked eigenangles. The original BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged."
+}

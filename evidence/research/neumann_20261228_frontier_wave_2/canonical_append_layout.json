@@ -1,0 +1,27 @@
+{
+  "schema": "standalone-append-layout-review-v1",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_sha256": "fd7eabf238b1c2db1dbeac6e8b04fa0c6dade2bc26bb4123c5628320beb97ea7",
+  "notes": "Both engines compiled the complete append against the exact canonical preamble. Fixed-source provenance and all ten new proof-source headings found in PDF text. Conclusion limited to this annex; full monograph is a separate build. Underfull lines are not horizontal overflow.",
+  "passes": [
+    {
+      "engine": "pdfTeX",
+      "pages": 28,
+      "bytes": 509795,
+      "pdf_sha256": "e7023e526bcdc7d78fc1c1a9d274e59bf8d7cfc0f3f9ae75ccc38b5a3e65d283",
+      "required_claim_source_labels": 10,
+      "forbidden_warnings": [],
+      "words": 18711
+    },
+    {
+      "engine": "Tectonic",
+      "pages": 28,
+      "bytes": 253191,
+      "pdf_sha256": "dc6c7704cfa2806f38c190042de456f4fbc797b0172ff9c597c53ab905d91186",
+      "required_claim_source_labels": 10,
+      "forbidden_warnings": [],
+      "words": 18742
+    }
+  ]
+}

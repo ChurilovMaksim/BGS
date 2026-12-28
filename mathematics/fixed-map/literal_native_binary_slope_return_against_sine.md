@@ -1,0 +1,66 @@
+# A bounded two-position secular-slope return of the actual native map separates from Sine₂
+
+**Finite physical theorem.** Keep the *actual* zero-character unitary $U_N=e^{iN10^{-80}A_N}M_N$, $N=41^n$, with its own unsmoothed secular polynomial and uniform unfolded origin. Let $A_N(t)={\bf1}\{|2L'_N(2\pi t/N)|<N\}$, let $H=41^5/5=23171240.2$ (a fixed rational number of mean spacings, not a phase or model average), and set
+\[
+        p_N(H)=N^{-1}\int_0^N A_N(t) A_N(t+H)\,dt .
+\]
+For every $5\le n\le31$, $p_N(H)>0.435$; for $5\le n\le30$ it is $>0.495$. In contrast the infinite Sine$_2$ reference of the *same* binary observable obeys $p_*(H)<0.290$. Thus the complete, bounded, joint probability at these actual dimensions differs by $>0.145$ (respectively $>0.205$); this is not a projected component with the sign of the other components left open. Each one-point probability on both sides is exactly $1/2$. The lag is large but **fixed**, and already smaller than the circumference throughout the stated range. This finite nonasymptotic obstruction does not rule out the conjectured fixed-physical limit as $n\to\infty$.
+
+## 1. Two deterministic mask-comparison tools
+
+For an atomic spectral probability $\mu$, $C_\mu(\theta)=\sum_j p_j\cot((\theta-\theta_j)/2)$, define $A_\mu={\bf1}\{|C_\mu|<1\}$. All disagreements $d(A,B)$ below are *normalized angular* Lebesgue lengths. By the one-bit theorem every positive atomic $C_\mu$ has standard Cauchy law at a uniform angle, even with repeated eigenvalues after aggregation.
+
+(a) If $\mu=(1-e)\nu+e\eta$, $0<e<1$, then
+\[
+             d(A_\mu,A_\nu)\le(8\sqrt2/\pi)\sqrt e .                                   \tag{1}
+\]
+Indeed a change requires either $\bigl||C_\nu|-1\bigr|\le b$ or $e|C_\eta-C_\nu|>b$. The Cauchy density is at most $1/\pi$ and its two-sided tail at $u$ at most $2/(\pi u)$. A union bound at $u=b/(2e)$ gives $4b/\pi+8e/(\pi b)$; use $b=\sqrt{2e}$. No independence between the fields is needed. The zero-mass case has zero disagreement.
+
+(b) Suppose two unweighted lists each contain $m$ angles with multiplicity, matched with angular displacements $\Delta_j$ along chosen signed arcs. Normalized as probabilities, they satisfy
+\[
+             d(A_\mu,A_\nu)\le \pi^{-1}\sum_{j=1}^m|\Delta_j|.                            \tag{2}
+\]
+For simple lists, join the matched diagonal unitary matrices by the straight eigenangle paths, holding the *flat vector on matched labels* fixed. The $C=+1$ and $C=-1$ crossing lists are the spectra of the two rank-one phase rotations $\phi=\pi/2,3\pi/2$. Their multiplicity-resolved eigenphase paths have total absolute angular velocity at most $\sum_j|\Delta_j|$ for each rotation. Indeed the Hermitian generator of each rotated path is a fixed conjugate of $\operatorname{diag}(\Delta_j)$; at a multiple eigenvalue the velocities are eigenvalues of its compression, and Hermitian pinching bounds the sum of absolute velocities by the generator trace norm. Equivalently approximate by generic real-analytic unitary paths and integrate the same bound. The colored-interval indicator can change only by transport of these $2m$ endpoints. More explicitly its boundary signed atomic derivative is their up-minus-down difference; under a path, the swept arcs between two dates have total length bounded by the integrated absolute velocities; changes across a common endpoint collision cancel. Alternatively keep a common circular order on the matched angle interpolation by taking an ordered matching when available (as for disjoint barriers below), then no collisions occur on the open path. Dividing by $2\pi$ gives (2). For arbitrary endpoint degeneracies approximate along these paths by simple lists: on the complement of the finitely many distinct input angles and $C=\pm1$ crossings, the underlying cotangent sums converge, and boundedness gives mask convergence in $L^1$. This removes any spurious contribution from coincident dark endpoints. In units for a length-$N$ circle, if $m\le N$ good labels each move by at most $a$ unfolded units, (2) costs at most $2a$.
+
+If a fair mask $B$ has period $H$ and $d(A,B)\le d$, then $d(A(\cdot+H),A)\le2d$. For a fair $A$ this gives $\int A(t)A(t+H)\,dt/N\ge 1/2-d$. Hence the following controls give the **whole** native joint probability.
+
+## 2. Actual physical input, not a comparator substitution
+
+The bare $M_N$ is, up to a common harmless phase, the split Cartan dilation. Its $n$ nonzero position annuli each supply eight identical clock cycles of length $T/41^j$, $j=0,\ldots,n-1$, with $T=5N/41$; the site zero supplies one root. This is the exact native decomposition in TRACE-807 §2 and TRACE-786. Thus the normalized bare cotangent is a convex mixture of regular-clock fields of unfolded periods $D41^j$, $D=41/5$, with weights $40/41^{j+1}$, plus a single atom of weight $1/N$. The first five clocks are jointly periodic with period $H=D41^4$. At $n\ge5$ their total mass is $1-41^{-5}$, so (1) gives a fair period-$H$ mask $B$ whose bare disagreement is $<(8\sqrt2/\pi)41^{-5/2}<0.00034$.
+
+For clarity we give the full bridge to the physically kicked matrix. Use the actual spectral-barrier inequality TRACE-807 §1 at a width $0<\epsilon<1/2$ and $\gamma=.9$. At all centers for which both barriers are good, exactly the original number of bare eigenvalues persists in the disjoint unfolded arc of radius $D\epsilon$ about that center along the path $e^{it A_N}M_N$, $0\le t\le s=N10^{-80}$. Thus one can match *all* native and bare labels there with unfolded displacement at most $D\epsilon$. The fraction $\beta$ of centers not so certified, and the total lost fraction $e$ of dimension, obey
+\[
+ \beta\le\frac{s^2 a^2 N}{2\gamma^2}\left[\frac{\epsilon^{-1}+2(1+\log T)/(1-\epsilon)}{3}\right]^2,
+ \qquad e\le\frac{40}{41}\sum_{j=0}^{n-1}\min(\beta,41^{-j})+N^{-1},                  \tag{3}
+\]
+where $a=1.151$ bounds the true native Weyl coefficient norm, $a^2<1.325$. These are only used where $as\le1/2$ and $(as)^3T/(3\epsilon)<1-\gamma$, the cubic remainder condition in TRACE-807. Counts outside good arcs match in *total* on each side; their locations need not be coupled. Delete the bad mass using (1) on each side and compare normalized good sublists by (2). One obtains the rigorous bound
+\[
+          d(A_{U_N},B)\le (8\sqrt2/\pi)\bigl(41^{-5/2}+2\sqrt e\bigr)+2D\epsilon.        \tag{4}
+\]
+The term for the true comparison is not obtained by equating bare and native spectra or by relying on a single return trace.
+
+Here are conservative finite guards. For $n\le31$, $\log T<116$, $s^2N<9.75\,10^{-11}$. With $\epsilon=1/640$ the bracket in (3) is $<292$, so $\beta<7\,10^{-6}$. The first four terms of the rank sum are at most $4\beta$, and all later terms total at most $41^{-4}/(1-1/41)$; also $1/N\le41^{-5}$. Hence $e<2.84\,10^{-5}$. With $8\sqrt2/\pi<3.61$ the right side of (4) is $<0.065$, as required. For $n\le30$, $s^2N<1.42\,10^{-15}$. With $\epsilon=1/10000$ the bracket is $<3412$, $\beta<1.36\,10^{-8}$; bound the first five terms by $5\beta$ and the remaining tail by $41^{-5}/(1-1/41)$. Together with $1/N\le41^{-5}$ this gives $e<8.6\,10^{-8}$ and (4) is $<0.005$. At both parameter choices $s<10^{-29}$ for $n\le31$, $T<10^{50}$, and the cubic remainder is $<10^{-30}$; it cannot invalidate the barriers. The finite low levels also satisfy these inequalities without imposing any asymptotic approximation to their traces.
+
+## 3. Quantitative sine decorrelation for the same threshold
+
+We keep the reference computation independent of native data. At each center $t$ truncate the intrinsic sine cotangent using the symmetric triangular cutoff about that **same** center, of radius $2R$ ($\chi=1$ through radius $R$, then linear). Let $C^{(t)}_R(t)=\pi^{-1}\sum_x\chi((x-t)/R)/(t-x)$. For the centered far field the deterministic mean is exactly zero by symmetry. It has variance at most $v/R^2$, where
+\[
+ v=\frac{\sqrt{8(1-\log2)/3}}{2\pi^3}<0.015 .                                           \tag{5}
+\]
+Indeed the defining sine projection gives $\operatorname{Var}L(f)=\int\min(1,|u|)|\widehat f(u)|^2du$ in the $e^{-2\pi iux}$ convention: Fourier transform $|K(x,0)|^2$ to $(1-|u|)_+$ in the two-point variance identity. By Cauchy and Plancherel this is bounded by $\|f\|_2\|f'\|_2/(2\pi)$. For the real tail $f(x)=(1-\chi(x/R))/(-\pi x)$ one has exactly $\|f\|_2^2=4(1-\log2)/(\pi^2R)$ and $\|f'\|_2^2=2/(3\pi^2 R^3)$: on $R<|x|<2R$ the absolute derivative is $1/(\pi x^2)$, as it is beyond $2R$. Pair the two tails as in the Fredholm calibration to fix the zero real constant; no near-pole moment is used. Because the true real field is standard Cauchy, its bit is misclassified by this local cutoff with probability at most
+\[
+       b=(1+4/\pi)v^{1/3}R^{-2/3}
+\]
+by buffering $\pm1$ by $v^{1/3}R^{-2/3}$ and applying Chebyshev.
+
+**Dimension-free determinantal restriction bound.** For two positive trace-class determinantal contractions $K,L$ on the same bounded region, the total variation distance of their point process laws (supremum over events) is at most $2\sqrt{\|K-L\|_1}$. Here is a proof to make the large-window dependence explicit. First compress to a common $m$-dimensional space. The isometry $V_K=(\sqrt K,\sqrt{I-K})^T$ maps it into its direct sum with a dummy copy; use its normalized Slater vector (exterior product of an orthonormal image basis). Measuring spatial locations in the original component and ignoring the dummy component gives the $K$ process: for a multiplicative test $g$ its expectation is $\det V_K^*(M_g\oplus I)V_K=\det(I+\sqrt K(M_g-I)\sqrt K)$ by the determinant formula for the inner product of exterior products. In particular this agrees for all nonnegative Laplace tests. This construction also works for a finite-dimensional subspace of a continuous $L^2$ space by viewing the spatial component in that larger space. For another $L$, any event has expectation difference at most $\sqrt{1-|\det(V_K^*V_L)|^2}$: the two normalized pure states have a rank-at-most-two density difference with eigenvalues $\pm\sqrt{1-|\langle\psi,\psi'\rangle|^2}$. The singular values of $V_K^*V_L$ are the cosines of their principal angles, so one minus the squared product is at most the sum of squared sines, equal to $\|P_K-P_L\|_{HS}^2/2$ for the image projections.
+
+In block form this last quantity is $\|K-L\|_{HS}^2+\|\sqrt{K-K^2}-\sqrt{L-L^2}\|_{HS}^2\le4\|K-L\|_1$. For the square-root inequality used here, if $A,B\ge0$, let $D=B+(A-B)_+\ge A,B$. The differences $\sqrt D-\sqrt A$, $\sqrt D-\sqrt B$ are positive (square-root monotonicity follows by the positive resolvent integral). Their trace product is nonnegative, and each squared HS norm is at most $\operatorname{tr}(D-A)$ or $\operatorname{tr}(D-B)$. Subtract them to get $\|\sqrt A-\sqrt B\|_{HS}^2\le\|A-B\|_1$. Apply this with $A=K-K^2$, $B=L-L^2$ and use $\|K^2-L^2\|_1\le2\|K-L\|_1$, $-I\le K-L\le I$. Finally take finite-rank compressions tending strongly to the identity: trace-class convergence gives convergence of all bounded compact Laplace determinants, hence weak convergence of the processes (tightness by the bounded expected counts on the bounded region, or closure in its compact closure). The uniform TV bound passes to the limit by testing against bounded continuous functions and regularity. This argument uses a trace norm of the **off-diagonal** restriction and no constant exponential in the window length.
+
+Take the two windows $[-2R,2R]$ and $[H-2R,H+2R]$, and let $L$ be the block-diagonal restriction of the sine kernel. The $L$ law is the product of the two correct marginal laws, by determinant factorization. The off-diagonal operator $B_{12}$ has trace norm at most $4R/[\pi(H-4R)]$. In fact $\sin\pi(x-y)$ splits into two separable unit phases, and $1/(y-x)=\int_0^\infty e^{-u(y-x)}du$. At each $u$ the resulting rank-one operator before the phases has trace norm bounded by $4R\exp[-u(H-4R)]$. Integrate and include the sine factors. Thus $\|K-L\|_1=2\|B_{12}\|_1\le8R/[\pi(H-4R)]$. Transferring from the two truncated indicators to the true ones costs at most $2b$ jointly, and each truncated probability differs from $1/2$ by at most $b$. We obtain
+\[
+       p_*(H)\le (1/2+b)^2+2b+2\sqrt{8R/[\pi(H-4R)]}.                                   \tag{6}
+\]
+At $R=1024$, $v<.015$, $b<.00553$, and the square-root term including its factor two is $<.0213$. Their sum is $<.290$. All constants use the original unit sine intensity. This evaluates a true fixed rational two-point test nonasymptotically on the physically kicked side and by an independent rigorous bound on the infinite sine side. At $n\ge32$ (3) does not give the needed small bad mass with these choices; the result neither claims an infinite separated subsequence nor silently replaces the native phases by bare ones there.
+
+**Dependencies.** Native direct input TRACE-807 §§1–2 (Cayley spectral barriers and split rank profile; TRACE-786/672 antecedents); binary observable, fairness and Clark level interpretation from the one-bit slope theorem; earlier intrinsic field/Fredholm proof for the canonical sine normalization, but sharpened constants and separated-window decorrelation are proved here. No new external named theorem is assumed and no auxiliary randomness acts on the native map.

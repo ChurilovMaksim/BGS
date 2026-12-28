@@ -1,0 +1,3 @@
+# TRACE2043 typesetting-only correction
+
+Both full hosted manuscript jobs on exact #616 head failed in pass 1 because an AMS split environment contained two alignment tabs per row. The independent job artifact identifies the exact location and error. The corresponding proof/source and canonical manuscript change only split to aligned in that two-row display. The source hash comment is refreshed; the original reviewed mathematical proof and all quantities, claims, hypotheses, and evidence scope remain unchanged. The exact original source is retained in the prior Git commit. All integrated CI must rerun on the corrected head.

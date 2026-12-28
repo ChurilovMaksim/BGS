@@ -1,0 +1,27 @@
+{
+  "schema": "standalone-append-layout-review-v1",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_sha256": "abc4179429750738b1acf063b277e4df468d082ed9abf1042ebf94e5a7795421",
+  "passes": [
+    {
+      "engine": "pdfTeX",
+      "pages": 42,
+      "bytes": 633611,
+      "pdf_sha256": "64378c7ed62100c354aeccfe08e399ad1db0ef7d1952190589b9c6fbe8f89822",
+      "required_source_headings_verified": 16,
+      "forbidden_warnings": [],
+      "words": 27093
+    },
+    {
+      "engine": "Tectonic",
+      "pages": 42,
+      "bytes": 333648,
+      "pdf_sha256": "510ed90cfab9294156fc58aa28012e5c83445ff2fe8e75fbbcd39789ef3e11f2",
+      "required_source_headings_verified": 16,
+      "forbidden_warnings": [],
+      "words": 27121
+    }
+  ],
+  "scope": "Complete new contribution using current native monograph preamble. Full monograph, analytic source validation, and hosted checks are separate."
+}

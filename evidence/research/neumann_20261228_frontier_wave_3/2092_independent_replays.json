@@ -1,0 +1,200 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2092",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/literal_native_binary_slope_return_against_sine.md": "b7abb1bd37ad6b7503ae69947fe51f6de35a7e4cff2537179e04f33b2efc50a1",
+    "mathematics/fixed-map/literal_native_cayley_spectral_flow_transport_through32.md": "5b16fc5072e89848d19b748421dd0f5ef13a6804f7d3c65bef7412cbb48bcf73"
+  },
+  "replays": [
+    {
+      "id": "2092",
+      "source": "computations/verification/verify_literal_native_binary_slope_return.py",
+      "sha256": "0bb92350777c5317faf6ac93f2ce174b3ac83804ecfdbee7e0840c7ecfe2ba1f",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "09dddf3fe63890ce8a23d0797946685d1952d7871695a77796aafa5b96ab348e",
+          "output_bytes": 298
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "09dddf3fe63890ce8a23d0797946685d1952d7871695a77796aafa5b96ab348e",
+          "output_bytes": 298
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "09dddf3fe63890ce8a23d0797946685d1952d7871695a77796aafa5b96ab348e",
+          "output_bytes": 298
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "09dddf3fe63890ce8a23d0797946685d1952d7871695a77796aafa5b96ab348e",
+          "output_bytes": 298
+        }
+      ],
+      "seconds": 8.51,
+      "stdout": "{\"Clark_transport_cases\": 50, \"contamination_cases\": 150, \"exact_literal_guard_cases\": 53, \"explicit_sample_events\": 1288, \"independent_Slater_DPP_pairs\": 28, \"reference_rational_upper\": \"2879205809/10000000000\", \"scope\": \"native bounds from exact previously proved barriers; no full tower limit\"}\n"
+    },
+    {
+      "id": "2092",
+      "source": "formalization/Bgs/LiteralNativeColorReturnFinite.lean",
+      "sha256": "88d3c5def43486b237ad25ab4ab4484e37ff164046ee0fa0cd859957b03dabd3",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 1.19,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2092",
+      "source": "computations/verification/verify_finite_native_binary_slope_independent.py",
+      "sha256": "e8677de6e4be5132a38ca0bf5069a838f549871ee013c24617045135b6b69b7f",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "963f1cedbb2eb7b187fe0e151d8ea52e5452c7777da90dc46a070293fbc45b9d",
+          "output_bytes": 191
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "963f1cedbb2eb7b187fe0e151d8ea52e5452c7777da90dc46a070293fbc45b9d",
+          "output_bytes": 191
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "963f1cedbb2eb7b187fe0e151d8ea52e5452c7777da90dc46a070293fbc45b9d",
+          "output_bytes": 191
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "963f1cedbb2eb7b187fe0e151d8ea52e5452c7777da90dc46a070293fbc45b9d",
+          "output_bytes": 191
+        }
+      ],
+      "seconds": 1.7,
+      "stdout": "PASS all 53 physical barrier runs; max native mask disagreements 0.063073432, 0.003941114; centered Sine two-bit upper 0.287650081; 20 random finite spectra transport/fairness stress checks.\n"
+    },
+    {
+      "id": "2092",
+      "source": "computations/verification/verify_native_cayley_signed_transport.py",
+      "sha256": "0895b78a6aeb18e90cae34020eefd8906ca8a921f5b47e20240ae6b8df9bcadf",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "75fa95b1021ea49fdf0a383512324f3c631da8eb655e159fe9fe1b57495f4fe4",
+          "output_bytes": 421
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "75fa95b1021ea49fdf0a383512324f3c631da8eb655e159fe9fe1b57495f4fe4",
+          "output_bytes": 421
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "75fa95b1021ea49fdf0a383512324f3c631da8eb655e159fe9fe1b57495f4fe4",
+          "output_bytes": 421
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "75fa95b1021ea49fdf0a383512324f3c631da8eb655e159fe9fe1b57495f4fe4",
+          "output_bytes": 421
+        }
+      ],
+      "seconds": 6.53,
+      "stdout": "{\"actual_noncommuting_Cayley_paths\": 30, \"all_angle_and_antipodal_inertia_checks\": 1050, \"duplicate_bare_spectrum_fixtures\": 15, \"exact_literal_dimension_guards\": 63, \"max_inertia_bound_slack_vs_Hungarian\": 2.220446049250313e-16, \"max_rounded_integrated_guards\": {\"31\": 3.844815759522718e-05, \"32\": 0.04227436786312022}, \"scope\": \"finite case checks and exact native constants\", \"strict_signed_cancellations_found\": 733}\n"
+    },
+    {
+      "id": "2092",
+      "source": "formalization/Bgs/CayleySignedTransportFinite.lean",
+      "sha256": "f8bc7821a462b45d49b60117d2193110d4d554093284f21281d924fb8dd390b7",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 1.14,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2092",
+      "source": "computations/verification/verify_cayley_spectral_flow_transport_independent.py",
+      "sha256": "956fa862cbac6ad2d739c4db154fda4a0603968a32777dea6bae9b7e177b284d",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "df41143465542db2a588a41977b67f2811e55b258bf9bb0e652186ad375147cd",
+          "output_bytes": 229
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "df41143465542db2a588a41977b67f2811e55b258bf9bb0e652186ad375147cd",
+          "output_bytes": 229
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "df41143465542db2a588a41977b67f2811e55b258bf9bb0e652186ad375147cd",
+          "output_bytes": 229
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "df41143465542db2a588a41977b67f2811e55b258bf9bb0e652186ad375147cd",
+          "output_bytes": 229
+        }
+      ],
+      "seconds": 4.72,
+      "stdout": "PASS 63 finite physical integrated parameter guards, maximum W1 upper 0.0397369676/0.00003839151; 20 independent finite noncommuting Cayley staircases with repeated bare angles, all poles/crossings and optimal matrix transports.\n"
+    }
+  ]
+}

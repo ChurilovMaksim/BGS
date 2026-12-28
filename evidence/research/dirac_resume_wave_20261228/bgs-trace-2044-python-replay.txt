@@ -1,0 +1,11 @@
+Command: python -B computations/verification/verify_native_unitarity_phase_completion.py
+Source SHA256: 7ae778398a90e230127f9ce05f8c62ecb1847eda011ebd11c8f881bbf6e37fc0
+Python: 3.13.5
+Exit: 0
+PASS 882 exact moment Jacobian entries, paired gap and determinant structure
+PASS three fitted nonzero-prefix/determinant spectrum pairs; canonical-energy differences versus base: [[np.float64(6.09575516689078e-27), np.float64(0.0001261684296139376)], [np.float64(6.256063038125206e-25), np.float64(2.720065438027719e-07)], [np.float64(6.1590215356650605e-25), np.float64(2.8483543301760506e-09)]]
+PASS four primitive-reroot phase-only tuning fixtures, max absolute target error: 7.105427357601002e-15
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

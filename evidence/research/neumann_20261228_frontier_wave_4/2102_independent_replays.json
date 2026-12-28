@@ -1,0 +1,200 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2102",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/odd_unweighted_peak_inverse_and_two_crystal_instability.md": "3a7c58584986be9650c4ca8bc80b62d8d6c5012ec8fbf4f053795041714070a6",
+    "mathematics/fixed-map/exact_trace_packet_cubic_phase_ambiguity.md": "7c3ab9040e29c17f24e0e7bcbebf5fb6af36cc5195dfab933436bec58e488670"
+  },
+  "replays": [
+    {
+      "id": "2102",
+      "source": "computations/verification/verify_odd_peak_crystal_instability_guarded.py",
+      "sha256": "acad18c9d4c9074c5440ea8f08d73ee0278852d6d8975d3e5171458cb50e0d1e",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": true,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "7073dc3a81d76860bff88fad731816c807ac933407b3065488b5da6a6cab93a0",
+          "output_bytes": 1010
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.4,
+      "stdout": "{\"N1681\": [{\"p1a0.200490\": [2.6603226501, 2.6666666667, 3.79643e-05, 0.25580012], \"p1a0.500000\": [10.2250312381, 10.25, 9.46787e-05, 0.09994051], \"p3a0.260332\": [2.6591921479, 2.6666666667, 5.69218e-05, 0.46757882]}], \"checks\": {\"actual_curvature_retains_hidden_envelope\": 20, \"actual_high_band_raw_trace_vs_exact_Newton_packet\": 20, \"direct_exact_prefix_numerically\": 420, \"direct_gap_frequency_matches_shape_specific_law\": 2, \"even_middle_slot_lost_negative_control\": 4, \"exact_cosine_energy\": 1, \"exact_cubed_cosine_energy_bracket\": 1, \"exact_odd_inverse_and_condition\": 5, \"independent_peak_condition\": 57, \"matching_actual_asymptotic_scalar\": 2, \"original_monic_polynomial_at_all_roots\": 9, \"true_cell_roots_and_min_gap\": 20, \"true_dephased_derivative_roots_on_circle\": 9, \"true_peak_stationarity_and_unfolded_clock\": 20, \"two_different_root_gap_laws_despite_same_limit_scalar\": 1}, \"pass\": true, \"scope\": \"comparison spectra at odd dimensions; not actual fixed Floquet roots or a proof of local limits\"}\n"
+    },
+    {
+      "id": "2102",
+      "source": "formalization/Bgs/OddPeakCrystalFinite.lean",
+      "sha256": "4ad728a69bcab4932a860de0fc097e04820f553863bd66988ddb26aa45e7a9da",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "'BGS.OddPeakCrystalFinite.no_midpoint_odd' depends on axioms: [propext, Quot.sound]\n'BGS.OddPeakCrystalFinite.middle_signed_slots' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.OddPeakCrystalFinite.centered_even_kernel' depends on axioms: [propext, Quot.sound]\n'BGS.OddPeakCrystalFinite.alternating_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.OddPeakCrystalFinite.cosine_half_energy' does not depend on any axioms\n'BGS.OddPeakCrystalFinite.matched_energy_brackets' does not depend on any axioms\n",
+      "seconds": 0.87,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2102",
+      "source": "computations/verification/verify_unweighted_peak_crystal_independent.py",
+      "sha256": "36efcba8d8dabc0d96bdd7935eca8de1806891d87453eb23e3121553f41e05df",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "f15af65e8a504d29c5bd3aa9ae3430ccabe6c6245be41056410c658cf3322892",
+          "output_bytes": 326
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "f15af65e8a504d29c5bd3aa9ae3430ccabe6c6245be41056410c658cf3322892",
+          "output_bytes": 326
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "f15af65e8a504d29c5bd3aa9ae3430ccabe6c6245be41056410c658cf3322892",
+          "output_bytes": 326
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "f15af65e8a504d29c5bd3aa9ae3430ccabe6c6245be41056410c658cf3322892",
+          "output_bytes": 326
+        }
+      ],
+      "seconds": 6.44,
+      "stdout": "{\"canonical_errors_at_largest_dimension\": [0.03213795095746619, 0.037821700869794306], \"direct_critical_curvature_marks\": 1278, \"distinguishing_gap_window_probabilities\": [0.00499, 0.11655], \"exact_Newton_zero_prefix_values\": 261, \"exact_odd_coefficients\": 572, \"max_scaled_curvature_approximation_error\": 0.9843056722997665}\n"
+    },
+    {
+      "id": "2102",
+      "source": "computations/verification/verify_cubic_trace_packet_and_calibration.py",
+      "sha256": "0e70f4410847ba4afcde91af118efacbc48c68c5bbba864a3c9cb93e292ff92c",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "37fa34776023edc7d9be8feefed025f088601878ccc513670608524ce9578e61",
+          "output_bytes": 1216
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "37fa34776023edc7d9be8feefed025f088601878ccc513670608524ce9578e61",
+          "output_bytes": 1216
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "37fa34776023edc7d9be8feefed025f088601878ccc513670608524ce9578e61",
+          "output_bytes": 1216
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "37fa34776023edc7d9be8feefed025f088601878ccc513670608524ce9578e61",
+          "output_bytes": 1216
+        }
+      ],
+      "seconds": 8.12,
+      "stdout": "{\"calibrations\": [[68921, 124.5, 0.8730609156468786, 0.8717547910400888, 0.005108610294390598], [2825761, 220.5, 0.8735757338508789, 0.8735666352402761, 3.4735650597018444e-05], [115856201, 344.5, 0.8735804197899181, 0.873580405378349, 5.501079684924195e-08], [4750104241, 496.5, 0.8735804637575498, 0.8735804637522283, 2.0313080676378924e-11], [194754273881, 675.5, 0.8735804647124709, 0.8735804647124706, 1.5222154876767937e-15]], \"checks\": {\"all_clock_gaussian_rational_Newton_vs_Chebyshev\": 1417, \"continuum_calibration\": 3, \"different_Palm_gap_readouts\": 3, \"exact_sampled_tent\": 5, \"half_mode_parity\": 1208, \"independently_calibrated_finite_tent\": 10, \"individual_raw_complex_band_trace\": 160, \"long_exact_prefix\": 154, \"non_cube_twist_negative_control\": 3, \"nonzero_finite_parameter_derivative\": 10, \"overlapping_packets_not_assumed_disjoint\": 106, \"sampled_envelope_after_strict_analytic_guard\": 10, \"signed_cubic_identity\": 3, \"strict_envelope\": 9, \"true_polynomial_roots\": 2, \"two_parameters_and_entire_signed_cubic_close\": 5, \"unit_circle_direct_unnormalized_complex\": 194}, \"scope\": \"nonnative deterministic comparators; numerical finite tuning checked to arithmetic precision, exact level is analytic\"}\n"
+    },
+    {
+      "id": "2102",
+      "source": "formalization/Bgs/ExactSecularCubicPacketFinite.lean",
+      "sha256": "f66473fa596c70449e5f0a6545f5f6dd922b35bd77fc966722352cf7cd9aea4f",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "'BGS.ExactSecularCubicPacketFinite.only_third_packet' depends on axioms: [propext, Quot.sound]\n'BGS.ExactSecularCubicPacketFinite.third_packet_fits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.ExactSecularCubicPacketFinite.empty_prefix' depends on axioms: [propext, Quot.sound]\n'BGS.ExactSecularCubicPacketFinite.calibrated_gap_witness' depends on axioms: [propext, Quot.sound]\n'BGS.ExactSecularCubicPacketFinite.cubic_target' depends on axioms: [propext, Quot.sound]\n'BGS.ExactSecularCubicPacketFinite.odd_harmonic_has_integral_slot' depends on axioms: [propext, Quot.sound]\n",
+      "seconds": 0.84,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2102",
+      "source": "computations/verification/verify_cubic_trace_packet_independent.py",
+      "sha256": "3b3d7d9c36f20e3a9b0c6125e18b5ec0b90ca90977d03a6d9a334a7166e143d4",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "1e09d81453049a60d69d457f23cfa16a9e5b4d85ed86172a79d88b6c3623461d",
+          "output_bytes": 193
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "1e09d81453049a60d69d457f23cfa16a9e5b4d85ed86172a79d88b6c3623461d",
+          "output_bytes": 193
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "1e09d81453049a60d69d457f23cfa16a9e5b4d85ed86172a79d88b6c3623461d",
+          "output_bytes": 193
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "1e09d81453049a60d69d457f23cfa16a9e5b4d85ed86172a79d88b6c3623461d",
+          "output_bytes": 193
+        }
+      ],
+      "seconds": 1.88,
+      "stdout": "PASS 184 exact rational Newton-to-Chebyshev Heisenberg coefficients on eight odd spectra and all their exact scalar energies/prefixes; 3 independent Möbius angle/target/microscopic gap tests.\n"
+    }
+  ]
+}

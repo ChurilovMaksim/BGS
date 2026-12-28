@@ -1,0 +1,63 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2075",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/even_inverse_secular_alternating_phase_coordinate.md": "f21a1778d9acacc78235156b3edc4af8f1f1d8b1d52239510a76980004f88125",
+    "mathematics/fixed-map/even_christoffel_volume_jacobian.md": "26b9fa506fce7233468734a79813a5534ac5b3a22d23a4d6746706ed626f55e0"
+  },
+  "replays": [
+    {
+      "id": "2075",
+      "source": "formalization/Bgs/EvenSecularAlternatingPhaseFinite.lean",
+      "sha256": "a933d43aa363d37a831b1ad58a51e2fba22fabb43be98c30040fb85132988d84",
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 2.97,
+      "finite_scope": "Standalone with warning-as-error under the pinned compiler; not a formalization of the entire analytic result."
+    },
+    {
+      "id": "2075",
+      "source": "computations/verification/verify_even_secular_phase_inverse.py",
+      "sha256": "1246f33a7fde794d467b3e4f1dbdca653bd8315e02659d6a3e11efe2ee192a56",
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "557413fbdb52f12513afdcc01741e0ced7f7d7304755e38ea860f37570677cae",
+          "output_bytes": 210
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 5.21,
+      "stdout": "{\"coordinate_rectangle_equality\": 1, \"distinct_fixed_amplitude_fibers\": 12, \"exact_rational_augmented_Jacobians\": 16, \"independent_arbitrary_interior_fixtures\": 60, \"max_inverse_error\": 2.7200464103316335e-15}\n"
+    }
+  ]
+}

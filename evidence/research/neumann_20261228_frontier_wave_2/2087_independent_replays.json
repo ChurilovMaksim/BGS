@@ -1,0 +1,105 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2087",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/intrinsic_sine_peak_curvature_involution_and_entropy.md": "ab98dcc0bcd91acb503e1204822b0f61b56526c79d5cd10cfd811b8edf5119dd"
+  },
+  "replays": [
+    {
+      "id": "2087",
+      "source": "computations/verification/verify_intrinsic_peak_curvature_involution.py",
+      "sha256": "97a02291eda61f6625ac81a8c96d4fd8005f428aca3167c6c15e2af1b6128505",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "d99a3981f92223825586027ecf9e3ab43f1f5ba50a160bd82a5f557d65a3e7fc",
+          "output_bytes": 459
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "d99a3981f92223825586027ecf9e3ab43f1f5ba50a160bd82a5f557d65a3e7fc",
+          "output_bytes": 459
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "d99a3981f92223825586027ecf9e3ab43f1f5ba50a160bd82a5f557d65a3e7fc",
+          "output_bytes": 459
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "d99a3981f92223825586027ecf9e3ab43f1f5ba50a160bd82a5f557d65a3e7fc",
+          "output_bytes": 459
+        }
+      ],
+      "seconds": 17.15,
+      "stdout": "{\"asymmetric_base_to_symmetric_holes\": 7, \"complex_forward_reverse_fixtures\": 160, \"exact_genuine_reflection_resolvents\": 63, \"genuine_eigenvector_peaks\": 332, \"largest_actual_unfolded_exceptional_weight\": 2323.1994221871846, \"replication_trace_checks\": 336, \"sampled_Hilbert_tail_checks\": 288, \"scope\": \"finite exact and floating checks only\", \"two_sided_gap_and_threshold_rational_controls\": 1620, \"worst_eigenvector_mass_abs_error\": 3.175237850427948e-14}\n"
+    },
+    {
+      "id": "2087",
+      "source": "formalization/Bgs/IntrinsicPeakCurvatureFinite.lean",
+      "sha256": "66bdc9db58c2157f2f153a45e5d5024d0e1f23b3c47c3c2743351149c289a78a",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 2.12,
+      "finite_scope": "Standalone with warning-as-error under the pinned compiler; not a formalization of the entire analytic result."
+    },
+    {
+      "id": "2087",
+      "source": "computations/verification/verify_intrinsic_peak_involution_independent.py",
+      "sha256": "c695932d7a140875de5b485357c40ce711e386c53eb631d1abe678053bc6b4a5",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "7e85bb79546e26928f322e3f3ec8198d67623ce2de41eee3d192f82eafbb1d39",
+          "output_bytes": 626
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 3.97,
+      "stdout": "{\"checks\": {\"actual_curvature_preserved_sector_lift\": 24, \"exact_low_trace_prefix_lift\": 18, \"gap_endpoint_weight_bound\": 62, \"independent_flat_reflection_peak\": 62, \"independent_reflected_eigenvector_curvature\": 62, \"large_height_cotangent_pin\": 36, \"mean_curvature_exact\": 12, \"meromorphic_reciprocal_complex_probes\": 144, \"symmetric_exceptional_peak\": 3, \"true_gap_stationarity\": 62, \"true_interlacing_strict\": 62, \"two_height_hilbert_tail\": 93, \"unweighted_peak_only_noninjective_even\": 1}, \"pass\": true, \"scope\": \"finite true Fourier/cotangent and reflection identities, not infinite-volume Sine2 or rare-mass UI proof\"}\n"
+    }
+  ]
+}

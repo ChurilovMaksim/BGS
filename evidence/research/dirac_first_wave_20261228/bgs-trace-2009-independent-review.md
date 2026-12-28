@@ -1,0 +1,5 @@
+# BGS-TRACE-2009 scoped independent mathematical review
+
+PASS (independent verifier). Checked TRACE1998 §1–2 and cubic companion §§1–3. Shared principal slopes exact via lambda^5 generator and p-adic log unit; middle derivative coefficient independent of source, tooth wrap invisible. Content e<h gives nonstationary for M>=2; e=h<r simple root and sparse density; e=h=r reduced discriminant affine unit slope and exact p-adic distribution. Stratified center count and capped discriminant bound verified, bounded lengths and exceptional e>=m−1 handled, singleton included. Minkowski along fixed tooth differences and depth sums with normalized N^-1 counting yield log^{7/2}u²/N cut-defect L²; log^{7/4} pair window follows. Higher k max interpolation exponent checked, tangent correction vanishes. Uniform l1 unit-Weyl bound and explicit nonunit diagonal counterexample multiplicities verified. No fixed tau inference.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.

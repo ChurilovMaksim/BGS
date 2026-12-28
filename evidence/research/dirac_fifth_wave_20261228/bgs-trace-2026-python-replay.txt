@@ -1,0 +1,11 @@
+Command: python -B computations/verification/verify_native_subheisenberg_block_inertia.py
+Source SHA256: 804d08c1885503eee5e48cd03064a377a4c724a3c530179e975e55257930b6c4
+Python: 3.12.16
+Exit: 0
+PASS exact signed Laurent/direct-return compression and threshold inertia: 36
+PASS exact beta moments: 30 ; tied spectra, tail, nullspace noise, deterministic block-prefix void obstruction
+Scope: finite rational kernels and adversarial examples; not the native design asymptotic or BGS.
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

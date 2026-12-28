@@ -1,0 +1,73 @@
+{
+  "checkout_clean": true,
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "exact_final_commit_input_match": true,
+  "final_latex_log_sha256": "4c7df126619200e14cd6dac0a8e12d2a190ce4dd895891e24c23026fd6beec98",
+  "forbidden_warnings": [],
+  "git_commit": "c3822b1b09e58bc3de7187e268a53e35dbd746a7",
+  "git_parent": "195b6a4c563987553c7ba7623e3fb8781cfc5881",
+  "git_tree": "f7261bbf20291bbb76d0cf453635e06a36d6d346",
+  "independent_verifier_replays_sha256": "bde5bfb13b1cadcfb8e9f71c8330f4eb691225c0b2533c9edf5a092487e9eb2a",
+  "other_whole_tree_assertion_gate": "separate, not re-executed by this reviewer; no inference of completion",
+  "pages": 4201,
+  "passes": [
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=<separate-output-directory>",
+        "BGS_unified.tex"
+      ],
+      "log_sha256": "8c1e75c4e159e57623f1b36abc7cb0b18b3dcdd69b42be6c79757bcfa122e15e",
+      "pages": 4178,
+      "pass": 1,
+      "return_code": 0
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=<separate-output-directory>",
+        "BGS_unified.tex"
+      ],
+      "log_sha256": "10e1c8c79a23e32954c0d4681d93b0aa64c32a4c5876bf7612590b18ae6f432e",
+      "pages": 4201,
+      "pass": 2,
+      "return_code": 0
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=<separate-output-directory>",
+        "BGS_unified.tex"
+      ],
+      "log_sha256": "d6124e3ca9565fd7949d2f465ee5fbadc747968ef85581fa347a108321cf3891",
+      "pages": 4201,
+      "pass": 3,
+      "return_code": 0
+    }
+  ],
+  "pdf_bytes": 24591249,
+  "pdf_sha256": "ad2fdd2cef03c7ed846559a57718f28398b0dae371e55d921d6aff504eb182aa",
+  "raw_local_receipt_sha256": "39b27e0dbf5ba6ee22df2f0246a7150febf9b8bc0a9b97543a85e9308af00d4f",
+  "redactions": "Only private absolute output-directory path replaced; remote exact source commit added. Raw PDF and full TeX logs excluded; observed hashes recorded.",
+  "remote_source_commit": "7805036a1c912928936812833612d9bc85831899",
+  "review_type": "independent exact final Git source match; three direct authoritative pdflatex passes without artificial local wrapper timeout; original warning predicate unchanged; not hosted CI",
+  "source_count": 126,
+  "source_sha_manifest_sha256": "10c8824e33c081ab4c963a5d4ea5c9ca3e1e25ef7e54ce135d98d9739aba162e",
+  "sources_unchanged": true,
+  "standalone": {
+    "exact_append_source_sha256": "494d3a5c1f48f3a0fb3810d9cb8060170a861ae65239408d9fc6672fafc86460",
+    "log_sha256": "12d2eeacdbd17b27e4e9b7a184273a772590cb01d8725816bc37d51ea65d6b22",
+    "pages": 9,
+    "pdf_bytes": 283975,
+    "pdf_sha256": "fd73b2a32aabcec052e18ce81bd378cba0d44e4a024fe476ec4d069a3a3ac53f"
+  },
+  "static_git_audit_sha256": "86cfc3fdbdea2ff1d80de68defef661e2a67091c81031439fd590c1c07b0d9dc",
+  "static_review_sha256": "ad511f1455d370ec136486faefdee76faf4c6760557bc99a89f422952a4e8aae",
+  "status": "PASS"
+}

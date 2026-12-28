@@ -1,0 +1,73 @@
+{
+  "schema": "bgs-focused-direct-source-rereview-v1",
+  "main": "07345afd1d4d5aaf0ce7027748ce959f77780819",
+  "research_tree": "f0766b3024e6abc43117204d1d8c2035ff830906",
+  "source_candidate_before_receipt": "a810ccbce156073422a97efee91faa46ebe95ea5",
+  "prior_full_index": "record/audits/20261228_historical_merge_07345afd_f0766b30/legacy_review_source_snapshots_07345afd.json",
+  "prior_full_index_sha256": "a503ee73134e5fc8197f2d22dcacbf5b5756b929e405839c4eb719b611238576",
+  "updated_live_index": "record/audits/legacy_review_source_snapshots.json",
+  "updated_live_index_sha256": "f01e03b75c33df16ef07da7d3eddd3832a07aeaae5a0c1fbc809f3f95f320575",
+  "files": {
+    "formalization/README.md": {
+      "old_sha256": "5fcba1c87c9bb322760d10714e35077710196cfc2e2840345201fad6da351c1b",
+      "new_sha256": "30d21117c6985768dfdfca42e31b0c012a2bfdd41104d9534eaf676b2a56937c",
+      "unchanged_old_source_bytes": 107287,
+      "only_inserted_block_sha256": "1315ddef8bafaf71c8fbf77029ea72a9a8035dc1cbc66610bb9d854120eb37d9",
+      "only_inserted_lines": 89,
+      "inserted_nonblank_paragraphs": 33,
+      "unchanged_main_suffix_starts_at_line": 47
+    },
+    "mathematics/open_questions.md": {
+      "old_sha256": "85416f6dba9ce66107cd59cd0a73a1266d4f5c5f27e8443837b45a42473577cc",
+      "new_sha256": "d78e34a57381533a91acec39c4a5c268713628c8989c7f52b9a6d9c8ff8aeb04",
+      "unchanged_old_source_bytes": 146838,
+      "only_inserted_block_sha256": "e627f8d694818860b47ca9b24faabe2d7099d02504ecddf6c8534eafe50054cf",
+      "only_inserted_lines": 88,
+      "inserted_nonblank_paragraphs": 32,
+      "unchanged_main_suffix_starts_at_line": 2
+    }
+  },
+  "only_five_refreshed_fields": [
+    {
+      "id": "BGS-FORMAL-001",
+      "claim_contract_sha256": "a7debd244e8c9b1089916ed16b8f0332fc500701addbfe12a55ead7eb4da8d6a",
+      "unchanged_receipt": "record/audits/legacy_batch109_20261228/review_receipt.json",
+      "direct_source": "formalization/README.md",
+      "old_sha256": "5fcba1c87c9bb322760d10714e35077710196cfc2e2840345201fad6da351c1b",
+      "new_sha256": "30d21117c6985768dfdfca42e31b0c012a2bfdd41104d9534eaf676b2a56937c"
+    },
+    {
+      "id": "BGS-CAYLEY-005",
+      "claim_contract_sha256": "7076bb9b0b4723ffb7c2057884786231f200b77e65c6716117d4cefdc742d706",
+      "unchanged_receipt": "record/audits/legacy_batch15_20261227/review_receipt.json",
+      "direct_source": "mathematics/open_questions.md",
+      "old_sha256": "85416f6dba9ce66107cd59cd0a73a1266d4f5c5f27e8443837b45a42473577cc",
+      "new_sha256": "d78e34a57381533a91acec39c4a5c268713628c8989c7f52b9a6d9c8ff8aeb04"
+    },
+    {
+      "id": "BGS-INFO-001",
+      "claim_contract_sha256": "480aad70c58afa370460d9bf1d7f93cc18d17c3b631fec3175a9610834f901d0",
+      "unchanged_receipt": "record/audits/legacy_batch15_20261227/review_receipt.json",
+      "direct_source": "mathematics/open_questions.md",
+      "old_sha256": "85416f6dba9ce66107cd59cd0a73a1266d4f5c5f27e8443837b45a42473577cc",
+      "new_sha256": "d78e34a57381533a91acec39c4a5c268713628c8989c7f52b9a6d9c8ff8aeb04"
+    },
+    {
+      "id": "BGS-RES-003",
+      "claim_contract_sha256": "9741d7f3a78ba171d00262d9ae9dbd9ed183ede373a9a2a002df061d2c828caa",
+      "unchanged_receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "direct_source": "mathematics/open_questions.md",
+      "old_sha256": "85416f6dba9ce66107cd59cd0a73a1266d4f5c5f27e8443837b45a42473577cc",
+      "new_sha256": "d78e34a57381533a91acec39c4a5c268713628c8989c7f52b9a6d9c8ff8aeb04"
+    },
+    {
+      "id": "BGS-TRACE-005",
+      "claim_contract_sha256": "d4a5d07034f38d14d786c45fc06bb6fa08fff4ebf1d866b59b084d391b0cbdf9",
+      "unchanged_receipt": "record/audits/legacy_batch3_20261227/review_receipt.json",
+      "direct_source": "mathematics/open_questions.md",
+      "old_sha256": "85416f6dba9ce66107cd59cd0a73a1266d4f5c5f27e8443837b45a42473577cc",
+      "new_sha256": "d78e34a57381533a91acec39c4a5c268713628c8989c7f52b9a6d9c8ff8aeb04"
+    }
+  ],
+  "nonclaim": "No registration/status change, no fresh theorem or whole-graph Lean certificate."
+}

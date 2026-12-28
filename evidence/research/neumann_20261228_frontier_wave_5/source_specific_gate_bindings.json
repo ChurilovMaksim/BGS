@@ -1,0 +1,278 @@
+{
+  "schema": "scoped-proof-specific-gates-v1",
+  "boundary": "Only the explicitly named finite kernels are formalized. Full analytic texts and logically independent reviews are separate. A script covering more than one proof is not counted twice as a distinct source.",
+  "sources": {
+    "mathematics/fixed-map/native_complete_clean_force_transfer_quantum_spectral_equivalence.md": {
+      "claim": "BGS-TRACE-2105",
+      "source_sha256": "0499fd0837f0a418a1da945ac9b7522260938764051b22de122fccb8ae8c126d",
+      "author": "coherent_gap",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_clean_force_transfer_spectral_equivalence.py",
+          "sha256": "3c03a1b9f7c1a0fca96979d5cbf76c57efb2f8f7e7b7a57de664ebd572d2fdb9"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_clean_memory_spectral_equivalence_independent.py",
+          "sha256": "e70d2e580030b3faa5e5f9170af67143e00d7c060fffde56b58b38103dc021d7",
+          "reviewer": "independent_frontier"
+        },
+        {
+          "path": "computations/verification/verify_independent_complete_clean_spectrum_intertwining.py",
+          "sha256": "d5d8933129b60a568ce0de5c59e0ca769a9933cebc3a94b6185e3deddd241abc",
+          "reviewer": "primitive_force"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "root_critical",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/critical/independent_complete_clean_force_spectrum_review.md",
+          "sha256": "a21209279c887acaae61d2067b9b0f54f59d711818b3a9faeb5a0181590e0b83"
+        },
+        {
+          "reviewer": "independent_frontier",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/audit/review-complete-clean-force-transfer-spectral-equivalence.md",
+          "sha256": "b9b122666025ce459ea2c1d2393c7a08a2a3446ec04aa146ce702e96a4e1bb1d"
+        },
+        {
+          "reviewer": "primitive_force",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/primitive/independent_complete_clean_force_spectrum_review.md",
+          "sha256": "7f2fd5decc73aa5acabc3ae02d94b3e5f74123bb881c833b6369621465848876"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/NativeCleanForceSpectralEquivalenceFinite.lean",
+          "sha256": "7ec4b0c99cebb13f3c42e0c897a1b9aff9497d797ba6588f1e228367185cffd4"
+        }
+      ],
+      "internal_premise_notes": [
+        "BGS-TRACE-478",
+        "BGS-TRACE-495",
+        "BGS-TRACE-2064"
+      ],
+      "boundary": "Whole unmarked hard-clean transfer in N^3 retains the full N^2 pair-gap spectrum (including multiplicities) to exponential accuracy; after removing identity memory at least N-1 of those poles remain near 1. This is an equivalence/obstruction, not the limiting unmarked form factor; native adjoint blocks TRACE478, exact finite generator support TRACE495, clean convention TRACE2064."
+    },
+    "mathematics/fixed-map/native_full_pin_stationary_defect_islands_and_periodic_action_sum.md": {
+      "claim": "BGS-TRACE-2106",
+      "source_sha256": "17bec0f6ffd3ae5d38b4561a87e1edae247e5e3cd0f7dc9a1b39133323b27eac",
+      "author": "spectral_breakthrough",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_native_full_pin_action_islands.py",
+          "sha256": "bb61f4b722f0e6adbf9229a7555e68dbf0347a3f40cf02a93207898e9d5c02bb"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_stationary_defect_islands_independent.py",
+          "sha256": "4e785ee6a4b58bdd9b32293ced5d1ce64e0c0141812ac27cc1957b4e1b47731e",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "inverse_native",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/inverse/full_pin_stationary_defect_independent_audit.md",
+          "sha256": "164e948a522b30290e4eb231da9eb286adbed2078a9c6d87d0f752b3a91372ca"
+        },
+        {
+          "reviewer": "independent_frontier",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/audit/review-full-pin-stationary-defect-islands.md",
+          "sha256": "2eff5bb970f4a9152d494f47ab166d7ddb1a84d9095e3253c6f1e2b7ae6eb6c3"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/NativeFullPinStationaryIslandsFinite.lean",
+          "sha256": "7725e4b8e0952229edfca5ffe94b9bace89ecd50be969280c4c2457f4bb32c45"
+        }
+      ],
+      "internal_premise_notes": [
+        "BGS-FM-021",
+        "exact_amplitude §§1–3,(25)",
+        "fixed_power_plane_comb_flatness §3",
+        "fixed_map_path_model"
+      ],
+      "boundary": "The signed sums over all soft nonstationary defect-patterns are negligible after summing each entire pattern; the genuine canonical statistic is represented by an explicit double periodic-root sum with superpolynomial global error. The distinct stationary root interaction is not evaluated. Exact native amplitude, four-image comb, lifted fixed-map path model; FM021 for the rotation corollary; no 0ddd dependency."
+    },
+    "mathematics/fixed-map/native_polynomial_force_floor_finite_weyl_conic_escape.md": {
+      "claim": "BGS-TRACE-2107",
+      "source_sha256": "a87fca6cb7f65f9345ec90ec367783ef23df6cae2625b2d71372f54eadee3eb6",
+      "author": "coherent_gap",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_native_polynomial_force_floor_standalone.py",
+          "sha256": "3be842cf7431d21109f807e21e10e4a41efda1f4ad636ad1c5ed1d6dbaacb213"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_independent_finite_weyl_conic_escape.py",
+          "sha256": "12a6b24606c1e8b3d9d3999ba119a3c7f24d6e3f6897e708a64ff33335951aa4",
+          "reviewer": "primitive_force"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "root_critical",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/critical/independent_polynomial_force_floor_review.md",
+          "sha256": "72d2a23d8de17bbaa05c6562d1858eabfe92e1d6aaf1a3553f566798d6c4e3f4"
+        },
+        {
+          "reviewer": "primitive_force",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/primitive/independent_polynomial_force_floor_conic_escape_review.md",
+          "sha256": "f0d0e1b2eb3a26087393bc56a1dd574cbdc5e6b7cd96515949e26e94516ee367"
+        },
+        {
+          "reviewer": "spectral_breakthrough",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/spectral/polynomial_conic_force_and_multilevel_audit.md",
+          "sha256": "a4dcf9c7ede6c86b2c4c739cc4f73fe24279384b28634d94f696d74eddc6dcd9"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/NativePolynomialForceFloorConicFinite.lean",
+          "sha256": "75c5026d7848f2f515df2a3f7e566b314532c9518c81958b88fe6b22414cc136"
+        }
+      ],
+      "internal_premise_notes": [
+        "BGS-TRACE-478",
+        "BGS-TRACE-495",
+        "BGS-TRACE-2064 and BGS-TRACE-2066 for the residual corollary"
+      ],
+      "boundary": "Physical adjoint-offset block TRACE478, uniform four-branch and symbol estimates TRACE495; fixed time band and native clean/primitive interpretation use TRACE2064/2066. This is the absolute sum of coherently completed d-subtotals with restricted forces; not sum of individual path magnitudes."
+    },
+    "mathematics/fixed-map/native_one_five_hundredth_force_floor_multilevel_excursions.md": {
+      "claim": "BGS-TRACE-2107",
+      "source_sha256": "f72bbad850c84950aba548a6132809041b9c8b64cea6100ba843338ec8ecb426",
+      "author": "coherent_gap",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_native_polynomial_force_floor_standalone.py",
+          "sha256": "3be842cf7431d21109f807e21e10e4a41efda1f4ad636ad1c5ed1d6dbaacb213"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_independent_9_tier_native_occupation.py",
+          "sha256": "08989ad0adfd66896e7f41aa188affc05c97e2aaeb84115b0388f7a3f8c8957c",
+          "reviewer": "primitive_force"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "primitive_force",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/primitive/independent_nine_tier_polynomial_force_floor_review.md",
+          "sha256": "5aad079b4034a88ac5e34387a537ec8b5d7fac88ef5fa921e213e68691246183"
+        },
+        {
+          "reviewer": "spectral_breakthrough",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/spectral/polynomial_conic_force_and_multilevel_audit.md",
+          "sha256": "a4dcf9c7ede6c86b2c4c739cc4f73fe24279384b28634d94f696d74eddc6dcd9"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/NativePolynomialForceFloorConicFinite.lean",
+          "sha256": "75c5026d7848f2f515df2a3f7e566b314532c9518c81958b88fe6b22414cc136"
+        }
+      ],
+      "internal_premise_notes": [
+        "same-row a87fca6c absolute full-difference theorem, with a strengthened height argument"
+      ],
+      "boundary": "Same deterministic pin and definitions as a87fca6c, replacing its exponent by 1/500 through nine occupied heights; up to order m/(log N)^2 free dates. No value of the remaining canonical scalar."
+    },
+    "mathematics/fixed-map/native_full_pin_nonlinear_polynomial_force_calendars_and_logarithmic_misses.md": {
+      "claim": "BGS-TRACE-2108",
+      "source_sha256": "2c2798b7fd46a2f279016873904f7a1091329ab4a7b17c63f4a52f6468f0c3a5",
+      "author": "primitive_force",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_native_full_pin_polynomial_calendars.py",
+          "sha256": "da0c22b51d05d1e2de6e7bbccff0903eb1a4430236ae75f962ad71f610c845f9"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_complete_calendar_independent.py",
+          "sha256": "7e90f4fa75307d5d5acae5d2fdc37a372e9032890cf359f3b1cff07280a7fd60",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "independent_frontier",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/audit/review-nonlinear-force-calendar-entire-pin.md",
+          "sha256": "2917600a1c21a7e2dd80bb12bfc132cb8c3bdce347cbbdd09f4e6d8fc0a840b7"
+        },
+        {
+          "reviewer": "coherent_gap",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/coherent/independent_nonlinear_polynomial_force_calendars_review.md",
+          "sha256": "c73eb40987087736e5c55787a0dcf3895dfe8ecbd6938c41cd449a05399978ee"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/NativePolynomialForceCalendarFinite.lean",
+          "sha256": "d5f340b202792db5c0a216dad5da395f78a8bddf5459108fca638161448afcea"
+        }
+      ],
+      "internal_premise_notes": [
+        "BGS-TRACE-478",
+        "BGS-TRACE-495",
+        "BGS-TRACE-2107 finite native conic estimates; trace criterion for completed d-fibres"
+      ],
+      "boundary": "a87fca6c finite conic control, TRACE478/495. Directed state-dependent successor calendars of size N^1e-12 and order m/log N misses cover complete difference subtotals and their kernel-saturated full force fibres. No arbitrary future-dependent masks or full residual evaluation."
+    },
+    "mathematics/fixed-map/native_zero_force_full_position_tv_and_single_offset_selection.md": {
+      "claim": "BGS-TRACE-2109",
+      "source_sha256": "0f82d9ae38e8b67a80ec4543e3e3c385bfe5682aeaf55ecd471b132f9bcc9545",
+      "author": "spectral_breakthrough",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_native_raw_ward_and_zero_force_independent_paths.py",
+          "sha256": "da5b1816dc74919bdcef49da796c2eea709dfcde8e5ca44fbbfa3664090cb81a"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_zero_fibre_and_force_clt_independent.py",
+          "sha256": "5cd9105002d53b7df13e29b2d56e829f26b46ebaf876a09c376491c19ed5a2a0",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "coherent_gap",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/coherent/independent_single_offset_hj_readout_audit.md",
+          "sha256": "1120beac037a665d3395811a0982f3ab21949cea45aba9a5d31bf92153ccef85"
+        },
+        {
+          "reviewer": "root_critical",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/critical/independent_zero_force_single_offset_review.md",
+          "sha256": "07e97171b878e0d01973fd1ac1a4be508e7a7258ed51c2e46b0008cb96012add"
+        },
+        {
+          "reviewer": "independent_frontier",
+          "path": "evidence/research/neumann_20261228_frontier_wave_5/reviews/audit/review-low-force-record-and-gaussian-field.md",
+          "sha256": "d4008aceee5f1a6cf83fce77b6399110eeb254ae441bf072613d1c9d7ed42d13"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/NativeZeroForcePositionFinite.lean",
+          "sha256": "ffeef3b662c5cd47998d89638ae7c82ba75dec6d0cfdf788751ff476f8b26545"
+        }
+      ],
+      "internal_premise_notes": [
+        "BGS-FM-021",
+        "BGS-TRACE-2099 for the full marked observation",
+        "exact_amplitude §§1–3,(25)",
+        "fixed_power_plane_comb_flatness §3"
+      ],
+      "boundary": "True logarithmically blurred full raw position data; nonzero homogeneous offsets suppressed, and at most one unresolved offset per exact fixed force. A per-fibre bound cannot be summed over exponentially many fibres. Fixed-map phase/comb formulas and prior complete blurred Ward 2099."
+    }
+  }
+}

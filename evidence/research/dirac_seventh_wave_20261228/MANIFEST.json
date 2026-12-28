@@ -1,0 +1,198 @@
+{
+  "schema": "bgs-dirac-scoped-packet-v1",
+  "base_commit": "71936b9975e8ad0022d1c9bd520b57833175a042",
+  "date": "2026-12-28",
+  "claim_ids": [
+    "BGS-TRACE-2033",
+    "BGS-TRACE-2034",
+    "BGS-TRACE-2035",
+    "BGS-TRACE-2036"
+  ],
+  "scope": "New mathematical notes + scoped independent analytic/finite kernel checks, full BGS and full integrated CI separately",
+  "files": [
+    {
+      "path": "computations/verification/audit_2033_polylog_frame_independent.py",
+      "sha256": "40b6680d5ed6730cd77c2afea482bbbb5cb0828ff4a0f8d44620040ad0103af2"
+    },
+    {
+      "path": "computations/verification/audit_2036_resonances_independent.py",
+      "sha256": "7999d9bb130254f412c418ab6bc1dad505575ec71fcd7115959626ab654bd133"
+    },
+    {
+      "path": "computations/verification/audit_critical_induced_sections_independent.py",
+      "sha256": "90890ccd174529f0347e48a26ce3a0d21df11ab9598f02fca22ff669d06c614b"
+    },
+    {
+      "path": "computations/verification/audit_native_krylov_covariance_independent.py",
+      "sha256": "44062163f7508b7f8eff8699f77353a95f9563109295de8c7bcf4197d05078ed"
+    },
+    {
+      "path": "computations/verification/verify_krylov_audit.py",
+      "sha256": "73cd9e5cd324d4be64f04c3eacced4bc0d912b8d7e8fe97ff1149a5c1b429355"
+    },
+    {
+      "path": "computations/verification/verify_native_closed_pulse_krylov_covariance.py",
+      "sha256": "63137c027fb22539168930864bff7a236c3f699f36c851fc807a346462633bbf"
+    },
+    {
+      "path": "computations/verification/verify_native_critical_jet_induced_limit.py",
+      "sha256": "9055a73b1ec48bdfc039ef8856c27547ac265bb7d8b1a5a19020ecacf8b754bd"
+    },
+    {
+      "path": "computations/verification/verify_native_polylog_cross_block_spectrum.py",
+      "sha256": "25ed84786a4e10e7f8a075aeb9b20e3965af3b8b38b1cfac1dc7ce59f3b36d0d"
+    },
+    {
+      "path": "computations/verification/verify_native_short_clock_phase_krylov.py",
+      "sha256": "c82d69dcafc0fade1e477fcf7df46b8739c72987a1404ce76480f34132d4bd73"
+    },
+    {
+      "path": "computations/verification/verify_polylog_audit.py",
+      "sha256": "5f4e1c67ee50ac78566e079c7843c555dc3918a5b71c254f71b2ba683969d57a"
+    },
+    {
+      "path": "computations/verification/verify_polylog_frame_independent_cli.py",
+      "sha256": "2dc6b7460e476951da12a2f693803a0c5442c981233bc0e0752ad6b5a5336b37"
+    },
+    {
+      "path": "computations/verification/verify_reversible_one_port_complex_resonance_law.py",
+      "sha256": "d3b858ddd444107451a73eeb7330eac2b8d93e2b6cf0e8f224adddfcaa919ce0"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/README.md",
+      "sha256": "7a3577c0d2828e4497c02a9a174a9b826a3c798c64bc1e6f8b08e2d6500af3dd"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-audit_2033_polylog_frame_independent-replay.txt",
+      "sha256": "02356f7b153b1e4fb7e633b2d01019f2091113921a9ff215c15865f5730790cc"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-independent-review.md",
+      "sha256": "72270a410fd78b567ed18fd356b11883eafcb9411ccccc4f915f2c27675849f4"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-lean-replay.txt",
+      "sha256": "f38c9831eb5adaab9556221a1a4a863880cbada7020ce5034fdd7cd4a115c1a4"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-python-replay.txt",
+      "sha256": "9b47703f3d5d73e74c53923607ec916af33697bab39d834480f9a21a0f458b91"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-verify_polylog_audit-replay.txt",
+      "sha256": "be30f9e8e56b78a559e4929979456e20b322c34673eabffae7c5cc5e160927e9"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-verify_polylog_frame_independent_cli-replay.txt",
+      "sha256": "bb7c8b23c11d9d0aec80fd5b304e97c621bd96ec5278b613cf62064e3faa0ef5"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2034-audit_critical_induced_sections_independent-replay.txt",
+      "sha256": "2f8267df7abdb9e74379afcb0cb8c9df053e9e75fadbd12578c0ec9dc02faf03"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2034-independent-review.md",
+      "sha256": "8261166a2fc2be935b81f77708a261bb733b160aedfdab160ddac5cde3b666ed"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2034-lean-replay.txt",
+      "sha256": "e1ec9fcfc90d4748942d645b49a255eaa028f4083a55870619f886a08f6ec699"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2034-python-replay.txt",
+      "sha256": "4f7844aa6c29e5555a4384d02c7b449fb7b1c0cbc0cf640afad4ab2130497e21"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-NativeClosedPulseKrylovCovarianceFinite-lean-replay.txt",
+      "sha256": "8ef7f0186b55f1d828415520088238d221a56e1dfd9ce608db65d0dca8637141"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-audit_native_krylov_covariance_independent-replay.txt",
+      "sha256": "c9c0a60f3441467b259bfa1fd72ac3585adfdb094aee0cecc032ec0835b44558"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-independent-review.md",
+      "sha256": "f1652acd6503c657265db742d52fdf45f6297d9b58ade234d18e977b75554191"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-lean-replay.txt",
+      "sha256": "ede952a654c0ea8d596e3e4e94110efc81a636aec0e34b138c9aafac1bb819e7"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-python-replay.txt",
+      "sha256": "5ac4677241c920443c9b21396bf8797715bb0e2e7173642f2a7b8f67022936ac"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-verify_krylov_audit-replay.txt",
+      "sha256": "86251b313c9acfb2204c4b29976e59602e3289c1d9c0c89b29cabd607526e98e"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-verify_native_closed_pulse_krylov_covariance-replay.txt",
+      "sha256": "76ad937ae8e0e1966d537a7ec572540fb978fabb6992d9ddee0a94042ac1669e"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-audit_2036_resonances_independent-replay.txt",
+      "sha256": "99014dc02adeb55b9a971ee91a877d741884f32aadb9377cafc00adb07c34c84"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-independent-review.md",
+      "sha256": "61b911b70ac6b1b42e099f5c7e74cc8db61235f723e1d66f5fd51f4a6b15e0cb"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-lean-replay.txt",
+      "sha256": "4c079f04f666903255d7976586f8552a50d45e8579c7af77b366e8ad3bdbea73"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-python-replay.txt",
+      "sha256": "cc7d79413c4b10396f41f2497c3d657794d90edea3d274c9de3fe1d0fbf27e0f"
+    },
+    {
+      "path": "evidence/research/dirac_seventh_wave_20261228/metadata_reconciliation.md",
+      "sha256": "151798c96b27f15eda949e1dae7c3b9de26385c603486f364fffbd32386cf55c"
+    },
+    {
+      "path": "formalization/Bgs/NativeClosedPulseKrylovCovarianceFinite.lean",
+      "sha256": "970cda8299521932b48e9457504dc6ac912cff08939ed15d2dd0bd1228fec561"
+    },
+    {
+      "path": "formalization/Bgs/NativeCriticalJetInducedFinite.lean",
+      "sha256": "8ec54927bc5d4c2adec76516599a7aba84551811837f588ca1ec086bcd9310c0"
+    },
+    {
+      "path": "formalization/Bgs/NativePolylogCrossBlockSpectrumFinite.lean",
+      "sha256": "8ed2ada095666befde2daa625ecd7fe0b5f040e68744ddd73efc48846457c43a"
+    },
+    {
+      "path": "formalization/Bgs/NativeShortClockPhaseKrylovFinite.lean",
+      "sha256": "b4d6e56296636e26b4180c93f29b2084ea4c707034d1f22e8936f475b0f6413c"
+    },
+    {
+      "path": "formalization/Bgs/ReversibleOnePortResonanceFinite.lean",
+      "sha256": "36adb3912180d027d12c3980ad433c7fa4bbb0651b011db77e3d0693493fb3d7"
+    },
+    {
+      "path": "mathematics/fixed-map/native_closed_pulse_krylov_upper_covariance.md",
+      "sha256": "c631b2c85b40997e552c1943df837697f92ef858ae6cc3a83daa106b2b33bc5d"
+    },
+    {
+      "path": "mathematics/fixed-map/native_critical_jet_induced_symbol_strong_limit.md",
+      "sha256": "88cb1d81392e856b18444195331ebc56615ec2eb5b1e8e37ddbaf687c09f7e77"
+    },
+    {
+      "path": "mathematics/fixed-map/native_polylog_cross_block_all_spectrum_recovery.md",
+      "sha256": "bd29a1e4b0e5dbe685d70a42f32006d6047ff65db690dd3521f325de8a13aad0"
+    },
+    {
+      "path": "mathematics/fixed-map/native_reversible_one_port_complex_resonance_law.md",
+      "sha256": "ed83f0777891ed77886554c9901485860dc60e9642793f041cc05f2bde2ce904"
+    },
+    {
+      "path": "mathematics/fixed-map/native_short_clock_phase_krylov_spectral_recovery.md",
+      "sha256": "5c74a77a237b3483f274c818b8810603d3b7b01024bc5c6fe3e95be2a6e97f90"
+    },
+    {
+      "path": "mathematics/fixed-map/resonance_width_marginal_counterexample.md",
+      "sha256": "ab95e5e83066adfe70e4ab613c00c2dc129709ad8da57dc0ce5fe96c877f5c92"
+    }
+  ]
+}

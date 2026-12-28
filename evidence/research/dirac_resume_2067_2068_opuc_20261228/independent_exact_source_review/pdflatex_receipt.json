@@ -1,0 +1,69 @@
+{
+  "checkout_clean": true,
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "exact_final_commit_input_match": true,
+  "exact_independent_replay_json_sha256": {
+    "independent-all-k-duality.json": "df4fc4139d84dc0d358bc7d9f717ffdb4325678c90a735bd0d2059124c754b71",
+    "independent-even-cb.json": "5db135d6158c20fd0ad982435030929327f634f3587da29ce43966427e8a226c",
+    "independent-opuc-checks.json": "1ba62e08aa9d67c470e13df36abf2b2725ca248ae1c354cc1e1f00d5119b190f"
+  },
+  "final_latex_log_sha256": "966cba8554ab8285b7ef3814b86fe91b812e02f3c10acd0c45a60c2db0504ca6",
+  "forbidden_warnings": [],
+  "git_commit": "36c7fbd7047dd00f46ee559849d019e35e094135",
+  "git_parent": "6371451a407cd6239f3f59e79ec857ea8c892c5b",
+  "git_tree": "8916d1eb2ea78067d32f8ba3bd621e2615dec752",
+  "other_whole_tree_assertion_gate": "separate, not re-executed by this reviewer; no inference of completion",
+  "pages": 4192,
+  "passes": [
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=<separate-output-directory>",
+        "BGS_unified.tex"
+      ],
+      "log_sha256": "01f60bd05a5bad12a0e60797892fb385ac680f84254f6ee202988ca1af552d9b",
+      "pages": 4169,
+      "pass": 1,
+      "return_code": 0
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=<separate-output-directory>",
+        "BGS_unified.tex"
+      ],
+      "log_sha256": "69008cb6e40d95cac421ff0dd8cf614b75e96ff9732dba53c34cf8dafd2a7912",
+      "pages": 4192,
+      "pass": 2,
+      "return_code": 0
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=<separate-output-directory>",
+        "BGS_unified.tex"
+      ],
+      "log_sha256": "cc2de6d799e778c8b8dbaaaf9fd6b14ba0cd0ebd84872cef05969640a43bcd1d",
+      "pages": 4192,
+      "pass": 3,
+      "return_code": 0
+    }
+  ],
+  "pdf_bytes": 24539830,
+  "pdf_sha256": "6ae53bcb4129a53fb53d2298f21bc8398449429bae5311b575814e9bb652a9b3",
+  "raw_local_receipt_sha256": "0e11ea9d5cf4529716ab978df58739291317663dcfc88170e28465a10e7a74ba",
+  "redactions": "Only private absolute output-directory path replaced; remote exact source commit added. Raw PDF and full TeX logs excluded; observed hashes recorded.",
+  "remote_source_commit": "4c74b3507b456ad5ed916cc9502c7134c4058715",
+  "review_type": "independent exact final Git source match; three direct authoritative pdflatex passes without artificial local wrapper timeout; original warning predicate unchanged; not hosted CI",
+  "source_count": 126,
+  "source_sha_manifest_sha256": "4e10b26aec67dc379f55ae8a1a66788e9240e5230a41ad269ab3ec1634339e96",
+  "sources_unchanged": true,
+  "static_review_sha256": "7f8514e2fc0d2df471141f7b106915fa0731dbbf531fd523290c3fa086bc3219",
+  "status": "PASS"
+}

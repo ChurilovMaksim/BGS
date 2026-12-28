@@ -1,0 +1,27 @@
+Independent finite correction replay in isolated reconciled tree. These files are dated evidence only, not active aggregate verifier/Lean declarations.
+Command: python -B  verify_trace1970_fejer_prefix_correction.py
+Exit: 0
+{"inclusive_half_band_weights": 131583, "late_spike_and_negative_sign_controls": 8, "prefix_budgets": 300, "scope": "finite controls only; no native prefix estimate or Abel asymptotic proved", "shifted_Fejer_coefficients": 5400, "uniform_integer_blocks": 5400}
+
+
+Command: python -B -O verify_trace1970_fejer_prefix_correction.py
+Exit: 1
+
+Traceback (most recent call last):
+  File "/tmp/bgs-reconcile-worktree-final/evidence/research/dirac_trace1970_prefix_correction_20261228/verify_trace1970_fejer_prefix_correction.py", line 9, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+Command: python -B -OO verify_trace1970_fejer_prefix_correction.py
+Exit: 1
+
+Traceback (most recent call last):
+  File "/tmp/bgs-reconcile-worktree-final/evidence/research/dirac_trace1970_prefix_correction_20261228/verify_trace1970_fejer_prefix_correction.py", line 9, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+PYTHONOPTIMIZE=1 refusal: exit 1
+Traceback (most recent call last):
+  File "/tmp/bgs-reconcile-worktree-final/evidence/research/dirac_trace1970_prefix_correction_20261228/verify_trace1970_fejer_prefix_correction.py", line 9, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.

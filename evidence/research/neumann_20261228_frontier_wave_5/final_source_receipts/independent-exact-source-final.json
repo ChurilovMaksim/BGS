@@ -1,0 +1,225 @@
+{
+  "tree": "b50fe2e07cd18a4c6bc6ab3c94a64a3e753fbffb",
+  "base": "fd9e172878ef80541ee4a417c174399c5d057c35",
+  "strict_pdf": {
+    "pages": 4381,
+    "bytes": 25800566,
+    "sha256": "d7c8b01f0a6d5749d0b07e86b3a80b727db9e0adb8e49b2e070183c3d2033066",
+    "source_count": 126,
+    "passes": 3,
+    "forbidden_warnings": []
+  },
+  "source_notes": 6,
+  "registered_claims": [
+    "BGS-TRACE-2105",
+    "BGS-TRACE-2106",
+    "BGS-TRACE-2107",
+    "BGS-TRACE-2108",
+    "BGS-TRACE-2109"
+  ],
+  "official_raw_tex_record_sha256": "7e44575cb19fc6e0e8e6292facd19d7d87c51c3b843a9cf48e4b37edfc07baf1",
+  "exact_cold_sha256": "89724923451f0f0023031ded08d9d4e7b15f71806d9f63402c2c70e8e467e8d7",
+  "whole_repository_assertion_policy_result": {
+    "gate": "assertion",
+    "argv": [
+      "computations/maintenance/assertion_policy.py"
+    ],
+    "status": "PASS",
+    "exit": 0,
+    "sec": 146.03
+  },
+  "all_19_local_gate_results": [
+    {
+      "gate": "assertion",
+      "argv": [
+        "computations/maintenance/assertion_policy.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 146.03
+    },
+    {
+      "gate": "bibliography",
+      "argv": [
+        "computations/verification/bibliographic_metadata_audit.py",
+        "--self-test"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 3.66
+    },
+    {
+      "gate": "frozen-compile",
+      "argv": [
+        "computations/maintenance/frozen_packets.py",
+        "--compile-check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 9.12
+    },
+    {
+      "gate": "frozen",
+      "argv": [
+        "computations/maintenance/frozen_packets.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.06
+    },
+    {
+      "gate": "legacy-history",
+      "argv": [
+        "computations/verification/legacy_audit_coverage.py",
+        "--check-reviewed"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.71
+    },
+    {
+      "gate": "render_appendix_a",
+      "argv": [
+        "computations/maintenance/render_appendix_a.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 9.25
+    },
+    {
+      "gate": "render_bibliography",
+      "argv": [
+        "computations/maintenance/render_bibliography.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.06
+    },
+    {
+      "gate": "render_claim_registry",
+      "argv": [
+        "computations/maintenance/render_claim_registry.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.16
+    },
+    {
+      "gate": "render_errata",
+      "argv": [
+        "computations/maintenance/render_errata.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.05
+    },
+    {
+      "gate": "render_manuscript_scope",
+      "argv": [
+        "computations/maintenance/render_manuscript_scope.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 12.95
+    },
+    {
+      "gate": "render_research_views",
+      "argv": [
+        "computations/maintenance/render_research_views.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.58
+    },
+    {
+      "gate": "render_results",
+      "argv": [
+        "computations/maintenance/render_results.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 2.8
+    },
+    {
+      "gate": "render_status",
+      "argv": [
+        "computations/maintenance/render_status.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 3.92
+    },
+    {
+      "gate": "repository",
+      "argv": [
+        "computations/verification/repository_audit.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 8.94
+    },
+    {
+      "gate": "scientific",
+      "argv": [
+        "computations/verification/scientific_registry_audit.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 7.48
+    },
+    {
+      "gate": "text",
+      "argv": [
+        "computations/verification/text_control_audit.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 8.09
+    },
+    {
+      "gate": "two-external-epoch-mutants",
+      "argv": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "computations/maintenance/tests",
+        "-p",
+        "test_external_epoch_preservation.py",
+        "-q"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.47
+    },
+    {
+      "gate": "wave2_integration_audit",
+      "argv": [
+        "computations/verification/wave2_integration_audit.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.18
+    },
+    {
+      "gate": "wave3_integration_audit",
+      "argv": [
+        "computations/verification/wave3_integration_audit.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.12
+    }
+  ],
+  "unique_maintained_finite_verifiers": 17,
+  "whole_maintenance_unittest_scope": "Separate slow suite, see its own outcome; not implied by the nineteen published local gate receipts."
+}

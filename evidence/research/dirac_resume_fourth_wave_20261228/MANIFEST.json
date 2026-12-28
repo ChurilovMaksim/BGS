@@ -1,0 +1,134 @@
+{
+  "schema": "bgs-dirac-scoped-packet-v1",
+  "base_commit": "23345731be9c7f2cd6b5b28141557ece5a656d21",
+  "date": "2026-12-28",
+  "claim_ids": [
+    "BGS-TRACE-2052",
+    "BGS-TRACE-2053",
+    "BGS-TRACE-2054",
+    "BGS-TRACE-2055"
+  ],
+  "scope": "New mathematical notes + scoped independent analytic/finite kernel checks, full BGS and full integrated CI separately",
+  "files": [
+    {
+      "path": "computations/verification/verify_2055_independent_highdim_bridge.py",
+      "sha256": "18f4dd2012af0c87e405054bc6358d46d82ec4b7055bd8589595973b7381df07"
+    },
+    {
+      "path": "computations/verification/verify_bounded_cardinality_macro_pairing.py",
+      "sha256": "f92ea3bc0c4ed34fe42e843c79e18c239c795f12619137d4f3e813b95315ba98"
+    },
+    {
+      "path": "computations/verification/verify_coherent_unit_rescue.py",
+      "sha256": "0d032b909031db148589c352ef86555667a14d21e4785db69dd7aeecc1cfbd58"
+    },
+    {
+      "path": "computations/verification/verify_general_symplectic_torus_exact_character_gap.py",
+      "sha256": "b03ed404940a2dbd285661f93014f680e7803d58417eff4d776f9386a4c80296"
+    },
+    {
+      "path": "computations/verification/verify_native_mixed_tape_exact_character_gap.py",
+      "sha256": "23ff008dd7d424a2f23d792470f10c32ae1b30d011f7c623191d350a52945400"
+    },
+    {
+      "path": "computations/verification/verify_native_one_axis_gap_and_closed_bridge.py",
+      "sha256": "8436213a16e912c2b0cb1593917d2ded8d2d054119a53f8e45b7e5933d680acc"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/README.md",
+      "sha256": "967518e4825b8886976e4135ceb455002f50a3d081e4989f12ed3b27b6a778f8"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2052-independent-review.md",
+      "sha256": "ff663bbd3996d13463926ed1a0339e3d72218d91c84ff3bd38ae140aa6db562b"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2052-lean-replay.txt",
+      "sha256": "875935535860f4b43906e29bc5e3d9534b99b75aa23bd89d0d1e5085b7290f9b"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2052-python-replay.txt",
+      "sha256": "6a4a3e79725b487663cb28331724a0cc414ca7c5f81f1f4cee754a37c8cca4c3"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2053-independent-review.md",
+      "sha256": "bb045db534c85f1b98ab55c4149a5536279ad1c2b347be7715dfaccd0969cffd"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2053-lean-replay.txt",
+      "sha256": "11fa0f518179e74d9a3a937dde4c28f64f01599554ee995ed913fab13243d3cc"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2053-python-replay.txt",
+      "sha256": "a56f214a0512f6fdf7a14460b3848a12eb861a10d064067382443b8930db73db"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2054-independent-review.md",
+      "sha256": "dbfb0a3bb17dbac135a04b697b64f74f45a77ede5669ffecd3435bda129ec21b"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2054-lean-replay.txt",
+      "sha256": "32e605657e9ded56b1f8bed730755bee2a3ef780eb7b1bcec27ed4d2eab3deda"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2054-python-replay.txt",
+      "sha256": "5c607c0eea45db669ebbf3993963660a70a830ed729afb29b6b534060fee2d94"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2054-verify_coherent_unit_rescue-replay.txt",
+      "sha256": "82f015fb479d8bd22130e96b5bcc5d11b3919faceee24b9fefb34814587c67cd"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2055-independent-review.md",
+      "sha256": "be69eea4295ae5cefcd11729b22974b371404ab2afaf23df980bee1ab56e0f00"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2055-lean-replay.txt",
+      "sha256": "eef52bab06e175bcde3ea89709857d6711000d06113397080845443584da86df"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2055-python-replay.txt",
+      "sha256": "e61a8235eea17c4377cdfa3e9f40b9548d207d15867fe4e1967963d7ba4a0a9b"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/bgs-trace-2055-verify_2055_independent_highdim_bridge-replay.txt",
+      "sha256": "470bf7ada98e37c11de84a0e3f94cc4015794b737615a14b3712ada1416e3d14"
+    },
+    {
+      "path": "evidence/research/dirac_resume_fourth_wave_20261228/metadata_reconciliation.md",
+      "sha256": "a469e4d62c3ca46ce710609b4b19f076af4f6b3e7d45b60e897cd31bcc46f0f7"
+    },
+    {
+      "path": "formalization/Bgs/GeneralSymplecticTorusGapFinite.lean",
+      "sha256": "6bfecb1d8a84541fb9cc4ace21ede47dde997bb3b093ff99a7bad26951540d89"
+    },
+    {
+      "path": "formalization/Bgs/NativeBoundedCardinalityMacroFinite.lean",
+      "sha256": "31454548f415b9d2bd697811508000027ebbfe24f583b34a3796df3a437ee247"
+    },
+    {
+      "path": "formalization/Bgs/NativeMixedTapeCharacterGapFinite.lean",
+      "sha256": "1cf7f9341dc32844fbdd68bcc4d0402d1227b293e7c81a57e8dc7690682637ff"
+    },
+    {
+      "path": "formalization/Bgs/NativeOneAxisGapCalendarFinite.lean",
+      "sha256": "36b8a3378780a187929b5d0d465d6d9315c4f88cf48562f73eb0792e66bdc518"
+    },
+    {
+      "path": "mathematics/fixed-map/general_symplectic_torus_exact_character_gap.md",
+      "sha256": "7b3bd718a35fdb42596173b367228ad10e1d171d3ef1df8e494a88b28ed920cb"
+    },
+    {
+      "path": "mathematics/fixed-map/native_bounded_cardinality_coherent_character_macro_pairing.md",
+      "sha256": "8a23b6f12c164607a28973fef16651581577e6847cfe741c32753c4696524273"
+    },
+    {
+      "path": "mathematics/fixed-map/native_mixed_tape_exact_character_uniform_quantum_gap.md",
+      "sha256": "8ac6d525d04e1c82c4e2d728e29b529904b38ab2b4b0cdab59c6a424f6991f92"
+    },
+    {
+      "path": "mathematics/fixed-map/native_one_axis_quantum_character_uniform_gap_and_logarithmic_bridge.md",
+      "sha256": "ef4f9167b9514ba55362b5400d61d50d52faa74f5162fa73de234bc36b63202c"
+    }
+  ]
+}

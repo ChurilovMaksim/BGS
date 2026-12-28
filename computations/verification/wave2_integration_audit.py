@@ -153,12 +153,26 @@ def check_external_epoch(root, epoch):
              'EXT-NISSIM-2026-WEINGARTEN',
              'EXT-SCHENSTED-1961-LDS',
              'EXT-ZEHNDER-2019-TORUS-FP',
-             'EXT-ADLER-1996', 'EXT-LYONS-2014-DPP-NA', 'EXT-ALGOET-COVER-1988-BREIMAN-AEP', 'EXT-MCSWIGGEN-2021-UNITARY-HCIZ', 'EXT-UELTSCHI-2004-KP'}
+             'EXT-ADLER-1996', 'EXT-LYONS-2014-DPP-NA', 'EXT-ALGOET-COVER-1988-BREIMAN-AEP', 'EXT-MCSWIGGEN-2021-UNITARY-HCIZ', 'EXT-UELTSCHI-2004-KP',
+             'EXT-COLLINS-SNIADY-2004-UNITARY-WG', 'EXT-BOWEN-1975-GIBBS-ANOSOV', 'EXT-LEDRAPPIER-YOUNG-1985-DIMENSION', 'EXT-BARREIRA-PESIN-SCHMELING-1999', 'EXT-ZEILBERGER-ZUDILIN-2020-PI-IRRATIONALITY',
+             'EXT-TIKHOMIROV-2018-COVARIANCE',
+             'EXT-CHHAIBI-NAJNUDEL-2026-CIRCULAR-GMC',
+             'EXT-BERTACCO-2023-SUBCRITICAL-GMC',
+             'EXT-BUFETOV-2019-EXCESS', 'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS'}
     declared=extension.get('added_ids',[])
     require(len(declared)==len(allowed) and set(declared)==allowed,
             'external extension requires explicit epoch review')
     require(len(active)==len(rows) and set(active)==set(old)|allowed,
             'duplicate or undeclared external dependency')
+    # Pin the complete newly admitted theorem application contracts, not only their IDs.
+    # The mutable cache pointer is provenance, as for the historical contracts.
+    for key, wanted in {
+        'EXT-BUFETOV-2019-EXCESS': 'd962df5b067145847871982c1037eeda6aceea7f55d43f9bf83f9b213f41f625',
+        'EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS': '549b238f02a1f267b98b6a8ebe08ff9e234d9c23857ca5f3433743cc2ab27730',
+    }.items():
+        rec={name:value for name,value in active[key].items() if name!='metadata_audit'}
+        raw=json.dumps(rec,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode('utf-8')
+        require(hashlib.sha256(raw).hexdigest()==wanted,'newly admitted Paley-Wiener contract differs: '+key)
     amended={}
     for row in external_amendments(root):
         require(isinstance(row,dict) and

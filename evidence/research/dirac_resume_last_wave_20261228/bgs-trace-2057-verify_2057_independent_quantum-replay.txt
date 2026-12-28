@@ -1,0 +1,15 @@
+Command: python -B computations/verification/verify_2057_independent_quantum.py
+Source SHA256: f90feee4fe9b8bd8826a89293a9f541b5abd64e46c573184c325c65851b06a0a
+Python: 3.13.5
+Exit: 0
+PASS raw native N=3, clock=3: 729 complete calendars, signed tensor convolution, Fourier marks and Parseval.
+PASS raw native N=5, clock=2: 625 complete calendars, signed tensor convolution, Fourier marks and Parseval.
+PASS actual signed two-leg antiperiodic seam at N=5, wrong endpoint kills exactly and scalar appears only zero calendar.
+Scope: true signed finite identities, not the remaining broad coherent asymptotics.
+PASS all 27 single-body calendars and offsets N=3, clock=3; exact scalar trace and fourth-power calibration.
+PASS all 25 single-body calendars and offsets N=5, clock=2; exact scalar trace and fourth-power calibration.
+PASS all 343 single-body calendars and offsets N=7, clock=3; exact scalar trace and fourth-power calibration.
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1
