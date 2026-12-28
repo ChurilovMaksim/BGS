@@ -76,6 +76,11 @@ finite row certificates and original sorting correctness. All three
 public propositions are unchanged; the distinct coupled count retains
 its disclosed native trust. This remains a finite design certificate.
 
+The [cycle-seventeen torus freeness proof](../record/audits/editorial_review_cycle17_20261228/lean_gate/torus-free-action-kernel-receipt.json)
+replaces one native evaluation by two explicit eigen-linear forms modulo 199.
+All six original propositions are retained; two other finite count propositions
+still have their disclosed native evaluation trust boundary.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)

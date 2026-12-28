@@ -101065,57 +101065,85 @@ This uniform weak angular comparison is valid even when \(\operatorname{Tr}V=0\)
 \setlength{\emergencystretch}{6em}
 \section{Actual all-clock charged mixed channel suppression in normalized Hilbert--Schmidt norm after uniform deck marking}\label{bgs-1815-companion-native-compatible-charged-hilbert-schmidt-companion-actual-all-clock-charged-mixed-channel-suppression-in-normalized-hilbertschmidt-norm-after-uniform-deck-marking}
 
-\textbf{Companion to BGS-TRACE-1815.} All-m finite N arbitrary real strength, scalar-charge k nonzero homogeneous marked representation moments, optional scalar/conjugation-invariant bounded G; normalized HS upper C\textbar\textbar G\textbar\textbar\ensuremath{\infty}p\^{}\{2v\_p(k)\} log\ensuremath{{}^2}(2N)/N canonical, no logs even, Schatten via interpolation. No balanced/per-fibre full operator norm/pin law.
+\textbf{Companion to BGS-TRACE-1815.} For all clocks and finite \(N\), at arbitrary real strength, every homogeneous unitary representation of nonzero scalar charge \(k\) has a normalized Hilbert--Schmidt marked-moment bound
+\(C\|G\|_\infty p^{2v_p(k)}\log^2(2N)/N\) in canonical gauge, without the logarithms in even gauge. Here \(G\) is any bounded scalar- and conjugation-invariant weight; normalized Schatten estimates follow by interpolation. No balanced or per-fibre ordinary operator-norm estimate or pinned law is asserted.
 
-\textbf{Separate prospective companion to the exact scalar-deck theorem} \nolinkurl{native-compatible-exact-scalar-deck-symmetry-revised.md} SHA256 \texttt{\nolinkurl{90b994dee28a68f725b8284568022d591927a2ab650ca8bac6804b0d0affb867}}. All its full ordinary matrix covariance and arithmetic inputs are retained. Unlike its scalar-conjugation-invariant charged phase observables, this is a bound on the \textbf{full expectation matrix of any ordinary homogeneous unitary representation} in the explicitly chosen return gauge. It applies at arbitrary real \ensuremath{\beta} including literal \ensuremath{\beta}=N\ensuremath{\tau} and all compatible clocks, after uniformly marking all decks; it is not a full operator-norm or relative-entry growing-degree bound and not an unaveraged pin result.
+Retain the full ordinary matrix covariance and arithmetic inputs of the exact scalar-deck theorem. Unlike its scalar- and conjugation-invariant charged phase observables, this is a bound on the full expectation matrix of any ordinary homogeneous unitary representation in the specified return gauge. It applies at arbitrary real \(\beta\), including literal \(\beta=N\tau\), and all compatible clocks after uniformly marking all decks; it is not a full operator-norm or relative-entry growing-degree bound or an unaveraged pin result.
 
 \subsection{1. Statement}\label{bgs-1815-companion-native-compatible-charged-hilbert-schmidt-companion-statement}
 
-Let \ensuremath{\rho}:U(N)\ensuremath{\to}U(H) be any finite-dimensional unitary representation (dimension may depend on N), homogeneous scalar charge k\ensuremath{\in}Z\{0\}, meaning \ensuremath{\rho}(e\^{}\{i\ensuremath{\theta}\}I)=e\^{}\{ik\ensuremath{\theta}\}I\_H. For example \ensuremath{\rho}\_\{p,q\}(V)=V\^{}\{\ensuremath{\otimes}p\}\ensuremath{\otimes}bar V\^{}\{\ensuremath{\otimes}q\} with k=p\ensuremath{-}q\ensuremath{\ne}0. Write D=dim H, and normalized Schatten norms \textbar\textbar A\textbar\textbar\_\{r,norm\}=(D\^{}-1 Tr\textbar A\textbar\^{}r)\^{}\{1/r\}. Let V be the actual sampled return B\_m(x)W\_Jh with h uniform all deck residues and x uniform F\_h. For bounded scalar/conjugation-invariant G(V), set M\_G=E{[}G(V)\ensuremath{\rho}(V){]}. Put t=v\_41(k). Then
-
-\textbf{\textbar\textbar M\_G\textbar\textbar\_\{2,norm\}\ensuremath{\le}C\textbar\textbar G\textbar\textbar\ensuremath{\infty} 41\^{}\{2t\}(log(2N))\ensuremath{{}^2}/N} (1)
-
-in the canonical integer gauge and the same without log\ensuremath{{}^2} in the even integer gauge, uniformly all m\ensuremath{\ge}1 and real \ensuremath{\beta}, with no representation dimension factor. For r\ensuremath{\ge}2, interpolation with \textbar\textbar M\_G\textbar\textbar\ensuremath{\le}\textbar\textbar G\textbar\textbar\ensuremath{\infty} gives normalized Schatten-r bound
-
-\textbar\textbar M\_G\textbar\textbar\_\{r,norm\}\ensuremath{\le}C\_r\textbar\textbar G\textbar\textbar\ensuremath{\infty} (41\^{}\{2t\}(log(2N))\ensuremath{{}^2}/N)\^{}\{2/r\}, (2)
-
-again remove logs in even gauge. When bound exceeds trivial \textbar\textbar G\textbar\textbar\ensuremath{\infty} just use that trivial bound. In particular for fixed nonzero charge k this yields normalized HS vanishing uniformly, even a growing representation dimension. It does not imply raw ordinary operator norm decay for arbitrary growing representations, or control charge-zero balanced moments; the previously reviewed weak triangular charged theorem is stronger in ordinary op norm in its different strength/deck corridor. For the defining representation D=N, (1) does imply ordinary operator-norm mean \ensuremath{\le}C \textbar\textbar G\textbar\textbar\ensuremath{\infty} log\ensuremath{{}^2}(2N)/\ensuremath{\surd}N all clocks at fixed physical \ensuremath{\tau}, after uniform deck marking. No arbitrary point-dependent phase gauge or pin statement.
+Let \(\rho:U(N)\to U(\mathcal H)\) be a finite-dimensional unitary representation, whose dimension may depend on \(N\), of homogeneous scalar charge \(k\in\mathbb Z\setminus\{0\}\):
+\[
+\rho(e^{i\theta}I)=e^{ik\theta}I_{\mathcal H}.
+\]
+For example, \(\rho_{a,b}(V)=V^{\otimes a}\otimes\bar V^{\otimes b}\) has \(k=a-b\ne0\).
+Write \(D=\dim\mathcal H\) and define normalized Schatten norms by
+\[
+\|A\|_{r,\mathrm{norm}}=(D^{-1}\operatorname{Tr}|A|^r)^{1/r}.
+\]
+Let \(V=B_m(x)W_{Jh}\) be the actual sampled return, with \(h\) uniform on all deck residues and \(x\) uniform on \(F_h\). For bounded scalar- and conjugation-invariant \(G(V)\), put \(M_G=\mathbb E[G(V)\rho(V)]\) and \(t=v_{41}(k)\). Then
+\begin{equation*}
+\|M_G\|_{2,\mathrm{norm}}\le C\|G\|_\infty\,41^{2t}(\log(2N))^2/N. \tag{1}
+\end{equation*}
+This holds in canonical integer gauge and without the logarithmic factor in even integer gauge, uniformly in \(m\ge1\) and real \(\beta\), with no representation dimension factor. For \(r\ge2\), interpolation with \(\|M_G\|\le\|G\|_\infty\) gives
+\begin{equation*}
+\|M_G\|_{r,\mathrm{norm}}\le C_r\|G\|_\infty
+\left(41^{2t}(\log(2N))^2/N\right)^{2/r}. \tag{2}
+\end{equation*}
+Again remove logarithms in even gauge. If the bound exceeds the trivial \(\|G\|_\infty\), use the trivial bound. For fixed nonzero charge \(k\), normalized Hilbert--Schmidt vanishing is uniform even for growing representation dimension. It does not imply ordinary operator-norm decay for arbitrary growing representations, or control charge-zero balanced moments; the previously reviewed weak triangular charged theorem is stronger in ordinary operator norm in its different strength/deck corridor. For the defining representation \(D=N\), (1) does imply ordinary operator-norm mean at most \(C\|G\|_\infty\log^2(2N)/\sqrt N\) at all clocks at fixed physical \(\tau\), after uniform deck marking. No arbitrary point-dependent phase gauge or pin statement follows.
 
 \subsection{2. Exact finite character decomposition and coset support}\label{bgs-1815-companion-native-compatible-charged-hilbert-schmidt-companion-exact-finite-character-decomposition-and-coset-support}
 
-Use notations s=s\_m, p=41, R,D\_m,P\_\{m,h\_0\} as in the main source. The exact character-coset sampling chooses h\_0 among p\^{}\{2s\} cosets of H\_m=p\^{}s(Z/N)\ensuremath{{}^2}, x\_0 uniformly its fibre, independent uniform a modN\ensuremath{{}^2}. Then the actual V is e\_N(P\_\{m,h\_0\}(a)) W\_Ja V\_0 W\_Ja* in even gauge, with additional deterministic parity sign s(h') in canonical gauge (h'=h\_0+D\_m a). Since G invariant, put A\_\{h\_0\}=E\_\{x\_0\}{[}G(V\_0)\ensuremath{\rho}(V\_0){]} in even gauge. Every \textbar\textbar A\_\{h\_0\}\textbar\textbar\_\{2,norm\}\ensuremath{\le}\textbar\textbar G\textbar\textbar\ensuremath{\infty} by triangle inequality and unitarity, also ordinary op norm similarly.
+Use \(s=s_m,\ p=41,\ R,D_m,P_{m,h_0}\) from the primary proof. The exact character-coset sampling chooses \(h_0\) among \(p^{2s}\) cosets of \(H_m=p^s(\mathbb Z/N)^2\), then \(x_0\) uniformly on its fibre and an independent uniform vector \(a\in(\mathbb Z/N)^2\). In even gauge the actual \(V\) is
+\[
+e_N(P_{m,h_0}(a))W_{Ja}V_0W_{Ja}^*,
+\]
+with an additional deterministic parity sign \(s(h')\) in canonical gauge, \(h'=h_0+D_m a\). Since \(G\) is invariant, set
+\(A_{h_0}=\mathbb E_{x_0}[G(V_0)\rho(V_0)]\) in even gauge. Triangle inequality and unitarity give \(\|A_{h_0}\|_{2,\mathrm{norm}}\le\|G\|_\infty\), also in ordinary operator norm.
 
-The superoperators C\_a=Ad(\ensuremath{\rho}(W\_Ja)) acting on End(H) are an exact unitary representation of the additive finite group (Z/N)\ensuremath{{}^2}: ordinary Weyl product and alias scalars become unit scalars under homogeneous \ensuremath{\rho} and cancel in conjugation. Thus the C\_a commute exactly, and their simultaneous eigenspace projections P\_w (orthogonal for normalized HS) are the finite character projections indexed by w\ensuremath{\in}(Z/N)\ensuremath{{}^2}, with C\_a P\_w=e\_N(w\ensuremath{\cdot}a) P\_w. This can be seen directly by finite character Fourier projection P\_w=N\^{}-2 \ensuremath{\sum}\_a e\_N(-w\ensuremath{\cdot}a) C\_a, orthogonality and completeness. Some eigenspaces may vanish, no assumption on multiplicity or irreducibility. Charge k of \ensuremath{\rho} gives
-
-P\_w M\_G = p\^{}(-2s) \ensuremath{\sum}\_\{h\_0\} \ensuremath{\gamma}\_\{h\_0,w\} P\_w A\_\{h\_0\}, (3)
-
+The superoperators \(C_a=\operatorname{Ad}(\rho(W_{Ja}))\) on \(\operatorname{End}(\mathcal H)\) form an exact unitary representation of the additive finite group \((\mathbb Z/N)^2\). Ordinary Weyl product and alias scalars become unit scalars under homogeneous \(\rho\) and cancel in conjugation. Thus the \(C_a\) commute, with finite character projections \(P_w\), orthogonal for normalized Hilbert--Schmidt, indexed by \(w\in(\mathbb Z/N)^2\). In particular
+\[
+C_aP_w=e_N(w\cdot a)P_w,\qquad
+P_w=N^{-2}\sum_a e_N(-w\cdot a)C_a.
+\]
+Orthogonality and completeness follow directly from the finite Fourier formula. Some eigenspaces may vanish; no multiplicity or irreducibility assumption is needed. The charge of \(\rho\) gives
+\begin{equation*}
+P_w M_G=p^{-2s}\sum_{h_0}\gamma_{h_0,w}P_w A_{h_0}, \tag{3}
+\end{equation*}
 where in even gauge
+\[
+\gamma_{h_0,w}=N^{-2}\sum_a e_N(kP_{m,h_0}(a)+w\cdot a).
+\]
+In canonical gauge multiply each summand by \(s(h')^k\). This is the exact scalar polynomial of the primary proof with the additional linear character \(w\); \(\rho(V)\) itself need not be conjugation-invariant.
 
-\ensuremath{\gamma}\_\{h\_0,w\}=N\^{}-2 \ensuremath{\sum}\_a e\_N(k P\_\{m,h\_0\}(a)+w\ensuremath{\cdot}a).
-
-In canonical gauge multiply each summand by s(h')\^{}k. This is the exact scalar polynomial of the primary proof with the additional arbitrary linear character w. There is no conjugation invariance assumption on \ensuremath{\rho}(V) itself; this character decomposition is exactly the missing structure.
-
-As in the primary proof, P quadratic part b\_m(a\_1\ensuremath{{}^2}\ensuremath{-}2a\_2\ensuremath{{}^2}), v\_p(b\_m)=s truncated at n, and linear coefficients \ensuremath{\ell}\_\{h\_0\} an invertible linear transformation of h\_0 modulo N. Let u=min(n,s+t). The separated unit quadratic Gauss sum proof gives \textbar \ensuremath{\gamma}\_\{h\_0,w\}\textbar\ensuremath{\le}p\^{}u/N in even gauge. Its term is identically zero unless k\ensuremath{\ell}\_\{h\_0\}+w is divisible by p\^{}u in both coordinates, in particular divisible p\^{}s. In canonical gauge, expand s(h')\^{}k into the same parity-character Fourier series of absolute sum O(log\ensuremath{{}^2} N), each term merely adding linear D\_m\^{}t \ensuremath{\xi} which is divisible p\^{}s. Thus
-
-\textbar \ensuremath{\gamma}\_\{h\_0,w\}\textbar\ensuremath{\le}C(p\^{}u/N) (log(2N))\ensuremath{{}^2}, (4)
-
-and the necessary support condition k\ensuremath{\ell}\_\{h\_0\}\ensuremath{\equiv}\ensuremath{-}w mod p\^{}s remains unchanged. This congruence, for each fixed w, either has no solutions among starting cosets h\_0 modulo p\^{}s, or has exactly p\^{}\{2 min(s,t)\} solutions: \ensuremath{\ell} invertible mod p\^{}s, and multiplication by k has kernel that size. Therefore at most fraction f=p\^{}(-2(s\ensuremath{-}t)\_+) of cosets contribute to (3) for that w. No assumption that the same cosets contribute for different w.
+The quadratic part of \(P\) is \(b_m(a_1^2-2a_2^2)\), with \(v_p(b_m)=s\) after truncation at \(n\), and the linear coefficient \(\ell_{h_0}\) is an invertible linear transformation of \(h_0\) modulo \(N\). Put \(u=\min(n,s+t)\). The separated unit quadratic Gauss sum gives \(|\gamma_{h_0,w}|\le p^u/N\) in even gauge. The term vanishes unless both coordinates of \(k\ell_{h_0}+w\) are divisible by \(p^u\), in particular by \(p^s\). In canonical gauge expand \(s(h')^k\) in the same parity-character Fourier series of absolute sum \(O(\log^2 N)\); each term merely adds the linear coefficient \(D_m^{\mathsf T}\xi\), divisible by \(p^s\). Thus
+\begin{equation*}
+|\gamma_{h_0,w}|\le C(p^u/N)(\log(2N))^2, \tag{4}
+\end{equation*}
+and the necessary support condition \(k\ell_{h_0}\equiv-w\pmod{p^s}\) is unchanged. For each fixed \(w\) this congruence has either no solution among starting cosets \(h_0\bmod p^s\) or exactly \(p^{2\min(s,t)}\) solutions, because \(\ell\) is invertible modulo \(p^s\) and multiplication by \(k\) has that kernel size. Consequently at most a fraction \(f=p^{-2(s-t)_+}\) of cosets contribute to (3) for that \(w\). The contributing cosets may differ with \(w\).
 
 \subsection{3. Orthogonality recovers a dimension-free square-root coset gain}\label{bgs-1815-companion-native-compatible-charged-hilbert-schmidt-companion-orthogonality-recovers-a-dimension-free-square-root-coset-gain}
 
-For each w, Cauchy--Schwarz on the at most f p\^{}\{2s\} contributing cosets in (3) gives
+By Cauchy--Schwarz on the at most \(fp^{2s}\) contributing cosets in (3),
+\[
+\|P_w M_G\|_{2,\mathrm{norm}}^2
+\le
+\left[C p^u\log^2(2N)/N\right]^2 fp^{-2s}
+\sum_{h_0}\|P_w A_{h_0}\|_{2,\mathrm{norm}}^2
+\]
+in canonical gauge, without logarithms in even gauge. Summing over the orthogonal character projections and using completeness gives
+\begin{equation*}
+\|M_G\|_{2,\mathrm{norm}}^2
+\le \left[Cp^u\log^2(2N)/N\right]^2 f\|G\|_\infty^2. \tag{5}
+\end{equation*}
+The square-root fraction gain costs no representation multiplicity. Since \(p^u\sqrt f\le p^{2t}\), (1) follows: if \(s<t\), then \(u\le s+t<2t\); if \(s\ge t\), then \(u-(s-t)\le2t\), with equality before truncation. For \(r\ge2\), \(\operatorname{Tr}|M|^r\le\|M\|^{r-2}\operatorname{Tr}|M|^2\) gives (2). For the defining representation \(D=N\), ordinary operator norm is at most ordinary Hilbert--Schmidt norm, which is \(\sqrt N\) times the normalized norm. This proves the claimed \(N^{-1/2}\) bound with the stated logarithmic factor. These are square-average matrix bounds, not Haar-design or balanced comparisons, and do not select a spectral pin.
 
-\textbar\textbar P\_w M\_G\textbar\textbar\_\{2,norm\}\ensuremath{{}^2} \ensuremath{\le} {[}C p\^{}u log\ensuremath{{}^2}(2N)/N{]}\ensuremath{{}^2} f p\^{}(-2s) \ensuremath{\sum}\_\{h\_0\} \textbar\textbar P\_w A\_\{h\_0\}\textbar\textbar\_\{2,norm\}\ensuremath{{}^2}
+At generic clocks \(s=0\) there is one coset. In even gauge, for \(t<n\), each character multiplier has magnitude \(p^t/N\) on the sectors \(w\) divisible by \(p^t\) and vanishes elsewhere (\(h_0=0\)). In particular \(p\nmid k\) gives exact magnitude \(1/N\) on every existing character sector, so
+\(\|M_G\|_{2,\mathrm{norm}}=\|A_0\|_{2,\mathrm{norm}}/N\).
+This follows from the unit-coefficient Gauss evaluation and exact character orthogonality. When \(t\ge n\), the quadratic phase is trivial and the map projects to the zero character. Canonical parity signs add a Fourier mixture; only the bounds above are asserted in that gauge. No generic fixed-deck extra cancellation is implied.
 
-in canonical gauge, with no logs in even gauge. Sum over the orthogonal character projections; their squared norms sum to total normalized HS squared norm exactly. It follows
+\textbf{Audit boundary.} The new mechanism relative to the primary scalar-deck theorem is the commuting conjugation character projections and square-sum coset gain. All native covariance and phase arithmetic is inherited; no external source is newly required. Finite checks concern homogeneous representations, exact Weyl conjugation characters, congruence solution fractions and vector-valued Cauchy--Schwarz, not a full fixed-physical BGS proof.
 
-\textbar\textbar M\_G\textbar\textbar\_\{2,norm\}\ensuremath{{}^2} \ensuremath{\le} {[}C p\^{}u log\ensuremath{{}^2}(2N)/N{]}\ensuremath{{}^2} f \textbar\textbar G\textbar\textbar\ensuremath{\infty}\ensuremath{{}^2}. (5)
-
-The crucial square-root fraction gain costs no representation multiplicity. Since p\^{}u sqrt(f)\ensuremath{\le}p\^{}\{2t\} (if s\textless t then u\ensuremath{\le}s+t\textless2t; if s\ensuremath{\ge}t and s+t\ensuremath{\le}n then u\ensuremath{-}(s\ensuremath{-}t)=2t, otherwise u\ensuremath{\le}s+t gives same upper bound), (1) follows. This inequality holds for all n,k, trivial if RHS\ensuremath{\ge}\textbar\textbar G\textbar\textbar\ensuremath{\infty}. For any r\ensuremath{\ge}2, singular-value inequality Tr\textbar M\textbar\^{}r\ensuremath{\le}\textbar\textbar M\textbar\textbar\^{}\{r\ensuremath{-}2\}Tr\textbar M\textbar\ensuremath{{}^2} gives (2). For defining representation D=N, ordinary op norm\ensuremath{\le}ordinary HS norm=\ensuremath{\surd}N normalized HS, proving the claimed N\^{}-1/2 bound. These are square-average matrix bounds, not Haar-design or balanced comparisons, and no spectral pin can be selected from them.
-
-At generic clocks s=0 there is one coset and the even-gauge superoperator mapping A\_0 to M\_G has \textbf{exact} normalized HS scaling p\^{}\{min(n,t)\}/N when k not zero moduloN and the relevant linear frequencies are divisible by p\^{}t; more precisely with t\textless n each character multiplier has magnitude p\^{}t/N on the sectors w divisible by p\^{}t and zero elsewhere (h\_0=0). In particular when p\ensuremath{\nmid}k all existing character sectors have magnitude exactly 1/N, so \textbar\textbar M\_G\textbar\textbar\_\{2,norm\}=\textbar\textbar A\_0\textbar\textbar\_\{2,norm\}/N. This is immediate from the unit-coefficient Gauss evaluation and exact character orthogonality. When t\ensuremath{\ge}n the quadratic phase is trivial and the map projects the zero character. Canonical parity signs add Fourier mixture; only the bounds above asserted in that gauge. No generic fixed-deck extra cancellation implied.
-
-\textbf{Audit boundary.} Only new mechanism relative to exact scalar-deck source is commuting conjugation character projections and square-sum coset gain; all native matrix covariance/phase arithmetic is precisely inherited, and no external source is newly required. A finite guard should check arbitrary homogeneous reps, exact conjugation characters of ordinary Weyls, congruence solution fractions and vector-valued Cauchy inequality. The full fixed-physical BGS problem remains open.
 \endgroup
 
 \begingroup

@@ -1,0 +1,47 @@
+{
+  "baseline": "5944754a6318abc0552b36a0a671fcb12a4dc868",
+  "tree": "c7469bef0b165ecb6d11f225743a7e0219bdb71e",
+  "claim": {
+    "id": "BGS-TRACE-757",
+    "title": "Coherent fine-bin matching and a negative one-match sector for the pinned map",
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/physical_native_pinned_fine_matching.md",
+    "dependencies": [
+      "BGS-TRACE-113",
+      "BGS-TRACE-756",
+      "BGS-TRACE-728"
+    ],
+    "external_dependencies": [],
+    "evidence": [
+      "evidence/research/20261215_pinned_fine_matching/README.md",
+      "record/audits/legacy_batch44_20261227/trace753759.md",
+      "evidence/executions/20261227/legacy_batch44/replay_legacy_trace753759_replay.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_native_pinned_fine_anchored.py",
+      "computations/verification/replay_legacy_trace753759_replay.py"
+    ],
+    "formalization": [
+      "formalization/Bgs/NativePinnedFineAnchoredGuard.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "On the original unmodified fixed-strength zero-character map through all sufficiently large odd dimensions, hard matching of fine position words of log-cubed length induces a rank-one conjugate transfer. Overlap-safe signed once-counting identifies the sector where exactly one of two adjacent anchored words is present on the other history. Its weighted contribution has limit superior at most -14/5. Neither the unmarked form factor, the distinct-primitive complement nor the full CUE or Sine2 comparison is evaluated. Independent 2026-12-27 review: Coherent fine-bin matching and selected negative one-match sector \u221214/5, not full statistic.",
+    "proof_dependencies": [
+      "mathematics/fixed-map/physical_native_raw_synchronized_weyl_escape.md",
+      "mathematics/fixed-map/fixed_power_plane_comb_flatness.md"
+    ]
+  },
+  "source_sha256": {
+    "computations/verification/replay_legacy_trace753759_replay.py": "8d5df38e0a84c417e34522de6be186bcc07927f8530814cd70819033c5164e44",
+    "computations/verification/replay_native_pinned_cayley_pair_probe.py": "554c0cdc653a912da70e764a0b9a9f44f5335b9083557a5a0ea08558a52dc434",
+    "computations/verification/replay_native_pinned_fine_anchored.py": "bea831bef3b39aa90aabba80d5ce30a35e653252fa319a03a8648b80a4750727",
+    "mathematics/fixed-map/fixed_kick_uniform_trace_bound.md": "6617622fa390938539a9cd4e86fce35d8949a55a6ddb5d9bb22ff63fdc51497b",
+    "mathematics/fixed-map/physical_native_pinned_fine_matching.md": "7c137e2027882030343d433896c6c30f6d6dd786e34a716872ac24177d3dc32e",
+    "mathematics/fixed-map/physical_native_pinned_open_slab_escape.md": "767255430ae47e67bbf5c3568a4e48aecc42081c9c495c229a091d62b81588bb",
+    "mathematics/fixed-map/physical_native_weyl_column_morse.md": "d343a390bcb449290656404eeb2ec98917462778735aa5114c84dabae6c86815",
+    "record/claims.json": "5c0aecf561a05723177f615994fc1410058475d4c0a9f68b0be5c90daf41c92e"
+  }
+}

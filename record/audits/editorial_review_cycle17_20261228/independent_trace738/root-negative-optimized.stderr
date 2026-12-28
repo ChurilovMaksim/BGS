@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle17_20261228/independent_trace738/independent_charge_screen.py", line 73, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle17_20261228/independent_trace738/independent_charge_screen.py", line 66, in main
+    need(red(expected)==red(D[mask]),'full integer cyclotomic intersection')
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle17_20261228/independent_trace738/independent_charge_screen.py", line 8, in need
+    if not x:raise ArithmeticError(msg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: full integer cyclotomic intersection

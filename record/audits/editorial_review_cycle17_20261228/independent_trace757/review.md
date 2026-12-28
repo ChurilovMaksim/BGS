@@ -1,0 +1,13 @@
+# TRACE757 exact independent finite-type rank certificate, full unperturbed continuum
+
+Exact local baseline 5944754a6318abc0552b36a0a671fcb12a4dc868, tree c7469bef0b165ecb6d11f225743a7e0219bdb71e. Exact source/claim/dependency hashes in source-scope-hashes.json. Scope: unperturbed trigonometric derivative rows in source D4, independent check of their required uniform finite type, not source Hamilton–Jacobi D2/D4 actual-map error, full D3 operator theorem, negative one-match asymptotics or complete BGS.
+
+For theta with x=cos(theta), let R=(1+T7(x))(1−x), k=3/4, U=−R_x, V=x U−(1−x²)U_x, W=−V_x. Thus R'=sin(theta) U, R''=V, R'''=sin(theta) W. The three derivative rows of R(theta) cos(k theta+b), as linear forms in cos/sin phase coefficients, are exactly
+(sin(theta) U,−k R),
+(V−k² R,−2k sin(theta) U),
+(sin(theta)(W−3k² U), k³R−3kV).
+Compute Gram determinant as sum of squares of its three 2×2 minors, eliminating sin² by 1−x². Compute Gram trace independently in the same polynomial ring. Seven direct rational Pythagorean sin/cos checks using exact powering of cos(theta)+i sin(theta) reproduce both polynomials from source trigonometric formulas; no sampled floating value used.
+
+The maintained verifier's grid of 16,385 points is explicitly a numerical diagnostic, while source D4 gives a separate analytic continuum bound. This independent certificate verifies entire unperturbed continuum: polynomial F(x)=det(Gram)−10^-8 tr(Gram) has degree32. Convert exact power coefficients to Bernstein basis on [-1,1], subdivide using rational half De Casteljau until coefficients strictly positive. Seven complete leaves, 13 nodes, depth≤4. Exact endpoint/midpoint consistency and full interval-cover adjacency checked. Global positive floor at least 1650239429457/81920000000. Thus Gram positive definite with smallest eigenvalue ≥det/trace>10^-8; minimum singular value of these rows >1e-4, so rank finite type is not dependent on a grid. Only the source tested threshold is certified; actual perturbation and full theorem remain analytic inputs.
+
+Python stdlib only: python independent_finite_type.py >normal.json and python -O independent_finite_type.py >optimized.json; exit0 byte-identical .097s/.209s. Negative --bad-threshold=1 yields actual rational negative midpoint and fails in normal/-O (not just a subdivision timeout). Full rational leaf intervals and coefficient lower bounds in output, SHA 99050bab2852c0224b23ad75fc108224d0f046fe0e642f9af538b8c727d892f7. Maintained author route fresh PASS, retaining its separate numerical small-map wiring scope. No new BGS or asymptotic promotion.
