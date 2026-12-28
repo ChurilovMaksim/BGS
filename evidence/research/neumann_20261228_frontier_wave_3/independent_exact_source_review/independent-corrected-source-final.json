@@ -1,0 +1,227 @@
+{
+  "tree": "f875938d8b2432d635432b97ce962b48e3d59b34",
+  "base": "8e2bb69ff02b5f11371e010f5ffac30df7d54d3b",
+  "regenerated_exact_pdf": {
+    "pages": 4317,
+    "bytes": 25395514,
+    "sha256": "e66550c7fab53a71deece460a8ca1226c4de2a912957bb164c0a34cfdd8444ea",
+    "source_count": 126,
+    "passes": 3,
+    "forbidden_warnings": []
+  },
+  "previous_tree_rejected": "91433c642a21b9c161bbd001abbeb5f02738cd47",
+  "changes_from_rejected": [
+    "M\tcomputations/verification/verify_clark_companions_independent.py",
+    "A\tevidence/research/neumann_20261228_frontier_wave_3/2094_assertion_guard_rebinding.json",
+    "M\tevidence/research/neumann_20261228_frontier_wave_3/2094_independent_replays.json",
+    "M\tevidence/research/neumann_20261228_frontier_wave_3/MANIFEST.json",
+    "M\tevidence/research/neumann_20261228_frontier_wave_3/source_specific_gate_bindings.json"
+  ],
+  "all_126_immutable_tex_hashes_and_all_document_bytes_except_pdf_identifier_identical_to_first_compilation": true,
+  "previous_pdf_sha256": "6893aef6d1312a9b9d5d2501911409ce078b48f50a885777d4d2a4a76aaa690f",
+  "sole_pdf_metadata_difference": "The independently rebuilt unmodified PDF has its own pdfTeX file identifier, printed twice in the xref /ID dictionary. Direct binary comparison after replacing that single pair of IDs is identical; no page content, fonts, links, metadata other than the ID, xref offsets or other bytes differ.",
+  "official_raw_tex_record_sha256": "62a8e1cec3e1cdafe00379ce8b0fd3a7b740d3ad4e772811146523744320ce9e",
+  "exact_cold_sha256": "26920d2a0fc8d0d5d00192574a73785d42d1abddff4ee863a5af354e713c8890",
+  "whole_repository_assertion_policy_result": {
+    "gate": "assertion",
+    "argv": [
+      "computations/maintenance/assertion_policy.py"
+    ],
+    "status": "PASS",
+    "exit": 0,
+    "sec": 134.84
+  },
+  "all_19_local_gate_results": [
+    {
+      "gate": "bibliography",
+      "argv": [
+        "computations/verification/bibliographic_metadata_audit.py",
+        "--self-test"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 2.13
+    },
+    {
+      "gate": "render_research_views",
+      "argv": [
+        "computations/maintenance/render_research_views.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.53
+    },
+    {
+      "gate": "render_appendix_a",
+      "argv": [
+        "computations/maintenance/render_appendix_a.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 9.89
+    },
+    {
+      "gate": "render_claim_registry",
+      "argv": [
+        "computations/maintenance/render_claim_registry.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.07
+    },
+    {
+      "gate": "render_manuscript_scope",
+      "argv": [
+        "computations/maintenance/render_manuscript_scope.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 13.25
+    },
+    {
+      "gate": "frozen-compile",
+      "argv": [
+        "computations/maintenance/frozen_packets.py",
+        "--compile-check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 4.1
+    },
+    {
+      "gate": "legacy-history",
+      "argv": [
+        "computations/verification/legacy_audit_coverage.py",
+        "--check-reviewed"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.63
+    },
+    {
+      "gate": "render_bibliography",
+      "argv": [
+        "computations/maintenance/render_bibliography.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.04
+    },
+    {
+      "gate": "scientific",
+      "argv": [
+        "computations/verification/scientific_registry_audit.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 4.58
+    },
+    {
+      "gate": "render_errata",
+      "argv": [
+        "computations/maintenance/render_errata.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.03
+    },
+    {
+      "gate": "wave3_integration_audit",
+      "argv": [
+        "computations/verification/wave3_integration_audit.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.14
+    },
+    {
+      "gate": "text",
+      "argv": [
+        "computations/verification/text_control_audit.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 6.67
+    },
+    {
+      "gate": "wave2_integration_audit",
+      "argv": [
+        "computations/verification/wave2_integration_audit.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.58
+    },
+    {
+      "gate": "repository",
+      "argv": [
+        "computations/verification/repository_audit.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 6.41
+    },
+    {
+      "gate": "render_status",
+      "argv": [
+        "computations/maintenance/render_status.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 3.14
+    },
+    {
+      "gate": "assertion",
+      "argv": [
+        "computations/maintenance/assertion_policy.py"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 134.84
+    },
+    {
+      "gate": "frozen",
+      "argv": [
+        "computations/maintenance/frozen_packets.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.04
+    },
+    {
+      "gate": "render_results",
+      "argv": [
+        "computations/maintenance/render_results.py",
+        "--check"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 3.52
+    },
+    {
+      "gate": "two-external-epoch-mutants",
+      "argv": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "computations/maintenance/tests",
+        "-p",
+        "test_external_epoch_preservation.py",
+        "-q"
+      ],
+      "status": "PASS",
+      "exit": 0,
+      "sec": 0.43
+    }
+  ],
+  "whole_maintenance_unittest_scope": "Separate slow suite, see its own outcome; not implied by the nineteen published local gate receipts."
+}
