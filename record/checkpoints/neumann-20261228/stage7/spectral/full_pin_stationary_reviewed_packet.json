@@ -1,0 +1,56 @@
+{
+  "schema": "BGS reviewed scientific inputs only; no claim ID or remote CI implied",
+  "source": {
+    "path": "spectral/native_full_pin_stationary_defect_islands_and_periodic_action_sum.md",
+    "sha256": "17bec0f6ffd3ae5d38b4561a87e1edae247e5e3cd0f7dc9a1b39133323b27eac"
+  },
+  "scientific_scope": "All forces before absolute values: entire nonzero smooth Euler–Lagrange defect-pattern TV superpolynomially small on both shores; near-Planck localization yields actual root action sum with global error on original canonical band; true raw rotational contribution outside all-good has compensated limit ±4. Not a determination of residual action correlation, V_N, Sine2 or new general trace-formula precedence.",
+  "external_leaves": [],
+  "direct_premises": [
+    "mathematics/spectral_research/proofs/research_continuation_2026_10_20/exact_amplitude.md §§1–3,(25) actual HJ phase, exact amplitude and fixed-strip bounds",
+    "mathematics/fixed-map/fixed_power_plane_comb_flatness.md §3 exact physical comb images/Weyl lattice covariance; §§1–3 flatness",
+    "mathematics/fixed-map/fixed_map_path_model.md literal classical canonically generated lifted cat and quantitative small C1 perturbation; exact time orientation checked",
+    "FM021 genuine bistochastic P mixing; used only for the rotation corollary; canonical fixed sampled window with integral 4 for t w(t)."
+  ],
+  "author": [
+    {
+      "path": "spectral/verify_native_full_pin_action_islands.py",
+      "sha256": "bb61f4b722f0e6adbf9229a7555e68dbf0347a3f40cf02a93207898e9d5c02bb"
+    },
+    {
+      "path": "spectral/verify_native_full_pin_action_islands.log",
+      "sha256": "6232f1d454d536dedb0557c3d7723e735e621dabe052d43393e6971abbf94f43"
+    },
+    {
+      "path": "spectral/NativeFullPinStationaryIslandsFinite.lean",
+      "sha256": "7725e4b8e0952229edfca5ffe94b9bace89ecd50be969280c4c2457f4bb32c45"
+    },
+    {
+      "path": "spectral/NativeFullPinStationaryIslandsFinite.log",
+      "sha256": "4ade65fa9da5d48633bb564ff30b12ec0f235bef9bdc8be31abfde2fb05b15b8"
+    }
+  ],
+  "independent_analytic": [
+    {
+      "path": "inverse/full_pin_stationary_defect_independent_audit.md",
+      "sha256": "164e948a522b30290e4eb231da9eb286adbed2078a9c6d87d0f752b3a91372ca"
+    },
+    {
+      "path": "audit/review-full-pin-stationary-defect-islands.md",
+      "sha256": "2eff5bb970f4a9152d494f47ab166d7ddb1a84d9095e3253c6f1e2b7ae6eb6c3"
+    }
+  ],
+  "independent_numerical": [
+    {
+      "path": "audit/verify_stationary_defect_islands_independent.py",
+      "sha256": "4e785ee6a4b58bdd9b32293ced5d1ce64e0c0141812ac27cc1957b4e1b47731e"
+    },
+    {
+      "path": "audit/stationary-defect-islands-independent.txt",
+      "sha256": "c89b1b0471513bf29b25d82fac276f0d8195e085d57d506f86c2441f4596c107"
+    }
+  ],
+  "counterexamples": "Hard jump cutoff produces nondecaying boundary term; physical root corrections cannot be summed by exponential orbit number; genuine stationary pairs are not independent. Inconsistently chosen raw-only branch pairs are not asserted to glue to one orbit.",
+  "lean_scope": "Eight kernel-checked Std consequences: both exact bare integer-affine gluing laws, quadratic centered phase, island packing/power and two signed pattern identities. Full analytic argument not formalized.",
+  "wave_note": "Proof independent of 0ddd micro companion; both analytical reviewers and independent code check the exact frozen source."
+}
