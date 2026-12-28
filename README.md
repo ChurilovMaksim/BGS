@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2003 registered claims; latest TRACE: BGS-TRACE-2066.**
-Proved at stated scope: 1932; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2005 registered claims; latest TRACE: BGS-TRACE-2068.**
+Proved at stated scope: 1934; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2068](mathematics/fixed-map/native_random_vector_cmv_early_gaussian_and_terminal_entropy.md) | Native fixed-prefix Verblunsky Gaussian limit and deterministic inverse-secular entropy concentration with full complex mirror duality | proved |
+| [BGS-TRACE-2067](mathematics/fixed-map/fixed_shape_sharp_half_prefix_reconstruction.md) | Sharp half-prefix identifiability of rotated fixed spectral shapes and exact OPUC filtration obstruction | proved |
 | [BGS-TRACE-2066](mathematics/fixed-map/native_imprimitive_force_profile_complete_deletion.md) | Complete signed deletion of imprimitive actual clean liftable force profiles, including primitive offsets | proved |
 | [BGS-TRACE-2065](mathematics/fixed-map/native_regular_action_extensive_prouhet_phase_resonance.md) | Actual source-typical extensive Prouhet near-energy-resonant occupation profiles at Heisenberg clocks | proved |
 | [BGS-TRACE-2064](mathematics/fixed-map/native_complete_clean_force_signed_cancellation.md) | Complete native clean liftable physical force profile signed cancellation and full far square-energy suppression | proved |
@@ -142,8 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2055](mathematics/fixed-map/general_symplectic_torus_exact_character_gap.md) | General symplectic torus exact-character quantum gap criterion in arbitrary fixed dimension with explicit Fourier anchor families | proved |
 | [BGS-TRACE-2054](mathematics/fixed-map/native_bounded_cardinality_coherent_character_macro_pairing.md) | Bounded-cardinality coherent character unions: all-degree macroscopic pairing support and arbitrarily many exact unit rescue directions | proved |
 | [BGS-TRACE-2053](mathematics/fixed-map/native_one_axis_quantum_character_uniform_gap_and_logarithmic_bridge.md) | Uniform actual one-axis exact-character quantum gap and scalar logarithmic closed-history design | proved |
-| [BGS-TRACE-2052](mathematics/fixed-map/native_mixed_tape_exact_character_uniform_quantum_gap.md) | Constant actual mixed-tape-sign exact-character gap by independent shore Hamiltonian groups | proved |
-| [BGS-TRACE-2051](mathematics/fixed-map/native_unavoidable_distinct_charge_heisenberg_near_resonances.md) | Unavoidable all-distinct nonstationary charge crowds and absolute Heisenberg-window obstruction | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

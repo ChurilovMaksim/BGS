@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "7402286ef16f98c230c0f6240d7c1b064fff725a",
+  "source_blob_sha": "6e1dce9b439b3ec764902123fba5be4e8e2b9f17",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -78693,6 +78693,86 @@
       "receipt_counts": {
         "evidence": 6,
         "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2067",
+      "title": "Sharp half-prefix identifiability of rotated fixed spectral shapes and exact OPUC filtration obstruction",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For any fixed known N-node circle shape and absolutely continuous positive weights, first floor(N/2)+1 complex moments identify the entire rotated measure a.s., uniformly in true origin and against countably many prescribed shapes of at most N nodes. Sharp odd threshold, even nonregular open ambiguity and exact regular polygon N/2 exception; under positive density plus independent uniform origin no a.s. decoder at shorter critical prefix. Cross nonrotation-equivalent prefix laws mutually singular; exact late Verblunsky parameters conditionally point masses. Actual simple odd 7-not-dividing-N map incl 41 tower via FM008. No numerical conditioning, coarse-filtration weak-limit obstruction, or local BGS conclusion.",
+      "evidence": [
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-independent-review.md",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-python-replay.txt",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-lean-replay.txt",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-verify_independent_rotated_moments_terminal_entropy-replay.txt",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-verify_independent_even_prefix_branches_cauchy_binet-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_fixed_shape_sharp_prefix.py",
+        "computations/verification/verify_independent_rotated_moments_terminal_entropy.py",
+        "computations/verification/verify_independent_even_prefix_branches_cauchy_binet.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FixedShapeSharpPrefixFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 3,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2068",
+      "title": "Native fixed-prefix Verblunsky Gaussian limit and deterministic inverse-secular entropy concentration with full complex mirror duality",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For actual odd-N fixed literal map, every fixed auxiliary Haar-vector Verblunsky prefix scaled sqrt(N) converges to independent proper complex Gaussians via fixed-clock traces even with repeated spectral labels. For arbitrary deterministic distinct spectra positive weights, exact all-k inverse secular derivative dual weights and Toeplitz complement, full complex reversal with correct terminal phase (known Killip–Nenciu reversal explicitly credited); if Shannon entropy of normalized inverse squared derivatives diverges, reciprocal exponential tails concentrate on deterministic entropy-weighted spectral measure under bounded fixed test arrays. With positive limiting fixed Gram, every fixed terminal nonboundary window follows the dual limit. Clock contrasts CUE; no native entropy/barycenter/bulk law, no V_N or BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2068-independent-review.md",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2068-python-replay.txt",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2068-lean-replay.txt",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2068-verify_independent_all_k_opuc_duality-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_cmv_early_terminal_finite.py",
+        "computations/verification/verify_independent_all_k_opuc_duality.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCmvAuxiliaryFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
         "formalization": 1
       },
       "methods": [

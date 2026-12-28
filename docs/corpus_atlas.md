@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2400 maintained proof notes; 10 topic views; 2003 core claim IDs.**
+**2402 maintained proof notes; 10 topic views; 2005 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1932 |
+| proved | 1934 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2198 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2200 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -261,6 +261,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed nonlinear Anosov quantum maps with exactly persistent arithmetic spectra](../mathematics/fixed-map/fixed_nonlinear_odd_skew_exact_isospectral.md) | `BGS-TRACE-1160` (proved) |
 | [BGS-TRACE-2013: fixed-phase doublet control and the cyclic-port obstruction](../mathematics/fixed-map/fixed_phase_doublet_susceptibility.md) | `BGS-TRACE-2013` (proved) |
 | [Entrywise flatness for every fixed power by the plane comb](../mathematics/fixed-map/fixed_power_plane_comb_flatness.md) | Consult proof and full ledger |
+| [Sharp half-prefix reconstruction of a rotated finite spectral measure of known shape](../mathematics/fixed-map/fixed_shape_sharp_half_prefix_reconstruction.md) | `BGS-TRACE-2067` (proved) |
 | [A fixed-spectrum crowding criterion](../mathematics/fixed-map/fixed_spectrum_crowding_20261127.md) | Consult proof and full ledger |
 | [A single fixed analytic T4 Anosov family with all factorial Poisson correlations and Poisson local point process: arithmetic multiplier amplifier](../mathematics/fixed-map/fixed_t4_multiquadratic_allorder_poisson.md) | `BGS-TRACE-1170` (proved) |
 | [Fixed-time bounded traces for the unchanged odd-dimensional map](../mathematics/fixed-map/fixed_time_wavepacket_trace_bound.md) | `BGS-FM-013` (proved) |
@@ -1090,6 +1091,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual centered seam diffraction and a quantitative one-step matched-deck singular gate](../mathematics/fixed-map/native_quantum_seam_diffraction_matched_deck_gate.md) | `BGS-TRACE-1340` (proved) |
 | [Actual all-clock W6 cancellation for exponentially many affine offsets in a coarse coset](../mathematics/fixed-map/native_quotient_offset_network_cancellation.md) | `BGS-TRACE-1900` (proved) |
 | [Fixed random relative color matching: exact coherent alternating decomposition and two-clock leading covariance](../mathematics/fixed-map/native_random_relative_color_matching_anova.md) | `BGS-TRACE-1127` (proved) |
+| [Native fixed-prefix random-vector CMV Gaussian law and exact terminal reciprocal-secular-derivative entropy criterion](../mathematics/fixed-map/native_random_vector_cmv_early_gaussian_and_terminal_entropy.md) | `BGS-TRACE-2068` (proved) |
 | [Finite rank robustness at the actual \(41^{33}\) level, and the asymptotic necessity of diverging native Cartan transport](../mathematics/fixed-map/native_rank_budget_transport.md) | `BGS-TRACE-1884` (proved) |
 | [Detecting true vacuum with a single physical delay probe or time-Krylov noncollapse](../mathematics/fixed-map/native_rank_one_delay_krylov_vacuum_criterion.md) | `BGS-TRACE-1601` (proved) |
 | [Exact native rank-one detected gap return: classical outer radial pole law and canonical determinant-phase transfer](../mathematics/fixed-map/native_rank_one_gap_return_radial_pole_law_and_canonical_phase_transfer.md) | `BGS-TRACE-1289` (proved) |

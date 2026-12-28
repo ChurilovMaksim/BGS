@@ -1,0 +1,9 @@
+Command: python -B computations/verification/verify_native_cmv_early_terminal_finite.py
+Source SHA256: 256b0ff70390326076f8441aaefade52913d8dc3d9091e5d8431699861de85f4
+Python: 3.12.16
+Exit: 0
+{"clock_auxiliary_sanity": [{"early_cov_max_error": 0.04314597488132321, "early_pseudocov_max": 0.03811794339834375, "n": 256, "terminal_modulus_mean": 0.311705295086539, "terminal_second_moment": 0.14254753504690523}, {"early_cov_max_error": 0.021702262772374997, "early_pseudocov_max": 0.08098061516128027, "n": 1024, "terminal_modulus_mean": 0.27469174052610873, "terminal_second_moment": 0.11846149560552435}, {"early_cov_max_error": 0.04001735846145005, "early_pseudocov_max": 0.04509679683153272, "n": 4096, "terminal_modulus_mean": 0.24112078579590587, "terminal_second_moment": 0.09558966136414639}], "exact_complement_Gram_det_checks": 23, "exact_complex_mirror_checks": 15, "exact_interpolation_values": 80, "result": "PASS", "scope": "finite identities and nonnative clock diagnostics only"}
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

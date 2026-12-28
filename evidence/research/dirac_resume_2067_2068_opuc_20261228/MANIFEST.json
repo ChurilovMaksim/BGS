@@ -1,0 +1,92 @@
+{
+  "schema": "bgs-dirac-scoped-packet-v1",
+  "base_commit": "682d68c4e8ac3c6705b0b0cdb69c04b40cb2fed2",
+  "date": "2026-12-28",
+  "claim_ids": [
+    "BGS-TRACE-2067",
+    "BGS-TRACE-2068"
+  ],
+  "scope": "New mathematical notes + scoped independent analytic/finite kernel checks, full BGS and full integrated CI separately",
+  "files": [
+    {
+      "path": "computations/verification/verify_fixed_shape_sharp_prefix.py",
+      "sha256": "d2ffd56d4093bd8d9b15e50386e21fb6bbc3caa299df353ce50fb877e8198aed"
+    },
+    {
+      "path": "computations/verification/verify_independent_all_k_opuc_duality.py",
+      "sha256": "6b6ee2a0d387abcc839dd7986de50d60b58e798c712d2002ffa9e892dc9f576d"
+    },
+    {
+      "path": "computations/verification/verify_independent_even_prefix_branches_cauchy_binet.py",
+      "sha256": "eaa0d61092ad3c98e86dfd25af961454816d39161d164c744bf643e5e5d37b59"
+    },
+    {
+      "path": "computations/verification/verify_independent_rotated_moments_terminal_entropy.py",
+      "sha256": "fdb3e719039d4f2684773bd6aa321ef93f841feb907e0a3c0ad853ab79a99ef4"
+    },
+    {
+      "path": "computations/verification/verify_native_cmv_early_terminal_finite.py",
+      "sha256": "256b0ff70390326076f8441aaefade52913d8dc3d9091e5d8431699861de85f4"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2067_2068_opuc_20261228/README.md",
+      "sha256": "5ec345bee2ae1a4afb31a06cb399e81e4bdabd248fa2148d28f75ca1755a6f6f"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-independent-review.md",
+      "sha256": "e3b2ad4db6a6340d558c0b25f518466f858ff740941522cb73e9bec0df7bd174"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-lean-replay.txt",
+      "sha256": "bf01f01d6ad23c50781fb39e66c731286ab4df20eaf4d5c4531f64c32c591023"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-python-replay.txt",
+      "sha256": "9458c0458875160dd78777d9ce88f58f30ccf31348cd1f7b7ac143583e57f616"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-verify_independent_even_prefix_branches_cauchy_binet-replay.txt",
+      "sha256": "77b8d0b83944be879acdde2cfb52ed117f90354d3fdaf32763864cddc8635456"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-verify_independent_rotated_moments_terminal_entropy-replay.txt",
+      "sha256": "114f58ea4959159d01e49300c1009f78af334f4e14ffc85e6037f7bfa7dbde01"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2068-independent-review.md",
+      "sha256": "0779b22d81043dccc9dd7939a27212aad322f33f86c74484d4bb5b3cacefcfb2"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2068-lean-replay.txt",
+      "sha256": "674f2f16f2009fc99631d5189ea4a833de345239fbcba655f26148216335a0a2"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2068-python-replay.txt",
+      "sha256": "dce2ef9aef97791dc8e17539d99aa738204ae16735d168514879e9726ebb7530"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2068-verify_independent_all_k_opuc_duality-replay.txt",
+      "sha256": "7c7e396738d43fa2f1bfc92c4ac05af2e5eea466dc14486950f5c9e83c4185f4"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2067_2068_opuc_20261228/metadata_reconciliation.md",
+      "sha256": "3ba3fb179577608551528fc123668fc6bafd1199fca5f392c0bf64a211fdcb1e"
+    },
+    {
+      "path": "formalization/Bgs/FixedShapeSharpPrefixFinite.lean",
+      "sha256": "bcd6d8f20e464c0196e1e9fe041f6ab9cd7028fd6eb16a6820bcb0de5b29b94d"
+    },
+    {
+      "path": "formalization/Bgs/NativeCmvAuxiliaryFinite.lean",
+      "sha256": "6fbd080e09b249469462c31fa33a96f54e7356588ea56be958c18857cf122b17"
+    },
+    {
+      "path": "mathematics/fixed-map/fixed_shape_sharp_half_prefix_reconstruction.md",
+      "sha256": "087931520d5a758a647631b27abf385211b1d8e4a572108e78cdfec7a8822716"
+    },
+    {
+      "path": "mathematics/fixed-map/native_random_vector_cmv_early_gaussian_and_terminal_entropy.md",
+      "sha256": "95c5e6a90e3867e6ee9b248f51930698981681f8f7699912d3b1080eace5b003"
+    }
+  ]
+}

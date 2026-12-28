@@ -1082,3 +1082,5 @@ import Bgs.NativeInterlacedPairOnlyFinite
 import Bgs.NativeCompleteCleanForceSignedCancellationFinite
 import Bgs.NativeRegularActionProuhetFinite
 import Bgs.NativeImprimitiveForceProfileCompleteDeletionFinite
+import Bgs.FixedShapeSharpPrefixFinite
+import Bgs.NativeCmvAuxiliaryFinite

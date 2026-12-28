@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "0a714b53e03a73b005f604bb0d363172463554db62f1111a5246d350d94aab4a",
+  "registry_sha256": "fa7f92f5d7e6f62fe75432bd0f5c4502c6a66fe2fdf78d93e2978c215e84ff3d",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,14 +130,14 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2003,
-    "claim_sources": 1762,
-    "claims_with_prose_locator": 1862,
+    "claims": 2005,
+    "claim_sources": 1764,
+    "claims_with_prose_locator": 1864,
     "claims_with_primary_source_breadcrumb": 724,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 1998,
+    "claims_with_either_locator": 2000,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2400,
+    "maintained_topic_paths": 2402,
     "topic_paths_without_direct_registered_claim": 649
   },
   "claims": [
@@ -2362,6 +2362,18 @@
           "line": 130171
         },
         {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130730
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130884
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131131
+        },
+        {
           "tex": "unified_sections/actual_seven_primary_commutant.tex",
           "line": 51
         },
@@ -2623,6 +2635,14 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 2085
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130892
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131128
         }
       ],
       "primary_source_locators": [],
@@ -90326,6 +90346,140 @@
       ],
       "registered_boundary": "Exact periodic force subgroup lifted to at most N² affine periodic offset fibres; true full native multi-site Ward uniform under force characters; normalized subgroup Fourier ℓ¹=1; same-mask Möbius yields entire nonzero imprimitive clean liftable signed force contribution O(exp(-cm)) uniformly Heisenberg even with primitive offsets. Remaining exact primitive clean liftable signed force gives native |Tr U^m|²−1 plus exp-small error, V_N−8/(3N) after weights. No absolute evaluation of primitive sum, no primitive ℓ² bound or BGS.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2067",
+      "state": "proved",
+      "title": "Sharp half-prefix identifiability of rotated fixed spectral shapes and exact OPUC filtration obstruction",
+      "source": "mathematics/fixed-map/fixed_shape_sharp_half_prefix_reconstruction.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130406
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130411
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130479
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130568
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130594
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130699
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130755
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130812
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131125
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-independent-review.md",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-python-replay.txt",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-lean-replay.txt",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-verify_independent_rotated_moments_terminal_entropy-replay.txt",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2067-verify_independent_even_prefix_branches_cauchy_binet-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_fixed_shape_sharp_prefix.py",
+        "computations/verification/verify_independent_rotated_moments_terminal_entropy.py",
+        "computations/verification/verify_independent_even_prefix_branches_cauchy_binet.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/FixedShapeSharpPrefixFinite.lean"
+      ],
+      "registered_boundary": "For any fixed known N-node circle shape and absolutely continuous positive weights, first floor(N/2)+1 complex moments identify the entire rotated measure a.s., uniformly in true origin and against countably many prescribed shapes of at most N nodes. Sharp odd threshold, even nonregular open ambiguity and exact regular polygon N/2 exception; under positive density plus independent uniform origin no a.s. decoder at shorter critical prefix. Cross nonrotation-equivalent prefix laws mutually singular; exact late Verblunsky parameters conditionally point masses. Actual simple odd 7-not-dividing-N map incl 41 tower via FM008. No numerical conditioning, coarse-filtration weak-limit obstruction, or local BGS conclusion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2068",
+      "state": "proved",
+      "title": "Native fixed-prefix Verblunsky Gaussian limit and deterministic inverse-secular entropy concentration with full complex mirror duality",
+      "source": "mathematics/fixed-map/native_random_vector_cmv_early_gaussian_and_terminal_entropy.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130801
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130803
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130805
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130890
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 130936
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131044
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 131113
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-FM-013",
+        "BGS-TRACE-2067"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2068-independent-review.md",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2068-python-replay.txt",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2068-lean-replay.txt",
+        "evidence/research/dirac_resume_2067_2068_opuc_20261228/bgs-trace-2068-verify_independent_all_k_opuc_duality-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_cmv_early_terminal_finite.py",
+        "computations/verification/verify_independent_all_k_opuc_duality.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCmvAuxiliaryFinite.lean"
+      ],
+      "registered_boundary": "For actual odd-N fixed literal map, every fixed auxiliary Haar-vector Verblunsky prefix scaled sqrt(N) converges to independent proper complex Gaussians via fixed-clock traces even with repeated spectral labels. For arbitrary deterministic distinct spectra positive weights, exact all-k inverse secular derivative dual weights and Toeplitz complement, full complex reversal with correct terminal phase (known Killip–Nenciu reversal explicitly credited); if Shannon entropy of normalized inverse squared derivatives diverges, reciprocal exponential tails concentrate on deterministic entropy-weighted spectral measure under bounded fixed test arrays. With positive limiting fixed Gram, every fixed terminal nonboundary window follows the dual limit. Clock contrasts CUE; no native entropy/barycenter/bulk law, no V_N or BGS.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -92397,6 +92551,15 @@
         "fixed-map"
       ],
       "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/fixed_shape_sharp_half_prefix_reconstruction.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2067"
+      ]
     },
     {
       "source": "mathematics/fixed-map/fixed_spectrum_crowding_20261127.md",
@@ -99736,6 +99899,15 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-1127"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_random_vector_cmv_early_gaussian_and_terminal_entropy.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2068"
       ]
     },
     {

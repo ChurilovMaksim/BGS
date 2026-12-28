@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+28 December Dirac deterministic OPUC wave: Sharp half-prefix identifiability of rotated fixed spectral shapes and exact OPUC filtration obstruction; Native fixed-prefix Verblunsky Gaussian limit and deterministic inverse-secular entropy concentration with full complex mirror duality. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
 28 December Dirac exact signed-action wave: Exact full native normalized 41-adic trace ideals, divided-power coefficient congruences and cyclic time-depth refinement; Uniform actual dense temporal repeated-offset signed deletion, shifted near cosets, and interlaced pair-only record classes; Complete native clean liftable physical force profile signed cancellation and full far square-energy suppression; Actual source-typical extensive Prouhet near-energy-resonant occupation profiles at Heisenberg clocks; Complete signed deletion of imprimitive actual clean liftable force profiles, including primitive offsets. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
 
 28 December Dirac 2061 successor wave: Near-native operator completions with entire signed-history autocorrelation stability yet incompatible canonical limits. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
@@ -1247,7 +1249,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2003 registered claims: 1932 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2005 registered claims: 1934 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1414,7 +1416,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1893 claims)
+### TRACE family (1895 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3311,5 +3313,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2064` | **PROVED** | Complete native clean liftable physical force profile signed cancellation and full far square-energy suppression |
 | `BGS-TRACE-2065` | **PROVED** | Actual source-typical extensive Prouhet near-energy-resonant occupation profiles at Heisenberg clocks |
 | `BGS-TRACE-2066` | **PROVED** | Complete signed deletion of imprimitive actual clean liftable force profiles, including primitive offsets |
+| `BGS-TRACE-2067` | **PROVED** | Sharp half-prefix identifiability of rotated fixed spectral shapes and exact OPUC filtration obstruction |
+| `BGS-TRACE-2068` | **PROVED** | Native fixed-prefix Verblunsky Gaussian limit and deterministic inverse-secular entropy concentration with full complex mirror duality |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -130399,3 +130399,741 @@ universality.
 
 \endgroup
 \endgroup
+
+% Dirac proof source SHA256: 087931520d5a758a647631b27abf385211b1d8e4a572108e78cdfec7a8822716
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2067}
+\begingroup
+\setlength{\emergencystretch}{5em}
+\section{Sharp half-prefix reconstruction of a rotated finite spectral
+measure of known
+shape}\label{dirac-BGS-TRACE-2067-0-trace2067-sharp-half-prefix-reconstruction-of-a-rotated-finite-spectral-measure-of-known-shape}
+
+\textbf{Candidate companion to the OPUC filtration obstruction.} Let
+\(N\ge2\), and let \(Z=(z_1,\ldots,z_N)\) be any \textbf{fixed known}
+set of N distinct points of the unit circle, up to rotation. Consider
+the probability measure \[
+          \mu_{p,\eta}=\sum_{i=1}^N p_i\delta_{\eta z_i},
+         \qquad \eta\in\mathbb S^1,\quad p_i>0,\ \sum_i p_i=1.
+\] The weights p have a law absolutely continuous with respect to the
+\((N-1)\)-dimensional simplex Lebesgue measure. No independence of p and
+\(\eta\), or even any specific marginal law of \(\eta\), is needed.
+Write \(m_j=\int z^j\,d\mu\) and use the standard monic OPUC convention
+\(\alpha_j=-\overline{\Phi_{j+1}(0)}\), \(0\le j<N\), including the
+terminal unit-modulus coefficient. Knowing \(m_1,\ldots,m_K\) is
+equivalent to knowing \(\alpha_0,\ldots,\alpha_{K-1}\).
+
+The following are exact finite-dimensional, almost-sure
+\textbf{identifiability} assertions (uniqueness among all rotations of
+the allowed support shapes), not a numerically conditioned
+reconstruction guarantee. For the usual independent uniform-origin and
+strictly positive simplex-density experiment, the same sharp
+smaller-prefix failures below also preclude a decoder that is merely
+almost surely correct under that joint law.
+
+\begin{itemize}
+\tightlist
+\item
+  For \(K=\lfloor N/2\rfloor+1\), almost every p is identifiable
+  \textbf{uniformly in the true rotation}: equality of its prefix with
+  that of any other rotated normalized nonnegative weighting on the same
+  shape forces equality of the two measures. Rotational symmetries of
+  the support do not need to be removed or labeled.
+\item
+  If the true weight law has a strictly positive density on the simplex
+  interior (in particular the Dirichlet(1,\ldots,1) law from a Haar
+  complex cyclic vector), the least K for almost-sure identification is
+  \[
+  \boxed{
+   K_{\mathrm{min}}(Z)=
+   \begin{cases}
+   (N+1)/2,&N\text{ odd},\\
+   N/2,&N\text{ even and }Z\text{ is a regular }N\text{-gon},\\
+   N/2+1,&N\text{ even and }Z\text{ is not a regular }N\text{-gon}.
+   \end{cases}}                                                   \tag{1}
+  \] Here N=2 is included: the regular exception is the antipodal pair,
+  while a nonantipodal pair cannot almost surely be recovered from its
+  first moment alone. The odd critical smaller prefix fails for every
+  interior weight. The nonregular even critical smaller prefix fails on
+  a nonempty open subset of the interior; we do \textbf{not} assert
+  failure on almost every weight in that case.
+\item
+  At the sufficient threshold \(K=\lfloor N/2\rfloor+1\), the same
+  generic identifiability holds even against an arbitrary
+  \textbf{countable collection of known fixed support shapes}, each
+  having at most N distinct nodes, with independently unknown rotations.
+  For two distinct N-node shapes not rotationally equivalent, their
+  corresponding prefix laws with absolutely continuous weights are
+  mutually singular.
+\end{itemize}
+
+In particular, for the literal fixed native unitary on every odd
+\(N\ge3\) with \(7\nmid N\) (and hence on the 41-primary tower), the
+a.s. minimal unknown-origin threshold is \((N+1)/2\). The whole rotated
+weighted measure, not just its spectrum, is almost surely measurable in
+that prefix. No fresh exact conditional randomness in later Verblunsky
+parameters remains in the filtration of this fixed known shape.
+
+\subsection{1. Real Fourier rank and generic rotated-shape
+identifiability}\label{dirac-BGS-TRACE-2067-0-trace2067-real-fourier-rank-and-generic-rotated-shape-identifiability}
+
+For a circle point \(z=e^{i\theta}\), put \[
+ v_K(z)=(1,\cos\theta,\sin\theta,\ldots,\cos K\theta,\sin K\theta)^T
+                 \in\mathbb R^{D},\qquad D=2K+1 .
+\] For any collection of s distinct points the matrix with these s
+columns has real rank exactly \(\min(s,D)\). Indeed after
+complexification an invertible row transformation gives the consecutive
+monomial rows \(z^{-K},\ldots,z^K\). Rescaling each column by
+\(z^K\ne0\) gives an ordinary complex Vandermonde matrix of the
+consecutive nonnegative degrees. Its rank is \(\min(s,D)\), and a real
+matrix has the same real and complex rank. This proof includes
+nonregular and highly symmetric supports.
+
+By jointly rotating both measures it suffices to take the true rotation
+to be one. Let the alternative shape \(W\) initially have M distinct
+nodes, \(1\le M\le N\); allow any relative rotation \(e^{i\phi}\). Let
+\(V_Z,V_\phi\) denote the two real feature matrices. Full prefix
+equality, including the unit zeroth moment, is equivalent to \[
+                    V_Z p=V_\phi q,qquad
+                   \sum p_i=\sum q_j=1 .                            \tag{2}
+\] When \(K=\lfloor N/2\rfloor+1\), \(D\ge N+2\). Both matrices have
+full column rank, and the rank of their concatenation equals the minimum
+of D and the number of distinct nodes in the union. If there are no
+shared nodes, the dimension of the real solution space of the
+homogeneous linear equation \(V_Z p-V_\phi q=0\) is \[
+                   t=N+M-\min(N+M,D)\le N-2.                       \tag{3}
+\] This dimension is constant over the complement of the finitely many
+relative rotations with a shared node.
+
+Here is a precise measure-zero argument for the continuously variable
+rotation, not just a rank calculation for each fixed rotation. On any
+open relative-angle chart with no shared node the concatenated matrix is
+smooth and of constant rank. Near any fixed angle choose a nonzero
+maximal square minor. Solving for its pivot coordinates gives a smooth
+linear parametrization of the homogeneous kernel by \(t\) free real
+coordinates. If \(t=0\), or if \(\sum p_i\) vanishes identically on this
+kernel, there is no normalized solution. Otherwise choose a kernel
+coordinate on which this mass functional is nonzero, shrink the chart to
+keep its coefficient nonzero, and solve the mass equation for that
+coordinate. The normalized kernel is therefore locally parametrized by
+\(t-1\) real parameters and one real rotation parameter. The q-mass
+equation in (2) follows from the zeroth row, so no additional
+independent normalization has been assumed.
+
+Projecting every such chart to p, we obtain locally smooth maps of total
+domain dimension \(t\le N-2\) into the \((N-1)\)-dimensional affine
+unit-mass hyperplane. Each image has measure zero: on bounded compact
+subcharts with a bounded first derivative, cover the parameter domain by
+cubes of mesh h, whose images lie in balls of diameter \(O(h)\); the
+total \((N-1)\)-volume bound is \(O(h^{N-1-t})\to0\). Countably many
+compact subcharts cover the full smooth charts including unbounded free
+coordinates, and a countable subcover of the relative-angle domain
+exists. Angles where the normalization functional is identically zero
+have no solutions and need not be parameterized. This proves nullity of
+the entire continuously rotated, disjoint alternative locus, even
+allowing q to be arbitrary real weights rather than just nonnegative
+ones.
+
+If there are r shared nodes at a particular relative rotation, the
+corresponding homogeneous solution dimension is \[
+             t=N+M-\min(N+M-r,D)=\max(r,N+M-D).
+\] All such rotations lie in the finite set of ratios of a node of Z and
+a node of W. Unless \(r=N\), we have \(t\le N-1\); intersecting with
+unit mass leaves an affine space of dimension at most \(N-2\), or no
+solution. Its projection to p is null. When \(r=N\), necessarily \(M=N\)
+and the two supports coincide. The full column rank implies the
+corresponding weights agree on the same nodes; that is equality of
+measures, not a failure of identification. Thus for each fixed
+alternative shape the p exceptional set is null independently of the
+true origin. Countably many such alternative shapes are handled by a
+countable union, which proves all the sufficient claims above.
+
+For measurability on one fixed shape, include the boundary of the
+simplex to obtain a compact space of measures (rotations times
+nonnegative normalized weights, mapped continuously to measures with the
+weak topology). The prefix map is continuous. Its singleton-fiber locus
+is Borel: for a countable separating family of continuous functions of
+the measure, the maximum and minimum over each compact prefix fiber are
+respectively upper and lower semicontinuous on the compact prefix image,
+and all their equalities characterize singleton fibers. On this locus
+the unique inverse is measurable, by these same separating tests
+(equivalently, a continuous map from a compact set restricted to unique
+fibers has a Borel inverse). The preceding rank proof allows zero
+alternative weights too, so no boundary ambiguity was dropped. This
+justifies exact measurability of the entire rotated measure, not merely
+formal parameter counting.
+
+\subsection{2. Sharpness on odd
+supports}\label{dirac-BGS-TRACE-2067-0-trace2067-sharpness-on-odd-supports}
+
+Let \(N=2n+1\), \(K=n\). Then \(D=N\). For each relative rotation
+\(\phi\) the Fourier feature matrix of the rotated \textbf{same} support
+is square and invertible by the preceding Vandermonde proof. Given any
+interior p, the unique solution \(q(\phi)=V_\phi^{-1}V_Zp\) is
+continuous near \(\phi=0\) and equals p there. It remains strictly
+positive and of unit mass for all sufficiently small relative angles.
+For every sufficiently small nonzero \(\phi\) the original and rotated
+supports are disjoint, since the finite set of nonzero pair-intersection
+rotations is separated from zero. These give distinct positive measures
+with the identical prefix, for every interior p.~In the independent
+uniform-origin and positive-density experiment no almost surely correct
+decoder can bypass the ambiguity by selecting a measurable fiber
+representative: locally the parameter coordinates (weight vector,
+origin) change smoothly and invertibly into (moment vector, origin) by
+the square feature matrix, on an open subset with joint positive
+density. Fubini in these coordinates shows a single selected measure per
+data value covers a null set there (the finitely many support-preserving
+relative rotations may be avoided by restricting to a sufficiently small
+origin interval). Every smaller prefix necessarily also fails on those
+same alternatives. Combining with the sufficient threshold proves the
+odd case of (1). This argument does not depend on spacing regularity or
+projective arithmetic independence.
+
+\subsection{3. Sharpness and the regular-polygon exception in even
+dimension}\label{dirac-BGS-TRACE-2067-0-trace2067-sharpness-and-the-regular-polygon-exception-in-even-dimension}
+
+Let \(N=2n\), \(K=n\), so \(D=N+1\). There is, up to a nonzero real
+scalar, a unique real trigonometric polynomial f of degree at most n
+vanishing at all original nodes \(z_i=e^{i\theta_i}\), namely the
+annihilating row of \(V_Z\). Its zeros on the circle are precisely the N
+distinct given nodes and are all simple: multiplying by \(e^{in\theta}\)
+gives a nonzero polynomial of degree at most \(2n\) in \(e^{i\theta}\);
+the N distinct roots exhaust its degree. Its real derivative
+\(f'(\theta_i)\) therefore has alternating signs in cyclic order, in
+particular both signs occur.
+
+The rotated support has the unique annihilating polynomial
+\(f(\theta-\phi)\). Since its column space is a hyperplane of
+\(\mathbb R^{N+1}\), a vector \(V_Z p\) belongs to that space if and
+only if \[
+                         F(p,\phi)=\sum_i p_i f(\theta_i-\phi)=0.      \tag{4}
+\] If this condition holds there is a unique real vector q in (2), and
+its mass is one. Near \((p,\phi)=(p_*,0)\) for any interior \(p_*\),
+this vector is positive by continuity: use the continuous
+full-column-rank left inverse of \(V_\phi\), and note that \(q=p_*\) at
+the base point.
+
+Suppose first Z is not a regular polygon. The derivative vector
+\(u=(f'(\theta_i))_i\) and second derivative vector
+\(v=(f''(\theta_i))_i\) are not proportional. Otherwise \(v=c u\) with
+real c, and \(f''-c f'\) is another real degree-at-most-n trigonometric
+polynomial vanishing at the N nodes. By uniqueness it equals some real
+multiple \(\lambda f\). Its Fourier coefficient equation is
+\((-j^2-icj-\lambda)\widehat f(j)=0\). A nonzero nonconstant Fourier
+coefficient exists, forcing \(c=0\), and all nonzero coefficients must
+then be supported at the same pair of frequencies \(\pm j_0\) with
+\(\lambda=-j_0^2<0\). There is no constant coefficient. Such a real
+sinusoid has exactly \(2|j_0|\) distinct simple circle zeros; since
+there are N, \(|j_0|=n\), i.e.~the zeros are a regular polygon. This
+contradicts the assumption, proving nonproportionality.
+
+Because u has both signs, there are strictly positive unit-mass weights
+p with \(u\cdot p=0\); this section intersects the simplex interior in a
+relatively open subset of its affine hyperplane. There exists such a
+\(p_*\), additionally satisfying \(v\cdot p_*\ne0\). Indeed if v
+vanished on that entire relatively open section, its linear functional
+would vanish on the affine section \(1\cdot p=1, u\cdot p=0\), implying
+\(v=c u+c'\mathbf1\) and then \(c'=0\). (This also holds for N=2, where
+the section is a single interior point.) We have just excluded that
+proportionality.
+
+For \(\phi\ne0\) put \(G(p,\phi)=F(p,\phi)/\phi\), extending
+analytically to the origin by Taylor expansion of f.~Since \(F(p,0)=0\)
+for every p, \[
+      G(p,0)=-u\cdot p,\qquad
+       \partial_\phi G(p,0)=\tfrac12 v\cdot p .
+\] At \((p_*,0)\) the first expression vanishes and the second is
+nonzero. The real implicit function theorem (using local coordinates on
+the unit-mass hyperplane) yields, in an open neighborhood of \(p_*\), a
+smooth relative rotation \(\phi(p)\) with \(G(p,\phi(p))=0\) and
+\(\phi(p_*)=0\). For all p in that neighborhood with \(u\cdot p\ne0\),
+the solution satisfies \(\phi(p)\ne0\). Shrink the neighborhood to
+guarantee all weights p and the corresponding q from (4) are strictly
+positive and \(|\phi(p)|\) meets no other node-intersection rotation.
+Then these two measures are distinct and have the same K-moment prefix.
+This is a nonempty open set of ambiguous positive weights, hence has
+positive probability for any strictly positive simplex density. It also
+rules out an almost surely correct decoder under the independent
+uniform-origin experiment, not merely geometric uniqueness: choose p in
+this open set near \(p_*\) with nonzero \(\phi(p)\). The prefix map from
+the N local real parameter coordinates (p, true origin) to its N real
+moments has nonsingular differential at this p, because its weight
+derivatives span the normalized support hyperplane and its origin
+derivative is transverse exactly when \(u\cdot p\) is nonzero. The
+competing parameter point is also regular: at relative \(\phi(p)\), the
+derivative
+\(\partial_\phi F(p,\phi(p))=\phi(p)\partial_\phi G(p,\phi(p))\) is
+nonzero (by shrinking the IFT neighborhood). Since \(f'\) has degree at
+most n and the measures agree on this moment prefix, the same derivative
+equals \(-u\cdot q\). Thus both distinct measures lie on locally
+invertible branches of the prefix map. Choose disjoint small
+neighborhoods giving distinct measures and overlapping open data images,
+as ensured by the inverse function theorem. Their joint parameter
+densities are strictly positive almost everywhere, so each branch pushes
+to a positive-density data law on that overlap. A decoder cannot
+coincide with the two distinct inverse measures for almost every data
+value there. Combined with smaller-prefix monotonicity and the general
+sufficient bound, it proves the nonregular even case of (1), including
+N=2.
+
+If instead Z is a regular N-gon, \(\theta_i=\theta_0+\pi i/n\) with
+indices \(0\le i<N\), take \(f(\theta)=\sin(n(\theta-\theta_0))\).
+Equation (4) becomes \[
+             -\sin(n\phi)\sum_{i=0}^{N-1}(-1)^i p_i=0.               \tag{5}
+\] The alternating sum is nonzero for almost every p under an absolutely
+continuous law. Hence every alternative rotation has
+\(\phi\in(\pi/n)\mathbb Z\), exactly the support-preserving rotations;
+by rank the weights agree as measures. For \(K<n\), the fixed-origin
+Fourier matrix already has fewer than N rows, so its real kernel
+contains a nonzero vector of zero total mass (the zeroth row). Every
+strictly positive p can be perturbed a small nonzero distance along it
+while retaining positive unit weights and all those moments. Under a
+strictly positive simplex density, Fubini along this affine linear
+kernel rules out an almost surely correct decoder even if the origin
+were additionally revealed. This proves the claimed sharp threshold for
+the regular polygon, including the antipodal pair.
+
+\subsection{4. Prefix Verblunsky equivalence, Haar cyclic law and exact
+conditional
+scope}\label{dirac-BGS-TRACE-2067-0-trace2067-prefix-verblunsky-equivalence-haar-cyclic-law-and-exact-conditional-scope}
+
+For a measure with N distinct nodes of positive weights, its monic
+orthogonal polynomials up to degree \(N-1\) are uniquely determined by
+the positive definite moment Gram matrices. At degree N use the monic
+node polynomial, which vanishes on the support. In the standard Szeg\H{o}
+recursion \(\Phi_{j+1}(z)=z\Phi_j(z)-\bar\alpha_j\Phi_j^*(z)\) with
+\(\Phi_0=1\), knowledge of the first K Verblunsky coefficients
+determines all monic polynomials through degree K; conversely the moment
+Gram equations determine the polynomials and
+\(\alpha_{j-1}=-\overline{\Phi_j(0)}\) through the same degree. To see
+the reverse moment implication explicitly, write
+\(\Phi_j(z)=z^j+\sum_{l<j}c_{j,l}z^l\). Orthogonality to constants gives
+\(m_j=-\sum_{l<j}c_{j,l}m_l\), \(m_0=1\); at j=N this is still true
+because the polynomial vanishes on the support. The first K complex
+moments and K coefficients thus determine one another without any
+approximation. The measurability argument applies to either prefix.
+
+For a fixed simple unitary with orthonormal eigenbasis, a Haar complex
+unit vector can be realized by independent standard complex Gaussians
+divided by their Euclidean norm. Its squared coordinate magnitudes in
+that eigenbasis are normalized independent exponential variables and
+have the Dirichlet(1,\ldots,1) law, which has a positive density on the
+interior. All coordinates are nonzero almost surely, so the vector is
+cyclic by the ordinary Vandermonde argument. If a fixed unitary has
+degeneracies, an analogous statement may be applied to its distinct-node
+support of size s (with s replacing N throughout), using the sums of
+squared coordinates in each eigenspace; their Dirichlet parameters are
+the eigenspace multiplicities. This concerns the cyclic spectral
+subspace, not a cyclic vector for the entire degenerate matrix.
+
+For the literal native map, the repository theorem FM-008 on frozen
+algebraic spectral simplicity establishes simple spectrum for every odd
+N with \(7\nmid N\) at every nonzero real algebraic exponent parameter.
+Its proof uses the actual total nonvanishing minors, a distinct-scale
+large imaginary-time nonvanishing witness for the discriminant, and
+Lindemann--Weierstrass for its grouped algebraic exponential polynomial.
+The literal \(t=N10^{-80}\) is nonzero algebraic. Thus (1) applies to
+the actual shape at those dimensions and not to an artificial ensemble;
+no simplicity assertion for other actual dimensions is added here. The
+exact prefix threshold proof is independent of the arithmetic nature of
+the nodes.
+
+In the resulting experiment, every later Verblunsky coefficient is
+measurable with respect to the exact identifying prefix and the
+\textbf{fixed} underlying spectral shape. Its regular conditional law
+given that information is therefore almost surely a point mass. This
+excludes replacing the late exact filtration by independent
+nondegenerate increments in this same fixed-shape experiment. It does
+NOT exclude asymptotic independence of a fixed number of coordinates
+under changing dimension, weak convergence, approximate or coarsened
+conditioning, or stochastic models with a genuinely random varying
+unknown spectral shape. Measurable reconstruction is not a stable
+inverse problem, and no quantitative conditioning estimate is proved.
+
+\subsection{5. Cross-shape singularity and contextual CUE
+distinction}\label{dirac-BGS-TRACE-2067-0-trace2067-cross-shape-singularity-and-contextual-cue-distinction}
+
+For a fixed shape the full prefix image of all rotations and nonnegative
+normalized weights is compact; its parametric domain has real dimension
+at most N. At the sufficient threshold \(2K>N\), the same elementary
+local Lipschitz covering estimate shows that this image has
+\(2K\)-dimensional Lebesgue measure zero in the moment coordinate space.
+For another N-node fixed shape not rotation equivalent, the result of \S{}1
+shows its prefix law assigns zero to this image, whereas the first law
+assigns one to it. This proves mutual singularity (maximal total
+variation distance) for these distinct fixed shapes. The countable-shape
+assertion is similarly exact and makes no claim about a continuous prior
+over all possible shapes.
+
+For context, for \(N\ge3\) and the sufficient threshold here, \(K<N\).
+The unrestricted moment map of distinct variable nodes and positive
+weights has full differential rank \(2K\): a real functional
+annihilating its derivative would be a real trigonometric polynomial f
+of degree at most K and with zero constant coefficient, such that
+\(f(\theta_i)=c\) for every node by the independent weight variations,
+and \(p_i f'(\theta_i)=0\) by the independent angular variations. Hence
+\(f-c\) would have N double zeros; since \(2N>2K\), it must be zero, and
+the functional trivial. By the local constant rank theorem and ordinary
+change of variables, any joint node/weight law with a continuous
+Lebesgue density (or more generally absolutely continuous law) on this
+domain pushes to an absolutely continuous prefix law. In particular this
+applies to the Haar-unitary CUE node-and-cyclic-weight law: see
+Killip--Nenciu, \emph{Matrix models for circular ensembles}, IMRN
+2004:50, pp.~2665--2701, \S{}3 and Proposition 3.3, preprint
+\href{https://arxiv.org/abs/math/0410034}{arXiv:math/0410034}, DOI
+10.1155/S1073792804141597. Thus the fixed-shape prefix law and that
+unrestricted CUE prefix law are also mutually singular at these growing
+prefixes. N=2 at K=2 is excluded from this particular
+unrestricted-moment absolute-continuity argument, because the terminal
+coefficient has modulus one.
+
+These are global, high-dimensional, exact-conditioning distinctions,
+\textbf{not} a counterexample to local eigenphase BGS or to weak
+finite-statistic CUE comparisons. Neither the canonical V\_N limit nor
+the remaining primitive signed force sum is evaluated.
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: 95c5e6a90e3867e6ee9b248f51930698981681f8f7699912d3b1080eace5b003
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{BGS-TRACE-2068: Native fixed-prefix random-vector CMV Gaussian law and exact
+terminal reciprocal-secular-derivative entropy
+criterion}\label{dirac-BGS-TRACE-2068-0-bgs-trace-2068:native-fixed-prefix-random-vector-cmv-gaussian-law-and-exact-terminal-reciprocal-secular-derivative-entropy-criterion}
+
+\textbf{BGS-TRACE-2068 candidate.} An auxiliary normalized complex
+Gaussian cyclic vector supplies random positive spectral weights of a
+deterministic unitary; it does not change its eigenvalues or the
+original point process with a uniform origin. This theorem establishes
+the genuinely native early fixed-prefix Verblunsky law and a terminal
+identity and conditional entropy limit for arbitrary deterministic
+simple spectra. Neither is by itself a CUE law or a proof of BGS.
+TRACE-2067 treats a different structural constraint, exact half-length
+reconstruction in the full deterministic-spectrum coefficient
+filtration.
+
+Let \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), be the actual native
+unitary on odd dimensions. In an exact eigenbasis write
+\(z_i\in\mathbb S^1\), counted with multiplicity. For the auxiliary Haar
+complex unit vector the spectral weights are
+\(w_i=E_i/\sum_{j=1}^N E_j\), \(E_i\) independent rate-one exponentials:
+take independent standard complex Gaussian coordinates, whose absolute
+squares are independent exponentials, and normalize; their complex
+isotropy gives Haar on the sphere. Group repeated eigenvalues if needed.
+Let \(\mu_N=\sum_i w_i\delta_{z_i}\), optionally rotate its full support
+by the same independent uniform unit scalar. The corresponding complex
+moments are \(m_k=\int z^k d\mu_N\). Write \(\Phi_k\) for the monic
+orthogonal polynomials and \(\alpha_{k-1}=-\overline{\Phi_k(0)}\) for
+their Verblunsky coefficients.
+
+The following claims hold.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  For every fixed \(l\), the actual native initial coefficient vector
+  satisfies \[
+          \sqrt N\,(\alpha_0,\ldots,\alpha_{l-1})
+                         \Longrightarrow (G_1,\ldots,G_l),          \tag{1}
+  \] where the G's are independent centered proper complex Gaussians of
+  second absolute moment one. This holds through the actual odd
+  dimensions, allowing multiplicities; it is a law of auxiliary vector
+  weights and optional rotation, not microscopic spectral convergence or
+  a claim for growing l.
+\item
+  For any deterministic simple n-point circle support
+  \(z_1,\ldots,z_n\), \(P(z)=\prod_i(z-z_i)\), with positive arbitrary
+  weights \(w_i\), the terminal nonunit-modulus parameter has the exact
+  identity \[
+    \boxed{\quad
+  \alpha_{n-2}=\overline{P(0)}
+     \frac{\sum_i z_i/(w_i|P'(z_i)|^2)}
+          {\sum_i 1/(w_i|P'(z_i)|^2)} .\quad}                       \tag{2}
+  \] The dual spectral measure from the last original orthonormal
+  polynomial has weights proportional to \((w_i |P'(z_i)|^2)^{-1}\); its
+  early parameters are the explicitly reversed original parameters up to
+  the terminal phase.
+\item
+  For the same simple deterministic spectra in a growing sequence, with
+  Haar complex vector weights, put \[
+      p_i=\frac{|P'(z_i)|^{-2}}{\sum_j |P'(z_j)|^{-2}},\qquad
+      H=\sum_i p_i\log(1/p_i),\qquad
+      \nu=\frac1H\sum_i p_i\log(1/p_i)\,\delta_{z_i}.
+  \] Suppose \(H\to\infty\). For any deterministic uniformly bounded
+  array of complex tests \(b_i\) on the support, the dual measure has
+  asymptotically deterministic conditional average, specifically \[
+    \frac{\sum_i b_i p_i/E_i}{\sum_i p_i/E_i}
+        -\frac{\sum_i b_i p_i\log(1/p_i)}{H}
+                      \xrightarrow{\mathbb P}0.                    \tag{3}
+  \] This holds jointly for every fixed finite list of such tests. In
+  particular removing the explicit phase \(\overline{P(0)}\), the
+  coefficient (2) differs by \(o_{\mathbb P}(1)\) from the deterministic
+  entropy-weighted barycenter \(\nu(z)\). If along a subsequence the
+  deterministic \(\nu\) converge weakly to a measure with at least
+  \(L+1\) support points, the first L dual Verblunsky parameters
+  converge in probability to those of that limit; equivalently the
+  phase-adjusted last L nonterminal original parameters concentrate
+  there.
+\end{enumerate}
+
+In particular for a perfect clock these entropy weights are uniform, and
+each fixed number of last nonterminal coefficient magnitudes tends to
+zero, despite (1) holding also for the clock and the Haar CUE example.
+For the actual native simple spectrum (e.g.~all \(N=41^\ell\) by
+FM-008), (2)--(3) give a precise reciprocal secular derivative datum
+needed for tail estimates. We do \textbf{not} presently prove divergent
+\(H\), its limiting entropy-weighted distribution or the full native CMV
+process, nor infer native BGS from any of them.
+
+\subsection{1. Early native Gaussian law by direct finite-vector
+moments}\label{dirac-BGS-TRACE-2068-0-bgs-trace-2068:early-native-gaussian-law-by-direct-finite-vector-moments}
+
+FM-013 gives actual fixed-time bounds
+\(|\operatorname{Tr}U_N^k|=O_k(1)\) for every fixed nonzero integer k
+through all odd N. Thus for fixed l the centered scaled vector \[
+       X_N=\frac1{\sqrt N}\sum_{i=1}^N(E_i-1)(z_i,z_i^2,\ldots,z_i^l)
+\] has conjugate covariance entries
+\(N^{-1}\operatorname{Tr}U_N^{k-j}\to\delta_{kj}\) and nonconjugate
+covariance entries \(N^{-1}\operatorname{Tr}U_N^{k+j}\to0\). This
+formula remains exact with repeated labels. The Gaussian limit follows
+directly from independence. For any fixed real linear combination of
+real and imaginary parts, write the resulting real variable as
+\(N^{-1/2}\sum_i c_i(E_i-1)\) with \(|c_i|\) bounded by a
+fixed constant. Its characteristic function is the product of
+\(\exp(-it c_i/\sqrt N)/(1-it c_i/\sqrt N)\), because E is rate-one
+exponential. At fixed t, the log of each factor is
+\(-t^2 c_i^2/(2N)+O_{t,l}(N^{-3/2})\), uniformly; summing the remainder
+gives \(o(1)\). The variance limit is exactly that of the independent
+proper complex Gaussian vector by the covariance identities. This proves
+the claimed finite-dimensional Gaussian limit. The noncentered mean term
+\(N^{-1/2}\operatorname{Tr}U_N^k\) tends to zero, and
+\(\sum_i E_i/N\to1\) by Chebyshev. Hence \(\sqrt N(m_1,\ldots,m_l)\) has
+that same limit. Multiplication by a common independent origin phase
+gives coordinate factors \(\xi^k\) and leaves the independent proper
+Gaussian law unchanged. These arguments use only fixed-time trace
+bounds, not a local law or growing-clock estimate.
+
+For fixed \(k\le l\) the Gram matrix \(G\) of \(1,z,\ldots,z^{k-1}\), with
+\(\langle f,g\rangle=\int\bar f g\,d\mu_N\), has diagonal exactly one
+and offdiagonal entries \(m_{j-\ell}=O_{\mathbb P}(N^{-1/2})\), hence
+\(G=I+O_{\mathbb P}(N^{-1/2})\) in its fixed-size norm. For all
+sufficiently large N there are at least k+1 distinct spectral labels:
+otherwise the fixed trace bounds imply macroscopic Haar convergence
+inconsistent with a uniformly bounded support size (equivalently the
+fixed unweighted Gram of size k+1 tends to I and has full rank). Write
+\(\Phi_k(z)=z^k+\sum_{j<k}c_j z^j\). Orthogonality to the previous
+powers gives the exact linear system \(G c=-b\), with
+\(G_{j,\ell}=m_{\ell-j}\) and \(b_j=m_{k-j}\) (indices start at zero).
+In particular \(b_0=m_k\). Inverting \(G\) on the event \(\|G-I\|<1/2\)
+gives \(c_0=-m_k+O_{\mathbb P}(N^{-1})\), by the norm bounds on
+\(G-I,b\); the event probability tends to one. Hence
+\(\alpha_{k-1}=\bar m_k+O_{\mathbb P}(N^{-1})\) and (1) follows. This
+proves the fixed-prefix comparison without even assuming simplicity of
+the entire native unitary.
+
+\subsection{2. Exact finite interpolation at the terminal
+end}\label{dirac-BGS-TRACE-2068-0-bgs-trace-2068:exact-finite-interpolation-at-the-terminal-end}
+
+Now consider any simple n-point spectrum and positive weights. For
+prescribed finite values \(f_i=f(z_i)\), the unique interpolating
+polynomial of degree \(\le n-1\) is \[
+                      f(z)=\sum_i f_i\,\frac{P(z)}{(z-z_i)P'(z_i)} .
+\] It is monic of degree \(n-1\) if and only if \(\sum_i f_i/P'(z_i)=1\).
+The squared norm is \(\sum_i w_i|f_i|^2\). The unique monic polynomial
+of smallest norm is its orthogonal projection \(\Phi_{n-1}\), since any
+other monic polynomial is \(\Phi_{n-1}\) plus a lower-degree polynomial
+orthogonal to it. Weighted Cauchy--Schwarz under the displayed
+constraint gives the exact minimizer and its squared norm: \[
+      \Phi_{n-1}(z_i)=\frac{c}{w_i\overline{P'(z_i)}},\qquad
+                     c=\left(\sum_i\frac{1}{w_i|P'(z_i)|^2}\right)^{-1},
+                     \qquad \|\Phi_{n-1}\|_\mu^2=c .
+\] Every denominator is nonzero by simple spectrum and positive weights.
+Evaluating the interpolation at zero gives \[
+       \Phi_{n-1}(0)
+           =-P(0)c\sum_i\frac{\bar z_i}{w_i|P'(z_i)|^2}.
+\] Its negative conjugate is (2), since \(|z_i|=1\). This proves the
+identity in the exact finite system.
+
+The spectral measure under the normalized last-vector
+\(\phi_{n-1}=\Phi_{n-1}/\sqrt c\) has weights \[
+         \tilde w_i=|\phi_{n-1}(z_i)|^2 w_i
+             =\frac{(w_i|P'(z_i)|^2)^{-1}}{\sum_j(w_j|P'(z_j)|^2)^{-1}}.        \tag{4}
+\] The transformation of positive-simplex weights is a smooth involution
+(apply it twice), preserving absolute continuity. This does not change
+the support.
+
+In fact the complete finite duality admits two direct derivations. Use
+the unnormalized weights \(\widehat w_i=(w_i|P'(z_i)|^2)^{-1}\), which
+give the same monic dual polynomials and parameters as (4).
+
+First, for every \(0\le k\le n\), form the Toeplitz Gram determinant
+\(D_k(w)\) of the monomials \(1,z,\ldots,z^{k-1}\), with \(D_0=1\),
+allowing unnormalized positive weights. By Cauchy--Binet on the weighted
+Vandermonde matrix, \[
+ D_k(w)=\sum_{|I|=k}\left(\prod_{i\in I}w_i\right)|\Delta(z_I)|^2 .
+\] For \(I\) of size k and \(J\) its complement,
+\(|\Delta(z)|^2=|\Delta(z_I)|^2|\Delta(z_J)|^2\prod_{i\in I,j\in J}|z_i-z_j|^2\)
+and
+\(\prod_{i\in I}|P'(z_i)|^2=|\Delta(z_I)|^4\prod_{i\in I,j\in J}|z_i-z_j|^2\).
+Taking the complementary term in \(D_{n-k}(w)\) and dividing by
+\(D_n(w)=(\prod_i w_i)|\Delta(z)|^2\) therefore gives exactly \[
+ \boxed{\quad D_{n-k}(w)/D_n(w)=D_k(\widehat w)\quad(0\le k\le n).\quad} \tag{5}
+\] In particular no normalization factor is omitted on the unnormalized
+dual side. The monic norm ratio \(\|\Phi_j\|^2=D_{j+1}/D_j\) follows by
+triangular Gram--Schmidt with unit leading coefficients. Using the Szeg\H{o}
+norm recurrence \(1-|\alpha_j|^2=D_{j+2}D_j/D_{j+1}^2\), which is
+invariant under scaling all weights, (5) gives \[
+              |\alpha_{n-k-2}(w)|=|\widehat\alpha_k|\qquad(0\le k\le n-2).
+\] Here and below \(\widehat\alpha_k\) are the dual parameters. For
+clarity the norm recurrence follows already from finite orthogonality:
+\(\Phi_j^*\) has constant term one and is orthogonal to
+\(z,\ldots,z^j\), so \(z\Phi_j-\Phi_{j+1}=\bar\alpha_j\Phi_j^*\);
+orthogonality to the degree-j reversed polynomial and its equal norm
+yield the stated norm recurrence.
+
+The full complex relation, not only its modulus, follows from an exact
+interpolation formula. Write \(G_k=\widehat\Phi_k\) for the dual monic
+polynomial of degree \(0\le k\le n-2\),
+\(\widehat h_k=\sum_i\widehat w_i|G_k(z_i)|^2\). Define candidate
+original values \[
+        f_i=\frac{\overline{G_k(z_i)}}{\widehat h_k w_i\overline{P'(z_i)}} .
+\] The unique interpolation polynomial \(f\) of degree at most \(n-1\)
+at these values has degree at most \(n-k-1\) precisely if
+\(\sum_i f_i z_i^j/P'(z_i)=0\) for \(0\le j<k\). To see this
+equivalence, the sum is the coefficient of degree \(n-1\) of the
+interpolation of \(z^j f\); repeatedly starting at j=0 eliminates the
+highest k coefficients, so \(z^j f\) is of degree at most \(n-1\) at
+each subsequent step. The same test at j=k then gives the leading
+coefficient of \(f\) at degree \(n-k-1\). For the displayed \(f_i\) the
+sums with \(j<k\) vanish by dual orthogonality, and the sum at \(j=k\)
+is \(\widehat h_k^{-1}\sum_i\widehat w_i z_i^k\overline{G_k(z_i)}=1\) by
+dual monicity. Thus \(f\) is monic of degree \(n-k-1\).
+
+For every original orthogonality test \(0\le j<n-k-1\), \[
+ \sum_i w_i f_i\bar z_i^j
+          =\widehat h_k^{-1}\overline{\sum_i z_i^jG_k(z_i)/P'(z_i)}=0,
+\] because \(z^jG_k\) has degree at most \(n-2\) and its interpolation
+coefficient of degree \(n-1\) vanishes. Hence \(f=\Phi_{n-k-1}\).
+Lagrange expansion at zero now gives \[
+  \Phi_{n-k-1}(0)
+      =-\frac{P(0)}{\widehat h_k}
+               \overline{\sum_i\widehat w_i z_iG_k(z_i)}
+      =-P(0)\widehat\alpha_k .
+\] For the last equality integrate the dual Szeg\H{o} recurrence
+\(G_{k+1}=zG_k-\overline{\widehat\alpha_k}G_k^*\), use orthogonality of
+\(G_{k+1}\) to 1 (k+1\textless n), and
+\(\sum_i\widehat w_i G_k^*(z_i)=\widehat h_k\), again by monicity and
+orthogonality. Therefore \[
+ \boxed{\quad
+   \alpha_{n-k-2}=\overline{P(0)}\,\overline{\widehat\alpha_k}
+             \quad(0\le k\le n-2),\qquad
+             \widehat\alpha_{n-1}=\alpha_{n-1}.\quad}               \tag{6}
+\] The last equality follows from the same support polynomial P. This
+includes (2) at k=0 and gives the full reversed terminal sequence with
+its exact scalar phase (\(\alpha_{n-1}=-\overline{P(0)}\)). The reversal
+(6) is the known finite Verblunsky mirror relation of Killip--Nenciu,
+\emph{Matrix models for circular ensembles}, Proposition B.2
+(arXiv:math/0410034, p.~25); no priority for this identity is claimed.
+The elementary interpolation proof identifies the associated
+inverse-derivative weights and fixes phases without extra external
+load-bearing results. Its use below is as a conditional terminal-weight
+analysis and sharp contrast with the native early fixed-prefix law.
+
+\subsection{3. Reciprocal-derivative entropy
+limit}\label{dirac-BGS-TRACE-2068-0-bgs-trace-2068:reciprocal-derivative-entropy-limit}
+
+For the auxiliary Haar complex vector, insert \(w_i=E_i/\sum_j E_j\) in
+(4). The common factor cancels: \(\tilde w_i=p_iY_i/\sum_j p_jY_j\) with
+\(Y_i=1/E_i\) independent. No eigenvalue randomness has been introduced.
+Suppose \(H=\sum p_i\log(1/p_i)\to\infty\). For all sufficiently large
+n, take \(T_i=H/p_i\ge1\). The elementary tail bound
+\(\mathbb P(Y_i>t)=1-e^{-1/t}\le1/t\) gives \[
+              \mathbb P(\exists i:Y_i>T_i)\le \sum_i p_i/H=1/H .
+\] For \(T\ge1\) direct integration using the exponential density gives
+\[
+ \mathbb E[Y\mathbf1_{Y\le T}]=\int_{1/T}^{\infty}e^{-u}\frac{du}{u}
+                                 =\log T+O(1),\qquad
+ \mathbb E[Y^2\mathbf1_{Y\le T}]\le C T .
+\] For the first equality split at u=1, use \(|e^{-u}-1|\le u\) for
+\(0\le u\le1\), and bound the fixed tail; the second integral has \(u^{-2}\) and
+is bounded by \(T\).
+
+Set \(Y_i^0=Y_i\mathbf1_{Y_i\le T_i}\). The independent sum
+\(S^0=\sum_i p_iY_i^0\) has \[
+        \mathbb E S^0=H+\log H+O(1),\qquad
+        \operatorname{Var}S^0\le C\sum_i p_i^2 T_i=C H.
+\] For a deterministic array \(|b_i|\le B\) the analogous
+complex \(R^0=\sum_i p_i b_i Y_i^0\) has \[
+   \mathbb E R^0=\sum_i p_i b_i\log(1/p_i)+O_B(\log H+1),
+       \qquad \mathbb E|R^0-\mathbb E R^0|^2\le C B^2 H .
+\] Here the cross terms vanish by independence, and the complex variance
+is the mean-square modulus. Divide by H; both fluctuations are
+\(o_{\mathbb P}(1)\). On the event with no truncation all original and
+truncated sums coincide simultaneously, and that event has probability
+tending to one. Thus \(S/H\to1\) and
+\(R/H-\sum_i p_i b_i\log(1/p_i)/H\to0\) in probability, giving (3). The
+proof does not require the maximal \(p_i\) to go to zero; divergent entropy
+handles the aggregate tail by the adaptive truncation. It gives
+simultaneous convergence for any fixed finite list of uniformly bounded
+tests by the union bound.
+
+Taking \(b_i=z_i^k\) for a fixed arbitrary list of integer k proves
+convergence of the corresponding dual moments to those of \(\nu\) with
+\(o_{\mathbb P}(1)\) error. If deterministic \(\nu\) converge weakly to
+a measure with at least L+1 support points, its degree-L monomial Gram
+matrices are positive definite. Consequently their finite linear solves
+are continuous at the limiting matrices, and the first L dual parameters
+converge in probability to those of this limit. If a Gram limit is
+singular no assertion is made for the corresponding coefficients.
+Formula (6) transfers those L parameters to the last L original
+nonterminal ones up to the explicit determinant phase. In particular at
+the penultimate parameter (2) the entropy-weighted barycenter criterion
+always follows directly from (3).
+
+For a perfect clock \(z_i=e^{it}e^{2\pi i i/n}\), \(P(z)=z^n-e^{int}\),
+\(|P'(z_i)|=n\); hence \(p_i=1/n\), \(H=\log n\), and \(\nu\) is the
+uniform clock measure, converging weakly to Haar. The limiting Haar
+orthogonal polynomials are powers \(z^k\), so all of its Verblunsky
+coefficients vanish. Thus every fixed number of last nonterminal
+original coefficient magnitudes tends in probability to zero, even
+though its first fixed coefficients have exactly the Gaussian limit (1),
+because all fixed nonzero traces are zero for \(n\to\infty\). In contrast, the
+actual Haar CUE unitary with a fixed basis vector (equivalently an
+independent Haar vector by unitary invariance) has \(\alpha_{n-2}\)
+uniform in the unit disk: Killip--Nenciu, \emph{Matrix models for
+circular ensembles}, IMRN 2004, Proposition 3.3, equation (3.5),
+arXiv:math/0410034, doi:\allowbreak 10.1155/\allowbreak S1073792804141597. This elementary
+finite-clock comparison concerns coefficient laws, not an inference that
+such coefficients together with early Gaussian convergence uniquely
+classify unknown deterministic spectra. The CUE theorem is contextual
+only and not a hypothesis of (1)--(5).
+
+\subsection{4. Scientific interpretation and
+limitations}\label{dirac-BGS-TRACE-2068-0-bgs-trace-2068:scientific-interpretation-and-limitations}
+
+Kolganov--Trunin, \emph{Streamlined Krylov construction and
+classification of ergodic Floquet systems}, arXiv:2412.19797v3 (May
+2025), Phys. Rev.~E 111 L052202, doi:\allowbreak 10.1103/\allowbreak PhysRevE.111.L052202,
+propose a conjectural coefficient-profile classifier, not an inference
+from early fixed coefficients alone. Killip--Stoiciu, \emph{Eigenvalue
+statistics for CMV matrices: from Poisson to clock via circular beta
+ensembles}, arXiv:math-ph/0608002, Theorem 1.7 and the relative-phase
+martingale proof in Section 4, use independent rotationally invariant
+coefficient laws with precise decay assumptions. Neither hypothesis can
+be replaced by random weights on the fixed native spectrum without a
+further argument; TRACE-2067 gives an exact deterministic-support
+filtration constraint. All probabilistic calculations here are
+elementary auxiliary weight integrals/characteristic functions, finite
+orthogonalization and exact interpolation. FM-013 is the sole
+model-specific positive hypothesis in (1). For the actual native
+spectrum the denominator in (2)--(4) is well-defined at simple
+dimensions (FM-008 for \(7\nmid N\), including \(N=41^\ell\)); terminal
+limits depend on presently unestimated reciprocal secular derivatives.
+In particular nothing here gives the native \(H\to\infty\), its
+entropy-weighted barycenter, independent Verblunsky increments at linear
+clocks, actual primitive force sum, the fixed canonical plateau, or
+Sine2. These are new actual early and conditional terminal coefficient
+statements with an explicit deterministic clock adverse comparison, not
+another spectral ensemble substituted for the native pin.
+\endgroup
