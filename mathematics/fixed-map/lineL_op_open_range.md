@@ -116,8 +116,7 @@ log₁₀ q₀ = 13.2 / 12.3 / 12.3 / 12.2. **c_W := 10^−25.62 ≤ min_F c_F, 
 θ_j = ν₀y′Tr(λ^{−j}α_v)/(2h). If α_v = 0 or α_v ∈ hO then all θ_j ∈ Z and κ(d,0) = i^d J_d(0) = δ_{d,0} (Neumann/Graf addition theorem),
 so R(v) = δ_{v,0}Σ|w|². Hence Σ_{x∈O}|A(x)|² = 1 and Σ_{β mod h}|Ẑ(β/h)|² = h². At a level q | h the analogous sum is **not** 1 (the twist sits
 at h/q). Theorem U is the exact L² statement behind Conjecture C1 (BGS-TRACE-247); **it does not imply C1** and controls no individual level.
-Referee caveat: the congruence form of the TRACE-206 phase P(n) (the ψ_d coefficients) is taken as given (supported numerically, [N] at
-m = 5, 7, 9).
+The original referee took the congruence form of the phase as given and checked it numerically at m = 5, 7, 9. The exact proof is BGS-TRACE-212 (Line I §3, congruence [P]): P(n) ≡ y′·Nm(α_n) (mod 2h) by λλ̄ = 1 and ψ(d) = y′x_d − 2h y_d. Thus the congruence used in this autocorrelation calculation is a proved input, not a hypothesis of frozen R′. The finite numerical checks remain independent diagnostics.
 
 ## 4. Theorem W and K2′ without OP (BGS-TRACE-245, 246)
 

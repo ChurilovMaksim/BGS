@@ -2,7 +2,7 @@
 
 **Registry:** BGS-TRACE-1827. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
 
-**Scope.** The identities below hold for a finite unitary matrix with a strictly contractive first block. For the literal fixed-coupling tower take \(Q=\mathrm{Ad}\,U_N|_{I^\perp}\), \(P\) the traceless diagonal in the exact kick eigenbasis, \(n=N^2-1\), \(d=N-1\), \(N=41^j\), using the contraction from TRACE-1351 as in TRACE-1548. Only the identities and the common-uniform-carrier transfers concern the actual model. The sharp finite-field example is a *different* sequence of one-body unitaries, not a counterexample to native BGS. An adjoint phase process is not the one-body Sine₂ process. No pinned canonical limit is evaluated here.
+**Scope.** The identities below hold for a finite unitary matrix with a strictly contractive first block. For the literal fixed-coupling tower take \(Q=\mathrm{Ad}\,U_N|_{I^\perp}\), \(P\) the traceless diagonal in the exact kick eigenbasis, \(n=N^2-1\), \(d=N-1\), \(N=41^j\), using the contraction from TRACE-1363 as in TRACE-1548. Only the identities and the common-uniform-carrier transfers concern the actual model. The sharp finite-field example is a *different* sequence of one-body unitaries, not a counterexample to native BGS. An adjoint phase process is not the one-body Sine₂ process. No pinned canonical limit is evaluated here.
 
 ## 1. Two complementary first-return matrices
 

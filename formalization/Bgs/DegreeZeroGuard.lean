@@ -1,4 +1,4 @@
-import Std
+import Mathlib
 namespace Bgs.DegreeZeroGuard
 
 theorem phase_exponent (e j s : Nat) (hs : 2*j+2+s ≤ e) :
@@ -33,6 +33,8 @@ theorem seven_calibration :
       (((56:Rat)/9)/(1-(1:Rat)/7) - ((32:Rat)/7)/(1-(1:Rat)/343)
         + (-440+(280:Rat)/(7^4))/(441*(1-(1:Rat)/(7^8)))) =
       (187432:Rat)/114095 := by
-  native_decide
+  norm_num
 
 end Bgs.DegreeZeroGuard
+
+#print axioms Bgs.DegreeZeroGuard.seven_calibration

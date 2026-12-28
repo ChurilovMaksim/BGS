@@ -1,0 +1,11 @@
+# Exact Lean CI axiom-disclosure audit
+
+The successful exact-head [formalization workflow](https://github.com/ChurilovMaksim/BGS/actions/runs/52091972857/job/161072887779) compiled all default Bgs imports on PR #559. From the decoded raw job log (SHA-256 recorded in census.json), every `#print axioms` disclosure was extracted byte-for-byte after removing timestamps (disclosures.txt), along with the observed successful-build line. Raw CI setup logs are deliberately not deposited. The script can verify either the original exact decoded log or the deposited complete disclosure snapshot. Exact-source optional mode traverses imports at the tested commit, checks the tree SHA, and performs a comment/string-stripped lexical scan.
+
+```
+python census.py disclosures.txt --repo /path/to/BGS --ref 8561e09137fc5021a2e8b57e95daf2eb669b8652
+```
+
+2,945 printed records (2,944 distinct printed names), 736 axiom-free records, 39 whose reported axioms include native-decide evaluation in ten modules, and no unexpected printed axioms besides the ordinary foundations or native-decide reliance. `choice` is printed unqualified in eight existing Mathlib-context records. Static 536-module import closure: no uncommented `sorry`, `admit`, or explicit `axiom` command identified, 133 `native_decide` occurrences in 41 modules. Static matching is only a lexical guard; the count of printed records is not a count of all theorems, and unprinted declarations are not individually covered by the log. Native evaluation uses a trusted compiler/runtime path, unlike pure kernel-reduction `decide +kernel`. This is a rigor-tier inventory, not evidence that these exact finite results are false; none is silently promoted to an unconditional formal proof of the complete corresponding analytical result.
+
+The companion `map_claims.py` binds the 41 native-decision-containing source files to all 51 directly linked historical registry IDs at the exact same tree. All 51 have a recorded independent scoped proof audit and a PASS finite replay, which supplies a separate evidence path. This does not imply a proof-specific transitive Lean dependency map or imply that the independent controls alone prove an asymptotic theorem. The current round proposes replacing five small native computations in three files while retaining the original statements; compiler confirmation is pending.

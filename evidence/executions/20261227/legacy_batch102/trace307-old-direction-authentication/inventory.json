@@ -1,0 +1,113 @@
+{
+  "pin": "df9452b3320873632622e9da4f537dd44b7082f2",
+  "shallow": "true",
+  "ref_count": 9,
+  "reachable_commit_count": 2969,
+  "source_hashes": {
+    "computations/verification/lineN6/code/cert_core.py": "1b2195981c87dab7be5b40e0bef194e2487bab0a0ac2db0cf2caccd22064b7e2",
+    "computations/verification/lineN12/code/a_ops.py": "f5d5284e52bf784e014b0334d447559723f7b7678ec46e9db61bc3253827df79",
+    "computations/verification/lineN12/code/f_adapted.py": "8aeb0862719aa1ef970fead436835dcbb645da945efcf3c5bcd73b918c93f23a",
+    "computations/verification/lineN12/SHA256_N12.txt": "42525758ce5eceeca04fb76f1c6a2b710d6c86e4e25dc2187a2fcfe7d4d861aa",
+    "computations/verification/lineN12/logs/adapted_norm_t0.0_k0.45.json": "e4bc6285d95824401f60b62b64f446bcfeb0aed80186e4e9fdf69a9eddea13e1",
+    "evidence/executions/20261101/lineNgas/EXCLUDED.md": "a2dc35e139a1bc6383dbf37b5530cfafc550aaf0cae630febebc8a5366eb1a49",
+    "evidence/executions/20261101/lineNgas/excluded.json": "c81266946a4f3d88bb84177847e2e95d88b17fb345418aa3505944d6ae9ec5af",
+    "evidence/executions/20261101/lineNgas/receipt.json": "a7d1f46a653bb7f46181872907badaabdbfddd419c9e57180f3259a689ff2beb",
+    "evidence/executions/20261101/lineNgas/manifests.log": "229254e3ba94a7f75722f6526d2a12e068e4a41c7c388ac01158501fb2e20d1e"
+  },
+  "excluded_originals": [
+    {
+      "path": "computations/verification/lineN12/logs/adapted_norm_t0.0_k0.45.npz",
+      "source": "/workspace/bgs-lineN/N12/logs/adapted_norm_t0.0_k0.45.npz",
+      "bytes": 15699622,
+      "sha256": "a4b36f30c1e75ffce8435c15190f2eebbe5faca49371b5af71e46987e3c10fe3"
+    },
+    {
+      "path": "computations/verification/lineN12/logs/a_ops.npz",
+      "source": "/workspace/bgs-lineN/N12/logs/a_ops.npz",
+      "bytes": 239147580,
+      "sha256": "c7f741182b9b92da8d887be32dacc32fabadc12021e1579ed2d2e5c72b962550"
+    }
+  ],
+  "exact_path_history": [],
+  "reachable_candidate_paths": [
+    [
+      "03d81f6f33a9ad8ad7262f6cdbbb905829ceffb3",
+      "archive/branch-snapshots/m1-cross-energy/archive/legacy-workspace/data/legacy/ensemble_moments/phi_ensemble.json"
+    ]
+  ],
+  "all_reachable_npz": [
+    {
+      "oid": "7d05b3a41815ea1bf71c9ebde7821806948afc45",
+      "path": "computations/verification/lineN14/logs/b_cp2_Yc_0.28.npz",
+      "size": 3920658,
+      "members": [
+        "Yc.npy"
+      ]
+    },
+    {
+      "oid": "97cb1bdaf3fd74507e09355522114b7eb59d9faa",
+      "path": "computations/verification/lineN14/logs/b_cp2_Yc_0.3.npz",
+      "size": 3920658,
+      "members": [
+        "Yc.npy"
+      ]
+    },
+    {
+      "oid": "12168f8e0da5bc78ff5ed029b9fff6ada177f80b",
+      "path": "computations/verification/lineN14/logs/b_cp_Yc.npz",
+      "size": 3920658,
+      "members": [
+        "Yc.npy"
+      ]
+    },
+    {
+      "oid": "7855eede8ee4a81fe40dba5c2063b5b2939b152c",
+      "path": "evidence/reference/r82/q_curve_N199.npz",
+      "size": 5717,
+      "members": [
+        "q.npy",
+        "s2.npy",
+        "mu4.npy",
+        "mu6.npy"
+      ]
+    },
+    {
+      "oid": "81de75e791a78fc4c419c01a8831dd0344d4bb97",
+      "path": "evidence/reference/r82/q_curve_N3571.npz",
+      "size": 85318,
+      "members": [
+        "q.npy",
+        "s2.npy",
+        "mu4.npy",
+        "mu6.npy"
+      ]
+    },
+    {
+      "oid": "e0161529df8386797573c6eb1be9c63b72af2fd6",
+      "path": "supplement/fixed_map/report-audit/monodromy_eigenangles.npz",
+      "size": 27340,
+      "members": [
+        "N41_kappa0.0001.npy",
+        "N41_kappa0.0004.npy",
+        "N239_kappa0.0001.npy",
+        "N239_kappa0.0004.npy",
+        "N1393_kappa0.0001.npy",
+        "N1393_kappa0.0004.npy"
+      ]
+    },
+    {
+      "oid": "c8d1f28582c2668041b1dcaa3c6ea9aa49b1adf5",
+      "path": "archive/branch-snapshots/m1-cross-energy/archive/legacy-workspace/data/diagnostics/rigidity_spectra.npz",
+      "size": 1538373,
+      "members": [
+        "arith.npy",
+        "goe.npy"
+      ]
+    }
+  ],
+  "other_tracked_array_paths": [
+    "computations/verification/lineN14/logs/b_cp2_Yc_0.28.npz",
+    "computations/verification/lineN14/logs/b_cp2_Yc_0.3.npz",
+    "computations/verification/lineN14/logs/b_cp_Yc.npz"
+  ]
+}

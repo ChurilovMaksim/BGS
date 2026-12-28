@@ -1,0 +1,19 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "234f7e59f3ad25d9eda8c5337acd8b419a27fca3",
+  "date": "2026-12-28",
+  "scope": "complete fresh historical TRACE208 scoped computer-assisted proof",
+  "claims": [
+    {
+      "id": "BGS-TRACE-208",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch105_20261228/trace208-v0-full.md",
+      "finite_replay": "evidence/executions/20261228/legacy_batch105/trace208-v0/replay_scalar_receipt.py",
+      "finite_replay_status": "PASS_FULL_FRESH_ALL_8_SECTORS",
+      "lean_constituent": null,
+      "lean_status": "unchanged_existing_links",
+      "scope": "Complete fresh scoped TRACE208: all eight actual original Line H sector contours have now been independently replayed under the original Arb operator and classical IEEE CA-fp premises. Dominant V0 uses freshly regenerated original raw arrays, authenticated pre/post hashes, exact reflector and independent Fraction redecision after 14 anchors through order32. Outer R=1.5 factor <0.851780 and small-disc r=.05 factor <0.884417; counts exactly one algebraically simple eigenvalue outside R and in the small disc, modulus in the original [1.846834,1.946835]. The remaining spectrum is strictly inside |z|<1.5. Four E and three nonleading V sectors independently fresh, with actual array identity for V2/V4/V6. No replacement of original operator, no full Lean proof or canonical BGS conclusion."
+    }
+  ]
+}

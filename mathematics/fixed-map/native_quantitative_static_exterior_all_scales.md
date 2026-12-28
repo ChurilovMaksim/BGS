@@ -4,7 +4,7 @@
 
 ## Statement and boundary
 
-Retain the literal fixed-coupling tower \(N=41^n\), \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), with zero boundary character. Let \(Q=\operatorname{Ad} U_N|_{I^\perp}\). In the exact kick eigenbasis let \(P\) be the centered diagonal projection of rank \(d=N-1\), and use the complementary projection \(R\). In this splitting write \(Q=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)\), with the established uniform \(\|A\|\le\rho<1\) of TRACE-1351. For any \(\eta\in\mathbb T\) write \(V=\bar\eta Q\) and \(A',B',C',D'\) for its blocks. Set
+Retain the literal fixed-coupling tower \(N=41^n\), \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\), with zero boundary character. Let \(Q=\operatorname{Ad} U_N|_{I^\perp}\). In the exact kick eigenbasis let \(P\) be the centered diagonal projection of rank \(d=N-1\), and use the complementary projection \(R\). In this splitting write \(Q=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)\), with the established uniform \(\|A\|\le\rho<1\) of TRACE-1363 (TRACE-1351 treats the separate classical gap). For any \(\eta\in\mathbb T\) write \(V=\bar\eta Q\) and \(A',B',C',D'\) for its blocks. Set
 \[
  X=(I-A')^{-1}B',\qquad W=D'+C'X=\bar\eta\bigl(D+C(\eta-A)^{-1}B\bigr).
 \]

@@ -2,18 +2,25 @@
 
 Two editions serve different purposes:
 
-- [Living research manuscript (PDF)](BGS_unified.pdf) and [TeX source](BGS_unified.tex): the continually reconciled technical record, including the claim concordance and source links.
+- [Living research manuscript (current artifact receipt)](current_snapshot.json) and [TeX source](BGS_unified.tex): the continually reconciled technical record, including the claim concordance and source links. See the verified artifact and reconstruction instructions below; the direct [previous PDF snapshot](BGS_unified.pdf) is historical when the current artifact is chunked.
 - [Standalone monograph (PDF)](monograph/BGS_standalone_edition.pdf) and [source archive](monograph/BGS_standalone_edition_source.tar.xz): a separate reader edition, not the continually updated PDF.
 
 <!-- BEGIN GENERATED: manuscript snapshot (render_status.py). Do not edit by hand. -->
 
-## Checked-in PDF
+## Checked-in PDF artifact
 
-**2053 pages**; verified typesetting build on 2026-12-27 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
+The full current PDF is stored as verified exact byte parts because the Git connector has a request-size limit. The direct `BGS_unified.pdf` is the previous historical snapshot, not this build.
 
-SHA-256: `b51694a22c0740a938c24dae27c7c91ad2c5354308bfc50eb405c52f7627cdb4`.
+Reconstruct the identical PDF with `python computations/maintenance/manuscript_pdf_parts.py --output BGS_unified_current.pdf` from the repository root.
 
-**The TeX inputs have changed since this build.** The PDF is a historical snapshot until rebuilt.
+- [BGS_unified.pdf.part01](artifacts/20261228_reconciled/BGS_unified.pdf.part01) — 9500000 bytes.
+- [BGS_unified.pdf.part02](artifacts/20261228_reconciled/BGS_unified.pdf.part02) — 9421480 bytes.
+
+**3209 pages**; verified typesetting build on 2026-12-28 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
+
+SHA-256: `06149522158915108d006fbf5d679e56821283e3b90918a9bebb1412ef421a17`.
+
+The recorded TeX input hashes match the checked-in source.
 
 [Build receipt](current_snapshot.json). Typesetting verification does not certify mathematical truth.
 

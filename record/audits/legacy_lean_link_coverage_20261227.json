@@ -1,15 +1,15 @@
 {
   "schema": "bgs-legacy-lean-link-coverage-v1",
   "scope": "All registered Lean source links for current historical audit IDs, checked against actual local import closure of exact-head default Bgs build. Compilation of a linked module does not establish equivalence to or proof of whole registry claim. Pending/open or finite guards are not promoted by compilation.",
-  "tested_head": "a3d88d0f922d3db387233d90f424f97c266fb0ab",
-  "workflow_run": 52074420941,
-  "job_id": 161016507404,
+  "tested_head": "9381024db81a772677e80248fa611476d3549054",
+  "workflow_run": 52093369926,
+  "job_id": 161077328453,
   "build_status": "success",
-  "reviewed_claims": 1589,
-  "linked_claims": 576,
-  "compiled_linked_claims": 572,
-  "compiled_links": 705,
-  "all_links": 710,
+  "reviewed_claims": 1611,
+  "linked_claims": 601,
+  "compiled_linked_claims": 591,
+  "compiled_links": 737,
+  "all_links": 752,
   "rows": [
     {
       "id": "BGS-CAYLEY-001",
@@ -695,6 +695,11 @@
       "tested_source_sha256": "1a1ac4279eb6fdc738294462bbf8606faf0b2e4892e26e90062bfff33cba60ec"
     },
     {
+      "id": "BGS-TRACE-106",
+      "file": "formalization/Bgs/Trace106PositiveSquare.lean",
+      "status": "REVALIDATION_NEEDED"
+    },
+    {
       "id": "BGS-TRACE-115",
       "file": "formalization/Bgs/HistoricalProofKernels.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
@@ -877,7 +882,8 @@
     {
       "id": "BGS-TRACE-1377",
       "file": "formalization/Bgs/LegacyHammingDomain.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "caa2fedd5dfcc0d155de8a91dbcfae332629aebb7c63deca1ad8aaaf7b60fb5d"
     },
     {
       "id": "BGS-TRACE-140",
@@ -888,7 +894,8 @@
     {
       "id": "BGS-TRACE-1406",
       "file": "formalization/Bgs/LegacyCriticalSquarefree.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "bd3b8923ac44c5c9c66a73cd8e73904cd20d39a86eb3c0e095144ec85f7de440"
     },
     {
       "id": "BGS-TRACE-141",
@@ -1593,10 +1600,148 @@
       "tested_source_sha256": "40797375b92c663385cc51049f939c11307952bf241e78733c662092a3051037"
     },
     {
+      "id": "BGS-TRACE-1526",
+      "file": "formalization/Bgs/NativeCentralTemporalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c0af49a60d0bfca8793239a7a1459c01ef1083b5f5aecb7b0ada70e851da851c"
+    },
+    {
+      "id": "BGS-TRACE-1526",
+      "file": "formalization/Bgs/NativeContourDiameterFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "597df124302e4491bf89f13d1321e8a8dd7c9588b798f8c2b7abb7903601aa1c"
+    },
+    {
+      "id": "BGS-TRACE-1527",
+      "file": "formalization/Bgs/NativeCentralTemporalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c0af49a60d0bfca8793239a7a1459c01ef1083b5f5aecb7b0ada70e851da851c"
+    },
+    {
+      "id": "BGS-TRACE-1528",
+      "file": "formalization/Bgs/NativeCentralTemporalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c0af49a60d0bfca8793239a7a1459c01ef1083b5f5aecb7b0ada70e851da851c"
+    },
+    {
+      "id": "BGS-TRACE-1528",
+      "file": "formalization/Bgs/NativeTerminalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "40797375b92c663385cc51049f939c11307952bf241e78733c662092a3051037"
+    },
+    {
+      "id": "BGS-TRACE-1528",
+      "file": "formalization/Bgs/LogTrackBareFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "773d94158572c2d48a921c41ce8b71ccac6c3cb77b3813daaf431c6dcbd7baca"
+    },
+    {
+      "id": "BGS-TRACE-1529",
+      "file": "formalization/Bgs/NativeContourDiameterFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "597df124302e4491bf89f13d1321e8a8dd7c9588b798f8c2b7abb7903601aa1c"
+    },
+    {
+      "id": "BGS-TRACE-1529",
+      "file": "formalization/Bgs/PrimePowerMonodromyFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "3f5a1f9c7a2330da980306cba6b8a60622ab295aca1a8a432e870111c03b1e48"
+    },
+    {
       "id": "BGS-TRACE-153",
       "file": "formalization/Bgs/LineDCerts.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
       "tested_source_sha256": "aa5178c27bba54d6c3091845ff7f0a2bfc27fd91f4a6a3a455896962da3aae8f"
+    },
+    {
+      "id": "BGS-TRACE-1531",
+      "file": "formalization/Bgs/NativeCentralTemporalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c0af49a60d0bfca8793239a7a1459c01ef1083b5f5aecb7b0ada70e851da851c"
+    },
+    {
+      "id": "BGS-TRACE-1531",
+      "file": "formalization/Bgs/FarContourFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "cc93446597433873ce595990de8ecfc3075ebef47f3bf499def7e5591fa97e58"
+    },
+    {
+      "id": "BGS-TRACE-1533",
+      "file": "formalization/Bgs/NativeUnequalChronologicalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "a8cf1bd95fa67672ba7817ab8a015c75d788e9397917cc10f9cda614503c1eee"
+    },
+    {
+      "id": "BGS-TRACE-1533",
+      "file": "formalization/Bgs/NativeCentralTemporalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c0af49a60d0bfca8793239a7a1459c01ef1083b5f5aecb7b0ada70e851da851c"
+    },
+    {
+      "id": "BGS-TRACE-1533",
+      "file": "formalization/Bgs/FarContourFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "cc93446597433873ce595990de8ecfc3075ebef47f3bf499def7e5591fa97e58"
+    },
+    {
+      "id": "BGS-TRACE-1534",
+      "file": "formalization/Bgs/NativeCentralTemporalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c0af49a60d0bfca8793239a7a1459c01ef1083b5f5aecb7b0ada70e851da851c"
+    },
+    {
+      "id": "BGS-TRACE-1534",
+      "file": "formalization/Bgs/NativeTerminalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "40797375b92c663385cc51049f939c11307952bf241e78733c662092a3051037"
+    },
+    {
+      "id": "BGS-TRACE-1535",
+      "file": "formalization/Bgs/NativeUnequalChronologicalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "a8cf1bd95fa67672ba7817ab8a015c75d788e9397917cc10f9cda614503c1eee"
+    },
+    {
+      "id": "BGS-TRACE-1535",
+      "file": "formalization/Bgs/MixedFejerStochasticFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "9116e6d2a04fa706c8ac8851e4d96b810805646d4e3e264c488742c9509c5986"
+    },
+    {
+      "id": "BGS-TRACE-1536",
+      "file": "formalization/Bgs/NativeUnequalChronologicalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "a8cf1bd95fa67672ba7817ab8a015c75d788e9397917cc10f9cda614503c1eee"
+    },
+    {
+      "id": "BGS-TRACE-1536",
+      "file": "formalization/Bgs/NativeContourDiameterFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "597df124302e4491bf89f13d1321e8a8dd7c9588b798f8c2b7abb7903601aa1c"
+    },
+    {
+      "id": "BGS-TRACE-1537",
+      "file": "formalization/Bgs/NativeUnequalChronologicalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "a8cf1bd95fa67672ba7817ab8a015c75d788e9397917cc10f9cda614503c1eee"
+    },
+    {
+      "id": "BGS-TRACE-1538",
+      "file": "formalization/Bgs/NativeUnequalChronologicalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "a8cf1bd95fa67672ba7817ab8a015c75d788e9397917cc10f9cda614503c1eee"
+    },
+    {
+      "id": "BGS-TRACE-1538",
+      "file": "formalization/Bgs/MixedFejerStochasticFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "9116e6d2a04fa706c8ac8851e4d96b810805646d4e3e264c488742c9509c5986"
+    },
+    {
+      "id": "BGS-TRACE-1539",
+      "file": "formalization/Bgs/NativeShortClockSupertraceFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "b41243f5a120b6f6412d8e7bed9467b34c4a5de7e9c1fd5fe94c6894bfa47e89"
     },
     {
       "id": "BGS-TRACE-154",
@@ -1609,6 +1754,42 @@
       "file": "formalization/Bgs/LineDParityBridge.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
       "tested_source_sha256": "9c07f13b80533bc606e7327e90ee0e6ceef07a6c5bdcc43246e27f351c4f0948"
+    },
+    {
+      "id": "BGS-TRACE-1540",
+      "file": "formalization/Bgs/NativeShortClockSupertraceFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "b41243f5a120b6f6412d8e7bed9467b34c4a5de7e9c1fd5fe94c6894bfa47e89"
+    },
+    {
+      "id": "BGS-TRACE-1542",
+      "file": "formalization/Bgs/NativeShortClockSupertraceFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "b41243f5a120b6f6412d8e7bed9467b34c4a5de7e9c1fd5fe94c6894bfa47e89"
+    },
+    {
+      "id": "BGS-TRACE-1544",
+      "file": "formalization/Bgs/NativeShortClockSupertraceFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "b41243f5a120b6f6412d8e7bed9467b34c4a5de7e9c1fd5fe94c6894bfa47e89"
+    },
+    {
+      "id": "BGS-TRACE-1545",
+      "file": "formalization/Bgs/NativeCentralTemporalFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c0af49a60d0bfca8793239a7a1459c01ef1083b5f5aecb7b0ada70e851da851c"
+    },
+    {
+      "id": "BGS-TRACE-1546",
+      "file": "formalization/Bgs/NativeShortClockSupertraceFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "b41243f5a120b6f6412d8e7bed9467b34c4a5de7e9c1fd5fe94c6894bfa47e89"
+    },
+    {
+      "id": "BGS-TRACE-1547",
+      "file": "formalization/Bgs/NativeShortClockSupertraceFinite.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "b41243f5a120b6f6412d8e7bed9467b34c4a5de7e9c1fd5fe94c6894bfa47e89"
     },
     {
       "id": "BGS-TRACE-156",
@@ -1809,6 +1990,11 @@
       "tested_source_sha256": "450e59e7de24805881ff5478fff30e0b92e11a4d403b23e96fdb4f73b3082ed3"
     },
     {
+      "id": "BGS-TRACE-204",
+      "file": "formalization/Bgs/Trace212CompositeGauss.lean",
+      "status": "REVALIDATION_NEEDED"
+    },
+    {
       "id": "BGS-TRACE-205",
       "file": "formalization/Bgs/LineG.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
@@ -1849,6 +2035,16 @@
       "file": "formalization/Bgs/LineIArith.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
       "tested_source_sha256": "ba88a153bd1d4657fd005ec937959827a8293eb5aedaa05f91a5770ee75a8a3c"
+    },
+    {
+      "id": "BGS-TRACE-212",
+      "file": "formalization/Bgs/Trace212QuadraticPhase.lean",
+      "status": "REVALIDATION_NEEDED"
+    },
+    {
+      "id": "BGS-TRACE-212",
+      "file": "formalization/Bgs/Trace212CompositeGauss.lean",
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-213",
@@ -1935,10 +2131,28 @@
       "tested_source_sha256": "9e31f9fba58c7ade98c46be8f4be8fa304f1ca4b2dff9a69cf9a9c985973c6ef"
     },
     {
+      "id": "BGS-TRACE-223",
+      "file": "formalization/Bgs/LegacyCertificateArithmetic.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "416c8260e0d126ce574faa2d69bbca5796a11ac77d7257d5c8d7029ade5055a2"
+    },
+    {
+      "id": "BGS-TRACE-223",
+      "file": "formalization/Bgs/Trace223NeumannDyadic.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c84ebc08ee449bf6020c323f002cf9574dd3ffa572bcae3b64667ee4681b5067"
+    },
+    {
       "id": "BGS-TRACE-224",
       "file": "formalization/Bgs/LineJArith.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
       "tested_source_sha256": "bc8dde3583ed7311b1eb0e05a6571593975f2f82e605fa65cd3ebf7407ee2969"
+    },
+    {
+      "id": "BGS-TRACE-225",
+      "file": "formalization/Bgs/Trace223NeumannDyadic.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "c84ebc08ee449bf6020c323f002cf9574dd3ffa572bcae3b64667ee4681b5067"
     },
     {
       "id": "BGS-TRACE-228",
@@ -1999,6 +2213,11 @@
       "file": "formalization/Bgs/LineLCollisionForm.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
       "tested_source_sha256": "6789487958fc19212f96ed979c209916d1c5132c90cccbbb557cd7ae7f0eae8d"
+    },
+    {
+      "id": "BGS-TRACE-254",
+      "file": "formalization/Bgs/Trace212QuadraticPhase.lean",
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-255",
@@ -2259,6 +2478,12 @@
       "tested_source_sha256": "933366374dff3ae0b9db4196340cbcf4f8824d6aafe355ddb951d9d24eb0320d"
     },
     {
+      "id": "BGS-TRACE-307",
+      "file": "formalization/Bgs/Trace307ScalarStability.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "9c28c2f5e4c668ca950520e384aacbcdc8c120656ad9fb2ed47c727afa8e2415"
+    },
+    {
       "id": "BGS-TRACE-309",
       "file": "formalization/Bgs/LineN11Arith.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
@@ -2457,6 +2682,12 @@
       "tested_source_sha256": "a1d5a6a2db9e7a2bccf0d5b1aff960797b93c64b122f3594c0935dc698fc357d"
     },
     {
+      "id": "BGS-TRACE-340",
+      "file": "formalization/Bgs/LegacyCertificateArithmetic.lean",
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "416c8260e0d126ce574faa2d69bbca5796a11ac77d7257d5c8d7029ade5055a2"
+    },
+    {
       "id": "BGS-TRACE-342",
       "file": "formalization/Bgs/H6LemmaW.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
@@ -2535,6 +2766,11 @@
       "tested_source_sha256": "85ed4a153ba026bb4b49f6ca2feccb02a9c47177dbc53d1d2cf7ab041a24df9a"
     },
     {
+      "id": "BGS-TRACE-370",
+      "file": "formalization/Bgs/Trace370OrbitEnergy.lean",
+      "status": "REVALIDATION_NEEDED"
+    },
+    {
       "id": "BGS-TRACE-371",
       "file": "formalization/Bgs/PrimitiveEdgeFixedJet.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
@@ -2551,6 +2787,11 @@
       "file": "formalization/Bgs/PointwiseHolderMeagre.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
       "tested_source_sha256": "d81c9ec69e987cc8c672643aaaf0bdc9231c8d352922aea254ee242a1d6ffd4a"
+    },
+    {
+      "id": "BGS-TRACE-374",
+      "file": "formalization/Bgs/Trace374DiagonalTransfer.lean",
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-375",
@@ -2641,6 +2882,11 @@
       "file": "formalization/Bgs/BraggAttainment.lean",
       "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
       "tested_source_sha256": "29f9ed63c81ba513c21efc00ad84a5e38c018fb2b8da16d4e28aa51bfae5d7fd"
+    },
+    {
+      "id": "BGS-TRACE-393",
+      "file": "formalization/Bgs/Trace393GibbsTransport.lean",
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-394",
@@ -3473,7 +3719,8 @@
     {
       "id": "BGS-TRACE-641",
       "file": "formalization/Bgs/LegacyPhysicalMaskArithmetic.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "22e01e4fb5cb8b3bc5ab938cbe56bf28836eb7792c4ec82164b5feffbc324ad9"
     },
     {
       "id": "BGS-TRACE-651",
@@ -3496,7 +3743,8 @@
     {
       "id": "BGS-TRACE-658",
       "file": "formalization/Bgs/LegacyPhysicalMaskArithmetic.lean",
-      "status": "REVALIDATION_NEEDED"
+      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
+      "tested_source_sha256": "22e01e4fb5cb8b3bc5ab938cbe56bf28836eb7792c4ec82164b5feffbc324ad9"
     },
     {
       "id": "BGS-TRACE-661",
@@ -3651,8 +3899,7 @@
     {
       "id": "BGS-TRACE-700",
       "file": "formalization/Bgs/DegreeZeroGuard.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "39f647b2c01c72f55423219a9aaeea29bb5514bc499e4f8deb82f188bc38097d"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-701",
@@ -3669,8 +3916,7 @@
     {
       "id": "BGS-TRACE-703",
       "file": "formalization/Bgs/DegreeZeroGuard.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "39f647b2c01c72f55423219a9aaeea29bb5514bc499e4f8deb82f188bc38097d"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-703",
@@ -3681,14 +3927,12 @@
     {
       "id": "BGS-TRACE-704",
       "file": "formalization/Bgs/ResonantInteriorGuard.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "17777aae8d5fd94502b0f5d31778823408ea6a77c79e28da1313bf4fcdf58a92"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-705",
       "file": "formalization/Bgs/ResonantInteriorGuard.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "17777aae8d5fd94502b0f5d31778823408ea6a77c79e28da1313bf4fcdf58a92"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-706",
@@ -3699,14 +3943,12 @@
     {
       "id": "BGS-TRACE-707",
       "file": "formalization/Bgs/ActivationLawGuard.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "f2b9c28140a643a900594d5ba4e1d7a2afec0b3b7c4c6908f30bf77958e14f4b"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-708",
       "file": "formalization/Bgs/ActivationLawGuard.lean",
-      "status": "PASS_SOURCE_IDENTICAL_COMPILED_MODULE",
-      "tested_source_sha256": "f2b9c28140a643a900594d5ba4e1d7a2afec0b3b7c4c6908f30bf77958e14f4b"
+      "status": "REVALIDATION_NEEDED"
     },
     {
       "id": "BGS-TRACE-709",

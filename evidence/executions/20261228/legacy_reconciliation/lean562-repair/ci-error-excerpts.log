@@ -1,0 +1,29 @@
+2026-12-27T10:56:41.2615368Z error: Bgs/Trace212CompositeGauss.lean:140:2: Type mismatch
+2026-12-27T10:56:41.2616178Z   G_norm t tb (-↑k) ht hc
+2026-12-27T10:56:41.2616793Z has type
+2026-12-27T10:56:41.2617268Z   ∀ (β : ZMod d × ZMod d), ‖G t β‖ = ↑d
+2026-12-27T10:56:41.2617774Z but is expected to have type
+2026-12-27T10:56:41.2618288Z   ‖G t β‖ = ↑d
+2026-12-27T10:56:41.2619331Z info: Bgs/Trace212CompositeGauss.lean:142:0: 'Bgs.Trace212CompositeGauss.g_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-27T10:56:41.2621650Z info: Bgs/Trace212CompositeGauss.lean:143:0: 'Bgs.Trace212CompositeGauss.G_zero_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-27T10:56:41.2623546Z info: Bgs/Trace212CompositeGauss.lean:144:0: 'Bgs.Trace212CompositeGauss.G_zero_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-27T10:57:09.4161803Z error: Bgs/Trace212QuadraticPhase.lean:46:2: Type mismatch: After simplification, term
+2026-12-27T10:57:09.4164355Z   pell_inner i i
+2026-12-27T10:57:09.4166871Z  has type
+2026-12-27T10:57:09.4169943Z   X i * X i - 8 * Y i * Y i = 1
+2026-12-27T10:57:09.4172777Z but is expected to have type
+2026-12-27T10:57:09.4177355Z   X i * X i - 8 * (Y i * Y i) = 1
+2026-12-27T10:57:09.4180244Z info: Bgs/Trace212QuadraticPhase.lean:183:0: 'Bgs.Trace212QuadraticPhase.pell_inner' depends on axioms: [propext]
+2026-12-27T10:57:09.4186867Z info: Bgs/Trace212QuadraticPhase.lean:184:0: 'Bgs.Trace212QuadraticPhase.pell_norm_one' depends on axioms: [propext, sorryAx]
+2026-12-27T10:57:09.4194668Z info: Bgs/Trace212QuadraticPhase.lean:185:0: 'Bgs.Trace212QuadraticPhase.word_norm_lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+2026-12-27T10:59:17.6869245Z error: Bgs/ActivationLawGuard.lean:17:28: No goals to be solved
+2026-12-27T10:59:17.6873754Z info: Bgs/ActivationLawGuard.lean:29:0: 'Bgs.ActivationLawGuard.literal_harmonic_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-27T10:59:17.6877152Z error: Lean exited with code 1
+2026-12-27T10:59:18.0790497Z ℹ [9124/9245] Built Bgs.NativeTowerChargeCarry (7.6s)
+2026-12-27T10:59:18.0817818Z info: Bgs/NativeTowerChargeCarry.lean:177:0: 'Bgs.NativeTowerChargeCarry.coeff_zero_of_mass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-27T10:59:18.0838527Z info: Bgs/NativeTowerChargeCarry.lean:178:0: 'Bgs.NativeTowerChargeCarry.neutral_mass_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-27T10:59:18.0867984Z info: Bgs/NativeTowerChargeCarry.lean:179:0: 'Bgs.NativeTowerChargeCarry.no_short_neutral' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-27T10:59:18.0872576Z info: Bgs/NativeTowerChargeCarry.lean:180:0: 'Bgs.NativeTowerChargeCarry.marker_mass_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-27T10:59:18.0877127Z info: Bgs/NativeTowerChargeCarry.lean:181:0: 'Bgs.NativeTowerChargeCarry.native_41_carry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

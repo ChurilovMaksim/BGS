@@ -1,0 +1,9 @@
+candidate only; NOT started unless --execute and --memory-clearance supervisor-approved given. Sector 6
+builder ['/workspace/scratch/c12a6acdc42e/v208-v6-stream-pilot/source/load_builder.py', 'V', '-1', '2', '0.85', '30', '3.5', '150', '40', '6', '/workspace/scratch/c12a6acdc42e/v208-v6-stream-pilot/raw/prodV6', '128', '24']
+certificate ['/tmp/legacy-spectrum-fast/portable208/rest_anchors.py', '/workspace/scratch/c12a6acdc42e/v208-v6-stream-pilot/raw/prodV6', '6', '1.45', '1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,24', '/workspace/scratch/c12a6acdc42e/v208-v6-stream-pilot/V6_fresh.json']
+BGS_STREAM_GEMM=1 BGS_FINAL_GRAM=1 BGS_MATRIX_SCRATCH=/workspace/scratch/c12a6acdc42e/v208-v6-stream-pilot/scratch
+stream builder True
+min available MiB 4096.0 max child RSS MiB 1400.0 builder-only RSS MiB 1900.0 timeout seconds 1200.0
+build.log exit 0 peak RSSKiB 1117040 min availableKiB 6036304 seconds 59.64012285499848
+certificate.log exit 0 peak RSSKiB 838840 min availableKiB 6753732 seconds 460.5703431389993
+Candidate strict result. Independent reviewer must check v208 adaptive/streamed code and receipt before status promotion.

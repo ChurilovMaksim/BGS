@@ -1,0 +1,66 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "1a34832fc1dd9e165868b7af05ac8dd42da2a92e",
+  "date": "2026-12-27",
+  "scope": "Historical core stability; partial raw archive, separate full equivalent core",
+  "claims": [
+    {
+      "id": "BGS-TRACE-307",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch99_20261227/trace307-robust.md",
+      "supplemental_audits": [
+        "evidence/executions/20261227/legacy_batch99/trace307/REPRODUCE.md"
+      ],
+      "finite_replay": null,
+      "finite_replay_status": "complete_equivalent_fresh_core_and_robust_historical_scalar_bridge_NOT_raw_archive",
+      "lean_constituent": "formalization/Bgs/Trace307ScalarStability.lean",
+      "lean_status": "PENDING_EXACT_HEAD_CI_NOT_COMPILED_LOCALLY",
+      "scope": "Fresh complete 1560-row/1350-pair equivalent Galerkin quotient upper <5.144360242190855e-7 and exact invariant Galerkin pole/projector <5.144360243251696e-7. Independent robust upper <5.144585653938547e-7 for old unit witnesses with both projection residuals <=1e-9 and overlap >.153 at old s, under historical scalar residual receipts and standing CA-fp; proves the old cap <5.14476e-7 conditionally on those recorded premises. Old original raw arrays remain missing; historical output values not freshly independently recomputed, so old archive reproduction stays PARTIAL. Distinct from true H4. No dependent claim promoted."
+    },
+    {
+      "id": "BGS-TRACE-208",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch99_20261227/trace223225-complete.md",
+      "finite_replay": "computations/verification/replay_legacy_batch99_receipts.py",
+      "finite_replay_status": "PARTIAL_FRESH_E_SECTORS_ONLY",
+      "lean_constituent": null,
+      "lean_status": "unchanged_existing_links",
+      "scope": "All four actual E0,E2,E4,E6 rest contours freshly rebuilt and certified |z|<1 at p=4; strict F <=.053566. V0,V2,V4,V6 remain partial pending resource-safe complete regeneration; no full fresh certification of TRACE208."
+    },
+    {
+      "id": "BGS-TRACE-223",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch99_20261227/trace223225-complete.md",
+      "finite_replay": "computations/verification/replay_legacy_batch99_receipts.py",
+      "finite_replay_status": "PASS_FRESH_ACTUAL_SCOPED_MATRIX_AND_INDEPENDENT_EXACT_SCALAR_RECEIPT_REDECISIONS",
+      "lean_constituent": null,
+      "lean_status": "unchanged_existing_links",
+      "scope": "Fresh full scoped CA-fp plus Arb certificate of all 134 original actual Line J spectral records: 122 rest (58 V radius <=1.247, 64 E radius .45), all six dominant counts exactly 3, all six 1e-7 discs exactly 1. Largest common rest F<3.446e-5; count F<1.164e-6; disc F<.198. Actual rebuilt 16 families, original exact parameters, fresh actual radii; no historical byte-identity claim. Both 2:1 lower >=1.2835950326 upper <=1.28359524, 0:1 upper <=1.2624308, 1:3 upper <=1.2837144. Inherited TRACE198, standing classical IEEE non-Strassen CA-fp and operator assumptions unchanged."
+    },
+    {
+      "id": "BGS-TRACE-224",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch99_20261227/trace223225-complete.md",
+      "finite_replay": "computations/verification/replay_legacy_batch99_receipts.py",
+      "finite_replay_status": "PASS_FRESH_ACTUAL_SCOPED_MATRIX_AND_INDEPENDENT_EXACT_SCALAR_RECEIPT_REDECISIONS",
+      "lean_constituent": null,
+      "lean_status": "unchanged_existing_links",
+      "scope": "Fresh actual 2:1 disc with inherited TRACE198 mu* disc yields conservative angle interval [1.130677114,1.131054119] and cosine lower .8443062870; six samples still suffice. Slight outward rounding of the old lower endpoint in the source; does not change window size or any certified TRACE225 table threshold."
+    },
+    {
+      "id": "BGS-TRACE-225",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch99_20261227/trace223225-complete.md",
+      "finite_replay": "computations/verification/replay_legacy_batch99_receipts.py",
+      "finite_replay_status": "PASS_FRESH_ACTUAL_SCOPED_MATRIX_AND_INDEPENDENT_EXACT_SCALAR_RECEIPT_REDECISIONS",
+      "lean_constituent": null,
+      "lean_status": "unchanged_existing_links",
+      "scope": "All 122 individual rest radii independently freshly tightened/redecided from actual regenerated powers and radii, all 16 trace norms directly regenerated equal to historical displayed values, original six top count/disc certificates reproduced. Exact rational reassembly passes all 28 M0 and all 28 M1 printed threshold inequalities unchanged, with conservative phase margin .8443062870. Remains a frozen d7 subsequence statement under original inputs and CA-fp; other levels O_m and frozen R′ not controlled."
+    }
+  ]
+}

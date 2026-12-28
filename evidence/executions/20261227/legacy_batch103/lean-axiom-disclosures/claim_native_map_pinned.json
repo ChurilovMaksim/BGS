@@ -1,0 +1,551 @@
+{
+  "native_lexical_files": 41,
+  "direct_linked_claims": 51,
+  "fresh_scoped_independent_proof_and_replay_pass": 51,
+  "map": {
+    "formalization/Bgs/ActivationLawGuard.lean": [
+      "BGS-TRACE-707",
+      "BGS-TRACE-708"
+    ],
+    "formalization/Bgs/CayleyEnergy.lean": [
+      "BGS-CAYLEY-002"
+    ],
+    "formalization/Bgs/DegreeZeroGuard.lean": [
+      "BGS-TRACE-700",
+      "BGS-TRACE-703"
+    ],
+    "formalization/Bgs/EdgeFunctionalCalculusArithmetic.lean": [
+      "BGS-TRACE-414"
+    ],
+    "formalization/Bgs/EdgeMixedVariance.lean": [
+      "BGS-TRACE-398"
+    ],
+    "formalization/Bgs/FibonacciRatioSmall.lean": [
+      "BGS-CAYLEY-011"
+    ],
+    "formalization/Bgs/FourCutKernel.lean": [
+      "BGS-FORMAL-002"
+    ],
+    "formalization/Bgs/MagneticTraceSmall.lean": [
+      "BGS-CAYLEY-009"
+    ],
+    "formalization/Bgs/MidpointHolonomyGuard.lean": [
+      "BGS-TRACE-709",
+      "BGS-TRACE-710"
+    ],
+    "formalization/Bgs/NativeAdjacentCoherentGuard.lean": [
+      "BGS-TRACE-671"
+    ],
+    "formalization/Bgs/NativeBandDeficitGuard.lean": [
+      "BGS-TRACE-672"
+    ],
+    "formalization/Bgs/NativeBareComplementTransportGuard.lean": [
+      "BGS-TRACE-748"
+    ],
+    "formalization/Bgs/NativeComovingPlateauGuard.lean": [
+      "BGS-TRACE-722"
+    ],
+    "formalization/Bgs/NativeCriticalShellGuard.lean": [
+      "BGS-TRACE-723"
+    ],
+    "formalization/Bgs/NativeFarClockScaleGuard.lean": [
+      "BGS-TRACE-714",
+      "BGS-TRACE-715",
+      "BGS-TRACE-716"
+    ],
+    "formalization/Bgs/NativeFarPlateauGuard.lean": [
+      "BGS-TRACE-713"
+    ],
+    "formalization/Bgs/NativeGinibreMatchingGuard.lean": [
+      "BGS-TRACE-667"
+    ],
+    "formalization/Bgs/NativeGridPartnerMargins.lean": [
+      "BGS-TRACE-680"
+    ],
+    "formalization/Bgs/NativeIntrinsicCellGuard.lean": [
+      "BGS-TRACE-599"
+    ],
+    "formalization/Bgs/NativeLiteralShellCalibrationGuard.lean": [
+      "BGS-TRACE-724"
+    ],
+    "formalization/Bgs/NativeMarkedLogFrameGuard.lean": [
+      "BGS-TRACE-749"
+    ],
+    "formalization/Bgs/NativeMultisetSectorGuard.lean": [
+      "BGS-TRACE-665"
+    ],
+    "formalization/Bgs/NativeOpenSpectrumGuard.lean": [
+      "BGS-TRACE-719",
+      "BGS-TRACE-720",
+      "BGS-TRACE-721"
+    ],
+    "formalization/Bgs/NativeOrderedAverageGapGuard.lean": [
+      "BGS-TRACE-677"
+    ],
+    "formalization/Bgs/NativeOrderedCoarsePacketGuard.lean": [
+      "BGS-TRACE-747"
+    ],
+    "formalization/Bgs/NativePinnedFineAnchoredGuard.lean": [
+      "BGS-TRACE-757"
+    ],
+    "formalization/Bgs/NativePlateauLogInverseGuard.lean": [
+      "BGS-TRACE-725"
+    ],
+    "formalization/Bgs/NativePlateauTransportGuard.lean": [
+      "BGS-TRACE-712"
+    ],
+    "formalization/Bgs/NativeProtectedLiftDensityGuard.lean": [
+      "BGS-TRACE-676"
+    ],
+    "formalization/Bgs/NativeQuadraticQuarticGuard.lean": [
+      "BGS-TRACE-745",
+      "BGS-TRACE-746"
+    ],
+    "formalization/Bgs/NativeRelativePlateauGuard.lean": [
+      "BGS-TRACE-673"
+    ],
+    "formalization/Bgs/NativeSevenCotangentSignsGuard.lean": [
+      "BGS-TRACE-675"
+    ],
+    "formalization/Bgs/NativeSevenProtectedTurn.lean": [
+      "BGS-TRACE-674"
+    ],
+    "formalization/Bgs/NativeSplitOrbitEchoGuard.lean": [
+      "BGS-TRACE-678"
+    ],
+    "formalization/Bgs/NativeTwoGeneratorGapGuard.lean": [
+      "BGS-TRACE-682"
+    ],
+    "formalization/Bgs/PairKeyFourthMoment.lean": [
+      "BGS-CAYLEY-001"
+    ],
+    "formalization/Bgs/PellCoboundary.lean": [
+      "BGS-FLOW-023",
+      "BGS-FLOW-024"
+    ],
+    "formalization/Bgs/ResonantInteriorGuard.lean": [
+      "BGS-TRACE-704",
+      "BGS-TRACE-705"
+    ],
+    "formalization/Bgs/SevenPrimary.lean": [
+      "BGS-FORMAL-003"
+    ],
+    "formalization/Bgs/SplitLineFejerGuard.lean": [
+      "BGS-TRACE-684"
+    ],
+    "formalization/Bgs/TorusLevelSets.lean": [
+      "BGS-FM-037"
+    ]
+  },
+  "receipts": [
+    {
+      "id": "BGS-CAYLEY-001",
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/verify_legacy_cayley_independent.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch1_20261227/cayley.md"
+    },
+    {
+      "id": "BGS-CAYLEY-002",
+      "receipt": "record/audits/legacy_batch1_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/verify_legacy_cayley_independent.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch1_20261227/cayley.md"
+    },
+    {
+      "id": "BGS-CAYLEY-009",
+      "receipt": "record/audits/legacy_batch15_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_cayley006010_flow022025_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch15_20261227/cayley006010_flow022025.md"
+    },
+    {
+      "id": "BGS-CAYLEY-011",
+      "receipt": "record/audits/legacy_batch16_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_cayley011_fm037038_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch16_20261227/cayley011_fm037038.md"
+    },
+    {
+      "id": "BGS-FLOW-023",
+      "receipt": "record/audits/legacy_batch15_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_cayley006010_flow022025_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch15_20261227/cayley006010_flow022025.md"
+    },
+    {
+      "id": "BGS-FLOW-024",
+      "receipt": "record/audits/legacy_batch15_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_cayley006010_flow022025_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch15_20261227/cayley006010_flow022025.md"
+    },
+    {
+      "id": "BGS-FM-037",
+      "receipt": "record/audits/legacy_batch16_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_cayley011_fm037038_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch16_20261227/cayley011_fm037038.md"
+    },
+    {
+      "id": "BGS-FORMAL-002",
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_fup_trace014016_formal002.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch4_20261227/fup_trace014016_formal002.md"
+    },
+    {
+      "id": "BGS-FORMAL-003",
+      "receipt": "record/audits/legacy_batch4_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_fm024027_formal003.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch4_20261227/fm024027_formal003.md"
+    },
+    {
+      "id": "BGS-TRACE-398",
+      "receipt": "record/audits/legacy_batch20_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace396402_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch20_20261227/trace396402.md"
+    },
+    {
+      "id": "BGS-TRACE-414",
+      "receipt": "record/audits/legacy_batch20_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace410416_period_two_independent.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch20_20261227/trace410416.md"
+    },
+    {
+      "id": "BGS-TRACE-599",
+      "receipt": "record/audits/legacy_batch33_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace599605_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch33_20261227/trace599605.md"
+    },
+    {
+      "id": "BGS-TRACE-665",
+      "receipt": "record/audits/legacy_batch38_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace662668_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch38_20261227/trace662668.md"
+    },
+    {
+      "id": "BGS-TRACE-667",
+      "receipt": "record/audits/legacy_batch38_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace662668_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch38_20261227/trace662668.md"
+    },
+    {
+      "id": "BGS-TRACE-671",
+      "receipt": "record/audits/legacy_batch38_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace669675_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch38_20261227/trace669675.md"
+    },
+    {
+      "id": "BGS-TRACE-672",
+      "receipt": "record/audits/legacy_batch55_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_rare_clock_arithmetic.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch55_20261227/rare-clock-arithmetic.md"
+    },
+    {
+      "id": "BGS-TRACE-673",
+      "receipt": "record/audits/legacy_batch38_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace669675_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch38_20261227/trace669675.md"
+    },
+    {
+      "id": "BGS-TRACE-674",
+      "receipt": "record/audits/legacy_batch38_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace669675_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch38_20261227/trace669675.md"
+    },
+    {
+      "id": "BGS-TRACE-675",
+      "receipt": "record/audits/legacy_batch38_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace669675_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch38_20261227/trace669675.md"
+    },
+    {
+      "id": "BGS-TRACE-676",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace676682_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace676682.md"
+    },
+    {
+      "id": "BGS-TRACE-677",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace676682_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace676682.md"
+    },
+    {
+      "id": "BGS-TRACE-678",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace676682_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace676682.md"
+    },
+    {
+      "id": "BGS-TRACE-680",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace676682_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace676682.md"
+    },
+    {
+      "id": "BGS-TRACE-682",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace676682_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace676682.md"
+    },
+    {
+      "id": "BGS-TRACE-684",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace683689_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace683689.md"
+    },
+    {
+      "id": "BGS-TRACE-700",
+      "receipt": "record/audits/legacy_batch41_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace697703_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch41_20261227/trace697703.md"
+    },
+    {
+      "id": "BGS-TRACE-703",
+      "receipt": "record/audits/legacy_batch41_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace697703_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch41_20261227/trace697703.md"
+    },
+    {
+      "id": "BGS-TRACE-704",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace704710_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace704710.md"
+    },
+    {
+      "id": "BGS-TRACE-705",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace704710_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace704710.md"
+    },
+    {
+      "id": "BGS-TRACE-707",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace704710_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace704710.md"
+    },
+    {
+      "id": "BGS-TRACE-708",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace704710_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace704710.md"
+    },
+    {
+      "id": "BGS-TRACE-709",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace704710_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace704710.md"
+    },
+    {
+      "id": "BGS-TRACE-710",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace704710_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace704710.md"
+    },
+    {
+      "id": "BGS-TRACE-712",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace711717_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace711717.md"
+    },
+    {
+      "id": "BGS-TRACE-713",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace711717_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace711717.md"
+    },
+    {
+      "id": "BGS-TRACE-714",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace711717_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace711717.md"
+    },
+    {
+      "id": "BGS-TRACE-715",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace711717_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace711717.md"
+    },
+    {
+      "id": "BGS-TRACE-716",
+      "receipt": "record/audits/legacy_batch39_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace711717_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch39_20261227/trace711717.md"
+    },
+    {
+      "id": "BGS-TRACE-719",
+      "receipt": "record/audits/legacy_batch43_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace718724_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch43_20261227/trace718724.md"
+    },
+    {
+      "id": "BGS-TRACE-720",
+      "receipt": "record/audits/legacy_batch43_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace718724_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch43_20261227/trace718724.md"
+    },
+    {
+      "id": "BGS-TRACE-721",
+      "receipt": "record/audits/legacy_batch43_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace718724_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch43_20261227/trace718724.md"
+    },
+    {
+      "id": "BGS-TRACE-722",
+      "receipt": "record/audits/legacy_batch43_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace718724_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch43_20261227/trace718724.md"
+    },
+    {
+      "id": "BGS-TRACE-723",
+      "receipt": "record/audits/legacy_batch43_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace718724_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch43_20261227/trace718724.md"
+    },
+    {
+      "id": "BGS-TRACE-724",
+      "receipt": "record/audits/legacy_batch43_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace718724_independent_guards.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch43_20261227/trace718724.md"
+    },
+    {
+      "id": "BGS-TRACE-725",
+      "receipt": "record/audits/legacy_batch42_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace725731_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch42_20261227/trace725731.md"
+    },
+    {
+      "id": "BGS-TRACE-745",
+      "receipt": "record/audits/legacy_batch46_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace739745_independent.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch46_20261227/trace739745.md"
+    },
+    {
+      "id": "BGS-TRACE-746",
+      "receipt": "record/audits/legacy_batch45_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace746752_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch45_20261227/trace746752.md"
+    },
+    {
+      "id": "BGS-TRACE-747",
+      "receipt": "record/audits/legacy_batch45_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace746752_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch45_20261227/trace746752.md"
+    },
+    {
+      "id": "BGS-TRACE-748",
+      "receipt": "record/audits/legacy_batch45_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace746752_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch45_20261227/trace746752.md"
+    },
+    {
+      "id": "BGS-TRACE-749",
+      "receipt": "record/audits/legacy_batch45_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace746752_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch45_20261227/trace746752.md"
+    },
+    {
+      "id": "BGS-TRACE-757",
+      "receipt": "record/audits/legacy_batch44_20261227/review_receipt.json",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "finite_replay": "computations/verification/replay_legacy_trace753759_replay.py",
+      "finite_replay_status": "PASS",
+      "audit": "record/audits/legacy_batch44_20261227/trace753759.md"
+    }
+  ],
+  "boundary": "Direct links to modules containing lexical native_decide, not a proof-specific dependency map. Independent recorded scoped audits and finite controls are distinct from pure kernel proof."
+}

@@ -1,0 +1,121 @@
+{
+  "schema": "bgs-legacy-proof-review-receipt-v1",
+  "base": "91d25a6b39052faefd2650cfec09c28cf475b730",
+  "date": "2026-12-27",
+  "scope": "Historical numeric certificate targeted replays and full scoped fresh certificates, no canonical upgrade.",
+  "claims": [
+    {
+      "id": "BGS-TRACE-173",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch96_20261227/trace173-fresh.md",
+      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+      "finite_replay_status": "PASS_EXACT_RECEIPT_REDECISION_AND_BYTE_INTEGRITY_ONLY",
+      "lean_constituent": null,
+      "lean_status": "unchanged_existing_links",
+      "scope": "Fresh directed-rounding Arb checks of both archived extreme intervals and hardened max-rho check; all strict padded bounds survive. Entire 93-interval fresh run remains outstanding; no full CA/Lean promotion."
+    },
+    {
+      "id": "BGS-TRACE-208",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch96_20261227/trace208-fresh.md",
+      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+      "finite_replay_status": "PASS_EXACT_RECEIPT_REDECISION_AND_BYTE_INTEGRITY_ONLY",
+      "lean_constituent": null,
+      "lean_status": "unchanged_existing_links",
+      "scope": "Actual E0 and V0 matrix and radius SHA identical to archived; E0 full strict contour freshly certified. Remaining seven contour certificates not freshly replayed."
+    },
+    {
+      "id": "BGS-TRACE-223",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch96_20261227/trace223-fresh.md",
+      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+      "finite_replay_status": "PASS_EXACT_RECEIPT_REDECISION_AND_BYTE_INTEGRITY_ONLY",
+      "lean_constituent": "formalization/Bgs/LegacyCertificateArithmetic.lean",
+      "lean_status": "new_source_compilation_pending_finite_only",
+      "scope": "Rebuilt eight raw matrices; dominant orbit count and radius-1e-7 disc, competing rest block strictly certified. Safe common upper 1.28359524, lower 1.28359503. Other certificates historically supported, not freshly replayed. No loss of growth conclusion."
+    },
+    {
+      "id": "BGS-TRACE-290",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch96_20261227/trace290-fresh.md",
+      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+      "finite_replay_status": "PASS_EXACT_RECEIPT_REDECISION_AND_BYTE_INTEGRITY_ONLY",
+      "lean_constituent": null,
+      "lean_status": "unchanged_existing_links",
+      "scope": "All four certified carry-majorant Arb computations freshly replayed, and corrected discrete Green sign/maximum-principle proof already independently audited. Original inherited model and tail-free scopes only."
+    },
+    {
+      "id": "BGS-TRACE-295",
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch96_20261227/trace295-fresh.md",
+      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+      "finite_replay_status": "PASS_EXACT_RECEIPT_REDECISION_AND_BYTE_INTEGRITY_ONLY",
+      "lean_constituent": null,
+      "lean_status": "unchanged_existing_links",
+      "scope": "All five Schur-Arb checks and independent 442-cell hybrid core enclosure pass; all four caps retained under explicit IEEE binary64 BLAS model and inherited certified input tails. No equivalence to full pure-Arb SVD or fixed-pin asymptotic."
+    },
+    {
+      "id": "BGS-TRACE-307",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch96_20261227/trace307-fresh.md",
+      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+      "finite_replay_status": "PASS_EXACT_RECEIPT_REDECISION_AND_BYTE_INTEGRITY_ONLY",
+      "lean_constituent": null,
+      "lean_status": "unchanged_existing_links",
+      "scope": "Fresh exact scalar postprocessing on 1560 archived rows and 1350 pairs and 20 raw consistency samples. Regenerated defining arrays differ in SHA, hence no complete fresh archive equivalence."
+    },
+    {
+      "id": "BGS-TRACE-326",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch96_20261227/trace326-fresh.md",
+      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+      "finite_replay_status": "PASS_EXACT_RECEIPT_REDECISION_AND_BYTE_INTEGRITY_ONLY",
+      "lean_constituent": null,
+      "lean_status": "unchanged_existing_links",
+      "scope": "Independent fresh tail and representative windows; exact aggregate upper retained with archived low/box entries. Full low/mid chain and exact equivalence to archived binary input pending."
+    },
+    {
+      "id": "BGS-TRACE-327",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch96_20261227/trace327-fresh.md",
+      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+      "finite_replay_status": "PASS_EXACT_RECEIPT_REDECISION_AND_BYTE_INTEGRITY_ONLY",
+      "lean_constituent": null,
+      "lean_status": "unchanged_existing_links",
+      "scope": "Full corrected D^T numerical tail freshly evaluated under historical CA-fp, regenerated input arrays and standing scalar assumptions; exact outward bound preserved. No new proof of archival binary-array equivalence."
+    },
+    {
+      "id": "BGS-TRACE-335",
+      "registered_state": "proved",
+      "independent_analytic_review": "PARTIAL_PROOF_AUDIT",
+      "audit": "record/audits/legacy_batch96_20261227/trace335-fresh.md",
+      "finite_replay": "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+      "finite_replay_status": "PASS_EXACT_RECEIPT_REDECISION_AND_BYTE_INTEGRITY_ONLY",
+      "lean_constituent": null,
+      "lean_status": "unchanged_existing_links",
+      "scope": "Fresh representative two-sided conversion and single windows; second-order projection term retained, archive chain coverage not fully replayed. Historical CA-fp not changed into all-Arb or Lean."
+    },
+    {
+      "id": "BGS-TRACE-340",
+      "registered_state": "conditional",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "audit": "record/audits/legacy_batch96_20261227/trace340-fresh.md",
+      "supplemental_audits": [
+        "mathematics/fixed-map/lineN_background_interplay_reconstruction.md"
+      ],
+      "finite_replay": "computations/verification/replay_legacy_trace03400340_reconstructed_kp.py",
+      "finite_replay_status": "PASS",
+      "lean_constituent": "formalization/Bgs/LegacyCertificateArithmetic.lean",
+      "lean_status": "new_source_compilation_pending_finite_only",
+      "scope": "Independent full conditional BI.1–3 proof reconstructed, including rooted-tree and simpler direct two-species KP bounds. Requires common per-type translation-invariant activity envelope and exact hard-core M, all label multiplicities included, no unbudgeted gap interactions, H1-bad for tail. Strict feasible boxes independently verified; no actual M or least prime proved."
+    }
+  ]
+}

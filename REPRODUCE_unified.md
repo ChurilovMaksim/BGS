@@ -487,3 +487,7 @@ python3 computations/verification/circular_phase_controls/audit_tools/validate_m
 
 The Wolfram source is `computations/wolfram/schur_censoring_20261011.wl`.
 These controls do not execute an asymptotic proof or an analytic Lean check.
+
+## Optional lossless PDF packaging
+
+After the canonical TeX build, the published PDF may be losslessly repacked when distribution size limits require it. Install PyMuPDF 1.26.6 and zopfli 0.2.3.post1 in a scratch environment and run `python computations/maintenance/compact_unified_pdf.py /path/to/ordinary-build/BGS_unified.pdf /path/to/packed.pdf --receipt /path/to/compact_snapshot.json`. The verifier compares every decompressed page stream, page text, geometry, link destinations and outline and selected rendered pixels; no downsampling or source modification. If published, `manuscript/current_snapshot.json` records the packed PDF hash and size with the separate raw-build and packaging receipt. The ordinary independent TeX build remains the authoritative source check.

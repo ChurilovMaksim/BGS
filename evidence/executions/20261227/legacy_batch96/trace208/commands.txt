@@ -1,0 +1,10 @@
+cd /tmp/legacy-recheck208
+# Copied original files named above into the temporary directory.
+export PYTHONPATH=/tmp/legacy-recheck173/deps OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
+python cert49_build.py E -1 2 0.85 22 3.5 150 40 0 prodE 128 18
+python rig_spec.py prodE 0 rest 1.0 0 20 E0_rest.json
+python cert49_build.py V -1 2 0.85 30 3.5 150 40 0 prodV 128 24
+python verify_results.py
+python -O verify_results.py # expected fail-closed
+# Future heavy run, not completed:
+# python rig_spec.py prodV 0 dom 1.5 0.05 32 V0_dom.json

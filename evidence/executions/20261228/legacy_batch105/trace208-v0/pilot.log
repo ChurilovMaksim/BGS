@@ -1,0 +1,9 @@
+candidate only; NOT started unless --execute and --memory-clearance supervisor-approved given. Sector 0
+builder ['/workspace/scratch/c12a6acdc42e/v208-v0-pilot/source/load_builder.py', 'V', '-1', '2', '0.85', '30', '3.5', '150', '40', '0', '/tmp/legacy-recheck208/prodV', '128', '24']
+certificate ['/tmp/legacy-spectrum-fast/portable208-domv2/dom_anchored.py', '/tmp/legacy-recheck208/prodV', '0', '1.5', '.05', '1,2,3,4,5,6,7,8,9,10,11,12,16,32', '/workspace/scratch/c12a6acdc42e/v208-v0-pilot/V0_fresh.json']
+BGS_STREAM_GEMM=1 BGS_FINAL_GRAM=1 BGS_MATRIX_SCRATCH=/workspace/scratch/c12a6acdc42e/v208-v0-pilot/scratch
+stream builder False
+min available MiB 4096.0 max child RSS MiB 1400.0 builder-only RSS MiB None timeout seconds 1200.0
+existing input exact SHA {'build_json_sha256': '1e99217d0ce293c6fc214313066066c026efc4217a7c83bcaa0046c08696b9d7', 'mid_sha256': 'ee7f094edbb63d6d64c397361a1d12cacb15fcb9731b3b0f9a48bc2449f332c0', 'rad_sha256': '30185a212a4e4dadd4a4357505a3a78204ff4bd92dcb7ec43d6eff0bf3b958da'}
+certificate.log exit 0 peak RSSKiB 844620 min availableKiB 5978104 seconds 420.14880246599205
+Candidate strict result. Independent reviewer must check v208 adaptive/streamed code and receipt before status promotion.

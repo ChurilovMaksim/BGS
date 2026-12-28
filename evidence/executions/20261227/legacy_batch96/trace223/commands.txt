@@ -1,0 +1,8 @@
+cd /tmp/legacy-recheck223
+export PYTHONPATH=/tmp/legacy-recheck173/deps OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
+BGS_SECTOR=4 python certG_build_sector.py V 9 2 5 1.2 60 2.5 150 40 1:3,2:1,0:1,1:2,1:5,0:3,1:0,0:2 V_2_s4 128 60
+python rig_dom3b.py V_2_s4 1 3 0.8 32 dom.json
+python rig_disc.py V_2_s4 1 3 0.07946484 1e-9,1e-8,1e-7 32 disc.json
+python rig_spec.py V_2_s4 0 rest 1.176 0 64 rest_b0.json
+python verify_results.py
+python -O verify_results.py # expected fail-closed

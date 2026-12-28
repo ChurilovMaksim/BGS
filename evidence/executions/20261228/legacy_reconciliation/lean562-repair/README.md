@@ -1,0 +1,2 @@
+# Prior exact-head Lean CI repair
+PR #562 exact head b8fea7ced97c3f83a9b62a5436b807dcda9d35fe; formalization job161088576391. Three compiler errors in unchanged theorem statements: explicitly supply beta argument to G_norm; normalize multiplication association in Pell norm; remove redundant grind after simp closed zero branch. Active sources match these copies. No mathematical weakening, no new axioms, no claim of fresh build before exact current-head CI.

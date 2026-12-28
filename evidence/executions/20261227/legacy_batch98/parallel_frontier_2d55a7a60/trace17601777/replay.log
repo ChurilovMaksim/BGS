@@ -1,0 +1,19 @@
+PASS 7203 integer gauge checks, 15624 signed profiles, 625 Newton reconstructions, 9 sharp CRT slices, symbolic Frobenius, parity winding/affine selectors, 36 rational comparator controls, literal inverse absorption
+Traceback (most recent call last):
+  File "/tmp/legacy-trace17601777/replay.py", line 1, in <module>
+    if not __debug__:raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+-O exit=1
+Traceback (most recent call last):
+  File "/tmp/legacy-trace17601777/replay.py", line 1, in <module>
+    if not __debug__:raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+-OO exit=1
+Traceback (most recent call last):
+  File "/tmp/legacy-trace17601777/replay.py", line 1, in <module>
+    if not __debug__:raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+PYTHONOPTIMIZE=1 exit=1
