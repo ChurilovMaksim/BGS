@@ -995,3 +995,5 @@ import Bgs.NativeFixedThresholdSpectralThinningFinite
 import Bgs.NativeCanonicalPassivePlateauFinite
 import Bgs.ReversibleMemoryDistributedPatchFinite
 import Bgs.NativeParabolaSixthRankFinite
+import Bgs.MaximalZeroPrefixFourClockFinite
+import Bgs.ReversibleMemorySparseFailureFinite

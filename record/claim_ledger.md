@@ -1,5 +1,12 @@
 # Claim ledger
 
+## 28 December 2026: Dirac fourth wave
+
+- **BGS-TRACE-2021 (proved):** [Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction](../mathematics/fixed-map/maximal_zero_prefix_four_clock_calibration_and_gap_obstruction.md). For every odd N≥9 with maximal zero trace prefix m<d=(N−1)/2, exact four-clock canonical V polynomial, determinant-one calibrated simple passive family with exact V=8/3, hard gap. Entire near-flat class with sum |c_j| for j<d→0 and limsup V<8 has uniform positive gap; finite N≥41, V≤3 and near-flat sum≤10^-9 implies gap>0.09. Thus simultaneous native weak Sine₂ and V→8/3 requires eventually non-negligible early secular coefficient mass. No actual assertion of near-flat condition, no literal fixed-map counterexample or BGS proof.
+- **BGS-TRACE-2022 (proved):** [Heterogeneous sparse failure-location variation for actual reversible-register signed patches](../mathematics/fixed-map/native_reversible_memory_sparse_failure_locations.md). Heterogeneous disjoint success patches of local losses λ_j and total G yield exponential signed l1 variation of exact low-cost failure-location vectors for L(S)≤G/12, arbitrary tests of retained failure locations and per-mask occupation Fourier-Wiener choice in stated scope. Three-date patch regime with J <= Bδ/[72 log(24/δ)] failures, no long run hypothesis. Neutral memory essential, not arbitrary unmatched complement, no unmarked scalar or BGS.
+
+Original BGS and TRACE005 remain OPEN.
+
 ## 28 December 2026: Dirac third wave
 
 - **BGS-TRACE-2016 (proved):** [Three-direction sparse caustic ranks transfer the native third factorial law up to the square-root exponent](../mathematics/fixed-map/native_sparse_caustic_rank_third_factorial_cayley_window.md). On N=41^n with u=N²|t|, third factorial common-origin arithmetic law transfers uniformly for b_N=o(sqrt(N)/(log(2N))^7); each fixed k≥4 transfers at b_N=O(N^{1/3+2/(3(k+1))−eta}) for eta>0. Fixed-number bounded-Wiener Hermitian support with unit split shift/frequency, including the actual native generator. No all-Wiener growing-support claim, growing-order uniformity, sharp crossover, fixed nonzero tau, or pinned BGS.

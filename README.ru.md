@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1935 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2020.**
-Доказано в заявленном объёме: 1864; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1937 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2022.**
+Доказано в заявленном объёме: 1866; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2022](mathematics/fixed-map/native_reversible_memory_sparse_failure_locations.md) | Heterogeneous sparse failure-location variation for actual reversible-register signed patches | proved |
+| [BGS-TRACE-2021](mathematics/fixed-map/maximal_zero_prefix_four_clock_calibration_and_gap_obstruction.md) | Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction | proved |
 | [BGS-TRACE-2020](mathematics/fixed-map/native_parabola_sixth_rank_moment_cayley_window.md) | Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order | proved |
 | [BGS-TRACE-2019](mathematics/fixed-map/native_reversible_memory_distributed_patch_signed_deletion.md) | Reversible-register signed deletion for distributed short successes in literal folded chronology | proved |
 | [BGS-TRACE-2018](mathematics/fixed-map/native_fixed_threshold_spectral_thinning_and_inverse_obstructions.md) | Fixed-resolution one-state spectral thinning, identifying weak criterion and sharp inverse obstructions | proved |
@@ -142,8 +144,6 @@ $$
 | [BGS-TRACE-2009](mathematics/fixed-map/native_fixed_gap_fourth_moment_square_root_cayley_pair_window.md) | Native fixed-gap fourth-moment arithmetic reaches the square-root Cayley pair window | proved |
 | [BGS-TRACE-2008](mathematics/fixed-map/optimal_rank_one_doublet_susceptibility.md) | Optimal rank-one spectral doublet susceptibility and sharp Sine-two Palm scaling | proved |
 | [BGS-TRACE-2007](mathematics/fixed-map/native_blind_interval_signed_raw_graph_phase_loss.md) | Native unread-interval signed raw graph deletion and near-complete record phase blindness | proved |
-| [BGS-TRACE-2006](mathematics/fixed-map/native_short_closed_echo_full_local_pair_profile.md) | One short native closed conjugation echo reads the complete moving local pair profile | proved |
-| [BGS-TRACE-2005](mathematics/fixed-map/native_finite_alphabet_stable_classical_pair_gap.md) | Stable actual classical finite-alphabet observation gap and quantum low-Weyl exclusion | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

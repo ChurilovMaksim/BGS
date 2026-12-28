@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+28 December Dirac fourth wave: Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction; Heterogeneous sparse failure-location variation for actual reversible-register signed patches. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
 28 December Dirac third wave: Three-direction sparse caustic ranks transfer the native third factorial law up to the square-root exponent; Power cancellation from one short closed native random window under arbitrary deterministic completion; Fixed-resolution one-state spectral thinning, identifying weak criterion and sharp inverse obstructions; Reversible-register signed deletion for distributed short successes in literal folded chronology; Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
 
 28 December Dirac second wave: Fixed-alphabet actual quantum observation bulk gap and regular-representation spectral laws; One short closed native pulse recovers the full common-origin weak point-process law almost surely; Uniform relative raw phase loss, Poisson rare-offset fields and full occupation census; Exact predetermined phase doublet susceptibility and cyclic-port phase-mean obstruction; Optimal positive-rank susceptibility at every fixed spectral multiplicity; Polynomial saving for actual quantum observation outlier dimension at fixed or growing alphabet and tensor degree. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
@@ -1221,7 +1223,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1935 registered claims: 1864 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1937 registered claims: 1866 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1388,7 +1390,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1825 claims)
+### TRACE family (1827 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3217,5 +3219,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2018` | **PROVED** | Fixed-resolution one-state spectral thinning, identifying weak criterion and sharp inverse obstructions |
 | `BGS-TRACE-2019` | **PROVED** | Reversible-register signed deletion for distributed short successes in literal folded chronology |
 | `BGS-TRACE-2020` | **PROVED** | Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order |
+| `BGS-TRACE-2021` | **PROVED** | Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction |
+| `BGS-TRACE-2022` | **PROVED** | Heterogeneous sparse failure-location variation for actual reversible-register signed patches |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
