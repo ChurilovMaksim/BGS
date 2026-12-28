@@ -23,7 +23,7 @@ Under \(T\), these coordinates transform to \((\lambda u,\lambda^{-1}s)\) with \
 \]
 A native generator mode \(n=(a,l)\) has \(|a|\le9, |l|\le1\). Its single shift changes \(\log w\) by at most \((|a+l/\sqrt2|+|a-l/\sqrt2|)/16\le18/16\).
 
-The physical transfer on classical functions is \(C_{G_t}=C_{\Phi_g^{t/(2\pi)}} C_S\). One Lie insertion of the time-\(t\) generator on \(e_v\) has absolute Fourier coefficients \(2\pi|\widehat g_n|\,|a v_2-l v_1|\) at \(v+n\). The total is at most \(W\|v\|_\infty\) with \(W=2\pi\sum |\widehat g_{a,l}|(|a|+|l|)<50\) from the literal finite [Fourier table](physical_native_literal_weyl_record.md). For initial \(v\) the total weighted relative cost of all order-\(j\) histories is therefore bounded by
+The physical transfer on classical functions is \(C_{G_t}=C_{\Phi_g^{t/(2\pi)}} C_S\). One Lie insertion of the time-\(t\) generator on \(e_v\) has absolute Fourier coefficients \(2\pi|\widehat g_n|\,|a v_2-l v_1|\) at \(v+n\). The total is at most \(W\|v\|_\infty\) with \(W=2\pi\sum |\widehat g_{a,l}|(|a|+|l|)<50\) from the literal finite [Fourier table](../../computations/verification/replay_native_anisotropic_force.py). For initial \(v\) the total weighted relative cost of all order-\(j\) histories is therefore bounded by
 \[
     \frac{(|t|W e^{18/16})^j}{j!}\prod_{i=0}^{j-1}(\|v\|_\infty+9i).
 \]

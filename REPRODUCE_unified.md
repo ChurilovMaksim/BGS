@@ -13,7 +13,14 @@ execution receipt.
 The dated [1 November editorial receipt](evidence/executions/20261101/final_editorial/README.md)
 records what was actually run at that snapshot, not a substitute for the
 current workflow. Dated reproduction sections below stay scoped to their
-own revisions. The manuscript synchronization checks use Pandoc 3.12.1.
+own revisions. For the completed historical review, see the
+[28 December audit](record/audits/legacy_historical_audit_20261228.md).
+Heavy reproducibility packets have their own environment and resource contracts:
+[TRACE173](evidence/executions/20261228/legacy_batch109/trace173-complete/REPRODUCE.md),
+[TRACE208](record/audits/legacy_batch105_20261228/trace208-v0-full.md),
+[TRACE307](evidence/executions/20261227/legacy_batch99/trace307/REPRODUCE.md), and
+[TRACE326/327/335](evidence/executions/20261227/legacy_batch98/trace326/portable/REPRODUCE.md).
+A scalar receipt redecision is not a fresh raw-data generation. The manuscript synchronization checks use Pandoc 3.12.1.
 
 ## December marked-return arithmetic
 
@@ -69,7 +76,7 @@ and manuscript hashes; they are not perpetual gates for later revisions.
 The canonical editable publication entry point is `manuscript/BGS_unified.tex`. Current registered status is in `record/claims.json` and its generated view; the dated narrative is `record/claim_ledger.md`; the consolidation audit is `record/final_consolidation_audit_20260906.md`.
 
 The 4 October actual-start comparison, cluster obstruction, logarithmic
-phase bounds and circular relaxation are reviewed in `record/general_start_review_20261004.md`.
+phase bounds and circular relaxation are reviewed in `archive/record/general_start_review_20261004.md`.
 Their finite controls require the pinned Python requirements and run as:
 
 ```sh
@@ -86,11 +93,11 @@ The finite-orbit section has a maintained mathematical source and a generated
 TeX view. Validate it with
 `python computations/maintenance/sync_finite_orbit_section.py --check`.
 The 22 September proof, audit, source-level Lean kernels and exact finite
-regressions are indexed in `record/integration_20260922.md`.
+regressions are indexed in `archive/record/integration_20260922.md`.
 
 The 24 September audit of the submitted 87-page fixed-map article and the
 exact boundaries of its three retained claims are in
-`record/submitted_article_review_20260924.md`. The attached source and
+`archive/record/submitted_article_review_20260924.md`. The attached source and
 outputs were replayed in isolation; the compact maintained versions can be
 reproduced with:
 
@@ -101,9 +108,9 @@ python -S computations/verification/frozen_total_minors.py \
   --output build/frozen_total_minors.json
 python -S computations/verification/frozen_antireversor.py \
   --output-dir build/frozen_antireversor
-cmp evidence/20260924/frozen_seven_cut.json build/frozen_seven_cut.json
-cmp evidence/20260924/frozen_total_minors.json build/frozen_total_minors.json
-cmp evidence/20260924/antireversor/certificate_result.json \
+cmp archive/evidence/20260924/frozen_seven_cut.json build/frozen_seven_cut.json
+cmp archive/evidence/20260924/frozen_total_minors.json build/frozen_total_minors.json
+cmp archive/evidence/20260924/antireversor/certificate_result.json \
   build/frozen_antireversor/certificate_result.json
 ```
 
@@ -119,7 +126,7 @@ integer-only regression for `BGS-FM-010`:
 ```sh
 python -S computations/verification/frozen_arithmetic_traces.py \
   --output build/frozen_arithmetic_traces.json
-cmp evidence/20260924/frozen_arithmetic_traces.json \
+cmp archive/evidence/20260924/frozen_arithmetic_traces.json \
   build/frozen_arithmetic_traces.json
 ```
 
@@ -293,7 +300,7 @@ analytic pressure theorem or quantum universality:
 ```sh
 python computations/verification/nonlinear_pressure_variance.py \
   --output build/nonlinear_pressure_variance.json
-cmp evidence/20260923/nonlinear_pressure_variance.json \
+cmp archive/evidence/20260923/nonlinear_pressure_variance.json \
   build/nonlinear_pressure_variance.json
 python computations/maintenance/verify_workspace.py \
   --build build/cmake --logs build/nonlinear-check \

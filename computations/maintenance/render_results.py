@@ -83,7 +83,7 @@ def render(root: Path = ROOT) -> str:
       '(BGS-BGS-001) and the model-specific signed trace estimate that would close the gap (BGS-TRACE-005) are both **open**. '
       f'Around that target, the programme registers {total} precisely scoped claims. {count["proved"]} are proved at their stated '
       'scope (project proofs, many computer-assisted, many with an internal independent referee, none externally refereed). '
-      'The work ran in eight phases from September to November 2026: Cayley arithmetic, Pell return laws, resonance '
+      'The earlier work ran in eight phases from September to November 2026: Cayley arithmetic, Pell return laws, resonance '
       'cohomology and locality (Phase I); the structure of the fixed map, the exact trace-to-statistics bridge and noisy '
       'Dyson comparisons (Phase II); phase channels, clock laws, collision laws and obstructions (Phase III); uniform '
       'power-trace bounds for the original kick family (Phase IV); arithmetic Abel spikes and exact random-phase form factors '
@@ -93,6 +93,8 @@ def render(root: Path = ROOT) -> str:
       'Lemma W with an explicit H6 threshold that is conditional on squarefree h_p and an assumed normalization u = 1, the H7* scope, the arithmetic of h_p, and Lemma S with the polymer gap lemma, the Binet '
       'lattice generator and a conditional H5(b) cross-line constant). The end point of Phase VII, **Theorem R♯-mod v5 (BGS-TRACE-325), is conditional**: it reduces the '
       'failure of frozen R′ along m = 3p to explicitly listed open inputs H0, H1 and H5–H8.')
+    w('The subsequent December work develops the native Heisenberg-time return, signed sector controls, coherent pairing, and noisy spectral theorems. '
+      'For the current frontier see [README.md](README.md), [STATUS.md](STATUS.md), and the [complete claim registry](record/claim_registry.md).')
     w('')
     w('## Status at a glance')
     w('')
@@ -110,7 +112,8 @@ def render(root: Path = ROOT) -> str:
     w(f'| **total** | **{total}** | |')
     w('')
     w(f'{lean_claims} non-open claims link Lean 4 files, out of {lean["modules"]} modules in `formalization/Bgs`. '
-      'Lean certifies the finite or arithmetic statements named in each claim boundary, not the full analytic arguments.')
+      'This is a count of links, not compiled theorems or fully formalized claims. '
+      'Read [the formalization scope](formalization/README.md) and exact build receipts before inferring what was checked.')
     w('')
     w('## Headline results')
     w('')
@@ -123,14 +126,14 @@ def render(root: Path = ROOT) -> str:
         if g.get('note'):
             w(g['note'])
             w('')
-        w('| Claim | State | Result (short label) | Lean | Source |')
+        w('| Claim | State | Result (short label) | Lean source link | Source |')
         w('|---|---|---|---|---|')
         for cid, label in g['claims']:
             if cid not in claims:
                 raise SystemExit('results spec names an unknown claim: ' + cid)
             c = claims[cid]
             if c['formalization']:
-                leanmark = 'statement only' if c['state'] == 'open' else 'yes'
+                leanmark = 'statement / constituent link' if c['state'] == 'open' else 'linked (scope only)'
             else:
                 leanmark = '—'
             src = c['source']

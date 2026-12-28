@@ -33,7 +33,7 @@ S=\begin{pmatrix}3&4\\2&3\end{pmatrix},\qquad
 U_N=e^{iN\tau A_N}M_N,\qquad \tau=10^{-80}.
 $$
 
-The primary tower for the current two-point test is $N=41^n$, with literal fixed coupling and zero boundary characteristic. Details and conventions are in the [canonical model](mathematics/fixed-map/fixed_map_resolvent_frontier.md). The reference is the circular unitary ensemble (CUE), whose Haar power-trace expectation is $\min(m,N)$ and whose microscopic reference process is Sine₂.
+The primary tower for the current two-point test is $N=41^n$, with literal fixed coupling and zero boundary characteristic. Details and conventions are in the [canonical model](mathematics/fixed-map/fixed_map_resolvent_frontier.md). The reference is the circular unitary ensemble (CUE), whose squared Haar power-trace expectation is $\min(m,N)$ for positive integer $m$ and whose microscopic reference process is Sine₂.
 
 The immediate quantitative target is the complete canonical form factor
 

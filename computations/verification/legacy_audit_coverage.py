@@ -89,6 +89,9 @@ def coverage(root):
         changed=[]
         if contract_hash!=prior["contract_sha256"]:
             changed.append("claim contract")
+        required_sources={by_id[cid]["source"], *(by_id[cid].get("proof_dependencies") or [])}
+        for rel in sorted(required_sources-set(prior["direct_source_sha256"])):
+            changed.append(f"missing reviewed source digest: {rel}")
         for rel,expected in prior["direct_source_sha256"].items():
             path=(root/rel).resolve()
             if not path.is_relative_to(root.resolve()) or not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest()!=expected:
@@ -108,11 +111,27 @@ def coverage(root):
             "unreviewed_count":len(pending),"next_unreviewed_registry_order":pending[:20]}
 
 
+def reviewed_snapshot_issues(result):
+    """Existing audited claims must have complete, current direct receipts.
+
+    A newer unreviewed ID is reported separately, not silently marked PASS.
+    """
+    return {
+        "changed_state_requires_review": result["changed_state_requires_review"],
+        "changed_direct_source_or_contract_requires_review": result["changed_direct_source_or_contract_requires_review"],
+        "missing_current_source_snapshot": result["missing_current_source_snapshot"],
+    }
+
+
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--root",type=Path,default=ROOT)
+    ap.add_argument("--check-reviewed",action="store_true",help="fail on missing or drifted receipts for already audited IDs")
     args=ap.parse_args()
-    print(json.dumps(coverage(args.root),ensure_ascii=False,indent=2))
+    result=coverage(args.root)
+    print(json.dumps(result,ensure_ascii=False,indent=2))
+    if args.check_reviewed and any(reviewed_snapshot_issues(result).values()):
+        raise SystemExit(1)
 
 
 if __name__=="__main__":

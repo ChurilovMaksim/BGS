@@ -1,5 +1,51 @@
 # Lean 4 formalization
 
+## Verification scope — 28 December 2026 snapshot
+
+Source census at `ed4fa845d001aa4544bfd17ae31258e7d6db4a27`: 703
+build-reachable project modules (including `Bgs.lean`); 990 distinct
+claim–file links across 809 of 1,817 registered claims. Every linked file
+is reachable from the root. These numbers count links, **not** complete
+formal proofs. Some files contain only formal statements, exact finite
+guards, or supporting lemmas; the mathematical argument may be outside
+Lean. The original unmarked BGS limit remains open.
+
+The new [canonical band statement](Bgs/NativeCanonicalBandStatement.lean)
+defines the literal target along the tower $N=41^n$ using `TraceStatement.UN`.
+It is an **open proposition**, separate from the historical smooth test and
+the all-order trace comparison. Auxiliary proofs of the exact scalar CUE
+plateau normalization and tent integral are included for review; this new
+module requires its own successful exact-head Lean compilation. The previous
+job below does not certify this new source.
+
+A lexical scan of the reachable source found no active `sorry` or
+`admit` tokens. The 19 intentionally excluded draft files contain 203
+uncommented `sorry` occurrences and are not part of the build.
+The active source contains 128 `native_decide` invocations in 38 files;
+these have a native-evaluation trust boundary distinct from ordinary
+kernel-reduced proofs. A lexical scan does not replace an exhaustive
+compiled-declaration axiom check.
+
+The formalization job for [PR #602](https://github.com/ChurilovMaksim/BGS/pull/602)
+[passed](https://github.com/ChurilovMaksim/BGS/actions/runs/52219979657/job/161483616250)
+for PR head `e64aee05132ff07b22a37e147d5c731850d3122d`
+(tree `610b03216deae8167e93b95b10e27da67d2d608f`; tested merge
+`2207da1da37e4c7332f1cc59d2aee68c8d0bdd21`). This reports the Lean CI
+job only; it does not assert that all other jobs passed or that every
+linked scientific claim is formalized end to end. The census and
+historical compilation receipts below are dated snapshots, not live counts.
+
+For example, `NativeGreenSurvivalFinite.lean` contains six named elementary
+identities: integral cat-map inversion, squared-loss telescoping, loss
+ordering, exact equality in a monotone norm chain, a scalar square
+bound, and a two-point displacement inequality. It is linked to
+TRACE1599–1613, but does not formalize the full Clark, Cartan, Lie-frame,
+singular-value, magnetic-deck, or Heisenberg-time results. Those remain
+mathematical proofs or explicitly conditional arguments in their own
+stated scopes. The file links establish neither a full proof of those
+claims nor a proof of the BGS conjecture.
+
+
 28 December relay: source recovery and new scoped folded-rank, Clark pin, native product factors, W6 lattice and information-rigidity results. Full signed native BGS remains open; see the registry and evidence for exact pending/verified boundaries.
 
 
@@ -479,7 +525,7 @@ From the repository root:
 
 Run `lake exe cache get` once per environment (or after a Mathlib pin change) to install prebuilt Mathlib oleans; reuse the same `formalization/.lake` tree across branch checkouts. The [2026-10-29 aggregate receipt](../evidence/formalization/bgs_aggregate_20261029/README.md) records a full `Bgs` build after the rational-module namespace fix on the TRACE-127 stack.
 
-The pinned release is **Lean 4.33.1**. The previous integration environment recorded a completed build of the adapted source graph (8,776 Lake jobs, 589 declaration axiom inventories); its raw execution logs were not recoverable after the environment change. The source and historical execution digests are preserved in the integration receipt. Hosted CI did not independently validate the merged source because the repository owner reported exhausted GitHub Actions minutes. No post-merge Lean build is claimed.
+The pinned release is **Lean 4.33.1**. The previous integration environment recorded a completed build of the adapted source graph (8,776 Lake jobs, 589 declaration axiom inventories); its raw execution logs were not recoverable after the environment change. The source and historical execution digests are preserved in the integration receipt. For that historical integration, hosted CI did not independently validate the merged source because the repository owner reported exhausted GitHub Actions minutes. The receipt for that integration does not claim a post-merge Lean build; later successful jobs are recorded separately above.
 
 All 29 earlier leaf modules were compiled on 26 October (3,075 Lake jobs), including `CoherenceBudget`, `TraceStatement`, `RetTowerGeometry`, `Fm009TraceObstruction`, `Fm001Statement` and `Fm021Statement`; see the [toolchain follow-up](../archive/evidence/executions/20261020/toolchain-followup/README.md) and its exact scope.
 

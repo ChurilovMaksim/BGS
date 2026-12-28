@@ -188,6 +188,7 @@ import Bgs.ActiveRankDefect
 import Bgs.CoherenceBudget
 
 import Bgs.TraceStatement
+import Bgs.NativeCanonicalBandStatement
 import Bgs.TraceToeplitzAlgebra
 
 import Bgs.RetTowerGeometry

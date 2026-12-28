@@ -1,5 +1,7 @@
 # Historical baseline proof and verification audit
 
+**Historical checkpoint, not the current audit.** The counts and partial-case notes below are retained as dated historical observations; the companion JSON was captured at a separate intermediate reconciliation cut and is not a synchronized current census. For the completed 1,817-claim historical review, use the [28 December audit](../legacy_historical_audit_20261228.md). In particular, TRACE173 was subsequently fully replayed; the current two partial cases are TRACE307 and TRACE1866.
+
 At the frozen historical snapshot ending in TRACE-1525, all 1589 claim entries have an explicit independent disposition.
 
 - Scoped analytic/refutation PASS: 1,541 (including conditional results in their stated domain and one verified refutation).

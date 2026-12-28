@@ -2,7 +2,7 @@
 
 ## Independent historical audit, 28 December 2026
 
-The [dated audit summary](audits/legacy_historical_audit_20261228.md) covers all 1,817 claims at the reconciliation cut, with per-claim proof receipts, source hashes, reproduced finite evidence and explicit pending limitations. Scope review is not external refereeing or complete Lean formalization.
+The [dated audit summary](audits/legacy_historical_audit_20261228.md) covers all 1,817 claims at the reconciliation cut, with per-claim proof receipts, source hashes, reproduced finite evidence and explicit pending limitations. Scope review is not external refereeing or complete Lean formalization. The [subsequent scientific and editorial review](audits/editorial_review_20261228/README.md) records the source-scope corrections, link reconciliation, and strengthened verification gates.
 
 ## Full manuscript reconciliation, 19 December 2026
 

@@ -32,15 +32,19 @@ $\mathbb E|\operatorname{Tr}U^m|^2=\min(m,N)$ gives the band value
 $\int w=8/3$. A contribution of signed unnormalized mass $m+o(1)$ at
 each of these clocks instead gives $\int t w(t)\,dt=4$. These two
 integrals are different: the tent is symmetric about $3/2$, and the
-second integral is $3/2$ times the first. Consequently a proof of the
-$+4$ component does not get the sign of the saturation correction for
-free. The remaining sector must give $-4/3$ if the CUE pair value is
-correct. In turn, the pair value is only one test of the microscopic problem.
-The maintained sufficient route to the full local process requires
-higher signed joint traces and local tightness (BGS-TRACE-005 and BGS-BGS-001).
+second integral is $3/2$ times the first. Consequently a proof of
+the $+4$ component does not establish the saturation correction.
+The complete complementary sector must tend to $-4/3$ if the CUE pair
+value is correct. This quadratic-energy limit is not identical to the
+weak microscopic law. Under weak uniform-origin $\mathrm{Sine}_2$
+convergence, TRACE-1004 gives only $\liminf V_N\ge 8/3$ without uniform
+integrability of the filtered energy; a strictly positive excess is
+not by itself an obstruction to the weak law.
+The maintained all-order signed joint-trace comparison is a sufficient
+route to the full local process (BGS-TRACE-005 and BGS-BGS-001).
 
-At the literal dimension $N=41^{33}$, the full finite four-clock
-calculation (BGS-TRACE-834) gives $V_N>2.86946>8/3$. This is a
+At the literal dimension $N=41^{33}$, the certified four-clock lower bound
+(BGS-TRACE-834) gives $V_N>2.86946>8/3$. This is a
 finite inequality for the original zero-character matrix, not a
 large-$N$ counterexample to convergence. In that certificate the
 four clock times are $jT$, $j=11,12,13,14$, where $T=5N/41$.
@@ -150,7 +154,7 @@ organizations must be compared only with these restrictions.
 \node[dbox] (known) at (0,-3.45)
   {Controlled marked component\\ canonical value $4$};
 \node[dbox] (open) at (0,-4.95)
-  {Unresolved signed complement\\ needs $-4/3$ for the CUE band value $8/3$};
+  {Complete signed complement\\ target $-4/3$ for the CUE band value $8/3$};
 \draw[darrow] (root.south west) -- (frame.north);
 \draw[darrow] (root.south east) -- (winding.north);
 \draw[<->,thin] (frame.east) -- node[above,align=center,font=\scriptsize]{root-amplitude\\ comparison} (winding.west);
@@ -158,9 +162,10 @@ organizations must be compared only with these restrictions.
 \draw[darrow] (winding.south) -- (known.north east);
 \draw[dashed,darrow] (known) -- (open);
 \end{tikzpicture}
-\caption{The two organizations of the fixed-map trace and the unresolved
-band correction. This is a dependency schematic, not simulation data or
-a termwise equivalence of the two marks.}
+\caption{The two organizations of the fixed-map trace and the
+unresolved complete band correction. Exact projections or separate masks
+of the complement do not evaluate this total. The schematic does not
+assert a termwise equivalence of the two marks.}
 \label{fig:december-frame-winding-map}
 \end{figure}
 
@@ -265,7 +270,22 @@ pairs. These are assertions about area sampling of classical
 endpoints, not uniform bounds on the Weyl grid, a prescribed
 low chord, or the quantum trace.
 
-\subsection*{What remains after the proved removals}
+\subsection*{Different complementary sectors and what remains}
+
+The invariant orthogonal compression of the \emph{linearized} replica
+complement has trace $N-m$ up to arbitrary inverse-power errors and
+canonical value $-4/3$ (BGS-TRACE-964). Its surviving physical
+noninvariant component has an exact off-diagonal eigenpair
+representation, whose signed phase sum is not estimated by the
+localization theorem (BGS-TRACE-965).
+In a different decomposition, rotation saturation of protected W6
+cubes gives a signed sector with canonical value $-4$; the remaining
+complement has energy $V_N+o(1)$ (BGS-TRACE-967). The same-cube
+compensation estimate (BGS-TRACE-966) does not evaluate inter-cube
+terms. The values $-4/3$ and $-4$ are \emph{not} additive: they refer
+to a linear-marker compression and a rotation-saturated mask,
+respectively. Neither computes the complete complement of the
+frame-defined encounter union.
 
 There are two genuinely different forms of sparse removal.
 BGS-TRACE-953 removes a signed subtotal of clipped lifted
@@ -294,5 +314,22 @@ for singular or overlapping configurations, and return a bound
 in the fixed-strength, fixed-fibre normalization. The local
 stationary calculation explains why overly narrow masks fail;
 the encounter contractions compute some of the configurations
-that survive wider masks. Neither supplies the missing $-4/3$
-or the full hierarchy by itself.
+that survive wider masks. Neither evaluates the complete complementary value or the full
+hierarchy by itself.
+
+\paragraph{Further structural results and the outstanding test.}
+The subsequent fixed-strength work provides additional precise routes,
+not a replacement for the unmarked problem. The rank-one phase
+de-annealing theorem (BGS-TRACE-1877) transfers a weak stationary
+ergodic phase-mixture limit to its pins under the stated full-mixture
+hypothesis; the required native annealed law is still unavailable.
+The exact rigidity of continuous native product factors and the
+exclusion of mixed approximate graphs (BGS-TRACE-1878) do not imply a
+tensor spectral gap. The exact W6 factorial lattice product
+(BGS-TRACE-1879) preserves orbital phases without evaluating the full
+fixed-window count distribution. The count-word information criterion
+(BGS-TRACE-1880) identifies a sufficient route to weak and quadratic
+limits, together with the appropriate local count-tail integrability
+boundary. It does not establish the necessary information estimate
+for the physical map. These statements distinguish new mechanisms
+from their still-unproved model-specific inputs.
