@@ -568,6 +568,13 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_native_homoclinic_activation',
     'verify_permutation_sector_charge',
     'verify_uniform_charge_windows',
+    # Reviewed TRACE2158--2162 standalone verifiers.
+    'verify_block_switching_slab',
+    'verify_native_graph_mincut_activation',
+    'verify_native_permutation_matching_cooling',
+    'verify_native_signed_strata_entropy',
+    'verify_signed_laguerre_hierarchy',
+    'verify_w6_critical_poisson',
 })
 
 

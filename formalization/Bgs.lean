@@ -1222,3 +1222,10 @@ import Bgs.NativePermutationSectorFinite
 import Bgs.NativeCoherentChargeSchmidtFinite
 import Bgs.NativeHomoclinicActivationFinite
 import Bgs.ExplicitCompatibleRectanglesFinite
+
+import Bgs.NativeBlockSwitchingFinite
+import Bgs.NativePermutationMatchingCoolingFinite
+import Bgs.NativeSignedLaguerreFinite
+import Bgs.NativeSignedStrataEntropyFinite
+import Bgs.NativeGraphMincutActivationFinite
+import Bgs.NativeW6CriticalPoissonFinite

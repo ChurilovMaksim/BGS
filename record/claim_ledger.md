@@ -1,5 +1,15 @@
 # Claim ledger
 
+## 2026-12-29: switching, geometric matching, signed strata and aligned positive activation
+
+- **BGS-TRACE-2158 (proved):** [Chronological block-switching actual joint slab absorption and exact geometric coincidences](../mathematics/fixed-map/registration_trace_2158.md). Good full logarithmic blocks may switch distinguished leg, positive clock density and uniform growing arity; actual chronological Hilbert-fibre W6 contraction and retimed repeated groups, not rapid unrestricted switching.
+- **BGS-TRACE-2159 (proved):** [Actual growing all-order geometric permutation matching and unconditional negative unmatched saturation](../mathematics/fixed-map/registration_trace_2159.md). True root-orbit multiset hard sector log r=o(m), sharp leading positive Boolean cooling log(mr)/Delta; complete signed unmatched negative for r≥(e+δ)N²/m only, no pair implication.
+- **BGS-TRACE-2160 (proved):** [Actual signed all-multiplicity orbit strata have a universal Laguerre normal form and density-one both-sign entropy law](../mathematics/fixed-map/registration_trace_2160.md). Exact shared multiplicity, once counted, all j uniformly at r=o(m) and small linear fraction; formula in true trace magnitude (not proof of pair form factor), absolute Wick-normalized exponentially small error. At N/logN=o(r), r=o(N), actual density-one clocks uniformly in all logarithmic windows, both signs locally attain binomial entropy in each four-layer block; no descent to pair.
+- **BGS-TRACE-2161 (proved):** [Actual fixed synchronization network activation barrier equals weighted min-cut times homoclinic energy](../mathematics/fixed-map/registration_trace_2161.md). Fixed finite connected graph common symmetric sensor; true p-th order relative diagonal normalization even exponentially small, common geometric orbit all-offset Boolean, no growing degree or signed trace inference.
+- **BGS-TRACE-2162 (proved):** [Actual critical homoclinic gas: finite gapped ground shapes and centered marked Poisson limit](../mathematics/fixed-map/registration_trace_2162.md). One aligned positive W6 root pair, true physical Hölder potential, logarithmic/loglog Laplace activity center and Poisson time circle, subsequential types, no signed moment law.
+
+Five scoped results: chronological common-slab switching, geometric permutation matching, signed Laguerre strata and their density-one entropy, fixed-graph homoclinic min-cut, and an aligned positive-pair Poisson limit. Neither the signed pair residual nor the original BGS/Sine₂ limit is evaluated.
+
 ## 2026-12-29: charge windows, Schmidt budgets, W6 activation and a compatible spectral ensemble
 
 - **BGS-TRACE-2154 (proved):** [Uniform actual charge filaments, true zero-twist spectral windows and permutation-sector spectator transfer](../mathematics/fixed-map/registration_trace_2154.md). Operator localization of near-full charge blocks; actual U and U tensor powers, k=o(sqrt N) permutation-sector tracial TV, arbitrary finite spectator, no fine eigenstate assertion.

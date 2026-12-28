@@ -65441,6 +65441,198 @@
         "mathematics/fixed-map/native_explicit_triple_log_compatible_sine2_via_stabilizer_rounding_corrected.md"
       ],
       "boundary": "Genuine compatible Bloch-return ensemble, not fixed pin or Heisenberg; explicit triple-log criterion and quantitative semialgebraic elimination."
+    },
+    {
+      "id": "BGS-TRACE-2158",
+      "title": "Chronological block-switching actual joint slab absorption and exact geometric coincidences",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2158.md",
+      "dependencies": [
+        "BGS-TRACE-625",
+        "BGS-TRACE-765",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1430",
+        "BGS-TRACE-1431",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2133",
+        "BGS-TRACE-2139",
+        "BGS-TRACE-2141",
+        "BGS-TRACE-2142",
+        "BGS-TRACE-2144",
+        "BGS-TRACE-2145",
+        "BGS-TRACE-2149"
+      ],
+      "dependency_scope": "Chronological block switching builds on the actual growing-arity flag and coupled-slab estimates of TRACE2149/2145. The active leg may change only at the declared good-block scale; common dense switching is not covered. TRACE2144 supplies the simultaneous signed-graph/charge bookkeeping. The second exact note makes explicit that extra root offsets enlarge a positive upper bound, not an equality or a change to the original proof.",
+      "external_dependencies": [
+        "EXT-DJN-2022"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2158/audit_b24987fb_block_switching_joint_slab.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_block_switching_slab.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBlockSwitchingFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/switching_matching_activation_2158_2162.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_block_switching_joint_slab_absorption.md",
+        "mathematics/fixed-map/block_switching_offset_clarification.md"
+      ],
+      "boundary": "Good full logarithmic blocks may switch distinguished leg, positive clock density and uniform growing arity; actual chronological Hilbert-fibre W6 contraction and retimed repeated groups, not rapid unrestricted switching."
+    },
+    {
+      "id": "BGS-TRACE-2159",
+      "title": "Actual growing all-order geometric permutation matching and unconditional negative unmatched saturation",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2159.md",
+      "dependencies": [
+        "BGS-TRACE-1134",
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2156"
+      ],
+      "dependency_scope": "The physical periodic W6 coefficients and Gibbs weights use TRACE1134/1227/1249. TRACE2156 supplies the single-pair positive activation energy in the stated measured scope. Counting actual root-orbit multisets determines the hard sector and its leading Boolean cooling threshold. The complete signed complement becomes negative only at the stated growing multiplicity; the one-pair form factor is not evaluated.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2159/audit_all_order_permutation_cooling_negative_saturation.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2159/audit_1543a088_permutation_cooling_negative.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_permutation_matching_cooling.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePermutationMatchingCoolingFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/switching_matching_activation_2158_2162.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_true_all_order_permutation_matching_cooling_and_negative_unmatched_saturation.md"
+      ],
+      "boundary": "True root-orbit multiset hard sector log r=o(m), sharp leading positive Boolean cooling log(mr)/Delta; complete signed unmatched negative for r≥(e+δ)N²/m only, no pair implication."
+    },
+    {
+      "id": "BGS-TRACE-2160",
+      "title": "Actual signed all-multiplicity orbit strata have a universal Laguerre normal form and density-one both-sign entropy law",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2160.md",
+      "dependencies": [
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2159",
+        "BGS-TRACE-632"
+      ],
+      "dependency_scope": "The shared-multiplicity stratification is nested correctly using TRACE2159 and the true periodic amplitudes in TRACE1227/1249. The Laguerre normal form is the finite combinatorial polynomial evaluated at the genuine trace, not an asserted distribution of that trace. The signed entropy companion also uses the exact low-clock measure control in TRACE632 and restricts its density-one conclusion to the stated order and clock window.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2160/audit_a7468416_signed_laguerre_strata.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2160/audit_density_one_signed_entropy.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_signed_laguerre_hierarchy.py",
+        "computations/verification/verify_native_signed_strata_entropy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSignedLaguerreFinite.lean",
+        "formalization/Bgs/NativeSignedStrataEntropyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/switching_matching_activation_2158_2162.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_signed_laguerre_matched_multiplicity_hierarchy.md",
+        "mathematics/fixed-map/native_true_density_one_signed_orbit_strata_entropy_spectrum.md"
+      ],
+      "boundary": "Exact shared multiplicity, once counted, all j uniformly at r=o(m) and small linear fraction; formula in true trace magnitude (not proof of pair form factor), absolute Wick-normalized exponentially small error. At N/logN=o(r), r=o(N), actual density-one clocks uniformly in all logarithmic windows, both signs locally attain binomial entropy in each four-layer block; no descent to pair."
+    },
+    {
+      "id": "BGS-TRACE-2161",
+      "title": "Actual fixed synchronization network activation barrier equals weighted min-cut times homoclinic energy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2161.md",
+      "dependencies": [
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2156",
+        "BGS-TRACE-2159"
+      ],
+      "dependency_scope": "Only the corrected ea65bf53 partner source is registered. For a fixed finite connected weighted network and common symmetric sensor, the separating graph cut multiplies the one-pair homoclinic energy of TRACE2156. Recovering a true relative diagonal normalization uses the higher-moment physical weight of TRACE2159 and the periodic inputs TRACE1227/1249. This is not a generally uniform many-vertex, sign, or varying-sensor theorem.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2161/audit_graph_mincut_activation.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2161/audit_graph_mincut_final_sha_addendum.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2161/audit_connected_graph_mincut_activation.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_graph_mincut_activation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGraphMincutActivationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/switching_matching_activation_2158_2162.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_connected_graph_mincut_activation_and_true_orbit_synchrony_corrected.md"
+      ],
+      "boundary": "Fixed finite connected graph common symmetric sensor; true p-th order relative diagonal normalization even exponentially small, common geometric orbit all-offset Boolean, no growing degree or signed trace inference."
+    },
+    {
+      "id": "BGS-TRACE-2162",
+      "title": "Actual critical homoclinic gas: finite gapped ground shapes and centered marked Poisson limit",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "source": "mathematics/fixed-map/registration_trace_2162.md",
+      "dependencies": [
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-2156"
+      ],
+      "dependency_scope": "Uses the actual fixed Hölder potential and positive localized mismatch cost of TRACE1227/1249/2156. This one aligned root-pair result establishes the marked Poisson limit at the Laplace-centered time-circle scale; limiting type marks are subsequential as specified. It does not evaluate the physical nonlinear activation constant or the signed unmarked W6 sum.",
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2162/audit_ab159e0c_critical_poisson_gumbel.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2162/audit_critical_homoclinic_gas.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_critical_poisson.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6CriticalPoissonFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/switching_matching_activation_2158_2162.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_w6_critical_homoclinic_poisson_gumbel_law.md"
+      ],
+      "boundary": "One aligned positive W6 root pair, true physical Hölder potential, logarithmic/loglog Laplace activity center and Poisson time circle, subsequential types, no signed moment law."
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

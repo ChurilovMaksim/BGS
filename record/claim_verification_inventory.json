@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "4da941d60b6eee03d4f6751b318498f8dc186af1",
+  "source_blob_sha": "06b631aa4d7a5bfb36542c5709bf0e5d58bea0e9",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -82525,6 +82525,198 @@
       ],
       "formalization": [
         "formalization/Bgs/ExplicitCompatibleRectanglesFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2158",
+      "title": "Chronological block-switching actual joint slab absorption and exact geometric coincidences",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Good full logarithmic blocks may switch distinguished leg, positive clock density and uniform growing arity; actual chronological Hilbert-fibre W6 contraction and retimed repeated groups, not rapid unrestricted switching.",
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2158/audit_b24987fb_block_switching_joint_slab.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_block_switching_slab.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBlockSwitchingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2159",
+      "title": "Actual growing all-order geometric permutation matching and unconditional negative unmatched saturation",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "True root-orbit multiset hard sector log r=o(m), sharp leading positive Boolean cooling log(mr)/Delta; complete signed unmatched negative for r≥(e+δ)N²/m only, no pair implication.",
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2159/audit_all_order_permutation_cooling_negative_saturation.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2159/audit_1543a088_permutation_cooling_negative.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_permutation_matching_cooling.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePermutationMatchingCoolingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2160",
+      "title": "Actual signed all-multiplicity orbit strata have a universal Laguerre normal form and density-one both-sign entropy law",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Exact shared multiplicity, once counted, all j uniformly at r=o(m) and small linear fraction; formula in true trace magnitude (not proof of pair form factor), absolute Wick-normalized exponentially small error. At N/logN=o(r), r=o(N), actual density-one clocks uniformly in all logarithmic windows, both signs locally attain binomial entropy in each four-layer block; no descent to pair.",
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2160/audit_a7468416_signed_laguerre_strata.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2160/audit_density_one_signed_entropy.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_signed_laguerre_hierarchy.py",
+        "computations/verification/verify_native_signed_strata_entropy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSignedLaguerreFinite.lean",
+        "formalization/Bgs/NativeSignedStrataEntropyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2161",
+      "title": "Actual fixed synchronization network activation barrier equals weighted min-cut times homoclinic energy",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Fixed finite connected graph common symmetric sensor; true p-th order relative diagonal normalization even exponentially small, common geometric orbit all-offset Boolean, no growing degree or signed trace inference.",
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2161/audit_graph_mincut_activation.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2161/audit_graph_mincut_final_sha_addendum.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2161/audit_connected_graph_mincut_activation.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_graph_mincut_activation.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeGraphMincutActivationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2162",
+      "title": "Actual critical homoclinic gas: finite gapped ground shapes and centered marked Poisson limit",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "One aligned positive W6 root pair, true physical Hölder potential, logarithmic/loglog Laplace activity center and Poisson time circle, subsequential types, no signed moment law.",
+      "evidence": [
+        "evidence/research/grothendieck_2158_2162_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2158_2162_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2158_2162_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2162/audit_ab159e0c_critical_poisson_gumbel.md",
+        "evidence/research/grothendieck_2158_2162_20261229/audits/2162/audit_critical_homoclinic_gas.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_w6_critical_poisson.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeW6CriticalPoissonFinite.lean"
       ],
       "receipt_counts": {
         "evidence": 5,
