@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2055 registered claims; latest TRACE: BGS-TRACE-2118.**
-Proved at stated scope: 1984; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2057 registered claims; latest TRACE: BGS-TRACE-2120.**
+Proved at stated scope: 1986; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2120](mathematics/fixed-map/registration_trace_2120.md) | The true compatible scalar energy is equidistributed on near-critical balanced Bloch rectangles | proved |
+| [BGS-TRACE-2119](mathematics/fixed-map/registration_trace_2119.md) | Signed variation of the native eigenphase statistic and the cost of stable short-clock majorization | proved |
 | [BGS-TRACE-2118](mathematics/fixed-map/registration_trace_2118.md) | Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register | proved |
 | [BGS-TRACE-2117](mathematics/fixed-map/registration_trace_2117.md) | A growing-order scalar moment ratio and tilted extreme tails for complete compatible returns | proved |
 | [BGS-TRACE-2116](mathematics/fixed-map/registration_trace_2116.md) | Power savings for the full compatible fourth and higher scalar moments at every Heisenberg clock | proved |
@@ -142,8 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2107](mathematics/fixed-map/registration_trace_2107.md) | A polynomial force floor for the unmarked native pin, strengthened through nine physical height levels | proved |
 | [BGS-TRACE-2106](mathematics/fixed-map/registration_trace_2106.md) | Full-pin stationary defect elimination and a genuine periodic-root action representation | proved |
 | [BGS-TRACE-2105](mathematics/fixed-map/registration_trace_2105.md) | The unmarked hard clean-force transfer retains the entire physical pair-gap spectrum | proved |
-| [BGS-TRACE-2104](mathematics/fixed-map/registration_trace_2104.md) | Physical common-mark Gaussian analytic fields, sparse gauge anchors and the classical parameter metric | proved |
-| [BGS-TRACE-2103](mathematics/fixed-map/registration_trace_2103.md) | Closed-gauge low-rank perturbations and the signed occupation-amplitude analytic field | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+The native spectral-gap statistic has an unavoidable two-sign contribution on a hypothetical plateau and a stable short-clock majorant obstruction. Separately, the full compatible trace energy is asymptotically uniform on near-critical localized twist rectangles. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Three results give genuine high-moment savings and tilted tails across all compatible boundary characters, and quantitative actual Heisenberg-clock mixing for a growing low-digit physical quantum channel. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Six results concern the original unmarked quantum operator: the liftable gap transfer, canonical two-hole resummation, full-winding stationary diagonal, positive and unbiased Weyl measurements, and the two-shore extensive-singleton residual. The complete stationary orbit interference and the literal signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
@@ -1267,7 +1269,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2055 registered claims: 1984 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2057 registered claims: 1986 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1434,7 +1436,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1945 claims)
+### TRACE family (1947 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3383,5 +3385,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2116` | **PROVED** | Power savings for the full compatible fourth and higher scalar moments at every Heisenberg clock |
 | `BGS-TRACE-2117` | **PROVED** | A growing-order scalar moment ratio and tilted extreme tails for complete compatible returns |
 | `BGS-TRACE-2118` | **PROVED** | Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register |
+| `BGS-TRACE-2119` | **PROVED** | Signed variation of the native eigenphase statistic and the cost of stable short-clock majorization |
+| `BGS-TRACE-2120` | **PROVED** | The true compatible scalar energy is equidistributed on near-critical balanced Bloch rectangles |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
