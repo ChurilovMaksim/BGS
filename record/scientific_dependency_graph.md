@@ -3,7 +3,7 @@
 Generated from [claims.json](claims.json) by `computations/maintenance/render_research_views.py`.
 The [registry](claims.json) controls registered status; the [ledger](claim_ledger.md) explains changes. The JSON view has the same complete adjacency.
 
-**1817 registered nodes; 6295 direct prerequisite edges.**
+**1817 registered nodes; 6296 direct prerequisite edges.**
 
 An edge records a scoped programme prerequisite; it does not discharge a hypothesis.
 “None registered” does not mean unconditional or self-contained.
@@ -1440,7 +1440,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-1360](../mathematics/fixed-map/native_quantitative_kick_arc_escape_growing_dephasing_corridor.md) | proved | `BGS-TRACE-1348`, `BGS-TRACE-1351`, `BGS-TRACE-1356` | `EXT-BRESSAUD-LIVERANI-2002-MIXING` | 5 |
 | [BGS-TRACE-1361](../mathematics/fixed-map/native_joint_energy_poisson_bracket_separation_and_quantum_norm_excision.md) | proved | `BGS-TRACE-1348`, `BGS-TRACE-1351`, `BGS-TRACE-1360` | None registered | 10 |
 | [BGS-TRACE-1362](../mathematics/fixed-map/native_cross_coupling_hamiltonian_observation_gap_twisted_markov_dephasing.md) | proved | `BGS-TRACE-1095`, `BGS-TRACE-1096`, `BGS-TRACE-1266`, `BGS-TRACE-1350` | `EXT-NONNENMACHER-2010` | 3 |
-| [BGS-TRACE-1363](../mathematics/fixed-map/native_uniform_kick_basis_markov_singular_gap_normalized_commutators.md) | proved | `BGS-TRACE-1348`, `BGS-TRACE-1350`, `BGS-TRACE-1351`, `BGS-TRACE-1353`, `BGS-TRACE-1361`, `BGS-TRACE-1362` | None registered | 39 |
+| [BGS-TRACE-1363](../mathematics/fixed-map/native_uniform_kick_basis_markov_singular_gap_normalized_commutators.md) | proved | `BGS-TRACE-1348`, `BGS-TRACE-1350`, `BGS-TRACE-1351`, `BGS-TRACE-1353`, `BGS-TRACE-1361`, `BGS-TRACE-1362` | None registered | 40 |
 | [BGS-TRACE-1364](../mathematics/fixed-map/native_incoherent_closed_path_gaussian_and_microscopic_energy_local_limit.md) | proved | `BGS-TRACE-1350`, `BGS-TRACE-1362`, `BGS-TRACE-1363`, `BGS-TRACE-826` | None registered | 5 |
 | [BGS-TRACE-1365](../mathematics/fixed-map/native_cross_parametric_coherent_marked_run_and_near_rotation_decoherence.md) | proved | `BGS-TRACE-1353`, `BGS-TRACE-1357`, `BGS-TRACE-1362`, `BGS-TRACE-1363`, `BGS-TRACE-1364` | None registered | 1 |
 | [BGS-TRACE-1366](../mathematics/fixed-map/native_uniform_polynomial_kick_eigenbasis_overlap_critical_rails.md) | proved | `BGS-TRACE-1348`, `BGS-TRACE-1351`, `BGS-TRACE-1357`, `BGS-TRACE-1361`, `BGS-TRACE-1363` | None registered | 30 |
@@ -1781,7 +1781,7 @@ abstract-family obstructions retain their original models and proof boundaries.
 | [BGS-TRACE-1825](../mathematics/fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md) | proved | `BGS-TRACE-1307`, `BGS-TRACE-1312`, `BGS-TRACE-1315`, `BGS-TRACE-1603`, `BGS-TRACE-1823` | None registered | 5 |
 | [BGS-TRACE-1826](../mathematics/fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md) | proved | `BGS-TRACE-1307`, `BGS-TRACE-1312`, `BGS-TRACE-1315`, `BGS-TRACE-1603`, `BGS-TRACE-1820`, `BGS-TRACE-1823`, `BGS-TRACE-1825` | None registered | 0 |
 | [BGS-TRACE-1827](../mathematics/fixed-map/dual-port-carrier-hard-counts.md) | proved | `BGS-TRACE-1351`, `BGS-TRACE-1363`, `BGS-TRACE-1548` | None registered | 2 |
-| [BGS-TRACE-1828](../mathematics/fixed-map/optional-dual-port-transport-speeds.md) | proved | `BGS-FM-008`, `BGS-TRACE-1351`, `BGS-TRACE-1380`, `BGS-TRACE-1548`, `BGS-TRACE-1827` | None registered | 0 |
+| [BGS-TRACE-1828](../mathematics/fixed-map/optional-dual-port-transport-speeds.md) | proved | `BGS-FM-008`, `BGS-TRACE-1351`, `BGS-TRACE-1363`, `BGS-TRACE-1380`, `BGS-TRACE-1548`, `BGS-TRACE-1827` | None registered | 0 |
 | [BGS-TRACE-1829](../mathematics/fixed-map/pinned-compatible-surgery.md) | proved | `BGS-TRACE-113`, `BGS-TRACE-1613`, `BGS-TRACE-1760`, `BGS-TRACE-1761`, `BGS-TRACE-1796`, `BGS-TRACE-522` | `EXT-ERDOS-TURAN-1948-DISCREPANCY` | 3 |
 | [BGS-TRACE-1830](../mathematics/fixed-map/hard_monitor_jordan_mixture_shifted_singular_law.md) | proved | `BGS-TRACE-1259`, `BGS-TRACE-1307`, `BGS-TRACE-1312`, `BGS-TRACE-1315`, `BGS-TRACE-1603` | None registered | 0 |
 | [BGS-TRACE-1831](../mathematics/fixed-map/recentered-native-marked-return-interpolation.md) | proved | `BGS-TRACE-1516`, `BGS-TRACE-1525`, `BGS-TRACE-1613`, `BGS-TRACE-1792`, `BGS-TRACE-522` | None registered | 1 |

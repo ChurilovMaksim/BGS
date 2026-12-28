@@ -1,0 +1,180 @@
+{
+  "baseline": "0d5cc17b7f5c68a06f50d241bd510a677949ea96",
+  "public_baseline_equivalent": "54578ace4b4fca6ced7160a9b7db4b003161313d",
+  "tree": "7eece53b520ccf39347ad5643e5170914975a51d",
+  "new_path": "formalization/Bgs/FinitePlateauEntropy.lean",
+  "new_sha256": "9b77ba000312ff0db6644b62bedde5dae1236ec2ecf636558b6751121d349b67",
+  "new_bytes": 23717,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "195436292e359bb468c4ebea7712beb8f919b1697e61934a57fab4a39e73e747",
+  "required_root_import": "import Bgs.FinitePlateauEntropy",
+  "existing_formalization_path": "formalization/Bgs/PolynomialSingularPlateauFinite.lean",
+  "existing_formalization_sha256": "6760229e0061b51326cd25e842361bdb406284dcb430c405853b8c83d1349deb",
+  "claim": "BGS-TRACE-1826",
+  "claim_entry_sha256": "02e94aff25a76328d36f9beaadd08166f2213bc24465925cbcb7f893b94e701e",
+  "math_source": "mathematics/fixed-map/hard-monitor-polynomial-singular-plateau-entropy.md",
+  "math_source_sha256": "06e402384fed2df738fff91f4139baf725b2d7712e8165f33d919b81b6c8cec4",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.Algebra.BigOperators.Field": {
+      "source_path": "Mathlib/Algebra/BigOperators/Field.lean",
+      "source_sha256": "ea6805b6e04e1a10e4f1800fbf6f645af1b3fbe7b7bc9db5c014508a4b9f528f",
+      "local_compiled_olean_sha256": "056418d9970121551ae93a79e6aa3284a03604114baadb7237b94253635cca71"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Pow.Real": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+      "source_sha256": "1f4e64fc28a20f4e19291a94dafd68daa82588b46f6ee5b9203df373ba595fa3",
+      "local_compiled_olean_sha256": "db2ea8233d5b8ea5d867e6047f110262136eb422264207004b7738579ffc839a"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Log.Basic": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Log/Basic.lean",
+      "source_sha256": "1f36a9802233e878953d809b16e020beaf0ace5afd4c8279d47b52af6ee186bf",
+      "local_compiled_olean_sha256": "3573a8a7daf859eb549ebd0909338a38253b7e926cda30169945fe2ff2504c98"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e",
+      "local_compiled_olean_sha256": "0d6d9cfc5fb5f47b125e7a85bb0126257337c279edd7a735f4c5aaf810e38061"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6",
+      "local_compiled_olean_sha256": "f87d414cd6ee07958edb9eb1ccb405173ee00e2df9dbbbffdb526a485c92d322"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "source_path": "Mathlib/Tactic/FieldSimp.lean",
+      "source_sha256": "924a11d74ca2851409f1d78284affbd60c21c9d54ac5bb4fb4676f17cbecb679",
+      "local_compiled_olean_sha256": "70c6925cd9edb780a85b5bf695d5ecc45eb1bb650c57e2729c8dbfd8b8c902d4"
+    }
+  },
+  "baseline_project_config": {
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1"
+  },
+  "compiler_version": "Lean 4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "compiler_command": "lake env lean --root=<isolated module root> -o <isolated module root>/Bgs/FinitePlateauEntropy.olean <isolated module root>/Bgs/FinitePlateauEntropy.lean",
+  "compiler_exit": 0,
+  "compiler_log_sha256": "a5815829580a5ef76f029181c7cd116d09ba4302e9c5df73905beadb39afc584",
+  "compiled_local_olean_sha256": "cfc9bcd1c3e8c32066f8a81154debbccbdcf89cbd921a8040e183984529a9d18",
+  "theorem_statement_sha256": {
+    "finite_weighted_log": "284ba741565dbf8fe64461d208342a3beb637d4daf11c4d199d7c9167a7b9cfa",
+    "von_neumann_sandwich": "e425cf31e3b3e5f48c6c00b1496fd145775bfa8d7288cc474cd89b5049a6f81d",
+    "real_moment_split": "574eb7c9416a07cf8bb5935b4844db2eec472046144ce2b1f354e068ef608175",
+    "threshold_count_sandwich": "656321802eba580ff3e565985a9c4dabe5e6172b7b33422bde91a1131b97fb30",
+    "square_real_power": "dd0eb43d10a40a64977e5fe002561c498e306bbd847b3308dfd58caf46a52a58",
+    "singular_square_moment_split": "f2d6eb2b5f7da5797091ee1d8198c82cfb1cd4df05796baa450a3717200baebf",
+    "normalized_real_moment": "e06859fcd05407273ed4d2c82d38d71af4db05e93c0cf87b15fd616850dae1ac",
+    "renyi_normalization": "9253d172071c7d7ca1fa6e58ef92cffb11ee5c4c11727f0cc393bbfc2aaa97d3",
+    "log_ratio_abs_of_bounds": "9b3eb36629e6dc89ef074bfc6833c16d609d8b21c38e5e7b011883506c6c7cd7",
+    "renyi_log_scale_bound": "cc555366a732756527f80e464d4388529d22823d8b7d11a41114e08b492808f6",
+    "von_neumann_log_scale_bounds": "3c76417caab8c61268b67dd1fa38006ff8a7218b1c10938dabc9578ecb7ac693",
+    "squared_spectrum_moment_split": "b5c76940c3ee6e5f515f3423823f16025e985d5a32e81f499d0399acb4762301",
+    "finite_renyi_log_scale_bound": "9f8a9af386d265c6b6d0b4e0e4a653c922b1d1fe3dad6f3a2eae9ffcb92a2132",
+    "normalized_von_neumann_log_scale": "d1d00dbf74e634384bec235cacd09d989723ee3d2e79bdbec99f22107e97c036",
+    "finite_min_entropy_log_scale": "e3f50a091fbc59c8b9b426dd6095ba456551db6b9eaaa98708c794c1e58cc83f",
+    "pressure_slope_error": "c44fbd3d569c26903c6837419b170df4be29ab06c94a37d0be53d54b77e309c7",
+    "positive_moment_scale_separate_bands": "c0a7cd5283a7c00939b24383a6b6b7f90bad34e7ae6b38d63d78c843789e7ba8",
+    "pressure_slope_limit": "ec9a3d9921548552eab0c5be8e1667bec308934b4c022109acba249b06c9561b"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.FinitePlateauEntropy.finite_weighted_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.von_neumann_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.real_moment_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.threshold_count_sandwich": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.square_real_power": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.singular_square_moment_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.normalized_real_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.renyi_normalization": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.log_ratio_abs_of_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.renyi_log_scale_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.von_neumann_log_scale_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.squared_spectrum_moment_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.finite_renyi_log_scale_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.normalized_von_neumann_log_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.finite_min_entropy_log_scale": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.pressure_slope_error": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.positive_moment_scale_separate_bands": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.FinitePlateauEntropy.pressure_slope_limit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "named_constituent_mapping_sha256": "3645fea387962ba40c40ec6712e4fafccfe7dd530765ee24fe9f2aae05155e28",
+  "independent_replay_script_sha256": "f8f35a62aa5b2477420a3f0a8caa6d5a3f3bb7a3ac64e30e6fdd043d2756e59b",
+  "independent_replay_log_sha256": "c2edaeec4dc1066a086b2cbe4b4685c120431e31a1fbb38ca764b7b0a46e4a8e",
+  "scope": "Real finite spectral threshold, positive-order moment, normalized entropy estimates and conditional pressure-slope limit only. No operator construction, singular spectrum equality, rank approximant, classical pressure, semiclassical masked dynamics or native BGS solved.",
+  "source_addition_patch_sha256": "d1ce8319788301d0998fdb45a0566054ad8ec3ff3cb8f84a852ad8e8e64dcc0b",
+  "import_check_source_sha256": "c6e37ab57b50740d85cbfa041a13114d6fa16976b546da2d537aa77eada7c8b9",
+  "import_check_log_sha256": "90e24f3fefdba19e9a3762be01f5b13e56eac4aa3ce5735430045b778b3c0377",
+  "import_check_exit": 0
+}

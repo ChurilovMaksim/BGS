@@ -118,13 +118,15 @@ proves the exact remaining bounded pair classification with a structural
 local-option reduction and 19 independently kernel-checked certificate
 modules, assembled by the unchanged public theorem statement. Root and
 independent complete direct builds and a pinned minimal Lake serial build
-passed. The current active audited graph has 726 reachable project files
+passed. At the cycle-25 source snapshot the active audited graph had 726 reachable project files
 including the root, and all 22 lexical native-evaluation sites are the
-hash-pinned SevenPrimary invocations. There are no remaining nonfrozen
-native-evaluation sites in this exact audited source snapshot. This does
+hash-pinned SevenPrimary invocations. There were no remaining nonfrozen
+native-evaluation sites in that exact audited source snapshot. This does
 not certify every registry claim in Lean, eliminate ordinary axioms, or
 assert the full analytic BGS result. The subsequent complete hosted
 project build remains required.
+
+The cycle-26 real spectral entropy module [FinitePlateauEntropy.lean](Bgs/FinitePlateauEntropy.lean) adds 18 named real-analysis theorems linked to TRACE-1826. It proves finite spectral moment, normalization, positive-order entropy, and conditional pressure-slope consequences of the supplied singular spectra; it does not prove native pressure or hard-monitor operator rank estimates. The wider Fejér filter arithmetic in [PinnedCompatibleInterpolation.lean](Bgs/PinnedCompatibleInterpolation.lean) independently checks the improved one-step reconstruction weight budget used by TRACE-1829, not the analytic strip argument. Both modules compile under the pinned compiler; full-project hosted CI remains separate. Current cycle-26 audited graph has 727 reachable files including its root, with the same 22 frozen native-evaluation sites and no nonfrozen lexical sites.
 
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
@@ -234,7 +236,7 @@ finite kernel checks, with the negative rows following by proof. The
 original energy 1112 and localization of multiplicity greater than two on
 indices 1,2,3 are exact as originally stated. The general CAYLEY011 result
 still depends on the classical primitive-divisor theorem and is not
-formalized by this finite residue calculation. The current lexical tally is 37 native-decision invocations in nine files (22 in the preserved hash-sealed SevenPrimary).
+formalized by this finite residue calculation. The eleventh-cycle historical lexical tally was 37 native-decision invocations in nine files (22 in the preserved hash-sealed SevenPrimary).
 
 For example, `NativeGreenSurvivalFinite.lean` contains six named elementary
 identities: integral cat-map inversion, squared-loss telescoping, loss
@@ -699,7 +701,7 @@ spectral limit. The module compiled individually with Lean 4.33.1.
 **Source graph (18 November 2026).** `formalization/Bgs` holds 197 `.lean` files (158 top-level modules and 39 adapted
 modules under `Bgs/Mathlib/`), with 2535 `theorem`/`lemma` declarations (grep count) and no `sorry`. 182 claims that are not
 open link Lean files; the registry records the scope of each link. Legacy
-`native_decide` remains in 8 modules with 37 uses: `SevenPrimary` 22 (hash-pinned by
+`native_decide` then remained in 8 modules with 37 uses: `SevenPrimary` 22 (hash-pinned by
 `computations/verification/seven_primary_certificate.py`, so it is not changed), `TorusLevelSets` 3, `PellCoboundary` 3,
 `CayleyEnergy` 2, `PairKeyFourthMoment` 2, `FibonacciRatioSmall` 2, `FourCutKernel` 2 and `MagneticTraceSmall` 1. The CI job
 `formalization` runs `lake build` (default target `Bgs`) and passed on main `4487e66a`. The paragraphs below are the

@@ -60,6 +60,8 @@ This is stable to pointwise node errors, dimension independent except for the gi
 $$ \left|\sum_{j=0}^{q-1}e(kj/q)f(j/q)\right| = q\left|\sum_{l\in\mathbb Z}\widehat f(lq-k)\right|\le\frac{2qL_N^2 e^{-\pi\sigma q/2}}{1-e^{-2\pi\sigma q}}. $$
 Averaging these identities using the nonnegative Fourier coefficients of $P$ bounds the full sum with the same error. Isolating its $j=0$ term proves (3). Equivalently, the sample weights at $j\ne0$ are $-P(j/q)$; complex weights are allowed and the norm bound is absolute.
 
+**Sharper stability constant.** The factor $15$ in (3) can be replaced by $15/4$, with the same strip remainder, even for complex scalar interpolation. Take $J=\lfloor q/4\rfloor$ instead of $\lfloor q/8\rfloor$, keeping $k_0=\lfloor q/2\rfloor$. For $q=4a+r$ with $0\le r<4$ and $a\ge4$, the endpoints $k_0-J+1$ and $k_0+J-1$ still lie in $[q/4,3q/4]$. The sampled absolute mass is unchanged in form, $q/J$, by finite orthogonality. After omitting the sample at zero, it equals $q/J-1=3+r/a\le15/4$. The same alias series estimate therefore applies; this improves only the stability coefficient, not the exponential scale or the assumptions. The value $15/4$ is attained as a weight norm at $q=19$ for this filter, not asserted to be the optimal constant among all reconstruction schemes.
+
 **Necessary cost for the comparison theorem.** When two levels $b\ne b'$ hold uniformly on $I_N$, for $m=\lfloor7N/4\rfloor$ the telescope and normalized Frobenius Cauchy--Schwarz give
 $$ N m\|T(0)\|_{2,N}\ge|\operatorname{Tr}U_b^m-\operatorname{Tr}U_{b'}^m|\ge\left|\,|\operatorname{Tr}U_b^m|-|\operatorname{Tr}U_{b'}^m|\,\right|=(|\sqrt b-\sqrt{b'}|+o(1))\sqrt N. $$
 If all off-zero one-step nodes are unchanged, (3) therefore forces, for any *fixed* $\sigma>0$,

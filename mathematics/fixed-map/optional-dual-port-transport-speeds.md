@@ -16,13 +16,13 @@ Indeed central atoms cancel. On each half-axis write \(f(\pm s)=-\int_s^R (d/du)
 \[
  \mathbb E_\alpha\mathcal D_R={d R^2\over 2\pi M}.
 \]
-It also equals the expected unnormalized two-sided one-dimensional transport cost when the exterior is supplied with its missing points at the two cutoff boundaries, separately on each side. The statement about the test supremum does not require this interpretation.
+Pathwise the same tent cost equals the unnormalized sum of the one-dimensional transport costs after balancing the exterior count separately on each half-interval by its missing points at the corresponding cutoff boundary: cumulative differences are nonnegative in the interior, and the padding balances the masses. Its expectation is the displayed average. The test-supremum proof does not require this interpretation.
 
 For \(N=41^j\), \(M\asymp N^2-1\) and a single common uniform carrier, Tonelli gives \(\sum_j\mathcal D_R<\infty\) almost surely for each fixed \(R\) (omit finitely many levels for which \(R\ge\pi M\)). Intersect over integer \(R\). On that full-measure set the two sequences have the same limits along **each** vaguely converging subsequence of either one. Indeed that sequence is bounded on every compact; the tent on a larger compact then bounds the mass of the other sequence there, and continuous compact tests can be uniformly approximated by compact Lipschitz tests. This is stronger than an estimate for a single chosen smooth test, but still does not select a limiting law or replace the random carrier by 1.
 
 ### The pin detects the overlap matrix through reciprocal phase velocities
 
-Let \(\eta\) be any closed eigenphase of \(Q\), \(z=\bar\eta\), \(S=\ker(I-Y(z))\) and \(X(v)=v(I-vD_c)^{-1}C_c\). Define \(G=I+X(z)^*X(z)\), \(G_S=\Pi_S G|_S\), and write \(\iota_S:S\hookrightarrow P\). With \(E_\eta\) the orthogonal spectral projection of the *full* matrix \(Q\), including all dark modes,
+Let \(\eta\) be any unit-circle eigenvalue of the closed matrix \(Q\), \(z=\bar\eta\), \(S=\ker(I-Y(z))\) and \(X(v)=v(I-vD_c)^{-1}C_c\). Define \(G=I+X(z)^*X(z)\), \(G_S=\Pi_S G|_S\), and write \(\iota_S:S\hookrightarrow P\). With \(E_\eta\) the orthogonal spectral projection of the *full* matrix \(Q\), including all dark modes,
 \[
  P E_\eta P=\iota_S G_S^{-1}\iota_S^* .                    \tag{a}
 \]
@@ -32,7 +32,7 @@ To see this, set \(L(v)p=(p,X(v)p)\). Then \(vQ L(v)p=(Y(v)p,X(v)p)\) in the red
 \]
 by taking inner products of the two graph identities and using unitarity. At \(|z|=1\), differentiate in \(w=ze^{ih}\): \(-iY(z)^*\partial_h Y(ze^{ih})|_{h=0}=G\). First-order compression on the eigenspace \(S\) (or the same near-eigenvalue Schur calculation as in the main proof) shows that the anticlockwise angular speeds \(v_\ell\) of all visible eigenvalues crossing 1 are the positive eigenvalues of \(G_S\). Thus (a) identifies their reciprocals, with multiplicity, with the **positive** eigenvalues of \(P E_\eta P\); dark stationary directions are not counted. This is the finite first-return/Clark atom relation, not a novelty claim about general operator-valued Schur theory.
 
-In the actual kick-diagonal model, \(\operatorname{Tr}(P E_\eta P)\le C N/\log N\) uniformly in \(\eta\) by the projected arc estimate of TRACE-1548 (shrink the arc to the atom). Further \(2P E_\eta P\le I+\operatorname{Re}(zA)\le(1+\rho)I\), since \(\operatorname{Re}(zQ)\ge2E_\eta-I\). Consequently
+In the actual kick-diagonal model, \(\operatorname{Tr}(P E_\eta P)\le C N/\log N\) uniformly in \(\eta\) by the projected arc estimate of TRACE-1548 (shrink the arc to the atom). The native quantum centered compression satisfies \(\|A\|\le\rho<1\) by TRACE-1363, as used in TRACE-1548. Further \(2P E_\eta P\le I+\operatorname{Re}(zA)\le(1+\rho)I\), since \(\operatorname{Re}(zQ)\ge2E_\eta-I\). Consequently
 \[
  \sum_\ell v_\ell^{-1}\le C N/\log N,\quad
  \#\{\ell:v_\ell\le s\}\le C sN/\log N,\quad

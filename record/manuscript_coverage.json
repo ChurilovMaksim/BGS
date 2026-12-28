@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "db92a86325d2465ec57a8270015ee46694671f15ee69ea9022bcf74804578ddc",
+  "registry_sha256": "30eaf6bb00db4cf36fbe76ce3805c699f29fe483bdbbf89b91136ec803f1417c",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -133,7 +133,7 @@
     "claims": 1817,
     "claim_sources": 1576,
     "claims_with_prose_locator": 1672,
-    "claims_with_primary_source_breadcrumb": 740,
+    "claims_with_primary_source_breadcrumb": 743,
     "claims_with_editorial_locator": 51,
     "claims_with_either_locator": 1812,
     "claims_without_either_locator": 5,
@@ -2252,6 +2252,10 @@
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 87594
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103741
         },
         {
           "tex": "unified_sections/actual_seven_primary_commutant.tex",
@@ -5191,7 +5195,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104587
+          "line": 104709
         }
       ],
       "primary_source_locators": [],
@@ -8556,19 +8560,19 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103647
+          "line": 103763
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103649
+          "line": 103765
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104474
+          "line": 104596
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105578
+          "line": 105700
         },
         {
           "tex": "unified_sections/november_fixed_map_continuation.tex",
@@ -11786,7 +11790,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 468
+          "line": 479
         }
       ],
       "primary_source_locators": [],
@@ -11838,7 +11842,8 @@
       "evidence": [
         "evidence/executions/20261030/lineFG-lifted-transfer/receipt.json",
         "record/audits/legacy_batch13_20261227/trace198205.md",
-        "evidence/executions/20261227/legacy_batch13/replay_legacy_trace198205.txt"
+        "evidence/executions/20261227/legacy_batch13/replay_legacy_trace198205.txt",
+        "record/audits/editorial_review_cycle26_20261228/lineF/review.md"
       ],
       "verifiers": [
         "computations/verification/lineF/code/cert_lift.py",
@@ -11849,7 +11854,7 @@
         "computations/verification/replay_legacy_trace198205.py"
       ],
       "formalization": [],
-      "registered_boundary": "k1 kick 0.9 cos 2 pi q, eta = 2, full alphabet, lifted operators of BGS-TRACE-197 (K0 = 4, rho_V = 1.2, rho_E = 0.8, beta = 2.5): L_{V,4} has exactly one eigenvalue (algebraically simple) in D(b11, 2e-6), |mu*| in [1.9154712, 1.9154753] (outward rounded), and no other spectrum in |z| >= 1; L_{V,0}, L_{V,2}, L_{V,6} and L_{E,a} (a = 0,2,4,6) have spectrum in |z| < 1; ||L_V||_1 <= 730.15, ||L_E||_1 <= 22.94. Reflection lemma (paper): (U Phi)_k(s) = Phi_{-k}(-s) (vertex), Phi_{-e-1}(-s) (edge) is unitary and U L_w U^-1 = L_{w(-.)}; for k1, L_{.,6} = U L_{.,2} U^-1. Referee re-certification with own code: |mu*| in [1.914473, 1.916474], other sectors below 1. Not a statement about the Line B kick. Independent 2026-12-27 review: Independent analytic lift code block, tail and contour derivation; historical spectral certificate only, not fresh Arb full matrix.",
+      "registered_boundary": "k1 kick 0.9 cos 2 pi q, eta = 2, full alphabet, lifted operators of BGS-TRACE-197 (K0 = 4, rho_V = 1.2, rho_E = 0.8, beta = 2.5): L_{V,4} has exactly one eigenvalue (algebraically simple) in D(b11, 2e-6), |mu*| in [1.9154712, 1.9154753] (outward rounded), and no other spectrum in |z| >= 1; L_{V,0}, L_{V,2}, L_{V,6} and L_{E,a} (a = 0,2,4,6) have spectrum in |z| < 1; ||L_V||_1 <= 730.15, ||L_E||_1 <= 22.94. Reflection lemma (paper): (U Phi)_k(s) = Phi_{-k}(-s) (vertex), Phi_{-e-1}(-s) (edge) is unitary and U L_w U^-1 = L_{w(-.)}; for k1, L_{.,6} = U L_{.,2} U^-1. Referee re-certification with own code: |mu*| in [1.914473, 1.916474], other sectors below 1. Not a statement about the Line B kick. Independent 2026-12-27 review: Independent analytic lift code block, tail and contour derivation; historical spectral certificate only, not fresh Arb full matrix. Cycle26 fresh actual CA-fp eight lifted V/E sector matrices rebuilt with directed Arb per-entry radii; all seven rest unit circles and V4 outer/local counts strictly certified. Fresh local verified inverse disk radius 7e-8 gives |mu| in [1.91547313,1.91547328] outward. Independent 1536-node exact Fraction resolvent redecision with pi<=22/7 verifies N8 standing bounds dPi<2.733760e-5, ||Pi||<21.968086, normalized power Cpow<321.626625; original analytic nuclear/perturbation caps retained. Not wholly Arb matrix power or native BGS.",
       "closure_condition": null
     },
     {
@@ -11867,11 +11872,11 @@
         },
         {
           "tex": "unified_sections/lifted_transfer_lineFG.tex",
-          "line": 22
+          "line": 29
         },
         {
           "tex": "unified_sections/lifted_transfer_lineFG.tex",
-          "line": 27
+          "line": 34
         }
       ],
       "primary_source_locators": [],
@@ -11909,7 +11914,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lifted_transfer_lineFG.tex",
-          "line": 26
+          "line": 33
         }
       ],
       "primary_source_locators": [],
@@ -11943,7 +11948,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lifted_transfer_lineFG.tex",
-          "line": 30
+          "line": 37
         }
       ],
       "primary_source_locators": [],
@@ -11982,7 +11987,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lifted_transfer_lineFG.tex",
-          "line": 34
+          "line": 41
         }
       ],
       "primary_source_locators": [],
@@ -12013,7 +12018,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lifted_transfer_lineFG.tex",
-          "line": 38
+          "line": 45
         }
       ],
       "primary_source_locators": [],
@@ -12052,11 +12057,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lifted_transfer_lineFG.tex",
-          "line": 42
+          "line": 49
         },
         {
           "tex": "unified_sections/lifted_transfer_lineFG.tex",
-          "line": 43
+          "line": 50
         }
       ],
       "primary_source_locators": [],
@@ -12099,7 +12104,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lifted_transfer_lineFG.tex",
-          "line": 44
+          "line": 51
         }
       ],
       "primary_source_locators": [],
@@ -12136,7 +12141,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lifted_transfer_lineFG.tex",
-          "line": 45
+          "line": 52
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
@@ -12226,7 +12231,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lifted_transfer_lineFG.tex",
-          "line": 35
+          "line": 42
         },
         {
           "tex": "unified_sections/lineH_49state_certificate.tex",
@@ -12365,7 +12370,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 494
+          "line": 505
         }
       ],
       "primary_source_locators": [],
@@ -12432,7 +12437,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lifted_transfer_lineFG.tex",
-          "line": 43
+          "line": 50
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
@@ -13054,7 +13059,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 488
+          "line": 499
         }
       ],
       "primary_source_locators": [],
@@ -14660,7 +14665,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 488
+          "line": 499
         }
       ],
       "primary_source_locators": [],
@@ -15796,7 +15801,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 485
+          "line": 496
         }
       ],
       "primary_source_locators": [],
@@ -15823,7 +15828,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 471
+          "line": 482
         }
       ],
       "primary_source_locators": [],
@@ -15855,7 +15860,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 472
+          "line": 483
         }
       ],
       "primary_source_locators": [],
@@ -15896,7 +15901,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 473
+          "line": 484
         }
       ],
       "primary_source_locators": [],
@@ -15924,7 +15929,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 474
+          "line": 485
         }
       ],
       "primary_source_locators": [],
@@ -15951,7 +15956,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 475
+          "line": 486
         }
       ],
       "primary_source_locators": [],
@@ -15989,7 +15994,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 476
+          "line": 487
         }
       ],
       "primary_source_locators": [],
@@ -16021,7 +16026,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 470
+          "line": 481
         }
       ],
       "primary_source_locators": [],
@@ -16415,7 +16420,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 492
+          "line": 503
         }
       ],
       "primary_source_locators": [],
@@ -16549,7 +16554,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 482
+          "line": 493
         }
       ],
       "primary_source_locators": [],
@@ -16633,7 +16638,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 468
+          "line": 479
         }
       ],
       "primary_source_locators": [],
@@ -16756,7 +16761,8 @@
         "evidence/executions/20261227/legacy_batch98/trace326/README.md",
         "evidence/executions/20261227/legacy_batch98/trace326/complete_artifacts.sha256",
         "mathematics/fixed-map/lineN21_fresh_coordinate_invariance_certificate.md",
-        "evidence/executions/20261227/legacy_batch98/receipt_replay.txt"
+        "evidence/executions/20261227/legacy_batch98/receipt_replay.txt",
+        "record/audits/editorial_review_cycle26_20261228/lineF/review.md"
       ],
       "verifiers": [
         "evidence/executions/20261101/lineNgas/N21/REPORT_N21_v2.md",
@@ -16769,7 +16775,7 @@
       "formalization": [
         "formalization/Bgs/LineN21Arith.lean"
       ],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] + [CA-fp] (N21 v2 section 5; parts sum to 5.031288e-6 <= 5.0313e-6, Lean Bgs.LineN21.delta_true_sum). Not [CA]: the window chains are [CA-fp] (IEEE binary64, standard model + libm <= 1 ulp). Standing-package inputs taken as certified and not registered as dependencies (as for BGS-TRACE-307): the N8 n_cert constants (Pert/Xn/dPi/...), N13 V1-V3b, Line F F2 (BGS-TRACE-198) and the N6 symmetry. For comparison the core functional gives delta_int^core <= 5.14476e-7 (BGS-TRACE-307). Refereed lineN21 (bit-identical spot reruns, own aggregation), lineN21b (N_H table, budgets) and lineN22. Independent 2026-12-27 review: Exact outward disk redecision including all-G tail summation; original chain arrays unavailable, partial full replay. Fresh audit supplement: Independent fresh tail and representative windows; exact aggregate upper retained with archived low/box entries. Full low/mid chain and exact equivalence to archived binary input pending. Full fresh invariant true-functional evaluation with equivalent certified coordinate witnesses, all 3660 jobs/7320 A/B windows and corrected full tail, exact input and digit model redecision, total <5.031246479136e-6 <5.0313e-6. Standing exact N8/N6/Line F bounds and P + CA-fp remain necessary; no historical byte identity or native result.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] + [CA-fp] (N21 v2 section 5; parts sum to 5.031288e-6 <= 5.0313e-6, Lean Bgs.LineN21.delta_true_sum). Not [CA]: the window chains are [CA-fp] (IEEE binary64, standard model + libm <= 1 ulp). Standing-package inputs taken as certified and not registered as dependencies (as for BGS-TRACE-307): the N8 n_cert constants (Pert/Xn/dPi/...), N13 V1-V3b, Line F F2 (BGS-TRACE-198) and the N6 symmetry. For comparison the core functional gives delta_int^core <= 5.14476e-7 (BGS-TRACE-307). Refereed lineN21 (bit-identical spot reruns, own aggregation), lineN21b (N_H table, budgets) and lineN22. Independent 2026-12-27 review: Exact outward disk redecision including all-G tail summation; original chain arrays unavailable, partial full replay. Fresh audit supplement: Independent fresh tail and representative windows; exact aggregate upper retained with archived low/box entries. Full low/mid chain and exact equivalence to archived binary input pending. Full fresh invariant true-functional evaluation with equivalent certified coordinate witnesses, all 3660 jobs/7320 A/B windows and corrected full tail, exact input and digit model redecision, total <5.031246479136e-6 <5.0313e-6. Standing exact N8/N6/Line F bounds and P + CA-fp remain necessary; no historical byte identity or native result. Cycle26 fresh standing Line F/N8 certificate permits monotone directed reassembly of the exact prior 3660-job/7320-window full fresh journal and same regenerated coordinate: low G<=15 <2.150830e-6, mid16<=G<=36 <2.615030e-6, unchanged analytical tail <=1.0843031e-7, total <4.874290e-6. All new radii strictly shrink; still original P and CA-fp scope, not a new raw chain run, full Arb, or historical byte recovery.",
       "closure_condition": null
     },
     {
@@ -16980,7 +16986,7 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 471
+          "line": 482
         }
       ],
       "primary_source_locators": [],
@@ -17018,7 +17024,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 489
+          "line": 500
         }
       ],
       "primary_source_locators": [],
@@ -17085,7 +17091,8 @@
         "evidence/executions/20261227/legacy_batch98/trace326/README.md",
         "evidence/executions/20261227/legacy_batch98/trace326/complete_artifacts.sha256",
         "mathematics/fixed-map/lineN21_fresh_coordinate_invariance_certificate.md",
-        "evidence/executions/20261227/legacy_batch98/receipt_replay.txt"
+        "evidence/executions/20261227/legacy_batch98/receipt_replay.txt",
+        "record/audits/editorial_review_cycle26_20261228/lineF/review.md"
       ],
       "verifiers": [
         "evidence/executions/20261101/lineNgas/N21/code/conv_c.py",
@@ -17100,7 +17107,7 @@
       "formalization": [
         "formalization/Bgs/LineN21Arith.lean"
       ],
-      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] (N21 v2 section 2, verified line by line by referee lineN21) + [CA-fp] window numerics (conv_c.py, f_postC.py v2; IEEE standard model + libm <= 1 ulp), conditional on the certified inputs of N21 v2 section 7 (N8 n_cert constants, N13 V1-V3b, Line F F2, N6 symmetry), taken as certified as for BGS-TRACE-307. tau = dPi ||psi_T|| ||Phi_T|| < 6.1374e-4 (Lean Bgs.LineN21.tau_lt, den_tau_pos). Proves BGS-TRACE-322 a fortiori; does not use the N16 vector-chain code (defects F21-1/F21-3). Independent 2026-12-27 review: Two-sided projection conversion algebra and archived 1350 coded/1560 jobs scalar bounds; no fresh raw Arb chain. Fresh audit supplement: Fresh representative two-sided conversion and single windows; second-order projection term retained, archive chain coverage not fully replayed. Historical CA-fp not changed into all-Arb or Lean. Full fresh two-sided true-functional conversion, projection errors and second-order term; all 1560 original + 2100 generated jobs with equivalent verified coordinate witnesses. Low <2.2102e-6 and mid <2.712658e-6, under standing precise CA-fp and operator premises, not original stored-coordinate H2.",
+      "registered_boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] (N21 v2 section 2, verified line by line by referee lineN21) + [CA-fp] window numerics (conv_c.py, f_postC.py v2; IEEE standard model + libm <= 1 ulp), conditional on the certified inputs of N21 v2 section 7 (N8 n_cert constants, N13 V1-V3b, Line F F2, N6 symmetry), taken as certified as for BGS-TRACE-307. tau = dPi ||psi_T|| ||Phi_T|| < 6.1374e-4 (Lean Bgs.LineN21.tau_lt, den_tau_pos). Proves BGS-TRACE-322 a fortiori; does not use the N16 vector-chain code (defects F21-1/F21-3). Independent 2026-12-27 review: Two-sided projection conversion algebra and archived 1350 coded/1560 jobs scalar bounds; no fresh raw Arb chain. Fresh audit supplement: Fresh representative two-sided conversion and single windows; second-order projection term retained, archive chain coverage not fully replayed. Historical CA-fp not changed into all-Arb or Lean. Full fresh two-sided true-functional conversion, projection errors and second-order term; all 1560 original + 2100 generated jobs with equivalent verified coordinate witnesses. Low <2.2102e-6 and mid <2.712658e-6, under standing precise CA-fp and operator premises, not original stored-coordinate H2. Cycle26 independent monotone reassembly using newly verified N8 standing constants on the same complete prior fresh 3660 jobs and exact coordinate witness: low <2.150830e-6, mid <2.615030e-6, total including unchanged tail <4.874290e-6. No new raw chain run or historical byte equivalence.",
       "closure_condition": null
     },
     {
@@ -17116,11 +17123,11 @@
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 469
+          "line": 480
         },
         {
           "tex": "unified_sections/lines_I_N_gas_theorem.tex",
-          "line": 486
+          "line": 497
         },
         {
           "tex": "unified_sections/ch15_conclusion.tex",
@@ -18218,7 +18225,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106542
+          "line": 106664
         },
         {
           "tex": "unified_sections/november_fixed_map_continuation.tex",
@@ -18366,7 +18373,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104520
+          "line": 104642
         }
       ],
       "primary_source_locators": [
@@ -18548,15 +18555,15 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104498
+          "line": 104620
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104500
+          "line": 104622
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104520
+          "line": 104642
         }
       ],
       "primary_source_locators": [
@@ -19268,11 +19275,11 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104508
+          "line": 104630
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104509
+          "line": 104631
         }
       ],
       "primary_source_locators": [],
@@ -20770,7 +20777,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104680
+          "line": 104802
         }
       ],
       "primary_source_locators": [],
@@ -21590,7 +21597,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104680
+          "line": 104802
         }
       ],
       "primary_source_locators": [],
@@ -24178,19 +24185,19 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103765
+          "line": 103887
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103807
+          "line": 103929
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104411
+          "line": 104533
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104611
+          "line": 104733
         },
         {
           "tex": "unified_sections/editorial_fixed_map_early.tex",
@@ -28544,7 +28551,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105820
+          "line": 105942
         },
         {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
@@ -34647,7 +34654,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104478
+          "line": 104600
         },
         {
           "tex": "unified_sections/editorial_fixed_map_late.tex",
@@ -39410,7 +39417,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104520
+          "line": 104642
         }
       ],
       "primary_source_locators": [],
@@ -43148,15 +43155,15 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106299
+          "line": 106421
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106542
+          "line": 106664
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106575
+          "line": 106697
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
@@ -44904,7 +44911,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104520
+          "line": 104642
         }
       ],
       "primary_source_locators": [
@@ -44992,7 +44999,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104411
+          "line": 104533
         }
       ],
       "primary_source_locators": [
@@ -48095,11 +48102,11 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106205
+          "line": 106327
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106254
+          "line": 106376
         }
       ],
       "primary_source_locators": [
@@ -48991,7 +48998,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106492
+          "line": 106614
         }
       ],
       "primary_source_locators": [
@@ -49164,7 +49171,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104587
+          "line": 104709
         }
       ],
       "primary_source_locators": [
@@ -49485,7 +49492,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105578
+          "line": 105700
         }
       ],
       "primary_source_locators": [
@@ -52170,7 +52177,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106487
+          "line": 106609
         }
       ],
       "primary_source_locators": [
@@ -52643,7 +52650,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104587
+          "line": 104709
         }
       ],
       "primary_source_locators": [
@@ -53070,7 +53077,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106488
+          "line": 106610
         }
       ],
       "primary_source_locators": [
@@ -53427,7 +53434,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106488
+          "line": 106610
         }
       ],
       "primary_source_locators": [
@@ -53988,7 +53995,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106487
+          "line": 106609
         }
       ],
       "primary_source_locators": [
@@ -54239,11 +54246,11 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104927
+          "line": 105049
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104962
+          "line": 105084
         }
       ],
       "primary_source_locators": [
@@ -54413,19 +54420,19 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103721
+          "line": 103843
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103962
+          "line": 104084
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104004
+          "line": 104126
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104020
+          "line": 104142
         }
       ],
       "primary_source_locators": [
@@ -54468,15 +54475,15 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104706
+          "line": 104828
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104717
+          "line": 104839
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104736
+          "line": 104858
         }
       ],
       "primary_source_locators": [
@@ -55060,15 +55067,15 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104034
+          "line": 104156
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104904
+          "line": 105026
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104946
+          "line": 105068
         }
       ],
       "primary_source_locators": [
@@ -55556,7 +55563,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104904
+          "line": 105026
         }
       ],
       "primary_source_locators": [
@@ -55837,15 +55844,15 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104840
+          "line": 104962
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104873
+          "line": 104995
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104904
+          "line": 105026
         }
       ],
       "primary_source_locators": [
@@ -56001,11 +56008,11 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104760
+          "line": 104882
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104836
+          "line": 104958
         }
       ],
       "primary_source_locators": [
@@ -56161,23 +56168,23 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104500
+          "line": 104622
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104509
+          "line": 104631
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104861
+          "line": 104983
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104915
+          "line": 105037
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104927
+          "line": 105049
         }
       ],
       "primary_source_locators": [
@@ -56744,51 +56751,51 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103702
+          "line": 103824
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103721
+          "line": 103843
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103865
+          "line": 103987
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103875
+          "line": 103997
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103919
+          "line": 104041
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103954
+          "line": 104076
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103962
+          "line": 104084
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104004
+          "line": 104126
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104020
+          "line": 104142
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104280
+          "line": 104402
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104662
+          "line": 104784
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104680
+          "line": 104802
         }
       ],
       "primary_source_locators": [
@@ -56925,11 +56932,11 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103930
+          "line": 104052
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103944
+          "line": 104066
         }
       ],
       "primary_source_locators": [
@@ -57090,35 +57097,35 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103725
+          "line": 103847
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103833
+          "line": 103955
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103919
+          "line": 104041
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104004
+          "line": 104126
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104680
+          "line": 104802
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104865
+          "line": 104987
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104904
+          "line": 105026
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104948
+          "line": 105070
         }
       ],
       "primary_source_locators": [
@@ -57178,27 +57185,27 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104927
+          "line": 105049
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104935
+          "line": 105057
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104963
+          "line": 105085
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104965
+          "line": 105087
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104974
+          "line": 105096
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104986
+          "line": 105108
         }
       ],
       "primary_source_locators": [
@@ -57325,7 +57332,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103721
+          "line": 103843
         }
       ],
       "primary_source_locators": [
@@ -57511,67 +57518,67 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103833
+          "line": 103955
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103840
+          "line": 103962
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103853
+          "line": 103975
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103858
+          "line": 103980
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103861
+          "line": 103983
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103865
+          "line": 103987
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103899
+          "line": 104021
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103904
+          "line": 104026
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103909
+          "line": 104031
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103917
+          "line": 104039
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103919
+          "line": 104041
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104654
+          "line": 104776
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104680
+          "line": 104802
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104716
+          "line": 104838
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104719
+          "line": 104841
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104736
+          "line": 104858
         }
       ],
       "primary_source_locators": [
@@ -59521,11 +59528,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103560
-        },
-        {
-          "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104329
+          "line": 104451
         }
       ],
       "primary_source_locators": [
@@ -60248,11 +60251,11 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104335
+          "line": 104457
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104353
+          "line": 104475
         }
       ],
       "primary_source_locators": [
@@ -60586,11 +60589,11 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104353
+          "line": 104475
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104361
+          "line": 104483
         }
       ],
       "primary_source_locators": [
@@ -61882,19 +61885,19 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104325
+          "line": 104447
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104388
+          "line": 104510
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104480
+          "line": 104602
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104520
+          "line": 104642
         }
       ],
       "primary_source_locators": [
@@ -62026,7 +62029,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104392
+          "line": 104514
         }
       ],
       "primary_source_locators": [
@@ -62863,19 +62866,19 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104754
+          "line": 104876
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104787
+          "line": 104909
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104801
+          "line": 104923
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104836
+          "line": 104958
         }
       ],
       "primary_source_locators": [
@@ -63571,11 +63574,11 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104601
+          "line": 104723
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105544
+          "line": 105666
         }
       ],
       "primary_source_locators": [
@@ -66448,7 +66451,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103776
+          "line": 103898
         }
       ],
       "primary_source_locators": [
@@ -66756,7 +66759,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104941
+          "line": 105063
         }
       ],
       "primary_source_locators": [
@@ -67906,86 +67909,67 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103560
+          "line": 104447
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103565
+          "line": 104451
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103582
+          "line": 104453
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103603
+          "line": 104457
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103629
+          "line": 104485
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103631
+          "line": 104516
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104325
+          "line": 104596
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104329
+          "line": 104600
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104331
+          "line": 104616
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104335
+          "line": 104675
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104363
+          "line": 104678
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104394
+          "line": 104703
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104474
+          "line": 104709
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104478
-        },
-        {
-          "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104494
-        },
-        {
-          "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104553
-        },
-        {
-          "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104556
-        },
-        {
-          "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104581
-        },
-        {
-          "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104587
-        },
-        {
-          "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105806
+          "line": 105928
         }
       ],
-      "primary_source_locators": [],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103664
+        }
+      ],
       "editorial_locator": null,
       "dependencies": [
         "BGS-TRACE-1351",
@@ -68187,19 +68171,19 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104861
+          "line": 104983
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104873
+          "line": 104995
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104904
+          "line": 105026
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104965
+          "line": 105087
         }
       ],
       "primary_source_locators": [],
@@ -68538,14 +68522,15 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103603
-        },
-        {
-          "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104680
+          "line": 104802
         }
       ],
-      "primary_source_locators": [],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103665
+        }
+      ],
       "editorial_locator": null,
       "dependencies": [
         "BGS-TRACE-1548",
@@ -68840,55 +68825,55 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105786
+          "line": 105908
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105790
+          "line": 105912
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105804
+          "line": 105926
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105810
+          "line": 105932
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105813
+          "line": 105935
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105815
+          "line": 105937
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105816
+          "line": 105938
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105822
+          "line": 105944
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105826
+          "line": 105948
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106205
+          "line": 106327
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106213
+          "line": 106335
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106225
+          "line": 106347
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106254
+          "line": 106376
         }
       ],
       "primary_source_locators": [],
@@ -69995,7 +69980,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106542
+          "line": 106664
         }
       ],
       "primary_source_locators": [],
@@ -70492,7 +70477,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106254
+          "line": 106376
         }
       ],
       "primary_source_locators": [],
@@ -70550,11 +70535,11 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104616
+          "line": 104738
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105546
+          "line": 105668
         }
       ],
       "primary_source_locators": [],
@@ -70694,71 +70679,59 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103698
+          "line": 103820
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103821
+          "line": 103943
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103919
+          "line": 104041
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103930
+          "line": 104052
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103936
+          "line": 104058
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103944
+          "line": 104066
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103954
+          "line": 104076
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104004
+          "line": 104126
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104014
+          "line": 104136
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104022
+          "line": 104144
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104238
+          "line": 104360
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104280
+          "line": 104402
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104772
+          "line": 104894
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104827
-        },
-        {
-          "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104836
-        },
-        {
-          "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104859
-        },
-        {
-          "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104927
+          "line": 104949
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
@@ -70766,7 +70739,19 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105045
+          "line": 104981
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105049
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105080
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 105167
         }
       ],
       "primary_source_locators": [
@@ -71320,7 +71305,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103792
+          "line": 103914
         }
       ],
       "primary_source_locators": [
@@ -72478,11 +72463,11 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103792
+          "line": 103914
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104407
+          "line": 104529
         }
       ],
       "primary_source_locators": [],
@@ -72534,11 +72519,11 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103670
+          "line": 103786
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103678
+          "line": 103794
         }
       ],
       "primary_source_locators": [],
@@ -73801,11 +73786,11 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103805
+          "line": 103927
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104429
+          "line": 104551
         }
       ],
       "primary_source_locators": [
@@ -73982,15 +73967,15 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103676
-        },
-        {
-          "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103678
-        },
-        {
-          "tex": "unified_sections/fixed_map_frontier.tex",
           "line": 103792
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103794
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103914
         }
       ],
       "primary_source_locators": [],
@@ -74748,15 +74733,15 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104915
+          "line": 105037
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104976
+          "line": 105098
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104984
+          "line": 105106
         }
       ],
       "primary_source_locators": [],
@@ -74808,47 +74793,47 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104680
+          "line": 104802
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104692
+          "line": 104814
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104734
+          "line": 104856
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104736
+          "line": 104858
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104760
+          "line": 104882
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104768
+          "line": 104890
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104772
+          "line": 104894
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104781
+          "line": 104903
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104787
+          "line": 104909
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104821
+          "line": 104943
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104827
+          "line": 104949
         }
       ],
       "primary_source_locators": [
@@ -74922,23 +74907,23 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104680
+          "line": 104802
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104797
+          "line": 104919
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104836
+          "line": 104958
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104842
+          "line": 104964
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104976
+          "line": 105098
         }
       ],
       "primary_source_locators": [
@@ -75008,7 +74993,7 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104842
+          "line": 104964
         }
       ],
       "primary_source_locators": [
@@ -75622,11 +75607,11 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104261
+          "line": 104383
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104280
+          "line": 104402
         }
       ],
       "primary_source_locators": [
@@ -75696,15 +75681,17 @@
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md",
         "record/audits/legacy_batch108_20261228/trace18181826.md",
         "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log",
-        "record/audits/editorial_review_cycle25_20261228/science/review.md"
+        "record/audits/editorial_review_cycle25_20261228/science/review.md",
+        "record/audits/editorial_review_cycle26_20261228/lean1826/finite-plateau-entropy-receipt.json"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_polynomial_singular_plateau.py"
       ],
       "formalization": [
-        "formalization/Bgs/PolynomialSingularPlateauFinite.lean"
+        "formalization/Bgs/PolynomialSingularPlateauFinite.lean",
+        "formalization/Bgs/FinitePlateauEntropy.lean"
       ],
-      "registered_boundary": "Actual complementary hard monitor A, fixed alpha<1/D2, L,gamma>0 and 0<=h<=alpha log_lambda N. Uniformly for N^-L<=s<=sqrt(1-N^-gamma), the singular count of A^(2h) is of order R_h=N^4 lambda^(-h D2). For C_h=(A^(2h))*A^(2h), positive fixed Schatten moments are of order R_h. The normalized covariance has Renyi entropy log R_h+O_q(1) for every fixed 0<q<=infinity, including von Neumann at q=1; the entropy slope recovers D2 when h tends to infinity. Not order-zero entropy, exact rank, an algebraic-eigenvalue lower bound, endpoint alpha=1/D2 or unmonitored universality. Cycle25 independent current-source and entropy-interface review: 352 exact multiplicity count/moment cases and 100 directed rational log entropy controls, both wrong-tail/normalization rejected. A single rank approximant independent of inverse-power accuracy follows from the fixed stopped/thickened selection, and upper threshold and fixed-order Rényi/von Neumann arguments rechecked. No endpoint, order-zero entropy or native BGS promotion.",
+      "registered_boundary": "Actual complementary hard monitor A, fixed alpha<1/D2, L,gamma>0 and 0<=h<=alpha log_lambda N. Uniformly for N^-L<=s<=sqrt(1-N^-gamma), the singular count of A^(2h) is of order R_h=N^4 lambda^(-h D2). For C_h=(A^(2h))*A^(2h), positive fixed Schatten moments are of order R_h. The normalized covariance has Renyi entropy log R_h+O_q(1) for every fixed 0<q<=infinity, including von Neumann at q=1; the entropy slope recovers D2 when h tends to infinity. Not order-zero entropy, exact rank, an algebraic-eigenvalue lower bound, endpoint alpha=1/D2 or unmonitored universality. Cycle25 independent current-source and entropy-interface review: 352 exact multiplicity count/moment cases and 100 directed rational log entropy controls, both wrong-tail/normalization rejected. A single rank approximant independent of inverse-power accuracy follows from the fixed stopped/thickened selection, and upper threshold and fixed-order Rényi/von Neumann arguments rechecked. No endpoint, order-zero entropy or native BGS promotion. Cycle26 named Lean real scalar entropy layer: 18 theorems including separated lower and upper bands, real-power moments, threshold cardinality, Rényi normalization, von Neumann and min-entropy scale, quantitative pressure slope and conditional Tendsto; assumes the physical spectral rank and pressure estimates, no native operator/Schatten or full BGS formalization.",
       "closure_condition": null
     },
     {
@@ -75722,10 +75709,15 @@
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106254
+          "line": 106376
         }
       ],
-      "primary_source_locators": [],
+      "primary_source_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 103678
+        }
+      ],
       "editorial_locator": null,
       "dependencies": [
         "BGS-TRACE-1351",
@@ -75738,7 +75730,8 @@
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-dual-port-peer.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/dual-port-carrier-replay.json",
         "record/audits/legacy_batch108_20261228/trace18271835.md",
-        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
+        "record/audits/editorial_review_cycle26_20261228/trace1827/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/dual_port_carrier_replay.py"
@@ -75746,7 +75739,7 @@
       "formalization": [
         "formalization/Bgs/DualPortCarrier.lean"
       ],
-      "registered_boundary": "Actual static exterior in the literal kick-diagonal compression, exact finite complementary-port endpoint identities for every carrier including atoms; Haar average d t/(2π) and coupled local counts at adjoint spacing require common uniform carrier; carrier-dependent W, not fixed W(1), and not a one-body Sine2 law. Sharp Weyl finite-field comparator with perfectly flat linear-clock transitions and simple N-dimensional one-body spectrum shares dimensions only, not the native map, position group, Fourier kick or projective nonresonance; no native pinned o(N) bound or signed band limit. Dependency attribution clarified: the uniform centered quantum diagonal compression is supplied by TRACE1363, not the separate classical TRACE1351. This is premise/citation review only, not a full fresh audit of this result.",
+      "registered_boundary": "Actual static exterior in the literal kick-diagonal compression, exact finite complementary-port endpoint identities for every carrier including atoms; Haar average d t/(2π) and coupled local counts at adjoint spacing require common uniform carrier; carrier-dependent W, not fixed W(1), and not a one-body Sine2 law. Sharp Weyl finite-field comparator with perfectly flat linear-clock transitions and simple N-dimensional one-body spectrum shares dimensions only, not the native map, position group, Fourier kick or projective nonresonance; no native pinned o(N) bound or signed band limit. Dependency attribution clarified: the uniform centered quantum diagonal compression is supplied by TRACE1363, not the separate classical TRACE1351. This is premise/citation review only, not a full fresh audit of this result. Cycle26 independent exact dual-port/carrier and finite-field proof review, 65,647 additional rational and Gaussian-rational controls; nonprime fields GF(9), GF(25), GF(49), complete signed half-open endpoint and dark-cancellation controls; no pinned transfer or native promotion.",
       "closure_condition": null
     },
     {
@@ -75760,7 +75753,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103613
+          "line": 103675
         }
       ],
       "primary_source_locators": [],
@@ -75770,7 +75763,8 @@
         "BGS-TRACE-1548",
         "BGS-TRACE-1351",
         "BGS-TRACE-1380",
-        "BGS-FM-008"
+        "BGS-FM-008",
+        "BGS-TRACE-1363"
       ],
       "external_dependencies": [],
       "evidence": [
@@ -75778,7 +75772,8 @@
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-dual-port-peer.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/optional-dual-port-transport-speeds-replay.json",
         "record/audits/legacy_batch108_20261228/trace18271835.md",
-        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
+        "record/audits/editorial_review_cycle26_20261228/trace1828/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/optional_dual_port_transport_speeds_replay.py",
@@ -75787,7 +75782,7 @@
       "formalization": [
         "formalization/Bgs/DualPortLocalTransport.lean"
       ],
-      "registered_boundary": "Pathwise supremum over local 1-Lipschitz compact tests is attained by common tent; exact expected value dR²/(2πM), shared almost-sure subsequential vague limits at adjoint scale under common uniform carrier. Reciprocal positive visible phase speeds equal positive spectrum of P E_eta P, hence at literal simple-spectrum pin squared singular values of H_c; at most O(sN/log N) visible branches with speed <=s. Dark modes omitted; no lower visible rank, tracking interval, fixed-carrier law, native signed cancellation, or one-body BGS.",
+      "registered_boundary": "Pathwise supremum over local 1-Lipschitz compact tests is attained by common tent; exact expected value dR²/(2πM), shared almost-sure subsequential vague limits at adjoint scale under common uniform carrier. Reciprocal positive visible phase speeds equal positive spectrum of P E_eta P, hence at literal simple-spectrum pin squared singular values of H_c; at most O(sN/log N) visible branches with speed <=s. Dark modes omitted; no lower visible rank, tracking interval, fixed-carrier law, native signed cancellation, or one-body BGS. Cycle26 independent pathwise signed half-open count, padded W1 transport, unit-circle crossing Gram and reciprocal speed audit; 232,827 additional exact controls, including dark and zero-visible-rank fixtures. Native quantum gap explicitly bound to TRACE1363; no lower visible rank, pinned Haar law or native BGS promotion.",
       "closure_condition": null
     },
     {
@@ -75801,19 +75796,19 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103641
+          "line": 103757
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104597
+          "line": 104719
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104620
+          "line": 104742
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105578
+          "line": 105700
         }
       ],
       "primary_source_locators": [],
@@ -75835,7 +75830,8 @@
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-finite-replay.txt",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-lean-replay.txt",
         "record/audits/legacy_batch108_20261228/trace18271835.md",
-        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
+        "record/audits/editorial_review_cycle26_20261228/trace1829/review.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_pinned_compatible_surgery.py"
@@ -75843,7 +75839,7 @@
       "formalization": [
         "formalization/Bgs/PinnedCompatibleInterpolation.lean"
       ],
-      "registered_boundary": "Nonnative real-analytic unitary comparator on actual ordinary cover, exact determinant, exact short trace prefix, real-uniform O(1/log N) closeness and tunable canonical level b with clock local process. Off-physical-zero canonical sampled entire words unchanged; pairwise all-degree relative Haar-normalized scalar moment comparison exponent max(b,b-prime)-5H/4, NOT claim both arrays Haar. Separate exact positive mesh gives stable one-step matrix HS² reconstruction using same-phase common lift and strip bound, and doubly-exponential strip cost / enormous Lipschitz cost of exact localization. No unchanged Fourier Hamiltonian, uniform strip for comparison, return-moment-only recovery, native BGS or simplicity of modified comparator.",
+      "registered_boundary": "Nonnative real-analytic unitary comparator on actual ordinary cover, exact determinant, exact short trace prefix, real-uniform O(1/log N) closeness and tunable canonical level b with clock local process. Off-physical-zero canonical sampled entire words unchanged; pairwise all-degree relative Haar-normalized scalar moment comparison exponent max(b,b-prime)-5H/4, NOT claim both arrays Haar. Separate exact positive mesh gives stable one-step matrix HS² reconstruction using same-phase common lift and strip bound, and doubly-exponential strip cost / enormous Lipschitz cost of exact localization. No unchanged Fourier Hamiltonian, uniform strip for comparison, return-moment-only recovery, native BGS or simplicity of modified comparator. Cycle26 independent proof-interface audit and improved regularity-controlled reconstruction: wider middle-half Fejer filter J=floor(q/4) yields coefficient 15/4 in place of 15, with identical strip remainder and assumptions, for q>=16. Exact wide filter integer budget/support formalized under named Lean theorems; no formalization of strip or matrix analytic transfer.",
       "closure_condition": null
     },
     {
@@ -75857,7 +75853,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103696
+          "line": 103818
         }
       ],
       "primary_source_locators": [],
@@ -75898,11 +75894,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103759
+          "line": 103881
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103799
+          "line": 103921
         }
       ],
       "primary_source_locators": [],
@@ -75945,7 +75941,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103815
+          "line": 103937
         }
       ],
       "primary_source_locators": [],
@@ -75989,11 +75985,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103873
+          "line": 103995
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103926
+          "line": 104048
         }
       ],
       "primary_source_locators": [],
@@ -76043,19 +76039,19 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 103952
+          "line": 104074
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104261
+          "line": 104383
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105206
+          "line": 105328
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105250
+          "line": 105372
         }
       ],
       "primary_source_locators": [],
@@ -76098,11 +76094,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104012
+          "line": 104134
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104261
+          "line": 104383
         }
       ],
       "primary_source_locators": [],
@@ -76148,7 +76144,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104063
+          "line": 104185
         }
       ],
       "primary_source_locators": [],
@@ -76188,7 +76184,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104112
+          "line": 104234
         }
       ],
       "primary_source_locators": [],
@@ -76227,7 +76223,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104189
+          "line": 104311
         }
       ],
       "primary_source_locators": [],
@@ -76267,11 +76263,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104236
+          "line": 104358
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105211
+          "line": 105333
         }
       ],
       "primary_source_locators": [],
@@ -76311,7 +76307,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104288
+          "line": 104410
         }
       ],
       "primary_source_locators": [],
@@ -76347,7 +76343,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104323
+          "line": 104445
         }
       ],
       "primary_source_locators": [],
@@ -76387,7 +76383,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104351
+          "line": 104473
         }
       ],
       "primary_source_locators": [],
@@ -76429,15 +76425,15 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104371
+          "line": 104493
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104403
+          "line": 104525
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104446
+          "line": 104568
         }
       ],
       "primary_source_locators": [],
@@ -76491,7 +76487,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104460
+          "line": 104582
         }
       ],
       "primary_source_locators": [],
@@ -76533,7 +76529,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104488
+          "line": 104610
         }
       ],
       "primary_source_locators": [],
@@ -76576,7 +76572,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104528
+          "line": 104650
         }
       ],
       "primary_source_locators": [],
@@ -76613,11 +76609,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104564
+          "line": 104686
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104587
+          "line": 104709
         }
       ],
       "primary_source_locators": [],
@@ -76654,7 +76650,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104595
+          "line": 104717
         }
       ],
       "primary_source_locators": [],
@@ -76694,15 +76690,15 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104630
+          "line": 104752
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104839
+          "line": 104961
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104842
+          "line": 104964
         }
       ],
       "primary_source_locators": [],
@@ -76743,11 +76739,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104690
+          "line": 104812
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104839
+          "line": 104961
         }
       ],
       "primary_source_locators": [],
@@ -76787,11 +76783,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104744
+          "line": 104866
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104839
+          "line": 104961
         }
       ],
       "primary_source_locators": [],
@@ -76834,11 +76830,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104795
+          "line": 104917
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104839
+          "line": 104961
         }
       ],
       "primary_source_locators": [],
@@ -76878,11 +76874,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104853
+          "line": 104975
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104911
+          "line": 105033
         }
       ],
       "primary_source_locators": [],
@@ -76928,11 +76924,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104925
+          "line": 105047
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104972
+          "line": 105094
         }
       ],
       "primary_source_locators": [],
@@ -76981,7 +76977,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 104994
+          "line": 105116
         }
       ],
       "primary_source_locators": [],
@@ -77019,11 +77015,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105053
+          "line": 105175
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105095
+          "line": 105217
         }
       ],
       "primary_source_locators": [],
@@ -77072,7 +77068,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105122
+          "line": 105244
         }
       ],
       "primary_source_locators": [],
@@ -77111,7 +77107,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105173
+          "line": 105295
         }
       ],
       "primary_source_locators": [],
@@ -77153,7 +77149,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105223
+          "line": 105345
         }
       ],
       "primary_source_locators": [],
@@ -77195,11 +77191,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105268
+          "line": 105390
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105306
+          "line": 105428
         }
       ],
       "primary_source_locators": [],
@@ -77238,7 +77234,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105327
+          "line": 105449
         }
       ],
       "primary_source_locators": [],
@@ -77276,11 +77272,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105350
+          "line": 105472
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105377
+          "line": 105499
         }
       ],
       "primary_source_locators": [],
@@ -77326,11 +77322,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105409
+          "line": 105531
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105495
+          "line": 105617
         }
       ],
       "primary_source_locators": [],
@@ -77378,7 +77374,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105512
+          "line": 105634
         }
       ],
       "primary_source_locators": [],
@@ -77418,7 +77414,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105556
+          "line": 105678
         }
       ],
       "primary_source_locators": [],
@@ -77460,7 +77456,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105587
+          "line": 105709
         }
       ],
       "primary_source_locators": [],
@@ -77504,7 +77500,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105643
+          "line": 105765
         }
       ],
       "primary_source_locators": [],
@@ -77552,7 +77548,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105712
+          "line": 105834
         }
       ],
       "primary_source_locators": [],
@@ -77602,7 +77598,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105784
+          "line": 105906
         }
       ],
       "primary_source_locators": [],
@@ -77647,7 +77643,7 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105835
+          "line": 105957
         }
       ],
       "primary_source_locators": [],
@@ -77689,19 +77685,19 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105884
+          "line": 106006
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 105966
+          "line": 106088
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106011
+          "line": 106133
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106057
+          "line": 106179
         }
       ],
       "primary_source_locators": [],
@@ -77753,11 +77749,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106077
+          "line": 106199
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106117
+          "line": 106239
         }
       ],
       "primary_source_locators": [],
@@ -77804,11 +77800,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106138
+          "line": 106260
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106140
+          "line": 106262
         }
       ],
       "primary_source_locators": [],
@@ -77852,23 +77848,23 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106203
+          "line": 106325
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106205
+          "line": 106327
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106263
+          "line": 106385
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106291
+          "line": 106413
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106310
+          "line": 106432
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
@@ -77921,23 +77917,23 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106343
+          "line": 106465
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106345
+          "line": 106467
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106392
+          "line": 106514
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106429
+          "line": 106551
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106431
+          "line": 106553
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
@@ -77988,11 +77984,11 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106465
+          "line": 106587
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106467
+          "line": 106589
         },
         {
           "tex": "unified_sections/december_synthesis.tex",
@@ -78038,23 +78034,23 @@
       "prose_locators": [
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106293
+          "line": 106415
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106540
+          "line": 106662
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106542
+          "line": 106664
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106588
+          "line": 106710
         },
         {
           "tex": "unified_sections/fixed_map_frontier.tex",
-          "line": 106590
+          "line": 106712
         },
         {
           "tex": "unified_sections/december_synthesis.tex",

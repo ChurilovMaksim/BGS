@@ -38,6 +38,16 @@ theorem highpass_support (q k : Nat)
 theorem fejer_budget (q : Nat) (hq : 16 ≤ q) :
     0 < q / 8 ∧ q ≤ 16 * (q / 8) := by omega
 
+/-- A wider Fejér filter still keeps every sideband in the middle half. -/
+theorem wide_highpass_support (q k : Nat)
+    (hl : q / 2 + 1 ≤ k + q / 4) (hu : k + 1 ≤ q / 2 + q / 4) :
+    q ≤ 4*k ∧ 4*k ≤ 3*q := by omega
+
+/-- For q ≥ 16, J = floor(q/4) is positive and the off-node weight
+budget q/J - 1 is at most 15/4 after clearing denominators. -/
+theorem wide_fejer_budget (q : Nat) (hq : 16 ≤ q) :
+    0 < q / 4 ∧ q / 4 < q ∧ 4*q ≤ 19 * (q / 4) := by omega
+
 /-- With R^k=[[u,4v],[2v,u]], the native even-clock return determinant is 32v². -/
 theorem even_mesh (u v : Int) (h : u*u - 8*(v*v) = 1) :
     2*(u*u+8*(v*v))-2 = 32*(v*v) := by omega
@@ -56,3 +66,6 @@ end Bgs.PinnedCompatibleInterpolation
 #print axioms Bgs.PinnedCompatibleInterpolation.fejer_budget
 #print axioms Bgs.PinnedCompatibleInterpolation.even_mesh
 #print axioms Bgs.PinnedCompatibleInterpolation.odd_mesh
+
+#print axioms Bgs.PinnedCompatibleInterpolation.wide_highpass_support
+#print axioms Bgs.PinnedCompatibleInterpolation.wide_fejer_budget
