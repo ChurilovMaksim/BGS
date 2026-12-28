@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2085 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2148.**
-Доказано в заявленном объёме: 2014; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2090 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2153.**
+Доказано в заявленном объёме: 2019; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2153](mathematics/fixed-map/registration_trace_2153.md) | Independent winding decoding strong converse and actual Heisenberg compatible-code readout | proved |
+| [BGS-TRACE-2152](mathematics/fixed-map/registration_trace_2152.md) | Extensive all-copy entropy for arbitrarily correlated true winding and soft local ensembles | proved |
+| [BGS-TRACE-2151](mathematics/fixed-map/registration_trace_2151.md) | Actual entangled charge one-leg readout and arbitrary fixed-detector postmeasurement uncertainty | proved |
+| [BGS-TRACE-2150](mathematics/fixed-map/registration_trace_2150.md) | Recovered actual high-rank structural charge blocks and true logarithmic-clock transport | proved |
+| [BGS-TRACE-2149](mathematics/fixed-map/registration_trace_2149.md) | All fixed and slowly growing shore W6 common-slab reachable flags and exclusion | proved |
 | [BGS-TRACE-2148](mathematics/fixed-map/registration_trace_2148.md) | Actual polylogarithmic one-adjoint future transfer mixing and effective curvature fluctuation mass | proved |
 | [BGS-TRACE-2147](mathematics/fixed-map/registration_trace_2147.md) | Non-Radon curvature, intrinsic Brownian log-resolution law and stable local Casimir energy | proved |
 | [BGS-TRACE-2146](mathematics/fixed-map/registration_trace_2146.md) | Recovered actual long-leaf Floquet covariant spectral windows and quantitative contractible curvature | proved |
@@ -139,11 +144,6 @@ $$
 | [BGS-TRACE-2140](mathematics/fixed-map/registration_trace_2140.md) | Scale-free size-biased outcome-volume dispersion and giant-tail crossover | proved |
 | [BGS-TRACE-2139](mathematics/fixed-map/registration_trace_2139.md) | Hard geometric and positive empirical occupation colors in complete literal W6 imbalance histograms | proved |
 | [BGS-TRACE-2138](mathematics/fixed-map/registration_trace_2138.md) | Nonnative quantitative proper-group escape with Heisenberg-lived complementary balanced modes | proved |
-| [BGS-TRACE-2137](mathematics/fixed-map/registration_trace_2137.md) | Every-logarithmic-arc positive recurrence and bounded physical Palm disintegration | proved |
-| [BGS-TRACE-2136](mathematics/fixed-map/registration_trace_2136.md) | Arbitrary soft POVMs: dimension-free repair and linear collision-risk transfer | proved |
-| [BGS-TRACE-2135](mathematics/fixed-map/registration_trace_2135.md) | Inverse-polylogarithmic entropy production for arbitrary ragged projective routing | proved |
-| [BGS-TRACE-2134](mathematics/fixed-map/registration_trace_2134.md) | Buffered mutual-encounter localization of the complete literal signed W6 pair sum | proved |
-| [BGS-TRACE-2133](mathematics/fixed-map/registration_trace_2133.md) | Exponential cancellation of a fixed hard locally maximal shore in the literal signed W6 sum | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

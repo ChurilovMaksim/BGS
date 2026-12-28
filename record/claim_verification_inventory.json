@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "3231802491bb2cf3481e74fbdd2ebb93b572c21c",
+  "source_blob_sha": "62682d2b01966b1e4908517e145bb2011e5a59fe",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -82181,6 +82181,198 @@
       "receipt_counts": {
         "evidence": 5,
         "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2149",
+      "title": "All fixed and slowly growing shore W6 common-slab reachable flags and exclusion",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual one-common-shore FUP and exact root coincidence exclusion for fixed arity; growing K log K=o(log N) with stated uniform symbol and clock hypotheses, not arbitrary arity.",
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2149/audit_86114f1b_4fc44cd1_w6_reachable_and_growing_shores.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_shore_reachable_flag.py",
+        "computations/verification/verify_growing_shore_w6.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllShoreReachableFlagFinite.lean",
+        "formalization/Bgs/NativeGrowingShoreTransferFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2150",
+      "title": "Recovered actual high-rank structural charge blocks and true logarithmic-clock transport",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Actual transported charge sectors in near-invariant two-leg equal-rank pair; exact recovered prior-agent v2, not arbitrary eigenvector statistics.",
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2150/review-structural-high-rank-charge-blocks.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_high_rank_structural_charge_blocks.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeStructuralChargeBlocksFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2151",
+      "title": "Actual entangled charge one-leg readout and arbitrary fixed-detector postmeasurement uncertainty",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "One-leg local readout and tracial mixed ensemble postmeasurement tasks, no claim of simultaneous Bell readout.",
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2151/audit_one_leg_readout_and_postmeasurement.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_entangled_charge_local_readout.py",
+        "computations/verification/verify_postmeasurement_uncertainty.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeEntangledChargeReadoutFinite.lean",
+        "formalization/Bgs/NativePostmeasurementUncertaintyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2152",
+      "title": "Extensive all-copy entropy for arbitrarily correlated true winding and soft local ensembles",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Arbitrary copies and winding correlations, independent input letters with tracial local averages, arbitrary detector and conditional memory; soft prior excess explicitly subtracted.",
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2152/audit_all_copy_entropy.md",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2152/audit_mixed_entropy_code_and_charge_packets.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_correlated_tensor_entropy.py",
+        "computations/verification/verify_mixed_tensor_entropy.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCorrelatedTensorEntropyFinite.lean",
+        "formalization/Bgs/NativeMixedTensorEntropyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2153",
+      "title": "Independent winding decoding strong converse and actual Heisenberg compatible-code readout",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Independent winding block strong converse incl residual bounded memory and Hamming threshold; actual Heisenberg compatible return code with first-cylinder conditioning, not general joint spectral convergence.",
+      "evidence": [
+        "evidence/research/grothendieck_2149_2153_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2149_2153_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2149_2153_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2149_2153_20261229/audits/2153/audit_mixed_entropy_code_and_charge_packets.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_winding_hamming_strong_converse.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeWindingHammingFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
         "formalization": 1
       },
       "methods": [

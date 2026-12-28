@@ -1,5 +1,15 @@
 # Claim ledger
 
+## 2026-12-29: common-slab W6, charge blocks and operational readout bounds
+
+- **BGS-TRACE-2149 (proved):** [All fixed and slowly growing shore W6 common-slab reachable flags and exclusion](../mathematics/fixed-map/registration_trace_2149.md). Actual one-common-shore FUP and exact root coincidence exclusion for fixed arity; growing K log K=o(log N) with stated uniform symbol and clock hypotheses, not arbitrary arity.
+- **BGS-TRACE-2150 (proved):** [Recovered actual high-rank structural charge blocks and true logarithmic-clock transport](../mathematics/fixed-map/registration_trace_2150.md). Actual transported charge sectors in near-invariant two-leg equal-rank pair; exact recovered prior-agent v2, not arbitrary eigenvector statistics.
+- **BGS-TRACE-2151 (proved):** [Actual entangled charge one-leg readout and arbitrary fixed-detector postmeasurement uncertainty](../mathematics/fixed-map/registration_trace_2151.md). One-leg local readout and tracial mixed ensemble postmeasurement tasks, no claim of simultaneous Bell readout.
+- **BGS-TRACE-2152 (proved):** [Extensive all-copy entropy for arbitrarily correlated true winding and soft local ensembles](../mathematics/fixed-map/registration_trace_2152.md). Arbitrary copies and winding correlations, independent input letters with tracial local averages, arbitrary detector and conditional memory; soft prior excess explicitly subtracted.
+- **BGS-TRACE-2153 (proved):** [Independent winding decoding strong converse and actual Heisenberg compatible-code readout](../mathematics/fixed-map/registration_trace_2153.md). Independent winding block strong converse incl residual bounded memory and Hamming threshold; actual Heisenberg compatible return code with first-cylinder conditioning, not general joint spectral convergence.
+
+Five scoped results: growing-shore W6 common-slab contraction, recovered physical structural charge blocks, one-leg readout, all-copy tracial measurement uncertainty, and an independent-winding decoding converse with a compatible-code application. None is a full BGS/Sine₂ theorem.
+
 ## 2026-12-29: coupled slab and intrinsic physical curvature results
 
 - **BGS-TRACE-2145 (proved):** [Nonseparable two-body actual W6 slab FUP and exact Bell obstruction](../mathematics/fixed-map/registration_trace_2145.md). Common first-leg slab at bounded gaps; general joint analytic symbols on M×M; hard locally maximal invariant sets with one proper projection, full literal signed and distinct/radical sectors. Bell counterexample to arbitrary product holes; no full-projection deletion. The Bell obstruction is a legitimate counterexample to the proposed abstract unrestricted joint-hole inference only.

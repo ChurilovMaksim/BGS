@@ -1,5 +1,7 @@
 # BGS research brief
 
+Five scoped results: growing-shore W6 common-slab contraction, recovered physical structural charge blocks, one-leg readout, all-copy tracial measurement uncertainty, and an independent-winding decoding converse with a compatible-code application. None is a full BGS/Sine₂ theorem.
+
 A genuine coupled W6 slab estimate and three scoped physical curvature results. Proper-projection, representation and order-of-limits restrictions remain essential; neither the open signed residual nor full BGS/Sine₂ convergence is evaluated.
 
 Four scoped developments constrain correlated signed W6 itineraries and the chronological packet cocycle. The sparse geometric and arithmetic cancellations do not imply the remaining physical signed value or Sine₂ convergence.

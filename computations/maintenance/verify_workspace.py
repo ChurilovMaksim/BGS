@@ -552,6 +552,15 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_curvature_nonmeasure_brownian',
     'verify_native_floquet_windows_independent',
     'verify_stable_effective_curvature',
+    # Reviewed TRACE2149--2153 standalone verifiers.
+    'verify_all_shore_reachable_flag',
+    'verify_correlated_tensor_entropy',
+    'verify_entangled_charge_local_readout',
+    'verify_growing_shore_w6',
+    'verify_mixed_tensor_entropy',
+    'verify_native_high_rank_structural_charge_blocks',
+    'verify_postmeasurement_uncertainty',
+    'verify_winding_hamming_strong_converse',
 })
 
 
