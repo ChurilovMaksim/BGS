@@ -42,10 +42,13 @@ private def errorNumerator (r : Nat) : Nat := 3 * 10^7 * 7^r + 10^10 * r^2
 
 theorem errorBudget :
     (List.range 81).all (fun r => 1000 * errorNumerator r < 10^80) = true := by
-  native_decide
+  decide
 
 -- 60*(5/29)^10/(1-5/29) < 2/10^6, with 29/5 < 3 + sqrt 8.
 example : (14:Nat)^2 < 8 * 5^2 := by decide
-example : (60:Nat) * 5^10 * 10^6 < 2 * 24 * 29^9 := by native_decide
+theorem geometricTailGuard : (60:Nat) * 5^10 * 10^6 < 2 * 24 * 29^9 := by decide
+
+#print axioms errorBudget
+#print axioms geometricTailGuard
 
 end Bgs.NativeOrderedCoarsePacketGuard

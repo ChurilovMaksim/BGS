@@ -16,6 +16,7 @@ from pathlib import Path
 import platform
 import re
 import shlex
+import stat
 import subprocess
 import sys
 import time
@@ -44,6 +45,69 @@ REPLAY_ARTIFACT_OPTIONS = {
     'fractional_hamming_network': '--output-dir',
     'fractional_hamming_offcharge_bound': '--output-dir',
 }
+
+
+# Only explicit dispatcher output contracts are checked. A stdout-only
+# verifier is not required to write a file. For directory-producing routes,
+# name the concrete artifacts their maintained entrypoints promise.
+OUTPUT_DIRECTORY_FILES = {
+    'actual_algebra_check': ('actual_algebra_results.json',),
+    'actual_factor_check': ('actual_factor_results.json',),
+    'actual_field_check': ('actual_field_results.json',),
+    'actual_casoratian_check': ('actual_casoratian_results.json',),
+    'frozen_antireversor': ('certificate_result.json', 'certificate_polynomial.csv', 'certificate_polynomial_7.csv'),
+    'replay_spectral_corpus': ('receipt.json',),
+    'intermediate_old_layers_certificates': tuple(f'{i}/actual.json' for i in range(6)),
+    'balanced_pair_schur': ('execution_manifest.json', 'comparison.json'),
+    'charge_strengthening_replay': ('replay_manifest.json',),
+    'research_checkpoint_replay': ('replay_manifest.json',),
+    'wave2_portable_replay': ('replay_manifest.json',),
+    'wave3_checked_replay': ('replay_manifest.json',),
+    **{name: ('execution_receipt.json',) for name in REPLAY_ARTIFACT_OPTIONS
+       if name.startswith('fractional_hamming_')},
+}
+
+
+def required_output_files(name: str, command: list[str]) -> list[Path]:
+    """Return only concrete files promised by this dispatched invocation."""
+    paths = []
+    for option in ('--output', '--output-dir', '--replay-output-dir', '--replay'):
+        if option not in command:
+            continue
+        target = Path(command[command.index(option)+1])
+        if name in OUTPUT_DIRECTORY_FILES and option != '--replay':
+            paths.extend(target / rel for rel in OUTPUT_DIRECTORY_FILES[name])
+        elif option in ('--output-dir', '--replay-output-dir'):
+            raise ValueError(f'No named output-artifact contract for {name}: {option}')
+        else:
+            paths.append(target)
+    return paths
+
+
+def artifact_fingerprint(path: Path, logs: Path) -> tuple | None:
+    """Reject symlink/nonregular targets and symlink ancestors before reading.
+
+    A missing file is allowed before execution. A returned fingerprint includes
+    both content and file identity/timestamps so untouched stale output is not
+    accepted as newly produced, even if its bytes look valid.
+    """
+    path = path.absolute()
+    logs = logs.absolute()
+    if not path.is_relative_to(logs):
+        raise ValueError(f'Declared output must be under logs: {path}')
+    for q in (path, *path.parents):
+        if q == logs:
+            break
+        if q.is_symlink():
+            raise ValueError(f'Declared output is a symlink or has a symlink ancestor: {q}')
+    try:
+        info = path.lstat()
+    except FileNotFoundError:
+        return None
+    if not stat.S_ISREG(info.st_mode):
+        raise ValueError(f'Declared output is not a regular file: {path}')
+    h = sha256(path)
+    return (info.st_dev, info.st_ino, info.st_size, info.st_mtime_ns, info.st_ctime_ns, h)
 
 
 # One unchanged exact N4 packet now has a declared 600 CPU / 660 wall budget.
@@ -114,6 +178,27 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_neumann_native_joint_alternatives',
     'verify_neumann_native_joint_alternatives_independent',
     'verify_neumann_profile_rigidity_independent',
+    # Third bounded review tranche (separate fail-closed rational CUE regression).
+    'native_block_krylov_opening_exact',
+    'native_fixed_mask_robust_backbone_exact',
+    'native_hamiltonian_ellipticity_integer',
+    'native_lacunary_cubic_trace_exact',
+    'native_maximal_rank_determinant_exact',
+    'native_restart_fusion_exact',
+    'native_transport_bessel_bound_exact',
+    'native_two_mark_cutoff_exact',
+    'native_uncharged_cue_toeplitz_exact',
+    'native_uncharged_cycle_exact',
+    'native_uncharged_two_cycle_cue',
+    'replay_native_multihole_shells',
+    'verify_native_coherent_magnetic_deck',
+    'verify_native_endpoint_prefix',
+    'verify_native_mixed_and_signed_carry',
+    'verify_native_moving_deck_first_exit',
+    'verify_native_n33_cartan_upper_palm',
+    'verify_neumann_growing_critical_degree',
+    'verify_neumann_heisenberg_strong_genus',
+    'verify_prefix_abel_radial_extremizers',
 })
 
 
@@ -498,13 +583,36 @@ def main() -> None:
             cmd = [cmd[0], str(staged), *cmd[2:]]
         executable=Path(cmd[0])
         executable_hash=sha256(executable) if executable.is_file() else None
+        expected_outputs = required_output_files(name, cmd)
+        if fresh is not None:
+            expected_outputs.append(fresh)
+        output_records = []
+        output_error = None
         with log.open('w') as stream:
             try:
-                code=subprocess.run(cmd,cwd=ROOT,env=env,stdout=stream,
-                                    stderr=subprocess.STDOUT,timeout=check_timeout_seconds(name)).returncode
-            except subprocess.TimeoutExpired:code=124
-            except OSError as exc:
-                stream.write(str(exc)+'\n');code=127
+                before_outputs = {p: artifact_fingerprint(p, args.logs) for p in expected_outputs}
+            except (ValueError, OSError) as exc:
+                output_error = str(exc)
+                stream.write(output_error+'\n');code=125
+            else:
+                try:
+                    code=subprocess.run(cmd,cwd=ROOT,env=env,stdout=stream,
+                                        stderr=subprocess.STDOUT,timeout=check_timeout_seconds(name)).returncode
+                except subprocess.TimeoutExpired:code=124
+                except OSError as exc:
+                    stream.write(str(exc)+'\n');code=127
+                # Preserve the producer's nonzero/timeout status. Only a would-be
+                # successful run is additionally gated on its declared outputs.
+                if code == 0:
+                    try:
+                        for p, before in before_outputs.items():
+                            after=artifact_fingerprint(p, args.logs)
+                            if after is None or after[2] == 0 or after == before:
+                                raise ValueError(f'Missing, empty, or untouched stale declared output: {p}')
+                            output_records.append({'path':str(p),'bytes':after[2],'sha256':after[-1]})
+                    except (ValueError, OSError) as exc:
+                        output_error=str(exc)
+                        stream.write(output_error+'\n');code=125
         unchanged=source.is_file() and source_hash==sha256(source)
         staged_unchanged = (staged is None or (staged.is_file() and not staged.is_symlink()
                                               and sha256(staged) == source_hash))
@@ -518,6 +626,8 @@ def main() -> None:
              'seconds':round(time.monotonic()-start,3),
              'declared_wall_timeout_seconds':check_timeout_seconds(name),
              'log_sha256':sha256(log)}
+        if expected_outputs:
+            row.update(declared_output_artifacts=output_records, output_artifact_error=output_error)
         if staged is not None:
             row.update(staged_source=str(staged), staged_source_unchanged=staged_unchanged,
                        output_artifact=str(fresh),

@@ -54,9 +54,11 @@ private def finiteMargin (n : Nat) : Bool :=
 
 theorem literalCanonicalMargins :
     ((List.range 44).map (fun h => h+3)).all finiteMargin = true := by
-  native_decide
+  decide
 
 -- Just the subtraction once V<9/4 and eta>27/4 have been supplied.
 example : (9:Int)-27 = 4*(-9)/2 := by decide
+
+#print axioms literalCanonicalMargins
 
 end Bgs.NativeBareComplementTransportGuard

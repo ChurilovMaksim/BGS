@@ -33,10 +33,11 @@ required gate.
 A lexical scan of the reachable source found no active `sorry` or
 `admit` tokens. The 19 intentionally excluded draft files contain 203
 uncommented `sorry` occurrences and are not part of the build.
-The active source contains 128 `native_decide` invocations in 38 files;
-these have a native-evaluation trust boundary distinct from ordinary
-kernel-reduced proofs. A lexical scan does not replace an exhaustive
-compiled-declaration axiom check.
+The historical source census contained 128 `native_decide` invocations in
+38 files; these have a native-evaluation trust boundary distinct from
+ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)
+reflects later verified reductions. A lexical scan does not replace an
+exhaustive compiled-declaration axiom check.
 
 The formalization job for [PR #602](https://github.com/ChurilovMaksim/BGS/pull/602)
 [passed](https://github.com/ChurilovMaksim/BGS/actions/runs/52219979657/job/161483616250)
@@ -77,14 +78,28 @@ names without individual prints, nine statement definitions across the
 adds thirteen named print commands without changing the existing proofs; its
 actual compiler output is pending.
 
-The [experimental environment-level axiom scanner and policy](../record/audits/editorial_review_cycle8_20261228/lean_gate/review.md)
-are a separate, not deployed draft for the pinned Lean compiler. They query
-compiler module ownership and recursively collected axioms, require private
-module data, and classify native-generated axioms only as candidates pending
-explicit source-bound review. Eleven synthetic policy tests pass, but
-actual Lean compiler fixtures have not run. The same cycle names eight
-formerly anonymous finite polynomial guard examples (TRACE745/746) with
-unchanged propositions and proofs and explicit pending compiler prints.
+The [environment-level axiom scanner and policy](../record/audits/editorial_review_cycle9_20261228/lean_gate/review.md)
+remain a separate, not deployed draft for the pinned Lean compiler. Twelve
+policy tests and six actual compiler fixtures pass; project-module ownership
+and the serialized declaration roster are checked in a private environment
+at trust level zero. An actual single-module scan demonstrates that six
+generated native axiom dependencies disappear after replacing six proof
+tactics with kernel `decide`, preserving every statement. The two
+ordinary-axiom carry identities are unchanged. The full environment scan
+and review of any remaining native exceptions are distinct pending tasks. The [complementary source-warning fixtures](../record/audits/editorial_review_cycle9_20261228/lean_gate/source_warnings/source-warnings-design.md) show that anonymous examples are not all serialized and that suppression of sorry warnings defeats a warnings-as-errors build alone. The lexical supplement and fresh build gate remain a draft, not a deployed guarantee.
+
+Actual Lean 4.33.1 compilation of 18 finite supporting theorems in
+[TRACE745/746](Bgs/NativeQuadraticQuarticGuard.lean),
+[TRACE747](Bgs/NativeOrderedCoarsePacketGuard.lean),
+[TRACE748](Bgs/NativeBareComplementTransportGuard.lean),
+[TRACE749](Bgs/NativeMarkedLogFrameGuard.lean), and
+[TRACE757](Bgs/NativePinnedFineAnchoredGuard.lean),
+[TRACE665](Bgs/NativeMultisetSectorGuard.lean) and
+[TRACE667](Bgs/NativeGinibreMatchingGuard.lean) removes their generated
+native axioms: twelve now require no axioms; six exact rational proofs use
+only ordinary axioms. The [source-bound receipts](../record/audits/editorial_review_cycle9_20261228/lean_gate/)
+record the unchanged propositions and actual compiler output. They certify
+finite constituents, not the whole analytic claims or the unmarked limit.
 
 For example, `NativeGreenSurvivalFinite.lean` contains six named elementary
 identities: integral cat-map inversion, squared-loss telescoping, loss

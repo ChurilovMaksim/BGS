@@ -181,3 +181,5 @@ This is a numerical reproducibility correction, not a new BGS theorem.
 The [integration disposition](../archive/record/chat_integration_20261011.md) indexes maximal microscopic paths, source transport, finite-field collision calculus and frozen circular phase laws. The global deterministic BGS and TRACE-005 claims remain open. Original receipts and fresh executions have separate scope.
 
 The [eighth-cycle route audit](../record/audits/editorial_review_cycle8_20261228/workspace_route/review.md) adds 18 explicitly selected root checks, with an actual focused replay and normal/optimized runtime evidence.
+
+The [ninth-cycle route audit](../record/audits/editorial_review_cycle9_20261228/workspace_route/review.md) recovers 20 further explicitly reviewed bounded roots. The exact two-cycle CUE comparator (TRACE1026) checks seven independent rational grades and the total, including mutation rejection under optimization. Its scope is the selected Haar comparator, not the native statistic.

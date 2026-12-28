@@ -1,18 +1,19 @@
 {
   "status": "PASS",
-  "started_utc": "2026-12-28T06:36:08.675746+00:00",
-  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "started_utc": "2026-12-28T06:59:20.420614+00:00",
+  "scope": "Three LaTeX passes, no horizontal overflow or unresolved references/citations, immutable TeX inputs. Mathematical truth and page-image inspection are separate.",
   "engine_kind": "pdflatex",
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
   "source_sha256": {
-    "manuscript/BGS_unified.tex": "09673d8730c0cd2e34220fde0944e9fe8408ac0b9f2179c41ff5b85022c2eb9d",
-    "manuscript/appendix_a_claim_index.tex": "10602f24cdbf883b5a0fc3d2c1dc47f3a8458855fe18f196090a166fc7f52cfb",
+    "manuscript/BGS_unified.tex": "f85fa1f5290558e1a3ea78c8f19eaad4ccdd4fb43fbe020e62b4e207d80e6ef7",
+    "manuscript/appendix_a_claim_index.tex": "6ce7c66394873e0765eea9a6b1175cda93fcc25087cf1ad85b8549762fd5a2fb",
     "manuscript/appendix_c_scope_concordance.tex": "a3bdf9ba0df53e71f95d8924b3ca849a6a10814fcac36c22d957fa79e9d32aae",
     "manuscript/ch01_introduction.tex": "02755d71f6076ac3f79c5110677e7e9a68668dd73688408355e04c376949b53d",
     "manuscript/compensated_times.tex": "3983f3f79d3f433e6e06c8b06cbe06846f5aeb7b4db775690a328bc4f14d6f70",
     "manuscript/consolidation_addendum.tex": "f1facca13ff7ff4cf7c1e775dca5cfac76f62df61b321b6deaf2ba469108c29f",
     "manuscript/figures/fig_flagship_chain.tex": "04f7eefc58bd893ace1096e91ae076bd4229728e0ecb97bf365db8f7fded5a7c",
     "manuscript/figures/fig_reading_map.tex": "fa108b45f9f39e47df41d14043c1c6c7f7c7213bb7c3f4cb11aff4de0887eccc",
-    "manuscript/front_matter.tex": "8ee8155e720fa0a2dbfb1781c7a401e36431193ccbff57c7fcc021e71e9883c5",
+    "manuscript/front_matter.tex": "98f203371279c774dde98336f65d07d86a5f6798d268d74da098f622c4f04227",
     "manuscript/general_spectra.tex": "78068816331088ffe207018925b5ae253ba76a58044248987a3711a65b092e60",
     "manuscript/notation.tex": "a097522bef2ede429ddf9228a488c43880cc46f2f0180b9764e63bbe25aeb24c",
     "manuscript/preface.tex": "1f098c7fe0d1eba020deab748fa661a9a25bbdd2e06911a60370aa3346e8e39a",
@@ -55,7 +56,7 @@
     "manuscript/unified_sections/factorial_ordered_diagonal.tex": "c6558de74584d98940b82e5296400f58ef417f5c991ed46b82c608069ad45991",
     "manuscript/unified_sections/finite_fourier.tex": "ffefb02ca45d74db3793f0ce90812e4d20e4625b0741fad85bdaf0984b6859bd",
     "manuscript/unified_sections/finite_orbit_resonance.tex": "8782e690b9aaa7cdcea1f191af92765c7f84386bb3a920bf27d5bd5a673ceea6",
-    "manuscript/unified_sections/fixed_map_frontier.tex": "8243ae89eb568883f05fda83449f31085b0af9b5ca6d4565a26a748e7ab9505f",
+    "manuscript/unified_sections/fixed_map_frontier.tex": "feaaed558f207b5967d4da46a93337fbdc1ac9e9739eab4d7061fb3f19864079",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex": "494c811e2239b3773f50e662f15ad2821db2d9207ee30586cdaab9eb88dadb77",
     "manuscript/unified_sections/four_block_unmarking.tex": "1d606609b2ffbcfdfb9cba50944b90b89a043d65bb0ae3bba244c4d82f2f08f9",
     "manuscript/unified_sections/four_cut_rank_two_kernel.tex": "43fe1a2842d8b7365ed77b80224c66eca91c022cd2783b455e7cda5d8e1fa93f",
@@ -131,22 +132,62 @@
     "manuscript/unified_sections/wiener_resonance_stability.tex": "763d6f5fad67b5ab3767a28488e9184a65f5de6fd472efdd50dae1a179aeebf7",
     "manuscript/unified_sections/wiener_riesz.tex": "8e7e173238840df79f9ec4ab9f947898c0826d053b21ea85bb3397b99a71549b"
   },
-  "page_count": 3214,
-  "pdf_sha256": "a268bbe6e0d39c01fc9a7b010d583b6fdf05af5530b8e075dda1de130d8ac90c",
-  "pdf_bytes": 18968685,
-  "sources_unchanged": true,
-  "forbidden_warnings": [],
-  "latex_log_sha256": "678b981d0a99bb7baa8f525222911ea1a2f3d47aa50178408b8ed3f6698a0fdd",
-  "pdf_parts": [
+  "passes": [
     {
-      "path": "manuscript/artifacts/20261228_editorial_cycle8/BGS_unified.pdf.part01",
-      "bytes": 9500000,
-      "sha256": "70de048700687dbbbcf810c5895bd968370aa1efd43bed93f26f45fe8de92acc"
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/workspace/shared/bgs-audit-build-history/bgs-editor-build-20261228-cycle9-final",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-1.log",
+      "sha256": "bc39a4bd45c6c4f66da36cc426749417c91afb54a7bd460eb7319a5f467753a6"
     },
     {
-      "path": "manuscript/artifacts/20261228_editorial_cycle8/BGS_unified.pdf.part02",
-      "bytes": 9468685,
-      "sha256": "fff3320196bb2736f0fe520cfe92b239668462b7d9196d89f0875ee4e5e4ad53"
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/workspace/shared/bgs-audit-build-history/bgs-editor-build-20261228-cycle9-final",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-2.log",
+      "sha256": "40375ade727c9c0cf5db824c74aae0597b84616064b20b1992d3ba9929660618"
+    },
+    {
+      "command": [
+        "/usr/bin/pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=/workspace/shared/bgs-audit-build-history/bgs-editor-build-20261228-cycle9-final",
+        "BGS_unified.tex"
+      ],
+      "returncode": 0,
+      "log": "pass-3.log",
+      "sha256": "4d56bd26c89182f4d94148dffe08fbad5ede7fee9ebf6e1cc322381c2c8a499a"
+    }
+  ],
+  "edition_date": "2026-12-28",
+  "sources_unchanged": true,
+  "forbidden_warnings": [],
+  "runtime_seconds": 161.5045551660005,
+  "page_count": 3215,
+  "pdf_sha256": "1f97037ebb5ed78ad473729bb8f56697429a8c72b5faa23446516487d9a479c2",
+  "pdf_bytes": 18979797,
+  "latex_log_sha256": "943861dbc676f53031fbc5cc1a183dcb7e4488733ff4168588a1fa0b75ca60e6",
+  "pdf_parts": [
+    {
+      "path": "manuscript/artifacts/20261228_editorial_cycle9/BGS_unified.pdf.part01",
+      "bytes": 9500000,
+      "sha256": "f875d0916fae20e4702c132f0539b953657b3eb8e8d80b47e3e4f4e2422bd65e"
+    },
+    {
+      "path": "manuscript/artifacts/20261228_editorial_cycle9/BGS_unified.pdf.part02",
+      "bytes": 9479797,
+      "sha256": "c03b64bf7de4325e80e5ae974b9a210407c9d33cae45e894dde62faa9b6f2445"
     }
   ],
   "artifact_storage": "exact_byte_parts_v1"

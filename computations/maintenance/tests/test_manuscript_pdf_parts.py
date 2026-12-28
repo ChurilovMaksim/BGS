@@ -1,6 +1,6 @@
 import hashlib,json,subprocess,tempfile,unittest
 from pathlib import Path
-from computations.maintenance.manuscript_pdf_parts import verify_parts, verify_historical
+from computations.maintenance.manuscript_pdf_parts import verify_parts, verify_historical, record_historical, replace_index
 class ExactPdfPartsTests(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory();self.root=Path(self.tmp.name);d=self.root/'manuscript/artifacts/x';d.mkdir(parents=True);self.parts=[]
@@ -57,5 +57,38 @@ class ExactPdfPartsTests(unittest.TestCase):
         row['pdf_sha256']=self.rec['pdf_sha256'];history['snapshots'].append(row.copy())
         with self.assertRaisesRegex(ValueError,'duplicate'):
             verify_historical(self.root,history,commit)
+
+    def test_record_history_requires_exact_live_snapshot(self):
+        def git(*args):
+            return subprocess.check_output(['git','-C',str(self.root),*args],stderr=subprocess.PIPE)
+        def commit(msg):
+            git('add','manuscript')
+            git('-c','user.name=Test','-c','user.email=test@example.invalid','commit','-qm',msg)
+            return git('rev-parse','HEAD').decode().strip()
+        self.rec.update(status='PASS',page_count=1)
+        p=self.root/'manuscript/current_snapshot.json'
+        raw=json.dumps(self.rec).encode();p.write_bytes(raw)
+        git('init','-q')
+        first=commit('first')
+        row=dict(label='first',commit=first,tree=git('rev-parse',first+'^{tree}').decode().strip(),
+                 snapshot_receipt_sha256=hashlib.sha256(raw).hexdigest(),
+                 page_count=1,pdf_bytes=len(self.data),pdf_sha256=self.rec['pdf_sha256'],parts=self.parts)
+        history=dict(schema='bgs-manuscript-artifact-history-v1',verified_public_branch_baseline=first,snapshots=[row])
+        with self.assertRaisesRegex(ValueError,'already indexed'):
+            record_historical(self.root,history,first,'duplicate')
+        self.rec['page_count']=2;p.write_text(json.dumps(self.rec))
+        second=commit('second')
+        updated=record_historical(self.root,history,second,'second')
+        self.assertEqual(len(history['snapshots']),1)
+        self.assertEqual(len(updated['snapshots']),2)
+        self.assertEqual(updated['verified_public_branch_baseline'],second)
+        self.assertEqual(verify_historical(self.root,updated,second),(self.rec['pdf_sha256'],len(self.data)))
+        index=self.root/'manuscript/artifact_history.json';replace_index(index,updated)
+        self.assertEqual(json.loads(index.read_text()),updated)
+        self.assertTrue(all((self.root/r['path']).exists() for r in self.parts))
+        p.write_text('{}')
+        with self.assertRaisesRegex(ValueError,'current receipt'):
+            record_historical(self.root,history,second,'second')
+        self.assertEqual(json.loads(index.read_text()),updated)
 
 if __name__=='__main__':unittest.main()

@@ -1,0 +1,52 @@
+{
+  "baseline": "3c706f3d6c485b5aee8aca55baf118f49fd578be",
+  "claims": [
+    {
+      "id": "BGS-TRACE-667",
+      "source": "mathematics/fixed-map/physical_native_raw_chord_colored_ginibre.md",
+      "source_sha256": "4ba141ba89da1c7082296096f4519fa7e57af4f9d44cc42fe0f2e62639643b99",
+      "claim_entry_sha256": "019efb36b6223742ccd73520ebaf75ec9b5d4ada4c6040ad72f675a87e72aa45",
+      "boundary": "Original fixed map. In selected Boolean sectors on a prescribed logarithmic block grid, repeated words are counted once, and arbitrary color-compatible block permutations give the real Ginibre word expectation with controlled error. Equal-length blocks give the exact product; mildly super-Heisenberg clocks exhibit forced negative compensation in the remaining signed sector. Arbitrary free gaps are summed coherently into the native signed-difference trace profile. This does not evaluate the full spectral statistics or Sine₂. Independent 2026-12-27 review: Colored Ginibre transfer for logarithmic selected block sectors, not whole trace.",
+      "path": "formalization/Bgs/NativeGinibreMatchingGuard.lean",
+      "old_sha256": "26d9833b0cf14848b99063d8908480da8294d76034f9ab7e717e33b5bd36f138",
+      "new_sha256": "622611cde6bdc647de8774677a4e01c3858b649f1da800f703c31902c091133e",
+      "named_exact_statements": [
+        {
+          "name": "Bgs.NativeGinibreMatchingGuard.wickSmallTable",
+          "statement": ": (List.range 5).all (fun h => (List.range 7).all (fun n =>\n    decide (wick h (n+1) = productValue h (n+1)))) = true ",
+          "statement_sha256": "ff4fc304487cbbdff5c3fadfc1355c76a31068c1010083df9f98a0689fc70191"
+        },
+        {
+          "name": "Bgs.NativeGinibreMatchingGuard.pairingCountTable",
+          "statement": ": (List.range 6).map (fun h => (pairs h (List.range (2*h))).length)\n    = [1,1,3,15,105,945] ",
+          "statement_sha256": "0f0e417a6c02e77734d8afeb56aa9f5278fe2cc668bc08f0c943b0496e88abf1"
+        }
+      ],
+      "actual_compiler_command": "lean -t 0 candidates/NativeGinibreMatchingGuardAllKernel.lean",
+      "actual_compiler_exit": 0,
+      "log_sha256": "d3782e4e9418594a9be7af0061912b0914a556a1c846f29b0239aeb9ac30a5ff",
+      "scope": "exact unchanged finite arithmetic table examples, named and kernel-decided, no analytic theorem scope promotion"
+    },
+    {
+      "id": "BGS-TRACE-665",
+      "source": "mathematics/fixed-map/physical_native_raw_multiset_moments.md",
+      "source_sha256": "3fd8b9e57c5423d61d0b6555ba4cfdbff8836180490df218df57777ca17c94f4",
+      "claim_entry_sha256": "ee100b3a67144059ea35e1ac1d9f168e23052b92e125e08af30b45a1c902acdd",
+      "boundary": "Native unweighted original Heisenberg-clock traces. Multiset matching at every date allows changing pairings and collisions and has a universal selected subtotal, with relative vanishing error at r^3 log N=o(N); a fixed small fraction of mismatches may be included at fixed order. The estimate does not evaluate the complementary signed sum or Sine₂. The flat-kernel Fourier comparison is abstract and not a native counterexample. Genuine switching, when no single pairing suffices, has vanishing signed subtotal. Independent 2026-12-27 review: Native multiset-matched sectors verified; comparator M9 wording corrected for selected clocks m=4 mod12 and dimensions n divisible by3; scalar m divisible3 return n².",
+      "path": "formalization/Bgs/NativeMultisetSectorGuard.lean",
+      "old_sha256": "b243caddbba4253c37cbf7b08f837c58bb147c0e91fe05bb5e0eddb8356b5207",
+      "new_sha256": "f8ddb1327853762ae65da18568e89157d341ac6cb52c540ed348f70cfd077a8f",
+      "named_exact_statements": [
+        {
+          "name": "Bgs.NativeMultisetSector.fixedRotationCountTable",
+          "statement": ": ((List.range 35).map (fun n => decide (count_fixed (n+1)=Nat.gcd (n+1) 3))).all id = true ",
+          "statement_sha256": "78c58eef9cf0f75d0e40f406a9104ed1f36f841a56cf2064eacf0a425dcc499b"
+        }
+      ],
+      "actual_compiler_command": "lean -t 0 candidates/NativeMultisetSectorGuardKernel.lean",
+      "actual_compiler_exit": 0,
+      "log_sha256": "0c69cd795f0819ad49e7195e5a50c426dde1418423767aa6ab09141206605544",
+      "scope": "exact unchanged finite arithmetic table examples, named and kernel-decided, no analytic theorem scope promotion"
+    }
+  ]
+}

@@ -109,6 +109,56 @@ def verify_historical(root: Path, history: dict, commit: str, output: Path | Non
     return verify_data(root, receipt, lambda rel: io.BytesIO(git('show', commit + ':' + rel)), output)
 
 
+def record_historical(root: Path, history: dict, commit: str, label: str) -> dict:
+    """Return a verified extended index; never remove current artifact files."""
+    root = root.resolve()
+    rows = validate_history_index(history)
+    if not isinstance(commit, str) or re.fullmatch(r'[0-9a-f]{40}', commit) is None:
+        raise ValueError('recording requires a complete immutable Git commit SHA')
+    if not isinstance(label, str) or not label.strip():
+        raise ValueError('nonempty historical label required')
+    if any(row['commit'] == commit for row in rows):
+        raise ValueError('snapshot already indexed')
+    def git(*args):
+        try:
+            return subprocess.check_output(['git', '-C', str(root), *args], stderr=subprocess.PIPE)
+        except subprocess.CalledProcessError as e:
+            raise ValueError('cannot verify archived Git history') from e
+    git('merge-base', '--is-ancestor', history['verified_public_branch_baseline'], commit)
+    # The current active receipt and bytes must match the immutable candidate
+    # before it is added to the archive. This is not a deletion operation.
+    raw = git('show', commit + ':manuscript/current_snapshot.json')
+    if raw != (root / 'manuscript/current_snapshot.json').read_bytes():
+        raise ValueError('historical candidate does not match the current receipt')
+    receipt = json.loads(raw)
+    if receipt.get('status') != 'PASS' or type(receipt.get('page_count')) is not int or receipt['page_count'] <= 0:
+        raise ValueError('candidate has no valid successful typesetting receipt')
+    verify_parts(root, receipt)
+    row = dict(label=label.strip(), commit=commit,
+               tree=git('rev-parse', commit + '^{tree}').decode().strip(),
+               snapshot_receipt_sha256=hashlib.sha256(raw).hexdigest(),
+               page_count=receipt['page_count'], pdf_bytes=receipt['pdf_bytes'],
+               pdf_sha256=receipt['pdf_sha256'], parts=receipt['pdf_parts'])
+    updated = dict(history, verified_public_branch_baseline=commit, snapshots=[*rows, row])
+    for historical in updated['snapshots']:
+        verify_historical(root, updated, historical['commit'])
+    return updated
+
+
+def replace_index(path: Path, updated: dict) -> None:
+    data = (json.dumps(updated, indent=2, ensure_ascii=False) + '\n').encode()
+    tmp = None
+    try:
+        with tempfile.NamedTemporaryFile(dir=path.parent, prefix='.history-', delete=False) as f:
+            tmp = Path(f.name)
+            f.write(data)
+        os.replace(tmp, path)
+        tmp = None
+    finally:
+        if tmp is not None:
+            tmp.unlink(missing_ok=True)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[2])
@@ -116,14 +166,24 @@ def main():
     p.add_argument('--historical', metavar='COMMIT', help='Reconstruct an indexed immutable historical snapshot')
     p.add_argument('--list-history', action='store_true', help='List historical snapshots without reconstructing them')
     p.add_argument('--check-history', action='store_true', help='Verify every indexed historical PDF from Git bytes')
+    p.add_argument('--record-historical', metavar='COMMIT', help='Append the exact current snapshot at an already verified durable public commit; no deletions')
+    p.add_argument('--label', help='Human-readable label for --record-historical')
     a = p.parse_args()
-    if sum(bool(x) for x in (a.historical, a.list_history, a.check_history)) > 1:
+    if sum(bool(x) for x in (a.historical, a.list_history, a.check_history, a.record_historical)) > 1:
         p.error('choose one historical operation')
-    if (a.list_history or a.check_history) and a.output:
+    if (a.list_history or a.check_history or a.record_historical) and a.output:
         p.error('--output requires a single snapshot')
-    if a.list_history or a.check_history or a.historical:
-        history = json.loads((a.root / 'manuscript/artifact_history.json').read_text())
+    if bool(a.label) != bool(a.record_historical):
+        p.error('--label is required only with --record-historical')
+    if a.list_history or a.check_history or a.historical or a.record_historical:
+        index_path = a.root / 'manuscript/artifact_history.json'
+        history = json.loads(index_path.read_text())
         validate_history_index(history)
+        if a.record_historical:
+            updated = record_historical(a.root, history, a.record_historical, a.label)
+            replace_index(index_path, updated)
+            print('PASS recorded historical snapshot ' + a.record_historical)
+            return
         if a.list_history:
             print(json.dumps(history, indent=2, ensure_ascii=False)); return
         if a.check_history:

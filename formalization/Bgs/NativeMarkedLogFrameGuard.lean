@@ -1,4 +1,5 @@
 import Lean
+import Mathlib.Tactic.NormNum
 
 /-! BGS-TRACE-749: cleared phase identities and scalar margins only.
 No formalization of the invariant line, packet estimates, spectral
@@ -38,7 +39,7 @@ theorem radicalMargins :
     (201/20 : Rat)^2 > 101 ∧
     ((200 : Rat)+80*(201/20))/4000 = 251/1000 ∧
     (lo-3)^2 < 8 ∧ 8 < (hi-3)^2 ∧ hi^2+1 < 35 := by
-  native_decide
+  norm_num [lo, hi, err]
 
 theorem geometricMargins :
     (441/10 : Rat) + err 2 < 65 ∧ (3087/10 : Rat) + err 3 < 500 ∧
@@ -46,7 +47,7 @@ theorem geometricMargins :
     500/(lo^3-1) + 500/(lo-1) < 107 ∧
     err 2 + 65/(lo^2-1) < 224/10 ∧
     err 3 + 500/(lo^3-1) < 186 := by
-  native_decide
+  norm_num [lo, hi, err]
 
 -- Worst first lag and the sine lower bound 3/4 on the 0.65 cosine strip.
 theorem translatedMargins :
@@ -55,7 +56,7 @@ theorem translatedMargins :
     (244/10 : Rat) + 70/25 + 1 < (441/10)*(65/100) ∧
     (65/100 : Rat)^2 + (3/4)^2 < 1 ∧
     ((3087/10)*(3/4)-189)/hi-1 > 6 := by
-  native_decide
+  norm_num [lo, hi, err]
 
 -- Compare exponential bases first using e > 5/2, then the exponents
 -- from the small boxes, mesh thickening, packet overlap and frame size.
@@ -67,7 +68,7 @@ theorem frameMargins :
     (7/20 : Rat)-1/2+(2/250)*3 < -(1/10) ∧
     2*(4/100 : Rat) < 1/12 ∧ (1/12 : Rat) < 1/10 ∧
     (1/12 : Rat)+2/250 < 1 := by
-  native_decide
+  norm_num [lo, hi, err]
 
 -- K=k+1 marks, J=j+1 lags: diagonal, equal-lag others, different lags.
 theorem gramRowCount (k j : Nat) :
@@ -80,5 +81,10 @@ theorem halfWeight (L d : Nat) (hd : d < L) :
 -- Scalar normalization from N^{-2}, row sum N(1+L/J), cost N/J.
 theorem schurNormalization (N L J : Rat) (hN : N ≠ 0) (hJ : J ≠ 0) :
     (1/N^2) * (N*(1+L/J)) * (N/J) = (J+L)/J^2 := by grind
+
+#print axioms radicalMargins
+#print axioms geometricMargins
+#print axioms translatedMargins
+#print axioms frameMargins
 
 end Bgs.NativeMarkedLogFrameGuard

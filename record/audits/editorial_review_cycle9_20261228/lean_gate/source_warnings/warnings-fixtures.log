@@ -1,0 +1,21 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+info: warningGateFixture: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/3] Built Bgs (15s)
+Build completed successfully (3 jobs).
+good rc=0
+info: warningGateFixture: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+⚠ [2/3] Building Bgs (8.6s)
+trace: .> LEAN_PATH=/workspace/shared/bgs-editor-lean-cycle9/warnings-fixtures/bad/.lake/build/lib/lean /workspace/shared/bgs-lean-toolchain-4331/lean-4.33.1-linux/bin/lean /workspace/shared/bgs-editor-lean-cycle9/warnings-fixtures/bad/Bgs.lean -o /workspace/shared/bgs-editor-lean-cycle9/warnings-fixtures/bad/.lake/build/lib/lean/Bgs.olean -i /workspace/shared/bgs-editor-lean-cycle9/warnings-fixtures/bad/.lake/build/lib/lean/Bgs.ilean -c /workspace/shared/bgs-editor-lean-cycle9/warnings-fixtures/bad/.lake/build/ir/Bgs.c --setup /workspace/shared/bgs-editor-lean-cycle9/warnings-fixtures/bad/.lake/build/ir/Bgs.setup.json --json
+warning: Bgs.lean:1:0: declaration uses `sorry`
+Some required targets logged failures:
+- Bgs
+error: build failed
+bad rc=1
+info: warningGateFixture: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/3] Built Bgs (416ms)
+Build completed successfully (3 jobs).
+suppressed rc=0

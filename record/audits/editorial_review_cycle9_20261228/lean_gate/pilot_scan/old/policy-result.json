@@ -1,0 +1,667 @@
+{
+  "schema": "bgs-environment-axiom-policy-result-v1",
+  "scope": "environment declarations and transitive axiom footprint, not theorem-equivalence or proof of BGS",
+  "head": "subset_fixture",
+  "tree": "subset_fixture",
+  "closure_sha256": "subset_fixture",
+  "declarations": 21,
+  "module_count": 2,
+  "module_declaration_counts": {
+    "Bgs.NativeQuadraticQuarticGuard": 21
+  },
+  "axiom_edge_counts": {
+    "native_trust_pending_review": 12,
+    "ordinary": 8,
+    "no_axioms": 5
+  },
+  "status": "PENDING_REVIEW",
+  "hard_failures": [],
+  "pending_review": [
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_l1._native.native_decide.ax_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_l1",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_l1._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_l1",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_horner._native.native_decide.ax_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_horner",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_horner._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_horner",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_horner",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_horner"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_horner._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_horner",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_l1._native.native_decide.ax_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_l1",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_l1._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_l1",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_exact._native.native_decide.ax_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_exact",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_exact._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_exact",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_exact._native.native_decide.ax_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_exact",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_exact._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_exact",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_exact",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_exact"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_exact._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_exact",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_l1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_l1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_l1._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_l1",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_exact",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_exact"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_exact._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_exact",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_horner._native.native_decide.ax_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_horner",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_horner._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_horner",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_l1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_l1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_l1._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_l1",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_horner",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_horner"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_horner._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_horner",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    }
+  ],
+  "events": [
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_l1._native.native_decide.ax_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_l1",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_l1._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_l1",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_horner._native.native_decide.ax_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_horner",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_horner._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_horner",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_horner",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_horner"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_horner._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_horner",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_l1._native.native_decide.ax_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_l1",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_l1._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_l1",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.integer_carry_identity._proof_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "integer_carry_identity",
+        "_proof_1_1"
+      ],
+      "axiom_name": "propext",
+      "axiom_module": "Init.Core",
+      "axiom_key": [
+        "propext"
+      ],
+      "class": "ordinary"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.integer_carry_identity._proof_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "integer_carry_identity",
+        "_proof_1_1"
+      ],
+      "axiom_name": "Quot.sound",
+      "axiom_module": "Init.Core",
+      "axiom_key": [
+        "Quot",
+        "sound"
+      ],
+      "class": "ordinary"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_exact._native.native_decide.ax_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_exact",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_exact._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_exact",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.integer_carry_margin",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "integer_carry_margin"
+      ],
+      "axiom_name": "propext",
+      "axiom_module": "Init.Core",
+      "axiom_key": [
+        "propext"
+      ],
+      "class": "ordinary"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.integer_carry_margin",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "integer_carry_margin"
+      ],
+      "axiom_name": "Quot.sound",
+      "axiom_module": "Init.Core",
+      "axiom_key": [
+        "Quot",
+        "sound"
+      ],
+      "class": "ordinary"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_exact._native.native_decide.ax_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_exact",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_exact._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_exact",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.integer_carry_identity",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "integer_carry_identity"
+      ],
+      "axiom_name": "propext",
+      "axiom_module": "Init.Core",
+      "axiom_key": [
+        "propext"
+      ],
+      "class": "ordinary"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.integer_carry_identity",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "integer_carry_identity"
+      ],
+      "axiom_name": "Quot.sound",
+      "axiom_module": "Init.Core",
+      "axiom_key": [
+        "Quot",
+        "sound"
+      ],
+      "class": "ordinary"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_exact",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_exact"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_exact._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_exact",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_l1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_l1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_l1._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_l1",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_exact",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_exact"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_exact._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_exact",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_horner._native.native_decide.ax_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_horner",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_two_horner._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_two_horner",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_l1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_l1"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_l1._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_l1",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.integer_carry_margin._proof_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "integer_carry_margin",
+        "_proof_1_1"
+      ],
+      "axiom_name": "propext",
+      "axiom_module": "Init.Core",
+      "axiom_key": [
+        "propext"
+      ],
+      "class": "ordinary"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.integer_carry_margin._proof_1_1",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "integer_carry_margin",
+        "_proof_1_1"
+      ],
+      "axiom_name": "Quot.sound",
+      "axiom_module": "Init.Core",
+      "axiom_key": [
+        "Quot",
+        "sound"
+      ],
+      "class": "ordinary"
+    },
+    {
+      "decl_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_horner",
+      "decl_module": "Bgs.NativeQuadraticQuarticGuard",
+      "decl_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_horner"
+      ],
+      "axiom_name": "Bgs.NativeQuadraticQuarticGuard.filter_poly_one_horner._native.native_decide.ax_1_1",
+      "axiom_module": "Bgs.NativeQuadraticQuarticGuard",
+      "axiom_key": [
+        "Bgs",
+        "NativeQuadraticQuarticGuard",
+        "filter_poly_one_horner",
+        "_native",
+        "native_decide",
+        "ax_1_1"
+      ],
+      "class": "native_trust_pending_review"
+    }
+  ]
+}

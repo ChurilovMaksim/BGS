@@ -13,12 +13,12 @@ The full current PDF is stored as verified exact byte parts because the Git conn
 
 Reconstruct the identical PDF with `python computations/maintenance/manuscript_pdf_parts.py --output BGS_unified_current.pdf` from the repository root.
 
-- [BGS_unified.pdf.part01](artifacts/20261228_editorial_cycle8/BGS_unified.pdf.part01) — 9500000 bytes.
-- [BGS_unified.pdf.part02](artifacts/20261228_editorial_cycle8/BGS_unified.pdf.part02) — 9468685 bytes.
+- [BGS_unified.pdf.part01](artifacts/20261228_editorial_cycle9/BGS_unified.pdf.part01) — 9500000 bytes.
+- [BGS_unified.pdf.part02](artifacts/20261228_editorial_cycle9/BGS_unified.pdf.part02) — 9479797 bytes.
 
-**3214 pages**; verified typesetting build on 2026-12-28 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
+**3215 pages**; verified typesetting build on 2026-12-28 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
 
-SHA-256: `a268bbe6e0d39c01fc9a7b010d583b6fdf05af5530b8e075dda1de130d8ac90c`.
+SHA-256: `1f97037ebb5ed78ad473729bb8f56697429a8c72b5faa23446516487d9a479c2`.
 
 The recorded TeX input hashes match the checked-in source.
 
@@ -37,11 +37,14 @@ The dated receipts below refer to their original artifacts, not to the current P
 Only the latest living PDF's byte parts are kept in the active checkout.
 The [immutable snapshot index](artifact_history.json) identifies the prior
 PDFs by full Git commits and exact byte hashes; the original receipts and
-all parts remain recoverable from Git history. A shallow clone may need to
-fetch the listed commit. To reconstruct a dated PDF, without changing your
+all parts remain recoverable from Git history. The dedicated
+`archive/manuscript-pdf-history` branch preserves these commits even if a
+working branch is removed after integration. In a clone of this repository,
+fetch that branch (use `--unshallow` if necessary) before verification. To reconstruct a dated PDF, without changing your
 checkout or overwriting any manuscript source, use:
 
 ```sh
+git fetch origin archive/manuscript-pdf-history
 python computations/maintenance/manuscript_pdf_parts.py --list-history
 python computations/maintenance/manuscript_pdf_parts.py --historical COMMIT --output BGS_historical.pdf
 python computations/maintenance/manuscript_pdf_parts.py --check-history
@@ -55,6 +58,14 @@ python computations/maintenance/manuscript_pdf_parts.py --check-history
 | Editorial cycle 5 | 3211 | [GitHub: dff7d777ea](https://github.com/ChurilovMaksim/BGS/blob/dff7d777ea67dccc2321a131e4eda2824e0898d9/manuscript/current_snapshot.json) |
 | Editorial cycle 6 | 3213 | [GitHub: 5a5f00d2be](https://github.com/ChurilovMaksim/BGS/blob/5a5f00d2be7b18657c29c823f2ba27ffdbf480cb/manuscript/current_snapshot.json) |
 | Editorial cycle 7 | 3213 | [GitHub: 8032e4f091](https://github.com/ChurilovMaksim/BGS/blob/8032e4f0914327e899f6d11f877c5002f508258b/manuscript/current_snapshot.json) |
+| Editorial cycle 8 | 3214 | [GitHub: 47035c43f7](https://github.com/ChurilovMaksim/BGS/blob/47035c43f70862bf280f7f3a7c0b776f3b8a012a/manuscript/current_snapshot.json) |
+
+For maintainers: fast-forward the archive branch to the verified published
+commit holding the old current PDF, then fetch it and run
+`--record-historical FULL_COMMIT --label LABEL` while that exact PDF is still
+current. This validates every old snapshot and records the new one atomically,
+without removing any files. Remove old parts only after the new typesetting
+receipt and exact current PDF have independently passed verification.
 
 
 ## 20 December 2026: native return statistics and finite spectral masks
