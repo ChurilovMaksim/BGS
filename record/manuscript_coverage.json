@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "8fbb78a64153b6249cd1ee00fb6be243ffdb81be5ff3340de7433bd20571b3a1",
+  "registry_sha256": "eb87ea3baadadc836955444a3386c2846ec8e6fb382bb22132bb8616aa76eee4",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -130,15 +130,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2046,
-    "claim_sources": 1805,
-    "claims_with_prose_locator": 1905,
+    "claims": 2052,
+    "claim_sources": 1811,
+    "claims_with_prose_locator": 1911,
     "claims_with_primary_source_breadcrumb": 743,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2041,
+    "claims_with_either_locator": 2047,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2502,
-    "topic_paths_without_direct_registered_claim": 708
+    "maintained_topic_paths": 2516,
+    "topic_paths_without_direct_registered_claim": 716
   },
   "claims": [
     {
@@ -92952,6 +92952,278 @@
       ],
       "registered_boundary": "For the stated logarithmically blurred full raw observation, every exact force fibre has at most one unresolved offset, and the zero-force observable reduces to the positive physical diagonal up to the stated error. Per-force bounds cannot be summed over exponentially many forces without additional control.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2110",
+      "state": "proved",
+      "title": "The full liftable force transfer retains the physical pair-gap spectrum in four deck sectors",
+      "source": "mathematics/fixed-map/registration_trace_2110.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 136363
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-484",
+        "BGS-TRACE-2105",
+        "BGS-TRACE-2066"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_6/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/audit/review-liftable-force-monodromy.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/primitive/independent_complete_liftable_deck_spectrum_review.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/2110_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_full_liftable_force_monodromy.py",
+        "computations/verification/verify_liftable_force_monodromy_independent.py",
+        "computations/verification/verify_independent_liftable_deck_spectral_gauge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeLiftableForceMonodromyFinite.lean"
+      ],
+      "registered_boundary": "For the complete clean-and-liftable transfer, the slow spectrum consists up to exponential error of three positive copies and one negative copy of the physical pair-gap multiset. The rooted trace has an exact deck normalization. This does not evaluate the pair gaps or the canonical limit.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2111",
+      "state": "proved",
+      "title": "An exact two-hole secant resummation for the complete canonical observable",
+      "source": "mathematics/fixed-map/registration_trace_2111.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 136398
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1354",
+        "BGS-TRACE-1474",
+        "BGS-TRACE-2066"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_6/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/audit/review-canonical-two-hole-secants.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/coherent/independent_complete_canonical_two_hole_secant_review.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/2111_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_canonical_two_hole_secant.py",
+        "computations/verification/verify_canonical_two_hole_secant_independent.py",
+        "computations/verification/verify_independent_two_hole_secant.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCanonicalTwoHoleSecantsFinite.lean"
+      ],
+      "registered_boundary": "The two-hole alternant and cross-clock secant formulas give simultaneous algebraic noncancellation of complete separation blocks modulo the stated lower-bidegree readouts. They give no Archimedean lower bound or asymptotic value of the signed canonical observable.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2112",
+      "state": "proved",
+      "title": "The all-winding stationary-root representation and its cyclic diagonal",
+      "source": "mathematics/fixed-map/registration_trace_2112.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 136443
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2106",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1221"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_6/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/coherent/independent_all_winding_continuum_root_review.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/audit/review-all-winding-continuum-root-diagonal.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/2112_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_winding_stationary_amplitudes.py",
+        "computations/verification/verify_all_winding_continuum_root_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllWindingPoissonFinite.lean"
+      ],
+      "registered_boundary": "Uniformly across all compatible characters the two full sector transforms differ by O_A(N^-A), with square-sum control for the coefficient errors. Same-orbit cyclic pairs contribute m+O_A(N^-A); the required distinct-orbit contribution -4/3 is not evaluated. No per-root relative estimate or BGS limit is claimed.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2113",
+      "state": "proved",
+      "title": "Positive Weyl readouts of the full pin, critical bias and the spectral diagonal",
+      "source": "mathematics/fixed-map/registration_trace_2113.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 136499
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 136536
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1064",
+        "BGS-TRACE-1121"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_6/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/audit/review-positive-weyl-frame-full-pin.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/audit/review-critical-frame-spectral-diagonal-escape.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/2113_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_positive_weyl_full_pin_frame.py",
+        "computations/verification/verify_positive_weyl_frame_independent.py",
+        "computations/verification/verify_critical_frame_spectral_measure.py",
+        "computations/verification/verify_critical_frame_spectral_measure_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/PositiveWeylPinFrameFinite.lean",
+        "formalization/Bgs/CriticalWeylSpectralDiagonalFinite.lean"
+      ],
+      "registered_boundary": "At even critical size the positive measurement has calibrated expected excess 8/3; in the supercritical regime it reads the whole pin to absolute o(1). The companion evaluates the i=j spectral diagonal (including 16/3 at even critical rank), not the full measured value or the unmeasured native pin.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2114",
+      "state": "proved",
+      "title": "Unbiased subcritical Weyl readout and a polynomially conditioned conic endpoint",
+      "source": "mathematics/fixed-map/registration_trace_2114.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 136575
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 136617
+        },
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 136653
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1506",
+        "BGS-TRACE-1509",
+        "BGS-TRACE-2107",
+        "BGS-TRACE-2113"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_6/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/inverse/subcritical_weyl_unbiased_readout_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/coherent/independent_subcritical_and_endpoint_weyl_readout_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/inverse/strict_subcritical_and_conic_public_replay_binding.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/inverse/polynomial_conic_operator_endpoint_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/audit/review-polynomial-conic-endpoint-readout.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/2114_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/canonical_append_layout.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/prior_inputs/subcritical_weyl_readout_prior_inputs.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_subcritical_weyl_readout.py",
+        "computations/verification/verify_full_unbiased_sampling_and_conic_endpoint_independent.py",
+        "computations/verification/verify_native_polynomial_conic_endpoint.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSubcriticalWeylReadoutFinite.lean",
+        "formalization/Bgs/NativePolynomialConicEndpointFinite.lean"
+      ],
+      "registered_boundary": "Fresh, clock-dependent Weyl tags give an unbiased readout of the unknown full pin with subcritical control. At the endpoint the explicit one-step conic metric yields convergence in probability for order N/log N tags per clock, not a rate or almost-sure endpoint, nor the value of the original pin.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2115",
+      "state": "proved",
+      "title": "Extensive long singly-unmatched time on both shores of the literal W6 residual",
+      "source": "mathematics/fixed-map/registration_trace_2115.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/fixed_map_frontier.tex",
+          "line": 136669
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1210",
+        "BGS-TRACE-1212",
+        "BGS-TRACE-1217",
+        "BGS-TRACE-1221",
+        "BGS-TRACE-1249"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_6/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/audit/review-two-shore-extensive-singleton-wedge.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/reviews/coherent/independent_extensive_singleton_w6_wedge_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_6/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/2115_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_6/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_extensive_singleton_w6_wedges.py",
+        "computations/verification/verify_two_shore_histogram_wedge_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeTwoShoreExtensiveSingletonFinite.lean"
+      ],
+      "registered_boundary": "After primitive identities are aggregated by their full signed period/excess histogram, the large two-shore deficit has exponentially small total coefficient mass. Each shore of the surviving canonical band requires extensive long singly-unmatched time. Common repetitions and the extensive-singleton interference are not evaluated; no pointwise or Sine2 law is inferred.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -97989,6 +98261,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_all_winding_poisson_stationary_roots_and_cyclic_diagonal.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_amenable_jet_strong_norm_limit.md",
       "topics": [
         "fixed-map"
@@ -98746,6 +99025,13 @@
     },
     {
       "source": "mathematics/fixed-map/native_common_mark_critical_perturbation_metric.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_complete_canonical_two_hole_secant_resummation.md",
       "topics": [
         "fixed-map"
       ],
@@ -101374,6 +101660,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_liftable_force_monodromy_peripheral_spectrum.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_linear_memory_local_cylinder_trace_and_full_word_barrier.md",
       "topics": [
         "fixed-map"
@@ -102250,6 +102543,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1096"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_polynomial_conditioned_cone_and_endpoint_pin_readout.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_polynomial_date_arithmetic_energy_mixing.md",
@@ -103699,6 +103999,13 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_subcritical_unbiased_weyl_readout_of_whole_pin.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_subheisenberg_block_inertia_local_law.md",
       "topics": [
         "fixed-map"
@@ -104000,6 +104307,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-1914"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_two_shore_extensive_singleton_w6_wedge_deletion.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_two_shore_local_character_coherence_rigidity.md",
@@ -105242,6 +105556,13 @@
     },
     {
       "source": "mathematics/fixed-map/physical_coordinate_unweighted_one_anchor_20261204.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/physical_critical_frame_full_spectral_diagonal_and_escaping_pair_measure.md",
       "topics": [
         "fixed-map"
       ],
@@ -111113,6 +111434,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/physical_positive_weyl_frame_full_pin_and_critical_bias.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/physical_primitive_diagonal_phase_modulus_joint_20261208.md",
       "topics": [
         "fixed-map"
@@ -112175,6 +112503,60 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2109"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2110.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2110"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2111.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2111"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2112.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2112"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2113.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2113"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2114.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2114"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2115.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2115"
       ]
     },
     {

@@ -1,0 +1,17 @@
+{
+  "name": "entire-maintenance-suite",
+  "status": "PASS",
+  "exit": 0,
+  "seconds": 1765.4,
+  "output_sha256": "57d4d1d4ff9249f321b956d01324404bbeace2e8b4e533988cfcb5d9389db8ae",
+  "args": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "computations/maintenance/tests",
+    "-q"
+  ],
+  "tree": "dbceabe0e7628bcd1814579518b602077ac52a6b"
+}

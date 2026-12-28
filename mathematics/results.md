@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+Six results concern the original unmarked quantum operator: the liftable gap transfer, canonical two-hole resummation, full-winding stationary diagonal, positive and unbiased Weyl measurements, and the two-shore extensive-singleton residual. The complete stationary orbit interference and the literal signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Five results concern the original unmarked fixed operator: the full hard-clean pair-gap spectrum, globally compensated nonstationary defect patterns and a periodic-root action representation, the polynomial force floor, complete nonlinear-calendar fibres, and the zero-force raw record. The stationary distinct-root interaction and the remaining high-complexity signed contribution are not evaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Eight reviewed rows preserve actual finite native color comparisons, sector-specific signed physical records, structural comparison examples and explicitly marked analytic fields. The finite n=33 native separation, selected signed totals and common-gauge fields do not evaluate the original unmarked asymptotic. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
@@ -1263,7 +1265,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2046 registered claims: 1975 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2052 registered claims: 1981 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1430,7 +1432,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1936 claims)
+### TRACE family (1942 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3370,5 +3372,11 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2107` | **PROVED** | A polynomial force floor for the unmarked native pin, strengthened through nine physical height levels |
 | `BGS-TRACE-2108` | **PROVED** | Adaptive polynomial force calendars with logarithmically many misses on complete native force fibres |
 | `BGS-TRACE-2109` | **PROVED** | The zero-force native record reduces to the diagonal, with at most one unresolved offset per exact force |
+| `BGS-TRACE-2110` | **PROVED** | The full liftable force transfer retains the physical pair-gap spectrum in four deck sectors |
+| `BGS-TRACE-2111` | **PROVED** | An exact two-hole secant resummation for the complete canonical observable |
+| `BGS-TRACE-2112` | **PROVED** | The all-winding stationary-root representation and its cyclic diagonal |
+| `BGS-TRACE-2113` | **PROVED** | Positive Weyl readouts of the full pin, critical bias and the spectral diagonal |
+| `BGS-TRACE-2114` | **PROVED** | Unbiased subcritical Weyl readout and a polynomially conditioned conic endpoint |
+| `BGS-TRACE-2115` | **PROVED** | Extensive long singly-unmatched time on both shores of the literal W6 residual |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

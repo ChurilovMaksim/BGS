@@ -1,0 +1,224 @@
+{
+  "claim": "BGS-TRACE-2113",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "At even critical size the positive measurement has calibrated expected excess 8/3; in the supercritical regime it reads the whole pin to absolute o(1). The companion evaluates the i=j spectral diagonal (including 16/3 at even critical rank), not the full measured value or the unmeasured native pin.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/physical_positive_weyl_frame_full_pin_and_critical_bias.md",
+      "sha256": "892b74f2e4f5dafd2c23979fd3acd605d5e241f090d34ddc37458ee3044dfa0f"
+    },
+    {
+      "path": "mathematics/fixed-map/physical_critical_frame_full_spectral_diagonal_and_escaping_pair_measure.md",
+      "sha256": "597bfc0825d4c004f69877d6cb4f7239b4bb17ea3b25e59e75671d3870ddafa7"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_positive_weyl_full_pin_frame.py",
+      "sha256": "af84d1685c37b44cb74cfaaeb3df85ffcd64ba396e16c7e3c7f99911d8adc205",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: exact primitive shell tests 75 ; direct Weyl/operator orientation tests 2716 ; independent Zak coset contractions 36 ; identity/DC, low-torsion, primitive controls kept\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "497b0dfc87fb50770c6ac039558faa61e526a806aa8d7d3e348f5b1482c357f4",
+          "output_bytes": 175
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "497b0dfc87fb50770c6ac039558faa61e526a806aa8d7d3e348f5b1482c357f4",
+          "output_bytes": 175
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "497b0dfc87fb50770c6ac039558faa61e526a806aa8d7d3e348f5b1482c357f4",
+          "output_bytes": 175
+        },
+        {
+          "mode": "env-1",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "497b0dfc87fb50770c6ac039558faa61e526a806aa8d7d3e348f5b1482c357f4",
+          "output_bytes": 175
+        },
+        {
+          "mode": "env-2",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "497b0dfc87fb50770c6ac039558faa61e526a806aa8d7d3e348f5b1482c357f4",
+          "output_bytes": 175
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_positive_weyl_frame_independent.py",
+      "sha256": "49bb2d1f5107e9fc4e4628914fd870c01c7e2458cc0c96cb3ac5e807f9f12c43",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS exact finite SL2 orbit and primitive-order averages (5, 29) ; independent true matrix mask/coset/Bessel identities (30, 27, 189)\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "2a618f854b588c3c6fedf289d86de17e5d21f6d6f9b457cec1b4ff6899ce8ca2",
+          "output_bytes": 134
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "2a618f854b588c3c6fedf289d86de17e5d21f6d6f9b457cec1b4ff6899ce8ca2",
+          "output_bytes": 134
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "2a618f854b588c3c6fedf289d86de17e5d21f6d6f9b457cec1b4ff6899ce8ca2",
+          "output_bytes": 134
+        },
+        {
+          "mode": "env-1",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "2a618f854b588c3c6fedf289d86de17e5d21f6d6f9b457cec1b4ff6899ce8ca2",
+          "output_bytes": 134
+        },
+        {
+          "mode": "env-2",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "2a618f854b588c3c6fedf289d86de17e5d21f6d6f9b457cec1b4ff6899ce8ca2",
+          "output_bytes": 134
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/PositiveWeylPinFrameFinite.lean",
+      "sha256": "74b3173b4cde8260b22de629ca24ea0b841279552a03ef413499903a88ebfb4f",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 181824,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "computations/verification/verify_critical_frame_spectral_measure.py",
+      "sha256": "7c29fb6a0a9518a44dcff59f2ae9e445511d3b5db17c1e6bfdd09e69dc02c35f",
+      "local_module_sha256": {
+        "computations/verification/verify_positive_weyl_full_pin_frame.py": "af84d1685c37b44cb74cfaaeb3df85ffcd64ba396e16c7e3c7f99911d8adc205"
+      },
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: independent CP/normalized-Weyl/actual spectral-block identities in 4470 matrix slots, 150 wrapped pair windows, noncommutative K above Planck, parity and physical U41 guards\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "bc93c4a143d7a98d7b4d420069b69cb0efa18bd33fe91e6f35c97857081556f1",
+          "output_bytes": 180
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "bc93c4a143d7a98d7b4d420069b69cb0efa18bd33fe91e6f35c97857081556f1",
+          "output_bytes": 180
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "bc93c4a143d7a98d7b4d420069b69cb0efa18bd33fe91e6f35c97857081556f1",
+          "output_bytes": 180
+        },
+        {
+          "mode": "env-1",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "bc93c4a143d7a98d7b4d420069b69cb0efa18bd33fe91e6f35c97857081556f1",
+          "output_bytes": 180
+        },
+        {
+          "mode": "env-2",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "bc93c4a143d7a98d7b4d420069b69cb0efa18bd33fe91e6f35c97857081556f1",
+          "output_bytes": 180
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_critical_frame_spectral_measure_independent.py",
+      "sha256": "588b5bfd540dffe92e1f48a052b1311e48151172b01d83f4aa84746904b697ba",
+      "local_module_sha256": {
+        "computations/verification/verify_positive_weyl_frame_independent.py": "49bb2d1f5107e9fc4e4628914fd870c01c7e2458cc0c96cb3ac5e807f9f12c43"
+      },
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS independent CP and spectral pair-measure cases (including noncommuting Q>L), Fourier moments and moving arc checks (4, 84, 945)\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "d6ed0b49720466b260fd5228bc7bbac88b4180804dd5bfd15f765270d1fee6a7",
+          "output_bytes": 133
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "d6ed0b49720466b260fd5228bc7bbac88b4180804dd5bfd15f765270d1fee6a7",
+          "output_bytes": 133
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "d6ed0b49720466b260fd5228bc7bbac88b4180804dd5bfd15f765270d1fee6a7",
+          "output_bytes": 133
+        },
+        {
+          "mode": "env-1",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "d6ed0b49720466b260fd5228bc7bbac88b4180804dd5bfd15f765270d1fee6a7",
+          "output_bytes": 133
+        },
+        {
+          "mode": "env-2",
+          "status": "EXPLICIT_CHECKS_PASS",
+          "exit": 0,
+          "stdout_sha256": "d6ed0b49720466b260fd5228bc7bbac88b4180804dd5bfd15f765270d1fee6a7",
+          "output_bytes": 133
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/CriticalWeylSpectralDiagonalFinite.lean",
+      "sha256": "4dc5dafd70688d152dfbac93040e90861bd923f5f1df7c8332e4c04934b8056d",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 92736,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
