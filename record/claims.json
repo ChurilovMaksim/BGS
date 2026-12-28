@@ -60035,6 +60035,113 @@
       "proof_dependencies": [
         "mathematics/fixed-map/resonance_width_marginal_counterexample.md"
       ]
+    },
+    {
+      "id": "BGS-TRACE-2037",
+      "title": "Seven-letter identity component and third-observer restoration; general odd resonant Jacobi block theorem",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_seven_letter_third_observer_restoration.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-005",
+        "BGS-TRACE-2023",
+        "BGS-TRACE-2029"
+      ],
+      "dependency_scope": "Native exact raw Jacobi and observation chronology, two-observer transcendental rank transfer. Character-two mixed diagonal triples separate uncut edges up to at most double fibers, second weighted stripe resolves doubles; Lie-algebra subgroup inclusion via all tensor invariants, finite determinant quotient and third flat conjugate. General block variant with specified algebraic nearest-neighbor bonds and flat Weyl covariance.",
+      "evidence": [
+        "evidence/research/dirac_eighth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2037-independent-review.md",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2037-python-replay.txt",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2037-lean-replay.txt",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2037-ResonantJacobiGeneralFinite-lean-replay.txt",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2037-verify_seven_third_chronology_numeric-replay.txt",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2037-verify_resonant_jacobi_general-replay.txt",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2037-audit_2037_seven_observer_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_seven_third_observer.py",
+        "computations/verification/verify_seven_third_chronology_numeric.py",
+        "computations/verification/verify_resonant_jacobi_general.py",
+        "computations/verification/audit_2037_seven_observer_independent.py"
+      ],
+      "boundary": "For native N=7h>7 odd and any nonzero algebraic kick, two-observer connected component exactly SU(h)^7 with finite quotient order 343 or 7; third chronological observer restores dense SU(N) for every admissible offset. N=7 remains finite, while all other odd alphabets already dense by two dates. General theorem for prescribed resonant Jacobi class with odd composite L, h>=3, nonzero algebraic three-lane coefficients and flat Weyl-covariant M: SU(h)^L and component quotient L*(L/gcd(L,h^2))^2, third restores. No dimension-uniform gap, no extrapolated original kick at L other than 7, no BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeSevenThirdObserverFinite.lean",
+        "formalization/Bgs/ResonantJacobiGeneralFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/resonant_jacobi_block_restoration_general.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2038",
+      "title": "Unconditional all-moment anticrowding of actual prepared fixed-rank open resonances in positive Planck width strips",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_prepared_open_resonance_all_moment_anticrowding.md",
+      "dependencies": [
+        "BGS-TRACE-2011",
+        "BGS-TRACE-2025",
+        "BGS-TRACE-2036"
+      ],
+      "dependency_scope": "Actual fixed-degree native pulse; deterministic matrix Schur/Jensen boundary phase flux including dark poles, positivity at compression resonance, fixed-degree Wishart moment transfer and exact normalized Gram coupling. No weak closed sine hypothesis for anticrowding.",
+      "evidence": [
+        "evidence/research/dirac_eighth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2038-independent-review.md",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2038-python-replay.txt",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2038-lean-replay.txt",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2038-audit_2038_flux_moment_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_prepared_open_resonance_anticrowding.py",
+        "computations/verification/audit_2038_flux_moment_independent.py"
+      ],
+      "boundary": "For the actual frozen short-pulse prepared opening of any fixed rank d, every fixed compact positive scaled-width strip has all local resonance-count moments uniformly integrable on the 41 tower, with limiting superexponential count tails. If marked weak resonance law holds, corresponding interior all-order factorial moments converge. No claim for width approaching zero/infinity, growing rank, unprepared aperture, actual closed weak Sine2 or canonical limit.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/PreparedOpenResonanceAnticrowdingFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2039",
+      "title": "Optimal universal polynomial degree for canonical energy estimation from short physical cross-return records",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_short_record_polynomial_degree.md",
+      "dependencies": [
+        "BGS-TRACE-2011",
+        "BGS-TRACE-2035"
+      ],
+      "dependency_scope": "Independent physical column covariance, fixed-degree native pulse first moment, explicit cyclic estimator and comparison models; well-conditioned block Krylov frame from TRACE2035 and total-order Neumann truncation with rectangular Gram preconditioning. Kong-Valiant covariance moments contextual prior only.",
+      "evidence": [
+        "evidence/research/dirac_eighth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2039-independent-review.md",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2039-python-replay.txt",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2039-lean-replay.txt",
+        "evidence/research/dirac_eighth_wave_20261228/bgs-trace-2039-verify_degree_audit-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_short_record_degree.py",
+        "computations/verification/verify_degree_audit.py"
+      ],
+      "boundary": "In uniform expectation for arbitrary passive U and independent phase probes, short cross-record polynomial degree order N/M necessary and sufficient for canonical energy, via distinct-column cycles; native independent pulses approximate expectation using only balanced degree one per distinct probe. Simple passive exact-moment indistinguishable comparators show lower bound, not native pinned hardness or high-prob lower. Well-conditioned frames deterministic degree O(N/M) total-order Neumann reconstruction approximates actual V robustly to inverse-poly block errors with polynomial noise bound. Large variance of raw cycles explicit; no evaluated native BGS value.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeShortRecordPolynomialDegreeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

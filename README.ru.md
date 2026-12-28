@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1973 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2036.**
-Доказано в заявленном объёме: 1902; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1976 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2039.**
+Доказано в заявленном объёме: 1905; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2039](mathematics/fixed-map/native_short_record_polynomial_degree.md) | Optimal universal polynomial degree for canonical energy estimation from short physical cross-return records | proved |
+| [BGS-TRACE-2038](mathematics/fixed-map/native_prepared_open_resonance_all_moment_anticrowding.md) | Unconditional all-moment anticrowding of actual prepared fixed-rank open resonances in positive Planck width strips | proved |
+| [BGS-TRACE-2037](mathematics/fixed-map/native_seven_letter_third_observer_restoration.md) | Seven-letter identity component and third-observer restoration; general odd resonant Jacobi block theorem | proved |
 | [BGS-TRACE-2036](mathematics/fixed-map/native_reversible_one_port_complex_resonance_law.md) | A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law | proved |
 | [BGS-TRACE-2035](mathematics/fixed-map/native_short_clock_phase_krylov_spectral_recovery.md) | Stable all-spectrum block Krylov recovery from logarithmic or sub-Ehrenfest clocks using physical phases or independent native closed probes | proved |
 | [BGS-TRACE-2034](mathematics/fixed-map/native_critical_jet_induced_symbol_strong_limit.md) | Critical coupling jets: induced strong operator limits with phase-space observables | proved |
@@ -141,9 +144,6 @@ $$
 | [BGS-TRACE-2026](mathematics/fixed-map/native_subheisenberg_block_inertia_local_law.md) | Sub-Heisenberg block inertia recovers arbitrary microscopic common-origin weak law | proved |
 | [BGS-TRACE-2025](mathematics/fixed-map/native_marked_sine_fixed_aperture_clark_transport.md) | Reversible marked sine transport and signed pair-excess stability at a single moving finite-aperture boundary | proved |
 | [BGS-TRACE-2024](mathematics/fixed-map/native_jet_filtration_coupling_word_phase_diagram.md) | All fixed words through the shrinking-to-fixed coupling jet hierarchy | proved |
-| [BGS-TRACE-2023](mathematics/fixed-map/native_fixed_alphabet_two_observer_density.md) | Exact native two-observer finite-alphabet SU(N) density and shared-alphabet joint Haar at fixed distinct dimensions | proved |
-| [BGS-TRACE-2022](mathematics/fixed-map/native_reversible_memory_sparse_failure_locations.md) | Heterogeneous sparse failure-location variation for actual reversible-register signed patches | proved |
-| [BGS-TRACE-2021](mathematics/fixed-map/maximal_zero_prefix_four_clock_calibration_and_gap_obstruction.md) | Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
