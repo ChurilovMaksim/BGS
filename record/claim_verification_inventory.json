@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "f62b6475a123bea3f08a9a166c42ed9271fd7c41",
+  "source_blob_sha": "e266762b72988704d79e7fdea44ee897d5a71bbd",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -77640,6 +77640,238 @@
         "partial_lean_finite_steps_only"
       ],
       "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_EIGHTH_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2040",
+      "title": "Actual all-order translation-conjugacy Hamiltonian generation, partition classification and exact-character quantum macroloss",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Actual literal map, every fixed degree: translations and their F-conjugates densely generate all Hamiltonian flows; invariant diagonal laws are mixtures of product Haar over equality partitions. On fixed signed total only balanced partitions survive. True two-time exact-character blocks have uniform positive macroloss with inverse-power remainder and strict deficit when either center is macroscopically nonzero. No broad windows, microscopic norm pairing, full canonical or BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2040-independent-review.md",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2040-python-replay.txt",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2040-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_all_degree_translation_group_rigidity.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAllDegreeTranslationGroupFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2041",
+      "title": "Exact logarithmic mixed-sign broad difference escape for every moving center by native phase circulation",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "At every nonzero algebraic kick on 41^n, n>=2, the actual broad opposite-sign difference aperture has no exact nontrivial lossless modes after O(log N) steps, for all moving offsets and every fixed k. Finite strict radius, scalar only at zero center, full proper-period fold conditional error. No uniform gap or evaluated signed residual.",
+      "evidence": [
+        "evidence/research/dirac_resume_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2041-independent-review.md",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2041-python-replay.txt",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2041-lean-replay.txt",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2041-verify_trace2041_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_broad_difference_phase_circulation.py",
+        "computations/verification/verify_trace2041_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeBroadDifferencePhaseCirculationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2042",
+      "title": "Unconditional determinantal law of genuine prepared open resonances inside a pressure disk, enhanced by the native longer trace prefix",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "True fixed-pin prepared finite-rank exterior eigenvalues converge to weighted Bergman DPP in fixed interior disk r<exp(-P/2), annealed or a.s. empirical disjoint frames from one frozen native full pulse. TRACE651 longer prefix gives larger explicit fixed radius. Sharp pressure-only adversary has diverging true pole counts beyond original radius. Neither actual Planck boundary law, unbounded count moment convergence nor BGS inferred.",
+      "evidence": [
+        "evidence/research/dirac_resume_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2042-independent-review.md",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2042-python-replay.txt",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2042-lean-replay.txt",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2042-NativeImprovedPressureRadiusFinite-lean-replay.txt",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2042-verify_improved_pressure_radius-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_pressure_disk_open_resonances.py",
+        "computations/verification/verify_improved_pressure_radius.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativePressureDiskResonanceFinite.lean",
+        "formalization/Bgs/NativeImprovedPressureRadiusFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2043",
+      "title": "Actual adjacent-offset augmented finite-alphabet quantum gap and microscopic obstruction for the original triple",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "At fixed K>=K0(r) for a fixed degree, four true common-frame observations including one actual adjacent offset give a uniform unequal-charge gap and balanced complement c_r/log² N gap, arbitrary affine residues and offsets. Remaining original triple near survivors must spread in microscopic primitive Z. No assumption fourth observer is synthesized by original chronology; not fixed-pin BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2043-independent-review.md",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2043-python-replay.txt",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2043-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_adjacent_offset_quantum_gap.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeAdjacentOffsetGapFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2044",
+      "title": "Exact unitarity-consistent phase completion obstruction with literal logarithmic prefix, determinant and physical sidebands",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "Two nonnative simple deterministic spectra exactly fit full actual logarithmic complex trace prefix and determinant, retain distinct local laws/canonical energies, satisfy all Newton identities, and admit true-root modulus-preserving phase completion on all m<=HN plus exponentially precise tested macro physical nonzero sidebands. They do not preserve full action/evolution matrix, actual algebraic orbit constraints or every character cap; no BGS counterexample.",
+      "evidence": [
+        "evidence/research/dirac_resume_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2044-independent-review.md",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2044-python-replay.txt",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2044-lean-replay.txt",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2044-verify_2044_independent_phases-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_unitarity_phase_completion.py",
+        "computations/verification/verify_2044_independent_phases.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUnitaryPhaseCompletionFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2045",
+      "title": "Joint full-tower projective spectral charge independence across arbitrary distinct tower dimensions",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "On every finite bundle of distinct tower dimensions, all joint algebraic spectral charge relations are blockwise constant, no lacunarity or degree restriction. Joint alternating-factor isolation and exact mixed-degree orbit count with sign-subgroup factor; full product for blocks with repeat entries. Late fixed-dimensional common-clock projective Haar only; no uniform onset, canonical limit, or BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2045-independent-review.md",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2045-python-replay.txt",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2045-lean-replay.txt",
+        "evidence/research/dirac_resume_wave_20261228/bgs-trace-2045-independent_2045_orbit_check-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_all_tower_joint_projective_charge_independence.py",
+        "computations/verification/independent_2045_orbit_check.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/AllTowerJointChargeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
     }
   ],
   "recovery_upgrade": {

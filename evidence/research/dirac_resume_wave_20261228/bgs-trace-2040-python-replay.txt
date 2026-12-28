@@ -1,0 +1,16 @@
+Command: python -B computations/verification/verify_native_all_degree_translation_group_rigidity.py
+Source SHA256: 76c64b978b2634393193ebedcbc7295925a4b2a9b5f570a8599f9cc17c7d91d8
+Python: 3.13.5
+Exit: 0
+literal two Fourier anchors and explicit error margin PASS
+all nonzero modes in 65x65 grid generated from exact two axes PASS
+k=1: balanced=1, unbalanced=1, bijection/mass controls PASS
+k=2: balanced=3, unbalanced=12, bijection/mass controls PASS
+k=3: balanced=16, unbalanced=187, bijection/mass controls PASS
+k=4: balanced=131, unbalanced=4009, bijection/mass controls PASS
+k=5: balanced=1496, unbalanced=114479, bijection/mass controls PASS
+one-axis and finite-composite adversarial controls PASS
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

@@ -1048,3 +1048,10 @@ import Bgs.NativeSevenThirdObserverFinite
 import Bgs.ResonantJacobiGeneralFinite
 import Bgs.PreparedOpenResonanceAnticrowdingFinite
 import Bgs.NativeShortRecordPolynomialDegreeFinite
+import Bgs.NativeAllDegreeTranslationGroupFinite
+import Bgs.NativeBroadDifferencePhaseCirculationFinite
+import Bgs.NativePressureDiskResonanceFinite
+import Bgs.NativeImprovedPressureRadiusFinite
+import Bgs.NativeAdjacentOffsetGapFinite
+import Bgs.NativeUnitaryPhaseCompletionFinite
+import Bgs.AllTowerJointChargeFinite

@@ -1,5 +1,7 @@
 # Lean 4 formalization
 
+28 December Dirac resumed wave: new finite modules compiled independently with pinned Lean 4.33.1; the full analytic statements and full Lake build are separate checks. 28 December Dirac resumed wave: Actual all-order translation-conjugacy Hamiltonian generation, partition classification and exact-character quantum macroloss; Exact logarithmic mixed-sign broad difference escape for every moving center by native phase circulation; Unconditional determinantal law of genuine prepared open resonances inside a pressure disk, enhanced by the native longer trace prefix; Actual adjacent-offset augmented finite-alphabet quantum gap and microscopic obstruction for the original triple; Exact unitarity-consistent phase completion obstruction with literal logarithmic prefix, determinant and physical sidebands; Joint full-tower projective spectral charge independence across arbitrary distinct tower dimensions. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
 ## Verification scope — 28 December 2026 snapshot
 
 Source census at `ed4fa845d001aa4544bfd17ae31258e7d6db4a27`: 703
