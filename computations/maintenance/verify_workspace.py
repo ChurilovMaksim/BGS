@@ -95,6 +95,25 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'native_uncharged_hall_littlewood_exact',
     'native_vertical_caustic_fejer_exact',
     'verify_native_green_optimal_lie',
+    # Second bounded review tranche (all executed in isolation, 2026-12-28).
+    'explicit_probe_odd_orbit_replay_20261211',
+    'native_far_relative_area_exact',
+    'native_forward_two_two_replay_20261211',
+    'native_offset_curvature_exact',
+    'replay_edge_prediction_cutoff',
+    'replay_native_physical_planck_graphs',
+    'replay_native_physical_plateau_open_derivative',
+    'verify_circular_green_phase_stability',
+    'verify_native_dark_escape_krylov',
+    'verify_neumann_adaptive_genus_independent',
+    'verify_neumann_arbitrary_word_winding',
+    'verify_neumann_critical_rankone',
+    'verify_neumann_even_stationary_charge',
+    'verify_neumann_haar_finite_34_41',
+    'verify_neumann_native_harmonic_schur_repeated_independent',
+    'verify_neumann_native_joint_alternatives',
+    'verify_neumann_native_joint_alternatives_independent',
+    'verify_neumann_profile_rigidity_independent',
 })
 
 

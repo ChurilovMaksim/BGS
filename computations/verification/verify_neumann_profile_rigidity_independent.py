@@ -10,7 +10,7 @@ from itertools import combinations, combinations_with_replacement, permutations,
 from collections import Counter
 import math, re, sys
 
-base = Path(sys.argv[1] if len(sys.argv)>1 else '/tmp/bgs-neumann')
+base = Path(sys.argv[1]).resolve() if len(sys.argv)>1 else Path(__file__).resolve().parents[2]
 source = (base/'mathematics/fixed-map/physical_native_41_late_clock_gaussian_plateau.md').read_text()
 s = source.split('The packed vectors in branch order')[1].split('Test \\(A_i-A_j')[0]
 rows = [tuple(map(int, x.split(','))) for x in re.findall(r'\(([0-9]+,[0-9]+,[0-9]+,[0-9]+,[0-9]+)\)',s)]

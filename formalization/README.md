@@ -77,6 +77,15 @@ names without individual prints, nine statement definitions across the
 adds thirteen named print commands without changing the existing proofs; its
 actual compiler output is pending.
 
+The [experimental environment-level axiom scanner and policy](../record/audits/editorial_review_cycle8_20261228/lean_gate/review.md)
+are a separate, not deployed draft for the pinned Lean compiler. They query
+compiler module ownership and recursively collected axioms, require private
+module data, and classify native-generated axioms only as candidates pending
+explicit source-bound review. Eleven synthetic policy tests pass, but
+actual Lean compiler fixtures have not run. The same cycle names eight
+formerly anonymous finite polynomial guard examples (TRACE745/746) with
+unchanged propositions and proofs and explicit pending compiler prints.
+
 For example, `NativeGreenSurvivalFinite.lean` contains six named elementary
 identities: integral cat-map inversion, squared-loss telescoping, loss
 ordering, exact equality in a monotone norm chain, a scalar square

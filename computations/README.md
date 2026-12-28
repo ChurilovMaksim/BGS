@@ -179,3 +179,5 @@ This is a numerical reproducibility correction, not a new BGS theorem.
 ## Checked 11 October research
 
 The [integration disposition](../archive/record/chat_integration_20261011.md) indexes maximal microscopic paths, source transport, finite-field collision calculus and frozen circular phase laws. The global deterministic BGS and TRACE-005 claims remain open. Original receipts and fresh executions have separate scope.
+
+The [eighth-cycle route audit](../record/audits/editorial_review_cycle8_20261228/workspace_route/review.md) adds 18 explicitly selected root checks, with an actual focused replay and normal/optimized runtime evidence.

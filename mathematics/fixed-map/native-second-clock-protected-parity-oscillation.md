@@ -2,14 +2,14 @@
 
 **Registry:** BGS-TRACE-1799. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
 
-**Scoped analytic theorem candidate.** 27 December 2026. A true signed, coherently marked fixed-clock channel on N=41^n with physical tau=10^-80. It is not a new unmarked raw trace estimate, and not a Heisenberg-clock or local pinned BGS conclusion. Unlike the new first-clock gap of order tau, the oscillation margin below is independent of that tiny numerical scale; it concerns a coherent boundary-gauged projection, not the difference of two individual squared energies.
+**Scoped fixed-clock analytic theorem (originally recorded 27 December 2026).** A true signed, coherently marked fixed-clock channel on N=41^n with physical tau=10^-80. It is not a new unmarked raw trace estimate, and not a Heisenberg-clock or local pinned BGS conclusion. Unlike the new first-clock gap of order tau, the oscillation margin below is independent of that tiny numerical scale; it concerns a coherent boundary-gauged projection, not the difference of two individual squared energies.
 
 Use the exact original odd-comb fibre representatives $U_\xi$ of TRACE610(1), including their prescribed common global phase; each of the four characters is a physical compatible pin (up to the explicit scalar equivalence to shifted-symbol pins there). Write $\beta_X$ for the actual two-step rooted sector on $F_2=\operatorname{Fix}L^2$. For $c\in(\mathbb Z/2)^2$ define
 \[
  S_c(N)=\sum_{X:\,(L^2-I)\widetilde X\equiv c\bmod2}\beta_X
        =\tfrac14\sum_{\xi\in(\mathbb Z/2)^2}(-1)^{\xi\cdot c}\operatorname{Tr}U_\xi^2 . \tag{1}
 \]
-This is the exact coherent Walsh projection of true complex traces (not their absolute values). The common phase cancels in $|S_c|^2$; arbitrary independent scalar rephasings of the four fibre representatives are not permitted in (1). For $N=41^n$, at fixed physical coupling,
+This is the exact coherent Walsh projection of true complex traces (not their absolute values). The common phase cancels in $|S_c|^2$; arbitrary independent scalar rephasings of the four fibre representatives are not permitted in (1). Along $N=41^n$ as $n\to\infty$, at fixed physical coupling,
 \[
  \begin{split}
  \left||S_{00}(N)|^2-\tfrac12[1-\cos(4\tau N)]\right|&<10^{-69}+O(N^{-1}),\\

@@ -1,0 +1,139 @@
+{
+  "schema": "bgs-manuscript-artifact-history-v1",
+  "scope": "Historical exact PDF byte parts. Each immutable Git commit is reachable from the verified published editorial branch baseline. Historical source and artifact bytes remain in Git. Only redundant old active-tree copies may be removed; current snapshot remains separate. These are typesetting receipts, not proof certifications.",
+  "verified_public_branch_baseline": "8032e4f0914327e899f6d11f877c5002f508258b",
+  "snapshots": [
+    {
+      "label": "Reconciled historical audit",
+      "commit": "e21169bdbdb21dd73666df516df2e98094681eff",
+      "tree": "28c8c1f4ecdca91b82ad1fa22078b9b2a3ea0586",
+      "snapshot_receipt_sha256": "f994daa6e387fd634d5da0498d9d8b49e5a4586420ea9d5318bed3b41d2c64d1",
+      "page_count": 3209,
+      "pdf_bytes": 18922185,
+      "pdf_sha256": "7d460bd0cfebe042bce3384082468a7749bf19023153bd2fc730cf20cc44cd8f",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261228_reconciled/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "456fe7bfe2fea4a09887480519bf1dd29f766f86d417482f6b05a0bb5688af97"
+        },
+        {
+          "path": "manuscript/artifacts/20261228_reconciled/BGS_unified.pdf.part02",
+          "bytes": 9422185,
+          "sha256": "00429cfeffb07fbf134c22af3cdfe40df39052005a8658002469016512286b09"
+        }
+      ],
+      "verified_against_active_bytes": true
+    },
+    {
+      "label": "Editorial cycles 1–2",
+      "commit": "8a21a97c7353f1ec744088d571591d27605222c2",
+      "tree": "b072b7441784c8262bc2859b36fedb8374f716fe",
+      "snapshot_receipt_sha256": "21c25bff5e062ce05568c1678156db778fecdb28311b3909695d204cca9154c6",
+      "page_count": 3211,
+      "pdf_bytes": 18905174,
+      "pdf_sha256": "840ce59a273f0b2c42c519122719540aba48efcf26d3140ee88d790ba30f3caa",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261228_editorial/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "7ea049095848730ce4d086c5e40318b4c119444741907a1637a2499c019c3b27"
+        },
+        {
+          "path": "manuscript/artifacts/20261228_editorial/BGS_unified.pdf.part02",
+          "bytes": 9405174,
+          "sha256": "9ef090ef47fa537c1468bbecf691d8f2d6344c533e76a74ee0635c6f50093690"
+        }
+      ],
+      "verified_against_active_bytes": true
+    },
+    {
+      "label": "Editorial cycles 3–4",
+      "commit": "90fd6b29541e96263a832bd3c41a822509d7989d",
+      "tree": "9fbc8c5c788706ef9515c557969a077f4b72e730",
+      "snapshot_receipt_sha256": "53a7cf07f8e14efbc369962bff9f642db5c8d5ff9b63bf6ed87ab79d48920f19",
+      "page_count": 3211,
+      "pdf_bytes": 18915783,
+      "pdf_sha256": "c66e57490eabdcd31093c826a7fe2b450839a562d356c4db85a93483bc5fe399",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle4/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "d1b5d902c31206b5d8139249f8cc7981c20858a4a113ac42e14a74be4a1a16cd"
+        },
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle4/BGS_unified.pdf.part02",
+          "bytes": 9415783,
+          "sha256": "03c364fdb430c169d7d9d3185d850a7842084e6e921c0b64fdff17bf71902504"
+        }
+      ],
+      "verified_against_active_bytes": true
+    },
+    {
+      "label": "Editorial cycle 5",
+      "commit": "dff7d777ea67dccc2321a131e4eda2824e0898d9",
+      "tree": "3403cb003468684789ede4a7957fc35e0f9de41d",
+      "snapshot_receipt_sha256": "036fd8d29aece94d9ee9ed68c88142b0dbb01ee06258ba73a02299cb3a75865e",
+      "page_count": 3211,
+      "pdf_bytes": 18923703,
+      "pdf_sha256": "edc272501759cb380159664a9e3fe79f6f2a086d81eea0ddba6459b25d9809d2",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle5/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "2d2c4d18239ea1e0b0ebbb652439b0caf77d2ec4fb802f40e6a9df5d968eef28"
+        },
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle5/BGS_unified.pdf.part02",
+          "bytes": 9423703,
+          "sha256": "efddd205c18cf3708d4870fc4d2789ebc98973c657ea4dd8eb98558b3d302ef2"
+        }
+      ],
+      "verified_against_active_bytes": true
+    },
+    {
+      "label": "Editorial cycle 6",
+      "commit": "5a5f00d2be7b18657c29c823f2ba27ffdbf480cb",
+      "tree": "40cf8c922b10263f17b0741b0835071a6fa61618",
+      "snapshot_receipt_sha256": "793fe5d1993e3cf71b68d63b71611f7f3d442aaf8025ccbbd97b602b474dd2b3",
+      "page_count": 3213,
+      "pdf_bytes": 18942883,
+      "pdf_sha256": "44d807bd68e8ce58d10d35870240432e1e5bef66a9a4d5c99081fe419db65f20",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle6/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "69d958b90dc6b65d597d9ed04245cdfcf2600c91877d99a39d52cc319cc2e437"
+        },
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle6/BGS_unified.pdf.part02",
+          "bytes": 9442883,
+          "sha256": "daeec6629028bdc9a8c28babfea55cd7c0986a2978f0dfbb4488fff39f8c88ae"
+        }
+      ],
+      "verified_against_active_bytes": true
+    },
+    {
+      "label": "Editorial cycle 7",
+      "commit": "8032e4f0914327e899f6d11f877c5002f508258b",
+      "tree": "c2aa6ab7b40ea75f1de7fabb7c493585fcc83689",
+      "snapshot_receipt_sha256": "3fb108c291e0adb3ff9b677bfb3775196b15c3b460cf0dac929b3f3a5bdcefcd",
+      "page_count": 3213,
+      "pdf_bytes": 18956707,
+      "pdf_sha256": "9fc057df0fb0de4c5bb38e5a6f908b6506c9cee84289fd582b688f4e25bfc5de",
+      "parts": [
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle7/BGS_unified.pdf.part01",
+          "bytes": 9500000,
+          "sha256": "030fb17748aa8734134dc5c7ab2aee34d72fb54a3def70e984525fe33c8c4eb0"
+        },
+        {
+          "path": "manuscript/artifacts/20261228_editorial_cycle7/BGS_unified.pdf.part02",
+          "bytes": 9456707,
+          "sha256": "cca97dce6e67eda4f7761919e84925456b66996d15e12085c45a8d79417b602a"
+        }
+      ],
+      "verified_against_active_bytes": true
+    }
+  ]
+}

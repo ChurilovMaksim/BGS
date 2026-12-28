@@ -2,6 +2,8 @@
 import json
 from pathlib import Path
 import sys
+import subprocess
+import tempfile
 import unittest
 ROOT=Path(__file__).resolve().parents[3]
 sys.path.insert(0,str(ROOT/'computations/maintenance'))
@@ -14,7 +16,26 @@ class ReviewedRootCoverage(unittest.TestCase):
                     'native_fine_block_residue_exact','native_four_cycle_spline_cutoff_exact',
                     'native_near_block_noise_kinetic_exact','native_principal_caustic_slopes_exact',
                     'native_uncharged_full_cue_limit','native_uncharged_hall_littlewood_exact',
-                    'native_vertical_caustic_fejer_exact','verify_native_green_optimal_lie'}
+                    'native_vertical_caustic_fejer_exact','verify_native_green_optimal_lie',
+                    'explicit_probe_odd_orbit_replay_20261211',
+                    'native_far_relative_area_exact',
+                    'native_forward_two_two_replay_20261211',
+                    'native_offset_curvature_exact',
+                    'replay_edge_prediction_cutoff',
+                    'replay_native_physical_planck_graphs',
+                    'replay_native_physical_plateau_open_derivative',
+                    'verify_circular_green_phase_stability',
+                    'verify_native_dark_escape_krylov',
+                    'verify_neumann_adaptive_genus_independent',
+                    'verify_neumann_arbitrary_word_winding',
+                    'verify_neumann_critical_rankone',
+                    'verify_neumann_even_stationary_charge',
+                    'verify_neumann_haar_finite_34_41',
+                    'verify_neumann_native_harmonic_schur_repeated_independent',
+                    'verify_neumann_native_joint_alternatives',
+                    'verify_neumann_native_joint_alternatives_independent',
+                    'verify_neumann_profile_rigidity_independent',
+                    }
         self.assertTrue(expected <= REVIEWED_ROOT_STANDALONE_CHECKS)
         registry=json.loads((ROOT/'record/claims.json').read_text())
         linked={rel for row in registry['claims'] for rel in row['verifiers']}
@@ -24,5 +45,17 @@ class ReviewedRootCoverage(unittest.TestCase):
             self.assertTrue(p.is_file(),rel)
             self.assertIn(rel,linked)
             self.assertTrue(is_root_python_check(p),rel)
+
+    def test_profile_replay_default_root_is_cwd_independent(self):
+        script = ROOT/'computations/verification/verify_neumann_profile_rigidity_independent.py'
+        with tempfile.TemporaryDirectory() as cwd:
+            default = subprocess.run([sys.executable, str(script)], cwd=cwd, capture_output=True, timeout=30)
+            explicit = subprocess.run([sys.executable, str(script), str(ROOT)], cwd=cwd, capture_output=True, timeout=30)
+            invalid = subprocess.run([sys.executable, str(script), cwd], cwd=cwd, capture_output=True, timeout=30)
+        self.assertEqual(default.returncode, 0, default.stderr)
+        self.assertEqual(explicit.returncode, 0, explicit.stderr)
+        self.assertEqual(default.stdout, explicit.stdout)
+        self.assertIn(b'PASS: all independent finite controls.', default.stdout)
+        self.assertNotEqual(invalid.returncode, 0)
 
 if __name__=='__main__': unittest.main()

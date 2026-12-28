@@ -1,6 +1,6 @@
-import hashlib,tempfile,unittest
+import hashlib,json,subprocess,tempfile,unittest
 from pathlib import Path
-from computations.maintenance.manuscript_pdf_parts import verify_parts
+from computations.maintenance.manuscript_pdf_parts import verify_parts, verify_historical
 class ExactPdfPartsTests(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory();self.root=Path(self.tmp.name);d=self.root/'manuscript/artifacts/x';d.mkdir(parents=True);self.parts=[]
@@ -23,4 +23,39 @@ class ExactPdfPartsTests(unittest.TestCase):
     def test_traversal(self):
         self.parts[0]['path']='../outside'
         with self.assertRaises(ValueError):verify_parts(self.root,self.rec)
+    def test_protect_source_and_active_parts(self):
+        part=self.root/self.parts[0]['path'];old=part.read_bytes()
+        for path in (part,self.root/'manuscript/current_snapshot.json',self.root/'manuscript/monograph/historical.pdf'):
+            with self.subTest(path=path),self.assertRaisesRegex(ValueError,'protected manuscript tree'):
+                verify_parts(self.root,self.rec,path)
+        self.assertEqual(part.read_bytes(),old)
+        self.assertFalse((self.root/'manuscript/current_snapshot.json').exists())
+    def test_symlink_alias_rejected(self):
+        alias=self.root/'manuscript/artifacts/alias';alias.symlink_to(self.root/'manuscript/artifacts/x',target_is_directory=True)
+        self.parts[0]['path']='manuscript/artifacts/alias/part0'
+        with self.assertRaisesRegex(ValueError,'aliased'):
+            verify_parts(self.root,self.rec)
+    def test_historical_exact_git_reconstruction_without_live_parts(self):
+        def git(*args):return subprocess.check_output(['git','-C',str(self.root),*args],stderr=subprocess.PIPE)
+        self.rec.update(status='PASS',page_count=1)
+        p=self.root/'manuscript/current_snapshot.json';raw=json.dumps(self.rec).encode();p.write_bytes(raw)
+        git('init','-q');git('add','manuscript');git('-c','user.name=Test','-c','user.email=test@example.invalid','commit','-qm','snapshot')
+        commit=git('rev-parse','HEAD').decode().strip();tree=git('rev-parse','HEAD^{tree}').decode().strip()
+        row=dict(commit=commit,tree=tree,snapshot_receipt_sha256=hashlib.sha256(raw).hexdigest(),page_count=1,pdf_bytes=len(self.data),pdf_sha256=self.rec['pdf_sha256'],parts=self.parts)
+        history=dict(schema='bgs-manuscript-artifact-history-v1',verified_public_branch_baseline=commit,snapshots=[row])
+        for part in self.parts:(self.root/part['path']).unlink()
+        output=self.root/'old.pdf';self.assertEqual(verify_historical(self.root,history,commit,output),(self.rec['pdf_sha256'],len(self.data)));self.assertEqual(output.read_bytes(),self.data)
+        with self.assertRaisesRegex(ValueError,'complete indexed'):
+            verify_historical(self.root,history,'HEAD')
+        row['snapshot_receipt_sha256']='0'*64
+        with self.assertRaisesRegex(ValueError,'receipt digest'):
+            verify_historical(self.root,history,commit,output)
+        self.assertEqual(output.read_bytes(),self.data)
+        row['snapshot_receipt_sha256']=hashlib.sha256(raw).hexdigest();row['pdf_sha256']='0'*64
+        with self.assertRaisesRegex(ValueError,'receipt/index mismatch'):
+            verify_historical(self.root,history,commit)
+        row['pdf_sha256']=self.rec['pdf_sha256'];history['snapshots'].append(row.copy())
+        with self.assertRaisesRegex(ValueError,'duplicate'):
+            verify_historical(self.root,history,commit)
+
 if __name__=='__main__':unittest.main()

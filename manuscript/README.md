@@ -13,12 +13,12 @@ The full current PDF is stored as verified exact byte parts because the Git conn
 
 Reconstruct the identical PDF with `python computations/maintenance/manuscript_pdf_parts.py --output BGS_unified_current.pdf` from the repository root.
 
-- [BGS_unified.pdf.part01](artifacts/20261228_editorial_cycle7/BGS_unified.pdf.part01) — 9500000 bytes.
-- [BGS_unified.pdf.part02](artifacts/20261228_editorial_cycle7/BGS_unified.pdf.part02) — 9456707 bytes.
+- [BGS_unified.pdf.part01](artifacts/20261228_editorial_cycle8/BGS_unified.pdf.part01) — 9500000 bytes.
+- [BGS_unified.pdf.part02](artifacts/20261228_editorial_cycle8/BGS_unified.pdf.part02) — 9468685 bytes.
 
-**3213 pages**; verified typesetting build on 2026-12-28 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
+**3214 pages**; verified typesetting build on 2026-12-28 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
 
-SHA-256: `9fc057df0fb0de4c5bb38e5a6f908b6506c9cee84289fd582b688f4e25bfc5de`.
+SHA-256: `a268bbe6e0d39c01fc9a7b010d583b6fdf05af5530b8e075dda1de130d8ac90c`.
 
 The recorded TeX input hashes match the checked-in source.
 
@@ -31,6 +31,31 @@ To publish a new verified snapshot, run the manuscript builder with `--publish`,
 ## Historical editions
 
 The dated receipts below refer to their original artifacts, not to the current PDF link above. The authoritative mathematical status is [STATUS](../STATUS.md).
+
+### Exact current-cycle history (28 December 2026)
+
+Only the latest living PDF's byte parts are kept in the active checkout.
+The [immutable snapshot index](artifact_history.json) identifies the prior
+PDFs by full Git commits and exact byte hashes; the original receipts and
+all parts remain recoverable from Git history. A shallow clone may need to
+fetch the listed commit. To reconstruct a dated PDF, without changing your
+checkout or overwriting any manuscript source, use:
+
+```sh
+python computations/maintenance/manuscript_pdf_parts.py --list-history
+python computations/maintenance/manuscript_pdf_parts.py --historical COMMIT --output BGS_historical.pdf
+python computations/maintenance/manuscript_pdf_parts.py --check-history
+```
+
+| Snapshot | Pages | Exact immutable receipt |
+|---|---:|---|
+| Reconciled historical audit | 3209 | [GitHub: e21169bdbd](https://github.com/ChurilovMaksim/BGS/blob/e21169bdbdb21dd73666df516df2e98094681eff/manuscript/current_snapshot.json) |
+| Editorial cycles 1–2 | 3211 | [GitHub: 8a21a97c73](https://github.com/ChurilovMaksim/BGS/blob/8a21a97c7353f1ec744088d571591d27605222c2/manuscript/current_snapshot.json) |
+| Editorial cycles 3–4 | 3211 | [GitHub: 90fd6b2954](https://github.com/ChurilovMaksim/BGS/blob/90fd6b29541e96263a832bd3c41a822509d7989d/manuscript/current_snapshot.json) |
+| Editorial cycle 5 | 3211 | [GitHub: dff7d777ea](https://github.com/ChurilovMaksim/BGS/blob/dff7d777ea67dccc2321a131e4eda2824e0898d9/manuscript/current_snapshot.json) |
+| Editorial cycle 6 | 3213 | [GitHub: 5a5f00d2be](https://github.com/ChurilovMaksim/BGS/blob/5a5f00d2be7b18657c29c823f2ba27ffdbf480cb/manuscript/current_snapshot.json) |
+| Editorial cycle 7 | 3213 | [GitHub: 8032e4f091](https://github.com/ChurilovMaksim/BGS/blob/8032e4f0914327e899f6d11f877c5002f508258b/manuscript/current_snapshot.json) |
+
 
 ## 20 December 2026: native return statistics and finite spectral masks
 
