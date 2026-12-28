@@ -102239,258 +102239,249 @@ Hence \(\kappa_t(\pi_{\mathrm{free}}^{-1}B_r(z))\ge c M^{-(D_0+A)}\ge c' r^{D_0+
 \section{Sharp actual near-unit singular-rank law for the hard broad monitor over sub-Ehrenfest centered logarithmic blocks}\label{bgs-1820-sharp-actual-near-unit-singular-rank-law-for-the-hard-broad-monitor-over-sub-ehrenfest-centered-logarithmic-blocks}
 
 % Historical integration metadata: mandatory exact-head checks remain pending.
-\textbf{Registry:} BGS-TRACE-1820. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
+\textbf{Registry:} BGS-TRACE-1820. Scoped analytic proof with independent mathematical review; finite controls and Lean kernels address constituent identities only.
 
-\textbf{Actual literal fixed physical tau, true ordinary hard total-label compression, not the finite future transfer or a pin scalar law.} Let N=41\^{}n, tau=10\^{}-80, Q=Ad(U\_N)\^{}\ensuremath{\otimes}2 on the true four-endpoint ordinary physical Hilbert space, P=P\_G the actual hard broad total-residue mask of TRACE1603 (adapted radius 2048 tau N), \ensuremath{\Pi} the fixed two-dimensional Haar place-permutation space, E=ran P\ensuremath{\cap}\ensuremath{\Pi}\^{}\ensuremath{\perp}, A=PQP\textbar\_E. Write \ensuremath{\lambda}=3+2\ensuremath{\surd}2, H\_*=log \ensuremath{\lambda}, b\_\ensuremath{\tau}=(1+10\^{}-70)\^{}-1. Let D\_2\ensuremath{\in}(2\ensuremath{-}10\^{}-244,2) be the actual signed-additive collision pressure exponent of TRACE1307. This theorem concerns all genuine complementary near-unit singular directions at a specified clock, \textbf{without} any phase or collective winding residual assumptions on the counted vectors.
+Let \(N=41^n\), \(\tau=10^{-80}\), and \(Q=\operatorname{Ad}(U_N)^{\otimes2}\) on the actual four-endpoint ordinary physical Hilbert space. Let \(P=P_G\) be the actual hard broad total-residue mask of TRACE1603 (adapted radius \(2048\tau N\)), \(\Pi\) the projection onto the fixed two-dimensional Haar place-permutation space, \(E=\operatorname{ran}P\cap\operatorname{ran}(\Pi)^\perp\), and \(A=PQP|_E\). Write
+\[
+ \lambda=3+2\sqrt2,\qquad H_*=\log\lambda,\qquad b_\tau=(1+10^{-70})^{-1}.
+\]
+Let \(D_2\in(2-10^{-244},2)\) be the actual signed-additive collision pressure exponent of TRACE1307. The theorem counts genuine complementary near-unit singular directions at a specified clock, without phase or collective winding residual assumptions. It concerns the literal fixed map, not a finite future transfer or pinned scalar law.
 
-Let \ensuremath{\Lambda}\_u\textgreater1 be a fixed uniform upper bound for both signed physical expanding line multipliers in the moving norm used by TRACE1312; such a bound is near \ensuremath{\lambda} at the literal kick (the conservative \ensuremath{\lambda}+10\^{}-40 source ceiling is sufficient, for example). Fix any
+Let \(\Lambda_u>1\) be a fixed uniform upper bound for both signed physical expanding line multipliers in the moving norm of TRACE1312; the conservative literal-kick ceiling \(\lambda+10^{-40}\) is sufficient. Fix any
+\[
+ 0<\alpha_*<\min\left\{b_\tau-\tfrac12,\frac{H_*}{2\log\Lambda_u}\right\}.\tag{1}
+\]
+There exist fixed \(\gamma_*>0\), constants \(0<c<C<\infty\), and an onset \(N_0\) such that uniformly over tower levels \(N\ge N_0\) and integers \(0\le h\le\alpha_*\log_\lambda N\),
+\[
+ cN^4\lambda^{-hD_2}
+ \le \#\{j:\sigma_j(A^{2h})\ge1-N^{-\gamma_*}\}
+ \le CN^4\lambda^{-hD_2}.\tag{2}
+\]
+For any fixed \(\gamma>0\), the upper bound holds with threshold \(1-N^{-\gamma}\) (possibly different constants) throughout \(0\le h\le\alpha_1\log_\lambda N\) for every fixed \(\alpha_1<b_\tau-1/2\), without the packet-propagation restriction in (1). At \(h=0\), \(A^0\) is the identity on \(E\), of dimension \(\Theta(N^4)\) at fixed literal \(\tau\): constants absorb \(\tau\)-dependent factors. For growing \(h\) in (1), the exponent is \(4-(h/\log_\lambda N)D_2\). At short logarithmic total clocks this can be strictly above cubic; at centered half-Ehrenfest times just below \((1/2)\log_\lambda N\) it is near cubic. There is no assertion of near-unit rank upper at supercritical times, a global singular gap, eigenvalue counts, or the native fixed-twist microscopic law.
 
-\begin{verbatim}
-0 < alpha_* < min{ b_tau-1/2, H_*/(2 log Lambda_u) }.                (1)
-\end{verbatim}
+\subsection{Lower bound: conditional independent physical area packet covariance at the middle date}\label{bgs-1820-lower-bound-conditional-independent-physical-area-packet-covariance-at-the-middle-date}
 
-There exist fixed \ensuremath{\gamma}\_*\textgreater0, constants 0\textless c\textless C\textless\ensuremath{\infty}, and an onset N\_0 such that uniformly over tower levels N\ensuremath{\ge}N\_0 and all integer 0\ensuremath{\le}h\ensuremath{\le}\ensuremath{\alpha}\_* log\_\ensuremath{\lambda} N,
+Let \(h_{\rm map}F=Lh_{\rm map}\) be the actual structural conjugacy (distinguished from the integer half-clock \(h\)), and set
+\[
+ u(Z)=h_{\rm map}(Z_1)+h_{\rm map}(Z_2)-h_{\rm map}(Z_3)-h_{\rm map}(Z_4)
+\]
+in consistent endpoint order, with ordinary signed physical total \(u_{\rm ord}\). Let \(m_0\) be normalized invariant physical area. Under independent \(m_0^{\otimes4}\) sampling, TRACE1307 states for every sufficiently small torus radius \(r\) in an equivalent fixed adapted metric,
+\[
+ c_Dr^{D_2}\le m_0^{\otimes4}\{|u|\le r\}\le C_Dr^{D_2}.\tag{3}
+\]
+This exponent is actual graph pressure, not Euclidean codimension, with constants fixed over all these radii. Fix \(r_0>0\) small enough that a fixed multiple of \(r_0\), plus the established maximum four-endpoint conjugacy displacement (less than \(104\tau\) in adapted physical norm before fixed rotation, TRACE1259 \S4 and TRACE1317), lies strictly within the ordinary broad aperture. Choose it also within (3), with a fixed positive physical margin. Define \(U_h=\{|u|\le r_0\lambda^{-h}\}\) of mass \(p_h\asymp\lambda^{-hD_2}\) uniformly in \(h\). On this event, at all integer dates \(-h\le j\le h\) the actual nonlinear total is \(L^ju\), with norm at most \(C\lambda^{|j|}|u|\le Cr_0\), by the fixed diagonalizable linear hyperbolic action on lifts. Modular reduction only decreases the cyclic distance; metric equivalence constants are absorbed in the choice of \(r_0\). The near-identity physical bound puts the ordinary signed total of \((F^{\times4})^j Z\) strictly inside the classical aperture of \(P\) throughout, with the same fixed margin.
 
-\begin{verbatim}
-c N^4 lambda^(-h D_2) <= #{j : sigma_j(A^{2h})>=1-N^-gamma_*}
-                <= C N^4 lambda^(-h D_2).                       (2)
-\end{verbatim}
-
-For any fixed \ensuremath{\gamma}\textgreater0 the upper bound holds (with possibly different constants) throughout the larger range 0\ensuremath{\le}h\ensuremath{\le}\ensuremath{\alpha}\_1 log\_\ensuremath{\lambda} N for every fixed \ensuremath{\alpha}\_1\textless b\_\ensuremath{\tau}\ensuremath{-}1/2, without the packet-propagation condition in (1). For h=0, A\^{}0 is identity on E, whose dimension is \ensuremath{\Theta}(N\ensuremath{{}^4}) at fixed literal \ensuremath{\tau}; constants in (2) absorb \ensuremath{\tau}-dependent factors. For h growing and in (1), the exact exponent curve is 4\ensuremath{-}(h/log\_\ensuremath{\lambda} N)D\_2. At short c logN total clocks this is generally strictly above cubic; at centered half-Ehrenfest h just below (1/2)log\_\ensuremath{\lambda} N it is near cubic. It does not assert a near-unit rank upper at supercritical times, a global singular gap, eigenvalue counts or the native fixed-twist microscopic law.
-
-\subsection{1. Lower bound: conditional independent physical area packet covariance at the middle date}\label{bgs-1820-lower-bound-conditional-independent-physical-area-packet-covariance-at-the-middle-date}
-
-Use the actual structural conjugacy h\_map F=L h\_map (write h\_map to distinguish from the integer half-clock h), signed nonlinear total
-
-\[u(Z)=h_{map}(Z_1)+h_{map}(Z_2)-h_{map}(Z_3)-h_{map}(Z_4)\]
-
-in consistent endpoint order, and ordinary signed physical total u\_ord. Let m\_0 be physical normalized invariant area. Under independent m\_0\^{}\{\ensuremath{\otimes}4\} sampling, TRACE1307 states for every sufficiently small ordinary torus radius r in an equivalent fixed adapted metric,
-
-\begin{verbatim}
-c_D r^{D_2} <= m_0^{tensor4}{|u|<=r} <= C_D r^{D_2}.               (3)
-\end{verbatim}
-
-The exponent is the actual graph pressure, not ambient Euclidean codimension, and the constants are fixed over all these radii. Let r\_0\textgreater0 be a fixed small radius such that C times r\_0 plus the established maximum four-endpoint conjugacy displacement (\textless104 tau in adapted physical norm before fixed rotation, TRACE1259 §§4 and TRACE1317) lies strictly inside the ordinary broad aperture. Choose it small enough also for (3), with a strict positive fixed physical margin. Define event U\_h=\{\textbar u\textbar\ensuremath{\le}r\_0 \ensuremath{\lambda}\^{}\ensuremath{-}h\}, mass p\_h. Then p\_h\ensuremath{\asymp}\ensuremath{\lambda}\^{}\ensuremath{-}hD\ensuremath{{}_2} uniformly h. On this event at each integer \ensuremath{-}h\ensuremath{\le}j\ensuremath{\le}h, the actual nonlinear total is L\^{}j u with norm \ensuremath{\le}C\ensuremath{\lambda}\^{}\{\textbar j\textbar\}\textbar u\textbar\ensuremath{\le}C r\_0, since L is the fixed diagonalizable linear hyperbolic matrix on lifts; modular reduction only decreases the cyclic norm, fixed adapted metric constants absorbed in r\_0. The near-identity physical bound then places the ordinary signed total of F\^{}\ensuremath{\times}4 j Z strictly inside P's classical aperture at all these dates, with the same fixed margin, no dependence on h or N.
-
-Independently round each physical endpoint to its equal-area Gaussian coherent grid cell and form actual normalized four-leg product packet \ensuremath{\Gamma}\_Z (conjugated incoming vectors). Under the unconditioned independent four-area law, exact one-leg frame resolution N\^{}-1 sum\_w \textbar \ensuremath{\psi}\_w\textgreater\textless \ensuremath{\psi}\_w\textbar=I gives covariance I/N\ensuremath{{}^4} exactly. Hence the conditional middle covariance
-
-\begin{verbatim}
-Omega_h=p_h^-1 int_{U_h}|Gamma_Z><Gamma_Z| dm_0^{tensor4}(Z)
-\end{verbatim}
-
-is positive with tr \ensuremath{\Omega}\_h=1 and
-
-\begin{verbatim}
-0<=Omega_h<= (p_h N^4)^-1 I.                                   (4)
-\end{verbatim}
-
-No approximate Gram orthogonality, density of the conditional physical law, or conditional area marginal assumption is used; conditioning only retains a positive piece of exact unconditioned scalar covariance. In particular this captures the full entropy scale of all four free physical variables within a finite-radius signed sum window, rather than only the exact SUM graph of 1818.
+Independently round each physical endpoint to its equal-area Gaussian coherent grid cell and form the actual normalized four-leg product packet \(\Gamma_Z\) (conjugated incoming representation). Under unconditioned independent four-area sampling, exact one-leg frame resolution \(N^{-1}\sum_w|\psi_w\rangle\langle\psi_w|=I\) gives covariance \(I/N^4\). Hence the conditional middle covariance
+\[
+ \Omega_h=p_h^{-1}\int_{U_h}|\Gamma_Z\rangle\langle\Gamma_Z|\,dm_0^{\otimes4}(Z)
+\]
+is positive, has trace one, and
+\[
+ 0\le\Omega_h\le (p_hN^4)^{-1}I.\tag{4}
+\]
+This does not require approximate Gram orthogonality, a conditional density, or conditional area marginals. Conditioning retains a positive part of the exact unconditioned scalar covariance, capturing the entropy scale of all four physical variables within a finite-radius signed-sum window, rather than only the exact SUM graph of TRACE1818.
 
 \subsubsection{Uniform true packet exterior through the block}\label{bgs-1820-uniform-true-packet-exterior-through-the-block}
 
-We need actual packet localization around the exact signed classical centers for all \textbar j\textbar\ensuremath{\le}h, uniformly on U\_h. TRACE1312 (Collision-conditioned graph Lyapunov gap and high-order localized physical packets), arbitrary fixed-order positive moment theorem, provides the required sub-Ehrenfest bound, independently of any relative good-set condition. In its moving datewise stable/unstable frozen norm, local expansion factor L\_t=e\^{}\{\ensuremath{\phi}(z\_t)\}+C r\_N with smooth saturated distance cap, r\_N=N\^{}\ensuremath{-}\ensuremath{\nu}. The same holds for inverse dates with its signed expanding line. Uniform signed multiplier \ensuremath{\le}\ensuremath{\Lambda}\_u gives cumulative log expansion \ensuremath{\le}h log \ensuremath{\Lambda}\_u. By (1) choose fixed \ensuremath{\mu}\textgreater0 with h log \ensuremath{\Lambda}\_u \ensuremath{\le}(1/2\ensuremath{-}\ensuremath{\mu})log N for every h in range. The actual high-order capped moment bound of TRACE1312 then yields Husimi mass outside fixed multiple of r\_N at most C\_p(1+log N)\^{}p N\^{}\{-2p(\ensuremath{\mu}\ensuremath{-}\ensuremath{\nu})\} for arbitrary fixed p and sufficiently small \ensuremath{\nu}\textgreater0. Choose fixed p,\ensuremath{\nu} to obtain at least one fixed positive power uniformly all endpoints and dates. This follows from exact finite fixed-order AW/Weyl/midpoint sine one-step expansions and positive capped moment recurrence of that source; it is not an unsupported log-time Egorov. Rounded physical center differs from original center by O(1/N) initially and O(\ensuremath{\Lambda}\^{}\{\textbar j\textbar\}/N) at date j for a fixed global orbit Lipschitz bound \ensuremath{\Lambda} near \ensuremath{\lambda}. We can bound the resulting error by a fixed small power using the literal adapted global expansion ceiling (or choose slightly smaller fixed \ensuremath{\alpha}\_* if needed solely for this rounding inequality). More precisely the actual global Lipschitz ceiling in the native (b\_\ensuremath{\tau}) bound obeys \ensuremath{\Lambda}=\ensuremath{\lambda}\^{}\{1/b\ensuremath{\tau}\}, so h\ensuremath{\le}\ensuremath{\alpha}\_* log\_\ensuremath{\lambda} N with \ensuremath{\alpha}\_*\textless b\ensuremath{\tau}\ensuremath{-}1/2 gives \ensuremath{\Lambda}\^{}h/N\ensuremath{\le}N\^{}\{\ensuremath{\alpha}\_*/b\ensuremath{\tau}\ensuremath{-}1\}=o(1) with power. For the fixed ordinary physical aperture margin it suffices that rounding error tends to zero; it need not be smaller than the chosen localization r\_N. Thus positively localized product Husimi mass lies within the same smaller aperture except inverse-power probability, for every Z\ensuremath{\in}U\_h and every signed date.
+We require actual packet localization around signed classical centers for every \(|j|\le h\), uniformly on \(U_h\). The arbitrary fixed-order positive moment theorem of
+\BgsSource{mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md}{TRACE1312}
+provides the sub-Ehrenfest bound without relative good-set conditioning. In its moving datewise stable/unstable frozen norm, the local expansion factor is \(L_t=e^{\phi(z_t)}+Cr_N\), with smooth saturated distance cap and \(r_N=N^{-\nu}\); the same holds for inverse dates and the corresponding signed expanding line. Uniform signed multiplier bound \(\Lambda_u\) gives cumulative logarithmic expansion at most \(h\log\Lambda_u\). By (1), choose fixed \(\mu>0\) so that \(h\log\Lambda_u\le(1/2-\mu)\log N\) throughout the range. The actual high-order capped moment bound gives Husimi mass outside radius a fixed multiple of \(r_N\) at most
+\[
+ C_p(1+\log N)^p N^{-2p(\mu-\nu)}
+\]
+for arbitrary fixed moment order \(p\) and sufficiently small fixed \(\nu>0\). Choose \(p,\nu\) to obtain a fixed positive power uniformly in endpoints and signed dates. This is the fixed-order AW/Weyl/midpoint sine expansion and positive capped moment recurrence, not an unsupported logarithmic Egorov estimate. The moment theorem is applied at the actual rounded center: the signed multiplier ceiling is uniform there too.
 
-The actual positive two-pair Husimi/ordinary Weyl label convolution (TRACE1296, TRACE1812 §7, TRACE1817 §6) converts to genuine hard exterior squared norm: using independent simultaneous coherent translations in the two opposite-sign pairs, distinct relative Weyl labels cancel exactly, combined ambiguity has centered variance O(N), and a label outside P sampling a coherent total inside strictly smaller aperture requires ambiguity displacement \ensuremath{\ge}c\_tau N. Cyclic Chebyshev gives O(\ensuremath{\tau}\^{}-2/N). Accordingly for fixed \ensuremath{\kappa}\textgreater0 (common over (1)),
+The rounded physical center differs by \(O(N^{-1})\) initially and \(O(\Lambda^{|j|}/N)\) at date \(j\). The actual global Lipschitz ceiling \(\Lambda=\lambda^{1/b_\tau}\) from TRACE-1297 gives \(\Lambda^h/N\le N^{\alpha_*/b_\tau-1}=o(1)\) with a fixed power by (1). It suffices for the fixed physical aperture margin that the rounding error tends to zero; it need not be smaller than \(r_N\). Thus localized product Husimi mass remains inside the smaller aperture except for inverse-power probability, uniformly for all \(Z\in U_h\) and all signed dates.
 
-\begin{verbatim}
-sup_{ZinU_h, |j|<=h} ||(I-P)Q^j Gamma_Z||^2 <= C N^-kappa.         (5)
-\end{verbatim}
-
-For a shorter fixed c log N range this follows already from TRACE1817's explicit C\^{}8 packet corridor; TRACE1312 makes the longer range (1) valid. No classical packet statement beyond the stated expansion hypothesis is assumed.
+The actual positive two-pair Husimi/ordinary Weyl label convolution (TRACE1296, TRACE1812 \S7, TRACE1817 \S6) converts this to the genuine hard exterior squared norm. Independent simultaneous coherent translations in the opposite-sign pairs cancel distinct relative Weyl labels exactly; combined ambiguity has centered variance \(O(N)\). An exterior \(P\)-label sampling a coherent total strictly inside the smaller aperture requires ambiguity displacement at least \(c_\tau N\); cyclic Chebyshev gives \(O(\tau^{-2}N^{-1})\). Thus a fixed \(\kappa>0\), common over (1), satisfies
+\[
+ \sup_{Z\in U_h,\,|j|\le h}\|(I-P)Q^j\Gamma_Z\|^2\le CN^{-\kappa}.\tag{5}
+\]
+The shorter fixed \(c\log N\) range also follows from TRACE1817's explicit \(C^8\) packet corridor. TRACE1312 extends it to (1), under the stated expansion hypothesis.
 
 \subsubsection{Shift to true initial clock, project, and positive leakage rank extraction}\label{bgs-1820-shift-to-true-initial-clock-project-and-positive-leakage-rank-extraction}
 
-Let Z\_h be an auxiliary random vector with covariance \ensuremath{\Omega}\_h (second moments alone suffice). Shift initially by Q\^{}-h: Y=Q\^{}-h Z\_h. Then covariance \ensuremath{\Xi}=Q\^{}-h \ensuremath{\Omega}\_h Q\^{}h has cap (4), trace one. From (5), E\textbar\textbar(I\ensuremath{-}P)Q\^{}dY\textbar\textbar\ensuremath{{}^2}\ensuremath{\le}C N\^{}-\ensuremath{\kappa} for 0\ensuremath{\le}d\ensuremath{\le}2h. Set x=J\_EY where J\_E=P(I\ensuremath{-}\ensuremath{\Pi}), true orthogonal projection. Because Q fixes \ensuremath{\Pi}, rank \ensuremath{\Pi}=2, (4) gives E\textbar\textbar \ensuremath{\Pi}Y\textbar\textbar\ensuremath{{}^2}\ensuremath{\le}2/(p\_h N\ensuremath{{}^4}). As p\_h N\ensuremath{{}^4} \ensuremath{\gtrsim} N\^{}\{4\ensuremath{-}\ensuremath{\alpha}\_*D\ensuremath{{}_2}\} is a growing positive power, this plus exterior estimate yields tr \ensuremath{\Lambda}\^{}c=1\ensuremath{-}O(N\^{}-\ensuremath{\kappa}0), \textbar\textbar \ensuremath{\Lambda}\^{}c\textbar\textbar\ensuremath{\le}(p\_h N\ensuremath{{}^4})\^{}\ensuremath{-}1, E\textbar\textbar x\ensuremath{-}Y\textbar\textbar\ensuremath{{}^2}=O(N\^{}-\ensuremath{\kappa}0), for \ensuremath{\Lambda}\^{}c=J\_E\ensuremath{\Xi}J\_E and a smaller fixed \ensuremath{\kappa}0\textgreater0. Unitarity and (5) imply uniform E\textbar\textbar(I\ensuremath{-}P)Q\^{}d x\textbar\textbar\ensuremath{{}^2} \ensuremath{\le}C N\^{}-\ensuremath{\kappa}0 for all d through 2h.
+Let \(Z_h\) be an auxiliary random vector with covariance \(\Omega_h\) (second moments suffice), and shift to the initial date \(Y=Q^{-h}Z_h\). Its covariance \(\Xi=Q^{-h}\Omega_hQ^h\) has cap (4) and trace one. By (5), \(\mathbb E\|(I-P)Q^dY\|^2\le CN^{-\kappa}\) for \(0\le d\le2h\). Set \(x=J_EY\), with the true orthogonal projection \(J_E=P(I-\Pi)\). Since \(Q\) fixes \(\operatorname{ran}\Pi\) and \(\operatorname{rank}\Pi=2\), (4) gives \(\mathbb E\|\Pi Y\|^2\le2/(p_hN^4)\). As \(p_hN^4\gtrsim N^{4-\alpha_*D_2}\) grows as a positive power, projection yields
+\[
+ \operatorname{Tr}\Lambda^c=1-O(N^{-\kappa_0}),\quad
+ \|\Lambda^c\|\le(p_hN^4)^{-1},\quad
+ \mathbb E\|x-Y\|^2=O(N^{-\kappa_0})
+\]
+for \(\Lambda^c=J_E\Xi J_E\) and a smaller fixed \(\kappa_0>0\). Unitarity and (5) give \(\mathbb E\|(I-P)Q^dx\|^2\le CN^{-\kappa_0}\) throughout \(0\le d\le2h\).
 
-On E the true A=PQP is a contraction and maps E to E: P\ensuremath{\Pi}=\ensuremath{\Pi} and Q\ensuremath{\Pi}=\ensuremath{\Pi}. For each x\ensuremath{\in}E the exact monitor/free recurrence gives
+On \(E\), \(A=PQP\) is a contraction mapping \(E\) to itself, since \(P\Pi=\Pi\) and \(Q\Pi=\Pi\). For \(x\in E\) the exact monitor/free recurrence gives
+\[
+ \|A^d x-Q^dx\|\le\sum_{j=1}^d\|(I-P)Q^jx\|.
+\]
+Cauchy--Schwarz and expectation for unnormalized \(x\) give \(\mathbb E\|A^{2h}x-Q^{2h}x\|^2\le C(2h)^2 N^{-\kappa_0}\). The positive loss form \(L_{2h}=I_E-(A^{2h})^*A^{2h}\) then satisfies
+\[
+\begin{aligned}
+ \operatorname{Tr}(L_{2h}\Lambda^c)
+ &=\mathbb E(\|x\|^2-\|A^{2h}x\|^2)\\
+ &\le 2\sqrt{\mathbb E\|x\|^2}\sqrt{\mathbb E\|A^{2h}x-Q^{2h}x\|^2}
+ \le CN^{-\kappa_1}
+\end{aligned}
+\]
+for fixed \(\kappa_1>0\) after absorbing logarithms; at \(h=0\) the loss is zero. Choose \(0<\gamma_*<\kappa_1/2\). The spectral good projection \(G=1_{[0,N^{-\gamma_*}]}(L_{2h})\) has
+\(\operatorname{Tr}((I_E-G)\Lambda^c)\le N^{\gamma_*}\operatorname{Tr}(L_{2h}\Lambda^c)=o(1)\), so \(\operatorname{Tr}(G\Lambda^c)\ge1/2\). Its rank is at least \(p_hN^4/2\) by (4). Every unit vector in its range satisfies \(\|A^{2h}v\|^2\ge1-N^{-\gamma_*}\), hence the singular threshold is met since \(\sqrt{1-N^{-\gamma_*}}\ge1-N^{-\gamma_*}\). Min--max proves the lower bound in (2), uniformly including bounded \(h\). It imposes no joint common-phase or small-winding constraints, so this strengthens no such joint constraint of TRACE1818.
 
-\begin{verbatim}
-||A^d x-Q^d x|| <= sum_{j=1}^d ||(I-P)Q^j x||.
-\end{verbatim}
+\subsection{Upper bound: exact monitor loss and transported positive nonlinear cutoff, no frame hypothesis}\label{bgs-1820-upper-bound-exact-monitor-loss-and-transported-positive-nonlinear-cutoff-no-frame-hypothesis}
 
-Apply Cauchy and expectation for unnormalized x to get E\textbar\textbar A\^{}\{2h\}x\ensuremath{-}Q\^{}\{2h\}x\textbar\textbar\ensuremath{{}^2}\ensuremath{\le}C(2h)\^{}2 N\^{}-\ensuremath{\kappa}0. The positive form L\_\{2h\}=I\_E\ensuremath{-}(A\^{}\{2h\})*A\^{}\{2h\} satisfies
+Fix \(\gamma>0\), \(0<\alpha_1<b_\tau-1/2\). Let \(S\) be the true right singular spectral subspace of \(A^{2h}|_E\) for singular values at least \(1-N^{-\gamma}\), and \(d_S=\dim S\). For each unit \(X\in S\), squared monitor loss satisfies \(1-\|A^{2h}X\|^2\le2N^{-\gamma}\). For \(v_j=A^jX\in E\), exact unitary \(Q\) and orthogonal \(P\) yield
+\[
+ \sum_{j=1}^{2h}\|(I-P)Qv_{j-1}\|^2=1-\|v_{2h}\|^2\le2N^{-\gamma}.
+\]
+The other exact telescope compares free trajectory to actual monitored trajectory:
+\[
+ \|Q^dX-v_d\|\le\sum_{j=1}^d\|(I-P)Qv_{j-1}\|
+ \le\sqrt{2dN^{-\gamma}},\quad 0\le d\le2h,
+\]
+by writing \(Qv-PQv=(I-P)Qv\) and propagating with unitary \(Q\). Hence \(\|(I-P)Q^dX\|\le C\sqrt{hN^{-\gamma}}\) since \(v_d\in\operatorname{ran}P\). Middle vectors \(Y=Q^h X\) preserve orthogonality exactly, without monitored renormalization of unknown singular vectors. Thus for all signed \(|j|\le h\),
+\(\|(I-P)Q^jY\|\le C\sqrt{hN^{-\gamma}}\) uniformly on the unit sphere of \(Q^hS\). No phase, one-leg density, collective frame or holonomy RMS condition is used.
 
-\begin{verbatim}
-tr(L_{2h}Lambda^c)=E(||x||^2-||A^{2h}x||^2)
-     <=2 sqrt(E||x||^2) sqrt(E||A^{2h}x-Q^{2h}x||^2)
-     <= C N^-kappa1
-\end{verbatim}
+\subsubsection{Fixed nonlinear marker for the actual hard mask}\label{bgs-1820-fixed-nonlinear-marker-applied-to-the-true-hard-mask}
 
-for fixed \ensuremath{\kappa}1\textgreater0 after absorbing the log. At h=0 this loss is zero. Choose 0\textless \ensuremath{\gamma}\_*\textless \ensuremath{\kappa}1/2, independent of h. The spectral good projection \(G=1_{[0,N^{-\gamma_*}]}(L_{2h})\) has tr((I\_E\ensuremath{-}G)\ensuremath{\Lambda}\^{}c)\ensuremath{\le}N\^{}\{\ensuremath{\gamma}\_*\}tr(L\_\{2h\}\ensuremath{\Lambda}\^{}c)=o(1), so tr(G\ensuremath{\Lambda}\^{}c)\ensuremath{\ge}1/2. Its dimension is at least p\_h N\ensuremath{{}^4}/2 by the op cap (4). Every unit vector in G satisfies \textbar\textbar A\^{}\{2h\}v\textbar\textbar\ensuremath{{}^2}\ensuremath{\ge}1\ensuremath{-}N\^{}-\ensuremath{\gamma}\_*, hence singular value \ensuremath{\ge}sqrt(1\ensuremath{-}N\^{}-\ensuremath{\gamma}\_*)\ensuremath{\ge}1\ensuremath{-}N\^{}-\ensuremath{\gamma}\_*. Min-max proves the lower (2). For h bounded it also follows from this argument without asymptotic h-dependent constants. This construction imposes no common phase or small winding sum, so it does not strengthen 1818's \emph{joint} constraints; it is precisely the unrestricted singular rank lower law.
+The TRACE1317 degree-two hard-Green-holonomy cutoff theorem constructs fixed smooth real \(0\le b_0\le1\) on the signed total torus, zero within an enlarged nonlinear aperture and one outside radius \(r_4\) chosen strictly in a sufficiently small adapted no-wrap neighborhood. A smooth ordinary total Weyl multiplier \(c_0\) equals one on the hard aperture, so \(\operatorname{Op}(c_0)P=P\) exactly. Near-identity displacement \(u-u_{\rm ord}=O(\tau)\) gives fixed separation. Mollification of Hölder \(b_0(u)\), the exactly vanishing ordinary product with \(c_0\), and the fixed Fourier Weyl/AW errors give inverse-power cutoff control. For sufficiently small fixed \(\delta>0\), the symmetrized true holonomy Fourier cutoff
+\[
+ B_N=\operatorname{Re}\sum_{|v|_\infty\le N^\delta}\widehat b_0(v)R_v
+\]
+satisfies \(\|B_NP\|\le CN^{-\eta}\) and \(\|B_N\|\le C\). This is the full operator-norm estimate on actual degree-two \(P\) in TRACE1317, not its separate algebraic-eigenspace or relative-good-centers estimate. It holds for arbitrarily small fixed \(\delta>0\), adjusting the inverse-power exponent via smooth Fourier tail. Consequently \(\|B_NQ^jY\|\le C(N^{-\eta}+\sqrt{hN^{-\gamma}})\) uniformly for every unit \(Y\in Q^hS\), \(|j|\le h\).
 
-\subsection{2. Upper bound: exact monitor loss and transported positive nonlinear cutoff, no frame hypothesis}\label{bgs-1820-upper-bound-exact-monitor-loss-and-transported-positive-nonlinear-cutoff-no-frame-hypothesis}
+Exact actual loop covariance gives \(Q^{-j}R_vQ^j=R_{B^{-j}v}\), where \(B=L^{-T}\), and \((B^{-j})^T=L^j\). The quantitative scalar operator-norm comparison of TRACE1293, iterated to balanced four legs, is uniform in genuinely subcritical frequencies:
+\[
+ \|R_l-\operatorname{AW}(e(l\cdot u))\|
+ \le C\left[(1+|l|)N^{1/2-b_\tau}+\frac{|l|^2}{N}\right].
+\]
+Since \(b_0\) is fixed \(C^\infty\), its absolute Fourier moments through order two are finite. For \(|j|\le h\le\alpha_1\log_\lambda N\) choose \(\delta>0\) with \(\delta+\alpha_1<b_\tau-1/2\); thus all \(|B^{-j}v|\le CN^{\delta+\alpha_1}\) in the cutoff lie in the subcritical range with fixed spare power. Direct weighted summation bounds the error in \(Q^{-j}B_NQ^j\) by
+\[
+ C\left[(1+\lambda^h)N^{1/2-b_\tau}+\frac{\lambda^{2h}}{N}\right]
+ + C\sum_{|v|>N^\delta}|\widehat b_0(v)|
+ \le CN^{-\eta_1}.
+\]
+Here \(\eta_1>0\) is uniform in \(h\) since \(\alpha_1<b_\tau-1/2\le1/2\). Fixed weighted moments, not growing-mode smoothness, control the first sum; the tail uses fixed smooth \(b_0\), not derivatives of \(b_0\circ L^j\). Real symmetrization is harmless since \(\operatorname{AW}(b_0(L^ju))\) is self-adjoint. Thus
+\[
+ \|Q^{-j}B_NQ^j-\operatorname{AW}(b_0(L^ju))\|\le CN^{-\eta_1}
+\]
+for both signed dates. This is exact conjugation of transported holonomy labels followed by subcritical scalar comparison, not growing-time Egorov or a Hilbert--Schmidt-to-state estimate requiring flat marginals.
 
-Fix \ensuremath{\gamma}\textgreater0 and 0\textless \ensuremath{\alpha}\_1\textless b\_\ensuremath{\tau}\ensuremath{-}1/2. Let S be the true right singular spectral subspace of A\^{}\{2h\}\textbar\_E for singular values \ensuremath{\ge}1\ensuremath{-}N\^{}-\ensuremath{\gamma}, and d=dim S. For every unit X\ensuremath{\in}S, total monitor loss satisfies 1\ensuremath{-}\textbar\textbar A\^{}\{2h\} X\textbar\textbar\ensuremath{{}^2}\ensuremath{\le}2N\^{}-\ensuremath{\gamma}. For v\_j=A\^{}jX\ensuremath{\in}E, exact unitary Q and orthogonal P yield
-
-\begin{verbatim}
-sum_{j=1}^{2h}||(I-P)Q v_{j-1}||^2=1-||v_{2h}||^2<=2N^-gamma.
-\end{verbatim}
-
-The \textbf{other} exact telescope, comparing Q\^{}jX to actual monitored trajectory, has
-
-\begin{verbatim}
-||Q^d X-v_d|| <= sum_{j=1}^d ||(I-P)Q v_{j-1}||
-              <= sqrt(2d N^-gamma),   0<=d<=2h,
-\end{verbatim}
-
-by writing \(Qv-PQv\) and propagating with the unitary Q. Hence \textbar\textbar(I\ensuremath{-}P)Q\^{}d X\textbar\textbar\ensuremath{\le}C sqrt(h N\^{}-\ensuremath{\gamma}) through the block, since v\_d\ensuremath{\in}P. Middle vectors Y=Q\^{}h X are unit and preserve all orthogonality exactly, not monitored normalization inside an unknown singular basis. In particular for every \textbar j\textbar\ensuremath{\le}h, \textbar\textbar(I\ensuremath{-}P)Q\^{}j Y\textbar\textbar\ensuremath{\le}C sqrt(hN\^{}-\ensuremath{\gamma}) uniformly unit vectors of Q\^{}h S. No assumption on phase, one-leg density, collective frame, or Holonomy RMS.
-
-\subsubsection{Fixed nonlinear marker applied to the TRUE hard mask}\label{bgs-1820-fixed-nonlinear-marker-applied-to-the-true-hard-mask}
-
-TRACE1317 exact degree-two hard-Green-holonomy-cutoff theorem §cutoff separation constructs a fixed smooth real 0\ensuremath{\le}b\_0\ensuremath{\le}1 on the signed total torus, zero within an enlarged nonlinear aperture and one outside a radius r\_4 chosen strictly in a sufficiently small adapted no-wrap neighborhood. It uses a smooth ordinary total Weyl multiplier c\_0 equal one on hard aperture, so Op(c\_0)P=P exactly. Near-identity u\ensuremath{-}u\_ord displacement O(\ensuremath{\tau}) gives fixed separation; mollify Hölder b\_0(u), ordinary product with c\_0 vanishes exactly, fixed Fourier Weyl/AW errors inverse-power. Thus the symmetrized true holonomy Fourier cutoff
-
-\begin{verbatim}
-B_N = Re sum_{|v|_infinity<=N^delta} hat b_0(v) R_v,
-\end{verbatim}
-
-for sufficiently small fixed \ensuremath{\delta}\textgreater0, satisfies \textbar\textbar B\_N P\textbar\textbar\ensuremath{\le}C N\^{}-\ensuremath{\eta} and \textbar\textbar B\_N\textbar\textbar\ensuremath{\le}C. This is precisely TRACE1317's full operator-norm estimate on actual degree-two P, not its separate algebraic-eigenspace estimate or relative good centers. We only invoke its fixed cutoff separation. It holds for arbitrary sufficiently small \ensuremath{\delta}, adjusting inverse-power exponent via smooth Fourier tail. Consequently \textbar\textbar B\_N Q\^{}j Y\textbar\textbar\ensuremath{\le}C{[}N\^{}-\ensuremath{\eta}+sqrt(h N\^{}-\ensuremath{\gamma}){]} for every signed \textbar j\textbar\ensuremath{\le}h and every unit Y\ensuremath{\in}Q\^{}h S.
-
-Exact actual loop covariance gives Q\^{}-j R\_v Q\^{}j = R\_\{B\^{}-j v\}, B=L\^{}-T. Also (B\^{}-j)\^{}T=L\^{}j. Use actual TRACE1293 quantitative scalar \textbf{operator norm} comparison, iterated to balanced four legs, uniformly when frequencies are genuinely subcritical:
-
-\begin{verbatim}
-||R_l-AW(e(l*u))|| <= C[(1+|l|)N^{1/2-b_tau}+|l|^2/N].
-\end{verbatim}
-
-Because b\_0 is fixed C\ensuremath{\infty}, its absolute Fourier moments to orders 1 and 2 are finite. For \textbar j\textbar\ensuremath{\le}h\ensuremath{\le}\ensuremath{\alpha}\_1 log\_\ensuremath{\lambda} N, choose \ensuremath{\delta}\textgreater0 with \ensuremath{\delta}+\ensuremath{\alpha}\_1\textless b\_\ensuremath{\tau}\ensuremath{-}1/2; then all \textbar B\^{}-j v\textbar\ensuremath{\le}C N\^{}\{\ensuremath{\delta}+\ensuremath{\alpha}\_1\} lie within the subcritical corridor with fixed spare power. Direct weighted summation bounds the comparison error in Q\^{}-j B\_N Q\^{}j by
-
-\begin{verbatim}
-C[(1+lambda^h) N^{1/2-b_tau} + lambda^{2h}/N]
-  + C sum_{|v|>N^delta}|hat b_0(v)| <= C N^-eta1.
-\end{verbatim}
-
-Here \ensuremath{\eta}1\textgreater0 uniform h because \ensuremath{\alpha}\_1\textless b\_\ensuremath{\tau}\ensuremath{-}1/2 and b\_\ensuremath{\tau}\ensuremath{\le}1, so \ensuremath{\alpha}\_1\textless1/2 also. In the first sum use fixed weighted moments, not a growing-mode smoothness assumption. Tail uses fixed smooth b\_0, no derivative of b\_0\ensuremath{\circ}L\^{}j. Real symmetrization is harmless because AW of b\_0(L\^{}j u) is self-adjoint. Thus
-
-\begin{verbatim}
-||Q^-j B_N Q^j-AW(b_0(L^j u))||<=C N^-eta1
-\end{verbatim}
-
-uniformly \textbf{both signed dates}, up to this range. This is exact conjugation of transported holonomy labels followed by subcritical scalar comparison, not growing-time Egorov or any HS-to-state comparison requiring flat marginals.
-
-AW(b\_0(L\^{}j u)) is a positive contraction. For unit Y\ensuremath{\in}Q\^{}h S its expectation is bounded by the previous norms, so the positive tensor Husimi mass on \{\textbar L\^{}j u\textbar\ensuremath{\ge}r\_4\} is at most C{[}N\^{}-\ensuremath{\eta}+N\^{}-\ensuremath{\eta}1+sqrt(hN\^{}-\ensuremath{\gamma}){]}, since b\_0=1 there. Union over 2h+1 dates costs O(log N); the total exceptional mass is o(1) with fixed inverse-power rate. On the complement, each L\^{}j u is in the fixed small adapted cyclic ball of radius r\_4. Choosing it in the source no-wrap neighborhood means the unique small real lift at date j+1 equals L of the small lift at date j: both representatives are separated from other integral translates, as (\textbar\textbar L\textbar\textbar+1)r\_4 smaller than fixed lattice injectivity distance. Thus bounded lifts at dates +h and \ensuremath{-}h control respectively expanding and contracting coordinates of u at time zero. We get \textbar u\textbar\ensuremath{\le}C r\_4 \ensuremath{\lambda}\^{}-h. For every Y as above, Husimi mass\ensuremath{\ge}1\ensuremath{-}o(1) in this nonlinear aperture, uniformly over its true unit sphere. This is just hyperbolic small-lift geometry; no false classical exclusion of exact SUM graph.
+The operator \(\operatorname{AW}(b_0(L^ju))\) is a positive contraction. Its expectation on a unit \(Y\in Q^hS\) is bounded by the preceding norms, so the positive tensor Husimi mass on \(\{|L^ju|\ge r_4\}\), where \(b_0=1\), is at most \(C(N^{-\eta}+N^{-\eta_1}+\sqrt{hN^{-\gamma}})\). The union over \(2h+1=O(1+\log N)\) dates has exceptional mass \(o(1)\) with a fixed inverse-power rate. On the complement each \(L^ju\) lies in the fixed small adapted cyclic ball of radius \(r_4\). In this no-wrap neighborhood, the small real lift at date \(j+1\) equals the linear image of that at date \(j\): choose \((\|L\|+1)r_4\) smaller than the shortest nonzero lattice displacement. Bounded lifts at \(+h\) and \(-h\) bound the expanding and contracting coordinates at zero, yielding \(|u|\le Cr_4\lambda^{-h}\). Thus every such unit \(Y\) has Husimi mass at least \(1-o(1)\) in this aperture uniformly, by bilateral hyperbolic lift geometry, without excluding the exact SUM graph.
 
 \subsubsection{Count by the true positive nonlinear aperture trace}\label{bgs-1820-count-by-the-true-positive-nonlinear-aperture-trace}
 
-Define A\_r=actual positive tensor anti-Wick aperture for \{\textbar u\textbar\ensuremath{\le}r\}, trace normalization exactly TRACE1307, with r=C r\_4 \ensuremath{\lambda}\^{}-h (if r not small use fixed constants). Its trace satisfies
+Define \(A_r\) as the actual positive tensor anti-Wick aperture for \(\{|u|\le r\}\), with TRACE1307 trace normalization, and \(r=Cr_4\lambda^{-h}\) (fixed constants for large \(r\)). Its trace satisfies
+\[
+ \operatorname{Tr}A_r\le CN^4(r+CN^{-b_\tau})^{D_2}
+\]
+by the exact positive grid frame and collision pressure. Since \(\alpha_1<b_\tau\), \(\lambda^{-h}\ge N^{-\alpha_1}\gg N^{-b_\tau}\), giving \(\operatorname{Tr}A_r\le CN^4\lambda^{-hD_2}\). Sum \(\langle Y_i,A_rY_i\rangle\ge1-o(1)\) over an orthonormal basis of \(Q^hS\). Bessel and positivity give \((1-o(1))d_S\le\operatorname{Tr}A_r\), proving the upper bound (2) uniformly. At \(h=0\) the same argument uses a fixed aperture, or simply \(\dim E\le N^4\). No eigenvector completeness, normality, frame deficiency, or uniform full polynomial loop library is required.
 
-\begin{verbatim}
-tr A_r <= C N^4 (r+C N^-b_tau)^{D_2}
-\end{verbatim}
+\subsection{Interpretation, earlier radial obstruction, and exact limits}\label{bgs-1820-interpretation-earlier-radial-obstruction-and-exact-limits}
 
-by exact positive grid frame and collision pressure. Because \ensuremath{\alpha}\_1\textless b\_\ensuremath{\tau}, \ensuremath{\lambda}\^{}-h\ensuremath{\ge}N\^{}-\ensuremath{\alpha}\_1\ensuremath{\gg}N\^{}-b\_\ensuremath{\tau}, so this is \ensuremath{\le}C N\ensuremath{{}^4} \ensuremath{\lambda}\^{}-hD\ensuremath{{}_2}. Sum \ensuremath{\langle}Y\_i,A\_rY\_i\ensuremath{\rangle}\ensuremath{\ge}1\ensuremath{-}o(1) over an orthonormal basis of Q\^{}h S. Bessel and positivity yield (1\ensuremath{-}o(1))d\ensuremath{\le}tr A\_r, proving the upper (2) uniformly. At h=0 the same argument uses a fixed aperture; alternatively dim E\ensuremath{\le}N\ensuremath{{}^4}. No eigenvector completeness, normality, frame deficiency, or uniform full polynomial loop library is assumed.
+The unrestricted logarithmic rank curve differs from the cubic lower rank of TRACE1818 with simultaneous growing subcritical holonomy defects. At short positive logarithmic blocks (2) counts genuinely more than \(N^3\); e.g. \(h=\lfloor0.1\log_\lambda N\rfloor\) gives exponent \(4-0.1D_2>3.7\). Hence an unrestricted cubic upper is false in such blocks. As an independent check, TRACE1259's exact one-copy radial Weyl moment \(\|RT^df\|\le L_0^d\|Rf\|\), \(L_0>\lambda\), applies to each End factor with spectator identity. The tensor product of two one-copy input label balls of radius \(W=N^{1-c\log L_0-\varepsilon}\), with positive exponent and total clocks \(m\le c\log N\), has dimension \(\asymp W^4\). Each unit vector has individual radial moment at most \(CW\); total exterior of its actual \(Q^d\) image is at most \(CL_0^d W/(\tau N)\) in norm by union of individual label tails. Its initial total is inside the hard broad aperture eventually; intersecting with \(\operatorname{ran}\Pi^\perp\) loses at most two dimensions. The monitor/free telescope gives norm \(1-O((1+\log N)N^{-\varepsilon}/\tau)\) throughout \(m\), or \(1-O(N^{-\varepsilon}/\tau)\) by summing the geometric bound over dates. This establishes the independent unrestricted lower rank \(\gtrsim N^{4(1-c\log L_0-\varepsilon)}\), weaker than (2) but without packet localization or phase/winding assertions, and recovers the earlier single-vector radial obstruction. The stronger lower bound (2) uses the thin signed-total collision window rather than separate radial restrictions.
 
-\subsection{3. Interpretation, earlier radial obstruction, and exact limits}\label{bgs-1820-interpretation-earlier-radial-obstruction-and-exact-limits}
+The bounds in (2) are a finite-time rank law from positive classical signed-additive pressure and actual quantum near-lossless propagation/escape up to the stated winding and packet horizons. They do not extend to supercritical times. TRACE1317's relative good-packet comparison at larger \(|j|\), for a subspace initially concentrated in radius \(r\), has additional additive mixed-state error \(CN^4r^{D_2}(N^{-2\gamma'}+N^{-c'})\) per date. This is not a rank times error: repeated shrinking can accumulate errors of earlier larger volume exceeding the desired supercritical rank. Such errors are not removed here. Nor does (2) transfer a longer-time finite future transfer subcubic upper to this short clock or imply area-flat or polynomial one-design constraints for all counted vectors. Actual fixed-time pin local statistics, canonical energy, general monitored polylogarithmic half-gap and supercritical physical rank upper remain open.
 
-The unrestricted logarithmic rank curve differs from the cubic lower rank 1818 with simultaneous growing subcritical holonomy defects. At short positive c log N blocks, (2) counts genuinely more than N\ensuremath{{}^3} (e.g.~h=.1 log\_\ensuremath{\lambda} N gives exponent 4\ensuremath{-}.1D\ensuremath{{}_2}\textgreater3.7). Thus an unrestricted cubic upper at such a block would be false. As a simpler independent check, TRACE1259's exact one-copy radial Weyl moment \textbar\textbar R T\^{}d f\textbar\textbar\ensuremath{\le}L\_0\^{}d\textbar\textbar Rf\textbar\textbar{} for L\_0\textgreater \ensuremath{\lambda} applies to each End factor with spectator identity. The tensor product of two one-copy input label balls radius W=N\^{}\{1\ensuremath{-}c log L\_0\ensuremath{-}\ensuremath{\varepsilon}\}, for total clocks m\ensuremath{\le}c log N with exponent positive, has dimension \ensuremath{\asymp}W\ensuremath{{}^4}. Every unit vector there has individual radial moment\ensuremath{\le}C W, and the total exterior of its actual Q\^{}d image bounded by C L\_0\^{}d W/(\ensuremath{\tau} N) from union of individual label tails. Its initial total inside broad for large N, and subtracting Haar loses at most 2 dimensions (or intersect with \ensuremath{\Pi}\^{}\ensuremath{\perp}). Exact monitor/free telescope yields norm\ensuremath{\ge}1\ensuremath{-}O(N\^{}-\ensuremath{\varepsilon}/\ensuremath{\tau}) at all dates through m. This gives independent unrestricted rank lower \ensuremath{\gtrsim}N\^{}\{4(1\ensuremath{-}c log L\_0\ensuremath{-}\ensuremath{\varepsilon})\}, weaker than pressure (2) but without any packet localization; no clock phase or small winding assertion. It also recovers the earlier long single-vector radial obstruction as a limiting case. The stronger lower in (2) uses the full signed-total thin collision window conditional independent area law instead of each factor radial restriction.
-
-The bounds in (2) can be viewed as an exact finite-time rank law from positive classical signed-additive pressure and \textbf{actual} quantum near-lossless propagation/escape up to the stated subcritical winding and packet horizon. They do not extrapolate to supercritical times. TRACE1317 relative good-packet comparison at somewhat larger \textbar j\textbar{} gives, if a subspace is initially concentrated in radius r, an additional additive mixed-state error C N\ensuremath{{}^4} r\^{}\{D\ensuremath{{}_2}\}(N\^{}-2\ensuremath{\gamma}'+N\^{}-c') per date. This is not a rank times error, so a naïve repeated bootstrap to smaller apertures can leave accumulated errors of the earlier larger volume, potentially exceeding the desired supercritical rank. No such error removed here. Nor does (2) transfer the larger-time finite future transfer subcubic upper to this short clock, or say all singular vectors near the bound obey area-flat or polynomial one-design constraints. Actual fixed-time pin local statistics, canonical energy, general monitored polylog half-gap, and supercritical physical rank upper remain open.
-
-Dependencies: actual low-total geometry TRACE1259; physical hold/strict buffer TRACE1286, TRACE1317; genuine fixed broad P TRACE1603; actual quantitative norm scalar characters TRACE1293 and normal frame convolution TRACE1296, TRACE1812/1817; arbitrary-order true pointwise packet propagation TRACE1312; exact collision pressure and positive aperture trace TRACE1307. The elementary positive spectral-projector trace argument is as in TRACE1817/1818. No new external theorem leaf. Finite follow-up guards should test both signed no-wrap geometry, exact telescoping squared losses for genuine unitary compression examples, rank from positive covariance trace and graph pressure exponent arithmetic; analytic source proofs remain distinct.
+\textbf{Proof and verification scope.} Actual low-total geometry TRACE1259; physical confinement and strict buffer TRACE1286, TRACE1317; genuine broad \(P\) TRACE1603; quantitative norm scalar characters TRACE1293 and frame convolution TRACE1296, TRACE1812/1817; fixed-order pointwise packet propagation TRACE1312; exact collision pressure and positive aperture trace TRACE1307. The positive spectral-projector rank argument is as in TRACE1817/1818. Finite controls and Lean kernels address signed no-wrap geometry, exact unitary-compression squared-loss telescopes, positive covariance rank budget and graph pressure arithmetic, not the full analytic law. No new external theorem leaf.
 \endgroup
 
 \begingroup
 \setlength{\emergencystretch}{6em}
-\section{Actual supercritical centered logarithmic singular-rank LOWER bound from collision-conditioned graph Lyapunov gaps}\label{bgs-1820-companion-native-hard-monitor-supercritical-collision-pressure-lower-actual-supercritical-centered-logarithmic-singular-rank-lower-bound-from-collision-conditioned-graph-lyapunov-gaps}
+\section{Supercritical centered logarithmic singular-rank lower bound from actual collision-conditioned graph Lyapunov gaps}\label{bgs-1820-companion-native-hard-monitor-supercritical-collision-pressure-lower-actual-supercritical-centered-logarithmic-singular-rank-lower-bound-from-collision-conditioned-graph-lyapunov-gaps}
 
-\textbf{Companion to BGS-TRACE-1820.} Separate exact supercritical \textbf{lower only} extension: literal \ensuremath{\beta}=.5+1e\ensuremath{-}160, all integer h\ensuremath{\le}\ensuremath{\beta}log\_\ensuremath{\lambda}N, true near-unit complementary singular rank\ensuremath{\ge}c N\ensuremath{{}^4} \ensuremath{\lambda}\^{}-hD2. Relative graph Lyapunov mean signed gaps \textgreater5e\ensuremath{-}159, good prefixes within collision window n\_h=h+n0, trim only physical area tuples mass\ensuremath{\ge}p\_h/2. Transfer signed cumulative bounds to rounded centers, actual TRACE1312 arbitrary-order packet, same exact positive covariance rank. No matching upper, phase/winding, longer clock or pin.
+\textbf{Companion to BGS-TRACE-1820.} This separate result extends only the lower bound of
+\BgsSource{mathematics/fixed-map/native-hard-monitor-logarithmic-pressure-rank-law.md}{the matching sub-Ehrenfest rank law}
+to a strictly super-half-Ehrenfest interval, using actual collision-conditioned Lyapunov prefixes from TRACE1312 instead of a worst-case global signed expansion ceiling.
+% Historical principal source SHA256 ffd6793f908125a7142b16b673dfab8d58760f0b97acb11e266f64f455fe2faf.
+The matching subcritical upper theorem is unchanged. There is no supercritical matching upper, common-phase or collective winding residual assertion, eigenvalue count, longer-time gap, or pinned law.
 
-\textbf{Separate prospective companion to the reviewed matching sub-Ehrenfest rank law} \nolinkurl{native-hard-monitor-logarithmic-pressure-rank-law.md}, SHA256 \texttt{\nolinkurl{ffd6793f908125a7142b16b673dfab8d58760f0b97acb11e266f64f455fe2faf}}. The matching subcritical upper theorem is unchanged. The new result extends just its near-lossless true singular-rank \textbf{lower} bound into a strictly super-half-Ehrenfest interval, using actual collision-conditioned good Lyapunov prefixes from TRACE1312 rather than its worst-case global signed expansion ceiling. There is no supercritical upper assertion, no common-phase or collective winding residual constraint, no eigenvalue count, no near-unit longer-time power gap, and no pin result.
+\subsection{Statement and numerical horizon}\label{bgs-1820-companion-native-hard-monitor-supercritical-collision-pressure-lower-statement-and-numerical-horizon}
 
-\subsection{1. Statement and numerical horizon}\label{bgs-1820-companion-native-hard-monitor-supercritical-collision-pressure-lower-statement-and-numerical-horizon}
+At literal fixed \(\tau=10^{-80}\), \(N=41^n\), let \(Q=\operatorname{Ad}(U_N)^{\otimes2}\), \(P\) the actual ordinary four-endpoint hard broad total-residue projector of TRACE1603 (adapted radius \(2048\tau N\)), \(\Pi\) the projection onto the two-dimensional Haar place-permutation space, \(E=\operatorname{ran}P\cap\operatorname{ran}(\Pi)^\perp\), and \(A=PQP|_E\). Let
+\[
+ \lambda=3+2\sqrt2,\quad H=\log\lambda,\quad b_\tau=(1+10^{-70})^{-1},
+ \quad D_2\in(2-10^{-244},2)
+\]
+be as in TRACE1307, and put \(\beta=1/2+10^{-160}\). There exist fixed \(\gamma_*>0\), \(c>0\), and \(N_0\) such that uniformly at tower levels \(N\ge N_0\) and every integer \(0\le h\le\beta\log_\lambda N\),
+\[
+ \#\{j:\sigma_j(A^{2h})\ge1-N^{-\gamma_*}\}\ge cN^4\lambda^{-hD_2}.\tag{1}
+\]
+In particular the centered total clock may reach \(2\lfloor(1/2+10^{-160})\log_\lambda N\rfloor\), exceeding the ordinary full-Ehrenfest \(\log_\lambda N\) clock by a fixed positive asymptotic fraction, extremely small at the literal coupling. The positive pressure exponent curve of the primary theorem now gives a lower bound at these supercritical dates: since \(\beta D_2>1\), the terminal lower exponent \(4-\beta D_2\) is strictly below 3. This guarantees a surviving subspace, not its exact rank scale or any upper bound. Constants and onset depend on fixed literal coupling and actual Gibbs/quantum inputs; no practically accessible finite threshold is asserted.
 
-At literal fixed physical \ensuremath{\tau}=10\^{}-80, N=41\^{}n, let Q=Ad(U\_N)\^{}\ensuremath{\otimes}2, P the actual ordinary four-endpoint hard broad total-residue projector of TRACE1603 (adapted radius 2048\ensuremath{\tau} N), \ensuremath{\Pi} the fixed two-dimensional Haar place-permutation space, E=ran P\ensuremath{\cap}\ensuremath{\Pi}\^{}\ensuremath{\perp}, A=PQP\textbar\_E. Let \ensuremath{\lambda}=3+2\ensuremath{\surd}2, H=log \ensuremath{\lambda}, b\ensuremath{\tau}=(1+10\^{}-70)\^{}-1, and actual additive collision pressure exponent D\ensuremath{{}_2}\ensuremath{\in}(2\ensuremath{-}10\^{}-244,2) from TRACE1307. Put
+More generally, any fixed positive \(\beta<b_\tau\) with \(\beta\kappa/H<1/2\) for some \(\kappa\) strictly between the maximum of the eight signed graph-coordinate Lyapunov means and \(H\) works, with corresponding constants. The explicit choice is justified below.
 
-\begin{verbatim}
-beta = 1/2 + 10^-160.
-\end{verbatim}
+\subsection{Genuine collision event with relative good signed prefixes}\label{bgs-1820-companion-native-hard-monitor-supercritical-collision-pressure-lower-genuine-collision-event-with-relative-good-signed-prefixes}
 
-There are fixed \ensuremath{\gamma}\_*\textgreater0, c\textgreater0, N\ensuremath{{}_0} with, uniformly all tower levels N\ensuremath{\ge}N\ensuremath{{}_0} and all integer 0\ensuremath{\le}h\ensuremath{\le}\ensuremath{\beta} log\_\ensuremath{\lambda} N,
+Use actual structural conjugacy \(h_{\rm map}F=Lh_{\rm map}\), distinct from the integer half-clock \(h\). Put \(u(Z)=h_{\rm map}(Z_1)+h_{\rm map}(Z_2)-h_{\rm map}(Z_3)-h_{\rm map}(Z_4)\) for four independent normalized physical area variables. Fix \(r_0>0\) sufficiently small for both the strict ordinary broad aperture margin in the primary theorem and the TRACE1312 relative conditioning Bowen radius \(\delta_0\), with \(r_0\le\delta_0\). The event \(U_h=\{|u|\le r_0\lambda^{-h}\}\) has probability \(p_h\asymp\lambda^{-hD_2}\) uniformly by TRACE1307. Every signed classical date \(-h\le j\le h\) on this event has \(\|L^ju\|\le Cr_0\), so the ordinary physical total is strictly in the actual aperture with fixed margin from the near-identity conjugacy. This is a finite-radius four-independent-area event, not an auxiliary selected exact SUM graph.
 
-\begin{verbatim}
-#{j: sigma_j(A^{2h})>=1-N^-gamma_*} >= c N^4 lambda^-hD_2 .                (1)
-\end{verbatim}
+Let
+\[
+ n_h=\left\lfloor H^{-1}\log\!\left(\frac{\delta_0}{r_0\lambda^{-h}}\right)\right\rfloor
+ =h+n_0,\qquad
+ n_0=\lfloor H^{-1}\log(\delta_0/r_0)\rfloor\ge0.
+\]
+The graph-mean/relative-deviation theorem of
+\BgsSource{mathematics/fixed-map/native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md}{TRACE1312}
+gives at degree four and literal \(\tau\), for each coordinate \(i\), \(H-\chi_i^{\rm gr}>5\cdot10^{-159}\), for both forward unstable and inverse expanding stable means (equality by the source's determinant-one angle coboundary). Choose \(\kappa=H-10^{-159}\), strictly above all these means. Since \(1<H<2\) and \(\beta\ge1/2\),
+\[
+\begin{aligned}
+ \frac{\beta\kappa}{H}
+ &=\beta-\frac{\beta\,10^{-159}}{H}\\
+ &<\tfrac12+10^{-160}-\tfrac14\,10^{-159}
+ =\tfrac12-1.5\cdot10^{-160}.
+\end{aligned}\tag{2}
+\]
+Also \(\beta<b_\tau\) (indeed \(b_\tau>0.99\)). Fix prefix threshold \(b_0=1/100\). All relative graph comparison constants may depend on the fixed \(\kappa,b_0\), but not aperture \(h\). For each sign and each of the four coordinates, TRACE1312's relative deviation estimate conditioned on \(U_h\) gives, with exceptional probability \(O(e^{-cn_h})\), every contiguous segment inside \([-n_h,n_h]\) of length at least \(b_0n_h\) with signed expansion sum bounded by \(\kappa\) times its length. Apply the relative exponential estimate to each interval and the \(O(n_h^2)\) union bound (absorbed into a smaller fixed exponent), including both signs. For each prefix \(j\le h\) above threshold, this provides \(\kappa j\) both forward and inverse, using the inverse expanding observable on a signed interval inside \([-h,h]\). No interval outside the collision Bowen window is required. The inverse prefix uses dates \([-j+1,0]\) or \([-j,-1]\) according to its starting-point convention; both are permitted.
 
-In particular the true centered total clock may reach \texttt{2\ floor((1/2+10\^{}-160)\ log\_\ensuremath{\lambda}\ N)}, exceeding the ordinary full-Ehrenfest \texttt{log\_\ensuremath{\lambda}\ N} by a fixed positive asymptotic fraction (tiny at literal coupling). The rank scale is the same positive pressure exponent curve as the preceding theorem, now at supercritical \textbf{lower-only} dates. Since \ensuremath{\beta}D\ensuremath{{}_2}\textgreater1, the last lower exponent \texttt{4\ensuremath{-}\ensuremath{\beta}D\ensuremath{{}_2}} is strictly below 3; this is a substantial surviving subspace but does not assert an upper rank or that its rank equals that power at those dates. Constants/onset depend on fixed literal coupling, true Gibbs and quantum comparison inputs; no practically accessible finite N threshold is claimed.
+Use the fixed actual uniform signed multiplier ceiling \(\Lambda_u\) with \(\log\Lambda_u<3\) (the literal near-\(\lambda\) ceiling is much smaller). For \(h\le \frac18\log_\lambda N\), take all of \(U_h\): accumulated expansion is at most \(h\log\Lambda_u\le(3/8)\log N\) since \(H>1\). For \(h>\frac18\log_\lambda N\), restrict to the relative good area subset \(V_h\subset U_h\) of mass at least \(p_h(1-O(e^{-cn_h}))\ge p_h/2\), uniformly for large enough \(N\). Prefixes \(j\ge b_0n_h\) obey \(\kappa j\le\kappa h\le(1/2-1.5\cdot10^{-160})\log N\) by (2). Shorter prefixes obey \(b_0n_h\log\Lambda_u\le(3b_0\beta/H)\log N+O(1)<\tfrac14\log N\) eventually. Therefore in both cases, for the exact selected physical centers and both expanding signs, one-sided cumulative expansion satisfies
+\[
+ \sum_{t<j}\phi_{\rm signed}(F_{\rm signed}^tZ_i)
+ \le (\tfrac12-10^{-160})\log N,
+ \quad 0\le j\le h,\quad Z\in V_h,\quad 1\le i\le4.\tag{3}
+\]
+The sums begin at \(t=0\); when \(h\) is bounded \(V_h=U_h\) by definition. For all \(h\) in the range, \(p_h/2\le p'_h=m_0^{\otimes4}(V_h)\le p_h\), preserving the exact pressure scale up to constants. No conditioning on rounded grids or replacing the actual Gibbs law by Haar is used.
 
-More generally any fixed \ensuremath{\beta} with \ensuremath{\beta}\textless b\ensuremath{\tau} and \ensuremath{\beta} \ensuremath{\kappa}/H\textless1/2 for some \ensuremath{\kappa} between the maximum of the eight signed graph-coordinate Lyapunov means and H works, with corresponding constants. The explicit \ensuremath{\beta} above is justified below.
+\subsection{Rounded centers and actual packet propagation}\label{bgs-1820-companion-native-hard-monitor-supercritical-collision-pressure-lower-rounded-centers-and-actual-packet-propagation}
 
-\subsection{2. Genuine collision event with relative good signed prefixes}\label{bgs-1820-companion-native-hard-monitor-supercritical-collision-pressure-lower-genuine-collision-event-with-relative-good-signed-prefixes}
+Round physical endpoints independently to nearest equal-area coherent cells, with deterministic ties. Let \(\Gamma_Z\) be the actual normalized four-leg product Gaussian packet including conjugated incoming factors. Do not retest or replace the exact good area event \(V_h\) after rounding. Instead use the actual signed global torus Lipschitz bound \(\Lambda=\lambda^{1/b_\tau}\) of TRACE1293. For \(|j|\le h\) the rounded and original selected center orbits differ, by the Lipschitz estimate of TRACE-1297, by at most \(C\Lambda^h/N\le CN^{\beta/b_\tau-1}\), an inverse power since \(\beta<b_\tau\), uniformly in \(h\). The signed expanding logarithmic multiplier observables in the physical frozen moving line norms are Hölder by actual uniform hyperbolicity, as in TRACE1312, equivalently by composing the conjugacy Hölder observable with \(h_{\rm map}\). Their cumulative difference through \(O(\log N)\) dates is \(O(\log N\,N^{-c_H})=o(1)\) for fixed \(c_H>0\). For large \(N\), (3) at the rounded centers thus holds with smaller fixed margin, for example
+\[
+ \text{cumulative signed log multiplier}\le(\tfrac12-5\cdot10^{-161})\log N.\tag{4}
+\]
+The same orbit comparison eventually preserves the strict selected ordinary aperture interior with half the original fixed positive margin. The rounded nonlinear total need not equal that of \(Z\) or belong to \(V_h\).
 
-Use actual h\_map F=L h\_map, with h\_map denoting the structural conjugacy distinguished from integer half-clock h, u(Z)=h\_map(Z\ensuremath{{}_1})+h\_map(Z\ensuremath{{}_2})\ensuremath{-}h\_map(Z\ensuremath{{}_3})\ensuremath{-}h\_map(Z\ensuremath{{}_4}) for four independent physical normalized area variables. Fix r0\textgreater0 sufficiently small both for the strict ordinary broad aperture margin in the reviewed theorem and for the TRACE1312 relative conditioning Bowen radius \ensuremath{\delta}0; take r0\ensuremath{\le}\ensuremath{\delta}0. Event U\_h=\{\textbar\textbar u\textbar\textbar\ensuremath{\le}r0 \ensuremath{\lambda}\^{}-h\}, probability p\_h. By actual TRACE1307, p\_h\ensuremath{\asymp}\ensuremath{\lambda}\^{}-hD\ensuremath{{}_2} uniformly, and all exact pointwise classical signed dates \ensuremath{-}h\ensuremath{\le}j\ensuremath{\le}h have L\^{}j u with norm\ensuremath{\le}C r0, hence strictly in physical ordinary aperture interior with fixed margin by the actual near-identity structural conjugacy. This is the same true sitewise condition as in the reviewed predecessor, not an auxiliary selected equal-SUM graph only.
+Apply TRACE1312's arbitrary fixed-order positive moments and hard-aperture leakage, whose pointwise estimate (unlike the earlier segment-based recurrence) needs only (4) and fixed-order local caps. For sufficiently small fixed \(\nu>0\) and fixed moment order \(p\) (even \(p=1\) suffices for one inverse-power), true signed packet Husimi mass outside radius \(Cr_N\), \(r_N=N^{-\nu}\), about the evolved rounded center is bounded by
+\[
+ C_p(1+\log N)^pN^{-2p(5\cdot10^{-161}-\nu)}.
+\]
+Choose \(\nu<(5\cdot10^{-161})/2\) satisfying also the fixed derivative-order conditions of the theorem. This is uniform \(O(N^{-c})\) with fixed \(c>0\), tiny but strictly positive, for all selected centers and signed dates. The pointwise estimate concerns the actual packet at the actual rounded center, not approximation of its evolved wavefunction by a Gaussian. Since \(r_N\to0\), localized endpoint neighborhoods eventually fit inside the strict ordinary aperture after summation. True tensor product coherent probability for these propagated product packets is a product, so union over four individual exteriors suffices. The exact two-pair Husimi/Weyl ambiguity convolution (TRACE1296, TRACE1812 \S7, TRACE1817 \S6) converts this through centered variance \(O(N)\) and a fixed physical margin into
+\[
+ \sup_{Z\in V_h,\,|j|\le h}\|(I-P)Q^j\Gamma_Z\|^2\le CN^{-\kappa_0}\tag{5}
+\]
+for some fixed \(\kappa_0>0\), independent of \(h\). The actual broad \(P\) and Haar \(\Pi\) are unchanged; no nonlinear quantum hard projector is used. Although the fixed margin is extraordinarily small, eventual arbitrary tower sizes make the inverse-power bound valid.
 
-Let n\_h=floor(H\^{}-1 log(\ensuremath{\delta}0/(r0 \ensuremath{\lambda}\^{}-h)))=h+n0 with integer n0=floor(H\^{}-1 log(\ensuremath{\delta}0/r0))\ensuremath{\ge}0. TRACE1312 \nolinkurl{native_graph_conditioned_lyapunov_and_arbitrary_moment_packet_localization.md}, Graph mean and relative deviation theorem, gives for d=4 and literal \ensuremath{\tau}
+\subsection{Positive conditioned covariance and rank lower extraction at true initial clock}\label{bgs-1820-companion-native-hard-monitor-supercritical-collision-pressure-lower-positive-conditioned-covariance-and-rank-lower-extraction-at-true-initial-clock}
 
-\begin{verbatim}
-H-chi_i^gr > 5*10^-159
-\end{verbatim}
+On the selected area event \(V_h\), define middle covariance
+\[
+ \Omega_h=(p'_h)^{-1}\int_{V_h}|\Gamma_Z\rangle\langle\Gamma_Z|\,dm_0^{\otimes4}(Z).
+\]
+Its trace equals one and
+\[
+ 0\le\Omega_h\le(p'_hN^4)^{-1}I\le2(p_hN^4)^{-1}I.\tag{6}
+\]
+Indeed unconditioned independent four-area mesh sampling gives \(I/N^4\) by exact positive one-leg frame resolution. Restriction to any measurable subset is positively dominated, regardless of partial cells, rounded-label coincidences or conditional grid marginals. Trimming the relative bad area event therefore changes the rank budget by at most a factor two, without trimming a desired quantum subspace.
 
-for each graph coordinate i, for both forward unstable and inverse expanding stable mean (the equality of signed means by determinant-one angle coboundary is established in that source). Choose \ensuremath{\kappa}=H\ensuremath{-}10\^{}-159, strictly above every such mean. Since 1\textless H\textless2, \ensuremath{\beta}\ensuremath{\ge}1/2 and the numerical \ensuremath{\beta} above obey
+As in the primary theorem, let \(Y\) be an auxiliary random vector of covariance \(Q^{-h}\Omega_hQ^h\). It has mean squared norm one, cap (6), and by (5) \(\mathbb E\|(I-P)Q^dY\|^2\le CN^{-\kappa_0}\) for \(0\le d\le2h\). Project initially to \(x=J_EY\), \(J_E=P(I-\Pi)\), orthogonal since \(P\Pi=\Pi\). Rank \(\Pi=2\) gives \(\mathbb E\|\Pi Y\|^2\le4/(p_hN^4)\), inverse-power uniformly since \(p_hN^4\gtrsim N^{4-\beta D_2}\), \(\beta<1\), \(D_2<2\). Thus \(\Lambda^c=J_EQ^{-h}\Omega_hQ^hJ_E\) has trace \(1-O(N^{-\kappa_1})\), cap (6), and \(\mathbb E\|x-Y\|^2=O(N^{-\kappa_1})\) for fixed \(\kappa_1>0\). Unitarity gives every free-date exterior of \(x\) through \(2h\) expected squared norm \(O(N^{-\kappa_1})\), decreasing the exponent if necessary. The true \(A=PQP|_E\) is a contraction since \(Q\) fixes \(\operatorname{ran}\Pi\). The monitor/free recurrence and Cauchy--Schwarz yield \(\mathbb E\|A^{2h}x-Q^{2h}x\|^2\le C(2h)^2N^{-\kappa_1}\). The positive loss form \(L_{2h}=I_E-(A^{2h})^*A^{2h}\) satisfies
+\[
+ \operatorname{Tr}(L_{2h}\Lambda^c)
+ \le2\sqrt{\mathbb E\|x\|^2\,\mathbb E\|A^{2h}x-Q^{2h}x\|^2}
+ =O(N^{-\kappa_2})
+\]
+with fixed \(\kappa_2>0\) after absorbing logs; the loss is zero for \(h=0\).
 
-\begin{verbatim}
-beta kappa/H = beta - beta*10^-159/H
-        < 1/2 + 10^-160 - (1/4)*10^-159
-        = 1/2 - 1.5*10^-160.                             (2)
-\end{verbatim}
+Choose \(\gamma_*\in(0,\kappa_2/2)\). The spectral projection \(G=1_{[0,N^{-\gamma_*}]}(L_{2h})\) has covariance mass at least \(1/2\) eventually because \(\operatorname{Tr}((I_E-G)\Lambda^c)\le N^{\gamma_*}\operatorname{Tr}(L_{2h}\Lambda^c)=o(1)\). By (6), \(\operatorname{rank}G\ge p_hN^4/4\ge cN^4\lambda^{-hD_2}\). Every unit vector in the range of \(G\) has squared survival at least \(1-N^{-\gamma_*}\), hence meets the singular threshold \(1-N^{-\gamma_*}\) by taking square roots and min--max. This proves (1) with fixed constants uniformly over \(h\); no phase optimization or other joint residual assumption.
 
-Also \ensuremath{\beta}\textless b\ensuremath{\tau} (indeed b\ensuremath{\tau}\textgreater0.99). Fix prefix threshold b0=1/100. All graph relative comparison constants may depend on \ensuremath{\kappa},b0 but fixed independent of the aperture h. For each sign and each of four coordinates, TRACE1312 equation graph-localization-ld implies that conditioned on U\_h, with exceptional probability O(exp(\ensuremath{-}c n\_h)), all contiguous segments inside {[}\ensuremath{-}n\_h,n\_h{]} of length\ensuremath{\ge}b0 n\_h have signed expansion sum at most \ensuremath{\kappa} times their length. This follows by the stated relative exponential deviation on each interval and the O(n\_h\ensuremath{{}^2}) union bound; both signs are included. In particular every forward prefix of length j\ensuremath{\le}h above threshold has its sum \ensuremath{\le}\ensuremath{\kappa}j, and every inverse prefix uses the inverse expanding observable at a signed interval within {[}\ensuremath{-}h,h{]} and has the same bound. No interval outside the collision Bowen window is needed because n\_h\ensuremath{\ge}h. Exact t-index convention for inverse prefix may use {[}\ensuremath{-}j+1,0{]} (inverse observable at its starting orbit location) or {[}\ensuremath{-}j,\ensuremath{-}1{]} under the corresponding convention; both are inside the permitted window.
+\subsection{Scope}\label{bgs-1820-companion-native-hard-monitor-supercritical-collision-pressure-lower-scope}
 
-Use a fixed actual uniform signed expanding multiplier upper bound \ensuremath{\Lambda}\_u with log \ensuremath{\Lambda}\_u\textless3 (the literal near-\ensuremath{\lambda} ceiling in TRACE1312 is much smaller). If h\ensuremath{\le}(1/8)log\_\ensuremath{\lambda} N, take the entire event U\_h good: every accumulated expansion through \textbar j\textbar\ensuremath{\le}h is at most h log \ensuremath{\Lambda}\_u\ensuremath{\le}(3/8)log N since H\textgreater1. If h\textgreater(1/8)log\_\ensuremath{\lambda} N, restrict U\_h to the above relative-good subset V\_h of exact physical area tuples. Its relative mass is 1\ensuremath{-}O(exp(\ensuremath{-}c n\_h))\ensuremath{\ge}1/2 uniformly these h for all sufficiently large N. For prefixes j\ensuremath{\ge}b0 n\_h, the signed accumulated starting-point expansion \ensuremath{\le}\ensuremath{\kappa} j\ensuremath{\le}\ensuremath{\kappa} h\ensuremath{\le}(1/2\ensuremath{-}1.5\ensuremath{\cdot}10\^{}-160)log N by (2). For shorter j, uniform signed expansion gives \ensuremath{\le}b0 n\_h log \ensuremath{\Lambda}\_u, which is at most \texttt{(3\ b0\ \ensuremath{\beta}/H)log\ N\ +\ O(1)} and hence \textless(1/4)log N for large N. Thus in either short or long h case all four coordinates and both signed directions of exact selected physical centers satisfy the \textbf{one-sided cumulative} expansion bound
-
-\begin{verbatim}
-sum_{t<j} phi_signed(F_signed^t Z_i) <= (1/2-10^-160) log N,
-         0<=j<=h,  ZinV_h, i=1,...,4.                           (3)
-\end{verbatim}
-
-At h bounded V\_h=U\_h by definition. For every h in range, actual good-event mass p'\_h=area\^{}\ensuremath{\otimes}4(V\_h) satisfies p\_h/2\ensuremath{\le}p'\_h\ensuremath{\le}p\_h. Thus its pressure scale stays exact up to fixed constants. No probability conditioning on rounded grids or replacement of actual Gibbs law by Haar.
-
-\subsection{3. Rounded centers and actual packet propagation}\label{bgs-1820-companion-native-hard-monitor-supercritical-collision-pressure-lower-rounded-centers-and-actual-packet-propagation}
-
-Round independently each physical endpoint of Z to its nearest equal-area coherent grid cell (deterministic ties), and let \ensuremath{\Gamma}\_Z denote the resulting unit actual four-leg product Gaussian packet including conjugated incoming factors. The exact good-area event V\_h is \textbf{not} retested or replaced after rounding. Instead transfer its uniform cumulative expansion bounds to the rounded centers as follows.
-
-The actual signed global torus Lipschitz bound in TRACE1293 is \ensuremath{\Lambda}=\ensuremath{\lambda}\^{}\{1/b\ensuremath{\tau}\}; hence for \textbar j\textbar\ensuremath{\le}h, the rounded center orbit and original selected orbit differ by at most C \ensuremath{\Lambda}\^{}h/N \ensuremath{\le} C N\^{}\{\ensuremath{\beta}/b\ensuremath{\tau}\ensuremath{-}1\}, an inverse power because \ensuremath{\beta}\textless b\ensuremath{\tau} (uniformly all h). The positive expanding signed logarithmic multiplier observables in the physical frozen moving line norms are Hölder by actual uniform hyperbolicity (as in TRACE1312's graph theorem; equivalently compose its conjugacy Hölder observable with h\_map). Their cumulative difference through at most h=O(log N) dates is then O(log N N\^{}\{-c\_H\})=o(1), with c\_H\textgreater0 fixed. Large N therefore gives (3) at the rounded centers with smaller fixed margin, e.g.
-
-\begin{verbatim}
-cumulative signed log multiplier <= (1/2-5*10^-161) log N .   (4)
-\end{verbatim}
-
-This also transfers exact selected classical aperture interior to those rounded center orbits, with half the fixed positive physical margin, eventually. We do not require the exact nonlinear total of the rounded centers to equal that of Z or belong to V\_h.
-
-Apply actual TRACE1312 §Arbitrary fixed-order positive moments and hard-aperture packet leakage. Its pointwise estimate, unlike its earlier segment-based recurrence, requires only (4) and fixed-order local caps. For fixed sufficiently small \ensuremath{\nu}\textgreater0 and fixed moment p (even p=1 suffices for one inverse-power), its true signed packet Husimi mass outside radius C r\_N, r\_N=N\^{}-\ensuremath{\nu}, about its evolved rounded physical center is at most
-
-\begin{verbatim}
-C_p(1+log N)^p N^{-2p(5*10^-161-nu)}.
-\end{verbatim}
-
-Choose \ensuremath{\nu}\textless{} (5\ensuremath{\cdot}10\^{}-161)/2 and additionally satisfy the fixed derivative-order bounds of that theorem; hence uniform O(N\^{}-c) with some c\textgreater0 (tiny but strictly positive), at all selected centers and \textbar j\textbar\ensuremath{\le}h. The pointwise estimate is applied to the actual coherent packet at its actual rounded center, not an approximation of its evolved wavefunction by a Gaussian. Since r\_N\ensuremath{\to}0, all positively localized endpoint neighborhoods eventually lie within the strict ordinary aperture interior after fixed coordinate summation. True tensor product coherent probability is a product for these propagated product packets; union bound on the four individual exteriors suffices. The exact actual two-pair Husimi/Weyl ambiguity convolution of TRACE1296, TRACE1812 §7 and TRACE1817 §6 (as in the reviewed upper/lower source) with combined centered variance O(N) and fixed physical margin converts this into the actual hard exterior squared norm bound
-
-\begin{verbatim}
-sup_{ZinV_h, |j|<=h} ||(I-P)Q^j Gamma_Z||^2 <= C N^-kappa0            (5)
-\end{verbatim}
-
-for some fixed \ensuremath{\kappa}0\textgreater0 independent of h. The true broad P and Haar \ensuremath{\Pi} remain unchanged, no nonlinear quantum hard projector. The fixed margin is extraordinarily small \ensuremath{\tau} but N eventually arbitrarily large, so inverse-power asymptotic valid.
-
-\subsection{4. Positive conditioned covariance and rank lower extraction at true initial clock}\label{bgs-1820-companion-native-hard-monitor-supercritical-collision-pressure-lower-positive-conditioned-covariance-and-rank-lower-extraction-at-true-initial-clock}
-
-Define middle covariance on selected \emph{area} event V\_h,
-
-\begin{verbatim}
-Omega_h=(p'_h)^-1 int_{V_h} |Gamma_Z><Gamma_Z| d(area^tensor4)(Z).
-\end{verbatim}
-
-Its trace one and op cap
-
-\begin{verbatim}
-0<=Omega_h<= (p'_h N^4)^-1 I <= 2 (p_h N^4)^-1 I                 (6)
-\end{verbatim}
-
-are exact: unconditioned independent four physical area mesh sampling has covariance I/N\ensuremath{{}^4} by actual positive one-leg coherent frame resolution, restriction to any measurable subset gives positive domination, regardless of partial cells, rounded-label collisions, or any conditional grid marginal. This is why trimming the exact relative good area event incurs no rank loss beyond factor two. No trimming of desired quantum subspace is imposed.
-
-Follow the exact lower extraction of the reviewed predecessor. Let Y be auxiliary random vector of covariance Q\^{}-h \ensuremath{\Omega}\_h Q\^{}h (second moments suffice). Then trace1, op cap (6), and E\textbar\textbar(I\ensuremath{-}P)Q\^{}dY\textbar\textbar\ensuremath{{}^2}\ensuremath{\le}C N\^{}-\ensuremath{\kappa}0 for 0\ensuremath{\le}d\ensuremath{\le}2h by (5). Initial true projection x=J\_EY, J\_E=P(I\ensuremath{-}\ensuremath{\Pi}), is orthogonal since P\ensuremath{\Pi}=\ensuremath{\Pi}. Rank \ensuremath{\Pi}=2, so E\textbar\textbar \ensuremath{\Pi}Y\textbar\textbar\ensuremath{{}^2}\ensuremath{\le}4/(p\_h N\ensuremath{{}^4}), inverse-power uniformly h\ensuremath{\le}\ensuremath{\beta} log\_\ensuremath{\lambda} N because p\_h N\ensuremath{{}^4}\ensuremath{\gtrsim}N\^{}\{4\ensuremath{-}\ensuremath{\beta}D\ensuremath{{}_2}\} and \ensuremath{\beta}\textless1, D\ensuremath{{}_2}\textless2. Thus \ensuremath{\Lambda}\^{}c=J\_E Q\^{}-h \ensuremath{\Omega}\_h Q\^{}h J\_E has trace1\ensuremath{-}O(N\^{}-\ensuremath{\kappa}1), op cap (6), and E\textbar\textbar x\ensuremath{-}Y\textbar\textbar\ensuremath{{}^2}=O(N\^{}-\ensuremath{\kappa}1) for fixed \ensuremath{\kappa}1\textgreater0. Unitarity gives every true free-date exterior of x through 2h expected squared norm O(N\^{}-\ensuremath{\kappa}1) after shrinking exponent. The true A=PQP\textbar\_E is a contraction (Q fixes \ensuremath{\Pi}). Exact monitor/free recurrence and Cauchy yield expected squared difference E\textbar\textbar A\^{}\{2h\}x\ensuremath{-}Q\^{}\{2h\}x\textbar\textbar\ensuremath{{}^2}\ensuremath{\le}C (2h)\^{}2 N\^{}-\ensuremath{\kappa}1. Consequently positive L\_\{2h\}=I\_E\ensuremath{-}(A\^{}\{2h\})*A\^{}\{2h\} satisfies \texttt{tr(L\_\{2h\}\ensuremath{\Lambda}\^{}c)\ensuremath{\le}2\ sqrt(E\textbar{}\textbar{}x\textbar{}\textbar{}\ensuremath{{}^2}\ E\textbar{}\textbar{}A\^{}\{2h\}x\ensuremath{-}Q\^{}\{2h\}x\textbar{}\textbar{}\ensuremath{{}^2})=O(N\^{}-\ensuremath{\kappa}2)}, with \ensuremath{\kappa}2\textgreater0 fixed after absorbing logarithms. For h=0 loss zero.
-
-Choose \ensuremath{\gamma}\_*\ensuremath{\in}(0,\ensuremath{\kappa}2/2). Spectral projection \(G=1_{[0,N^{-\gamma_*}]}(L_{2h})\) has covariance mass\ensuremath{\ge}1/2 eventually because \texttt{tr((I\_E\ensuremath{-}G)\ensuremath{\Lambda}\^{}c)\ensuremath{\le}N\^{}\{\ensuremath{\gamma}\_*\}tr(L\_\{2h\}\ensuremath{\Lambda}\^{}c)=o(1)}. By (6), rank G\ensuremath{\ge}p\_h N\ensuremath{{}^4}/4\ensuremath{\ge}c N\ensuremath{{}^4} \ensuremath{\lambda}\^{}-hD\ensuremath{{}_2}. Every unit vector in G satisfies squared survival\ensuremath{\ge}1\ensuremath{-}N\^{}-\ensuremath{\gamma}\_*, hence actual singular threshold\ensuremath{\ge}1\ensuremath{-}N\^{}-\ensuremath{\gamma}\_* (square root). This proves (1), with fixed uniform constants all h. There is no auxiliary phase optimization and no assumption these vectors have other joint residuals.
-
-\subsection{5. Scope}\label{bgs-1820-companion-native-hard-monitor-supercritical-collision-pressure-lower-scope}
-
-This gains a genuinely super-half-Ehrenfest \textbf{lower} singular-rank interval from actual graph Lyapunov suppression of typical collision-conditioned prefixes while retaining exact pressure volume. The matching upper proof in the reviewed subcritical source uses global op norm of transported nonlinear marker only for h\textless(b\ensuremath{\tau}\ensuremath{-}1/2)log\_\ensuremath{\lambda} N; the relative good packet scalar comparison beyond that incurs an additive aperture-volume error, and \textbf{is not extended here}. Both signs of good prefix conditioning, rounded centers, actual packet propagation and true projection are explicitly controlled. No use of arbitrary point-dependent phase gauges, unsupported supercritical operator norm, frame hypothesis, large-deviation law on rounded grids, or a full BGS/large physical time estimate. This new proof depends on actual primary TRACE1307, TRACE1312, TRACE1293 and the reviewed predecessor's lower positive covariance and monitor identities. All mathematical inputs are already present in native source; no new external theorem leaf. Independent exact proof review and finite guards required before adoption.
+The argument gives a genuinely super-half-Ehrenfest lower singular-rank interval from the actual graph Lyapunov suppression of typical collision-conditioned prefixes while preserving exact pressure volume. The matching upper theorem uses the global operator norm estimate for the transported marker only for \(h<(b_\tau-1/2)\log_\lambda N\); relative good-packet comparison beyond that incurs additive aperture-volume error and is not extended here. Both signs of good prefix conditioning, rounded centers, actual packet propagation and true projection are explicitly controlled. No point-dependent phase gauges, unsupported supercritical operator norm, frame hypothesis, deviation law on rounded grids, or full BGS/long physical time estimate is invoked. The proof uses actual TRACE1307, TRACE1312, TRACE1293 and the primary lower covariance and monitor identities. Finite guards and Lean kernels test constituent arithmetic; no new external theorem leaf or full analytic formalization is asserted.
 \endgroup
 
 \begingroup
@@ -103280,7 +103271,7 @@ The eigenvalues of \(\bigwedge^d A^{m_0}\), including algebraic multiplicities, 
 % Historical integration metadata: mandatory exact-head checks remain pending.
 \textbf{Registry:} BGS-TRACE-1824. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
 
-\textbf{Research candidate for independent verification.} This concerns the hard \emph{monitored} two-copy map in the literal fixed-coupling tower, not the unmonitored form factor or BGS universality. The second section is an elementary finite-dimensional principle. The third section verifies its hypotheses for the actual sharp projector, including its boundary. No normality, diagonalizability, random phases, random matrices, or growing-order Egorov assumption is used.
+This section concerns the hard \emph{monitored} two-copy map at fixed physical coupling, not the unmonitored form factor or BGS universality. The finite-dimensional frame and exterior-power principle is applied to the actual sharp projector, including its boundary. No normality, diagonalizability, random phases, random matrices, or growing-order Egorov assumption is used.
 
 \subsection{1. Statement}\label{bgs-1824-statement}
 
@@ -103316,7 +103307,7 @@ If \(C=D^T\), and \(\sigma_{q+1}(C)\le e_0<1\), let \(k=\#\{|z(D)|\ge r\}\). For
 
 \subsection{3. Native hard-aperture input, including a shrinking collar}\label{bgs-1824-native-hard-aperture-input-including-a-shrinking-collar}
 
-Let \(\Gamma_z\) be the true product Gaussian coherent frame, including the conjugate incoming factors. Its \(N^8\) centers have weights \(N^{-4}\). Let \(\Lambda>1\) bound the one-step physical Lipschitz constant in a fixed adapted norm (or the exponential bound \({\rm Lip}(F_4^j)\le C\Lambda^{|j|}\)); let \(\Lambda_u>1\) bound the one-step expansion in the frozen moving line metric of TRACE-1312. Choose a fixed \(a>0\) so small that \[a\log\Lambda/H<1,\qquad a\log\Lambda_u/H<1/2.
+Let \(\Gamma_z\) be the true product Gaussian coherent frame, including the conjugate incoming factors. Its \(N^8\) centers have weights \(N^{-4}\). The physical Lipschitz estimate of TRACE-1297 gives \(\Lambda=\lambda^{1+10^{-70}}>1\) in the fixed adapted eigenframe, hence \({\rm Lip}(F_4^j)\le C\Lambda^{|j|}\) in an equivalent fixed product norm; let \(\Lambda_u>1\) bound the one-step expansion in the frozen moving line metric of TRACE-1312. Choose a fixed \(a>0\) so small that \[a\log\Lambda/H<1,\qquad a\log\Lambda_u/H<1/2.
 \tag{7}\] For \(T\le a\log_\lambda N\) every free endpoint at every date \(0\le j\le T\) satisfies the TRACE-1312 cumulative expansion condition \(\sum_{i<j}\phi(F^i z)\le(1/2-\mu)\log N\) for some uniform fixed \(\mu>0\). Fixed times also qualify for large \(N\).
 
 \textbf{Sharp projectors at a shrinking buffer.} Given any fixed \(B>0\), there is \(\beta>0\) such that the following holds uniformly for all such dates and initial centers. If \(v(F_4^jz)\) is outside the width \(w=N^{-\beta}\) neighborhood of \(\partial G\), then the norm of the wrong-side projection of \(Q^j\Gamma_z\) is \(O_B(N^{-B})\). Here and below either convention at equality of a lattice threshold is allowed inside the discarded collar.

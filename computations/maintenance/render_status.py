@@ -8,7 +8,8 @@ closing family tables between the GENERATED markers are rendered here,
 from record/claims.json, and the hand-written prose is carried through
 byte-for-byte.
 
-The two root README front-page snapshots are also rendered from the registry.
+The two root README front-page snapshots and the root RESULTS.md registry/Lean
+trust census are also rendered from the registry and active project sources.
 These surfaces are navigation, not status authorities: registered status
 is controlled by record/claims.json (see SOURCE_OF_TRUTH.md), and the
 dated narrative of status changes lives in record/claim_ledger.md.
@@ -329,7 +330,12 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
+    # Keep the root research index synchronized with the status surfaces.
+    # This includes the active Lean source census, which can change without
+    # a registry state change. CI also checks its dedicated generator.
+    import render_results as public_results
     targets = [(STATUS, render_status()), (RESULTS, render_results()),
+               (ROOT / "RESULTS.md", public_results.render(ROOT)),
                (ROOT / "README.md", render_readme(ROOT / "README.md", False)),
                (ROOT / "README.ru.md", render_readme(ROOT / "README.ru.md", True)),
                (ROOT / "manuscript/README.md", render_manuscript_readme(ROOT / "manuscript/README.md"))]

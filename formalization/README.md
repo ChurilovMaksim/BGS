@@ -103,6 +103,16 @@ conversion, sparse inverse-coordinate reduction and grouped integer rows.
 The mixed sum has only ordinary logical axioms and the exact sign check
 is axiom-free; the holomorphic pressure transfer is outside the module.
 
+The [cycle-twenty-two exterior determinant kernel](../record/audits/editorial_review_cycle22_20261228/lean_gate/edge-exterior-kernel-receipt.json)
+proves the exact existing eight-row determinant by signed-subset arithmetic,
+preserving all five public propositions. The [cycle-twenty-three FourCut triple kernel](../record/audits/editorial_review_cycle23_20261228/lean_gate/four-triple-kernel-receipt.json)
+proves the existing bounded oriented triple classification (650 configurations,
+zero matches) by structural duplicate-label rejection and complete coverage.
+At this reviewed source snapshot, the 22 hash-pinned SevenPrimary invocations
+remain unchanged, and the sole nonfrozen native evaluation is the FourCut
+pair range. These are lexical source counts, not a census of all compiled
+axioms or a proof of the analytic four-cut reduction.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)

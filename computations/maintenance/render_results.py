@@ -39,9 +39,12 @@ def cell(text: str) -> str:
 def lean_stats(root: Path) -> dict:
     paths = active_lean_paths(root)
     require_all_project_modules(root, paths)
-    files = sorted(paths - {(root / "formalization" / "Bgs.lean").resolve()})
+    aggregator = (root / "formalization" / "Bgs.lean").resolve()
+    files = sorted(paths - {aggregator})
     uses = {}
-    for f in files:
+    # The module tally excludes the import aggregator, but a trust census
+    # must include any active proof code introduced in that file as well.
+    for f in sorted(paths):
         s = active_lean_text(f.read_text(encoding="utf-8"))
         n = len(re.findall(r'\bnative_decide\b', s))
         if n:
