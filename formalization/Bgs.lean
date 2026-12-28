@@ -1216,3 +1216,9 @@ import Bgs.NativePostmeasurementUncertaintyFinite
 import Bgs.NativeCorrelatedTensorEntropyFinite
 import Bgs.NativeMixedTensorEntropyFinite
 import Bgs.NativeWindingHammingFinite
+
+import Bgs.NativeUniformChargeWindowsFinite
+import Bgs.NativePermutationSectorFinite
+import Bgs.NativeCoherentChargeSchmidtFinite
+import Bgs.NativeHomoclinicActivationFinite
+import Bgs.ExplicitCompatibleRectanglesFinite

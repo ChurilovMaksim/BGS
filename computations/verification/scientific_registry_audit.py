@@ -168,6 +168,8 @@ CURVATURE_W6_TEX = "manuscript/unified_sections/coupled_w6_curvature_2145_2148.t
 CURVATURE_W6_RANGE = frozenset(range(2145, 2149))
 CHARGE_ENTROPY_TEX = "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex"
 CHARGE_ENTROPY_RANGE = frozenset(range(2149, 2154))
+CHARGE_ACTIVATION_TEX = "manuscript/unified_sections/charge_schmidt_activation_compatible_2154_2157.tex"
+CHARGE_ACTIVATION_RANGE = frozenset(range(2154, 2158))
 
 
 def winding_w6_anchors(root: Path, previous: str = FRONTIER_TEX, chapter: str = WINDING_W6_TEX) -> set[int]:
@@ -192,6 +194,7 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
     itinerary_numbers = None
     curvature_numbers = None
     charge_numbers = None
+    activation_numbers = None
     for cid, row in claims.items():
         if not cid.startswith("BGS-TRACE-") or row["state"] != "proved":
             continue
@@ -229,6 +232,14 @@ def audit_recent_frontier(claims: dict[str, dict]) -> None:
                     charge_numbers = winding_w6_anchors(ROOT, previous, chapter)
             if CHARGE_ENTROPY_TEX not in row["manuscript"] or i not in charge_numbers:
                 fail(f"{cid}: reviewed charge and entropy chapter lacks its own inline manuscript anchor")
+            continue
+        if i in CHARGE_ACTIVATION_RANGE:
+            if activation_numbers is None:
+                chain = (FRONTIER_TEX, WINDING_W6_TEX, ITINERARY_W6_TEX, CURVATURE_W6_TEX, CHARGE_ENTROPY_TEX, CHARGE_ACTIVATION_TEX)
+                for previous, chapter in zip(chain, chain[1:]):
+                    activation_numbers = winding_w6_anchors(ROOT, previous, chapter)
+            if CHARGE_ACTIVATION_TEX not in row["manuscript"] or i not in activation_numbers:
+                fail(f"{cid}: reviewed spectral and activation chapter lacks its own inline manuscript anchor")
             continue
         if i >= FRONTIER_START and (FRONTIER_TEX not in row["manuscript"] or i not in numbers):
             fail(f"{cid}: proved recent frontier claim lacks an inline manuscript anchor")

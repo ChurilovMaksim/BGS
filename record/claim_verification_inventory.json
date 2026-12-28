@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "62682d2b01966b1e4908517e145bb2011e5a59fe",
+  "source_blob_sha": "4da941d60b6eee03d4f6751b318498f8dc186af1",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -82372,6 +82372,162 @@
       ],
       "receipt_counts": {
         "evidence": 4,
+        "verifiers": 1,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2154",
+      "title": "Uniform actual charge filaments, true zero-twist spectral windows and permutation-sector spectator transfer",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Operator localization of near-full charge blocks; actual U and U tensor powers, k=o(sqrt N) permutation-sector tracial TV, arbitrary finite spectator, no fine eigenstate assertion.",
+      "evidence": [
+        "evidence/research/grothendieck_2154_2157_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2154_2157_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2154_2157_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2154_2157_20261229/audits/2154/audit_mixed_entropy_code_and_charge_packets.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_uniform_charge_windows.py",
+        "computations/verification/verify_permutation_sector_charge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUniformChargeWindowsFinite.lean",
+        "formalization/Bgs/NativePermutationSectorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2155",
+      "title": "Actual coherent charge Schmidt budget, flat Fourier masks and all-superposition pieces",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Near-full structural charge resolution with prescribed localized cells, quantitative uniform Schmidt bounds for every vector inside retained pieces, not across unrelated cells.",
+      "evidence": [
+        "evidence/research/grothendieck_2154_2157_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2154_2157_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2154_2157_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2154_2157_20261229/audits/2155/audit_mixed_entropy_code_and_charge_packets.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_coherent_charge_schmidt_budget.py",
+        "computations/verification/verify_uniform_charge_windows.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCoherentChargeSchmidtFinite.lean",
+        "formalization/Bgs/NativeUniformChargeWindowsFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 4,
+        "verifiers": 2,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2156",
+      "title": "Exact homoclinic activation threshold for absolute W6 synchronization",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Sharp fixed physical pair synchronization at K~log m/Delta with actual moduli; attribution to related thermodynamic literature, no signed pair trace or BGS assertion.",
+      "evidence": [
+        "evidence/research/grothendieck_2154_2157_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2154_2157_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2154_2157_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2154_2157_20261229/related-prior-work-2156.md",
+        "evidence/research/grothendieck_2154_2157_20261229/audits/2156/audit_7229_homoclinic_activation.md",
+        "evidence/research/grothendieck_2154_2157_20261229/audits/2156/audit_homoclinic_activation_threshold.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_homoclinic_activation.py",
+        "computations/verification/verify_activation_separation_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHomoclinicActivationFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261229"
+    },
+    {
+      "id": "BGS-TRACE-2157",
+      "title": "Explicit compatible-return Sine2 at a very late quantitative stabilizer-rounding clock",
+      "state": "proved",
+      "ledger_status": "PROVED AT STATED SCOPE; FINITE KERNELS ONLY IN LEAN",
+      "boundary": "Genuine compatible Bloch-return ensemble, not fixed pin or Heisenberg; explicit triple-log criterion and quantitative semialgebraic elimination.",
+      "evidence": [
+        "evidence/research/grothendieck_2154_2157_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2154_2157_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2154_2157_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2154_2157_20261229/exact-path-rebind.md",
+        "evidence/research/grothendieck_2154_2157_20261229/audits/2157/audit_69a199ce_compatible_sine2_closed_clock.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_explicit_compatible_rectangles.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ExplicitCompatibleRectanglesFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 5,
         "verifiers": 1,
         "formalization": 1
       },

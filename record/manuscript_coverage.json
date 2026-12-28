@@ -3,7 +3,7 @@
   "scope": "Current registered claims and maintained topical proof paths. A prose locator is a textual locator, not evidence that the full theorem is restated. No locator does not prove that the argument is absent. Supporting notes without a claim ID are not promoted to independent theorems.",
   "root": "manuscript/BGS_unified.tex",
   "registry": "record/claims.json",
-  "registry_sha256": "f765e2d98fdf68a7a760f84f10accc8bc05e8c98db020ed0abb0eb96df356f53",
+  "registry_sha256": "bf5d16a632b1c9fd1e1de0357a651db13e768cdf8f21c45b16b7262289eb2e90",
   "reachable_non_generated_tex": [
     "manuscript/BGS_unified.tex",
     "manuscript/front_matter.tex",
@@ -67,6 +67,7 @@
     "manuscript/unified_sections/w6_itinerary_networks_2141_2144.tex",
     "manuscript/unified_sections/coupled_w6_curvature_2145_2148.tex",
     "manuscript/unified_sections/charge_blocks_entropy_2149_2153.tex",
+    "manuscript/unified_sections/charge_schmidt_activation_compatible_2154_2157.tex",
     "manuscript/unified_sections/november_fixed_map_continuation.tex",
     "manuscript/unified_sections/fixed_map_symmetry_crossover_coercivity.tex",
     "manuscript/unified_sections/actual_path_theorems.tex",
@@ -134,15 +135,15 @@
     "manuscript/unified_bibliography.tex"
   ],
   "counts": {
-    "claims": 2090,
-    "claim_sources": 1849,
-    "claims_with_prose_locator": 1949,
+    "claims": 2094,
+    "claim_sources": 1853,
+    "claims_with_prose_locator": 1953,
     "claims_with_primary_source_breadcrumb": 743,
     "claims_with_editorial_locator": 51,
-    "claims_with_either_locator": 2085,
+    "claims_with_either_locator": 2089,
     "claims_without_either_locator": 5,
-    "maintained_topic_paths": 2615,
-    "topic_paths_without_direct_registered_claim": 777
+    "maintained_topic_paths": 2628,
+    "topic_paths_without_direct_registered_claim": 786
   },
   "claims": [
     {
@@ -95095,6 +95096,197 @@
       ],
       "registered_boundary": "Independent winding block strong converse incl residual bounded memory and Hamming threshold; actual Heisenberg compatible return code with first-cylinder conditioning, not general joint spectral convergence.",
       "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2154",
+      "state": "proved",
+      "title": "Uniform actual charge filaments, true zero-twist spectral windows and permutation-sector spectator transfer",
+      "source": "mathematics/fixed-map/registration_trace_2154.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/charge_schmidt_activation_compatible_2154_2157.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/charge_schmidt_activation_compatible_2154_2157.tex",
+          "line": 7
+        },
+        {
+          "tex": "unified_sections/charge_schmidt_activation_compatible_2154_2157.tex",
+          "line": 45
+        },
+        {
+          "tex": "unified_sections/charge_schmidt_activation_compatible_2154_2157.tex",
+          "line": 82
+        },
+        {
+          "tex": "unified_sections/charge_schmidt_activation_compatible_2154_2157.tex",
+          "line": 106
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1076",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-2126",
+        "BGS-TRACE-2150"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2154_2157_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2154_2157_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2154_2157_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2154_2157_20261229/audits/2154/audit_mixed_entropy_code_and_charge_packets.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_uniform_charge_windows.py",
+        "computations/verification/verify_permutation_sector_charge.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeUniformChargeWindowsFinite.lean",
+        "formalization/Bgs/NativePermutationSectorFinite.lean"
+      ],
+      "registered_boundary": "Operator localization of near-full charge blocks; actual U and U tensor powers, k=o(sqrt N) permutation-sector tracial TV, arbitrary finite spectator, no fine eigenstate assertion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2155",
+      "state": "proved",
+      "title": "Actual coherent charge Schmidt budget, flat Fourier masks and all-superposition pieces",
+      "source": "mathematics/fixed-map/registration_trace_2155.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/charge_schmidt_activation_compatible_2154_2157.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/charge_schmidt_activation_compatible_2154_2157.tex",
+          "line": 115
+        },
+        {
+          "tex": "unified_sections/charge_schmidt_activation_compatible_2154_2157.tex",
+          "line": 152
+        },
+        {
+          "tex": "unified_sections/charge_schmidt_activation_compatible_2154_2157.tex",
+          "line": 178
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-2150",
+        "BGS-TRACE-2154"
+      ],
+      "external_dependencies": [
+        "EXT-HLW-2006"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2154_2157_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2154_2157_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2154_2157_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2154_2157_20261229/audits/2155/audit_mixed_entropy_code_and_charge_packets.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_coherent_charge_schmidt_budget.py",
+        "computations/verification/verify_uniform_charge_windows.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCoherentChargeSchmidtFinite.lean",
+        "formalization/Bgs/NativeUniformChargeWindowsFinite.lean"
+      ],
+      "registered_boundary": "Near-full structural charge resolution with prescribed localized cells, quantitative uniform Schmidt bounds for every vector inside retained pieces, not across unrelated cells.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2156",
+      "state": "proved",
+      "title": "Exact homoclinic activation threshold for absolute W6 synchronization",
+      "source": "mathematics/fixed-map/registration_trace_2156.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/charge_schmidt_activation_compatible_2154_2157.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/charge_schmidt_activation_compatible_2154_2157.tex",
+          "line": 205
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-1227",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1521",
+        "BGS-TRACE-1863",
+        "BGS-TRACE-1958",
+        "BGS-TRACE-2130",
+        "BGS-TRACE-2137",
+        "BGS-TRACE-2144"
+      ],
+      "external_dependencies": [],
+      "evidence": [
+        "evidence/research/grothendieck_2154_2157_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2154_2157_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2154_2157_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2154_2157_20261229/related-prior-work-2156.md",
+        "evidence/research/grothendieck_2154_2157_20261229/audits/2156/audit_7229_homoclinic_activation.md",
+        "evidence/research/grothendieck_2154_2157_20261229/audits/2156/audit_homoclinic_activation_threshold.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_homoclinic_activation.py",
+        "computations/verification/verify_activation_separation_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeHomoclinicActivationFinite.lean"
+      ],
+      "registered_boundary": "Sharp fixed physical pair synchronization at K~log m/Delta with actual moduli; attribution to related thermodynamic literature, no signed pair trace or BGS assertion.",
+      "closure_condition": null
+    },
+    {
+      "id": "BGS-TRACE-2157",
+      "state": "proved",
+      "title": "Explicit compatible-return Sine2 at a very late quantitative stabilizer-rounding clock",
+      "source": "mathematics/fixed-map/registration_trace_2157.md",
+      "declared_manuscript_targets": [
+        "manuscript/unified_sections/charge_schmidt_activation_compatible_2154_2157.tex"
+      ],
+      "prose_locators": [
+        {
+          "tex": "unified_sections/charge_schmidt_activation_compatible_2154_2157.tex",
+          "line": 310
+        }
+      ],
+      "primary_source_locators": [],
+      "editorial_locator": null,
+      "dependencies": [
+        "BGS-TRACE-530",
+        "BGS-TRACE-537",
+        "BGS-TRACE-652",
+        "BGS-TRACE-655",
+        "BGS-TRACE-1249",
+        "BGS-TRACE-1257",
+        "BGS-TRACE-1290",
+        "BGS-TRACE-2132",
+        "BGS-TRACE-2148"
+      ],
+      "external_dependencies": [
+        "EXT-BPR-QE"
+      ],
+      "evidence": [
+        "evidence/research/grothendieck_2154_2157_20261229/MANIFEST.json",
+        "evidence/research/grothendieck_2154_2157_20261229/finite_replay.json",
+        "evidence/research/grothendieck_2154_2157_20261229/canonical_render.json",
+        "evidence/research/grothendieck_2154_2157_20261229/exact-path-rebind.md",
+        "evidence/research/grothendieck_2154_2157_20261229/audits/2157/audit_69a199ce_compatible_sine2_closed_clock.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_explicit_compatible_rectangles.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ExplicitCompatibleRectanglesFinite.lean"
+      ],
+      "registered_boundary": "Genuine compatible Bloch-return ensemble, not fixed pin or Heisenberg; explicit triple-log criterion and quantitative semialgebraic elimination.",
+      "closure_condition": null
     }
   ],
   "maintained_topic_paths": [
@@ -100871,6 +101063,34 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_coherent_charge_all_superposition_subspaces.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_coherent_charge_explicit_flat_fourier_masks.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_coherent_charge_schmidt_budget.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_coherent_charge_uniform_logarithmic_filaments.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_coherent_fixed_word_subcritical_harmonics.md",
       "topics": [
         "fixed-map"
@@ -101884,6 +102104,13 @@
       "claims_with_this_primary_source": []
     },
     {
+      "source": "mathematics/fixed-map/native_exact_homoclinic_activation_threshold_for_absolute_w6_synchronization.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/native_exact_homoclinic_translation_quasi_invariance_and_coherent_graph_cap.md",
       "topics": [
         "fixed-map"
@@ -102020,6 +102247,13 @@
       "claims_with_this_primary_source": [
         "BGS-TRACE-2002"
       ]
+    },
+    {
+      "source": "mathematics/fixed-map/native_explicit_triple_log_compatible_sine2_via_stabilizer_rounding_corrected.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
     },
     {
       "source": "mathematics/fixed-map/native_factorizable_neighbor_signed_dephased_gaussian_information_boundary.md",
@@ -107138,6 +107372,20 @@
       ]
     },
     {
+      "source": "mathematics/fixed-map/native_zero_twist_all_permutation_sectors_and_spectator.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/native_zero_twist_spectral_windows_and_structural_charge_packets.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
       "source": "mathematics/fixed-map/near_native_dense_mode_information_obstruction.md",
       "topics": [
         "fixed-map"
@@ -107716,6 +107964,13 @@
     },
     {
       "source": "mathematics/fixed-map/periodic_winding_transfer_20261203.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": []
+    },
+    {
+      "source": "mathematics/fixed-map/permutation_sector_birthday_sharpness.md",
       "topics": [
         "fixed-map"
       ],
@@ -115190,6 +115445,42 @@
       ],
       "claims_with_this_primary_source": [
         "BGS-TRACE-2153"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2154.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2154"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2155.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2155"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2156.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2156"
+      ]
+    },
+    {
+      "source": "mathematics/fixed-map/registration_trace_2157.md",
+      "topics": [
+        "fixed-map"
+      ],
+      "claims_with_this_primary_source": [
+        "BGS-TRACE-2157"
       ]
     },
     {

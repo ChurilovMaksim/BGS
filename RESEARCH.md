@@ -1,5 +1,7 @@
 # BGS research brief
 
+Four scoped results: zero-twist charge windows and spectator sectors, coherent Schmidt budgets, the absolute W6 homoclinic activation threshold, and an explicit very late compatible-return Sine₂ law. The single original microscopic ensemble and the signed W6 residual remain open.
+
 Five scoped results: growing-shore W6 common-slab contraction, recovered physical structural charge blocks, one-leg readout, all-copy tracial measurement uncertainty, and an independent-winding decoding converse with a compatible-code application. None is a full BGS/Sine₂ theorem.
 
 A genuine coupled W6 slab estimate and three scoped physical curvature results. Proper-projection, representation and order-of-limits restrictions remain essential; neither the open signed residual nor full BGS/Sine₂ convergence is evaluated.
