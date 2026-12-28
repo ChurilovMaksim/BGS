@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+28 December Dirac eighth wave: Seven-letter identity component and third-observer restoration; general odd resonant Jacobi block theorem; Unconditional all-moment anticrowding of actual prepared fixed-rank open resonances in positive Planck width strips; Optimal universal polynomial degree for canonical energy estimation from short physical cross-return records. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
 28 December Dirac seventh wave: Unconditional polylogarithmic-clock recovery of the complete actual spectrum from independent physical probe states; Critical coupling jets: induced strong operator limits with phase-space observables; Stable all-spectrum block Krylov recovery from logarithmic or sub-Ehrenfest clocks using physical phases or independent native closed probes; A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
 
 28 December Dirac sixth wave: Actual nonperturbative Cayley pencil: two-sided marked resolvents, density-one eigenvector law and causal shrinking-coupling bridge; Complete exact finite odd-alphabet two-observer classification: unique seven-letter imprimitivity and cyclotomic three-letter separation; Sub-Heisenberg block data give a global factorial-crowding or all-spectrum recovery alternative; True prepared open compression carries the entire anomalous pair energy: fixed apertures and Poisson depth doubling; Strong operator norm and spectral limits on every noncritical amenable coupling jet window. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
@@ -1229,7 +1231,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1973 registered claims: 1902 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1976 registered claims: 1905 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1396,7 +1398,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1863 claims)
+### TRACE family (1866 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3263,5 +3265,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2034` | **PROVED** | Critical coupling jets: induced strong operator limits with phase-space observables |
 | `BGS-TRACE-2035` | **PROVED** | Stable all-spectrum block Krylov recovery from logarithmic or sub-Ehrenfest clocks using physical phases or independent native closed probes |
 | `BGS-TRACE-2036` | **PROVED** | A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law |
+| `BGS-TRACE-2037` | **PROVED** | Seven-letter identity component and third-observer restoration; general odd resonant Jacobi block theorem |
+| `BGS-TRACE-2038` | **PROVED** | Unconditional all-moment anticrowding of actual prepared fixed-rank open resonances in positive Planck width strips |
+| `BGS-TRACE-2039` | **PROVED** | Optimal universal polynomial degree for canonical energy estimation from short physical cross-return records |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

@@ -121824,3 +121824,678 @@ histogram or macroscopic calibration, matters.
 
 \endgroup
 \endgroup
+
+% Dirac proof source SHA256: fdfc11d73d909ea1deb1ee490ba4329308450b3e9739361c079490630faa25c8
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2037}
+% Full maintained proof source SHA256: c51e409ca6af8177975fbea18a415a307d89d2ac1e7892343edb73332ae2e709
+\begingroup
+\setlength{\emergencystretch}{5em}
+\section{The exact seven-letter component group and restoration by the
+third physical
+observation}\label{dirac-BGS-TRACE-2037-0-native_seven_letter_third_observer_restoration-the-exact-seven-letter-component-group-and-restoration-by-the-third-physical-observation}
+
+\textbf{Theorem (TRACE-2037).} Take the literal raw native
+\(A_N,M_N,Z\), \(N=7h\) odd, and \(U(s)=e^{isA_N}M_N\) for any nonzero
+real algebraic \(s\), including \(N10^{-80}\). Let \(D=Z^h\), fix any
+integers \(b_0,b_1\), and set \(T_i=U(s)Z^{b_i}\). The three actual
+generators on the initial fibre are \[
+          D,\qquad T_0^*DT_0,\qquad (T_1T_0)^*D(T_1T_0).
+\] For \(N>7\) the first two have connected closed-group component
+conjugate to \(\mathcal H=SU(h)^7\) on the seven exact kick chains of
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_seven_letter_exact_imprimitivity.md}{TRACE-2029}.
+Their component group has order \(7^3\) and is the exponent-seven
+Heisenberg group if \(7\nmid h\); it is cyclic of order seven if
+\(7\mid h\). Adding the third generator gives \textbf{all of \(SU(N)\)
+as closed group} for every \(N>7\) and both offsets. If \(N=7\), the
+kick is scalar and every chronological generator at any date, for any
+offsets, belongs to the same finite Weyl group. Together with the
+two-observer classification, the true three observations at every odd
+\(K\mid N,\ K\ge3\), at these couplings, have dense group except exactly
+\(N=K=7\). No dimension-uniform spectral gap or microscopic spectral law
+is asserted.
+
+\subsection{1. The two-date Lie jets isolate every uncut path
+edge}\label{dirac-BGS-TRACE-2037-0-native_seven_letter_third_observer_restoration-the-two-date-lie-jets-isolate-every-uncut-path-edge}
+
+Put \(P=M_NZ^{b_0}\). In this single frame the first two observations
+are \(D'=PDP^*=T_N(4h,3h)\) up to scalar and
+\(E_s'=e^{-isA_N}Z^h e^{isA_N}\). Use \(v=2^{-1}\pmod N\),
+\(\zeta=e^{2\pi i/N}\), \(z_j=\zeta^{j+v}\), \(X_{j,j+1}=1\), all
+indices cyclic. As in
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_fixed_alphabet_two_observer_density.md}{the
+two-observer scalar relator proof, \S{}2}, the conjugated derivatives at
+zero of the genuine scalar commutator \(D'E_s'D'^{-1}E_s'^{-1}\) give
+the Fourier stripes of \[
+         J=(\mathrm{Ad}_{D'}-I)(\mathrm{Ad}_{Z^h}-I)A_N.
+\] The two residue characters are \(4d-3a,-a\bmod7\) on the original raw
+Weyl label \((a,d)\). At \(a=1\), stripes \(d=0,1\bmod7\) have
+respective nonzero residue pairs \((4,-1),(1,-1)\). Their integer
+frequency sets are \(0,7,-7\) and \(1,-6,8\), respectively. With
+\(g(z)=2-z^7-z^{-7}\), the original off-diagonal Fourier weights from
+\(r(q)=(1-\cos14\pi q)(1+\cos2\pi q)\) sum on these stripes to
+\(g(z_j)/2,\ z_jg(z_j)/4\). The momentum factor \(e^{-i\alpha}/200\) is
+common and nonzero. After scaling out nonzero constants, the complex Lie
+algebra of these jet directions therefore contains \[
+        A=\operatorname{diag}(g(z_j))X,\qquad
+        B=\operatorname{diag}(z_jg(z_j))X
+\] and their adjoints; conjugates of the Hermitian \(J\) generate an
+adjoint-closed complex Lie algebra. The bonds with \(g(z_j)=0\) are
+precisely the seven cuts \(z_j^7=1\), not numerical near-zero tests.
+
+The commutators \([A,A^*]\), \([B,A^*]\), \([A,B^*]\) are diagonal. For
+index \(k=0,+1,-1\), respectively, their diagonals at \(j\) are
+\(F_k(z_j)-F_k(z_{j-1})\), where \(F_k(z)=z^kg(z)^2\); for example
+\(B_{j,j+1}=z_j g(z_j)\), and \(g\) is real on the unit circle. Their
+infinitesimal adjoint actions on \(E_{j,j+1}\) have eigenvalues \[
+        L_k(z_j)=2F_k(z_j)-F_k(\zeta z_j)-F_k(\zeta^{-1} z_j).
+\]
+
+We show that every common fibre of the three scalars contains at most
+\textbf{two} distinct forward edges. All displayed coefficients are in
+\(\mathbb Z[\zeta]\). Reduce into a field of characteristic two taking
+\(\zeta\) to \(\gamma\) of \textbf{exact order \(N\)}, as justified by
+the separability/cyclotomic argument in
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_three_letter_cyclotomic_density.md}{the
+three-letter proof, \S{}2}. In this paragraph \(z\) denotes the image of
+\(z_j\); put \(t=z^{14}\). Denote \[
+ c=\gamma^{14}+\gamma^{-14},\quad
+ a=\gamma^{15}+\gamma^{-15},\quad b=\gamma^{13}+\gamma^{-13}.
+\] The reductions of the three edge eigenvalues are \[
+       c(t+t^{-1}),\qquad z(at+b/t),\qquad z^{-1}(a/t+bt).
+\] Indeed \(g^2\) reduces to \(z^{14}+z^{-14}\), and taking the second
+difference multiplies each monomial \(z^l\) by \(\gamma^l+\gamma^{-l}\).
+Here \(c\ne0\) because \(N=7h>7\) is odd and does not divide 28. Also
+\(a\ne b\): equality of \(u+u^{-1}\) and \(w+w^{-1}\) forces \(u=w\) or
+\(u=w^{-1}\), which would give \(N\mid2\) or \(N\mid28\). The first
+eigenvalue thus determines \(t\) up to reciprocal. For a fixed \(t\), at
+least one of \(at+b/t,\ a/t+bt\) is nonzero. Indeed simultaneous
+vanishing with \(a\ne b\) would require both \(a,b\ne0\) and \(t^4=1\),
+hence \(t=1\) in characteristic two and \(a=b\), impossible. One of the
+last two scalars then determines \(z\) uniquely for that fixed \(t\).
+This proves the claimed two-point upper bound in characteristic two. The
+\(z_j\)'s remain distinct under the chosen reduction, so equal
+characteristic-zero triples likewise have fibres of size at most two.
+
+For any attained joint eigenvalue triple, polynomial interpolation in
+the three commuting diagonal adjoints isolates its terms in both \(A\)
+and \(B\): for every other distinct triple take one coordinate where the
+values differ and multiply the corresponding normalized linear factors.
+In such a fibre with a single uncut edge its nonzero coefficient
+isolates that matrix unit. With two uncut edges \(j,j'\), the two
+filtered operators separate them because their coefficient ratios
+\(z_j,z_{j'}\) differ. A cut contributes zero to both and needs no
+inversion. By taking adjoints the reverse units are present as well.
+Brackets along each path give every off-diagonal matrix unit within that
+component; reverse-edge brackets give all its traceless diagonals.
+Therefore the jet Lie algebra contains \[
+                    \mathfrak h_{\mathbb C}
+             =\bigoplus_{j=0}^6\mathfrak{sl}(H_j,\mathbb C).
+\]
+
+\subsection{2. Passing from jets to the fixed literal group without
+equating its invariants to
+Haar}\label{dirac-BGS-TRACE-2037-0-native_seven_letter_third_observer_restoration-passing-from-jets-to-the-fixed-literal-group-without-equating-its-invariants-to-haar}
+
+The first two observers normalize \(\mathcal H=\prod_j SU(H_j)\) at
+\textbf{every real \(s\)}: \(D'\) cycles equally sized chain blocks, and
+\(E_s'\) fixes each block. Let \(G_s\) be their closed group in this
+physical frame. In any fixed mixed tensor representation \(R\) take
+\(\mathcal F=\mathrm{Fix}\,R(\mathcal H)\). Now \(\mathcal F\) need
+\textbf{not} be fixed pointwise by \(G_s\). What is true and essential
+is that both \(\mathcal F\) and \(\mathcal F^\perp\) are invariant
+subspaces of \(R(G_s)\), by normalization and unitarity, for the entire
+parameter family.
+
+Were there a fixed tensor outside \(\mathcal F\) for arbitrarily small
+nonzero \(s_i\to0\), its orthogonal component would supply fixed unit
+vectors \(u_i\in\mathcal F^\perp\). Pass to a limit. The group
+commutator and all its conjugates fix \(u_i\); at zero their scalar
+values must act trivially or there is already a contradiction. Subtract
+their operator identities in the representation and divide by \(s_i\),
+exactly as in the two-observer theorem \S{}3. Every complexified jet
+direction from \S{}1 then kills the limit vector under \(dR\). Since
+\(\mathfrak h_{\mathbb C}\) is among these directions and \(\mathcal H\)
+is connected, this would put its unit limit in
+\(\mathcal F\cap\mathcal F^\perp\). Thus the stacked difference map of
+\(R(D'),R(E_s')\) \textbf{restricted to \(\mathcal F^\perp\)} has full
+column rank at small nonzero real \(s\).
+
+The restriction is valid for arithmetic rank transfer: \(\mathcal F\) is
+the joint nullspace of the infinitesimal operators of the integer block
+matrix units and diagonal differences generating
+\(\mathfrak h_{\mathbb C}\). On the conjugate representation factors
+their complexified action is the negative transpose. The resulting
+integer linear equations give an algebraic, indeed rational, basis of
+\(\mathcal F\) and of \(\mathcal F^\perp\) in the standard
+block-coordinate tensor basis. The chosen full-rank minor on the latter
+fixed domain is a finite exponential polynomial in \(is\) with algebraic
+coefficients and real algebraic frequencies: use the spectral projectors
+of the Hermitian algebraic-entry physical \(A_N\) as in
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md}{FM-008,
+\S{}4}. The same Lindemann--Weierstrass argument therefore transfers its
+nonvanishing to every nonzero real algebraic \(s\). This works in all
+individual bidegrees and proves the \emph{inclusion}
+\(\mathrm{Fix}\,R(G_s)\subseteq\mathcal F\), not equality.
+
+This inclusion implies \(\mathcal H\subseteq G_s\). For
+\(h_0\in\mathcal H\), the Haar projection onto \(\mathrm{Fix}\,R(G_s)\)
+satisfies \(R(h_0)\Pi_{G_s}=\Pi_{G_s}\). Thus integration over \(G_s\)
+and over its left translate \(h_0G_s\) agrees on every mixed matrix
+coefficient, hence on every continuous function on \(SU(N)\) by the same
+self-adjoint polynomial density argument. The supports agree, giving
+\(h_0G_s=G_s\). In particular no restriction argument for ranks of
+moving invariant spaces or filling-in of a connected control parameter
+is involved.
+
+\subsection{3. Exact finite determinant
+quotient}\label{dirac-BGS-TRACE-2037-0-native_seven_letter_third_observer_restoration-exact-finite-determinant-quotient}
+
+Fix the ordered position basis \(H_j\) with
+\(I_j=\{c_0+jh+t:1\le t\le h\}\) modulo \(N\), where \(c_0=-v\). In the
+block normalizer record the permutation of blocks and the determinant of
+its map from each source block to its target in these bases. The kernel
+is exactly \(\mathcal H\); multiplication uses composition and
+permutation of the determinant coordinates. The image \(d\) of \(D'\)
+has order seven because it cycles \(j\mapsto j-4\) and \(D'^7=I\). The
+image \(e\) of \(E_s'\) has zero permutation and block determinant \[
+      e_j=\det(Z^h|_{H_j})=e_7(C+jh^2),
+      \qquad C=h c_0+h(h+1)/2.
+\] Indeed the two restricted exponentials in \(E'_s\) cancel in each
+determinant. Consequently \(d e d^{-1} e^{-1}\) is the constant
+determinant tuple \(c=(e_7(4h^2),\ldots,e_7(4h^2))\), central in the
+generated image. If \(7\nmid h\), both \(c\) and \(e\) have order seven
+and every image word has normal form \(d^i e^j c^k\) with
+\(0\le i,j,k<7\). These \(7^3\) elements are distinct: the permutation
+determines \(i\), the slope of the remaining block determinant
+determines \(j\), then its constant phase determines \(k\). This is the
+order-\(7^3\) exponent-seven Heisenberg group, with relation
+\(ded^{-1}e^{-1}=c\); equivalently the standard unipotent upper
+triangular \(3\)-by-\(3\) group over \(\mathbb F_7\). If \(7\mid h\),
+then \(C\equiv0\bmod7\), so \(e=1\); the image is generated by \(d\)
+alone. Thus the image is finite (and hence closed), so passing to the
+group closure does not enlarge it. Since the connected \(\mathcal H\) is
+already contained in \(G_s\), it is precisely the identity component.
+This conclusion identifies the full group as the preimage of that finite
+generated determinant subgroup within the block normalizer.
+
+\subsection{4. Two adjacent block Lie algebras at the third
+date}\label{dirac-BGS-TRACE-2037-0-native_seven_letter_third_observer_restoration-two-adjacent-block-lie-algebras-at-the-third-date}
+
+Write \(P_i=M_NZ^{b_i}\), \(T_i=e^{isA_N}P_i\). The pair at dates
+\(0,1\) contains \(\mathcal H\) in the common \(P_0\) frame by \S{}\S{}1--3.
+The pair at dates \(1,2\), conjugated forward by \(T_0\), is exactly
+\((D,T_1^* D T_1)\), so in the \(P_0\) frame its subgroup contains \[
+       (P_1T_0P_0^*)^*\mathcal H(P_1T_0P_0^*)
+         =(P_1e^{isA_N})^*\mathcal H(P_1e^{isA_N}).
+\] Conjugate the combined group by \(e^{isA_N}\); this preserves the
+first \(\mathcal H\) and removes the kick from the second. Its
+complexified Lie algebra therefore contains both
+\(\mathfrak h_{\mathbb C}\) and \(P_1^*\mathfrak h_{\mathbb C}P_1\),
+with the \textbf{actual} offset \(b_1\) intact. Every entry of
+\(P_1=M_NZ^{b_1}\) is nonzero by the literal flat kernel of
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/fixed_model_symmetry_theorem.md}{FM-001,
+\S{}1}; no random change of basis is used.
+
+Here \(h\) is odd and \(h\ge3\). On the diagonal Cartan space of all
+traceless-per-block diagonal matrices, the ordered off-diagonal weights
+\(d_x-d_y\) (\(x\ne y\)) are nonzero and pairwise distinct as linear
+forms. Indeed the annihilator of that diagonal space consists exactly of
+blockwise constant vectors. The difference of two coordinate roots has
+total positive mass at most two and negative mass at most two, with
+integer entries, so cannot be a \textbf{nonzero} constant on a full
+block of at least three coordinates. Coordinate roots themselves
+likewise cannot be blockwise constant. Hence a generic choice of
+traceless-per-block diagonal matrix \(D_{\mathrm c}\) has pairwise
+distinct nonzero evaluated weights (exclude finitely many proper
+hyperplanes). Choose any within-block elementary \(E_{uv}\), \(u\ne v\).
+The second Lie algebra contains \(P_1^*E_{uv}P_1\), whose \((x,y)\)
+entry is \(\overline{(P_1)_{u x}}(P_1)_{v y}\ne0\) for \textbf{every}
+\(x,y\). Polynomial interpolation in \(\mathrm{ad}_{D_{\mathrm c}}\),
+including zero on the whole diagonal part, isolates every \(E_{xy}\),
+\(x\ne y\); their brackets supply all traceless diagonals. The compact
+Lie algebra inside \(\mathfrak{su}(N)\) therefore has full dimension
+\(N^2-1\). Its closed subgroup contains the entire connected group
+\(SU(N)\), while the generators already have determinant one.
+
+Finally
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/frozen_kick_rank_boundary.md}{FM-005,
+\S{}1} gives \(A_7=(9/10)I\): at dimension seven all bonds vanish and the
+physical diagonal is constant. Thus every chronological conjugator is a
+scalar times a product of bare metaplectics and Weyl powers; their
+conjugations send \(D\) to raw Weyls times seventh roots of unity. The
+full observable group at any number of dates is inside the finite
+seven-dimensional Weyl group. This sharp exception does not extend to
+\(N>7\), even when \(49\mid N\). All statements are about exact fixed
+vectors and finite-dimensional group closure: a dimension-uniform
+contraction rate on near-fixed vectors remains a separate problem.
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: cd6bb72fb1bc4c1ad05c77a8dd8b2c311e214ee87da9f792c0b1a749ff90a9f5
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2037}
+% Full maintained proof source SHA256: cd6bb72fb1bc4c1ad05c77a8dd8b2c311e214ee87da9f792c0b1a749ff90a9f5
+\begingroup
+\setlength{\emergencystretch}{5em}
+\section{A general resonant Jacobi family: block component at two
+observations, full group at
+three}\label{dirac-BGS-TRACE-2037-1-resonant_jacobi_block_restoration_general-a-general-resonant-jacobi-family-block-component-at-two-observations-full-group-at-three}
+
+\textbf{General companion to TRACE-2037.} This statement concerns an
+enlarged class of quantum Jacobi systems. It does not replace the
+prescribed map in a BGS comparison. Let \(L\ge3\) and \(h\ge3\) be odd
+integers, \(N=Lh\), \(v=2^{-1}\pmod N\), \(z_j=e_N(j+v)\), and let
+\(D=Z^h\) in the raw Weyl convention. Suppose \(M\) is an
+algebraic-entry unitary with \textbf{no zero entry} and \[
+             MDM^*=\eta T_N(Bh,Ch),\qquad \gcd(B,L)=1.
+\] Only this one exact covariance is required; ordinary flat
+metaplectics satisfying it are examples. Here \(\eta^L=1\), since both
+raw matrices have \(L\)-th power identity. Take any Hermitian
+algebraic-entry Jacobi matrix \(A\) on the cycle, with arbitrary real
+algebraic diagonal, and forward bonds \[
+ A_{j,j+1}=g(z_j)\sum_{\nu=-1}^1 c_\nu z_j^\nu,\qquad
+ g(z)=2-z^L-z^{-L},\qquad c_{-1}c_0c_1\ne0,
+\] where the \(c_\nu\) are algebraic; put the Hermitian conjugate on the
+reverse bonds and zero elsewhere. For nonzero real algebraic \(s\) put
+\(T_i=e^{isA}MZ^{b_i}\) with arbitrary integer offsets. The first pair
+\(D,T_0^*DT_0\) has identity component conjugate to
+\(\mathcal H=SU(h)^L\). Writing \(\ell=L/\gcd(L,h^2)\), its component
+group has order \(L\ell^2\), with the exact normal forms below. Adding
+\((T_1T_0)^*D(T_1T_0)\) gives a dense subgroup of \(SU(N)\).
+
+\textbf{Proof.} In the physical frame \(MZ^{b_0}\), the two generators
+are \(D'=MDM^*\) and \(E_s'=e^{-isA}De^{isA}\), as in
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_seven_letter_third_observer_restoration.md}{TRACE-2037}.
+At each bond with \(z_j^L=1\), \(g(z_j)=0\), giving \(L\) equally spaced
+cuts and hence \(L\) consecutive coordinate blocks of size \(h\). The
+forward coefficient might have \emph{additional} zeros from the
+trigonometric factor; the argument only needs that the indicated coarse
+blocks are preserved. \(E_s'\) fixes these blocks and \(D'\) cycles them
+by \(-B\), so the entire parameter family normalizes \(\mathcal H\).
+
+On raw Weyl labels \((a,d)\) the two Fourier characters of the
+commutator jet are \(Bd-Ca,-a\bmod L\). The second kills the diagonal
+and separates the two shifts \(a=\pm1\). On the forward shift, a lane
+\(\nu=-1,0,1\) contributes exactly \(c_\nu z_j^\nu g(z_j)\); its powers
+\(\nu,\nu\pm L\) all lie in that same residue. These three lane residues
+are distinct even at \(L=3\). Since \(B\) is invertible modulo \(L\),
+the first difference kills at most one of them. Thus the Lie jets
+contain two independently scaled forward shifts with weights
+\(z_j^{u}g(z_j)\), \(z_j^{u+e}g(z_j)\), \(e=1\) or \(2\), and their
+adjoints; the scalar multipliers and the nonzero \(c_\nu\)'s have been
+removed separately. This derivation is valid even if the unsplit bond
+coefficient cancels at another site.
+
+Their three diagonal commutators as in TRACE-2037 \S{}1 give
+second-difference edge eigenvalues for \(g^2,z^e g^2,z^{-e}g^2\). In the
+same characteristic-two primitive-root reduction, write \(\gamma\) for
+the primitive \(N\)-th root and \(t=z^{2L}\). The triple is \[
+ A_0(t+t^{-1}),\qquad z^e(A_+t+A_-/t),\qquad z^{-e}(A_+/t+A_-t),
+\] where \(A_0=\gamma^{2L}+\gamma^{-2L}\),
+\(A_\pm=\gamma^{2L\pm e}+\gamma^{-(2L\pm e)}\). Here \(A_0\ne0\) because
+\(N\nmid4L\) (\(h\) is odd and at least three); \(A_+\ne A_-\) because
+\(N\) divides neither \(4L\) nor \(2e\). Exactly as before the first
+value fixes \(t\) up to reciprocal, and the two linear expressions in
+\(t,t^{-1}\) cannot vanish together. On each admissible \(t\) the
+remaining triple therefore singles out \(z^e\), hence \(z\) since \(N\)
+is odd and \(e\in\{1,2\}\). Any joint fibre in characteristic zero
+likewise has at most two labels. The ratio \(z^e\) of the two forward
+weights separates every pair of uncut edges in it. Thus each
+nonzero-\(g\) forward and reverse matrix unit lies in the jet algebra.
+The \(L\) paths give \(\bigoplus\mathfrak{sl}_h\).
+
+TRACE-2037 \S{}2 applies word for word to this block normalizer: the fixed
+block-group tensor space is invariant for all \(s\); its orthogonal
+complement is rational in the coordinate basis by the integer block Lie
+equations. On that fixed complement the infinitesimal contradiction
+gives a nonzero exponential-polynomial rank minor. The Hermitian
+algebraic \(A\) has algebraic spectral projectors, so the same
+Lindemann--Weierstrass transfer and left-Haar-translation argument put
+all of \(\mathcal H\) inside the two-date closure at every specified
+\(s\). No trace condition on \(A\), nor determinant convention for
+\(M\), is needed: the observable generators themselves are conjugates of
+determinant-one \(D\).
+
+In the quotient by \(\mathcal H\) record source-block determinants and
+the block permutation. With blocks indexed from the cut \(c=-v\), the
+diagonal image \(e_0\) of \(E_s'\) has entries \[
+    (e_0)_j=e_L\!\left(hc+h(h+1)/2+jh^2\right)
+           =e_L\!\left(h^2(j+2^{-1})\right),
+\] where the inverse of two on the far right is modulo \(L\). This
+follows by summing \(h\) consecutive coordinate labels and cancelling
+both restricted kick determinants. Thus \(e_0^\ell=1\) and the slope has
+order exactly \(\ell\). The image \(d_0\) of \(D'\) cycles the blocks by
+\(-B\) and has order \(L\). The commutator \(c_*=[d_0,e_0]\) is the
+central constant \(e_L(Bh^2)\) in every block determinant, of order
+\(\ell\). Every element is \(d_0^i e_0^j c_*^k\), distinct for
+\(i\bmod L,\ j,k\bmod\ell\), as witnessed respectively by its
+permutation, slope after removing \(d_0^i\), and constant. The finite
+image is closed, establishing the component and the order, including
+composite alphabets and intermediate \(1<\ell<L\).
+
+At the third chronological date \S{}4 of TRACE-2037 yields both
+\(\mathfrak h_\mathbb C\) and its \(M Z^{b_1}\)-conjugate after undoing
+the block-preserving kick. Every diagonal root difference from two
+ordered edges carries at most two positive and two negative units, so
+cannot be a nonzero constant on any block of size at least three. A
+generic block-traceless diagonal separates all ordinary off-diagonal
+weights. The conjugate of one within-block matrix unit has all entries
+nonzero by the assumed support of \(M\), even after the offset.
+Interpolating in that diagonal adjoint again gives all of
+\(\mathfrak{sl}_N\), hence the full \(SU(N)\) closure.
+
+\textbf{Specialization and boundaries.} The literal seven-frequency
+native operator has
+\(L=7,\ B=4,\ C=3,\ c_0=e^{-i\alpha}/400,\ c_{\pm1}=e^{-i\alpha}/800\),
+with its prescribed algebraic diagonal. Its previously proved finite
+\(N=7\) exception uses that its diagonal at \(h=1\) is scalar; no
+three-date conclusion for an arbitrary different diagonal at \(h=1\) is
+claimed. The general construction changes the kick when \(L\) changes,
+and does not ascribe these block obstructions to the original
+seven-frequency kick at other alphabets. Neither density result is a
+dimension-uniform gap.
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: ccdd2c466abb9bd2511acdf35f029fe5e9a22d88afea01d1b7cbb39ce6f08fa6
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2038}
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section[Microscopic anti-crowding for prepared openings]{\raggedright Unconditional microscopic anti-crowding for the true prepared
+open
+spectrum}\label{dirac-BGS-TRACE-2038-0-dirac-open-anticrowding-unconditional-microscopic-anti-crowding-for-the-true-prepared-open-spectrum}
+
+\textbf{TRACE-2038 candidate.} On \(N=41^m\) take the literal pinned
+fixed-kick \(U_N\), or any prescribed deterministic sequence of
+\(N\)-dimensional unitaries. Prepare an isometric frame \(E=Y_N V_N^0\)
+of any fixed rank \(d\ge1\) by the single exact closed native short
+pulse of TRACE-2011/2025 from any prescribed frame. Freeze the pulse
+once per dimension; independence across dimensions is not required. Let
+\(A=Q U_N Q|_{\operatorname{ran}Q}\), \(Q=I-EE^*\). With a common origin
+\(X\) uniform on the unfolded circle of original circumference \(N\),
+count the eigenvalues of this \textbf{genuine compression}, with
+algebraic multiplicity, whose unfolded angle relative to \(X\) lies in a
+fixed bounded interval \(J\) and whose width satisfies \[
+                     0<a\le -N\log|\lambda|\le b<\infty .
+\] Denote this count by \(M_N(X)\). With probability one over the frozen
+pulse, simultaneously for every such compact box and every integer
+\(p\ge1\), \[
+ \limsup_{N\to\infty}\mathbb E_X[M_N(X)^p\,{\bf1}_{M_N(X)>R}]
+                  \le C_{a,b,J,d,p}\exp[-c_{a,b,J,d,p}R\log(2+R)]
+                  \quad(R\ge1).                                     \tag{1}
+\] In particular all powers are uniformly integrable. \textbf{There is
+no closed spectral hypothesis at all}: no sine law, scalar bound,
+unweighted close-pair bound, higher factorial estimate, or
+simple-spectrum/cyclicity assumption. This rules out polynomial-moment
+mass escaping on bounded positive-width microscopic boxes of the
+prepared \emph{open} map. If in addition the original closed unweighted
+weak Sine\(_2\) law holds, TRACE-2036 and (1) upgrade the weak resonance
+law to convergence of \textbf{all fixed-order factorial moment measures}
+on the open half-plane to those of the explicit truncated-unitary DPP
+\(\mathcal D_d\). No assertion is made for resonances of width tending
+to zero, arbitrary bare ports, growing \(d\), or for the full closed
+spectral factorial hierarchy. The iterated bound (1) does not by itself
+state a dimension-uniform finite-\(N\) exponential moment.
+
+\subsection{1. Deterministic flux and the low-weight
+certificate}\label{dirac-BGS-TRACE-2038-0-dirac-open-anticrowding-deterministic-flux-and-the-low-weight-certificate}
+
+Use the Herglotz and Schur matrices \(G=E^*(I-zU_N^*)^{-1}E\),
+\(H=2G-I\), \(S=I-G^{-1}\). On the open unit disk \(\|S\|<1\). Cofactor
+complementation gives the normalized analytic logarithm \[
+ L(z)=\operatorname{tr}\log(I-S(z))
+    =\log\det(I-zU_N^*)-\log\det(I-zA^*),\qquad L(0)=0.
+                                                                    \tag{2}
+\] Indeed \(\det G=\det(I-zA^*)/\det(I-zU_N^*)\). Each eigenvalue of
+\(I-S\) has positive real part; its principal argument lies in
+\([-\pi/2,\pi/2]\). Thus \(|\Im L|\le d\pi/2\), with no determinant
+branch ambiguity because the matrix log is the analytic disk branch and
+equals the sum of those principal logs.
+
+Write \(P_\lambda(\theta)=(1-|\lambda|^2)/|e^{i\theta}-\lambda|^2\) for
+an interior root (so \(P_0=1\)). The distributional boundary derivative
+of the angular argument of \(1-\bar\lambda z\) for \(|\lambda|<1\) is
+\((1-P_\lambda)d\theta/2\); at a unit root \(u\) it is
+\(d\theta/2-\pi\delta_{\arg u}\), by taking the radial limit. For any
+arc \(I\), with a consistently chosen half-open convention, (2)
+therefore gives \[
+ \left|\frac{1}{2\pi}\int_I\Big(d+\sum_{|\lambda|<1}P_\lambda(\theta)\Big)d\theta
+                 -\big(n(I)-n_{\rm dark}(I)\big)\right|\le d.        \tag{3}
+\] Here \(n(I)\) counts closed eigenvalues and \(n_{\rm dark}(I)\)
+counts unit-modulus compression eigenvalues, both with multiplicity. For
+endpoints away from the finite spectrum this is the difference of the
+endpoint values of \(\Im L\) divided by \(\pi\). The half-open version
+follows by shifting both endpoints through points of continuity from the
+same side. Equivalently a unit-modulus eigenvector of the contraction is
+a reducing unitary direction, also a closed eigenvector; such common
+boundary factors cancel. Formula (3) does not require independent Schur
+eigenphases, smooth matrix eigenphase branches, or a matrix-valued
+inverse theorem.
+
+Divide the unfolded circle into \(N\) half-open bins \(I_j=[j,j+1)\),
+\(0\le j<N\). Write \(n_j=n(I_j)\), let \(\Pi_j\) be the true closed
+spectral projector for that bin, and put \(Z_j=NE^*\Pi_jE\). The
+projectors are deterministic, orthogonal and sum to \(I\). If \(M_j\)
+denotes the open count in this bin within the stated width layer, then
+for constants depending only on \(a,b\) and all sufficiently large
+\(N\), \[
+        M_j\le C_{a,b}(n_j+d),\qquad
+        M_j>0\ \Longrightarrow\ \lambda_{\min}(Z_j)\le C_{a,b}.   \tag{4}
+\] In fact, for a root in that layer and any point in its own angular
+bin, \(N^{-1}P_\lambda\) is bounded below by a positive constant
+depending only on \(a,b\). This follows directly by using
+\(1-e^{-2y/N}\ge c_a/N\) and \(|1-e^{-y/N}e^{2\pi is/N}|^2\le C_b/N^2\)
+for \(a\le y\le b\), \(|s|\le1\). Integrate each such root's
+contribution over its bin in (3) to prove the first bound. At the root
+\(z=\lambda\), TRACE-2036 (2) gives \(\det S(z)=0\), so \(Hv=v\) for
+some unit vector \(v\): \(Sv=0\) implies \(G^{-1}v=v\) and then
+\(Gv=v\). The real part \(v^*(\Re H)v=1\) is the positive Poisson sum of
+the closed spectral weights \(\| \Pi_u E v\|^2\). The same lower bound
+for each closed point in the bin gives \(v^*Z_jv\le C_{a,b}\) and the
+second bound. The direction is allowed to depend on the resonance.
+
+\subsection{2. A quenched high-rank bound for every deterministic
+orthogonal
+partition}\label{dirac-BGS-TRACE-2038-0-dirac-open-anticrowding-a-quenched-high-rank-bound-for-every-deterministic-orthogonal-partition}
+
+Fix integers \(p\ge1\), \(k\ge p+2\) and \(D\ge1\). The required tail
+argument must work on bins with large \(n_j\), not only on every fixed
+rank separately. Introduce the real, nonnegative polynomial observable
+\[
+ F_D(E)=\frac1N\sum_{n_j>D} n_j^p
+        \operatorname{tr}\big((Z_j/n_j-I_d)^{2k}\big).
+\] For the native frames, almost surely simultaneously for all these
+integer choices, \[
+                  \limsup_N F_D(E)\le C_{p,k,d}\,D^{p-k}.           \tag{5}
+\] This is an absolute control of the aggregate over all
+high-dimensional blocks, without an assumed deterministic distribution
+of their ranks.
+
+To prove (5), first take independent standard complex Gaussian rows in
+any spectral basis adapted to the bins. Let \(W_j\) be the sum of their
+\(d\)-column outer products in bin \(j\), let \(T=N^{-1}\sum_j W_j\),
+and set \(B_j=W_j/n_j-I\) for nonempty bins. For each fixed finite
+\(s\ge1\), \[
+ \|\,\|B_j\|\,\|_{L^s}\le C_{s,d}n_j^{-1/2},
+ \qquad \|\,\|T-I\|\,\|_{L^s}\le C_{s,d}N^{-1/2}.                 \tag{6}
+\] For an even moment of a centered entry, expand its sum over
+independent rows. Each label occurring only once has zero contribution,
+leaving at most half as many distinct labels as factors; Gaussian
+single-row moments are finite. A finite matrix norm comparison and
+enlargement to an even moment prove (6). The unnormalized comparator
+\(F_D^0=N^{-1}\sum_{n_j>D}n_j^p\operatorname{tr}(B_j^{2k})\) has mean
+\(\le C D^{p-k}\) by (6). Its variance is \(O(1/N)\): the bins are
+independent, their summands before division by \(N\) have bounded second
+moment by \(n_j^{2p-2k}\le1\), and there are at most \(N\) bins.
+
+For the Haar isometry the same Gaussian realization gives
+\(Z_j=T^{-1/2}W_jT^{-1/2}\). We claim
+\(\|F_D^{\rm Haar}-F_D^0\|_{L^2}=O(N^{-1/2})\), uniformly in the chosen
+ranks and cutoff. Put \(v=\|T-I\|\). On \(v\le1/2\) the difference
+between \(\operatorname{tr}((Z_j/n_j-I)^{2k})\) and
+\(\operatorname{tr}(B_j^{2k})\) has absolute value at most \[
+ C_{d,k}\left(v\|B_j\|^{2k}+
+           \sum_{h=1}^{2k}v^h\|B_j\|^{2k-h}\right).
+\] Indeed \(Z_j/n_j-I=T^{-1/2}(B_j-(T-I))T^{-1/2}\) has norm at most
+\(C(\|B_j\|+v)\) and differs from \(B_j\) by at most \(Cv(\|B_j\|+1)\).
+Telescope the two matrix powers, keeping the order of factors, and
+expand this norm bound. For the \(h\)-term, Hölder, Minkowski and (6)
+bound the \(L^2\) norm after summing and normalizing by \[
+ C N^{-h/2}\max(1,N^{p-k+h/2-1})=O(N^{-1/2}),\qquad h\ge1;
+\] indeed \(\sum n_j=N\). The first term is also \(O(N^{-1/2})\). On
+\(v>1/2\) the probability is \(O_A(N^{-A})\) for each fixed \(A\) by
+(6). The Haar observable is polynomially bounded deterministically
+because \(0\preceq Z_j\preceq NI\); \(F_D^0\) has bounded fourth moment
+by (6). This proves the claim without any independence between the Gram
+normalization and the individual rows.
+
+Finally the mean and second moment of \(F_D(E)\) for the native pulse
+differ superpolynomially little from Haar. Indeed \(F_D\) is a
+polynomial of fixed balanced degree at most \(2k\) and \(F_D^2\) at most
+\(4k\). Expanding in a basis adapted to the spectral bins involves only
+polynomially many terms in \(N\) at those fixed degrees, with
+polynomially bounded coefficients. Each term is an entry of a balanced
+moment tensor, to which the uniform \(O_A(N^{-A})\) native bound of
+TRACE-2011 applies (choose \(A\) after the degree). This gives native
+variance \(O(1/N)\) and mean \(\le C D^{p-k}+o(1)\). Chebyshev and
+\(\sum_m41^{-m}<\infty\) give (5) for each fixed \(D,p,k\)
+simultaneously by countable intersection. If \(n_j>2C_{a,b}\) but
+\(\lambda_{\min}(Z_j)\le C_{a,b}\), the summand trace in \(F_D\) is at
+least \(2^{-2k}\). Thus (5) controls the actual weighted number of such
+bad large-rank bins. No design estimate of order increasing with \(N\)
+has been used.
+
+\subsection{3. Fixed-rank calibration, small balls, and true count
+tails}\label{dirac-BGS-TRACE-2038-0-dirac-open-anticrowding-fixed-rank-calibration-small-balls-and-true-count-tails}
+
+For a fixed \(s\ge1\), set \(t_{N,s}=N^{-1}\#\{j:n_j=s\}\). In the
+frozen pulse, any subsequence with \(t_{N,s}\to t\) satisfies \[
+        \frac1N\sum_{n_j=s}\delta_{Z_j}\ \Rightarrow\
+                          t\,\mathcal L(W_s),                        \tag{7}
+\] where \(W_s\) is a Gram matrix of \(s\) independent standard complex
+Gaussian \(d\)-columns. To see this, test any real entry polynomial of
+fixed degree. In the independent Gaussian model its normalized sum has
+variance \(O(1/N)\) since blocks of size \(s\) are disjoint and all
+required moments are finite. Haar normalization changes that observable
+by \(O_{s,d}(N^{-1/2})\) in \(L^2\) (with constants depending also on
+the polynomial): on \(v\le1/2\) telescope each fixed-degree monomial
+using (6) and Hölder; on the complement use the same arbitrary-power
+probability and polynomial bound as in §2. The native first and second
+moments again match Haar to superpolynomial accuracy. Along \(41^m\) all
+these empirical polynomial moments therefore differ from \(t_{N,s}\)
+times the Wishart moments by \(o(1)\) almost surely, simultaneously for
+countably many monomials and all \(s\). Tightness and uniform
+integrability of each fixed monomial follow from the positive higher
+trace moments. The matrix law is moment-determinate since
+\(\operatorname{tr}W_s\) has a moment-generating function near zero and
+dominates its entries. This proves (7), also for \(t=0\).
+
+For \(s\ge d\) and any \(C>0\) the elementary small-ball estimate is \[
+ \Pr\{\lambda_{\min}(W_s)\le C\}\le
+            d\,\frac{(dC)^{s-d+1}}{(s-d+1)!}.                      \tag{8}
+\] Write \(W_s=B^*B\) with \(d\) independent Gaussian columns in
+\(\mathbb C^s\). If \(\|B q\|^2\le C\) for a unit vector \(q\), one
+coordinate satisfies \(|q_j|\ge1/\sqrt d\), so the squared distance of
+column \(j\) to the span of the other \(d-1\) is at most \(dC\).
+Conditionally on the others that distance is a sum of \(s-d+1\)
+independent unit-mean exponentials: the other columns have full rank
+almost surely. Integrating the joint exponential density bounded by one
+over the positive simplex of that radius and summing over \(j\) gives
+(8). This does not assume the resonance-dependent direction in (4) is
+independent of the frame.
+
+On the unit bins, \(M_j>R\) forces \(n_j\ge c_{a,b}R-d\) by (4). Split
+these bins at a further rank cutoff \(D>2C_{a,b}\). By (4)--(5), their
+contribution from \(n_j>D\) to \(N^{-1}\sum M_j^p{\bf1}_{M_j>R}\) has
+upper limit at most \(C_{p,k,a,b,d}D^{p-k}\). On \(cR-d\le n_j\le D\)
+there are only finitely many fixed ranks. Apply (7), upper
+semicontinuity of the closed event \(\lambda_{\min}\le C_{a,b}\), and
+\(t_{N,s}\le1\); (8) bounds the result by a constant times the sum over
+those \(s\) of \((s+d)^p d(dC_{a,b})^{s-d+1}/(s-d+1)!\) for \(s\ge d\)
+(small \(s\) cost at most one times the polynomial). One may take a
+further subsequence where all of the finitely many \(t_{N,s}\) converge.
+Send \(D\to\infty\) \textbf{after} the \(N\) limit. The resulting
+factorial tail is at most \(C\exp[-cR\log(2+R)]\), enlarging \(C\) for
+bounded \(R\). This proves (1) for the normalized tile sum. The window
+at a continuous common origin of length \(|J|\) meets at most
+\(\lceil|J|\rceil+2\) neighboring unit bins. Bound its count by that
+number times the maximum; if it exceeds \(R\), that maximum exceeds
+\(R/(\lceil|J|\rceil+2)\). Averaging over the origin and summing over
+the finitely many neighbors proves (1) as stated. Rational enlargements
+of windows and layers yield a single probability-one event for all fixed
+compact boxes. Taking \(R\to\infty\) and handling any finite initial
+segment proves uniform integrability for each power.
+
+With the additional closed weak sine law, the actual resonance point
+measures converge weakly vaguely to \(\mathcal D_d\) by TRACE-2036. Each
+compactly supported continuous test of a fixed factorial measure is
+continuous on the point-measure space with multiplicities: for tensor
+tests this follows by partition subtraction from ordinary products, and
+general continuous compact tests follow by compact approximation with
+the local count raised to a fixed power. Equation (1) makes these
+unbounded test values uniformly integrable, so their expectations
+converge to the corresponding determinantal integrals. This upgrade
+concerns the true fixed opening on positive-width compact sets; it does
+not estimate an unweighted count square or the canonical \(V_N\) at the
+closed boundary.
+
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: b2b016222a0129857cd18cc7d435dd627b72dbcdf088d12452feeeb37191a724
+\begingroup
+\setlength{\emergencystretch}{6em}
+% TRACE-2039 complete proof source SHA-256: b2b016222a0129857cd18cc7d435dd627b72dbcdf088d12452feeeb37191a724
+\begingroup
+\setlength{\emergencystretch}{5em}
+\section{The polynomial degree of Heisenberg-band readout from a short matrix return record}\label{dirac-BGS-TRACE-2039-0-bgs-trace-2039:the-polynomial-degree-of-heisenberg-band-readout-from-a-short-matrix-return-record}
+
+\textbf{BGS-TRACE-2039.} For a time cutoff \(1\le M\le N\), the order \(N/M\) is sufficient to estimate the full canonical energy \textbf{in polynomial expectation} from the short cross-return blocks; it is also necessary up to constants for spectrum-independent polynomial expectations uniform over deterministic passive spectra. The upper bound uses independent distinct probe states on each cycle, and needs only their first covariance, even when the degree grows. The lower bound allows any number of independent coordinate-phase probes and exhibits two simple deterministic passive spectra with different canonical energies and different local void laws. Separately, on the good frame of TRACE-2035 the actual fixed native energy has a single-batch, noise-stable polynomial approximation at the same order of degree. These are three different statements: unbiasedness, a worst-case expectation obstruction, and typical frozen-record approximation. None evaluates the BGS limit.
+
+\subsection{1. Independent cycles give the expectation upper bound}\label{dirac-BGS-TRACE-2039-0-bgs-trace-2039:independent-cycles-give-the-expectation-upper-bound}
+
+Write \(G_t^{ij}=v_i^*U^t v_j\), \(0\le t\le M\), for unmarked cross-return blocks of the same deterministic \(N\)-dimensional unitary \(U\). Negative times may be filled by adjoints. Put \(\tau_m=N^{-1}\operatorname{Tr}U^m\). Fix \(m\ge1\), let \(q=\lceil m/M\rceil\), choose positive \(t_a\le M\) of sum \(m\), and use a list of \(q\) distinct probe indices \(i_a\) cyclically, \(i_{q+1}=i_1\). Form \[
+        Z_m=N^{q-1}\prod_{a=1}^q G_{t_a}^{i_a i_{a+1}}.                 \tag{1}
+\] For independent isotropic unit vectors (meaning \(E[N v_i v_i^*]=I\)), \(E Z_m=\tau_m\) \textbf{exactly}. Indeed (1) is the normalized trace of the cyclic product of the \(U^{t_a}\)'s interleaved with \(N v_{i_a}v_{i_a}^*\); each independent projector can be replaced by its own mean. This applies to physical iid fourth-root coordinate states on all odd dimensions (indeed all dimensions), with \textbf{any} passive unitary and no noncrowding hypothesis. If \(\|E[Nv_i v_i^*]-I\|\le e_N\) rather than zero, a product telescoping bound gives \[
+             |E Z_m-\tau_m|\le q e_N(1+e_N)^{q-1}.
+\] On \(N=41^n\) independent literal closed histories of \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md}{TRACE-2011, §1 (2)} satisfy \(e_N=O_A(N^{-A})\) for each fixed \(A\), by evaluating its degree-one comparison in arbitrary unit directions after the factor \(N\). Thus the bias remains smaller than any fixed inverse power for \(m=O(N)\), even with growing \(q\). There is \textbf{no} growing balanced design assumption: each distinct state appears just once as a projector in that expectation.
+
+Take two disjoint index lists in (1). The real part of \(Z_m^{(1)}\overline{Z_m^{(2)}}\) has mean \(|\tau_m|^2\) in the isotropic case, with superpolynomially small error in the native pulse case. Use the same two independent pools for each clock \(m\), since linearity of the final sum needs no independence across clocks. For \(w(s)=16(1-4|s-3/2|)_+^2\) the exact energy is \(V_N=\sum_{m\ge1}w(m/N)|\tau_m|^2\). Its expectation readout is a single real polynomial in the raw block entries and their conjugates, of total degree at most \(2\lceil 7N/(4M)\rceil\), using at most that many probes; multiplication by \(O(N)\) bounded weights still preserves the native superpolynomial error. Complex entries and conjugates each count as degree one.
+
+Unbiasedness is not a variance result. For \(U=I\), four-phase coordinates, and \(q\ge3\), one has \(E|Z_m|^2\ge N^{q-2}\) but \(EZ_m=1\). In the expansion of the squared product, the \(N^q\) choices pairing the coordinate in each edge with the same coordinate in its conjugate all survive with weight \(N^{-2q}\); every other fourth-root phase monomial has expectation zero or one and thus cannot cancel these contributions. The claim concerns a single cycle, not an optimal symmetrized estimator. Independent-sample cyclic products for covariance moments are standard: cf.~Kong and Valiant, \emph{Spectrum estimation from samples}, \href{https://theory.stanford.edu/~valiant/papers/AOS1525.pdf}{Fact 2, pp.~2227--2228}. This precedent is not a theorem about the native canonically weighted map.
+
+\subsection{2. Lower bound for every universal polynomial expectation}\label{dirac-BGS-TRACE-2039-0-bgs-trace-2039:lower-bound-for-every-universal-polynomial-expectation}
+
+On \(N=41^n\) set \(p=41\), \(L=N/p\). Use diagonal passive unitaries in the physical coordinate basis, with unfolded simple eigenangles \(p h+b_j\), \(0\le h<L\), \(0\le j<p\). Set \(b_j=j\) in model A and \(b_j=j/2\) in model B. The models are fixed \textbf{before} drawing the probes. Both have bounded occupancy in every fixed-length unfolded interval and satisfy the coarse noncrowding bounds. For every \(0<|t|<L\) both power traces vanish, by summing over \(h\); both zero-time traces equal \(N\).
+
+For any number of independent physical iid four-phase coordinate probes, any polynomial \(P\) with deterministic spectrum-independent coefficients in \(G_t^{ij},\overline{G_t^{ij}}\) at \(|t|\le M\) has \[
+                 E_A P=E_B P \quad\text{if } (\deg P)M<L.               \tag{2}
+\] To prove this, write out a degree-\(k\) monomial as a sum over \(k\) eigen-coordinate indices \(u_1,\ldots,u_k\). Each factor contributes one eigenvalue power with a signed exponent \(|s_j|\le M\), times two probe-coordinate factors. For any equality partition of the \(u_j\), the joint expectation of those probe factors depends on the partition and the channel labels, not on the values of the distinct coordinate indices, by joint coordinate-permutation invariance. The remaining eigenvalue sum therefore ranges over injections of the partition blocks into the labels; its exponents are the sums within blocks. Inclusion--exclusion on coincidences of distinct blocks expresses that sum as a finite linear combination of products of ordinary power traces, each exponent of magnitude at most \(kM\). This proves (2) exactly, with no restriction on coefficients or channel count. The same proof works for independent Haar probes, where the joint law is unitarily invariant, even in a prescribed rotated basis. The four-phase statement is for these two physical diagonal comparator models, not arbitrary independently rotated physical-coordinate families.
+
+In model A the unit-interval common-origin void probability is zero; in B the one long gap of length \((p+1)/2\) per unfolded period \(p\) gives \((p-1)/(2p)=20/41\). Also \(V_N(A)=0\): all power traces except multiples of \(N\) vanish, and the window contains no such multiple. At \(m=61 L\) in B, \(m/N=61/41\) is strictly in the window and \(|\tau_m|=2/[p|1-e^{\pi i61/p}|]\ge1/p\), by the odd geometric sum. Consequently \(V_N(B)\ge w(61/41)/41^2=:c_*>0\) for every \(n\). No polynomial with \((\deg P)M<L\) can approximate both canonical values even \textbf{in mean} to error less than \(c_*/2\), or both void probabilities to error less than \(10/41\). This is a true independent-random-probe lower bound for polynomial \textbf{expectations} in a universal passive problem. It is not a lower bound for one distinguished native passive sequence, every measurable readout, or probability-of-error alone without control of exceptional contributions. In particular it does not contradict exact nonlinear inversion from a short record.
+
+\subsection{3. A stable single-batch polynomial on the conditioned frame}\label{dirac-BGS-TRACE-2039-0-bgs-trace-2039:a-stable-single-batch-polynomial-on-the-conditioned-frame}
+
+For \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_short_clock_phase_krylov_spectral_recovery.md}{TRACE-2035} at \(1\ll H\le c\log N\), use the same \(r=O(N/H)\) frozen states, \(S=[W,U^{-1}W,\ldots,U^{-d}W]\), \(d=O(H)\), \(W=\sqrt{N/r}\,V\). Allow \(M=d+b\) unmarked clocks, with \(b=\lceil H\rceil\); thus still \(M=O(H)\). On the good frame \(cH I\preceq SS^*\preceq CH I\), the following calculation is deterministic. It uses no additional independent probes, and applies to any preparation supplying these same two bounds. In particular the all-odd four-phase family has this event with the probability proved in TRACE-2035. Only the expectation result of §1 requires independent states on separate cycles.
+
+Fix \(\alpha=(2CH)^{-1}\) using the known frame upper constant, \(C_0=\alpha SS^*\). Then \(0\prec C_0\preceq I\), \(\|I-C_0\|\le\rho<1\) uniformly. Put \(B_t=\alpha S^*U^t S\), for \(0\le t\le b\); each \(B_t\) is linear in measured short blocks since its \((j,k)\)-block is \(\alpha (N/r)G_{j+t-k}\). For \(m\) in the canonical band write \(m=\sum_{a=1}^q t_a\) with \(1\le t_a\le b\), \(q=\lceil m/b\rceil\), and consider the polynomial \[
+ P_m=\frac1N\!\sum_{k_1+\cdots+k_q\le D}\operatorname{Tr}
+        \prod_{a=1}^q B_{t_a}(I-B_0)^{k_a},\qquad k_a\ge0.               \tag{3}
+\] The term order in (3) follows by moving the outside Krylov factors cyclically around the trace; explicitly the corresponding physical product is \(\prod_a U^{t_a} C_0(I-C_0)^{k_a}\). Taking the unrestricted series recovers \(\tau_m\) because \(\sum_{k\ge0}C_0(I-C_0)^k=I\). Although \(I-B_0\) equals the identity on the kernel of \(B_0\), each \emph{exact} physical term has normalized trace at most \(\rho^{\sum k_a}\) in absolute value. For any fixed \(1<s<1/\rho\) the omitted absolute sum is bounded by \[
+                  s^{-D}(1-s\rho)^{-q}.
+\] Given fixed \(A>0\), choose \(D=\lceil C_A(q+\log N)\rceil\) so this is \(\le N^{-A}\). Truncating the \textbf{total} order, rather than approximating every inverse separately, avoids a factor of \(\log N\) in the polynomial degree. In the native band \(q\asymp N/H\gg\log N\), each \(P_m\) has degree \(O_A(N/H)\) in the raw cross blocks. Thus \(\sum_m w(m/N)|P_m|^2\) approximates \(V_N\) to \(O(N^{1-A})\) on this single event, and is itself of total degree \(O_A(N/H)\). No Heisenberg-time power of the passive unitary was supplied as input.
+
+We record why inverse-polynomial \textbf{raw operator errors} still suffice in (3), notwithstanding its growing degree. With per-block error \(\varepsilon\), its normalized matrices \(\widetilde B_t\) have errors at most \(\delta=C'(N/r)\varepsilon\), since every block row has \(d+1\) entries and \(\alpha(d+1)=O(1)\). Write \(h=r(d+1)=O(N)\), \(Q=D+2\). The coefficients of (3) up through order \(D\) are exactly those of \[
+   F(z)=N^{-1}\operatorname{Tr}\prod_a B_{t_a}
+                   [I-z(I-B_0)]^{-1},
+\] meaning the displayed inverse follows \textbf{each} \(B_{t_a}\). The same formal Taylor assertion holds with all measured blocks. Use the proof preconditioner \(J=B_0+Q^{-1}P_{\ker B_0}\), which is positive definite, and the circle \(|z|=1-1/Q\). On the range of \(B_0\) its eigenvalues lie in \([c',1]\), while on its kernel they are \(1/Q\). The factorization \(B_t=B_0^{1/2}D_tB_0^{1/2}\) with \(\|D_t\|\le1\) follows from the polar decomposition of \(S\), including its nullspace. Hence \(\|J^{-1/2}B_tJ^{-1/2}\|\le1\). Also \[
+      \big\|J^{1/2}[I-z(I-B_0)]^{-1}J^{1/2}\big\|\le1:
+\] on each support eigenvalue \(x\), \(x/[1-|z|(1-x)]\le1\); on the nullspace use \(Q^{-1}/(1-|z|)=1\). Replacing \(B_t\) by its noisy version perturbs the first normalized factor by at most \(C Q\delta\). For the second, its inverse equals \(J^{-1/2}[I-z(I-B_0)]J^{-1/2}\), with perturbation of norm \(\le C Q\delta\); the inverse identity gives a change of at most \(C Q\delta\) if \(Q\delta\) is sufficiently small. The bounds hold throughout the closed disc, so the noisy generating function has no pole there. The preconditioners cancel around the trace. Telescoping the product on that disc and using \(h/N=O(1)\) gives \(|\widetilde F-F|\le C q Q\delta\) if \(qQ\delta\) is sufficiently small. Cauchy's coefficient bound summed for \(0\le k\le D\) costs at most \((D+1)(1-1/Q)^{-D}\le C Q\). Therefore the measured polynomial differs from its exact value by at most \(C q Q^2\delta\). In particular for every fixed target inverse power in the canonical energy one can choose a fixed inverse-polynomial block precision and \(A\) to attain it. This is a stability estimate for aggregated polynomial values, not a polynomial bound on the sum of absolute monomial coefficients, an efficient experimental recipe, or a comparison to CUE. The order-of-degree lower bound of §2 concerns a uniform expected readout and must not be interpreted as a necessity theorem for the typical-event reconstruction in this section.
+\par
+\endgroup
+\endgroup

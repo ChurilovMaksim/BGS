@@ -1038,3 +1038,7 @@ import Bgs.NativeCriticalJetInducedFinite
 import Bgs.NativeShortClockPhaseKrylovFinite
 import Bgs.NativeClosedPulseKrylovCovarianceFinite
 import Bgs.ReversibleOnePortResonanceFinite
+import Bgs.NativeSevenThirdObserverFinite
+import Bgs.ResonantJacobiGeneralFinite
+import Bgs.PreparedOpenResonanceAnticrowdingFinite
+import Bgs.NativeShortRecordPolynomialDegreeFinite
