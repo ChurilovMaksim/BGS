@@ -1,0 +1,116 @@
+{
+  "rows": [
+    {
+      "author_imports": "none; both source-specific scripts strict without arguments and fail closed optimized; independent combined prefix/ladder release runs BOTH by default",
+      "deps": [
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-2116",
+        "BGS-TRACE-2117",
+        "BGS-TRACE-2121",
+        "BGS-TRACE-1255 (finite true subset trace realization and injection)"
+      ],
+      "external_leaves": [],
+      "files": [
+        {
+          "path": "inverse/physical_local_holonomy_winding_high_moment_ladder.md",
+          "sha256": "f6ebb98c3ced010c416a26c05b1a4e67351681dded08d28cd6fba6179833bd09"
+        },
+        {
+          "path": "inverse/verify_tapered_physical_winding_moments.py",
+          "sha256": "bba748ec267881287e5f6d2710b2bb2b3508fb945c35228cc0f95cd050ddf4b1"
+        },
+        {
+          "path": "inverse/tapered-winding-author-output.txt",
+          "sha256": "88fe17b87eebc287b713cd25d88fc53988745c904177b9d05a82f898662b4196"
+        },
+        {
+          "path": "inverse/tapered-winding-optimized-refusals.txt",
+          "sha256": "2dc0327a20065597a906b340862cf7a3d6a0a607253bbe7075fdc5dcd3f290e3"
+        },
+        {
+          "path": "inverse/LocalWindingTaperFinite.lean",
+          "sha256": "a365dcfb3dd07adefeb50d18e0bd6b36270ae13f89ce019a1fbfe9ae3cc4c84f"
+        },
+        {
+          "path": "coherent/independent_tapered_physical_winding_ladder_audit.md",
+          "sha256": "072c1f4d5108c39c34a0b856c07e0daff491b3e81a8efdc2fd83a40e34a02711"
+        },
+        {
+          "path": "coherent/verify_independent_tapered_winding_moments.py",
+          "sha256": "de7b83b4db156e916241a687a2dbd213b45c2ad64b4cc8b19e10cd8568ff0363"
+        },
+        {
+          "path": "coherent/independent-tapered-winding-moments.json",
+          "sha256": "5e85ca3ffb4c89f745c42994043c58244f05918140b764489e138ab019137c9e"
+        },
+        {
+          "path": "handoff/independent_tapered_winding_ladder_source_audit.md",
+          "sha256": "9080fd88aa88b4c26d444cafd3e1c9a098355f43163e60add992305418f2b442"
+        },
+        {
+          "path": "handoff/verify_taper_square_mass_and_middle_twists_independent.py",
+          "sha256": "127ee271bfb50257bbdd63c42db03f93eca15859f44cade76dd4669fe89a3577"
+        },
+        {
+          "path": "handoff/taper-square-middle-twists-independent.json",
+          "sha256": "28b4035fe3e288ac63062d94313018214b0675788e63573a63ac23a9eadab12a"
+        }
+      ],
+      "proof": "inverse/physical_local_holonomy_winding_high_moment_ladder.md",
+      "scope": "Positive exponential taper on actual integer winding indices, calibrated M1 all op-bounded A, uniform fixed and growing relative moments, actual finite weighted near-zero compatible subset at each fixed m, no zero-twist or full tensor design.",
+      "title": "Exponentially tapered nearcritical ordinary holonomy box, relative scalar high-moment ladder and actual compatible subset"
+    },
+    {
+      "author_imports": "none; both source-specific scripts strict without arguments and fail closed optimized; independent combined prefix/ladder release runs BOTH by default",
+      "deps": [
+        "e97f243a adaptive original local Fejer energy (assigned 2119 check exact registry)",
+        "d77a9a9c actual HS holonomy gap (assigned 2122)",
+        "1d143f1f actual geometric compatible code injection (assigned 2123)",
+        "6b1d2c85 sharp same-box local scalar moment ladder (assigned 2124)"
+      ],
+      "external_leaves": [],
+      "files": [
+        {
+          "path": "inverse/physical_near_full_entropy_compatible_code_scalar_moment_ladder.md",
+          "sha256": "d6c163927f9e69a914b082784ab7945402fdd352441e50ac10545191d7ca69a3"
+        },
+        {
+          "path": "inverse/verify_near_full_actual_compatible_code_scalar_ladder.py",
+          "sha256": "d0b08d073955518e66566bf0e491f11f6f097a49e5e3ebad511f1ce25c4a4fe8"
+        },
+        {
+          "path": "inverse/near-full-code-scalar-author-output.txt",
+          "sha256": "e1d85fbb6cfc7307ce9729f1e0628be351b038045dc8bb41b766a12b2dcf511d"
+        },
+        {
+          "path": "inverse/near-full-code-scalar-optimized-refusals.txt",
+          "sha256": "2dc0327a20065597a906b340862cf7a3d6a0a607253bbe7075fdc5dcd3f290e3"
+        },
+        {
+          "path": "inverse/NearFullCompatibleScalarLadderFinite.lean",
+          "sha256": "a0fcd81b201f1162fc7e02c7081390923d35afbb538527be0f7df825a1ff7f0d"
+        },
+        {
+          "path": "audit/review-near-full-code-scalar-ladder.md",
+          "sha256": "15e430252b39d8dd592821967ef6cb4c88820ac4bd9b3ef3117719e85a2d041a"
+        },
+        {
+          "path": "audit/verify_prefix_and_sharp_code_companions_independent_release.py",
+          "sha256": "56451b8c6aa0bd5cc889b83e4a74d221ef95f1c9798a5ee22bd49c2f067428fa"
+        },
+        {
+          "path": "audit/prefix-and-ladder-independent-release.json",
+          "sha256": "7237d39756c413e7e76ff19031a3437c06333388b2ad8ac3e3538c79b51de6f5"
+        },
+        {
+          "path": "audit/prefix-and-ladder-independent-release-refusals.txt",
+          "sha256": "c61801a2a8af95a4a7380367cb437f24839c3b07b142414351d030816a11fb36"
+        }
+      ],
+      "proof": "inverse/physical_near_full_entropy_compatible_code_scalar_moment_ladder.md",
+      "scope": "Actual distinct uniform compatible code entropy Hm\u2212O(m loglogN/logN+logN), exact calibrated scalar mean 1+o1, adjacent real-order relative moments and true tilt at each physical m, log channel accuracy. No larger gap required for scalar. Tapered f6ebb contrast only. No fixed-pinned V_N or tensor 2-design.",
+      "title": "Exact physical near-full compatible code scalar M1 and adjacent moments at critical spacing"
+    }
+  ]
+}
