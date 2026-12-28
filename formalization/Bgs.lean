@@ -1033,3 +1033,8 @@ import Bgs.NativeSmallAlphabetCyclotomicFinite
 import Bgs.NativeBlockGlobalFactorialAlternativeFinite
 import Bgs.PreparedOpeningEnergyFinite
 import Bgs.NativeAmenableJetStrongFinite
+import Bgs.NativePolylogCrossBlockSpectrumFinite
+import Bgs.NativeCriticalJetInducedFinite
+import Bgs.NativeShortClockPhaseKrylovFinite
+import Bgs.NativeClosedPulseKrylovCovarianceFinite
+import Bgs.ReversibleOnePortResonanceFinite

@@ -59882,6 +59882,159 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2033",
+      "title": "Unconditional polylogarithmic-clock recovery of the complete actual spectrum from independent physical probe states",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_polylog_cross_block_all_spectrum_recovery.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-1914",
+        "BGS-TRACE-2011",
+        "BGS-TRACE-2026",
+        "BGS-TRACE-2030"
+      ],
+      "dependency_scope": "Actual coarse logarithmic noncrowding from TRACE433/1914, native fixed-degree pulse on tower (or exact isotropic four-phase coordinates all odd), elementary small-ball covariance and filter/quantile reconstruction. No microscopic assumption.",
+      "evidence": [
+        "evidence/research/dirac_seventh_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-independent-review.md",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-python-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-lean-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-verify_polylog_audit-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-audit_2033_polylog_frame_independent-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2033-verify_polylog_frame_independent_cli-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_polylog_cross_block_spectrum.py",
+        "computations/verification/verify_polylog_audit.py",
+        "computations/verification/audit_2033_polylog_frame_independent.py",
+        "computations/verification/verify_polylog_frame_independent_cli.py"
+      ],
+      "boundary": "Unconditional finite-data representation of the literal spectrum at any prescribed inverse-polynomial unfolded precision, with independent native closed probes on 41^n or independent four-phase coordinate probes on all odd N. r=O(N/log N), unmarked clock cutoff O_T(log^2 N) and full cross-channel matrices O_T(N^2) data; general H tradeoff r=O(N/H), M=O_T(H log N). Event failure O(N) exp(-c r), summable any coupling; robust to stated inverse-poly matrix noise. No evaluated actual BGS statistic or asymptotic law.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativePolylogCrossBlockSpectrumFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2034",
+      "title": "Critical coupling jets: induced strong operator limits with phase-space observables",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_critical_jet_induced_symbol_strong_limit.md",
+      "dependencies": [
+        "BGS-TRACE-106",
+        "BGS-TRACE-2024",
+        "BGS-TRACE-2032"
+      ],
+      "dependency_scope": "Exact centered coupling-jet norm and marked trace theorem, quotient Folner property and fixed symbol matrix Weyl product. Use induced representation of top-jet character with correct bare cat covariance and matrix symbol transference.",
+      "evidence": [
+        "evidence/research/dirac_seventh_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2034-independent-review.md",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2034-python-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2034-lean-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2034-audit_critical_induced_sections_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_critical_jet_induced_limit.py",
+        "computations/verification/audit_critical_induced_sections_independent.py"
+      ],
+      "boundary": "At every finite nonzero critical scale Nt^d tending to s, every fixed matrix Laurent polynomial in actual kick/cat and smooth quantized observables has strong norm limit supremum over induced fibers from top Hamiltonian jet characters; selfadjoint spectra Hausdorff to closed union. d=1 explicit cat-orbit weighted shift, higher jets retain extension cocycle. No growing words or microscopic/Heisenberg limit or fixed-strength strong law.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeCriticalJetInducedFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2035",
+      "title": "Stable all-spectrum block Krylov recovery from logarithmic or sub-Ehrenfest clocks using physical phases or independent native closed probes",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_short_clock_phase_krylov_spectral_recovery.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-1914",
+        "BGS-TRACE-2011",
+        "BGS-TRACE-2033"
+      ],
+      "dependency_scope": "Verified coarse native spectral occupancy and fixed balanced design. Deterministic two-sided local frame to global block Krylov via summable Fejer tails and compact band Parseval. Four-phase upper bound elementary; separately native iid closed probes use Tikhomirov arXiv:1606.03557v1 Cor.2 p.3 with explicit fixed-moment projected norm tails and whitening.",
+      "evidence": [
+        "evidence/research/dirac_seventh_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-independent-review.md",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-python-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-lean-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-NativeClosedPulseKrylovCovarianceFinite-lean-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-verify_krylov_audit-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-verify_native_closed_pulse_krylov_covariance-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2035-audit_native_krylov_covariance_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_short_clock_phase_krylov.py",
+        "computations/verification/verify_krylov_audit.py",
+        "computations/verification/verify_native_closed_pulse_krylov_covariance.py",
+        "computations/verification/audit_native_krylov_covariance_independent.py"
+      ],
+      "boundary": "For any predetermined H tending to infinity with H<=c log N, O(N/H) independent frozen physical inputs, passive clocks M=O(H), rM=O(N) and O(N^2/H) block entries reconstruct entire literal U up to unitary basis with stable polar and explicit noise bound, hence all unfolded eigenangles at prescribed precision. All odd N for independent four-phase coordinate states; 41^n for independent literal closed histories by new two-sided covariance. Passive U not randomized; no runtime saving or evaluated BGS limit, no shared-pulse upper frame inferred.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-TIKHOMIROV-2018-COVARIANCE"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeShortClockPhaseKrylovFinite.lean",
+        "formalization/Bgs/NativeClosedPulseKrylovCovarianceFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_closed_pulse_krylov_upper_covariance.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2036",
+      "title": "A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_reversible_one_port_complex_resonance_law.md",
+      "dependencies": [
+        "BGS-TRACE-2025",
+        "BGS-TRACE-2031",
+        "BGS-TRACE-981"
+      ],
+      "dependency_scope": "Actual rank-one compression Clark/Blaschke identity, TRACE2025 joint marked Herglotz limit and TRACE2031 opening calibration; exact Haar disk density from registered ZS-2000. Explicit DPP kernel scaling and stationary lift uniqueness. Akemann et al cited contextual priority only.",
+      "evidence": [
+        "evidence/research/dirac_seventh_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-independent-review.md",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-python-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-lean-replay.txt",
+        "evidence/research/dirac_seventh_wave_20261228/bgs-trace-2036-audit_2036_resonances_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_reversible_one_port_complex_resonance_law.py",
+        "computations/verification/audit_2036_resonances_independent.py"
+      ],
+      "boundary": "For arbitrary deterministic unitary and port, joint microscopic complex nonunitary radius-angle resonance law D1 iff exponential-marked Sine2, under the exact hypotheses; one native prepared port thus equivalent to literal pinned weak Sine2; combine with true open energy c1 to transfer the simultaneous scalar criterion. Macroscopic joint angle-width marginal and cyclicity alone provably insufficient (simple clustered true unitary dilation yields empty microscopic laws). No actual native D1 or canonical value established.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-ZS-2000"
+      ],
+      "formalization": [
+        "formalization/Bgs/ReversibleOnePortResonanceFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/resonance_width_marginal_counterexample.md"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

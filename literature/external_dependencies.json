@@ -1,6 +1,6 @@
 {
   "schema": "bgs-external-dependencies-v1",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "dependencies": [
     {
       "id": "EXT-BAB-2013",
@@ -2783,6 +2783,24 @@
       "source_url": "https://arxiv.org/abs/1912.06345v2",
       "checked_on": "2026-12-27",
       "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_hilbert_third_wave.json#EXT-ZEILBERGER-ZUDILIN-2020-PI-IRRATIONALITY"
+    },
+    {
+      "id": "EXT-TIKHOMIROV-2018-COVARIANCE",
+      "title": "Sample Covariance Matrices of Heavy-Tailed Distributions",
+      "authors": [
+        "Konstantin Tikhomirov"
+      ],
+      "identifier": "arXiv:1606.03557v1; DOI:10.1093/imrn/rnx067",
+      "pinned_version": "Author arXiv v1 submitted 11 June 2016, 29-page PDF; published International Mathematics Research Notices 2018, issue 20, pp. 6254–6289, online 21 April 2017.",
+      "locator": "Author arXiv:1606.03557v1, printed p. 3, Corollary 2, p>4 isotropic centered real vector, sample number at least twice dimension; probability at least 1−1/n.",
+      "dependency_role": "Two-sided ordinary sample covariance concentration for independent real isotropic vectors with uniformly bounded sixth directional moment and separately controlled maximum sample norm.",
+      "mapping": "In TRACE-2035 native-pulse companion pad each fixed projected spectral window to q=O(N/H), realify with independent fourth-root scalar and whiten deterministic covariance to dimension d=2q. Fixed balanced degree 1 through 4 moments imply sixth directional moment bounded and max whitened norm squared O(q) simultaneously with failure O(H²/N) by fourth central Haar beta tail. Take r=Rq with fixed large R≥4. Corollary 2 gives sample covariance operator error at most C(max norm²/r+sqrt(d/r))≤1/4 except probability 1/d per window. Union over O(H) windows and undo whitening/auxiliary phases yields actual complex local frame bounds; first Borel-Cantelli on N=41^n. No claim about identical-column shared pulse, adapted windows, microscopic law or CUE spectrum.",
+      "project_sources": [
+        "mathematics/fixed-map/native_closed_pulse_krylov_upper_covariance.md"
+      ],
+      "source_url": "https://arxiv.org/abs/1606.03557v1",
+      "checked_on": "2026-12-28",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_dirac_seventh_wave.json#EXT-TIKHOMIROV-2018-COVARIANCE"
     }
   ]
 }

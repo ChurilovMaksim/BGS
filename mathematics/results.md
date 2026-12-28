@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+28 December Dirac seventh wave: Unconditional polylogarithmic-clock recovery of the complete actual spectrum from independent physical probe states; Critical coupling jets: induced strong operator limits with phase-space observables; Stable all-spectrum block Krylov recovery from logarithmic or sub-Ehrenfest clocks using physical phases or independent native closed probes; A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
 28 December Dirac sixth wave: Actual nonperturbative Cayley pencil: two-sided marked resolvents, density-one eigenvector law and causal shrinking-coupling bridge; Complete exact finite odd-alphabet two-observer classification: unique seven-letter imprimitivity and cyclotomic three-letter separation; Sub-Heisenberg block data give a global factorial-crowding or all-spectrum recovery alternative; True prepared open compression carries the entire anomalous pair energy: fixed apertures and Poisson depth doubling; Strong operator norm and spectral limits on every noncritical amenable coupling jet window. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
 
 28 December Dirac fifth wave: Exact native two-observer finite-alphabet SU(N) density and shared-alphabet joint Haar at fixed distinct dimensions; All fixed words through the shrinking-to-fixed coupling jet hierarchy; Reversible marked sine transport and signed pair-excess stability at a single moving finite-aperture boundary; Sub-Heisenberg block inertia recovers arbitrary microscopic common-origin weak law; Sparse structural packets recover the full pinned signed scalar and all fixed factorial orders. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
@@ -1227,7 +1229,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1969 registered claims: 1898 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1973 registered claims: 1902 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1394,7 +1396,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1859 claims)
+### TRACE family (1863 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3257,5 +3259,9 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2030` | **PROVED** | Sub-Heisenberg block data give a global factorial-crowding or all-spectrum recovery alternative |
 | `BGS-TRACE-2031` | **PROVED** | True prepared open compression carries the entire anomalous pair energy: fixed apertures and Poisson depth doubling |
 | `BGS-TRACE-2032` | **PROVED** | Strong operator norm and spectral limits on every noncritical amenable coupling jet window |
+| `BGS-TRACE-2033` | **PROVED** | Unconditional polylogarithmic-clock recovery of the complete actual spectrum from independent physical probe states |
+| `BGS-TRACE-2034` | **PROVED** | Critical coupling jets: induced strong operator limits with phase-space observables |
+| `BGS-TRACE-2035` | **PROVED** | Stable all-spectrum block Krylov recovery from logarithmic or sub-Ehrenfest clocks using physical phases or independent native closed probes |
+| `BGS-TRACE-2036` | **PROVED** | A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
