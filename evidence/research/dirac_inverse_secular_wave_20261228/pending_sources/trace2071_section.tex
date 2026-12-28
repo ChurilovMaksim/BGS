@@ -1,0 +1,90 @@
+\section{Adjacent transport and sharp concentration of inverse secular derivatives}
+\label{trace2071-inverse-secular-adjacent-transport}
+\textbf{BGS-TRACE-2071.} Let $N\ge3$ distinct points $z_j=e^{it_j}$ be ordered cyclically, and set
+\[
+ P(z)=\prod_{j=1}^N(z-z_j),\qquad a_j=|P'(z_j)|^{-1},\qquad
+ p_j=\frac{a_j^2}{\sum_k a_k^2}.
+\]
+These are the deterministic, unmarked reciprocal secular weights of TRACE-2068, before the independent factors of TRACE-2069/2070. The conclusions apply in particular to the literal zero-characteristic $U_N=e^{iN10^{-80}A_N}M_N$ on $N=41^n$, $n\ge1$, by native simplicity (FM-008). No twist, random seed, variation of the coupling or added time average is used.
+
+\subsection{Neighbor triangle and purity}
+For three consecutive lifted angles $x<y<z<x+2\pi$ let $u=y-x$, $v=z-y$, $C(s)=2\sin(s/2)$ and $h(t)$ be the product of inverse chord distances from $e^{it}$ to all nodes exterior to this triple. The interval $[x,z]$ contains no exterior node. Thus
+\[
+ (\log h)''(t)=\tfrac14\sum_{k\text{ exterior}}\csc^2((t-t_k)/2)\ge0,
+\]
+so $h$ is positive convex (identically one when $N=3$). The three amplitudes are $h(x)/(C(u)C(u+v))$, $h(y)/(C(u)C(v))$, and $h(z)/(C(v)C(u+v))$. The linear chord bound for $h(y)$ gives
+\[
+ a_y\le \frac{vC(u+v)}{(u+v)C(v)}a_x+
+            \frac{uC(u+v)}{(u+v)C(u)}a_z<a_x+a_z,
+\]
+since $C(s)/s$ is strictly decreasing on $(0,2\pi)$ by differentiation. Cyclic wrap uses the same lifted arc. Consequently
+\[
+ \max(p_{j-1},p_{j+1})>p_j/4,\qquad p_{j-1}+p_{j+1}>p_j/2,
+ \qquad \max_jp_j<2/3 .
+\]
+Choose a maximum $A=a_j$ and its neighbors $B,C$. They are the sides of a nondegenerate triangle. Heron's factorization shows that $(A^2+B^2+C^2)^2-2(A^4+B^4+C^4)$ equals
+\[
+ (A+B+C)(-A+B+C)(A-B+C)(A+B-C)>0.
+\]
+Starting with these three amplitudes, write $S$ for the sum of the squares and $T$ for the sum of their squares (the fourth powers of amplitudes). Adding any remaining squared amplitude $s\le A^2\le S$ increases $S^2-2T$ by $s(2S-s)\ge0$. This proves $\sum_j p_j^2<1/2$. For $N=2$ the two amplitudes are equal, and $p=(1/2,1/2)$ exactly; $N=1$ is excluded.
+
+\subsection{Every odd cyclic block, and exact adjacent transport}
+For any block of $2l+1\le N$ consecutive nodes, without repetitions,
+\begin{equation}
+ \sum_{r=0}^{2l}(-1)^r a_{i+r}>0.
+ \label{eq:trace2071-block}
+\end{equation}
+The case $l=0$ is immediate. Lift the block to an arc of width less than $2\pi$, including the case of the entire odd cycle by cutting at the remaining gap. Choose the representative $y$ of each exterior point so that $0<t-y<2\pi$ on the whole arc. The inverse chord is a positive mixture of real exponentials:
+\[
+ \frac{1}{2\sin((t-y)/2)}=
+ \int_{\mathbb R}\frac{e^{(t-y)s}}{1+e^{2\pi s}}\,ds.
+\]
+Indeed put $v=e^{2\pi s}$ and use the beta integral and reflection formula at $(t-y)/(2\pi)\in(0,1)$ (NIST DLMF 5.12.3, 5.12.1, 5.5.3). Multiply these representations. Each individual node integral is finite, so the finite alternating sum may be integrated. It suffices to prove \eqref{eq:trace2071-block} with all exterior factors replaced by $e^{st}$, for every real $s$; an empty exterior corresponds to $s=0$.
+
+Choose $t_0$ so that the arc is contained in $(t_0-\pi,t_0+\pi)$ and set $X_j=\tan((t_j-t_0)/2)$ on the block. The variables increase, and each chord has length $2|X_j-X_k|/\sqrt{(1+X_j^2)(1+X_k^2)}$. The alternating sum is the order-$2l$ ordinary divided difference of
+\[
+ F(X)=(1+X^2)^{(2l-1)/2} e^{2s\arctan X},
+\]
+times $2^{-2l}e^{st_0}\prod_k\sqrt{1+X_k^2}>0$, because the denominator $\prod_{k\ne j}(X_j-X_k)$ has exactly the required alternating signs. Put $n=2l$ and $b=2s$. Directly,
+\begin{equation}
+ F^{(n)}(X)=\left[\prod_{r=1}^l\big(b^2+(2r-1)^2\big)\right]
+ (1+X^2)^{-(n+1)/2}e^{b\arctan X}>0.
+ \label{eq:trace2071-derivative}
+\end{equation}
+To verify this, differentiate $(1+X^2)F'=((n-1)X+b)F$ exactly $n$ times. The terms in $F^{(n-1)}$ cancel and $(1+X^2)(F^{(n)})'=(-(n+1)X+b)F^{(n)}$. The multiplicative constant $F^{(n)}(0)$ is a monic polynomial of degree $n$ in $b$, since $\arctan'(0)=1$. At $b=\pm i(2r-1)$, $1\le r\le l$, the original $F$ is a polynomial of degree at most $n-1$: its factors $(1+iX)^{(n-1)/2+b/(2i)}$ and $(1-iX)^{(n-1)/2-b/(2i)}$ have nonnegative integer exponents adding to $n-1$. These $n$ roots establish \eqref{eq:trace2071-derivative}. The divided difference is $F^{(n)}(\xi)/n!$ at an interior $\xi$ (apply Rolle's theorem to $F$ minus its interpolation polynomial); this is strictly positive. Integrating gives \eqref{eq:trace2071-block}.
+
+For odd $N$, define the weight $b_i$ of edge $(i,i+1)$ to be half the alternating sum over the full $N$-node block starting at $i+1$ and ending at $i$. It is strictly positive. Cancellation gives $a_i=b_{i-1}+b_i$. Uniqueness follows because a homogeneous solution would alternate on an odd cycle. On even $N$ the full alternating total is zero instead. Indeed $1/P'(z_j)$ equals a common unit complex factor times $(-1)^j a_j e^{-i(N-2)t_j/2}$ by factoring each chord into its sine and phase. The Lagrange coefficient identity $\sum_j z_j^k/P'(z_j)=0$ holds for $0\le k\le N-2$; take $k=(N-2)/2$. For even $N\ge4$ a positive edge representation again exists: start with $b_0=h$ and recursively put $b_i=a_i-b_{i-1}$. The zero total gives periodicity. The odd indices impose strict upper bounds on $h$ and the even ones strict lower bounds. The difference of any upper and any lower bound is an odd consecutive alternating sum (over the complementary cyclic arc if necessary). By \eqref{eq:trace2071-block} it is positive, so take $h$ strictly between them.
+
+The amplitude distribution $a_i/\sum a_j$ is thus the law of a uniformly chosen endpoint of an edge sampled proportionally to $b_i$. For every independent set $I$ in the cyclic graph, each edge incident to $I$ meets its complement, so $\sum_{i\in I}a_i\le\sum_{j\notin I}a_j$. Also $a_i^2\le2(b_{i-1}^2+b_i^2)$ and the incident edges are counted at most once across vertices of $I$. Each contributes its squared edge weight to the squared amplitude of its endpoint outside $I$. Therefore
+\[
+ \sum_{i\in I}p_i\le 2/3
+\]
+(strict for $N\ge3$, by positive cross terms outside $I$). This bound holds no matter how many mutually nonadjacent nodes are selected.
+
+\subsection{Sharp concentration at all positive R\'enyi orders}
+For fixed $N\ge3$ the sharp suprema over simple circular spectra are
+\begin{equation}
+ \sup\sum_j p_j^q=
+ \begin{cases}
+ 2^{1-q},&1<q\le2,\\
+ (2/3)^q+2(1/6)^q,&q\ge2.
+ \end{cases}
+ \label{eq:trace2071-renyi}
+\end{equation}
+For every $0<q\le2$ the sharp infimum of R\'enyi entropy $H_q$ is $\log 2$, including Shannon at $q=1$, by R\'enyi monotonicity and the sharpness examples below. For $q>2$, \eqref{eq:trace2071-renyi} gives the sharp entropy infimum as minus the logarithm of its right-hand side divided by $q-1$. The sharp maximum-atom supremum is $2/3$.
+
+To prove the second line, scale the maximum amplitude to one. If its normalized mass is at most $1/2$, the $q$-sum is at most $2^{1-q}$. Otherwise the sum $v$ of all other scaled squared amplitudes satisfies $1/2<v<1$. Set $R=(1+\sqrt{2v-1})/2$, so $v=R^2+(1-R)^2$. For each of the two neighboring amplitudes $x$, the neighbor triangle implies $x^2+(1-x)^2\le v$, hence $x\le R$. Every non-neighbor has square at most $v-1/2\le R^2$ because the neighbors consume at least $1/2$. Thus the vector of the other squares is majorized by $(R^2,(1-R)^2,0,\ldots)$: it has total $v$, largest entry at most $R^2$, and $R^2\ge v/2$. By convexity, the normalized $q$-sum is bounded by that of
+\[
+ (x_1,x_2,x_3)=\frac{(1,R^2,(1-R)^2)}{1+v}.
+\]
+For this triple the first power sum is one and the second is $1/2$ by the degenerate triangle identity. Hence its elementary symmetric coefficients are $e_1=1$, $e_2=1/4$. The last is $e_3=t^2/[8(1-t)^3]$ with $t=R(1-R)\in[0,1/4]$, increasing in $t$. For $1/2<R<1$, the three $x_i$ are distinct positive roots of $L(X)=X^3-X^2+X/4-e_3$. Thus
+\[
+ \frac{d}{d e_3}\sum_i x_i^q
+ = q\sum_i\frac{x_i^{q-1}}{L'(x_i)}
+ =q[x_1,x_2,x_3]\,X^{q-1}.
+\]
+The second divided difference is positive for $q>2$ and zero at $q=2$. By continuity the maximum occurs at $R=1/2$, giving $(2/3,1/6,1/6)$. The endpoint $R=1$ gives $(1/2,1/2,0)$ and therefore also covers the bound when the largest mass is at most $1/2$.
+
+At every fixed $N\ge3$ take three consecutive nodes $e^{-i\epsilon},1,e^{i\epsilon}$; keep any others fixed away from the triple and each other. Their exterior chord product has a common limit, so their amplitudes are asymptotic to one common constant times $\epsilon^{-2}(1/2,1,1/2)$; all remaining amplitudes stay bounded. The weights converge to $(1/6,2/3,1/6,0,\ldots)$, showing sharpness for $q\ge2$ and for the independent-set squared bound (select the central node). Coalescing just two nodes gives $(1/2,1/2,0,\ldots)$, sharp for the amplitude independent-set bound and for the entropy infimum at $0<q\le2$. At $N=2$ the pair is exact for every configuration instead.
+
+\paragraph{Limit of the result.} Bounded source entropy $H(p)\le C$ forces $p_j\ge e^{-C}$ at some label and $p>e^{-C}/4$ at an immediate neighbor. Their angular separation tends to zero in the macroscopically equidistributed native tower, but no unfolded separation, entropy divergence, or microscopic law follows. Even simple equidistributed deterministic comparators allow $H(p)\to\log 2$: move one point in each configuration arbitrarily close to a neighbor, choosing its positive gap small enough to approximate the fixed-$N$ two-point entropy limit within $1/N$. This alters only one point out of $N$. The independent random reciprocal marks need not preserve these constraints. Neither the canonical $8/3$ plateau nor weak Sine$_2$ is proved here.
