@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1912 registered claims; latest TRACE: BGS-TRACE-1997.**
-Proved at stated scope: 1841; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**1915 registered claims; latest TRACE: BGS-TRACE-2000.**
+Proved at stated scope: 1844; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2000](mathematics/fixed-map/native_explicit_stretched_log_alphabet_filtered_growing_echo_design.md) | Actual explicit stretched-log residual arithmetic alphabet via filtered growing quantum echo | proved |
+| [BGS-TRACE-1999](mathematics/fixed-map/native_arbitrary_integer_weight_polynomial_affine_gap_harmonic_kernel_isolation.md) | Actual arbitrary fixed integer-weight polynomial arithmetic affine gap via exact harmonic kernel isolation | proved |
+| [BGS-TRACE-1998](mathematics/fixed-map/native_bare_depth_resolved_cayley_factorial_canonical_window.md) | Actual depth-resolved Cayley factorial and canonical window sharpened by uniform cubic p-adic stationary phase | proved |
 | [BGS-TRACE-1997](mathematics/fixed-map/native_arithmetic_signed_incidence_staggered_raw_congruence_calendar_deletion.md) | Actual arithmetic signed incidence staggered raw congruence calendar deletion | proved |
 | [BGS-TRACE-1996](mathematics/fixed-map/native_full_polynomial_arithmetic_subgroup_signed_mixed_affine_gap.md) | Actual full polynomial arithmetic subgroup signed mixed affine gap for independent sign classes | proved |
 | [BGS-TRACE-1995](mathematics/fixed-map/native_independent_generator_phase_optimal_linear_factorial_rate.md) | Actual independent generator-phase optimal linear factorial and canonical conditional transport rate | proved |
@@ -141,9 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-1987](mathematics/fixed-map/native_independent_generator_phase_all_order_log_transport.md) | Actual independent generator-phase all-fixed Schatten displacement log transport | proved |
 | [BGS-TRACE-1986](mathematics/fixed-map/native_critical_arithmetic_subgroup_unbalanced_gap_quantum_echo.md) | Critical arithmetic subgroup unbalanced gap from exact translated-kick high-frequency quantum echo | proved |
 | [BGS-TRACE-1985](mathematics/fixed-map/native_antiperiodic_displacement_total_seam_and_exact_nonvanishing.md) | Actual anti-periodic structural displacement subgroup broad total swap seam and retained algebraic nonvanishing | proved |
-| [BGS-TRACE-1984](mathematics/fixed-map/sharp_linear_factorial_and_canonical_transport_rates.md) | Optimal sharp linear deterministic L^s transport rates for local factorial and global canonical pair statistics | proved |
-| [BGS-TRACE-1983](mathematics/fixed-map/native_broad_difference_plateau_wiener_cost_barrier.md) | Exact broad difference plateau Wiener norm barrier including nonfactorized calendar tensor dual witness | proved |
-| [BGS-TRACE-1982](mathematics/fixed-map/native_stable_polynomial_subgroup_spectator_and_coset_gauge_phase_conditioning.md) | Stable polynomial-index and subsquare-root spectator decoupling with exact compatible gauge phase conditioning | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
