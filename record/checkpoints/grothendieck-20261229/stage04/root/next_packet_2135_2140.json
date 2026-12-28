@@ -1,0 +1,337 @@
+{
+  "2135": {
+    "title": "Inverse-polylogarithmic entropy production for arbitrary ragged projective routing",
+    "scope": "Actual broad winding tower, arbitrary input/output fixed decompositions with at least one balanced marginal; no two-copy gap.",
+    "proofs": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage01/verify/native_ragged_bidirectional_block_collision.md",
+        "sha256": "be02e65ee9952ae0f8c3d3fc01c7461e7d0fef53c70b708e4466bb8878ce841d"
+      }
+    ],
+    "audits": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage01/root/audit_ragged_bidirectional.md",
+        "sha256": "71964176d2ab7dd9f6f700e2ccfe66a72957497bcdb42d67e352e6089b6a71ea"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage01/verify/verify_native_ragged_collision.py",
+        "sha256": "004166192fafb782b6b2bdffdd383a512d85714c24482c09e732d1e7339e6060"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage01/root/verify_ragged_independent.py",
+        "sha256": "9270784c4eb59c1be538d7238eb0b6c02367507651320b470f30af4127c49684"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage01/verify/NativeRaggedCollisionFinite.lean",
+        "sha256": "0df693b23ff6073def57b07fdaec2e2e32f8b72878465871900973e982d28899"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage01/verify/finite.log",
+        "sha256": "b029257ba5b9ec0e08fa2784aaed83e5f2b300ff33214008d96df9a6a38cdfe9"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage01/verify/lean.log",
+        "sha256": "683fa634a858a1e21905324c5fff1a1ff5eada4d914f8d832e63ebed8433e7b6"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-1253",
+      "BGS-TRACE-1308",
+      "BGS-TRACE-2122",
+      "BGS-TRACE-2124",
+      "BGS-TRACE-2132"
+    ],
+    "externals": [
+      "NEW: Becker–Mosheiff arXiv:1811.00578v1 Theorem 1.16 pp. 1–2 and two-permutation specialization, DOI 10.1093/imrn/rnaa017"
+    ],
+    "attribution": []
+  },
+  "2136": {
+    "title": "Arbitrary soft POVMs: dimension-free repair and linear collision-risk transfer",
+    "scope": "General finite matrix repair and actual winding same-exponent native POVM floor. Uniform input/output alphabets, no claim of joint measurement or four-leg gap.",
+    "proofs": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage01/root/native_arbitrary_povm_bidirectional_entropy_floor.md",
+        "sha256": "e47738cce06ed4a22f2b3f0bf9cff95c5378261aecdb22f411ad2c13e7f166bb"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage01/verify/native_povm_linear_risk_transfer.md",
+        "sha256": "c3a2632782b0fc4f14e470d33c4075dd372d89a23a1b2b3c271ffb933e79f023"
+      }
+    ],
+    "audits": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/verify/audit_soft_measurements_e477.md",
+        "sha256": "6a96fd11f9662716341f7b0d7e2ff5ffbd5babda592285e7937389f783ce9e3d"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/integrate/audit_native_povm.md",
+        "sha256": "a7770561420cc665b9ea8d9b363cdff30bc2a13ecd675b3ef24e9ade975f98af"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage01/verify/verify_povm_linear_risk_independent.py",
+        "sha256": "3faf9c6f7e492da99e533cacc9aefddf2df98eff288fec170a811fa58a4b10f0"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/verify/NativePovmLinearRiskFinite.lean",
+        "sha256": "1201c348bf70fcd171ad4f0895098f1b072973fbb9d5ab675bc6fcb5477a5ce7"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage01/verify/povm-finite.log",
+        "sha256": "ff1e232802820ac462ef62c93434470abef06f11ec941a9291667bbaad6cf036"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/verify/povm-lean.log",
+        "sha256": "bda3ba100b7cf7f13f8b0d4ccf733fa7b7a0af85efe9632e90e2e6a2a06f11b5"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2135"
+    ],
+    "externals": [],
+    "attribution": [
+      "M. de la Salle, Orthogonalization of Positive Operator Valued Measures, C.R. Math. 360 (2022), 549–560, DOI 10.5802/crmath.326, Theorem 2 and finite proof; historical credit only; top-N/polar finite repair re-proved directly."
+    ]
+  },
+  "2137": {
+    "title": "Every-logarithmic-arc positive recurrence and bounded physical Palm disintegration",
+    "scope": "Literal W6 masks retain +4 geometric diagonal and bounded Palm cost for distinct nonradical residual; short logarithmic order sharp only for diagonal; −4/3 remains open.",
+    "proofs": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage01/native/native_logarithmic_arc_recurrence_bounded_palm_interference.md",
+        "sha256": "ba7cfeb18d12a48e6c11a4a5fe90deb57626b8c21c7d5041b25bccdb431fc7f6"
+      }
+    ],
+    "audits": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/root/audit_logarithmic_arc_recurrence.md",
+        "sha256": "78bfcc9a35421b9b039f84c3c4f8ce5fdddf7b5e83742affac6b619ad364c9c3"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage03/carry/audit_ba7c_log_arc_palm.md",
+        "sha256": "ff405af50c5f122f948907b0119848ed5a7ecfc7281bb99777d1be90139b9128"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage03/spectral/audit_native_logarithmic_arc_palm.md",
+        "sha256": "8f3a6746b38997b2394dcf63891fed947bb9d3e98c99da7514b6ccbbd8a7ceaf"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/native/verify_native_log_arc_palm.py",
+        "sha256": "f5cbe633d42412cc7f3600ecbbc613d10031fca9c2d92f56595ac18a12caa26d"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage03/carry/verify_bounded_palm_independent.py",
+        "sha256": "a2cf2c092f3aa23382d6031febf88744a2f8e2b7ff7f1bbc53ea99e62aa5a7f1"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage03/spectral/verify_palm_logarc_independent.py",
+        "sha256": "07f5be7570c7dfd01c3b1ae553183ebd41bf93e379ace118eaa4cae96fb69fff"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/native/NativeLogArcPalmFinite.lean",
+        "sha256": "34db9622b6446d97b5737b354f382691bbb9c4c88f8868c23a63d5d5de0fa942"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/native/palm_finite.json",
+        "sha256": "7799a10752f3f352b4a15171227dac4a13df18faea1041f4182b5809fdac1647"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/native/lean_palm.log",
+        "sha256": "07ddd3bab0136b33c4f6720567ca68c14bd5f1a4494e69fb03b86b446f359cb9"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage03/carry/bounded_palm_independent.json",
+        "sha256": "557a2f181abd10475ecebaf61539346468fcebff81fbcca9c3f35fefda8f389e"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage03/spectral/palm_independent_replay.json",
+        "sha256": "d10e44e701a5bb4a0af96f7808fda79c3df4b7fb93fff9cfe494d9c3cb7ab91f"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-625",
+      "BGS-TRACE-765",
+      "BGS-TRACE-1227",
+      "BGS-TRACE-1249",
+      "BGS-TRACE-1430",
+      "BGS-TRACE-1431",
+      "BGS-TRACE-1521",
+      "BGS-TRACE-2130",
+      "BGS-TRACE-2133",
+      "BGS-TRACE-2134"
+    ],
+    "externals": [
+      "EXT-DJN-2022"
+    ],
+    "attribution": []
+  },
+  "2138": {
+    "title": "Nonnative quantitative proper-group escape with Heisenberg-lived complementary balanced modes",
+    "scope": "Explicit product-Haar plus rank-one rotation law; every proper projective subgroup has quantitative op escape; exact two complementary eigenvalues and Heisenberg profiles; no native BGS counterexample.",
+    "proofs": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage01/spectral/universal_group_escape_heisenberg_four_leg_countermodel.md",
+        "sha256": "1f41d5216cc7d6aea915b1c9a701f271ac0e4b70d6fbd8cd3e00e7f6901fd8ed"
+      }
+    ],
+    "audits": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/root/audit_universal_countermodel.md",
+        "sha256": "22e4ad65cf683580fec85f311b080c79e170ee52abd81261c156cc34149756a1"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/spectral/verify_universal_escape_heisenberg_countermodel.py",
+        "sha256": "a858a1100481a7e675fc3cd3e703d9c5101cee0d8843db06ee32494ee034b190"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/spectral/UniversalEscapeHeisenbergCountermodelFinite.lean",
+        "sha256": "75947a3a1ac983f310f2cdc04988861937b80e8d0b7c116e532b7c4c4830733f"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/spectral/universal_escape_replay.log",
+        "sha256": "164d648285d94169d01d321d78d748fb072eea05d62dc3348b87ee23d4ac608c"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2128",
+      "BGS-TRACE-2129",
+      "BGS-TRACE-2132"
+    ],
+    "externals": [
+      "EXT-ETINGOF-2026-COMPACT"
+    ],
+    "attribution": [
+      "Elementary closed subgroup / isotypic decomposition facts; earlier Jordan near-scalar method explicitly credited in TRACE2132."
+    ]
+  },
+  "2139": {
+    "title": "Hard geometric and positive empirical occupation colors in complete literal W6 imbalance histograms",
+    "scope": "Both long singleton shores have extensive genuine visit support; hard locally maximal colors exact, empirical threshold buffered; all common repetitions retained; no evaluation of complementary correction.",
+    "proofs": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage03/carry/native_hard_coloured_w6_empirical_occupation_wedge.md",
+        "sha256": "663cad8fa3d3d737152e508280ac85234e7ba374ae078499c7288e8ce6e34a9e"
+      }
+    ],
+    "audits": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage03/native/audit_663cad8f_coloured_primitive_wedge.md",
+        "sha256": "5a3abd6e5508429fcbaff13f0c92d15459651f381f94443c594795d6de46fbed"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage03/carry/verify_hard_coloured_occupation_wedge.py",
+        "sha256": "3efae3b8ac9cf1da8c805cae5b3af1ae5d9ac4d7c01e014b793abf9ff4531305"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage03/carry/NativeHardColouredOccupationWedgeFinite.lean",
+        "sha256": "779c4e86f0c178ca4a80e0ec74dc0b46630d679d18bd522b6ccaa7225a8b5104"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage03/carry/hard_coloured_occupation_wedge.json",
+        "sha256": "ae950d90c6364f92e3ba25170e7a6334fea74c1e812ae5ffa0d5ccd33e0a70ff"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage04/carry/hard_coloured_lean_axioms.log",
+        "sha256": "8eae51615e99b9d19747a3366f69656f2d0517eecc6dcba9ad060d32fdd31597"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage04/carry/hard_coloured_lean_version.log",
+        "sha256": "63f3e16bf0258e2cc0ab3010eb1830723df9bb85097b7b72b0137b9be25a78e9"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-1210",
+      "BGS-TRACE-1212",
+      "BGS-TRACE-1213",
+      "BGS-TRACE-1214",
+      "BGS-TRACE-1217",
+      "BGS-TRACE-1221",
+      "BGS-TRACE-1249",
+      "BGS-TRACE-1430",
+      "BGS-TRACE-1431",
+      "BGS-TRACE-1521",
+      "BGS-TRACE-2115",
+      "BGS-TRACE-2130",
+      "BGS-TRACE-2133"
+    ],
+    "externals": [
+      "EXT-DJN-2022"
+    ],
+    "attribution": []
+  },
+  "2140": {
+    "title": "Scale-free size-biased outcome-volume dispersion and giant-tail crossover",
+    "scope": "General one-copy HS contraction theorem for arbitrary POVMs; native unconditional scale-free floor plus same-exponent generic balance. No full balanced gap.",
+    "proofs": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/verify/native_outcome_volume_dispersion.md",
+        "sha256": "aea970b12b78af70101e281f404d53365679325770ce90c94c61c37bd86452e8"
+      }
+    ],
+    "audits": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/root/audit_outcome_volume_dispersion.md",
+        "sha256": "9a2cc1812f562e88e9ed1de246e7379b83644a4061cdca5c392652d9691a18cf"
+      }
+    ],
+    "verifiers": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/verify/verify_outcome_volume_dispersion.py",
+        "sha256": "65ec8727e3f1468200910b3a2ee1067f6f759d5134f11eabf8354da2317e080a"
+      }
+    ],
+    "formalization": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage03/verify/NativeOutcomeVolumeDispersionFinite.lean",
+        "sha256": "6e6c7ac693b58bc71fb5087f1c85e9cbbd69fe218d56069260eee50ce81c4354"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage02/verify/dispersion-finite.log",
+        "sha256": "e9906ea8fc762d05edabc60af7a48add3bd98dba260d868ef00599694775fd9b"
+      },
+      {
+        "path": "record/checkpoints/grothendieck-20261229/stage03/verify/dispersion-lean.log",
+        "sha256": "b1c0ffb8d40423889177d3845ae0755944e29d2ca672000287d9b9858a72dfd4"
+      }
+    ],
+    "dependencies": [
+      "BGS-TRACE-2122",
+      "BGS-TRACE-2124",
+      "BGS-TRACE-2136"
+    ],
+    "externals": [],
+    "attribution": []
+  }
+}
