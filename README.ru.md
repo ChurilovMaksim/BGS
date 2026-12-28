@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2016 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2079.**
-Доказано в заявленном объёме: 1945; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2025 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2088.**
+Доказано в заявленном объёме: 1954; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,15 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2088](mathematics/fixed-map/registration_trace_2088.md) | One bit of the absolute secular slope is reversible, even at microscopic scale | proved |
+| [BGS-TRACE-2087](mathematics/fixed-map/registration_trace_2087.md) | The intrinsic weighted gap peaks are a reversible microscopic observable | proved |
+| [BGS-TRACE-2086](mathematics/fixed-map/registration_trace_2086.md) | Positive Paley–Wiener excess forces robust failure of typical critical-clock spectral isolation | proved |
+| [BGS-TRACE-2085](mathematics/fixed-map/registration_trace_2085.md) | Actual moving nonlinear relabeling calendars: relative survival, exact no-return background and signed primitive remainder | proved |
+| [BGS-TRACE-2084](mathematics/fixed-map/registration_trace_2084.md) | Complete primitive signed deletion on sparse microscopic position-relation calendars | proved |
+| [BGS-TRACE-2083](mathematics/fixed-map/registration_trace_2083.md) | Exponentially opposed local exchange sectors inside surviving primitive native position forces | proved |
+| [BGS-TRACE-2082](mathematics/fixed-map/registration_trace_2082.md) | Independent intensity limits for multiplexed native probes driven by one common closed gauge | proved |
+| [BGS-TRACE-2081](mathematics/fixed-map/registration_trace_2081.md) | Diverging physical primitive coherent subtotals on density-one clocks with negligible Plancherel energy | proved |
+| [BGS-TRACE-2080](mathematics/fixed-map/registration_trace_2080.md) | Microscopic whiteness of the integrated physical force under its native nonzero Plancherel law | proved |
 | [BGS-TRACE-2079](mathematics/fixed-map/registration_trace_2079.md) | Two-shore local coherence rigidity: a full native macroscopic law and constant coherent gap for perforated apertures | proved |
 | [BGS-TRACE-2078](mathematics/fixed-map/registration_trace_2078.md) | Sparse inverse-secular programming at three temperatures with the entire Heisenberg band preserved | proved |
 | [BGS-TRACE-2077](mathematics/fixed-map/registration_trace_2077.md) | Native common-mark critical perturbation law and the exact gauge-quotient metric | proved |
@@ -135,15 +144,6 @@ $$
 | [BGS-TRACE-2075](mathematics/fixed-map/registration_trace_2075.md) | The missing coordinate for ordered even-dimensional reciprocal secular amplitudes | proved |
 | [BGS-TRACE-2074](mathematics/fixed-map/registration_trace_2074.md) | Sharp microscopic joint equidistribution of sparse dates in genuine closed exact-character histories | proved |
 | [BGS-TRACE-2073](mathematics/fixed-map/registration_trace_2073.md) | Cyclic physical force codes: a stabilizer law for the primitive signed mass that escapes square-energy detection | proved |
-| [BGS-TRACE-2072](mathematics/fixed-map/odd_secular_inverse_coordinate_diffeomorphism.md) | Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge | proved |
-| [BGS-TRACE-2071](mathematics/fixed-map/inverse_secular_alternating_blocks_and_sharp_renyi.md) | Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport | proved |
-| [BGS-TRACE-2070](mathematics/fixed-map/deterministic_reciprocal_gamma_diffuse_rigidity_all_shapes.md) | All fixed reciprocal-Gamma shape parameters: diffuse-limit rigidity and pure atomicity below shape one, with finite reference separation | proved |
-| [BGS-TRACE-2069](mathematics/fixed-map/deterministic_inverse_exponential_diffuse_rotation_orbit_gap.md) | Universal diffuse-limit rotation-orbit rigidity and uniform finite-observable separation for deterministic reciprocal-exponential measures | proved |
-| [BGS-TRACE-2068](mathematics/fixed-map/native_random_vector_cmv_early_gaussian_and_terminal_entropy.md) | Native fixed-prefix Verblunsky Gaussian limit and deterministic inverse-secular entropy concentration with full complex mirror duality | proved |
-| [BGS-TRACE-2067](mathematics/fixed-map/fixed_shape_sharp_half_prefix_reconstruction.md) | Sharp half-prefix identifiability of rotated fixed spectral shapes and exact OPUC filtration obstruction | proved |
-| [BGS-TRACE-2066](mathematics/fixed-map/native_imprimitive_force_profile_complete_deletion.md) | Complete signed deletion of imprimitive actual clean liftable force profiles, including primitive offsets | proved |
-| [BGS-TRACE-2065](mathematics/fixed-map/native_regular_action_extensive_prouhet_phase_resonance.md) | Actual source-typical extensive Prouhet near-energy-resonant occupation profiles at Heisenberg clocks | proved |
-| [BGS-TRACE-2064](mathematics/fixed-map/native_complete_clean_force_signed_cancellation.md) | Complete native clean liftable physical force profile signed cancellation and full far square-energy suppression | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

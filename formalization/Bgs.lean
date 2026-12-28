@@ -1098,3 +1098,13 @@ import Bgs.NativeCyclicForceCodesFinite
 import Bgs.NativeTwoShoreLocalCoherenceFinite
 import Bgs.PeakCurvatureClarkInverseFinite
 import Bgs.SparseSecularProgrammingFinite
+
+import Bgs.CriticalClockIsolationFinite
+import Bgs.IntrinsicPeakCurvatureFinite
+import Bgs.NativeDivisorUnionDensityFinite
+import Bgs.NativeForcePlancherelBiasFinite
+import Bgs.NativeLocalSwapPhaseFinite
+import Bgs.OneBitSecularSlopeFinite
+import Bgs.OperationalExcessFinite
+import Bgs.PositionPermutationShadowFinite
+import Bgs.SparsePositionRelationFinite

@@ -1,5 +1,7 @@
 # BGS research brief
 
+Nine scoped claims add native force Plancherel/window laws, primitive density and exchange compensation, coupled gauges, sparse and nonlinear position calendars, precise critical-clock excess, a peak-curvature involution and one-bit spectral readout. Native claims concern precisely their stated observables; comparison spectra, randomized marks and reference laws do not select the original unmarked process. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Seven reviewed claims add physical cyclic force-code subtotals, closed-history sparse-date equidistribution, even inverse secular geometry, peak-curvature/Clark coordinates, a common-mark perturbation metric, sparse nonnative three-regime programming, and native two-shore local-coherence rigidity. Native claims concern precisely their stated observables; comparison spectra, randomized marks and reference laws do not select the original unmarked process. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 28 December Dirac inverse-secular coordinate wave: Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport; Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.

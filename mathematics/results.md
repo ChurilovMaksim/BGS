@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+Nine scoped claims add native force Plancherel/window laws, primitive density and exchange compensation, coupled gauges, sparse and nonlinear position calendars, precise critical-clock excess, a peak-curvature involution and one-bit spectral readout. Native claims concern precisely their stated observables; comparison spectra, randomized marks and reference laws do not select the original unmarked process. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Seven reviewed claims add physical cyclic force-code subtotals, closed-history sparse-date equidistribution, even inverse secular geometry, peak-curvature/Clark coordinates, a common-mark perturbation metric, sparse nonnative three-regime programming, and native two-shore local-coherence rigidity. Native claims concern precisely their stated observables; comparison spectra, randomized marks and reference laws do not select the original unmarked process. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 28 December Dirac inverse-secular coordinate wave: Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport; Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
@@ -1255,7 +1257,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2016 registered claims: 1945 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2025 registered claims: 1954 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1422,7 +1424,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1906 claims)
+### TRACE family (1915 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3332,5 +3334,14 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2077` | **PROVED** | Native common-mark critical perturbation law and the exact gauge-quotient metric |
 | `BGS-TRACE-2078` | **PROVED** | Sparse inverse-secular programming at three temperatures with the entire Heisenberg band preserved |
 | `BGS-TRACE-2079` | **PROVED** | Two-shore local coherence rigidity: a full native macroscopic law and constant coherent gap for perforated apertures |
+| `BGS-TRACE-2080` | **PROVED** | Microscopic whiteness of the integrated physical force under its native nonzero Plancherel law |
+| `BGS-TRACE-2081` | **PROVED** | Diverging physical primitive coherent subtotals on density-one clocks with negligible Plancherel energy |
+| `BGS-TRACE-2082` | **PROVED** | Independent intensity limits for multiplexed native probes driven by one common closed gauge |
+| `BGS-TRACE-2083` | **PROVED** | Exponentially opposed local exchange sectors inside surviving primitive native position forces |
+| `BGS-TRACE-2084` | **PROVED** | Complete primitive signed deletion on sparse microscopic position-relation calendars |
+| `BGS-TRACE-2085` | **PROVED** | Actual moving nonlinear relabeling calendars: relative survival, exact no-return background and signed primitive remainder |
+| `BGS-TRACE-2086` | **PROVED** | Positive Paley–Wiener excess forces robust failure of typical critical-clock spectral isolation |
+| `BGS-TRACE-2087` | **PROVED** | The intrinsic weighted gap peaks are a reversible microscopic observable |
+| `BGS-TRACE-2088` | **PROVED** | One bit of the absolute secular slope is reversible, even at microscopic scale |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
