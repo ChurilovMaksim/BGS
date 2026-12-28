@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2391 maintained proof notes; 10 topic views; 1997 core claim IDs.**
+**2393 maintained proof notes; 10 topic views; 1998 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1926 |
+| proved | 1927 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2189 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2191 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -673,6 +673,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Coordinate-erasure depth doubling and the native unequal-support defect](../mathematics/fixed-map/native_coordinate_erasure_doubling.md) | `BGS-TRACE-981` (proved) |
 | [Core-word marker uniqueness and signed symbolic transfer for logarithmic long-track relinking](../mathematics/fixed-map/native_core_good_logarithmic_track_matching.md) | `BGS-TRACE-1507` (proved) |
 | [Corrected analytic orbit determinant captures every native microscopic spacing](../mathematics/fixed-map/native_corrected_orbit_determinant_micro_matching.md) | `BGS-TRACE-1128` (proved) |
+| [Coupled stability of the complete signed histories is insufficient even for deterministic Heisenberg tightness](../mathematics/fixed-map/native_coupled_autocorrelation_superplanck_obstruction.md) | `BGS-TRACE-2061` (proved) |
 | [Complete natural critical phase-period partner library with matched order-N signs and paired o(1) cancellation](../mathematics/fixed-map/native_critical_all_coordinate_periods_paired_cancellation.md) | `BGS-TRACE-1497` (proved) |
 | [Critical square-root arithmetic subgroup: native unbalanced affine gap from an exact translated-kick quantum echo](../mathematics/fixed-map/native_critical_arithmetic_subgroup_unbalanced_gap_quantum_echo.md) | `BGS-TRACE-1986` (proved) |
 | [Actual native critical Jackson count-covariance defect recovers near-gap profile, including Pell-resolved signed increments and an explicit canonical divergence test](../mathematics/fixed-map/native_critical_jackson_defect_recovery_bridge.md) | `BGS-TRACE-1182` (proved) |
@@ -971,6 +972,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Literal native mesoscopic chord annular escape for the full commutant](../mathematics/fixed-map/native_mesoscopic_chord_annular_escape.md) | `BGS-TRACE-1100` (proved) |
 | [Exact microscopic elimination in the actual broad Green and unmarked transfers: passive boundary scattering and dwell budgets](../mathematics/fixed-map/native_micro_elimination_exact_wide_scattering_dwell_budget.md) | `BGS-TRACE-1285` (proved) |
 | [Microscopic generator-window quantum uncertainty at every fixed multiple of inverse dimension](../mathematics/fixed-map/native_microscopic_energy_window_quantum_uncertainty.md) | `BGS-TRACE-1389` (proved) |
+| [Near-microscopic operator completions of the exact native short prefix and determinant with different canonical energies](../mathematics/fixed-map/native_microscopic_operator_completions_exact_prefix_and_distinct_canonical.md) | Consult proof and full ledger |
 | [Actual microscopic-total radial escape (Mourre-type) flux across all mesoscopic radii](../mathematics/fixed-map/native_microscopic_radial_mourre_flux.md) | `BGS-TRACE-1278` (proved) |
 | [Exact compound-Poisson factorized overlap for microscopic spectral packets](../mathematics/fixed-map/native_microscopic_spectral_packet_compound_poisson_overlap.md) | `BGS-TRACE-1390` (proved) |
 | [Mixed actual–bare affine monitor gap and full complex Gaussian of the closed translated-kick bridge](../mathematics/fixed-map/native_mixed_actual_bare_affine_gap_and_closed_gauge_complex_gaussian.md) | `BGS-TRACE-1968` (proved) |

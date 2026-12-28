@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "c2c251e1162d00d3adfb29e0e5acf6e2f8db6674",
+  "source_blob_sha": "8c95cc704e701e8318be232448e2bf070edb9ba3",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -78444,6 +78444,49 @@
         "evidence": 4,
         "verifiers": 1,
         "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "lean_formalization",
+        "independent_review"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_DECEMBER_28_DIRAC_RESUME_REVIEW"
+    },
+    {
+      "id": "BGS-TRACE-2061",
+      "title": "Near-native operator completions with entire signed-history autocorrelation stability yet incompatible canonical limits",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "boundary": "For any commuting phase completion with centered principal log and operator norm ε=o(N^-1/2), actual common-mark mixed balanced moments and complete coefficient arrays of scalar signed autocorrelations are ℓ²-close uniformly m~N, via fixed low-rank perturbative quadratic drift. Construct simple/generic near-native completions matching exact determinant and half-TRACE651 complex short trace prefix, additive polynomial prefix on stated range, same eigenbasis, all fixed exact character gaps, with canonical V→8/3, liminf V≥16, or V diverging. These are nonnative comparators and show insufficiency of robust data, not a disproof/proof of literal BGS.",
+      "evidence": [
+        "evidence/research/dirac_resume_2061_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-independent-review.md",
+        "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-python-replay.txt",
+        "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-lean-replay.txt",
+        "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-NativeMicroscopicCompletionsFinite-lean-replay.txt",
+        "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-verify_2061_independent_arithmetic-replay.txt",
+        "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-verify_native_microscopic_completions-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_coupled_autocorrelation_superplanck.py",
+        "computations/verification/verify_2061_independent_arithmetic.py",
+        "computations/verification/verify_native_microscopic_completions.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCoupledAutocorrelationSuperplanckFinite.lean",
+        "formalization/Bgs/NativeMicroscopicCompletionsFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 3,
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",

@@ -124514,7 +124514,7 @@ resonance law of TRACE-2036 or the closed canonical energy.
 \endgroup
 \endgroup
 
-% Dirac proof source SHA256: 1358f967898cad20af49e64a8849dff59c484e2e285e8cb1f3483fcfe8395342
+% Dirac proof source SHA256: 2f2974828a2da4e3d4ff3dbdc5352d25f35be6d444626dad23b57ad5c22da64a
 \begingroup
 \setlength{\emergencystretch}{6em}
 \textbf{Registry: BGS-TRACE-2043}
@@ -124562,10 +124562,10 @@ the entire representation space. Then there are \(K_0,N_0,c>0\),
 depending on the literal map and fixed \(p,q\), such that for every odd
 \(N\ge N_0\), every \(K\mid N\) with \(K\ge K_0\), and all stated
 offsets and residues, \[
- \begin{split}
+ \begin{aligned}
  \|T\|&\le1-c && (p\ne q),\\
  \|T|_{\mathcal I_R^\perp}\|&\le1-c/(\log N)^2 && (p=q).
- \end{split}
+ \end{aligned}
 \] On \(\mathcal I_R\), \(T\) acts by the fraction of the four residues
 equal to zero; hence when at least one is nonzero the balanced bound
 holds on the whole space, after adjusting \(c\). The equivalent
@@ -128404,6 +128404,484 @@ Write \(Q_{N,k}\) and \(P_{w,N,k}\) as in TRACE-2049. Fourier expansion of the n
           \overline{\widetilde Y_a}^{\otimes k}\mid a_{t_i}=A_i\big]-\Pi_{\rm Haar}\right\|
                        \le N^{2r}\theta_k^{d-1} .                    \tag{1}
 \] For any fixed number of anchors and fixed k, the logarithmic pulse duration follows from \(\theta_k<1\). If the number of anchors grows, (1) still holds at each finite N,d, so the precise sufficient error condition is \(2r\log N+(d-1)\log\theta_k\to-\infty\) with any additional requested inverse-power margin; no uniformity of \(\theta_k\) in degree is inferred. Any finite-dimensional trace of the balanced moment tensor, including the radial trace moment normalized as in TRACE-1967, incurs at most the ordinary polynomial dimension loss \(N^{2k}\) times (1), which a larger fixed logarithmic clock coefficient pays. For closure alone the exact preparation uses a full two-component mark at each date (twice the scalar-coordinate count of the one-axis protocol); no smaller fixed or subpower alphabet is asserted. The zero gauge path remains a particular deterministic history not evaluated by this averaged result.
+\par
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: 6189a8cec4455bb3abff50c6d484f66bc35a5c52428c5416e8333950b96ee644
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2061}
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section[Coupled signed histories and spectral rounding]{\raggedright Coupled stability of the complete signed histories is insufficient even for deterministic Heisenberg tightness}\label{dirac-BGS-TRACE-2061-0-dirac-coupled-history-coupled-stability-of-the-complete-signed-histories-is-insufficient-even-for-deterministic-heisenberg-tightness}
+
+\textbf{TRACE-2061 candidate, nonnative comparison to the exact native
+pin.} This is an obstruction to an inference from the new
+\emph{complete} history arrays, not an obstruction to the BGS conjecture
+itself. Keep the actual \(U_N=e^{iN\tau A_N}M_N\), \(\tau=10^{-80}\),
+its primitive scalar modulation \(Z_N\), and its actual rank-one
+position projectors \(E_j\) from TRACE-2057. Use the actual fixed-degree
+one-axis constant character gap of TRACE-2053. All limits below are
+through the original odd dimensions, and all marked experiments use the
+same actual \(Z_N\) for both compared unitaries.
+
+Let \(V_N\) be any dimension-\(N\) unitary with \[
+ \varepsilon_N=\|U_N-V_N\|\longrightarrow0.
+\] The notation \(V_N\) in this note denotes a comparison matrix, not
+the canonical scalar; write the latter as \(\mathcal V_N(U)\).
+Multiplying \(V_N\) by a scalar phase, which does not affect its
+balanced moments or scalar statistic, arrange \[
+ V_N=U_N e^{iD_N},\qquad D_N=D_N^*,\quad \operatorname{Tr}D_N=0,\quad
+ \|D_N\|\le C\varepsilon_N.                                      \tag{1}
+\] Indeed use the principal Hermitian logarithm of \(U_N^*V_N\) for
+small \(\varepsilon_N\), and subtract its mean eigenvalue. This changes
+the matrix by at most another \(C\varepsilon_N\) and preserves its
+determinant relative to \(U_N\). Centering is unnecessary for
+balanced-in-each-matrix intensity moments, but permits comparison of the
+complex marked traces themselves.
+
+For each \(m\ge1\) define the \textbf{coupled} marked words with the
+same independent uniform \(a=(a_0,\ldots,a_{m-1})\in(\mathbb Z/N)^m\):
+\[
+ Y_U(a)=Z_N^{a_0}U_N\cdots Z_N^{a_{m-1}}U_N,\qquad
+ Y_V(a)=Z_N^{a_0}V_N\cdots Z_N^{a_{m-1}}V_N.
+\] For each fixed \(r\ge1\) and every mixed monomial in
+\(\operatorname{Tr}Y_U,\operatorname{Tr}Y_V\) and their conjugates with
+total degree \(r\) in nonconjugate factors and \(r\) in conjugate
+factors, its expectation equals \[
+ r!+O_r\big(m\varepsilon_N^2+N^{2r-1}\rho_r^m\big),\qquad 0<\rho_r<1,     \tag{2}
+\] where the constants are uniform in the (finitely many fixed-degree)
+ways of assigning the two matrices to the factors and in \(m\). In
+particular, if \(m/\log N\to\infty\) and \(m\varepsilon_N^2\to0\), then
+for each fixed positive integer \(q\), \[
+ \mathbb E\left|\operatorname{Tr}Y_U-\operatorname{Tr}Y_V\right|^{2q}\to0,
+ \qquad
+ \mathbb E\left|\,|\operatorname{Tr}Y_U|^2-|\operatorname{Tr}Y_V|^2\,\right|^{2q}\to0.              \tag{3}
+\] These are common-mark convergence statements, strictly stronger than
+separate marginal design/moment convergence of the two words.
+
+For the original complete single-body history amplitude
+\(f_{U,m}(\gamma)=\operatorname{Tr}(E_{\gamma_0}U_N\cdots E_{\gamma_{m-1}}U_N)\)
+and complete signed autocorrelation
+\(C_{U,m}(d)=\sum_\gamma f_{U,m}(\gamma)\overline{f_{U,m}(\gamma+d)}\)
+of TRACE-2057, and the same arrays for \(V_N\), finite unnormalized
+Fourier transform and normalized Parseval give \[
+ \begin{split}
+ \sum_\gamma|f_{U,m}(\gamma)-f_{V,m}(\gamma)|^2
+     &=\mathbb E|\operatorname{Tr}Y_U-\operatorname{Tr}Y_V|^2,\\
+ \sum_d|C_{U,m}(d)-C_{V,m}(d)|^2
+     &=\mathbb E\left|\,|\operatorname{Tr}Y_U|^2-|\operatorname{Tr}Y_V|^2\,\right|^2 .
+ \end{split}                                                       \tag{4}
+\] Thus the entire actual arrays, not just their marginal norms or
+individual entries, are asymptotically indistinguishable in
+counting-measure \(\ell^2\). No random signs or approximation of the
+passive pin was inserted in (4). In particular (4) holds uniformly for
+all \(aN\le m\le bN\), for any fixed \(0<a<b\), whenever
+\(\varepsilon_N=o(N^{-1/2})\). The same assumption preserves every
+fixed-degree constant exact-character norm gap (and hence all the
+exact-calendar estimates of TRACE-2057) with possibly weakened
+constants. For the individual autocorrelation coefficients the
+same-diagonal scalar contributions cancel exactly, leaving the stronger
+pointwise difference bound \(2N\rho^m\) for some \(\rho<1\); it does not
+follow that their coherently summed difference is small.
+
+\textbf{Quantitative contradiction to Heisenberg tightness from this
+entire joint information.} For any fixed \(1/2<\alpha<1\) and
+\(0<\beta<(2\alpha-1)/3\), there are two nonnative comparison families
+\(V_N^{\rm high},V_N^{\rm low}\), in the \emph{same actual eigenbasis}
+as \(U_N\), with the exact native determinant, simple eigenphases and no
+nonzero balanced integral angle relation, such that simultaneously \[
+ \begin{split}
+ \|V_N^{\rm high}-U_N\|&=O(N^{-\alpha}),\\
+ \|V_N^{\rm low}-U_N\|&=O(\log N/N),\\
+ \sup_{1\le m\le N^\beta}|\operatorname{Tr}[(V_N^{\rm high})^m]-\operatorname{Tr}U_N^m|&=o(1),\\
+ \sup_{1\le m\le N^\beta}|\operatorname{Tr}[(V_N^{\rm low})^m]-\operatorname{Tr}U_N^m|&=o(1).
+ \end{split}                                                       \tag{5}
+\] Each family has all the joint marked convergence (3)--(4) with the
+actual native word, uniformly at positive Heisenberg clocks, and hence
+with each other by triangle inequality. Nevertheless for the original
+weight \(w(t)=16(1-4|t-3/2|)_+^2\), \[
+ \begin{split}
+ \boxed{\quad \mathcal V_N(V_N^{\rm high})\ge c_\alpha N^{1-\alpha}\to\infty,\quad
+ \mathcal V_N(V_N^{\rm low})\longrightarrow 8/3.\quad}\\
+ \mathcal V_N(B)=N^{-2}\sum_{m\ge1}w(m/N)|\operatorname{Tr}B^m|^2.
+ \end{split}       \tag{6}
+\] The comparison does not assert that the true pin satisfies either
+limit. The prefix control is additive \(o(1)\), \textbf{not exact
+equality} of the prefix or of any action identity. It preserves bounds
+on the actual short pressure prefix with fixed positive slack. The
+result uses the same eigenvectors, genuine finite unitaries, exact
+character decomposition and complete native-vs-comparator history
+coefficient arrays. It excludes proving even boundedness of the
+deterministic signed canonical residue solely from the fixed-degree
+robust gaps, all fixed common-mark moments, counting \(\ell^2\)
+convergence of the complete histories, eigenvectors, and this
+short-clock accuracy.
+
+\subsection{1. Mixed common-mark transfer: the first-order drift
+vanishes
+identically}\label{dirac-BGS-TRACE-2061-0-dirac-coupled-history-mixed-common-mark-transfer-the-first-order-drift-vanishes-identically}
+
+Fix total balanced degree \(r\). On
+\((\mathbb C^N)^{\otimes r}\otimes(\overline{\mathbb C^N})^{\otimes r}\)
+let \(R=U_N^{\otimes r}\otimes\bar U_N^{\otimes r}\). Let
+\(\widetilde R\) denote the actual mixed tensor with \(U_N\) or \(V_N\)
+in each positive slot and its appropriate conjugate in each negative
+slot. Write \(P=P_0^{(e,r)}\) for the exact character-zero projection of
+\(Z_N^{\otimes r}\otimes\overline Z_N^{\otimes r}\). Its rank is
+\(N^{2r-1}\) by the primitive simple root labels of \(Z_N\).
+Independence of each chronological mark gives the ordinary trace for the
+mixed monomial as \[
+ \operatorname{Tr}[(P\widetilde R)^m]
+       =\operatorname{Tr}_{\operatorname{ran}P}[(P\widetilde R P)^m].        \tag{7}
+\] The equality is valid even for \(m=1\) by cyclic trace and
+idempotence; the inserted final projector removes the zero complement
+without extra factors. Tensor order is fixed throughout, and the same
+\(a_j\) acts in every factor, not a separately sampled mark in each
+factor.
+
+Let \(\Pi\) denote the permutation-invariant projector of the native
+balanced representation: in vectorization the independent permutation
+matrices on \((\mathbb C^N)^{\otimes r}\) span it, of dimension
+\(d_r=r!\) for \(N\ge r\). Every such vector is fixed by simultaneous
+\(S^{\otimes r}\otimes\bar S^{\otimes r}\) for every one-body unitary
+\(S\), so \(\Pi\le P\), \(R\Pi=\Pi R=\Pi\). On
+\(\operatorname{ran}P\ominus\operatorname{ran}\Pi\) the actual
+TRACE-2053 bound is \(\|PRP\|\le\vartheta_r<1\) for large odd \(N\). Put
+\(B=P\widetilde R P\) on \(\operatorname{ran}P\). It is a contraction.
+Finite tensor telescoping gives \(\|B-PRP\|\le C_r\varepsilon_N\).
+
+We now use information lost in the crude perturbation telescope. By (1),
+\(\widetilde R=R\exp(iL)\) with \(L\) the sum of the insertions of
+\(D_N\) in changed positive slots and \(-\bar D_N\) in changed negative
+slots. They commute because each lies in its own tensor slot. Thus
+\(\|L\|\le C_r\varepsilon_N\). For any one insertion \(D_N\) in a
+positive slot, simultaneous conjugation by
+\(S^{\otimes r}\otimes\bar S^{\otimes r}\) replaces it by the insertion
+of \(SD_NS^*\). Compression to \(\Pi\) is unchanged by that conjugation
+because the full simultaneous unitary fixes every vector in
+\(\operatorname{ran}\Pi\). The finite Weyl twirl averages \(SD_NS^*\) to
+\((\operatorname{Tr}D_N/N)I=0\): expanding in the orthogonal Weyl basis,
+all nonzero Weyl characters sum to zero. The same argument for
+\(-\bar D_N\) holds on a negative slot by conjugation. Therefore \[
+             \Pi L\Pi=0,\qquad
+             \|\Pi B\Pi-\Pi\|\le C_r\varepsilon_N^2.                     \tag{8}
+\] The second bound uses \(\Pi R=\Pi\), \(\Pi P=\Pi\), and
+\(\|e^{iL}-I-iL\|\le\|L\|^2/2\) for Hermitian \(L\) by scalar Taylor
+remainder and functional calculus. No cancellation between separate
+changed slots is required after centering. If the monomial assigns
+equally many changed positive and negative slots, the scalar logarithm
+terms also cancel automatically, proving the claim about
+balanced-in-each-matrix intensity moments without (1).
+
+Relative to
+\(\operatorname{ran}\Pi\oplus(\operatorname{ran}P\ominus\operatorname{ran}\Pi)\)
+write \[
+ B=\begin{pmatrix} I+A&E\\F&C\end{pmatrix},\qquad
+ \|A\|\le C_r\varepsilon_N^2,\quad\|E\|+\|F\|\le C_r\varepsilon_N,
+ \quad \|C\|\le\vartheta_r+C_r\varepsilon_N .                         \tag{9}
+\] Take \(\rho_r=(1+\vartheta_r)/2\) and \(s=(1-\vartheta_r)/4\). The
+native block diagonal \(PRP=\operatorname{diag}(I,C_0)\) has
+\(\|C_0\|\le\vartheta_r\), so its resolvents on the circles
+\(|z|=\rho_r\) and \(|z-1|=s\) are uniformly bounded by the inverses of
+their distances from \(1\) and from the norm disk \(|z|\le\vartheta_r\).
+These circles are disjoint (\(\rho_r+s<1\)). The homotopy
+\(PRP+t(B-PRP)\), \(0\le t\le1\), has no spectrum on either circle for
+all sufficiently small \(\varepsilon_N\) by a Neumann inverse with the
+uniform bound. The eigenvalue counts inside each circle are constant,
+e.g.~by continuity of roots of the finite characteristic polynomial; the
+first contains exactly \(N^{2r-1}-d_r\), the second exactly \(d_r\),
+including multiplicities. These account for the entire spectrum of
+\(B\).
+
+For an eigenvalue \(\lambda\) in \(|\lambda-1|<s\),
+\(|\lambda|>1-s>\vartheta_r+C_r\varepsilon_N\), hence
+\((\lambda-C)^{-1}\) exists with a dimension-independent bound. An
+eigenvector \((x,y)\) for it has \(x\ne0\) and \(y=(\lambda-C)^{-1}Fx\).
+The first block equation gives \[
+ |\lambda-1|\le\|A\|+\|E\|\|(\lambda-C)^{-1}\|\|F\|
+                       \le C_r'\varepsilon_N^2 .                      \tag{10}
+\] All eigenvalues have modulus at most one by contraction, so
+\(|\lambda^m-1|\le m|\lambda-1|\) for each of the \(d_r\) near-one
+eigenvalues. The ordinary trace of \(B^m\) is the sum of its eigenvalues
+raised to power \(m\), with algebraic multiplicities, even in the
+presence of Jordan blocks, by finite triangularization. The other
+eigenvalues have modulus at most \(\rho_r\). Combining their rank count,
+(10) and (7) proves (2). In particular this estimate does not multiply
+the small quadratic drift by ambient dimension.
+
+For the first expression in (3), expand
+\((\operatorname{Tr}Y_U-\operatorname{Tr}Y_V)^q\) times its conjugate.
+Every term has total balanced degree \(q\) and satisfies (2); the signed
+sum of the leading \(q!\) terms is zero by \((1-1)^q=0\). For the real
+intensity difference to even power \(2q\), all terms have balanced
+degree \(2q\), leading \((2q)!\), with the same binomial cancellation.
+This proves (3), with total error bounded by the corresponding fixed
+number of errors in (2). Finite Fourier expansion of the rank-one
+spectral projectors of the exact \(Z_N\) gives the marked trace as the
+unnormalized Fourier transform of \(f\). Its intensity has Fourier
+coefficients \(C\) up to the common sign convention, which does not
+affect the Parseval identity (4). The character-gap stability for
+separate \(V_N\) uses the same unchanged invariant span and the tensor
+telescoping bound \(2r\|V_N-U_N\|\): the compressed complement norm
+increases by at most this amount. At degree one the scalar overlap term
+is exactly one at all-zero calendar for each matrix, so subtract the two
+bounds (15) of TRACE-2057 with the enlarged common gap to obtain the
+pointwise difference estimate.
+
+\subsection{2. Unbiased spectral rounding that retains the polynomial
+short trace
+prefix}\label{dirac-BGS-TRACE-2061-0-dirac-coupled-history-unbiased-spectral-rounding-that-retains-the-polynomial-short-trace-prefix}
+
+Write the exact native spectral resolution
+\(U_N=S_N\operatorname{diag}(e^{i\theta_1},\ldots,e^{i\theta_N})S_N^*\).
+Let \(T=\lfloor N^\alpha\rfloor\) and \(M=\lfloor N^\beta\rfloor\). For
+each eigenangle in a real lift select one of its neighboring \(2\pi/T\)
+lattice points, \(\theta_i+\delta_i\), using probabilities linear in the
+two distances so that \(\mathbb E\delta_i=0\). If it is already a
+lattice point, take \(\delta_i=0\). Choices are independent over
+eigenangles; \(|\delta_i|\le 2\pi/T\). The unitary \(U^{\delta}\) in the
+same basis satisfies the exact clock recurrence \((U^{\delta})^T=I_N\)
+and \(\|U^{\delta}-U_N\|\le2\pi/T\).
+
+For \(p_m=\operatorname{Tr}U_N^m\), let
+\(X_m=\operatorname{Tr}[(U^{\delta})^m]-p_m=\sum_i e^{im\theta_i}(e^{im\delta_i}-1)\).
+Taylor's scalar bound for real \(x\), \(|e^{ix}-1-ix|\le x^2/2\), and
+the centered independent deviations give \[
+ |\mathbb E X_m|\le C N m^2/T^2,\qquad
+ \mathbb E|X_m-\mathbb E X_m|^2\le C N m^2/T^2 .                       \tag{11}
+\] The variance sum uses independence of the centered complex variables
+and \(|e^{ix}-1|\le|x|\). Consequently \[
+ \mathbb E\sum_{m=1}^M |X_m|^2\le C(NM^3/T^2+N^2 M^5/T^4),\qquad
+ \mathbb E\,M^2\left|\sum_i\delta_i\right|^2\le C NM^2/T^2.             \tag{12}
+\] Both right sides tend to zero: \(1+3\beta-2\alpha<0\),
+\(2+5\beta-4\alpha<0\) (since \(\beta<(2\alpha-1)/3\)), and
+\(1+2\beta-2\alpha<0\). Choose deterministic rounding outcomes at each N
+with the sum of the two nonnegative left-side random quantities at most
+twice its expectation. Thus the raw trace prefix error in supremum norm
+tends to zero, and \(M|\sum_i\delta_i|=o(1)\).
+
+Next add arbitrary individually small angle offsets \(\eta_i\) with
+\(\max_i|\eta_i|\le N^{-3}\), chosen to avoid the countable collection
+of hyperplanes specifying a nonzero balanced integral angle relation
+modulo \(2\pi\). This is possible in any nonempty open box because each
+condition with a nonzero integer vector is a proper affine hyperplane of
+Lebesgue measure zero; simple spectrum is included in these exclusions.
+Finally subtract from every total perturbation \(\delta_i+\eta_i\) its
+mean, obtaining angles
+\(\theta_i+\delta_i+\eta_i-\overline{\delta+\eta}\). This preserves the
+exact original determinant and leaves balanced relations unaffected. The
+added tiny offsets change each prefix trace by at most
+\(NmN^{-3}\le M/N^2=o(1)\); the common rephasing changes it by at most
+\(m|\sum_i(\delta_i+\eta_i)|=o(1)\) uniformly to \(M\), by the
+elementary bound on the magnitude of an N-dimensional trace. Thus the
+resulting \(V_N^{\rm high}\) meets (5), and its centered logarithm in
+(1) is exactly the diagonal perturbation in the actual basis, of norm
+\(O(1/T)\).
+
+At \textbf{every} multiple \(m=jT\) in the interior canonical band
+\(11/8\le m/N\le13/8\), all original rounded phases to their m-th powers
+are one, while the perturbations \(m\eta_i\) have magnitude
+\(O(N^{-2})\). The common rephasing only rotates the trace. Therefore
+uniformly over those clocks
+\(|\operatorname{Tr}[(V_N^{\rm high})^m]|\ge N(1-O(N^{-2}))\). Here
+\(w(m/N)\ge4\). Since \(T=o(N)\), the band contains at least \(cN/T\)
+multiples for large N. Its nonnegative contribution alone proves the
+divergent lower bound in (6). In contrast to earlier Planck rounding
+(TRACE-1946), this super-Planck but \(o(N^{-1/2})\) perturbation yields
+divergence, not just a finite lower bound exceeding \(8/3\); unbiased
+adjacent rounding is what simultaneously retains the much longer short
+trace prefix in (5).
+
+\subsection{3. A low-energy comparator with the same precision and joint
+history
+arrays}\label{dirac-BGS-TRACE-2061-0-dirac-coupled-history-a-low-energy-comparator-with-the-same-precision-and-joint-history-arrays}
+
+Use the Gaussian jitter comparison method of TRACE-1347, with
+independent centered real Gaussian shifts \(\delta_i\) of variance
+\(v_N=C\log N/N^2\), where C is fixed sufficiently large. The union
+bound on Gaussian tails gives \(\max_i|\delta_i|=O(\log N/N)\) with
+probability tending to one (with a sufficiently large fixed bound
+constant). Equations (11)--(12) hold for this comparator with \(T^{-2}\)
+replaced by \(v_N\) because the same Taylor and variance bounds require
+only the second moments, not bounded deviations. Since \(\beta<1/3\),
+all three quantities \(Nv_N M^3, N^2v_N^2 M^5,Nv_NM^2\) tend to zero.
+Thus with probability tending to one the prefix sup error and
+\(M|\sum_i\delta_i|\) tend to zero (take thresholds tending to zero
+slowly using Markov). Rephase all angles by subtracting their common
+mean perturbation to preserve the determinant exactly. This does not
+change \(\mathcal V_N\) and changes the prefix by at most
+\(M|\sum_i\delta_i|=o(1)\). Genericity of all balanced integral
+relations before or after rephasing is almost sure by the same countably
+many proper hyperplanes.
+
+For completeness the canonical concentration in TRACE-1347 follows
+directly here. Independence gives \[
+ \mathbb E|\operatorname{Tr}[(U^{\delta})^m]|^2
+   =N+e^{-v_N m^2}(|p_m|^2-N).
+\] Uniformly on the original band \(m\asymp N\) the multiplier is
+\(O(N^{-A})\) for arbitrarily large fixed A by choosing C large. Thus
+the expected weighted statistic tends to \(\int w=8/3\). For variance,
+subtract the deterministic diagonal term from the scalar square, expand
+the centered offdiagonal summands
+\(e^{im(\theta_i-\theta_j+\delta_i-\delta_j)}\) (\(i\ne j\)), and use
+pairs of summands at clocks m,n conjugated in the covariance. Disjoint
+ordered index pairs give covariance zero. Pairs with exactly one shared
+index have two independent unique Gaussian variables with coefficient
+magnitudes m,n; each product expectation has modulus at most
+\(e^{-v_N(m^2+n^2)/2}\) and the expectation-product term is no larger.
+There are \(O(N^3)\) such index choices, \(O(N^2)\) clock pairs, and the
+normalization is \(N^{-4}\), so their total is \(o(1)\) for C large.
+Identical and reversed ordered index pairs (at most \(2N^2\) choices)
+have product expectation bounded by \(e^{-v_N(m-n)^2}\) and negligible
+expectation-product terms. Using \[
+ \sum_{m,n\text{ in band}} e^{-v_N(m-n)^2}\le C' N(1+v_N^{-1/2})
+                       =O(N^2/\sqrt{\log N})
+\] their normalized weighted variance is \(O((\log N)^{-1/2})+o(1)\).
+Thus \(\mathcal V_N\to8/3\) in probability. Choose deterministic
+outcomes in the intersection of this high-probability event (at
+vanishing tolerance), the norm and prefix events, and the
+probability-one genericity event. The rephased matrix \(V_N^{\rm low}\)
+has (5)--(6) and centered logarithm norm \(O(\log N/N)\). Both
+comparators satisfy \(N\varepsilon_N^2\to0\), hence all the claimed
+coupled history estimates uniformly on the original Heisenberg band.
+
+\textbf{Prior work and precise limitation.} TRACE-1946 preserved robust
+fixed-degree affine gaps under Planck spectral rounding and gave a
+finite non-CUE lower bound. TRACE-1347 gave conflicting finite canonical
+perturbation limits using jitter and a Pell recurrence rounding.
+TRACE-1511 gives a divergent nonnative comparator to other monitored
+information, not this same-eigenbasis complete common-mark coupling to
+the actual \(U_N\). TRACE-2057 resolves the exact signed history
+identity and its exponential relative cancellation. The new quadratic
+drift proof (8)--(10) treats \emph{mixed native/comparator factors under
+the same chronological marks}. It yields joint counting-\(\ell^2\)
+closeness of these entire signed history arrays, while unbiased
+super-Planck rounding also keeps a polynomial deterministic trace prefix
+additively \(o(1)\) and makes the full canonical energy diverge.
+Summation over every offset is not a uniformly bounded functional on
+these \(\ell^2\) spaces, whose cardinalities grow with \(N,m\). Any
+successful deterministic absolute signed estimate needs further
+phase-sensitive structure of the original kick, distinguishing the
+actual arrays from these extremely close coupled arrays in a stronger
+norm or in a complete signed pairing. The constructed matrices are not
+literal quantized Anosov maps; they need not preserve exact native
+action identities, exact Newton prefix coefficients, exact Galois
+arithmetic or the exact generator. Neither the actual signed residue,
+its boundedness, the value 8/3, nor Sine\(_2\) is proved here.
+
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: c1d0c30876d2859a87f31cfdda5db859618044565278caa91e5b254b0de5a502
+\begingroup
+\setlength{\emergencystretch}{6em}
+\textbf{Registry: BGS-TRACE-2061}
+% TRACE-2061-exact complete proof source SHA-256: c1d0c30876d2859a87f31cfdda5db859618044565278caa91e5b254b0de5a502
+\begingroup
+\setlength{\emergencystretch}{5em}
+\section{Near-microscopic operator completions of the exact native short prefix and determinant with different canonical energies}\label{dirac-BGS-TRACE-2061-1-bgs-trace-2061-exact:near-microscopic-operator-completions-of-the-exact-native-short-prefix-and-determinant-with-different-canonical-energies}
+
+\textbf{Companion candidate to TRACE-2061.} On the same sufficiently large odd-dimensional literal \(U_N=e^{iN10^{-80}A_N}M_N\), let \(V_N(U)=N^{-2}\sum_{m\ge1} w(m/N)|\operatorname{Tr}U^m|^2\), \(w(t)=16(1-4|t-3/2|)_+^2\). There exist three \textbf{simple} unitary completions simultaneously diagonalizable with the original \(U_N\), with the original determinant and an entire logarithmic prefix of its scalar traces \textbf{exactly} preserved. For every fixed \(1/2<\alpha<1\) they satisfy \[
+ \begin{aligned}
+ \|U_N^{\rm peak}-U_N\|&=O(1/N),&
+      \liminf_N V_N(U_N^{\rm peak})&\ge16,\\
+ \|U_N^{\rm jitter}-U_N\|&=O(\log N/N),&
+      V_N(U_N^{\rm jitter})&\longrightarrow 8/3,\\
+ \|U_N^{\rm div}-U_N\|&=O(N^{-\alpha}),&
+      V_N(U_N^{\rm div})&\ge c N^{1-\alpha} .
+ \end{aligned}                                                         \tag{1}
+\] Moreover all three preserve the actual deterministic scalar trace prefix through \(N^\beta\) to additive \(o(1)\) uniformly for any fixed \(0<\beta<\alpha-1/2\), and can have all nonconstant integral projective charge products transcendental (including joint charge independence across each comparison tower). All fixed-degree balanced exact one-axis and weighted/mixed-tape character gaps of TRACE-2049, TRACE-2053, TRACE-2058 and TRACE-2059 persist on all completions with dimension-independent positive gaps on the same permutation complements. Every complete exact-calendar correlation of TRACE-2057 is therefore preserved \textbf{individually up to exponentially small absolute error} on a Heisenberg band, even though the full canonical sums of the completions are different and one diverges. All the perturbations of (1) are \(o(N^{-1/2})\) with exactly centered principal Hermitian logarithms, so the complete signed histories and all fixed coupled marked moments are also indistinguishable as in \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_coupled_autocorrelation_superplanck_obstruction.md}{TRACE-2061 primary theorem, (2)--(4)}, including counting-measure square-energy continuity. The exact prefix, generic phase relations and stronger operator precision nearest the microscopic scale complement its super-Planck construction. The present constructions preserve an actual common eigenbasis and do not follow from a macroscopic spectral replacement.
+
+This is an information/stability obstruction, not a second quantization of the literal map: the microscopic phase changes are chosen to fit its exact data and are not asserted to preserve its exact principal action, exact long-time propagator, or fixed-symbol Egorov error of order smaller than the perturbation. In particular (1) proves neither the literal native plateau 8/3 nor its failure. It proves that even power-small near-native operator perturbations, exact short traces, determinant, and the newly proved uniform gaps do not suffice individually or together to determine the missing coherent canonical value.
+
+\subsection{1. Empirically centered low-moment nonlinear fitting}\label{dirac-BGS-TRACE-2061-1-bgs-trace-2061-exact:empirically-centered-low-moment-nonlinear-fitting}
+
+Use the stronger actual trace prefix TRACE-651 (L1), with positive fixed \(P,a,b\), \(P\) the literal half-density pressure. In this proof set \[
+  L=\left\lfloor\tfrac12(1/P+a)\log N\right\rfloor,\qquad
+  |\tau_k|=N^{-1}|\operatorname{Tr}U_N^k|\le C N^{-b}
+                          \quad(1\le |k|\le 2L).                  \tag{2}
+\] The doubled prefix is needed for the off-diagonal entries of the moment-fit derivative. Write the actual eigenvalues as \(e^{i\theta_i}\), counting multiplicity in a chosen actual eigenbasis (no simplicity is needed for the construction). In each completion first obtain base angles \(\theta_i^0\) with determinant already corrected to the actual determinant, and with \[
+  \begin{gathered}\max_{1\le |k|\le2L}|\tau_k^0|=\eta_N=o(L^{-1}),\qquad
+y_k=\frac{\tau_k-\tau_k^0}{ik},\\
+  \|y\|_1=O(L^2 H_N^2+L H_N\sqrt{\log N/N}),\end{gathered}                               \tag{3}
+\] where \(\tau_k^0=N^{-1}\sum_i e^{ik\theta_i^0}\). Here \(H_N\) is a uniform bound on the independent angular shifts used below, and satisfies \(H_N=O(N^{-\alpha})\) in all cases for the given fixed \(\alpha>1/2\). We give such bases below. The following fitting argument is entirely empirical, not a linearization at an artificially uniform grid.
+
+For \(u=(u_1,\ldots,u_L)\in\mathbb C^L\) put \(b_u(\theta)=\sum_j(u_j e^{-ij\theta}+\bar u_j e^{ij\theta})\) and subtract its exact empirical mean: \[
+         \varphi_u(\theta)=b_u(\theta)-N^{-1}\sum_i b_u(\theta_i^0).
+\] This is real, \(\|\varphi_u\|_\infty\le4\|u\|_1\), \(\|\varphi_u'\|_\infty\le2L\|u\|_1\), and \(\sum_i\varphi_u(\theta_i^0)=0\) exactly. Define \[
+ F_k(u)=(ikN)^{-1}\sum_i e^{ik\theta_i^0}
+                       (e^{ik\varphi_u(\theta_i^0)}-1),\qquad1\le k\le L.
+\] Its linearization is \((I+B)u\) as a real-linear map on complex coordinates. Indeed the unsubtracted linear term is \(\sum_j u_j\tau_{k-j}^0+\bar u_j\tau_{k+j}^0\), and subtracting the empirical mean adds \(-\tau_k^0\sum_j(u_j\tau_{-j}^0+\bar u_j\tau_j^0)\). Here \(\tau_0^0=1\); all other indices used are nonzero of modulus at most \(2L\). Thus \(\|B\|_{1\to1}\le2L\eta_N(1+\eta_N)=o(1)\). The nonlinear remainder \(R(u)=F(u)-(I+B)u\) vanishes at zero and, on \(\|u\|_1,\|v\|_1\le r\), satisfies \[
+      \|R(u)-R(v)\|_1\le C L^2 r\|u-v\|_1 .                       \tag{4}
+\] Indeed differentiate the scalar residual \((e^{ikt}-1-ikt)/(ik)\) with respect to the real variable t; its derivative is \(e^{ikt}-1\), bounded by \(k|t|\). Apply the mean value integral and the uniform sup and difference bounds for \(\varphi_u\), and sum k. There is no unknown nonlinear Jacobian condition.
+
+Choose \(r\) to be twice the upper bound in (3) for \(\|y\|_1\), increasing its fixed constant if needed. Since \(L^2r=o(1)\), the real Picard contraction \(u=y-Bu-R(u)\) maps that closed ball into itself and has a fixed point there. The common spectral diffeomorphism \(T(\theta)=\theta+\varphi_u(\theta)\) is orientation preserving and fits the entire native prefix \(1\le |k|\le L\) exactly; it does not change the determinant by empirical centering. Its quantitative bounds are \[
+       \|T-\mathrm{id}\|_\infty=O(r),\qquad
+       D_N:=\|T'-1\|_\infty=O(Lr),\qquad N Lr=o(1).             \tag{5}
+\] The last follows from \(H_N=O(N^{-\alpha})\), \(\alpha>1/2\), and polylogarithmic L. For the peak and jitter choices, more specifically \(r=O((\log N)^{5/2}N^{-3/2})\) and \(D_N=O((\log N)^{7/2}N^{-3/2})\). In every case the fit changes the \textbf{normalized} trace at each canonical clock by o(1) and changes the total energy by o(1) through the stronger pair estimate in §4 below. Simplicity of the base spectrum, when arranged, is preserved. This fit is compatible with choosing the exact native eigenbasis on both sides, since the argument acts only on its eigenvalues. No constraint that the original phases be near a uniform clock has been imposed.
+
+\subsection{2. Simultaneous high-probability estimates for the short moment defects}\label{dirac-BGS-TRACE-2061-1-bgs-trace-2061-exact:simultaneous-high-probability-estimates-for-the-short-moment-defects}
+
+Let the initially perturbed angles be \(\theta_i+h_i\) for independent real shifts \(h_i\) of mean zero and absolute bound \(H_N\). We use \(H_N=O(\log N/N)\) in the jitter case, \(H_N=O(1/N)\) for the peak rounding, and \(H_N=O(N^{-\alpha})\) for the divergent rounding; independence holds before correcting the determinant. Rotate the whole period by \(-\bar h_N\), \(\bar h_N=N^{-1}\sum_i h_i\), to preserve the determinant exactly (the sum of the actual real angular shifts is now zero). With probability tending to one, simultaneously for \(1\le k\le L\), \[
+ \frac{|\tau_k^0-\tau_k|}{k}
+      \le C\big(k H_N^2+ H_N\sqrt{\log N/N}\big).                 \tag{6}
+\] Here is a direct proof. The independent bounded complex increments \(e^{ik\theta_i}(e^{ikh_i}-1)\) have absolute bound \(kH_N\) and means of absolute value at most \(k^2 H_N^2/2\), by the Taylor remainder and \(E h_i=0\). Hoeffding on the real and imaginary parts bounds their empirical fluctuations by \(C kH_N\sqrt{\log N/N}\), except with probability at most \(4N^{-3}\) upon choosing a suitable absolute C. The same estimate for \(\bar h_N\) without k controls the normalized trace change under the common determinant-correcting rotation by \(k|\bar h_N|\). Union over \(L=O(\log N)\) proves (6). In fact the same event can be required simultaneously on \(1\le k\le N^\beta\) for any fixed \(\beta<\alpha-1/2<1/2\), since the individual tail \(4N^{-3}\) is unchanged and that range grows only polynomially. On multiplying (6) by Nk, its bound for the raw trace differences tends uniformly to zero on this larger range: the two scales are \(O(N^{1+2\beta-2\alpha}+N^{1/2+\beta-\alpha}\sqrt{\log N})=o(1)\). The subsequent fitting contributes at most \(N^{1+\beta}\|\varphi_u\|_\infty=o(1)\) there, using the r bound in (3) with the same strict exponents. Thus the exact smaller prefix and the additive longer prefix are compatible. A deterministic additional shift of size \(O(N^{-3})\) on each angle and its determinant rotation, used to ensure simplicity in rounding below, adds only \(O(N^{-3})\) to (6). All estimates are uniform in the actual initial eigenangles. The short defect bound summed over k is \(O(L^2 H_N^2+L H_N\sqrt{\log N/N})\), which is the second part of (3). The first part follows deterministically from (2) and the bounded displacement \(O(H_N)\) of the rotated base angles, since \(|\tau_k^0-\tau_k|\le C|k|H_N\) for \(|k|\le2L\). Thus the empirical Jacobian retains its small error at the exact doubled native prefix, not merely at the fitted target frequencies.
+
+\subsection{3. Resonant and super-Planck rounding: a microscopic peak and a divergent completion}\label{dirac-BGS-TRACE-2061-1-bgs-trace-2061-exact:resonant-and-super-planck-rounding-a-microscopic-peak-and-a-divergent-completion}
+
+Take \(M=\lfloor3N/2\rfloor\), a clock strictly within the canonical band for large N. For each actual angular label independently, choose its two adjacent grid points of the circle with spacing \(2\pi/M\); if it lies on the grid, keep that point. On a real lift of the containing short interval choose either adjacent point with the barycentric probabilities making the mean of the real angular shift zero. This also applies across the seam by use of the adjacent lifts. Thus all shifts have \(H_N\le2\pi/M\), and every unrotated output phase is an exact M-th root of unity before any further fitting. Select a deterministic realization of the high-probability short-moment event of §2. To guarantee distinct eigenangles even if multiple labels rounded to the same grid point, first add distinct offsets \(\delta_i=i N^{-3}/(N+1)\), \(1\le i\le N\); these cannot create coincidences between different M-grid points and distinguish all coincident ones. Correct the determinant by subtracting the mean of the total real shifts, as in §2. Apply the empirical-centered fit of §1.
+
+The final fitted simple period has the actual prefix and determinant. Its maximum angular movement from the original angles is \(O(1/N)\), since the common mean correction is at most the initial shift bound plus \(O(N^{-3})\) and the additional fit is o(1/N). Assign these phases to their original eigenvectors. By the spectral theorem the resulting operator norm difference is at most the maximum angular movement, hence \(O(1/N)\). At clock M before rotation every rounded phase contributes one. The common rotation contributes one overall unit scalar. Since \(M\max_i(|\delta_i|+\|\varphi_u\|_\infty)=o(1)\), the normalized final trace at this clock has modulus \(1-o(1)\). Its single positive contribution to the canonical energy is therefore \(w(M/N)(1-o(1))=16-o(1)\). This proves the first assertion of (1) with no assumption on the unknown original energy or its spectral noncrowding. We do not assert that the other clocks in the rounded model have negligible energy. For the divergent completion use instead a grid of \(T_0=\lfloor N^\alpha\rfloor\) roots. The entire previous procedure is unchanged with \(H_N\le2\pi/T_0\), and (5) with this H\_N is still o(1/N) in angular sup norm. At every multiple \(m=jT_0\) on the interior canonical band \(11/8\le m/N\le13/8\), every rounded phase contributes one before the tiny offsets, common rotation and fit. Since \(m=O(N)\), the normalized final trace at \textbf{all} these clocks has modulus \(1-o(1)\) uniformly. There are at least \(cN/T_0\) such clocks and \(w\ge4\) there. Thus the nonnegative energy satisfies the divergent third lower bound of (1), and the operator distance is \(O(T_0^{-1})=O(N^{-\alpha})\). The exact native prefix, determinant and same actual eigenbasis are all retained. This strengthens the divergent comparator of the primary TRACE-2061 precisely at its short trace constraints (and also retains the additive longer prefix just proved).
+
+\subsection{4. Logarithmic unfolded jitter: energy tends to the canonical plateau but with no Sine-two claim}\label{dirac-BGS-TRACE-2061-1-bgs-trace-2061-exact:logarithmic-unfolded-jitter-energy-tends-to-the-canonical-plateau-but-with-no-sine-two-claim}
+
+Independently for each label i, take \(q=\lceil C_0\log N\rceil\) iid uniforms on \([-1/2,1/2]\) and let \(\xi_i\) be their sum; use the real angular shift \(h_i=(2\pi/N)\xi_i\). The bound is \(H_N\le\pi q/N=O(\log N/N)\), and the shifts have mean zero. Their scalar characteristic function in unfolded frequency is \[
+  \phi_N(t)=E e^{2\pi i t\xi_i}=\left(\frac{\sin\pi t}{\pi t}\right)^q.
+\] For every canonical clock \(m\) and every sum of two such clocks, \(m/N\in[5/4,7/4]\), \((m+n)/N\in[5/2,7/2]\), so \(|\phi_N|\le\delta_N=N^{-3}\) on both fixed ranges for sufficiently large fixed \(C_0\). On \(|t|\le1/2\), the elementary sinc bound \(|\sin(\pi t)/(\pi t)|\le e^{-c t^2}\) holds for a fixed \(c>0\) (the continuous log-ratio is negative off zero and has a strictly negative quadratic coefficient there). Hence \(|\phi_N(t)|^2\le e^{-c q t^2}\) on this latter range, after reducing c.~No distributional limit of the original phases is assumed.
+
+Let \(V^{\rm raw}\) be the canonical energy of the independently shifted phases before any deterministic fit. Expanding the single-body trace square and using independence gives the exact mean identity \[
+ \begin{aligned} E V^{\rm raw}&=\frac1N\sum_m w(m/N)(1-|\phi_N(m/N)|^2)\\
+   &\quad+\frac1{N^2}\sum_m w(m/N)|\phi_N(m/N)|^2|\operatorname{Tr}U_N^m|^2.\end{aligned}
+\] The integral of w is \(8/3\). The last term, and the difference in the first term from its unmarked contact value \(N^{-1}\sum_m w\), are \(O(N\delta_N^2)=o(1)\) by plain unitarity. Thus the mean tends to \(8/3\), irrespective of the literal original energy.
+
+More strongly the variance tends to zero, uniformly in the initial deterministic angles. Set \(X_{ij,m}=e^{im(\theta_i-\theta_j)} e^{2\pi i (m/N)(\xi_i-\xi_j)}\) for \(i\ne j\); the diagonal contribution to each raw trace square is deterministic. Its covariance sum for Var \(V^{\rm raw}\) uses \(X_{ij,m}\) against \(\overline{X_{uv,n}}\), with the factor \(N^{-4}w(m/N)w(n/N)\). If the two ordered pairs have disjoint labels the covariance is zero. If they share exactly one label, the two distinct singleton label factors each have expectation at most \(\delta_N\), so the absolute covariance is at most \(2\delta_N^2\) (the joint expectation and the product of means each obey this bound). There are \(O(N^3)\) such quadruples for each clock pair and \(O(N^2)\) clock pairs with bounded weights, for a total variance bound \(O(N\delta_N^2)\). If their label sets coincide, then either their orientations agree, whose joint expectation has modulus \(|\phi_N((m-n)/N)|^2\), or are reversed, whose joint expectation is bounded by \(\delta_N^2\) using \((m+n)/N\). The product of means in both cases costs at most \(\delta_N^4\). There are at most \(2N^2\) such pairs of ordered label pairs. The only nonsmall term sums over same-orientation clock pairs, and the Gaussian bound above gives \[
+       \sum_{m,n\text{ in band}} |\phi_N((m-n)/N)|^2
+                         \le C N(1+N/\sqrt q).
+\] This follows by fixing m and comparing the sum of \(e^{-c q (m-n)^2/N^2}\) with its elementary Gaussian integral; the clock-difference range is at most \(N/2\). Therefore \[
+           \operatorname{Var} V^{\rm raw}
+             \le C(q^{-1/2}+N^{-1}+N\delta_N^2)\longrightarrow0 .     \tag{7}
+\] This calculation allows arbitrarily crowded original phases. No independence of the \emph{trace clocks} is assumed; only the label perturbations are independent.
+
+Chebyshev together with the high-probability event of §2 allows a deterministic choice of a jitter realization whose canonical energy tends to \(8/3\) and whose short prefix defects meet (3). For example take a deterministic error tolerance tending slowly to zero relative to the square root of the explicit variance bound and the mean error; the intersection probability tends to one. The independent continuous label shifts give a simple period almost surely. The subsequent common rotation preserves its energy (trace moduli are unchanged) and matches the actual determinant exactly. Apply the fit of §1 to restore all actual short traces, preserving determinant and simplicity. While its maximum angular change is o(1/N), we still need control of the \textbf{entire} canonical energy after fitting, since merely telescoping high trace powers would lose too much. We give that stronger estimate next, without any count assumption on the jittered spectrum.
+
+Use the even periodic kernel in unfolded coordinates \[
+ K_N(x)=N^{-1}\sum_m w(m/N)\cos(2\pi mx/N),\qquad
+ V_N=N^{-1}\sum_{i,j}K_N(x_i-x_j).                                  \tag{8}
+\] For all N, \[
+        |K_N(x)|+|K_N'(x)|\le C/(1+|x|_N^2).                       \tag{9}
+\] For K\_N this is the usual two discrete-difference bound; for its derivative the Fourier weight is the fixed compactly supported \(2\pi t w(t)\) with the sine in place of cosine. Both functions w(t), t w(t) are continuous, piecewise smooth, with derivative of bounded total variation. For either such weight \(u\) the sampled sequence \(u(m/N)\) has sum of absolute second differences at most \(N^{-1}\operatorname{TV}(u')\): write each difference as an integral over one step of adjacent derivatives and sum their absolute differences under the integral. The Fourier sum is hence bounded by \(C N^{-1}|1-e(x/N)|^{-2}\), while its trivial bound is \(O(N)\). Division by N and \(|1-e(x/N)|\ge4|x|_N/N\) give (9).
+
+A circle map of the form in (5), transferred to unfolded coordinates, changes the directed length of any arc by a relative factor between \(1-D_N\) and \(1+D_N\). For a pair take its centered signed lift of shortest circular distance \(d\). The image of this same directed arc has lift \(d'\) with \(|d'-d|\le D_N|d|\). Along the real segment between them the centered circular distance is at least \((1-D_N)|d|\): if the arc crosses the antipodal seam this follows from \(|d|\le N/2\) and the bound on its transformed directed length. Apply the mean value integral using the periodic kernel derivative bound (9) to get \[
+        |K_N(d')-K_N(d)|\le C\frac{D_N|d|}{1+|d|^2}\le C D_N.
+\] This also covers coincident pairs and all labels regardless of clustering. Summing over the N² pairs in (8) costs just \(C N D_N=o(1)\) by (5). Thus the fit preserves the chosen jitter energy limit exactly, without requiring bounded pair counts, local simplicities of the original angles or a CUE law. Its total operator perturbation is at most \(H_N+|\bar h_N|+\|\varphi_u\|_\infty=O(\log N/N)\) in the actual common eigenbasis. This proves the other assertion of (1). The value 8/3 produced here is solely the high-band independent-jitter calibration; no conclusion of Sine-two or of a full factorial CUE law for this comparator is made.
+
+\subsection{5. Exact arithmetic genericity without losing any fitted constraint}\label{dirac-BGS-TRACE-2061-1-bgs-trace-2061-exact:exact-arithmetic-genericity-without-losing-any-fitted-constraint}
+
+One can make all nonconstant integral charge products transcendental, while preserving the exact fitted low moments and determinant and changing the fitted angles by at most \(N^{-3}\). We give a local geometric argument, so that no unjustified genericity after imposing the exact moment constraints is assumed. The fitted phases are simple by construction. In a sufficiently small real angular chart preserving simplicity, let the constraint map be real angle sum and the real cosine/sine moments for k=1,\ldots,L (unimportant constant factors do not affect its derivative). Its derivative rows are the evaluations of the real trigonometric basis of degree L, with the nonzero factors k and possible swaps/signs of sine and cosine. Every set of 2L+1 distinct angular columns is invertible: a nonzero trigonometric polynomial of degree at most L cannot vanish at 2L+1 distinct circle points, by multiplication by the L-th character to obtain a polynomial of degree at most 2L. Therefore the exact constraint fibre is a smooth local manifold; one can use \textbf{any} disjoint set B of 2L+1 angles as the dependent coordinates by the implicit function theorem, with the remaining angles free in a local open chart. Using real angle sum here is stricter than determinant equality alone.
+
+For any integer vector u not constant, no affine level set \(u\cdot\theta=c\) can contain a relatively open patch of this manifold. If it did, u annihilates its tangent space at every point of the patch, so u is in the row span of the constraint derivative there. Thus there is a real trigonometric polynomial r of degree at most L with \(u_i=r(\theta_i)\) for every label (a polynomial possibly depending on the point). Fix a set S of 2L+1 angles, and use as dependent indices a disjoint set B of 2L+1 other angles; for large N there is still at least one free index j outside these two sets. In the putative open patch, vary just that free angle while keeping the other free coordinates (including S) fixed and solving the exact constraints using B. The interpolation at S uniquely fixes r throughout this interval, since both its sample coordinates and their values u\_i are fixed. The relation \(u_j=r(\theta_j)\) holding over an interval forces this trigonometric polynomial to be constant. Then all u\_i at any one point of the patch are equal, contradiction. Each specified nonconstant integer charge with a specified value of its real lift therefore gives a closed nowhere dense level set in the local fibre. A unit phase relation to a specified algebraic constant is a countable union of such levels. There are only countably many integer charge vectors and algebraic constants. By the Baire category theorem their complement is dense in the local smooth manifold. Choose a point of that complement in any prescribed neighborhood of the fitted one, in particular with angular movement at most \(N^{-3}\). This yields only the unavoidable algebraic products of constant charges (powers of the actual determinant, which is algebraic). For a sequence along the 41-primary tower, the same argument can avoid every mixed nonconstant charge relation with previously chosen dimensions, inductively: at each new dimension the possible targets supplied by the preceding fixed phases and algebraic factors are countable, and a relation with constant charge in the current dimension reduces to an earlier relation with an algebraic determinant factor. Thus independent projective arithmetic across the entire comparison tower can be required if desired. This is genericity \textbf{within the exact constraint manifold}, not an unverified assumption that unrestricted perturbations preserve nonlinear moment equations.
+
+The extra motion is much smaller than the previously allowed perturbations. It changes each raw trace for m\textless=N\^{}beta by at most N m N\^{}\{-3\}=o(1); at a resonant clock the normalized error tends to zero as well. In (8) the pair arguments change by O(N\^{}\{-2\}) in unfolded units; bounded K\_N' and N\^{}2 pairs with normalization N\^{}\{-1\} give absolute canonical error O(N\^{}\{-1\}). Consequently none of the energy conclusions is affected. Since the previous rotation subtracts the mean total real angular shift, and both the empirical fit and this last exact-angle-sum constraint preserve the actual real sum of the lifts, the principal logarithm of \(U_N^*\widetilde U_N\) is exactly the diagonal real shift in the chosen common eigenbasis with trace zero (all shifts are uniformly o(1) in angular size). This supplies the precise centered-log hypothesis of the complex marked-trace comparison in TRACE-2061, without an additional rephasing which could disturb the exact low trace prefix.
+
+\subsection{6. Stable exact-block gaps and the distinction between local correlations and full sums}\label{dirac-BGS-TRACE-2061-1-bgs-trace-2061-exact:stable-exact-block-gaps-and-the-distinction-between-local-correlations-and-full-sums}
+
+For each fixed tensor degree, replacing the passive matrix by any of the completions changes the balanced tensor step \(Q_N=(\operatorname{Ad} U_N)^{\otimes k}\) in operator norm by at most \(2k\|\widetilde U_N-U_N\|\), by unitary telescoping. The fixed one-axis and arbitrary fixed weighted/signed exact character projections are defined by the same Weyl translations, \textbf{independent of the passive matrix}. Their stated matching invariant span is likewise the exact corresponding permutation span for every passive unitary and is preserved by all steps. It follows directly from the actual uniform constant gaps in TRACE-2049, TRACE-2053, TRACE-2058, TRACE-2059 that for all large N each comparator has the same exact-character block bound on that complement with, for example, the enlarged constant \((1+\theta_k)/2<1\) (in weighted/mixed cases use the appropriate fixed degree, class and constant). This uses a true operator-norm comparison, not semiclassical replacement of a character projector or any growing weight. Every fixed-time matrix polynomial and any fixed smooth-symbol Egorov comparison with o(1) accuracy also retains its limit by telescoping; even times \(O(\log N)\) give o(1) operator discrepancy here. The exact error of actual physical Egorov at a finer precision, or its full winding/action identities, need not survive and are not asserted to.
+
+Apply the exact single-body signed history autocorrelation identity TRACE-2057 (14)--(15) to each comparator, using the rank N one-axis block and the same invariant contribution at the zero offset. These identities are finite for every unitary with the same phase-projection basis; their uniform bound follows from the persisted gap. At every full offset calendar d and every fixed positive Heisenberg band the correlations of the literal matrix and each comparator (also any pair of comparators against each other as arrays of calendar values) therefore differ by at most \(C N\theta_*^m\) for a fixed \(\theta_*<1\). The analogous fixed-degree balanced and mixed/weighted exact-calendar restricted products enjoy the same stable gap bounds on their unchanged invariant complement; this does not assert an identical broad-history expansion for each signed geometry. But by TRACE-2057 (13),(19), the full complete single-body signed calendar sums have canonical liminf peak-versus-jitter difference at least \(16-8/3>0\), and diverging super-Planck-versus-jitter difference. Exponentially precise values of all individual complete offset correlations, even with exact short native scalar traces and determinant, cannot force the correct total when the entire calendar family is coherently summed. All perturbations are \(o(N^{-1/2})\) with trace-zero principal log by §5. Thus the primary TRACE-2061 mixed common-mark estimate (2) applies with error \(O_r(m\varepsilon_N^2+N^{2r-1}\rho_r^m)=o(1)\) uniformly at positive Heisenberg clocks for every fixed degree. Its exact Parseval identities (4) yield counting-measure \(\ell^2\) convergence of both the complete path amplitudes and their complete signed correlations to the actual arrays there, also between any of the comparisons by triangle inequality. These conclusions compare actual complete arrays and the same coupled marks, not only their individual entries. Summing absolute squared errors, unlike evaluating the full scalar coherent sum, is compatible with all the discrepancies.
+
+This separates a new genuinely stable component of the deterministic program from its missing phase-sensitive part. The scalar projector gaps are properties of a fixed literal matrix, not assumptions of an ensemble; nevertheless their operator-norm stability makes them insufficient on their own at microscopic spectral resolution. The unpowered native pin requires a dynamical phase constraint sensitive to the complete coherent sum even under the near-microscopic operator changes in (1). This obstruction does not rule out a proof using the exact literal Hamiltonian, exact numerical action, or additional sharper phase-level information. No alternative passive operator here is claimed to quantize that literal Hamiltonian, and no implication for the unknown geometric -4/3 residue is drawn.
 \par
 \endgroup
 \endgroup

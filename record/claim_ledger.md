@@ -1,5 +1,11 @@
 # Claim ledger
 
+## 28 December 2026: Dirac 2061 successor wave
+
+- **BGS-TRACE-2061 (proved):** [Near-native operator completions with entire signed-history autocorrelation stability yet incompatible canonical limits](../mathematics/fixed-map/native_coupled_autocorrelation_superplanck_obstruction.md). For any commuting phase completion with centered principal log and operator norm ε=o(N^-1/2), actual common-mark mixed balanced moments and complete coefficient arrays of scalar signed autocorrelations are ℓ²-close uniformly m~N, via fixed low-rank perturbative quadratic drift. Construct simple/generic near-native completions matching exact determinant and half-TRACE651 complex short trace prefix, additive polynomial prefix on stated range, same eigenbasis, all fixed exact character gaps, with canonical V→8/3, liminf V≥16, or V diverging. These are nonnative comparators and show insufficiency of robust data, not a disproof/proof of literal BGS.
+
+Original BGS and TRACE005 remain OPEN.
+
 ## 28 December 2026: Dirac fifth resumed wave
 
 - **BGS-TRACE-2056 (proved):** [Constant actual augmented residual-alphabet quantum gap and quadratic-logarithmic exact closed pulse, with weighted polynomial three-observer upgrade](../mathematics/fixed-map/native_adjacent_offset_constant_gap_and_quadratic_log_pulse.md). Uniform constant four-observer gap at each fixed degree for every sufficiently large allowed fixed K, arbitrary affine residues and offsets. Angular arbitrary-density rigidity with exact pair stripping replaces log-distance rate. Genuine binary-mark exact modulus-N closure at C log² N with relative normalization o(1) and superpolynomial fixed-degree balanced moment error when K_N diverges arbitrarily slowly. Separate original polynomial residual three-observer constant gap for fixed arbitrary integer weights under TRACE1999 hypotheses. No plain fixed-K triple, subpolynomial echo or passive BGS.

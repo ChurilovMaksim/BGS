@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1997 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2060.**
-Доказано в заявленном объёме: 1926; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1998 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2061.**
+Доказано в заявленном объёме: 1927; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,7 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2061](mathematics/fixed-map/native_coupled_autocorrelation_superplanck_obstruction.md) | Near-native operator completions with entire signed-history autocorrelation stability yet incompatible canonical limits | proved |
 | [BGS-TRACE-2060](mathematics/fixed-map/native_full_vector_closed_history_logarithmic_design.md) | Logarithmic-clock balanced design for exact native closed full-vector Weyl histories and multiple gauge anchors | proved |
 | [BGS-TRACE-2059](mathematics/fixed-map/native_fixed_integer_weight_one_axis_gap_candidate.md) | Uniform native one-axis quantum exact-character gap for arbitrary fixed nonzero integer weights | proved |
 | [BGS-TRACE-2058](mathematics/fixed-map/native_mixed_one_axis_character_gap_candidate.md) | Actual mixed-tape-sign one-axis constant quantum gap via literal second-jet phase splitting | proved |
@@ -143,7 +144,6 @@ $$
 | [BGS-TRACE-2048](mathematics/fixed-map/native_exact_total_character_quantum_uniform_log_gap.md) | Uniform one-step actual balanced quantum exact-total-character logarithmic gap on the full permutation complement | proved |
 | [BGS-TRACE-2047](mathematics/fixed-map/native_classical_all_degree_total_character_uniform_gap.md) | Uniform classical all-order total-character gap for the two actual translation groups by blow-up and compact averaging | proved |
 | [BGS-TRACE-2046](mathematics/fixed-map/native_adjacent_binary_polylog_closed_mark_design.md) | True exact-closure native polylogarithmic balanced quantum design using adjacent binary marks | proved |
-| [BGS-TRACE-2045](mathematics/fixed-map/native_all_tower_joint_projective_charge_independence.md) | Exact joint mixed charge-degree orbit formula and an alternative all-level projective independence proof | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

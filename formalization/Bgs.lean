@@ -1073,3 +1073,5 @@ import Bgs.NativeFullHistorySignedAutocorrelationFinite
 import Bgs.NativeMixedOneAxisGapFinite
 import Bgs.NativeFixedWeightOneAxisGapFinite
 import Bgs.NativeFullVectorClosureFinite
+import Bgs.NativeCoupledAutocorrelationSuperplanckFinite
+import Bgs.NativeMicroscopicCompletionsFinite

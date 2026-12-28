@@ -19,10 +19,10 @@ This is the actual adjacent-offset version of the first conjugated observation, 
 
 Fix nonnegative integers \(p,q\) with \(p+q\ge1\) and let \(R(V)=V^{\otimes p}\otimes\bar V^{\otimes q}\). For arbitrary \(c_j\in\mathbb Z/K\), set \(P_j=K^{-1}\sum_{a=0}^{K-1}e_K(-a c_j)R(V_j^a)\) and \(T=\tfrac14\sum_{j=0}^3P_j\). With \(p=q=r\), write \(\mathcal I_R\) for the actual permutation-invariant tensor space; for \(p\ne q\) use the entire representation space. Then there are \(K_0,N_0,c>0\), depending on the literal map and fixed \(p,q\), such that for every odd \(N\ge N_0\), every \(K\mid N\) with \(K\ge K_0\), and all stated offsets and residues,
 \[
- \begin{split}
+ \begin{aligned}
  \|T\|&\le1-c && (p\ne q),\\
  \|T|_{\mathcal I_R^\perp}\|&\le1-c/(\log N)^2 && (p=q).
- \end{split}
+ \end{aligned}
 \]
 On \(\mathcal I_R\), \(T\) acts by the fraction of the four residues equal to zero; hence when at least one is nonzero the balanced bound holds on the whole space, after adjusting \(c\). The equivalent projection-product norm bound (up to fixed factors in the gap) holds for the ordered product of these four actual common-frame projectors by the elementary successive projection loss inequality. No result for the triple alone follows by dropping one projector. At fixed \(K\ge K_0\) there is no \(N\)-dependent mark alphabet or high-word cutoff.
 

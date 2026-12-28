@@ -1,5 +1,7 @@
 # BGS research brief
 
+28 December Dirac 2061 successor wave: Near-native operator completions with entire signed-history autocorrelation stability yet incompatible canonical limits. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
 28 December Dirac fifth resumed wave: Constant actual augmented residual-alphabet quantum gap and quadratic-logarithmic exact closed pulse, with weighted polynomial three-observer upgrade; Actual complete signed history autocorrelations and exponential absolute mass cancellation on Heisenberg windows; Actual mixed-tape-sign one-axis constant quantum gap via literal second-jet phase splitting; Uniform native one-axis quantum exact-character gap for arbitrary fixed nonzero integer weights; Logarithmic-clock balanced design for exact native closed full-vector Weyl histories and multiple gauge anchors. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
 
 28 December Dirac fourth resumed wave: Constant actual mixed-tape-sign exact-character gap by independent shore Hamiltonian groups; Uniform actual one-axis exact-character quantum gap and scalar logarithmic closed-history design; Bounded-cardinality coherent character unions: all-degree macroscopic pairing support and arbitrarily many exact unit rescue directions; General symplectic torus exact-character quantum gap criterion in arbitrary fixed dimension with explicit Fourier anchor families. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.

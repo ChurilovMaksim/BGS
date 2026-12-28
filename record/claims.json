@@ -61400,6 +61400,49 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2061",
+      "title": "Near-native operator completions with entire signed-history autocorrelation stability yet incompatible canonical limits",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_coupled_autocorrelation_superplanck_obstruction.md",
+      "dependencies": [
+        "BGS-TRACE-651",
+        "BGS-TRACE-1347",
+        "BGS-TRACE-2044",
+        "BGS-TRACE-2049",
+        "BGS-TRACE-2053",
+        "BGS-TRACE-2057",
+        "BGS-TRACE-2059"
+      ],
+      "dependency_scope": "Mixed balanced gap and trace perturbation, literal short-clock estimate through doubled fit length, comparator canonical kernel bounds; actual pinned operator is never replaced in the main theorem.",
+      "evidence": [
+        "evidence/research/dirac_resume_2061_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-independent-review.md",
+        "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-python-replay.txt",
+        "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-lean-replay.txt",
+        "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-NativeMicroscopicCompletionsFinite-lean-replay.txt",
+        "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-verify_2061_independent_arithmetic-replay.txt",
+        "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-verify_native_microscopic_completions-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_coupled_autocorrelation_superplanck.py",
+        "computations/verification/verify_2061_independent_arithmetic.py",
+        "computations/verification/verify_native_microscopic_completions.py"
+      ],
+      "boundary": "For any commuting phase completion with centered principal log and operator norm ε=o(N^-1/2), actual common-mark mixed balanced moments and complete coefficient arrays of scalar signed autocorrelations are ℓ²-close uniformly m~N, via fixed low-rank perturbative quadratic drift. Construct simple/generic near-native completions matching exact determinant and half-TRACE651 complex short trace prefix, additive polynomial prefix on stated range, same eigenbasis, all fixed exact character gaps, with canonical V→8/3, liminf V≥16, or V diverging. These are nonnative comparators and show insufficiency of robust data, not a disproof/proof of literal BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeCoupledAutocorrelationSuperplanckFinite.lean",
+        "formalization/Bgs/NativeMicroscopicCompletionsFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_microscopic_operator_completions_exact_prefix_and_distinct_canonical.md"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
