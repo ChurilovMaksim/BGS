@@ -1,0 +1,219 @@
+[
+  {
+    "id": "BGS-FM-008",
+    "state": "proved",
+    "source": "mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md",
+    "sha256": "326a42c03a0a9f11b59e4b92c0fcc2d30fcf8c7dfbb3f597878f50c944db5640",
+    "boundary": "Odd N not divisible by 7 and nonzero real algebraic coupling only. Every eigenvalue ratio is transcendental but there is no quantitative gap, mixed trace estimate, or claim at 7-divisible dimensions. Independent finite-control coverage: estimates for odd N<502; balance checks only for (N, r) scopes (3, r<4), (5, r<6), (9, r<10), (15, r<16), (25, r<6), (75, r<4), (125, r<4); dimension-rank cases (3, 5, 9, 15, 25, 35, 45). The model cross-factorization branch of fm008_independent.py is guarded by if n % 7 and is silently skipped at N=49, the sole 7-divisible test dimension. Independent 2026-12-27 review: Independent p-adic valuation, extremal minors and Lindemann\u2013Weierstrass application; finite selected valuation checks and Lean balance/valuation arithmetic only, not full transcendence or minor theorem."
+  },
+  {
+    "id": "BGS-TRACE-1005",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_projective_phase_independence.md",
+    "sha256": "bd2ddbae6da70c65db1963b0e94b0e99eeac995d9a1704747c917a1af0e5bc73",
+    "boundary": "For every literal 41-power dimension algebraic eigenvalue products have constant exponents, so the exact stationary quartets are precisely paired (rank 2N\u00b2\u2212N) and fixed-dimension infinite Ces\u00e0ro powers fill the full projective phase torus. No finite-time approach, near-gap control, original-start sign or Sine\u2082 limit follows. Independent 2026-12-27 review: Exact fixed-N native projective phase independence, no quantitative rate; inherited TRACE826."
+  },
+  {
+    "id": "BGS-TRACE-1056",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_algebraic_pin_parametric_transversality.md",
+    "sha256": "c0df9ee3248e727555b519b72b44b174f6eb597b763823c353d27aae7653c4f1",
+    "boundary": "For the native odd N with 7 not dividing N, all instantaneous eigenphase velocities at every nonzero real algebraic coupling parameter t are pairwise distinct. An algebraic resultant/discriminant eliminant is nonidentically zero by existing FM-008 principal-minor imaginary-time eigenvalue asymptotics and derivative convergence; Lindemann-Weierstrass gives the exact pin. Fixed-N local transversality and speed-weighted coarea follow, with no uniform minimum velocity or microscopic gap separation; the earlier simplicity theorem is not a new claim. Independent 2026-12-27 review: Algebraic-pin instantaneous eigenphase velocity distinctness exact, \u03b7_N unknown."
+  },
+  {
+    "id": "BGS-TRACE-1062",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_krylov_rank_one_opening_energy_equivalence.md",
+    "sha256": "61a0a1d0c1fec2e4b82d6ff18e02756cc315d2a2d202d8abe2b03a7ec7a8e812",
+    "boundary": "For the actual native map, a rank-r coordinate opening and its rank-rk Krylov exterior (k proportional to log N) have microscopic positive resonance densities at fixed a differing uniformly by O_a(r k^2 epsilon+rk/N)=o(1), under native short moment bounds. Exact noncommuting accretive resolvent block factoring and deep companion block prove absolute o(1) complete smooth weighted-band and Poisson-square energy differences without assuming bounded energies; unnormalized harmonic microscopic arc difference is also o(1). On actual U, r<=N^(1/4-delta) is allowed with k adjusted; for weak-rail cut r<=C N^(1/6). Fixed-r closed/open full Schur correction is only O(r), not o(1), and actual exterior angular concentration is open. Independent 2026-12-27 review: Complete microscopic band and harmonic-mass equivalence of open/Krylov energy o(1), closed/open only O(r)."
+  },
+  {
+    "id": "BGS-TRACE-1089",
+    "state": "proved",
+    "source": "mathematics/fixed-map/exact_native_pell_lift_barrier_and_intertwiner.md",
+    "sha256": "13e019f864bb71b93ccf380b09735b3b641ced5deb465b919772290de5f256a1",
+    "boundary": "A nonnative near-identity eigenphase relabeling on the actual eigenbasis preserves the complete native U^T, all integer rare powers, determinant and projective phase independence, but has canonical Heisenberg energy at least cL for L=41^d diverging slowly. Deterministic rounding preserves q_1..q_H to O(H^2 L^2/N^2), while exact q_1 plus exact U^T locks the phase lifts by algebraic linear independence. Exact native intertwiner also locks them. No bound on the actual unmarked spectrum. Independent 2026-12-27 review: Nonnative Pell root relabeling preserves exact U^T and approximate short prefixes; not actual generator."
+  },
+  {
+    "id": "BGS-TRACE-1115",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_two_site_full_cyclicity_no_pure_color.md",
+    "sha256": "802775d9f21d4b92e83917d5422ec264c197bfe4c8158826a4bc85fbfd291661",
+    "boundary": "For odd N>=3 with gcd(N,35)=1 and any nonzero real algebraic t, either first two physical sites of the original Jacobi path after the true zero bond has full N-rank observability and reachability for every N distinct signed integer clocks of U_N(t). At the literal tower no actual eigenstate can be exactly a single position residue or fixed-depth commuting Weyl color (where defined), and complementary openings containing either site have all resonance eigenvalues strictly inside the unit disk. Exact finite statement only; no uniform lower mass, effective determinant, resonance width, Pell return or BGS. Independent 2026-12-27 review: Exact two adjacent native site cyclicity in arbitrary integer clocks under gcd(N,35)=1, finite p-adic flag determinant; no historical verifier."
+  },
+  {
+    "id": "BGS-TRACE-1249",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_exact_quantum_modulus_pressure_zero_bloch_transfer.md",
+    "sha256": "c39fd18d33c8f76f8a95fe570a56a329e1ada907193feaace8a1323a2b3633b4",
+    "boundary": "For every sufficiently large fixed odd N at literal coupling, exact P(p_h)=0 and all-twist mean squared trace H2=1+O(exp(-cm)) uniformly by the scalar pressure theorem. Actual twist-adjoint transfer has simple scalar peripheral eigenvalue and a common spectral-radius gap on a fixed weaker Holder space. A separate fully untruncated zero-deck weighted nuclear ell^1 transfer contracts the nonscalar subspace uniformly, giving all-odd-dimension all-period positive trace directly. Uniform norm/resolvent prefactors and distinguished zero-twist readout at m~N remain unproved. Independent 2026-12-27 review: Exact modulus pressure zero and uniform Bloch-adjoint spectral radius, not norm; actual anisotropic kick support."
+  },
+  {
+    "id": "BGS-TRACE-1290",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_uniform_near_peripheral_holonomy_bounds_and_obstructions.md",
+    "sha256": "02ab96b101e432393373c0fd42b49faaa153877e418bb789b3508c0812906a9c",
+    "boundary": "Actual approximate simultaneous holonomy invariance, conditional all-Bloch criteria and smooth-Weyl upper barriers to small-winding gaps; uniform actual gap on exact nonzero-charge spaces and sparse-transversal unions. No quantitative joint gap on all near-charge clusters; no fixed-twist signed comparison. The actual primitive loop has uniform nonmonomiality in the U eigenbasis; uniform gap for the stationary repeated-label block and a lower bound 3/320 on mass outside a chosen repeated same-sign pair in arbitrary approximate joint eigenvectors. Full complementary near-cluster coercivity remains open. Independent 2026-12-27 review: Quantitative native holonomy criteria and small-winding obstructions, not full mixing."
+  },
+  {
+    "id": "BGS-TRACE-1298",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_all_fixed_degree_stationary_gap_and_independent_pair_clock_rigidity.md",
+    "sha256": "3f53eb4eb6812d67161d877c0df865b3c28acd81225930cb8d3e0193d012a925",
+    "boundary": "Actual inverse-logarithmic quantum norm gap on the entire exact stationary permutation complement for every fixed tensor degree, by coordinate interchange and complete Casimir. A single independently clocked same-sign pair or singleton is obstructed at uniform positive scale. For an independently clocked opposite-sign pair, collective holonomy defects imply quantitative norm pairing (with spectators); independently clocked subset intersections yield further exact lattice extraction and selected opposite-pair norm pairing. All statements retain explicit independent-clock hypotheses; no deduction of independent partial clocks or general coercivity from an arbitrary near total-charge cluster. Independent 2026-12-27 review: All fixed-degree stationary gap and independent-clock signed endpoint rigidity, not growing degree/full result."
+  },
+  {
+    "id": "BGS-TRACE-1309",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_finite_future_transfer_subcubic_singular_rank_and_algebraic_count.md",
+    "sha256": "3462398c3e300c0e05e7b19809c1e4302af2d6f45264ae43d0b069b2670c8c25",
+    "boundary": "For actual normalized finite-word predecessor transfer at logarithmic memory, every long power has singular rank at threshold s bounded by C N^(2k-alpha D_k) provided s sqrt(m)/log N tends to infinity, for polynomial long clocks. At degree two the rank is O(N^(3-10^-175)); arbitrary inverse-power low-rank approximation of Heisenberg powers and trace-norm O(N^(3-10^-175)) follow by fixed block product. Same bound for algebraic multiplicity of polynomial-near-unit eigenvalues, independently by Schur and Bessel. This controls the complete finite future transfer, not the distinguished zero twist or full unmarked canonical form factor. Independent 2026-12-27 review: Subcubic complete actual finite future singular and algebraic count, weighted coding assumptions."
+  },
+  {
+    "id": "BGS-TRACE-1380",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_quantitative_all_clock_energy_diagonal_arc_escape_logarithmic_marker_rate.md",
+    "sha256": "1eca89ce3d767e0482175bfea3e91184b44a3007bce978234a9a788b91bc4568",
+    "boundary": "For the literal generator the positive energy-bin majorant and short logarithmic Egorov plus actual classical mixing yield exponentially small normalized diagonal return mass up to c logN, and Fejer plus two-endpoint spectral Cauchy yields uniform all-start long-block normalized trace and squared Frobenius defect O(1/logN), without excluding critical rows. The complete compensated dephasing equivalence holds up to gamma <=(1-eta) loglogN/b (fixed eta>0) and uncompensated Abel log determinant improves with the same aggregate scale. This does not evaluate the original unmarked canonical statistic. Independent 2026-12-27 review: Logarithmic aggregate arc escape and actual temporal marker corridor only."
+  },
+  {
+    "id": "BGS-TRACE-1477",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_higher_moment_parameter_flow_pointwise_transfer.md",
+    "sha256": "a80b1aea78730be997adfc7fad960b4ad4ff45d653115595bcd8a034d1a8d16d",
+    "boundary": "For fixed finite smooth centered physical Hamiltonian directions at the literal map, every pair of parameters in |lambda|<=S_N/N^2, S_N=o(sqrt(log N)), admits eigenphase matching with all fixed unfolded p-moments O((S_N/sqrt(log N))^p) and uniform sub-Gaussian displacement tail C exp(-c log(N) r^2/S_N^2). Under an averaged local count q-moment bound for one q>2, the entire canonical energy and compact continuous pair tests have uniformly vanishing difference from any reference parameter average there, without assuming pointwise microscopic occupancy. The needed narrow-window average and q moment are not proved; no evaluation of the original statistic follows unconditionally. Novelty is high eigenphase moments and finite-q one-sided transfer, not the previously known scale for operator powers. Independent 2026-12-27 review: High-moment spectral-flow rigidity with conditional q>2 and missing average; no full pointwise result."
+  },
+  {
+    "id": "BGS-TRACE-1522",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_full_bloch_holonomy_group_prime_power_monodromy.md",
+    "sha256": "788dbd6bbe9370b7d6058b9ba7574cb4f9bd7414d9b7d49ad93a140dbfd2e275",
+    "boundary": "For a continuous unitary cocycle over a hyperbolic toral integer automorphism B, with consistent stable/unstable holonomies, irreducible homoclinic loop group, and full projective diagonal torus normalizer from the fixed-return phases, its torus-enlarged connected group has equal-size root blocks with sheet count b dividing gcd(N,|det(B-I)|). The continuous unordered block system extends along dense homoclinic local products to a covering; winding monodromy and equivariance give the divisor constraint. In the actual tower N=41^n, det(B-I)=-4 forces b=1 and SU(N) in the actual loop group. Isometric Hopf regularity gives only the Haar tensor peripheral at every fixed degree, and exact periodic coding yields exponential fixed-N compatible Bloch even and balanced mixed moment convergence at literal tau. A finite-loop effectively certifiable fixed-N gap threshold is available given fixed coding constants. No N-uniform gap, zero-twist conclusion or identification of new corrected root coefficients with old exact Bloch weights. Independent 2026-12-27 review: Actual SU(N) holonomy fixed-dimensional compatible Bloch moments and conditional finite certificate, no uniform N rate/zero twist."
+  },
+  {
+    "id": "BGS-TRACE-1548",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_quantitative_static_exterior_all_scales.md",
+    "sha256": "65659fb1b44cd3d911e8fab36ec77c24ae33537c00497814be9001f6af59c3d8",
+    "boundary": "For the literal 41-adic map, exact carrier-uniform exterior Cayley compression implies two-sided nonnegative count deficits bounded by rank N-1; radial Poisson difference normalized h/N is O(1/log N+h), compact Lipschitz local transfer O(1/log N+1/T), full signed transfer at clock T O(1/log N+log(2+T)/T), and exact nonstationary endpoint determinant factor with normalized discrepancy O(1/log N). No actual microscopic count cap, fixed sharp-endpoint o(N), discriminant value or signed limit is proved."
+  },
+  {
+    "id": "BGS-TRACE-1549",
+    "state": "proved",
+    "source": "mathematics/fixed-map/minimal_port_angular_averaging_paley_obstruction.md",
+    "sha256": "15e8deb2223baf4efa989ddfd724ff60497b09a106cc6148bc14d842890d4b76",
+    "boundary": "For arbitrary finite unitary and k coordinate ports, refresh k-1 phases independently and average the true spectral angle: the local Green determinant average is <=1 and microscopic projector determinant <=sin(x)^k; the number of refreshes is sharp universally. The independent two-port Haar formula is prior art (Graf-Vaghi); the correlated formula and a nonnative Paley simple-spectrum 41-adic family show all-pair Haar conditional means tending to zero, one-step transition gap and simplicity cannot bound the simultaneous deterministic pin. No literal tightness or spectral limit is asserted."
+  },
+  {
+    "id": "BGS-TRACE-1552",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_sharp_one_copy_joint_holonomy_gap_and_bridge_coercivity.md",
+    "sha256": "4150295aac97d87ffdf74b678f1ef20f1ca4f9eaac979f17dda6246924df76b7",
+    "boundary": "For any finite stationary Markov chain with unitary edge maps on complementary fibers, equal-endpoint equal-length conditional unitary bridge means define positive H_s; backward minorization gives squared nonnormal transfer norm <=1\u2212c times mean minimum bridge eigenvalue. Exact monotone amplification and operator approximation stability; on the preselected native finite-word representative transfer, N hbar/( (t+v) log N )\u2192\u221e suffices for compatible all-Bloch Heisenberg moments. The native quantitative hypothesis, higher tensor spectral gap and distinguished twist transfer remain open."
+  },
+  {
+    "id": "BGS-TRACE-1554",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_homoclinic_bridge_coupling_without_rare_path_loss.md",
+    "sha256": "1a7bc9e0142aa574d197d1f7fdf1c37597f9f56ee603ace6952dc09c13274b69",
+    "boundary": "True native same-endpoint bridge coupling eliminates rare path loss and yields a positive degree-one and degree-two adjoint-isotypic bridge gap at logarithmic clocks; small whole complement gap requires nonstationary leakage on central-date near-zero patches. Complementary higher irreducible bridge gap and pinned return remain open. General converse from long singular contraction to all-start bridge loss."
+  },
+  {
+    "id": "BGS-TRACE-1555",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_conditional_discriminant_dlr_resampling.md",
+    "sha256": "d694adb77b777a830148d736b6aa055428207a0cfb9eb96fe882ac0320571ee9",
+    "boundary": "Conditional on native D_N=O(N) and vanishing bounded circular determinant-resampling residual, finite electric energy and canonical beta=2 DLR uniqueness yield weak Sine-2 convergence. Discriminant cap controls local squared-count logarithmic moment, hence conditional weak Sine convergence implies full V_N\u21928/3. Neither discriminant cap nor residual proved for the native spectrum; uniqueness uses identified preprint theorem."
+  },
+  {
+    "id": "BGS-TRACE-1556",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_deterministic_coupling_angle_pin_criterion.md",
+    "sha256": "40c9ec54225285c6faf5fc8f4ea5bb62f734df94564e5793ebc37cfa844f3bf9",
+    "boundary": "Positive microscopic pin bounded if a two-port weighted dyadic coupling-angle rectangle budget, including relaxed exponent, is bounded. Exact common physical coupling corridor preserves the positive upper bound; does not show native level-set bound or signed limit."
+  },
+  {
+    "id": "BGS-TRACE-1557",
+    "state": "proved",
+    "source": "mathematics/fixed-map/static_exterior_flat_polynomial_clock_obstruction.md",
+    "sha256": "484fc9b51047f6ddc70d0d3faffb87843b580abe5004a47a2f78d707196db4a9",
+    "boundary": "Nonnative simple norm-close clock/cluster pair with identical flat eigenbasis and polynomial-clock stochastic mixing nevertheless has divergent versus vanishing canonical energy, with static determinant deficit; chirp comparator has distinct weaker high-clock scope. Does not preserve all-label Weyl decay or exact native pressure prefix."
+  },
+  {
+    "id": "BGS-TRACE-1558",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_pell_hard_void_marked_clock_aliases.md",
+    "sha256": "c6cebb7f84e2ef6b20c6b8755130ca890a134a8dd0567101c7fc4c22d4e55a5e",
+    "boundary": "Actual native short-clock Bessel bound for arbitrary spectral marks, algebraic linear independence of every nonzero power, nonzero hard-void Pell harmonics and separated folded jumps with exact variation and Cesaro energy. No lower bound at fixed harmonic or persistence; does not evaluate native canonical energy."
+  },
+  {
+    "id": "BGS-TRACE-1559",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_two_color_winding_panel_high_frame.md",
+    "sha256": "f4bf6feadf9885d189ccb66b490367627b227438133f6cb21154a142100ed45a",
+    "boundary": "True native same-endpoint whole bridge relative panel is uniformly approximated by actual integer holonomies at a common reference fibre. Positive high representation frame excess uses fourth-minus-second character; sufficient native bound remains unproved. Necessary panel size for strong trace criterion, and nonnative parity-Weyl rare gates prove one-design, one-color flatness and exact SU(N) generation are insufficient."
+  },
+  {
+    "id": "BGS-TRACE-1560",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md",
+    "sha256": "68d6fba4fc43e5c08ca6583c41ea674094c4e5c4d6cfa59f15152b32c4fb1f3c",
+    "boundary": "For native short kick-diagonal return input TRACE-1380, actual two-port weighted joint level-set budget O(N/log N), improved over O(N); same loss floor for both ports and deepest joint cell exclusion. Order-one bound, tightness, and signed evaluation remain open."
+  },
+  {
+    "id": "BGS-TRACE-1561",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_logarithmic_joint_return_budget_and_comparator.md",
+    "sha256": "68d6fba4fc43e5c08ca6583c41ea674094c4e5c4d6cfa59f15152b32c4fb1f3c",
+    "boundary": "Nonnative logarithmic-clock clustered construction matches coarse spectral escape, one-copy stochastic mixing, exact bounded common native kick generator and empirical sub-Gaussian flow upper bounds in every prescribed fixed finite family of physical directions; joint budget sharp O(N/log N). No actual metaplectic middle or quantitative native bound."
+  },
+  {
+    "id": "BGS-TRACE-1563",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_discriminant_clark_krylov_log_energy.md",
+    "sha256": "c900ded23e87435517d39f26e2026f2de9b9d6e7690ddd18cb97f68300f88954",
+    "boundary": "Exact cyclic rank-one resultant, coordinate and flat Floquet seed all-clock logarithmic energy transfer after logarithmic Krylov deletion; absolute negative Gram residual normalization plus o(1), no presumed bounded energy. Entropy-free flat spectral seed has critical-point opening, not coordinate geometry. Exact finite native n=33 lower deficit D/N>10.1 from TRACE832; no assertion of asymptotic upper bound."
+  },
+  {
+    "id": "BGS-TRACE-1567",
+    "state": "proved",
+    "source": "mathematics/fixed-map/native_two_port_transversality_and_slow_flow.md",
+    "sha256": "33b0894d621258eff9446f1e4514d44a86843cac5b921917dae23e6c00b9f2be",
+    "boundary": "Exact native joint phase Jacobian nonvanishing at algebraic carrier and positive algebraic radial scale, finite vertical angular degree and weighted slow-flow moment inequalities; bad joint determinant-weighted velocity mass o(N/logN). No dimension-free Jacobian lower bound, no full two-dimensional multiplicity estimate, and no order-one actual budget."
+  },
+  {
+    "id": "BGS-TRACE-428",
+    "state": "proved",
+    "source": "mathematics/fixed-map/physical_mesoscopic_phase_velocity_current.md",
+    "sha256": "ee5becb4827df9ebde58949d4d78377ba92d7bd8a74f801ac7ad92aba8f09156",
+    "boundary": "Native literal critical phase-family path localized in hard arcs wider than 1/log N, or with any nonnegative normalized log-degree trigonometric origin density down to Fej\u00e9r width 1/log N. Local Gaussian velocity moments and mean current cancellation; intensity and current in subsequential limits require retention at one marginal. No pathwise zero current, hard critical arc normalization or phase-spacing law. Lean verifies a finite weighted Cauchy inequality. Independent 2026-12-27 review: Hard arcs wider than inverse log and soft log-degree origins; expected current zero conditional on retained intensity."
+  },
+  {
+    "id": "BGS-TRACE-651",
+    "state": "proved",
+    "source": "mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md",
+    "sha256": "7ab2df10f0fb48c62e6a7b3bccc62af8a444598e3d1eebdec68851538e7d8947",
+    "boundary": "Original, zero-boundary-phase unitary for fixed literal coupling and odd dimensions. Powers of the dimension are saved in the complete trace beyond the absolute-pressure logarithmic prefix, non-effectively. This improves the coefficient, not the order, in the all-start Heisenberg-band bound; it does not yield pointwise Heisenberg-scale power or Sine\u2082. Independent 2026-12-27 review: Logarithmic raw pressure prefix via primary Leclerc estimate and actual periodic Gaussian data."
+  },
+  {
+    "id": "BGS-TRACE-795",
+    "state": "proved",
+    "source": "mathematics/fixed-map/physical_native_discriminant_band_criterion.md",
+    "sha256": "e9695e2b721ac76015792c1aa377d0450ad449be8cf590c4a75919d5b4c97780",
+    "boundary": "For any simple unitary spectrum, including the actual pinned odd simple subsequence, the unmasked canonical form factor satisfies V_N <= 1152 D_N/N, where D_N is the nonnegative logarithmic discriminant deficit from the clock. A physical D_N=O(N) would give an order-one cap; a strict limsup D_N/N<1/432 gives a strict upper gap from 8/3. The actual discriminant magnitude and the fixed-map limit remain open. Independent 2026-12-27 review: Sufficient discriminant deficit for full canonical band, actual estimate open."
+  },
+  {
+    "id": "BGS-TRACE-826",
+    "state": "proved",
+    "source": "mathematics/fixed-map/physical_native_41_late_clock_gaussian_plateau.md",
+    "sha256": "bc665ef7f507d20026532efe013138084088a60a170d8b29f0a6093b7a089ff3",
+    "boundary": "For the full original zero-character fixed map at N=41^n and tau=10^-80, the kick spectrum has no rationally collinear triples. For every fixed support bound, nontrivial multiplicative eigenphase relations are confined to boundedly many ranks for all sufficiently large n. Cesaro averaging over starts M at each fixed N before taking N to infinity gives the standard complex Gaussian law of Tr U^M/sqrt(N), jointly at distinct fixed lags, and the shifted canonical squared-tent form factor converges in probability to 8/3. No sparse-exception bound uniform in moment order, full projective torus claim, Heisenberg onset estimate, start-zero value, or microscopic Sine2 law is asserted. Independent 2026-12-27 review: Late-clock Gaussian and shifted plateau in actual 41 tower, stated Jacobi and algebraic guards."
+  },
+  {
+    "id": "BGS-TRACE-832",
+    "state": "proved",
+    "source": "mathematics/fixed-map/physical_native_41_n33_grouped_first_return.md",
+    "sha256": "2479baae7e7f5f82eec623452a313af296e57c6fd589313248af408c6e427d51",
+    "boundary": "Original fixed-strength zero-character N=41^33: the normalized demodulated real first return at T is strictly above .96415. Exact reduced Cartan-orbit grouping sharpens the two static energy-gauge bounds without changing the prior bridge or replacing any part of the full trace by a sector. No higher physical return or fixed-strength limit is established. Independent 2026-12-27 review: Grouped Cartan orbit bound for actual full first return N=41^33."
+  }
+]

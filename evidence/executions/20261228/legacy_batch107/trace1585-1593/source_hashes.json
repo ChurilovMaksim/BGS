@@ -1,0 +1,132 @@
+{
+  "base": "234f7e59f3ad25d9eda8c5337acd8b419a27fca3",
+  "source_hashes": {
+    "computations/verification/verify_circular_density_dense_finite.py": "b57d14512da74ca0a470adead7f50d8ce756967126499b32f9eac41307855145",
+    "computations/verification/verify_circular_green_phase_finite.py": "ded9e2acc71fab39c4fb78fd36a65366e808f5d6c9dd26f20a0ee8b94f3eccd0",
+    "computations/verification/verify_circular_green_phase_stability.py": "82ba47fe4da4cad66f28621f11ee8d947d590d9fd15ffde20ee50ce0dcffb594",
+    "computations/verification/verify_growing_native_exterior_sine.py": "97a9701484dd2cdcabfd3e5f1797b7949d5140a6920152f7a092e1c17893114c",
+    "evidence/research/circular_density_and_dense_native/README.md": "cbf6f99bee68b9085979f380f8b76fbdf2b8372c8e16e877854628927e09699f",
+    "evidence/research/complete_circular_green_phase/README.md": "fc42a61819d3a88b1c09f15994238ff4f7f541411c2d5aa302d343d3cf1061e7",
+    "formalization/Bgs/CircularDensitySelectionFinite.lean": "60de2a63cdf2aa9c66e6ac7dae59899b0abb7f3cb136df8dba1413c66c6a9636",
+    "formalization/Bgs/CircularGreenPhaseFinite.lean": "75148b2492ac062456cb74ab0b9e4bf599089e5bc74edd8e70c40c7910c058b9",
+    "formalization/Bgs/CompleteDenseSpinGuard.lean": "991edfd91b23ca79146f088d445150f4f4d6d433b49d29c14956b9d4359453a5",
+    "literature/external_dependencies.json": "8292a38d591d655178e28d457c59e5e1a2c9218df22658a6b12a00d47d0f0133",
+    "mathematics/fixed-map/circular_beta2_complete_green_phase_realization.md": "3b56b10fdb7da6ca3ded699c1d2a3260327333625cb3f872d535e9c0e53989bc",
+    "mathematics/fixed-map/circular_beta2_jensen_green_density_domination.md": "893cf7149861ed7a91500e8bf3af0977432d2e98958aa7e84f014268cad5357b",
+    "mathematics/fixed-map/circular_beta2_residual_vacuum_tilt_selection.md": "f250e9b3cfe3c9b1f0c79e91932fae7474c9f14843cc266ad1016746a8cafd71",
+    "mathematics/fixed-map/fixed_kick_uniform_trace_bound.md": "6617622fa390938539a9cd4e86fce35d8949a55a6ddb5d9bb22ff63fdc51497b",
+    "mathematics/fixed-map/native_circular_dlr_residual_transport_and_primitive_purification.md": "fb0f0ed80fc2956f5ed99f2bee3ca24c4f67f3280c60761cc1ef3c8335a195a6",
+    "mathematics/fixed-map/native_complete_dense_probe_response_trace_dust_spikes.md": "00e916917a2df744318e80a1f829372725e1105ecbe488084d9ee86d76a6de51",
+    "mathematics/fixed-map/native_conditional_discriminant_dlr_resampling.md": "d694adb77b777a830148d736b6aa055428207a0cfb9eb96fe882ac0320571ee9",
+    "mathematics/fixed-map/native_corrected_orbit_determinant_micro_matching.md": "efdf75507023795b8d4e228d61886d11f68bbbe91bd6c01c0f7844fbc7749170",
+    "mathematics/fixed-map/native_critical_unmasked_hard_box_negative_all_orders.md": "47c33957d1f1fb04034fa09f9d73095fabe22ccfa1755bad9c7cb2edb359989f",
+    "mathematics/fixed-map/native_cross_tower_action_charge_resonance_power_coupling.md": "9a0d50069872a8e7dd1763d1c60f58cb7065f55fc86bb5fef9109fe4f6f1c7c9",
+    "mathematics/fixed-map/native_dense_reference_free_energy_and_quartic_confinement.md": "07fb34e40d22b70ae5fca74167939dc2571e8357f783cc08cd2a3b58c3822c94",
+    "mathematics/fixed-map/native_exact_adaptive_area_mask_cancellation.md": "4a62b03e6c654ee30e9b70dd0844892d73dea7f025f7b878de9328890fce13c3",
+    "mathematics/fixed-map/native_exact_pure_primitive_zero_divisor_sharp_count.md": "5efba34f36e8ed1fe5875327ada6f12ad39e281c30d98cd63ba86a26bc00b01e",
+    "mathematics/fixed-map/native_growing_exterior_sine_resampling.md": "e12979f057a1e89dc49b3c75f3605bcfdd2d3e4444872816fb827fdcd5897424",
+    "mathematics/fixed-map/native_growing_gibbs_tv_quantization_sparse_refresh.md": "eaaae055c2520ec7a9bb511a17800921f601b4597c6d35776e9d85576efb776a",
+    "mathematics/fixed-map/native_primitive_orbit_wick_factorial_product.md": "86408d4ce28202e87d9fe53ef57a7eb98f0e8498064ca0bc3caa4f184f47d102",
+    "mathematics/fixed-map/native_smooth_high_cutoff_and_fixed_action_primitive_foil.md": "2c6fc32b7164e88bb3e2665b3e52208e0e39fccdf26dca9455b7b9cb146e3a57",
+    "mathematics/fixed-map/native_triangular_macroscopic_primitive_hardcore_deletion.md": "d21eae4783e752df2b25e2c409f3722b6af398a65617cd484765dae95fc28bd5",
+    "mathematics/fixed-map/native_unmarked_hard_box_physical_gibbs_endpoints.md": "1fb0d74728595392a326723c93295932d2da20c6fde6f4325c8f40799e80ed8c",
+    "mathematics/fixed-map/nonnative_exact_prefix_rare_gap_obstruction.md": "77dafaea60dd3d8aaa218048895357a2f562d5523077332e4d63cfea015b2740",
+    "mathematics/fixed-map/nonnative_hard_arc_circular_dlr_sharpness_exact_prefix.md": "c3013f83183a59f2060ec17ae2d5031756a2b59757d08447476894950979e75c",
+    "mathematics/fixed-map/nonnative_reflectionless_arc_independent_cells.md": "180d2d128ce5133df1e8f79f5472048ad7000d9a9d1cc8fe4a2ac118afe5e14f",
+    "mathematics/fixed-map/physical_native_corrected_prequantum_bridge.md": "04603021ce98b993302c9eefa7ae7907b41869e7eaf74c185ab8796190892bd1",
+    "mathematics/fixed-map/physical_native_raw_leclerc_pressure_prefix.md": "7ab2df10f0fb48c62e6a7b3bccc62af8a444598e3d1eebdec68851538e7d8947",
+    "mathematics/fixed-map/stationary_beta2_dlr_density_mixture_and_weak_transfer.md": "e13a3f476ea000696e290fdf8e042e5c10deaa85abd5d98beab1a098a4e2f6a8"
+  },
+  "claims": [
+    {
+      "id": "BGS-TRACE-1585",
+      "contract_sha256": "d5d4a488c8ddd17ef6ee7a473aea9e3e09c82602b052194a8299a49e9a18c449",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/circular_beta2_jensen_green_density_domination.md": "893cf7149861ed7a91500e8bf3af0977432d2e98958aa7e84f014268cad5357b"
+      },
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "scope": "conditional/comparator/selected native scope as registered; no raw BGS conclusion; dependency and provenance notes in review.md"
+    },
+    {
+      "id": "BGS-TRACE-1586",
+      "contract_sha256": "0374a84d2d1959302e419d3392a04992f7cb3c744c36c8fae545bc86e0f6b83d",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/native_growing_exterior_sine_resampling.md": "e12979f057a1e89dc49b3c75f3605bcfdd2d3e4444872816fb827fdcd5897424"
+      },
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "scope": "conditional/comparator/selected native scope as registered; no raw BGS conclusion; dependency and provenance notes in review.md"
+    },
+    {
+      "id": "BGS-TRACE-1587",
+      "contract_sha256": "06fa6b4380c8739441c6223197aff0fe276d13d21a4fda8ac25c797ae550c11a",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/native_growing_gibbs_tv_quantization_sparse_refresh.md": "eaaae055c2520ec7a9bb511a17800921f601b4597c6d35776e9d85576efb776a"
+      },
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "scope": "conditional/comparator/selected native scope as registered; no raw BGS conclusion; dependency and provenance notes in review.md"
+    },
+    {
+      "id": "BGS-TRACE-1588",
+      "contract_sha256": "d2ca1871e18c1ba129593bf998adb94372160a07357b485fa7e3f15efa7fc083",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/native_complete_dense_probe_response_trace_dust_spikes.md": "00e916917a2df744318e80a1f829372725e1105ecbe488084d9ee86d76a6de51"
+      },
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "scope": "conditional/comparator/selected native scope as registered; no raw BGS conclusion; dependency and provenance notes in review.md"
+    },
+    {
+      "id": "BGS-TRACE-1589",
+      "contract_sha256": "73ad8f27b453bf8af93b8c28024ee38f6e4f8ce5b828b2f648e58aa23e5f3464",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/native_unmarked_hard_box_physical_gibbs_endpoints.md": "1fb0d74728595392a326723c93295932d2da20c6fde6f4325c8f40799e80ed8c"
+      },
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "scope": "conditional/comparator/selected native scope as registered; no raw BGS conclusion; dependency and provenance notes in review.md"
+    },
+    {
+      "id": "BGS-TRACE-1590",
+      "contract_sha256": "7aafe6a9c9f9eebd87b435e16d6782f852f5199e5b0a64ed64f0523358053fc1",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/native_dense_reference_free_energy_and_quartic_confinement.md": "07fb34e40d22b70ae5fca74167939dc2571e8357f783cc08cd2a3b58c3822c94"
+      },
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "scope": "conditional/comparator/selected native scope as registered; no raw BGS conclusion; dependency and provenance notes in review.md"
+    },
+    {
+      "id": "BGS-TRACE-1591",
+      "contract_sha256": "95956151db10207dc1086bfce16bc890a6c7ea869a943e4c11c75abbf175400a",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/nonnative_hard_arc_circular_dlr_sharpness_exact_prefix.md": "c3013f83183a59f2060ec17ae2d5031756a2b59757d08447476894950979e75c"
+      },
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "scope": "conditional/comparator/selected native scope as registered; no raw BGS conclusion; dependency and provenance notes in review.md"
+    },
+    {
+      "id": "BGS-TRACE-1592",
+      "contract_sha256": "47ee39694f98db75ec1b1acb3610b26a996a73ff5f7d2d9851aae6d9a2709c80",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/nonnative_reflectionless_arc_independent_cells.md": "180d2d128ce5133df1e8f79f5472048ad7000d9a9d1cc8fe4a2ac118afe5e14f"
+      },
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "scope": "conditional/comparator/selected native scope as registered; no raw BGS conclusion; dependency and provenance notes in review.md"
+    },
+    {
+      "id": "BGS-TRACE-1593",
+      "contract_sha256": "af96e90dcd4093321a8e885031fff7480e02f88f4cfee55d686d2cd480323d00",
+      "direct_source_sha256": {
+        "mathematics/fixed-map/circular_beta2_complete_green_phase_realization.md": "3b56b10fdb7da6ca3ded699c1d2a3260327333625cb3f872d535e9c0e53989bc"
+      },
+      "registered_state": "proved",
+      "independent_analytic_review": "PASS_WITH_REGISTERED_SCOPE",
+      "scope": "conditional/comparator/selected native scope as registered; no raw BGS conclusion; dependency and provenance notes in review.md"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# TRACE173 guarded checkpoint 70/93
+70 intervals indices 0..69, 280/372 subcases freshly hardened and strictly redecided. New rows 65..69 all PASS. Clean pause before 70; driver exited with completed outputs preserved, no child or active lock observed upon 28 December 2026 recovery. Peak RSS for new rows 3.065 GiB; MemAvailable recovered ~6.8 GiB. Boundary pause for coordinated V0 allocation, not a numerical failure. Remaining 23 intervals pending; no full TRACE173 re-certification.

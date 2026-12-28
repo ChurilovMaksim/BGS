@@ -1,0 +1,2 @@
+# TRACE-173 cumulative reproduction checkpoint
+79/93 input intervals (316/372 cases) independently regenerated and exact scalar redecision passed under stated original computer-assisted hypotheses, including directed Arb and stated sparse binary64 bounds. 14 intervals remain. Global strict upper rho <= 0.9998197909970698, C <= 14296316.75616885. No full fresh verification or full Lean proof. Portable evidence with SHA manifest: evidence/executions/20261228/legacy_batch107/trace173-checkpoint79/.

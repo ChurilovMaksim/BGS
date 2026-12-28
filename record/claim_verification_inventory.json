@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "6f26521920a383789de426470c4935cce2065a57",
+  "source_blob_sha": "ed810cc928d20939df332687cdf89f00c8b7d6db",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -63150,10 +63150,12 @@
       "id": "BGS-TRACE-1553",
       "title": "Conditional marked multiplier DPP rigidity and sharp plateau stability",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For translation-invariant matrix Fourier-multiplier DPP of intensity one, bounded two-hit coefficient <=pi²/36 forces Sine2 via rank-one purification and sharp variance. Scalar entire post-Heisenberg plateau forces Sine2 with sharp L1<=sqrt(8J); marked pure projection without microscopic repulsion can match all plateau bands but have non-Sine weak law, also realized by deterministic finite arrays. No native multiplier-DPP structure or literal limit established; scalar curvature and displacement precedents explicitly credited.",
       "evidence": [
-        "evidence/research/native_bridge_dpp_rigidity/README.md"
+        "evidence/research/native_bridge_dpp_rigidity/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_bridge_dpp_finite.py"
@@ -63162,7 +63164,7 @@
         "formalization/Bgs/NativeBridgeDppFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63180,16 +63182,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1554",
       "title": "Native equal-length bridge comparison by measure-preserving homoclinic translation",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "True native same-endpoint bridge coupling eliminates rare path loss and yields a positive degree-one and degree-two adjoint-isotypic bridge gap at logarithmic clocks; small whole complement gap requires nonstationary leakage on central-date near-zero patches. Complementary higher irreducible bridge gap and pinned return remain open. General converse from long singular contraction to all-start bridge loss.",
       "evidence": [
-        "evidence/research/native_bridge_dlr_void/README.md"
+        "evidence/research/native_bridge_dlr_void/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_bridge_dlr_void_finite.py"
@@ -63198,7 +63203,7 @@
         "formalization/Bgs/NativeBridgeDlrVoidFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63216,16 +63221,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1555",
       "title": "Conditional DLR route via discriminant and bounded determinant resampling",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Conditional on native D_N=O(N) and vanishing bounded circular determinant-resampling residual, finite electric energy and canonical beta=2 DLR uniqueness yield weak Sine-2 convergence. Discriminant cap controls local squared-count logarithmic moment, hence conditional weak Sine convergence implies full V_N→8/3. Neither discriminant cap nor residual proved for the native spectrum; uniqueness uses identified preprint theorem.",
       "evidence": [
-        "evidence/research/native_bridge_dlr_void/README.md"
+        "evidence/research/native_bridge_dlr_void/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_bridge_dlr_void_finite.py"
@@ -63234,7 +63242,7 @@
         "formalization/Bgs/NativeBridgeDlrVoidFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63252,16 +63260,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1556",
       "title": "Deterministic coupling-angle criterion for the positive microscopic pin",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Positive microscopic pin bounded if a two-port weighted dyadic coupling-angle rectangle budget, including relaxed exponent, is bounded. Exact common physical coupling corridor preserves the positive upper bound; does not show native level-set bound or signed limit.",
       "evidence": [
-        "evidence/research/native_bridge_dlr_void/README.md"
+        "evidence/research/native_bridge_dlr_void/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_bridge_dlr_void_finite.py"
@@ -63270,7 +63281,7 @@
         "formalization/Bgs/NativeBridgeDlrVoidFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63288,16 +63299,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1557",
       "title": "Static exterior obstruction with flat eigenvectors and polynomial-clock mixing",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Nonnative simple norm-close clock/cluster pair with identical flat eigenbasis and polynomial-clock stochastic mixing nevertheless has divergent versus vanishing canonical energy, with static determinant deficit; chirp comparator has distinct weaker high-clock scope. Does not preserve all-label Weyl decay or exact native pressure prefix.",
       "evidence": [
-        "evidence/research/native_bridge_dlr_void/README.md"
+        "evidence/research/native_bridge_dlr_void/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_bridge_dlr_void_finite.py"
@@ -63306,7 +63320,7 @@
         "formalization/Bgs/NativeBridgeDlrVoidFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63324,16 +63338,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1558",
       "title": "Native marked clock sparsity and exact hard-void Pell harmonic jumps",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Actual native short-clock Bessel bound for arbitrary spectral marks, algebraic linear independence of every nonzero power, nonzero hard-void Pell harmonics and separated folded jumps with exact variation and Cesaro energy. No lower bound at fixed harmonic or persistence; does not evaluate native canonical energy.",
       "evidence": [
-        "evidence/research/native_bridge_dlr_void/README.md"
+        "evidence/research/native_bridge_dlr_void/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_bridge_dlr_void_finite.py"
@@ -63342,7 +63359,7 @@
         "formalization/Bgs/NativeBridgeDlrVoidFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63360,16 +63377,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1559",
       "title": "Exact native same-endpoint two-color winding panel and high-frame criterion",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "True native same-endpoint whole bridge relative panel is uniformly approximated by actual integer holonomies at a common reference fibre. Positive high representation frame excess uses fourth-minus-second character; sufficient native bound remains unproved. Necessary panel size for strong trace criterion, and nonnative parity-Weyl rare gates prove one-design, one-color flatness and exact SU(N) generation are insufficient.",
       "evidence": [
-        "evidence/research/native_two_color_log_budget/README.md"
+        "evidence/research/native_two_color_log_budget/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_two_color_log_budget_finite.py"
@@ -63378,7 +63398,7 @@
         "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63396,16 +63416,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1560",
       "title": "Native unconditional logarithmic improvement of the joint-return budget",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For native short kick-diagonal return input TRACE-1380, actual two-port weighted joint level-set budget O(N/log N), improved over O(N); same loss floor for both ports and deepest joint cell exclusion. Order-one bound, tightness, and signed evaluation remain open.",
       "evidence": [
-        "evidence/research/native_two_color_log_budget/README.md"
+        "evidence/research/native_two_color_log_budget/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_two_color_log_budget_finite.py"
@@ -63414,7 +63437,7 @@
         "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63432,16 +63455,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1561",
       "title": "Sharp logarithmic-clock nonnative comparator with all finite physical directional moments",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Nonnative logarithmic-clock clustered construction matches coarse spectral escape, one-copy stochastic mixing, exact bounded common native kick generator and empirical sub-Gaussian flow upper bounds in every prescribed fixed finite family of physical directions; joint budget sharp O(N/log N). No actual metaplectic middle or quantitative native bound.",
       "evidence": [
-        "evidence/research/native_two_color_log_budget/README.md"
+        "evidence/research/native_two_color_log_budget/README.md",
+        "record/audits/legacy_batch107_20261228/trace15531561.md",
+        "evidence/executions/20261228/legacy_batch107/trace1553-1561/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_two_color_log_budget_finite.py"
@@ -63450,7 +63476,7 @@
         "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63468,16 +63494,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1562",
       "title": "Fixed native generator and algebraic phase-independent obstruction to circular determinant resampling",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Nonnative family retains actual generator and exact determinant, all nonzero minors, full qualitative projective arithmetic and all-power linear independence, strong short mixing, vanishing normalized discriminant and near-clock flow throughout actual critical corridor. Explicit bounded circular determinant resampling residual stays positive. Not a literal BGS counterexample or an Egorov/pin trace theorem.",
       "evidence": [
-        "evidence/research/native_two_color_log_budget/README.md"
+        "evidence/research/native_two_color_log_budget/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_two_color_log_budget_finite.py"
@@ -63486,7 +63515,7 @@
         "formalization/Bgs/NativeTwoColorLogBudgetFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63504,16 +63533,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1563",
       "title": "Exact cyclic opening discriminant identity and actual full logarithmic Krylov energy transfer",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Exact cyclic rank-one resultant, coordinate and flat Floquet seed all-clock logarithmic energy transfer after logarithmic Krylov deletion; absolute negative Gram residual normalization plus o(1), no presumed bounded energy. Entropy-free flat spectral seed has critical-point opening, not coordinate geometry. Exact finite native n=33 lower deficit D/N>10.1 from TRACE832; no assertion of asymptotic upper bound.",
       "evidence": [
-        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
@@ -63522,7 +63554,7 @@
         "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63540,16 +63572,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1564",
       "title": "Clark mean entropy cancellation and pinned deficit obstruction",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Exact rank-one phase mean identity, cross/mutual-information cancellation and deep companion entropy removal. Nonnative Clark comparator with exact zero short moments and negligible mean but arbitrarily large pin; no transfer of mean to actual pin.",
       "evidence": [
-        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
@@ -63558,7 +63593,7 @@
         "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63576,16 +63611,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1565",
       "title": "Native short-loop flatness and polynomially many high-tensor short-bridge slow modes",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "True native bounded real-leaf base variation and rectangle curvature estimates, common reference across all terminal words, polynomially many high-sector bridge modes o(N^-1) on sufficiently short free logarithmic segments. Not a larger-clock gap obstruction or Heisenberg spectral asymptotic.",
       "evidence": [
-        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
@@ -63594,7 +63632,7 @@
         "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63612,16 +63650,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1566",
       "title": "Conditional polylogarithmic nuclear burn-in and quantitative high-frame clock converse",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Exact necessary strong-frame clock and quantitative conditional extension of TRACE1309 singular-rank proof to polylogarithmic blocks, Schatten nuclear bound and bridge/frame/trace converse. Rank cannot force an actual high gap and original positive-power alternative retained.",
       "evidence": [
-        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
@@ -63630,7 +63671,7 @@
         "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63648,16 +63689,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1567",
       "title": "Actual two-port algebraic transversality and determinant-weighted slow coupling flow",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Exact native joint phase Jacobian nonvanishing at algebraic carrier and positive algebraic radial scale, finite vertical angular degree and weighted slow-flow moment inequalities; bad joint determinant-weighted velocity mass o(N/logN). No dimension-free Jacobian lower bound, no full two-dimensional multiplicity estimate, and no order-one actual budget.",
       "evidence": [
-        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
@@ -63666,7 +63710,7 @@
         "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63684,16 +63728,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1568",
       "title": "Nonnative logarithmic-clock budget obstruction preserves all-label Weyl and Fejer moments",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Nonnative extension of sharp logarithmic clustered comparator matches all-label Weyl diagonal short-clock escape, ordinary trace-prefix suppression, full Fejer time-average matrix moments and actual generator with prescribed finite directions while relaxed budget diverges. Does not preserve exact metaplectic geometry, chronology, or native Egorov.",
       "evidence": [
-        "evidence/research/native_log_energy_short_bridge_port_flow/README.md"
+        "evidence/research/native_log_energy_short_bridge_port_flow/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_log_energy_short_bridge_port_flow_finite.py"
@@ -63702,7 +63749,7 @@
         "formalization/Bgs/NativeLogEnergyShortBridgePortFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63720,16 +63767,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1569",
       "title": "Single fixed logarithmic Abel width and bounded DLR imply weak Sine-2 and full canonical universality",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "General deterministic periodic spectra: a single fixed log-weighted Abel cap plus bounded canonical line or circular resampling invariance forces finite divergence-compatible process energy, stationary Sine-2 and whole canonical V_N→8/3 through local squared-count logarithmic uniform integrability. This is strictly weaker than full discriminant control; neither actual Abel cap nor residual proved. External Assiotis uniqueness as scoped in TRACE1555.",
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -63738,7 +63788,7 @@
         "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63756,16 +63806,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1570",
       "title": "Exact circle-smear cutoff equivalence and robust positive radial Bregman pair uniform integrability",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Exact circle-smear Fourier multiplier and mass-one Gamma domination yield equivalence of the stronger iterated Abel cutoff quota with smeared energy bound; one fixed width gives linear discrepancy and positive radial Bregman rank cost, hence local k² log(2+k) uniform integrability independent of near gaps. Simple rare-gap clock comparator separates full raw deficit. No native cap established.",
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15621570.md",
+        "evidence/executions/20261228/legacy_batch107/trace1562-1570/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -63774,7 +63827,7 @@
         "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63792,16 +63845,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1571",
       "title": "Square-root mean-displacement stability of bounded circular Gibbs resampling residual",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "General finite beta=2 circular determinant-resampling residual Hölder 1/2 under mean unfolded spectral displacement, via uniform count-independent projection DPP commutator variance; elementary 1/3 fallback, separate harmonic weak-tail bound. Actual critical coupling and original corrected determinant residual transfer; higher order #508 results explicitly conditional on unmerged inputs. Does not evaluate residual.",
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15711575.md",
+        "evidence/executions/20261228/legacy_batch107/trace1571-1575/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -63810,7 +63866,7 @@
         "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63828,16 +63884,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1572",
       "title": "Actual corrected primitive-orbit Gibbs reference purification and exact distinct-product decomposition",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Original first-corrected native primitive-orbit determinant reference: all repetitions, stable-denominator tails and pressure prefix removed from bounded reference Gibbs kernel with controlled error; same-orbit factorial covariance product exact and explicit. Remaining conditioned fully distinct product ratio unevaluated. Higher B4 version conditional on open #508, no unproved inherited claim promoted.",
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15711575.md",
+        "evidence/executions/20261228/legacy_batch107/trace1571-1575/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -63846,7 +63905,7 @@
         "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63864,16 +63923,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1573",
       "title": "Native unitary virial and vanishing rank-excess weighted crowding pressure",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For literal dimensionless wide common-coupling interval, exact eigenphase acceleration and positive collision cusp yield averaged generator-weighted microscopic cyclic-rank-excess pressure o(N) with explicit logarithmic rate. No unweighted microscopic count, pin transport, or O(1) bound.",
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15711575.md",
+        "evidence/executions/20261228/legacy_batch107/trace1571-1575/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -63882,7 +63944,7 @@
         "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63900,16 +63962,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1574",
       "title": "Rank-one phase-loop void obstruction and universal independent-phase factorial bounds",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Exact rank-one unitary full phase-loop monodromy and void lower bound, including inactive eigenspaces; independent static row phases give all order factorial count upper bounds, partial aperture conditional extension. Full-phase common-shift pathwise rigidity cannot create nonclock Sine law. No native random ensemble substituted.",
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15711575.md",
+        "evidence/executions/20261228/legacy_batch107/trace1571-1575/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -63918,7 +63983,7 @@
         "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63936,16 +64001,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1575",
       "title": "Classically expanding non-sine static random-phase unitary ensemble",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For a bounded-degree expander scattering Cayley matrix and independent uniform diagonal phases, uniform unistochastic singular gap does not enforce sine-2: Cauchy Hermitian pencil and depleted resolvent/trial-pair argument give a fixed small-window double-hit lower bound of order length² versus sine length⁴. Nonnative, not a counterexample to extra quantum-graph geometric assumptions.",
       "evidence": [
-        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md"
+        "evidence/research/robust_abel_dlr_and_phase_dynamics/README.md",
+        "record/audits/legacy_batch107_20261228/trace15711575.md",
+        "evidence/executions/20261228/legacy_batch107/trace1571-1575/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_robust_abel_dlr_phase_finite.py"
@@ -63954,7 +64022,7 @@
         "formalization/Bgs/RobustAbelDlrPhaseFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -63972,16 +64040,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1576",
       "title": "Stationary canonical beta-two DLR density-mixture classification and weak finite-spectrum criterion",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Literature-based general consequence: finite-intensity stationary canonical beta=2 DLR laws are mixtures of scaled Sine2 at their invariant densities, using KMD deterministic conditional OPE universality and Cotlar ergodic Hilbert transform. For deterministic periodic spectra, line residual alone yields such mixtures; circular residual plus fixed-then-large-window L1 density one yields pure Sine2 without log-Abel or full discriminant assumptions. No actual native residual/density estimate and no priority over prior beta=2 uniqueness claimed.",
       "evidence": [
-        "evidence/research/dlr_density_mixture_weak_transfer/README.md"
+        "evidence/research/dlr_density_mixture_weak_transfer/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_dlr_density_mixture_finite.py"
@@ -63990,7 +64061,7 @@
         "formalization/Bgs/DlrDensityMixtureFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64008,16 +64079,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1577",
       "title": "Canonical statistic of density mixtures and strict weakness of mesoscopic density criterion",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Under separate pair UI and recovered intensity one, exact canonical mixture limit integral w(t) E[min(M,t)] dt is at most 8/3, equality iff M≤5/4 almost surely. Nonnative strictness comparators separate density-only from logarithmic Abel and actual native short prefix; no actual native density or pair UI asserted.",
       "evidence": [
-        "evidence/research/dlr_density_mixture_weak_transfer/README.md"
+        "evidence/research/dlr_density_mixture_weak_transfer/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_dlr_density_mixture_finite.py"
@@ -64026,7 +64100,7 @@
         "formalization/Bgs/DlrDensityMixtureFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64044,16 +64118,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1578",
       "title": "Exact native-prefix preserving nonnative rare-gap obstruction",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Starts from actual simple native spectrum, preserves exact determinant and logarithmic short moments, fixed-width Abel energies additively and weak local laws while nonnative raw discriminant can be arbitrarily large. Does not preserve literal generator or establish native deficit.",
       "evidence": [
-        "evidence/research/native_bridge_clock_finite/README.md"
+        "evidence/research/native_bridge_clock_finite/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_bridge_clock_finite.py"
@@ -64062,7 +64139,7 @@
         "formalization/Bgs/NativeBridgeAndClockFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64080,16 +64157,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1579",
       "title": "Native block winding residue equidistribution and finite-holonomy obstruction",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Exact rectangular Markov winding panels and quantitative residue availability; selected finite macroscopic holonomy truncations cannot effect bare Weyl twirling. Genuine long quantum tails and high mixing remain open.",
       "evidence": [
-        "evidence/research/native_bridge_clock_finite/README.md"
+        "evidence/research/native_bridge_clock_finite/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_bridge_clock_finite.py"
@@ -64098,7 +64178,7 @@
         "formalization/Bgs/NativeBridgeAndClockFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64116,16 +64196,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1580",
       "title": "Exact modular innovation dephasing and native short bridge separation",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Exact independent internal physical Weyl gate realization of matched modular dephasing, with quantitative separation from actual short bridge even on zero difference block. No long bridge gap.",
       "evidence": [
-        "evidence/research/native_bridge_clock_finite/README.md"
+        "evidence/research/native_bridge_clock_finite/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_bridge_clock_finite.py"
@@ -64134,7 +64217,7 @@
         "formalization/Bgs/NativeBridgeAndClockFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64152,16 +64235,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1581",
       "title": "Conditional native compact-clock reduction of circular Gibbs resampling",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Under actual fixed-then-large relative L1 density condition, full bounded circular residual reduced to a compact middle-clock once-primitive kernel with tight relative product. Actual middle-clock residual and density remain open.",
       "evidence": [
-        "evidence/research/native_bridge_clock_finite/README.md"
+        "evidence/research/native_bridge_clock_finite/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_bridge_clock_finite.py"
@@ -64170,7 +64256,7 @@
         "formalization/Bgs/NativeBridgeAndClockFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64188,16 +64274,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1582",
       "title": "Native smooth cutoff, fixed-phase synthetic foil and genuine pair-marked sectors",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Unconditional smooth high-clock cutoff of actual exterior, synthetic fixed actions replacing full native phase labels and retaining actual positive multipliers, plus actual selected pair-marked leading terms. Synthetic feedback is not preserved, not a native counterexample; unmarked Gibbs residual not evaluated.",
       "evidence": [
-        "evidence/research/native_bridge_clock_finite/README.md"
+        "evidence/research/native_bridge_clock_finite/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_bridge_clock_finite.py"
@@ -64206,7 +64295,7 @@
         "formalization/Bgs/NativeBridgeAndClockFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64224,16 +64313,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1583",
       "title": "Native exactly balanced adaptive hard area-period masks",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Two genuine selected unweighted hard adaptive geometric sectors have opposite order-N canonical contributions yet exponential cancellation relative to full pair-marked primitive product. Does not exhaust all pairs or remove unmarked product.",
       "evidence": [
-        "evidence/research/native_bridge_clock_finite/README.md"
+        "evidence/research/native_bridge_clock_finite/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_bridge_clock_finite.py"
@@ -64242,7 +64334,7 @@
         "formalization/Bgs/NativeBridgeAndClockFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64260,16 +64352,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1584",
       "title": "Circular beta-two residual implies a density mixture and vacuum/Jensen selection",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "General circular bounded DLR residual C alone gives a stationary scaled Sine2 mixture via retained electric tilt, exclusion on positive material, and analytic shielding. No-vacuum or bounded microscopic square selects pure Sine2, not canonical unbounded statistic. Actual native C and selection hypothesis open.",
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15761584.md",
+        "evidence/executions/20261228/legacy_batch107/trace1576-1584/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py"
@@ -64278,7 +64373,7 @@
         "formalization/Bgs/CircularDensitySelectionFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64296,16 +64391,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1585",
       "title": "Green-potential domination of the circular Gibbs density mixture",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Exact Green-potential domination constrains positive-density law under circular residual; in particular no atoms at positive density other than one and quantitative log concentration. Does not claim sufficient conditions for realization or prove native C.",
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py"
@@ -64314,7 +64412,7 @@
         "formalization/Bgs/CircularDensitySelectionFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64332,16 +64430,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1586",
       "title": "Uniform native growing exterior Gibbs resampling Sine bulk and separated windows",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Actual true exterior/count mesoscopic circular beta-two reference with R_N grows faster than N/log N with R_N/N tending to zero has uniform central Sine2 and independent separated local windows by rigorous triangular-array KMD comparison. The actual unresampled law or growing residual not proved.",
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py",
@@ -64351,7 +64452,7 @@
         "formalization/Bgs/CircularDensitySelectionFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 2,
         "formalization": 1
       },
@@ -64369,16 +64470,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1587",
       "title": "Growing reference local total variation, quantization barrier and sparse-refresh derivative",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Reference local TV and separated fixed-window joint TV; true deterministic common-origin law has a non-polynomial-rate lower bound in the specified full local Wasserstein metric, not each fixed Laplace test. Sparse commuting finite-rank refresh has an evaluated volume-normalized derivative. No actual invariance under surgery.",
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py",
@@ -64388,7 +64492,7 @@
         "formalization/Bgs/CircularDensitySelectionFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 2,
         "formalization": 1
       },
@@ -64406,16 +64510,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1588",
       "title": "Complete dense unmarked opposite-charge probe, positive trace hierarchy and dust/spike classification",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Actual complete dense equal-clock opposite-charge exclusion resums exactly; positive fugacity coefficient hierarchy separates diffuse energy and macroscopic spikes and gives a two-fugacity equivalent criterion. Actual response and V limit not determined.",
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py"
@@ -64424,7 +64531,7 @@
         "formalization/Bgs/CompleteDenseSpinGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64442,16 +64549,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1589",
       "title": "Native W6 unmarked hard-box compensation and endpoint collapse",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Literal W6 selected hard-box partner graph exact once-counted exclusion with extensive compensation and endpoint concentration of the explicitly modified small-width Gibbs reference, not the original law; exhaustive same-clock opposite-charge graph subextensive in its stated domains.",
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py"
@@ -64460,7 +64570,7 @@
         "formalization/Bgs/CompleteDenseSpinGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64478,16 +64588,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1590",
       "title": "Actual integrated full dense deletion free energy and quartic confinement",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "For true bounded-count circular reference, complete dense-deleted relative partition loss has exact logarithmic power and uniform-origin tight remainder; if native band energy diverges, scaled mean and relative coordinates show Gaussian/quartic confinement. Only altered reference, not native divergence or a true residual estimate.",
       "evidence": [
-        "evidence/research/circular_density_and_dense_native/README.md"
+        "evidence/research/circular_density_and_dense_native/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_density_dense_finite.py"
@@ -64496,7 +64609,7 @@
         "formalization/Bgs/CompleteDenseSpinGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64514,16 +64627,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1591",
       "title": "Nonnative circular Gibbs sharpness under full native scalar prefix and subquadratic moments",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Constructs simple nonnative deterministic spectra satisfying circular (C), unit limiting intensity, all strictly subquadratic count moments, and actual exact short trace prefix/determinant/eigenbasis, yet nonpure mixture. No literal dynamics or BGS counterexample.",
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py"
@@ -64532,7 +64648,7 @@
         "formalization/Bgs/CircularGreenPhaseFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64550,16 +64666,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1592",
       "title": "Independent-cell reflectionless arc counterfamily for the circular residual",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Separate independent-cell nonnative construction realizing reflectionless conductor density with real circular residual, unit mean and bounded count moments below two. Not the literal map.",
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py"
@@ -64568,7 +64687,7 @@
         "formalization/Bgs/CircularGreenPhaseFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 1,
         "formalization": 1
       },
@@ -64586,16 +64705,19 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1593",
       "title": "Complete Green characterization and realization of abstract circular Gibbs weak phases",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
       "boundary": "Necessary and sufficient Green-potential domination for ALL abstract deterministic circular residual weak phases, via a self-contained centered analytic-disc approximation and transformed finite CUE plus deterministic selection. Converse nonnative; actual C open.",
       "evidence": [
-        "evidence/research/complete_circular_green_phase/README.md"
+        "evidence/research/complete_circular_green_phase/README.md",
+        "record/audits/legacy_batch107_20261228/trace15851593.md",
+        "evidence/executions/20261228/legacy_batch107/trace1585-1593/independent_exact.log"
       ],
       "verifiers": [
         "computations/verification/verify_circular_green_phase_finite.py",
@@ -64605,7 +64727,7 @@
         "formalization/Bgs/CircularGreenPhaseFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 1,
+        "evidence": 3,
         "verifiers": 2,
         "formalization": 1
       },
@@ -64623,7 +64745,8 @@
         "scoped_not_full_bgs",
         "partial_lean_finite_steps_only"
       ],
-      "risk_reassessment": "SCOPED_DECEMBER_REVIEW"
+      "risk_reassessment": "SCOPED_DECEMBER_REVIEW",
+      "spof_detail": "Independent scoped mathematical review and finite controls as applicable; existing Lean links not whole-theorem certification."
     },
     {
       "id": "BGS-TRACE-1594",
