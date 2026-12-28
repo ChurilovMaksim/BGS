@@ -1169,3 +1169,7 @@ import Bgs.NativeGeometricMultipulseHolonomyFinite
 import Bgs.NativeMultipulsePrefixConditionalDesignFinite
 import Bgs.NativeSharpWindingMomentLadderFinite
 import Bgs.NearFullCompatibleScalarLadderFinite
+
+import Bgs.NativeBalancedHolonomySparseExpansionFinite
+import Bgs.NativeGeneralSmallBandlimitedHyperbolicDesignsFinite
+import Bgs.NativePositivePairProjectiveAnchorFinite

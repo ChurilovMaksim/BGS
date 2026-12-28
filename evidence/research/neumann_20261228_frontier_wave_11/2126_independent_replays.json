@@ -1,0 +1,314 @@
+{
+  "claim": "BGS-TRACE-2126",
+  "result": "PASS",
+  "reviewer": "handoff_independent_integration",
+  "scope": "At the actual nonzero physical coupling, arbitrary scalar rephasings of the true unbalanced two-positive operators still leave a uniform contraction, including on a reusable clustered logarithmic sample. In the balanced channel every equal-rank pair of projections up to a fixed positive power of N loses a uniform fraction of mass. This is a genuine small-rank four-leg estimate, not a gap on all four-leg modes, not a full unitary two-design, and not an evaluation of the canonical form factor. The literal Fourier separation and projective gaps have quantitative small-coupling margins for the stated fixed model, not an effective physical dimension of onset.",
+  "math_proofs": [
+    {
+      "path": "mathematics/fixed-map/native_projective_two_positive_holonomy_gap_and_sparse_cluster_library.md",
+      "sha256": "62398fef975ca3dc2824774351bfc25433635557aa30af4e4660c80bcc3d3d9c"
+    },
+    {
+      "path": "mathematics/fixed-map/native_balanced_holonomy_polynomial_rank_small_set_expansion.md",
+      "sha256": "d9a99265c65c80137c633c1c1e861afb5c4a51cd4b4ad16d7e784b28ed1dce61"
+    },
+    {
+      "path": "mathematics/fixed-map/native_holonomy_literal_anchor_gap_margins.md",
+      "sha256": "cb5497b3264b476425fc715945423061d0de11e14f3f4bbc3fdc8a2de44ec055"
+    }
+  ],
+  "replays": [
+    {
+      "source": "computations/verification/verify_projective_positive_pair_holonomy.py",
+      "sha256": "a6710b5c68a1fa9f9be6adb85c81a3bc8ce8a9394eb3bbc982b52823a650e1dd",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"Hermitian_dilation_modulus_squared_lipschitz_dimension_free\": 84, \"actual_all_arbitrary_projective_phases_finite_native_gap_strict\": 1, \"all_exact_shift_certificates_in_32_neighborhood\": 1, \"annihilator_multiplicity_odd_and_even\": 52, \"antiunitary_seam_two_different_targets_and_transpose\": 28, \"complete_arbitrary_phased_positive_two_tensor_is_repeated_single_Weyl_sum\": 15, \"finite_torus_complete_anchor_annihilator_exactly_half_grid\": 51038, \"literal_41_arithmetic_doubled_Weyl_block_phase_and_shift_at_every_pair\": 1681, \"literal_all_generator_abs_coefficients_and_geometric_tail\": 1, \"literal_peak_and_all_nonzero_harmonic_magnitude_upper\": 1, \"literal_two_component_phase_margin_absolute_via_strong_lower_ratio\": 1, \"native_midpoint_difference_complete_bijection\": 1, \"negative_conjugating_the_second_leg_leaves_an_exact_invariant\": 5, \"positive_one_marginal_modulus_rectangular_ancilla_true_covariance\": 84, \"quantitative_literal_anchor_residual_at_every_test_translation_scaled_by_tau\": 16013, \"three_actual_anchors_generate_complete_integer_lattice\": 1, \"true_projective_bound_does_not_assume_phases_flat_or_constant\": 15}, \"literal_N41\": {\"bound_all_projective_phases\": \"1/sqrt(41)+4*10^5*tau < 4/25\", \"box\": \"Q_20\", \"distinct\": 1681, \"duhamel_error\": \"1/250000000000000000000000000000000000000000000000000000000000000000000000000\"}, \"scope\": \"Actual finite two-positive supremum upper bound and anchor response enclosures. HS/doubled Weyl/antiunitary and finite Fourier kernels; not a computation of the asymptotic gap or V.\", \"source_sha256\": {\"native_holonomy_literal_anchor_gap_margins.md\": \"cb5497b3264b476425fc715945423061d0de11e14f3f4bbc3fdc8a2de44ec055\", \"native_projective_two_positive_holonomy_gap_and_sparse_cluster_library.md\": \"62398fef975ca3dc2824774351bfc25433635557aa30af4e4660c80bcc3d3d9c\"}}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "33d75e83c6f93353fea3ddcdf14d69cd9e8299cbb427e4da2da27c97173984fb",
+          "output_bytes": 1832
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_two_positive_projective_holonomy_gap_independent.py",
+      "sha256": "473525ee4c7b56e27444a1df44687576462073e49322e765ceb728e0f103c2a8",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: exact literal antiunitary lattice guards 25 ; singular modulus/two-positive orientation 150 ; complete finite arbitrary-phase doubled Weyl blocks incl N=41 40\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "ca83883dabb86131a6b1a35ed2c47bf09419dcce5f486426504a06761f03b17f",
+          "output_bytes": 165
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_projective_two_positive_native_gap_independent.py",
+      "sha256": "6f00148e7011858c46c86789e649bc6335b64d7dfd6011c7d2ab691631782b99",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_literal_anchor_coefficient_lower_and_upper_margins\": 1, \"actual_odd_midpoint_shift_and_inverse\": 4200, \"arbitrary_or_adversarial_phase_full_two_positive_bare_block_bound\": 72, \"arbitrary_singular_matrix_left_modulus_Lipschitz\": 216, \"exact_Bezout_anchor_lattice_and_tau_over_3000_margin\": 1, \"literal_anchor_quantitative_gap_finite_phase_stress\": 244, \"literal_e2_projective_ratio_neither_sign\": 1, \"literal_finite_N41_projective_two_positive_upper_below_4_over_25\": 1, \"moving_base_antiunitary_composition_with_transpose_not_adjoint\": 216, \"necessary_actual_finite_nonzero_tau_Duhamel_and_bare_gap_margin\": 1, \"ordinary_half_two_positive_clock_doubled_exact_phase\": 4200, \"projective_antilinear_HS_defect_unitary_transport_invariance\": 216, \"scalar_center_defect_controls_arbitrary_singular_input_polar_reduction\": 15, \"two_positive_same_shift_preserves_difference\": 4200}, \"finite_actual_N41_radius\": 0.15617376188860607, \"scope\": \"Independent exact ordinary-half finite two-positive identities, arbitrary rank antiunitary transport, and rigorous nonzero-\\u03c4 Fourier/finite Duhamel margins; no balanced gap or pin extrapolation.\", \"sources\": [\"62398fef975ca3dc2824774351bfc25433635557aa30af4e4660c80bcc3d3d9c\", \"cb5497b3264b476425fc715945423061d0de11e14f3f4bbc3fdc8a2de44ec055\"]}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "1ee091e990e4dc9cce21b38ba806be7618b390209a17b2621d593e6a7436ce38",
+          "output_bytes": 1305
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativePositivePairProjectiveAnchorFinite.lean",
+      "sha256": "8e8b543d23b3fc8edc562a7736ae5ff92f7742caf838dfeff1c8d98e480dbaa1",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 206256,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "computations/verification/verify_balanced_holonomy_polynomial_rank_small_set.py",
+      "sha256": "9f752a9f87d2c7e26dc82935a3da9e6dbf1c75888f49593310cf4087372e8958",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\"checks\": {\"actual_N41_all_ranks_tight_upper_and_attained_bare_hold_fraction\": 41, \"both_physical_one_body_cutoffs_dimension_free_discarded_mean\": 75, \"deterministically_modulated_true_orbit_measure_reflection_mean_square_identity\": 260, \"direct_all_Weyl_matrices_positive_pair_twirl_over_nonproduct_source_target\": 12, \"exact_positive_Fejer_double_trace_not_entrywise_scalar_approximation\": 36, \"general_bipartite_opposite_spectra_coarea_and_nonexpansive_top_tail\": 52, \"genuine_finite_obstruction_if_extending_beyond_small_scale\": 1, \"literal_nonzero_tau_ALL_rank_cuts_at_N41_strictly_below_half\": 20, \"matrix_near_ball_rank_tariff_plus_dimension_free_far_tail\": 108, \"negative_identity_and_swap_balanced_exact_invariants_even_under_nontrivial_hops\": 6, \"negative_omitting_matrix_rank_tariff_disproved_by_orthogonal_projective_POVM\": 6, \"no_hidden_rank_factor_general_Schmidt_mass_top_k\": 390, \"positive_noncommuting_pair_trace_and_subnormalized_total\": 12, \"power_budget_near_cells_S_far_penalty_rank_uniform\": 1, \"small_Weyl_leg_error_paid_in_normalized_HS_independently_of_d\": 75, \"true_postselected_subnormalized_marginals_operator_order_after_other_leg_cut\": 150, \"unequal_sparse_cuts_include_one_empty_shore\": 5590}, \"scope\": \"Actual finite polynomial-rank mechanism with noneffective asymptotic onset; N=41 sector bound uses exact bare doubled Weyl + literal Duhamel error, not an asymptotic extrapolation. Balanced full gap/Heisenberg pin not evaluated.\", \"source_sha256\": \"d9a99265c65c80137c633c1c1e861afb5c4a51cd4b4ad16d7e784b28ed1dce61\", \"true_literal_smallset_N41\": {\"all_physical_rank_up_to_20\": \"strictly less than 1/2\", \"box\": \"Q_20\", \"rank_41_bare_witness_true_retention\": \">0.999\", \"sharp_bare_projective_subspace_holding_fraction\": \"d/41 for 1<=d<=41\", \"tested_ranks\": \"all 1 through 41\", \"true_two_sided_error_bound\": \"1/125000000000000000000000000000000000000000000000000000000000000000000000000\"}}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "2edb1ee61ae990f8c893cb26d8ff3fa88dc13f5a47546e9a0f35a9391b5fa166",
+          "output_bytes": 1922
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_polynomial_rank_balanced_smallset_independent.py",
+      "sha256": "4273862aece016593a2850a2bad52730857761ca969118bb7eaf9ad716414a39",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "PASS: independent density trim/marginal guards 72 ; matrix positive Fejer and normalized tails 27 ; exact unequal-rank and level-cut Schmidt mass tests 1977\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "a7ac0ba5554491aeb2776b31a3e6a8a5e86a730090a5288227131d7fcb547d04",
+          "output_bytes": 157
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "computations/verification/verify_independent_balanced_holonomy_small_rank_tubes.py",
+      "sha256": "1ee9a3911bf721bee11612d5d34d033a2314d7b3caa7f60dc4de317a86e6399f",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "contains_python_assert": false,
+      "stdout": "{\n  \"checks\": {\n    \"actual_discrete_positive_gaussian_frame_resolution\": 3,\n    \"actual_halfgrid_relation_for_quantitative_reflection\": 1,\n    \"arbitrary_source_target_purification_matching\": 9,\n    \"coarea_crossing_lower\": 105,\n    \"exact_literal_peak_and_anchor_amplitude_margins\": 1,\n    \"exact_positive_matrix_fejer_trace_identity\": 6,\n    \"far_kernel_normalized_total_square_mass_no_rank\": 18,\n    \"finite_uniform_reflection_margin_counterexample_search\": 900,\n    \"general_top_Schmidt_mass_budget\": 240,\n    \"joint_positive_marginal_discarded_mass\": 9,\n    \"matrix_measure_positive_and_mass_at_most_identity\": 6,\n    \"near_tube_trace_cap_pays_rank_once\": 18,\n    \"one_body_upper_eigenvalue_cut_price\": 18,\n    \"phase_ratio_distance_from_both_signs\": 1,\n    \"small_rank_coarea_and_energy_bound\": 120,\n    \"three_actual_anchor_generator_relation\": 1,\n    \"trace_product_positive_without_commuting_atoms\": 6,\n    \"trimmed_both_marginals_bounded_without_rank_loss\": 9,\n    \"variable_small_rank_flow_enlargement\": 105\n  },\n  \"scope\": \"Finite algebra and literal fixed first-response margins, not an actual high-rank gap\"\n}\n",
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "089aceff0d4def70c7088328a6a1bd0f09d66418c05f4e1b6ff6356f3d90b57e",
+          "output_bytes": 1125
+        },
+        {
+          "mode": "-O",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-1",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "env-2",
+          "status": "EARLY_REFUSAL",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ]
+    },
+    {
+      "source": "formalization/Bgs/NativeBalancedHolonomySparseExpansionFinite.lean",
+      "sha256": "235ec9f81597f22dec12c3ce2124eea8bb1d946d8c1e7d34fea1509138a09799",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "kernel": "PASS",
+      "scope": "Finite declarations only, not the underlying asymptotic or analytical argument.",
+      "olean_bytes": 161080,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

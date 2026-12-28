@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+All odd quantum dimensions and an open, data-dependent ball of perturbations of each fixed positive-expanding theta-compatible hyperbolic cat admit near-critical complete first-moment holonomy designs. The zero-potential benchmark is included. This is a generalization of the holonomy method, not an unmarked spectral limit. In the literal nonzero physical model a uniform two-positive-leg projective gap and polynomial-rank balanced small-set expansion are separate consequences, not a full balanced two-design. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Actual chronological holonomies form injective compatible codes of nearly full exponential entropy with accurate first-moment designs even after a later suffix is fixed. Separately, sharp and tapered actual winding observables obey local growing-order relative moment and tilted-tail bounds. The sharp law also holds with calibrated second energy on a true compatible code of nearly full exponential entropy. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Uniform ordinary winding boxes of the actual physical holonomies give a bounded-test covariance estimate and a full traceless Hilbert–Schmidt channel gap. A reusable logarithmic library of true loops yields independent products reconstructing the full signed canonical sum by a shared-pulse echo without evaluating it. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
@@ -1273,7 +1275,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2061 registered claims: 1990 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2063 registered claims: 1992 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1440,7 +1442,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1951 claims)
+### TRACE family (1953 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3395,5 +3397,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2122` | **PROVED** | Hilbert–Schmidt mixing and a logarithmic library of true near-critical winding loops |
 | `BGS-TRACE-2123` | **PROVED** | Chronological physical winding codes and first-moment design conditional on the suffix |
 | `BGS-TRACE-2124` | **PROVED** | Sharp and tapered growing scalar moments of actual windings and compatible returns |
+| `BGS-TRACE-2125` | **PROVED** | Near-critical first-moment holonomy designs for an open class of small band-limited hyperbolic torus perturbations |
+| `BGS-TRACE-2126` | **PROVED** | Phase-uniform two-positive holonomy contraction and polynomial-rank balanced expansion at the literal coupling |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
