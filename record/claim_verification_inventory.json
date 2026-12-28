@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "aaf89effaf3171bece3833adfd8a9f270a576645",
+  "source_blob_sha": "cd83baf9611825e58b53778562d45f92671b45b8",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -79936,6 +79936,359 @@
       "receipt_counts": {
         "evidence": 8,
         "verifiers": 5,
+        "formalization": 3
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2097",
+      "title": "Literal finite secular-color recurrence through level 33 and multi-lag color vectors",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "On the specified single finite level n=33 the true native two-bit return exceeds 0.3184, versus a sine upper bound below 0.290; the optional triple has its separate bounds. The multi-lag comparison uses eight bits for 5 through 31 and four for 32. Neither implies an infinite-subsequence separation.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_4/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/review-physical-intensity-and-multilag.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/native_n33_periodic_onsite_color_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/2097_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_multilag_fair_color_vector.py",
+        "computations/verification/verify_lit_gauge_outliers_and_order.py",
+        "computations/verification/verify_periodic_onsite_color_level33.py",
+        "computations/verification/verify_n33_periodic_onsite_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/MultilagOnsiteColorFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 4,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2098",
+      "title": "Strict spatial ordering of the literal signed force-hit intensity",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "The signed far microscopic force-hit intensity of the genuine discarded native sector is strictly ordered by circular distance at the fixed physical coupling. No individual sign rule, effective finite-size onset, or evaluation of the overall pin follows.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_4/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/independent_strict_spatial_order_force_intensity_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/review-physical-intensity-and-multilag.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/2098_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_literal_force_anisotropy_finite.py",
+        "computations/verification/verify_lit_gauge_outliers_and_order.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeForcePoissonAnisotropyFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 7,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2099",
+      "title": "Native high-force cancellation with one unread raw site and with all positions observed at logarithmic resolution",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "One unread raw site suffices on rotation-compatible records with a macroscopic force. A separate theorem controls the full logarithmically blurred position observation of the specified positive-density macroscopic-force words. Neither handles the unblurred whole pin or forces outside the stated sector.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_4/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/independent_one_unread_rotation_and_clean_badge_review.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/one_raw_site_ward_and_clean_badge_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/independent_global_blurred_ward_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/review-raw-ward-and-microswap.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/2099_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_full_record_ward_2099.py",
+        "computations/verification/verify_raw_ward_and_microswap_independent.py",
+        "computations/verification/verify_native_one_unread_and_five_residue.py",
+        "computations/verification/verify_independent_unread_periodic_companions.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeFullRecordWardFinite.lean",
+        "formalization/Bgs/NativeOneUnreadMicroscopicExchangeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 4,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2100",
+      "title": "Conditional compensation on genuine clean primitive occupations and five microscopic force residues",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "Signed positive and negative totals compensate for the specified true clean primitive classes. The one-unread occupation contrast and the five-residue geometric exchange compare particular records, not all paths in their force fibres or the full native scalar.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_4/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/independent_one_unread_rotation_and_clean_badge_review.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/one_raw_site_ward_and_clean_badge_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/independent_five_residue_primitive_pin_context_exchange_review.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/review-raw-ward-and-microswap.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/2100_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_one_unread_and_five_residue.py",
+        "computations/verification/verify_independent_unread_periodic_companions.py",
+        "computations/verification/verify_independent_five_residue_context_exchange.py",
+        "computations/verification/verify_raw_ward_and_microswap_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeOneUnreadMicroscopicExchangeFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 9,
+        "verifiers": 4,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2101",
+      "title": "Description length, innovations and coherent deletion in all-proper-period force tubes",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "The description-length statement concerns the specified short-code and distortion budgets. The period-tube estimates address complete folded tubes in the indicated regimes; they do not prove an unrestricted signed estimate or conditional counting statement on every clock.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_4/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/independent_all_period_tube_and_description_review.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/near_period_tolerance_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/2101_exact_typography_rebinding.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/2101_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_force_description_period_tubes.py",
+        "computations/verification/verify_independent_unread_periodic_companions.py",
+        "computations/verification/verify_near_period_union_scale.py",
+        "computations/verification/verify_fold_scale_and_weyl_cone_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/ForceDescriptionPeriodTubesFinite.lean",
+        "formalization/Bgs/NearPeriodScaleFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 4,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2102",
+      "title": "Finite odd unweighted peak inversion and exact trace-packet ambiguity for comparison spectra",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "The odd inverse applies to genuine finite simple lists; the instability and trace-packet examples are abstract comparison spectra. Agreement of the whole signed trace band to superpolynomial accuracy is not exact equality on that band or a native counterexample.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_4/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/odd_unweighted_crystal_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/review-cubic-trace-packet-comparator.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/2102_checker_release_guard.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/2102_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_odd_peak_crystal_instability_guarded.py",
+        "computations/verification/verify_unweighted_peak_crystal_independent.py",
+        "computations/verification/verify_cubic_trace_packet_and_calibration.py",
+        "computations/verification/verify_cubic_trace_packet_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/OddPeakCrystalFinite.lean",
+        "formalization/Bgs/ExactSecularCubicPacketFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 4,
+        "formalization": 2
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2103",
+      "title": "Closed-gauge low-rank perturbations and the signed occupation-amplitude analytic field",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "The Gaussian comparisons and analytic occupation-amplitude limits use one shared random closed gauge. Signed native coordinate words occur in the field, but its law does not identify the original deterministic zero-gauge pin.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_4/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/low_rank_signed_occupation_gaf_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/2103_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_low_rank_scatterers_and_signed_gaf.py",
+        "computations/verification/verify_two_closed_gauge_fields_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeSignedOccupationGafFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 6,
+        "verifiers": 2,
+        "formalization": 1
+      },
+      "methods": [
+        "analytic_proof",
+        "finite_control",
+        "independent_review",
+        "lean_formalization"
+      ],
+      "unevidenced": false,
+      "spof": "unformalized_analytic_chain",
+      "other_weaknesses": [
+        "scoped_not_full_bgs",
+        "partial_lean_finite_steps_only"
+      ],
+      "risk_reassessment": "SCOPED_REVIEW_20261228"
+    },
+    {
+      "id": "BGS-TRACE-2104",
+      "title": "Physical common-mark Gaussian analytic fields, sparse gauge anchors and the classical parameter metric",
+      "state": "proved",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "boundary": "The physical and multiparameter limits use the same common random marks. After removing the gauge cocycle, only common-phase invariant conclusions are retained, including the limiting analytic zero process in the stated normalized case. These are not deterministic unmarked eigenangle laws.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_4/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/physical_parameter_gaf_independent_inverse_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/closed_gauge_gaussian_and_zeros_independent_audit_v2.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/review-classical-gauge-multiparameter-field.md",
+        "evidence/research/neumann_20261228_frontier_wave_4/source_specific_gate_bindings.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/2104_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_physical_marked_gaussian_field.py",
+        "computations/verification/verify_physical_gaf_independent.py",
+        "computations/verification/verify_native_closed_gauge_parameter_field.py",
+        "computations/verification/verify_two_closed_gauge_fields_independent.py",
+        "computations/verification/verify_native_classical_gauge_multiparameter.py",
+        "computations/verification/verify_classical_gauge_metric_independent.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/NativeCommonMarkPerturbationFinite.lean",
+        "formalization/Bgs/NativeClosedGaugeParameterFieldFinite.lean",
+        "formalization/Bgs/NativeClassicalGaugeMetricFinite.lean"
+      ],
+      "receipt_counts": {
+        "evidence": 8,
+        "verifiers": 6,
         "formalization": 3
       },
       "methods": [

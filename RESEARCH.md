@@ -1,5 +1,7 @@
 # BGS research brief
 
+Eight reviewed rows preserve actual finite native color comparisons, sector-specific signed physical records, structural comparison examples and explicitly marked analytic fields. The finite n=33 native separation, selected signed totals and common-gauge fields do not evaluate the original unmarked asymptotic. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Eight scope-specific results connect true native signed force statistics, bounded finite spectral-flow readouts, computable sine color targets, curvature and inverse-cost bounds, and positive closed-history moving-line Poisson laws. The finite n=32 native bit separation and the positive marked closed-history limits are not an asymptotic result about the unmarked eigenangles. The original BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Nine scoped claims add native force Plancherel/window laws, primitive density and exchange compensation, coupled gauges, sparse and nonlinear position calendars, precise critical-clock excess, a peak-curvature involution and one-bit spectral readout. Native claims concern precisely their stated observables; comparison spectra, randomized marks and reference laws do not select the original unmarked process. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
