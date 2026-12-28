@@ -1,0 +1,257 @@
+{
+  "schema": "bgs-dirac-independent-reconciled-tree-receipt-v1",
+  "final_exact_tree": "d15968b3416cc4499884e9f527d9c34316db7864",
+  "base": "45456c7d38fde391bd4ab00c33084387f7f4439b",
+  "historical_main": "07345afd1d4d5aaf0ce7027748ce959f77780819",
+  "research_eighth_tree": "f0766b3024e6abc43117204d1d8c2035ff830906",
+  "main_file_count": 28120,
+  "research_file_count": 28798,
+  "final_file_count": 30962,
+  "main_paths_deleted": 0,
+  "research_paths_deleted": 0,
+  "current_main_claim_changes_retained": 204,
+  "research_claim_changes_retained": 159,
+  "both_source_changes_exact": [],
+  "total_claim_union": 1976,
+  "registered_statuses": {
+    "open": 42,
+    "proved": 1905,
+    "conditional": 24,
+    "verification-pending": 4,
+    "refuted": 1
+  },
+  "external_records": 139,
+  "protected_historical_main_changes_exact_in_place": 2152,
+  "protected_historical_main_changes_exact_in_dated_archive": 1,
+  "protected_research_changes_exact_in_place": 2191,
+  "old_active_index_snapshot_sha256": "a503ee73134e5fc8197f2d22dcacbf5b5756b929e405839c4eb719b611238576",
+  "old_active_index_snapshot_repo_path": "record/audits/20261228_historical_merge_07345afd_f0766b30/legacy_review_source_snapshots_07345afd.json",
+  "current_active_index_sha256": "f01e03b75c33df16ef07da7d3eddd3832a07aeaae5a0c1fbc809f3f95f320575",
+  "exact_old_live_rows": 1817,
+  "targeted_direct_hash_changes": [
+    "BGS-CAYLEY-005",
+    "BGS-FORMAL-001",
+    "BGS-INFO-001",
+    "BGS-RES-003",
+    "BGS-TRACE-005"
+  ],
+  "external_new_source": {
+    "tree": "d15968b3416cc4499884e9f527d9c34316db7864",
+    "source_id": "EXT-TIKHOMIROV-2018-COVARIANCE",
+    "contract_records": 139,
+    "new_record_nonimpact_fields_identical": true,
+    "six_separately_reviewed_source_records_exact": true,
+    "new_source_direct": [
+      "BGS-TRACE-2035"
+    ],
+    "new_source_transitive": [
+      "BGS-TRACE-2039"
+    ]
+  },
+  "scoped_local_verdict": "PASS",
+  "not_covered_by_this_receipt": [
+    "full integrated CI on an actual PR head/base",
+    "full Lake build on this integrated tree",
+    "complete manuscript/PDF build",
+    "merge or external referee judgment"
+  ],
+  "test_evidence": {
+    "scoped command log": {
+      "file": "final-scoped-py313.log",
+      "sha256": "195e4d8113ed1aa46f8e739ea1238c389caf84f46d48657a615c613e2d0af218",
+      "published_sanitized_sha256": "195e4d8113ed1aa46f8e739ea1238c389caf84f46d48657a615c613e2d0af218"
+    },
+    "archive identity and compile": {
+      "file": "final-frozen-py313.log",
+      "sha256": "1de114d3989e2544eb12fbaf15c3a3bcca119f42c06e6569fdc86218385d30ce",
+      "published_sanitized_sha256": "1de114d3989e2544eb12fbaf15c3a3bcca119f42c06e6569fdc86218385d30ce"
+    },
+    "adversarial freshness": {
+      "file": "final-guard-mutation.log",
+      "sha256": "67f25fd0312106b9c61fd3ffbd695fc6e96d3392c5ec5ba8d51395f55ce18554",
+      "published_sanitized_sha256": "67f25fd0312106b9c61fd3ffbd695fc6e96d3392c5ec5ba8d51395f55ce18554"
+    },
+    "strict import independent object store": {
+      "file": "final-transport.log",
+      "sha256": "e84a6f5c3a11bc8d1dda7ac78897ea925c940c99b47277d9ca6f9becef563739",
+      "published_sanitized_sha256": "e84a6f5c3a11bc8d1dda7ac78897ea925c940c99b47277d9ca6f9becef563739"
+    },
+    "first resolver": {
+      "file": "receipt.json",
+      "sha256": "ba97c623983016eca4f84a8128f0a95efa10269661146ebbf6f5b12188e426a0",
+      "published_sanitized_sha256": "ba97c623983016eca4f84a8128f0a95efa10269661146ebbf6f5b12188e426a0"
+    },
+    "specific five-field rereview": {
+      "file": "focused-review-receipt.json",
+      "sha256": "160bb840fdafbc7ca230a6f273799519c9896c1a2719a54443a52cd4a5c6dff3",
+      "published_sanitized_sha256": "160bb840fdafbc7ca230a6f273799519c9896c1a2719a54443a52cd4a5c6dff3"
+    },
+    "specific primary covariance admission": {
+      "file": "epoch-receipt.json",
+      "sha256": "07b0a6ad4b48c1097629426e5d103f1bb14be9382e5c846e2b6fe89696be9a8c",
+      "published_sanitized_sha256": "07b0a6ad4b48c1097629426e5d103f1bb14be9382e5c846e2b6fe89696be9a8c"
+    },
+    "direct and transitive source impact": {
+      "file": "final-retained-source-check.json",
+      "sha256": "9f78fd73dd2d767690f235f8a09676d5c50bfa14aea85e28428186eea5a4c48d",
+      "published_sanitized_sha256": "9f78fd73dd2d767690f235f8a09676d5c50bfa14aea85e28428186eea5a4c48d"
+    },
+    "offline pack provenance": {
+      "file": "final-pack.txt",
+      "sha256": "70b00a679478f50a2df21ac5d90eba0c1c26ee41ce91c94a1d5449f5c3e7597a",
+      "published_sanitized_sha256": "70b00a679478f50a2df21ac5d90eba0c1c26ee41ce91c94a1d5449f5c3e7597a"
+    }
+  },
+  "remote_plan": "remote upload plan (SHA256 in receipt; plan contained local staging paths, not published)",
+  "remote_plan_sha256": "736f18990eeb7c97197863b53b1a75942e9638fb56cd1d265bf6e396d8b00e8e",
+  "remote_snapshot_roots": {
+    "refs/heads/main": {
+      "commit": "07345afd1d4d5aaf0ce7027748ce959f77780819",
+      "tree": "b072b7441784c8262bc2859b36fedb8374f716fe"
+    },
+    "refs/pull/608/head": {
+      "commit": "889d5935b2d1ee8d2e0511029f0fe64c55e00789",
+      "tree": "ff5fc20fa7a0dc024010efaf8f30c06649d054a7"
+    },
+    "refs/pull/610/head": {
+      "commit": "d4f004032889776da4ed59bf6c348cf1854909f2",
+      "tree": "c0d165799f3477b025d2d369513e743061af41f8"
+    },
+    "refs/pull/611/head": {
+      "commit": "71936b9975e8ad0022d1c9bd520b57833175a042",
+      "tree": "bd16af8c35bc2284d5cb866a644c819807502ec7"
+    },
+    "refs/pull/612/head": {
+      "commit": "d89730c642f3387d80a928fe1e81ec6e831d9831",
+      "tree": "7c86eb3bc8685f28eedee1de372e931cd90e1267"
+    },
+    "refs/heads/research/dirac-eighth-wave-20261228": {
+      "commit": "19fbda0785ac713f466e06f7af8e985f119066b0",
+      "tree": "f0766b3024e6abc43117204d1d8c2035ff830906"
+    }
+  },
+  "upload_plan_stats": {
+    "modified": 38,
+    "novel_paths": 29,
+    "reuse_remote_paths": 2851,
+    "added": 2842,
+    "distinct_novel_blobs": 29,
+    "distinct_novel_bytes": 37607966,
+    "remote_subtrees_in_compact_plan": 3,
+    "full_elements": 2880,
+    "compact_elements": 759,
+    "direct_tree_objects_to_create": 20,
+    "direct_api_elements_total": 82,
+    "parallel_layers": 4,
+    "maximum_direct_elements_in_one_call": 15
+  },
+  "candidate_expected_parents_in_order": [
+    "07345afd1d4d5aaf0ce7027748ce959f77780819",
+    "19fbda0785ac713f466e06f7af8e985f119066b0"
+  ],
+  "candidate_second_parent_tree": "f0766b3024e6abc43117204d1d8c2035ff830906",
+  "direct_tree_group_layers": {
+    "1": [
+      [
+        ".github/workflows",
+        "faa890535e701cabacfa28ce31604f0a891b37b4"
+      ],
+      [
+        "computations/maintenance/tests",
+        "a94f9234092c24a39d03760b2bdf043b96207316"
+      ],
+      [
+        "computations/verification",
+        "e0b03e3f0c8feb9df411c6b1b9de8e12f09946f5"
+      ],
+      [
+        "docs",
+        "b199a259462bf7eeacef6ec30196c81c38ecb423"
+      ],
+      [
+        "evidence/source_metadata",
+        "a467647d7c52c8a7f07f5731e5a71551408aa57c"
+      ],
+      [
+        "formalization/Bgs",
+        "fef33a0a2624c29b3e3cd1dbc8de42afd2a8031b"
+      ],
+      [
+        "literature",
+        "034ae52de91a671e134209889df5c1b6e3a33e41"
+      ],
+      [
+        "manuscript/unified_sections",
+        "26a59ea552ba6370f5b8478192460fc5cce24e39"
+      ],
+      [
+        "mathematics/fixed-map",
+        "d3af90c0c4fa58b84088e8804dc07506c59d6883"
+      ],
+      [
+        "record/audits/20261228_historical_merge_07345afd_f0766b30",
+        "d36de5f6233a0e3a2efde4a364a1b347d3d77d84"
+      ]
+    ],
+    "2": [
+      [
+        ".github",
+        "be9ad3f7b1d60409ef3b8219da12236eacc47896"
+      ],
+      [
+        "computations/maintenance",
+        "bed8c96509aa8a3d121f2c8ac423a0d6dcab6d99"
+      ],
+      [
+        "evidence",
+        "da950d05f6efdce16f080d19da283935b466c453"
+      ],
+      [
+        "formalization",
+        "b06f52936c966af5e20a9c78a74ecebbbfc6083e"
+      ],
+      [
+        "manuscript",
+        "66dd39140801babf4d5631a378d9beb07c41a7ba"
+      ],
+      [
+        "mathematics",
+        "1067546cd3fd014ffa58e9253adfe635244f9440"
+      ],
+      [
+        "record/audits",
+        "7f82fa4a35bcb7d5d64c00b6eeebe5aebc65e98e"
+      ]
+    ],
+    "3": [
+      [
+        "computations",
+        "e6952b824b7bf1a0ba2b1a1872948d2882662e1f"
+      ],
+      [
+        "record",
+        "9eff1dc06bdff0214053473cff3ddc73230d710c"
+      ]
+    ],
+    "4": [
+      [
+        ".",
+        "d15968b3416cc4499884e9f527d9c34316db7864"
+      ]
+    ]
+  },
+  "verified_remote_commit": "1f308b3f2efad3c83e0d4849a020c4efd1d9c50a",
+  "verified_remote_pr": 614,
+  "root_independent_replay": {
+    "all_main_claim_rows_exact": 1817,
+    "main_revisions_exact": 204,
+    "research_additions_exact": 159,
+    "old_main_audit_archive_changes_in_place": 2152,
+    "original_live_index_archived_exact": true,
+    "research_audit_archive_changes_exact": 2191,
+    "all_paths_present": 30962,
+    "novel_blob_bytes_and_SHA_verified": 29,
+    "child_first_tree_objects_verified": 20,
+    "BGS_and_TRACE005": "open"
+  }
+}

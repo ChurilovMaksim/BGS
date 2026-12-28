@@ -1,0 +1,68 @@
+{
+  "base": "45456c7d38fde391bd4ab00c33084387f7f4439b",
+  "main": "07345afd1d4d5aaf0ce7027748ce959f77780819",
+  "tip": "f0766b3024e6abc43117204d1d8c2035ff830906",
+  "provisional": "7db3d030ae974bc6a1b7e1272d6cee86d15d1c63",
+  "candidate": "a810ccbce156073422a97efee91faa46ebe95ea5",
+  "main_changed": 2208,
+  "tip_changed": 2872,
+  "overlapping_paths": [
+    ".github/workflows/ci.yml",
+    "README.md",
+    "README.ru.md",
+    "RESULTS.md",
+    "computations/maintenance/verify_workspace.py",
+    "formalization/Bgs.lean",
+    "formalization/README.md",
+    "literature/metadata_audit.json",
+    "manuscript/README.md",
+    "manuscript/appendix_a_claim_index.tex",
+    "manuscript/appendix_c_scope_concordance.tex",
+    "manuscript/unified_sections/fixed_map_frontier.tex",
+    "record/claim_registry.md",
+    "record/claim_verification_inventory.json",
+    "record/claims.json",
+    "record/manuscript_coverage.json",
+    "record/scientific_dependencies.json",
+    "record/scientific_dependency_graph.md"
+  ],
+  "conflicts": [
+    ".github/workflows/ci.yml",
+    "RESULTS.md",
+    "formalization/Bgs.lean",
+    "formalization/README.md",
+    "literature/metadata_audit.json",
+    "manuscript/appendix_a_claim_index.tex",
+    "record/claim_verification_inventory.json",
+    "record/manuscript_coverage.json",
+    "record/scientific_dependencies.json",
+    "record/scientific_dependency_graph.md"
+  ],
+  "main_historical_protected_deltas": 2153,
+  "research_historical_protected_deltas": 2191,
+  "rows": 1976,
+  "status": {
+    "open": 42,
+    "proved": 1905,
+    "conditional": 24,
+    "verification-pending": 4,
+    "refuted": 1
+  },
+  "contracts": 139,
+  "new_paths": [
+    "evidence/source_metadata/registry_metadata_20261228_historical_merge_07345afd_f0766b30.json",
+    "evidence/source_metadata/registry_metadata_20261228_historical_merge_07345afd_f0766b30.sha256",
+    "record/audits/20261228_historical_merge_07345afd_f0766b30/cross_branch_metadata_review.md"
+  ],
+  "view_checks": [
+    "render_bibliography",
+    "render_claim_registry",
+    "render_errata",
+    "render_research_views",
+    "render_status",
+    "render_results",
+    "render_appendix_a",
+    "render_manuscript_scope"
+  ],
+  "no_remote_writes": true
+}
