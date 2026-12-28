@@ -1,5 +1,7 @@
 # BGS research brief
 
+Actual chronological holonomies form injective compatible codes of nearly full exponential entropy with accurate first-moment designs even after a later suffix is fixed. Separately, sharp and tapered actual winding observables obey local growing-order relative moment and tilted-tail bounds. The sharp law also holds with calibrated second energy on a true compatible code of nearly full exponential entropy. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Uniform ordinary winding boxes of the actual physical holonomies give a bounded-test covariance estimate and a full traceless Hilbert–Schmidt channel gap. A reusable logarithmic library of true loops yields independent products reconstructing the full signed canonical sum by a shared-pulse echo without evaluating it. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 The native spectral-gap statistic has an unavoidable two-sign contribution on a hypothetical plateau and a stable short-clock majorant obstruction. Separately, the full compatible trace energy is asymptotically uniform on near-critical localized twist rectangles. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.

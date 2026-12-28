@@ -1,0 +1,258 @@
+{
+  "sources": [
+    {
+      "claim": "BGS-TRACE-2123",
+      "proof": {
+        "path": "mathematics/fixed-map/native_geometric_multipulse_holonomy_coding_and_conditional_channel.md",
+        "sha256": "1d143f1f149823af39a39b68b18d1be70621e918ec65875c641c0127bfd50ceb"
+      },
+      "author": "primitive_force",
+      "author_numerical": {
+        "path": "computations/verification/verify_native_geometric_multipulse_holonomy.py",
+        "sha256": "6f43a01a653010a37629e78b6b64fe8cd53f08f72e9dd9ced45df27cff43ce60"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_actual_multipulse_coding_independent.py",
+          "sha256": "5997929daad6e767c94f74361736732afa400a025cf841672089ed46db5ea98e",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "computations/verification/verify_geometric_multipulse_coding_independent.py",
+          "sha256": "9f0a41992be982abb70a3bf425a24ade57a319617f325dde9ea0bc0db816ebb7",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_10/reviews/inverse/geometric_multipulse_holonomy_conditional_channel_independent_audit.md",
+          "sha256": "ff9513729a3895a626d8e8188b7bf8ff65aaf75baefb1fb433a909532476b030",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_10/reviews/audit/review-geometric-multipulse-coding.md",
+          "sha256": "dc647b5ce4d3c9ea474e520426c79adecce1be2965fa4e0f608ec15e90a796e9",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeGeometricMultipulseHolonomyFinite.lean",
+        "sha256": "04156b8309a4a2be1050b4d989c3d487ee43300398024aacf57bb8724f017cae"
+      },
+      "scope": "One actual winding approximates chronologically conjugated pulses; near-full log-cardinality and logarithmic HS error for the whole true compatible code, inverse-power error at wider spacings. Estimates concern one conjugation, not higher moments.",
+      "direct_scientific_rows": [
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1255",
+        "BGS-TRACE-1522",
+        "BGS-TRACE-2122"
+      ],
+      "same_row_original_sources": [],
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2123",
+      "proof": {
+        "path": "mathematics/fixed-map/native_geometric_multipulse_prefix_conditional_full_design.md",
+        "sha256": "a1ee16f7e2a623c550066cbdd981fbe6b9aea5d0fb47f66e7ffc9780013d0860"
+      },
+      "author": "primitive_force",
+      "author_numerical": {
+        "path": "computations/verification/verify_native_multipulse_prefix_conditional_design.py",
+        "sha256": "36eda13f3c5e4890ae778c3d0bc674673e64f1b7bb27833049337db81aa132c8"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_prefix_multipulse_conditional_design_independent.py",
+          "sha256": "d8a03d105f52b651d96dfc747348a8082948744daa93afb959472a26c83703c0",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "computations/verification/verify_prefix_and_sharp_code_companions_independent_release.py",
+          "sha256": "56451b8c6aa0bd5cc889b83e4a74d221ef95f1c9798a5ee22bd49c2f067428fa",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_10/reviews/inverse/multipulse_prefix_full_design_independent_audit.md",
+          "sha256": "fde8004a10d8675ca5b76501f066469433f7982fdf692f45a490c80925ab324d",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_10/reviews/audit/review-prefix-conditional-design.md",
+          "sha256": "7c3dc2d3f9311e38c439e2e5831659c6bffc9079db47176a928b6747b36f94b9",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeMultipulsePrefixConditionalDesignFinite.lean",
+        "sha256": "08066f611672798afdd95a169a05376c0220d7a2436210401195e8f478539273"
+      },
+      "scope": "Uniformly after fixing all suffix labels, the first logarithmically many randomly selected labels of the near-full compatible code approximate a complete first-moment channel. No second-moment design or individual physical pin value.",
+      "direct_scientific_rows": [
+        "BGS-TRACE-2122"
+      ],
+      "same_row_original_sources": [
+        {
+          "path": "mathematics/fixed-map/native_geometric_multipulse_holonomy_coding_and_conditional_channel.md",
+          "sha256": "1d143f1f149823af39a39b68b18d1be70621e918ec65875c641c0127bfd50ceb"
+        }
+      ],
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2124",
+      "proof": {
+        "path": "mathematics/fixed-map/native_sharp_winding_rectangle_scalar_moment_ladder_and_superquadratic_packing.md",
+        "sha256": "6b1d2c85f66e49deedc19b5398c23384b498343a503e745937c82c60ae71db43"
+      },
+      "author": "coherent_gap",
+      "author_numerical": {
+        "path": "computations/verification/verify_sharp_winding_local_moment_ladder.py",
+        "sha256": "462c23897812ae9fdff45ce2010bd99bd4ca2b5f8e185b6dabe0982b0e2214e1"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_sharp_winding_rectangle_ladder_independent.py",
+          "sha256": "e5b8ff18d8280ea4121de4c3552f13b41669f59d26c29ef78109c51efbb22717",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "computations/verification/verify_sharp_winding_rectangle_independent.py",
+          "sha256": "acc7a912af1844c253ea7b768bb01b37b308150d35f7ed559b75f8e0364fc3cc",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_10/reviews/inverse/sharp_winding_rectangle_moment_ladder_independent_audit.md",
+          "sha256": "5067a2f38533364185403191ee7a6da0a3d86c53801bcced8aa668cac6bce3c5",
+          "reviewer": "inverse_native"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_10/reviews/spectral/independent_sharp_winding_rectangle_scalar_ladder_audit.md",
+          "sha256": "d43a1a916970cae86250cd3aaecba665029624a7bcee00d3f896ebe79a055b74",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NativeSharpWindingMomentLadderFinite.lean",
+        "sha256": "4e5ca0b3f24d4c647807bc42a600fd226a06d697d34d38b83d965b29fec075de"
+      },
+      "scope": "Uniform equal-weight sharp rectangles, translated and untrimmed: true all-fibre scalar holonomies and compatible returns have an adjacent moment gain up to c log log N. At the near-critical scale, superquadratically many true loops have small pairwise trace overlap. This is packing, not linear independence.",
+      "direct_scientific_rows": [
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1255",
+        "BGS-TRACE-1297",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-2116",
+        "BGS-TRACE-2117",
+        "BGS-TRACE-2121"
+      ],
+      "same_row_original_sources": [],
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2124",
+      "proof": {
+        "path": "mathematics/fixed-map/physical_local_holonomy_winding_high_moment_ladder.md",
+        "sha256": "f6ebb98c3ced010c416a26c05b1a4e67351681dded08d28cd6fba6179833bd09"
+      },
+      "author": "inverse_native",
+      "author_numerical": {
+        "path": "computations/verification/verify_tapered_physical_winding_moments.py",
+        "sha256": "bba748ec267881287e5f6d2710b2bb2b3508fb945c35228cc0f95cd050ddf4b1"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_independent_tapered_winding_moments.py",
+          "sha256": "de7b83b4db156e916241a687a2dbd213b45c2ad64b4cc8b19e10cd8568ff0363",
+          "reviewer": "coherent_gap"
+        },
+        {
+          "path": "computations/verification/verify_taper_square_mass_and_middle_twists_independent.py",
+          "sha256": "127ee271bfb50257bbdd63c42db03f93eca15859f44cade76dd4669fe89a3577",
+          "reviewer": "handoff_independent_integration"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_10/reviews/coherent/independent_tapered_physical_winding_ladder_audit.md",
+          "sha256": "072c1f4d5108c39c34a0b856c07e0daff491b3e81a8efdc2fd83a40e34a02711",
+          "reviewer": "coherent_gap"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_10/reviews/handoff/independent_tapered_winding_ladder_source_audit.md",
+          "sha256": "9080fd88aa88b4c26d444cafd3e1c9a098355f43163e60add992305418f2b442",
+          "reviewer": "handoff_independent_integration"
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/LocalWindingTaperFinite.lean",
+        "sha256": "a365dcfb3dd07adefeb50d18e0bd6b36270ae13f89ce019a1fbfe9ae3cc4c84f"
+      },
+      "scope": "The exponentially tapered zero-fibre winding distribution calibrates its absolute second moment and has growing-order relative moment and tilted-tail gains for bounded terminal tests; finite truncation and the true near-zero subset application are for unitary terminal matrices. Independent of the sharp-box proof.",
+      "direct_scientific_rows": [
+        "BGS-TRACE-1253",
+        "BGS-TRACE-1255",
+        "BGS-TRACE-1308",
+        "BGS-TRACE-2116",
+        "BGS-TRACE-2117",
+        "BGS-TRACE-2121"
+      ],
+      "same_row_original_sources": [],
+      "external_identities_added": []
+    },
+    {
+      "claim": "BGS-TRACE-2124",
+      "proof": {
+        "path": "mathematics/fixed-map/physical_near_full_entropy_compatible_code_scalar_moment_ladder.md",
+        "sha256": "d6c163927f9e69a914b082784ab7945402fdd352441e50ac10545191d7ca69a3"
+      },
+      "author": "inverse_native",
+      "author_numerical": {
+        "path": "computations/verification/verify_near_full_actual_compatible_code_scalar_ladder.py",
+        "sha256": "d0b08d073955518e66566bf0e491f11f6f097a49e5e3ebad511f1ce25c4a4fe8"
+      },
+      "independent_numerical": [
+        {
+          "path": "computations/verification/verify_prefix_and_sharp_code_companions_independent_release.py",
+          "sha256": "56451b8c6aa0bd5cc889b83e4a74d221ef95f1c9798a5ee22bd49c2f067428fa",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "independent_reviews": [
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_10/reviews/audit/review-near-full-code-scalar-ladder.md",
+          "sha256": "15e430252b39d8dd592821967ef6cb4c88820ac4bd9b3ef3117719e85a2d041a",
+          "reviewer": "independent_frontier"
+        },
+        {
+          "path": "evidence/research/neumann_20261228_frontier_wave_10/reviews/primitive/independent_near_full_compatible_scalar_code_audit.md",
+          "sha256": "d7af36d257d9ba365c0171bc1dd78d51ea4c3494c3133cba10a22859855a239a",
+          "reviewer": "primitive_force"
+        }
+      ],
+      "scoped_finite_lean": {
+        "path": "formalization/Bgs/NearFullCompatibleScalarLadderFinite.lean",
+        "sha256": "a0fcd81b201f1162fc7e02c7081390923d35afbb538527be0f7df825a1ff7f0d"
+      },
+      "scope": "An injective compatible code of almost full exponential entropy has calibrated unnormalized scalar second energy, a relative local moment ladder and a true HS channel estimate. This uses the sharp box, not the tapered proof, and does not determine the all-zero label.",
+      "direct_scientific_rows": [
+        "BGS-TRACE-2120",
+        "BGS-TRACE-2122",
+        "BGS-TRACE-2123"
+      ],
+      "same_row_original_sources": [
+        {
+          "path": "mathematics/fixed-map/native_sharp_winding_rectangle_scalar_moment_ladder_and_superquadratic_packing.md",
+          "sha256": "6b1d2c85f66e49deedc19b5398c23384b498343a503e745937c82c60ae71db43"
+        }
+      ],
+      "external_identities_added": []
+    }
+  ],
+  "total_distinct_python": 13,
+  "total_distinct_lean": 5,
+  "proof_scope": "Exact finite kernels are not formalization of the asymptotic analytical statements."
+}

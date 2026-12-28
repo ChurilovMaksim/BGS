@@ -137270,3 +137270,405 @@ For every physical unitary \(Z\) this also gives \[
 \] by (normalized) HS Cauchy applied to the adjoint channel; no matrix-dimension factor is needed here. Use \(Z=U^m\) at the actual clocks. The bounded compactly supported weight has \(\sum_m|w(m/N)|=O(N)\), so (3) incurs only \(O(N\rho^k)\) total error. To meet all the displayed design and canonical tolerances it is sufficient to take \(k\ge(D+3)\log_2 N\) at fixed \(b_*\) and the successful logarithmic library, or any fixed integer \(k>(D+3)/\beta\) at polynomial inflation. No claim is made here that the resulting bounded echo expectation has the value needed for BGS/Sine2 at the literal pin.
 
 \endgroup
+% Complete frozen direct physical-source notes; membership in the registered claim is scoped in its signed evidence.
+\clearpage
+\begingroup
+\setlength{\emergencystretch}{5em}\sloppy
+\noindent The following complete sources concern one chronological physical winding, conditional mixing on true compatible subsets, and local scalar moment ladders for actual windings and returns. Neither the distribution on the distinguished zero label nor the value of the unmarked canonical statistic is determined.\par
+
+% BGS-TRACE-2123 source SHA256: 1d143f1f149823af39a39b68b18d1be70621e918ec65875c641c0127bfd50ceb
+\noindent\textbf{BGS-TRACE-2123.} \BgsSource{mathematics/fixed-map/native_geometric_multipulse_holonomy_coding_and_conditional_channel.md}{Maintained source.}\par
+\subsection{Chronological near-critical holonomy pulses as single actual compatible windings}
+
+Use the original literal physical map \(U=U_N\), \(\tau=10^{-80}\), \(N=41^n\), with exact dual Bloch bundle \(E_\xi\), base \(B=L^{-T}\), \(\lambda=3+2\sqrt2\), \(H=\log\lambda\), actual one-step transports \(V_\xi\), and physical fractional Weyls \(T_b:E_\xi\to E_{\xi+b}\) in TRACE1253. Write \(S_k(\xi),U_k(\xi)\) for its genuine stable and unstable homoclinic transports with respective unwrapped lifts \(s(k)=P_s^B k,\ u(k)=-P_u^B k=s(k)-k\). Both have the same target fibre, since \(k\in\mathbb Z^2\). The loop \(W_k(\xi)=S_k(\xi)^*U_k(\xi)\) is a unitary on \(E_\xi\); \(W_k=W_k(0)\). Put \(Q=\operatorname{Ad} U\). All statements below are about these actual unitaries and actual compatible twists. Independent choices of the \textbf{index labels} will be clearly specified; the original time evolution is not randomized.
+
+\textbf{Geometric factorization.} Let \(R\ge2\), \(k_i\in[-R,R]^2\cap\mathbb Z^2\), \(t_1<\cdots<t_s\) any signed integer dates with \(t_{i+1}-t_i\ge g\). Define the single winding \[
+             L=\sum_{i=1}^{s}B^{t_i} k_i,\qquad
+             Y=\prod_{i=1}^{s} (Q^{t_i}W_{k_i}),
+\] with smaller dates on the LEFT in this matrix product. If \(g\ge 2\log_\lambda R+C_0\) and \(g\ge1\), one has uniformly in the tuples and in the unbounded absolute dates \[
+ \|W_L-Y\|\le CsR^2(1+g)\lambda^{-g}.                                     \tag{1}
+\] This need not be small at maximal pulse count unless an additional spacing margin is paid.
+
+\textbf{Nonaccumulating conditional mixing.} Let the \(k_i\) be independent uniform choices from the full common ordinary square \(Q_R\), where \(R=\lfloor b_* N^{1+10^{-62}}\rfloor\) and \(b_*\) is the fixed inflation from d77a9a9c for which the genuine holonomy channel \(\Phi_R=\mathbb E_k\operatorname{Ad}W_k\) has traceless induced HS norm \(\rho\le1/8\). The actual single-winding loop distribution satisfies \[
+ \left\|\mathbb E_{k_1,\ldots,k_s}\operatorname{Ad}W_L-\Pi\right\|_{2\to2}
+              \le \rho^s+CR^2(1+g)\lambda^{-g},\qquad \Pi(X)=\operatorname{tr}_N(X) I.       \tag{2}
+\] Thus unlike (1), the channel error need NOT be multiplied by the number of pulses. It uses a conditional mean in the exact chronological construction, not a fictional independence of the resulting homoclinic matrices.
+
+\textbf{True compatible-return code of almost full exponential entropy.} Fix \(0<a<b<\infty\), \(aN\le m\le bN\), and any fixed \(D>0\). Use \[
+ g=\left\lceil2\log_\lambda R+(D+5)\log_\lambda\log(2N)+C_0\right\rceil,\quad
+ G=\left\lceil 2\log_\lambda R+(2D+10)\log_\lambda(2N)+C_1\right\rceil,
+\] \(s=1+\lfloor(m-G)/g\rfloor\), and \(t_i=(i-1)g\). Balance by \(j_0=\lfloor(t_1+t_s)/2\rfloor\), writing \(L_b=B^{-j_0}L\). Associate to each tuple the actual compatible twist \(\theta=-(B^m-I)^{-1}L_b\bmod1\), and the actual middle twist \(\xi=B^{\lfloor m/2\rfloor}\theta\bmod1\), using its small real representative described below. All tuples give \textbf{distinct} actual twists. Their number \(M\) satisfies \[
+ \log M=H m-O_{a,b,D}\left(\frac{m\log\log N}{\log N}+\log N\right).
+\] In the common true fractional-Weyl chart at the middle twists, the uniform return channel of this actual compatible subset obeys \[
+ \left\|\frac1M\sum_{\xi\ {\rm in\ code}}
+  \operatorname{Ad}(T_\xi^*V_{\xi,m}T_\xi)-\Pi\right\|_{2\to2}
+   \le \rho^s+C_D(\log N)^{-D}+O_D(N^{-D}).                                  \tag{3}
+\] The bound is on the physical matrix channel, not on all scalar trace moments at the precision obtained. A larger spacing \(g=\lceil 2\log_\lambda R+(2D+10)\log_\lambda(2N)+C_0\rceil\) gives a positive fixed exponential entropy fraction and instead error \(O_D(N^{-D})\) in (3); in this version (1) is also \(O_D(N^{-D})\) at \(s=O(N/\log N)\). For sufficiently large fixed \(D\) the ordinary Choi reshuffle tariffs of d77a9a9c then give a full first-moment trace-coordinate Gram and diamond approximation on that actual sparse compatible subset. No second-moment unitary design or higher tensor gap at growing degree is asserted, and \textbf{none} of these estimates bounds the distinguished zero-twist trace by \(o(N)\).
+
+\subsubsection{1. Mixed base increment for the actual holonomies}
+
+In the unwrapped true fractional chart put \(a(y)=T_{-By}V_yT_y\) on \(E_0\). TRACE1253 (2) identifies it with a translated native kick and the fixed metaplectic. Its finite Fourier symbol coefficients have \(p\)-th derivatives in any real base directions measurable with absolute sum \(O_p(N^{-p})\), since their phases are linear in \(By/N\); the finite support is fixed. Exact unitary Duhamel for \(\exp(iN\tau A_y)\) gives, uniformly in \emph{all} real lifts \(y\), \[
+ \|Da(y)\|\le C\tau,\qquad \|D^2a(y)\|\le C(\tau/N+\tau^2).                     \tag{4}
+\] The second bound is the sum of the direct differentiated generator term and the twice integrated product of two first derivative terms. The same holds for the fixed-chart inverse \(a_-(y)=T_{-B^{-1}y} V_y^{[-1]}T_y\) by the exact reverse formula (or \(a(B^{-1}y)^*\)). Constants include the fixed norm of \(B^{\pm1}\).
+
+Let \(A^{[j]}(y)=T_{-B^j y}V_y^{[j]}T_y\) for signed integer times, i.e.~the ordered product of the preceding fixed-chart matrices. The factors' intermediate fractional charts cancel exactly. For a finite stable comparison \(S_s^{[J]}(x)=V_{x+s}^{[J]*}T_{B^J s}V_x^{[J]}\), the exact Weyl product and symplectic covariance give \[
+ T_{-x}T_{-s} S_s^{[J]}(x)T_x=A^{[J]}(x+s)^* A^{[J]}(x).
+\] There is no lost scalar: the initial triple \(T_{-x}T_{-s}T_{x+s}\) and middle triple \(T_{-B^J(x+s)}T_{B^Js}T_{B^Jx}\) have opposite symplectic phases. The same identity holds for the unstable comparison with \(u\) and time \(-J\). Denote the limits of these relative maps by \(R_s(x)\) and \(R_u(x)\). The actual stable/unstable tail norm is at most \(C\tau |s|\lambda^{-J}\) or \(C\tau|u|\lambda^{-J}\) by TRACE1253 §2. For the actual loop the exact chart identity is \[
+ T_{-x}W_k(x)T_x=R_{s(k)}(x)^*
+                  \big(T_{-x}T_{-s(k)}T_{u(k)}T_x\big)R_{u(k)}(x).              \tag{5}
+\] The middle matrix is a scalar times the genuine zero-fibre \(T_{-k}\), and its scalar changes from its value at \(x=0\) by at most \(C|k||x|/N\). This checks the ordinary physical half-shift phase for the whole loop, including unwrapped integer labels.
+
+Suppose now that \(x\) is a small \textbf{real stable-line displacement} with \(|x|\le1/2\) in a fixed adapted norm. For the stable relative map, use the displayed finite-product identity and positive-time contraction of \(B^r x\) in (4), followed by the uniform tail. This gives \[
+ \|R_{s(k)}(x)-R_{s(k)}(0)\|\le C\tau |x|.
+\] For the unstable map use \(P_j(y)=A^{[-j]}(y)\), \(a_j(y)=a_-(B^{-j}y)\). In the relative product \(P_j(x+u)^*P_j(x)\) the next appended factor, on the right, is exactly \[
+ E_j(x)=P_j(x)^* G_j(x,u) P_j(x),\qquad
+ G_j(x,u)=a_j(x+u)^* a_j(x).
+\] Here \(B^{-j}u\) contracts and \(B^{-j}x\) expands. For fixed real \(d\), the derivative in \(y\) of \(a_-(y+d)^*a_-(y)\) is bounded by \(C(\tau^2+\tau/N)|d|\): the derivative at \(d=0\) is zero by unitarity, and the difference is bounded by the second derivative in (4) and the product of two first derivatives, using the fundamental theorem of calculus along \(d\). Thus \[
+ \begin{split}
+ \|G_j(x,u)-G_j(0,u)\|&\le C(\tau^2+\tau/N)|x||u|,\\
+ \|P_j(x)-P_j(0)\|&\le C\tau\lambda^j |x|,\qquad
+ \|G_j(0,u)-I\|\le C\tau\lambda^{-j}|u|.
+ \end{split}
+\] In conjugating \(G_j(0,u)\), first subtract its identity component, so the last two estimates multiply, rather than producing a large pure-base error. Therefore \(\|E_j(x)-E_j(0)\|\le C(\tau^2+\tau/N)|x||u|\) for each date. Compare the finite products by telescoping over \(0\le j<J\), and then use the two exact unstable tails, each \(\le C\tau|u|\lambda^{-J}\). Taking \(J=\lceil\log_\lambda(1/|x|)\rceil\) yields \[
+ \|R_u(x)-R_u(0)\|\le
+  C |x||u|(\tau+(\tau^2+\tau/N)(1+\log(1/|x|))).
+\] For \(x=0\) take the identity directly. Combining with (5), using \(0<\tau<1\) and \(|s(k)|+|u(k)|\le C|k|\), proves the uniform \emph{stable-line} base modulus \[
+ \|T_{-x}W_k(x)T_x-W_k\|
+ \le C(1+|k|)|x|(\tau+N^{-1})(1+\log(2/|x|)).                                 \tag{6}
+\] No differentiation of the nonlinear classical conjugacy, independent scalar gauge, or bound on the large absolute times of a boosted loop is required.
+
+\subsubsection{2. Exact descending chronology, and the conditional channel recursion}
+
+By exact covariance \(W_{B^t k}=Q^tW_k\), a simultaneous shift of all \(t_i\) simply conjugates both \(W_L\) and the proposed right side of (1). We may begin with \(t_1\ge g\). Put \(l_i=B^{t_i}k_i\), \(s_i=P_s^B l_i\), and \(\zeta_i=\sum_{j>i}s_j\) on the real stable line. Use the actual same-leaf composition of TRACE1253 §6/TRACE1522, which composes unstable transports in descending order of the \(t_i\) starting from zero. It gives \(U_L(0)=U_{l_1}(\zeta_1)\cdots U_{l_s}(\zeta_s)\), with physical intermediate fibres \(E_{\zeta_i}\), since the unstable real lift modulo integers equals \(s_i\). All these stable representatives are small. Transport back to \(E_0\) at each seam with \(T_{\zeta_i}\) and \(T_{\zeta_i+s_i}\). The normalized factor is exactly \(\widetilde U_i=\widetilde S_i\,\widetilde W_i\) where \[
+ \widetilde S_i=T_{-(\zeta_i+s_i)}S_{l_i}(\zeta_i)T_{\zeta_i},\qquad
+ \widetilde W_i=T_{-\zeta_i}W_{l_i}(\zeta_i)T_{\zeta_i}.
+\] All these intermediate fractional translations cancel in the entire product. Stable displacements are collinear, so their composition has no symplectic scalar; the actual stable comparison satisfies \(\|\widetilde S_i-I\|\le C\tau |s_i|\). The final normalized \(S_L(0)\) differs from identity by \(C\tau|\sum_i s_i|\le C\tau R\lambda^{-t_1}\) and \(W_L\) is the product of the \(\widetilde U_i\) followed by this final adjoint on the left.
+
+For each i let \(x_i=B^{-t_i}\zeta_i\) on the same real stable line. The gaps give \[
+ |x_i|\le CR\sum_{j>i}\lambda^{-(t_j-t_i)}
+                \le CR\lambda^{-g},\qquad |s_i|\le CR\lambda^{-t_i}.
+\] Exact fibre covariance of the actual loop gives \(\widetilde W_i=A^{[t_i]}(x_i)(T_{-x_i}W_{k_i}(x_i)T_{x_i}) A^{[t_i]}(x_i)^*\). The long product \(A^{[t_i]}(x_i)\) differs from \(U^{t_i}\) by at most \(C\tau |x_i|\), not a length times this number: its one-step comparison errors are summed along the actual geometrically contracting displacements of the real stable line. Apply (6) and \(|x|\log(2/|x|)\) monotone on \(0<|x|\le1/2\). With the above lower bound on \(g\), this proves \[
+ \|\widetilde U_i-Q^{t_i}W_{k_i}\|
+       \le C R^2(1+g)\lambda^{-g}=:\epsilon.                                   \tag{7}
+\] Crucially each \(\widetilde U_i\) depends on \(k_i\) and only the already chosen LATER indices \(k_j,j>i\). Neither its exact target-chart factor nor its error depends on unchosen earlier labels. Telescoping the complete products, then the small final stable correction, gives (1); undo the initial time shift by global covariance.
+
+For (2), given the later labels the fresh choice \(k_i\) is independent uniform in \(Q_R\). By (7), the conditional mean of \(\operatorname{Ad}\widetilde U_i\) differs in induced HS operator norm by at most \(2\epsilon\) from \(Q^{t_i}\Phi_R Q^{-t_i}\), whose traceless restriction norm is \(\rho\). Start from any normalized HS traceless \(X\) and write its exact random successive conjugations as \(X_s=\operatorname{Ad}\widetilde U_s(X)\), \(X_{i}=\operatorname{Ad}\widetilde U_i(X_{i+1})\) for earlier i. Every realization has norm one. Conditional expectation, followed by averaging over the later indices, therefore gives \[
+  \|\mathbb E X_i\|_2\le\rho\,\|\mathbb E X_{i+1}\|_2+2\epsilon .
+\] This is a norm bound on the vector mean, not on the mean vector norm (which is one). Iterating bounds the exact product's mean channel by \(\rho^s+2\epsilon/(1-\rho)\) on the whole traceless HS space. The final normalized stable correction costs at most \(C\tau R\lambda^{-t_1}\le C\epsilon\), even though it depends on all the choices; the global covariance shift preserves the norm. This proves (2). The same argument would apply in a balanced tensor representation whose pulse channel were independently known to contract its invariant complement, with error multiplied by its number of unitary tensor legs. We have supplied only the one-adjoint gap actually available from d77a9a9c; no high-rank premise is asserted.
+
+\subsubsection{3. Injection, actual compatible returns and the critical spacing budget}
+
+For two distinct code tuples let \(d_i\) be their integer differences, \(\|d_i\|_\infty\le2R\), and \(i_0\) the largest date with \(d_{i_0}\ne0\). The quadratic irrational adapted eigencomponents of a nonzero integer vector have product bounded below by \(c>0\), by their exact quadratic norm integer (up to a fixed factor). Hence \(|(d_{i_0})_u|\ge c'/R\). All earlier contributions to the unstable component of the integer winding difference total at most \(CR\lambda^{t_{i_0}-g}/(1-\lambda^{-g})\), strictly smaller than its last contribution if \(C_0\) in the gap is large. Thus the integer tuple map is injective, including the zero tuple. Balancing all windings by \(B^{-j_0}\) preserves injectivity and gives \(|L_b|\le CR\lambda^{(t_s-t_1)/2+1}\), using two geometric endpoint sums, not a bound s times the largest term.
+
+The shortest nonzero vector of the true winding period lattice \((B^m-I)\mathbb Z^2\) has magnitude at least \(c\lambda^{m/2}\) (again the quadratic irrational component-product lower bound as in TRACE1255 §4). The end guard \(m-(t_s-t_1)\ge G\) therefore makes every difference between two balanced windings strictly shorter than that shortest vector, so injection holds in the actual finite compatible twist group. The subsequent shift by \(B^{\lfloor m/2\rfloor}\) is a permutation of this group. Its small real representative has magnitude \(O(|L_b|\lambda^{-m/2})\) by the exact middle shift formula, valid for odd \(m\) up to an absolute factor \(\sqrt\lambda\); this tends to zero with the prescribed guard. No alternate winding alias is used.
+
+For these growing balanced windings we need the sharper \textbf{operator} form of the exact finite/infinite comparison in TRACE1253 §2. Its stable/unstable tails and closeness of finite and infinite real seam lifts contribute \(C\tau |L_b|\lambda^{-m/2}\) (integer half clocks cost fixed constants). The two restored target-fibre fractional Weyl identifications have identical net shift \(u_m-s\), and their scalar ratio has error \(C|L_b|^2\lambda^{-m}/N\), by the explicit Weyl-product calculation just before (6) there. Thus retaining this sharper second term instead of enlarging it gives \[
+ \|W_{L_b,m}-W_{L_b}\|
+ \le C\big(\tau |L_b|\lambda^{-m/2}
+                      +|L_b|^2\lambda^{-m}/N\big)=O_D(N^{-D})
+\] with the stated \(G\). This is an operator comparison in the common zero fibre, with all scalar phases retained. The exact finite midpoint identity TRACE1255 (7), with \(j=\lfloor m/2\rfloor\) and the remaining half length \(m-j\), gives \[
+           T_\xi^* V_{\xi,m}T_\xi=U^j W_{L_b,m}U^m U^{-j}.
+\] It follows from the same common physical middle fractional translation identity (4) of TRACE1253 for odd as well as even clocks. By exact covariance \(W_{L_b}=Q^{-j_0}W_L\); all other displayed matrices are the same fixed unitaries for every tuple. Thus the averaged actual return channel in these real charts is obtained from the averaged channel in (2) by fixed unitary conjugations and a uniform \(O_D(N^{-D})\) operator replacement. This proves the claimed return transfer, including when a pathwise factorization error \(s\epsilon\) is too large.
+
+At critical spacing the error in (7) is \(O_D((\log N)^{-D-3})\). The actual number of equal-weight distinct twists is \(M=(2R+1)^{2s}\). With \(s=1+\lfloor(m-G)/g\rfloor\), \(gH=2\log R+O_D(\log\log N)\), \(G=O_D(\log N)\), this gives the stated near-full entropy estimate and (3). At the larger spacing both \(s\epsilon\) and \(\epsilon\) are \(O_D(N^{-D})\), and the entropy fraction is bounded below by a fixed positive number depending on D (not approaching one as N grows for that fixed margin). At either spacing the pointwise return is still a unitary of the original twisted physical dynamics. The full box length cap and all constants are fixed for the literal \(\tau\); no averaging over coupling, clock, or modified map is used.
+
+At critical spacing the 2\ensuremath{\to}2 error cannot be multiplied by N² to claim a scalar covariance of order one, and independence of the chosen integers cannot be used to replace the actual physical zero fibre by its own random draw. Zero is one distinct member of the code, arising from the zero tuple; none of the established channel or entropy bounds controls this individual member. The original signed canonical V\_N remains unevaluated.
+
+% BGS-TRACE-2123 source SHA256: a1ee16f7e2a623c550066cbdd981fbe6b9aea5d0fb47f66e7ffc9780013d0860
+\noindent\textbf{BGS-TRACE-2123.} \BgsSource{mathematics/fixed-map/native_geometric_multipulse_prefix_conditional_full_design.md}{Maintained source.}\par
+\subsection{Arbitrarily precise conditional first-moment designs on almost-full-entropy actual compatible codes}
+
+This is a distinct precision refinement of the geometric chronological winding theorem, exact source 1d143f1f149823af39a39b68b18d1be70621e918ec65875c641c0127bfd50ceb. Use its literal physical \(N=41^n,\tau=10^{-80}\), exact Bloch maps, notation \(B,\lambda,H,W_l,Q,\Pi\), and fixed macroscopic clock band \(aN\le m\le bN\), \(a>0\). As there, code tuples determine genuine distinct compatible twists, and matrices are the actual return matrices transported to the common zero fibre by their true small middle fractional-Weyl charts. There is no randomization of the unmarked original operator \(U_N\).
+
+\textbf{Theorem.} For every \(D>0\) the almost-full-entropy distinct compatible code can be chosen so that, uniformly even after fixing \emph{all its later index labels}, the conditional law over the first \(k=O_D(\log N)\) free pulse labels is an actual first-moment unitary design to \(O_D(N^{-D})\) both in full unnormalized Weyl trace-coordinate Gram operator norm and in diamond norm. The full actual code cardinality still satisfies \[
+  \log M=H m-O_{a,b,D}\left(\frac{m\log\log N}{\log N}+(\log N)^2\right).
+\] There are only subexponentially many twists per conditioned cylinder: the exact conditional size is \((2R+1)^{2k}\), where \(R\asymp N^{1+10^{-62}}\). In particular all these conditioned cylinders exhaust the actual full code once each, and every conditional moment of the form \[
+ \mathbb E_{\rm first\ k} \operatorname{Tr}(A V_{\rm chart})
+                   \overline{\operatorname{Tr}(D' V_{\rm chart})}
+\] has the full first-moment covariance \(\operatorname{tr}_N(A D'^*)\) with absolute error \(O_D(N^{-D})\|A\|_{2,N}\|D'\|_{2,N}\), uniformly all matrices and fixed suffix choices. The word ``first-moment'' refers only to the balanced one-adjoint representation. Neither a unitary 2-design, a high scalar moment theorem, nor any estimate of the zero-twist trace follows.
+
+\subsubsection{Nonconstant spacing, and exact conditional prefixes of the geometric loop}
+
+Let \(D_0=D+4\), \(R=\lfloor b_*N^{1+10^{-62}}\rfloor\) with fixed inflation \(b_*\) from d77a9a9c and its actual full-box traceless HS channel bound \(\rho\le1/8\). Set \[
+\begin{split}
+ k&=\lceil(D_0+2)\log_8 N\rceil,\\
+ g&=\lceil 2\log_\lambda R+10\log_\lambda\log(2N)+C_0\rceil,\\
+ g_*&=\lceil2\log_\lambda R+(2D_0+10)\log_\lambda(2N)+C_0\rceil,\\
+ G&=\lceil2\log_\lambda R+(2D_0+10)\log_\lambda(2N)+C_1\rceil .
+\end{split}
+\] Take dates \(t_1=0\) and \(t_{i+1}-t_i=g_*\) for \(i\le k\), \(g\) for \(i>k\), taking \(s\) maximal with \(t_s-t_1\le m-G\). For all sufficiently large \(N\), \(s>k\). The exact balanced winding construction of 1d143 §3 applies to the whole tuple: all gaps meet its minimum injection bound, and the total span meets its finite compatible lattice separation and sharper finite/infinite seam bound. Thus the original physical returns in the true small middle charts are, up to \(O_{D_0}(N^{-D_0})\) operator error uniformly all tuples, fixed left/right unitary transforms of the single infinite loop \(W_L\) at \(L=\sum_i B^{t_i} k_i\). This holds for odd/even integer m alike. The same source gives the operator comparison using \(|L_b|^2\lambda^{-m}/N\) for the actual restored fractional translation scalar, not a phase-free truncation.
+
+To see why only the first k gaps require widening, use the exact descending order of 1d143 §2, initially boosting all dates by one common integer if necessary so \(t_1\ge g_*\). Each exact intermediate normalized unstable unitary \(\widetilde U_i\) depends on \(k_i\) and the already chosen \(k_j,j>i\), never on any earlier label. Its target/reference base discrepancy before boost is \(x_i=B^{-t_i}\sum_{j>i}P_s^B B^{t_j}k_j\), a real stable displacement. For every \(i\le k\), the immediate next gap is \(g_*\), and the rest have at least \(g\); hence \[
+ |x_i|\le CR\lambda^{-g_*}\sum_{h\ge0}\lambda^{-hg}
+             \le C R\lambda^{-g_*}.
+\] Applying the exact stable-line mixed Duhamel modulus (6) in 1d143 and its stable contraction comparison of the long fractional charts gives, without a term depending on \(s\), \[
+ \|\widetilde U_i-Q^{t_i}W_{k_i}\|
+             \le CR^2(1+g_*)\lambda^{-g_*}\quad(i\le k).
+\] The complete product of the later \emph{exact} factors \(Y_{\rm later}=\widetilde U_{k+1}\cdots\widetilde U_s\) is fixed when conditioning on the later labels. It does not depend on the first k. The final normalized total stable correction in the single actual loop is within \(C\tau R\lambda^{-t_1}\) of identity, uniformly even though it sees every index. Consequently \[
+ \left\|W_L-\left(\prod_{i=1}^{k}Q^{t_i}W_{k_i}\right)Y_{\rm later}\right\|
+       \le C k R^2(1+g_*)\lambda^{-g_*}+C\tau R\lambda^{-t_1}
+       =O_{D_0}(N^{-D_0}).
+\] Undoing the global boost conjugates the complete product by one fixed unitary, including \(Y_{\rm later}\). There is \textbf{no replacement of any later geometric factor by an independent pulse} and no accumulation of its critical-spacing error. This gives a stronger conditional result than the unconditional mean recursion of 1d143.
+
+\subsubsection{Exact channel transfer and cardinality}
+
+The first k labels remain independent uniform full-box choices under the suffix conditioning. Their independent mean channels, with the displayed fixed physical conjugations \(Q^{t_i}\) and fixed exterior \(Y_{\rm later}\), have trace-free HS operator norm \(\le\rho^k\le N^{-(D_0+2)}\). For two physical unitaries at operator distance \(\delta\), their adjoint operators differ in induced HS norm by at most \(2\delta\). Thus the per-tuple exact approximation just proved, followed by the true finite middle-chart identification, transfers the complete conditional mean adjoint channel with total \(O_{D_0}(N^{-D_0})\) error. Identity and trace-free components are reducing in every factor and in the mean.
+
+Apply the unnormalized Choi reshuffle estimate and the ancillary left/right Schmidt-rank estimate of d77a9a9c. They multiply induced HS \(2\to2\) error by at most \(N^2\) for the full unnormalized Weyl trace-coordinate Gram, and at most \(N\) for diamond norm, yielding the desired precision. By vectorization, the Gram statement gives the indicated bilinear trace covariance for every pair of matrices, uniformly over suffixes. No operator-norm restriction on the test matrices is needed after that amplification; their normalized HS norms appear. All comparisons are of finite-dimensional physical unitaries at the original compatible twists.
+
+Finally \(s\log((2R+1)^2)\) is the exact logarithm of the full code size, as finite compatible injection was preserved. The extra total length of widened gaps is exactly \(k(g_*-g)=O_{D}((\log N)^2)\). The end guard is \(O_D(\log N)\), and \(gH=2\log R+O(\log\log N)\); integer rounding costs one further ordinary gap. This proves the claimed entropy count with no empty or duplicated tuple. Fixing a suffix then leaves exactly the stated number of distinct first-prefix choices.
+
+The zero tuple is still one member of a conditioned cylinder of size \(\exp(O_D((\log N)^2))\). A first-moment design bound does not suppress rare scalar exceptions on this scale: for example multiplying the conditional second moment by the cylinder count gives no useful pointwise bound on a single member. A quantitative higher-moment contraction or a direct signed constraint in the original code remains necessary. The value of the literal canonical \(V_N\) is not inferred.
+
+% BGS-TRACE-2124 source SHA256: 6b1d2c85f66e49deedc19b5398c23384b498343a503e745937c82c60ae71db43
+\noindent\textbf{BGS-TRACE-2124.} \BgsSource{mathematics/fixed-map/native_sharp_winding_rectangle_scalar_moment_ladder_and_superquadratic_packing.md}{Maintained source.}\par
+\subsection{Sharp local scalar moment ladders and superquadratic packing of genuine winding holonomies}
+
+Use the literal kicked cat, fixed \(\tau=10^{-80},\ N=41^n\), \(L=(3,-4;-2,3)\), \(B=L^{-T}\), \(H=\log(3+2\sqrt2)=\log\lambda\), and normalized trace \(\operatorname{tr}_N=\operatorname{Tr}/N\). \(W_l(\theta)=S_l(\theta)^*U_l(\theta)\) is the actual stable/unstable winding loop on the Bloch fibre \(E_\theta\); it is not the ordinary finite Weyl of index l. Set \(u_m(l)=-(B^m-I)^{-1}l\bmod1\), \(X_m=\operatorname{Fix} B^m\). Use the genuine ordered physical return \(V_{\xi,m}\) in its common gauge. Constants may depend on the fixed map and on a fixed corridor \(0<a\le m/N\le b<\infty\), not on locations or matrix tests. A simultaneous non-sharp, tapered local-cocycle approach was obtained independently by the inverse lane (\texttt{f6ebb98c}); the proof here treats exactly the requested unweighted rectangle, including every face and corner.
+
+\textbf{Sharp local theorem.} There are fixed \(\kappa,c_*,c,D>0\), and sufficiently large \(N\), with the following conclusions. Let \(R=\lfloor N^\kappa\rfloor\), and let \(Q\) be \emph{any translated axis-parallel rectangle of integer labels}, with both side cardinalities at least \(2R+1\). Use uniform counting on Q, including duplicate images of labels where applicable; no interior trimming, padding, reweighting, or boundary error occurs in the adjacent moment estimate. Take either of these true scalar fields:
+
+\begin{itemize}
+\tightlist
+\item
+  \(y_l=\operatorname{tr}_N(AW_l(\theta))\), for \textbf{every} \(\theta\in\mathbb T^2\) and \textbf{every} terminal matrix \(A:E_\theta\to E_\theta\) with \(\|A\|_{\rm op}\le1\). The matrix may depend on the dimension, base and rectangle, not on the loop index being averaged.
+\item
+  \(y_l=\operatorname{tr}_N(V_{\eta+B^t u_m(l),m})\), \(\eta\in X_m\) arbitrary including zero, \(t\in\mathbb Z\) arbitrary, every admitted even or odd clock. This is the actual scalar return at the shifted base, not an independent holonomy product.
+\end{itemize}
+
+Writing \(M_s(Q)=\mathbb E_Q|y_l|^{2s}\), uniformly for all real \(1\le s\le c_*\log\log N\), \[
+ M_{s+1}(Q)\le \exp[-c e^{-D s}\log N]\ M_s(Q).                                      \tag{1}
+\] When \(M_s(Q)>0\), the \(|y|^{2s}\)-tilted probability of \(\{|y|\ge\exp[-c e^{-D s}\log N]\}\) is at most \(\exp[-c e^{-D s}\log N]\), after taking c smaller if necessary. In particular there are fixed \(c_1,\sigma>0\) with the stronger unweighted tail \[
+ \mathbb P_Q\{|y_l|\ge N^{-\sigma}\}\le C N^{-c_1} M_1(Q).                             \tag{2}
+\] The assertions about moments or unweighted probabilities are also valid when the denominator vanishes. No lower bound on the HS norm or rank of A is required.
+
+\textbf{Actual near-critical high moments beyond a one-design.} Set \(K=1+10^{-62}\). If both side cardinalities of Q are at least \(d N^K\) with \emph{any fixed} \(d>0\), then \(M_1(Q)\le C_d N^{-2}\) for both fields at every stated base. In particular \[
+ \mathbb P_Q\{|Ny_l|\ge N^{1-\sigma}\}\le C_d N^{-2-c_1},\qquad
+ \mathbb E_Q |Ny_l|^{2r}\le C_{d,r}N^{2r-2-\min(c_1,(2r-2)\sigma)}\quad(r>1\text{ fixed}).       \tag{3}
+\] These are unconditioned uniform terminal tests, not only the one actual clock matrix on a complete compatible grid. For the loop field, any list of at most \(N^{2+c_1/2}\) unitary targets on this fibre misses all but \(O_d(N^{-c_1/2})\) of the physical label distribution at projective overlap \(|\operatorname{tr}_N(Z^*W_l)|\ge N^{-\sigma}\). Greedy deletion produces \textbf{at least \(c_d N^{2+c_1}\) actual winding loops in Q} with all distinct pairwise normalized trace overlaps smaller than \(N^{-\sigma}\) in modulus. These are almost orthogonal, \textbf{not} linearly independent. In particular at the fixed near-critical scale the physical law does not behave like an arbitrary exact first-moment Weyl design, which has overlap 1 with any one of its \(N^2\) elements with probability \(N^{-2}\).
+
+\textbf{True multi-pulse coordinate law.} At any compatible background \(\eta\), choose any finite number of independent uniform label coordinates in such rectangles, and arbitrary fixed integer dates \(t_j\), without a separation condition. For the \emph{single physical return} at \(\xi=\eta+\sum_j B^{t_j}u_m(l_j)\), (1) and (2) hold conditionally in each fresh coordinate after fixing all the others, hence also for the joint measure (integrate the moment/tail comparison); one near-critical coordinate suffices for (3). No factorization into independent unitary pulses, product of the probability gains, or claim that the generated twists exhaust the compatible group is used. This does not evaluate the all-zero label or the literal canonical \(V_N\).
+
+\subsubsection{1. Uniform small-frequency emission at every lattice point}
+
+The structural law \(\nu=h_*\mathrm{area}\), \(hF=Lh\), is a full-support Gibbs probability, invariant under \(L\) but not Haar (TRACE1297). Take the same small fixed \(\kappa\) as in \texttt{8b385907} (4). We claim for every central label \(l\in\mathbb Z^2\) there is a function \(|f_l|\le1\) on the structural torus such that, for \(F_l(k)=\int e(k\cdot x) f_l(x)\,d\nu(x)\), \[
+ F_l(0)=y_l,\qquad |y_{l+k}-F_l(k)|\le\epsilon_N\quad (|k|_\infty\le4R),
+ \qquad R^3\epsilon_N=o(1).                                                         \tag{4}
+\] Here \(e(x)=\exp(2\pi i x)\). For the first field use the exact same-leaf composition TRACE1253 §6 at \emph{arbitrary} l,k. With \(b_l=P_s^B l\bmod1\) it gives \[
+ W_{l+k}(\theta)=S_l(\theta)^* W_k(\theta+b_l) U_l(\theta).
+\] The stable real legs are collinear, as are the two unstable legs separately, so there is no omitted Weyl scalar in either composition. By cyclicity the test on the new fibre is \(A_l=U_l(\theta) A S_l(\theta)^*\), still a contraction, and \(\operatorname{tr}_N A_l=y_l\). For the second field reroot the central periodic base by \(-t\); cyclic conjugacy preserves its complex trace. The base is now \(\beta=B^{-t}\eta+u_m(l)\), the neighbor is \(\beta+u_m(k)\), and TRACE1253 (6) compares its normalized scalar to \(\operatorname{tr}_N(V_{\beta,m}W_k(\beta))\) up to \(C(\tau R+R^2/N)\lambda^{-m/2}\). Thus the same assertion is needed for a contraction in a single fibre in both cases.
+
+Apply TRACE1308 to these \emph{small k}, uniformly at the new base. Its scalar quadratic phase differs from 1 by \(O(R^2/N)\); this step does not assign arbitrary fibre phases. Give each translated grid cell the bounded coherent diagonal \(\langle\psi_z,A_l\psi_z\rangle\) and push the resulting function to its \(h\)-image, exactly as in \texttt{8b385907} §1 (for the second field use \(A_l=V_{\beta,m}\)). The positive frame gives the exact normalized trace at zero. The cellwise phase replacement costs \(C R N^{-\zeta}\) for the actual Hölder exponent of h; normalized HS testing the all-base comparison costs \(C N^{-\gamma}\). Choosing \(0<\kappa<\min(1/10,\gamma/10,\zeta/10)\) gives (4) including the possible periodic error. This requires no approximation of \(W_l\) at the potentially extremely large central label. For any positive integer r, the r-fold product pushes \(\prod_i f_l(x_i)\,\nu^{\otimes r}\) under addition to \(f_{l,r}\mu_r\), \(\mu_r=\nu^{*r}\), \(|f_{l,r}|\le1\). Its kth Fourier coefficient is \(F_l(k)^r\), within \(r\epsilon_N\) of \(y_{l+k}^r\).
+
+\subsubsection{2. A one-sided polynomial Gibbs separator in every inward quadrant}
+
+We need a substitute for the symmetric Fejer cutoff of \texttt{6b7deb73}: at a corner, symmetric shifts leave Q. Fix \(k_*\ne0\) with \(z=\int e(k_*\cdot x)d\nu(x)\), \(0<|z|<1\) from the actual strict entropy deficit and full support as in that source. Put \(b_0=-\log |z|\) and \(a_r=|z|^r\). For \textbf{each of the four coordinate quadrants} choose signs \(\varepsilon,\delta=\pm1\) so that \(k_j=\varepsilon(L^T)^{\delta t_j} k_*\) is strictly inside that quadrant for all sufficiently large positive \(t_j\). Indeed \(L^T=(3,-2;-4,3)\) has one eigendirection of strictly positive slope and the other of strictly negative slope, both irrational. Each projection of a nonzero integer \(k_*\) is nonzero. Positive or negative iterates approach one or the other signed direction, and the remaining sign reverses it. A common fixed starting time works for the four choices. Both positive and negative integer iterates remain integral.
+
+Choose \(T=\lfloor\log R/(6H)\rfloor\); take sample dates evenly separated by \(2u+1+g\) between the fixed starting time and T, with \(u=\lceil C_1(1+r)\rceil, g=\lceil C_2(1+r)\rceil\). Let J be their count; \(J\ge c\log R/(1+r)\) for \(r\le2c_*\log\log N\). Then \(|k_j|\le C R^{1/6}\) and \[
+ S(x)=J^{-1}\sum_j e(k_j\cdot x),\qquad m_r=z_\varepsilon^r,
+ \quad z_+=z,\ z_-=\bar z,\qquad |m_r|=a_r.
+\] Its means are \(m_r\) for \(\mu_r\) by invariance of each independent structural coordinate, and 0 for Haar. The complex concentration estimates are \[
+ \mu_r\{|S-m_r|>a_r/32\}+\mathrm{Leb}\{|S|>a_r/32\}
+             \le C e^{-q_r},\qquad q_r=c\,a_r^2\log R/(1+r).                         \tag{5}
+\] For clarity this uses the \textbf{relative} scalar block decoupling \texttt{6b7deb73} (4) for the geometric and maximal-entropy Gibbs laws on the fixed mixing coding, not a purported uniform gap in r copies. Approximate each single-frequency character of the sum by the representatives of the r length-\((2u+1)\) cylinders at the given date; the error of each sampled complex value is \(C r\lambda^{-u}<a_r/1000\), likewise for the single Haar coordinate. Order the sampled cylinders in increasing signed time (reverse their list for \(\delta=-1\)); stationarity and the same forward relative mixing estimate bound the joint assignment law by \(\exp(Cr\vartheta^g J)\) times independent block columns. Hoeffding on the two bounded real coordinates and a union bound give \(4\exp(-c'a_r^2J)\) at the fixed indicated complex deviation, absorbing the representation and mean errors. Choose \(C_2\) so \(Cr\vartheta^g<c'a_r^2/2\), as in that source. This yields (5) with fixed constants, for all four signs.
+
+Set \(p=\lfloor q_r/[16\log(6/a_r)]\rfloor\). Shrinking \(c_*>0\) if needed makes p tend to infinity uniformly. Use the genuine \textbf{holomorphic polynomial}, containing no conjugated samples, \[
+ P_p(w)=\sum_{j=p}^{2p-1}\binom{2p-1}{j}w^j(1-w)^{2p-1-j},\qquad
+             g(x)=P_p(S(x)/m_r).                                                      \tag{6}
+\] The binomial identity gives \(1-P_p(w)=P_p(1-w)\) for all complex w. For \(|w|\le1/32\), \(|P_p(w)|\le [4(33/32)^2/32]^p\le (1/6)^p\); apply the identity on the disk of radius 1/32 about 1. On the whole disk \(|w|\le 1/a_r\), the binomial bound \(|P_p(w)|\le (|w|+|1-w|)^{2p-1}\le(3/a_r)^{2p}\) controls the bad sets. Thus (5), Cauchy or direct integration, and the definition of p give \[
+\begin{gathered}
+\int|1-g|d\mu_r\le C e^{-Q_r},\qquad \sum_k|c_k|^2=\int|g|^2 dx\le C e^{-Q_r}, \\
+g(x)=\sum_k c_k e(k\cdot x),\quad Q_r=c' e^{-2b_0r}\log R/(1+r)^2.
+\end{gathered}\tag{7}
+\] Indeed the squared global cost is at most \((3/a_r)^{4p}\le e^{q_r/4}\); take the fixed \(c'\) small. Every nonzero monomial in (6) uses only \emph{positive sums} of at most \(2p-1\) of the actual frequencies \(k_j\); cancellation of coefficients cannot create others. They are all in the chosen closed quadrant and have magnitude at most \(C pR^{1/6}\le R\) for large N. Parseval and the number of grid frequencies give \(\sum|c_k|\le C R\). The function need not be real or positive: the two separate estimates in (7) are exactly those needed below.
+
+\subsubsection{3. Exact rectangle packing and the adjacent-order estimate}
+
+Let \(t_r=\eta_0e^{-D r}\log R\) with \(D=2b_0+8\) and small fixed \(\eta_0>0\). Decreasing \(c_*\) ensures \(t_r\gg(\log N)^{3/4}\) through the integer range. The sparse large spectrum estimate \texttt{8b385907} (10), in the logarithmic form \texttt{6b7deb73} (8), bounds \[
+ \log(1+\#\{k\in Q_{4R}:|\widehat\nu(k)|>e^{-2t_r}/8\})
+                 \le C(t_r+1)[1+\log(\log R/(t_r+1))]=:B_r.                          \tag{8}
+\] Here \(Q_{4R}=[-4R,4R]^2\cap\mathbb Z^2\). For sufficiently small fixed \(\eta_0\) and large N, \[
+ 4rt_r+B_r+10t_r+O(1)\le Q_r/2,\qquad rt_r\le (\log R)/4.                            \tag{9}
+\] Indeed after division by \(Q_r\) the nonconstant costs are bounded by a fixed multiple of \(\eta_0(1+|\log\eta_0|)(1+r)^3 e^{-(D-2b_0)r}\); all quantities on the right diverge in the specified range. Choose \(\eta_0\) small enough also for the frequency cutoff hypothesis in (8).
+
+For \textbf{each} \(l\in Q\) choose its inward sign separately on each axis, toward the farther endpoint. That side has at least R available integer steps, even at a corner. Thus all \(l+k\) from the chosen version of (6) belong to the same Q. If \(l\in E_r=\{|y_l|\ge e^{-t_r}\}\), the exact value \(F_l(0)^r\) has size at least \(e^{-rt_r}\). Insert g in its \(f_{l,r}\mu_r\)-integral by (7), then use the absolutely bounded coefficient sum to replace its components by \(y_{l+k}^r\) from (4). Total error \(C(e^{-Q_r}+rR\epsilon_N)\le e^{-rt_r}/2\) by (9). Cauchy gives \[
+ \sum_{\substack{k\in Q_R\\ l+k\in Q}} |y_{l+k}|^{2r}\ge c e^{Q_r-2rt_r}
+                      \qquad(l\in E_r).                                              \tag{10}
+\] This is where a symmetric Fejer cutoff followed by simply dropping its exterior coefficients would have been invalid.
+
+In the reverse count fix any recipient \(l'\). All candidate senders have offsets \(k\in Q_R\) with \(|y_{l'+k}|\ge e^{-t_r}\). By (4) their \(f_{l',r}\)-Fourier magnitudes are \(\ge e^{-rt_r}/2\). Choose a maximal set of these offsets such that pair differences have \(|\widehat\mu_r(k-k')|\le e^{-2rt_r}/8\). The phase-aligned \(L^2(\mu_r)\) Gram bound gives for its size J', \(e^{-2rt_r}(J')^2/4\le J'+(J')^2 e^{-2rt_r}/8\), hence \(J'\le8 e^{2rt_r}\). Every other offset differs from a packed one by zero or a large difference. Since \(\widehat\mu_r=\widehat\nu^r\), its absolute threshold in \(\widehat\nu\) is at least \(e^{-2t_r}/8\). The total number of candidate senders at \(l'\) is at most \(C\exp(2rt_r+B_r)\). This counts the original label indices, irrespective of equality among some of their torus images.
+
+Sum (10) over \(l\in E_r\) with the uniform rectangle probability and reverse the finite sum. Equations (8)--(9) give the strong comparison \[
+                       \mathbb P_Q(E_r)\le e^{-Q_r/2} M_r(Q).                         \tag{11}
+\] On its complement \(|y|^{2r+2}\le e^{-2t_r}|y|^{2r}\), and on the event \(|y|\le1\). This yields \(M_{r+1}(Q)\le e^{-t_r}M_r(Q)\) and the tilted tail estimate. For real s use \(r=\lceil s\rceil\) and the monotonicity of both \(M_{s+1}/M_s\) and the tilted probability of any \emph{fixed} upper threshold with respect to s, by nonnegative covariance of increasing functions of \(|y|^2\) (when the moments are positive). As \(t_r\ge c e^{-Ds}\log N\), the ceiling only changes c.~With r=1 choose \(0<\sigma<\eta_0 e^{-D}\kappa\), and use (11) for (2).
+
+\subsubsection{4. True all-base near-critical local second energy}
+
+We give the base-uniform control because the source \texttt{409f0374} stated its final loop design at zero only. The physical common-mark Fejer estimate in that source (6) is \emph{uniform in the center} on the compatible group, at any fixed corridor clock M; with \(q=\lfloor\lambda^{M/2}/(100N^K)\rfloor\) it reads \[
+ D_M^{-1}\sum_{\xi\in X_M}\mathcal F_q(\xi-\eta)|\operatorname{Tr}(D_\xi V_{\xi,M})|^2
+       =\operatorname{tr}_N D_0D_0^*+O(N^{-10^{-65}}\|D_0\|^2).                       \tag{12}
+\] The matrices \(D_\xi\) carry the same ordinary centered Weyl coefficients as \(D_0\). Formula (12) also follows for scalar marks from \texttt{e97f243a} (1). Its positive kernel satisfies \(\mathcal F_q(v)\ge c q^2\) for \(|v|_\infty\le1/(2q)\).
+
+For the true scalar field at any m, reroot by \(j-t\), \(j=\lfloor m/2\rfloor\). The labels in the small square about any central label give displacements \(v_m(k)=B^j u_m(k)\) from a common compatible midpoint. With real lifts and \(c_m=\lambda^{-m/2}/(1-\lambda^{-m})\), \[
+ v_m(k)=c_m\,[\lambda^{m/2-j}P_s^B-\lambda^{j-m/2}P_u^B]k.                            \tag{13}
+\] The bracket and its inverse are uniformly bounded, also for odd m. For \(|k|_\infty\le d_0 N^K\) with fixed small \(d_0>0\) these real lifts lie in the stated kernel core, are distinct and have no torus coincidences (differences are small and (13) is invertible). By positivity, (12) with identity terminal and \(D_m/q^2\asymp N^{2K}\), the \textbf{sum} of the unnormalized squared traces on that square is \(O(N^{2K})\), uniform in the center.
+
+For the loop field first take even \(M=2j\asymp N\) and some period-M base \(\beta\in X_M\). Set \(\eta=B^j\beta\), \(P=V_{\beta}^{(j)}\). Center the square of k at zero temporarily. The exact seam identity TRACE1255 (7), with the arbitrary periodic background and same two fractional comparisons of TRACE1253 §2, is \[
+ T_{v_M(k)}^* V_{\eta+v_M(k),M}T_{v_M(k)}
+      =P W_{k,M}(\beta)V_{\beta,M} P^*,\quad
+ \|W_{k,M}(\beta)-W_k(\beta)\|\le C(\tau |k|+|k|^2/N)\lambda^{-M/2}.                 \tag{14}
+\] Here \(T_v:E_\eta\to E_{\eta+v}\) is the actual fractional transport. Namely the two positive/negative half comparisons at \(\beta\) use the identical middle translation \(T_{B^ju_M}=T_{v_M}\) by TRACE1253 (4); conjugation of the exact shifted cyclic return by the shifted first half yields (14) as in TRACE1255. This reasoning does not replace a general background by zero. Choose the coefficient field in (12) by specifying \(D_\eta=P V_{\beta,M}^* A P^*\); it is a contraction. Transporting its coefficients back to \(E_0\) changes their phases by the fractional Dirichlet multipliers in \texttt{409f0374} (4)--(5). Thus \(\|D_0\|\le C\log^2(2N)\), \(\operatorname{tr}_N D_0D_0^*\le1\), so the entire left side of (12) is bounded by an absolute constant. In the small chart, \(T_v^* D_{\eta+v}T_v-D_\eta\) has normalized HS norm \(O(|v|)\), since centered coefficient phases differ by at most \(C|v|\) and their squared sum is at most one. Testing (14) now gives \[
+ |\operatorname{Tr}(D_{\eta+v} V_{\eta+v,M})-\operatorname{Tr}(A W_k(\beta))|
+    \le C N[|v|+(\tau |k|+|k|^2/N)\lambda^{-M/2}].                                  \tag{15}
+\] On our polynomial square this is exponentially small. The operator order follows from \(\operatorname{Tr}(V_{\beta,M}^* A W_{k,M}V_{\beta,M})=\operatorname{Tr}(A W_{k,M})\). Equations (12)--(15) give the same unnormalized squared-trace sum \(O(N^{2K})\).
+
+For a general base \(\theta\), (13) at even M gives a compatible \(\beta\) with \(\theta=\beta+v\), \(|v|\le C\lambda^{-M/2}\), by rounding the inverse linear map on a real lift. The following explicit continuity check avoids any uncontrolled dimension-dependent chart modulus. In the finite positive J-step stable comparison, conjugate both departing products at displacement v by \(T_{B^i v}\) at each date. The exact one-step comparison TRACE1253 (2)--(3) and unitary telescoping cost \(C\tau \lambda^J|v|\) per product after summation; the middle transport's commutation costs a scalar of size at most \(C|k||v|/N\) from the identity \(\omega(B^J P_s^B k,B^J v)=\omega(P_s^B k,v)\). The negative J-step unstable comparison has the same two bounds using the lift \(-P_u^B k\). Removing the two finite holonomy tails costs \(C\tau |k|\lambda^{-J}\). Consequently comparison of the loops in the common source chart costs, in operator norm, \[
+ \|T_v^*W_k(\theta)T_v-W_k(\beta)\|
+  \le C[\tau\lambda^J|v|+|k||v|/N+\tau |k|\lambda^{-J}].                              \tag{16}
+\] Intermediate target transports cancel in \(S^*U\); scalar factors caused by collinear-path commutation are already covered by the middle bound. Take \(J=\lfloor M/8\rfloor\); the error is exponential on the small square. Apply the periodic-base bound to the transported terminal contraction. A square about an arbitrary label is handled \textbf{exactly} by the composition in §1 with its shifted base and unitarily transported test. Cover any of the stated near-critical rectangles by \(O_d(|Q|/N^{2K})\) such small squares (allow padding only for this positive upper bound); hence \(M_1(Q)\le C_d N^{-2}\). This padding is not used in (1), (2) or (11).
+
+Finally combine (2) with the last upper bound and split the unnormalized \(2r\)th moment into \(|y|<N^{-\sigma}\) and its complement to obtain (3). The covering and greedy claims follow by applying its first inequality to each fixed target: at each greedy selection remove the at most \(C_dN^{-2-c_1}|Q|\) labels at or above the indicated overlap from the selected unitary. A physical scalar sum over independent winding coordinates satisfies the stated conditional assertions simply by fixing the other coordinates, which leaves an actual compatible background. No independence of the \emph{matrices} is involved, and no multiplying of conditional probabilities from distinct coordinates is legitimate for the same event. No estimate here decides the single prescribed scalar among these polynomially many labels, asserts a unitary tensor 2-design, a Haar moment, or evaluates the literal BGS/Sine2 limit.
+
+% BGS-TRACE-2124 source SHA256: f6ebb98c3ced010c416a26c05b1a4e67351681dded08d28cd6fba6179833bd09
+\noindent\textbf{BGS-TRACE-2124.} \BgsSource{mathematics/fixed-map/physical_local_holonomy_winding_high_moment_ladder.md}{Maintained source.}\par
+\subsection{The true near-critical winding ensemble has a relative growing-order scalar moment gain}
+
+Let \(U_N=e^{iN10^{-80}A_N}M_N\), \(N=41^n\), with actual zero-fibre dual homoclinic holonomies \(W_l=W_l(0)\) of TRACE1253. Write \(b_l=P_s^B l\bmod\mathbb Z^2\) for the common stable/unstable homoclinic displacement and use its actual finite fibre maps. Let \(\nu=h_*{\rm area}\) be the fixed literal geometric Gibbs probability in bare structural coordinates, exactly as in 8b385907 and 6b7deb73. Put \(K=1+10^{-62}\) and \(L=N^K\log(2N)\). Consider the following positive deterministic \textbf{measurement distribution on actual integer windings}, not on the physical coupling: \[
+  \omega_L(l)=Z_L^{-1}e^{-|l|_\infty/L},\qquad
+  Z_L=\sum_{l\in\mathbb Z^2}e^{-|l|_\infty/L}.
+\] It has \(Z_L\asymp L^2\). For any physical contraction \(A\) in the zero fibre define \[
+  z_l=\operatorname{tr}_N(AW_l),\qquad M_s(A)=\sum_l\omega_L(l)|z_l|^{2s},\qquad
+  \operatorname{tr}_N=\operatorname{Tr}/N .
+\] This covers in particular \textbf{one fixed actual \(A=U_N^m\) at every integer clock}, without a clock average or any averaging of the physical map. There are fixed \(c_*,c,D>0\) such that simultaneously for all real \(1\le s\le c_*\log\log N\), \[
+ M_{s+1}(A)\le e^{-c e^{-Ds}\log N} M_s(A).                                     \tag{1}
+\] If \(M_s(A)>0\), under the actual tilted winding probability \(\omega_{L,s}^A(l)=\omega_L(l)|z_l|^{2s}/M_s(A)\), \[
+ \omega_{L,s}^A\{|z_l|\ge e^{-c e^{-Ds}\log N}\}
+                     \le e^{-c e^{-Ds}\log N}.                                \tag{2}
+\] For the actual unitary \(A=U_N^m\), and indeed for every op-bounded matrix \(A\), its ordinary trace-coordinate second moment satisfies \[
+ N^2M_1(A)=\operatorname{tr}_N(AA^*)+o(1)\|A\|^2                              \tag{3}
+\] uniformly. In particular (1) gives a power gain in every adjacent fixed-order ordinary moment and a growing-order gain relative to the preceding actual moment, for a \textbf{local polynomial-size winding ensemble}, not just the exponentially large full compatible group of 6b7deb73.
+
+The conclusions persist on the genuinely finite weighted subset \(|l|_\infty\le L(\log N)^2\) after restricting and renormalizing, for unitary \(A\). At every actual Heisenberg \(m\), the case \(A=U_N^m\) is then the corresponding moment/tail statement on the \textbf{true near-zero compatible twist subset} \(\xi_l=B^{\lfloor m/2\rfloor}u_m(l)\) of TRACE1255, with the same weights and no altered return. The number of retained indices is \(O(N^{2K}(\log N)^6)\) and they are distinct compatible twists. The unitary moment ratio also remains valid when \(A\) contains arbitrary fixed intervening unitary factors or independent extra actual holonomy products, by conditioning: one winding draw must be from this full exponentially tapered law, not from an arbitrary logarithmic library alone. Nothing here determines the value at the distinguished original index \(l=0\).
+
+\subsubsection{1. Exact local translation of the actual winding field}
+
+The stable map \(S_l(\xi):E_\xi\to E_{\xi+b_l}\) and unstable map \(U_l(\xi)\) of TRACE1253 use the real lifts \(P_s^B l\) and \(-P_u^B l\), respectively, which differ by the integer \(l\). They obey exact composition \[
+ S_{l+k}(\xi)=S_k(\xi+b_l)S_l(\xi),\qquad
+ U_{l+k}(\xi)=U_k(\xi+b_l)U_l(\xi).                                             \tag{4}
+\] Indeed at finite forward stable comparison time \(t\) the middle physical cocycle factors cancel in the product. The remaining exact plane fractional Weyls have collinear stable displacements \(B^tP_s^B k\) and \(B^tP_s^B l\), whose symplectic product is zero. Their product is exactly the fractional Weyl for the sum, with no Weyl scalar ambiguity. Pass to the defining stable limits. The backward unstable proof is identical with collinear unstable lifts. This is the intrinsic composition between the actual fibres, not an arbitrary independent rephasing in different base charts.
+
+Since \(W_l=S_l^*U_l\), the consequence at zero is \[
+ W_{l+k}(0)= S_l(0)^*W_k(b_l)S_l(0) W_l(0).                                    \tag{5}
+\] Thus for each fixed \(l\) and every \(k\), the actual scalar \(z_{l+k}\) is the normalized trace against \(W_k(b_l)\) of the single contraction \(A_l=S_l(0)W_l(0)A S_l(0)^*\) in that physical fibre. This remains true for arbitrarily large integer \(l\). It does not assert that fixed-zero-fibre products of loops are the loop of their sum.
+
+Choose \(S=\lfloor N^\kappa\rfloor\) with small fixed \(\kappa>0\) as in 8b385907 (4). For \(|k|_\infty\le4S\), TRACE1308 gives the uniform actual all-fibre normalized-HS approximation of \(W_k(b_l)\) by the positive discrete anti-Wick operator of \(e(k\cdot h)\) with its common quadratic scalar. Testing against \(A_l\) in normalized trace costs no dimension factor because \(\|A_l\|_{2,N}\le1\). Dropping the scalar costs \(O(S^2/N)\) on this small box. Put the coherent expectation of \(A_l\) on each shifted physical mesh cell, then push forward by \(h\) exactly as in 8b385907 §1. We get a measurable \(f_l\) on the structural torus with \(|f_l|\le1\) and \[
+  z_{l+k}=\int e(k\cdot x) f_l(x)\,d\nu(x)+O(\epsilon_N),\quad
+  \int f_l\,d\nu=z_l,\quad S^3\epsilon_N=o(1).                                 \tag{6}
+\] All errors are uniform in the center \(l\), contraction \(A\), and the small shifts \(k\). The only use of long native return is through the fixed actual exterior when choosing \(A\). Formula (5), not trace invariance under translating a non-periodic box, is what makes (6) valid at every center.
+
+\subsubsection{2. Positive polynomial-tapered second moment}
+
+We use 409f0374 for the entire centered integer square. For \(r\ge N^K\) with \(r/N^K\) bounded below by a fixed positive number and bounded above polynomially, its proof gives \(\sum_{l\in Q_r}|\operatorname{Tr}(AW_l)|^2\le C|Q_r|\|A\|^2\), with one constant on this range. Its quantitative proof also gives the asymptotic mean \(\operatorname{tr}_N(AA^*)\) uniformly when \(r/N^K\to\infty\) polynomially bounded. The bound at \(r=\lfloor N^K\rfloor\) follows from the fixed-inflation square envelope (9) of that source, not a sharp limit at bounded inflation.
+
+For the weight \(\omega_L\), the region \(|l|_\infty\le L/\sqrt{\log(2N)}\) contributes only \(O(1/\log N)\|A\|^2\) to the ordinary second moment: its weight per point is \(O(L^{-2})\) and its whole square energy satisfies the preceding uniform upper bound, since this radius equals \(N^K\sqrt{\log(2N)}\). For the complement, one may write the monotone exponential weight as a positive mixture of centered square indicators by \(e^{-r/L}=\sum_{j\ge r}(e^{-j/L}-e^{-(j+1)/L})\). The mixture for the full weighted average has near-zero total mass \(O((r/L)^3)\) from radii \(j<r\), and its actual energy for those small squares is bounded by the previous estimate. For \(L/\sqrt{\log(2N)}\le j\le N L\), all radii meet the quantitative sharp covariance corridor with inflation at least \(\sqrt{\log(2N)}\); hence their errors are uniformly \(o(1)\|A\|^2\). The remaining mixture above \(NL\) has exponentially small mass, costing at most \(N^2\|A\|^2\) per ordinary squared trace. The mixture weights sum precisely one. This proves (3). These operations involve only positive second moments, no uncontrolled sum of individual exponentially many Fourier errors.
+
+\subsubsection{3. Weighted local high-tail and adjacent relative moment estimate}
+
+Use the \textbf{same fixed actual convolution/Gibbs cutoffs} of 6b7deb73 §§2--3, which depend on \(\nu\) but not on the center or physical exterior in (6). In detail for each admitted integer \(r\) the cutoff \(g_r\) of degree \(S\) in each variable has ordinary Lebesgue squared Fourier norm at most \(C e^{-q_r}\), \(0\le g_r\le1\), and missing probability under \(\nu^{*r}\) at most \(C(e^{-q_r}+S^{-1/2})\), where \[
+ q_r=d\,e^{-2b_0r}\frac{\log S}{1+r}.
+\] Its large-spectrum count is the actual sparse centered jump-word bound of 8b385907 (10), used in 6b7deb73 (8). No uniform Rajchman decay or independent physical phase law is postulated. Let \(t_r=\eta e^{-D r}\log S\) as in that source and choose its stipulated constants and small growing-order range with the strict tariff margin (9).
+
+Raising (6) to integer power \(r\) costs at most \(r\epsilon_N\) by the contraction bound. The actual scalar powers hence have the same local emission via an independent structural product law \(\nu^{\otimes r}\), pushed by summing to \(\nu^{*r}\); this is a representation of powers of the \textbf{one} actual scalar, not independent exterior operators. Exactly the cutoff Cauchy argument (10) of 6b7deb73 yields at every \(l\) with \(|z_l|\ge e^{-t_r}\), \[
+ \sum_{k\in Q_S}|z_{l+k}|^{2r}\ge c\,e^{q_r-2rt_r}.                            \tag{7}
+\] At every center \(l'\), the same fixed-law large-spectrum packing gives the bound (11) there for the number of \(k\in Q_S\) such that \(|z_{l'-k}|\ge e^{-t_r}\). This is a true index count: by (6) each shifted scalar contributes its actual \(\nu^{*r}\) Fourier coefficient with uniform additive error, and Gram packing retains repeated values if any. Its upper bound is \(C\exp(2rt_r+C_3(t_r+1)[1+\log(\log S/(t_r+1))])\).
+
+Now sum (7) on the high event with the actual weight \(\omega_L(l)\). Under the translation \(l'=l+k\) the weight at \(l'-k\) is at most \(e^{S/L}\omega_L(l')\) by the triangle inequality for the sup norm. Each high-event translation is counted within the above packing bound. All sums are nonnegative here; Tonelli makes the infinite exponentially tapered count valid. The strict exponent margin of 6b7deb73 (9) therefore gives \[
+ \omega_L\{|z_l|\ge e^{-t_r}\}\le e^{-q_r/2} M_r(A)                             \tag{8}
+\] after increasing the uniform dimension threshold (there is more than enough fixed constant room in (9) for the factor \(e^{S/L}\)). Importantly the right side is the actual preceding moment \textbf{in this same weighting}, not its value on a larger sharp box or on exponentially many other compatible twists. This is why the taper was chosen. Since \(|z_l|\le1\), the normalized tilted upper is also \(e^{-q_r/2}\). On the complementary set the next factor \(|z_l|^2\le e^{-2t_r}\); hence \(M_{r+1}(A)\le(e^{-2t_r}+e^{-q_r/2})M_r(A)\le e^{-t_r}M_r(A)\). No division by a possible tiny absolute moment was needed.
+
+For real \(s\), use \(r=\lceil s\rceil\) and the monotonicity of the tilted tail and adjacent ratio for \(X=|z_l|^2\in[0,1]\) exactly as in 6b7deb73 §4 (nonnegative covariance of increasing functions), with its small constant ceiling buffer. Since \(t_r\ge c e^{-Ds}\log N\), this gives (1),(2). The identically zero moment case has zero adjacent moments; no normalized tilt is then asserted.
+
+\subsubsection{4. Actual finite compatible subset, truncation, and physical pulse interleaving}
+
+If \(A\) is unitary then (3) and Jensen give \(M_s(A)\ge (c/N^2)^s\) for every admitted \(s\ge1\). The excluded exponential-weight tail beyond \(L(\log N)^2\) has probability \(O((1+\log^2N)e^{-(\log N)^2})\), by a direct two-dimensional shell sum. Since normalized absolute moments are at most one, the tail and renormalization are negligible relative to all the admitted moments and to the stretched exponential factors (1),(2). Thus, with harmless weakening of their fixed \(c\), (1),(2) persist for the renormalized finite winding subset and every unitary \(A\). This also shows that independent additional true loop products interleaved by any fixed unitaries can be included: condition on every other actual draw, use (1) on the one full tapered pulse with unitary exterior \(A\), then integrate. The same integer high-event inequality (8) applies conditionally and integrates with the true preceding conditional moments, so its normalized tilted version and then the real-order conclusion persist. This requires neither higher unitary tensor designs nor a claim about a sole logarithmic library's atoms.
+
+For the original choice \(A=U^m\), let \(m\asymp N\). The actual finite loop identity TRACE1253 (6), and TRACE1255 (7) in the centered chart, give \[
+ \left|\operatorname{tr}_N V_{\xi_l,m}-z_l\right|
+   \le C(\tau|l|+|l|^2/N)\lambda^{-m/2},\qquad
+ \xi_l=B^{\lfloor m/2\rfloor}u_m(l).
+\] Here the trace at \(\xi_l\) equals trace at the shifted starting twist by actual cyclic conjugation. The retained \(|l|=O(N^K(\log N)^3)\) are polynomial, and the balanced shift matrix has norm \(O(\lambda^{-m/2})\), so all these points are in the same tiny physical chart. The annihilator lower bound of TRACE1255 gives injectivity on this polynomial box. Its cardinality is \(O(N^{2K}(\log N)^6)\). The exponential trace approximation is negligible relative to \((c/N^2)^s\) even for \(s=O(\log\log N)\). It transfers adjacent moment and ordinary second-moment estimates directly. For tails use the actual high-event bound (8) at a slightly stronger threshold (and the finite truncation estimate); a constant shortening of the stated exponent yields (2) also for the true compatible traces. No new exterior is substituted for the native \(V_{\xi_l,m}\).
+
+\textbf{Scope and principal boundary.} The proof is of a local actual weighted winding high-moment ladder, uniform in the fixed \emph{physical} exterior and therefore valid on the near-zero true compatible subset at each fixed actual clock. It does not infer a 2-design from a first design or randomize the literal pin. The probability of the distinguished original index \(l=0\) is only of order \(N^{-2K}\log^{-2}N\); the strict entropy/large-spectrum exponent gained here need not dominate \(2(K-1)\) or produce the moment orders comparable to \(N/\log N\) needed for a direct prescribed-point argument. The full fixed-strength canonical value \(V_N\) and Sine-2 therefore remain open.
+
+% BGS-TRACE-2124 source SHA256: d6c163927f9e69a914b082784ab7945402fdd352441e50ac10545191d7ca69a3
+\noindent\textbf{BGS-TRACE-2124.} \BgsSource{mathematics/fixed-map/physical_near_full_entropy_compatible_code_scalar_moment_ladder.md}{Maintained source.}\par
+\subsection{A true near-full entropy compatible code with calibrated scalar energy and a growing relative moment ladder}
+
+Keep the original physical native \(U_N=e^{iN10^{-80}A_N}M_N\), \(N=41^n\), \(B=L^{-T}\) with expanding eigenvalue \(\lambda=3+2\sqrt2\), \(H=\log\lambda\), and actual ordered Bloch returns \(V_{\xi,m}\). There is no randomization of the physical map. Sources used directly are the adaptive actual local Fejér trace-energy theorem e97f243a, the near-critical holonomy HS channel theorem d77a9a9c, the exact chronological single-winding code 1d143f1f, and the sharp actual shifted-box moment theorem 6b1d2c85. The latter is the \textbf{unweighted sharp rectangle} theorem, not an extrapolation from the separate exponentially tapered source f6ebb98c.
+
+Fix \(0<a<b<\infty\) and \(aN\le m\le bN\). Let \(K=1+10^{-62}\) and \[
+\begin{gathered}
+R=\lfloor N^K\log(2N)\rfloor, \\
+g=\left\lceil2\log_\lambda R+(D_0+5)\log_\lambda\log(2N)+C_0\right\rceil, \\
+G=\left\lceil2\log_\lambda R+(2D_0+10)\log_\lambda(2N)+C_1\right\rceil .
+\end{gathered}
+\] Here \(D_0>0\) is any fixed desired logarithmic channel accuracy and \(C_0,C_1\) sufficiently large fixed coding guards as in 1d143f1f. Use \(s=1+\lfloor(m-G)/g\rfloor\), the dates \(t_i=(i-1)g\), and \(j_0=\lfloor(t_1+t_s)/2\rfloor\). For independent uniform integer labels \(k_i\in Q_R=[-R,R]^2\cap\mathbb Z^2\) form the \textbf{single actual compatible twist} \[
+ L_b=B^{-j_0}\sum_i B^{t_i}k_i,\qquad
+ \xi=B^{\lfloor m/2\rfloor}u_m(L_b),\quad u_m(l)=-(B^m-I)^{-1}l\bmod 1.
+\] Write \(\mathcal C_{N,m}\) for the resulting true subset of compatible twists. The coding proof of 1d143f1f gives injection of every tuple, including the unique all-zero tuple, and cardinality \[
+  |\mathcal C_{N,m}|=(2R+1)^{2s},\qquad
+  \log|\mathcal C_{N,m}|=Hm-O_{a,b,D_0}\big(m\log\log N/\log N+\log N\big).     \tag{1}
+\] Uniform tuple counting therefore means genuine uniform counting on \textbf{distinct} actual twists. The radius is slowly inflated relative to the critical winding scale; it adds no entropy loss to this asymptotic count.
+
+On this \emph{same} near-full entropy code, with \(y_\xi=\operatorname{tr}_N V_{\xi,m}\) and \(M_r=\mathbb E_{\xi\in\mathcal C}|y_\xi|^{2r}\), the following hold uniformly at every actual clock in the stated corridor: \[
+ \mathbb E_{\xi\in\mathcal C}|\operatorname{Tr}V_{\xi,m}|^2
+       =1+O\!\left(N^{-10^{-65}}+\frac{\log(2+\log(2N))}{\sqrt{\log(2N)}}\right)
+       =1+o(1),                                                            \tag{2}
+\] \[
+ \frac{M_{r+1}}{M_r}\le e^{-c e^{-D r}\log N},\qquad
+ \mathbb P_r\{|y_\xi|\ge e^{-c e^{-D r}\log N}\}
+                   \le e^{-c e^{-D r}\log N}\quad (1\le r\le c_*\log\log N).   \tag{3}
+\] Here \(r\) may be real, \(c,D,c_*>0\) are fixed constants of the actual sharp local theorem, and \(\mathbb P_r\) is the \textbf{genuine normalized power tilt on this same code} with density \(|y_\xi|^{2r}/M_r\). In particular, with some fixed \(c_1,\sigma>0\), \[
+ \Pr_{\mathcal C}\{|\operatorname{Tr}V_{\xi,m}|\ge N^{1-\sigma}\}
+       \le C N^{-2-c_1},\qquad
+ \mathbb E_{\mathcal C}|\operatorname{Tr}V_{\xi,m}|^{2p}
+       \le C_p N^{2p-2-\min(c_1,(2p-2)\sigma)}\quad(p>1\ {\rm fixed}).        \tag{4}
+\] An important distinction from the channel estimate of 1d143f1f is that the leading scalar second moment in (2) is calibrated \textbf{at the critical chronological spacing}. Multiplying that source's logarithmic \(2\to2\) channel error by \(N^2\) would not prove it. We instead use exact conditional actual twist shifts and positive sharp local scalar energy.
+
+For completeness the actual \(2\to2\) return channel estimate from that source also persists on this same code: \[
+\begin{gathered}
+\left\|\mathbb E_{\xi\in\mathcal C}\operatorname{Ad}(T_\xi^*V_{\xi,m}T_\xi)-\Pi\right\|_{2\to2} \le \rho_N^s+C_{D_0}(\log N)^{-D_0}+O_{D_0}(N^{-D_0}), \\
+\rho_N=\|\Phi_R-\Pi\|_{2\to2}\longrightarrow0.
+\end{gathered}\tag{5}
+\] Unlike (2)--(4), (5) uses the geometric chronological holonomy factorization and its conditional mean recursion. No second-moment unitary tensor design is asserted.
+
+\subsubsection{Proof of the exact conditional second moment}
+
+We first derive a uniform sharp-square scalar refinement of the actual Fejér theorem, for every \textbf{compatible} background and arbitrary date. Fix \(\eta\in X_m=\operatorname{Fix} B^m\), an arbitrary signed integer \(t\), and a uniform \(k\in Q_R\). The actual scalar of \(V_{\eta+B^t u_m(k),m}\) is unchanged by cyclically rerooting the ordered physical return by \(\lfloor m/2\rfloor-t\) steps, including all signs. This makes its actual compatible base \(\eta'+v_m(k)\), where \(\eta'=B^{\lfloor m/2\rfloor-t}\eta\) and \[
+ v_m(k)=-B^{\lfloor m/2\rfloor}(B^m-I)^{-1}k .
+\] On real lifts this is a balanced invertible real matrix with singular sizes comparable to \(\lambda^{-m/2}\) uniformly for odd as well as even \(m\) (the integer-half imbalance is bounded by \(\sqrt\lambda\)). Its determinant has absolute value \(1/D_m\), \(D_m=|\det(B^m-I)|=|X_m|\). The actual region \(\Omega=\eta'+v_m([-R,R]^2)\) is a parallelogram of fixed eccentricity and characteristic side length \(h_*\asymp R\lambda^{-m/2}\) in a tiny translated flat-torus chart. It contains exactly the compatible points corresponding to \(k\in Q_R\): translating by \(\eta'\) preserves the group, the balanced map inverse sends every compatible point in the region to an integer, and the entire small region embeds without identifications. Thus its normalized group counting mass is \((2R+1)^2/D_m\), equal to its flat area times \(1+O(R^{-1})\).
+
+The original e97f243a positive kernel \(\mathcal F_q=E_q\otimes E_q\), \(q=\lfloor\lambda^{m/2}/(100N^K)\rfloor\), has exact normalized counting mass one, and uniformly on every torus translate \[
+  \mathcal F_q*\mu=1+O(N^{-10^{-65}}),\qquad
+  \mu=D_m^{-1}\sum_{\xi\in X_m}|\operatorname{Tr}V_{\xi,m}|^2\delta_\xi .
+\] Its positive central lobe gives \(\mu\)-mass \(O(q^{-2})\) on every coordinate square of side \(1/q\). The square consequence of e97f243a (6), and positivity, therefore give on every axis-aligned square of side \(u\) with \(qu\ge1\): \[
+ \left|\mu(S)/u^2-1\right|
+       \le C\big[N^{-10^{-65}}+\log(2+qu)/(qu)\big].
+\] Tile the small chart around the fixed-eccentricity parallelogram \(\Omega\) by squares of side \(u=\sqrt{h_*/q}\). The inscribed and covering square unions differ in area by \(O(h_*u+u^2)\); positivity sandwiches \(\mu(\Omega)\) between their masses. Since \(q h_*\asymp\log(2N)\), the resulting relative error, including the exact normalized group mass versus area, is \[
+ O\left(N^{-10^{-65}}+\log(2+\log(2N))/\sqrt{\log(2N)}+R^{-1}\right).
+\] These estimates include atoms on boundaries by covering and interior square choices. A region crossing a chart seam is treated by its small real lift and periodic continuation. All constants are uniform in the compatible center, signed date, and corridor clock. Hence the conditional mean of the \textbf{actual} ordinary squared scalar for every such \(\eta+B^t u_m(k)\) equals the right side of (2). There is no arbitrary unitary exterior approximation or terminal gauge rephasing in this argument.
+
+\subsubsection{Lift to every independent pulse coordinate, then retain the whole physical code}
+
+The actual \(u_m\) is additive and \(B\)-equivariant on integer windings. Thus the compatible code equals the true twist \[
+ \xi=\sum_i B^{\lfloor m/2\rfloor-j_0+t_i} u_m(k_i).
+\] After fixing all indices except any chosen coordinate \(k_i\), its actual field is exactly \(\eta+B^{t}u_m(k_i)\) for a fixed compatible background \(\eta\) and fixed integer date \(t\). Applying the preceding uniform conditional mean (2) and then averaging proves (2) on the entire actual code. The same conditioning applies directly to the \textbf{sharp boundary-preserving} 6b1d2c85 (1),(2) on the full integer \(Q_R\) (one coordinate at a time). Its assumptions require only a fixed compatible background and the complete unweighted rectangle; there is no condition on how many other pulse coordinates were revealed. In particular with \(M_{r|{\rm others}}\) the previous moment in that fresh coordinate, its positive relative inequality is \[
+ M_{r+1|{\rm others}}\le a_N(r) M_{r|{\rm others}},\qquad
+ a_N(r)=e^{-c e^{-D r}\log N}.
+\] Average this inequality to obtain (3) with the actual unconditional \(M_r\). Its tilted-tail comparison is equivalently a linear bound on the unnormalized high-event \(|y|^{2r}\) mass by \(a_N(r)\) times the previous moment. Average that bound before dividing by the true unconditional \(M_r\), which is positive by (2). The unweighted high-event version for \(r=1\) likewise averages with its actual \(M_1\); (2) then gives the first of (4), and splitting \(|y|\ge N^{-\sigma}\) and its complement gives the second. There is no accumulated pathwise error, large-order denominator loss, or product of conditional probability gains in this reasoning.
+
+Finally, 1d143f1f's geometric composition, injection, and conditional mean-vector recursion use the radius R only through its explicit \(g,G\) guards and the traceless first-adjoint pulse mean norm bound \(\rho\le1/8\). d77a9a9c (1) at the present inflation \(R/N^K=\log(2N)+o(1)\) gives \(\rho_N\to0\), hence supplies that bound for large N. The finite end guard and exact quadratic scalar seam estimates are unchanged, yielding (1),(5) at this slowly inflated radius. Notice that (2)--(4) did not require transfer of scalar moments via this approximate channel and are valid on the exact same physical return subset.
+
+\textbf{Principal boundary.} The code has almost full limiting exponential entropy, not necessarily a positive fraction of the full compatible group. Zero twist is precisely the one all-zero code word and has weight \(|\mathcal C|^{-1}\), exponentially small. The results describe the actual prescribed compatible subset and arbitrary fresh-coordinate conditioning, neither independent physical gates nor the individual original mark-free return at \(\xi=0\). They give no strict full-pinned \(V_N\) value, no fixed-order Haar scalar limiting law, and no Sine-2 conclusion.
+
+\endgroup
