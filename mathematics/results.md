@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+28 December Dirac third wave: Three-direction sparse caustic ranks transfer the native third factorial law up to the square-root exponent; Power cancellation from one short closed native random window under arbitrary deterministic completion; Fixed-resolution one-state spectral thinning, identifying weak criterion and sharp inverse obstructions; Reversible-register signed deletion for distributed short successes in literal folded chronology; Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
 28 December Dirac second wave: Fixed-alphabet actual quantum observation bulk gap and regular-representation spectral laws; One short closed native pulse recovers the full common-origin weak point-process law almost surely; Uniform relative raw phase loss, Poisson rare-offset fields and full occupation census; Exact predetermined phase doublet susceptibility and cyclic-port phase-mean obstruction; Optimal positive-rank susceptibility at every fixed spectral multiplicity; Polynomial saving for actual quantum observation outlier dimension at fixed or growing alphabet and tensor degree. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
 
 28 December Dirac first wave: Stable actual classical finite-alphabet observation gap and quantum low-Weyl exclusion; One short native closed conjugation echo reads the complete moving local pair profile; Native unread-interval signed raw graph deletion and near-complete record phase blindness; Optimal rank-one spectral doublet susceptibility and sharp Sine-two Palm scaling; Native fixed-gap fourth-moment arithmetic reaches the square-root Cayley pair window. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
@@ -1219,7 +1221,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1930 registered claims: 1859 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1935 registered claims: 1864 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1386,7 +1388,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1820 claims)
+### TRACE family (1825 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3210,5 +3212,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2013` | **PROVED** | Exact predetermined phase doublet susceptibility and cyclic-port phase-mean obstruction |
 | `BGS-TRACE-2014` | **PROVED** | Optimal positive-rank susceptibility at every fixed spectral multiplicity |
 | `BGS-TRACE-2015` | **PROVED** | Polynomial saving for actual quantum observation outlier dimension at fixed or growing alphabet and tensor degree |
+| `BGS-TRACE-2016` | **PROVED** | Three-direction sparse caustic ranks transfer the native third factorial law up to the square-root exponent |
+| `BGS-TRACE-2017` | **PROVED** | Power cancellation from one short closed native random window under arbitrary deterministic completion |
+| `BGS-TRACE-2018` | **PROVED** | Fixed-resolution one-state spectral thinning, identifying weak criterion and sharp inverse obstructions |
+| `BGS-TRACE-2019` | **PROVED** | Reversible-register signed deletion for distributed short successes in literal folded chronology |
+| `BGS-TRACE-2020` | **PROVED** | Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

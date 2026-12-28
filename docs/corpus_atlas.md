@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2309 maintained proof notes; 10 topic views; 1930 core claim IDs.**
+**2315 maintained proof notes; 10 topic views; 1935 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1859 |
+| proved | 1864 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2107 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2113 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -149,6 +149,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [The single-point scalar pin obstruction survives affine conditioning and sparse minorization](../mathematics/fixed-map/conditioned_mark_pin_obstruction_companion.md) | `BGS-TRACE-1947` (proved) |
 | [Short-orbit conditioned determinant cancellation](../mathematics/fixed-map/conditioned_pseudoorbit_cutoff_20261130.md) | Consult proof and full ledger |
 | [A fixed-width moving window recovers the local spectral radius and the adelic height](../mathematics/fixed-map/consecutive_form_factor_heights.md) | `BGS-TRACE-385` (proved) |
+| [continuum_canonical_plateaux_and_large_void_counterexample](../mathematics/fixed-map/continuum_canonical_plateaux_and_large_void_counterexample.md) | Consult proof and full ledger |
 | [BGS-TRACE-029: convex weak-noise stability and unsigned deconvolution barrier](../mathematics/fixed-map/convex_pinch_weak_noise_and_deconvolution.md) | `BGS-TRACE-029` (proved) |
 | [Quartic coordinate return for the original fixed kick](../mathematics/fixed-map/coordinate_return_quartic.md) | `BGS-TRACE-108` (proved) |
 | [Corrected orbit determinant: sharp zero matching, pair statistics, and finite Jackson count polynomials](../mathematics/fixed-map/corrected_orbit_sharp_pair_and_jackson_L2.md) | `BGS-TRACE-1130` (proved) |
@@ -761,6 +762,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Fixed-order endpoint-contact topology and canonical global-occupation suppression](../mathematics/fixed-map/native_fixed_order_contact_topology_global_occupation_canonical_suppression.md) | `BGS-TRACE-1392` (proved) |
 | [Actual logarithmic two-end monitored escape at a nonpair fixed quadruple](../mathematics/fixed-map/native_fixed_quadruple_local_monitored_logarithmic_escape.md) | `BGS-TRACE-1265` (proved) |
 | [Fixed residual alphabet: exact discrete-grid obstructions to continuous-group deconditioning and a conditional native gap criterion](../mathematics/fixed-map/native_fixed_residual_alphabet_discrete_group_barriers_and_conditional_gap_criterion.md) | `BGS-TRACE-2001` (proved) |
+| [Fixed-resolution one-state spectral thinning and its sharp inverse obstructions](../mathematics/fixed-map/native_fixed_threshold_spectral_thinning_and_inverse_obstructions.md) | `BGS-TRACE-2018` (proved) |
 | [Macroscopic loss of fixed-depth Weyl color return](../mathematics/fixed-map/native_fixed_torsion_weyl_echo.md) | `BGS-TRACE-1020` (proved) |
 | [Direct fixed-band uniform gap, including a one-step singular gap at exact total zero](../mathematics/fixed-map/native_fixed_total_uniform_gap_direct_localization.md) | `BGS-TRACE-1283` (proved) |
 | [Fixed-word free Haar limits for the literal and bare maps (BGS-TRACE-993)](../mathematics/fixed-map/native_fixed_word_free_haar.md) | `BGS-TRACE-993` (proved) |
@@ -969,6 +971,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Native p-adic porous cross-polarization transfer and quantitative signed deletion](../mathematics/fixed-map/native_padic_porous_cross_polarization_signed_deletion.md) | `BGS-TRACE-1246` (proved) |
 | [Paired alphabet gap, even-clock sewing, and a derivative odd-clock decomposition](../mathematics/fixed-map/native_paired_charge_removal_and_odd_derivative.md) | `BGS-TRACE-1036` (proved) |
 | [Paired sine-residual cancellation and full native arithmetic-subgroup design at every fixed polynomial spacing](../mathematics/fixed-map/native_paired_sine_residual_and_all_polynomial_balanced_subgroup_gap.md) | `BGS-TRACE-1990` (proved) |
+| [BGS-TRACE-2020: an integral parabola incidence bound transfers the first six arithmetic factorial orders](../mathematics/fixed-map/native_parabola_sixth_rank_moment_cayley_window.md) | `BGS-TRACE-2020` (proved) |
 | [Native marked clock sparsity and exact hard-void Pell harmonic jumps](../mathematics/fixed-map/native_pell_hard_void_marked_clock_aliases.md) | `BGS-TRACE-1558` (proved) |
 | [Positional distribution of the physical cyclic rotations](../mathematics/fixed-map/native_physical_rotation_fractional_positional_distribution.md) | `BGS-TRACE-1413` (proved) |
 | [Physical ordinary-coordinate and coherent-aperture uncertainty for the actual nonlinear quantum map](../mathematics/fixed-map/native_physical_untransported_porous_coordinate_and_coherent_apertures.md) | `BGS-TRACE-1251` (proved) |
@@ -1053,6 +1056,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual repeated-mark trace-power Gaussian law and collective-calendar Fourier energy orthogonality](../mathematics/fixed-map/native_repeated_mark_trace_power_calendar_mass.md) | `BGS-TRACE-1949` (proved) |
 | [Structural p-adic residue-rank obstruction and conditional global Galois partition lifting](../mathematics/fixed-map/native_residue_rank_obstruction_and_global_galois_partition_lift.md) | `BGS-TRACE-1369` (proved) |
 | [Exact alignment cancellation and bounded cutoff smoothing](../mathematics/fixed-map/native_restart_fusion_and_clock_smoothing.md) | `BGS-TRACE-1019` (proved) |
+| [Reversible-memory exact signed deletion with many distributed short patches](../mathematics/fixed-map/native_reversible_memory_distributed_patch_signed_deletion.md) | `BGS-TRACE-2019` (proved) |
 | [Sharp cubic count-moment threshold for deterministic RMS canonical spectral transfer, and a larger actual bare vanishing-coupling window](../mathematics/fixed-map/native_rms_canonical_transfer_and_bare_cubic_window.md) | `BGS-TRACE-1977` (proved) |
 | [Absolute suppression of same-colour microscopic square energy](../mathematics/fixed-map/native_same_color_poisson_square_suppression.md) | `BGS-TRACE-1119` (proved) |
 | [Same-sign sparse winding families: analytic independent-date marked transfer](../mathematics/fixed-map/native_same_sign_sparse_winding_independent_dates.md) | `BGS-TRACE-1140` (proved) |
@@ -1087,6 +1091,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact arithmetic homoclinic stabilization and separated-excursion additivity for smooth realizable rational primitive action shifts](../mathematics/fixed-map/native_smooth_rational_action_homoclinic_stabilization.md) | `BGS-TRACE-1243` (proved) |
 | [Smooth microscopic path: canonical energy stability with quadratic occupancy control](../mathematics/fixed-map/native_smooth_subprincipal_canonical_energy.md) | `BGS-TRACE-1042` (proved) |
 | [Sparse conditional native design under exact arbitrary affine constraints](../mathematics/fixed-map/native_sparse_affine_conditioned_collective_design.md) | `BGS-TRACE-1941` (proved) |
+| [BGS-TRACE-2016: sparse caustic ranks transfer the third factorial law up to the square-root exponent](../mathematics/fixed-map/native_sparse_caustic_rank_third_factorial_cayley_window.md) | `BGS-TRACE-2016` (proved) |
+| [Power cancellation after randomizing one short closed window of a pinned physical word](../mathematics/fixed-map/native_sparse_closed_window_scrambling_uniform_deterministic_completion.md) | `BGS-TRACE-2017` (proved) |
 | [Exponentially accurate arithmetic conditioning after short sparse lag relations in the genuine scalar trace](../mathematics/fixed-map/native_sparse_lag_arithmetic_conditioning.md) | `BGS-TRACE-1860` (proved) |
 | [Native sparse minorized one-coordinate phase design: polylogarithmic random clocks suffice](../mathematics/fixed-map/native_sparse_minorized_collective_design.md) | `BGS-TRACE-1940` (proved) |
 | [Strengthened literal split Markov theorem: asymptotic rank-one transition via cohomological phase rigidity and sparse-grid Gram cancellation](../mathematics/fixed-map/native_split_asymptotic_rank_one_cohomological_gram.md) | `BGS-TRACE-1173` (proved) |

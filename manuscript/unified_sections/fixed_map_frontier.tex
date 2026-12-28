@@ -114355,3 +114355,779 @@ threshold. No full fixed-alphabet quantum norm gap, unmarked spectral
 limit, or BGS statement follows.
 \endgroup
 \endgroup
+
+% Dirac proof source SHA256: 13497044b1c1c7b41b55c71dbbd2020375295b0c18c9b69667d24d7642328647
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{BGS-TRACE-2016: sparse caustic ranks transfer the third factorial law up to the square-root exponent}\label{dirac-BGS-TRACE-2016-0-bgs-trace-2016:bgs-trace-2016-sparse-caustic-ranks-transfer-the-third-factorial-law-up-to-the-square-root-exponent}
+
+\subsection{1. Statement}\label{dirac-BGS-TRACE-2016-0-bgs-trace-2016:statement}
+
+Use the zero-characteristic bare \(M_N\) on \(N=41^n\), the native split position basis, and \(U_N(t)=e^{iNtA_N}M_N,\ u=N^2|t|\). Take the actual native Hermitian kick, or any Hermitian split Weyl array \(A_N\) with at most \(S\) terms, uniformly bounded coefficient sum, and \textbf{both} translation and frequency units modulo \(41\) in each term. \(S\) is fixed; individual labels and coefficients may depend on \(N\). Then:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  All compact Lipschitz and finite hard rectangle local \textbf{third factorial} common-origin statistics transfer to their exact bare arithmetic limits, uniformly on \[
+                0\le u\le b_N=o\!\big(\sqrt{N}/(\log(2N))^7\big).          \tag{1}
+  \] In particular every \(u=O(N^{1/2-\eta})\), \(\eta>0\), is covered. The second local factorial law and global canonical statistic already transfer on the larger logarithmic endpoint in TRACE-2009.
+\item
+  For each fixed \(k\ge4\), the same local \(k\)-factorial transfer holds uniformly for \[
+                   b_N=O(N^{\,1/3+2/(3(k+1))-\eta}),\quad \eta>0.          \tag{2}
+  \] These improve the third and higher order exponents \(1/3+1/(3k)\) of TRACE-2009. They are separate fixed-order statements, not a simultaneous increasing-order estimate. No conclusion is made at fixed nonzero \(\tau\), or about the crossover at \(u\asymp\sqrt N\).
+\end{enumerate}
+
+The new ingredient is \textbf{rank versus operator norm}, not interpolation of the same Frobenius estimate: on cut-distance dyads, two-sided arithmetic sparsity makes the combined small part norm less than one. The exceptional part has small third \emph{rank} moment. The p-adic graph estimates, including simultaneous support information in three different directions, are stated next.
+
+\subsection{2. Three-direction arithmetic sparsity}\label{dirac-BGS-TRACE-2016-0-bgs-trace-2016:three-direction-arithmetic-sparsity}
+
+Write \(p=41,\ T=5p^{n-1},\ L=u^2/N\). The bare teeth have indices \(l\bmod T\), and at position depth \(r\) the tooth subspace has rank at most eight. Every unit translation connects a positive depth only to depth zero. For one oriented Weyl, use the operators \(L_0=E_0WE_0,\ L_r=E_0WE_r\) for \(r\ge1\). The full Hermitian kick is the sum of these weighted pieces and adjoints, taking one half of the symmetric sum at depth zero; use the corresponding orientation from the Hermitian Weyl expansion. For each \(r<n\) put \(m=n-r\); a source tooth is \(l'=p^r v\), \(v\bmod 5p^{m-1}\), with unit split shift \(a\), unit frequency \(b\), and common principal character slope \(\kappa\in\mathbb Z_p^\times\). Let \(d=l-l'\), \(c_*=ab/\kappa\), and \[
+      e=\min(r,v_p(ab-\kappa d),v_p(v)),\qquad h=\min(r,v_p(ab-\kappa d)).
+\] Choose compatible integer tooth representatives. At cut wraps the principal restriction is unchanged, as justified in TRACE-2009 §§1--3. We use its stationary-phase and trivial entry estimates; the only additional information needed is where an entry of a given size can occur.
+
+Each depth splits into \(O(1+n)\) graph classes. In a class let \(A\ge1\) denote its \emph{amplitude parameter} (not a kick). With constants depending only on \(p\), every scalar matrix element between cycles on a class edge is at most \(C\sqrt{A/N}\), and:
+
+\begin{itemize}
+\tightlist
+\item
+  fixing either endpoint, the other endpoint has at most \(C(1+H/A)\) allowed teeth in any cyclic interval of \(H\ge1\) consecutive teeth;
+\item
+  fixing any tooth difference \(d\), at most \(CN/A^2\) shifts \(l'\bmod T\) give a class edge;
+\item
+  for certain assigned \(e_0\ge0\), all targets of this class belong to a \emph{fixed} residue modulo \(p^{e_0}\), all sources to a fixed residue modulo \(p^{r+e_0}\). Moreover \[
+                     A/p^{r+2e_0}\le C N^{1/3}.                         \tag{3}
+  \] The two-sided degree bound is for fixed opposite endpoint; the last assertion is a separate, coarser global row/column grid condition, needed only for \(k>3\).
+\end{itemize}
+
+\textbf{Simple and terminal classes.} If \(e<m-1\) and \(e<h\), the reduced phase is nonstationary and its sum vanishes. If \(e=h<r,\ e<m-1\), the squared entry is \(\le C p^e/N\). Use one class per \(e_0=e\), \(A=p^e\). Because \(p^e\mid v\) and \(p^e\mid ab-\kappa(l-l')\), we have \(l'\equiv0\bmod p^{r+e}\) and \(l\equiv c_*\bmod p^e\). These grids prove both degree bounds; the fixed-gap support fraction is at most \(C p^{-(r+e)}\le C A^{-2}\), and (3) follows. If \(e\ge m-1\), combine into one class with \(e_0=m-1,\ A=p^{m-1}\). The trivial squared entry \(\le C p^{-r}=Cp^m/N\) gives the claimed amplitude (the extra \(p\) is fixed). Here \(e_0\le r\) and the same two coarse residues apply; the source grid has at most five teeth. The preceding degree, fixed-gap, and (3) arguments apply again. This includes \(m=1\). At \(r=n\) there is one position, one source tooth and squared entries \(O_p(1/N)\); use \(A=1,e_0=0\). Its single source satisfies the counting version \(C(1+H/p^n)\) of the grid bound, even though \(p^n\) need not divide \(T\).
+
+\textbf{Cubic classes.} It remains that \(e=h=r<m-1\), and \(M=n-2r\ge2\). Set \(l'=p^{2r}w,\ l=c_*+p^r z\); \(z\) can be p-adic but consecutive target indices on this grid increment it by one. The actual character discriminant of TRACE-2009 is \[
+ \Delta=(\kappa(p^r w-z))^2-4ab\kappa w.
+\] Let \(s=\min(v_p(\Delta),\lfloor2M/3\rfloor)\), treating infinite valuation as the cutoff. Take \(e_0=r,\ Z=p^{s/2},\ A=p^rZ\). This gives \(O(1+M)\) classes. The bound (5) of TRACE-2009 and cycle normalization give squared entry \(\le C A/N\), including the cutoff since flooring costs at most \(p^{1/2}\). For each fixed \(d\), \(\Delta=((ab-\kappa d)/p^r)^2-4ab\kappa w\) is affine in \(w\) with unit slope. If the coarse congruence in \(d\) fails there are no edges. Otherwise the condition \(p^s\mid\Delta\) specifies one class of \(w\bmod p^s\); the \(5p^{M-1}\) consecutive admissible source indices give at most \(C N p^{-2r-s}=CN/A^2\) of them. Here \(s\le M-1\); this also makes all class tests consistent with the circular periods. Equivalently, on the top class use this divisibility as a majorant, not a claim that the valuation equals the cutoff.
+
+Fixing the source \(w\), \(\Delta\) is quadratic in \(z\) with unit leading term. For any odd prime, roots of a unit-leading quadratic modulo \(p^s\) lie in at most two residue classes modulo \(p^{\lceil s/2\rceil}\). Indeed complete the square. For \(x^2\equiv D\bmod p^s\) with \(p^s\mid D\) there is only one residue modulo this smaller modulus. Otherwise the valuation must be \(2a<s\); after division the unit roots are the two signs modulo \(p^{s-2a}\), giving at most two classes of \(x\bmod p^{s-a}\), hence the stated bound. This includes \(s=0\) trivially. Thus for \(H\) consecutive target teeth the degree is \(\le C(1+H/(p^r Z))\). In the opposite direction fix \(z\). If \(r=0\), the polynomial in \(w\) is also unit-leading quadratic. If \(r>0\), it reduces to a linear polynomial of unit slope modulo \(p\), and its derivative is \(2\kappa^2 p^r(p^r w-z)-4ab\kappa\), everywhere a unit. Each solution modulo \(p^a\) has exactly one lift modulo \(p^{a+1}\) by the one-digit linear Taylor formula. There is therefore at most one class of \(w\bmod p^s\). In both cases the number of source teeth in length \(H\) is \(\le C(1+H/(p^{2r} Z))\le C(1+H/A)\). A cyclic interval can be split into at most two ordinary intervals; constants include this and the two signs. Finally \(l\equiv c_*\bmod p^r,\ l'\equiv0\bmod p^{2r}\) and \[
+ A/p^{3r}=p^{-2r}Z\le p^{-2r}p^{(n-2r)/3}\le N^{1/3}.
+\] This proves the claimed three-direction structure, independently of any sign cancellation between the Weyl coefficients.
+
+\subsection{3. Schur norm on cut dyads and the exceptional rank moment}\label{dirac-BGS-TRACE-2016-0-bgs-trace-2016:schur-norm-on-cut-dyads-and-the-exceptional-rank-moment}
+
+Fix \(0<\epsilon<\min(1,(N/T)/8)\) and either sign of the native Cayley cut. At cut \(j\) use the positive bare spectral weights \(g(j-l)=|\cot(\pi((j-l)/T\pm\epsilon/N))|\), as in TRACE-1998/2004. Decompose the integer circular distance to \(j\), with one added, into dyads \(X\le1+\operatorname{dist}_T(j,l)<2X\), and independently \(Y\) for \(l'\), where \(X,Y\) are powers of two. Each dyad is a union of at most two arcs of length \(O(X)\), respectively \(O(Y)\), and \(g(j-l)\le C_\epsilon N/X\). The cut-dyad choice uses no perturbed eigenvectors.
+
+Expand the main Cayley term \((Nt/2)|D|^{-1/2}A_N|D|^{-1/2}\) in arithmetic graph classes, cut dyads, and the finitely many Weyls as above. Write it as a sum of pieces and their adjoints; a fixed scalar coefficient is absorbed into the bounds. There are at most \(J=C_S(1+n)^4\) pieces per cut: \(O(n)\) depths, \(O(n)\) types per depth (the simple contents and the cubic valuations are alternative cases), \(O((1+n)^2)\) cut dyad pairs. Pad the list by zero pieces if needed. Let \(B_{j,\tau}\) be any one of these, with \(X,Y,A\) fixed by its type \(\tau\), independent of \(j\).
+
+A nonzero scalar entry of \(B_{j,\tau}\) is \(\le C_\epsilon\sqrt{LA/(XY)}\) in absolute value. Each scalar row has at most \(C(1+Y/A)\) entries and each column \(C(1+X/A)\) (rank at most eight per depth tooth). By the row/column sum inequality \(\|B\|_{\rm op}^2\le\|B\|_1\|B\|_\infty\), where these are maximum absolute column and row sums, \[
+ \|B_{j,\tau}\|_{\rm op}^{\,2}
+ \le C_\epsilon L\frac A{XY}(1+X/A)(1+Y/A)
+ \le C_\epsilon L\big(3+A/(XY)\big).                           \tag{4}
+\] The same bound holds for the adjoint, without a positivity assumption on \(B_{j,\tau}\).
+
+Call a class/box \textbf{exceptional} if \(XY\le C'_\epsilon L J^2 A\), with a sufficiently large fixed \(C'_\epsilon\). In the announced windows \(LJ^2\to0\). Therefore the sum of all nonexceptional pieces and their adjoints has operator norm \(<1/2\) for large \(N\), by (4) and the triangle inequality (choose \(C'_\epsilon\) to absorb all fixed factors). The higher tangent correction \(E=\tan(Nt A_N/2)-(Nt/2)A_N\), after weighting, has squared Frobenius norm at \emph{each} cut \(\le C_\epsilon u^6N^{-3}=C_\epsilon L^3\), by the summed nonnegative correction estimate of TRACE-1998/2004; its norm is therefore \(o(1)\). The retained part including the correction is Hermitian of operator norm \(<1\). Subtracting it from the bare signature matrix cannot change its strictly negative inertia, since the eigenvalues of that signature are \(\pm1\). Reintroducing the exceptional Hermitian sum changes inertia by at most its rank, even at a zero of the final pencil. Thus for the absolute pole-inclusive cut discrepancy, \[
+                    D_j^\pm\le 2\sum_{\tau\ {\rm exceptional}} R_{j,\tau},
+             \qquad R_{j,\tau}=\operatorname{rank} B_{j,\tau}.            \tag{5}
+\] Here rank bounds both directions of the possible inertia change; an adjoint pair need not be separately Hermitian. If \(u=0\) the discrepancy is zero.
+
+Write \(\langle f\rangle=N^{-1}\sum_{j\bmod T} f(j)\). First \(R_{j,\tau}\le C\min(X,Y)\) by the numbers of permitted scalar rows and columns. For its mean, rank is at most a constant times the number of class edges in the box. Write \(x=j-l,\ y=j-l'\), so \(d=y-x\) is fixed for each of the \(O(XY)\) choices of offsets and does not change as \(j\) varies. The fixed-gap condition of §2 then permits at most \(C N/A^2\) cuts for each offset pair. Therefore \[
+ \langle R_{j,\tau}\rangle\le C XY/A^2,\qquad
+ \langle R_{j,\tau}^3\rangle
+   \le C\min(X,Y)^2 XY/A^2
+   \le C(XY/A)^2
+   \le C_\epsilon L^2 J^4                                      \tag{6}
+\] for every exceptional box. This is the point at which the third power becomes available: one mean edge count and two powers of the smaller side exactly cancel both side lengths. Equation (5) with the triangle inequality in normalized \(\ell^3\) now gives \[
+                        \langle (D^\pm)^3\rangle\le C_\epsilon L^2 J^7. \tag{7}
+\] This tends uniformly to zero on (1), since \(J=O((1+n)^4)\), \(L=u^2/N\) and \(n=\log_p N\).
+
+For higher powers use the additional coarse row/column grids of §2: the cut box has at most \(C(1+X/p^{e_0})\) occupied scalar rows and \(C(1+Y/p^{r+e_0})\) occupied scalar columns. Their minimum is at most \(C(1+\sqrt{XY/p^{r+2e_0}})\). On the exceptional boxes, (3) gives \[
+ R_{j,\tau}\le C_\epsilon(1+J\sqrt L\,N^{1/6})
+              =C_\epsilon(1+JuN^{-1/3}).
+\] Consequently \(\max D_j^\pm\le C_\epsilon J(1+JuN^{-1/3})\). Combining with (7) for any fixed \(k\ge4\), \[
+ \langle(D^\pm)^k\rangle
+   \le C_{k,\epsilon} L^2 J^7
+               [J(1+JuN^{-1/3})]^{k-3}.                         \tag{8}
+\] For \(u=O(N^\alpha)\) with \(\alpha>1/3\), the largest power of \(N\) here has exponent \(4\alpha-2+(k-3)(\alpha-1/3)=(k+1)\alpha-(k+3)/3\). For \(\alpha\le1/3\) the exponent is at most \(-2/3\). All fixed logarithmic factors are absorbed by the margin in (2). The correction, \(LJ^2=o(1)\), and all cut estimates are uniform over those windows.
+
+\subsection{4. Spectral readout and limits}\label{dirac-BGS-TRACE-2016-0-bgs-trace-2016:spectral-readout-and-limits}
+
+Use the exact cut-to-count implication of TRACE-1998 §§4--5 and TRACE-2004 §3, as in TRACE-2009 §4. Counts of neighborhoods of the bare teeth and of the separating gaps, in the fixed half-open convention including actual eigenvalues at a bare antipodal pole, differ from the bare counts by sums of the two neighboring \(D^\pm\)'s. Match at most the original tooth occupancy at each tooth within unfolded distance \(\epsilon\). The normalized \(k\)th moment of both unmatched source and unmatched destination bin counts vanishes by (7) or (8). The matched local counts have bounded fixed moments by the bare depth formula. Discrete Hölder and the finite support radius control the contribution of every tuple containing an unmatched label, while matched tuples change Lipschitz tests or common-origin hard-rectangle averages by \(O_f(\epsilon)\). Sending \(\epsilon\downarrow0\) after the limsup proves (1)--(2).
+
+Neither an individual caustic entrywise bound nor fixed-gap fourth moments alone imply (4); both directional degree controls are needed. In particular an \(H\times H\) matrix with every entry \(1/H\) has norm one, whereas a single matching with the same nonzero entries has norm \(1/H\). The new rank argument sums the exceptional pieces individually and hence only asserts the fixed \(S\) class above, not the unrestricted Wiener class of TRACE-2009. The varying-coupling arithmetic law is not a statement for the literal fixed coupling \(10^{-80}\). Inputs: the split character normalizations, fixed-gap discriminant and stationary-phase bounds of TRACE-2009; depth grids and rank inertia of TRACE-2004; original pole-inclusive Cayley readout and tangent remainder of TRACE-1998. No additional external arithmetic result is assumed. The finite verification is scoped to the graph support, cut/rank estimates and small arithmetic cases, not the full stationary-phase or limiting theorem.
+\endgroup
+
+% Dirac proof source SHA256: d7d83cbeafcbb1eede3a663b9ad703a1865b79c0ceb33d62a41169c9c404f21c
+\begingroup
+\setlength{\emergencystretch}{6em}
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Power cancellation after randomizing one short closed window of
+a pinned physical
+word}\label{dirac-BGS-TRACE-2017-0-bgs-trace-2017:power-cancellation-after-randomizing-one-short-closed-window-of-a-pinned-physical-word}
+
+\textbf{Registry:} BGS-TRACE-2017. Scoped mathematical and finite
+verification; integrated exact-head checks remain required.
+
+\textbf{Scope.} The word outside a single short window may be
+\emph{fully prescribed}, even the original unmarked word. Inside the
+window the actual high phase marks in one finite subgroup are used. This
+is a quantitative trace estimate for an auxiliary sparse, genuinely
+closed translated-kick ensemble. It is not a trace estimate at its
+single zero history.
+
+\subsection{Statement}\label{dirac-BGS-TRACE-2017-0-bgs-trace-2017:statement}
+
+Let \(U=U_N\) be the literal physical propagator, \(Z=W_{v_0}\) its
+native primitive modulation, \(N\) odd, and \(K\mid N\) with
+\(K\ge K_0\) as in the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_finite_alphabet_stable_classical_pair_gap.md}{native
+stable classical gap}. Let \(h=N/K\). For independent uniform
+\(m_0,\dots,m_{t-1}\in\mathbb Z/K\) put \[
+  Y_t=(Z^{h m_{t-1}}U)\cdots (Z^{h m_0}U),\qquad \tau_N=N^{-1}\operatorname{Tr}.
+\] There are map-dependent \(b,c,C>0\) such that \[
+ \sup_{\|D\|_{\rm op}\le1}\ \mathbb E|\tau_N(Y_t D)|^2
+       \le C\exp[-c\min(t,b\log N)]                               \tag{1}
+\] for every \(t\ge1\) and sufficiently large \(N\), simultaneously for
+the admissible alphabets. The deterministic completion \(D\) need not
+quantize any classical observable or map. In particular at any forward
+clock \(d\ge t\), fix every mark outside the window to zero; then
+\(D=U^{d-t}\) by cyclicity. For \(t=\lfloor b\log N\rfloor\), (1) gives
+a genuine unnormalized estimate
+\(\mathbb E|\operatorname{Tr}(Y_tU^{d-t})|^2\le C N^{2-\kappa}\), with
+\(\kappa=bc>0\). Other deterministic prefix and suffix words are allowed
+as well. If \(t\to\infty\) arbitrarily slowly one still gets \(o(N^2)\).
+
+For \(t\ge2\) condition the gauge recursion
+\(s_0=0,\ s_{j+1}=Cs_j+m_j v_0\bmod K\) inside this window on \(s_t=0\),
+where \(C\) is the native bare cat on Weyl labels. The right side of (1)
+is then multiplied by at most \(K^2\). At every sufficiently large
+\textbf{fixed} \(K\) the trace power saving survives this conditioning.
+With zero exterior marks the exact physical trace intensity on the
+closed event equals that of a product of the original literal kicks,
+genuinely Weyl translated only inside this one contiguous window, and
+otherwise identical to the native pinned word; only a scalar phase is
+discarded. This follows by the exact gauge identity of
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_closed_weyl_gauge_translated_kick_bridge.md}{TRACE-1967
+§1}, not a classical comparison of trajectories. No nontrivial bound at
+a fixed \(K<K_0\) is asserted.
+
+\subsection{1. Classical chronological contraction, with no randomized
+observation
+type}\label{dirac-BGS-TRACE-2017-0-bgs-trace-2017:classical-chronological-contraction-with-no-randomized-observation-type}
+
+Let \(P\) denote the unweighted classical \(K\)-point phase projection
+and \(F\) the unitary pullback of the literal one-body classical map in
+the matching signed Weyl convention. The physical marked transfer for
+one fresh step is \(PF\) or its opposite-convention adjoint/reordered
+version. The three backward projections \(P_j=F^{-j}PF^j,\ 0\le j\le2\),
+are \emph{exactly} the three actual zero-coset subgroups of
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_collective_total_hop_classical_gap_quantum_delocalization.md}{TRACE-1917
+§1} on the \(K\)-grid. The centered one-body norm of \((P_0+P_1+P_2)/3\)
+is \(\le q_*<1\) uniformly by the stable classical pair gap. On
+\(\operatorname{ran}P_0\), the elementary projection-loss comparison of
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_fixed_alphabet_quantum_regular_bulk_law.md}{the
+quantum bulk law §4} gives
+\(\|P_2P_1x\|^2\le\langle x,(P_0+P_1+P_2)x/3\rangle\) for unit \(x\). It
+follows \(\|P_2P_1P_0|_{1^\perp}\|\le\sqrt{q_*}\). Now
+\((PF)^3=F^2(P_2P_1P_0)F\); unitary conjugacy handles \(FP\) and taking
+adjoints the opposite order. Thus for the physical transfer \(H\) and
+its adjoint, \[
+ \|H^t|_{1^\perp}\|=\|(H^*)^t|_{1^\perp}\|
+      \le q_*^{\lfloor t/3\rfloor/2}.                              \tag{2}
+\] There are no independently chosen generator types in this classical
+or quantum chronology.
+
+\subsection{2. A localized quantum trace estimate uniform in an
+arbitrary
+completion}\label{dirac-BGS-TRACE-2017-0-bgs-trace-2017:a-localized-quantum-trace-estimate-uniform-in-an-arbitrary-completion}
+
+Use the positive cubic smooth partition of the physical two-torus in the
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_fixed_alphabet_polynomial_quantum_outlier_count.md}{polynomial
+outlier count §2}: mesh \(\delta=1/L\) with integer \(L\ge4\), real
+\(a_i\), \(b_i=a_i^2\), \(A_i=\operatorname{Op}_N(a_i)=A_i^*\),
+\(\sum_i a_i^3=1\). There are \(O(\delta^{-2})\) supports of fixed
+overlap and diameter \(O(\delta)\); fixed derivatives of order \(j\) are
+\(O_j(\delta^{-j})\). Set \(\beta_i=\int b_i\), so
+\(\sum_i\beta_i^2=O(\delta^2)\) and \(\sum_i\|b_i\|_2^2=O(1)\). Write
+\(\|\cdot\|_{2,N}\) for normalized HS. All constants, including a finite
+power \(A\) and a factor \(B>1\), are independent of \(N,K,t,D\);
+increase them as necessary.
+
+Put \(C_w=Y_t\) for the actual random word. The cubic HS trace
+inequality of that same section, now with \(C_wD\) in place of \(C_w\),
+gives whenever \(N^{-1}\delta^{-A}\le1\), \[
+ |\tau_N(C_wD)|^2\le C N^{-1}\delta^{-A}
+     +C\sum_i\tau_N\bigl((C_w^*A_i^2 C_w)(D A_i^2D^*)\bigr).
+ \tag{3}
+\] Indeed use \(\|\sum_i A_i^3-I\|_{\rm op}\le C N^{-1}\delta^{-A}\),
+\(\sum_i\|A_i\|_{2,N}^2\le C\), and apply Cauchy--Schwarz to
+\(\sum_i\tau_N((A_i C_w D A_i)A_i)\). Squaring uses
+\(\|C_wD\|_{\rm op}\le1\). The trace in (3) is the squared HS norm of
+\(A_i C_w D A_i\), hence positive. Crucially it is the factor
+\textbf{not containing \(D\)} which is propagated by Egorov.
+
+For the literal single step, the mark is exact torus translation and the
+cat is exact ordinary Weyl covariance with the native signed convention.
+Fixed-kick sine/Duhamel gives normalized-HS control for fixed finite
+Sobolev norms, as in
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_classical_microlocal_subcritical_quantum_commutator_spectral_uncertainty.md\#eq:subcritical-fixed-time-sine-transfer}{TRACE-1398,
+subcritical fixed-time sine transfer} and
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_collective_all_fixed_order_logarithmic_gap_and_balanced_design.md}{TRACE-1932
+§2, (8)--(10)}. The possible representative aliases of the fixed linear
+bijection involve only frequencies \(\gtrsim N\), with the same smooth
+Sobolev tail. The physical marked maps and their inverses form a compact
+smooth family. Telescoping exactly as in the polynomial outlier count
+§1, and averaging over the independent marks, gives \[
+ \left\|\mathbb E_w(C_w^*A_i^2 C_w)-\beta_i I\right\|_{2,N}
+   \le q_*^{\lfloor t/3\rfloor/2}\|b_i-\beta_i\|_2
+           +C N^{-1}B^t\delta^{-A_1}.                               \tag{4}
+\] For clarity, first replace \(A_i^2\) by \(\operatorname{Op}_N(b_i)\),
+with \(O(N^{-1}\delta^{-A_1})\) error by the ordinary Weyl product
+phase. Propagate this symbol by the word's matching physical map with
+\(O(N^{-2}B^t\delta^{-A_1})\) error. Averaging the pullbacks gives
+\(H^t b_i\) or \((H^*)^t b_i\) in the consistent convention, bounded on
+the centered part by (2). The native normalized-HS alias estimate
+\(\|\operatorname{Op}_N f\|_{2,N}\le\|f\|_2+C N^{-s}\|f\|_{H^s}\),
+\(s>1\), contributes at most \(C N^{-s}B^t\delta^{-A_1}\) for these
+smooth symbols, since each step grows the needed Sobolev norms by at
+most a fixed factor. This proves (4) without using any approximation of
+\(D\).
+
+Also
+\(\|DA_i^2D^*\|_{2,N}\le\|A_i^2\|_{2,N}\le\|b_i\|_2+CN^{-1}\delta^{-A_1}\),
+by the same product and alias estimates. Since \(D\) is a contraction,
+\(\tau_N(DA_i^2D^*)\le\tau_N(A_i^2)=\beta_i+O(N^{-1}\delta^{-A_1})\).
+Insert (4) into the expectation of (3) and apply HS Cauchy--Schwarz to
+each centered remainder. The constants contribute
+\(C\sum_i\beta_i^2=O(\delta^2)\), and
+\(\sum_i\|b_i-\beta_i\|_2\|b_i\|_2=O(1)\). Absorb the \(O(\delta^{-2})\)
+errors into one enlarged finite exponent. This gives \[
+  \sup_{\|D\|_{\rm op}\le1}\mathbb E|\tau_N(Y_tD)|^2
+    \le C\left(\delta^2+q_*^{\lfloor t/3\rfloor/2}
+                         +N^{-1}B^t\delta^{-A}\right).               \tag{5}
+\] Take \(r=q_*^{1/6}<1\), \(L=\max(4,\lceil e^{ut}\rceil)\) where
+\(2u>|\log r|\), and choose \(b>0\) sufficiently small that
+\(b(\log B+Au+|\log r|)<1\). Then for \(t\le b\log N\) the right-hand
+side is \(O(r^t)\). For longer \(t\) retain only the last
+\(\lfloor b\log N\rfloor\) independent fresh steps, conditioning on all
+earlier marks so their product with \(D\) is another contraction. This
+proves (1).
+
+\subsection{3. Closed physical window and sharp obstruction to a uniform
+pin
+extraction}\label{dirac-BGS-TRACE-2017-0-bgs-trace-2017:closed-physical-window-and-sharp-obstruction-to-a-uniform-pin-extraction}
+
+For odd \(K\), \(v_0,Cv_0\) are a basis modulo \(K\): their integer
+determinant is a unit at every odd modulus as in TRACE-1967. Thus for
+prescribed first \(t-2\) marks the two final marks prescribe the
+endpoint bijectively and \(\mathbb P(s_t=0)=K^{-2}\). Positivity in (1)
+gives the conditional bound. On closure the exact gauge vanishes
+identically outside the window when all exterior marks are zero; hence
+the literal translated-kick assertion. For fixed \(K\), at least a
+\(1-O_K(N^{-\kappa/2})\) fraction of closed histories have
+\(|\operatorname{Tr}|\le N^{1-\kappa/4}\) when
+\(t=\lfloor b\log N\rfloor\), by Markov's inequality.
+
+There is an exact limitation on using such an estimate \emph{uniform
+over completions} to remove the final window. Take the legitimate
+deterministic unitary completion \(D=(U^t)^*\). At the all-zero internal
+history \(Y_tD=I\) exactly, so the left side in (1) is at least
+\(K^{-t}\), and its closed conditional analogue at least \(K^{-(t-2)}\).
+This sharpens the logical distinction between a sparse randomized window
+and a fixed one: no uniform-in-completion moment bound can make division
+by the probability of the single zero history yield a nontrivial upper
+bound. This adversarial completion uses an inverse and is not asserted
+to be \(U^{d-t}\) for a positive Heisenberg clock. Neither that example
+nor (1) settles the actual all-zero pinned trace. The unnormalized
+exponent \(2-\kappa\) is strictly better than the trivial \(2\) but not
+the target form factor.
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: ee132e883d9a753903933f8a6cad0a8e3e1e913258f786f070138c39b56039bc
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Fixed-resolution one-state spectral thinning and its sharp inverse obstructions}\label{dirac-BGS-TRACE-2018-0-bgs-trace-2018:fixed-resolution-one-state-spectral-thinning-and-its-sharp-inverse-obstructions}
+
+\textbf{Proposed BGS-TRACE-2018.} Uses the fixed-degree balanced native twirl of TRACE-2003 on the short, exactly closed pulse of TRACE-2006 and the uniform simplex-moment comparison and empirical weight limit of TRACE-2011, not a local law for the literal kicked map. All thresholds are in normalized spectral mass, not in angle resolution. The reference spectra below are prescribed before the pulse draw; none is declared to be the native map.
+
+\textbf{Setup.} At \(N=41^n\) take the literal exactly closed \(d=N^{o(1)}\) pulse \(Y_N\) and fixed deterministic unit vector \(v_N\) of \href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md}{TRACE-2011}. Let the passive observable \(U_N\) be deterministic and simple. Its eigenangles are \(2\pi x_i/N\), with orthonormal eigenvectors \(\psi_i\), and \(W_i=N|\langle\psi_i,Y_Nv_N\rangle|^2\). The unweighted input \(\xi_N^X=\sum_{i,k}\delta_{x_i-X+kN}\) uses just the uniform common origin \(X\) on the length-\(N\) circle. The complete one-state scalar return sequence determines its positive spectral measure, with atoms \(W_i/N\). The conclusions concern ideal spectral data, not finite-precision resolution of nearly coincident eigenangles or numerical conditioning. On the literal family, simplicity is the separate finite BGS-FM-008 input, not a consequence of the pulse. Native TRACE-1115 already gives exact nonthresholded visibility for two chosen coordinate seeds but no quantitative mass guarantee there. TRACE-434 already gives the one-state exponential-marking principle for a different randomized preparation. The present assertion has a genuinely fixed positive weight threshold, an identifying Bernoulli rather than exponential comparison, and the limitations below.
+
+\subsection{Positive detection threshold: criterion through independent Bernoulli thinning}\label{dirac-BGS-TRACE-2018-0-bgs-trace-2018:positive-detection-threshold-criterion-through-independent-bernoulli-thinning}
+
+Fix any \(c>0\). For a simple prescribed passive unitary and the single frozen native state of TRACE-2011, keep precisely the locations of its observable spectral atoms with mass greater than \(c/N\) and drop their weights. Let \(\chi_{N,c}^X\) be that unfolded point process. Thus one need \emph{not} let the relative detection threshold tend to zero to obtain an identifying weak criterion. Put \(p=e^{-c}\) and \(\Phi_p(f)=-\log(1-p+p e^{-f})\). Under any joint coupling of the pulse laws, on one probability-one event for every \(c>0\) and \(0\le f\in C_c(\mathbb R)\), \[
+ E_X e^{-\langle\chi_{N,c}^X,f\rangle}
+     -E_X e^{-\langle\xi_N^X,\Phi_p(f)\rangle}\longrightarrow0.          \tag{1}
+\] The right side being compared is exactly the Laplace functional of the original deterministic common-origin process with an \textbf{independent Bernoulli-\(p\) retention of each label}. Retention in the observed left side is deterministic after freezing the pulse and is not presumed independent at finite \(N\). For every point-process law \(\nu\), the native origin laws converge to \(\nu\) if and only if the conditional origin laws of the observed retained spectrum converge almost surely to the independent \(p\)-thinning of \(\nu\). This holds along any subsequence on the same event. Simplicity is needed to interpret the per-label threshold as a function of one-state spectral masses; choices of eigenvectors inside a repeated eigenspace are not physically resolved by that measure.
+
+\textbf{Proof of the quenched comparison.} Fix an interval \(J\) of length \(b\) that contains the support of \(f\), and a cutoff \(R\). At each origin \(X\) with \(j\le R\) labels in \(X+J\), store the \(j\) ordered relative positions in \(J\) and their corresponding \(j\) weights. At other origins store an empty list. View this as a finite disjoint union of spaces \(J^j\times[0,\infty)^j\), taking \(J\) closed; hitting a boundary has origin probability zero. The order assigns distinct eigenvalue labels even before taking a limit. Compare the distribution of these lists over origins at frozen pulse with the deterministic list law using i.i.d. exponentials at the same positions and the identical cutoff.
+
+For each fixed list length \(j\), exponents \(a_i\ge0\), and bounded continuous positional tester \(h\) on \(J^j\), compare the integrals of \(h(x)\prod_{i=1}^j w_i^{a_i}\) on this component. Exactly as in TRACE-2011 (5), their mean-square difference is \(O_{R,a,h,b}(1/N)\): a one-origin monomial uses at most \(R\) labels; distinct origin windows use disjoint label sets except for probability \(2b/N\); the latter contribution is uniformly bounded in absolute value before integration, using the degree \(2\sum a_i\) simplex comparison. The comparators here use independent exponentials coordinate-wise, not indicators inserted into a polynomial comparison. Thus almost surely all such moment differences tend to zero on a dense countable family of \(h\) (use rational polynomials on the compact positional box), all nonnegative multi-indices and integer cutoffs.
+
+The two families of list laws are tight since the positions range over a compact set and all weight moments are bounded on this event. Along any subsequence take further weak limits of both. The deterministic positional law on each component has a further weak limit \(\gamma_j\); the comparator there is exactly that positional law times \({\rm Exp}(1)^{\otimes j}\). Higher moment bounds give uniform integrability of each monomial. Consequently on the component each limiting law has the same mixed polynomial moments against every continuous \(h\). For nonnegative \(h\) these moments determine the measure in the \(w\) coordinates: its total-mass-normalized marginals and the sum of its coordinates have the same finite positive exponential moment near zero as the product-exponential comparator (expand the sum's moments). The joint Laplace transform then agrees in a neighborhood of zero by its convergent power series, and hence at all positive arguments by analyticity in each coordinate. Integrating against the continuous \(h\)'s determines the whole joint law. A component of zero limiting mass contributes nothing. In particular the limits coincide, with no mass at any threshold \(w_i=c>0\). Therefore the bounded function \[
+           (x,w)\ \longmapsto\
+       \exp\big(-\textstyle\sum_i f(x_i)\mathbf1_{\{w_i>c\}}\big)
+\] has convergent, equal integrals in each subsequential limit. Threshold discontinuities have comparator probability zero; they were not treated as exact tensor polynomials. Removing the cutoff costs at most \(2b/R\) for the two bounded integrals, since the input origin-averaged count is \(b\); send \(R\to\infty\). Integrating the comparator Bernoulli labels gives (1). It suffices in these steps to take \(J=[-j,j]\) with integer \(j\) to cover all compact tests. The same probability-one event identifies all joint weak subsequential list limits; equivalently one can extend rational positive thresholds using the TRACE-2011 empirical weight limit (6) to bound the fraction of labels in a shrinking threshold band. Both retained and original processes have origin-averaged mass at most \(b\) on \(J\), so continuous tests may also be approximated uniformly. The theorem remains true at any moving thresholds \(c_N\to c>0\), by the same empirical-band bound.
+
+\textbf{Why fixed-probability thinning can be inverted.} The function \(\Phi_p\) is invertible on bounded tests with \(0\le h<-\log(1-p)\) uniformly: its inverse at such \(h\) is \(-\log((e^{-h}-1+p)/p)\), nonnegative and compactly supported if \(h\) is. Thus equality of \(p\)-thinnings implies equality of the unthinned Laplace functionals at \(u f\) for each fixed nonnegative compact \(f\) and all small \(u>0\). The scalar functions \(u\mapsto E e^{-u\langle\xi,f\rangle}\) are analytic for \({\rm Re}\,u>0\) (the real part separated from zero bounds every derivative); uniqueness extends the identity to \(u=1\). This proves injectivity for locally finite laws without assuming factorial moments. The input and retained conditional laws are tight by their bounded first intensities, so this injectivity and (1) prove both implications. At fixed \(c>0\) the retained law is not generally close in local TV to the unthinned law; it is an identifying \emph{weak} comparison with independent thinning. It does not assert numerical stability of the analytic inversion or of extracting unresolved neighboring atoms from noisy Fourier data. No sine-process or canonical limit is evaluated here.
+
+\subsection{Explicit calibration and inverse instability}\label{dirac-BGS-TRACE-2018-0-bgs-trace-2018:explicit-calibration-and-inverse-instability}
+
+For an actual Haar column comparator in any deterministic basis, the simplex law gives a useful exact fixed-threshold check: for \(k\) distinct specified labels the probability of retaining them all is \[
+           (1-kc/N)_+^{\,N-1}.                                      \tag{2}
+\] Indeed translate all \(k\) selected simplex coordinates by \(c/N\) and dilate the remaining simplex by \(1-kc/N\). Boundary facets have zero Haar measure. For each fixed \(k,c\) this equals \(e^{-kc}+O_{k,c}(N^{-1})\); inclusion-exclusion handles arbitrary fixed mixed retain/discard patterns. Formula (2) is exact for Haar only, not for the finitely supported native pulse.
+
+The inverse is qualitative: for every fixed \(0<p<1\) and even at \textbf{first intensity exactly one}, no dimension-free Hölder inverse estimate in total variation holds for all simple point-process laws on the unit interval. Let \(m\ge2\) and condition \({\rm Binom}(m,1/2)\) separately on even versus odd parity. Their probability generating functions differ by \(2^{1-m}(1-z)^m\); each conditional mean is \(m/2\), their total variation is one. Mix each law with the same empty configuration, retaining the nontrivial count law with probability \(2/m\); given its count sample independent uniform locations on \([0,1]\). The resulting laws \(\mathcal E_m,\mathcal O_m\) are simple and have Lebesgue first intensity. The distance in TV equals that of the count laws because conditional positions are identical at each count. Independent thinning replaces \(z\) by \(1-p+pz\) in the generating functions without changing the uniform conditional positions. The signed difference polynomial is therefore multiplied \emph{exactly} by \(p^m\): \[
+ d_{\rm TV}(\mathcal E_m,\mathcal O_m)=2/m,\qquad
+ d_{\rm TV}(T_p\mathcal E_m,T_p\mathcal O_m)=2p^m/m.                \tag{3}
+\] For every \(\alpha>0\), the first quantity divided by the \(\alpha\)-power of the second diverges. No stronger instability for the literal unitary or for the class of stationary laws on the full real line is inferred from this finite-window example.
+
+\subsection{What sub-Heisenberg one-state polynomials cannot determine}\label{dirac-BGS-TRACE-2018-0-bgs-trace-2018:what-sub-heisenberg-one-state-polynomials-cannot-determine}
+
+There is a separate exact observation-band obstruction. For a fixed unitary \(U\), put \(r_m=\langle Yv,U^mYv\rangle\) with any integer clock \(m\); negative clocks include the complex conjugates. For a Haar pulse and any fixed degree \(k\), the exact signed mixed return moment is \[
+ \mathbb E_{\rm Haar}\prod_{\ell=1}^k r_{m_\ell}
+ =\frac{1}{N(N+1)\cdots(N+k-1)}
+     \sum_{\pi\in S_k}\ \prod_{C\ {\rm cycle\ of}\ \pi}
+             \operatorname{Tr}U^{\sum_{\ell\in C}m_\ell}.            \tag{4}
+\] To see this expand in any eigenbasis. The simplex formula for mass coordinates \(W_i/N\) assigns to each index tuple a numerator \(\prod a_i!\), the product of repeated-label factorials. This is precisely the number of permutations preserving its index labels. Sum first over permutations, then over the free index on each cycle, giving (4). The native short closed bridge differs from (4) by \(O_{k,A}(N^{-A})\) uniformly in \emph{all} clocks, including large and repeated ones: (2) of TRACE-2011 bounds each entry-square monomial with unit eigenphase coefficient, with at most \(N^k\) terms. The estimate persists after any deterministic polynomial whose sum of absolute coefficients is polynomially bounded in \(N\), with fixed total degree.
+
+Let \(N=41^n,\ M=N/41\). Compare two fixed diagonal simple passive arrays, independent of \(Y\): the unit clock \(x_i=i\) and the array of unfolded points \(x_{k,j}=41k+j/2\), \(0\le k<M,\ 0\le j<41\). Both are unions of translates of the same regular \(M\)-grid, with distinct points, and both satisfy \(\operatorname{Tr}U^h=0\) exactly for all \(0<|h|<M\). Their zero-frequency trace is \(N\). Thus every joint moment (4) is \emph{identical} whenever every nonempty cycle sum has absolute value \(<M\), in particular when \(\sum_\ell |m_\ell|<M\). Under the very same native pulse law their expectation discrepancy for these polynomial readouts is superpolynomially small. This is a fixed-degree statement, not identification of the full joint law of arbitrarily many returns, and not a samplewise equality. It holds, in particular, for any fixed degree observed in an \(o(N)\) band. Nevertheless the two common-origin processes are translation-ergodic periodic simple laws of intensity one, with \textbf{unit-interval void probability zero versus \(20/41\)} for every dimension: the second pattern has forty gaps of length \(1/2\) and one gap of length \(21\) per 41-unit period. They also satisfy ordinary coarse interval noncrowding. This forbids an inference of the passive microscopic law from such finite-degree one-state polynomial probes even with a genuine short native pulse and a linear-size exact prefix of flat trace data. It does not construct a counterexample to the specific native spectral law: useful further progress must exploit more about the native passive propagator, for example appropriate genuinely long signed clocks, instead of only the pulse design. No polynomial/rate for inversion, local Sine conclusion or fixed-pin form-factor value is claimed.
+\endgroup
+
+% Dirac proof source SHA256: 031f4a68fccc991423524f590efae68965783aceb9c93115295ef5f20e5a30d0
+\begingroup
+\setlength{\emergencystretch}{6em}
+\subsection{\texorpdfstring{Exact continuum of passive canonical plateaux, including \(8/3\) with large microscopic void discrepancy}{Exact continuum of passive canonical plateaux, including 8/3 with large microscopic void discrepancy}}\label{dirac-BGS-TRACE-2018-1-bgs-trace-2018:exact-continuum-of-passive-canonical-plateaux-including-83-with-large-microscopic-void-discrepancy}
+
+This nonnative sharpness companion strengthens the signed-clock obstruction in BGS-TRACE-2018 (4). It uses the literal project test \(w(t)=16(1-4|t-3/2|)_+^2\) and normalization \(V_N=N^{-2}\sum_{m\ge1}w(m/N)|\operatorname{Tr}U^m|^2\), but does \textbf{not} substitute its passive arrays for the prescribed kicked map. The pulse is the same exactly closed native pulse as in TRACE-2018. It is the passive unitary that varies.
+
+Let \(N=41^n,\ M=N/41\). For \(0<a\le1\) take the fixed diagonal passive unitary \(U_N(a)\) whose unfolded angles are \[
+             x_{k,j}=41k+aj,\quad 0\le k<M,\quad 0\le j<41.
+\] There are \(N\) distinct locations modulo \(N\): the motif spans at most \(40\), strictly less than the period 41, and its internal gaps are positive. Randomizing only the common origin gives the same simple, translation-ergodic, intensity-one 41-periodic point-process law at every tower level. Indeed the unfolded periodic extension is exactly this infinite motif and a uniform origin modulo \(N\) is uniform modulo 41. Translation-invariance and ergodicity of Haar measure under the full circle translation action pass to its image. Each such family has the identical zero prefix \(\operatorname{Tr}U^h=0\) for \(0<|h|<M\). Consequently all the low-clock Haar one-state polynomial identities, and their superpolynomial native-pulse comparison, in TRACE-2018 (4) hold between \textbf{any} two of these arrays within its stated degree/clock window.
+
+For \(m\) not divisible by \(M\), the \(k\)-sum in the trace vanishes by roots of unity. At \(m=\ell M\), \[
+ N^{-1}\operatorname{Tr}U^{\ell M}=\frac1{41}\sum_{j=0}^{40}
+                                         e^{2\pi i\ell aj/41}.
+\] Thus the literal finite \(V_N\) is, exactly for every \(n\), the same continuous function \[
+ V(a)=\sum_{\ell=52}^{71} w(\ell/41)
+       \left|\frac{1}{41}\sum_{j=0}^{40} e^{2\pi i\ell aj/41}\right|^2.     \tag{5}
+\] The support endpoints in clock units are \(205/4=51.25,\ 287/4=71.75\), not integers. \(V(1)=0\), since none of \(52,\ldots,71\) is a multiple of 41. At the endpoint approached as \(a\downarrow0\), the inner means tend to one and \[
+ B:=V(0)=\sum_{\ell=52}^{71}w(\ell/41)
+        =\frac{32}{41^2}\sum_{s=0}^{9}(39-4s)^2
+        =\frac{183360}{1681}.                                        \tag{6}
+\] The dimension-\(N\) arrays at \(a=0\) are not admissible simple inputs; this endpoint is used only for continuity. For every \(a>0\), equality \(V(a)=B\) would force equality in both positive-weight triangle inequalities with \(\ell=52,53\), hence \(52a/41,53a/41\in\mathbb Z\), impossible. The range on \(0<a\le1\) is therefore \textbf{exactly} \([0,183360/1681)\), by the intermediate value theorem. No monotonicity of \(V\) is asserted.
+
+In particular \textbf{one fixed} \(0<a_*<1/16\) has \(V_N(U_N(a_*))=8/3\) for every \(n\). To see the sharper small parameter bound, at \(a=1/16\), \(\ell/(16\cdot41)<1/2\) throughout the support. The finite geometric sum and \(\sin(\pi u)\ge2u\) on \(0\le u\le1/2\) bound its normalized modulus by \[
+    \frac{1}{41|\sin(\pi\ell/(16\cdot41))|}
+    \le \frac{8}{\ell}\le\frac{2}{13}.
+\] Hence \(V(1/16)\le 4B/169<8/3<B\). The choice \(a_*\) is independent of \(N\) and independent of the sampled pulse.
+
+This agreement with the canonical target does not even force the \textbf{unit-interval} void probability to be close to that of Sine\(_2\). The sorted consecutive gaps in one period are \(40\) copies of \(a\) followed by \(41-40a\). Integrating the admissible origin lengths \((\mathrm{gap}-1)_+\) gives \[
+  \Pr_X\{\xi_N^X([0,1])=0\}
+              =\frac{40(1-a)}{41}>\frac{75}{82}\quad (a=a_*).          \tag{7}
+\] Boundary coincidences are null under the common continuous translation. For unit-intensity Sine\(_2\), let \(Z\) be the number of its points in \([0,1]\). Its defining two-point density \(1-|\sin(\pi t)/(\pi t)|^2\le1\) yields \(\mathbb E Z=1,\ \mathbb E Z^2\le2\). Cauchy--Schwarz gives \(\Pr(Z>0)\ge1/2\), hence its void probability is at most \(1/2\). This is a positive, macroscopic-in-probability local discrepancy. More generally, at \emph{every} \(a\) the periodic process has a pair separated by exactly 41 in a window of length 82 almost surely, while Sine\(_2\)'s absolutely continuous second factorial measure assigns the corresponding line measure zero. Thus every attained plateau admits a genuinely non-Sine example; the calibrated one is separated already by (7).
+
+There is an optional algebraic check on the construction. Write \(z=e^{2\pi i a/41}\). Because all sampled weights are rational, (5) is a symmetric, nonconstant rational-coefficient Laurent polynomial in \(z\) on the unit circle. It is nonconstant by (6) and \(V(1)=0\) in the parameter \(a\). For the selected value \(8/3\) (or any algebraic target in the range), multiplying the Laurent equation by a suitable power of \(z\) gives a nonzero polynomial with algebraic coefficients. Thus the chosen \(z\) is algebraic; the array eigenvalues \(e^{2\pi i k/M}(e^{2\pi i a/(41M)})^j\) are algebraic as well. This is a feature of the deliberately nonnative arrays, not an arithmetic conclusion for the true map.
+
+This obstruction gives both signs and exact equality for the target scalar, without changing any prefix/Haar polynomial moments in the TRACE-2018 clock band, and with an explicit mismatch for a bounded local test. Knowing the exact scalar \(8/3\) and such low-degree one-state information alone does not establish full microscopic universality. It neither gives the actual fixed-pin scalar nor asserts that these passive examples satisfy the map-specific long-time hypotheses of other project routes.
+\endgroup
+
+% Dirac proof source SHA256: 4e4f137936a33efac490d3292ebe3b6306481229841aaf1f2077b4f7efda1bca
+\begingroup
+\setlength{\emergencystretch}{6em}
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Reversible-memory exact signed deletion with many distributed
+short
+patches}\label{dirac-BGS-TRACE-2019-0-bgs-trace-2019-reversible-memory-exact-signed-deletion-with-many-distributed-short-patches}
+
+\textbf{Candidate BGS-TRACE-2019.} The theorem concerns the original
+signed raw chronological trace with an explicit distributed word
+restriction. The readout is a reversible, finite register used to label
+terms of that exact trace; it is not an intervention in the physical
+dynamics. Unlike estimating a fixed low-degree graph of two exterior
+words, this allows an actual global occupation constraint with enormous
+permutation degree and adaptive calendar choices from stored exterior
+labels. Neither the unmarked trace nor its sign compensation follows.
+
+\subsection{1. Physical setup and matched-patch register
+conditions}\label{dirac-BGS-TRACE-2019-0-bgs-trace-2019-physical-setup-and-matched-patch-register-conditions}
+
+In the notation of
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_blind_interval_signed_raw_graph_phase_loss.md}{TRACE-2007},
+take the literal native map at \(N=41^n\), \(H\) its physical traceless
+HS space, \(D=N^2-1\), \(Q=\operatorname{Ad} U_N|_H\), and \(P_x\) its
+projectors onto full offsets \(x\bmod N\). Fold \textbf{two consecutive
+aligned arcs} of length \(d\) of one chronological trace of length
+\(m=2d+b_1+b_2\), with unmeasured free seams \(b_1,b_2\ge0\). At each
+folded date the two full labels are \((x_t,y_t)\). On
+\(\mathscr H=H\otimes H\) put \(V=Q\otimes Q\),
+\(J_{xy}=P_x\otimes P_y\) and \[
+ R_\alpha=\sum_{x-y=\alpha\bmod M}J_{xy}.
+\] Here \(M=N\), or \(M=41^{\lceil(\log N)^\gamma/\log41\rceil}\) with
+fixed \(1/2<\gamma<1\) and \(N\) sufficiently large. The mixed-sign
+three-column gap
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_uniform_mixed_sign_affine_collective_calendar_gap.md}{TRACE-1964},
+\href{https://github.com/ChurilovMaksim/BGS/blob/main/mathematics/fixed-map/native_explicit_stretched_log_signed_row_raw_congruence_deletion.md}{TRACE-2002},
+and the nested-refinement estimate of TRACE-2007 give \[
+ \left\|E_hV\cdots E_1V\right\|\le
+ \epsilon_h=(1-\delta_N/6)^{\lfloor(h-1)/2\rfloor},\quad
+ \delta_N=c/\log^2N\ (M=N),\quad
+ \delta_N=cM^{-10}\ \text{otherwise},                                  \tag{1}
+\] for \(h\ge3\) whenever each \(E_t\) is a sum of the \(J_{xy}\) under
+one prescribed \(R_{\alpha_t}\). Take \(c>0\) small enough, once. This
+is the row with physical signs \((+,-)\) but both shores evolve by
+\(Q\), so on the traceless pair the sign classes are singletons and have
+no protected permutation.
+
+Choose disjoint nonempty patches \(I_1,\ldots,I_B\) of consecutive
+folded dates, of lengths \(h_j\ge3\). At \emph{every} date, including
+unobserved ones, carry a classical register with arbitrary finite state
+space \(\mathcal K\) and fixed starting state \(u_0\). An update
+\(W_{t;xy}\) is a permutation on its basis (optionally with unit-modulus
+basis phases, in which case those phases are part of the specified
+score). It may change arbitrarily with the folded date and current pair;
+it may implement any reversible state-dependent function on that
+register. Thus its coherent controlled version \[
+ W_t=\sum_{x,y}J_{xy}\otimes W_{t;xy}
+\] is unitary on \(\mathscr H\otimes\ell^2(\mathcal K)\). This register
+order is folded chronological time, not an assertion that the second arc
+is observed physically before the first ends.
+
+For each patch \(I_j\) fix a partition of the register basis into
+nonempty sectors \(\mathcal K_{j,\eta}\), with projections
+\(\Pi_{j,\eta}\). They can be different partitions in different patches.
+The following two conditions apply \emph{only to accepted pairs} in each
+patch, not to ordinary unobserved updates:
+
+\begin{itemize}
+\tightlist
+\item
+  At \(t\in I_j\), sector \(\eta\) has a prescribed accept set
+  \(A_{t,j,\eta}\) of pairs \((x,y)\) with
+  \(x-y\equiv\alpha_{t,j,\eta}\pmod M\), possibly a smaller subset; put
+  \(E_{t,j,\eta}=\sum_{(x,y)\in A_{t,j,\eta}}J_{xy}\). The pair is
+  accepted based on the register sector \textbf{before} its current
+  update.
+\item
+  For every accepted pair in that sector, the restriction of
+  \(W_{t;xy}\) to the whole sector is the \textbf{same}
+  sector-preserving monomial unitary \(L_{t,j,\eta}\). In particular,
+  two different accepted pairs cannot drive different changes or
+  different phases of the register within that sector on this date. If
+  there are no accepted pairs we may choose \(L\) arbitrarily.
+  Sector-preserving common changes are allowed; identity is sufficient.
+\end{itemize}
+
+A patch succeeds if every date of that patch is accepted according to
+its actual register path. On a successful patch the sector is frozen,
+though the register may move within it according to the predetermined
+\(L_{t,j,\eta}\). The initial sector of each new patch can be chosen by
+an arbitrary reversible record of previous exterior paths and previous
+unsuccessful patches. There is no independence between successes, and an
+unselected patch can update the register on all its labels. This differs
+from allowing an oracle to choose its current target after seeing the
+current pair, or allowing different successful pairs to imprint
+distinguishable history in the register inside a tested patch.
+
+Let \(F(z)\) be the set of successful patches of the complete pair word
+\(z=((x_t,y_t))_{t=1}^d\), and \(u(z)\) its final register state. The
+original signed amplitude on \(H\) at this word will be denoted
+\(a(z)\), including any optional prescribed unit-modulus register phase.
+Its only physical operator is the one cyclic chronological product (not
+a product of two traces), with the original free seams. For
+\(1\le k\le B\) define the vector of final state scores after exactly
+the indicated Boolean threshold (each eligible word counted once) \[
+ \mathbf a_k(u)=\sum_{z:\ |F(z)|\ge k,\ u(z)=u}a(z).
+\] Its components are complex amplitudes, not positive probabilities.
+
+\subsection{2. Memory-uniform theorem, exact threshold and global trace
+closure}\label{dirac-BGS-TRACE-2019-0-bgs-trace-2019-memory-uniform-theorem-exact-threshold-and-global-trace-closure}
+
+One has the simultaneous bound \[
+ \boxed{
+ \|\mathbf a_k\|_{\ell^2(\mathcal K)}
+ \le D^2
+   \sum_{j=k}^B\binom{j-1}{k-1}
+            \sum_{\substack{T\subset\{1,\ldots,B\}\\ |T|=j}}\prod_{i\in T}\epsilon_{h_i}.
+ }                                                                        \tag{2}
+\] In particular, writing \(\epsilon=\max_i\epsilon_{h_i}\), \[
+ \|\mathbf a_k\|_2
+ \le D^2\binom{B}{k}\epsilon^k(1+\epsilon)^{B-k}.                         \tag{3}
+\] A specified final classical state, for instance a group return state,
+costs no register factor; more generally any complex final readout
+\(f(u)\) is allowed with upper bound \(\|f\|_{\ell^2}\) times the right
+side. Arbitrary unions of register states are not assigned norm one:
+choosing \(s\) final states costs at most \(\sqrt{s}\) by this estimate.
+A special Fourier improvement for additive histories, discussed below,
+does not require the square root of that number.
+
+Here is the operator proof. For a fixed subset \(T\) of patches force
+exactly the patches in \(T\) to succeed in the sense that all their
+success predicates hold; leave every other date unrestricted (do not
+force the other patches to fail). On a selected date put \[
+ S_t=\sum_\eta E_{t,j,\eta}\otimes\Pi_{j,\eta};
+\] otherwise put \(S_t=I\). Exact additional fixed coordinate predicates
+can be inserted at any date by replacing \(S_t\) with its intersection
+with their coordinate projection tensored with identity. Every factor
+\(W_t S_t(V\otimes I)\) has norm at most one. A selected patch is a
+contiguous product of such factors, and, by the success-neutrality
+assumption, on its sector \(\eta\) the product is exactly the tensor
+product of its physical transfer
+\(E_{t+h-1,j,\eta}V\cdots E_{t,j,\eta}V\) and
+\(L_{t+h-1,j,\eta}\cdots L_{t,j,\eta}\). Different sectors remain
+orthogonal and do not mix throughout this product. Thus that whole patch
+has norm at most \(\epsilon_{h_j}\) by (1), with the same bound after
+additional coordinate intersection. No estimate for a memory-dimension
+enlarged native dynamical system is used. Because the patches are
+disjoint, the total lifted transfer \(X_T\) satisfies
+\(\|X_T\|\le\prod_{i\in T}\epsilon_{h_i}\).
+
+The original one-copy closure is the exact swap contraction: there is a
+fixed unitary \(C=\mathrm{Swap}(Q^{b_1}\otimes Q^{b_2})\) in the folded
+physical space, with the appropriate cyclic order, such that \(a(z)\) is
+the trace of \(C\) against the two-shore chronology product for the full
+labels of \(z\), multiplied by any specified register phase. In a
+physical orthonormal basis \(e_\ell\) of \(\mathscr H\) define its
+vector-valued partial trace acting on the fixed memory input by \[
+ \mathbf c_T=\sum_{\ell=1}^{D^2}
+   (\langle e_\ell|\otimes I)(C\otimes I)X_T(e_\ell\otimes|u_0\rangle).
+\] Expanding each physical \(J_{xy}\) in the chronology and using that
+each monomial update has a unique basis destination shows that
+\(\mathbf c_T(u)\) equals the original sum of \(a(z)\) over words ending
+at \(u\) whose successes include \(T\). Unobserved labels were summed
+once, not as probabilities of record observations. Each summand in the
+partial trace vector has norm at most \(\|X_T\|\), giving
+\(\|\mathbf c_T\|_2\le D^2\prod_{i\in T}\epsilon_{h_i}\) independently
+of the size of the register.
+
+The following threshold identity is an equality on each original path
+with its full register evolution: \[
+ {\bf1}_{|F|\ge k}=\sum_{j=k}^B(-1)^{j-k}\binom{j-1}{k-1}
+       \sum_{|T|=j}{\bf1}_{T\subset F}.                                  \tag{4}
+\] If \(|F|<k\) both sides vanish. Otherwise put \(f=|F|\), so the right
+side is \(\sum_{j=k}^f(-1)^{j-k}\binom fj\binom{j-1}{k-1}\). Using
+\(\binom{j-1}{k-1}=\frac{k}{j}\binom jk\), the latter equals
+\(k\binom fk\int_0^1 x^{k-1}(1-x)^{f-k}\,dx=1\), where the integral
+evaluates by repeated elementary integration by parts. The same
+deterministic register path applies to each term, because stopping the
+sum when a predicate fails does not modify the ordinary update rule.
+Taking the vector sum of \(\mathbf c_T\) with the coefficients in (4),
+followed by the triangle inequality, proves (2). For (3) use
+\(\binom{j-1}{k-1}\le\binom jk\) and
+\(\binom Bj\binom jk=\binom Bk\binom{B-k}{j-k}\).
+
+This proof works unchanged for every specified subset of the full block
+nonzero and sign-distinct events. To select both full words nonzero and
+distinct up to sign, apply the exact 16-term inclusion--exclusion on
+four entirety-of-word exclusions (first zero, second zero, equality,
+negative equality). Each intersection inserts fixed coordinate
+projections at every folded date, so the selected-patch transfer stays
+within (1). The bound incurs at most factor 16. The scalar invariant
+line of the full End trace is supported only on the unique full
+identically zero record (including free seams). It is therefore absent
+after this exact selection. Without this selection its contribution must
+not be silently deleted.
+
+For a fixed \(0<\beta\le1\), choose \(h_j\) all at least
+\(h=\lceil C_\beta/\delta_N\rceil\) with \(C_\beta\) sufficiently large
+depending only on \(\beta\). Then \(\epsilon\le2^{-4/\beta}\) for
+sufficiently large \(N\). With \(k=\lceil\beta B\rceil\) the factor in
+(3) is at most \(2^B 2^{-4B}(1+\epsilon)^B\le2^{-2B}\). In particular
+along a positive compact Heisenberg band with \(d\asymp N\) one can
+place \(B\asymp d\delta_N\) disjoint length-\(h\) patches, so all these
+bounded-norm signed scores are superpolynomially small. At full
+resolution the tested patch length is \(O_\beta(\log^2N)\), not
+\(\gg\log^3N\). Arbitrarily many defects, no intervening matched
+stretch, and no single longer run are all permitted. At stretched-log
+resolution the length budget is \(O_\beta(M^{10})=N^{o(1)}\). This is an
+exact once-counted threshold on many \emph{prescribed disjoint} patches;
+arbitrary overlapping placements or union over all possible layouts need
+additional work.
+
+\subsection{3. Global occupation relation and eliminating
+register-dependent Fourier
+costs}\label{dirac-BGS-TRACE-2019-0-bgs-trace-2019-global-occupation-relation-and-eliminating-register-dependent-fourier-costs}
+
+As a concrete large-degree application, use fixed pair predicates and a
+pure additive history, taking the starting register state \(u_0=0\) in
+the finite abelian group \[
+ G=(\mathbb Z/(2d+1)\mathbb Z)^M.
+\] At each folded date both labels are reduced modulo \(M\), possibly
+with arbitrary deterministic time-dependent common permutations
+\(\pi_t\) of that alphabet, and set \[
+ W_{t;xy} |u\rangle
+   =|u+e_{\pi_t(x\bmod M)}-e_{\pi_t(y\bmod M)}\rangle .
+\] On zero-difference accepted pairs this update is the identity. Take
+all selected-patch target residues zero and allow any further fixed
+coordinate refinements. Choose the entire group as the one sector; no
+adaptive choice of the targets based on the group state is made in this
+example. The signed score at final state zero is exactly the one native
+raw signed subtotal whose two \textbf{time-relabelled} reduced half-word
+histograms (the records \(\pi_t(x_t\bmod M)\) and \(\pi_t(y_t\bmod M)\))
+coincide, \textbf{and} at least \(k\) disjoint designated patches
+succeed. For \(\pi_t\) the identity or one fixed common permutation this
+is exactly ordinary reduced histogram equality; for varying permutations
+it is a different, explicitly recoded occupation constraint. Indeed
+every count difference lies in \([-d,d]\), so group equality is ordinary
+histogram equality, not merely an unresolved concentration modulo some
+smaller base. The use of reduced records retains every full-residue lift
+satisfying that equality and every chronological phase of the original
+path. Histograms with repeated values allow entire permutation families
+of exterior words; the earlier bounded-Schur-degree criterion of
+TRACE-2007 alone does not give a dimension-free estimate for this
+relation. A nonzero group target costs exactly the same bound. At full
+resolution one may additionally impose the preceding sign-distinct
+exclusion.
+
+The vector estimate proves simultaneous \(\ell^2\) deletion on all
+histogram differences. It is also possible here to test the signed score
+with arbitrary functions \(f:G\to\mathbb C\) of small normalized
+Fourier-Wiener norm, even though their support may be the entire
+register. For each character \(\chi\) the scalar insertion at folded
+date \(t\) is \(\chi(e_{\pi_t(x\bmod M)}-e_{\pi_t(y\bmod M)})\), a
+unitary diagonal modification of the unrestricted physical step and
+exactly one on accepted pairs. As the success masks are fixed
+independently of the group register, the selected patches still factor
+as in (1). On summing the original threshold by (4) it follows that
+every signed character score is bounded by the right side of (2) (or
+(3)). For
+\(\widehat f(\chi)=|G|^{-1}\sum_{u\in G}f(u)\overline{\chi(u)}\) and
+\(f=\sum_\chi\widehat f(\chi)\chi\) this gives \[
+ \left|\sum_u f(u)\mathbf a_k(u)\right|
+ \le \left(\sum_\chi|\widehat f(\chi)|\right)
+     D^2\binom Bk\epsilon^k(1+\epsilon)^{B-k}.                          \tag{5}
+\] Exactly the same argument applies to an arbitrary finite abelian
+register with increments depending deterministically on the current two
+labels, provided the increment is constant over all accepted pairs at
+each date. For example its target can be equality of any selected joint
+low-dimensional linear functions of the two occupation vectors. The
+indicator of a single group target has Fourier-Wiener norm one; the
+indicator of any coset of a subgroup also has Fourier-Wiener norm one,
+by the annihilator character sum. The constant function one likewise has
+norm one in (5), not in counting \(\ell^2\). No selected patch may make
+its masks depend on the histogram state in this Fourier argument.
+Memory-dependent predictors of §1 remain valid for (2) but need not have
+this Fourier property.
+
+\subsection{4. A sharp logical obstruction to unrestricted successful
+recording}\label{dirac-BGS-TRACE-2019-0-bgs-trace-2019-a-sharp-logical-obstruction-to-unrestricted-successful-recording}
+
+Neutrality on accepted labels is not merely cosmetic in deriving (1) on
+an enlarged register. Even scalar label-dependent phases at the
+successful dates can undo a triple gap that comes from interference.
+Here is a finite abstract example of the underlying projection-unitary
+geometry (not a counterexample to the native theorem under its stated
+restrictions). In three dimensions with basis \(e_1,e_2,e_3\) let \(R\)
+be the plane spanned by \(e_1,e_2\), and write \(u=(e_1+e_2)/\sqrt2\),
+\(v=(e_1-e_2)/\sqrt2\). Take the real unitary \(U\) which cyclically
+maps \(v\mapsto u\), \(u\mapsto e_3\), \(e_3\mapsto v\). Then
+\(RUR=|u\rangle\langle v|\) has norm one but \((RUR)^2=0\), so
+\(RURUR=0\). Insert the diagonal label phase
+\(D_0=\operatorname{diag}(1,-1,1)\) at each successfully retained
+output. Now \(D_0RUR=|v\rangle\langle v|\) and its arbitrary positive
+powers have norm one. The support predicate is unchanged. Therefore a
+triple-gap input alone cannot cover even arbitrary phase updates on
+accepted labels. Similarly one cannot choose a target after the current
+pair has updated the register, then label every pair successful. A
+coherent quantum register with general superpositions cannot
+automatically identify success as a Boolean path event either; the
+deterministic monomial-path condition was used in (4).
+
+Finally, an \(\ell^2\) vector bound does not give an \(\ell^1\) bound on
+a huge register: even a uniform vector with counting \(\ell^2\) norm one
+can have total coordinate sum \(\sqrt{|\mathcal K|}\). Arbitrary
+terminal nonlinear masks of huge support are not granted the Wiener
+bound (5). The actual dense occupation relinking complement
+\emph{without} the distributed short-match condition, the full unmarked
+signed scalar, its \(-4/3\) compensation, and the original universality
+problem remain open.
+
+\textbf{Dependencies and verification scope.} Main analytic inputs
+TRACE-1964, TRACE-2002 and the nested/refined folding kernel TRACE-2007.
+Compare their existing soft-Hamming calendar deletion with the new
+register-neutral high-entropy global relation and exact many-short-patch
+threshold. The new argument attaches a finite operator and Boolean
+kernel without introducing a physical noise source. Finite tests must
+independently enumerate full chronological words and deterministic
+register histories versus the folded marginal vectors, verify the
+threshold coefficient, neutrality and obstruction, and test finite
+algebra in Lean. The finite controls alone cannot prove the maintained
+native gaps or the asymptotic theorem.
+\endgroup
+\endgroup
+
+% Dirac proof source SHA256: b89528892b8eaf92a3f380af14ee546579ce48151ecadd1feac448ba35ae1438
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{BGS-TRACE-2020: an integral parabola incidence bound transfers the first six arithmetic factorial orders}\label{dirac-BGS-TRACE-2020-0-bgs-trace-2020:bgs-trace-2020-an-integral-parabola-incidence-bound-transfers-the-first-six-arithmetic-factorial-orders}
+
+\subsection{1. Statement}\label{dirac-BGS-TRACE-2020-0-bgs-trace-2020:statement}
+
+Use the original zero-characteristic \(M_N,\ N=41^n\), and \(U_N(t)=e^{iNtA_N}M_N,\ u=N^2|t|\). Take the actual native Hermitian kick or, as in TRACE-2016, any Hermitian split Weyl array with uniformly bounded number of terms, bounded coefficient sum, and both translation and frequency units for each term. For each fixed \(2\le k\le6\), every compact Lipschitz or finite hard rectangle local common-origin \(k\)-factorial statistic transfers uniformly to the exact bare arithmetic law whenever \[
+                        0\le u\le b_N=O(N^{1/2-\eta}),\quad\eta>0.          \tag{1}
+\] The new orders are \(4,5,6\); TRACE-2009/2016 already give better specified logarithmic endpoints at orders two and three. For every fixed \(k\ge7\) transfer holds on \[
+          b_N=O\!\left(N^{(3k+16)/(9k+14)-\eta}\right),\qquad \eta>0.     \tag{2}
+\] There is no assertion at the half-exponent logarithmic boundary or for fixed nonzero \(\tau\). This estimate uses the arithmetic \emph{joint} incidence of several large entries, not just row or column counts.
+
+\subsection{2. Simultaneous edges on an exceptional cut box}\label{dirac-BGS-TRACE-2020-0-bgs-trace-2020:simultaneous-edges-on-an-exceptional-cut-box}
+
+Recall the exact rank truncation of TRACE-2016 §§2--3. Fix a positive cut offset \(\epsilon<\min(1,(N/T)/8)\) and either sign; \(T=5p^{n-1},p=41\). Set \(L=u^2/N,\ J=C(1+n)^4\). Each exceptional dyadic arithmetic piece has side lengths \(X,Y\ge1\) (dyads of the two circular distances plus one), amplitude parameter \(A\), and \[
+        XY\le t_N A,\qquad t_N=C_\epsilon L J^2=o(1).
+\] Use \(H=\max(X,Y),\ h=\min(X,Y)\). Its rank \(R_j\) is at most \(C h\), and at most eight times the number of admissible tooth edges in the box at cut \(j\bmod T\). Write \(\langle\cdot\rangle=N^{-1}\sum_{j\bmod T}\). From TRACE-2016, \(\langle R_j^3\rangle\le C (XY/A)^2\). For all noncubic types its additional coarse grid bound yields \(R_j\le C(1+\sqrt{t_N})\), since there \(A/p^{r+2e_0}\le1\) (the exceptional singleton is bounded separately). Their sixth moment therefore obeys the same upper bound up to constants. We henceforth analyze cubic types.
+
+At depth \(r\) and valuation layer \(s\) one has \(A=p^r p^{s/2}\), \(0\le s\le \lfloor2(n-2r)/3\rfloor\le n-2r-1\). Put \(Q=A^2=p^{2r+s}\mid T\). Represent the relative offsets \(x=j-l,\ y=j-l'\) by centered signed integers (\(|x|<2X,\ |y|<2Y\), each dyad a bounded union of ordinary intervals). One may break the single wrap tie arbitrarily. The class condition in TRACE-2016 implies \[
+          (ab-\kappa(l-l'))^2-4ab\kappa l'\equiv0\pmod Q
+\] after multiplying its reduced discriminant by \(p^{2r}\). Substituting \(l'=j-y,\ l-l'=y-x\) gives the same congruence at \textbf{every} cubic depth: \[
+ j\equiv\beta+\frac{x+y}{2}+\lambda(y-x)^2\pmod Q,\qquad
+       \lambda=\frac{\kappa}{4ab},\ \beta=\frac{ab}{4\kappa}.            \tag{3}
+\] All denominators are \(p\)-units, and \(Q\mid T\) permits the integer lifts even across the circular cut. Equation (3) is a necessary condition, not an assertion that every edge it allows is present. A decisive uniform inequality is \[
+                     Q/H^2\ \ge\ h^2/t_N^2\longrightarrow\infty.         \tag{4}
+\] This holds even in a thin box with \(h=1\). At \(u=0\) there are no discrepancies; otherwise all sufficiently large \(N\) in the windows have the required slack.
+
+\textbf{Two-edge energy.} Let \(E_j\) count all offset pairs of the box obeying (3), a majorant for the number of actual edges, and write \(d_i=y_i-x_i,\ v_i=x_i+y_i\) for two pairs. To hit the same cut they must satisfy \[
+              2\lambda(d_1^2-d_2^2)\equiv v_2-v_1\pmod Q.              \tag{5}
+\] For each of \(O(H)\) integer choices of \(v_2-v_1\), there is at most one possible integer \(m=d_1^2-d_2^2\) of magnitude \(O(H^2)\): the multiplier is a unit and (4) makes the whole range shorter than \(Q\). If \(m\ne0\), the identity \((d_1-d_2)(d_1+d_2)=m\) gives \(O_\delta(N^\delta)\) ordered choices of \((d_1,d_2)\), for every \(\delta>0\), by the divisor bound. If \(m=0\), then \(v_2-v_1=0\) by (4), and \(d_1=\pm d_2\) gives \(O(H)\) choices in this \emph{single} case. For each resulting triple \((d_1,d_2,v_2-v_1)\) there are \(O(h)\) ways to choose the first pair: use its coordinate on the shorter side and \(d_1\). This fixes \(v_1,v_2\) and hence the second pair. Thus there are only \(O_\delta(N^\delta H h)\) compatible ordered pairs of offsets, including equal edges. Given the first pair, (3) fixes \(j\bmod Q\), so at most \(T/Q\) cuts can contribute. Consequently \[
+                          \langle E_j^2\rangle
+                       \le C_\delta N^\delta Hh/Q .                      \tag{6}
+\] Here and below the elementary bound for the number of divisors \(d(b)\ll_\delta b^\delta\) is enough: write \(b=\prod q^a\). For primes \(q\ge2^{1/\delta}\), \(a+1\le 2^a\le q^{\delta a}\); each of the finitely many smaller primes contributes at most \(\sup_{a\ge0}(a+1)q^{-\delta a}<\infty\) after removing \(q^{\delta a}\). Relabel the arbitrary exponent when \(b=O(N^2)\).
+
+\subsection{3. Short-box rigidity of the parabola}\label{dirac-BGS-TRACE-2020-0-bgs-trace-2020:short-box-rigidity-of-the-parabola}
+
+Uniformly at each cut, \[
+                     R_j\le C_\delta N^\delta (Hh)^{1/4}.                \tag{7}
+\] If \(h^3\le H\), then \(R_j\le C h\le C(Hh)^{1/4}\). Suppose \(h^3\ge H\). Split the shorter side into its at most two arcs and the longer side into \(O(1+\sqrt H/h)\) integer intervals of length at most \(\ell=\min(H,\lceil h\sqrt H\rceil)\), up to a fixed factor. In one resulting box, fix an edge \((d_0,v_0)\), if any. For every other edge form integer differences \[
+             m_i=d_i^2-d_0^2,\qquad t_i=v_i-v_0.
+\] On that box \(|d_i|=O(H)\), \(|d_i-d_0|+|t_i|=O(\ell)\), since \(\ell\ge h\). By (3), \(t_i\equiv-2\lambda m_i\bmod Q\); hence \(Q\) divides \(m_i t_k-m_k t_i\). Its absolute value is \(O(H\ell^2)=O(H^2h^2)\): this is why the long side was cut into shorter intervals. As \(H^2h^2/Q\le t_N^2=o(1)\), every such determinant is \textbf{zero over the integers}.
+
+If all \(m_i=0\), also \(t_i=0\), giving at most two edges since \(d_i=\pm d_0\). Otherwise some \(m_i\ne0\); its \(t_i\) is nonzero by (4) and the unit coefficient in (5). There is a rational number \(a_1/b_1\ne0\) in lowest terms, \(b_1>0,\ b_1=O(H^2)\), with \(t_i=a_1m_i/b_1\) for every edge by vanishing determinants. In particular \(d_i^2\equiv d_0^2\bmod b_1\). If \(b_1=\prod_q q^{a_q}\), these roots belong to at most \(4^{\omega(b_1)}\) classes modulo \(B=\prod_q q^{\lceil a_q/2\rceil}\ge\sqrt{b_1}\) (take \(B=1\) for \(b_1=1\)). Here is the full elementary justification. A square root of a right side zero modulo \(q^a\) is divisible by \(q^{\lceil a/2\rceil}\). Otherwise its valuation \(v\) is prescribed with \(2v<a\). After division the unit square roots give at most two classes modulo \(q^{a-2v}\) for odd \(q\) and at most four for \(q=2\). For the latter, two odd roots \(z,z'\) have \(2^{a-2v}\mid(z-z')(z+z')\), with one factor of valuation exactly one when the exponent is at least two, hence \(z\equiv\pm z'\bmod 2^{a-2v-1}\); the small exponents are immediate. Lifting back gives classes modulo \(q^{a-v}\), in particular the desired coarser modulus. The Chinese remainder theorem proves the claim. Finally \(4^{\omega(b_1)}\ll_\delta N^\delta\), by absorbing four into \(q^{\delta'}\) for each sufficiently large prime and bounding the finite remaining set.
+
+Within each such progression \(d=d_*+Bz,\ z\in\mathbb Z\), the coordinate on the narrow side is \((v_i+d_i)/2\) or \((v_i-d_i)/2\), with \(v_i=v_0+a_1(d_i^2-d_0^2)/b_1\). This is a quadratic in \(z\) with leading coefficient of absolute value \(|a_1|B^2/(2b_1)\ge1/2\). Its values must lie in an interval of length \(O(h)\), so only \(O(1+\sqrt h)\) integers \(z\) can qualify. Indeed complete the square: on each of its two monotone half axes the preimage of a value interval of width \(O(h)\) has length \(O(\sqrt h)\), independently of the vertex and the position of that interval. Each value of \(d\) fixes \(v\) and both offsets. Thus at most \(C_\delta N^\delta\sqrt h\) edges lie in each short box. Restoring the longer side gives \[
+ R_j\le C E_j\le C_\delta N^\delta\big(\sqrt h+\sqrt{H/h}\big)
+       \le C'_\delta N^\delta (Hh)^{1/4}
+\] when \(h^3\ge H\), using \(h\le H\). This proves (7) for all aspect ratios. No equidistribution of incomplete quadratic sums or irrationality estimate for \(\kappa\) was assumed.
+
+\subsection{4. Sixth rank moment and spectral consequences}\label{dirac-BGS-TRACE-2020-0-bgs-trace-2020:sixth-rank-moment-and-spectral-consequences}
+
+As \(R_j\le C E_j\), combining (6) and (7), with the loss exponent reduced first, gives \[
+                    \langle R_j^6\rangle
+           \le C_\delta N^\delta (Hh)^2/Q
+           \le C_{\delta,\epsilon} N^\delta L^2 J^4.                   \tag{8}
+\] All simple and terminal pieces obey this bound as noted in §2. By the rank summation of TRACE-2016, the total cut inertia discrepancy satisfies \[
+                      \langle(D^\pm)^6\rangle
+              \le C_{\delta,\epsilon}N^\delta L^2 J^{10}.             \tag{9}
+\] Indeed the triangle inequality in \(\ell^6\) over at most \(J\) terms multiplies sixth powers by \(J^6\); all nonexceptional pieces together with the higher tangent correction have norm less than one \emph{before} applying the rank inequality. On (1), choose \(\delta<4\eta\) and absorb the fixed logarithmic powers. The lower fixed cut moments also vanish by Hölder (the normalized total mass \(T/N\) is bounded).
+
+For clarity, a sharper maximum than that used in TRACE-2016 also follows from (7). Set \(B_0=C_\epsilon L J^2 N^{1/3}\) and \(P=p^r\). On a cubic box \(A=P p^{s/2}\le N^{1/3}P^{1/3}\). The incidence rank bound (7) and the coarse global grids of TRACE-2016 give respectively \[
+  R_j\le C_\delta N^\delta B_0^{1/4}P^{1/12},\qquad
+  R_j\le C(1+B_0^{1/2}P^{-4/3}).
+\] For \(B_0\le1\) the second bound suffices. For \(B_0>1\) use the first for \(P\le B_0^{3/17}\) and the second otherwise: both are \(O_\delta(N^\delta(1+B_0^{9/34}))\). The noncubic exceptional ranks are \(O(1)\). Summing at most \(J\) terms and using (9) yields, for any fixed \(k\ge7\), a bound \[
+ \langle(D^\pm)^k\rangle
+ \le C_{k,\delta,\epsilon} N^\delta L^2 J^{10}
+                [J(1+B_0^{9/34})]^{k-6},                            \tag{10}
+\] where the arbitrary loss in the separate estimates is chosen small enough depending on \(k\). For \(u=O(N^\alpha)\) with \(\alpha>1/3\), its non-logarithmic exponent, apart from \(\delta\), is \[
+ 4\alpha-2+(k-6)\tfrac9{34}(2\alpha-2/3)
+       =\tfrac{(9k+14)\alpha-(3k+16)}{17}.
+\] For \(\alpha\le1/3\) it is at most \(-2/3\). Choosing the free \(\delta\) after the fixed power margin in (2) proves vanishing.
+
+The pole-inclusive half-open counts and unmatched-bin argument of TRACE-2016 §4 transfer these native cut bounds to the stated factorial readouts; this is not an inference from weak convergence of local processes. The canonical pair window is already stronger at its logarithmic endpoint in TRACE-2009. The extra incidence and integer-point bounds apply to a fixed bounded number of oriented unit Weyls; they do not justify replacing this by arbitrary growing Wiener support. There is no claim of identifying the pinned microscopic law at fixed strength.
+
+\textbf{Why six is natural for this incidence estimate, not asserted optimal for the propagator.} For the abstract graph congruence \(j\equiv(x+y)/2+(y-x)^2\pmod Q\), take a large power of two \(H\), an odd modulus \(Q\gg H^4\), and integer cuts \(3H\le j\le3.05H\). There are \(\gg\sqrt H\) even integers \(d\) with \(1.2H\le d^2\le1.3H\). Set \(x=j-d^2-d/2,\ y=j-d^2+d/2\). For large \(H\), both \(1+x,1+y\in[H,2H)\). These offsets satisfy the graph congruence; each coordinate strictly decreases with the selected positive \(d\)'s. They form a matching of size \(\gg\sqrt H\) at each of \(\gg H\) such cuts. The matching size thus has \(k\)th normalized moment \(\gg H^{1+k/2}/Q\), of order \(H^4/Q\) at \(k=6\). This illustrates the barrier for arguments using only support/structural rank; it is not a native matrix lower bound or a counterexample to a larger true corridor.
+\endgroup

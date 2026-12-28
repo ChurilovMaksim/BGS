@@ -1,0 +1,12 @@
+Command: python -B computations/verification/verify_native_sparse_closed_window_scrambling.py
+Source SHA256: 8d7cff6d200ac5964d2f5994cb2e040fcb935875087a44da06357da908cf6f8e
+Python: 3.12.16
+Exit: 0
+PASS exact chronological factorization, 2 deliberately noncommuting pairs
+PASS gauge closure: 8263 exactly enumerated histories at prime/composite odd K; even-K negative control
+PASS marked Fourier matrix / arbitrary completion / closed-conditioning numeric tests: 351 instances
+SCOPE: finite controls only; no computation of the native limiting spectral gap, Haar moments or the forward pin.
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1
