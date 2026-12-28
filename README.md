@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2041 registered claims; latest TRACE: BGS-TRACE-2104.**
-Proved at stated scope: 1970; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2046 registered claims; latest TRACE: BGS-TRACE-2109.**
+Proved at stated scope: 1975; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,11 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2109](mathematics/fixed-map/registration_trace_2109.md) | The zero-force native record reduces to the diagonal, with at most one unresolved offset per exact force | proved |
+| [BGS-TRACE-2108](mathematics/fixed-map/registration_trace_2108.md) | Adaptive polynomial force calendars with logarithmically many misses on complete native force fibres | proved |
+| [BGS-TRACE-2107](mathematics/fixed-map/registration_trace_2107.md) | A polynomial force floor for the unmarked native pin, strengthened through nine physical height levels | proved |
+| [BGS-TRACE-2106](mathematics/fixed-map/registration_trace_2106.md) | Full-pin stationary defect elimination and a genuine periodic-root action representation | proved |
+| [BGS-TRACE-2105](mathematics/fixed-map/registration_trace_2105.md) | The unmarked hard clean-force transfer retains the entire physical pair-gap spectrum | proved |
 | [BGS-TRACE-2104](mathematics/fixed-map/registration_trace_2104.md) | Physical common-mark Gaussian analytic fields, sparse gauge anchors and the classical parameter metric | proved |
 | [BGS-TRACE-2103](mathematics/fixed-map/registration_trace_2103.md) | Closed-gauge low-rank perturbations and the signed occupation-amplitude analytic field | proved |
 | [BGS-TRACE-2102](mathematics/fixed-map/registration_trace_2102.md) | Finite odd unweighted peak inversion and exact trace-packet ambiguity for comparison spectra | proved |
@@ -139,11 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2096](mathematics/fixed-map/registration_trace_2096.md) | Native all-date moving-line Poisson laws: every fixed tensor degree, with a polynomial slope library at degree one | proved |
 | [BGS-TRACE-2095](mathematics/fixed-map/registration_trace_2095.md) | Nyquist inverse cost controls factorial crowding and quantitatively detects the clock | proved |
 | [BGS-TRACE-2094](mathematics/fixed-map/registration_trace_2094.md) | Native peak-curvature bulk balance, sharp logarithmic scale and ordinary Clark transition volume | proved |
-| [BGS-TRACE-2093](mathematics/fixed-map/registration_trace_2093.md) | Computable reference targets for rational sine color intersections | proved |
-| [BGS-TRACE-2092](mathematics/fixed-map/registration_trace_2092.md) | Finite native secular-slope return separates from the sine reference, with signed transport through level 32 | proved |
-| [BGS-TRACE-2091](mathematics/fixed-map/registration_trace_2091.md) | All-divisor discarded primitive rotation partition and signed microscopic force-hit intensity | proved |
-| [BGS-TRACE-2090](mathematics/fixed-map/registration_trace_2090.md) | Complete dilute native discrepancy records, moving offset libraries and whole-force-fibre saturation | proved |
-| [BGS-TRACE-2089](mathematics/fixed-map/registration_trace_2089.md) | Syndetic native primitive phase compensation and conditional microscopic-halo cancellation | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

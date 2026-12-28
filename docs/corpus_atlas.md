@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2491 maintained proof notes; 10 topic views; 2041 core claim IDs.**
+**2502 maintained proof notes; 10 topic views; 2046 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1970 |
+| proved | 1975 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2289 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2300 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -688,6 +688,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Common all-twist polynomial holonomy frame and exact classical obstruction to leading-symbol pairing](../mathematics/fixed-map/native_common_frame_and_fixed_winding_nonpair_joining.md) | `BGS-TRACE-1293` (proved) |
 | [Native common-mark critical perturbation law and the exact gauge-quotient metric](../mathematics/fixed-map/native_common_mark_critical_perturbation_metric.md) | Consult proof and full ledger |
 | [Complete clean physical force profiles carry unavoidable coherent signed cancellation](../mathematics/fixed-map/native_complete_clean_force_signed_cancellation.md) | `BGS-TRACE-2064` (proved) |
+| [The genuine hard clean-force transfer retains the whole physical pair-gap spectrum](../mathematics/fixed-map/native_complete_clean_force_transfer_quantum_spectral_equivalence.md) | Consult proof and full ledger |
 | [Complete critical modular innovation mark removal by kick caustics and invariant joining geometry](../mathematics/fixed-map/native_complete_critical_modular_mark_removal_common_caustic_joining.md) | `BGS-TRACE-1344` (proved) |
 | [Complete matched and cyclic-near itinerary sectors in the squared canonical statistic](../mathematics/fixed-map/native_complete_cyclic_matched_and_near_itinerary_sector_deletion.md) | `BGS-TRACE-1321` (proved) |
 | [Complete equal-clock opposite-charge exclusion: exact positive hierarchy, form-factor witness, and dust/spike classification](../mathematics/fixed-map/native_complete_dense_probe_response_trace_dust_spikes.md) | `BGS-TRACE-1588` (proved) |
@@ -870,6 +871,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Global phase-torus multiscale volume and inverse determinant boundary power](../mathematics/fixed-map/native_full_phase_torus_multiscale_volume_and_boundary_inverse_power.md) | `BGS-TRACE-1423` (proved) |
 | [Full physical near-Planck localization of the translated four-distinct residual](../mathematics/fixed-map/native_full_physical_parallelogram_near_planck_contour.md) | `BGS-TRACE-1531` (proved) |
 | [Exact translated winding-blank contraction and central charge-library deletion](../mathematics/fixed-map/native_full_physical_translated_winding_blank_and_central_charge_library.md) | `BGS-TRACE-1537` (proved) |
+| [The whole literal pin escapes every moving polynomial-branching force calendar, with the full logarithmic miss budget](../mathematics/fixed-map/native_full_pin_nonlinear_polynomial_force_calendars_and_logarithmic_misses.md) | Consult proof and full ledger |
+| [The entire literal pin is stationary at every date: full signed defect-pattern elimination and an actual periodic-action sum](../mathematics/fixed-map/native_full_pin_stationary_defect_islands_and_periodic_action_sum.md) | Consult proof and full ledger |
 | [Full-aperture nonstationary hard and soft Planck energy-difference monitors](../mathematics/fixed-map/native_full_planck_energy_difference_hard_soft_monitor_near_alignment.md) | `BGS-TRACE-1402` (proved) |
 | [Actual full-polynomial arithmetic subgroup mixed-sign affine gap with independent sign-class charges](../mathematics/fixed-map/native_full_polynomial_arithmetic_subgroup_signed_mixed_affine_gap.md) | `BGS-TRACE-1996` (proved) |
 | [The entire pre-Heisenberg sparse deletion, typical denser-sphere dephasing and a forced signed complement](../mathematics/fixed-map/native_full_prefix_sparse_and_dense_sphere_cancellation.md) | Consult proof and full ledger |
@@ -1059,6 +1062,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [An actual distinct-primitive insertion sector with order-one unsigned mass and vanishing signed band](../mathematics/fixed-map/native_odd_primitive_one_step_repeat_insertion_sector.md) | `BGS-TRACE-1137` (proved) |
 | [Constant quantum gap for native one-axis character compression and logarithmic closed scalar-mark histories](../mathematics/fixed-map/native_one_axis_quantum_character_uniform_gap_and_logarithmic_bridge.md) | `BGS-TRACE-2053` (proved) |
 | [Actual one-copy chronological balanced block calendars: signed boundary law and cyclic-shift classification](../mathematics/fixed-map/native_one_copy_balanced_block_calendar_boundary.md) | `BGS-TRACE-1936` (proved) |
+| [A one-five-hundredth power native force floor by charging the same excursion at nine physical height levels](../mathematics/fixed-map/native_one_five_hundredth_force_floor_multilevel_excursions.md) | Consult proof and full ledger |
 | [Actual one-step relative L² flatness of the complete split displacement marginal](../mathematics/fixed-map/native_one_step_displacement_marginal_l2_flatness.md) | `BGS-TRACE-1196` (proved) |
 | [One unread physical coordinate suffices for complete rotation-size negative interference in the unmodified pin](../mathematics/fixed-map/native_one_unread_position_primitive_rotation_compensation.md) | Consult proof and full ledger |
 | [Uniform anticommutator gap and exact two-hop Dirichlet comparison](../mathematics/fixed-map/native_opposite_record_negative_gap_and_twohop_deficit.md) | `BGS-TRACE-1098` (proved) |
@@ -1085,6 +1089,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [A polynomial commutant gap for the original Hamiltonian and Floquet operator](../mathematics/fixed-map/native_polynomial_commutant_gap.md) | `BGS-TRACE-1096` (proved) |
 | [Polynomial-date arithmetic energy mixing and relative kick-bare phase uncertainty](../mathematics/fixed-map/native_polynomial_date_arithmetic_energy_mixing.md) | `BGS-TRACE-1459` (proved) |
 | [Actual native cyclic ramp is polynomially diffuse across all nonidentity alignments; exact rotational baseline for every fixed collision moment](../mathematics/fixed-map/native_polynomial_diffuse_cyclic_ramp_collision_baseline.md) | `BGS-TRACE-1187` (proved) |
+| [A polynomial force floor for the full, unmodified native Heisenberg return](../mathematics/fixed-map/native_polynomial_force_floor_finite_weyl_conic_escape.md) | Consult proof and full ledger |
 | [Polynomial-size moving high-innovation bin deletion (all fixed lags)](../mathematics/fixed-map/native_polynomial_high_bin_sliding_recurrence_deletion.md) | `BGS-TRACE-1202` (proved) |
 | [Actual polynomial-index arithmetic subgroup monitors: affine gaps and phase-marked design on every prescribed residue coset](../mathematics/fixed-map/native_polynomial_index_arithmetic_subgroup_affine_monitor_design.md) | `BGS-TRACE-1979` (proved) |
 | [Gram-free positive pairing-union monitor at a polynomially supercritical radius](../mathematics/fixed-map/native_polynomial_positive_pairing_union_trace_two.md) | `BGS-TRACE-1280` (proved) |
@@ -1340,6 +1345,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Exact zero-contact resonance representation of the complete critical gap profile](../mathematics/fixed-map/native_zero_contact_joint_critical_resonance_profile.md) | `BGS-TRACE-1183` (proved) |
 | [Actual zero-contact powers: exact singular-value step and growing lower count of genuinely deep resonances](../mathematics/fixed-map/native_zero_contact_observability_singular_profile_depth_count.md) | `BGS-TRACE-1206` (proved) |
 | [Exact native zero-contact resonance boundary: no zero roots, unit roots only at 1](../mathematics/fixed-map/native_zero_contact_resonance_exact_boundary.md) | `BGS-TRACE-1191` (proved) |
+| [The entire zero-force native record reduces to the positive diagonal, and every force has at most one unresolved offset](../mathematics/fixed-map/native_zero_force_full_position_tv_and_single_offset_selection.md) | Consult proof and full ledger |
 | [Physically filtered native gap detector: global quadratic-log radial defect and full signed angular transfer](../mathematics/fixed-map/native_zero_phase_log_clock_filtered_gap_radial_defect.md) | `BGS-TRACE-1292` (proved) |
 | [Exact neutral bounded time-cycle normalization to zero-gap relinking](../mathematics/fixed-map/native_zero_syndrome_neutral_connector_exact_reduction.md) | `BGS-TRACE-1544` (proved) |
 | [Sharp near-native information obstruction on the dense carry complement](../mathematics/fixed-map/near_native_dense_mode_information_obstruction.md) | `BGS-TRACE-1887` (proved) |
@@ -2239,6 +2245,11 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2102: Finite odd unweighted peak inversion and exact trace-packet ambiguity for comparison spectra](../mathematics/fixed-map/registration_trace_2102.md) | `BGS-TRACE-2102` (proved) |
 | [BGS-TRACE-2103: Closed-gauge low-rank perturbations and the signed occupation-amplitude analytic field](../mathematics/fixed-map/registration_trace_2103.md) | `BGS-TRACE-2103` (proved) |
 | [BGS-TRACE-2104: Physical common-mark Gaussian analytic fields, sparse gauge anchors and the classical parameter metric](../mathematics/fixed-map/registration_trace_2104.md) | `BGS-TRACE-2104` (proved) |
+| [BGS-TRACE-2105: The unmarked hard clean-force transfer retains the entire physical pair-gap spectrum](../mathematics/fixed-map/registration_trace_2105.md) | `BGS-TRACE-2105` (proved) |
+| [BGS-TRACE-2106: Full-pin stationary defect elimination and a genuine periodic-root action representation](../mathematics/fixed-map/registration_trace_2106.md) | `BGS-TRACE-2106` (proved) |
+| [BGS-TRACE-2107: A polynomial force floor for the unmarked native pin, strengthened through nine physical height levels](../mathematics/fixed-map/registration_trace_2107.md) | `BGS-TRACE-2107` (proved) |
+| [BGS-TRACE-2108: Adaptive polynomial force calendars with logarithmically many misses on complete native force fibres](../mathematics/fixed-map/registration_trace_2108.md) | `BGS-TRACE-2108` (proved) |
+| [BGS-TRACE-2109: The zero-force native record reduces to the diagonal, with at most one unresolved offset per exact force](../mathematics/fixed-map/registration_trace_2109.md) | `BGS-TRACE-2109` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

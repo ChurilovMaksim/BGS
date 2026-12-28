@@ -1,0 +1,105 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2106",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_full_pin_stationary_defect_islands_and_periodic_action_sum.md": "17bec0f6ffd3ae5d38b4561a87e1edae247e5e3cd0f7dc9a1b39133323b27eac"
+  },
+  "replays": [
+    {
+      "id": "2106",
+      "source": "computations/verification/verify_native_full_pin_action_islands.py",
+      "sha256": "bb61f4b722f0e6adbf9229a7555e68dbf0347a3f40cf02a93207898e9d5c02bb",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "6232f1d454d536dedb0557c3d7723e735e621dabe052d43393e6971abbf94f43",
+          "output_bytes": 1168
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 2.39,
+      "stdout": "{\"checks\": {\"actually_resolved_literal_physical_nonzero_correction\": 83, \"all_lifted_pinned_stationary_rails_exact_rational\": 120, \"all_raw_diagonal_true_markov_mass\": 8, \"all_raw_paths_true_map_single_trace\": 8, \"both_exact_lift_affine_generators\": 196, \"both_exact_momentum_and_integer_mask_gluings\": 196, \"complete_true_defect_partition_not_positive_path_deletion\": 8, \"cyclic_incident_run_endpoints_and_packing\": 120, \"full_signed_pattern_Mobius_with_overlaps\": 136, \"hard_discontinuous_mask_cannot_give_arbitrary_power_negative_control\": 19, \"high_precision_lifted_evolved_edge_covariance\": 166, \"independent_two_shore_all_force_TV_factorization\": 8, \"literal_nonzero_tau_highprec_four_unwrapped_branches_vs_matrix_exponential\": 83, \"precise_linear_action_phase_integer_not_omitted_at_root\": 120, \"rotations_count_distinct_without_imprimitive_overweight\": 8, \"separate_exact_bare_Gauss_normalization\": 83, \"true_unitary_free_arcs_vs_all_position_sums_including_adjacent_islands\": 128}, \"scope\": \"literal high-precision native one-step and full finite path sums, marked-pattern and rational phase tests; no numerical Heisenberg limit or microscopic law asserted\"}\n"
+    },
+    {
+      "id": "2106",
+      "source": "formalization/Bgs/NativeFullPinStationaryIslandsFinite.lean",
+      "sha256": "7725e4b8e0952229edfca5ffe94b9bace89ecd50be969280c4c2457f4bb32c45",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "'BGS.NativeFullPinStationaryIslandsFinite.comb_eta' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeFullPinStationaryIslandsFinite.comb_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeFullPinStationaryIslandsFinite.centered_generating_action' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeFullPinStationaryIslandsFinite.selected_open_vertices' depends on axioms: [propext, Quot.sound]\n'BGS.NativeFullPinStationaryIslandsFinite.greedy_cyclic_packing' depends on axioms: [propext, Quot.sound]\n'BGS.NativeFullPinStationaryIslandsFinite.arbitrary_open_island_power' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BGS.NativeFullPinStationaryIslandsFinite.two_site_signed_partition' depends on axioms: [propext, Quot.sound]\n'BGS.NativeFullPinStationaryIslandsFinite.two_separated_shores' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "seconds": 1.0,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2106",
+      "source": "computations/verification/verify_stationary_defect_islands_independent.py",
+      "sha256": "4e785ee6a4b58bdd9b32293ced5d1ce64e0c0141812ac27cc1957b4e1b47731e",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "c89b1b0471513bf29b25d82fac276f0d8195e085d57d506f86c2441f4596c107",
+          "output_bytes": 228
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "c89b1b0471513bf29b25d82fac276f0d8195e085d57d506f86c2441f4596c107",
+          "output_bytes": 228
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "c89b1b0471513bf29b25d82fac276f0d8195e085d57d506f86c2441f4596c107",
+          "output_bytes": 228
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "c89b1b0471513bf29b25d82fac276f0d8195e085d57d506f86c2441f4596c107",
+          "output_bytes": 228
+        }
+      ],
+      "seconds": 11.45,
+      "stdout": "PASS 2000 exact affine bare-gluing tests, 236 all cyclic signed island and full-Mobius cases through m=6, 330 distinct trial classical roots with exact four-image momentum matching and exact stationary lattice phase correction.\n"
+    }
+  ]
+}

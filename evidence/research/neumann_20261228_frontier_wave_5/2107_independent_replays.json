@@ -1,0 +1,147 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2107",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_polynomial_force_floor_finite_weyl_conic_escape.md": "a87fca6cb7f65f9345ec90ec367783ef23df6cae2625b2d71372f54eadee3eb6",
+    "mathematics/fixed-map/native_one_five_hundredth_force_floor_multilevel_excursions.md": "f72bbad850c84950aba548a6132809041b9c8b64cea6100ba843338ec8ecb426"
+  },
+  "replays": [
+    {
+      "id": "2107",
+      "source": "computations/verification/verify_native_polynomial_force_floor_standalone.py",
+      "sha256": "3be842cf7431d21109f807e21e10e4a41efda1f4ad636ad1c5ed1d6dbaacb213",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "fb5b7008a3d2ca56b7ed5643bfac89835078427ce8c453acd2efa5c7eb190226",
+          "output_bytes": 1286
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 1.45,
+      "stdout": "{\n  \"exact_bidirectional_finite_alias_guards\": 21546,\n  \"exact_core_corner_tests_and_cone_histogram_and_weight_guards\": [\n    44064,\n    [\n      11592,\n      20880,\n      11592\n    ],\n    44\n  ],\n  \"literal_and_declared_stress_N_tau_dword_count_sector_products\": [\n    [\n      3,\n      \"1e-80\",\n      243,\n      96\n    ],\n    [\n      3,\n      \".137\",\n      243,\n      96\n    ],\n    [\n      5,\n      \"1e-80\",\n      625,\n      96\n    ],\n    [\n      5,\n      \".137\",\n      625,\n      96\n    ]\n  ],\n  \"modular_excursion_local_checks_and_nonempty_complete_examples\": [\n    150000,\n    45\n  ],\n  \"multilevel\": {\n    \"actual_excursion_tiers\": 144,\n    \"exact_floor_price\": \"8748156177/37085148100\",\n    \"genuine_hyperbolic_closed_towers\": 8,\n    \"minimum_sample_layer_price\": 0.4510154147296305,\n    \"two_sided_wrapped_brackets\": 144\n  },\n  \"multilevel_source_sha256\": \"f72bbad850c84950aba548a6132809041b9c8b64cea6100ba843338ec8ecb426\",\n  \"negative\": \"bare crosses horizontal cutoff without low-vertical output; high horizontal channel cannot be replaced by bare\",\n  \"result\": \"PASS\",\n  \"reviewed_source_sha256\": \"a87fca6cb7f65f9345ec90ec367783ef23df6cae2625b2d71372f54eadee3eb6\",\n  \"scope\": \"Finite exact controls and stress only; no numerical claim about asymptotic or startup dimension.\"\n}\n"
+    },
+    {
+      "id": "2107",
+      "source": "formalization/Bgs/NativePolynomialForceFloorConicFinite.lean",
+      "sha256": "75c5026d7848f2f515df2a3f7e566b314532c9518c81958b88fe6b22414cc136",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 0.81,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2107",
+      "source": "computations/verification/verify_independent_finite_weyl_conic_escape.py",
+      "sha256": "12a6b24606c1e8b3d9d3999ba119a3c7f24d6e3f6897e708a64ff33335951aa4",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "5fbc63081c8aeb17c4ad3175aba1ff92d549c7c3f1aad8510e22af08499dc37a",
+          "output_bytes": 871
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.81,
+      "stdout": "{\"checks\": {\"actual_centered_integer_intermediate_run_bound\": 2454, \"adversarial_integer_centered_finite_cone_core_drop\": 16000, \"complete_nonbase_excursion_must_reach_a_true_modular_wrap\": 30, \"conditional_successor_count_requires_one_fixed_adjacent_pair\": 459, \"literal_conic_core_tail_and_reset_margins\": 1, \"low_to_high_true_modular_alias_impossible_forward_and_inverse\": 9000, \"neutral_to_unstable_expands\": 5642, \"odd_composite_genuine_bare_xor_no_high_alias_substitution\": 100, \"quasilogarithmic_endpoint_depends_on_vertical_only\": 10358, \"true_stable_to_stable_shrinks\": 173, \"true_unitary_weyl_column_and_exact_scalar_removal\": 100, \"unstable_retains_cone\": 5115, \"weighted_large_core_beats_its_integer_column_entropy\": 89}, \"scope\": \"finite conic/sine/wrap guards; no proof of the physical polynomial-force asymptotic from finite dimensions\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "id": "2107",
+      "source": "computations/verification/verify_independent_9_tier_native_occupation.py",
+      "sha256": "08989ad0adfd66896e7f41aa188affc05c97e2aaeb84115b0388f7a3f8c8957c",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "ac4031f4ffb0129626a080469616dcdd2bdf8690863ea066d9f22ce779d171e6",
+          "output_bytes": 524
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.31,
+      "stdout": "{\"checks\": {\"actual_bidirectional_growth_from_both_nonhigh_brackets\": 3333, \"both_directions_in_high_fraction_not_single_bracket\": 9, \"exact_ordinary_nine_tier_entropy_constant\": 1, \"first_high_level_requires_point_eight_logN_edges\": 1, \"native_clock_excursion_beats_quasilogarithmic_endpoint\": 1, \"true_bracketed_high_actual_wrap_threshold\": 3333, \"unique_incomplete_ends_counted_not_destroying_all_tiers\": 14850}, \"scope\": \"finite exact tariff, modular high-stretch controls, not asymptotic by testing\", \"status\": \"PASS\"}\n"
+    }
+  ]
+}

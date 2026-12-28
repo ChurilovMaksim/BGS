@@ -1135,3 +1135,9 @@ import Bgs.NativeOneUnreadMicroscopicExchangeFinite
 import Bgs.NativeSignedOccupationGafFinite
 import Bgs.NearPeriodScaleFinite
 import Bgs.OddPeakCrystalFinite
+
+import Bgs.NativeCleanForceSpectralEquivalenceFinite
+import Bgs.NativeFullPinStationaryIslandsFinite
+import Bgs.NativePolynomialForceCalendarFinite
+import Bgs.NativePolynomialForceFloorConicFinite
+import Bgs.NativeZeroForcePositionFinite

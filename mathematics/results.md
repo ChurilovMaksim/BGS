@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+Five results concern the original unmarked fixed operator: the full hard-clean pair-gap spectrum, globally compensated nonstationary defect patterns and a periodic-root action representation, the polynomial force floor, complete nonlinear-calendar fibres, and the zero-force raw record. The stationary distinct-root interaction and the remaining high-complexity signed contribution are not evaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Eight reviewed rows preserve actual finite native color comparisons, sector-specific signed physical records, structural comparison examples and explicitly marked analytic fields. The finite n=33 native separation, selected signed totals and common-gauge fields do not evaluate the original unmarked asymptotic. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Eight scope-specific results connect true native signed force statistics, bounded finite spectral-flow readouts, computable sine color targets, curvature and inverse-cost bounds, and positive closed-history moving-line Poisson laws. The finite n=32 native bit separation and the positive marked closed-history limits are not an asymptotic result about the unmarked eigenangles. The original BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
@@ -1261,7 +1263,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2041 registered claims: 1970 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2046 registered claims: 1975 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1428,7 +1430,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1931 claims)
+### TRACE family (1936 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3363,5 +3365,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2102` | **PROVED** | Finite odd unweighted peak inversion and exact trace-packet ambiguity for comparison spectra |
 | `BGS-TRACE-2103` | **PROVED** | Closed-gauge low-rank perturbations and the signed occupation-amplitude analytic field |
 | `BGS-TRACE-2104` | **PROVED** | Physical common-mark Gaussian analytic fields, sparse gauge anchors and the classical parameter metric |
+| `BGS-TRACE-2105` | **PROVED** | The unmarked hard clean-force transfer retains the entire physical pair-gap spectrum |
+| `BGS-TRACE-2106` | **PROVED** | Full-pin stationary defect elimination and a genuine periodic-root action representation |
+| `BGS-TRACE-2107` | **PROVED** | A polynomial force floor for the unmarked native pin, strengthened through nine physical height levels |
+| `BGS-TRACE-2108` | **PROVED** | Adaptive polynomial force calendars with logarithmically many misses on complete native force fibres |
+| `BGS-TRACE-2109` | **PROVED** | The zero-force native record reduces to the diagonal, with at most one unresolved offset per exact force |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->
