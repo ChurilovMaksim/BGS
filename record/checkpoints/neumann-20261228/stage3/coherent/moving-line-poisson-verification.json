@@ -1,0 +1,53 @@
+{
+  "lean_kernel_replay": "PASS, zero stdout/stderr. Scoped finite lemmas only.",
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "normal": {
+    "boundary": "True n=3 literal and declared strength stress check identities only. Reset and lazy chains are nonnative; test shows why temporal decorrelation cannot be omitted.",
+    "checks": {
+      "anchor_transversality": 35712,
+      "block_laplace_guards": 9840,
+      "exact_reset_lazy_pairs": 5,
+      "finite_annihilators": 12,
+      "full_modular_lines": 954,
+      "native_closing_marginals": 1024,
+      "native_laplace_arrays": 2,
+      "true_intersections": 63375
+    },
+    "reset_and_lazy_references": [
+      [
+        9,
+        0.387420489,
+        0.5970783881601562
+      ],
+      [
+        31,
+        0.3737344921355526,
+        0.6039889310093215
+      ],
+      [
+        101,
+        0.3696931503710547,
+        0.6057706822327689
+      ],
+      [
+        503,
+        0.36824482388116353,
+        0.6063795516156718
+      ],
+      [
+        2003,
+        0.3679712541852988,
+        0.6064927843241903
+      ]
+    ],
+    "status": "PASS"
+  },
+  "optimized_refusal": "RuntimeError: Verification requires standard Python; -O/-OO/PYTHONOPTIMIZE is forbidden.",
+  "optimized_refusal_exit": 1,
+  "sha256": {
+    "NativeMovingLinePoissonFinite.lean": "8909a1f71e687b3202ea8e19df60764907d5438e4ec95c3e55765f985c102352",
+    "native_heisenberg_all_date_moving_line_poisson.md": "f1eb69111b5da83f4a8b973a7e5a513ab77d943d9738028ba3937e4f4ad6d3d6",
+    "verify_native_closed_history_sparse_date.py": "c4b5251ef6beae43e539ca9d7f9e1b2d96fd4a9b6cc7a2dbc8d52fe1625229bb",
+    "verify_native_heisenberg_moving_line_poisson.py": "3bc7f329f1c3cf11239e0e6167adb82c3d7c4135e70794900f5f5d0705d7e7f2"
+  }
+}
