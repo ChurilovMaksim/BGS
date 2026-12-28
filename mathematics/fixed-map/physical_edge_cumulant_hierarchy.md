@@ -46,6 +46,31 @@ The slope for all sufficiently large integer \(T\) is exactly \(\kappa_p(0)\), a
 
 For \(p=3,4,5,6\) the certified successive gap limits are \((2,2),(2,3,2),(2,3,3,2),(2,4,4,4,2)\). The replay evaluates all 9, 36, 144, 1125 sorted rows, respectively, and finds 3, 11, 35, 131 nonzero connected rows. The last nonzero diameters are 2, 4, 6, 8. Each moment uses exact meet-in-the-middle Fourier convolution; proper cumulant partitions are subtracted before including ties/permutations in (5). As an independent test it instead forms the **whole finite horizon** force polynomial \(L=\sum_{j<T}D\circ S^j\): \(\int L^4=\|L^2\|_2^2,\ \int L^5=\langle L^2,L^3\rangle,\ \int L^6=\|L^3\|_2^2\). The univariate moment–cumulant recurrence matches (5) at all recorded horizons without using a clock-partition identity. For example, for \(T\ge4\), the exact fourth cumulant in units \((\pi/4000)^4\) is \(-148859066354389188\,T-1298774531069232\).
 
+### Supplemental seventh-order certificate (independent exact replay)
+
+The same fixed-order connected-gap proof applies at seven factors. In a cut with \(a\) left and \(7-a\) right positions, a nonzero cancellation in any subset must satisfy (4); when a full side has a unique factor and that factor participates, the singleton estimate applies. Since \(\lambda>5828/1000\), exact rational comparisons give the six conservative maximal gaps \((2,4,4,4,4,2)\). Outside this finite box every subset moment factors across a cut, so its joint cumulant vanishes. There are exactly \(3\cdot5^4\cdot3=5625\) relative sorted clock tuples within the box; each retained subset moment is an exact Fourier zero coefficient. At order seven the mean-zero Mobius sum has partition block-size types \(7,2+5,3+4,2+2+3\), with multiplicities \(1,21,35,105\). Summing those products for each tuple gives 454 nonzero connected rows and maximal nonzero diameter exactly 10; ties are accounted for by (5). The row journal is independently checked for complete tuple coverage and multiplicities.
+
+Thus for every integer \(T\ge10\) the bare force has the exact affine cumulant
+\[
+\frac{\operatorname{cum}_7(S_T D)}{(\pi/4000)^7}
+=245380249495277085109368882840T-1126689831516444722828819978880.
+\]
+This all-time statement follows from finite support and exhaustive coefficients, not from extrapolation of numerical slopes. A separate exact whole-horizon sparse Fourier calculation using \(\langle L^3,L^4\rangle\) and the ordinary moment--cumulant recurrence confirms the connected formula at \(T=1,5,10,11\). Independent whole-horizon checks through order six also now cover every integer \(1\le T\le16\).
+
+For the physical comparison use the already established doubled pressure polydisk in Section 2, taking strict interior radii \(R'=19R/10\) and \(S'=19S_s/10\). Cauchy's coefficient estimate summed in the coupling variable gives
+\[
+|\kappa_p(\tau)-\kappa_p(0)|\le .06p!(S')^{-p}
+\frac{\tau/R'}{1-\tau/R'} .
+\]
+At \(p=7\) the error is strictly less than \(178.054510275598\). Exact outward rational Machin enclosures for \(\pi\) therefore give
+\[
+\frac{\kappa_7(0)}{\pi^7}=
+\frac{6134506237381927127734222071}{409600000000000000000000},
+\quad
+45234215.60<\kappa_7(\tau)<45234571.72.
+\]
+The original signs through order six are retained, and the seventh rate is positive for the same literal coupling. By the fixed-order pressure and quantum comparison argument below, the unscaled actual sine observable has seventh cumulant \(T\kappa_7(\tau)+O_{\tau,7}(1)\). The bare affine intercept is not asserted for the physical nonlinear process. This is not a Floquet eigenphase, joint quantum measurement, growing-order estimate or full BGS result.
+
 ## 2. A substantially larger physical pressure polydisk
 
 Retain the fixed code, \(C^{1/4}\) structural conjugacy \(H_t=\mathrm{id}+u_t\) in eigen coordinates, and \(R=10^{-19}\) from [the effective sine disk](physical_edge_sine_variance.md). On \(|t|\le2R\), \(\|u_t\|_{C^{1/4}}\le10^{-4}\). We sharpen the source estimates, without extending the coupling disk. The three required directions (both native arms, and \(w_*=(1/2,-1/2)\)) satisfy \(\|w\|_\infty\le1/2\). The ordinary native symbol has \(\sum |c_n|<2,\ \|n\|_1\le10\).

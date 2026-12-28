@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "5b726877c5398767f01e7af29933c82b3c144937",
+  "source_blob_sha": "efb4e9cc40ec521fcbacedf87534414a1eed2e0f",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -20958,12 +20958,15 @@
       "id": "BGS-TRACE-408",
       "title": "Effective higher physical edge cumulants with exact finite native resonance comparisons",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
-      "boundary": "Original odd-dimensional unitary at tau=10^-80. Actual normalized imaginary observation cumulants through sixth are effectively enclosed and have certified signs; all prescribed fixed polynomial source cumulants have an effective classical comparison to an exactly computable bare toral baseline. The scalar Hermitian unscaled order-p cumulant grows as T times its rate plus O(1). Not a joint quantum measurement for arbitrary polynomial sources, no full Edgeworth series or unitary phase law. Independent 2026-12-27 review: Exact tighter cumulants and pressure/tilt guards, native finite replays.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE REPLAY AND KERNEL CHECK; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27); FULL FRESH INTEGER REPLAY AND SEVENTH FIXED-ORDER SUPPLEMENT (2026-12-28)",
+      "boundary": "Original odd-dimensional unitary at tau=10^-80. Actual normalized imaginary observation cumulants through seventh are effectively enclosed and have certified signs; all prescribed fixed polynomial source cumulants have an effective classical comparison to an exactly computable bare toral baseline. The scalar Hermitian unscaled order-p cumulant grows as T times its rate plus O(1). Not a joint quantum measurement for arbitrary polynomial sources, no full Edgeworth series or unitary phase law. Independent 2026-12-27 review: Exact tighter cumulants and pressure/tilt guards, native finite replays. Seventh bare fixed-order cumulant is affine for all T>=10 by the exhaustive 5625-row connected calculation (454 nonzero); strict positive actual rate 45234215.60<kappa7(tau)<45234571.72 under the existing fixed-order pressure and quantum comparison inputs. Independent whole-horizon p2–6 replays T=1..16 and p7 T=1,5,10,11. No phase law or growing-order estimate.",
       "evidence": [
         "evidence/executions/20261210/physical-edge-higher-fluctuations/README.md",
         "record/audits/legacy_batch20_20261227/trace403409.md",
-        "evidence/executions/20261227/legacy_batch20/replay_legacy_trace403409_replay.txt"
+        "evidence/executions/20261227/legacy_batch20/replay_legacy_trace403409_replay.txt",
+        "record/audits/editorial_review_cycle32_20261228/trace408/README.md",
+        "record/audits/editorial_review_cycle32_20261228/trace408/portable-replay.tar.gz",
+        "record/audits/editorial_review_cycle32_20261228/trace408/root-normal.json"
       ],
       "verifiers": [
         "computations/verification/replay_edge_cumulant_hierarchy.py",
@@ -20973,7 +20976,7 @@
         "formalization/Bgs/EdgeScalarQuantileGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 6,
         "verifiers": 2,
         "formalization": 1
       },
@@ -69979,26 +69982,32 @@
       "id": "BGS-TRACE-1841",
       "title": "Actual native static-exterior radial resolvent and Gram trace-norm transfer and equivalent Palm occupancy test",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
-      "boundary": "All carriers and real radial h<=1/2 exact rank≤2d normalized resolvent comparison and trace-norm Grams; native O(sqrt(h+1/logN)) normalized error. Fixed pin ordinary unnormalized one-body partial trace including scalar E_I gives equivalent UI and rank-o(N) nonconcentration. No actually established UI, sharp local-count bound, or native form factor. Dependency attribution clarified: the uniform centered quantum diagonal compression is supplied by TRACE1363, not the separate classical TRACE1351. This is premise/citation review only, not a full fresh audit of this result.",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); FRESH INDEPENDENT SCOPED MATHEMATICAL AND FINITE AUDIT (2026-12-28); NAMED FINITE HILBERT-SPACE LEAN CONSTITUENTS (2026-12-28)",
+      "boundary": "All carriers and real radial h<=1/2 exact rank≤2d normalized resolvent comparison and trace-norm Grams; native O(sqrt(h+1/logN)) normalized error. Fixed pin ordinary unnormalized one-body partial trace including scalar E_I gives equivalent UI and rank-o(N) nonconcentration. No actually established UI, sharp local-count bound, or native form factor. Dependency attribution clarified: the uniform centered quantum diagonal compression is supplied by TRACE1363, not the separate classical TRACE1351. Fresh scoped review reconstructs finite radial graph, rank and HS transfer, positive Gram bound, and sparse-rank UI equivalence. Native pressure/arc estimates remain prior inputs; UI remains open.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit-static-occupancy-stationary-sparse-holonomy.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-replay.txt",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt",
         "record/audits/legacy_batch109_20261228/trace18361844.md",
-        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log",
+        "record/audits/editorial_review_cycle32_20261228/fm1841_1844/RECEIPT.md",
+        "record/audits/editorial_review_cycle32_20261228/fm1841_1844/root-normal.log",
+        "record/audits/editorial_review_cycle32_20261228/lean1841_1842/static-exterior-review.md",
+        "record/audits/editorial_review_cycle32_20261228/lean1841_1842/static-exterior-receipt.json",
+        "record/audits/editorial_review_cycle32_20261228/lean1841_1842/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_native_static_exterior_occupancy.py"
       ],
       "formalization": [
-        "formalization/Bgs/StaticExteriorOccupancyGuard.lean"
+        "formalization/Bgs/StaticExteriorOccupancyGuard.lean",
+        "formalization/Bgs/StaticExterior.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 11,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -70020,7 +70029,7 @@
       "id": "BGS-TRACE-1842",
       "title": "Actual stationary partial-match incidence and centered stationary nuclear distance for all carriers",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); FRESH INDEPENDENT SCOPED MATHEMATICAL AND FINITE AUDIT (2026-12-28); NAMED FINITE HILBERT-SPACE LEAN CONSTITUENTS (2026-12-28)",
       "boundary": "Native simple eigenphases produce partial injective matching for any carrier; uniform one-body stationary marginal operator discrepancy ≤2sqrt(epsilon_N)+C epsilon_N+1/N=o(1) from individual TRACE1388, not aggregate rate. At eta=1 exact stationary nuclear distance 2||H_c||_1, and positive nonstationary marginal UI equivalence. No actual UI, no individual epsilon_N rate and no claims for all near-resonance pairs.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
@@ -70028,18 +70037,24 @@
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-replay.txt",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt",
         "record/audits/legacy_batch109_20261228/trace18361844.md",
-        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log",
+        "record/audits/editorial_review_cycle32_20261228/fm1841_1844/RECEIPT.md",
+        "record/audits/editorial_review_cycle32_20261228/fm1841_1844/root-normal.log",
+        "record/audits/editorial_review_cycle32_20261228/lean1841_1842/static-exterior-review.md",
+        "record/audits/editorial_review_cycle32_20261228/lean1841_1842/static-exterior-receipt.json",
+        "record/audits/editorial_review_cycle32_20261228/lean1841_1842/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_native_static_exterior_occupancy.py"
       ],
       "formalization": [
-        "formalization/Bgs/StaticExteriorOccupancyGuard.lean"
+        "formalization/Bgs/StaticExteriorOccupancyGuard.lean",
+        "formalization/Bgs/StaticExterior.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 11,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -70061,7 +70076,7 @@
       "id": "BGS-TRACE-1843",
       "title": "Sparse spectral-amplitude minimax UI and conditional positive recentered single-ray transfer, with explicit parity endpoint holonomy",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); FRESH INDEPENDENT SCOPED MATHEMATICAL AND FINITE AUDIT (2026-12-28)",
       "boundary": "Deterministic Palm UI iff quadratic-bin UI iff every bounded mean-square-vanishing spectral amplitude has vanishing canonical norm iff sparse signed amplitudes do. Distinct 1829 comparator pins opposite UI even with bounded total collision cap and static inputs. Explicit two-ended actual parity-ray geometry, compensated operator limits, fixed-cutoff semiclassical action/QE, exact signed sinc² aggregate gain and parity damping constants, with corrected ordinary coefficients. Conditional single-ray positive transfer on native UI only. Prior TRACE369/374 and earlier full-pair endpoint work credited; no first general endpoint or QE result, no microscopic trace error or actual UI/BGS.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
@@ -70074,7 +70089,9 @@
         "record/audits/legacy_batch109_20261228/trace18361844.md",
         "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log",
         "mathematics/fixed-map/recentered-single-ray-occupancy.md",
-        "mathematics/fixed-map/recentered-holonomy-symbol-and-qe.md"
+        "mathematics/fixed-map/recentered-holonomy-symbol-and-qe.md",
+        "record/audits/editorial_review_cycle32_20261228/fm1841_1844/RECEIPT.md",
+        "record/audits/editorial_review_cycle32_20261228/fm1841_1844/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_static_exterior_occupancy.py",
@@ -70085,7 +70102,7 @@
         "formalization/Bgs/NativeHolonomyParityGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 11,
+        "evidence": 13,
         "verifiers": 2,
         "formalization": 2
       },
@@ -70109,7 +70126,7 @@
       "id": "BGS-TRACE-1844",
       "title": "Deterministic logarithmic overcrowding bound from disjoint pre-Heisenberg prefix and native positive regularized logarithmic determinant",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); FRESH INDEPENDENT SCOPED MATHEMATICAL AND FINITE AUDIT (2026-12-28)",
       "boundary": "Exact dyadic inequality Σ n_B² log₂⁺(n_B/128) ≤4096 Σ_{m<N/4}|p_m|²/m; order-N prefix sufficient for Palm UI, not necessary even with bounded bin occupancies. Native trace log of interior full adjoint and centered static exterior additive O(N/logN); isolated tiny gap need not force large regularized energy. Boundary discriminant route credited TRACE795; no actual native prefix/negative logdet upper.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
@@ -70118,7 +70135,9 @@
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/subheisenberg-replay.txt",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/exterior-occupancy-lean.txt",
         "record/audits/legacy_batch109_20261228/trace18361844.md",
-        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch109/trace1836-1844/independent_exact.log",
+        "record/audits/editorial_review_cycle32_20261228/fm1841_1844/RECEIPT.md",
+        "record/audits/editorial_review_cycle32_20261228/fm1841_1844/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_subheisenberg_energy.py"
@@ -70127,7 +70146,7 @@
         "formalization/Bgs/StaticExteriorOccupancyGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 7,
+        "evidence": 9,
         "verifiers": 1,
         "formalization": 1
       },
