@@ -70,6 +70,12 @@ original propositions are unchanged; actual independent compilation
 passed with ordinary axioms only for the three replacements. The finite
 trust improvement does not discharge the analytical FLOW023/024 claims.
 
+The [cycle-sixteen finite pair-key proof](../record/audits/editorial_review_cycle16_20261228/lean_gate/pair-inverse-only-receipt.json)
+replaces one additional native evaluation with explicit algebraic inversion,
+finite row certificates and original sorting correctness. All three
+public propositions are unchanged; the distinct coupled count retains
+its disclosed native trust. This remains a finite design certificate.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)

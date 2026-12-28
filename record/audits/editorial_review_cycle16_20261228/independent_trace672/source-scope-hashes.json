@@ -1,0 +1,55 @@
+{
+  "baseline": "4c0352d3b10bb36a9dfb7c0c12e2f37e094b490e",
+  "public": "aa62cce4a115f7f43b94f868591af91ce1002a58",
+  "tree": "8ece536ef92157354e0013618517be242e45ec3f",
+  "claim": {
+    "id": "BGS-TRACE-672",
+    "title": "A strict plateau deficit in the physical 7-power tower",
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/physical_native_plateau_deficit_7power.md",
+    "dependencies": [
+      "BGS-TRACE-671",
+      "BGS-TRACE-631"
+    ],
+    "external_dependencies": [],
+    "evidence": [
+      "evidence/research/20261213_plateau_deficit_7power/README.md",
+      "evidence/research/20261216_seven_power_dyadic_window/README.md",
+      "record/audits/legacy_batch38_20261227/trace669675.md",
+      "evidence/executions/20261227/legacy_batch38/replay_legacy_trace669675_replay.txt",
+      "record/audits/legacy_batch55_20261227/rare-clock-arithmetic.md",
+      "evidence/executions/20261227/legacy_batch55/replay_legacy_rare_clock_arithmetic.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_native_plateau_deficit_7power.py",
+      "computations/verification/verify_bgs_seven_power_full_trace.py",
+      "computations/verification/replay_legacy_trace669675_replay.py",
+      "computations/verification/replay_legacy_rare_clock_arithmetic.py"
+    ],
+    "formalization": [
+      "formalization/Bgs/NativeBandDeficitGuard.lean",
+      "formalization/Bgs/LegacyAuditRareClockArithmetic.lean"
+    ],
+    "manuscript": [
+      "manuscript/unified_sections/fixed_map_frontier.tex"
+    ],
+    "boundary": "For the literal fixed-strength map at N=7^n, 3\u2264n\u226454, the complete squared-tent plateau form factor is <1.643, and at n=55 it is <5/3; the finite CUE gap is >1 throughout these 53 dimensions. The earlier bounded-observable and Lean receipts retain their original scope. No infinite-subsequence, site-killed, or fixed-coupling asymptotic comparison is established by this extension. Independent 2026-12-27 review: Finite physical 7-power tower plateau deficit; correct loose 10^31 telescope denominator sqrt(100000), not sqrt(1000). Final stronger certificate unchanged. Supplemental exact rational guard and Lean arithmetic source pending compilation; underlying analytical result is not fully formalized.",
+    "proof_dependencies": [
+      "mathematics/fixed-map/fixed_map_path_model.md",
+      "mathematics/fixed-map/physical_native_literal_raw_clock_grouped_fourth.md"
+    ]
+  },
+  "source_sha256": {
+    "computations/verification/replay_legacy_rare_clock_arithmetic.py": "02baeca0acf9c562b3a39d48f31c497221045ad510aebd22e8657747d3c10ac8",
+    "computations/verification/replay_legacy_trace669675_replay.py": "e0530165aea4088f0b802b12e6bc5ee74806555bb8ba7cdf4133aebd2693c218",
+    "computations/verification/replay_native_plateau_deficit_7power.py": "5e3ef36ecd6a504bb2cf1fc9bcdd95c7e34efe23b78e6cd0c30cdeaa0025095a",
+    "computations/verification/verify_bgs_seven_power_full_trace.py": "9ca26212de85035467ca6afc97e4c74f151334c347c9e1a5057bb4580366198f",
+    "mathematics/fixed-map/fixed_map_path_model.md": "d5365063f0967dabcac741a93c6f411d6402c913074944e1f9e383b2b5149b08",
+    "mathematics/fixed-map/physical_native_adjacent_coherent_phase_gate.md": "2ea28178e4002a70790995a82ae29c8f6533d759aadedf835863a5f6d8362cc8",
+    "mathematics/fixed-map/physical_native_literal_canonical_pair_discrepancy.md": "450b42657df025fa4a3c17c0300c8e1ffc440696ad784a4c918addd35f027e7a",
+    "mathematics/fixed-map/physical_native_literal_raw_clock_grouped_fourth.md": "7204062947a164045ff2862ee870cd62b5ef4eb5d2b1b53150d008f9d61fed3f",
+    "mathematics/fixed-map/physical_native_plateau_deficit_7power.md": "746344ec3ca6067b1bb4bbb15024053619134192611898140c9caa3a05307df9",
+    "record/claims.json": "2f4b173aa3136721c2a21f47a48a11403977dd08f9cf122cb826bfff06299a4a"
+  }
+}

@@ -6,7 +6,7 @@ Both certificate replays run after their respective producers have completed.
 """
 from __future__ import annotations
 import argparse
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import importlib.metadata
 import json
@@ -16,6 +16,7 @@ from pathlib import Path
 import platform
 import re
 import shlex
+import signal
 import stat
 import subprocess
 import sys
@@ -117,6 +118,61 @@ CHECK_TIMEOUT_SECONDS = {'research_checkpoint_replay': 900}
 
 def check_timeout_seconds(name):
     return CHECK_TIMEOUT_SECONDS.get(name, 360)
+
+
+def run_bounded_command(cmd, *, cwd, env, stream, timeout):
+    """Preserve the exit contract; on POSIX kill the verifier's process group.
+
+    subprocess.run(timeout=...) kills the direct child only. A verifier may
+    dispatch other subprocesses; if it times out, those ordinary descendants
+    must not continue writing artifacts or consuming the next worker's budget.
+    Detached sessions are outside this watchdog's scope. Non-POSIX execution
+    retains the prior direct-child behavior.
+    """
+    kwargs = dict(cwd=cwd, env=env, stdout=stream, stderr=subprocess.STDOUT)
+    if os.name != 'posix':
+        try:
+            return subprocess.run(cmd, **kwargs, timeout=timeout).returncode
+        except subprocess.TimeoutExpired:
+            return 124
+    with subprocess.Popen(cmd, **kwargs, start_new_session=True) as proc:
+        try:
+            return proc.wait(timeout=timeout)
+        except subprocess.TimeoutExpired:
+            try:
+                os.killpg(proc.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                # The entire group exited between timeout and kill.
+                pass
+            finally:
+                proc.wait()
+            return 124
+
+
+def progress_event(stream, event, **fields):
+    """Append one parseable receipt record; never imply whole-run success."""
+    stream.write(json.dumps({'event': event, **fields}, ensure_ascii=False) + '\n')
+    stream.flush()
+
+
+def collect_checks(items, check, workers, progress):
+    """Immediate completion receipts, deterministic original order in final data."""
+    rows = [None] * len(items)
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = {pool.submit(check, item): i for i, item in enumerate(items)}
+        for future in as_completed(futures):
+            i = futures[future]
+            try:
+                row = future.result()
+            except Exception as exc:
+                progress_event(progress, 'runner_error', index=i, name=items[i][0],
+                               error_type=type(exc).__name__, detail=str(exc))
+                raise
+            rows[i] = row
+            progress_event(progress, 'check_completed', index=i, row=row)
+    if any(row is None for row in rows):
+        raise RuntimeError('Missing verifier completion receipt')
+    return rows
 
 
 def replay_artifact_args(name: str, certificate_directory: Path) -> list[str]:
@@ -325,6 +381,27 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_affine_squeezed_packets',
     'verify_native_arithmetic_conditioning',
     'verify_neumann_dyadic_sublattice_intersection',
+    # Tenth bounded review tranche (plateau, native algebraic and effective-profile controls).
+    'replay_bounded_offset_words',
+    'replay_cayley_spectral_barriers',
+    'replay_literal_shadow_alias',
+    'replay_native_41_three_energy_exact_prefix_SU3',
+    'replay_native_7power_primitive_twirl',
+    'replay_native_diagonal_trace_injectivity',
+    'replay_native_plateau_deficit_7power',
+    'replay_native_shadow_alias_partition',
+    'verify_neumann_arbitrary_calendar_tubes',
+    'verify_neumann_arbitrary_mask_twist_gauge',
+    'verify_neumann_arbitrary_mask_twist_gauge_independent',
+    'verify_neumann_circular_gibbs_transport',
+    'verify_neumann_conditional_pin_transfer',
+    'verify_neumann_critical_two_copy',
+    'verify_neumann_elementary_abelian_metric',
+    'verify_neumann_growing_degree_gap',
+    'verify_neumann_growing_degree_gap_independent',
+    'verify_neumann_heisenberg_collective_commutator_independent',
+    'verify_neumann_laguerre_gauss_radau_sharpness',
+    'verify_neumann_native_quantitative_schmidt_delocalization',
 })
 
 
@@ -722,9 +799,8 @@ def main() -> None:
                 stream.write(output_error+'\n');code=125
             else:
                 try:
-                    code=subprocess.run(cmd,cwd=ROOT,env=env,stdout=stream,
-                                        stderr=subprocess.STDOUT,timeout=check_timeout_seconds(name)).returncode
-                except subprocess.TimeoutExpired:code=124
+                    code=run_bounded_command(cmd,cwd=ROOT,env=env,stream=stream,
+                                             timeout=check_timeout_seconds(name))
                 except OSError as exc:
                     stream.write(str(exc)+'\n');code=127
                 # Preserve the producer's nonzero/timeout status. Only a would-be
@@ -761,20 +837,28 @@ def main() -> None:
         print(name,code,flush=True)
         if code:print(log.read_text(errors='replace')[-4000:],flush=True)
         return row
-    with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        rows=list(pool.map(check,items))
-    if not args.only and (deferred_checker is None or not extremal_producer):
-        raise SystemExit('A required certificate producer/checker is missing.')
-    if not args.only:
-        cmd=[sys.executable,str(deferred_checker),str(resonance_certificate),
-             '--output',str(certificate_directory/'resonance_certificate_replay.json')]
-        rows.append(dependent_replay(('check_resonance_certificate',cmd,deferred_checker),
-                                     'resonance_nondegeneracy_certificate',resonance_certificate,
-                                     rows,check,args.logs))
-        source=ROOT/'computations/cpp/extremal_resonance_replay.cpp'
-        rows.append(dependent_replay(('extremal_independent_replay',
-                           [str(args.build/'extremal_resonance_replay'),str(extremal_replay)],source),
-                           'extremal_resonance',extremal_replay,rows,check,args.logs))
+    progress_path = certificate_directory / 'workspace_progress.jsonl'
+    with progress_path.open('x', encoding='utf-8') as progress:
+        progress_event(progress, 'run_started', input_commit=input_commit,
+                       source_tree_sha256=source_tree_sha256_before,
+                       selection=args.only or 'complete Python/C++ surface',
+                       workers=args.workers, checks=[item[0] for item in items])
+        rows=collect_checks(items,check,args.workers,progress)
+        if not args.only and (deferred_checker is None or not extremal_producer):
+            progress_event(progress, 'runner_error', detail='A required certificate producer/checker is missing.')
+            raise SystemExit('A required certificate producer/checker is missing.')
+        if not args.only:
+            cmd=[sys.executable,str(deferred_checker),str(resonance_certificate),
+                 '--output',str(certificate_directory/'resonance_certificate_replay.json')]
+            rows.append(dependent_replay(('check_resonance_certificate',cmd,deferred_checker),
+                                         'resonance_nondegeneracy_certificate',resonance_certificate,
+                                         rows,check,args.logs))
+            progress_event(progress, 'check_completed', index=len(rows)-1, row=rows[-1])
+            source=ROOT/'computations/cpp/extremal_resonance_replay.cpp'
+            rows.append(dependent_replay(('extremal_independent_replay',
+                               [str(args.build/'extremal_resonance_replay'),str(extremal_replay)],source),
+                               'extremal_resonance',extremal_replay,rows,check,args.logs))
+            progress_event(progress, 'check_completed', index=len(rows)-1, row=rows[-1])
     source_error=None
     try:
         source_manifest_after=validate(ROOT,expected) if archive_mode else source_manifest()
@@ -792,6 +876,12 @@ def main() -> None:
     if archive_mode and (not args.archive_manifest.is_file() or sha256(args.archive_manifest)!=archive_manifest_hash):
         source_tree_unchanged=False
         source_error='Archive manifest changed during execution'
+    with progress_path.open('a', encoding='utf-8') as progress:
+        progress_event(progress, 'checks_finished', source_tree_unchanged=source_tree_unchanged,
+                       source_validation_error=source_error, git_status_after=final_status,
+                       passed=sum(r['exit_code']==0 for r in rows), total=len(rows),
+                       checks_and_source_pass=(source_tree_unchanged and (args.allow_dirty or not final_status)
+                                       and all(r['exit_code']==0 for r in rows)))
     data={'producer':'computations/maintenance/verify_workspace.py',
           'scope':'Executable Python/C++ coverage with sequential certificate replays and environment/source fingerprints; not a complete proof audit. Lean and TeX are separate.',
           'input_commit':input_commit,
@@ -810,6 +900,9 @@ def main() -> None:
           'python':platform.python_version(),
           'python_parent_optimization_level':sys.flags.optimize,'checks':rows,
           'certificate_directory':str(certificate_directory),
+          'progress_receipt':str(progress_path),
+          'progress_receipt_sha256':sha256(progress_path),
+          'progress_receipt_scope':'Partial/completed check and source events only; final receipt and process exit remain mandatory.',
           'selection':args.only or 'complete Python/C++ surface',
           'python_assertions':'Child PYTHONOPTIMIZE=0; verifier assert statements enabled.',
           'cpp_build_provenance':'Prebuilt executable hashes are recorded; this runner does not establish source-to-binary correspondence.',

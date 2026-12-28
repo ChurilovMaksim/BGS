@@ -52473,6 +52473,9 @@
         "BGS-TRACE-1809",
         "BGS-TRACE-1813"
       ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native-quadratic-shadowed-schmidt-delocalization.md"
+      ],
       "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes exact separate companion proof(s): mathematics/fixed-map/native-quadratic-shadowed-schmidt-delocalization.md. Stronger statements within the companion retain their own assumptions; registry boundary not expanded by this locator.",
       "evidence": [
         "evidence/research/neumann_fixed_physical_qualitative_followup_20261227/README.md",
@@ -52489,7 +52492,7 @@
         "computations/verification/verify_neumann_native_quantitative_schmidt_delocalization.py",
         "computations/verification/verify_neumann_native_quadratic_shadowed_schmidt.py"
       ],
-      "boundary": "Literal physical tau, N=41^n, actual traceless one-copy Q and primitive holonomies tensored by arbitrary finite spectator unitaries; summed joint defect D, sigma=op norm of reduced square root, K=ceil(4/sigma^2). Uniform explicit K^{3/2}D+N^{-gamma} >= c K^{-7} lambda^{-10K}/log^2 N by finite character polar/Hall stabilization, exact periodic-cycle rounding, and both moduli trace test. For D=O(N^{-a}) largest reduced eigenvalue <=C_a/log N. On true complementary balanced two-copy vectors remove scalar factor sectors using one-copy gap, then for either opposite-sign pairing or side Schmidt operator density entropy >=loglog N-O_a(1), exact rank at least c_a log N. No arbitrary entangled near-cluster monitored gap, no rate of qualitative nonpair realization, no pin BGS. Separate exact companion improves fixed subspace leakage to η+N^{-κ/2}≥c K^{-3}λ^{-3K}/log N for every nonzero traceless subspace dim≤K, uniform constants; η≥c′ K^{-3}λ^{-3K}/logN for K≤κlogN/(12logλ). Arbitrary finite spectator effective cutoff K=ceil(4/||sqrtρ||_op²) yields K^{3/2}D+N^{-κ/2}≥same lower bound; true finite rank K₀ leakage c K₀^{-9/2}λ^{-3K₀}/logN in its range, fixed positive traceless weight included by normalized projection. Quadratic compression internal error, Hall matching, uniform periodic hyperbolic pseudo-orbit Green inverse and favorable cycle date averaged positive moduli; no growing physical holonomy words. D=o(log^-1 N) forces maximal Schmidt weight→0 for substantial traceless factor, inverse-power D forces O(1/logN) with entropy floor. Does not preclude diffuse high-rank genuine modes or yield arbitrary higher-copy joint/monitored gap or pin.",
+      "boundary": "Literal physical tau, N=41^n, actual traceless one-copy Q and primitive holonomies tensored by arbitrary finite spectator unitaries; summed joint defect D, sigma=op norm of reduced square root, K=ceil(4/sigma^2). Uniform explicit K^{3/2}D+N^{-gamma} >= c K^{-7} lambda^{-10K}/log^2 N by finite character polar/Hall stabilization, exact periodic-cycle rounding, and both moduli trace test. For D=O(N^{-a}) largest reduced eigenvalue <=C_a/log N. On true complementary balanced two-copy vectors remove scalar factor sectors using one-copy gap, then for either opposite-sign pairing or side Schmidt operator density entropy >=loglog N-O_a(1), exact rank at least c_a log N. No arbitrary entangled near-cluster monitored gap, no rate of qualitative nonpair realization, no pin BGS. Separate exact companion improves fixed subspace leakage to η+N^{-κ/2}≥c K^{-3}λ^{-3K}/log N for every nonzero traceless subspace dim≤K, uniform constants; η≥c′ K^{-3}λ^{-3K}/logN for K≤κlogN/(12logλ). Arbitrary finite spectator effective cutoff K=ceil(4/||sqrtρ||_op²) yields K^{3/2}D+N^{-κ/2}≥same lower bound; true finite rank K₀ leakage c K₀^{-9/2}λ^{-3K₀}/logN in its range, fixed positive traceless weight included by normalized projection. Quadratic compression internal error, Hall matching, uniform periodic hyperbolic pseudo-orbit Green inverse and favorable cycle date averaged positive moduli; no growing physical holonomy words. For uniformly positive traceless weight, D=o(log^-1 N) forces the maximal Schmidt weight of the normalized traceless-factor projected state to tend to zero; inverse-power D forces O(1/logN) there with entropy floor, and the original two-copy complementary marginals inherit that bound under the stated separate projection argument. Does not preclude diffuse high-rank genuine modes or yield arbitrary higher-copy joint/monitored gap or pin.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
@@ -52514,6 +52517,10 @@
         "BGS-TRACE-1613",
         "BGS-TRACE-1745",
         "BGS-TRACE-1808"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native-compatible-angular-twirl-uniform-companion.md",
+        "mathematics/fixed-map/native-compatible-charged-hilbert-schmidt-companion.md"
       ],
       "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes exact separate companion proof(s): mathematics/fixed-map/native-compatible-charged-hilbert-schmidt-companion.md, mathematics/fixed-map/native-compatible-angular-twirl-uniform-companion.md. Stronger statements within the companion retain their own assumptions; registry boundary not expanded by this locator.",
       "evidence": [

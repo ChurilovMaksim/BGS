@@ -177,6 +177,13 @@ class SourcesTest(unittest.TestCase):
         self.assertIsNone(result['input_commit'])
         self.assertIsNone(result['upstream_commit'])
         self.assertTrue(result['source_tree_unchanged'])
+        progress = Path(result['progress_receipt'])
+        events = [json.loads(line) for line in progress.read_text().splitlines()]
+        self.assertEqual([x['event'] for x in events],
+                         ['run_started', 'check_completed', 'checks_finished'])
+        self.assertEqual(events[1]['row'], result['checks'][0])
+        self.assertTrue(events[-1]['checks_and_source_pass'])
+        self.assertEqual(result['progress_receipt_sha256'], runner.sha256(progress))
         target = self.root/'computations/verification/fixture.py'
         target.write_text('from pathlib import Path\nPath("source.py").unlink()\nif __name__ == "__main__": pass\n')
         path = self.manifest()
@@ -185,6 +192,9 @@ class SourcesTest(unittest.TestCase):
         result = json.loads((self.root/'build/result.json').read_text())
         self.assertFalse(result['source_tree_unchanged'])
         self.assertIn('missing=', result['source_validation_error'])
+        events = [json.loads(line) for line in Path(result['progress_receipt']).read_text().splitlines()]
+        self.assertFalse(events[-1]['checks_and_source_pass'])
+        self.assertFalse(events[-1]['source_tree_unchanged'])
 
     @unittest.skipUnless(shutil.which('git'), 'Git unavailable')
     def test_git_runner_success_and_dirty_rejection(self):
