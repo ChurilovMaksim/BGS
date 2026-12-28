@@ -27,13 +27,13 @@ at their recorded paths; identical bytes can have different provenance.
 
 ## Registered state and complete proof navigation
 
-**2544 maintained proof notes; 10 topic views; 2063 core claim IDs.**
+**2549 maintained proof notes; 10 topic views; 2065 core claim IDs.**
 
 | Core registry state | IDs |
 |---|---:|
 | conditional | 24 |
 | open | 42 |
-| proved | 1992 |
+| proved | 1994 |
 | refuted | 1 |
 | verification-pending | 4 |
 
@@ -42,7 +42,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 
 ### Fixed deterministic map
 
-[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2342 notes
+[Reading sequence](../mathematics/topics/fixed-map/README.md) · 2347 notes
 
 | Canonical proof source | Core IDs and registered states |
 |---|---|
@@ -282,6 +282,7 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Once-counted reduced distinct-port four-block cancellation](../mathematics/fixed-map/four_block_unmarking.md) | `BGS-TRACE-016` (proved) |
 | [Exact raw metaplectic branches and direct discrete WKB construction](../mathematics/fixed-map/four_branch_parametrix.md) | Consult proof and full ledger |
 | [Rank-two four-cut classification](../mathematics/fixed-map/four_cut_rank_two_classification.md) | `BGS-FORMAL-002` (proved) |
+| [Scope guard: high-rank four-leg residuals compatible with strong low-rank and scalar tests](../mathematics/fixed-map/four_leg_high_rank_countermodels_despite_small_set_expansion.md) | Consult proof and full ledger |
 | [Exact half-radius obstruction under a one-step singular gap](../mathematics/fixed-map/fourier_half_radius_obstruction.md) | Consult proof and full ledger |
 | [Fixed-fraction balanced Hamming control by exact torus compression](../mathematics/fixed-map/fractional_hamming_cancellation.md) | Consult proof and full ledger |
 | [Algebraic spectral simplicity of the frozen propagator away from 7](../mathematics/fixed-map/frozen_algebraic_spectral_simplicity.md) | `BGS-FM-008` (proved) |
@@ -910,6 +911,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [Actual high-rank generator-phase local spectral rigidity beyond the Planck scale](../mathematics/fixed-map/native_generator_phase_diffuse_super_planck_local_rigidity.md) | `BGS-TRACE-1953` (proved) |
 | [Native generic-clock conditional trace orthogonality and almost lossless winding information](../mathematics/fixed-map/native_generic_clock_winding_information.md) | `BGS-TRACE-1910` (proved) |
 | [Generic three-cycle energy contact and all-branch certificate](../mathematics/fixed-map/native_generic_three_cycle_energy_contact_all_branch_certificate.md) | `BGS-TRACE-1432` (proved) |
+| [Arbitrary joint-phase two-positive suppression by two-sided purity on actual near-full compatible codes](../mathematics/fixed-map/native_geometric_code_joint_phase_two_positive_two_sided_purity_dephasing.md) | Consult proof and full ledger |
+| [Complete same-positive signed trace dephasing on actual almost-full-entropy compatible winding codes](../mathematics/fixed-map/native_geometric_code_same_positive_signed_trace_dephasing.md) | Consult proof and full ledger |
 | [Chronological near-critical holonomy pulses as single actual compatible windings](../mathematics/fixed-map/native_geometric_multipulse_holonomy_coding_and_conditional_channel.md) | Consult proof and full ledger |
 | [Arbitrarily precise conditional first-moment designs on almost-full-entropy actual compatible codes](../mathematics/fixed-map/native_geometric_multipulse_prefix_conditional_full_design.md) | Consult proof and full ledger |
 | [Global chord-switch rank mechanism for near-extensive explicit coherent compensation](../mathematics/fixed-map/native_global_chord_switch_extensive_long_rewire_compensation.md) | `BGS-TRACE-1395` (proved) |
@@ -2292,6 +2295,8 @@ No state is inferred for an unregistered note. Read its proof and the full ledge
 | [BGS-TRACE-2124: Sharp and tapered growing scalar moments of actual windings and compatible returns](../mathematics/fixed-map/registration_trace_2124.md) | `BGS-TRACE-2124` (proved) |
 | [BGS-TRACE-2125: Near-critical first-moment holonomy designs for an open class of small band-limited hyperbolic torus perturbations](../mathematics/fixed-map/registration_trace_2125.md) | `BGS-TRACE-2125` (proved) |
 | [BGS-TRACE-2126: Phase-uniform two-positive holonomy contraction and polynomial-rank balanced expansion at the literal coupling](../mathematics/fixed-map/registration_trace_2126.md) | `BGS-TRACE-2126` (proved) |
+| [BGS-TRACE-2127: Signed two-positive return dephasing on actual compatible winding codes at one or two clocks](../mathematics/fixed-map/registration_trace_2127.md) | `BGS-TRACE-2127` (proved) |
+| [BGS-TRACE-2128: High-rank balanced invariants in nonnative product-Haar and ordinary-Weyl countermodels](../mathematics/fixed-map/registration_trace_2128.md) | `BGS-TRACE-2128` (proved) |
 | [Finite-jet interpolation at the literal map: all prescribed short trace data can survive](../mathematics/fixed-map/relative_primitive_actions_preserve_native_jets_20261211.md) | `BGS-TRACE-493` (proved) |
 | [Residual-125 packets and uniform second-order splitting](../mathematics/fixed-map/residual125_uniform_splitting.md) | Consult proof and full ledger |
 | [Residual-25 affine-return discriminator](../mathematics/fixed-map/residual25_affine_dictionary.md) | Consult proof and full ledger |

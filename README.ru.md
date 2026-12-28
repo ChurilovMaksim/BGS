@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2063 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2126.**
-Доказано в заявленном объёме: 1992; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2065 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2128.**
+Доказано в заявленном объёме: 1994; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,8 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2128](mathematics/fixed-map/registration_trace_2128.md) | High-rank balanced invariants in nonnative product-Haar and ordinary-Weyl countermodels | proved |
+| [BGS-TRACE-2127](mathematics/fixed-map/registration_trace_2127.md) | Signed two-positive return dephasing on actual compatible winding codes at one or two clocks | proved |
 | [BGS-TRACE-2126](mathematics/fixed-map/registration_trace_2126.md) | Phase-uniform two-positive holonomy contraction and polynomial-rank balanced expansion at the literal coupling | proved |
 | [BGS-TRACE-2125](mathematics/fixed-map/registration_trace_2125.md) | Near-critical first-moment holonomy designs for an open class of small band-limited hyperbolic torus perturbations | proved |
 | [BGS-TRACE-2124](mathematics/fixed-map/registration_trace_2124.md) | Sharp and tapered growing scalar moments of actual windings and compatible returns | proved |
@@ -142,8 +144,6 @@ $$
 | [BGS-TRACE-2115](mathematics/fixed-map/registration_trace_2115.md) | Extensive long singly-unmatched time on both shores of the literal W6 residual | proved |
 | [BGS-TRACE-2114](mathematics/fixed-map/registration_trace_2114.md) | Unbiased subcritical Weyl readout and a polynomially conditioned conic endpoint | proved |
 | [BGS-TRACE-2113](mathematics/fixed-map/registration_trace_2113.md) | Positive Weyl readouts of the full pin, critical bias and the spectral diagonal | proved |
-| [BGS-TRACE-2112](mathematics/fixed-map/registration_trace_2112.md) | The all-winding stationary-root representation and its cyclic diagonal | proved |
-| [BGS-TRACE-2111](mathematics/fixed-map/registration_trace_2111.md) | An exact two-hole secant resummation for the complete canonical observable | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
