@@ -103,6 +103,33 @@ conversion, sparse inverse-coordinate reduction and grouped integer rows.
 The mixed sum has only ordinary logical axioms and the exact sign check
 is axiom-free; the holomorphic pressure transfer is outside the module.
 
+The [cycle-twenty-two exterior determinant kernel](../record/audits/editorial_review_cycle22_20261228/lean_gate/edge-exterior-kernel-receipt.json)
+proves the exact existing eight-row determinant by signed-subset arithmetic,
+preserving all five public propositions. The [cycle-twenty-three FourCut triple kernel](../record/audits/editorial_review_cycle23_20261228/lean_gate/four-triple-kernel-receipt.json)
+proves the existing bounded oriented triple classification (650 configurations,
+zero matches) by structural duplicate-label rejection and complete coverage.
+At this reviewed source snapshot, the 22 hash-pinned SevenPrimary invocations
+remain unchanged, and the sole nonfrozen native evaluation is the FourCut
+pair range. These are lexical source counts, not a census of all compiled
+axioms or a proof of the analytic four-cut reduction.
+
+The [cycle-twenty-five modular FourCut pair kernel](../record/audits/editorial_review_cycle25_20261228/lean_gate/four-pair-modular-receipt.json)
+proves the exact remaining bounded pair classification with a structural
+local-option reduction and 19 independently kernel-checked certificate
+modules, assembled by the unchanged public theorem statement. Root and
+independent complete direct builds and a pinned minimal Lake serial build
+passed. At the cycle-25 source snapshot the active audited graph had 726 reachable project files
+including the root, and all 22 lexical native-evaluation sites are the
+hash-pinned SevenPrimary invocations. There were no remaining nonfrozen
+native-evaluation sites in that exact audited source snapshot. This does
+not certify every registry claim in Lean, eliminate ordinary axioms, or
+assert the full analytic BGS result. The subsequent complete hosted
+project build remains required.
+
+The cycle-26 real spectral entropy module [FinitePlateauEntropy.lean](Bgs/FinitePlateauEntropy.lean) adds 18 named real-analysis theorems linked to TRACE-1826. It proves finite spectral moment, normalization, positive-order entropy, and conditional pressure-slope consequences of the supplied singular spectra; it does not prove native pressure or hard-monitor operator rank estimates. The wider Fejér filter arithmetic in [PinnedCompatibleInterpolation.lean](Bgs/PinnedCompatibleInterpolation.lean) independently checks the improved one-step reconstruction weight budget used by TRACE-1829, not the analytic strip argument. Both modules compile under the pinned compiler; full-project hosted CI remains separate. The cycle-26 audited graph had 727 reachable files including its root, with the same 22 frozen native-evaluation sites and no nonfrozen lexical sites.
+
+The cycle-27 [JordanRunMixture.lean](Bgs/JordanRunMixture.lean) adds 24 named theorems for the measurable stationary run weights, exact normalization and series telescoping, pressure-tail transfer under geometric hypotheses, and the finite word diagonal count and mixture formula for TRACE-1830. Native operator trace convergence and shifted spectral asymptotics are not formalized by that file. [RecenteredMarkedInterpolation.lean](Bgs/RecenteredMarkedInterpolation.lean) adds three exact integer guards for the shorter deterministic readout of TRACE-1831. The cycle-27 active audited source graph has 728 reachable files including its root, without nonfrozen lexical native-evaluation sites; all 22 frozen SevenPrimary sites remain untouched. Full-project exact-head build remains separate.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)
@@ -211,7 +238,7 @@ finite kernel checks, with the negative rows following by proof. The
 original energy 1112 and localization of multiplicity greater than two on
 indices 1,2,3 are exact as originally stated. The general CAYLEY011 result
 still depends on the classical primitive-divisor theorem and is not
-formalized by this finite residue calculation. The current lexical tally is 37 native-decision invocations in nine files (22 in the preserved hash-sealed SevenPrimary).
+formalized by this finite residue calculation. The eleventh-cycle historical lexical tally was 37 native-decision invocations in nine files (22 in the preserved hash-sealed SevenPrimary).
 
 For example, `NativeGreenSurvivalFinite.lean` contains six named elementary
 identities: integral cat-map inversion, squared-loss telescoping, loss
@@ -676,7 +703,7 @@ spectral limit. The module compiled individually with Lean 4.33.1.
 **Source graph (18 November 2026).** `formalization/Bgs` holds 197 `.lean` files (158 top-level modules and 39 adapted
 modules under `Bgs/Mathlib/`), with 2535 `theorem`/`lemma` declarations (grep count) and no `sorry`. 182 claims that are not
 open link Lean files; the registry records the scope of each link. Legacy
-`native_decide` remains in 8 modules with 37 uses: `SevenPrimary` 22 (hash-pinned by
+`native_decide` then remained in 8 modules with 37 uses: `SevenPrimary` 22 (hash-pinned by
 `computations/verification/seven_primary_certificate.py`, so it is not changed), `TorusLevelSets` 3, `PellCoboundary` 3,
 `CayleyEnergy` 2, `PairKeyFourthMoment` 2, `FibonacciRatioSmall` 2, `FourCutKernel` 2 and `MagneticTraceSmall` 1. The CI job
 `formalization` runs `lake build` (default target `Bgs`) and passed on main `4487e66a`. The paragraphs below are the
@@ -740,7 +767,7 @@ imports Mathlib, which this project does not vendor as in-repo sources (`lake-ma
 | `CayleyEnergy.lean` | generic/exceptional finite mixed Cayley energies, including the `K=23` non-uniformity witness |
 | `CueLoopKernels.lean` | integer positive-part cubic identity and cleared-denominator elimination; analytic hypotheses and limits are not formalized |
 | `SevenPrimary.lean` | FORMAL-003: 22 executable GF(5) array predicates, 7 products and 46 factor occurrences; native-evaluation trust, generic Rabin/array interpretation and actual commutant theorem unformalized |
-| `FourCutKernel.lean` | bounded rank-two four-cut predicates: 3858/560 pair cases, 650/0 oriented triples; m=4 exclusions; oriented triple range now has a structural kernel proof (ordinary axioms), pair range retains native-evaluation trust; no abstract or analytic reduction formalized |
+| `FourCutKernel.lean` | bounded rank-two four-cut predicates: 3858/560 pair cases, 650/0 oriented triples; m=4 exclusions; both bounded ranges now have structural kernel proofs with only ordinary axioms; exact predicates and four public propositions preserved; 19 modular pair-certificate imports bounded in serial CI; no abstract or analytic reduction formalized |
 | `FibonacciRatioSmall.lean` | exact residual Lucas/Fibonacci ratio range `1..12`; not a formalization of Carmichael's theorem |
 | `GeneralHyperbolicParity.lean` | finite Boolean/parity and explicit hyperbolic-period kernels; not the full character-theoretic spectral theorem |
 | `HistoricalMobiusDegenerateFiber.lean` | concrete finite falsifier for the retracted Möbius route |

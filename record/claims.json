@@ -2326,7 +2326,8 @@
         "evidence/executions/20261006/next-proof-integration/receipt.json",
         "record/audits/legacy_batch4_20261227/fup_trace014016_formal002.md",
         "evidence/executions/20261227/legacy_batch4/replay_legacy_fup_trace014016_formal002.txt",
-        "record/audits/editorial_review_cycle23_20261228/lean_gate/four-triple-kernel-receipt.json"
+        "record/audits/editorial_review_cycle23_20261228/lean_gate/four-triple-kernel-receipt.json",
+        "record/audits/editorial_review_cycle25_20261228/lean_gate/four-pair-modular-receipt.json"
       ],
       "verifiers": [
         "computations/verification/four_cut_rank_two_kernel.py",
@@ -2340,7 +2341,7 @@
       "manuscript": [
         "manuscript/unified_sections/four_cut_rank_two_kernel.tex"
       ],
-      "boundary": "Exact executable predicates only: pairs 5..12, 3858 configurations and 560 directed local matches; oriented triples 5..10, 650 configurations and no matches; m=4 exclusions. The oriented triples 5..10 now use a structural duplicate-label rejection proof and exact coverage/counting, compiled with ordinary propext, Classical.choice and Quot.sound; the pair range 5..12 retains native_decide and its generated native-evaluation axiom. Both m=4 guards use ordinary decide with propext. All original public propositions and predicates are unchanged. Abstract compression/lifting, enumeration-to-abstract-word correspondence, analytic cancellation and full unmarking are not formalized. No deterministic BGS conclusion. Independent 2026-12-27 review: Independent verification of exact historical Lean file digest, native_decide predicate semantics, and direct cyclic-word enumeration; does not re-prove the analytic compression/lifting theorem in Lean."
+      "boundary": "Exact executable predicates only: pairs 5..12, 3858 configurations and 560 directed local matches; oriented triples 5..10, 650 configurations and no matches; m=4 exclusions. Both complete bounded ranges now use structural kernel proofs: oriented triples 5..10 by duplicate-label rejection, and pairs 5..12 by exact local-option/fold reduction and modular finite support certificates (19 independently compiled modules, shared exact core and public facade). Both range theorems use only ordinary propext, Classical.choice and Quot.sound; m=4 guards use propext. All four original public theorem statements and original predicates are unchanged. Independent full exact direct build and pinned minimal Lake serial-plus-default build pass; full project hosted CI is separate. Abstract compression/lifting, enumeration-to-abstract-word correspondence, analytic cancellation and full unmarking are not formalized. No deterministic BGS conclusion. Independent 2026-12-27 review: Independent verification of exact historical Lean file digest, native_decide predicate semantics, and direct cyclic-word enumeration; does not re-prove the analytic compression/lifting theorem in Lean."
     },
     {
       "id": "BGS-TRACE-017",
@@ -8408,14 +8409,15 @@
       "dependencies": [
         "BGS-TRACE-197"
       ],
-      "boundary": "k1 kick 0.9 cos 2 pi q, eta = 2, full alphabet, lifted operators of BGS-TRACE-197 (K0 = 4, rho_V = 1.2, rho_E = 0.8, beta = 2.5): L_{V,4} has exactly one eigenvalue (algebraically simple) in D(b11, 2e-6), |mu*| in [1.9154712, 1.9154753] (outward rounded), and no other spectrum in |z| >= 1; L_{V,0}, L_{V,2}, L_{V,6} and L_{E,a} (a = 0,2,4,6) have spectrum in |z| < 1; ||L_V||_1 <= 730.15, ||L_E||_1 <= 22.94. Reflection lemma (paper): (U Phi)_k(s) = Phi_{-k}(-s) (vertex), Phi_{-e-1}(-s) (edge) is unitary and U L_w U^-1 = L_{w(-.)}; for k1, L_{.,6} = U L_{.,2} U^-1. Referee re-certification with own code: |mu*| in [1.914473, 1.916474], other sectors below 1. Not a statement about the Line B kick. Independent 2026-12-27 review: Independent analytic lift code block, tail and contour derivation; historical spectral certificate only, not fresh Arb full matrix.",
+      "boundary": "k1 kick 0.9 cos 2 pi q, eta = 2, full alphabet, lifted operators of BGS-TRACE-197 (K0 = 4, rho_V = 1.2, rho_E = 0.8, beta = 2.5): L_{V,4} has exactly one eigenvalue (algebraically simple) in D(b11, 2e-6), |mu*| in [1.9154712, 1.9154753] (outward rounded), and no other spectrum in |z| >= 1; L_{V,0}, L_{V,2}, L_{V,6} and L_{E,a} (a = 0,2,4,6) have spectrum in |z| < 1; ||L_V||_1 <= 730.15, ||L_E||_1 <= 22.94. Reflection lemma (paper): (U Phi)_k(s) = Phi_{-k}(-s) (vertex), Phi_{-e-1}(-s) (edge) is unitary and U L_w U^-1 = L_{w(-.)}; for k1, L_{.,6} = U L_{.,2} U^-1. Referee re-certification with own code: |mu*| in [1.914473, 1.916474], other sectors below 1. Not a statement about the Line B kick. Independent 2026-12-27 review: Independent analytic lift code block, tail and contour derivation; historical spectral certificate only, not fresh Arb full matrix. Cycle26 fresh actual CA-fp eight lifted V/E sector matrices rebuilt with directed Arb per-entry radii; all seven rest unit circles and V4 outer/local counts strictly certified. Fresh local verified inverse disk radius 7e-8 gives |mu| in [1.91547313,1.91547328] outward. Independent 1536-node exact Fraction resolvent redecision with pi<=22/7 verifies N8 standing bounds dPi<2.733760e-5, ||Pi||<21.968086, normalized power Cpow<321.626625; original analytic nuclear/perturbation caps retained. Not wholly Arb matrix power or native BGS.",
       "state": "proved",
       "ledger_status": "COMPUTER-ASSISTED (ARB BALL ARITHMETIC, python-flint 0.9.0, 128 BIT) + PAPER REFLECTION LEMMA + INDEPENDENT REFEREE RE-CERTIFICATION (own code, different parameters) + INDEPENDENT REFEREE AUDIT (computations/verification/lineFG/referee/REPORT.md; blocking fixes applied); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "external_dependencies": [],
       "evidence": [
         "evidence/executions/20261030/lineFG-lifted-transfer/receipt.json",
         "record/audits/legacy_batch13_20261227/trace198205.md",
-        "evidence/executions/20261227/legacy_batch13/replay_legacy_trace198205.txt"
+        "evidence/executions/20261227/legacy_batch13/replay_legacy_trace198205.txt",
+        "record/audits/editorial_review_cycle26_20261228/lineF/review.md"
       ],
       "verifiers": [
         "computations/verification/lineF/code/cert_lift.py",
@@ -8496,14 +8498,15 @@
         "BGS-TRACE-165",
         "BGS-TRACE-170"
       ],
-      "boundary": "k1 kick, full alphabet, grid points only (lower bounds rounded down, enclosures outward): eta = 1.25: |mu*| in [1.708750, 1.710751], F_m/2m >= 2.927 at m = 31 and |W~rest_m| > m for every odd m >= 31; eta = 1.5: [1.810900, 1.812901], |W~rest_m| > m for odd m >= 19; eta = 1.75: [1.880799, 1.882800], for odd m >= 15; eta = 2.25 (K0 = 5, r2 = 1.45): [1.909830, 1.911831], for odd m >= 31; eta = 2.5 (K0 = 5, r2 = 1.45): [1.866601, 1.868602], for odd m >= 35. In each row the lower bound on F_m/2m increases in m and is >= C g^m/m with g > 1 (asserted in bounds_lift.py). Nothing between grid points (see BGS-TRACE-191, 202); eta = 2.75, 3.0 not run. Independent 2026-12-27 review: Independent six full-alphabet scalar grid thresholds rederived; archived matrix certificates not freshly rebuilt.",
+      "boundary": "k1 kick, full alphabet, grid points only (lower bounds rounded down, enclosures outward): eta = 1.25: |mu*| in [1.708750, 1.710751], F_m/2m >= 2.927 at m = 31 and |W~rest_m| > m for every odd m >= 31; eta = 1.5: [1.810900, 1.812901], |W~rest_m| > m for odd m >= 19; eta = 1.75: [1.880799, 1.882800], for odd m >= 15; eta = 2.25 (K0 = 5, r2 = 1.45): [1.909830, 1.911831], for odd m >= 31; eta = 2.5 (K0 = 5, r2 = 1.45): [1.866601, 1.868602], for odd m >= 35. In each row the lower bound on F_m/2m increases in m and is >= C g^m/m with g > 1 (asserted in bounds_lift.py). Nothing between grid points (see BGS-TRACE-191, 202); eta = 2.75, 3.0 not run. Independent 2026-12-27 review: Independent six full-alphabet scalar grid thresholds rederived; archived matrix certificates not freshly rebuilt. Cycle27 original 40 actual sector matrices and all 40 original plus 40 tighter contours freshly strictly certified under original CA-fp model with outward entry radii and independent analytic bounds; local V4 discs now radius 1e-6 at each fixed eta. Independent exact scalar reassembly preserves all historical thresholds and improves sufficient odd-m cutoffs to (31,17,15,17,23) on the same ordered grid, |W~rest_m|/m at respective new cutoffs > (2.07272,1.46199,6.14317,7.15583,44.78145). Monotone lower bounds extend for all subsequent odd m. No claim of optimal onset or continuous eta, Line B or native pinned law.",
       "state": "proved",
       "ledger_status": "COMPUTER-ASSISTED (ARB), SAME PIPELINE AS BGS-TRACE-198; eta = 2.5 row completed after the referee audit (E sector 6 certified directly and equal to sector 2 by the reflection lemma); INDEPENDENT REFEREE AUDIT (computations/verification/lineFG/referee/REPORT.md; blocking fixes applied); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "external_dependencies": [],
       "evidence": [
         "evidence/executions/20261030/lineFG-lifted-transfer/receipt.json",
         "record/audits/legacy_batch13_20261227/trace198205.md",
-        "evidence/executions/20261227/legacy_batch13/replay_legacy_trace198205.txt"
+        "evidence/executions/20261227/legacy_batch13/replay_legacy_trace198205.txt",
+        "record/audits/editorial_review_cycle27_20261228/trace201/review.md"
       ],
       "verifiers": [
         "computations/verification/lineF/code/cert_lift.py",
@@ -8705,7 +8708,7 @@
         "BGS-TRACE-207",
         "BGS-TRACE-197"
       ],
-      "boundary": "Line B diagonal kick f_B (fCoeff(k,0)), eta = 2, s = -1 (nu* with N == +196 mod h_m), lifted 49-state operators of BGS-TRACE-207 (K0 = 2, rho = 0.85, beta = 3.5; Galerkin V: K = 30/24, D = 6762; E: K = 22/18, D = 3920): V_0 has exactly one eigenvalue mu* in |z| > 1.5, algebraically simple, |mu* - b11| < 0.05, |mu*| in [1.846834, 1.946835] (outward rounded) > lambda^(1/4) = 1.5537740; the rest of sigma(V_0) and sigma(V_2), sigma(V_4), sigma(V_6) lie in |z| < 1.5 resp. 1.45; sigma(E_b) in |z| < 1 (b = 0,2,4,6); ||V_b||_1 <= 10672.622, ||E_b||_1 <= 1106.332. Certificate values (F.R < 1, arb): V_0 (R, r1) = (1.5, 0.05): referee 0.8947/0.5916, author v4 0.9135/0.6235 (margin 8.6%; at r1 = 0.1: F.R1 = 0.5859). Relies on OpenBLAS zgemm without Strassen (verified build: scipy-openblas 0.3.34, SkylakeX). s = +1 not certified. Independent 2026-12-27 review: Independent exact scalar redecision of eight archived padded contour certificates and input hashes; actual large matrices not rebuilt, Arb absent; fresh full audit partial. Fresh audit supplement: Actual E0 and V0 matrix and radius SHA identical to archived; E0 full strict contour freshly certified. Remaining seven contour certificates not freshly replayed. All four actual E0,E2,E4,E6 rest contours freshly rebuilt and certified |z|<1 at p=4; strict F <=.053566. At that earlier snapshot V0,V2,V4,V6 remained partial pending resource-safe complete regeneration; no full fresh certification of TRACE208. Full fresh actual V2 (D=6762) reconstruction using resource-bounded streamed storage, exact original CA-fp Arb entry and operator premises; actual midpoint and radius both byte-identical to archive. Fresh 17 anchors (1–16 and 24), nonnormal product rounding and actual radii, strict p=24 contour R=1.45, F<0.871416<1; independent Fraction redecision and exact input/code/log SHA checks. All four E plus V2 now 5/8 freshly certified. At V2 snapshot V0,V4,V6 remained pending. No new Line H theorem. Full fresh actual V4 (D=6762) reconstruction using resource-bounded streamed storage, exact original CA-fp Arb entry and operator premises; actual midpoint and radius both byte-identical to archive. Fresh 21 anchors (1–20 and 24), nonnormal product rounding and actual radii, strict p=24 contour R=1.45, F<0.859534<1; independent Fraction redecision and exact input/code/log SHA checks. All four E plus V2 and V4 now 6/8 freshly certified. At V4 snapshot V0,V6 remained pending. No new Line H theorem. Full fresh actual V6 (D=6762) reconstruction using resource-bounded streamed storage, exact original CA-fp Arb entry and operator premises; actual midpoint and radius both byte-identical to archive. Fresh 17 anchors (1–16 and 24), nonnormal product rounding and actual radii, strict p=24 contour R=1.45, F<0.871991<1; independent Fraction redecision and exact input/code/log SHA checks. All four E plus V2,V4,V6 now 7/8 freshly certified. At V6 snapshot dominant V0 remained pending. No new Line H theorem. Complete fresh scoped TRACE208: all eight actual original Line H sector contours have now been independently replayed under the original Arb operator and classical IEEE CA-fp premises. Dominant V0 uses freshly regenerated original raw arrays, authenticated pre/post hashes, exact reflector and independent Fraction redecision after 14 anchors through order32. Outer R=1.5 factor <0.851780 and small-disc r=.05 factor <0.884417; counts exactly one algebraically simple eigenvalue outside R and in the small disc, modulus in the original [1.846834,1.946835]. The remaining spectrum is strictly inside |z|<1.5. Four E and three nonleading V sectors independently fresh, with actual array identity for V2/V4/V6. No replacement of original operator, no full Lean proof or canonical BGS conclusion.",
+      "boundary": "Line B diagonal kick f_B (fCoeff(k,0)), eta = 2, s = -1 (nu* with N == +196 mod h_m), lifted 49-state operators of BGS-TRACE-207 (K0 = 2, rho = 0.85, beta = 3.5; Galerkin V: K = 30/24, D = 6762; E: K = 22/18, D = 3920): V_0 has exactly one eigenvalue mu* in |z| > 1.5, algebraically simple, |mu* - b11| < 0.05, |mu*| in [1.846834, 1.946835] (outward rounded) > lambda^(1/4) = 1.5537740; the rest of sigma(V_0) and sigma(V_2), sigma(V_4), sigma(V_6) lie in |z| < 1.5 resp. 1.45; sigma(E_b) in |z| < 1 (b = 0,2,4,6); ||V_b||_1 <= 10672.622, ||E_b||_1 <= 1106.332. Certificate values (F.R < 1, arb): V_0 (R, r1) = (1.5, 0.05): referee 0.8947/0.5916, author v4 0.9135/0.6235 (margin 8.6%; at r1 = 0.1: F.R1 = 0.5859). Relies on OpenBLAS zgemm without Strassen (verified build: scipy-openblas 0.3.34, SkylakeX). s = +1 not certified. Independent 2026-12-27 review: Independent exact scalar redecision of eight archived padded contour certificates and input hashes; actual large matrices not rebuilt, Arb absent; fresh full audit partial. Fresh audit supplement: Actual E0 and V0 matrix and radius SHA identical to archived; E0 full strict contour freshly certified. Remaining seven contour certificates not freshly replayed. All four actual E0,E2,E4,E6 rest contours freshly rebuilt and certified |z|<1 at p=4; strict F <=.053566. At that earlier snapshot V0,V2,V4,V6 remained partial pending resource-safe complete regeneration; no full fresh certification of TRACE208. Full fresh actual V2 (D=6762) reconstruction using resource-bounded streamed storage, exact original CA-fp Arb entry and operator premises; actual midpoint and radius both byte-identical to archive. Fresh 17 anchors (1–16 and 24), nonnormal product rounding and actual radii, strict p=24 contour R=1.45, F<0.871416<1; independent Fraction redecision and exact input/code/log SHA checks. All four E plus V2 now 5/8 freshly certified. At V2 snapshot V0,V4,V6 remained pending. No new Line H theorem. Full fresh actual V4 (D=6762) reconstruction using resource-bounded streamed storage, exact original CA-fp Arb entry and operator premises; actual midpoint and radius both byte-identical to archive. Fresh 21 anchors (1–20 and 24), nonnormal product rounding and actual radii, strict p=24 contour R=1.45, F<0.859534<1; independent Fraction redecision and exact input/code/log SHA checks. All four E plus V2 and V4 now 6/8 freshly certified. At V4 snapshot V0,V6 remained pending. No new Line H theorem. Full fresh actual V6 (D=6762) reconstruction using resource-bounded streamed storage, exact original CA-fp Arb entry and operator premises; actual midpoint and radius both byte-identical to archive. Fresh 17 anchors (1–16 and 24), nonnormal product rounding and actual radii, strict p=24 contour R=1.45, F<0.871991<1; independent Fraction redecision and exact input/code/log SHA checks. All four E plus V2,V4,V6 now 7/8 freshly certified. At V6 snapshot dominant V0 remained pending. No new Line H theorem. Complete fresh scoped TRACE208: all eight actual original Line H sector contours have now been independently replayed under the original Arb operator and classical IEEE CA-fp premises. Dominant V0 uses freshly regenerated original raw arrays, authenticated pre/post hashes, exact reflector and independent Fraction redecision after 14 anchors through order32. Outer R=1.5 factor <0.851780 and small-disc r=.05 factor <0.884417; counts exactly one algebraically simple eigenvalue outside R and in the small disc, modulus in the original [1.846834,1.946835]. The remaining spectrum is strictly inside |z|<1.5. Four E and three nonleading V sectors independently fresh, with actual array identity for V2/V4/V6. No replacement of original operator, no full Lean proof or canonical BGS conclusion. Cycle24 independent 90th Taylor Fourier envelope (direct Laurent polynomial convolution, directed Arb192), exact integer upward radius audit of 45,724,644 V0 plus 15,366,400 E0 entries, and all eight prior actual contour records independently redecided. Supplemental V0 outer R=1.485 and disc radius .043 pass strict F<.961616 and F<.995262, respectively: simple dominant eigenvalue modulus [1.85383479,1.93983480], other V0 eigenvalues strictly inside 1.485. All seven other radii and original spectral counts retained. Analytic operator tail/extension and classical IEEE non-Strassen complex BLAS assumptions for prior actual power anchors unchanged; no fresh dense product replay this cycle.",
       "state": "proved",
       "ledger_status": "COMPUTER-ASSISTED (ARB 128-BIT, python-flint 0.9.0; FLOAT BLAS WITH A-PRIORI BOUND sqrt2*gamma_{2n+2}, ANY SUMMATION ORDER/FMA; A-POSTERIORI HOUSEHOLDER RESIDUAL) + REFEREE INDEPENDENT RE-CERTIFICATION OF V_0 AND E_0 (ref_rig.py; V_0 CERTIFICATE OF RECORD) + REFEREE EXACT-RATIONAL RE-DECISION + INDEPENDENT ENTRY CHECK (120 entries <= 2.3e-14) + INDEPENDENT REFEREE AUDIT (computations/verification/lineH/referee/REPORT.md; ACCEPT AFTER FIXES; fixes 1-5 and recommendations 6-10 applied); PARTIAL INDEPENDENT HISTORICAL RE-AUDIT (fresh full matrix reconstruction outstanding); FRESH TARGETED CERTIFICATE SUPPLEMENT (2026-12-27); FRESH SCOPED CERTIFICATE SUPPLEMENT; FRESH STRICT V2 CONTOUR (5/8 FRESH ACTUAL CERTIFICATES); FRESH STRICT V4 CONTOUR (6/8 FRESH ACTUAL CERTIFICATES); FRESH STRICT V6 CONTOUR (7/8 FRESH ACTUAL CERTIFICATES); FULL FRESH SCOPED ACTUAL LINE H CERTIFICATE (8/8)",
       "external_dependencies": [],
@@ -8737,7 +8740,8 @@
         "record/audits/legacy_batch105_20261228/trace208-v0-full.md",
         "evidence/executions/20261228/legacy_batch105/trace208-v0/pilot_manifest.json",
         "evidence/executions/20261228/legacy_batch105/trace208-v0/receipts.sha256",
-        "evidence/executions/20261228/legacy_batch105/trace208-v0/redecide.log"
+        "evidence/executions/20261228/legacy_batch105/trace208-v0/redecide.log",
+        "record/audits/editorial_review_cycle24_20261228/numerical/review.md"
       ],
       "verifiers": [
         "computations/verification/lineH/code/ghat_arb.py",
@@ -8770,7 +8774,7 @@
         "BGS-TRACE-165",
         "BGS-TRACE-170"
       ],
-      "boundary": "Line B diagonal kick f_B (the kick of BGS-TRACE-179), eta = 2: for every odd m >= 47 with 3 not dividing m, |Z_m(nu*)| >= (1/2)(1-lambda^-m)(mu_lo^m - 1.5^(m-1) T_V - 3 * 1.45^(m-1) T_V - 4 T_E) > 0 (mu_lo = 1.846834, T_V <= 10672.622, T_E <= 1106.332), F_m(2)/2m >= 7000 and W~rest_m(2)/m >= 1.4e4 (m = 47; both increasing in m), and F_m(2)/2m >= 0.2499 * 1.41279^m / m for odd m >= 599, 3 not dividing m. Hence Conjecture R (BGS-TRACE-179) as stated is false (every compact eta-range containing 2), and Conjecture R_NSW (BGS-TRACE-210) is violated at every m >= 47 with h_m prime (such m are prime since h_d | h_m for d | m, m odd: Lean Bgs.LineG.nsw_dvd in formalization/Bgs/LineG.lean (h_d | h_m for d | m, m odd; not registered by a proved claim); so 3 does not divide m; whether infinitely many such m exist is unknown, so R_NSW is undecided). Proves the conclusion of BGS-TRACE-196 (s = -1) on the lifted space of BGS-TRACE-197; H_infinity,7 as stated there is neither proved nor needed. Not covered: odd m with 3 not dividing m in {17,19,23,25,29,31,35,37,41,43} (m = 11, 13: BGS-TRACE-195; m = 5, 7: nothing), all m with 3 | m, eta != 2, s = +1. Independent 2026-12-27 review: Independent exact rational all-m≥47 scalar implication and monotonicity from registered 208 certificates, F/(2m)>7009 and W/m>14014 at m47, no fresh large-matrix reconstruction.",
+      "boundary": "Line B diagonal kick f_B (the kick of BGS-TRACE-179), eta = 2: for every odd m >= 47 with 3 not dividing m, |Z_m(nu*)| >= (1/2)(1-lambda^-m)(mu_lo^m - 1.5^(m-1) T_V - 3 * 1.45^(m-1) T_V - 4 T_E) > 0 (mu_lo = 1.846834, T_V <= 10672.622, T_E <= 1106.332), F_m(2)/2m >= 7000 and W~rest_m(2)/m >= 1.4e4 (m = 47; both increasing in m), and F_m(2)/2m >= 0.2499 * 1.41279^m / m for odd m >= 599, 3 not dividing m. Hence Conjecture R (BGS-TRACE-179) as stated is false (every compact eta-range containing 2), and Conjecture R_NSW (BGS-TRACE-210) is violated at every m >= 47 with h_m prime (such m are prime since h_d | h_m for d | m, m odd: Lean Bgs.LineG.nsw_dvd in formalization/Bgs/LineG.lean (h_d | h_m for d | m, m odd; not registered by a proved claim); so 3 does not divide m; whether infinitely many such m exist is unknown, so R_NSW is undecided). Proves the conclusion of BGS-TRACE-196 (s = -1) on the lifted space of BGS-TRACE-197; H_infinity,7 as stated there is neither proved nor needed. Not covered: odd m with 3 not dividing m in {17,19,23,25,29,31,35,37,41,43} (m = 11, 13: BGS-TRACE-195; m = 5, 7: nothing), all m with 3 | m, eta != 2, s = +1. Independent 2026-12-27 review: Independent exact rational all-m≥47 scalar implication and monotonicity from registered 208 certificates, F/(2m)>7009 and W/m>14014 at m47, no fresh large-matrix reconstruction. Cycle24 independent exact downstream tightening using newly certified V0 disc/outer and original other-sector contours/nuclear bounds: same Line B eta=2 and odd m≥47 with 3 not dividing m, F_m/(2m)>28278, W~rest_m/m>56553, and for m≥599 F_m/(2m)>0.2499*1.423529^m/m. Historical bounds and thresholds retained, no earlier m or NSW prime infinitude claim, no native fixed-pin BGS inference.",
       "state": "proved",
       "ledger_status": "COMPUTER-ASSISTED (ARB 256-BIT CHAIN, bounds49.py; INPUTS PADDED 2^-40; ROWS ASSERTED INCREASING; CLOSED-FORM TAIL ASSERTED) + PAPER CHAIN (Lidskii, Weyl, F_m >= |Z|^2/phi(2h_m), phi(2h_m) = phi(h_m) <= h_m - 1 since h_m odd, W~rest >= F - 4m) + LEAN (Bgs.LineH.geom_tail, dom_lower) + REFEREE EXACT-RATIONAL RE-DECISION + INDEPENDENT REFEREE AUDIT (computations/verification/lineH/referee/REPORT.md; ACCEPT AFTER FIXES; fixes 1-5 and recommendations 6-10 applied); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "external_dependencies": [],
@@ -8778,7 +8782,8 @@
         "evidence/executions/20261030/lineH/receipt.json",
         "record/audits/legacy_batch13_20261227/trace206212.md",
         "evidence/executions/20261227/legacy_batch13/replay_legacy_trace206212.txt",
-        "evidence/executions/20261227/legacy_batch13/replay_legacy_trace206212_scalar209.txt"
+        "evidence/executions/20261227/legacy_batch13/replay_legacy_trace206212_scalar209.txt",
+        "record/audits/editorial_review_cycle24_20261228/numerical/review.md"
       ],
       "verifiers": [
         "computations/verification/lineH/code/bounds49.py",
@@ -9356,14 +9361,15 @@
         "BGS-TRACE-226",
         "BGS-TRACE-228"
       ],
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, m == 3 (mod 6) (so 7 | h_m), frozen definition of BGS-TRACE-206. rho = (+-2,16), d = 7. 576 rest certificates (32 block factors x {V, E} x {untwisted, 8 d = 7 classes}; builder certG_build16.py on the block basis of BGS-TRACE-226; rig_spec v4), all certified: R_untwisted <= 1.6677, R_twisted <= 1.2587, cross rate R_u R_t <= 2.0991 = 0.8538 xi_lo, square rate R_t^2 <= 1.5843 = 0.6444 xi_lo (xi_lo = 2.4586893). Via L16, Cauchy and the certified resolvent ||T^(m-1)|| <= R^m fullR/(1-F), with crude weights |W_C| <= 36/49 and the square part included: |X16(m)| <= 0.01 (K_min/2) xi_lo^m for every m >= 213, and including all composite-level inherited copies (factor <= sigma(h)/h <= 1 + (m/2) ln lambda, BGS-TRACE-228) for every m >= 243. K_min = 0.00998476 = min over the 28 residues of K_j+ and K_j- (x (1 - 1e-6)), which is >= the margin-reduced table value min K_j = 0.009975 of BGS-TRACE-225, so |X16| <= 0.01 X7 wherever the growth step of Theorem J holds. Relies on OpenBLAS zgemm without Strassen, IEEE binary64, python-flint/arb. Independent 2026-12-27 review: Independent corrected upward cross/square rate bounds 2.0992/1.5844; smaller K0=.009975 sufficient at same cutoffs m213/243 by exact 576 archived scalar reconstructions.",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, m == 3 (mod 6) (so 7 | h_m), frozen definition of BGS-TRACE-206. rho = (+-2,16), d = 7. 576 rest certificates (32 block factors x {V, E} x {untwisted, 8 d = 7 classes}; builder certG_build16.py on the block basis of BGS-TRACE-226; rig_spec v4), all certified: R_untwisted <= 1.6677, R_twisted <= 1.2587, cross rate R_u R_t <= 2.0991 = 0.8538 xi_lo, square rate R_t^2 <= 1.5843 = 0.6444 xi_lo (xi_lo = 2.4586893). Via L16, Cauchy and the certified resolvent ||T^(m-1)|| <= R^m fullR/(1-F), with crude weights |W_C| <= 36/49 and the square part included: |X16(m)| <= 0.01 (K_min/2) xi_lo^m for every m >= 213, and including all composite-level inherited copies (factor <= sigma(h)/h <= 1 + (m/2) ln lambda, BGS-TRACE-228) for every m >= 243. K_min = 0.00998476 = min over the 28 residues of K_j+ and K_j- (x (1 - 1e-6)), which is >= the margin-reduced table value min K_j = 0.009975 of BGS-TRACE-225, so |X16| <= 0.01 X7 wherever the growth step of Theorem J holds. Relies on OpenBLAS zgemm without Strassen, IEEE binary64, python-flint/arb. Independent 2026-12-27 review: Independent corrected upward cross/square rate bounds 2.0992/1.5844; smaller K0=.009975 sufficient at same cutoffs m213/243 by exact 576 archived scalar reconstructions. Cycle25 independent fresh reconstruction: 144 complete actual representative contour certificates (142 first pass, 2 p128 rescues on identical fresh arrays); exact monomial-unitary/antiunitary equivalence transfers the original spectral radii to all 576 lifted operators, max F<0.033300015. Fresh dyadic full-resolvent assembly certifies the same normalized target 4.9875e-5 for admissible m>=261 direct and m>=297 with inherited copies (upper <3.987309e-5 and <3.537311e-5). Historical m213/243 thresholds independently redecided from archived sequential scalars, not freshly recertified by the looser dyadic bounds. 80/144 historical mid and 72/144 radius hashes match; no all-raw-byte identity claim.",
       "state": "proved",
       "ledger_status": "COMPUTER-ASSISTED (576 REST CERTIFICATES, rig_spec v4; ARB ASSEMBLY assemble16.py) + REFEREE REBUILD AND RE-CERTIFICATION OF 90/576 (BIT-IDENTICAL) AND INDEPENDENT ASSEMBLY (ref_assemble16.py) + INDEPENDENT REFEREE AUDIT (computations/verification/lineJ/referee/REPORT.md; first round ACCEPT AFTER FIXES F1-F11, DELTA2 DF8-DF10, J3 review J3-F1-F8, DELTA3 READY TO INTEGRATE; fixes applied); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "external_dependencies": [],
       "evidence": [
         "evidence/executions/20261031/lineJ/receipt.json",
         "record/audits/legacy_batch14_20261227/trace227233.md",
-        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace227233.txt"
+        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace227233.txt",
+        "record/audits/editorial_review_cycle25_20261228/trace227/review.md"
       ],
       "verifiers": [
         "computations/verification/lineJ/J3/code/certG_build16.py",
@@ -12090,14 +12096,15 @@
         "BGS-TRACE-307",
         "BGS-TRACE-309"
       ],
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] (N15 a_cert3.py; N14). Referee: lineN14 spot check; c3-radii method lineN15 section 1a; lineN16 section 1e re-ran 10 classes across j = 0..12 bit-identical, absw_up >= absw_float in all 5109 rows, core total from archived bounds is approximately 2.0315690546338033e-6, strictly below 2.031570e-6. The stored distinct short-class upper sum is 9.970370979372785e-7, strictly below 9.971e-7; 173 genuine rows represent 96 distinct classes. The original shorter decimals are rounded displays, not strict upper bounds. Independent 2026-12-27 review: All activity rows and shell sums correct with upward caps; archived records not full anchor rebuild.",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] (N15 a_cert3.py; N14). Referee: lineN14 spot check; c3-radii method lineN15 section 1a; lineN16 section 1e re-ran 10 classes across j = 0..12 bit-identical, absw_up >= absw_float in all 5109 rows, core total from archived bounds is approximately 2.0315690546338033e-6, strictly below 2.031570e-6. The stored distinct short-class upper sum is 9.970370979372785e-7, strictly below 9.971e-7; 173 genuine rows represent 96 distinct classes. The original shorter decimals are rounded displays, not strict upper bounds. Independent 2026-12-27 review: All activity rows and shell sums correct with upward caps; archived records not full anchor rebuild. Cycle27 all 5109 finite sector-4 Galerkin core classes freshly forward-rebuilt (10218 windows), exact independently enumerated eligibility and digit/cell boundaries. For all 4460 g0=4 eligible classes exact rational redecision of fresh quotient <2.031569054643e-6 and invariant exact core pole <2.031569097030e-6 under the prior authenticated coordinate/projection CA-fp premises; both strictly below 2.031570e-6. Distinct short-type 96-class sum fresh and invariant <9.97037912e-7, old approximate-vector class conditional <9.97038662e-7; no factor-two conflation. No historical missing raw witness recovery, H4 true-functional conversion, long-gap tail or native BGS promotion.",
       "state": "proved",
       "ledger_status": "COMPUTER-ASSISTED [CA-fp] + INDEPENDENT REFEREE AUDIT (computations/verification/lineN14/referee/REPORT.md; N13b/N14b READY AFTER MINOR FIXES; N14 READY AFTER F14.1, CLOSED BY lineN15) + INDEPENDENT REFEREE AUDIT (computations/verification/lineN16/referee/REPORT.md; FINAL PASS: N16 READY AFTER MINOR FIXES N16-1..4; N18b READY AFTER R1 (robin() FIX, N19b); THEOREM_DRAFT_v3 GO ONCE EDITS E1-E7 ARE MADE, APPLIED IN THEOREM_DRAFT_v4); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "external_dependencies": [],
       "evidence": [
         "evidence/executions/20261101/lineNgas/receipt.json",
         "record/audits/legacy_batch18_20261227/trace318325.md",
-        "evidence/executions/20261227/legacy_batch18/replay_legacy_trace318325_replay.txt"
+        "evidence/executions/20261227/legacy_batch18/replay_legacy_trace318325_replay.txt",
+        "record/audits/editorial_review_cycle27_20261228/trace321/review.md"
       ],
       "verifiers": [
         "computations/verification/lineN15/code/a_cert3.py",
@@ -12254,7 +12261,7 @@
         "BGS-TRACE-328",
         "BGS-TRACE-335"
       ],
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] + [CA-fp] (N21 v2 section 5; parts sum to 5.031288e-6 <= 5.0313e-6, Lean Bgs.LineN21.delta_true_sum). Not [CA]: the window chains are [CA-fp] (IEEE binary64, standard model + libm <= 1 ulp). Standing-package inputs taken as certified and not registered as dependencies (as for BGS-TRACE-307): the N8 n_cert constants (Pert/Xn/dPi/...), N13 V1-V3b, Line F F2 (BGS-TRACE-198) and the N6 symmetry. For comparison the core functional gives delta_int^core <= 5.14476e-7 (BGS-TRACE-307). Refereed lineN21 (bit-identical spot reruns, own aggregation), lineN21b (N_H table, budgets) and lineN22. Independent 2026-12-27 review: Exact outward disk redecision including all-G tail summation; original chain arrays unavailable, partial full replay. Fresh audit supplement: Independent fresh tail and representative windows; exact aggregate upper retained with archived low/box entries. Full low/mid chain and exact equivalence to archived binary input pending. Full fresh invariant true-functional evaluation with equivalent certified coordinate witnesses, all 3660 jobs/7320 A/B windows and corrected full tail, exact input and digit model redecision, total <5.031246479136e-6 <5.0313e-6. Standing exact N8/N6/Line F bounds and P + CA-fp remain necessary; no historical byte identity or native result.",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] + [CA-fp] (N21 v2 section 5; parts sum to 5.031288e-6 <= 5.0313e-6, Lean Bgs.LineN21.delta_true_sum). Not [CA]: the window chains are [CA-fp] (IEEE binary64, standard model + libm <= 1 ulp). Standing-package inputs taken as certified and not registered as dependencies (as for BGS-TRACE-307): the N8 n_cert constants (Pert/Xn/dPi/...), N13 V1-V3b, Line F F2 (BGS-TRACE-198) and the N6 symmetry. For comparison the core functional gives delta_int^core <= 5.14476e-7 (BGS-TRACE-307). Refereed lineN21 (bit-identical spot reruns, own aggregation), lineN21b (N_H table, budgets) and lineN22. Independent 2026-12-27 review: Exact outward disk redecision including all-G tail summation; original chain arrays unavailable, partial full replay. Fresh audit supplement: Independent fresh tail and representative windows; exact aggregate upper retained with archived low/box entries. Full low/mid chain and exact equivalence to archived binary input pending. Full fresh invariant true-functional evaluation with equivalent certified coordinate witnesses, all 3660 jobs/7320 A/B windows and corrected full tail, exact input and digit model redecision, total <5.031246479136e-6 <5.0313e-6. Standing exact N8/N6/Line F bounds and P + CA-fp remain necessary; no historical byte identity or native result. Cycle26 fresh standing Line F/N8 certificate permits monotone directed reassembly of the exact prior 3660-job/7320-window full fresh journal and same regenerated coordinate: low G<=15 <2.150830e-6, mid16<=G<=36 <2.615030e-6, unchanged analytical tail <=1.0843031e-7, total <4.874290e-6. All new radii strictly shrink; still original P and CA-fp scope, not a new raw chain run, full Arb, or historical byte recovery.",
       "state": "proved",
       "ledger_status": "PROVED [P] + [CA-fp] (NOT [CA]; STANDING-PACKAGE CONSTANTS TAKEN AS CERTIFIED) + LEAN ARITHMETIC (Bgs.LineN21) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN21/REPORT.md; N21 READY AFTER FIXES F1-F9, APPLIED IN REPORT_N21_v2) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN21b/REPORT.md; N_H TABLE INDEPENDENTLY RECOMPUTED; BUDGETS; CROSSOVER 1401/1409 REPRODUCED) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN22/REPORT.md; FINAL PASS ON THEOREM_DRAFT_v5: GO AFTER EDITS E1-E12; E1-E8 APPLIED IN THE REPO COPY, E9-E12 APPLIED IN THE REGISTRY); PARTIAL FRESH PROOF REVIEW; FRESH TARGETED CERTIFICATE SUPPLEMENT (2026-12-27); FRESH COMPLETE SCOPED CERTIFICATE ON REGENERATED ADMISSIBLE WITNESSES",
       "external_dependencies": [],
@@ -12269,7 +12276,8 @@
         "evidence/executions/20261227/legacy_batch98/trace326/README.md",
         "evidence/executions/20261227/legacy_batch98/trace326/complete_artifacts.sha256",
         "mathematics/fixed-map/lineN21_fresh_coordinate_invariance_certificate.md",
-        "evidence/executions/20261227/legacy_batch98/receipt_replay.txt"
+        "evidence/executions/20261227/legacy_batch98/receipt_replay.txt",
+        "record/audits/editorial_review_cycle26_20261228/lineF/review.md"
       ],
       "verifiers": [
         "evidence/executions/20261101/lineNgas/N21/REPORT_N21_v2.md",
@@ -12523,7 +12531,7 @@
         "BGS-TRACE-311",
         "BGS-TRACE-323"
       ],
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] (N21 v2 section 2, verified line by line by referee lineN21) + [CA-fp] window numerics (conv_c.py, f_postC.py v2; IEEE standard model + libm <= 1 ulp), conditional on the certified inputs of N21 v2 section 7 (N8 n_cert constants, N13 V1-V3b, Line F F2, N6 symmetry), taken as certified as for BGS-TRACE-307. tau = dPi ||psi_T|| ||Phi_T|| < 6.1374e-4 (Lean Bgs.LineN21.tau_lt, den_tau_pos). Proves BGS-TRACE-322 a fortiori; does not use the N16 vector-chain code (defects F21-1/F21-3). Independent 2026-12-27 review: Two-sided projection conversion algebra and archived 1350 coded/1560 jobs scalar bounds; no fresh raw Arb chain. Fresh audit supplement: Fresh representative two-sided conversion and single windows; second-order projection term retained, archive chain coverage not fully replayed. Historical CA-fp not changed into all-Arb or Lean. Full fresh two-sided true-functional conversion, projection errors and second-order term; all 1560 original + 2100 generated jobs with equivalent verified coordinate witnesses. Low <2.2102e-6 and mid <2.712658e-6, under standing precise CA-fp and operator premises, not original stored-coordinate H2.",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v5 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [P] (N21 v2 section 2, verified line by line by referee lineN21) + [CA-fp] window numerics (conv_c.py, f_postC.py v2; IEEE standard model + libm <= 1 ulp), conditional on the certified inputs of N21 v2 section 7 (N8 n_cert constants, N13 V1-V3b, Line F F2, N6 symmetry), taken as certified as for BGS-TRACE-307. tau = dPi ||psi_T|| ||Phi_T|| < 6.1374e-4 (Lean Bgs.LineN21.tau_lt, den_tau_pos). Proves BGS-TRACE-322 a fortiori; does not use the N16 vector-chain code (defects F21-1/F21-3). Independent 2026-12-27 review: Two-sided projection conversion algebra and archived 1350 coded/1560 jobs scalar bounds; no fresh raw Arb chain. Fresh audit supplement: Fresh representative two-sided conversion and single windows; second-order projection term retained, archive chain coverage not fully replayed. Historical CA-fp not changed into all-Arb or Lean. Full fresh two-sided true-functional conversion, projection errors and second-order term; all 1560 original + 2100 generated jobs with equivalent verified coordinate witnesses. Low <2.2102e-6 and mid <2.712658e-6, under standing precise CA-fp and operator premises, not original stored-coordinate H2. Cycle26 independent monotone reassembly using newly verified N8 standing constants on the same complete prior fresh 3660 jobs and exact coordinate witness: low <2.150830e-6, mid <2.615030e-6, total including unchanged tail <4.874290e-6. No new raw chain run or historical byte equivalence.",
       "state": "proved",
       "ledger_status": "PROVED [P] + [CA-fp] + LEAN ARITHMETIC (Bgs.LineN21) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN21/REPORT.md; N21 READY AFTER FIXES F1-F9, APPLIED IN REPORT_N21_v2) + INDEPENDENT REFEREE AUDIT (evidence/executions/20261101/lineNgas/referee/lineN22/REPORT.md; FINAL PASS ON THEOREM_DRAFT_v5: GO AFTER EDITS E1-E12; E1-E8 APPLIED IN THE REPO COPY, E9-E12 APPLIED IN THE REGISTRY); PARTIAL FRESH PROOF REVIEW; FRESH TARGETED CERTIFICATE SUPPLEMENT (2026-12-27); FRESH COMPLETE SCOPED CERTIFICATE ON REGENERATED ADMISSIBLE WITNESSES",
       "external_dependencies": [],
@@ -12538,7 +12546,8 @@
         "evidence/executions/20261227/legacy_batch98/trace326/README.md",
         "evidence/executions/20261227/legacy_batch98/trace326/complete_artifacts.sha256",
         "mathematics/fixed-map/lineN21_fresh_coordinate_invariance_certificate.md",
-        "evidence/executions/20261227/legacy_batch98/receipt_replay.txt"
+        "evidence/executions/20261227/legacy_batch98/receipt_replay.txt",
+        "record/audits/editorial_review_cycle26_20261228/lineF/review.md"
       ],
       "verifiers": [
         "evidence/executions/20261101/lineNgas/N21/code/conv_c.py",
@@ -52774,7 +52783,8 @@
         "BGS-TRACE-1603",
         "BGS-TRACE-1812",
         "BGS-TRACE-1817",
-        "BGS-TRACE-1818"
+        "BGS-TRACE-1818",
+        "BGS-TRACE-1297"
       ],
       "dependency_scope": "Independent mathematical review of exact scoped analytic result. Finite replays and Lean verify stated constituent finite identities and numerical gates only; mandatory exact-head checks separate. No literal BGS resolution. Independent review includes these exact separate companion proofs: mathematics/fixed-map/native-hard-monitor-supercritical-collision-pressure-lower.md.",
       "evidence": [
@@ -52785,13 +52795,14 @@
         "evidence/research/neumann_fixed_physical_monitor_and_gibbs_20261227/audit-native-hard-monitor-supercritical-collision-pressure-lower-neumann.md",
         "record/audits/legacy_batch108_20261228/trace18181826.md",
         "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log",
-        "mathematics/fixed-map/native-hard-monitor-supercritical-collision-pressure-lower.md"
+        "mathematics/fixed-map/native-hard-monitor-supercritical-collision-pressure-lower.md",
+        "record/audits/editorial_review_cycle24_20261228/trace1820/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/verify_neumann_native_hard_monitor_logarithmic_pressure_rank.py",
         "computations/verification/verify_neumann_native_hard_monitor_supercritical_collision_pressure_lower.py"
       ],
-      "boundary": "Literal physical tau=10^-80, true ordinary balanced degree-two hard P radius 2048 tau N, E complement fixed permutation Haar, actual A=PQP. D2 exact TRACE1307 pressure; for fixed α*<min(bτ−1/2,logλ/(2logΛ_u)), uniformly integer 0≤h≤α*log_λN, some fixed γ*>0 gives count σ(A^{2h})≥1−N^-γ* of order Θ(N⁴ λ^-hD2). Lower via all-four independent physical area conditioned middle nonlinear total radius fixed×λ^-h, exact covariance I/(p_h N⁴), actual TRACE1312 arbitrary-order moving capped signed localization, true P projection and covariance spectral loss. Upper for any fixed threshold exponent γ>0 and any α1<bτ−1/2 via exact cumulative monitor squared loss, shift by Q^h preserving orthogonality, true TRACE1317 fixed positive nonlinear marker hard cutoff and transported subcritical Fourier op estimate, signed no-wrap geometry and TRACE1307 aperture trace. No phase/holonomy or flat marginal assumption on counted unrestricted singular vectors; no cubic upper at short c logN, no supercritical upper or eigenvalue/longer-time/pinned BGS law. Separate simple TRACE1259 radial lower explained. Actual fixed margins only. Separate approved companion extends only lower bound to β=.5+1e−160 via actual collision-conditioned signed graph Lyapunov good prefixes, trim positive area mass and genuine rounded-packet propagation; no upper extrapolation.",
+      "boundary": "Literal physical tau=10^-80, true ordinary balanced degree-two hard P radius 2048 tau N, E complement fixed permutation Haar, actual A=PQP. D2 exact TRACE1307 pressure; for fixed α*<min(bτ−1/2,logλ/(2logΛ_u)), uniformly integer 0≤h≤α*log_λN, some fixed γ*>0 gives count σ(A^{2h})≥1−N^-γ* of order Θ(N⁴ λ^-hD2). Lower via all-four independent physical area conditioned middle nonlinear total radius fixed×λ^-h, exact covariance I/(p_h N⁴), actual TRACE1312 arbitrary-order moving capped signed localization, true P projection and covariance spectral loss. Upper for any fixed threshold exponent γ>0 and any α1<bτ−1/2 via exact cumulative monitor squared loss, shift by Q^h preserving orthogonality, true TRACE1317 fixed positive nonlinear marker hard cutoff and transported subcritical Fourier op estimate, signed no-wrap geometry and TRACE1307 aperture trace. No phase/holonomy or flat marginal assumption on counted unrestricted singular vectors; no cubic upper at short c logN, no supercritical upper or eigenvalue/longer-time/pinned BGS law. Separate simple TRACE1259 radial lower explained. Actual fixed margins only. Separate approved companion extends only lower bound to β=.5+1e−160 via actual collision-conditioned signed graph Lyapunov good prefixes, trim positive area mass and genuine rounded-packet propagation; no upper extrapolation. Cycle24 independent current proof/companion audit confirms full first-exit/positive-frame upper and independently conditioned lower hypotheses, prefix-only all-order packet estimate, separate supercritical lower-only claim and descendant interfaces. Additional 4354 exact rational controls plus 128464 registered controls. Exact classical Lipschitz source explicitly bound; no scope promotion.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
@@ -52802,7 +52813,8 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": [
-        "mathematics/fixed-map/native-hard-monitor-supercritical-collision-pressure-lower.md"
+        "mathematics/fixed-map/native-hard-monitor-supercritical-collision-pressure-lower.md",
+        "mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md"
       ]
     },
     {
@@ -52927,7 +52939,8 @@
         "BGS-TRACE-1307",
         "BGS-TRACE-1312",
         "BGS-TRACE-1315",
-        "BGS-TRACE-1603"
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1297"
       ],
       "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
       "evidence": [
@@ -52935,12 +52948,13 @@
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-four-source-review.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/radial-finite-and-lean-receipt.txt",
         "record/audits/legacy_batch108_20261228/trace18181826.md",
-        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log",
+        "record/audits/editorial_review_cycle24_20261228/science/review.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_hard_monitor_radial_bulk.py"
       ],
-      "boundary": "Literal zero-padded hard four-endpoint monitor D=PQP on dimension N^4, with fixed coupling. For each fixed T>=1 the empirical law of the singular values of D^T tends to a Bernoulli law with survivor mass p_T; on the retained space normalize the nonzero atom by area(G). Normalized Hilbert-Schmidt nonnormality has positive liminf. For fixed r>0 the algebraic count outside radius r has a power saving; for each fixed s>0 the count outside radius N^-s is only o(N^4), with no asserted rate. Removing the two exact permutation invariants changes counts by at most two. Not a fixed-time statement for growing T or an unmonitored BGS result.",
+      "boundary": "Literal zero-padded hard four-endpoint monitor D=PQP on dimension N^4, with fixed coupling. For each fixed T>=1 the empirical law of the singular values of D^T tends to a Bernoulli law with survivor mass p_T; on the retained space normalize the nonzero atom by area(G). Normalized Hilbert-Schmidt nonnormality has positive liminf. For fixed r>0 the algebraic count outside radius r has a power saving; for each fixed s>0 the count outside radius N^-s is only o(N^4), with no asserted rate. Removing the two exact permutation invariants changes counts by at most two. Not a fixed-time statement for growing T or an unmonitored BGS result. Cycle24 independent finite frame/actual aperture and radial limit proof review; explicit classical Lipschitz source bound. Exact 4092 survivor and Bernoulli Gram cases, 160 non-permutation rational rotation trace commutator cases and 24 weighted-cycle counterexamples replayed, no polynomial-radius rate or unmonitored pinned inference.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
@@ -52948,6 +52962,9 @@
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_holonomy_subcritical_multiplicativity_and_critical_curvature.md"
       ]
     },
     {
@@ -52969,12 +52986,13 @@
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-smooth-stopped-audit.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md",
         "record/audits/legacy_batch108_20261228/trace18181826.md",
-        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log",
+        "record/audits/editorial_review_cycle25_20261228/trace1825/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_polynomial_singular_plateau.py"
       ],
-      "boundary": "For every fixed epsilon>0 a logarithmic block of the actual hard monitor has one accuracy-independent approximant of rank q=O_epsilon(N^(3+epsilon)), with operator error O_A(N^-A) for all fixed A>0. For each fixed 0<r<1 there are at most 2q algebraic eigenvalues outside radius r at large tower levels. For t>=cN a rank <2q truncated SVD has nuclear remainder O_C(exp(-Ct)) for every fixed C>0. Upper counts only, not a matching algebraic lower bound, largest gap, same bound for inverse-polynomial radii or unmonitored signed trace.",
+      "boundary": "For every fixed epsilon>0 a logarithmic block of the actual hard monitor has one accuracy-independent approximant of rank q=O_epsilon(N^(3+epsilon)), with operator error O_A(N^-A) for all fixed A>0. For each fixed 0<r<1 there are at most 2q algebraic eigenvalues outside radius r at large tower levels. For t>=cN a rank <2q truncated SVD has nuclear remainder O_C(exp(-Ct)) for every fixed C>0. Upper counts only, not a matching algebraic lower bound, largest gap, same bound for inverse-polynomial radii or unmonitored signed trace. Cycle25 independent current hard/soft bridge, entangled subprobability localization, witnessed stop/thickening and fixed accuracy-independent rank approximation review; exact capped pressure source bound. All-order rank upper only, no algebraic lower or unmonitored pinned inference.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
@@ -52982,6 +53000,9 @@
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/hard-monitor-capped-pressure-rank.md"
       ]
     },
     {
@@ -53006,19 +53027,26 @@
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-smooth-stopped-audit.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md",
         "record/audits/legacy_batch108_20261228/trace18181826.md",
-        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log",
+        "record/audits/editorial_review_cycle25_20261228/science/review.md",
+        "record/audits/editorial_review_cycle26_20261228/lean1826/finite-plateau-entropy-receipt.json"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_polynomial_singular_plateau.py"
       ],
-      "boundary": "Actual complementary hard monitor A, fixed alpha<1/D2, L,gamma>0 and 0<=h<=alpha log_lambda N. Uniformly for N^-L<=s<=sqrt(1-N^-gamma), the singular count of A^(2h) is of order R_h=N^4 lambda^(-h D2). For C_h=(A^(2h))*A^(2h), positive fixed Schatten moments are of order R_h. The normalized covariance has Renyi entropy log R_h+O_q(1) for every fixed 0<q<=infinity, including von Neumann at q=1; the entropy slope recovers D2 when h tends to infinity. Not order-zero entropy, exact rank, an algebraic-eigenvalue lower bound, endpoint alpha=1/D2 or unmonitored universality.",
+      "boundary": "Actual complementary hard monitor A, fixed alpha<1/D2, L,gamma>0 and 0<=h<=alpha log_lambda N. Uniformly for N^-L<=s<=sqrt(1-N^-gamma), the singular count of A^(2h) is of order R_h=N^4 lambda^(-h D2). For C_h=(A^(2h))*A^(2h), positive fixed Schatten moments are of order R_h. The normalized covariance has Renyi entropy log R_h+O_q(1) for every fixed 0<q<=infinity, including von Neumann at q=1; the entropy slope recovers D2 when h tends to infinity. Not order-zero entropy, exact rank, an algebraic-eigenvalue lower bound, endpoint alpha=1/D2 or unmonitored universality. Cycle25 independent current-source and entropy-interface review: 352 exact multiplicity count/moment cases and 100 directed rational log entropy controls, both wrong-tail/normalization rejected. A single rank approximant independent of inverse-power accuracy follows from the fixed stopped/thickened selection, and upper threshold and fixed-order Rényi/von Neumann arguments rechecked. No endpoint, order-zero entropy or native BGS promotion. Cycle26 named Lean real scalar entropy layer: 18 theorems including separated lower and upper bands, real-power moments, threshold cardinality, Rényi normalization, von Neumann and min-entropy scale, quantitative pressure slope and conditional Tendsto; assumes the physical spectral rank and pressure estimates, no native operator/Schatten or full BGS formalization.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
-        "formalization/Bgs/PolynomialSingularPlateauFinite.lean"
+        "formalization/Bgs/PolynomialSingularPlateauFinite.lean",
+        "formalization/Bgs/FinitePlateauEntropy.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/hard-monitor-capped-pressure-rank.md",
+        "mathematics/fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md"
       ]
     },
     {
@@ -53037,12 +53065,13 @@
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-dual-port-peer.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/dual-port-carrier-replay.json",
         "record/audits/legacy_batch108_20261228/trace18271835.md",
-        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
+        "record/audits/editorial_review_cycle26_20261228/trace1827/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/dual_port_carrier_replay.py"
       ],
-      "boundary": "Actual static exterior in the literal kick-diagonal compression, exact finite complementary-port endpoint identities for every carrier including atoms; Haar average d t/(2π) and coupled local counts at adjoint spacing require common uniform carrier; carrier-dependent W, not fixed W(1), and not a one-body Sine2 law. Sharp Weyl finite-field comparator with perfectly flat linear-clock transitions and simple N-dimensional one-body spectrum shares dimensions only, not the native map, position group, Fourier kick or projective nonresonance; no native pinned o(N) bound or signed band limit. Dependency attribution clarified: the uniform centered quantum diagonal compression is supplied by TRACE1363, not the separate classical TRACE1351. This is premise/citation review only, not a full fresh audit of this result.",
+      "boundary": "Actual static exterior in the literal kick-diagonal compression, exact finite complementary-port endpoint identities for every carrier including atoms; Haar average d t/(2π) and coupled local counts at adjoint spacing require common uniform carrier; carrier-dependent W, not fixed W(1), and not a one-body Sine2 law. Sharp Weyl finite-field comparator with perfectly flat linear-clock transitions and simple N-dimensional one-body spectrum shares dimensions only, not the native map, position group, Fourier kick or projective nonresonance; no native pinned o(N) bound or signed band limit. Dependency attribution clarified: the uniform centered quantum diagonal compression is supplied by TRACE1363, not the separate classical TRACE1351. This is premise/citation review only, not a full fresh audit of this result. Cycle26 independent exact dual-port/carrier and finite-field proof review, 65,647 additional rational and Gaussian-rational controls; nonprime fields GF(9), GF(25), GF(49), complete signed half-open endpoint and dark-cancellation controls; no pinned transfer or native promotion.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
@@ -53062,7 +53091,8 @@
         "BGS-TRACE-1548",
         "BGS-TRACE-1351",
         "BGS-TRACE-1380",
-        "BGS-FM-008"
+        "BGS-FM-008",
+        "BGS-TRACE-1363"
       ],
       "dependency_scope": "Exact mathematical source reviewed within its stated assumptions. Finite/numerical and Lean gates cover constituent finite identities only. No full BGS result or unmonitored pinned law; final branch checks remain separate.",
       "evidence": [
@@ -53070,13 +53100,14 @@
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-dual-port-peer.md",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/optional-dual-port-transport-speeds-replay.json",
         "record/audits/legacy_batch108_20261228/trace18271835.md",
-        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
+        "record/audits/editorial_review_cycle26_20261228/trace1828/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/optional_dual_port_transport_speeds_replay.py",
         "computations/verification/dual_port_carrier_replay.py"
       ],
-      "boundary": "Pathwise supremum over local 1-Lipschitz compact tests is attained by common tent; exact expected value dR²/(2πM), shared almost-sure subsequential vague limits at adjoint scale under common uniform carrier. Reciprocal positive visible phase speeds equal positive spectrum of P E_eta P, hence at literal simple-spectrum pin squared singular values of H_c; at most O(sN/log N) visible branches with speed <=s. Dark modes omitted; no lower visible rank, tracking interval, fixed-carrier law, native signed cancellation, or one-body BGS.",
+      "boundary": "Pathwise supremum over local 1-Lipschitz compact tests is attained by common tent; exact expected value dR²/(2πM), shared almost-sure subsequential vague limits at adjoint scale under common uniform carrier. Reciprocal positive visible phase speeds equal positive spectrum of P E_eta P, hence at literal simple-spectrum pin squared singular values of H_c; at most O(sN/log N) visible branches with speed <=s. Dark modes omitted; no lower visible rank, tracking interval, fixed-carrier law, native signed cancellation, or one-body BGS. Cycle26 independent pathwise signed half-open count, padded W1 transport, unit-circle crossing Gram and reciprocal speed audit; 232,827 additional exact controls, including dark and zero-visible-rank fixtures. Native quantum gap explicitly bound to TRACE1363; no lower visible rank, pinned Haar law or native BGS promotion.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
@@ -53084,6 +53115,11 @@
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_uniform_kick_basis_markov_singular_gap_normalized_commutators.md",
+        "mathematics/fixed-map/dual-port-carrier-hard-counts.md",
+        "mathematics/fixed-map/native_quantitative_static_exterior_all_scales.md"
       ]
     },
     {
@@ -53106,12 +53142,13 @@
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-finite-replay.txt",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/pinned-compatible-lean-replay.txt",
         "record/audits/legacy_batch108_20261228/trace18271835.md",
-        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
+        "record/audits/editorial_review_cycle26_20261228/trace1829/review.md"
       ],
       "verifiers": [
         "computations/verification/verify_native_pinned_compatible_surgery.py"
       ],
-      "boundary": "Nonnative real-analytic unitary comparator on actual ordinary cover, exact determinant, exact short trace prefix, real-uniform O(1/log N) closeness and tunable canonical level b with clock local process. Off-physical-zero canonical sampled entire words unchanged; pairwise all-degree relative Haar-normalized scalar moment comparison exponent max(b,b-prime)-5H/4, NOT claim both arrays Haar. Separate exact positive mesh gives stable one-step matrix HS² reconstruction using same-phase common lift and strip bound, and doubly-exponential strip cost / enormous Lipschitz cost of exact localization. No unchanged Fourier Hamiltonian, uniform strip for comparison, return-moment-only recovery, native BGS or simplicity of modified comparator.",
+      "boundary": "Nonnative real-analytic unitary comparator on actual ordinary cover, exact determinant, exact short trace prefix, real-uniform O(1/log N) closeness and tunable canonical level b with clock local process. Off-physical-zero canonical sampled entire words unchanged; pairwise all-degree relative Haar-normalized scalar moment comparison exponent max(b,b-prime)-5H/4, NOT claim both arrays Haar. Separate exact positive mesh gives stable one-step matrix HS² reconstruction using same-phase common lift and strip bound, and doubly-exponential strip cost / enormous Lipschitz cost of exact localization. No unchanged Fourier Hamiltonian, uniform strip for comparison, return-moment-only recovery, native BGS or simplicity of modified comparator. Cycle26 independent proof-interface audit and improved regularity-controlled reconstruction: wider middle-half Fejer filter J=floor(q/4) yields coefficient 15/4 in place of 15, with identical strip remainder and assumptions, for q>=16. Exact wide filter integer budget/support formalized under named Lean theorems; no formalization of strip or matrix analytic transfer.",
       "state": "proved",
       "external_dependencies": [
         "EXT-ERDOS-TURAN-1948-DISCREPANCY"
@@ -53121,6 +53158,11 @@
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/fixed_kick_uniform_trace_bound.md",
+        "mathematics/fixed-map/native-nearby-analytic-pinned-surgery.md",
+        "mathematics/fixed-map/native-conditioned-moment-entropy-pin-envelope.md"
       ]
     },
     {
@@ -53142,16 +53184,19 @@
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/jordan_finite_and_lean_receipt.txt",
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/audit-jordan-independent-arithmetic-reader.md",
         "record/audits/legacy_batch108_20261228/trace18271835.md",
-        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
+        "record/audits/editorial_review_cycle27_20261228/trace1830/RECEIPT.md",
+        "record/audits/editorial_review_cycle27_20261228/lean1830/jordan-run-mixture-receipt.json"
       ],
       "verifiers": [
         "computations/verification/verify_native_hard_monitor_jordan_mixture.py"
       ],
-      "boundary": "Actual padded hard two-copy monitor; exact limiting fixed *-word moments from stationary survival and finite Jordan run mixture, weak singular probability law of D-zI, power tail for fixed 0<|z|<1 and exp[-πc/(2x)] boundary tail including limiting atoms, Bernoulli r=0, gap r>1, limiting commutator three-point law. Limits are N→∞ first at fixed resolution, then small x; not finite support of exact commutator, growing word estimates, individual resonances, smallest singular value/polynomial resolutions, unmonitored phase law or BGS.",
+      "boundary": "Actual padded hard two-copy monitor; exact limiting fixed *-word moments from stationary survival and finite Jordan run mixture, weak singular probability law of D-zI, power tail for fixed 0<|z|<1 and exp[-πc/(2x)] boundary tail including limiting atoms, Bernoulli r=0, gap r>1, limiting commutator three-point law. Limits are N→∞ first at fixed resolution, then small x; not finite support of exact commutator, growing word estimates, individual resonances, smallest singular value/polynomial resolutions, unmonitored phase law or BGS. Cycle27 independent full scoped proof review with 43,780 additional exact checks. The three-point self-commutator law is weak empirical limit as N tends to infinity, not the exact spectrum at any finite N; strict and inclusive CDF arguments at fixed small positive thresholds distinguished. Newly named 24 Lean measurable-event, run-weight normalization/HasSum, pressure-tail, finite word diagonal-count and mixture theorems under the stated stationary/geometric hypotheses; conditional scalar/measurable layer, no native operator trace convergence, shifted matrix singular asymptotic or BGS proof in Lean.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
-        "formalization/Bgs/HardMonitorJordanMixtureFinite.lean"
+        "formalization/Bgs/HardMonitorJordanMixtureFinite.lean",
+        "formalization/Bgs/JordanRunMixture.lean"
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
@@ -53178,12 +53223,14 @@
         "evidence/research/grothendieck_dual_port_pinned_reconstruction_20261227/recentered-lean-replay.txt",
         "record/audits/legacy_batch108_20261228/trace18271835.md",
         "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
-        "mathematics/fixed-map/recentered-native-corollaries.md"
+        "mathematics/fixed-map/recentered-native-corollaries.md",
+        "record/audits/editorial_review_cycle27_20261228/trace1831/review.md"
       ],
       "verifiers": [
-        "computations/verification/verify_native_recentered_marked_interpolation.py"
+        "computations/verification/verify_native_recentered_marked_interpolation.py",
+        "computations/verification/verify_recentered_compressed_stencil.py"
       ],
-      "boundary": "Actual literal τ=10^-80, original ordinary coherent cover and fixed Fourier bandwidth. Recentered exact compatible grid of m-dependent decks; O(log N) genuinely nonzero physical nodes suffice for arbitrary fixed polynomial error in matrix return and independent positive scalar intensity via bounded-l1 signed filter; O(N) nodes exponential error. Coherent matrix representatives and Weyl-marked single point intensities, not unmarked aggregate or conditional moment data; canonical signed statistic equivalence only. Clock-independent sinc weights give conditional dominated-convergence reduction with unproved envelope δ<1. Bare marker obstruction plus literal n<=21 finite preasymptotic guard do not prove an asymptotic; no random-twist replacement, position-stability claim, signed cancellation, native form-factor limit or Sine2.",
+      "boundary": "Actual literal τ=10^-80, original ordinary coherent cover and fixed Fourier bandwidth. Recentered exact compatible grid of m-dependent decks; O(log N) genuinely nonzero physical nodes suffice for arbitrary fixed polynomial error in matrix return and independent positive scalar intensity via bounded-l1 signed filter; O(N) nodes exponential error. Coherent matrix representatives and Weyl-marked single point intensities, not unmarked aggregate or conditional moment data; canonical signed statistic equivalence only. Clock-independent sinc weights give conditional dominated-convergence reduction with unproved envelope δ<1. Bare marker obstruction plus literal n<=21 finite preasymptotic guard do not prove an asymptotic; no random-twist replacement, position-stability claim, signed cancellation, native form-factor limit or Sine2. Cycle27 independent literal interpolation proof review and stronger stencil: enlarged Fejer degree floor(d/(6s)), range 0<|j|<=7s gives 14s rows rather than 128s, with same bounded-l1 32 and error O(exp(-cN)+4^-s), same exact physical nodes, and same separate scalar/matrix reasoning. Three named Lean integer guards, no formalized analytic transfer or cancellation.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
@@ -53191,6 +53238,14 @@
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md",
+        "mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md",
+        "mathematics/fixed-map/native_bloch_polynomial_nuclear_norm_spectral_gap_transfer.md",
+        "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
+        "mathematics/fixed-map/native-all-clock-weyl-algebraic-escape.md",
+        "mathematics/fixed-map/recentered-native-corollaries.md"
       ]
     },
     {
@@ -53215,12 +53270,13 @@
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/strict_subcubic_finite_verification.md",
         "evidence/research/grothendieck_subcubic_and_pseudospectral_edge_20261227/independent-four-claim-logic-review.md",
         "record/audits/legacy_batch108_20261228/trace18271835.md",
-        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch108/trace1827-1835/independent_exact.log",
+        "record/audits/editorial_review_cycle27_20261228/trace1832/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_strict_subcubic_inverse_log_squared.py"
       ],
-      "boundary": "Actual hard four-endpoint monitor D=PQP at N=41^n, tau=10^-80, full retained space or rank-two permutation complement. The algebraic count in |z|>=1-c0/(log N)^2 is O(N^d*) with d*=4-(1/2+10^-160)D2<3-10^-161. For t>=1 the monitored trace is bounded in absolute value by C N^(3-10^-161)+N^4 exp(-c0 t/(log N)^2); the strictly subcubic regime begins by sufficiently large constant times (log N)^3. This is not a fixed-radius count, a matching lower bound, a resonance-free gap or an unmonitored pinned law. The older rectangular matrix-modulus inequality and sharp one-copy gap are inputs, not new results.",
+      "boundary": "Actual hard four-endpoint monitor D=PQP at N=41^n, tau=10^-80, full retained space or rank-two permutation complement. The algebraic count in |z|>=1-c0/(log N)^2 is O(N^d*) with d*=4-(1/2+10^-160)D2<3-10^-161. For t>=1 the monitored trace is bounded in absolute value by C N^(3-10^-161)+N^4 exp(-c0 t/(log N)^2); the strictly subcubic regime begins by sufficiently large constant times (log N)^3. This is not a fixed-radius count, a matching lower bound, a resonance-free gap or an unmonitored pinned law. The older rectangular matrix-modulus inequality and sharp one-copy gap are inputs, not new results. Cycle27 independent full proof review and 18,572 exact rational controls, including arbitrary witness-date scenarios and Schur HS/algebraic count interfaces. Orthogonal projection onto the generalized spectral subspace supplies the direct algebraic argument, not an extrapolation from singular approximation. Explicit actual TRACE1316 gap, reducing two-dimensional complement and logarithmic-cubed trace threshold clarified; no scope elevation.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [

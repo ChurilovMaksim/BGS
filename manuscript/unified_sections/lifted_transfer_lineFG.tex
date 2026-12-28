@@ -19,6 +19,13 @@ Let \(\rho_V>\lambda/(2(\lambda-1))\approx0.6036\), \(\rho_E>1/(2(\lambda-1))\ap
 For the full-alphabet \(k1\) operators at \(\eta=2\), \(L_{V,4}\) has exactly one eigenvalue \(\mu^*\) (simple) with \(\lvert\mu^*\rvert\ge1\), and \(\lvert\mu^*\rvert\in[1.9154712,1.9154753]\); all other spectrum of all sectors of both lattices lies in \(\lvert z\rvert<1\); \(\lVert L_V\rVert_1\le730.15\), \(\lVert L_E\rVert_1\le22.94\). The reflection \((U\Phi)_k(s)=\Phi_{-k}(-s)\) is unitary and conjugates sector 2 to sector 6.
 \end{theorem}
 
+\paragraph{Independent recertification and standing resolvent bounds.}
+The eight actual lifted sectors at the specified \(k1,\eta=2\) parameters were rebuilt with directed entrywise radii and certified using the classical floating-point matrix product error model. All seven nonleading unit circles and the leading outer and local contours pass. An independent verified inverse certificate for the leading sector has local radius \(7\cdot10^{-8}\), giving the outward modulus enclosure
+\[
+  1.91547313\le |\mu^*|\le1.91547328.
+\]
+The original spectral count and nuclear bounds are retained. The independent 1536-node scalar redecision of the lifted resolvent estimates gives \(R_{A,\Gamma}<27.112262\), projector perturbation \(d_\Pi<2.733760\cdot10^{-5}\), \(\|\Pi\|<21.968086\), and normalized power constant \(C_{\rm pow}<321.626625\). These apply within the original Line F and N8 standing certificate scope, not the literal fixed-coupling pinned map.
+
 \begin{theorem}[All-m failure of the k1 analogue of Conjecture R, BGS-TRACE-199, proved (computer-assisted)]
 For the \(k1\) kick at \(\eta=2\) and every odd \(m\ge15\): \(F_m/2m\ge6.03\), \(\tilde W^{\mathrm{rest}}_m/m\ge8.06\), and \(F_m/2m\ge0.169\cdot1.5197^m/m\to\infty\). In particular \(\lvert\tilde W^{\mathrm{rest}}_m(2)\rvert>m\) for all odd \(m\ge15\).
 \end{theorem}
@@ -30,6 +37,19 @@ The bounds of BGS-TRACE-199 hold for \(f_7=0.9\cos2\pi\cdot7q\) at \(\eta=2\) fo
 \begin{theorem}[Certified eta grid, BGS-TRACE-201, proved (computer-assisted; grid points only)]
 For the full-alphabet \(k1\) kick, \(\lvert\tilde W^{\mathrm{rest}}_m\rvert>m\) for every odd \(m\ge m_1(\eta)\) with \(m_1=31,19,15,31,35\) at \(\eta=1.25,1.5,1.75,2.25,2.5\); e.g.\ \(\lvert\mu^*\rvert\in[1.708750,1.710751]\) and \(F_{31}/2m\ge2.927\) at \(\eta=1.25\).
 \end{theorem}
+
+\paragraph{Fresh grid recertification and improved thresholds.}
+For each of the five registered couplings the eight actual lifted matrices were rebuilt with directed entry radii. All forty original contours and forty tighter contours pass; each leading local disc has radius \(10^{-6}\). The original modulus brackets and all stated thresholds are preserved. Independent directed scalar reassembly uses the individual sector radii in the trace remainder, and gives the following sufficient odd-clock thresholds:
+\[
+\begin{array}{c|rrrrr}
+\eta&1.25&1.5&1.75&2.25&2.5\\\hline
+m_1\ \text{(original)}&31&19&15&31&35\\
+m_1\ \text{(new)}&31&17&15&17&23\\
+|\widetilde W^{\rm rest}_{m_1}|/m_1\ \text{(strict lower)}&
+2.07272&1.46199&6.14317&7.15583&44.78145
+\end{array}
+\]
+The lower exponential bound is increasing along subsequent odd clocks, since each rest radius is smaller than the certified leading modulus and the positive growth factor meets the two-step monotonicity inequality. Thus the new thresholds are valid for all subsequent odd clocks at the indicated grid points, not necessarily optimal. The same CA-fp numerical model applies; no interpolation in \(\eta\), result between samples, or claim about the Line B kick or original pinned map follows.
 
 \begin{remark}[Open items of Line F, BGS-TRACE-202]
 Float spectra give \(\lvert\mu^*(\eta)\rvert>\lambda^{1/4}\) for \(\eta\in(0.951,3.212)\) (not certified). For \(f_B\) the lift reduces the infinite-alphabet part of \(H_{\infty,7}\) to a finite certificate of about 24\,000 dimensions per operator, which was not run here (it is run for \(s=-1\) in Section~\ref{sec:lineH-49state}, BGS-TRACE-208); float values \(\lvert\mu\rvert=1.8839,1.8968\), next cluster \(1.27\)--\(1.30\), stable under two discretisations.

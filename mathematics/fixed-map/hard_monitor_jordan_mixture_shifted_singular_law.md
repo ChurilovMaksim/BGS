@@ -39,13 +39,13 @@ At \(r=1\) it instead has the exponential small-value tail
 \]
 For \(r>1\) there is the deterministic gap \(r-1\); for \(r=0\) the law is the Bernoulli singular law \((1-p_1)\delta_0+p_1\delta_1\). Bounds (4),(5) hold for the limiting measure even at its atoms. The finite \(N\) count fraction at a **fixed** \(x\) converges to the displayed CDF at its continuity points. Uniform comparison constants also bound its iterated liminf/limsup at discontinuities as explained below. Nothing here gives (4) or (5) uniformly for \(x=x_N\downarrow0\).
 
-The exact self-commutator \(C_D=D^*D-DD^*\) has empirical eigenvalue law
+The empirical eigenvalue law of the exact self-commutator \(C_D=D^*D-DD^*\) converges weakly as \(N\to\infty\) to
 \[
  (p_1-p_2)(\delta_{-1}+\delta_{+1})
      +\bigl(1-2(p_1-p_2)\bigr)\delta_0,\qquad p_1>p_2.
 \tag{6}
 \]
-In particular \(\|C_D\|_{\rm op}\to1\), \(d^{-1}\|C_D\|_{\rm HS}^2\to2(p_1-p_2)>0\). This three-point law separates coherent nonnormality from ordinary spectral collapse.
+In particular \(\|C_D\|_{\rm op}\to1\), \(d^{-1}\|C_D\|_{\rm HS}^2\to2(p_1-p_2)>0\). This limiting three-point law separates coherent nonnormality from ordinary spectral collapse; no exact finite-level three-point spectrum is asserted.
 
 ## 2. Two-sided physical survival and the exact fixed-word trace
 
@@ -99,8 +99,8 @@ Indeed the squared matrix has diagonal \(2,\ldots,2,1\) and off-diagonals \(-1\)
 \]
 For these small \(x\), \(m_j(x)\ge j\), so no truncation of \(j\) is missing. All terms are nonnegative and may be summed in either order. The CDF is exactly \(\sum_{j\ge1}\Delta_{m_j(x)}\). By (9) its first term gives a lower bound and the geometric sum of all terms gives an upper bound comparable to \(\exp[-\pi c/(4\arcsin(x/2))]\). Finally \(1/(4\arcsin(x/2))=1/(2x)+O(x)\). This proves (5) including all nonminimal small singular values, not just the first one.
 
-At any fixed discontinuity \(x\), weak convergence brackets the finite CDF's liminf/limsup between \(\nu_z([0,x))\) and \(\nu_z([0,x])\). Strict versions of the length tests above replace a weak floor or ceiling by at most one for each \(j\), so both bounds obey the same comparisons including (5) up to fixed constants. Merely changing \(x\) by a fixed multiplicative factor would *not* preserve a multiplicative comparison for (5). For \(r>1\), the gap is immediate from the reverse triangle inequality. For \(r=0\) direct use of the shifts gives the stated Bernoulli law.
+At any fixed \(x\ge0\), weak convergence brackets the finite CDF's liminf/limsup between \(\nu_z([0,x))\) and \(\nu_z([0,x])\). For fixed \(0<r\le1\) and sufficiently small positive \(x\) in (4),(5), the strict versions of the length tests change weak integer thresholds by bounded additive amounts (at most one for each \(j\) at \(r=1\)), so both bounds obey the same comparisons including at discontinuities, up to fixed constants. Merely changing \(x\) by a fixed multiplicative factor would *not* preserve a multiplicative comparison for (5). For \(r>1\), the gap is immediate from the reverse triangle inequality. For \(r=0\) direct use of the shifts gives the stated Bernoulli law.
 
-**Retained and complementary spaces.** The complement of \(P\) is a reducing zero block. On the retained space, remove its \((1-p_0)\delta_r\) term from (3) and divide the rest by \(p_0\); similarly for (2) and (6). The finite ratios converge because the per-residue multiplicity is \(N^2\) and the ordinary aperture has boundary of area zero. The two fixed permutation modes form a reducing block of rank two and do not affect any normalized limit. We make no unchanged-law claim for a positive-codimension representation block without verifying its own Weyl measures.
+**Retained and complementary spaces.** The complement of \(P\) is a reducing zero block. On the retained space, remove its \((1-p_0)\delta_r\) term from (3) and divide the rest by \(p_0\); analogously subtract \((1-p_0)f(0,0)\) in (2) and \((1-p_0)\delta_0\) in (6) before dividing by \(p_0\). The finite ratios converge because the per-residue multiplicity is \(N^2\) and the ordinary aperture has boundary of area zero. The two fixed permutation modes form a reducing block of rank two and do not affect any normalized limit. We make no unchanged-law claim for a positive-codimension representation block without verifying its own Weyl measures.
 
 **Interpretation.** The ordinary algebraic resonance bulk can collapse while all interior points of the disk have positive normalized mass of approximate singular solutions at every fixed accuracy. A boundary shift has a sharply different tail scale. Both regimes here are driven by the *native structural collision pressure*, not an independent mask assumption. Classical escape does not identify individual eigenvalues, and the fixed weak limits do not control accuracy coupled to the tower. Finite tests of shift arithmetic and words, and any Lean compilation, certify only their explicitly finite algebraic kernels.

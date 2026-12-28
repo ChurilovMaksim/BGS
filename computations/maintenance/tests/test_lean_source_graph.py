@@ -43,6 +43,18 @@ class LeanSourceGraphTests(unittest.TestCase):
             self.assertEqual(render_results.lean_stats(root),
                              {"modules": 2, "native": {"Bgs/First.lean": 1}})
 
+    def test_root_aggregator_native_invocation_is_counted(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            base = self.make_tree(root)
+            aggregator = base / "Bgs.lean"
+            initial = aggregator.read_text()
+            aggregator.write_text(initial + "\n-- native_decide\n"
+                                  'def literal := "native_decide"\n'
+                                  "theorem root_guard : True := by native_decide\n")
+            self.assertEqual(render_results.lean_stats(root),
+                             {"modules": 2, "native": {"Bgs.lean": 1, "Bgs/First.lean": 1}})
+
     def test_commented_import_does_not_cover_orphan(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

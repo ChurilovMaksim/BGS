@@ -1,0 +1,575 @@
+{
+  "baseline": "0d5cc17b7f5c68a06f50d241bd510a677949ea96",
+  "public_baseline_equivalent": "54578ace4b4fca6ced7160a9b7db4b003161313d",
+  "tree": "7eece53b520ccf39347ad5643e5170914975a51d",
+  "old_path": "formalization/Bgs/FourCutKernel.lean",
+  "old_sha256": "795bdb226daac70eb3733f3a7d0f2674ce10940301afdd759065d623cb0512e8",
+  "patch_sha256": "7631b7f590bb8845546d63df23017360cf21b0249df8b4fec4b2a513e314bbcc",
+  "source_manifest_sha256": "cdc28b47730faa506a46632b5d9e3f75451123efe3f83a17efcc45e057a2f4ea",
+  "modules_json_sha256": "b1d73f23140bfe8358117c32b5b4d9fcdd8a30a5b266ef673946bd46a4f6481f",
+  "compiler_version": "Lean 4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "compiler_command": "LEAN_PATH=<exact isolated source root> lean -t 0 -M 3400 -j1 -o Bgs/<module>.olean Bgs/<module>.lean (each source in topological order)",
+  "compiler_module_count": 21,
+  "module_builds": {
+    "FourCutKernelCore": {
+      "log_path": "build_logs/Core.log",
+      "sha256": "9660c2874bb2464ef74a0f2db019962d5f4acc2ea90875f9352ecabe2da40ee2",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.triples_through_10": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairBlockGood_compact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairBlockStats_compact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairBlockGood_append": [
+          "propext"
+        ],
+        "Bgs.FourCutKernel.pairBlockStats_append": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairAtSize_from_block": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "7ba31887f4bc16a04759dd5b4df784d9aa00085e40414880e553e3342c242497"
+    },
+    "FourCutKernelPairCert5_0": {
+      "log_path": "build_logs/FourCutKernelPairCert5_0.log",
+      "sha256": "c185da4149e54fe652984f2169d1a7d5ff5036a2df44c95b65cff47b79724e1a",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup5_0_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup5_0_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "adf2b703e78e77e8d27b639d0495ba050d60fb842df08073bcf73af05f4a7a8f"
+    },
+    "FourCutKernelPairCert6_0": {
+      "log_path": "build_logs/FourCutKernelPairCert6_0.log",
+      "sha256": "c02210a75a7a1c1b6b5e189da1d10a80b7db469fd8b0fe85365c286f718fca25",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup6_0_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup6_0_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "e1a4233698b23933845a8e6edecaf555206d50e78533a3b47fbcd71faa9379ef"
+    },
+    "FourCutKernelPairCert7_0": {
+      "log_path": "build_logs/FourCutKernelPairCert7_0.log",
+      "sha256": "53d2050bbfaf69dee4d4d355019fe123297278f949e1ccebef3ddd2c9080f80b",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup7_0_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup7_0_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "333afb301ef71bd63e963936e7a88b4137e95d88b1923881f75cbfc66cbc317c"
+    },
+    "FourCutKernelPairCert8_0": {
+      "log_path": "build_logs/FourCutKernelPairCert8_0.log",
+      "sha256": "5ab1fb725afcc6f0b29d92d197c5649db19a7184c7ff448bacd4629158d7ced1",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup8_0_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup8_0_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "66f74985c36ca50381a17337b9cb520180bf11af4ece9e4759653ad448f36c7b"
+    },
+    "FourCutKernelPairCert9_0": {
+      "log_path": "build_logs/FourCutKernelPairCert9_0.log",
+      "sha256": "b7a0a40bf094d84141f51dfd68c0e9827deb437f8c38786bd8faea398e39889c",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup9_0_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup9_0_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "9be268ba02d27b60d4facce7e4c049d38f5e89274835706016de4238b8fa8a3c"
+    },
+    "FourCutKernelPairCert9_1": {
+      "log_path": "build_logs/FourCutKernelPairCert9_1.log",
+      "sha256": "5704fca7c3c4915d3f5ebb351c17dea5f71ccba15e1bd2a49464586b8bef837f",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup9_1_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup9_1_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "0220325230ed0f23aa332ee783cf45da33f01919683d88e2f27b5261e0727cad"
+    },
+    "FourCutKernelPairCert10_0": {
+      "log_path": "build_logs/FourCutKernelPairCert10_0.log",
+      "sha256": "e73a78c7d5423a731bd273fba71446f5078eb939a9e3024b45e0c081217205fb",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup10_0_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup10_0_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "048cd281a2fdba326f873e38b87f4a04a4136dd6a1c1b7f4468074b34b8b2eae"
+    },
+    "FourCutKernelPairCert10_1": {
+      "log_path": "build_logs/FourCutKernelPairCert10_1.log",
+      "sha256": "cb4638b224899764b69688b2b5c6eaae27ba90c0d77a285f76d4ad918c597412",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup10_1_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup10_1_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "28106b89d3a209c636c1deaec2203662e3ebe2d368039c1e2b1e32388acef3be"
+    },
+    "FourCutKernelPairCert10_2": {
+      "log_path": "build_logs/FourCutKernelPairCert10_2.log",
+      "sha256": "fc4e91210e056f8dd12a778459cf514b5daa06bf5c7f4f0461ea294d9fdd011c",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup10_2_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup10_2_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "593bd5d768787c8bb1f283c8cbb2f7f36f6d9c14dc6bc29039757207b9eaca05"
+    },
+    "FourCutKernelPairCert11_0": {
+      "log_path": "build_logs/FourCutKernelPairCert11_0.log",
+      "sha256": "37d0bc39c891f16728453f4001cc2b184f75143d16929d987cc36d9335cd431c",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup11_0_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup11_0_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "61269ab0dbf13e38cd8b5da774f02abf59c38cdd16e20bef38eb2a8a85c80733"
+    },
+    "FourCutKernelPairCert11_1": {
+      "log_path": "build_logs/FourCutKernelPairCert11_1.log",
+      "sha256": "0c9fcd680ea8e576919490e9795057d8db14abcaa9e569962fe327e29f73ede9",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup11_1_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup11_1_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "333ed7c0d6dab2426d9e8b45b417fe8483b1cbf4673855f6633776eaf20fbfc4"
+    },
+    "FourCutKernelPairCert11_2": {
+      "log_path": "build_logs/FourCutKernelPairCert11_2.log",
+      "sha256": "70b29e2944afec7126d09514e85cb740b422f2299194397c3d6d87b1fc123255",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup11_2_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup11_2_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "5c6c5edc196c42453776e9ace9443b9926d85062fb4b877c9e38e77d3ab01201"
+    },
+    "FourCutKernelPairCert11_3": {
+      "log_path": "build_logs/FourCutKernelPairCert11_3.log",
+      "sha256": "479210ea35c30a4d19acb63f5c4d293620a550c08403c2b7a870321cecf3778c",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup11_3_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup11_3_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "fbfd9211241449645e3ac4798f2b1e2c61c34461d508e63fa288ba14b06a9f49"
+    },
+    "FourCutKernelPairCert12_0": {
+      "log_path": "build_logs/FourCutKernelPairCert12_0.log",
+      "sha256": "860404515a98a790ebfd4ee73d59e21fabd3a5101836b80ca5ccb8886a1a130f",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup12_0_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup12_0_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "6eff16fb912b427a9d3d1154c6f5fd9f0302e988e494d7aaa3365215debd94dc"
+    },
+    "FourCutKernelPairCert12_1": {
+      "log_path": "build_logs/FourCutKernelPairCert12_1.log",
+      "sha256": "89d2d6d6e809517b55df57acf1c7f8e9d1e4f77791eef8f639a444043693d5fb",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup12_1_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup12_1_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "a44ee48b546e6e90c4be3ff4dbb98c596fc1f2b732d0667706590e0024a144de"
+    },
+    "FourCutKernelPairCert12_2": {
+      "log_path": "build_logs/FourCutKernelPairCert12_2.log",
+      "sha256": "6fbd61146b46f448aa3e4ee8a10c1037ccd6e77e62679e72ebfa5f3dde3a2278",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup12_2_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup12_2_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "2ae642b50e2f34cfe7ae514e944d787dc9152c299f6db66632bb33a4abfb28ec"
+    },
+    "FourCutKernelPairCert12_3": {
+      "log_path": "build_logs/FourCutKernelPairCert12_3.log",
+      "sha256": "e0fc55428a7169d45e67e61395465d00a32d64802b711a92dc5c0548cbb11945",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup12_3_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup12_3_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "9935dfafee28d18383a889e94836b974d35bcc3bfe00f0c61ed3ce9d05d99bf2"
+    },
+    "FourCutKernelPairCert12_4": {
+      "log_path": "build_logs/FourCutKernelPairCert12_4.log",
+      "sha256": "d5333f61bb690f780fecc84291bbf572cdf7858320f1ebb2199facaf8dbb91a2",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup12_4_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup12_4_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "10ddd22c74e16ffffce4394e5182921bbe0dc26d420c194aa9f657a343ade39e"
+    },
+    "FourCutKernelPairCert12_5": {
+      "log_path": "build_logs/FourCutKernelPairCert12_5.log",
+      "sha256": "a6ce62de210751120304af2cd8d2338f4faecf925c09e489bef2be78e1570aba",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairGroup12_5_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pairGroup12_5_stats": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "local_olean_sha256": "81dca12c2c1422ef12253794c65c19b34c40ef28cbe2d3787e247bebdc2b16b4"
+    },
+    "FourCutKernel": {
+      "log_path": "build_logs/FourCutKernel.log",
+      "sha256": "4d8ad0b04b6a8e50ee2c8739e14b86b6e8e1fa0772a03d80cf2f37e25637682a",
+      "compiler_exit": 0,
+      "actual_axioms": {
+        "Bgs.FourCutKernel.pairs_through_12": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.triples_through_10": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bgs.FourCutKernel.pair_m4_excluded": [
+          "propext"
+        ],
+        "Bgs.FourCutKernel.triple_m4_excluded": [
+          "propext"
+        ]
+      },
+      "local_olean_sha256": "7ed5b885e1ef9293392c0357d862ff21f9302c1937a71ef3fee72b559d4e2cf7"
+    }
+  },
+  "claim": "BGS-FORMAL-002",
+  "claim_entry_sha256": "548e017ead96e835c06edfc5d1f8f8013a7c121a9956bf10c18f2e599625b010",
+  "math_source": "mathematics/fixed-map/four_cut_rank_two_classification.md",
+  "math_source_sha256": "3a9022cc936489f29624b990d547cc8369917084dbeefebd73344d41c159e512",
+  "unchanged_public_theorem_statements": {
+    "pairs_through_12": "9ee50f84326405a08a0d1d5f43e54627b2855def6dbfdeb235efb7c9bfece8ce",
+    "triples_through_10": "08a1740a8cb0744ed6876175880cbe3894e8049abdc7af6b4ac3dc2656f5b8e5",
+    "pair_m4_excluded": "35b800252ab6bc05ba0f97b89c15cf6d74246889492c47dd3750953d210610a0",
+    "triple_m4_excluded": "9921c359608a7f21dd75fec22ed1ebe45ecb8b4c84f163f72b5417106e38744b"
+  },
+  "all_original_definitions_and_other_proofs_byte_identical_modulo_source_relocation": true,
+  "imported_external_project_dependencies": [],
+  "direct_replay_script_sha256": "16b1c3d07392eec2b900bcde64a328ece1c4280ff3e2506d8adef57d10ad6cbc",
+  "direct_replay_log_sha256": "040334589ceba4e422dba01492f876063a7876c3db6e2b24101fbca6306bbf64",
+  "reduced_replay_script_sha256": "2eb3e61f53c96e2eec032f3abda89c1f0b5ed3378e77173fd270b18042998149",
+  "reduced_replay_log_sha256": "29d729a67c434ec3d2cdc5c4a6be2cdf4f4e37b38aca91634b661721c36bc72c",
+  "scope": "Exact unchanged bounded finite pair and triple predicates, not abstract compression/lifting, word correspondence, analytic cancellation or BGS. FourCutKernel source graph has no native_decide site; frozen SevenPrimary untouched.",
+  "minimal_lake": {
+    "version": "Lake 5.0.0-src+819816b (Lean 4.33.1)",
+    "command": "lake --wfail build +Bgs.<module> serially in topological order, then lake --wfail build default target",
+    "log_receipts": {
+      "FourCutKernelCore": {
+        "log_path": "lake_logs/FourCutKernelCore.log",
+        "sha256": "9564eecaedf95ad24e05e9427e114ba37533d2811e08216b6f45b9ed0677d04c",
+        "exit": 0,
+        "axiom_disclosure_count": 6
+      },
+      "FourCutKernelPairCert5_0": {
+        "log_path": "lake_logs/FourCutKernelPairCert5_0.log",
+        "sha256": "1c30d8727cec7296de47afd716f6f5cb90c3e7cc218e6efb7d9bde087bdbaa06",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert6_0": {
+        "log_path": "lake_logs/FourCutKernelPairCert6_0.log",
+        "sha256": "bb4745def569df86ca6c44f49eea88ccb7edae968b912cbceabb54780b42ebaf",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert7_0": {
+        "log_path": "lake_logs/FourCutKernelPairCert7_0.log",
+        "sha256": "4e06d46a012388079da88d02530610a048cb47a603ff7a39b34876d5a0c6c70d",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert8_0": {
+        "log_path": "lake_logs/FourCutKernelPairCert8_0.log",
+        "sha256": "62ef6c26f2022fcdb46c76923c17e008345eb1be8974053ebcd34baa54936e86",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert9_0": {
+        "log_path": "lake_logs/FourCutKernelPairCert9_0.log",
+        "sha256": "97f705ad89b3ae0d9e56d74367b0fc9fc4d0ca88b666bb1f6f40bd9f12d79c32",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert9_1": {
+        "log_path": "lake_logs/FourCutKernelPairCert9_1.log",
+        "sha256": "51241abec10633ba73521b8b404df2e73e8d650c13b120949c2b7898be5abba0",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert10_0": {
+        "log_path": "lake_logs/FourCutKernelPairCert10_0.log",
+        "sha256": "9085bc52327b45d75d5ca2c17172954d5d6a2a3e15212f806c2c9d05434a646d",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert10_1": {
+        "log_path": "lake_logs/FourCutKernelPairCert10_1.log",
+        "sha256": "9323691d9615afb2475431ac02ff2f9a0e01fc9ab21188bc8f8eee862833c9dc",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert10_2": {
+        "log_path": "lake_logs/FourCutKernelPairCert10_2.log",
+        "sha256": "90db1bab8347f06d4465004e0269703f7b30130b21bd624ab5447958b4c96b1c",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert11_0": {
+        "log_path": "lake_logs/FourCutKernelPairCert11_0.log",
+        "sha256": "27b572e4287ee86feeb4d76d2b6e993e8444508a43049b598bf32888e5050c32",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert11_1": {
+        "log_path": "lake_logs/FourCutKernelPairCert11_1.log",
+        "sha256": "98ae48db4149ca9fb5fb3f7149d6a73bcd61fceb08c74711ac23d75a87f10101",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert11_2": {
+        "log_path": "lake_logs/FourCutKernelPairCert11_2.log",
+        "sha256": "97937a282d34d74629ae16feb9a014b87f2732cbb384672b981a232cb6ecc268",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert11_3": {
+        "log_path": "lake_logs/FourCutKernelPairCert11_3.log",
+        "sha256": "b5a4e5c6c1608dd6df83bcd83633e47c5e87de8bddf4474f10e85eea95682493",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert12_0": {
+        "log_path": "lake_logs/FourCutKernelPairCert12_0.log",
+        "sha256": "5887d0ab8f4870e12f87b464b17a9110174278198c0f21da7d887cb7a7d419b3",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert12_1": {
+        "log_path": "lake_logs/FourCutKernelPairCert12_1.log",
+        "sha256": "5bf2ba7c7aa27afac005ab197f47ea519e0bc2578a69bed44e234c30ad98bee2",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert12_2": {
+        "log_path": "lake_logs/FourCutKernelPairCert12_2.log",
+        "sha256": "26e3bfa0c74e9155925f97f2aaa32b36ab41a7a65a1d2250481ead7ad4388fbb",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert12_3": {
+        "log_path": "lake_logs/FourCutKernelPairCert12_3.log",
+        "sha256": "76ec51bfc4b42ea5652719e36e1201c63c4395907999a09ee04fca835e34b1b3",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert12_4": {
+        "log_path": "lake_logs/FourCutKernelPairCert12_4.log",
+        "sha256": "097a5af378381037ac36fbe40ccaf451b5772a2e750c6c3f8d57e2e6a8f367fd",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernelPairCert12_5": {
+        "log_path": "lake_logs/FourCutKernelPairCert12_5.log",
+        "sha256": "a7f877bea122c9a607b1abda95d42ab94c6fc2c46e1f1cc8cf71f70c46d39bca",
+        "exit": 0,
+        "axiom_disclosure_count": 8
+      },
+      "FourCutKernel": {
+        "log_path": "lake_logs/FourCutKernel.log",
+        "sha256": "bd6df6e2e6e519c568f1a85510d442a838f8dbcc6ddae4e26a7ece7094eb2e7a",
+        "exit": 0,
+        "axiom_disclosure_count": 47
+      },
+      "FULL_DEFAULT": {
+        "log_path": "lake_logs/FULL_DEFAULT.log",
+        "sha256": "210cb900c9cc60fa554e1842875a77ad6c91ad551d409c151ef42d108ebf0a58",
+        "exit": 0,
+        "axiom_disclosure_count": 47
+      }
+    },
+    "lakefile_sha256": "e3119f8ac85cb9d1859ff9fb479b5d5997e363a38f748d5d9f903ab06a0d3c0d",
+    "lean_toolchain_sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "minimal_root_sha256": "6bd92097d8d1017dc1d1fced60c8c0d0f1bd33c60c0d619263128c4a21056c6e",
+    "serial_progress_log_sha256": "e97fdb146402a7abe4ac39ad69eae43aea3f8263e3e565c5e710eabab0aa4cff"
+  }
+}

@@ -1,0 +1,148 @@
+'Bgs.FourCutKernel.pairs_through_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.FourCutKernel.triples_through_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Bgs.FourCutKernel.pairs_through_12 : through 12 false = { configurations := 3858, matchCount := 560 } :=
+id
+  (Eq.mpr
+    (id
+      (congrArg
+        (fun _a =>
+          List.foldl (fun st m => st.add (atSize m false)) { } _a = { configurations := 3858, matchCount := 560 })
+        through12_range))
+    (Eq.mpr
+      (id
+        (congrFun'
+          (congrArg Eq
+            (Eq.trans
+              (congrFun' (congrArg (List.foldl fun st m => st.add (atSize m false)) (congrArg { }.add atSize5_pair))
+                [6, 7, 8, 9, 10, 11, 12])
+              (Eq.trans
+                (congrFun'
+                  (congrArg (List.foldl fun st m => st.add (atSize m false))
+                    (congrArg ({ }.add { configurations := 15 }).add atSize6_pair))
+                  [7, 8, 9, 10, 11, 12])
+                (Eq.trans
+                  (congrFun'
+                    (congrArg (List.foldl fun st m => st.add (atSize m false))
+                      (congrArg (({ }.add { configurations := 15 }).add { configurations := 45, matchCount := 12 }).add
+                        atSize7_pair))
+                    [8, 9, 10, 11, 12])
+                  (Eq.trans
+                    (congrFun'
+                      (congrArg (List.foldl fun st m => st.add (atSize m false))
+                        (congrArg
+                          ((({ }.add { configurations := 15 }).add { configurations := 45, matchCount := 12 }).add
+                              { configurations := 105, matchCount := 28 }).add
+                          atSize8_pair))
+                      [9, 10, 11, 12])
+                    (Eq.trans
+                      (congrFun'
+                        (congrArg (List.foldl fun st m => st.add (atSize m false))
+                          (congrArg
+                            (((({ }.add { configurations := 15 }).add { configurations := 45, matchCount := 12 }).add
+                                    { configurations := 105, matchCount := 28 }).add
+                                { configurations := 210, matchCount := 48 }).add
+                            atSize9_pair))
+                        [10, 11, 12])
+                      (Eq.trans
+                        (congrFun'
+                          (congrArg (List.foldl fun st m => st.add (atSize m false))
+                            (congrArg
+                              ((((({ }.add { configurations := 15 }).add { configurations := 45, matchCount := 12 }).add
+                                          { configurations := 105, matchCount := 28 }).add
+                                      { configurations := 210, matchCount := 48 }).add
+                                  { configurations := 378, matchCount := 72 }).add
+                              atSize10_pair))
+                          [11, 12])
+                        (Eq.trans
+                          (congrFun'
+                            (congrArg (List.foldl fun st m => st.add (atSize m false))
+                              (congrArg
+                                (((((({ }.add { configurations := 15 }).add
+                                                    { configurations := 45, matchCount := 12 }).add
+                                                { configurations := 105, matchCount := 28 }).add
+                                            { configurations := 210, matchCount := 48 }).add
+                                        { configurations := 378, matchCount := 72 }).add
+                                    { configurations := 630, matchCount := 100 }).add
+                                atSize11_pair))
+                            [12])
+                          (congrFun'
+                            (congrArg (List.foldl fun st m => st.add (atSize m false))
+                              (congrArg
+                                ((((((({ }.add { configurations := 15 }).add
+                                                        { configurations := 45, matchCount := 12 }).add
+                                                    { configurations := 105, matchCount := 28 }).add
+                                                { configurations := 210, matchCount := 48 }).add
+                                            { configurations := 378, matchCount := 72 }).add
+                                        { configurations := 630, matchCount := 100 }).add
+                                    { configurations := 990, matchCount := 132 }).add
+                                atSize12_pair))
+                            [])))))))))
+          { configurations := 3858, matchCount := 560 }))
+      (Eq.refl
+        (((((((({ }.add { configurations := 15 }).add { configurations := 45, matchCount := 12 }).add
+                              { configurations := 105, matchCount := 28 }).add
+                          { configurations := 210, matchCount := 48 }).add
+                      { configurations := 378, matchCount := 72 }).add
+                  { configurations := 630, matchCount := 100 }).add
+              { configurations := 990, matchCount := 132 }).add
+          { configurations := 1485, matchCount := 168 }))))
+theorem Bgs.FourCutKernel.triples_through_10 : through 10 true = { configurations := 650 } :=
+id
+  (Eq.mpr
+    (id
+      (congrArg (fun _a => List.foldl (fun st m => st.add (atSize m true)) { } _a = { configurations := 650 })
+        Bgs.FourCutKernel.through10_range✝))
+    (Eq.mpr
+      (id
+        (congrFun'
+          (congrArg Eq
+            (Eq.trans
+              (congrFun'
+                (congrArg (List.foldl fun st m => st.add (atSize m true))
+                  (congrArg { }.add Bgs.FourCutKernel.atSize5_triple✝))
+                [6, 7, 8, 9, 10])
+              (Eq.trans
+                (congrFun'
+                  (congrArg (List.foldl fun st m => st.add (atSize m true))
+                    (congrArg ({ }.add { configurations := 20 }).add Bgs.FourCutKernel.atSize6_triple✝))
+                  [7, 8, 9, 10])
+                (Eq.trans
+                  (congrFun'
+                    (congrArg (List.foldl fun st m => st.add (atSize m true))
+                      (congrArg (({ }.add { configurations := 20 }).add { configurations := 40 }).add
+                        Bgs.FourCutKernel.atSize7_triple✝))
+                    [8, 9, 10])
+                  (Eq.trans
+                    (congrFun'
+                      (congrArg (List.foldl fun st m => st.add (atSize m true))
+                        (congrArg
+                          ((({ }.add { configurations := 20 }).add { configurations := 40 }).add
+                              { configurations := 70 }).add
+                          Bgs.FourCutKernel.atSize8_triple✝))
+                      [9, 10])
+                    (Eq.trans
+                      (congrFun'
+                        (congrArg (List.foldl fun st m => st.add (atSize m true))
+                          (congrArg
+                            (((({ }.add { configurations := 20 }).add { configurations := 40 }).add
+                                    { configurations := 70 }).add
+                                { configurations := 112 }).add
+                            Bgs.FourCutKernel.atSize9_triple✝))
+                        [10])
+                      (congrFun'
+                        (congrArg (List.foldl fun st m => st.add (atSize m true))
+                          (congrArg
+                            ((((({ }.add { configurations := 20 }).add { configurations := 40 }).add
+                                        { configurations := 70 }).add
+                                    { configurations := 112 }).add
+                                { configurations := 168 }).add
+                            Bgs.FourCutKernel.atSize10_triple✝))
+                        [])))))))
+          { configurations := 650 }))
+      (Eq.refl
+        (((((({ }.add { configurations := 20 }).add { configurations := 40 }).add { configurations := 70 }).add
+                  { configurations := 112 }).add
+              { configurations := 168 }).add
+          { configurations := 240 }))))
+'Bgs.FourCutKernel.pair_m4_excluded' depends on axioms: [propext]
+'Bgs.FourCutKernel.triple_m4_excluded' depends on axioms: [propext]

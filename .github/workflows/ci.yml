@@ -977,7 +977,9 @@ jobs:
   formalization:
     needs: [scientific-registry, repository-structure]
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # The split FourCut proof uses serial certificate elaboration to bound
+    # concurrent kernel memory; preserve the complete default build below.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
       - name: Install Lean and compile all active finite formal certificates
@@ -987,6 +989,14 @@ jobs:
           export PATH="$HOME/.elan/bin:$PATH"
           cd formalization
           lake exe cache get
+          lake --wfail build +Bgs.FourCutKernelCore
+          shopt -s nullglob
+          certs=(Bgs/FourCutKernelPairCert*.lean)
+          (("${#certs[@]}" > 0)) || { echo "Missing FourCut certificate modules"; exit 1; }
+          for source in "${certs[@]}"; do
+            name="${source##*/}"
+            lake --wfail build "+Bgs.${name%.lean}"
+          done
           lake build
 
   manuscript:

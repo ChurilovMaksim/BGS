@@ -1,0 +1,218 @@
+[
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.finite_weighted_log",
+    "source_statement_sha256": "284ba741565dbf8fe64461d208342a3beb637d4daf11c4d199d7c9167a7b9cfa",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "Jensen tangent inequality, strict positive weights sum 1, positive arguments",
+    "source_correspondence": "helper for source entropy sandwich"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.von_neumann_sandwich",
+    "source_statement_sha256": "e425cf31e3b3e5f48c6c00b1496fd145775bfa8d7288cc474cd89b5049a6f81d",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "exact -log sum p² ≤ -sum p log p ≤ 2 log sum sqrt p on nonzero normalized finite weights",
+    "source_correspondence": "direct source §Pressure moments and entropy, last display"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.real_moment_split",
+    "source_statement_sha256": "574eb7c9416a07cf8bb5935b4844db2eec472046144ce2b1f354e068ef608175",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "disjoint finite bulk/tail, real powers q>0, two bounds",
+    "source_correspondence": "direct scalar moment split behind (2); not SVD"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.threshold_count_sandwich",
+    "source_statement_sha256": "656321802eba580ff3e565985a9c4dabe5e6172b7b33422bde91a1131b97fb30",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "subset of known high band; tail strict exclusion gives card bounds",
+    "source_correspondence": "finite threshold logic of (1) only"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.square_real_power",
+    "source_statement_sha256": "dd0eb43d10a40a64977e5fe002561c498e306bbd847b3308dfd58caf46a52a58",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "nonnegative scalar (σ²)^q=σ^(2q)",
+    "source_correspondence": "exact scalar helper for C_h eigenvalue power"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.singular_square_moment_split",
+    "source_statement_sha256": "f2d6eb2b5f7da5797091ee1d8198c82cfb1cd4df05796baa450a3717200baebf",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "real powers of scalar singular values with 2q exponent",
+    "source_correspondence": "finite upper/lower moment split helper"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.normalized_real_moment",
+    "source_statement_sha256": "e06859fcd05407273ed4d2c82d38d71af4db05e93c0cf87b15fd616850dae1ac",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "exact normalized real q-moment sum = raw moment / trace^q",
+    "source_correspondence": "direct normalization in source (3)"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.renyi_normalization",
+    "source_statement_sha256": "9253d172071c7d7ca1fa6e58ef92cffb11ee5c4c11727f0cc393bbfc2aaa97d3",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "nonunit order formula; positivity derived from nonempty positive spectrum",
+    "source_correspondence": "exact finite algebra in source §Pressure moments"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.log_ratio_abs_of_bounds",
+    "source_statement_sha256": "9b3eb36629e6dc89ef074bfc6833c16d609d8b21c38e5e7b011883506c6c7cd7",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "explicit log-ratio abs bound from cR≤M≤CR",
+    "source_correspondence": "helper deriving O(1) quantitatively"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.renyi_log_scale_bound",
+    "source_statement_sha256": "cc555366a732756527f80e464d4388529d22823d8b7d11a41114e08b492808f6",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "explicit nonunit bound from two positive scalar moment comparisons",
+    "source_correspondence": "conditional finite entropy scale consequence of (2)"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.von_neumann_log_scale_bounds",
+    "source_statement_sha256": "3c76417caab8c61268b67dd1fa38006ff8a7218b1c10938dabc9578ecb7ac693",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "entropy bound from normalized quadratic/square-root upper moments",
+    "source_correspondence": "direct finite q=1 sandwich consequence"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.squared_spectrum_moment_split",
+    "source_statement_sha256": "b5c76940c3ee6e5f515f3423823f16025e985d5a32e81f499d0399acb4762301",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "actual finite squared singular scalar sum in real powers",
+    "source_correspondence": "direct scalar eigenvalue moment bound of (2)"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.finite_renyi_log_scale_bound",
+    "source_statement_sha256": "9f8a9af386d265c6b6d0b4e0e4a653c922b1d1fe3dad6f3a2eae9ffcb92a2132",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "actual normalized probability Rényi q>0, q≠1 from raw trace/moment comparability",
+    "source_correspondence": "conditional exact finite q≠1 consequence of (2)"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.normalized_von_neumann_log_scale",
+    "source_statement_sha256": "d1d00dbf74e634384bec235cacd09d989723ee3d2e79bdbec99f22107e97c036",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "actual normalized order-one entropy from raw trace, quadratic and square-root moment inequalities",
+    "source_correspondence": "conditional finite q=1 consequence of (2)"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.finite_min_entropy_log_scale",
+    "source_statement_sha256": "e3f50a091fbc59c8b9b426dd6095ba456551db6b9eaaa98708c794c1e58cc83f",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "nonnegative normalized weights sum 1, attained max, q∞ entropy explicit bound from positive max/trace bounds",
+    "source_correspondence": "conditional finite q∞ consequence of (2) and max"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.pressure_slope_error",
+    "source_statement_sha256": "c44fbd3d569c26903c6837419b170df4be29ab06c94a37d0be53d54b77e309c7",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "explicit entropy error / (h log lam) bound using literal R=N⁴ lam^(-hD)",
+    "source_correspondence": "direct slope algebra"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.positive_moment_scale_separate_bands",
+    "source_statement_sha256": "c0a7cd5283a7c00939b24383a6b6b7f90bad34e7ae6b38d63d78c843789e7ba8",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "distinct near-one lower subset and upper bulk/tail partition, card/tail budget assumptions yield exact cR/C R scalar moment bounds",
+    "source_correspondence": "direct finite consequence of distinct lower and upper constructions"
+  },
+  {
+    "claim": "BGS-TRACE-1826",
+    "declaration": "Bgs.FinitePlateauEntropy.pressure_slope_limit",
+    "source_statement_sha256": "ec9a3d9921548552eab0c5be8e1667bec308934b4c022109acba249b06c9561b",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "mathematical_scope": "conditional actual Tendsto slope to D under eventual uniform entropy error and h→∞",
+    "source_correspondence": "direct asymptotic transfer, not proof of premises"
+  }
+]
