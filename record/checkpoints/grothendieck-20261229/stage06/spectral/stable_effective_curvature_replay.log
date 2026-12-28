@@ -1,0 +1,29 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+optimizer negative -O: PASS
+optimizer negative -OO: PASS
+optimizer negative env: PASS
+'Bgs.NativeStableEffectiveCurvatureFinite.scalarJensenTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeStableEffectiveCurvatureFinite.gainLossTwin' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeStableEffectiveCurvatureFinite.cauchyAtTwoDates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeStableEffectiveCurvatureFinite.finiteScalarVarianceSplit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeStableEffectiveCurvatureFinite.blockQuadraticCross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeStableEffectiveCurvatureFinite.scalarCorrectionSign' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeStableEffectiveCurvatureFinite.sameSpaceContractionPadding' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeStableEffectiveCurvatureFinite.localStableTwoEnds' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeStableEffectiveCurvatureFinite.directionalCasimirTrace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeStableEffectiveCurvatureFinite.tracelessCasimirKernel' depends on axioms: [propext]
+'Bgs.NativeStableEffectiveCurvatureFinite.greenKuboCauchyTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeStableEffectiveCurvatureFinite.triangularWindowMultiplicity' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeStableEffectiveCurvatureFinite.inversePolylogThreshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Bgs.NativeStableEffectiveCurvatureFinite.sharpRadialThresholdScale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Finite numerical, negative and Lean gates PASS (analytic limits not machine formalized)
