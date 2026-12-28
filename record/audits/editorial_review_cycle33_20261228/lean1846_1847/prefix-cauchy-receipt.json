@@ -1,0 +1,389 @@
+{
+  "baseline": "dd11daba5ef18e8edf02fc1511ee0a8420c15643",
+  "public_baseline_equivalent": "1ab7dc58672b162f5dac3007fdaaac5d2d57c7e9",
+  "tree": "070e412503c2336a9f0f8a89d3c5034d73688075",
+  "new_path": "formalization/Bgs/PrefixCauchy.lean",
+  "new_sha256": "838a1a1a4932d4d43287b6148f57b46e387b389c08a7e99322cf89211aa23ae9",
+  "new_bytes": 25354,
+  "baseline_root_import_path": "formalization/Bgs.lean",
+  "baseline_root_import_sha256": "b4772304f5dd6a9d84b26d777dc92ad173040b53a65efc30263b5453d2008777",
+  "required_root_import": "import Bgs.PrefixCauchy",
+  "additional_baseline_sources": {
+    "formalization/Bgs/PrefixAbelEnergyFinite.lean": "a78ae46dfee5f6e63146d931110f64b83d747ce5a5013840e436084115c0cc57"
+  },
+  "claim_entries": {
+    "BGS-TRACE-1846": "7da5ff36f191e05354740719fb192e83018dfa55f1cf40ebdab161b755da79fb",
+    "BGS-TRACE-1847": "8b495ca2c045ddda0a03f4d604b4743dbd859c79390d6b95f5524714dbcad424"
+  },
+  "math_sources": {
+    "mathematics/fixed-map/subheisenberg_prefix_radial_energy_equivalence.md": "ec46449340a7dfd05d7fe84b069f00bee30e603d3c867c3e3b53ad7a1fc242e9",
+    "mathematics/fixed-map/cauchy_schur_exact_radial_extremizers.md": "8cdbd8c5aab3a8d62613331aa1f6a84ce6da8246c11ba3d3a13a5c6e8a55e9ef"
+  },
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlib_direct_imports": {
+    "Mathlib.LinearAlgebra.Matrix.SchurComplement": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/SchurComplement.lean",
+      "source_sha256": "a064102c025395540240d0ca8df41b42fba25f4a874e0817ff9e3c58c1b9e43d",
+      "local_compiled_olean_sha256": "c26863f03036f5b5bbf8f14322835a15c3b01af5634d3385fe79bf237c41028e"
+    },
+    "Mathlib.LinearAlgebra.Matrix.ToLinearEquiv": {
+      "source_path": "Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean",
+      "source_sha256": "7e68e3b13653e7e9891c5e40ce0ef753adee3bcee8702d8649e0a6f2eef8d5bb",
+      "local_compiled_olean_sha256": "79028c718345a458c031b6f2486ceb1132eb73c689721807c16641b5ceda6d4b"
+    },
+    "Mathlib.LinearAlgebra.Vandermonde": {
+      "source_path": "Mathlib/LinearAlgebra/Vandermonde.lean",
+      "source_sha256": "f975844f29513ed4423e88d0e22654f38b7c1b74b7f6ce164aa5ed4d20d52403",
+      "local_compiled_olean_sha256": "22c1639036b6845ac726120b9990513150538761ba9618889a0ec8887c50c982"
+    },
+    "Mathlib.Analysis.Complex.Basic": {
+      "source_path": "Mathlib/Analysis/Complex/Basic.lean",
+      "source_sha256": "a3bcb36c68213d371e7a48bc84c2b70b6595fdf7de424fe1f84b98c95e2f39db",
+      "local_compiled_olean_sha256": "0bf6347c2d1b295f8746dce5ad1a6b90629987116dc2d76dbc3374571ea1daea"
+    },
+    "Mathlib.Analysis.SpecificLimits.Normed": {
+      "source_path": "Mathlib/Analysis/SpecificLimits/Normed.lean",
+      "source_sha256": "113aaf52a8970f3d5731b3bef38b5eb29be69585d68fdd5fc22f4868fa9f35e6",
+      "local_compiled_olean_sha256": "7721c1f83b2b69fa12ded16b3b3b428f04ac73a9084099e24201dea2b790cd8d"
+    },
+    "Mathlib.Analysis.SpecialFunctions.Log.Deriv": {
+      "source_path": "Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean",
+      "source_sha256": "8d89d4b427d64327c296cf27bc14d4e3af4cfefbae6832b261b5da2bb8d5d834",
+      "local_compiled_olean_sha256": "ffb13dcfe9b5ccbe18a49ee4096bee5d8ebf4f830ee4c7959be2c7c1eb4414c1"
+    },
+    "Mathlib.Tactic.Linarith": {
+      "source_path": "Mathlib/Tactic/Linarith.lean",
+      "source_sha256": "0581fd9f80f34d728ad628e7c1fb5a93d36cb9cb48d469fbc797869e83ebe0a6",
+      "local_compiled_olean_sha256": "f87d414cd6ee07958edb9eb1ccb405173ee00e2df9dbbbffdb526a485c92d322"
+    },
+    "Mathlib.Tactic.Ring": {
+      "source_path": "Mathlib/Tactic/Ring.lean",
+      "source_sha256": "d3ef5c49ebbd1108ce3f935e5ad95485e143abf02f28c027dba4bb6f3be8196e",
+      "local_compiled_olean_sha256": "0d6d9cfc5fb5f47b125e7a85bb0126257337c279edd7a735f4c5aaf810e38061"
+    },
+    "Mathlib.Tactic.FieldSimp": {
+      "source_path": "Mathlib/Tactic/FieldSimp.lean",
+      "source_sha256": "924a11d74ca2851409f1d78284affbd60c21c9d54ac5bb4fb4676f17cbecb679",
+      "local_compiled_olean_sha256": "70c6925cd9edb780a85b5bf695d5ecc45eb1bb650c57e2729c8dbfd8b8c902d4"
+    }
+  },
+  "baseline_project_config": {
+    "formalization/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "formalization/lake-manifest.json": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+    "formalization/lakefile.toml": "3a17e5f4d76c4e07d04e22a8be869979a266d82007d94bd51d94a91665bc63a1"
+  },
+  "compiler_version": "Lean 4.33.1 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "compiler_exit": 0,
+  "compiler_command": "lake env lean --root=<isolated module root> -o <isolated module root>/Bgs/PrefixCauchy.olean <isolated module root>/Bgs/PrefixCauchy.lean",
+  "local_compiled_olean_sha256": "49d06668e4b96844844c275c2083c2324b1fcc13236a19fcaa5c21b6e45f52af",
+  "theorem_statement_sha256": {
+    "unit_star_mul": "fb41db35d1bf6f207214aaa6f1196c600dd3f2edacb6ed699eecb03e497b9d27",
+    "cauchy_den_ne": "d9542be969089f524890145fdf751e2ccb4c585d4b72e301a84ddd47580bd87c",
+    "cauchy_displacement": "45733d04bdb799763ab223b07ca5bb2cbe7a1481bf5d2776e147c508c3328f57",
+    "unit_diagonal_mul": "c265d99adaa78638812535bf6a75372b4ef4cf442572e3c782d45d786652b658",
+    "cauchy_hermitian": "43490cc7aca87b1888df245365ec79036cb5c3d1bcc82a0d37db741e53198ad5",
+    "cauchy_inverse_ones": "242ea6d8f2c991aacda0d0389036529608aa77783516c888537d5d22fef4e39c",
+    "moment_sq_expand": "c9a28f1dd294266b44adf6886d9a9eb5c044c47d7f186a4b8996d60bd22d0eca",
+    "cauchy_moment_hasSum": "20e3c9197f1f6b3c35c21eccac378da025184e76a546a675b9ad6e9d3b2a0107",
+    "nonzero_moment": "52b70eb22495fc14ce840105dd0686a613471834f8b7504bed093c8cea109ac1",
+    "cauchy_quad_pos": "66cb7ea34fc160b556b4e088d4906372d18a85475ffa0ec8484bbad1309abc9b",
+    "cauchy_quad_nonneg": "a0480d0df152442f54e6fe1ec2b512906ad626179500b13ac84c3627eea1a906",
+    "cauchy_det_ne_zero": "2ead82a237d238b2b5acfd90f84c375c440e238b5e2a6fe08ed027276e311c4f",
+    "cauchy_inverse_ones_actual": "d53061034c9fbc689f95f12b8feb636fe76c044ef8375c39204b665feb9de702",
+    "form_sub_left": "175547a02fecdeec5a093148847fbeb2f3d07679b3233c0f7e160f111424ccfd",
+    "form_sub_right": "8ee40aa5297a90af9f7af4eca45bf0fca4f70c2fec7d9c8840d9b35ab2a77942",
+    "form_smul_left": "b6927c0763ad1f52500bdcc38522c11495ab06ec9406622b99c26a8d9b758d0a",
+    "form_smul_right": "ef9d2b18a8e34ecb0ecf67a852ea2be33733badbcb756fbb6f4f48157882208d",
+    "form_swap": "8341c7d21645bb3a3b8f24be8766c91d4e04ee2ce6ab7d99d658e752124a0f7a",
+    "form_mulVec": "e58099d774662a15417524f4de97b6e478d53e36a432812d3388e081db1a4e12",
+    "weighted_cauchy_lower": "abc72fd6be6611364a78482b38f7b6594c7cb9c5f49cdfe14c418b3a13f4796e",
+    "prefix_support_obstruction": "e76c7a546a01e9d198ef5dd60fa73bc9641e343d587d6573b9925cf94fbe6ee7",
+    "weighted_moment_tail_lower": "b137b6b6a76d826d8a73f507462431b84aa7878eccbfae95a16d7f4602b69dd2",
+    "cell_kernel_collision": "0d8e917b0c043b51fe4149ae76adeb2b5df836a68959a1f310ac56fa73d30320",
+    "finite_abel_block": "9d47b3f37afd0e0b6eef414e61294f30b95a3adb4e53a7518fb59cf96be0b77c",
+    "finite_abel_tail_log": "735af65fe066dbd79502baf55cdaa31f26f821c25936851833701cf003fb3f0b",
+    "fejer_pair_energy": "5cc4b47379d2664a385ac30c355a0530756e0be86b4fe5cc73e289b488e37f12",
+    "fejer_diagonal_floor": "c0324a10dd305b1eafffbd8bf3c44d492f2808fa1ff78ae89acb15415a3976fa"
+  },
+  "actual_axioms_by_declaration": {
+    "Bgs.PrefixCauchy.unit_star_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_den_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_displacement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.unit_diagonal_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_hermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_inverse_ones": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.moment_sq_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_moment_hasSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.nonzero_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_quad_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_quad_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_det_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_inverse_ones_actual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.form_sub_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.form_sub_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.form_smul_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.form_smul_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.form_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.form_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.weighted_cauchy_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.prefix_support_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.weighted_moment_tail_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cell_kernel_collision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.finite_abel_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.finite_abel_tail_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.fejer_pair_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.fejer_diagonal_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "import_axioms": {
+    "Bgs.PrefixCauchy.unit_star_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_den_ne": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_displacement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.unit_diagonal_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_hermitian": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_inverse_ones": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.moment_sq_expand": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_moment_hasSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.nonzero_moment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_quad_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_quad_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_det_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cauchy_inverse_ones_actual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.form_sub_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.form_sub_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.form_smul_left": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.form_smul_right": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.form_swap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.form_mulVec": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.weighted_cauchy_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.prefix_support_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.weighted_moment_tail_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.cell_kernel_collision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.finite_abel_block": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.finite_abel_tail_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.fejer_pair_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.PrefixCauchy.fejer_diagonal_floor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_addition_patch_sha256": "eb9caa59aa361eae24a8caa4434fe1a62e318475b1b2e90eb74d2b4d293f66e1",
+  "compiler_log_sha256": "c58f7658e6e817f3dc211a4b20d5777eef3f9345894975877cc859b741767758",
+  "import_check_source_sha256": "f567ea5192c040ad2829ab40685a44fc445371edd1abcee57db105a6c117b70b",
+  "import_check_log_sha256": "e48d0efbb93ea04657d68227fd301011c195a96c1e6c1ea8fdf3b9a2c4933580",
+  "named_constituent_mapping_sha256": "69274abef412316e766e61be70ba9e53ca8379c13c90a6019c3596da94d3efd5",
+  "independent_replay_script_sha256": "201afe3ad4173242aaafe3a4ad3356f21f8a26c2bef92baf38a1bb1d2c1c791e",
+  "independent_replay_log_sha256": "4000949d24612a3509942290434c4d025cc9ffeb8ab66a4754c6fb66637baa49"
+}

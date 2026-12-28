@@ -1,0 +1,95 @@
+Bgs.PrefixCauchy.unit_star_mul (w : ℂ) (hw : ‖w‖ = 1) : w * star w = 1
+'Bgs.PrefixCauchy.unit_star_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.cauchy_den_ne {q : ℕ} (w : Fin q → ℂ) (s : ℝ) (hs : 0 ≤ s) (hs1 : s < 1)
+  (hw : ∀ (i : Fin q), ‖w i‖ = 1) (i j : Fin q) : 1 - ↑s * w i * star (w j) ≠ 0
+'Bgs.PrefixCauchy.cauchy_den_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.cauchy_displacement {q : ℕ} (w : Fin q → ℂ) (s : ℝ) (hs : 0 ≤ s) (hs1 : s < 1)
+  (hw : ∀ (i : Fin q), ‖w i‖ = 1) :
+  Bgs.PrefixCauchy.cauchyGram w s - Bgs.PrefixCauchy.onesMat =
+    ↑s • (Matrix.diagonal w * Bgs.PrefixCauchy.cauchyGram w s * (Matrix.diagonal w).conjTranspose)
+'Bgs.PrefixCauchy.cauchy_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.unit_diagonal_mul {q : ℕ} (w : Fin q → ℂ) (hw : ∀ (i : Fin q), ‖w i‖ = 1) :
+  Matrix.diagonal w * (Matrix.diagonal w).conjTranspose = 1
+'Bgs.PrefixCauchy.unit_diagonal_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.cauchy_hermitian {q : ℕ} (w : Fin q → ℂ) (s : ℝ) :
+  (Bgs.PrefixCauchy.cauchyGram w s).conjTranspose = Bgs.PrefixCauchy.cauchyGram w s
+'Bgs.PrefixCauchy.cauchy_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.cauchy_inverse_ones {q : ℕ} (w : Fin q → ℂ) (s : ℝ) (hs : 0 ≤ s) (hs1 : s < 1)
+  (hw : ∀ (i : Fin q), ‖w i‖ = 1) (hG : (Bgs.PrefixCauchy.cauchyGram w s).det ≠ 0) :
+  ∑ i, ∑ j, (Bgs.PrefixCauchy.cauchyGram w s)⁻¹ i j = 1 - ↑s ^ q
+'Bgs.PrefixCauchy.cauchy_inverse_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.moment_sq_expand {q : ℕ} (w a : Fin q → ℂ) (s : ℝ) (m : ℕ) :
+  ∑ i, ∑ j, star (a i) * a j * (↑s * w i * star (w j)) ^ m = ↑s ^ m * ↑(‖Bgs.PrefixCauchy.moment w a m‖ ^ 2)
+'Bgs.PrefixCauchy.moment_sq_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.cauchy_moment_hasSum {q : ℕ} (w a : Fin q → ℂ) (s : ℝ) (hs : 0 ≤ s) (hs1 : s < 1)
+  (hw : ∀ (i : Fin q), ‖w i‖ = 1) :
+  HasSum (fun m => s ^ m * ‖Bgs.PrefixCauchy.moment w a m‖ ^ 2)
+    (Bgs.PrefixCauchy.quad (Bgs.PrefixCauchy.cauchyGram w s) a).re
+'Bgs.PrefixCauchy.cauchy_moment_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.nonzero_moment {q : ℕ} (w a : Fin q → ℂ) (hw : Function.Injective w) (ha : a ≠ 0) :
+  ∃ m, Bgs.PrefixCauchy.moment w a ↑m ≠ 0
+'Bgs.PrefixCauchy.nonzero_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.cauchy_quad_pos {q : ℕ} (w a : Fin q → ℂ) (s : ℝ) (hs : 0 < s) (hs1 : s < 1)
+  (hw : ∀ (i : Fin q), ‖w i‖ = 1) (hinj : Function.Injective w) (ha : a ≠ 0) :
+  0 < (Bgs.PrefixCauchy.quad (Bgs.PrefixCauchy.cauchyGram w s) a).re
+'Bgs.PrefixCauchy.cauchy_quad_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.cauchy_quad_nonneg {q : ℕ} (w a : Fin q → ℂ) (s : ℝ) (hs : 0 ≤ s) (hs1 : s < 1)
+  (hw : ∀ (i : Fin q), ‖w i‖ = 1) : 0 ≤ (Bgs.PrefixCauchy.quad (Bgs.PrefixCauchy.cauchyGram w s) a).re
+'Bgs.PrefixCauchy.cauchy_quad_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.cauchy_det_ne_zero {q : ℕ} (w : Fin q → ℂ) (s : ℝ) (hs : 0 < s) (hs1 : s < 1)
+  (hw : ∀ (i : Fin q), ‖w i‖ = 1) (hinj : Function.Injective w) : (Bgs.PrefixCauchy.cauchyGram w s).det ≠ 0
+'Bgs.PrefixCauchy.cauchy_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.cauchy_inverse_ones_actual {q : ℕ} (w : Fin q → ℂ) (s : ℝ) (hs : 0 < s) (hs1 : s < 1)
+  (hw : ∀ (i : Fin q), ‖w i‖ = 1) (hinj : Function.Injective w) :
+  ∑ i, ∑ j, (Bgs.PrefixCauchy.cauchyGram w s)⁻¹ i j = 1 - ↑s ^ q
+'Bgs.PrefixCauchy.cauchy_inverse_ones_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.form_sub_left {q : ℕ} (G : Matrix (Fin q) (Fin q) ℂ) (a b c : Fin q → ℂ) :
+  Bgs.PrefixCauchy.form G (a - b) c = Bgs.PrefixCauchy.form G a c - Bgs.PrefixCauchy.form G b c
+'Bgs.PrefixCauchy.form_sub_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.form_sub_right {q : ℕ} (G : Matrix (Fin q) (Fin q) ℂ) (a b c : Fin q → ℂ) :
+  Bgs.PrefixCauchy.form G a (b - c) = Bgs.PrefixCauchy.form G a b - Bgs.PrefixCauchy.form G a c
+'Bgs.PrefixCauchy.form_sub_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.form_smul_left {q : ℕ} (G : Matrix (Fin q) (Fin q) ℂ) (a b : Fin q → ℂ) (c : ℂ) :
+  Bgs.PrefixCauchy.form G (c • a) b = star c * Bgs.PrefixCauchy.form G a b
+'Bgs.PrefixCauchy.form_smul_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.form_smul_right {q : ℕ} (G : Matrix (Fin q) (Fin q) ℂ) (a b : Fin q → ℂ) (c : ℂ) :
+  Bgs.PrefixCauchy.form G a (c • b) = c * Bgs.PrefixCauchy.form G a b
+'Bgs.PrefixCauchy.form_smul_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.form_swap {q : ℕ} (G : Matrix (Fin q) (Fin q) ℂ) (hG : G.conjTranspose = G) (a b : Fin q → ℂ) :
+  Bgs.PrefixCauchy.form G b a = star (Bgs.PrefixCauchy.form G a b)
+'Bgs.PrefixCauchy.form_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.form_mulVec {q : ℕ} (G : Matrix (Fin q) (Fin q) ℂ) (a b : Fin q → ℂ) :
+  Bgs.PrefixCauchy.form G a b = ∑ i, star (a i) * G.mulVec b i
+'Bgs.PrefixCauchy.form_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.weighted_cauchy_lower {q : ℕ} (w : Fin q → ℂ) (a : Fin q → ℝ) (s N : ℝ) (hq : 0 < q) (hs : 0 < s)
+  (hs1 : s < 1) (hw : ∀ (i : Fin q), ‖w i‖ = 1) (hinj : Function.Injective w) (hN : ∑ i, a i = N) :
+  N ^ 2 / (1 - s ^ q) ≤ (Bgs.PrefixCauchy.quad (Bgs.PrefixCauchy.cauchyGram w s) fun i => ↑(a i)).re
+'Bgs.PrefixCauchy.weighted_cauchy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.prefix_support_obstruction {q : ℕ} (w a : Fin q → ℂ) (hw : Function.Injective w)
+  (hunit : ∀ (i : Fin q), ‖w i‖ = 1) (ha : a ≠ 0) : ∃ k, Bgs.PrefixCauchy.moment w a (↑k + 1) ≠ 0
+'Bgs.PrefixCauchy.prefix_support_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.weighted_moment_tail_lower {q : ℕ} (w : Fin q → ℂ) (a : Fin q → ℝ) (s N : ℝ) (hq : 0 < q) (hs : 0 < s)
+  (hs1 : s < 1) (hw : ∀ (i : Fin q), ‖w i‖ = 1) (hinj : Function.Injective w) (hN : ∑ i, a i = N) :
+  N ^ 2 * s ^ q / (1 - s ^ q) ≤ ∑' (m : ℕ), s ^ (m + 1) * ‖Bgs.PrefixCauchy.moment w (fun i => ↑(a i)) (m + 1)‖ ^ 2
+'Bgs.PrefixCauchy.weighted_moment_tail_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.cell_kernel_collision.{u_1} {ι : Type u_1} [Fintype ι] (k : ι → ι → ℝ) (n : ι → ℝ) (C : ℝ)
+  (hk : ∀ (i j : ι), 0 ≤ k i j) (hs : ∀ (i j : ι), k i j = k j i) (hr : ∀ (i : ι), ∑ j, k i j ≤ C) :
+  ∑ i, ∑ j, k i j * n i * n j ≤ C * ∑ i, n i ^ 2
+'Bgs.PrefixCauchy.cell_kernel_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.finite_abel_block (p : ℕ → ℝ) (K j : ℕ) (r Q : ℝ) (hK : 0 < K) (hj : 0 < j) (hr : 0 ≤ r) (hr1 : r ≤ 1)
+  (hp : ∀ (m : ℕ), 0 ≤ p m) (hQ : ∑ l ∈ Finset.range K, p (j * K + l) ≤ ↑K * Q) :
+  ∑ l ∈ Finset.range K, r ^ (j * K + l) * p (j * K + l) / ↑(j * K + l) ≤ r ^ (j * K) * Q / ↑j
+'Bgs.PrefixCauchy.finite_abel_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.finite_abel_tail_log (p : ℕ → ℝ) (K B : ℕ) (r Q : ℝ) (hK : 0 < K) (hr : 0 ≤ r) (hr1 : r < 1)
+  (hQ : 0 ≤ Q) (hp : ∀ (m : ℕ), 0 ≤ p m) (hblock : ∀ (j : ℕ), 0 < j → ∑ l ∈ Finset.range K, p (j * K + l) ≤ ↑K * Q) :
+  ∑ j ∈ Finset.range B, ∑ l ∈ Finset.range K, r ^ ((j + 1) * K + l) * p ((j + 1) * K + l) / ↑((j + 1) * K + l) ≤
+    -Q * Real.log (1 - r ^ K)
+'Bgs.PrefixCauchy.finite_abel_tail_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.fejer_pair_energy {n : ℕ} (w : Fin n → ℂ) (J : ℕ) :
+  ∑ i, ∑ j, ‖∑ l ∈ Finset.range J, w i ^ l * star (w j) ^ l‖ ^ 2 =
+    ∑ l ∈ Finset.range J, ∑ k ∈ Finset.range J, ‖∑ i, w i ^ l * star (w i) ^ k‖ ^ 2
+'Bgs.PrefixCauchy.fejer_pair_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bgs.PrefixCauchy.fejer_diagonal_floor {n : ℕ} (w : Fin n → ℂ) (J : ℕ) (hw : ∀ (i : Fin n), ‖w i‖ = 1) :
+  ↑n * ↑J ^ 2 ≤ ∑ l ∈ Finset.range J, ∑ k ∈ Finset.range J, ‖∑ i, w i ^ l * star (w i) ^ k‖ ^ 2
+'Bgs.PrefixCauchy.fejer_diagonal_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

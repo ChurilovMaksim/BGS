@@ -69,6 +69,16 @@ and [scientific review](record/spectral_research/spectral_final_integration.md).
 Run the scientific-registry, repository and bibliographic metadata audits first.
 Also run render_claim_registry.py --check, render_errata.py --check and
 render_research_views.py --check from computations/maintenance/.
+The verification inventory is a separate historical risk/provenance surface.
+Check its metadata with `python computations/maintenance/reconcile_claim_inventory.py --check`.
+For reviewed existing claim edits that only preserve state and append receipt
+links, run the same tool with `--reviewed-id BGS-TRACE-...` for each changed
+claim. It validates the exact previous Git blob, requires the full changed-ID
+set (including dependency changes), and updates only inventory metadata and
+the mechanical Lean-link tag; it does not adjudicate theorem validity or risk.
+New/removed IDs, state/evidence-tier changes, removed links and registry-policy
+changes require explicit manual classification instead. Review the diff and
+run all consistency and proof gates before integration.
 [The 20 October reconciliation audit](archive/record/repository_reconciliation_20261020.md) records
 execution scope at that historical snapshot. Dated integration checkers pin their original source
 and manuscript hashes; they are not perpetual gates for later revisions.

@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "efb4e9cc40ec521fcbacedf87534414a1eed2e0f",
+  "source_blob_sha": "f0e9dc53c243fc78bbc056a5c3dc5c7a76a8388b",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -27188,12 +27188,15 @@
       "id": "BGS-TRACE-573",
       "title": "Exponential absolute suppression of physically near-reversed original Gabor pairs",
       "state": "proved",
-      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
-      "boundary": "At original fixed coupling and Heisenberg clocks, pairs matched under one fixed momentum reflection on at least 99 percent of dates with the stated tolerance. Exact complete Gabor absolute mass, not arbitrary reversors, coordinate-only reversal or generic remaining primitive pair interference. Independent 2026-12-27 review: Exponential absolute suppression of physically near-reversed Gabor pairs under prescribed scopes.",
+      "ledger_status": "SCOPED ANALYTIC PROOF WITH FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27); DIRECTED PHYSICAL FLOW ROOT AND TRANSITION RECERTIFICATION (2026-12-28)",
+      "boundary": "At original fixed coupling and Heisenberg clocks, pairs matched under one fixed momentum reflection on at least 99 percent of dates with the stated tolerance. Exact complete Gabor absolute mass, not arbitrary reversors, coordinate-only reversal or generic remaining primitive pair interference. Independent 2026-12-27 review: Exponential absolute suppression of physically near-reversed Gabor pairs under prescribed scopes. Fresh directed verification of all 784 actual physical reversal-root boxes, 768 excluded image-gradient margins >0.00526289, true literal two-flow residual <3e-76 at every rational seed and actual root distance <2e-78 turns. The original absolute selected-sector upper bound strengthens to exp(-0.16m) for the identical tolerance, 99% matching and fixed Heisenberg bands, using the existing coarea, positive link and rare-defect premises. No broader reversor or distinct-primitive interference consequence.",
       "evidence": [
         "evidence/executions/20261211/native-physical-reversal/README.md",
         "record/audits/legacy_batch32_20261227/trace571573.md",
-        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace571573_replay.txt"
+        "evidence/executions/20261227/legacy_batch32/replay_legacy_trace571573_replay.txt",
+        "record/audits/editorial_review_cycle33_20261228/trace573/README.md",
+        "record/audits/editorial_review_cycle33_20261228/trace573/portable-replay.tar.gz",
+        "record/audits/editorial_review_cycle33_20261228/trace573/root-literal-normal.log"
       ],
       "verifiers": [
         "computations/verification/physical_native_reversal_coincidence_exact.py",
@@ -27204,7 +27207,7 @@
         "formalization/Bgs/NativeReversalCoincidenceGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 3,
+        "evidence": 6,
         "verifiers": 3,
         "formalization": 1
       },
@@ -70170,7 +70173,7 @@
       "id": "BGS-TRACE-1845",
       "title": "Actual fixed-ray exponential diagonal tail and weak pre-Heisenberg harmonic-prefix criterion for positive marked transfer",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); FRESH INDEPENDENT SCOPED MATHEMATICAL AND FINITE AUDIT (2026-12-28)",
       "boundary": "Literal fixed j and parity p: exp(c log N |diagonal error|²) averaged over actual eigenbasis bounded using two finite logarithmic cutoffs, positive frame and Gibbs pressure; conditional root-energy error O(sqrt((1+P_N/N)/logN)), weak P_N=o(NlogN) suffices and is not UI. Prior TRACE915 row-load and TRACE1042 smooth subprincipal UI credited; no actual weak-prefix estimate, signed band limit, independent rays, nor growing-label tail. Separate 1848 finite calibration only, not part of this theorem.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
@@ -70178,7 +70181,9 @@
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-replay.txt",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt",
         "record/audits/legacy_batch109_20261228/trace18451853.md",
-        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log",
+        "record/audits/editorial_review_cycle33_20261228/fm1845_1848/RECEIPT.md",
+        "record/audits/editorial_review_cycle33_20261228/fm1845_1848/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_endpoint_prefix.py"
@@ -70187,7 +70192,7 @@
         "formalization/Bgs/ActualEndpointPrefixGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70211,25 +70216,31 @@
       "id": "BGS-TRACE-1846",
       "title": "Sharp deterministic Abel energy equivalence at fixed fractional Heisenberg cutoff and necessary-sufficient native interior determinant",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); FRESH INDEPENDENT SCOPED MATHEMATICAL AND FINITE AUDIT (2026-12-28); NAMED FINITE LEAN CONSTITUENTS (2026-12-28)",
       "boundary": "For arbitrary spectra including multiplicities, E_theta comparable to N+P_K at fixed K/N>0; every K≤N bound with log(1+N/K) × (N²/K+P_K) sharp even for simple vanishing-prefix comparators. At real native carrier W antiunitarily conjugation symmetric, determinant positive and relative O(1/logN) against universal order-N floor. Native bounded prefix criterion necessary/sufficient for radial determinant size, sufficient not necessary for UI; missing upper remains.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_prefix_radial_cauchy_schur.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt",
         "record/audits/legacy_batch109_20261228/trace18451853.md",
-        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log",
+        "record/audits/editorial_review_cycle33_20261228/fm1845_1848/RECEIPT.md",
+        "record/audits/editorial_review_cycle33_20261228/fm1845_1848/root-normal.log",
+        "record/audits/editorial_review_cycle33_20261228/lean1846_1847/prefix-cauchy-review.md",
+        "record/audits/editorial_review_cycle33_20261228/lean1846_1847/prefix-cauchy-receipt.json",
+        "record/audits/editorial_review_cycle33_20261228/lean1846_1847/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_prefix_abel_radial_extremizers.py"
       ],
       "formalization": [
-        "formalization/Bgs/PrefixAbelEnergyFinite.lean"
+        "formalization/Bgs/PrefixAbelEnergyFinite.lean",
+        "formalization/Bgs/PrefixCauchy.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 10,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -70251,25 +70262,31 @@
       "id": "BGS-TRACE-1847",
       "title": "Sharp all-radius Abel extremizers by a Cauchy determinant and Schwarz prefixes",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); FRESH INDEPENDENT SCOPED MATHEMATICAL AND FINITE AUDIT (2026-12-28); NAMED FINITE LEAN CONSTITUENTS (2026-12-28)",
       "boundary": "Exact weighted support q lower energy E≥L_q, and finite vanishing-prefix upper E≤L_K, equality even one radius iff equally weighted regular clock. Additional L_q≥L_N only for q≤N, automatic integer multiplicity (not arbitrary positive real masses). Simple comparison supremum when divisibility, strict inequality when nondivision without uniform gap. Classical Cohn-Kumar universal optimality credited background only; self-contained Cauchy/Schur proof. Native universal radial lower floor, not actual missing upper or BGS. Ordinary integer-weight N-point lower floor and regular-clock equality already follow by integrating TRACE-007 and TRACE-1138; TRACE-1219 explicitly credits those antecedents. The added scope is the weighted q-atom version, self-contained finite Cauchy proof, exact zero-prefix upper extremizer/equality and simplicity/divisibility analysis, with native static transfer as in TRACE-1548.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/audit_prefix_radial_cauchy_schur.md",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/prefix_abel_radial_finite_and_lean_receipt.txt",
         "record/audits/legacy_batch109_20261228/trace18451853.md",
-        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log",
+        "record/audits/editorial_review_cycle33_20261228/fm1845_1848/RECEIPT.md",
+        "record/audits/editorial_review_cycle33_20261228/fm1845_1848/root-normal.log",
+        "record/audits/editorial_review_cycle33_20261228/lean1846_1847/prefix-cauchy-review.md",
+        "record/audits/editorial_review_cycle33_20261228/lean1846_1847/prefix-cauchy-receipt.json",
+        "record/audits/editorial_review_cycle33_20261228/lean1846_1847/named_constituents.json"
       ],
       "verifiers": [
         "computations/verification/verify_prefix_abel_radial_extremizers.py"
       ],
       "formalization": [
-        "formalization/Bgs/PrefixAbelEnergyFinite.lean"
+        "formalization/Bgs/PrefixAbelEnergyFinite.lean",
+        "formalization/Bgs/PrefixCauchy.lean"
       ],
       "receipt_counts": {
-        "evidence": 5,
+        "evidence": 10,
         "verifiers": 1,
-        "formalization": 1
+        "formalization": 2
       },
       "methods": [
         "analytic_proof",
@@ -70291,7 +70308,7 @@
       "id": "BGS-TRACE-1848",
       "title": "Exact bare energy, certified literal finite prefix through level 25 and sharp nonnative weak-prefix obstruction",
       "state": "proved",
-      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28)",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT; INDEPENDENT SCOPED AUDIT (2026-12-28); FRESH INDEPENDENT SCOPED MATHEMATICAL AND FINITE AUDIT (2026-12-28)",
       "boundary": "Literal n<=24: 12.2<P/N<14.1; n=25 bound <264 from exact bare multiplicities and intrinsic unwrapped phase transport, fixed coupling only finite scope, not extrapolated. Exact bare τ=0 full tower harmonic/radial constants; separately the same determinant-prefix-compatible nonnative 1829 surgery has P_N/(NlogN)→b/2. No native weak-prefix proof; finite n=33 different transport context TRACE1600 only.",
       "evidence": [
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/README.md",
@@ -70299,7 +70316,9 @@
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-replay.txt",
         "evidence/research/grothendieck_static_palm_harmonic_prefix_20261227/endpoint-prefix-lean.txt",
         "record/audits/legacy_batch109_20261228/trace18451853.md",
-        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1845-1853/logs/independent.log",
+        "record/audits/editorial_review_cycle33_20261228/fm1845_1848/RECEIPT.md",
+        "record/audits/editorial_review_cycle33_20261228/fm1845_1848/root-normal.log"
       ],
       "verifiers": [
         "computations/verification/verify_native_endpoint_prefix.py"
@@ -70308,7 +70327,7 @@
         "formalization/Bgs/ActualEndpointPrefixGuard.lean"
       ],
       "receipt_counts": {
-        "evidence": 6,
+        "evidence": 8,
         "verifiers": 1,
         "formalization": 1
       },

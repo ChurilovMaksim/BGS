@@ -842,3 +842,5 @@ import Bgs.Trace112WeightedTransfer
 import Bgs.DirectionalCompression
 
 import Bgs.StaticExterior
+
+import Bgs.PrefixCauchy
