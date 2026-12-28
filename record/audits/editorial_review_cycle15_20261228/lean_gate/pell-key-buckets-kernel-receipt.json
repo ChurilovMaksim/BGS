@@ -1,0 +1,51 @@
+{
+  "baseline": "8e2c7f8ef1e021b3dfdb912319690ffcb94857c8",
+  "tree": "d45426055b8d6d7c1283a7c2cb579efda2540fb5",
+  "path": "formalization/Bgs/PellCoboundary.lean",
+  "old_sha256": "520852e4339048ce33128fd6db5c962c04bd2f1748894f32b7b8e9a7f70dcc89",
+  "new_sha256": "c1d4565ccb445646bc64220e9ea4ba97b031505335dfb4bea25aae51cf25f318",
+  "patch_sha256": "48edc94f4ca77fa9cd3a9ba04263a8f5b07cfc265514993a8d8e4ce0713bc20d",
+  "claims": [
+    {
+      "id": "BGS-FLOW-023",
+      "entry_sha256": "72491dffe07e8ae60fa3cc064245259eb69e6531ebfcc54f9c5a4640866ae804",
+      "math_source": "mathematics/pell/pell_coboundary_resonance.md",
+      "math_source_sha256": "63d3487a0286385100fcbd0ec91127f74500f0987a3203d826b50e4f93467ff4",
+      "boundary": "Coboundary propagator V of (CB.1), with the T-covariant U_0 of the finite Floquet construction; in coboundary_part1.tex this U_0 is the operator called U_N=VU_0V^* in the Floquet parts (notation collision flagged by group 4). t_K=2 eps_K^2 sin(4pi/N) sqrt(K) -> t in [0,infty); fixed integer m. No statement that the old clusters remain separate or keep identifiable ranks in the subcritical folded-phase law. Formalization coverage is finite certificates only: formalization/Bgs/PellCoboundary.lean proves the universal integer structural identity and the finite K=11 pair-key certificates (880 keys, 836 distinct, multiplicity at most 2); it is not a formalization of the general coboundary law. Independent 2026-12-27 review: Second-order coboundary law with exact Pell phases and correct T-covariant reference operator."
+    },
+    {
+      "id": "BGS-FLOW-024",
+      "entry_sha256": "ef50da5052afcef7ca5406bdc31a993c36006f50e903e27619e9a4796d75c513",
+      "math_source": "mathematics/pell/pell_coboundary_resonance.md",
+      "math_source_sha256": "63d3487a0286385100fcbd0ec91127f74500f0987a3203d826b50e4f93467ff4",
+      "boundary": "Whole odd space and global mean-spacing normalization only. Condition (CB.4) is necessary only; no positive universality theorem beyond it is proved. No density-adapted unfolding or further-sector result. Formalization coverage is finite certificates only: formalization/Bgs/PellCoboundary.lean proves the universal integer structural identity and the finite K=11 pair-key certificates (880 keys, 836 distinct, multiplicity at most 2); it is not a formalization of the general coboundary law. Independent 2026-12-27 review: Microscopic negative result for whole odd space under global unfolding, necessary scale only."
+    }
+  ],
+  "unchanged_public_theorem_statements": {
+    "structuralIdentity": "ac97c56561a1a9b7fd3c9543468fa26143ad564eebab12bcb63aff8dfe0471fe",
+    "firstSpeciesPeriod": "7e6c609ad53ddbe74fa4a27fe665be0c6925daa4c4f65a424206e2639b175ea3",
+    "secondSpeciesPeriod": "00cd51bcc802fd54e9224c38031dc237ef69402f9d6cd34efbd76150b3b41db9",
+    "pairCount": "00ec50625adcd15dbbc261b72204508d9a6d7f8896de0a56fd2d0c03313630d1",
+    "distinctCount": "0ec7fe392c5df74983c86ef6b71a39498680521417eb1bef0cab7b8359dfcf01",
+    "noZero": "0826500b65e24b9267ae3fabd6401ed924e2e08cdb3860b37c2cabfc15c308ff",
+    "multiplicityAtMostTwo": "3dc8088d403532f3ca79dc5f46a30d6f3f56f5af535fd97107ce3b95eab06465",
+    "doubleKeyCount": "3839e6e98ac367c9c35ad5369249768380e16791b18b4cc8a5a28e2b558d2639"
+  },
+  "new_kernel_proofs": [
+    "distinctCount",
+    "multiplicityAtMostTwo",
+    "doubleKeyCount"
+  ],
+  "compiler": "Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)",
+  "compiler_command": "lean -t 0 -M 2700 -j 1 PellFinal.lean",
+  "compiler_exit": 0,
+  "compiler_log_sha256": "7885ced3326f8c3961c94d309b1f8c773297aff8e1b8fdfe80c7c2be4ead5393",
+  "actual_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "independent_replay_script_sha256": "993a09c849253161cb9aeb6961c3d47a5ca91ed057c35fe4bb02ff4f38ed29e2",
+  "independent_replay_log_sha256": "7515d30e441a46cbe6c0fa08e6ec91abca1f6fffa432ba849d5b67151777103d",
+  "scope": "exact finite K=11, modulus 8119, two Pell species, original pair-key arithmetic and finite multiplicities only. No Duhamel estimates, second-order critical law or general limiting spectrum theorem. All eight original public theorem propositions byte-identical, original definitions byte-identical."
+}

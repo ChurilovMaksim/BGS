@@ -63,6 +63,13 @@ repository CI remains a separate gate. A further 178 named prints in
 [locally compiled](../record/audits/editorial_review_cycle14_20261228/lean_disclosures/summary.json).
 These finite checks do not formalize the full analytic claims.
 
+The [cycle-fifteen Pell key multiplicity proof](../record/audits/editorial_review_cycle15_20261228/lean_gate/pell-review.md)
+replaces the remaining three native evaluations in that file using
+exact residue buckets and a general multiplicity identity. All eight
+original propositions are unchanged; actual independent compilation
+passed with ordinary axioms only for the three replacements. The finite
+trust improvement does not discharge the analytical FLOW023/024 claims.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)

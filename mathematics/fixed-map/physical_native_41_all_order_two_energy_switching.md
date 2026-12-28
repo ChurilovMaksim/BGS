@@ -32,11 +32,31 @@ This sign is true for every singular value and every pair. Removing only \(\mu_N
 
 ## 3. Actual isolated port and positive-density phases
 
+The convention can be checked directly from the [fixed model](fixed_map_path_model.md). Write `T_N(l,b)` for the modular carrier, and `S=(3,4;2,3)`. Multiplying its exact kernel against the carrier shows `M_N T_N(l,b)=T_N(S(l,b)) M_N`: both exponent differences from the unchanged kernel are
+\[
+ -lj/4+(3l/4+b)k-3l^2/8-lb/2
+\]
+in the matrix entry `(j,k)` (all divisions are modular). In the split ket variables `u=-l-ρb, v=(l-ρb)/(-2ρ)`, with `ρ²=2`, the change has determinant −1 and intertwines `S` with `(u,v)↦(λu,λ^{-1}v)`. The sign −1 is required: the ket displacement/modulation convention is
+\[
+ D(u,v)e_x=e_N(v(x+u/2))e_{x+u},
+\]
+whose product phase is the negative of the symplectic determinant of its two labels divided by two. Thus it has the same Weyl relations as the modular carrier after this change of coordinates. The two generators of the resulting Weyl system have order N; the modulation eigenvectors are cycled by the displacement, so their simple eigenbasis gives a unitary intertwiner with the displayed ket representation. Exact covariance and irreducibility then make the bare operator a scalar times the dilation by λ.
+
+Because `λ^5=1+41η+O(41²)`, with `η≡2 (mod 41)`, the order modulo `41^d` is exactly `5·41^{d-1}`. The unit-coordinate orbits at level n have length T and number 8. The nonunit annulus at valuation e≥1 has orbit length T/41^e, hence its bare eigenphase labels are multiples of 41; the origin is fixed. This is also the rank calculation in [TRACE-807, §2](physical_native_41_cayley_spectral_barriers.md), independent of the finite spectral-barrier inequalities proved there. In particular a primitive bare label selects only the eight unit-coordinate orbits.
+
 Use the maintained split diagonalization \(D_y f(x)=f(y^{-1}x)\), \(\lambda=3+2\sqrt2\) with root \(17\bmod41\), and \(\eta=p^{-1}\log(\lambda^5)\equiv2\bmod p\). For any bare \(r\equiv31\bmod41\) and \(j\equiv1\bmod41\), both phases are primitive; their eight-dimensional bare spaces consist only of the eight unit-coordinate dilation cycles. For a raw ket shift and modulation \((u,v)\), the primitive stationary polynomial is
 \[
  v x(x+u)+(j/\eta)x-ru/\eta=0\bmod41.
 \]
-This is the literal derivative of the native Weyl phase and principal Cartan logarithms. A simple root specifies its source and target Cartan cosets by \(x\) and \(x+u\bmod41\). Any higher stationary lift must project to a root of this polynomial. The exact mod-41 census: among **all** raw branches incident either to source coset \(1\) or target coset \(2\) (cosets indexed starting at 0, ordered by smallest positive representative), there is exactly one, at matrix port \((\mathrm{source}\ 1,\mathrm{target}\ 2)\). It has
+Here is the arithmetic derivative explicitly. A unit orbit coordinate x has exponent \(\ell(x)\bmod T\), so \(x=a\lambda^{\ell(x)}\) with its fixed representative a. At even \(n=2h\), replacing x by \(x+p^h z\) in the same coset changes \(\ell\) modulo T by
+\[
+ 5p^{h-1}z/\bigl(\eta x\bigr).
+\]
+Indeed the principal logarithm satisfies \(\log(1+p^hz/x)\equiv p^hz/x\pmod{p^{2h}}\); for every term of order d≥2, \(dh-v_p(d)\ge2h\). Division by \(\log(\lambda^5)=p\eta\), followed by multiplication by five, gives the exponent difference. Applying this to the two endpoints, the Weyl phase with coefficients of the orbital exponents \((r+j),-r\) has top-digit character
+\[
+ e_{p^h}\!\left(z\left[v+\frac{r+j}{\eta(x+u)}-\frac r{\eta x}\right]\right).
+\]
+After clearing the unit denominator \(x(x+u)\eta\), its zero derivative is exactly the displayed polynomial. A nonzero character on \(\mathbb Z/p^h\) sums to zero, including those with a nonunit slope. A simple root specifies its source and target Cartan cosets by \(x\) and \(x+u\bmod41\). Any higher stationary lift must project to a root of this polynomial. The exact mod-41 census: among **all** raw branches incident either to source coset \(1\) or target coset \(2\) (cosets indexed starting at 0, ordered by smallest positive representative), there is exactly one, at matrix port \((\mathrm{source}\ 1,\mathrm{target}\ 2)\). It has
 \[
  (u,v)\equiv(38,11),\quad (4000c, x,x+u,\mathrm{disc})=(6-8i,32,29,25).
 \]
@@ -57,12 +77,12 @@ Put \(n=2u\), so \(a/\pi=\alpha p^u\) with \(\alpha=\tau p/(400\cdot5\pi)\) irra
 \]
 Otherwise for all sufficiently large \(u\) take the nearest integer and centered errors \(e_u\) with \(|e_u|<\delta\). The difference \(e_{u+1}-p e_u\) is an integer of absolute value \(<1\). Hence \(e_{u+1}=p e_u\), so boundedness forces exact zero eventually, contradicting irrationality. No positive density of this subsequence is claimed or needed.
 
-Use the same root set \(r\equiv31\bmod p,\ 0\le r<T-L\) for every \(1\le j\le L,\ j\equiv1\bmod p\), avoiding any cyclic wrap. On the chosen subsequence \(\lvert\sin a\rvert\ge\sin(\pi\delta)>0\). Since \(|\cos a\cos\phi|\le|\cos a|\), the mean-value bound on arccos gives, uniformly in those shifts,
+For this preliminary pairing argument choose an integer L tending to infinity with L=o(√T). Use the same root set \(r\equiv31\bmod p,\ 0\le r<T-L\) for every \(1\le j\le L,\ j\equiv1\bmod p\), avoiding any cyclic wrap. On the chosen subsequence \(\lvert\sin a\rvert\ge\sin(\pi\delta)>0\). Since \(|\cos a\cos\phi|\le|\cos a|\), the mean-value bound on arccos gives, uniformly in those shifts,
 \[
  m\,|\Omega_j-\Omega_0|\le \frac{k\pi^2L^2}{2T\sin(\pi\delta)}=o(1),
  \qquad \Omega_0=\arccos(\cos a).
 \]
-Pair consecutive positive shifts in the residue progression, \(j\) and \(j+41\), using the identical root \(r\) and its isolated singular port in each pair. Since \(k\) and 41 are odd the two factors \((-1)^{kj}\) and \((-1)^{k(j+41)}\) are opposite. Their oscillatory pieces therefore cancel to \(o(1)\) after comparison to the **same** \(m\Omega_0\), without needing any distribution of \(m a\). The two terms sum to \(-4+o(1)\) before normalization, and are \(\le-3\) for all sufficiently large such \(n\). The actual unordered energy pairs are disjoint as *labels of summation*: \(r\) is the smaller index, \(j\) the positive difference, with no wrap. Different shifts from one root need not give orthogonal subspaces; this is irrelevant because we have already isolated exact trace coefficients pair by pair. Each pair's other sectors are nonpositive.
+Pair consecutive positive shifts in the residue progression, \(j\) and \(j+41\), using the identical root \(r\) and its isolated singular port in each pair. Since \(k\) and 41 are odd the two factors \((-1)^{kj}\) and \((-1)^{k(j+41)}\) are opposite. Their oscillatory pieces therefore cancel to \(o(1)\) after comparison to the **same** \(m\Omega_0\), without needing any distribution of \(m a\). The two terms sum to \(-4+o(1)\) before normalization, and are \(\le-3\) for all sufficiently large such \(n\). The actual unordered energy pairs are disjoint as *labels of summation*: \(r\) is the smaller index, \(j\) the positive difference, with no wrap. Different shifts from one root need not give orthogonal subspaces; this is irrelevant because we have already isolated exact trace coefficients pair by pair. Every other singular-block contribution within this switching-only sector is nonpositive.
 
 There are eventually at least \(L/(4p)\) disjoint consecutive shift pairs and \(T/(2p)\) roots in the chosen class. Hence their total contribution after division by \(N\) is at most \(-3LT/(8p^2N)=-3\cdot5\,L/(8p^3)\). The remaining physical Taylor classes include all bare words, paths containing any within-energy insertion, and switching-only paths visiting at least three bare energies. Their collective real sum must be at least \(3\cdot5\,L/(8p^3)-1\), since the real normalized full phase-unwound unitary trace is bounded by 1. This identifies a quantitatively nonperturbative cancellation requirement; it does not determine the full trace.
 
@@ -108,7 +128,7 @@ They have residues 15 and 19 mod41, so both phase blocks are primitive eight-dim
 \]
 For the **same pair**, the switching-only trace sector (suppress the within-level \(A\) blocks and subtract bare as in the actual all-order selection) has Real in \((-.019808,-.019807)\). Thus within-level terms change the actual contextual real contribution by more than .166707 in this unnormalized 16-dimensional pair. In particular full pair nonpositivity is false even with exact original phases and literal \(\tau\). Since the normalized gain here is only \(O(1/N)\), it establishes no positive-density gain and no order-\(N\) total.
 
-## 1. Exact native 16-dimensional certificate
+### 6.1. Exact native 16-dimensional certificate
 
 All source and target phases in the three matrices are primitive. Write the physical split Weyl displacement/modulation as \((u,v)\), both units at \(p=41\). At precision \(p^{33}\), choose a spatial anchor \(x\) modulo \(p^{17}\) and write the remaining points \(x+p^{17}z\), \(z\bmod p^{16}\). On every unit residue the Weyl and Cartan-log phases are exactly linear in these top digits because order two and higher have valuation at least \(34\). The entire top-digit contribution is therefore zero unless
 \[

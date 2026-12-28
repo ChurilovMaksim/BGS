@@ -304,6 +304,27 @@ REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
     'verify_neumann_elementary_abelian_deck_circuit',
     'verify_neumann_fixed_laplace_rate_obstruction',
     'verify_neumann_fixed_laplace_smooth_independent',
+    # Ninth bounded review tranche (native finite pair, trace and window controls).
+    'replay_native_41_all_order_two_energy_switching',
+    'replay_native_41_multiport_two_rail_prefix',
+    'replay_native_41_n33_T22_pairable_reduction',
+    'replay_native_41_n33_two_energy_onsite_sign',
+    'replay_native_inverse_literal_three',
+    'replay_native_deck_rare_packet_guard',
+    'replay_native_open_weyl_cone',
+    'replay_native_physical_plateau_comoving_blocks',
+    'replay_native_physical_plateau_open_matched',
+    'replay_native_physical_plateau_signed_transport',
+    'replay_native_relative_plateau_excess',
+    'replay_native_reverse_crossover_matrix',
+    'replay_native_split_orbit_meanvalue_coefficients',
+    'replay_native_split_orbit_rational_carriers',
+    'replay_native_uncentered_deck_aperture_exact',
+    'replay_native_weak_kick_signed_gauss',
+    'replay_rare_scalar_cartan',
+    'verify_affine_squeezed_packets',
+    'verify_native_arithmetic_conditioning',
+    'verify_neumann_dyadic_sublattice_intersection',
 })
 
 

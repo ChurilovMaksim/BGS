@@ -1,0 +1,39 @@
+{
+  "baseline": "8e2c7f8ef1e021b3dfdb912319690ffcb94857c8",
+  "public": "e256e90a7e7f51636e4241f674b94662fb00de6b",
+  "tree": "d45426055b8d6d7c1283a7c2cb579efda2540fb5",
+  "claim": {
+    "id": "BGS-TRACE-814",
+    "title": "Linear divergence of the original all-order two-energy switching sector at the literal 41-adic rare clocks",
+    "state": "proved",
+    "ledger_status": "SCOPED ANALYTIC PROOF WITH INDEPENDENT REVIEW AND EXACT FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+    "source": "mathematics/fixed-map/physical_native_41_all_order_two_energy_switching.md",
+    "dependencies": [
+      "BGS-TRACE-786"
+    ],
+    "external_dependencies": [],
+    "evidence": [
+      "evidence/research/20261217_native_41_two_energy_switching/README.md",
+      "record/audits/legacy_batch51_20261227/trace809815.md",
+      "evidence/executions/20261227/legacy_batch51/replay_legacy_trace809815_independent.txt"
+    ],
+    "verifiers": [
+      "computations/verification/replay_native_41_all_order_two_energy_switching.py",
+      "computations/verification/replay_native_41_n33_two_energy_onsite_sign.py",
+      "computations/verification/replay_legacy_trace809815_independent.py"
+    ],
+    "formalization": [],
+    "manuscript": [],
+    "boundary": "At N=41^n, literal fixed tau=10^-80 and zero character, at each fixed positive odd rare multiplier m=kT with T=5*41^(n-1), the exact all-order sector visiting precisely two bare levels and switching at each individual kick insertion is real and nonpositive. Along an infinite even-n subsequence the subtotal is at most -75N/(8*41^4)+O_k(sqrt(N)) after normalization. A separate exact original N=41^33, k=13 fixture has positive real all-onsite two-level Mobius contribution on one specified pair and negative switching-only contribution on that pair. Neither an aggregate onsite compensation nor a complete trace or BGS limit is determined. Independent 2026-12-27 review: Actual selected all-order two-energy switching sector negative subsequence and local sign reversal, not total."
+  },
+  "source_sha256": {
+    "computations/verification/positive_time_spike.py": "293220a90f59acb8e004c23834720b72fea2e417ac6b5eacfffea2fce7b94e35",
+    "computations/verification/replay_legacy_trace809815_independent.py": "d336225d415945b9d083def27375b59085ef9d998eb1d577d1efa125999d32a3",
+    "computations/verification/replay_native_41_all_order_two_energy_switching.py": "c79f2ada0fce19bf92ee5d04a520be13d75b4a600138889079aea44cc9e205a4",
+    "computations/verification/replay_native_41_n33_two_energy_onsite_sign.py": "4d11e8ce4026a2912630bb252fca555b82e67357b41361db5af78887892ca2c8",
+    "mathematics/fixed-map/physical_native_41_all_order_two_energy_switching.md": "6227035716e284cdc659c49f3e56a957a7f6bcedbf0aade9b14e487263fa8969",
+    "mathematics/fixed-map/physical_native_41_n33_common_diagonal_certificate.md": "db1996024d0fe7b2e85a3b28de5ccda7b499354b08fef5507ae9b05aed1b9942",
+    "mathematics/fixed-map/physical_native_41power_two_clock_weights.md": "26bb793343e876d0a85a98e013316f2ded0b726ad572212023a31690db358af0",
+    "record/claims.json": "2f4b173aa3136721c2a21f47a48a11403977dd08f9cf122cb826bfff06299a4a"
+  }
+}
