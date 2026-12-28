@@ -1,0 +1,36 @@
+{
+  "schema": "bgs-2061-corrected-manual-authoritative-build-receipt-v1",
+  "head": "72e76a20fd6758cd05de761f364ec53ac956aad1",
+  "tree": "e61918912d7fea8f86218aba592a85e21416d8da",
+  "parent": "ffe750ea45f3621fabc4cb3af6bef314fde43698",
+  "current_main": "9c7c54a43b251887029d496f8463efc62351fb90",
+  "scope": "Same authoritative pdfLaTeX commands and final warning gate in three direct local passes; local timeout omitted because missing package index slower; full hosted CI still required. No gate or timeout code changed. Exact 133 TeX input hashes before/after unchanged, original failed #616 alignment correction only formula environment. Scoped registry and fresh scientific checks 1998/139.",
+  "passes": [
+    {
+      "pass": 1,
+      "exit": 0,
+      "pages": 4132,
+      "pdf_bytes": 24079948,
+      "log_sha256": "34f6a984e2bc99ecb3113d1c2c8bba84c3a5f749590cca7efc5de21df08dc090"
+    },
+    {
+      "pass": 2,
+      "exit": 0,
+      "pages": 4154,
+      "pdf_bytes": 24335941,
+      "log_sha256": "b25681b65fd0f8931478ac32c9cfab1eb0bad905666fb476d467e2ab71d35044"
+    },
+    {
+      "pass": 3,
+      "exit": 0,
+      "pages": 4154,
+      "pdf_bytes": 24335947,
+      "log_sha256": "59d5a3b92cb96bdf42d9e4ac678c57cee2dc8bf221dabb2b8b0ed7d4e546ca6a"
+    }
+  ],
+  "forbidden_warnings": [],
+  "all_TeX_input_sha256_manifest": "0314d6f862c2dcfb9d55ddb8531436bc517e3716b0e1c6964364f3a1c68dc167",
+  "pdf_sha256": "9c11f69e7f0a31dd96ecebce5d52f0ed884dec4cf90f516edaaaebc8053cbb84",
+  "final_log_sha256": "e44653a31e6b14a07438404674fe75500c5189c8c8a2dadddeb30313be65ca5c",
+  "scoped_gates_log_sha256": "5869bb2eddb06a2eae882f1723b5a89dd3ea6ec2d50a3252ae40111c6b867ec3"
+}
