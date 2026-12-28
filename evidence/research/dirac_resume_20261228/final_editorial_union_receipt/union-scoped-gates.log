@@ -1,0 +1,170 @@
+scientific-registry-audit: OK (1997 claims, 139 external dependencies)
+PASS check_canonical_identity
+PASS check_required
+PASS check_retired_julia
+PASS check_archive_contract
+PASS check_manuscript_surface
+PASS check_workflows
+PASS check_maintenance_surface
+PASS check_cpp_coverage
+PASS check_lean_coverage
+PASS check_bilingual_readmes
+PASS check_active_markdown_links
+PASS repository_audit
+Maintained-text C0/UTF-8 audit passed (binary/evidence/archive/papers excluded).
+bibliographic-metadata-audit: 1253 mutation tests passed
+bibliographic-metadata-audit: OK: 139 cached identities match; application coverage={'verified_application_scoped': 41, 'verified_conditional_translation': 3, 'verified_application': 3, 'verified_application_scoped_historical_unregistered': 1, 'verified_application_via_alternate_source_exact_locator_unverified': 1, 'verified_qualitative_translation': 1, 'verified_algebraic_time_application': 1, 'verified_repaired_effective_gap_application': 1, 'verified_reference_translation': 1, 'verified_degree_hypothesis_only': 1, 'verified_finite_kernel_translation': 1, 'verified_spatial_ergodicity_application': 1, 'verified_source_application_scoped': 7, 'verified_attribution_or_law_identification': 4, 'verified_application_scoped_local_box': 1, 'verified_imported_coherent_projector_and_boundary_application': 1, 'verified_imported_generalized_emi_body_application': 1, 'scoped-reviewed-input-or-prior-formula': 7, 'scoped-review-carried-forward': 6, 'primary-source-hypotheses-checked': 6, 'verified_application_reviewed_in_note': 2, 'verified_application_scoped_primary_author_version': 1, 'verified_application_scoped_alternative_original': 1, 'verified_application_with_supplementary_primary_theorem': 1, 'author_and_referee_checked_application': 4, 'verification_pending_in_project': 1, 'scoped_application_checked': 39, 'verified_application_via_registered_alternative': 1}
+NON-CLAIM: metadata agreement and locator hits do not establish theorem applicability.
+{
+  "status": "passed",
+  "immutable_copies": 92,
+  "prepared_copies": 85,
+  "ward_sealed_files": 7,
+  "reviewed_input_pins": 50,
+  "scoped_cards": 6,
+  "new_theorem_ids": 5,
+  "historical_prior_claims": 96,
+  "unchanged_prior_claims": 3,
+  "explicitly_amended_prior_claims": 93,
+  "wrapper_links": 36,
+  "replay_tasks": 8,
+  "bounded_domains": 6,
+  "private_XML_extracts": 0,
+  "unavailable_Ward_archive_replayed": false,
+  "scope": "Mapping, bytes, status and links; not proof audit or aggregate suite."
+}
+{
+  "status": "passed",
+  "new_theorem_ids": 2,
+  "immutable_Wave3_rows": 42,
+  "right_receipt_files": 31,
+  "convex_receipt_files": 9,
+  "earlier_claims_preserved": 101,
+  "wrapper_links": 6,
+  "right_frame_controls": 72,
+  "separated_controls": 227,
+  "exact_convex_controls": 1486,
+  "independent_floating_controls": 8708,
+  "Wave2_section_unchanged": true,
+  "unavailable_author222_replayed": false,
+  "scope": "Byte/lineage/scope/link checks; no additional proof audit or aggregate build."
+}
+frozen-packets: OK (39 packet directories, 368 registered files, all byte-identical and exempt)
+compile-check: OK (SyntaxWarning is an error outside 368 exempt frozen packet files)
+{
+  "root": "manuscript/BGS_unified.tex",
+  "input_files": 125,
+  "visited_files": 126,
+  "cited_keys": 82,
+  "bibliography_keys": 115,
+  "labels": 4724,
+  "references": 1812,
+  "unresolved_labels": [],
+  "duplicate_labels": [],
+  "errors": []
+}
+bibliography-render: OK
+claim-registry-render: OK
+errata-render: OK
+Research navigation views synchronized
+status-render: OK
+results-render: OK
+appendix-a: OK
+manuscript-scope: OK (1997 claims)
+RUN test_lean_registry_links.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.004s
+
+OK
+RUN test_legacy_audit_snapshots.py
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.007s
+
+OK
+RUN test_external_epoch_preservation.py
+..............
+----------------------------------------------------------------------
+Ran 14 tests in 0.485s
+
+OK
+RUN test_manuscript_part_navigation.py
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+RUN test_manuscript_pdf_parts.py
+...............
+----------------------------------------------------------------------
+Ran 15 tests in 0.835s
+
+OK
+RUN test_manuscript_publication_lock.py
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.030s
+
+OK
+RUN test_nonproved_dependencies.py
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+OK
+RUN test_partial_audit_dependencies.py
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+OK
+RUN test_registry_paths.py
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+OK
+RUN test_reviewed_root_workspace_coverage.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 5.442s
+
+OK
+RUN test_tex_source_graph.py
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.012s
+
+OK
+RUN test_workspace_output_artifacts.py
+....
+----------------------------------------------------------------------
+Ran 4 tests in 2.050s
+
+OK
+RUN test_workspace_sources.py
+............
+----------------------------------------------------------------------
+Ran 12 tests in 1.271s
+
+OK
+RUN test_legacy_receipt_replay_selectors.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.004s
+
+OK
+RUN test_curated_legacy_light.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 1.737s
+
+OK
+RUN test_native_uncharged_two_cycle_cue.py
+...
+----------------------------------------------------------------------
+Ran 3 tests in 22.971s
+
+OK
+EXACT EDITORIAL + RESEARCH UNION SCOPED GATES PASS
