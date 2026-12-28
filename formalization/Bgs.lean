@@ -1173,3 +1173,6 @@ import Bgs.NearFullCompatibleScalarLadderFinite
 import Bgs.NativeBalancedHolonomySparseExpansionFinite
 import Bgs.NativeGeneralSmallBandlimitedHyperbolicDesignsFinite
 import Bgs.NativePositivePairProjectiveAnchorFinite
+
+import Bgs.FourLegHighRankCountermodelsFinite
+import Bgs.NativeGeometricCodeTwoPositiveFinite

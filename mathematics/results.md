@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+On actual compatible codes of almost full exponential entropy, factored per-coordinate phases have arbitrary inverse-power signed two-positive return suppression, whereas arbitrary joint phases have a separate fixed inverse-power operator bound furnished by two-sided purity. Neither estimate evaluates the single all-zero return. A distinct nonnative comparison shows these families of tests alone cannot rule out high-rank balanced invariants. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 All odd quantum dimensions and an open, data-dependent ball of perturbations of each fixed positive-expanding theta-compatible hyperbolic cat admit near-critical complete first-moment holonomy designs. The zero-potential benchmark is included. This is a generalization of the holonomy method, not an unmarked spectral limit. In the literal nonzero physical model a uniform two-positive-leg projective gap and polynomial-rank balanced small-set expansion are separate consequences, not a full balanced two-design. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Actual chronological holonomies form injective compatible codes of nearly full exponential entropy with accurate first-moment designs even after a later suffix is fixed. Separately, sharp and tapered actual winding observables obey local growing-order relative moment and tilted-tail bounds. The sharp law also holds with calibrated second energy on a true compatible code of nearly full exponential entropy. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
@@ -1275,7 +1277,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2063 registered claims: 1992 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2065 registered claims: 1994 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1442,7 +1444,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1953 claims)
+### TRACE family (1955 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3399,5 +3401,7 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2124` | **PROVED** | Sharp and tapered growing scalar moments of actual windings and compatible returns |
 | `BGS-TRACE-2125` | **PROVED** | Near-critical first-moment holonomy designs for an open class of small band-limited hyperbolic torus perturbations |
 | `BGS-TRACE-2126` | **PROVED** | Phase-uniform two-positive holonomy contraction and polynomial-rank balanced expansion at the literal coupling |
+| `BGS-TRACE-2127` | **PROVED** | Signed two-positive return dephasing on actual compatible winding codes at one or two clocks |
+| `BGS-TRACE-2128` | **PROVED** | High-rank balanced invariants in nonnative product-Haar and ordinary-Weyl countermodels |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

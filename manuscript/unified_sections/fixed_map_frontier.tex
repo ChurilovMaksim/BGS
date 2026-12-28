@@ -137940,3 +137940,187 @@ Let \(u_N=o(1)\) simultaneously bound the fixed-square trace and product errors 
 \textbf{Power of the graph tube.} One can take the exponent in \texttt{d9a99265} (4) at least \(c_{\mathrm{code}}\tau^2/(1+\log(1/\tau))\). Here \(c_{\mathrm{code}}>0\) depends on the uniform cylinder approximation, positive relative mixing and expansion constants of the actual fixed Gibbs code; no uniformity over unproved perturbation families is asserted. Indeed run that proof with coefficients \(D_k/\tau\). These coefficients are bounded by 220 (\(D_0=0\)), while the separation of the two means is at least \(\tau/3000^2\). Take an approximation cylinder radius h such that its fixed character error \(C e^{-ch}\) is \(\le c_0\tau\), then exponential test parameter \(u=c_1\tau\) with an absolute sufficiently small constant (finite \(|Q_{32}|\) and range bound). The gap g need only make \(C'e^{-c'g}\le c_2\tau^2\). With positive code constants this gives \(p=2h+g+2\le C_{\rm code}(1+\log(1/\tau))\) and tail \(C\exp[-c_3\tau^2 T/p]\). The spatial comparison requires sufficiently small r so \(C\lambda^T r\ll\tau\); extending the prefactor to larger r does not alter the exponent. The finite-grid and polynomial-rank conclusions retain their own stated onsets. These constants do not imply any numerical asymptotic on currently feasible dimensions or a form factor estimate.
 
 \endgroup
+% Complete frozen direct physical-source notes; membership in the registered claim is scoped in its signed evidence.
+\clearpage
+\begingroup
+\setlength{\emergencystretch}{5em}\sloppy
+\noindent The first two notes concern signed two-positive return moments on actual compatible winding codes; the last note gives a nonphysical counterexample to a proposed inference about balanced four-leg modes. None determines the single distinguished unmarked return.\par
+
+% BGS-TRACE-2127 source SHA256: ae93b1c76d04ccb4203d288151dc1ecf0e6f5a41139b8189a35927809cdd1cdf
+\noindent\textbf{BGS-TRACE-2127.} \BgsSource{mathematics/fixed-map/native_geometric_code_same_positive_signed_trace_dephasing.md}{Maintained source.}\par
+% Full mathematical source native_geometric_code_same_positive_signed_trace_dephasing.md; SHA-256 ae93b1c76d04ccb4203d288151dc1ecf0e6f5a41139b8189a35927809cdd1cdf
+\begingroup\raggedright
+\subsection*{Complete same-positive signed trace dephasing on actual almost-full-entropy compatible winding codes}
+
+Use the original $N=41^n$, literal fixed $\tau=10^{-80}$, zero-characteristic native unitary $U$, dual $B$, $H=\log\lambda$. The actual loop $W_l$ and actual ordered return $V_{\xi,m}$ use the common physical gauge. The inputs are exact projective two-positive holonomy gap \texttt{62398fef\allowbreak{}975ca3dc\allowbreak{}28247743\allowbreak{}51bfc254\allowbreak{}33635557\allowbreak{}aa30af4e\allowbreak{}4660c80b\allowbreak{}cc3d3d9c} and the exact chronological geometric code and conditional prefix construction \texttt{1d143f1f\allowbreak{}149823af\allowbreak{}39a39b68\allowbreak{}b18d1be7\allowbreak{}0621e918\allowbreak{}ec65875c\allowbreak{}641c0127\allowbreak{}bfd50ceb} and \texttt{a1ee16f7} (source \texttt{native\_\allowbreak{}geometric\_\allowbreak{}multipulse\_\allowbreak{}prefix\_\allowbreak{}conditional\_\allowbreak{}full\_\allowbreak{}design.md}). The result is a signed \textbf{same-positive} operator and scalar moment theorem on a subset of actual compatible twists, not a balanced degree-two Haar law.
+
+Fix $0<a<b<\infty$ and $D>0$. Choose one or two integer clocks $m_j$ in $[aN,bN]$, put $m_{\min}=\min m_j$, and in the one-clock case take both clocks equal. Take $R=\lfloor b_*N^{1+10^{-62}}\rfloor$ with the full ordinary winding box $Q_R$ and the fixed finite $b_*$ of \texttt{62398fef}. There exists an explicit common code of independent uniform integer pulse labels with cardinality $M$ satisfying
+\[
+ \log M=H m_{\min}-O_D\bigl(m_{\min}\log\log N/\log N+\log^2 N\bigr).
+\]
+At each of the chosen clocks the map from the complete code into the actual finite compatible twist group is injective and contains the zero twist. Conditional on \textbf{any fixed suffix} of its integer labels, its first $k=O_D(\log N)$ free labels have this property. Let $a_i(k_i)$ be arbitrary complex numbers $|a_i|\le1$, allowed to depend on the fixed suffix. In the actual common zero-fibre charts of the middle twists define
+\[
+ C=\mathbb E_{\mathrm{prefix}}\left[\left(\prod_{i\le k}a_i(k_i)\right)\widehat V_{\xi_1,m_1}\otimes\widehat V_{\xi_2,m_2}\right]
+\]
+where $\widehat V=T_\xi^*V_{\xi,m}T_\xi$. Then
+\[
+                         \|C\|_{\mathrm{op}}=O_D(N^{-D}).              \tag{1}
+\]
+The phase weights may be completely arbitrary in each free index, but must factor by free coordinate. There is no claim for arbitrary joint phases of all free indices. In particular with one clock, letting $a_i=1$, the \textbf{actual complex} scalar average of $(\operatorname{Tr}V_{\xi,m})^2$ and also that of $\operatorname{Tr}(V_{\xi,m}^2)$ are $O_D(N^{-D})$, after requesting a correspondingly larger power in (1). For two clocks the actual cross product $\operatorname{Tr}V_{\xi_1,m_1}\operatorname{Tr}V_{\xi_2,m_2}$ has the same bound. The two labels come from the same common tuple, not independent draws of returns. More generally the same operator bound controls every fixed bounded terminal mark in $\mathcal H_N\otimes\mathcal H_N$, with its appropriate trace-rank factor; the single selected no-pulse member remains unevaluated.
+
+\subsubsection*{1. Code and prefix margins}
+
+Use the exact ordinary geometric chronology of \texttt{1d143f1f}. Let $\delta>0$ be the fixed phase-uniform deficit at $Q_R$ from \texttt{62398fef}, where both signs are positive:
+\[
+ \left\|\mathbb E_{l\in Q_R}a(l)W_l\otimes W_l\right\|\le1-\delta,
+ \qquad \text{for every } |a(l)|\le1.
+\]
+Set $D_0=D+4$ and choose
+\[
+ k=\left\lceil\frac{(D_0+2)\log N}{-\log(1-\delta)}\right\rceil.
+\]
+Choose ordinary gaps $g_0=\lceil 2\log_\lambda R+10\log_\lambda\log(2N)+C_0\rceil$ and \textbf{first $k$} gaps
+\[
+ g_*=\left\lceil 2\log_\lambda R+(2D_0+10)\log_\lambda(2N)+C_0\right\rceil.
+\]
+Choose end guard $G=\lceil 2\log_\lambda R+(2D_0+10)\log_\lambda(2N)+C_1\rceil$. The constants $C_0,C_1$ may increase to meet the exact integer-lattice separation and finite holonomy conditions in \texttt{1d143f1f}. The largest fitting $s\ge k+1$ pulses in the $m_{\min}$ clock, with actual integer dates $t_i$ and gap and guard as stated, has $s\sim m_{\min}/(2\log_\lambda R)$. A common positive shift of these dates is harmless: the true loops obey $W_{B^j l}=\operatorname{Ad}(U^j)W_l$, and common midpoint balancing by $j_0=\lfloor(t_1+t_s)/2\rfloor$ removes that shift exactly. We take it sufficiently large ($O_D(\log N)$ suffices) to make final total stable chart correction $O_D(N^{-D_0})$. The common balanced winding is $L_b=B^{-j_0}\sum_i B^{t_i}k_i$.
+
+The independent code construction of \texttt{1d143f1f} bounds the component product of each nonzero integer difference below and uses the last nonzero unstable difference to dominate earlier ones. This holds for our larger prefix gaps and all choices; injection into the finite compatible period lattice follows from $|L_b-L'_b|<c\lambda^{m_{\min}/2}$ and the true shortest period-lattice bound. It also holds for every $m_j\ge m_{\min}$. Every tuple produces $\xi_j=B^{\lfloor m_j/2\rfloor}[-(B^{m_j}-I)^{-1}L_b]$ in a small real chart. Its finite/infinite loop error is $O_D(N^{-D_0})$ by the end guard at $m_{\min}$ and the same uniform bounds at the larger clock. Thus the compatible code has exactly $M=(2R+1)^{2s}$, with entropy as stated, since ordinary gaps have $g_0 H=2\log R+O(\log\log N)$, the total widened excess is $k(g_*-g_0)=O_D(\log^2 N)$, and end guard/rounding cost $O(\log N)$.
+
+\subsubsection*{2. Conditional first $k$ same-positive pulses}
+
+By exact descending physical unstable chronology, the normalized product representation of $W_L$ has ordered earlier dates on its LEFT, with actual first $k$ factors $P_i$ depending only on their own and later chosen labels. Upon fixing the later suffix its complete normalized suffix product $P_{k+1}\cdots P_s$ is a \textbf{fixed} unitary. No approximation of its ordinary-gap factors is made. For $i\le k$, formula (7) of \texttt{1d143f1f} gives uniform
+\[
+ \|P_i-U^{t_i}W_{k_i}U^{-t_i}\|\le C R^2(1+g_*)\lambda^{-g_*}.
+\]
+Hence replacing only these first $k$ factors incurs $O(kR^2(1+g_*)\lambda^{-g_*})=O_D(N^{-D_0})$ op error, and the final total stable correction has already been made uniformly this small by common date shift. This is a true physical product approximation only for the widened prefix, not independent factorization of the entire actual compatible code.
+
+The finite midpoint identity at each clock, in its genuine chart, is
+\[
+ \widehat V_{\xi_j,m_j}=U^{\lfloor m_j/2\rfloor}W_{L_b,m_j}U^{m_j}U^{-\lfloor m_j/2\rfloor}.
+\]
+Replacing finite $W_{L_b,m_j}$ by $W_L$ costs $O_D(N^{-D_0})$ with fixed left/right factors incorporating the common balancing conjugation. Thus the two-positive tensor product of these \textbf{charted} actual returns differs in operator norm by $O_D(N^{-D_0})$ from fixed unitary factors times
+\[
+ \left[\prod_{i\le k}(U^{t_i}W_{k_i}U^{-t_i})^{\otimes2}\right]
+\]
+times the fixed exact suffix in two-positive tensor representation. The elementary tensor inequality for unitary factors is $\|X\otimes X'-Y\otimes Y'\|\le\|X-Y\|+\|X'-Y'\|$; no dimension factor enters, even at two unequal clocks.
+
+Conditional prefix labels are exactly independent uniform in $Q_R$. The factorized coefficient $\prod_i a_i(k_i)$ permits taking the expectation of the approximate product as the ordered product of $k$ mean operators. Each is a fixed unitary conjugate of
+\[
+ \mathbb E_{l\in Q_R}a_i(l)W_l\otimes W_l,
+\]
+whose norm is $\le1-\delta$ by the actual gap. Fixed suffix and exterior unitary factors have norm one in two-positive space. Total expectation norm is therefore $\le(1-\delta)^k+O_D(N^{-D_0})=O_D(N^{-D_0})$. If choosing $a_i$ depending on the fixed suffix, this argument holds unchanged for each conditional distribution. No multiplication of contractions for jointly arbitrary phase choices depending on all free coordinates is asserted.
+
+This proves (1) with slack. For same-clock scalar averages use exact trace identities $\operatorname{Tr}(V\otimes V)=(\operatorname{Tr}V)^2$ and $\operatorname{Tr}(\mathrm{Swap}(V\otimes V))=\operatorname{Tr}(V^2)$, both invariant under simultaneous actual chart conjugation; for unequal clocks simply $\operatorname{Tr}(V_1\otimes V_2)=\operatorname{Tr}V_1\operatorname{Tr}V_2$. Ordinary traces cost at most $N^2$ in the operator estimate and that price is paid by $D_0$.
+
+This is a genuine transfer of a fixed two-positive projective norm gap to signed physical return moments on almost-full-entropy compatible codes. It does not evaluate positive radial moments $|\operatorname{Tr}V|^{2r}$, balanced two-copy Haar statistics, or the actual canonical pin at $\xi=0$. In particular it remains consistent with the elementary lower bound from inverse-atom tests for uniform balanced scalar moments. No phase depending jointly on all $k$ free choices is inserted implicitly in (1).
+\par\endgroup
+
+% BGS-TRACE-2127 source SHA256: 15909bbde6b44355f5d46ce8454732fd4f67a07c9ca48fa7a8e7e4ce27cddc0d
+\noindent\textbf{BGS-TRACE-2127.} \BgsSource{mathematics/fixed-map/native_geometric_code_joint_phase_two_positive_two_sided_purity_dephasing.md}{Maintained source.}\par
+% Full mathematical source native_geometric_code_joint_phase_two_positive_two_sided_purity_dephasing.md; SHA-256 15909bbde6b44355f5d46ce8454732fd4f67a07c9ca48fa7a8e7e4ce27cddc0d
+\begingroup\raggedright
+\subsection*{Arbitrary joint-phase two-positive suppression by two-sided purity on actual near-full compatible codes}
+
+Use the original literal physical map, $N=41^n$, $\tau=10^{-80}$, true full-box winding loops $W_l(0)$, $R=\lfloor b_*N^{1+10^{-62}}\rfloor$. The exact balanced four-leg polynomial-rank small-set expansion input is \texttt{d9a99265\allowbreak{}c65c8013\allowbreak{}7c633c1c\allowbreak{}1e861afb\allowbreak{}5c4a51cd\allowbreak{}4b4ad16d\allowbreak{}7e784b28\allowbreak{}ed1dce61} (\texttt{coherent/\allowbreak{}native\_\allowbreak{}balanced\_\allowbreak{}holonomy\_\allowbreak{}polynomial\_\allowbreak{}rank\_\allowbreak{}small\_\allowbreak{}set\_\allowbreak{}expansion.md}), (1). The actual geometric prefix and signed two-positive code premises are \texttt{1d143f1f}, \texttt{a1ee16f7}, and \texttt{ae93b1c7\allowbreak{}6d04ccb4\allowbreak{}203d2881\allowbreak{}51dc1ecf\allowbreak{}0e6f5a41\allowbreak{}139b8189\allowbreak{}a3592780\allowbreak{}9cdd1cdf}. This companion retains a polynomial deficit even with a completely arbitrary joint phase, not just factorized phases.
+
+Put $\mathcal H_{\mathrm{pair}}=\mathcal H_N\otimes\mathcal H_N$, $V_l=W_l\otimes W_l$ and $\Psi(A)=\mathbb E_l V_l A V_l^*$. From \texttt{d9a99265}, there exist fixed $a,\eta>0$ such that for every sufficiently large tower level, any equal-rank projections $P,P'$ on $\mathcal H_{\mathrm{pair}}$ with rank $d\le D_N=\lfloor N^a\rfloor$ satisfy $\operatorname{Tr}(P'\Psi(P))\le(1-\eta)d$. This is the actual full-box channel, and no global balanced rank-$N^2$ gap is assumed.
+
+\textbf{Claim.} There exist $c,C>0$ such that any product of $k\ge C\log N$ independent true full-box two-positive pulses, with arbitrary fixed intervening two-positive unitary operators, has for all unit input/output vectors $x,y$ on $\mathcal H_{\mathrm{pair}}$
+\[
+ \mathbb E|\langle y,V_{\mathrm{product}}x\rangle|^2\le C D_N^{-1}.       \tag{1}
+\]
+Consequently for any arbitrary joint coefficient $A(l_1,\ldots,l_k)$ of modulus at most one (allowed to be chosen after all indices are known),
+\[
+ \|\mathbb E A V_{\mathrm{product}}\|_{\mathrm{op}}\le C D_N^{-1/2}.
+\]
+
+The same joint coefficient assertion holds for conditional prefix averaging of the actual two charted compatible returns of \texttt{ae93b1c7}, at one or two arbitrary clocks $m_1,m_2$ in fixed $[a_0N,b_0N]$, with the same code entropy bound $Hm_{\min}-O(m_{\min}\log\log N/\log N+\log^2 N)$. Its first $k=O(\log N)$ gaps and end guard are widened by $O(\log N)$ with a large fixed margin. For each fixed suffix and ALL joint $|A|\le1$ on the free prefix indices,
+\[
+ \left\|\mathbb E_{\mathrm{prefix}}A(\widehat V_{\xi_1,m_1}\otimes\widehat V_{\xi_2,m_2})\right\|_{\mathrm{op}}=O(N^{-a/2}).       \tag{2}
+\]
+In particular this is a genuine small \textbf{joint-phase} signed matrix moment on actual compatible turns. Taking ordinary scalar traces costs $N^2$; (2) is not an $O(1)$ bound on the unnormalized arbitrary-phase scalar. The much stronger arbitrary inverse powers for factorized phases remain the separate \texttt{ae93b1c7} result; no replacement of those phases by jointly chosen ones in its product proof is made.
+
+\subsubsection*{1. Small-set expansion and two-sided pure-density mixing after logarithmically many independent pulses}
+
+Work in \textbf{unnormalized} Hilbert--Schmidt norm. Let $A$ be any PSD trace-one density on $\mathcal H_{\mathrm{pair}}$ and $B=\Psi(A)$, also PSD trace one. Take separate orthonormal eigenbases with eigenvalues $u_i,v_j\ge0$. Set $p_{ij}=\mathbb E_l|\langle e'_j,V_l e_i\rangle|^2$. It is bistochastic by actual unitarity, and the exact nonnegative energy identity is
+\[
+ \begin{aligned}
+ E&:=\sum_{ij}p_{ij}(u_i-v_j)^2\\
+  &=\operatorname{Tr}A^2+\operatorname{Tr}B^2-2\operatorname{Tr}(B\Psi(A))
+   =\|A\|_{\mathrm{HS}}^2-\|B\|_{\mathrm{HS}}^2.
+ \end{aligned}                                                    \tag{3}
+\]
+For any row/column index sets $I,J$ of sizes $h,k\le D_N$, their mutual flow is at most $\min(h,k,(1-\eta)\max(h,k))$: enlarge the smaller exact spectral subspace to the larger rank and use the equal-rank input. Here if $I$ or $J$ empty the same assertion is immediate. Therefore their crossing flow is
+\[
+ h+k-2\sum_{i\in I,j\in J}p_{ij}\ge(\eta/2)(h+k).
+\]
+This follows for $h\le k$ by considering $h\le(1-\eta)k$ or $h>(1-\eta)k$ separately; the stronger $\eta(h+k)/(2-\eta)$ lower at the crossover is harmless.
+
+The trace-one property (not just HS normalization) allows the lower truncation level $t_0=1/(D_N+1)$. Put $x_i=(u_i-t_0)_+$, $y_j=(v_j-t_0)_+$. At most $D_N$ indices on either side are strictly positive. Integrating the crossing bound over the level sets of $x_i^2$ and $y_j^2$ (finite coarea identity) gives, with $T=\sum_i x_i^2+\sum_j y_j^2$,
+\[
+ \begin{aligned}
+ (\eta/2)T&\le\sum_{ij}p_{ij}|x_i^2-y_j^2|\\
+ &\le\left[\sum_{ij}p_{ij}(u_i-v_j)^2\right]^{1/2}[2T]^{1/2}.
+ \end{aligned}
+\]
+The second step is Cauchy, using $|x_i-y_j|\le|u_i-v_j|$ and the bistochastic row/column sums. If $T=0$ no division is needed; otherwise $E\ge\eta^2T/8$. Since for every $u\ge0$, $(u-t_0)_+^2\ge u^2-2t_0 u$ and $\operatorname{Tr}A=1$, we have
+\[
+ E\ge c\bigl(\|A\|_{\mathrm{HS}}^2-2/(D_N+1)\bigr),\qquad c=\eta^2/8.
+\]
+Therefore
+\[
+ \|\Psi(A)\|_{\mathrm{HS}}^2\le(1-c)\|A\|_{\mathrm{HS}}^2+2c/(D_N+1).      \tag{4}
+\]
+This inequality applies to \textbf{every} trace-one positive matrix, not just an artificially rank-bounded intermediate. Fixed unitary conjugations preserve trace and HS norm. The same (4) holds for the adjoint channel $\Psi^*$: its equal-rank projection expansion is identical because $\operatorname{Tr}(P'\Psi^*(P))=\operatorname{Tr}(P\Psi(P'))$, with the two projections exchanged. For each half of a product of length $k\ge C\log N$ (increase $C$ by a factor two), iterate (4) in the forward and backward directions, beginning respectively with pure densities $|x\rangle\langle x|$ and $|y\rangle\langle y|$ of squared norm one. Write $V_{\mathrm{product}}=V_{\mathrm{right}}V_{\mathrm{left}}$, with the two products independent through the disjoint chosen labels and any intervening fixed unitary factors absorbed into these products. The forward and backward mean densities are
+\[
+ \begin{aligned}
+ \rho&=\mathbb E_{\mathrm{left}}V_{\mathrm{left}}|x\rangle\langle x|V_{\mathrm{left}}^*,\\
+ \sigma&=\mathbb E_{\mathrm{right}}V_{\mathrm{right}}^*|y\rangle\langle y|V_{\mathrm{right}}.
+ \end{aligned}
+\]
+Both satisfy $\|\rho\|_{\mathrm{HS}}^2,\|\sigma\|_{\mathrm{HS}}^2\le(1-c)^{\lfloor k/2\rfloor}+2/(D_N+1)=O(D_N^{-1})$. By independence and cyclicity,
+\[
+ \mathbb E|\langle y,V_{\mathrm{product}}x\rangle|^2
+ =\operatorname{Tr}(\rho\sigma)\le\|\rho\|_{\mathrm{HS}}\|\sigma\|_{\mathrm{HS}}=O(D_N^{-1}).
+\]
+The arbitrary joint coefficient estimate follows by Cauchy--Schwarz, giving the square root $O(D_N^{-1/2})$ for every fixed unit $x,y$, then op norm duality. This is stronger than testing a single forward density against an unmixed output projector. The estimate is uniform before taking the supremum over $x,y$ and $A$. No conditional probability amplification or independence of the phases is required.
+
+\subsubsection*{2. Transfer to actual near-full compatible codes}
+
+Use the exact \texttt{ae93b1c7} chronological geometric code with $k$ increased, if needed, to at least $C\log N$ from (4). Widen the first $k$ gaps by $(2D_0+10)\log_\lambda N$ as there, with $D_0$ chosen large enough to dominate $a/2$; choose the same finite/infinite end guard for both clocks. Fix any suffix. Per tuple, the true charted two-positive product differs in ordinary operator norm by $O(N^{-D_0})$ from fixed unitary factors, the first $k$ independent expected-product pulses $U^{t_i}W_{k_i}U^{-t_i}$ in positive tensor form, and the \textbf{fixed exact} suffix. The identity of each compatible chart, finite/infinite comparison, small final stable correction, and code injection are exactly those checked in \texttt{ae93b1c7}; they depend on the min clock and not on any chosen coefficient $A$. The code entropy is unchanged apart from the same $O(\log^2 N)$ widened spans.
+
+For each fixed suffix, apply (1) to the genuine independent prefix approximation on $\mathcal H_{\mathrm{pair}}$, with all its fixed left/right and intervening unitary factors. The exact two-positive tensor comparison has uniform op error $O(N^{-D_0})$; multiplying by any joint coefficient of modulus at most one and averaging costs no amplification. Therefore its arbitrary joint coefficient norm is $O(D_N^{-1/2}+N^{-D_0})=O(N^{-a/2})$. This proves (2). The joint phase can depend on the complete fixed suffix and may be chosen after seeing all free prefix labels, unlike the factorized theorem. It does not evaluate the original pin, nor imply Haar 2-design/high rank balanced mixing. The pure scalar comparison can remain large after the dimension-$N^2$ trace price.
+\par\endgroup
+
+% BGS-TRACE-2128 source SHA256: 891b7511a8d4ac8195311845aa80895c343ebe1901f056970868080458561034
+\noindent\textbf{BGS-TRACE-2128.} \BgsSource{mathematics/fixed-map/four_leg_high_rank_countermodels_despite_small_set_expansion.md}{Maintained source.}\par
+\subsection{Scope guard: high-rank four-leg residuals compatible with strong low-rank and scalar tests}
+
+This is an exact nongeneric operator countermodel, not a model of the literal kicked cat, and not a refutation of its BGS conjecture. It isolates the logical limit of combining a one-copy expander, phase-uniform two-positive gap, polynomial-rank small-set expansion on the two-positive space, and subquadratic four-leg singular count.
+
+Let \(N=41^{2n}=ab\) with \(a=b=41^n\ge41\). Identify \(H=\mathbb C^a\otimes\mathbb C^b\) and draw \(W=A\otimes B\) with A and B independently Haar in U(a) and U(b). On \(\mathcal K=H^{\otimes2}\), regroup as \((\mathbb C^a)^{\otimes2}\otimes(\mathbb C^b)^{\otimes2}\). Write \(F_a,F_b\) for the respective two-factor swaps. The global swap of H is \(F=F_aF_b\) in this regrouping. Put \(P_{\epsilon,\delta}=((I+\epsilon F_a)/2)((I+\delta F_b)/2)\), signs \(\epsilon,\delta=\pm1\), and \(d_{\epsilon,\delta}=a(a+\epsilon)b(b+\delta)/4\). Then \(d_{\min}=a(a-1)b(b-1)/4\asymp N^2/4\).
+
+\textbf{All four types of upstream bounds hold in stronger form:} 1. \(\mathbb E\operatorname{Ad}W(X)=\operatorname{tr}_N X\,I\) exactly on one copy. 2. On two positive legs \(T_W=W\otimes W\), for arbitrary measurable phases or coefficients \(|f(W)|\le1\), \[
+ \|\mathbb E f(W)T_W\|\le d_{\min}^{-1/2}.
+\] 3. For any orthogonal projections \(P,Q\) on \(\mathcal K\) of equal rank \(r\), \[
+  \operatorname{Tr}\big[Q\,\mathbb E\operatorname{Ad}T_W(P)\big]\le r^2/d_{\min}.
+\] Thus small-set conductance tends to one uniformly through every \(r=o(N^2)\). 4. The balanced four-leg mean is exactly the orthogonal conditional expectation onto FOUR block scalars: \[
+    \Psi(X)=\sum_{\epsilon,\delta}
+       d_{\epsilon,\delta}^{-1}\operatorname{Tr}(P_{\epsilon,\delta}X)P_{\epsilon,\delta}.
+\] Its four nonzero singular values equal one; \(\|\Psi\|_{\mathrm{HS}(\mathrm{HS})}^2=4\), stronger than a subquadratic singular-count bound. Also for every physical contraction \(C\) on H, \(\mathbb E|\operatorname{Tr}(CW)|^4\le4\), so even an upper scalar fourth-moment bound with no positive power of N does not eliminate the residual.
+
+Nevertheless \(F_a\otimes I\) in the regrouped notation is invariant and is not in the span of \(I,F\), since it has opposite eigenvalues on the nonempty ++ and -- blocks whereas global F has eigenvalue + on both. Subtract its HS projection onto \(I,F\) to obtain a nonzero invariant in their orthogonal complement. Thus none of the above four types of estimates together can imply a uniform balanced gap off the two global pairings.
+
+\textbf{Elementary proof.} Unitary invariance and trace give one-factor Haar conjugation mean \(\operatorname{Tr}(X)I/a\), since it commutes with every unitary. Apply to each tensor factor to prove (1). For two positive copies of U(d), the symmetric and antisymmetric subspaces are irreducible. Indeed the diagonal torus isolates their distinct coordinate weights, each of multiplicity one inside its sign sector. Permutation matrices act transitively on the distinct unordered-pair weight lines; in the symmetric sector the coordinate rotation mixing any two basis vectors also joins the equal-index and distinct-index weight lines. Hence an invariant subspace containing one weight line contains all. The antisymmetric dimension is \(d(d-1)/2\), the symmetric \(d(d+1)/2\); their representations are inequivalent (also the equal-index weights occur only in the latter). These arguments are valid for d\ensuremath{\ge}2. Each tensor product of one sector for a and one for b is irreducible under the independent product group, by applying the two scalar commutants on the two matrix block coordinates in succession. Distinct signs give inequivalent product representations. Haar averaging any matrix coefficient block between inequivalent irreps is zero by the elementary intertwiner argument; the equal-sector block is scalar by invariance and its trace fixes the scalar. This proves formula 4. In particular for unit vectors x,y, \[
+ \mathbb E|\langle y,T_W x\rangle|^2
+   = \langle y,\Psi(|x\rangle\langle x|)y\rangle
+   =\sum_\alpha \|P_\alpha x\|^2\|P_\alpha y\|^2/d_\alpha
+   \le1/d_{\min}.
+\] Cauchy gives (2) for \emph{all arbitrary phases} on the same distribution. For projections of rank r, the same formula gives the overlap bound since the nonnegative \(\operatorname{Tr}(P_\alpha P)\) and \(\operatorname{Tr}(P_\alpha Q)\) each sum to r. Finally \(|\operatorname{Tr}(CW)|^4=|\operatorname{Tr}[(C\otimes C)T_W]|^2\). The elementary trace version of Schur coefficient orthogonality (sum matrix units in the same average) gives \(\sum_\alpha\|P_\alpha(C\otimes C)P_\alpha\|_{\rm HS}^2/d_\alpha\le4\) for \(\|C\|\le1\). This last statement is an upper moment, not a lower-tail or near-zero twist claim.
+
+\textbf{Finite ordinary-Weyl alternative.} For odd N, take W uniform on the \(N^2\) ordinary finite Weyls. One-copy conjugation is exactly depolarizing. On H squared use the exact finite position coordinates \(c=(x+y)/2,d=y-x\bmod N\); a simultaneous modulation and shift acts on the center by its doubled modulation/ordinary shift and on the relative coordinate by identity. Hence the two-positive representation is \(N\) copies of the ordinary Weyl system, so its arbitrary-phase mean norm is at most \(N^{-1/2}\) by Weyl orthogonality (norm of the single-copy mean \ensuremath{\le}its HS norm). The balanced average is exactly \(X\mapsto I_c/N\otimes\operatorname{Tr}_c X\). For any equal rank r projections \(P,Q\), its overlap is \ensuremath{\le}\(r^2/N\), since \(0\le\operatorname{Tr}_c P\le rI\) and \(\operatorname{Tr}Q=r\). Yet every \(I_c\otimes A_{\rm rel}\) is invariant; choose a relative projection not in the span of \(I,F\) (the actual global swap is relative inversion). For example when N\ensuremath{\ge}5, a single relative basis projection at \(d=1\) works because \(F\) sends \(1\) to \(-1\), and the chosen diagonal is nonconstant. This finite countermodel has balanced commutant dimension \(N^2\), so unlike the preceding product-Haar model it does not meet the subquadratic count. It shows the precise ordinary finite shape of the small-rank obstruction without changing any relative scalar gauge.
+
+Both examples show that an additional specifically native high-rank mechanism is required: stronger small-set estimates at sublinear ranks, one-body marginal purity, the two-positive projective test, and a count of the near-unit directions are insufficient in isolation as logically quantified operator statements. The nonconstant actual structural sum/reflection dynamics and the genuine full signed residual must enter separately. Nothing here says the actual native residual contains either hypothetical invariant.
+
+\endgroup

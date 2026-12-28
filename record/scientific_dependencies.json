@@ -1299,6 +1299,8 @@
     "BGS-TRACE-2124",
     "BGS-TRACE-2125",
     "BGS-TRACE-2126",
+    "BGS-TRACE-2127",
+    "BGS-TRACE-2128",
     "BGS-TRACE-213",
     "BGS-TRACE-214",
     "BGS-TRACE-215",
@@ -26183,8 +26185,18 @@
       "type": "scientific-prerequisite"
     },
     {
+      "from": "BGS-TRACE-2123",
+      "to": "BGS-TRACE-2127",
+      "type": "scientific-prerequisite"
+    },
+    {
       "from": "BGS-TRACE-2124",
       "to": "BGS-TRACE-2126",
+      "type": "scientific-prerequisite"
+    },
+    {
+      "from": "BGS-TRACE-2126",
+      "to": "BGS-TRACE-2127",
       "type": "scientific-prerequisite"
     },
     {
