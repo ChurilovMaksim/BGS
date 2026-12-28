@@ -1,0 +1,18 @@
+{
+  "claim": "BGS-TRACE-1791",
+  "source": "mathematics/fixed-map/native-harmonic-relative-cdf-wasserstein-companion.md",
+  "source_old_sha256": "664dd11af4866382bc4b3eac0c88cfaede83243522b374f396a9246ead004e76",
+  "source_new_sha256": "f8d347edada37c79f33c156671907dd614723e0d15dad13513e9acb2390f10da",
+  "changes": [
+    [
+      "every γ<1/6 is allowed",
+      "every 0<γ<1/6 is allowed"
+    ],
+    [
+      "M_k=E Z^k≤2k!",
+      "\\(M_k=\\mathbb E[Z^k]\\le 2k!\\)"
+    ]
+  ],
+  "reason": "The example needs r→∞, hence γ>0; this is already a premise. The expectation symbol is distinguished from the exponential comparator E, consistent with the earlier relative factorial-moment bound. No theorem proof or registered claim changes.",
+  "downstream": "Existing results with r→∞ and the stated moment bound unchanged."
+}

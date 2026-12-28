@@ -1,0 +1,39 @@
+{
+  "baseline": "3c706f3d6c485b5aee8aca55baf118f49fd578be",
+  "claims": [
+    {
+      "id": "BGS-TRACE-748",
+      "source_path": "mathematics/fixed-map/physical_native_bare_complement_transport.md",
+      "source_sha256": "fa3591d534051a8a93c4a37efcd468d9f043d77d7884f4a612a3e6929564d3f5",
+      "claim_entry_sha256": "454f53e7e2bcbf9faf7a84caef150aa27c6c003caaa806922faf26e110dd5137",
+      "boundary": "On the original fixed-strength seven-power tower, Heisenberg-scale matching transfer and same-bare-eigenphase weighted trace energy vanish. Bounded-degree bare-label marks vanish in the exact signed distinct-primitive complement, even with varying exterior clocks. At the 44 finite dimensions n=3,...,46 the distinct-bare-phase interference is below -9/2, but its asymptotic liminf is nonnegative. No control of the dense contribution or a full CUE/Sine2 comparison. Lean certifies finite arithmetic only. Independent 2026-12-27 review: Matched bare-block sectors vanish in selected kicked primitive complement.",
+      "file": "formalization/Bgs/NativeBareComplementTransportGuard.lean",
+      "old_sha256": "0ae6d420ece5e24a04a2ded10084d701e15360bdf2e7ed410dd044c9b012b1e5",
+      "candidate_sha256": "dfd0a6745361127fc289d08e93d8306ae44ebb7a1a6177c26cab699cf3e2ac4b",
+      "theorem": "Bgs.NativeBareComplementTransportGuard.literalCanonicalMargins",
+      "statement_sha256": "d545090ccc42d76015c6f960515f4eeabb29b2238777eed691b994445efa4973",
+      "statement": "theorem literalCanonicalMargins :\n    ((List.range 44).map (fun h => h+3)).all finiteMargin = true ",
+      "compile_command": "lean -t 0 candidates/NativeBareComplementTransportGuard.lean",
+      "compiler_exit": 0,
+      "log_sha256": "5bbf1184bbd24a3a0eb14f77c2f15ca46ac849e745ac57c858183d9ec020de91",
+      "scope": "finite arithmetic constituent, no assertion of complete mathematical source proof or canonical fixed-pin asymptotic."
+    },
+    {
+      "id": "BGS-TRACE-747",
+      "source_path": "mathematics/fixed-map/physical_native_ordered_coarse_packets.md",
+      "source_sha256": "624ed8df14afd34aadf7c7f0d0c3c778507e74a9906b6e6f6ff3bc638e2801a6",
+      "claim_entry_sha256": "e81220b8276997920425405488bb0f3b7ab64a50388416e91b255ae7bee18d79",
+      "boundary": "At the literal fixed coupling the original U has a power-decaying two-sided coarse Weyl pairing at every fixed lag j, and normalized ordered joint traces of coarse observables factorize through every fixed consecutive r<=80 when q=N^o(1). A fixed physical cluster against a long bare complement has power-decaying band energy on fixed odd prime sets. There is no uniform growing-r estimate or complete kicked Heisenberg comparison. Lean certifies finite arithmetic only. Independent 2026-12-27 review: Coarse ordered packet mixing for literal map, not whole Heisenberg scalar.",
+      "file": "formalization/Bgs/NativeOrderedCoarsePacketGuard.lean",
+      "old_sha256": "5f6dc3a0d63a337ca1c20aaf2e9df3c398419afc8e5c02dce87fc2fb4374fcef",
+      "candidate_sha256": "d279c5c8a66685006465adef5a65905f3afa9e59228dfbc3b8434a918df33b6b",
+      "theorem": "Bgs.NativeOrderedCoarsePacketGuard.errorBudget",
+      "statement_sha256": "c9036b0233229239fbebbebbaba0ef7f438b05ad98f9e356fc4fcab6c2dcf711",
+      "statement": "theorem errorBudget :\n    (List.range 81).all (fun r => 1000 * errorNumerator r < 10^80) = true ",
+      "compile_command": "lean -t 0 candidates/NativeOrderedCoarsePacketGuard.lean",
+      "compiler_exit": 0,
+      "log_sha256": "cb7b2e4587ae2c95fb5a4b7a3a301a6a038b9db2704a103f4a6e96e6de00e428",
+      "scope": "finite arithmetic constituent, no assertion of complete mathematical source proof or canonical fixed-pin asymptotic."
+    }
+  ]
+}

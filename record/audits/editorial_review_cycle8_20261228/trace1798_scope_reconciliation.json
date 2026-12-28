@@ -1,0 +1,28 @@
+{
+  "claim": "BGS-TRACE-1798",
+  "source": "mathematics/fixed-map/fixed-physical-arithmetic-cover-obstruction.md",
+  "old_sha256": "b72af45c16024c338014e452fcef56e477a185f7ef62ae1da8f02447dd549c4f",
+  "new_sha256": "a9bb15689bd67eb9c7cb5bf2e73702d60789b61270649c51eec166eeddc8e440",
+  "source_snapshot_links": [
+    "BGS-TRACE-1798"
+  ],
+  "changes": [
+    {
+      "before": "A triangular continuous test of width 1/4 at zero has Sine_2 expectation at most 1/4 and the finite pair mass lower bounded by that atom.",
+      "after": "The triangular continuous test g(s)=(1−4|s|)_+ has Sine_2 expectation at most its integral 1/4 and the finite pair mass lower bounded by that zero-displacement atom."
+    },
+    {
+      "before": "The CUE Abel target tends to (int_0^\\infty e^{-2s}\\min(s,1)ds=(1-e^{-2})/4<1/4).",
+      "after": "The expected CUE Abel statistic tends to int_0^\\infty e^{-2s}\\min(s,1)ds=(1-e^{-2})/4<1/4; this compares expectations, not concentration of individual samples."
+    },
+    {
+      "before": "Those eigenvalues need not be simple.",
+      "after": "In particular the complete spectrum is not simple by the duplication bound."
+    },
+    {
+      "before": "The two primitive cos coefficients give nonzero d_v by the lower bound `|tau|/14`,",
+      "after": "The leading terms at the two primitive cos coefficients have modulus at least `|tau|/14`, and the separately bounded remainder is too small to cancel them; hence d_v is nonzero at both labels,"
+    }
+  ],
+  "scope": "Explicit continuous test, CUE expectation not concentration, full spectrum duplication not simplicity, leading Fourier lower bound with controlled remainder. Changed comparator family only, no native BGS conclusion."
+}

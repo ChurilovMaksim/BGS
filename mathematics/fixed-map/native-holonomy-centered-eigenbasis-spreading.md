@@ -2,7 +2,7 @@
 
 **Registry:** BGS-TRACE-1807. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
 
-**Fixed physical literal \(\tau\), all fixed winding labels.** This strengthens the actual fixed-loop transfer-cap lemma TRACE1301 by centering the *operator* at its true principal mean. We prove that off-diagonal entries uniformly vanish outside a very small exceptional set for each fixed tolerance, and identify the exact limiting inverse participation ratio. We also obtain a coherent exchange-kernel estimate for distinct good output pairs. It is not a two-copy near-charge gap, and its tolerance is fixed before \(N\to\infty\).
+**Literal physical \(\tau=10^{-80}\) on \(N=41^n\), all fixed winding labels.** This strengthens the actual fixed-loop transfer-cap lemma TRACE1301 by centering the *operator* at its true principal mean. For every fixed tolerance, we prove a uniform off-diagonal cap outside a negligible exceptional set, and identify the exact limiting inverse participation ratio. We also obtain a coherent exchange-kernel estimate for distinct good output pairs. It is not a two-copy near-charge gap, and its tolerance is fixed before \(N\to\infty\).
 
 In the actual Floquet eigenbasis \(e_i\) of \(U_0\) let \(W=W_l(0)\) be the true holonomy at a fixed \(l\in\mathbb Z^2\), with the consistent scalar calibration of TRACE1293. Its continuous principal character and mean are
 \[
@@ -39,7 +39,7 @@ for each fixed early truncation J, the true loop is within \(C_l\tau\lambda^{-J}
 \[
  c_l(k)=\int\overline{a_l-m_l}\,(a_l-m_l)\circ F^{\pm k}\,dm_{\rm area}.
 \]
-For every fixed tolerance t and every integer p≥1, the actual high logarithmic diagonal QE bound from TRACE1296, equation native-stationary-log-qe, then gives
+For every fixed tolerance t>0 and every integer p≥1, the actual high logarithmic diagonal QE bound from TRACE1296, equation native-stationary-log-qe, then gives
 \[
  {1\over N}\#\{i:|\widehat\mu_{i,V}(k)-c_l(k)|>t\}
                          =O_{l,k,t,p}((\log N)^{-p}).       \tag{3}
@@ -66,7 +66,7 @@ For good rows,
  \sum_{j\ne i}|W_{ij}|^4\le
  \max_{j\ne i}|W_{ij}|^2\sum_{j\ne i}|W_{ij}|^2\le\eta
 \]
-because W is unitary. Each exceptional row contributes at most one. Hence the normalized sum over all off-diagonal entries has limsup at most \(\eta\), and tends to zero by first taking \(N\to\infty\) and then \(\eta\downarrow0\). On good rows (1) gives convergence of \(W_{ii}\) to \(m_l\) to arbitrarily small fixed tolerance, with \(|W_{ii}|\le1\) and \(|m_l|\le1\). This boundedness and the negligible exceptional fraction imply that the normalized diagonal fourth-power sum tends to \(|m_l|^4\). Adding proves (2). In particular for the primitive \(l=e_1\) or any fixed nonzero winding, the actual limiting IPR is strictly less than one (the conjugacy pushforward has full support, hence a nonconstant unit character has mean modulus less than one). For a fixed primitive label the near-identity estimate gives \(|m_l|\le C_l\tau\) by comparison to the mean-zero bare character, so the IPR is \(O_l(\tau^4)\). Given any prescribed tolerance, some fixed nonzero l can make \(|m_l|\) arbitrarily small: the measure \(h_*m\) is nonatomic because h is a homeomorphism, and the elementary Wiener square-average identity (proved in TRACE1301 by bounded products of normalized Dirichlet kernels and dominated convergence off the measure-zero diagonal) gives arbitrarily small Fourier means. No primitivity or density for all windings is needed.
+because W is unitary. Each exceptional row contributes at most one. Hence the normalized sum over all off-diagonal entries has limsup at most \(\eta\), and tends to zero by first taking \(N\to\infty\) and then \(\eta\downarrow0\). On good rows (1) gives convergence of \(W_{ii}\) to \(m_l\) to arbitrarily small fixed tolerance, with \(|W_{ii}|\le1\) and \(|m_l|\le1\). This boundedness and the negligible exceptional fraction imply that the normalized diagonal fourth-power sum tends to \(|m_l|^4\). Adding proves (2). In particular for the primitive \(l=e_1\) or any fixed nonzero winding, the actual limiting IPR is strictly less than one (the conjugacy pushforward has full support, hence a nonconstant unit character has mean modulus less than one). For a fixed primitive label the near-identity estimate gives \(|m_l|\le C_l\tau\) by comparison to the mean-zero bare character, so the limiting normalized IPR is \(O_l(\tau^4)\). Given any prescribed tolerance, some fixed nonzero l can make \(|m_l|\) arbitrarily small: the measure \(h_*m\) is nonatomic because h is a homeomorphism, and the elementary Wiener square-average identity (proved in TRACE1301 by bounded products of normalized Dirichlet kernels and dominated convergence off the measure-zero diagonal) gives arbitrarily small Fourier means. No primitivity or density for all windings is needed.
 
 An immediate actual graph consequence for \(P=(|W_{ai}|^2)\) is
 \[

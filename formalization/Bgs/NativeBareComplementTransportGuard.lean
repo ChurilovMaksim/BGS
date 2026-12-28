@@ -21,7 +21,7 @@ private def rankGuard (n : Nat) : Bool :=
     3 * (ranks.map (fun d => d*d*d)).sum + 23 + 30*n == 26*N
 
 theorem firstFourRankTables :
-    ((List.range 4).map (fun h => h+1)).all rankGuard = true := by native_decide
+    ((List.range 4).map (fun h => h+1)).all rankGuard = true := by decide +kernel
 
 /-- The two moment identities propagate under adjoining the new cycles;
     subtraction of the ten fixed units is written as an addition. -/
@@ -54,9 +54,13 @@ private def finiteMargin (n : Nat) : Bool :=
 
 theorem literalCanonicalMargins :
     ((List.range 44).map (fun h => h+3)).all finiteMargin = true := by
-  native_decide
+  decide
 
 -- Just the subtraction once V<9/4 and eta>27/4 have been supplied.
 example : (9:Int)-27 = 4*(-9)/2 := by decide
 
+#print axioms literalCanonicalMargins
+
 end Bgs.NativeBareComplementTransportGuard
+
+#print axioms Bgs.NativeBareComplementTransportGuard.firstFourRankTables

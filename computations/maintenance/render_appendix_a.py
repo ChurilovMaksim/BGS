@@ -20,6 +20,11 @@ from pathlib import Path
 import re
 import sys
 
+try:
+    from .tex_source_graph import reachable_tex_paths
+except ImportError:
+    from tex_source_graph import reachable_tex_paths
+
 ROOT = Path(__file__).resolve().parents[2]
 MANUSCRIPT = ROOT / 'manuscript'
 TARGET = MANUSCRIPT / 'appendix_a_claim_index.tex'
@@ -32,27 +37,8 @@ TRACE_RANGE = re.compile(r'(?<![A-Za-z0-9])(?:BGS-)?TRACE-((?:[0-9]{3}|[1-9][0-9
 
 
 def reachable() -> list[Path]:
-    """TeX inputs in depth-first \\input order, master first, appendix excluded."""
-    order: list[Path] = []
-    seen: set[Path] = set()
-
-    def visit(path: Path) -> None:
-        path = path.resolve()
-        if path in seen or not path.is_file():
-            return
-        seen.add(path)
-        order.append(path)
-        for line in path.read_text(encoding='utf-8').splitlines():
-            code = re.split(r'(?<!\\)%', line, maxsplit=1)[0]
-            for rel in re.findall(r'\\input\{([^}]+)\}', code):
-                target = MANUSCRIPT / rel
-                if not target.suffix:
-                    target = target.with_suffix('.tex')
-                visit(target)
-
-    visit(MANUSCRIPT / 'BGS_unified.tex')
-    return [p for p in order if p not in LOCATOR_EXCLUDE]
-
+    """TeX inputs in authoritative literal input order, excluding generated indices."""
+    return [p for p in reachable_tex_paths(ROOT) if p not in LOCATOR_EXCLUDE]
 
 def mentions(known: set[str]) -> dict[str, list[tuple[str, int]]]:
     found: dict[str, list[tuple[str, int]]] = {}

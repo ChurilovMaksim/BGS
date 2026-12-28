@@ -1,0 +1,15 @@
+{
+  "archive_ref": "archive/manuscript-pdf-history",
+  "verified_exact_head": "47035c43f70862bf280f7f3a7c0b776f3b8a012a",
+  "exact_tree": "2e5036e8b07761173c0be96b24e2d8d1ef15c9f0",
+  "remote_ref_compare": "identical / zero files",
+  "indexed_snapshots": 7,
+  "indexed_bytes": 132535120,
+  "current_snapshot_still_present": false,
+  "record_historical_action": "validates immutable ancestral history, exact current receipt+parts then all archival bytes; writes index atomically, never deletes files",
+  "tests": "9 passed, including exact current matching, duplicate rejection and preserving active files",
+  "removed_redundant_previous_active_bytes": 18968685,
+  "active_current_pdf_bytes": 18979797,
+  "all_seven_verified_after_removal": true,
+  "scope": "Old cycle8 byte parts remain exactly recoverable from the durable archived commit; current cycle9 parts independently verified before removal. No released PDF, Git object or raw evidence deleted."
+}

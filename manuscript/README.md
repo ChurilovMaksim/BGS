@@ -9,28 +9,68 @@ Two editions serve different purposes:
 
 ## Checked-in PDF artifact
 
-The full current PDF is stored as verified exact byte parts because the Git connector has a request-size limit. The direct `BGS_unified.pdf` is the previous historical snapshot, not this build.
+The full current PDF is stored as verified exact byte parts for reproducible artifact transport. The direct `BGS_unified.pdf` is a historical snapshot, not this build.
 
 Reconstruct the identical PDF with `python computations/maintenance/manuscript_pdf_parts.py --output BGS_unified_current.pdf` from the repository root.
 
-- [BGS_unified.pdf.part01](artifacts/20261228_editorial/BGS_unified.pdf.part01) — 9500000 bytes.
-- [BGS_unified.pdf.part02](artifacts/20261228_editorial/BGS_unified.pdf.part02) — 9405174 bytes.
+- [BGS_unified.pdf.part01](artifacts/20261228_editorial_cycle12/BGS_unified.pdf.part01) — 9500000 bytes.
+- [BGS_unified.pdf.part02](artifacts/20261228_editorial_cycle12/BGS_unified.pdf.part02) — 9500000 bytes.
+- [BGS_unified.pdf.part03](artifacts/20261228_editorial_cycle12/BGS_unified.pdf.part03) — 8784 bytes.
 
-**3211 pages**; verified typesetting build on 2026-12-28 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
+**3215 pages**; verified typesetting build on 2026-12-28 with pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
 
-SHA-256: `840ce59a273f0b2c42c519122719540aba48efcf26d3140ee88d790ba30f3caa`.
+SHA-256: `17f55ab28234eb7de845458d0914357812a858b018d337e6758c0d197ee0046f`.
 
 The recorded TeX input hashes match the checked-in source.
 
 [Build receipt](current_snapshot.json). Typesetting verification does not certify mathematical truth.
 
-To publish a new verified snapshot, run the manuscript builder with `--publish`, then rerun `render_status.py`.
+To store a new verified snapshot, first archive the exact current receipt using the history procedure below; run the manuscript builder with `--publish --artifact-label NEW_LABEL`, then rerun `render_status.py`. The builder never overwrites the historical direct PDF or deletes prior byte parts.
 
 <!-- END GENERATED: manuscript snapshot (render_status.py) -->
 
 ## Historical editions
 
 The dated receipts below refer to their original artifacts, not to the current PDF link above. The authoritative mathematical status is [STATUS](../STATUS.md).
+
+### Exact current-cycle history (28 December 2026)
+
+Only the latest living PDF's byte parts are kept in the active checkout.
+The [immutable snapshot index](artifact_history.json) identifies the prior
+PDFs by full Git commits and exact byte hashes; the original receipts and
+all parts remain recoverable from Git history. The dedicated
+`archive/manuscript-pdf-history` branch preserves these commits even if a
+working branch is removed after integration. In a clone of this repository,
+fetch that branch (use `--unshallow` if necessary) before verification. To reconstruct a dated PDF, without changing your
+checkout or overwriting any manuscript source, use:
+
+```sh
+git fetch origin archive/manuscript-pdf-history
+python computations/maintenance/manuscript_pdf_parts.py --list-history
+python computations/maintenance/manuscript_pdf_parts.py --historical COMMIT --output BGS_historical.pdf
+python computations/maintenance/manuscript_pdf_parts.py --check-history
+```
+
+| Snapshot | Pages | Exact immutable receipt |
+|---|---:|---|
+| Reconciled historical audit | 3209 | [GitHub: e21169bdbd](https://github.com/ChurilovMaksim/BGS/blob/e21169bdbdb21dd73666df516df2e98094681eff/manuscript/current_snapshot.json) |
+| Editorial cycles 1–2 | 3211 | [GitHub: 8a21a97c73](https://github.com/ChurilovMaksim/BGS/blob/8a21a97c7353f1ec744088d571591d27605222c2/manuscript/current_snapshot.json) |
+| Editorial cycles 3–4 | 3211 | [GitHub: 90fd6b2954](https://github.com/ChurilovMaksim/BGS/blob/90fd6b29541e96263a832bd3c41a822509d7989d/manuscript/current_snapshot.json) |
+| Editorial cycle 5 | 3211 | [GitHub: dff7d777ea](https://github.com/ChurilovMaksim/BGS/blob/dff7d777ea67dccc2321a131e4eda2824e0898d9/manuscript/current_snapshot.json) |
+| Editorial cycle 6 | 3213 | [GitHub: 5a5f00d2be](https://github.com/ChurilovMaksim/BGS/blob/5a5f00d2be7b18657c29c823f2ba27ffdbf480cb/manuscript/current_snapshot.json) |
+| Editorial cycle 7 | 3213 | [GitHub: 8032e4f091](https://github.com/ChurilovMaksim/BGS/blob/8032e4f0914327e899f6d11f877c5002f508258b/manuscript/current_snapshot.json) |
+| Editorial cycle 8 | 3214 | [GitHub: 47035c43f7](https://github.com/ChurilovMaksim/BGS/blob/47035c43f70862bf280f7f3a7c0b776f3b8a012a/manuscript/current_snapshot.json) |
+| Editorial cycle 9 | 3215 | [GitHub: b45bedd9f5](https://github.com/ChurilovMaksim/BGS/blob/b45bedd9f5c9da95173ebce711b46840fcdaa937/manuscript/current_snapshot.json) |
+| Editorial cycle 10 | 3215 | [GitHub: 590eac6dc6](https://github.com/ChurilovMaksim/BGS/blob/590eac6dc659753808d9e300bc09e9ab3db1b62f/manuscript/current_snapshot.json) |
+| Editorial cycle 11 | 3215 | [GitHub: c824ef7dfd](https://github.com/ChurilovMaksim/BGS/blob/c824ef7dfdac2c64c2dc613ef1b6af7bd428e396/manuscript/current_snapshot.json) |
+
+For maintainers: fast-forward the archive branch to the verified published
+commit holding the old current PDF, then fetch it and run
+`--record-historical FULL_COMMIT --label LABEL` while that exact PDF is still
+current. This validates every old snapshot and records the new one atomically,
+without removing any files. Remove old parts only after the new typesetting
+receipt and exact current PDF have independently passed verification. The local publisher uses an exclusive publication lock; a crash may leave it in place. Do not remove a remaining lock until you have confirmed that no publisher is running and the current receipt and its exact parts are intact.
+
 
 ## 20 December 2026: native return statistics and finite spectral masks
 

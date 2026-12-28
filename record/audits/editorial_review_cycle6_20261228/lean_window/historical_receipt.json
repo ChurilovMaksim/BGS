@@ -1,0 +1,511 @@
+{
+  "schema": "bgs-trace307-historical-constituents-v1",
+  "base": "5c0c76d42f563e32f05784f3ae1c9e4cdb0a881f",
+  "public_base": "dff7d777ea67dccc2321a131e4eda2824e0898d9",
+  "base_tree": "3403cb003468684789ede4a7957fc35e0f9de41d",
+  "head": "e64aee05132ff07b22a37e147d5c731850d3122d",
+  "tested_merge": "2207da1da37e4c7332f1cc59d2aee68c8d0bdd21",
+  "tree": "610b03216deae8167e93b95b10e27da67d2d608f",
+  "log_sha256": "839a1c4e84962d04b60057083ab986689b05d07c1bf4b1a60584c77473f211d6",
+  "scope": "exact historical #602 compiled source & matched individual disclosure only, no new compiler run",
+  "direct_dependencies": [
+    "BGS-TRACE-309",
+    "BGS-TRACE-311"
+  ],
+  "direct_consumers": [
+    "BGS-TRACE-299",
+    "BGS-TRACE-301",
+    "BGS-TRACE-302",
+    "BGS-TRACE-318",
+    "BGS-TRACE-321",
+    "BGS-TRACE-322",
+    "BGS-TRACE-325",
+    "BGS-TRACE-326",
+    "BGS-TRACE-331",
+    "BGS-TRACE-335"
+  ],
+  "mappings": [
+    {
+      "claim_id": "BGS-TRACE-307",
+      "claim_file_link": true,
+      "primary_source": "mathematics/fixed-map/lineN5N18_gas_conditional.md",
+      "source_sha256": "40ce44c6ca6c3cfdc1321321e9535f5c632c02f045c0131f2a8f8a5726cd10f7",
+      "lean_source": "formalization/Bgs/Trace307ScalarStability.lean",
+      "lean_sha256": "9c28c2f5e4c668ca950520e384aacbcdc8c120656ad9fb2ed47c727afa8e2415",
+      "module_build": [
+        [
+          3222,
+          "2026-12-28T04:01:53.8328767Z ⚠ [9234/9409] Built Bgs.Trace307ScalarStability (5.3s)"
+        ]
+      ],
+      "scope": "Robust §2 quotient/disk and final scalar inequalities; not entire historical or fresh 1560-row chain certificate.",
+      "declarations": [
+        {
+          "declaration": "Bgs.Trace307ScalarStability.quotient_error",
+          "source_line": 13,
+          "statement": "theorem quotient_error (n₀ n₁ d₀ d₁ : ℂ) (a b c L : ℝ)\n    (hd₀ : d₀ ≠ 0) (hL : 0 < L) (hden : L ≤ ‖d₁‖)\n    (ha : ‖n₁ - n₀‖ ≤ a) (hb : ‖d₁ - d₀‖ ≤ b)\n    (hc : ‖n₀ / d₀‖ ≤ c) :\n    ‖n₁ / d₁ - n₀ / d₀‖ ≤ (a + c * b) / L",
+          "axiom_log": [
+            [
+              3235,
+              "2026-12-28T04:01:53.8653467Z info: Bgs/Trace307ScalarStability.lean:110:0: 'Bgs.Trace307ScalarStability.quotient_error' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.Trace307ScalarStability.quotient_disk",
+          "source_line": 40,
+          "statement": "theorem quotient_disk (n₀ n₁ d₀ d₁ p : ℂ) (a b R L : ℝ)\n    (hd₀ : d₀ ≠ 0) (hL : 0 < L) (hden : L ≤ ‖d₁‖)\n    (ha : ‖n₁ - n₀‖ ≤ a) (hb : ‖d₁ - d₀‖ ≤ b)\n    (hmid : ‖n₀ / d₀ - p‖ ≤ R) :\n    ‖n₁ / d₁ - p‖ ≤ R + (a + (‖p‖+R)*b)/L",
+          "axiom_log": [
+            [
+              3236,
+              "2026-12-28T04:01:53.8680998Z info: Bgs/Trace307ScalarStability.lean:111:0: 'Bgs.Trace307ScalarStability.quotient_disk' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.Trace307ScalarStability.product_disk",
+          "source_line": 59,
+          "statement": "theorem product_disk (p q x y : ℂ) (R S : ℝ)\n    (hx : ‖x-p‖ ≤ R) (hy : ‖y-q‖ ≤ S) :\n    ‖x*y-p*q‖ ≤ ‖p‖*S + ‖q‖*R + R*S",
+          "axiom_log": [
+            [
+              3237,
+              "2026-12-28T04:01:53.8711004Z info: Bgs/Trace307ScalarStability.lean:112:0: 'Bgs.Trace307ScalarStability.product_disk' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.Trace307ScalarStability.cube_disk",
+          "source_line": 76,
+          "statement": "theorem cube_disk (p x : ℂ) (R : ℝ) (hx : ‖x-p‖ ≤ R) :\n    ‖x^3-p^3‖ ≤ 3*‖p‖^2*R + 3*‖p‖*R^2 + R^3",
+          "axiom_log": [
+            [
+              3238,
+              "2026-12-28T04:01:53.8740971Z info: Bgs/Trace307ScalarStability.lean:113:0: 'Bgs.Trace307ScalarStability.cube_disk' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.Trace307ScalarStability.pair_minus_product_disk",
+          "source_line": 89,
+          "statement": "theorem pair_minus_product_disk (p q s x y z : ℂ) (A B C : ℝ)\n    (hx : ‖x-p‖ ≤ A) (hy : ‖y-q‖ ≤ B) (hz : ‖z-s‖ ≤ C) :\n    ‖x-y*z‖ ≤ ‖p-q*s‖+A+‖q‖*C+‖s‖*B+B*C",
+          "axiom_log": [
+            [
+              3239,
+              "2026-12-28T04:01:53.8771024Z info: Bgs/Trace307ScalarStability.lean:114:0: 'Bgs.Trace307ScalarStability.pair_minus_product_disk' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.Trace307ScalarStability.residual_slack",
+          "source_line": 102,
+          "statement": "theorem residual_slack :\n    (28 : ℚ) * (1+1e-11) * 2.3e-11 < 1e-9",
+          "axiom_log": [
+            [
+              3240,
+              "2026-12-28T04:01:53.8800990Z info: Bgs/Trace307ScalarStability.lean:115:0: 'Bgs.Trace307ScalarStability.residual_slack' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.Trace307ScalarStability.aggregate_slack",
+          "source_line": 106,
+          "statement": "theorem aggregate_slack :\n    (5.144360243251696e-7 : ℚ) < 5.14476e-7 ∧\n    (5.144585653938547e-7 : ℚ) < 5.14476e-7",
+          "axiom_log": [
+            [
+              3241,
+              "2026-12-28T04:01:53.8833357Z info: Bgs/Trace307ScalarStability.lean:116:0: 'Bgs.Trace307ScalarStability.aggregate_slack' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "BGS-TRACE-307",
+      "claim_file_link": true,
+      "primary_source": "mathematics/fixed-map/lineN5N18_gas_conditional.md",
+      "source_sha256": "40ce44c6ca6c3cfdc1321321e9535f5c632c02f045c0131f2a8f8a5726cd10f7",
+      "lean_source": "formalization/Bgs/LineN15Arith.lean",
+      "lean_sha256": "933366374dff3ae0b9db4196340cbcf4f8824d6aafe355ddb951d9d24eb0320d",
+      "module_build": [
+        [
+          4266,
+          "2026-12-28T04:04:44.1271782Z ℹ [9321/9409] Built Bgs.LineN15Arith (5.0s)"
+        ]
+      ],
+      "scope": "Exact rational derived roundoff constants under standing CA-fp model and final arithmetic; not independent libm or raw input revalidation.",
+      "declarations": [
+        {
+          "declaration": "Bgs.LineN15.epsc_bound",
+          "source_line": 39,
+          "statement": "theorem epsc_bound : epsc < 4.3632e-14",
+          "axiom_log": [
+            [
+              4277,
+              "2026-12-28T04:04:44.1600773Z info: Bgs/LineN15Arith.lean:83:0: 'Bgs.LineN15.epsc_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN15.kapd_bound",
+          "source_line": 40,
+          "statement": "theorem kapd_bound : kapd < 5.879e-14",
+          "axiom_log": [
+            [
+              4278,
+              "2026-12-28T04:04:44.1625199Z info: Bgs/LineN15Arith.lean:84:0: 'Bgs.LineN15.kapd_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN15.kap_slack",
+          "source_line": 41,
+          "statement": "theorem kap_slack : kapd + 3 * u < 1e-13 + 2 * u",
+          "axiom_log": [
+            [
+              4279,
+              "2026-12-28T04:04:44.1650890Z info: Bgs/LineN15Arith.lean:85:0: 'Bgs.LineN15.kap_slack' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN15.dint_round",
+          "source_line": 52,
+          "statement": "theorem dint_round : (5.144751e-7 : ℚ) ≤ 5.14476e-7",
+          "axiom_log": [
+            [
+              4286,
+              "2026-12-28T04:04:44.1870794Z info: Bgs/LineN15Arith.lean:92:0: 'Bgs.LineN15.dint_round' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "BGS-TRACE-309",
+      "claim_file_link": true,
+      "primary_source": "mathematics/fixed-map/lineN5N18_gas_conditional.md",
+      "source_sha256": "40ce44c6ca6c3cfdc1321321e9535f5c632c02f045c0131f2a8f8a5726cd10f7",
+      "lean_source": "formalization/Bgs/LineN11Arith.lean",
+      "lean_sha256": "eef1c373fa46bf47703f3b2335851cfc4c6e5a95e83dc4a6c49dce5f551e5c05",
+      "module_build": [
+        [
+          4372,
+          "2026-12-28T04:04:56.6571592Z ⚠ [9325/9409] Built Bgs.LineN11Arith (6.9s)"
+        ]
+      ],
+      "scope": "Exact arithmetic on gas parameter and rational powers; full isotropic coding bijection and cluster expansion not derived by these finite inequalities.",
+      "declarations": [
+        {
+          "declaration": "Bgs.LineN11.Lam_re",
+          "source_line": 10,
+          "statement": "theorem Lam_re : |((61850:ℚ)/10^9 + 2*(343580/10^9)) - 74901/10^8| < 1/10^9",
+          "axiom_log": [
+            [
+              4385,
+              "2026-12-28T04:04:56.6941517Z info: Bgs/LineN11Arith.lean:70:0: 'Bgs.LineN11.Lam_re' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN11.Lam_im",
+          "source_line": 11,
+          "statement": "theorem Lam_im : |(-(19431:ℚ)/10^9 + 2*(195796/10^9)) - 372161/10^9| < 1/10^9",
+          "axiom_log": [
+            [
+              4386,
+              "2026-12-28T04:04:56.6942185Z info: Bgs/LineN11Arith.lean:71:0: 'Bgs.LineN11.Lam_im' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN11.ReL_lo",
+          "source_line": 14,
+          "statement": "theorem ReL_lo : (62383:ℚ)/10^8 < 2*((2883691903:ℚ)/10^13 + 235882003/10^13 + 35456/10^13) - 2*(424240/10^13)",
+          "axiom_log": [
+            [
+              4387,
+              "2026-12-28T04:04:56.6942785Z info: Bgs/LineN11Arith.lean:72:0: 'Bgs.LineN11.ReL_lo' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN11.chunk_le",
+          "source_line": 17,
+          "statement": "theorem chunk_le (a : ℚ) (ha : 0 ≤ a) (c k : ℕ) : (1 + (c:ℚ)*a)^k ≤ (1+a)^(c*k)",
+          "axiom_log": [
+            [
+              4388,
+              "2026-12-28T04:04:56.6943387Z info: Bgs/LineN11Arith.lean:73:0: 'Bgs.LineN11.chunk_le' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN11.bound1289",
+          "source_line": 26,
+          "statement": "theorem bound1289 (a : ℚ) (ha : a = 62383/10^8) : (245:ℚ)/100 < 2*((1+a)^1289 - 1)",
+          "axiom_log": [
+            [
+              4393,
+              "2026-12-28T04:04:56.6946414Z info: Bgs/LineN11Arith.lean:78:0: 'Bgs.LineN11.bound1289' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN11.bound5000",
+          "source_line": 33,
+          "statement": "theorem bound5000 (a : ℚ) (ha : a = 62383/10^8) : (41:ℚ) < 2*((1+a)^5000 - 1)",
+          "axiom_log": [
+            [
+              4394,
+              "2026-12-28T04:04:56.6947038Z info: Bgs/LineN11Arith.lean:79:0: 'Bgs.LineN11.bound5000' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "BGS-TRACE-311",
+      "claim_file_link": true,
+      "primary_source": "mathematics/fixed-map/lineN5N18_gas_conditional.md",
+      "source_sha256": "40ce44c6ca6c3cfdc1321321e9535f5c632c02f045c0131f2a8f8a5726cd10f7",
+      "lean_source": "formalization/Bgs/LineN12Arith.lean",
+      "lean_sha256": "8f65cb7e62dee908382044fa77c60f26092ef5f9648242b728a94e099e302a29",
+      "module_build": [
+        [
+          4359,
+          "2026-12-28T04:04:51.8511514Z ℹ [9324/9409] Built Bgs.LineN12Arith (5.2s)"
+        ]
+      ],
+      "scope": "Arithmetic of adapted norm inputs and classified row counts (1550 = 1350+200, excludes 10 singles, so consistent with 1560 actual original rows). Not a matrix-norm proof.",
+      "declarations": [
+        {
+          "declaration": "Bgs.LineN12.cond_bracket",
+          "source_line": 10,
+          "statement": "theorem cond_bracket : (15181/1000:ℚ)/(7208/10000) < 21062/1000 ∧ (21060/1000:ℚ) < (151811/10000)/(7208/10000)",
+          "axiom_log": [
+            [
+              4360,
+              "2026-12-28T04:04:51.8541394Z info: Bgs/LineN12Arith.lean:39:0: 'Bgs.LineN12.cond_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN12.cell_add",
+          "source_line": 12,
+          "statement": "theorem cell_add : (1672/10:ℚ)/8192 < 205/10000",
+          "axiom_log": [
+            [
+              4361,
+              "2026-12-28T04:04:51.8601011Z info: Bgs/LineN12Arith.lean:40:0: 'Bgs.LineN12.cell_add' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN12.quad_edge",
+          "source_line": 14,
+          "statement": "theorem quad_edge : (1:ℚ) + 3190*(1/256)^2 < 10487/10000",
+          "axiom_log": [
+            [
+              4362,
+              "2026-12-28T04:04:51.8661489Z info: Bgs/LineN12Arith.lean:41:0: 'Bgs.LineN12.quad_edge' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN12.n_types",
+          "source_line": 16,
+          "statement": "theorem n_types : 25*2*(15+16) = 1550 ∧ 25*2*(13+14) = 1350 ∧ 1550 - 1350 = 200",
+          "axiom_log": [
+            [
+              4363,
+              "2026-12-28T04:04:51.8720834Z info: Bgs/LineN12Arith.lean:42:0: 'Bgs.LineN12.n_types' depends on axioms: [propext]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "BGS-TRACE-311",
+      "claim_file_link": true,
+      "primary_source": "mathematics/fixed-map/lineN5N18_gas_conditional.md",
+      "source_sha256": "40ce44c6ca6c3cfdc1321321e9535f5c632c02f045c0131f2a8f8a5726cd10f7",
+      "lean_source": "formalization/Bgs/LineN13Arith.lean",
+      "lean_sha256": "641c8deab6238ba5d4280589a8c44332f3c8487edbab59a82cd8970c890fd0cd",
+      "module_build": [
+        [
+          4325,
+          "2026-12-28T04:04:49.7340693Z ⚠ [9323/9409] Built Bgs.LineN13Arith (5.6s)"
+        ]
+      ],
+      "scope": "Rational numerical margins for adapted norm/step bound. Lyapunov matrix and interval operator enclosures remain separate.",
+      "declarations": [
+        {
+          "declaration": "Bgs.LineN13.quad_edge",
+          "source_line": 44,
+          "statement": "theorem quad_edge : (1:ℚ) + 101/10^14 + 4260*(1/256)^2 < 10651/10000",
+          "axiom_log": [
+            [
+              4354,
+              "2026-12-28T04:04:49.7471693Z info: Bgs/LineN13Arith.lean:63:0: 'Bgs.LineN13.quad_edge' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN13.cond13",
+          "source_line": 45,
+          "statement": "theorem cond13 : (151962/10^4:ℚ)/(72010/10^5) < 211031/10^4",
+          "axiom_log": [
+            [
+              4355,
+              "2026-12-28T04:04:49.7472312Z info: Bgs/LineN13Arith.lean:64:0: 'Bgs.LineN13.cond13' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN13.rateD",
+          "source_line": 47,
+          "statement": "theorem rateD : (1:ℚ) < (45/100)^2 * (5828/1000)",
+          "axiom_log": [
+            [
+              4356,
+              "2026-12-28T04:04:49.7472911Z info: Bgs/LineN13Arith.lean:65:0: 'Bgs.LineN13.rateD' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "BGS-TRACE-335",
+      "claim_file_link": true,
+      "primary_source": "mathematics/fixed-map/lineN5N18_gas_conditional.md",
+      "source_sha256": "40ce44c6ca6c3cfdc1321321e9535f5c632c02f045c0131f2a8f8a5726cd10f7",
+      "lean_source": "formalization/Bgs/LineN21Arith.lean",
+      "lean_sha256": "a820478eb7884d6400e8003868b311d5112c7777efbe94dffa1294760874762e",
+      "module_build": [
+        [
+          4218,
+          "2026-12-28T04:04:35.7071611Z ℹ [9318/9409] Built Bgs.LineN21Arith (5.4s)"
+        ]
+      ],
+      "scope": "Exact scalar margins for stronger true-functional conversion. No full vector/projection operator estimate; the independent fresh N21 audit recertifies them separately from missing old H2 directions.",
+      "declarations": [
+        {
+          "declaration": "Bgs.LineN21.tau_lt",
+          "source_line": 14,
+          "statement": "theorem tau_lt : (2.7937608016e-5 : ℝ) * 6.5237371910 * 3.3674039287 < 6.1374e-4",
+          "axiom_log": [
+            [
+              4219,
+              "2026-12-28T04:04:35.7101004Z info: Bgs/LineN21Arith.lean:81:0: 'Bgs.LineN21.tau_lt' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN21.den_tau_pos",
+          "source_line": 16,
+          "statement": "theorem den_tau_pos : (0.99999999989 : ℝ) - 6.1374e-4 > 0.999386",
+          "axiom_log": [
+            [
+              4220,
+              "2026-12-28T04:04:35.7130959Z info: Bgs/LineN21Arith.lean:82:0: 'Bgs.LineN21.den_tau_pos' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN21.RA_up",
+          "source_line": 28,
+          "statement": "theorem RA_up : (6.5237372 : ℝ) / (1.9154731 - 1) + 7.5237372 + 21.1030884 * 0.86197 / (1 - 0.86197) < 146.44",
+          "axiom_log": [
+            [
+              4225,
+              "2026-12-28T04:04:35.7271952Z info: Bgs/LineN21Arith.lean:87:0: 'Bgs.LineN21.RA_up' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN21.ST_up",
+          "source_line": 33,
+          "statement": "theorem ST_up : (146.44 : ℝ) ^ 2 + (6.159194846 * 146.44 + 1) ^ 2 < 914.8 ^ 2",
+          "axiom_log": [
+            [
+              4226,
+              "2026-12-28T04:04:35.7311008Z info: Bgs/LineN21Arith.lean:88:0: 'Bgs.LineN21.ST_up' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN21.PertST",
+          "source_line": 35,
+          "statement": "theorem PertST : (1.9009998534e-9 : ℝ) * 914.8 < 1.8e-6",
+          "axiom_log": [
+            [
+              4227,
+              "2026-12-28T04:04:35.7330877Z info: Bgs/LineN21Arith.lean:89:0: 'Bgs.LineN21.PertST' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN21.Rem_up",
+          "source_line": 37,
+          "statement": "theorem Rem_up : (914.8 : ℝ) ^ 2 * 1.9009998534e-9 / (1 - 1.8e-6) < 1.591e-3",
+          "axiom_log": [
+            [
+              4228,
+              "2026-12-28T04:04:35.7360778Z info: Bgs/LineN21Arith.lean:90:0: 'Bgs.LineN21.Rem_up' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "claim_id": "BGS-TRACE-326",
+      "claim_file_link": true,
+      "primary_source": "mathematics/fixed-map/lineN5N18_gas_conditional.md",
+      "source_sha256": "40ce44c6ca6c3cfdc1321321e9535f5c632c02f045c0131f2a8f8a5726cd10f7",
+      "lean_source": "formalization/Bgs/LineN21Arith.lean",
+      "lean_sha256": "a820478eb7884d6400e8003868b311d5112c7777efbe94dffa1294760874762e",
+      "module_build": [
+        [
+          4218,
+          "2026-12-28T04:04:35.7071611Z ℹ [9318/9409] Built Bgs.LineN21Arith (5.4s)"
+        ]
+      ],
+      "scope": "Exact aggregate arithmetic with explicit supplied component bounds; not all-chain verification. Independent fresh N21 upper is below cap; no need for historical old H2 coordinates.",
+      "declarations": [
+        {
+          "declaration": "Bgs.LineN21.delta_true_sum",
+          "source_line": 64,
+          "statement": "theorem delta_true_sum : (2.2101666e-6 : ℝ) + 2.712658e-6 + 1.0842558e-7 + 3.1e-13 < 5.0313e-6",
+          "axiom_log": [
+            [
+              4238,
+              "2026-12-28T04:04:35.7660753Z info: Bgs/LineN21Arith.lean:100:0: 'Bgs.LineN21.delta_true_sum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN21.budget",
+          "source_line": 66,
+          "statement": "theorem budget : (2.062875e-6 : ℝ) + 5.0313e-6 < 7.0944e-6 ∧ (7.0944e-6 : ℝ) < 6.234e-4 / 87",
+          "axiom_log": [
+            [
+              4239,
+              "2026-12-28T04:04:35.7690738Z info: Bgs/LineN21Arith.lean:101:0: 'Bgs.LineN21.budget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        },
+        {
+          "declaration": "Bgs.LineN21.kp_budget_200_fails",
+          "source_line": 68,
+          "statement": "theorem kp_budget_200_fails : (6.234e-4 : ℝ) / 200 < 2.062875e-6 + 5.0313e-6",
+          "axiom_log": [
+            [
+              4240,
+              "2026-12-28T04:04:35.7720778Z info: Bgs/LineN21Arith.lean:102:0: 'Bgs.LineN21.kp_budget_200_fails' depends on axioms: [propext, Classical.choice, Quot.sound]"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

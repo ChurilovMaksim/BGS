@@ -1,0 +1,311 @@
+[
+  {
+    "file": "computations/verification/verify_circular_green_phase_stability.py",
+    "sha256": "82ba47fe4da4cad66f28621f11ee8d947d590d9fd15ffde20ee50ce0dcffb594",
+    "claims": [
+      "BGS-TRACE-1593",
+      "BGS-TRACE-1595",
+      "BGS-TRACE-1597",
+      "BGS-TRACE-1598"
+    ],
+    "batches": [],
+    "asserts": 0,
+    "debug_guards": 1,
+    "imports": [
+      "import math",
+      "import numpy as np",
+      "from scipy.integrate import quad",
+      "from scipy.linalg import eigvalsh",
+      "from numpy.polynomial.legendre import leggauss"
+    ]
+  },
+  {
+    "file": "computations/verification/verify_neumann_profile_rigidity_independent.py",
+    "sha256": "44432bf014b8a86ef4a77c7ac7435298c82f78a0c61f22d4f9a4b072b1de9148",
+    "claims": [
+      "BGS-TRACE-1742",
+      "BGS-TRACE-1743",
+      "BGS-TRACE-1744",
+      "BGS-TRACE-1745"
+    ],
+    "batches": [],
+    "asserts": 18,
+    "debug_guards": 1,
+    "imports": [
+      "from pathlib import Path",
+      "from itertools import combinations, combinations_with_replacement, permutations, product",
+      "from collections import Counter",
+      "import math, re, sys"
+    ],
+    "baseline_sha256": "0d4144e6df89169a5bd5767c91a983604a85be1b61a99cb4dfbfc3901e3d07aa"
+  },
+  {
+    "file": "computations/verification/explicit_probe_odd_orbit_replay_20261211.py",
+    "sha256": "7f0628fecb2ff018d4ecbb6ec513496cb364aa6b729409f81dcbfe60219eb73e",
+    "claims": [
+      "BGS-TRACE-491",
+      "BGS-TRACE-492",
+      "BGS-TRACE-493"
+    ],
+    "batches": [],
+    "asserts": 21,
+    "debug_guards": 1,
+    "imports": [
+      "from collections import deque, Counter",
+      "from fractions import Fraction as Q",
+      "from itertools import product",
+      "from math import gcd",
+      "import mpmath as mp",
+      "from math import factorial"
+    ]
+  },
+  {
+    "file": "computations/verification/verify_neumann_adaptive_genus_independent.py",
+    "sha256": "affe025dfd305d3f7d5ba6e1632535a3baa8d88a945901bf7d8924c8e86c4858",
+    "claims": [
+      "BGS-TRACE-1751",
+      "BGS-TRACE-1752",
+      "BGS-TRACE-1753"
+    ],
+    "batches": [],
+    "asserts": 6,
+    "debug_guards": 1,
+    "imports": [
+      "from itertools import permutations",
+      "from functools import lru_cache",
+      "from fractions import Fraction",
+      "from collections import Counter",
+      "import math"
+    ]
+  },
+  {
+    "file": "computations/verification/verify_neumann_arbitrary_word_winding.py",
+    "sha256": "380eddc425c4a12595d1643f36d3b7391d21f2611e7c4149f8a28a5f728a689a",
+    "claims": [
+      "BGS-TRACE-1774",
+      "BGS-TRACE-1775",
+      "BGS-TRACE-1776"
+    ],
+    "batches": [],
+    "asserts": 19,
+    "debug_guards": 1,
+    "imports": [
+      "from fractions import Fraction as F",
+      "from itertools import product, combinations",
+      "from collections import deque, Counter",
+      "import random, cmath, math"
+    ]
+  },
+  {
+    "file": "computations/verification/verify_neumann_haar_finite_34_41.py",
+    "sha256": "06e9de30325897e7203be3a7cd1f811a3235615336584799001e5dd27ae73b63",
+    "claims": [
+      "BGS-TRACE-1710",
+      "BGS-TRACE-1711",
+      "BGS-TRACE-1712"
+    ],
+    "batches": [],
+    "asserts": 27,
+    "debug_guards": 1,
+    "imports": [
+      "from fractions import Fraction as Q",
+      "from math import factorial",
+      "from decimal import Decimal, localcontext",
+      "import json"
+    ]
+  },
+  {
+    "file": "computations/verification/verify_native_dark_escape_krylov.py",
+    "sha256": "607038618cbf14976b17a6d58ba5421852794eb11e4153b6c4811ce39af76290",
+    "claims": [
+      "BGS-TRACE-1599",
+      "BGS-TRACE-1601",
+      "BGS-TRACE-1612"
+    ],
+    "batches": [],
+    "asserts": 5,
+    "debug_guards": 1,
+    "imports": [
+      "import numpy as np",
+      "from scipy.linalg import null_space",
+      "from numpy.linalg import eigvals, eigvalsh, norm, matrix_power"
+    ]
+  },
+  {
+    "file": "computations/verification/native_far_relative_area_exact.py",
+    "sha256": "9265c1c187454fec45f22a9b2ffe89dddc5aac7a1d8aaca4a45215c9298129bf",
+    "claims": [
+      "BGS-TRACE-1047",
+      "BGS-TRACE-1051"
+    ],
+    "batches": [],
+    "asserts": 0,
+    "debug_guards": 0,
+    "imports": [
+      "from itertools import product",
+      "from math import gcd"
+    ]
+  },
+  {
+    "file": "computations/verification/native_forward_two_two_replay_20261211.py",
+    "sha256": "52bc1d00bed3e98bcc0ec9936950f803edc107fcba98b4616b0c56eac21cdbaf",
+    "claims": [
+      "BGS-TRACE-488",
+      "BGS-TRACE-489"
+    ],
+    "batches": [],
+    "asserts": 26,
+    "debug_guards": 1,
+    "imports": [
+      "from itertools import product",
+      "from collections import defaultdict",
+      "from fractions import Fraction as F",
+      "from math import factorial"
+    ]
+  },
+  {
+    "file": "computations/verification/native_offset_curvature_exact.py",
+    "sha256": "729b196feada00383d9f34949cb5d8f138b8cd112dd178249ef15370409bc042",
+    "claims": [
+      "BGS-TRACE-1052",
+      "BGS-TRACE-1055"
+    ],
+    "batches": [],
+    "asserts": 0,
+    "debug_guards": 0,
+    "imports": [
+      "from itertools import product",
+      "from fractions import Fraction as Q"
+    ]
+  },
+  {
+    "file": "computations/verification/replay_native_physical_planck_graphs.py",
+    "sha256": "d5469ce15dc4cad049a3ee89b51f7e2728722c9045669136da296bfb66f3635a",
+    "claims": [
+      "BGS-TRACE-717",
+      "BGS-TRACE-718"
+    ],
+    "batches": [],
+    "asserts": 0,
+    "debug_guards": 0,
+    "imports": [
+      "from fractions import Fraction as Q",
+      "from itertools import product"
+    ]
+  },
+  {
+    "file": "computations/verification/verify_neumann_critical_rankone.py",
+    "sha256": "718b95bd2233ca031e2df54002629c37dd56fb0e4d635e2999d341848690378e",
+    "claims": [
+      "BGS-TRACE-1731",
+      "BGS-TRACE-1734"
+    ],
+    "batches": [],
+    "asserts": 12,
+    "debug_guards": 1,
+    "imports": [
+      "from fractions import Fraction as F",
+      "from math import factorial"
+    ]
+  },
+  {
+    "file": "computations/verification/verify_neumann_even_stationary_charge.py",
+    "sha256": "bd5cc068664f9779b455e41c15720f2a77bc110a8863df71b442856753d962b9",
+    "claims": [
+      "BGS-TRACE-1804",
+      "BGS-TRACE-1807"
+    ],
+    "batches": [],
+    "asserts": 19,
+    "debug_guards": 1,
+    "imports": [
+      "import sympy as S",
+      "from itertools import product",
+      "from fractions import Fraction as Q"
+    ]
+  },
+  {
+    "file": "computations/verification/verify_neumann_native_harmonic_schur_repeated_independent.py",
+    "sha256": "58a5345254cdf64ccbe986faff67451372c21f7cb471923b6d5e8357e58cf1ac",
+    "claims": [
+      "BGS-TRACE-1802",
+      "BGS-TRACE-1803"
+    ],
+    "batches": [],
+    "asserts": 0,
+    "debug_guards": 1,
+    "imports": [
+      "from fractions import Fraction as F",
+      "from collections import Counter, defaultdict",
+      "from itertools import permutations, product, combinations",
+      "from math import comb, factorial",
+      "import sympy as sp"
+    ]
+  },
+  {
+    "file": "computations/verification/verify_neumann_native_joint_alternatives.py",
+    "sha256": "0bbc9c6ff73ca13ac75656b9040ff1451142ca2aff72cc660ad2e35eb625d0cd",
+    "claims": [
+      "BGS-TRACE-1793",
+      "BGS-TRACE-1794"
+    ],
+    "batches": [],
+    "asserts": 13,
+    "debug_guards": 1,
+    "imports": [
+      "from fractions import Fraction as Q",
+      "from math import gcd",
+      "import sympy as sp"
+    ]
+  },
+  {
+    "file": "computations/verification/verify_neumann_native_joint_alternatives_independent.py",
+    "sha256": "ea54498d066021af38b125485d8206e92d2fad99808d71fa765e062973263cd7",
+    "claims": [
+      "BGS-TRACE-1793",
+      "BGS-TRACE-1794"
+    ],
+    "batches": [],
+    "asserts": 0,
+    "debug_guards": 1,
+    "imports": [
+      "from fractions import Fraction as R",
+      "from itertools import product",
+      "from collections import Counter",
+      "import sympy as sp"
+    ]
+  },
+  {
+    "file": "computations/verification/replay_edge_prediction_cutoff.py",
+    "sha256": "7d133a081192edecc0a4fd8ddb8b712743bce164156a5c336010be99379532a2",
+    "claims": [
+      "BGS-TRACE-422",
+      "BGS-TRACE-423",
+      "BGS-TRACE-424"
+    ],
+    "batches": [],
+    "asserts": 0,
+    "debug_guards": 0,
+    "imports": [
+      "from fractions import Fraction as Q",
+      "from math import isqrt",
+      "from pathlib import Path",
+      "import hashlib",
+      "import json",
+      "from itertools import product"
+    ]
+  },
+  {
+    "file": "computations/verification/replay_native_physical_plateau_open_derivative.py",
+    "sha256": "819923078ef12f535d86b7b18592d6dedc30b7fd6688b90af179df1219da8cd1",
+    "claims": [
+      "BGS-TRACE-719",
+      "BGS-TRACE-720",
+      "BGS-TRACE-721"
+    ],
+    "batches": [],
+    "asserts": 0,
+    "debug_guards": 0,
+    "imports": []
+  }
+]

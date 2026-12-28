@@ -2,7 +2,7 @@
 
 **Companion to BGS-TRACE-1804.** True pure nonzero-charge exact eigenspace lower bound c_r/log N via centered root estimate and unequal-coordinate-charge graph cut; no sum over nearby charges.
 
-**Companion to the exact stationary collective result, not a near-charge result.** Fix balanced degree \(r\), literal physical \(\tau\), \(N=41^n\). In the actual Floquet eigenbasis, let \(E_q\) denote any nonzero integral diagonal-torus weight \(q=(q_a)\), with \(\sum_a q_a=0\). Its exact native Floquet phase is determined by the charge, and distinct charges have distinct phases by TRACE1005. For \(X\in E_q\), all sufficiently large N,
+**Companion to the exact stationary collective result, not a near-charge result.** Fix balanced degree \(r\ge1\), literal physical \(\tau=10^{-80}\), and \(N=41^n\). In the actual Floquet eigenbasis, let \(E_q\) denote any nonzero integral diagonal-torus weight \(q=(q_a)\), with \(\sum_a q_a=0\), occurring in this representation. In particular \(\sum_a|q_a|\le2r\). Its exact native Floquet phase is determined by the charge, and distinct charges have distinct phases by TRACE1005. For \(X\in E_q\) and all sufficiently large \(N\), uniformly over these charges,
 \[
  \boxed{\quad \sum_{i=1}^{2}\|\rho_r(W_{e_i})X-X\|
               \ge {c_r\over\log N}\|X\|\quad(q\ne0).\quad}  \tag{1}

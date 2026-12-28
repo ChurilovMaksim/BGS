@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/c12a6acdc42e/cycle5-snapshot/evidence/executions/20261227/legacy_batch99/pr551/independent.py", line 59, in <module>
+    assert dP==((0,),((-2)%p,));Fpoly=sp.Poly.from_list(list(reversed(P[0])),gens=x,modulus=41);factors=sp.factor_list(Fpoly)[1]
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sympy/polys/polytools.py", line 6641, in factor_list
+    return _generic_factor_list(f, gens, args, method='factor')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sympy/polys/polytools.py", line 6393, in _generic_factor_list
+    fp = _sorted_factors(fp, method)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sympy/polys/polytools.py", line 6282, in _sorted_factors
+    return sorted(factors, key=key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "flint/types/nmod.pyx", line 80, in flint.types.nmod.nmod.__richcmp__
+TypeError: nmods cannot be ordered

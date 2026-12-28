@@ -13,6 +13,34 @@ from the repository root. Generated results belong under `build/` or a
 specified temporary output directory; committed historical evidence is not
 an output target for a replay.
 
+## Bounded historical proof-evidence replays
+
+Two optional, pinned selections cover the 36 previously omitted bounded
+historical scripts plus 12 linked additional scripts. They are separate
+from the mandatory full verifier suite and do not rerun dense raw producers.
+For an isolated Python environment install the optional dependencies, then
+inspect each exact selection before executing it:
+
+```sh
+python -m pip install -r requirements-legacy-light.txt
+python computations/verification/run_curated_legacy_light.py --list
+python computations/verification/run_curated_legacy_light.py
+python computations/verification/run_curated_legacy_light.py --manifest computations/verification/curated_legacy_remaining.json --list
+python computations/verification/run_curated_legacy_light.py --manifest computations/verification/curated_legacy_remaining.json
+```
+
+The manifests pin exact receipt and script hashes; no unmatched explicit
+selector is silently ignored. The wrapper rejects optimized Python and pins
+the SymPy Python arithmetic backend while preserving explicit Flint/Arb
+calculations. The [first lane](../record/audits/editorial_review_cycle5_20261228/replay_lane/review.md)
+and [remaining lane](../record/audits/editorial_review_cycle6_20261228/replay_remaining/review.md)
+record the actual successful run scopes. Finite replays, archival scalar
+redecisions, and full independently proved analytical results are different. The
+[reviewed root discovery audit](../record/audits/editorial_review_cycle7_20261228/workspace_route/review.md)
+adds twelve specifically executed bounded entrypoints to the maintained root
+verifier and replaces a help-only historical metadata invocation by explicit
+selection validation.
+
 ## Languages and scientific roles
 
 | Surface | Role |
@@ -151,3 +179,13 @@ This is a numerical reproducibility correction, not a new BGS theorem.
 ## Checked 11 October research
 
 The [integration disposition](../archive/record/chat_integration_20261011.md) indexes maximal microscopic paths, source transport, finite-field collision calculus and frozen circular phase laws. The global deterministic BGS and TRACE-005 claims remain open. Original receipts and fresh executions have separate scope.
+
+The [eighth-cycle route audit](../record/audits/editorial_review_cycle8_20261228/workspace_route/review.md) adds 18 explicitly selected root checks, with an actual focused replay and normal/optimized runtime evidence.
+
+The [ninth-cycle route audit](../record/audits/editorial_review_cycle9_20261228/workspace_route/review.md) recovers 20 further explicitly reviewed bounded roots. The exact two-cycle CUE comparator (TRACE1026) checks seven independent rational grades and the total, including mutation rejection under optimization. Its scope is the selected Haar comparator, not the native statistic.
+
+The [tenth-cycle route audit](../record/audits/editorial_review_cycle10_20261228/workspace_route/review.md) replays 20 further explicitly reviewed bounded roots under the named-output gate. The audit preserves mathematical scope and does not count unclassified files as proven missing verifiers.
+
+The [eleventh-cycle route audit](../record/audits/editorial_review_cycle11_20261228/workspace_route/review.md) executes 20 further explicitly reviewed bounded roots and establishes four additional genuinely invoked helper routes, with negative controls and exact logs. No previously proved claim is promoted or weakened.
+
+The [twelfth-cycle route audit](../record/audits/editorial_review_cycle12_20261228/workspace_route/review.md) executes 20 further explicitly reviewed bounded roots. Independently reconstructed [TRACE675 integer-outward intervals](../record/audits/editorial_review_cycle12_20261228/workspace_route/independent_trace675/root-replay.json) are strict finite conditional brackets, not a proof of the remaining asymptotic tail.

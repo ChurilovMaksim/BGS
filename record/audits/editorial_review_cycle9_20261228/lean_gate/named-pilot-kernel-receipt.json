@@ -1,0 +1,25 @@
+{
+  "baseline": "3c706f3d6c485b5aee8aca55baf118f49fd578be",
+  "tree": "2e5036e8b07761173c0be96b24e2d8d1ef15c9f0",
+  "file": "formalization/Bgs/NativeQuadraticQuarticGuard.lean",
+  "old_sha256": "de0837fb131ff37d898dc00bb86665d7055760079dd8a13a950f08c4252585ae",
+  "new_sha256": "adf0d31b906b51e7cf202432311136aa5bc60f5b709fd947d79747c2d2cefdcf",
+  "patch_sha256": "77c08518985df3a9779ff270e3a56ff2b2fcbab6159377b9530f5a734082f51a",
+  "theorem_statement_sha256_unchanged": {
+    "filter_poly_one_exact": "4d1bf926e6e6f3f6f00ebd5691c80733ecb69b1becd7ab9a6a23410055810145",
+    "filter_poly_two_exact": "de91be57ca0025d37bdb3049eaae936ec4d9a3205b5a0cda42b5df23eded6ecd",
+    "filter_poly_one_horner": "5b20f5327492c7c7a0a37e550cb905b17f49d2cf7ba4271c1655e79b36506078",
+    "filter_poly_two_horner": "8218293688f26013bde0a9bbd34f938f4932e761dd9a062b7ce96a5b97ab4aa4",
+    "filter_poly_one_l1": "f1d46a3a7e38fdf15641f93fc0889cde280b6607799c2885b16a7599fa2ed0d4",
+    "filter_poly_two_l1": "1a45743e794716f5c079a25fb4b412a4e99586581fd596815f55bf72ee514189",
+    "integer_carry_identity": "d0c1e5e03f3d447e12303e1932bd4f5748c39638227686e4eb65fd2efa603175",
+    "integer_carry_margin": "42a1b575b397f268fff8102c95f78cd42530a568954a814195c4c95667b2f08a"
+  },
+  "exact_change": "6 occurrences: by native_decide -> by decide, all other bytes identical",
+  "compiler": "Lean 4.33.1 x86_64 commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6 Release",
+  "compile_command": "lean -t 0 NamedPilotKernel.lean",
+  "compiler_exit": 0,
+  "compiler_log_sha256": "35e31e6782e6b1d02ead4b5c082e0e692b9466c972678bde271e8a155a119f38",
+  "baseline_log_sha256": "322914868e85e28a9361fececa40f761c1f9da5a8942b46479befb5fddaafef2",
+  "scope": "eight declarations of one finite guard file; kernel decidability for six, ordinary axioms for two; no complete formalization of linked mathematical claims"
+}

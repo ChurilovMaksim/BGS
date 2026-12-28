@@ -122,7 +122,7 @@ It equals the singleton indicator unless the two taper intervals contain a point
  > 0.24 .
  \tag{6}
 \]
-No tightness of a higher count moment, convergence of factorial moments, or exclusion of mass escape is needed. This is an actual fixed continuous weak-law obstruction, not merely a large atom in an unbounded statistic. For the factorial pair-displacement measure the left sides in (4),(5) give exactly its zero-displacement atom (with the stated 1/N normalization). A triangular continuous test of width 1/4 at zero has Sine_2 expectation at most 1/4 and the finite pair mass lower bounded by that atom.
+No tightness of a higher count moment, convergence of factorial moments, or exclusion of mass escape is needed. This is an actual fixed continuous weak-law obstruction, not merely a large atom in an unbounded statistic. For the factorial pair-displacement measure the left sides in (4),(5) give exactly its zero-displacement atom (with the stated 1/N normalization). The triangular continuous test g(s)=(1−4|s|)_+ has Sine_2 expectation at most its integral 1/4 and the finite pair mass lower bounded by that zero-displacement atom.
 
 There is also a complete **positive Abel** statistic obstruction. Let
 \[
@@ -133,7 +133,7 @@ For r=e^{-2/N}, the Poisson kernel \(P_r(t)=1+2\sum_{m\ge1}r^m\cos(mt)\) is posi
  B_N=\frac{\sum_{i,j}P_r(\theta_i-\theta_j)-N^2}{2N^2}
  \ge\frac{N^{-1}\sum_\lambda k_\lambda^2-1}{2}.
 \]
-Consequently B_N>=7/2 in the CRT case, and \(B_N\ge(1-41^{-2})/2\) in the tower case. The CUE Abel target tends to (int_0^\infty e^{-2s}\min(s,1)ds=(1-e^{-2})/4<1/4). Positivity here uses the whole Abel spectrum; this estimate does not by itself give a lower bound for the different compact shifted-window canonical weight.
+Consequently B_N>=7/2 in the CRT case, and \(B_N\ge(1-41^{-2})/2\) in the tower case. The expected CUE Abel statistic tends to int_0^\infty e^{-2s}\min(s,1)ds=(1-e^{-2})/4<1/4; this compares expectations, not concentration of individual samples. Positivity here uses the whole Abel spectrum; this estimate does not by itself give a lower bound for the different compact shifted-window canonical weight.
 
 ## 5. Explicit fixed nonlinear Anosov example with trivial commuting affine centralizer (CRT case)
 
@@ -195,7 +195,7 @@ The base `U_N(f_E)` has the even deck obstruction in Section 3 on N=41^n. Now fo
  =K_N(h)K_N(f_E)K_N(-h\circ S) M_N.
  \tag{9}
 \]
-The second equality is exact Weyl covariance, not an approximate BCH replacement. The three symbols are fixed bounded trigonometric polynomials, with Gaussian-rational coefficients, and the union of their supports generates the full integer Fourier lattice (already h has both axis generators and a mixed label). The number of gates is exactly three, independent of N, and the physical coupling of each is the same fixed tau. The exact spectra equal those of U_N(f_E), including the duplication fraction and weak-law/Abel barriers on the entire 41-primary tower. Those eigenvalues need not be simple. Conjugating the even centralizer reveals a hidden *nonlinear* rather than affine classical parity symmetry.
+The second equality is exact Weyl covariance, not an approximate BCH replacement. The three symbols are fixed bounded trigonometric polynomials, with Gaussian-rational coefficients, and the union of their supports generates the full integer Fourier lattice (already h has both axis generators and a mixed label). The number of gates is exactly three, independent of N, and the physical coupling of each is the same fixed tau. The exact spectra equal those of U_N(f_E), including the duplication fraction and weak-law/Abel barriers on the entire 41-primary tower. In particular the complete spectrum is not simple by the duplication bound. Conjugating the even centralizer reveals a hidden *nonlinear* rather than affine classical parity symmetry.
 
 By the above adjoint convention, the classical map corresponding to (9) is
 \[
@@ -215,7 +215,7 @@ For clarity, the first two flows contribute an error at most \(2L_0B\tau^2\); mu
 
 At the three labels e_1,e_2,2e_1, only \(S X_h\) supplies the indicated Fourier coefficient in (10). Indeed the f_E labels are +/-41 e_j, and the transform of h's support by S^T is exactly
 `+/- (3,4), +/- (2,3), +/- (6,8), +/- (5,7)`.
-None meets those three labels or their negatives. The two primitive cos coefficients give nonzero d_v by the lower bound `|tau|/14`, and the even-frequency sine coefficient gives `||d_v+d_{-v}||>=2|tau|/7-4e9 tau^2>0`. Thus the same centralizer lemma and half-translation/inversion argument exclude all nontrivial commuting affine torus automorphisms of the nonlinear map \(\widetilde F\).
+None meets those three labels or their negatives. The leading terms at the two primitive cos coefficients have modulus at least `|tau|/14`, and the separately bounded remainder is too small to cancel them; hence d_v is nonzero at both labels, and the even-frequency sine coefficient gives `||d_v+d_{-v}||>=2|tau|/7-4e9 tau^2>0`. Thus the same centralizer lemma and half-translation/inversion argument exclude all nontrivial commuting affine torus automorphisms of the nonlinear map \(\widetilde F\).
 
 This is a fixed physical *bounded local product* obstruction even with primitive joint Fourier support and trivial affine centralizer, on the very 41-primary dimension sequence. It is **not** a single-exponential primitive kick and does not disprove any theorem requiring a particular one-step chronology or exact nondegenerate spectral arithmetic of the original kick. The entire result uses exact conjugation, not semiclassical spectral similarity: the hidden quantum symmetry algebra and duplicate blocks are simply conjugated by the fixed primitive gate. It also does not address level statistics after full symmetry reduction or after selecting one copy from each orbit pair.
 

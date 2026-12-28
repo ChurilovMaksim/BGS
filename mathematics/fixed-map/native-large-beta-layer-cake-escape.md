@@ -130,7 +130,7 @@ The exact TRACE522 trace identity for the equivariant cover applies here: weight
  \left|\,|\Theta_m|^{-1}\sum_\theta|\mathrm{Tr}V_{\theta,m}|^{2r}-d_{N,r}\right|
  \le C_{r,\tau}N^{2r}t\,\rho^{m-1},                         \tag{10}
 \]
-where $d_{N,r}=\dim\Pi$. This is superpolynomial convergence throughout $m\asymp N$ if $t=o(N/\log N)$ (fixed positive $\tau$, eventually). The same applies on a reducing collective invariant sector; trace insertions that are fixed commuting permutation unitaries act isometrically.
+where $d_{N,r}=\dim\Pi$. This is superpolynomial convergence throughout $m\asymp N$ if $t=o(N/\log N)$ (fixed positive $\tau$, eventually). The same error estimate applies on a reducing collective invariant sector. For a fixed commuting permutation-unitary trace insertion J, the comparison is with Tr(JΠ), or with its corresponding restriction, not necessarily rank Π. The trace-norm error is unchanged because ||J||=1.
 
 For the conditional average in fixed deck $h$ use the exact full-cover partial-trace identity (TRACE1613/F6, stated again in TRACE1730 support):
 \[

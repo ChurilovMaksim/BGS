@@ -14,17 +14,35 @@ The new [canonical band statement](Bgs/NativeCanonicalBandStatement.lean)
 defines the literal target along the tower $N=41^n$ using `TraceStatement.UN`.
 It is an **open proposition**, separate from the historical smooth test and
 the all-order trace comparison. Auxiliary proofs of the exact scalar CUE
-plateau normalization and tent integral are included for review; this new
-module requires its own successful exact-head Lean compilation. The previous
-job below does not certify this new source.
+plateau normalization and tent integral passed the [exact #603 Lean job](https://github.com/ChurilovMaksim/BGS/actions/runs/52232330477/job/161523011796).
+The [source-bound compiler receipt](../record/audits/editorial_review_cycle6_20261228/lean_ci_603/receipt.json)
+records seven named theorem prints, each with the standard three axioms. The
+canonical limit itself remains an open proposition; the supplied CUE expectation
+identity is not derived by this module. This job does not certify subsequent
+new modules or all other CI checks.
+
+A second proposed [partition trace bridge](Bgs/TracePartitionBridge.lean)
+connects the actual `TraceStatement.DU` to the existing injective-index
+`distinctSum` at orders two and three, assuming an explicit equality of
+the matrix power traces with those of the phase list. It does not assert
+that spectral representation, arbitrary-order identification, or a BGS
+limit. The accompanying exact finite Gaussian-integer replay checks its
+combinatorial signs and indexing. The exact [#609 Lean job](https://github.com/ChurilovMaksim/BGS/actions/runs/52247702886/job/161571790183)
+failed on scoped documentation comments and the order of addition in a
+trace equality. The [repair receipt](../record/audits/editorial_review_cycle12_20261228/lean_gate/trace-partition-kernel-fix-receipt.json)
+preserves all thirteen theorem statements. Five exact prerequisite modules
+and both partition-enumeration propositions compiled locally with the
+pinned toolchain; the complete repaired bridge still requires the
+mandatory hosted compilation gate.
 
 A lexical scan of the reachable source found no active `sorry` or
 `admit` tokens. The 19 intentionally excluded draft files contain 203
 uncommented `sorry` occurrences and are not part of the build.
-The active source contains 128 `native_decide` invocations in 38 files;
-these have a native-evaluation trust boundary distinct from ordinary
-kernel-reduced proofs. A lexical scan does not replace an exhaustive
-compiled-declaration axiom check.
+The historical source census contained 128 `native_decide` invocations in
+38 files; these have a native-evaluation trust boundary distinct from
+ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)
+reflects later verified reductions. A lexical scan does not replace an
+exhaustive compiled-declaration axiom check.
 
 The formalization job for [PR #602](https://github.com/ChurilovMaksim/BGS/pull/602)
 [passed](https://github.com/ChurilovMaksim/BGS/actions/runs/52219979657/job/161483616250)
@@ -33,7 +51,102 @@ for PR head `e64aee05132ff07b22a37e147d5c731850d3122d`
 `2207da1da37e4c7332f1cc59d2aee68c8d0bdd21`). This reports the Lean CI
 job only; it does not assert that all other jobs passed or that every
 linked scientific claim is formalized end to end. The census and
-historical compilation receipts below are dated snapshots, not live counts.
+historical compilation receipts below are dated snapshots, not live counts. The
+[declaration-level supplement](../record/audits/editorial_review_cycle5_20261228/lean_declarations/review.md)
+checks 60 named link occurrences against the exact historical compiler output,
+distinguishing individual axiom disclosures from built declarations without
+such disclosures and from statement-only definitions. FM-021 is explicitly a
+statement-only module, not a fully proved registry link.
+
+The [TRACE307 window-stability proof draft](Bgs/Trace307WindowStability.lean)
+derives numerator, overlap and quotient error bounds from independently
+phase-aligned row and column witnesses and explicit operator norm bounds;
+it also bounds the normalization power correction for complex factors whose
+modulus may exceed one. It is included for required exact-head compilation,
+not described as already built. The [scope and historical declaration review](../record/audits/editorial_review_cycle6_20261228/lean_window/review.md)
+records independent rational controls and exact old #602 disclosures. This
+does not reconstruct missing historical vectors or prove the full H2/H4
+certificate.
+
+The [complete historical printed-axiom census](../record/audits/editorial_review_cycle7_20261228/lean_census/review.md)
+for exact #603 records 3,748 print events (3,747 distinct names): 976
+without disclosed axioms, 2,733 with ordinary foundational lists (including
+8 raw short-name `choice` records), and 39 with native-decision trust. No
+unexpected printed axiom names occurred. The 1,425 lexically identified
+theorem/lemma declarations without individually matched prints are not
+thereby axiom-free. The old cycle-five parser missed one wrapped FM009
+print; the [exact #602 comparison addendum](../record/audits/editorial_review_cycle7_20261228/lean_census/comparison_602.json)
+corrects the historical classification (48 printed, three built theorem
+names without individual prints, nine statement definitions across the
+60 link occurrences). This is not a full environment-level trust audit. The
+[TRACE672/673 disclosure pilot](../record/audits/editorial_review_cycle7_20261228/native_guard_disclosure_draft.json)
+adds thirteen named print commands without changing the existing proofs; its
+actual compiler output is pending.
+
+The [environment-level axiom scanner and policy](../record/audits/editorial_review_cycle9_20261228/lean_gate/review.md)
+remain a separate, not deployed draft for the pinned Lean compiler. Twelve
+policy tests and six actual compiler fixtures pass; project-module ownership
+and the serialized declaration roster are checked in a private environment
+at trust level zero. An actual single-module scan demonstrates that six
+generated native axiom dependencies disappear after replacing six proof
+tactics with kernel `decide`, preserving every statement. The two
+ordinary-axiom carry identities are unchanged. The full environment scan
+and review of any remaining native exceptions are distinct pending tasks. The [complementary source-warning fixtures](../record/audits/editorial_review_cycle9_20261228/lean_gate/source_warnings/source-warnings-design.md) show that anonymous examples are not all serialized and that suppression of sorry warnings defeats a warnings-as-errors build alone. The lexical supplement and fresh build gate remain a draft, not a deployed guarantee.
+
+Actual Lean 4.33.1 compilation of 18 finite supporting theorems in
+[TRACE745/746](Bgs/NativeQuadraticQuarticGuard.lean),
+[TRACE747](Bgs/NativeOrderedCoarsePacketGuard.lean),
+[TRACE748](Bgs/NativeBareComplementTransportGuard.lean),
+[TRACE749](Bgs/NativeMarkedLogFrameGuard.lean),
+[TRACE757](Bgs/NativePinnedFineAnchoredGuard.lean),
+[TRACE665](Bgs/NativeMultisetSectorGuard.lean) and
+[TRACE667](Bgs/NativeGinibreMatchingGuard.lean) removes their generated
+native axioms: twelve now require no axioms; six exact rational proofs use
+only ordinary axioms. The [source-bound receipts](../record/audits/editorial_review_cycle9_20261228/lean_gate/)
+record the unchanged propositions and actual compiler output. They certify
+finite constituents, not the whole analytic claims or the unmarked limit.
+
+The [tenth-cycle exact compiler batch](../record/audits/editorial_review_cycle10_20261228/lean_gate/kernel-guard-batch-receipt.json)
+strengthens 69 additional named finite supporting theorems across 21 modules,
+including normalized band, relative plateau, clock and packet guards, without
+changing their propositions. Actual pinned compiler replay passed for each
+file; 15 statements are axiom-free and 54 use only the ordinary foundational
+axioms. The computationally heavier unsuccessful candidate and hash-sealed
+SevenPrimary file remain unchanged. Current source-level native invocation
+counts are reported in [RESULTS](../RESULTS.md). This is an advance in finite
+formal proof trust, not a proof of the analytic Heisenberg or BGS limit.
+
+The additional [TRACE599 finite contraction](../record/audits/editorial_review_cycle10_20261228/lean_gate/intrinsic-cell-kernel-receipt.json)
+was also compiled independently on the pinned Mathlib environment, using
+only ordinary axioms. The tenth-cycle lexical tally was 40 native-decision
+invocations in 11 modules, down from 110 at the beginning of this cycle;
+22 are in the deliberately hash-sealed SevenPrimary source. The [TRACE747
+lag proof draft](../record/audits/editorial_review_cycle10_20261228/lean_gate/ordered_coarse_draft/ordered-coarse-lag-note.md)
+contains compiled finite constituents, not the still-unconverted original
+isolatedModes theorem. The strict source-warning draft continues to pass
+the 706-file exact cycle-start source census, not a full-library compiler
+audit.
+
+The [eleventh-cycle structured proof](../record/audits/editorial_review_cycle11_20261228/lean_gate/ordered-coarse-structured-review.md)
+now proves the original TRACE747 `isolatedModes` predicate without
+`native_decide`: signed integral frequency transport has an exact inverse,
+counts are invariant under injective transport, and an induction over dates
+reduces the original large comparison to finite lag counts in [-79,79].
+The exact theorem and its defining lists are unchanged. The actual pinned
+kernel accepted the full file with ordinary axioms only; the seed/forward/
+backward count lemmas are axiom-free. The [root compiler log](../record/audits/editorial_review_cycle11_20261228/lean_gate/root-structured-compiler.log)
+records the theorem and supporting declarations. It remains a finite
+constituent of TRACE747, not the analytic or growing-clock conclusion.
+
+The [same cycle's Fibonacci/Lucas finite residue proof](../record/audits/editorial_review_cycle11_20261228/lean_gate/fibonacci-structured-review.md)
+eliminates the two native evaluations in `FibonacciRatioSmall`.
+It proves the simultaneous sign symmetry of difference counts and the
+row decomposition of the exact energy; only the 12 positive rows require
+finite kernel checks, with the negative rows following by proof. The
+original energy 1112 and localization of multiplicity greater than two on
+indices 1,2,3 are exact as originally stated. The general CAYLEY011 result
+still depends on the classical primitive-divisor theorem and is not
+formalized by this finite residue calculation. The current lexical tally is 37 native-decision invocations in nine files (22 in the preserved hash-sealed SevenPrimary).
 
 For example, `NativeGreenSurvivalFinite.lean` contains six named elementary
 identities: integral cat-map inversion, squared-loss telescoping, loss

@@ -1,0 +1,175 @@
+{
+  "BGS-TRACE-1801": {
+    "direct": [],
+    "transitive": []
+  },
+  "BGS-TRACE-1802": {
+    "direct": [
+      "BGS-TRACE-1803",
+      "BGS-TRACE-1805",
+      "BGS-TRACE-1808"
+    ],
+    "transitive": [
+      "BGS-TRACE-1803",
+      "BGS-TRACE-1805",
+      "BGS-TRACE-1808",
+      "BGS-TRACE-1815"
+    ]
+  },
+  "BGS-TRACE-1803": {
+    "direct": [
+      "BGS-TRACE-1805",
+      "BGS-TRACE-1808"
+    ],
+    "transitive": [
+      "BGS-TRACE-1805",
+      "BGS-TRACE-1808",
+      "BGS-TRACE-1815"
+    ]
+  },
+  "BGS-TRACE-1787": {
+    "direct": [
+      "BGS-TRACE-1788",
+      "BGS-TRACE-1789",
+      "BGS-TRACE-1790",
+      "BGS-TRACE-1791",
+      "BGS-TRACE-1802",
+      "BGS-TRACE-1803",
+      "BGS-TRACE-1805",
+      "BGS-TRACE-1808"
+    ],
+    "transitive": [
+      "BGS-TRACE-1788",
+      "BGS-TRACE-1789",
+      "BGS-TRACE-1790",
+      "BGS-TRACE-1791",
+      "BGS-TRACE-1802",
+      "BGS-TRACE-1803",
+      "BGS-TRACE-1805",
+      "BGS-TRACE-1808",
+      "BGS-TRACE-1815"
+    ]
+  },
+  "sources": {
+    "BGS-TRACE-1801": {
+      "path": "mathematics/fixed-map/native-broad-monitor-exact-logarithmic-leakage.md",
+      "sha256": "50f80b9bf646caf562ce3481b8130fc03d22a18ccc4df5ca484f09ac78c91266",
+      "dependencies": [
+        "BGS-TRACE-1792",
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1800"
+      ],
+      "state": "proved"
+    },
+    "BGS-TRACE-1802": {
+      "path": "mathematics/fixed-map/native-harmonic-schur-all-permutation-genus.md",
+      "sha256": "5af7657274550e9af76d947a664ceb8c608eaf26771ebd916dbc3948be8e5f98",
+      "dependencies": [
+        "BGS-TRACE-1730",
+        "BGS-TRACE-1750",
+        "BGS-TRACE-1751",
+        "BGS-TRACE-1752",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1789"
+      ],
+      "state": "proved"
+    },
+    "BGS-TRACE-1803": {
+      "path": "mathematics/fixed-map/native-harmonic-schur-repeated-diagram-companion.md",
+      "sha256": "cb0482b931bc0b1e6cd313aac6085958bd3b23caac47d65ff3823bf7d2cd7a47",
+      "dependencies": [
+        "BGS-TRACE-1752",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1802"
+      ],
+      "state": "proved"
+    },
+    "BGS-TRACE-1805": {
+      "path": "mathematics/fixed-map/native-harmonic-joint-matrix-entry-cdf.md",
+      "sha256": "1e6df1b657f8ad35331557f4ae6c05a763fa906d2e411858e9ccf34aa3fd9489",
+      "dependencies": [
+        "BGS-TRACE-1750",
+        "BGS-TRACE-1751",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1791",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803"
+      ],
+      "state": "proved"
+    },
+    "BGS-TRACE-1808": {
+      "path": "mathematics/fixed-map/native-unbalanced-harmonic-chosen-gauge-complex-law.md",
+      "sha256": "b984c595539f66e2f82791356038185fe0bd6a34be9527dea7afc509c518b7fa",
+      "dependencies": [
+        "BGS-TRACE-502",
+        "BGS-TRACE-522",
+        "BGS-TRACE-1750",
+        "BGS-TRACE-1751",
+        "BGS-TRACE-1783",
+        "BGS-TRACE-1787",
+        "BGS-TRACE-1788",
+        "BGS-TRACE-1802",
+        "BGS-TRACE-1803",
+        "BGS-TRACE-1805"
+      ],
+      "state": "proved"
+    },
+    "BGS-TRACE-1815": {
+      "path": "mathematics/fixed-map/native-compatible-exact-scalar-deck-symmetry-revised.md",
+      "sha256": "e9e8c320e4d73fc94a115d46ecdabb665c60a00f1392db69a4d38801c04414a3",
+      "dependencies": [
+        "BGS-TRACE-496",
+        "BGS-TRACE-502",
+        "BGS-TRACE-522",
+        "BGS-TRACE-1097",
+        "BGS-TRACE-1330",
+        "BGS-TRACE-1613",
+        "BGS-TRACE-1745",
+        "BGS-TRACE-1808"
+      ],
+      "state": "proved"
+    },
+    "BGS-TRACE-1613": {
+      "path": "mathematics/fixed-map/native_literal_heisenberg_uniform_deck_conditional_energy.md",
+      "sha256": "b9ecc0f81b7c027da68cc682d8b462efb9d989d64104d81a42081f8f5ac03713",
+      "dependencies": [
+        "BGS-TRACE-1317",
+        "BGS-TRACE-1551",
+        "BGS-TRACE-1426",
+        "BGS-TRACE-522",
+        "BGS-TRACE-1603",
+        "BGS-TRACE-1609"
+      ],
+      "state": "proved"
+    },
+    "BGS-TRACE-1787": {
+      "path": "mathematics/fixed-map/heisenberg-harmonic-commutator-gauge-corridor.md",
+      "sha256": "8cbfc43f1aaeb77e5bb5d45f0aa3c148e2fa3c021a6abdfa398aacb4e73bb9ee",
+      "dependencies": [
+        "BGS-TRACE-1750",
+        "BGS-TRACE-1751",
+        "BGS-TRACE-1752",
+        "BGS-TRACE-1753",
+        "BGS-TRACE-1782",
+        "BGS-TRACE-1783"
+      ],
+      "state": "proved"
+    },
+    "BGS-TRACE-1752": {
+      "path": "mathematics/fixed-map/adjacent-genus-individual-recovery.md",
+      "sha256": "413c813a2aa6d438f816179f5c6ddda675f81a9d878d5d23d369fc1c03bcb349",
+      "dependencies": [
+        "BGS-TRACE-1730",
+        "BGS-TRACE-1751"
+      ],
+      "state": "proved"
+    },
+    "TRACE1805-companion": {
+      "path": "mathematics/fixed-map/native-harmonic-projective-complex-entry-clt.md",
+      "sha256": "2cd5d837647eb87f24e43e8160094ef3e0af6b6f0daf301e10d955d8c582abbb"
+    }
+  }
+}

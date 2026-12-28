@@ -1,0 +1,175 @@
+{
+  "actual_algebra_check": {
+    "entrypoint": "computations/verification/actual_algebra_check.py",
+    "entrypoint_sha256": "fbcdf95494aa42a1a63607bd4b5a7eac2c2157aa1467ac01b6c534656b758abc",
+    "required_relative_files": [
+      "actual_algebra_results.json"
+    ]
+  },
+  "actual_factor_check": {
+    "entrypoint": "computations/verification/actual_factor_check.py",
+    "entrypoint_sha256": "f4df403aa2d2c3015585843a577a0d2d7cb2d16585cf2747e591a0886ba5a89a",
+    "required_relative_files": [
+      "actual_factor_results.json"
+    ]
+  },
+  "actual_field_check": {
+    "entrypoint": "computations/verification/actual_field_check.py",
+    "entrypoint_sha256": "8978935b9186fbf2708e721cd16a9b12a11da2c595dba81e71d429ab5e3b48a2",
+    "required_relative_files": [
+      "actual_field_results.json"
+    ]
+  },
+  "actual_casoratian_check": {
+    "entrypoint": "computations/verification/actual_casoratian_check.py",
+    "entrypoint_sha256": "cc9b69e3e6f68997fb8c2eb89f07fd2a11de50cc8bf43a2c1fcb10d969b80c23",
+    "required_relative_files": [
+      "actual_casoratian_results.json"
+    ]
+  },
+  "frozen_antireversor": {
+    "entrypoint": "computations/verification/frozen_antireversor.py",
+    "entrypoint_sha256": "1c237093422d3675ba9670ae671381c4da769aa802cc0fa891a1f10919c7559c",
+    "required_relative_files": [
+      "certificate_result.json",
+      "certificate_polynomial.csv",
+      "certificate_polynomial_7.csv"
+    ]
+  },
+  "replay_spectral_corpus": {
+    "entrypoint": "computations/verification/replay_spectral_corpus.py",
+    "entrypoint_sha256": "55a86ae7bd55b0c732a3607dd1b93e611a1690f110f98b1fc297a496c18d5eae",
+    "required_relative_files": [
+      "receipt.json"
+    ]
+  },
+  "intermediate_old_layers_certificates": {
+    "entrypoint": "computations/verification/intermediate_old_layers_certificates.py",
+    "entrypoint_sha256": "cd2387e0efbd50fba551b46e6ab0136d9672b00d2e5390f369d211046569047b",
+    "required_relative_files": [
+      "0/actual.json",
+      "1/actual.json",
+      "2/actual.json",
+      "3/actual.json",
+      "4/actual.json",
+      "5/actual.json"
+    ]
+  },
+  "balanced_pair_schur": {
+    "entrypoint": "computations/verification/balanced_pair_schur.py",
+    "entrypoint_sha256": "c226f604435c874a826e03812aa34195f04fc1d6a3252ad047cf230e522bba87",
+    "required_relative_files": [
+      "execution_manifest.json",
+      "comparison.json"
+    ],
+    "delegated_source": "computations/verification/schur/full_replay.py",
+    "delegated_sha256": "8bcb593d296b8de0e0257d34588577acf1ec255ed9fac9a83742d1d54239d621"
+  },
+  "charge_strengthening_replay": {
+    "entrypoint": "computations/verification/charge_strengthening_replay.py",
+    "entrypoint_sha256": "839e8986ef135d8feeee406a3b838b96bc42130aef8778cfee766c2a7dcd112b",
+    "required_relative_files": [
+      "replay_manifest.json"
+    ]
+  },
+  "research_checkpoint_replay": {
+    "entrypoint": "computations/verification/research_checkpoint_replay.py",
+    "entrypoint_sha256": "7f6e3460e1994b33b1be9d4cf97d50ad1c034f76ce7acae586931c9aa4c76756",
+    "required_relative_files": [
+      "replay_manifest.json"
+    ]
+  },
+  "wave2_portable_replay": {
+    "entrypoint": "computations/verification/wave2_portable_replay.py",
+    "entrypoint_sha256": "b24eaaca0d65fcb0883d548ab81ce1b9bfad1ad2ade9ddbe8fc364e10b2bdccb",
+    "required_relative_files": [
+      "replay_manifest.json"
+    ]
+  },
+  "wave3_checked_replay": {
+    "entrypoint": "computations/verification/wave3_checked_replay.py",
+    "entrypoint_sha256": "ce3a9068e79f6c53cac35dd44596ff736c49572e8347ebb21b0937ec8a32cd79",
+    "required_relative_files": [
+      "replay_manifest.json"
+    ]
+  },
+  "fractional_hamming_replay": {
+    "entrypoint": "computations/verification/fractional_hamming_replay.py",
+    "entrypoint_sha256": "a637c8d2cbeaac0bb1e652543b3e5ad70987ff8d70fcacc213bf3742a9c1c421",
+    "required_relative_files": [
+      "execution_receipt.json"
+    ]
+  },
+  "fractional_hamming_full_end_2_1": {
+    "entrypoint": "computations/verification/fractional_hamming_full_end_2_1.py",
+    "entrypoint_sha256": "984ad9649b9c4191e18678fcb4d3f1c72de97060cf71c577b685f2117b8d2d0f",
+    "required_relative_files": [
+      "execution_receipt.json"
+    ],
+    "delegated_source": "computations/verification/fractional_hamming_replay.py",
+    "delegated_sha256": "a637c8d2cbeaac0bb1e652543b3e5ad70987ff8d70fcacc213bf3742a9c1c421"
+  },
+  "fractional_hamming_full_end_2_2": {
+    "entrypoint": "computations/verification/fractional_hamming_full_end_2_2.py",
+    "entrypoint_sha256": "4b462436f62f5550cec8703615c6b7e858ea1b315c22f047f1aef5cddfd6ac39",
+    "required_relative_files": [
+      "execution_receipt.json"
+    ],
+    "delegated_source": "computations/verification/fractional_hamming_replay.py",
+    "delegated_sha256": "a637c8d2cbeaac0bb1e652543b3e5ad70987ff8d70fcacc213bf3742a9c1c421"
+  },
+  "fractional_hamming_full_end_2_3": {
+    "entrypoint": "computations/verification/fractional_hamming_full_end_2_3.py",
+    "entrypoint_sha256": "3c70bfcc65b137b09a04dff41ad33ad1a5f05252068be3e9e73453c358597908",
+    "required_relative_files": [
+      "execution_receipt.json"
+    ],
+    "delegated_source": "computations/verification/fractional_hamming_replay.py",
+    "delegated_sha256": "a637c8d2cbeaac0bb1e652543b3e5ad70987ff8d70fcacc213bf3742a9c1c421"
+  },
+  "fractional_hamming_full_end_3_2": {
+    "entrypoint": "computations/verification/fractional_hamming_full_end_3_2.py",
+    "entrypoint_sha256": "d4f14031b55ade7f66a7b628b6a15eabf125e1240a0c02985eba0391d3dc26a0",
+    "required_relative_files": [
+      "execution_receipt.json"
+    ],
+    "delegated_source": "computations/verification/fractional_hamming_replay.py",
+    "delegated_sha256": "a637c8d2cbeaac0bb1e652543b3e5ad70987ff8d70fcacc213bf3742a9c1c421"
+  },
+  "fractional_hamming_top_gram": {
+    "entrypoint": "computations/verification/fractional_hamming_top_gram.py",
+    "entrypoint_sha256": "a6b7491486e78d5447fb1ee5906286c897938488fc4e629667202f095012ba46",
+    "required_relative_files": [
+      "execution_receipt.json"
+    ],
+    "delegated_source": "computations/verification/fractional_hamming_replay.py",
+    "delegated_sha256": "a637c8d2cbeaac0bb1e652543b3e5ad70987ff8d70fcacc213bf3742a9c1c421"
+  },
+  "fractional_hamming_torus": {
+    "entrypoint": "computations/verification/fractional_hamming_torus.py",
+    "entrypoint_sha256": "b0f5ec1b9e0f7c57f8ce44cb2d16164e4be3b48d02c0764f958ac55bddb36cf8",
+    "required_relative_files": [
+      "execution_receipt.json"
+    ],
+    "delegated_source": "computations/verification/fractional_hamming_replay.py",
+    "delegated_sha256": "a637c8d2cbeaac0bb1e652543b3e5ad70987ff8d70fcacc213bf3742a9c1c421"
+  },
+  "fractional_hamming_network": {
+    "entrypoint": "computations/verification/fractional_hamming_network.py",
+    "entrypoint_sha256": "43c19355d0dab06b534200505d97292534a89a06dd4e0d06b298c1484d71975a",
+    "required_relative_files": [
+      "execution_receipt.json"
+    ],
+    "delegated_source": "computations/verification/fractional_hamming_replay.py",
+    "delegated_sha256": "a637c8d2cbeaac0bb1e652543b3e5ad70987ff8d70fcacc213bf3742a9c1c421"
+  },
+  "fractional_hamming_offcharge_bound": {
+    "entrypoint": "computations/verification/fractional_hamming_offcharge_bound.py",
+    "entrypoint_sha256": "3fa52b792c35ee1bf1bb0a02c5a09fbde39f1a556594d1f53bf3eb6e68b002cd",
+    "required_relative_files": [
+      "execution_receipt.json"
+    ],
+    "delegated_source": "computations/verification/fractional_hamming_replay.py",
+    "delegated_sha256": "a637c8d2cbeaac0bb1e652543b3e5ad70987ff8d70fcacc213bf3742a9c1c421"
+  }
+}

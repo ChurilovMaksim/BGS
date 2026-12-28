@@ -9,6 +9,8 @@ ROOT = Path(__file__).resolve().parents[2]
 MANUSCRIPT = ROOT / "manuscript"
 WORKFLOWS = ROOT / ".github" / "workflows"
 MAINTENANCE = ROOT / "computations" / "maintenance"
+sys.path.insert(0,str(MAINTENANCE))
+from tex_source_graph import reachable_tex_paths, literal_input_names
 
 LEGACY_MANUSCRIPT = {
     "arithmetic_cat_map_moments.tex", "arithmetic_cat_map_moments.pdf",
@@ -175,36 +177,13 @@ def check_manuscript_surface() -> None:
         fail("legacy/duplicate manuscript surface still present: " + ", ".join(present_legacy))
 
     master = MANUSCRIPT / "BGS_unified.tex"
-    text = master.read_text(encoding="utf-8")
-    inputs = re.findall(r"\\input\{([^}]+)\}", text)
-    if not inputs:
-        fail("BGS_unified.tex has no inputs")
-    missing: list[str] = []
-    for raw in inputs:
-        p = MANUSCRIPT / raw
-        if p.suffix == "":
-            p = p.with_suffix(".tex")
-        if not p.is_file():
-            missing.append(str(p.relative_to(ROOT)))
-    if missing:
-        fail("unresolved manuscript inputs: " + ", ".join(missing))
+    try:
+        if not literal_input_names(master.read_text(encoding="utf-8"),master):
+            fail("BGS_unified.tex has no inputs")
+        reachable = set(reachable_tex_paths(ROOT))
+    except (ValueError,OSError) as exc:
+        fail("unresolved manuscript inputs: "+str(exc))
 
-    # A separate finite-orbit note was actually compiled in the historical
-    # 2026-09-22 delivery. Keep that source for its recorded execution; reject
-    # other unused TeX copies, which would create competing publication roots.
-    reachable: set[Path] = set()
-    def visit(path: Path) -> None:
-        if path in reachable:
-            return
-        reachable.add(path)
-        for raw in re.findall(r"\\input\{([^}]+)\}", path.read_text(encoding="utf-8")):
-            dep = MANUSCRIPT / raw
-            if dep.suffix == "":
-                dep = dep.with_suffix(".tex")
-            if not dep.is_file():
-                fail(f"unresolved nested manuscript input: {dep.relative_to(ROOT)}")
-            visit(dep)
-    visit(master)
     orphaned = {p for p in MANUSCRIPT.rglob("*.tex") if p not in reachable}
     # Wave 4(b) scope decision (parent-recorded): the 5 phase-4-superseded
     # sources below are retained unwired by explicit earlier decisions, not

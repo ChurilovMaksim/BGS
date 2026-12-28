@@ -2,7 +2,7 @@
 
 **Registry:** BGS-TRACE-1803. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate; mandatory exact-head checks remain pending.
 
-**Separate candidate attachment; primary Schur source unchanged.** Use `native-harmonic-schur-all-permutation-genus.md`, exact SHA256 `2027f7205cfdfc3a770299022901d1ae406229e5054be1c4abd05ee69b54c35e`, and its exact actual compatible weak harmonic gauge corridor, with X/log N→∞ and r=o(N^{1/6}). The new finite label-completion argument extends the auxiliary Schur transfer to repeated-index balanced monomials, signed collections with **absolute** diagram normalization, and unmatched multiset defects. In particular every positive mixed coordinate modulus moment has a uniform factorial relative law, even with repeated entries/shared rows and columns. No relative result for arbitrary signed cancellations, no literal fixed physical τ or eigenphase point process result.
+**Separate candidate attachment; primary Schur source unchanged.** Use `native-harmonic-schur-all-permutation-genus.md`, historical source SHA256 `2027f7205cfdfc3a770299022901d1ae406229e5054be1c4abd05ee69b54c35e`, and its exact actual compatible weak harmonic gauge corridor, with X/log N→∞ and r=o(N^{1/6}). The new finite label-completion argument extends the auxiliary Schur transfer to repeated-index balanced monomials, signed collections with **absolute** diagram normalization, and unmatched multiset defects. In particular every positive mixed coordinate modulus moment has a uniform factorial relative law, even with repeated entries/shared rows and columns. No relative result for arbitrary signed cancellations, no literal fixed physical τ or eigenphase point process result.
 
 ## 1. Statements
 
@@ -35,7 +35,7 @@ For matched repeated indices (D=0) and any G with positive absolute path mass, p
                           N^{-r-|\pi|} p_g(\pi),\qquad \pi=\alpha^{-1}\zeta.
  \end{split}                                                               \tag{5}
 \]
-For a finite complex linear combination \(L=\sum_\nu c_\nu F_\nu\) of such matched monomials, of common degree r, write \(\mathcal S_g(L)=\sum c_\nu\mathcal S_g(F_\nu)\) and the **absolute** comparison \(\mathcal D_g^{\rm abs}(L)=\sum |c_\nu|\mathcal D_g(F_\nu)\). Then
+For a finite complex linear combination \(L=\sum_\nu c_\nu F_\nu\) of such matched monomials, of common degree r evaluated under the same compatible conditional law, write \(\mathcal S_g(L)=\sum c_\nu\mathcal S_g(F_\nu)\) and the **absolute** comparison \(\mathcal D_g^{\rm abs}(L)=\sum |c_\nu|\mathcal D_g(F_\nu)\). For \(\mathcal D_G^{\rm abs}(L)>0\) (for the stated representation of L),
 \[
  \boxed{\frac{\left|\mathbb E L(V)-\sum_{g=0}^G N^{-2g}\mathcal S_g(L)\right|}
                   {N^{-2G}\mathcal D_G^{\rm abs}(L)}
@@ -49,9 +49,9 @@ Finally for any nonnegative integer coordinate multiplicities m_{ab} with total 
     =\left(\prod_{a,b}m_{ab}!\right)
        \left[1+O_a\left(k^2/N+N^{49}e^{-c_a X}\right)\right].}             \tag{7}
 \]
-Zeros m_{ab}=0 give omitted factors. Bounds uniform all choices, all compatible h,m, k≤r, with constants independent of the number of used entries. The gauge corridor (1) at maximum r implies corresponding hypotheses for all k≤r. In particular if r→∞, any fixed number of distinct matrix-coordinate locations (possibly N-dependent, sharing rows or columns, and arbitrary compatible h,m≥aN) have joint squared-modulus variables \(N|V_{ab}|^2\) converging to independent Exp(1) laws. The complex phases are not controlled. This is a comparable high-order positive moment law for actual conditional **matrix entries**, not merely the trace radial law. It does not assert independent matrix entries exactly or any eigenvalue correlation.
+Zeros m_{ab}=0 give omitted factors. Bounds uniform all choices, all compatible h,m, k≤r, with constants independent of the number of used entries. The gauge corridor (1) of the primary Schur theorem (TRACE1802) at maximum r implies corresponding hypotheses for all k≤r; equation (1) in this companion is the monomial definition. In particular if r→∞, any fixed number of distinct matrix-coordinate locations (possibly N-dependent, sharing rows or columns, and arbitrary compatible h,m≥aN) have joint squared-modulus variables \(N|V_{ab}|^2\) converging to independent Exp(1) laws. The complex phases are not controlled. This is a comparable high-order positive moment law for actual conditional **matrix entries**, not merely the trace radial law. It does not assert independent matrix entries exactly or any eigenvalue correlation.
 
-There is also a joint moderate logarithmic-tail law, allowing the number of tested distinct cells l=l_N to grow. Choose positive thresholds \(t_j=t_{j,N}\), \(1\le j\le l\), and let \(T=\sum_j t_j\). Let \(\epsilon_N=C_a(r^2/N+q_N)\) be a uniform relative error bound in (7) for degrees ≤r. Suppose r→∞ and, for fixed η>0,
+There is also a joint moderate logarithmic-tail law, allowing the number of tested distinct cells l=l_N≥1 to grow. Choose positive thresholds \(t_j=t_{j,N}\), \(1\le j\le l\), and let \(T=\sum_j t_j\). Let \(\epsilon_N=C_a(r^2/N+q_N)\) be a uniform relative error bound in (7) for degrees ≤r (choose C_a large enough to bound the absolute relative errors). Suppose r→∞ and, for fixed 0<η<1,
 \[
         T\le(1-\eta)r,\qquad \sum_{j=1}^l t_j^{-1}+l\epsilon_N\to0 .    \tag{8a}
 \]
@@ -119,7 +119,7 @@ Write \(Z_j=N|V_{a_jb_j}|^2\) for l distinct tested cells and \(M(\mathbf k)=\ma
     M(\mathbf k)=(1+O(\epsilon_N))\prod_j k_j!,
                   \qquad \sum_j k_j\le r,\quad k_j\ge0,                 \tag{14}
 \]
-with the relative constant absorbed into the defined ε_N and exact M(0)=1. Number of cells and indices are unconstrained except by degree and stated thresholds. Condition (8a) implies \(t_{\min}\to\infty\), T→∞ and l=o(T), since \(l/T\le t_{\min}^{-1}\). For the upper tail take \(k_j=\lfloor t_j\rfloor\), eventually positive with sum ≤T≤r. Markov's inequality and (14) give
+with the relative constant absorbed into the chosen ε_N so that the absolute relative error is bounded by ε_N, and exact M(0)=1. Number of cells and indices are unconstrained except by degree and stated thresholds. Condition (8a) implies \(t_{\min}\to\infty\), T→∞ and l=o(T), since \(l/T\le t_{\min}^{-1}\). For the upper tail take \(k_j=\lfloor t_j\rfloor\), eventually positive with sum ≤T≤r. Markov's inequality and (14) give
 \[
  \mathbb P(Z_j\ge t_j\ \forall j)\le M(\mathbf k)\prod_j t_j^{-k_j}.
 \]
@@ -164,4 +164,4 @@ The ratio k_j/[(1+2δ)t_j]≥(1+δ)/(1+2δ) gives each log ≥−Cδ. Sum k_j=(1
 
 ## 6. Scope and verification targets
 
-The new deterministic completion is the only extension of the primary all-permutation proof needed; (8) bounds preimages even when original row/column coordinates repeat or their multisets mismatch. The ordinary Haar zero for unmatched labels and degree-D vanishing are exact. Positive repeated-coordinate mixed moments follow because there is a uniform positive identity diagram count, not because arbitrary signed sums are noncancelling. Independent finite controls should check residual multiset discrepancy preservation, deterministic completion minimal mismatch and support, preimage counts with repeated labels, exact subgroup/cartesian pair multiplicities and finite Haar factorial leading checks. Lean finite kernel may certify narrow numerical/counting identities, not the native harmonic analytic input. No repository source modified by this draft.
+The new deterministic completion is the only extension of the primary all-permutation proof needed; (8) bounds preimages even when original row/column coordinates repeat or their multisets mismatch. The ordinary Haar zero for unmatched labels and vanishing of harmonic contributions in degrees d<D are exact. Positive repeated-coordinate mixed moments follow because there is a uniform positive identity diagram count, not because arbitrary signed sums are noncancelling. Independent finite controls should check residual multiset discrepancy preservation, deterministic completion minimal mismatch and support, preimage counts with repeated labels, exact subgroup/cartesian pair multiplicities and finite Haar factorial leading checks. Lean finite kernel may certify narrow numerical/counting identities, not the native harmonic analytic input. No repository source modified by this draft.

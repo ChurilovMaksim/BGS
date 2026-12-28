@@ -12,7 +12,7 @@ theorem dyadic_clock_sieve (e : Rat) :
 
 theorem determinant_radius_margin :
     (1 : Rat)/4 < 1/2 ∧ (149 : Rat) < 150 ∧ (150 : Rat) < 160 := by
-  native_decide
+  decide +kernel
 
 theorem tangent_grid_no_alias (s k m l : Int)
     (hs : 2*k < s) (hm : 0 ≤ m) (hm' : m ≤ k)
@@ -20,3 +20,5 @@ theorem tangent_grid_no_alias (s k m l : Int)
     -s < m+l ∧ m+l < s := by omega
 
 end Bgs.NativeOpenSpectrumGuard
+
+#print axioms Bgs.NativeOpenSpectrumGuard.determinant_radius_margin

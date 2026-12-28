@@ -1,0 +1,32 @@
+{
+  "claim": "BGS-TRACE-1796",
+  "source": "mathematics/fixed-map/native-conditioned-moment-entropy-pin-envelope.md",
+  "old_sha256": "ca6611c61363f1195f3aae20987f0437d05190436eb11304ee3f2038ce721c49",
+  "new_sha256": "48362607095fcb4ffd647f19c5a8eba352137ae88d61874858213ce9a477b385",
+  "source_snapshot_links": [
+    "BGS-TRACE-1796"
+  ],
+  "changes": [
+    {
+      "before": "cannot determine an individual BGS-scale pin value beneath that entropy threshold.",
+      "after": "cannot determine an individual BGS-scale pin value beneath that entropy threshold at the precision specified below."
+    },
+    {
+      "before": "the physical target post-Heisenberg pin intensity is of order N, not order one.",
+      "after": "the post-Heisenberg reference scale and desired native pin tightness are of order N, not order one; this is not yet a bound on the actual individual pin."
+    },
+    {
+      "before": "For example a relative error tending to zero, or a full complete compatible channel trace-norm error small compared with a_{N,r_N}, would suffice.",
+      "after": "For example scalar relative error tending to zero would suffice. A full complete compatible channel trace-norm error small compared with a_{N,r_N} would formally imply (4), but TRACE1797 excludes this complete-channel route at linear degree on the uniform grid. The scalar estimate (4) itself is not excluded."
+    },
+    {
+      "before": "It does not evaluate the signed canonical limit 8/3,",
+      "after": "It does not evaluate the canonical limit 8/3, including the unresolved signed interference,"
+    },
+    {
+      "before": "have relative scalar moment differences bounded uniformly over all r≥1 by Δ_m^{-1}(S_N(b)+S_N(b')),",
+      "after": "have scalar moment differences divided by the Haar reference a_{N,r} bounded uniformly over all r≥1 by Δ_m^{-1}(S_N(b)+S_N(b')),"
+    }
+  ],
+  "scope": "Reference scale, conditional scalar moment route vs excluded complete-channel route, absolute energy bound vs signed interference and denominator of two-table comparison. No native estimate asserted."
+}

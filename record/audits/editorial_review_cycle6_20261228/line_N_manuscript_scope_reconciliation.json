@@ -1,0 +1,34 @@
+{
+  "source": "manuscript/unified_sections/lines_I_N_gas_theorem.tex",
+  "old_sha256": "c88fef29c47dcc4114b5bfc2d6ebb32ce114f46ae600ac2d385f27f5210195a8",
+  "new_sha256": "fd00fe5865a8ecbf69e278008721b9a9fe986f4be2708fdbdc00264304a3f3b6",
+  "claims": [
+    "BGS-TRACE-299",
+    "BGS-TRACE-307",
+    "BGS-TRACE-310",
+    "BGS-TRACE-325"
+  ],
+  "changes": [
+    {
+      "before": "\\(\\operatorname{Re}\\Lambda'_{\\mathrm{lo}}=6.234\\cdot10^{-4}\\)",
+      "after": "\\(\\operatorname{Re}\\Lambda'_{\\mathrm{lo}}\\ge6.23397\\cdot10^{-4}\\)"
+    },
+    {
+      "before": "B_p:=\\frac{n}{h_p}\\Bigl[\\bigl(2(1+\\operatorname{Re}\\Lambda'_{\\mathrm{lo}})^pe^{-p(\\delta+A^{\\mathrm{KP}}_{\\mathrm{bad}})}-1-\\lvert X_{\\mathrm{tail}}\\rvert-\\lvert X_{\\mathrm{cross}}\\rvert-\\lvert Y\\rvert-e^{-0.28p}\\bigr)^2-1\\Bigr]-I_p-\\varepsilon_{16}-\\varepsilon_{\\mathrm{fl}}-\\varepsilon_{\\mathrm{other}},",
+      "after": "\\begin{aligned}\nL_p&:=2(1+\\operatorname{Re}\\Lambda'_{\\mathrm{lo}})^pe^{-p(\\delta+A^{\\mathrm{KP}}_{\\mathrm{bad}})}-1\\\\\n&\\qquad-\\lvert X_{\\mathrm{tail}}\\rvert-\\lvert X_{\\mathrm{cross}}\\rvert-\\lvert Y\\rvert-e^{-0.28p},\\\\\nB_p&:=\\frac{n}{h_p}\\bigl[\\max\\{0,L_p\\}^{2}-1\\bigr]-I_p-\\varepsilon_{16}-\\varepsilon_{\\mathrm{fl}}-\\varepsilon_{\\mathrm{other}}.\n\\end{aligned}"
+    },
+    {
+      "before": "Consequently, if \\(B_p\\ge\\kappa>0\\) for infinitely many primes \\(p\\ge p_{\\mathrm{thr}}\\), then \\(W'_{3p}/m\\to\\infty\\) and frozen \\(R'\\) is false along \\(m=3p\\).",
+      "after": "Consequently, if \\(B_p\\ge\\kappa>0\\) for an infinite subsequence of eligible primes \\(p\\ge p_{\\mathrm{thr}}\\) satisfying all the stated inputs, then \\(W'_{3p}/m\\to\\infty\\) along that subsequence and frozen \\(R'\\) is false there."
+    },
+    {
+      "before": "The label is [P mod inputs H0, H1, H5--H8].",
+      "after": "The positive part is essential: a signed reverse-triangle lower bound \\(\\lvert1+X+Y\\rvert\\ge L_p\\) implies \\(\\lvert1+X+Y\\rvert\\ge\\max\\{0,L_p\\}\\), but cannot be squared directly when \\(L_p<0\\). The label is [P mod inputs H0, H1, H5--H8]."
+    },
+    {
+      "before": "Table~\\ref{tab:lines-I-N-constants} lists the certified constants that enter the theorem. All rows are registered as proved.",
+      "after": "Table~\\ref{tab:lines-I-N-constants} lists the constants that enter the theorem at their stated certificate scopes. All rows are registered as proved. The historical H2 coordinate-specific bound retains its recorded projection-residual and nonzero-overlap premises; the independently recovered invariant core and the fresh true-functional H4 proof are distinct certificates. Neither supplies the missing historical vector identity."
+    }
+  ],
+  "reason": "The active manuscript still printed a signed lower-bound square and a rounded-up charged lower input although the canonical source and registry already record the 27 December corrections. Sync the actual conditional theorem, same eligible subsequence, outward lower input and historical H2 premise. No new proof or change of canonical scientific claim."
+}

@@ -6,12 +6,12 @@
 
 ## 1. General fixed dyadic torsion cycles
 
-Use the notation of the audited native-even-winding-commutator-anchor-gap.md (SHA e1e17f802e438a5ad5a1df7d374962534578c9dec6cb23d19604dafb4e8dd321), actual \(Q=\operatorname{Ad} U_0\), \(R_l=\operatorname{Ad}W_l(0)\), \(L= B^{-T}\), \(\tau=10^{-80}\). Fix \(M=2^s\), integer \(s\ge1\), independent of N, satisfying \(M\tau\le10^{-8}\) (this explicit margin includes every fixed small s needed for finite tensor intersections). There is \(c_M>0\) such that, for every traceless one-copy matrix A, all sufficiently large N and every unit phase z,
+Use the notation of the audited native-even-winding-commutator-anchor-gap.md (historical reviewed SHA e1e17f802e438a5ad5a1df7d374962534578c9dec6cb23d19604dafb4e8dd321), actual \(Q=\operatorname{Ad} U_0\), \(R_l=\operatorname{Ad}W_l(0)\), \(L= B^{-T}\), \(\tau=10^{-80}\). Fix \(M=2^s\), integer \(s\ge1\), independent of N, satisfying \(M\tau\le10^{-8}\) (this explicit margin includes every fixed small s needed for finite tensor intersections). There is \(c_M>0\) such that, for every traceless one-copy matrix A, all sufficiently large N and every unit phase z,
 \[
  \boxed{\quad\|(Q-z)A\|+\sum_{i=1}^2\|(R_{M e_i}-I)A\|
                      \ge {c_M\over\log N}\|A\| .\quad}     \tag{1}
 \]
-As in the even-winding proof, the fixed-winding upper construction TRACE1551 gives the matching logarithmic order. There is no uniformity in M.
+As in the even-winding proof, the uniform-in-phase lower bound is logarithmically sharp: the TRACE1551 upper construction at \(z=1\) applies to the library enlarged by its fixed anchors, and the two retained winding defects sum to at most twice its maximum. There is no uniformity in M.
 
 Normalize A to HS norm one and write d for the left side in (1). In physical chord coordinates \(u_h=h(x)-h(y)\), \(u=x-y\), the annihilator of \(M\mathbb Z^2\) is
 \[
@@ -35,7 +35,7 @@ The complete summand supports in the enlarged destination balls are orthogonal; 
 \[
             \|QA_c-zA_{Lc}\|\le C_M(d+N^{-\gamma_1}).       \tag{3}
 \]
-This is a genuine free-time relation between pieces, not a projected recurrence. In particular for every signed finite j, true unitary telescope along the permutation orbit gives
+This is a genuine free-time relation between pieces, not a projected recurrence. In particular for every signed integer \(j\), true unitary telescope along the permutation orbit gives
 \[
             \|Q^jA_c-z^j A_{L^jc}\|
                       \le C_M |j|(d+N^{-\gamma_1}) .        \tag{4}
@@ -46,7 +46,7 @@ The same actual translated cutoff-square comparison TRACE1317/1613 and TRACE1703
  |e(l\cdot v)-1|^2\le C_l\left(\lambda^{-2J_0}
        +\sum_{|j|\le J_0}\lambda^{-2|j|} b(L^j v)^2\right).
 \]
-Its geometric proof uses exact small lifts within the fixed r4 ball and the two-sided hyperbolic endpoints; summing squared residuals in (4) costs only \(\sum_j j^2\lambda^{-2|j|}<\infty\). The native scalar holonomy comparison and exact phased real-deficit identity therefore give for both actual primitive-nonzero-mean anchors \(l_1=(7,0),l_2=(0,1)\)
+Its geometric proof uses exact small lifts within the fixed r4 ball and the two-sided hyperbolic endpoints; summing squared residuals in (4) costs only \(\sum_j j^2\lambda^{-2|j|}<\infty\). The native scalar holonomy comparison and exact phased real-deficit identity therefore give for both actual fixed nonzero-mean anchors \(l_1=(7,0),l_2=(0,1)\)
 \[
  \|(R_l-e(l\cdot c))A_c\|
        \le C_M(d+o((\log N)^{-2}))=:\varepsilon_N .         \tag{5}
@@ -107,7 +107,7 @@ The factor 3 is squared Cauchy--Schwarz on the three terms. The invariant one-co
 
 ## 4. Independent subset-clock intersection pairing with improved rate
 
-Use the true balanced tensor degree \(r\), vectorized physical space of r outgoing U factors and r conjugate incoming U factors. For a subset \(J\) of endpoints, let \(Q_J\) be the actual unitary clock on precisely J, and \(R_v^J\) its corresponding holonomy product on precisely J. Write \(R_v=R_v^{\rm all}\). Fix a finite list \(J_1,\ldots,J_s\) and unit phases \(z_1,\ldots,z_s\). Let \(A=J_1\cap\cdots\cap J_s\) be exactly one opposite-sign pair (one outgoing and one incoming). Let \(M=2^s\) with the fixed margin above. For any unit vector X set
+Use the true balanced tensor degree \(r\), vectorized physical space of r outgoing U factors and r conjugate incoming U factors. For a subset \(J\) of endpoints, let \(Q_J\) be the actual unitary clock on precisely J, and \(R_v^J\) its corresponding holonomy product on precisely J. Write \(R_v=R_v^{\rm all}\). Fix a nonempty finite list \(J_1,\ldots,J_s\) and unit phases \(z_1,\ldots,z_s\). Let \(A=J_1\cap\cdots\cap J_s\) be exactly one opposite-sign pair (one outgoing and one incoming). Let \(M=2^s\) with the fixed margin above. For any unit vector X set
 \[
  b_N=\sum_{i=1}^2\|(R_{e_i}-I)X\|
                  +\sum_{j=1}^s\|(Q_{J_j}-z_j)X\|
@@ -121,7 +121,7 @@ for a sufficiently small fixed \(\beta>0\) from the native fixed-word multiplica
 \]
 Here \(P_{{\rm sc},A}\) is the normalized identity-line projection in the selected adjoint pair, tensored with identity on all other factors. No independent quasimode condition on \(Q_A\) is assumed.
 
-For clarity recall the exact extraction already proved in TRACE1298 (native-clock-intersection-extraction). If a unitary V has defect v on X, conjugating by \(Q_{J_j}\) gives defect at most \(v+2\|(Q_{J_j}-z_j)X\|\). Multiplying by the inverse of the original unitary adds at most v. The resulting product of collective or partial holonomies cancels exactly outside the intersection of the current subset with \(J_j\). Exact covariance on the intersection changes the winding v to Bv. True fixed-winding subcritical multiplication and inverse comparisons (TRACE1297; source native_holonomy_subcritical_multiplicativity_and_critical_curvature, theorem native-subcritical-multiplicativity) replace the product by winding \((B-I)v\) with inverse-power error, in the same fixed scalar calibration as that actual subset theorem. Since \((B-I)/2\) is integral unimodular, from the two primitive windings induction through the s subsets gives on their intersection
+For clarity recall the exact extraction already proved in TRACE1298 (native-clock-intersection-extraction). If a unitary \(V\) has norm defect \(\epsilon_V=\|(V-I)X\|\) on \(X\), conjugating by \(Q_{J_j}\) gives defect at most \(\epsilon_V+2\|(Q_{J_j}-z_j)X\|\). Multiplying by the inverse of the original unitary adds at most \(\epsilon_V\). The resulting product of collective or partial holonomies cancels exactly outside the intersection of the current subset with \(J_j\). Exact covariance on the intersection changes the winding vector \(v\) to \(Bv\). True fixed-winding subcritical multiplication and inverse comparisons (TRACE1297; source native_holonomy_subcritical_multiplicativity_and_critical_curvature, theorem native-subcritical-multiplicativity) replace the product by winding \((B-I)v\) with inverse-power error, in the same fixed scalar calibration as that actual subset theorem. Since \((B-I)/2\) is integral unimodular, from the two primitive windings induction through the s subsets gives on their intersection
 \[
                     \|(R_{M e_i}^A-I)X\|\le C b_N .
 \]

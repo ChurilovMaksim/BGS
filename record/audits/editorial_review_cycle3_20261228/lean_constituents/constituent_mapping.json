@@ -1,0 +1,412 @@
+{
+  "schema": "bgs-lean-constituent-review-proposal-v1",
+  "baseline_commit": "ed4fa845d001aa4544bfd17ae31258e7d6db4a27",
+  "registry_sha256": "3a88d8a4482acb2275b842a8eda0322c8a75ce23873abe6e2a1fa2dda5d18225",
+  "scope": "source-level semantic mapping only; compiled evidence not re-run; no theorem-level or current-head CI receipt inferred",
+  "claims": [
+    {
+      "claim_id": "BGS-TRACE-001",
+      "claim_state": "proved",
+      "claim_title": "Partition-Mobius formula for distinct-index spectral sums",
+      "claim_contract_sha256": "0364fd9b957528c3d4f355606fb45e8b3820a2cdd89dc04be7bf67e994f91385",
+      "primary_source": "mathematics/trace-bridge/trace_to_local_statistics_bridge.md",
+      "primary_source_sha256": "b626a00b6c7bcbeaea4f714838f26d2dd543853ad3f99c65074264c135d191fb",
+      "source_locator": "Theorem 1 (7), Theorem 2 (10) and Sect. 5",
+      "scope_class": "general_exact_constituent",
+      "precise_match": "General arbitrary k,N, real labelled phases and integer powers: complete signed permutation-cycle identity. Finite weighted contraction is exact for arbitrary finite index set; no positivity hypothesis.",
+      "missing_or_unmapped": "Source expresses partition Möbius sum, permutation-cycle equivalent by counting cycles, not shown as an exact theorem relating TraceStatement.DU to distinctSum. Infinite Fourier reconstruction (10) and native spectral diagonalization not certified by finite weighted sum.",
+      "declarations": [
+        {
+          "source": "formalization/Bgs/Mathlib/TraceMobiusGeneral.lean",
+          "source_sha256": "9da65389b3f8b6aeeff3e763a5285287b1307ba5b844593c553c24c4e0637f19",
+          "declaration": "Bgs.Mathlib.distinctSum_cycle_formula",
+          "kind": "theorem",
+          "line": 141,
+          "statement": "theorem distinctSum_cycle_formula {N k : ℕ} (x : Fin N → ℝ) (m : Fin k → ℤ) :\n    distinctSum x m =\n      ∑ σ : Perm (Fin k), ((Perm.sign σ : ℤ) : ℂ) *\n        ∏ q : CycleClass σ,\n          traceZ x (∑ a ∈ univ.filter (fun a => (Quotient.mk _ a : CycleClass σ) = q), m a)"
+        },
+        {
+          "source": "formalization/Bgs/TraceBridgeFinite.lean",
+          "source_sha256": "f43691e3287cd49e4c623c6ebf11bbd5db1e8f36fa459663763397ed06df61c1",
+          "declaration": "Bgs.Mathlib.finite_weighted_trace_cycle",
+          "kind": "theorem",
+          "line": 14,
+          "statement": "theorem finite_weighted_trace_cycle {N k : ℕ} (x : Fin N → ℝ)\n    {ι : Type*} (s : Finset ι) (w : ι → ℂ) (m : ι → Fin k → ℤ) :\n    (∑ i ∈ s, w i * distinctSum x (m i)) =\n      ∑ i ∈ s, w i *\n      (∑ σ : Equiv.Perm (Fin k), ((Equiv.Perm.sign σ : ℤ) : ℂ) *\n        ∏ q : CycleClass σ,\n          traceZ x (∑ a ∈ univ.filter (fun a => (Quotient.mk _ a : CycleClass σ) = q), m i a))"
+        },
+        {
+          "source": "formalization/Bgs/TraceBridgeFinite.lean",
+          "source_sha256": "f43691e3287cd49e4c623c6ebf11bbd5db1e8f36fa459663763397ed06df61c1",
+          "declaration": "Bgs.Mathlib.finite_weighted_trace_discrepancy",
+          "kind": "theorem",
+          "line": 28,
+          "statement": "theorem finite_weighted_trace_discrepancy {ι : Type*} (s : Finset ι)\n    (w a b : ι → ℂ) :\n    ‖(∑ i ∈ s, w i * a i) - (∑ i ∈ s, w i * b i)‖ ≤\n      ∑ i ∈ s, ‖w i‖ * ‖a i - b i‖"
+        }
+      ],
+      "priority": "high"
+    },
+    {
+      "claim_id": "BGS-TRACE-005",
+      "claim_state": "open",
+      "claim_title": "Model-specific signed Heisenberg-scale joint-trace estimate for the full spectrum",
+      "claim_contract_sha256": "b906b6789e4611ce4d7fdc6f1a5dacf8b70fd611642ed5c7fbf3b778ad57652a",
+      "primary_source": "mathematics/open_questions.md",
+      "primary_source_sha256": "85416f6dba9ce66107cd59cd0a73a1266d4f5c5f27e8443837b45a42473577cc",
+      "source_locator": "canonical-two-point-test; historical all-order statement and old smooth b_* criterion",
+      "scope_class": "statement_only",
+      "precise_match": "TraceStatement.trace005_statement defines all odd N limit of Delta for admissible Schwartz b and k≥2. trace005_k2_test defines old smooth wFun test, not current squared tent.",
+      "missing_or_unmapped": "No proof of either proposition; no proof formalizing native matrix unitary, Fourier/CUE equivalence, or pair→higher-order implication. Current canonical 41^n tent statement belongs in separate module (PR603 draft, not this baseline).",
+      "declarations": [
+        {
+          "source": "formalization/Bgs/TraceStatement.lean",
+          "source_sha256": "b4eb7178c1d54d224daeb87a64aa002afb377fcd881935d11ddf0ab093abaad4",
+          "declaration": "Bgs.TraceStatement.trace005_statement",
+          "kind": "def",
+          "line": 241,
+          "statement": "def trace005_statement : Prop :=\n  ∀ k : ℕ, 2 ≤ k → ∀ b : SchwartzMap ℝ ℝ, Admissible b →\n    Tendsto (fun j : ℕ => Delta (2 * j + 1) k b) atTop (nhds 0)"
+        },
+        {
+          "source": "formalization/Bgs/TraceStatement.lean",
+          "source_sha256": "b4eb7178c1d54d224daeb87a64aa002afb377fcd881935d11ddf0ab093abaad4",
+          "declaration": "Bgs.TraceStatement.trace005_k2_test",
+          "kind": "def",
+          "line": 285,
+          "statement": "def trace005_k2_test : Prop :=\n  Tendsto (fun j : ℕ => delta2 (2 * j + 1)) atTop (nhds 0)"
+        }
+      ],
+      "priority": "high"
+    },
+    {
+      "claim_id": "BGS-TRACE-006",
+      "claim_state": "proved",
+      "claim_title": "Clustered Abel lower bound and simple-spectrum Heisenberg-window falsifier",
+      "claim_contract_sha256": "4f6a3cf4e6f8e70d17f071827176eeea65f2f3d3f5f5002738b30c4ebe03e5e4",
+      "primary_source": "mathematics/trace-bridge/clustered_abel_window_boundary.md",
+      "primary_source_sha256": "14295d0323f1033d69fa92829c73d2ded300d5d6dac92a2dd9410081d583b952",
+      "source_locator": "Proposition 1 (A1); Proposition 2 (A4)",
+      "scope_class": "general_exact_constituent",
+      "precise_match": "Grouped finite bound matches A1 with M=KJ and cos closeness as hypothesis, D≥1. Exact cluster trace factorization and vanishing outside K divisibility proved for any eta,h.",
+      "missing_or_unmapped": "Arc subdivision → grouping and full Prop2 simple spectra, weak gap limit, Abel divergence, uniformly small all-clock A4 are not formalized by these statements.",
+      "declarations": [
+        {
+          "source": "formalization/Bgs/Mathlib/AbelPoisson.lean",
+          "source_sha256": "c783009914bf27460f505a43519d346d59ffc4784744eb5db25ebc844ef2ab0f",
+          "declaration": "Bgs.Mathlib.abelL_cluster_lower_bound",
+          "kind": "theorem",
+          "line": 264,
+          "statement": "theorem abelL_cluster_lower_bound {D M : ℕ} (hD : 1 ≤ D) (hM : 1 ≤ M) (x : Fin D → ℝ)\n    (g : Fin D → Fin M)\n    (hclose : ∀ j k, g j = g k → Real.cos (2 * π / D) ≤ Real.cos (2 * π * (x j - x k)))\n    {s : ℝ} (hs : 0 < s) :\n    (1 / (2 * M)) * (Real.sinh (2 * s / D) / (Real.cosh (2 * s / D) - Real.cos (2 * π / D)))\n      - 1 / 2 ≤ abelL x s"
+        },
+        {
+          "source": "formalization/Bgs/Mathlib/AbelPoisson.lean",
+          "source_sha256": "c783009914bf27460f505a43519d346d59ffc4784744eb5db25ebc844ef2ab0f",
+          "declaration": "Bgs.Mathlib.cluster_trace_factorization",
+          "kind": "theorem",
+          "line": 315,
+          "statement": "theorem cluster_trace_factorization (K n m : ℕ) (η h : ℝ) :\n    (∑ p : Fin K × Fin n,\n        Complex.exp (2 * π * Complex.I * m * (((p.1 : ℝ) / K - η + (p.2 : ℝ) * h : ℝ)))) =\n      Complex.exp (-(2 * π * Complex.I * m * η)) * traceT (clockPhases K) m *\n        ∑ r : Fin n, Complex.exp (2 * π * Complex.I * m * ((r : ℝ) * h : ℝ))"
+        },
+        {
+          "source": "formalization/Bgs/Mathlib/AbelPoisson.lean",
+          "source_sha256": "c783009914bf27460f505a43519d346d59ffc4784744eb5db25ebc844ef2ab0f",
+          "declaration": "Bgs.Mathlib.cluster_trace_eq_zero",
+          "kind": "theorem",
+          "line": 330,
+          "statement": "theorem cluster_trace_eq_zero {K : ℕ} (hK : 1 ≤ K) (n : ℕ) {m : ℕ} (hm : ¬ K ∣ m) (η h : ℝ) :\n    (∑ p : Fin K × Fin n,\n        Complex.exp (2 * π * Complex.I * m * (((p.1 : ℝ) / K - η + (p.2 : ℝ) * h : ℝ)))) = 0"
+        }
+      ],
+      "priority": "medium"
+    },
+    {
+      "claim_id": "BGS-TRACE-007",
+      "claim_state": "proved",
+      "claim_title": "Universal sharp Abel lower bound attained by the clock spectrum",
+      "claim_contract_sha256": "43b9ab4f00922e48b0fab8a873aa12bf9685c60281074b94400aa1e0b3d1b1ab",
+      "primary_source": "mathematics/fixed-map/fixed_map_resolvent_frontier.md",
+      "primary_source_sha256": "1f543ac9ada32fc44235ea2612f7ecdbc36ed3d9374bc1ebd789df1a33bb9424",
+      "source_locator": "universal finite-dimensional Abel floor (R2)",
+      "scope_class": "whole_claim_equivalence_for_phase_spectra",
+      "precise_match": "Exact universal lower bound for any finite labelled phases N≥1,s>0, same AbelL normalizations; clockPhases attains via abelL_clock. This is substantive full phase-spectrum target, no need Cohn–Kumar in formal proof.",
+      "missing_or_unmapped": "Identity between arbitrary finite matrix traces and its eigenphase list is mathematically standard but not proved against TraceStatement.UN by this theorem; do not promote to native BGS.",
+      "declarations": [
+        {
+          "source": "formalization/Bgs/Mathlib/ClockFloor.lean",
+          "source_sha256": "1a5ccba272f2d03c22d574b8b3a8fcef4f4bd75bc8e76c601aac348b93baa704",
+          "declaration": "Bgs.Mathlib.abelL_ge_clock",
+          "kind": "theorem",
+          "line": 582,
+          "statement": "theorem abelL_ge_clock (hN : 1 ≤ N) (x : Fin N → ℝ) (hs : 0 < s) :\n    1 / (Real.exp (2 * s) - 1) ≤ abelL x s"
+        }
+      ],
+      "priority": "medium"
+    },
+    {
+      "claim_id": "BGS-TRACE-008",
+      "claim_state": "proved",
+      "claim_title": "Two-clock falsifier for sufficiency of the CUE Gram second moment",
+      "claim_contract_sha256": "851810f7dad2205dac623370a2559c1090353b684d53264dd475b8cb8869a1d2",
+      "primary_source": "mathematics/trace-bridge/two_clock_gram_falsifier.md",
+      "primary_source_sha256": "d27eaa88344bd79afcf4b810f4326b1a08adc311109e940b9425af358e29a58b",
+      "source_locator": "(1),(2),(2a) and exact even benchmark (3)",
+      "scope_class": "general_exact_constituent",
+      "precise_match": "Exists phi∈(0,pi) giving exactly finite CUE Gram value at even N=n+n>=4; exact Abel twoGon formula and pointwise difference from CUE at s=8.",
+      "missing_or_unmapped": "Odd-dimensional 2n+1 perturbation, all-positive-trace nonvanishing, bounded occupancy, weak Haar, nearest-neighbor gap limit not in this module. Main odd benchmark not full Lean proof.",
+      "declarations": [
+        {
+          "source": "formalization/Bgs/Mathlib/TwoClock.lean",
+          "source_sha256": "648366d8bdffbbba375d5407d722fc565e1dbc1143bd2046c2ff0587fe54bf31",
+          "declaration": "Bgs.Mathlib.exists_twoGon_cue_gram",
+          "kind": "theorem",
+          "line": 252,
+          "statement": "theorem exists_twoGon_cue_gram {n : ℕ} (hn : 2 ≤ n) :\n    ∃ φ : ℝ, 0 < φ ∧ φ < π ∧ gramMoment (twoGon n φ) = (cueGramMoment (n + n) : ℂ)"
+        },
+        {
+          "source": "formalization/Bgs/Mathlib/TwoClock.lean",
+          "source_sha256": "648366d8bdffbbba375d5407d722fc565e1dbc1143bd2046c2ff0587fe54bf31",
+          "declaration": "Bgs.Mathlib.abelL_twoGon",
+          "kind": "theorem",
+          "line": 323,
+          "statement": "theorem abelL_twoGon {n : ℕ} (hn : 1 ≤ n) (φ : ℝ) {s : ℝ} (hs : 0 < s) :\n    abelL (twoGon n φ) s = twoClockB φ s"
+        },
+        {
+          "source": "formalization/Bgs/Mathlib/TwoClock.lean",
+          "source_sha256": "648366d8bdffbbba375d5407d722fc565e1dbc1143bd2046c2ff0587fe54bf31",
+          "declaration": "Bgs.Mathlib.twoClockB_ne_cue",
+          "kind": "theorem",
+          "line": 381,
+          "statement": "theorem twoClockB_ne_cue (φ : ℝ) :\n    twoClockB φ 8 < (1 - Real.exp (-2 * 8)) / (4 * 8 ^ 2)"
+        }
+      ],
+      "priority": "high"
+    },
+    {
+      "claim_id": "BGS-TRACE-070",
+      "claim_state": "proved",
+      "claim_title": "Complete CUE and CSE form-factor curves",
+      "claim_contract_sha256": "cc55d8b199cb46b093e8dd087e0e913f8b48e37c8740b748dbf4c3b0c3783f14",
+      "primary_source": "mathematics/trace-bridge/form_factor_curve.md",
+      "primary_source_sha256": "63598a67ed25546d9fe4d4dcc29ffb69e0760f0e3de06e1005c9378e86fdc283",
+      "source_locator": "(3) harmonic half-sum bound, (4) domination; (5) L2 limit",
+      "scope_class": "general_exact_constituent",
+      "precise_match": "Ico sum bound for 0≤d<N, ceiling index arithmetic, below-singularity log distance domination with 1≤n<N and tau≠1.",
+      "missing_or_unmapped": "Full all-time CUE/CSE mean-square convergence uses positive-time variance inputs, annealed curve, above-singularity domination, integrability and dominated convergence. Module certifies only selected bounds, not (5).",
+      "declarations": [
+        {
+          "source": "formalization/Bgs/Mathlib/FormFactorCurve.lean",
+          "source_sha256": "7a52ce6d319d9c8acabfe2113026b1be331729b2374de6ed9d761adc3d504fb6",
+          "declaration": "Bgs.Mathlib.harmonic_half_sum_le",
+          "kind": "theorem",
+          "line": 47,
+          "statement": "theorem harmonic_half_sum_le {d N : ℕ} (hdN : d < N) :\n    ∑ j ∈ Ico d N, 1 / ((j : ℝ) + 1 / 2) ≤ 2 + log ((N : ℝ) / (d + 1))"
+        },
+        {
+          "source": "formalization/Bgs/Mathlib/FormFactorCurve.lean",
+          "source_sha256": "7a52ce6d319d9c8acabfe2113026b1be331729b2374de6ed9d761adc3d504fb6",
+          "declaration": "Bgs.Mathlib.ceil_index_bound",
+          "kind": "theorem",
+          "line": 73,
+          "statement": "theorem ceil_index_bound (N : ℕ) (τ : ℝ) :\n    (N : ℝ) * |τ - 1| ≤ |(N : ℝ) - ⌈(N : ℝ) * τ⌉| + 1"
+        },
+        {
+          "source": "formalization/Bgs/Mathlib/FormFactorCurve.lean",
+          "source_sha256": "7a52ce6d319d9c8acabfe2113026b1be331729b2374de6ed9d761adc3d504fb6",
+          "declaration": "Bgs.Mathlib.harmonic_half_sum_le_log_dist",
+          "kind": "theorem",
+          "line": 88,
+          "statement": "theorem harmonic_half_sum_le_log_dist {N n : ℕ} {τ : ℝ}\n    (hn : (n : ℤ) = ⌈(N : ℝ) * τ⌉) (hn1 : 1 ≤ n) (hnN : n < N) (hτ : τ ≠ 1) :\n    ∑ j ∈ Ico (N - n) N, 1 / ((j : ℝ) + 1 / 2) ≤ 2 + log (1 / |τ - 1|)"
+        }
+      ],
+      "priority": "high"
+    },
+    {
+      "claim_id": "BGS-TRACE-074",
+      "claim_state": "proved",
+      "claim_title": "Unistochastic two-step obstruction and the correct higher-step singular bound",
+      "claim_contract_sha256": "8fb4698971ac29d0d4b623602c735c08887b2301eaa1b55251bf13cce9c3ae6e",
+      "primary_source": "mathematics/trace-bridge/unitary_two_step_obstruction.md",
+      "primary_source_sha256": "9ce04832d804632591baf9037c9ca31e4e39dbb7bb041b47f783b55b58cb0253",
+      "source_locator": "(1),(2) construction; (4) higher-step bound",
+      "scope_class": "general_exact_constituent",
+      "precise_match": "Exact rank-two-style Householder prescribed row/column, P² entry identity and 1/b for equal uniform a,b on a finite nonempty support. For doubly stochastic P and h≥2, formal singular op-norm bound rho^(h-2)(delta-1/n) with entry bounds.",
+      "missing_or_unmapped": "Probabilistic Haar residual completion and simultaneous max-entry/singular norm estimates in (1) not formalized; no compiled existence of full asymptotic counterexample. Positive companion (4) is direct complete theorem on stated finite matrices.",
+      "declarations": [
+        {
+          "source": "formalization/Bgs/Mathlib/TwoStepObstruction.lean",
+          "source_sha256": "942848533c7bddb7ed7482b385040f164e9656e6b382042e6ce2a944b9bef7fe",
+          "declaration": "Bgs.Mathlib.twoStep_prescriptions",
+          "kind": "theorem",
+          "line": 139,
+          "statement": "theorem twoStep_prescriptions {Z : Matrix n n ℂ} (hZ : Zᴴ * Z = 1) {i j : n}\n    {a β : n → ℂ} (ha : star a ⬝ᵥ a = 1) (hβ : star β ⬝ᵥ β = 1) (haj : a j = 0)\n    (hβi : β i = 0) :\n    let L := householder (Z *ᵥ Pi.single j 1) β\n    let W := L * Z\n    let r := Wᴴ *ᵥ Pi.single i 1\n    let R := householder a r\n    let S := W * R\n    Sᴴ * S = 1 ∧ S *ᵥ Pi.single j 1 = β ∧ S *ᵥ a = Pi.single i 1 ∧ Sᴴ *ᵥ Pi.single i 1 = a"
+        },
+        {
+          "source": "formalization/Bgs/Mathlib/TwoStepObstruction.lean",
+          "source_sha256": "942848533c7bddb7ed7482b385040f164e9656e6b382042e6ce2a944b9bef7fe",
+          "declaration": "Bgs.Mathlib.twoStep_P2_entry",
+          "kind": "theorem",
+          "line": 192,
+          "statement": "theorem twoStep_P2_entry {S : Matrix n n ℂ} {i j : n} {a β : n → ℂ}\n    (hSj : S *ᵥ Pi.single j 1 = β) (hSi : Sᴴ *ᵥ Pi.single i 1 = a) :\n    ∑ k, Complex.normSq (S i k) * Complex.normSq (S k j) =\n      ∑ k, Complex.normSq (a k) * Complex.normSq (β k)"
+        },
+        {
+          "source": "formalization/Bgs/Mathlib/TwoStepObstruction.lean",
+          "source_sha256": "942848533c7bddb7ed7482b385040f164e9656e6b382042e6ce2a944b9bef7fe",
+          "declaration": "Bgs.Mathlib.twoStep_value",
+          "kind": "theorem",
+          "line": 206,
+          "statement": "theorem twoStep_value (B : Finset n) (hB : B.Nonempty) :\n    let a : n → ℂ := fun k => if k ∈ B then ((Real.sqrt B.card : ℝ) : ℂ)⁻¹ else 0\n    ∑ k, Complex.normSq (a k) * Complex.normSq (a k) = 1 / B.card"
+        },
+        {
+          "source": "formalization/Bgs/Mathlib/TwoStepObstruction.lean",
+          "source_sha256": "942848533c7bddb7ed7482b385040f164e9656e6b382042e6ce2a944b9bef7fe",
+          "declaration": "Bgs.Mathlib.doublyStochastic_power_entry_delta",
+          "kind": "theorem",
+          "line": 345,
+          "statement": "theorem doublyStochastic_power_entry_delta {P : Matrix (Fin n) (Fin n) ℝ}\n    (hrow : ∀ i, ∑ k, P i k = 1) (hcol : ∀ j, ∑ k, P k j = 1) (hnn : ∀ k l, 0 ≤ P k l)\n    {δ : ℝ} (hδ : ∀ k l, P k l ≤ δ) (h : ℕ) (hh : 2 ≤ h) (i j : Fin n) :\n    |(P ^ h) i j - 1 / n| ≤ ‖P - flatJR n‖ ^ (h - 2) * (δ - 1 / n)"
+        }
+      ],
+      "priority": "high"
+    },
+    {
+      "claim_id": "BGS-TRACE-091",
+      "claim_state": "proved",
+      "claim_title": "Sharp clock minimum and exact radial and Abel Hardy remainders",
+      "claim_contract_sha256": "59f62c582a0a6a54a8ecb618c8f2ecb318f6dca0a5ccd4f6c944e791cf530992",
+      "primary_source": "mathematics/trace-bridge/hardy_spectral_remainder.md",
+      "primary_source_sha256": "b0348248d72a57d06f99eafeafb5f5c30a8e65af4c8914f7e880081cfb6804f5",
+      "source_locator": "Section 2 radial identity (5), equality; Section 4 Abel H2 identity (9),(10)",
+      "scope_class": "general_exact_constituent",
+      "precise_match": "Exact radial ratio circle-average decomposition for |lambda_j|=1,N≥1,0<b<1, real a. Equality classification for 0<b<a<1 and arbitrary labelled phases (rotated clock).",
+      "missing_or_unmapped": "Section 4 logarithmic-derivative H² remainder and passage to Abel trace identity not established by these two theorem statements. Deleted-clock and Hardy weights are separate constituents, not automatic full proof of these formulas.",
+      "declarations": [
+        {
+          "source": "formalization/Bgs/Mathlib/HardyIdentity.lean",
+          "source_sha256": "cd197432772d13ff2e3b1d2f88d7d188a6105cd91e5f395533711c05bc447ead",
+          "declaration": "Bgs.Mathlib.radialRatio_hardy_identity",
+          "kind": "theorem",
+          "line": 228,
+          "statement": "theorem radialRatio_hardy_identity (lam : Fin N → ℂ) (hlam : ∀ j, ‖lam j‖ = 1) (hN : 1 ≤ N)\n    (a : ℝ) {b : ℝ} (hb0 : 0 < b) (hb1 : b < 1) :\n    radialRatio lam a b = 1 + (a ^ N - b ^ N) ^ 2 / (1 - b ^ (2 * N)) +\n      circleAverage (fun z => ‖hardyRem lam a b z‖ ^ 2) 0 1"
+        },
+        {
+          "source": "formalization/Bgs/Mathlib/HardyRigidity.lean",
+          "source_sha256": "72a299fba8cbd629be52d7b761d927a6b0e7e077ad4ac766680b56bdaef3ee0a",
+          "declaration": "Bgs.Mathlib.radialRatio_eq_clock_iff_rotated",
+          "kind": "theorem",
+          "line": 192,
+          "statement": "theorem radialRatio_eq_clock_iff_rotated (hN : 1 ≤ N) (x : Fin N → ℝ) {a b : ℝ}\n    (hb0 : 0 < b) (hba : b < a) (ha1 : a < 1) :\n    radialRatio (phaseEig x) a b = 1 + (a ^ N - b ^ N) ^ 2 / (1 - b ^ (2 * N)) ↔\n      IsRotatedClock x"
+        }
+      ],
+      "priority": "high"
+    },
+    {
+      "claim_id": "BGS-TRACE-092",
+      "claim_state": "proved",
+      "claim_title": "Exact positive Abel decomposition and optimal square-root clock rigidity",
+      "claim_contract_sha256": "21a5a3ec2b797a8ab78bb2e7d106c5e6bd95bc264a9410188b16024c763310a5",
+      "primary_source": "mathematics/trace-bridge/abel_clock_rigidity.md",
+      "primary_source_sha256": "3ada9ca35cbc3a2a1feb06d9c0d22bdcf7e12a91c582c22795e3aed26305b271",
+      "source_locator": "Section 1 (2) finite identity; Section 2 (5) square-root rigidity; Section 4 sharpness",
+      "scope_class": "general_exact_constituent",
+      "precise_match": "Exact finite trigonometric decomposition of 2 Abel excess into finite |trace|² spectral sum and ordered Hfun pair term. Equality iff rotated clock, strict otherwise. Scope N≥1,s>0 arbitrary labelled phases.",
+      "missing_or_unmapped": "Source presents real-line q_s periodization; not a direct compiled Poisson periodization equivalence to Hfun. Stationary local-metric coupling, empty-component handling, optimal sqrt exponent not given by finite decomposition theorem.",
+      "declarations": [
+        {
+          "source": "formalization/Bgs/Mathlib/ClockRigidity.lean",
+          "source_sha256": "001e28f56d277db66d010de406f2181bdc3fe01c7b2bccfaa78beffc0afc2cca",
+          "declaration": "Bgs.Mathlib.abelL_excess_decomposition",
+          "kind": "theorem",
+          "line": 179,
+          "statement": "theorem abelL_excess_decomposition (hN : 1 ≤ N) (x : Fin N → ℝ) (hs : 0 < s) :\n    2 * (abelL x s - 1 / (Real.exp (2 * s) - 1)) =\n      (1 / (N : ℝ) ^ 2) *\n        (∑ m ∈ (Finset.Ioo (-(N : ℤ)) N).erase 0,\n            gc N s m * ‖traceT x m.natAbs‖ ^ 2 +\n          ∑ j, ∑ k ∈ Finset.univ.erase j, Hfun N s (2 * π * (x j - x k)))"
+        },
+        {
+          "source": "formalization/Bgs/Mathlib/ClockRigidity.lean",
+          "source_sha256": "001e28f56d277db66d010de406f2181bdc3fe01c7b2bccfaa78beffc0afc2cca",
+          "declaration": "Bgs.Mathlib.abelL_eq_clock_iff",
+          "kind": "theorem",
+          "line": 322,
+          "statement": "theorem abelL_eq_clock_iff (hN : 1 ≤ N) (x : Fin N → ℝ) (hs : 0 < s) :\n    abelL x s = 1 / (Real.exp (2 * s) - 1) ↔ IsRotatedClock x"
+        },
+        {
+          "source": "formalization/Bgs/Mathlib/ClockRigidity.lean",
+          "source_sha256": "001e28f56d277db66d010de406f2181bdc3fe01c7b2bccfaa78beffc0afc2cca",
+          "declaration": "Bgs.Mathlib.abelL_gt_clock",
+          "kind": "theorem",
+          "line": 365,
+          "statement": "theorem abelL_gt_clock (hN : 1 ≤ N) (x : Fin N → ℝ) (hx : ¬ IsRotatedClock x) (hs : 0 < s) :\n    1 / (Real.exp (2 * s) - 1) < abelL x s"
+        }
+      ],
+      "priority": "high"
+    },
+    {
+      "claim_id": "BGS-TRACE-1600",
+      "claim_state": "proved",
+      "claim_title": "Literal N=41^33 Cartan transport and upper Palm tails",
+      "claim_contract_sha256": "cfa6846fc0743391443f0b3169749f3fe46acf99c74bc5b74fa136807bef7467",
+      "primary_source": "mathematics/fixed-map/native_n33_cartan_transport_upper_palm_tails.md",
+      "primary_source_sha256": "d234fd2569d6e9528f340d777bc4b7e1278e055afe0d4c5228cb4528e2b93944",
+      "source_locator": "line 94 refined J100 Palm second moment",
+      "scope_class": "finite_or_scalar_constituent",
+      "precise_match": "Exact pointwise inequality g²≤Dg+max(g²-D²,0) under g,D≥0 matches source literal formula.",
+      "missing_or_unmapped": "Transport comparison J100, mean gap normalization and numeric bounds not proved by this identity.",
+      "declarations": [
+        {
+          "source": "formalization/Bgs/NativeGreenSurvivalFinite.lean",
+          "source_sha256": "8b65b570f7520429c23f358feedc259d0258676735f041649583669397233088",
+          "declaration": "Bgs.NativeGreenSurvivalFinite.tooth_square_bound",
+          "kind": "theorem",
+          "line": 14,
+          "statement": "theorem tooth_square_bound (g d : ℝ) (hg : 0 ≤ g) (hd : 0 ≤ d) :\n    g^2 ≤ d*g+max (g^2-d^2) 0"
+        }
+      ],
+      "priority": "medium"
+    },
+    {
+      "claim_id": "BGS-TRACE-1606",
+      "claim_state": "proved",
+      "claim_title": "Actual logarithmic-clock exclusion of every exact lossless high survivor",
+      "claim_contract_sha256": "fab00e983baca7668d3b6c9d0dfcc27ac2d433d4c3d894873584f16c9c404c5f",
+      "primary_source": "mathematics/fixed-map/native_actual_log_clock_no_lossless_high_survivor.md",
+      "primary_source_sha256": "2e3ccbb7f687f4051de55c2895ef90dce689edaafe6cce1d3bb09a54ca9fd8ff",
+      "source_locator": "line 18 equation (1), raw monitor",
+      "scope_class": "finite_or_scalar_constituent",
+      "precise_match": "Scalar norm-loss telescoping and equality in monotone chain, applicable after actual unitary/projection splitting is separately proved.",
+      "missing_or_unmapped": "Native operator monitor rank, invariant permutation subspace, algebraic phase nonzero and full singular theorem not encoded. Scalar equality is NOT operator equivalence.",
+      "declarations": [
+        {
+          "source": "formalization/Bgs/NativeGreenSurvivalFinite.lean",
+          "source_sha256": "8b65b570f7520429c23f358feedc259d0258676735f041649583669397233088",
+          "declaration": "Bgs.NativeGreenSurvivalFinite.loss_telescope",
+          "kind": "theorem",
+          "line": 8,
+          "statement": "theorem loss_telescope (a b c : ℝ) :\n    a^2-c^2=(a^2-b^2)+(b^2-c^2)"
+        },
+        {
+          "source": "formalization/Bgs/NativeGreenSurvivalFinite.lean",
+          "source_sha256": "8b65b570f7520429c23f358feedc259d0258676735f041649583669397233088",
+          "declaration": "Bgs.NativeGreenSurvivalFinite.exact_norm_survivor",
+          "kind": "theorem",
+          "line": 12,
+          "statement": "theorem exact_norm_survivor (a b c : ℝ) (ha : b ≤ a) (hb : c ≤ b) (h : a=c) :\n    a=b ∧ b=c"
+        }
+      ],
+      "priority": "high"
+    },
+    {
+      "claim_id": "BGS-TRACE-1612",
+      "claim_state": "proved",
+      "claim_title": "Positive physical dark-cluster monitored escape and short-Palm selection",
+      "claim_contract_sha256": "63ba3154daeb66b3f58b7fcac1e5081761c386cb44ed866135735407f80709a6",
+      "primary_source": "mathematics/fixed-map/native_dark_cluster_escape_short_palm_selection.md",
+      "primary_source_sha256": "685a82acbaf2fb862dcaaa5a1917814b238921b6d412876353aea91da4cce7e9",
+      "source_locator": "line 71 section 4 genuine first detection tail (4)",
+      "scope_class": "finite_or_scalar_constituent",
+      "precise_match": "Scalar norm-squared telescoping identity supports summing loss after exact physical projection identity.",
+      "missing_or_unmapped": "Port survival, cyclicity, HS trace conversion and asymptotic moments remain separate mathematical/conditional argument; no full conditional survival theorem.",
+      "declarations": [
+        {
+          "source": "formalization/Bgs/NativeGreenSurvivalFinite.lean",
+          "source_sha256": "8b65b570f7520429c23f358feedc259d0258676735f041649583669397233088",
+          "declaration": "Bgs.NativeGreenSurvivalFinite.loss_telescope",
+          "kind": "theorem",
+          "line": 8,
+          "statement": "theorem loss_telescope (a b c : ℝ) :\n    a^2-c^2=(a^2-b^2)+(b^2-c^2)"
+        }
+      ],
+      "priority": "medium"
+    }
+  ]
+}

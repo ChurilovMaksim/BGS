@@ -1,0 +1,46 @@
+{
+  "issue": "The existing --publish overwrote manuscript/BGS_unified.pdf and switched current receipt to an unchunked historical path, inconsistent with the maintained exact archive workflow. Subdirectories of manuscript were accepted as build output.",
+  "repair": "Publish exact new byte parts from a successful out-of-tree build only. Require byte-exact archive receipt for current chunked artifact before switch; preserve previous direct PDF and all earlier parts. Validate source and PDF digest; reject stale receipt, overwrite, symlinks and path traversal; atomic receipt replacement. No GitHub publication or old-file deletion.",
+  "source_transitions": [
+    {
+      "path": "computations/maintenance/build_unified_manuscript.py",
+      "old_sha256": "30514f4a64eb2f8831b6b1b2047e316906b77ea9b95cbd73bb409aa1016ee12e",
+      "new_sha256": "290b29bd8686e8cc24dddf41b77ed1b5f474a7ed18d6b2d158510dd6de597d96"
+    },
+    {
+      "path": "computations/maintenance/manuscript_pdf_parts.py",
+      "old_sha256": "0eeb7297a278e02e958532f8c933a461aaa892f0fb8c43518b24b02ddb124a8b",
+      "new_sha256": "cda9c67b7d7ba3dacffa2820ed4bb7872e3824c7d05b8dfa22f9c11400d7cc93"
+    },
+    {
+      "path": "computations/maintenance/render_status.py",
+      "old_sha256": "e4d61f6c1159f1b221f2062f4a2e71e0a55537f12b58a1220873ede7734ebc76",
+      "new_sha256": "828efa3b4ac0692162905a055986120fddc4a86ea95f270a0b49cc8231552e69"
+    },
+    {
+      "path": "computations/maintenance/tests/test_manuscript_pdf_parts.py",
+      "old_sha256": "240153743408747720c529123bdb193e595f2102f2ba081f6339a808fe2ebc3f",
+      "new_sha256": "2c10a66450dd233e0b7db0c1996392064a7873ad37a53c605551d6ea8fe42baa"
+    },
+    {
+      "path": "REPRODUCE_unified.md",
+      "old_sha256": "4fc80f1b65f20bc405855599f607d3c43ea6fb38d65e338d4c4bb0a86f938984",
+      "new_sha256": "637dbba745ecbdda888262d966cd9f02c3ff2c77566eb74ef4f91d24c8c72aef"
+    }
+  ],
+  "tests": "15 ordinary and optimized artifact tests + 3 ordinary and optimized independent lock/graph tests, page count test passed. Actual full builder publication pending.",
+  "new_test_source": {
+    "path": "computations/maintenance/tests/test_manuscript_publication_lock.py",
+    "sha256": "c6a6e4328eb11e2346506e9acdb8e3969c8281d521287f3a5598af554edc2d24"
+  },
+  "additional_hostile_controls": "Independent deterministic negative tests exposed simultaneous publishers and omitted valid literal spaced input/include. Added atomic exclusive local publication lock with fail-closed stale lock, restricted braced literal parser including slash parity and comments, unchanged current canonical map of 126 reachable source files, exact graph recheck before receipt switch.",
+  "actual_cli_build_publish": "PASS",
+  "actual_pdf_sha256": "734e16a0dadb82e917949e50f1bdfbf41e47df54284d1dbb4461515f7b20cc40",
+  "actual_pdf_bytes": 18996599,
+  "actual_page_count": 3215,
+  "actual_reachable_sources": 126,
+  "historical_direct_pdf_unchanged": true,
+  "old_exact_parts_still_valid_after_publish": true,
+  "receipt_matches_verified_build_manifest": true,
+  "publication_lock_released": true
+}

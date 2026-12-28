@@ -1,4 +1,5 @@
 import Lean
+import Mathlib.Tactic.NormNum
 
 namespace Bgs.NativePinnedFineAnchoredGuard
 
@@ -29,7 +30,7 @@ theorem moments :
      (3/2 : Rat) * (2 * wMomentHalf 0) = 4 ∧
      ((3/2 : Rat)^3 * (2 * wMomentHalf 0)
        + 3 * (3/2 : Rat) * (2 * wMomentHalf 2))/2 = 363/80 := by
-  native_decide
+  norm_num [wMomentHalf]
 
 theorem fejerCanonicalConstants :
     (3/2 : Rat)^2 * (2 * wMomentHalf 0) + 2 * wMomentHalf 2 - 4 = 121/60 ∧
@@ -39,12 +40,15 @@ theorem fejerCanonicalConstants :
       (40/17) * (3/40 - (1/20 : Rat)) / ((3/40 : Rat)^3) ∧
     256 * (7/12 - (1/4 : Rat)/4) >
       (40/17) * (1/10 - (1/20 : Rat)) / ((1/10 : Rat)^3) := by
-  native_decide
+  norm_num [wMomentHalf]
 
 theorem reversedOneCycle :
     (∀ i : Fin 3, (i + 1) - 1 = i) ∧
     (∀ i : Fin 3, (i + 2) + 2 + 2 = i) ∧
     (∀ i : Fin 3, i + 2 ≠ i) ∧
     (∀ i : Fin 3, i + 2 + 2 ≠ i) := by decide
+
+#print axioms moments
+#print axioms fejerCanonicalConstants
 
 end Bgs.NativePinnedFineAnchoredGuard

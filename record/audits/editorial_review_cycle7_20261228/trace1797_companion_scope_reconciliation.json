@@ -1,0 +1,32 @@
+{
+  "claim": "BGS-TRACE-1797",
+  "source": "mathematics/fixed-map/native-weighted-complete-pin-method-obstruction.md",
+  "old_sha256": "3590faec2a0e08841e3f3258dbb029db47b4407752e30bdc55cee04278332ed1",
+  "new_sha256": "b0ab6763e4fe8d4e4622a32b772091be4e1c93f1218d762a8dfb9f16e8a8e96c",
+  "source_snapshot_links": [
+    "BGS-TRACE-1797"
+  ],
+  "changes": [
+    {
+      "before": "Hence **no growing integer degree $r=r_N\\to\\infty$ can yield an $O(N)$ positive pinned intensity upper bound by any nonnegative weighting of a complete-channel trace-norm estimate**.",
+      "after": "Hence along $N\\to\\infty$ and $r=r_N\\to\\infty$, the numerical certificate $B/N\\ge\\sqrt{\\min(r,N)/e}$ diverges. **No nonnegative weighting of this complete-channel trace-norm estimate gives an $O(N)$ numerical pinned intensity upper bound at growing degree**."
+    },
+    {
+      "before": "We now specialize to the genuine same-deck affine fibre of the native cat in F11.",
+      "after": "We now specialize to the genuine same-deck affine fibre of the native cat in F11 at integer clock $m\\ge1$."
+    },
+    {
+      "before": "Thus even if every return in this cluster were proved to have pin-sized positive intensity, the entropy factor in the linear-degree positive moment method changes from $Hm$ only to $Hm-o(N)$, not to $o(N)$. This is an exact count of the actual native grid, not a surrogate distribution.",
+      "after": "Thus even if every return in this cluster were proved to have pin-sized positive intensity, the entropy gain in the linear-degree positive moment method is at most $o(N)$: the remaining factor is at least $Hm-o(N)$, not $o(N)$. This is a rigorous upper count for the actual native grid, not a surrogate distribution or an asserted exact cardinality."
+    },
+    {
+      "before": "To lock positive intensity at scale $O(N)$ by this operator Duhamel method alone would require the even stronger $O(N^{-1/2})$ closeness of the two unitaries (using the trace difference at most $N\\|V-W\\|$), or control of their scalar traces by another mechanism.",
+      "after": "For a reference with trace $O(\\sqrt N)$, an operator-norm certificate $\\|V-W\\|=O(N^{-1/2})$ suffices for a trace difference $O(\\sqrt N)$, since $|\\operatorname{Tr}V-\\operatorname{Tr}W|\\le N\\|V-W\\|$. A certificate $o(N^{-1/2})$ suffices for a squared-intensity difference $o(N)$. These are sufficient requirements on this particular Duhamel upper-certificate route, not necessary conditions for actual scalar trace or intensity agreement."
+    },
+    {
+      "before": "A genuine exponential-scale entropy reduction would require a positive density of separated dates, or another readout using actual noncommutative cancellation.",
+      "after": "For a family defined by this separation-calendar budget, an exponential-scale cardinality gain along a subsequence requires a positive density of allowed separated dates along that subsequence; this is not sufficient. Alternatively, a different readout using actual noncommutative cancellation would have to be established."
+    }
+  ],
+  "scope": "Correct the necessary-versus-sufficient distinction for the Duhamel upper certificate, exact numerical bound with both N and r growing, and upper-count entropy gain; no lower bound for actual scalar trace or matrix distance. No theorem status change."
+}

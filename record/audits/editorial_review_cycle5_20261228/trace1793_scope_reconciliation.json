@@ -1,0 +1,25 @@
+{
+  "claim_id": "BGS-TRACE-1793",
+  "source": "mathematics/fixed-map/native-joint-all-p-galois-phase-independence.md",
+  "old_sha256": "4e91ca0c15187e145c38ed9c2d8d413e07c416a6476cce166a6c8bfc37647267",
+  "new_sha256": "8fc5b7a5b34252d08d8dc3bb5332e094fcde53180af9c01c9eeb36e9abf2e64c",
+  "changes": [
+    {
+      "before": "Write U_j(s) for these actual 2φ(N) combined alternatives, U_0 the original.",
+      "after": "Write U_j(s) for the actual family of 2φ(N) distinct combined members, including the original U_0."
+    },
+    {
+      "before": "For every nonzero real algebraic s_0 and every finite selection of these alternatives,",
+      "after": "For every nonzero real algebraic s_0 and every finite selection of distinct other members (excluding U_0),"
+    },
+    {
+      "before": "The arbitrary-charge orbit sizes follow exactly as in TRACE1005/1743 from this monodromy or from the elementary transposition comparison of root ratios (a nonconstant charge cannot be algebraic in a full symmetric secular splitting field).",
+      "after": "The arbitrary-charge orbit sizes follow exactly as in TRACE1005/1743 from this monodromy or from the elementary transposition comparison of root ratios: a nonconstant charge product has degree N!/Π_c m_c(u)! ≥ N over K and, after specialization, is not an algebraic number."
+    },
+    {
+      "before": "This statement remains finite-N and late-clock, has no uniform clock threshold,",
+      "after": "This statement takes the integer Cesàro limit at fixed N and has no uniform clock threshold,"
+    }
+  ],
+  "scope": "Editorial and logical scope reconciliation. No proof upgrade: distinct other members, fixed N, base-field degree versus algebraic number after specialization. Existing compositum and monodromy arguments unchanged."
+}

@@ -1,0 +1,17 @@
+{
+  "baseline": "5bbecddfb512a07dfd8d392eca971bd70d043a2b",
+  "path": "formalization/Bgs/NativeIntrinsicCellGuard.lean",
+  "old_sha256": "20e4bdf770dbed3e91ecdda77867fd844faccd76618fff8f5603b832d05403d7",
+  "new_sha256": "21471899610f16f4727d57b690fcff56a038ceb9ba2d1108a3978982be4cac11",
+  "patch_sha256": "97e69644c8042fafcc401853110e03dd06552fdc776dbc1647fdf4663da7fc97",
+  "source": "mathematics/fixed-map/physical_native_four_switches_intrinsic_cell.md",
+  "source_sha256": "b4136c5de0af5bd390edfbf31a8212f4c6f048567a4fda1996253ec47701bc6e",
+  "claim_id": "BGS-TRACE-599",
+  "claim_entry_sha256": "e1d788da5e256c4d20e92418221e08ceaaaac8753451d009224871f5db3faefd",
+  "statement": "theorem holderGraphContraction : (172 : ℕ)^100 * 5829^99 < 1000^199 ",
+  "statement_sha256": "02cbf45b892204ad5a4148abfed7a35eb5dcf50285c5af47256b6794ffc65bb7",
+  "compiler_command": "lake env lean -t 0 -M 1800 -j 1 candidates/NativeIntrinsicCellGuard.lean (pinned Mathlib environment)",
+  "compiler_exit": 0,
+  "log_sha256": "47ba98bb5c96795488137c69c2b96d4555241120fa21620e3dc70ce40dfd2b7a",
+  "scope": "one native finite Holder contraction scalar changed to kernel, other two existing theorem proofs unchanged and recompiled; imports narrowed to explicit ring/rat lemmas, no graph regularity proof or local signed-law closure"
+}

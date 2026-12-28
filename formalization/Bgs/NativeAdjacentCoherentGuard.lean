@@ -33,7 +33,7 @@ abbrev allDiv (x : Mat) (v : Int) : Prop :=
 
 theorem catOrderSeed :
     powMat 3 2 = ⟨2,0,0,2⟩ ∧ powMat 3 4 = ident ∧
-    powMat 9 4 = ⟨1,3,6,1⟩ := by native_decide
+    powMat 9 4 = ⟨1,3,6,1⟩ := by decide +kernel
 
 theorem firstLinearPair :
     let n : Nat := 81
@@ -44,7 +44,7 @@ theorem firstLinearPair :
       det (subI (powMat 3 k)) % 3 ≠ 0 ∧
       det (subI (powMat 3 l)) % 3 ≠ 0 ∧
       det (subI (powMat 3 (l-1))) % 3 ≠ 0 ∧
-      allDiv A 9 ∧ det (divMat A 9) % 3 ≠ 0 := by native_decide
+      allDiv A 9 ∧ det (divMat A 9) % 3 ≠ 0 := by decide +kernel
 
 theorem secondLinearPair :
     let n : Nat := 729
@@ -55,6 +55,10 @@ theorem secondLinearPair :
       det (subI (powMat 3 k)) % 3 ≠ 0 ∧
       det (subI (powMat 3 l)) % 3 ≠ 0 ∧
       det (subI (powMat 3 (l-1))) % 3 ≠ 0 ∧
-      allDiv A 27 ∧ det (divMat A 27) % 3 ≠ 0 := by native_decide
+      allDiv A 27 ∧ det (divMat A 27) % 3 ≠ 0 := by decide +kernel
 
 end Bgs.NativeAdjacentCoherentGuard
+
+#print axioms Bgs.NativeAdjacentCoherentGuard.catOrderSeed
+#print axioms Bgs.NativeAdjacentCoherentGuard.firstLinearPair
+#print axioms Bgs.NativeAdjacentCoherentGuard.secondLinearPair

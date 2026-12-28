@@ -299,7 +299,7 @@ def render_manuscript_readme(path: Path) -> str:
                and type(receipt.get("page_count")) is int and receipt["page_count"] > 0)
     lines = [MANUSCRIPT_BEGIN, "", "## Checked-in PDF artifact", ""]
     if chunked:
-        lines += ["The full current PDF is stored as verified exact byte parts because the Git connector has a request-size limit. The direct `BGS_unified.pdf` is the previous historical snapshot, not this build.", "", "Reconstruct the identical PDF with `python computations/maintenance/manuscript_pdf_parts.py --output BGS_unified_current.pdf` from the repository root.", ""]
+        lines += ["The full current PDF is stored as verified exact byte parts for reproducible artifact transport. The direct `BGS_unified.pdf` is a historical snapshot, not this build.", "", "Reconstruct the identical PDF with `python computations/maintenance/manuscript_pdf_parts.py --output BGS_unified_current.pdf` from the repository root.", ""]
         lines += [f"- [{Path(part['path']).name}]({Path(part['path']).relative_to('manuscript').as_posix()}) — {part['bytes']} bytes." for part in receipt['pdf_parts']]
         lines.append("")
     if matched:
@@ -307,21 +307,21 @@ def render_manuscript_readme(path: Path) -> str:
                   f"{receipt['started_utc'][:10]} with {receipt['engine']}.", "",
                   f"SHA-256: `{pdf_hash}`.", ""]
         sources = receipt.get("source_sha256", {})
-        # The builder records the exact reachable TeX graph. A changed master,
-        # newly wired file, section, or generated appendix invalidates freshness.
-        source_match = bool(sources) and "manuscript/BGS_unified.tex" in sources
-        for rel, expected in sources.items():
-            target = ROOT / rel
-            if not target.resolve().is_relative_to((ROOT / "manuscript").resolve()) or not target.is_file() or digest(target) != expected:
-                source_match = False
-                break
+        try:
+            from .build_unified_manuscript import inputs
+        except ImportError:
+            from build_unified_manuscript import inputs
+        try:
+            source_match = bool(sources) and inputs(ROOT)==sources
+        except (ValueError,OSError):
+            source_match = False
         lines.append("The recorded TeX input hashes match the checked-in source." if source_match else
                      "**The TeX inputs have changed since this build.** The PDF is a historical snapshot until rebuilt.")
     else:
         lines += ["**The checked-in PDF does not match the stored build receipt.** "
                   "Its page count and source correspondence are not certified here.", "", f"SHA-256: `{pdf_hash}`."]
     lines += ["", "[Build receipt](current_snapshot.json). Typesetting verification does not certify mathematical truth.",
-              "", "To publish a new verified snapshot, run the manuscript builder with `--publish`, then rerun `render_status.py`.",
+              "", "To store a new verified snapshot, first archive the exact current receipt using the history procedure below; run the manuscript builder with `--publish --artifact-label NEW_LABEL`, then rerun `render_status.py`. The builder never overwrites the historical direct PDF or deletes prior byte parts.",
               "", MANUSCRIPT_END]
     return current[:left] + "\n".join(lines) + current[right + len(MANUSCRIPT_END):]
 

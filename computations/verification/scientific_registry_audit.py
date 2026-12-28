@@ -41,9 +41,19 @@ def load(path: Path) -> dict:
         fail(f"invalid JSON {path.relative_to(ROOT)}: {exc}")
 
 def require_path(rel: str, *, allow_build: bool = False) -> None:
+    # Registered evidence must be reproducible from this repository, not a
+    # machine-specific absolute path or a path escaping the checked source tree.
+    if not isinstance(rel, str) or not rel or Path(rel).is_absolute():
+        fail(f"registered path must be relative to repository: {rel!r}")
+    canonical = rel[:-1] if rel.endswith("/") else rel
+    if any(part in {"", ".", ".."} for part in canonical.split("/")) or "\\" in rel:
+        fail(f"registered path is not a canonical POSIX repository path: {rel!r}")
+    path = ROOT / rel
+    resolved = path.resolve()
+    if not resolved.is_relative_to(ROOT.resolve()) or path != resolved:
+        fail(f"registered path escapes repository or uses a noncanonical alias: {rel}")
     if allow_build and rel.startswith("build/"):
         return
-    path = ROOT / rel
     if not path.exists():
         fail(f"registered path does not exist: {rel}")
 
@@ -307,6 +317,77 @@ def audit_graph(claims: dict[str, dict]) -> None:
     for node in sorted(ids):
         dfs(node)
 
+def audit_nonproved_dependency_edges(claims: dict[str, dict]) -> None:
+    """Require explicit adjudication of every proved-to-nonproved edge.
+
+    This metadata check does not prove that the declared scope is correct.
+    """
+    data = load(ROOT / "record/reviewed_nonproved_dependencies.json")
+    if data.get("schema") != "bgs-reviewed-nonproved-dependency-v1" or not data.get("scope"):
+        fail("nonproved dependency review schema/scope invalid")
+    observed = {(row["id"], dep): claims[dep]["state"]
+                for row in claims.values() if row["state"] == "proved"
+                for dep in row.get("dependencies", [])
+                if claims[dep]["state"] != "proved"}
+    reviewed = {}
+    allowed = {"definition_only", "context_only", "discharged_or_proved_constituent"}
+    for row in data.get("edges", []):
+        edge = (row.get("claim"), row.get("dependency"))
+        if edge in reviewed:
+            fail(f"duplicate nonproved dependency review: {edge}")
+        if row.get("classification") not in allowed or not isinstance(row.get("scope"), str) or not row["scope"].strip():
+            fail(f"missing explicit nonproved dependency classification/scope: {edge}")
+        review = row.get("review")
+        if not isinstance(review, str):
+            fail(f"missing nonproved dependency review source: {edge}")
+        source = (ROOT / review).resolve()
+        if not source.is_relative_to(ROOT.resolve()) or not source.is_file():
+            fail(f"missing or unsafe nonproved dependency review source: {edge}")
+        reviewed[edge] = row.get("dependency_state")
+    if reviewed != observed:
+        missing = sorted(observed.keys() - reviewed.keys())
+        stale = sorted(reviewed.keys() - observed.keys())
+        changed = sorted(k for k in observed.keys() & reviewed.keys() if observed[k] != reviewed[k])
+        fail(f"nonproved dependency edges need scoped review: missing={missing}, stale={stale}, changed={changed}")
+
+def audit_partial_review_dependency_edges(claims: dict[str, dict], partial: dict[str, dict]) -> None:
+    """Keep archived partial-audit dependencies distinct from registry proof state.
+
+    An explicitly classified edge is still not an independent mathematical proof.
+    Even a currently open/conditional consumer must not silently lose its scope.
+    """
+    data = load(ROOT / "record/reviewed_partial_audit_dependencies.json")
+    if data.get("schema") != "bgs-reviewed-partial-audit-dependency-v1" or not data.get("scope"):
+        fail("partial-audit dependency review schema/scope invalid")
+    if data.get("partial_review_claims") != partial:
+        fail("partial-audit claim census changed; review its dependencies explicitly")
+    observed = {(row["id"], dep): (row["state"], claims[dep]["state"])
+                for row in claims.values() for dep in row.get("dependencies", [])
+                if dep in partial}
+    reviewed = {}
+    allowed = {"conditional_historical_premise", "open_inherited_premise",
+               "independent_fresh_replacement", "arithmetic_input_only",
+               "archived_finite_evidence_only"}
+    for row in data.get("edges", []):
+        edge = (row.get("claim"), row.get("dependency"))
+        if edge in reviewed:
+            fail(f"duplicate partial-audit dependency review: {edge}")
+        if row.get("classification") not in allowed or not isinstance(row.get("scope"), str) or not row["scope"].strip():
+            fail(f"missing explicit partial-audit dependency classification/scope: {edge}")
+        reviews = row.get("reviews")
+        if not isinstance(reviews, list) or not reviews or any(not isinstance(rel, str) for rel in reviews):
+            fail(f"missing partial-audit dependency review sources: {edge}")
+        for rel in reviews:
+            require_path(rel)
+            if not (ROOT / rel).is_file():
+                fail(f"partial-audit dependency review source is not a file: {rel}")
+        reviewed[edge] = (row.get("consumer_state"), row.get("dependency_state"))
+    if reviewed != observed:
+        missing = sorted(observed.keys() - reviewed.keys())
+        stale = sorted(reviewed.keys() - observed.keys())
+        changed = sorted(k for k in observed.keys() & reviewed.keys() if observed[k] != reviewed[k])
+        fail(f"partial-audit dependency edges need scoped review: missing={missing}, stale={stale}, changed={changed}")
+
 def audit_papers(claims_by_id: dict[str, dict], claim_ids: set[str], external_ids: set[str]) -> None:
     if not PAPERS.is_dir():
         fail("papers/ is missing")
@@ -537,6 +618,7 @@ def main() -> int:
     audit_ledger_consistency(claim_ids)
     external_ids = audit_external(claims)
     audit_graph(claims)
+    audit_nonproved_dependency_edges(claims)
     audit_papers(claims, claim_ids, external_ids)
     audit_python_pins()
     audit_generated_and_environment()
@@ -551,6 +633,7 @@ def main() -> int:
     issues = reviewed_snapshot_issues(legacy)
     if any(issues.values()):
         fail("historical audited claim source/contract drift: " + json.dumps(issues, ensure_ascii=False))
+    audit_partial_review_dependency_edges(claims, legacy["partial_review_claims"])
     print(
         f"scientific-registry-audit: OK "
         f"({len(claim_ids)} claims, {len(external_ids)} external dependencies)"

@@ -66,6 +66,7 @@ class ReplayTest(unittest.TestCase):
             # This miniature fixture has only the dependency producers it tests.
             with patch.object(runner,'ROOT',root),patch.object(sys,'argv',argv), \
                  patch.object(runner,'HILBERT_STANDALONE_CHECKS',frozenset()), \
+                 patch.object(runner,'REVIEWED_ROOT_STANDALONE_CHECKS',frozenset()), \
                  patch.object(runner,'validate_versions',return_value=[]),contextlib.redirect_stdout(io.StringIO()):
                 with self.assertRaisesRegex(SystemExit,'Verification failed'):runner.main()
             result=json.loads((build/'result.json').read_text())

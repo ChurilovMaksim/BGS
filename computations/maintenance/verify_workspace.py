@@ -16,6 +16,7 @@ from pathlib import Path
 import platform
 import re
 import shlex
+import stat
 import subprocess
 import sys
 import time
@@ -44,6 +45,69 @@ REPLAY_ARTIFACT_OPTIONS = {
     'fractional_hamming_network': '--output-dir',
     'fractional_hamming_offcharge_bound': '--output-dir',
 }
+
+
+# Only explicit dispatcher output contracts are checked. A stdout-only
+# verifier is not required to write a file. For directory-producing routes,
+# name the concrete artifacts their maintained entrypoints promise.
+OUTPUT_DIRECTORY_FILES = {
+    'actual_algebra_check': ('actual_algebra_results.json',),
+    'actual_factor_check': ('actual_factor_results.json',),
+    'actual_field_check': ('actual_field_results.json',),
+    'actual_casoratian_check': ('actual_casoratian_results.json',),
+    'frozen_antireversor': ('certificate_result.json', 'certificate_polynomial.csv', 'certificate_polynomial_7.csv'),
+    'replay_spectral_corpus': ('receipt.json',),
+    'intermediate_old_layers_certificates': tuple(f'{i}/actual.json' for i in range(6)),
+    'balanced_pair_schur': ('execution_manifest.json', 'comparison.json'),
+    'charge_strengthening_replay': ('replay_manifest.json',),
+    'research_checkpoint_replay': ('replay_manifest.json',),
+    'wave2_portable_replay': ('replay_manifest.json',),
+    'wave3_checked_replay': ('replay_manifest.json',),
+    **{name: ('execution_receipt.json',) for name in REPLAY_ARTIFACT_OPTIONS
+       if name.startswith('fractional_hamming_')},
+}
+
+
+def required_output_files(name: str, command: list[str]) -> list[Path]:
+    """Return only concrete files promised by this dispatched invocation."""
+    paths = []
+    for option in ('--output', '--output-dir', '--replay-output-dir', '--replay'):
+        if option not in command:
+            continue
+        target = Path(command[command.index(option)+1])
+        if name in OUTPUT_DIRECTORY_FILES and option != '--replay':
+            paths.extend(target / rel for rel in OUTPUT_DIRECTORY_FILES[name])
+        elif option in ('--output-dir', '--replay-output-dir'):
+            raise ValueError(f'No named output-artifact contract for {name}: {option}')
+        else:
+            paths.append(target)
+    return paths
+
+
+def artifact_fingerprint(path: Path, logs: Path) -> tuple | None:
+    """Reject symlink/nonregular targets and symlink ancestors before reading.
+
+    A missing file is allowed before execution. A returned fingerprint includes
+    both content and file identity/timestamps so untouched stale output is not
+    accepted as newly produced, even if its bytes look valid.
+    """
+    path = path.absolute()
+    logs = logs.absolute()
+    if not path.is_relative_to(logs):
+        raise ValueError(f'Declared output must be under logs: {path}')
+    for q in (path, *path.parents):
+        if q == logs:
+            break
+        if q.is_symlink():
+            raise ValueError(f'Declared output is a symlink or has a symlink ancestor: {q}')
+    try:
+        info = path.lstat()
+    except FileNotFoundError:
+        return None
+    if not stat.S_ISREG(info.st_mode):
+        raise ValueError(f'Declared output is not a regular file: {path}')
+    h = sha256(path)
+    return (info.st_dev, info.st_ino, info.st_size, info.st_mtime_ns, info.st_ctime_ns, h)
 
 
 # One unchanged exact N4 packet now has a declared 600 CPU / 660 wall budget.
@@ -79,8 +143,132 @@ HILBERT_STANDALONE_CHECKS = frozenset({
 })
 
 
+# Independently executed bounded, claim-linked top-level controls (review 2026-12-28).
+# Keep this explicit: other top-level programs may be library fragments or heavy
+# generators and must not enter default CI solely from lexical heuristics.
+REVIEWED_ROOT_STANDALONE_CHECKS = frozenset({
+    'native_all_rank_tail_transfer_exact',
+    'native_all_vertical_midpoint_exact',
+    'native_caustic_echo_arithmetic_exact',
+    'native_far_generic_green_exact',
+    'native_fine_block_residue_exact',
+    'native_four_cycle_spline_cutoff_exact',
+    'native_near_block_noise_kinetic_exact',
+    'native_principal_caustic_slopes_exact',
+    'native_uncharged_full_cue_limit',
+    'native_uncharged_hall_littlewood_exact',
+    'native_vertical_caustic_fejer_exact',
+    'verify_native_green_optimal_lie',
+    # Second bounded review tranche (all executed in isolation, 2026-12-28).
+    'explicit_probe_odd_orbit_replay_20261211',
+    'native_far_relative_area_exact',
+    'native_forward_two_two_replay_20261211',
+    'native_offset_curvature_exact',
+    'replay_edge_prediction_cutoff',
+    'replay_native_physical_planck_graphs',
+    'replay_native_physical_plateau_open_derivative',
+    'verify_circular_green_phase_stability',
+    'verify_native_dark_escape_krylov',
+    'verify_neumann_adaptive_genus_independent',
+    'verify_neumann_arbitrary_word_winding',
+    'verify_neumann_critical_rankone',
+    'verify_neumann_even_stationary_charge',
+    'verify_neumann_haar_finite_34_41',
+    'verify_neumann_native_harmonic_schur_repeated_independent',
+    'verify_neumann_native_joint_alternatives',
+    'verify_neumann_native_joint_alternatives_independent',
+    'verify_neumann_profile_rigidity_independent',
+    # Third bounded review tranche (separate fail-closed rational CUE regression).
+    'native_block_krylov_opening_exact',
+    'native_fixed_mask_robust_backbone_exact',
+    'native_hamiltonian_ellipticity_integer',
+    'native_lacunary_cubic_trace_exact',
+    'native_maximal_rank_determinant_exact',
+    'native_restart_fusion_exact',
+    'native_transport_bessel_bound_exact',
+    'native_two_mark_cutoff_exact',
+    'native_uncharged_cue_toeplitz_exact',
+    'native_uncharged_cycle_exact',
+    'native_uncharged_two_cycle_cue',
+    'replay_native_multihole_shells',
+    'verify_native_coherent_magnetic_deck',
+    'verify_native_endpoint_prefix',
+    'verify_native_mixed_and_signed_carry',
+    'verify_native_moving_deck_first_exit',
+    'verify_native_n33_cartan_upper_palm',
+    'verify_neumann_growing_critical_degree',
+    'verify_neumann_heisenberg_strong_genus',
+    'verify_prefix_abel_radial_extremizers',
+    # Fourth bounded review tranche (independent normal and optimized controls).
+    'replay_native_all_power_weyl_axes',
+    'replay_prime_aggregate',
+    'verify_grothendieck_hard_monitor_exact_power_moments',
+    'verify_native_clustered_full_prefix',
+    'verify_native_dense_sphere_and_fejer',
+    'verify_native_magnetic_scalar_strict_decay',
+    'verify_native_positive_density_clustered_carry',
+    'verify_neumann_complete_channel_absolute_pin',
+    'verify_neumann_conditioned_moment_entropy',
+    'verify_neumann_first_clock_half_character',
+    'verify_neumann_large_beta_layer_cake',
+    'verify_neumann_marginal_escape',
+    'verify_neumann_native_bounded_schmidt_collective_gap',
+    'verify_neumann_native_bounded_schmidt_quadratic_compression',
+    'verify_neumann_native_broad_monitor_exact_logarithmic_leakage',
+    'verify_neumann_native_compatible_charged_hilbert_schmidt',
+    'verify_neumann_native_gibbs_homoclinic_conditional_net',
+    'verify_neumann_native_projective_anchor_product',
+    'verify_neumann_native_projective_anchor_product_independent',
+    'verify_neumann_pair_clock_window',
+    # Fifth bounded review tranche (including dark-cycle dependency routes).
+    'native_n33_signed_undressed_deficit_exact_replay',
+    'replay_block_shift_ward',
+    'replay_edge_shared_erasure',
+    'replay_native_41_coarse_prefix_modular_phase',
+    'replay_native_41_dark_cycle_literal_attenuation',
+    'replay_native_41_dark_three_switch_certified',
+    'replay_native_41_dark_two_switch_phase_split',
+    'replay_native_41_full_residue_literal_n32',
+    'replay_native_41_full_residue_near_swap_order',
+    'replay_native_41_full_residue_spin_quartic',
+    'replay_native_all_power_reflection_cubic',
+    'replay_native_first_shell_schur',
+    'replay_native_radial_parity_joint_independent',
+    'verify_blaschke_sharp_void',
+    'verify_cue_fourier_hard_reference',
+    'verify_long_clock_gaussian',
+    'verify_macroscopic_coarse_commutant',
+    'verify_neumann_native_nonpair_leaf_line_porosity',
+    'verify_neumann_native_second_clock_protected_parity',
+    'verify_neumann_native_sum_graph_monitor_rank',
+    # Sixth bounded review tranche (finite arithmetic and outward interval checks).
+    'balanced_rounding_fixture_20261027',
+    'certify_7power_full_cotangent_signs',
+    'certify_7power_protected_second_order',
+    'certify_7power_unit_cotangent_signs',
+    'explicit_probe_log_field_replay_20261211',
+    'forward_position_distortion_replay_20261211',
+    'replay_7power_fixed_tau_grid_scales',
+    'replay_7power_full_twirl_kernel',
+    'replay_7power_ordered_average_gap',
+    'replay_7power_protected_fold_density',
+    'replay_7power_protected_fold_grid',
+    'replay_composite_maximal_runs',
+    'replay_mixed_clock_ward',
+    'replay_native_physical_literal_shell_calibration',
+    'replay_native_physical_plateau_far_transfer',
+    'replay_native_physical_shallow_shell',
+    'replay_native_physical_split_line_quadrature_signed',
+    'replay_native_physical_two_windows',
+    'replay_native_planck_deck_window_geometry',
+    'replay_native_rank3_terminal_ttstar_exact',
+})
+
+
 def is_root_python_check(path: Path) -> bool:
-    return path.stem in HILBERT_STANDALONE_CHECKS or '__main__' in path.read_text(encoding='utf-8')
+    return (path.stem in HILBERT_STANDALONE_CHECKS
+            or path.stem in REVIEWED_ROOT_STANDALONE_CHECKS
+            or '__main__' in path.read_text(encoding='utf-8'))
 
 
 MOMENTUM_REPLAY = 'momentum_phase_cue'
@@ -328,6 +516,9 @@ def main() -> None:
     missing_hilbert=sorted(n for n in HILBERT_STANDALONE_CHECKS if not (verification_dir/(n+'.py')).is_file())
     if missing_hilbert:
         parser.error('Missing explicit Hilbert standalone verifiers: '+', '.join(missing_hilbert))
+    missing_reviewed=sorted(n for n in REVIEWED_ROOT_STANDALONE_CHECKS if not (verification_dir/(n+'.py')).is_file())
+    if missing_reviewed:
+        parser.error('Missing explicit reviewed root standalone verifiers: '+', '.join(missing_reviewed))
     for p in sorted(verification_dir.glob('*.py')):
         if not is_root_python_check(p):continue
         if p.stem=='check_resonance_certificate':
@@ -351,7 +542,18 @@ def main() -> None:
             # v1's historical exact-reference replay remains runnable
             # manually, but cannot be a cross-CPU scientific release gate.
             cmd=[sys.executable,str(p.with_name('wave2_portable_replay.py')),'--check-sources']
-        if p.stem=='pell_floquet_regression':
+        if p.stem=='run_curated_legacy_light':
+            # This newly added opt-in replay lane has a separate pinned Flint
+            # environment. Default CI validates its exact manifest selection;
+            # the unit suite checks both manifests and fail-closed mutations.
+            # Full optional runs are archived separately, not silently launched
+            # under the ordinary requirements or substituted for other gates.
+            cmd+=['--list']
+        elif p.stem=='legacy_receipt_replay':
+            # No selectors merely prints help with exit zero. Validate the
+            # complete archived replay selection without executing the raw jobs.
+            cmd+=['--all','--list']
+        elif p.stem=='pell_floquet_regression':
             cmd+=['--cpp',str(args.build/'pell_pair_orthogonality')]
         elif p.stem in {'actual_algebra_check', 'actual_factor_check', 'actual_field_check', 'actual_casoratian_check'}:
             cmd+=['--output',str(args.logs/'actual_commutant')]
@@ -444,13 +646,36 @@ def main() -> None:
             cmd = [cmd[0], str(staged), *cmd[2:]]
         executable=Path(cmd[0])
         executable_hash=sha256(executable) if executable.is_file() else None
+        expected_outputs = required_output_files(name, cmd)
+        if fresh is not None:
+            expected_outputs.append(fresh)
+        output_records = []
+        output_error = None
         with log.open('w') as stream:
             try:
-                code=subprocess.run(cmd,cwd=ROOT,env=env,stdout=stream,
-                                    stderr=subprocess.STDOUT,timeout=check_timeout_seconds(name)).returncode
-            except subprocess.TimeoutExpired:code=124
-            except OSError as exc:
-                stream.write(str(exc)+'\n');code=127
+                before_outputs = {p: artifact_fingerprint(p, args.logs) for p in expected_outputs}
+            except (ValueError, OSError) as exc:
+                output_error = str(exc)
+                stream.write(output_error+'\n');code=125
+            else:
+                try:
+                    code=subprocess.run(cmd,cwd=ROOT,env=env,stdout=stream,
+                                        stderr=subprocess.STDOUT,timeout=check_timeout_seconds(name)).returncode
+                except subprocess.TimeoutExpired:code=124
+                except OSError as exc:
+                    stream.write(str(exc)+'\n');code=127
+                # Preserve the producer's nonzero/timeout status. Only a would-be
+                # successful run is additionally gated on its declared outputs.
+                if code == 0:
+                    try:
+                        for p, before in before_outputs.items():
+                            after=artifact_fingerprint(p, args.logs)
+                            if after is None or after[2] == 0 or after == before:
+                                raise ValueError(f'Missing, empty, or untouched stale declared output: {p}')
+                            output_records.append({'path':str(p),'bytes':after[2],'sha256':after[-1]})
+                    except (ValueError, OSError) as exc:
+                        output_error=str(exc)
+                        stream.write(output_error+'\n');code=125
         unchanged=source.is_file() and source_hash==sha256(source)
         staged_unchanged = (staged is None or (staged.is_file() and not staged.is_symlink()
                                               and sha256(staged) == source_hash))
@@ -464,6 +689,8 @@ def main() -> None:
              'seconds':round(time.monotonic()-start,3),
              'declared_wall_timeout_seconds':check_timeout_seconds(name),
              'log_sha256':sha256(log)}
+        if expected_outputs:
+            row.update(declared_output_artifacts=output_records, output_artifact_error=output_error)
         if staged is not None:
             row.update(staged_source=str(staged), staged_source_unchanged=staged_unchanged,
                        output_artifact=str(fresh),

@@ -1,0 +1,409 @@
+{
+  "scope": "finite replays, not complete analytic proof or Lean compilation",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "replays": [
+    {
+      "file": "computations/verification/replay_legacy_batch99_receipts.py",
+      "sha256": "45b7997b583ad366a5c7ff2e02d12968f36dc240f182945ddb5aedddee0839ee",
+      "claims": [
+        "BGS-TRACE-208"
+      ],
+      "batches": [
+        99
+      ],
+      "return_code": 0,
+      "stdout_sha256": "70dc680f0686806a55a879895e5c85df8123d68a23b88e098a6a900062691d08",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "549 12 1779–1789: exact rational exponents, radical margins, seam, binary, factorial and Bell guards passed; Bell cases 37\n551 10 PASS: independent literal Weyl carrier/order and deck orbit counts; Chebyshev and protected colors; exact tent integrals, 100 Laguerre triangular/Hardy identities; cubic trace sign; independent q-half dual-number continuant derivative -2η and irreducible degree multiset.\nTRACE173 partial 4-subcase interval receipt census 46 / 93\n223_rest strict rational scalar redecisions from archived fresh norm receipts 122\n208_rest strict rational scalar redecisions from archived fresh norm receipts 4\nTRACE223: 6 count3 and 6 disc1 strict archived fresh receipts; 122 common and tightened strict radii redecided.\ntightened radius M0,M1 pass counts 28 28\nPASS: scope-limited numerical receipt checks; underlying raw matrix generation and contour evaluation separately reproduced by portable run, not this driver.\n",
+      "stderr": "",
+      "elapsed_seconds": 25.902
+    },
+    {
+      "file": "computations/verification/replay_legacy_critical_bezout.py",
+      "sha256": "acef3df29dc4d24a3898259e324496b3218b8b4d1a61c4ac114972bcc7a77b4e",
+      "claims": [
+        "BGS-TRACE-1406"
+      ],
+      "batches": [
+        87
+      ],
+      "return_code": 0,
+      "stdout_sha256": "9f4451517e2d7e56246a7929a9703e99eb1042b86970cdaec65d012f06d26c96",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "Minus literal polynomial, Bezout, and endpoint checks PASS: (98, 37)\nPlus literal polynomial, Bezout, and endpoint checks PASS: (26, 30)\n",
+      "stderr": "",
+      "elapsed_seconds": 1.19
+    },
+    {
+      "file": "computations/verification/replay_legacy_fresh_certificate_receipts.py",
+      "sha256": "ab0b2121f0561608ea4fe372bd0c10f5557d138c81a2f7a7854e34929977fcc7",
+      "claims": [
+        "BGS-TRACE-173",
+        "BGS-TRACE-208",
+        "BGS-TRACE-326"
+      ],
+      "batches": [
+        96
+      ],
+      "return_code": 0,
+      "stdout_sha256": "7f5d1cc35b3dbacc66f01f81a919d2afcf4120d2ee04a87f215a4a29109cdb5a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "PASS: exact archived receipt endpoint/count/hash/partition checks; not raw full large-matrix replay.\n",
+      "stderr": "",
+      "elapsed_seconds": 0.054
+    },
+    {
+      "file": "computations/verification/replay_legacy_full_chain_receipts.py",
+      "sha256": "6d93d5c2274979647291261762da5008d0464aca17f97e371b2591e5ca0dfc42",
+      "claims": [
+        "BGS-TRACE-326"
+      ],
+      "batches": [
+        98
+      ],
+      "return_code": 0,
+      "stdout_sha256": "440f000dea585df47b7b0a7ae3eb902c0ea1bdc0f7eaa14c896bf2c4ad6a03b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "PASS: all 3660 raw row keys, 2048 table rows, archived digests, exact final scalar redecision; raw CA-fp/Arb commands in portable bundle.\n",
+      "stderr": "",
+      "elapsed_seconds": 0.369
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace03400340_reconstructed_kp.py",
+      "sha256": "f65bf2edc12d08095fd96037624210e50e0175ffe71c56b69b44cf9ddffb5ede",
+      "claims": [
+        "BGS-TRACE-340"
+      ],
+      "batches": [
+        96
+      ],
+      "return_code": 0,
+      "stdout_sha256": "92a6f67bb5ad09c54cdaa8d51bfed3490779f8f8697fdd7cbdf8ecca35e0c12a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "0.00441 0.001113 0.00263 0.00035167194122130474 0.006511739557295803 0.0026202794771218478 0.001112069001250333 0.004325219852680465 True True True\n0.00441 0.001113 0.00264 0.00035167194122130474 0.006511739557295803 0.002620462903105081 0.001112224701809293 0.004325219852680465 True True True\n0.002672 0.001089 0.00259 2.4882430498538265e-06 2.4574546326193095e-05 0.002564859065382279 0.00108824335411993 0.0026210031523150926 True True True\n",
+      "stderr": "",
+      "elapsed_seconds": 17.1
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace06390639_repair.py",
+      "sha256": "9c9643be943773aab2c9d1b34527c265fbc68c4d4e47b5daefcaf68ce10f0266",
+      "claims": [
+        "BGS-TRACE-639"
+      ],
+      "batches": [
+        95
+      ],
+      "return_code": 0,
+      "stdout_sha256": "c73c5035fd0250f5b3f3c80eb6741d9c15d02306daae9b61b62a06c1707003ea",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "perfect tagged relay schedules: 31287\ntemporal order checks PASS\nfinite controls PASS: neither physical phase nor geometric decoding tested\n",
+      "stderr": "",
+      "elapsed_seconds": 0.284
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace06390639_second.py",
+      "sha256": "219fdd0867abdb617e01c20ec4ceec8a276cc55d6527e3007ec4e1992fc70b4f",
+      "claims": [
+        "BGS-TRACE-639"
+      ],
+      "batches": [
+        95
+      ],
+      "return_code": 0,
+      "stdout_sha256": "e1715b66e554465ddd60662b864824c873b9daa5af9989ca547ddc55d0e74bf6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "exact guards: 2336\n",
+      "stderr": "",
+      "elapsed_seconds": 0.47
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace06410641_repair.py",
+      "sha256": "784fc2a097c75d5ef05a45a60c8ea851e6dee3c6b864a3d604cde2bf80d42388",
+      "claims": [
+        "BGS-TRACE-641"
+      ],
+      "batches": [
+        95
+      ],
+      "return_code": 0,
+      "stdout_sha256": "1aaad43a20241cace0632ce2dc656b1a5d732b335792e27c326b0cff0f16f68b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "exact guards: 772095\n",
+      "stderr": "",
+      "elapsed_seconds": 0.242
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace06580658_repair.py",
+      "sha256": "b3a15cf1d4155ed7cffb89ee82a2cf6fd8197fa70c0fe0dff78f67a404dbd0ea",
+      "claims": [
+        "BGS-TRACE-658"
+      ],
+      "batches": [
+        95
+      ],
+      "return_code": 0,
+      "stdout_sha256": "f958b51bd8a6f378d5df31f2063bfd1782fb81f34d099d27ad309e9901af9e33",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "actual excess component bounds 19016\nuntouched rare budget cases 6\nhexagon lattice counts 6\n",
+      "stderr": "",
+      "elapsed_seconds": 0.114
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace06580658_second.py",
+      "sha256": "a8b3431b9d42f6eaa15f45c5b350174dbc267cb9a05e853bf838a4e5934aa689",
+      "claims": [
+        "BGS-TRACE-658"
+      ],
+      "batches": [
+        95
+      ],
+      "return_code": 0,
+      "stdout_sha256": "66feb13db469c2d785c7bb1d94094adba6b9728e209241e0810e536bba495912",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "exact guards: 96486\n",
+      "stderr": "",
+      "elapsed_seconds": 0.316
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace14041410_replay.py",
+      "sha256": "807a138e9f1767b49b8e4cf7571964c67aeb93dd44d7c00d102e7924dd292fdf",
+      "claims": [
+        "BGS-TRACE-1406"
+      ],
+      "batches": [
+        87
+      ],
+      "return_code": 0,
+      "stdout_sha256": "760422aa9db6f4ce46459f0fad10ca5f9687512330a35f8fcd95975ee1d20f0a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "finite graph generation counts {'all': 46232, 'fully changed': 3514}\nrooted fractional partition 981\nisolated critical nondegeneracy -1 gcd=1, C(±1)= 98 37\nisolated critical nondegeneracy 1 gcd=1, C(±1)= 26 30\npositive noncommutative union 243\ncohomological finite average and projection identity 13\n",
+      "stderr": "",
+      "elapsed_seconds": 1.496
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace170176.py",
+      "sha256": "e9af6af28c146b63ca57d00334e8ab7bb6fbdc8471fd29d0b83583ccdfd83ab4",
+      "claims": [
+        "BGS-TRACE-173"
+      ],
+      "batches": [
+        12
+      ],
+      "return_code": 0,
+      "stdout_sha256": "84b1b5f89fbab60e41e7f08fc003afb03b7c869968f73211aa7f96a727c71da9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "short relation boxes 676080\nparity 3 7 Bsym 235/49 overlap 19 max error 24/7 bound 36/7\nparity 5 41 Bsym 15801/1681 overlap 201 max error 3010/1681 bound 100/41\nparity 7 239 Bsym 788019/57121 overlap 1667 max error 35000/57121 bound 196/239\nparity 9 1393 Bsym 34815169/1940449 overlap 12493 max error 48222/277207 bound 324/1393\nmoment weights 18 exact rational boxes\n",
+      "stderr": "",
+      "elapsed_seconds": 4.778
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace206212.py",
+      "sha256": "6acf138bc274b3db11dfaeed8fcfdde2669c778c2cfbbb65580913f38a1f610c",
+      "claims": [
+        "BGS-TRACE-208"
+      ],
+      "batches": [
+        13
+      ],
+      "return_code": 0,
+      "stdout_sha256": "20f594a0704f2eba7130564a26e2744e022ae669e63af4d8c1a733bf4a9df934",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "kappa Gauss boxes 3184\n49-state exact total phase and reversal boxes 960\nNSW divisibility 246\nGauss/finite Fourier exact cyclotomic boxes 15\n",
+      "stderr": "",
+      "elapsed_seconds": 1.392
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace206212_redecide208.py",
+      "sha256": "65bfa19863a22adad6f54a1a2a4fff79240760ddc5a1424968a7812df2695418",
+      "claims": [
+        "BGS-TRACE-208"
+      ],
+      "batches": [
+        13
+      ],
+      "return_code": 0,
+      "stdout_sha256": "d56e99f87adf21680cde8c76fc621a60d119d526d5e22458f49a2535dcbff248",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "V0 [0.9135231704006277, 0.6235166030696715] build sha OK\nV2 [0.7316344707932504] build sha OK\nV4 [0.840833473644917] build sha OK\nV6 [0.732069237066461] build sha OK\nE0 [0.05302959927431783] build sha OK\nE2 [0.053036244105295574] build sha OK\nE4 [0.05303051519874148] build sha OK\nE6 [0.05302754729198333] build sha OK\n",
+      "stderr": "",
+      "elapsed_seconds": 0.066
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace208_v2_receipt.py",
+      "sha256": "9422d8dabd6283048338b41f292bc7c7aa93c8207337a42e7d6cc775fc9f2165",
+      "claims": [
+        "BGS-TRACE-208"
+      ],
+      "batches": [
+        101
+      ],
+      "return_code": 0,
+      "stdout_sha256": "f68c2da069d921937a80b6f7e805bc723c160041e75055be3d5efde9b9e3f235",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "PASS: V2 fresh 17 anchors; exact rational F < .871416 <1; all deposited source, result, execution and pre/post hash receipts agree. Raw float products separately run, not recreated here.\n",
+      "stderr": "",
+      "elapsed_seconds": 0.085
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace208_v4_receipt.py",
+      "sha256": "23676010808b43662d7a557efaddbc0998544829699e9301bd07fba6f2ab30f4",
+      "claims": [
+        "BGS-TRACE-208"
+      ],
+      "batches": [
+        103
+      ],
+      "return_code": 0,
+      "stdout_sha256": "15b2d775b35c6a4423847613567bd1e988547a8ae7492ab3a9a5146325623f5c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "PASS: V4 fresh 21 anchors; exact rational F < .859534 <1; all deposited source, result, execution and pre/post hash receipts agree. Raw float products separately run, not recreated here.\n",
+      "stderr": "",
+      "elapsed_seconds": 0.11
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace208_v6_receipt.py",
+      "sha256": "f5cacc9693a585befc034fa35b4defac2f57ffb92af2a4962e82c7bc71447498",
+      "claims": [
+        "BGS-TRACE-208"
+      ],
+      "batches": [
+        104
+      ],
+      "return_code": 0,
+      "stdout_sha256": "266b94a454eb67e169b0056481bde463bd02b550d7c5c6848290ef2954f1d149",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "PASS: V6 fresh 17 anchors; exact rational F < .871991 <1; all deposited source, result, execution and pre/post hash receipts agree. Raw float products separately run, not recreated here.\n",
+      "stderr": "",
+      "elapsed_seconds": 0.087
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace326332_boxsum.py",
+      "sha256": "b76754f39c7cd478525a16b49abae5c5095861eb5a3290419371cbf9c5d9112d",
+      "claims": [
+        "BGS-TRACE-326"
+      ],
+      "batches": [
+        19
+      ],
+      "return_code": 0,
+      "stdout_sha256": "6f7491c2087e2cf4c6bc296f29e5469425058ba54254dc387638036b305bf2fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "rows 1560 2958\ndisk upper G<=15 1.3731905560588259e-06 16..36 1.361947427166579e-06\nanalytic sum 37..60 1.0842557123488185e-07 tail 3.037729109187526e-13\ntotal from disk + analytic 2.8435638582331976e-06\nall registered scalar limits pass exactly\n",
+      "stderr": "",
+      "elapsed_seconds": 1.373
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace340346_replay.py",
+      "sha256": "1620cb30ac5938f662ff64581f586bfea600d4d4873c7f964c4d8a34da9573f7",
+      "claims": [
+        "BGS-TRACE-340"
+      ],
+      "batches": [
+        19
+      ],
+      "return_code": 0,
+      "stdout_sha256": "46fa778c923080307ebfaff1ff35f8b4bc9bca1e4a95a7a7413b634afe04cee1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "TRACE343 corrected factorial-tail 8V 28500000 margin 0.00022431600255017737 PASS\nTRACE343 corrected factorial-tail 8E 4000 margin 0.27169549567169526 PASS\nTRACE342/344 exact Pell residue and rank controls through p<2000 PASS\nTRACE345 exact factorizations products, all inclusion sets, orders, norm-unit beta and twists PASS\nTRACE346 section core invariance and no half-integer ambiguity PASS\nTRACE343 old 8V threshold preserved via prior positive rank bound 0.020432257583345294 PASS\nTRACE346 archived enclosure status checked; eigenvalue lower only\nTRACE340 exact finite decorated-component factorization PASS\n",
+      "stderr": "",
+      "elapsed_seconds": 3.522
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace634640_independent_guards.py",
+      "sha256": "cf83b9b445464e1566720af15108842a1ae537b64ada69ab729a327cb26f158c",
+      "claims": [
+        "BGS-TRACE-639"
+      ],
+      "batches": [
+        36,
+        47
+      ],
+      "return_code": 0,
+      "stdout_sha256": "6355e60c50b12498b66a4db96e718819563a32cf1e16f017bd106ed14422e849",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "folded difference cases 4065\nfloquet bounds 208 0.5798077283521024 0.5642661744022504\nfloquet bounds 207 0.714175029900925 0.02217179379031865\nmatched support SCC cases 4165\nHall cases 263714\n",
+      "stderr": "",
+      "elapsed_seconds": 3.443
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace641647_replay.py",
+      "sha256": "f8bf74404424e7c74e674ad4c1c6a343043dcbae508cf301cc0839cd44fa3710",
+      "claims": [
+        "BGS-TRACE-641"
+      ],
+      "batches": [
+        36
+      ],
+      "return_code": 0,
+      "stdout_sha256": "bbf3fc2f9bd7b13b0dd32340f2ca145cc9fd65b3e7a124510cb4207d86859833",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "run-level signs 78 Pell gcd cases 7650 mixed twists 729 pad type conflicts 99 parabolic sharp density PASS\n",
+      "stderr": "",
+      "elapsed_seconds": 0.539
+    },
+    {
+      "file": "computations/verification/replay_legacy_trace655661_independent_guards.py",
+      "sha256": "87c34278dc20a7ee42bdc738496bd50b9676e9b3d5a249b420094227aa5dfa1c",
+      "claims": [
+        "BGS-TRACE-658"
+      ],
+      "batches": [
+        38
+      ],
+      "return_code": 0,
+      "stdout_sha256": "de5d47d336f68a4e217132e90aba4d8d3c8913ef4db089ba4ac6aff70f919874",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "exact triple-integral losses 2000\ncyclic tile inequalities 40401\ntwo residue filter obstructions 4316\nmixed Hessian witness checks 14640\nchirp identities 2500\n",
+      "stderr": "",
+      "elapsed_seconds": 0.791
+    },
+    {
+      "file": "computations/verification/verify_legacy_fm005007.py",
+      "sha256": "f6c8143e8a879cc9f3c36aee4de21276cecd640ab0031f502cda48759f8e51d5",
+      "claims": [
+        "BGS-FM-005"
+      ],
+      "batches": [
+        2
+      ],
+      "return_code": 0,
+      "stdout_sha256": "0b1b6c5b1057a9c70dd98e3262b683869873bb8b7e76eab7e49349447c7b81de",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"status\": \"PASS\", \"variance\": \"66033/160000\", \"lag0\": \"313386243/20000\", \"lag1\": \"-7/500000\", \"raw_Weyl_rows_exact\": 17325, \"odd_dimensions\": 75, \"scope\": \"Q(i) Fourier coefficient identities in group ring, modular zero bonds, rounded cuts; not pressure or exponential rank\"}\n",
+      "stderr": "",
+      "elapsed_seconds": 1.031
+    },
+    {
+      "file": "evidence/executions/20261228/legacy_batch105/trace208-v0/replay_scalar_receipt.py",
+      "sha256": "1358ff79cec0d3668b704d525f2592ebca9cb1ffe997d12b6f8a2b9e11e61699",
+      "claims": [
+        "BGS-TRACE-208"
+      ],
+      "batches": [
+        105
+      ],
+      "return_code": 0,
+      "stdout_sha256": "15565d90d5834e7293c736a2af3d55ec597812c72d9502f31312e6cfa086cfe8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "PASS exact Fraction outer/disc 0.8517799730446071 0.8844167873759143 dominant modulus 1.8468347952245145 1.9468347952245144 14 anchors at p32\nRaw array hashes bind deposited receipt; no raw-array rehash or matrix re-execution in small replay\n",
+      "stderr": "",
+      "elapsed_seconds": 0.473
+    },
+    {
+      "file": "evidence/executions/20261228/legacy_batch109/trace173-complete/verify_checkpoint.py",
+      "sha256": "4300fdaa5f21f0f7aba28e6cb7d7c941671b57925b0df4aad9a58fb65f282dcb",
+      "claims": [
+        "BGS-TRACE-173"
+      ],
+      "batches": [
+        109
+      ],
+      "return_code": 0,
+      "stdout_sha256": "669e87baed9f3708f989a30ba580a16339d8ec20a9250410d9088e189c711d5e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "FULL CHECKPOINT: 93/93 intervals; 372/372 fresh subcases, indices 0..92; 92 journal digests plus independent index0.\nrho upper 0.9998197909970698 at 0\nC upper 14296316.75616885 at 11\nScalar receipt redecision only (not full interval recomputation); complete fresh hardened run 93/93; sparse arithmetic hypotheses retained.\n",
+      "stderr": "",
+      "elapsed_seconds": 0.056
+    }
+  ]
+}

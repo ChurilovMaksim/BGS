@@ -1,0 +1,14 @@
+{
+  "claim": "BGS-TRACE-1797",
+  "source": "mathematics/fixed-map/native-complete-channel-absolute-pin-information-barrier.md",
+  "old_sha256": "2dcbc4ba07c5c1f611fe57b6ae775ad479294480caaa317d4b5a98d1165fe323",
+  "new_sha256": "0e6d9a7f139ddeaa74b4f75bfd810c311a72ed3c2a16410d3e9d3f1b445a18fd",
+  "source_snapshot_links": [
+    "BGS-TRACE-1797"
+  ],
+  "incorrect_bound": "gamma*N*log N - O(N) under r_N/N→gamma only",
+  "correct_bound": "r_N*log N - O(N) = (gamma+o(1))*N*log N",
+  "proof": "a_{N,r}<=r!, log(r!)<=r log r, log Delta_m=O(N), log(r_N/N)=O(1). Replacing r_N by gamma*N within O(N) would require quantitative convergence not assumed. Divergence unchanged.",
+  "downstream": "Only direct consumer TRACE1800 is fixed balanced degree, not the spurious linear-degree remainder. No effect on obstruction or native BGS target.",
+  "counterexample_to_overprecise_remainder": "Fix gamma=1/2 and r_N=floor(N/2-N/sqrt(log N)); then r_N<=N eventually so a_{N,r}=r!, and Stirling yields log ratio = (1/2)N log N - N sqrt(log N)+O(N). This contradicts the old remainder claim but still tends to infinity."
+}

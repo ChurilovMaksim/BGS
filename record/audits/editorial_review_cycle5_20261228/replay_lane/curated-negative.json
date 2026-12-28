@@ -1,0 +1,27 @@
+[
+  {
+    "case": "missing_replay",
+    "exit": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/c12a6acdc42e/cycle5-snapshot/computations/verification/run_curated_legacy_light.py\", line 49, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/workspace/scratch/c12a6acdc42e/cycle5-snapshot/computations/verification/run_curated_legacy_light.py\", line 42, in main\n    raise ValueError('Replay selection or code hashes changed: review the explicit allowlist before executing')\nValueError: Replay selection or code hashes changed: review the explicit allowlist before executing\n"
+  },
+  {
+    "case": "changed_runner",
+    "exit": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/c12a6acdc42e/cycle5-snapshot/computations/verification/run_curated_legacy_light.py\", line 49, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/workspace/scratch/c12a6acdc42e/cycle5-snapshot/computations/verification/run_curated_legacy_light.py\", line 29, in main\n    raise ValueError('Runner changed: inspect before execution')\nValueError: Runner changed: inspect before execution\n"
+  },
+  {
+    "case": "changed_receipt",
+    "exit": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/c12a6acdc42e/cycle5-snapshot/computations/verification/run_curated_legacy_light.py\", line 49, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/workspace/scratch/c12a6acdc42e/cycle5-snapshot/computations/verification/run_curated_legacy_light.py\", line 33, in main\n    raise ValueError(f'Historical receipt changed: {name}')\nValueError: Historical receipt changed: record/audits/legacy_batch101_20261227/review_receipt.json\n"
+  },
+  {
+    "case": "oversize_timeout",
+    "exit": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/c12a6acdc42e/cycle5-snapshot/computations/verification/run_curated_legacy_light.py\", line 49, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/workspace/scratch/c12a6acdc42e/cycle5-snapshot/computations/verification/run_curated_legacy_light.py\", line 27, in main\n    raise ValueError('Invalid curated manifest')\nValueError: Invalid curated manifest\n"
+  },
+  {
+    "case": "optimized",
+    "exit": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/c12a6acdc42e/cycle5-snapshot/computations/verification/run_curated_legacy_light.py\", line 4, in <module>\n    raise RuntimeError('Verification requires assertions; optimization forbidden.')\nRuntimeError: Verification requires assertions; optimization forbidden.\n"
+  }
+]

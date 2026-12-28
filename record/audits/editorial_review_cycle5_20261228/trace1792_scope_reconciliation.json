@@ -1,0 +1,22 @@
+{
+  "claim": "BGS-TRACE-1792",
+  "source": "mathematics/fixed-map/native-all-clock-weyl-algebraic-escape.md",
+  "source_old_sha256": "7fd983280eaac83828ac24b1903089417db1853c180059c382a8cbfea938246a",
+  "source_new_sha256": "cd310c95efa58d09827ca6d1654f3720f0abc69935aeb8a00033f4478371449f",
+  "changes": [
+    [
+      "every nonzero algebraic \\(s_0\\) and every nonzero integer m",
+      "every nonzero real algebraic \\(s_0\\) and every nonzero integer \\(m\\)"
+    ],
+    [
+      "invariant at **any** integer clock",
+      "invariant at **any nonzero** integer clock"
+    ],
+    [
+      "at every integer clock, not only scalar revival",
+      "at every nonzero integer clock, not only scalar revival"
+    ]
+  ],
+  "reason": "At m=0, U^0=I preserves all subspaces. Theorem B/D and native consequence already assume m != 0, and the registry has every nonzero signed integer clock. Theorem C uses the standing real-algebraic s_0 scope of U(s); explicit qualifier prevents reading the statement outside its conventions. No proof step or registered theorem is weakened.",
+  "downstream": "Existing results for m ≠ 0 and real algebraic pin remain valid; zero clock is not included in the theorem."
+}

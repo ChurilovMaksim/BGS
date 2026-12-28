@@ -13,51 +13,16 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[2]
-INPUT = re.compile(r'\\(?:input|include)\s*\{([^{}]+)\}')
+try:
+    from .tex_source_graph import active_tex, literal_input_names, child_path
+except ImportError:
+    from tex_source_graph import active_tex, literal_input_names, child_path
 BIB = re.compile(r'\\bibitem(?:\[[^\]]*\])?\s*\{([^{}]+)\}')
 CITE = re.compile(
     r'\\(?:cite|citep|citet|citealp|autocite|parencite|textcite)'
     r'\*?(?:\s*\[[^\]]*\]){0,2}\s*\{([^{}]+)\}')
 LABEL = re.compile(r'\\label\s*\{([^{}]+)\}')
 REF = re.compile(r'\\(?:eqref|ref|autoref|cref|Cref|pageref)\s*\{([^{}]+)\}')
-VERBATIM_BEGIN = re.compile(r'\\begin\s*\{(verbatim\*?|Verbatim|lstlisting|minted)\}')
-VERBATIM_END = r'\end{{{}}}'
-
-
-def active_tex(text: str) -> str:
-    """Ignore whole-line TeX comments and supported literal environments.
-
-    A percent sign begins a comment only when the immediately preceding
-    backslash run is even; escaped percent signs are retained. Whitespace/line numbers are
-    preserved only to the extent required by source-index scanning.
-    """
-    output = []
-    verbatim = None
-    for line in text.splitlines():
-        if verbatim is not None:
-            end = VERBATIM_END.format(verbatim)
-            if end in line:
-                verbatim = None
-            continue
-        chars = []
-        for i, ch in enumerate(line):
-            if ch == '%':
-                j = i - 1
-                while j >= 0 and line[j] == '\\':
-                    j -= 1
-                if (i - 1 - j) % 2 == 0:
-                    break
-            chars.append(ch)
-        clean = ''.join(chars)
-        match = VERBATIM_BEGIN.search(clean)
-        if match:
-            output.append(clean[:match.start()])
-            if VERBATIM_END.format(match.group(1)) not in clean[match.end():]:
-                verbatim = match.group(1)
-        else:
-            output.append(clean)
-    return '\n'.join(output)
-
 
 def audit(repo: Path) -> dict:
     """Read only the TeX include-closure of the maintained article root."""
@@ -86,7 +51,10 @@ def audit(repo: Path) -> dict:
             return
         included.append(path)
         active.append(path)
-        source = active_tex(path.read_text(encoding='utf-8'))
+        try:
+            source = active_tex(path.read_text(encoding='utf-8'))
+        except ValueError as exc:
+            errors.append(str(exc));active.pop();return
         cited.extend((item.strip(), path.relative_to(base).as_posix())
                      for m in CITE.finditer(source)
                      for item in m.group(1).split(',') if item.strip())
@@ -96,14 +64,11 @@ def audit(repo: Path) -> dict:
                       for m in LABEL.finditer(source))
         refs.extend((m.group(1).strip(),path.relative_to(base).as_posix())
                     for m in REF.finditer(source))
-        for m in INPUT.finditer(source):
-            pathfrag=m.group(1).strip()
-            if not pathfrag.endswith('.tex'):
-                pathfrag+='.tex'
-            child = base / pathfrag
-            if not child.is_file():
-                child = path.parent / pathfrag
-            visit(child)
+        try:
+            for rel in literal_input_names(source,path,cleaned=True):
+                visit(child_path(base,rel))
+        except ValueError as exc:
+            errors.append(str(exc))
         active.pop()
     visit(root)
     keys = Counter(key for key,_ in bibs)

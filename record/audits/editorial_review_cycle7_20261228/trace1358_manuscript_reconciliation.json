@@ -1,0 +1,17 @@
+{
+  "claim": "BGS-TRACE-1358",
+  "source": "manuscript/unified_sections/fixed_map_frontier.tex",
+  "old_sha256": "a2baa50bcccda396af8cd94995b047150ad6452fa1d78f906051a8d1cbe18be2",
+  "new_sha256": "80b91486dadb38c5aa11fb27dbd0b47b96df4e738d332b1bba259dd9f9a6c7bb",
+  "changes": [
+    {
+      "before": "The number of $k$ placement families is at most $m^{2k}\\le N^{4k}$ for large $N$ in the band.",
+      "after": "The number of $k$ placement families is at most $m^{3k}\\le N^{6k}$ (or $m^{2k}$ when all lengths are prescribed) for large $N$ in the band."
+    },
+    {
+      "before": "Consider source-disjoint intervals without loss of generality. There are at most $m^{2k}\\le N^{4k}$ marker families of size $k$.",
+      "after": "Consider source-disjoint intervals without loss of generality. There are at most $m^{3k}\\le N^{6k}$ marker families of size $k$ when lengths vary (and at most $m^{2k}$ for prescribed lengths). In the present fixed-$H$ application the latter bound also suffices."
+    }
+  ],
+  "scope": "ERR-129 already corrects the canonical source; each freely varying marker has two starts and one length, at most m^(3k) placements. Fixed lengths still m^(2k); higher polynomial cost is absorbed by the free high-rank constant. No change to signed overlap bound or previously scoped consumers 1392/1400."
+}

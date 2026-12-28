@@ -9,9 +9,12 @@ theorem shallow_rational_bounds :
     (55 : Rat)/10 + (1+42/10)/(7/5)<10 ∧
     (2 : Rat)+200*(400/399)^2<204 ∧
     180*((1 : Rat)/200+204/21000)=927/350 ∧
-    (927 : Rat)/350 < 8/3 := by native_decide
+    (927 : Rat)/350 < 8/3 := by decide +kernel
 
 theorem log_two_cutoff_taylor :
-    (1 : Rat)+7/10+(7/10)^2/2+(7/10)^3/6+(7/10)^4/24>2 := by native_decide
+    (1 : Rat)+7/10+(7/10)^2/2+(7/10)^3/6+(7/10)^4/24>2 := by decide +kernel
 
 end Bgs.NativeCriticalShellGuard
+
+#print axioms Bgs.NativeCriticalShellGuard.shallow_rational_bounds
+#print axioms Bgs.NativeCriticalShellGuard.log_two_cutoff_taylor

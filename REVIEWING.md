@@ -42,6 +42,18 @@ The final positive BGS claim may not be promoted until the open
 Heisenberg-scale model estimate is proved for the correctly desymmetrized
 fixed propagator.
 
+## Dependency status and proof scope
+
+A proved claim may name an open target to fix definitions, or cite an
+unconditional constituent of a conditional theorem. Such a link must not
+be interpreted as assuming the truth of the unresolved conclusion. The
+[reviewed nonproved dependency ledger](record/reviewed_nonproved_dependencies.json)
+records each direct proved-to-nonproved edge, its actual use and supporting
+review. Scientific CI requires exact coverage of these edges: newly added
+or changed edges need an explicit scope review, and removed edges must be
+reconciled. This structural gate does not itself prove the mathematical
+justification recorded in the ledger.
+
 ## External theorem review
 
 A load-bearing citation must record authors, title, persistent identifier,

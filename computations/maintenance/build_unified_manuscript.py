@@ -2,7 +2,7 @@
 """Build the authoritative consolidated TeX and record a fail-closed manifest.
 
 The build checks typesetting and immutable inputs, not mathematical truth.
-It never edits old manuscript sources. --publish copies the verified PDF and its compact current snapshot receipt.
+It never edits old manuscript sources. --publish stores verified exact byte parts and the current snapshot receipt; the previous artifact must first be archived and is never overwritten.
 
 Engines: pdflatex (three passes; authoritative, used by CI) is preferred.
 When pdflatex is not installed, ``--engine auto`` (the default) falls back to
@@ -23,6 +23,11 @@ import re
 import shutil
 import subprocess
 import time
+
+try:
+    from .tex_source_graph import reachable_tex_paths
+except ImportError:
+    from tex_source_graph import reachable_tex_paths
 
 ROOT=Path(__file__).resolve().parents[2]
 MANUSCRIPT=ROOT/'manuscript'
@@ -52,27 +57,15 @@ def page_count_from_log(text: str) -> int | None:
     count = int(re.sub(r'\s+', '', match[1]))
     return count if count > 0 else None
 
-def inputs() -> dict[str,str]:
-    master=MANUSCRIPT/'BGS_unified.tex'
-    found:set[Path]=set()
-    def visit(p:Path)->None:
-        p=p.resolve()
-        if p in found:return
-        if not p.is_relative_to(MANUSCRIPT.resolve()):
-            raise ValueError(f'Nonlocal TeX input: {p}')
-        if not p.is_file():
-            raise ValueError(f'Missing TeX input: {p}')
-        found.add(p)
+def inputs(root: Path = ROOT) -> dict[str,str]:
+    root=root.resolve()
+    found=reachable_tex_paths(root)
+    for p in found:
         text=p.read_text(encoding='utf-8')
         if re.search(r'\b(?:sqrt|exp|log|sin|cos|[A-Za-z])\([A-Z]{2}\.[A-Za-z0-9]+\)',text):
             raise ValueError(f'Spurious equation prefix inside a function evaluation: {p}')
         if p.name in ('pell_blocks.tex','floquet.tex'):
-            _validate_inherited_core(p.name,text,str(p.relative_to(ROOT)))
-        for rel in re.findall(r'\\input\{([^}]+)\}',text):
-            q=MANUSCRIPT/rel
-            if not q.suffix:q=q.with_suffix('.tex')
-            visit(q)
-    visit(master)
+            _validate_inherited_core(p.name,text,str(p.relative_to(root)))
 
     # The canonical Floquet core may be split into sequential source parts.
     # Preserve the old fail-closed mathematical token/artifact gate by checking
@@ -88,7 +81,7 @@ def inputs() -> dict[str,str]:
         combined=''.join(p.read_text(encoding='utf-8') for p in floquet_parts)
         _validate_inherited_core('floquet.tex',combined,'canonical floquet_partN inputs')
 
-    return {str(p.relative_to(ROOT)):digest(p) for p in sorted(found)}
+    return {str(p.relative_to(root)):digest(p) for p in sorted(found)}
 
 def select_engine(choice: str) -> tuple[str,str]:
     """Return (kind, executable); fail closed if the requested engine is absent."""
@@ -106,14 +99,18 @@ def select_engine(choice: str) -> tuple[str,str]:
 def main()->None:
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output-dir',type=Path,default=ROOT/'build/unified-paper')
-    parser.add_argument('--publish',action='store_true')
+    parser.add_argument('--publish',action='store_true',help='Store verified exact byte parts locally; archive the existing current receipt first')
+    parser.add_argument('--artifact-label',help='Fresh artifact directory label; only with --publish')
     parser.add_argument('--engine',choices=('auto','pdflatex','tectonic'),default='auto',
                         help='auto: pdflatex when installed, otherwise Tectonic')
     args=parser.parse_args()
+    if args.artifact_label and not args.publish:
+        parser.error('--artifact-label requires --publish')
     kind,engine=select_engine(args.engine)
-    out=args.output_dir.resolve();out.mkdir(parents=True,exist_ok=True)
-    if out==MANUSCRIPT.resolve():
+    out=args.output_dir.resolve()
+    if out.is_relative_to(MANUSCRIPT.resolve()):
         raise SystemExit('Use an out-of-tree build directory, not manuscript/.')
+    out.mkdir(parents=True,exist_ok=True)
     before=inputs();start=time.monotonic()
     version=subprocess.check_output([engine,'--version'],text=True).splitlines()[0]
     scope=('Three LaTeX passes' if kind=='pdflatex' else
@@ -170,13 +167,15 @@ def main()->None:
                   page_count=page_count,pdf_sha256=digest(pdf),pdf_bytes=pdf.stat().st_size,
                   latex_log_sha256=digest(out/'BGS_unified.log'))
     if args.publish:
-        target=MANUSCRIPT/pdf.name;shutil.copy2(pdf,target)
-        record['published_pdf']=str(target.relative_to(ROOT))
-        receipt_fields = ('status', 'started_utc', 'engine', 'engine_kind',
-                          'source_sha256', 'page_count', 'pdf_sha256', 'pdf_bytes',
-                          'sources_unchanged', 'forbidden_warnings', 'latex_log_sha256')
-        (MANUSCRIPT/'current_snapshot.json').write_text(
-            json.dumps({key: record[key] for key in receipt_fields}, indent=2)+'\n')
+        try:
+            from .manuscript_pdf_parts import publish_verified_parts
+        except ImportError:
+            from manuscript_pdf_parts import publish_verified_parts
+        try:
+            record=publish_verified_parts(ROOT,pdf,record,args.artifact_label)
+        except (ValueError,OSError) as exc:
+            (out/'build_manifest.json').write_text(json.dumps(record,indent=2)+'\n')
+            raise SystemExit('Build passed, but publication refused: '+str(exc)) from exc
     (out/'build_manifest.json').write_text(json.dumps(record,indent=2)+'\n')
     print(json.dumps({k:record[k] for k in ('status','page_count','pdf_sha256','runtime_seconds')},indent=2))
 

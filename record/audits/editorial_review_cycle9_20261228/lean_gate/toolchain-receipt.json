@@ -1,0 +1,73 @@
+{
+  "baseline": "3c706f3d6c485b5aee8aca55baf118f49fd578be",
+  "tree": "2e5036e8b07761173c0be96b24e2d8d1ef15c9f0",
+  "compiler_release_api": "https://api.github.com/repos/leanprover/lean4/releases/tags/v4.33.1",
+  "compiler_binary_url": "https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst",
+  "archive_digest": "sha256:890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+  "archive_size": 570405234,
+  "verified_archive_sha256": "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+  "compiler_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "lake_version": "Lake version 5.0.0-src+819816b (Lean version 4.33.1)",
+  "manifest_sha256": "0f4d0d744cc68bb9f6c3cc863f08a69a2b06d23e7e47254b993d9b34a869bd6e",
+  "packages": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "manifest_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "checked_out_rev": "0df444a360eaa60ab8c11dca51a86af692955474"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "manifest_rev": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "checked_out_rev": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "manifest_rev": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "checked_out_rev": "5f4d51b81cbd3f6b32b156bfad9056621a040404"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "manifest_rev": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "checked_out_rev": "16f02aa7642864af59f1ff0e384a015994db9118"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "manifest_rev": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "checked_out_rev": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "manifest_rev": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "checked_out_rev": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "manifest_rev": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "checked_out_rev": "92c15be17b7caf78c2ad767ec40f89052d908d81"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "manifest_rev": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "checked_out_rev": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "manifest_rev": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "checked_out_rev": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    }
+  ],
+  "cache_command": "lake exe cache get",
+  "cache_exit": 0,
+  "cache_decompressed_count": 8690,
+  "cache_log_sha256": "0542459c80b442b671b835e4608159ca519d4c3921a8b25ee1f79981abd7f4ea",
+  "note": "official cache retrieval is dependency availability only, not whole project build nor independent full mathlib kernel recheck."
+}

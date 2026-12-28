@@ -1,0 +1,62 @@
+{
+  "baseline": "3c706f3d6c485b5aee8aca55baf118f49fd578be",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "claims": [
+    {
+      "id": "BGS-TRACE-757",
+      "source_path": "mathematics/fixed-map/physical_native_pinned_fine_matching.md",
+      "source_sha256": "7c137e2027882030343d433896c6c30f6d6dd786e34a716872ac24177d3dc32e",
+      "claim_entry_sha256": "4808450e0efe5fd9362d373ca9c244a1b2db0823f9d83c7a1e9eede9fa6c6b48",
+      "boundary": "On the original unmodified fixed-strength zero-character map through all sufficiently large odd dimensions, hard matching of fine position words of log-cubed length induces a rank-one conjugate transfer. Overlap-safe signed once-counting identifies the sector where exactly one of two adjacent anchored words is present on the other history. Its weighted contribution has limit superior at most -14/5. Neither the unmarked form factor, the distinct-primitive complement nor the full CUE or Sine2 comparison is evaluated. Independent 2026-12-27 review: Coherent fine-bin matching and selected negative one-match sector \u221214/5, not full statistic.",
+      "file": "formalization/Bgs/NativePinnedFineAnchoredGuard.lean",
+      "old_sha256": "32a026916d5b0c920c3e4c01c102b7d82f75da46324b6beefe917bc7587cb486",
+      "candidate_sha256": "679e1b55a1b84376e9861f9c9087c8ddfa0a0c84254f4c360663a0a2416e646a",
+      "theorems": {
+        "Bgs.NativePinnedFineAnchoredGuard.moments": {
+          "sha256": "7d816c9a7eb5c4053a15d5bc5492f92a271d9766cfb5b03a751e5df9ae64dbed",
+          "statement": "theorem moments :\n     2 * wMomentHalf 0 = 8 / 3 \u2227\n     2 * wMomentHalf 2 = 1 / 60 \u2227\n     (3/2 : Rat) * (2 * wMomentHalf 0) = 4 \u2227\n     ((3/2 : Rat)^3 * (2 * wMomentHalf 0)\n       + 3 * (3/2 : Rat) * (2 * wMomentHalf 2))/2 = 363/80 "
+        },
+        "Bgs.NativePinnedFineAnchoredGuard.fejerCanonicalConstants": {
+          "sha256": "0bba38f3920790ea780f1fb40ec0b515eba97145866df30a6dca9133ec384de0",
+          "statement": "theorem fejerCanonicalConstants :\n    (3/2 : Rat)^2 * (2 * wMomentHalf 0) + 2 * wMomentHalf 2 - 4 = 121/60 \u2227\n    4 * (17/10 - 1 : Rat) = 14/5 \u2227\n    8/3 - 4 + 14/5 = (22/15 : Rat) \u2227\n    256 * (7/12 - (1/10 : Rat)/4) >\n      (40/17) * (3/40 - (1/20 : Rat)) / ((3/40 : Rat)^3) \u2227\n    256 * (7/12 - (1/4 : Rat)/4) >\n      (40/17) * (1/10 - (1/20 : Rat)) / ((1/10 : Rat)^3) "
+        }
+      },
+      "compile_command": "lake env lean -t 0 ../../candidates/NativePinnedFineAnchoredGuardMathlib.lean",
+      "compiler_exit": 0,
+      "log_sha256": "12d607be3c3f14fd72f3ac1af3cd12a612334ec277176da5858ff3de34595df2",
+      "scope": "finite cleared rational arithmetic constituents, same statements, no analytic proof promotion."
+    },
+    {
+      "id": "BGS-TRACE-749",
+      "source_path": "mathematics/fixed-map/physical_native_marked_log_frame.md",
+      "source_sha256": "f8a15cf203619b538f65522342765319b432304c0ad2e9a3955d8761d321f1d7",
+      "claim_entry_sha256": "66ea13de20bf09c4ff65f22f11ab897a683ad5270432844d2ed2e1f4d10c8847",
+      "boundary": "At the literal kick and all odd N the nonzero marked logarithmic-lag entries are O_tau(N^-1/10) for two arbitrary Weyl marks and logarithmic nonzero bare powers. The simultaneous frame is near-isometric if its size is o(N^1/10); one fixed centered bare arc or admissible normalized marked combination has coherent energy O_tau((1+L/log N)/log N) on every length-L interval. The identity bare power and bounded full Heisenberg plateau are not covered. Lean certifies finite arithmetic only. Independent 2026-12-27 review: Logarithmic coherent marked frame requires JK=o(N^.1), not only K.",
+      "file": "formalization/Bgs/NativeMarkedLogFrameGuard.lean",
+      "old_sha256": "0190d2c9d7bc7a55a5d7e1a35f95a438997ceca8af0248af56fb6863439a9d79",
+      "candidate_sha256": "5478e33f63390f542bd5ba446fa82cf6dd82cc6eb47c5c178572d96f5a241adc",
+      "theorems": {
+        "Bgs.NativeMarkedLogFrameGuard.radicalMargins": {
+          "sha256": "5917abe46bdc94d6cdbb8977054f4a1f757f3104232185ac7924226a9b5bfb1f",
+          "statement": "theorem radicalMargins :\n    (201/20 : Rat)^2 > 101 \u2227\n    ((200 : Rat)+80*(201/20))/4000 = 251/1000 \u2227\n    (lo-3)^2 < 8 \u2227 8 < (hi-3)^2 \u2227 hi^2+1 < 35 "
+        },
+        "Bgs.NativeMarkedLogFrameGuard.geometricMargins": {
+          "sha256": "b85957dcc3587e7bb293bcce1b5f3f750b5fd200d694665a727c3b69dad1c08f",
+          "statement": "theorem geometricMargins :\n    (441/10 : Rat) + err 2 < 65 \u2227 (3087/10 : Rat) + err 3 < 500 \u2227\n    65/(lo^2-1) < 2 \u2227 500/(lo^3-1) < 26/10 \u2227\n    500/(lo^3-1) + 500/(lo-1) < 107 \u2227\n    err 2 + 65/(lo^2-1) < 224/10 \u2227\n    err 3 + 500/(lo^3-1) < 186 "
+        },
+        "Bgs.NativeMarkedLogFrameGuard.translatedMargins": {
+          "sha256": "48080b0c006b84b9d95d829e375937a37c2ff9660ef84a1e025a9277ab9508aa",
+          "statement": "theorem translatedMargins :\n    err 2 + 4 < 244/10 \u2227 err 3 + 2*(26/10) < 189 \u2227\n    (105/125 : Rat) + (10^18/10^80)*(6/25) < 1 \u2227\n    (244/10 : Rat) + 70/25 + 1 < (441/10)*(65/100) \u2227\n    (65/100 : Rat)^2 + (3/4)^2 < 1 \u2227\n    ((3087/10)*(3/4)-189)/hi-1 > 6 "
+        },
+        "Bgs.NativeMarkedLogFrameGuard.frameMargins": {
+          "sha256": "e45570a48a4b205ecaae553534fc281b8514243ae28739e8220fc94f756f5cac",
+          "statement": "theorem frameMargins :\n    (5/2 : Rat)^4 > 36 \u2227 (5/2 : Rat)^6 > 216 \u2227\n    (5/2 : Rat)^3 > 8 \u2227 (5/2 : Rat)^2 > 6 \u2227\n    (2/10 : Rat)-7/20+(2/250)*4 < -(1/10) \u2227\n    (2/10 : Rat)-1+(2/250)*6 < -(1/10) \u2227\n    (7/20 : Rat)-1/2+(2/250)*3 < -(1/10) \u2227\n    2*(4/100 : Rat) < 1/12 \u2227 (1/12 : Rat) < 1/10 \u2227\n    (1/12 : Rat)+2/250 < 1 "
+        }
+      },
+      "compile_command": "lake env lean -t 0 ../../candidates/NativeMarkedLogFrameGuardMathlib.lean",
+      "compiler_exit": 0,
+      "log_sha256": "70412c74b3376cd909d56352f96b0127cca870bb3a09adbfb5d457913358fee1",
+      "scope": "finite cleared rational arithmetic constituents, same statements, no analytic proof promotion."
+    }
+  ]
+}
