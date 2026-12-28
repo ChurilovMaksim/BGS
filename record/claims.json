@@ -58043,6 +58043,174 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2005",
+      "title": "Stable actual classical finite-alphabet observation gap and quantum low-Weyl exclusion",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_finite_alphabet_stable_classical_pair_gap.md",
+      "dependencies": [
+        "BGS-TRACE-1398",
+        "BGS-TRACE-1917",
+        "BGS-TRACE-1931",
+        "BGS-TRACE-1932",
+        "BGS-TRACE-1939",
+        "BGS-TRACE-2001"
+      ],
+      "dependency_scope": "Uses the already maintained literal continuous pair gap, actual shear words, order-zero calculus, HS positive-modulus dilation and fixed-time Weyl comparison. New weak-limit and cotangent defect argument is classical; separate low-Weyl quantum consequence uses the finite-grid observer. DeWitt-Dolgopyat coexpansion is prior contextual literature, not an extra assumed theorem.",
+      "evidence": [
+        "evidence/research/dirac_first_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2005-independent-review.md",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2005-python-replay.txt",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2005-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_finite_alphabet_stable_classical_pair_gap.py"
+      ],
+      "boundary": "For all sufficiently large fixed odd K and actual low coset parameters, the centered classical pair L2 observation average has a uniform strict spectral gap, with affine/spectator consequence; the native balanced low-Weyl component of a near-survivor is bounded by the stated logarithmic-loss estimate at alpha<2/3. K0 existential, no arbitrary small K, no total high-Weyl pairing theorem, full quantum norm gap or fixed unmarked BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeFiniteAlphabetStableClassicalPairGapFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_finite_alphabet_low_weyl_consequence.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2006",
+      "title": "One short native closed conjugation echo reads the complete moving local pair profile",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_short_closed_echo_full_local_pair_profile.md",
+      "dependencies": [
+        "BGS-TRACE-433",
+        "BGS-TRACE-1914",
+        "BGS-TRACE-1967",
+        "BGS-TRACE-2000",
+        "BGS-TRACE-2003"
+      ],
+      "dependency_scope": "Literal one-body logarithmic arc count, closed one-axis Weyl gauge, and finite affine projector tensor norm estimate, not the scalar Gaussian law alone. Haar entry-square covariance and dyadic interval bound are proved directly.",
+      "evidence": [
+        "evidence/research/dirac_first_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2006-independent-review.md",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2006-python-replay.txt",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2006-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_short_closed_echo_full_local_pair_profile.py"
+      ],
+      "boundary": "On N=41^n one reused actual random closed translated-kick bridge of length N^{o(1)} gives uniform absolute short-arc pair-profile L^p error O((log N)^{-1/2+1/p}) for fixed even p>2, almost surely for p>=6, and absolute canonical MSE O(1/log N), unconditionally even if V_N diverges. Not evaluation of V_N, fixed deterministic bridge, arbitrary adaptive masks, or BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeShortClosedEchoPairFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2007",
+      "title": "Native unread-interval signed raw graph deletion and near-complete record phase blindness",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_blind_interval_signed_raw_graph_phase_loss.md",
+      "dependencies": [
+        "BGS-TRACE-1911",
+        "BGS-TRACE-1934",
+        "BGS-TRACE-1943",
+        "BGS-TRACE-1964",
+        "BGS-TRACE-2002"
+      ],
+      "dependency_scope": "Actual mixed sign same/equal and opposite row projectors, chronological swap trace, arithmetic stretched-log gap, exact coordinate refinement loss. Kraus completeness proves cardinality-free Schur mass; no assumption of independence of exterior readouts.",
+      "evidence": [
+        "evidence/research/dirac_first_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2007-independent-review.md",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2007-python-replay.txt",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2007-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_blind_interval_signed_raw_graph_phase_loss.py"
+      ],
+      "boundary": "For two aligned disjoint actual arcs with unitary free seams and one unread consecutive gap, arbitrary bounded exterior readout graph with bounded Schur census has signed deletion D² L exp(-c delta g), including strict full-residue sign-distinct IE. Near-complete record signed square marginal vanishes and positive marginal approaches Born norm; second phase quadrature conditionally unguessable at stated gap. Unread interval essential, not arbitrary unread-dependent weights, full circular law, fixed pin or full BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/BlindIntervalSignedRawGraphFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2008",
+      "title": "Optimal rank-one spectral doublet susceptibility and sharp Sine-two Palm scaling",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/optimal_rank_one_doublet_susceptibility.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-1877",
+        "BGS-TRACE-1884"
+      ],
+      "dependency_scope": "General finite simple circle arrays; direct positive rank-one secular realization, cyclic matching dual and weak limit block argument. Native application uses established simple spectrum only. Forrester-Rains standard rank-one formula credited as prior, direct proof supplied; Sine-two Palm densities from its determinantal definition.",
+      "evidence": [
+        "evidence/research/dirac_first_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2008-independent-review.md",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2008-python-replay.txt",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2008-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_rank_one_doublet_susceptibility.py"
+      ],
+      "boundary": "Exact budgeted maximum of distinct doublet sites by disjoint cyclic gap matching, sharp universal minimax and fixed-budget pressure limit for simple stationary weak unit-intensity limits; iterated Sine-two small budget susceptibility has sharp leading sigma^{3/4} and second term. Spectrum-adaptive rank-one competitor, not native map perturbation; trace stability requires contraction/product-norm control; no diagonal budget or native Sine-two proof.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeRankOneDoubletSusceptibilityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2009",
+      "title": "Native fixed-gap fourth-moment arithmetic reaches the square-root Cayley pair window",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_fixed_gap_fourth_moment_square_root_cayley_pair_window.md",
+      "dependencies": [
+        "BGS-TRACE-1973",
+        "BGS-TRACE-1977",
+        "BGS-TRACE-1980",
+        "BGS-TRACE-1984",
+        "BGS-TRACE-1992",
+        "BGS-TRACE-1998",
+        "BGS-TRACE-2004"
+      ],
+      "dependency_scope": "Actual split 41-adic depth/cubic characters, finite Cayley pole and arrival readout, canonical summable pair estimate; new fixed tooth-difference conditional discriminant distribution and fourth moment, no statistical independence supposition.",
+      "evidence": [
+        "evidence/research/dirac_first_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2009-independent-review.md",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2009-python-replay.txt",
+        "evidence/research/dirac_first_wave_20261228/bgs-trace-2009-lean-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_fixed_gap_fourth_moment.py"
+      ],
+      "boundary": "On native 41-power split tower, literal kick or uniformly Wiener-bounded Hermitian sums of split unit Weyls, fixed-gap fourth block moment O((1+n)N^-2) improves varying-coupling arithmetic canonical/pair corridor to u=N²|t|=o(N^{1/2}/(log N)^{7/4}); fixed higher orders at stated interpolation windows. Nonunit diagonal projector adverse control already at microscopic scaling. Not sharp crossover, fixed nonzero tau, all Weyl labels, full BGS or growing order.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeFixedGapFourthMomentFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
