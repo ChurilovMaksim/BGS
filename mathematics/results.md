@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+The integral flux of two actual native winding holonomies rules out approximating them jointly by arbitrary nontrivial tensor factorizations; its amplified form bounds the number of unavoidable singular discrepancies. For the literal W6 residual, a positive analytic observation with uniform finite-window coverage permits complete signed deletion of the low-hit long-singleton refinement on either shore. This controls the full marked signed subtotal, not a sharp individual orbit class, its complementary interference, or the unmarked value. A separate geometric argument extracts a globally defined near-parallel bundle section on supermacroscopic real leaf segments from a broad near-extremal input, without claiming a full balanced gap. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 On actual compatible codes of almost full exponential entropy, factored per-coordinate phases have arbitrary inverse-power signed two-positive return suppression, whereas arbitrary joint phases have a separate fixed inverse-power operator bound furnished by two-sided purity. Neither estimate evaluates the single all-zero return. A distinct nonnative comparison shows these families of tests alone cannot rule out high-rank balanced invariants. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 All odd quantum dimensions and an open, data-dependent ball of perturbations of each fixed positive-expanding theta-compatible hyperbolic cat admit near-critical complete first-moment holonomy designs. The zero-potential benchmark is included. This is a generalization of the holonomy method, not an unmarked spectral limit. In the literal nonzero physical model a uniform two-positive-leg projective gap and polynomial-rank balanced small-set expansion are separate consequences, not a full balanced two-design. The single zero-twist return and the unmarked signed canonical value are still unevaluated. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
@@ -1277,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2065 registered claims: 1994 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2068 registered claims: 1997 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1444,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1955 claims)
+### TRACE family (1958 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3403,5 +3405,8 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2126` | **PROVED** | Phase-uniform two-positive holonomy contraction and polynomial-rank balanced expansion at the literal coupling |
 | `BGS-TRACE-2127` | **PROVED** | Signed two-positive return dephasing on actual compatible winding codes at one or two clocks |
 | `BGS-TRACE-2128` | **PROVED** | High-rank balanced invariants in nonnative product-Haar and ordinary-Weyl countermodels |
+| `BGS-TRACE-2129` | **PROVED** | Native two-anchor Bott obstruction to arbitrary tensor factors and amplified singular-rank escape |
+| `BGS-TRACE-2130` | **PROVED** | Analytically marked complete signed deletion of low-hit long singleton shores in the literal W6 germ |
+| `BGS-TRACE-2131` | **PROVED** | Global long-leaf almost-parallel sections from a near-extremal native broad holonomy comparison |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

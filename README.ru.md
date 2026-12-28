@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2065 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2128.**
-Доказано в заявленном объёме: 1994; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2068 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2131.**
+Доказано в заявленном объёме: 1997; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,9 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2131](mathematics/fixed-map/registration_trace_2131.md) | Global long-leaf almost-parallel sections from a near-extremal native broad holonomy comparison | proved |
+| [BGS-TRACE-2130](mathematics/fixed-map/registration_trace_2130.md) | Analytically marked complete signed deletion of low-hit long singleton shores in the literal W6 germ | proved |
+| [BGS-TRACE-2129](mathematics/fixed-map/registration_trace_2129.md) | Native two-anchor Bott obstruction to arbitrary tensor factors and amplified singular-rank escape | proved |
 | [BGS-TRACE-2128](mathematics/fixed-map/registration_trace_2128.md) | High-rank balanced invariants in nonnative product-Haar and ordinary-Weyl countermodels | proved |
 | [BGS-TRACE-2127](mathematics/fixed-map/registration_trace_2127.md) | Signed two-positive return dephasing on actual compatible winding codes at one or two clocks | proved |
 | [BGS-TRACE-2126](mathematics/fixed-map/registration_trace_2126.md) | Phase-uniform two-positive holonomy contraction and polynomial-rank balanced expansion at the literal coupling | proved |
@@ -141,9 +144,6 @@ $$
 | [BGS-TRACE-2118](mathematics/fixed-map/registration_trace_2118.md) | Complete physical digit-channel mixing, all-coset Weyl energy and a polynomial HS register | proved |
 | [BGS-TRACE-2117](mathematics/fixed-map/registration_trace_2117.md) | A growing-order scalar moment ratio and tilted extreme tails for complete compatible returns | proved |
 | [BGS-TRACE-2116](mathematics/fixed-map/registration_trace_2116.md) | Power savings for the full compatible fourth and higher scalar moments at every Heisenberg clock | proved |
-| [BGS-TRACE-2115](mathematics/fixed-map/registration_trace_2115.md) | Extensive long singly-unmatched time on both shores of the literal W6 residual | proved |
-| [BGS-TRACE-2114](mathematics/fixed-map/registration_trace_2114.md) | Unbiased subcritical Weyl readout and a polynomially conditioned conic endpoint | proved |
-| [BGS-TRACE-2113](mathematics/fixed-map/registration_trace_2113.md) | Positive Weyl readouts of the full pin, critical bias and the spectral diagonal | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

@@ -1,0 +1,41 @@
+# Explicit application/closure reconciliation
+
+Baseline evidence/source_metadata/registry_metadata_20261228_neumann_20261228_frontier_wave_12.json remains immutable. No new external identities; old observations, substantive fields and supplemental reviews retained.
+
+- EXT-EV-2015: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-PESIN-1977: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-RUELLE-1978: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-PP-1990: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-POPESCU-2023: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-MANE-1981: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-PITTEL-2016: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-STANLEY-1981: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-BR-1975: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-DYDA-2012: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-DLMF-BESSEL-TAIL: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-BJORKLUND-BYLEHN-2026: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-COELHO-PARRY-1990: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-KACHKOVSKIY-SAFAROV-2015: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-CHOI-2000-SELBERG-WINDOW: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-MELBOURNE-NICOL-2006: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-KALININ-2011: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-BROOKS-1941-COLORING: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-BONA-FLYNN-2009-HULTMAN: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-LECLERC-2026-FOURIER: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-CAPUTO-LIGGETT-RICHTHAMMER-2010: direct additions none; transitive additions BGS-TRACE-2130.
+- EXT-FORD-2002-EXPLICIT-VMVT: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-NONNENMACHER-2010: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-BIERSTONE-MILMAN-1988-STRATIFICATION: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-BRESSAUD-LIVERANI-2002-MIXING: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-DYATLOV-JEZEQUEL-2023-TORUS-CALCULUS: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-SIU-1969-FRISCH-NOETHERIAN: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-BADALUCCO-FRANCHI-2026-PADIC-FUP: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130.
+- EXT-DYATLOV-2019-REAL-FUP: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130.
+- EXT-SIEGEL-MOSER-1971-HYPERBOLIC-NORMAL-FORM: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130.
+- EXT-MELBOURNE-NICOL-2009-VECTOR-ASIP: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130.
+- EXT-RUELLE-1976-AXIOM-A-MIXING: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130.
+- EXT-BADEA-BECKERMANN-CROUZEIX-2009-ANNULUS: direct additions none; transitive additions BGS-TRACE-2130.
+- EXT-ERDOS-TURAN-1948-DISCREPANCY: direct additions none; transitive additions BGS-TRACE-2130.
+- EXT-BOWEN-1970: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-ZEHNDER-2019-TORUS-FP: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
+- EXT-ADLER-1996: direct additions none; transitive additions BGS-TRACE-2129,BGS-TRACE-2130,BGS-TRACE-2131.
