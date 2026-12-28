@@ -62152,6 +62152,333 @@
       "proof_dependencies": [
         "mathematics/fixed-map/native_two_shore_local_character_coherence_rigidity.md"
       ]
+    },
+    {
+      "id": "BGS-TRACE-2080",
+      "title": "Microscopic whiteness of the integrated physical force under its native nonzero Plancherel law",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2080.md",
+      "dependencies": [
+        "BGS-TRACE-2053",
+        "BGS-TRACE-2064",
+        "BGS-TRACE-2073"
+      ],
+      "dependency_scope": "TRACE2053 supplies the uniform weighted native doubled gap, TRACE2064 the force pushforward and closed-gauge Plancherel calibration, and TRACE2073 the clean primitive restriction. The windows are read from the true force under a squared-amplitude law, not under its signed pin.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_2/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/independent_force_plancherel_bias_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_2/2080_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_force_bias_and_window_finite.py",
+        "computations/verification/verify_force_plancherel_bias_independent.py"
+      ],
+      "boundary": "On a fixed positive Heisenberg band, nonzero force Plancherel mass has a simultaneous exponential Fourier-bias bound governed by the number of nonzero residues of Lu, apart from the exact annihilator. This gives quantitative joint-uniform microscopic disjoint-window sums and the stated folded marginals. It does not evaluate a deterministic signed physical pin.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeForcePlancherelBiasFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_force_plancherel_dual_bias_and_window_law.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2081",
+      "title": "Diverging physical primitive coherent subtotals on density-one clocks with negligible Plancherel energy",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2081.md",
+      "dependencies": [
+        "BGS-TRACE-2064",
+        "BGS-TRACE-2073"
+      ],
+      "dependency_scope": "Uses TRACE2073 finite Boolean stabilizer subtotals and the TRACE2064 sign and deck convention for real native subtotals; cutoff-dependent control is kept distinct from its deliberately slow diagonal selection.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_2/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/independent_primitive_divergence_and_quadrature_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_2/2081_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_force_bias_and_window_finite.py",
+        "computations/verification/verify_force_quadrature_addenda_independent.py"
+      ],
+      "boundary": "For fixed finite divisibility cutoff, the physical signed subtotal on the once-counted clean primitive divisor-code union is the explicit sum of totients over eligible divisors up to exponentially small error and has exponentially small square energy. A sufficiently slowly growing deterministic cutoff produces divergent positive subtotals in clock density but not on every clock or on the unrestricted primitive residual.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeDivisorUnionDensityFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_primitive_divisor_code_density_divergence.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2082",
+      "title": "Independent intensity limits for multiplexed native probes driven by one common closed gauge",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2082.md",
+      "dependencies": [
+        "BGS-TRACE-2059",
+        "BGS-TRACE-2064",
+        "BGS-TRACE-2080"
+      ],
+      "dependency_scope": "TRACE2059 provides exact-character weighted tensor contraction, TRACE2064 the true closed-gauge Fourier identities, TRACE2080 the already checked Plancherel-bias classification. No independent randomness of probes is assumed.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_2/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/independent_primitive_divergence_and_quadrature_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_2/independent_primitive_quadrature_markup_rebind.md",
+        "evidence/research/neumann_20261228_frontier_wave_2/2082_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_force_bias_and_window_finite.py",
+        "computations/verification/verify_force_quadrature_addenda_independent.py"
+      ],
+      "boundary": "The genuine marked intensities of a fixed family of probes driven by a single closed gauge have asymptotically independent mean-one exponential laws in fixed mixed moments under the stated slope/separation conditions. This gives the complex-square Fourier bound and real/imaginary quadrature calibration on the force. It is not randomization or evaluation of the unmarked native scalar.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeForcePlancherelBiasFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_multiplex_closed_gauges_and_force_quadratures.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2083",
+      "title": "Exponentially opposed local exchange sectors inside surviving primitive native position forces",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2083.md",
+      "dependencies": [
+        "BGS-FM-021",
+        "BGS-TRACE-473",
+        "BGS-TRACE-2064"
+      ],
+      "dependency_scope": "FM021 supplies mixing for the actual position chain; TRACE473 the physical-kick flatness and sign convention; TRACE2064 the position force map, deck and ancillary sparse-fibre bounds. This is a true subtotal with fixed combinatorial multiplicity, not the full primitive signed mass.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_2/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/review-native-local-swap-phase-compensation.md",
+        "evidence/research/neumann_20261228_frontier_wave_2/2083_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_local_swap_phase_finite.py",
+        "computations/verification/verify_primitive_exchange_independent.py"
+      ],
+      "boundary": "At fixed positive Heisenberg-band clocks, explicitly partitioned actual position-path pairs in the surviving primitive force region exhibit large opposing coherent local-exchange sectors with controlled bridge errors. The classes are genuine, disjoint, and once counted. Their compensation alone does not determine the sign or size of the full primitive residual.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeLocalSwapPhaseFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_primitive_local_swap_phase_compensation.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2084",
+      "title": "Complete primitive signed deletion on sparse microscopic position-relation calendars",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2084.md",
+      "dependencies": [
+        "BGS-TRACE-557",
+        "BGS-TRACE-2053",
+        "BGS-TRACE-2057",
+        "BGS-TRACE-2064",
+        "BGS-TRACE-2066"
+      ],
+      "dependency_scope": "TRACE2053 provides the traceless diagonal one-axis gap, TRACE557 Eq. (4) the literal flat kernel, TRACE2057 the path/Fourier observable, TRACE2064 the force/deck map and TRACE2066 the retained primitive residual. Position masks and nonidentity/primitive subtractions are distinct.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_2/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/position_mask_signed_subtotals_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_2/2084_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_sparse_position_relation.py",
+        "computations/verification/verify_position_subtotals_independent.py"
+      ],
+      "boundary": "Complete nonidentity signed position-path subtotals on time-dependent sparse off-diagonal relations obey a uniform force-Fourier and counting-norm bound when the specified number of admissibly sparse consecutive links is large. The no-wrap and primitive restriction applies in its stated regime and excludes the identity path. There is no global cancellation for unrestricted position or force histories.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/SparsePositionRelationFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native-sparse-position-relation-primitive-signed-deletion.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2085",
+      "title": "Actual moving nonlinear relabeling calendars: relative survival, exact no-return background and signed primitive remainder",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2085.md",
+      "dependencies": [
+        "BGS-TRACE-557",
+        "BGS-TRACE-2053",
+        "BGS-TRACE-2057",
+        "BGS-TRACE-2064",
+        "BGS-TRACE-2066",
+        "BGS-TRACE-2084"
+      ],
+      "dependency_scope": "Same physical gaps, kernel and return/force conventions as the sparse position relation, with TRACE2084 used for no-wrap and primitive Wiener tests. The diagonal is itself forbidden at moved sites; the positive no-return term is treated exactly.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_2/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/position_mask_signed_subtotals_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_2/2085_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_position_permutation_shadow.py",
+        "computations/verification/verify_position_subtotals_independent.py"
+      ],
+      "boundary": "For true moving permutation-graph position calendars under the stated sparse displacement budget, the full signed trace and diagonal no-return background track the same product to relative precision; the bounded-hit rare regime yields an exponential survival law. The primitive remainder is controlled under the extra stated restrictions. No independent-path model, full pin or arbitrary nonlinear mask is asserted.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/PositionPermutationShadowFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native-nonlinear-position-permutation-poisson-shadow.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2086",
+      "title": "Positive Paley–Wiener excess forces robust failure of typical critical-clock spectral isolation",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2086.md",
+      "dependencies": [
+        "BGS-TRACE-1784"
+      ],
+      "dependency_scope": "General deterministic finite filter implications derive from an assumed weak microscopic law, not its proof for any native map. TRACE1784 is used only for the explicit native finite lower bound. External hypotheses are instantiated by Bufetov for Sine2 and by Bourgade–Sodin–Zeitouni for the companion at general beta; no native spectral consequence of the hypotheses is asserted unconditionally.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_2/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/critical_nonisolation_independent_inverse_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_2/finite_excess_local_readout_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_2/2086_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_append_layout.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/external_bufetov_single_deletion_review.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/external_exact_paley_wiener_excess_review.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/paley_wiener_external_application_review.md"
+      ],
+      "verifiers": [
+        "computations/verification/verify_critical_clock_secular_energy.py",
+        "computations/verification/verify_operational_excess_and_nyquist_stability.py",
+        "computations/verification/verify_palm_clark_cost_independent.py",
+        "computations/verification/verify_operational_excess_adaptive_independent.py"
+      ],
+      "boundary": "For simple spectra with the prescribed weak local limit and positive Paley-Wiener deletion excess, robust isolation at critical clock cannot hold for a positive fraction of labels. The companion identifies the exact permitted local exemption count under its hypotheses, including Sine2 and general Sine-beta specializations. Deterministic cost identities, the finite native bound and reference-law tests do not prove that the native spectrum has a Sine limit.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-BUFETOV-2019-EXCESS",
+        "EXT-BOURGADE-SODIN-ZEITOUNI-2026-EXCESS"
+      ],
+      "formalization": [
+        "formalization/Bgs/CriticalClockIsolationFinite.lean",
+        "formalization/Bgs/OperationalExcessFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/critical_clock_nonisolation_and_secular_energy.md",
+        "mathematics/fixed-map/critical_clock_operational_excess_and_exact_local_readout.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2087",
+      "title": "The intrinsic weighted gap peaks are a reversible microscopic observable",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2087.md",
+      "dependencies": [
+        "BGS-FM-008",
+        "BGS-TRACE-2025",
+        "BGS-TRACE-2076"
+      ],
+      "dependency_scope": "The finite flat Clark/curvature relation comes from TRACE2076 and the weak circle Hilbert bound from TRACE2025, not its Haar or Gaussian conclusions. FM008 is used only for simplicity of the physical baseline. Earlier random characteristic-polynomial literature is context only.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_2/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/intrinsic_sine_peaks_independent_audit.md",
+        "evidence/research/neumann_20261228_frontier_wave_2/2087_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_intrinsic_peak_curvature_involution.py",
+        "computations/verification/verify_intrinsic_peak_involution_independent.py"
+      ],
+      "boundary": "For weak microscopic limits in the stated flat simple stationary setting, deterministic normalized cotangent fields and their marked gap peaks admit a local transform; the intrinsic reciprocal involution recognizes the limiting marked data. The Sine2 specialization and sharp integrability/crowding limits do not identify the native spectrum, give nonflat mark laws, or grant higher-moment uniform integrability.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/IntrinsicPeakCurvatureFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/intrinsic_sine_peak_curvature_involution_and_entropy.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2088",
+      "title": "One bit of the absolute secular slope is reversible, even at microscopic scale",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW, NUMERICAL AND FINITE LEAN CHECKS",
+      "source": "mathematics/fixed-map/registration_trace_2088.md",
+      "dependencies": [
+        "BGS-TRACE-2087"
+      ],
+      "dependency_scope": "Uses TRACE2087 for local normalized cotangent convergence and its intrinsic limiting reference, not a prior identification of a physical native process. The finite one-bit inverse and both directions of the local test are treated separately.",
+      "evidence": [
+        "evidence/research/neumann_20261228_frontier_wave_2/MANIFEST.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/independent_one_bit_slope_review.md",
+        "evidence/research/neumann_20261228_frontier_wave_2/2088_independent_replays.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_render_sources.json",
+        "evidence/research/neumann_20261228_frontier_wave_2/canonical_append_layout.json"
+      ],
+      "verifiers": [
+        "computations/verification/verify_one_bit_native_absolute_slope.py",
+        "computations/verification/verify_one_bit_slope_independent.py"
+      ],
+      "boundary": "The one-bit absolute-slope mask in the specified strip reconstructs a finite simple spectrum with the stated stability bounds; at the microscopic scale its bounded local law characterizes convergence to the stated intrinsic stationary reference. The one-point color is already fair for any finite spectrum and does not by itself identify Sine2 or prove native convergence.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/OneBitSecularSlopeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/one_bit_native_absolute_secular_slope_tomography.md"
+      ]
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."
