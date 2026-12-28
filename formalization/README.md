@@ -42,7 +42,12 @@ for PR head `e64aee05132ff07b22a37e147d5c731850d3122d`
 `2207da1da37e4c7332f1cc59d2aee68c8d0bdd21`). This reports the Lean CI
 job only; it does not assert that all other jobs passed or that every
 linked scientific claim is formalized end to end. The census and
-historical compilation receipts below are dated snapshots, not live counts.
+historical compilation receipts below are dated snapshots, not live counts. The
+[declaration-level supplement](../record/audits/editorial_review_cycle5_20261228/lean_declarations/review.md)
+checks 60 named link occurrences against the exact historical compiler output,
+distinguishing individual axiom disclosures from built declarations without
+such disclosures and from statement-only definitions. FM-021 is explicitly a
+statement-only module, not a fully proved registry link.
 
 For example, `NativeGreenSurvivalFinite.lean` contains six named elementary
 identities: integral cat-map inversion, squared-loss telescoping, loss

@@ -97502,7 +97502,8 @@ integral identities suffice for review.
 % Historical integration metadata: mandatory exact-head checks remain pending.
 \textbf{Registry:} BGS-TRACE-1792. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
 
-\textbf{Candidate scope.} The first result is a dimensionwise algebraic-time criterion for any Hermitian algebraic-entry Weyl generator with an algebraic-entry metaplectic implementation. The second and the native primitivity consequence apply to the actual original 32-mode generator, the exact zero-character metaplectic matrix, every \(N=41^n\) with \(n\ge1\), every nonzero real algebraic exponent parameter \(s\) (in particular \(s=N10^{-80}\)), and every nonzero integer clock \(m\), including arbitrary repeated bare cycles. The statement concerns individual Weyl labels and exact algebraic return/escape, not a spectral statistic, a uniform metric gap at the literal coupling, or injectivity of the escaped projection on arbitrary complex linear combinations.
+% Historical source heading: Candidate scope.
+\textbf{Scope and hypotheses.} The first result is a dimensionwise algebraic-time criterion for any odd dimension with a Hermitian algebraic-entry Weyl generator and an algebraic-entry Weyl-covariant unitary implementation. The second and the native primitivity consequence apply to the actual original 32-mode generator, the exact zero-character metaplectic matrix, every \(N=41^n\) with \(n\ge1\), every nonzero real algebraic exponent parameter \(s\) (in particular \(s=N10^{-80}\)), and every nonzero integer clock \(m\), including arbitrary repeated bare cycles. The escape statements concern individual Weyl labels and exact algebraic nonreturn; the primitivity statement concerns the finite dephased intensity channel. Neither is a spectral-statistics limit, a uniform metric gap at the literal coupling, or injectivity of the escaped projection on arbitrary complex linear combinations.
 
 \subsection{1. Conventions and a sharp one-step algebra theorem}\label{bgs-1792-conventions-and-a-sharp-one-step-algebra-theorem}
 
@@ -97520,7 +97521,7 @@ For an additive subgroup \(L\) of the labels, define \[{\cal A}_L=\operatorname{
 There is a stricter label-wise version. For a single \(w\) the matrix \(U(s_0)D_wU(s_0)^*\) is algebraic-entry if and only if \([A,D_{Cw}]=0\), in which event the output is \textbf{exactly} \(D_{Cw}\). The same statement holds if the output is merely projectively algebraic (a nonzero scalar times an algebraic-entry matrix). Consequently the normalization of all individual Weyl labels in \(L\), even up to arbitrary phases and an unspecified label permutation, holds if and only if \[\operatorname{supp}(c)\subset L^\perp .
  \tag{2}\] In that case their action is precisely the bare action \(w\mapsto Cw\).
 
-\emph{Proof.} Distinct eigenvalues \(\alpha_j\) of the Hermitian algebraic \(A\) are real algebraic, and their full spectral projectors \(P_j\) have algebraic entries by the finite product formula. Thus every matrix coordinate of \(e^{isA}B e^{-isA}\), for algebraic \(B\), is a finite sum of exponentials \(e^{is(\alpha_j-\alpha_k)}\) with algebraic coefficients. The same holds for any fixed algebraic linear functional of its entries. If such a sum vanishes at nonzero real algebraic \(s_0\), the Lindemann--Weierstrass theorem, after grouping identical frequencies, says all coefficients vanish. If its value is algebraic, subtract that constant to obtain the same conclusion for its difference from its value at zero. This uses the exponent \(is\alpha_j\), not \(2\pi is\alpha_j\).
+\emph{Proof.} Distinct eigenvalues \(\alpha_j\) of the Hermitian algebraic \(A\) are real algebraic, and their full spectral projectors \(P_j\) have algebraic entries by the finite product formula. Thus every matrix coordinate of \(e^{isA}B e^{-isA}\), for algebraic \(B\), is a finite sum of exponentials \(e^{is(\alpha_j-\alpha_k)}\) with algebraic coefficients. The same holds for any fixed algebraic linear functional of its entries. If such a sum vanishes at nonzero real algebraic \(s_0\), the Lindemann--Weierstrass theorem, after grouping identical frequencies, says all coefficients vanish. If its value at \(s_0\) is algebraic, subtract that algebraic constant and apply the same argument. The grouped nonzero-frequency coefficients vanish; the function is constant and equals its value at zero. This uses the exponent \(is\alpha_j\), not \(2\pi is\alpha_j\).
 
 If (1) holds at \(s_0\), every off-\(L\) Weyl coefficient in \(U(s_0)D_wU(s_0)^*\), \(w\in L\), vanishes. The Weyl-coordinate functionals are algebraic; the preceding argument gives vanishing identically for all \(s\). Because \(C\) permutes \(L\), differentiating at zero yields \[[A,D_t]\in{\cal A}_L\quad(t\in L).\] For \(v\notin L\), the output label \(v+t\) is outside \(L\). Its coefficient is \[c_v(e_N(-h_N\det(v,t))-e_N(h_N\det(v,t))).\] There are no collisions among \(v+t\). If \(c_v\ne0\), its vanishing for all \(t\in L\) is exactly \(v\in L^\perp\). This proves necessity. Conversely decompose \(A=A_{\rm in}+A_{\rm ann}\), assigning the intersection to \(A_{\rm in}\); the two parts have supports in \(L,L^\perp\), respectively, and are Hermitian. The latter commutes with the entire algebra \({\cal A}_L\), including \(A_{\rm in}\). The exponential of the sum therefore has the same adjoint action on \({\cal A}_L\) as the inner algebra unitary \(e^{isA_{\rm in}}\). This action, composed with the bare automorphism, preserves the algebra.
 
@@ -97533,7 +97534,7 @@ For the label-wise claim, an algebraic matrix output is constant as a function o
 Now set \[p=41,\quad N=p^n,\ n\ge1,\qquad
  C=\begin{pmatrix}3&2\\4&3\end{pmatrix},\qquad
  (M_N)_{xy}=N^{-1/2}e_N\big(-8^{-1}(3x^2-2xy+3y^2)\big).\] Any scalar phase is irrelevant in the adjoint, so use this algebraic representative. The literal raw covariance has \textbf{no label-dependent scalar} in this convention: \(M_N D_v M_N^*=D_{Cv}\). For a direct check, its quadratic kernel \(K(x,y)=-(3x^2-2xy+3y^2)/8\) satisfies \[K(x,y)+y=3(x+2)+K(x+4,y),\quad
- K(x,y-1)=2(x+3/2)+K(x+3,y)\pmod N.\] These are the modulation and shift generator identities. Their Weyl product cocycle is preserved by C, proving the full label covariance. This agrees with the actual raw dictionary after the stated coordinate swap.
+ K(x,y-1)=2(x+3/2)+K(x+3,y)\pmod N.\] These are the modulation and shift generator identities. Their Weyl product cocycle is preserved by \(C\), proving the full label covariance. This agrees with the actual raw dictionary after the stated coordinate swap.
 
 Write the actual generator in the modulation-first order \(A_N=\sum_{a,b}\gamma_{a,b}D_{(a,b)}\). Its source coefficients (TRACE1516, transposed from shift-first labels) are \[\begin{split}
  \gamma_{a,0}
@@ -97543,7 +97544,7 @@ Write the actual generator in the modulation-first order \(A_N=\sum_{a,b}\gamma_
  e^{i\alpha}=(-3+4i)/5,\\
  r_0&=1,\quad r_{\pm1}=1/2,\quad r_{\pm7}=-1/2,\quad
  r_{\pm6}=r_{\pm8}=-1/4 .
- \end{split}\] All other r coefficients are zero. The support has 32 nonzero elements, \(|a|\le9,|b|\le1\), with the basis labels \(e_1,e_2\) both nonzero (coefficients \(1/20-i/200\) and \((-3-4i)/1000\), respectively). It is nonaliasing at every N on this tower. In particular for \[u=(9,0),\qquad c_u=i/800,\qquad Cu=(27,36),\qquad
+ \end{split}\] All other \(r_a\) coefficients are zero. The support has 32 nonzero elements, \(|a|\le9,|b|\le1\), with the basis labels \(e_1,e_2\) both nonzero (coefficients \(1/20-i/200\) and \((-3-4i)/1000\), respectively). It is nonaliasing at every \(N\) on this tower. In particular for \[u=(9,0),\qquad c_u=i/800,\qquad Cu=(27,36),\qquad
  \det(u,Cu)=324,\qquad 41\nmid324.
  \tag{3}\]
 
@@ -97584,20 +97585,20 @@ For every nonzero w, the image \(w_m=C^m w\) is nonzero. At least one of the des
 
 \emph{Proof.} Each entry of the displayed analytic function of s is a finite exponential polynomial with algebraic coefficients, even for negative m, by the spectral projectors and (5) (the analytic inverse of each exponential is also an exponential). If the output at \(s_0\) is algebraic, subtract its corresponding constant entry and invoke grouped-frequency Lindemann--Weierstrass, as in Theorem A. Every entry is then constant for all s, necessarily with value at zero \(D_{C^m w}\). Its derivative must vanish, contradicting (6). Projectively algebraic again reduces to algebraic by taking the determinant; the output determinant equals the algebraic determinant of \(D_w\). This covers negative times directly without any algebraicity hypothesis on an intermediate time evolution. \(\square\)
 
-\textbf{Theorem C (exact individual escape from every proper normalized Weyl subgroup).} Let \(L\) be any proper additive subgroup of \((\mathbb Z/N\mathbb Z)^2\) satisfying \(CL=L\). For any \(0\ne w\in L\), every nonzero algebraic \(s_0\) and every nonzero integer m, \[(I-\Pi_L)\bigl(U(s_0)^mD_wU(s_0)^{-m}\bigr)\ne0 ,
+\textbf{Theorem C (exact individual escape from every proper normalized Weyl subgroup).} Let \(L\) be any proper additive subgroup of \((\mathbb Z/N\mathbb Z)^2\) satisfying \(CL=L\). For any \(0\ne w\in L\), every nonzero real algebraic \(s_0\) and every nonzero integer \(m\), \[(I-\Pi_L)\bigl(U(s_0)^mD_wU(s_0)^{-m}\bigr)\ne0 ,
  \tag{8}\] where \(\Pi_L\) is the normalized HS projection onto \({\cal A}_L\). In particular \(\operatorname{Ad}_{U(s_0)^m}\) cannot normalize any such nontrivial proper Weyl algebra, even while allowing arbitrary (possibly transcendental) complex mixing coefficients in it. The derivative in (6) satisfies the same lower bound after projection by \(I-\Pi_L\).
 
 \emph{Proof.} Each of the designated carriers in Section 3 is a cyclic vector for C modulo N, meaning that it and its C image span the full label lattice. For u this is the unit determinant in (3); each C translate retains it. For the basis labels used when \(|m|=1\), \(\det(e_1,Ce_1)=4\), \(\det(e_2,Ce_2)=-2\), both units, and the C inverse translates preserve that property. If even one designated carrier were in the proper C-invariant L, its C image would also belong, forcing L to be the entire lattice. Thus every designated carrier is \emph{outside} L.
 
 Since \(w_m=C^m w\in L\), the nonzero coefficient of \([B_m,D_{w_m}]\) exhibited in Section 3 lies at \(v+w_m\notin L\). Its magnitude has the same bound as before. This proves projected derivative nonvanishing. If (8) were false at \(s_0\), every off-L Weyl coefficient of the entire analytic conjugation would vanish at \(s_0\). Those coefficients are algebraic exponential polynomials, because the Weyls are algebraic matrices. Lindemann--Weierstrass makes them vanish identically, contradicting the nonzero projected derivative. \(\square\)
 
-Theorem C applies in particular to the genuine small \(41^a\)-deck algebras \(\Gamma_{41^a}=(N/41^a)(\mathbb Z/N\mathbb Z)^2\) for \(1\le a<n\), and to any other proper C-invariant additive label subgroup. It concerns every individual nonidentity basis Weyl, not just failure of invariance of the whole algebra. It does \emph{not} state that the leakage map is injective on the traceless span of an arbitrary such subgroup: separate nonzero columns can cancel. Nor does the exact exponential-polynomial argument provide a lower bound for the leakage norm at the actual nonzero pin. It cannot alone control the defect energy, the proper-deck Gram singular values, the canonical compact form factor, or the Sine\_2 limit.
+Theorem C applies in particular to the genuine small \(41^a\)-deck algebras \(\Gamma_{41^a}=(N/41^a)(\mathbb Z/N\mathbb Z)^2\) for \(1\le a<n\), and to any other proper \(C\)-invariant additive label subgroup. It concerns every individual nonidentity basis Weyl, not just failure of invariance of the whole algebra. It does \emph{not} state that the leakage map is injective on the traceless span of an arbitrary such subgroup: separate nonzero columns can cancel. Nor does the exact exponential-polynomial argument provide a lower bound for the leakage norm at the actual nonzero pin. It cannot alone control the defect energy, the proper-deck Gram singular values, the canonical compact form factor, or the \(\mathrm{Sine}_2\) limit.
 
 \subsection{5. A general finite primitivity criterion for the dephased Weyl intensity channel}\label{bgs-1792-a-general-finite-primitivity-criterion-for-the-dephased-weyl-intensity-channel}
 
 The derivative-carrier mechanism has a stronger, independent consequence in the actual intensity transition. This theorem uses the general Section 1 odd-N hypotheses, with a nonzero integer m, and the derivative \(B_m\) defined by (5); it does not require the special 41-primary map.
 
-\textbf{Theorem D (general finite criterion).} Suppose the Weyl support of \(B_m\) contains two labels \(v_1,v_2\) with \(\det(v_1,v_2)\) a unit modulo N. Let \(s_0\ne0\) be real algebraic. Put \(T_m=C^m\) and \(\ell=\operatorname{ord}(T_m)\) on the finite label lattice. On its \(D=N^2-1\) nonzero labels define the actual traceless Weyl unistochastic matrix \[P_{z,w}=\left|\operatorname{tr}_N
+\textbf{Theorem D (general finite criterion).} Suppose the Weyl support of \(B_m\) contains two labels \(v_1,v_2\) with \(\det(v_1,v_2)\) a unit modulo \(N\). Let \(s_0\ne0\) be real algebraic. Put \(T_m=C^m\) and \(\ell=\operatorname{ord}(T_m)\) on the finite label lattice. On its \(D=N^2-1\) nonzero labels define the actual traceless Weyl unistochastic matrix \[P_{z,w}=\left|\operatorname{tr}_N
        \big(D_z^* U(s_0)^m D_w U(s_0)^{-m}\big)\right|^2
        \qquad(z,w\ne0).
  \tag{9}\] It is doubly stochastic and primitive. More precisely \[P^{(2N-2)\ell}\ \text{has every entry strictly positive}.
@@ -97612,28 +97613,36 @@ The bare edges form a permutation of the finite nonzero label set. Therefore, fr
 
 For completeness a strictly positive power of a doubly stochastic finite matrix has a positive minimum entry \(\delta\). It decomposes as \(D\delta J+(1-D\delta)R\), where \(J=D^{-1}\mathbf1\mathbf1^T\) and \(R\) is doubly stochastic if \(D\delta<1\); if equality holds it already is J. Iteration contracts the centered \(\ell^1\) space and gives convergence to J. This proves primitivity directly without an unspecified graph-period argument. Strong connectivity also excludes invariant nonempty proper coordinate subspaces: such a subspace would have no outgoing edge in the support graph of the adjoint, or equivalently of P. \(\square\)
 
-\textbf{Native consequence.} The two-carrier hypothesis holds for the literal model at every \(m\ne0\) by Section 3, for both signs of m and including repeated bare cycles. The bare order is T from (4), so \(\ell\mid T\) and \[P^{(2N-2)\ell}>0\quad\text{entrywise},\qquad
- (2N-2)\ell\le(2N-2)(5N/41).\] Thus no nontrivial proper Weyl-coordinate subspace, and no nontrivial proper Weyl subgroup algebra whatsoever, is invariant at \textbf{any} integer clock of the actual native algebraic pin. This arbitrary-subgroup conclusion also has a direct first-derivative proof: if an algebra \({\cal A}_L\) is invariant at the pin, LW makes it invariant for all s, including s=0 where \(C^m L=L\). Differentiating as in (1) forces \(\operatorname{supp} B_m\subseteq L\cup L^\perp\). The two carriers with unit pairing cannot be split between L and \(L^\perp\); if both are in L it is the full label lattice, and if both in \(L^\perp\) then L is zero. This argument requires no prior C-invariance. It does not assert (8) for each individual label of an arbitrary L not invariant under C.
+\textbf{Native consequence.} The two-carrier hypothesis holds for the literal model at every \(m\ne0\) by Section 3, for both signs of \(m\) and including repeated bare cycles. The bare order is T from (4), so \(\ell\mid T\) and \[P^{(2N-2)\ell}>0\quad\text{entrywise},\qquad
+ (2N-2)\ell\le(2N-2)(5N/41).\] Thus at each \textbf{nonzero} integer clock of the actual native algebraic pin, no nontrivial proper Weyl-coordinate subspace and no nontrivial proper Weyl subgroup algebra whatsoever is invariant. This arbitrary-subgroup conclusion also has a direct first-derivative proof: if an algebra \({\cal A}_L\) is invariant at the pin, LW makes it invariant for all \(s\), including \(s=0\) where \(C^m L=L\). Differentiating as in (1) forces \(\operatorname{supp} B_m\subseteq L\cup L^\perp\). The two carriers with unit pairing cannot be split between L and \(L^\perp\); if both are in L it is the full label lattice, and if both in \(L^\perp\) then L is zero. This argument requires no prior \(C\)-invariance. It does not assert (8) for each individual label of an arbitrary \(L\) not invariant under \(C\).
 
-\textbf{Important boundary.} The operator \(P^k\) describes \emph{dephasing after each application of the fixed m-step adjoint}, not the squared-modulus matrix of the coherent adjoint at clock \(mk\). Although the positivity exponent here is explicitly \(O(N^2)\) on the tower, no uniform lower bound on the positive entries at the nonzero physical coupling is supplied; neither the actual mixing time nor a uniform singular gap at that pin follows. In particular this exact finite criterion is compatible with complete failure of BGS for changed symmetrically degenerate systems; it is not a trace/form-factor estimate or a Sine\_2 proof.
+\textbf{Important boundary.} The operator \(P^k\) describes \emph{dephasing after each application of the fixed \(m\)-step adjoint}, not the squared-modulus matrix of the coherent adjoint at clock \(mk\). Although the positivity exponent here is explicitly \(O(N^2)\) on the tower, no lower bound uniform in dimension or clock on the positive entries at the nonzero physical coupling is supplied. Convergence of the dephased powers is at fixed \(N,m,s_0\), not a uniform mixing rate as \(N\) or \(m\) grows; neither the actual mixing time nor a uniform singular gap at that pin follows. In particular this exact finite criterion is compatible with complete failure of BGS for changed symmetrically degenerate systems; it is not a trace/form-factor estimate or a \(\mathrm{Sine}_2\) proof.
 
 \subsection{6. Relation to earlier results and provenance}\label{bgs-1792-relation-to-earlier-results-and-provenance}
 
 \begin{itemize}
 \tightlist
 \item
-  The grouped algebraic-exponential identity is standard Lindemann--Weierstrass and is already used in TRACE1164, \emph{Global projective-period rigidity and a two-dimensional noncommuting odd-kick obstruction}, source \nolinkurl{mathematics/fixed-map/noncommuting_parity_algebraic_revive_rigidity.md} SHA \nolinkurl{dd6a24c063f2742c19dc0bce0e635232e49b51ca1b3a292e4712703de3be5c45}. That result states an algebraic polynomial identity at a nonzero algebraic pin extends to all s, applies it to scalar projective revival and a different 7-primary model. We explicitly reuse this known mechanism; (1) is a direct one-step Weyl-algebra classification by the first derivative, while (7)--(8) use a different exact isolated \emph{literal} orbit to exclude every individual nontrivial Weyl return into algebraic matrices/subgroups at every integer clock, not only scalar revival. No novelty claimed for LW itself. A primary source for the standard theorem and form used, checked previously in the project: Sever Angel Popescu, \emph{A simple and self-contained proof for the Lindemann-Weierstrass theorem}, \href{https://arxiv.org/abs/2306.14352}{arXiv:2306.14352v2}.
+  The grouped algebraic-exponential identity is standard Lindemann--Weierstrass and is already used in TRACE1164, \emph{Global projective-period rigidity and a two-dimensional noncommuting odd-kick obstruction}, \BgsSource{mathematics/fixed-map/noncommuting_parity_algebraic_revive_rigidity.md}{source proof}.
+  % Historical source SHA256 for noncommuting_parity_algebraic_revive_rigidity.md: dd6a24c063f2742c19dc0bce0e635232e49b51ca1b3a292e4712703de3be5c45.
+ That result states an algebraic polynomial identity at a nonzero algebraic pin extends to all \(s\), applies it to scalar projective revival and a different 7-primary model. We explicitly reuse this known mechanism; (1) is a direct one-step Weyl-algebra classification by the first derivative, while (7)--(8) use a different exact isolated \emph{literal} orbit to exclude every individual nontrivial Weyl return into algebraic matrices/subgroups at every nonzero integer clock, not only scalar revival. No novelty claimed for LW itself. A primary source for the standard theorem and form used, checked previously in the project: Sever Angel Popescu, \emph{A simple and self-contained proof for the Lindemann-Weierstrass theorem}, \href{https://arxiv.org/abs/2306.14352}{arXiv:2306.14352v2}.
 \item
-  Literal source coefficients: TRACE1516, \nolinkurl{mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md}, SHA \nolinkurl{4a5d8e7ea7e84b34cecd623accfdd1003d468673b20ee31d1788aafa706e9b8c}; TRACE826, physical raw dictionary and metaplectic kernel. The source uses shift-first labels; the coordinate swap is explicit here. No Galois twist, changed symbol, shrinking coupling, optical approximation or averaging enters the literal conclusion.
+  Literal source coefficients: TRACE1516, \BgsSource{mathematics/fixed-map/native_prime_power_galois_projective_nonisospectrality.md}{source proof};
+  % Historical source SHA256 for native_prime_power_galois_projective_nonisospectrality.md: 4a5d8e7ea7e84b34cecd623accfdd1003d468673b20ee31d1788aafa706e9b8c.
+ TRACE826, physical raw dictionary and metaplectic kernel. The source uses shift-first labels; the coordinate swap is explicit here. No Galois twist, changed symbol, shrinking coupling, optical approximation or averaging enters the literal conclusion.
 \item
-  TRACE790, \nolinkurl{mathematics/fixed-map/physical_native_macroscopic_coarse_commutant.md}, SHA \nolinkurl{b8b2f68eab9ab1d9974b38e2457a9b4de7948d45e042164adee081603db2b6b9}, proves a quantitative coarse-commutant estimate on a growing but restricted q-range and uses an explicit classical absence of order-41 translation symmetry after five steps. Equations (7)--(8) concern a different exact algebraic exclusion, on all clocks and all proper invariant Weyl label subgroups; do not imply its quantitative operator estimate.
+  TRACE790, \BgsSource{mathematics/fixed-map/physical_native_macroscopic_coarse_commutant.md}{source proof},
+  % Historical source SHA256 for physical_native_macroscopic_coarse_commutant.md: b8b2f68eab9ab1d9974b38e2457a9b4de7948d45e042164adee081603db2b6b9.
+ proves a quantitative coarse-commutant estimate on a growing but restricted \(q\)-range and uses an explicit classical absence of order-41 translation symmetry after five steps. Equations (7)--(8) concern a different exact algebraic exclusion, on all nonzero integer clocks and all proper invariant Weyl label subgroups; do not imply its quantitative operator estimate.
 \item
   The separate fixed-physical-arithmetic-cover-obstruction draft supplies real imprimitive examples whose generator commutes exactly with the corresponding modular deck. Formula (1) explains why that reducing-algebra mechanism cannot transfer directly to the primitive literal 32-mode generator, even if a one-step modular algebra normalization is allowed to mix labels arbitrarily. Formula (8) proves its stronger all-clock failure here.
 \item
-  \textbf{Exact overlap with existing one-step mixing:} TRACE659, `physical\_native\_raw\_uniform\_chord\_gap.md`, already proves a stronger uniform one-step singular gap for the physical fixed-kick Weyl transition squares (original nonzero coupling, off the two invariant directions, with the stated dimension exception). TRACE1281 Part II gives an alternative large-N spectral gap at the exact total-zero compression, and explicitly recognizes TRACE659's stronger singular-gap priority. The present algebraic-time graph criterion does \textbf{not} improve those one-step quantitative bounds and is not the first native one-step finite mixing theorem. Its additional scope is general finite two-carrier algebraic-time primitivity, exact all nonzero m of the same adjoint, all levels N=41\^{}n, exact algebraic Weyl escape/coordinate noninvariance, and the explicit support positivity exponent without a metric gap. TRACE074 is the general unistochastic two-step barrier; TRACE1452 concerns a different static exterior in ordered generator-energy pair coordinates. The classical chord/tangent gaps of TRACE1281 Part I and the split and holonomy-channel estimates are also different inputs. Repository search at inspected HEAD ca249e3e found the inherited scalar/entrywise LW mechanism, but not the same isolated Q=39 orbit carrier proof, exact all-clock individual Weyl escape, or general two-carrier primitivity with the above explicit positive-power exponent for the actual traceless Weyl adjoint intensity matrix. This is a conservative repository distinction, not a comprehensive outside-priority or external-peer-review assertion.
+  \textbf{Exact overlap with existing one-step mixing:} TRACE659, \BgsSource{mathematics/fixed-map/physical_native_raw_uniform_chord_gap.md}{source proof}, already proves a stronger uniform one-step singular gap for the physical fixed-kick Weyl transition squares (original nonzero coupling, off the two invariant directions, with the stated dimension exception). TRACE1281 Part II gives an alternative large-N spectral gap at the exact total-zero compression, and explicitly recognizes TRACE659's stronger singular-gap priority. The present algebraic-time graph criterion does \textbf{not} improve those one-step quantitative bounds and is not the first native one-step finite mixing theorem. Its additional scope is general finite two-carrier algebraic-time primitivity, exact all nonzero \(m\) of the same adjoint, all levels \(N=41^n\), exact algebraic Weyl escape/coordinate noninvariance, and the explicit support positivity exponent without a metric gap. TRACE074 is the general unistochastic two-step barrier; TRACE1452 concerns a different static exterior in ordered generator-energy pair coordinates. The classical chord/tangent gaps of TRACE1281 Part I and the split and holonomy-channel estimates are also different inputs.
+% Historical repository search revision: ca249e3e.
+  The dated repository search found the inherited scalar/entrywise LW mechanism, but not the same isolated \(Q=39\) orbit carrier proof, exact all-clock individual Weyl escape, or general two-carrier primitivity with the above explicit positive-power exponent for the actual traceless Weyl adjoint intensity matrix. This is a conservative repository distinction, not a comprehensive outside-priority or external-peer-review assertion.
 \end{itemize}
 
-\textbf{Reproducibility.} The companion exact integer/Gaussian-rational replay rebuilds the actual support, checks Q=39 isolation, primitive cycle lengths and no signed overlap, positive and negative repeated-cycle coefficients, finite subgroup/annihilator criteria, normalizer witnesses, and exact finite graph support/padding certificates (including composite moduli). Std-only Lean verifies finite support-rectangle isolation, determinant/unit and clock guards. Full analytic results use the printed mathematical proofs; no claim to formalize LW or the operator calculus in Lean.
+\textbf{Reproducibility.} The companion exact integer/Gaussian-rational replay rebuilds the actual support, checks \(Q=39\) isolation, primitive cycle lengths and no signed overlap, positive and negative repeated-cycle coefficients, finite subgroup/annihilator criteria, normalizer witnesses, and exact finite graph support/padding certificates (including composite moduli). Std-only Lean verifies finite support-rectangle isolation, determinant/unit and clock guards. Full analytic results use the printed mathematical proofs; no claim to formalize LW or the operator calculus in Lean.
 \endgroup
 
 \begingroup
@@ -97643,122 +97652,467 @@ For completeness a strictly positive power of a doubly stochastic finite matrix 
 % Historical integration metadata: mandatory exact-head checks remain pending.
 \textbf{Registry:} BGS-TRACE-1793. Scoped proof with independent mathematical review; finite controls and Lean kernels are separate.
 
-\textbf{Exact finite-level theorem, not a physical Heisenberg-time limit.} This strengthens the pairwise relative phase result TRACE1745 to a genuinely simultaneous finite collection for an actual two-times-totient family. It uses field distinction, not pairwise phase independence (which by itself cannot imply joint independence). The argument also isolates a general group-theoretic obstruction to any missing phase relation. The q-half sector, if not separately verified below, is outside the present theorem.
+\textbf{Exact finite-level theorem, not a physical Heisenberg-time limit.}
+This strengthens the pairwise relative phase result TRACE1745 to a
+genuinely simultaneous result for a finite family of \(2\varphi(N)\)
+actual matrices, including the original. It uses field distinction,
+not pairwise phase independence (which by itself cannot imply joint
+independence). The argument also isolates a general group-theoretic
+obstruction to any missing phase relation. The position-half-character
+sector is outside the present theorem.
 
-Take N=41\^{}n, n\ensuremath{\ge}1, the native zero-character centered kick A, bare M and physical pin U(s)=exp(isA)M. For g\ensuremath{\in}(Z/N)\^{}\ensuremath{\times} apply the genuine cyclotomic substitution \ensuremath{\zeta}\_N\ensuremath{\mapsto}\ensuremath{\zeta}\_N\^{}g (fixing i) to the algebraic scores and bare as in TRACE1745, and optionally the momentum half-character shift a=(0,1/2), whose carrier sign is (\ensuremath{-}1)\^{}\ensuremath{\ell} (\ensuremath{\ell} hop). Write U\_j(s) for these actual 2\ensuremath{\phi}(N) combined alternatives, U\_0 the original. Use a joint algebraic phase torus with all actual kick frequencies, rational basis and denominators cleared, and base field K=Qbar(X\_1,\ldots,X\_r). Let L\_j be their secular splitting fields. The original L\_0 has S\_N group (TRACE1743, full symmetric wall); each alternative has S\_N as well by the same literal wall argument with the conjugated kick, and the momentum-half case checked below where needed.
+Take \(N=41^n\), \(n\ge1\), the native zero-character centered kick
+\(A\), bare \(M\) and physical family \(U(s)=\exp(isA)M\).
+The literal pin is \(s_0=N10^{-80}\); the algebraic-exponent statement
+below holds more generally. For \(g\in(\mathbb Z/N\mathbb Z)^\times\)
+apply the genuine cyclotomic substitution
+\(\zeta_N\mapsto\zeta_N^g\) (fixing \(i\)) to the algebraic scores
+and bare as in TRACE1745, and optionally the momentum half-character
+shift \(a=(0,1/2)\), whose carrier sign is \((-1)^\ell\)
+(for a hop of length \(\ell\)).
+Write \(U_j(s)\) for this family of \(2\varphi(N)\) matrices,
+with \(U_0\) the original. Use a joint algebraic phase torus with
+all actual kick frequencies, rational basis and denominators cleared,
+and base field \(K=\overline{\mathbb Q}(X_1,\ldots,X_r)\).
+Let \(L_j\) be their secular splitting fields.
+The original \(L_0\) has group \(S_N\) (TRACE1743, full symmetric
+wall); each alternative has \(S_N\) as well by the same literal wall
+argument with the conjugated kick, and the momentum-half case checked
+below where needed.
 
-\textbf{Theorem.} For every nonzero real algebraic s\_0 and every finite selection of these alternatives, if an integer charge vector u\_0 on the original eigenvalues is nonconstant, the product over all selected matrices
-
-\begin{verbatim}
-prod_j prod_i lambda_{j,i}(s_0)^{u_{j,i}}
-\end{verbatim}
-
-is not algebraic. More strongly the corresponding joint projective late orbit law of this family is the product of the original full projective Haar torus and the other selected matrices' own joint projective late orbit closure. The proof does not assert that every other factor is independently full Haar without running field distinction with that matrix as distinguished one; that symmetric conclusion follows for the same p-half family by the equivariant version of the argument noted in §5. No effective late-clock onset or m\textasciitilde N claim.
+\textbf{Theorem.} For every nonzero real algebraic \(s_0\) and every
+selection consisting of the original and any distinct other members
+of the family, if an integer charge vector \(u_0\) on the original
+eigenvalues is nonconstant, the product over all selected matrices
+\[
+ \prod_j\prod_i \lambda_{j,i}(s_0)^{u_{j,i}}
+\]
+is not an algebraic number.
+More strongly the corresponding joint projective late orbit law of
+this family is the product of the original full projective Haar
+torus and the other selected matrices' own joint projective late orbit
+closure. The proof does not assert that every other factor is
+independently full Haar without running field distinction with that
+matrix as distinguished one; that symmetric conclusion follows for
+the same momentum-half family by the equivariant version of the
+argument noted in \S5.
+These are fixed-dimensional statements: the integer Cesàro clock
+range tends to infinity at a fixed \(N\). No effective late-clock
+onset or uniform \(m\asymp N\) assertion is made.
 
 \subsection{1. Compositum lemma, independent of geometry}\label{bgs-1793-compositum-lemma-independent-of-geometry}
 
-Let L\_0/K be finite Galois with group S\_N, N\ensuremath{\ge}5, and let L\_j/K be any finite Galois fields in one algebraic closure, none containing L\_0. Put E=L\_0 L\_1\ensuremath{\cdot}\ensuremath{\cdot}\ensuremath{\cdot}L\_k and G=Gal(E/K); let \ensuremath{\pi}\_0:G\ensuremath{\to}S\_N and K\_j=ker(G\ensuremath{\to}Gal(L\_j/K)). Each K\_j is normal. Its image \ensuremath{\pi}\_0(K\_j) is a normal subgroup of S\_N and cannot be trivial, because that would give K\_j\ensuremath{\subset}ker\ensuremath{\pi}\_0, hence L\_0\ensuremath{\subset}L\_j by Galois correspondence. A nontrivial normal subgroup of S\_N contains A\_N. Indeed A\_N is simple, and a normal subgroup disjoint from A\_N commutes with A\_N (its commutator with A\_N lies in their intersection); the centralizer of A\_N in S\_N is trivial for N\ensuremath{\ge}5. Thus \ensuremath{\pi}\_0(K\_j) contains A\_N.
+Let \(L_0/K\) be finite Galois with group \(S_N\), \(N\ge5\), and
+let \(L_j/K\) be any finite Galois fields in one algebraic closure,
+none containing \(L_0\).
+Put \(E=L_0L_1\cdots L_k\) and \(G=\operatorname{Gal}(E/K)\);
+let \(\pi_0:G\to S_N\) and
+\(K_j=\ker(G\to\operatorname{Gal}(L_j/K))\).
+Each \(K_j\) is normal. Its image \(\pi_0(K_j)\) is a normal subgroup
+of \(S_N\) and cannot be trivial, because that would give
+\(K_j\subset\ker\pi_0\), hence \(L_0\subset L_j\) by Galois
+correspondence.
+A nontrivial normal subgroup of \(S_N\) contains the alternating group
+\(A_N\). Indeed \(A_N\) is simple, and a normal subgroup disjoint
+from \(A_N\) commutes with \(A_N\) (its commutator with \(A_N\)
+lies in their intersection); the centralizer of \(A_N\) in \(S_N\)
+is trivial for \(N\ge5\).
+Thus \(\pi_0(K_j)\) contains \(A_N\).
 
-For normal H,H'\ensuremath{\subset}G, the subgroup generated by commutators {[}H,H'{]} lies in H\ensuremath{\cap}H', and its \ensuremath{\pi}\_0-image is {[}\ensuremath{\pi}\_0(H),\ensuremath{\pi}\_0(H'){]}. Since A\_N is nonabelian simple and therefore perfect, the image contains A\_N whenever both images do. Inductively \ensuremath{\pi}\_0(\ensuremath{\cap}\_j K\_j) contains A\_N. The field fixed by \ensuremath{\cap}K\_j is the compositum L\_1\ensuremath{\cdot}\ensuremath{\cdot}\ensuremath{\cdot}L\_k. This proves
-
-\begin{verbatim}
-[L_0 intersect (L_1***L_k): K] <= 2.                               (1)
-\end{verbatim}
-
-In particular no element of L\_0 of degree \textgreater2 over K can belong to the alternate compositum. The native arbitrary-charge orbit theorem gives degree N!/\ensuremath{\Pi}\_c m\_c(u\_0)!\ensuremath{\ge}N for a nonconstant charge (TRACE1743). A mixed algebraic relation after physical specialization would give such an original element in the alternate compositum, impossible by (1). Lindemann--Weierstrass identifies the joint phase torus field with its value field at s\_0 exactly, as in TRACE1745. This lemma is not a pairwise-independence argument. It suffices to prove L\_0\ensuremath{\ne}L\_j for each alternative here, because all alternate secular splitting fields act faithfully on at most N roots, so have degree \ensuremath{\le}N! and containing L\_0 forces equality.
+For normal \(H,H'\subset G\), the subgroup generated by commutators
+\([H,H']\) lies in \(H\cap H'\), and its \(\pi_0\)-image is
+\([\pi_0(H),\pi_0(H')]\).
+Since \(A_N\) is nonabelian simple and therefore perfect, the image
+contains \(A_N\) whenever both images do.
+Inductively \(\pi_0(\bigcap_j K_j)\) contains \(A_N\).
+The field fixed by \(\bigcap_j K_j\) is the compositum
+\(L_1\cdots L_k\). This proves
+\[
+ [L_0\cap(L_1\cdots L_k):K]\le2. \tag{1}
+\]
+In particular no element of \(L_0\) of degree \(>2\) over \(K\)
+can belong to the alternate compositum.
+The native arbitrary-charge orbit theorem gives degree
+\(N!/\prod_c m_c(u_0)!\ge N\) for a nonconstant charge (TRACE1743),
+where \(m_c(u_0)\) is the multiplicity of the integer value \(c\)
+in the charge vector.
+A mixed algebraic relation after physical specialization would give
+such an original element in the alternate compositum, impossible
+by (1).
+Lindemann--Weierstrass identifies the joint phase torus field with
+its value field at \(s_0\) exactly, as in TRACE1745.
+This lemma is not a pairwise-independence argument. It suffices to
+prove \(L_0\ne L_j\) for each alternative here, because all alternate
+secular splitting fields act faithfully on at most \(N\) roots,
+so have degree \(\le N!\) and containing \(L_0\) forces equality.
 
 \subsection{2. Necessary consequence of equal splitting fields: matched toric rank order and pair discriminants}\label{bgs-1793-necessary-consequence-of-equal-splitting-fields-matched-toric-rank-order-and-pair-discriminants}
 
-We record the exact wall comparison needed for the unshifted and momentum-shifted alternatives. Both kick eigenvalue lists have distinct frequencies and no rationally affine-collinear triples, since the originals do (TRACE826 §3.3), Galois substitution is an invertible Q-linear map, and the momentum half-shift does not change the kick eigenvalues (its single-open-chain hopping sign is a diagonal gauge). Both matrices have nonzero principal and mixed contiguous Schur minors in their respective kick eigenbases. For unshifted Galois this is transported from TRACE826 §4; for the momentum shift the same proof has gauge ratio \ensuremath{-}\ensuremath{\omega} instead of \ensuremath{\omega} with v\_5 unchanged. All wall scale and label statements of TRACE826 §5.2 therefore apply (every tie group size two; nonzero simple pair discriminant locations).
+We record the exact wall comparison needed for the unshifted and
+momentum-shifted alternatives.
+Both kick eigenvalue lists have distinct frequencies and no rationally
+affine-collinear triples, since the originals do (TRACE826 \S3.3),
+Galois substitution is an invertible \(\mathbb Q\)-linear map, and
+the momentum half-shift does not change the kick eigenvalues
+(its single-open-chain hopping sign is a diagonal gauge).
+Both matrices have nonzero principal and mixed contiguous Schur
+minors in their respective kick eigenbases.
+For unshifted Galois this is transported from TRACE826 \S4;
+for the momentum shift the same proof has gauge ratio \(-\omega\)
+instead of \(\omega\) with \(v_5\) unchanged.
+All wall scale and label statements of TRACE826 \S5.2 therefore
+apply (every tie group size two; nonzero simple pair discriminant
+locations).
 
-Suppose for contradiction L\_0=L\_j. The common automorphism group acts faithfully and transitively on each list of N secular roots with full S\_N. There is a Galois-equivariant bijection between the two root labels, because automorphisms of S\_N are inner for N\ensuremath{\ge}7. For completeness, an automorphism preserves the conjugacy class of transpositions: the centralizer of an involution with k disjoint transpositions has size 2\^{}k k!(N\ensuremath{-}2k)!, equal to 2(N\ensuremath{-}2)! only at k=1 in our range N\ensuremath{\ge}41. For k\ensuremath{\ge}4 compare the ratio at N=2k, where (2k\ensuremath{-}2)!/(2\^{}\{k\ensuremath{-}1\}k!)\textgreater1 and increases; k=2,3 checked directly for N\ensuremath{\ge}41. Noncommuting distinct transpositions share a vertex in the complete graph, and its stars are precisely maximal cliques of size N\ensuremath{-}1\textgreater3 in that line graph. The induced vertex permutation gives the inner automorphism on transpositions, hence on S\_N.
+Suppose for contradiction \(L_0=L_j\).
+The common automorphism group acts faithfully and transitively on
+each list of \(N\) secular roots with full \(S_N\).
+There is a Galois-equivariant bijection between the two root labels,
+because automorphisms of \(S_N\) are inner for \(N\ge7\).
+For completeness, an automorphism preserves the conjugacy class
+of transpositions: the centralizer of an involution with \(k\)
+disjoint transpositions has size \(2^kk!(N-2k)!\), equal to
+\(2(N-2)!\) only at \(k=1\) in our range \(N\ge41\).
+For \(k\ge4\) compare the ratio at \(N=2k\), where
+\((2k-2)!/(2^{k-1}k!)>1\) and increases; \(k=2,3\) checked
+directly for \(N\ge41\).
+Noncommuting distinct transpositions share a vertex in the complete
+graph, and its stars are precisely maximal cliques of size
+\(N-1>3\) in that line graph.
+The induced vertex permutation gives the inner automorphism on
+transpositions, hence on \(S_N\).
 
-Use any generic codimension-one wall of the union of both finite frequency arrangements. Choose a large integral wall weight and a transverse integral y coordinate (finite étale power changes permitted at nonzero branch locations). In each matrix the limiting wall-scale pair secular factor is a row-scaled 2\ensuremath{\times}2 Schur complement of its higher set H. Its normalized discriminant is
+Use any generic codimension-one wall of the union of both finite
+frequency arrangements. Choose a large integral wall weight and a
+transverse integral \(y\) coordinate (finite étale power changes
+permitted at nonzero branch locations).
+In each matrix the limiting wall-scale pair secular factor is a
+row-scaled \(2\times2\) Schur complement of its higher set \(H\).
+Its normalized discriminant and parameters are
+\[
+ \begin{gathered}
+ (\alpha y^k+1)^2-4\rho\alpha y^k,\\
+ \alpha=c_{ii}/c_{jj}=m_{H+i}/m_{H+j},\qquad
+ \rho=\frac{m_{H+i+j}m_H}{m_{H+i}m_{H+j}}.
+ \end{gathered} \tag{2}
+\]
+Here \(k\) is the signed nonzero integer relative transverse
+monomial exponent (indices oriented so \(k>0\)),
+\(\alpha,\rho\) nonzero, \(v_5(\rho)>0\).
+This is the exact TRACE826 \S\S4,5.2 formula.
+The \(2k\) nonzero branchpoint locations are distinct and simple.
+A small loop surrounding a limiting location (at large finite toric
+scale) swaps exactly the incident tied pairs; other scale groups do
+not exchange.
+This remains true if coincident limiting points separate at finite
+scale, because the whole cluster loop encloses exactly their
+branchpoints.
+We choose loops using the union of locations of both matrices,
+avoiding all other discriminants.
+The simultaneous Galois-equivariant matching means each such loop
+has precisely the same permutation on matched labels.
 
-\begin{verbatim}
-(alpha y^k+1)^2-4rho alpha y^k,
-alpha=c_ii/c_jj = m_{H+i}/m_{H+j},
-rho=m_{H+i+j}m_H/(m_{H+i}m_{H+j}),                          (2)
-\end{verbatim}
+A native tied pair is swapped by some loop. Its two matched
+alternate labels must then be one tied pair (alternate tie groups
+size \(\le2\)).
+Reciprocally every alternate tied pair is matched to a native one,
+and their full sets of limiting branchpoint locations coincide,
+by considering all cluster loops.
+A wall present for only one frequency arrangement is therefore
+impossible under equal fields.
+In particular corresponding \(k\) have equal absolute value by
+the count \(2|k|\); orient each so \(k>0\).
+Equal roots of the two degree-\(2k\) polynomials in \(y\) from (2)
+and constant coefficient one give identical polynomials.
+Comparing top and middle coefficients yields either
+\(\alpha'=\alpha,\rho'=\rho\) or
+\(\alpha'=-\alpha,\rho'=1-\rho\).
+The second is impossible because both
+\(v_5(\rho),v_5(\rho')>0\) at the common place (all actual algebraic
+roots integral; exact 5-adic minor valuation formula below).
+Hence for every matched pair
+\[
+ \alpha'=\alpha,\qquad\rho'=\rho. \tag{3}
+\]
 
-with signed nonzero integer k the relative transverse monomial exponent (indices oriented so k\textgreater0), \ensuremath{\alpha},\ensuremath{\rho} nonzero, v\_5(\ensuremath{\rho})\textgreater0. This is the exact TRACE826 §§4,5.2 formula. The 2k nonzero branchpoint locations are distinct and simple. A small loop surrounding a limiting location (at large finite toric scale) swaps exactly the incident tied pairs; other scale groups do not exchange. This remains true if coincident limiting points separate at finite scale, because the whole cluster loop encloses exactly their branchpoints. We choose loops using the union of locations of both matrices, avoiding all other discriminants. The simultaneous Galois-equivariant matching means each such loop has precisely the same permutation on matched labels.
+We also need the effect on \textbf{rank labels} between neighboring
+generic chambers.
+For each matrix the pair-scale normalized eigenvalues are the two
+branches of the same quadratic
+\[
+ Z^2-(1+\alpha y^k)Z+\rho\alpha y^k=0
+\]
+up to its nonzero common Schur scalar \(c_{jj}\) and common
+monomial row weight.
+By (3) the two normalized limiting branch functions coincide in
+both matrices.
+On a connecting \(y\) path avoiding their finitely many branchpoints,
+the correspondence is therefore either matching the same quadratic
+branches throughout or exchanging them throughout.
+This cannot change along the path by analytic continuation.
+At small and large \(|y|\) the quadratic roots have separated
+orders (one of order one and one of order \(|y|^k\)), so the
+same/opposite order correspondence is identical on both sides.
+To link these limiting small/large fixed \(y\) regions to the
+adjacent generic toric weights \(y=t^{\pm\varepsilon}\), use the
+exact separation in TRACE826 \S5.2: radii between distinct scale
+groups have a single dominant principal term uniformly up to the
+neighboring chamber; within a pair outside its compact branchpoint
+region, its two simple roots have the separated monomial orders
+given by their respective row weights.
+The corresponding rescaled limits are nonzero and the same count
+separation holds for large \(t\).
+Thus the rank pairing of the two matched branches is unchanged during
+a wall crossing.
+For every other pair this same argument applies independently, and
+unpaired scale groups are fixed.
+No assumption that the pair swap characters are independent is needed.
 
-A native tied pair is swapped by some loop. Its two matched alternate labels must then be one tied pair (alternate tie groups size \ensuremath{\le}2). Reciprocally every alternate tied pair is matched to a native one, and their full sets of limiting branchpoint locations coincide, by considering all cluster loops. A wall present for only one frequency arrangement is therefore impossible under equal fields. In particular corresponding k have equal absolute value by the count 2\textbar k\textbar; orient each so k\textgreater0. Equal roots of the two degree-2k polynomials in y from (2) and constant coefficient one give identical polynomials. Comparing top and middle coefficients yields either \ensuremath{\alpha}'=\ensuremath{\alpha},\ensuremath{\rho}'=\ensuremath{\rho} or \ensuremath{\alpha}'=\ensuremath{-}\ensuremath{\alpha},\ensuremath{\rho}'=1\ensuremath{-}\ensuremath{\rho}. The second is impossible because both v\_5(\ensuremath{\rho}),v\_5(\ensuremath{\rho}')\textgreater0 at the common place (all actual algebraic roots integral; exact 5-adic minor valuation formula below). Hence for every matched pair
+In a generic chamber let \(P\) be the permutation matching
+descending \emph{ranks} of the native roots to the descending ranks
+of their equivariantly matched alternate branches at large toric
+scale.
+The preceding argument says \(P\) is constant under every generic
+wall crossing, so constant over the connected chamber graph (generic
+paths avoid codimension-two intersections).
+Each rank cut \(q=1,\ldots,N-1\) is crossed by a tied native pair
+on a path from any generic weight to its negative, since the top-\(q\)
+set changes from the initial top-\(q\) to its reversed bottom-\(q\).
+Its matched alternate pair is also adjacent in rank.
+Consequently \(P\) maps every adjacent edge of the rank path
+graph to an adjacent edge.
+The path graph has exactly the identity and reversal as automorphisms,
+so \(P\) is one of these two.
 
-\begin{verbatim}
-alpha'=alpha,      rho'=rho.                                           (3)
-\end{verbatim}
-
-We also need the effect on \textbf{rank labels} between neighboring generic chambers. For each matrix the pair-scale normalized eigenvalues are the two branches of the same quadratic
-
-\begin{verbatim}
-Z^2-(1+alpha y^k)Z+rho alpha y^k=0
-\end{verbatim}
-
-up to its nonzero common Schur scalar c\_jj and common monomial row weight. By (3) the two normalized limiting branch functions coincide in both matrices. On a connecting y path avoiding their finitely many branchpoints, the correspondence is therefore either matching the same quadratic branches throughout or exchanging them throughout. This cannot change along the path by analytic continuation. At small and large \textbar y\textbar{} the quadratic roots have separated orders (one bounded and one O(y\^{}k)), so the same/opposite order correspondence is identical on both sides. To link these limiting small/large fixed y regions to the adjacent generic toric weights y=t\^{}\{\ensuremath{\pm}\ensuremath{\varepsilon}\}, use the exact separation in TRACE826 §5.2: radii between distinct scale groups have a single dominant principal term uniformly up to the neighboring chamber; within a pair outside its compact branchpoint region, its two simple roots have the separated monomial orders given by their respective row weights. The corresponding rescaled limits are nonzero and the same count separation holds for large t. Thus the rank pairing of the two matched branches is unchanged during a wall crossing. For every other pair this same argument applies independently, and unpaired scale groups are fixed. No assumption that the pair swap characters are independent is needed.
-
-In a generic chamber let P be the permutation matching descending \emph{ranks} of the native roots to the descending ranks of their equivariantly matched alternate branches at large toric scale. The preceding argument says P is constant under every generic wall crossing, so constant over the connected chamber graph (generic paths avoid codimension-two intersections). Each rank cut q=1,\ldots,N\ensuremath{-}1 is crossed by a tied native pair on a path from any generic weight to its negative, since the top-q set changes from the initial top-q to its reversed bottom-q. Its matched alternate pair is also adjacent in rank. Consequently P maps every adjacent edge of the rank path graph to an adjacent edge. The path graph has exactly the identity and reversal as automorphisms, so P is one of these two.
-
-At each crossing both frequency-list rankings exchange the same matched adjacent \emph{frequency labels} (with the given P). Thus the correspondence between native and alternate kick frequency indices, obtained by matching their ranked positions through P in a starting chamber, is independent of chamber: each paired frequency index moves across its own adjacent cut and its matched alternate index does likewise. Choose this fixed permutation \ensuremath{\sigma}. Across all generic w, the inequalities between native frequency differences and their \ensuremath{\sigma}-matched alternate differences therefore have identical sign in the identity case, opposite in the reversal case. In the joint integer-coordinate phase torus two nonzero real linear forms with the same sign (or opposite sign) off their hyperplanes are nonzero positive (or negative) multiples of each other, since their kernels must agree. Here the multiples are rational, as both coordinate vectors are integral. They have the same absolute value one for every pair because each pair occurs on a generic wall (there is no affine-collinear triple) and (2) gave equality of absolute relative transverse exponents with the same transverse coordinate. Hence the centered kick frequency lists are equal up to \ensuremath{\sigma} in the identity case, or negatives up to \ensuremath{\sigma} in the reversal case. The common affine offset is zero because each kick is centered, as follows from its finite Fourier support and orthogonality for N\ensuremath{\ge}41.
+At each crossing both frequency-list rankings exchange the same
+matched adjacent \emph{frequency labels} (with the given \(P\)).
+Thus the correspondence between native and alternate kick frequency
+indices, obtained by matching their ranked positions through \(P\)
+in a starting chamber, is independent of chamber: each paired
+frequency index moves across its own adjacent cut and its matched
+alternate index does likewise.
+Choose this fixed permutation \(\sigma\).
+Across all generic \(w\), the inequalities between native frequency
+differences and their \(\sigma\)-matched alternate differences
+therefore have identical sign in the identity case, opposite in
+the reversal case.
+In the joint integer-coordinate phase torus two nonzero real linear
+forms with the same sign (or opposite sign) off their hyperplanes
+are nonzero positive (or negative) multiples of each other, since
+their kernels must agree.
+Here the multiples are rational, as both coordinate vectors are
+integral.
+They have the same absolute value one for every pair because each
+pair occurs on a generic wall (there is no affine-collinear triple)
+and (2) gave equality of absolute relative transverse exponents
+with the same transverse coordinate.
+Hence the centered kick frequency lists are equal up to \(\sigma\)
+in the identity case, or negatives up to \(\sigma\) in the reversal
+case.
+The common affine offset is zero because each kick is centered,
+as follows from its finite Fourier support and orthogonality for
+\(N\ge41\).
 
 \subsection{3. Exclude reversal and nontrivial cyclotomic substitution}\label{bgs-1793-exclude-reversal-and-nontrivial-cyclotomic-substitution}
 
-The native score at position q has diagonal d(q)=cos(14\ensuremath{\pi}q)+r(q)/10+r(q)sin(2\ensuremath{\pi}q)/100\ensuremath{-}1/10 with r(q)=(1\ensuremath{-}cos(14\ensuremath{\pi}q))(1+cos(2\ensuremath{\pi}q)). Its cubic mean is exactly \ensuremath{-}273/20000; see the independent rational Laurent polynomial check below. The support of d\ensuremath{{}^3} has frequencies \textbar k\textbar\ensuremath{\le}27\textless N, so its physical grid sum is exactly that mean times N for every cyclotomic substitution (grid permutation), either half-q translation, and either hopping sign. The diagonal is bounded by 77/50 in absolute value, and each actual hopping magnitude \ensuremath{\le}4/200=1/50. For N\ensuremath{\ge}41 a three-step closed path using nearest-neighbor hops must either be all diagonal or use one diagonal and a forward/backward hop on the same edge (no wrap triangle). Thus the exact third trace is
+The native score at position \(q\) has diagonal
+\(d(q)=\cos(14\pi q)+r(q)/10+r(q)\sin(2\pi q)/100-1/10\) with
+\(r(q)=(1-\cos(14\pi q))(1+\cos(2\pi q))\).
+Its cubic mean is exactly \(-273/20000\); see the independent
+rational Laurent polynomial check below.
+The support of \(d^3\) has frequencies \(|k|\le27<N\), so its
+physical grid sum is exactly that mean times \(N\) for every
+cyclotomic substitution (grid permutation), either half-\(q\)
+translation, and either hopping sign.
+The diagonal is bounded by \(77/50\) in absolute value, and each
+actual hopping magnitude is \(\le4/200=1/50\).
+For \(N\ge41\) a three-step closed path using nearest-neighbor hops
+must either be all diagonal or use one diagonal and a forward/backward
+hop on the same edge (no wrap triangle).
+Thus the exact third trace is
+\[
+ \operatorname{Tr} A_j^3=\sum_x d_x^3+
+    3\sum_{\mathrm{edges}} |b_x|^2(d_x+d_{x+1}).
+\]
+The hopping term modulus is
+\(\le6N(1/50)^2(77/50)=0.003696N\), strictly smaller than
+\(0.01365N\).
+Consequently \(\operatorname{Tr} A_j^3<0\) for every member,
+and reversal of the centered spectrum would negate this trace.
+The reversal case in \S2 is impossible: \(P\) is identity.
 
-\begin{verbatim}
-Tr A_j^3 = sum_x d_x^3 + 3 sum_edges |b_x|^2(d_x+d_{x+1}).
-\end{verbatim}
-
-The hopping term modulus is \ensuremath{\le}6N(1/50)\ensuremath{{}^2}(77/50)=0.003696N, strictly smaller than 0.01365N. Consequently Tr A\_j\ensuremath{{}^3}\textless0 for every member, and reversal of the centered spectrum would negate this trace. The reversal case in §2 is impossible: P is identity.
-
-We now use the inherited actual 5-adic wall residue from TRACE826 §4:
-
-\begin{verbatim}
-residue[rho/(omega^2(ell_i-ell_j)^2)] = R(zetabar^q),
-R(t)=-16 t^56(t-1)/[(t^28-1)^4(t^4+1)^4],
-omega=(1+2i)/(1-2i),   zeta=e_N(4^{-1}),   ell_i=200 a_i.         (4)
-\end{verbatim}
-
-Here q=\textbar H\textbar+1 is the adjacent rank cut. Both left and right denominators are nonzero at the actual 41-power roots. For Galois substitution g all formulas transport at the chosen 5-adic place: replace \ensuremath{\zeta} by \ensuremath{\zeta}\^{}g, leave i fixed; the continuant denominators remain units, and each substituted kick root is algebraic integral. In the momentum half-shift, the open path gauge changes \ensuremath{\omega} to \ensuremath{-}\ensuremath{\omega}; squared normalization \ensuremath{\omega}\ensuremath{{}^2} and all real path edges remain the same. The extremal minor proof of (4) is unchanged because the unique minimal-val row/column subset still dominates and any additional (\ensuremath{-}1) phase cancels in the consecutive second quotient. Thus residue equals R(\ensuremath{\zeta}bar\^{}\{gq'\}) for the alternate. By §2 native and alternate have identical kick frequency lists in matched orientation, so the difference (\ensuremath{\ell}\_i\ensuremath{-}\ensuremath{\ell}\_j)\ensuremath{{}^2} is the same; (3) says \ensuremath{\rho}'=\ensuremath{\rho}; P identity says q'=q. Consequently
-
-\begin{verbatim}
-R(zetabar^q)=R(zetabar^{gq})
-\end{verbatim}
-
-for each cut realized on a native wall. The exact injectivity of R on nontrivial 41-primary roots is TRACE1005 §1 (all levels, finite small-level guards plus general proof). At q=1 we get g=1 modulo N. Every nontrivial cyclotomic substitution in this family has therefore distinct splitting field from the original.
+We now use the inherited actual 5-adic wall residue from TRACE826 \S4:
+\[
+ \begin{gathered}
+ \operatorname{res}\left[\frac{\rho}{\omega^2(\ell_i-\ell_j)^2}\right]
+       =R(\bar\zeta^q),\\
+ R(t)=-\frac{16t^{56}(t-1)}{(t^{28}-1)^4(t^4+1)^4},\\
+ \omega=\frac{1+2i}{1-2i},\qquad \zeta=e_N(4^{-1}),\qquad
+ \ell_i=200a_i .
+ \end{gathered}\tag{4}
+\]
+Here \(q=|H|+1\) is the adjacent rank cut; the bar denotes reduction
+at the chosen 5-adic place.
+Both left and right denominators are nonzero at the actual 41-power
+roots.
+For Galois substitution \(g\) all formulas transport at the chosen
+5-adic place: replace \(\zeta\) by \(\zeta^g\), leave \(i\) fixed;
+the continuant denominators remain units, and each substituted kick
+root is algebraic integral.
+In the momentum half-shift, the open path gauge changes \(\omega\)
+to \(-\omega\); squared normalization \(\omega^2\) and all real
+path edges remain the same.
+The extremal minor proof of (4) is unchanged because the unique
+minimal-valuation row/column subset still dominates and any additional
+\((-1)\) phase cancels in the consecutive second quotient.
+Thus the residue equals \(R(\bar\zeta^{gq'})\) for the alternate.
+By \S2 native and alternate have identical kick frequency lists
+in matched orientation, so the difference \((\ell_i-\ell_j)^2\)
+is the same; (3) says \(\rho'=\rho\); \(P\) identity says \(q'=q\).
+Consequently
+\[
+ R(\bar\zeta^q)=R(\bar\zeta^{gq})
+\]
+for each cut realized on a native wall.
+The exact injectivity of \(R\) on nontrivial 41-primary roots is
+TRACE1005 \S1 (all levels, finite small-level guards plus general proof).
+At \(q=1\) we get \(g=1\) modulo \(N\).
+Every nontrivial cyclotomic substitution in this family has therefore
+distinct splitting field from the original.
 
 \subsection{4. Exclude the remaining momentum half shift by the first nonzero extremal-minor correction}\label{bgs-1793-exclude-the-remaining-momentum-half-shift-by-the-first-nonzero-extremal-minor-correction}
 
-After §3 only the actual a=(0,1/2), g=1 remains. The momentum half shift multiplies every hop by \ensuremath{-}1. In the actual open Jacobi representation L=200A, path coordinates j=0,\ldots,N\ensuremath{-}1, the original complex gauge is D\_\ensuremath{\omega}=diag(\ensuremath{\omega}\^{}j), and the half-shift gauge is D\_\{\ensuremath{-}\ensuremath{\omega}\}. They give the same real symmetric irreducible Jacobi matrix, with diagonal d\_j in L units, real internal edges r\_j=r((j+1)/N), 0\ensuremath{\le}j\ensuremath{\le}N\ensuremath{-}2. The 5-adic valuation v(\ensuremath{\omega})=1 and every r\_j is a unit. The bare M in path coordinates before these gauges has matrix entries of common nonzero scalar times roots of unity of odd N order (exact chirped Fourier form in TRACE826 §4).
+After \S3 only the actual \(a=(0,1/2)\), \(g=1\) remains.
+The momentum half shift multiplies every hop by \(-1\).
+In the actual open Jacobi representation \(L=200A\), path coordinates
+\(j=0,\ldots,N-1\), the original complex gauge is
+\(D_\omega=\operatorname{diag}(\omega^j)\), and the half-shift
+gauge is \(D_{-\omega}\).
+They give the same real symmetric irreducible Jacobi matrix, with
+diagonal \(d_j\) in \(L\) units, real internal edges
+\(r_j=r((j+1)/N)\), \(0\le j\le N-2\).
+The 5-adic valuation \(v(\omega)=1\) and every \(r_j\) is a unit.
+The bare \(M\) in path coordinates before these gauges has matrix
+entries of common nonzero scalar times roots of unity of odd \(N\)
+order (exact chirped Fourier form in TRACE826 \S4).
 
-For any kick eigenvalue \ensuremath{\ell}, normalize its right continuant eigenvector at coordinate 0 to one and its left row eigenvector at coordinate N\ensuremath{-}1 to one. The entries are polynomials in \ensuremath{\ell} with coefficients integral at the chosen 5-adic place, since denominators are products of r\_j units. Their pairing is nonzero (TRACE826 §4). The right coordinate 1 equals (\ensuremath{\ell}\ensuremath{-}d\_0)/r\_0; the left coordinate N\ensuremath{-}2 equals (\ensuremath{\ell}\ensuremath{-}d\_\{N\ensuremath{-}1\})/r\_\{N\ensuremath{-}2\}. The principal rank-one bare minor m(\ensuremath{\ell}) in the kick eigenbasis is this left/right matrix element divided by their pairing. Expand D\_\ensuremath{\omega}\^{}\{-1\} M D\_\ensuremath{\omega} entrywise. The common leading factor in the numerator is \ensuremath{\omega}\^{}\{\ensuremath{-}(N\ensuremath{-}1)\}M\_\{N\ensuremath{-}1,0\}, from the unique terminal-row/initial-column pair. After extracting it the remaining polynomial is
-
-\begin{verbatim}
-F_omega(ell)=1+omega L(ell)+omega^2 P(ell),
-L(ell)= [M_{N-2,0}/M_{N-1,0}](ell-d_{N-1})/r_{N-2}
-      +[M_{N-1,1}/M_{N-1,0}](ell-d_0)/r_0 .              (5)
-\end{verbatim}
-
-Here P has integral coefficients, because all bare entry ratios are units and each other difference of row/column distance contributes a factor \ensuremath{\omega}\ensuremath{{}^2} or higher. Since N odd, the same leading factor is unchanged under \ensuremath{\omega}\ensuremath{\mapsto}\ensuremath{-}\ensuremath{\omega}, the first correction changes sign, and the rest is again integral. The left/right pairing cancels in the ratio m'(\ensuremath{\ell})/m(\ensuremath{\ell})=F\_\{\ensuremath{-}\ensuremath{\omega}\}(\ensuremath{\ell})/F\_\ensuremath{\omega}(\ensuremath{\ell}). Its denominator is a unit at every integral \ensuremath{\ell}. Thus
-
-\begin{verbatim}
-m'(ell)/m(ell)=1-2omega L(ell)+omega^2 H(ell),                           (6)
-\end{verbatim}
-
-where H is a rational function with integral numerator and denominator unit at every integral \ensuremath{\ell} (indeed denominator F\_\ensuremath{\omega}). For distinct integral eigenvalues \ensuremath{\ell}\_i,\ensuremath{\ell}\_j, the divided difference of H is integral, because the polynomial numerator difference after cross-multiplication is divisible by \ensuremath{\ell}\_i\ensuremath{-}\ensuremath{\ell}\_j and the denominators are units. Moreover L has unit slope: r\_\{N\ensuremath{-}2\}=r\_0 (r even), and the sum of the two indicated bare ratios cannot vanish modulo5. Both are roots of unity of odd 41-power order, whose reductions preserve their orders in characteristic5; if their sum vanished their quotient would be \ensuremath{-}1 of order two. Thus the slope \ensuremath{\ell}coef in L is a 5-adic unit, and
-
-\begin{verbatim}
-m'(ell_i)/m(ell_i) - m'(ell_j)/m(ell_j)
-   = (ell_i-ell_j)[-2omega ellcoef+omega^2 H[ell_i,ell_j]] !=0.             (7)
-\end{verbatim}
-
-The leading bracket valuation is exactly one, independent of any large gap valuation. At some wall crossing rank q=1 is realized. It has H empty, so \ensuremath{\alpha}=m\_i/m\_j and alternate \ensuremath{\alpha}'=m'\_i/m'\_j on the matched identical kick labels (P identity, distinct frequencies). Equality \ensuremath{\alpha}'=\ensuremath{\alpha} from (3) would give equal ratios in (7), contradiction. Therefore this last momentum half shift has a different splitting field too.
+For any kick eigenvalue \(\ell\), normalize its right continuant
+eigenvector at coordinate zero to one and its left row eigenvector at
+coordinate \(N-1\) to one.
+The entries are polynomials in \(\ell\) with coefficients integral
+at the chosen 5-adic place, since denominators are products of
+\(r_j\) units.
+Their pairing is nonzero (TRACE826 \S4).
+The right coordinate one equals \((\ell-d_0)/r_0\); the left
+coordinate \(N-2\) equals \((\ell-d_{N-1})/r_{N-2}\).
+The principal rank-one bare minor \(m(\ell)\) in the kick eigenbasis
+is this left/right matrix element divided by their pairing.
+Expand \(D_\omega^{-1}MD_\omega\) entrywise.
+The common leading factor in the numerator is
+\(\omega^{-(N-1)}M_{N-1,0}\), from the unique terminal-row/initial-column
+pair.
+After extracting it the remaining polynomial is
+\[
+ \begin{aligned}
+ F_\omega(\ell)&=1+\omega L(\ell)+\omega^2P(\ell),\\
+ L(\ell)&=\frac{M_{N-2,0}}{M_{N-1,0}}\frac{\ell-d_{N-1}}{r_{N-2}}
+ +\frac{M_{N-1,1}}{M_{N-1,0}}\frac{\ell-d_0}{r_0}.
+ \end{aligned}\tag{5}
+\]
+Here \(P\) has integral coefficients, because all bare entry ratios
+are units and each other difference of row/column distance contributes
+a factor \(\omega^2\) or higher.
+Since \(N\) odd, the same leading factor is unchanged under
+\(\omega\mapsto-\omega\), the first correction changes sign,
+and the rest is again integral.
+The left/right pairing cancels in the ratio
+\(m'(\ell)/m(\ell)=F_{-\omega}(\ell)/F_\omega(\ell)\).
+Its denominator is a unit at every integral \(\ell\).
+Thus
+\[
+ \frac{m'(\ell)}{m(\ell)}=1-2\omega L(\ell)+\omega^2 H(\ell),\tag{6}
+\]
+where \(H\) is a rational function with integral numerator and
+denominator unit at every integral \(\ell\) (indeed denominator
+\(F_\omega\)).
+For distinct integral eigenvalues \(\ell_i,\ell_j\), the divided
+difference of \(H\) is integral, because the polynomial numerator
+difference after cross-multiplication is divisible by
+\(\ell_i-\ell_j\) and the denominators are units.
+Moreover \(L(\ell)\) has unit slope: \(r_{N-2}=r_0\) (\(r\) even),
+and the sum of the two indicated bare ratios cannot vanish modulo 5.
+Both are roots of unity of odd 41-power order, whose reductions
+preserve their orders in characteristic 5; if their sum vanished
+their quotient would be \(-1\) of order two.
+Thus the slope \(\ell_{\mathrm{coef}}\) in \(L(\ell)\) is a
+5-adic unit, and
+\[
+ \frac{m'(\ell_i)}{m(\ell_i)}-\frac{m'(\ell_j)}{m(\ell_j)}
+ = (\ell_i-\ell_j)
+     [-2\omega\ell_{\mathrm{coef}}+\omega^2 H[\ell_i,\ell_j]]
+ \ne0.\tag{7}
+\]
+The leading bracket valuation is exactly one, independent of any large
+gap valuation.
+At some wall crossing rank \(q=1\) is realized.
+It has \(H\) empty, so \(\alpha=m_i/m_j\) and alternate
+\(\alpha'=m'_i/m'_j\) on the matched identical kick labels
+(\(P\) identity, distinct frequencies).
+Equality \(\alpha'=\alpha\) from (3) would give equal ratios in
+(7), contradiction.
+Therefore this last momentum half shift has a different splitting field too.
 
 \subsection{5. Symmetric joint conclusion for the p-half family, and limitations}\label{bgs-1793-symmetric-joint-conclusion-for-the-p-half-family-and-limitations}
 
-The proof is symmetric among all (g,a\_p) in the p-half family. More explicitly, composition by the inverse Galois automorphism transports the joint frequency torus via an algebraic coefficient substitution and integral rational-basis change, fixing i. A p-half shift is an involution of the sign choice; comparing the two possible sign choices at fixed g simply reverses the numerator difference (7). For a distinguished momentum half-shift, the same open-chain gauge and minor valuation tests give the same noncollinearity, all nonzero principal minors and distinct wall swap characters as the original; hence the ordered-pair and full-S\_N argument of TRACE1743 applies, since the unique kick frequency direction is unchanged. The arbitrary-charge orbit sizes follow exactly as in TRACE1005/1743 from this monodromy or from the elementary transposition comparison of root ratios (a nonconstant charge cannot be algebraic in a full symmetric secular splitting field). Thus every pair of distinct p-half/g substitutions has different S\_N field and, by the compositum lemma applied with any one distinguished factor, no nonconstant projective charge of any factor can cancel algebraically against all the others together. Simultaneous full projective Haar Cesàro law then follows by the Weyl character criterion on their product torus: every nontrivial projective character has a nonconstant charge (zero total, not zero), whose evaluated unit-circle phase is not 1, so its integer Cesàro mean is zero. This statement remains finite-N and late-clock, has no uniform clock threshold, and cannot be interpreted as actual BGS at the prescribed start.
+The proof is symmetric among all \((g,a_p)\) in the momentum-half
+family.
+More explicitly, composition by the inverse Galois automorphism
+transports the joint frequency torus via an algebraic coefficient
+substitution and integral rational-basis change, fixing \(i\).
+A momentum-half shift is an involution of the sign choice; comparing
+the two possible sign choices at fixed \(g\) simply reverses the
+numerator difference (7).
+For a distinguished momentum half-shift, the same open-chain gauge
+and minor valuation tests give the same noncollinearity, all nonzero
+principal minors and distinct wall swap characters as the original;
+hence the ordered-pair and full-\(S_N\) argument of TRACE1743 applies,
+since the unique kick frequency direction is unchanged.
+The arbitrary-charge orbit sizes follow exactly as in TRACE1005/1743
+from this monodromy or from the elementary transposition comparison
+of root ratios: a nonconstant charge product has degree at least
+\(N\) over the base field \(K\), rather than belonging to \(K\).
+Thus every pair of distinct momentum-half/cyclotomic substitutions
+has different \(S_N\) field and, by the compositum lemma applied
+with any one distinguished factor, no nonconstant projective charge
+of any factor can cancel algebraically against all the others
+together after specialization.
+Simultaneous full projective Haar Cesàro law then follows by the
+Weyl character criterion on their product torus: every nontrivial
+projective character has a nonconstant charge in at least one factor
+(zero total, not zero), whose evaluated mixed unit-circle phase is
+not one, so its integer Cesàro mean is zero.
+This statement remains finite-\(N\) and late-clock, has no uniform
+clock threshold, and cannot be interpreted as actual BGS at the
+prescribed start.
 
-The q-half translated alternatives have different kick spectrum geometry and are \emph{not} covered by the proof above; adjoining arbitrary other alternate fields is valid under the conditional field-noncontainment hypothesis of §1, not from TRACE1745 pairwise nonrelation alone. Exact joint law is not a substitute for conditioned/pinned Heisenberg asymptotic. The proof uses already established actual native toric wall geometry, 5-adic extremal principal-minor valuation and residue injection (TRACE826,1005,1743; TRACE1745 actual combined conventions), and registered Lindemann--Weierstrass for evaluation. Elementary finite-group arguments use the standard simplicity/perfectness of A\_N; the automorphism argument is proved above. No independent new external source required for these internal proof steps. The cubic integral and chirp-unit arithmetic are finite rational checks, not a full Lean formalization of monodromy.
+The position-half-character translated alternatives have different
+kick spectrum geometry and are \emph{not} covered by the proof above;
+adjoining arbitrary other alternate fields is valid under the
+conditional field-noncontainment hypothesis of \S1, not from
+TRACE1745 pairwise nonrelation alone.
+Exact joint law is not a substitute for conditioned/pinned
+Heisenberg asymptotic.
+The proof uses already established actual native toric wall geometry,
+5-adic extremal principal-minor valuation and residue injection
+(TRACE826,1005,1743; TRACE1745 actual combined conventions), and
+registered Lindemann--Weierstrass for evaluation.
+Elementary finite-group arguments use the standard
+simplicity/perfectness of the alternating group \(A_N\);
+the automorphism argument is proved above.
+No independent new external source required for these internal
+proof steps.
+The cubic integral and chirp-unit arithmetic are finite rational
+checks, not a full Lean formalization of monodromy.
 \endgroup
 
 \begingroup
@@ -97843,7 +98197,7 @@ Here are the exact perturbation details, uniform on this Tate disk. For each dia
 delta=E_{i,\hat i}(z-D_{\hat i}-E_{\hat i,\hat i})^{-1}E_{\hat i,i}.
 \end{verbatim}
 
-It maps the indicated disk into itself, with valuation lower bound 2E\_0\ensuremath{-}G=3Q\ensuremath{-}4. Comparing two z via the resolvent identity gives strict contraction factor valuation \ensuremath{\ge}2E\_0\ensuremath{-}2G\textgreater0. Iterate analytically in the complete Tate ring to obtain the unique eigenvalue correction \ensuremath{\delta}\_i, with Gauss valuation \ensuremath{\ge}3Q\ensuremath{-}4. Distinct corrections do not change any inherited gaps because 3Q\ensuremath{-}4\textgreater G. The complementary eigenvector coordinates with i-th coordinate fixed one are \((z-D-E)^{-1}E_{\hat i,i}\), with valuations \ensuremath{\ge}E\_0\ensuremath{-}G=Q\ensuremath{-}2\textgreater0. Their eigenvector matrix is I plus strictly small entries, hence integral invertible by Neumann; combined with child bases this proves the required integral analytic diagonalization. All N distinct eigenvalues accounted for by these pairwise-separated Schur roots; no branch reconstruction outside the actual block.
+It maps the indicated disk into itself, with valuation lower bound 2E\_0\ensuremath{-}G=3Q\ensuremath{-}4. Comparing two z via the resolvent identity gives strict contraction factor valuation \ensuremath{\ge}2E\_0\ensuremath{-}2G\textgreater0. Iterate analytically in the complete Tate ring to obtain the unique eigenvalue correction \ensuremath{\delta}\_i, with Gauss valuation \ensuremath{\ge}3Q\ensuremath{-}4. Distinct corrections do not change any inherited gaps because 3Q\ensuremath{-}4\textgreater G. The complementary eigenvector coordinates with i-th coordinate fixed one are \((z-D-E)^{-1}E_{\hat i,i}\), with valuations \ensuremath{\ge}E\_0\ensuremath{-}G=Q\ensuremath{-}2\textgreater0. Their eigenvector matrix is I plus strictly small entries, hence integral invertible by Neumann; combined with child bases this proves the required integral analytic diagonalization. All \(41Q\) distinct eigenvalues of the enlarged tile are accounted for by these pairwise-separated Schur roots; no branch reconstruction outside the actual block.
 
 The correction \ensuremath{\delta}\_i, with Gauss valuation \ensuremath{\ge}3Q\ensuremath{-}4 on parameter disk v(u)\ensuremath{\ge}Q\ensuremath{-}1, has first divided difference valuation \ensuremath{\ge}(3Q\ensuremath{-}4)\ensuremath{-}(Q\ensuremath{-}1)=2Q\ensuremath{-}3\textgreater1 (expand in u/\ensuremath{\pi}\^{}\{Q\ensuremath{-}1\} and divide each monomial difference). Thus first divided differences of the corrected branch retain the same leading residue as the child affine branch. This proves (a) at the next size. The across-copy gap Q corresponds exactly to the first differing tile digit; inherited lower gaps correspond to lower differing digits, so (b) follows. All estimates require only Q\ensuremath{\ge}41; no bound on dimension beyond the stated p-power construction.
 
@@ -97883,7 +98237,7 @@ For the original on this exact common wall all its monomial weights are strictly
 
 \subsection{6. Consequence: original relative joint phase independence from the complete native substitute family}\label{bgs-1794-consequence-original-relative-joint-phase-independence-from-the-complete-native-substitute-family}
 
-Combine the q-half field distinction with the independently stated p-half/Galois distinction (native-joint-all-p-galois-phase-independence.md §§2--4) against every alternative (g,a)\ensuremath{\ne}(1,0) with g unit mod N and a half-character. Apply the compositum lemma there §1 to the entire finite collection (4\ensuremath{\phi}(N)\ensuremath{-}1 alternatives), or any subset. Its intersection with L\_0 has degree \ensuremath{\le}2, while every nonconstant original charge product has degree \ensuremath{\ge}N by full symmetric native monodromy. At any common nonzero algebraic physical dimensionless coupling s\_0, via joint-torus Lindemann--Weierstrass field specialization, no nonconstant original charge can have algebraic cancellation against \textbf{any simultaneous product of all alternative charge patterns}, with arbitrary signed multiplicities on all matrices.
+Combine the q-half field distinction with the independently stated p-half/Galois distinction (native-joint-all-p-galois-phase-independence.md §§2--4) against every alternative (g,a)\ensuremath{\ne}(1,0) with g unit mod N and a half-character. Apply the compositum lemma there §1 to the entire finite collection (4\ensuremath{\phi}(N)\ensuremath{-}1 alternatives), or any subset. Its intersection with L\_0 has degree \ensuremath{\le}2, while every nonconstant original charge product has degree \ensuremath{\ge}N by full symmetric native monodromy. At any common nonzero real algebraic physical dimensionless coupling \(s_0\), via joint-torus Lindemann--Weierstrass field specialization, no nonconstant original charge can have algebraic cancellation against \textbf{any simultaneous product of all alternative charge patterns}, with arbitrary signed multiplicities on all matrices.
 
 The direct product of the original full projective torus and the joint projective late orbit closure of all the alternatives is therefore the exact late clock closure: any character relation with nontrivial original projective coordinates is impossible, by the just-proved mixed relative nonrelation. The Weyl criterion gives the exact product Haar Cesàro law and hence zero late covariance of any bounded continuous original projective observable against any bounded continuous \textbf{joint} observable of the whole alternative family, at fixed N. This is a substantially stronger finite information independence than pairwise relative independence, not a simultaneous limit at the literal Heisenberg clock. No claim that all q-half factors are mutually independent from each other or have full S\_N individually is needed. No quantitative onset, approximate phase-product nonresonance, pinned law, or conditional-to-pin transfer follows.
 

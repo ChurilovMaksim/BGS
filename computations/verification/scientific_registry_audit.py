@@ -41,9 +41,19 @@ def load(path: Path) -> dict:
         fail(f"invalid JSON {path.relative_to(ROOT)}: {exc}")
 
 def require_path(rel: str, *, allow_build: bool = False) -> None:
+    # Registered evidence must be reproducible from this repository, not a
+    # machine-specific absolute path or a path escaping the checked source tree.
+    if not isinstance(rel, str) or not rel or Path(rel).is_absolute():
+        fail(f"registered path must be relative to repository: {rel!r}")
+    canonical = rel[:-1] if rel.endswith("/") else rel
+    if any(part in {"", ".", ".."} for part in canonical.split("/")) or "\\" in rel:
+        fail(f"registered path is not a canonical POSIX repository path: {rel!r}")
+    path = ROOT / rel
+    resolved = path.resolve()
+    if not resolved.is_relative_to(ROOT.resolve()) or path != resolved:
+        fail(f"registered path escapes repository or uses a noncanonical alias: {rel}")
     if allow_build and rel.startswith("build/"):
         return
-    path = ROOT / rel
     if not path.exists():
         fail(f"registered path does not exist: {rel}")
 

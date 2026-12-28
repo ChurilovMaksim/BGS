@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parents[2]
 
 def select_replays(root, batches, claims, all_replays):
     selected = {}
+    matched_batches, matched_claims = set(), set()
     for receipt in sorted((root / "record/audits").glob("legacy_batch*/review_receipt.json")):
         match = re.fullmatch(r"legacy_batch(\d+)(?:_.*)?", receipt.parent.name)
         if match is None:
@@ -37,6 +38,12 @@ def select_replays(root, batches, claims, all_replays):
                 entry = selected.setdefault(name, {"path": path, "claims": set(), "batches": set()})
                 entry["claims"].add(row["id"])
                 entry["batches"].add(batch)
+                matched_batches.add(batch)
+                matched_claims.add(row["id"])
+    missing_batches = batches - matched_batches
+    missing_claims = claims - matched_claims
+    if missing_batches or missing_claims:
+        raise ValueError(f"Explicit selectors without finite replay: batches={sorted(missing_batches)}, claims={sorted(missing_claims)}")
     return selected
 
 
@@ -53,7 +60,10 @@ def main():
         return 0
     if args.timeout <= 0:
         ap.error("timeout must be positive")
-    files = select_replays(ROOT, set(args.batch), set(args.claim), args.all)
+    try:
+        files = select_replays(ROOT, set(args.batch), set(args.claim), args.all)
+    except ValueError as error:
+        ap.error(str(error))
     if not files:
         ap.error("No finite replay matches; review the claim receipt for status-only entries.")
     result = {"scope": "finite replays, not complete analytic proof or Lean compilation",
