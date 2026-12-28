@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2046 registered claims; latest TRACE: BGS-TRACE-2109.**
-Proved at stated scope: 1975; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2052 registered claims; latest TRACE: BGS-TRACE-2115.**
+Proved at stated scope: 1981; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2115](mathematics/fixed-map/registration_trace_2115.md) | Extensive long singly-unmatched time on both shores of the literal W6 residual | proved |
+| [BGS-TRACE-2114](mathematics/fixed-map/registration_trace_2114.md) | Unbiased subcritical Weyl readout and a polynomially conditioned conic endpoint | proved |
+| [BGS-TRACE-2113](mathematics/fixed-map/registration_trace_2113.md) | Positive Weyl readouts of the full pin, critical bias and the spectral diagonal | proved |
+| [BGS-TRACE-2112](mathematics/fixed-map/registration_trace_2112.md) | The all-winding stationary-root representation and its cyclic diagonal | proved |
+| [BGS-TRACE-2111](mathematics/fixed-map/registration_trace_2111.md) | An exact two-hole secant resummation for the complete canonical observable | proved |
+| [BGS-TRACE-2110](mathematics/fixed-map/registration_trace_2110.md) | The full liftable force transfer retains the physical pair-gap spectrum in four deck sectors | proved |
 | [BGS-TRACE-2109](mathematics/fixed-map/registration_trace_2109.md) | The zero-force native record reduces to the diagonal, with at most one unresolved offset per exact force | proved |
 | [BGS-TRACE-2108](mathematics/fixed-map/registration_trace_2108.md) | Adaptive polynomial force calendars with logarithmically many misses on complete native force fibres | proved |
 | [BGS-TRACE-2107](mathematics/fixed-map/registration_trace_2107.md) | A polynomial force floor for the unmarked native pin, strengthened through nine physical height levels | proved |
@@ -138,12 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2102](mathematics/fixed-map/registration_trace_2102.md) | Finite odd unweighted peak inversion and exact trace-packet ambiguity for comparison spectra | proved |
 | [BGS-TRACE-2101](mathematics/fixed-map/registration_trace_2101.md) | Description length, innovations and coherent deletion in all-proper-period force tubes | proved |
 | [BGS-TRACE-2100](mathematics/fixed-map/registration_trace_2100.md) | Conditional compensation on genuine clean primitive occupations and five microscopic force residues | proved |
-| [BGS-TRACE-2099](mathematics/fixed-map/registration_trace_2099.md) | Native high-force cancellation with one unread raw site and with all positions observed at logarithmic resolution | proved |
-| [BGS-TRACE-2098](mathematics/fixed-map/registration_trace_2098.md) | Strict spatial ordering of the literal signed force-hit intensity | proved |
-| [BGS-TRACE-2097](mathematics/fixed-map/registration_trace_2097.md) | Literal finite secular-color recurrence through level 33 and multi-lag color vectors | proved |
-| [BGS-TRACE-2096](mathematics/fixed-map/registration_trace_2096.md) | Native all-date moving-line Poisson laws: every fixed tensor degree, with a polynomial slope library at degree one | proved |
-| [BGS-TRACE-2095](mathematics/fixed-map/registration_trace_2095.md) | Nyquist inverse cost controls factorial crowding and quantitatively detects the clock | proved |
-| [BGS-TRACE-2094](mathematics/fixed-map/registration_trace_2094.md) | Native peak-curvature bulk balance, sharp logarithmic scale and ordinary Clark transition volume | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
