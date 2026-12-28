@@ -1,0 +1,21 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Bgs.NativeStaticPartitionCalendarFinite.columnOverlapCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeStaticPartitionCalendarFinite.listChosenCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeStaticPartitionCalendarFinite.extraMultiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeStaticPartitionCalendarFinite.compressionMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeStaticPartitionCalendarFinite.runPairs' depends on axioms: [propext, Quot.sound]
+'Bgs.NativeStaticPartitionCalendarFinite.runListPairs' depends on axioms: [propext, Quot.sound]
+Lean exit=0
+signed bare switches: 1916 strict-refinement directions: 10 high-multiplicity constant tests: 84 distinct projection tests: 1036 ; max norm/sqrt(p)= 0.8164965809277265 Schur row/column bound ratio= 0.6220084679281466
+exact integer non-singleton graph-Schur sum/sup controls: 480 ; max squared ratio= 1.0
+actual one-copy chronological tensor identity with unequal seams and open calendars: 24
+countercontrols: flat real same-sign gap fails; singleton switch has norm 1; balanced transpose stays protected
+Python exit=0
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/tenth-wave/spectral/check_static_nonsingleton_calendar.py", line 2, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+Python -O correctly rejected
+9b9896ff51c8ac6b8f9a41430d39f14a2781f979ce0275a28c11308e2fcb1c18  native_static_nonsingleton_partition_calendar_gap.md
+d6efe6d150fd8e2cbebaa38b9a21713c52629d5a34ce3d1f765df839916e4c31  NativeStaticPartitionCalendarFinite.lean
+3e3c9decf30139e94ac911e1d70b3d653d48a2028f66875711e278c9b4adfefc  check_static_nonsingleton_calendar.py

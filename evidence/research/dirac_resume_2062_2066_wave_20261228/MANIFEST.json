@@ -1,0 +1,239 @@
+{
+  "schema": "bgs-dirac-scoped-packet-v1",
+  "base_commit": "72e76a20fd6758cd05de761f364ec53ac956aad1",
+  "date": "2026-12-28",
+  "claim_ids": [
+    "BGS-TRACE-2062",
+    "BGS-TRACE-2063",
+    "BGS-TRACE-2064",
+    "BGS-TRACE-2065",
+    "BGS-TRACE-2066"
+  ],
+  "scope": "New mathematical notes + scoped independent analytic/finite kernel checks, full BGS and full integrated CI separately",
+  "files": [
+    {
+      "path": "computations/verification/independent_2064_cyclotomic_ward.py",
+      "sha256": "17ddcbc5c5993bd851ae851e593de2099cc6b21b4bef3ce37a35e8aa7c3d4c22"
+    },
+    {
+      "path": "computations/verification/independent_fold_audit.py",
+      "sha256": "5940b709378be9e9fee0bdb7befff7eecd98bdbcac5b0a33042e64518429342c"
+    },
+    {
+      "path": "computations/verification/independent_interlaced_record_audit.py",
+      "sha256": "88c88852cd7b031ee3771bc586a4da83e748755005da7ac6bb466d89eb162e26"
+    },
+    {
+      "path": "computations/verification/verify_2062_cyclic_refinement_independent.py",
+      "sha256": "e41dcba168d839d1251d362f4343f7921486147b51418403e31ec0ee42723b7f"
+    },
+    {
+      "path": "computations/verification/verify_2064_fundamental_force_fibres.py",
+      "sha256": "57c87f8fc440e899a1b29924982da9c8fc333b801714c7066d471328addf662e"
+    },
+    {
+      "path": "computations/verification/verify_2066_independent_arithmetic.py",
+      "sha256": "13667ee5a89d9a937f1ac4907f0d678d1659808b1de4ba912ac24487411c87ae"
+    },
+    {
+      "path": "computations/verification/verify_2066_independent_quantum.py",
+      "sha256": "1a16d6f7d98b7b78aeb6713b764a07a1c44ccdeb4d04886c96edbfac8b713147"
+    },
+    {
+      "path": "computations/verification/verify_native_complete_clean_force_signed_cancellation.py",
+      "sha256": "02f2e63559e1012cf216308cb286ccfe7594d5ed8c3c93a2940fa5a304d5b7f2"
+    },
+    {
+      "path": "computations/verification/verify_native_dense_temporal_repetition.py",
+      "sha256": "a4d8e426f8d20ba1d44cc401ee23053598ab9adf5badb8f3d383d7e4b08e841f"
+    },
+    {
+      "path": "computations/verification/verify_native_full_padic_trace_ideals.py",
+      "sha256": "58f2301e896cc3a01bf6516b9219d2966818a9ffc98175cc0897e5a825fd3421"
+    },
+    {
+      "path": "computations/verification/verify_native_imprimitive_force_profile_complete_deletion.py",
+      "sha256": "7e64531736196ac7cbab0acb1bc861093532a55f88f4c29f02351d0ec1d1a9c8"
+    },
+    {
+      "path": "computations/verification/verify_native_interlaced_pair_only_long_records.py",
+      "sha256": "ee2197143c8df2692a9f26090782e79bee959d08706e3b08c6bb8586f1c20f59"
+    },
+    {
+      "path": "computations/verification/verify_native_padic_cyclic_divided_power_refinement.py",
+      "sha256": "14d3ff6eeb16e9fb19932c0dd9cb1a02f68e61bad81b8661d811847e79208e84"
+    },
+    {
+      "path": "computations/verification/verify_native_regular_action_prouhet.py",
+      "sha256": "f197879071acfb6aa0f022ca5dd7344518cdd966acbca1d5bc77a0e0631ca3b0"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/README.md",
+      "sha256": "3796ce3346f2eec6046fc24f08fc8c6fa8aad823b37077527bb715ca414763b1"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2062-NativePadicCyclicTraceFinite-lean-replay.txt",
+      "sha256": "640786d70189d23e17ca783cac10dbd9972a72f13b17a76475d7bd2690605d1d"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2062-independent-review.md",
+      "sha256": "a59e60951100c8d271002754a802503fbc64feddd4344309cfcbcacf87a20cf0"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2062-lean-replay.txt",
+      "sha256": "772394f14e7928402b810af3cbd4519ebfbd1da9e9d131bf3e3ff63debec3a16"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2062-python-replay.txt",
+      "sha256": "2c51a6f3bfa1106fe3b8e7fda3a2538a44a5a25ffecdb4306a9fb99acef416f5"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2062-verify_2062_cyclic_refinement_independent-replay.txt",
+      "sha256": "12d26267e4075f2834b63c6375dd13c7d9d1c5801c80064fa8c2b5e894be13c4"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2062-verify_native_padic_cyclic_divided_power_refinement-replay.txt",
+      "sha256": "6e1c08aab1a2befe3adbe164cca51d993d9c9214a3c5b1511976454278ca9049"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-NativeInterlacedPairOnlyFinite-lean-replay.txt",
+      "sha256": "97dadde21a7cc987f94e6aa26779d8458b2f2528653977a442ffd85bc54a74d0"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-independent-review.md",
+      "sha256": "c4981bea62d119d45e290cc99a0e3d5b3025f03b9427c8500268601610f2d577"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-independent_fold_audit-replay.txt",
+      "sha256": "76925b4398d3bbe7dd3b1324b2c9932d1518503b17a1bfa364c09958eeb32b28"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-independent_interlaced_record_audit-replay.txt",
+      "sha256": "8f56a5acb696f624275a9a7d2ccd5d2368dfef984379878e129e68ae1ccd6163"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-lean-replay.txt",
+      "sha256": "5acfca06d5925a95496e26161fac689d88e8809184001ffcbc47433e4aaa72ad"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-python-replay.txt",
+      "sha256": "4aaad73f33e380888ce70cfae37da93cce3b2fb8d50bb16a5abb539cc6114b89"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2063-verify_native_interlaced_pair_only_long_records-replay.txt",
+      "sha256": "0688a817a9e73950c93666bcc4e5555d90ca1e293116d82b8bf2daf76a0b5f8a"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2064-independent-review.md",
+      "sha256": "f123fbef36b0c9ea59143453a4e05925c5cd8862196713a573ad0372df2cbbdb"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2064-independent_2064_cyclotomic_ward-replay.txt",
+      "sha256": "69cea04a656f2304494d7ae8d250e239f0a722e9e5a8462bf00b1312a06bfd67"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2064-lean-replay.txt",
+      "sha256": "e4410d6ff9d558e3d0f4e9a83d6cfaf4b07633c2b464b73b603577149346cbfa"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2064-python-replay.txt",
+      "sha256": "44fd775e4f5105aa2ae1a92d7e3f355211c2339ee3501f34decfe50ffe0b2965"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2064-verify_2064_fundamental_force_fibres-replay.txt",
+      "sha256": "23a174ca2c141ddc14c18f549165fef07a9fe992356518b99f4d2e2d16fc1ac6"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2065-independent-review.md",
+      "sha256": "cc891396c6a8ae3984b0bc153f2fe027ed705a28c7680d7a2e84d23e1e0063d4"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2065-lean-replay.txt",
+      "sha256": "51456232443592a9e3ea26ac49bd60d564d5b3733a616aac29fb2b8539167a63"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2065-python-replay.txt",
+      "sha256": "c4578c08eb04bdec26a3a9e732cac0e8875621dff96515d7ad90c7539ddc3195"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2066-independent-review.md",
+      "sha256": "c7cd2133ebf8d9e44da1c58899ca02b2cde221ad7c00df0f097f4c20d4f00999"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2066-lean-replay.txt",
+      "sha256": "28c28f6a0b09fe19b446ed3a7a9d55840cc634d85936896b4ba96f3b77e0ac0c"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2066-python-replay.txt",
+      "sha256": "012d68c7d8c5aa894cc1247ac8a3fb8002fe4762fd347d8373d6165ba515e2da"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2066-verify_2066_independent_arithmetic-replay.txt",
+      "sha256": "9db0ee80faa73dcb6ce91a67be3fd73ab8b0b5c81112be3a7193c6af3dbb4d20"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/bgs-trace-2066-verify_2066_independent_quantum-replay.txt",
+      "sha256": "de00f5c3d2919f256e90a3256054cc28d2c082e637479dd35acd345e123b98d8"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2062_2066_wave_20261228/metadata_reconciliation.md",
+      "sha256": "a074ff672bb523ff32412024511b4e827276aa0e122f651b07431f047c722b67"
+    },
+    {
+      "path": "formalization/Bgs/NativeCompleteCleanForceSignedCancellationFinite.lean",
+      "sha256": "d4dbceea69b0de6b59c30681439cb81e614272ad526497d431e844e4fb0e19c0"
+    },
+    {
+      "path": "formalization/Bgs/NativeDenseTemporalRepetitionFinite.lean",
+      "sha256": "369ee891cb1cf8c93569abc1a3d29a9fb29816ebe2b200a7b6b971120763443f"
+    },
+    {
+      "path": "formalization/Bgs/NativeFullPadicTraceFinite.lean",
+      "sha256": "b3a961f0f066bb43742ab3d8220e096ef311095e2dde7c7656286be5ed8f0dc4"
+    },
+    {
+      "path": "formalization/Bgs/NativeImprimitiveForceProfileCompleteDeletionFinite.lean",
+      "sha256": "0a1aebbb09803c93c91268f038b8526707512bcc6ac5dcd880d2ede72a8b8191"
+    },
+    {
+      "path": "formalization/Bgs/NativeInterlacedPairOnlyFinite.lean",
+      "sha256": "9c838668393a3dbd9a771c2228dd5376797fe454750239c516750d51ae4bab46"
+    },
+    {
+      "path": "formalization/Bgs/NativePadicCyclicTraceFinite.lean",
+      "sha256": "a926d5707b5ad7e3e4afcbff7221fc309a5a06c6010db53077d1adfff6d8f74a"
+    },
+    {
+      "path": "formalization/Bgs/NativeRegularActionProuhetFinite.lean",
+      "sha256": "e9e87abd08110ef1581c5b532839b25fdd238a10d6155b813d9339bc5b35f0e7"
+    },
+    {
+      "path": "mathematics/fixed-map/native_complete_clean_force_signed_cancellation.md",
+      "sha256": "eeab552faae619c92b17bda5f618a503b6b413d508d7698487e6267e33ccbb9a"
+    },
+    {
+      "path": "mathematics/fixed-map/native_dense_interlaced_pair_only_long_record_deletion.md",
+      "sha256": "d48daec8271024b482309a7489c863ff5d39ec6e92c76493cf1e1ba6ceb1c748"
+    },
+    {
+      "path": "mathematics/fixed-map/native_dense_temporal_repetition_signed_deletion.md",
+      "sha256": "0fd81fda2c1bc67ce74e85eb790bdd5ca7bc04e41a1f6161be58806dd02259a7"
+    },
+    {
+      "path": "mathematics/fixed-map/native_full_padic_cyclic_divided_power_refinement.md",
+      "sha256": "b63c04f5f5223ccbcb371895343cfb9f282714bab2fb75517ef49e3560f5f21e"
+    },
+    {
+      "path": "mathematics/fixed-map/native_full_padic_trace_divided_power_obstruction.md",
+      "sha256": "9dfd7bc2cfc44b26988cb5961f4190619717a2c4d4308a29f7b6fae83c974be5"
+    },
+    {
+      "path": "mathematics/fixed-map/native_imprimitive_force_profile_complete_deletion.md",
+      "sha256": "05f2f253c54b254321239fd46def7a139179da67e818e3c483d8648b40d085e1"
+    },
+    {
+      "path": "mathematics/fixed-map/native_regular_action_extensive_prouhet_phase_resonance.md",
+      "sha256": "50f0b2ea9ef8ba02786faabf20cc4f3b77f451b74ced89849f755856b31fda37"
+    }
+  ]
+}

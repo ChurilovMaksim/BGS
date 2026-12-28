@@ -1,0 +1,102 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2078",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/three-temperature-sparse-secular-surgery.md": "55dd3b7fba48b11c5982d44e99bc70e6f58b31c81c4ce6b4bb9ede33b9a85922"
+  },
+  "replays": [
+    {
+      "id": "2078",
+      "source": "formalization/Bgs/SparseSecularProgrammingFinite.lean",
+      "sha256": "3e259b43b64d706b3479d9a403749d4c0db43b487584ab76c9b28d699ac8affc",
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 1.75,
+      "finite_scope": "Standalone with warning-as-error under the pinned compiler; not a formalization of the entire analytic result."
+    },
+    {
+      "id": "2078",
+      "source": "computations/verification/verify_sparse_secular_programming.py",
+      "sha256": "bba6a743f940c37cfeea33d3bfdbe0eb779089bf6af6420e7733c65bffd51785",
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "718e52f05a35f2adc300738ccf56c395be46145a2950f78ddeec195117a7a652",
+          "output_bytes": 252
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "718e52f05a35f2adc300738ccf56c395be46145a2950f78ddeec195117a7a652",
+          "output_bytes": 252
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "718e52f05a35f2adc300738ccf56c395be46145a2950f78ddeec195117a7a652",
+          "output_bytes": 252
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "718e52f05a35f2adc300738ccf56c395be46145a2950f78ddeec195117a7a652",
+          "output_bytes": 252
+        }
+      ],
+      "seconds": 3.69,
+      "stdout": "PASS 162 exact rational unit-circle checks; 18 exact determinants; 18 planted mass controls; 18 residual controls; 126 exact signed-clock trace and band-energy kernels; 5 negative guards; 24 finite scale-dominance pairs. No native asymptotic inferred.\n"
+    },
+    {
+      "id": "2078",
+      "source": "computations/verification/verify_sparse_surgery_independent_inverse.py",
+      "sha256": "3d7024e50f6db02399d9df6e218856261dd88988181d44b3408a3146e9ad4ec5",
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "ea88836d805332f525a66f49e38268b5f4596af285f82fa8dc58bab241709314",
+          "output_bytes": 108
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "ea88836d805332f525a66f49e38268b5f4596af285f82fa8dc58bab241709314",
+          "output_bytes": 108
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "ea88836d805332f525a66f49e38268b5f4596af285f82fa8dc58bab241709314",
+          "output_bytes": 108
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "ea88836d805332f525a66f49e38268b5f4596af285f82fa8dc58bab241709314",
+          "output_bytes": 108
+        }
+      ],
+      "seconds": 7.39,
+      "stdout": "{\"concentrated_macroscopic_band_adversaries\": 4, \"high_precision_laplace_and_exact_temperature_checks\": 21}\n"
+    }
+  ]
+}

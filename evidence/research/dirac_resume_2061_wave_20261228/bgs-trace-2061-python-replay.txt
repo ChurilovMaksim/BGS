@@ -1,0 +1,10 @@
+Command: python -B computations/verification/verify_native_coupled_autocorrelation_superplanck.py
+Source SHA256: 04b5feac5227c868d5f4f8c07ada94401663e58624e531931d965acbac82da15
+Python: 3.13.5
+Exit: 0
+PASS mixed compression/eigenvalue controls=80, max first order=1.06e-16, max scaled eigen drift=0.7615
+PASS complete shared-mark trace/Parseval controls=16; exhaustive independent rounding expectation controls=112; canonical recurrence controls=12
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

@@ -48,7 +48,7 @@ jobs:
     # The complete verifier/replay suite has grown substantially. The outer
     # job budget allows all checks to finish on slower runners; per-verifier
     # timeouts, command list and failure conditions are unchanged.
-    timeout-minutes: 150
+    timeout-minutes: 360
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'

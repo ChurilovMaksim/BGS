@@ -1,0 +1,184 @@
+{
+  "schema": "bgs-dirac-scoped-packet-v1",
+  "base_commit": "4212f262c0235a0c7cfd4627c153e7824b0c30bb",
+  "date": "2026-12-28",
+  "claim_ids": [
+    "BGS-TRACE-2071",
+    "BGS-TRACE-2072"
+  ],
+  "scope": "New mathematical notes + scoped independent analytic/finite kernel checks, full BGS and full integrated CI separately",
+  "files": [
+    {
+      "path": "computations/verification/verify_2071_fundamental.py",
+      "sha256": "71e450762b1e53bcfaadc251b47adfa908f6faaf65eef1e2e2116438e63e936e"
+    },
+    {
+      "path": "computations/verification/verify_2071_independent_quantum.py",
+      "sha256": "ad7b90118bf4e54c5fd1cbdee92df5a65da71bc9125722dafc825d4bc2e7b33d"
+    },
+    {
+      "path": "computations/verification/verify_2072_bridge_fundamental.py",
+      "sha256": "77d8ac51188b59ef63cad466a5522c51c2bf59780af644457937d8a2b522afe8"
+    },
+    {
+      "path": "computations/verification/verify_2072_companion_independent_quantum.py",
+      "sha256": "70c8e9b643fdfa1a8124cd0f52eccfd87baac6365fed968bf004b95ef48cc3bf"
+    },
+    {
+      "path": "computations/verification/verify_2072_fundamental.py",
+      "sha256": "d684ccbb7c1dcadb4fae43232c265b1312bd26b0b9b4ca46717a3cf7fddfc618"
+    },
+    {
+      "path": "computations/verification/verify_2072_independent_quantum.py",
+      "sha256": "4ccb38661c8ca1eb6450ddf2298f3c541d6b697649464a58ed83f1a8af415354"
+    },
+    {
+      "path": "computations/verification/verify_2072_logratio_fundamental.py",
+      "sha256": "f92cc0f535ba99ccb9aa136e25f8c965645ce65c29ae2dbee27cbff0b2886685"
+    },
+    {
+      "path": "computations/verification/verify_edge_localization_independent_spectral.py",
+      "sha256": "f95e7bc8e4ced1da3642d7e360cb485653a7a3f44ff2afe5f64287d970150099"
+    },
+    {
+      "path": "computations/verification/verify_inverse_secular_alternating_finite.py",
+      "sha256": "cd80f734f663a0cc8415bc904fd2aa7b7449bd485d236a87466e0a4cf5394373"
+    },
+    {
+      "path": "computations/verification/verify_inverse_secular_clock_addendum.py",
+      "sha256": "45fe6768b1a14b249a63f33ce47b9a6cae5683af065bb7fbc58d88aaccec5724"
+    },
+    {
+      "path": "computations/verification/verify_native_positive_edge_microscopic_gap_finite.py",
+      "sha256": "1a42e6a4aeeacb1114292c7437b910cd6bd242c4792d122af79353c57a86ab2e"
+    },
+    {
+      "path": "computations/verification/verify_odd_secular_inverse_coordinates_finite.py",
+      "sha256": "aebb13212dd89e1f90a130f611a81a8da0c2f41ffdce0eb801cfa3ae2e225188"
+    },
+    {
+      "path": "computations/verification/verify_reciprocal_derivative_reversible_microscopic_transport.py",
+      "sha256": "c8c8f0015532fe4b2362e34c417907c24fc1e5e733dcad32960a9021bb816dbf"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/README.md",
+      "sha256": "61b72228d8972ec84deee69b55032d1dd4bb031680bd645b8e992d607b80b54e"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-PositiveEdgeLocalizationFinite-lean-replay.txt",
+      "sha256": "5e1e76c50b09b529b7ab6b499a92c886a066aaad74a60f9c18de9d1cb8d7a053"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-ReversibleReciprocalTransportFinite-lean-replay.txt",
+      "sha256": "2a97b2394b854da31d16ff00130acdd4dc629d7922051ce8571a47ce87f27898"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-independent-review.md",
+      "sha256": "7700e76c5e762dfb111049d18b918a9bf916d66414d6271ee259b973c5b23d9f"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-lean-replay.txt",
+      "sha256": "68712c341cc0328257ac331c85a01a1ae13b0902aad92e23dd70a0501c37a333"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-python-replay.txt",
+      "sha256": "b3979be30ec60d39fdf866d7d2614be387ab06658b0d9dd8a2a915a690c8a779"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_2071_fundamental-replay.txt",
+      "sha256": "75541ad1eca1c77c2b367e491eb4ec9f6aa69c63eea23a61b5231808525f634a"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_2071_independent_quantum-replay.txt",
+      "sha256": "49b4583eb8cec213b35674f249a87b14e6ea7c41a7de951cb68dfb3817f13434"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_edge_localization_independent_spectral-replay.txt",
+      "sha256": "0c1202cb2580c5bd277f06257d5930fde3c44f7c2fa76ec255f024c42099fcf4"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_inverse_secular_clock_addendum-replay.txt",
+      "sha256": "8395782c49d6ad9fba4f89b1a616182870ce8ccb0117c53bc16d505ed77686b2"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_native_positive_edge_microscopic_gap_finite-replay.txt",
+      "sha256": "48f3230ceb04738a2dcee7caba8cc3e6ed3e1746f8e02532f38fb4a12b3746c9"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2071-verify_reciprocal_derivative_reversible_microscopic_transport-replay.txt",
+      "sha256": "b505161b8829d0de3a358aea6d5aead3ffaec3352b37f8381e55b88cc11f7e73"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-independent-review.md",
+      "sha256": "bf9206ea780d06b392a8ed0aa1b20566c7b49ceea7310622dc19e648a346540d"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-lean-replay.txt",
+      "sha256": "228cb434983e3ca0852a902d023945f89d5b852e80181e5d0fa7f23c5b8bd468"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-python-replay.txt",
+      "sha256": "52e69d1440c6540ae42cda99e88e536c54331b46b8ecb08dca4cf27002fd92d7"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_bridge_fundamental-replay.txt",
+      "sha256": "640ffe92cc16644ee3c5a80a8f1c7faf6d1ebeb642e768b627e02a417a13aba4"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_companion_independent_quantum-replay.txt",
+      "sha256": "2e9021a54f5e150224cd11392104c6a74f7e623fda381bc5d2ee7f30da64a7fe"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_fundamental-replay.txt",
+      "sha256": "0523051785304a80e3de302f2bdaac735295b8b92d3c6bf7da60bed661c8554b"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_independent_quantum-replay.txt",
+      "sha256": "36e5d5c33c39127538159fd1f8ae1c40ee08ecbb76d89509908bb9b1648e8008"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/bgs-trace-2072-verify_2072_logratio_fundamental-replay.txt",
+      "sha256": "3e4691a06103cb7c7c3fbaccf76589cd3a28cb4a7d252213e42aa1ce422f4f91"
+    },
+    {
+      "path": "evidence/research/dirac_inverse_secular_wave_20261228/metadata_reconciliation.md",
+      "sha256": "a624b964d4b09b646acbb26fa9845d5931be60d017813f952f00ebbaee5d66d8"
+    },
+    {
+      "path": "formalization/Bgs/InverseSecularAlternatingFinite.lean",
+      "sha256": "185d7fdd8cc94ec94bf547604eea6bed6c4d662a3cc8460dd4f655647333e5b3"
+    },
+    {
+      "path": "formalization/Bgs/OddSecularInverseCoordinatesFinite.lean",
+      "sha256": "036a1aea3079cabf9dc3ed8f874a527ad9b6a82371883096e1b276c9ad45fcf4"
+    },
+    {
+      "path": "formalization/Bgs/PositiveEdgeLocalizationFinite.lean",
+      "sha256": "eb62d2854c06afd0445e80246f642d94c8d37cff3f82929a16725556b4bcb79d"
+    },
+    {
+      "path": "formalization/Bgs/ReversibleReciprocalTransportFinite.lean",
+      "sha256": "871b525765e996ad9600c2b18479595491dd5b8c0ac56991733e16a04bc5db8d"
+    },
+    {
+      "path": "mathematics/fixed-map/inverse_secular_alternating_blocks_and_sharp_renyi.md",
+      "sha256": "ec40cd348d1d9d75ddbafe6c4f738287cf1c5b298021c7a6bb8c13ca56606511"
+    },
+    {
+      "path": "mathematics/fixed-map/inverse_secular_interpolation_and_clock_comparator.md",
+      "sha256": "3064c251f3311b48c926982e2b617d175597e3e9984a106cfb3b0f0e21a67e28"
+    },
+    {
+      "path": "mathematics/fixed-map/native_reciprocal_positive_edge_microscopic_transport.md",
+      "sha256": "55776cdc7111996757809679bacbb5f5a99d17237810e270d7db8020686e2d25"
+    },
+    {
+      "path": "mathematics/fixed-map/odd_secular_inverse_coordinate_diffeomorphism.md",
+      "sha256": "55ece19ddf315fe33cb2938ab2cbd83d53c913264c1e7ab434d0b4214ae8f989"
+    },
+    {
+      "path": "mathematics/fixed-map/odd_secular_inverse_jacobian_bridge_tangent.md",
+      "sha256": "c858528ac241b04c308d7ea9a0a5b65866bff1321de0c47447a980b9305bd53e"
+    }
+  ]
+}

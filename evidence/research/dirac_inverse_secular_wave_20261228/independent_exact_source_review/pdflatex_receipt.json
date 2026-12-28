@@ -1,0 +1,109 @@
+{
+  "checkout_clean": true,
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "exact_final_commit_input_match": true,
+  "final_latex_log_sha256": "751be57517b85fbed06b724203c716fc00ffc7569294d5d6769e870ac848bf3f",
+  "forbidden_warnings": [],
+  "git_commit": "0a194bd2e882bec6ccf715f9c675f8c67b1c3cac",
+  "git_parent": "918bab659e66a59d4f7b082e955bf5be0739c179",
+  "git_tree": "7c08cc21589ed936fe1d51daf83e9cc347d4625c",
+  "independent_finite_verifiers": 13,
+  "independent_lean_engine": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "independent_lean_modules": [
+    {
+      "exit_code": 0,
+      "file": "formalization/Bgs/InverseSecularAlternatingFinite.lean",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scope": "standalone finite module, not full Lake build",
+      "sha256": "185d7fdd8cc94ec94bf547604eea6bed6c4d662a3cc8460dd4f655647333e5b3"
+    },
+    {
+      "exit_code": 0,
+      "file": "formalization/Bgs/OddSecularInverseCoordinatesFinite.lean",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scope": "standalone finite module, not full Lake build",
+      "sha256": "036a1aea3079cabf9dc3ed8f874a527ad9b6a82371883096e1b276c9ad45fcf4"
+    },
+    {
+      "exit_code": 0,
+      "file": "formalization/Bgs/PositiveEdgeLocalizationFinite.lean",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scope": "standalone finite module, not full Lake build",
+      "sha256": "eb62d2854c06afd0445e80246f642d94c8d37cff3f82929a16725556b4bcb79d"
+    },
+    {
+      "exit_code": 0,
+      "file": "formalization/Bgs/ReversibleReciprocalTransportFinite.lean",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scope": "standalone finite module, not full Lake build",
+      "sha256": "871b525765e996ad9600c2b18479595491dd5b8c0ac56991733e16a04bc5db8d"
+    }
+  ],
+  "independent_verifier_replays_sha256": "ca1b142152151280207c7a9b67f518f84bd146fb822e5e2d64ee395c6907a42c",
+  "optional_kernel_preview": "Separate local proof experiment, not part of frozen reviewed source. No source amendment applied.",
+  "other_whole_tree_assertion_gate": "separate, not re-executed by this reviewer; no inference of completion",
+  "pages": 4215,
+  "passes": [
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=<local-review-workspace>/dirac-stack-2072-independent/out",
+        "BGS_unified.tex"
+      ],
+      "log_sha256": "2cdd7454e078c09c5f3b7ade76736674e1651ab3bfe0f25a3e270bf9e3f1a60d",
+      "pages": 4192,
+      "pass": 1,
+      "return_code": 0
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=<local-review-workspace>/dirac-stack-2072-independent/out",
+        "BGS_unified.tex"
+      ],
+      "log_sha256": "f6cf5ebf683ce8128bf793db3ccac2ed7c58b970b8fd84161a78ac44c22b1ff4",
+      "pages": 4215,
+      "pass": 2,
+      "return_code": 0
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=<local-review-workspace>/dirac-stack-2072-independent/out",
+        "BGS_unified.tex"
+      ],
+      "log_sha256": "2cb02bb5520c8100901d62ef977645ae5bf9db4d7c226671bd675f75e1944329",
+      "pages": 4215,
+      "pass": 3,
+      "return_code": 0
+    }
+  ],
+  "pdf_bytes": 24752410,
+  "pdf_sha256": "2c254c6a17d0836fa97dcd9c9a6ee39b8c39a4d12829a595dd7b647921301d6f",
+  "raw_local_receipt_sha256": "ea2e5508899cdf484b121e2a4fce56534047da8f19c74db9cff9538ea0652d2e",
+  "redactions": "Private absolute verification paths replaced; remote exact source commit added. Raw PDF and full TeX logs excluded; observed hashes recorded.",
+  "remote_proof_head": "82cfc141",
+  "remote_semantic_base": "4212f262c0235a0c7cfd4627c153e7824b0c30bb",
+  "remote_source_commit": "82cfc141f443a8e9a17b1a2f6f096e4487c2fd1d",
+  "review_type": "independent exact final Git source match; three direct authoritative pdflatex passes without artificial local wrapper timeout; original warning predicate unchanged; not hosted CI",
+  "source_count": 126,
+  "source_sha_manifest_sha256": "31143adee65434a3485b56bd58521acfc5f6c0592fa05d542ca79a024855ac21",
+  "sources_unchanged": true,
+  "standalone": {
+    "exact_append_source_sha256": "f98305fb9378d186f39894b039bb570f0e15f3bc2b2f776b36c8723f73c06bd5",
+    "log_sha256": "d453169dab8d23aedfa92178103f7d9633bd6fabdf92c8880e8c3f0226070d7b",
+    "pages": 11,
+    "passes": 2,
+    "pdf_bytes": 297447,
+    "pdf_sha256": "7fb235b9ad718211954d7cf003f7e09e96d24ce3475d8bf9d0694d56d4be683e"
+  },
+  "static_git_audit_sha256": "deb770e2605e6549b3884b73f6cf4bb6f07c88825d70dc2db8913bcb26c75289",
+  "static_review_sha256": "3ee5472d0d092c3e782852ad4b4c0f8f72bb30bb735ff9a95a77801e1e90dbbc",
+  "status": "PASS"
+}

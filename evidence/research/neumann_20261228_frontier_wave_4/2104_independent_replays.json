@@ -1,0 +1,295 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2104",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_physical_parameter_marked_gaussian_analytic_field.md": "159849fa5856a919dad319350fc91624278cb86950a24a9e4db6b5b9f55ad2e6",
+    "mathematics/fixed-map/native_closed_gauge_parameter_gaussian_field_zeros.md": "07f819c9dd793b21248d8c5fd0d4bec5f267c07476a772414af9a40572063570",
+    "mathematics/fixed-map/native_classical_gauge_metric_multiparameter_marked_field.md": "7324474e04b53d7819ec2c59626466f0e4244df0a8ae32b469761e3b87bac03d"
+  },
+  "replays": [
+    {
+      "id": "2104",
+      "source": "computations/verification/verify_native_physical_marked_gaussian_field.py",
+      "sha256": "8c62ca642429ba6a5881ae4d94e9e9334f6d6a636bb38b44dd9bc2b44425b3ef",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "c9b4fe8353f9d82ec451551f3b96eb7f5f240f4c5ee7e71553395b5820a2bf30",
+          "output_bytes": 219
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.37,
+      "stdout": "PASS exact physical variance coefficient=66033/320000; 32 Fourier labels; six odd modular no-axis guards; 12 complex mixed compression tests, 16 Gaussian covariance series cases; max scaled derivative error=0.000614327\n"
+    },
+    {
+      "id": "2104",
+      "source": "formalization/Bgs/NativeCommonMarkPerturbationFinite.lean",
+      "sha256": "51499bf56fd72a1154b226ac6346b5ec99d9b635033e792fabecd63068ff25d2",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 2.46,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2104",
+      "source": "computations/verification/verify_physical_gaf_independent.py",
+      "sha256": "21d98e782c8ee130eeda47fdbe790cb34e2e66b8f94287ed25b6d15a899cda6a",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "b77124e174baeb6b9ad958b382b5a7a290f0731eda15893fd7d2504cbcfabdde",
+          "output_bytes": 158
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "b77124e174baeb6b9ad958b382b5a7a290f0731eda15893fd7d2504cbcfabdde",
+          "output_bytes": 158
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "b77124e174baeb6b9ad958b382b5a7a290f0731eda15893fd7d2504cbcfabdde",
+          "output_bytes": 158
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "b77124e174baeb6b9ad958b382b5a7a290f0731eda15893fd7d2504cbcfabdde",
+          "output_bytes": 158
+        }
+      ],
+      "seconds": 0.34,
+      "stdout": "{\"Gaussian_complex_pairs\": 20, \"centered_actual_Fourier_energy\": \"66033/160000\", \"exact_original_and_transport_support\": 32, \"half_variance\": \"66033/320000\"}\n"
+    },
+    {
+      "id": "2104",
+      "source": "computations/verification/verify_native_closed_gauge_parameter_field.py",
+      "sha256": "a618214e4232cbdef659e4e7714a97be542e5b3f44c2b2b6b558382f5797f709",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "b807d7ccdff42873992a4b580603307da4e6070c2126404f0b7989886b5f34fb",
+          "output_bytes": 146
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 1.65,
+      "stdout": "PASS 2151 exact triangular-dual cases, 4833 interval nonzero support checks, 3 independent conditional complex tensor sums; max residual 5.77e-15\n"
+    },
+    {
+      "id": "2104",
+      "source": "formalization/Bgs/NativeClosedGaugeParameterFieldFinite.lean",
+      "sha256": "3ec4f8ae23d76098bed05ea9ef301c39b8ba4d534c18f67dba458abf8b5e849f",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 2.14,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2104",
+      "source": "computations/verification/verify_two_closed_gauge_fields_independent.py",
+      "sha256": "0caf5eea52b60abbf360df96c807f214b720938492871c4368e18016d4a6bb70",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "f3a2770010ce283aa6cfd3574896e4c52cd3031d27493600c7f2ccfb9955cd3b",
+          "output_bytes": 937
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.81,
+      "stdout": "{\"anchored_parameter_2104\": {\"actual_anchor_fibre_count\": 8, \"common_nonvanishing_factor_keeps_zero_multiplicity\": 2, \"dropping_anchor_affine_phase_negative_control\": 6, \"full_closed_affine_conditional_complex_moment_vs_original_dual\": 8, \"nonzero_effective_dual_dates_including_composites\": 3124, \"proper_complex_GAF_covariance_not_real_substitution\": 3, \"zero_intensity_from_analytic_covariance_Laplacian\": 3}, \"occupation_closed_action_2103\": {\"all_signed_exact_colored_occupation_coefficients_vs_independent_DFT\": 25, \"closed_action_image_versus_kernel_characters\": 449, \"distinct_two_sided_rank_one_slow_diagonal_Wick_factor\": 6, \"exact_signed_nohit_and_recombined_path_coefficients\": 25, \"occupation_multiindex_Poisson_coefficient_variances_and_covariance\": 2}, \"scope\": \"finite cyclic gauge and actual matrix identities with separate exact calendars; analytic limit constants checked, no inferred finite-N intensity convergence\"}\n"
+    },
+    {
+      "id": "2104",
+      "source": "computations/verification/verify_native_classical_gauge_multiparameter.py",
+      "sha256": "7ca0add3096f56605bae63848032fd1ec913da98776942040ee513d21e1f003f",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "d11d217f6458c596048f2e441acbfa5b0961b9670741b2c0de41b564d37262b8",
+          "output_bytes": 133
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 1.02,
+      "stdout": "PASS 72 noncommuting complex mixed tensor generators, 750 exact bare Fourier gauge guards; max exact pairing-diagonal error=3.97e-15\n"
+    },
+    {
+      "id": "2104",
+      "source": "formalization/Bgs/NativeClassicalGaugeMetricFinite.lean",
+      "sha256": "aca8be402e252692ef1778861ec504efeb35010ab16ae8ae5b44d639c1af54e5",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 1.3,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2104",
+      "source": "computations/verification/verify_classical_gauge_metric_independent.py",
+      "sha256": "58dbab715d18a7164935624d97b46c6c2ff4492fbef976cb4b0f9661cfc48682",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "633ff9b12f8220fb6b14b2531c42e34b448642e0cc4222396cc880a876a60a51",
+          "output_bytes": 228
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "633ff9b12f8220fb6b14b2531c42e34b448642e0cc4222396cc880a876a60a51",
+          "output_bytes": 228
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "633ff9b12f8220fb6b14b2531c42e34b448642e0cc4222396cc880a876a60a51",
+          "output_bytes": 228
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "633ff9b12f8220fb6b14b2531c42e34b448642e0cc4222396cc880a876a60a51",
+          "output_bytes": 228
+        }
+      ],
+      "seconds": 3.44,
+      "stdout": "PASS 12 actual complex two-parameter noncommuting signed Schur eigenvalue comparisons incl pure gauge; 9 independent invertible-map finite Koopman orientation/distance/gauge kernels. No native long-time numerical extrapolation.\n"
+    }
+  ]
+}

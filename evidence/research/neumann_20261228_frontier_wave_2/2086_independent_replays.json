@@ -1,0 +1,200 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2086",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/critical_clock_nonisolation_and_secular_energy.md": "d1838a1ca58e2693904211c88b4616874aa6cb37a0843bb4b425b028a07fe841",
+    "mathematics/fixed-map/critical_clock_operational_excess_and_exact_local_readout.md": "17fb7a3146eaa4622ac414f239bad68a966a1a2eaec93d8c9a850022edf7355e"
+  },
+  "replays": [
+    {
+      "id": "2086",
+      "source": "computations/verification/verify_critical_clock_secular_energy.py",
+      "sha256": "21f20677c8e8fd7850d2887aac0f60e62fe1e968d2121883e840d5343b26eebb",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": true,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "e510ef13767cf4f6e355cb9d156026c18d83a65fb60ef612960d943cdc5ea8d0",
+          "output_bytes": 218
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.86,
+      "stdout": "PASS exact arrays 20 cardinal evaluations 449 local-to-all monotonicities 360 CUE cancelled minors 89 exact exterior alternants 27 Haar means 300\nNo asymptotic or external theorem was inferred from these finite cases.\n"
+    },
+    {
+      "id": "2086",
+      "source": "computations/verification/verify_operational_excess_and_nyquist_stability.py",
+      "sha256": "acadd1ce5b1887c6e76d1e348114e3389ffcbb13bc64e61396a9936c94f82418",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "0b32fd3c24d2364bb5f2f1c003bf43c5010cd55a62bb643b22c8818870dc194c",
+          "output_bytes": 821
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 2.72,
+      "stdout": "{\"checks\": {\"actual_critical_schur_positive\": 5792, \"aggregated_factorial_bin_cost\": 63, \"all_fixed_subsets_full_spark_excess_rank\": 5792, \"all_k_exempt_labels_mandatory_full_spark\": 3174, \"exact_local_zero_filter\": 3174, \"gap_deficit_absolute_budget\": 21, \"gap_deficit_quadratic_budget\": 21, \"individual_factorial_bin_budget\": 702, \"least_energy_of_residual_filter\": 3174, \"rare_collision_large_cost_not_an_energy_lower_bound\": 2, \"regular_clock_zero_native_tent\": 4, \"shrinking_true_clock_perturbations\": 4, \"small_gap_reciprocal_charge\": 32, \"small_window_not_global_rank_negative_control\": 45, \"squared_high_bin_ui_budget\": 63, \"true_cardinal_distance\": 234, \"true_high_occupancy_activated\": 3}, \"pass\": true, \"scope\": \"finite kernels and true-frequency diagnostics only; no native or Paley-Wiener asymptotic proof\"}\n"
+    },
+    {
+      "id": "2086",
+      "source": "computations/verification/verify_palm_clark_cost_independent.py",
+      "sha256": "88addb5cc30d91144492c9a2e3ebb6a07c2275c5a47d65e644f040bba6f92c46",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "0e5b83d4463ec3f4dbaa11a6d1c0123a679259209497a51d28893d665ef0cdb3",
+          "output_bytes": 81
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "0e5b83d4463ec3f4dbaa11a6d1c0123a679259209497a51d28893d665ef0cdb3",
+          "output_bytes": 81
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "0e5b83d4463ec3f4dbaa11a6d1c0123a679259209497a51d28893d665ef0cdb3",
+          "output_bytes": 81
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "0e5b83d4463ec3f4dbaa11a6d1c0123a679259209497a51d28893d665ef0cdb3",
+          "output_bytes": 81
+        }
+      ],
+      "seconds": 1.3,
+      "stdout": "{\"direct_physical_cost_Grams\": 60, \"exact_CUE_means\": 150, \"tail_exponents\": 30}\n"
+    },
+    {
+      "id": "2086",
+      "source": "computations/verification/verify_operational_excess_adaptive_independent.py",
+      "sha256": "015d3038387c3e6a047f92e6bfe8d1c5447f654fad9eb86074c419951489e11b",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "2480039b8e39f4b2c49d633cc4af6106ef0a2b34e260294b9431a3c5851e8ce7",
+          "output_bytes": 345
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "2480039b8e39f4b2c49d633cc4af6106ef0a2b34e260294b9431a3c5851e8ce7",
+          "output_bytes": 345
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "2480039b8e39f4b2c49d633cc4af6106ef0a2b34e260294b9431a3c5851e8ce7",
+          "output_bytes": 345
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "2480039b8e39f4b2c49d633cc4af6106ef0a2b34e260294b9431a3c5851e8ce7",
+          "output_bytes": 345
+        }
+      ],
+      "seconds": 2.9,
+      "stdout": "{\"complex_over_and_undersampling_Gram_fixtures\": 72, \"exact_branch_representations_and_exemptions\": 7631, \"exact_critical_threshold_filters\": 1820, \"exact_vanishing_responses\": 6162, \"max_final_fixed_window_Gram_error\": 0.042335628008163116, \"rational_adaptive_tree_nodes\": 1469, \"scope\": \"finite only\", \"true_finite_zero_sidelobe_filters\": 72}\n"
+    },
+    {
+      "id": "2086",
+      "source": "formalization/Bgs/CriticalClockIsolationFinite.lean",
+      "sha256": "3a8bf0f100ece8bab7b3ab41263e93dcca3405c83460319be3f65287ea5d6da6",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "'CriticalClockIsolationFinite.robust_half_witness' depends on axioms: [propext, Quot.sound]\n'CriticalClockIsolationFinite.majority_cardinal_cost' depends on axioms: [propext]\n'CriticalClockIsolationFinite.six_sqsum_succ' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CriticalClockIsolationFinite.literal_gain' does not depend on any axioms\n'CriticalClockIsolationFinite.haar_numerator_floor' depends on axioms: [propext, Quot.sound]\n",
+      "seconds": 0.99,
+      "finite_scope": "Standalone with warning-as-error under the pinned compiler; not a formalization of the entire analytic result."
+    },
+    {
+      "id": "2086",
+      "source": "formalization/Bgs/OperationalExcessFinite.lean",
+      "sha256": "21271d17ea5d9ceca4fcd035c21137f9fb13494d507b085fd778ff8c9c48b566",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "'BGS.OperationalExcessFinite.fullSparkResidual' depends on axioms: [propext, Quot.sound]\n'BGS.OperationalExcessFinite.one_surviving_direction' depends on axioms: [propext, Quot.sound]\n'BGS.OperationalExcessFinite.mass_times_maximum' depends on axioms: [propext, Quot.sound]\n'BGS.OperationalExcessFinite.surviving_witness' depends on axioms: [propext, Quot.sound]\n",
+      "seconds": 0.58,
+      "finite_scope": "Standalone with warning-as-error under the pinned compiler; not a formalization of the entire analytic result."
+    }
+  ]
+}

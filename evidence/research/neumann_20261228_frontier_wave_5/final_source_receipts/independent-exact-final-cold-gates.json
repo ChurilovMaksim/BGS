@@ -1,0 +1,488 @@
+{
+  "phase": "scoped",
+  "tree": "b50fe2e07cd18a4c6bc6ab3c94a64a3e753fbffb",
+  "manifest_sha256": "5575f617bb7874b4a9ea7fc02e1068ca4beeb9c914379ae83c6a33b24c8f6dfb",
+  "outcome": "PASS",
+  "checks": [
+    {
+      "path": "computations/verification/verify_clean_force_transfer_spectral_equivalence.py",
+      "sha256": "3c03a1b9f7c1a0fca96979d5cbf76c57efb2f8f7e7b7a57de664ebd572d2fdb9",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "9a1116ae2bf80606263dec99038179df0e5278a1f020e942f40f62063a0e43f9"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_clean_memory_spectral_equivalence_independent.py",
+      "sha256": "e70d2e580030b3faa5e5f9170af67143e00d7c060fffde56b58b38103dc021d7",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "7ffb046c8fa1b6c086d40b8c75dcc13e7cfd44aa26ff79180081cd8bcc91b371"
+        },
+        {
+          "mode": "-O",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "7ffb046c8fa1b6c086d40b8c75dcc13e7cfd44aa26ff79180081cd8bcc91b371"
+        },
+        {
+          "mode": "-OO",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "7ffb046c8fa1b6c086d40b8c75dcc13e7cfd44aa26ff79180081cd8bcc91b371"
+        },
+        {
+          "mode": "env-1",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "7ffb046c8fa1b6c086d40b8c75dcc13e7cfd44aa26ff79180081cd8bcc91b371"
+        },
+        {
+          "mode": "env-2",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "7ffb046c8fa1b6c086d40b8c75dcc13e7cfd44aa26ff79180081cd8bcc91b371"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_complete_calendar_independent.py",
+      "sha256": "7e90f4fa75307d5d5acae5d2fdc37a372e9032890cf359f3b1cff07280a7fd60",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "f1f7e75d071a17a49147c4e7c56e4e522664ad3b5d582b540c85aecc764e0968"
+        },
+        {
+          "mode": "-O",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "f1f7e75d071a17a49147c4e7c56e4e522664ad3b5d582b540c85aecc764e0968"
+        },
+        {
+          "mode": "-OO",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "f1f7e75d071a17a49147c4e7c56e4e522664ad3b5d582b540c85aecc764e0968"
+        },
+        {
+          "mode": "env-1",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "f1f7e75d071a17a49147c4e7c56e4e522664ad3b5d582b540c85aecc764e0968"
+        },
+        {
+          "mode": "env-2",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "f1f7e75d071a17a49147c4e7c56e4e522664ad3b5d582b540c85aecc764e0968"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_independent_9_tier_native_occupation.py",
+      "sha256": "08989ad0adfd66896e7f41aa188affc05c97e2aaeb84115b0388f7a3f8c8957c",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "ac4031f4ffb0129626a080469616dcdd2bdf8690863ea066d9f22ce779d171e6"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_independent_complete_clean_spectrum_intertwining.py",
+      "sha256": "d5d8933129b60a568ce0de5c59e0ca769a9933cebc3a94b6185e3deddd241abc",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "ff756339d6df763a0cb8d251b1d0f62e8c28c6bc1ba08229f32a2892688228b7"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_independent_finite_weyl_conic_escape.py",
+      "sha256": "12a6b24606c1e8b3d9d3999ba119a3c7f24d6e3f6897e708a64ff33335951aa4",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "5fbc63081c8aeb17c4ad3175aba1ff92d549c7c3f1aad8510e22af08499dc37a"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_native_full_pin_action_islands.py",
+      "sha256": "bb61f4b722f0e6adbf9229a7555e68dbf0347a3f40cf02a93207898e9d5c02bb",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "6232f1d454d536dedb0557c3d7723e735e621dabe052d43393e6971abbf94f43"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_native_full_pin_polynomial_calendars.py",
+      "sha256": "da0c22b51d05d1e2de6e7bbccff0903eb1a4430236ae75f962ad71f610c845f9",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "99f85eb5aed9269db3c74147a8f7d6e232e0af375111efe29ceb9d48930f9c1b"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_native_polynomial_force_floor_standalone.py",
+      "sha256": "3be842cf7431d21109f807e21e10e4a41efda1f4ad636ad1c5ed1d6dbaacb213",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "fb5b7008a3d2ca56b7ed5643bfac89835078427ce8c453acd2efa5c7eb190226"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_native_raw_ward_and_zero_force_independent_paths.py",
+      "sha256": "da5b1816dc74919bdcef49da796c2eea709dfcde8e5ca44fbbfa3664090cb81a",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "78f3d17c93bacf46af08700b01a23bde9616d81579f6aec0d6db40f3f6837e29"
+        },
+        {
+          "mode": "-O",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "-OO",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-1",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "mode": "env-2",
+          "exit": 1,
+          "status": "EARLY_REFUSAL",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_stationary_defect_islands_independent.py",
+      "sha256": "4e785ee6a4b58bdd9b32293ced5d1ce64e0c0141812ac27cc1957b4e1b47731e",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "c89b1b0471513bf29b25d82fac276f0d8195e085d57d506f86c2441f4596c107"
+        },
+        {
+          "mode": "-O",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "c89b1b0471513bf29b25d82fac276f0d8195e085d57d506f86c2441f4596c107"
+        },
+        {
+          "mode": "-OO",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "c89b1b0471513bf29b25d82fac276f0d8195e085d57d506f86c2441f4596c107"
+        },
+        {
+          "mode": "env-1",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "c89b1b0471513bf29b25d82fac276f0d8195e085d57d506f86c2441f4596c107"
+        },
+        {
+          "mode": "env-2",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "c89b1b0471513bf29b25d82fac276f0d8195e085d57d506f86c2441f4596c107"
+        }
+      ]
+    },
+    {
+      "path": "computations/verification/verify_zero_fibre_and_force_clt_independent.py",
+      "sha256": "5cd9105002d53b7df13e29b2d56e829f26b46ebaf876a09c376491c19ed5a2a0",
+      "checked_sibling_module_sha256": {},
+      "cases": [
+        {
+          "mode": "normal",
+          "exit": 0,
+          "status": "PASS",
+          "stdout_sha256": "0d17ae4908dc44365d26986d244ca05fc0c3ee597cc21723e1d8ebf74c70257a"
+        },
+        {
+          "mode": "-O",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "0d17ae4908dc44365d26986d244ca05fc0c3ee597cc21723e1d8ebf74c70257a"
+        },
+        {
+          "mode": "-OO",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "0d17ae4908dc44365d26986d244ca05fc0c3ee597cc21723e1d8ebf74c70257a"
+        },
+        {
+          "mode": "env-1",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "0d17ae4908dc44365d26986d244ca05fc0c3ee597cc21723e1d8ebf74c70257a"
+        },
+        {
+          "mode": "env-2",
+          "exit": 0,
+          "status": "EXPLICIT_CHECKS_PASS",
+          "stdout_sha256": "0d17ae4908dc44365d26986d244ca05fc0c3ee597cc21723e1d8ebf74c70257a"
+        }
+      ]
+    },
+    {
+      "path": "formalization/Bgs/NativeCleanForceSpectralEquivalenceFinite.lean",
+      "sha256": "7ec4b0c99cebb13f3c42e0c897a1b9aff9497d797ba6588f1e228367185cffd4",
+      "checked_sibling_module_sha256": {},
+      "kernel": "PASS",
+      "version": "4.33.1"
+    },
+    {
+      "path": "formalization/Bgs/NativeFullPinStationaryIslandsFinite.lean",
+      "sha256": "7725e4b8e0952229edfca5ffe94b9bace89ecd50be969280c4c2457f4bb32c45",
+      "checked_sibling_module_sha256": {},
+      "kernel": "PASS",
+      "version": "4.33.1"
+    },
+    {
+      "path": "formalization/Bgs/NativePolynomialForceCalendarFinite.lean",
+      "sha256": "d5f340b202792db5c0a216dad5da395f78a8bddf5459108fca638161448afcea",
+      "checked_sibling_module_sha256": {},
+      "kernel": "PASS",
+      "version": "4.33.1"
+    },
+    {
+      "path": "formalization/Bgs/NativePolynomialForceFloorConicFinite.lean",
+      "sha256": "75c5026d7848f2f515df2a3f7e566b314532c9518c81958b88fe6b22414cc136",
+      "checked_sibling_module_sha256": {},
+      "kernel": "PASS",
+      "version": "4.33.1"
+    },
+    {
+      "path": "formalization/Bgs/NativeZeroForcePositionFinite.lean",
+      "sha256": "ffeef3b662c5cd47998d89638ae7c82ba75dec6d0cfdf788751ff476f8b26545",
+      "checked_sibling_module_sha256": {},
+      "kernel": "PASS",
+      "version": "4.33.1"
+    }
+  ],
+  "scope": "Selected local gate only, no complete scientific proof or hosted merge clearance inferred."
+}

@@ -1,0 +1,622 @@
+{
+  "schema": "scoped-proof-specific-gates-v1",
+  "boundary": "Only the explicitly named finite kernels are formalized. Full analytic texts and logically independent reviews are separate. A script covering more than one proof is not counted twice as a distinct source.",
+  "sources": {
+    "mathematics/fixed-map/native-syndetic-occupation-separated-primitive-phase-compensation.md": {
+      "claim": "BGS-TRACE-2089",
+      "source_sha256": "b07187312a8fb4eb96bb969e8493e68f0cf81b16bbad0bd364395a8643d8135f",
+      "author": "independent_frontier",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_syndetic_occupation_separated.py",
+          "sha256": "8e9ad8b8fee004787b1780274b44abe6448924f79c9f4ca0c93125df10bb2b62"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_native_local_swap_phase_finite.py",
+          "sha256": "5aa696dc6458b90ee087efe197e491843d5e840f44b2f040a8f8f28404f9a56b",
+          "reviewer": "primitive_force"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "primitive_force",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_syndetic_occupation_phase_compensation_review.md",
+          "sha256": "9032b9117c9f56d0bfafe7e545819d4c85e62f3dee54a916c6271e0718d889b0"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/SyndeticOccupationSeparatedFinite.lean",
+          "sha256": "0ba628a5b5e2113df82707d31a375721a4f467e7b9092208271889f02f1a214f"
+        }
+      ],
+      "internal_premise_notes": [
+        "BGS-TRACE-2083",
+        "BGS-FM-021",
+        "BGS-TRACE-473",
+        "BGS-TRACE-2064",
+        "BGS-TRACE-2066 (scope)"
+      ],
+      "boundary": "Physical signed microclasses on specified calendar (not all force fibres). Syndetic primitive, macro total, histogram gap m/logN; opposite exponential sectors and exponentially small selected union."
+    },
+    "mathematics/fixed-map/native-microscopic-halo-conditional-force-cancellation.md": {
+      "claim": "BGS-TRACE-2089",
+      "source_sha256": "c40d774bfd366474d096153a1418a61b4a874eb72820ffc58c1e00a07ef04c39",
+      "author": "independent_frontier",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_native_dilute_record_tv.py",
+          "sha256": "e7e78d2bc3134c9adc2e12c324855457daa5ca9576f70882f92f8421ea881a74"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_independent_dilute_records_and_cusps.py",
+          "sha256": "db80ec4ebbfaf436a8e0c2bd9e6f0f16c0a9666953a0fa1b7d1238f55bc5537b",
+          "reviewer": "primitive_force"
+        },
+        {
+          "path": "computations/verification/verify_halo_full_record_independent.py",
+          "sha256": "d98ef2831af3a3e33a9b1a40c68b19adc8e9acc9916f2a8a66e088448e8ed4db",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "spectral_breakthrough",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/halo_conditional_force_independent_audit.md",
+          "sha256": "8a12a8b6d460adbc9432919b5239f5951b16dc368ef2e5dd7c1af982cea28f72"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/HaloRecordCompensationFinite.lean",
+          "sha256": "e818e03e476a24325d982ea72ca18e5c93e3411eb7407e816b8961583b4264a2"
+        }
+      ],
+      "internal_premise_notes": [
+        "same claim: b0718731",
+        "BGS-FM-021",
+        "BGS-TRACE-473",
+        "BGS-TRACE-2083 (via b0718731)"
+      ],
+      "boundary": "General relative halo cancellation on revealed records; absolute TV for specified compulsory-exchange family. Full force & histogram difference, not both absolute histograms, readable; selected-family not complete force fibres.",
+      "independent_scope_notes": "Primitive finite replay checks related conditional records; the distinct spectral halo proof-specific replay directly checks Eqs. (1), (3), (4) and is bound separately."
+    },
+    "mathematics/fixed-map/native-full-dilute-discrepancy-record-total-variation.md": {
+      "claim": "BGS-TRACE-2090",
+      "source_sha256": "d9230422b83c4e82f144a7c681350e5066ca046f1bcd05326154daba8bc45a73",
+      "author": "independent_frontier",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_native_dilute_record_tv.py",
+          "sha256": "e7e78d2bc3134c9adc2e12c324855457daa5ca9576f70882f92f8421ea881a74"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_independent_dilute_records_and_cusps.py",
+          "sha256": "db80ec4ebbfaf436a8e0c2bd9e6f0f16c0a9666953a0fa1b7d1238f55bc5537b",
+          "reviewer": "primitive_force"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "primitive_force",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_complete_dilute_record_audit.md",
+          "sha256": "dc4ecbfb1a912d5f748cd903fa1dd23e3cf4028746f24ff62712a0576fd4c7bc"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/DiluteRecordTVFinite.lean",
+          "sha256": "3fe1bc0b6d83b2c898499cadff7066d95efe8d9a8d64f57ae82f4ee5a5b23184"
+        }
+      ],
+      "internal_premise_notes": [
+        "BGS-FM-021",
+        "BGS-TRACE-473",
+        "BGS-TRACE-2057",
+        "BGS-TRACE-2064",
+        "BGS-TRACE-2066 (scope)"
+      ],
+      "boundary": "All sparse mismatch sets (small fixed linear density and O(m/logN) short contacts) in native position basis, complete d/force/occupancy difference and ≥1−η raw position labels retained."
+    },
+    "mathematics/fixed-map/native-moving-offset-library-dilute-force-TV.md": {
+      "claim": "BGS-TRACE-2090",
+      "source_sha256": "a2c82aa8bfed492845406cc8c4a117a2f45a4e760511afa560cfd385b3778e54",
+      "author": "independent_frontier",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_moving_offset_library_fibres.py",
+          "sha256": "c92ffb38ba953e07049f1d68dc968a88223c2cde4dc672ff244d7a4a739bcc83"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_independent_moving_tubes_and_saturation.py",
+          "sha256": "de135eb9db334b29df498a95034f0b8f2ca5ffbd0e1c4c6a2007eaac55d35b27",
+          "reviewer": "primitive_force"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "primitive_force",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_moving_tubes_and_full_fibre_saturation.md",
+          "sha256": "6e1ea7cbdd6490031f580ea81c602494c70a0f9f1f9ca716fb5bce0a6dd7100c"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/MovingOffsetKernelSaturationFinite.lean",
+          "sha256": "0632fcddda34c45a4da2dce7438bed866516a8c28444b09ca0b0c4152a994696"
+        }
+      ],
+      "internal_premise_notes": [
+        "same claim: d9230422",
+        "BGS-TRACE-2053",
+        "BGS-TRACE-557",
+        "BGS-TRACE-2057",
+        "BGS-TRACE-2064"
+      ],
+      "boundary": "Any deterministic changing offset template including arbitrary zero pattern. Entire offset and force, most raw positions, but not generally full histogram difference on moving nonzero background."
+    },
+    "mathematics/fixed-map/native-complete-force-fibres-dilute-library-saturation.md": {
+      "claim": "BGS-TRACE-2090",
+      "source_sha256": "66653055f066699850fbc6a0383ad2a93640463694a0f63a2344496060c57e03",
+      "author": "independent_frontier",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_moving_offset_library_fibres.py",
+          "sha256": "c92ffb38ba953e07049f1d68dc968a88223c2cde4dc672ff244d7a4a739bcc83"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_independent_moving_tubes_and_saturation.py",
+          "sha256": "de135eb9db334b29df498a95034f0b8f2ca5ffbd0e1c4c6a2007eaac55d35b27",
+          "reviewer": "primitive_force"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "primitive_force",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_moving_tubes_and_full_fibre_saturation.md",
+          "sha256": "6e1ea7cbdd6490031f580ea81c602494c70a0f9f1f9ca716fb5bce0a6dd7100c"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/MovingOffsetKernelSaturationFinite.lean",
+          "sha256": "0632fcddda34c45a4da2dce7438bed866516a8c28444b09ca0b0c4152a994696"
+        }
+      ],
+      "internal_premise_notes": [
+        "same claim: a2c82aa8",
+        "BGS-TRACE-2064",
+        "BGS-TRACE-2066 (scope)"
+      ],
+      "boundary": "All COMPLETE force fibres in L(library+allowed errors) after saturating by ker L; exp(-cm) unnormalized ℓ¹. Explicit exp(Ω(m logN)) all-date macro-nonzero clean primitive region. Not unrestricted residual/BGS."
+    },
+    "mathematics/fixed-map/native_all_divisor_discarded_primitive_rotation_partition.md": {
+      "claim": "BGS-TRACE-2091",
+      "source_sha256": "54a4796cf77bb81aff6e15b7d6f1f85fae2915386da09d102a846e91da92acbf",
+      "author": "primitive_force",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_native_discarded_rotation_partition_finite.py",
+          "sha256": "5a74b1ae7294cff6d911ff930636622c16d0931baa7ce324cab3440389c2b479"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_discarded_rotation_partition_independent.py",
+          "sha256": "ddf462370c3f0ff5cb8b06176c58c9cf95219da35bc470619039ecae6436f169",
+          "reviewer": "coherent_gap"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "coherent_gap",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_discarded_rotation_partition_audit.md",
+          "sha256": "23deadfdb4c3c62f4fea2d2b55f7e28b96d7b8a21ecff5eac0817fd6da2b05fc"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/NativeDiscardedRotationPartitionFinite.lean",
+          "sha256": "9605cd2f7adfd1be15d97912caac80c6908569e9db2fe225aede4e2b31347a0b"
+        }
+      ],
+      "internal_premise_notes": [
+        "FM021",
+        "TRACE473",
+        "TRACE2064",
+        "TRACE2066",
+        "TRACE2080"
+      ],
+      "boundary": "Exact all-divisor partition of signed discarded rotation profiles on its native tower; positive Plancherel energy only a comparison."
+    },
+    "mathematics/fixed-map/native_negative_force_hit_process_and_microscopic_rotation_intensity.md": {
+      "claim": "BGS-TRACE-2091",
+      "source_sha256": "c69162ae4ece6430d582fedc8aa45ae15ca834787cb63bed4d2c822dee5ace29",
+      "author": "primitive_force",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_native_negative_force_hits_finite.py",
+          "sha256": "ac500b3a8c8cd64f65ff8ddadc4473d857d0e1d7fa5078db337a703531293040"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_negative_force_hit_independent.py",
+          "sha256": "ffd188d799b7ce6e2b6a97f27502d2af73c42807d7cf246d8e1de0807cf82ea8",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "independent_frontier",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/review-negative-force-hit-process.md",
+          "sha256": "0fff126c93f1faa91a1e9698301a03f8ac2656c74a9d930b5b141a28166e6166"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/NativeNegativeForceHitProcessFinite.lean",
+          "sha256": "40533d16d969ffc5e0d045f3ecf962adbca524442fa52b748039f389535f8c64"
+        }
+      ],
+      "internal_premise_notes": [
+        "FM021",
+        "TRACE473",
+        "TRACE476",
+        "TRACE2066",
+        "same row partition"
+      ],
+      "boundary": "Strictly signed native nonrotation discarded submeasure on far microscopic force marks, not the clean residual, not the unrestricted atom law. Entire specified profiles require the stated logarithmic defect condition."
+    },
+    "mathematics/fixed-map/literal_native_binary_slope_return_against_sine.md": {
+      "claim": "BGS-TRACE-2092",
+      "source_sha256": "b7abb1bd37ad6b7503ae69947fe51f6de35a7e4cff2537179e04f33b2efc50a1",
+      "author": "inverse_native",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_literal_native_binary_slope_return.py",
+          "sha256": "0bb92350777c5317faf6ac93f2ce174b3ac83804ecfdbee7e0840c7ecfe2ba1f"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_finite_native_binary_slope_independent.py",
+          "sha256": "e8677de6e4be5132a38ca0bf5069a838f549871ee013c24617045135b6b69b7f",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "independent_frontier",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/review-finite-native-binary-slope-sine.md",
+          "sha256": "198add0e149536191ee09bebebe85fb805c977c0d6fc2d76ad8dbb107974dfba"
+        },
+        {
+          "reviewer": "spectral_breakthrough",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/literal_native_binary_slope_independent_audit.md",
+          "sha256": "6494eca594c54b85ca1deadc78099fa8f6f56a004ef1565fa205178a2c51c237"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/LiteralNativeColorReturnFinite.lean",
+          "sha256": "88d3c5def43486b237ad25ab4ab4484e37ff164046ee0fa0cd859957b03dabd3"
+        }
+      ],
+      "internal_premise_notes": [
+        "TRACE807",
+        "TRACE2087",
+        "TRACE2088"
+      ],
+      "boundary": "Actual bounded two-point cut on the indicated finite prime-power dimensions, for 5≤n≤31. Not an asymptotic separation."
+    },
+    "mathematics/fixed-map/literal_native_cayley_spectral_flow_transport_through32.md": {
+      "claim": "BGS-TRACE-2092",
+      "source_sha256": "5b16fc5072e89848d19b748421dd0f5ef13a6804f7d3c65bef7412cbb48bcf73",
+      "author": "inverse_native",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_native_cayley_signed_transport.py",
+          "sha256": "0895b78a6aeb18e90cae34020eefd8906ca8a921f5b47e20240ae6b8df9bcadf"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_cayley_spectral_flow_transport_independent.py",
+          "sha256": "956fa862cbac6ad2d739c4db154fda4a0603968a32777dea6bae9b7e177b284d",
+          "reviewer": "independent_frontier"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "independent_frontier",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/review-native-signed-cayley-flow-transport.md",
+          "sha256": "62b51bfc373c8c62dfe004813543721d375cde8e78b4b1c555eb0938a4b68c0b"
+        },
+        {
+          "reviewer": "spectral_breakthrough",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/native_cayley_spectral_flow_independent_audit.md",
+          "sha256": "8721af792b2720109e148645c881dc01da8c4159bfa93290d344069270620b02"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/CayleySignedTransportFinite.lean",
+          "sha256": "f8bc7821a462b45d49b60117d2193110d4d554093284f21281d924fb8dd390b7"
+        }
+      ],
+      "internal_premise_notes": [
+        "TRACE807",
+        "same row finite-slope return"
+      ],
+      "boundary": "Finite n=32 native W1<.043 and p_N(H)>.413, distinct from the stronger color figures for 5≤n≤31 (separate transport bound covers 1≤n≤31). No extension through n=33 or to infinity."
+    },
+    "mathematics/fixed-map/computable_sine_color_intersection_fredholm_targets.md": {
+      "claim": "BGS-TRACE-2093",
+      "source_sha256": "62786d6e35c21bad8489101b3ea0fa83a46205083f83901447f26347d42fd9d0",
+      "author": "inverse_native",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_sine_color_fredholm_calibration.py",
+          "sha256": "7a1e764ee1e7a83cfd712ae01b98d61a6da240f73a309fad349195cecc48de35"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_sine_bit_fredholm_independent.py",
+          "sha256": "45ec4fa0f47f03dc93532ceb894fe723ce3e1ee674c00ef961fa3bb1e014ed56",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "spectral_breakthrough",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/sine_color_fredholm_independent_audit.md",
+          "sha256": "4891a088dec9d52df708f9de171b622ec79746e805d0a55ee00ff40cc3f93973"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/SineColorFredholmCalibrationFinite.lean",
+          "sha256": "3aa2dffe9a8e77716f3278310369c4d23ae7a02b5efe51db1f8329da1137a2a5"
+        }
+      ],
+      "internal_premise_notes": [
+        "one-bit slope tomography 980ac015",
+        "intrinsic peak field ab98dcc0",
+        "defining sine-kernel point correlations"
+      ],
+      "boundary": "Rational-offset hierarchy necessary and sufficient for weak sine; explicit R^(-2/3) error only for the sine reference, not a native convergence rate."
+    },
+    "mathematics/fixed-map/native_peak_curvature_bulk_balance_and_sharpness.md": {
+      "claim": "BGS-TRACE-2094",
+      "source_sha256": "90ff467b0d8c00d5e0f5cb8e599b30ada20ae9fbe239a3c306e11fa7b8903841",
+      "author": "inverse_native",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_native_peak_curvature_bulk.py",
+          "sha256": "0aba6db58fb24f1c613dbfb77f1d5e4a9da582764f69862b25c364434c9b87da"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_clark_companions_independent.py",
+          "sha256": "aeb23ec80ec4eac92f605e1dd5e98b167582fa9f20e416e1566ef0ab712db8ab",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "spectral_breakthrough",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/ordinary_clark_companions_independent_audit.md",
+          "sha256": "f0910f2808907111bcc8f0ad6cffeeeda40446985658c55a71d23ec8a333d5fb"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/ClarkBulkAndVolumeFinite.lean",
+          "sha256": "8cd228313255f52165a1b6f9da9da0d3678765807d3d66e60bd625512cbe9702"
+        }
+      ],
+      "internal_premise_notes": [
+        "BGS-FM-008",
+        "BGS-TRACE-651 equation L1",
+        "ordinary peak curvature inverse 2076"
+      ],
+      "boundary": "Actual literal map, logarithmic prefix, macroscopic blocks; no microscopic limit, no empirical entropy constant.",
+      "precise_technical_rebinding": "evidence/research/neumann_20261228_frontier_wave_3/2094_assertion_guard_rebinding.json"
+    },
+    "mathematics/fixed-map/ordinary_clark_transition_volume_and_clock_symbol.md": {
+      "claim": "BGS-TRACE-2094",
+      "source_sha256": "a7c586d0bdfbc437ff9652d2a48d612c09109ba981a28b49b929ccd15aee9839",
+      "author": "inverse_native",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_clark_transition_volume.py",
+          "sha256": "ef9409cfceaafbdf4eb847e5d2a9af924f03b0b46c367ac6aa78a966caac2324"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_clark_companions_independent.py",
+          "sha256": "aeb23ec80ec4eac92f605e1dd5e98b167582fa9f20e416e1566ef0ab712db8ab",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "spectral_breakthrough",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/ordinary_clark_companions_independent_audit.md",
+          "sha256": "f0910f2808907111bcc8f0ad6cffeeeda40446985658c55a71d23ec8a333d5fb"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/ClarkBulkAndVolumeFinite.lean",
+          "sha256": "8cd228313255f52165a1b6f9da9da0d3678765807d3d66e60bd625512cbe9702"
+        }
+      ],
+      "internal_premise_notes": [
+        "ordinary two-boundary inverse 2076"
+      ],
+      "boundary": "Arbitrary finite cyclic simple unitary, ordinary weights and fixed known phase; tilted iid-angle comparator, not a native random law.",
+      "precise_technical_rebinding": "evidence/research/neumann_20261228_frontier_wave_3/2094_assertion_guard_rebinding.json"
+    },
+    "mathematics/fixed-map/nyquist_inverse_cost_crowding_and_clock_stability.md": {
+      "claim": "BGS-TRACE-2095",
+      "source_sha256": "e33f9a5987847c406382b85c26fedc48864afe543e8a0220aee5709dcc735f13",
+      "author": "spectral_breakthrough",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_operational_excess_and_nyquist_stability.py",
+          "sha256": "acadd1ce5b1887c6e76d1e348114e3389ffcbb13bc64e61396a9936c94f82418"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_nyquist_occupancy_inverse_audit.py",
+          "sha256": "d49a9ed6059ec8e8bfb4478d5a336feed26f777b913f5ce2f8188d7e1cf26620",
+          "reviewer": "inverse_native"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "inverse_native",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/nyquist_inverse_cost_crowding_independent_audit.md",
+          "sha256": "7127fdf1122575c5ad6e9f71e6b49d2b30461f1ccfbfb2b781e75da8bdbe64e1"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/NyquistInverseCostFinite.lean",
+          "sha256": "771eda976a3965d60770642db453d1ece04d7fc7544ef3f2644c6749a35a1e82"
+        }
+      ],
+      "internal_premise_notes": [
+        "critical_clock_nonisolation_and_secular_energy.md, Eq. (A): exact finite normalization of interpolation cost and Gram inverse."
+      ],
+      "boundary": "No fixed-native bound on this cost, no assertion about arbitrary discontinuous factorial statistics (only continuous compactly supported tests or continuity sets)."
+    },
+    "mathematics/fixed-map/native_heisenberg_all_date_moving_line_poisson.md": {
+      "claim": "BGS-TRACE-2096",
+      "source_sha256": "f1eb69111b5da83f4a8b973a7e5a513ab77d943d9738028ba3937e4f4ad6d3d6",
+      "author": "coherent_gap",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_native_heisenberg_moving_line_poisson.py",
+          "sha256": "3bc7f329f1c3cf11239e0e6167adb82c3d7c4135e70794900f5f5d0705d7e7f2"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_polynomial_slope_poisson_independent.py",
+          "sha256": "426fbd8377dc89f6588fbb3055bc32021c03d2801afc832d075e7b82e8be20ce",
+          "reviewer": "spectral_breakthrough"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "spectral_breakthrough",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/moving_line_poisson_independent_audit.md",
+          "sha256": "fa95353f07f8faa642ddd0274bab246e9ca180b2da4ac2afe285648e920d580d"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/NativeMovingLinePoissonFinite.lean",
+          "sha256": "8909a1f71e687b3202ea8e19df60764907d5438e4ec95c3e55765f985c102352"
+        }
+      ],
+      "internal_premise_notes": [
+        "TRACE2049",
+        "TRACE2057",
+        "TRACE1287"
+      ],
+      "boundary": "Complete positive degree-one closed complementary Weyl histories at all Heisenberg dates and finitely many moving line directions, not original eigenvalue process."
+    },
+    "mathematics/fixed-map/native_all_fixed_degree_heisenberg_moving_line_poisson.md": {
+      "claim": "BGS-TRACE-2096",
+      "source_sha256": "a84765bb8b375b43e2860da6c91e44c8139631ff52571f59ce2bf7892b49c45d",
+      "author": "coherent_gap",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_native_all_degree_heisenberg_moving_line_poisson.py",
+          "sha256": "199c7e205321861b26bbe7b363f0cabdd5079d1d62d740cd1975f4244cedd990"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_independent_all_degree_poisson.py",
+          "sha256": "d23f31fdd40a94c769cb431278f202ce0a5deb46a840d4a7c6f9ce1518c9a971",
+          "reviewer": "primitive_force"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "primitive_force",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_all_degree_poisson_audit.md",
+          "sha256": "c807eea24258d1e2c883f8a99f6b708f6a603007ea8d8769a83fe52a586d0567"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/NativeAllDegreeMovingLinePoissonFinite.lean",
+          "sha256": "ef33e570e9d576188c6e9fe1f6c2bd9ed1d68800e45f779775e4e9703c42e74e"
+        }
+      ],
+      "internal_premise_notes": [
+        "TRACE2049",
+        "TRACE2057",
+        "same row degree-one premise"
+      ],
+      "boundary": "Each fixed tensor degree and finite menu; actual positive matrix-Kraus trace, not a Markov scalar nor an unmarked eigenangle statistic."
+    },
+    "mathematics/fixed-map/native_polynomial_slope_space_time_poisson.md": {
+      "claim": "BGS-TRACE-2096",
+      "source_sha256": "9e15258aa5b347de3886a029e3683f276003ff4d452335e8b6875257135d5b03",
+      "author": "spectral_breakthrough",
+      "author_verifiers": [
+        {
+          "path": "computations/verification/verify_polynomial_slope_poisson_independent.py",
+          "sha256": "426fbd8377dc89f6588fbb3055bc32021c03d2801afc832d075e7b82e8be20ce"
+        }
+      ],
+      "independent_verifiers": [
+        {
+          "path": "computations/verification/verify_independent_polynomial_slope_space_time_poisson_standalone.py",
+          "sha256": "ba01c7546792cb0fe4bd9a9a995de2393b61af2955bfe925b9a198f897a66f25",
+          "reviewer": "coherent_gap"
+        }
+      ],
+      "logic_and_counterexample_receipts": [
+        {
+          "reviewer": "coherent_gap",
+          "path": "evidence/research/neumann_20261228_frontier_wave_3/independent_polynomial_slope_space_time_poisson_audit.md",
+          "sha256": "f15c0d519f39fe7d532da35bcf4897620ce05c0a0cf8a36230129d3a65021fdd"
+        }
+      ],
+      "scoped_lean": [
+        {
+          "path": "formalization/Bgs/PolynomialSlopePoissonFinite.lean",
+          "sha256": "0265467c61cbd360abe9ae6e9b799396cf79ee7223937c20dc0f6c6e3809a215"
+        }
+      ],
+      "internal_premise_notes": [
+        "coherent/native_heisenberg_all_date_moving_line_poisson.md (SHA f1eb69111b5da83f4a8b973a7e5a513ab77d943d9738028ba3937e4f4ad6d3d6): actual rank-one closed Markov loop, cyclic guard cut, fixed-lag transport and physical kick nondegeneracy.",
+        "TRACE1287 §§3,5 actual symbol/Egorov and smooth kick/actual fixed-mode indicator (TRACE1177 native rail coefficients as antecedent).",
+        "TRACE2049 §1 actual canonical physical difference coordinate, Weyl reset kernel and N-uniform singular gap on constants complement."
+      ],
+      "boundary": "Positive complete squared resolved traceless-Weyl histories only, not unmarked native eigenphases, freely powered trace, full signed BGS asymptotics or general nonprimitive cosets."
+    }
+  }
+}

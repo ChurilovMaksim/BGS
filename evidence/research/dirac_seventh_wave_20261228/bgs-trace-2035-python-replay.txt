@@ -1,0 +1,11 @@
+Command: python -B computations/verification/verify_native_short_clock_phase_krylov.py
+Source SHA256: c82d69dcafc0fade1e477fcf7df46b8739c72987a1404ce76480f34132d4bd73
+Python: 3.12.16
+Exit: 0
+PASS 612 exact Gaussian-integer block entries and 24 characteristic-pencil tests, including nonreal and repeated eigenvalues.
+PASS 29 exact compact-filter Fourier coefficient bounds; 3 clustered noisy spectra; max matched errors: [2.6645352591003757e-15, 3.241119941876923e-10, 5.983370366808086e-07]
+PASS identical-state rank collapse and conjugacy/physical-eigenbasis negative controls; no BGS evaluation.
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

@@ -1,0 +1,107 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2080",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_force_plancherel_dual_bias_and_window_law.md": "fd5b4cc11355be17011d828e50554deac8bc7312917fbc4692df5db175c65bfb"
+  },
+  "replays": [
+    {
+      "id": "2080",
+      "source": "computations/verification/verify_native_force_bias_and_window_finite.py",
+      "sha256": "2713724966faa7716adf6a9c0db292d2b43c4442b8484b2d80eba2c3f42053e1",
+      "local_module_sha256": {
+        "computations/verification/verify_native_cyclic_force_codes_finite.py": "6d7fb9627e925faa6c8db4b572e7ec66f60e6f71f3095ca9433b0610c89b755c"
+      },
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "4e39da7d10b9995220677889eeb24a185f370f2d3aa706297715105e88b34126",
+          "output_bytes": 757
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.56,
+      "stdout": "{\"checks\": {\"actual_intercept_dephases_cross_probe_matching\": 323, \"actual_two_distinct_covariances_all_gauges\": 351, \"all_true_common_mark_annihilator_terms\": 36, \"cyclic_two_step_disjoint_packing\": 16376, \"exact_attainable_dual_weight_enumerator\": 65, \"offdiagonal_intercept_seam_order\": 177, \"positive_primitive_union_totient_count\": 6578, \"reject_even_modulus_window_claim\": 1, \"reject_missing_mark_reversal\": 3, \"reject_unrestricted_common_mark_replacement\": 1, \"sum_force_image_and_dual_bijection\": 520, \"traceless_swap_overlap_exact_nonprimitive_marks\": 39, \"true_contiguous_force_window_hamming_lower\": 24000, \"true_repeated_hamming_factor\": 6040}, \"scope\": \"exact finite tests/synthetic unitaries, not a native asymptotic proof\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "id": "2080",
+      "source": "computations/verification/verify_force_plancherel_bias_independent.py",
+      "sha256": "d8f876337a69571fe1dbeeed487fbb5277379793b86af164297df2807fc42e72",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "d85e49ce7b69f172a7e11f845928e48b03fc6304cc1fa043dace780662ee1a5d",
+          "output_bytes": 421
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.98,
+      "stdout": "{\n  \"boundary\": \"Synthetic small-dimensional numerical trace-identity tests and exact discrete enumerations. No numerical proof of a native asymptotic gap.\",\n  \"checks\": {\n    \"full_folded_identities\": 3409,\n    \"integer_enumerators\": 36,\n    \"kernel_inside_common_marks\": 38,\n    \"native_trace_word_shape\": 935,\n    \"nonzero_recurrences\": 8,\n    \"traceless_swap\": 11,\n    \"two_gauge_ward\": 124\n  },\n  \"status\": \"PASS\"\n}\n"
+    },
+    {
+      "id": "2080",
+      "source": "formalization/Bgs/NativeForcePlancherelBiasFinite.lean",
+      "sha256": "473e03642dadd2df9ae4f3c26db7a1b280486af701ca0468808c99d2c72a6c17",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 0.86,
+      "finite_scope": "Standalone with warning-as-error under the pinned compiler; not a formalization of the entire analytic result."
+    }
+  ]
+}

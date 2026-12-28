@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1817 registered claims; latest TRACE: BGS-TRACE-1880.**
-Proved at stated scope: 1746; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**2046 registered claims; latest TRACE: BGS-TRACE-2109.**
+Proved at stated scope: 1975; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
-| [BGS-TRACE-1880](mathematics/fixed-map/information_rigidity.md) | Random-origin information rigidity and sharp finite-spectrum coding horizon | proved |
-| [BGS-TRACE-1879](mathematics/fixed-map/actual_w6_factorial_lattice.md) | Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover | proved |
-| [BGS-TRACE-1878](mathematics/fixed-map/native_product_continuous_centralizer_and_mixed_graph_exclusion.md) | Native continuous product factors, nonlinear graph exclusion and entropy smoothing | proved |
-| [BGS-TRACE-1877](mathematics/fixed-map/rank_one_pin.md) | Rank-one phase de-annealing, exact exterior floor count and pin transfer | proved |
-| [BGS-TRACE-1876](mathematics/fixed-map/folded_support_rank_entropy.md) | Folded hyperbolic support–rank entropy and actual geometric incidence | proved |
-| [BGS-TRACE-1872](mathematics/fixed-map/native_whole_geometric_primitive_pair_cluster_excision.md) | Whole geometric primitive pair excision via alignment quotient entropy | proved |
-| [BGS-TRACE-1871](mathematics/fixed-map/native_clean_twenty_three_exact_symbol_dyadic_contraction.md) | Actual native p23 clean Weyl contraction via exact symbol moments | proved |
-| [BGS-TRACE-1870](mathematics/fixed-map/native_topological_entropy_clustered_winding_cancellation.md) | Sharp topological entropy of centered carry intervals and signed physical cancellation | proved |
-| [BGS-TRACE-1869](mathematics/fixed-map/native_regularized_clark_mean_transfer.md) | Dimension-free regularized Clark mean and exact physical Krylov transfer | proved |
-| [BGS-TRACE-1868](mathematics/fixed-map/literal-primitive-log-and-clark-transfer.md) | Literal primitive-ground one-copy Planck logarithm and matched L²/L⁴ sectors | proved |
-| [BGS-TRACE-1867](mathematics/fixed-map/literal-counting-staircase-transport.md) | Counting-staircase equivalence for native bare-hierarchy growing matching and Planck log | proved |
-| [BGS-TRACE-1866](mathematics/fixed-map/native_bandlimited_winding_highpass.md) | Bandlimited winding highpass across a positive density clock | verification-pending |
-| [BGS-TRACE-1865](mathematics/fixed-map/winding_variance_critical_harmonic_interpolation.md) | Exact centered spectral winding variance and sharp critical harmonic interpolation | proved |
-| [BGS-TRACE-1864](mathematics/fixed-map/matched_wasserstein_critical_prefix_transport.md) | Sharp critical harmonic matched transport and finite native n=33 cap | proved |
-| [BGS-TRACE-1863](mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md) | Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks | proved |
-| [BGS-TRACE-1862](mathematics/fixed-map/native_critical_sparse_carry_signed_entropy.md) | Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor | proved |
+| [BGS-TRACE-2109](mathematics/fixed-map/registration_trace_2109.md) | The zero-force native record reduces to the diagonal, with at most one unresolved offset per exact force | proved |
+| [BGS-TRACE-2108](mathematics/fixed-map/registration_trace_2108.md) | Adaptive polynomial force calendars with logarithmically many misses on complete native force fibres | proved |
+| [BGS-TRACE-2107](mathematics/fixed-map/registration_trace_2107.md) | A polynomial force floor for the unmarked native pin, strengthened through nine physical height levels | proved |
+| [BGS-TRACE-2106](mathematics/fixed-map/registration_trace_2106.md) | Full-pin stationary defect elimination and a genuine periodic-root action representation | proved |
+| [BGS-TRACE-2105](mathematics/fixed-map/registration_trace_2105.md) | The unmarked hard clean-force transfer retains the entire physical pair-gap spectrum | proved |
+| [BGS-TRACE-2104](mathematics/fixed-map/registration_trace_2104.md) | Physical common-mark Gaussian analytic fields, sparse gauge anchors and the classical parameter metric | proved |
+| [BGS-TRACE-2103](mathematics/fixed-map/registration_trace_2103.md) | Closed-gauge low-rank perturbations and the signed occupation-amplitude analytic field | proved |
+| [BGS-TRACE-2102](mathematics/fixed-map/registration_trace_2102.md) | Finite odd unweighted peak inversion and exact trace-packet ambiguity for comparison spectra | proved |
+| [BGS-TRACE-2101](mathematics/fixed-map/registration_trace_2101.md) | Description length, innovations and coherent deletion in all-proper-period force tubes | proved |
+| [BGS-TRACE-2100](mathematics/fixed-map/registration_trace_2100.md) | Conditional compensation on genuine clean primitive occupations and five microscopic force residues | proved |
+| [BGS-TRACE-2099](mathematics/fixed-map/registration_trace_2099.md) | Native high-force cancellation with one unread raw site and with all positions observed at logarithmic resolution | proved |
+| [BGS-TRACE-2098](mathematics/fixed-map/registration_trace_2098.md) | Strict spatial ordering of the literal signed force-hit intensity | proved |
+| [BGS-TRACE-2097](mathematics/fixed-map/registration_trace_2097.md) | Literal finite secular-color recurrence through level 33 and multi-lag color vectors | proved |
+| [BGS-TRACE-2096](mathematics/fixed-map/registration_trace_2096.md) | Native all-date moving-line Poisson laws: every fixed tensor degree, with a polynomial slope library at degree one | proved |
+| [BGS-TRACE-2095](mathematics/fixed-map/registration_trace_2095.md) | Nyquist inverse cost controls factorial crowding and quantitatively detects the clock | proved |
+| [BGS-TRACE-2094](mathematics/fixed-map/registration_trace_2094.md) | Native peak-curvature bulk balance, sharp logarithmic scale and ordinary Clark transition volume | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 

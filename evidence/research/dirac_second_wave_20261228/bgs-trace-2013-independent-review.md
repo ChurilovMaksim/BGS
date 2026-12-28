@@ -1,0 +1,5 @@
+# BGS-TRACE-2013 scoped independent mathematical review
+
+PASS independent. Exact fixed phase two-budget feasibility necessity from full displacement/forced successor zero; sufficiency by filling remainder and strict convex mixing with s g_j preserving s then weights compactness. Prefix pivot argument uses disjoint occupied pairs; crossing cost s, erase pivot and predecessor, all surviving full starts and distinct successors outside occupied support so C_L≤s and C_R≤1−s. Reflection swaps costs, no order reversal oversight. Finite strict counterexample to exact equality, bound ≤2 not asserted sharp. Minimax and pressure/Sine inherit TRACE2008; cyclic full support approximation trace-norm o(1) preserves weak limit (prior TRACE364), while even-multiplicity defects persist. Annealed contradiction rigorously positive-width phase arc, Lipschitz and spatial Jensen with ergodicity; not inference from one measure-zero bad phase. Adaptive comparator only.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.

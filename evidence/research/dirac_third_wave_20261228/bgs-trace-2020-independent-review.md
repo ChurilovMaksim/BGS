@@ -1,0 +1,5 @@
+# BGS-TRACE-2020 scoped independent mathematical review
+
+PASS independent. Exceptional XY≤tA, Q=A² gives Q/H²≥h²/t² and Q/(Hh)²≥t^-2 even anisotropic. Parabola congruence exact from reduced discriminant, wrap valid Q|T. Pair count O(H) difference and unique integer square difference, nonzero factorizations by divisor count and zero case O(H); O(h) base choices yields second edge moment. For h³≤H trivial, otherwise chunk ell=min(H,ceil(h sqrt H)); determinants O(H ell²)=O((Hh)²)=o(Q) give rational line. Root classes mod prime^ceil(a/2) including up to four at 2; leading coefficient≥1/2 along progression; quadratic band O(sqrt h), chunk total ≤N^delta(Hh)^1/4. R^6 bounded by Rmax^4 * E^2, sixth moment via Minkowski. Coarse grid cut P=B0^{3/17} gives B0^{9/34}, optimized high-order exponent algebra verified. Independent 41556 composite square collections and 93,076 paired determinants/3784 slope checks, exact new finite Python and pinned Lean PASS. All limits varying coupling only.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.

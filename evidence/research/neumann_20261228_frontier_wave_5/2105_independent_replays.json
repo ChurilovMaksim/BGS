@@ -1,0 +1,146 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2105",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_complete_clean_force_transfer_quantum_spectral_equivalence.md": "0499fd0837f0a418a1da945ac9b7522260938764051b22de122fccb8ae8c126d"
+  },
+  "replays": [
+    {
+      "id": "2105",
+      "source": "computations/verification/verify_clean_force_transfer_spectral_equivalence.py",
+      "sha256": "3c03a1b9f7c1a0fca96979d5cbf76c57efb2f8f7e7b7a57de664ebd572d2fdb9",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "9a1116ae2bf80606263dec99038179df0e5278a1f020e942f40f62063a0e43f9",
+          "output_bytes": 2210
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 1.42,
+      "stdout": "{\n  \"counterexamples\": [\n    \"Two permitted innovations can produce force exactly 8 centered units; narrower aperture is false.\",\n    \"Arbitrary starting memory fails the hard first mask, so L0 != JC even in true bare case.\",\n    \"Nonnormal nilpotent index-two roots can move as sqrt(error); no fast linear perturbation claim.\"\n  ],\n  \"exact_double_innovation_guards\": 142525,\n  \"integer_multi_edge_signed_lift\": [\n    {\n      \"multi_innovation_edges\": 1805,\n      \"n\": 19,\n      \"signed_int_random_probes\": 5,\n      \"wraps\": 8535\n    },\n    {\n      \"multi_innovation_edges\": 2645,\n      \"n\": 23,\n      \"signed_int_random_probes\": 5,\n      \"wraps\": 12535\n    },\n    {\n      \"multi_innovation_edges\": 3645,\n      \"n\": 27,\n      \"signed_int_random_probes\": 5,\n      \"wraps\": 17305\n    },\n    {\n      \"multi_innovation_edges\": 8405,\n      \"n\": 41,\n      \"signed_int_random_probes\": 5,\n      \"wraps\": 40025\n    },\n    {\n      \"multi_innovation_edges\": 12005,\n      \"n\": 49,\n      \"signed_int_random_probes\": 5,\n      \"wraps\": 57230\n    }\n  ],\n  \"result\": \"PASS\",\n  \"reviewed_source_sha256\": \"0499fd0837f0a418a1da945ac9b7522260938764051b22de122fccb8ae8c126d\",\n  \"scope\": \"Finite native/quasi-band checks only, no empirical claim about N beyond the literal asymptotic threshold.\",\n  \"true_signed_physical\": [\n    {\n      \"dimension\": [\n        9,\n        18\n      ],\n      \"literal_or_stress_tail\": \"2.46825e-80\",\n      \"n\": 3,\n      \"native_resolvent_and_split_tests\": 10,\n      \"raw_kept_pair_paths\": 768,\n      \"t\": \"1e-80\"\n    },\n    {\n      \"dimension\": [\n        25,\n        100\n      ],\n      \"literal_or_stress_tail\": \"4.04227e-80\",\n      \"n\": 5,\n      \"native_resolvent_and_split_tests\": 10,\n      \"raw_kept_pair_paths\": 780,\n      \"t\": \"1e-80\"\n    },\n    {\n      \"dimension\": [\n        9,\n        18\n      ],\n      \"literal_or_stress_tail\": \"0.00768061\",\n      \"n\": 3,\n      \"native_resolvent_and_split_tests\": 10,\n      \"raw_kept_pair_paths\": 768,\n      \"t\": \".0031\"\n    },\n    {\n      \"dimension\": [\n        25,\n        100\n      ],\n      \"literal_or_stress_tail\": \"0.00687336\",\n      \"n\": 5,\n      \"native_resolvent_and_split_tests\": 10,\n      \"raw_kept_pair_paths\": 780,\n      \"t\": \".0017\"\n    }\n  ]\n}\n"
+    },
+    {
+      "id": "2105",
+      "source": "formalization/Bgs/NativeCleanForceSpectralEquivalenceFinite.lean",
+      "sha256": "7ec4b0c99cebb13f3c42e0c897a1b9aff9497d797ba6588f1e228367185cffd4",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 0.67,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2105",
+      "source": "computations/verification/verify_clean_memory_spectral_equivalence_independent.py",
+      "sha256": "e70d2e580030b3faa5e5f9170af67143e00d7c060fffde56b58b38103dc021d7",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "7ffb046c8fa1b6c086d40b8c75dcc13e7cfd44aa26ff79180081cd8bcc91b371",
+          "output_bytes": 258
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "7ffb046c8fa1b6c086d40b8c75dcc13e7cfd44aa26ff79180081cd8bcc91b371",
+          "output_bytes": 258
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "7ffb046c8fa1b6c086d40b8c75dcc13e7cfd44aa26ff79180081cd8bcc91b371",
+          "output_bytes": 258
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "7ffb046c8fa1b6c086d40b8c75dcc13e7cfd44aa26ff79180081cd8bcc91b371",
+          "output_bytes": 258
+        }
+      ],
+      "seconds": 4.54,
+      "stdout": "PASS independent hard-mask memory intertwining, commuting nonorthogonal projection, exact square-zero complement [(27, 9), (125, 25), (6859, 36822), (9261, 44982)] ; 20 random vector matrix identities per family and four perturbed spectral root-count tests.\n"
+    },
+    {
+      "id": "2105",
+      "source": "computations/verification/verify_independent_complete_clean_spectrum_intertwining.py",
+      "sha256": "d5d8933129b60a568ce0de5c59e0ca769a9933cebc3a94b6185e3deddd241abc",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "ff756339d6df763a0cb8d251b1d0f62e8c28c6bc1ba08229f32a2892688228b7",
+          "output_bytes": 881
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 1.04,
+      "stdout": "{\"checks\": {\"actual_complete_oriented_clean_pair_trace_from_all_raw_words\": 6, \"entire_fast_memory_square_vanishes\": 4, \"exact_slow_multiset_not_only_one_sided_Hausdorff\": 3, \"explicit_oblique_projection\": 4, \"forgetful_sum_after_true_edge\": 4, \"isometric_edge_embedding\": 4, \"masked_intertwiner_not_global_unmasked_equality\": 4, \"negative_control_L0_is_not_JC_on_bad_initial_memory\": 2, \"nonselfadjoint_memory_reducing_projection\": 4, \"true_pair_gap_matching_with_multiplicities_for_physical_perturbed_memory\": 2, \"true_scalar_memory_dimension_N_but_only_one_peripheral_root\": 2, \"two_gates_keep_the_first\": 4, \"two_innovations_make_second_gate_exact_with_all_modular_aliases\": 1476}, \"scope\": \"complete genuine finite raw gated sums, exact ideal support identities, and nonnormal eigenvalue multiplicities; not the exponential asymptotic proof by enumeration\", \"status\": \"PASS\"}\n"
+    }
+  ]
+}

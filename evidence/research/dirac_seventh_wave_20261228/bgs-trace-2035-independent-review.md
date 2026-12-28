@@ -1,0 +1,5 @@
+# BGS-TRACE-2035 scoped independent mathematical review
+
+Independent exact PASS primary 5c74a77a237b3483f274c818b8810603d3b7b01024bc5c6fe3e95be2a6e97f90: shell L2, local upper/lower frame, Fubini, global condition numbers, signed Toeplitz orientation and polar. Independent dense numerical nonorthogonal, repeated/seam spectra, strict Gram signs and noise perturbation; author 612 exact Gaussian integer blocks, 24 characteristic pencils, 29 compact windows. Two independent companion audits c631b2c85b40997e552c1943df837697f92ef858ae6cc3a83daa106b2b33bc5d: official Tikhomirov Cor.2 p3 (p>4, isotropic centered real iid, r>=2d, failure 1/d), OUP metadata verified, fixed degree1–4 projected Haar beta fourth central moment and O(H²/N) two unions without conditioning, auxiliary phase realification and deterministic whitening. Independent 321 exact beta,81 realifications,25 covers; author 4370 q,N moments. O(H) fixed padded windows not O(N), tower summability. Lean finite ingredients only.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.

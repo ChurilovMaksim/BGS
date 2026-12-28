@@ -1,0 +1,51 @@
+{
+  "schema": "source-bound-independent-assertion-guard-correction-v1",
+  "isolated_input_base": "8e2bb69ff02b5f11371e010f5ffac30df7d54d3b",
+  "rejected_provisional_tree": "91433c642a21b9c161bbd001abbeb5f02738cd47",
+  "reviewer": "spectral_breakthrough",
+  "replay_operator": "neumann_handoff_union",
+  "scope": "A single RuntimeError message literal was replaced to satisfy the exact mandated guard AST. It already occupied the first executable source position. No executable expressions besides that diagnostic text, scientific checks, import ordering, mathematical proof, or numeric output changed. Old provisional tree is not accepted as passing the repository guard.",
+  "unchanged_sources": {
+    "mathematics/fixed-map/native_peak_curvature_bulk_balance_and_sharpness.md": "90ff467b0d8c00d5e0f5cb8e599b30ada20ae9fbe239a3c306e11fa7b8903841",
+    "mathematics/fixed-map/ordinary_clark_transition_volume_and_clock_symbol.md": "a7c586d0bdfbc437ff9652d2a48d612c09109ba981a28b49b929ccd15aee9839"
+  },
+  "registered_verifier": "computations/verification/verify_clark_companions_independent.py",
+  "previous_sha256": "984615b42afdcf329d3df6ffe08122b6329a621837acd4b1049a5e93e41d8489",
+  "current_sha256": "aeb23ec80ec4eac92f605e1dd5e98b167582fa9f20e416e1566ef0ab712db8ab",
+  "modes": [
+    {
+      "mode": "normal",
+      "exit": 0,
+      "stdout_sha256": "7ecec59b346674601070a60c6ace4b580f0e612d63b935af32575cf925739924",
+      "expected_exact_standalone_guard_refusal": false
+    },
+    {
+      "mode": "flag-O",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_exact_standalone_guard_refusal": true
+    },
+    {
+      "mode": "flag-OO",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_exact_standalone_guard_refusal": true
+    },
+    {
+      "mode": "env1",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_exact_standalone_guard_refusal": true
+    },
+    {
+      "mode": "env2",
+      "exit": 1,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_exact_standalone_guard_refusal": true
+    }
+  ],
+  "unchanged_numeric_stdout_sha256": "7ecec59b346674601070a60c6ace4b580f0e612d63b935af32575cf925739924",
+  "old_ast_rejected_by_exact_repository_policy": true,
+  "new_ast_accepted_by_exact_repository_policy": true,
+  "independent_author_review": "The independent verifier author verified the one-literal reverse replacement, byte-identical normal stdout, and all four optimized refusal modes."
+}

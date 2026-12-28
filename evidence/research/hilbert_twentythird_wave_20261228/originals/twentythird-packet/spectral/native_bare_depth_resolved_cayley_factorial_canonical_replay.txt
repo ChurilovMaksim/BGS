@@ -1,0 +1,12 @@
+PASS: 12544 exact unit split-lag pairs; 1814 primitive quadratic root controls; 3608 exact character linearization phases, 88 stationary inner sums; 144 direct cycle matrix entries (max normalized 8.2); 10 restricted gap Fourier masses; 429 pole-inclusive inertia count windows, 9 deliberate actual-at-pole nullities; 33695 exact nonnegative moment/exponent controls.
+Finite arithmetic/numerical controls only; no full asymptotic or fixed-coupling claim.
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/twentyfirst-wave/spectral/check_native_bare_depth_resolved_cayley_factorial_canonical_window.py", line 2, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+PASS optimized guard -O rejects
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/twentyfirst-wave/spectral/check_native_bare_depth_resolved_cayley_factorial_canonical_window.py", line 2, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+PASS optimized guard -OO rejects

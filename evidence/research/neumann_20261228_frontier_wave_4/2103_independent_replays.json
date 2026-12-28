@@ -1,0 +1,107 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2103",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_closed_gauge_low_rank_scatterers_and_signed_occupation_gaf.md": "38d04dbd8f55f0d358153de0fdbf32fb60ec2d35b396705e2ee8581b0ff15bdc"
+  },
+  "replays": [
+    {
+      "id": "2103",
+      "source": "computations/verification/verify_native_low_rank_scatterers_and_signed_gaf.py",
+      "sha256": "03a692b06da2be3ea1467e6f9d03f7c7a29e960d5e6422cbd9bae7efadda3f3b",
+      "local_module_sha256": {
+        "computations/verification/verify_native_closed_history_sparse_date.py": "c4b5251ef6beae43e539ca9d7f9e1b2d96fd4a9b6cc7a2dbc8d52fe1625229bb"
+      },
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "8f944ae621298c702b27ddd678b75d69dd79f3707b233f14a575787fbf9fce6c",
+          "output_bytes": 719
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 1.1,
+      "stdout": "{\n  \"actual_native_adjoints_reconstructed_up_to_common_phase_and_declared_stress\": {\n    \"0.157\": {\n      \"3\": [\n        108,\n        4,\n        27,\n        1\n      ],\n      \"4\": [\n        36,\n        4,\n        9,\n        9\n      ],\n      \"5\": [\n        972,\n        4,\n        243,\n        1\n      ]\n    },\n    \"1.0e-80\": {\n      \"3\": [\n        108,\n        4,\n        27,\n        1\n      ],\n      \"4\": [\n        36,\n        4,\n        9,\n        9\n      ],\n      \"5\": [\n        972,\n        4,\n        243,\n        1\n      ]\n    }\n  },\n  \"exact_cyclic_excursion_words\": 8166,\n  \"scope\": \"Finite identities; no numerical test of any asymptotic GAF or of BGS.\",\n  \"status\": \"PASS\",\n  \"two_sided_support_bounds\": 267\n}\n"
+    },
+    {
+      "id": "2103",
+      "source": "formalization/Bgs/NativeSignedOccupationGafFinite.lean",
+      "sha256": "a7ac38a84aa4896ae19e75371435810a4bf10033b1ab56e9d8520e8d2fb2df3a",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 0.79,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2103",
+      "source": "computations/verification/verify_two_closed_gauge_fields_independent.py",
+      "sha256": "0caf5eea52b60abbf360df96c807f214b720938492871c4368e18016d4a6bb70",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "f3a2770010ce283aa6cfd3574896e4c52cd3031d27493600c7f2ccfb9955cd3b",
+          "output_bytes": 937
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.9,
+      "stdout": "{\"anchored_parameter_2104\": {\"actual_anchor_fibre_count\": 8, \"common_nonvanishing_factor_keeps_zero_multiplicity\": 2, \"dropping_anchor_affine_phase_negative_control\": 6, \"full_closed_affine_conditional_complex_moment_vs_original_dual\": 8, \"nonzero_effective_dual_dates_including_composites\": 3124, \"proper_complex_GAF_covariance_not_real_substitution\": 3, \"zero_intensity_from_analytic_covariance_Laplacian\": 3}, \"occupation_closed_action_2103\": {\"all_signed_exact_colored_occupation_coefficients_vs_independent_DFT\": 25, \"closed_action_image_versus_kernel_characters\": 449, \"distinct_two_sided_rank_one_slow_diagonal_Wick_factor\": 6, \"exact_signed_nohit_and_recombined_path_coefficients\": 25, \"occupation_multiindex_Poisson_coefficient_variances_and_covariance\": 2}, \"scope\": \"finite cyclic gauge and actual matrix identities with separate exact calendars; analytic limit constants checked, no inferred finite-N intensity convergence\"}\n"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2096",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_heisenberg_all_date_moving_line_poisson.md": "f1eb69111b5da83f4a8b973a7e5a513ab77d943d9738028ba3937e4f4ad6d3d6",
+    "mathematics/fixed-map/native_all_fixed_degree_heisenberg_moving_line_poisson.md": "a84765bb8b375b43e2860da6c91e44c8139631ff52571f59ce2bf7892b49c45d",
+    "mathematics/fixed-map/native_polynomial_slope_space_time_poisson.md": "9e15258aa5b347de3886a029e3683f276003ff4d452335e8b6875257135d5b03"
+  },
+  "replays": [
+    {
+      "id": "2096",
+      "source": "computations/verification/verify_polynomial_slope_poisson_independent.py",
+      "sha256": "426fbd8377dc89f6588fbb3055bc32021c03d2801afc832d075e7b82e8be20ce",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "94f9cce3d3bb2adcc41c50897744747cc417e11e9f10c0a32cf92839cdf8589f",
+          "output_bytes": 823
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 1.54,
+      "stdout": "{\"checks\": {\"closed_to_open_single_guard_factor\": 3, \"clumped_gap_only_negative_control\": 6, \"clustered_nohit_not_rate_one\": 2, \"composite_intersection_smith_bound\": 7800, \"every_nonzero_cyclic_displacement_detected\": 170240, \"exact_chord_spatial_fourier_character\": 2000, \"exact_closed_normalizer_marginal\": 4, \"high_normal_kills_fixed_axis_modes\": 200, \"native_anchor_unimodular\": 3, \"near_zero_mass_bound\": 1200, \"pinched_not_free_power_negative_control\": 1, \"primitive_line_exact_parameterization\": 400, \"rank_one_closed_quantum_product\": 4680, \"rational_nonreversible_cut_bridge\": 125, \"true_kick_error_margin\": 1, \"true_weyl_adjoint_unitary\": 1, \"unconditional_coordinate_spread\": 400, \"uniform_scalar_anchor_pair\": 1520}, \"pass\": true, \"scope\": \"finite kernels; no numerical native asymptotic or oscillatory proof\"}\n"
+    },
+    {
+      "id": "2096",
+      "source": "formalization/Bgs/PolynomialSlopePoissonFinite.lean",
+      "sha256": "0265467c61cbd360abe9ae6e9b799396cf79ee7223937c20dc0f6c6e3809a215",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "'BGS.PolynomialSlopePoissonFinite.axes_pair_x_diag' depends on axioms: [propext, Quot.sound]\n'BGS.PolynomialSlopePoissonFinite.axes_pair_y_diag' depends on axioms: [propext, Quot.sound]\n'BGS.PolynomialSlopePoissonFinite.coordinate_period' depends on axioms: [propext]\n'BGS.PolynomialSlopePoissonFinite.no_short_alias' depends on axioms: [propext]\n'BGS.PolynomialSlopePoissonFinite.pairCover' does not depend on any axioms\n",
+      "seconds": 0.89,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2096",
+      "source": "computations/verification/verify_independent_polynomial_slope_space_time_poisson_standalone.py",
+      "sha256": "ba01c7546792cb0fe4bd9a9a995de2393b61af2955bfe925b9a198f897a66f25",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "81e484c394378fbba657da5a6bca02f99423cb7718a72e4d18e4d88b8fab596f",
+          "output_bytes": 637
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 1.43,
+      "stdout": "{\n  \"actual_or_declared_stress_single_Weyl_character\": 1946,\n  \"ordered_bare_ordinary_conjugation\": 72,\n  \"polynomial_lines\": {\n    \"all_modular_pair_overlaps\": 4785,\n    \"exact_spatial_DFT_histograms\": 2310,\n    \"fixed_slope_negative_controls\": 11,\n    \"nonparallel_individual_modes\": 1675,\n    \"small_ball_guards\": 1320\n  },\n  \"reviewed_source_sha256\": \"9e15258aa5b347de3886a029e3683f276003ff4d452335e8b6875257135d5b03\",\n  \"scope\": \"Finite algebra, geometry, exact native matrix and declared stress input. Neither an asymptotic numerical proof nor a signed pin test.\",\n  \"status\": \"PASS\",\n  \"weighted_weyl_marked_cyclic_paths\": 8192\n}\n"
+    },
+    {
+      "id": "2096",
+      "source": "computations/verification/verify_native_heisenberg_moving_line_poisson.py",
+      "sha256": "3bc7f329f1c3cf11239e0e6167adb82c3d7c4135e70794900f5f5d0705d7e7f2",
+      "local_module_sha256": {
+        "computations/verification/verify_native_closed_history_sparse_date.py": "c4b5251ef6beae43e539ca9d7f9e1b2d96fd4a9b6cc7a2dbc8d52fe1625229bb"
+      },
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "8535d31194a09b5beb788dafd55319f23c8cd69a4d966313ddd7b224ee49dc78",
+          "output_bytes": 893
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.75,
+      "stdout": "{\n  \"boundary\": \"True n=3 literal and declared strength stress check identities only. Reset and lazy chains are nonnative; test shows why temporal decorrelation cannot be omitted.\",\n  \"checks\": {\n    \"anchor_transversality\": 35712,\n    \"block_laplace_guards\": 9840,\n    \"exact_reset_lazy_pairs\": 5,\n    \"finite_annihilators\": 12,\n    \"full_modular_lines\": 954,\n    \"native_closing_marginals\": 1024,\n    \"native_laplace_arrays\": 2,\n    \"true_intersections\": 63375\n  },\n  \"reset_and_lazy_references\": [\n    [\n      9,\n      0.387420489,\n      0.5970783881601562\n    ],\n    [\n      31,\n      0.3737344921355526,\n      0.6039889310093215\n    ],\n    [\n      101,\n      0.3696931503710547,\n      0.6057706822327689\n    ],\n    [\n      503,\n      0.36824482388116353,\n      0.6063795516156718\n    ],\n    [\n      2003,\n      0.3679712541852988,\n      0.6064927843241903\n    ]\n  ],\n  \"status\": \"PASS\"\n}\n"
+    },
+    {
+      "id": "2096",
+      "source": "formalization/Bgs/NativeMovingLinePoissonFinite.lean",
+      "sha256": "8909a1f71e687b3202ea8e19df60764907d5438e4ec95c3e55765f985c102352",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 0.65,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2096",
+      "source": "computations/verification/verify_native_all_degree_heisenberg_moving_line_poisson.py",
+      "sha256": "199c7e205321861b26bbe7b363f0cabdd5079d1d62d740cd1975f4244cedd990",
+      "local_module_sha256": {
+        "computations/verification/verify_native_closed_history_sparse_date.py": "c4b5251ef6beae43e539ca9d7f9e1b2d96fd4a9b6cc7a2dbc8d52fe1625229bb"
+      },
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "6b1c32d67b9da624b03b764036c4b3b25792bec9727de9c6c2df0fbd67810954",
+          "output_bytes": 702
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 3.94,
+      "stdout": "{\n  \"actual_adjoints_and_declared_stress\": {\n    \"0.157\": {\n      \"checks\": 1458,\n      \"high_rank_not_scalar_Markov_max_defect\": 0.0025911066748213266,\n      \"native_to_bare\": \"0.54654815\"\n    },\n    \"1.0e-80\": {\n      \"checks\": 1458,\n      \"high_rank_not_scalar_Markov_max_defect\": 4.7380952483814784e-176,\n      \"native_to_bare\": \"3.50035936e-80\"\n    }\n  },\n  \"affine_modular_conditionings\": 115,\n  \"conditioned_sector_cyclic_word_tests\": 64,\n  \"matching_density_entries\": 12481746,\n  \"matching_reductions\": 770,\n  \"negative_control_independent_sector_redraw\": 0.018753265253560983,\n  \"scope\": \"Finite guards only; no empirical proof of the Poisson limit, uniform gap or BGS.\",\n  \"status\": \"PASS\"\n}\n"
+    },
+    {
+      "id": "2096",
+      "source": "formalization/Bgs/NativeAllDegreeMovingLinePoissonFinite.lean",
+      "sha256": "ef33e570e9d576188c6e9fe1f6c2bd9ed1d68800e45f779775e4e9703c42e74e",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 0.48,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2096",
+      "source": "computations/verification/verify_independent_all_degree_poisson.py",
+      "sha256": "d23f31fdd40a94c769cb431278f202ce0a5deb46a840d4a7c6f9ce1518c9a971",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "46af1f189b904241a8eaac3b2ab7b7256473d0fe7346bc267894dbb781a5be07",
+          "output_bytes": 510
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.71,
+      "stdout": "{\"checks\": {\"cyclic_closing_ratio\": 168, \"direct_reset_superoperator_trace_multiplicity_squared\": 16, \"exact_block_laplace_error\": 1024, \"exact_partial_matching_density_entries\": 157464, \"literal_product_weyl_basis\": 2, \"nonnormal_loop_norm\": 5, \"reject_independent_sector_resampling\": 1, \"true_high_rank_kraus_effect_matching_reduces_to_d_pairs\": 480, \"twenty_noninternal_doubled_matchings\": 1}, \"scope\": \"finite independent Markov/sector/matching guards; not a native semiclassical limit\", \"status\": \"PASS\"}\n"
+    }
+  ]
+}

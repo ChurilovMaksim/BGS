@@ -1,0 +1,5 @@
+# BGS-TRACE-2024 scoped independent mathematical review
+
+Independent root PASS at 6af030d1ff2cbbab74f18cc86526ef8fce067a0aaa7db53f9eb60a233e9b1680. Exact centered logarithmic generator, O(t N^-2) fixed-word Egorov then O(N|t|^(d+1)+t^2/N) unitary Duhamel, verifies absence of lower scalar phase; divided cohomological trace support requires N|t|^d→infty, L2 weak compactness and analytic critical set null. Classical derivative polynomial nonidentity by prior TRACE993 gives finite d<=b. Laurent convolution on infinite frequency orbit gives independent lamp translates; commutator jet ideals nilpotent, alternating bracket precise nonzero leading order every d. Independent exact signed matrix jets through d=11 in both covariance conventions PASS; primary independent finite checks 12 orders and 500 lamp controls, literal commutator ratios and critical quadrature. Lean finite matrix certificate only. No fixed-strength microscopic transfer.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.

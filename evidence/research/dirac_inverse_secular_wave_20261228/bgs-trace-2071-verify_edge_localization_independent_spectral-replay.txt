@@ -1,0 +1,11 @@
+Command: python -B computations/verification/verify_edge_localization_independent_spectral.py
+Source SHA256: f95e7bc8e4ced1da3642d7e360cb485653a7a3f44ff2afe5f64287d970150099
+Python: 3.12.16
+Exit: 0
+PASS spectra 28 actual edges 868 signed half-frequency tests 840 shift-cut tests 840 transport 28
+PASS maximum signed phase residual 1.178e-138 shifted-cut discrepancy 1.3306e-140 maximum localization ratio 0.018165
+PASS sharp cluster final pmax/offdiag 0.6666666666666666666666666667 0.6666666666666666666666666667 minimum offdiag 0.6666666666666666666666666667 kernel threshold controls 35
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

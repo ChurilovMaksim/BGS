@@ -1,0 +1,43 @@
+{
+  "schema": "bgs-dirac-scoped-correction-replay-v1",
+  "claim": "BGS-TRACE-1970",
+  "erratum": "ERR-143",
+  "date": "2026-12-28",
+  "scope": "Dated independent/active exact finite controls and narrow Lean finite algebra for ERR-143. Active workflow discovery/imports included, no claim-row verifier/formalization link or state change; no native prefix estimate or BGS claim.",
+  "files": [
+    {
+      "path": "evidence/research/dirac_trace1970_prefix_correction_20261228/Trace1970FejerPrefixCorrectionFinite.lean",
+      "sha256": "e553612cfdbecce6aa14b062606c4bafcda7f6794e2388df9653e1e8efce53e2"
+    },
+    {
+      "path": "evidence/research/dirac_trace1970_prefix_correction_20261228/active-source-replay.txt",
+      "sha256": "762803ede33597c4780f8c3ec9e6960261f7229aa7b6585b7382614945ab4b70"
+    },
+    {
+      "path": "evidence/research/dirac_trace1970_prefix_correction_20261228/independent-local-replay.json",
+      "sha256": "174b57b3b4d54e2a61493d70e39970b603718d5274d6a645eade5c03c69ea673"
+    },
+    {
+      "path": "evidence/research/dirac_trace1970_prefix_correction_20261228/lean-replay.txt",
+      "sha256": "a79aba5d041e1a6d9ffed6e52afd237a5cf9b52c11e70f86875fe0d3a9c6ec54"
+    },
+    {
+      "path": "evidence/research/dirac_trace1970_prefix_correction_20261228/python-replay.txt",
+      "sha256": "b458b2f6ca65a9ab2cf3dc9ed02aa6475fc7654ccdd90b1efe23c2f7374ccc9c"
+    },
+    {
+      "path": "evidence/research/dirac_trace1970_prefix_correction_20261228/verify_trace1970_fejer_prefix_correction.py",
+      "sha256": "20f6ebb931e292f3f22cfc5ec96e37842b39c0ee646e496d8a2942adbfcd552b"
+    }
+  ],
+  "active_sources": [
+    {
+      "path": "computations/verification/verify_trace1970_fejer_prefix_correction.py",
+      "sha256": "20f6ebb931e292f3f22cfc5ec96e37842b39c0ee646e496d8a2942adbfcd552b"
+    },
+    {
+      "path": "formalization/Bgs/Trace1970FejerPrefixCorrectionFinite.lean",
+      "sha256": "e553612cfdbecce6aa14b062606c4bafcda7f6794e2388df9653e1e8efce53e2"
+    }
+  ]
+}

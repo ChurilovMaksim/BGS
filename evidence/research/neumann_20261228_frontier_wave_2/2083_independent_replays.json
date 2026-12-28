@@ -1,0 +1,109 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2083",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native_primitive_local_swap_phase_compensation.md": "4ed2a853a8753882e5e3fef4b7e8cf9a27580d1b6fd87ae167f20b90153dd7b7"
+  },
+  "replays": [
+    {
+      "id": "2083",
+      "source": "computations/verification/verify_native_local_swap_phase_finite.py",
+      "sha256": "5aa696dc6458b90ee087efe197e491843d5e840f44b2f040a8f8f28404f9a56b",
+      "local_module_sha256": {
+        "computations/verification/verify_native_cyclic_force_codes_finite.py": "6d7fb9627e925faa6c8db4b572e7ec66f60e6f71f3095ca9433b0610c89b755c"
+      },
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "34d79c70be2ca0bb186d7759799aeccde2f932dc1fe0ee40dea4bface132592d",
+          "output_bytes": 1111
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.66,
+      "stdout": "{\"checks\": {\"actual_41_adic_clean_force_and_integer_total\": 260, \"compulsory_exchange_zero_untouched_link_bound\": 4064, \"conjugation_equivariant_local_classification\": 1036, \"every_proper_period_rejected\": 2105, \"exact_anchor_phase_pigeonhole_plus_sector_margins\": 4096, \"exact_pointwise_matched_angle_and_positive_real_part\": 244, \"exact_unitary_normalization\": 4, \"exact_unrestricted_one_anchor_orthogonality\": 16, \"flat_multiple_pair_factorization\": 12, \"flat_signed_swap_loss_and_matched_gain\": 4, \"literal_deck_including_cyclic_seam\": 260, \"many_disjoint_occupation_coordinates\": 260, \"native_syndetic_unique_long_zero_run\": 260, \"nonempty_package_subtraction_exact\": 4, \"once_counted_true_coordinate_pairs\": 41256, \"oriented_raw_path_sum_equals_full_true_bridge_contraction\": 12, \"robust_macroscopic_unequal_anchor_lower_bound\": 260, \"true_link_expansion_total_bound\": 4, \"true_local_sums_matched_nonnegative_unrestricted_real\": 194, \"true_positive_bridge_comparison\": 4}, \"scope\": \"finite true path sums for synthetic unitaries and 41-adic profile guards; not a native spectral limit\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "id": "2083",
+      "source": "computations/verification/verify_primitive_exchange_independent.py",
+      "sha256": "a1e9ebd29a26e8da0ae5f18db7afe4a769221b6518a3a747c1e6f0b01bfa622c",
+      "local_module_sha256": {
+        "computations/verification/verify_sparse_position_relation.py": "538b506712e36f2f1bec9850a3d009129f9bf520b14506a711ff5836543ddbf8"
+      },
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "b18f9338c5f1dafe6afb7ea8380dd254a7bc2c195f70542862123c0f874c3370",
+          "output_bytes": 444
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "b18f9338c5f1dafe6afb7ea8380dd254a7bc2c195f70542862123c0f874c3370",
+          "output_bytes": 444
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "b18f9338c5f1dafe6afb7ea8380dd254a7bc2c195f70542862123c0f874c3370",
+          "output_bytes": 444
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "b18f9338c5f1dafe6afb7ea8380dd254a7bc2c195f70542862123c0f874c3370",
+          "output_bytes": 444
+        }
+      ],
+      "seconds": 8.67,
+      "stdout": "PASS: two literal N=3 (230-digit actual nonzero 1e-80 kick) direct full-word physical m=6,8 sums vs exact, not flat, bridges/phase partition; log10 actual bridge deviations from J = -82.2, -164.3. Uniform unrestricted swap exactly cancels under J; actual matched & opposite signs verified. 12 further generic nonflat two-pair/compulsory-union chronological comparisons including touching endpoint identities and cyclic seam. Finite tests only.\n"
+    },
+    {
+      "id": "2083",
+      "source": "formalization/Bgs/NativeLocalSwapPhaseFinite.lean",
+      "sha256": "beb3044373a9d864b6bf1f8ca88f06bd7e5f84205a8c1c60c7a901b8e8179328",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 0.64,
+      "finite_scope": "Standalone with warning-as-error under the pinned compiler; not a formalization of the entire analytic result."
+    }
+  ]
+}

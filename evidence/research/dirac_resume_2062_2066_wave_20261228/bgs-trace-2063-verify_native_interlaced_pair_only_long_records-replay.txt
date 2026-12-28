@@ -1,0 +1,13 @@
+Command: python -B computations/verification/verify_native_interlaced_pair_only_long_records.py
+Source SHA256: ee2197143c8df2692a9f26090782e79bee959d08706e3b08c6bb8586f1c20f59
+Python: 3.13.5
+Exit: 0
+PASS raw native N=3, m=8, k=4, d=2, remainder=0: 6561 calendar sums, all 15 exact-pattern Möbius classes, 10 arbitrary doubleton/singleton folded seams (including crossed), near-class defect masks
+PASS raw native N=3, m=9, k=4, d=2, remainder=1: 19683 calendar sums, all 15 exact-pattern Möbius classes, 10 arbitrary doubleton/singleton folded seams (including crossed), near-class defect masks
+PASS raw native N=5, m=5, k=4, d=1, remainder=1: 3125 calendar sums, all 15 exact-pattern Möbius classes, 10 arbitrary doubleton/singleton folded seams (including crossed), near-class defect masks
+PASS 2905 finite partition-coarsening J monotonicities.
+Scope: finite interlaced exact identities, not the analytic two-tape gap or BGS.
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

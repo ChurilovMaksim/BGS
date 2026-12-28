@@ -1,0 +1,15 @@
+Command: python -B computations/verification/verify_native_two_observer_density.py
+Source SHA256: ccfae921c9f03e89057b8668b0ffb57be777655378aebeaeb57e0ead536dd190
+Python: 3.12.16
+Exit: 0
+raw-wire dual-number F_89; N=11 K=11 offset=0: 4 targets isolated
+raw-wire dual-number F_337; N=21 K=21 offset=0: 4 targets isolated
+raw-wire dual-number F_397; N=33 K=11 offset=2: 4 targets isolated
+raw-wire dual-number F_157; N=39 K=13 offset=1: 4 targets isolated
+raw-wire dual-number F_821; N=41 K=41 offset=0: 4 targets isolated
+PASS: 172 odd-alphabet filter tests; 11 complete Lie-label closures; 5 exact raw wire replays; bare commuting and stripe-alias guards.
+Scope: finite algebraic kernels only, not density, a uniform N-gap or BGS.
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1
