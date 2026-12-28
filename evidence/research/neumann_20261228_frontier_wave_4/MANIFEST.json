@@ -1,0 +1,953 @@
+{
+  "schema": "bgs-reviewed-evidence-manifest-v1",
+  "base_commit": "400f9d399bfb9e9aa511506fe9f57e0442a906f7",
+  "base_tree": "34202f04b1678ab80b75402b29674227b4e8af28",
+  "approved_freeze_sha256": "0b8f62668498910d59a6b97ded937edfaae70f3dc1ebc26784926b62f3b221a9",
+  "claim_ids": [
+    "BGS-TRACE-2097",
+    "BGS-TRACE-2098",
+    "BGS-TRACE-2099",
+    "BGS-TRACE-2100",
+    "BGS-TRACE-2101",
+    "BGS-TRACE-2102",
+    "BGS-TRACE-2103",
+    "BGS-TRACE-2104"
+  ],
+  "canonical_append_sha256": "abc4179429750738b1acf063b277e4df468d082ed9abf1042ebf94e5a7795421",
+  "files": [
+    {
+      "path": "computations/verification/verify_classical_gauge_metric_independent.py",
+      "sha256": "58dbab715d18a7164935624d97b46c6c2ff4492fbef976cb4b0f9661cfc48682"
+    },
+    {
+      "path": "computations/verification/verify_cubic_trace_packet_and_calibration.py",
+      "sha256": "0e70f4410847ba4afcde91af118efacbc48c68c5bbba864a3c9cb93e292ff92c"
+    },
+    {
+      "path": "computations/verification/verify_cubic_trace_packet_independent.py",
+      "sha256": "3b3d7d9c36f20e3a9b0c6125e18b5ec0b90ca90977d03a6d9a334a7166e143d4"
+    },
+    {
+      "path": "computations/verification/verify_fold_scale_and_weyl_cone_independent.py",
+      "sha256": "81f7e2f5d0b4369530d921dfd0df562a017ea048c2ab2372ca3d936fef6e91fb"
+    },
+    {
+      "path": "computations/verification/verify_force_description_period_tubes.py",
+      "sha256": "731e2b1e97cf5c9ac2dcb2e366c30059e932628fc7492213aa053c5fdb11f588"
+    },
+    {
+      "path": "computations/verification/verify_independent_five_residue_context_exchange.py",
+      "sha256": "9c0705ca0d78442f13cc9b73cccc61ed0a31d39d3b4a07fc2ba9f0929f0907a3"
+    },
+    {
+      "path": "computations/verification/verify_independent_unread_periodic_companions.py",
+      "sha256": "abbc15adb3fd5a4b56e10194ad2e9dab4425401c1817457e21e5fd4f129fd46a"
+    },
+    {
+      "path": "computations/verification/verify_lit_gauge_outliers_and_order.py",
+      "sha256": "77b73aa902079ce839e82e3e395ddd7d9c294b8e14046c7433e863747489c374"
+    },
+    {
+      "path": "computations/verification/verify_multilag_fair_color_vector.py",
+      "sha256": "c5ef977c0d9c54107e9a774946104557bd71e137de1d4efc088d16fc5c372412"
+    },
+    {
+      "path": "computations/verification/verify_n33_periodic_onsite_independent.py",
+      "sha256": "20982bbac2de33876f00d3da84bcbfc7f00e0b9f4ec754d1dc50de6de64e4887"
+    },
+    {
+      "path": "computations/verification/verify_native_classical_gauge_multiparameter.py",
+      "sha256": "7ca0add3096f56605bae63848032fd1ec913da98776942040ee513d21e1f003f"
+    },
+    {
+      "path": "computations/verification/verify_native_closed_gauge_parameter_field.py",
+      "sha256": "a618214e4232cbdef659e4e7714a97be542e5b3f44c2b2b6b558382f5797f709"
+    },
+    {
+      "path": "computations/verification/verify_native_full_record_ward_2099.py",
+      "sha256": "eed0f96243b2e6a80e0e62ebdc1c910b542149be9db063b641d636aeab84b5b3"
+    },
+    {
+      "path": "computations/verification/verify_native_literal_force_anisotropy_finite.py",
+      "sha256": "8fec99f4d93d833c38980daa864b8295c07da95c3504db3e4a6ed593fe8ea880"
+    },
+    {
+      "path": "computations/verification/verify_native_low_rank_scatterers_and_signed_gaf.py",
+      "sha256": "03a692b06da2be3ea1467e6f9d03f7c7a29e960d5e6422cbd9bae7efadda3f3b"
+    },
+    {
+      "path": "computations/verification/verify_native_one_unread_and_five_residue.py",
+      "sha256": "fdbb525f3184c82e51cdcfd3f81d6158b930999263db4b4aa98820f26d9638e1"
+    },
+    {
+      "path": "computations/verification/verify_native_physical_marked_gaussian_field.py",
+      "sha256": "8c62ca642429ba6a5881ae4d94e9e9334f6d6a636bb38b44dd9bc2b44425b3ef"
+    },
+    {
+      "path": "computations/verification/verify_near_period_union_scale.py",
+      "sha256": "19866de34c855cb93f91bdb95e57a6662a9ccefa7553212faccf98904c67f1d7"
+    },
+    {
+      "path": "computations/verification/verify_odd_peak_crystal_instability_guarded.py",
+      "sha256": "acad18c9d4c9074c5440ea8f08d73ee0278852d6d8975d3e5171458cb50e0d1e"
+    },
+    {
+      "path": "computations/verification/verify_periodic_onsite_color_level33.py",
+      "sha256": "4258b84d349a9e60e9da221b0ff2e9bca7beb7dfcce93ce4958446b2a19c4397"
+    },
+    {
+      "path": "computations/verification/verify_physical_gaf_independent.py",
+      "sha256": "21d98e782c8ee130eeda47fdbe790cb34e2e66b8f94287ed25b6d15a899cda6a"
+    },
+    {
+      "path": "computations/verification/verify_raw_ward_and_microswap_independent.py",
+      "sha256": "1232be397e290e0bf5dcfe797f29d5286b19e7a4dfa090d26b21ebdbbb493119"
+    },
+    {
+      "path": "computations/verification/verify_two_closed_gauge_fields_independent.py",
+      "sha256": "0caf5eea52b60abbf360df96c807f214b720938492871c4368e18016d4a6bb70"
+    },
+    {
+      "path": "computations/verification/verify_unweighted_peak_crystal_independent.py",
+      "sha256": "36efcba8d8dabc0d96bdd7935eca8de1806891d87453eb23e3121553f41e05df"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2097_independent_replays.json",
+      "sha256": "c8b7f7fc939faa0bd7385d27cebe2541571cd979c2b65f2a86edb28c22431e4d"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2098_independent_replays.json",
+      "sha256": "c59564343cf5ffa4e25a3808cad0f075108877ca2041d9cf24d86093e14a4825"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2099_independent_replays.json",
+      "sha256": "49e21f759d5d5f45a936bb27eb7f4b007443ccc73e2b40f9fee996fbab10eedb"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2100_independent_replays.json",
+      "sha256": "c8e4df40211be3eaf3440ac1558eb094ed16fa9d9d5d1414e4d7ab625f955c2a"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2101_exact_typography_rebinding.json",
+      "sha256": "b374a35a0062e0c5d8a7bfe66b269aada8a66b752a4ecad85dfa5f54f7a8342a"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2101_independent_replays.json",
+      "sha256": "9a7bc83216482dcda28e3a755e1fb0f46fe8ee6f249bdda02d7a4ce2b57de0e5"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2102_checker_release_guard.json",
+      "sha256": "bfb1f87dd0819a23201f9ef21503df7a0d5d634c7beece96a2b98499c3f0f4b5"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2102_independent_replays.json",
+      "sha256": "73094974663b818e231731a2292a7693baa4755f8b09aae5a414d68fda02fca3"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2103_independent_replays.json",
+      "sha256": "a08fddd830f36ccdc34f5bf5ecf64d649224b27bd0f5a3e841bec07f7561c2b1"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2104_independent_replays.json",
+      "sha256": "911bca484118d62bed55974235e091906267ad6b7c3290d3c04e3ac6cbe6fd15"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/README.md",
+      "sha256": "5c945e5b438acfac5bc55e4766b0d06480502460aacc34967511fabf63af5a8d"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json",
+      "sha256": "3220b2cb5f49588927ab34fea111503335ffac81e4ef06410a622990f5ed559f"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/canonical_render_sources.json",
+      "sha256": "c725d05d6817b758d8def0be8aee3ebcfd0db305dcdf2da532781e33a579f15b"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/closed_gauge_gaussian_and_zeros_independent_audit_v2.md",
+      "sha256": "4bc60e0dc7f11d35531aec688f12c52dfe2d13fbfb10c058dc3425910431eab4"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/independent_all_period_tube_and_description_review.md",
+      "sha256": "8992351ebdfa2869bedd9d37aa40c5ee2c4f06a08aba960e59a9de120241fdd0"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/independent_five_residue_primitive_pin_context_exchange_review.md",
+      "sha256": "254602a3a77c4c0ec6d3780c0ed399a22af56b72c360d602a1b3311b81bb6686"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/independent_global_blurred_ward_audit.md",
+      "sha256": "dcffd99b36bf6620bccf1295b95bf31261bb1c5d9bdc1a13253706a40a5c627a"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/independent_one_unread_rotation_and_clean_badge_review.md",
+      "sha256": "befc996dfe469884e4e6db25eaaa2f2c4b65f9aa04a712567bec9744f822482a"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/independent_strict_spatial_order_force_intensity_audit.md",
+      "sha256": "e3a8db2e69073f69b9f0101fed879faa9eb469e5d458d6ee3bd1547bdf19b697"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/low_rank_signed_occupation_gaf_independent_audit.md",
+      "sha256": "670439c84f5356deca6177d3f3357a0046c416f67037568bff79b70754f4d031"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/native_n33_periodic_onsite_color_independent_audit.md",
+      "sha256": "e916d1ac6c9cc0d6c9afc03de5cb720bab8225bc1fb78a038f948fffdd4232fd"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/near_period_tolerance_independent_audit.md",
+      "sha256": "fe836db8b254d79e2f02ded01766e70a0714c28d9d2ff0bbb73a6c37ad8b2d79"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/odd_unweighted_crystal_independent_audit.md",
+      "sha256": "e6ff18637d0fbd4529a2bcc37aa21c2c22446bfb1cb4fb8740f5797444df9754"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/one_raw_site_ward_and_clean_badge_independent_audit.md",
+      "sha256": "2b7e42ec81720eb3671a36f9efb66860409f64e5419921f9fb0aaf3f410c140a"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/physical_parameter_gaf_independent_inverse_audit.md",
+      "sha256": "e38459cb15657d622a37ebd078d50dfed1f059acd3a6443dca4e3cfeb44db20a"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/review-classical-gauge-multiparameter-field.md",
+      "sha256": "43746d52165074e7383499f9a140953052f54fa80e2a2d54e18c12189c6302b6"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/review-cubic-trace-packet-comparator.md",
+      "sha256": "630044ff08d6bfd19b56cfadcf562c42ef2f50ad9952374f745223b59019b9f4"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/review-physical-intensity-and-multilag.md",
+      "sha256": "2d61c8eb2d785d3b266ca1d22e4ca25eba104a340ff965a41525bc792d6b6926"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/review-raw-ward-and-microswap.md",
+      "sha256": "562db0a3bea4403ef619eb98952ba9b2acf62547c5f0fe64a5406bd7956aaeac"
+    },
+    {
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/source_specific_gate_bindings.json",
+      "sha256": "b7c08a28bd03c3fa0f7407c34b1d63f80bd6df6064bddadb633a2858426d9794"
+    },
+    {
+      "path": "formalization/Bgs/ExactSecularCubicPacketFinite.lean",
+      "sha256": "f66473fa596c70449e5f0a6545f5f6dd922b35bd77fc966722352cf7cd9aea4f"
+    },
+    {
+      "path": "formalization/Bgs/ForceDescriptionPeriodTubesFinite.lean",
+      "sha256": "2563bede9a3ace0c0fc4c42c14869677b65089fd3216d6b26b709406170bf86e"
+    },
+    {
+      "path": "formalization/Bgs/MultilagOnsiteColorFinite.lean",
+      "sha256": "9fcb5f049d1656889ee170ab9c49d285c25659d13fdeb6e3b4d42a5cb9dc99d4"
+    },
+    {
+      "path": "formalization/Bgs/NativeClassicalGaugeMetricFinite.lean",
+      "sha256": "aca8be402e252692ef1778861ec504efeb35010ab16ae8ae5b44d639c1af54e5"
+    },
+    {
+      "path": "formalization/Bgs/NativeClosedGaugeParameterFieldFinite.lean",
+      "sha256": "3ec4f8ae23d76098bed05ea9ef301c39b8ba4d534c18f67dba458abf8b5e849f"
+    },
+    {
+      "path": "formalization/Bgs/NativeCommonMarkPerturbationFinite.lean",
+      "sha256": "51499bf56fd72a1154b226ac6346b5ec99d9b635033e792fabecd63068ff25d2"
+    },
+    {
+      "path": "formalization/Bgs/NativeForcePoissonAnisotropyFinite.lean",
+      "sha256": "895724cb32c2cdd7c733e42838e369fa2bd9bf6a56e0e1b1ee9c448f75c5d4b2"
+    },
+    {
+      "path": "formalization/Bgs/NativeFullRecordWardFinite.lean",
+      "sha256": "ca72ff63792f8c2ae45b71fd58d041e9f5f4f92de1c7fa05a33e8af93ca39d26"
+    },
+    {
+      "path": "formalization/Bgs/NativeOneUnreadMicroscopicExchangeFinite.lean",
+      "sha256": "d865b319de6150b445a7183c33597e0d8561ad457630f7b35d72168e00c4230f"
+    },
+    {
+      "path": "formalization/Bgs/NativeSignedOccupationGafFinite.lean",
+      "sha256": "a7ac38a84aa4896ae19e75371435810a4bf10033b1ab56e9d8520e8d2fb2df3a"
+    },
+    {
+      "path": "formalization/Bgs/NearPeriodScaleFinite.lean",
+      "sha256": "3b92d111f8552fe699729fbf94f611c4352b3661671dfa2db15e1ebcc7d317ba"
+    },
+    {
+      "path": "formalization/Bgs/OddPeakCrystalFinite.lean",
+      "sha256": "4ad728a69bcab4932a860de0fc097e04820f553863bd66988ddb26aa45e7a9da"
+    },
+    {
+      "path": "mathematics/fixed-map/exact_trace_packet_cubic_phase_ambiguity.md",
+      "sha256": "7c3ab9040e29c17f24e0e7bcbebf5fb6af36cc5195dfab933436bec58e488670"
+    },
+    {
+      "path": "mathematics/fixed-map/literal_native_multilag_fair_color_vector.md",
+      "sha256": "9d8ae4451d455dfde49416c2b7ae09f16428695afdccf8019ccfd8cc3dca7721"
+    },
+    {
+      "path": "mathematics/fixed-map/literal_native_periodic_onsite_color_through33.md",
+      "sha256": "1c2757c618f7525aa48a2e11ec254443e87445659734de55323313d93c52c310"
+    },
+    {
+      "path": "mathematics/fixed-map/native-all-proper-period-force-tubes-coherent-primitive-deletion.md",
+      "sha256": "536519fa500edc7ff7bd7ec757a9e701a666ee3a65c9462a150fde62495b0604"
+    },
+    {
+      "path": "mathematics/fixed-map/native-near-period-union-scale-and-energy-companion-corrected.md",
+      "sha256": "1157a107b50e268dace1ecbf81335a276879234995689c4ec3204a59cc0fa99d"
+    },
+    {
+      "path": "mathematics/fixed-map/native-primitive-residual-description-length-and-innovation-thresholds.md",
+      "sha256": "ba263cf759ee0ed3a01e2050f05977f597cc2f2656eb8f198c1c5de3ffc34b8d"
+    },
+    {
+      "path": "mathematics/fixed-map/native_classical_gauge_metric_multiparameter_marked_field.md",
+      "sha256": "7324474e04b53d7819ec2c59626466f0e4244df0a8ae32b469761e3b87bac03d"
+    },
+    {
+      "path": "mathematics/fixed-map/native_clean_primitive_one_site_occupation_transfer.md",
+      "sha256": "dae6640e3d93851d1d1039f47ee88c5a012666d69882ac2a943bfdf88bc215b0"
+    },
+    {
+      "path": "mathematics/fixed-map/native_closed_gauge_low_rank_scatterers_and_signed_occupation_gaf.md",
+      "sha256": "38d04dbd8f55f0d358153de0fdbf32fb60ec2d35b396705e2ee8581b0ff15bdc"
+    },
+    {
+      "path": "mathematics/fixed-map/native_closed_gauge_parameter_gaussian_field_zeros.md",
+      "sha256": "07f819c9dd793b21248d8c5fd0d4bec5f267c07476a772414af9a40572063570"
+    },
+    {
+      "path": "mathematics/fixed-map/native_five_residue_primitive_pin_context_exchange.md",
+      "sha256": "ab875f042ce62c516e5e89ae8d928223e21ca2c8032eb7982a4121a5b0c9e7ed"
+    },
+    {
+      "path": "mathematics/fixed-map/native_full_record_logarithmic_position_resolution_ward.md",
+      "sha256": "52f08a86b6252ba3969c079774d5dc080079a2fa8d16eddf0c415ee6bebde8b7"
+    },
+    {
+      "path": "mathematics/fixed-map/native_literal_force_poisson_intensity_strict_spatial_order.md",
+      "sha256": "4d3fee97747e40e69b7dbb0801da50c028ad3f8695c8f2b3fbd985944d22989a"
+    },
+    {
+      "path": "mathematics/fixed-map/native_one_unread_position_primitive_rotation_compensation.md",
+      "sha256": "df6a0b43fdddcdeba8131a418f0caeba62c902c7940ccdb4dca2e565d319539a"
+    },
+    {
+      "path": "mathematics/fixed-map/native_physical_parameter_marked_gaussian_analytic_field.md",
+      "sha256": "159849fa5856a919dad319350fc91624278cb86950a24a9e4db6b5b9f55ad2e6"
+    },
+    {
+      "path": "mathematics/fixed-map/odd_unweighted_peak_inverse_and_two_crystal_instability.md",
+      "sha256": "3a7c58584986be9650c4ca8bc80b62d8d6c5012ec8fbf4f053795041714070a6"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2097.md",
+      "sha256": "1f22a39e8c2d46a2168b1ea4f33d14eb6029f4c3acfd904d8eb5e93f8aed3928"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2098.md",
+      "sha256": "981223eaae39616f39003ffd7ec1d6436b7219e4cd6db01835d8998da96b64bf"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2099.md",
+      "sha256": "ce7720b30df102a1ae2a648e659c52d8a5c838dfa9de8db1793553251505f352"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2100.md",
+      "sha256": "fe88de333d52909bd3d5b88cc0d00d8b84d648e3a9748859257732d3c7d56b94"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2101.md",
+      "sha256": "7685f75e4c612f14b342b2077d04ced2eebbdd9c40dc0b82f5f9cb3887a4c54d"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2102.md",
+      "sha256": "aaedd62556b2de933524fcf4622592a490e600a7e7ba3cab92623d8fb2b12f18"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2103.md",
+      "sha256": "6de2cd32d47e729906933aa862b015bb5210573bb945d70b2654d33d27ac578c"
+    },
+    {
+      "path": "mathematics/fixed-map/registration_trace_2104.md",
+      "sha256": "7bdf1c0adc72841c922e984fc657451d09f5448602788709b142388d4f61984d"
+    }
+  ],
+  "independent_reviews": [
+    {
+      "claims": [
+        "BGS-TRACE-2097"
+      ],
+      "reviewer_id": "independent_frontier",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/literal_native_multilag_fair_color_vector.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/review-physical-intensity-and-multilag.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2097"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/literal_native_periodic_onsite_color_through33.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/native_n33_periodic_onsite_color_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2098"
+      ],
+      "reviewer_id": "coherent_gap",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_literal_force_poisson_intensity_strict_spatial_order.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/independent_strict_spatial_order_force_intensity_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2098"
+      ],
+      "reviewer_id": "independent_frontier",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_literal_force_poisson_intensity_strict_spatial_order.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/review-physical-intensity-and-multilag.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2099"
+      ],
+      "reviewer_id": "primitive_force",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_one_unread_position_primitive_rotation_compensation.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/independent_one_unread_rotation_and_clean_badge_review.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2099"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_one_unread_position_primitive_rotation_compensation.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/one_raw_site_ward_and_clean_badge_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2099"
+      ],
+      "reviewer_id": "coherent_gap",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_full_record_logarithmic_position_resolution_ward.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/independent_global_blurred_ward_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2099"
+      ],
+      "reviewer_id": "independent_frontier",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_full_record_logarithmic_position_resolution_ward.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/review-raw-ward-and-microswap.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2100"
+      ],
+      "reviewer_id": "primitive_force",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_clean_primitive_one_site_occupation_transfer.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/independent_one_unread_rotation_and_clean_badge_review.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2100"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_clean_primitive_one_site_occupation_transfer.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/one_raw_site_ward_and_clean_badge_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2100"
+      ],
+      "reviewer_id": "primitive_force",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_five_residue_primitive_pin_context_exchange.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/independent_five_residue_primitive_pin_context_exchange_review.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2100"
+      ],
+      "reviewer_id": "independent_frontier",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_five_residue_primitive_pin_context_exchange.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/review-raw-ward-and-microswap.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2101"
+      ],
+      "reviewer_id": "primitive_force",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-primitive-residual-description-length-and-innovation-thresholds.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/independent_all_period_tube_and_description_review.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2101"
+      ],
+      "reviewer_id": "primitive_force",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-all-proper-period-force-tubes-coherent-primitive-deletion.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/independent_all_period_tube_and_description_review.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2101"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-near-period-union-scale-and-energy-companion-corrected.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/near_period_tolerance_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2102"
+      ],
+      "reviewer_id": "inverse_native",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/odd_unweighted_peak_inverse_and_two_crystal_instability.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/odd_unweighted_crystal_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2102"
+      ],
+      "reviewer_id": "independent_frontier",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/exact_trace_packet_cubic_phase_ambiguity.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/review-cubic-trace-packet-comparator.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2103"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_closed_gauge_low_rank_scatterers_and_signed_occupation_gaf.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/low_rank_signed_occupation_gaf_independent_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2104"
+      ],
+      "reviewer_id": "inverse_native",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_physical_parameter_marked_gaussian_analytic_field.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/physical_parameter_gaf_independent_inverse_audit.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2104"
+      ],
+      "reviewer_id": "spectral_breakthrough",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_closed_gauge_parameter_gaussian_field_zeros.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/closed_gauge_gaussian_and_zeros_independent_audit_v2.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2104"
+      ],
+      "reviewer_id": "independent_frontier",
+      "roles": [
+        "logic_and_sources",
+        "counterexample"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_classical_gauge_metric_multiparameter_marked_field.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/review-classical-gauge-multiparameter-field.md",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2097"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/literal_native_multilag_fair_color_vector.md",
+        "mathematics/fixed-map/literal_native_periodic_onsite_color_through33.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2097_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2098"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_literal_force_poisson_intensity_strict_spatial_order.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2098_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2099"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_one_unread_position_primitive_rotation_compensation.md",
+        "mathematics/fixed-map/native_full_record_logarithmic_position_resolution_ward.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2099_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2100"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_clean_primitive_one_site_occupation_transfer.md",
+        "mathematics/fixed-map/native_five_residue_primitive_pin_context_exchange.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2100_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2101"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-primitive-residual-description-length-and-innovation-thresholds.md",
+        "mathematics/fixed-map/native-all-proper-period-force-tubes-coherent-primitive-deletion.md",
+        "mathematics/fixed-map/native-near-period-union-scale-and-energy-companion-corrected.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2101_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2102"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/odd_unweighted_peak_inverse_and_two_crystal_instability.md",
+        "mathematics/fixed-map/exact_trace_packet_cubic_phase_ambiguity.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2102_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2103"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_closed_gauge_low_rank_scatterers_and_signed_occupation_gaf.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2103_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2104"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "numerical",
+        "counterexample",
+        "lean"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_physical_parameter_marked_gaussian_analytic_field.md",
+        "mathematics/fixed-map/native_closed_gauge_parameter_gaussian_field_zeros.md",
+        "mathematics/fixed-map/native_classical_gauge_metric_multiparameter_marked_field.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/2104_independent_replays.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2097"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/literal_native_multilag_fair_color_vector.md",
+        "mathematics/fixed-map/literal_native_periodic_onsite_color_through33.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2098"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_literal_force_poisson_intensity_strict_spatial_order.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2099"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_one_unread_position_primitive_rotation_compensation.md",
+        "mathematics/fixed-map/native_full_record_logarithmic_position_resolution_ward.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2100"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_clean_primitive_one_site_occupation_transfer.md",
+        "mathematics/fixed-map/native_five_residue_primitive_pin_context_exchange.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2101"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native-primitive-residual-description-length-and-innovation-thresholds.md",
+        "mathematics/fixed-map/native-all-proper-period-force-tubes-coherent-primitive-deletion.md",
+        "mathematics/fixed-map/native-near-period-union-scale-and-energy-companion-corrected.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2102"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/odd_unweighted_peak_inverse_and_two_crystal_instability.md",
+        "mathematics/fixed-map/exact_trace_packet_cubic_phase_ambiguity.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2103"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_closed_gauge_low_rank_scatterers_and_signed_occupation_gaf.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json",
+      "result": "PASS"
+    },
+    {
+      "claims": [
+        "BGS-TRACE-2104"
+      ],
+      "reviewer_id": "neumann_handoff_union",
+      "roles": [
+        "presentation"
+      ],
+      "targets": [
+        "mathematics/fixed-map/native_physical_parameter_marked_gaussian_analytic_field.md",
+        "mathematics/fixed-map/native_closed_gauge_parameter_gaussian_field_zeros.md",
+        "mathematics/fixed-map/native_classical_gauge_metric_multiparameter_marked_field.md"
+      ],
+      "path": "evidence/research/neumann_20261228_frontier_wave_4/canonical_append_layout.json",
+      "result": "PASS"
+    }
+  ],
+  "scope": "The finite n=33 native separation, selected signed totals and common-gauge fields do not evaluate the original unmarked asymptotic. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged."
+}

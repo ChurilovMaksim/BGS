@@ -1,5 +1,7 @@
 # Theorem families and their limits
 
+Eight reviewed rows preserve actual finite native color comparisons, sector-specific signed physical records, structural comparison examples and explicitly marked analytic fields. The finite n=33 native separation, selected signed totals and common-gauge fields do not evaluate the original unmarked asymptotic. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
 Eight scope-specific results connect true native signed force statistics, bounded finite spectral-flow readouts, computable sine color targets, curvature and inverse-cost bounds, and positive closed-history moving-line Poisson laws. The finite n=32 native bit separation and the positive marked closed-history limits are not an asymptotic result about the unmarked eigenangles. The original BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
 
 Nine scoped claims add native force Plancherel/window laws, primitive density and exchange compensation, coupled gauges, sparse and nonlinear position calendars, precise critical-clock excess, a peak-curvature involution and one-bit spectral readout. Native claims concern precisely their stated observables; comparison spectra, randomized marks and reference laws do not select the original unmarked process. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
@@ -1259,7 +1261,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2033 registered claims: 1962 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2041 registered claims: 1970 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1426,7 +1428,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1923 claims)
+### TRACE family (1931 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3353,5 +3355,13 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2094` | **PROVED** | Native peak-curvature bulk balance, sharp logarithmic scale and ordinary Clark transition volume |
 | `BGS-TRACE-2095` | **PROVED** | Nyquist inverse cost controls factorial crowding and quantitatively detects the clock |
 | `BGS-TRACE-2096` | **PROVED** | Native all-date moving-line Poisson laws: every fixed tensor degree, with a polynomial slope library at degree one |
+| `BGS-TRACE-2097` | **PROVED** | Literal finite secular-color recurrence through level 33 and multi-lag color vectors |
+| `BGS-TRACE-2098` | **PROVED** | Strict spatial ordering of the literal signed force-hit intensity |
+| `BGS-TRACE-2099` | **PROVED** | Native high-force cancellation with one unread raw site and with all positions observed at logarithmic resolution |
+| `BGS-TRACE-2100` | **PROVED** | Conditional compensation on genuine clean primitive occupations and five microscopic force residues |
+| `BGS-TRACE-2101` | **PROVED** | Description length, innovations and coherent deletion in all-proper-period force tubes |
+| `BGS-TRACE-2102` | **PROVED** | Finite odd unweighted peak inversion and exact trace-packet ambiguity for comparison spectra |
+| `BGS-TRACE-2103` | **PROVED** | Closed-gauge low-rank perturbations and the signed occupation-amplitude analytic field |
+| `BGS-TRACE-2104` | **PROVED** | Physical common-mark Gaussian analytic fields, sparse gauge anchors and the classical parameter metric |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

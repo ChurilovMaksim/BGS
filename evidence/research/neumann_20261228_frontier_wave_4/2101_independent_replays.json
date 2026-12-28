@@ -1,0 +1,205 @@
+{
+  "schema": "scoped-cold-replays-v1",
+  "claim": "BGS-TRACE-2101",
+  "result": "PASS",
+  "reviewer": "neumann_handoff_union",
+  "source_hashes": {
+    "mathematics/fixed-map/native-primitive-residual-description-length-and-innovation-thresholds.md": "ba263cf759ee0ed3a01e2050f05977f597cc2f2656eb8f198c1c5de3ffc34b8d",
+    "mathematics/fixed-map/native-all-proper-period-force-tubes-coherent-primitive-deletion.md": "536519fa500edc7ff7bd7ec757a9e701a666ee3a65c9462a150fde62495b0604",
+    "mathematics/fixed-map/native-near-period-union-scale-and-energy-companion-corrected.md": "1157a107b50e268dace1ecbf81335a276879234995689c4ec3204a59cc0fa99d"
+  },
+  "replays": [
+    {
+      "id": "2101",
+      "source": "computations/verification/verify_force_description_period_tubes.py",
+      "sha256": "731e2b1e97cf5c9ac2dcb2e366c30059e932628fc7492213aa053c5fdb11f588",
+      "local_module_sha256": {
+        "computations/verification/verify_moving_offset_library_fibres.py": "c92ffb38ba953e07049f1d68dc968a88223c2cde4dc672ff244d7a4a739bcc83"
+      },
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "d0ff1dac2da2adb1378d02dabe6a322a70cf86de568f633b1b52d27f349fa528",
+          "output_bytes": 329
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "d0ff1dac2da2adb1378d02dabe6a322a70cf86de568f633b1b52d27f349fa528",
+          "output_bytes": 329
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "d0ff1dac2da2adb1378d02dabe6a322a70cf86de568f633b1b52d27f349fa528",
+          "output_bytes": 329
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "d0ff1dac2da2adb1378d02dabe6a322a70cf86de568f633b1b52d27f349fa528",
+          "output_bytes": 329
+        }
+      ],
+      "seconds": 2.64,
+      "stdout": "PASS 7014 complete finite folded-tube/force-saturation records, 77 distinct kernel-template classes; 16 overlapping period hits requiring union deduplication; 7 full-group Wiener normalization checks; 48 exact sparse-innovation subgroup counts and 29511 all-positive clean primitive-period equivalence fixtures at literal 41^70.\n"
+    },
+    {
+      "id": "2101",
+      "source": "formalization/Bgs/ForceDescriptionPeriodTubesFinite.lean",
+      "sha256": "2563bede9a3ace0c0fc4c42c14869677b65089fd3216d6b26b709406170bf86e",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 5.55,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2101",
+      "source": "computations/verification/verify_independent_unread_periodic_companions.py",
+      "sha256": "abbc15adb3fd5a4b56e10194ad2e9dab4425401c1817457e21e5fd4f129fd46a",
+      "local_module_sha256": {
+        "computations/verification/verify_native_cyclic_force_codes_finite.py": "6d7fb9627e925faa6c8db4b572e7ec66f60e6f71f3095ca9433b0610c89b755c"
+      },
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "68de777bdf89ed805b0a121aaaf7450edbe187d082576f80c053dc74f72a9736",
+          "output_bytes": 980
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 0.97,
+      "stdout": "{\"checks\": {\"actual_literal_gap_badge_positive_margins\": 1, \"actual_native_four_image_flatness_constant\": 1, \"arbitrary_prefix_word_lower_cardinality\": 13, \"every_other_common_site_edit_forces_unequal_integer_histogram\": 68380, \"exact_distinct_translated_folded_defect_tubes_disjoint\": 13, \"exhaustive_true_saturated_folded_defect_fibres\": 5, \"finite_chain_exact_nonzero_phase_orthogonality\": 600, \"fixed_ordered_weyl_history_single_exact_external_frequency\": 600, \"literal_ramified_common_translation_pinned_four_bare_edges\": 600, \"no_duplicate_scalar_pedestal\": 5, \"no_wrap_large_clean_box_force_period_exact\": 13, \"normalized_fourier_l1_subgroup_zero_extension\": 13, \"single_common_edit_of_rotation_has_exact_two_mismatches\": 1050, \"sparse_innovation_range_index_count\": 29, \"true_unmatched_permutation_exterior_cauchy_n_squared\": 33}, \"scope\": \"independent finite controls on exact Weyl phases, histograms, saturated tubes, not proof of analytic estimates\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "id": "2101",
+      "source": "computations/verification/verify_near_period_union_scale.py",
+      "sha256": "19866de34c855cb93f91bdb95e57a6662a9ccefa7553212faccf98904c67f1d7",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "ba7d65a791214e016b0dafa9696b0345c29f54bcbec671cb16355c04bac67975",
+          "output_bytes": 145
+        },
+        {
+          "mode": "-O",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "ba7d65a791214e016b0dafa9696b0345c29f54bcbec671cb16355c04bac67975",
+          "output_bytes": 145
+        },
+        {
+          "mode": "-OO",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "ba7d65a791214e016b0dafa9696b0345c29f54bcbec671cb16355c04bac67975",
+          "output_bytes": 145
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "EXPLICIT_CHECKS",
+          "exit": 0,
+          "stdout_sha256": "ba7d65a791214e016b0dafa9696b0345c29f54bcbec671cb16355c04bac67975",
+          "output_bytes": 145
+        }
+      ],
+      "seconds": 0.82,
+      "stdout": "PASS 59453 divisor refinements, 997 true-force image memberships, 3 exact divisor-clock incidence identities, 1 signed-overlap negative control.\n"
+    },
+    {
+      "id": "2101",
+      "source": "formalization/Bgs/NearPeriodScaleFinite.lean",
+      "sha256": "3b92d111f8552fe699729fbf94f611c4352b3661671dfa2db15e1ebcc7d317ba",
+      "local_module_sha256": {},
+      "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "status": "PASS",
+      "exit": 0,
+      "output": "",
+      "seconds": 1.46,
+      "finite_scope": "Standalone registered finite lemmas, pinned Lean 4.33.1 with warnings as errors; the entire analytic statement is not a Lean theorem."
+    },
+    {
+      "id": "2101",
+      "source": "computations/verification/verify_fold_scale_and_weyl_cone_independent.py",
+      "sha256": "81f7e2f5d0b4369530d921dfd0df562a017ea048c2ab2372ca3d936fef6e91fb",
+      "local_module_sha256": {},
+      "status": "PASS",
+      "actualPython": "3.12.16",
+      "contains_python_assert": false,
+      "cases": [
+        {
+          "mode": "normal",
+          "status": "RUN",
+          "exit": 0,
+          "stdout_sha256": "038364a24b7686deedf9b2fc73d8814fb5b116b4184a024c1b17cfaaa69d0745",
+          "output_bytes": 798
+        },
+        {
+          "mode": "-O",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "-OO",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        },
+        {
+          "mode": "PYTHONOPTIMIZE",
+          "status": "REFUSED",
+          "exit": 1,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "output_bytes": 0
+        }
+      ],
+      "seconds": 1.03,
+      "stdout": "{\"fold_scale\": {\"clock_count_multiple_reciprocal_not_spectral_weight\": 5, \"complete_force_images_nest_without_injectivity\": 102, \"exact_prime_maximal_force_image_union\": 18, \"exact_raw_split_columns_with_floors\": 3696, \"normalized_nonzero_Parseval_no_grid_factor\": 16, \"overlapping_signed_union_not_sum_negative_control\": 4, \"positive_union_energy_bound_after_normalization\": 4}, \"scope\": \"finite checks of formulas, not asymptotic numerical extrapolation\", \"true_weyl_cone\": {\"actual_fourier_first_moment_direct_DFT\": 1, \"endpoint_weights_cost_only_vertical_height\": 4076, \"exact_nine_tier_layer_cake_gain\": 1, \"finite_centered_conic_core_weight_decrease\": 6524, \"physical_finite_Weyl_commutator_lift_modulus\": 72, \"true_native_Weyl_column_l2_not_l1\": 24, \"two_sided_entropy_endpoint_margin\": 1}}\n"
+    }
+  ]
+}

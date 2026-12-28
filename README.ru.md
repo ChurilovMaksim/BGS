@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**2033 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2096.**
-Доказано в заявленном объёме: 1962; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2041 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2104.**
+Доказано в заявленном объёме: 1970; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,14 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
+| [BGS-TRACE-2104](mathematics/fixed-map/registration_trace_2104.md) | Physical common-mark Gaussian analytic fields, sparse gauge anchors and the classical parameter metric | proved |
+| [BGS-TRACE-2103](mathematics/fixed-map/registration_trace_2103.md) | Closed-gauge low-rank perturbations and the signed occupation-amplitude analytic field | proved |
+| [BGS-TRACE-2102](mathematics/fixed-map/registration_trace_2102.md) | Finite odd unweighted peak inversion and exact trace-packet ambiguity for comparison spectra | proved |
+| [BGS-TRACE-2101](mathematics/fixed-map/registration_trace_2101.md) | Description length, innovations and coherent deletion in all-proper-period force tubes | proved |
+| [BGS-TRACE-2100](mathematics/fixed-map/registration_trace_2100.md) | Conditional compensation on genuine clean primitive occupations and five microscopic force residues | proved |
+| [BGS-TRACE-2099](mathematics/fixed-map/registration_trace_2099.md) | Native high-force cancellation with one unread raw site and with all positions observed at logarithmic resolution | proved |
+| [BGS-TRACE-2098](mathematics/fixed-map/registration_trace_2098.md) | Strict spatial ordering of the literal signed force-hit intensity | proved |
+| [BGS-TRACE-2097](mathematics/fixed-map/registration_trace_2097.md) | Literal finite secular-color recurrence through level 33 and multi-lag color vectors | proved |
 | [BGS-TRACE-2096](mathematics/fixed-map/registration_trace_2096.md) | Native all-date moving-line Poisson laws: every fixed tensor degree, with a polynomial slope library at degree one | proved |
 | [BGS-TRACE-2095](mathematics/fixed-map/registration_trace_2095.md) | Nyquist inverse cost controls factorial crowding and quantitatively detects the clock | proved |
 | [BGS-TRACE-2094](mathematics/fixed-map/registration_trace_2094.md) | Native peak-curvature bulk balance, sharp logarithmic scale and ordinary Clark transition volume | proved |
@@ -136,14 +144,6 @@ $$
 | [BGS-TRACE-2091](mathematics/fixed-map/registration_trace_2091.md) | All-divisor discarded primitive rotation partition and signed microscopic force-hit intensity | proved |
 | [BGS-TRACE-2090](mathematics/fixed-map/registration_trace_2090.md) | Complete dilute native discrepancy records, moving offset libraries and whole-force-fibre saturation | proved |
 | [BGS-TRACE-2089](mathematics/fixed-map/registration_trace_2089.md) | Syndetic native primitive phase compensation and conditional microscopic-halo cancellation | proved |
-| [BGS-TRACE-2088](mathematics/fixed-map/registration_trace_2088.md) | One bit of the absolute secular slope is reversible, even at microscopic scale | proved |
-| [BGS-TRACE-2087](mathematics/fixed-map/registration_trace_2087.md) | The intrinsic weighted gap peaks are a reversible microscopic observable | proved |
-| [BGS-TRACE-2086](mathematics/fixed-map/registration_trace_2086.md) | Positive Paley–Wiener excess forces robust failure of typical critical-clock spectral isolation | proved |
-| [BGS-TRACE-2085](mathematics/fixed-map/registration_trace_2085.md) | Actual moving nonlinear relabeling calendars: relative survival, exact no-return background and signed primitive remainder | proved |
-| [BGS-TRACE-2084](mathematics/fixed-map/registration_trace_2084.md) | Complete primitive signed deletion on sparse microscopic position-relation calendars | proved |
-| [BGS-TRACE-2083](mathematics/fixed-map/registration_trace_2083.md) | Exponentially opposed local exchange sectors inside surviving primitive native position forces | proved |
-| [BGS-TRACE-2082](mathematics/fixed-map/registration_trace_2082.md) | Independent intensity limits for multiplexed native probes driven by one common closed gauge | proved |
-| [BGS-TRACE-2081](mathematics/fixed-map/registration_trace_2081.md) | Diverging physical primitive coherent subtotals on density-one clocks with negligible Plancherel energy | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 
