@@ -1,0 +1,78 @@
+{
+  "claim": "BGS-TRACE-2097",
+  "frozen_inputs": [
+    {
+      "title": "Coordinated finite native eight- and four-bit vectors at one common origin",
+      "direct_inputs": [
+        "BGS-TRACE-2092 both source-specific results (overall two-position return/Slater + integrated Cayley transport through n32)",
+        "BGS-TRACE-2093 BV gap endpoint count only for optional positional jitter"
+      ],
+      "external_applications": [],
+      "scope": "Fixed lag H=41^5/5, kH; every 5≤n≤31 eight-bit TV>.82; n=32 four-bit TV>.43. Small n can wrap. Finite, no asymptotic or true law at n>32 in this source.",
+      "status": "independent source audit, independent finite replay, author normal/optimized finite replay, pinned Lean 4.33.1 kernel checks passed; no new remote writes",
+      "files": {
+        "source": {
+          "path": "inverse/literal_native_multilag_fair_color_vector.md",
+          "sha256": "9d8ae4451d455dfde49416c2b7ae09f16428695afdccf8019ccfd8cc3dca7721"
+        },
+        "author_replay": {
+          "path": "inverse/verify_multilag_fair_color_vector.py",
+          "sha256": "c5ef977c0d9c54107e9a774946104557bd71e137de1d4efc088d16fc5c372412"
+        },
+        "author_Lean": {
+          "path": "inverse/MultilagOnsiteColorFinite.lean",
+          "sha256": "9fcb5f049d1656889ee170ab9c49d285c25659d13fdeb6e3b4d42a5cb9dc99d4"
+        },
+        "independent_review": {
+          "path": "audit/review-physical-intensity-and-multilag.md",
+          "sha256": "2d61c8eb2d785d3b266ca1d22e4ca25eba104a340ff965a41525bc792d6b6926"
+        },
+        "independent_replay": {
+          "path": "audit/verify_lit_gauge_outliers_and_order.py",
+          "sha256": "77b73aa902079ce839e82e3e395ddd7d9c294b8e14046c7433e863747489c374"
+        },
+        "independent_output": {
+          "path": "audit/lit-gauge-outliers-and-order.txt",
+          "sha256": "c14b689cdea7fc3b6015ee62871fafb2e21ae800f248c3c227f0810225bd1f4a"
+        }
+      }
+    },
+    {
+      "title": "Periodic dominant onsite transport and literal color return at N=41^33",
+      "direct_inputs": [
+        "BGS-TRACE-834: native_n33_independent_geometric_sign.md Part I+II.1; physical_native_41_n33_common_diagonal_certificate.md §§B-C",
+        "BGS-TRACE-2092 first source (b7abb1bd): flat matched-label color transport, contamination, sine pair bound",
+        "same-row multi-lag source 9d8ae445 (optional sine triple bound only; not used for pair)"
+      ],
+      "external_applications": [],
+      "scope": "TRUE original U_N, τ=10^-80, level n=33 only. All signed regular shifts retained, common seam, H-periodic fast template. Actual p_N(H)>.3184 vs sine<.290; optional all-equal triple >.4552 vs <.317. No infinite subsequence result. TRACE1600/2092 signed-flow through n32 are comparisons only here.",
+      "status": "independent source audit, independent finite replay, author normal/optimized finite replay, pinned Lean 4.33.1 kernel checks passed; no new remote writes",
+      "files": {
+        "source": {
+          "path": "inverse/literal_native_periodic_onsite_color_through33.md",
+          "sha256": "1c2757c618f7525aa48a2e11ec254443e87445659734de55323313d93c52c310"
+        },
+        "author_replay": {
+          "path": "inverse/verify_periodic_onsite_color_level33.py",
+          "sha256": "4258b84d349a9e60e9da221b0ff2e9bca7beb7dfcce93ce4958446b2a19c4397"
+        },
+        "author_Lean": {
+          "path": "inverse/MultilagOnsiteColorFinite.lean",
+          "sha256": "9fcb5f049d1656889ee170ab9c49d285c25659d13fdeb6e3b4d42a5cb9dc99d4"
+        },
+        "independent_review": {
+          "path": "spectral/native_n33_periodic_onsite_color_independent_audit.md",
+          "sha256": "e916d1ac6c9cc0d6c9afc03de5cb720bab8225bc1fb78a038f948fffdd4232fd"
+        },
+        "independent_replay": {
+          "path": "spectral/verify_n33_periodic_onsite_independent.py",
+          "sha256": "20982bbac2de33876f00d3da84bcbfc7f00e0b9f4ec754d1dc50de6de64e4887"
+        },
+        "independent_output": {
+          "path": "spectral/verify_n33_periodic_onsite_independent.log",
+          "sha256": "4dff11e1d8a081225f32d30e6d31c47576406b39a5d03914784f5eb0cb3e2370"
+        }
+      }
+    }
+  ]
+}

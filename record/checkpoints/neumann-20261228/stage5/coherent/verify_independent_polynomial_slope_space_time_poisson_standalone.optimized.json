@@ -1,0 +1,18 @@
+{
+  "refusals": {
+    "-O": {
+      "exit": 1,
+      "message": "RuntimeError: No optimized execution is allowed."
+    },
+    "-OO": {
+      "exit": 1,
+      "message": "RuntimeError: No optimized execution is allowed."
+    },
+    "PYTHONOPTIMIZE=1": {
+      "exit": 1,
+      "message": "RuntimeError: No optimized execution is allowed."
+    }
+  },
+  "script": "verify_independent_polynomial_slope_space_time_poisson_standalone.py",
+  "sha256": "ba01c7546792cb0fe4bd9a9a995de2393b61af2955bfe925b9a198f897a66f25"
+}

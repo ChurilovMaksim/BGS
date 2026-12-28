@@ -1,0 +1,319 @@
+{
+  "base": "438ecf4bc3327c28d70726da1d167acd656d549a",
+  "claims": {
+    "2089": [
+      {
+        "source": {
+          "path": "audit/native-syndetic-occupation-separated-primitive-phase-compensation.md",
+          "sha256": "b07187312a8fb4eb96bb969e8493e68f0cf81b16bbad0bd364395a8643d8135f"
+        },
+        "author_verifier": [
+          {
+            "path": "audit/verify_syndetic_occupation_separated.py",
+            "sha256": "8e9ad8b8fee004787b1780274b44abe6448924f79c9f4ca0c93125df10bb2b62"
+          }
+        ],
+        "lean": [
+          {
+            "path": "audit/SyndeticOccupationSeparatedFinite.lean",
+            "sha256": "0ba628a5b5e2113df82707d31a375721a4f467e7b9092208271889f02f1a214f"
+          }
+        ],
+        "author_execution": [
+          {
+            "path": "audit/syndetic-phase-receipt.txt",
+            "sha256": "0d78751181bcb333e236f025067a62933ac69722e53d5b13b923ca2a22cd6005"
+          }
+        ],
+        "independent_review": [
+          {
+            "path": "primitive/independent_syndetic_occupation_phase_compensation_review.md",
+            "sha256": "9032b9117c9f56d0bfafe7e545819d4c85e62f3dee54a916c6271e0718d889b0"
+          }
+        ],
+        "independent_replay_and_output": [
+          {
+            "path": "primitive/verify_native_local_swap_phase_finite.py",
+            "sha256": "5aa696dc6458b90ee087efe197e491843d5e840f44b2f040a8f8f28404f9a56b"
+          },
+          {
+            "path": "primitive/local-swap-phase-replay.json",
+            "sha256": "34d79c70be2ca0bb186d7759799aeccde2f932dc1fe0ee40dea4bface132592d"
+          },
+          {
+            "path": "primitive/local-swap-and-poisson-optimized-refusals.json",
+            "sha256": "881934455633c9d5cc4cf821b13f4a43bfab4cc41aa52263cd426d5a16d05a66"
+          }
+        ],
+        "required_local_import_sources": [],
+        "direct_dependencies": [
+          "BGS-TRACE-2083",
+          "BGS-FM-021",
+          "BGS-TRACE-473",
+          "BGS-TRACE-2064",
+          "BGS-TRACE-2066 (scope)"
+        ],
+        "precise_boundary": "Physical signed microclasses on specified calendar (not all force fibres). Syndetic primitive, macro total, histogram gap m/logN; opposite exponential sectors and exponentially small selected union.",
+        "notes": ""
+      },
+      {
+        "source": {
+          "path": "audit/native-microscopic-halo-conditional-force-cancellation.md",
+          "sha256": "c40d774bfd366474d096153a1418a61b4a874eb72820ffc58c1e00a07ef04c39"
+        },
+        "author_verifier": [
+          {
+            "path": "audit/verify_native_dilute_record_tv.py",
+            "sha256": "e7e78d2bc3134c9adc2e12c324855457daa5ca9576f70882f92f8421ea881a74"
+          }
+        ],
+        "lean": [
+          {
+            "path": "audit/HaloRecordCompensationFinite.lean",
+            "sha256": "e818e03e476a24325d982ea72ca18e5c93e3411eb7407e816b8961583b4264a2"
+          }
+        ],
+        "author_execution": [
+          {
+            "path": "audit/halo-microscopic-receipt.txt",
+            "sha256": "fbf076e03179f58f012f0f311447e1cd1454d914b212b81ca421fd110d8e3365"
+          }
+        ],
+        "independent_review": [
+          {
+            "path": "spectral/halo_conditional_force_independent_audit.md",
+            "sha256": "8a12a8b6d460adbc9432919b5239f5951b16dc368ef2e5dd7c1af982cea28f72"
+          }
+        ],
+        "independent_replay_and_output": [
+          {
+            "path": "primitive/verify_independent_dilute_records_and_cusps.py",
+            "sha256": "db80ec4ebbfaf436a8e0c2bd9e6f0f16c0a9666953a0fa1b7d1238f55bc5537b"
+          },
+          {
+            "path": "primitive/independent-dilute-and-cusp-replay.json",
+            "sha256": "bc034fc31254f1cc694881bd8cfce99051a17afaf9470352870ec962a3f8de1d"
+          }
+        ],
+        "required_local_import_sources": [
+          {
+            "path": "audit/verify_sparse_position_relation.py",
+            "sha256": "538b506712e36f2f1bec9850a3d009129f9bf520b14506a711ff5836543ddbf8"
+          }
+        ],
+        "direct_dependencies": [
+          "same claim: b0718731",
+          "BGS-FM-021",
+          "BGS-TRACE-473",
+          "BGS-TRACE-2083 (via b0718731)"
+        ],
+        "precise_boundary": "General relative halo cancellation on revealed records; absolute TV for specified compulsory-exchange family. Full force & histogram difference, not both absolute histograms, readable; selected-family not complete force fibres.",
+        "notes": "Author verifier uses verified physical generator builder by local module import: place verify_sparse_position_relation.py in same directory or on PYTHONPATH. Independent dilute script tests related true raw conditional record but not every halo inequality; spectral author additionally requested direct c40d-specific numeric. Exact independent analytic review already frozen."
+      }
+    ],
+    "2090": [
+      {
+        "source": {
+          "path": "audit/native-full-dilute-discrepancy-record-total-variation.md",
+          "sha256": "d9230422b83c4e82f144a7c681350e5066ca046f1bcd05326154daba8bc45a73"
+        },
+        "author_verifier": [
+          {
+            "path": "audit/verify_native_dilute_record_tv.py",
+            "sha256": "e7e78d2bc3134c9adc2e12c324855457daa5ca9576f70882f92f8421ea881a74"
+          }
+        ],
+        "lean": [
+          {
+            "path": "audit/DiluteRecordTVFinite.lean",
+            "sha256": "3fe1bc0b6d83b2c898499cadff7066d95efe8d9a8d64f57ae82f4ee5a5b23184"
+          }
+        ],
+        "author_execution": [
+          {
+            "path": "audit/dilute-record-TV-receipt.txt",
+            "sha256": "adbab6c3480cb9a50d3a81b88ddaf040fa576b4257b33c912fc2bb0975e6ec4e"
+          }
+        ],
+        "independent_review": [
+          {
+            "path": "primitive/independent_complete_dilute_record_audit.md",
+            "sha256": "dc4ecbfb1a912d5f748cd903fa1dd23e3cf4028746f24ff62712a0576fd4c7bc"
+          }
+        ],
+        "independent_replay_and_output": [
+          {
+            "path": "primitive/verify_independent_dilute_records_and_cusps.py",
+            "sha256": "db80ec4ebbfaf436a8e0c2bd9e6f0f16c0a9666953a0fa1b7d1238f55bc5537b"
+          },
+          {
+            "path": "primitive/independent-dilute-and-cusp-replay.json",
+            "sha256": "bc034fc31254f1cc694881bd8cfce99051a17afaf9470352870ec962a3f8de1d"
+          }
+        ],
+        "required_local_import_sources": [
+          {
+            "path": "audit/verify_sparse_position_relation.py",
+            "sha256": "538b506712e36f2f1bec9850a3d009129f9bf520b14506a711ff5836543ddbf8"
+          }
+        ],
+        "direct_dependencies": [
+          "BGS-FM-021",
+          "BGS-TRACE-473",
+          "BGS-TRACE-2057",
+          "BGS-TRACE-2064",
+          "BGS-TRACE-2066 (scope)"
+        ],
+        "precise_boundary": "All sparse mismatch sets (small fixed linear density and O(m/logN) short contacts) in native position basis, complete d/force/occupancy difference and ≥1−η raw position labels retained.",
+        "notes": ""
+      },
+      {
+        "source": {
+          "path": "audit/native-moving-offset-library-dilute-force-TV.md",
+          "sha256": "a2c82aa8bfed492845406cc8c4a117a2f45a4e760511afa560cfd385b3778e54"
+        },
+        "author_verifier": [
+          {
+            "path": "audit/verify_moving_offset_library_fibres.py",
+            "sha256": "c92ffb38ba953e07049f1d68dc968a88223c2cde4dc672ff244d7a4a739bcc83"
+          }
+        ],
+        "lean": [
+          {
+            "path": "audit/MovingOffsetKernelSaturationFinite.lean",
+            "sha256": "0632fcddda34c45a4da2dce7438bed866516a8c28444b09ca0b0c4152a994696"
+          }
+        ],
+        "author_execution": [
+          {
+            "path": "audit/moving-complete-force-receipt.txt",
+            "sha256": "506e8ec69864ef725cc602c9a1610436ffaa2d5bf80cc2c597bb98f15efb941c"
+          }
+        ],
+        "independent_review": [
+          {
+            "path": "primitive/independent_moving_tubes_and_full_fibre_saturation.md",
+            "sha256": "6e1ea7cbdd6490031f580ea81c602494c70a0f9f1f9ca716fb5bce0a6dd7100c"
+          }
+        ],
+        "independent_replay_and_output": [
+          {
+            "path": "primitive/verify_independent_moving_tubes_and_saturation.py",
+            "sha256": "de135eb9db334b29df498a95034f0b8f2ca5ffbd0e1c4c6a2007eaac55d35b27"
+          },
+          {
+            "path": "primitive/independent-moving-tubes-replay.json",
+            "sha256": "0b246df5b14807a3a62d080fd7ef3892d56049d9b4f8aefc61f323b163612d12"
+          }
+        ],
+        "required_local_import_sources": [],
+        "direct_dependencies": [
+          "same claim: d9230422",
+          "BGS-TRACE-2053",
+          "BGS-TRACE-557",
+          "BGS-TRACE-2057",
+          "BGS-TRACE-2064"
+        ],
+        "precise_boundary": "Any deterministic changing offset template including arbitrary zero pattern. Entire offset and force, most raw positions, but not generally full histogram difference on moving nonzero background.",
+        "notes": ""
+      },
+      {
+        "source": {
+          "path": "audit/native-complete-force-fibres-dilute-library-saturation.md",
+          "sha256": "66653055f066699850fbc6a0383ad2a93640463694a0f63a2344496060c57e03"
+        },
+        "author_verifier": [
+          {
+            "path": "audit/verify_moving_offset_library_fibres.py",
+            "sha256": "c92ffb38ba953e07049f1d68dc968a88223c2cde4dc672ff244d7a4a739bcc83"
+          }
+        ],
+        "lean": [
+          {
+            "path": "audit/MovingOffsetKernelSaturationFinite.lean",
+            "sha256": "0632fcddda34c45a4da2dce7438bed866516a8c28444b09ca0b0c4152a994696"
+          }
+        ],
+        "author_execution": [
+          {
+            "path": "audit/moving-complete-force-receipt.txt",
+            "sha256": "506e8ec69864ef725cc602c9a1610436ffaa2d5bf80cc2c597bb98f15efb941c"
+          }
+        ],
+        "independent_review": [
+          {
+            "path": "primitive/independent_moving_tubes_and_full_fibre_saturation.md",
+            "sha256": "6e1ea7cbdd6490031f580ea81c602494c70a0f9f1f9ca716fb5bce0a6dd7100c"
+          }
+        ],
+        "independent_replay_and_output": [
+          {
+            "path": "primitive/verify_independent_moving_tubes_and_saturation.py",
+            "sha256": "de135eb9db334b29df498a95034f0b8f2ca5ffbd0e1c4c6a2007eaac55d35b27"
+          },
+          {
+            "path": "primitive/independent-moving-tubes-replay.json",
+            "sha256": "0b246df5b14807a3a62d080fd7ef3892d56049d9b4f8aefc61f323b163612d12"
+          }
+        ],
+        "required_local_import_sources": [],
+        "direct_dependencies": [
+          "same claim: a2c82aa8",
+          "BGS-TRACE-2064",
+          "BGS-TRACE-2066 (scope)"
+        ],
+        "precise_boundary": "All COMPLETE force fibres in L(library+allowed errors) after saturating by ker L; exp(-cm) unnormalized ℓ¹. Explicit exp(Ω(m logN)) all-date macro-nonzero clean primitive region. Not unrestricted residual/BGS.",
+        "notes": ""
+      }
+    ]
+  },
+  "test_coverage": "Pinned Lean 4.33.1 Std or Lean kernels only; analytic large-N mathematics not kernel-formalized. Verify remote exact-head gates separately.",
+  "imports": {
+    "verify_native_dilute_record_tv.py": [
+      "verify_sparse_position_relation.py (frozen above)",
+      "numpy",
+      "mpmath"
+    ],
+    "verify_moving_offset_library_fibres.py": [
+      "numpy"
+    ],
+    "verify_syndetic_occupation_separated.py": [
+      "numpy"
+    ]
+  },
+  "independent_import_lines": {
+    "primitive/verify_independent_dilute_records_and_cusps.py": [
+      "from collections import Counter,defaultdict",
+      "from itertools import product",
+      "from decimal import Decimal as D,getcontext",
+      "from math import gcd",
+      "from fractions import Fraction as F",
+      "import json",
+      "import numpy as np",
+      "from verify_native_cyclic_force_codes_finite import I,Z,roots,mats,house,nrm,mul,bar,sm,add,shift"
+    ],
+    "primitive/verify_independent_moving_tubes_and_saturation.py": [
+      "from collections import Counter,defaultdict",
+      "from itertools import product,combinations",
+      "from random import Random",
+      "from math import gcd",
+      "import json",
+      "from verify_native_cyclic_force_codes_finite import I,Z,roots,house,mats,eye,add,bar,mul,sm,nrm,L,shift,period,plus"
+    ],
+    "primitive/verify_native_local_swap_phase_finite.py": [
+      "from collections import Counter",
+      "from itertools import product,combinations",
+      "from fractions import Fraction as F",
+      "from math import gcd,prod",
+      "from random import Random",
+      "import json",
+      "from verify_native_cyclic_force_codes_finite import I,Z,roots,mats,house,nrm,mul,bar,sm,add"
+    ]
+  },
+  "required_independent_native_helper_sources": [
+    {
+      "path": "primitive/verify_native_cyclic_force_codes_finite.py",
+      "sha256": "6d7fb9627e925faa6c8db4b572e7ec66f60e6f71f3095ca9433b0610c89b755c"
+    }
+  ]
+}

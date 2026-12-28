@@ -1,0 +1,537 @@
+{
+  "date": "2026-12-28",
+  "base": "1035052a98127b6fad7d5ade56a411a5cf94025f",
+  "status": "FIFTH DURABLE RESEARCH CHECKPOINT. Exact evolving candidate proofs, independent review and finite evidence; not the canonical registered tree, not approved for merge. Original BGS and TRACE005 OPEN. Only new/changed assets since stages 1–4.",
+  "files": [
+    {
+      "path": "audit/EnhancedGaugeOutliersFinite.lean",
+      "sha256": "8d2306af0d9234730eadf156aea12df2430da691b992d7d5709d892fa379695f",
+      "git_blob": "ffeca9cfa18c21a8e5e07e93ec249dfbb41e19a9"
+    },
+    {
+      "path": "audit/NearPeriodScaleFinite.lean",
+      "sha256": "3b92d111f8552fe699729fbf94f611c4352b3661671dfa2db15e1ebcc7d317ba",
+      "git_blob": "77a14909e9254e55775c3e09facccf376327bda2"
+    },
+    {
+      "path": "audit/OscillatoryPositionRampFinite.lean",
+      "sha256": "fd06cdd7ac47913f5cd358a99da8f22c70d94202c5fe9f1bb8034f068505e21a",
+      "git_blob": "3d3b0b706a6e5c235546c89feaf921a55b284d41"
+    },
+    {
+      "path": "audit/cayley-spectral-flow-independent.txt",
+      "sha256": "d47ffcda423960d799c8da9340709d8b68ac725cdd59ac351759d2b0346005e3",
+      "git_blob": "3cab345dcd3263ed083a1b9a90595006a6740a39"
+    },
+    {
+      "path": "audit/exact-spectral-metric-independent.txt",
+      "sha256": "09f86727f868bcdf853bb74c2f6411b54485465c6a39d01331b3e30cf01b200b",
+      "git_blob": "97ebd2458da8b859c084b5b34b7faa52a550d2f2"
+    },
+    {
+      "path": "audit/lit-gauge-outliers-and-order.txt",
+      "sha256": "c14b689cdea7fc3b6015ee62871fafb2e21ae800f248c3c227f0810225bd1f4a",
+      "git_blob": "4ed7f8a72f41d810d39e07820d032109871b0963"
+    },
+    {
+      "path": "audit/native-enhanced-gauge-four-physical-outliers.md",
+      "sha256": "28f3e4868e69ca7d7403257ab2a043ff85295dccbedc2f40c7305766f57ef84d",
+      "git_blob": "16780a1b37e63f6b73aa64611e889b48c0df06cf"
+    },
+    {
+      "path": "audit/native-near-period-union-scale-and-energy-companion.md",
+      "sha256": "114daf3a19f2dd447e9091c2971363267322120a588f92533516c1e897b0f7b4",
+      "git_blob": "dba1dd96d8f17d1a5651213d4cdd960924e7e74e"
+    },
+    {
+      "path": "audit/native-position-chain-resolved-oscillatory-heisenberg-ramp.md",
+      "sha256": "f2f5443dafc10817838fa36c78dd3b38edf8e1abb5d1d735f9819702669f6022",
+      "git_blob": "71b19998ca768aeda4a1f0a2c8a1cc9cfcdd8a6a"
+    },
+    {
+      "path": "audit/near-period-union-scale.txt",
+      "sha256": "ba7d65a791214e016b0dafa9696b0345c29f54bcbec671cb16355c04bac67975",
+      "git_blob": "1c4ea7c9e465eda1ae4384a7669941a90136c135"
+    },
+    {
+      "path": "audit/oscillatory-position-ramp.txt",
+      "sha256": "bc648b4a7cf382718ece9891b00784ce4aa18ccba78ebaebbcfd690518fcdbcc",
+      "git_blob": "d1e95f4faeea8897420bc1b46b15bca14d722cd7"
+    },
+    {
+      "path": "audit/raw-ward-microswap-independent.txt",
+      "sha256": "e854b187dda96ba41d345d2e7f05f9e7fe40971d7fb1db4e524dfa18e70b8e5c",
+      "git_blob": "ea03b50da404ad32fdcf2b11b82c1994b854d64a"
+    },
+    {
+      "path": "audit/review-exact-spectral-classification.md",
+      "sha256": "c57441f81ed89594da9c65296a79c7323c0daf650c6a17483320cf7e2a1cab29",
+      "git_blob": "f255a26a016c5af457bb5c5624985bdbf53fb472"
+    },
+    {
+      "path": "audit/review-low-force-record-and-gaussian-field.md",
+      "sha256": "d4008aceee5f1a6cf83fce77b6399110eeb254ae441bf072613d1c9d7ed42d13",
+      "git_blob": "6bb547a492a4570990fb1c14b7156d280d555e8f"
+    },
+    {
+      "path": "audit/review-native-signed-cayley-flow-transport.md",
+      "sha256": "62b51bfc373c8c62dfe004813543721d375cde8e78b4b1c555eb0938a4b68c0b",
+      "git_blob": "875bbe219f7a5c620cddc9539557723b46b06dfe"
+    },
+    {
+      "path": "audit/review-physical-intensity-and-multilag.md",
+      "sha256": "2d61c8eb2d785d3b266ca1d22e4ca25eba104a340ff965a41525bc792d6b6926",
+      "git_blob": "e84b1d6bef494fd943cb7b17262cd5fae472249f"
+    },
+    {
+      "path": "audit/review-raw-ward-and-microswap.md",
+      "sha256": "562db0a3bea4403ef619eb98952ba9b2acf62547c5f0fe64a5406bd7956aaeac",
+      "git_blob": "a3a4df9844b3f2f785cfe3b19132144a50456588"
+    },
+    {
+      "path": "audit/verify_cayley_spectral_flow_transport_independent.py",
+      "sha256": "956fa862cbac6ad2d739c4db154fda4a0603968a32777dea6bae9b7e177b284d",
+      "git_blob": "e5cc7fed26b58abdaefc63b18bc2adf715448ead"
+    },
+    {
+      "path": "audit/verify_exact_spectral_metric_independent.py",
+      "sha256": "c4eb164a3ffae0d09a04fc6388eb5edbff08e8c046ea66a3b66fc1bb644fe213",
+      "git_blob": "db94bec70ae090699fc85f90d7c4e9f9caf580f9"
+    },
+    {
+      "path": "audit/verify_lit_gauge_outliers_and_order.py",
+      "sha256": "77b73aa902079ce839e82e3e395ddd7d9c294b8e14046c7433e863747489c374",
+      "git_blob": "038d795060371d91b3c52eb64a41bf75bb388b2d"
+    },
+    {
+      "path": "audit/verify_near_period_union_scale.py",
+      "sha256": "19866de34c855cb93f91bdb95e57a6662a9ccefa7553212faccf98904c67f1d7",
+      "git_blob": "399f687b5be9e9f8beaea8d686f31892eb6ade2a"
+    },
+    {
+      "path": "audit/verify_oscillatory_position_ramp.py",
+      "sha256": "dda04d06d0e182ea7c6ca61d1587cfb7c6554d2db820a191f1f05f0d0a476ac9",
+      "git_blob": "8d39bcfd3e95ff2c5d42c0e354f73545ce1763d3"
+    },
+    {
+      "path": "audit/verify_raw_ward_and_microswap_independent.py",
+      "sha256": "1232be397e290e0bf5dcfe797f29d5286b19e7a4dfa090d26b21ebdbbb493119",
+      "git_blob": "4f0547723b1fb63ef15bc9c2d16800ba19f5a082"
+    },
+    {
+      "path": "audit/verify_zero_fibre_and_force_clt_independent.py",
+      "sha256": "5cd9105002d53b7df13e29b2d56e829f26b46ebaf876a09c376491c19ed5a2a0",
+      "git_blob": "855d7c6f3d9439f834689a5b4412ec32340aab1c"
+    },
+    {
+      "path": "audit/wave3-2089-2090-reviewed-inputs.json",
+      "sha256": "6b7f2611bd105453063a98cd70a45cb4da72815c9f86d3a970980f9dc6a9d531",
+      "git_blob": "9377c138aef992f45ba0ebf7161ecd2d1f33119f"
+    },
+    {
+      "path": "audit/wave4-2101-source-map.json",
+      "sha256": "8b90cc230e83976c8752c0b0934cb723d6f85f2cf3d835f4c53ab7d31c78df1d",
+      "git_blob": "a64b288cda01ed373197a58571e0073a16c10c76"
+    },
+    {
+      "path": "audit/zero-fibre-force-clt-independent.txt",
+      "sha256": "0d17ae4908dc44365d26986d244ca05fc0c3ee597cc21723e1d8ebf74c70257a",
+      "git_blob": "9737fb9d4cf4f0a612f4da9aaafb436d4e924c0b"
+    },
+    {
+      "path": "coherent/NativeOneUnreadMicroscopicExchangeFinite.lean",
+      "sha256": "d865b319de6150b445a7183c33597e0d8561ad457630f7b35d72168e00c4230f",
+      "git_blob": "14d9ec80f15792539652d4777ef68cf388e2dbc5"
+    },
+    {
+      "path": "coherent/independent-polynomial-slope-space-time-poisson-standalone.json",
+      "sha256": "81e484c394378fbba657da5a6bca02f99423cb7718a72e4d18e4d88b8fab596f",
+      "git_blob": "b2e79f462b8b0caf01629f2058d2d04bcbe574c1"
+    },
+    {
+      "path": "coherent/independent-resolved-poisson-forces-and-slopes.json",
+      "sha256": "7ed003eed2e7c978700daa8a5de522ed54c537df1d550ae50b34132918447f1b",
+      "git_blob": "fc8c5d8ecefc4aaa5e271e0de13badaf782c1a1d"
+    },
+    {
+      "path": "coherent/independent_global_blurred_ward_audit.md",
+      "sha256": "dcffd99b36bf6620bccf1295b95bf31261bb1c5d9bdc1a13253706a40a5c627a",
+      "git_blob": "08e6e90dc1306650a1eb34c01dbd3892cdbe30e2"
+    },
+    {
+      "path": "coherent/independent_negative_force_hit_process_audit.md",
+      "sha256": "6b85c2c18ebe2a019bb51bbf06fdfb84254105f906b19c4b289f8892d54a1b38",
+      "git_blob": "3a45b41e85b42b58f409ab952601657ee48420ae"
+    },
+    {
+      "path": "coherent/independent_strict_spatial_order_force_intensity_audit.md",
+      "sha256": "e3a8db2e69073f69b9f0101fed879faa9eb469e5d458d6ee3bd1547bdf19b697",
+      "git_blob": "85acad70b66d814b369df832208e4af515d392b0"
+    },
+    {
+      "path": "coherent/native_five_residue_primitive_pin_context_exchange.md",
+      "sha256": "ab875f042ce62c516e5e89ae8d928223e21ca2c8032eb7982a4121a5b0c9e7ed",
+      "git_blob": "e9d877f1a18ad1c0fb09fd33aa73fe4ae1e5e98d"
+    },
+    {
+      "path": "coherent/native_polynomial_force_floor_finite_weyl_conic_escape.md",
+      "sha256": "a87fca6cb7f65f9345ec90ec367783ef23df6cae2625b2d71372f54eadee3eb6",
+      "git_blob": "5239df44cbdeb2d64d763b8675c3ced23a828970"
+    },
+    {
+      "path": "coherent/one-unread-and-five-residue-replay.json",
+      "sha256": "74237f48af42c1eabf83f8dafaa5fa1c8846102079c715d3555df8b951a4bdb0",
+      "git_blob": "3dfc99092dab875a7878b832d6ec76ec41764422"
+    },
+    {
+      "path": "coherent/polynomial-force-floor-replay.json",
+      "sha256": "2dba7ee1401698d86844704cfc6e01942b39d6ce5bbfd43d43bc3cd7b8d74ef5",
+      "git_blob": "10f240a497ef39db91d68918b2200c5b9670e1e1"
+    },
+    {
+      "path": "coherent/verify_independent_polynomial_slope_space_time_poisson_standalone.optimized.json",
+      "sha256": "da1c106a7fb82a03319e193ef9eed9d64c89e2384821e644fb87b414f092dde6",
+      "git_blob": "228d780944e310997c58e9113aa869c97bd55bd1"
+    },
+    {
+      "path": "coherent/verify_independent_polynomial_slope_space_time_poisson_standalone.py",
+      "sha256": "ba01c7546792cb0fe4bd9a9a995de2393b61af2955bfe925b9a198f897a66f25",
+      "git_blob": "9000de3d52c049ac872756e5fc0ec078b87748f6"
+    },
+    {
+      "path": "coherent/verify_independent_resolved_poisson_forces_and_slopes.optimized.json",
+      "sha256": "0d10c5cb1cae79e3403a0a5dbfab1a34bb0eb9b5f1c4721688bd1ab3a301c9ae",
+      "git_blob": "be5a139cb37c776618597513bde43dd59ee364bd"
+    },
+    {
+      "path": "coherent/verify_independent_resolved_poisson_forces_and_slopes.py",
+      "sha256": "74af4c195edb985d303ecea3d5f9b611417a4ed57cc6c844b77c15d3f7a94fba",
+      "git_blob": "024572019bf8c4fe51bf6dc01c6005c30dab6a1a"
+    },
+    {
+      "path": "coherent/verify_native_one_unread_and_five_residue.optimized.json",
+      "sha256": "db5e4c6097a6e6fc2fc0a9678c1662265dfe49ee3cebd5232777f237d2732999",
+      "git_blob": "22966156bf685e01edde382ad92dbb780a77c1de"
+    },
+    {
+      "path": "coherent/verify_native_one_unread_and_five_residue.py",
+      "sha256": "fdbb525f3184c82e51cdcfd3f81d6158b930999263db4b4aa98820f26d9638e1",
+      "git_blob": "659124707243ede73f77cf58d1932da60303b5f7"
+    },
+    {
+      "path": "coherent/verify_native_polynomial_force_floor.py",
+      "sha256": "5fbc2df172544ea5738e1ce1d380c673b6c6fc3d699afb5c8c65302aa84dfa2c",
+      "git_blob": "beec2c672185dc124b5cfc450f3f81a789e2380c"
+    },
+    {
+      "path": "critical/NativeGaugeMetricSpectrumFinite.lean",
+      "sha256": "6e3b0c70d6c9b67a7c2df2f7a1fe49444292f3d3324a2a6a84a4b8d54d7a5c25",
+      "git_blob": "04dbb43c5387bff16b9c640bd04a69c8b99c13b8"
+    },
+    {
+      "path": "critical/independent_polynomial_force_floor_review.md",
+      "sha256": "72d2a23d8de17bbaa05c6562d1858eabfe92e1d6aaf1a3553f566798d6c4e3f4",
+      "git_blob": "099b7cff6f6fec8ecdf30b7ad1aa9d22f220c7a4"
+    },
+    {
+      "path": "critical/independent_zero_force_single_offset_review.md",
+      "sha256": "07e97171b878e0d01973fd1ac1a4be508e7a7258ed51c2e46b0008cb96012add",
+      "git_blob": "61ef91c41a4d5255d51bd67ed111891e11d54afc"
+    },
+    {
+      "path": "critical/native_gauge_metric_exact_spectral_classification.md",
+      "sha256": "d16f2bd78f3a66674cabb68ca6f3697aec33db5ebe6937cb8a5d71ba2ace62fc",
+      "git_blob": "1fbf80730bc519b94813cfd0fa994e3497d2524a"
+    },
+    {
+      "path": "critical/verify_native_gauge_metric_spectral_classification.py",
+      "sha256": "9830ae3786d37d74a6a3331275af2004fa087466309ec6f313516ae8f8fda013",
+      "git_blob": "3eac7717af12d0460c35ac4f11f317db46bd18dc"
+    },
+    {
+      "path": "inverse/CayleySignedTransportFinite.lean",
+      "sha256": "f8bc7821a462b45d49b60117d2193110d4d554093284f21281d924fb8dd390b7",
+      "git_blob": "8435c12b48732624245ad79867539eec2029b193"
+    },
+    {
+      "path": "inverse/MultilagOnsiteColorFinite.lean",
+      "sha256": "9fcb5f049d1656889ee170ab9c49d285c25659d13fdeb6e3b4d42a5cb9dc99d4",
+      "git_blob": "5cd958ba4f573a0f5491f676cb17545cb4ef8fc5"
+    },
+    {
+      "path": "inverse/SparseSineColorCalibrationFinite.lean",
+      "sha256": "372244231586ec9ad6f30a7c1586d37436c2d02550eb773869d92044d9009e5c",
+      "git_blob": "8ba90d25f455ecc9d9967c64c9a4cf02fe237f82"
+    },
+    {
+      "path": "inverse/literal_native_multilag_fair_color_vector.md",
+      "sha256": "9d8ae4451d455dfde49416c2b7ae09f16428695afdccf8019ccfd8cc3dca7721",
+      "git_blob": "3f44675c0b87d35d4f8301f958e5d3d30ce65adf"
+    },
+    {
+      "path": "inverse/literal_native_periodic_onsite_color_through33.md",
+      "sha256": "1c2757c618f7525aa48a2e11ec254443e87445659734de55323313d93c52c310",
+      "git_blob": "86876c46f5f3a9a7382d5dc37605ee2693e03ff3"
+    },
+    {
+      "path": "inverse/sine_secular_color_sparse_sampling_and_tight_pair_target.md",
+      "sha256": "de645cc2774ef047ba4743d0755b0fe488398f8abd339695381f2324d16836e4",
+      "git_blob": "383ff41ec483692e0785cd6831f47f78c6b4544a"
+    },
+    {
+      "path": "inverse/verify_multilag_fair_color_vector.py",
+      "sha256": "c5ef977c0d9c54107e9a774946104557bd71e137de1d4efc088d16fc5c372412",
+      "git_blob": "dfaca8338a119e5652129437608f367fcfef90ec"
+    },
+    {
+      "path": "inverse/verify_native_cayley_signed_transport.py",
+      "sha256": "0895b78a6aeb18e90cae34020eefd8906ca8a921f5b47e20240ae6b8df9bcadf",
+      "git_blob": "6749515ae8a7172abab9b9cf7c0ea4c80db0deee"
+    },
+    {
+      "path": "inverse/verify_periodic_onsite_color_level33.py",
+      "sha256": "4258b84d349a9e60e9da221b0ff2e9bca7beb7dfcce93ce4958446b2a19c4397",
+      "git_blob": "4d5e95e334d15b5c6cffdfcb2aa18bdc1c0e8f37"
+    },
+    {
+      "path": "inverse/verify_position_chain_oscillatory_ramp_independent.py",
+      "sha256": "86b3ffafe6f978874e91f0b016193f3856831ebaf7cd431d332ebac758a74b03",
+      "git_blob": "0de9ff7a031d12d08697cd3e6a40671d3f706b06"
+    },
+    {
+      "path": "inverse/verify_sparse_sine_color_tight_target.py",
+      "sha256": "a4bb4f47df93ea510393f192f5e6666b77d7dd76c651d9bee0b5e21874110877",
+      "git_blob": "687ff193390dac3b18f3785cd937d5a18002fafb"
+    },
+    {
+      "path": "inverse/wave4_2097_reviewed_inputs.json",
+      "sha256": "b5c7ae6aa216db9d403c3d0416ff899a7819d8f909bf83ba7f268b105a68efb9",
+      "git_blob": "c28aca0b5afc07caf950b65c769fa89b7bdfb18e"
+    },
+    {
+      "path": "primitive/NativeForceHistogramGaussianFinite.lean",
+      "sha256": "bd743ea8e0ab7fbaeb23acd15b055e7d0042eb5fddab886e7d7bf25af4dc22d0",
+      "git_blob": "0f4e48a41973782a4ae120650066b3731f37918e"
+    },
+    {
+      "path": "primitive/NativeForcePoissonAnisotropyFinite.lean",
+      "sha256": "895724cb32c2cdd7c733e42838e369fa2bd9bf6a56e0e1b1ee9c448f75c5d4b2",
+      "git_blob": "9ed7f940a527201d6ae75d76db6f4e592d2425ed"
+    },
+    {
+      "path": "primitive/force-histogram-gaussian-optimized-refusals.json",
+      "sha256": "727e3656f059baf29390c27b1952ca50750f524b10ede2a1a7f5685f53e65709",
+      "git_blob": "952075f14d495237e57a1cb3c2b08b49c0c3591b"
+    },
+    {
+      "path": "primitive/force-histogram-gaussian-replay.json",
+      "sha256": "c8a1970b2eb7cdcca5480651e3fd0dbb8c23cc970607609cd7953393f8893dfe",
+      "git_blob": "1b25c27c37f3b34181e898f517fc854ca9e1cbce"
+    },
+    {
+      "path": "primitive/independent-finite-weyl-conic-escape.json",
+      "sha256": "5fbc63081c8aeb17c4ad3175aba1ff92d549c7c3f1aad8510e22af08499dc37a",
+      "git_blob": "e435495ab9337fce6fd009392cc9026dab3ed127"
+    },
+    {
+      "path": "primitive/independent-five-residue-context-exchange.json",
+      "sha256": "5eb56eae03fdefda05e11a5e8db45a2f5de46ffc21da68e94d12d66d85021a8b",
+      "git_blob": "f7412f9459050537cd41deca2ce657a82fbfdf24"
+    },
+    {
+      "path": "primitive/independent-four-enhanced-native-outliers.json",
+      "sha256": "bb0a657b0f0ee811147a8a8cedfee7b6ba4fed90887e546d405cc1ca6e69bf73",
+      "git_blob": "971ee09f834f5c2238d0539718bfe8d247b6023a"
+    },
+    {
+      "path": "primitive/independent-unread-periodic-replay.json",
+      "sha256": "68de777bdf89ed805b0a121aaaf7450edbe187d082576f80c053dc74f72a9736",
+      "git_blob": "9850366d2dabf6fd788c042d16a0e37449c3b76d"
+    },
+    {
+      "path": "primitive/independent_all_period_tube_and_description_review.md",
+      "sha256": "8992351ebdfa2869bedd9d37aa40c5ee2c4f06a08aba960e59a9de120241fdd0",
+      "git_blob": "8fd8a84f93be7c1c543c38c0b44baa041ffc3434"
+    },
+    {
+      "path": "primitive/independent_five_residue_primitive_pin_context_exchange_review.md",
+      "sha256": "254602a3a77c4c0ec6d3780c0ed399a22af56b72c360d602a1b3311b81bb6686",
+      "git_blob": "9d1e5a1b14e8fdf4456e57023218715efb117004"
+    },
+    {
+      "path": "primitive/independent_four_enhanced_native_outliers_review.md",
+      "sha256": "38d4bf55460c70a8a4a21903b5553ced265eb7403bb85a61d7724741e22f4386",
+      "git_blob": "6d4246086a6d7691e5610f9b988321d5bfb6d26d"
+    },
+    {
+      "path": "primitive/independent_one_unread_rotation_and_clean_badge_review.md",
+      "sha256": "befc996dfe469884e4e6db25eaaa2f2c4b65f9aa04a712567bec9744f822482a",
+      "git_blob": "28b077808892fb1863594060aeb648235aff8499"
+    },
+    {
+      "path": "primitive/independent_polynomial_force_floor_conic_escape_review.md",
+      "sha256": "f0d0e1b2eb3a26087393bc56a1dd574cbdc5e6b7cd96515949e26e94516ee367",
+      "git_blob": "cb6710d89be939c8fdbbf6d1b915906a80676422"
+    },
+    {
+      "path": "primitive/literal-force-anisotropy-optimized-refusals.json",
+      "sha256": "727e3656f059baf29390c27b1952ca50750f524b10ede2a1a7f5685f53e65709",
+      "git_blob": "952075f14d495237e57a1cb3c2b08b49c0c3591b"
+    },
+    {
+      "path": "primitive/literal-force-anisotropy-replay.json",
+      "sha256": "9d9d20fac07f2edaa7f473cee84566fde3d8f4866f68245a60eb299bffef9b93",
+      "git_blob": "195f3d8be9c8a690f6852f66076635fbfdadc030"
+    },
+    {
+      "path": "primitive/native_full_force_histogram_gaussian_fluctuation_and_singular_white_noise.md",
+      "sha256": "121eb2e7d05ef6e4655e54f815515f353c512e357e47ee5a99fef76c0e026e7f",
+      "git_blob": "32bc8700f9a9134d6a891d5fbc1efbab1599205c"
+    },
+    {
+      "path": "primitive/native_literal_force_poisson_intensity_strict_spatial_order.md",
+      "sha256": "4d3fee97747e40e69b7dbb0801da50c028ad3f8695c8f2b3fbd985944d22989a",
+      "git_blob": "aee2e120357a2d8ed77bd3c5d8cbc1db5710c06a"
+    },
+    {
+      "path": "primitive/verify_independent_finite_weyl_conic_escape.py",
+      "sha256": "12a6b24606c1e8b3d9d3999ba119a3c7f24d6e3f6897e708a64ff33335951aa4",
+      "git_blob": "cd6e72a721804425af8fa0641eec91309c884d0e"
+    },
+    {
+      "path": "primitive/verify_independent_five_residue_context_exchange.py",
+      "sha256": "9c0705ca0d78442f13cc9b73cccc61ed0a31d39d3b4a07fc2ba9f0929f0907a3",
+      "git_blob": "d742873f019d53e117ad41558263bae56b2fc3c7"
+    },
+    {
+      "path": "primitive/verify_independent_four_enhanced_native_outliers.py",
+      "sha256": "2eac3010c09d2a8b6c61d0c2ac63a7d16457202647caa574df02b501d898b291",
+      "git_blob": "62ad10ec1b9851b82f309284c03aa2cecb9d23e8"
+    },
+    {
+      "path": "primitive/verify_independent_unread_periodic_companions.py",
+      "sha256": "abbc15adb3fd5a4b56e10194ad2e9dab4425401c1817457e21e5fd4f129fd46a",
+      "git_blob": "9092e7fd8f84f2d5db3bcbe2abef4dcebabfb014"
+    },
+    {
+      "path": "primitive/verify_native_force_histogram_gaussian_finite.py",
+      "sha256": "b9976bcd364e4aef2f030cf8c3a71017c95840bc0878636f91e9c033e8c82021",
+      "git_blob": "c2aac6805516583280441ad9d45b392cbc937cce"
+    },
+    {
+      "path": "primitive/verify_native_literal_force_anisotropy_finite.py",
+      "sha256": "8fec99f4d93d833c38980daa864b8295c07da95c3504db3e4a6ed593fe8ea880",
+      "git_blob": "74bb9a508f59dda98764b76bff042b27cda7e0ef"
+    },
+    {
+      "path": "spectral/NativeFullRecordWardFinite.lean",
+      "sha256": "ca72ff63792f8c2ae45b71fd58d041e9f5f4f92de1c7fa05a33e8af93ca39d26",
+      "git_blob": "607e62cd4bde779158ab05c22d42971fbfc44f74"
+    },
+    {
+      "path": "spectral/NativeFullRecordWardFinite.log",
+      "sha256": "5e1854198bc688924d7b40261295cca1e1c94ef37875eb8e6a816de9e0e9012c",
+      "git_blob": "33ee7a7d6149c876ce7ed9a3f68cbf175c555d64"
+    },
+    {
+      "path": "spectral/native_cayley_spectral_flow_independent_audit.md",
+      "sha256": "8721af792b2720109e148645c881dc01da8c4159bfa93290d344069270620b02",
+      "git_blob": "05c7ce9b215772b7a5fecf2730929e3c2d2e2b99"
+    },
+    {
+      "path": "spectral/native_full_record_logarithmic_position_resolution_ward.md",
+      "sha256": "52f08a86b6252ba3969c079774d5dc080079a2fa8d16eddf0c415ee6bebde8b7",
+      "git_blob": "7401e3cbe2c80fef6fd78339aa5219faa23c4d25"
+    },
+    {
+      "path": "spectral/native_n33_periodic_onsite_color_independent_audit.md",
+      "sha256": "e916d1ac6c9cc0d6c9afc03de5cb720bab8225bc1fb78a038f948fffdd4232fd",
+      "git_blob": "4099cc633e7db9cb96093075965e0425ec98519f"
+    },
+    {
+      "path": "spectral/native_zero_force_full_position_tv_and_single_offset_selection.md",
+      "sha256": "0f82d9ae38e8b67a80ec4543e3e3c385bfe5682aeaf55ecd471b132f9bcc9545",
+      "git_blob": "9fdf2a92ad0df7d4e572698573ff00278a61d8bc"
+    },
+    {
+      "path": "spectral/one_raw_site_ward_and_clean_badge_independent_audit.md",
+      "sha256": "2b7e42ec81720eb3671a36f9efb66860409f64e5419921f9fb0aaf3f410c140a",
+      "git_blob": "2b03c44c307ac5b89da1c1f8f85593d7f87085e9"
+    },
+    {
+      "path": "spectral/render_2095_2096_full_tex.py",
+      "sha256": "49622d0413990eb075afd0b37ad47501d0ec878976da35f049fbfd1d81f99c7a",
+      "git_blob": "3f09db4ff409e011f1f436456e49df5f0e362621"
+    },
+    {
+      "path": "spectral/render_2099_2102_full_tex.py",
+      "sha256": "c0e85a05fc784e0bf99a653e2ee1cad5d811cb75589cd05c36df52e182ee7590",
+      "git_blob": "2e0896df72d493abbed960cb8e99917e8fa66e70"
+    },
+    {
+      "path": "spectral/verify_clark_companions_independent_guarded.log",
+      "sha256": "7ecec59b346674601070a60c6ace4b580f0e612d63b935af32575cf925739924",
+      "git_blob": "5c1179b08fd0f829015c45498b7c334ef41b045f"
+    },
+    {
+      "path": "spectral/verify_clark_companions_independent_guarded.py",
+      "sha256": "aeb23ec80ec4eac92f605e1dd5e98b167582fa9f20e416e1566ef0ab712db8ab",
+      "git_blob": "07348909f32f8144440e99dae2c89e1eb37ed9ab"
+    },
+    {
+      "path": "spectral/verify_halo_full_record_independent.log",
+      "sha256": "2b91e729fca4ca327da198ff1e0985e7db811fa0efd72510f0fa410af9ec2d12",
+      "git_blob": "c9c5fb0421c15b346fb0f20f7798e8e624b78246"
+    },
+    {
+      "path": "spectral/verify_halo_full_record_independent.py",
+      "sha256": "d98ef2831af3a3e33a9b1a40c68b19adc8e9acc9916f2a8a66e088448e8ed4db",
+      "git_blob": "5353760ad417366d697819cbbd8bcfe5a6122af0"
+    },
+    {
+      "path": "spectral/verify_n33_periodic_onsite_independent.log",
+      "sha256": "4dff11e1d8a081225f32d30e6d31c47576406b39a5d03914784f5eb0cb3e2370",
+      "git_blob": "e9db34284607bc6937e39b6240f8e5839e05f240"
+    },
+    {
+      "path": "spectral/verify_n33_periodic_onsite_independent.py",
+      "sha256": "20982bbac2de33876f00d3da84bcbfc7f00e0b9f4ec754d1dc50de6de64e4887",
+      "git_blob": "a8dbe3a787b5b380468a5d45ab938d3911a0bd19"
+    },
+    {
+      "path": "spectral/verify_odd_peak_crystal_instability_guarded.log",
+      "sha256": "7073dc3a81d76860bff88fad731816c807ac933407b3065488b5da6a6cab93a0",
+      "git_blob": "6593d4eb8f543185d9d8b2f9722d8ede3bde46c7"
+    },
+    {
+      "path": "spectral/verify_odd_peak_crystal_instability_guarded.py",
+      "sha256": "acad18c9d4c9074c5440ea8f08d73ee0278852d6d8975d3e5171458cb50e0d1e",
+      "git_blob": "df723c2854dff66d8fa9534fa9d878d10ecdb89d"
+    },
+    {
+      "path": "spectral/verify_sine_bit_fredholm_independent.log",
+      "sha256": "9dd251128338cc71cd0b102c1c78842530ebf20c714afb4584ce03746c5d4fad",
+      "git_blob": "6b5171b3349f5c980ed32905ff6d506c0984b1a9"
+    },
+    {
+      "path": "spectral/verify_sine_bit_fredholm_independent.py",
+      "sha256": "45ec4fa0f47f03dc93532ceb894fe723ce3e1ee674c00ef961fa3bb1e014ed56",
+      "git_blob": "b6531da8e01537396ddffef76a721d83f42d3e91"
+    },
+    {
+      "path": "spectral/verify_two_closed_gauge_fields_independent.log",
+      "sha256": "f3a2770010ce283aa6cfd3574896e4c52cd3031d27493600c7f2ccfb9955cd3b",
+      "git_blob": "0e1fad747992123e0d765c4a7b38153fe59207f7"
+    },
+    {
+      "path": "spectral/verify_two_closed_gauge_fields_independent.py",
+      "sha256": "0caf5eea52b60abbf360df96c807f214b720938492871c4368e18016d4a6bb70",
+      "git_blob": "8626762929e61ceb8210f080017bac87c8eddd4c"
+    },
+    {
+      "path": "spectral/wave3_scoped_reviewed_packet_v2.json",
+      "sha256": "6061d878a92b2da1a6cdf9a38033266442f8361a20e632ea9f6c0b92088ed739",
+      "git_blob": "b37e9a888e5f053588c31d24dc14a7555980354c"
+    }
+  ]
+}

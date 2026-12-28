@@ -1,0 +1,18 @@
+{
+  "refusals": {
+    "-O": {
+      "exit": 1,
+      "message": "RuntimeError: Run ordinary Python; all optimized modes are refused."
+    },
+    "-OO": {
+      "exit": 1,
+      "message": "RuntimeError: Run ordinary Python; all optimized modes are refused."
+    },
+    "PYTHONOPTIMIZE=1": {
+      "exit": 1,
+      "message": "RuntimeError: Run ordinary Python; all optimized modes are refused."
+    }
+  },
+  "script": "verify_native_one_unread_and_five_residue.py",
+  "sha256": "fdbb525f3184c82e51cdcfd3f81d6158b930999263db4b4aa98820f26d9638e1"
+}

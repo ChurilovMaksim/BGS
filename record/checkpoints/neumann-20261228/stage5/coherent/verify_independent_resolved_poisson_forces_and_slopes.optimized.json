@@ -1,0 +1,18 @@
+{
+  "refusals": {
+    "-O": {
+      "exit": 1,
+      "message": "RuntimeError: No optimized execution is allowed."
+    },
+    "-OO": {
+      "exit": 1,
+      "message": "RuntimeError: No optimized execution is allowed."
+    },
+    "PYTHONOPTIMIZE=1": {
+      "exit": 1,
+      "message": "RuntimeError: No optimized execution is allowed."
+    }
+  },
+  "script": "verify_independent_resolved_poisson_forces_and_slopes.py",
+  "sha256": "74af4c195edb985d303ecea3d5f9b611417a4ed57cc6c844b77c15d3f7a94fba"
+}
