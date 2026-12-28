@@ -1,0 +1,366 @@
+{
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "scope": "Independent fresh canonical-source invocations in separate empty directories. These are finite constituent checks, not proofs of asymptotic statements.",
+  "runs": [
+    {
+      "claim": "2168",
+      "source": "computations/verification/verify_native_all_order_turning_cone.py",
+      "sha256": "fc4966848a68937effd2a21c7576459b817662caf1d79b01150a9b63abdb1bc7",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"binomial_mode_normalizations\": 4655,\n  \"constant_compact_model_controls\": 640,\n  \"edge_normalizations\": 190,\n  \"exact_diagonal_cd\": 1111,\n  \"first_negative_degree_examples\": [\n    [\n      23,\n      9\n    ],\n    [\n      49,\n      16\n    ],\n    [\n      100,\n      29\n    ],\n    [\n      175,\n      49\n    ],\n    [\n      300,\n      81\n    ],\n    [\n      511,\n      135\n    ],\n    [\n      1024,\n      265\n    ]\n  ],\n  \"global_adjacent_floors\": 1111,\n  \"literal_shared_layer_coefficients\": 56,\n  \"positive_cone\": 245,\n  \"scope\": \"finite exact rational algebra; not a measured physical trace or asymptotic proof\",\n  \"tiny_parameters\": 304,\n  \"true_conjugate_angle_bounds\": 1944,\n  \"true_scalar_quadratic_symbols\": 56,\n  \"variable_two_sign_windows\": 910,\n  \"wrong_phase_counterexample\": 1\n}\n"
+    },
+    {
+      "claim": "2168",
+      "source": "computations/verification/verify_native_all_order_turning_cone.py",
+      "sha256": "fc4966848a68937effd2a21c7576459b817662caf1d79b01150a9b63abdb1bc7",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_order_turning_cone.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__: raise RuntimeError(\"optimized Python refused\")\n                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "claim": "2168",
+      "source": "computations/verification/verify_native_all_order_turning_cone.py",
+      "sha256": "fc4966848a68937effd2a21c7576459b817662caf1d79b01150a9b63abdb1bc7",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_order_turning_cone.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__: raise RuntimeError(\"optimized Python refused\")\n                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "claim": "2168",
+      "source": "computations/verification/verify_native_all_order_turning_cone.py",
+      "sha256": "fc4966848a68937effd2a21c7576459b817662caf1d79b01150a9b63abdb1bc7",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_native_all_order_turning_cone.py\", line 6, in <module>\n    if sys.flags.optimize or not __debug__: raise RuntimeError(\"optimized Python refused\")\n                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python refused\n"
+    },
+    {
+      "claim": "2168",
+      "source": "computations/verification/verify_w6_signed_central_profiles.py",
+      "sha256": "41fc4ce1215eb63fb126f85c4b7ff977bb48d1df8de741f8709391e349eeecfb",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"algebra\": {\"adversarial_rotating_norm_budgets\": 8160, \"exact_series_recursions\": 145}, \"central_examples\": {\"cdf_tests\": 70, \"orders_parameters_and_computed_second_moments\": [[2048, \"zero\", 0.0, 0.016831, 0.25, 0.25], [4096, \"node\", 0.000705783, 0.012921, 0.50002, 0.50002], [8192, \"bounded\", 0.15, 0.007956, 0.46002, 0.46002], [4096, \"bounded\", 2.4, 0.012325, 0.3071, 0.3071], [16384, \"bounded\", 3.8, 0.010731, 0.22512, 0.22512], [16384, \"large\", 64.0, 0.015228, 0.24999, 0.24999], [65536, \"large\", 170.0, 0.005939, 0.25, 0.25]], \"worst_absolute_cdf_error\": 0.016831}, \"proof_sha256\": \"be41f53c3538d0af091af4d239f2d0bcdefd2c364bdbb6fa0629d499eab030a2\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2168",
+      "source": "computations/verification/verify_w6_signed_central_profiles.py",
+      "sha256": "41fc4ce1215eb63fb126f85c4b7ff977bb48d1df8de741f8709391e349eeecfb",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2168",
+      "source": "computations/verification/verify_w6_signed_central_profiles.py",
+      "sha256": "41fc4ce1215eb63fb126f85c4b7ff977bb48d1df8de741f8709391e349eeecfb",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2168",
+      "source": "computations/verification/verify_w6_signed_central_profiles.py",
+      "sha256": "41fc4ce1215eb63fb126f85c4b7ff977bb48d1df8de741f8709391e349eeecfb",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2168",
+      "source": "formalization/Bgs/NativeAllOrderTurningConeFinite.lean",
+      "sha256": "acc9ba86967c5e24fd6c8c5d6e61c9a5af3ddb6c475d86995e6a403636edacd9",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativeAllOrderTurningCone.hermitian_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAllOrderTurningCone.hermitian_cap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAllOrderTurningCone.wronskian_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAllOrderTurningCone.adjacent_cd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAllOrderTurningCone.frozen_increment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAllOrderTurningCone.frozen_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAllOrderTurningCone.strict_difference_drop' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeAllOrderTurningCone.margin_persists' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeAllOrderTurningCone.negative_margin_persists' depends on axioms: [propext, Quot.sound]\n'Bgs.NativeAllOrderTurningCone.endpoint_constant' depends on axioms: [propext, Quot.sound]\n"
+    },
+    {
+      "claim": "2168",
+      "source": "formalization/Bgs/NativeW6SignedCentralProfilesFinite.lean",
+      "sha256": "c3f57641fb0b97692257a77f389784b99639fa6b9e3393e67e1b139e21076c8c",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativeW6SignedCentralProfilesFinite.rotationResidual' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6SignedCentralProfilesFinite.backwardZero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6SignedCentralProfilesFinite.euclideanRotation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6SignedCentralProfilesFinite.rotationMetric' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6SignedCentralProfilesFinite.normalizedDifference' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'Bgs.NativeW6SignedCentralProfilesFinite.signedParityParts' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6SignedCentralProfilesFinite.lowRootSeriesWitness' does not depend on any axioms\n"
+    },
+    {
+      "claim": "2169",
+      "source": "computations/verification/verify_multiclock_signed_laguerre.py",
+      "sha256": "cdc2e118be942079fbb504dda9a2cc5b8bf14574c1e6e7af8f3df4b322ebc9fe",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"completed_square_cases\": 7225, \"gcd_cases\": 79079, \"negative_controls\": 2, \"ordered_tuple_pairs\": 41780, \"polynomial_coefficients\": 290, \"scope\": \"finite exact coefficients and square/gcd kernels\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2169",
+      "source": "computations/verification/verify_multiclock_signed_laguerre.py",
+      "sha256": "cdc2e118be942079fbb504dda9a2cc5b8bf14574c1e6e7af8f3df4b322ebc9fe",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_multiclock_signed_laguerre.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python prohibited\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2169",
+      "source": "computations/verification/verify_multiclock_signed_laguerre.py",
+      "sha256": "cdc2e118be942079fbb504dda9a2cc5b8bf14574c1e6e7af8f3df4b322ebc9fe",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_multiclock_signed_laguerre.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python prohibited\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2169",
+      "source": "computations/verification/verify_multiclock_signed_laguerre.py",
+      "sha256": "cdc2e118be942079fbb504dda9a2cc5b8bf14574c1e6e7af8f3df4b322ebc9fe",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_multiclock_signed_laguerre.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python prohibited\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2169",
+      "source": "computations/verification/verify_multiclock_signed_variation.py",
+      "sha256": "833a84cab376b4b7b400a92fd469349d9e3bdcfbbe1e5833c2f94f5b17c26712",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"binomial_modes\": 1799, \"negative_controls\": 1, \"normalized_perturbations\": 1000, \"product_coefficients\": 5808, \"product_norms\": 192, \"scope\": \"finite exact variation and normalization kernels\", \"sign_tag_pairs\": 1369, \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2169",
+      "source": "computations/verification/verify_multiclock_signed_variation.py",
+      "sha256": "833a84cab376b4b7b400a92fd469349d9e3bdcfbbe1e5833c2f94f5b17c26712",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_multiclock_signed_variation.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python prohibited\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2169",
+      "source": "computations/verification/verify_multiclock_signed_variation.py",
+      "sha256": "833a84cab376b4b7b400a92fd469349d9e3bdcfbbe1e5833c2f94f5b17c26712",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_multiclock_signed_variation.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python prohibited\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2169",
+      "source": "computations/verification/verify_multiclock_signed_variation.py",
+      "sha256": "833a84cab376b4b7b400a92fd469349d9e3bdcfbbe1e5833c2f94f5b17c26712",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_multiclock_signed_variation.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"optimized Python prohibited\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: optimized Python prohibited\n"
+    },
+    {
+      "claim": "2169",
+      "source": "formalization/Bgs/NativeMulticlockSignedLaguerreFinite.lean",
+      "sha256": "32379a63818f5da552d47be12bce305732144c03649882622d5ac38ae730dd58",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2169",
+      "source": "formalization/Bgs/NativeMulticlockSignedVariationFinite.lean",
+      "sha256": "dd834ef4b754e7db01c9ad50d6c2e49a10eba9d1a9db87eb9ada59fcd6eddf53",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2170",
+      "source": "computations/verification/verify_w6_excursion_pressure.py",
+      "sha256": "e21527a6cd45f8fb97418338a75af315a7dba19ee9b08f960d25deb4080f84b0",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"cold\": {\"controlled_exact_model\": \"nearest neighbor hard core, w=e^{-K+t}\", \"derivative_and_pressure_comparisons\": 36, \"finite_extensive_moments\": 90}, \"exact_periodic_determinant_coefficients\": 1539, \"hard_core\": {\"cyclic_avoidance_models\": 38, \"smallest_allowed_fraction\": \"26151783482/46091784375\", \"strict_nonindependent_intersections\": 30}, \"proof_sha256\": \"cf8362ef3191aa71b1853edbc467675b1ee3a3a0a1bb27f540e06ad3a5470193\", \"status\": \"PASS\"}\n"
+    },
+    {
+      "claim": "2170",
+      "source": "computations/verification/verify_w6_excursion_pressure.py",
+      "sha256": "e21527a6cd45f8fb97418338a75af315a7dba19ee9b08f960d25deb4080f84b0",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2170",
+      "source": "computations/verification/verify_w6_excursion_pressure.py",
+      "sha256": "e21527a6cd45f8fb97418338a75af315a7dba19ee9b08f960d25deb4080f84b0",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2170",
+      "source": "computations/verification/verify_w6_excursion_pressure.py",
+      "sha256": "e21527a6cd45f8fb97418338a75af315a7dba19ee9b08f960d25deb4080f84b0",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2170",
+      "source": "formalization/Bgs/NativeW6ExcursionPressureFinite.lean",
+      "sha256": "ffe40126be124fb76290d311e0d59a80342f6d1340c8607d5a11f0af54be62ae",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'Bgs.NativeW6ExcursionPressureFinite.meanMonotone' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6ExcursionPressureFinite.twoPointCovariance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6ExcursionPressureFinite.conditionalHarris' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6ExcursionPressureFinite.harrisCube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6ExcursionPressureFinite.pressureSecantCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Bgs.NativeW6ExcursionPressureFinite.traceSquareClosed' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "claim": "2171",
+      "source": "computations/verification/verify_joint_tower_power_laws.py",
+      "sha256": "8a0c49dca23f4379488759288a123c499851e2e2280d39d03fee7ec9c024395c",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"counts\": {\n    \"Rains_residue_block_exact_sizes\": 26,\n    \"actual_joint_tower_squared_dimension_geometric_budget\": 60,\n    \"common_two_generators_full_subdirect_distinct_simple_Lie_types\": 7,\n    \"exact_CUE_powered_form_factor\": 192,\n    \"full_labeled_powered_Vandermonde_equals_independent_block_law\": 3728,\n    \"identical_factor_diagonal_joining_negative\": 3,\n    \"iid_phase_threshold_nonempty_blocks\": 16,\n    \"literal_B_inherited_grid_exact_integer_relation\": 64,\n    \"reference_distinct_block_factorial_lower\": 104,\n    \"same_winding_box_smaller_tile_fraction\": 2080,\n    \"true_periodic_grid_inclusion_not_same_fresh_grid\": 64\n  },\n  \"scope\": \"genuine exact B and numerical size arithmetic plus Lie/finite Haar identities, not a simulation of the actual asymptotic ensemble or Lean proof of analytic coupling\",\n  \"sources\": [\n    \"fad43f2bf3f9312b79fc73948bd30b650b2688a79363e0bbf28be8510cfff4e6\",\n    \"0931de623b1629cead1e4db177dad402106557956f4e5dbbe881f3bccad9bbce\"\n  ]\n}\n"
+    },
+    {
+      "claim": "2171",
+      "source": "computations/verification/verify_joint_tower_power_laws.py",
+      "sha256": "8a0c49dca23f4379488759288a123c499851e2e2280d39d03fee7ec9c024395c",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_joint_tower_power_laws.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError(\"fail closed: run without -O\")\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2171",
+      "source": "computations/verification/verify_joint_tower_power_laws.py",
+      "sha256": "8a0c49dca23f4379488759288a123c499851e2e2280d39d03fee7ec9c024395c",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_joint_tower_power_laws.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError(\"fail closed: run without -O\")\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2171",
+      "source": "computations/verification/verify_joint_tower_power_laws.py",
+      "sha256": "8a0c49dca23f4379488759288a123c499851e2e2280d39d03fee7ec9c024395c",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_joint_tower_power_laws.py\", line 3, in <module>\n    if not __debug__:raise RuntimeError(\"fail closed: run without -O\")\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2171",
+      "source": "computations/verification/verify_multiplet_extreme_shapes.py",
+      "sha256": "06f3577b260cf9e7760cec523a965df9115798c7754df882e5c3b179dd29400a",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\n  \"checks\": {\n    \"all_order_arc_shape_transfer_cost_two_matching_errors\": 2960,\n    \"all_shared_label_union_integration_exponents\": 85,\n    \"continuous_shape_and_frequency_Hilbert_Cauchy_determinants\": 5,\n    \"cyclic_sorted_matching_across_rotated_seam\": 264,\n    \"exact_alternant_Taylor_leading_coefficient_cancellation\": 360,\n    \"exact_discrete_Vandermonde_leading_constant_Cauchy_Binet\": 40,\n    \"exact_divided_difference_complete_homogeneous_including_near_collision\": 114,\n    \"extra_shape_order_factorial_negative\": 1,\n    \"finite_rank_positive_collision_coefficient\": 40,\n    \"nested_and_partial_clusters_are_negligible_at_both_critical_scales\": 255,\n    \"nonconsecutive_short_cluster_contains_distinct_substitution_even_across_seam\": 346,\n    \"positive_Gram_Fischer_disjoint_tuple_bound_including_singular\": 240,\n    \"short_tuple_has_unique_circular_orientation\": 346,\n    \"turns_normalized_intensity_and_minimum_constant\": 1\n  },\n  \"scope\": \"finite exact determinant coefficients, cluster overlap and genuine modulo-circle transfer; does not formalize asymptotic probability or evaluate the native astronomical clock\",\n  \"source\": \"32ddddd4e2f142f318cc10ae4fecc95493d64f066c996cd21550227ded689199\"\n}\n"
+    },
+    {
+      "claim": "2171",
+      "source": "computations/verification/verify_multiplet_extreme_shapes.py",
+      "sha256": "06f3577b260cf9e7760cec523a965df9115798c7754df882e5c3b179dd29400a",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_multiplet_extreme_shapes.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed: run without -O\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2171",
+      "source": "computations/verification/verify_multiplet_extreme_shapes.py",
+      "sha256": "06f3577b260cf9e7760cec523a965df9115798c7754df882e5c3b179dd29400a",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_multiplet_extreme_shapes.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed: run without -O\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2171",
+      "source": "computations/verification/verify_multiplet_extreme_shapes.py",
+      "sha256": "06f3577b260cf9e7760cec523a965df9115798c7754df882e5c3b179dd29400a",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "Traceback (most recent call last):\n  File \"computations/verification/verify_multiplet_extreme_shapes.py\", line 3, in <module>\n    if not __debug__: raise RuntimeError(\"fail closed: run without -O\")\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: fail closed: run without -O\n"
+    },
+    {
+      "claim": "2171",
+      "source": "formalization/Bgs/JointTowerPowerLawsFinite.lean",
+      "sha256": "5786dece1258bb40aa25de6aff4195ba4088543d8760c9286eb68653709a0bed",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2171",
+      "source": "formalization/Bgs/MultipletExtremeShapesFinite.lean",
+      "sha256": "2843bb9eb116ae27201cbe57a6ed0cca76611699ac975bfe887ccd7fe4cf980f",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": ""
+    },
+    {
+      "claim": "2172",
+      "source": "computations/verification/verify_all_time_charge_occupancy.py",
+      "sha256": "c0b270cfe389dd6f2b0c8098baf88c27b59d88220359afa723faccb875c6e871",
+      "mode": "normal",
+      "exit": 0,
+      "pass": true,
+      "output": "{\"Gram_blocks_all_offsets\": 2205, \"actual_best_list_positive_subensemble\": 945, \"common_both_time_directions\": 80, \"conditional_quantum_entropy_of_full_true_record\": 24, \"exact_maximal_anchored_all_forward_horizons\": 160, \"nonunital_reset_exception_negative\": 1, \"pointwise_late_return_negative\": 4, \"same_quantum_reference_marginal\": 24, \"shared_date_extensive_entropy_negative\": 4, \"true_selected_conditional_path_recursion\": 24}\n"
+    },
+    {
+      "claim": "2172",
+      "source": "computations/verification/verify_all_time_charge_occupancy.py",
+      "sha256": "c0b270cfe389dd6f2b0c8098baf88c27b59d88220359afa723faccb875c6e871",
+      "mode": "-O",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2172",
+      "source": "computations/verification/verify_all_time_charge_occupancy.py",
+      "sha256": "c0b270cfe389dd6f2b0c8098baf88c27b59d88220359afa723faccb875c6e871",
+      "mode": "-OO",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2172",
+      "source": "computations/verification/verify_all_time_charge_occupancy.py",
+      "sha256": "c0b270cfe389dd6f2b0c8098baf88c27b59d88220359afa723faccb875c6e871",
+      "mode": "PYTHONOPTIMIZE=1",
+      "exit": 1,
+      "pass": true,
+      "output": "REFUSED: optimized interpreter\n"
+    },
+    {
+      "claim": "2172",
+      "source": "formalization/Bgs/NativeAllTimeChargeOccupancyFinite.lean",
+      "sha256": "3418d0b4eea5fd62d8d877d5bcf6a09576bdf7ee608ecc4f8ea03472d2b99137",
+      "mode": "lean",
+      "exit": 0,
+      "pass": true,
+      "output": "'BGS.NativeAllTimeChargeOccupancyFinite.blockGram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeAllTimeChargeOccupancyFinite.selectedPath' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeAllTimeChargeOccupancyFinite.noListTariff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeAllTimeChargeOccupancyFinite.anchoredMargin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BGS.NativeAllTimeChargeOccupancyFinite.reusedDate' depends on axioms: [propext]\n"
+    }
+  ]
+}

@@ -1279,7 +1279,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**2104 registered claims: 2033 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**2109 registered claims: 2038 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1446,7 +1446,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1994 claims)
+### TRACE family (1999 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3444,5 +3444,10 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-2165` | **PROVED** | All harmonic physical winding refinement and chronological transfer; true whole-spectrum CUE coupling |
 | `BGS-TRACE-2166` | **PROVED** | Actual adaptive zero-twist classical charge histories and fixed-instrument spectral-window KS entropy rate |
 | `BGS-TRACE-2167` | **PROVED** | True zero-twist signed matrix-marked words and shrinking Floquet crossed-product trace factorization |
+| `BGS-TRACE-2168` | **PROVED** | True all-order signed Laguerre matching symbol, turning cone and diffusive central profiles |
+| `BGS-TRACE-2169` | **PROVED** | True multiclock signed Laguerre coefficient and complete sign-tagged variation product law |
+| `BGS-TRACE-2170` | **PROVED** | General hyperbolic toral cold excursion pressure and transverse response |
+| `BGS-TRACE-2171` | **PROVED** | One shared compatible twist and independent complete projective CUE tower, inherited power laws and extreme multiplet shapes |
+| `BGS-TRACE-2172` | **PROVED** | Actual zero-twist arbitrarily-late charge occupancy and non-resetting hidden-clock conditional entropy |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

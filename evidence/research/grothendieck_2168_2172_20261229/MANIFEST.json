@@ -1,0 +1,305 @@
+{
+  "origin": "Exact coordinated handoffs 2168–2171 6016422de7317cd15bad80cf0c62602d98dfc8f2d246a819782b7b6b52586182; 2172 eaa0e57cde8be5eab6168484bd795db048fbf43e33edb92c45542d2d98bf36a6",
+  "base_tree": "aa2363724948a4e849af1c3609060c86bf175e98",
+  "assets": {
+    "2168": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_all_order_signed_matching_symbol_and_true_laguerre_turning_cone.md",
+          "sha256": "ce000c736c816fe9d4dc5510f394677cf1fb3ebc9777e4622c753ddf01331606"
+        },
+        {
+          "path": "mathematics/fixed-map/native_signed_w6_strata_central_gaussian_and_moving_node_profiles.md",
+          "sha256": "be41f53c3538d0af091af4d239f2d0bcdefd2c364bdbb6fa0629d499eab030a2"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/audits/2168/audit_subexponential_signed_laguerre_turning_cone.md",
+          "sha256": "2de11f708216cdd041a9d854a5fff670adc10c16efe0421b2955bc65e34dac28"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/audits/2168/audit_ce000c73_all_order_turning_cone.md",
+          "sha256": "b225d27e7c684dee19e3ff5941f8f51b5ac659ff8894ef64951f931215b08b99"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/audits/2168/audit_be41f53c_signed_central_profiles.md",
+          "sha256": "d04a4a48b274b7a4c1931388a86057ef9de3e85b2758a25ab8bb242e77287499"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_native_all_order_turning_cone.py",
+          "sha256": "fc4966848a68937effd2a21c7576459b817662caf1d79b01150a9b63abdb1bc7"
+        },
+        {
+          "path": "computations/verification/verify_w6_signed_central_profiles.py",
+          "sha256": "41fc4ce1215eb63fb126f85c4b7ff977bb48d1df8de741f8709391e349eeecfb"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeAllOrderTurningConeFinite.lean",
+          "sha256": "acc9ba86967c5e24fd6c8c5d6e61c9a5af3ddb6c475d86995e6a403636edacd9"
+        },
+        {
+          "path": "formalization/Bgs/NativeW6SignedCentralProfilesFinite.lean",
+          "sha256": "c3f57641fb0b97692257a77f389784b99639fa6b9e3393e67e1b139e21076c8c"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2168/turning_cone_finite.json",
+          "sha256": "3499b849fb77a08d5a75e0bfc04cdacb8f0ffff2ce81014dd8c350199871aaf5"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2168/turning_cone_lean.log",
+          "sha256": "447e1fe1e3a23567e56863bc96e9c5998c073a656d0fdf78df0c3c2774cbff9f"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2168/signed_central_profiles_finite.json",
+          "sha256": "f3677c702940826fc4f1b8da778bb128845632a3630e8cc99102b6836a58012f"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2168/signed_central_profiles_lean.log",
+          "sha256": "549229f75f9ccd813cdcb998e900045fae81b9f8f50574752400621be512ed82"
+        }
+      ]
+    },
+    "2169": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_multiclock_signed_laguerre_factorization.md",
+          "sha256": "0440199711507933b154bf350dcb3606082faba661fcddf3a910a6aec84ab5de"
+        },
+        {
+          "path": "mathematics/fixed-map/native_multiclock_signed_variation_product_law.md",
+          "sha256": "d7573030afa002421e790248613b1619f99477e121a64f32b9fde7748d252ead"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/audits/2169/audit_04401997_joint_multiclock_signed_symbol.md",
+          "sha256": "e1e1f26e85bd129e2bbd3ef3dd87eee55b310ea6a5ca0782a335a8a83ca5a137"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/audits/2169/audit_d7573030_multiclock_variation_product.md",
+          "sha256": "f87d99e5a20315befda7be04357bd14a7f467d92b6b1f36f01a2d5d7c17f5c0a"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_multiclock_signed_laguerre.py",
+          "sha256": "cdc2e118be942079fbb504dda9a2cc5b8bf14574c1e6e7af8f3df4b322ebc9fe"
+        },
+        {
+          "path": "computations/verification/verify_multiclock_signed_variation.py",
+          "sha256": "833a84cab376b4b7b400a92fd469349d9e3bdcfbbe1e5833c2f94f5b17c26712"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeMulticlockSignedLaguerreFinite.lean",
+          "sha256": "32379a63818f5da552d47be12bce305732144c03649882622d5ac38ae730dd58"
+        },
+        {
+          "path": "formalization/Bgs/NativeMulticlockSignedVariationFinite.lean",
+          "sha256": "dd834ef4b754e7db01c9ad50d6c2e49a10eba9d1a9db87eb9ada59fcd6eddf53"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2169/multiclock_laguerre_finite.log",
+          "sha256": "ecbf9e06603b1f98ff85282c01b22d9a70c5dad3975b7262b75b2c354c8d9366"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2169/multiclock_laguerre_lean.log",
+          "sha256": "97b7663c4437393cd2d0923b0d73822553fe469a08c1c327a72da60987e3523e"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2169/multiclock_variation_finite.log",
+          "sha256": "f122ca2bb2b472b63ae0cae72fd2a062fd2f5644146ab36335f4832a54ddcb6d"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2169/multiclock_variation_lean.log",
+          "sha256": "e51c0645da4ae1d62af9c5c022447359ff1bdd3a00ea18bf36133946f62663a7"
+        }
+      ]
+    },
+    "2170": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_hyperbolic_toral_excursion_pressure_and_transverse_response.md",
+          "sha256": "cf8362ef3191aa71b1853edbc467675b1ee3a3a0a1bb27f540e06ad3a5470193"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/audits/2170/audit_hyperbolic_excursion_pressure.md",
+          "sha256": "d0454c297719d51c67b8887e306097531eee661f0390c661878d68917f85fa15"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/audits/2170/audit_2834eef9_cf8362ef_rare_and_extensive_pressure.md",
+          "sha256": "98e8c8916f9c8a9c09d93942e7ebed33938746c13114be3ef508b041843b65d6"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/audits/2170/source_contract_ruelle_1976_zeta_basic_sets.md",
+          "sha256": "06040d9299582565f9a99a501a25bf89efb5e0afaf787223dce84aa38f94f793"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_w6_excursion_pressure.py",
+          "sha256": "e21527a6cd45f8fb97418338a75af315a7dba19ee9b08f960d25deb4080f84b0"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeW6ExcursionPressureFinite.lean",
+          "sha256": "ffe40126be124fb76290d311e0d59a80342f6d1340c8607d5a11f0af54be62ae"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2170/excursion_pressure_finite.json",
+          "sha256": "0545c25fa04c70675a185bdbb30d8c48ce465d1b6a3f5ae56568d00a8f3fd50b"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2170/excursion_pressure_lean.log",
+          "sha256": "7a0daf9069d056e29905323e76e9903b2893a6c8505a4f234b678d515a6dfc8b"
+        }
+      ]
+    },
+    "2171": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_single_twist_all_level_independent_whole_cue_spectra.md",
+          "sha256": "fad43f2bf3f9312b79fc73948bd30b650b2688a79363e0bbf28be8510cfff4e6"
+        },
+        {
+          "path": "mathematics/fixed-map/native_inherited_return_grids_sine_superposition_and_poisson_power_laws.md",
+          "sha256": "0931de623b1629cead1e4db177dad402106557956f4e5dbbe881f3bccad9bbce"
+        },
+        {
+          "path": "mathematics/fixed-map/native_single_twist_all_multiplet_extreme_poisson_shapes.md",
+          "sha256": "32ddddd4e2f142f318cc10ae4fecc95493d64f066c996cd21550227ded689199"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/audits/2171/audit_joint_tower_single_twist_fad43f2b.md",
+          "sha256": "37ef6fcf3e1e417ce109f40e7598de935f4efdaca5279b4438832da0138c3713"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/audits/2171/audit_0931de62_inherited_vs_fresh_return_grids.md",
+          "sha256": "db3ef85c50a1cff07a585bcd6bd3b3fdcdbea1ebe8dddd2f7308e21b7698e746"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/audits/2171/audit_joint_multiscale_poisson_multiplet_32ddddd4.md",
+          "sha256": "296de3fc8d737bb18ef929a4a7c166f86b8e04683d7aea9d41bf24194a455463"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_joint_tower_power_laws.py",
+          "sha256": "8a0c49dca23f4379488759288a123c499851e2e2280d39d03fee7ec9c024395c",
+          "path_origin": "evidence/research/grothendieck_2168_2172_20261229/original_path_sources/verify_joint_tower_power_laws.py",
+          "path_origin_sha256": "8798754ee7572300a2e946e75cfd8ccc18089e85e23c8612af272e54eb656e4b",
+          "proof_bindings": [
+            {
+              "path": "mathematics/fixed-map/native_single_twist_all_level_independent_whole_cue_spectra.md",
+              "sha256": "fad43f2bf3f9312b79fc73948bd30b650b2688a79363e0bbf28be8510cfff4e6"
+            },
+            {
+              "path": "mathematics/fixed-map/native_inherited_return_grids_sine_superposition_and_poisson_power_laws.md",
+              "sha256": "0931de623b1629cead1e4db177dad402106557956f4e5dbbe881f3bccad9bbce"
+            }
+          ],
+          "note": "Rebind only proof paths and reject mismatched source SHA256 before reporting. All calculations unchanged."
+        },
+        {
+          "path": "computations/verification/verify_multiplet_extreme_shapes.py",
+          "sha256": "06f3577b260cf9e7760cec523a965df9115798c7754df882e5c3b179dd29400a",
+          "path_origin": "evidence/research/grothendieck_2168_2172_20261229/original_path_sources/verify_multiplet_extreme_shapes.py",
+          "path_origin_sha256": "9b7b0d87d4721f80a5777e71e0c562ed3c0f0886a1a48d5145f42464cabcfef6",
+          "proof_bindings": [
+            {
+              "path": "mathematics/fixed-map/native_single_twist_all_multiplet_extreme_poisson_shapes.md",
+              "sha256": "32ddddd4e2f142f318cc10ae4fecc95493d64f066c996cd21550227ded689199"
+            }
+          ],
+          "note": "Rebind only proof paths and reject mismatched source SHA256 before reporting. All calculations unchanged."
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/JointTowerPowerLawsFinite.lean",
+          "sha256": "5786dece1258bb40aa25de6aff4195ba4088543d8760c9286eb68653709a0bed"
+        },
+        {
+          "path": "formalization/Bgs/MultipletExtremeShapesFinite.lean",
+          "sha256": "2843bb9eb116ae27201cbe57a6ed0cca76611699ac975bfe887ccd7fe4cf980f"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2171/joint_tower_power_laws_finite.json",
+          "sha256": "bdb98b95873c30431c92e0ae5278fa40208327b4acfd94689ff4c0f57b3137b2"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2171/joint_tower_power_laws_replay.log",
+          "sha256": "851b3595deeef83f41c2de1616bdc5f645f1533100af9ff8d50517f9dd7c8e07"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2171/multiplet_extreme_shapes_finite.json",
+          "sha256": "49cbee368d5fccfdb72d1f883c464b7e7e7adbaadf51fdffdd651dda8cbe9d8a"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2171/multiplet_extreme_shapes_replay.log",
+          "sha256": "dadf26694aeffa1a21f664546137944f58f2f300740d607d59923d67e65fa019"
+        }
+      ]
+    },
+    "2172": {
+      "proofs": [
+        {
+          "path": "mathematics/fixed-map/native_zero_twist_all_time_charge_occupancy.md",
+          "sha256": "a7a417004896ec96555f178ad0ad8842e43d1f4d12504045512b0407fdaa6721"
+        }
+      ],
+      "audits": [
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/audits/2172/audit_all_time_charge_occupancy.md",
+          "sha256": "9db144d11705a31172a2e44664296c3b3200d99d54751baf123aca0070566fc6"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/audits/2172/source_contract_occupancy_ergodic_minentropy.md",
+          "sha256": "62e05b0da4794fcac2072b91018a16bfccc8e5bfde0777e6b4ae3813a89edd10"
+        }
+      ],
+      "verifiers": [
+        {
+          "path": "computations/verification/verify_all_time_charge_occupancy.py",
+          "sha256": "c0b270cfe389dd6f2b0c8098baf88c27b59d88220359afa723faccb875c6e871"
+        }
+      ],
+      "formalization": [
+        {
+          "path": "formalization/Bgs/NativeAllTimeChargeOccupancyFinite.lean",
+          "sha256": "3418d0b4eea5fd62d8d877d5bcf6a09576bdf7ee608ecc4f8ea03472d2b99137"
+        }
+      ],
+      "receipts": [
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2172/occupancy-finite.log",
+          "sha256": "336c540ced6850912289c546b93b24b1eabe41feb99d24d313a520ee0838a75b"
+        },
+        {
+          "path": "evidence/research/grothendieck_2168_2172_20261229/original_receipts/2172/occupancy-lean.log",
+          "sha256": "5c3ce00b18cc77f71f784e60826cfdb1ab8251292d5bfd37bcda2f982bffdb57"
+        }
+      ]
+    }
+  },
+  "scope": "Five scoped results: true signed turning and central laws, joint multiclock variation, hyperbolic positive cold pressure, one compatible-twist spectral tower with extreme shapes, and actual late zero-twist occupancy with hidden-clock conditional entropy. None closes fixed-operator BGS/Sine₂."
+}
