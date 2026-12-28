@@ -97,6 +97,12 @@ finite count with structural key permutation and grouped coset arithmetic.
 All three original public statements retain their finite scope; none
 now uses native evaluation.
 
+The [cycle-twenty-one EdgeMixed finite sum](../record/audits/editorial_review_cycle21_20261228/lean_gate/edge-mixed-sparse-kernel-receipt.json)
+replaces the compiled evaluator through exact original HashMap-to-fold
+conversion, sparse inverse-coordinate reduction and grouped integer rows.
+The mixed sum has only ordinary logical axioms and the exact sign check
+is axiom-free; the holomorphic pressure transfer is outside the module.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)

@@ -1,0 +1,25 @@
+# TRACE307 independent exact rational scalar redecision and fresh-array norm audit
+
+Exact Git baseline bac158fb659d9d90ef2ddeb44e59f2610e13392f, tree 711b382324a48c038a3c236fa5765aa2d2d56dc1. Raw old historical input arrays still unavailable; old-coordinate scope remains PARTIAL. Previous independent full fresh N21 equivalent Galerkin computation and historical old-witness bridge are separately established under their stated CA-fp model. This supplement strengthens the independent scalar stage, not a new matrix-chain replay, and explicitly does not equate newly regenerated coordinates with the historical ones.
+
+Authenticated exact fresh full_replay.jsonl SHA c9589061fc40d05b44c1f9b98282c437988341c67cb92a25ceb73e825d99d978 (tracked in legacy_batch98/trace326), regenerated adapted_norm NPZ SHA 56946112b01b589f7327975a506f9ee0c91ba5f0e27f6d0b940ab5cc3dd55f3a, regenerated a_ops NPZ SHA a382df3a0733749d9aee4666226a43b891cb3fcf160feda5e7f13e7e27d54df7. These match existing independent proof input bindings; old omitted hashes still a4b36f30... and c7f74118..., respectively. Current targeted previously generated cache contains exactly those regenerated arrays of matching old sizes but different hashes, not recovered historical data. Prior read-only history/public archive searches remain the actual recovery blocker; no assertion original inaccessible archives absent.
+
+Independently eliminate BLAS norm uncertainty in the scalar bridge by streaming all 61 exact 495x495 complex128 stored midpoint blocks. Decode 29,893,050 binary64 bit patterns as exact nonnegative mantissa/exponent, round absolute components UP to grid 2^-32 by integer shifts, sum squares in unlimited Python ints, and compute norm upper via integer isqrt directed 10^-70 grid. No BLAS floating matrix/norm calculation and no dense product generation. Weighted Frobenius cap <57.223946332384339, safely <60; previous exact matrix-input error allowances (independently audited N21 source) retained. Verification of mantissa protocol itself compares with Fraction.from_float for 12,289 edge/exponent/random binary64 fixtures (including subnormal, signed zero, largest normal), plus explicit refusal of three nonfinite patterns, both normal/-O. This establishes arithmetic from stored data; exact correspondence to Galerkin operator remains source input.
+
+Recompute old historical scalar slack as exact rational numbers:
+- assembly <9.494866e-13, matvec <6.732406e-12,
+- conservative projection error bound <6.440000001e-10 <1e-9, conditional on archived old scalar residuals and arithmetic model.
+Read all original scalar receipt-bound source files; authenticate historical er/el/den and RADT and exact stored normalization s_old. Recompute fresh Phi/psi norms and exact binary64 s_new difference using rational square-root bounds. These inputs are the fresh exact class and historical *conditional* old witness class, not original missing old vectors.
+
+Independently reconstruct all 1,560 original rows among the complete 3,660-job N21 fresh journal by exact keys and chain lengths, with all 1,350 pair interactions and 10 singleton references. The four scalar modes are recomputed entirely with Fraction and integer-directed roots, not Arb; complex multiplication exact rational, radii outward by one binary64 ulp, nonnegative arithmetic upper-rounded on 10^-70 grid. Instead of archived direct cubic disk binomial formula apply two successive complex product-disk formulas; exact center operations and triangle error. Independently rederived all four strict caps:
+  fresh quotient <5.144360242190855e-7;
+  invariant at s_new <5.144360243014407e-7;
+  invariant exact pole <5.144360243251696e-7;
+  old projection-error class <=1e-9, overlap>.153 at s_old <5.144585653938547e-7.
+Old-class margin >1.74346e-11 to original cap5.14476e-7. Normal/-O byte-identical outputs with no assertion reliance. Negative --wrong-old-tolerance uses 1e-8 old projection errors, retaining actual hashes and complete stream, and both modes fail on strict historical cap (not a source error). This is genuine limited stability, not universal witness equivalence.
+
+Reproduce from exact committed BGS path: Python3.12 and NumPy (NPZ/NPY reading only). Fresh full_replay.jsonl is tracked under evidence/executions/20261227/legacy_batch98/trace326. Generate and authenticate the prior N12/N21 inputs by the documented N21 portable reproduction and first-stage audit; see evidence/executions/20261227/legacy_batch98/trace326/portable/REPRODUCE.md. Different first-stage bytes require re-audit and new binding. Then run:
+
+  python independent_fraction_trace307.py --repo /path/to/BGS --fresh-jsonl /path/to/full_replay.jsonl --adapted-npz /path/to/regenerated/adapted_norm_t0.0_k0.45.npz --aops-npz /path/to/regenerated/a_ops.npz
+
+Repeat with python -O, and --wrong-old-tolerance must fail in both. python check_mantissa_protocol.py and python -O check_mantissa_protocol.py independently validate the stream decoder. No full old raw reproduction, no H4 true-functional promotion, no literal BGS asymptotic.

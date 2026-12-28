@@ -1,0 +1,18 @@
+# TRACE1866: finite actual literal-native high-tail enclosure, not the open asymptotic premise
+
+Exact Git baseline bac158fb659d9d90ef2ddeb44e59f2610e13392f, tree 711b382324a48c038a3c236fa5765aa2d2d56dc1. Primary TRACE1866 conditional implication remains pending: it needs actual T_K=o((log N/log log N)^2) over an infinite sequence, not a finite set. Existing TRACE113 low-clock bound is not an actual high-tail estimate. This independent finite audit gives certified bounds on the *actual* full infinite-in-time sum T_K at the first sixteen literal tower sizes, without constructing matrix U_N, without shrinking tau or turning it off, and without claiming convergence.
+
+Notation: N=41^n (1<=n<=16), K=n, M bare cat, U=exp(iN tau A_N)M actual tau=10^-80; ordinary traces. Let B=[[6,-1],[1,0]]. The exact source TRACE471 establishes |Tr M^m|^2=gcd(N,t_m)^2 where B^m-I=t_m times a matrix invertible modulo odd N (determinant -4 or -32). Independently certify order of B modulo 41^r is l_r=5*41^(r-1), for each r=1..16, by exact modular powering of l_r and both principal proper prime factors l_r/5 and l_r/41 (when defined). Therefore t_m divisible by 41^r iff l_r divides m. This immediately gives exact divisor expansion
+  |Tr M^m|^2 = 1 + sum_{r=1..n} (41^(2r)-41^(2r-2)) 1_{l_r | m}.
+Independent direct gcd-of-entries test for all 4,800 (m,n), m=1..300. Summing over m>K gives the exact *infinite* bare tail expression
+  T_K(M) = S_K + (1680/25) sum_{r=1..n} S_floor(K/l_r),
+where S_h=pi^2/6-sum_{j=1..h}1/j^2. Machin pi via two rational alternating series with explicit remainder directions, no floating summation. All finite arithmetic rational.
+
+Physical perturbation: tiny original map difference is rigorously bounded. From the actual ordinary nearest-neighbor symbol, 0<=r<=4; diagonal absolute value <=1+.4+.04+.1=1.54, each off-diagonal hop <=.02, so Hermitian spectral norm A_N<=1.58<2. Functional calculus gives ||U-M||<=2N tau=delta. Telescoping powers then |Tr(U^m)-Tr(M^m)|<=N min(2,m delta). Set L=ceil(2/delta) and use the integral tail of 1/m^2:
+  sum_{m>K}|Tr(U^m)-Tr(M^m)|^2/m^2
+  <= N^2 (L delta^2 +4/L) <= 5N^2 delta.
+By weighted Hilbert triangle inequality the square roots of the full infinite actual and bare tails differ by at most the square root of this rational upper bound. Exact outward roots via integer isqrt on 10^80 grid, then rational squaring and outward decimal formatting. Thus the actual high-pass energy T_K(U) for each finite size lies in reported interval, not merely a truncation lower bound. Low trace sum <=sum_{m=1..K}(sqrt(bare_trace_square)+Nm delta); all 16 strictly meet positivity c=1/2 (2sum<=N/2) and low-prefix finite upper printed.
+
+Actual certified T_K(U)<111n+2 for all 1<=n<=16. At n15, actual T_15 is [1566.64794543375133194611,1566.73478816746504607880]; at n16 actual T_16 is [1665.45315801197778144715,1689.04237212897402726103]. Error in square roots at n16 <.1439983629291220930. The error envelope grows rapidly with N^3 tau; nothing here controls n→∞ at fixed nonzero tau. Even these tail values do not by themselves prove a weak-prefix limit. This does not certify a new asymptotic or promote TRACE1866 from verification-pending. Good bounded finite check for actual high-tail premise only.
+
+Normal and -O byte-identical outputs; both explicit wrong-period and false tail upper<100n reject. Replay python independent_native_hightail.py and python -O independent_native_hightail.py; negative flags --wrong-order and --wrong-tail-upper must fail. Exact source bindings include native quantization, TRACE471, TRACE113 and TRACE1866, and all declared linked verification/Lean source files from these claims.

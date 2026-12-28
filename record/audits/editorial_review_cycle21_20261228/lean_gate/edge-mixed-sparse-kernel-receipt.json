@@ -1,0 +1,44 @@
+{
+  "baseline": "bac158fb659d9d90ef2ddeb44e59f2610e13392f",
+  "tree": "711b382324a48c038a3c236fa5765aa2d2d56dc1",
+  "path": "formalization/Bgs/EdgeMixedVariance.lean",
+  "old_sha256": "37b54edb041acaa733d8019580ec85c5d593ffe6cfcc56946ccec27b1e29ddd0",
+  "new_sha256": "efed310759c899778e198bc28c46d7eec753a0fe79020094fa0905794db83a53",
+  "patch_sha256": "bc941623c960d8e3beb6e37101736185225e54390177174e5e203225bb4ea4a1",
+  "claim": "BGS-TRACE-398",
+  "claim_entry_sha256": "7d45762e8ced46eb78df63594d63e3f63248f50dd3c057282d31e18849e8a6d8",
+  "math_source": "mathematics/fixed-map/physical_edge_entire_covariance.md",
+  "math_source_sha256": "6fdaee3af42919969d5339c4e13d45ab6c93e6947d87c07760917ada52cab31d",
+  "old_boundary": "Complete normalized Green–Kubo covariance of the two literal logarithmic observation-operator limits at tau=10^-80, with strict negative mixed entry and certified interval for each coefficient. Two finite exact quadratic-field replays use distinct orbit grouping and direct lag algorithms with separate analytic tails; native Lean mixed sum assumes its compiled evaluator, while the sign kernel is axiom-free. The holomorphic pressure transfer is not formalized. Neither eigenbasis diagonal fluctuations nor a Floquet phase covariance or fixed-strength BGS are asserted. Independent 2026-12-27 review: Independent strict interval enclosure of full covariance; not claimed algebraic.",
+  "boundary_update_recommendation": "Replace only the obsolete native mixed sum qualifier: finite Lean mixed sum and sign kernel are kernel-checked; the mixed sum uses ordinary logical axioms, while the sign kernel is axiom-free. Preserve all other analytic boundaries.",
+  "unchanged_public_theorem_statements": {
+    "finite_native_sum": "ed28a4eae0c2e9a4476a7bae06b965c5803571cc6a61f85f54495c89b6d25962",
+    "final_integer_sign": "0c27ab1872f38ce1a08bbe342f44cca3f0d62283044d1317c96e11999d756479"
+  },
+  "new_kernel_proofs": [
+    "finite_native_sum"
+  ],
+  "compiler": "Lean 4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6)",
+  "compiler_command": "LEAN_PATH=<exact pinned dependency directory> lean -t 0 -M 3400 -j 1 EdgeMixedFinal.lean",
+  "compiler_exit": 0,
+  "compiler_log_sha256": "4eb28727482bf971a07e8dabb5a25444305b7ec0efde87d04d7775a1f597be83",
+  "actual_axioms_by_declaration": {
+    "Bgs.EdgeMixedVariance.finite_native_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Bgs.EdgeMixedVariance.final_integer_sign": []
+  },
+  "imported_project_dependency": {
+    "path": "formalization/Bgs/PrimitiveEdgeFourierVariance.lean",
+    "source_sha256": "85ed4a153ba026bb4b49f6ca2feccb02a9c47177dbc53d1d2cf7ab041a24df9a",
+    "pinned_olean_sha256": "47536301325808d0d2b694c435d99faa12503cae8523d677daac4f83032847de",
+    "scope": "source exact baseline byte-identical to previous pinned compiled dependency; fresh portable replay rebuilds it with pinned compiler in scratch; no binary bundled"
+  },
+  "numeric_diagnostic_sha256": "c1a6823a33f1f5a77691ae8afe972fe258ee8191ae8354e48b7d5d6fcd06e8e7",
+  "numeric_diagnostic_log_sha256": "54bfd84061de2f9015e209eede8c0589283370791e7e149e00f229e970353d20",
+  "independent_replay_script_sha256": "a3dcefb855ebb5fb71880a2270fbfbe42e9fb1b94b48b7be114d951af6e64c43",
+  "independent_replay_log_sha256": "5539db7122663fb7b77e4ee1552b8f8b2e9b53cf99599db95f5945accfdd85c0",
+  "scope": "Exact original finite Green–Kubo mixed coefficient sum, d=0,...,4 and signed lag |j|≤6 on original 32 Fourier modes. Exact two public theorem propositions and all original definitions/proof text byte-identical, only finite_native_sum proof replaced, no native site remains. No new proof of analytic pressure transfer, tails, full covariance or spectral BGS."
+}

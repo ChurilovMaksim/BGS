@@ -2,7 +2,7 @@
   "schema": "bgs-claim-verification-inventory-v1",
   "base_commit": "d58eeaae0c48bf37330c6858be1735cb9360dadb",
   "source": "record/claims.json",
-  "source_blob_sha": "3763d8f6e6d34d42fb9d6b96eb86996ed34cf038",
+  "source_blob_sha": "885e0ae5f6bd30bf3784bcf900674321a7d270cf",
   "generated": "2026-10-29",
   "method_enumeration": [
     "analytic_proof",
@@ -16816,7 +16816,7 @@
       "unevidenced": false,
       "adverse_receipt": false,
       "receipt_counts": {
-        "evidence": 11,
+        "evidence": 12,
         "verifiers": 3,
         "formalization": 2
       },
@@ -16831,7 +16831,8 @@
         "evidence/executions/20261227/legacy_batch99/trace307/REPRODUCE.md",
         "evidence/executions/20261227/legacy_batch99/trace307/MANIFEST.sha256",
         "evidence/executions/20261227/legacy_batch99/trace307/replay.log",
-        "evidence/executions/20261227/legacy_batch103/lean-recent-compiled/axioms.log"
+        "evidence/executions/20261227/legacy_batch103/lean-recent-compiled/axioms.log",
+        "record/audits/editorial_review_cycle21_20261228/independent_trace307/review.md"
       ],
       "verifiers": [
         "computations/verification/lineN15/code/c3_mid.py",
@@ -16843,9 +16844,9 @@
         "formalization/Bgs/Trace307ScalarStability.lean"
       ],
       "ledger_status": "COMPUTER-ASSISTED [CA-fp] (IEEE STANDARD MODEL + LIBM <= 1 ULP; REFEREE ARB REPLAY) + LEAN ARITHMETIC (Bgs.LineN15) + INDEPENDENT REFEREE AUDIT (computations/verification/lineN15/referee/REPORT.md; N15 READY AFTER MINOR FIXES, F14.1 CLOSED; N17b READY AFTER FIXES B1-B3, APPLIED IN REPORT_N17b_v2 (N18b; REFEREED IN lineN16: READY AFTER R1, APPLIED IN N19b)); PARTIAL FRESH CA REVIEW; FRESH TARGETED CERTIFICATE SUPPLEMENT (2026-12-27); FRESH COMPLETE EQUIVALENT CORE AND ROBUST OLD-WITNESS BRIDGE (HISTORICAL SCALAR PREMISES; NO RAW ARCHIVE IDENTITY); EXACT-HEAD CONSTITUENT LEAN BUILD VERIFIED",
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] IEEE binary64 with derived a-priori rounding bounds (standard model + libm <= 1 ulp): kappa_der < 5.879e-14, KAP = 1e-13 + 2u (Lean Bgs.LineN15.epsc_bound, kapd_bound, kap_slack); coded upper 5.144750e-7 <= 5.14476e-7 (dint_round). Referee arb confirmation 5.1447502e-7 (lineN15 section 1b). Superseded: c2_mid radii and 5.14415e-7 / 5.14416e-7. The Lemma D core tail G > 15 <= 1.56e-8 is [P+N] and not part of this claim. This is the CORE functional; the true functional is H4 (BGS-TRACE-302). Independent 2026-12-27 review: Independent exact postprocess of 1350 boxes, raw chain input vectors absent; partial fresh full replay. Fresh audit supplement: Fresh exact scalar postprocessing on 1560 archived rows and 1350 pairs and 20 raw consistency samples. Regenerated defining arrays differ in SHA, hence no complete fresh archive equivalence. Fresh complete 1560-row/1350-pair equivalent Galerkin quotient upper <5.144360242190855e-7 and exact invariant Galerkin pole/projector <5.144360243251696e-7. Independent robust upper <5.144585653938547e-7 for old unit witnesses with both projection residuals <=1e-9 and overlap >.153 at old s, under historical scalar residual receipts and standing CA-fp; proves the old cap <5.14476e-7 conditionally on those recorded premises. Old original raw arrays remain missing; historical output values not freshly independently recomputed, so old archive reproduction stays PARTIAL. Distinct from true H4. No dependent claim promoted. The scalar constituent Lean module covers generic complex disk inequalities and rational slack; all seven printed lemmas compiled on exact PR #560 head using only standard Lean axioms. The original absent numerical inputs are not formalized or recovered.",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2 = eps^2 (eps = 1+sqrt2), frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231, 243 and 246 (h_m, S+, O-natural_m, D7_m, K_j, xi_lo = 2.4586893, mu* = 1.9154712, f_k^F, I_k^F, A_k, T_k(q), open conductors, slow beta; targets 1.28359 for (+-2,8), 1.4742 for (+-2,16)). Gas notation (THEOREM_DRAFT_v3 section 1): level-h_p sum phi^-1 Dev_{h_p} >= S_rho (n/h_p)(|1 + X + Y|^2 - 1), S_rho = phi^-1 |Z_rho|^2 / h_p; X the isotropic sum (at composite h_p also the 2^omega(h_p) - 2 cross lines, not coded by the gas), Y = Y_U + Y_mix + partially isotropic points; gas X_coded = 2[(1 + Lambda)^p e^{p Delta} - 1] - (dense part) (N11 section 4); delta = interaction constant; Re Lambda_lo' = 6.234e-4. [CA-fp] IEEE binary64 with derived a-priori rounding bounds (standard model + libm <= 1 ulp): kappa_der < 5.879e-14, KAP = 1e-13 + 2u (Lean Bgs.LineN15.epsc_bound, kapd_bound, kap_slack); coded upper 5.144750e-7 <= 5.14476e-7 (dint_round). Referee arb confirmation 5.1447502e-7 (lineN15 section 1b). Superseded: c2_mid radii and 5.14415e-7 / 5.14416e-7. The Lemma D core tail G > 15 <= 1.56e-8 is [P+N] and not part of this claim. This is the CORE functional; the true functional is H4 (BGS-TRACE-302). Independent 2026-12-27 review: Independent exact postprocess of 1350 boxes, raw chain input vectors absent; partial fresh full replay. Fresh audit supplement: Fresh exact scalar postprocessing on 1560 archived rows and 1350 pairs and 20 raw consistency samples. Regenerated defining arrays differ in SHA, hence no complete fresh archive equivalence. Fresh complete 1560-row/1350-pair equivalent Galerkin quotient upper <5.144360242190855e-7 and exact invariant Galerkin pole/projector <5.144360243251696e-7. Independent robust upper <5.144585653938547e-7 for old unit witnesses with both projection residuals <=1e-9 and overlap >.153 at old s, under historical scalar residual receipts and standing CA-fp; proves the old cap <5.14476e-7 conditionally on those recorded premises. Old original raw arrays remain missing; historical output values not freshly independently recomputed, so old archive reproduction stays PARTIAL. Distinct from true H4. No dependent claim promoted. The scalar constituent Lean module covers generic complex disk inequalities and rational slack; all seven printed lemmas compiled on exact PR #560 head using only standard Lean axioms. The original absent numerical inputs are not formalized or recovered. Additional independent exact Fraction scalar redecision of all 1350 pair interactions and streamed directed mantissa ceilings on 29,893,050 stored fresh-array binary64 components recertify these same fresh/invariant and conditional old-class caps, weighted norm <57.223946332385; no BLAS norm rounding claim, no historical raw recovery. The original archive replay remains PARTIAL.",
       "spof": "single_verifier_implementation_only",
-      "spof_detail": "Fresh complete 1560-row/1350-pair equivalent Galerkin quotient upper <5.144360242190855e-7 and exact invariant Galerkin pole/projector <5.144360243251696e-7. Independent robust upper <5.144585653938547e-7 for old unit witnesses with both projection residuals <=1e-9 and overlap >.153 at old s, under historical scalar residual receipts and standing CA-fp; proves the old cap <5.14476e-7 conditionally on those recorded premises. Old original raw arrays remain missing; historical output values not freshly independently recomputed, so old archive reproduction stays PARTIAL. Distinct from true H4. No dependent claim promoted.",
+      "spof_detail": "Fresh complete 1560-row/1350-pair equivalent Galerkin quotient upper <5.144360242190855e-7 and exact invariant Galerkin pole/projector <5.144360243251696e-7. Independent robust upper <5.144585653938547e-7 for old unit witnesses with both projection residuals <=1e-9 and overlap >.153 at old s, under historical scalar residual receipts and standing CA-fp; proves the old cap <5.14476e-7 conditionally on those recorded premises. Old original raw arrays remain missing; historical output values not freshly independently recomputed, so old archive reproduction stays PARTIAL. Distinct from true H4. No dependent claim promoted. Independent Fraction redecision and directed mantissa streaming confirm the existing caps; original input archive still not recovered.",
       "other_weaknesses": [],
       "risk_reassessment": "PENDING_INDEPENDENT_PROOF_REVIEW"
     },
@@ -20556,7 +20557,7 @@
       "title": "Certified full covariance and negative mixed Gaussian dependence at the literal edge",
       "state": "proved",
       "ledger_status": "SCOPED ANALYTIC PROOF WITH TWO EXACT REPLAYS AND FINITE FORMAL KERNEL; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
-      "boundary": "Complete normalized Green–Kubo covariance of the two literal logarithmic observation-operator limits at tau=10^-80, with strict negative mixed entry and certified interval for each coefficient. Two finite exact quadratic-field replays use distinct orbit grouping and direct lag algorithms with separate analytic tails; native Lean mixed sum assumes its compiled evaluator, while the sign kernel is axiom-free. The holomorphic pressure transfer is not formalized. Neither eigenbasis diagonal fluctuations nor a Floquet phase covariance or fixed-strength BGS are asserted. Independent 2026-12-27 review: Independent strict interval enclosure of full covariance; not claimed algebraic.",
+      "boundary": "Complete normalized Green–Kubo covariance of the two literal logarithmic observation-operator limits at tau=10^-80, with strict negative mixed entry and certified interval for each coefficient. Two finite exact quadratic-field replays use distinct orbit grouping and direct lag algorithms with separate analytic tails; the finite Lean mixed sum and sign kernel are kernel-checked; the mixed sum requires only ordinary logical axioms, while the sign kernel is axiom-free. The holomorphic pressure transfer is not formalized. Neither eigenbasis diagonal fluctuations nor a Floquet phase covariance or fixed-strength BGS are asserted. Independent 2026-12-27 review: Independent strict interval enclosure of full covariance; not claimed algebraic.",
       "evidence": [
         "evidence/executions/20261210/physical-edge-entire-covariance/README.md",
         "record/audits/legacy_batch20_20261227/trace396402.md",
@@ -70963,7 +70964,7 @@
       "title": "Bandlimited winding highpass across a positive density clock",
       "state": "verification-pending",
       "ledger_status": "VERIFICATION-PENDING: recovered/provisional or external mapping not yet fully reviewed; INDEPENDENT REVIEW OF CONDITIONAL IMPLICATION ONLY (2026-12-28); NATIVE HIGH-TAIL PREMISE PENDING",
-      "boundary": "For uniformly bounded positive f of mass N, prefix/Abel normalized square-root discrepancy relative density energies bounded by C(1+√Ψ(T_f)). Exact low-mode projection if 2∑_{m≤K}|p_m|≤(1−c)N gives tail-only T_K=∑_{m>K}|p_m|²/m². Native TRACE113 supplies logarithmic low-mode cap, not high-tail bound. Conditional sufficient weak-prefix criterion, no native limit. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered.",
+      "boundary": "For uniformly bounded positive f of mass N, prefix/Abel normalized square-root discrepancy relative density energies bounded by C(1+√Ψ(T_f)). Exact low-mode projection if 2∑_{m≤K}|p_m|≤(1−c)N gives tail-only T_K=∑_{m>K}|p_m|²/m². Native TRACE113 supplies logarithmic low-mode cap, not high-tail bound. Conditional sufficient weak-prefix criterion, no native limit. Recovered source provenance: provisional stable-ID mapping; exact original local row not recovered. Independent finite actual fixed-coupling tail enclosure: N=41^n, K=n, 1≤n≤16, entire infinite time sum T_K(U_N)<111n+2 and finite low-mode positivity c=1/2 by exact bare periods and rigorous perturbation. Error grows with N^3 tau; no infinite-tower or asymptotic high-tail premise proved.",
       "evidence": [
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_manifest.json",
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_replays/MANIFEST.json",
@@ -70973,7 +70974,8 @@
         "evidence/research/hilbert_handoff_first_wave_20261228/recovered_originals/third-wave/final-append/independent-analytic-review.md",
         "evidence/research/hilbert_handoff_first_wave_20261228/integrated_preflight/MANIFEST.json",
         "record/audits/legacy_batch109_20261228/trace18631872.md",
-        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log"
+        "evidence/executions/20261228/legacy_batch109/trace1863-1872/logs/independent.log",
+        "record/audits/editorial_review_cycle21_20261228/independent_trace1866/review.md"
       ],
       "verifiers": [
         "computations/verification/check_bandlimited_winding_highpass.py"
@@ -70982,7 +70984,7 @@
         "formalization/Bgs/BandlimitedWindingFinite.lean"
       ],
       "receipt_counts": {
-        "evidence": 9,
+        "evidence": 10,
         "verifiers": 1,
         "formalization": 1
       },
@@ -70999,7 +71001,7 @@
         "partial_lean_finite_steps_only"
       ],
       "risk_reassessment": "PARTIAL_NATIVE_PREMISE_PENDING",
-      "spof_detail": "Conditional implication checked, native high-tail bound unproved; no promotion."
+      "spof_detail": "Conditional implication checked and actual finite tail enclosures for n≤16 verified; native asymptotic high-tail premise remains unproved. No promotion."
     },
     {
       "id": "BGS-TRACE-1867",
