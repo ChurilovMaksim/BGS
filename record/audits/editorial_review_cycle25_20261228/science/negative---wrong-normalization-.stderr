@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle25_20261228/science/check_entropy.py", line 60, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle25_20261228/science/check_entropy.py", line 49, in main
+    req(sum(P)==1,'normalized positive trace')
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle25_20261228/science/check_entropy.py", line 8, in req
+    if not v:raise ArithmeticError(m)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: normalized positive trace

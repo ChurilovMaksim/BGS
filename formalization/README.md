@@ -113,6 +113,19 @@ remain unchanged, and the sole nonfrozen native evaluation is the FourCut
 pair range. These are lexical source counts, not a census of all compiled
 axioms or a proof of the analytic four-cut reduction.
 
+The [cycle-twenty-five modular FourCut pair kernel](../record/audits/editorial_review_cycle25_20261228/lean_gate/four-pair-modular-receipt.json)
+proves the exact remaining bounded pair classification with a structural
+local-option reduction and 19 independently kernel-checked certificate
+modules, assembled by the unchanged public theorem statement. Root and
+independent complete direct builds and a pinned minimal Lake serial build
+passed. The current active audited graph has 726 reachable project files
+including the root, and all 22 lexical native-evaluation sites are the
+hash-pinned SevenPrimary invocations. There are no remaining nonfrozen
+native-evaluation sites in this exact audited source snapshot. This does
+not certify every registry claim in Lean, eliminate ordinary axioms, or
+assert the full analytic BGS result. The subsequent complete hosted
+project build remains required.
+
 The historical source census contained 128 `native_decide` invocations in
 38 files; these have a native-evaluation trust boundary distinct from
 ordinary kernel-reduced proofs. The current [generated tally](../RESULTS.md)
@@ -750,7 +763,7 @@ imports Mathlib, which this project does not vendor as in-repo sources (`lake-ma
 | `CayleyEnergy.lean` | generic/exceptional finite mixed Cayley energies, including the `K=23` non-uniformity witness |
 | `CueLoopKernels.lean` | integer positive-part cubic identity and cleared-denominator elimination; analytic hypotheses and limits are not formalized |
 | `SevenPrimary.lean` | FORMAL-003: 22 executable GF(5) array predicates, 7 products and 46 factor occurrences; native-evaluation trust, generic Rabin/array interpretation and actual commutant theorem unformalized |
-| `FourCutKernel.lean` | bounded rank-two four-cut predicates: 3858/560 pair cases, 650/0 oriented triples; m=4 exclusions; oriented triple range now has a structural kernel proof (ordinary axioms), pair range retains native-evaluation trust; no abstract or analytic reduction formalized |
+| `FourCutKernel.lean` | bounded rank-two four-cut predicates: 3858/560 pair cases, 650/0 oriented triples; m=4 exclusions; both bounded ranges now have structural kernel proofs with only ordinary axioms; exact predicates and four public propositions preserved; 19 modular pair-certificate imports bounded in serial CI; no abstract or analytic reduction formalized |
 | `FibonacciRatioSmall.lean` | exact residual Lucas/Fibonacci ratio range `1..12`; not a formalization of Carmichael's theorem |
 | `GeneralHyperbolicParity.lean` | finite Boolean/parity and explicit hyperbolic-period kernels; not the full character-theoretic spectral theorem |
 | `HistoricalMobiusDegenerateFiber.lean` | concrete finite falsifier for the retracted Möbius route |

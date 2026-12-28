@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle25_20261228/science/check_entropy.py", line 60, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle25_20261228/science/check_entropy.py", line 36, in main
+    req(rank+(rest if tail>=t else 0)==rank,'threshold count')
+  File "/tmp/bgs-audit-integrate/record/audits/editorial_review_cycle25_20261228/science/check_entropy.py", line 8, in req
+    if not v:raise ArithmeticError(m)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: threshold count

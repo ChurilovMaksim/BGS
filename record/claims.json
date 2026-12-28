@@ -2326,7 +2326,8 @@
         "evidence/executions/20261006/next-proof-integration/receipt.json",
         "record/audits/legacy_batch4_20261227/fup_trace014016_formal002.md",
         "evidence/executions/20261227/legacy_batch4/replay_legacy_fup_trace014016_formal002.txt",
-        "record/audits/editorial_review_cycle23_20261228/lean_gate/four-triple-kernel-receipt.json"
+        "record/audits/editorial_review_cycle23_20261228/lean_gate/four-triple-kernel-receipt.json",
+        "record/audits/editorial_review_cycle25_20261228/lean_gate/four-pair-modular-receipt.json"
       ],
       "verifiers": [
         "computations/verification/four_cut_rank_two_kernel.py",
@@ -2340,7 +2341,7 @@
       "manuscript": [
         "manuscript/unified_sections/four_cut_rank_two_kernel.tex"
       ],
-      "boundary": "Exact executable predicates only: pairs 5..12, 3858 configurations and 560 directed local matches; oriented triples 5..10, 650 configurations and no matches; m=4 exclusions. The oriented triples 5..10 now use a structural duplicate-label rejection proof and exact coverage/counting, compiled with ordinary propext, Classical.choice and Quot.sound; the pair range 5..12 retains native_decide and its generated native-evaluation axiom. Both m=4 guards use ordinary decide with propext. All original public propositions and predicates are unchanged. Abstract compression/lifting, enumeration-to-abstract-word correspondence, analytic cancellation and full unmarking are not formalized. No deterministic BGS conclusion. Independent 2026-12-27 review: Independent verification of exact historical Lean file digest, native_decide predicate semantics, and direct cyclic-word enumeration; does not re-prove the analytic compression/lifting theorem in Lean."
+      "boundary": "Exact executable predicates only: pairs 5..12, 3858 configurations and 560 directed local matches; oriented triples 5..10, 650 configurations and no matches; m=4 exclusions. Both complete bounded ranges now use structural kernel proofs: oriented triples 5..10 by duplicate-label rejection, and pairs 5..12 by exact local-option/fold reduction and modular finite support certificates (19 independently compiled modules, shared exact core and public facade). Both range theorems use only ordinary propext, Classical.choice and Quot.sound; m=4 guards use propext. All four original public theorem statements and original predicates are unchanged. Independent full exact direct build and pinned minimal Lake serial-plus-default build pass; full project hosted CI is separate. Abstract compression/lifting, enumeration-to-abstract-word correspondence, analytic cancellation and full unmarking are not formalized. No deterministic BGS conclusion. Independent 2026-12-27 review: Independent verification of exact historical Lean file digest, native_decide predicate semantics, and direct cyclic-word enumeration; does not re-prove the analytic compression/lifting theorem in Lean."
     },
     {
       "id": "BGS-TRACE-017",
@@ -9358,14 +9359,15 @@
         "BGS-TRACE-226",
         "BGS-TRACE-228"
       ],
-      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, m == 3 (mod 6) (so 7 | h_m), frozen definition of BGS-TRACE-206. rho = (+-2,16), d = 7. 576 rest certificates (32 block factors x {V, E} x {untwisted, 8 d = 7 classes}; builder certG_build16.py on the block basis of BGS-TRACE-226; rig_spec v4), all certified: R_untwisted <= 1.6677, R_twisted <= 1.2587, cross rate R_u R_t <= 2.0991 = 0.8538 xi_lo, square rate R_t^2 <= 1.5843 = 0.6444 xi_lo (xi_lo = 2.4586893). Via L16, Cauchy and the certified resolvent ||T^(m-1)|| <= R^m fullR/(1-F), with crude weights |W_C| <= 36/49 and the square part included: |X16(m)| <= 0.01 (K_min/2) xi_lo^m for every m >= 213, and including all composite-level inherited copies (factor <= sigma(h)/h <= 1 + (m/2) ln lambda, BGS-TRACE-228) for every m >= 243. K_min = 0.00998476 = min over the 28 residues of K_j+ and K_j- (x (1 - 1e-6)), which is >= the margin-reduced table value min K_j = 0.009975 of BGS-TRACE-225, so |X16| <= 0.01 X7 wherever the growth step of Theorem J holds. Relies on OpenBLAS zgemm without Strassen, IEEE binary64, python-flint/arb. Independent 2026-12-27 review: Independent corrected upward cross/square rate bounds 2.0992/1.5844; smaller K0=.009975 sufficient at same cutoffs m213/243 by exact 576 archived scalar reconstructions.",
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, m == 3 (mod 6) (so 7 | h_m), frozen definition of BGS-TRACE-206. rho = (+-2,16), d = 7. 576 rest certificates (32 block factors x {V, E} x {untwisted, 8 d = 7 classes}; builder certG_build16.py on the block basis of BGS-TRACE-226; rig_spec v4), all certified: R_untwisted <= 1.6677, R_twisted <= 1.2587, cross rate R_u R_t <= 2.0991 = 0.8538 xi_lo, square rate R_t^2 <= 1.5843 = 0.6444 xi_lo (xi_lo = 2.4586893). Via L16, Cauchy and the certified resolvent ||T^(m-1)|| <= R^m fullR/(1-F), with crude weights |W_C| <= 36/49 and the square part included: |X16(m)| <= 0.01 (K_min/2) xi_lo^m for every m >= 213, and including all composite-level inherited copies (factor <= sigma(h)/h <= 1 + (m/2) ln lambda, BGS-TRACE-228) for every m >= 243. K_min = 0.00998476 = min over the 28 residues of K_j+ and K_j- (x (1 - 1e-6)), which is >= the margin-reduced table value min K_j = 0.009975 of BGS-TRACE-225, so |X16| <= 0.01 X7 wherever the growth step of Theorem J holds. Relies on OpenBLAS zgemm without Strassen, IEEE binary64, python-flint/arb. Independent 2026-12-27 review: Independent corrected upward cross/square rate bounds 2.0992/1.5844; smaller K0=.009975 sufficient at same cutoffs m213/243 by exact 576 archived scalar reconstructions. Cycle25 independent fresh reconstruction: 144 complete actual representative contour certificates (142 first pass, 2 p128 rescues on identical fresh arrays); exact monomial-unitary/antiunitary equivalence transfers the original spectral radii to all 576 lifted operators, max F<0.033300015. Fresh dyadic full-resolvent assembly certifies the same normalized target 4.9875e-5 for admissible m>=261 direct and m>=297 with inherited copies (upper <3.987309e-5 and <3.537311e-5). Historical m213/243 thresholds independently redecided from archived sequential scalars, not freshly recertified by the looser dyadic bounds. 80/144 historical mid and 72/144 radius hashes match; no all-raw-byte identity claim.",
       "state": "proved",
       "ledger_status": "COMPUTER-ASSISTED (576 REST CERTIFICATES, rig_spec v4; ARB ASSEMBLY assemble16.py) + REFEREE REBUILD AND RE-CERTIFICATION OF 90/576 (BIT-IDENTICAL) AND INDEPENDENT ASSEMBLY (ref_assemble16.py) + INDEPENDENT REFEREE AUDIT (computations/verification/lineJ/referee/REPORT.md; first round ACCEPT AFTER FIXES F1-F11, DELTA2 DF8-DF10, J3 review J3-F1-F8, DELTA3 READY TO INTEGRATE; fixes applied); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
       "external_dependencies": [],
       "evidence": [
         "evidence/executions/20261031/lineJ/receipt.json",
         "record/audits/legacy_batch14_20261227/trace227233.md",
-        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace227233.txt"
+        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace227233.txt",
+        "record/audits/editorial_review_cycle25_20261228/trace227/review.md"
       ],
       "verifiers": [
         "computations/verification/lineJ/J3/code/certG_build16.py",
@@ -52979,12 +52981,13 @@
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-smooth-stopped-audit.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md",
         "record/audits/legacy_batch108_20261228/trace18181826.md",
-        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log",
+        "record/audits/editorial_review_cycle25_20261228/trace1825/RECEIPT.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_polynomial_singular_plateau.py"
       ],
-      "boundary": "For every fixed epsilon>0 a logarithmic block of the actual hard monitor has one accuracy-independent approximant of rank q=O_epsilon(N^(3+epsilon)), with operator error O_A(N^-A) for all fixed A>0. For each fixed 0<r<1 there are at most 2q algebraic eigenvalues outside radius r at large tower levels. For t>=cN a rank <2q truncated SVD has nuclear remainder O_C(exp(-Ct)) for every fixed C>0. Upper counts only, not a matching algebraic lower bound, largest gap, same bound for inverse-polynomial radii or unmonitored signed trace.",
+      "boundary": "For every fixed epsilon>0 a logarithmic block of the actual hard monitor has one accuracy-independent approximant of rank q=O_epsilon(N^(3+epsilon)), with operator error O_A(N^-A) for all fixed A>0. For each fixed 0<r<1 there are at most 2q algebraic eigenvalues outside radius r at large tower levels. For t>=cN a rank <2q truncated SVD has nuclear remainder O_C(exp(-Ct)) for every fixed C>0. Upper counts only, not a matching algebraic lower bound, largest gap, same bound for inverse-polynomial radii or unmonitored signed trace. Cycle25 independent current hard/soft bridge, entangled subprobability localization, witnessed stop/thickening and fixed accuracy-independent rank approximation review; exact capped pressure source bound. All-order rank upper only, no algebraic lower or unmonitored pinned inference.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
@@ -52992,6 +52995,9 @@
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/hard-monitor-capped-pressure-rank.md"
       ]
     },
     {
@@ -53016,12 +53022,13 @@
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/independent-smooth-stopped-audit.md",
         "evidence/research/grothendieck_hard_monitor_pressure_20261227/plateau-finite-verification.md",
         "record/audits/legacy_batch108_20261228/trace18181826.md",
-        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log"
+        "evidence/executions/20261228/legacy_batch108/trace1818-1826/independent_exact.log",
+        "record/audits/editorial_review_cycle25_20261228/science/review.md"
       ],
       "verifiers": [
         "computations/verification/verify_grothendieck_polynomial_singular_plateau.py"
       ],
-      "boundary": "Actual complementary hard monitor A, fixed alpha<1/D2, L,gamma>0 and 0<=h<=alpha log_lambda N. Uniformly for N^-L<=s<=sqrt(1-N^-gamma), the singular count of A^(2h) is of order R_h=N^4 lambda^(-h D2). For C_h=(A^(2h))*A^(2h), positive fixed Schatten moments are of order R_h. The normalized covariance has Renyi entropy log R_h+O_q(1) for every fixed 0<q<=infinity, including von Neumann at q=1; the entropy slope recovers D2 when h tends to infinity. Not order-zero entropy, exact rank, an algebraic-eigenvalue lower bound, endpoint alpha=1/D2 or unmonitored universality.",
+      "boundary": "Actual complementary hard monitor A, fixed alpha<1/D2, L,gamma>0 and 0<=h<=alpha log_lambda N. Uniformly for N^-L<=s<=sqrt(1-N^-gamma), the singular count of A^(2h) is of order R_h=N^4 lambda^(-h D2). For C_h=(A^(2h))*A^(2h), positive fixed Schatten moments are of order R_h. The normalized covariance has Renyi entropy log R_h+O_q(1) for every fixed 0<q<=infinity, including von Neumann at q=1; the entropy slope recovers D2 when h tends to infinity. Not order-zero entropy, exact rank, an algebraic-eigenvalue lower bound, endpoint alpha=1/D2 or unmonitored universality. Cycle25 independent current-source and entropy-interface review: 352 exact multiplicity count/moment cases and 100 directed rational log entropy controls, both wrong-tail/normalization rejected. A single rank approximant independent of inverse-power accuracy follows from the fixed stopped/thickened selection, and upper threshold and fixed-order Rényi/von Neumann arguments rechecked. No endpoint, order-zero entropy or native BGS promotion.",
       "state": "proved",
       "external_dependencies": [],
       "formalization": [
@@ -53029,6 +53036,10 @@
       ],
       "manuscript": [
         "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/hard-monitor-capped-pressure-rank.md",
+        "mathematics/fixed-map/hard-monitor-smooth-stopped-fractal-weyl.md"
       ]
     },
     {
