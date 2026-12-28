@@ -1,0 +1,162 @@
+{
+  "commits": {
+    "9c7c54a43b251887029d496f8463efc62351fb90": {
+      "tree": "4f647279871de1d3636fafba8ab8de44445178ec",
+      "paths": 28678
+    },
+    "9f6af0a1db8a510f0754c4a9e4bdf75e6304263a": {
+      "tree": "7fd9524745ae3aeea814b759dd8dc4d4167754d6",
+      "paths": 29240
+    },
+    "76ca13e1fc01ce6b422a0cf259a8c1abee4955d3": {
+      "tree": "a376ef66f99fcc3239559ead34b2d45699d8ac65",
+      "paths": 31882
+    },
+    "4212f262c0235a0c7cfd4627c153e7824b0c30bb": {
+      "tree": "1a5974266a81231d3729c96300305fa2d389bd4b",
+      "paths": 32448
+    },
+    "82cfc141f443a8e9a17b1a2f6f096e4487c2fd1d": {
+      "tree": "7c08cc21589ed936fe1d51daf83e9cc347d4625c",
+      "paths": 32499
+    },
+    "438ecf4bc3327c28d70726da1d167acd656d549a": {
+      "tree": "ec7e638216c3df384cc982d27fa8699b9084b5af",
+      "paths": 32505
+    }
+  },
+  "proof_delta": {
+    "new": 51,
+    "modified": 23
+  },
+  "union_accounting": {
+    "main_delta": 647,
+    "research_delta": 3242,
+    "overlap": 15,
+    "lost_main": [],
+    "lost_research": [
+      "manuscript/artifacts/20261228_editorial_cycle12/BGS_unified.pdf.part01",
+      "manuscript/artifacts/20261228_editorial_cycle12/BGS_unified.pdf.part02",
+      "manuscript/artifacts/20261228_editorial_cycle12/BGS_unified.pdf.part03"
+    ],
+    "union_additions": 4,
+    "one_side_nonidentical": {
+      "main": [],
+      "research": []
+    }
+  },
+  "rows": {
+    "record/claims.json": {
+      "old": 1817,
+      "main": 1817,
+      "research": 2007,
+      "union": 2007,
+      "head": 2009,
+      "main_changed_or_missing": [],
+      "research_unique_changed_or_missing": [],
+      "union_changed_or_missing": [],
+      "new_vs_union": [
+        "BGS-TRACE-2071",
+        "BGS-TRACE-2072"
+      ],
+      "amended_main_rows_vs_old": [
+        "BGS-CAYLEY-002",
+        "BGS-TRACE-1812",
+        "BGS-TRACE-1813",
+        "BGS-TRACE-1814",
+        "BGS-TRACE-1815",
+        "BGS-TRACE-1817",
+        "BGS-TRACE-1818",
+        "BGS-TRACE-1819",
+        "BGS-TRACE-1820"
+      ]
+    },
+    "record/claim_verification_inventory.json": {
+      "old": 1817,
+      "main": 1817,
+      "research": 2007,
+      "union": 2007,
+      "head": 2009,
+      "main_changed_or_missing": [],
+      "research_unique_changed_or_missing": [],
+      "union_changed_or_missing": [],
+      "new_vs_union": [
+        "BGS-TRACE-2071",
+        "BGS-TRACE-2072"
+      ],
+      "amended_main_rows_vs_old": [
+        "BGS-CAYLEY-002",
+        "BGS-TRACE-1814"
+      ]
+    },
+    "record/claim_integration_epochs.json": {
+      "old": 1714,
+      "main": 1714,
+      "research": 1904,
+      "union": 1904,
+      "head": 1906,
+      "main_changed_or_missing": [],
+      "research_unique_changed_or_missing": [],
+      "union_changed_or_missing": [],
+      "new_vs_union": [
+        "BGS-TRACE-2071",
+        "BGS-TRACE-2072"
+      ],
+      "amended_main_rows_vs_old": []
+    },
+    "literature/external_dependencies.json": {
+      "old": 133,
+      "main": 133,
+      "research": 141,
+      "union": 141,
+      "head": 141,
+      "main_changed_or_missing": [
+        "EXT-SOSH-2000"
+      ],
+      "research_unique_changed_or_missing": [],
+      "union_changed_or_missing": [],
+      "new_vs_union": [],
+      "amended_main_rows_vs_old": []
+    }
+  },
+  "states": {
+    "open": 42,
+    "proved": 1938,
+    "conditional": 24,
+    "verification-pending": 4,
+    "refuted": 1
+  },
+  "retained_main_paths": 29240,
+  "canonical_main_research_suffix_lines": [
+    105956,
+    25985,
+    443
+  ],
+  "manifest_hashed": {
+    "tex": 126,
+    "research": 43,
+    "exact_evidence": 5
+  },
+  "checks": [
+    "ordered parents exact",
+    "source and evidence successor parent chain",
+    "preunion merge base",
+    "head descends from current main",
+    "evidence successor exactly six new files only",
+    "proof successor 74 paths, zero deletions",
+    "exact 15 overlap recipe reproduced",
+    "zero main path loss, precisely three obsolete cycle12 PDF parts absent from old research",
+    "only four dated records added to raw union",
+    "all main, predecessor and research-only claims rows reproduced for record/claims.json",
+    "exact additions in record/claims.json",
+    "all main, predecessor and research-only claims rows reproduced for record/claim_verification_inventory.json",
+    "exact additions in record/claim_verification_inventory.json",
+    "all main, predecessor and research-only after_wave3 rows reproduced for record/claim_integration_epochs.json",
+    "exact additions in record/claim_integration_epochs.json",
+    "133 main source contracts preserved except one additive Soshnikov application; all 141 research contracts exact",
+    "exact additions in literature/external_dependencies.json",
+    "authority 2009 unique registered rows incl. both open native targets",
+    "canonical chapter exact full current main + whole former research suffix + full next append",
+    "all exact manuscript inputs/proof evidence hashes independently recomputed"
+  ]
+}
