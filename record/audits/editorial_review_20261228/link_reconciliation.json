@@ -1,0 +1,86 @@
+{
+  "scope": "Link destinations only; mathematical proof text unchanged. Original hashes retained; no historical receipt rewritten.",
+  "baseline_tree": "610b03216deae8167e93b95b10e27da67d2d608f",
+  "changes": [
+    {
+      "path": "mathematics/fixed-map/balanced_scalar_finite_complete_first_return.md",
+      "old_sha256": "c5a050576d3831df7f43d12aa3c871e52ed4c3155b503482922792baaba318ba",
+      "new_sha256": "4904f589570a481db0f37ef1b9a190167f2128a28181ec72da375e25962c98ba",
+      "links": [
+        [
+          "../../computations/verification/replay_native_balanced_full_first_return_n30_32.cjs",
+          "../../computations/verification/replay_balanced_scalar_finite_complete_first_return.cjs"
+        ],
+        [
+          "../../evidence/research/native_balanced_full_first_return_n30_32/expected.json",
+          "../../evidence/research/balanced_scalar_finite_complete_first_return/expected.json"
+        ]
+      ],
+      "claims": [
+        "BGS-TRACE-1017"
+      ]
+    },
+    {
+      "path": "mathematics/fixed-map/matched_wasserstein_critical_prefix_transport.md",
+      "old_sha256": "af33d4e28c8e06771389427c8811da63724dff8830c1006d470932acc2b1e3d4",
+      "new_sha256": "0c644024ad71ee85b7799db3385211e2fa82361f627db191efbef7870a7b12b4",
+      "links": [
+        [
+          "../mathematics/fixed-map/critical_prime_power_transport_20261129.md",
+          "critical_prime_power_transport_20261129.md"
+        ]
+      ],
+      "claims": [
+        "BGS-TRACE-1864"
+      ]
+    },
+    {
+      "path": "mathematics/fixed-map/physical_edge_predictive_gaussian_cutoff.md",
+      "old_sha256": "3b7dc2eebae4539b9300119fc3a021dd4b694433c8f203d079774370b87cda7f",
+      "new_sha256": "6a06b2d1706be13b55ed093ba1c449034b75cf5e6cc197b1a23a77b3cb65e377",
+      "links": [
+        [
+          "odd_trace_and_algebraic_rigidity.md",
+          "../spectral_research/proofs/research_continuation_2026_10_20/odd_trace_and_algebraic_rigidity.md"
+        ]
+      ],
+      "claims": [
+        "BGS-TRACE-422"
+      ]
+    },
+    {
+      "path": "mathematics/fixed-map/physical_native_anisotropic_force_floor.md",
+      "old_sha256": "56daf392a0e738346c295c2c5f2cd742ce0bb767ed8318e1359ea79d364c5ee8",
+      "new_sha256": "e7fd06d30a59ea11308f7eb694a97f0d3f7f96760e425eac4e800812a21343aa",
+      "links": [
+        [
+          "physical_native_literal_weyl_record.md",
+          "../../computations/verification/replay_native_anisotropic_force.py"
+        ]
+      ],
+      "claims": [
+        "BGS-TRACE-495"
+      ]
+    },
+    {
+      "path": "mathematics/fixed-map/physical_native_bloch_higher_moment_floor.md",
+      "old_sha256": "79657dd751df89e677ab50cfb65b5903399752d538f6db67ff94edd9cb5b5e52",
+      "new_sha256": "2b3ae67ba33a1c535529d2f0264a5de776aa1df2abbb42d39282c10312256c29",
+      "links": [
+        [
+          "physical_native_literal_weyl_record.md",
+          "../../computations/verification/replay_native_anisotropic_force.py"
+        ]
+      ],
+      "claims": [
+        "BGS-TRACE-522"
+      ]
+    }
+  ],
+  "fourier_guard": {
+    "script": "computations/verification/replay_native_anisotropic_force.py",
+    "modes": 32,
+    "coefficient_L1_majorant": "117/100",
+    "weighted_W_upper": "16313/350 (<50)"
+  }
+}

@@ -14,13 +14,13 @@
   outlook/.style={box, dashed, fill=gray!5},
   arr/.style={->, >=Stealth, thick}]
   \node[proved] (fm) {FM-021\\{\footnotesize proved}};
-  \node[cond, right=of fm] (tr) {\S16 transfer\\{\footnotesize repo-model: proved}\\{\footnotesize literal: conditional}};
+  \node[cond, right=of fm] (tr) {\S16 transfer\\{\footnotesize maintained model: proved}\\{\footnotesize literal: conditional}};
   \node[open, right=of tr] (t5) {TRACE-005\\{\footnotesize OPEN}};
   \node[open, right=of t5] (b1) {BGS-001\\{\footnotesize OPEN}};
   \draw[arr] (fm) -- (tr);
   \draw[arr] (tr) -- (t5);
   \draw[arr] (t5) -- (b1);
-  \node[cond, below=of tr] (r1) {R1 dictionary\\{\footnotesize landed (90c3b18)}};
+  \node[cond, below=of tr] (r1) {R1 dictionary\\{\footnotesize established}};
   \node[outlook, below=of t5] (v2) {$V_N^{(2)}$ asymptotic\\{\footnotesize outlook}};
   \draw[arr] (r1) -- (tr);
   \draw[arr, dashed] (v2) -- (t5);

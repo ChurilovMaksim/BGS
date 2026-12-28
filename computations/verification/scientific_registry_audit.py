@@ -47,6 +47,91 @@ def require_path(rel: str, *, allow_build: bool = False) -> None:
     if not path.exists():
         fail(f"registered path does not exist: {rel}")
 
+# Read only the import header, skipping nested Lean block comments and
+# line comments. This is a structural check for the project's conventional
+# Bgs module names, not a substitute for Lean elaboration.
+LEAN_IMPORT_MODULE = re.compile(r"Bgs(?:\.[A-Za-z0-9_]+)*")
+
+def lean_local_imports(text: str) -> set[str]:
+    # Mask comments without letting a commented-out import enter the graph.
+    # The token scanner takes delimiters before non-whitespace tokens.
+    result = []
+    depth = 0
+    i = 0
+    while i < len(text):
+        if text.startswith("/-", i):
+            depth += 1
+            result.append(" ")
+            i += 2
+        elif depth and text.startswith("-/", i):
+            depth -= 1
+            result.append(" ")
+            i += 2
+        elif depth:
+            if text[i] == "\n":
+                result.append("\n")
+            i += 1
+        elif text.startswith("--", i):
+            j = text.find("\n", i)
+            i = len(text) if j < 0 else j
+        elif text[i] == '"':
+            result.append(" ")
+            i += 1
+            while i < len(text):
+                if text[i] == "\\":
+                    i += 2
+                elif text[i] == '"':
+                    i += 1
+                    break
+                else:
+                    if text[i] == "\n":
+                        result.append("\n")
+                    i += 1
+        else:
+            result.append(text[i])
+            i += 1
+    if depth:
+        fail("unterminated Lean block comment in active import source")
+    imports = set()
+    for line in "".join(result).splitlines():
+        # Current project style uses one module per line, but support several.
+        match = re.match(r"^\s*import\s+(.+)$", line)
+        if match:
+            imports.update(name for name in match[1].split()
+                           if LEAN_IMPORT_MODULE.fullmatch(name))
+    return imports
+
+def active_lean_paths(root: Path) -> set[Path]:
+    base = (root / "formalization").resolve()
+    pending = ["Bgs"]
+    visited = set()
+    paths = set()
+    while pending:
+        module = pending.pop()
+        if module in visited:
+            continue
+        source = base.joinpath(*module.split(".")).with_suffix(".lean")
+        resolved = source.resolve()
+        if not resolved.is_relative_to(base) or not resolved.is_file():
+            fail(f"missing or out-of-tree active Lean import: {module}")
+        visited.add(module)
+        paths.add(resolved)
+        pending.extend(lean_local_imports(source.read_text(encoding="utf-8")))
+    return paths
+
+def require_lean_path(rel: str, active: set[Path], cid: str) -> None:
+    if (not isinstance(rel, str) or not rel.startswith("formalization/")
+            or Path(rel).suffix != ".lean"):
+        fail(f"{cid}: formalization link must be a .lean file under formalization: {rel!r}")
+    path = ROOT / rel
+    resolved = path.resolve()
+    if (not resolved.is_relative_to((ROOT / "formalization").resolve())
+            or not path.is_file() or resolved not in active):
+        fail(f"{cid}: formalization link is outside the active Lean import closure: {rel}")
+    # Do not use symlinks or alternate relative paths to disguise a link.
+    if path != resolved or rel != resolved.relative_to(ROOT.resolve()).as_posix():
+        fail(f"{cid}: formalization link must use its canonical repository path: {rel}")
+
 def audit_claims() -> tuple[dict[str, dict], set[str]]:
     data = load(CLAIMS)
     if not data.get("registry_scope"):
@@ -55,6 +140,7 @@ def audit_claims() -> tuple[dict[str, dict], set[str]]:
     if not isinstance(rows, list) or not rows:
         fail("record/claims.json has no claims")
     by_id: dict[str, dict] = {}
+    active_lean: set[Path] | None = None
     for row in rows:
         cid = row.get("id")
         if not isinstance(cid, str) or not CLAIM_RE.fullmatch(cid):
@@ -87,7 +173,12 @@ def audit_claims() -> tuple[dict[str, dict], set[str]]:
             if not isinstance(values, list):
                 fail(f"{cid}: {field} must be a list")
             for rel in values:
-                require_path(rel)
+                if field == "formalization":
+                    if active_lean is None:
+                        active_lean = active_lean_paths(ROOT)
+                    require_lean_path(rel, active_lean, cid)
+                else:
+                    require_path(rel)
         if row["state"] == "open" and not row.get("closure_condition"):
             fail(f"{cid}: open claim lacks closure_condition")
         if not row.get("boundary"):
@@ -453,6 +544,13 @@ def main() -> int:
     audit_errata()
     audit_topics()
     audit_governance_surface()
+    # Keep historical review freshness distinct from theorem truth and allow
+    # later additions without treating unaudited new IDs as reviewed.
+    from legacy_audit_coverage import coverage, reviewed_snapshot_issues
+    legacy = coverage(ROOT)
+    issues = reviewed_snapshot_issues(legacy)
+    if any(issues.values()):
+        fail("historical audited claim source/contract drift: " + json.dumps(issues, ensure_ascii=False))
     print(
         f"scientific-registry-audit: OK "
         f"({len(claim_ids)} claims, {len(external_ids)} external dependencies)"

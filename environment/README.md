@@ -30,7 +30,7 @@ system image, commit SHA, and source hashes.
 The maintained workspace runner now requires a clean Git worktree by default,
 hashes every tracked file before and after execution, records a canonical
 whole-tree fingerprint, and captures Python package, compiler, CMake, Git, and
-Boost version information in its execution manifest.
+Boost version information in its execution manifest. New manifests also record observed Node.js, Pandoc, pdfTeX, Lean and Lake versions (null when unavailable), runner image identifiers, numerical thread settings and installed Python distribution names and versions. These are execution provenance, not new fixed toolchain requirements or artifact hashes.
 
 The current Python dependency file is version-pinned but not wheel-hash-locked.
 Do not claim supply-chain hash locking until a generated lock with actual

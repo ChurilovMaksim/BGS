@@ -10,20 +10,21 @@ Pell and Floquet returns, cohomological resonance, and auxiliary noisy
 laws are treated in their own regimes. None is substituted for the
 microscopic statistics of the unchanged map.
 
-For $U_N=\exp(i\tau N A_N)M_N$ at the literal coupling $\tau=10^{-80}$,
-the signed Gaussian-frame trace has an encounter component of canonical
-value $4$. An all-compatible-fibre comparison transfers the natural
-phase-space winding mark at the level of its signed quadratic form.
-The CUE value of the band is $8/3$; the remaining signed contribution
-of $-4/3$ required by that comparison is not proved. A certified
-four-clock separation at $N=41^{33}$ is finite and does not decide the limit.
+For $U_N=\exp(i\tau N A_N)M_N$ at fixed $\tau=10^{-80}$,
+a weighted Heisenberg-time band has CUE reference value $8/3$ and
+a signed Gaussian-frame encounter contribution of $4$. The complete
+complement must tend to $-4/3$ for the pair reference to hold.
+Separate projections and masks give exact values of $-4/3$ and $-4$;
+these are not additive and neither evaluates the complete complement.
+A four-clock lower bound at $N=41^{33}$ is strictly finite.
 
-The full signed Heisenberg joint-trace problem and fixed-strength
-microscopic universality remain open. The corrected diagonal-kick mean
-law $R'$ is open and distinct from the refuted Conjecture~R in that
-auxiliary model. The registry snapshot through \BgsLatestTrace{} and
-the concordance cover \BgsRegistryTotal{} entries. Each result retains
-its registered scope, not a claim of blanket external refereeing.
+Weak convergence of the full zero-character spectrum to $\mathrm{Sine}_2$
+implies only a lower bound $8/3$ for the band's lower limit.
+Convergence of its quadratic energy also requires uniform integrability
+of the filtered energy. The weak limit and the signed all-order
+Heisenberg trace comparison remain open. The corrected diagonal-kick
+mean law $R'$ is open, distinct from the refuted Conjecture~R in the
+auxiliary model.
 \end{abstract}
 \vspace{1ex}
 \noindent\textbf{Keywords.} BGS conjecture; quantum cat maps; Sine$_2$;
@@ -59,11 +60,41 @@ frozen propagator is
  \label{eq:frozen-target-introduction}
 \end{equation}
 where $M_N$ is the specified torus quantization and $A_N$ is the
-specified Weyl-quantized kick. The coupling $\tau$ is \emph{independent}
-of $N$; letting it tend to zero, averaging independent diagonal phases,
-or adding stochastic noise studies a different family.
+specified Weyl-quantized kick (see the convention dictionary below).
+The coupling $\tau$ is \emph{independent} of $N$; letting it tend to zero,
+averaging independent diagonal phases, or adding stochastic noise studies
+a different family. Write the full zero-boundary-character spectrum as
+$e^{2\pi i\theta_j}$, with multiplicity. For a uniform origin
+$\alpha\in\mathbb R/\mathbb Z$, the random locally finite measure
+\[
+ \Xi_{N,\alpha}=\sum_{j=1}^N\sum_{\ell\in\mathbb Z}
+       \delta_{N(\theta_j-\alpha+\ell)}
+\]
+has unit intensity. The weak microscopic target is convergence in law of
+this measure to the unit-intensity $\mathrm{Sine}_2$ process along the
+odd-dimensional sequence. No projection or ensemble average replaces the
+prescribed matrix. The tower $N=41^n$ is one specific subsequence for
+canonical pair tests and finite certificates; it is not the whole
+odd-dimensional sequence.
 
-A necessary CUE pair-reference target in the maintained normalization is
+Let $\operatorname{tr}_N=N^{-1}\operatorname{Tr}$ and define the
+canonical band energy by
+\[
+ w_*(t)=(4-16|t-3/2|)_+^2,\qquad
+ V_N=\sum_{m\ge1}w_*(m/N)|\operatorname{tr}_N U_N^m|^2 .
+\]
+Here $\int w_*=8/3$. The pair-reference target is $V_N\to 8/3$.
+Weak $\mathrm{Sine}_2$ convergence alone gives $\liminf V_N\ge 8/3$;
+under this weak limit, equality of the quadratic energy limit is
+equivalent to uniform integrability of the associated squared filtered
+field. A positive excess, even one persisting along a subsequence, does
+not by itself refute the weak law; a strict subsequential deficit would.
+These implications are proved for arbitrary circular spectra in
+\BgsSource{mathematics/fixed-map/weak_sine2_fixed_grid_energy_defect.md}{the fixed-grid energy theorem}
+(BGS-TRACE-1004). Neither the weak limit nor the canonical pair limit is
+proved for the actual map.
+
+Another CUE pair-reference target in the maintained normalization is
 \begin{equation}
  L_N(s)=N^{-2}\sum_{m\ge1}e^{-2sm/N}
        |\operatorname{Tr}U_N^m|^2
@@ -71,8 +102,9 @@ A necessary CUE pair-reference target in the maintained normalization is
  \qquad s>0.
  \label{eq:frozen-pair-abel-introduction}
 \end{equation}
-It has \emph{not} been proved for this deterministic map. There
-is also an exact way to identify the missing \emph{signed} contribution.
+This Abel limit has \emph{not} been proved for this deterministic map
+and is not a consequence asserted here of weak convergence alone.
+There is an exact way to identify the missing \emph{signed} contribution.
 Let $P_N=(|U_{N,ab}|^2)_{ab}$ and let $D_m$ be the
 distinct-rotation cyclic-path sum defined in the position-mixing theorem.
 Let $R_m^{\mathrm{rev}}$ be its precisely defined reverse-cyclic
@@ -96,9 +128,11 @@ replace the complete signed remainder by a sum of termwise absolute
 estimates. Even proving the pair identity would not suffice for
 convergence of every fixed
 factorial order: the missing assertion is the fully
-\emph{signed, symmetry-resolved Heisenberg-scale joint-trace
+\emph{signed full-spectrum Heisenberg-scale joint-trace
 comparison}, with the modulus taken outside each complete Fourier
-sum, together with the necessary local-process tightness conditions.
+sum. The admissible all-order comparison is a sufficient route to the
+weak law, not an asserted equivalence; its test class and tightness
+implications are specified in the trace-to-statistics criterion.
 For the ordinary unitary bulk, characterization through complete
 loop-equation hierarchies is another possible conditional route
 \cite{BH2026}; the required model-specific approximate equations
@@ -137,7 +171,46 @@ reduction. Thus, with $\omega((a,b),(a',b'))=ab'-ba'$,
 $Q_N(v)Q_N(w)=e^{\pi i\omega(v,w)/N}Q_N(v+w)$.
 For general hyperbolic matrices an explicitly stated invariant characteristic
 $Q_N^*(a,b)=(-1)^{ab+a+b}W_N(a,b)$ is used instead.
-These characteristics are not silently interchanged.
+These characteristics are not interchangeable without a change
+of convention.
+
+\paragraph{Dictionary for the prescribed matrix.}
+In the fixed-map chapters the raw Weyl operator is instead
+\[
+ (T_N(b,a)u)_j=e_N(a(j+2^{-1}b))u_{j+b},\qquad
+ W_N^{(+)}(a,b)=(-1)^{ab}T_N(b,a)=Q_N(a,-b).
+\]
+Thus the ordinary positive-shift Weyl convention has multiplier
+$e^{-\pi i\omega(v,w)/N}$ in its product law. In this convention
+$\operatorname{Op}_N^{(+)}(g)=\sum_v\widehat g(v)W_N^{(+)}(v)$
+includes all integer aliases. The actual matrix in
+\eqref{eq:frozen-target-introduction} is prescribed without a scalar
+phase ambiguity by
+\[
+ (M_N)_{jk}=N^{-1/2}e_N(-8^{-1}(3j^2-2jk+3k^2)),\qquad
+ A_N=\operatorname{Op}_N^{(+)}(g),
+\]
+with modular inverses and
+\[
+ \begin{aligned}
+ e^{i\alpha_0}&=(-3+4i)/5,\\
+ r(q)&=(1-\cos 14\pi q)(1+\cos 2\pi q),\\
+ g(q,p)&=\cos 14\pi q+\frac{r(q)}{10}
+   +\frac{r(q)\sin 2\pi q}{100}\\
+ &\quad+\frac{r(q+1/2)\cos(2\pi p-\alpha_0)}{100}-\frac1{10}.
+ \end{aligned}
+\]
+The half-translation is essential: only the $p$-dependent modes have
+$b=\pm1$, and the factor $(-1)^{ab}$ is then realized by translating
+their $q$ coefficient by $1/2$. The raw symbol therefore has $r(q)$
+instead of $r(q+1/2)$ in that term and represents exactly the same
+matrix. In the positive-shift convention,
+$M_NW_N^{(+)}(v)M_N^*=W_N^{(+)}(S^{\mathsf T}v)$.
+The inverse conjugation $M_N^*\operatorname{Op}_N^{(+)}(g)M_N$
+uses $L=S^{-1}$; the corresponding physical map for
+$U_N^{-1}\operatorname{Op}_N^{(+)}(a)U_N$ is the one specified in the
+winding sections. Do not confuse the Fourier matrix $T$ with the
+Pell return clock $5N/41$ on $N=41^n$, also called $T$ locally.
 
 A quantum kick $e^{i\varepsilon\operatorname{Op}_N(f)}$ has classical action
 strength $\kappa=\hbar_N\varepsilon$. The fixed-strength convention in the
@@ -202,10 +275,12 @@ Poisson summation yields
  R_D(\phi)=D^{-2}\sum_{k\in\mathbb Z}\widehat\phi(k/D)
                   (|\operatorname{Tr}U_D^k|^2-D).
 \]
-Thus a positive local-universality result requires the appropriate weighted
-joint trace comparison on the Heisenberg scale, with symmetry reduction and
-unfolding fixed beforehand. Positivity can sometimes exclude a proposed limit
-using only a few shorter-time traces; it cannot prove the full comparison.
+Thus factorial pair convergence has the corresponding weighted trace
+formulation on the Heisenberg scale, with symmetry class and unfolding
+fixed beforehand. Weak local convergence does not automatically give
+convergence of unbounded factorial tests. Positivity can sometimes
+exclude a proposed limit using only a few shorter-time traces; it
+cannot prove the full comparison.
 The two principal unresolved obligations remain a sharp arithmetic closure
 in the split finite-field branch and positive spectral universality for a
 natural fixed map not retaining the arithmetic model by smooth conjugacy.

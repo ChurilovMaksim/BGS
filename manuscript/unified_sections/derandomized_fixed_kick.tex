@@ -8,7 +8,9 @@
 This section treats the diagonal (position) part of the repository kick,
 \(U=K_\eta M_N\) with \(K_\eta=\operatorname{diag}e^{i\eta f(q/N)}\), \(f\) the fixed
 real 32-mode trigonometric polynomial, \(S=\bigl(\begin{smallmatrix}3&4\\2&3\end{smallmatrix}\bigr)\),
-odd \(N\), and fixed time \(m\) (below the Ehrenfest time).
+odd \(N\), and fixed effective coupling \(\eta\). The short-time
+spectral comparison starts with fixed \(m\) as \(N\to\infty\);
+separate bounds below concern growing \(m\) or the auxiliary mean.
 The canonical note is \path{mathematics/fixed-map/derandomized_fixed_kick.md}; the proofs are the four
 phase reports under \path{mathematics/fixed-map/derandomized_fixed_kick/}.
 Scripts and logs are in \path{computations/verification/lineB/}; finite instances are checked in
@@ -20,14 +22,26 @@ The statuses below are those of \path{record/claims.json}.
 
 \paragraph{Required non-claims.}
 \begin{enumerate}[label=(\arabic*)]
-\item Nothing is proved at \(\tau=m/N=O(1)\). All results are fixed-\(m\) (diagonal / below Ehrenfest). This is not progress on BGS-BGS-001 or BGS-TRACE-148.
+\item No result here controls the full fixed-strength Heisenberg regime
+  \(m/N\asymp 1\) at the prescribed physical coupling
+  \(\tau=10^{-80}\). These diagonal-kick estimates use fixed effective
+  \(\eta\), not \(\eta=\tau N\); fixed-time and logarithmic-time
+  statements retain their own quantifiers. Neither BGS-BGS-001 nor
+  BGS-TRACE-148 is closed.
 \item ``\(B_m\to 2m\)'' is not claimed. Theorem N covers a finite list of certified NSW primes, and the infinitude of NSW primes is open.
 \item The parity crossover is the derandomized analogue of the known BGOS/Pandey--Mehta symmetry-breaking crossover. It is not a Keating--Mezzadri pseudo-symmetry, and the phenomenon is not new.
-\item The certified decay bound is vacuous below \(m^+(\eta)\) (\(10^2\)--\(10^5\)). It says nothing at the numerically accessible \(m\).
+\item The certified exponential envelope need not improve the trivial
+  bound at accessible small \(m\). Its threshold depends on the
+  interval and on the desired upper bound; the threshold for
+  \(2m|\chi_m(\eta)|\) is a separate one.
 \item Conjecture R is not reduced to any known conjecture or large-sieve inequality. The ``quadratic large sieve'' phrasing is withdrawn. KR/Bourgain/BGK do not apply (minimal period \(\operatorname{ord}_h\lambda=m\)).
 \item The fixed-\(\eta\) CLT is numerical only (\(m\le 11\)); the KS yardstick is heuristic.
 \item The \((m,\eta)=(11,2)\) outlier is unexplained; the torsion attribution is withdrawn.
-\item The Theorem D\(_{\mathrm{cert}}\) arithmetic is IEEE float with an a-priori error bound (plus arb coefficients), not full interval arithmetic, until the full directed-rounding rerun. \emph{(Second-reader annotation, 2026-10-29, not part of the referee's verbatim text: the full directed-rounding rerun has now been done (93/93, BGS-TRACE-173). Non-claim (8) still applies to the authors' float grid and its constants; BGS-TRACE-173 is proved with the directed-rounding constants only.)}
+\item The authors' original float grid is not a directed certificate of
+  its sharper constants. The independent 29 October re-certification
+  and the later complete fresh hardened replay both use the conservative
+  bounds of Theorem~\ref{thm:lineB-dcert}. They are computer-assisted
+  under the stated arithmetic premises, not all-Arb matrix proofs.
 \end{enumerate}
 
 \paragraph{Notation.} \(\lambda=3+2\sqrt2\); for odd \(m\), \(h=h_m\) is the NSW number with
@@ -99,12 +113,32 @@ Around every closed cycle \(\gamma_0\sum N(s_j)\le c\sum\lvert n_j-a\rvert\); he
 
 \begin{theorem}[{Certified decay on \(\eta\in[1,81.574]\), BGS-TRACE-173, proved (computer-assisted, directed rounding; upgraded by the second reader)}]
 \label{thm:lineB-dcert}
-For each of 93 contiguous intervals \(I\) covering \([1,81.57406988332305]\) there are constants \(C'_I\le 1.43e+07\) and \(\rho'_I\le 0.999820<1\) with
+For each of 93 contiguous intervals \(I\) covering \([1,81.57406988332305]\) there are constants \(C'_I\le 1.43\times10^7\) and \(\rho'_I\le 0.999820<1\) with
 \(\lvert\chi_m(\eta)\rvert\le C'_I\rho_I'^{\,m-1}\) for all \(\eta\in I\) and odd \(m\ge 5\).
 The constants are those of the independent directed-rounding re-certification (\path{computations/verification/lineB/second_reader/logs/b1/b1_summary.json}): arb ball enclosures in \(\eta\), outward rounding by \texttt{nextafter} after every floating-point operation, and arb for the outside-box region and lattice tail.
 It assumes IEEE-754 binary64 round-to-nearest, correctness of arb, and libm \texttt{exp} accurate to \(10^{-6}\) relative inside the drop term (of size \(\le10^{-29}\)).
 The authors' float constants (\(C_I\le3.64\cdot10^6\)) are not directed-rounding certified and are not part of this statement.
-The bound is \(<1\) only for \(m\ge m^+(\eta)\) (for the directed-rounding constants, \(m^+(1)=116570\) for the bound \(\le 0.01\); \(10^2\)--\(10^5\) over the range).
+The threshold for an envelope below one and the stronger threshold
+for an envelope at most $0.01$ must not be identified. For example,
+the historical directed-rounding bound at $\eta=1$ gives $m=116570$
+as a threshold for the latter. A bound on $2m|\chi_m(\eta)|$
+requires checking the additional factor $2m$.
+
+The complete fresh hardened replay on 28 December independently
+reproduced all 93 intervals and all four subcases per interval.
+The exact scalar redecision gives the uniform upward bounds
+\[
+ \rho'_I\le0.9998197909970698<0.999820,\qquad
+ C'_I\le14296316.75616885<14300000 .
+\]
+The fresh calculation uses directed Arb enclosures and explicit
+outward guards, including the discarded-coefficient contribution;
+the ordinary sparse binary64 arithmetic and coordinate-enclosure
+premises remain. This strengthens reproducibility within the original
+scope, not the effective-coupling range or the analytic hypotheses.
+See
+\BgsSource{record/audits/legacy_batch109_20261228/trace173-complete.md}{the complete replay and its arithmetic scope}.
+The original historical constants and assumptions above are retained.
 \end{theorem}
 
 \begin{theorem}[Decay at every fixed \(\eta\ne0\), BGS-TRACE-174, conditional]

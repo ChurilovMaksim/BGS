@@ -21,9 +21,16 @@ resolve priority and source applicability, verify the actual submission
 artifact, and set the verification commit. The [review protocol](../REVIEWING.md)
 governs that release step. No publication status is implied by the table.
 
-## Current integration and verification
+## Integration and verification
 
-[The research record](../record/README.md) indexes the 11–19 October continuations.
-[The repository audit](../archive/record/repository_reconciliation_20261020.md) records current
-source/build checks separately from historical receipts. Integration does not
-imply submission, independent refereeing or BGS closure.
+Four directories currently contain editorial outlines and claim manifests,
+not complete article manuscripts. The nonlocal Heisenberg cancellation
+candidate additionally contains a working TeX draft with explicit analytic
+inputs; its full input-proof stack and submission artifact still require
+independent article-specific review.
+
+For current scientific status, consult [STATUS](../STATUS.md), the
+[claim registry](../record/claims.json) and the [living manuscript](../manuscript/README.md).
+The [20 October repository audit](../archive/record/repository_reconciliation_20261020.md)
+is a historical receipt, not evidence for a later revision. Integration does
+not imply submission, independent refereeing or BGS closure.

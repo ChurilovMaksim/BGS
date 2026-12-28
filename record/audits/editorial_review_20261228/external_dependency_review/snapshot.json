@@ -1,0 +1,227 @@
+{
+  "revision": "ed4fa845d001aa4544bfd17ae31258e7d6db4a27",
+  "external_records": [
+    {
+      "id": "EXT-BG-2008",
+      "authors": [
+        "Jean Bourgain",
+        "Alex Gamburd"
+      ],
+      "title": "Uniform expansion bounds for Cayley graphs of SL2(Fp)",
+      "identifier": "Annals of Mathematics 167 (2008), 625–642; https://annals.math.princeton.edu/wp-content/uploads/annals-v167-n2-p07.pdf",
+      "pinned_version": "Published 2008 primary PDF",
+      "locator": "Theorem 1, printed p.626",
+      "checked_on": "2026-10-04",
+      "mapping": "Fixed S,V in SL2(Z) generate a non-elementary subgroup, as witnessed by hyperbolic S,R with disjoint quadratic eigenline fields. Uniform Cayley gap transfers to nontrivial finite-group unitary irreducible representations. Laziness gives the auxiliary HS channel gap; no prescribed-word universality follows.",
+      "project_sources": [
+        "mathematics/spectral-obstructions/arithmetic_word_expansion_obstruction.md",
+        "literature/expansion_wavepacket_sources_20261004.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-BG-2008"
+    },
+    {
+      "id": "EXT-GAE-2007",
+      "authors": [
+        "David Gross",
+        "Koenraad Audenaert",
+        "Jens Eisert"
+      ],
+      "title": "Evenly distributed unitaries: on the structure of unitary designs",
+      "identifier": "arXiv:quant-ph/0611002v2; https://arxiv.org/pdf/quant-ph/0611002",
+      "pinned_version": "v2, 13 May 2007",
+      "locator": "Theorem 2; Section III.B, equation (20), Theorem 6; Section IV.C",
+      "checked_on": "2026-10-04",
+      "mapping": "Prior frame-potential/character identity and Clifford two-design mechanism. Exact even-sector ranks and a full-space orbit-compression gap proof are reconstructed in the project. No quantum-design average is treated as a deterministic word spectral theorem.",
+      "project_sources": [
+        "mathematics/spectral-obstructions/arithmetic_word_expansion_obstruction.md",
+        "literature/expansion_wavepacket_sources_20261004.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-GAE-2007"
+    },
+    {
+      "id": "EXT-DIRICHLET-1837",
+      "authors": [
+        "Peter Gustav Lejeune Dirichlet"
+      ],
+      "title": "There are infinitely many prime numbers in all arithmetic progressions with first term and difference coprime",
+      "identifier": "Original 1837 paper; English translation arXiv:0808.1408v2; https://arxiv.org/pdf/0808.1408",
+      "pinned_version": "v2 translation, 24 November 2014",
+      "locator": "The theorem stated in the opening paragraph, p.1, proved in the original article",
+      "checked_on": "2026-10-04",
+      "mapping": "Use only infinitely many primes p=1 mod20, since gcd(1,20)=1. Fourth-power order divisibility is proved separately. No maximal-order assertion.",
+      "project_sources": [
+        "mathematics/spectral-obstructions/arithmetic_word_expansion_obstruction.md",
+        "literature/expansion_wavepacket_sources_20261004.md"
+      ],
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261020.json#EXT-DIRICHLET-1837"
+    },
+    {
+      "id": "EXT-BHV-2001",
+      "authors": [
+        "Yuri Bilu",
+        "Guillaume Hanrot",
+        "Paul M. Voutier"
+      ],
+      "title": "Existence of primitive divisors of Lucas and Lehmer numbers",
+      "identifier": "DOI:10.1515/crll.2001.080",
+      "pinned_version": "Journal fur die reine und angewandte Mathematik 539 (2001), 75-122 (appendix by M. Mignotte)",
+      "locator": "Theorem 1.4 (Section 1): for n > 30 every n-th Lucas number has a primitive divisor; primitive divisor of u_n: p | u_n, p not dividing (alpha-beta)^2 u_1...u_{n-1}. Theorem number corroborated by the publisher abstract and a secondary citation; primary page not pinned (see literature/lineI_sources_20261031.md)",
+      "checked_on": "2026-10-31",
+      "dependency_role": "load-bearing external theorem",
+      "mapping": "Lucas pair alpha, beta = 1 +- sqrt2 ((P,Q) = (2,-1); alpha+beta = 2, alpha beta = -1 coprime; alpha/beta not a root of unity), u_n = U_n (Pell), V_n = 2h_n. With n = 2m > 30 (m >= 16) a primitive prime p of U_2m is odd (p does not divide 8), divides h_m (U_2m = 2 h_m U_m, p does not divide U_m) and no h_m' with m' < m (h_m' | U_2m'). Used in BGS-TRACE-219 through the hypothesis hBHV of Bgs.LineIArith.finite_set_fails (weaker than Theorem 1.4).",
+      "project_sources": [
+        "mathematics/fixed-map/lineI_rprime_reduction.md",
+        "literature/lineI_sources_20261031.md"
+      ]
+    },
+    {
+      "id": "EXT-CARMICHAEL-1913",
+      "authors": [
+        "R. D. Carmichael"
+      ],
+      "title": "On the Numerical Factors of the Arithmetic Forms alpha^n +- beta^n",
+      "identifier": "DOI:10.2307/1967797",
+      "pinned_version": "Annals of Mathematics (2) 15 (1913), no. 1/4, 30-70",
+      "locator": "Carmichael's theorem on real Lucas sequences (cited as Theorem XXIII by secondary sources; Wikipedia gives Theorem 21): for real non-degenerate Lucas sequences and n not in {1, 2, 6}, U_n has a primitive prime divisor except n = 12, (P,Q) = (+-1,-1). Locator unverified in the primary text",
+      "checked_on": "2026-10-31",
+      "dependency_role": "corroborating prior result; not load-bearing (EXT-BHV-2001 suffices for the stated range)",
+      "mapping": "(P,Q) = (2,-1) is a real Lucas sequence (D = 8 > 0), so U_2m has a primitive prime for every m >= 2 with 2m != 6; this corroborates, with a smaller threshold, the m >= 16 range of BGS-TRACE-219.",
+      "project_sources": [
+        "mathematics/fixed-map/lineI_rprime_reduction.md",
+        "literature/lineI_sources_20261031.md"
+      ]
+    }
+  ],
+  "direct_claims": [
+    {
+      "id": "BGS-TRACE-013",
+      "title": "Arithmetic coherent words despite uniform auxiliary quantum expansion and exact spectral exclusions",
+      "dependencies": [],
+      "external_dependencies": [
+        "EXT-BG-2008",
+        "EXT-GAE-2007",
+        "EXT-POPESCU-2023",
+        "EXT-DIRICHLET-1837"
+      ],
+      "source": "mathematics/spectral-obstructions/arithmetic_word_expansion_obstruction.md",
+      "boundary": "A different fixed primitive irreversible arithmetic map; odd-dimensional even-parity sectors have uniform one-copy gap and exact extensive tensor memory, and an enlarged full-space channel has a uniform two-copy gap. Flat perturbations retain bounded fixed traces and coherent Heisenberg returns while removing exact spectral markers. Full-space channel mixes parity, and no translation enters the selected word. Not the frozen map, sector-preserving two-copy falsifier, BGS solution or priority claim. Independent 2026-12-27 review: Independent arithmetic expansion and uniform channel-gap scope, exact SL2 ranks; theorem uses even-parity sector of odd dimension, not odd parity. Lean finite scalar gap cases only.",
+      "state": "proved",
+      "ledger_status": "PROJECT PROOF + EXTERNAL-THEOREM + AUTHOR CHECK + FINITE CONTROLS; INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "evidence": [
+        "archive/evidence/20261004/expansion_wavepacket_checks.json",
+        "archive/evidence/executions/20261004-expansion-wavepacket.json",
+        "record/audits/legacy_batch3_20261227/trace009013.md",
+        "evidence/executions/20261227/legacy_batch3/replay_legacy_trace009013.txt"
+      ],
+      "verifiers": [
+        "computations/verification/expansion_wavepacket_audit.py",
+        "computations/verification/replay_legacy_trace009013.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/TraceFiniteAudit.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-219",
+      "title": "Line I: unbounded prime support of h_m (a new odd prime for every m >= 16; every finite prime set fails for all large m)",
+      "source": "mathematics/fixed-map/lineI_rprime_reduction.md",
+      "dependencies": [],
+      "boundary": "h_m = V_m/2 for the Lucas pair 1 +- sqrt2 ((P,Q) = (2,-1)) and U_{2m} = U_m V_m = 2 h_m U_m (Lean lucasU_two_mul). Given the primitive-divisor theorem (Bilu-Hanrot-Voutier 2001, J. reine angew. Math. 539, 75-122, Theorem 1.4: for n > 30 every n-th Lucas number has a primitive divisor; registered as EXT-BHV-2001; Carmichael 1913 for real Lucas pairs, EXT-CARMICHAEL-1913, corroborating), for every m >= 16 there is an odd prime p | h_m with p not dividing h_m' for 0 < m' < m, and for every finite set S of primes, h_m has a prime factor outside S for all sufficiently large m. Lean (Bgs.LineIArith: primitive_dvd_nsw, finite_set_fails) checks the deduction with the primitive-divisor theorem as an explicit hypothesis. No size statement about these primes is claimed (the earlier 'p ~ h^c' is withdrawn). The consequence that no transfer operator on a fixed S-arithmetic space represents the residue sum for all m is an assessment, not part of the claim. Independent 2026-12-27 review: Independent Lucas primitive divisor deduction and primary BHV theorem; exact finite prime checks, no universal NSW primes claim.",
+      "state": "proved",
+      "ledger_status": "ANALYTIC PROOF MODULO A CITED THEOREM (BILU-HANROT-VOUTIER 2001 THEOREM 1.4, EXT-BHV-2001; CARMICHAEL 1913, EXT-CARMICHAEL-1913) + LEAN CORE (Bgs.LineIArith: pell, lucasU_two_mul, nsw_dvd_lucasU_two_mul, primitive_dvd_nsw, finite_set_fails; primitive-divisor theorem as hypothesis) + EXACT CHECK (new prime of h_m for every m = 2..60; primitive primes of U_2m for 16 <= m <= 60) + INDEPENDENT REFEREE AUDIT (computations/verification/lineI/referee/REPORT.md; ACCEPT AFTER FIXES; B1-B9, R1-R7 and delta fixes DF1-DF7 applied); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "external_dependencies": [
+        "EXT-BHV-2001",
+        "EXT-CARMICHAEL-1913"
+      ],
+      "evidence": [
+        "evidence/executions/20261031/lineI/receipt.json",
+        "record/audits/legacy_batch13_20261227/trace213219.md",
+        "evidence/executions/20261227/legacy_batch13/replay_legacy_trace213219.txt"
+      ],
+      "verifiers": [
+        "computations/verification/lineI/integration_checks/lineI_identity_checks.py",
+        "computations/verification/replay_legacy_trace213219.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LineIArith.lean"
+      ],
+      "manuscript": []
+    },
+    {
+      "id": "BGS-TRACE-235",
+      "title": "Line K Theorem K3: S+ contains infinitely many m = 3p with p == p0 (mod 56) for every unit p0 mod 56, unconditionally (H_arg removed)",
+      "source": "mathematics/fixed-map/lineK_harg_removal.md",
+      "dependencies": [
+        "BGS-TRACE-223",
+        "BGS-TRACE-225",
+        "BGS-TRACE-234"
+      ],
+      "boundary": "Scope: k1 kick 0.9 cos 2 pi q at eta = 2 (ghat(n) = i^n J_n(1.8)), S = [[3,4],[2,3]], lambda = 3+2 sqrt2, frozen definition of BGS-TRACE-206 (P* = {(2,8),(-2,8),(2,16),(-2,16)}); m = 3p, p prime, notation of BGS-TRACE-231 (S+, O-natural_m, K_j, xi, xi_lo = 2.4586893). For every p0 in (Z/56)^*, S+ = {m = 3p : cos(arg B_j + m arg xi) >= 0.84431} contains infinitely many m = 3p with p == p0 (mod 56). No hypothesis on arg xi. Proof by a case split on an undecided fact (it does not say which case holds). Irrational arg xi/2 pi: equidistribution over p == p0 (mod 56) (EXT-VINOGRADOV-1937, EXT-DAVENPORT-1980, EXT-WEYL-1916; the Line J3 argument, density 0.18001). Rational a/b in lowest terms: b >= 1339 (J3 rat_excl.py, certified outward-rounded enclosure [0.88797591, 0.88797627] of arg xi/2 pi; Lean no_small_denominator); b' = b/gcd(3,b) >= 447, a' = 3a/gcd(3,b), gcd(a', b') = 1; p == p0 (56) and p == v (b') are compatible iff v == p0 (mod g'), the joint class is a unit iff gcd(v, b') = 1, so by Dirichlet (EXT-DIRICHLET-1837) every v in V(b', p0 mod g') is hit by infinitely many primes p == p0 (56); a' V(b', r) = V(b', a'r) as sets, so by Lemma K3 (BGS-TRACE-234, every unit class) the phases a'v/b' meet every closed arc of length A, in particular the arc cos(arg B_j + 2 pi x) >= 0.84431; the exceptional b' in {504, 560, 616, 840} give b in {1512, 560, 1680, 616, 1848, 2520}, none with a fraction in the enclosure (exact; Lean exceptions_excluded); B_j is constant on the class (j = 3p mod 168) and m >= M0(j) for large p. No density is claimed in the rational case. H_arg (BGS-TRACE-233) is bypassed, not proved. Independent 2026-12-27 review: Independent rational/irrational phase argument, CRT unit classes, normalized gaps <A and widened denominator exclusion; exact scope.",
+      "state": "proved",
+      "ledger_status": "PAPER PROOF (CASE SPLIT) + COMPUTER-ASSISTED INPUTS (J3 rat_excl.py; BGS-TRACE-234) + EXTERNAL THEOREMS (EXT-DIRICHLET-1837, EXT-VINOGRADOV-1937, EXT-DAVENPORT-1980, EXT-WEYL-1916) + LEAN FINITE CHECKS (Bgs.LineKFinite: no_small_denominator, exceptions_excluded, bprime_ge) + REFEREE (CRT, PHASE SET IDENTITY, EXCEPTIONS RECHECKED IN EXACT FRACTIONS) + INDEPENDENT REFEREE AUDIT (computations/verification/lineK/referee/REPORT.md; first round ACCEPT AFTER FIXES, DELTA READY TO INTEGRATE (K2 after W-F1, W-F2), DELTA2 READY (K2 after W-F7, applied at integration); fixes applied); INDEPENDENT SCOPED HISTORICAL AUDIT (2026-12-27)",
+      "external_dependencies": [
+        "EXT-DIRICHLET-1837",
+        "EXT-VINOGRADOV-1937",
+        "EXT-DAVENPORT-1980",
+        "EXT-WEYL-1916"
+      ],
+      "evidence": [
+        "evidence/executions/20261031/lineK/receipt.json",
+        "record/audits/legacy_batch14_20261227/trace234240.md",
+        "evidence/executions/20261227/legacy_batch14/replay_legacy_trace234240.txt"
+      ],
+      "verifiers": [
+        "computations/verification/lineK/code/k3_harg.py",
+        "computations/verification/lineJ/J3/code/rat_excl.py",
+        "computations/verification/lineK/referee/ref/ref_rat_excl.py",
+        "computations/verification/lineK/integration_checks/lineK_checks.py",
+        "computations/verification/replay_legacy_trace234240.py"
+      ],
+      "formalization": [
+        "formalization/Bgs/LineKFinite.lean"
+      ],
+      "manuscript": []
+    }
+  ],
+  "registered_transitive_dependents_including_cycles": {
+    "BGS-TRACE-013": [],
+    "BGS-TRACE-219": [],
+    "BGS-TRACE-235": [
+      "BGS-TRACE-231",
+      "BGS-TRACE-236",
+      "BGS-TRACE-239",
+      "BGS-TRACE-240",
+      "BGS-TRACE-245",
+      "BGS-TRACE-246",
+      "BGS-TRACE-257",
+      "BGS-TRACE-258",
+      "BGS-TRACE-270",
+      "BGS-TRACE-271",
+      "BGS-TRACE-278",
+      "BGS-TRACE-279",
+      "BGS-TRACE-280",
+      "BGS-TRACE-281",
+      "BGS-TRACE-282",
+      "BGS-TRACE-284",
+      "BGS-TRACE-286",
+      "BGS-TRACE-287",
+      "BGS-TRACE-299",
+      "BGS-TRACE-305",
+      "BGS-TRACE-325",
+      "BGS-TRACE-347"
+    ]
+  },
+  "source_sha256": {
+    "mathematics/spectral-obstructions/arithmetic_word_expansion_obstruction.md": "3ca4d526b6a5498414801b75cc5065dd4c834aec2809478fe5aab11a4a999da7",
+    "mathematics/fixed-map/lineI_rprime_reduction.md": "3c4a7d510c492c28b5e7a6a5da777667d87ef23872d4b6fe30eb73f806a2fea7",
+    "mathematics/fixed-map/lineK_harg_removal.md": "69f16ee519d43691fd67652303118e9b5abc032eb2be3f9f8a681a1b61e20491",
+    "formalization/Bgs/LineIArith.lean": "ba88a153bd1d4657fd005ec937959827a8293eb5aedaa05f91a5770ee75a8a3c",
+    "literature/expansion_wavepacket_sources_20261004.md": "a7987b6ba756e11235d0128b23acae4f6a370d12b3ad93daad0cba04d2b6025a",
+    "literature/lineI_sources_20261031.md": "c6da8515fd3fe3c2273ad4396b210070fd2173d7577b3d7b2524962c0c2659f6"
+  },
+  "registry_sha256": "3a88d8a4482acb2275b842a8eda0322c8a75ce23873abe6e2a1fa2dda5d18225",
+  "external_registry_sha256": "61529d146c6265e98fb3f0c9b6d6058db839b6e106add535d2e67869f0570223"
+}

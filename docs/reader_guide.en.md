@@ -1,6 +1,6 @@
 # Mathematical background and reader guide
 
-> **Start with [README.md](../README.md)** for the whole programme, or [RESULTS.md](../RESULTS.md). It is a generated one-page summary of what is proved, conditional and open, with a results table linked to the registry, a short reader's guide and the known issues. This guide supplies the background and notation behind it.
+> **Start with [README.md](../README.md)** for the whole programme, or [RESULTS.md](../RESULTS.md). It is a generated results index of what is proved, conditional and open, with a results table linked to the registry, a short reader's guide and the known issues. This guide supplies the background and notation behind it.
 
 This guide preserves the programme’s mathematical background and notation. The [current research brief](../RESEARCH.md), [claim ledger](../record/claim_ledger.md), and exact proof sources control current theorem status. This is exposition, not an independent proof certificate. The pre-revision entry pages are preserved with hashes in [the revision archive](../archive/history/2026/corpus_revision_20261006/manifest.json).
 
@@ -69,17 +69,17 @@ Microscopic universality concerns the point process formed by the $x_j$ as $N\to
 
 ### Pair statistics
 
-A typical pair functional has the form
+For eigenphases in angular units, the exact circular pair functional is the periodized sum
 
 ```math
 \frac{1}{N}
-\sum_{j\neq k}
+\sum_{j\neq k}\sum_{\ell\in\mathbb Z}
 \phi\!\left(
-\frac{N}{2\pi}(\theta_j-\theta_k)
+N\left(\frac{\theta_j-\theta_k}{2\pi}+\ell\right)
 \right),
 ```
 
-where $\phi$ is a sufficiently regular test function.
+where $\phi$ is a Schwartz test function. The lattice sum makes this expression independent of the chosen angular representatives. We use $\widehat{\phi}(\xi)=\int_{\mathbb R}\phi(x)e^{-2\pi i x\xi}\,dx$.
 
 The pair law records level repulsion and two-point correlation. Higher $k$-point statistics test genuinely higher-order local structure.
 
@@ -99,7 +99,7 @@ A theorem must not skip the second step.
 
 ### Point-process language
 
-At the strongest level one wants convergence of local factorial correlation functions, or equivalently convergence of the local point process under enough tightness/occupation control.
+The all-order factorial-correlation comparison and weak convergence of the uniformly rooted local point process are distinct statements. Under the specific all-order hypotheses in [TRACE-086](../mathematics/trace-bridge/all_order_process_closure.md), the former implies the latter. The converse needs appropriate uniform integrability of local factorial counts; it does not follow from weak convergence alone.
 
 Spacing distributions are downstream objects. They are not automatically determined by one low-order correlation statistic.
 
@@ -141,7 +141,7 @@ For Haar unitary matrices $V_N\in U(N)$,
 \mathrm{Tr}V_N^m
 \right|^2
 =
-\min(|m|,N).
+\begin{cases}N^2,&m=0,\\\min(|m|,N),&m\in\mathbb Z\setminus\{0\}.\end{cases}
 ```
 
 This provides the exact second-moment benchmark in the unitary class.

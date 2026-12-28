@@ -36,12 +36,12 @@ spectrum.
 Two reductions deserve explicit mention because later chapters build
 on them. The fixed-map position-chain singular mixing, cyclic ramp,
 and marked three-block results are registered as proved, and the
-phase-model transfer built on them is proved in the repo-model reading
-of the transfer while remaining conditional in the literal reading of
-the external transfer text; the written dictionary between the two
-readings has since landed as mathematics/fixed-map/r1\_dictionary.md
-(90c3b18), leaving only the R-L6 residual at \(R \le 3\). No chapter in this
-volume silently upgrades a conditional bridge into a proved theorem.
+phase-model transfer built on them is proved under the maintained
+model's assumptions while remaining conditional under the literal
+assumptions of the external transfer text. The
+\BgsSource{mathematics/fixed-map/r1_dictionary.md}{dictionary between the two formulations}
+leaves the R-L6 residual at \(R\le 3\). The formulations have different
+hypotheses and cannot be interchanged.
 
 \subsection{What is conditional, pending, or unresolved}
 In this edition the claim registry contains \BgsRegistryTotal{} entries:
@@ -60,10 +60,14 @@ contribution explain why extremely thin trajectory filtering does not
 evaluate a regular composed branch. Some signed configurations of
 paired long arcs, including controlled one-shore short overlaps, can
 be evaluated exactly after the coupled indices are contracted. These
-are substantial parts of the trace problem, but they do not prove the
-signed complementary value needed for the $8/3$ CUE comparison.
-Section~\ref{sec:december-current-synthesis} states these results and
-the restrictions on their use together.
+evaluate substantial marked parts of the trace problem, but do not
+prove the \emph{complete} signed complementary value needed for the
+$8/3$ CUE band comparison. An invariant compression of the linearized
+replica complement gives $-4/3$; a different rotation-saturated W6
+sector gives $-4$. The two evaluations cannot be added, and neither
+gives the complete unmarked value. The structural results, their
+hypotheses and the remaining estimation problems are summarized in
+Section~\ref{sec:december-current-synthesis}.
 
 The auxiliary conditional gas theorem still keeps its open inputs.
 The finite verification of individual results is recorded at their
@@ -112,13 +116,16 @@ H5--H8. $R'$ is open and is not refuted. These lines test one ingredient
 of the trace hierarchy; they do not address BGS-TRACE-005 directly.
 
 \subsection{The open target}
-The terminal open obligation is the signed Heisenberg-scale
-full-spectrum joint-trace estimate for the prescribed odd-dimensional propagator (BGS-TRACE-005),
-and with it the fixed-strength microscopic universality claim
-(BGS-BGS-001). Both are registered open, and this chapter does not
-close them. For the fixed
-deterministic family the comparison is a signed weighted sum: the
-necessary pair-scale plateau correction is negative, classical
+The weak microscopic law for the full prescribed odd-dimensional
+zero-character spectrum (BGS-BGS-001) and the all-order signed
+Heisenberg-scale trace comparison (BGS-TRACE-005), a sufficient route
+to that law, remain open. The quadratic canonical pair target
+$V_N\to8/3$ also remains open. A weak $\mathrm{Sine}_2$ limit implies
+only $\liminf V_N\ge8/3$ without uniform integrability of the filtered
+energy (BGS-TRACE-1004). A strictly negative limiting deficit would
+exclude the weak law, whereas a positive excess is not sufficient to
+do so. For the fixed deterministic family the complete complementary
+correction required by the pair target is negative, classical
 intensity mixing cannot supply the cancellation by itself, and a
 global Gaussian observable law, a finite polynomial correction, an
 open-dense nondegeneracy statement, or an exceptional all-orders
@@ -129,12 +136,11 @@ strengthening is excluded.
 
 \begin{figure}[htbp]
 \centering
-\input{figures/fig_flagship_chain.tex}
-\caption{Flagship dependency chain (schematic; registry statuses).
-FM-021 proved; the \S16 transfer is proved in the repo-model reading and
-conditional in the literal external-text reading; TRACE-005 and BGS-001
-open. The R1 dictionary box is landed (90c3b18); the \(V_N^{(2)}\) box is
-outlook, not a result.}
+\resizebox{\linewidth}{!}{\input{figures/fig_flagship_chain.tex}}
+\caption{One dependency chain for the sufficient trace comparison.
+FM-021 and the maintained-model transfer retain their proved scope;
+the literal external transfer has additional conditions. TRACE-005 and
+BGS-001 are open. The \(V_N^{(2)}\) asymptotic remains an open step.}
 \end{figure}
 
 The fixed-map frontier retains the distinction between the lead
@@ -144,17 +150,21 @@ without promoting a consequence into a separate hypothesis or
 changing the existing numbered theorem.
 
 \subsection{Outlook}
-The next obligations, in order, are: a uniform-in-word-length asymptotic for
-the second model, aimed at the pair-scale plateau correction; and
-then the higher factorial orders. On the Lines I--N side, the next
-obligation is the re-scoped hypothesis H1 (BGS-TRACE-336), the
-bad-cluster joint second moment, together with H5--H8. In parallel, the remaining
-verification programme is the re-basing of the replay notes that
-could not be pinned during the restructure, the continuation of the
-formalization (whose current modules cover finite and algebraic kernels and selected Mathlib scalar/reference
-limits, with the open target formalized as a statement only), and the
-splitting of this compendium into focused articles, each with its
-own claim manifest and publication-review requirements. Until those
+The principal goal is a determination of the complete unmarked
+canonical statistic at the fixed coupling, without changing the
+matrix, time band or boundary character. The exact marked decompositions
+have isolated complementary signed terms. A successful argument must
+estimate these with their coherent phases and control the contributions
+outside the selected sectors. The weak microscopic target and the
+full factorial hierarchy additionally require their own limiting
+hypotheses. The word-length asymptotic, the re-scoped hypothesis H1
+(BGS-TRACE-336), the bad-cluster joint second moment and H5--H8 remain
+separate problems in their respective models. Verification and
+formalization continue alongside the proofs: compiled finite and
+algebraic kernels and selected scalar/reference limits certify only
+their stated propositions; the open trace criterion is formalized as a
+statement, not as a completed proof. Focused articles require their own
+complete argument, scope and independent submission review. Until those
 articles pass external review, the correct description of this volume
 is the one its abstract already gives: a continuing research
 monograph of exact results and an open frontier, not a proof of
