@@ -1,0 +1,49 @@
+{
+  "schema": "bgs-dirac-semantic-reconciliation-receipt-v1",
+  "date": "2026-12-28",
+  "main": "45456c7d38fde391bd4ab00c33084387f7f4439b",
+  "research_tip": "d48307ca44a0c34c78f736fcf086b675e5f03107",
+  "common_ancestor": "50d7e5195e2e4d0893f46c15af90bf9ae062078f",
+  "provisional_merge_tree": "83b4654d8053c00b46929e226572aefcd58b4796",
+  "checked_tree_before_receipt": "4a19183c3405c687fd24152278ce62d170fd0be5",
+  "claim_count": 1959,
+  "states": {
+    "open": 42,
+    "proved": 1888,
+    "conditional": 24,
+    "verification-pending": 4,
+    "refuted": 1
+  },
+  "main_rows_exact": 1817,
+  "research_new_rows_exact": 142,
+  "protected_main_paths_exact": 14350,
+  "protected_research_delta_paths_exact": 2072,
+  "main_updated_research_inherited_paths": [
+    "record/audits/legacy_baseline_20261227/summary.json",
+    "record/audits/legacy_baseline_20261227/summary.md",
+    "record/audits/legacy_lean_link_coverage_20261227.json",
+    "record/audits/legacy_review_source_snapshots.json"
+  ],
+  "reviewed_timeout_change": "exact #578 c6705ac0981f1213beb172b4e4f73153b5101741: computation timeout 90→360 minutes only",
+  "script_sha256": {
+    "dirac_semantic_reconcile.py": "bc3443e3d1df20042d24b5c8c9ab42f0f1863014f4caa04b7dc5a12a32696d62",
+    "dirac_trace1970_correction.py": "b707803e03f158b85771432377a70222449d7ad097f9faf4ed70937dcba16fe6",
+    "dirac_trace1970_active_evidence.py": "900deb1d5a2c2e8d76b3068ce3d8a10f978783fe1d982880f967314db422da45",
+    "dirac_reconcile_upload_plan.py": "416cfe00fd1ebc983e5097b7065032f20df1a114b118b7c8efa010dd5e247263"
+  },
+  "files": [
+    {
+      "path": "evidence/research/20261228_semantic_merge_45456c7d_d48307ca/err143-active-scoped.log",
+      "sha256": "300444a25579672170d99798d84576df65bbf09cfa0db03731448c8896a8cede"
+    },
+    {
+      "path": "evidence/research/20261228_semantic_merge_45456c7d_d48307ca/err143-standalone-tex.log",
+      "sha256": "e931bcb984a775d6a2d4028527a09f7d1728066bb528d41c95c413591c1bf586"
+    },
+    {
+      "path": "evidence/research/20261228_semantic_merge_45456c7d_d48307ca/reconcile-scoped.log",
+      "sha256": "d7930afa54245f0debe08f0485d1b1afdee5929851a0b576a2a1efba9e221b73"
+    }
+  ],
+  "scope": "Local semantic union and scoped registry/structure/epoch/metadata/generated views, finite ERR143 replays. No mandatory integrated full computation/Lake/manuscript CI, external peer review or BGS closure."
+}

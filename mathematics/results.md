@@ -1,5 +1,93 @@
 # Theorem families and their limits
 
+28 December Dirac eighth wave: Seven-letter identity component and third-observer restoration; general odd resonant Jacobi block theorem; Unconditional all-moment anticrowding of actual prepared fixed-rank open resonances in positive Planck width strips; Optimal universal polynomial degree for canonical energy estimation from short physical cross-return records. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac seventh wave: Unconditional polylogarithmic-clock recovery of the complete actual spectrum from independent physical probe states; Critical coupling jets: induced strong operator limits with phase-space observables; Stable all-spectrum block Krylov recovery from logarithmic or sub-Ehrenfest clocks using physical phases or independent native closed probes; A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac sixth wave: Actual nonperturbative Cayley pencil: two-sided marked resolvents, density-one eigenvector law and causal shrinking-coupling bridge; Complete exact finite odd-alphabet two-observer classification: unique seven-letter imprimitivity and cyclotomic three-letter separation; Sub-Heisenberg block data give a global factorial-crowding or all-spectrum recovery alternative; True prepared open compression carries the entire anomalous pair energy: fixed apertures and Poisson depth doubling; Strong operator norm and spectral limits on every noncritical amenable coupling jet window. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac fifth wave: Exact native two-observer finite-alphabet SU(N) density and shared-alphabet joint Haar at fixed distinct dimensions; All fixed words through the shrinking-to-fixed coupling jet hierarchy; Reversible marked sine transport and signed pair-excess stability at a single moving finite-aperture boundary; Sub-Heisenberg block inertia recovers arbitrary microscopic common-origin weak law; Sparse structural packets recover the full pinned signed scalar and all fixed factorial orders. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac fourth wave: Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction; Heterogeneous sparse failure-location variation for actual reversible-register signed patches. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac third wave: Three-direction sparse caustic ranks transfer the native third factorial law up to the square-root exponent; Power cancellation from one short closed native random window under arbitrary deterministic completion; Fixed-resolution one-state spectral thinning, identifying weak criterion and sharp inverse obstructions; Reversible-register signed deletion for distributed short successes in literal folded chronology; Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac second wave: Fixed-alphabet actual quantum observation bulk gap and regular-representation spectral laws; One short closed native pulse recovers the full common-origin weak point-process law almost surely; Uniform relative raw phase loss, Poisson rare-offset fields and full occupation census; Exact predetermined phase doublet susceptibility and cyclic-port phase-mean obstruction; Optimal positive-rank susceptibility at every fixed spectral multiplicity; Polynomial saving for actual quantum observation outlier dimension at fixed or growing alphabet and tensor degree. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac first wave: Stable actual classical finite-alphabet observation gap and quantum low-Weyl exclusion; One short native closed conjugation echo reads the complete moving local pair profile; Native unread-interval signed raw graph deletion and near-complete record phase blindness; Optimal rank-one spectral doublet susceptibility and sharp Sine-two Palm scaling; Native fixed-gap fourth-moment arithmetic reaches the square-root Cayley pair window. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December twentyfourth wave: fixed-K discrete obstructions and individual Fourier elimination, explicit signed raw congruence monitors, joint weighted Gaussian bridge design and the depth-rank all-fixed-order factorial corridor. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December twentythird wave: actual depth-resolved cubic stationary phase factorial corridor, arbitrary fixed integer-weight polynomial affine gap, explicit stretched-log filtered growing echo. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December twentysecond wave: general paired common-flow Egorov, native subpoly alphabet, bare weak Cayley stability, optimal linear iid phase transport, all-polynomial mixed signed and raw congruence monitor deletion. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December twentyfirst wave: actual all-polynomial iterative quantum echo and squeezed paired residual gap, cyclotomic retained signed seam, exact bare 41-adic cluster process and varying-coupling all-factorial window. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December twentieth wave: optimal linear local/global transport, actual anti-periodic retained seam, critical subgroup echo, all-order generator-phase log transport. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December nineteenth wave: sharp general L^s microscopic factorial transport hierarchy, arithmetic subgroup endpoint and stable phase coset bridge, tensor dual Wiener cost barrier. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December eighteenth wave: strict 41-adic unique-center static signed seam; arbitrary projective spectator stable actual affine mixing, uniform exact gauge cocycle phase, sharp cubic RMS transfer, explicit logarithmic phase stability. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December seventeenth wave: actual closed translated literal kick bridge and mixed actual-bare gap, complete displacement affinity floor, weighted Gram Abel and rare-cluster comparator, arbitrary weighted soft deletion, exact proper-period cyclic fold, arithmetic bare stability at enlarged vanishing coupling. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December sixteenth wave: complete displacement joint phase and adaptive signed response, static bare comb witness, native weighted Dyson, mixed-sign collective logarithmic gap, asynchronous signed incidence atom monitor gap. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December fifteenth wave: native equal-clock approximate piecewise affine pair deletion and half-density coverage, arithmetic radical retained W6 signed nonvanishing, sign-distinct fuzzy calendars, coarse short-window obstruction, overlapping subset collective atom gap. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December fourteenth wave: native equal-clock primitive reroot entropy, true symmetric half-orbit absolute deletion, exact generator-phase local rigidity, repeated-mark trace-power calendar mass and affine fuzzy calendars. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December thirteenth wave: actual uniform affine collective calendars and linearly conditioned designs, sparse minorized and sparse-affine marks, one-endpoint static and raw total-calendar reduction, deterministic dephasing. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December twelfth wave: actual all-fixed-order collective logarithmic gap and phase-twirled balanced unitary design/complex Gaussian, signed date-resolved survival, one-copy boundary, character-resolvent localization and raw record energy law. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December eleventh wave: actual static singleton endpoint transfer, entropy-free relink deletion, protected balanced/Wick sectors, and every fixed-order collective multiset support. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December tenth wave: actual static complex-square signed gap, separated multishore and sparse varying monitors, no-singleton static partition switches, growing balanced physical clock carrier, half-density reciprocal barrier, and collective rank/delocalization. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December ninth wave: phase-robust arbitrary difference calendars, growing-clock winding decoder, independent two-probe variance of the actual native canonical band, power-weighted phase laws and balanced centralizer coarse cosets. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December eighth wave: actual Heisenberg-relevant equal-offset norm gap at critical 2/3 exponent, raw repeated macroblock equality patterns, generic-clock native winding information, and low-exponent sparse coarse cosets. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December seventh wave: rank-free coarse offset and sparse Laurent-network raw distinct-primitive cancellation, and explicit N^-2 native equal-offset pair norm gap. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December sixth wave addendum: rank-free all-order actual marked raw monomial-network cancellation, arbitrary independent clocks and distinct primitive strata. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December sixth wave: actual four-slot zero-sum signed deletion, explicit quantitative pair-offset transfer norm gap, and evaluated balanced probe connected cumulants. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December fifth wave: direct lattice-clock signed cancellation extended to arbitrary dated and sparse polynomial constraints, distinct primitive orbit strata, exponentially many affine offsets and zero-sum four-slot selected sectors. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December fourth wave: general ordered coherent instrument-wire cancellation, exact native fractional-charge interference, actual Choi entropy witnesses, unconditional one-port annular/Clark readout and actual signed arithmetic equal-sum graph deletion. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December third wave: native shadow/phase and transport constraints, Gibbs recurrence and canonical equal-sum relative entropy rigidity with exact dimensions. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December second wave: actual rooted near-full calendar cancellation, native diffuse joining rigidity, sharp W6 information barrier, literal rank-budget transport and necessary bare divergence, conditional Jacobi and Palm halo, growing projection-phase extraction. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December relay: source recovery and new scoped folded-rank, Clark pin, native product factors, W6 lattice and information-rigidity results. Full signed native BGS remains open; see the registry and evidence for exact pending/verified boundaries.
 
 
@@ -1143,7 +1231,7 @@ controlled by claims.json; the complete per-claim surface, with
 boundaries and closure conditions, is the generated
 [claim registry](../record/claim_registry.md).
 
-**1817 registered claims: 1746 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
+**1976 registered claims: 1905 proved, 4 verification-pending, 24 conditional, 42 open, 1 refuted.**
 
 ### BGS family (1 claim)
 
@@ -1310,7 +1398,7 @@ boundaries and closure conditions, is the generated
 | `BGS-RET-003` | **CONDITIONAL** | Noncommuting return words: all-orders quantum conjugacy under the exact return identity |
 | `BGS-RET-004` | **PROVED** | Explicit return-word example: certified disjoint tower and nonzero bracket with Gamma_T(g)=0 |
 
-### TRACE family (1707 claims)
+### TRACE family (1866 claims)
 
 | Claim | State | Title |
 |---|---|---|
@@ -3021,5 +3109,164 @@ boundaries and closure conditions, is the generated
 | `BGS-TRACE-1878` | **PROVED** | Native continuous product factors, nonlinear graph exclusion and entropy smoothing |
 | `BGS-TRACE-1879` | **PROVED** | Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover |
 | `BGS-TRACE-1880` | **PROVED** | Random-origin information rigidity and sharp finite-spectrum coding horizon |
+| `BGS-TRACE-1881` | **PROVED** | Actual common-calendar Plancherel, almost-full active signed carries and primitive tails |
+| `BGS-TRACE-1882` | **PROVED** | Native equal-sum relative weak mixing and uniform independently-clocked diffuse aperture loss |
+| `BGS-TRACE-1883` | **PROVED** | Physical W6 saturation front and sharp extremal information barrier |
+| `BGS-TRACE-1884` | **PROVED** | Literal rank-budget obstruction and necessary divergent bare transport for Sine limit |
+| `BGS-TRACE-1885` | **PROVED** | Universal overcrowded bandlimited determinantal Jacobi law and expanding Palm void halo |
+| `BGS-TRACE-1886` | **PROVED** | Quantitative pin de-annealing for growing weighted projection-phase dimension |
+| `BGS-TRACE-1887` | **PROVED** | Sharp near-native information obstruction on the dense carry complement |
+| `BGS-TRACE-1888` | **PROVED** | Actual conditional relative-action dephasing and sharp primitive shadow front |
+| `BGS-TRACE-1889` | **PROVED** | Native relative K, unique entropy-maximal joining and strict dimension/collision gap |
+| `BGS-TRACE-1890` | **PROVED** | Exact native short-match profile, flux escape and protected first harmonic |
+| `BGS-TRACE-1891` | **PROVED** | Sharp conditional native valuation-digit matching cost and crowded-source evacuation |
+| `BGS-TRACE-1892` | **PROVED** | Weighted local Gibbs shadow packing for every normalized mixing Hölder potential |
+| `BGS-TRACE-1893` | **PROVED** | Ordered Kraus-wire cancellation with causal and factorized noncausal masks |
+| `BGS-TRACE-1894` | **PROVED** | Actual bare-action low-mode annihilation and fractional charge instability |
+| `BGS-TRACE-1895` | **PROVED** | Low-entropy exact Choi witnesses at native holonomy and quantitative log rate |
+| `BGS-TRACE-1896` | **PROVED** | Actual one-state annular determinant and common-Clark-phase readout |
+| `BGS-TRACE-1897` | **PROVED** | Actual all-clock equal-sum W6 block cancellation and charged finite-abelian networks |
+| `BGS-TRACE-1898` | **PROVED** | Actual raw primitive distinct-orbit deletion in sparse polynomial toral networks |
+| `BGS-TRACE-1899` | **PROVED** | Actual arbitrary-date toral network cancellation and twisted distinct primitive graphs |
+| `BGS-TRACE-1900` | **PROVED** | Actual all-clock signed cancellation for exponentially many affine offsets in a coarse coset |
+| `BGS-TRACE-1901` | **PROVED** | Actual zero-sum four-slot distinct primitive raw cancellation via conditional gcd energy |
+| `BGS-TRACE-1902` | **PROVED** | Explicit polynomial two-step native equal-offset pair-only norm gap |
+| `BGS-TRACE-1903` | **PROVED** | Actual balanced physical phase-probe connected cumulants and signed local tightness |
+| `BGS-TRACE-1904` | **PROVED** | Rank-free all fixed-order raw native cancellation for marked monomial networks |
+| `BGS-TRACE-1905` | **PROVED** | Rank-free native raw coarse-coset cancellation with exact primitive distinctness |
+| `BGS-TRACE-1906` | **PROVED** | Rank-free raw distinct-primitive cancellation for sparse Laurent-polynomial toral constraints |
+| `BGS-TRACE-1907` | **PROVED** | Direct backward-stripe N^-2 two-step norm gap of native equal-offset pair transfer |
+| `BGS-TRACE-1908` | **PROVED** | Rank-free sparse native network cancellation modulo arbitrary low-exponent coarse subgroups |
+| `BGS-TRACE-1909` | **PROVED** | Heisenberg-relevant native equal-offset pair norm gap at critical 2/3 exponent |
+| `BGS-TRACE-1910` | **PROVED** | Generic-clock native full winding intensity decoding and entropy |
+| `BGS-TRACE-1911` | **PROVED** | Heisenberg raw repeated macroblock equality patterns with arbitrary chronological crossings |
+| `BGS-TRACE-1912` | **PROVED** | Phase-robust native Heisenberg gap for arbitrary relative-offset calendars |
+| `BGS-TRACE-1913` | **PROVED** | Native winding information and complex amplitude decoding for growing distinct nearby clock calendars |
+| `BGS-TRACE-1914` | **PROVED** | Exact native two-probe positive Abel and canonical-band unbiased variance |
+| `BGS-TRACE-1915` | **PROVED** | Actual power-weighted root phase equidistribution and complex winding phase decoding |
+| `BGS-TRACE-1916` | **PROVED** | Rank-free native cancellation for unrestricted balanced integral centralizer coefficients |
+| `BGS-TRACE-1917` | **PROVED** | Uniform collective total-hop classical gap and native quantum near-survivor delocalization in both swap charts |
+| `BGS-TRACE-1918` | **PROVED** | Uniform native same-energy-label pair gap and static exterior signed repeat deletion |
+| `BGS-TRACE-1919` | **PROVED** | Separated multishore native monitor gap, varying sparse exact calendars and coarse-width obstruction |
+| `BGS-TRACE-1920` | **PROVED** | Native majority-good growing physical signed clock carrier and quotient phase law |
+| `BGS-TRACE-1921` | **PROVED** | Actual half-density winding absolute mass and reciprocal-energy Wiener barrier |
+| `BGS-TRACE-1922` | **PROVED** | Actual collective total-hop near-peripheral rank and right singular delocalization |
+| `BGS-TRACE-1923` | **PROVED** | Actual static no-singleton equality partition calendar contraction and union deletion |
+| `BGS-TRACE-1924` | **PROVED** | Uniform static microscopic energy-permutation graph gap and varying relabeled histories |
+| `BGS-TRACE-1925` | **PROVED** | Native static singleton-containing endpoint transfers, hard relinks and soft-switch obstructions |
+| `BGS-TRACE-1926` | **PROVED** | Entropy-free exact static relink-bit deletion and all-distinct monitored rank obstruction |
+| `BGS-TRACE-1927` | **PROVED** | Actual protected transpose Wick sector and Poisson collision calendars |
+| `BGS-TRACE-1928` | **PROVED** | Every fixed balanced static permutation calendar survives with real near-unit pole and signed Poisson counts |
+| `BGS-TRACE-1929` | **PROVED** | Actual collective exact total-hop near-loss semiclassical multiset pairing support at every fixed order |
+| `BGS-TRACE-1930` | **PROVED** | Actual one-copy chronological transpose folds, antipodal surviving seam law and long half-turn union |
+| `BGS-TRACE-1931` | **PROVED** | Actual collective total-hop complementary logarithmic norm gap and positive same-record trace |
+| `BGS-TRACE-1932` | **PROVED** | Actual exact collective all-fixed-order logarithmic norm gap and balanced unitary-moment mixing |
+| `BGS-TRACE-1933` | **PROVED** | Actual unbalanced collective exact-hop constant gap and marked complex Gaussian trace limit |
+| `BGS-TRACE-1934` | **PROVED** | Actual raw offset-record positive versus signed square mass at Heisenberg scale |
+| `BGS-TRACE-1935` | **PROVED** | Full date-resolved signed balanced static rare-collision calendar ℓ1 law |
+| `BGS-TRACE-1936` | **PROVED** | General one-copy balanced cyclic-shift static boundary and sublinear seam law |
+| `BGS-TRACE-1937` | **PROVED** | Exact character collision-resolvent log-determinant localization for static all-distinct signed trace |
+| `BGS-TRACE-1938` | **PROVED** | Actual deterministic raw canonical reduction to sign-distinct nonzero macroscopic offset records |
+| `BGS-TRACE-1939` | **PROVED** | Uniform arbitrary affine collective total-hop calendars and linearly conditioned marked Gaussian design |
+| `BGS-TRACE-1940` | **PROVED** | Sparse variable minorized actual collective phase-marked design and deterministic windows |
+| `BGS-TRACE-1941` | **PROVED** | Sparse affine conditioned collective moment law with exact fiber probability penalty |
+| `BGS-TRACE-1942` | **PROVED** | Actual static one-endpoint signed macroblock gap with varying microscopic relabeling |
+| `BGS-TRACE-1943` | **PROVED** | Actual raw collective total-offset calendar reduction with all fixed-order permutation rank bound |
+| `BGS-TRACE-1944` | **PROVED** | Actual deterministic sign-distinct activity dephasing polynomial and low-activity coefficient suppression |
+| `BGS-TRACE-1945` | **PROVED** | Information-theoretic obstruction to deterministic pin inference from marked Gaussian and raw mass data |
+| `BGS-TRACE-1946` | **PROVED** | Planck spectral rounding robustness barrier for fixed-pin inference from marked designs |
+| `BGS-TRACE-1947` | **PROVED** | Conditioned marked scalar pin non-identifiability under affine and sparse phase laws |
+| `BGS-TRACE-1948` | **PROVED** | Actual fixed-order fuzzy affine monitor signed defect polynomial and low-violation deletion |
+| `BGS-TRACE-1949` | **PROVED** | Actual native repeated-mark joint trace-power Gaussian law and collective calendar Fourier mass |
+| `BGS-TRACE-1950` | **PROVED** | Actual primitive equal-clock reroot displacement entropy threshold and diagonal Fourier profile |
+| `BGS-TRACE-1951` | **PROVED** | Actual unweighted W6 absolute deletion of affine symmetric half-orbit roots |
+| `BGS-TRACE-1952` | **PROVED** | Nearby simple unitary static-exterior Planck barrier and exact generator-phase family rigidity |
+| `BGS-TRACE-1953` | **PROVED** | Actual diffuse super-Planck generator-diagonal local spectral rigidity |
+| `BGS-TRACE-1954` | **PROVED** | Exact weak rank-port phase annealing retention of the native deterministic intensity |
+| `BGS-TRACE-1955` | **PROVED** | Exact native sign-distinct collective fuzzy Hamming-ball deletion with explicit invariant coefficient |
+| `BGS-TRACE-1956` | **PROVED** | Actual equal-clock approximate piecewise affine partner absolute deletion and half-density template coverage |
+| `BGS-TRACE-1957` | **PROVED** | Native coarse affine Ehrenfest-window near-survival on full permutation complement |
+| `BGS-TRACE-1958` | **PROVED** | Actual W6 radical coherent autocorrelation and retained distinct-geometric signed cross nonvanishing |
+| `BGS-TRACE-1959` | **PROVED** | Quantitative limits of native diffuse phase dephasing from microscopic diffusion and covariance budgets |
+| `BGS-TRACE-1960` | **PROVED** | Uniform simultaneous overlapping-subset collective affine monitor gap via exact membership atom invariant angle |
+| `BGS-TRACE-1961` | **PROVED** | Actual static exterior stationary multiplicity comb and canonical finite nonvanishing |
+| `BGS-TRACE-1962` | **PROVED** | Actual equal-clock full displacement joint phase law and adaptive signed phase response |
+| `BGS-TRACE-1963` | **PROVED** | Exact native generator-phase Brownian weighted Dyson residual and local overlap criterion |
+| `BGS-TRACE-1964` | **PROVED** | Uniform native mixed-sign collective affine logarithmic gap |
+| `BGS-TRACE-1965` | **PROVED** | Native asynchronous overlapping subset monitor windows and fuzzy signed calendar gap |
+| `BGS-TRACE-1966` | **PROVED** | Native signed incidence atom overlap and staggered collective monitor gap |
+| `BGS-TRACE-1967` | **PROVED** | Actual closed one-axis Weyl gauge translated-kick bridge and radial Gaussian law |
+| `BGS-TRACE-1968` | **PROVED** | Actual mixed native-bare affine strict gap and full complex Gaussian closed gauge bridge |
+| `BGS-TRACE-1969` | **PROVED** | Actual uniform complete-displacement affinity entropy floor and exceptional phase support |
+| `BGS-TRACE-1970` | **PROVED** | Exact native eigenvector intensity Gram positive Abel bridge and robust rare-cluster obstruction |
+| `BGS-TRACE-1971` | **PROVED** | Actual arbitrary weighted soft marker nuclear bound and low-defect canonical deletion |
+| `BGS-TRACE-1972` | **PROVED** | Actual proper-period W6 displacement subgroup exact cyclic difference fold |
+| `BGS-TRACE-1973` | **PROVED** | Actual 41-adic bare super-Planck canonical stability at polynomially enlarged vanishing coupling |
+| `BGS-TRACE-1974` | **PROVED** | Exact 41-adic proper-period unique-center static signed Sym/Alt difference seam |
+| `BGS-TRACE-1975` | **PROVED** | Stable actual affine collective gap and joint decoupling with arbitrary projective bare spectators |
+| `BGS-TRACE-1976` | **PROVED** | Actual exact gauge cocycle phase uniformity and complex Gaussian conditional on any phase subset |
+| `BGS-TRACE-1977` | **PROVED** | Sharp cubic microscopic crowding moment criterion for canonical stability under RMS eigenphase transport |
+| `BGS-TRACE-1978` | **PROVED** | Explicit logarithmic generator-phase weak transfer from native energy diagonal arc escape |
+| `BGS-TRACE-1979` | **PROVED** | Actual polynomial-index arithmetic subgroup affine monitor design in prescribed digit cosets |
+| `BGS-TRACE-1980` | **PROVED** | Sharp deterministic L^s spectral transport hierarchy of common-origin microscopic factorial moments |
+| `BGS-TRACE-1981` | **PROVED** | Actual arithmetic subgroup affine design up to arbitrary subsquare-root envelope and conditioned gauge bridge |
+| `BGS-TRACE-1982` | **PROVED** | Stable polynomial-index and subsquare-root spectator decoupling with exact compatible gauge phase conditioning |
+| `BGS-TRACE-1983` | **PROVED** | Exact broad difference plateau Wiener norm barrier including nonfactorized calendar tensor dual witness |
+| `BGS-TRACE-1984` | **PROVED** | Optimal sharp linear deterministic L^s transport rates for local factorial and global canonical pair statistics |
+| `BGS-TRACE-1985` | **PROVED** | Actual anti-periodic structural displacement subgroup broad total swap seam and retained algebraic nonvanishing |
+| `BGS-TRACE-1986` | **PROVED** | Critical arithmetic subgroup unbalanced gap from exact translated-kick high-frequency quantum echo |
+| `BGS-TRACE-1987` | **PROVED** | Actual independent generator-phase all-fixed Schatten displacement log transport |
+| `BGS-TRACE-1988` | **PROVED** | Actual all-fixed-polynomial arithmetic subgroup unbalanced gap from iterated exact quantum echo |
+| `BGS-TRACE-1989` | **PROVED** | Actual supercritical stable squeezed pairing subgroup gap and two-thirds echo endpoint |
+| `BGS-TRACE-1990` | **PROVED** | Actual full balanced and unbalanced affine subgroup gap at every fixed polynomial spacing |
+| `BGS-TRACE-1991` | **PROVED** | General fixed-order cyclotomic structural displacement total seam and exact retained nonvanishing |
+| `BGS-TRACE-1992` | **PROVED** | Actual bare vanishing-coupling all-fixed factorial window and explicit 41-adic cluster process |
+| `BGS-TRACE-1993` | **PROVED** | General paired common-flow Egorov improved relative-scale error and native subpolynomial phase alphabet |
+| `BGS-TRACE-1994` | **PROVED** | Actual summed Cayley cut bare weak cluster stability at enlarged vanishing-coupling corridor |
+| `BGS-TRACE-1995` | **PROVED** | Actual independent generator-phase optimal linear factorial and canonical conditional transport rate |
+| `BGS-TRACE-1996` | **PROVED** | Actual full polynomial arithmetic subgroup signed mixed affine gap for independent sign classes |
+| `BGS-TRACE-1997` | **PROVED** | Actual arithmetic signed incidence staggered raw congruence calendar deletion |
+| `BGS-TRACE-1998` | **PROVED** | Actual depth-resolved Cayley factorial and canonical window sharpened by uniform cubic p-adic stationary phase |
+| `BGS-TRACE-1999` | **PROVED** | Actual arbitrary fixed integer-weight polynomial arithmetic affine gap via exact harmonic kernel isolation |
+| `BGS-TRACE-2000` | **PROVED** | Actual explicit stretched-log residual arithmetic alphabet via filtered growing quantum echo |
+| `BGS-TRACE-2001` | **PROVED** | Fixed residual-alphabet discrete obstructions and conditional gap criterion; actual elimination of every nonconstant individual Fourier character |
+| `BGS-TRACE-2002` | **PROVED** | Explicit stretched-log signed mixed affine gap and near-full-logarithmic raw congruence-calendar deletion |
+| `BGS-TRACE-2003` | **PROVED** | Explicit stretched-log weighted affine gap and joint independent Gaussian traces of genuinely scaled native bridges |
+| `BGS-TRACE-2004` | **PROVED** | Nearest-tooth depth-rank deletion enlarges the actual all-fixed-order Cayley factorial cluster window |
+| `BGS-TRACE-2005` | **PROVED** | Stable actual classical finite-alphabet observation gap and quantum low-Weyl exclusion |
+| `BGS-TRACE-2006` | **PROVED** | One short native closed conjugation echo reads the complete moving local pair profile |
+| `BGS-TRACE-2007` | **PROVED** | Native unread-interval signed raw graph deletion and near-complete record phase blindness |
+| `BGS-TRACE-2008` | **PROVED** | Optimal rank-one spectral doublet susceptibility and sharp Sine-two Palm scaling |
+| `BGS-TRACE-2009` | **PROVED** | Native fixed-gap fourth-moment arithmetic reaches the square-root Cayley pair window |
+| `BGS-TRACE-2010` | **PROVED** | Fixed-alphabet actual quantum observation bulk gap and regular-representation spectral laws |
+| `BGS-TRACE-2011` | **PROVED** | One short closed native pulse recovers the full common-origin weak point-process law almost surely |
+| `BGS-TRACE-2012` | **PROVED** | Uniform relative raw phase loss, Poisson rare-offset fields and full occupation census |
+| `BGS-TRACE-2013` | **PROVED** | Exact predetermined phase doublet susceptibility and cyclic-port phase-mean obstruction |
+| `BGS-TRACE-2014` | **PROVED** | Optimal positive-rank susceptibility at every fixed spectral multiplicity |
+| `BGS-TRACE-2015` | **PROVED** | Polynomial saving for actual quantum observation outlier dimension at fixed or growing alphabet and tensor degree |
+| `BGS-TRACE-2016` | **PROVED** | Three-direction sparse caustic ranks transfer the native third factorial law up to the square-root exponent |
+| `BGS-TRACE-2017` | **PROVED** | Power cancellation from one short closed native random window under arbitrary deterministic completion |
+| `BGS-TRACE-2018` | **PROVED** | Fixed-resolution one-state spectral thinning, identifying weak criterion and sharp inverse obstructions |
+| `BGS-TRACE-2019` | **PROVED** | Reversible-register signed deletion for distributed short successes in literal folded chronology |
+| `BGS-TRACE-2020` | **PROVED** | Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order |
+| `BGS-TRACE-2021` | **PROVED** | Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction |
+| `BGS-TRACE-2022` | **PROVED** | Heterogeneous sparse failure-location variation for actual reversible-register signed patches |
+| `BGS-TRACE-2023` | **PROVED** | Exact native two-observer finite-alphabet SU(N) density and shared-alphabet joint Haar at fixed distinct dimensions |
+| `BGS-TRACE-2024` | **PROVED** | All fixed words through the shrinking-to-fixed coupling jet hierarchy |
+| `BGS-TRACE-2025` | **PROVED** | Reversible marked sine transport and signed pair-excess stability at a single moving finite-aperture boundary |
+| `BGS-TRACE-2026` | **PROVED** | Sub-Heisenberg block inertia recovers arbitrary microscopic common-origin weak law |
+| `BGS-TRACE-2027` | **PROVED** | Sparse structural packets recover the full pinned signed scalar and all fixed factorial orders |
+| `BGS-TRACE-2028` | **PROVED** | Actual nonperturbative Cayley pencil: two-sided marked resolvents, density-one eigenvector law and causal shrinking-coupling bridge |
+| `BGS-TRACE-2029` | **PROVED** | Complete exact finite odd-alphabet two-observer classification: unique seven-letter imprimitivity and cyclotomic three-letter separation |
+| `BGS-TRACE-2030` | **PROVED** | Sub-Heisenberg block data give a global factorial-crowding or all-spectrum recovery alternative |
+| `BGS-TRACE-2031` | **PROVED** | True prepared open compression carries the entire anomalous pair energy: fixed apertures and Poisson depth doubling |
+| `BGS-TRACE-2032` | **PROVED** | Strong operator norm and spectral limits on every noncritical amenable coupling jet window |
+| `BGS-TRACE-2033` | **PROVED** | Unconditional polylogarithmic-clock recovery of the complete actual spectrum from independent physical probe states |
+| `BGS-TRACE-2034` | **PROVED** | Critical coupling jets: induced strong operator limits with phase-space observables |
+| `BGS-TRACE-2035` | **PROVED** | Stable all-spectrum block Krylov recovery from logarithmic or sub-Ehrenfest clocks using physical phases or independent native closed probes |
+| `BGS-TRACE-2036` | **PROVED** | A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law |
+| `BGS-TRACE-2037` | **PROVED** | Seven-letter identity component and third-observer restoration; general odd resonant Jacobi block theorem |
+| `BGS-TRACE-2038` | **PROVED** | Unconditional all-moment anticrowding of actual prepared fixed-rank open resonances in positive Planck width strips |
+| `BGS-TRACE-2039` | **PROVED** | Optimal universal polynomial degree for canonical energy estimation from short physical cross-return records |
 
 <!-- END GENERATED: registered family tables (render_status.py) -->

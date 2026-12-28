@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1817 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1880.**
-Доказано в заявленном объёме: 1746; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**1976 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2039.**
+Доказано в заявленном объёме: 1905; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
-| [BGS-TRACE-1880](mathematics/fixed-map/information_rigidity.md) | Random-origin information rigidity and sharp finite-spectrum coding horizon | proved |
-| [BGS-TRACE-1879](mathematics/fixed-map/actual_w6_factorial_lattice.md) | Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover | proved |
-| [BGS-TRACE-1878](mathematics/fixed-map/native_product_continuous_centralizer_and_mixed_graph_exclusion.md) | Native continuous product factors, nonlinear graph exclusion and entropy smoothing | proved |
-| [BGS-TRACE-1877](mathematics/fixed-map/rank_one_pin.md) | Rank-one phase de-annealing, exact exterior floor count and pin transfer | proved |
-| [BGS-TRACE-1876](mathematics/fixed-map/folded_support_rank_entropy.md) | Folded hyperbolic support–rank entropy and actual geometric incidence | proved |
-| [BGS-TRACE-1872](mathematics/fixed-map/native_whole_geometric_primitive_pair_cluster_excision.md) | Whole geometric primitive pair excision via alignment quotient entropy | proved |
-| [BGS-TRACE-1871](mathematics/fixed-map/native_clean_twenty_three_exact_symbol_dyadic_contraction.md) | Actual native p23 clean Weyl contraction via exact symbol moments | proved |
-| [BGS-TRACE-1870](mathematics/fixed-map/native_topological_entropy_clustered_winding_cancellation.md) | Sharp topological entropy of centered carry intervals and signed physical cancellation | proved |
-| [BGS-TRACE-1869](mathematics/fixed-map/native_regularized_clark_mean_transfer.md) | Dimension-free regularized Clark mean and exact physical Krylov transfer | proved |
-| [BGS-TRACE-1868](mathematics/fixed-map/literal-primitive-log-and-clark-transfer.md) | Literal primitive-ground one-copy Planck logarithm and matched L²/L⁴ sectors | proved |
-| [BGS-TRACE-1867](mathematics/fixed-map/literal-counting-staircase-transport.md) | Counting-staircase equivalence for native bare-hierarchy growing matching and Planck log | proved |
-| [BGS-TRACE-1866](mathematics/fixed-map/native_bandlimited_winding_highpass.md) | Bandlimited winding highpass across a positive density clock | verification-pending |
-| [BGS-TRACE-1865](mathematics/fixed-map/winding_variance_critical_harmonic_interpolation.md) | Exact centered spectral winding variance and sharp critical harmonic interpolation | proved |
-| [BGS-TRACE-1864](mathematics/fixed-map/matched_wasserstein_critical_prefix_transport.md) | Sharp critical harmonic matched transport and finite native n=33 cap | proved |
-| [BGS-TRACE-1863](mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md) | Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks | proved |
-| [BGS-TRACE-1862](mathematics/fixed-map/native_critical_sparse_carry_signed_entropy.md) | Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor | proved |
+| [BGS-TRACE-2039](mathematics/fixed-map/native_short_record_polynomial_degree.md) | Optimal universal polynomial degree for canonical energy estimation from short physical cross-return records | proved |
+| [BGS-TRACE-2038](mathematics/fixed-map/native_prepared_open_resonance_all_moment_anticrowding.md) | Unconditional all-moment anticrowding of actual prepared fixed-rank open resonances in positive Planck width strips | proved |
+| [BGS-TRACE-2037](mathematics/fixed-map/native_seven_letter_third_observer_restoration.md) | Seven-letter identity component and third-observer restoration; general odd resonant Jacobi block theorem | proved |
+| [BGS-TRACE-2036](mathematics/fixed-map/native_reversible_one_port_complex_resonance_law.md) | A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law | proved |
+| [BGS-TRACE-2035](mathematics/fixed-map/native_short_clock_phase_krylov_spectral_recovery.md) | Stable all-spectrum block Krylov recovery from logarithmic or sub-Ehrenfest clocks using physical phases or independent native closed probes | proved |
+| [BGS-TRACE-2034](mathematics/fixed-map/native_critical_jet_induced_symbol_strong_limit.md) | Critical coupling jets: induced strong operator limits with phase-space observables | proved |
+| [BGS-TRACE-2033](mathematics/fixed-map/native_polylog_cross_block_all_spectrum_recovery.md) | Unconditional polylogarithmic-clock recovery of the complete actual spectrum from independent physical probe states | proved |
+| [BGS-TRACE-2032](mathematics/fixed-map/native_amenable_jet_strong_norm_limit.md) | Strong operator norm and spectral limits on every noncritical amenable coupling jet window | proved |
+| [BGS-TRACE-2031](mathematics/fixed-map/native_prepared_opening_energy_calibration.md) | True prepared open compression carries the entire anomalous pair energy: fixed apertures and Poisson depth doubling | proved |
+| [BGS-TRACE-2030](mathematics/fixed-map/native_block_global_factorial_crowding_alternative.md) | Sub-Heisenberg block data give a global factorial-crowding or all-spectrum recovery alternative | proved |
+| [BGS-TRACE-2029](mathematics/fixed-map/native_seven_letter_exact_imprimitivity.md) | Complete exact finite odd-alphabet two-observer classification: unique seven-letter imprimitivity and cyclotomic three-letter separation | proved |
+| [BGS-TRACE-2028](mathematics/fixed-map/native_fixed_cayley_marked_resolvents_and_pencil_ergodicity.md) | Actual nonperturbative Cayley pencil: two-sided marked resolvents, density-one eigenvector law and causal shrinking-coupling bridge | proved |
+| [BGS-TRACE-2027](mathematics/fixed-map/native_sparse_structural_packet_full_signed_factorial_transfer.md) | Sparse structural packets recover the full pinned signed scalar and all fixed factorial orders | proved |
+| [BGS-TRACE-2026](mathematics/fixed-map/native_subheisenberg_block_inertia_local_law.md) | Sub-Heisenberg block inertia recovers arbitrary microscopic common-origin weak law | proved |
+| [BGS-TRACE-2025](mathematics/fixed-map/native_marked_sine_fixed_aperture_clark_transport.md) | Reversible marked sine transport and signed pair-excess stability at a single moving finite-aperture boundary | proved |
+| [BGS-TRACE-2024](mathematics/fixed-map/native_jet_filtration_coupling_word_phase_diagram.md) | All fixed words through the shrinking-to-fixed coupling jet hierarchy | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

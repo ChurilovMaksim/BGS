@@ -1,0 +1,20 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'Bgs.NativeTwoProbeVarianceFinite.sumSquaresCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeTwoProbeVarianceFinite.crossCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeTwoProbeVarianceFinite.varianceExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeTwoProbeVarianceFinite.canonicalVarianceNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bgs.NativeTwoProbeVarianceFinite.canonicalCleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit=0
+exact rational independent two-probe estimates enumerated: 418560 ; signed PSD kernels: 2 ; variance/elementary bound max: 1.0
+exact canonical second-difference TV bound: 127 dimensions, TV(w')=512
+actual literal 112-digit N= 3 canonical V= 1.97530864 two-probe variance= 0.143067622 phase samples= 64
+actual literal 112-digit N= 5 canonical V= 0.4608 two-probe variance= 1.14661786 phase samples= 1024
+Python exit=0
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/ninth-wave/spectral/check_two_probe_positive_variance.py", line 2, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+Python -O correctly rejected
+8463b4cbd20a62566d5ca81b452acd8f51d2f6a1595da5acbcd88fbc906deac8  native_two_probe_positive_variance.md
+257528f69811ec07cbf1c50f8cb112728d16b1128d986a4772aaebea19450934  NativeTwoProbeVarianceFinite.lean
+224e91694be61c29bc4d69b2ead7dddd75e9b0121cd88daece090feabecbc783  check_two_probe_positive_variance.py
