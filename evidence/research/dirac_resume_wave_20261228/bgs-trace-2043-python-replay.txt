@@ -1,0 +1,13 @@
+Command: python -B computations/verification/verify_native_adjacent_offset_quantum_gap.py
+Source SHA256: d3fe00b725d993f5d958233eb84f03183f1b6151fc67dc5036b15e5244fc2d55
+Python: 3.13.5
+Exit: 0
+PASS 4032 exact noncommutative full-power quotient identities, phase/variance and gap arithmetic.
+native raw/FIO N=77: Q op discrepancy=0.00394; C op discrepancy=0.006379; nonconstant phase peak=0.008308.
+native raw/FIO N=165: Q op discrepancy=0.002408; C op discrepancy=0.003928; nonconstant phase peak=0.008352.
+native raw/FIO N=341: Q op discrepancy=0.001284; C op discrepancy=0.002097; nonconstant phase peak=0.008336.
+PASS independent adjacent-offset bounded-phase semiclassical diagnostic; finite tests do not establish the analytic gap.
+
+
+Optimized -O refused: exit 1
+Optimized -OO refused: exit 1

@@ -117,8 +117,8 @@ $$
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1817 зарегистрированных утверждений; последний TRACE: BGS-TRACE-1880.**
-Доказано в заявленном объёме: 1746; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
+**2016 зарегистрированных утверждений; последний TRACE: BGS-TRACE-2079.**
+Доказано в заявленном объёме: 1945; на проверке: 4; условных: 24; открытых: 42; опровергнутых: 1.
 
 Центральные задачи: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,22 +128,22 @@ $$
 
 | ID | Результат | Статус |
 |---|---|---|
-| [BGS-TRACE-1880](mathematics/fixed-map/information_rigidity.md) | Random-origin information rigidity and sharp finite-spectrum coding horizon | proved |
-| [BGS-TRACE-1879](mathematics/fixed-map/actual_w6_factorial_lattice.md) | Actual W6 factorial lattice product at arbitrary regularization and shrinking count crossover | proved |
-| [BGS-TRACE-1878](mathematics/fixed-map/native_product_continuous_centralizer_and_mixed_graph_exclusion.md) | Native continuous product factors, nonlinear graph exclusion and entropy smoothing | proved |
-| [BGS-TRACE-1877](mathematics/fixed-map/rank_one_pin.md) | Rank-one phase de-annealing, exact exterior floor count and pin transfer | proved |
-| [BGS-TRACE-1876](mathematics/fixed-map/folded_support_rank_entropy.md) | Folded hyperbolic support–rank entropy and actual geometric incidence | proved |
-| [BGS-TRACE-1872](mathematics/fixed-map/native_whole_geometric_primitive_pair_cluster_excision.md) | Whole geometric primitive pair excision via alignment quotient entropy | proved |
-| [BGS-TRACE-1871](mathematics/fixed-map/native_clean_twenty_three_exact_symbol_dyadic_contraction.md) | Actual native p23 clean Weyl contraction via exact symbol moments | proved |
-| [BGS-TRACE-1870](mathematics/fixed-map/native_topological_entropy_clustered_winding_cancellation.md) | Sharp topological entropy of centered carry intervals and signed physical cancellation | proved |
-| [BGS-TRACE-1869](mathematics/fixed-map/native_regularized_clark_mean_transfer.md) | Dimension-free regularized Clark mean and exact physical Krylov transfer | proved |
-| [BGS-TRACE-1868](mathematics/fixed-map/literal-primitive-log-and-clark-transfer.md) | Literal primitive-ground one-copy Planck logarithm and matched L²/L⁴ sectors | proved |
-| [BGS-TRACE-1867](mathematics/fixed-map/literal-counting-staircase-transport.md) | Counting-staircase equivalence for native bare-hierarchy growing matching and Planck log | proved |
-| [BGS-TRACE-1866](mathematics/fixed-map/native_bandlimited_winding_highpass.md) | Bandlimited winding highpass across a positive density clock | verification-pending |
-| [BGS-TRACE-1865](mathematics/fixed-map/winding_variance_critical_harmonic_interpolation.md) | Exact centered spectral winding variance and sharp critical harmonic interpolation | proved |
-| [BGS-TRACE-1864](mathematics/fixed-map/matched_wasserstein_critical_prefix_transport.md) | Sharp critical harmonic matched transport and finite native n=33 cap | proved |
-| [BGS-TRACE-1863](mathematics/fixed-map/native_positive_density_clustered_carry_cancellation.md) | Actual exponential-cardinality clustered positive-density carry removal at nonlogarithmic clocks | proved |
-| [BGS-TRACE-1862](mathematics/fixed-map/native_critical_sparse_carry_signed_entropy.md) | Actual full-prefix signed sparse carry deletion, sharp positive entropy contrast and forced survivor | proved |
+| [BGS-TRACE-2079](mathematics/fixed-map/registration_trace_2079.md) | Two-shore local coherence rigidity: a full native macroscopic law and constant coherent gap for perforated apertures | proved |
+| [BGS-TRACE-2078](mathematics/fixed-map/registration_trace_2078.md) | Sparse inverse-secular programming at three temperatures with the entire Heisenberg band preserved | proved |
+| [BGS-TRACE-2077](mathematics/fixed-map/registration_trace_2077.md) | Native common-mark critical perturbation law and the exact gauge-quotient metric | proved |
+| [BGS-TRACE-2076](mathematics/fixed-map/registration_trace_2076.md) | The full peak-curvature inverse problem and two ordinary Clark weight lists | proved |
+| [BGS-TRACE-2075](mathematics/fixed-map/registration_trace_2075.md) | The missing coordinate for ordered even-dimensional reciprocal secular amplitudes | proved |
+| [BGS-TRACE-2074](mathematics/fixed-map/registration_trace_2074.md) | Sharp microscopic joint equidistribution of sparse dates in genuine closed exact-character histories | proved |
+| [BGS-TRACE-2073](mathematics/fixed-map/registration_trace_2073.md) | Cyclic physical force codes: a stabilizer law for the primitive signed mass that escapes square-energy detection | proved |
+| [BGS-TRACE-2072](mathematics/fixed-map/odd_secular_inverse_coordinate_diffeomorphism.md) | Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge | proved |
+| [BGS-TRACE-2071](mathematics/fixed-map/inverse_secular_alternating_blocks_and_sharp_renyi.md) | Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport | proved |
+| [BGS-TRACE-2070](mathematics/fixed-map/deterministic_reciprocal_gamma_diffuse_rigidity_all_shapes.md) | All fixed reciprocal-Gamma shape parameters: diffuse-limit rigidity and pure atomicity below shape one, with finite reference separation | proved |
+| [BGS-TRACE-2069](mathematics/fixed-map/deterministic_inverse_exponential_diffuse_rotation_orbit_gap.md) | Universal diffuse-limit rotation-orbit rigidity and uniform finite-observable separation for deterministic reciprocal-exponential measures | proved |
+| [BGS-TRACE-2068](mathematics/fixed-map/native_random_vector_cmv_early_gaussian_and_terminal_entropy.md) | Native fixed-prefix Verblunsky Gaussian limit and deterministic inverse-secular entropy concentration with full complex mirror duality | proved |
+| [BGS-TRACE-2067](mathematics/fixed-map/fixed_shape_sharp_half_prefix_reconstruction.md) | Sharp half-prefix identifiability of rotated fixed spectral shapes and exact OPUC filtration obstruction | proved |
+| [BGS-TRACE-2066](mathematics/fixed-map/native_imprimitive_force_profile_complete_deletion.md) | Complete signed deletion of imprimitive actual clean liftable force profiles, including primitive offsets | proved |
+| [BGS-TRACE-2065](mathematics/fixed-map/native_regular_action_extensive_prouhet_phase_resonance.md) | Actual source-typical extensive Prouhet near-energy-resonant occupation profiles at Heisenberg clocks | proved |
+| [BGS-TRACE-2064](mathematics/fixed-map/native_complete_clean_force_signed_cancellation.md) | Complete native clean liftable physical force profile signed cancellation and full far square-energy suppression | proved |
 
 [Все статусы и границы](STATUS.md) · [полный реестр](record/claim_registry.md) · [хронология](record/claim_ledger.md).
 

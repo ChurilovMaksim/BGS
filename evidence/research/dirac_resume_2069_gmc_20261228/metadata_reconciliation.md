@@ -1,0 +1,3 @@
+# Dirac deterministic reciprocal-weight rigidity wave graph refresh
+
+Prior immutable cache evidence/source_metadata/registry_metadata_20261228_dirac_resume_2067_2068_opuc.json. Existing 139 external identities, accepted fields and source observations retained unchanged. Two new source-bound external contracts: Chhaibi–Najnudel 2026 arXiv:1904.00578v3 Main Thm2.1 Cor2.3–2.5, and Bertacco arXiv:2206.06982v2 Prop2.4 p7. Exact reference measures and non-atomicity applied only for macroscopic finite-observable separation, not deterministic local BGS. Direct/transitive closure recomputed; inherited scope contracts retained.

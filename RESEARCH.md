@@ -1,5 +1,115 @@
 # BGS research brief
 
+Seven reviewed claims add physical cyclic force-code subtotals, closed-history sparse-date equidistribution, even inverse secular geometry, peak-curvature/Clark coordinates, a common-mark perturbation metric, sparse nonnative three-regime programming, and native two-shore local-coherence rigidity. Native claims concern precisely their stated observables; comparison spectra, randomized marks and reference laws do not select the original unmarked process. BGS-TRACE-005 and BGS-BGS-001 remain open and unchanged.
+
+28 December Dirac inverse-secular coordinate wave: Strict odd-block reciprocal secular positivity, neighbor flows, sharp all-order Rényi bounds and microscopic edge transport; Global analytic inverse spectral coordinates for odd circular spectra, exact log-Jacobian volume and hyperbolic-secant reference bridge. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac deterministic reciprocal-weight rigidity wave: Universal diffuse-limit rotation-orbit rigidity and uniform finite-observable separation for deterministic reciprocal-exponential measures; All fixed reciprocal-Gamma shape parameters: diffuse-limit rigidity and pure atomicity below shape one, with finite reference separation. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac deterministic OPUC wave: Sharp half-prefix identifiability of rotated fixed spectral shapes and exact OPUC filtration obstruction; Native fixed-prefix Verblunsky Gaussian limit and deterministic inverse-secular entropy concentration with full complex mirror duality. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac exact signed-action wave: Exact full native normalized 41-adic trace ideals, divided-power coefficient congruences and cyclic time-depth refinement; Uniform actual dense temporal repeated-offset signed deletion, shifted near cosets, and interlaced pair-only record classes; Complete native clean liftable physical force profile signed cancellation and full far square-energy suppression; Actual source-typical extensive Prouhet near-energy-resonant occupation profiles at Heisenberg clocks; Complete signed deletion of imprimitive actual clean liftable force profiles, including primitive offsets. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac 2061 successor wave: Near-native operator completions with entire signed-history autocorrelation stability yet incompatible canonical limits. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac fifth resumed wave: Constant actual augmented residual-alphabet quantum gap and quadratic-logarithmic exact closed pulse, with weighted polynomial three-observer upgrade; Actual complete signed history autocorrelations and exponential absolute mass cancellation on Heisenberg windows; Actual mixed-tape-sign one-axis constant quantum gap via literal second-jet phase splitting; Uniform native one-axis quantum exact-character gap for arbitrary fixed nonzero integer weights; Logarithmic-clock balanced design for exact native closed full-vector Weyl histories and multiple gauge anchors. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac fourth resumed wave: Constant actual mixed-tape-sign exact-character gap by independent shore Hamiltonian groups; Uniform actual one-axis exact-character quantum gap and scalar logarithmic closed-history design; Bounded-cardinality coherent character unions: all-degree macroscopic pairing support and arbitrarily many exact unit rescue directions; General symplectic torus exact-character quantum gap criterion in arbitrary fixed dimension with explicit Fourier anchor families. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac final resumed wave: Uniform positive one-step native exact-character quantum gap on the full permutation complement by sublinear chord angular transport; Full direct product of secular symmetric groups and collective splitting-field disjointness for arbitrary algebraic coupling profiles; Unavoidable all-distinct nonstationary charge crowds and absolute Heisenberg-window obstruction. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac next wave: True exact-closure native polylogarithmic balanced quantum design using adjacent binary marks; Uniform classical all-order total-character gap for the two actual translation groups by blow-up and compact averaging; Uniform one-step actual balanced quantum exact-total-character logarithmic gap on the full permutation complement. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac resumed wave: Actual all-order translation-conjugacy Hamiltonian generation, partition classification and exact-character quantum macroloss; Exact logarithmic mixed-sign broad difference escape for every moving center by native phase circulation; Unconditional determinantal law of genuine prepared open resonances inside a pressure disk, enhanced by the native longer trace prefix; Actual adjacent-offset augmented finite-alphabet quantum gap and microscopic obstruction for the original triple; Exact unitarity-consistent phase completion obstruction with literal logarithmic prefix, determinant and physical sidebands; Joint full-tower projective spectral charge independence across arbitrary distinct tower dimensions. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac eighth wave: Seven-letter identity component and third-observer restoration; general odd resonant Jacobi block theorem; Unconditional all-moment anticrowding of actual prepared fixed-rank open resonances in positive Planck width strips; Optimal universal polynomial degree for canonical energy estimation from short physical cross-return records. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac seventh wave: Unconditional polylogarithmic-clock recovery of the complete actual spectrum from independent physical probe states; Critical coupling jets: induced strong operator limits with phase-space observables; Stable all-spectrum block Krylov recovery from logarithmic or sub-Ehrenfest clocks using physical phases or independent native closed probes; A single true one-port complex resonance process is an equivalent reversible criterion for the marked sine law. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac sixth wave: Actual nonperturbative Cayley pencil: two-sided marked resolvents, density-one eigenvector law and causal shrinking-coupling bridge; Complete exact finite odd-alphabet two-observer classification: unique seven-letter imprimitivity and cyclotomic three-letter separation; Sub-Heisenberg block data give a global factorial-crowding or all-spectrum recovery alternative; True prepared open compression carries the entire anomalous pair energy: fixed apertures and Poisson depth doubling; Strong operator norm and spectral limits on every noncritical amenable coupling jet window. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac fifth wave: Exact native two-observer finite-alphabet SU(N) density and shared-alphabet joint Haar at fixed distinct dimensions; All fixed words through the shrinking-to-fixed coupling jet hierarchy; Reversible marked sine transport and signed pair-excess stability at a single moving finite-aperture boundary; Sub-Heisenberg block inertia recovers arbitrary microscopic common-origin weak law; Sparse structural packets recover the full pinned signed scalar and all fixed factorial orders. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac fourth wave: Maximal zero-prefix spectral calibration: four canonical clocks and stable hard spacing obstruction; Heterogeneous sparse failure-location variation for actual reversible-register signed patches. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac third wave: Three-direction sparse caustic ranks transfer the native third factorial law up to the square-root exponent; Power cancellation from one short closed native random window under arbitrary deterministic completion; Fixed-resolution one-state spectral thinning, identifying weak criterion and sharp inverse obstructions; Reversible-register signed deletion for distributed short successes in literal folded chronology; Parabolic congruence incidence reaches the square-root Cayley window through sixth factorial order. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac second wave: Fixed-alphabet actual quantum observation bulk gap and regular-representation spectral laws; One short closed native pulse recovers the full common-origin weak point-process law almost surely; Uniform relative raw phase loss, Poisson rare-offset fields and full occupation census; Exact predetermined phase doublet susceptibility and cyclic-port phase-mean obstruction; Optimal positive-rank susceptibility at every fixed spectral multiplicity; Polynomial saving for actual quantum observation outlier dimension at fixed or growing alphabet and tensor degree. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December Dirac first wave: Stable actual classical finite-alphabet observation gap and quantum low-Weyl exclusion; One short native closed conjugation echo reads the complete moving local pair profile; Native unread-interval signed raw graph deletion and near-complete record phase blindness; Optimal rank-one spectral doublet susceptibility and sharp Sine-two Palm scaling; Native fixed-gap fourth-moment arithmetic reaches the square-root Cayley pair window. Original fixed-strength unmarked BGS remains open; see exact scoped registry and proof sources.
+
+28 December twentyfourth wave: fixed-K discrete obstructions and individual Fourier elimination, explicit signed raw congruence monitors, joint weighted Gaussian bridge design and the depth-rank all-fixed-order factorial corridor. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December twentythird wave: actual depth-resolved cubic stationary phase factorial corridor, arbitrary fixed integer-weight polynomial affine gap, explicit stretched-log filtered growing echo. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December twentysecond wave: general paired common-flow Egorov, native subpoly alphabet, bare weak Cayley stability, optimal linear iid phase transport, all-polynomial mixed signed and raw congruence monitor deletion. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December twentyfirst wave: actual all-polynomial iterative quantum echo and squeezed paired residual gap, cyclotomic retained signed seam, exact bare 41-adic cluster process and varying-coupling all-factorial window. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December twentieth wave: optimal linear local/global transport, actual anti-periodic retained seam, critical subgroup echo, all-order generator-phase log transport. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December nineteenth wave: sharp general L^s microscopic factorial transport hierarchy, arithmetic subgroup endpoint and stable phase coset bridge, tensor dual Wiener cost barrier. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December eighteenth wave: strict 41-adic unique-center static signed seam; arbitrary projective spectator stable actual affine mixing, uniform exact gauge cocycle phase, sharp cubic RMS transfer, explicit logarithmic phase stability. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December seventeenth wave: actual closed translated literal kick bridge and mixed actual-bare gap, complete displacement affinity floor, weighted Gram Abel and rare-cluster comparator, arbitrary weighted soft deletion, exact proper-period cyclic fold, arithmetic bare stability at enlarged vanishing coupling. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December sixteenth wave: complete displacement joint phase and adaptive signed response, static bare comb witness, native weighted Dyson, mixed-sign collective logarithmic gap, asynchronous signed incidence atom monitor gap. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December fifteenth wave: native equal-clock approximate piecewise affine pair deletion and half-density coverage, arithmetic radical retained W6 signed nonvanishing, sign-distinct fuzzy calendars, coarse short-window obstruction, overlapping subset collective atom gap. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December fourteenth wave: native equal-clock primitive reroot entropy, true symmetric half-orbit absolute deletion, exact generator-phase local rigidity, repeated-mark trace-power calendar mass and affine fuzzy calendars. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December thirteenth wave: actual uniform affine collective calendars and linearly conditioned designs, sparse minorized and sparse-affine marks, one-endpoint static and raw total-calendar reduction, deterministic dephasing. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December twelfth wave: actual all-fixed-order collective logarithmic gap and phase-twirled balanced unitary design/complex Gaussian, signed date-resolved survival, one-copy boundary, character-resolvent localization and raw record energy law. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December eleventh wave: actual static singleton endpoint transfer, entropy-free relink deletion, protected balanced/Wick sectors, and every fixed-order collective multiset support. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December tenth wave: actual static complex-square signed gap, separated multishore and sparse varying monitors, no-singleton static partition switches, growing balanced physical clock carrier, half-density reciprocal barrier, and collective rank/delocalization. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December ninth wave: phase-robust arbitrary difference calendars, growing-clock winding decoder, independent two-probe variance of the actual native canonical band, power-weighted phase laws and balanced centralizer coarse cosets. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December eighth wave: actual Heisenberg-relevant equal-offset norm gap at critical 2/3 exponent, raw repeated macroblock equality patterns, generic-clock native winding information, and low-exponent sparse coarse cosets. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December seventh wave: rank-free coarse offset and sparse Laurent-network raw distinct-primitive cancellation, and explicit N^-2 native equal-offset pair norm gap. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December sixth wave addendum: rank-free all-order actual marked raw monomial-network cancellation, arbitrary independent clocks and distinct primitive strata. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December sixth wave: actual four-slot zero-sum signed deletion, explicit quantitative pair-offset transfer norm gap, and evaluated balanced probe connected cumulants. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December fifth wave: direct lattice-clock signed cancellation extended to arbitrary dated and sparse polynomial constraints, distinct primitive orbit strata, exponentially many affine offsets and zero-sum four-slot selected sectors. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December fourth wave: general ordered coherent instrument-wire cancellation, exact native fractional-charge interference, actual Choi entropy witnesses, unconditional one-port annular/Clark readout and actual signed arithmetic equal-sum graph deletion. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December third wave: native shadow/phase and transport constraints, Gibbs recurrence and canonical equal-sum relative entropy rigidity with exact dimensions. Native full signed target remains open; see exact scope in claims registry.
+
+
+28 December second wave: actual rooted near-full calendar cancellation, native diffuse joining rigidity, sharp W6 information barrier, literal rank-budget transport and necessary bare divergence, conditional Jacobi and Palm halo, growing projection-phase extraction. Native full signed target remains open; see exact scope in claims registry.
+
+
 28 December relay: source recovery and new scoped folded-rank, Clark pin, native product factors, W6 lattice and information-rigidity results. Full signed native BGS remains open; see the registry and evidence for exact pending/verified boundaries.
 
 

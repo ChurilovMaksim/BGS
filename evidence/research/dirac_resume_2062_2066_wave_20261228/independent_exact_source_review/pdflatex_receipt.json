@@ -1,0 +1,63 @@
+{
+  "active_gates_log_sha256": "b4ef4609352a0867ab3a61040ec03f0c1d525b5534e8bfc6c10e512037c301a5",
+  "checkout_clean": true,
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "final_latex_log_sha256": "5baac5100b91b2a0930cc264836e956898832ab0b02f5d316a663e2e85b94483",
+  "forbidden_warnings": [],
+  "git_commit": "c1cf2cc8828bbd0f6ad4a9a4746e0ba94616f770",
+  "git_parent": "72e76a20fd6758cd05de761f364ec53ac956aad1",
+  "git_tree": "967e46ed032b74a4e97970db7516d6f935d7626e",
+  "pages": 4180,
+  "passes": [
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=<separate-output-directory>",
+        "BGS_unified.tex"
+      ],
+      "log_sha256": "c0bebc0d6f215f07a8d8f548575bf9e6c168522cd95d4130e515ef186dc18614",
+      "pages": 4158,
+      "pass": 1,
+      "return_code": 0
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=<separate-output-directory>",
+        "BGS_unified.tex"
+      ],
+      "log_sha256": "485a56dda05e0599d7f12e871a9d2b70f0ba5412bd0a703149a094296a6eb600",
+      "pages": 4180,
+      "pass": 2,
+      "return_code": 0
+    },
+    {
+      "command": [
+        "pdflatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-output-directory=<separate-output-directory>",
+        "BGS_unified.tex"
+      ],
+      "log_sha256": "a6ea1c738533f31b82d67ccc15e26d284e4396404c8b005a2e026dc957884f80",
+      "pages": 4180,
+      "pass": 3,
+      "return_code": 0
+    }
+  ],
+  "pdf_bytes": 24478331,
+  "pdf_sha256": "fb9a0ea651f58f59e7ada027c221e7545a7cb4e19bb68076778a38c51f97aba7",
+  "raw_local_receipt_sha256": "2b9f4149b23b9d77d3d8b38fd42f2d7caff2336f11c92dc4a57a6fb822dae71e",
+  "redactions": "Only private absolute output-directory path in commands replaced; remote exact source commit added. Original raw receipt hash recorded. Raw PDF and full TeX logs not committed; their observed hashes are recorded.",
+  "remote_source_commit": "ed0ab48e9cbee1b34fc0e270bd3baf8dbb38d443",
+  "review_type": "independent exact source archive three direct authoritative pdflatex passes; no artificial local wrapper timeout; original warning predicate applied unchanged; not hosted CI",
+  "source_count": 126,
+  "source_sha_manifest_sha256": "4a48553267c76a4f85c3d35704a0023607b397c77ee4a35a7247f8f6809ad2df",
+  "sources_unchanged": true,
+  "static_review_sha256": "a91d13a522732f2ae14e5f8bbc5c0833e6513dfc001bb953e5b56cea585e4c82",
+  "status": "PASS"
+}

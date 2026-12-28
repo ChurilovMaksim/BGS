@@ -1,0 +1,40 @@
+Byte-identical active-source replay. Existing TRACE1970 registered row untouched.
+Python -B  computations/verification/verify_trace1970_fejer_prefix_correction.py
+Exit 0
+{"inclusive_half_band_weights": 131583, "late_spike_and_negative_sign_controls": 8, "prefix_budgets": 300, "scope": "finite controls only; no native prefix estimate or Abel asymptotic proved", "shifted_Fejer_coefficients": 5400, "uniform_integer_blocks": 5400}
+
+
+Python -B -O computations/verification/verify_trace1970_fejer_prefix_correction.py
+Exit 1
+
+Traceback (most recent call last):
+  File "/tmp/bgs-reconcile-worktree-final/computations/verification/verify_trace1970_fejer_prefix_correction.py", line 9, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+Python -B -OO computations/verification/verify_trace1970_fejer_prefix_correction.py
+Exit 1
+
+Traceback (most recent call last):
+  File "/tmp/bgs-reconcile-worktree-final/computations/verification/verify_trace1970_fejer_prefix_correction.py", line 9, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+PYTHONOPTIMIZE=1 refusal: exit 1
+Traceback (most recent call last):
+  File "/tmp/bgs-reconcile-worktree-final/computations/verification/verify_trace1970_fejer_prefix_correction.py", line 9, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+
+Pinned Lean Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+formalization/Bgs/Trace1970FejerPrefixCorrectionFinite.lean
+Exit 0
+'Bgs.Trace1970FejerPrefixCorrectionFinite.halfBandWeight' depends on axioms: [propext, Quot.sound]
+'Bgs.Trace1970FejerPrefixCorrectionFinite.rawHalfBandBound' depends on axioms: [propext, Quot.sound]
+'Bgs.Trace1970FejerPrefixCorrectionFinite.triangularLeRaw' depends on axioms: [propext, Quot.sound]
+'Bgs.Trace1970FejerPrefixCorrectionFinite.triangularFilterLe' depends on axioms: [propext, Quot.sound]
+'Bgs.Trace1970FejerPrefixCorrectionFinite.shiftedHalfBlockBound' depends on axioms: [propext, Quot.sound]
+'Bgs.Trace1970FejerPrefixCorrectionFinite.lateSpikeControl' does not depend on any axioms
+
+
+Scope: narrow finite kernel, not continuous or native prefix/Abel analytic theorem.

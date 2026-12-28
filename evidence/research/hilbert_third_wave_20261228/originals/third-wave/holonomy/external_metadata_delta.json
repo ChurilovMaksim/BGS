@@ -1,0 +1,150 @@
+{
+  "schema": "bgs-scoped-source-delta-for-integration-v1",
+  "checked_on": "2026-12-28",
+  "new_dependencies": [
+    {
+      "id": "EXT-LEDRAPPIER-YOUNG-1985-DIMENSION",
+      "authors": [
+        "François Ledrappier",
+        "Lai-Sang Young"
+      ],
+      "title": "The metric entropy of diffeomorphisms. Part II. Relations between entropy, exponents and dimension",
+      "identifier": "DOI:10.2307/1971329; Annals of Mathematics 122(3) (1985), 540–574",
+      "pinned_version": "Author-hosted scan of the published 1985 journal article, 36-page PDF including bibliographic cover.",
+      "locator": "§7.4, Theorem C' (printed pp.544–545, PDF pages 6–7); Corollary E' and inverse-time exponent identification (printed pp.545–546, PDF pages 7–8).",
+      "dependency_role": "Entropy–unstable/stable pointwise dimension identity for ergodic hyperbolic measures with a single distinct exponent per sign.",
+      "mapping": "For a C² compact-manifold diffeomorphism and an ergodic invariant probability with only distinct Lyapunov exponents +b and -b, Theorem C' yields h=b d^u; applying it to the inverse with h unchanged gives h=b d^s. For the native linear product b=log(3+2√2); for the physical analytic product b=χ follows on a full joining-measure set from each area marginal and the block diagonal derivative. Together with EXT-BARREIRA-PESIN-SCHMELING-1999 this gives the exact pointwise dimension 2h/b. For the mixing convolution take the smooth linear cat, b=H. No regularity of h, full support dimension, collision-dimension equality, or quantum spectral implication is imported.",
+      "project_sources": [
+        "mathematics/fixed-map/native_diffuse_joining_exact_dimensions.md",
+        "mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md",
+        "mathematics/fixed-map/native_literal_entropy_dimension_deficit.md",
+        "mathematics/fixed-map/native_strict_Shannon_collision_gap_and_typical_aperture_rank.md"
+      ],
+      "checked_on": "2026-12-28",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_hilbert_third_wave.json#EXT-LEDRAPPIER-YOUNG-1985-DIMENSION",
+      "source_url": "https://math.nyu.edu/~lsy/papers/metric-entropy-part2.pdf"
+    },
+    {
+      "id": "EXT-BARREIRA-PESIN-SCHMELING-1999",
+      "authors": [
+        "Luis Barreira",
+        "Yakov Pesin",
+        "Jörg Schmeling"
+      ],
+      "title": "Dimension and product structure of hyperbolic measures",
+      "identifier": "DOI:10.2307/121072; Annals of Mathematics 149(3) (1999), 755–783",
+      "pinned_version": "Author-hosted scan of the published 1999 journal article, 30-page PDF including bibliographic cover.",
+      "locator": "§3 Main Theorem, hypotheses (printed p.761, PDF page 8), part 2 exact dimensionality and d=d^s+d^u (printed p.762, PDF page 9).",
+      "dependency_role": "Exact dimensionality and stable-plus-unstable pointwise dimension for compactly supported hyperbolic ergodic invariant measures.",
+      "mapping": "Apply the Main Theorem part 2 to the ergodic canonical additive relative-product joining on the smooth compact linear product torus, and to its physical pushback on the smooth compact actual kicked-cat product. The previously established relative weak mixing supplies ergodicity; every physical coordinate has area marginal and hence the block diagonal product derivative has exponents ±χ on a full joining-measure set. The same applies componentwise to any ergodic admissible joined law and to the mixing convolution on the linear cat. Combine with Ledrappier–Young Theorem C' for d=2h/b. The exact dimension is of the measure, not of its full support or collision probability; the separate typical-aperture rank only uses almost-everywhere local mass after trimming.",
+      "project_sources": [
+        "mathematics/fixed-map/native_diffuse_joining_exact_dimensions.md",
+        "mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md",
+        "mathematics/fixed-map/native_literal_entropy_dimension_deficit.md",
+        "mathematics/fixed-map/native_strict_Shannon_collision_gap_and_typical_aperture_rank.md"
+      ],
+      "checked_on": "2026-12-28",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261228_hilbert_third_wave.json#EXT-BARREIRA-PESIN-SCHMELING-1999",
+      "source_url": "https://yakovpesin.com/papers/BPS-Annals.pdf"
+    }
+  ],
+  "audit_records": [
+    {
+      "id": "EXT-LEDRAPPIER-YOUNG-1985-DIMENSION",
+      "checked_on": "2026-12-28",
+      "accepted_registry_fields": {
+        "title": "The metric entropy of diffeomorphisms. Part II. Relations between entropy, exponents and dimension",
+        "authors": [
+          "François Ledrappier",
+          "Lai-Sang Young"
+        ],
+        "identifier": "DOI:10.2307/1971329; Annals of Mathematics 122(3) (1985), 540–574",
+        "pinned_version": "Author-hosted scan of the published 1985 journal article, 36-page PDF including bibliographic cover.",
+        "locator": "§7.4, Theorem C' (printed pp.544–545, PDF pages 6–7); Corollary E' and inverse-time exponent identification (printed pp.545–546, PDF pages 7–8).",
+        "dependency_role": "Entropy–unstable/stable pointwise dimension identity for ergodic hyperbolic measures with a single distinct exponent per sign.",
+        "mapping": "For a C² compact-manifold diffeomorphism and an ergodic invariant probability with only distinct Lyapunov exponents +b and -b, Theorem C' yields h=b d^u; applying it to the inverse with h unchanged gives h=b d^s. For the native linear product b=log(3+2√2); for the physical analytic product b=χ follows on a full joining-measure set from each area marginal and the block diagonal derivative. Together with EXT-BARREIRA-PESIN-SCHMELING-1999 this gives the exact pointwise dimension 2h/b. For the mixing convolution take the smooth linear cat, b=H. No regularity of h, full support dimension, collision-dimension equality, or quantum spectral implication is imported.",
+        "project_sources": [
+          "mathematics/fixed-map/native_diffuse_joining_exact_dimensions.md",
+          "mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md",
+          "mathematics/fixed-map/native_literal_entropy_dimension_deficit.md",
+          "mathematics/fixed-map/native_strict_Shannon_collision_gap_and_typical_aperture_rank.md"
+        ],
+        "additional_uses": null
+      },
+      "identity_status": "verified",
+      "field_coverage": {
+        "title": "verified publisher and author PDF",
+        "authors": "verified publisher and printed attribution",
+        "identifier": "verified exact publisher DOI",
+        "version_date": "verified published volume and year",
+        "theorem_locator": "verified author-hosted PDF, cited printed pages and one-based PDF pages"
+      },
+      "source_observations": {
+        "primary_pdf": "https://math.nyu.edu/~lsy/papers/metric-entropy-part2.pdf",
+        "publisher_url": "https://annals.math.princeton.edu/1985/122-3/p03",
+        "doi": "10.2307/1971329",
+        "byte_count": 2068172,
+        "page_count": 36,
+        "sha256": "36c923219bf87caeb7e98a480721548ac3b1c93f3c0d853ed5e25d36028e8f8a",
+        "observation_method": "Opened publisher primary metadata and primary theorem PDF in browser; downloaded exact author-hosted PDF bytes, measured size/pages, extracted cited pages with pdftotext and recorded SHA256. PDF retained only in scratch, not copied into repository.",
+        "locator": "§7.4, Theorem C' (printed pp.544–545, PDF pages 6–7); Corollary E' and inverse-time exponent identification (printed pp.545–546, PDF pages 7–8)."
+      },
+      "application_status": "verified_application_scoped",
+      "application_review": "For a C² compact-manifold diffeomorphism and an ergodic invariant probability with only distinct Lyapunov exponents +b and -b, Theorem C' yields h=b d^u; applying it to the inverse with h unchanged gives h=b d^s. For the native linear product b=log(3+2√2); for the physical analytic product b=χ follows on a full joining-measure set from each area marginal and the block diagonal derivative. Together with EXT-BARREIRA-PESIN-SCHMELING-1999 this gives the exact pointwise dimension 2h/b. For the mixing convolution take the smooth linear cat, b=H. No regularity of h, full support dimension, collision-dimension equality, or quantum spectral implication is imported.",
+      "direct_claim_dependencies": [
+        "BGS-TRACE-1889"
+      ],
+      "transitive_claim_dependencies": []
+    },
+    {
+      "id": "EXT-BARREIRA-PESIN-SCHMELING-1999",
+      "checked_on": "2026-12-28",
+      "accepted_registry_fields": {
+        "title": "Dimension and product structure of hyperbolic measures",
+        "authors": [
+          "Luis Barreira",
+          "Yakov Pesin",
+          "Jörg Schmeling"
+        ],
+        "identifier": "DOI:10.2307/121072; Annals of Mathematics 149(3) (1999), 755–783",
+        "pinned_version": "Author-hosted scan of the published 1999 journal article, 30-page PDF including bibliographic cover.",
+        "locator": "§3 Main Theorem, hypotheses (printed p.761, PDF page 8), part 2 exact dimensionality and d=d^s+d^u (printed p.762, PDF page 9).",
+        "dependency_role": "Exact dimensionality and stable-plus-unstable pointwise dimension for compactly supported hyperbolic ergodic invariant measures.",
+        "mapping": "Apply the Main Theorem part 2 to the ergodic canonical additive relative-product joining on the smooth compact linear product torus, and to its physical pushback on the smooth compact actual kicked-cat product. The previously established relative weak mixing supplies ergodicity; every physical coordinate has area marginal and hence the block diagonal product derivative has exponents ±χ on a full joining-measure set. The same applies componentwise to any ergodic admissible joined law and to the mixing convolution on the linear cat. Combine with Ledrappier–Young Theorem C' for d=2h/b. The exact dimension is of the measure, not of its full support or collision probability; the separate typical-aperture rank only uses almost-everywhere local mass after trimming.",
+        "project_sources": [
+          "mathematics/fixed-map/native_diffuse_joining_exact_dimensions.md",
+          "mathematics/fixed-map/native_relative_K_and_entropy_maximal_joining.md",
+          "mathematics/fixed-map/native_literal_entropy_dimension_deficit.md",
+          "mathematics/fixed-map/native_strict_Shannon_collision_gap_and_typical_aperture_rank.md"
+        ],
+        "additional_uses": null
+      },
+      "identity_status": "verified",
+      "field_coverage": {
+        "title": "verified publisher and author PDF",
+        "authors": "verified publisher and printed attribution",
+        "identifier": "verified exact publisher DOI",
+        "version_date": "verified published volume and year",
+        "theorem_locator": "verified author-hosted PDF, cited printed pages and one-based PDF pages"
+      },
+      "source_observations": {
+        "primary_pdf": "https://yakovpesin.com/papers/BPS-Annals.pdf",
+        "publisher_url": "https://annals.math.princeton.edu/articles/12460",
+        "doi": "10.2307/121072",
+        "byte_count": 2875367,
+        "page_count": 30,
+        "sha256": "b05d5203d7482e8d10e31311d3dbffbb46ebb7f590e09c364128aa18a91b6fcc",
+        "observation_method": "Opened publisher primary metadata and primary theorem PDF in browser; downloaded exact author-hosted PDF bytes, measured size/pages, extracted cited pages with pdftotext and recorded SHA256. PDF retained only in scratch, not copied into repository.",
+        "locator": "§3 Main Theorem, hypotheses (printed p.761, PDF page 8), part 2 exact dimensionality and d=d^s+d^u (printed p.762, PDF page 9)."
+      },
+      "application_status": "verified_application_scoped",
+      "application_review": "Apply the Main Theorem part 2 to the ergodic canonical additive relative-product joining on the smooth compact linear product torus, and to its physical pushback on the smooth compact actual kicked-cat product. The previously established relative weak mixing supplies ergodicity; every physical coordinate has area marginal and hence the block diagonal product derivative has exponents ±χ on a full joining-measure set. The same applies componentwise to any ergodic admissible joined law and to the mixing convolution on the linear cat. Combine with Ledrappier–Young Theorem C' for d=2h/b. The exact dimension is of the measure, not of its full support or collision probability; the separate typical-aperture rank only uses almost-everywhere local mass after trimming.",
+      "direct_claim_dependencies": [
+        "BGS-TRACE-1889"
+      ],
+      "transitive_claim_dependencies": []
+    }
+  ],
+  "carry_forward": [],
+  "scope": "Append dependencies and audit records to third-wave full metadata, updating project_sources (remove any companion not integrated) and direct/transitive claim dependency lists to match exact final integration IDs; 1889 is presumed for the exact dimension/relative-K group, and the rank companion may receive its own ID. No PDF redistribution. The two entries do not exist at main bad505d."
+}

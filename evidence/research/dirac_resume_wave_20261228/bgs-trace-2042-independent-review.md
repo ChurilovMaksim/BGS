@@ -1,0 +1,5 @@
+# BGS-TRACE-2042 scoped independent mathematical review
+
+Root independent analytic review exact 68b684887e04c98a5988d896b6a117d6da39cdead48cfff5b562ab2398fc4efd: TRACE632 norm cutoff, normalized Gram Gaussian comparison, uniform moments and covariance via independent raw blocks, summability on 41^n, analytic tightness and zero divisor transfer. Primary Zyczkowski–Sommers arXiv:chao-dyn/9910032v3 §V equations 16–17 inspected, kernel norm and mean checked. Rouché pole obstruction true for simple split and arbitrary prescribed passive arrays under literal pulse fixed moments. Companion uses C4 and TRACE651 L1 in exact split; check enhanced exponent positive and strictly larger radius, no sharpness revised. 162 exact centered fourth moments, 150 covariance/pseudo-clock identities, 26 pressure regimes, 54 true compressions, 16 kernel and 12 mean quadratures, circle-mesh margin through 41^4. Lean kernels finite.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.

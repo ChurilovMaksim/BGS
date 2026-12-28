@@ -23,6 +23,29 @@ from wave2_integration_audit import check_external_epoch, check_prior_claims, re
 
 
 class ExternalEpochPreservation(unittest.TestCase):
+    def test_only_reviewed_tikhomirov_extension_is_admitted(self):
+        identifier='EXT-TIKHOMIROV-2018-COVARIANCE'
+        epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
+        ex=epoch['external_dependency_extension']
+        self.assertEqual(ex['added_ids'].count(identifier),1)
+        self.assertIn('record/audits/external_tikhomirov_covariance_20261228.md',ex['source_reviews'])
+        self.assertTrue((ROOT/'record/audits/external_tikhomirov_covariance_20261228.md').is_file())
+        # A self-declared alias cannot join the fixed set, even if both the epoch
+        # and live source catalogue are changed together in an isolated fixture.
+        with tempfile.TemporaryDirectory() as temporary:
+            root=Path(temporary);other,registry,_=self.fixture(root)
+            al='EXT-MUTATED-COVARIANCE-ID'
+            for row in registry['dependencies']:
+                if row['id']==identifier:
+                    row['id']=al
+            self.save(root,registry)
+            with self.assertRaisesRegex(RuntimeError,'duplicate or undeclared external dependency'):
+                check_external_epoch(root,other)
+            target=other['external_dependency_extension']['added_ids']
+            target[target.index(identifier)]=al
+            with self.assertRaisesRegex(RuntimeError,'external extension requires explicit epoch review'):
+                check_external_epoch(root,other)
+
     def fixture(self,root):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
         relative=epoch['external_dependency_extension']['historical_registry']
@@ -80,7 +103,7 @@ class ExternalEpochPreservation(unittest.TestCase):
 
     def test_current_epoch_preserves_39_contracts(self):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
-        self.assertEqual(check_external_epoch(ROOT,epoch),(39,94))
+        self.assertEqual(check_external_epoch(ROOT,epoch),(39,102))
 
     def test_exact_dr_operator_extension_rejects_all_unreviewed_mutations(self):
         epoch=json.loads((ROOT/'record/claim_integration_epochs.json').read_text())
@@ -168,7 +191,7 @@ class ExternalEpochPreservation(unittest.TestCase):
                  for path in sealed['project_sources']]
             self.save_store(root,[self.amendment(sealed,'project_sources',new)])
             self.save(root,self.relocated_registry(registry,'project_sources',new))
-            self.assertEqual(check_external_epoch(root,epoch),(39,94))
+            self.assertEqual(check_external_epoch(root,epoch),(39,102))
 
     def test_tampered_amended_value_rejected(self):
         with tempfile.TemporaryDirectory() as temporary:

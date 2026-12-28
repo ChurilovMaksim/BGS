@@ -1,0 +1,91 @@
+{
+  "schema": "bgs-scoped-source-delta-for-integration-v1",
+  "checked_on": "2026-12-27",
+  "new_dependencies": [
+    {
+      "id": "EXT-BOWEN-1975-GIBBS-ANOSOV",
+      "authors": [
+        "Rufus Bowen"
+      ],
+      "title": "Equilibrium States and the Ergodic Theory of Anosov Diffeomorphisms",
+      "identifier": "DOI:10.1007/BFb0081279 (first edition); DOI:10.1007/978-3-540-77695-6 (corrected 2008 edition)",
+      "pinned_version": "Lecture Notes in Mathematics, vol. 470, Springer-Verlag, 1975, first edition. Publisher 2008 edition is retyped/corrected by Jean-René Chazottes, foreword by David Ruelle; used only to corroborate chapter locations.",
+      "locator": "First edition, chapter 'Gibbs measures', pp. 4–44 (publisher chapter DOI 10.1007/BFb0081281). Corresponding corrected-edition chapter locations verified in publisher contents: ch. 1 'Gibbs Measures', pp. 3–27; ch. 3 'Axiom a Diffeomorphisms', pp. 45–59; ch. 4 'Ergodic Theory of Axiom a Diffeomorphisms', pp. 61–73. Exact original printed theorem/page text unavailable behind publisher subscription wall during this check; no unverified exact theorem-number claim.",
+      "dependency_role": "Primary standard reference for pre-existing finite Markov coding, Hölder Gibbs estimates and equilibrium framework. The bounded-to-one coding is already a registered input EXT-BOWEN-1970, and fixed Hölder Gibbs/relative mixing already used in TRACE1296 and the local Gibbs shadow packing companion; no new longest-match theorem imported.",
+      "mapping": "Apply the established finite mixing Markov code to the native linear toral automorphism and the fixed normalized Hölder potential −ψ and doubled potential −2ψ. Exact positive Gibbs cylinder weights, relative separated-block mixing and pressure transfer are the standard inherited inputs; the periodic-prefix bridge, exact carry-free upper/lower comparisons, distinct-primitive rare-event deletion, pair second moment and conditional-phase Fourier argument are proved within TRACE1888. No assumption of independent phases or any universal eigenvalue process.",
+      "project_sources": [
+        "mathematics/fixed-map/native_conditional_phase_and_sharp_shadow_front.md"
+      ],
+      "checked_on": "2026-12-27",
+      "source_url": "https://link.springer.com/book/10.1007/BFb0081279",
+      "metadata_audit": "evidence/source_metadata/registry_metadata_20261227_trace1888.json#EXT-BOWEN-1975-GIBBS-ANOSOV"
+    }
+  ],
+  "audit_records": [
+    {
+      "id": "EXT-BOWEN-1975-GIBBS-ANOSOV",
+      "checked_on": "2026-12-27",
+      "accepted_registry_fields": {
+        "title": "Equilibrium States and the Ergodic Theory of Anosov Diffeomorphisms",
+        "authors": [
+          "Rufus Bowen"
+        ],
+        "identifier": "DOI:10.1007/BFb0081279 (first edition); DOI:10.1007/978-3-540-77695-6 (corrected 2008 edition)",
+        "pinned_version": "Lecture Notes in Mathematics, vol. 470, Springer-Verlag, 1975, first edition. Publisher 2008 edition is retyped/corrected by Jean-René Chazottes, foreword by David Ruelle; used only to corroborate chapter locations.",
+        "locator": "First edition, chapter 'Gibbs measures', pp. 4–44 (publisher chapter DOI 10.1007/BFb0081281). Corresponding corrected-edition chapter locations verified in publisher contents: ch. 1 'Gibbs Measures', pp. 3–27; ch. 3 'Axiom a Diffeomorphisms', pp. 45–59; ch. 4 'Ergodic Theory of Axiom a Diffeomorphisms', pp. 61–73. Exact original printed theorem/page text unavailable behind publisher subscription wall during this check; no unverified exact theorem-number claim.",
+        "dependency_role": "Primary standard reference for pre-existing finite Markov coding, Hölder Gibbs estimates and equilibrium framework. The bounded-to-one coding is already a registered input EXT-BOWEN-1970, and fixed Hölder Gibbs/relative mixing already used in TRACE1296 and the local Gibbs shadow packing companion; no new longest-match theorem imported.",
+        "mapping": "Apply the established finite mixing Markov code to the native linear toral automorphism and the fixed normalized Hölder potential −ψ and doubled potential −2ψ. Exact positive Gibbs cylinder weights, relative separated-block mixing and pressure transfer are the standard inherited inputs; the periodic-prefix bridge, exact carry-free upper/lower comparisons, distinct-primitive rare-event deletion, pair second moment and conditional-phase Fourier argument are proved within TRACE1888. No assumption of independent phases or any universal eigenvalue process.",
+        "project_sources": [
+          "mathematics/fixed-map/native_conditional_phase_and_sharp_shadow_front.md"
+        ],
+        "additional_uses": null
+      },
+      "identity_status": "verified_bibliographic_identity_partial_primary_text_access",
+      "field_coverage": {
+        "title": "verified official first-edition Springer page",
+        "authors": "verified first-edition author attribution; second-edition editor/preface designations on official chapter page",
+        "identifier": "verified both publisher DOI pages",
+        "version_date": "1975 first edition and corrected 2008 edition confirmed",
+        "theorem_locator": "chapter-level ranges and first-edition Gibbs chapter DOI verified; exact theorem text not independently reached behind paywall; inherited Gibbs/coding input checked in project proofs, not a newly reviewed theorem import"
+      },
+      "source_observations": {
+        "primary_book": "https://link.springer.com/book/10.1007/BFb0081279",
+        "publisher_gibbs_chapter": "https://link.springer.com/chapter/10.1007/BFb0081281",
+        "corrected_edition": "https://link.springer.com/book/10.1007/978-3-540-77695-6",
+        "corrected_gibbs_chapter": "https://link.springer.com/chapter/10.1007/978-3-540-77695-6_1",
+        "observation_method": "Publisher book and chapter metadata inspected; subscription full book unavailable. No claim of downloaded/hashed full book or firsthand original theorem-number verification."
+      },
+      "dependency_scope": "Apply the established finite mixing Markov code to the native linear toral automorphism and the fixed normalized Hölder potential −ψ and doubled potential −2ψ. Exact positive Gibbs cylinder weights, relative separated-block mixing and pressure transfer are the standard inherited inputs; the periodic-prefix bridge, exact carry-free upper/lower comparisons, distinct-primitive rare-event deletion, pair second moment and conditional-phase Fourier argument are proved within TRACE1888. No assumption of independent phases or any universal eigenvalue process.",
+      "direct_claim_dependencies": [
+        "BGS-TRACE-1888"
+      ],
+      "transitive_claim_dependencies": []
+    }
+  ],
+  "carry_forward": {
+    "ids": [
+      "EXT-BOWEN-1970"
+    ],
+    "mappings": [
+      "Uniform finite-to-one symbolic coding already registered; use only this standard finite Markov code in the actual linear toral model. Main relative Gibbs mixing proof input is existing TRACE1296, and the geometric Bowen balls are already used in the independently audited local Gibbs companion; no separate new phase-process theorem imported."
+    ],
+    "source_cache": "See registry EXT-BOWEN-1970 (partial precise original theorem metadata)."
+  },
+  "contextual_sources": [
+    {
+      "title": "On the shortest distance between orbits and the longest common substring problem",
+      "authors": [
+        "Vanessa Barros",
+        "Lingmin Liao",
+        "Jérôme Rousseau"
+      ],
+      "identifier": "arXiv:1808.00078v2; DOI:10.1016/j.aim.2019.01.001",
+      "pinned_version": "Author arXiv v2, 28 December 2018, 23-page PDF; published Advances in Mathematics 344 (2019), 311–339.",
+      "locator": "Theorem 7, printed p.6 / PDF zero-based page 5: symbolic longest common substring limit 2/H₂ under stated mixing hypotheses. Directly inspected author PDF. arXiv version history and published journal metadata verified.",
+      "source_url": "https://arxiv.org/abs/1808.00078v2",
+      "primary_pdf": "https://arxiv.org/pdf/1808.00078v2",
+      "role": "Contextual prior work only; NOT a direct logical or registry claim dependency. TRACE1888 proves its needed separated-block second moment, transfer to literal periodic W6 geometry, rare-event conditioning, and phase estimates internally. No BLR theorem is invoked in its proofs."
+    }
+  ],
+  "scope": "Proposed metadata delta for candidate TRACE1888; integrator maps prospective source path and audit. Bowen is an inherited standard input with newly verified bibliographic/chapter metadata, not a new unexamined theorem. BLR is strictly contextual. No publication priority claimed."
+}

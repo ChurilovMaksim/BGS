@@ -1,0 +1,12 @@
+PASS: 9408 exact native-support lag uniqueness checks; 532 finite Cayley-cut/congruence/weighted-bin controls incl actual N=41; 521 total observed cut-neighborhood count defects; 324 exact half-open scalar endpoints; 12 scale identities; max Cayley residual 1.83e-14.
+Finite tests only, independent weak-law analytic theorem; no moment or literal fixed-coupling claim.
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/twentyfirst-wave/spectral/check_native_bare_summed_cayley_cut_weak_cluster_stability.py", line 2, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+PASS optimized guard -O rejects
+Traceback (most recent call last):
+  File "/workspace/shared/hilbert/twentyfirst-wave/spectral/check_native_bare_summed_cayley_cut_weak_cluster_stability.py", line 2, in <module>
+    raise RuntimeError('Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.')
+RuntimeError: Verification requires assertions; run Python without -O/-OO or PYTHONOPTIMIZE.
+PASS optimized guard -OO rejects

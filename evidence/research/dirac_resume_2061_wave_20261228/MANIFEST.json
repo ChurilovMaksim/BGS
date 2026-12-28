@@ -1,0 +1,71 @@
+{
+  "schema": "bgs-dirac-scoped-packet-v1",
+  "base_commit": "ffe750ea45f3621fabc4cb3af6bef314fde43698",
+  "date": "2026-12-28",
+  "claim_ids": [
+    "BGS-TRACE-2061"
+  ],
+  "scope": "New mathematical notes + scoped independent analytic/finite kernel checks, full BGS and full integrated CI separately",
+  "files": [
+    {
+      "path": "computations/verification/verify_2061_independent_arithmetic.py",
+      "sha256": "e3e9afa3738acc8a6bf33c27cff403e2c15059a21d294250f59b48fde679c204"
+    },
+    {
+      "path": "computations/verification/verify_native_coupled_autocorrelation_superplanck.py",
+      "sha256": "04b5feac5227c868d5f4f8c07ada94401663e58624e531931d965acbac82da15"
+    },
+    {
+      "path": "computations/verification/verify_native_microscopic_completions.py",
+      "sha256": "c607a5ca0d832842f08af6d1c42224d9e318e609d1ad35e4e569f67ddf2fe464"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2061_wave_20261228/README.md",
+      "sha256": "682d668765cc6c759d9daa165c8521019092ccb31c8c4491b3f95a5c340b16c2"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-NativeMicroscopicCompletionsFinite-lean-replay.txt",
+      "sha256": "1bc496811951f2e386190ed95ceee584235b3f89781e52c102158d164fea4fdd"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-independent-review.md",
+      "sha256": "55d726ac4928969c134a5751bb9e9903a903205965581372bca6d7a2852448f3"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-lean-replay.txt",
+      "sha256": "c2d11333a9ad35bb3482f1f4d972e505491f4b2aeb85fafe14ea7857a7439de6"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-python-replay.txt",
+      "sha256": "fe86bec2e72e2ab59f14642266dd59c3098e295c9cb1a342eccd9aba04df72f9"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-verify_2061_independent_arithmetic-replay.txt",
+      "sha256": "1067e1f326a0b6a73c27a88766a2372024df1eeb6a2b2793517d96bac1078d2a"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2061_wave_20261228/bgs-trace-2061-verify_native_microscopic_completions-replay.txt",
+      "sha256": "ed27674e387b5553164ec38506c6c01d0e03c9847f157868f3beaf3edba5457b"
+    },
+    {
+      "path": "evidence/research/dirac_resume_2061_wave_20261228/metadata_reconciliation.md",
+      "sha256": "d377061846f161affd8a38c6a80c8372e993712c69a270f884b8e28e0b3703ce"
+    },
+    {
+      "path": "formalization/Bgs/NativeCoupledAutocorrelationSuperplanckFinite.lean",
+      "sha256": "276b492ddeac5d58f694bf76b25b45280037e7b93d015987aa11b674cfe14569"
+    },
+    {
+      "path": "formalization/Bgs/NativeMicroscopicCompletionsFinite.lean",
+      "sha256": "d06ad5c9375087ab377f8d5b15b4beae9a92856a823dc1a88ab411fb2403dfb5"
+    },
+    {
+      "path": "mathematics/fixed-map/native_coupled_autocorrelation_superplanck_obstruction.md",
+      "sha256": "6189a8cec4455bb3abff50c6d484f66bc35a5c52428c5416e8333950b96ee644"
+    },
+    {
+      "path": "mathematics/fixed-map/native_microscopic_operator_completions_exact_prefix_and_distinct_canonical.md",
+      "sha256": "c1d0c30876d2859a87f31cfdda5db859618044565278caa91e5b254b0de5a502"
+    }
+  ]
+}
