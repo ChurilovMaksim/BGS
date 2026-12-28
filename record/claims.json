@@ -59702,6 +59702,186 @@
         "manuscript/unified_sections/fixed_map_frontier.tex"
       ],
       "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2028",
+      "title": "Actual nonperturbative Cayley pencil: two-sided marked resolvents, density-one eigenvector law and causal shrinking-coupling bridge",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_fixed_cayley_marked_resolvents_and_pencil_ergodicity.md",
+      "dependencies": [
+        "BGS-TRACE-993",
+        "BGS-TRACE-1994",
+        "BGS-TRACE-106",
+        "BGS-TRACE-2024"
+      ],
+      "dependency_scope": "Exact native Cayley pencil and bare/kick fixed-word free law, ordinary physical kick marginal law and new jet phase diagram; oriented Schur expansions and free/ordered lamp contraction. Finite pole clipping/low-rank resolvent estimates and marked integration derive eigenvector result.",
+      "evidence": [
+        "evidence/research/dirac_sixth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2028-independent-review.md",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2028-python-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2028-lean-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2028-cayley_pencil_independent_countercheck-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2028-cayley_causal_word_audit-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_cayley_marked_resolvents.py",
+        "computations/verification/cayley_pencil_independent_countercheck.py",
+        "computations/verification/cayley_causal_word_audit.py"
+      ],
+      "boundary": "At literal fixed coupling, uniform moving-cut marked one/two Cayley resolvent limits give explicit Cauchy and ladder formula, opposing sign-subspace overlaps both 1/8, half-rank obstruction and density-one Hermitian pencil eigenvector Lorentzian profile uniformly with stated macro cut scope. Ordered causal legs preserve same pencil laws for all shrinking t with N|t| divergent even when unrestricted word law is nonfree. No unmarked microscopic eigenangle law, fixed-pin signed form factor or near-bare rank transfer inferred.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeCayleyMarkedResolventFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_causal_cayley_bridge_across_coupling_jets.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2029",
+      "title": "Complete exact finite odd-alphabet two-observer classification: unique seven-letter imprimitivity and cyclotomic three-letter separation",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_seven_letter_exact_imprimitivity.md",
+      "dependencies": [
+        "BGS-FM-001",
+        "BGS-FM-005",
+        "BGS-TRACE-2023"
+      ],
+      "dependency_scope": "Actual raw Jacobi kick zero-bond identity, two-observer first-jet/rank-specialization theorem. Explicit block permuting action at K=7, Lie double-bracket character separation at K=5,9, cyclotomic F2 primitive-root edge Vandermonde at K=3.",
+      "evidence": [
+        "evidence/research/dirac_sixth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-independent-review.md",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-python-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-lean-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-NativeSmallAlphabetCyclotomicFinite-lean-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-verify_native_five_nine_two_observer-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-verify_native_three_letter_cyclotomic_density-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2029-verify_small_alphabets_independent_numeric-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_seven_letter_obstruction.py",
+        "computations/verification/verify_native_five_nine_two_observer.py",
+        "computations/verification/verify_native_three_letter_cyclotomic_density.py",
+        "computations/verification/verify_small_alphabets_independent_numeric.py"
+      ],
+      "boundary": "Complete two-observer classification for every nontrivial odd K dividing odd N at every nonzero real algebraic kick: dense SU(N) iff K is not 7. At K=7 every real kick is imprimitive, explicit affine survivor families 7^(r-1) and 7^(r-1)-1 in balanced degree r, fixed-r=2 squared distance at least 3/28. K=1 trivial. This concerns two chronological observations, not three or dimension-uniform gap, no BGS implication.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeSevenLetterImprimitivityFinite.lean",
+        "formalization/Bgs/NativeSmallAlphabetCyclotomicFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": [
+        "mathematics/fixed-map/native_five_nine_two_observer_density.md",
+        "mathematics/fixed-map/native_three_letter_cyclotomic_density.md"
+      ]
+    },
+    {
+      "id": "BGS-TRACE-2030",
+      "title": "Sub-Heisenberg block data give a global factorial-crowding or all-spectrum recovery alternative",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_block_global_factorial_crowding_alternative.md",
+      "dependencies": [
+        "BGS-TRACE-2026",
+        "BGS-TRACE-2011",
+        "BGS-TRACE-002"
+      ],
+      "dependency_scope": "Previous fixed-degree actual pulse and block filter/near-isometry; Fejer flag, Holder cell lower bound, falling factorial, quantile fence, explicit regular test and exact finite Haar comparator. No assumed microscopic bound.",
+      "evidence": [
+        "evidence/research/dirac_sixth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2030-independent-review.md",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2030-python-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2030-lean-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2030-verify_global_alternative_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_block_global_factorial_alternative.py",
+        "computations/verification/verify_global_alternative_independent.py"
+      ],
+      "boundary": "On 41^n one frozen short pulse and any sub-Heisenberg r,M with alpha+beta>1, eventual good-probe event: computable crowding flag either gives polynomial actual divergence of one fixed admissible positive factorial statistic (refuting all-order signed criterion on tower) or reconstructs every label to arbitrary inverse polynomial error, transferring finite canonical/Abel/factorial tests. Third-order choice has subquadratic cross-data, existential subpower clock schedule, near-linear fixed higher-order data option. Equivalent criterion on tower only, not all-odd sufficiency. No actual branch outcome evaluated.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeBlockGlobalFactorialAlternativeFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2031",
+      "title": "True prepared open compression carries the entire anomalous pair energy: fixed apertures and Poisson depth doubling",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_prepared_opening_energy_calibration.md",
+      "dependencies": [
+        "BGS-TRACE-2025",
+        "BGS-TRACE-981",
+        "BGS-TRACE-1004"
+      ],
+      "dependency_scope": "Marked Herglotz transport and rank difference UI from TRACE2025, exact canonical Fourier filter, Haar truncated unitary disk law (Zyczkowski–Sommers §V (16)–(17)) already used in TRACE981. Boundary phase projections and mask Fubini derive actual open difference.",
+      "evidence": [
+        "evidence/research/dirac_sixth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2031-independent-review.md",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2031-python-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2031-lean-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2031-verify_opening_independent_numeric-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_prepared_opening_energy_calibration.py",
+        "computations/verification/verify_opening_independent_numeric.py"
+      ],
+      "boundary": "Under weak Sine2 alone at actual pin, one frozen prepared basis and any prescribed finite aperture subsets J,K yield complex crossed open-band scalar minus original V tending to c_|J union K| minus 8/3, even if individual energies diverge. Actual Poisson prepared-basis mask averages have same additive excess and depth-doubling difference o(1) locally uniformly in depth. Ordered fixed-depth limit only; no bare unprepared coordinate, growing-rank uniform or unconditional BGS claim.",
+      "state": "proved",
+      "external_dependencies": [
+        "EXT-ZS-2000"
+      ],
+      "formalization": [
+        "formalization/Bgs/PreparedOpeningEnergyFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
+    },
+    {
+      "id": "BGS-TRACE-2032",
+      "title": "Strong operator norm and spectral limits on every noncritical amenable coupling jet window",
+      "ledger_status": "PROVED SCOPED ANALYTIC RESULT WITH INDEPENDENT REVIEW",
+      "source": "mathematics/fixed-map/native_amenable_jet_strong_norm_limit.md",
+      "dependencies": [
+        "BGS-TRACE-2024",
+        "BGS-FM-029"
+      ],
+      "dependency_scope": "Exact norm-small kernel words and regular trace from coupling jet hierarchy; elementary finite Folner transference for nilpotent-by-cyclic group, faithful regular trace lower bound. Literal fixed strong-freeness obstruction cited context.",
+      "evidence": [
+        "evidence/research/dirac_sixth_wave_20261228/MANIFEST.json",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2032-independent-review.md",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2032-python-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2032-lean-replay.txt",
+        "evidence/research/dirac_sixth_wave_20261228/bgs-trace-2032-verify_amenable_jet_strong_independent-replay.txt"
+      ],
+      "verifiers": [
+        "computations/verification/verify_native_amenable_jet_strong_limit.py",
+        "computations/verification/verify_amenable_jet_strong_independent.py"
+      ],
+      "boundary": "All fixed matrix-amplified noncommutative polynomials converge in norm to reduced C-star algebra of amenable noncritical jet quotient; selfadjoint spectra Hausdorff with no outliers, including lamplighter window. Subpower shrinking but free tracial word regime explicitly not strong: each fixed top L eigenvalue tends 1 above free bulk sqrt(3)/2. No critical scale claim or microscopic fixed-strength BGS.",
+      "state": "proved",
+      "external_dependencies": [],
+      "formalization": [
+        "formalization/Bgs/NativeAmenableJetStrongFinite.lean"
+      ],
+      "manuscript": [
+        "manuscript/unified_sections/fixed_map_frontier.tex"
+      ],
+      "proof_dependencies": []
     }
   ],
   "registry_scope": "Core load-bearing claims, theorem bridges and open programme obligations. This registry controls registered statuses; record/claim_ledger.md explains dated changes and may describe additional scoped results without a stable core ID. See SOURCE_OF_TRUTH.md."

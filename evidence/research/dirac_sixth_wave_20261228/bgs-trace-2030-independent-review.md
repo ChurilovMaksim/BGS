@@ -1,0 +1,5 @@
+# BGS-TRACE-2030 scoped independent mathematical review
+
+Independent exact final SHA 78ad94fda2a31a7a14be678a7f02a72e0970abfd226e292b05a140c13f699142 PASS. Verified flag noise, positive Fejer envelope and direct Holder weighted cell count, falling-factorial lower, admissible fixed b against exact finite Haar; no false flag if all-order criterion holds on tower. Quantile/circular cut and global deficit, ties/multiplicities, strict mass/noise/Rayleigh margins, stability of V/Abel/all fixed tests. 2576 exact CDF/cut/half-quantile adverse tied/wrapped cases, 20 actual compressed-Fejer fixtures uniform vs coincident, 72 actual spectral statistic stability controls; additional exact Fraction 465 parameter cases verify p=3 kappa=7beta/60, r^2 M=N^2/M^(1/5), near-linear exponent and witness order, uniform diagonal schedule. Primary 360 inequalities 72 reconstructions; narrow Lean universal falling factorial and CDF fences. Scope clarified to eventual good tower probe event.
+
+Analytic review is scope-limited and separate from finite controls, integrated branch CI, and external peer review.
