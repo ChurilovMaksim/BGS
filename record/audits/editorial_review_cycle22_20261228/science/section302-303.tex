@@ -1,0 +1,199 @@
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Logarithmic monitored singular rank from Haar measure on the conjugacy sum graph}\label{bgs-1818-actual-near-cubic-logarithmic-monitored-singular-rank-from-haar-measure-on-the-conjugacy-sum-graph}
+
+\textbf{Registry:} BGS-TRACE-1818. Scoped analytic proof; the finite controls and Lean kernels verify constituent identities, not the native asymptotic.
+
+Fix the original coupling \(\tau=10^{-80}\), dimensions \(N=41^n\), and the actual balanced two-copy clock
+\[
+ Q=U_N\otimes U_N\otimes\overline{U_N}\otimes\overline{U_N}.
+\]
+Write \(R_l\) for the actual integer-loop operator, \(P\) for the ordinary total-Weyl hard projection of radius \(2048\tau N\) (TRACE1603), and \(\Pi\) for the rank-two Haar permutation projection. Thus \(P\Pi=\Pi\) and \(Q\Pi=\Pi\). Set \(E=\operatorname{ran}P\cap\operatorname{ran}(\Pi)^\perp\) and \(A=PQP|_E\). The conjugacy \(hF=Lh\) has global H\"older exponent \(b=b_\tau=(1+10^{-70})^{-1}\), by TRACE1290/1307.
+
+There are constants \(c,c',C,a,\gamma>0\) such that, with \(H=\lfloor c\log N\rfloor\) and \(m=2H\), for all sufficiently large tower levels there is a subspace \(S_N\subset E\) of dimension at least \(c'N^{3b}\) on which every unit vector \(V\) satisfies
+\begin{equation*}
+ \sum_{\|l\|_\infty\le N^a}\|(R_l-I)V\|^2\le CN^{-\gamma},
+ \qquad \|A^m V\|^2\ge 1-CN^{-\gamma}.\tag{1}
+\end{equation*}
+In particular, at least \(c'N^{3b}\) singular values of \(A^m\) are at least \(1-CN^{-\gamma}\).
+For each \(|z|=1\) separately and uniformly in \(z\), there is a subspace \(S_{N,z}\subset E\) of dimension at least \(c'N^{3b}/\log N\) satisfying (1) and
+\begin{equation*}
+ \|(Q-zI)V\|\le C/\log N.\tag{2}
+\end{equation*}
+There is no assertion of mutual orthogonality or intersections of these phase-dependent subspaces, or a corresponding upper bound. The exponent \(3b=3-O(10^{-70})\) improves the lower rank \(N^2/\log N\) for the distinct ensemble of TRACE1817. The result concerns a fixed logarithmic clock, not the polynomial-clock transfer of TRACE1309.
+
+\subsection{Invariant graph and uniform ball estimate}\label{bgs-1818-an-exact-native-classical-graph-and-a-uniform-high-dimensional-ball-cap}
+
+Let \(\ell\) be normalized Haar measure on the linear-coordinate torus \(\mathbb T^2\). The subgroup
+\[
+ S_h=\{(p_1,p_2,q_1,q_2)\in(\mathbb T^2)^4:
+           p_1+p_2-q_1-q_2=0\}
+\]
+is isomorphic to \((\mathbb T^2)^3\) via the first three coordinates, with the last equal to \(p_1+p_2-q_1\). Its Haar probability \(\mu_G\) has three independent free Haar coordinates, and each individual marginal is Haar. Since \(L^{\times4}\) acts as a group automorphism on \(S_h\), the physical pushforward \(\eta=((h^{-1})^{\times4})_*\mu_G\) is \(F^{\times4}\)-invariant. There is no assumption that \((h^{-1})_*\ell\) is physical area.
+
+Equip the physical product with the maximum torus metric \(d\). For any center \(x\), on or off the graph, and \(0<r\le1\), the first three coordinates of a point in \(B(x,r)\) are mapped by \(h\) into balls of radius \(Cr^b\). Their Haar independence and the two-dimensional Haar ball bound give
+\begin{equation*}
+ \eta(B(x,r))\le Cr^{6b}.\tag{3}
+\end{equation*}
+Near-identity conjugacy bounds from TRACE1259/1286/1317 give the fixed strict ordinary aperture buffer of TRACE1812 and TRACE1817 pointwise on the full equal-conjugacy-sum graph, hence at all classical dates.
+
+\subsection{Gaussian Gram operator estimate}\label{bgs-1818-uniform-gaussian-gram-spectral-cap-at-quantum-resolution}
+
+Round each physical point deterministically to the actual coherent mesh, at distance \(O(N^{-1})\), and denote its normalized product coherent packet, conjugating the incoming legs, by \(\Psi_0(x)\). Let
+\[
+ \Omega_G=\int |\Psi_0(x)\rangle\langle\Psi_0(x)|\,d\eta(x),
+ \qquad \operatorname{tr}\Omega_G=1 .
+\]
+The periodized Gaussian estimate of TRACE1286 is
+\[
+ |\langle\psi_w,\psi_{w'}\rangle|
+ \le C\exp(-cN\operatorname{dist}(w,w')^2)+C\exp(-cN).
+\]
+The product overlap is bounded by the largest-distance factor. Using \((d-s)_+^2\ge d^2/2-s^2\) to absorb rounding errors,
+\begin{equation*}
+ |\langle\Psi_0(x),\Psi_0(y)\rangle|
+ \le C e^{-c'Nd(x,y)^2}+Ce^{-c'N}.\tag{4}
+\end{equation*}
+The ball of radius \(N^{-1/2}\) has mass \(O(N^{-3b})\). On the annulus \(2^{j-1}N^{-1/2}<d\le2^jN^{-1/2}\), the first kernel term is bounded by \(Ce^{-c'4^{j-1}}\), while the measure is at most \(C2^{6bj}N^{-3b}\). The summable series in \(j\), and integration of the common exponential error once over the probability space, yield
+\begin{equation*}
+ \sup_x\int |\langle\Psi_0(x),\Psi_0(y)\rangle|\,d\eta(y)
+ \le CN^{-3b}.\tag{5}
+\end{equation*}
+For the bounded synthesis \(Tf=\int\Psi_0(x)f(x)\,d\eta(x)\), one has \(TT^*=\Omega_G\), while \(T^*T\) has the Hermitian Gram kernel in (4). Both absolute row and column integrals are bounded by \(M=CN^{-3b}\). Weighted Cauchy--Schwarz gives
+\[
+ \|T^*Tf\|^2\le M\iint |K(x,y)|\,|f(y)|^2\,d\eta(y)d\eta(x)
+ \le M^2\|f\|^2.
+\]
+Consequently
+\begin{equation*}
+ \|\Omega_G\|_{\mathrm{op}}=\|T^*T\|_{\mathrm{op}}\le CN^{-3b}.\tag{6}
+\end{equation*}
+The estimate does not require independent quantum packet vectors or an orthogonal Gram matrix.
+
+\subsection{Pointwise localization, winding and aperture loss}\label{bgs-1818-exact-packet-propagation-uniform-subcritical-winding-and-broad-exterior-at-logarithmic-dates}
+
+Use the deterministic packet estimates of TRACE1817, Sections 2, 4 and 6 of its final packet proof. These depend only on localization about \(F^j x\), the H\"older character of the actual loops, the exact conjugacy relation and the aperture buffer, not on area marginals. Specifically, choose \(r_N=N^{-1/100}\) and \(c\) sufficiently small. The fixed \(C^8\) Weyl Duhamel and anti-Wick estimates give true packet Husimi mass outside radius \(Cr_N\) at most \(CN^{-\kappa_0}\) for \(|j|\le4H+4\). Thus, writing \(\Psi_j=Q^j\Psi_0\), after reducing the fixed exponents \(a,\kappa>0\) if needed,
+\begin{equation*}
+ \sup_{\|l\|_\infty\le N^a}\|(R_l-I)\Psi_j(x)\|\le CN^{-\kappa},
+ \qquad \|(I-P)\Psi_j(x)\|^2\le CN^{-\kappa}.\tag{7}
+\end{equation*}
+These bounds are uniform on the full support and the stated dates, with \(2a<\kappa/4\). The second uses the positive two-pair Husimi--Weyl convolution with combined ambiguity variance \(O(N)\) and the fixed physical margin \(c_\tau N\); no longer clock is used.
+
+For distinct signed dates, closeness of one leg's physical centers implies
+\(\|(L^t-I)h(x_i)\|\le Cr_N^b\), where \(t\ne0\).
+The integer matrix \(L^t-I\) has nonzero determinant for every \(t\ne0\), so its torus endomorphism is onto and preserves Haar in pushforward. The return probability is at most \(Cr_N^{2b}\), uniformly in \(t\). Invariance transfers the argument to any two dates. On the complement of the return set the actual separated-packet overlap estimate of TRACE1817, Section 2, applies to this leg; all other overlaps are bounded by one. For a fixed \(\kappa'>0\) this gives
+\begin{equation*}
+ \left|\int\langle\Psi_k(x),\Psi_j(x)\rangle\,d\eta(x)\right|
+ \le CN^{-\kappa'}\qquad(j\ne k).\tag{8}
+\end{equation*}
+This also applies to an independently dated leg; no angle law is needed here.
+
+\subsection{Unfiltered covariance and near-lossless subspaces}\label{bgs-1818-unfiltered-covariance-and-uniform-near-lossless-singular-subspace-of-rank-near-nuxb3}
+
+Choose a centered random vector \(Z\) with covariance \(\Omega_G\) (finite coherent sampling with an independent centered unit phase suffices). Put \(J=P(I-\Pi)\), \(x=JZ\), \(\Lambda_c=J\Omega_G J\). Orthogonality of \(J\), (6), and (7) give, for some \(\kappa''>0\),
+\[
+ \operatorname{tr}\Lambda_c=1-O(N^{-\kappa''}),\quad
+ \|\Lambda_c\|\le CN^{-3b},\quad
+ \mathbb E\|Z-x\|^2=O(N^{-\kappa''}).
+\]
+The Haar loss is at most \(2\|\Omega_G\|\), and the aperture loss is the integral of (7). Unitarity and boundedness of the loop operators give
+\[
+ \mathbb E\|(I-P)Q^d x\|^2\le CN^{-\kappa''},\quad
+ \mathbb E\|(R_l-I)x\|^2\le CN^{-\kappa''}
+\]
+for \(0\le d\le2H\), \(\|l\|_\infty\le N^a\). Decrease \(a\) so that \(2a<\kappa''/4\). Since \(Q\) fixes \(\Pi\), \(A\) maps \(E\) into itself. The exact recurrence is
+\[
+ \|A^{d+1}x-Q^{d+1}x\|\le
+ \|A^dx-Q^dx\|+\|(I-P)Q^{d+1}x\|.
+\]
+By Cauchy--Schwarz, \(\mathbb E\|A^mx-Q^mx\|^2\le Cm^2N^{-\kappa''}\). Set \(L_m=I_E-(A^m)^*A^m\ge0\). Contraction and unitarity imply
+\[
+ \operatorname{tr}(L_m\Lambda_c)
+ =\mathbb E(\|x\|^2-\|A^m x\|^2)
+ \le2(\mathbb E\|x\|^2)^{1/2}(\mathbb E\|A^mx-Q^mx\|^2)^{1/2}.
+\]
+This and the summed squared winding cost are \(O(N^{-\kappa'''})\) for some reduced exponent. Write \(W=\sum_{\|l\|_\infty\le N^a}(R_l-I)^*(R_l-I)|_E\), where restriction denotes compression of the positive form. For a sufficiently small \(\eta_0>0\), the positive operator \(B=N^{\eta_0}(L_m+W)\) satisfies \(\operatorname{tr}(B\Lambda_c)\le1/4\) eventually and \(\operatorname{tr}\Lambda_c\ge3/4\). Its spectral projection \(J_{\rm good}=\mathbf1_{[0,1]}(B)\) has
+\[
+ \operatorname{tr}((I-J_{\rm good})\Lambda_c)\le\operatorname{tr}(B\Lambda_c),
+ \qquad \operatorname{tr}(J_{\rm good}\Lambda_c)\ge1/2;
+\]
+no commutation with \(\Lambda_c\) is required. By the covariance cap, \(\operatorname{rank}J_{\rm good}\ge c'N^{3b}\). Positivity gives (1) on its entire unit sphere; min--max applied to \((A^m)^*A^m\) proves the singular value count. The preceding clock norms are at least the last by contraction.
+
+\subsection{Separate common phases}\label{bgs-1818-all-clock-phases-separately-and-near-cubiclog-joint-subspaces}
+
+For \(|z|=1\) set
+\[
+ a_j=\sqrt{\frac2{H+1}}\sin\frac{\pi(j+1)}{H+1},\quad
+ F_{H,z}(Q)=\sum_{j=0}^{H-1}a_j z^{-j}Q^j,\quad Y_z=F_{H,z}(Q)Z.
+\]
+Its covariance \(\Lambda_z\) has norm \(\le CHN^{-3b}\), since \(\|F_{H,z}(Q)\|\le\sqrt H\). Equation (8) and \(\sum a_j^2=1\) give trace \(1+O(HN^{-\kappa'})\), uniformly in \(z\).
+With zero endpoint coefficients, the coefficient of \(Q^k\) in \((Q-zI)F_{H,z}(Q)\) is \(z^{1-k}(a_{k-1}-a_k)\). The squared sum of coefficient moduli is \(4\sin^2(\pi/(2(H+1)))=O(H^{-2})\), and the squared absolute sum is at most \(H+1\) times this. Applying (8) proves \(\mathbb E\|(Q-zI)Y_z\|^2\le C/H^2\). Cauchy--Schwarz and (7), at filtered dates \(d+j\le3H\), similarly give
+\[
+ \sup_{d\le2H}\mathbb E\|(I-P)Q^dY_z\|^2\le CHN^{-\kappa},
+ \qquad \sup_{\|l\|_\infty\le N^a}\mathbb E\|(R_l-I)Y_z\|^2\le CHN^{-\kappa}.
+\]
+Project \(x_z=JY_z\). The Haar cost is at most \(2CHN^{-3b}\), the trace remains \(1+o(1)\), and the norm cap is preserved. The loss of projection and the summed winding and monitored losses remain inverse-power after absorbing logarithms. The squared clock defect stays \(O(H^{-2})\).
+Define the positive form
+\[
+ B_z=H^2(Q-zI)^*(Q-zI)|_E+N^{\eta_0}(L_m+W).
+\]
+Its covariance trace against \(J\Lambda_zJ\) is at most a constant \(C_0>0\) uniformly in \(z\). The spectral projection onto values \(\le4C_0\) retains mass at least \(1/2\) eventually, hence rank at least \(c'N^{3b}/H\). Positivity yields (1) and (2) as claimed. This does not identify eigenspaces of \(Q\) or eigenvalues of the nonnormal \(A\).
+
+\subsection{Fixed balanced degree and scope}\label{bgs-1818-general-fixed-degree-version-and-boundaries}
+
+For fixed balanced degree \(r\) with \(2r\) physical endpoints, the signed-sum graph is a torus of dimension \(4r-2\), parameterized by all but one endpoint independently Haar. The physical ball cap is \(C_r\rho^{(4r-2)b}\), the Gaussian Schur cap \(C_rN^{-(2r-1)b}\), and every leg's Haar return cap remains \(C\rho^{2b}\). The proof gives rank at least \(c_rN^{(2r-1)b}\) and phase rank at least \(c_rN^{(2r-1)b}/\log N\), provided the genuine degree-\(r\) ordinary signed-total mask contains the graph's physical total support with a fixed interior torus buffer and includes its Haar invariants. The actual \(r=2\) radius has this checked margin; other fixed degrees require a radius large enough compared with \(2r\) times the displacement bound, while remaining below the centered seam. Independently translating the \(r\) opposite-sign pairs removes distinct Weyl labels in the positive convolution; cyclic triangle and Cauchy--Schwarz give centered combined ambiguity variance \(O_r(N)\), so the same Chebyshev bound at fixed margin holds. Factors and constants may depend on fixed \(r\); the Haar rank is at most \(r!\). No growing-degree or unverified-mask assertion is made.
+
+The ensemble does not impose physical area marginals as in TRACE1817. The result concerns actual complementary singular values on a logarithmic block, not a full trace moment asymptotic, a fixed-pin spectral observable or eigenangle statistics. It is compatible with possible polylogarithmic half-gaps and the finite future transfer upper rank at polynomial clocks. The argument uses the identified packet calculus, Haar invariance, Cauchy--Schwarz, Schur and min--max. Finite tests concern graph cardinality, marginals, positive projector trace/rank, covariance caps and filter identities, not a formalization of the full analytic theorem.
+\endgroup
+
+\begingroup
+\setlength{\emergencystretch}{6em}
+\section{Exact cubic logarithmic monitored singular rank from independent physical coordinates}\label{bgs-1818-companion-native-physical-free-graph-exact-cubic-monitor-rank-companion-exact-cubic-native-logarithmic-near-lossless-singular-rank-by-invariant-physical-free-sum-graph-measure}
+
+\textbf{Companion to BGS-TRACE-1818.} On the same nonlinear graph, take the three free physical coordinates independent with physical area measure. This replaces the H\"older-Schur bound by the exact operator cap \(N^{-3}\), giving a cubic lower bound without H\"older loss.
+
+Use the same original \(\tau,N,Q,R_l,P,\Pi,E,A\) as above. There are fixed positive constants \(c,c',C,a,\gamma\) such that for \(H=\lfloor c\log N\rfloor\), \(m=2H\), the subspaces of the preceding result can be chosen with ranks at least \(c'N^3\) in (1), and \(c'N^3/\log N\) in (1)--(2), separately for every unit phase. These are lower bounds on actual singular rank, not upper bounds or eigenvalue assertions.
+
+\subsection{Independent physical coordinates and exact coherent covariance}\label{bgs-1818-companion-native-physical-free-graph-exact-cubic-monitor-rank-companion-independent-physical-free-coordinates-and-exact-coherent-covariance}
+
+Let \(m_0\) be normalized physical area, invariant under \(F\), and set
+\[
+ G(x_1,x_2,y_1)=h^{-1}\bigl(h(x_1)+h(x_2)-h(y_1)\bigr).
+\]
+Then \(G(Fx_1,Fx_2,Fy_1)=FG(x_1,x_2,y_1)\) by the conjugacy and linearity of \(L\). Sampling \((x_1,x_2,y_1)\) independently from \(m_0\) and using \(y_2=G(x_1,x_2,y_1)\) gives an exactly invariant probability \(\eta_{\rm free}\) supported on the same graph with the same strict aperture buffer. No Haar assumption about \(\mu=h_*m_0\) is needed; the fourth marginal is \((h^{-1})_*(\mu*\mu*\check\mu)\), where \(\check\mu\) is inversion of \(\mu\), and need not be area.
+
+Round physical points to their fixed equal-area mesh cells and take the ordinary covariant Gaussian packet \(\Psi_0(x)\) as above. The free coordinates are independently uniform over the \(N^2\) mesh points after rounding. From the exact coherent resolution \(N^{-1}\sum_w|\psi_w\rangle\langle\psi_w|=I\), the covariance
+\[
+ \Omega_{\rm free}=\int|\Psi_0(x)\rangle\langle\Psi_0(x)|\,d\eta_{\rm free}(x)
+\]
+has trace one and
+\[
+ \operatorname{Tr}_{\rm last}\Omega_{\rm free}=I_{\rm free}/N^3.
+\]
+The conjugated third packet has the same resolution. More strongly the last rank-one factor is bounded by \(I_{\rm last}\) pointwise. Tensor positivity and integration give
+\begin{equation*}
+ 0\le\Omega_{\rm free}\le (I_{\rm free}/N^3)\otimes I_{\rm last},
+ \qquad \|\Omega_{\rm free}\|\le N^{-3}.\tag{1}
+\end{equation*}
+There is also a physical ball cap \(Cr^6\), but (1) avoids the Gaussian Schur loss. Unlike the two-shore area-product relative-independent joining of TRACE1817, this law gives the outgoing area product and one incoming area leg, not the other incoming marginal or quantum purity/flatness on both shores.
+
+\subsection{Pointwise packet estimates and covariance transfer}\label{bgs-1818-companion-native-physical-free-graph-exact-cubic-monitor-rank-companion-deterministic-packet-and-free-date-covariance-transfer-including-phases}
+
+Every point satisfies the graph relation and aperture buffer at all dates. Hence the same pointwise TRACE1817 estimates (7) of the preceding section apply, for \(|j|\le4H+4\), independently of the distribution. For distinct common-clock dates \(j,k\), choose any one of the free area legs. Its exact physical area marginal and invariance give the short-return bound of TRACE1817 Section 3, and the separated-packet bound of its Section 2 handles the complement of that set. Thus the cross-trace estimate (8) of the preceding section holds with \(\eta_{\rm free}\). No independent-clock tests or dependent-leg return estimate are used.
+
+For an unfiltered vector \(Z\) of covariance \(\Omega_{\rm free}\), project by \(J=P(I-\Pi)\). Its covariance has cap \(N^{-3}\), and trace \(1-o(1)\) by the pointwise exterior bound and Haar cost at most \(2/N^3\). The same monitored/free telescope and positive winding and loss forms give a good subspace retaining at least half the covariance trace. Its rank is at least \(N^3/2\) by (1), and every unit vector obeys the preceding (1). The singular count follows by min--max.
+
+For the sine filter \(F_{H,z}\) above, the covariance cap is \(H/N^3\). The verified cross-trace estimate gives trace \(1+o(1)\) and squared phase defect expectation \(O(H^{-2})\) uniformly in \(z\). The summed winding and monitor losses remain inverse-power by the same pointwise estimates; Haar cost is at most \(2H/N^3\). The positive form \(B_z\) of the preceding section has bounded covariance trace and its good spectral subspace retains mass at least \(1/2\). Its rank is at least \(N^3/(2H)\), with all required unit-vector estimates. This proves the claimed exact cubic improvement without changing the prior independent argument.
+
+\subsection{Fixed balanced degree}\label{bgs-1818-companion-native-physical-free-graph-exact-cubic-monitor-rank-companion-fixed-general-balanced-degree-explicit-geometric-condition}
+
+For fixed \(r\), sample the first \(2r-1\) physical endpoints independently from area and determine the last negative-sign endpoint by the signed \(h\)-sum. Equivariance and invariance are unchanged. The exact free endpoint coherent resolution gives
+\[
+ \Omega_{\rm free}\le (I_{\rm free}/N^{2r-1})\otimes I_{\rm last}.
+\]
+The same rank argument gives at least \(c_rN^{2r-1}\) and \(c_rN^{2r-1}/\log N\) respectively, with the explicit genuine hard-mask buffer and Haar inclusion conditions of the preceding section. Haar loss is at most \(r!\) times the covariance cap. No feasibility assertion for growing \(r\) or masks crossing the seam is made; the actual radius \(2048\tau N\) at \(r=2\) is covered.
+
+\subsection{Consequences and limits}\label{bgs-1818-companion-native-physical-free-graph-exact-cubic-monitor-rank-companion-consequences-and-exact-boundaries}
+
+The H\"older-Schur proof remains valid for the linear-Haar ensemble. The physical-free measure gives the stronger cubic exponent directly by exact positive coherent resolution. It does not impose a two-shore area-product law, constitute a quantum Haar design, or establish same-sign quantum flatness. The singular values occur at a fixed logarithmic clock, not polynomial clocks or at \(m\gg\log N\). Non-normal eigenvalue counts, full balanced Haar statistics and the pinned BGS limit are not inferred. Both bounds are consistent with possible polylogarithmic monitored half-gaps.
+\endgroup

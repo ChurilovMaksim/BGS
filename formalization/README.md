@@ -441,7 +441,11 @@ checks two-point convexity and elementary ordered-pair identities.
 
 [EdgeFunctionalCalculusArithmetic](Bgs/EdgeFunctionalCalculusArithmetic.lean)
 and [FactorialEchoTransferGuard](Bgs/FactorialEchoTransferGuard.lean)
-provide the finite rank certificate and finite transport inequalities.
+provide the finite rank certificate and finite transport inequalities. The exact
+eight-row determinant `scaled_exterior` is proved by a staged signed-subset
+kernel certificate with only `propext` and `Quot.sound`; no compiler evaluation
+is needed for this declaration. The native dynamical analysis and probability
+limit are not formalized.
 
 [EdgeFunctionalDilationGuard](Bgs/EdgeFunctionalDilationGuard.lean)
 checks finite isometry defect and Pell grid divisibility identities.

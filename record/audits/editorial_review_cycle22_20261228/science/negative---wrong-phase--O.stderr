@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/bgs-cycle22-root/verify_covariance.py", line 94, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/bgs-cycle22-root/verify_covariance.py", line 91, in main
+    check(actual==predicted,'phase filter coefficients')
+  File "/tmp/bgs-cycle22-root/verify_covariance.py", line 9, in check
+    if not ok: raise ArithmeticError(msg)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: phase filter coefficients
