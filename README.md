@@ -117,8 +117,8 @@ Earlier results, exact scopes and proofs remain accessible through the [research
 
 <!-- BEGIN GENERATED: front page registry snapshot (render_status.py). Do not edit by hand. -->
 
-**1924 registered claims; latest TRACE: BGS-TRACE-2009.**
-Proved at stated scope: 1853; verification pending: 4; conditional: 24; open: 42; refuted: 1.
+**1930 registered claims; latest TRACE: BGS-TRACE-2015.**
+Proved at stated scope: 1859; verification pending: 4; conditional: 24; open: 42; refuted: 1.
 
 Central obligations: BGS-BGS-001 — **open**; BGS-TRACE-005 — **open**.
 
@@ -128,6 +128,12 @@ Titles and states are generated from the current checked-in registry. Each link 
 
 | ID | Result | State |
 |---|---|---|
+| [BGS-TRACE-2015](mathematics/fixed-map/native_fixed_alphabet_polynomial_quantum_outlier_count.md) | Polynomial saving for actual quantum observation outlier dimension at fixed or growing alphabet and tensor degree | proved |
+| [BGS-TRACE-2014](mathematics/fixed-map/optimal_positive_rank_multiplicity_susceptibility.md) | Optimal positive-rank susceptibility at every fixed spectral multiplicity | proved |
+| [BGS-TRACE-2013](mathematics/fixed-map/fixed_phase_doublet_susceptibility.md) | Exact predetermined phase doublet susceptibility and cyclic-port phase-mean obstruction | proved |
+| [BGS-TRACE-2012](mathematics/fixed-map/native_blind_interval_pointwise_relative.md) | Uniform relative raw phase loss, Poisson rare-offset fields and full occupation census | proved |
+| [BGS-TRACE-2011](mathematics/fixed-map/native_short_closed_pulse_full_weak_spectral_law.md) | One short closed native pulse recovers the full common-origin weak point-process law almost surely | proved |
+| [BGS-TRACE-2010](mathematics/fixed-map/native_fixed_alphabet_quantum_regular_bulk_law.md) | Fixed-alphabet actual quantum observation bulk gap and regular-representation spectral laws | proved |
 | [BGS-TRACE-2009](mathematics/fixed-map/native_fixed_gap_fourth_moment_square_root_cayley_pair_window.md) | Native fixed-gap fourth-moment arithmetic reaches the square-root Cayley pair window | proved |
 | [BGS-TRACE-2008](mathematics/fixed-map/optimal_rank_one_doublet_susceptibility.md) | Optimal rank-one spectral doublet susceptibility and sharp Sine-two Palm scaling | proved |
 | [BGS-TRACE-2007](mathematics/fixed-map/native_blind_interval_signed_raw_graph_phase_loss.md) | Native unread-interval signed raw graph deletion and near-complete record phase blindness | proved |
@@ -138,12 +144,6 @@ Titles and states are generated from the current checked-in registry. Each link 
 | [BGS-TRACE-2002](mathematics/fixed-map/native_explicit_stretched_log_signed_row_raw_congruence_deletion.md) | Explicit stretched-log signed mixed affine gap and near-full-logarithmic raw congruence-calendar deletion | proved |
 | [BGS-TRACE-2001](mathematics/fixed-map/native_fixed_residual_alphabet_discrete_group_barriers_and_conditional_gap_criterion.md) | Fixed residual-alphabet discrete obstructions and conditional gap criterion; actual elimination of every nonconstant individual Fourier character | proved |
 | [BGS-TRACE-2000](mathematics/fixed-map/native_explicit_stretched_log_alphabet_filtered_growing_echo_design.md) | Actual explicit stretched-log residual arithmetic alphabet via filtered growing quantum echo | proved |
-| [BGS-TRACE-1999](mathematics/fixed-map/native_arbitrary_integer_weight_polynomial_affine_gap_harmonic_kernel_isolation.md) | Actual arbitrary fixed integer-weight polynomial arithmetic affine gap via exact harmonic kernel isolation | proved |
-| [BGS-TRACE-1998](mathematics/fixed-map/native_bare_depth_resolved_cayley_factorial_canonical_window.md) | Actual depth-resolved Cayley factorial and canonical window sharpened by uniform cubic p-adic stationary phase | proved |
-| [BGS-TRACE-1997](mathematics/fixed-map/native_arithmetic_signed_incidence_staggered_raw_congruence_calendar_deletion.md) | Actual arithmetic signed incidence staggered raw congruence calendar deletion | proved |
-| [BGS-TRACE-1996](mathematics/fixed-map/native_full_polynomial_arithmetic_subgroup_signed_mixed_affine_gap.md) | Actual full polynomial arithmetic subgroup signed mixed affine gap for independent sign classes | proved |
-| [BGS-TRACE-1995](mathematics/fixed-map/native_independent_generator_phase_optimal_linear_factorial_rate.md) | Actual independent generator-phase optimal linear factorial and canonical conditional transport rate | proved |
-| [BGS-TRACE-1994](mathematics/fixed-map/native_bare_summed_cayley_cut_weak_cluster_stability.md) | Actual summed Cayley cut bare weak cluster stability at enlarged vanishing-coupling corridor | proved |
 
 [All statuses and boundaries](STATUS.md) · [complete registry](record/claim_registry.md) · [dated ledger](record/claim_ledger.md).
 
